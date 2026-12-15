@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2024/857 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051038500)
+
 Dava, kooperatif genel kurul kararının iptali istemine ilişkindir.
 
 …
@@ -36,6 +38,8 @@ geçerliliği konusunda bir ayıklama yapılması sonucunda geçerli oy sayısı
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı ... vekilinin istinaf başvurusunun 6100 sayılı HMK'nin 353/1-b1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2022/838 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786149100)
 
 Davalı vekili cevap dilekçesinde özetle; davacının kooperatif üyesi olmadığını, kooperatifçe tanınmadığını ve fiilen de hiç görülmediğini, üye olsaydı dahi iddia edilen tarihlere göre kooperatif ile üye arasındaki alacak ilişkilerinin TTK gereği 5 yıllık zaman aşımına tabi bulunduğundan zaman aşımına uğrayacağını, bu nedenle zamanaşımı itirazında bulunduklarını, davacının dava konusu ettiği A-6 nolu daire hakkında şimdilik 3 kişiye daha ... tarafından sahte belgelerle verilmiş gibi evrak düzenlendiğini, kooperatif dairelerinin tapusunun bulunmadığını, kooperatifin gerçek üyelerinin listesinin 2004 yılında Kadıköy 1.
 
@@ -57,6 +61,8 @@ Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'
 
 ## İstanbul BAM 45. HD 2021/520 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/657860200)
+
 Dava, kooperatif genel kurul kararının iptali istemine ilişkindir.
 
 …
@@ -74,6 +80,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın isti
 …
 
 ## İstanbul BAM 12. HD 2019/1190 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/529644400)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, davacı sıfatı ile terkin edilen şirket vekilinin kendi adına dava açtığı ve ortaklığın giderilmesi davasının görüldüğü Bursa 3.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2021/1026 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/662933700)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -37,6 +39,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı vekilinin istinaf
 
 ## İstanbul BAM 8. HD 2020/3772 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/608142000)
+
 Dava, trafik kazasına bağlı olarak meydana gelen ölüm olayına dayanılarak açılmış destekten yoksun kalma isteğine ilişkindir.
 
 …
@@ -51,6 +55,8 @@ HÜKÜM: Gerekçe uyarınca; 1-Usul ve yasaya uygun olan ve yukarıdaki başlık
 
 ## İstanbul BAM 15. HD 2020/1456 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/619535000)
+
 Bu nedenle, mahkemece konusunda uzman olmayan bilirkişinin katılımıyla hazırlanan bilirkişi kurulu kök ve ek raporunun hükme dayanak yapılması isabetsiz olmuştur. Davanın konusu itibariyle inşaat mühendisi bilirkişi katılımı olmaksızın hazırlanan raporun hükme esas alınması da mümkün görülmemektedir.O halde, mahkemece yapılacak iş, hükme esas alınan bilirkişi raporunu tanzim eden bilirkişiler dışında, konusunda uzman ve bilirkişi listesinde kaydı bulunan yeni bir bilirkişi kurulu oluşturulup, dava konusu sözleşmenin 23.maddesinde yazılı hesaplama yönteminin benimsenmesi suretiyle yapılacak hesaplamalar sonucu, davacı taşeronun imalat bedeli alacağının hesaplanarak, bu bedelden taraflar arasında ihtilaf konusu olmayan ödemeler düşüldükten sonra varsa davacının bakiye imalat bedelinin bulunması, asıl ve birleşen davada taraf vekillerinin taleplerinin incelenmesi, delillerinin değerlendirilmesi ve sonucuna uygun karar verilmesinden ibarettir.
 
 …
@@ -58,6 +64,8 @@ Bu nedenle, mahkemece konusunda uzman olmayan bilirkişinin katılımıyla hazı
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Taraf vekillerinin istinaf başvurularının usul yönünden KABULÜNE, 2-İstanbul 16. Asliye Ticaret Mahkemesi'nin 29/03/2018 tarih, 2014/433 Esas, 2018/298 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2019/735 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512144700)
 
 HMK'nın 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: 1-Olaydan sonra düzenlenen trafik kaza tespit tutanağında, kazaya karışan ve davacılar desteğinin yolcu olarak bulunduğu aracın motosiklet olduğu belirtilmiş, bunun aksi (aracın tescile tâbi olmayan motorlu bisiklet vs. olduğu) davalı tarafça ispat edilememiştir. 2-Davaya konu kazadaki tarafların kusur oranlarının belirlenmesi bakımından ceza mahkemesince alınan, aktüer bilirkişinin düzenlediği raporda tazminat hesabında dikkate aldığı ve mahkemece de benimsenen 27/03/2015 tarihli ATK raporunda; davacılar desteğinin yolcu olarak bulunduğu motosiklet sürücüsünün kazada asli kusurlu, karşı araç sürücüsünün kusursuz olduğu; davacılar desteğinin ise, koruyucu kask takmayıp zararı ağırlaştırdığı için tâli kusurlu olduğu yönünde görüş bildirilmiştir. Mahkemenin benimsediği bu rapor, kazanın oluş biçimi bakımından doğru tespitleri içermektedir.
 Ancak, davacılar desteğinin kask takmadan motosiklette yolcu olarak seyahat etmesinin, kazanın oluşumunda etkili olmayıp sadece zararlı sonucun (ölümün) doğmasına etki ettiği; kazanın oluşumundaki kusur ile zarar görenin zararlı sonucun doğumuna etki eden müterafik kusurunun farklı kavramlar olduğu dikkate alınarak değerlendirme yapıldığında desteğin kusur durumu için ayrıca rapor alınmasına gerek yoktur. Desteğin bu şekildeki müterafik kusuru nedeniyle yerleşik Yargıtay uygulamasına göre tazminattan %20 oranında indirim yapılması gerektiği halde aktüer bilirkişi tarafından ATK raporuna göre desteğin tâli kusuru %30 kabul edilerek bu oranda, yani fazlasıyla indirim yapılmış ve bu rapor mahkemece hükme esas alınmış, bu hususta davacılar tarafından istinaf yoluna başvurulmadığından davalı lehine usuli kazanılmış hak oluşmuştur. Bu halde, hesaplanan tazminattan ayrıca müterafik kusur indirimi yapılması gerektiğini ileri sürmek dosya içeriğine uygun değildir. 3-Davacılar, kazada ölen... annesi ve babası olmaları sebebiyle doğrudan destekten yoksun kalan kişilerdir. Dolayısıyla zarar gören üçüncü kişi olmadıkları yönündeki istinaf itirazının hukuksal bir dayanağı yoktur.

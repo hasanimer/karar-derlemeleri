@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2024/7887 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064518800)
+
 İlk Derece Mahkemesi kararının davacı ve davalılar vekillerinin istinafı üzerine, Ankara Bölge Adliye Mahkemesi 5. Hukuk Dairesince davalılardan ...
 
 …
@@ -46,6 +48,8 @@ Davalı ... İnş. Mad. Nak. Pet. Oto. Kuy. Tic. A.Ş. vekili ve katılma yoluyl
 
 ## Yargıtay 10. HD 2024/5930 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1062563900)
+
 Davacı vekili dava dilekçesinde; davacının davalı asıl işveren ... Çimento A.Ş.'ye ait işyerinde iş kazası geçirdiğini, kazanın meydana gelmesinde işverenin kusurlu olduğunu iddia ederek fazlaya ilişkin hakları saklı kalmak üzere 100 TL maddi tazminatın kaza tarihinden itibaren davalılardan müştereken ve müteselsilen tahsilini talep etmiş,11.06.2021 tarihli dilekçesi ile maddi tazminata ilişkin talebini 121.527,32 TL olarak arttırmıştır.
 
 …
@@ -63,6 +67,8 @@ A.Ş.'nin asıl işveren sıfatıyla sorumluluğunun bulunduğu anlaşılmış o
 Davalılar ... Hazır Yemek Üretim ve Hizmet A.Ş. ve ... Çimento San. A.Ş. vekillerinin maddi tazminat hükmüne yönelik temyiz itirazlarının reddiyle Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2024/4358 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111751900)
 
 Davacı yüklenici vekili dava dilekçesinde özetle; taraflar arasında düzenlenen 10.07.2015 tarihli danışmanlık sözleşmesi ile halka açık davalı şirketin sermaye kaynaklarının geliştirilmesi amacıyla, müvekkilinin davalıya finansal yapılandırma hizmetleri sunmasının kararlaştırıldığını, sunulan hizmetler kapsamında davalı şirkete girişi sağlanan sermaye, kaynak, sermaye benzeri finansman ve borç finansmanı paketlerinin toplam bedelinin KDV hariç %2'si tutarında müvekkiline başarı primi ödeneceğini, verdikleri danışmanlık hizmetleri neticesinde, Verusaturk Girişim Sermayesi Yatırım Ortaklığı A.Ş.'ye yapılan tahsisli satış işlemi akabinde davalı şirkete toplam 26.400.000,00 TL'lik yatırım girişinin sağlandığını, bu nedenle müvekkiline başarı primi ödenmesi gerektiğini, ancak başarı primi için düzenledikleri 623.040,00 TL'lik faturanın iade edildiğini, alacağın tahsili için İstanbul 27.
 
@@ -85,6 +91,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 3. HD 2024/3868 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105038400)
+
 Davacı vekili, davalı ... Ltd. Şti. ile müvekkili arasında 30.07.2012 tarihinde Gayrimenkul Pay Ortaklığı Sözleşmesi akdedildiğini, sözleşme ile bir adet dairenin 100.000,00 TL karşılığında satımı konusunda anlaştıklarını, müvekkilinin tüm edimini yerine getirdiğini, davalıların ise edimlerini yerine getirmediklerini, taşınmazın süresinde teslim edilmediğini, sözleşmenin her nekadar davalı ...
 
 …
@@ -101,6 +109,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 371 inc
 
 ## Yargıtay 3. HD 2024/3484 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095272800)
+
 Davacı vekili; Bölge Adliye Mahkemesince İlk Derece Mahkemesinin kararına ek olarak bir bilirkişi raporu alındığını, bilirkişi raporunun taraflarına tebliğ edilmeden ve hukuki haklarını kullanma imkanı sunulmadan karar verildiğini, alınan ek bilirkişi raporunda nispi metot yöntemi uygulanarak taşınmazın satın alındığı tarih itibarıyla hesaplama yapıldığını, nispi metodun uygulanmasında taşınmazın satın alındığı tarih itibarıyla hesaplama yapılacağını gösteren bir kural bulunmadığını, verilen kararda taşınmazın yıllar içinde yaşadığı değer kaybından çok daha az bir parasal miktara hükmedildiğini ileri sürerek, kararın bozulmasını istemiştir.
 
 …
@@ -114,6 +124,8 @@ Dosya kapsamına göre somut olayda hükme esas alınan 09.11.2023 tarihli bilir
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/2336 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095573700)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı ......Ltd. Şti. arasında düzenlenen 01.07.2012 tarihli sözleşme ile baraj inşaatına dolgu-kum malzamesi temini ve nakli işinin kararlaştırıldığını, sözleşmede davalı yüklenicilerin temsilcisinin de imzası olduğundan sorumluluklarının bulunduğunu, iş teslim edildiği halde bakiye iş bedelinin ödenmediğini ileri sürerek, bakiye iş bedelinin tahsili için başlatılan takibe vaki itirazın iptali, takibin devamı ve icra inkâr tazminatının davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -133,6 +145,8 @@ Yukarıda yapılan açıklamalar ışığında somut olay değerlendirildiğinde
 
 ## Yargıtay 6. HD 2024/2002 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095141200)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalının 2012 yılı Temmuz ayından itibaren beton, kalıp, demir, istinat perdesi imalâtı işlerini yapmak üzere anlaştıklarını, işin devamı sırasında düzenlenen 16.09.2012 tarihli protokolle yeni fiyatların belirlendiğini, iş yapıldığı halde bakiye iş bedelinin ödenmediğini ve kalan işin yaptırılmadığını ileri sürerek, 185.000,00 TL bakiye iş bedeli ile 20.000,00 TL kâr mahrumiyeti bedeli olmak üzere toplam 205.000,00 TL'nin 25.05.2013 tarihinden itibaren işleyecek faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -151,6 +165,8 @@ O halde mahkemece yapılacak iş; 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 28
 
 ## Yargıtay 6. HD 2024/1641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059085200)
+
 Davacı vekili dava dilekçesinde özetle; taraflar arasında ... ilçesinde bulunan Belediye Hizmet Binası ve Cami İnşaatının dış cephe alüminyüm PVC işlerinin yapımı konusunda 02.06.2014 tarihinde sözleşme imzaladıklarını, davacının yapması gereken işlerini yaptıktan sonra çeşitli sebeplerle davalı tarafın ilave işler çıkardığını, bazı yerlerde yapılan işlerin zemin durumu nedeniyle sökülüp takılmak zorunda kalındığını, müvekkili şirketi bütün işleri eksiksiz olarak yapıp firmaya teslim ettiğini, söz konusu işlerin yapılmasından sonra 21.08.2015 tarih 1599-1600-1603-1604 numaralı kesilen faturaların davalı şirkete gönderildiğini, Erzurum 2. Noterliği'nin 15.09.2015 tarih ve 12.856 yevmiye numarası ile faturaların iade edildiğini, söz konusu ilave imalat ve işlerin bedellerinin müvekkili şirkete ödenmediğinden dolayı Van ... Sulh Hukuk Mahkemesi'nin 2016/5 D.
 
 …
@@ -167,6 +183,8 @@ O halde mahkemece yapılacak iş; 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 28
 
 ## Yargıtay 6. HD 2024/1616 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058574700)
+
 İlk derece mahkemesince, eser sözleşmesinden kaynaklanan alacak davasında; taraflar arasındaki sözleşmeye göre dava konusu kompansatörlerin imalatçısı davalı ...Endüstri San. ve Tic. Ltd.
 
 …
@@ -176,6 +194,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 SONUÇ: Yukarıda açıklanan nedenlerle Ankara Bölge Adliye Mahkemesi 31. Hukuk Dairesi kararına ilişkin davacı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 6. HD 2024/620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006443500)
 
 İlk Derece Mahkemesi kararı davalı vekilince duruşmalı olarak temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 05.12.2023 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -194,6 +214,8 @@ HMK’nın 281. maddesinde tarafların, bilirkişi raporunda eksik gördükleri 
 Bu durumda mahkemece HMK 'nın 281/3 maddesi uyarınca, maddi gerçeğin ortaya çıkması için yeniden seçilecek metraj, maliyet, yol alt ... işleri ve kesin hesap konusunda uzman teknik bilirkişi kurulundan, sözleşme ve ekleriyle taraflarca sunulan tüm deliller, önceki bilirkişi raporu ve ek raporu ile bu raporlara yapılan itirazlar da değerlendirilerek gerekçeli ve denetime elverişli rapor alınarak kesin hesabın bilirkişilere çıkarttırılması, kesin hesap çıkartılırken davacı yüklenicinin idareye sunduğu kesin hesap hakedişinde yüklenici alacağının 3.241.778,60 TL olarak belirlendiğinin dikkate alınması, davalı vekili temyiz dilekçesinde davalı belediyenin Giderler Müdürlüğünce "henüz taraflarına iletildiğini" belirterek temyiz dilekçesi ekinde 5 adet temlikname sunduğundan, bu temliknameler de incelenip değerlendirilerek davacının kesin hesap alacak talebi ile ilgili olarak oluşacak sonuç çerçevesinde bir karar verilmesi gerekir. Mahkemece bu hususlar gözetilmeden yetersiz bilirkişi raporuna göre eksik inceleme ve değerlendirme sonucu hüküm tesis edilmesi doğru olmamıştır.
 
 ## Yargıtay 4. HD 2024/620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108866700)
 
 Davacılar vekili dava dilekçesinde; vefatından önce kredi kullanan ve bu kredi dolayısı ile davalı ... bünyesinde ferdi kaza sigortası yaptırmış olan murislerinin vefat ettiğini, davalı ... şirketince rizikonun gerçekleşmiş olmasına rağmen ödeme yapılmadığını, kredi borcunun bir kısmının davacılarca ödenmesine rağmen kalan kısmının ödenememesi sebebi ile kredi borcuna yüksek miktarda faiz işlediğini ve kendilerine ait olan aracın kredi borcuna mahsuben icra kanalı ile değerinin altında bir bedelle paraya çevrildiğinden ortada faizle karşılanamayan munzam zararın söz konusu olduğunu belirterek fazlaya ilişkin talep ve dava hakları saklı kalmak kaydıyla 10.000,00 TL munzam zarar alacağının dava tarihinden itibaren işleyecek ticari faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; 23.10.2018 tarihli ıslah dilekçesi ile talebini 123.982,46 TL'ye yükseltmiştir.
 
@@ -215,6 +237,8 @@ Davalı vekili cevap dilekçesinde; davacıların murisinin vefatı sebebiyle a�
 
 ## Yargıtay 11. HD 2024/613 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021519100)
+
 Bu durumda mahkemece, Dairemiz bozma ilamında açıklanan hususlarda inceleme yapılıp usuli kazanılmış hak ilkesi de gözetilerek, her ne kadar yapılan ceza yargılaması sırasında ceza mahkemesince davacının 229.791,00 TL zararının bulunduğu yönünde bir belirleme yapılmış ise de, ceza mahkemesinin zarar miktarı konusundaki belirlemesinin hukuk hakimini bağlamayacağı da nazara alınıp ayrıca, davalı vekilinin bilirkişi raporlarına yönelik ciddi itirazları da değerlendirilmek sureti ile sonucuna göre bir karar vermek gerekirken eksik inceleme ve yanılgılı değerlendirmeye dayalı yazılı şekilde hüküm tesisi doğru olmamış, bozmayı gerektirmiştir..." gerekçesiyle asıl ve birleşen davada davalılar vekilinin temyiz itirazlarının kabulü ile asıl ve birleşen davada verilen kararın davalılar yararına bozulmasına karar verilmiştir.
 
 …
@@ -222,6 +246,8 @@ Bu durumda mahkemece, Dairemiz bozma ilamında açıklanan hususlarda inceleme y
 Dosyada mevcut bakiye gider avansının karar kesinleştiğinde yatıran taraflara iadesine,..." ibarelerinin yazılması suretiyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 4. HD 2024/443 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105308000)
 
 Davacılar vekili dava dilekçesinde; 15.12.2012 tarihinde davacıların desteğinin idaresindeki ve davalı ... nezdinde Zorunlu Mali Sorumluluk Sigortası (ZMSS) poliçesi olan otomobil ile dava dışı aracın karıştığı çift taraflı trafik kazasında davacıların desteğinin vefat ettiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak olarak şimdilik her bir davacı için 5.000,00 TL olmak üzere toplam 10.000,00 TL destekten yoksun kalma tazminatının davalıya başvuru tarihinden itibaren işleyecek faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; talep artırım dilekçesi ile talebini davacılardan ... için 53.881,48 TL’ye, davacı ...için 20.781,50 TL’ye yükseltmiştir.
 
@@ -239,6 +265,8 @@ belirlendiği, davalı vekilince söz konusu süre içinde veya bu sürenin geç
 Davalı vekilinin kararı temyiz etmesi üzerine Sayın Çoğunluk kararın vekalet ücreti yönünden düzelterek onanmasına karar vermiştir.
 
 ## Yargıtay 4. HD 2023/6442 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006576300)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulü ile icra dosyasına yapılan itirazın iptaline karar verilmiştir.
 

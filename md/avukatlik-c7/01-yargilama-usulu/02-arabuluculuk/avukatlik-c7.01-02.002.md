@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2022/8272 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793872100)
+
 Davacı vekili dava dilekçesinde; davacının davalı Bakanlığa bağlı işyerinde çalıştığını, 02.04.2018 tarihinde 696 sayılı Kanun Hükmünde Kararname (696 sayılı KHK) kapsamında sürekli işçi kadrosuna geçirildiğini, taşeron bünyesinde çalışmakta iken ücretinin asgari ücretin belirli bir oran fazlası olarak belirlendiğini ve ödendiğini, kadroya geçerken bireysel iş sözleşmesi imzaladığını ve ücretinin yine asgari ücretin belirli bir oran fazlası olarak belirlendiğini iddia ederek ödenmeyen ücret, ikramiye, genel tatil ücreti, fazla çalışma ücreti, gece çalışma ücreti ve ilave tediye farkı alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -39,6 +41,8 @@ AAÜT’nin “Arabuluculuk, uzlaşma ve her türlü sulh anlaşmasında ücret�
 Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA …
 
 ## Yargıtay 9. HD 2022/7135 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793224500)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalı İdare bünyesinde alt işveren şirketler aracılığıyla çalışmakta iken 02.04.2018 tarihinde 696 sayılı Kanun Hükmünde Kararname (696 sayılı KHK) kapsamında sürekli işçi kadrosuna atandığını ve ücretinin asgari ücretin % fazlası olarak belirlendiğini ayrıca davacıya her altı aylık dönemde %4 ücret zammı yapılması gerektiğini, davacıya 01.01.2019 tarihinden itibaren sadece %4 ücret zammı yapıldığını ve bu şekilde ücretlerinin eksik ödendiğini ileri sürerek; ücret, ikramiye, ilave tediye, fazla çalışma, ulusal bayram ve genel tatil ile gece zammı fark alacaklarının davalıdan tahsilini talep etmiştir.
 
@@ -59,6 +63,8 @@ Bu açıklamalara göre uyuşmazlığın Avukatlık Asgari Ücret Tarifesi’nin
 Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA …
 
 ## Yargıtay 15. HD 2021/1981 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/663963400)
 
 Davacı vekili, taraflar arasındaki 08.04.2019 tarihli sözleşme gereğince verilen bir kısım çeklerin bedelsiz kaldığının tespiti ile bu çekler nedeniyle müvekkillerinin davalıya borçlu olmadıklarının tespitine karar verilmesini talep ve dava etmiştir.Davalı vekili, davanın reddini istemiştir.
 
@@ -93,6 +99,8 @@ Usûl ve yasaya uygun ... .... Asliye Ticaret Mahkemesinin .../12/2025 tarih ve 
 
 ## İstanbul BAM 17. HD 2026/492 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202624500)
+
 Davalı vekili cevap dilekçesinde özetle; dava değeri düşük gösterildiğinden öncelikle eksik harç bedelinin ikmal ettirilmesi gerektiğini, davanın zamanaşımına uğradığını, itirazın iptalinin süresinde istenmediğini, davacı tarafça başlatılan icra takibinin İİK ve Yargıtay içtihatlarına aykırı olarak başlatıldığını, ödeme emrinde bulundurulması zorunlu unsurların eksik/yanlış olarak gösterildiğini, yargı yerinin caiz olup olmadığı, aynı konuda kesin hüküm bulunup bulunmadığı, davacının dava açmakta hukuki yararının bulunup bulunmadığı, kesin yetki kuralının bulunup bulunmadığı gibi hususlar, dava şartlarından olduğundan bu hususların da Mahkeme’ce resen araştırılması gerektiğini, arabuluculuk süreci tamamlamadan davanın açıldığını, davacı tarafın Büyükçekmece İcra Müdürlüğü...
 
 …
@@ -116,6 +124,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜNE, Bakırköy 1. Asliye Ticaret 
 
 ## İstanbul BAM 15. HD 2026/66 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190694300)
+
 Davalı vekili davaya cevaplarında ve karşı dava dilekçesinde özetle; Davalının ...'nda inşaatı devam eden ... İnşaat Projesi kapsamında müteahhit firma ... ...... & ... tarafından ... ........
 
 …
@@ -133,6 +143,8 @@ Maddesi gereğince eser sözleşmesi için geçerli olan 5 yıllık zamanaşım�
 
 ## İstanbul BAM 3. HD 2025/2609 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178610300)
+
 Davacı vekili dava dilekçesinde; müvekkili şirketin kullanımda olan ... sayaçta, davalı çalışanları tarafından 21.06.2022 tarihinde yapılan kontroller sırasında, davalı çalışan- larının pense yardımı ile mühürü kesip ,akabinde sayaca bir takım müdahalelerde bulunduklarını, bariz, çekincesiz ve hayretler uyandıracak şekilde suç işlediklerini, daha sonra müvekkilinin yoklu- ğunda, sadece ceza kesebilmek için gerçeğe aykırı olarak "sayacın S fazına ait akım trafosunun gerilim kablosunun kesilmiş olduğu ve birleştirilerek temas etmeyecek şekilde üzerinin bantlandığı, S fazında kayıt yapamaz hale getirildiği"nden bahisle kaçak tespit tutanağı düzenlendiğini, bilahare bu tutanak gere- ğince 22.06.2022 tanzim ve 04.07.2022 son ödeme tarihli ... fatura numaralı 93.549,30 TL ve ... fatura numaralı 22.140,78 TL bedelli iki adet fatura tahakkuk edildiğini, fatura bedelleri ödenmeyince elektriğin kesildiğini beyanla; müvekkilinin söz konusu fatu- ralar nedeniyle davalıya borçlu olmadığının tespitine elektrik kesintisinin ve icra takibinin durdurul- masını tedbiren durdurulmasını talep ve dava etmiştir.Davalı ....Perakende Satış A.Ş. vekili cevap dilekçesinde; davacının gerçeklerle bağdaşmayan
 soyut iddialarda bulunduğunu, ... tarafından düzenlenen 21.06.2022 tarihli Kaçak/ Usulsüz Elektrik Kullanım Tutanağı ile ... ...
 
@@ -147,6 +159,8 @@ Asıl ve birleşen davacının istinaf başvurusunun kabulü ile, kararın, HMK 
 
 ## İstanbul BAM 45. HD 2025/1443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185728400)
+
 Davalı vekili cevap dilekçesinde özetle; davacı tarafından dava dilekçesinde sadece davacının alacağından söz edildiğini, aynı Hakem Heyeti tarafından verilen davalı alacaklarından bahsedilmediğini, Hakem Heyeti kararında davalının da alacağına karar verildiğini, bu alacak kalemlerinin takas ve mahsubunun gerekeceğinin açık olduğunu, İstanbul Anadolu 16.
 
 …
@@ -159,6 +173,8 @@ Alacaklı ilam niteliğindeki belgelerden (İİK m.38) birine dayanarak, doğrud
 Davalı vekilinin istinaf başvurusunun KABULÜ ile İstanbul Anadolu 1. Asliye Ticaret Mahkemesi'nin 25/12/2024 tarihli 2022/698 E. 2024/968 K. sayılı kararının 6100 sayılı HMK'nın 353/1.b.2 maddesi uyarınca KALDIRILMASINA ve YENİDEN HÜKÜM TESİS EDİLEREK …
 
 ## İstanbul BAM 3. HD 2025/1374 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146984000)
 
 İcra Dairesi'nin ... sayılı dosyasında 09/02/2024 tarihli kapak hesabının iptaline, 3.404,00 TL'nin eklenerek yeniden dosya kapak hesabı düzenlenmesine karar verilmiş ve davacı tarafından bu hesaba göre ödeme yapılarak dosya infaz edilerek 10/05/2024 tarihinde kapanmış olup davacı tarafından eksiklik giderildiğinden İİK 24 gereği bedeli ödenen taşınırın mülkiyetinin davacıya ait olduğu ve davacı adına tescil edilmesi gerektiğinden davanın kabulüne karar verilerek aşağıdaki gibi hüküm kurulmuştur." gerekçeleriyle 1-Davanın KABULÜ ile, ... plakalı ... motor numaralı ... şase numaralı 2006 model ... marka ... model motorsikletin mülkiyetinin davacıya geçtiğinin TESPİTİ ile, tescil kaydının iptali ile davacı adına TESCİLİNE, karar verilmiştir. Karara karşı davalı tarafça istinaf kanun yoluna başvurulmuştur.Davalı vekili istinaf başvurusunda önceki iddialarını tekrarla birlikte özet olarak; arabuluculuk dava şartının gerçekleşmediğini, motor bedelinin davanın açıldığı tarihte ödenmemiş olduğunu, davacı şirketin haksız olarak düzenlediği faturaya dayalı başlattığı takibe karşı açtığı itirazın iptali dosyası İstanbul 12. Asliye Ticaret Mahkemesi'nin 2018/891 E.
 2019/327 K. sayılı itirazın iptali davası ile ile müvekkili şirket tarafından açılan motorsikletin iadesine yönelik açılan İstanbul 6. Asliye Ticaret Mahkemesinin 2018/698 Esas 2022/434 Karar sayılı dava dosyası ile birleştirilerek yargılama yapıldığını yargılama sonunda motor teslimine karar verildiğini, kararın infazı için davacı aleyhine Bakırköy ...
@@ -186,6 +202,8 @@ Arabuluculuk vekalet ücreti, karar tarihi itibariyle yürürlükte bulunan AAÜ
 İncelenen kararın usul ve esas yönünden hukuka uygun olduğu anlaşıldığından davacı vekili ve davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b,1. maddesi gereğince ayrı ayrı ESASTAN REDDİNE.
 
 ## Adana BAM 9. HD 2025/691 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139202100)
 
 Davalı vekili tarafından verilen cevap dilekçesi ile; davacı tarafın takibin başlangıç tarihinin üzerinden yaklaşık 5 yıl geçtikten sonra huzurda ikame edilen davayı açtığı, bu hususun davacının açıkça kötü niyetli olduğunu gösterdiği davacı ...'nin, davalı müvekkili şirketin eski ortakları ve çalışanları ile danışıklı hareket ettiği, davalı müvekkili şirket tarafından söz konusu hususlar ile ilgili olarak suç duyurusunda bulunulduğu, söz konusu dosyadaki şüphelilerden ...'ın davalı müvekkili şirketin eski mali müşaviri, ...'ın şirketin eski ortağı ve ...'ın da davalı müvekkili şirketin eski çalışanı olduğu, ...'in, ...'nın abisi olduğu, ...'in ise ...'nın kocası olduğu, söz konusu dosyadaki bir diğer şüpheli ise Av. ... olduğu, ...'in davaya konu icra dosyasında da davalı müvekkili şirketin azletmiş olduğu eski vekili olduğu, söz konusu icra ve dava dosyası nedeniyle Tarsus 1.Ağır Ceza Mahkemesi'nin 2021/48 E.
 

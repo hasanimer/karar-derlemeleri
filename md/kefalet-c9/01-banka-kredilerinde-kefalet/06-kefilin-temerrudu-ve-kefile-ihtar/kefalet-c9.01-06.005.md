@@ -39,6 +39,8 @@ Davalılar istinafında davalılardan ... ve ...’a temerrüt ihtarının tebli
 
 ## İstanbul BAM 44. HD 2026/486 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203812500)
+
 Bunların hiç ödenmediği veya eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren mahkeme tarafından verilecek bir haftalık kesin süre içinde tamamlanması, aksi hâlde başvurudan vazgeçmiş sayılacağı hususu başvurana yazılı olarak bildirilir. Verilen kesin süre içinde harç ve giderler tamamlanmadığı takdirde, mahkeme başvurunun yapılmamış sayılmasına karar verir. Bu karara karşı istinaf yoluna başvurulması hâlinde, 346 ncı maddenin ikinci fıkrası hükmü kıyas yoluyla uygulanır." düzenlemesi gereğince istinaf talebinden vazgeçmiş sayılmasına karar verilmiş olmasında bir isabetsizlik bulunmadığı, harçları yatırmayan davalı tarafın istinaf süresi içinde bu kez katılmalı istinaf talebinin HMK 348 maddesindeki şartlara uygun olmadığı ve reddi kararının yerinde olduğu anlaşıldığından davalılar vekilinin ek karara yönelik istinaf sebeplerinin yerinde olmadığı anlaşılmıştır.Davacı vekilinin istinaf başvurusunun değerlendirilmesinde;Dosya kapsamı, taraflar arasındaki finansal kiralama sözleşmesi, noter ihtarnamesi, icra takip dosyası ve bilirkişi raporları birlikte değerlendirildiğinde davacı tarafından Beşiktaş ...
 Noterliği’nin 10/10/2018 tarih ve ... yevmiye numaralı ihtarnamesi ile asıl borçlu davalı tarafa, finansal kiralama sözleşmesinden kaynaklanan borçların 60 gün içerisinde ödenmemesi halinde sözleşmenin feshedileceği ihtarında bulunulduğu, mahkemece bu ihtarın sözleşme hükümleri gereği geçerli olduğu kabul edilerek, tebliğ + 60 gün sonunda, 13.11.2018 tarihi itibarıyla temerrüdün gerçekleştiği kabulünün yerinde olduğu, davalı kefillerin sözleşmede müşterek borçlu ve müteselsil kefil sıfatıyla yer almaları ve sözleşmede 53. Maddesindeki düzenlemeye göre bildirilen adreslerin geçerli tebligat adresi olarak kabul edilmiş, ihtarnamelerin sözleşmede yazılı adreslere keşide edilmiş olması nedeniyle ihtarın tebliğ edilememiş olmasının temerrüdü ortadan kaldırmayacağı anlaşıldığından, temerrüdün asıl borçlu ile birlikte aynı tarihte kefiller yönünden de gerçekleştiği, bilirkişi raporlarında yapılan tespitlere göre;
 
@@ -49,6 +51,8 @@ Buna karşılık davalılar tarafından ileri sürülen borcun satışla tamamen
 18/12/2023 tarihli 2020/414 E. 2022/700 K. Sayılı ek karara yönelik istinaf başvurusunun HMK 353/1-b-1 maddesi gereğince reddine,Davacı vekilinin İstinaf başvurusunun kabulü ile HMK 353/1-b-2 maddesi gereğince kararın kaldırılmasına, yeniden esas hakkında DAVANIN KABULÜNE , Davalıların, İstanbul 1.
 
 ## Ankara BAM 21. HD 2026/443 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204344000)
 
 Davalılar vekili cevap dilekçesinde özetle; davacı yan tarafından dava konusu takibe dayanak gösterilen kredi sözleşmesinin dava dosyasına sunulmadığını, davalılardan ... ...'ın sözleşmeyi şirket yetkilisi mi yoksa kefil olarak mı imzaladığının ya da imzasının bulunup bulunmadığının incelenmediğini, davacının dava konusu ettiği alacağın likit olmadığını, davacı yanın vadesi gelmemiş borçlar için çok fahiş faiz oranları üzerinden icra takibi başlattığını, taraflar arasında imzalanan sözleşmede yer alan temerrüt maddesindeki hükümlerin mutlak butlanla batıl olduğunu ve yok hükmünde olduğunu bildirerek, davanın reddine, davalılar lehine %20'den az olmamak üzere kötüniyet tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -65,6 +69,8 @@ Temerrüt tarihi itibariyle davalı ve kefil yönünde sayın mahkemece ayrıma 
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2026/350 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198421900)
 
 Davalı cevap dilekçesi sunmamıştır.
 
@@ -83,6 +89,8 @@ Açıklanan nedenlerle; asıl ve birleşen davalarda davalı vekillerinin istina
 
 ## Ankara BAM 21. HD 2026/303 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201584700)
+
 Davalılar vekili cevap dilekçesinde özetle; alacağın tahsili için öncelikle rehne başvurulması gerektiğini, ilamsız takip yapılamayacağını, müvekkillerinin davacıya borcunun bulunamadığını, ihtarname içerir tebligatların usulsüz olduğunu belirterek davanın reddini, %20 oranında kötüniyet tazminatına hükmedilmesini istemiştir.
 
 …
@@ -96,6 +104,8 @@ istinaden davalı müteselsil kefil ...'ün davacı T. ...
 B)1-Davalı şirket vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2026/289 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199147300)
 
 Davacı vekili, dava dilekçesinde özetle; Davaya konu İstanbul Anadolu 22.İcra Müdürlüğü ...esas sayılı dosyasına ilişkin bir kısım hak ve alacakların dosyanın alacaklısı ... tarafından müvekkili şirkete temlik edildiğini, davacı müvekkili tarafından borçlular aleyhine İstanbul Anadolu 22. İcra Müdürlüğünün ...esas sayılı dosyası ile ilamsız icra takibi başlatıldığını, itiraz üzerine takibin durduğunu yapılan takibe davalı tarafından haksız ve kötü niyetli olarak itiraz edildiğini, bugüne kadar da herhangi bir ödeme yapılmadığını ileri sürülerek, itirazının iptali ile takibin devamına, % 20 oranından az olmamak kaydıyla icra inkâr tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -114,6 +124,8 @@ Bu durumda ödeme tablosunda yer alan faiz oranı uygulanacaktır. Akdî faiz or
 HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Ankara BAM 21. HD 2026/190 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197098900)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili banka ile dava dışı ... … Ltd. Şti. arasında imzalanan 09.09.2015 ve 10.03.2016 tarihli genel kredi sözleşmeleri uyarınca dava dışı şirkete kredi kullandırıldığını, davalılar ..., ... ve ...’ın müteselsil kefil konumunda olduklarını, sözleşmenin bankaya verdiği yetkiye istinaden kredi hesaplarının 06.02.2019 tarihinde kat edildiğini, 1.078.739,41 TL borç bakiyesi için keşide edilen 04.03.2019 tarihli noter ihtarının tüm borçlulara tebliğ edildiğini, alacağın tahsili için Ankara 20. İcra Müd.
 
@@ -149,6 +161,8 @@ tarihinden itibaren %35,10 oranında, 5.000,00 TL’sine 5464 sayılı Banka Kar
 
 ## Ankara BAM 21. HD 2026/153 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193997900)
+
 Mahkemece, itiraz eden borçluların ihtiyati haczin dayandığı sebepler açısından yaptıkları itirazların yerinde olmadığı, ileri sürülen itiraz sebeplerinin ancak açılacak bir davada yapılacak yargılama sırasında incelenerek karara bağlanmasının mümkün olduğu, ihtiyati haciz kararına yapılan itiraz sonucu açılan işbu itiraz duruşmasında incelenerek karara bağlanmasının mümkün olmadığı, ihtiyati haciz kararının yasal unsurları taşıyan genel kredi sözleşmesine ve ihtarnameye dayalı olarak verildiği, verilen karara yönelik olarak yapılan itirazların da İİK'nun 265. maddesi kapsamında bulunmadığı gerekçesiyle borçlular tarafından yapılan itirazların reddine karar verilmiştir.
 
 …
@@ -161,6 +175,8 @@ Mahkemenin 18/09/2025 tarihli 2025/482 D. İş Esas 2025/482 Karar sayılı ihti
 
 ## İstanbul BAM 43. HD 2025/1917 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190331400)
+
 Somut olayda, davacı banka tarafından gönderilen, Beşiktaş 3.
 Noterliğinin 12.06.2019 tarihli ... yevmiye numaralı ihtarnamesi gönderilerek borcun 1 gün ödenmesinin ihtar edildiği, davalı kefil ...'a gönderilen ihtarnamenin tanınmadığı ve yeni adresinin de tespit edilemediğinden iade edilmiş olması nedeniyle, kefil ...'un takip tarihinde temerrüde düştüğü, bankanın bildirdiği listede kısa vadeli kredilerden azami yıllık faiz oranı iskonto kredilerinde % 30 diğer kısa vadeli kredilerde % 30 olduğundan, davacının sözleşmeye göre bunun %100 fazlası olan % 60 temerrüt faizi talep edebileceği ancak davacı banka tarafından nakdi krediler için % 50 temerrüt faizi talep edildiğinden bu oran üzerinden yapılan hesaplamada, takip tarihi itibariyle davacı bankanın, sorumluluk garanti kapsamında ödemiş olduğu çek hesabından davalı asıl borçlu şirket yönünden 2.095,72 TL asıl alacak, 23,29 TL işlemiş faiz ve 1,16 TL gider vergisi, 997,05 TL noter masrafı olmak üzere toplam 3.117,22 TL alacağı bulunduğu, kefil ...'un 2.061,97 TL asıl alacak, 40,39 TL işlemiş faiz, 2,02 TL gider vergisi, 997,05 TL noter masrafı olmak üzere toplam 3.101,43 TL den sorumlu olduğu, iade edilmeyen 13 çek için toplam 26.390,00 TL'nin depo edilmesi gerektiği tespit edilmiş olup,
 bilirkişi raporu ve ek raporlarının denetime elverişli olması nedeniyle Mahkemece hükme esas alınarak davanın kısmen kabulüne karar verilmesinde bir isabetsizlik görülmemiştir.HMK'nın 355. Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılan istinaf incelemesi sonunda; ilk derece mahkemesi kararının usul ve esas yönünden hukuka uygun olduğu anlaşıldığından davacı vekilinin yerinde görülmeyen istinaf başvurusunun reddine dair aşağıdaki şekilde karar verilmiştir.
@@ -170,6 +186,8 @@ bilirkişi raporu ve ek raporlarının denetime elverişli olması nedeniyle Mah
 Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2025/1900 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188376300)
 
 Talep, İİK'nın 257 vd. maddeleri uyarınca verilen ihtiyati haciz kararına karşı İİK 265. maddesi gereğince yapılan itirazın reddine dair ek kararın istinafına ilişkindir.İlk derece mahkemesince ihtiyati hacze itirazın reddine karar verilmiş; itirazının reddine dair verilen ek karara karşı, ihtiyati hacze itiraz eden vekili tarafından, yasal süresi içinde istinaf kanun yoluna başvurulmuştur.İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülen istinaf başvuru nedenleriyle ve kamu düzenine aykırılık yönleriyle sınırlı olarak yapılmıştır.Talep eden banka ile kredi müşterisi .. AŞ şirketi arasında bankanın ...Şubesi ile gerçekleştirilen 08.05.2025 tarihli genel kredi sözleşmesine istinaden genel kredi sözleşmesinde müştereken ve müteselsilen kefil olarak bulunan itiraz eden şirket... AŞ şirketi ile birlikte diğer kefiller ve kredi borçlusu şirkete ...
 
@@ -185,6 +203,8 @@ HMK'nın 353/1.b.1 ve İİK'nın 265/son maddeleri uyarınca, ihtiyati hacze iti
 
 ## İstanbul BAM 43. HD 2025/1717 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184937300)
+
 …
 
 : Dava, genel kredi sözleşmesinden kaynaklanan kredi alacağının tahsili istemiyle başlatılan icra takibine vaki itirazın iptali davasıdır.İstinafa gelen uyuşmazlık temelde, genel kredi sözleşmesi kapsamında kullandırılan kredi nedeniyle kefillerin asıl borçlunun temerrütünün sonuçlarından sorumlu olup olmadıkları noktasındadır.Davacı banka ile davalı... Elektronik Sanayi Ve Ticaret Anonim Şirketi arasında 17/03/2014 tarihinde 340.000,00 TL limitli genel kredi sözleşmesi imzalanmış ve davalılar ... ... ve ... ... bu sözleşmeye 17/03/2014 tarihinde 425.000,00 TL limitle müteselsil kefil olmuştur.Davacı banka tarafından, kredi borçlusu ve kefillere çekilen Beyoğlu 41. Noterliğinin 08/01/2019 Tarih ve ... YN'lu ihtarnamesi ile hesabın kat edildiği; muaccel hale gelen kredi alacağının ödenmesi gerektiği ihtar edilmiştir.Davacı takip alacaklısı tarafından, davalı takip borçluları hakkında, İstanbul 9. İcra Müdürlüğünün ...
@@ -196,6 +216,8 @@ HD'nin 12/06/2019 Tarih ve 2018/3501 E. - 2019/3769 K. sayılı kararı ile Yarg
 Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/1684 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180286100)
 
 Ihlamur Cad. ...Çekmeköy/ İstanbul” adresine gönderilmiştir. Hal böyle iken, yerel Mahkemece gerekçeli kararda;“... tebligat adresine verilen şerhte bila tebliğ iade edildiği, bu sebeple davacı tarafça ihtiyati haciz dayanağı yapılan alacağın muaccel hale gelmediği, bu sebeple istemde İİK 257. Ve devamı md. Hükümlerinde ön görülen koşullar gerçekleşmediğinden …
 

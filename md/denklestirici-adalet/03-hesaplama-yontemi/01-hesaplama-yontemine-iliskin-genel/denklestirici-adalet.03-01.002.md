@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2007/8415 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839286500)
+
 Davacı, davalıya ait 170 parsel için 28.4.1987 tarihinde tapu tahsis belgesi verildiğini, 20.6.1996 tarihinde satışa çıkarıldığını, bedelini ödeyerek satın aldığını, tescil aşamasında hazineye ait olduğunun ortaya çıktığını ve bu kez hazineye 12 070 000 000 TL ödeyerek yeniden satın aldığını ileri sürerek bu bedelin davalıdan faizi ile tahsiline karar verilmesini istemiştir.
 
 Davalı, davacının ancak belediyeye ödediği bedeli isteyebileceğini savunarak davanın reddini dilemiştir, …
@@ -35,6 +37,8 @@ SONUÇ: Yukarıda 1.bentte açıklanan nedenlerden dolayı davacının diğer te
 
 ## İstanbul BAM 13. HD 2026/818 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207109000)
+
 Davacı müvekkil tarafından davalıya kargo taşımacılığı için verilen ürünler ve bedellerinin 2020 yılı ile 2023 yılları arasında yüksek enflasyonlar oranlarına maruz kalması sebebiyle fiyatların fahiş oranlarda yükseldiğini, davacı müvekkilin maddi kaybı çok fazla olduğundan müvekkil zararına denkleştirici adalet ilkesi gereğince güncelleme yapılması gerektiğini belirterek ilk derece mahkemesi kararının kaldırılarak davanın kabulüne karar verilmesini talep etmiştir.
 
 …
@@ -47,6 +51,8 @@ Davacı tarafın, zararın denkleştirici adalet ilkesi gereğince güncelleme y
 Davacı ve davalının istinaf başvurularının 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/761 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029342600)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 01/06/2021 tarih ve 2017/1263 Esas - 2021/701 Karar sayılı kararı ile; " Dava; Hukuki niteliği itibariyle, denkleştirme (portföy) tazminatına ilişkin bulunmaktadır. Mahkememiz 29/05/2018 tarihli duruşmasında dosyanın sigorta bilirkişisine verilerek , rapor alınmasına karar verilmiştir.
 
@@ -64,6 +70,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6
 
 ## İstanbul BAM 43. HD 2023/1341 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983387400)
+
 İstanbul Büyükşehir Belediye Başkanlığının müzekkere cevabında ; davalıların kullanmakta oldukları işletme için verilen tadilat izni dışına çıkıldığı, mevcut olan yapının ön kısmında (bahçede) kaçak olarak yapılan ilavelerin kaldırılması hususunda 13.02.2014 tarihinde tebligat yapıldığı, İstanbul 1. İdare Mahkemesinin 18.02.2014 tarih ve 2014/373 Esas sayılı yürütmenin durdurulması kararının ibraz edilmesi üzerine herhangi bir işlem yapılmadığı, akabinde 01.04.2014 tarih ve 2014/373 sayılı karar ile İdare Mahkemesince yürütmenin durdurulması isteminin reddine karar verildiği, işgallerin kaldırılması yönünde 26.06.2015 tarihinde yapılan tebligat süresinin bitiminde işgallerin kaldırılmaması üzerine 29.06.2015 tarihinde tahliye ve yıkım işleminin gerçekleştirildiği bildirilmiştir. Somut olayda davalıları işlettiği açık satış noktası sözleşmesine konu olan iş yerinin Büyükşehir Belediyesi tarafından yıkıldığı, dolayısıyla ortada bir ifa imkânsızlığı bulunduğu ancak imkansızlığın oluşmasında davalıların kusuru bulunduğu anlaşılmaktadır.
 Bu durumda davacı tarafça sözleşmenin feshedilmesi haklı olup , sözleşmenin süreceği inancıyla yapılan katkı payı ödemesinin, sözleşmeye aykırılık nedeniyle iade edilecek kısmının, sözleşmenin karşılıksız kalan süresi bakımından hesaplanması gerekir. Başka bir ifadeyle, sözleşme süresinden önce sona erdiğinden, davacının iade talep edebileceği tutarın kıstelyevm usulüne göre yani oranlama yapılarak hesaplanması gerekir. Çünkü davacı, sözleşmenin hayatta kaldığı dönemde istediği iktisadi menfaati elde etmiş; sözleşmenin bakiye süresi için elde edememiştir. Bu bakımdan, salt davalı tarafça haklı nedenle sözleşmenin feshine sebebiyet verilmiş olması, satış faaliyetlerini artırmak amacıyla verilen katkı payının tamamının iadesini gerektirmez. Bu durumda oranlama yapılması tarafların sözleşmeye yansıyan gerçek iradelerine uygun olacaktır. Bu uygulama, denkleştirici adalet prensibinin bir gereği olup, sözleşmenin bu ilke ışığında yorumlanması gerekir.
 
@@ -72,6 +80,8 @@ Bu durumda davacı tarafça sözleşmenin feshedilmesi haklı olup , sözleşmen
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2023/503 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876314400)
 
 16.000 TL / 5840 - 2.739 TL/gün ve kullanılmayan süre 3945 gün olduğundan, kullanılmayan süreye ilişkin bedelin, KDV dahil, 2.739 x 3945 — 10.805.35 TL olduğu, hesaplandığı, söz konusu süre için denkleştirici adalet sistemine (TEFE, Amerikan doları, Cumhuriyet altını,Banka mevduat faizi parametrelerine göre) hesaplama yapılmak istenilmiş ise de 22.03.2022 tarihten geri dönük 2014 yılına kadar olan veriler bilinemediğinden, bu hesaplamanın yapılamadığı, sebepsiz zenginleşmeden doğan borçtan kim ya da kimlerin sorumlu olduğu konusuna gelince; bayilik sözleşmesinin (davalı) bayi ... şirketi tarafından imzalandığı, “Garanti ve Taahhüt Edenler” başlığı altında (diğer davalı) ... ve (dava dışı)...'in imzasının olduğu, 10.06.2009 tarihli temlik edeni ... Gıda Sanayi Ticaret Limited Şirketi ile Temellük edeni ... Tic. A.Ş nin olduğu “Temlik Sözleşmesi” bulunduğu, Temlik sözleşmesinde gayri maddi hak bedeli nedeniyle doğmuş yükümlülüklerin de temellük edene devredildiği, bu kapsamda davalı -bayi (... şirketi) “Garanti ve Taahhüt Edenler” olan ... (davalı) ve ...
 (dava dışı), temellük eden-davalı ... şirketinden hangisi ya da hangilerinin sebepsiz zenginleşmeden doğan borçtan nasıl sorumlu olacakları, yine faturada yer alan “hibe” ibaresinin sebepsiz zenginleşmeden doğan alacağa olan etkisi konusunun borçlar hukuku alanında uzman olan bir bilirkişi tarafından çözümlenmesi gerektiği, bu kapsamda, sebepsiz zenginleşmeden doğan alacağın “denkleştirici adalet ilkesine” göre; enflasyon, tüketici eşya fiyat endeksi, altın ve döviz kurlarındaki artış, maaş artışları gibi ekonomik etkenlerin ortalamaları esas alınarak hesaplanması gerekip gerekmediği konusunun da borçlar hukukunda uzman olan bir bilirkişi tarafından çözümlenmesi gerektiği, davalılar vekilinin; bayilik sözleşmesinin altında imzaları yer alan ... ve ...'in imzalarının gerçek olmadığı, yine Temlik Sözleşmesinde ... şirketinin imzasının olmadığı konusundaki iddiası ile ilgili olarak imza uzmanı bir bilirkişi tarafından inceleme yapılması gerektiği belirtilmiştir.
@@ -84,6 +94,8 @@ Davacı vekili, 05.06.2015 tarihli bilirkişi raporuna karşı beyan dilekçesin
 KARAR: Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.a.6. maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İzmir BAM 17. HD 2023/33 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856117100)
 
 Davalı ... vekili cevap dilekçesinde özetle; davacı ile diğer davalı arasında akdedilen sözleşmenin TBK 26 ve Rekabetin Korunması Hakkındaki Kanun hükümlerine aykırı olduğundan geçersiz olup, geçersiz sözleşmeye dayalı olarak davalıdan alınan kefalet kaydının da hükümsüz olduğunun belirtildiğini, davacının sözleşmeye göre var olduğunu iddia ettiği alacağı zamanaşımına uğramış olduğunu, müvekkilinin ner ne kadar sözleşmede müşterek borçlu ve mütesilsil kefil sıfatı ile alınmış ve bu şekilde müvekkile imzası arttırılmış ise de müvekkilden alınan kafaletin geçersiz olduğunu, yerleşmiş Yargıtay içtihatları uyarınca kefilin kefalet limitinin açıkça belirli olması ve kefilin sorumlu olduğu miktarı açıkça yazması kefalet sözleşmesinin geçerli olabilmesi için aranan koşullar olduğunu açıklanan nedenlerle öncelikle davanın usulden reddine, sonrasında esastan reddi ile kötüniyet tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -101,6 +113,8 @@ Davacı taraf davalıların davaya konu sözleşmede kararlaştırılan yüküml
 Bu durumda oranlama yapılması, tarafların sözleşmeye yansıyan gerçek iradelerine uygun olacaktır. Bu uygulama, denkleştirici adalet prensibinin bir gereği olup, sözleşmenin bu ilke ışığında yorumlanması gerekir. Aksinin kabulü davacı yararına haksız kazanç oluşturacaktır. ( Yargıtay 11.Hukuk Dairesinin 2020/8117 esas 2022/1097 karar sayılı kararı aynı yöndedir.)
 
 ## İstanbul BAM 13. HD 2022/360 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739779200)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 06/02/2020 tarih ve 2014/358 Esas 2020/62 Karar sayılı Kararı ile; "Davalı ... Ltd.
 

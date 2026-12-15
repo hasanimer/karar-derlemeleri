@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2026/379 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197932400)
+
 Davacı vekili dava dilekçesinde özetle, 28.04.2016 tarihinde, davacının ... plakalı motorsiklet ile seyir sırasında plakasını alamadığı kırmızı renkli çekici (TIR) aracın çarpması neticesinde direksiyon hakimiyetini kaybederek soldaki bankete çarpması ve sürüklenmesi neticesinde yaralandığını, müvekkili davacının sakatlanması ile oluşan maddi zararının karşılanması amacıyla doğrudan ...
 
 …
@@ -33,6 +35,8 @@ Bu halde, kaza tespit tutanağındaki anlatımla, itiraza uğrayan bilirkişi ra
 1/İstanbul .... Asliye Ticaret Mahkemesi'nin .../11/2025 tarih, 2022/. Esas - 2025/... Karar sayılı kararına yönelik olarak davalı ... vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2026/342 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200791700)
 
 Belediyesinin yönetmeliklere aykırı şekilde tesis edilmiş bir yapıya izin vermesi sebebi ile %10 kusurlu olduğunun belirlemesine göre beilirkişi raporunda belirlenen ksuru oranları uyarınca davalı sigortalı ... A.Ş.'nin 104.662.-TL maddi tazminat ödemesine hükmetmiş, Mahkemece verilen karar 4 Hukuk Dairesi 2016/3217 Esas sayılı dosyasında incelemeden geçerek kararı ile onanmıştır.Bu hali ile raporlar arasında çelişki bulunduğu anlaşılmıştır. Eksik inceleme ile hükmün verilemez.Bu durumda mahkemece, raporlar arasındaki çelişkinin giderilmesi" gerektiği şeklinde bozma kararı verilmiştir.Bozma sonrası bozmaya uyularak yeniden yapılan yargılamada Çerkezköy 1. Asliye Hukuk Mahkemesi'nin 11.07.2023 tarih 2021/42 E., 2023/281 K.
 Sayılı ilamı ile "...Dosyada mevcut raporlar arasındaki çelişkinin giderilmesi için alınan 13.04.2023 tarihli bilirkişi heyeti raporuna göre yangının ...Market’in çatı arasında başladığı, yangının alışveriş merkezinin ana dağıtım panosu ile ...Market içindeki pano arasına tesis edilmiş olan ve ...Market’in çatısından geçen kablolardan başladığı, kabloların dayanabileceği akım değerinden daha fazla aşırı yüklenmesi sebebiyle oluşan aşırı ısıdan dolayı önce yoğun duman çıkışı ve akabinde yangının başladığı, yangına sebep olan kabloların aşırı yüklenmesinden dolayı bu hususta gerekli dikkat ve özeni göstermeyen ...Market’in olayın meydana gelmesinde %30 oranında kusurlu olduğu, yangına sebep olan kabloları aşırı akım ve kısa devreye karşı koruması gereken alışveriş merkezinin ana dağıtım panosundaki ... sigorta, termik-manyetik şalter vb. koruma elemanlarının yeterli korumayı yapmamış olması sebebiyle, çatıda bölümler arasında olması gereken yangın duvarlarının olmaması, yangın güvenlik sistemlerinin yaptırılmasının gerekli olduğu yapılarda, bina standartlara uygun yaptırılmamış ise, yapı sahibinin sorumlu olması gerektiğinden ve yangının gelişerek büyümesinde binanın mimari ve teknik
@@ -46,6 +50,8 @@ Asliye Hukuk Mahkemesinin 2014/758 Esas sayılı dosyasında davacının sigorta
 binde 68.31 oranında nisbi harç alınacağı",1/e maddesinde "(değişik:5235/m. 52) yukarıdaki nisbetlerin Bölge Adliye Mahkemeleri, Bölge İdare Mahkemeleri, Danıştay ve Yargıtay'ın tasdik veya işin esasını hüküm altına aldığı kararları içinde aynen uygulanacağı" belirtilmektedir.Yargıtay 11. Hukuk Dairesi'nin 27.12.2021 tarih ve 2021/9035 E. 2021/7367 K. sayılı ilamında da ''... Bölge Adliye Mahkemesi'nce verilen karara yönelik olarak yapılan temyiz başvurusu üzerine HMK'nin 344 maddesi uyarınca, Bölge Adliye Mahkemesince davalı vekiline usulüne uygun şekilde tebliğ edilen muhtıra kapsamında 1 haftalık kesin süre içerisinde gerekli harç ve giderlerin yatırılmadığı gerekçesiyle Bölge Adliye Mahkemesince HMK'nin 366/1 maddesi yollamasıyla aynı Kanun'un 344/1 maddesi uyarınca davacının temyiz başvurusunun yapılmamış sayılmasına ilişkin olarak verilen 05/11/2021 tarihli ek kararda hukuk kurallarına aykırı bir yön olmadığı gibi HMK'nin 369/1. ve 371. maddelerinin uygulanmasını gerektirici nedenlerin de bulunmamasına göre usul ve yasaya uygun Bölge Adliye Mahkemesi 05/11/2021 tarihli ek kararının onanmasına'' dair karar verildiği nazara alındığında; nisbi değere tabi bulunan davalarda …
 
 ## İstanbul BAM 17. HD 2026/164 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192528900)
 
 Davalı vekili cevap dilekçesinde özetle; davanın görevli mahkemede açılmadığını, davacının icra takip talebinde TL cinsinden talepte bulunduğunu, fazlasını talep edemeyeceğini, baz istasyonunun kurulumunun, bakımının ve onarımının üçüncü kişilerle yapılan anlaşmalar gereğince üçüncü kişilere devredildiğini, müvekkilinin olayda kusurunun bulunmaması nedeniyle haksız fiil sorumluluğunun şartlarının gerçekleşmediğini, kabul anlamına gelmemek kaydıyla bina sahibi şirket ile davacı sigortalısının da yangının meydana gelmesinde ağır kusurlu olduğunu, bu hususun tazminatta indirim sebebi olduğunu, zarara konu tazminat tutarlarının faturalarla tevsik edilmediğini, zarar tutarı yabancı para cinsinden olduğundan dava değerinin dava tarihindeki kur üzerinden tespit edilmesinin davacı şirketle sigortalısı arasındaki poliçeye aykırı olduğunu, icra inkar tazminatının şartlarının oluşmadığını belirterek davanın öncelikle görev nedeniyle reddini, aksi halde husumetten reddini, bunun da kabul görmemesi durumunda davanın esastan reddi ile davacı aleyhine kötüniyet tazminatına hükmedilmesini savunmuştur.
 
@@ -68,6 +74,8 @@ ile dosyadaki raporlar arasında çelişkiler oluşması halinde gerektiğinde b
 
 ## İstanbul BAM 3. HD 2026/157 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189618900)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili şirket adına kayıtlı ... plakalı ... marka 3.20 ...
 
 …
@@ -76,6 +84,8 @@ San. ve Tic.Ltd.Şti. servisin %100 asli ve tek kusurlu olduğu görüşünün b
 istenildiği görülmekle, aracın bozulması nedeniyle uğranıldığı ileri sürülen manevi tazminat iddiası açısından davada bu olay sebebiyle davacının kişilik haklarının ihlal edildiği düşünülemez.Somut olaydaki iddia yönünden manevi tazminat takdiri yönünden gerekli yasal koşullar oluşmadığı gözardı edilerek manevi tazminata hükmedilmesi usul ve hukuka aykırı bulunmuştur.Bu nedenle davalının istinaf talebinin kabulü ile karar HMK 353/1a-6.madde gereği kaldırılarak,belirtilen hususlarda yargılamaya devam edilerek karar verilmesi için dosyanın mahkemesine geri gönderilmesi gerekmiştir.
 
 ## Kayseri BAM 6. HD 2026/27 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187226900)
 
 Rapor incelendiğinde görülecektir ki Sayın bilirkişinin kendi kanaati ile dosyadaki bir kısım delilleri inceleme konusu edip bir kısım delilleri inceleme konusu etmeksizin rapor düzenlediği görülecektir. bilirkişinin dosya içerisinde mevcut ... tarihli 10 sayfadan ibaret heyet raporunu incelemeli rapordan neden ayrıldığını kanaatinde belirtmelidir. açıklamasız ve bu durumun sebebi dahi belirtilmeden rapor düzenlenmiştir. 23.05.2023 tarihli tek kişilik bilirkişi raporunda kandaki alkol miktarını 0,97 tespit etmiştir. 02.11.2023 tarihli ek raporda kandaki rapor miktarının azalması göz önüne alınarak 0,66 promil olarak hesaplanmıştır. 11.04.2022 tarihli heyet raporunda ayrıntılı şekilde bu miktardaki promil alkolün etkisi, bazı insanlarda bulgu bile vermeyeceği, dolayısı ile kazanın salt alkolün etkisi altında meydana geldiğinin kabul görmeyeceği belirtilmiştir. Dosya içerisinde bir çok bilirkişi raporu bulunmakta ve hepsi ayrı ayrı farklı ve çelişkili görüş bildirmektedir. Raporlar arasında açık çelişkiler mevcuttur.
 Dosyada bulunan raporlar arasındaki fahiş çelişkinin giderilmesi için dosyanın Adli Tıp Genel Kurulun tarafından giderilmesi gerekmektedir. bilirkişi dosyada mevcut tüm delilleri incelemekle yükümlüdür. Öncelikle yerel mahkemenin kararına dayanak yaptığı raporun eksik belgeler ışığında hazırlandığını belirtmek isteriz. Zira kazayla ilgili belgeler sadece kaza raporu ve alkol raporundan ibaret değildir. Ayrıca davamıza bağlı Develi Asliye Ceza Mahkemesinin 2021/53 esas sayılı ceza dosyasında tarafların ifadeleri mevcuttur. Tarafların ifadeleri kazanın sebebinin uzun fardan kaynaklı olduğunu açıkça göstermektedir. Bu durumu dosyamız ile birleştirilen davaya cevap dilekçemizde de belirtmiştik. Bu durumda mahkemece raporlar arasındaki çelişkiyi gidermek için konusunda uzman bilirkişi veya bilirkişi kurulundan rapor alınarak tüm deliller birlikte değerlendirilmek sureti ile uygun sonuç dairesinde bir karar verilmesi gerekirken eksik incelemeye dayalı yazılı şekilde hüküm kurulmasında isabet görülmemiştir...) YHGK E: 2010/19-27 K: 2010/50 T: 03.02.2010.
@@ -89,6 +99,8 @@ Dolayısıyla yerel mahkeme tarafından bu hususa ilişkin çelişki giderilmede
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 05/02/2025 tarih ve 2022/1063 E - 2025/118 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı ... vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2025/2170 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185563700)
 
 Davalılar süresinde cevap dilekçesi sunmamıştır.
 
@@ -112,6 +124,8 @@ Davacı vekili, davalı ...Ş vekili, davalı ... San. ve Tic. Ltd. Şti. vekili
 
 ## İstanbul BAM 9. HD 2025/1996 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180739100)
+
 Davacı vekili dava dilekçesinde özetle; 01.11.2018 tarihinde davalı ... ... Loj. Hiz.
 
 …
@@ -130,6 +144,8 @@ Bu durumda HMK'nın 281. maddesi çerçevesinde hasar raporunda ki hesaplama yö
 Davacı vekili ile davalı ... ... Loj. Hiz. Depolama ve Gümrükleme San. ve Tic. A.Ş. vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2025/1955 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183450300)
 
 Davacı vekili dava dilekçesinde özetle; 04/03/2021 tarihinde sürücü ...’ın sevk ve idaresindeki ... plakalı araç ile şerit ihlali yaparak karşı istikamette seyir halinde olan ...’ın sevk ve idaresindeki ...plakalı araçla çarpışması sonucunda çift taraflı, yaralanmalı trafik kazası meydana geldiği, davacının ...plakalı araçta yolcu olarak bulunduğunu, kazaya asli ve tam kusurla sebebiyet veren sürücünün aracının ZMMS kapsamında sigortası olmadığı için ...
 
@@ -156,6 +172,8 @@ Dava, menfi tespit talebine ilişkindir.
 Dosyanın incelenmesinde davaya konu edilen kambiyo senedindeki kefil kısmında atılı bulunan imzanın . .. el ürünü olup olmadığının tespiti anlamında.... . Laboratuvar Amirliğinde .. tarihli alınan raporda davacıya atfen atılı bulunan imzaların "Kuvvetle muhtemel olarak" davacı . .. ait olduğunun belirtildiği, .. Kurumu Başkanlığı'nın .. tarihli imza incelemesi raporunda ise imzanın . .. "El ürünü olmadığı"nın belirtildiği anlaşılmıştır. Mahkemece ..Kurumu Raporu esas alınarak davanın kabulüne karar verilmiş ise de, karar isabetli olmamıştır. Zira raporlar arasında çelişki mevcut olup, bu çelişki giderilmeden karar verilemez. Bu sebeple . . Bölümünde görevli öğretim üyelerinden oluşacak üçlü bilirkişi heyetinden rapor alınarak çelişki giderilip oluşacak sonuç dairesinde karar verilmesi gerekmektedir.
 
 ## İstanbul BAM 8. HD 2025/1764 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179021600)
 
 Davacı vekili dava dilekçesi ile; müvekkilinin, 17.03.2015 tarihinde karşıya geçmeye çalıştığı sırada, davalı ...'un sevk ve idaresindeki ... plaka sayılı araç ile seyir halinde iken ters istikamete girmek suretiyle çarpması neticesinde yaralandığını, ceza yargılaması sırasında alınan bilirkişi raporu ile müvekkilinin kazanın meydana gelmesinde kusursuz olduğunun tespit edildiğini, müvekkilinin ayağının iyileşme olanağının bulunmadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 1.000,00-TL maddi tazminatın olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiş, yargılama aşamasında sunduğu 01.11.2021 tarihli dilekçe ile, müvekkilinin geçici iş göremezliği için 5.316,21-TL, sürekli iş göremezliği için 80.507,78-TL, tedavi gideri için 1.418,21-TL olmak üzere toplam 87.242,20-TL'nin olay tarihinden itibaren işleyecek yasal faizi ile davalılardan ortaklaşa ve zincirleme olarak tahsiline karar verilmesini talep etmiştir.Davalı ... şirketi vekili cevap dilekçesi ile, davanın reddini savunmuştur.Davalı ... vekili cevap dilekçesi ile, davanın reddini savunmuştur.
 

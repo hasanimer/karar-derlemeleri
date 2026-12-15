@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2020/4368 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/621499600)
+
 Davacı vekili, davalının, davacı kooperatifin eski üyesi olduğunu, istifadan önce ... 7. blok, 9 nolu bağımsız bölümün ferdîleştirme suretiyle davalıya verildiğini, istifa eden üyenin aldığı daireyi geri vermesi gerektiğini ileri sürerek söz konusu taşınmazın tapu kaydının iptali ile müvekkili adına tescilini ve müdahalenin men’ini talep etmiştir.
 
 Davalı vekili, kooperatif genel kurul kararında kesin hesap komisyonunca belirlenen daire başına düşen bakiye bedeli ödeyen üyelerin dairesini alarak üyelikten çıkarabilmesine karar verildiğini, müvekkilinin borcu kalmadığını savunarak davanın reddini istemiştir.
@@ -34,6 +36,8 @@ Hukuk Dairesince davalının istifasına dayanak yaptığı genel kurul kararın
 SONUÇ: Yukarıda açıklanan nedenlerle Ankara Bölge Adliye Mahkemesi 23. Hukuk Dairesi kararına ilişkin davacı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 23. HD 2020/3921 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617705300)
 
 Davacı vekili; davalının müvekkili kooperatifin eski ortağı olduğunu ve 25.06.2014 tarihinde Kayseri 2. Noterliğinin 7590 yevmiye numaralı ihtarı ile istifa ederek ortaklıktan ayrıldığını, davalının üyelikten istifasından önce kooperatife yatırdığı ve tapusu da kooperatife ait olan 1 blok 23 no.lu dairenin bağımsız bölümde kayıtlı dairenin tapusunun ferdileştirme sureti ile davalıya verildiğini ve taşınmazın halen davalının tasarruf ve faydalanması altında olduğunu, davalının istifa ederek üyelikten ayrılmasına rağmen kooperatif tarafından verilen daireyi tahliye etmediğini ileri sürerek davalı adına kayıtlı bağımsız bölümün tapu kaydının iptali ile müvekkili adına tesciline karar verilmesini talep ve dava etmiştir.
 
@@ -49,6 +53,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Ankara Bölge Adliye Mahkemesi 23. Huku
 
 ## Yargıtay 23. HD 2020/3658 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617187400)
+
 Ankara Bölge Adliye Mahkemesi 23. Hukuk Dairesince kooperatifin teslim tarihi konusunda bir taahhüdünün bulunmadığı, davacıya genel kurul kararlarına dayanmadan gönderilen yazıların bağlayıcı olmadığı, aynı durumda olan ortaklar arasında nisbi eşitliğin sağlandığı gerekçe gösterilerek davanın reddine karar verilmiştir. Bölge Adliye Mahkemesi'nin eşitliğe ilişkin tesbitleri dışındaki tesbitlerinde isabet bulunmaktadır. Ancak kooperatifin tüm ortaklarına eşit davranması Kooperatifler Kanunu'nun 23. maddesinin bir gereğidir. Kooperatif tarafından yapılacak inşaatların farklı parsellerde bulunması bu eşitliğin bozulmasına gerekçe olamaz, nisbi eşitliğin de somut olayda uygulanması mümkün değildir.
 
 …
@@ -56,6 +62,8 @@ Ankara Bölge Adliye Mahkemesi 23. Hukuk Dairesince kooperatifin teslim tarihi k
 SONUÇ: Yukarıda açıklanan nedenlerle Ankara Bölge Adliye Mahkemesi 23. Hukuk Dairesinin ilk derece mahkemesince verilen kararın kaldırılarak yeniden esas hakkında verdiği karar usul ve yasaya aykırı görüldüğünden BOZULMASINA …
 
 ## Yargıtay 23. HD 2020/3290 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/616060500)
 
 Davacı vekili, davacı kooperatifin 28.04.2007 tarihli genel kurulunda 9 numaralı gündem maddesi ile karara bağlanan koşul ve yetkinin bilinçli şekilde dışına çıkılarak, davacıya ait iken ve o dönemde idare binası olarak kullanılan, C-28 Blok no'lu binanın tamamının o dönemdeki yönetim ve denetim kurulu üyelerinin toplam 19 kişi olarak kendi adlarına kurup yönettikleri davalı kooperatife bedelsiz şekilde devredilmesi halinin tahsis amacına ve sebebine açıkça aykırı olduğunu ileri sürerek, bahsi geçen taşınmazın yolsuz şekilde oluşturulan tapu kaydının iptali ile davacı adına tescilini talep ve dava etmiştir.
 
@@ -70,6 +78,8 @@ Somut olayda, davacı kooperatifin 28.04.2007 tarihli genel kurulunun 9. gündem
 SONUÇ: Yukarıda açıklanan nedenlerle İstanbul 18. Asliye Ticaret Mahkemesi kararı ile bu karara karşı yapılan istinaf başvurusunun reddine ilişkin İstanbul Bölge Adliye Mahkemesi 17. Hukuk Dairesi kararı usul ve yasaya aykırı görüldüğünden BOZULMASINA …
 
 ## Yargıtay 23. HD 2020/2234 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/590762700)
 
 Davacılar vekili davalı kooperatifin üyesi olduklarını, kooperatif genel kurulunda alınan karar gereği üyelere 2. sıra hakkının tanınmasına karar verildiğini, müvekkillerine sıra geldiğinde yeni bir karar alınıp bu hakkın kullanılmasına engel olunduğunu, haksız genel kurulu kararının iptali için başvurulan mahkemede davanın kabulüne karar verildiğini, müvekkillerinin 2. sıra hakkının kullandırılmaması nedeniyle kazanç kaybı oluştuğunu bu durumdan yönetim kurulu üyelerininde sorumlu olduğunu ileri sürerek, her bir müvekkil için 7.000,00 TL’nin 4.000,00 TL’sinin Temmuz 2008’den, 3.000,00 TL’nin ise 1998 yılından bu yana ve ait olduğu dönemlere ilişkin faiziyle birlikte olmak üzere toplam 70.000,00 TL’nin davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
 
@@ -86,6 +96,8 @@ Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre; yön
 SONUÇ: Yukarıdaki bentlerda açıklanan nedenlerle davalı S.S. .... Silifke kooperatif vekilinin temyiz itirazlarının kabulü ile hükmün (1) numaralı bentte açıklanan nedenlerle, davalı kooperatif yararına, (2) numaralı bentte açıklanan nedenlerle, davalılar ... ve ... vekili, davalılar ..., ..., ..., davalı ... vekili, davalı ... vekili, davalı ... yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2020/1808 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579855600)
 
 Davacılar vekili, müvekkillerinin 22.03.2003 tarihli genel kurulda alınan kararlar gereği, kura dışı bırakılanlardan ev almak suretiyle üye kaydedildiklerini, inşaatı tamamlayarak oturmaya başladıklarını, üye oldukları tarihten bu yana diğer üyeler ile birlikte eşit şekilde aidat vs. tüm yükümlülüklerini yerine getirdiklerini, genel kurullara katılarak oy kullandıklarını, kooperatifin 21.03.2015 tarihinde yapılan genel kurul toplantısında alınan kararların eşitlik ilkesine ve iyiniyet kurallarına aykırı olduğunu ileri sürerek, iptalini talep ve dava etmiştir.
 
@@ -105,6 +117,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacılar vekili
 
 ## Yargıtay 23. HD 2019/5329 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/554777800)
+
 Davacılar vekili, davalı kooperatifin ... 1 Sitesi A-B-C bloklarındaki bağımsız bölümleri konut maliyetleri ortaklar tarafından karşılanarak götürü usulde ihale edilmek suretiyle tamamladığı, bu konutlarda 2008 yılından itibaren ikamet eden müvekkilleri de dahil 24 ortağın tüm borçlarını ödemiş olmasına rağmen 29.05.2011 tarihli genel kurulda 24 dairenin maliyet bedellerinin görüşülmesi konusunun gündeme getirilerek itirazlara rağmen oy çokluğuyla bu konuda yönetim kuruluna yetki verildiğini, 22.06.2014 tarihli genel kurulda da 7 no.lu karar ile yeni maliyet bedelleri belirleninceye kadar aidat bedellerinin ödenmesinin hüküm altına alındığını ileri sürerek davalı kooperatifin hukuka aykırı 22.06.2014 tarihli 7 no.lu genel kurul kararının sadece ... 1 Sitesi ortakları yönünden iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, ... 1 sitesinin ortaklarının 2008 yılında teslim aldıkları konutlarla ilgili yükümlülüklerini yerine getirdikleri, tüm borçlarını ödedikleri iddiasının gerçeğe aykırı olduğunu, alınan kararda hukuksuzluk olmadığını savunarak davanın reddini istemiştir.
@@ -122,6 +136,8 @@ Kooperatifler aidat toplayarak inşaatlarını yapar ve amaçlarını gerçekle�
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2019/5307 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/574148900)
 
 Davacı vekili, kooperatif yönetim kurulunca müvekkiline kur'a sonucu düşen daireye 7.200,00 TL tutarında şerefiye farkı belirlendiğini, anasözleşmesinde ve genel kurul kararlarında yer almamasına rağmen yönetim kurulunca şerefiye farkının sitenin çevre düzenlenmesinde harcanmasına karar verildiğini ileri sürerek, şerefiye farkından kaynaklanan alacağın faiziyle birlikte tahsilini talep ve dava etmiştir.
 
@@ -145,6 +161,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacının temyiz itirazlarının kab
 
 ## Yargıtay 23. HD 2019/934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/495783900)
+
 Davacı vekili, müvekkili kooperatifin üyesi olan davalının geçmiş dönemlere ait birikmiş toplam 82.640,54 TL aidat ve gecikme faizi borcunu ödememesi üzerine başlatılan icra takibine davalı tarafından haksız ve kötü niyetli itiraz edildiğini ileri sürerek itirazın iptali ile %20 icra inkar tazminatının davalıdan tahsilini talep ve dava etmiştir.
 
 Davalı vekili, takip ve dava konusu alacağın zaman aşımına uğradığını, müvekkilinin hiçbir belediye hizmetinden ve altyapı hizmetinden istifade edemediğini, müvekkilinin davacı kooperatif ile akdetmiş bulunduğu sözleşme gereği tüm yükümlülüklerini ifa ettiği, bu anlamda kooperatifle esasen ilişiğinin kalmadığını savunarak davanın reddini, %20 kötü niyet tazminatının davacıdan tahsilini istemiştir.
@@ -157,6 +175,8 @@ Zamanaşımının durduran haller, TBK'nın 153. maddesinde, kesen haller TBK'n�
 Ancak, borçlunun açıkça, alacaklıyı aldatma veya korkutma ile dava açmaktan alıkoyması yahut borçlunun alacaklıyı oyalaması veya ifaya dair güven uyandırması gibi hallerde borçlunun zamanaşımını ileri sürmesi bir hakkın kullanılmasının sınırı olan dürüstlük kuralına (MK'nın m.2) aykırılık meydana getirebilir. Zamanaşımının ileri sürülmesi bir hakkın kötüye kullanımı mahiyetinde ise hakim bu hususu re’sen dikkate alır.
 
 ## Yargıtay 23. HD 2019/637 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/481310800)
 
 Davacı vekili, müvekkilinin üyesi bulunduğu davalı kooperatiften satın aldığı 4 adet dairenin, taahhüt edilen sürede teslim edilmediğini, bu nedenle dairelerin kiraya verilemediğini ve gelir kaybı oluştuğunu ileri sürerek toplam 156.000,00 TL tutarındaki zararının, ihtarnamenin tebliğ tarihi olan 30.11.2012 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
 
@@ -174,6 +194,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin 
 
 ## Yargıtay 23. HD 2018/5818 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/467931200)
+
 Davacı vekili, müvekkilinin davalı kooperatifin üyesi olduğunu, kur’ada müvekkiline isabet etmiş bulunan bağımsız bölümün müvekkili adına tescil edilmemesi üzerine, tapu ve iptal ve tescil davası açtıklarını, bu dava devam ederken ve hakkındaki ihraç kararı henüz kesinleşmeden, müvekkilinin yerine diğer davalı ...’ın üye olarak kabul edildiğini ve bağımsız bölümün adı geçene tahsis yoluyla devredildiğini, daha sonra müvekkili hakkında alınan ihraç kararının ilgili mahkemece iptal edildiği, davalı ...’ın iyiniyetli olmadığını ileri sürerek söz konusu bağımsız bölümün tapusunun iptali ile müvekkili adına tescilini talep ve dava etmiştir.
 
 Davalı kooperatif vekili, parasal yükümlülüklerini yerine getirmeyen davacının ihracından sonra diğer davalının üye olarak alındığını, davacının talebinin haksız olduğunu savunarak davanın reddini istemiştir.
@@ -189,6 +211,8 @@ Bu durumda, davalı kooperatif hakkında açılan davanın, açıklanan bu neden
 SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle davacı vekilinin diğer temyiz itirazlarının reddine, (...) numaralı bentte açıklanan nedenlerle, diğer temyiz itirazlarının kabulü ile kararın gerekçesi değiştirilerek ve ''HÜKÜM'' bölümünün ... no’lu bendinde yer alan “HMK'nın 119/...-(i) ve 115/... maddesi gereği kesin hükme ilişkin dava şartı yokluğu nedeniyle USULDEN” ibaresinin çıkarılmasına, hükmün bu şekilde DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 23. HD 2018/4342 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/442302600)
 
 Davacı vekili, davacının davalı kooperatifin ortağı olduğunu, yapılan 21.06.2014 tarihli genel kurul toplantısında alınan 19 ve 20 no'lu kararların kanun hükümlerine, anasözleşmeye, eşitlik ilkesine ve iyiniyet kurallarına aykırı olduğunu ileri sürerek 21.06.2014 tarihli genel kurulun 19 ve 20 no'lu gündem maddeleriyle alınan kararların iptalini talep ve dava etmiştir.
 
@@ -210,6 +234,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2018/396 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409728900)
+
 Davacı vekili, müvekkilinin davalı kooperatifin üyesi olduğunu, üye aidatlarını ödediğini, çekilen kurada dairesinin belli olduğunu ve kendisine teslim edildiğini ve yıllardır bu dairede oturduğunu, sonradan üye yapıldığını sandığı ...'e üye yapılmak suretiyle tapunun verildiğini, bu şahsın da 15.02.2011 tarihinde diğer davalı ...'na tapu devri yapıldığını ve bu devir işlemi sonrasında davacıya gönderilen ihtarname ile haksız olarak tahliyesinin talep edildiğini ileri sürerek, müvekkiline ait dairenin devrine ilişkin işlemin iptalini talep ve dava etmiştir.
 
 Davalı ... vekili, müvekkilinin dava konusu daireyi ... isimli şahıstan satın aldığını, muvazaalı bir işlem olmadığını, müvekkilinin kooperatifle herhangi bir ilişkisinin bulunmadığını, daireyi bedelini ödeyerek satın aldığını savunarak, davanın reddini istemiştir.
@@ -225,6 +251,8 @@ Bununla beraber mahkemece davacının ödemelerinin tam olmadığından bahisle 
 SONUÇ:Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2017/1901 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/351817700)
 
 Davacı vekili, davalının müvekkili Kooperatifin üyesi olduğunu, üyelik yükümlülüklerini yerine getirmemesi nedeniyle hakkında icra takibi başlattıklarını, davalının takibe itiraz ettiğini, itirazın yersiz olduğunu ileri sürerek, itirazın iptalini ve icra inkâr tazminatına hükmedilmesini talep ve dava etmiştir.
 

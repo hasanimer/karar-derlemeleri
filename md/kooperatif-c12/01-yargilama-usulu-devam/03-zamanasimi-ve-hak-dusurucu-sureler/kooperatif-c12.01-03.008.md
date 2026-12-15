@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2025/832 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155820300)
+
 Sırada ... üye numarası ile, ...'un 2874.sırada ... üye numarası ile, ...'nun 2845. sırada ... üye numarası ile kayıtlı olduğunun tespit edilmesi karşısında bu davacıların davalı kooperatifin ortağı olduğu anlaşılmakla asıl ve birleşen davada tüm davacıların kooperatif ortağı olduğu, üyelik hak ve sıfatına bağlı olarak tüm (asıl ve birleşen) davacıların her biri yönünden genel kurul kararlarının iptali ile geçersizliğinin tespitine yönelik huzurdaki davayı açma yetkilerinin bulunduğu anlaşılmıştır.Kooperatifler Kanunu'nun 53. maddesine göre, dava açmaya yetkili olan kişilerin iptal davasını, toplantıyı izleyen günden başlamak üzere bir ay içerisinde açmaları gerekir. Bu süre hak düşürücü süre olup bu sürenin geçmesinden sonra dava açma hakkı düşecektir.
 
 Ana davada; davalı kooperatifin davaya konu 31.03.2018 tarihinde yapılan 2016-2017 hesap yılı olağan genel kurulunda alınan kararlara karşı iptal davasının, harç makbuzuna göre 20.04.2018 tarihinde açıldığı dikkate alındığında kooperatif ortağı bulunan davacıların olağan genel kurulun iptal edilebilir nitelikteki kararları yönünden iptal davasını yasanın öngördüğü şekilde toplantıyı izleyen bir aylık hak düşürücü süre içinde açtıkları anlaşılmıştır.Birleşen davada; davalı kooperatifin davaya konu 31.03.2018 tarihinde yapılan 2016-2017 hesap yılı olağan genel kurulunda alınan kararlara karşın iptal davasının, harç makbuzuna göre 26.04.2018 tarihinde açılmış olduğu dikkate alındığında kooperatif ortağı bulunan davacıların olağan genel kurulun iptal edilebilir nitelikteki kararları yönünden iptali davasını yasanın öngördüğü şekilde toplantıyı izleyen bir aylık hak düşürücü süre içinde açtıkları anlaşılmıştır.İptali kabil kararlar yönünden bir aylık hak düşürücü süre ile toplantıya katılıp, karara muhalif kalma şartının varlığı aranması gerekirken, mutlak butlanla batıl olan kararlar yönünden ise alınan kararlar baştan beri yok hükmünde olacağından hak düşürücü süre ile toplantıya
@@ -36,6 +38,8 @@ süre içinde açılmış bulunduğu, 2018/416 E. Sayılı dava dosyasındaki da
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-Taraf vekillerinin istinaf başvurularının yukarıda belirtilen nedenlerle KISMEN KABULÜ ile, Bakırköy 5. Asliye Ticaret Mahkemesinin 2018/416 Esas, 2021/329 Karar sayılı ve 22/04/2021 tarihli kararının HMK 353/1b-2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2025/789 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161166500)
 
 Alınan bu kararlar bilanço açığını kapatmaya yönelik olmadığından, ek ödeme yükleme mahiyetinde değildir ve nitelikli çoğunluk ile karar alınmasına gerek bulunmamaktadır. (Yargıtay 11. Hukuk Dairesi 18/01/1993 tarih, 5638/118, Yargıtay 11. Hukuk Dairesi 27/02/1996 tarih, 8241/1198). Ancak 1163 sayılı Kooperatifler Kanunu'nun 42. maddesinde genel kurulun devir ve terk edemeyeceği yetkileri; "1.Anasözleşmeyi değiştirmek, 2.Yönetim Kurulu ve Denetçiler Kurulu üyeleriyle gerektiğinde tasfiye kurulunu seçmek, 3.İşletme hesabiyle bilanço ve gerektiğinde gelir gider farkının bölüşülmesi hakkında karar almak, 4.Yönetim ve denetçiler kurullarını ibra etmek, 5.Kanun veya anasözleşme ile Genel Kurula tanınmış olan konular hakkında karar vermek, 6.Gayrimenkul alımında ve satımında takip edilecek usul ile alınacak gayrimenkulün niteliğini, yerine ve azami fiyatını, satılacak gayrimenkulün asgari fiyatını belirlemek, 7.İmalat ve inşaat işlerinin yaptırılma yöntemini belirlemek, 8 Yapı kooperatiflerinde; kooperatifin ortak sayısı ile yapılacak konut veya işyeri sayısını tesbit etmek" olarak sayılmıştır.
 Kooperatif anasözleşmesinin 23.maddesinde de kooperatifin bu yetkilerini devir ve terk edemeyeceği hükmüne yer verilmiş, 44.maddesinde yönetim kurulunun genel kurulda karar almak şartıyla kooperatifin taşınır ve taşınmaz mallarını satmak, rehin koymak veya mülkiyetlerini aktarmak hususların görevli ve yetkili olduğu ifade edilmiştir.11. Gündem maddesinde Büyükşehir Belediyesine ait arsanın alınmasına oy birliği ile karar verilmiş ise de arsanın alınmasının kesinleşmesi durumunda bir sonraki genel kurulda birim m²'sinin görüşülmesine oy birliği ile karar verildiğinden, genel kurulun devredilemez nitelikte yetkilerinin yönetim kuruluna verilmediği ve 1163 sayılı Kanun'un 42.maddesine aykırılık bulunmadığı anlaşılmaktadır. Yapılan açıklamalar çerçevesinde alınan tüm kararların toplantı ve karar nisabına uygun olarak alındığı, davacının yukarıda yer verilen kararların hiçbirine muhalefet etmediği gibi kararın büyük bir kısmının ise oybirliği ile alındığı, kararların ek ödeme ihdası niteliğinde olmadığı, alınan kararların butlan ve yokluğa tabi (17.
@@ -52,6 +56,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere,1-Davacının istinaf ba�
 
 ## Adana BAM 9. HD 2025/686 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134268400)
+
 Yerel mahkemece verilen karar ile; " ibranamenin iki taraflı bir sözleşme olduğu, dosyaya sunulan ibranamede ise sadece ...'in imzasının yer aldığı, bununla birlikte ibranamenin mahiyeti itibarı ile alacaklı tarafından borçluya hitaben düzenlenmesi gereken iki taraflı bir sözleşme olduğu, dosyaya sunulan "belgedir" başlıklı tarihsiz belgenin de açıklanan nedenle geçerli bir ibraname olarak kabul edilemeyeceği, davacı vekili tarafından dava değeri olarak 70.665,00.TL talep edilmiş ise de, davalı tarafa 67.400,00.TL ödeme yapıldığı, TBK m.79 gereğince sebepsiz zenginleşenin, zenginleşmenin geri istenmesi sırasında elinden çıkmış olduğunu ispat ettiği kısmın dışında kalanı geri vermekle yükümlü olduğu, dolayısıyla kooperatifin icra müdürlüğünden yapmış olduğu tahsilatın iadesi gerektiği, davanın ticari bir dava olduğu ve davacının ticari faiz talep ettiği anlaşılmakla davanın kısmen kabulü ile kabul edilen değere ödeme tarihinden itibaren avans faizi işletilmesine" şeklinde karar verilmiştir.
 
 …
@@ -67,6 +73,8 @@ Maddesi gereğince, sebepsiz zenginleşmeden doğan talep hakkının, hak sahibi
 
 ## İzmir BAM 11. HD 2025/619 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131466100)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, Kooperatifler Kanununun 53. maddesi ve davalı Kooperatifin ana sözleşmesinin 38. maddesinden anlaşıldığı üzere; kooperatif genel kurul kararının iptali davasının genel kurul tarihinden itibaren bir aylık hak düşürücü sürede açılması gerektiği, davalı kooperatif genel kurulunun 22.04.2021 tarihli olduğu, davanın ise 02.06.2022 tarihinde 1 aylık hak düşürücü süre içinde açılmadığı, ayrıca toplantıya davacı adına katılan davacı eşinin alınan kararlara muhalif kalmadığı ve muhalefet şerhini tutanağa geçirmediği gerekçesiyle davanın usulden reddine karar verilmiştir.
 
 …
@@ -81,6 +89,8 @@ Somut olayda, davalı kooperatifin 22.04.2022 tarihli olağan genel kurul toplan
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2025/478 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143871600)
 
 Davalı vekili cevap dilekçesinde özetle; birebir bu dava ile aynı mahiyette olan m2 yönünden eksik dükkan aldığı iddiasıyla dava açan bir kooperatif üyesinin davasının 2012 yılında zamanaşımı nedeniyle reddedilerek kesinleştiğini, işbu davanın da her şeyden önce zamanaşımı nedeniyle reddi gerektiğini, kooperatifin inşaatlarının 1999 yılında bitmesinden sonra 1999-2000 yıllarında dükkanlar da dahil tüm taşınmazların ortaklara fiilen teslim edildiğini, davacının da herhangi bir ihtirazi kayıt ileri sürmeksizin dükkanları teslim alıp kullanmaya başladığını, neredeyse aradan 20 sene geçtikten sonra dükkanların m2’sinin eksik olduğu iddiasını ileri sürmesi hayatın olağan akışına uygun olmadığı gibi, eksik m2 teslim edildiği yönündeki iddiayı kabul ettikleri anlamına gelmemek üzere öncelikle ayıp iddiasının ileri sürülmesi yönünden de davanın zamanaşımına uğradığını, davacının 20 senedir kullandığına ilişkin tanıkları bulunduğunu, bunun yanında dükkanlara elektrik ve su aboneliğinin alındığı tarihlerin sorulması halinde de çok uzun yıllardır taşınmazları davacının kullanmakta olduğunun ortaya çıkacağını, 1999 yılında dükkanları teslim alan ve ayrıca kooperatifin 2001 yılında bizzat
 yönetiminde bulunan bir şahsın yıllardır kullandığı dairelerin m2’sini bilmediğini iddia etmesinin mantığa ve hayatın olağan akışına da aykırı olduğunu, davacının delil olarak ibraz ettiği 2006/123 Esas sayılı dosyadaki bilirkişi raporunun 12.05.2009 tarihli olduğunu, yine 2009/729 Esas sayılı dosyasındaki bilirkişi raporunun da 15.02.2010 tarihli olduğunu, her iki bilirkişi raporu ile de dükkanların m2’sine vakıf olduğunun aşikar olduğunu, TBK’nın 147.maddesinin 4.fıkrasında ortaklık veya ortaklar arasındaki alacakların 5 yıllık zamanaşımına tabi olduğunun belirlendiğini, işbu dava ile aynı nitelikte olmak üzere eski yöneticilerden ...’ın eşi olan ... tarafından dükkanın 45m2 olarak kendilerine satılmasına rağmen 35m2 olması nedeniyle uğradıkları zararın tazmini talebiyle İzmir 4.
@@ -108,6 +118,8 @@ Uyuşmazlığın niteliğine, dosya kapsamındaki belgelere, davacı tarafın be
 Davalı vekilinin istinaf itirazlarının KISMEN KABULÜNE; İzmir 6. Asliye Ticaret Mahkemesi'nin 2019/310 Esas - 2022/357 Karar sayılı kararının HMK 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2025/467 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132564200)
 
 Sigorta Kooperatifi'ni gayri kabili olarak rücu ibra ettiğini kabul ve taahhüt ettiği, ... Sigorta Kooperatifi'nin de kalan prim borçlarının tamamının ödenmesi hâlinde ... Ltd Şti'ni ibra etmiş sayılacağını kabul edildiği anlaşılmıştır. Bu belgeye göre, tarafların ek protokol tarihi itibariyle birbirlerinden olan alacakları yönünden ibralaştıkları ancak daha sonradan ortaya çıkacak alacaklar yönünden bir ibranın bulunmadığı anlaşılmıştır. Davalı tarafından davacıya gönderildiği iddia edilen16.02.2017 tarihli ibraname - feragatname belgesinde ise imza bulunmamaktadır. Yukarıda belirtilen protokol ve ek protokol sigorta sözleşmesindeki hak ve alacaklar için düzenlenmiştir. Protokol ile borç yenilenmemiş veya değiştirilmemiştir. Bu nedenle sigorta sözleşmesindeki zamanaşımına ilişkin hükümlerin uygulanması gerekmektedir. Yukarıda belirtildiği gibi, ibraname belgesinde herhangi bir imza bulunmadığından, bu belgeler TBK'nın 156. maddesinde düzenlenen senet niteliğinde değildir. Zira anılan maddede "Borç bir senetle ikrar edilmiş veya bir mahkeme ya da hakem kararına bağlanmış ise, yeni süre her zaman on yıldır." düzenlemesi bulunmaktadır.
 Buna göre borcun ancak bir senetle ikrar edilmiş olması halinde on yıllık zamanaşımı süresi uygulanacaktır. Ortada taraflarca imzalanmış bir senedin bulunmadığı durumlarda on yıllık sürenin uygulanması söz konusu değildir. TBK'nın 146. maddesine göre, kanunda aksine bir hüküm bulunmadıkça, her alacak on yıllık zamanaşımına tabidir. TBK'nın 147. maddesinde beş yıllık zamanaşımına tabi olan sözleşme ve alacaklar belirlenmiştir. Zamanaşımı, TBK'nın 149. maddesine göre alacağın muaccel olmasıyla başlar. Dava konusu uyuşmazlıkta davacı, 16.12.2017 tarihli ibraname ile borcun yetkisiz kişiye ödendiğini belirterek Kartal ... Noterliğinin 20.04.2017 tarihli ihtarı ile 94.815,76 TL alacağın ödenmesi için davalı şirkete ihtarname göndermiştir. Alacağın en geç bu tarihte muaccel olduğu kabul edilmelidir.
@@ -139,6 +151,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## Adana BAM 9. HD 2025/367 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122693600)
+
 Dava, hukuki niteliği itibarıyla "Zayi Belgesi Verilmesi" talebine ilişkindir.
 
 Davacı tarafça, 06.02.2023 tarihinde meydana gelen Kahramanmaraş merkezli deprem sonucunda kooperatif merkezinin bulunduğu binanın yıkılması sebebiyle ticari defter ve belgelerinin zayi olduğu ileri sürülerek zayi belgesi verilmesi talep edilmiştir.
@@ -150,6 +164,8 @@ Mahkemece, davanın hak düşürücü süre içerisinde açılmadığından bahi
 Somut olayda, davacı tarafça 06.02.2023 tarihinde meydana gelen Kahramanmaraş merkezli deprem sonucunda kooperatif merkezinin bulunduğu binanın yıkılması sebebiyle ticari defter ve belgelerinin zayi olduğu ileri sürülerek zayi belgesi verilmesi talep edildiği anlaşılmakta olup bu konudaki eldeki davanın 7440 sayılı Kanunun 10.maddesinin 22.fıkrasında hak düşürücü süre için öngörülen 31.07.2023 tarihinden sonra olan 06.12.2023 tarihinde açılmış olduğu, buna göre ilk derece mahkemesince verilen kararın usul ve yasaya uygun olduğu anlaşılmıştır.
 
 ## Kayseri BAM 6. HD 2025/352 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117447900)
 
 Bununla birlikte; Kooperatifin en yetkili organı genel kuruldur. Genel kurullarda hakkaniyetin gerektirdiği ölçüde gerekli kararlar alındığı gibi daha önceden alınan kararlarda değiştirilebilir. Eşitlik ilkesi gereğince hak ve görevlerde ortakların eşit olması kuralı gözetilerek önceki genel kurul kararının değişen şartlar ve kooperatifin diğer ortaklarının durumları da nazara alınarak şartlarda eşitleme yapılmak üzere değiştirilmesine karar verilmesinde ilke olarak müktesep hak ihlali ve yasaya aykırılık bulunmamaktadır. (Yargıtay 23 H.D 2011/933 Esas 2011/936 Karar)
 

@@ -30,6 +30,8 @@ Adalet Bakanlığı Bilirkişilik Daire Başkanlığının resmi internet sayfas
 
 ## Danıştay 10. D. 2022/1343 E., 2022/2405 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/835350900)
+
 Bu durumda, davacının uyarma cezası ile cezalandırılması yönünde tesis edilen işleme yönelik olarak yapılan itirazın reddine ilişkin …
 
 Bilirkişilik Bölge Kurulu Başkanlığı işleminin iptali istemiyle açılan dava, 2577 sayılı Kanun'un 46. maddesinde sayılan davalar arasında yer almadığından …

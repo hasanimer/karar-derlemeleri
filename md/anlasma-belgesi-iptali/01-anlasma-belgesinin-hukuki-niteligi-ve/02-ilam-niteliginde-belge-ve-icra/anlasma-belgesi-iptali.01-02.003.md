@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2024/13207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088216500)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalı işyerinde 02.10.2016-06.03.2020 tarihleri arasında ekskavatör operatörü olarak en son net 4.800,00 TL aylık ücretle çalıştığını, iş sözleşmesinin müvekkili tarafından haklı nedenle feshedildiğini, davalı işverenin müvekkiline hak ettiği alacaklarının ödeneceği vaadiyle birtakım evrakı incelemeye fırsat vermeden imzalattığını, bu evrak arasında 07.03.2020 tarihli ihtiyari arabuluculuk anlaşma tutanağının da bulunduğunu ancak müvekkilinin herhangi bir arabuluculuk süreci içinde olmadığını ve iradesinin sakatlandığını, ulusal bayram ve genel tatil günleri de dâhil olmak üzere haftanın 7 günü 07.00 ila 18.00 saatleri arasında çalıştığını ancak ücretlerinin ödenmediğini ileri sürerek kıdem tazminatı, fazla çalışma ücreti, hafta tatili ücreti ile ulusal bayram ve genel tatil ücreti alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -42,6 +44,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 10. HD 2024/10790 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129236200)
+
 Davacı vekili dava dilekçesinde; davacının geçirdiği iş kazası nedeniyle parmaklarının koptuğunu, davalı işverenin gerekli önlemleri almaksızın davacının ağır bir şekilde yaralanmasına ve sonucunda da sürekli şekilde malul kalmasına sebep olduğunu, işverenin arabuluculuk sonucunda düzenlenen anlaşma belgesinin imtiyazlarından faydalanmak amacıyla baskı ve zorlama ile evrakların imzalanmasını sağladığını, düzenlenen arabuluculuk tutanağının kesin olarak hükümsüz olduğunu belirterek Karaman Arabuluculuk Bürosu 2021/304885 dosya numaralı arabuluculuk ihtiyari anlaşma evrakının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -57,6 +61,8 @@ Davalı vekili cevap dilekçesinde; davanın reddini istemiştir.
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 10. HD 2024/8622 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101642600)
 
 Davacı vekili dava dilekçesinde özetle; davacının davalı iş yerinde akaryakıt satış görevlisi olarak çalışmaya başladığı, davalı iş yerinde başka bir çalışan tarafından işyerine gelen müşteriye yanlış yakıt ikmal edilmesinden kaynaklı (hakkında tefrik kararı verilen) davalılar ... ve ...'nın müvekkilinin çalıştığı işyerine geldiği, yaşanan tartışma neticesinde ...'nın silahla müvekkilini yaralandığını bu şekilde diz kapağı arka kısmına isabet eden saçmalar nedeniyle iş göremez durumda olduğunu beyanla geçici iş göremezlik devresi için 500 TL, sürekli iş göremezlik devresi için 10.000 TL ve manevi kaybını tazmin için 150.000 TL manevi tazminatın kaza tarihinden faiziyle davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -76,6 +82,8 @@ Kanun'da dava açma yasağının hukuki niteliği, bu yasağa rağmen dava açı
 
 ## Yargıtay 4. HD 2024/7145 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110222700)
+
 Davacı vekili dava dilekçesinde; 19.10.2018 tarihinde meydana gelen trafik kazası sonucunda davacı müvekkilinin malul kaldığını belirterek şimdilik kaydıyla maddi tazminat olarak 5.000,00 TL talep etmiştir.
 
 …
@@ -92,11 +100,15 @@ Davacı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Ha
 
 ## Yargıtay 3. HD 2024/4021 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098486600)
+
 Hiç kuşkusuz anlaşma tutanağındaki imzanın sahteliğinin veya taraflardan birisinin iradesinin fesada uğratılmış olduğunun veya arabuluculuk görüşmesinin usulüne uygun yapılmadığının tespiti durumunda, anlaşma tutanağının iptal edilmesi mümkündür ve iptal kararının kesinleşmesi ile birlikte yukarıda değinilen dava açma yasağı ortadan kalkacağından iptal edilen anlaşma tutanağındaki hususlar dava konusu edilebilecektir.
 
 Yapılan bu açıklamalar ile yukarıda yer verilen mevzuat hükümleri ve gerekçeleri birlikte değerlendirildiğinde; yukarıda yer verilen kararların konusunu oluşturan arabuluculuk anlaşma belgelerinin, 6325 sayılı Kanun'un 18 inci maddesine eklenen dördüncü ve beşinci fıkraların yürürlüğe girdiği tarihten sonra düzenlendiği, anılan Kanun'un 18 inci maddesinin dördüncü fıkrası gereğince bu anlaşma belgelerinin icra edilebilirlik şerhi aranmaksızın ilam niteliğinde bulunduğu, icra edilebilirlik şerhinin ihtiyari olduğu, tutanakta bağlanan edimler yerine getirilmediğinde söz konusu anlaşma belgesi ilam niteliğinde olduğundan icraya koyulabileceği, icra edilebilirlik şerhi talebinin çekişmesiz yargı işi olması nedeniyle birbiriyle çekişme (uyuşmazlık) halinde olan iki tarafın bulunmadığı, bu nedenle Mahkemenin bu konuda verdiği kararda bir uyuşmazlığın çözümü söz konusu olmadığı hususları birlikte değerlendirildiğinde; anlaşma belgesine göre icra edilebilirlik şerhi verilmesi talebinde bulunan tarafın yaptığı yargılama giderlerinin üzerinde bırakılması ve buna bağlı olarak bu giderlere dahil olan vekalet ücretine hükmedilmemesi gerekmektedir.
 
 ## Yargıtay 3. HD 2024/2576 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098716300)
 
 Davacı vekili; müvekkili ile davalıların sahibi oldukları bir kısım taşınmazlar ve işletmeler üzerinde birbirlerine ayni ve şahsi haklar tesis etmeyi vaat etmek amacıyla ihtiyari arabuluculuk yoluna başvurduklarını, 15.04.2021 tarihinde bir arabuluculuk belgesi düzenlendiğini, anlaşma maddelerinin soyut ve çelişkili olduğunu, müvekkilin arabulucu ve davalılar tarafından kendisine kalacak bağımsız bölümlere ilişkin çelişkili ifadelerle yanıltıldığını, anlaşma belgesinin müvekkilin iradesinden farklı şekilde düzenlendiğini, anlaşmada karşılıklı edimler arasında açık bir orantısızlık bulunduğunu ileri sürerek; terditli olarak ikame edilen davanın kabulüne, 15.04.2021 tarihli İhtiyari Arabuluculuk Son Tutanağı ve Anlaşma Belgesinin yok hükmünde olduğunun tespitine, bu mümkün olmadığı takdirde 15.04.2021 tarihli İhtiyari Arabuluculuk Son Tutanağı ve Anlaşma Belgesinin usul ve yasaya aykırı şekilde düzenlenmesi gerekçesi ile iptaline, aksi halde ise 15.04.2021 tarihli İhtiyari Arabuluculuk Son Tutanağı ve Anlaşma Belgesi'nin icra edilebilir olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -114,6 +126,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının, 6100 sayılı Hukuk Muhakemel
 
 ## Yargıtay 6. HD 2024/1236 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093422900)
+
 Davalı vekili cevap dilekçesinde özetle; dava şartı olan arabuluculuk şartının yerine getirilmediğini savunarak, davanın reddini istemiştir.
 
 …
@@ -129,6 +143,8 @@ Arabuluculuk, tarafsız ve bağımsız bir üçüncü kişinin yardımı ile bir
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 9. HD 2023/4674 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/900610800)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalı Bakanlığa bağlı işyerinde çalıştığını, 02.04.2018 tarihinde 696 sayılı Kanun Hükmünde Kararname (696 sayılı KHK) kapsamında sürekli işçi kadrosuna geçirildiğini, alt işveren bünyesinde çalışmakta iken ücretinin asgari ücretin belirli bir oran fazlası olarak belirlendiğini ve ödendiğini, kadroya geçerken ... ... sözleşmesi imzaladığını ve ücretinin yine asgari ücretin belirli bir oran fazlası olarak belirlendiğini; ancak davalı tarafından eksik ödeme yapıldığını ileri sürerek ödenmeyen ücret farkı, ikramiye ve ilave tediye farkı alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -146,6 +162,8 @@ Hüküm fıkrasının (4) numaralı bendinin ikinci paragrafı olan "Hazine tara
 
 ## Yargıtay 12. HD 2023/2210 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885661200)
+
 Her ne kadar Bölge Adliye Mahkemesinin gerekçeli kararında; takip dayanağının, 1136 sayılı Avukatlık Kanunu’nun 35/A maddesinde düzenlenen “uzlaşma tutanağı” niteliğinde olduğu değerlendirilerek, tutanağın karşılıklı edimler yüklediği ve şarta bağlı düzenlenmeler içerdiği gerekçesiyle İİK’nın 38. maddesi kapsamında belge olmadığından bahisle takibin iptali gerektiği sonucuna varılmış ise de, somut uyuşmazlıkta, takip konusu yapılan ... 4. Sulh Hukuk Mahkemesinin 01.9.2021 tarih ve 2021/1901 E. - 2021/2151 K. sayılı kararının, 08.02.2019 tarihli arabuluculuk anlaşmasının, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu’nun 18/3. maddesinde belirtildiği üzere arabuluculuğa ve cebri icraya elverişli olduğundan bahisle, arabuluculuk anlaşma tutanağına icra edilebilirlik şerhi verilmesine ilişkin olduğu görülmüştür. Buna göre Avukatlık Kanunu’nun 35/A maddesinin somut uyuşmazlıkta uygulama yeri yoktur.
 
 …
@@ -153,6 +171,8 @@ Her ne kadar Bölge Adliye Mahkemesinin gerekçeli kararında; takip dayanağın
 Temyiz olunan ... Bölge Adliye Mahkemesi 5. Hukuk Dairesinin 17.5.2022 tarih ve 2022/893 E. - 2022/914 K. sayılı kararının, 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/2. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/855 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885906400)
 
 Davacı vekili dava dilekçesinde; davalı hakkında arabuluculuk anlaşma belgesine dayalı ilamlı takip yapıldığını, davalının takip konusu borcu ödemediğini, davalı yönünden doğrudan iflas koşulları oluştuğunu öne sürerek iflas kararı verilmesini talep etmiştir.
 
@@ -169,6 +189,8 @@ Davalı cevap dilekçesi sunmamıştır.
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 9. HD 2022/11575 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/836471300)
 
 Davacı vekili dava dilekçesinde; 05.10.2021 tarihinde dava şartı olarak arabulucuya başvuru yapıldığını, akabinde davalı taraf ile görüşmelere başlandığını, yapılan görüşmeler neticesinde 02.11.2021 tarihinde davacı asıla 8.000,00 TL ödenmesinin kararlaştırıldığını, ödemenin yapılmaması sebebiyle davalı Şirket aleyhine 2021/37028 Esas numaralı dosya ile icra takibi başlatıldığını, davalı tarafça icra takibine itiraz edildiğini; ancak yapılan itirazın hukuki dayanaktan yoksun olduğunu ileri sürerek itirazın iptali ile takibin devamına karar verilmesini talep etmiştir.
 
@@ -190,6 +212,8 @@ Adalet Bakanlığının 6100 sayılı Kanun’un 363 üncü maddesinin birinci f
 
 ## Yargıtay 9. HD 2022/9954 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828861000)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
 …
@@ -210,6 +234,8 @@ Davacının yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve k
 
 ## Yargıtay 11. HD 2022/8138 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849747800)
+
 Davalılar vekili, aynı mahiyette açılan davanın reddedilmesi ve kesinleşmesi nedeniyle dava şartı yokluğundan işbu davanın reddi gerektiğini, müvekkillerine TTK'nın 553. maddesi kapsamında husumet yöneltilemeyeceğini, talebin zamanaşımına uğradığını, söz konusu şirketin kapatılmadığını, şirketin davacı tarafa herhangi bir borcunun olmadığını, şirketin kapanmasında müvekkillerinin kusurunun olmadığını belirterek davanın esastan ve usulden reddini istemiştir.
 
 İlk derece mahkemesince iddia, savunma ve tüm dosya kapsamına göre, davacının danışmanlık sözleşmesinden kaynaklanan alacağını sözleşmenin tarafı olan şirketten tahsil edemediğini, şirketin KYK kapsamında kapanmasına davalıların sebebiyet verdiğini iddia ederek işbu sorumluluk davasını açmış ve dava dilekçesi ekinde de arabuluculuk tutanağının vekil tarafından aslı gibidir tasdiki yapılmış sureti sunulmuşsa da yukarıda belirtilen yasa maddeleri gereğince belirtilen tutanağın aslını veya arabulucu tarafından onaylanmış örneğini mahkemeye sunması gerektiği, dava dilekçesine tutanağın aslı veya arabulucu tarafından onaylanmış örneği eklenmediğinden sunulması yönünde çıkarılan ihtarlı davetiyeye rağmen sunulmadığı gerekçesiyle davanın arabuluculuk faaliyeti sonunda anlaşmaya varılmadığına ilişkin son tutanağın aslı veya arabulucu tarafından onaylanmış bir örneği ihtara rağmen mahkemeye sunulmadığından usulden reddine karar verilmiştir.
@@ -225,6 +251,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin red
 …
 
 ## Yargıtay 12. HD 2022/3063 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/751697100)
 
 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu’nun ihtiyari arabuluculuğa ilişkin 18/4. maddesinde; “Taraflar ve avukatları ile arabulucunun birlikte imzaladıkları anlaşma belgesi, icra edilebilirlik şerhi aranmaksızın ilam niteliğinde belge sayılır.” düzenlemesine yer verilmiştir.
 

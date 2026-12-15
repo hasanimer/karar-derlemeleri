@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2023/840 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893935900)
+
 San. ve Tic.
 A.Ş.'nin de, 27.03.2015 tarihli Sözleşme ile borç altına girmiş olan diğer davalı ...yanında, müvekkili davacılara karşı, ödenmemiş olan ayni kömür teslim borcu nedeniyle müşterek ve müteselsil borç altına girdiği, dolayısı ile, davalı şirket vekilince ileri sürülen husumet itirazlarının da, yersiz, usule ve yasaya da aykırı olduğunun kanıtlanmış bulunduğunu; bu itibarla da, daha evvel, dava ve cevaba cevap dilekçeleri ile, son olarak ara karara istinafa ilişkin 18/11/2022 tarihli dilekçelerinin (9) numaralı bendinde ve bilirkişi raporuna itiraz dilekçelerinde de arz ve izah ettiklerini, davalı ... firmasının da, TBK 201 maddesi uyarınca mevcut borca katılma sureti ile, müvekkili davacılara karşı, diğer davalı ...ile birlikte, onun yanında müşterek müteselsil sorumluluk yüklendiğinin sabit olduğunu; bu nedenlerle, davalı şirket vekilince ileri sürülen husumet itirazları yerinde olmadığı gibi, müvekkili alacaklarının, davalı şirket yönünden varlığı, miktarı ve vadesi hakkında yaklaşık ispatın sağlanamadığından bahisle verilen ret kararının da, haksız ve hukuka aykırı bulunduğunu; bilirkişi heyetinin, bu yöndeki beyan ve açıklamalarını teyit eden hukukî mütalaaları olmasa idi bile,
 esasında, tüm bu hususlar ve uyuşmazlık konuları ile sözleşmelerin yorumu, hâkimin hukukî ve genel bilgisi ile çözülmesi gereken uyuşmazlık konularına ilişkin bulunduğundan, yine de sonucun değişmeyeceğini; çünkü, HMK 33.maddesi ile 04/06/1958 Gün 15/6 Sayılı Yargıtay İçtihadı Birleştirme kararında da vurgulandığı gibi; bir davada dayanılan maddi vakıaları açıklamak tarafların, bu olguları hukuken nitelendirmek, uygulanacak yasa maddelerini arayıp bulmak ve doğru olarak yorumlayıp uygulamak da hâkimin görevi olduğunu; diğer bir deyişle; bir davada maddi olayı anlatmanın, taraflara hukuki nitelendirmeyi yapmanın hâkime ait olduğunu; buna göre, mevcut deliller itibariyle de, davalı şirketin, TBK 201 maddesi uyarınca, borca katılmak sureti ile sorumluluk deruhte ettiğinin sabit olduğunu ancak, belirttikleri hususlardaki hukukî açıklamalarının, bilirkişi heyetince açıklanan mütalaa ile doğrulanmış olmasının da, dava ve taleplerindeki haklılıklarının, daha belirgin bir biçimde ortaya çıkmasına vesile olduğunu; taleplerinin, her iki davalı bakımından da kabulüne karar verilmesi gerekirken, yerinde ve yasal olmayan çelişkili gerekçe ile, davalı şirket yönünden, ihtiyati haciz talebinin
@@ -32,6 +34,8 @@ reddine dair verilen kararında, usule, yasaya ve hukuka uyarlık görülmediği
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacıların istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2023/152 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865545900)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu ek kararı veren ilk derece Mahkemesi tarafından ihtiyati hacze itiraz hakkında yapılan inceleme ve değerlendirme sonunda, "İtiraz eden ... Danışmanlık A.Ş 'nin itirazlarının ise İİK 265 maddesi kapsamında sayılan itirazlardan olmadığı ,ileri sürülen Banka tarafından taahhüt edilen yükümlülüklerin yerine getirilmediğinden bahisle geçerli bir kredi sözleşmesi ilişkisi kurulamadığı yönündeki iddianın yargılamayı gerektirdiği bu kapsamda ihtiyati haciz kararı verilebilmesindeki yakın ispat koşullarının oluştuğu anlaşılmakla itirazın reddine," karar verilmiştir.
 
@@ -48,6 +52,8 @@ A.Ş.'nin bankaya olan borçlarını devralmasına ilişkin kredi borcuna katıl
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; İhtiyati hacze itiraz eden ... Tur. İnş. A.Ş. vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE; İhtiyati hacze itiraz eden ... Danışmanlığı A.Ş. vekilinin istinaf başvurusunun KABULÜ İLE; İstanbul 6. Asliye Ticaret Mahkemesi'nin 2022/1245 D.iş sayılı dosyası üzerinden verilen 08/11/2022 tarihli ek kararın HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2022/940 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772479700)
 
 Dava, bayilik sözleşmesinden kaynaklanan cari hesap alacağının tahsili için başlatılan icra takibine vâki itirazın iptali istemine ilişkin olup, davalı, davacıya borcunun bulunmadığını, kaldı ki borçlarının yeni bayi tarafından üstlenildiğini savunmuş, mahkemece yukarıda açıklanan gerekçelerle davanın reddine karar verilmiştir.
 
@@ -71,6 +77,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 45. HD 2022/674 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787377500)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, "...Her ne kadar dava konusu borca dayanan sözleşme davacı ile 1. Nolu davalı ...
 
 …
@@ -91,6 +99,8 @@ kabul ederek dış üstlenme sözleşmesinin tesis edildiği anlaşılmıştır.
 
 ## İstanbul BAM 8. HD 2021/1601 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696362300)
+
 A.Ş. açısından borca katılmanın ve çek keşide etmenin tamamen şirketin menfaatine olarak ticari bir beklenti ve nedene dayandığı ve bu şirket açısından mutad bir ticari işlem olduğunun kabulü gerektiği, hisse devir sözleşmesine istinaden çek keşide edilmesinin borca katılmanın ve aval verilmesinin geçerli olduğu, hisse devir sözleşmesi açısından çifte temsil yasağından bahsedilemeyeceği sonuç ve kanaatine varılmıştır. Tasarrufun iptali davasının şartlarından bir tanesi aciz vesikası ibrazıdır. Davaya konu olayda icra takip dosyalarından borçluların 3. kişilerdeki hak ve alacaklarının haczi için gönderilen ihbarnamelere olumlu cevap verilmediği, menkul mal hacizlerinin yapılmadığı, taşınmazların üzerindeki haciz ve diğer takyidatlar gözetildiğinde davalı ...
 A.Ş. aciz halinde olduğu ve aciz halinin varlığının bir kısım davalılar arasında organik bağın varlığı gözetildiğinde grup şirketi konumundaki davalıların tümü yönünden var olduğu, tüm icra dosyalarında halen hacizli bulunan ve henüz satılmayan taşınmazların kayıtlarında öncelikli kamu hacizleri ve sair takyidatlar mevcut olduğu ve kesinleşen son kıymet takdirlerine göre satışlarından eldeki davaya mesnet icra dosyaları lehine herhangi bir tahsilat sağlanması mümkün gözükmediği, ayrıca dosyalarda mevcut hacizli taşınmazların bir kısmının satılarak paraya çevrildiği bunlardan elde edilen gelirin icra dosyasındaki borç miktarına yetmediği, tüm icra dosyalarındaki alacağın devam ettiği, dolayısıyla aciz halinin varlığını etkileme ihtimalleri de bulunmadığı, buna göre aciz belgesi ön şartının asıl ve birleşen davalar yönünden sağlandığı sonucuna varılmıştır.
 
@@ -101,6 +111,8 @@ HÜKÜM: Gerekçe uyarınca; 1-Yukarıdaki başlıkta yazılı bulunan ilk derec
 …
 
 ## İstanbul BAM 43. HD 2021/1399 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711219400)
 
 İLK DERECE MAHKEMESİ KARARI:
 Mahkemece, toplanan deliller ve alınan bilirkişi raporu ve tüm dosya kapsamına göre, davalı ... ile diğer davalı ... arasında ''yıkım ve enkaz işlerinin yapılması'' konusunda sözleşme imzalandığı, mezkur sözleşmede ... işveren, ... ise yüklenici konumunda bulunduğu, davacı tarafça dosyaya sunulan ve davalı ... tarafından kabul edilen internet ortamındaki yazışma içeriğinden; dava konusu edilen ürünler ve fiyatı konusunda pazarlık yapıldığı, ürünlerin teslimi ve peşin ödeme konusunda anlaşıldığı, faturanın ...-...'a kesilmesi halinde ödemenin yapılacağının bildirildiği, ödemenin plana alındığının davacı tarafa bildirildiği, söz konusu yazışmaların HMK 199. madde anlamında belge niteliğinde olduğu, her ne kadar davalı ... tarafından sözleşmenin tarafının ...-... olduğu iddia edilmiş ise de söz konusu şirket ile davacı arasında malların bu kişiye teslimi dışında bir hukuki ilişki bulunmadığı baştan beri söz konusu malzemeleri davalı ...nın talep ettiği, asıl iş sahibinin kendisi olduğu, söz konusu ürünlerin de davalı ... tarafından görülen asıl işin bir parçası olan ve diğer davalı şirket tarafından görülmesi kararlaştırılan işin görülmesi için istendiği, aksine bir iddianın davalı
@@ -122,6 +134,8 @@ KARAR: Yukarıda açıklanan nedenlerle; 1-Davacı vekili ve davalı ... vekilin
 
 ## İstanbul BAM 44. HD 2021/1310 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695773200)
+
 Şti.’nin ortağı olmadığını, .... Ltd.
 Şti.’nin ortaklarının ... olduğunu, ... ise nüfus kayıtlarına göre davalı ...’ın kardeşi olduğunu, yapılan ödemelerin dava konusu borca mahsuben yapıldığını,Dosya konusu ticari ilişki kapsamında davalı tacirin, müvekkili şirketin yaptığı üretimden çıkan altın ve platinli atık bezleri satın almak için teklif verdiğini, teklifinin kabul edilmesi ile kendisiyle çalışılmaya başlandığını, taraflar arasındaki ticari ilişkinin, cari hesap ve faturalara dayandığını, davalının anılan ticari ilişki kapsamında müvekkili şirkete borçlu olduğunun dosyaya sunulan e-mail yazışmaları, fatura ve irsaliye nüshaları ile müvekkili şirket defterlerinde yer alan kayıtlarla sabit olduğunu, müvekkili şirket tarafından ...- ...’a 143.001,10 TL tutarında bir ürün satışı gerçekleştirildiğini, davalı tarafın bu faturaya ilişkin olarak TTK’da öngörülen 8 günlük yasal süresi içerisinde herhangi bir itirazı olmadığını, hatta davalı tarafın, faturalara ilişkin olarak müvekkili şirkete 103.800,00-TL’lik tutarında kısmi ödeme yapıldığını, bakiye kısım için ise 3 adet senet verildiğini ancak senetlerdeki imzaların sahte çıktığını, mail yazışmalarında olduğu üzere davalı şirketin borç ikrarında bulunduğunu, sevk
 irsaliyesinin aslının incelenmesine gerek olmadığını, Dosya kapsamında talep edilen alacağın mevcut olduğunun, müvekkili şirkete ait ticari defter ve kayıtlarla usulune uygun bir şekilde ispat olunduğunu, bilirkişi raporunun da bu durumu doğruladığını,Davacının incelenen defter kayıtlarının, geçerli bir mazereti olmaksızın ticari defterlerini sunmaktan kaçınan davalı aleyhine kabulü gerektiğini Davalı şirket ile ödeme yapan dava dışı şirketin aynı aileye ait olduğunu, birbirleri ile kardeş olduğunu, bu nedenle Mahkemenin illiyet bağını kuramadığını beyan ederek açıklanan nedenlerle Mahkemece verilen kararın kaldırılmasına karar verilmesini talep etmiştir.İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Dava, faturadan kaynaklı alacağın tahsiline yöneliktir.
@@ -135,6 +149,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun İ
 
 ## İstanbul BAM 17. HD 2021/1092 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/688243300)
+
 313/1.fıkrasında; sulhun görünmekte olan bir davada tarafların aralarındaki uyuşmazlığı kısmen veya tamamen sona erdirmek amacıyla mahkeme huzurunda yapmış oldukları bir sözleşme olarak tanımlanmıştır. Aynı maddenin 4.fıkrasında; sulhun şarta bağlı olarak da yapılabileceği ifade edilmiştir. Sulhun etkisi 315.maddede düzenlenmiş, 315/1.fıkrasında; sulhun ilgili bulunduğu davayı sona erdireceği ve kesin hüküm gibi hukuki sonuç doğuracağı, mahkemenin tarafların sulhe göre karar verilmesini istemeleri halinde sulh sözleşmesine göre, sulhe göre karar verilmesini istememeleri halinde ise karar verilmesine yer olmadığına karar vereceği düzenlenmiştir. Sulh ile davanın sona ermesi demek mahkemenin sulh üzerine hiçbir karar vermemesi ve sulh üzerine davanın kendiliğinden son bulması demek değildir. Çünkü sulh ile dava kendiliğinden sona ermez. Sulh üzerine mahkemenin bir karar ile davayı sona erdirmesi gerekir. Mahkemenin verebileceği kararlar, sulh sözleşmesinin şarta bağlı olarak yapılmış olması halinde mahkemenin böyle bir sulh sözleşmesine dayanarak esas hakkında karar vermesi mümkün değildir. Çünkü kural olarak şarta bağlı hüküm verilemez.
 Tarafların şarta bağlı şekilde sulh olmaları halinde davaya son vermek istediklerinde başka bir deyimle dava geri alındığında mahkemenin karar verilmesine yer olmadığına biçiminde bir kararla davayı sonuçlandırması gerekir. Ancak taraflar sulhe göre karar verilmesini isterlerse mahkeme sulh sözleşmesine göre karar verir. Bu durumda mahkeme şarta bağlı olmayan sulh sözleşmesine göre karar vermek zorundadır. Somut davada ise her ne kadar tarafların dosyaya ibraz etmiş olduğu sulh ve borca katılma protokolü esas itibariyle şarta bağlı şekilde yapılmış bir sulh olarak algılansa dahi söz konusu protokolün özellikle beş ve altıncı maddelerinde taraf iradelerinin taksite bağlanmış olan borcun ödenmesi ve sonrasında davacı tarafın davadan feragat amacını içerdiği, yine aynı madde de, mahkeme duruşmasının bu sürelere göre ertelenmesinin talep edildiği anlaşılmaktadır.
 
@@ -143,6 +159,8 @@ Bu durumda mahkemece taraf vekillerinden bu konudaki beyanları alınarak ve ger
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın istinaf başvurusunun esasa ilişkin sebepler incelenmeksizin KABULÜNE, 2-Bakırköy 1. Asliye Ticaret Mahkemesinin 2018/1082 Esas, 2020/582 Karar 17/09/2020 tarihli kararının KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2021/238 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642870600)
 
 Şirketi arasında gerçekleşen satım sözleşmesine davalı-karşı davacının bir dahiliyeti bulunmadığı, davalı-karşı davacı tarafından davacı-karşı davalıya yapılan ödemenin borca katılma iradesi olarak değerlendirilemeyeceği, dolayısıyla davacı-karşı davalı tarafça davalı-karşı davacıya bir sorumluluk yöneltilemeyeceği, bu yönüyle ilk derece mahkemesince asıl davada davalı-karşı davacıya yöneltilen davanın reddine ilişkin kararının yerinde olduğu kanaatine varılmıştır.5- Davacı-karşı davalı tarafça, bilimsel kongreye katılan doktorlar aleyhine icra takibi yöneltildiği hususu tarafların kabulünde olup, dosyaya sunulan icra takip talebi örnekleriyle de bu husus sabittir. Bu durumun davalı-karşı davacının itibarını sarsacağı, müşterileri karşısında güven kaybına neden olacağı ve bu haliyle de kendisini manevi zarara uğratacağı yönündeki mahkeme kararında bir isabetsizlik bulunmayıp, eylemin niteliğine, tarafların sosyal ve ekonomik durumuna göre, hükmedilen manevi tazminat miktarının uygun bir miktarda olduğu görülmüştür. 6- Yukarıda açıklanan sebeplerle davacı-karşı davalı ile davalı-karşı davacının diğer istinaf sebepleri yerinde görülmese de;
 Karşı davanın kısmen kabulüne kısmen reddine karar verilmiş olmasına rağmen, reddedilen kısım yönünden davacı-karşı davalı lehine vekâlet ücretine hükmedilmemesi, asıl davada ise, davalı-karşı davacı hakkındaki davanın reddedilmesine rağmen davalı-karşı davacı lehine vekâlet ücretine hükmedilmemiş olması hatalı görülmüş ise de, yanlışlığın yeniden yargılamayı gerektirmemesi sebebiyle 6100 Sayılı HMK'nın 353/1-b.2. maddesi gereğince hükmün düzeltilerek yeniden esas hakkında hüküm kurulmasına karar vermek gerekmiştir. Açıklanan sebeplerle, 6100 Sayılı HMK'nın 353/1-b/2 maddesine göre İlk Derece Mahkemesi kararının kaldırılmasına, ancak 6 no'lu bentte belirtilen hususlar yeniden yargılamayı gerektirmediğinden davanın kabulüne dair yeniden esas hakkında hüküm kurulmasına dair aşağıdaki şekilde hüküm kurulmuştur.

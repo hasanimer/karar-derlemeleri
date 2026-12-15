@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2020/1090 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579241400)
+
 Davacı, davalı arsa maliki ...nın, dava dışı yüklenici ...ile yaptığı projeden, Gayrimenkul Satış Vaadi Sözleşmesi ile satın aldığı bağımsız bölümünün geç teslim edildiğini ve teslimen sonra da eksik ve ayıplı işler bulunduğunu belirterek; ıslah dilekçesi ile arttırdığı bedel olarak; kira tazminatı talebi 17.704,00 TL ile, Sözleşme ve projesine aykırılık nedeniyle değer azlığından doğan 30.000,00 TL'nin yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine karar verilmesini talep etmiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -37,6 +39,8 @@ Bu temel ilkeler ışığında somut olaya bakıldığında; mahkemece hükme es
 SONUÇ:Yukarıdaki 1. bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 1. HD 2020/310 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/592946900)
 
 Dava, tapu iptali ve tescil, mümkün olmazsa tazminat isteğine ilişkindir.
 
@@ -58,6 +62,8 @@ Davacının yerinde bulunan temyiz itirazlarının kabulü ile, hükmün (6100 s
 
 ## Yargıtay 18. CD 2019/5310 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/509154300)
+
 İstem yazısında; “Dosya kapsamına göre; mahkeme tarafından sanıkların beraatine karar verilirken yapılan keşif sonucu düzenlenen bilirkişi raporunun hükme esas alındığının belirtildiği, 25/03/2016 tarihli keşif zaptında inşaat bilirkişi olarak ... isimli şahsın da yer aldığı ve mezkur şahsın 12/05/2016 tarihinde mahkemeye sunduğu bilirkişi raporunda; imar kirliliğine neden olma suçunun işlenmediğini beyan ettiği, dosya arasında bulunan 13/08/2001 tarihli ve imar kirliliğine neden olduğu iddia edilen yapının yapı ruhsatı incelendiğinde, yapının fenni mesulünün de ... olarak görüldüğü, 3194 sayılı İmar Kanunu'nun 28/2. maddesinde; "fenni mesul mimar ve mühendisler uzmanlık alanlarına göre; yapının, tesisatı ve malzemeleri ile birlikte, bu Kanuna, ilgili diğer mevzuata, uygulama imar planına, ruhsata, ruhsat eki etüt ve projelere, standartlara ve teknik şartnamelere uygun olarak inşa edilmesini denetlemekle görevlidir.
 Yapı sahibine ve idareye karşı sorumlu olan fenni mesuller, uzmanlık alanına uygun olarak yapıda yetki belgesi olmayan usta çalıştırılması veya şantiye şefi bulundurulmaksızın yapım işinin sürdürülmesi veya yapının mevzuata aykırı yapılması veya istifaları halinde, bu durumları altı iş günü içinde ilgili idareye yazılı olarak bildirmek zorundadır. Aksi takdirde, fenni mesuller kanuni mesuliyetten kurtulamaz." hükmünün bulunduğu, bu hükme göre adı geçen bilirkişinin, rapor hazırladığı dosyayla doğrudan ilgisinin bulunduğunun kuşkusuz bulunduğu, 6754 sayılı Bilirkişilik Kanunu'nun 3/1. maddesindeki; "Bilirkişi, görevini dürüstlük kuralları çerçevesinde bağımsız, tarafsız ve objektif olarak yerine getirir." şeklindeki düzenleme de göz önüne alınarak, ... isimli bilirkişinin, bilirkişilik yaptığı yapının, yapı ruhsatında da fenni mesul olarak imzasının bulunduğunun anlaşılması karşısında; mahkeme tarafından bilirkişinin tarafsızlığı ilkesine aykırı olarak düzenlenen rapor hükme esas alınarak yazılı şekilde karar verilmesinde isabet görülmemiştir. ” denilmektedir.
 
@@ -66,6 +72,8 @@ Yapı sahibine ve idareye karşı sorumlu olan fenni mesuller, uzmanlık alanın
 İmar kirliliğine neden olma suçundan sanıklar hakkında, Edremit 3. Asliye Ceza Mahkemesinin 02/06/2016 tarihli ve 2014/72 esas, 2016/767 sayılı kararının, CMK'nın 309/4-b maddesi uyarınca, aleyhe sonuç doğurmamak ve yeniden yargılama yapılmamak üzere BOZULMASINA …
 
 ## Yargıtay 1. HD 2017/7204 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/386016700)
 
 Dava, muris muvazaası hukuksal nedenine dayalı miras payı oranında tapu iptal ve tescil isteğine ilişkindir.
 
@@ -86,6 +94,8 @@ Davacıların temyiz itirazları yerindedir. Kabulü ile hükmün (6100 sayılı
 …
 
 ## Yargıtay 18. HD 2007/3436 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878734600)
 
 2942 Sayılı Yasanın 4650 sayılı yasayla değişik 11. maddesinin birinci fıkrasının (f) bendi uyarınca dava konusu taşınmazın kamulaştırma tarihinindeki mevki ve şartlarına göre ve olduğu gibi kullanılması durumunda getireceği net gelirin belirlenmesinde münavebeye alınacak ürünlerin o taşınmazın bulunduğu yer tarım müdürlüğünce bildirilen dekar başına ortalam verimi ve üretim giderleri ile kg. başına ortalama toptan satış fiyatlarının esas alınması gerekir. Bu temel ilke doğrultusunda bilirkişi kurulunca münavebe ürünü olarak değerlendirilen ürünlere ilişkin 2005 yılı resmi verilerin ...İlçe Tarım Müdürlüğünden getirtilip, bu ürünler için bilirkişi raporunda esas alınan verilerin doğruluğu denetlenmeden hüküm kurulması doğru görülmemiştir.
 
@@ -111,6 +121,8 @@ Aydın Asliye Ticaret Mahkemesi'nin 25/03/2025 Tarih, 2023/319 Esas, 2025/223 Ka
 
 ## Kayseri BAM 6. HD 2026/478 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196109700)
+
 Davalı ... vekilinin cevap dilekçesinden özetle; dosyadaki tüm bilgi ve belgelerin taraflarına tebliğ edilmediğini, bu davaya bakmakta görevli mahkemenin ticaret mahkemeleri olmadığını bu nedenle görevsizlik nedeniyle davanın reddine karar verilmesi gerektiğini, davacı taraflarca mahkeme nezdinde müvekkilleri ile talep edilen sigorta tazminatı hakkında rehin alacaklılarından herhangi bir muvafakat alınmadığını davanın aktif husumet yokluğu nedeniyle esastan reddi gerektiğini, müvekkilleri şirket nezdinde tanzim edilen sigorta poliçesi teminat kapsamında davacı kiracıyı koruma altına alan "kiracı mali mesuliyet teminatı" yer almamakla birlikte bu kapsamda işbu huzurda görülen davanın reddi gerektiğini, dava dışı davacı şirket sigortalısı tarafa belirtilen alışveriş merkezinde kiracı konumunda bulunmakla birlikte yaşanan hava muhalefeti nedeniyle ortaya çıkan zarar ve hasarın giderilmesi amacıyla bu davanın açıldığını; müvekkilinin bir sorumluluğundan bahsedilmesi için mutlak suretle meydana gelen hasarın poliçe teminat kapsamı dahilinde yer alması gerektiği gibi aynı zamanda zarar görene de söz konusu teminatın sağlanması gerektiği; davacının zarar gören ilgili alışveriş merkezinde
 kiracı olarak bulunduğunu, müvekkilleri şirket nezdinde tanzim edilen sigorta poliçesi kapsamında kiracı mali mesuliyet teminatı yer almadığını; bu nedenle müvekkili şirketin sorumluluğunun bulunmadığını; zamanaşımı definin ve usuli itirazlarının dikkate alınarak davanın reddini, harç yargılama giderleri ve vekalet ücretinin davacıya yükletilmesini talep etmiştir.
 
@@ -128,6 +140,8 @@ HMK'nın 353/1-a.6 md. Gereğince, Kayseri 2. Asliye Ticaret Mahkemesi 'nin 2023
 
 ## İstanbul BAM 13. HD 2025/1022 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160544200)
+
 Bu durumda mahkemece, konusunda uzman bir bilirkişi ya da bilirkişi heyetine yukarıda belirtilen ilkeler çerçevesinde davalı banka kayıtları üzerinde inceleme yaptırılarak asıl davaya konu takipte talep edilen alacağın dosyaya sunulan genel kredi sözleşmeleri kapsamında kullandırılıp kullandırılmadığı, kullandırılmış ise hangi tarihli genel kredi sözleşmesi kapsamında kullandırıldığı, bu ... de Davalı-karşı davacılar ve birleşen dosyanın davacıları ... ve ..'un geçerli kefaletlerinin olup olmadığı ve birleşen dosyadaki davaya konu icra takibindeki takibe dayanak senedin hangi kredi sözleşmesinin teminatı olarak verildiği,bu senedin asıl davadaki kredi borcununda teminatı olup olmadığı,bu senetten kaynaklı birleşen dosya davacılarının davalı bankaya birleşen dava tarihi itibariyle borçlu olup olmadıkları hususunda denetime elverişli rapor alınarak sonucuna göre karar verilmesi gerekirken eksik inceleme ile karar verilmesi yerinde görülmemiştir." gerekçesiyle kararın kaldırılmasına karar verildiği anlaşılmıştır.Mahkememizce davalı banka kayıtları üzerinde inceleme yapılmak suretiyle asıl davaya konu takipte talep edilen alacağın dosyaya sunulan genel kredi sözleşmeleri kapsamında
 kullandırılıp kullandırılmadığı, kullandırılmış ise hangi tarihli genel kredi sözleşmesi kapsamında kullandırıldığı, bu ...'de Davalı-karşı davacılar ve birleşen dosyanın davacıları ... ve ...'un geçerli kefaletlerinin olup olmadığı ve birleşen dosyadaki davaya konu icra takibindeki takibe dayanak senedin hangi kredi sözleşmesinin teminatı olarak verildiği,bu senedin asıl davadaki kredi borcununda teminatı olup olmadığı,bu senetten kaynaklı birleşen dosya davacılarının davalı bankaya birleşen dava tarihi itibariyle borçlu olup olmadıkları hususunda rapor düzenlenmesi bakımından bilirkişi incelemesi yapılmıştır.24.01.2021 tarihli bilirkişi raporunda; "Bankanın kullandırdığı 7 adet krediden ötürü borçluların sözleşme kefili sıfatıyla borçlu olduğunu, ayrıca sözleşme olmasa dahi, bono kefili sıfatıyla birleşen dava tarihi itibariyle borçlu bulundukları kanaatin varıldığını, değerlendirmeleri, meselenin asli ve nihai hukuki takdiri ile tavsifi 6100 s.
 
@@ -141,6 +155,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davalı / karşı davacı / birleşe
 
 ## İstanbul BAM 13. HD 2025/358 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137808900)
+
 Açık hesap ilişkisinde taraflar tek taraflı ya da karşılıklı olarak alacaklarını hesaba kaydedip belirli hesap dönemlerine bağlı kalmaksızın hesaplaşma yaptıklarından, bu ilişkiye TTK’daki cari hesaba ilişkin hükümleri uygulanamaz.Taraflar arasındaki ilişkinin cari hesaba değil açık hesap ilişkisine dayalı olduğu anlaşılmış ve mahkememizce bu yönde yargılama sevk ve idare edilmiştir.25/10/2019 tarihli ara karar ile dosyanın bir mali müşavir bilirkişisine tevdi edilerek bilirkişi raporu alınması yönünde ara karar kurulmuş ve 20/12/2019 tarihli bilirkişi raporu mahkememize teslim edilmiştir.Bilirkişi kök raporunda özetle;"Davacı tarafından 26.06.2018 tarihinde kesilen 24.937.14 TL vade farkı faturasının ve davalı tarafından gönderilen davacı tarafın cari hesabında yer almayan yukarıda ayrıntısı gösterilen satış ve iade faturalarının mahkemenizce kabul edilmemesi halinde davacı tarafın davalı tarafından topiam da 81.643.96 TL alacaklı olacağı kanaatine varılmıştır.İİK 67/2 maddesi uyarınca takibin fatura ve cari hesaba dayanması bu kapsamda belirlenebilir ve likit olması sebebi ile ayrıca davacının %20 oranında olmak üzere 16.328.78TL icra inkar tazminatı talebinde bulunabileceği
 kanaatine varılmıştır. Gereği takdirlerinize saygılarımla arz olunur.Meselenin asli ve nihai hukuki takdiri ve tavsifi 6100 sayılı HMK'nın md. 266/c.2 vemd.279/4 ahkâmıyla 6754 sayılı Kanun'un md.3/3 hükmü gereği tamamen ve münhasıran muhterem Mahkemeye aittir.İş bu raporum 30 sayfa ve 3 nüsha olarak hazırlanıp sunulmuştur. " şeklinde tespitte bulunduğu görülmüştür.Mahkememizin 10/12/2020 celse tarihli duruşmasında "Davalı tarafça sunulan 20/10/2020 tarihli evraklar incelenerek hangi iade faturalarının mal iadesine hangi faturaların vade farkı faturasına ilişkin iade faturaları olduğu belirtilerek ve incelenmek suretiyle takip tarihi ile dava tarihi itibariyle tarafların borç alacak durumunu belirtir ek rapor alınmasına," şeklinde ara kurulmuş olup dosya ek rapor alınmak üzere bilirkişiye tevdi edilmiştir.Bilirkişi 1. Ek raporunda özetle;"Sonuç 1: "Davacı tarafından kesilen faturalarda vade günü 90 gün olarak yazılı olduğu görülmüştür.
 
@@ -150,6 +166,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davalının istinaf başvurusunun 610
 
 ## İstanbul BAM 13. HD 2025/258 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125004800)
+
 Hukuk öğrenimi görmüş kişiler, hukuk alanı dışında ayrı bir uzmanlığa sahip olduğunu belgelendirmedikçe, bilirkişi olarak görevlendirilemez." HMK m. 279 uyarınca; "Bilirkişi, raporunda ve sözlü açıklamaları sırasında çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hususlar dışında açıklama yapamaz; hâkim tarafından yapılması gereken hukuki nitelendirme ve değerlendirmelerde bulunamaz. "Yine 6754 sayılı Bilirkişilik Kanunu m. 3/2 uyarınca; "Bilirkişi, raporunda çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hususlar dışında açıklama yapamaz; hukuki nitelendirme ve değerlendirmelerde bulunamaz."Aynı zamanda Bilirkişilik Kanunu m.
 13/ç bendi uyarınca, "Bilirkişiler, aşağıdaki şartlardan birinin gerçekleşmesi hâlinde sicilden ve listeden çıkarılır: ... ç) 3'üncü maddede belirtilen temel ilkelere aykırı olarak bilirkişilik faaliyetinde bulunulması." denildiğini,Bilirkişiler tarafından özel ve teknik bilgi dışında, hukuki yorum, hukuki nitelendirme ve değerlendirme yapılamayacağını, oysa bilirkişi raporlarının objektif, tarafsız ve yargıtay denetimine elverişli biçimde hazırlanmadığını, raporlarda hukukun temel ilkeleri gözetilmeksizin hukuki nitelendirme ve değerlendirmelerde bulunulduğunu, kararda da bu değerlendirmelerin esas alındığını, kararın bu yönüyle de hukuka aykırı olduğunu beyanla, istinaf kanun yoluna başvurusunun kabulü ile İstanbul Anadolu 8. Asliye Ticaret Mahkemesinin 03.03.2022 tarihli, 2019/488 E. - 2022/162 K. sayılı kararının kaldırılmasına ve yapılacak yargılama neticesinde davanın kabulüne; yargılama giderleri ile vekalet ücretinin karşı tarafa yüklenmesine, karar verilmesini talep etmiştir.
 
@@ -158,6 +176,8 @@ Hukuk öğrenimi görmüş kişiler, hukuk alanı dışında ayrı bir uzmanlı�
 HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2024/1194 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055266800)
 
 Asliye Ticaret Mahkemesi 2018/770 E. Sayılı dosyadan alınan 17.7.2019 tarihli bilirkişi raporunda "İhtarname tarihi olan 31.05.2018 tarihi itibariyle davalının 9.973,77 EURO sigorta borcu, 1.041,77 TL diğer masraf borcu olduğu görülmektedir. Davalının işbu borcu ihtarnamede verilmiş 60 günlük süre içerisinde kapatmadığı tespit edilmiştir.
 Kanuni sürenin sona erdiği 6.8.2018 tarihinde davalının halen 9.454,84 EURO sigorta borcu ve 1.577,75 TL masraf borcu bulunmaktadır." şeklinde değerlendirme yapıldığını, Davalının temerrüte düştüğü; müvekkili kurumun sözleşmeyi feshetme hakkı olduğu; finansal kiralama konusu malların davalı tarafından davacı şirkete aynen iade ve teslimi koşullarının oluştuğu konusunda tespitleri sabit olduğunu, Bilirkişinin 17.07.2019 tarihli raporun sonuç kısmının 7. maddesinde yapılan işlemlerin hakkaniyete uygun olmadığına dair tespiti ise 6100 sayılı Hukuk Muhakemeleri Kanunu 273 ve 279. maddeleri ile 6754 Sayılı Bilirkişilik Kanunu 3. maddesi 2. fıkrasında belirtildiği üzere bilirkişi tarafından hukuki nitelendirme yapılması nedeniyle kabul edilemeyeceğini, bu tespitin hükme esas teşkil edemeyeceğini, 05.08.2019 tarihli bilirkişi raporuna beyan dilekçelerine rağmen Yerel Mahkemenin gerekçeli kararının 5. ve 6. sayfalarında TMK m.
@@ -170,6 +190,8 @@ Noterliği’nden keşide edilen, 31/05/2018 tarih ve ... yevmiye numaralı İht
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davacı vekili tarafından asıl davaya yönelik yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2024/683 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037404600)
 
 Davacı vekili, 17.05.2016 tarihinde davalıların işleteni ve zorunlu mali mesuliyet sigortacısı olduğu ... plakalı aracın davacının sevk ve idaresindeki ... plakalı motorsiklete çarpması sonucu meydana gelen trafik kazasında davacının yaralandığını ve malul kaldığını, davalı sigorta şirketine 31.08.2020 tarihinde başvurmalarına rağmen ödeme yapılmadığını belirterek HMK’nun 107 maddesi gereğince fazlaya ilişkin hakları saklı tutularak 50 TL geçici işgörmezlik, 50 TL sürekli işgöremezlik tazminatı olmak üzere toplam 100 TL maddi tazminatın kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -190,6 +212,8 @@ Somut olayda hükme esas alınan 10.12.2021 tarihli aktüer bilirkişi raporunda
 Davacı vekilinin istinaf başvurusunun KABULÜ ile; HMK’nın 353/1.a-6 maddesi gereğince ilk derece mahkemesi kararının KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2024/520 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018369500)
 
 Davacı vekili dava dilekçesinde, müvekkiline kaldırımda beklediği esnada ... plakalı firari araç sürücüsünün ağır kusurlu olarak çarpması neticesinde ayağının kırıldığını belirterek, 1.000,00 TL maddi tazminatının fazlaya dair dava ve ıslah hakları saklı kalmak kaydıyla olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -213,6 +237,8 @@ Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle maddi tazminat iste
 Yukarıda da değinildiği üzere hâkim, 6100 sayılı Kanun'un 282. maddesinin açık hükmünün de bir gereği olarak bilirkişinin oy ve görüşünü diğer delillerle birlikte serbestçe değerlendirir. Bilirkişi incelemesi sonucu alınan görüş bir takdiri delil olduğundan hâkim gerekçelerini açıkça ortaya koymak suretiyle bilirkişi raporunun aksine de karar verebilir (Murat Atalı/... Ermenek/Ersin Erdoğan, Medeni Usul Hukuku, Ankara 2019, s.536). Hâkimin bu konudaki takdir hakkını rasyonel esaslara göre kullanması yeterlidir (İlhan E. Postacıoğlu, Medeni Usul Hukuku, ... 1975, s.655).
 
 ## İstanbul BAM 13. HD 2024/427 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009660100)
 
 DAVALI VEKİLİ İSTİNAF DİLEKÇESİNDE ÖZETLE; Kararı istinaf eden davacı taraf ... A.Ş.'nin, dava dilekçesinde davaya konu Taş Yünü Panellerini ...
 

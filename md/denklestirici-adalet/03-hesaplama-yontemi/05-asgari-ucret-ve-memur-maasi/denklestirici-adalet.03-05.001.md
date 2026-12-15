@@ -39,6 +39,8 @@ Hal böyle olunca, İlk Derece Mahkemesince; davacıların murisi tarafından ö
 
 ## Yargıtay 3. HD 2024/3616 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091702400)
+
 Davacı vekili; davalının müvekkilinin kız kardeşi olduğunu, yaptıkları anlaşmada davalıya ait işyerinin müvekkiline verilmesi, müvekkiline ait yazlığın satılarak deniz gören bir yazlık alımı yapılarak davalıya teslim edilmesinin kararlaştırıldığını, anlaşma gereğince müvekkiline ait yazlığını satıp üzerine bedel ekleyerek aldığı yazlığı davalıya teslim edip taahhüdünü yerine getirdiğini, karşı edimin yerine getirilmesi amacıyla ilgili kurumlara gidildiğinde taşınmazın sit alanında bulunması nedeniyle kat mülkiyetine geçişinin yapılamadığının öğrenildiğini, bu nedenle tapudaki devrin sorunlar çözüldükten sonra yapılacağı hususunda anlaşıldığını, işyerini 10 yıl süre ile fiillen, 10 yıl süre ile de kiraya vererek malik sıfatı ile kullandığını, satmak istediği zaman davalı tarafından tapunun devri için gerekli işlemlerin yapılmadığını ve temel ilişkinin inkar edildiğini ileri sürerek; davaya konu işyerinin tapusunun iptali ile adına tescilini, olmadığı takdirde işyerinin rayiç değerinin tespiti ile bu bedelin davalıdan tahsilini, bu da olmadığı takdirde kendisi tarafından davalıya teslim edilen yazlığın tapusunun iptali ile adına tescilini, ya da davalının isteği halinde yazlığın
 rayiç bedelinin tespiti ile bu bedelin davalıdan tahsiline karar verilmesini istemiş; 22.05.2014 tarihli dava dilekçesine ek olarak sunduğu dilekçede ise, davalı adına tescil edilen yazlığın değerinin ihtarnamenin davalıya tebliğ tarihi olan 18.04.2014 tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsilini talep etmiştir.
 
@@ -56,6 +58,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Ge
 
 ## Yargıtay 3. HD 2020/5283 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618535400)
+
 Davacı, davalı şirketten 'hisseli gayrimenkul satış sözleşmesi' ile tatil amaçlı devre mülk adı altında gayrimenkul hissesi satın aldığını, sözleşmeye konu ... İli, ... İlçesi Yaylabağı köyü, 105 ada 128 parsel sayılı arsa vasıflı taşınmazda C blok 2.
 
 …
@@ -69,6 +73,8 @@ Her dava açıldığı tarihteki fiili ve hukuki duruma göre karara bağlanır.
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, (2) numatralı bentte açıklanan nedenlerle hükmün HUMK'un 428. Maddesi uyarınca, davalı yararına BOZULMASINA …
 
 ## Yargıtay 8. HD 2020/2193 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586511200)
 
 Davalı ... vekili, davanın reddini savunmuştur.
 
@@ -85,6 +91,8 @@ O halde, taraflarca düzenlenen sözleşmede satış parası ve miktarı belirti
 SONUÇ: Asıl ve birleşen davalarda davacılar vekilinin temyiz itirazları yukarıda (2). bentte gösterilen sebeplerle yerinde görüldüğünden kabulü ile hükmün 6100 sayılı HMK'nin Geçici 3.maddesi yollamasıyla 1086 sayılı HUMK'un 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/809 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/507209300)
 
 Davacı davalı müteahhit şirketten 2011 yılında bir konut satın aldığını, 190.000,00 TL satış bedelini davalıya ödediğini, ancak davalının daireyi teslim etmediği gibi tapudan da devretmediğini, taraflar arasında imzalanmış olan sözleşmenin 4. maddesine göre 12.500,00 TL gecikme bedeli, daire içine yaptırdığı imalatlar için şimdilik 1.000,00 TL, manevi tazminat olarakda 5.000,00 TL' nin davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -106,6 +114,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davacının sair karar d�
 
 ## Yargıtay 3. HD 2018/11664 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/463355800)
+
 Davacı; üçüncü kişiler adına tapulu taşınmazı, kendi hissesi bulunduğu, diğer hissedarların da adına hareket ettiğini söyleyen davalıdan özel parselasyon numarası ile 25.10.1986 tarihinde satın ve teslim aldığını, ancak taşınmazın üçüncü kişiler adına tescil edildiğini, bu yüzden aynı taşınmazı tapu maliklerinden yeniden rayiç bedel ödeyerek satın almak zorunda kaldığını bildirerek taşınmazın rayiç değeri ile, tapuyu alırken vakıf şerhi nedeniyle ödemek zorunda kaldığı taviz bedelinin faizi ile tahsiline karar verilmesini talep etmiştir.
 
 Davalı Yücel; davanın zamanaşımına uğradığını, davacının talebinin fahiş olduğunu, taşınmazın başkasının arazisinde kalmasının kendi kusuru olmadığını, davacının tapuyu alamayacağını bildiğini, temerrüt gerçekleşmediğini savunarak davanın reddini istemiştir.
@@ -126,6 +136,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 3. HD 2018/10746 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/469366900)
+
 Davacı; ... İlçesi, ... Mahallesi, ...
 
 …
@@ -135,6 +147,8 @@ Mevkii 70 sayılı parselin 300 m2’lik kısmı olduğu, sözleşme bedelinin 2
 alınarak hüküm tesisi, usul ve yasaya aykırı olup, bozmayı gerektirir.Kabule göre; farklı bilirkişilerden 2 adet raporu alındığı, alınan raporlar arasında hesaplama yöntemi ve sonuca dair çelişkilerin olduğu, mahkemece en son alınan rapora itibar edilerek hüküm kurulduğu, hükme esas alınan raporda, hesaplamaya dahil edilen sözleşme tarihindeki asgari ücret miktarının Çalışma ve Sosyal Güvenlik Bakanlığı Çalışma Genel Müdürlüğü verileri ile uyuşmadığı anlaşılmıştır.Mahkemece, raporlar arasındaki çelişkinin giderilmesi için önceki bilirkişiler dışında oluşturulacak uzman bilirkişi kurulundan Yargıtay taraf denetimine elverişli ayrıntılı rapor alınmak suretiyle hasıl olacak sonuca uygun bir karar verilmesi gerekirken, raporlar arasındaki çelişki giderilmeden, yazılı şekilde hüküm tesis edilmesi doğru görülmemiştir.SONUÇ: Yukarıda birinci bendde açıklanan nedenlerle davalıların sair temyiz itirazlarının reddine, ikinci bendde açıklanan nedenlerle hükmün HUMK.nun 428.
 
 ## Yargıtay 3. HD 2018/4734 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421976200)
 
 Davacı vekili; davalının 18.08.1972 tarihli tapusuz taşınmaz satış senedi ile 25 dönüm tarlayı alıcılar ..., ... ve ...'a 75.000 TL karşılığında sattığını, taşınmazın zilyetliğini devrettiğini ve bedelini tamamen aldığını ancak ...Kadastro Mahkemesinin 1976/50 Esas ve 2006/32 Karar sayılı davası ile taşınmazın üçüncü kişiler adına tescil edildiğini, kararın 07.07.2009 itibariyle kesinleştiğini, taşınmazın davacıların elinden çıkması ile zararın doğduğunu belirterek taşınmazın davacının elinden çıkma tarihi olan 07.07.2009 tarihindeki rayiç bedelinin davacıya ödenmesine ve fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 7.100,00 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep ve dava etmiş, 15.02.2012 havale tarihli dilekçesiyle 07.07.2009 tarihi itibariyle taşınmazın değerinin hesaplanarak davalıdan tahsili, bu mümkün olmazsa 75.000 TL’nin 07.07.2009 tarihi itibariyle ulaştığı değerin denkleştirici adalet ilkesi gereğince hesaplanarak davalıdan tahsilini istemiştir.Davalı; zamanaşımı ve husumet itirazında bulunarak taşınmazı 1970’de satın aldığını, 2009’a kadar da zilyedi olduğunu, senedin geçersiz olduğunu ileri sürerek, davanın
 reddine karar verilmesini dilemiştir.Mahkemece; harici satış sözleşmesinde ödenen bedelin güncel değerine ilişkin olarak hazırlanan 04.12.2015 tarihli rapor ve dava değeri doğrultusunda davanın kabulüne, 7.100,00 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacılara verilmesine karar verilmiş, hüküm taraflarca temyiz edilmiştir.
@@ -152,6 +166,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenle davacının tüm, davalın�
 
 ## Yargıtay 23. HD 2018/4344 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/440461500)
+
 Davacı vekili, davalı kooperatifin ortağı olan davalılardan ...’nin hissesini davalı ...’e 18.05.2002 tarihinde devrettiğini, davalı ...’in de devraldığı hisseyi davacı ...’ye 10.06.2002 tarihinde 15.000,00 TL bedelle devrettiğini, protokolün ... yerine davalı ... tarafından imzalandığını, protokol ile kararlaştırılan 10.000,00 TL’nın peşinen ödendiğini, davalı ... ile davalı ... arasındaki devir protokolüne göre ödemelerin bitmesi halinde devir teslim işleminin yapılacağının kararlaştırıldığını, davalı ...’in davalı ...’ye 25.07.2002 tarihinde yapacağı ödemeyi yapmadığını, davalı kooperatifin davacı ...’yi 26.08.2002 tarihli kararla ortaklığa kabul ettiğini, ortaklığa kabul kararı sonrasında davalı kooperatifin davacıyı hiçbir genel kurul toplantısına çağırmadığı gibi anılan ortaklığa kabul kararının iptal edildiğini, oysaki davacının ihraç edileceğine dair hiçbir ihtarname gönderilmediğini ileri sürerek davacının davalı kooperatifin ortağı olduğunun tespiti suretiyle muarazanın önlenmesine karar verilmesini talep ve dava etmiş, 12.03.2009 tarihli ıslah dilekçesiyle, davayı tamamen ıslah ettiklerini, davacıya tahsis edilen dairenin rayicinin 45.000,00 TL olduğunu belirterek
 öncelikle davacının davalı kooperatif ortağı olduğunun tespitine, olmaması halinde 45.000,00 TL’nın davalılardan ... ve ...’den temerrüt faiziyle tahsiline karar verilmesini istemiştir.
 
@@ -165,6 +181,8 @@ edilmeyen karar nedeni ile müktesep hakkının oluştuğu ve davalı ... aleyhi
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı ... vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 3. HD 2017/3867 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/358492000)
 
 Davacı dilekçesinde; dava dışı ...'nun davaya konu ... ili Güzelbahçe ilçesinde kain 86 p.ile 2 pafta 808 p.de kayıtlı taşınmazlar için diğer tapu malikleri ile birlikte dava dışı 3.kişi konumundaki SS.Sakinkent Konut Yapı Koop. ile ... 8.
 
@@ -183,6 +201,8 @@ Hal böyle olunca, mahkemece; yukarıda ifade edilen yasa hükümleri ve açıkl
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının reddine; ikinci bentte açıklanan nedenlerle hükmün HUMK.nun 428. maddesi gereğince davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/12962 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/226304400)
 
 Davacı, davalı ile imzalanan devre tatil sözleşmesi gereğince, ... İlçesi,...mevkiinde bulunan 911 ve 1139 parsel sayılı taşınmazlar üzerindeki ... Sitesinde D bölgesinde bulunan 107 kapı nolu evin 10 nolu döneminin devre tatil hakkına sahip olduğunu, davalının sözleşmenin 12.
 

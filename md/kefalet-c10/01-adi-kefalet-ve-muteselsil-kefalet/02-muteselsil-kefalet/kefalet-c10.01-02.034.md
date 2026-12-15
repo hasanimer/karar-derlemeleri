@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2023/421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912958100)
+
 Davacı vekili, müvekkili bankanın ... şubesi ile davalı borçlu ... Nak. Liman Hiz.
 
 …
@@ -42,6 +44,8 @@ Davacı banka ile davalı ... Nak. Liman Hiz. İnş. Oto. Pet. Ürün. San ve Ti
 
 ## İstanbul BAM 12. HD 2023/382 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875296400)
+
 …
 
 : Talep, genel kredi sözleşmesi, kat ihtarına dayalı verilen ihtiyati haciz kararına itiraza ilişkindir. İhtiyati hacze itiraz İİK'nın 265. maddesinde düzenlenmiş olup; Borçlu kendisi dinlenmeden verilen ihtiyatî haczin dayandığı sebeplere, mahkemenin yetkisine ve teminata karşı; huzuriyle yapılan hacizlerde haczin tatbiki, aksi hâlde haciz tutanağının kendisine tebliği tarihinden itibaren yedi gün içinde mahkemeye müracaatla itiraz edebilir. Mahkeme, gösterilen sebeplere hasren tetkikat yaparak itirazı kabul veya reddeder.HMK'nun 17. maddesinde; "Tacirler veya kamu tüzel kişileri, aralarında doğmuş veya doğabilecek bir uyuşmazlık hakkında, bir veya birden fazla mahkemeyi sözleşmeyle yetkili kılabilirler. Taraflarca aksi kararlaştırılmadıkça dava sadece sözleşmeyle belirlenen bu mahkemelerde açılır" hükmüne yer verilmiştir. İhtiyati hacze itiraz eden borçlunun müteselsil kefil sıfatıyla imzaladığı Genel Kredi Sözleşmesi'nin 23.
@@ -50,6 +54,8 @@ Maddesi ile İstanbul Mahkeme ve İcra Müdürlükleri'nin yetkili olduğu düze
 HÜKÜM: Yukarıda açıklanan nedenlerle: İhtiyati hacze itiraz eden ... vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2023/323 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877251000)
 
 İlk derece mahkemesince 12/03/2021 tarihinde hükmün tashihi ve tamamlanması başlığı ile davalılar vekilinin talebi üzerine; "HMK'nın 304 ve 305/A maddeleri uyarınca; mahkememizin 04.02.2021 tarihli gerekçeli kararının 4. sayfasında yer alan dördüncü paragrafın; "Davalılar ... ve ...Şti yararına haklarındaki davanın red gerekçesine göre AAÜT uyarınca hesaplanan 4.080,00 TL, davalılar ... ve ... yararına reddedilen kısım yönünden AAÜT uyarınca hesaplanan 5.952,60 TL vekalet ücretinin davacıdan alınarak adı geçen davalılara ödenmesine" şeklinde değiştirilmesine karar verilmiştir.
 
@@ -71,6 +77,8 @@ de davalı kefil ... yönünden verildiği, takip tarihi itibariyle asıl borçl
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2023/314 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913343300)
 
 Yerel mahkemece verilen karar ile; "davacı banka ile davalılardan ... arasında 50.000,00.TL limitli Genel Kredi Teminat Sözleşmesi imzalandığı, bu sözleşmeye diğer davalıların kefil olarak katıldıkları, kefaletlerinin geçerli olduğu, bu sözleşme kapsamında ...' a 21/12/2015 tarihinde 20.000,00.TL, 22/12/2015 tarihinde de 30.000,00.TL tutarında krediler kullandırıldığı, davalının kredinin 15.000,00 TL' sinin bilgisi dahilinde olduğu, kalan kısmının kendisine ödenmediğini ve bilgisi dışında olduğunu ileri sürdüğü, ancak bu kredilerin kullanılması için ...' ın bankaya yazılı talimat verdiği, gerek bu talimat yazılarındaki gerekse bu kredilerin müşteriye ödenmesine ilişkin dekontlardaki imzaların ...' a ait olduğu, kendisinin imzaya itiraz etmediği, ceza dosyasında alınan ek bilirkişi raporunda da ...' ın kullandığı kredilerin zimmet miktarına eklenmediği anlaşıldığından davanın kısmen kabulüne, itirazın;
 Davalı ... yönünden 71.191,23.TL asıl alacak,10.539,52.TL işlemiş faiz, 526,98.TL BSMV, 279,38.TL ihtar gideri olmak üzere toplam 83.137,11.TL üzerinden, Davalı ... yönünden 50.000,00.TL asıl alacak, 7.305,75.TL işlemiş faiz ve 365,29.TL BSMV olmak üzere 57.671,04.TL üzerinden, Davalı ... yönünden 50.000,00.TL asıl alacak, 7.260,65.TL işlemiş faiz ve 363,03.TL BSMV olmak üzere 57.623,69.TL üzerinden iptaline karar verilmesi gerekmiştir.
@@ -94,6 +102,8 @@ olmadığı anlaşılmıştır.
 
 ## Sakarya BAM 7. HD 2023/287 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876487800)
+
 Davalı vekili cevap dilekçesinde özetle; davacının ileri sürmüş olduğu sebeplerin hukuki mesnetten yoksun olduğunu, davaya konu icra takibinin sebebi olan kredi sözleşmesi ve kefalet sözleşmesinin dava dilekçesi ekinde veya dosyada yer almadığından taraflarınca incelenemediğini, müvekkilinin kredi sözleşmesi ve kefalet sözleşmelerine ilişkin herhangi bir bilgisinin bulunmadığını, davacının dava dilekçesinde müvekkilleri için sorumlu oldukları miktarın ayrı gösterildiğini, bunun neden kaynaklandığını,, sebebinin ne olduğunun anlaşılmadığını, davacı ile dava dışı Özkar Konaklama Tesisleri A.Ş arasında imzalandığı iddia edilen kredi sözleşmesinin asıl muhatabının Özkar firması olduğu bütün sorumluluk ve yükümlülüklerin de şirkete ait olduğunu, müvekkili ...'ün dava dışı firmanın yetkilisi konumunda olduğunu, firma hakkında Kocaeli 1.
 
 …
@@ -107,6 +117,8 @@ Somut davada, ilk derece mahkemesince; davacı banka ile dava dışı Özkar Kon
 taksitli ticari kredi için 162.895,54 TL asıl alacak, ticari kredili mevduat borcu için 21.943,45 TL asıl alacak, bayi kart için 142.429,40 TL asıl alacak, ticari kredi kartı için 51.337,86 TL asıl alacak olmak üzere toplam 645.701,97 TL alacağı olduğu kabul edilmekle davanın kısmen kabulüne şeklinde karar verilmişse de verilen karar eksik inceleme ve araştırmaya dayalı yanılgılı kanaatle verildiği anlaşılmıştır.
 
 ## Ankara BAM 21. HD 2023/282 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873384300)
 
 Davalı ... Şirketi vekili cevap dilekçesinde özetle; dava konusu sözleşmenin müvekkilinin serbest iradesi ile kurulmadığını, emredici hükümlere, kamu düzenine ve kişilik haklarına aykırı olduğunu, talep edilen faizin yüksek olduğunu, takibe kötü niyetli olarak itiraz edilmediğini savunarak davanın reddine karar verilmesini istemiştir.
 
@@ -124,6 +136,8 @@ Davacı banka ile davalı ...AŞ'nin asıl borçlu, davalı ...AŞ ile davalı .
 İstinafa başvuran davalılar vekilinin istinaf ve davacı vekilinin katılma yolu ile istinaf başvurularının Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2023/218 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877251700)
 
 İLK DERECE MAHKEMESİ KARARI:
 İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Tüm dosya kapsamı, tarafların iddia ve savunmaları ile toplanan deliller ve alınan bilirkişi raporuna göre; davacı banka ile dava dışı ...dan arasında Genel Nakdi ve Gayri Nakdi Kredi Sözleşmesi imzalandığı, davalılarında bu sözleşmeyi müşterek borçlu ve müteselsil kefil sıfatıyla imzaladıkları, borçlu ve kefillerin ödemekle yükümlü oldukları tutarları ödemeyerek sözleşme hükümlerine aykırı davrandıkları, bunun üzerine hesap kat edilerek önce ihtar gönderildiği sonrasında icra takiplerine girişildiği, davalıların icra takiplerine itiraz ettikleri, itirazın iptali davaları açıldığı ve tüm dosyaların mahkememiz dosyasında birleştiği, bilirkişi incelemesiyle davalıların her bir icra dosyasında ödemeleri gereken asıl borç, faiz miktarı ve oranlarının tespit edildiği, davalılar işbu sözleşmeyi müşterek borçlu ve müteselsil kefil sıfatıyla imzaladıkları, sözleşmenin her maddesinden sorumlu olacaklarını beyan ve kabul ettiklerinden gayri nakdi kredilerden de sorumlu oldukları anlaşılmakla bilirkişi raporuyla tespit olunan değerler üzerinden asıl ve birleşen davaların kısmen
@@ -148,6 +162,8 @@ KARAR: Yukarıda açıklanan nedenlerle: 1-Asıl ve birleşen davalarda davalıl
 
 ## İstanbul BAM 12. HD 2023/208 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865910300)
+
 A.Ş. tarafından, finansal kiralama sözleşmesinde asıl borçlu sıfatına sahip ... San.Tic. Ltd. Şti. ve müteselsil kefillere karşı İstanbul ...İcra Dairesinin ... esas sayılı icra takip dosyası ile senede dayalı kira alacaklarının tahsili için 15.03.2012 tarihinde kambiyo senetlerine özgü haciz yolu ile takip başlatılmıştır. Her ne kadar davacı vekili sunduğu dilekçelerinde kira borçlarının 27.06.2010 ile 28.07.2012 tarihleri arasında ... tarafından ödendiğini beyan etmekte ise de malın iadesi davasında ibraz edilen finansal kiralamaya ilişkin evrakların incelenmesinde kira borçlarının tam ve zamanında ödenmediği, dolayısıyla 27.6.2010 tarihli taahhütname hükümlerinin davacı ... tarafından ihlal edildiği, TBK 97.madde gereği karşılıklı borç doğuran sözleşmelerde sözleşmenin ifasını talep eden tarafın önce kendi edimini ifa etmiş olması gerektiği, somut olayda davacının sözleşmeye göre kendi edimini ifa etmediği, kira borçlarını ödediğini beyan ettiği dönemde ... şirketi tarafından davalı şirkete yapılan ödemenin de 29.7.2012 tarihinde yapıldığı anlaşılmaktadır.
 Finansal kiralama sözleşmesinin 49 ay taksitle yapıldığı, 28.7.2012 tarihinden sonra finansal kiralama borçlarının tamamının davalı şirket tarafından yapıldığı hususunda ihtilaf bulunmamaktadır. Davacı; taşınmazını bu borç için ipotek ettiğini ileri sürmekte ise de; davacının asli edim borcu gerçekte kendi adına yapılan finansal kiralama bedellerini ödemektir. Finansal kiralama borcu bittiğine göre ipotek bedelsiz kalmış olup, kiralayan tarafından ipoteğe de başvurulmadığı anlaşılmakla davacının taşınmazını ipotek vermesi davalı şirket yararına maddi bir külfete katlanmak olarak kabul edilemez. Davalı şirketin ise, kira bedeli ödeme borcu bittiğinde mülkiyeti devir borcu bulunmaktadır. Davacı kira bedellerini ödeyecek, inançlı işlem gereği finansal kiralama borcu bittiğinde mülkiyeti devir alacak davalı şirket taahhüt ettiği üzere mülkiyeti davacıya veya göstereceği kişiye devir edecektir.
 
@@ -159,6 +175,8 @@ Buna göre davacı ödediğini iddia ettiği kira bedellerini ancak sebebsiz zen
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalılar vekilinin istinaf başvurusunun kabulüne; Bakırköy 7. Asliye Ticaret Mahkemesi'nin 14/01/2020 tarih 2015/1142 Esas 2020/32 Karar sayılı kararın HMK.'nın 353(1)b-2 gereği KALDIRILMASINA; "Yerinde olmayan davanın REDDİNE …
 
 ## İzmir BAM 17. HD 2023/184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864982500)
 
 Dava, genel kredi sözleşmesinden kaynaklı icra takibine yapılan itirazın iptali istemine ilişkindir.
 

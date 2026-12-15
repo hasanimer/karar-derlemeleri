@@ -114,6 +114,8 @@ Eskişehir Asliye Ticaret Mahkemesi'nin 19/12/2024 tarihli ve 2021/107 Esas 2024
 
 ## Ankara BAM 23. HD 2026/1084 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207465500)
+
 Davalı kooperatif vekili özetle: Davacı sigorta şirketinin TTK'nın 1472. maddesi uyarınca sigortalının haklarına halef olduğunu ve iş bu davayı açtığını, davacı sigorta şirketinin halefi olduğu sigortalı ve müvekkili yönetim ile davalı güvenlik şirketi arasındaki hukuki ilişki 4077 sayılı Yasa kapsamında bulunduğundan görevli mahkemenin Tüketici Mahkemesi olduğunu, sigorta poliçesine göre kıymetli eşyaların ancak kilit altında tutulmaları koşuluyla teminata dahil edildiklerini, sigortalıya ait evde kasa bulunmadığı, çalınan kıymetli eşyaların kilitli çekmecede dahi tutulmadıkları açıkça belirtildiğinden sigorta şirketince teminat dışında ödeme yapıldığının anlaşıldığını, bu durumun sigortacının rücu hakkını ortadan kaldırdığını savunarak davanın reddini istemiştir.
 
 …
@@ -175,6 +177,8 @@ Finansal ve teknik yönlerden ayrıntılı olarak sunulan tespit ve analizlere d
 HMK'nın 353/1.b.1. maddesi uyarınca, asıl davada davacı ve birleşen davada davacılar vekillerinin istinaf başvurularının ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 3. HD 2026/871 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203045300)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin, davalı şirketin ... sözleşme hesap nolu müşterisi olduğunu, davalı tarafından müvekkili aboneliğine ait usule aykırı/kaçak elektrik kullanımı yapıldığından bahisle 338.616,94 TL ve 338.981,33 TL bedelli iki ayrı ceza faturası tanzim edilmek suretiyle toplam 677.598,27-TL fatura düzenlendiğini , bu durumun açıkça hukuka aykırı olduğunu, ilgili aboneliğin bilgileri dahilinde herhangi bir kaçak elektrik kullanımı ve usule aykırı tasarrufu bulunmadığını, taraflarına tebliğ edilmiş bir kaçak kullanım tutanağı/ceza tutanağı da mevcut olmadığını, davalı kurumun kaçak elektrik nedeniyle ancak 83.475-TL ceza tahakkuku yapabileceğini, , kabul anlamına gelmemekle birlikte müvekkilinin kaçak elektrik kullandığı iddiasının doğru olması ihtimalinde dahi ,uygulanan ceza miktarının yönetmeliğe ve diğer mevzuat hükümlerine aykırı olduğunu, işletmenin kaçak elektrik tutanağı tutulduktan önceki ve sonraki dönem elektrik kullanımında hayatın olağan akışına aykırı bir değişiklik meydana gelmediğini, müvekkilinin işletmede kullandığı elektrikli cihazların oldukça az sayıda ve elektrik kullanımının da oldukça sınırlı olduğunu, aboneliğe ait taşınmazda
 müvekkilinin kiracı olarak bulunmakta ve çorap imalatı faaliyeti yürütmekte olduğunu ,kabul anlamına gelmemekle birlikte, kaçak elektrik kullanımının bulunması halinde, ne zamandan itibaren kaçak elektrik kullanıldığı ve bu dönemden sonra tahakkuk eden faturalarda neden elektrik kullanım miktarının artmadığı hususunun cevaplandırılması gerektiğini, müvekkilinin sayaca herhangi bir müdahalesi olmadığını, bir kaçak söz konusu ise bunun sebebinin müvekkil değil davalıya ait saatin bozuk olması olabileceğini, müvekkilinin dava konusu faturalar ve ceza miktarları yönünden davalı kuruma herhangi bir borcu olmadığının tespitine, bu taleplerinin kabul edilmemesi halinde tahakkuk ettirilen cezanın gerçekte ne miktar bir kaçak söz konusu ise bununla uyumlu hale getirilmesi için yeniden değerlendirmeye tabi tutularak belirlenmesini talep etmiştir.

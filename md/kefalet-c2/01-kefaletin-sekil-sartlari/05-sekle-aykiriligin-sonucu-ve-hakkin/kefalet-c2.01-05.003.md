@@ -40,6 +40,8 @@ HMK'nın 353/1.b.1 maddesi uyarınca, davalı vekilinin istinaf başvurusunun es
 
 ## Ankara BAM 21. HD 2026/436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205372000)
+
 Davacı vekili dava dilekçesinde özetle; davacı bankanın alacaklısı olduğu davalı borçlu ... tarafından Ankara 2. Asliye Ticaret Mahkemesi'nin 2018/933 Esas sayılı dosyası ile konkordato talebinde bulunulduğunu ve Ankara 2. Asliye Ticaret Mahkemesi'nin 06/11/2020 tarih ve 2020/626 Karar sayılı kararı ile davalı borçlunun konkordato projesinin tasdikine karar verildiğini, davacı tarafından, konkordato sürecinde , davalı borçlunun 52...28 no.lu kredi kartından kaynaklanan 18.129,12 TL, 524...71 no.lu kredi kartından kaynaklanan 6.238,68 TL, Artı Para borç tutarı 3.075,25 TL olmak üzere toplam 27.443,05 TL bireysel riskinden kaynaklı alacağı ile borçlu ...'in müşterek borçlu müteselsil kefil sıfatıyla imzalamış olduğu 18/07/2012 tarih ve 3.500.000,00 TL bedelli Genel Kredi Sözleşmesine dayalı olarak ...
 
 …
@@ -64,6 +66,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## Ankara BAM 27. HD 2026/401 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205830100)
+
 Bankasının müvekkilinin kendisinin ifasını gerçekleştireceği ana sözleşme bakımından yine müvekkilinin kendi lehine teminat mektubu düzenlemesini kabul etmiş olacağını ki bankacılık uygulamasının böyle bir işleme müsaade etmeyeceğini, müvekkili ile ... arasında imzalanan alt yüklenicilik sözleşmesinden Kuvey’te asıl işveren olan ... ve ... arasında imzalanan sözleşmenin bir bölümünün işbu sözleşmeye konu edildiğinin açıkça anlaşılabilir olduğunu, müvekkili ile ... arasında imzalanan "Niyet Metubu"nda da ... ana sözleşmenin bir parçasına ilişkin yapma taahhüdünün belirtildiğini, alt yüklenicilik sözleşmesindeki taahhütler bakımından kefalet veren bir mektubun doğru bir numara içermediğinin iddia edilmesinin iyiniyetin suistimali ve hakkın kötüye kullanımı olduğunu, gerek sözleşme içeriğinden gerek teminat mektubu metninden gerekse teminat mektubu bedelinden, mektubun verilme amacının net bir şekilde anlaşıldığını, müvekkili ile ... arasında imzalanmış alt yüklenicilik sözleşmesi Kuveyt hukukuna tabii olup ve sözleşmenin esası hakkındaki inceleme bakımından Kuveyt mahkemelerinin yetkisi bulunduğunu, gerek sözleşme hükümleri gerekse URDG kuralları bakımından, Türk mahkemeleri
 tarafından yapılan incelemenin yetki aşımı olduğunu, müvekkili ile ... arasında imzalanmış alt yüklenicilik sözleşmesinin 4. maddesinde, taraflar arasında işbu sözleşmeden kaynaklı çıkabilecek uyuşmazlıklar bakımından Kuveyt mahkemelerinin yetkili olduğunun açıkça tespit edildiğini, sözleşmenin Kuveyt hukukuna tabi olduğunu, Kuveyt Büyükelçiliğinden alınan yazının mahkeme kararına dayanak gösterilmesinin doğru olmadığını, Büyükelçiliğin Kuveyt hukuku hükümlerine tabi bir sözleşmenin geçerliliği/geçersizliği hakkında kanaat belirtemeyeceğini, teminat mektubu açısından tarafların ... ile ...
 
@@ -72,6 +76,8 @@ tarafından yapılan incelemenin yetki aşımı olduğunu, müvekkili ile ... ar
 Davalı- birleşen davada davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince esastan reddine …
 
 ## Ankara BAM 21. HD 2025/1852 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194295100)
 
 Davacı asil dava dilekçesinde özetle; davalı borçlu ile davacının ortak olduklarını, dava dışı ... Sağlık Ürünleri San. İç ve Dış Tic.
 
@@ -91,6 +97,8 @@ Kanunun aradığı geçerlilik şekil sakatlığının sonradan ileri sürülmes
 
 ## İzmir BAM 11. HD 2025/1576 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180274600)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davacı tarafça, davacı banka ile davalılardan ... ..
 
 …
@@ -108,6 +116,8 @@ Her ne kadar ilk derece mahkemesince davalı ...'ın istifa ettiğini bildirdiğ
 İzmir 1. Asliye Ticaret Mahkemesince verilen 01.12.2022 gün ve 2019/503 Esas - 2022/1086 Karar sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2025/1315 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182234600)
 
 Davacı vekili dava dilekçesinde özetle; davalının dava dışı asıl borçlu ... ... Ltd. Şti ile aralarında akdedilen sözleşmelerle müvekkilinin bir ilgisinin bulunmadığını, davalının bu sözleşmelere dayanarak müvekkili aleyhine icra takibi başlattığını, sözleşmelerde müvekkilinin kefalet imzası da bulunmadığını, müvekkiline ait olduğu iddia edilen herhangi bir imza varsa bu imzaların müvekkiline ait olup olmadığının tespit edilmesi gerektiğini, dava dışı asıl borçluya hesap kat ihtarı tebliğ edilmeden kefile müracaat edilemeyeceği gerekçesiyle sözleşmelerde kefil olan dava dışı ... hakkındaki itirazın iptali davasının reddedildiğini belirterek müvekkilinin icra takibi nedeniyle borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -130,6 +140,8 @@ TBK'nun 583/1. maddesi "Kefalet sözleşmesi, yazılı şekilde yapılmadıkça 
 Taraf vekillerinin istinaf başvurularının HMK'nın 353/(1)-b.1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/1022 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160544200)
 
 Asıl davaya konu icra takibinindeki alacağa konu ..., ..., ..., ... ve ... no.lu kredilerin 28.12.2011 tarihli Genel Kredi Sözleşmesinden, ... ve ... no.lu kredilerin ise 23.10.2012 tarihli Kredi Çerçeve Sözleşmesinden doğmuş oldukları, 28.12.2011 tarihli genel kredi sözleşmesinin, Davalı-Karşı Davacılar ... ile ... bakımından geçersiz olduğu, 23.10.2012 tarihli kredi sözleşmesinde ise adı geçenlerin kefaletleri bulunmadığından, takip tarihi itibariyle dava konusu kredilerden dolayı hesaplanan borçtan, Davalı-Karşı Davacı kefillerin sorumlu tutulamayacağı belirtilmiştir. İlk derece mahkemesince yapılan yargılama ve benimsenen bilirkişi raporuna göre; Asıl davaya konu icra takibinindeki alacağa dayanak ..., ..., ...,... ve... no.lu kredilerin 28.12.2011 tarihli Genel Kredi Sözleşmesinden, ... ve ... no.lu kredilerin ise 23.10.2012 tarihli Kredi Çerçeve Sözleşmesinden doğmuş oldukları, 23.10.2012 tarihli genel kredi sözleşmesini Davalı-Karşı Davacılar ...ile ...'in kefil olarak imzalamadıkları ve kefaletleri olmadığından 23.10.2012 tarihli Kredi Çerçeve Sözleşmesi uyarınca çekilen ... ve ... no.lu kredi borçlarından sorumlu değillerdir.
 Asıl davaya konu icra takibine dayanak ..., ..., ..., ... ve ...no.lu kredilerin Davalı-Karşı Davacılar ... ile ...'in kefil olarak imzalamadıkları 28.12.2011 tarihli Genel Kredi Sözleşmesi uyarınca çekildiği tespit edilmiş ise de, sözleşmenin imzalandığı tarihte yürürlükte bulunan 818 sayılı BK.'nun 484.maddesi uyarınca kefaletin geçerli olabilmesi için kefalet akdinin yazılı şekilde yapılmasının yanı sıra kefilin sorumlu olacağı muayyen miktarın açıkça gösterilmesi gerektiği de öngörülmüştür. Yukarıda da ifade edildiği üzere davanın konusu oluşturan 28.12.2011 tarihli Genel Kredi Sözleşmesinde davalı kefillerin kefalet limitleri gösterilmemiştir. ....'de de herhangi bir miktarda bulunmamaktadır.
@@ -162,6 +174,8 @@ Bunun yanında, yargılama sırasında davacıya ait taşınmazların satışın
 
 ## Ankara BAM 21. HD 2025/763 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158573100)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın Çorlu/ Tekirdağ Şubesi ile ... Kuy.İnş.San.Tic.Ltd.Şti. arasında genel nakdi ve gayrinakdi kredi sözleşmesi akdedildiğini, borçlulardan ...'ın bahsi geçen sözleşmeyi müşterek borçlu müteselsil kefil sıfatıyla imzaladığını, anılan kredi sözleşmesine dayanılarak kredi müşterisine kullandırılan kredilerin geri ödenmemesi üzerine hesabın kat edildiğini, bankaca öncelikle asıl borçluya ihtarname gönderilmiş olup ihtarnamede verilen süreye rağmen borç ödenmediğinden müteselsil kefile ihtarname keşide edildiğini, kredi borçlusu ve kefile gönderilen ihtarnamelere rağmen borcun ödenmemesi üzerine Ankara 28.
 
 …
@@ -179,6 +193,8 @@ gerekmiştir (Yargıtay 19.Hukuk Dairesi'nin 18/09/2017 tarih ve 2016/10364 esas
 
 ## Ankara BAM 21. HD 2025/689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159407400)
+
 Mahkemece; tefrik edilen davanın menfi tespit davası olduğu, dava şartı arabuluculuğa ilişkin, konusu bir miktar para olan menfi tespit davalarında arabuluculuğa başvuru şartının 01/09/2023 tarihinden itibaren dava şartı olduğu, her ne kadar davalı vekilince arabuluculuğa başvurduklarına ilişkin tutanak sunulmuş ise de, sunulan tutanağın Ankara Banka Alacakları İcra Dairesinin 2023/98039 takip sayılı dosyasına yapılan itirazın iptali istemine ilişkin olduğu ve aynı arabuluculuk görüşmesinde davacının karşı dava olarak eldeki menfi tespit davasının görüşülmesine muvafakat etmediği, davacının "menfi tespit" davasına yönelik dava ikame edilmeden önce arabuluculuğa başvurulmadığı gerekçesiyle; "6325 sayılı Kanunun 18/A-2 maddesi ile HMK'nın 115/2. maddesi gereğince, davanın, dava şartı yokluğu sebebiyle usulden reddine" ilişkin karar verilmiş, karara karşı davacı tarafından istinaf kanun yoluna başvurulmuştur.
 
 …
@@ -195,6 +211,8 @@ Davacı istinaf dilekçesinde özetle; davalı banka tarafından, söz konusu GK
 Ankara 7. Asliye Ticaret Mahkemesi'nin 06/06/2024 tarih ve 2024/423 Esas 2024/388 Karar sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2025/659 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137522800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; dava dışı ... taraflar arasında imzalanan tarımsal kredi sözleşmesinin her sayfasında davacının imzasının bulunduğu, okuma yazma bilmeyen kişilerin herhangi bir eğitim öğretim kurumuna kaydı ya da diploması bulunmasa da okuma yazma bilmelerine rağmen bilmediklerini iddiaları hakkın kötüye kullanımı teşkil ettiği, hak ve özellikle fiil ehliyeti olan ve ayrıca irade fesadı bulunmayan durumlarda kişi okuma yazma bilmediğine dair mühür sahibi olup ta bunu iradi ve bilinçli olarak kendisi kullanmamış ve ileri sürmemiş, imza atmış ise bu işlem geçerli olup kendisini ve üçüncü kişileri bağlayıcı olduğu, münhasıran okuma yazma bilmemeye istinadın hata, bankanın bunu araştırma,bilme yükülülüğü olmaması ve bu halin tek başına hata hile teşkil etmeyeceği, davacının davasını ispat edemediği, davalı bankaya borçlu olduğu, belirtilerek; davacının davasının reddine karar verilmiştir.
 
@@ -217,6 +235,8 @@ Türk Borçlar Kanunu 583. maddesindeki şekil unsuru geçerlilik unsurudur. Yan
 İzmir 6.Asliye Ticaret Mahkemesinin 30.05.2022 tarih 2021/413 E. - 2022/469 K. sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2025/478 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127256100)
 
 Davalılar vekili 25.05.2022 tarihli cevap dilekçesinin ıslahına yönelik vermiş olduğu dilekçesinde, dava dosyasından temin edilen kredi sözleşmesinin davalılar tarafından incelenmesinin sağlandığını ve neticede kefalet sözleşmelerindeki imzaların davalılara ait olduğu, ancak bunun dışında el yazısı ile yazılı kısımların davalıların eli ürünü olmadığının tespit edildiğini, takip talebinin incelenmesinde davacının "diğer asıl alacağı" olarak nitelendirdiği 14.580,18-TL'nin tahsilini talep ettiğinin görüldüğünü, ancak söz konusu tutarın ne kadarının asıl alacak, ne kadarının işlemiş faiz ve yine ne kadarının BSMV olduğunun takip talebinden anlaşılmadığını, eğer talep edilen tutar içinde işlemiş faiz var ise davalıların işlemiş faizden sorumluluğu bulunmadığını, zira davalılara usulüne uygun şekilde kat ihtarının tebliğ edilmediğini, takip talebinden ve dava dilekçesinden davacının da bu yönde bir iddiasının olmadığının anlaşıldığını, davacının arabuluculuk görüşmelerinde icra inkar tazminatı yönünde bir talebi olmadığını, arabuluculuk görüşmelerine konu edilmeyen icra inkar tazminatı talebine muvafakat etmediklerini, somut olayda geçerli bir eş rızasından söz etmenin olanaklı
 olmadığını, davanın bu nedenle de reddi gerektiğini, tüm bunların yanı sıra TBK madde 598 hükmü de dahil olmak üzere zamanaşımı def'i ve hak düşürücü süre itirazında bulunduklarını belirtmiştir.

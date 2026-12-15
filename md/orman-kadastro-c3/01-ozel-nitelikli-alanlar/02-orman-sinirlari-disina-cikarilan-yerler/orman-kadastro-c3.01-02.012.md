@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2023/6174 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006465600)
+
 Davacı ... İdaresi vekili dava dilekçesinde; ...
 
 …
@@ -39,6 +41,8 @@ Davacı tarafça dava konusu edilen yerin fen bilirkişi raporunda taşınmazın
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 ... Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2023/6044 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979093200)
 
 Davacı vekili dava dilekçesinde; ... ili ...,... ada 6 parsel ... taşınmazın 6831 ... Orman Kanunu (6831 ...
 
@@ -59,6 +63,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 ... Kanun'un 370 inci mad
 
 ## Yargıtay 8. HD 2023/5819 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970349300)
+
 Kararın davacılar vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvurunun esastan reddine, kamu düzenine aykırılık nedeniyle İlk Derece Mahkemesi hükmü kaldırılarak yeniden esas hakkında hüküm kurulmak suretiyle A ve C harfi ile gösterilen taşınmaza yönelik orman sınırları dışına çıkartılmasına ve beyanlar hanesine yazılmasına ilişkin davanın reddine karar verilmiştir.
 
 …
@@ -66,6 +72,8 @@ Kararın davacılar vekili tarafından istinaf edilmesi üzerine, Bölge Adliye 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 ... Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2023/5817 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970333500)
 
 Davacılar vekili dava dilekçesinde; ... Köyünde bulunan 103 ada 8 parsel ... taşınmazın tarla vasfında olduğunu, davacının taşınmazda malik sıfatıyla eklemeli zilyetliği bulunduğunu ileri sürerek dava konusu taşınmazın davacı adına tapuya tescilini istemiş, cevaba cevap dilekçesinde 103 ada 8 parsel ... taşınmazın Hazine adına orman sınırı dışına çıkarılmasını talep ettiklerini açıklamıştır.
 
@@ -82,6 +90,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 ... Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2023/5758 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973728800)
 
 İlk Derece Mahkemesi kararının davacı vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, istinaf başvurusunun esastan reddine karar verilmiştir.
 
@@ -103,6 +113,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 ... Kanun'un 370 inci mad
 
 ## Yargıtay 8. HD 2023/5756 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970279500)
+
 Davacı vekili dava dilekçesinde; dava konusu 132 ada 82 parsel ... taşınmazın orman sınırları dışına çıkarılarak Hazine adına tescil edildiğini, ancak taşınmazın 08.05.1968 tarihli tapu kaydı kapsamında tapulu bulunduğunu, 1968 yılından bu yana da tarım arazisi vasfında olduğunu, 1984 yılından beridir de vekil edeni tarafından kullanıldığını, taşınmazın köy tüzel kişiliği ile de bir ilgisinin bulunmadığını açıklayarak, taşınmazın orman olduğundan bahisle 2/B madde kapsamında orman dışına çıkarılması işleminin ve Hazine adına olan tapu kaydının iptali ile vekil edeni adına tapuya tesciline karar verilmesini istemiştir.
 
 …
@@ -115,6 +127,8 @@ Kanun) 355/son ve 353/(1)-b.2 maddeleri gereğince hükmün düzeltilerek yenide
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 ... Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2023/5385 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982047200)
 
 İlk Derece Mahkemesi kararının, davalı Hazine vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararının kaldırılmasına ve yeniden esas hakkında hüküm kurulmak suretiyle davanın reddine karar verilmiştir.
 
@@ -137,6 +151,8 @@ Davacılar vekilinin Bölge Adliye Mahkemesince yapılan değerlendirmeye yönel
 
 ## Yargıtay 8. HD 2023/5332 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985946300)
+
 İlk Derece Mahkemesi kararının davalı ... vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararının kaldırılmasına ve davanın reddine karar verilmiştir.
 
 …
@@ -148,6 +164,8 @@ Kadastro sonucu, ...ili ... ilçesi ...Köyü çalışma alanında bulunan 244 a
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 ... Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2023/5321 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/955186200)
 
 İlk Derece Mahkemesi kararının davacı vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, istinaf başvurusunun esastan reddine karar verilmiştir.
 
@@ -170,6 +188,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 ... Kanun'un 370 inci mad
 
 ## Yargıtay 8. HD 2023/5297 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979593700)
+
 Davacı ... 23.01.2012 tarihli dava dilekçesi ile, Çayırlı Köyü 102 ada 601 parsel ... taşınmaz içerisinde kalan taşınmazının bir kısmının orman vasfında olmadığını, kendi zilyetliği altında olduğunu, 2/B çalışmalarındaki sınır tespiti işleminin hatalı yapıldığını, orman vasfının kaybeden dava konusu ettiği alanın 2/B çalışmaları sonucunda Hazine adına orman parseli dışına çıkarılan Çayırlı Köyü 102 ada 606 parsel ... taşınmaza dahil edilmesine karar verilmesini istemiş, Kadastro Mahkemesinin 2012/8 Esas sırasına kaydedilen dosya, dava konusu parselin aynı olduğu ifade edilerek birleştirmede hukuki yarar bulunduğu gerekçesi ile mahkemenin 2012/7 Esas ... dosyası ile birleştirilmiştir.
 
 …
@@ -185,6 +205,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 ... Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2023/5288 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010748200)
 
 Davacı Hazine vekili 25.10.2001 tarihli dava dilekçesi ile; dava konusu taşınmazın 52,05 m² lik kısmının, 6831 ... Kanun'un 2/B maddesi gereğince hazine adına orman alanı dışına çıkarılan yerlerden olduğunu ve özel mülkiyete konu olamayacağını öne sürerek, davalılar adına olan tapu kaydının iptali ile Hazine adına tesciline karar verilmesini istemiştir.
 
@@ -203,6 +225,8 @@ SONUÇ; Yukarıda açıklanan sebeplerle; temyiz olunan İlk Derece Mahkemesi ka
 
 ## Yargıtay 8. HD 2023/5250 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982034400)
+
 Davacı dava dilekçesinde; Artvin ili ... ilçesi ...Köyünde bulunan 114 ada 10, 136 ada 2 ve 136 ada 3 parsel ... taşınmazların dava dilekçesinde belirtilen yaklaşık 28 dönüm kısmında muristen intikal sebebiyle eklemeli zilyetliği bulunduğunu, söz konusu taşınmazın 2/B çalışmalarında orman olarak bırakıldığını, taşınmaz için satış talebinde bulunduğunu fakat talebinin reddedildiğini ileri sürerek taşınmazın 2/B çalışmalarında orman olarak bırakılması hakkındaki tutanağın iptal edilerek adına tesciline karar verilmesini istemiştir.
 
 …
@@ -218,6 +242,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 ... Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2023/5009 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954994500)
 
 Davacı vekili dava dilekçesinde; ... ili ... ilçesi ... Mahallesinde bulunan 227 ada 13 parsel ... taşınmazın kazandırıcı zamanaşımı zilyetliği sebebiyle kadastro tespitinin iptali ile davacı adına tescilini istemiş; 31.05.2022 tarihli dilekçesinde, öncelikle dava konusu taşınmazın kadastro tespitinin iptali ile davacı adına tescilini, bu talep yerinde görülmezse taşınmazın 2/B kapsamına alınarak davacı adına zilyetlik şerhi verilmesini istediklerini açıklamıştır.
 
@@ -235,6 +261,8 @@ Davacı vekilinin orman sınırı dışına çıkarma talebine ilişkin temyiz o
 
 ## Yargıtay 8. HD 2023/4549 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/945967300)
+
 Davacı temsilcisi dava dilekçesinde; ... Köyünde yapılan 2/B çalışmalarının komşu köy olarak kendilerine haber verilmesi gerektiğini ancak haberdar edilmediklerini, ...
 
 …
@@ -250,6 +278,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile ta
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2023/4548 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/945965600)
 
 Davacı dava dilekçesinde; ... ili Merkez ilçesi ... Köyü'nde bulunan 106 ada 237 parsel sayılı taşınmazın dava dilekçesinde belirttiği kısımlarının 2/B uygulaması ile orman dışına çıkarılması gerekirken orman olarak bırakıldığını ileri sürerek dava konusu taşınmazın 2/B uygulaması gereğince tarafına verilmesini istemiştir.
 
@@ -267,6 +297,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2023/4520 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946356600)
+
 Davacı taraf dava dilekçesinde ve duruşmadaki beyanında; dava konusu 62 ada 128 parsel sayılı taşınmazın güney-doğu kısmında bulunan toplam 1525 metrekarelik alanın üzerinde kendisine ait 3 adet konteynerin bulunduğunu, bu yerin 1962 yılından babası ... tarafından satın alınıp kendisine babasından intikal ettiğini, bu yerin orman vasfını kaybeden 2/B vasıflı yerlerden olduğunu açıklayarak, taşınmazın 2/B vasfı ile orman dışına çıkarılmasını ve taşınmaz kaydına davacı adına kullanıcı şerhi verilmesini istemiştir.
 
 …
@@ -282,6 +314,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile "�
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2023/4498 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992321100)
 
 İlk Derece Mahkemesi kararının davacı Orman İdaresi tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, istinaf başvurusunun esastan reddine karar verilmiştir.
 

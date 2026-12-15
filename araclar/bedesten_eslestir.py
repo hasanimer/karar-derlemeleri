@@ -606,6 +606,14 @@ def _push(durum_yol, ck):
 def ilerleme_yaz(kayitlar, ck):
     """Bütün parti dosyalarından istatistik; PROGRESS.md + ilerleme.json."""
     meta = {r["id"]: (r["tur"], r["kod"]) for r in kayitlar}
+    # Parti sonuçları tarih denetiminden önceki durumu saklar. Metindeki
+    # bağlantıları sayarken üretimle aynı geri alma ve pilot kurallarını kullan.
+    baglantilar = BB.baglantilari_oku(str(ROOT))
+    aktif_tur, aktif_der = Counter(), Counter()
+    for kimlik in baglantilar:
+        t, kod = meta[kimlik]
+        aktif_tur[t] += 1
+        aktif_der[kod] += 1
     durum = Counter()
     tur = defaultdict(Counter)
     der = defaultdict(Counter)
@@ -614,6 +622,8 @@ def ilerleme_yaz(kayitlar, ck):
             o = json.loads(line)
             t, kod = meta[o["id"]]
             durum[o["match_status"]] += 1
+            if o["match_status"] == "kesin" and o["id"] not in baglantilar:
+                durum["baglanti:kaldirilan"] += 1
             if o["neden"]:
                 durum["neden:" + o["neden"]] += 1
             if o.get("bedesten_kontrol"):
@@ -623,6 +633,7 @@ def ilerleme_yaz(kayitlar, ck):
     islenen = sum(v for k, v in durum.items() if ":" not in k)
     toplam = len(kayitlar)
     j = {"toplam_kunye": toplam, "islenen": islenen, "yuzde": round(100 * islenen / toplam, 2),
+         "baglanti_aktif": len(baglantilar), "baglanti_kaldirilan": durum["baglanti:kaldirilan"],
          "baglanti_mrfg_id": durum["kesin"], "bedesten_kontrol_edilen": sum(v for k, v in durum.items() if k.startswith("kontrol:")),
          "bedesten_kontrol": {k[8:]: v for k, v in sorted(durum.items()) if k.startswith("kontrol:")},
          "olasi": durum["olasi"], "eslesmedi": durum["eslesmedi"], "cok_aday": durum["cok_aday"],
@@ -634,30 +645,31 @@ def ilerleme_yaz(kayitlar, ck):
     (ROOT / "veri/bedesten/ilerleme.json").write_text(json.dumps(j, ensure_ascii=False, indent=1, sort_keys=True) + "\n",
                                                      encoding="utf-8")
 
-    def oran(c):
+    def oran(c, aktif):
         n = sum(c.values())
-        return f"{c['kesin']:,} / {n:,} (%{100 * c['kesin'] / n:.1f})" if n else "-"
+        return f"{aktif:,} / {n:,} (%{100 * aktif / n:.1f})" if n else "-"
     L = ["# Bedesten eşleştirme ilerlemesi", "",
-         "Makine okunur hâli: `ilerleme.json`. **Bağlantılı (mrfg_id)**: künyenin mahkemesi, dairesi ve karar "
-         "yılı/numarası yerel aday dizininde tek bir kararla birebir tuttu, künyede yazıyorsa esas/tarih de tuttu, "
-         "alıntı tam metinde geçti; bağlantının kimliği veri setinin `document_id` değeridir ve tek tek Bedesten'de "
-         "kontrol edilmemiştir. **Bedesten'de kontrol edilen**: her partiden rastgele 20 bağlantının Bedesten "
-         "`getDocumentContent` ile canlı kontrolü (`verified_at` yalnız bunlarda doludur).", "",
+         "Ayrıntılar [ilerleme.json](ilerleme.json) dosyasındadır. **Bağlantılı** sayısı, geri alınanlar "
+         "çıkarıldıktan sonra metinde bağlantısı olan kayıtları gösterir. Bir karar birden fazla kayıtta geçebilir. "
+         "Yerel eşleştirmede mahkeme, daire, karar numarası, varsa esas ve tarih ile alıntı karşılaştırılır. "
+         "Her yeni partiden rastgele 20 örnek Bedesten üzerinden ayrıca kontrol edilir.", "",
          "| | sayı |", "|---|---:|",
          f"| Toplam künye | {toplam:,} |", f"| İşlenen | {islenen:,} (%{j['yuzde']}) |",
-         f"| Bağlantılı (mrfg_id) | {j['baglanti_mrfg_id']:,} |",
-         f"| Bedesten'de kontrol edilen (örnek) | {j['bedesten_kontrol_edilen']:,} "
+         f"| Kesin eşleşen (geri alınanlar dahil) | {j['baglanti_mrfg_id']:,} |",
+         f"| Geri alınan | {j['baglanti_kaldirilan']:,} |",
+         f"| **Bağlantılı** | **{j['baglanti_aktif']:,}** |",
+         f"| Bedesten'de kontrol edilen | {j['bedesten_kontrol_edilen']:,} "
          f"({', '.join(f'{k} {v}' for k, v in j['bedesten_kontrol'].items()) or '-'}) |",
          f"| Olası (bağlantı yok) | {j['olasi']:,} |", f"| Eşleşmeyen | {j['eslesmedi']:,} |",
          f"| Birden çok aday | {j['cok_aday']:,} |", f"| Hatalı/eksik künye | {j['hatali_kunye']:,} |",
-         f"| Kapsam dışı (AYM, yabancı, Uyuşmazlık, ilk derece) | {j['kapsam_disi']:,} |",
+         f"| Kapsam dışı (AYM, kurullar, yabancı, Uyuşmazlık, ilk derece) | {j['kapsam_disi']:,} |",
          "", "## Nedenler", "", "| neden | sayı |", "|---|---:|"]
     L += [f"| {k} | {v:,} |" for k, v in j["nedenler"].items()]
     L += ["", "## Mahkeme türüne göre (bağlantılı / işlenen)", "", "| tür | bağlantılı |", "|---|---:|"]
-    L += [f"| {k} | {oran(v)} |" for k, v in sorted(tur.items())]
+    L += [f"| {k} | {oran(v, aktif_tur[k])} |" for k, v in sorted(tur.items())]
     L += ["", "## Derlemeye göre (bağlantılı / işlenen)", "", "| derleme | bağlantılı |", "|---|---:|"]
-    L += [f"| {k} | {oran(v)} |" for k, v in sorted(der.items())]
-    L += ["", f"Son checkpoint: {ck.get('son_checkpoint') or '-'}  ", f"Son commit: {ck.get('son_commit') or '-'}  ",
+    L += [f"| {k} | {oran(v, aktif_der[k])} |" for k, v in sorted(der.items())]
+    L += ["", f"Son işlem: {ck.get('son_checkpoint') or '-'}", "", f"Son commit: {ck.get('son_commit') or '-'}", "",
           f"Son push: {ck.get('son_push') or '-'}", ""]
     (ROOT / "veri/bedesten/PROGRESS.md").write_text("\n".join(L), encoding="utf-8")
     return j

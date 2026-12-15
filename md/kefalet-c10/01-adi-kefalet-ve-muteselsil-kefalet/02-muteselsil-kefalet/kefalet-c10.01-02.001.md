@@ -34,6 +34,8 @@ Temyize konu Bölge İdare Mahkemesi kararı ve dayandığı gerekçe hukuk ve u
 
 ## Danıştay 8. D. 2023/4983 E., 2025/1366 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161027200)
+
 1416 sayılı Kanun Uyarınca Milli Eğitim Bakanlığı tarafından Resmi Burslu Statüde Lisansüstü Öğrenim Görmek Üzere Yurt Dışına Gönderilecek Öğrencilerin İmzalayacakları Yüklenme Senedi İle Muteber İmzalı Müteselsil Kefalet Senedi (Yüklenme Senedi/ Taahhütname)'nin 14. maddesinde "Öğrenimde bulunduğum sürede gerek öğrenimde bulunduğum ülke mevzuatına gerek Türkiye Cumhuriyeti kanun, tüzük, yönetmelik ve kararlarına, milletlerarası sözleşme ve anlaşmalara gerekse bu yüklenme senedi hükümlerine aykırı fiil ve hareketlerde bulunmam durumunda yurda geri çağrılabileceğimi, bu durumda veya söz konusu flil ve hareketlerim sebebiyle resmi makamlar tarafından Türkiye'ye öğrenimimi tamamlamam gereken süreden önce iadeye mecbur edildiğim veya bulunduğum ülke kanunlarına göre suç teşkil eden fiil ve hareketlerden dolayı hakkımda mahkümiyet kararı verildiği takdirde, hakkımda işbu yüklenme senedinde yazılı müeyyidelerle birlikte mevzuatımızın icap ettirdiği hukuki ve cezai takibatın icrasına muvafakat etmediğim takdirde eksik kalan mecburi hizmet süremle orantılı olarak işbu taahhüt senedinde belirtilen tutarı hukuki esaslarla kayıtlı olmak şartıyla nakden ve def'aten ödemeyi kabul ve taahhüt
 ederim." düzenlemesine yer verilmiştir.
 
@@ -51,6 +53,8 @@ Dava konusu işlemin iptaline ilişkin ...İdare Mahkemesi kararına yönelik ol
 
 ## Danıştay 8. D. 2023/1213 E., 2024/7791 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146094100)
+
 Davacı adına borç çıkarma işleminden sonra davacının bir ödeme planı sunduğu ve tazminatlarını ödemeye başladığı, daha sonra verdiği dilekçe ile başarı ile tamamladığı yüksek lisans derecesi üzerinden görev talebinde bulunduğu, davacının nihai öğrenim derecesinin doktora olduğu ve doktora öğrenimini başarıyla tamamlayamadığından görev talebi hakkında bir işlem yapılamadığı, ancak doktora derecesini gösterir belge ile başvurması halinde durumunun değerlendirileceği, davacının imzaladığı kefalet senedi uyarınca öğrenimini belirtilen sürede tamamlamakla yükümlü olduğu, 1416 sayılı Kanun’da açıkça başarı ile tamamlanmayan öğrenime karşılık tazminat takibine geçileceğinin düzenlendiği, davacıya süre uzatım talebinde bulunmak isteyip istemediğine ilişkin mail gönderildiği ancak davacının cevap vermediği, eski uygulamalar nedeniyle haklı beklenti içine girdiği iddiasında bulunduysa da, Kanun’a aykırı uygulamanın emsal teşkil etmeyeceği, ayrıca dava konusu Makam Oluru’nun 25/10/2023 tarihli Makam Oluru ile yürürlükten kaldırıldığı, YLSY Kılavuzunda adaylara posta ile tebligat yapılmayacağı, internet sayfasındaki duyuruların tebliğ hükmünde olduğu, Kılavuzda yer alan hükümlerin gerekli
 kalındığı takdirde değiştirilebileceği, değişikliklerin duyurulacağının belirtildiği, davacı tarafından 25/10/2023 tarihli Makam Oluru’ndan faydalanma istemine ilişkin bir talebin Kurumlarına ulaşmadığı, düzenleme ve işlemin hukuka uygun olduğu savunulmaktadır.
 
@@ -66,6 +70,8 @@ Milli Eğitim Bakanlığı Yükseköğretim ve Yurt Dışı Eğitim Genel Müdü
 
 ## Danıştay 9. D. 2022/348 E., 2024/7678 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142451700)
+
 492 sayılı Harçlar Kanunu'nun Kanunun şümulü başlıklı 1. maddesinin 1. fıkrasının 2. bendinde belirtilen noter harçları bu kanuna göre alınacak harçlar arasında gösterilmiş, Noter Harçları başlıklı İkinci Kısmındaki Mevzuu başlıklı 38. maddesinde, noter işlemlerinden bu kanuna bağlı (2) sayılı tarifede yazılı olanlarının noter harçlarına tabi olacağı, Mükellef başlıklı 40. maddesinde, noter harçlarını, harca mevzu olan işlemin yapılmasını isteyen kişilerin ödemekle mükellef olduğu, Harç alma ölçüleri başlıklı 41. maddesinde, noter harçlarının (2) sayılı tarifede yazılı işlemlerden değer veya ağırlık ölçüsüne göre nispi, işlemin nevi ve mahiyetine göre maktu esas üzerinden alınacağı, Kişilerin, imzaların, birden çok olması başlıklı 44. maddesinde, bir kişinin birden çok kişiyi temsil etmesinin harcın artırılmasını gerektirmeyeceği, şu kadar ki, bütün imzaların tasdiki kanunen şart olan muamelelerde vekaleten imza edilmesi halinde,vekilin imzasının tasdikinden alınacak harcın temsil ettiği kişilerin sayısınca çoğaltılacağı, bir işte müştereken hareket eden vekillerin ve bir borca kefalet eden müteselsil kefillerin bir kağıda koyacakları birden çok imzaların bir imza sayılacağı, ancak
 mümessilin, haiz olduğu birden fazla sıfatlara dayanarak imza ederse sıfatları sayısınca harcın çoğaltılacağı, bir kişi hem kendisi için ve hem başkalarını temsil suretiyle imza ederse kendisi için ayrı, başkaları için de yukarıdaki fıkralara göre ayrı harç alınacağı, birden ziyade kimseler, bir kağıda ayrı ayrı işler için imza atıyorlarsa her birinden imza ettikleri kısım için ayrı ayrı harç alınacağı, Sorumluluk başlıklı 50. maddesinde, düzenleme ve tasdik işlemleri noterlerin kusurlarından dolayı, mahkeme tarafından hükümsüz addolunursa noterin aldığı harç ve ücretler tutarını şahsen tazminle mükellef olduğu, harç ve ücretlerin tazmin ettirilmiş olmasının, ilgililerin genel hükümler dairesinde noterden ayrıca zarar ve ziyan istemelerine engel teşkil etmeyeceği açıklanmıştır.
 
@@ -74,6 +80,8 @@ mümessilin, haiz olduğu birden fazla sıfatlara dayanarak imza ederse sıfatla
 Dava konusu işlemlerin İPTALİNE …
 
 ## Danıştay 8. D. 2020/4608 E., 2022/2015 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/751141500)
 
 Dava; Kırklareli Üniversitesinde araştırma görevlisi olarak görev yaptığı dönemde, 2547 sayılı Kanun'un 35'inci maddesi ve 23/05/1997 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giden Bir Üniversite Adına bir Diğer Üniversitede Lisansüstü Eğitim Gören Araştırma Görevlileri Hakkında Yönetmelik Hükümlerine göre yüksek lisans eğitimi almak üzere Hacettepe Üniversitesine görevlendirilen davacı tarafından, 01/07/2014 tarihli Kamu Personeline Mahsus Yüklenme Senedi ve Muteber İmzalı Müteselsil Kefalet Senedi'nin ve söz konusu kefalet senedine dayanılarak 117.547,60 TL borcun 30 gün içinde ödenmesi istemiyle davalı idare tarafından yapılan …
 
@@ -87,6 +95,8 @@ sayılı işlemin iptali istemiyle açılmıştır.
 
 ## Danıştay 8. D. 2018/2224 E., 2021/2536 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/683414800)
+
 İlk Derece Mahkemesi kararının özeti: .... İdare Mahkemesi'nin ... tarih ve E:…, K:... sayılı kararıyla; davacının eczanesinin muvazaalı olduğuna yönelik hiçbir somut delilin gösterilmediği, temel insan haklarından olan çalışma hakkının kanunda gösterilen somut delillere dayandırılmadan çeşitli varsayımlardan hareketle, kanaate dayalı olarak sınırlandırılamayacağı dikkate alındığında ...
 
 …
@@ -99,6 +109,8 @@ Eczanesi'nin davacının eşi ...'a ait olduğu ve Eczacı ...'e bedeli karşıl
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:…, K:… sayılı kararının ONANMASINA …
 
 ## Danıştay 5. D. 2003/4804 E., 2006/4199 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17271100)
 
 PTT Başmüdürlüğü …
 
@@ -124,6 +136,8 @@ sayılı kararın, dilekçede yazılı nedenlerle 2577 sayılı İdari Yargılam
 
 ## Danıştay 7. D. 1999/1962 E., 2000/1485 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17892300)
+
 İstemin Özeti : Davacı banka adına 1994 yılının Mayıs dönemi için kaçakçılık cezalı damga vergisi tarh edilmesi yolunda tesis edilen işlemi; davacı bankanın Başkent Kurumsal Şubesi ile şubenin kredi müşterilerinden ... Limited Şirketi ve müşterek borçlu müteselsil kefil ... Limited Şirketi arasında mevcut kredi sözleşmelerinden kaynaklanan borçların tasfiyesi amacıyla düzenlenen protokol, yeni bir "sözleşme" olduğundan bahisle damga vergisine tabi tutulmuşsa da; söz konusu protokolün daha önce düzenlenen ve vergileri ödenen kredi taahhütnamelerinin eki olarak düzenlendiğinin; tek başına borç doğuran kağıtlardan olmadığının; protokolü imzalayan tarafların aynı olduğunun, üçüncü bir şahıs katılmadığı gibi borçluların değişmediğinin anlaşıldığı; daha önce vergisi ödenmiş sözleşmelerin konusunun yerine getirilmemesi nedeniyle, ilk sözleşmeye ek olarak düzenlenen sözleşmelerin yeni bir sözleşme olarak kabulü olanaklı bulunmadığından, olayda, damga vergisi yönünden vergiyi doğuran olayın gerçekleşmediği gerekçesiyle iptal eden ...'ncı Vergi Mahkemesinin ... gün ve E:...;
 K:... sayılı kararının; borçların tasfiyesi için düzenlenen protokolün yeni bir sözleşme olarak damga vergisine tabi tutulmasının hukuka uygun olduğu ileri sürülerek bozulması istenilmektedir.
 
@@ -132,6 +146,8 @@ K:... sayılı kararının; borçların tasfiyesi için düzenlenen protokolün 
 Vergisi Kanununun 2'nci maddesinde vergiye tabi kağıtlar mahiyetinde bulunan veya onların yerini alan mektup ve şerhlerle, bu kağıtların hükümlerinin yenilenmesine uzatılmasına değiştirilmesine, devrine veya bozulmasına ilişkin mektup ve şerhleri dahi damga vergisine tabi tutan Kanun koyucu'nun …
 
 ## Danıştay 5. D. 1999/1862 E., 2000/697 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17889900)
 
 Adıgeçen Kanunun 80 inci maddesi ise, 78 ve 79 uncu maddelerde yazılı olanların ayırma ve seçilme usul ve şatlarının, çalışmalarının nasıl izlenip denetleneceğinin, haklarındaki disiplin kovuşturmasının ne suretle yapılacağının ve geri çağrılmalarını gerektirecek hallerin bir yönetmelikle düzenlenmesini öngörmüş; öngörülen Yönetmelik "Yetiştirilmek Amacıyla Yurtdışına Gönderilecek Devlet Memurları Hakkında Yönetmelik" ismi ile 1.2.1974 günlü, 14786 sayılı Resmi Gazetede yayımlanarak yürürlüğe girmiştir. Yönetmelik, Yasada öngörülen konularda düzenlemeler yapmış olmakla birlikte, "Belgeler" başlıklı 17 nci maddesinde Devlet memurlarından, kurumlarınca, Maliye Bakanlığı tarafından hazırlanmış örneklerine uygun yüklenme senedi ile muteber imzalı müteselsil kefalet senedi alınacağını; bu belgeleri tamamlamayanların yurt dışına çıkmalarına izin verilemiyeceğini kurala bağlamıştır.
 
@@ -143,6 +159,8 @@ Açıklanan nedenlerle, davacının temyiz isteminin kabulüyle ... İdare Mahke
 
 ## Danıştay Vergi Dava Daireleri Kurulu 1997/368 E., 1999/14 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17396500)
+
 Davalı idare ilk savunmasında, Tır Sözleşmesinin 8 inci maddesinin 1 inci fıkrası gereğince davacı kuruluşun müşterek ve müteselsil kefil olduğu ve bu vergi ve resimlerin, doğrudan kefil kuruluştan istenebileceği, uygulamanın bu yönde olduğu ve kefil kuruluşun bu gibi durumlarda ihtilaf çıkarmadan vergi borçlarını ödediği belirtilmiş, ikinci savunmasında ise tır karnesi sahibi ... Uluslararası Nakliyat ve Ticaret Anonim Şirketinin benzer konulardaki başka tır karneleriyle ilgili olarak arandığı ve bilinen adreslerinde bulunamadığının ... Gümrükler Başmüdürlüğünün 22.9.1993 günlü ve 3993 sayılı, 5.8.1993 günlü ve 3330 sayılı yazılarından anlaşıldığı ve doğrudan sorumlu kişilere başvurma şartının ortadan kalktığı bildirilmiştir.
 
 Vergi borçlarının kefil kuruluştan istenmesinden önce asıl yükümlünün aranmadığı, davanın görülmesi sırasında başka tır karneleri ile ilgili olarak aranıp bulunamaması nedeniyle 2.1.1995 tarihli Resmi Gazetede ilanen tebligat yapıldığı anlaşıldığından Tır Sözleşmesinin 8 inci maddesinin 7 nci fıkrası gereğince alacağın asıl yükümlü yerine doğrudan kefil kuruluştan tahsili yoluna gidilmesinde yasal isabet görülmemiştir.
@@ -150,6 +168,8 @@ Vergi borçlarının kefil kuruluştan istenmesinden önce asıl yükümlünün 
 Bu nedenle temyiz isteminin kabulü ile ... Vergi Mahkemesinin ... günlü, E: ..., K: ... sayılı kararının bozulmasına …
 
 ## Danıştay 7. D. 1993/4981 E., 1995/4400 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17707500)
 
 ANONİM ŞİRKET TARAFINDAN İHRAÇ EDİLEN TAHVİLLERİN ANA PARA VE FAİZLERİNİN MÜŞTEREK BORÇLU VE MÜTESELSİL KEFİL OLARAK TARAFINDAN TAAHHÜT EDİLMESİ NEDENİYLE DAMGA VERGİSİNİN ANA PARA + FAİZ ÜZERİNDEN ÖDENMESİ GEREKTİĞİ HK.\< …
 
@@ -180,6 +200,8 @@ Davacı vekilinin temyiz itirazlarının kabulüyle direnme kararının Özel Da
 
 ## Yargıtay HGK 2023/408 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905195400)
+
 Davacı vekili; dava dışı şirket ile yapılan kredi genel sözleşmesini davalının müteselsil kefil olarak imzaladığını, bu sözleşmeden kaynaklanan borcun keşide edilen ihtarnameye rağmen ödenmemesi üzerine davalı kefil hakkında borcun tahsili amacıyla Ereğli 2. İcra Müdürlüğünün 2014/3246 Esas sayılı icra dosyasında ilâmsız icra takibi başlatıldığını, davalı borçlu tarafından haksız olarak itiraz edilerek icra takibinin durdurulduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla, borçlunun itirazının iptaline, takibin devamına, davalı aleyhine asıl alacağın %20’sinden aşağı olmamak üzere icra inkâr tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
 …
@@ -200,6 +222,8 @@ Davacı vekilinin temyiz itirazlarının kabulüyle direnme kararının Özel Da
 
 ## Yargıtay HGK 2018/1821 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479116600)
+
 Mahkeme huzurunda yapılan sulhlar, kabuller ve para borcu ikrarını havi re'sen tanzim edilen noter senetleri, istinaf ve temyiz kefaletnameleri ile icra dairesindeki kefaletler, ilamların icrası hakkındaki hükümlere tabidir. Bu maddedeki icra kefaletleri müteselsil kefalet hükmündedir.” hükmü yer almaktadır.
 
 Buna göre icra dairesindeki kefaletler, müteselsil kefalet hükmünde olup; ilamların icrası hakkındaki hükümlere tabidir. İhtiyati haciz sırasındaki kefalet de geçerli olup asıl borçlu hakkındaki takip iptal edilmedikçe icra kefili müteselsilen sorumludur.
@@ -209,6 +233,8 @@ Buna göre icra dairesindeki kefaletler, müteselsil kefalet hükmünde olup; il
 SONUÇ: Şikâyetçi ÜNYETAŞ Mimari Uygulama Tic. Ltd. Şti vekilinin temyiz itirazlarının reddi ile yukarıda açıklanan nedenlerle direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2015/2357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/328989700)
 
 Davalı vekili savunmasında davacının 19.04.2005 tarihli sözleşme uyarınca borca 150.000 TL. limit ile kefil olduğunu, ipotek tesis edilmesinin davacı aleyhinde takip yapılmasına engel olmadığını beyan ederek davanın reddini istemiştir.
 
@@ -231,6 +257,8 @@ Açıkladığım nedenlerden dolayı, direnme hükmünün yerinde olduğu kanaat
 
 ## Yargıtay HGK 2015/895 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/95181700)
+
 Dava, takibin iptali istemine ilişkindir.
 
 Davacı/borçlu, takibe konu borcun davalı banka ile akdedilen genel kredi sözleşmesine dayalı olarak kullandırılmış olan krediler ve müvekkili A.. F.. tarafından bu kredilerin teminatı olarak verilen ipoteğe dayandığını, bu kredilerin ödenmemesi nedeniyle gönderilen ihtarnamaye itiraz edildiğini, kullanılmış olan kredi sözleşmelerinin ve dekontların bir kısmında müvekkilinin imzasının ve rızasının bulunmadığını, bankaya yapılan müracaat ile gerçek borç miktarının çıkarılmasının istenmesine karşın cevap verilmeyerek icra takibine girişildiğini, takibe konu borcu ve tüm ferilerini kabul etmediklerinden öncelikle takibin durdurulmasına, imza ve bilirkişi incelemesi yapılmasına, takibin ve ödeme emrinin iptaline karar verilmesini istemiştir.
@@ -249,6 +277,8 @@ S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile, direnme karar
 
 ## Yargıtay HGK 2013/848 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77422700)
+
 Davacı vekili davalı yanca müvekkili aleyhine girişilen takibe dayanak kılınan kefalet taahhüdünün, Türk Ticaret Kanunu’nun 137 nci maddesinde gösterilen ehliyet kapsamı dışında ve dava dışı E.K.’nun aynı yasanın 334 ncü maddesinde ifadesini bulan şirketle işlem yapma yasağına aykırı biçimde oluşturulduğunu ve bu nedenle geçersiz olduğunu ileri sürerek anılan kefalet taahhüdünden dolayı müvekkilinin borçlu bulunmadığının tesbitine karar verilmesini talep ve dava etmiştir.
 
 Davalı şirket vekili, davanın takipten üç yıl sonra açıldığını, iddianın Yargıtay içtihatlarına ve Türk Medeni Kanunu’nun 2 nci maddesine açıkça aykırı bulunduğunu, davacı borçlunun icra takibine de itiraz etmediğini bildirerek davanın reddi gerektiğini savunmuştur.
@@ -262,6 +292,8 @@ Bahsi geçen bu protokoller, davalı alacaklı T.Gıda San. ve Tic. A.Ş. ile da
 S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanununa eklenen “ Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2013/431 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86037000)
 
 Davacı vekili, dava dilekçesinde takibe konu Genel Kredi ve Gayri Nakdi Kredi Sözleşmesinde müvekkilinin imzasının olmadığını, buna rağmen müvekkili hakkında icra takibi yapıldığını iddia etmiş ve borçlu olmadığının tespiti ile %40 tazminata hükmedilmesini istemiştir.
 

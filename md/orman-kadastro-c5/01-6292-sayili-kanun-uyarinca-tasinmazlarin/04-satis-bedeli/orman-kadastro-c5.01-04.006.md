@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2023/2938 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918636000)
+
 Davacı vekili dava dilekçesinde; dava konusu taşınmazların evveliyatının 301 parsel verilmek suretiyle tevzi tapuya dayandığını, orman olduğu gerekçesiyle iptal edilen tapu kaydına konu yerin daha sonra yapılan çalışma ile 2/B olarak belirlendiğini, davacının dava konusu yeri 02.08.2011 tarihinde davalı gerçek kişilerden zilyetlik devir sözleşmesi ile satın aldığını, bu kişilerce davacıya muvafakatname verilerek taşınmazın 6292 sayılı Orman Köylülerinin Kalkınmalarının Desteklenmesi ve Hazine Adına Orman Sınırları Dışına Çıkarılan Yerlerin Değerlendirilmesi İle Hazineye Ait Tarım Arazilerinin Satışı Hakkında Kanun'dan (6292 sayılı Kanun) yararlanarak doğrudan satın alma hakkı olduğunu, ancak taşınmazın evveliyatının tapulu olması ve talep edilmesi halinde tapu kayıt malikine veya mirasçılarına bedelsiz iadenin söz konusu olduğunu, bu haktan akdi halefin de yararlanabileceğini, bu nedenle tapunun bedelsiz olarak davacı adına tescilini talep etmiştir.
 
 …
@@ -39,6 +41,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2023/2654 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918556700)
+
 Davacı vekili dava dilekçesinde özetle; dava konusu taşınmazın orman sayılmayan alanda kaldığını, davalı taşınmaz hakkındaki kadastro çalışmasının hatalı olduğunu, taşınmazın orman ile ilgisinin bulunmadığını belirterek, itirazın kabulü ile dava konusu taşınmaz taşınmaz açısından kadastro tespitinin iptal edilerek hatanın düzeltilmesini istemiştir.
 
 …
@@ -55,6 +59,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 5. HD 2023/2575 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880929300)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
 …
@@ -70,6 +76,8 @@ Tapuda Şubat 323 tarihli sicilden gelen tapu kayıtlarına dayanılarak açıla
 Davacılar vekilinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının hüküm fıkrasının; (5) numaralı bendindeki “83.665,87” sayısının hükümden çıkartılmasına, yerine “2.725,00” sayısının yazılması suretiyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 8. HD 2023/2382 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919096100)
 
 İlk Derece Mahkemesi kararının davacılar vekili ile davalılar ... ve ... vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, davacılar vekilinin başvurusunun esastan reddine, davalılar vekilinin istinaf talebinin kabulü ile ilk derece mahkemesi kararının kaldırılmasına ve davanın, davalı ... yönünden usulden reddine, davalı ... yönünden husumetten reddine karar verilmiştir.
 
@@ -91,6 +99,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2023/2044 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/934741700)
+
 Davacı ... vekili dava dilekçesinde; vekil edeninin miras bırakanı-babası ...'dan miras yoluyla intikal eden 1509 ada 1, 1508 ada 1, 152 ada 77, 152 ada 75, 1509 ada 3 parseller sayılı taşınmazların kadastro çalışmalarında davalı adına tespit edildiğini açıklayarak, davalı üzerindeki tapu kayıtlarının iptali ile miras payı oranında adına tesciline karar verilmesini istemiştir.
 
 …
@@ -107,6 +117,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2023/1849 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929703300)
+
 Davalı Hazine vekili cevap dilekçesinde; davanın reddini savunmuştur.
 
 …
@@ -118,6 +130,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile, d
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2023/1817 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/900800700)
 
 İlk Derece Mahkemesince Kararın davacılar vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvurunun esastan reddine karar verilmiştir.
 
@@ -139,6 +153,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2023/1663 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/930442500)
+
 İlk Derece Mahkemesi kararının davacı vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, başvurunun esastan reddine karar verilmiştir.
 
 …
@@ -159,6 +175,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2023/1528 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892724900)
+
 Davacı vekili dava dilekçesinde; ... ili, ... ilçesi, ... Mah. 123 ada 10 parsel sayılı taşımazın zilyetliğinin vekil edenince satın alındığını, emlak vergisinin de davacı tarafından ödendiğini, buna karşın kadastro çalışmalarında davalı lehine tespit yapıldığını ileri sürerek, taşınmaz içinde müvekkiline ait olan ve tespiti ile ortaya çıkacak oranda kısmının tapusunun iptali ile davacı adına tesciline karar verilmesini istemiştir.
 
 …
@@ -174,6 +192,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile da
 Temyiz olunan Bölge Adliye Mahkemesi kararının HMK'nin 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2023/1508 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894725800)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -195,6 +215,8 @@ Temyiz edilen İlk Derece Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 8. HD 2023/1276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/900818300)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
 …
@@ -210,6 +232,8 @@ Uyuşmazlık, davacı Hazine tarafından 6292 sayılı Kanun kapsamında davalı
 Temyiz olunan İlk Derece Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 8. HD 2023/1275 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904050800)
 
 Davacı vekili ... ili, ... ilçesi, ... Mahallesi 13248 ada 17 parselin zilyetliğinin davacıya ait olduğu halde kadastro çalışmaları sırasında davacının kardeşi ...'a yazıldığını, ...'ın muvafakatı ile anneleri ...'a 6292 sayılı Kanun gereğince satılarak 20.02.2014 tarihinde tescil edildiğini, bu işlemin hukuka aykırı olduğunu ve iyiniyet kurallarını zedelediğini, taşınmaz üzerinde yıllardır kiraya verilen depo alanı ve boş arazinin bulunduğunu, ...'ın yıllardır taşınmazı davacının kullandığını bildiğini, davacının seracılık yaptığını, mevcut serasının kuzey uçlarının dava konusu taşınmaz içerisine girdiğini, elektrik ve su aboneliğinin davacının üzerine olduğunu ileri sürerek tapu kaydının iptali ile zilyetlik kaydının davacı adına yapılmasını istemiştir.
 
@@ -228,6 +252,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2023/1209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929832500)
+
 Davacı vekili dava dilekçesinde özetle; ... ili, ... ilçesi ... Mahallesinde kain tapuda 108 ada 2 parsel sayılı 21.596,13 m2 yüzölçümlü 2/B vasıflı, evvelinde tamamı davalı Hazine adına kayıtlı taşınmazda fiili kullanıcı olan ...'ın bu kullanımını çocukları ..., ..., ... ve ...'a eşit olarak devrettiğini, açıklanan nedenlerle ... ilçesi ...
 
 …
@@ -244,6 +270,8 @@ ve davanın reddine karar verilmiştir.
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2023/1170 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894992700)
 
 İlk derece mahkemesi Kararının davalı vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvurunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına ve esas hakkında yeniden hüküm kurulmak suretiyle davanın reddine karar verilmiştir.
 
@@ -263,6 +291,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2023/969 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892768500)
+
 Davacı vekili dava dilekçesinde, ... ilçesi ... mahallesi 203 parselde bulunan 6.000 metrekarelik taşınmazın, 40 yılı aşkın süredir müvekkilinin zilyetliğini devraldığı ... tarafından, 26 yılı aşkın süredir ise müvekkili tarafından kullanıldığını, 06.08.1990 tarihinden beri taşınmazın malik sıfatıyla müvekkilinin zilyetliğinde olduğunu, ...
 
 …
@@ -278,6 +308,8 @@ Uyuşmazlık, 6292 Sayılı Orman Köylülerinin Kalkınmalarının Desteklenmes
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2023/746 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880401300)
 
 Davacılar dava dilekçesinde; dava konusu 8 parselin bir kısmı olan 1000 m² miktarının ...'nın 30 yıldır zilyedinde olduğunu ve halen de bakımının ... tarafından yapıldığını, yine bu taşınmazın 1000 m²'sinin ... ve ... tasarrufunda bulunduğunu, bu şekilde halen de bakımının yine kendilerinde olduğunu, nasıl olup da bu parselin ...'ın kullanımında olduğu iddiası ile tapunun düzeltilmesini talep ve dava etmişlerdir.
 
@@ -295,6 +327,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının HMK'nin 370 inci maddesinin bi
 
 ## Yargıtay 8. HD 2023/681 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/900791000)
+
 Davacı ... vekili dava dilekçesinde, uzun yıllardır fiili kullanımında bulunan ve beyanlar hanesine lehine kullanıcı şerhi verilen 181 ada 12 parsel sayılı taşınmazın bir bölümünün çekişmeli 181 ada 13 parsel sayılı taşınmaza dahil edildiğini ileri sürerek bu kısmın fiili kullanımında bulunan 181 ada 12 parsel sayılı taşınmaza eklenmesi sureti ile taşınmazın 174,19 m2 yüzölçümlü olarak adına tescilini istemiştir.
 
 …
@@ -311,6 +345,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2023/657 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881094400)
+
 Davacı ... ve arkadaşları vekili dava dilekçesinde; çekişmeli taşınmazın hükmen Hazine adına tescil edilmeden önce, kadastro tespiti sonucunda müvekkillerinin murisi adına tapu kaydı nedeniyle tespit ve tescil edildiğini ileri sürerek, 20.000,00 TL tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsili istemiyle dava açmış; yargılama sırasında davasını ıslah ederek, 6292 sayılı Kanun’un 7/1-a maddesi gereğince yapılan başvurunun idarece yerine getirilmediğini belirterek, çekişmeli taşınmazın tapu kaydının iptali ve müvekkilleri adına tapuya tesciline, bu talep yerinde görülmez ise 20.000,00 TL tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini istemiştir.
 
 …
@@ -326,6 +362,8 @@ Somut olayda davacılar, dava dilekçesinde terditli olarak önce bedelsiz iadey
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 8. HD 2023/565 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/924235800)
 
 Davacı vekili dava dilekçesinde; dava konusu taşınmazların 1/3 payı üzerinde 1997 tarihinden itibaren davacının zilyetliğinin bulunduğunu, taşınmazların aile arasında 3 pay edilerek bir payının davacıya ait olduğunu, davalıların 28.07.2020 tarihinde 2/B parseli olan taşınmazların bedelini ödeyerek tapularını aldıklarını, davacıdan taşınmazı boşaltmasını istediklerini ancak kendisinin taşınmazlarda zilyet olması nedeniyle dava konusu parseller açısından 2830 m2lik davalılar adına olan tapunun iptali ile davacı adına tescilini istemiştir.
 

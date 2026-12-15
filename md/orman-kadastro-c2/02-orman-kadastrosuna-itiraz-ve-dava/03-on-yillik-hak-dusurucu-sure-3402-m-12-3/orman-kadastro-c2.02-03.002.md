@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 5. HD 2023/9597 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988987300)
+
 Davacılar vekili dava dilekçesinde özetle; İstanbul ili, ... ilçesi, ...
 
 …
@@ -42,6 +44,8 @@ Davacılar vekilinin temyiz itirazları yerinde görülmediğinden usul ve kanun
 
 ## Yargıtay 8. HD 2023/6439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000644300)
+
 Davalı ...
 
 …
@@ -56,6 +60,8 @@ evveliyatında malik olan Hazine'nin yasa gereği devri ile mülkiyet hakkına s
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 ... Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2023/5636 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979670400)
 
 Davacı dava dilekçesinde; ... ili Merkez Kaşçılar Köyü 117 ada 7 parsel ... taşınmazın Hazine adına tespit edilip kendisinin kullanımında olduğunun beyanlar hanesine yazıldığını, ancak 117 ada 7 parselin kuzey doğusunda bulunan yaklaşık iki dönümlük taşınmaz ile güneyinde bulunan yaşlaşık on dönümlük taşınmazın da orman niteliğini kaybettiği halde tescil dışı bırakıldığını belirterek 2/B alanı olarak 117 ada 7 parsele eklenmesini istemiştir.
 
@@ -74,6 +80,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 ... Kanun'un 370 inci mad
 
 ## Yargıtay 8. HD 2023/5392 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968526000)
+
 Davacı ... İtaatli dava dilekçesinde hudutlarını bildirdiği, 397 ... orman parseli içinde kalan 2.000,00 m2'lik alanı 20 yılı aşkın zamandır kendisinin kullandığını açıklayarak bu kısmın tapu kaydının iptali ile adına tesciline karar verilmesini istemiştir.
 
 …
@@ -86,6 +94,8 @@ Kanun'un 11 inci maddesinde belirtilen 10 yıllık hak düşürücü sürenin do
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 ... Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2023/5317 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011020400)
 
 Davacı ... İdaresi vekili Kadastro Mahkemesine sunduğu dava dilekçesinde; ... ili Mut ilçesi ... Köyünde 6831 ...
 
@@ -102,6 +112,8 @@ Bu durum karşısında; İlk Derece Mahkemesince öncelikle, davalılar tarafın
 Temyiz olunan İlk Derece Mahkemesi kararının 6100 ... Kanunun Geçici 3 üncü maddesi yollaması ile 1086 ... Kanunun 428 inci maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2023/4253 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991635100)
 
 Davacı ... İdaresi vekili 14.08.2012 tarihli dava dilekçesi ile ... ili, Sarıyer ilçesi, 256, 255, eski 259, eski 262, eski 263, eski 183, eski 188, eski 193, eski 195, eski 254, eski 257, eski 260 ve eski 261 parsellerin ve Uskumruköy - ... yolunun orman sınırları içinde kalan kısımlarının oluşturduğu Uskumru III Özel Ormanında 19 nolu Orman Kadastro Komisyonunca yapılan ve 07.06.2010 tarihinde ilân edilen hatalı aplikasyon ve 6831 ...
 
@@ -123,6 +135,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 ... Kanun'un Geçici 3 ünc
 
 ## Yargıtay 8. HD 2023/2537 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980124200)
+
 Davacı ... İdaresi vekili, askı ilan süresinde Kadastro Mahkemesine hitaben tanzim ettiği 08.07.2010 tarihli dilekçesi ile çekişmeli parselin yörede 3116 ... Orman Kanunu'nun (3116 ...
 
 …
@@ -139,6 +153,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 ... Kanun'un Geçici 3 ünc
 
 ## Yargıtay 8. HD 2022/3021 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767582100)
+
 Mahkemenin vermiş olduğu önceki karar Yargıtay tarafından bozulmuş olup, bozma ilamında özetle "kamu mallarında Orman İdaresi ve Hazine yönünden 10 yıllık hak düşücü sürenin uygulanamayacağı, çekişmeli 1094 sayılı parsele ilişkin orman kadastrosu ve 2/B madde uygulamasına itiraz davasının Kadastro Mahkemesinin 2008/2 Esas sayılı dosyasında görülmekte olduğu, halen yargılamanın devam ettiği, yine ... Köyü 1094 sayılı parselin tapu kaydının iptali ve ... İdaresi adına tescili istemiyle açılan, Orman İdaresi ve Hazinenin katıldığı davada, Orman İdaresi ve Hazinenin davasının hak düşürücü süre nedeniyle reddine, diğer davaların kısmen kabulüne ilişkin ... 1. Asliye Hukuk Mahkemesinin 12.05.2009 tarihli ve 1998/441 Esas, 1998/506 Karar sayılı kararının tarafların temyizi üzerine Yargıtay (Kapatılan) 20.
 Hukuk Dairesinin 22.11.2011 tarihli ve 2011/9032 Esas, 2011/13122 Karar sayılı ilamı ile bozulduğu, davanın halen derdest olduğu belirtilerek açıklanan nedenlerle, Hazine çekişmeli taşınmazın orman sayılan yerlerden olduğunu iddia ettiği ve bu tür davalarda 10 yıllık hak düşürücü sürenin geçtiği ileri sürülemeyeceğine göre Mahkemece eldeki tapu iptal ve tescil davası yönünden, Kadastro Mahkemesinin 2008/2 Esasına kayıt edilen orman kadastrosu ve 2/B işlemine itiraz davasının sonucunun beklenmesi, aynı parsele ilişkin derdest davaların birleştirilmesi, davanın ondan sonra karara bağlanması" gerektiğine değinilmiştir.
 
@@ -147,6 +163,8 @@ Hukuk Dairesinin 22.11.2011 tarihli ve 2011/9032 Esas, 2011/13122 Karar sayılı
 SONUÇ:Yukarda 1 nolu bentte açıklanan nedenlerle ...’ın temyiz dilekçesinin reddine, 2 nolu bentte açıklanan nedenlerle davacı Hazinenin temyiz itirazlarının kabulü ile hükmün 6100 sayılı HMK'nin Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'un 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 20. HD 2020/1448 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/596067300)
 
 Davacı ... Yönetimi vekili dava dilekçesi ile; ... ili, ... ilçesi, ... köyünde bulunan 101 ada 153 parsel sayılı taşınmazın bulunduğu alanda ... Kadastro Müdürlüğünce 3402 sayılı Kanunun 22-A maddesi gereğince çalışma yapıldığını ancak taşınmazın kesinleşmiş orman kadastro çalışmalarına göre kısmen veya tamamen orman sayılan yerlerden olduğu iddiasıyla taşınmaz hakkında ihtiyati tedbir kararı verilerek tapusunun iptali ile Hazine adına tesciline karar verilmesini talep ve dava etmiştir.
 
@@ -160,6 +178,8 @@ Yönetimi 1987 yılında yapılan orman kadastrosu ve 2/B uygulama çalışmalar
 SONUÇ: Yukarıda açıklanan nedenlerle; davacı ... Yönetimi vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2019/3498 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520946100)
 
 Davacı vekili dava dilekçesinde ve duruşmadaki beyanlarında özetle; ...... sınırları içerisindeki 485 ada, 2 parsel ve 489 ada, 17 parsel sayılı taşınmazların kadastro çalışmaları sırasında "mera" vasfıyla olarak ..... adına tespit edildiğini, kesinleşmiş orman sınırları içerisinde kalması nedeniyle müvekkilince komisyon kararına itiraz edilmiş ise de itirazlarının yeterli inceleme yapılmadan reddedildiğini beyan ederek; mera olarak tespit edilen 485 ada, 2 numaralı parsel ile 489 ada, 17 numaralı parsellerin kaydının iptaliyle, kesinleşmiş orman sınırları içinde kalan yerlerden olması nedeniyle her iki parselin de orman vasfıyla Hazine adına tesciline karar verilmesini talep etmiştir.
 
@@ -175,6 +195,8 @@ Yargıtay Hukuk Genel Kurulunun 23.11.1988 gün 1988/1-825 E. - 1988/964 K.; 06.
 SONUÇ: Yukarıda açıklanan nedenlerle; davacı ... Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2017/10169 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/389004600)
 
 Davacı vekili, 106 ada 1 parsel sayılı taşınmaz içinde müvekkiline murisinden kalmış bir parça taşınmazının bırakıldığı iddiasıyla irsen intikal ve kazandırıcı zamanaşımı zilyetliğine dayanarak sulh hukuk mahkemesine dava açmıştır. Sulh hukuk mahkemesinin, taşınmazın değeri itibariyle asliye hukuk mahkemesinin görevli olduğu gerekçesiyle verdiği görevsizlik kararı üzerine, dosya davacının talebi ile asliye hukuk mahkemesine gönderilmiştir. ..., 07.05.2010 tarihli harçlı dilekçesiyle miras nedeniyle hissesi olduğu iddiasıyla davaya katılmıştır.
 
@@ -194,6 +216,8 @@ Bu sebeple; hükmün bir numaralı bendinde yer alan ''...106 ada 1 parsel sayı
 
 ## Yargıtay 20. HD 2017/9113 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/384941400)
+
 Davacı dava dilekçesinde sınırlarını bildirdiği dava konusu taşınmazda kazandırıcı zamanaşımı zilyetliği koşullarının lehine oluştuğunu ileri sürerek tapunun iptali ile adına tescilini istemiştir.
 
 Mahkemece davanın reddine karar verilmiş, hüküm davacı gerçek kişi tarafından temyiz edilmiştir.
@@ -209,6 +233,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı ...’ın temyiz itirazlarını
 
 ## Yargıtay 20. HD 2017/1189 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/302740800)
+
 Mahkemece; çekişmeli taşınmazın kadastro tespitinin 3402 sayılı Kanuna göre yapıldığı, anılan Kanunda hak düşürücü sürenin 10 yıl olduğu, 3402 sayılı Kanunun diğer maddelerinde de 4. maddeye göre yapılacak işlemler için ayrıca bir hak düşürücü süreye yer verilmediği, (B) harfi ile işaretlenen kesim yönünden davacı ve dahili davacılar yararına kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu gerekçesiyle davanın kısmen kabulüne, ... ada ... parsel sayılı taşınmazın fen bilirkişi tarafından düzenlenen 05.05.2012 tarihli rapor ve krokide (B) harfi ile işaretlenen 29.005,53 m2 yüzölçümlü kesiminin tapu kaydının iptal edilip ... mirasçıları adlarına tapuya tesciline, (A) harfi ile işaretlenen taşınmaza yönelik davanın reddine karar verilmiş, hüküm davalılar Hazine ve Orman Yönetimi vekilleri tarafından temyiz edilmiştir.
 
 …
@@ -220,6 +246,8 @@ Mahkemece; çekişmeli taşınmazın kadastro tespitinin 3402 sayılı Kanuna g�
 SONUÇ: Yukarıda açıklanan nedenlerle Hazine ve Orman Yönetimi vekillerinin temyiz itirazlarının kabulü ile Dairenin 04.04.2013 tarih 2012/14833 E. - 2013/3824 K. sayılı bozma kararının kaldırılmasına …
 
 ## Yargıtay 20. HD 2017/1186 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/302731200)
 
 Mahkemece; çekişmeli taşınmazın kesinleşen orman tahdidi içinde kalmakla birlikte eski tarihli memleket haritası ve hava fotoğraflarında orman sayılmayan yerlerden olduğu gerekçesiyle davanın reddine karar verilmiş, hükmün davacı Orman Yönetimi tarafından temyizi üzerine Dairenin 25.03.2015 gün ve 2014/9503 E. 2015/2051 K. sayılı kararıyla bozulmuştur.
 

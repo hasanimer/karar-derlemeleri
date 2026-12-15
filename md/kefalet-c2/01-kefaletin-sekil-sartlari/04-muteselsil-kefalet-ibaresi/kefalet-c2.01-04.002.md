@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2014/1788 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101506200)
+
 Mahkemece, dosya üzerinden yapılan inceleme sonucunda, asıl borçlunun ifada gecikmesi ve asıl borçluya gönderilen ihtarın sonuçsuz kalması halinde müteselsil kefillere müracaat edilebileceğine ilişkin TBK'nın 586/1. maddesinin ikinci cümlesi ile 6101 sayılı Yürürlük Kanunu 1., 2. ve 3. maddeleri uyarınca, müteselsil kefiller yönünden alacağın talep tarihindeki şartlar itibarıyla henüz istenebilir olmadığı gerekçesiyle, müteselsil kefillere yönelik ihtiyati haciz isteminin reddine, alacak rehinle temin edilmemiş ve karşı tarafla üçüncü şahısların muhtemel zarar ve ziyanlarına karşı yeterli teminat da alınmış bulunduğundan asıl borçlu E. Gıda Tic.
 
 …
@@ -34,6 +36,8 @@ Yukarıda anlatılanların ışığında somut olaya dönüldüğünde, ihtiyati
 SONUÇ: Yukarıda açıklanan nedenlerle ihtiyati haciz isteyen alacaklı Banka vekilinin temyiz itirazlarının kabulüyle kararın ihtiyati haciz isteyen alacaklı Banka yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2012/962 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009921500)
 
 Mahkemece tüm deliller birlikte değerlendirilerek, ... yönünden ipotek senedinin borçlunun kendi borcunun da teminatı olduğu için ... aleyhindeki talebin reddine, diğer borçlular yönünden alacağın 200.000 Euro bedelle rehinle teminat altına alındığı kabul edilerek bu miktarın çıkarılmasından sonra 96.067,23 Euro'nun TL karşılığı kadar malvarlıklarının ihtiyati haczine karar verilmiştir.
 
@@ -77,6 +81,8 @@ Davalılar .... ve .... vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanun
 
 ## Ankara BAM 21. HD 2026/279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201582200)
+
 Davalı cevap dilekçesinde özetle; itirazın iptaline konu dava değeri 2.235.643,73-TL olduğu halde, dava değerinin 1.000.000,00 TL olarak gösterildiğini, dava harcının tamamlanması gerektiğini, el yazısı ile sorumlu olduğu miktar belirtilmediğinden genel kredi sözleşmesindeki kefaletin geçerli olmadığını savunarak davanın reddine karar verilerek %20 den aşağı olmamak üzere kötü niyet tazminatının davacıdan tahsilini istemiştir.
 
 …
@@ -97,6 +103,8 @@ Ne var ki mahkemece, hüküm bölümünde; " Davanın kabulü ile, Ankara 3. İc
 
 ## İstanbul BAM 14. HD 2026/96 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193099500)
+
 Davacı vekili, dava dilekçesinde özetle; müvekkili banka ile kredi ilişkisine giren dava dışı asıl borçlu müflis .... A.Ş. ile imzalanan, davalı ...'nın da müteselsil kefil sıfatı ile imzaladığı genel kredi sözleşmeleri uyarınca asıl borçlu firmaya krediler kullandırıldığı, kullandırılan kredilerden kaynaklanan banka alacağının zamanında ödenmemesi üzerine davalılara ihtarnameler gönderildiği, ihtarnamelerin davalılara tebliğ edilmesine rağmen, verilen süre içerisinde herhangi bir ödeme yapılmamış olduğu, ihtarnameye rağmen yükümlülüklerini yerine getirmeyen davalı/borçlu aleyhine İstanbul Anadolu .... İcra Dairesi'nin ...
 
 …
@@ -116,6 +124,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun e
 
 ## İstanbul BAM 14. HD 2025/2060 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188504200)
+
 Davacı vekili, dava dilekçesinde özetle; müvekkili davacı tarafından davalı ...'in müşterek ve müteselsil kefaletiyle ...Şti. lehine açılan ve kullandırıları kredi hesaplarının 30.04.2019 tarihi itibariyle kapatıldığını, kredi hesaplarının kapatıldığı ve borcun ödenmesi gerektiği hususlarını içeren ihtarın Gebze... Noterliğinin 02.05.2019 tarih ve ... yevmiye numaralı ihtarnamesi ve ekinde hesap özeti ile borçlulara tebliğ edildiğini ancak ödeme yapılmadığını, borçlular ... ve ...Şti.aleyhine İstanbul 34.
 
 …
@@ -134,6 +144,8 @@ Genel kredi sözleşmesinin 13.2/c. maddesi gereğince kefiller, asıl borçlu v
 HMK'nın 353/1.b.2. maddesi uyarınca davalı vekilinin istinaf başvurusunun kısmen kabulü ile ilk derece mahkemesinin istinafa konu kararının düzeltilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 43. HD 2025/1408 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182905600)
 
 Davalı ... ... vekili, cevap dilekçesinde özetle, asıl borçlunun davaya dahil edilmesi gerektiğini, sonradan dahil edilmesine muvafakatlarının olmadığını, bu nedenle davanın usulden reddine karar verilmesini, alacağın usulüne uygun kat edilmediğini, fahiş oranda faiz işletildiğini, bu nedenle davanın reddi gerektiğini, ayrıca davacının borç miktarını bildiği halde fahiş istemde bulunduğunu, bu nedenle kötü niyet tazminatı talebinde bulunduklarını beyan etmiştir. Davalı ... vekili, ikinci cevap dilekçesinde, davacı vekilinin cevaba cevap dilekçesindeki iddialarına cevap vermiştir.
 
@@ -162,6 +174,8 @@ Yine somut olayda; sözleşmelerin düzenlendiği tarihlerde yürürlükte bulun
 1-........ Mahkemesi'nin ........ D.İş ........ Karar sayılı dosyasında verilen 26/03/2025 tarihli ek kararına karşı ihtiyati hacze itiraz eden vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2025/1049 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178807000)
 
 Davalı vekili cevap dilekçesinde özetle; Müvekkili aleyhine İstanbul 2. İcra Dairesinin ...
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/3103 E., 2023/1205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022487800)
+
 Davacı tarafından, icra dairelerindeki takipler için Tarifenin 2. Kısım 2. Bölümünde öngörülen 360,00-TL maktu vekalet ücretinin 2018 yılı tüketici fiyatları endeksinde Ekim ayı itibariyle on iki aylık ortalamaya göre %14,90 oranında artış gerçekleşmesine rağmen, 2019 yılı Tarife taslağında bu oranın çok üzerinde %25 oranında artış yapılarak 450,00-TL olarak belirlenmesinin hukuka aykırı olduğu ileri sürülmekte ise de; Türkiye İstatistik Kurumu tarafından açıklanan enflasyon verilerine göre 2018 yılı enflasyon oranının %20,30 olarak belirlendiği anlaşılmakta olup, davalı Türkiye Barolar Birliği tarafından, takdir yetkisi çerçevesinde, avukatın emeği gözetilmek suretiyle ve maktu olarak belirlenen ücrette yapılan artış oranında orantısızlık ve hukuka aykırılık bulunmadığı, …
 
 …
@@ -29,6 +31,8 @@ Bu durumda, Tarife'nin 12. maddesinin 1. fıkrası uyarınca, tüketici hakem he
 Tüketici Mahkemeleri tarafından kısmen iptal kararı verilen miktarın kısmen ret kararı verilen miktardan önemli ölçüde yüksek kaldığı durumlarda, kısmen iptal kararı verilen miktar üzerinden tüketici aleyhine hükmedilecek nispi vekalet ücretinin, itirazın reddedilen kısmına oranla yüksek kalabileceği sonucuna varıldığından, Tarife'nin 13. maddesinin 2. fıkrasında yer alan "Ancak, hükmedilen ücret kabul veya reddedilen miktarı geçemez." şeklindeki kuralı ihtiva etmeyen dava konusu Tarife maddesinde eksik düzenleme sebebiyle hukuka uyarlık bulunmadığı, …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/3105 E., 2023/1200 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016325100)
 
 2017 yılı Avukatlık Asgari Ücret Tarifesi'nin "Avukatlık Ücret Tarifesi" Bölümünün Birinci Kısım, İkinci Bölümünde yer alan 6. maddesinde yapılan değişiklik yönünden;
 
@@ -42,6 +46,8 @@ Dava konusu düzenlemelerin yukarıda özetlenen gerekçeyle kısmen iptaline �
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/3001 E., 2023/655 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006186900)
+
 1- 2018 yılı Avukatlık Asgari Ücret Tarifesinin; "Genel Hükümler" bölümünde yer alan 11. maddesinin 1. fıkrasında yer alan "Ancak, bu ücret asıl alacağı geçemez." ibaresi yönünden;
 
 2006 yılı Tarifesi'nin aynı başlıklı 11. maddesinin birinci fıkrasının ikinci cümlesinde, "Konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, bu Tarife'nin ikinci kısmının ikinci bölümünde icra dairelerindeki takipler için öngörülen ücretten az olamaz." hükmü yer almakta iken; 2007 yılı Avukatlık Asgari Ücret Tarifesi'nin 11. maddesinin birinci fıkrasında, "Konusu para veya para ile değerlendirilebiliyor ise avukatlık ücreti, bu Tarifenin üçüncü kısmına göre belirlenir. Şu kadar ki asıl alacak miktarı 1.250,00 YTL'ye kadar olan icra takiplerinde avukatlık ücreti Tarifenin ikinci kısmının ikinci bölümünde icra dairelerindeki takipler için öngörülen maktu ücrettir.
@@ -52,6 +58,8 @@ Ancak bu ücret asıl alacağı geçemez." hükmü getirilerek önceki tarife ku
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Sekizinci Dairesinin temyize konu 05/04/2022 tarih ve E:2018/850, K:2022/2408 sayılı kararının ONANMASINA …
 
 ## Danıştay 8. D. 2019/114 E., 2022/2418 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793175500)
 
 Avukatlık Asgari Ücret Tarifesi'nin "Genel Hükümler" bölümünde yer alan 17. maddesinin 2. fıkrası yönünden, konusu para olan veya para ile ölçülebilen işlerde, Tarife'nin Üçüncü Kısmına göre hesaplanan nispi ücretin asliye mahkemeleri için öngörülen maktu ücretin altında kalması halinde, maktu ücrete mi yoksa maktu ücretin beşte birine mi hükmedileceği konusunda tereddütün giderilmediği belirtilmektedir.
 
@@ -66,6 +74,8 @@ b) "Avukatlık Ücret Tarifesi" bölümünün Birinci Kısım, İkinci Bölümü
 
 ## Danıştay 8. D. 2021/2152 E., 2022/2404 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792284100)
+
 Çocukla şahsi münasebetin, borçlunun kusuru nedeniyle icra müdürlüğü aracılığıyla tesis edilmediği durumlarda da borçlunun vekalet ücreti ile sorumlu tutulmasına sebebiyet verildiğinden, Tarifenin 11. maddesinin 6. fıkrasının; maktu ücretin İcra Mahkemeleri yerine, davanın görüldüğü mahkemeye göre belirlenmesinin taraflara ölçüsüz bir yükümlülük getirebileceğinden, Tarifenin 13. maddesinin 1. fıkrasının; Asliye Mahkemeleri yerine Ağır Ceza Mahkemeleri için öngörülen maktu ücretin esas alındığından, Tarifenin 14. maddesinin 3. fıkrasının; ceza mahkemelerinde taraf sıfatı bulunmayan Hazine aleyhine hüküm kurulamayacağından, Tarifenin 14. maddesinin 4. fıkrasının; zımmi ret veya gerekçesi yetersiz idari işlemin iptali için açılan davalarda davacının davalı idarenin savunmasının görmeden ya da yeteri kadar inceleyemeden feragat hakkını kullanmaya zorlandığından, Tarifenin 15. maddesinin 1. fıkrasının; avukatlık ücretinin nevi konusunda karışıklığa sebebiyet verildiğinden, Tarifenin 17. maddesinin 2. fıkrasının;
 Tahkim Kurulundaki işler bakımından avukatın harcadığı çaba, gayret ve emeğin, Danıştay ve Askeri Yüksek İdare Mahkemesinde ilk derecede görülen davalarda harcayacağı çaba, gayret ve emek ile eşdeğer kabul edilemeyeceğinden, Tarifenin 17. maddesinin 3. fıkrasının; aynı emek ve çabanın harcandığı seri davalarda karşı taraf aleyhine ölçüsüz yükümlülük getireceğinden, Tarifenin 22. maddesinin 1. fıkrasının; fahiş olarak belirlenen maktu ücretin, finans kuruluşlarının avukat yerine takip elemanı ile çalışması sonucunu doğuracağı gibi tüketiciye yansıyan dosya masrafını da arttıracağından, "Avukatlık Ücret Tarifesi" bölümünün Birinci Kısım, İkinci Bölümde yer alan 2. maddesinin (b) bendinin; “ve benzeri heyetler ya da kurullar” ibaresi ile neyin kastedildiğinin açık olmaması nedeniyle uygulamada karışıklığa neden olacağından, "Avukatlık Ücret Tarifesi" bölümünün Birinci Kısım, İkinci Bölümde yer alan 6. maddesinin; %0,1 den %1 oranına fahiş miktarda artış yapıldığından, "Ücret Tarifesi" bölümünün Üçüncü kısımda yer alan 8. maddesinin; enflasyon oranı üzerinde artış yapıldığından maktu ücret artışlarının hukuka aykırı olduğu ileri sürülmüştür.
 
@@ -74,6 +84,8 @@ Tahkim Kurulundaki işler bakımından avukatın harcadığı çaba, gayret ve e
 Dava konusu 02/01/2017 tarih ve 29936 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 2017 yılı Avukatlık Asgari Ücret Tarifesi'nin "Avukatlık Ücret Tarifesi" bölümünde yer alan diğer düzenlemelerdeki maktu ücretlerdeki artış oranı yönünden DAVANIN REDDİNE …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2019/824 E., 2020/2813 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789855700)
 
 Davacı tarafından, çocukla şahsi münasebetlere ilişkin ilam borçlusunun rızaen bu yükümlülüğünü yerine getirdiği durumlarda da borçlunun vekalet ücreti ile sorumlu tutulmasına sebebiyet verildiği iddia edilerek bu düzenlemenin iptaline karar verilmesi istenilmiş ise de; çocuk tesliminde icra takibinin sadece tarafların rıza göstermemesi durumunda yapıldığı, tarafların rızaen bu yükümlülüğünü yerine getirdiği durumlarda icra takibi yapılmayacağı ve avukatlık ücreti borcu doğmayacağı dikkate alındığında, davalı Türkiye Barolar Birliği tarafından, takdir yetkisi çerçevesinde, avukatın emeği gözetilmek suretiyle ve maktu olarak belirlenen ücrette orantısızlık ve hukuka aykırılık görülmediği;
 
@@ -87,6 +99,8 @@ Tarife'nin "Avukatlık Ücret Tarifesi" Bölümünün Birinci Kısım, İkinci B
 Bu durumda, söz konusu madde açısından incelenecek husus, tüketici hakem heyetleri ya da sebze ve meyve hal hakem heyetlerinin vekalet ücretine hükmedip hükmedemeyeceği hususu olmayıp; belirlenen avukatlık ücreti miktarının hukukiliğinin incelemesi olduğu dikkate alındığında; Dairece bu maddenin, belirtilen hususlar bakımından incelenmesi gerekirken, il ve ilçe tüketici hakem heyetleri ile sebze ve meyve hal hakem heyetleri tarafından vekalet ücretine hükmedilemeyeceği gerekçesiyle verilen iptal kararında hukuki isabet bulunmamaktadır.
 
 ## Yargıtay HGK 2021/399 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685821000)
 
 4\.
 
@@ -139,6 +153,8 @@ Temyiz olunan Bölge Adliye Mahkemesi (İlk Derece) kararının davacı yararın
 
 ## Yargıtay 3. HD 2022/6084 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/795002100)
+
 Davacı, davalı idare ile aralarında, idarenin birikmiş icra dosyalarının tahsilatını hızlandırmak ve kadrolu avukatların üzerindeki yükü hafifletmek için 01/08/2003 tarihinde avukatlık sözleşmesi imzalandığını, davalı kurumun sözleşmeyi haksız ve hukuka aykırı olarak feshettiğini, alacaklarının bir kısmı için Beyoğlu 1. AHM'nin 2012/468 E. sayılı dosyası ile dava açtığını, bu nedenlerle fazlaya ilişkin her türlü haklarının saklı kalmak kaydıyla tespit edildiğinde talep etmek üzere, davalıdan olan 200.000,00 TL alacak haklarının doğduğu tarihten itibaren yasal faiziyle birlikte davalıdan tahsil edilmesini talep ve dava etmiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -152,6 +168,8 @@ Bir hukuki işlemin sadece 6502 sayılı yasada düzenlenmiş olması tek başı
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen kararın BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/6006 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/691688900)
 
 Davacı, davalının avukatı olarak görev yaptığını, taraflar arasında iki adet “Avukatlık Sözleşmesi" imzalandığını, sözleşme dışında olmasına rağmen başka dava ve icra dosyalarının da sözleşme hükümlerine göre takip edildiğini, davalının vekili sıfatıyla takip edilen dosyalardan dolayı 99.080,66-TL vekalet ücreti ile davalının işleri için bakiye 2.318,26-TL masraf alacağının olduğunu, davalının masrafları ve avukatlık ücretini ödememesi üzerine davalıya ihtarname gönderildiğini, buna rağmen ödeme yapılmayınca haklı nedenlerle istifa ettiğini belirterek 99.080,66-TL vekalet ücretinden şimdilik 70.000,00-TL’nin 05/10/2005 tarihinden, bakiye masraf olarak 2.318,26-TL’nin 09/01/2013 tarihinden, sözleşmenin 14.
 
@@ -169,6 +187,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının sair temyiz itira
 
 ## Yargıtay 20. HD 2019/3407 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512320400)
+
 Dava, vekalet sözleşmesine dayalı olarak vekalet ücretinden kaynaklanan alacak tahsili için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -176,6 +196,8 @@ Dava, vekalet sözleşmesine dayalı olarak vekalet ücretinden kaynaklanan alac
 ......tarafından ise dava konusu olayda 06.12.2013 Cuma günü avukatlık hizmet sözleşmesi imzalanmış, davalı 09.12.2013 Pazartesi günü avukatı azletmiştir. Azlin haksız olduğu gerekçesi ile Avukatlık Kanunu hükümleri tatbik edilecek ve avukat korunacak ise diğer bir söyleyiş ile 6502 sayılı Kanunun 5. maddesi ve genel hükümler uygulanmayacak ve tüketici olduğu kabul edilen davalı yararına yorum getirilemeyecek ise bu davaların tüketici mahkemelerinde görülmesinin doğru olmayacağı gerekçesiyle görevsizlik kararı verilmiştir.
 
 ## Yargıtay 13. HD 2019/813 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/486872300)
 
 Davacı avukat olduğunu, davalılardan ..., ... ve ...'ın, müşterek murislerinin iş kazası sonucu vefat etmesi nedeni ile açılacak maddi ve manevi tazminat davaları için kendisine vekaletname verdiklerini, davanın açıldığını ne var ki adı geçen davalıların diğer davalı olan işveren ile anlaşarak feragat ettiklerini ve kendisinin de azledildiğini, vekalet ücretinin ise ödenmediğini ileri sürerek, vekalet ücreti alacağı için yapılan takibe vaki itirazın iptaline karar verilmesini istemiştir.
 
@@ -192,9 +214,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/7887 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/467020200)
+
 Yukarıdaki tespitler kapsamında, Ankara ve İstanbul Bölge Adliye Mahkemeleri'nin anılan daireleri arasında, avukat – müvekkil ilişkisi temeline dayalı yapılan sözleşmelerden kaynaklanan uyuşmazlıklar nedeniyle açılacak davalarda Tüketici Mahkemeleri'nin görevli olup olamayacağı noktasında uyuşmazlık bulunduğu, bu uyuşmazlığın 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanun'un 35/2 maddesine göre giderilmesi gerektiği sonucuna varılmıştır.
 
 ## Yargıtay 13. HD 2018/2772 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/411843200)
 
 Davacı, avukat olduğunu, davalı adına Bakırböy 1. Asliye Ticaret Mahkemesi’nin 2009/173 E.sayılı dosyasında vekillik görevini yerine getirdiğini ancak 2.12.2008 tarihinde davalı ile imzalanan avukatlık ücret sözleşmesinde kararlaştırılan ücretin ödenmemesi üzerine davalı aleyhine başlatılan icra takibinin itiraz üzerine durduğunu ileri sürerek, itirazın iptali ile takibin devamına, davalı aleyhine %20 icra inkar tazminatına hükmedilmesine karar verilmesini istemiştir.
 
@@ -208,6 +234,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2017/6217 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/358930600)
+
 Dava, alacak istemine ilişkindir.
 
 …
@@ -215,6 +243,8 @@ Dava, alacak istemine ilişkindir.
 Eldeki davada, davacı, davalı ile aralarındaki vekalet ilişkisi nedeniyle ödenmeyen vekalet ücreti alacağının tahsiline karar verilmesi talep ve dava etmiştir. Avukat olan davacının mesleki faaliyette bulunan kişi olması nedeniyle tüketici konumunda olmadıkları kuşkusuzdur. İşçi olan davalı ...'un geçirmiş olduğu iş kazası nedeniyle diğer davalılar aleyhine tazminat davası alınması için dava açmak üzere davacıya vekalet veren kişi olduğu, mesleki ve ticari faaliyetinden kaynaklanan bir hakkını dava etmek için vekaletname vermediği gözetildiğinde aralarındaki vekalet ilişkisi yönünden davalının 6502 sayılı Kanun anlamında tüketici kabul edilmesi ve bu olgunun sonucu olarak taraflar arasındaki vekalet ilişkisinden kaynaklanan uyuşmazlığın tüketici mahkemesinde görülüp sonuçlandırılması gerekir.
 
 ## Yargıtay 13. HD 2016/20198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/280432100)
 
 Davacı, davalıların murisinin trafik kazası sonucu uğradıkları mağduriyetlerinin giderilmesi için aldığı vekaletle davalarını avukat olarak takip ettiğini ancak ücret sözleşmesi ile kararlaştırılan vekalet ücretinin ödenmediğini ileri sürerek, fazla hakları saklı kalarak 5.000 TL'nin ödetilmesini istemiştir.
 
@@ -229,6 +259,8 @@ Eldeki davada, davalılar trafik kazasından kaynaklanan alacakların tahsili i�
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davalılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/1857 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/174108600)
 
 Davacı vekili, Avukatlık Kanunu ve Bilgi edinme hakkı kapsamında müvekkilinin davalı bankadan kullanmış olduğu kredi nedeniyle bankaya ödemiş olduğu dosya masrafı, kredi ekspertiz ücreti, erken ödeme cezası, ödeme planı değişikliği cezası ve ipotek fek ücreti ile sair masrafların nelerden ibaret olduğu, mahiyeti ve miktarının dava bankadan sorulmasına rağmen davalı bankanın her hangi bir cevap vermeyerek haklı ve yasal taleplerini zımnen reddetmiş olduğunu,bankanın bu hususta bilgi vermek yükümlülüğünün bulunduğunu ileri sürerek yaratılan muarazanın önlenmesine karar verilmesini istemiştir.
 

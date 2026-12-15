@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2023/1010 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918323900)
+
 Mahkemece; alacağın dayanağı olarak alacaklı tarafından dosyaya sunulan belge ve deliller incelendiğinde kredi alacağının hangi kredi türüne ilişkin olduğunun açıkça ortaya konulmadığı, buna ilişkin bilgi ve belgelerin sunulmadığı, genel kredi sözleşmesinin 9.03 maddesinde hesabın kat edilerek kat ihtarının tebliği ile alacağın muaccel kılınacağının düzenlendiği, asıl borçluya çıkarılan kat ihtarını havi tebligat incelendiğinde tebliğ adresinin borçluların sözleşmede belirtmiş olduğu adres dışında farklı bir adres olduğu, sözkonusu farklı adrese çıkartılan tebliğin ise bila tebliğ iade edildiği, bu anlamda asıl borçlu ... yönünden alacağın muacceliyetinden söz edilemeyeceği, aleyhine ihtiyati haciz talep edilen kefiller yönünden ise TBK m.
 
 …
@@ -33,6 +35,8 @@ Somut olayda, ihtiyati haciz talep eden karşı davacı bankaca genel kredi söz
 İhtiyati haciz talep eden vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2023/1002 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918269900)
 
 Davalılar vekili cevap dilekçesinde özetle; temerrüt ihtarının müvekkillerine tebliğ edilmediğini, temerrütün takip ile gerçekleştiğini, TBK'nun 586/1 hükmüne göre önce borçluya ihtarname gönderilmesi, borcun onun verilen süre içerisinde ödenmemesi üzerine daha sonra müteselsil kefile ikinci bir ihtarname gönderilmesi ve yasal işlemlere bundan sonra başlanması gerektiğini, davacının bu hükmün gereğini yerine getirmediğini, kanunda belirtilen makul süreyi borçlulara vermeden icra takibi yaptığını, takip talebinde yer alan işlemiş faiz oranının fahiş olduğunu bildirerek davanın reddini istemiştir.
 
@@ -56,6 +60,8 @@ Nakit alacak yönünden temlik alan davacı vekilinin istinaf başvurusunun HMK'
 
 ## Ankara BAM 21. HD 2023/989 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915576000)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın ... ... Şubesi ile borçlu ... .....arasında genel ... sözleşmesi imzalandığını, davalı şirkete ... kullandırıldığını, diğer davalılar ... ... ve ... ...'nün aynı limitle sözleşmenin müteselsil kefili olduklarını, kredilerin zamanında ödenmemesi üzerine Beşiktaş 17. Noterliğinin 17/01/2018 tarih ve ... yevmiye no'lu ihtarnamesi ile hesabın kat edildiğini, kat ihtarına rağmen borcun ödenmemesi üzerine alacağın tahsiline yönelik olarak ...
 
 …
@@ -72,6 +78,8 @@ A)1-Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereği
 
 ## İstanbul BAM 12. HD 2023/952 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/907357200)
+
 69.600- TL gayrinakdi alacak kredi müşterisi şirkete verilen çek karnelerinin henüz ödenmeyen yasal yükümlülük bedelleri toplamı olduğu anlaşılmaktadır. İstanbul Anadolu ... İcra Dairesi ... esas sayılı ipoteğin paraya çevrilmesi yoluyla icra takibinde: davalı bankanın asıl borçlu ... Ür. Ltd. Şti. Aleyhinde başlattığı takipte toplam 174.506- TL nakdi alacağın ödenmesi. ayrıca 38.910- TI. çek yasal yükümlülük bedelinden kaynaklanan tutarın depo edilmesi talep edilmiştir.Davacı bu takipte ipotek borçlusu olarak yer almıştır.
 Davacının hisselerini devir etmeden evvel aynı zamanda müteselsil kefalet verdiği kredi borcunun 02/11/2015 tarihinden sonra yani kat ihtarından sonra ödendiği, akabinde 17.01.2017 tarihinde başvurularak ipoteğin fekki talep edilmiş ve ipotek fek harcı da yatırılmıştır.Davacı ortak iken şirketin kullandığı 100.000-TL kredinin 30.11.2015 tarihinde ödenmesi gereken taksitin 28.12.2015 tarihinde yatırıldığı, hemen ardından 26.01.2016 tarihinde 1.277,77 TL ve 7.368,84 TL olmak üzere iki bölüm halinde ödeme yapılarak kredi borcunun kapatılmıştır.Hesap katında davacının kefalet verdiği krediye ilişkin kısmi alacak talep edilmişse de ,davacının kapattığı kredinin ipotekli takip kapsamına dahil edilmediği ,davacının kefaleten sorumlu bulunduğu krediye ilişkin borcun icra takibine dahil edilmediği ,tüm borcun ikinci krediye ilişkin olduğu anlaşılmaktadır.Davacının krediyi kapattığı ödemeleri gerçekleştirdiği tarihte, lehine ipotek verdiği şirketin ortağı olmadığı açıktır.Davacının kendi ortak olduğu dönemde şirket tarafından kullanılan kredi borcunu tamamını ifa ettiği tarih itibariyle, şirketin borçlu bulunduğu ikinci kredinin kullandırılmış olduğu anlaşılmaktadır.
 TMK nun 881/1.maddesi "halen mevcut olan veya henüz doğmamış olmakla beraber doğması kesin veya olası bulunan herhangi bir alacak ,ipotekle güvence altına alınabilir."hükmünü haizdir.Yasal düzenleme gereği henüz doğmamış bir alacak için açıkça kararlaştırılması koşuluyla ipotek düzenlenmesi mümkün bulunmaktadır.
@@ -84,6 +92,8 @@ borcunu teminat altına alıp almadığı belirlenmelidir.Şirketin ortak yapıs
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2023/907 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/951457200)
 
 Davacı vekili dava dilekçesinde özetle; davalı şirket ile davacı banka arasında kredi sözleşmesi imzalandığını, sözleşmeyi diğer davalıların müşterek ve müteselsil kefil sıfatıyla imzaladığını, borcun ödenmemesi üzerine borçlular hakkında Adana 10. İcra Müdürlüğü'nün ... esas sayılı dosyası ile ilamsız takip başlatıldığını, davalı borçluların borç miktarına, faize ve ferilerine itiraz ettiklerini, davalı borçluların itirazlarının haksız olduğunu belirterek davalıların itirazlarının iptali ile takibin 20.496,71.TL üzerinden devamına karar verilmesini talep etmiştir.
 
@@ -103,6 +113,8 @@ Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gere
 
 ## İstanbul BAM 14. HD 2023/836 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/903489400)
+
 Ek olarak temlik edenin 02.05.2014 tarih itibariyle aramızda akdedilen 10.10.2013 tarihli sözleşme tahtında en az temlik sözleşmesinde belirtildiği şekilde toplam 1.500.000 TL doğmuş ve /veya alacağının olduğunu, temlik edenin yukarıda anılan temlikname kapsamında söz konusu doğmuş ve/veya doğacak tüm alacaklarını takas/mahsup haklarımızı kullanmaksızın ve sair bir sebeple kesinti yapmadan eksiksiz olarak ve herhangi bir itiraz ve/veya defi ileri sürmeden tüm faiz, vergi ve yasal eklentileri ile beraber nakden ve defaten, peşin ve gayri kabili rücu olarak ödeneceği” bildirilmiştir. Genel kredi sözleşmesi kapsamında alacağın ödenmemesi üzerine ... şirketinin kredi hesabının kat edilerek Fatsa ...İcra Müdürlüğünün ... Esas sayılı dosyasında takip başlatıldığı ve bu takip dosyasında alacağın tahsil edilemediği görülmüştür. Alacağın devri sözleşmesi ile davalıya yapılan ihbar nedeniyle ikinci devir sözleşmesinden kaynaklanan alacağın tahsili amacıyla İstanbul ...İcra Müdürlüğünün ... Esas sayılı dosyasında 226.902,24 TL alacağın tahsili amacıyla takip başlatılmış, itiraz üzerine takibin durduğu, itiraz ve davanın süresinde olduğu anlaşılmıştır.
 Alacağın devri, alacaklı ile onu devir alan üçüncü şahıs arasında; kanun, sözleşme veya işin niteliği engel olmadıkça, borçlunun rızasına ihtiyaç olmaksızın yapılabilen, yazılı şekle bağlı sözleşme, kanun ya da kazaî kararla gerçekleşen tasarrufî bir muameledir. Alacağın devri kural olarak borçlunun rızasına ihtiyaç olmaksızın yapılabilen tasarrufî bir hukuki işlemdir. Külli değil, cüz’i ve sınırlı bir halefiyet meydana getirir. Burada alacaklının değişmesi söz konusudur (Uygur, Turgut.: 6098 sayılı Türk Borçlar Kanunu Şerhi, C. 1, 3. Baskı, Ankara 2013, s. 1096). Somut olayda, davacı ile temlik eden kredi borçlusu arasında usulüne uygun şekilde alacağın devri sözleşmesinin düzenlendiği ve borçlunun davalı ile olan eser sözleşmesinden kaynaklanan alacaklarının davacı bankaya devir edildiği, devrin davalıya bildirildiği ve davalı tarafından borcun ödeneceğinin kabul edildiği görülmüştür. Bu nedenle borçlu TBK'nın 186. maddesi gereğince ancak, borcunu devir alana ödemekle borcundan kurtulabilir.
 
@@ -113,6 +125,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1. madd
 
 ## Ankara BAM 21. HD 2023/823 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898221800)
+
 Mahkemece; alacağın para borcuna ilişkin olduğu rehinle temin edilmediği, muaccelliyetin mevcut olduğu, hesap kat ihtarında belirtilen 70.350,19 TL'lik nakit alacağın... Anonim Şirketi yönünden ihtiyati haciz koşulların oluştuğu anlaşılmakla talebin kısmen kabulüne, İİK'nun 257. maddesi uyarınca alacaklının hesap kat ihtarında belirtilen 70.350,19 TL alacağının (Borçlulardan alınabilmesini sağlamak için tahsilde tekerrür olmamak kaydıyla, borçlu...
 
 …
@@ -122,6 +136,8 @@ TBK'nun 590/3.maddesinde ise; "Asıl borcun muaccel olması, alacaklı veya bor�
 İhtiyati haciz talep eden banka ile aleyhine ihtiyati haciz istenen asıl borçlu şirket arasında destek kredi sözleşmesi imzalandığı, imzalanan sözleşmede taksitli kredinin ödeme gününde tam ödenmemesi durumunda müşterinin mütemerrit olacağı ve borcun muaccel hale geleceğinin düzenlendiği, ihtiyati hacze konu alacağın bir kısmının ödenmeyen taksitli krediye ilişkin olduğu, diğer yandan ihtiyati hacze konu bir kısım alacağın ise ticari kredi kartından kaynaklı olup, alacağın muaccel olması için kredi kartının kat edilmesinin yeterli olduğu, dosya kapsamına göre de, hesabın kat edilerek, kat ihtarının asıl borçlu şirkete çıkartıldığı anlaşıldığından TBK'nun 590/3.maddesi uygulanma koşulu bulunmadığından TBK'nun 586.maddesi gereğince aleyhine ihtiyati haciz istenen kefil ... yönünden de 70.350,19 TL yönünden kabulü gerekirken ilk derece mahkemesine yazılı şekilde hüküm kurulmuş olması usul ve yasaya aykırıdır.
 
 ## Ankara BAM 21. HD 2023/808 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909538000)
 
 Davalılar vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, davalı şirket hakkında Ankara 3.
 
@@ -142,6 +158,8 @@ Asliye Ticaret Mahkemesi'nin geçici mühlet kararı verdiği 03/04/2019 tarihin
 Takip talebinde davacı banka tarafından işlemiş akdi faiz talep edilmemiş olması ve davacı bankanın temerrüt tarihine kadar işlemiş faizi kapitalize etme hakkı bulunması ile açılan davanın takiple sıkı sıkıya bağlı olması ve HMK'nun 26.maddesi de gözetilerek asıl alacağın 2.082.294,42 TL olması gerektiği, takip talebinde davacı bankanın 40.588,70 TL işlemiş temerrüt faizi ve 2.029,43 TL %5 BSMV talep edilmiş olmakla, bankacı bilirkişi tarafından hesap edilen temerrüt faizinin talep edilen temerrüt faizinden daha düşük olduğu anlaşılmakla taleple bağlılık ilkesi gereğince açılan davanın kısmen kabulü ile davalı kefillerin itirazlarının kısmen iptali ile takip tarihi itibariyle 2.082.294,42 TL asıl alacak, 40.588,70 TL işlemiş temerrüt faizi, 2.029,43 TL %5 BSMV, 1.157,87 TL ihtar masrafı olmak üzere toplam 2.126.070,42 TL'ye yönelik yapmış olduğu itirazın iptaline karar verilmesi gerekirken yazılı şekilde hüküm kurulmuş olması usul ve yasaya aykırıdır.
 
 ## Ankara BAM 21. HD 2023/798 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904725500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili banka ile davalılardan ....Şti. arasında genel kredi sözleşmesi imzalandığını, davalı şirkete kredi kullandırıldığını, diğer davalıların sözleşmeyi müteselsil kefil olarak imzaladıklarını, genel kredi sözleşmesinden kaynaklanan borcun ödenmemesi üzerine hesabın kat edildiğini, kat ihtarına rağmen borcun ödenmemesi üzerine alacağın tahsiline yönelik olarak Samsun 9. İcra Müdürlüğü'nün 2019/29877 esas sayılı takip dosyası ile takibe geçildiğini, davalıların takibe karşı haksız itirazı üzerine takibin durdurulduğunu bu nedenlerle itirazın iptali ile takibin devamına karar verilmesini, ayrıca Beyoğlu 48.
 
@@ -165,6 +183,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 16. HD 2023/759 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888590500)
+
 …
 
 : İhtiyati haciz talep eden tarafça; faktoring sözleşmesi, faturalar, sahte çıkması nedeniyle tahsil edilemediği beyan edilen, 31/10/2022 tarihli 125.000,00 TL bedelli çek ve Faktoring Sözleşmesinin Feshi ve Hesabın Kat'ı ile borcun ödenmesine ilişkin ihtarnameye dayanarak 95.000,00 -TL alacağın temini için İİK 257 vd. Maddeleri uyarınca ihtiyati haciz kararı verilmesinin talep edildiği, mahkemece sözleşmede bonoya atıf bulunmadığı, alacaklının kabul beyanı olmadığı, Yönetmelik 8/2 ve 3. Fıkraları gereğince koşulların gerçekleşip gerçekleşmediğinin yargılamayı gerektirdiği gerekçesiyle, talebin reddine karar verildiği anlaşılmıştır. İhtiyati haciz talep eden vekili istinaf başvurusunda bulunmuştur. İhtiyati haczin şartları İ.İ.K.nun 257. maddesinde sıralanmıştır. Buna göre “Rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı, borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarını ve alacaklarıyla diğer haklarını ihtiyaten haczettirebilir.” hükmü düzenlenmiştir.
@@ -173,6 +193,8 @@ Somut olayda, sözleşmenin tarafı olmayan ... yönünden bu aşamada ihtiyati 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-İhtiyati haciz talep eden vekilinin istinaf talebinin KISMEN KABULÜNE, 2-İstanbul 7. Asliye Ticaret Mahkemesi 28/12/2022 tarihli 2022/1728 D.İŞ-2022/1748 K. sayılı kararının 6100 Sayılı HMK 353/1-a-6 maddesi gereğince KALDIRILMASINA …
 
 ## Erzurum BAM 3. HD 2023/747 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/924861300)
 
 Dava; Konkordato tasdik istemine ilişkindir.
 
@@ -186,6 +208,8 @@ Parselde yer alan mesken nitelikte taşınmaz üzerinde birinci derecen 500.000,
 İlk derece mahkemesinin hükmü usul ve esas yönünden hukuka uygun bulunduğundan asıl dava ve birleşen dava davacılar vekilinin istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2023/727 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/903331400)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkili tarafından gerçekleştirilebilecek işlemler ile ilgili davacı tarafın bilgilendirildiğini, davacının işlemleri kabul etmesi üzerine kredi kartı sözleşmesi imzalandığını, müvekkili tarafından uygulanan işlemlerin taraflar arasındaki sözleşmeye uygun olduğunu, haksız fiilin unsurlarının gerçekleşmediğini, davacının zarara uğradığı iddiasının kanıtlayacak bir delil sunmadığını bildirerek davanın reddini istemiştir.
 

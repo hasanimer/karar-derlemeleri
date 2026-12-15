@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2022/1411 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814727600)
+
 Davacı kooperatif imalatın sözleşmeye uygun olmadığını, eksik ve ayıplı olduğunu ileri sürmektedir. Eldeki dava dosyası kapsamında düzenlenen bilirkişi ek ve kök raporlarında davalı yüklenci tarafından yapılan imalatının sözleşmeye aykırı olduğu, mevcut hali ile eksik ve ayıplı imalat bulunduğu tespit edilmiştir. Her ne kadar; davalı tarafından 30/06/2000 tarihli tutanak içeriğine göre edimlerin eksiksiz yerine getirildiği savunulmuş ise de fiili durumun tutanak içeriğine uygun düşmemesi ve iddianın ileri sürülüş şekline göre kooperatif yöneticileri ve yüklenici tarafından yapılan iş ve işlemlerin kooperatifi zararlandırmaya yönelik olup ceza dava dosyasına konu edilmesi dikkate alındığında, davalının bu savunmasına itibar edilmemesinde usul ve yasaya aykırı bir yön bulunmadığından, davalının bu konuya ilişkin istinaf talebi yerinde görülmemiştir.
 
 …
@@ -40,6 +42,8 @@ Asıl ve birleşen davalarda davacı ve davalı kooperatif vekili, asıl ve birl
 
 ## İstanbul BAM 45. HD 2022/1313 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843027800)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " davacının arsa sahibi olmayan ancak yüklenici konumunda bulunan ... 'nin üyesi olduğu, söz konusu kooperatif tarafından dava konusu bağımsız bölümün kendi üyesine tahsis edildiği, söz konusu tahsisin alacağın temliki olarak değerlendirileceği, yüklenici olan kooperatifin arsa sahibi olan ...'ne karşı KKİS kapsamında tüm edimlerini yerine getirmediği, nitekim sözleşmenin 4/a maddesi gereğince arsa sahibine ait blok ve dairelerin iskana hazır hale getirilmesi yükümlülüğünün yüklenici kooperatife ait olduğu, bu kapsamda yapılan araştırmada taşınmazın iskanının alınmadığı, iskanının alınması için otopark ve yeşil alanların düzenlenip ayrıca her daireye bir otopark yeri tahsis edilmesinin gerektiği, ayrıca yapı kullanma izin belgesinin alınabilmesi için ilgili belediyeye toplam 1.841.619-TL ödeme yapılması gerektiği, yüklenici olan kooperatifin ayrıca SGK'ya toplam 269.934,11-TL borcu bulunduğu, bu bağlamda davalı kooperatifin arsa sahibine karşı olan tüm yükümlülüklerini yerine getirmediğinden davacının arsa sahibine yönelik olarak tapu iptal ve tescil talebinde bulunamayacağı (Yargıtay 23.HD 2016/1953 esas 2017/2740 karar sayılı ilamında da
 belirtildiği üzere) " gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -53,6 +57,8 @@ Kooperatifi ile diğer davalı ... arasında düzenlenen Kat Karşılığı İn�
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin istinaf başvurusunun KABULÜ ile Bakırköy 5. Asliye Ticaret Mahkemesinin 2016/839 E. 2019/426 K. Sayılı 10/04/2019 tarihli kararının 6100 sayılı HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 31. HD 2022/1265 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/844867400)
 
 Davacı vekili; taraflar arasında alt yüklenici sözleşmesi imzalandığını, sözleşme gereğince ... ait olan sözleşmede belirtilen işe başlanılıp 03/11/2020 tarihinde eksiksiz şekilde işin tamamlandığını, tüm edimlerin yerine getirildiğini, yapılan iş edimleri karşılığında davalı kooperatife ait D tipi 22 nolu villanın mülkiyetinin Alt Yüklenici Sözleşmesine istinaden müvekkile devrinin talep edildiğini, ancak henüz devir işleminin gerçekleşmediğini ileri sürerek, davanın kabulüne, davalı adına kayıtlı ... nolu villanın tapu iptali ve müvekkil adına tescil edilmesini talep ve dava etmiştir.
 
@@ -70,6 +76,8 @@ Taraflar arasında imzalanan tam yüklenici sözleşmesi ile davalı şirketin y
 
 ## İzmir BAM 17. HD 2022/1228 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/796123000)
+
 Davacı ... vekili Mahkememize verdiği 01/11/2021 tarihli dilekçesinde; müvekkilinin iş akdinin 25/03/2015 tarihinde sona erdirildiğini işçi alacaklarının tahsili amacıyla İzmir 3. İş Mahkemesinde dava açıldığını, Mahkemenin 27/05/2021 tarihli 2019/540 Esas 2021/302 Karar sayılı kararı ile müvekkilinin 59.384,56 TL işçilik alacağı olduğuna karar verildiği, ilamın İzmir 14. İcra Müd'nün 2017/16193 Esas sayılı dosyasında takibe konu edildiğini, günümüz tarihi itibariyle dosya borcunun 72.967,45 TL olduğunu belirtmiş, alacakların işçilik alacağı olduğu dikkate alınarak müdahale kararı verilmesini talep etmiştir.
 
 …
@@ -78,6 +86,8 @@ Kadıköy 5. Noterliğinin 22/03/2019 tarih 02455 yevmiye numaralı " Düzenleme
 Ancak alt yüklenici sözleşmenin imzalanmasından itibaren 2.000.000,00 TL nakit hak ediş avansı ödemesini hemen kullanmak istediği takdirde teminat mektubunu vereceği tarihe kadar geçerli olmak üzere 2.000.000,00 TL bedelindeki 25/04/2019 vadeli nakit hak ediş avans çekini hem firmasının hem kefil olacak şahsın ciro ettiği çeki yükleniciye verecektir. Teminat mektubu yükleniciye teslim edildiğinde bu hak ediş avans çeki alt yükleniciye iade edilecektir. Alt yüklenici ilk 4 aylık erken ödeme peşinatına rağmen iş programının ilk 4 ayında hak ediş ödemesine esas teşkil eden imalat oranlarının gerisinde kalması veya imalatların durdurulması halinde yüklenici iş avansı ödemesine karşılık alınan bu 2.000.000,00 TL lik teminat çeki veya teminat mektubunu irat kaydedip nakit ödemesini iade alacak olup her iki taraf bu hususları kabul ve taahhüt etmiştir. " düzenlemesinin bulunduğu belirlenmiştir.
 
 ## İstanbul BAM 45. HD 2022/1152 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824867200)
 
 Dava; kooperatif ortaklığının tespiti ile ortaklığa konu dairenin tescil ve teslimi, mümkün olmadığı takdirde ise güncel değerinin ödenmesi istemine ilişkindir.
 
@@ -91,6 +101,8 @@ Yukarıda dava konusu olaya ilişkin tüm süreç özetlenmiş olup, davacının
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2022/1133 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817715000)
 
 Davalı kooperatif vekili cevabında; taraflar arasında müvekkili kooperatifin inşaat işinin yapılması hususunda 20/04/2011 tarihli sözleşme düzenlendiğini, sözleşmenin 2. maddesi uyarınca davacı yüklenicinin kooperatife avans ödeyeceğini, müvekkili kooperatifin de ödeme ile birlikte 20 adet daire üzerinde yüklenici lehine 20.000.000,00 TL bedelli ipotek tesis edeceğini, ancak kooperatif genel kurulunun yapılmaması ve ipotek konulması için yetki verilmemesi nedeniyle taraflar arasında 08/06/2011 tarihli ek sözleşme düzenlenerek davacı yükleniciye teminat amacıyla 2.000.000,00 TL bedelli senet verilmesinin kararlaştırıldığını, davacının iflas takibine dayanak senedin teminat amacıyla verildiğini, teminat senedine bağlı bir takipten dolayı müvekkilinin iflasının istenemeyeceğini, ayrıca kooperatifin davacı yükleniciden toplam 1.201.000,00 TL ödeme aldığını, bu borca karşılık 500.000,00 TL ödendiğini, buna göre davacının alacağının 701.000,00 TL olmasına rağmen 2.000.000,00 TL bedelli senedin takibe konulduğunu belirterek davanın reddini savunmuştur.
 
@@ -110,6 +122,8 @@ Anılan senet kayıtsız şartsız belirli bir paranın ödeme vaadini içermedi
 
 ## Kayseri BAM 6. HD 2022/1120 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762915300)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk derece mahkemesi tarafından yapılan yargılama sonucunda; "...genel kurul tarihi itibariyle kooperatif üyesi olan davalı yönünden 21/06/2015 tarihli genel kurul kararları bağlayıcıdır ve davalının uyması gerekmektedir.
 
 …
@@ -128,6 +142,8 @@ KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 22/02/2022 tari
 
 ## İzmir BAM 14. HD 2022/1096 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799722000)
+
 Davalı ..., davaya cevap vermemiştir.
 
 …
@@ -141,6 +157,8 @@ Karşıyaka Asliye Ticaret Mahkemesi'nin 29.01.2020 tarih ve 2017/393 Esas, 2020
 …
 
 ## İzmir BAM 22. HD 2022/1095 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773390600)
 
 Davacı vekili, müvekkili ile davalı kooperatif arasında yapılan 10.02.2011 tarihli sözleşme ile İzmir ili Çandarlı ilçesinde kain kooperatif arsasında "dolgu yapılması işçiliği, yükleme ve boşaltma" hizmetinin gerçekleştirilmesi hususunda anlaşmaya varıldığını, sözleşme uyarınca müvekkili şirket tarafından borçlu kooperatifin bölge sorumlusu ... denetiminde dolgu yapılması hizmetinin yerine getirildiğini, işin yerine getirilmesini müteakip hakediş düzenlenerek ... ve kooperatif elektrik teknisyeni ... tarafından da imzalandığını, "sefer fişleri"nden de görüleceği üzere müvekkili tarafından yapılan dolgu çalışmalarının bedelinin hakediş raporundan da görüleceği üzere 54.303,60 TL olduğunu, buna istinaden fatura düzenlendiğini, faturanın ödenmesinin ihtar edildiğini, cevabi ihtarnamede kooperatif yönetiminin değiştiğinin, eski yönetim tarafından imzalanan sözleşmeye istinaden ödeme yapılmasının mümkün olmadığının, yeni yönetim tarafından yapılacak incelemeden sonra ödeme yapılacağının belirtildiğini, başlatılan icra takibine gerçekleştirilen itirazda ise yeni yönetimin sözleşmeye istinaden yapılan işin onaylanması için gerekli işlemleri henüz tamamlanmadığından bahisle ödeme
 şartlarının oluşmadığını belirterek borcun tamamına itiraz edildiğini ileri sürerek, itirazın iptali ile %40'dan az olmamak üzere icra inkar tazminatına karar verilmesi isteğinde bulunmuştur.
@@ -159,6 +177,8 @@ Bu nedenle Mahkemece; 10.06.2013 tarihli raporu düzenleyen bilirkişi heyetinde
 
 ## Ankara BAM 27. HD 2022/1072 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/829185800)
+
 Davacı vekili asıl davada özetle; taraflar arasında akdedilen 04.11.1999 tarihli kat karşılığı inşaat sözleşmesi gereğince yapılacak 94 dairenin 48 adedinin yükleniciye ve 46 adedinin müvekkiline verilmesinin kararlaştırıldığını, inşaatın genel olarak tamamlandığını ve 24.04.2007 tarihinde yapı kullanma izin belgesinin alındığını, ancak 2007/683 D.İş sayılı dosyada eksik ve ayıplı işler bedelinin 550.825 TL olarak belirlendiğini öne sürerek bu miktarın tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili asıl davada özetle; tapular üyelere devredilmekle kooperatifin temsil yetkisinin bulunmadığını, davanın reddi gerektiğini, müvekkilinin sözleşmeye uygun olarak inşaatı tamamladığını, delil tespitindeki fore kazık imalatının müvekkili ile ilgili olmadığını ve dairelerin 06.11.2006 tarihli tutanakla teslim edildiğini savunarak davanın reddine karar verilmesini talep etmiştir.
@@ -169,6 +189,8 @@ Davalı vekili asıl davada özetle; tapular üyelere devredilmekle kooperatifin
 Taraflar arasında düzenlenen 3.4.2005 tarihli örnek daire tutanağının taraflar arasındaki sözleşmeden oldukça farklı hükümler içerdiği belirtilerek, tutanak uyarınca sözleşmeden farklı yapılan işlerinden şimdilik asansör için 2.000.-TL ve diğer kalemler için 1.000.-TL olmak üzere 10.000.-TL’nin dava tarihinden itibaren işleyecek avans faizi ile birlikte tahsili, ıslah işlemi ile 159.600,00 TL'nin faiziyle birlikte tahsili hususunda alacak davası açılmıştır. Taraflar arasında düzenlenen 04.11.1999 tarihli sözleşmenin 3. sayfasındaki İşin tanımı maddesinde; “Arsa sahiplerine ait arsa üzerine aşağıdaki şartlarda 94 dairelik yapının arsa payı kat karşılığı esası ile yapımcı tarafından bu sözleşmenin ayrılmaz parçası olan avan projeye göre ve ekli teknik şartname doğrultusunda Anahtar Teslimi yapımı işidir.” denilerek işin teknik şartname ve eki projelere göre anahtar teslimi olarak yapılması kararlaştırılmıştır.
 
 ## İstanbul BAM 17. HD 2022/969 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799825200)
 
 Dava, kooperatif genel kurul kararının iptali istemine ilişkindir.
 

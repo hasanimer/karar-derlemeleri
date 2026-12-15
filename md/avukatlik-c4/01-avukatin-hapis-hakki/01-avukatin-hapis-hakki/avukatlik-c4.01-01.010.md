@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2011/10299 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791199800)
+
 Davacı (üçüncü kişi) vekili, İzmir 13.İcra Müdürlüğü’nün 2005/2418 sayılı takip dosyasında yazılan talimat uyarınca, Pendik 1. İcra Müdürlüğü’nün 2005/801 Talimat sayılı dosyasında yapılan 11.04.2005 günlü hacze konu klimaları borçlu şirkete sattıklarını, ancak borçlu hakkında başlattıkları ve hacizden önce kesinleşen icra takipleri nedeni ile alacaklı oldukları için satılan malları teslim etmediklerini ve TMK’nun 950. maddesi uyarınca hapis haklarını kullanarak depolarında tuttuklarını belirterek buna yönelik başvurularının reddi ile ilgili icra müdürlüğü işleminin iptaline, İİK’nun 99. maddesi uyarınca alacaklı tarafa dava açılması için süre verilmesine, mahcuzların rehin hakkı ile yükümlü olarak haczedilmiş sayılmasına karar verilmesini istemiştir.
 
 Davalı (alacaklı) vekili, davanın süresinde açılmadığını, borçlu hakkında yürüttükleri icra takibi sırasında davacının başka dosyadan haczettirdiği mahcuzlar üzerine iştirak haczi koydurduklarını, bu dosyada icranın geri bırakılması kararı verilip haczin düşmesi üzerine iştirak haczine karşı hapis hakkını ileri sürdüklerini belirterek davanın reddi gerektiğini savunmuştur.
@@ -37,6 +39,8 @@ Verilen ikinci hüküm, Dairemizin 15.07.2010 gün, 8159–6740 sayılı ilamı 
 Dosyadaki yazılara, kararın dayandığı delillerle kanuni gerektirici sebeplere, uyulan bozmaya göre; davacı üçüncü kişi vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA ve aşağıda dökümü yazılı 18 …
 
 ## Yargıtay 1. HD 2011/3029 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78743300)
 
 Davacı, kayden malik olduğu 4 parsel sayılı taşınmazda damadı olan davalının oturmasına rıza gösterdiğini, uzun süre oturması sebebi ile davalıdan kira bedeli istediğini, bu konuda noter kanalı ile davalıya ihtarname gönderdiğini, davalının kira bedelini kabul etmediği gibi, taşınmaz için yaptığı masrafları kendisinden talep ederek rızası dışında taşınmazı işgal etmeye devam ettiğini ileri sürerek, elatmanın önlenmesi ve ecrimisile karar verilmesini istemiş, birleşen davanın de reddini talep etmiştir.
 
@@ -56,6 +60,8 @@ Davalı-birleşen dosyanın davacıları vekilinin bu yöne ilişkin temyiz itir
 
 ## Yargıtay 1. HD 2011/2546 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78648400)
+
 Davacı, maliki olduğu 19 parsel sayılı taşınmaza yaptığı binanın üçüncü katındaki 3 nolu daireye davalının yedi yıldır haksız olarak kullanmak suretiyle müdahale ettiğini ileri sürerek, elatmanın önlenmesi ve ecrimisile karar verilmesini istemiştir.
 
 Davalı, taşınmazı davacıdan harici sözleşme ile satın aldığını, iyiniyetli olduğunu belirtip davanın reddini savunmuş, karşı davasında ise; taşınmaza faydalı ve zaruri masraflar yaptığını ileri sürerek tazminat isteğinde bulunmuştur.
@@ -70,6 +76,8 @@ Tarafların, temyiz itirazları yerindedir. Kabulü ile hükmün açıklanan ned
 
 ## Yargıtay 1. HD 2011/300 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78657600)
+
 Davacı, kayden maliki olduğu 209 parsel sayılı taşınmaza davalıların ev ve sera yapmak suretiyle müdahale ettiklerini ileri sürerek, elatmanın önlenmesi, yıkım ve ecrimisil isteğinde bulunmuş; bilahare davalı Hasan yönünden ecrimisil isteğinden feragat etmiştir.
 
 Davalı H.., davayı kabul etmiş, diğer davalılar iyiniyetli zilyet olduklarını belirterek davanın reddini savunmuşlar; ayrıca davalılardan M.. ve H.. birleştirilen dava ile faydalı masraflar yaptıklarını ileri sürerek, tazminat isteğinde bulunmuşlardır.
@@ -83,6 +91,8 @@ Bilindiği üzere, Türk Medeni Kanununun 994. ve 995. maddelerinde öngörülen
 O halde, taşınmazın kültür toprağı haline getirilebilmesi için sarfedilen para ve emeğin parasal değerinin belirlenmesi, yukarıda açıklandığı üzere harici satışa değer verilemeyeceği, somut olayın TMK'nun 995. maddesi kapsamında kaldığı gözetilerek, davalılar M.., H.. ve Veli'nin kötüniyetli olmaları nedeniyle hapis hakkı tanınmaksızın belirlenecek tazminatın hüküm altına alınması gerekirken bu isteğin reddine karar verilmiş olması doğru değildir. Adı geçen davalıların temyiz itirazları bu yönü itibariyle yerindedir.Kabulüyle hükmün açıklanan nedenden ötürü HUMK.'nun 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 03.12.2010 tarihinde yürürlüğe giren Avukatlık Ücret Tarifesinin 14. maddesi gereğince gelen temyiz eden taraf vekilleri için 825.00.-'şer TL. duruşma avukatlık parasının karşılıklı olarak alınıp birbirlerine verilmesine, 18.01.2011 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 13. HD 2010/16894 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778351700)
 
 Davacı, dava dışı ... ......en olan alacağının tahsili için, vekili olan davalının, ... 10.İcra Müdürlüğünün 2003/357 esas sayılı dosyası üzerinden takip başlattığını, davalının, satış aşamasına gelindiğinde, kendisinin bilgisi ve rızası dışında dosya borçlusuyla 62.500,00YTL üzerinden protokol imzaladığını, protokol gereğince tahsil etmiş olduğu 30.000,00 YTL'nin 25.000,00 YTL’lik kısmını ödediğini, bakiye 5.000,00 YTL'lik kısmını ise ödemediğini, tahsilatla ilgili hesap ve bilgi vermeyen davalıyı 16/06/2004 tarihli azilname ile azlettiğini, azilden sonra da borçlu tarafından yapılan ödemelerin kendisine iade edilmediğini, davalının uhdesinde bulunan 35.092,00 YTL’nin tahsili için başlatmış olduğu icra takibine de itiraz edildiğini ileri sürerek, itirazın iptaline, %40 icra inkar tazminatının ödetilmesine karar verilmesini istemiştir.
 
@@ -100,6 +110,8 @@ SONUÇ : 1. bentte açıklanan nedenlerle tarafların diğer temyiz itirazların
 
 ## Yargıtay 13. HD 2010/14953 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/777226200)
+
 Davacı şirket, davalı avukata vekâletname verdiklerini, davalının şirketin avukatı olarak dava dışı şirketten alacağının tahsili için icra takibi başlattığını, takibin kesinleştiğini, davalının icra dosyasından yapılan ilk tahsilâttan şirkete hiç ödeme yapmadığı gibi sonraki tahsilâtları da eksik ödediğini, davalının bu nedenle 30.10.2006 tarihli azilname ile azledildiğini, hakkında başlatılan icra takibine de haksız olarak itiraz ettiğini ileri sürek, itirazın iptaline ve %40 icra ve inkâr tazminatının ödetilmesine karar verilmesini istemiştir.
 
 Davalı, davacı şirketin asıl sahibi olan ...’ın birçok şirket kurduğunu, sürekli şirket ismi değiştirdiğini, ...’ın sahibi olduğu diğer şirketlerinde avukatlığını yürüttüğünü, bu şirketlerin ve müdürlerinin işleri nedeniyle hak ettiği vekâlet ücretinin ödenmediğini, dava konusu icra dosyasında da ödenmeyeceğinin kuvvetle muhtemel olduğunu, bu nedenle Avukatlık Kanunu gereğince hapis hakkını kullandığını, ilk tahsilâttan 40.000-TL’nin ...’a ödendiğini, bu ödemenin dahi şirketin asıl sahibinin ... olduğunu gösterdiğini savunarak, davanın reddini dilemiştir.
@@ -114,6 +126,8 @@ Hemen belirtmek gerekir ki, davalı avukatın haklı olarak azledilmesi sebebiyl
 SONUÇ: Yukarıda (1) ve (2) nolu bentlerde açıklanan nedenlerle; temyiz olunan kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2010/12681 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773080100)
 
 Davacı, 3.12.2002 tarihinde verilen vekaletnameyle davalı şirkete 6 yıldan fazla hukuki danışmanlık hizmeti verdiği gibi, 20’den fazla davasını da takip ettiğini, takip ettiği işlerle ilgili tüm yargılama harç ve masraflarını da kendisinin karşıladığını, ne var ki yaptığı giderler ve vekalet ücretlerinin ödenmediğini, davalı şirket yetkilisi ile yapılan görüşmede, vekalet ücretleri ile harç ve masraflar nedeniyle toplam 152.337,00 TL alacaklı olduğunun belirlendiğini, bu nedenle davalı şirketin alacaklısı olduğu İzmir 13.
 
@@ -138,6 +152,8 @@ SONUÇ: Temyiz edilen hükmün, 1. ve 2. bentlerde açıklanan nedenlerle temyiz
 
 ## Yargıtay 1. HD 2010/11780 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/921210000)
+
 Davacı, 489 parsel sayılı taşınmazı cebri satış yoluyla satın almak suretiyle malik olduğunu, ancak taşınmazda yer alan iki adet ev ve müştemilatlarında davalıların herhangi bir kira akdi vs. olmadan oturmaya devam ettiklerini ileri sürerek, elatmanın önlenmesi ve ecrimisil isteğinde bulunmuştur.
 
 Davalılar, dava konusu yerleri harici satış sözleşmesi ile davacıdan satın aldıklarını, kardeş olmalarına ve satış sözleşmesine güvenerek faydalı masraf yaptıklarını, yapılan inşaat ve ilavelerin arsa bedelinden fazla olduğunu ve ifraz imkanı bulunduğunu bildirip, davanın reddini savunmuş ve temliken tescil, olmazsa ödedikleri taşınmaz bedeli ile yaptıkları inşaat bedelinin tahsiline karar verilmesini istemişlerdir.
@@ -149,6 +165,8 @@ Hapis hakkı tanınmak suretiyle elatmanın önlenmesine, ecrimisil isteğinin i
 Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Tarafların temyiz itirazı yerinde değildir. Reddi ile usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2010/6267 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/820013000)
 
 Davalı vekili, taraflar arasındaki 19.04.2004 tarihli sözleşmenin yürürlüğe girdiğini, akaryakıt bayiliği için lisans alma zorunluluğunun 20.12.2003 tarihli 5015 sayılı Petrol Piyasası Kanunu ile kurulan EPDK tarafından yürürlüğe konan şartlar dahilinde, 20.12.2004 tarihinde lisans için başvuru yapmış olmak şartıyla 14.04.2005 tarihinden itibaren getirildiğini, diğer bir deyişle davacı açısından her halükarda 14.04.2005 tarihine kadar lisans almaksızın da akaryakıt satışı yapmanın mümkün olduğunu, nitekim davacının 26.04.2004’ten itibaren düzenli olarak müvekkilinden akaryakıt ve madeni yağ satın aldığını, lisans alma zorunluluğunun sadece akaryakıt için geçerli olduğunu, madeni yağ yönünden sözleşmenin devam edeceğini, davacının 16.04.2004 tarihli taahhütname ile taahhüt ettiği tutarda akaryakıt ve madeni yağ almaması nedeniyle 1. ve 2.yıl için toplam 192.631,47 USD’lik cezai şart uygulandığını, öte yandan 250.000 YTL’lik teminat mektubunun her türlü iş ilişkisine dayanan herhangi bir borca karşılık teminat olarak düzenlendiğini bildirerek davanın reddini savunmuştur.
 
@@ -177,6 +195,8 @@ Davalı-birleşen dosyanın davacıları vekilinin bu yöne ilişkin temyiz itir
 
 ## Yargıtay 13. HD 2009/15076 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840123200)
+
 Davacı, davalının başka bir avukatı tarafından, ... 1. ... Mahkemesinin 2002/839 E.
 
 …
@@ -195,6 +215,8 @@ SONUÇ: 1. bent gereğince davacının temyiz itirazlarının reddine, 2. bentte
 
 ## Yargıtay 1. HD 2009/11149 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78407300)
+
 Davacı, kayden idareye ait 17 ve 31 parsel sayılı taşınmazlara davalının yapılanmak suretiyle müdahale ettiğini ileri sürerek elatmanın önlenmesi ve yıkım isteğinde bulunmuştur.
 
 Davalı, fuzuli şagil olmadığını bildirip davanın reddini savunmuş, birleştirilerek görülen dava ile iyiniyetli yapılandığını ileri sürerek muhtesat bedeli ve arsa bedelinin tahsili isteğinde bulunmuştur.Mahkemece, asıl davanın kabulüne, birleşen davanın kısmen kabulüne karar verilmiştir.
@@ -210,6 +232,8 @@ Ancak, davalının yapılanmakta iyiniyetli olduğu mahkemece benimsenmek sureti
 O halde, birleşen davanın davacısının bu yöne değinen temyiz itirazları yerindedir. Kabulüyle hükmün açıklanan nedene hasren HUMK’nun 428. maddesi gereğnice BOZULMASINA …
 
 ## Yargıtay 14. HD 2009/8339 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842729600)
 
 Davacı, 1193 ada 1 parsel sayılı taşınmaz için 25.07.1996 tarihinde tesis edilen ve tapunun hak ve mükellefiyetler sütununa yazılan intifa hakkının kaldırılması ve kayıttan terkini isteğinde bulunmuştur.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2025/2374 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162904800)
+
 Davacı vekili; avukat olan müvekkilinin ödenmeyen telefon faturalarının müşterilerinden icra yoluyla tahsili için davalı şirket ile 2000 yılından beri sözleşme imzaladığını, sözleşmesinin en son 06.04.2011 tarihinde yenilendiğini, müvekkiline 2013 yılının Temmuz ayında dilekçe ekinde sundukları 1639 adet icra dosyasının müvekkilinden geri alınarak başka iki avukata verildiğini, müvekkilinin 13.11.2013 tarihli ihtarnamesi ile davalıdan söz konusu dosyalara ilişkin hak ettiği vekalet ücretinin ödenmesini talep ettiğini, davalının dayandığı sözleşmenin 5.5. maddesinin Avukatlık Kanunu'na aykırı olduğunu, dosyaların müvekkilinden alınmasının azil anlamına geldiğini, sözleşmenin 9.3. maddesinde işin gereği olarak seyahat etmesi halinde her türlü ulaşım konaklama masraflarının avukata ait olacağının düzenlendiğini, bu nedenle müvekkilinin takipler için harcadığı emek, mesai ve paranın da gözetilmesi gerektiğini ileri sürerek ve belirsiz alacağından fazlaya dair hakları saklı kalmak kaydıyla şimdilik 10.000,00 TL'nin dava tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş, 08.02.2016 tarihli dilekçesiyle talebini 295.327,07 TL’ye
 çıkarmıştır.
 
@@ -43,6 +45,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Ge
 
 ## Yargıtay 11. HD 2024/6731 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089325000)
+
 Davalı vekili cevap dilekçesinde; davacı tarafından dava konusu edilen alacağın ortaklıktan ayrılma kapsamında kalan sözleşmelerden biri olduğunu, davacının ortaklığın sonlandırılmasından sonra hiçbir sözleşme ve alınan kararlara uymadığını, müvekkilinin davacıdan olan alacaklarının davacı tarafça ödenmediğini, karşılıklı borçlar yükleyen sözleşmede kendi edimini yerine getirmeyen davacının müvekkilinden edimini yerine getirmesini talep edemeyeceğini savunarak davanın reddini istemiştir.
 
 …
@@ -57,6 +61,8 @@ davacı vekilinin istinaf başvurusunun esastan reddine, davalı vekilinin başv
 VI.SONUÇ: Yukarda açıklanan nedenlerle, tarafların temyiz istemlerinin reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/1510 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1081091300)
 
 Davacı vekili asıl davada; müvekkilinin davalıların 1996 yılında vermiş oldukları vekaletnamelere istinaden Arnavutköy İlçesi, Çilingir Köyünde bulunan 691 parsel sayılı taşınmazın İSKİ mutlak koruma alanı içinde bulunan kısmı için Gaziosmanpaşa 3.
 
@@ -78,6 +84,8 @@ B-Temyiz olunan Bölge Adliye Mahkemesi kararının davacı yararına BOZULMASIN
 
 ## Yargıtay 3. HD 2024/1220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036052300)
+
 Davalı vekili;
 TBK'nın 28. maddesi gereğince edimler arasında aşırı oransızlık bulunduğunu, Ankara 7.Asliye Ticaret Mahkemesinin 2008/260 Esas sayılı dosyasında verilen karar sonrasında yüklü bir tazminat ödeme riski ile karşı karşıya kalan müvekkilinin zor duruma düştüğünü, davacının müvekkilinin bu durumunda ve hukuki işlemlere dair bilgisizliğinden yararlanarak ''Bozma kararı sonrasında karşı tarafa bir dolar dahi tazminat ödemeyeceksiniz'' şeklinde beyanda bulunan davacının davaya konu ücret sözleşmesini imzalatarak aşırı menfaat elde etmeye çalıştığını, davacının temyiz aşamasındaki avukatlık hizmeti ile sağladığı menfaat arasında aşırı yararlanma durumunun olduğunu, aşırı yararlanma savunmasının ispatı bakımından delilleri tamamlanmadan bilirkişi tarafından kök ve ek rapor tanzim edilmesinin hukuka aykırı olduğunu, davacı tarafından ibraz edilmiş serbest meslek makbuzu bulunmadan ve bu hususa ilişkin araştırma yapılmadan KDV alacağına hükmedildiğini, davacının alacak ihtarnamesini eski ikamet adresine gönderdiğini, yapılan tebligatın usulsüz olduğunu, bu nedenle 14.04.2017 tarihinde temerrüte düşüldüğü yönündeki hükmün hatalı olduğunu, davada karar ve ilam harcı ile vekalet ücreti
 belirlenirken maddi hataya düşülerek 07.06.2019 ıslah tarihindeki döviz kuru üzerinden hesaplama yapıldığını, karar ve ilam harcının buna göre belirlendiğini, ancak davada karar ve ilam harcı ile vekalet ücreti hesaplanırken 06.06.2017 dava tarihindeki döviz kuru üzerinden hesaplama yapılması gerektiğini ileri sürülerek istinaf kanun yoluna başvurmuştur.
@@ -94,6 +102,8 @@ Avukatlık Kanunu’nun 163 üncü maddesine göre; Avukatlık sözleşmesinin b
 
 ## Yargıtay 3. HD 2024/211 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997576700)
+
 Davacı vekili; davacının avukat olduğunu, davalılar ile imzalamış olduğu 12.09.2005 tarihli Avukatlık Ücret Sözleşmesi gereğince edimlerini yerine getirdiğini, ancak sözleşmede yer alan vekalet ücretinin ödenmediğini, alacağının tahsili için başlatılan icra takibine de haksız olarak itiraz edildiğini ileri sürerek, vaki itirazın iptali ile icra inkar tazminatına hükmedilmesini istemiştir.
 
 …
@@ -105,6 +115,8 @@ Davalılar vekili; sözleşmede ücretin hangi kritere göre hak edileceği konu
 Dairenin 01.06.2023 tarihli ve 2023/1495 E., 2023/1724 K. sayılı ilamıyla; "Bozmaya uyan Mahkemece alınan bilirkişi raporunda, davacı avukatın vekil olarak takip ettiği 86 işten 85 tanesinin, eldeki itirazın iptali davasına konu takip tarihi itibariyle sonuçlandığı bir tanesinin ise sonuçlanmadığı tespit edilmiştir. O halde mahkemece, takip tarihi itibariyle sonuçlanan işler bakımından davacı avukatın vekalet ücreti alacağının muaccel olduğunun kabulü ile taraflar arasındaki ücret sözleşmesinde kararlaştırılan maktu vekalet ücretine oranlanarak vekalet ücretine hak kazandığı gözetilerek sonucuna uygun bir karar verilmesi gerekirken yazılı şekilde hüküm tesisi usul ve yasaya aykırı olup bozmayı gerektirir." şeklinde kararın bozulmasına karar verilmiştir.
 
 ## Yargıtay 3. HD 2023/2625 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979663600)
 
 Davacı;
 04.05.2009 tarihinden itibaren davalı kurumun avukatlığını üstlendiğini, davalının kendisini haksız yere 04.06.2014 tarihinde azlettiğini, azilnamede, bir mesleki sigortasının bulunmadığı gerekçe gösterilerek avukatlık sözleşmesinin feshedildiğinin bildirildiğini, davalı kurumca sunulan bu gerekçenin salt bir kurmacadan ibaret olduğunu, zira davalı kurum avukatlığını üstlendiği her dönemde mesleki sigortasının bulunduğunu, bu durumun dilekçe ekinde sunulan poliçeden de anlaşıldığını, davalı kurumun hak kazanmış olduğu alacak kalemlerinin de hiçbirini ödemediğini, taraflar arasında akdedilen avukatlık sözleşmesi uyarınca her ay maaş başlığı altında 1.245,76 TL miktarında bir ödeme yapılacağının kararlaştırıldığını, davalı kurumca ödenmesi gereken iki aylık maaş bedelinin de ödenmediğini beyan ederek; fazlaya ilişkin hakları ile diğer konulara dair talepte bulunma ve dava açma haklarının saklı kalması kaydıyla şimdilik, 1.000,00 TL mahkeme işlemlerinden doğan vekalet ücreti alacağına tahakkuk tarihinden itibaren yasal oranı uygulanarak davalı kurumdan tahsilini, 1.000,00 TL takip edilen icra işlemlerinden doğan vekalet ücreti alacağına tahakkuk tarihinden itibaren yasal faizi ile
@@ -134,6 +146,8 @@ Avukatın sözleşmenin imzalanması aşamasında takip edeceği dava veya icra 
 
 ## Yargıtay 3. HD 2023/1266 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964478500)
+
 Davacı ... vekili; yazılı avukatlık ücret sözleşmesi uyarınca tüm yükümlülüklerini yerine getirdiğini, davalının sözleşmeye uygun olarak ödeme yapmadığından ve dava açılmasına sebep olduğundan taşınmazın davanın açıldığı 04.12.2019 tarihindeki gerçek değerinin %3'ünün vekalet ücreti olarak ödenmesi gerektiğini, taşınmazın tescil tarihindeki değerinin esas alınmasının sözleşme uyarınca yükümlülüğünü yerine getirmeyen ve 4,5 yıl boyunca kendilerini oyalayan davalının ödüllendirilmesi anlamını taşıdığını, bunun da dürüstlük kuralına aykırı olduğu, davanın 364.174,06 TL üzerinden kabulüne karar verilmesi gerektiğini ileri sürülerek istinaf kanun yoluna başvurmuştur.
 
 …
@@ -149,6 +163,8 @@ Dava, vekalet sözleşmesinden kaynaklanan alacak istemine ilişkindir.
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/966 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964411100)
 
 Davalı; harç ikmalinin yerine getirilmesi gerektiğini, taleplerin zamanaşımına uğradığını, itirazın iptali davasının süresinde açılmadığını, davanın belirsiz alacak davası olarak açılamayacağını, davacı tarafından aynı sözleşmeye dayanarak 3 icra takibi yapıldığını, davanın hukuki yarar, dava şartı yokluğundan reddinin gerektiğini, davaya konu sözleşmede avukatlar olarak M. ... ve ...'nun birlikte imza attıklarını, diğer taraf olarak avukatların gösterildiğini, avukatların iş bu icra takiplerini birlikte yapmaları ve bu davayı da birlikte açmalarının yasal zorunluluk olduğunu, davacının tek başına dava açma yetkisinin olmadığını, Kayseri 3.
 
@@ -179,6 +195,8 @@ Böylece 20.01.2004 tarihinden sonra başlayan hukuki yardımlarda sözleşme bu
 İlk Derece Mahkemesi kararının yukarıda V(C)-3/6 ncı bentte yazılı gerekçeyle BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/911 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964411600)
 
 Davacı; davalının taraf olduğu iki adet davada vekilliğini yürütmek üzere avukatlık ücret sözleşmesi imzaladıklarını, sözleşmede davalı şirketin yetkilisi olarak yer alan dava dışı Orçin'in aynı zamanda kefil sıfatıyla da imzaladığını, sözleşmede vekalet ücretinin peşin olarak ödeneceğinin kararlaştırıldığını ancak ödeme yapılmadığını, her iki dava dosyasında da vekalet görevini eksiksiz olarak yerine getirdiğini, bir davanın kesinleşmek üzere olduğunu, devam eden davada vekalet ücretleri ödenmediğinden haklı nedenle istifa ettiğini, davalıya vekalet ücretini ödemesi için gönderdiği ihtarnamelerin sonuçsuz kaldığını, bu kez vekalet ücretinin tahsili için davalı aleyhine icra takibi başlattığını, haklı nedenle istifa sebebiyle karşı yan vekalet ücretine de hak kazandığını, davalının üçüncü kişilere de çok fazla borcu olduğunu iddia ederek; itirazın iptali ile lehine icra inkar tazminatına hükmedilmesini talep etmiştir.
 

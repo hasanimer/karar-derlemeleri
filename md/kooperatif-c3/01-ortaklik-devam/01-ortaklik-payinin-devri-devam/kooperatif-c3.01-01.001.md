@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2021/872 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711622900)
+
 Davacı vekili; müvekkilinin ....Arsa ve Konut Yapı Kooperatifinin ortağı olduğunu, ferdileşme sonucu İzmir ili, .... ilçesi, .... Mahallesi, .... Ada, 2 Parselde kayıtlı D Blok Kat 1, 3 numaralı bağımsız bölümün sahibi olduğunu, daha sonradan müvekkilinin söz konusu taşınmazını davalı yana satmış olup, satışla beraber davalının kooperatif üyeliğini de devralmış olduğunu buna müteakiben kooperatif yönetim kurulu 04.06.2010 tarihinde toplanarak aldığı kararla müvekkilin ortaklık payının ...'e devrini kabul ederek davalı yanı kooperatif ortağı olarak kaydettiğini, müvekkilinin kooperatif hissesini davalı yana devretmesine rağmen ....Arsa ve Konut Yapı Kooperatifi tarafından İzmir .....
 
 …
@@ -37,6 +39,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazının 
 
 ## Yargıtay 1. HD 2019/3881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519579800)
+
 Davalı, asıl davaya yönelik; iddiaların haksız ve yersiz olduğunu, davacının muvazaalı işlem yaptığını dürüstlük kuralı gereğince iddia edemeyeceğini, tüm satışların gerçek birer satış olup, satış bedellerinin davacıya ödendiğini bildirip, davanın reddini savunmuş, birleştirilen davada ise; ...’dan ... Moturlu Minibüsçüler Taşıyıcı Kooperatifindeki haklarını ...
 
 …
@@ -49,6 +53,8 @@ Yukarıda yer verilen idare mahkemesi kararlarında belirtildiği üzere koopera
 duruşma vekâlet ücretinin temyiz edilen davalı-karşı davacıdan alınmasına, 18.06.2019 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 23. HD 2019/3224 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515083100)
 
 Davacı vekili, davacının davalı kooperatifin 1 numaraları ortağı olduğunu, 27.02.2014 tarihli 6525 Sayılı Kanun'un 9. maddesi ile 1163 Sayılı Kooperatifler Kanunu’na eklenen Ek. 4. madde ile yapılan değişiklik gözardı edilmek ve bu değişikliği etkisiz kılmak amacı ile 14.05.2014 tarihli genel kurulda kooperatif ana sözleşmesinin 11. 12. ve 43. maddesinin değiştirildiğini, bu değişikliğin amacının üniversitenin kooperatifteki etkinliğini azaltmak olduğunu, açık kapı ilkesine aykırı olduğunu, kanun değişikliğinin hemen öncesinde ortaklara ait payın ...
 
@@ -70,6 +76,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 23. HD 2019/3087 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515559700)
+
 Davacı vekili, arafların mirasbırakanı ...’in S.S. ... Sitesi Yapı Kooperatifine üye olduğu, vefatından sonra mirasçıların bir kısmının yurt dışında, bir kısmının başka şehirde olması nedeniyle kooperatif işiyle davalının ilgilendiğini, kooperatif borçlarının (aidat) davacılar tarafından müşterek ödendiğini, taşınmazın davalı adına tahsis/tescil edildiğini, sadece davalı adına yapılan tescilin haksız olduğunu ileri sürerek taşınmazın davalı adına olan tapu kaydının iptali ile miras payları oranında davacılar adına tesciline karar verilmesi talep ve dava etmiştir.
 
 Davalı vekili, davalının davaya konu taşınmazda uzun yıllar mobilyacılık sanatını icra ettiğini, babasının vefatından sonra taşınmazla ilgili ödemelerin tamamını kooperatife tek başına yaptığını, tescil tarihi ile dava arasında 30 yıllık bir sürenin geçtiği ve talebin zamanaşımına uğradığını savunarak, davanın reddini talep etmiştir.
@@ -87,6 +95,8 @@ Murisin kooperatif ortağı olduğu sabittir. Kooperatifler Kanunu 14. maddesi g
 SONUÇ : Yukarıda açıklanan nedenlerle davacılar vekilinin karar düzeltme isteminin kabulü ile Dairemizin 15.05.2018 tarihli, 2017/2910 Esas, 2018/3140 Karar sayılı onama ilamının kaldırılmasına …
 
 ## Yargıtay 1. HD 2019/2022 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520966500)
 
 Dava, muris muvazaası hukuksal nedenine dayalı tapu iptali ve tescil olmadığı takdirde tenkis isteğine ilişkindir.
 
@@ -106,6 +116,8 @@ Davalıların yerinde görülen temyiz itirazlarının kabulüyle, hükmün 6100
 
 ## Yargıtay 23. HD 2018/5057 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/461714800)
+
 Dava, kooperatif üyelik hakkına dayalı tapu iptal ve tescil istemine ilişkindir.
 
 Dava konusu 14846 ada, 1 parsel, (B) blok, 3 no'lu bağımsız bölüm ilk olarak 10.04.1993 tarihinde çekilen kura ile dava dışı ...'a tahsis edilmiş, adı geçen üye, kooperatife sunduğu 02.09.2003 tarihli dilekçeyle, hissesini 08.06.2003 tarihinde sattığını bildirmiş ve kendisi yerine ...'nın eşit şekilde üye yapılmasını istemiştir. Aynı dilekçenin bir örneği kooperatif tarafından da dosyaya sunulmuştur. Davalı ...'nın 2006 yılının ilk sekiz ayında ... ile birlikte tam hisse, bu tarihten sonra ise 2007 yılı 10. ayına kadar 1/2 hisse oranında aidat ödemesi yaptığı, 2006 yılından sonra yapılan genel kurullara yine ... ile birlikte çağrıldığı ve hazirun cetvellerinde ikisinin isminin yan yana yazıldığı, kooperatif üyelik defterlerinde davalı lehine bir takım kayıtlar düşüldüğü ve nihayet 01.07.2008 tarihinde yapılan ferdileşme ile taşınmazın tamamının davalı adına tescil edildiği görülmüştür.
@@ -119,6 +131,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl davada dava
 
 ## Yargıtay 20. HD 2017/553 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/302783000)
+
 Mahkemece, ... hakkındaki davanın reddine, S.S. ... Kaloriferli Evler Konut Yapı Kooperatifi aleyhine açılan davanın kabulüne karar verilmiş; hüküm, davacılar vekili ile davalı kooperatif vekilince temyiz edilmiş, Yargıtay 5.
 
 …
@@ -129,6 +143,8 @@ taşınmazın, emsal taşınmazlara göre üstünlük oranı yönünden bilirki�
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı ... ve davalı S.S. ... Kaloriferli Evler Konut Yapı Kooperatifinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2016/5811 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/207492200)
 
 Davalı vekili; bu yerin belediyeye ait park ve bahçeler envanterinde bulunmadığını davacı kurumun iddialarının asılsız ve yersiz olduğunu belirterek davanın reddini talep etmiştir.
 
@@ -141,6 +157,8 @@ Uyuşmazlığın çözümü açısından; fiili kullanıcının tesbiti, bu bağ
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 11. HD 2016/5522 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/216195700)
 
 Davacı, davalılardan ... ...'ın 26.06.2007 tarihli devir sözleşmesi uyarınca davalı şirkette bulunan 1000 adet hissesini kendisine devrettiğini, bu devir uyarınca davalı şirketin ortağı olduğunu, davalı ... ...'ın 11.07.2007 tarihli devir sözleşmesiyle de geri kalan hissesini diğer davalı ... ... ...'a devrettiğini, bu nedenle şirketle alakasının kalmadığını, ancak 24.07.2007 tarihinde ... ... ... ve ... ...'ın katılımıyla davalı şirketin ortaklar kurulunun toplanarak davalı ... ... ...'ın şirket müdürü olmasına dair karar aldıklarını, bu kararın alındığı toplantı için müvekkiline çağrı yapılmadığını, müvekkilinin bu karardan daha sonradan haberdar olduğunu ileri sürerek 24.07.2007 tarihli ortaklar kurulu kararının iptaline ve şirkete kayyım atanmasına karar verilmesini talep ve dava etmiştir.
 
@@ -158,6 +176,8 @@ Yukarıda izah edilen yasa hükmü uyarınca davacıya yapılan pay devri işlem
 SONUÇ:Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının reddi ile hükmün gerekçesi değiştirilmek suretiyle ONANMASINA …
 
 ## Yargıtay 23. HD 2016/3309 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232468600)
 
 Davacı vekilince, görevsiz.....Mahkemesi'ne sunulan dava dilekçesinde, müvekkilinin, davalı kooperatif üyesi olduğunu, davalı kooperatif genel kurulunun 05.05.2002 tarihinde yönetim kuruluna verdiği yetkiye dayanarak davalı kooperatif yönetim kurulunca, 6. blok, 1. kat, 8 numaralı bağımsız bölümün, 34.000,00 USD karşılığı 44.676,00 TL bedelle müvekkiline satılmasına karar verildiğini, müvekkilinin bu bağımsız bölümü, bedelini peşin ödeyerek 05.04.2004 tarihinde satın aldığını, genel kurul kararına bağlı olarak sabit fiyatla daire satışı suretiyle üyeye daire tahsisinin, mülkiyetin intikalini sağlayan geçerli bir işlem olduğunu, davalı kooperatif ile arasında arsa payı karşılığı inşaat sözleşmesi bulunan dava dışı ....'ın kooperatife ait söz konusu bağımsız bölümü, kardeşi olan davalı Ö..
 
@@ -177,6 +197,8 @@ SONUÇ:Yukarıda, (1) numaralı bentte açıklanan nedenlerle, davalı kooperati
 
 ## Yargıtay 23. HD 2016/811 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/188846200)
+
 Mahkemece, iddia, savunma, toplanan deliller ve tüm dosya içeriğine göre; davacı ile asıl davanın davalısı... arasında, diğer davalı kooperatif hissesinin devrine ilişkin olarak 24.02.2004 tarih 1616 yevmiye numaralı sözleşme imzalandığı, ancak bu sözleşmenin kooperatif kayıtlarında yer almadığı, adı geçen davalının aynı payını bu kez 22.07.2008 tarihinde diğer davalı kooperatife devrettiği, davacının üyelik kaydının yapılması için 18.09.2008 tarihinde davalı kooperatife ihtarname keşide ettiği, ancak üyelik başvurusunun reddedildiği, kooperatif anasözleşmesinin 11. maddesine göre üyelik için yönetim kuruluna yazılı başvuru gerektiği, davacının başvuru tarihinde de davalı kooperatif nezdinde bir payın mevcut olmadığı, bu nedenle üyelik başvurusunun reddinde hukuka aykırı bir yön bulunmadığı, yönetim kurulu kararlarının iptali için ancak üyelerin dava açabilecekleri gerekçesiyle, asıl davanın davalısı...yönünden davanın kısmen kabulü ile ...
 
 …
@@ -188,6 +210,8 @@ Bu durumda mahkemece konusunda uzman bilirkişi heyeti oluşturularak, davalı..
 SONUÇ: Yukarıda açıklanan nedenlerle asıl ve birleşen davada davacı vekilinin temyiz itirazların kabulü ile hüküm BOZULMASINA …
 
 ## Yargıtay 11. HD 2016/167 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/223389000)
 
 Davacı vekili, müvekkilinin şirket müdürü davalı ... ile birlikte ......'nin % 40 paya sahip ortağı olduğunu, şirketin sanayi sitesinde kooperatif arsa hissesi bulunduğunu, 03.11.2008 tarihinde davalı şirket müdürü ....'ın babası olan davalı ....'ya davacının bilgisi dışında devrettiğini, taraflar arasındaki ortaklık ilişkisinin zedelenmesi nedeniyle şirketin bir yıldır faaliyeti olmadığını, 2012 yılında vergi dairesince başlatılan icra tabiki sırasında yaptığı araştırmada taşınmazın devredildiğini öğrendiğini ileri sürerek, taraflar arasında mal kaçırma amaçlı olarak yapılan satış işlemin iptalini, dava konusu kooperatif arsa hissesinin şirket adına tescilini, aksi halde davanın tazminat olarak kabul edilerek bedelinin tahsilini talep ve dava etmiş, sonradan davalı ... yönünden davadan feragat edilmiştir.
 
@@ -207,6 +231,8 @@ SONUÇ: Yukarıda (1), (2) ve (4) numaralı bentlerde açıklanan nedenlerle dav
 
 ## Yargıtay 8. HD 2015/22121 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/156960500)
+
 Davacı vekili, evlilik birliği içerisinde edinilen dava dilekçesinde belirtmiş olduğu davalı adına kayıtlı araç ve kooperatif hissesi ile ilgili olarak alacağın davalıdan tahsilini talep etmiştir.
 
 Davalı vekili, evlilik birliği öncesi sahip olduğu malvarlıklarının satımı ile dava konusu araç ve kooperatif hissesinin alındığını, kişisel mal olduklarını, davacının katkısının bulunmadığını ileri sürerek davanın reddine karar verilmesini savunmuştur.
@@ -223,6 +249,8 @@ SONUÇ: Davacı vekilinin temyiz itirazları açıklanan nedenlerle yerinde oldu
 
 ## Yargıtay 5. HD 2015/16541 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/132371300)
+
 Dava, imar uygulaması sırasında bedelsiz olarak alınan taşınmaz bedelinin tahsili istemine ilişkindir.
 
 Mahkemece, davanın kabulüne karar verilmiş, hüküm davalılardan ........ B.
@@ -236,6 +264,8 @@ Yapılan incelemede, davacı kooperatifin taşınmazda imar uygulaması yapılma
 Davalı ........ B. B. vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 1. HD 2015/14003 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/156352100)
 
 Dava, muris muvazaası hukuksal nedenine dayalı kooperatif hissesinin iptali ve miras payı oranında tescil, olmazsa bedelin tahsili, olmadığı taktirde tenkis isteğine ilişkindir.
 

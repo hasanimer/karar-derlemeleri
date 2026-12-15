@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2017/6351 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/361286400)
+
 Davacı, taraflar arasındaki GSM tarife değişikliğine yönelik anlaşma uyarınca düzenlenen ve davalı tarafça da kabul edilerek ticari defterlerine işlenen fatura uyarınca davalı şirketten alacaklı olduklarını; bu nedenle, davalı aleyhine.... 2. İcra Müdürlüğü'nün 2015/5695 Esas sayılı dosyası ile söz konusu faturalara ilişkin borcun tahsili amacıyla icra takibi yaptıklarını,davalının yetkiye ve borca itiraz etmesi nedeniyle takibin durduğunu, davalının itirazının yerinde olmadığını ileri sürerek; itirazın iptali ile lehlerine % 20 'den az olmamak üzere icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
 
 …
@@ -40,12 +42,16 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının sair temyiz 
 
 ## Yargıtay 16. HD 2017/5363 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392875900)
+
 Mahkemece dava konusu taşınmaz üzerinde 15 yılı aşkın bir zamandan beri tarımsal faaliyette bulunulmadığı, davalı lehine zilyetlikle iktisap koşullarının oluşmadığı kabul edilmek suretiyle yazılı olduğu şekilde karar verilmiş ise de; yapılan araştırma ve inceleme karar için yeterli bulunmamaktadır. Mahkemece dava konusu taşınmazın tesis kadastrosu sırasında hangi sebeple tespit harici bırakıldığı hususu sorulmamış, dosya arasına getirtilen 1987 tarihli tek hava fotoğrafı üzerinde, konusunda uzman olmayan, Kadastro Müdürlüğünde görevli teknik bilirkişi ve orman mühendisi bilirkişi tarafından inceleme yaptırılmış, ziraat bilirkişi raporunda yapılan değerlendirmede taşınmazın yaklaşık olarak 1/3'lük bölümünün 20 yıldan fazla bir zamandır kullanıldığı, kalan bölümünde ise tarım yapıldığına dair herhangi bir emareye rastlanmadığı bildirilmesine rağmen, teknik bilirkişiden bu bölümleri gösterir rapor aldırılmamıştır. Bu şekilde eksik araştırma, inceleme ve değerlendirme ile karar verilemez.
 O halde doğru sonuca varılabilmesi için; taşınmazın tespit tarihinden geriye doğru 15-20-25 yıl öncesine ait üç ayrı tarihte çekilmiş stereoskopik hava fotoğrafları getirtilip dosya ikmal edildikten sonra mahallinde yaşlı, tarafsız, yöreyi iyi bilen, davada yararı bulunmayan şahıslar arasından seçilecek yerel bilirkişiler, taraf tanıkları, teknik bilirkişi, jeodezi ve fotogrametri mühendisi bilirkişi ve ziraat bilirkişi kurulu huzuruyla yeniden keşif yapılmalıdır.
 Keşif sırasında yerel bilirkişi ve tanıklardan, taşınmazın geçmişte ne durumda bulunduğu, ilk olarak ne zaman ve nasıl kullanılmaya başlandığı, kime ait olduğu, kimden nasıl intikal ettiği, taşınmazın imar-ihyaya konu edilecek yerlerden olması halinde imar-ihyaya konu edilip edilmediği, imar-ihyaya konu edilmiş ise ne zaman başlayıp bitirildiği hususları etraflıca sorulup maddi olaylara dayalı olarak açıklattırılmalı; bilirkişi ve tanık sözleri komşu parsel tutanak ve dayanakları ile denetlenmeli; dinlenen yerel bilirkişi ve tanık beyanlarının çelişmesi halinde gerektiğinde yüzleştirme yapılmak suretiyle çelişki giderilmeye çalışılmalı; ziraat bilirkişisinden dava konusu taşınmazın eğimini, niteliğini, toprak yapısını, bitki örtüsünü, taşınmazın imar-ihyasının hangi tarihte tamamlandığını, taşınmaz üzerinde ekonomik amaçlı zilyetliğe ne zaman başlanıldığını ve taşınmazın kullanım durumunu kesin olarak belirleyen bilimsel verilere dayalı, önceki ziraat bilirkişi raporunu da irdeleyen ve sınırındaki taşınmazlarla mukayese edilecek şekilde ayrıntılı ve gerekçeli rapor alınmalı; teknik bilirkişiden yerel bilirkişi ve tanıkların beyanlarını takibe imkan verir, ziraat bilirkişi raporunu
 izlemeye elverişli rapor aldırılmalı, komşu taşınmazlarla mukayeseli mahkeme gözlemi tutanağa geçirilmeli; jeodezi ve fotogrametri uzmanı bilirkişiden yukarıda belirtilen tarihlerde çekilmiş stereoskopik üç adet hava fotoğrafının stereoskop aletiyle incelenmesi neticesinde taşınmazın sınırlarını ve niteliğini, taşınmaz üzerinde imar-ihya tamamlanmış ise tamamlandığı tarih ile sürdürülen zilyetliğin başlangıcı, şekli ve süresini belirtir şekilde rapor aldırılmalı; HMK'nın 290/2. maddesi uyarınca birlikte keşfe götürülecek bir fotoğrafçı aracılığıyla raporlarda belirtilen hususların somutlaştırılması için, taşınmaz ve çevresini tüm yönleriyle gösterecek şekilde taşınmaz ve çevresinin yakın plan fotoğrafları çektirilip fotoğraflar üzerinde dava konusu taşınmaz kabaca işaretlettirilmeli ve mahkemece onaylanmasını müteakip dosya arasına konulmalı; bundan sonra tüm deliller birlikte değerlendirilerek sonucuna göre bir karar verilmelidir.
 
 ## Yargıtay 17. HD 2017/3845 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/361145400)
 
 Davacı vekili; davacı şirkete sigortalı işyerinde çıkan yangının çıkış sebebinin davalı tarafından servis hizmeti verilen masaj koltuğu olduğunu belirterek sigortalı firmaya ait işyerinde meydana gelen hasara karşılık sigortalıya ödenen 40.000,00 TL sigorta tazminat bedelinin rücuen tazmini için ... .... 14.İcra Müdürlüğünün 2013/20346 Esas sayılı dosyası ile icra takibine girişildiğini, davalının takibe itirazı üzerine takibin durduğunu belirterek itirazın iptali ile takibin devamına karar verilmesini talep etmiştir.
 
@@ -63,6 +69,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 15. HD 2017/2342 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359807300)
+
 Dava, eser sözleşmesinden kaynaklanan iş bedeli alacağının tahsili için yapılan ilâmsız icra takibine itirazın iptâli ve takibin devamı istemine ilişkindir.
 
 …
@@ -74,6 +82,8 @@ Bunların dışında itirazın iptâli davalarında icra inkâr tazminatına hü
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının tüm temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2017/1202 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/299679400)
 
 Davacı, davalının 5035786 nolu atık su abonesi olduğunu, ancak davalı tarafından 2008 yılına ait ayların atık su bedellerinin ödenmemesi nedeni ile davalı aleyhine ... .... İcra Müdürlüğünün 2009/8789 Esas sayılı dosyası ile icra takibi yapıldığını, ancak davalının itirazı üzerine icra takibinin durduğunu belirterek, itirazın iptalin ve %40 icra inkar tazminatına karar verilmesini istemiştir.
 
@@ -88,6 +98,8 @@ Bu durumda, bozma ilamına uyma yönünde karar veren mahkemece, önceki bilirki
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 17. HD 2017/108 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/296559000)
 
 Davacı vekili; müvekkili sigorta şirketi tarafından kasko sigortalısı olan ... plakalı araca davalı ...'a ait ... plakalı aracın kusurlu şekilde çarpması sonucu hasar meydana geldiğini, 23.944,11 TL hasar bedelinin 28.12.2012 tarihinde sigortalısına ödendiğini, davalıların meydana gelen zarardan kanunen müştereken ve müteselsilen sorumlu olduklarını, fazlaya ilişkin hakları saklı kalmak kaydıyla 23.944,00 TL alacağın 28/12/2012 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -105,6 +117,8 @@ SONUÇ:Yukarıda (1) ve (2) numaralı bentlerde açıklanan nedenlerle davalı .
 
 ## Yargıtay 17. HD 2016/11647 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/277855400)
+
 Davacılar vekili, davacılar murisinin ...'tan kullandığı kredi nedeniyle, davalı tarafından Hayat Sigorta Poliçesi ile sigortalandığını, poliçe tanzimi sırasında sağlık durumu hakkında murise soru sorulmadan başvuru formu imzalatıldığını, davacılar murisinin 06.02.2012 tarihinde kalp krizi sonucu öldüğünü, ölüm sebebinin şeker hastalığı olmadığını, davalının yapılan başvuruyu reddettiğini ve kredi taksitlerini davacıların ödediğini belirterek 43.852,00 TL. vefat tazminatının, riziko tarihinden işleyecek reeskont faiziyle birlikte davalıdan tahsilini talep etmiştir.
 
 Davalı vekili, davacılar murisine sözlü olarak mevcut ya da süregelen hastalığı olup olmadığı sorulup alınan cevaba göre poliçe tanzim edildiğini, başvuru üzerine yaptıkları incelemede, sigortalının poliçeden önce şeker hastalığı bulunduğu ve ilaç kullandığının saptandığını, poliçe tanzimi sırasında sağlık durumu hakkında ve sigara kullanımı konusunda doğru beyan yükümlülüğüne uyulmadığından TTK'nun 1290. maddesi ve HSGŞ C.2.2.2 maddesi gereği poliçeden cayma haklarını kullandıklarını, zararın teminat dışı olduğunu belirterek davanın reddini savunmuştur.
@@ -121,6 +135,8 @@ SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin tem
 
 ## Yargıtay 3. HD 2016/8982 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/220000300)
+
 Davalı vekili davanın reddini savunmuştur.
 
 Mahkemece, davanın kısmen kabulü ile; davalının ... esas sayılı dosyasındaki takibe itirazının kısmen iptali ile; takibin 10.460,42.-TL asıl alacak, 918,40.-TL gecikme faizi olmak üzere 11.378,82.-TL asıl alacak, 722,66.-TL işlemiş faiz, 0,60.-TL masraf olmak üzere toplam 12.102,08.-TL'nin asıl alacağa takip tarihinden itibaren yıllık % 33,12 faiz oranı uygulanmak suretiyle devamına, fazlaya ilişkin istemin reddine, asıl alacağın % 20'si olan 2.275,76.-TL tazminatın davalıdan alınarak davacıya verilmesine karar verilmiş,hükmü, davalı vekili temyiz etmiştir.
@@ -132,6 +148,8 @@ Hal böyle olunca, mahkemece; telefon aboneliğinden kaynaklanan dava konusunda 
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün ....nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 17. HD 2016/7949 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/261226400)
 
 Davacı vekili, davalının işleteni olduğu aracın, davacıya ait araca sağ arka kısmından çarpmasıyla oluşan kazada aracın hasar gördüğünü, davalıya ait araç sürücüsünün kazadan sonra olay yerini terk ettiğini ve kazada tam kusurlu olduğunu, davacının araç hasarını fatura karşılığı onarttığını belirterek 9.195,35 TL'nin kaza tarihinden işleyecek yasal faiziyle birlikte davalıdan tahsilini talep etmiştir.
 
@@ -146,6 +164,8 @@ Bu durumda mahkemece, hasar konularında uzman bilirkişi(makine mühendisi) vey
 SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin yerinde görülmeyen sair temyiz itirazlarının reddine; (2) nolu bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 7. HD 2016/7926 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/214681800)
 
 Davacı vekili, davalıya zimmetli kasada çıkan açıkların davalı zimmetinde olduğunu iddia ederek başlatılan icra takibine yapılan itirazın iptalini talep etmiştir.
 
@@ -163,6 +183,8 @@ SONUÇ: Temyiz olunan kararın, yukarıda yazılı nedenle BOZULMASINA …
 
 ## Yargıtay 3. HD 2016/6583 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/209046200)
+
 Davalı vekili cevap dilekçesinde, davacı kurum ile müvekkili şirket arasında yapılan abonelik sözleşmesi gereği davacıya sabit telefon hattı tahsis edildiğini, telefon hattının ilk tahsisi sırasında yurt dışı aramalara kapatılması yönünde bir talep bulunmadığından hattın bu tür görüşmelere açık olduğunu, dava konusu olayın ardından böyle bir talebin müvekkiline iletildiğini ve telefon hattının yurt dışı aramalara kapatıldığını, davacı kurum tarafından kullanılan hatların kurumiçi güvenliğinin sağlanmasının tamamen davacının sorumluluğunda olduğunu belirterek davanın reddini istemiştir.
 
 Mahkemece, dosyaya sunulan bilirkişi raporu doğrultusunda, santrale yurt dışından "hacker"lar vasıtası ile müdahale edilerek şifresinin kırıldığı ve santral üzerinden yurt dışı görüşmesi yapıldığı kanaatine varıldığı, hastane telefon hattından yapılan uluslararası görüşmede davalı şirketin kusuru bulunmadığı gerekçesi ile davacı tarafça ispatlanamayan davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
@@ -175,12 +197,16 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 16. HD 2016/4627 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/229090100)
+
 Mahkemece bozma ilamına uyulmuş ise de bozma ilamının gerekleri tam olarak yerine getirilmemiştir. Dava dosyası içerisine alınan hava fotoğrafları konusunda uzman olan ve bozma ilamında değinildiği üzere jeodezi ve fotogrametri mühendisi bilirkişi tarafından değil, konusunda uzman olmayan jeoloji mühendisi bilirkişi tarafından incelenmiş ve jeoloji mühendisi tarafından düzenlenen rapor hükme esas alınarak hüküm kurulmuştur. Bu haliyle yapılan inceleme araştırma ve uygulama hüküm vermeye elverişli değildir. Yine 6100 sayılı HMK'nın 281. maddesine göre “Taraflar, bilirkişi raporunun, kendilerine tebliği tarihinden itibaren iki hafta içinde, raporda eksik gördükleri hususların, bilirkişiye tamamlattırılmasını; belirsizlik gösteren hususlar hakkında ise bilirkişinin açıklama yapmasının sağlanmasını veya yeni bilirkişi atanmasını mahkemeden talep edebilirler”. Somut olayda;
 24.6.2014 tarihli celsede davacı vekilince raporları inceleyip beyanda bulunmak üzere süre talep edildiği halde mahkemece “raporun daha önce uyaptan taranarak sisteme aktarıldığından, talep edilen sürenin reddine” şeklindeki kanuna uygun düşmeyen gerekçe ile bu talebinin reddi de savunma hakkını kısıtlar nitelikte olup doğru değildir.
 O halde; dava konusu taşınmazların tespit tarihi olan 1998 tarihinden geriye doğru 15-20-25 yıl öncesine ait (1983-1978-1973 tarihli) en az üç ayrı zamana ilişkin hava fotoğrafları bulunup bulunmadığı Harita Genel Komutanlığından sorularak varsa getirtilmeli, mahallinde fen, ziraat ve jeodezi ve fotogrametri uzmanı, yerel bilirkişi ve tanıklar eşliğinde yeniden keşif yapılmalı; çekişme konusu taşınmaz bölümlerinin hava fotoğrafları örnekleri üzerinde gösterilmeli, jeodezi ve fotogrametri mühendisi bilirkişiye belirtilen tarihlerde çekilmiş stereoskopik hava fotoğrafları üzerinde stereoskop aletiyle inceleme yaptırılmalı, çekişme konusu taşınmaz bölümlerinin, önceki ve şimdiki niteliği, arazinin ekonomik amaca uygun olarak tarım arazisi niteliğiyle kullanılıp kullanılmadığı ve kullanımın hangi tarihten itibaren olduğu, evveliyatında tarım arazisi olarak kullanılıp kullanılmadığı konusunda rapor düzenlettirilmeli, ziraat bilirkişiden dava konusu taşınmaz bölümlerinin niteliği, kullanım durumu, vasfı ve çevredeki tarım arazileri ile karşılaştırmalı olarak değerlendirme yapan ayrıntılı rapor düzenlemesi istenmeli; raporlar arasında çelişki doğması durumunda bu çelişki ek rapor alınmak
 suretiyle giderilmeli, davacı yararına 3402 sayılı Kanun'un 14. maddede öngörülen koşulların gerçekleşip gerçekleşmediği hususunda, toplanmış ve toplanacak tüm deliller birlikte değerlendirilerek sonucuna göre karar verilmelidir.
 
 ## Yargıtay 3. HD 2016/3887 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/231358800)
 
 Davalı cevap dilekçesinde; ticarethane tarifesinden borç tahakkuku yapılmasının hatalı olduğunu, nitekim ilgili taşınmazın mesken olarak kullanıldığını, yine yapılan tahakkukun da da hatalı olduğunu, kaçak kullanımın söz konusu olmadığını, davacı tarafça fazladan talep edilen asıl alacak, gecikme zammı için .., işlemiş faiz, vekalet ücreti vb. masraflara ilişkin itirazlarının usul ve yasaya uygun olduğunu, borçlarını 28.185,37 TL olarak ödediklerini savunarak, davanın reddini istemiştir.
 
@@ -196,6 +222,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 11. HD 2016/3421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/218579500)
+
 Davacı vekili, davalının "..." markasının tescili için...ye başvurduğunu müvekkili tarafından yapılan itirazın ve...'ya yapılan itirazın reddedildiğini, bunun üzerinde söz konusu markanın davalı adına 9, 35, 38 ve 42. sınıflarda tescil edildiğini, "...." markasının aynı isim ile hem dünyada, hem de birçok sektörde aynı amaçla kullanılan ve hiçbir ayırt edici özellik içermeyen bir tanımlamadan ibaret olduğunu ileri sürerek, davalı adına 2009/... tescil numaralı "..." markasının hükümsüzlüğüne ve tüm sınıflarda tescilinin terkine karar verilmesini talep etmiştir.
 
 Davalı vekili, "..." markasının verilen hizmeti tanımlayıcı ve karakteristik özelliğini belirtici nitelikte olmadığını; zira uygulamaya verilen "biyometrik ses analizi ile kimlik doğrulama hizmeti"nin akla "sesli imza" ibaresini getirmediğini, "sesli imza" ibaresinden de "biyometrik ses analizi ile kimlik doğrulama hizmeti"nin anlaşılmadığını, ayrıca "sesli imza" ibaresinin özgün ve ayırt edici gücü yüksek bir ibare olduğunu savunarak, davanın reddini talep etmiştir.
@@ -209,6 +237,8 @@ Aynı şekilde 556 sayılı KHK 7/1-d bendi uyarınca bir işaretin ticaret alan
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin tüm, davalı vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2016/3331 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/225774200)
 
 Davacı vekili; müvekkiline ait yabancı plakalı araç ile seyir halinde olan ........davalının sevk ve idaresinde bulunan koyun sürüsünün anayoldan geçirilmesi esnasında trafik kazası yaptığını, müvekkilinin aracında 11.410,00 TL hasar ve 2000 TL değer kaybı meydana geldiğini, müvekkilinin 1200 TL karşılığında araç kiraladığını, 2260 TL uçak bileti almak zorunda kaldığını belirterek toplam 16.870,00 TL'nin davalıdan tahsiline karar verilmesini talep ettiğini beyan etmiştir.
 
@@ -225,6 +255,8 @@ O halde mahkemece, konusunda uzman makine mühendisi bilirkişiden, aracın mode
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2016/1976 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/170820000)
 
 Davacı 27.05.2013 havale tarihli ıslah dilekçesi ile, davalı kurumun kendisine dava açıldıktan sonra bir ihtar göndererek, dava konusu olan ve ödenmeyen fatura bedeli ile birlikte bu faturanın faizini ve hat kapalı olmasına rağmen sonraki aylara ait konuşma bedellerini içerir 3.965,67 TL'lik borcun ödenmesi talebinde bulunduğunu belirtmiş ve dava konusu talebini 3.965,67 TL üzerinden ıslah etmiştir.
 

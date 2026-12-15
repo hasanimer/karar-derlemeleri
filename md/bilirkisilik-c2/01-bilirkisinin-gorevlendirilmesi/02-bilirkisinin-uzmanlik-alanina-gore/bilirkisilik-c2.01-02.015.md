@@ -38,6 +38,8 @@ Ancak hasarın teminat kapsamında kalıp kalmadığına dair diğer şartların
 
 ## İstanbul BAM 14. HD 2025/1179 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161767700)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Somut olayda taraflar arasındaki sözleşme 2013 yılında düzenlenmiştir. Davalının o dönemde yürürlükte olan SPK tebliğlerine aykırı hareket ettiğine, kaldıraç oranlarını olması gerektiğinden farklı belirlediğine dair somut bir iddia bulunmamaktadır.
 
 …
@@ -56,6 +58,8 @@ HÜKÜM:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarı
 
 ## İstanbul BAM 9. HD 2025/699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140265100)
+
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -69,6 +73,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarı
 
 ## İstanbul BAM 13. HD 2025/585 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144277200)
+
 İncelenen bilirkişi ek raporunda, ... silindir ile ... paletli ekskavatorun rayiç değerlerinin hesaplamaya dahil edildiği ancak bu araçların satış bedellerinin şirket hesaplarına girip girmediği hususunda herhangi bir değerlendirmenin yapılmadığı, heyetteki teknik bilirkişinin uzmanlık alanı olmaması sebebiyle demirbaşların rayiç değerlerinin belirlenmediği, kaydi değerler üzerinden hesaplamaya dahil edildikleri, diğer makinelerin rayiç değer tespitinde mevcut durumlarının, kullanma süresi/yıpranma payı gibi hususların dikkate alınıp alınmadığının rapordan anlaşılamadığı, raporda şirket ticari defterlerine göre davacının davalı şirkete 2.987.457,64 TL borcunun bulunduğunun tespit edildiği ancak davacı ve diğer ortağın şirkete olan borçları ile diğer ortağın şirketten olan alacaklarının hesaplamaya dahil edilmediğinin belirtildiği, gerekçe olarak ise defter kayıtlarından bir takım işlemlerin tespit edildiği, ortakların her biri için somut olarak kayıp/kazanç olarak nitelendirilebilecek bir tutarın tespit edilemediği, tarafların bu hesaplara ilişkin iddialarının ancak tüm belge ve kayıtların incelenmesi ile mümkün olabileceğinin açıklandığı görülmüş, Mahkemece davalı vekilinin rapora
 itirazları ile ilgili olumlu/olumsuz herhangi bir karar verilmediği gibi kararda bu itirazların ne şekilde karşılandığına dair bir gerekçeye yer verilmemiş, asıl davada davacının ortaklıktan çıkmasına ve belirlenen ayrılma akçesinin davalı şirket tarafından davacıya ödenmesine karar verilmesi gerekirken, hükmün infazına engel olacak şekilde, talebin davalının ödeme yapması koşulu ile kabulüne karar verilmiş ve verilen kararın bu sebeplerle isabetsiz olduğu anlaşılmıştır.Buna göre Mahkemece öncelikle, asıl davada şirketin haklı sebeple feshi veya ortaklıktan çıkma talebi yönünden tefrik kararı verilmesi, tefrik edilerek yeni esastan yürütülecek yargılamada davalı vekiline, davalı şirketin ticari defterlerinde yer alan ortaklardan alacaklar ve ortaklara borçlar hesaplarındaki kayıtlar ve dayanakları konusunda açıklamada bulunmak ve ilgili kayıt ve belgeleri sunmak üzere süre verilmesi, bundan sonra gerekli olması halinde demirbaşların rayiç değerlerinin tespiti için uzman bir bilirkişi heyete dahil edilerek, 6 nolu kayyım raporu ile bilirkişi ek raporundaki farklılığın sebebinin açıklanması, davalı vekilinin itirazlarının karşılanması, bu kapsamda gerekli olması halinde kanal
 kazıyıcının yerinde incelenerek değerinin tespiti ve davacının ayrılma akçesinin usulüne uygun şekilde belirlenmesi için bilirkişi heyetinden ek rapor alınması, alınacak raporun dosya kapsamı ile birlikte değerlendirilmesi ile sonucuna göre tüm iddia ve savunmaları karşılar ve infazında tereddüt uyandırmayacak şekilde, yine aynı esasta devam edecek asıl ve birleşen davada yukarıda yapılan tespit ve açıklamalara göre bir karar verilmesi gerekmektedir.Sonuç olarak taraf vekillerinin istinaf başvurularının kabulü ile, ilk derece mahkemesi kararının HMK'nın 353/1-a-6 maddesi uyarınca kaldırılmasına, dosyanın davanın yeniden görülmesi için mahkemesine iadesine dair aşağıdaki şekilde karar verilmiştir.
@@ -76,6 +82,8 @@ kazıyıcının yerinde incelenerek değerinin tespiti ve davacının ayrılma a
 HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Taraf vekillerinin istinaf başvurusunun KABULÜ ile; Bakırköy 5. Asliye Ticaret Mahkemesi'nin 08/03/2023 Tarihli, 2021/391 Esas ve 2023/221 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2025/543 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137562900)
 
 İlk Derece Mahkemesi Kararı:Mahkemece; "Davanın kısmen kabulü ile, davalının ... sayılı dosyasında takibe itirazının kısmen iptali ile takibin 64.545,49 TL. Alacak üzerinden devamına, fazlaya ilişkin istemin reddine, alacağa takip tarihinden itibaren (taleple bağlı kalınarak) değişen oranlarda reeskont faizi yürütülmesine,Alacak likit olduğundan alacağın %20'si oranında icra inkar tazminatının davalıdan alınarak, davacıya verilmesine, " karar verilmiştir.
 
@@ -91,6 +99,8 @@ HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-Taraf vekillerinin istina
 
 ## İstanbul BAM 15. HD 2025/533 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148627700)
+
 526'ya göre vekâletsiz iş görme durumunun geçerli olduğunu gösterdiği , dava konusu olayda taraflar arasında sözleşme bulunması nedeniyle gerçek olmayan vekâletsiz iş görme durumu söz konusu olmadığı , bu durumda davacının 6098 sayılı TBK m. 505'e göre talimata uygun ifada bulunmadığı ve aynı yasa m.
 506'ya göre de şahsen ifa, sadakat ve özen gösterme yükümlülüğüne aykırı davranmadığından söz edilemeyeceği, Belediyeden inşaat ruhsatı alınması işlemi ise vekâletname olmaksızın yapılabilecek bir iş olmadığından davacının sözleşmede yazılı olan bu işi vekâletnamesi olmadığından yapamamış olmasından ötürü hukuken sorumlu tutulması mümkün olmadığı , bu nedenle davacının vekâletsiz iş görme hükümlerine göre yapması gereken işleri yapıp yapmadığının tespiti gerektiği, Hazırlanan 31.12.2019 tarihli ikinci talimat raporunda davacının üstlendiği işin tamamının 4708 sayılı Yapı Denetim Kanunu kapsamında olduğu, beton karot alımında davacının gerekli özeni göstermediği, kalan diğer işlerin doğru yapılmamasından da davacının sorumluluğunun bulunduğu, davacının sadece jeolojik etütlerin yapılması bedelini hak edebileceği, bunun da sözleşmede ayrıca ücretlendirilmediğinden ve bilirkişi heyetinin de uzmanlık alanı dışında olduğundan hesaplama yapılmadığının bildirildiği , raporda doğru yapılmayan kalan işlerin neler olduğu, hangi eksiklik ve ayıpların bulunduğu, bu işlerin metrajının ve dökümünün neler olduğu, hangi birim fiyatlara göre ne kadarlık bir ayıp bedelinin ortaya çıktığı gibi somut
 ve denetime elverişli tespitler yer almadığından bu raporun kalan diğer işlerin doğru yapılmamasından davacının sorumluluğunun bulunduğuna ilişkin tespit kısmı hükme esas alınmadığı , davacının üstlendiği işin tamamının 4708 sayılı Yapı Denetim Kanunu kapsamında olduğu tespiti hükme esas alındığı, 05.11.2019 tarihli duruşmasında alınan kararla dosyanın bir mimar, bir inşaat, bir elektrik mühendisi, bir makine mühendisi bilirkişiye verilerek dosya içerisinde bulunan projelerin hazırlanmasında ve yapılan işlerin ücretinin ne tutacağının hesaplanmasının istenilmesine ilişin olarak 6100 sayılı HMK m.
@@ -100,6 +110,8 @@ ve denetime elverişli tespitler yer almadığından bu raporun kalan diğer iş
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davalı vekilinin istinaf başvurusunun KABULÜNE, 2-İstanbul 7. Asliye Ticaret Mahkemesi'nin 26/04/2021 tarih, 2017/640 Esas, 2021/378 Karar sayılı kararının KALDIRILMASINA …
 
 ## Sakarya BAM 3. HD 2025/509 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124384200)
 
 Davalı Mapfre Sigorta vekili cevap dilekçesinde; kazaya karışan ... plakalı araç 29.09.2020 başlangıç-29.09.2021 bitim tarihli ve ... numaralı Zorunlu Mali Mesuliyet (Trafik) Sigorta Poliçesi ile ... adına maddi hasarda araç başına kaza tarihi itibarıyla 43.000,00 TL’sine kadar azami sorumluluk hadleri ile davalı şirkete sigorta ettirildiğini, söz konusu maddi teminat miktarı davalı sigorta şirketinin işbu poliçeden doğan sorumluluğunun üst limiti olduğunu, huzurdaki davaya konu değer kaybı ve araç maddi hasar talebi için davacı vekilinin davalı şirkete başvurusu üzerine 4100871669/1-2 nolu hasar dosyası açıldığını, davalı şirket tarafından davacı asile araç hasarı için 27.07.2021 tarihinde 21.000,00 TL ödendiğini, yapılan tüm ödemeler sonrasına davalı şirketin kaza tarihi itibariyle bakiye teminat limiti 20.000,00 TL olup davayı kabul etmemek kaydı ile; davacının zararının tespit edilmesi ve davalı şirket aleyhine tazminat hükmedilmesi durumunda azami bakiye teminat limiti olan 20.000,00 TL'ye kadar sorumlu olacağını, davalı sigorta şirketinin meydana gelen zarardan yalnızca sigortalısının kusuru oranında sorumlu olacağını, faize hükmedilecek ise sigortalı aracın hususi olması
 sebebiyle davalı şirketin dava tarihinden itibaren yasal faizden sorumlu tutulabileceğini, davanın reddine, karar verilmesini talep etmiştir.
@@ -119,6 +131,8 @@ Yanı sıra, İlk derece mahkemesince, otomotiv mühendisi tarafından düzenlen
 Şu halde, ilk derece mahkemesince, temel uzmanlık alanlarına göre Otomotiv ve Makine Ana Bilim Dalı öğretim üyelerinden oluşturulacak uzman bilirkişi kurulundan, uyuşmazlığın esası olan değer kaybının tespiti konusunda, dosyada mevcut bilgi ve belgeler ile iki raporu da irdeleyen ve çelişkiyi giderici mahiyette, bilimsel kurallara uygun, ayrıntılı, gerekçeli, mahkeme ve kanun yolu denetimine açık şekilde rapor alınarak, hasıl olacak sonuca göre karar verilmesi gerekmektedir.
 
 ## Sakarya BAM 7. HD 2025/499 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133161900)
 
 Davalı tarafından cevap dilekçesi sunulmadığı anlaşılmıştır.
 
@@ -157,6 +171,8 @@ Eldeki davada, poliçede, riziko anındaki rayiç değere göre hasar ödemesini
 …
 
 ## İstanbul BAM 45. HD 2025/237 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120257000)
 
 1 adet koşu bandı, 1 adet vantilatör, bir adet nem alma cihazı ve giyim eşyalarının üzerinde oluşan hasar ile alakalı olarak yangın raporlarında ve ekspertiz raporlarında herhangi bir bilgi mevcut olmadığı, yine davacı tarafından eklenmiş olan 4 adet fotoğrafta bu eşyaların görülmediği, 5-Ekspertiz raporunda bahsi geçen bir adet Vestel TV'nin hasar konusunda herhangi bir servis belgesinin ibraz edilmediği, onarılıp onarılmadığı, onarılmış ise tutarı veya onarımının mümkün bulunmadığı konusunda bir tespit olmadığı, bu konudaki nihai takdir mahkemeye ait olduğu, 6-Yine davacının 2 günlük otel konaklama bedeli konusunda herhangi bir fatura veya belge sunulamadığı, ancak konaklama yapılan otel Davacının arkadaşının oteli de olsa adının ve fiyat listesinin verilmesinin de mümkün olabileceği, talep edilen 600 TL otel masrafı konusunda nihai takdirin mahkemeye ait olduğu..." şeklinde kanaat bildirilmiştir. Dava dilekçesinde konut içindeki eşyaların zarar görmesi ile otel masrafları talep edilmektedir. Davacının bu taleplerine ilişkin eşya teminatı asistans hizmeti kapsamında taraflar arasındaki Eşya Güvence Sigorta Paketi Poliçesi ile düzenlenmiştir.
 Bu poliçe kapsamında davalı sigorta şirketince 08.01.2014 tarihinde 10.350,00 TL ve 25.02.2014 tarihinde 5.980,00 TL olmak üzere toplam 16.330,00 TL ödeme yapıldığı sabittir. Bu ödemelerin otel masrafını içermemektedir. 10.350,00 TL'lik ödemenin 8.850,00 TL bina hasarı için, 1.500,00 TL'si ise halı hasarı için yapılmış ayrıca 5.980,00 TL'lik ödeme ise eşya zararı için ödenmiştir. Sigorta sözleşmesi ile davalı sigorta şirketi, sigortalı eşyaların yangın nedeniyle hasar görmesi halinde Eşya Güvence Sigorta Paketi Poliçesi ile sigorta ettirenin gerçek zararını karşılamayı yükümlendiğine göre sigortacının sorumluluğu riziko tarihindeki sigortalı eşyaların rayiç değeri üzerinden belirlenecek zararı ile sınırlıdır. Meydana gelen zarar miktarını ispat yükü ise sigortalıdadır.

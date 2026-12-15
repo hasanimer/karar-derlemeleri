@@ -71,6 +71,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 h
 
 ## Yargıtay 9. HD 2026/468 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202626000)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalının asıl işverenliğinde, dava dışı ... ve ... San. ve Tic. Ltd.
 
 …
@@ -91,6 +93,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 h
 
 ## Yargıtay 9. HD 2025/8102 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179904200)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 19 yıldan fazla süredir çalıştığını, davalı Şirket tarafından 13.08.2021 tarihinde aynı gün içerisinde işten çıkış ve girişinin yapılarak davacının alacaklarını talep etmesine engel olunduğunu, davalı tarafından arabuluculuğa başvurularak açıkça alacak kalemleri belirtilmeden "tüm hizmet süresi için" ibaresi kullanılarak tutanak düzenlendiğini, hangi alacak için ne kadar ödeme yapılacağı hususunun belirtilmediğini, sadece davacıya 32.632,39 TL ödeme yapılacağının belirlendiğini, bu hâliyle arabuluculuk tutanağının usulüne uygun şekilde düzenlenmediğini belirterek arabuluculuk tutanağının iptalini talep etmiştir.
 
 …
@@ -110,6 +114,8 @@ Davalı vekili cevap dilekçesinde; davacı ile ihtiyari arabuluculuk faaliyeti 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2025/1746 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133153700)
 
 Davacı vekili dava dilekçesinde; müvekkilinin aralarında asıl işveren alt işveren ilişkisi olan davalı Şirketler nezdinde 14.03.2020 tarihinde çavuş olarak çalışmaya başladığını, bilahare 2022 yılının başlarından 24.05.2022 tarihine kadar formen olarak yer altında çalıştığını, bilgisi olmadan farklı tarihlerde işten ayrılışının bildirilip tekrardan işe girişinin yapıldığını, fazla çalışma yaptığını, davalı işverenlerden işçilik alacakları ve tazminatlarının eksiksiz olarak ödenmesini talep etmesi üzerine muhasebe birimine gittiklerini ve orada muhasebeci şantiye şefi ve bir Şirket avukatının bulunduğunu, kendisine işçilik alacaklarını ödenmeyeceği yönünde baskı uygulanması sonucu iradesinin sakatlanarak içeriğini dahi bilmediği ve okunmasına bile izin verilmeyen bir kısım evrakı imzalamak zorunda kaldığını, iş sözleşmesi 24.05.2022 tarihinde sona ermesine rağmen arabuluculuk başvurusunun bir gün önce 23.05.2022 tarihinde yapıldığını, telekonferans yoluyla yapıldığı söylenen görüşmeler sırasında arabulucuyla hiçbir şekilde görüştürülmediği gibi süreç hakkında da bilgilendirilmediğini ileri sürerek kanuna ve usule uygun olmayan ihtiyari arabuluculuk tutanağının iptaline karar
 verilmesini talep etmiştir.
@@ -133,6 +139,8 @@ Dairemiz uygulamasına göre anlaşma belgesinin geçersizliğinin tespiti alaca
 
 ## Yargıtay 9. HD 2023/15580 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980805000)
+
 Davalı vekili cevap dilekçesinde; davacının istifa suretiyle işten ayrıldığını, ihbar öneli dolduktan sonra işyerinden ayrıldığını, davacının arabuluculuk evrakını rızası ile imzaladığını, psikolojik tacize maruz kaldığı ve fazla çalışma yaptığı iddialarının doğru olmadığını, müvekkili Şirket ve grup şirketlerinin ticaret ve ... hukukuna ilişkin ihtiyari arabuluculuk işlerinin taraflar kabul ettikçe Av. Arb.
 
 …
@@ -148,6 +156,8 @@ Davalı vekili cevap dilekçesinde; davacının istifa suretiyle işten ayrıld�
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 9. HD 2023/12441 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967979500)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalının yurt dışında Sırbistan'da konut projesinde 04.07.2020-26.10.2020 tarihleri arasında kalıpçı ustası olarak çalıştığını, aylık net 2.000,00 Euro ücret aldığını, ancak çalıştığı süre boyunca kendisine sadece 1.400,00 Euro ödendiğini, ... sözleşmesinin haksız olarak feshedildiğini, ayrıca haftanın 7 günü 07.00-18.00 saatleri arasında çalıştığını, ... yoğunluğu nedeniyle haftanın 3 günü 18.00-22.00 arası çalıştığını, ... bayram ve genel tatil günlerinde çalıştığını iddia ederek ihbar tazminatı ile ücret, fazla çalışma, hafta tatili, ... bayram ve genel tatil ücreti alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -199,6 +209,8 @@ Davalı vekili; istemin zamanaşımına uğradığını, işbu davada arabulucul
 Davacı vekilinin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 3. HD 2022/3201 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848975400)
 
 HMK.nun 355. maddesi uyarınca, ileri sürülen istinaf sebepleri ile sınırlı olarak yapılan inceleme sonucunda; dava, abonelik sözleşmesi kapsamındaki taahütlerinin davalı tarafça ihlal edildiği iddiasına dayalı olarak açılan , alacak talebine ilişkindir. Davacı tarafın dayandığı sözleşmenin , davacı taraf ile davalı şirketin bayisi arasında düzenlendiği , ancak sözleşmenin bayi tarafından davalı şirket adına düzenlendiği, bu durumda söz konusu sözleşmenin davalı yönünden de bağlayıcı olduğuna dair mahkemenin kabul ve takdirinde hukuka aykırılık bulunmamaktadır. Dosyadaki bilgi ve belgelere göre ; Dairemizce verilen kaldırma kararında işaret edilen belgeler mahkemece celp edilerek, bilirkişi heyetini oluşturan elektrik ve elektronik mühendislerinden rapor alınmıştır.bilirkişi kurulu raporunda ; Kurumsal Tip Abonelik Sözleşmesi, 27/04/2016 tarihli Kurumsal Abonelik İptal Talep Formu, Yeni ...
 Kampanya Taahhütnamesi, taraflar arasındaki mail yazışma içeriği (Davalı firmanın resmi internet sitesine ait "...com.tr" mail adresine sahip ...'ün mail yazışmalarına göre ; taraflar arasında akdedilen sözleşme içeriğinde 16 adet hat üzerinden anlaşma yapıldığı, akabinde 27/04/2016 tarihinde 3 adet hattın ihtiyaç fazlası olması sebebiyle iptal edilip 13 adet hat üzerinden revize edildiği, işbu 13 adet hatta dair sözleşme üzerinde ve mail yazışmalarında KDV,ÖTV ve tüm vergiler dahil toplamda 635,00 TL fatura gelecek şekilde anlaşıldığı, yine sözleşme ve mail detayında da görüleceği üzere Hatlara Limitinde Durma seçeneği tanımlı olacak, aşım söz konusu olmayacağı yönünde anlaşıldığı , bu nedenden dolayı 8 aylık fatura dönemi boyunca davalının davacıya 5.080,00 TL (8x635 TL) fatura tahakkuk edebileceği, sözleşmelerde ve eklerde tarafların telefon üzerine her hangi bir evrak anlaşmasının olmadığı, Yeni ...

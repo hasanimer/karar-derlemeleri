@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2022/1667 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748290200)
+
 Davalı ... Uzmanlar Denizcilik Tic. ve San.
 
 …
@@ -43,6 +45,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz olunan Bölge Adl
 
 ## Yargıtay 3. HD 2021/11199 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716086800)
+
 Davacı, davalılardan ......Ltd.Şti. ile aralarında vekalet ilişkisinin kurulduğunu ve şirketin avukatı sıfatıyla görev yaptığı süreçte diğer davalılar ... ve ... tarafından aleyhlerine Büyükçekmece 1.Asliye Hukuk Mahkemesinin 2014/577 Esas sayılı dosyası ile dava açıldığını, bir süre sonra da ... ve ... aleyhine Büyükçekmece 3.Asliye Hukuk Mahkemesi'nin 2014/607 Esas sayılı dosyası ile şirketin avukatı sıfatıyla dava açtıklarını, açılan bu davanın ilk açılan dava ile birleştirilmesine karar verilerek yargılamaya asıl dava dosyası üzerinden devam edildiğini, her iki dosyada da avukat sıfatıyla görevlerini gereği gibi yerine getirmiş olmasına rağmen, davalıların kendisinden habersiz olarak aralarında sulh, uzlaşma ve ibra protokolü düzenleyerek dosyaya sunduklarını ve davaların feragat nedeniyle sonuçlandığını, ancak davalıların kendisine ödemesi gereken vekalet ücretini ödemediklerini ileri sürerek hak ettiği vekalet ücretinden fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 4.900,00 TL ile KDV ücretlerine ilişkin 100,00 TL olmak üzere toplam 5.000,00 TL'nin feragat tarihi olan 12.03.2015 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve
 müteselsilen tahsiline karar verilmesini talep ve dava etmiş, 08.06.2017 tarihli ıslah dilekçesiyle de talebini bilirkişi tarafından hesaplanan akdi ve kanuni vekalet ücretlerinin toplamı olan 944,650,00TL'ye yükseltmiştir.
 
@@ -63,6 +67,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle Bölge Adliye Mahkemesi k
 
 ## Yargıtay 3. HD 2021/4184 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/667439600)
+
 Davacılar; avukat olduklarını, davalıların murisini 26.08.2009 tarihli avukatlık ücret sözleşmesi gereğince diğer davalı ...Genel Müdürlüğü’ne karşı açılan dava ve icra takiplerinde vekil olarak temsil ettiklerini, sözleşmede tazmin edilecek olan tutarın yasal faiziyle ulaşacağı miktarın %18'inin, KDV’si iş sahibine ait olmak üzere avukatlık ücreti olarak kararlaştırıldığını, yine sözleşmede davadaki tüm masrafların kendileri tarafından karşılanacağı, daha sonra masrafların karşı taraftan tahsil edileceğinin belirtildiğini, murisin 26.07.2011 tarihinde vefat etmesi üzerine davalı mirasçıları ile diğer davalı ...Genel Müdürlüğü’nün sulh olduklarını, davalı ...Genel Müdürlüğü’nün davalı mirasçıların harç, faiz, yasal vekalet ücreti ve yargılama giderleri olarak toplam 270.797,98 TL’den vazgeçmeleri üzerine 1.885.133,66 TL ödeme yaptığını, Avukatlık Kanunu’nun 165. maddesine göre sulh durumunda her iki tarafın da vekalet ücretinden müteselsilen sorumlu olduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla harç, faiz, yasal vekalet ücreti olarak 270,797,98 TL ile sözleşmeden doğan vekalet ücreti olarak 339.334 TL’nin ödeme tarihi olan 19.01.2012 tarihinden itibaren
 işleyecek yasal faizi ile birlikte davalılardan müteselsilen tahsiline, sözleşmeye göre ödenmesi gereken vekalet ücretinin KDV’si olan 61.078,32 TL’nin davalılarından tahsiline karar verilmesini istemişlerdir.
 
@@ -81,6 +87,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacıların temyiz iti
 
 ## Yargıtay 3. HD 2021/413 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/656229200)
+
 Davacı, davalılardan ... avukatlığını yaptığını, davalı ...'e vekâleten, dava açtığını ve icra dosyaları takip ettiğini, adı geçen davalı ile akdî vekalet ücretinin dava veya takip konusu değerin % 25'i olacağı, masrafların daha sonra iş sahibi tarafından ödenmek üzere avukat tarafından karşılanacağı, karşı yan vekalet ücretinin avukata ait olacağı konularında sözlü olarak anlaştıklarını, avukatlık görevini layıkıyla yerine getirdiğini, icra dosyalarında hacizler yapılıp tahsil aşamasına gelindiğinde, davalı ...'in takip borçlusu davalı ... ile anlaşarak sulh olduğunu ve kendisini haksız olarak vekillikten azlettiğini belirterek, Ankara 8. İcra Hukuk Mahkemesi'nin 2012/329 E. sayılı dosyasında verdiği hukuki yardım nedeniyle 100 TL vekalet ücretinin davalı ...'den tahsiline, Ankara 3. İcra Müdürlüğü'nün 2011/11739 E.
 
 …
@@ -97,6 +105,8 @@ ile davacıya ödenmesine," cümlesinin sonuna "(Davalı ... (...)'ın bu miktar
 Şti.'ne verilmesine" cümlesinin yazılmasına, hükmün düzeltilmiş bu şekliyle ONANMASINA …
 
 ## Yargıtay 3. HD 2021/284 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/656406700)
 
 Davalı şirket vekili, vekalet ilişkisinin davacının güven sarsıcı davranışları neticesinde haksız istifası ile son bulduğunu, istifanın haksız olması nedeniyle de davacının vekalet ücreti isteminde bulunamayacağını beyanla davanın reddini, alacağın %20’sinden az olmamak üzere davacının tazminata mahkum edilmesini dilemiştir.
 
@@ -116,6 +126,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA �
 
 ## Yargıtay 13. HD 2020/5546 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/590355500)
+
 Mahkemece, bozma üzerine yapılan yargılama sonunda, davanın kabulü ile, 19.240,49 TL'nin davalıdan alınarak davacıya verilmesine karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
 
 Davacılar, davalının geçirdiği trafik kazası sonucu sigorta şirketinden hak edeceği tazminat alacağının tahsili için davalının, kendilerine yaptığı başvuru üzerine, belirtilen tazminat alacağının tahsili amacıyla taraflar arasında, hizmet ve ücret sözleşmesi imzalandığını, davalıdan vekaletname alınarak sigorta şirketi aleyhine dava açıldığını, yargılama devam ederken davalının kendilerini haksız şekilde azlettiğini belirterek, açılan davada, davalı lehine hükmedilen toplam tazminat tutarının, %35'ine tekabül eden bedelin, davalıdan tahsiline karar verilmesini istemişlerdir.
@@ -131,6 +143,8 @@ Ticari şirketlerin, dava açma yetkisi bulunmadığı gibi, bu durum Avukatlık
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2020/4347 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/583279900)
 
 Davacı, avukat olduğunu, davalıların vekili sıfatıyla hareket ettiği Silivri 1. Asliye Hukuk Mahkemesi'nin 2010/56 esas sayılı dosyasının Silivri 2. Asliye Hukuk Mahkemesi'nin 2010/73 esas sayılı dosyası ile birleştiğini, birleşen bu dosyalardan Silivri 1.
 
@@ -152,6 +166,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle, temyiz talebinin reddin
 
 ## Yargıtay 13. HD 2020/2658 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/580208900)
+
 Davacı, avukat olduğunu, davalı ile aralarında yazılı vekalet ücret sözleşmesi düzenlediklerini, davalının 18.11.2011 tarihli ihtarname ile haksız olarak kendisini azlettiğini, davalıya vekaleten yürüttüğü icra dosyalarından hak ettiği vekalet ücretlerinin ödenmediğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere 681.980,88 TL alacağın faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı, feshin haklı olduğunu savunarak davanın reddini dilemiştir.
@@ -166,6 +182,8 @@ Avukata ödenecek kanuni vekalet ücreti taraflarca yapılacak pazarlık sonucu 
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının tüm, davacının sair temyiz itirazlarının REDDİNE, 2. ve 3. bentlerde açıklanan nedenlerle hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/8549 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555267200)
 
 Davacı avukat, davalı şirket bünyesinde 2006-2009 yılları arasında vekil olarak çalıştığını, 31.07.2009 tarihinde ayrıldığını, davalı şirkete vekaleten açmış olduğu ... 5. Vergi Mahkemesi 2008/1090 esas ve 2008/2880 Karar sayılı dosyasında davacı vekili olarak kendisine 28.936,00 TL vekalet ücreti ile ...
 
@@ -188,6 +206,8 @@ SONUÇ : Yukarıda açıklanan 1 ve 2 nolu bentler gereğince temyiz olunan hük
 
 ## Yargıtay 13. HD 2019/4347 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/511290800)
+
 Davacılar, dava dışı .......03.04.1998 tarihinden beri avukatı olduklarını, müvekkilleri dava dışı....Ltd Şti aleyhine, davalı .... tarafından ... 1. İcra Müdürlüğü'nün 2008/6888 sayılı takip dosyası ile toplam 292.947,93TL'lik 3 adet çeke dayanarak icrai takibata girişildiğini, bunun üzerine ....ile aralarında düzenledikleri 28/04/2008 tarihli Avukatlık Ücret Sözleşmesi'ne göre, davalı ...aleyhine, 06/05/2008 tarihinde, ...
 
 …
@@ -203,6 +223,8 @@ Yargıtay İçtihatları Birleştirme Genel Kurulu'nun 20.03.2019 tarihinde Resm
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davacının sair karar düzeltme taleplerinin reddine, 2 nolu bentte açıklanan nedenlerle davacının bu yöne ilişkin karar düzeltme talebinin kabulü ile Dairemizin 03.05.2017 tarih ve 2016/30076 esas, 2017/5458 karar sayılı bozma ilamına yukarıdaki 2 bendin de ilave edilmesine, mahkeme hükmünün yukarıda açıklandığı şekilde BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/3880 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/513390200)
 
 Davalı, davanın reddini dilemiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2013/1801 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77508400)
+
 Mahkemece, Dairemizin 29/03/2012 günlü bozma ilamına uyulmasına karar verilerek yapılan yargılamada, davacının 01/05/1995-20/04/2011 tarihleri arasında zorunlu Tarım Bağ-Kur sigortalısı olduğunun tespitine ve 6111 sayılı Yasadan yararlandırılmasına karar verilmiştir.
 
 …
@@ -38,6 +40,8 @@ Tarımsal faaliyeti kapsamında ilaç, gübre ve sulama parası ödenip ödenmed
 SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararının yukarıda gösterilen ilave ve Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2009/102 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16786500)
 
 Davalı vekili, zamanaşımı definde bulunmuş ve davanın esastan reddini istemiştir.
 
@@ -90,6 +94,8 @@ Bent uyarınca temyiz itirazlarının kabulü ile mahkemece kararın hüküm fı
 
 ## Yargıtay 6. HD 2025/4311 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199222500)
+
 Davacı vekili dava dilekçesinde; davalı kooperatifin yönetim kurulunun 21.11.2012 tarihli 2012/ 09... .11.2012 tarihli 2012/10 sayılı kararları ile 16 no.lu ortak olarak kooperatifin ortaklığına kabul edildiğini, ortaklık senetlerinin düzenlenerek müvekkiline verildiğini, müvekkilinin kooperatif yönetimi ile yapılan ortaklık sözleşmesinde belirtildiği üzere peşin-sabit ödemeli ortak olduğunu, kendisine tahsis edilen 6. kat 611 no.lu 2+1 daire için 265.000,00 TL, 6. kat 612 no.lu 1+1 daire için 215.000,00 TL ortaklık bedelini peşin ve nakit olarak makbuz karşılığında ödediğini, kat irtifakı devrinin yapılmadığını, inşaatlara taahhüt edilen tarihte başlanmadığını, kooperatifin toplantılarına çağrılmadığını, kooperatif evraklarının eski başkan tarafından kaçırıldığını öğrendiğini ileri sürerek; davalı kooperatifin peşin ve sabit ödemeli ortağı olduğunun tespitine ve ortaklığın tesciline karar verilmesini talep etmiştir.
 
 …
@@ -108,6 +114,8 @@ Davalı vekili cevap dilekçesinde; davacının sabit ödemeli ortak olmadığı
 
 ## Yargıtay 6. HD 2024/4300 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115044000)
+
 İlk Derece Mahkemesince, üyeliğin tespiti ile kooperatif üyeliğinden ihraç kararının iptali istemine ilişkin davada, her ne kadar davacıya 101.663,00-Türk Lirası tutarındaki borcun ödenmesi için ihtarname gönderilmiş ise de davacının 1. ihtarname tarihi itibariyle borçlu olduğu tutarın 35.080,00-Türk Lirası olduğu dolayısıyla ihtarnamede belirtilen borç ile gerçek borç arasında aşırı bir farklılık bulunduğu, bu farklılık nedeniyle ihtarnamenin ve ihraç kararının yerinde olmadığı gerekçesiyle davanın kabulü ile davalı S.S.
 
 …
@@ -117,6 +125,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 SONUÇ: Yukarıda açıklanan nedenlerle Konya Bölge Adliye Mahkemesi 6. Hukuk Dairesi kararına ilişkin davalı vekilinin tüm temyiz istemlerinin reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2024/2794 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086122500)
 
 Yerel mahkemece kooperatif aidat alacağının tahsili amacıyla başlatılan icra takibine dayalı menfi tespit davasında, ortada kesinleşmiş bir icra takibi bulunmadığı ve davacının genel kurul kararları uyarınca davalı kooperatife borçlu olduğu gerekçesiyle, davanın reddine karar verilmiştir.
 
@@ -131,6 +141,8 @@ Genel kurulca, ödeme günü belirlenerek, (belirlenmemişse ayın sonu ödeme g
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, yerel mahkemece verilen karar usul ve yasaya aykırı olduğundan davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/2075 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095397500)
 
 Davacı vekili dava dilekçesinde özetle; davalının müvekkili kooperatif üyesi olduğunu, üyelik aidatlarını yatırmadığından hakkında başlatılan icra takibinin davalının itirazı üzerine durduğunu ileri sürerek, icra takibine itirazın iptali ile davalının % 40 oranında icra inkâr tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
@@ -150,6 +162,8 @@ Yukarıda 2. bentte açıklanan nedenlerle davacı vekilinin temyiz itirazların
 
 ## Yargıtay 6. HD 2024/1570 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094650400)
+
 İlk Derece Mahkemesince, kooperatif ortaklığının tespiti ve el atmanın önlenmesi davasında, davacı aracını sattıysa da ortaklıktan istifa etmediği gibi hakkında alınmış ihraç kararı da bulunmadığı, ortaklığını devrettiğinin kanıtlanamadığı gerekçesiyle, davanın reddine karar verilmiştir.
 
 …
@@ -159,6 +173,8 @@ Kamu düzenine aykırılık halleri ile kesin bozma doğrultusunda karar verildi
 SONUÇ: Yukarıda açıklanan nedenlerle, Buldan Asliye Hukuk Mahkemesi kararına ilişkin davacı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 6. HD 2024/297 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997513600)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -188,6 +204,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacı yararına 
 
 ## Yargıtay 6. HD 2023/4088 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989749300)
+
 İlk Derece Mahkemesi kararı davacı vekilince duruşmasız, davalı vekilince duruşmalı olarak temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 05.12.2023 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
 …
@@ -208,6 +226,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile Ürgüp Asliye Hukuk Mahkem
 
 ## Yargıtay 6. HD 2023/3982 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989606700)
+
 Davacı vekili dava dilekçesinde özetle; davacının 27.06.2015 tarihinde yapılan genel kurulda alınan karar gereğince yönetim kurulu tarafından usulsüz olarak 17.03.2016 tarihinde üyelikten ihraç edildiğini, toplantının 8. maddesinde kooperatif yönetimince aidatları ödemeyenlerin tespiti yapılarak ödemelerin sağlanması, ödemeyenlerin üyelikten çıkarılması kararının verildiğini, kooperatifin ana sözleşmesinin 14/2. maddesinde iki haklı ihtar sonrasında yükümlülüklerini yerine getirmeyenlerin yönetim kurulu kararı ile ortaklıktan çıkartılacağının düzenlendiğini, davacıya aidatların ödenmesi için gönderilen bir tebligatın olmadığını, ikinci bir ihtarın da yapılmadığını, kooperatifçe alınan ihraç kararının dahi usulüne uygun olarak tebliğ edilmediğini ileri sürerek davacının ihraç kararının iptali ile davalı kooperatife üyeliğinin tespitine karar verilmesini talep etmiştir.
 
 …
@@ -226,6 +246,8 @@ Davacı hakkında Kooperatifler Kanunu'nun 27. maddesinde belirtilen şekilde us
 
 ## Yargıtay 6. HD 2022/2598 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776419000)
+
 İlk derece mahkemesince yüklenici davalı kooperatif ile arsa sahipleri davacılar arasında 26/07/2003 tarihli geçici kabul tutanağı düzenlendiği, arsa sahipleri davacıların yüklenici davalı kooperatifi sözleşme ve ek sözleşmeden doğan cezai şartlardan dolayı ibra edildiği gerekçesi ile davanın reddine karar verilmiştir. Aynı gerekçeler ile İzmir Bölge Adliye Mahkemesince istinaf isteminin esastan reddine karar verilmiştir.
 
 …
@@ -237,6 +259,8 @@ Diğer taraftan davacının takibe dayanak aldığı sözleşmenin 18/d maddesin
 SONUÇ: Yukarıda açıklanan nedenlerle İzmir Bölge Adliye Mahkemesi 22.Hukuk Dairesinin 28/01/2021 tarih ve 2021/679 Esas 2021/672 Karar sayılı kararın kaldırılarak ilk derece mahkemesi kararının davacılar yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2021/238 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631495500)
 
 Davacılar vekili; müvekkillerinin davalı kooperatifin üyesi olduklarını, kooperatifin 12.04.2014 tarihli genel kurulunda alınan 11 ve 23 no.lu kararların usul ve yasaya aykırı olduğunu ileri sürerek anılan genel kurul kararlarının iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -257,6 +281,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacılar vekille
 
 ## Yargıtay 23. HD 2021/206 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631286300)
+
 Mahkemece, asıl davanın pasif husumet yokluğu nedeniyle reddine dair verilen karar, davacı vekilinin temyizi üzerine, Dairemizin 01.07.2013 tarih ve 2013/2177 E., 2013/4547 K. sayılı ilamıyla, davacının davalıların hukuka aykırı eylemleri nedeniyle zarara uğradığını ileri sürdüğünden davalılara husumet yöneltilmesinde bir yanlışlık olmadığı, verilecek kararın kooperatifin hukukunu da etkileyecek mahiyette olduğu, kooperatif aleyhine dava açması için davacıya süre verilmesi ve açılacak davanın işbu dava ile birleştirilmesinin sağlanması, kooperatife ait delillerin de toplanarak sonucuna göre bir karar verilmesi gerektiği gerekçesiyle bozulmasına karar verilmiş, bozmaya uyularak yapılan …
 
 …
@@ -274,6 +300,8 @@ Somut olayda; davacının veya davacı adına asıl davada davalı ...’ın bir
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl davada davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün, asıl davada davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2021/194 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631019800)
 
 Davacı vekili, müvekkilinin üyelik devri alarak kooperatif üyesi olduğunu, davalı kooperatif ile daire satış sözleşmesi imzalanarak müvekkiline daire tahsis edildiğini, davalı kooperatifin müvekkiline parasal yükümlülük yükleyerek iki kez haksız ihtar gönderdiğini, 14.10.2015 tarih ve 22 numaralı yönetim kurulu kararıyla müvekkilinin ortaklıktan ihraç edildiğini, kararın hukuka aykırı olduğunu ileri sürerek, ihraç kararının iptaline karar verilmesini talep ve dava etmiştir.
 

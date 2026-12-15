@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2025/1049 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178807000)
+
 Davalı vekili cevap dilekçesinde özetle; Müvekkili aleyhine İstanbul 2. İcra Dairesinin ...
 
 …
@@ -45,6 +47,8 @@ kanaat getirilmiştir.İlk derece mahkemesi ile çoğunluk görüşünde dile ge
 
 ## İstanbul BAM 45. HD 2025/1000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169942800)
+
 Hukuk Dairesinin 10/02/2016 tarihli 2015/4576 E. 2016/621 K. sayılı, Yargıtay 23. Hukuk Dairesinin 08/02/2016 tarihli 2015/5485 E. 2016/550 K. sayılı, Yargıtay 23. Hukuk Dairesinin 09/12/2015 tarihli 2015/2467 E. 2015/7975 K. sayılı, Yargıtay 23. Hukuk Dairesinin 11/01/2016 tarihli 2015/4473 E. 2016/19 K. sayılı ilamları da aynı mahiyettedir.Yargıtay 23. Hukuk Dairesinin 05/11/2018 tarih 2016/991 E. 2018/5119 K. sayılı kararında ise; "...6102 Sayılı TTK'nın 23/1-c maddesi tacirler arasındaki hizmetin ayıplı olması halinde yapılması gereken işlemleri düzenlemektedir. Anılan maddeye göre hizmet alan tacir, malın ayıplı olduğu açıkça belli değilse, malı teslim aldıktan sonra malı incelemek veya incelettirmek, malın ayıplı olması halinde 8 gün içinde bu durumu hizmet verene iletmek durumundadır.
 Somut olayda, tarafların tacir olduğu anlaşıldığına ve davalı da verilen hizmetin ayıplı olduğunu iddia ettiğine göre bu ayıbın süresinde ihbar edilip edilmediği dava konusu olayın sonuçlandırılması açısından önem arzetmektedir..." denilmiştir.Mahkemece mali müşavir ve web tasarımı konusunda uzman bilirkişi heyetinden alınan raporda; davacı tarafça takibe konu edilen faturaların davalıya tebliğ edildiği ve davalı defterlerinde kayıtlı olduğu, her iki tarafın birbiriyle uyumlu ticari defterlerine göre davacının 17.700,00 TL alacaklı olduğu, davacı tarafından sözleşme konusu hizmetin gereği gibi verildiği, davacı tarafça hizmet verilmeye başlandıktan sonra ziyaretçilerin hemen çıkma oranının %24 oranında düştüğü ve sitede geçen vaktin %69 oranında arttığı tespit edilmiştir. Taraflar arasında, davalıya ait www...com.tr adresli internet sitesinin arama motoru optimizasyonu ile arama motorlarında üst sıralarda ve doğru bir metinle yer almasının sağlanmasına yönelik danışmanlık hizmeti verilmesine dair sözleşme 01/04/2019 tarihinde imzalanmış ve davacı tarafça hizmet verilmeye başlanmıştır.
 İmzalanan sözleşmede tarafların defter ve kayıtlarının, e-posta yazışmalarının, internet trafik bilgisi ve erişim kayıtlarının uyuşmazlıklarda delil teşkil edeceği kararlaştırılmıştır.
@@ -58,6 +62,8 @@ Yapılan açıklamalar çerçevesinde;
 binde 68.31 oranında nisbi harç alınacağı",1/e maddesinde "(değişik:5235/m. 52) yukarıdaki nisbetlerin Bölge Adliye Mahkemeleri, Bölge İdare Mahkemeleri, Danıştay ve Yargıtay'ın tasdik veya işin esasını hüküm altına aldığı kararları içinde aynen uygulanacağı" belirtilmektedir.Yargıtay 11. Hukuk Dairesi'nin 27.12.2021 tarih ve 2021/9035 E. 2021/7367 K. sayılı ilamında da ''... Bölge Adliye Mahkemesi'nce verilen karara yönelik olarak yapılan temyiz başvurusu üzerine HMK'nin 344 maddesi uyarınca, Bölge Adliye Mahkemesince davalı vekiline usulüne uygun şekilde tebliğ edilen muhtıra kapsamında 1 haftalık kesin süre içerisinde gerekli harç ve giderlerin yatırılmadığı gerekçesiyle Bölge Adliye Mahkemesince HMK'nin 366/1 maddesi yollamasıyla aynı Kanun'un 344/1 maddesi uyarınca davacının temyiz başvurusunun yapılmamış sayılmasına ilişkin olarak verilen 05/11/2021 tarihli ek kararda hukuk kurallarına aykırı bir yön olmadığı gibi HMK'nin 369/1. ve 371. maddelerinin uygulanmasını gerektirici nedenlerin de bulunmamasına göre usul ve yasaya uygun Bölge Adliye Mahkemesi 05/11/2021 tarihli ek kararının onanmasına'' dair karar verildiği nazara alındığında; nisbi değere tabi bulunan davalarda …
 
 ## İstanbul BAM 16. HD 2025/918 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160484700)
 
 1 nolu ana istemde tanımlı plastik sıkma torbası buluşunun, D1 ve D2 nolu dokümanlara göre yenilik vasfına sahip olduğu, 2-5 nolu istemlerin bağlı olduğu 1 nolu ana istemde tanımlı buluşa herhangi bir ek katkıda bulunmadığı, 2-5 nolu istemlerin 551 sayılı KHK’nın 155 inci maddesi hükmü uyarınca faydalı model ile korunamayacak usule yönelik özellikler içerdiği..." hususlarını tespit ve rapor etmişlerdir. Taraf vekillerinin itirazlarının ve sunulan bilimsel mütalaaların tartışılıp değerlendirilmesi için aynı bilirkişi heyetinden alınan 06/03/2023 tarihli ek raporlarında; "...Davalıya ait ... Y sayılı faydalı model belgesinin kök raporlarında belirtilen unsur bazında 1 nolu ana istem belirtilen B özelliğinin usul ve usul sonucu ortaya çıkan ürün olması nedeniyle faydalı modele konu olamayacağı, bu nedenle ... Y sayılı faydalı modele konu buluşun, plastik esas sıkma torbası olması ve bu sıkma torbasının “dış (ele değen) ve iç (gıdaya değen) yüzeylerin dolgusuz, orta katmanın kaymaz dolgulu (1)” olması olduğu, kabul edilen bu haliyle davacı tarafından dava dosyasına sunulan D1-D9 nolu dokümanlara göre yenilik vasfına sahip olduğu..." hususlarını tespit ve rapor etmişlerdir.
 
@@ -86,6 +92,8 @@ Yukarıda yapılan açıklamalara göre kusur durumu yeterli ve gerektiği gibi 
 
 ## İstanbul BAM 13. HD 2025/872 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158842100)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 12/05/2022 tarih ve 2016/959 Esas- 2022/501 Karar sayılı kararında;"Dava, davalı şirketin haklı nedenle feshi ve tasfiyesi kabul görülmediği takdirde davacı hisse pay sahiplerine, paylarının karar tarihine en yakın tarihteki gerçek değerlerinin ödenip davacı pay sahiplerinin şirketten çıkarılmaları taleplerinden ibarettir.Tarafların aktif ve pasif dava ehliyetleri denetlenip uyuşmazlık konuları re'sen belirlenerek taraflarca gösterilen deliller toplanmış ve konunun incelenmesinde uzmanlık gerektiren yönler olduğundan bilirkişi incelemesi yaptırılmasına karar verilmiştir.
 
 …
@@ -99,6 +107,8 @@ yetkisi tanıdığından,ıslah dilekçesi doğrultusunda ve hakimin geniş takd
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davacıların istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2025/870 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161764600)
 
 …
 
@@ -118,11 +128,15 @@ HÜKÜM:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarı
 
 ## İstanbul BAM 12. HD 2025/808 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145988500)
+
 Davalı da özel hukuk hükümlerine tabi bir anonim şirket olup, vermiş olduğu hizmetin bedelinin bu hüküm kapsamında değerlendirilmesi mümkün değildir.Buna göre davacı tarafça sunulan uzman görüşündeki aksi yöndeki tespitlere itibar edilmesi mümkün değildir. Bu nedenle mahkemece davanın reddine karar verilmesinde bir isabetsizlik görülmemiştir.Açıklanan nedenlerle, davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca esastan reddine karar verilmiştir.
 
 HÜKÜM:Yukarıda açıklanan nedenlerle:Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/746 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144885600)
 
 Takip ipoteğe ilişkin olduğundan Medeni Kanunun 864. maddesi gereği asıl davanın devam ettiği süre boyunca zamanaşımı süresi işlemediğinden asıl ve birleşen dava bakımından davalının zamanaşımı itirazının yerinde olmadığı sonucuna varılmıştır.'' denilerek, sebepsiz zenginleşmeye konu ve kısmen kabul edilen alacağın ipotekle ilgili takip yapıldığından dolayı zamanaşımı süresinin kesildiğine dair bir değerlendirme yapıldığını, zamanaşımı yönünden, kabul edilen alacağı ipotek kapsamında kabul etmekte ve ipotekten dolayı zamanaşımına uğramayacağını kabul edip, menfi tespit ile kaldırılan ipotek kapsamında değil de sebepsiz zenginleşme yönünden davayı kabul ederek kesin hükmün varlığını ise ret ettiğini,Dosyaya sunulan 06.02.2022 tarihli Prof Dr. ... tarafından verilen hukuki uzman görüşü adlı raporda bu durum ipoteğin fekki davasının hukuki niteliği ortaya konulmak suretiyle bütün yönleriyle açıklandığını ancak kararda hiç göz önüne alınmadığını, son bilirkişi heyetinin raporu ve değerlendirmelerine göre karar verildiğini,İleri sürerek asıl davada takip konusu ipoteğin mahkeme kararıyl terkin edilmiş olduğundan ve bu konuda kesin hüküm varlığı nedeniyle davanın reddine, davalı şirket
 aleyhine verilen vekalet ücreti ve yargılama giderlerinin tümden reddine , ipoteğin fekki davasından karar verildikten sonra davacı tarafından icra takibi başlatılmış olduğundan davalı şirket lehine %40 tan aşağı olmamak üzere kötüniyet tazminatına karar verilmesini, birleşen davada verilen kısmen kabul kararının da BK.82. maddesindeki zamanaşımı süresi ile Borçlar kanunun 158. maddesindeki 60 günlük ek süre geçirildikten sonra icra takibi yapıldığından ve yine ayrıca kesin hüküm varlığı nedeniyle de işbu davanın da tamamen reddine, davacının kötüniyeti sabit olduğundan lehlerine kötü niyet tazminatına hükmedilmesine, karar verilmesini talep etmiştir.
@@ -134,6 +148,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle;1-Taraf vekillerinin istinaf başvurusu
 …
 
 ## İstanbul BAM 45. HD 2025/735 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159967300)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, "...Sigortalanan...A.Ş'ye ait işyerinde 21/12/2018 tarihinde yangın nedeniyle meydana gelen olayda işyerinde bulunan emtiaların hasar gördüğü, olaydan sonra yapılan tespitler ve dosyada alınan bilirkişi raporlarından zararın davalıya ait olan iş yerindeki hatalı klima montajına bağlı olarak gerçekleşmesi nedeni ile meydana gelen zarardan davalının sorumlu olduğu, davacı sigorta şirketinin olay nedeniyle zarara uğrayan sigortalı ...
 
@@ -150,6 +166,8 @@ Raporda belirtildiği üzere davalı firma tarafından klimanın dış ünitesin
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davalının istinaf başvurusunun KABULÜ ile, İSTANBUL ANADOLU 10. ASLİYE TİCARET MAHKEMESİ'nin 24/06/2021 tarihli ve 2020/221 Esas 2021/530 Karar sayılı kararının 6100 sayılı HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2025/693 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153024100)
 
 Bir tasarımın yenilik incelemesi yapılırken; tasarımın birebir aynısının daha önce yurtta ve dünyada kamuya sunulmamış olması şartı gerekirken, ayırt edicilik incelemesi yapılırken; seçenek özgürlüğü kapsamında, ürünün nihai kullanım sırasındaki görünümü itibariyle bilgilenmiş kullanıcı üzerinde bıraktığı genel izlenim dikkate alınarak değerlendirme yapılmalıdır.Ayırt edici nitelik araştırması yapılırken farklılıklara bakılmakla birlikte ağırlığın , kıyaslanan tasarımların ortak özelliklerine verilmesi gerekir.Davacı/ Karşı Davalı tarafa ait ... - 15 numaralı tasarım tescili “...” tasarımıdır. Bilirkişi raporunda ;
 

@@ -74,6 +74,8 @@ Nitelikli cinsel saldırı ve kişiyi hürriyetinden yoksun kılma suçlarından
 
 ## Danıştay 8. D. 2024/634 E., 2025/7856 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191624500)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -98,9 +100,13 @@ Bu durumda, Türkiye Barolar Birliği Disiplin Kurulunun süre ret kararı ile k
 
 ## Danıştay 8. D. 2023/2095 E., 2025/2437 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200852900)
+
 Bu durumda, davacının 2 yıl süre ile işten çıkarma cezası ile cezalandırılmasına dair verilen karara karşı yapılan itiraz üzerine cezanın 6 ay süre ile işten çıkarma cezasına çevrilmek suretiyle düzeltilerek onanmasına yönelik Türkiye Barolar Birliği Disiplin Kurulunca verilen kararın iptali istemiyle açılan davada, dava konusu işlemin davacının meslekten çıkarılması sonucunu doğuran bir yönünün bulunmadığı, temyiz istemine esas teşkil eden kararın 2577 sayılı Kanun'un temyiz kanun yoluna başvurulabilecek davaların tahdidi olarak sayıldığı 46. maddesinin birinci fıkrasının (d) bendinde yer alan "belli bir meslekten, kamu görevinden veya öğrencilik statüsünden çıkarılma sonucunu doğuran işlemlere karşı açılan iptal davası" olarak nitelendirilemeyeceği, temyiz yolu açık olmayan "kesin" kararlardan olduğu görülmekte olup temyiz isteminin incelenmesine yasal olanak bulunmamaktadır.
 
 ## Danıştay 8. D. 2023/2089 E., 2025/2434 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162342200)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -117,6 +123,8 @@ Ceza Dairesine gönderildiği, öte yandan ilgilinin usulsüz tebliğ nedeniyle 
 
 ## Danıştay 8. D. 2021/4167 E., 2024/6872 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187846700)
+
 Davalılar yanında müdahil olan avukatın yerine ...
 
 …
@@ -129,6 +137,8 @@ Birlik disiplin kurulu, disiplin davalarını dosya üzerinde inceler. (...) Bir
 Açıklanan nedenlerle, dava konusu Türkiye Barolar Birliği Meslek Kuralları'nın 39. maddesinin iptali istemi yönünden davanın reddine karar verilmesi gerektiği görüşü ile çoğunluk kararına bu kısım yönünden katılmıyorum.
 
 ## Danıştay 8. D. 2023/5706 E., 2024/2485 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078859400)
 
 …
 
@@ -144,6 +154,8 @@ KARŞI OY : (X)- Dava, İstanbul Barosu'na kayıtlı avukat olan davacının, ''
 
 ## Danıştay 8. D. 2024/1553 E., 2024/2248 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142474800)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; (FETÖ/PDY silahlı terör örgütü) soruşturması kapsamında davacı hakkında silahlı terör örgütü kurma veya yönetme suçundan yargılandığı davada, ...
 
 …
@@ -153,6 +165,8 @@ KARŞI OY : (X)- Dava, İstanbul Barosu'na kayıtlı avukat olan davacının, ''
 Bu durumda, Avukat ... hakkında tedbiren işten yasaklanmasına yönelik Türkiye Barolar Birliği Disiplin Kurulu kararının iptali istemiyle açılan davada; Bölge İdare Mahkemesince verilen kararın kesin mahiyette olduğu ve 2577 sayılı Kanun'un 46/1-c bendi kapsamında bulunmadığı anlaşıldığından temyiz isteminin incelenmesine yasal olanak bulunmamaktadır.
 
 ## Danıştay 8. D. 2022/4022 E., 2024/1558 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1069406100)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:... , K:... sayılı kararıyla; "FETÖ/PDY silahlı terör örgütüne üye olmak" suçundan ...
 
@@ -173,6 +187,8 @@ Dairemizce benzer uyuşmazlıklarla ilgili olarak daha önceden karara bağlanm�
 
 ## Danıştay 8. D. 2021/7355 E., 2023/5937 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031630700)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; 1136 sayılı Avukatlık Kanunu'nun 5. maddesiyle, anılan maddenin birinci fıkrasının (a) bendinde yazılı cezalardan birini gerektiren bir suçtan kovuşturma altında bulunulması halinde avukatlığa alınma isteği hakkındaki kararın bu kovuşturmanın sonuna kadar bekletilmesi konusunda davalı idareye takdir hakkı tanınmış ise de, baro levhasına yazılma talebinde bulunan ... hakkında (FETÖ/PDY) silahlı terör örgütüne üye olma suçundan ...
 
 …
@@ -190,6 +206,8 @@ sayılı kararı ile ortadan kalktığı anlaşıldığından, bu yeni hukuki du
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … gün ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2018/6068 E., 2022/6331 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869151900)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:…, K:
 
@@ -211,6 +229,8 @@ Yukarıda yer verilen açıklamalar ışığında, ilgili hakkında verilen memn
 
 ## Danıştay 8. D. 2022/5730 E., 2022/5094 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/908199800)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararında; 1136 sayılı Avukatlık Kanununda işten yasaklanan avukata süreli olarak işten çıkarma cezası verilmesi halinde, işten yasaklandığı sürenin cezadan mahsup edileceği hususunun düzenlendiği, tedbiren işten yasaklanan avukatın yasaklamaya neden olan fiil sebebi ile aldığı cezadan yasaklama süresinin mahsup edilebileceği, davacının UYAP avukatlık portalının pasif hale alınmasına sebep olan tedbiren işten yasaklama kararı ile mahsup edilmesini talep ettiği 3 yıl süre ile işten çıkarma cezasının farklı fiiller ve farklı disiplin cezalarının konusunu oluşturduğu ve mahsup işlemi uygulanamayacağı anlaşıldığından, dava konusu işlemde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -222,6 +242,8 @@ KARŞI TARAFIN SAVUNMASI: Türkiye Barolar Birliği Disiplin Kurulu'nun davacı 
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… Temyiz No:… sayılı kararının ONANMASINA …
 
 ## Danıştay 8. D. 2018/427 E., 2022/728 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758493100)
 
 Bölge İdare Mahkemesi …
 

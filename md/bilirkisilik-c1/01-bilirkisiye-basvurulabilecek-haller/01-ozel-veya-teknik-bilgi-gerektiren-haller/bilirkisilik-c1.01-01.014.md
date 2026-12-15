@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2017/7762 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/363986300)
+
 Davacı vekili; müvekkili ...'in kulaklarındaki şekil görünümünün düzeltilmesi için davalılardan ....d.
 
 …
@@ -44,6 +46,8 @@ SON UÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şe
 
 ## Yargıtay 11. HD 2017/7348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/389552800)
+
 Davacı vekili, müvekkili ile ... arasında oyuncu olarak yer aldığı reklam filminden doğan hakların devrine ilişkin sözleşme yapıldığını, kast ajansı müvekkili ile ... Yapım Şirketi arasında ...'nın davalı THY için çekilecek reklam filminde oynaması ve karşılığında kendisine ödeme yapılması konusunda sözleşme yapıldığını, bu sözleşme ile verilen hakların sadece Türkiye'deki gösterime ilişkin olmasına rağmen reklam filminin anlaşmaya aykırı olarak yurt dışında da gösterildiğini, yurt dışındaki gösterimleri için müvekkiline herhangi bir ödeme yapılmadığını, davalı THY'nin reklam filminin sahibi olarak diğer davalının da reklam şirketi olarak sorumlu olduğunu ileri sürerek, fazlaya ilişkin haklarını saklı tutarak şimdilik 100.000 USD’nin reklam filminin gösterime sunulduğu tarihten itibaren en yüksek döviz faiziyle davalılardan tahsilini talep ve dava etmiştir.
 
 Davalı Şirket vekili, ajansın dava açma yetkisinin bulunmadığını, ...'nın reklam filmindeki rolü nedeniyle icracı sanatçı ve eser sahibi olarak kabul edilemeyeceğini, ... ile davacı arasındaki model sözleşmesinin önceki sözleşmelerden sonra yapıldığını, devir sözleşmesinde haklarının tek tek belirtilmediğini, talep edilen miktarın fahiş olduğunu, müvekkilinin senaryo ve diyalog yazarı olup bu hakların lisansını yapımcıya verdiğini, kendisine husumet düşmediğini, davacı ile ... arasında imzalanan sözleşmenin muvazaalı olduğunu savunarak davanın reddini istemiştir.
@@ -59,6 +63,8 @@ Mahkemece, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, dav
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2017/7320 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/388353800)
 
 Davacı vekili, davalı şirketin 2012/84473 sayılı "MIRACLE SHINE" ibareli marka başvurusuna müvekkilinin "Shine" ibareli markalarına dayanarak yaptığı itirazın davalı Kurumun YİDK'nca nihai olarak reddedildiğini, işaretler ve kapsadıkları emtia arasındaki aynılık/benzerlik nedeniyle başvurunun tescilinin iltibasa sebebiyet vereceğini, tüketicinin markalar arasında bağlantı kuracağını ileri sürerek TPE YİDK'nun 2014-M-11548 sayılı kararının iptalini, davalı şirket adına başvurusu yapılan 2012/84473 sayılı işaretin tescili halinde hükümsüzlüğünü talep ve dava etmiştir.
 
@@ -76,6 +82,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalılar vekille
 
 ## Yargıtay 17. HD 2017/7143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359436600)
+
 Davalılar; davanın reddini istemiştir.
 
 …
@@ -87,6 +95,8 @@ Davalılar; davanın reddini istemiştir.
 SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davacılar vekili ve davalı ... Sigorta A.Ş vekilinin sair temyiz itirazlarının reddine, 2 numaralı bentte açıklanan nedenlerle davalı ... Sigorta A.Ş vekilinin temyiz itirazlarının kabulü ile 3 numaralı bentte açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2017/6137 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/360380900)
 
 Davacı vekili, müvekkili ... adına kayıtlı olan ve ... ... sevk ve idaresindeki ...lı araca, ....01.2015 tarihinde, davalı ... şirketi tarafından sigortalanmış olan ... plakalı aracın çarpması sonucu meydana gelen kazada, müvekkiline ait ... plakalı araçta maddi hasar meydana geldiğini, delil tespiti yaptırdıklarını, kazanın oluşumunda sigortalı ...plakalı aracın kusurlu olduğunu belirterek, kaza nedeniyle, şimdilik hasar ve işçilik bedeli olarak ....000,00 TL ve değer kaybı nedeniyle ....000,00 TL maddi tazminatın olay tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, ........2015 tarihli ıslah dilekçesiyle delil tespiti dosyasında belirlenen ....357,00 TL hasar, ....400,00 TL değer kaybı için talebini artırmıştır.
 
@@ -104,6 +114,8 @@ SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle davalı vekilini
 
 ## Yargıtay 17. HD 2017/6049 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/361455200)
+
 Davacı vekili, davacının idaresindeki araçla bariyerlere çarpması nedeniyle durup aracından indiği esnada, arkadan gelen davalının önce davacıya ve sonrasında aracına çarptığını, davacının kazada sağ bacağının kırıldığını ve sağ gözünün işlevini kaybettiğini, maluliyete uğrayan davacının manevi olarak da zarar gördüğünü belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla, 500,00 TL. maddi ve 2.000,00 TL. manevi tazminatın davalıdan tahsilini talep etmiş; 17.05.2006 tarihli ıslah dilekçesiyle, taleplerini 53.009,30 TL'ye yükseltmiştir.
 
 Davalı vekili, davalının idaresindeki aracın davacıya çarpmadığını, davacının kendi yaptığı kazada yaralanmış olmasının muhtemel olduğunu, davacının kendisinin tek taraflı kaza yapmasından sonra yola çıkışı nedeniyle davalının ona çarpmamak için manevra yaparken davacının aracına çarptığını, davacının bedensel zarara uğramasında davalının herhangi bir eylemi bulunmadığından zarardan sorumlu olmadığını belirterek davanın reddini savunmuştur.
@@ -119,6 +131,8 @@ Trafik kazasına karışanların kazadaki kusur oranlarının belirlenmesi, öze
 SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA; (2) nolu bentte açıklanan nedenlerle …
 
 ## Yargıtay 10. HD 2017/6025 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/391972700)
 
 Dava, Kurum işleminin iptali istemine ilişkindir.
 
@@ -141,6 +155,8 @@ SONUÇ: Temyiz edilen hükmün açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 17. HD 2017/5607 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/361605900)
+
 Davalı dava dilekçesine cevap vermemiştir.
 
 Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre,davanın kabulüyle itirazın iptaline, takibin 17.940,00 TL üzerinden devamına, alacağa 17/07/2012 tarihinden itibaren yıllık % 11,75 oranında ve değişken oranlarda avans faizi işletilmesine karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
@@ -152,6 +168,8 @@ Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre,davanın ka
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, (2) nolu bentlerde açıklanan nedenlerle davalının temyiz itirazının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2017/5147 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/361941700)
 
 Davacı vekili; dava dilekçesi ile; davacının davaya konu kaza günü sevk ve idaresinde olan mülkiyeti ... adına kayıtlı ... plakalı aracı ... beldesi ... caddesi, 2.sokak üzerine kurallara uygun şekilde park ettiğini, ... Belediyesine ait ... plaka sayılı yolcu nakil aracının davalı ...'in sevk ve idaresinde iken park halinde bulunan araca çarparak zarar verdiğini, kaza sonrasında aracını ... Oto'da tamir ettirdiğini, buna ilişkin faturayı dosyaya ibraz ettiklerini, davalılara ...
 
@@ -171,6 +189,8 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalı ... ve ... vekil
 
 ## Yargıtay 17. HD 2017/4981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/360680900)
+
 Davalı ... vekili, zarar gören duvarın daha önce bittiği göz önüne alındığında faturaların tarihlerinin 04/11/2013 tarihinden sonra oluştuğunu, bu hususlar davacıların sonradan oluşturulan gerçeği yansıtmayan faturalarla haksız kazanç peşinde olduğunu davanın reddini talep etmiştir.
 
 Mahkemece, toplanan deliller ve benimsenen bilirkişi raporuna göre,davanın kısmen kabulüne, davacı için 13.598,80 TL'nin davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine karar verilmiş; hüküm, davalı ... vekili ve davacı vekili tarafından temyiz edilmiştir.
@@ -186,6 +206,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin tüm 
 
 ## Yargıtay 15. HD 2017/4553 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/387346000)
+
 Dava, taraflar arasında imzalanan yap-işlet-devret modelli eser sözleşmesinin feshi nedeniyle faydalı masraflar ve yoksun kalınan kâr kaybının sözleşmenin feshi tarihinden itibaren ticari avans faizi ile birlikte tahsili istemine ilişkindir.
 
 …
@@ -200,6 +222,8 @@ arttırılarak yüklenicinin iş sahibine ödeyeceği kira bedeli ve yine sözle
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle tarafların diğer temyiz itirazlarının reddine, diğer bentler gereğince kabulüyle hükmün 2. bentte yazılı sebeplerle davalı, 3 bende göre davacı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2017/4271 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/361176000)
 
 Davacı vekili, tek taraflı maddi hasarlı yaralanmalı trafik kazası yaptığını, olay günü trafik kazasından sonra tutanak tutulduğunu, müvekkilinin küçük çocuklarının bu olaydan sonra arabaya bindiklerinde devamlı korkar hale geldiğini ve psikolojilerinin bozulduğunu, yolun yapım işini üstlenen davalı taşeron şirketin gerekli uyarı levhalarını koyup gerekli önlemlerini almamış olduğunu, bu nedenle taşeron şirket olan ...İnş. Mad. Nak.
 
@@ -221,6 +245,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle taraf vekillerinin sair t
 
 ## Yargıtay 17. HD 2017/3669 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/360453100)
+
 Davacılar vekili, davalıların sürücüsü, maliki ve zorunlu trafik sigortacısı olduğu aracın tam kusurlu olarak müvekkili ...’in kullandığı araca çarpması sonucu araçta yolcu olarak bulunan ...’ün vefat ettiğini, murisin davacılar ..., ...., ... ...., ....’nin anneleri olduğunu, destekten yoksun kaldıklarını, defin gideri yapıldığını, ayrıca davacı ... ile araçta yolcu olarak bulunan davacılar ... .... ...’un malul kaldığını, elem çektiklerini beyanla, fazlaya ilişkin hakları saklı kalmak kaydıyla davacılar ..., ...., ... .... ... ... için 500 YTL destekten yoksun kalma tazminatı, .... maluliyeti için 500 YTL, ... maluliyeti için 500 YTL, ....'in maluliyeti için 500 YTL maddi tazminat ve 200 YTL defin giderinin davalı ... şirketi için temerrüt, diğer davalılar için kaza tarihinden işleyecek yasal faizi ile müştereken ve müteselsilen tahsilini, .... için ....000 YTL, ... ... için ....000 TL, ..... için ....000 YTL, kazada annelerini kaybeden diğer davacıların her biri için ayrı ayrı ....000 YTL manevi tazminatın davalı gerçek kişilerden kaza tarihinden işleyecek yasal faizi ile müştereken ve müteselsilen tahsilini talep etmiş, ıslah dilekçesiyle işgöremezlik tazminatı taleplerini
 davacı ... için ....400 TL, ... .... için ....252,67 TL'ye yükseltmiştir.
 
@@ -235,6 +261,8 @@ Davaya konu trafik kazası iki taraflı olup kaza tespit tutanağı ve soruştur
 SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle davalı ...Ş. vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 21. HD 2017/3477 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359847100)
 
 Davacılar, murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.
 
@@ -256,6 +284,8 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 15. HD 2017/3122 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/367034600)
+
 Dava, menfi tespit-istirdat istemine ilişkin olup davacı yüklenici davalı iş sahibidir.
 
 …
@@ -268,6 +298,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 15. HD 2017/2887 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/353736400)
+
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 266. maddesince mahkeme çözümü hukuk dışında özel veya teknik bilgiyi gerektiren hallerde bilirkişinin oy ve görüşünün alınmasına karar verir. Eldeki davada kesin hesabın çıkarılması, ayıplı imalâtın saptanması teknik ve uzman bilirkişi İncelemesini gerektirdiğinden mahkemece bilirkişi görüşünün alınması isabetlidir. Ne var ki birleşen 2004/168 Esas sayılı dosya ile ilgili hükme esas alınan 2. bilirkişi kurulu raporu ve ek raporlarında yükleniciye fazla ödenen tutar konusunda önemli sayılacak miktarda farklar bulunmaktadır. Asıl raporda fazla ödeme 258.655,58 TL olarak bulunmuşken, ek raporlarda sırasıyla 601.033,21 TL ve 638.163,62 TL olarak belirlenmiştir. Bu farklılığın nedeni raporlarda gerekçeli şekilde izah edilememiş olup bu farklılığın gerekçesi izah edilmeden verilen karar isabetli değildir. Taraflarca da asıl ve ek raporlara teknik yönlerden itirazlarda bulunulmuştur. Bu haliyle mahkemenin kesin hesap yönünden uyuşmazlığı yeterince inceleyip değerlendirmediği, teknik hususları ve itirazları açıklığa kavuşturmadan hüküm kurduğu ortadadır.
 Uyuşmazlık eser sözleşmesinden kaynaklanmış olup, zamanaşımı süresi sözleşme ve birleşen dava tarihinde yürürlükte bulunan 818 sayılı Borçlar Kanunu'nun 126/4. maddesine göre 5 yıl olacağından 3. bilirkişi kurulunun …
 
@@ -277,11 +309,15 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle tarafların diğer temyiz iti
 
 ## Yargıtay 15. HD 2017/2767 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/353767600)
+
 Bu durumda mahkemece davacı iş sahibine talep ettiği toplam 12.000 USD alacak için içinde, her bir alacak kalemi için ne miktarda talepte bulunduğu sorulup açıklattırıldıktan sonra 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 266. maddesi gereğince konusunda uzman teknik bilirkişiden davacının istemekte haklı olduğu alacak kalemleri ve miktarı ile ilgili gerekçeli ve denetime elverişli rapor alınıp, talep ile açıklama beyanı gözetilerek sonucuna uygur bir karar verilmesi gerekirken bu hususlar üzerinde durulmadan, yanlar oranındaki sözleşme alım-satım sözleşmesi gibi değerlendirilerek eksik inceleme ve yanlış değerlendirme ile davanın reddi doğru olmamış, kararın bozulması uygun görülmüştür.
 
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile, hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2017/2581 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/394679200)
 
 Davacı vekili, müvekkili tarafından düzenlenmeyen dava konusu 28.10.2008 tarihli protokole dayalı olarak tanzim olunduğu iddia edilen 05.01.2009 vadeli 20.000,000 USD bedelli bonoya dayanarak müvekkilinin eski eşi davalı tarafından müvekkili aleyhine icra takibine girişildiğini, protokoldeki ve bonodaki imzanın müvekkiline ait olmadığını belirterek, müvekkilinin takibe konu bono nedeniyle borçlu olmadığının tespitine ve %40 tazminata karar verilmesini talep ve dava etmiştir.
 

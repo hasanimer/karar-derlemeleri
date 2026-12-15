@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2024/1940 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088728400)
+
 Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesi ile uygulanması gereken hukuk kurallarına, mahkemece toplanan delillerin takdirinde usul ve yasaya aykırı bir yön bulunmamasına, kararının usul ve esas yönünden hukuka uygun olmasına, özellikle her ne kadar davacı tarafça dava dışı asıl borçlunun iflasına karar verilmesiyle İİK'nun 195/1 maddesi gereğince alacağın asıl borçlu yönünden muaccel hale geldiği iddia edilmiş ise de, TBK'nun 590.
 Maddesi uyarınca bu durumun yalnızca asıl borçlu yönünden geçerli olup, davalı kefiller yönünden geçerli olmadığı ve alacağın davalı kefiller yönünden muaccel hale gelmediği, diğer taraftan davacının haksız ve kötü niyetli olduğu kanıtlanamadığından davalılar lehine kötü niyet tazminatına hükmedilmemesi ve davanın dava şartı yokluğundan reddine karar verilmiş olması nedeniyle davalılar lehine maktu vekalet ücretine hükmedilmesi yönündeki yerel mahkeme gerekçesindeki tespit ve değerlendirmelerin dosya kapsamına ve oluşa uygun olmasına, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin doğru nitelendirilmesine, hükmün dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, Hukuk Muhakemeleri Kanunu'nun 353/1-b.1 maddesi gereğince tarafların istinaf başvurusunun esastan reddine karar verilmesi gerekmiştir.
 
@@ -30,6 +32,8 @@ Maddesi uyarınca bu durumun yalnızca asıl borçlu yönünden geçerli olup, d
 Taraf vekillerinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/1936 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099597500)
 
 Turizm A.Ş.ile akdedilen sözleşme gereği 24.11.2023 tarihinde mevcut haliyle müvekkili şirket tarafından yeni işletmecisine teslim edildiğini ve karşı tarafça yapılan mevcut durum tespiti sonrası ödeme taahhüdü ile birlikte mevcut sözleşme kefalet sorumluluğuyla beraber imza altına alındığını ancak davacı müvekkili şirket tarafından her türlü sözleşme sorumluluğunun yerine getirilmiş olmasına karşın davalılar tarafından hiçbir ödeme yapılmadığını, Davalı tarafından 25.05.2024 Tarihinde ödenmesi gereken =400.000 USD (DörtYüzBinAmerikanDoları) bedel hiçbir şekilde ödenmemiş olduğundan davalının temerrüde düştüğünü, yine kefile başvuruda olumsuz sonuçlandığını, arabuluculuk hukuki çözüm yolu da ANLAŞMAMA şeklinde nihayete erdiğini; müvekkili şirketin alacağına kavuşma ihtimali her geçen gün azalmakla birlikte müvekkilin alacağının tehlikeye düştüğünden davalı tarafın mal kaçırma amacıyla yapabileceği kötüniyetli tasarrufların da önüne geçilebilmesi için bugüne kadar işlemiş olan bakiye borç bedeli ve tüm yasal fer'ileri için davalı ve kefalet borçlusu aleyhinde ivedilikle ihtiyat-i haciz kararı verilmesinin talep edilmesi gerçekten zorunlu ve zaruri olduğunu, Bu konuda İİK Madde
 257'ye göre; "Rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı, borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarını ve alacaklariyle diğer haklarını ihtiyaten haczettirebilir." Somut olayda belgelerini dosyamıza da sunduğumuz üzere müvekkilin alacağı rehin ile temin edilmemiş olup müvekkilin alacağına kavuşması tehlike altında olduğundan ve böyle bir durumda davacı müvekkilemizin ve telafisi kabil olmayacak zararlara uğraması riskinin önlenilmesi için HMK m.
@@ -42,6 +46,8 @@ aldığını ancak gelinen noktada kuvvetle muhtemel ticari bir kaybın, maddi t
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/1904 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1090713800)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 16/08/2024 (Ara Karar Tarihi) tarih 2016/799 Esas (Derdest Dava Dosyası) sayılı kararında; "Menfi tespit davasına konu alacak nedeniyle ... sayılı ipoteğin paraya çevrilmesi suretiyle yapılan takibin, İstanbul 18. İcra Hukuk Mahkemesinin 2022/818 esas 2023/555 karar sayılı kararı ile davacı borçlu yönünden iptaline karar verildiği, davalının istinaf talebinin İst.
 
@@ -56,6 +62,8 @@ yandan HMK'nun 389 maddesi uyarınca da tedbir kararı verilemeyeceği, çünkü
 HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davalı yanın birleşen dava yönünden verilen ihtiyati tedbir kararına itirazın reddine dair 16/08/2024 tarihli ek karara karşı yaptığı istinaf başvurusunun KABULÜ ile; İstanbul Anadolu 6. Asliye Ticaret Mahkemesi'nin 16/08/2024 (Ara Karar Tarihi) 2016/799 Esas (Derdest Dava Dosyası) sayılı ara kararının HMK'nın 353/1-b2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2024/1890 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112704000)
 
 Şti ve ...'na çekilen Gebze ...Noterliğinin 12.03.2019 tarih ve ... yevmiye sayılı ihtamamesi ile kredi hesabının 12.03.2019 tarihinde kat edilerek 24 saat içinde nakdi alacağın ödenmesi, gayrinakdi çek taahhüt bedelinin ve teminat mektubu bedellerinin depo edilmesi ihtar olunmuştur. İhtarnamenin davalılara 14.03.2019 tarihinde tebliğ edildiği, davalı kredi borçlusu ve kefillerin 16.03.2019 tarihi itibariyle temerrüde düştükleri anlaşılmıştır.Davacı takip alacaklısı tarafından, davalı kredi borçluları .... Şti.firm, ... Şti, ...
 Şti ve ... hakkında ...s sayılı takip dosyasında "kredi sözleşmesi ve sari belgeler" sebebine dayalı olarak asıl alacak yönünden 55.876 TL asıl alacak, 2.860 TL işlemiş gecikme cezası, 96.117 TL gayrinakdi alacağın depo edilmesi, alacağın 96.117 TLlik kısmı borçlu lehine verilen ve halen meri olan gayrinakdi kredilerden kaynaklandığından takip, alacağın bu kısmı için depo amaçlı yapılmış olup, bu alacağın depo edilmesinden önce tazmin edilmesi halinde takibi bu alacak için de tahsil amacıyla devam edileceği ve bu alacağa tazmin tarihinden itibaren aylık %2.5870 oranında gecikme cezası işletilmesi istemiyle 19.04.2019 tarihinde ilamsız icra takibi başlatılmış, davalıların itirazı üzerine takip durmuştur. Davaya ve takibe konu kefalet sözleşmesi için sözleşmenin imzalandığı tarihte yürürlükte olan 6098 sayılı Türk Borçlar Kanunu'nun kefalete ilişkin hükümleri uygulanacaktır. Kefalet sözleşmesi alacaklı ile kefil arasında kurulan ve alacaklıya kişisel güvence sağlayan bağımsız nitelikte bir borç ilişkisidir.
@@ -72,6 +80,8 @@ Davacının dava tarihinden önce süresi biten ve tazmin edilmeyen teminat mekt
 KARAR:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2024/1838 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101696400)
 
 Davalı ... vekili cevap dilekçesinde özetle; takibin İİK. nun 58. maddesindeki usule uygun yapılmaması nedeniyle geçerli bir icra takibi olmadığını, borcun sebebini oluşturan belgelerin tebliğ edilmediğini, teminat istenmesine ilişkin bölüm için takip talebinin yönetmeliğin 18. maddesine uygun düzenlenmediğini, bu durumun icra müdürlüğünce dikkate alınmadan ödeme emri düzenlendiğini, bu konuyla ilgili yaptıkları şikayetin İzmir 1.
 
@@ -116,11 +126,15 @@ bulunan davacı banka ile davalı kefil arasında düzenlenen 21/03/2017 tarihli
 
 ## İstanbul BAM 43. HD 2024/1739 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088994600)
+
 Temlik eden davacı banka tarafından başlatılan icra takibinde, hakkında takip yapılan ...'in de kefil sıfatıyla imzasının bulunduğu dava dışı ... San ve Tic. Ltd. Şti ile imzalanan 27.06.2012 tarihli 100.000 TL limitli genel kredi sözleşmesi ibraz edilmiş olup, takibe konu kredinin bu sözleşmeden sonra kullandırıldığı ve sözleşmede davalının kefil olarak imzasının bulunmadığı dikkate alındığında davalı, takibe ve davaya konu krediye dayalı nakdi alacaktan sorumlu değildir. Bu nedenle mahkemece nakdi alacak isteminin reddine karar verilmesinde isabetsizlik yoktur. HMK'nın 355. Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılan istinaf incelemesi sonunda; ilk derece mahkemesi kararının usul ve esas yönünden hukuka uygun olduğu anlaşıldığından davacı vekilinin yerinde görülmeyen istinaf başvurusunun reddine dair aşağıdaki şekilde karar verilmiştir.
 
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2024/1734 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073980500)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davacı banka ile dava dışı ... Ltd.
 
@@ -139,6 +153,8 @@ Mah. ... sk no:... iç kapı no:... .../..." şeklinde belirtildiği, bu adrese 
 
 ## İzmir BAM 11. HD 2024/1693 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074105600)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davacının, genel nakdi ve teminat sözleşmesinden kaynaklanan alacağa istinaden davalılar aleyhinde 24. İcra Müdürlüğünün 2016/1964 esas sayılı dosyasında 20/01/2016 tarihinde genel haciz yoluyla ilamsız takip başlattığı, ödeme emrinin davalı borçlulardan ...
 
 …
@@ -155,6 +171,8 @@ Ltd Şti yönünden davanın reddine; davacının takip ve iş bu davada çek ya
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2024/1684 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098530800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "... Dava hukuki niteliği itibariyle, İstanbul Anadolu ...
 

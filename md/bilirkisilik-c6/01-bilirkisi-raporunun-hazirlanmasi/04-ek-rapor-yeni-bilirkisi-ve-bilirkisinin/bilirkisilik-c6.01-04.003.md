@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2020/978 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648174800)
+
 Bu durumda mahkemenin de kabulünde olduğu üzere çözümü hukuk dışında özel ve teknik bilgiyi gerektirmesi nedeniyle bilirkişi incelemesi yaptırıldığına göre, mahkeme bilirkişi incelemesi yaptırmakla birlikte bilirkişinin oy ve görüşü ile mutlak olarak bağlı tutulamaz ise de, düzenlenen bilirkişi raporuna davalı-karşı davacı vekilince ayrıntılı ve teknik içerikli olarak itiraz edildiğinden, 6100 sayılı HMK'nın 281/2 maddesi hükmünce itirazları karşılayacak biçimde gerekçeli ve denetime elverişli ek rapor alınıp, alınacak ek raporda da itirazların karşılanamaması ya da yetersiz görülmesi halinde, gerçeğin ortaya çıkması için HMK'nın 281/3 maddesi uyarınca yeniden oluşturulacak teknik bilirkişi kurulundan itirazlar da karşılanacak biçimde gerekçeli ve denetime elverişli rapor alınıp, davacı karşı davalının 03.11.2016 tarihli ilk karara karşı istinaf kanun yoluna başvurusu olup olmadığı ve iş sahibi yararına usulü kazanılmış hak oluşup oluşmadığı da değerlendirilerek sonucuna uygun bir karar verilmesi gerekir.
 
 …
@@ -29,6 +31,8 @@ Bu durumda mahkemenin de kabulünde olduğu üzere çözümü hukuk dışında �
 SONUÇ: Yukarıda açıklanan nedenlerle tarafların temyiz itirazlarının kabulü ile ... Bölge Adliye Mahkemesi 15. Hukuk Dairesi'nin 04.07.2014 gün 2018/2131 Esas, 2019/886 Karar sayılı kararının kaldırılarak ilk derece mahkemesi hükmünün taraflar yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2019/5149 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/542432400)
 
 Davalı vekili, davaya cevap vermemiş, yargılama aşamasında ise TTK düzenlemesine göre davetin yapılmaması veya usulsüz yapılması, toplantıda alınan kararların oy oranlarını etkilemediği taktirde iptal sebebi olmayacağını, ortakların büyük çoğunluğunun edimlerini yerine getirdiğini bildirerek davanın reddine karar verilmesini talep etmiştir.
 
@@ -46,6 +50,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle İlk Derece Mahkem
 
 ## Yargıtay 12. HD 2018/14413 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/472050500)
+
 Somut olayda; hükme esas alınan 26.02.2016 havale tarihli ek bilirkişi raporunda, talep doğrultusunda bakiye borç hesabı yönünde hesap yapılması isabetli görülmüş ise de, borçlu tarafından 14/05/2015 tarihli bakiye borç muhtırasının iptali talep edilmesine rağmen mahkemece buna ilişkin değerlendirme yapılmaması ve talep olmadığı halde 09/06/2015 tarihli dosya kapak hesabı yönünden hüküm kurulması yerinde görülmemiştir.
 
 O halde, mahkemece, hükme esas alınan bilirkişi raporu dikkate alınarak, gerektiğinde hüküm kurmaya elverişli ve yeterli ek rapor aldırılmak suretiyle 14/05/2015 tarihli bakiye borç muhtırasının iptali talebine ilişkin olarak oluşacak sonuca göre karar verilmesi gerekirken, HMK'nun 26. maddesine aykırı olarak borçlunun talebini aşar şekilde hüküm tesisi isabetsizdir.
@@ -53,6 +59,8 @@ O halde, mahkemece, hükme esas alınan bilirkişi raporu dikkate alınarak, ger
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nin 366. ve HUMK’nin 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 15. HD 2018/4269 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462151900)
 
 Dava, arsa payı karşılığı inşaat yapım sözleşmesi gereğince davacı arsa sahiplerine bırakılan 3 adet dükkan niteliğindeki bağımsız bölümlerde ortaya çıkan gizli ayıp giderim bedelinin tahsili istemine ilişkindir.
 
@@ -65,6 +73,8 @@ Bu durumda mahkemece öncelikle hükme esas alınan raporu düzenleyen bilirkiş
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle tarafların diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile hükmün taraflar yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2018/749 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/408647200)
 
 Dava, eser sözleşmesinden kaynaklanmakta olup, ödenmeyen bakiye iş bedeli alacağının tahsili istemine ilişkindir.
 
@@ -81,6 +91,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının diğer temyiz iti
 
 ## Yargıtay 15. HD 2018/464 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/408649000)
+
 Dava, eser sözleşmesinden kaynaklanmış olup, 5039 sayılı Bakanlar Kurulu Kararı uyarınca yapılan aylık fiyat farkı hesabında yanlış işlem yapılarak fazla ödeme yapıldığından bahisle güncelleme suretiyle hesaplanıp talep edilen alacak nedeniyle borçlu bulunulmadığının tespiti istemine ilişkindir.
 
 …
@@ -90,6 +102,8 @@ Bu durumda, davacı tarafça hükme esas alınan ek rapora teknik içerikli itir
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 22. HD 2017/3790 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359476200)
 
 Davacı vekili, müvekkilinin son üç aylık ücreti, fazla mesai ve asgari geçim indirimi alacaklarının ödenmemesi nedeni ile iş sözleşmesini haklı sebeple feshettiğini belirterek kıdem tazminatı, fazla mesai ücreti ve birkısım işçilik alacaklarının hüküm altına alınmasını talep etmiştir.
 
@@ -107,6 +121,8 @@ SONUÇ: Hükmün yukarıda açıklanan sebepten BOZULMASINA …
 
 ## Yargıtay 15. HD 2017/3423 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/372182200)
+
 Davacı asıl davada işin tam bitirilmiş olduğunun tespiti ile davalı kooperatif tarafından geçici kesin kabullerin yapılması ve kooperatife verilen teminat mektuplarının iadesi ve iptâline karar verilmesini talep etmiş olup, bu taleplere ilişkin olarak sadece maktu peşin harç alınmış ise de teminat mektuplarının toplam bedeli 175.162,00 TL olduğu, işin bitirilmiş olduğunun tespiti ile kesin ve geçici kabullerin yapılması işleri de para ile değerlendirilebilen işlerden olduğu halde asıl davada talep edilen istemlerle ilgili alınması gereken nispi harç yatırılmamıştır.
 
 …
@@ -116,6 +132,8 @@ Bu durumda mahkemece daha önce yapılan keşif sonrası düzenlenen bilirkişi 
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazının kabulü ile hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2017/3182 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/367160000)
 
 Dava, dürüstlük kurallarına aykırı fiiller ile yaratılan haksız rekabet nedeniyle ceza-i şart haksız rekabetin meni, nihai hükmün ilanı ve ihtiyati tedbir istemlerine ilişkindir.
 
@@ -130,6 +148,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının tüm, davalının
 
 ## Yargıtay 15. HD 2017/2999 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/366738800)
+
 Dava, eser sözleşmesinden kaynaklanan bakiye iş bedelinin tahsili amacıyla başlatılan icra takibine itirazın iptâli davasıdır.
 
 …
@@ -142,6 +162,8 @@ O halde mahkemece yapılacak iş; bilirkişi ek raporunda açıklanan olgular g�
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulüyle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2016/2911 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/201287000)
 
 Davacı ve birleşen dosya davacıları, murisleri ..'nın yüklenici olarak davalı iş sahibi .. San. Tic.
 
@@ -158,6 +180,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle .. Ltd. Şti. vekilinin sair 
 
 ## Yargıtay 7. HD 2015/13240 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/157474600)
+
 Mahkemece,”...davalı işveren tarafından sunulan puantaj kayıtlarına göre davacının fazla mesai yaptığının belirlendiği, davalı iş yerinde fazla mesai ve gece çalışmaları yönünden yasal sınırların üzerinde çalışma yapıldığı, davacının fazla mesai yapma konusundaki taahhüdünün yasa hükümleri karşısında üstün tutulamayacağı ve bu kapsamda davacı feshinin 4857 sayılı Yasa'nın 24/2-e ve f maddesi uyarınca haklı nedene dayandığı gerekçesi ile kıdem tazminatı alacağının davalıdan tahsiline karar verilmiş, davalı vekilinin temyizi üzerine Dairemizin 14.11.2013 tarihli ilamı ile özetle ve sonuç olarak, “...Somut olayda; işveren tarafça davacı işçiye fazla çalışma yaptırıldığı ve yapılan fazla çalışmanın bordrolarda gösterilerek ödendiği tartışmasızdır. Yılın başında davacıdan alınmış olan taahhütnameye göre davacı işçi fazla çalışma yapmayı taahhüt etmiştir. Fazla çalışma yaptırılması durumunun işçi yönünden haklı fesih nedeni oluşturabilmesi için fesih tarihinde 270 saatin üzerinde fazla çalışma yaptırıldığının ispatı gerekir.
 Ayrıca işveren 270 saatlik çalışmayı 1 yıl içerisinde istediği tarih aralığında yaptırabileceğinden, 1 yıl içinde işçinin 270 saatlik çalışmayı aşacak şekilde fazla çalışma yapıp yapmadığının tespiti gerekir. Mahkemece, 01.01.2012 ile 14.05.2012 tarihleri arasında işverence davacıya yaptırılan fazla çalışma süresinin 270 saatin üzerine çıkıp çıkmadığının araştırılmamış olması hatalıdır. Yapılacak iş, belirtilen tarih aralığı için, bordro ve puantaj kayıtları üzerinde bilirkişi marifetiyle inceleme yaptırılarak çıkacak sonuca göre karar vermektir. Eksik inceleme ve araştırma sonucu yazılı şekilde karar verilmiş olması isabetsiz olup bozma nedenidir.” gerekçesi ile bozulmuştur.
 
@@ -170,9 +194,13 @@ Dosya içeriği, mahkeme kararının gerekçesindeki tespitler dikkate alındı�
 
 ## Yargıtay 20. HD 2015/11673 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/135281600)
+
 Bundan sonra dava dosyasının, raporları hükme dayanak yapılan orman ve fen bilirkişilerine verilerek; 19-20 OS noktaları arasında kalan parsellere ait kadastro paftasının orman kadastro haritası ile çakıştırılacağı ve çekişmeli 5946 sayılı parselin bu parsellerle irtibatlı durumunun gösterileceği, orman kadastro tutanaklarındaki anlatıma göre çekişmeli taşınmazın orman kadastrosu sınırındaki konumunun açıklanacağı, müşterek imzalı açıklamalı, krokili ek rapor alınarak,bu dosyaya konulması, ayrıca, dava dosyasının, 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK’nın 433/3. ve Bölge Adliye ve Adlî Yargı İlk Derece Mahkemeleri İle Cumhuriyet Başsavcılıkları İdarî ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmeliğin 203. maddeleri uyarınca tarih ve işlem sırasına göre düzenlenip, dizi listesine bağlandıktan sonra gönderilmesi gerekmektedir.
 
 ## Yargıtay 14. HD 2015/3546 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/180272400)
 
 Dava, irtifak hakkına elatmanın önlenmesi ve kal istemlerine ilişkindir.
 
@@ -192,6 +220,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olanan hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2015/810 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/396584700)
+
 Mahkemece yapılan inceleme üzerine; 6100 sayılı HMK'nın 305/2. maddesinde "Hüküm fıkrasında taraflara tanınan haklar ve yüklenen borçlar, tavzih yolu ile sınırlandırılamaz, genişletilemez ve değiştirilemez." hükmünün yer alması ve davacı vekilinin talebinin davacı tarafa tanınan hakkın genişletilmesi niteliği taşıdığı kanaatiyle davacının tavzih talebinin reddine karar verilmiş, hükmün davacı ... Yönetimi vekilince temyizi üzerine Dairenin 12/06/2014 gün ve 2014/4312 E.
 
 …
@@ -210,6 +240,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davacı ... Yönetim vekilinin karar d
 
 ## Yargıtay 17. HD 2015/32 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/183310300)
+
 Davacılar vekili, davalıya ait aracın davacı ...'a ait olup diğer davacı idaresindeki araca çarparak hasara neden olduğunu ileri sürerek, ıslahla birlikte 3.250,00 TL'nın davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili, davanın reddini savunmuştur.
@@ -226,11 +258,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 20. HD 2014/6220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/379914900)
+
 1.2014 tarihli geri çevirme kararında;
 “Çekişmeli taşınmazların bulunduğu yöreye ait 1958 tarihli ve 1990’lı yıllara ait memleket haritaları getirtildikten sonra, dava dosyasının, hükme esas alınan raporu düzenleyen fen ve orman bilirkişilerine verilerek orijinal-renkli (renkli fotokopi) memleket haritalarının (1/5000-25000 ölçekli olarak ayrı ayrı) ölçeğini kadastro paftası ölçeğine, yine kadastro paftası ölçeğinin de memleket haritalarının ölçeğine bilgisayar ortamında (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de gösterecek şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazların konumunu çevre parsellerle birlikte haritalar üzerinde gösterecekleri müşterek imzalı rapor kendilerinden alınarak dosya içine konulması” istenildiği halde, orman bilirkişi tarafından İvrindi Orman İşletme Müdürlüğünde 1958 tarihli memleket haritasının bulunmaması nedeniyle 1978 tarihli memleket haritası üzerinde davalı taşınmazların konumlarının gösterildiği görülmekle, mahkemece işletme müdürlüğünde 1958 tarihli memleket haritası varsa getirtilmesi, yoksa Harita Genel Komutanlığından istenilerek harita getirtildikten sonra yukarıda belirtildiği şekilde
 bilirkişilerden ek rapor alınması, Ayrıca, dava dosyasının 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K.'nun 433/3. maddesi ve Hukuk Muhakemeleri Kanunu Yönetmeliğine uygun olarak tarih ve işlem sırasına göre düzenlenip, dizi pusulasına bağlandıktan sonra gönderilmesi gerekmektedir.
 
 ## Yargıtay 14. HD 2014/2439 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105545000)
 
 Dava, komşuluk hukukuna aykırı davranış sonucu oluşan zararın tazmini isteğine ilişkindir.
 
@@ -247,6 +283,8 @@ Bu durumda, fen bilirkişisinin 12.05.2013 havale tarihli raporunda bildirildiğ
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2013/7163 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/532717800)
 
 Mahkemece, davanın kabulüne; 102 ada 330 parsel sayılı taşınmazın, fen bilirkişi raporunda (A) harfi ile gösterilen kısmının davalı adına kayıtlı, 4595 m2'sinin tapusunun iptali ile Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm davalı ... Muhtarlığı tarafından, taşınmazın Hazineye ait tapu kaydı kapsamında kalmadığı ve orman bilirkişi raporunu kabul etmedikleri gerekçesi ile temyiz edilmiştir.
 

@@ -48,10 +48,14 @@ Yargının kurucu unsurlarından birisi olan savunma makamını temsil eden avuk
 
 ## Danıştay 8. D. 2024/5887 E., 2024/5566 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183735500)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; şikayet edilen avukatın 15.11.2017 tarihinde müvekkili olan davacı adına tahsil ettiği 163.163,48-TL'yi vekalet ücreti alacağına dayanarak hapis hakkı çerçevesinde davacıya ödemediği, bu bağlamda davalı idare tarafından davacı ile müdahil avukat arasındaki uyuşmazlığın hukuki mahiyette olduğu ve ceza hukukunu ilgilendiren bir boyutunun olmadığı ileri sürülmekteyse de; şikayet edilen avukatın 13.08.2021 tarihinde davacıdan faiziyle birlikte ödenmesini talep ettiği toplam 157.595,36-TL vekalet ücreti alacağının, İstanbul ...
 İcra Müdürlüğünün... sayılı dosyası kapsamında 163.163,48-TL'yi davacı adına tahsil ettiği 15.11.2017 tarihinde çok daha az miktarda olduğu, dolayısıyla adı geçen avukatın davacı adına tahsil ettiği parayı kendi alacağı nispetinde elinde tutması gerekirken paranın tümünü uhdesinde tuttuğu göz önünde bulundurulduğunda, davacının iddialarının doğru olup olmadığı ve bu kapsamda şikayetli avukatın göreviyle ilgili bir suç işleyip işlemediği hususunun ancak yürütülecek adli soruşturma sonucunda mümkün olabileceği anlaşıldığından, adı geçen avukat hakkında soruşturma izni verilmemesine ilişkin dava konusu işlemde hukuka uyarlık bulunmadığından dava konusu işlemin iptaline karar verilmiştir.
 
 ## Danıştay 8. D. 2022/60 E., 2023/7751 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041536500)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; davacının, ...
 
@@ -68,6 +72,8 @@ Maddesinde belirtilen süreler geçmiş olsa bile; kasten işlenen bir suçtan d
 
 ## Danıştay 8. D. 1995/1883 E., 1997/579 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18273100)
+
 İdari merci tecavüzü nedeniyle,2577 sayılı Yasanın 14/3-b ve 15/1,c maddeleri uyarınca dosyanın, Barolar Birliği Disiplin kuruluna gönderilmesi için kararın bozulması gerekli ise de,1136 sayılı Yasanın 57.maddesinde itiraz için getirilen 30 günlük süre,dava tarihinde geçirilmiş bulunmaktadır.Bu durumda itirazın süre yönünden reddedilerek baro disiplin kurulu kararı kesinleşmiş olacağından,esasa etkili olmayacak tevdi kararı yerine işlem kesinleşmiş sayılarak konunun esastan incelenmesi gerekir.
 
 …
@@ -75,6 +81,8 @@ Maddesinde belirtilen süreler geçmiş olsa bile; kasten işlenen bir suçtan d
 Açıklanan nedenlerle ... İdare Mahkemesi kararının bozulmasına …
 
 ## Yargıtay CGK 2022/790 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865599300)
 
 Daire Üyesi İ.Pektaş; "Avukatlık Kanunu'nun 62. maddesinde 765 sayılı mülga TCK'ya uyum amacıyla yapılan değişiklik ile maddenin temel yapısı aynı tutulmuş, yalnızca TCK'nın 230'uncu ve 240'ıncı maddeleri yerine 5237 sayılı TCK'nın 257. maddesine atıf yapılmış; ancak, 62. madde yürürlükten kaldırılmadığı için Avukatlık Kanunu'nun 62. maddesi TCK tarafından yürürlüktedir. Yasa koyucu tarafından Avukatlık Kanunu'nun 62. maddesi iptal edilerek bu hükmün yerine, işledikleri her eylem açısından avukatların zaten TCK'nın 6/1-c maddesi gereğince kamu görevlisi olarak kabul edileceklerinden bahisle herhangi bir düzenleme getirilmeyip, bunun aksine 62. maddeyi iptal etmeyip hükmün esasını koruyarak revizyona gittiği gözetildiğinde Avukatlık Kanunu'nun 62. maddesinin TCK'nın 257. maddesi ile sınırlı olacak şekilde bir etki doğurması gerekmektedir. Avukatlık Kanunu'nun 62. maddesi ile TCK'nın 6. maddesi aynı konuda hükümler içeren normlar olmayıp Avukatlık Kanunu'nun 62. maddesi avukatlık mesleğine ilişkin doğrudan ve özel bir norm getirirken, TCK'nın 6/1-c maddesi genel olarak kamu görevlisini tanımlamakta, avukatlar için herhangi bir düzenleme içermemektedir.
 
@@ -86,11 +94,15 @@ Erzurum 1. Ağır Ceza Mahkemesince verilen 18.03.2014 tarihli ve 271-67 sayıl�
 
 ## Yargıtay CGK 2021/101 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677651400)
+
 Avukatların TCK'nın 6. maddesinin birinci fıkrasının (d) bendi kapsamında yargı görevi yapan kişilerden olması ve mahkeme huzurunda kişilerin hakları dava etmeleri ve savunmaları ile takip işlemlerinin Avukatlık Kanunu'nun 35. maddesi anlamında adli bir işlem olması ve katılanın bu görevi sırasında sanığın kardeşinin ölümü nedeniyle yargılanan kişinin mahkeme huzurunda savunmasının yapılmasını ve adli işlemlerinin takip edilmesini engellemek amacıyla katılanı tehdit ettiğinin anlaşılması karşısında, TCK’nın 265. maddesinin ikinci fıkrasında yer alan görevi yaptırmamak için direnme suçunun yargı görevi yapan kişilere karşı işlenmesine ilişkin cezayı ağırlaştıran nitelikli hâlin uygulanma koşulunun gerçekleştiği ve sanığın eylemlerinin bir bütün hâlinde zincirleme şekilde yargı görevi yapan kişilere karşı görevi yaptırmamak için direnme suçunu oluşturduğu kabul edilmelidir.
 
 Öte yandan; sanığın tehdit niteliğindeki eyleminin, kamu görevlisi sıfatını haiz olduğunda kuşku bulunmayan avukat katılana karşı görevini yaptırmamak amacıyla gerçekleştirildiği sonucuna varılması nedeniyle görevi yaptırmamak için direnme suçunun unsuru olarak kaldığı anlaşılmakla somut olayda TCK'nın 106. maddesindeki tehdit suçunun; eylemin, görülmekte olan bir davada gerçeğin ortaya çıkmasını engellemek veya bir haksızlık oluşturmak amacıyla davanın taraflarından birinin, sanığı, katılanın veya mağdurun lehine veya aleyhine sonuç doğuracak bir karar vermesi veya işlem tesis etmesi ya da beyanda bulunması için değil salt yargı görevi yapan katılanın görevini yapmasını engellemek amacıyla gerçekleştirilmesi nedeniyle de TCK'nın 277. maddesinde düzenlenen yargı görevi yapanı, bilirkişiyi veya tanığı etkilemeye teşebbüs suçunu oluşturmadığının kabulü gerekmektedir.
 
 ## Yargıtay CGK 2019/488 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/529909800)
 
 Sanık avukatın kendisine tevdi edilen belgelerin aslını dava sonuna kadar muhafaza etmesi ve mahkemesince istenildiğinde ibraz etmeye hazır hâlde bulundurması gerekir. Bu gerekliliği ihlal eden sanık avukatın TCK 257/1. maddesinde yer alan görevi ihmal suçunu işlediğinde kuşku yoktur. Ancak sanık avukatın sahtecilik suçunu işlediğini kabul etmek için yukarıda bahsedildiği üzere adı geçen sanık avukatın 'antetli, kaşeli, doktor imzalı' raporun sahte olduğunu bilmesi veya sahte olarak hazırlayanlarla iştirak hâlinde olması veya bizzat hazırlaması gerekir. Dosya içeriğinde böyle bir bilgi, ispat ve kabul mevcut değildir. Buna göre sanık avukatın görevi ihmal suçundan cezalandırılması gerekirken avukatın sahteciliği suçundan cezalandırılması usul ve yasalara aykırıdır." görüşüyle itiraz kanun yoluna başvurmuştur.
 
@@ -99,6 +111,8 @@ Sanık avukatın kendisine tevdi edilen belgelerin aslını dava sonuna kadar mu
 Kamu görevini ifa eden sanığın belgenin aslını görerek onaylaması gerekirken, aslını görmeden fotokopiden ibaret belgeyi onaylayarak mahkemeye ibraz etmekten ibaret eyleminde katılan açısından zararın doğduğu konusunda da kuşku bulunmamaktadır. Bu durumda sanığın eyleminin TCK'nın 257/1. maddesinde yazılı bulunan görevi kötüye kullanmak suçunu oluşturduğu halde Yerel Mahkemece 1136 sayılı Kanun'un 56/3. maddesindeki suçun oluştuğundan bahisle verilen mahkûmiyet hükmünün bozulması gerekirken, Yargıtay Yüksek 19. Ceza Dairesinin sayın çoğunluğunun Yerel Mahkemece verilen mahkûmiyet kararının düzeltilerek onanmasına dair kararına karşı Yargıtay Cumhuriyet Başsavcılığı tarafından yapılan itirazın reddine dair karara yukarıda arz ve izah edilen nedenlerle iştirak edilmemiştir." düşüncesiyle …
 
 ## Yargıtay CGK 2008/214 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16678700)
 
 …
 
@@ -110,6 +124,8 @@ Yargıtay 4. Ceza Dairesinin 28.05.2008 gün ve 13034-11117 sayılı kararının
 
 ## Yargıtay CGK 2004/12 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16139700)
+
 Yargıtay 7. Ceza Dairesinin bozma kararında sanıkların eylemleri arasında fiili ve hukuki bağlantı olmadığı belirtilmiş ise de yukarıda özetlenen iddialara göre her iki avukatın karşılıklı olarak anlaşarak suç işlediklerinin iddia edilmesi karşısında birisi hakkında verilecek karar diğerini de ilgilendireceğinden iddiaların birlikte değerlendirilerek yargılamanın birlikte görülmesinde zorunluluk bulunmaktadır." gerekçesiyle önceki hükümde direnmiştir.
 
 ## Yargıtay 1. CD 2026/2832 K.
@@ -117,6 +133,8 @@ Yargıtay 7. Ceza Dairesinin bozma kararında sanıkların eylemleri arasında f
 Bu açıklamalar ışığında inceleme konusu dava dosyasının değerlendirilmesinde; avukat olan mağdurun riskli yapı tespiti işlemi sırasında vekil sıfatıyla bulunduğu ve bu itibarla 1136 sayılı Avukatlık Kanunu'nun 57. maddesinde yer alan; "Görev sırasında veya yaptığı görevden dolayı avukata karşı işlenen suçlar hakkında, bu suçların hakimlere karşı işlenmesine ilişkin hükümler uygulanır." şeklindeki düzenleme ile 5237 sayılı Kanun'un 6/1-d maddesi uyarınca yargı görevi yapan kişi olarak tanımlanan mağdur avukata yönelik gerçekleştirilen kasten yaralama eyleminin 5237 sayılı Kanun'un 86/3-c maddesi kapsamında "kişinin yerine getirdiği kamu görevi nedeniyle" işlenmiş olması nedeniyle Mahkemece yapılan uygulamada isabetsizlik bulunmadığı belirlenmekle, Yargıtay Cumhuriyet Başsavcılığının kanun yararına bozma isteminin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 4. CD 2024/16592 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111780500)
 
 İlk Derece Mahkemesince sanık hakkında hakaret suçundan verilen mahkumiyet hükmüne yönelik sanığın istinaf başvurusunun Bölge Adliye Mahkemesi Ceza Dairesince esastan reddine karar verilmiştir.
 
@@ -132,6 +150,8 @@ Gerekçe bölümünde açıklanan nedenlerle sanığın temyiz istemi yerinde g�
 
 ## Yargıtay 5. CD 2024/10578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104043500)
+
 Sanığın olay tarihinde Tekirdağ Barosuna kayıtlı olarak avukatlık yaptığı, Tekirdağ Cumhuriyet Başsavcılığının 2016/6388 sayılı soruşturmasında şüpheli olan katılanın sanık ile görüşerek kendisinin avukatlığını yapması hususunda sanık ile anlaştığı ve katılanın kendisini savunması için sanığa Tekirdağ 5. Noterliği aracılığıyla 02.09.2016 tarihli ve 8599 yevmiye sayılı vekaletnameyi verdiği gibi 20.000 TL masraf ve vekalet ücretini de peşin ödediği, sanığın vekaletname aldıktan sonra katılanla ilgili ilk derece mahkemesi sıfatıyla Danıştaya dava açtığı, tutuklama kararına itiraz dilekçeleri sunduğu, Anayasa Mahkemesine bireysel başvuruda bulunduğu, müvekkili olan katılanı bulunduğu cezaevinde gerek bizzat gerekse yanında sigortalı çalışan avukatlar aracılığıyla ziyaret ettiği, sanığın yurt dışına kaçtığına dair soyut duyumlar neticesi, sanığın yanında sigortalı olarak çalışan diğer avukatların da yönlendirmesiyle 11.04.2017 tarihinde sanık ile irtibat kuramayan katılanın eşi tarafından, dosyasının teslim alındığı ve katılanın Tekirdağ 5.
 Noterliğinin 10.05.2017 tarihli ve 4393 yevmiye sayılı azilname ile sanığı azletttiği, bu suretle sanık avukatın görevi kötüye kullanma suçunu işlediği iddia ve kabul edilen somut olayda; sanık tarafından yapılan son işlem olan 22.03.2017 tarihli tutukluluğa itiraz dilekçesinin havale tarihi ile azil tarihi arasındaki kısa süre zarfında sanığın görevi gereği hukuken yapmakla yükümlü olduğu bir işlemin bulunup bulunmadığının tespit edilmesinden sonra sonucuna göre TCK'nın 257/1. maddesinde düzenlenen suçun oluşabilmesi için görevin gereklerine aykırı davranma yanında objektif cezalandırma şartı olan "kişilerin mağduriyetine" veya "kamunun zararına neden olma" ya da "kişilere haksız bir menfaat sağlama" koşullarından birisinin de mevcut olması gerektiği nazara alınarak, sanığın ne suretle suç kastıyla hareket ettiğinin ve objektif cezalandırma koşullarının hangi şekilde gerçekleştiğinin denetime imkan verecek biçimde karar yerinde tartışılıp değerlendirilmesi sonrasında hukuki durumunun takdir ve tayin edilmesi gerektiği gözetilmeden, eksik soruşturma ile müvekillerinin sanığa ulaşamadığı, telefonunun kapalı olduğu gibi yetersiz ve soyut gerekçelerle atılı suçtan mahkumiyetine karar
 verilmesi, …
@@ -142,6 +162,8 @@ Gerekçe bölümünde açıklanan nedenlerle sanığın temyiz istemi yerinde g�
 
 ## Yargıtay 4. CD 2023/16813 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892527100)
+
 İncelenen dosyada; Hakaret suçuna ilişkin iddianın, şüphelinin avukatlık görevi sırasında olduğu, avukatların görevlerinden doğan veya görevleri sırasında işledikleri suçlarından dolayı soruşturma ve kovuşturmanın, Adalet Bakanlığının vereceği izin üzerine yürütülmesi gerektiği, şüpheli avukat hakkında genel hükümler çerçevesinde soruşturma yapılarak, kovuşturmaya yer olmadığına dair karar ve bu karara ilişkin itirazın merciince reddedilmesi hukuka aykırı olup kanun yararına bozma talebi yerinde görülmüştür.
 
 …
@@ -150,6 +172,8 @@ Gerekçe bölümünde açıklanan nedenlerle sanığın temyiz istemi yerinde g�
 
 ## Yargıtay 18. CD 2019/1302 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487638200)
+
 İncelenen dosyada; müştekinin eşi ile arasında devam eden Büyükçekmece 1. Aile Mahkemesinin 2013/1203 esas sayılı boşanma davasında eşinin avukatı olan sanık ...'ün duruşma çıkışında koridorda müştekiye "ben seni vücut engelli bilirdim, maalesef sen kafadan da engelliymişsin, dengesiz, pislik" şeklindeki sözlerle hakaret ettiğine ilişkin iddianın, sanığın avukatlık görevi sırasında olduğu, avukatların görevlerinden doğan veya görevleri sırasında işledikleri suçlarından dolayı soruşturma ve kovuşturmanın, Adalet Bakanlığı’nın vereceği izin üzerine yürütülmesi gerektiği, sanık avukat hakkında soruşturma izni alınmış olmasına karşın kovuşturma izni alınmamış olması nedeniyle, mahkemece CMK’nın 223/8. maddesi uyarınca durma kararı verilmesi gerekirken, genel hükümler çerçevesinde kovuşturma yapılarak, sanığın cezalandırılmasına karar verilmesi hukuka aykırıdır.
 
 …
@@ -157,6 +181,8 @@ Gerekçe bölümünde açıklanan nedenlerle sanığın temyiz istemi yerinde g�
 Hakaret suçundan sanık ... hakkında, Büyükçekmece 5. Asliye Ceza Mahkemesinin 14/02/2017 tarihli ve 2016/497 esas, 2017/68 sayılı kararının, CMK’nın 309/4-b maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 9. HD 2018/15791 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/437981300)
 
 Mahkemece, toplanan delillere ve bilirkişi raporuna göre, Mahkemenin 11/11/2014 tarihli karar ile davacının kıdem tazminatı talebinin kabulüne, diğer taleplerinin reddine dair verilen kararın taraf vekilleri tarafından temyizi üzerine, Yargıtay 9. Hukuk Dairesinin 2015/5589 Esas sayılı ilâmı ile "Davacı, işçilik alacaklarının davalı şirketten tahsilinin yanı sıra davalı şirket ve şirketin yönetim kurulu başkanı davalı ...’tan manevi tazminat talebinde bulunmuş, yapılan yargılama sonunda Mahkeme tarafından kıdem tazminatı talebinin kabulüne, diğer taleplerinin reddine karar verilmiştir.
 
@@ -171,6 +197,8 @@ Temyiz olunan kararın yukarda yazılı sebeplerden dolayı BOZULMASINA …
 
 ## Yargıtay 4. CD 2018/10316 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/425947100)
+
 Denizli Cumhuriyet Başsavcılığının, 18/02/2018 tarih ve 2008/1624 Esas sayılı iddianamesiyle, İzmir Barosuna kayıtlı Avukat olarak görev yapan müştekinin müvekkili ... İletişim Sistemleri Elektronik San. ve Tic. Ltd. Şti. vekili olarak, sanığın, eşi olan borçlu ...'e ait işyerinde haciz yaptığı sırada, sanık ...'ün müştekiye "şerefsiz" diye bağırarak hakaret ettiği iddiası ile TCK. nun 1136 sayılı Yasanın 57. maddesi yollamasıyla TCK.nun 125/3-a, 53. maddeleri gereğince cezalandırılması istemiyle kamu davası açıldığı, …
 
 …
@@ -179,9 +207,13 @@ Bozmayı gerekti...iş, itiraz bu bakımdan yerinde görülmüş olduğundan hü
 
 ## Yargıtay 18. CD 2017/7739 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/393411800)
+
 Üzerinde durulması gereken bir diğer hususta avukatların görevlerinin engellenmesine yönelik tehdit veya cebir eylemlerinde görevi yaptırmamak için direnme suçunun oluşup oluşmayacağıdır. “Avukatlığın mahiyeti” başlıklı 1136 sayılı Avukatlık Kanunun 1. maddesinde, “Avukatlık, kamu hizmeti ve serbest meslektir.” hükmüne yer verilmiştir. Avukatlık Kanununun 57. maddesinde, “görev sırasında veya yaptığı görevden dolayı avukata karşı işlenen suçlar hakkında, bu suçların hakimlere karşı işlenmesine ilişkin hükümler uygulanır” denilmektedir. TCK’nın 6/1. maddesinin (d) bendinde ise, yargı görevi yapan ibaresinden “yüksek mahkemeler ve adli, idari ve askeri mahkemeler üye ve hakimleri ile Cumhuriyet savcısı ile avukatlar” anlaşılmakla, bu suçun avukatlara yönelik olarak ta işlenebileceği kabul edilmelidir.
 
 ## Yargıtay 18. CD 2016/13041 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/234022800)
 
 İncelenen dosyada; sanık avukatın vekilliğini yaptığı şüpheli hakkında yürütülen bir soruşturmada, soruşturma savcısı olan müştekiden soruşturma ile alakalı taleplerde bulunduğu, Cumhuriyet savcısı tarafından taleplerin tam olarak kabul edilmemesi üzerine sanık avukatın müşteki savcının odasından çıkarken müşteki Cumhuriyet savcısına hakaret ettiğine ilişkin iddianın, sanığın avukatlık görevinden doğan ve görevi sırasında olduğu, avukatların görevlerinden doğan veya görevleri sırasında işledikleri suçlarından dolayı soruşturma ve kovuşturmanın, ...Bakanlığı’nın vereceği izin üzerine yürütülmesi gerektiği, sanık avukat hakkında soruşturma ve kovuşturma izni alınmamış olması nedeniyle, mahkemece CMK’nın 223/8. maddesi uyarınca durma kararı verilmesinin hukuka uygun olduğu, dolayısıyla mercii tarafından itirazın reddedilmesi yerine kabulüne karar verilmesinin hukuka aykırı olduğu anlaşılmakla kanun yararına bozma talebinin kabulü gerekmiştir.
 
@@ -190,6 +222,8 @@ Bozmayı gerekti...iş, itiraz bu bakımdan yerinde görülmüş olduğundan hü
 1- ... Asliye Ceza Mahkemesinin 17/07/2014 tarihli ve 2014/144 değişik iş sayılı kararının 5271 sayılı CMK’nın 309. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/525 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/217536700)
 
 Davacı, davalı avukat ile miras sebebiyle açmış oldukları tapu iptali ve tescil konulu ...Asliye Hukuk Mahkemesinin 2008/18 esas sayılı dava dosyasını takip etmek üzere anlaştıklarını, ancak davalının vekâlet akdinden kaynaklanan özen borcunu yerine getirmeyerek duruşmalara mazeretsiz olarak katılmadığından iki defa dosyanın işlemden kaldırılmasına ve bundan dolayı davanın açılmamış sayılmasına sebebiyet verdiğini, temyiz süresini de kaçırarak Yargıtay tarafından temyiz dilekçesinin süresinde açılmadığından dilekçenin reddine karar verildiğini ileri sürerek davalının kusurundan dolayı zarara uğradığını bu sebeple bakiye alacakları saklı kalmak üzere 20.000,00 TL tazminata hükmedilmesini talep etmiştir.
 
@@ -219,11 +253,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın davacı yararına BOZULMASINA 
 
 ## Yargıtay 4. CD 2015/196 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/114384700)
+
 Avukat tarafından hakkında icra takibi yapılması sonucu bankadaki paralarının bloke edilmesine kızan sanığın, olay günü iki kez telefonla arayarak avukata sinkaflı hakaret edip akabinde, mağdur avukatın bürosuna giderek masadaki kalemliği mağdur avukata fırlatıp kalemliğin mağdur avukata değmemesi biçiminde gelişen eylemlerinin, mağdurun TCK' nın 6. ve 1136 sayılı Avukatlık Kanunu' nun 57. maddeleri uyarınca kamu görevlisi sayılması nedeniyle takibi şikâyete bağlı olmayan, TCK' nın 125/3-a ve 43/1. maddeleri uyarınca hakaret ve 86/2 ve 3-c maddesi gereğince yaralama suçunu oluşturduğu gözetilmeksizin, sanığın söz konusu suçları, avukat mağdurun görevi sırasında ve görevinden dolayı işlemediği ve suçların şikayete tabi olup şikayetten vazgeçildiği gerekçesiyle düşme kararı verilmesi, …
 
 Kanuna aykırı ve O Yer Cumhuriyet Savcısının temyiz nedenleri ile tebliğnamedeki düşünce yerinde görüldüğünden HÜKÜMLERİN BOZULMASINA …
 
 ## Yargıtay 5. CD 2014/8032 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/253711200)
 
 Sanığın haciz işlemine engel olmak amacıyla avukat olan katılanı tehdit etme eyleminin 5237 sayılı TCK'nın 6/1-d ve 1136 sayılı Avukatlık Kanununun 57. maddeleri karşısında yargı görevi yapan kamu görevlisi olan avukata karşı 5237 sayılı TCK'nın 265/2. maddesi kapsamında görevini yaptırmamak için direnme suçunu oluşturacağı gözetilmeden yazılı şekilde hüküm kurulması, …
 
@@ -233,6 +271,8 @@ Kanuna aykırı, katılanın temyiz itirazları bu itibarla yerinde görüldüğ
 
 ## Yargıtay 4. CD 2012/4233 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977634200)
+
 Sanıkların, borç nedeniyle haciz işlemi için gelen görevli icra memuru ve avukata, saldırarak basit tıbbi müdahale ile iyileşecek şekilde kasten yaralamak biçiminde gerçekleşen eylemlerinin yakınanlardan ...'ın avukat olması nedeniyle 1136 sayılı Avukatlık Kanunu’nun 57. ve 5237 sayılı TCK'nın 6-d fıkrası yolmasıyla anılan yasanın 265/2. maddesinde düzenlenen yargı görevini yapana karşı görevi yaptırmamak için direnme niteliğinde olduğu gözetilmeden sanıklar hakkında eksik ceza tayini, …
 
 …
@@ -240,6 +280,8 @@ Sanıkların, borç nedeniyle haciz işlemi için gelen görevli icra memuru ve 
 Yasaya aykırı ve sanıklar ... ve ... müdafiinin temyiz nedenleri ile tebliğnamedeki düşünceye kısmen uygun olarak HÜKÜMLERİN BOZULMASINA …
 
 ## Yargıtay 4. CD 2011/23893 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992734600)
 
 5237 sayılı TCY.nın 6. maddesi 1. fıkra d bendi ve 1136 sayılı Avukatlık Yasasının 57. maddesi karşısında haciz sırasında görevli avukata etkin direnme eylemi yanlış olarak nitelendirilmiş, Türk Ceza Yasasının 265. maddesinin 2. fıkrası yerine 1. fıkrası uygulanmış ise de, karşı temyiz olmadığından bozma yapılamayacağı, …
 
@@ -249,11 +291,15 @@ Anlaşıldığından sanık ... müdafiinin ileri sürdüğü nedenler yerinde g
 
 ## Yargıtay 4. CD 2010/2341 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997483600)
+
 1136 sayılı Avukatlık Yasasının 58/1. maddesinde “Avukatların avukatlık veya Türkiye Barolar Birliği ya da baroların organlarındaki görevlerinden doğan veya görev sırasında işledikleri suçlardan dolayı haklarında soruşturma, Adalet Bakanlığının vereceği izin üzerine, suçun işlendiği yer Cumhuriyet Savcısı tarafından yapılır.” hükmü yer almaktadır.
 
 Şüpheli avukatın, icra müdürü olan yakınana telefonla “ulan it sen nasıl böyle haciz yazısı yazarsın” şeklinde ki hakaretinin bir icra dosyasının takibi ve dolayısıyla sanığın avukatlık göreviyle ilgili olduğu, avukatların görevden doğan suçlarından dolayı soruşturmanın, Adalet Bakanlığının vereceği izin üzerine yürütülmesi gerektiği gözetilmeden, genel hükümler gereğince kamu davası açılması ve yargılamaya devamla hüküm kurulması hukuka aykırı bulunmuştur.
 
 ## Yargıtay 4. CD 2007/7596 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16088000)
 
 Sanığın, yakınan avukata karşı adliyede, traktörü üzerindeki haciz işlemini kaldırması için gerçekleştirdiği, tehdit eyleminin, 1136 sayılı Avukatlık Yasasının 57.maddesi karşısında 765 sayılı TCY.nın 254/1.maddesine uyup uymadığının tartışılmaması, …
 

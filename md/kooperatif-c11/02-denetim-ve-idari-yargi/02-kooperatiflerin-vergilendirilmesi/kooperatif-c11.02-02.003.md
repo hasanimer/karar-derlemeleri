@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 3. D. 2000/2733 E., 2002/3559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18000300)
+
 …
 
 olarak faaliyette bulunan ve 1998 yılı hesapları incelenen davacının üst suretleri yüksek, alt suretleri düşük olmak üzere farklı serbest meslek makbuzu düzenlediği bir kısım hasılatı için eksik makbuz düzenlediği ve bir kısım hasılatı için de serbest meslek makbuzu düzenlemediği ileri sürülerek adına re'sen salınan kaçakçılık cezalı gelir vergisi ve fon payına karşı açılan davada; alt ve üst nüshaları farklı olarak düzenlenmiş olan 14 adet serbest meslek makbuzlarında yazılı hasılat tutarlarının hangisinin gerçek olduğunun adına makbuz düzenlenen müşteriler nezdinde karşıt inceleme yapılmak suretiyle tespiti gerekirken bu yönde bir tespitte bulunmadan belirlenen Katma Değer Vergisi hariç 2.895.503.000.-lira matrah farkında hukuka uygunluk görülmediği , …
@@ -55,11 +57,15 @@ Bu nedenle 6-b (i) alt bendi, istisna dışında kalan kazançların, dağıtıl
 
 ## Danıştay 3. D. 1999/691 E., 2000/1253 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17736700)
+
 Dosyanın incelenmesinden, davacının başkanı bulunduğu Yapı Kooperatifinin acil para ihtiyaçlarını karşılamak amacıyla, kendisine ve eşine ait parasal kaynakları ve bir kısım yakınlarının aldıkları tüketici kredilerini kullanarak kooperatif işlerini yürüttüğü, faiz karşılığı sağladığı paraları kooperatifin çeşitli işlerinde ve kooperatifin borçlarının ödenmesinde kullanması nedeniyle kooperatiften alacaklandığı anlaşıldığından, bu suretle doğan alacağın kooperatif tarafından geri ödenen ana para ve faizlerinin Gelir Vergisi Kanununun 37.maddesindeki devamlılık unsurunu taşımadığı, asıl amacın faiz geliri elde etmek olmadığı, sözü edilen gelirin aynı Kanunun 82/1.maddesinde açıklanan arızi kazanç olarak değerlendirilmesi gerektiği sonucuna varıldığı, bu nedenle de ticari kazanç olarak değerlendirilmesinde ve ticari kazanç hükümlerine göre tarhiyat yapılmasında yasal isabet bulunmadığı cihetle aksi yolda verilen Mahkeme kararında hukuka uyarlık görülmemiştir.
 
 Açıklanan nedenlerle temyiz isteminin kabulü ile ... Vergi Mahkemesinin ... gün ve ... sayılı kararının bozulmasına karar verildi.
 
 ## Danıştay 4. D. 1999/3232 E., 2000/934 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17740600)
 
 İstemin Özeti : Davacı kooperatifin sahibi bulunduğu gayrimenkullerin satışından elde ettiği ve yedek akçe olarak ayırdığı kazancın, söz konusu gayrimenkullerin aktifte iki tam yıl süreyle kayıtlı olmaması nedeniyle 5422 sayılı Kurumlar Vergisi Kanunu'nun geçici 23/a maddesindeki istisnadan yararlandırılmaksızın vergilendirilmesi sonucu yapılan başvurunun reddi üzerine dava açılmıştır. ... Vergi Mahkemesi …
 
@@ -73,6 +79,8 @@ Bu nedenle ... Vergi Mahkemesinin … günlü ve E:…, K:… sayılı kararın�
 
 ## Danıştay 7. D. 1998/908 E., 1999/3715 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17348200)
+
 İstemin Özeti : 25.5.1996 tarihinde vefat eden ...'nun varisleri tarafından verilen veraset ve intikal vergisi beyannamesi üzerine takdir komisyonunca saptanan matrah farkı üzerinden ikmalen salınan veraset ve intikal vergisinin kaldırılması istemiyle açılan davada; 7338 sayılı Veraset ve İntikal Vergisi Kanununun 10'uncu maddesinin (a) ve (d) fıkraları ile 213 sayılı Vergi Usul Kanununun 294, 292 ve 267'nci maddelerinden bahisle, olayda vergi denetmenince yapılan inceleme sonucunda, muris ...'dan intikal eden servetin ...- lira olduğu ve söz konusu servetin unsurlarının Vergi Usul Kanununun servetleri değerleme hükümleri uyarınca değerlenmesi gerektiği kanaatinin belirtilmesi üzerine takdir komisyonunca değerleme yapılarak aradaki fark üzerinden ikmalen vergi tarhiyatı yapıldığının anlaşıldığı; ...
 Gıda Sanayi ve Ticaret Anonim Şirketinde bulunan ve ...- lira olarak beyan edilen ticari hissenin değerlemesi yönünden, takdir komisyonunun bilançoya göre beyan edilmiş bulunan ve maliyet bedeli belli olan ilk madde ve malzeme, mamul mal, ticari mal, tesis, makina ve cihazlar, taşıtlar ve demirbaşların Vergi Usul Kanununun 267'nci maddesinde belirtilen, maliyet bedeli belli olan bilanço aktifindeki değerlere toptan satışlar için belirlenen %5 oranı uygulanmak suretiyle tespit edilen ...- liranın %38'i olan ...- liranın veraset ve intikal vergisi matrahına eklenmesinde yasaya uyarsızlık bulunmadığı; ancak ... Gıda Toptancıları Kooperatifindeki kooperatif hissesi, 1993 model ... marka otomobil ve cep telefonunun değerlemesi sonucu bulunan matrah farkı üzerinden yapılan ikmal tarhiyatında yasal isabet görülmediği gerekçesiyle davanın ...- lira matrah farkı üzerinden yapılan tarhiyata ilişkin kısmını reddeden, dava konusu tarhiyatın bu miktarı aşan matrah üzerinden yapılan kısmını ise iptal eden ... Vergi Mahkemesinin ... gün ve E:...;
 K:... sayılı kararının davanın reddine ilişkin hüküm fıkrasının; murisin şirketteki hissesinin şahsi mal varlığıymış gibi değerlendirilmiş olmasının Vergi Usul Kanununa aykırı olduğu, çifte vergilendirmeye yol açtığı, 7338 sayılı Kanunun 10'uncu maddesinin (d) fıkrası gereğince değerlemenin hisse senetleri itibarıyla yapılması gerektiği ileri sürülerek bozulması istenilmektedir.
@@ -82,6 +90,8 @@ K:... sayılı kararının davanın reddine ilişkin hüküm fıkrasının; muri
 Açıklanan nedenle, temyiz isteminin kabulüne; mahkeme kararının temyize konu hüküm fıkrasının bozulmasına …
 
 ## Danıştay Vergi Dava Daireleri Kurulu 1998/240 E., 1999/76 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17397700)
 
 Kurumlar Vergisi Kanununun 7 nci maddesinin 16 ncı bendinde, fiilen de bu şartlara uymak koşuluyla anasözleşmelerinde; sermaye üzerinden kazanç dağıtılmaması, idare meclisi başkan ve üyelerine kazanç üzerinden payverilmemesi, ihtiyat akçelerinin ortaklara dağıtılmaması ve münhasıran ortaklarla iş görülmesine ilişkin hükümler bulunan kooperatifleri, kurumlar vergisinden muaf tutmuştur.
 
@@ -94,6 +104,8 @@ Temyiz başvurusu; üst kuruluşa üye olmaması sebebiyle kurumlar vergisi muaf
 
 ## Danıştay 4. D. 1997/5279 E., 1998/4153 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17457000)
+
 Öte yandan Kurumlar Vergisi Kanunu'nun 20 nci maddesinin ikinci fıkrasında ise "her mükellef vergiye tabi kazancının tamamı için bir beyanname verir.Ancak kooperatiflerin gelirlerinin Gelir Vergisi Kanunu'nun 94 üncü maddesine göre tevkifata tabi tutulan gayrimenkul kira gelirlerinden ibaret olması halinde, bu kira gelirleri için beyanname verilmez." denilmektedir.
 
 Anılan maddelerin birlikte incelenmesinden, kurumlar vergisi mükellefi olan kooperatiflerin gelirlerinin sadece Gelir Vergisi Kanunu'nun 94 üncü maddesine göre tevkifata tabi tutulan gayrimenkul kira gelirlerinden ibaret olması halinde, bu kooperatiflerin bu kira gelirleri için beyanname vermeyecekleri ve söz konusu tevkifatın mükellef kooperatiflerin nihai vergisi olarak kalacağı, beyanname vermek zorunda olan kooperatiflerin ise bu gelirlerini beyanlarına ekleyecekleri ve hesaplanan kurumlar vergisinden tevkif yoluyla kesilen vergiyi mahsup edecekleri anlaşılmaktadır.
@@ -103,6 +115,8 @@ Anılan maddelerin birlikte incelenmesinden, kurumlar vergisi mükellefi olan ko
 Bu nedenle, davanın reddine …
 
 ## Danıştay 9. D. 1997/5411 E., 1998/3244 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17625200)
 
 İstemin Özeti : Yükümlünün ortak olarak malik olduğu arazinin 1996 yılında kooperatife satıldığından bahisle satış değeri üzerinden ikmalen tarholunan 1992 ila 1996 yılları arsa vergisi ile 1994 yılı ek vergi ve tüm yıllar için hesaplanan gecikme faizine karşı açılan davayı;
 11.3.1983 tarih ve 17984 sayılı Resmi Gazetede yayımlanan 83/6122 sayılı Bakanlar Kurulu kararının 3/d maddesinde, arazilerin, beyanda bulunulması gereken yılı izleyen yılbaşından itibaren 5 yıl içinde herhangi bir şekilde ahara, devir devir temlik edilmeleri halinde arsa sayılarak geçmiş yıl vergilerinin 1319 sayılı Kanunun 20/2. maddesi nazara alınarak arsaya ait nisbet üzerinden tahsil edileceğinin hükme bağlandığı, olayda 1994 genel beyan döneminde arazi olarak beyan olunan ve arazi oranında vergisi ödenen hisseli taşınmazın 1996 yılında davacı tarafından kooperatife satıldığı ihtilafsız olduğundan anılan karar hükmü uyarınca 1996 yılından geriye doğru 5 yıllık süre için arsa vergisi oranı olan % 06 oranı üzerinden vergi ödenmesinin gerektiği bu durumda 1992 ila 1996 yılları için beyan edilen arazi vergisinin matrahı üzerinden arsa vergisi oranı uygulanmak suretiyle bulunacak meblağın üstünde kalan tarhiyatın terkini icabettiğinden satış bedelinin esas alınması dolayısıyla matrahın yükseltilmesi suretiyle tarhiyat yapılmasında isabet bulunmadığı öte yandan tadil edilen tarhiyata 213 sayılı Vergi Usul Kanununun 112. maddesi gereğince gecikme faizi uygulanacağı gerekçesiyle
@@ -122,6 +136,8 @@ Temyiz edilen … Vergi Mahkemesinin … tarih ve … sayılı kararında, 2577 
 
 ## Danıştay 11. D. 1997/2250 E., 1998/3097 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17474300)
+
 İstemin Özeti : Davacı kooperatifin 1993/Kasım döneminde ortaklarına teslim ettiği işyerleriyle ilgili olarak katma değer vergisi hesaplayıp beyan etmediği nedeniyle düzenlenen vergi inceleme raporuna dayanılarak adına kaçakçılık cezalı katma değer vergisi salınmıştır. .... Vergi Mahkemesi …
 
 …
@@ -134,6 +150,8 @@ Bu nedenle temyiz isteminin reddine, .... Vergi Mahkemesinin … gün ve E:..., 
 
 ## Danıştay 7. D. 1997/2620 E., 1998/2998 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17465100)
+
 İstemin Özeti : Davacının murisinden veraseten intikal eden kooperatif hisseleri için, kooperatife ödenen aidat toplamı esas alınarak takdir komisyonunca takdir edilen matrah üzerinden yapılan kusur cezalı veraset ve intikal vergisi tarhiyatının iptali istemiyle açılan davayı;
 7338 sayılı Veraset ve İntikal Vergisi Kanununun 1'inci maddesinde, Türkiye Cumhuriyeti tabiiyetinde bulunan şahıslara ait mallar ile Türkiye'de bulunan malların veraset tarikiyle veya herhangi bir suretle olursa olsun ivazsız bir tarzda bir şahıstan diğer şahsa intikalinin veraset ve intikal vergisine tabi olduğu, 10'uncu maddesinde, veraset ve intikal vergisinin matrahının, intikal eden malların Vergi Usul Kanununa göre bulunan değerleri olduğu, 213 sayılı Vergi Usul Kanununun 289'uncu maddesinde de, bu bölümde yazılı olmayan veyahut yazılı olup da kendi ölçüleriyle değerlenmesine imkan bulunmayan iktisadi kıymetlerden bina ve arazinin vergi değerleriyle, diğerlerinin, varsa borsa rayici, yoksa mukayyet değerleriyle, o da yoksa emsal bedeliyle değerleneceği hükümlerinin yer aldığı, olayda, 22.4.1994 tarihinde vefat eden muristen kanuni mirasçılarına veraseten intikal eden kooperatif hisselerinin karşılığı olarak, ölüm tarihine kadar muris tarafından 2.713.109.199.- lira ödendiğinin, takdir komisyonu tarafından, ödenen bu tutarın vergi matrahı olarak aynen takdir edildiğinin, varisler tarafından ise, kooperatif hissesi olarak emlak vergi değerinin beyan edildiğinin anlaşıldığı; bu
 duruma göre, özel bir durum gösteren olayda, veraset ve intikal vergisi tarhına esas matrah olarak kooperatife ödenmiş bulunan aidat toplamlarının beyan edilmesi gerekirken, ortada, intikal etmiş bir taşınmaz bulunmadığı halde, emlak vergisine esas değerinin beyan edilmesinde yasaya uyarlık görülmediği, bu itibarla, idarece tesis edilen işlemde isabetsizlik bulunmadığı gerekçesiyle reddeden .... Vergi Mahkemesinin ... günlü, E:...; K:...sayılı kararının; 213 sayılı Vergi Usul Kanununun 289'uncu maddesi belirtilerek, olayda, kendi ölçüleriyle değerlendirilmesine imkan bulunmayan iki adet iktisadi kıymet bulunduğu, bunlardan birinin gayrimenkul birinin ise kooperatif hissesi alacağı ve borçları olduğu, bunların ise, kanun gereği vergi değerleriyle değerlenmesi gerektiği, mahkemenin, murisin kooperatife olan borçlarını dikkate almadığı, öte yandan, kooperatifin bir anonim şirket statüsünde olması nedeniyle, şirket bilançosunun aktif ve pasifleriyle değerlenerek hisseye isabet eden meblağın bulunması gerektiği ileri sürülerek bozulması istenilmektedir.
@@ -143,6 +161,8 @@ duruma göre, özel bir durum gösteren olayda, veraset ve intikal vergisi tarh�
 Temyiz dilekçesinde ileri sürülen iddialar, mahkeme kararının bozulmasını sağlayacak durumda bulunmadığından, temyiz isteminin reddine; kararın onanmasına; hüküm altına alınan tutar üzerinden binde 4.8 oranında ve … liradan az olmamak üzere hesaplanacak nispi karar harcından …
 
 ## Danıştay 3. D. 1997/753 E., 1998/2841 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17455900)
 
 TASFİYE HALİNDEKİ KOOPERATİFİN ÜYELERİNE DAĞITTIĞI MEVDUAT FAİZLERİNEDENİYLE K.V.K.NUN 7/16.MADDESİNDEKİ MUAFİYET KOŞULLARINI KAYBETTİĞİNDEN SÖZ EDİLEMEYECEĞİ HK.
 
@@ -158,6 +178,8 @@ sayılıkararının; kazanç elde etme amacıyla kurulmayan davacı kooperatif s
 Dayandığı hukuki ve kanuni nedenlerle gerekçesi yukarıda açıklanan Vergi Mahkemesi kararı, aynı gerekçe ve nedenlerle Dairemizce deuygun görülmüş olup temyiz istemine ilişkin dilekçede ileri sürüleniddialar sözü geçen kararın bozulmasını sağlayacak durumda bulunmadığından temyiz isteminin reddine ve kararın onanmasına karar verildi.
 
 ## Danıştay 9. D. 1997/2790 E., 1998/2188 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17469800)
 
 İstemin Özeti : Yükümlü kooperatifin 1994 yılı katma değer vergisi beyannamelerini vermediği ileri sürülerek kesilen usulsüzlük cezasının terkini istemiyle açılan davayı;
 5422 sayılı Kanunun 7. maddesinin 16. bendinde, esas mukavelelerinde sermaye üzerinden kazanç dağıtılmaması, idare meclisi başkan ve üyelerine kazanç üzerinden hisse verilmemesi, ihtiytf akçelerinin ortaklara dağıtılmaması ve münhasıran ortaklar ile iş görülmesine dair hükümler bulunması şartı ile kooperatiflerin kurumlar vergisinden muaf tutulacağı, ancak esa mukavelelerde yukarıdaki şartlar mevcut olmakla beraber fiilen kayıt ve şartlara uymayan kooperatiflerin muafiyetten yararlanamayacaklarının hükme bağlandığı, davalı idarece, kooperatifin 1163 sayılı Kooperatifler Kanununun 93/4. maddesi gereğince bir üst kuruluşa üye olmaması nedeniyle yukarıda belirtilen muafiyetten yararlanamayacağı ileri sürülmekte ise de, kooperatifin muafiyet şartlarını ihlal ettiği yolunda yapılmış herhangi bir tespitin bulunmadığının sabit olması, kooperatiflerin üst kuruluşa girmemesi halinde muafiyet şartlarının ihlal edilmiş sayılacağı yolunda da yasanın yukarıya alınan ilgili maddesinde herhangi bir hükmün bulunmaması karşısında ileri sürülen iddia yerinde olmayıp, kurumlar vergisinden muaf olan ve vergiye tabi bir faaliyeti bulunmadığı sabit olan kooperatif adına kesilen usulsüzlük cezasında
@@ -176,6 +198,8 @@ sayılı kararının; üst kuruluşa üye olmamakla muafiyet şartlarını kaybe
 Temyiz edilen … Vergi Mahkemesinin … tarih ve … sayılı kararında, 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinin 1. fıkrasında sayılan bozma nedenlerinden hiçbirisinin bulunmadığı anlaşıldığından temyiz isteminin reddine, anılan Mahkeme kararının onanmasına 26.5.1998 tarihinde oybirliği ile karar verildi.
 
 ## Danıştay 3. D. 1997/1864 E., 1998/2149 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17609500)
 
 KOOPERATİFLERİN ORTAKLARINA DAĞITTIĞI RİSTURNLAR KAZANÇ VE KAR DAĞITIMI NİTELİĞİNDE OLDUĞUNDAN ORTAKLARCA GELİR VERGİSİ BEYANNAMELERİNDE BEYAN EDİLMESİNE GEREK OLMADIĞI HK.
 
@@ -196,6 +220,8 @@ sayılı kararının; inceleme raporuna dayanılarak salınan vergiler, fon pay�
 
 ## Danıştay 3. D. 1996/4819 E., 1998/586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17482300)
+
 İstemin Özeti :
 Davacı kooperatifçe ihtirazi kayıtla verilen ekonomik denge vergisi beyannamesi üzerine tahakkuk ettirilen ekonomik denge, damga vergileri ve gecikme faizi ile bu vergilere bağlı olarak kesilen kusur cezalarına karşı açılan davayı; dosyanın incelenmesinden, davacı kooperatifin işlemlerinin incelenmesi sonucunda düzenlenen basit inceleme raporunda davacı kooperatifin ana sözleşmesinin 19 ve 20.maddeleri hükümlerinin 1990 yılından itibaren Kooperatifler Kanununun 38.maddesinin 3.fıkrasına uygun olarak, mevcut karının %1'nin eğitim fonuna, %1'nin sosyal yardım fonuna, %10'unun Pankobirlik fonuna, %50'sinin yedek akçe olarak ayrılmasından sonra kalan kısmının %50'sinin risturn, %50'sinin ise ortakların sermaye payları üzerinden faiz olarak dağıtılabileceği şeklinde değiştirildiği, genel kurul kararıyla da davacı kurumun, 1990 yılı karının %19'unun ortakların sermaye payları üzerinden faiz olarak dağıtılmasına karar verildiğinin tesbit edilmesi nedeniyle Kurumlar Vergisi Kanununun 7.maddesinin 16.bendinde öngörülen sermaye üzerinden kazanç dağıtılmaması şartının ihlal edildiğinden bahisle davacı kooperatifin beyana davet edilmesi sebebiyle ihtirazi kayıtla verilen ekonomik denge vergisi
 beyannamesi üzerinden tahakkuk ettirilen vergiler ve gecikme zammı ile kesilen kusur cezalarının davaya konu edildiğinin anlaşıldığı, pancar üreticisi ortaklarının toprak hazırlığı, ekim işleri, pancar yetiştirilmesi, korunması ve bununla ilgili olarak her türlü gübre, tohum ve araç gereçlerin uygun koşullarda sağlanması ve dağıtılması amacıyla kurulan davacı kooperatifin bir ticari faaliyeti ve bu faaliyet sonucu elde edilen kazancı bulunmadığının çekişmesiz olması karşısında, 1163 sayılı Kooperatifler Kanununun 38.maddesi hükmüne uygun olarak hesaplanan faizlerin dağıtılmasına karar verilmesinin, sermaye üzerinden kazanç dağıtımı anlamına gelmediğinden davacı kooperatif adına tahakkuk ettirilen vergiler, gecikme faizi ile kesilen cezalarda hukuka uygunluk görülmediği, kaldı ki, Maliye Bakanlığınca yayımlanan ve yürürlükte bulunan 20 Seri Nolu Kurumlar Vergisi Genel Tebliğinde de Kooperatifler Kanununun 38.maddesi hükmüne uygun olarak ortaklara faiz dağıtılmasının kooperatifin muafiyetini ihlal edecek şekilde "sermaye üzerinden kazanç dağıtımı" mahiyetinde kabul edilmemesi gerektiğinin belirtildiği gerekçesiyle kabul ederek, dava konusu kusur cezalı vergiler ile gecikme faizini
@@ -214,6 +240,8 @@ sayılı kararının; davacı kooperatifin mevcut karının bir kısmının faiz
 Dayandığı hukuki ve kanuni nedenlerle gerekçesi yukarıda açıklanan Vergi Mahkemesi kararı, aynı gerekçe ve nedenlerle Dairemizce de uygun görülmüş olup temyiz istemine ilişkin dilekçede ileri sürülen iddialar sözü geçen kararın bozulmasını sağlayacak durumda bulunmadığından temyiz isteminin reddine ve kararın onanmasına 26.2.1998 gününde oybirliğiyle karar verildi.
 
 ## Danıştay 3. D. 1996/4204 E., 1998/496 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17482200)
 
 İstemin Özeti : Yükümlü kooperatif adına 1990 takvim yılı için re'sen salınan kurumlar vergisi ile kesilen kaçakçılık cezasına karşı açılan davayı; dosyanın incelenmesinden, yükümlü kooperatifin gayrimenkul alım-satımı yapmadığı, üyelerine sanayi sitesi kurmak amacıyla arsa alımında bulunduğu, ancak sanayi sitesi yapmak istediği arsa üzerine inşaat yapmak üzere ruhsat almak mümkün olmadığından sözü edilen arsayı satmak zorunda kaldığı ve 1967 yılında 5.315.526.- liraya alınan …
 

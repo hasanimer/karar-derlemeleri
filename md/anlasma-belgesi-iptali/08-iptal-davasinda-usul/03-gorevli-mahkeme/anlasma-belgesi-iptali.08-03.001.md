@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2024/13146 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091384800)
+
 Taraflar arasındaki ihtiyari arabuluculuk anlaşma belgesinin iptali talebi ile açılan davada yapılan yargılamada İstanbul Anadolu 26. Asliye Hukuk Mahkemesinin 10.01.2020 tarihli ve 2020/8 Esas, 2020/35 Karar sayılı kararı ile İstanbul Anadolu iş mahkemelerinin görevli olduğundan bahisle görevsizlik nedeniyle davanın usulden reddine karar verilmiştir.
 
 …
@@ -27,6 +29,8 @@ Taraflar arasındaki ihtiyari arabuluculuk anlaşma belgesinin iptali talebi ile
 Temyiz olunan Bölge Adliye Mahkemesi kararının usulden BOZULMASINA …
 
 ## Yargıtay 6. HD 2015/3123 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/151323800)
 
 Dava kira parasının tahsiline yönelik icra takibine yapılan itirazın iptali ve icra inkar tazminatı istemine ilişkindir.
 
@@ -79,6 +83,8 @@ Gerekçesi yukarıda açıklandığı üzere; 1-) Davacı vekilinin, istinaf kan
 
 ## Diyarbakır BAM 4. HD 2024/699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027429800)
+
 Davacı vekili dava dilekçesinde özetle:
 Müvekkili şirketin bir inşaat firması olup işini özen ve titizlikle sürdüren bir şirket olduğunu,.... tarihinde internet ortamında müvekkili hakkında yerli yersiz ithamlarda bulunulduğunu, haksız ve mesnetsiz içeriklerin söz konusu müvekkili şirketin ismini lekelediğini, müvekkilinin ticari itibarını zedelediğini, bu sebeple ağır mağduriyet yaşadığını, davalının ..... haber'in internet ortamında yayınlamış olduğu görüntüyü, .... tarihinde müvekkili hakkında hiçbir bulguya ve veriye dayanmaksızın, asılsız iddialar ile internet ortamında yayımlayarak, müvekkilinin onurunu zedeleyip, habercilik değer ve ilkeleriyle bağdaşmayacak şekilde müvekkilini zan altında bıraktığını, tüzel kişilerin de tıpkı gerçek kişiler gibi haklara sahip olduğunu, müvekkili şirketin kurulduğu günden itibaren binlerce insanla temas ettiğini ve herkesin müşteri memnuniyetini sağladığını, müvekkili şirketin kişilik haklarına alenen saldırı olduğunu, aynı zamanda ekonomik itibarın da tüzel kişinin şeref ve haysiyetinin bir görüntüsünün olduğunu, müvekkili şirketin ekonomik itibarının düşürülmek istendiğinin açık olduğunu, asılsız, gerçeğe aykırı haber yayımlamak suretiyle müvekkilinin kişilik hakkına saldırıda
 bulunan davalılardan, 5.000 TL manevi tazminatın haksız fiilin gerçekleştiği tarih olan ...tarihinden itibaren yasal faizi ile birlikte davalılardan tahsiline ve yargılama giderleri ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep ve dava etmiştir.
@@ -93,6 +99,8 @@ Davacı vekilinin istinaf başvurusunun açıklanan nedenlerle kabulü ile, ince
 
 ## İstanbul BAM 8. HD 2023/1486 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940977400)
+
 Asliye Ticaret Mahkemesi'nde 2022/ 784 Esasına kayıt edildiği, duruşma açılmaksızın, tensip zaptı ve ön inceleme tutanağı düzenlenmeksizin ve taraflara herhangi bir tebligat yapılmaksızın davacı yanın arabuluculuğa başvurmadan doğrudan dava açtığı gerekçesiyle davanın, dava şartı yokluğu nedeniyle usulden reddine karar verildiği anlaşılmıştır.Uyuşmazlık, arabuluculuk dava koşulunun eldeki davada gerçekleşip gerçekleşmediği noktasında toplanmaktadır.07.06.2012 tarih ve 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu ile bazı hukuki uyuşmazlıklar yönünden, bir yandan tarafların iradeleriyle kendi çözümlerini üretebilmeleri ve daha hızlı sonuç elde edilebilmeleri, öte yandan da mahkemelerin iş yükünün azaltılması amacıyla yine mahkemeler aracı kılınarak bazı tür hukuk uyuşmazlıklarında alternatif uyuşmazlık çözüm yöntemi olarak “Arabuluculuk” müessesesi benimsenmiştir.Hukuk uyuşmazlıklarının arabuluculuk yöntemi ile çözülmesi ihtiyari olmakla birlikte, 6325 sayılı kanunda 06.12.2018 tarihli ve 7155 sayılı kanun ile yapılan değişiklikle, mahkemelerin iş yükünün azaltılması için bazı tür uyuşmazlıklar için mahkemeye başvurmadan önce bir dava şartı olarak “zorunlu arabuluculuk”
 getirilmiştir. Bu bağlamda aynı kanun ile 6102 sayılı TTK’nın 5/A maddesi ile getirilen düzenlemede, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulması bir dava şartı olarak kabul edilmiştir.6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu’nun 18/A maddesine göre, ilgili kanunlarda arabulucuya başvurulmuş olmasının dava şartı olarak kabul edilmiş olması durumunda, davacının arabuluculuk faaliyeti sonunda anlaşmaya varılmadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorunda olduğu, bu zorunluluğa uyulmaması halinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiyenin gönderilmesi gerektiği düzenlenmiştir.
 
@@ -105,6 +113,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1/Davacılar vekili tarafından yap�
 
 ## Kayseri BAM 3. HD 2023/666 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877540900)
+
 Dava açılmadan önce arabulucuya hiç başvurulmamış olması dava şartı yokluğu sebebiyle davanın reddini gerektiren bir husus olup, arabulucuya başvurulmuş olmakla birlikte anlaşmaya varılamadığına ilişkin son tutanağın aslının veya arabulucu tarafından onaylanmış bir örneğinin mahkemece verilen kesin süre içerisinde sunulmamış olması ise davanın usulden reddi yaptırımına bağlanmıştır. Emsal nitelikteki Yargıtay 11.
 Hukuk Dairesi'nin 2022/4240 Esas, 2022/6367 Karar sayılı ilamında "...İş bu davada, yukarıdaki kanuni düzenlemeler doğrultusunda davacı tarafından verilen görevsizlik kararı kesinleşmeden arabulucuya başvurulduğu ve son tutanagın bir örneğinin görevli asliye ticaret mahkemesinde davanın açıldığı tarih olan 28.2.2022 tarihinden önce dosyaya sunulduğu anlaşılmakla, mahkemece dosyaya sunulu bu tutanağın ilk dava açılmasından önce sunulması gerekçesi ile davanın dava şartı yokluğundan reddine dair verilen karar usul veyasaya aykırı olup, hatalı değerlendirme ile yazılı şekilde hüküm tesisi isabetsiz olduğundan somut davaya ilişkin yerinde bulunan kanun yararına temyiz itirazlarının kabulü ile aşağıdaki şekilde karar vermek gerekmiştir." denmek suretiyle konuyu açıklık gerektirildiği yine Yargıtay 17. Hukuk Dairesi'nin 2020/3187 Esas, 2021/762 Karar sayılı ilamında benzer yönde olduğu görülmektedir.
 
@@ -115,6 +125,8 @@ Buna göre ilk derece mahkemesince; davacı tarafça asliye hukuk mahkemesine da
 1-)Davacının istinaf başvurusunun KABULÜ İLE; 6100 sayılı HMK'nın 353/1-a/6. maddesi gereğince Kayseri 2. Asliye Ticaret Mahkemesi'nin 13/01/2022 tarih ve 2021/616 Esas - 2022/20 Karar sayılı KARARININ KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2022/2272 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847501400)
 
 Dava açılmadan önce arabulucuya hiç başvurulmamış olması dava şartı yokluğu sebebiyle davanın reddini gerektiren bir husus olup, arabulucuya başvurulmuş olmakla birlikte anlaşmaya varılamadığına ilişkin son tutanağın aslının veya arabulucu tarafından onaylanmış bir örneğinin mahkemece verilen kesin süre içerisinde sunulmamış olması ise davanın usulden reddi yaptırımına bağlanmıştır. Somut olayda, dava ilk olarak 04/02/2020 tarihinde İstanbul 26. Asliye Hukuk Mahkemesi'nde açılmış, mahkemece 14/10/2020 tarih ve 2020/78 E. 2020/323 K. sayılı kararıyla ticaret mahkemesinin görevli olduğu gerekçesiyle görevsizlik kararı verilmiş, dava dosyasının 11/11/2020 tarihinde tevzi edildiği mahkemece yukarıdaki esasa kaydedilerek yargılamaya devam olunmuştur. Davacı vekilinin İstanbul 26. Asliye Hukuk Mahkemesinin 2020/78 E. sayılı dosyasına verdiği 24/03/2020 tarihli dilekçe ekinde sunduğu arabuluculuk son tutanağına göre dava dosyası henüz asliye ticaret mahkemesine gönderilmeden önce davacı vekili tarafından 25/02/2020 tarihinde arabulucuya başvurulduğu, tarafların anlaşamadığına dair son tutanağın ise 18/03/2020 tarihinde düzenlendiği anlaşılmıştır.
 Eldeki dosyada istisnai olarak görevsiz mahkeme aşamasında bu eksikliğin giderildiği ve görevli mahkeme olan asliye ticaret mahkemesinde davanın esasına girilmeden arabuluculuk işleminin tamamlandığı anlaşıldığından Mahkemece esasa girilerek karar verilmesi gerekirken dava şartı yokluğundan red kararı verilmesi doğru görülmemiştir.
@@ -146,6 +158,8 @@ Dava; limited şirket ortağının şirketle ilgili yaptığı harcamalardan di�
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2022/476 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739694200)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin, davacı şirkette 01/07/2006 tarihinden 28/02/2021 tarihine kadar filo müdürü ve 01/03/2011 tarihinden 28/07/2020 tarihine kadar genel müdür yardımcısı olarak görev aldığını, 28/07/2020 tarihinde emeklilik nedeniyle iş sözleşmesinin sona erdiğini, müvekkilinin davacı şirket emrinde ve bağımlı olarak çalıştığını, taraflar arasındaki ilişkinin iş ilişkisi olduğunu, uyuşmazlıkta İş Mahkemelerinin görevli olduğunu, taraflar arasında gerçekleştirilen arabuluculuk görüşmelerinde arabuluculuk konusuna ilişkin beyanda “taraflar arasında ticari uyuşmazlık olduğunun” belirtilmesi nedeniyle arabuluculuk tutanağının iptaline karar verilmesi gerektiğini, kabul anlamına gelmemek kaydıyla müvekkili tarafından düzenlenen 28/07/2020 tarihli anlaşmanın ve rekabet etme taahhüdünün geçersiz olduğunu, TBK’nın 444/2 maddesinde yer alan geçerlilik koşullarına yani emredici yasa hükümlerine aykırı olduğunu, davacı şirketin bir grup içi şirket olduğunu, faaliyetlerinin tamamına yakınını ... şirketinin talimatları doğrultusunda ... için gerçekleştirdiğini, TBK’nın 444/2 maddesi uyarınca rekabet sözleşmesinin geçerlilik koşullarından birinin de işverene
 ait bilgilerin işçi tarafından kullanılması, işverenin önemli bir zararına sebep olması koşulu olduğunu, herhangi bir zarar ihtimalinin rekabet yasağı sözleşmesinin yapılması için yeterli olmadığını, bu zararın önemli derecede bir zarar olması gerektiğini, davacı şirketin ...’ın ticari faaliyetleri ve ihtiyaçları doğrultusunda ...’ın ihtiyaç duyacağı gemileri satın almakta veya bu gemileri yaptırarak ...’a hizmet için kullanmakta olduğunu, esasen davacı şirketin tek müşterinin ... şirketi olduğunu, dolayısıyla davacı şirket ... şirketi ve ona bağlı iştiraklerine faaliyet göstermek üzere tahsis olunmuş olup, bu iştiraklerin müvekkili tarafından davacı şirketin elinden alınmasının mümkün olmadığını, davacı şirketin ham petrol harici tüm taşımalarını yurt içinde yaptığını, Türk bayraklı gemiler dışında yabancı bayraklı bir gemi ile yurt içinde taşıma yapılması mümkün olmadığından müvekkilinin teknik işletmesindeki tek kimyasal tanker gemisi ile neredeyse tamamen ... ve bağlı iş ortakları için yurt içi taşımacılık yapan davacı şirketi zarara uğratmasının beklenemeyeceğini, müvekkilinin, davacı şirkette sadece çalışmadığını, kendi mesleki bilgi ve tecrübesini de çalışmasına

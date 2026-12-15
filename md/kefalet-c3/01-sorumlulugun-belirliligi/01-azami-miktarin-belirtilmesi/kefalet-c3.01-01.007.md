@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2025/1665 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182226100)
+
 Dava, bayilik sözleşmesinden kaynaklanan cari hesap alacağı ile asgari alım taahhüdüne uyulmamasından kaynaklanan cezai şart alacağının tahsili istemine ilişkindir.
 
 …
@@ -38,6 +40,8 @@ HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin ve davalılar vekillerin
 
 ## İstanbul BAM 13. HD 2025/1576 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170377800)
+
 A.Ş. ile 150.000,00 TL ve 300.000,00 TL limitli Genel Kredi Sözleşmesi imzaladığı, Kefiller ... ... ve ...'in müteselsil kefil sıfatı ile, sözleşme limitleri ile sınırlı olmak üzere sözleşmeleri imzaladıkları, 6098 Sayılı BK'nın 583 ve 584'ncü maddeleri açısından yapılan değerlendirmede, kefaletlerin geçerli olduğunun anlaşıldığı,Borcun ödenmemesi üzerine; 26.04.2018 Tarihinde Banka'nın 24.04.2018 tarihinde hesabı kat ettiğini belirterek T.C. Beyoğlu 47. Noterliği vasıtası ile ...
 Yevmiye Numaralı ihtarnameyi keşide ettiği, ödeme için 1 gün süre verdiği, 28.04.2018 tarihinde ihtarnamenin kefillere tebliğ edildiği, asıl borçluya keşide edilen ihtarnamenin ise adreste tanınmıyor ibaresi ile iade edildiği, ancak asıl borçlu müşteri'nin (Orta Asya ...) adresinin sözleşmede okunamadığı, 14.07.2017 tarihli Türkiye Ticaret Sicili Gazetesi'nde belirtilen adrese keşide edildiğinin görüldüğü, bu nedenle ihtarnamenin 30.04.2018 tarihinde tebliğ edilmiş sayılması gerektiği, 30.04.2018 tarihinde kefiller açısından sürenin dolduğu (29.04.2018 tarihinin hafta sonu tatili olması nedeniyle), ancak ödeme yapılmadığı, gün sonundan itibaren kefiller açısından temerrüdün oluştuğu kanaatine varıldığı, asıl borçlu açısından ise sürenin 02.05.2018 tarihinde (01.05.2018 tarihinin resmi tatil olması nedeniyle) dolduğu, ancak ödeme yapılmadığı, 06.05.2019 tarihinde davacının İstanbul Anadolu 9.İcra Dairesi'nin ... numaralı icra dosyasında;
 142.447,42 TL alacak için, tahsilde tekerrür olmamak kaydıyla takip yapıldığı anlaşılmıştır.Uyuşmazlık konusunda bankacı bilirkişiden rapor aldırılmıştır.Bankacı bilirkişice, davacı bankanın 6 adet kredi kullandırdığı, kullandırılan krediler ile ilgili hesap kat tarihi itibarı ile 99.730,00 TL kredi anapara alacağının bulunduğu, bu alacak tutarına faiz ve BSMV ilavesi ile hesap kat tarihi itibarı ile asıl alacak tutarının 100.937,01 TL olduğu, asıl borçlu, gerekse kefillerin her ikisine yapılan ihtarın tebliğ tarihlerinin farklı oluşu nedeniyle;
@@ -53,6 +57,8 @@ TBK'nın 584 üncü maddesi gereğince, eşlerden biri mahkemece verilmiş bir a
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KABULÜ ile; İSTANBUL ANADOLU 6. ASLİYE TİCARET MAHKEMESİ'nin 07/10/2021 tarih ve 2020/343 Esas - 2021/1047 Karar sayılı kararının HMK'nın 297, 353/1-a6 maddeleri uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2025/1298 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190174800)
 
 Davacı vekili dava dilekçesinde özetle; müvekkil banka ile davalı ... Dış Ticaret ve İnş. A.Ş. arasında imzalanan genel kredi sözleşmelerine istinaden adı geçen firmaya kullandırılan kredilerin çekilen ihtarnameye rağmen ödenmemesi üzerine, asıl borçlu şirket ve sözleşmede kefaleti olan davalılar hakkında Ankara 11.
 
@@ -76,6 +82,8 @@ Buna göre eşin kefalet akdine vereceği rızada kefalet akdi gibi yazılı olm
 
 ## Ankara BAM 3. HD 2025/1184 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150682500)
+
 Davacı ... Bankası A.Ş. vekili 01/03/2024 tarihli dava dilekçesiyle; müvekkil banka ile davalı ... Enerji ve Pazarlama Ticaret Limited Şirketi arasında imzalanan 13/05/2022 tarihli Şirket Kredi Kartı Üyelik Sözleşmesi ve 12/05/2022 tarihli Çek Hesabı Açılış Sözleşmesi kapsamında davalı şirkete kredi kartı tahsis edildiğini ve çek hesabı açıldığını, bunun yanı sıra davalı ...
 
 …
@@ -92,6 +100,8 @@ Bu durumda, eldeki davada Ankara Banka Alacakları İcra Müdürlüğü'nün 202
 E.DEĞER: 115.550,68 TL (Müteselsil Kefil ... kredi kartı için 100.000,00 TL azami tutara kadar müteselsil kefildir." açıklamasına yer verildiği dikkate alındığında, davalı ... yönünden sadece kefil olduğu Şirket Kredi Kartı Üyelik Sözleşmesi doğrultusunda icra takibinde bulunulduğu ve bu kapsamda ismi geçen davalı kefil yönünden sadece kefillik sözleşmesinde yer alan tutar için itirazın iptali talepli davanın açıldığı anlaşılmaktadır. Kaldı ki, tarafların iddia ve savunmalarının araştırılması bakımından alınan 22/08/2024 tarihli bilirkişi raporu ile "davalı ...'in sözleşmelerden sadece Şirket Kredi Kartı Üyelik Sözleşmesi'nde 100.000,00 TL kefalet limiti ile müteselsil kefil sıfatıyla imzasının yer aldığı, dolayısıyla davacı bankanın, davalı kefilden takip tarihi (30.11.2023) itibariyle talep edebileceği alacak tutarının 64.459,04 TL asıl alacak, 8.679,94 TL işlemiş faiz, 131,54 TL BSMV olmak üzere toplam 73.270,52 TL olduğu," yönünde açıklamaya yer verildiği görülmektedir. Dolayısıyla somut olayda davalı kefil ... hakkında reddedilen bir tutarın söz konusu olmadığı açıktır.
 
 ## Adana BAM 9. HD 2025/1166 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152345200)
 
 Davalı vekili cevap dilekçesinde özetle; Davanın yasal süresi içerisinde açılmadığını, davacıların açtığı .... İcra Hukuk Mahkemesinin ... esas ... karar sayılı dosyasının halen derdest olduğunu, davacılar tarafından açılan davanın mahkemece reddedildiğini ve davacılar tarafından istinaf edildiğini, davacılar aleyhine ....
 
@@ -120,6 +130,8 @@ Davacılar vekili ve asli müdahil T. ... Bankası A.Ş. vekilinin İlk Derece M
 
 ## İstanbul BAM 12. HD 2025/950 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160206800)
+
 Sözleşmedeki alım kotası tüm sözleşme süresini kapsayacak şekilde kararlaştırılmış olup, davalı-birleşen davada davacı ...'nın kota dolmamış olmasına çekince koymaksızın rağmen ürün vermeye devam etmesinin, müşteride cezai şartın uygulanmayacağı yönünde haklı güven oluşturduğu kabul edilemez. Asıl ve birleşen davada, sözleşmede yer alan cezai şart hükmünün geçersiz olduğu ileri sürülmüştür. Kural olarak genel işlem koşulları içeren sözleşme yapılması, yasal sınırlar içinde hukuken mümkündür. Bunun dışında sözleşmenin tarafları tacir olup, sözleşme hükümleri kolayca anlaşılabilecek niteliktedir. Sözleşmede kararlaştırılan cezai şart da dürüstlük kuralına aykırı bir düzenleme sayılamayacağından, haksız işlem şartı olarak kabul edilemeyecektir. Bu nedenle sözleşmede yer alan cezai şart hükmü geçerlidir. Buna göre müşterinin sözleşmede öngörülen satış kotalarını dolduramaması cezai şart sebebi olarak belirlenmiş olup, somut olayda da müşteri şirketin satış kotasını dolduramamış olması nedeniyle cezai şart talep koşulları oluşmuştur.
 Sözleşmenin imzalandığı tarihte yürürlükte olan 818 sayılı BK'nın 484. maddesi uyarınca, kefalet sözleşmesinin geçerli olması için yazılı şekilde yapılması ve kefilin sorumlu olduğu kefalet limiti olarak, belirli bir miktarın gösterilmesi gereklidir. Müteselsil kefil, asıl borçlunun borcundan (asıl borçlunun temerrütü dahil) kefalet limiti ve kendi temerrütlerinin hukuki sonuçları ile sorumludur. Somut olayda kefalet sözleşmesi yazılı olarak düzenlenmiş olup, kefalet limitinin de cezai şart miktarı olarak gösterildiği anlaşılmakla, kefalet sözleşmesi geçerli olup, dava konusu cezai şart alacağından asıl davada davacı kefil de asıl borçlu şirket ile birlikte müteselsilen sorumludur. Sözleşmede 70.000-USD cezai şart kararlaştırılmış olup, işbu dava konusu icra takibinde kısmi olarak 20.000-USD karşılığı 71.448-TL cezai şart talep edilmiştir. Taraflar cezanın miktarını tayin etmekte serbest iseler de, TBK'nın 182. maddesi hükmüne göre hakim, fahiş gördüğü cezaları re'sen tenkis etmekle yükümlüdür.
 
@@ -128,6 +140,8 @@ Sözleşmenin imzalandığı tarihte yürürlükte olan 818 sayılı BK'nın 484
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı/birleşen davada davacı vekilinin istinaf başvurusunun kabulüne; İstanbul Anadolu 4. Asliye Ticaret Mahkemesi'nin 28/06/2022 Tarih 2017/1203 Esas - 2022/529 Karar sayılı asıl ve birleşen davaya yönelik kararın HMK.'nın 353(1)b-2 gereği KALDIRILMASINA; "Asıl davanın kısmen kabulüne …
 
 ## İstanbul BAM 14. HD 2025/782 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158663600)
 
 AŞ lehine diğerlerinin müşterek ve müteselsil kefaleti ile genel kredi ve teminat sözleşmesine istinaden açılmış bulunan ticari kredi nedeniyle 24.12.2016 vd vadeli taksitlerin vadesinde ödenmediği, tüm borcun muaccel hale geldiği, 31.03.2017 tarih itibariyle 130.524,46 TL alacağın bulunduğu, kredi borçlu şirketinin sözleşme gereğince hesap özetinde belirtilen borçlusuna çek karneleri verildiği, 12.01.2017 tarihinde toplam 1.290,00 TL tutarın çek hamillerine ödendiği belirtilerek ticari kredi nedeniyle 130.524,46 TL, çek karnesinden dolayı 1.378,75 TL ile diğer alacaklar olmak üzere toplam 132.082,88 TL alacağın ve 29 adet çek yaprağının garanti edilen toplam 40.050,00 TL depo bedelinin depo edilmesinin belirtildiği, davacı banka tarafından davalılar hakkında ... sayılı dosyasında 52.612,86 TL asıl alacak ve ferileri olmak üzere toplam 60.773,76 TL alacağın tahsili amacı ile 12.07.2017 tarihinde ilamsız icra takibi başlatıldığı, takip talebinde ayrıca halen iade edilemeyen 8 adet çekin garanti tutarları toplamı 10.440,00 TL'nin nakdi teminat olarak depo edilmesi gerektiği belirtilerek tahsilde tekerrür olmamak kaydı ile takip öncesinde yapılan 79.470,02 TL tahsilatın borçtan
 düşüldüğü belirtilerek takip başlatıldığı, davalıların birlikte vermiş olduğu dilekçe ile borca ve ferilerine itiraz ettikleri, davacının ise İİK 67.maddesi gereğince harca esas değer 58.201,84 TL üzerinden iş bu itirazın iptali davasını açmış olduğu, dava dilekçesinde asıl kredi borçlusu ve kefil yönünden ayrı ayrı alacak miktarlarının gösterilmiş olduğu, dava dilekçesinde takip konusu alacağa esas genel kredi sözleşmesinin 1.000.000,00 TL limitli 05.02.2016 tarihli genel kredi sözleşmesi olduğunun açıkça belirtilmiş olduğu anlaşılmıştır.Tarafların delillerini dosyaya ibrazı ve ilgili delillerin dosya içerisine celbi sonrasında bilirkişi incelemeleri gerçekleştirilmiştir.10.12.2018 tarihli bilirkişi raporunda; davacı banka ile davalı şirket arasında 05.02.2016 tarihli 1.000.000,00 TL limitli genel kredi ve teminat sözleşmesinin imzalandığı, diğer davalı ...'ün sözleşmeyi 1.000.000.00,TL'lik kefalet limiti ile sözleşmeyi imzaladığı ayrıca banka ile başkaca sözleşme ve kefaletlerinde imzalanmış olduğu, dava dışı ...'in ve...Ltd Şirketininde başkaca sözleşmelerde kefil olarak yer aldıkları, kat ihtarının kefile 05.04.2017 tarihinde tebliğ edildiğinden 07.04.2017 tarihinde temerrüte
@@ -142,6 +156,8 @@ Ltd Şirketininde bulunduğu, söz konusu şirketinde incelenmesi gerektiği, ta
 HÜKÜM:Yukarıda açıklanan gerekçelerle;Davalı ... vekilinin istinaf başvurusunun HMK'nın 353/1.b.2 maddesi uyarınca kısmen kabulü ile ilk derece mahkemesinin istinafa konu kararın düzeltilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 14. HD 2025/773 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146485400)
 
 Noterliğinde düzenlenen 31.12.2019 tarihli kat ihtarnamesinin hazırlandığı, söz konusu ihtarnamede sözleşmeler uyarınca taksitli ticari kredi, gayri nakdi çek kredilerine konu borçların 29.12.2019 tarihi itibariyle kat edilerek muaccel hale geldiği, toplam 75.906,64 TL 'den oluşan borcun ihtarnamenin tebliğinden itibaren 7 gün içerisinde ödenmesi ayrıca çek yasal yükümlülük tutarı olan 10.150,00 TL'nin 7 gün içerisinde depo edilmesinin talep edildiği, talebin yerine getirilmemesi üzerine davacı banka tarafından davalılar hakkında ...sayılı dosyasında 29.01.2020 tarihinde ayrı ayrı iki adet taksitli ticari kredi için 26.981,17 TL asıl alacak ile yine 42.544,15 TL asıl alacak olmak üzere ferileri ile birlikte toplam 28.138,63 TL ile 44.380,74 TL alacağın tahsili amacı ile icra takibine bulunduğu, takip öncesinde 27.01.2020 tarihinde alacak tutarı 72.036,20 TL yönünden İstanbul 5. Asliye Ticaret Mahkemesinin 2020/71 Değişik İş sayılı dosyasında ihtiyati haciz kararının verilmiş olduğu, davalıların icra takibine karşı itiraz ettikleri, borca itirazlarında borca ve ferilerine yönelik itirazda bulundukları, davacı banka tarafından davalılardan ...
 Ltd Şirketi hakkında 31.01.2020 tarihinde ise ...sayılı dosyasında 2.030,00 TL asıl alacak ve ferileri toplamı 2.081,16 TL alacağın tahsili amacı ile ilamsız icra takibi başlattığı, takip konusunun çek kredisine ilişkin olduğu, davalı şirket tarafından icra takibine karşı itiraz edildiği, davalı bankanın ise arabuluculuk başvurusu sonrasında İİK'nın 67. maddesi gereğince bir yıllık hak düşürücü süre içerisinde iş bu itirazın iptali davasını açmış olduğu anlaşılmıştır. Tarafların delillerinin dosya ibrazı ile birlikte bilirkişi alınmıştır.31.08.2021 tarihli bilirkişi raporunda; dosya içerisine fotokopisi sunulan genel nakdi ve gayri nakdi kredi sözleşmesinin incelenmesinde davacı bankanın ...

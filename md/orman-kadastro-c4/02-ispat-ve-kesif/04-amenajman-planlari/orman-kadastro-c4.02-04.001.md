@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/470 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163866600)
+
 Davacı vekili dava dilekçesinde; tapuda fındık bahçesi vasfıyla davalı adına kayıtlı bulunan Düzce ili Akçakoca ilçesi Kurugöl Köyü 107 ada 8 parsel sayılı taşınmazın kesinleşmiş orman sınırları dışında kalmasına rağmen evveliyatı itibarıyla orman sayılan yerlerden olduğunu, eski tarihli memleket haritasında orman olarak gözüktüğünü, zilyetlik ile kazanılmasının mümkün olmadığını ileri sürerek dava konusu taşınmazın tapu kaydının iptali ile orman vasfıyla Hazine adına tesciline karar verilmesini istemiştir.
 
 …
@@ -36,6 +38,8 @@ Direnme yolu ile Hukuk Genel Kurulu önüne gelen uyuşmazlık; Hazine tarafınd
 Davacı Hazine vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Kanun’un 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2024/570 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103894900)
 
 Davacı asıl dava dilekçesinde; Bursa ili, Gemlik ilçesi, Cihatlı köyü Düzbağlar mevkiinde bulunan kuzeyi ... adına kayıtlı 369 No.lu kadastro parseli, güneyi kadastro harici çalılık, doğusu kısmen ... zeytinliği ve kısmen 1491 No.lu kadastro parseli, batısı kadastro harici çalılık ile çevrili yaklaşık 4780 m2 yüzölçümlü zeytinlik vasfındaki taşınmazı otuz yılı aşkın süredir ıslah ederek zeytin ağaçları diktiğini ve bu süre boyunca davasız ve aralıksız olarak zeytinliğin bakımının tarafından yapıldığını ileri sürerek sınırları belirtilen taşınmazın adına kayıt ve tesciline karar verilmesini talep etmiştir.
 
@@ -59,6 +63,8 @@ Yukarıda (§23-44)’te belirtilen nedenlerle davalı ... vekili ile Maliye Haz
 
 ## Yargıtay HGK 2023/1059 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964757400)
+
 Davacı vekili; Muğla ili, ... ilçesi, ... Köyünde bulunan 232 ada 1 parsel sayılı taşınmazın orman içi açıklık, taşlık, kayalık vasfında olduğunu, bu nedenle dava konusu taşınmazın zilyetlikle kazanılmasının mümkün olmadığını, buna rağmen hatalı şekilde davalılar adına kadastro tespit işleminin yapıldığını, dolayısıyla davalılar adına yapılan tespitin iptalinin gerektiğini ileri sürerek kadastro tespit tutanağındaki davalılar adına yapılan tespitin iptali ile taşınmazın hazine adına tespit ve tesciline karar verilmesini talep etmiştir.
 
 …
@@ -81,6 +87,8 @@ Davacı vekili ile asli müdahil vekilinin temyiz itirazlarının kabulüyle dir
 
 ## Yargıtay HGK 2020/89 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579533700)
+
 O hâlde Mahkemece, en eski tarihli memleket haritası, hava fotoğrafları ve varsa amenajman planı ve çekişmeli taşınmazın komşu köylerle kenarlaştırılmış geniş paftası ilgili yerlerden getirtilip, önceki bilirkişiler dışında bu konuda uzman serbest orman mühendisleri arasından seçilecek bir orman yüksek mühendisi ve bir fen elemanı aracılığıyla yeniden yapılacak inceleme ve keşifte, çekişmeli taşınmaz ile birlikte çevre araziye de uygulanmak suretiyle taşınmazın öncesinin bu belgelerde ne şekilde nitelendirildiği belirlenmeli, 3116, 4785 ve 5658 sayılı Kanunlar karşısındaki durumu saptanmalı, tapu ve zilyetlikle ormandan toprak kazanma olanağı sağlayan 3402 sayılı Kanun’un 45. maddesinin ilgili fıkraları, Anayasa Mahkemesinin 01.06.1988 tarihli ve 31/13 E.K.;
 14.03.1989 tarihli ve 35/13 E.K. ve 13.06.1989 tarihli ve 7/25 E.K. sayılı kararları ile iptal edilmiş ve kalan fıkraları da 03.03.2005 tarihinde yürürlüğe giren 5304 sayılı Kanun’un 14. maddesi ile yürürlükten kaldırılmış olduğundan, bu yollarla ormandan yer kazanılamayacağı, öncesi orman olan bir yerin üzerindeki orman bitki örtüsü yok edilmiş olsa dahi, salt orman toprağının orman sayılan yer olduğu düşünülmeli, toprak yapısı, bitki örtüsü ve çevresi incelenmeli, kesinleşmiş orman kadastrosu bulunmadığından, yukarıda değinilen diğer belgeler fen ve uzman orman bilirkişiler eliyle yerine uygulattırılıp; orijinal-renkli (renkli fotokopi) memleket haritasının ölçeği kadastro paftası ölçeğine, yine kadastro paftası ölçeği de memleket haritası ölçeğine çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de içine alacak şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmazın konumunu çevre parsellerle birlikte haritalar üzerinde gösterecekleri yalnız büro incelemesine değil, uygulamaya ve araştırmaya dayalı, bilirkişilerin onayını taşıyan krokili bilimsel verileri bulunan yeterli rapor alınması gereklidir.
 
@@ -90,6 +98,8 @@ Davalılar Orman İdaresi vekili ve Hazine temsilcisi temyiz itirazlarının kab
 
 ## Yargıtay HGK 2008/194 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76643800)
+
 Kesinleşmiş orman kadastrosuna ilişkin tutanaklar ve harita ile eski tarihli memleket haritası hava fotoğrafı ve amenajman planının uygulanmasına dayalı araştırma, inceleme ve keşif sonucu düzenlenen orman mühendisi bilirkişi ve ziraat uzmanı bilirkişi raporları, yerel bilirkişi ve tanık beyanları ile çekişmeli parselin öncesinin zeytinlik olarak nitelendirildiği, eğimin % 8 olduğu, taşınmazın (A) ve (B) ile gösterilen bölümlerinin taşlık ve kayalık olduğu toprak işlemesinin yapılmadığı, (b, b1, b2, b3) bölümlerinden oluşan ve (C) ile gösterilen bölümünde ise, 30 yaşlarında dağınık (düzenli olmayan) mahsuldar zeytinler bulunduğu, taşınmazın kesinleşen orman kadastrosunda orman sınırları dışında bırakıldığı, zeytin parselasyonunda 119 ve 120 sayılı zeytin parseli olarak belirlendiği, S..., N.. ve İ.. H.. tarafından davalıların murisi İ..E..satıldığı, davalılar tarafından zeytinlik olarak kullanıldığının belirlendiği gerekçesiyle (A) ve (B) ile gösterilen bölümlere ilişkin davanın kabulüne, (C) ile gösterilen bölüme ilişkin davanın ise reddine karar verilmiştir.
 
 …
@@ -97,6 +107,8 @@ Kesinleşmiş orman kadastrosuna ilişkin tutanaklar ve harita ile eski tarihli 
 SONUÇ:Davacı vekilinin temyiz itirazlarının kabulü ile,direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı H.U.M.K.nun 429. Maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2007/276 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16030700)
 
 …
 
@@ -129,6 +141,8 @@ kadastro tespit tarihi veya imar tarihinden hangisi daha eski tarihli ise bu tar
 
 ## Yargıtay 8. HD 2025/5605 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203117500)
+
 İlk Derece Mahkemesince bozma ilamına uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
 …
@@ -150,6 +164,8 @@ Temyiz itirazlarının kabulü ile İlk Derece Mahkemesi kararının BOZULMASINA
 
 ## Yargıtay 8. HD 2025/822 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163625300)
+
 Davalı Hazine vekili cevabında; 4721 sayılı Kanun'un 713 üncü maddesinde belirtilen olağanüstü kazandırıcı zamanaşımı koşullarının gerçekleşmediği kanaatinde olduklarını, davacı tarafın 20 yıldan fazla bir süre ile çekişmesiz ve fasılasız bir şekilde dava konusu edilen taşınmazlar üzerinde zilyet olması koşullarının birlikte gerçekleşmesi gerektiğini savunarak davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -168,6 +184,8 @@ Davalı Hazine vekili ve davalı ... vekilinin temyiz itirazlarının kabulü il
 
 ## Yargıtay 8. HD 2024/6178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101212400)
+
 Mahkemece, davanın kısmen kabulüne, teknik bilirkişiler ... ve ...'in 18.07.2011 tarihli rapor ve ek rapor eki krokide (B) işaretli 25491,28 metrekare, (C) işaretli 23469,92 metrekare, (A) işaretli alan içerisinde (E) ile gösterilen 4084,95 metrekare yüzölçümlü taşınmazın 1/6' şar pay oranı ile ... ve ... oğlu davacılar ..., ..., ..., ..., ..., ... adına tesciline, fazlaya ilişkin taleplerin reddine dair verilen kararın davacılar tarafından vekalet ücretine; davalılar Orman Yönetimi, Hazine, ... ve ...
 
 …
@@ -180,6 +198,8 @@ olduğu gözönünde bulundurularak, eğimin hangi alanda ne miktarda olduğu ve
 S O N U Ç : Yukarıda açıklanan sebeplerle; tarafların temyiz itirazlarının kabulüyle, temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Kanun'un Geçici 3 üncü maddesi yollaması ile 1086 sayılı Kanun'un 428 inci maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2024/5244 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100800300)
 
 İlk Derece Mahkemesi kararının, davacı vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, istinaf başvurusun esastan reddine karar verilmiştir.
 
@@ -197,6 +217,8 @@ aplikasyon sırasında orman sınırları içine alındığının anlaşılması
 Temyiz olunan istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının KALDIRILMASINA ve İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 8. HD 2024/4501 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063692700)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulü ve kısmen reddine karar verilmiştir.
 
@@ -219,6 +241,8 @@ Yukarıda (IV.C.3.2) no.lu bentte açıklanan nedenlerle davacı Hazine temsilci
 
 ## Yargıtay 8. HD 2024/4220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063196800)
+
 İlk Derece Mahkemesince yapılan yargılama sonunda, davanın kabulüne, fen bilirkişisinin 15.11.2021 havale tarihli raporunda (A) harfi ile gösterilen 32.152,24 m2, (B) harfi ile gösterilen 66.103,57 m2 yüzölçümündeki taşınmazların davacı Derviş ... adına kayıt ve tesciline karar verilmiş; hüküm, davalı İdaresi vekili tarafından temyiz edilmiştir.
 
 …
@@ -232,6 +256,8 @@ bilirkişinin katılımıyla yeniden keşif yapılmalı ve bu keşifte, orman s�
 SONUÇ: Yukarıda açıklanan nedenlerle; davalı ... İdaresi vekilinin temyiz itirazları yerinde görüldüğünden kabulü ile İlk Derece Mahkemesi hükmünün 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) Geçici 3 üncü maddesi yollamasıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 428 inci maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2024/3548 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064984800)
 
 İlk Derece Mahkemesince bozma ilamına uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne, kısmen reddine karar verilmiştir.
 

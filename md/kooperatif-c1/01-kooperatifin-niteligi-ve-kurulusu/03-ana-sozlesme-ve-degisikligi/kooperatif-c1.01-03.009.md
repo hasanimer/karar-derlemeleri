@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2024/379 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012051900)
+
 Dava, kooperatif üyeliğinden istifa eden davacının çıkma payı alacağının tahsili amacıyla başlatılan icra takibine karşı yapılan itirazın iptali istemine ilişkindir.
 
 …
@@ -58,6 +60,8 @@ Kooperatifler Kanunu'nun 53. maddesi ‘... yazılı kimseler kanuna, ana sözle
 
 ## Kayseri BAM 6. HD 2024/168 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985282700)
+
 Davalı vekili cevap dilekçesinde özetle;Arabuluculuk görüşmesi yapılmaksızın açılan iş bu davanın yasaya aykırı olduğunu, davacının dava açabilmesi için öncelikle arabuluculuk son tutanağının sunulması dava şartı olduğundan davacı tarafından açılan davanın dava şartı yokluğu nedeniyle reddine karar verilmesini talep ettiklerini, davacı tarafından 15.05.2022 tarihli genel kurulun 9.maddesi gereğince borçlu olmadığının tespitine karar verilmesi talep edilmiş olduğunu, davacının açmış olduğu iş bu davada hukuki yararı bulunmadığını, davacı davasını kooperatifler kanuna eklenen geçici 11. madde düzenlmesine dayandırmış olup, dava konusu genel kurul kararı 15.05.2022 de alınmış olmakla davaya dayanak yapılan yasa değişikliği ise 15.06.2022 tarihinde yürürlüğe girmiş olduğunu, her ne kadar davalı kooperatif tarafından 15.05.2022 tarihli genel kurulda üyelerden ödeme alınmasına karar verilmiş ise de bugüne değin ne davacıya ne de diğer kooperatif üyelerine genel kurul kararı gereğince ödeme yapılması için herhangi bir dava veya icra takibi yapılmadığını, kooperatifler kanunun geçici 11.maddesi ile madde de sayılan şartların gerçekleşmesi durumunda kooperatifçe yapılan borçlandırmaların
 hükümsüz olduğu emredici bir şekilde düzenlenmiş olduğunu, eğer madde de belirtilen şartların davalı kooperatif yönünden uygulanması imkanının yasal olarak varlığı mahkemece kabul edilirse emredici bir şekilde yapılan düzenleme gereğince davalı kooperatif zaten hiç bir şartta inşaat finansmanı adı altında davacıdan bir talepte bulunamayacağını, dolayısıyla yasanın emredici bir hükmünün mahkeme kararı ile tescil ettirilmeye çalışılmasında hiç bir hukuki yarar bulunmamakta olduğunu, davacı tarafından 15.05.2022 tarihli genel kurulda alınan 30.000,00 tl’ lik alacak dolayısı ile borçlu olunmadığının tespitine yönelik dava açılmış ise de, söz konusu genel kurul kararı incelendiğinde bu bedelin 2022 temmuz ayından başlamak üzere 12 eşit taksitte alınmasına karar verilmiş olduğunu, genel kurul kararı çerçevesinde dava tarihi itibari ile henüz 5 taksit karşılığı olan 12.500,00 tl muaccel halde olup muaccel halde bulunmayan 17.500,00 tl için dava açılmasında davacının dava tarihi itibari ile hukuki yararı bulunmamadığını, hukuki yarar şartının kendiliğinden oluşması veya mahkemenin vereceği süre ile davacı tarafından tamamlanması hmk gereği mümkün olmayıp henüz vadesi gelmeyen alacaklar
 için açılan davanın zamansız dava olması nedeniyle reddine karar verilmesini talep ettiklerini, zira menfi tespit davalarında davacının alacak veya borç durumu dava tarihine göre belirlenmekte olduğunu, Yargıtay İçtihatı Birleştirme Büyük Genel Kurulunun 18.02.2022 tarih ve 2019/5 esas, 2022/1 karar sayılı ilamı ile de muaccel olmayan (müeccel) alacak için açılmış bir davada mahkemece ifa zamanının henüz gelmediği gerekçesi ile davanın usulden reddine karar verilmesi gerektiği hususu açıklıkla belirtilmiş olduğunu, davalı kooperatifin unvanından anlaşılacağı üzere davalı kooperatif toplu konut kooperatifi olup konut imalatlarını etap etap yapmadığını, kooperatife kayıtlı üyelerden bir bütün halinde aidat alacakları tahsil edilerek toplanan aidatlar, kooperatif uhdesinde yapılmakta olan inşaatlara, herhangi bir bölge ada/parsel veya üyelik ayrımı yapılmaksızın kullanılmakta olduğunu, davalı kooperatifte kayıtlı olan üyeler de yine inşaat ayrımı veya imalat ayrımı yapılmaksızın toplu bir şekilde kayıtlı bulunmakta olduğunu, davalı kooperatifte ferdileşme işlemlerine esas kura çekim işlemleri de herhangi bir bölge, numaralandırma, isimlendirme veya inşaat ayrımı yapılmaksızın
@@ -77,6 +81,8 @@ KAYSERİ 2.ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 25/10/2023 tarih
 
 ## Kayseri BAM 6. HD 2024/15 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981351900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk derece mahkemesi tarafından yapılan yargılama sonucunda "...Somut olayda; Her ne kadar davacı tarafça davalı kooperatifin yönetim kurulu tarafından verilen 09/04/2021 tarihli ve 2021/21 nolu kararının davacı yönünden iptali istemi ile dava açılmış ise de, delillerin toplanması sonrasında, bilirkişi heyetinden raporlar aldırılmış, genel kurul toplantı tutanakları ve ihtarnameler incelenmiş, Davalı tarafça davacıya gönderilen 1. ve 2. ihtarnamelerin gönderim şeklinin KK ve ana sözleşmeye uygun olduğu, davacının kooperatif üyeliğinden çıkarılmasının Kooperatifler Kanunu'nun 16.
 
 …
@@ -89,6 +95,8 @@ Buna göre ilk derece mahkemesince, her ne kadar davacının ihracına dayanak y
 "1-Davacının davasının kabulü ile,davalı kooperatifin davacının davalı kooperatif üyeliğinden ihracına dair verdiği 09.04.2021 tarih ve 2021/21 karar sayılı yönetim kurulu kararının iptaline …
 
 ## İstanbul BAM 45. HD 2023/1754 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978222500)
 
 Mad sine aykırı olarak genel kurul kararı olmadan ve kooperatif üyesi bu şirketten 2.650.000.00,TL' yi tahsil etmeden bu şirkete satması, 2.650.000,00 TL bedelle tahsis edilmesine karar veriler 16 ad. Bağımsız bölümün 1.205.918,00 TL bedelle satın almış olması karşısında Koop. 1.205.918,00 TL zarara uğrattığı yönünde sonuç ve kanaate ulaşıldığı,Sonuç olarak; kök raporun 10,11,12 maddesinde de belirtildiği üzere, kök raporda belirtilen 1163 sayılı kanunun 42.
 
@@ -103,6 +111,8 @@ Yani kooperatif önceki dönem başkanın, kooperatife borç verdiği, kooperati
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacılar vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2023/1706 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966106000)
 
 Davalı ... vekili cevap dilekçesinde özetle; dava konusu ortalıktan çıkarma kararının esas ve şekil yönünden geçerli olduğunu, davacıların murisi ...'in 17/09/2010 tarihinde vefat ettiğini, kooperatif ana sözleşmesinin 16. maddesi gereği ölen ortağın mirasçılarının (davacıların ) 17/12/2010 tarihine kadar temsilci tayin edip bunu davalı müvekkili kooperatife bildirmelerinin gerektiğini ancak bunu yapmadıklarını, kooperatif ana sözleşmesinin yine aynı maddesine göre ortaklık hak ve borçlarının tasfiyesi gerektiğini, yasal mirasçılardan ... genel kurullarda kendisini temsil için verdiği yetki belgesini 15/01/2014 tarihli imzalı beyanı ile iptal ettiğini, bunun sonrasında da ortak bir temsilci yasal mirasçılarca gösterilmediğini, kooperatif ana sözleşmesinden doğan temsilci belirleme yükümlülüklerini yerine getirmeyen davacıların huzurda bulunan davada taraf ehliyetlerinin bulunmadığını, muris kooperatif ortağı ...'e varis olan davacıların iştirak halindeki mülkiyet hükümleri gereğince birlikte (yasal mirasçılar hep birlikte) hareket ederek huzurda bulunan davayı açmaları gerektiğini, dava dilekçesinde beyan edildiği şekilde kooperatifin faaliyet amacının dışına çıkmasının söz konusu
 olmadığını, Kooperatifler Kanunu ve ana sözleşmesi gereğince kooperatifin faaliyetine devam ettiğini, davacılara yönelik işlem yapıldığı iddiasının doğru olmadığını, Karşıyaka 1.
@@ -119,6 +129,8 @@ Dosya kapsamına, kararın dayandığı delillerle, yasaya uygun gerektirici ned
 Davalı ... vekilinin Karşıyaka Asliye Ticaret Mahkemesinin 05/02/2021 tarihli 2017/702 Esas ve 2021/52 Karar sayılı kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2023/1694 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978337100)
 
 Bilirkişisi ... tarafından düzenlenen 01.11.2019 tarihli heyet raporunda özetle; gündemin 3. maddesinde alınan kararın yönetim kurulu tarafından tespit edilen ve ortaklara bildirilen gündeme uygun olduğu, gündem maddesinde ve alınan kararda Kooperatifler Kanunu ile ana sözleşme hükümlerine ve iyi niyet esasına aykırı, butlanı gereken bir husus bulunmadığı, gündemin 4. maddesinde ise 2008 yılından beri meskun olan kooperatif sitesindeki 7 daireye ve bir işyerine ortak alınmasına karar verildiği, ancak tespit edilen gündemde ve alınan kararda yeni ortaklara kaydedilecek kişilere verilecek 7 dairenin blok, kat ,daire numarası ,tipi ve kişinin ödeyeceği para miktarının nasıl belirleneceği, nasıl tahsil edileceği, ne kadar olacağı konusunda açıklamaya yer verilmediği, genel kurulun görev ve yetkisi içinde bulunan bu konulardaki tespit ve takdirin yönetim kuruluna devrinin Kooperatifler Kanununun 42. ve ana sözleşmenin 23. maddesinde yer alan emredici hükme aykırı olduğu ve iptal edilebileceği görüş ve tespitinde bulunulmuştur.Mahkemece yapılan yargılama sonucunda davanın kısmen kabulüne (02.09.2018 tarihli olağanüstü genel kurulunun 3. maddesinin iptali talebinin reddine; aynı genel
 kurulun 4. maddesinde alınan kararların iptaline) dair karar verilmiş olup davalı vekili tarafından istinaf yasa yoluna başvurulmuştur.Öncelikle belirtilmesi gerekir ki, mahkemece yapılan yargılamada 05.06.2020 tarihinde tarafların yokluğunda duruşma açılmış ve Corona Virüs (Covid-19) olarak bilinen solunum yolu bulaşıcı hastalığı nedeni ile Dünya Sağlık Örgütü tarafından "Uluslararası Kamu Sağlığı Acil Durumu" ilan edilmiş olup Hakimler ve Savcılar Kurulu'nun yazısı ile HMK. m. 32/1 göz önünde bulundurularak duruşmanın ertelenmesine dair karar verildiği anlaşılmakla, davalı vekili tarafların katılmadığı duruşmada düşme kararı verilmesi yönündeki istinaf talebinin yerinde olmadığına karar verilmiştir. 1163 sayılı Kooperatifler Kanunu'nun 45/2. maddesi, "Genel kurul sözleşmede gösterilen şekil ve surette toplantıya çağrılır. Toplantı nisabı sözleşmede gösterilir.

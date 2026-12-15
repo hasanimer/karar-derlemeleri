@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2008/13533 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845326800)
+
 Davacı, davalıların avukatı olduğunu, davalıların ½ hisse ile malik oldukları 16 parsel sayılı taşınmaz üzerindeki 55 numaralı binanın kamulaştırılması sürecinde görev aldığını, uzlaşma komisyonunda taşınmaz için teklif edilen 225.000 YTL bedel üzerinden anlaşma sağlandığını, davalıların bu hizmeti nedeniyle avukatlık ücretini ödemediği gibi 22.3.2005 ve 25.3.2005 tarihli azilnamelerle haksız olarak azledildiğini bildirerek fazlaya ilişkin hakları saklı kalarak 6.100 YTL avukatlık ücreti ile 100 YTL masrafının azil tarihinden itibaren işleyecek yasa faizi ile tahsilini talep etmiştir. Bilahare bilirkişi raporu doğrultusunda davasını 22.700 YTL olarak ıslah etmiştir.
 
 Davalılar, dava açmak uzun bir süreç alacağından taşınmazın ... değerinin altında bir teklifi kabul etmek zorunda kaldıklarını, davacının uzlaşma komisyonunun teklif ettiği bedelin kabulü dışında bir hizmeti olmadığını bildirerek davanın reddini dilemişlerdir.
@@ -39,6 +41,8 @@ SONUÇ: Yukarıda 1.bentte açıklanan nedenle davacının tüm davalıların sa
 
 ## Yargıtay 14. HD 2008/3742 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845677800)
+
 Dava tapuda yanlış yazılan kimlik bilgilerinin düzeltilmesi istemine ilişkindir.
 
 Yargılama sonunda dava konusu parsellerden biri ile ilgili davanın reddedilmesi nedeniyle HUMK.nun 417. maddesi gereğince ve 4667 sayılı kanununun 81. maddesi ile değişik 1136 sayılı Avukatlık Kanunununun 168/son maddesi gereğince davada kendisini vekil ile temsil ettiği anlaşılan davalı taraf yararına hüküm verildiği tarihte yürürlükte olan Avukatlık Asgari Ücret Tarifesine göre vekalet ücretine hükmedilmesi gerekirken bu yönde bir karar verilmemesi doğru değildir. Hükmün bu nedenle bozulması gerekli ise de; bu husus yeniden yargılama yapılmasını gerektirmediğinden HUMK.nun 438/VII. maddesi uyarınca hükmün düzeltilerek onanması gerekmiştir.
@@ -46,6 +50,8 @@ Yargılama sonunda dava konusu parsellerden biri ile ilgili davanın reddedilmes
 SONUÇ:Yukarıda açıklanan nedenlerle davalı idare vekilinin temyiz itirazlarının kabulü ile hükmün 5. fıkrasından sonra 7. fıkra olarak "davanın reddedilen kısmı nedeniyle Avukatlık Asgari Ücret Tarifesi gereğince davalı yararına takdir olunan 450,00 YTL maktu vekalet ücretinin davacıdan alınarak davalıya verilmesine" cümlesinin eklenmesine hükmün DÜZELTİLMİŞ BU HALİ İLE ONANMASINA …
 
 ## Yargıtay 13. HD 2008/1752 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/833418500)
 
 Davacı, avukat olduğunu, iki ayrı ücret sözleşmesi ile davalı kooperatifin vekilliğini yürüttüğünü, davalının kendisini 16.9.2005 tarihli azilname ile haksiz olarak azlettiğini, takip ettiği davalar ile 2.1.2005 günlü hukuk danışmanlığı sözleşmesinden kaynaklanan yıllık hukuk müşavirliği ücretinin ödenmediğini belirterek 49.423,60 YTl.nın tahsilini istemiştir.
 
@@ -65,6 +71,8 @@ Taraflar arasında 2.1.2005 tarihinde düzenlenen Hukuk Danışmanlığı sözle
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle; davalının diğer temyiz itirazlarının reddine, (2), (3), (4) ve (5) bentler uyarınca temyiz olunan hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2007/3071 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841528300)
 
 Davacı, davalı kooperatif1e 11.1.2002 tarihli hukuki müşavirlik ve ücret sözleşmesi yapıldığını, kooperatif aleyhine açılan şufa davalarında Kooperatif Yönetim Kurulunun karar ve talimatı doğrultusunda davacı avukatları ile feragat anlaşması yapıp,vekalet ücreti masraf talep edilmemesi şeklinde ibralaşıldığını, davalıya sözleşme ve Avukatlık Asgari ücret tarifesi gereğince ücretinin ödenmesini bildirdiğini, ancak davalının ihtara rağmen ödemediğini ... sürerek sözleşme ve tarife gereği olan ücreti ile birlikte hasma tahmil edilen ücretleri toplamı 23 839 320 000 TL nin temerrüt tarihinden faizi ile tahsilini istemiştir.
 
@@ -105,6 +113,8 @@ vekalet ücret alacağı hesaplandığı, fakat toplam avukatlık ücreti ve fai
 
 ## İstanbul BAM 17. HD 2026/492 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202624500)
+
 Davalı vekili cevap dilekçesinde özetle; dava değeri düşük gösterildiğinden öncelikle eksik harç bedelinin ikmal ettirilmesi gerektiğini, davanın zamanaşımına uğradığını, itirazın iptalinin süresinde istenmediğini, davacı tarafça başlatılan icra takibinin İİK ve Yargıtay içtihatlarına aykırı olarak başlatıldığını, ödeme emrinde bulundurulması zorunlu unsurların eksik/yanlış olarak gösterildiğini, yargı yerinin caiz olup olmadığı, aynı konuda kesin hüküm bulunup bulunmadığı, davacının dava açmakta hukuki yararının bulunup bulunmadığı, kesin yetki kuralının bulunup bulunmadığı gibi hususlar, dava şartlarından olduğundan bu hususların da Mahkeme’ce resen araştırılması gerektiğini, arabuluculuk süreci tamamlamadan davanın açıldığını, davacı tarafın Büyükçekmece İcra Müdürlüğü...
 
 …
@@ -128,6 +138,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜNE, Bakırköy 1. Asliye Ticaret 
 
 ## İstanbul BAM 18. HD 2025/1762 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182922700)
+
 Davalı ...
 
 …
@@ -144,6 +156,8 @@ Ancak iş sahibi (müvekkil) anlaşmayı yaptığı avukattan sonra ikinci bir a
 sayılı 01.11.2012 tarihli ilamı ile “davalı yanın ıslah edilen miktarla ilgili olarak zamanaşımı definde bulunmasına rağmen; mahkemece bu konuda olumlu ya da olumsuz bir karar verilmemiş olması nedeniyle” bozulmuş, yargıtay bozma ilamı üzerine her iki taraf da karar düzeltme isteminde bulunmuş ise de; yargıtay 11 hukuk dairesinin 2013/1583 e, 2013/7709 k ve 19.04.2013 tarihli ilamı ile karar düzeltme istemleri reddedilmiş, bunun üzerine diyarbakır 2. asliye hukuk mahkemesi tarafından bozmaya uyularak verilen 2013/646 e., 2013/676 k. sayılı ve 03.10.2013 tarihli karar ile; ıslah talebine karşılık, davalının yasal süresi içinde zamanaşımı definde bulunduğu ve ıslah sureti ile arttırılmak istenen müddeabih açısından zamanaşımı süresinin dolduğu tespit edilerek, “davacı tarafça ıslah edilen taleple ilgili 1.891.190,53-tl tutarında açılan tazminat davası ile ilgili olarak bakiye alacağın ıslah tarihi itibariyle zaman aşımına uğradığı anlaşıldığından bu miktar yönünden açılan davanın reddine” karar verilmiş ve bahse konu yerel mahkeme kararı müvekkilin vekilliğini üstlenen davalı avukatlar tarafından temyiz edilmiş ise de söz konusu karar yargıtay 17. hukuk dairesi’nin 2013/21420 e.
 
 ## İstanbul BAM 13. HD 2025/1496 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179339500)
 
 Davacı vekili dava dilekçesinde özetle; davalı ... ...'nin davalı şirkete genel müdür atanmasının usulsüz olduğundan bahisle davalı ... ...'nin davalı şirket adına herhangi bir hukuki işlem yapmasının, imza atmasının, üçüncü kişilerle sözleşme akdetmesinin ve banka hesaplarından para çekmesinin ve herhangi bir konuda davalı şirketi temsil ve ilzamının ihtiyati tedbir yoluyla durdurulmasını, işbu hususun Türkiye Ticaret Sicil Gazetesinde ilanına karar verilmesini talep etmiştir.
 

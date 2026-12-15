@@ -47,6 +47,8 @@ ANKARA 2. ASLİYE TİCARET MAHKEMESİ'nin 15/03/2017 Tarih ve...Karar sayılı k
 
 ## İstanbul BAM 8. HD 2021/961 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661144600)
+
 Dava, trafik kazası sonucunda meydana gelen ölüm olayına dayanılarak açılmış maddi ve manevi tazminat isteğine ilişkindir.
 
 …
@@ -65,6 +67,8 @@ HÜKÜM: Gerekçe uyarınca; 1-Davacılar vekilinin istinaf başvurusunun yukar�
 
 ## İstanbul BAM 14. HD 2021/861 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670440700)
+
 Asıl ve birleşen davalar, davacı şirket yönetim kurulu başkanı ve yöneticisi olan davalının, şirketten aldığı avans ödemesi ile maaş ödemesi olarak aldığını savunduğu tutarlar nedeniyle şirketin zarara uğratıldığı iddiasına dayalı olarak, şirket zararının tahsili için başlatılan icra takiplerine vaki itirazların İİK'nın 67. maddesi uyarınca iptali istemine ilişkindir.İlk derece mahkemesince, yazılı gerekçeyle, asıl davanın kısmen kabulüne, birleşen davanın ise reddine karar verilmiş; bu karara karşı her iki taraf vekillerince, her iki davada kurulan hükümlere karşı, yasal süreler içinde istinaf kanun yoluna başvurulmuştur.İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, istinaf başvuru nedenleriyle ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır. Asıl ve Birleşen davada davacı vekilinin istinaf başvuru nedenlerinin incelenmesinde;HMK'nın 282. maddesi uyarınca, hakim, bilirkişinin oy ve görüşünü diğer deliller ile birlikte serbestçe değerlendirir.
 Buna göre bilirkişi raporu takdiri delil olup, mahkemece, bilirkişilerin tarafların sunduğu delillerle birlikte, davacı şirketin cari kayıtlarını, şirket içi yazışmalar ile havale dekontlarını değerlendirilerek sundukları bilirkişi raporundaki tespitler ışığında ve gerekçesi yazılarak hüküm kurulduğu anlaşılmakla, davacı vekilinin bilirkişi incelemesi ve alınan raporla ilgili olarak ileri sürdüğü istinaf nedenleri yerinde görülmemiştir. Dava tarihinde yürürlükte bulunan 6102 sayılı TTK’nın 394. maddesinde, yönetim kurulu üyelerine, tutarı esas sözleşme veya genel kurul kararıyla belirlenmiş olmak şartıyla, huzur hakkı, ücret, ikramiye, prim ve yıllık kârdan pay ödenebileceği hükme bağlanmıştır. Somut uyuşmazlıkta, Asıl ve birleşen davalar kapsamında davalının 30.11.2016 tarihine kadar davacı şirkette yönetim kurulu başkanı ve yönetim kurulu üyesi olarak görev yaptığı ihtilafsızdır. Davacı şirketin 25.06.2015 tarihli genel kurulunda alınan karar ile yönetim kurulu üyelerine aylık 2.500 USD huzur hakkı ödenmesine karar verilmiş, bunun dışında herhangi bir ücret yada maaş ödeme kararı alınmamıştır.
 
@@ -77,6 +81,8 @@ HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1. mad
 
 ## İstanbul BAM 13. HD 2021/807 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665833600)
+
 Davacı tarafından davalıya gönderilen Kadıköy ... Noterliğinin 10/04/2012 tarih ve ... yevmiye nolu ihtarname ile, Yetkili Servis Sözleşmesinin 19. Maddesi uyarınca sözleşmenin 30/04/2012 tarihinen geçerli olmak üzere feshedildiği belirtilmiştir.
 
 …
@@ -88,6 +94,8 @@ Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesind
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Asıl ve birleşen davada davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2021/695 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670718000)
 
 Satış A.Ş.'ne borç tahsis edilip edilmediği, sorumluluk derecesi ile TTK 174 ve 175. maddedeki yükümlülüklerin yerine getirilip getirilmediği araştırılmadan ... Satış A.Ş.'nin sorumlu olmadığına karar verilmesi doğru olmadığından, davacı vekilinin istinaf sebebi yerinde olmakla kabulüne karar verilmiştir.Davalılar vekili istinaf talebi yönünden;Taraflar arasındaki faktoring sözleşmesinin gerçek faktoring sözleşmesi olduğunun dosyaya sundukları bilimsel görüşler ile sabit olduğundan, mahkemenin teminat fonksiyonunun şarta bağlandığı ve şartın yerine gelmemesi üzerine gerçek olmayan faktoringe dönüşeceği ve davacının davalı tarafa rücu etmeme garantisini sadece belli bir süre yada koşul ile sınırlı olarak verdiği tespitini yaparak kabule karar vermesinin doğru olmadığına ilişkindir.Yerleşmiş Yargıtay uygulamaları ve bilimsel görüşlere göre, faktoring hizmetlerinin kredi riskini karşılama, tahsilat ve muhasebe, fonlardan avans, şeklinde olduğu, bu üç hizmetin bir arada olması durumunda "gerçek faktoring sözleşmesi" niteliğinde olduğu, gerçek faktoring sözleşmesindeki "garantinin şarta bağlanabileceği" yönündedir. Dosyaya HMK 293 madde kapsamında, davacı vekili tarafından Prf.
 Dr.... imzasını taşıyan 10/05/2017 tarihli uzman görüşü, yukarıda değinilen Yargıtay 19. H.D. Emekli başkanı Yargıtay onursal başkanı ... imzasını taşıyan 29/06/2018 tarihli uzman görüşü ve davalılar vekili tarafından sunulan Prf. Dr. ... imzasını taşıyan 27/03/2017 tarihli uzman görüşü ile Prf. Dr. Ad...kli imzasını taşıyan 19/03/2018 tarihli uzman görüşünün sunulduğu tespit edilmiştir. Prf. Dr. ... ve Yargıtay onursal başkanı Ş...'ın taraflar arasındaki sözleşmenin şarta bağlı faktoring sözleşmesi olduğu, Prf. Dr. ... ve Prf.
@@ -102,6 +110,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davalı ... Sanayi ve Ti
 
 ## İstanbul BAM 13. HD 2021/626 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/653066000)
+
 Davacının dosyaya ibraz ettiği poliçe aslında davacı sigortalının ve davalı ... şirketinin imzası bulunmamaktadır. Poliçenin Sigorta Sözleşmelerinde Bilgilendirmeye İlişkin Yönetmelik hükümlerine göre düzenlendiği konusunda sigortalı ve sigorta ettirenin imzalarını içeren bilgilendirme formu da ibraz edilmiş değildir.Bu durumda ispat külfeti kendisine düşen davalı ... şirketi, davacının imzasını içeren poliçe aslını veya poliçenin yönetmelik hükümlerine uygun düzenlendiğine ilişkin davalının imzasını içeren bilgilendirme formunu ibraz etmediği,bu durumda, poliçe muafiyetleri kapsamında davalı tarafça TTK. 1423. Maddeye göre aydınlatma yükümlülüğünün yerine getirildiği de ispatlanamamıştır.
 Davalı taraf poliçenin davacıya teslim ya da tebliğ edildiğini ispata yarar hiç bir delil ibraz etmediği tesbit edilmiş olup davalının aydınlatma yükümlülüğüne yönelik istinaf sebepleri yerinde görülmemiştir.Asıl dava davalısı Tarım Sigortaları Havuzu İşletmesi A.Ş. vekilinin bilirkişi raporları arasında çelişkinin giderilemediği, hükme esas alınan bilirkişi raporunun mevzuata aykırı ve denetime elverişsiz olduğu, bilirkişi raporuna itirazların giderilemediğine yönelik istinaf sebepleri incelendiğinde,HMK 282 maddesinde "Hakim bilirkişinin oy ve görüşünü diğer delillerle birlikte serbestçe değerlendirir, şeklinde yasal olarak düzenlenmiş olup, bilirkişi raporlarının hukuki değerlendirilmesi de mahkemeye aittir.Bilirkişi raporlarında bilirkişilerin görev alanı içindeki uzmanlık alanlarına ilişkin değerlendirme ve tespitlerinde aykırılık bulunmamaktadır. Uyuşmazlığın çözümünde teknik hususlar dışındaki hukuki konuların hakim tarafından değerlendirileceği de tartışmasızdır. Pasif husumette hukuki bir konudur.
 
@@ -110,6 +120,8 @@ Davalı taraf poliçenin davacıya teslim ya da tebliğ edildiğini ispata yarar
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalı ... A.Ş.'nin istinaf başvurusunun 6100 sayılı HMK' nun 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2021/579 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649622000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesi 06/03/2019 tarih ve 2018/48 Esas - 2019/212 Karar sayılı kararında; "...Somut olaya gelince, davacı şirket ortağı tarafından davalı şirketin 24/11/2017 tarihinde yapılan olağan genel kurul kararlarının iptali talep edilmiştir. Bilindiği üzere 6102 sayılı TTK'nın 446/(1)-a.maddesi gereğince toplantıda hazır bulunupda karara olumsuz oy veren ve muhalefetini tutanağa geçirten pay sahipleri iptal davası açabilecektir.
 
@@ -128,6 +140,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; Davacının istinaf başvurusunun KI
 
 ## İstanbul BAM 44. HD 2021/482 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/654371900)
+
 Yeminli Mali Müşavir sıfatını haiz olduğu, heyette hukukçu bilirkişi bulunmadığı, sektör bilirkişilerinin sektör ile arasında var olduğu iddia edilen, somut dava dosyalarının bildirilmediği tespit edildiğinden, sektör bilirkişisi adı altında sektörle davalı ve sadece leasingde uzun yıllar önce çalışmış, ancak muhasebesinden anlamayan, yetersiz kişilerle dosyanın çözülmeye çalışıldığı ve son bilirkişi heyetinde yer alan hukukçu bilirkişiye itirazlarının kabul edilmediğine ilişkin istinaf sebebinin yerinde olmadığı anlaşıldığından REDDİ'ne karar verilmiştir. 4- Mahkemece davalı tarafın itirazları nedeniyle 27.03.2017 tarihli 2. bilirkişi raporunda heyete eklenen bilirkişi ... dosyaya tek imzalı olarak rapor sunduğu tespit edilmiştir. Mahkemece önceki raporlar karar vermeye yeterli görülmemiş ve 3 kez heyet oluşturulmuştur. HMK 266 maddesi uyarınca, mahkemece; çözümü hukuk dışında özel veya teknik bilgiyi gerektiren hallerde, taraflardan birinin talebi üzerine veya kendiliğinden bilirkişi incelemesi yaptırabilir, hakimlik mesleğinin gerektirdiği genel ve hukuki bilgiyle çözümlenmesi mümkün olan konularda bilirkişiye başvurulamaz.
 Finansal kiralama sözleşmeleri özel bilgi gerektirdiğinden bilirkişi incelemesi yaptırılması zorunludur. Mahkemece oluşturulan ilk heyetteki bilirkişiler, ... S.M. Mali Müşavir, Temel Var Yeminli Mali Müşavir, Mehmet Bahtiyar Kocaeli Üniversitesi Ticaret Hukuku Ana Bilim Dalı Başkanı, tek kişi olarak rapor sunan ... Bankacı- Operasyon Yöneticisi, Atüerya Hesaplamalar Uzmanı, Muhasebe ve Denetim & Finans Uzmanı olup, son bilirkişi heyetindeki ... Emekli Banka Müdürü, Mali Uzman- Muhasebeci, İktisatçı- Ekonomist, ...'in Finans Uzmanı, ...
 
@@ -140,6 +154,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davacı vekili ile dav
 
 ## İstanbul BAM 14. HD 2021/432 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652290100)
+
 Sözleşmenin incelenmesinde; pay devredenlerin (satıcıların) ..., ..., ..., ... ve ...; hisse devir alanların (alıcıların) ise ... A.Ş., ..., ..., ... ve ... olduğu anlaşılmaktadır. Sözleşme uyarınca satıcılar tarafından alıcılara hisseleri devredilen şirketlerin ise ... A.Ş. , ... Limited Şirketi, ... Limited Şirketi ve ... Anonim Şirketi olduğu anlaşılmaktadır. Yani taraflar arasındaki sözleşmenin konusu, bu şirketlerin hisselerinin satıcılar tarafından alıcılara, bedeli karşılığında devredilmesidir. Sözleşmede devir bedelinin 30.000.000 USD olarak kararlaştırıldığı, bu bedelin 25.000.000 USD'lik kısmının ödenmiş olduğu konusunda uyuşmazlık yoktur. Uyuşmazlık, bakiye 5.000.000 USD'nin satıcılar tarafından talep edilip edilemeyeceği noktasındadır. İlk derece mahkemesince bilirkişi kök ve ek raporları alınmış, mahkeme bilirkişi raporlarında varılan sonuçlarla bağlı olmadığından ve hukuki değerlendirmeyi kendisi yaparak hüküm vermiştir. Davalı vekili davaya cevabında zaman aşımı definde bulunmuş, HMK'nın 142. maddesi uyarınca bu defi karara bağlanmamıştır. Anılan kanun hükmü uyarınca, tahkikata geçmeden önce zaman aşımı definin karara bağlanması gerekir.
 Zamanaşımı definin tahkikat yapılmaksızın karara bağlanmasının mümkün olmadığı durumlarda en geç tahkikat tamamlanıncaya kadar zamanaşımı definin karara bağlanması gerekir. İlk derece mahkemesince zamanaşımı defi değerlendirirken öncelikle alacağın türü itibariyle hangi zamanaşımına tabi olduğu, alacağın hangi tarihte muaccel olduğu, zamanaşımını kesen bir işlem bulunup bulunmadığı ve buna göre zamanaşımı definin haklı olup olmadığı değerlendirilmeli, zamanaşımı defi haklı bulunmaz ise bu konuda bir ara karar oluşturularak tahkikata devam edilmelidir.
 
@@ -148,6 +164,8 @@ Zamanaşımı definin tahkikat yapılmaksızın karara bağlanmasının mümkün
 KARAR: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.a.6. maddesi uyarınca, işin esası incelenmeksizin, ilk derece mahkemesinin istinafa konu kararının KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2021/372 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642658100)
 
 Dava, fatura alacağının tahsili talebiyle başlatılan icra takibine itiraz üzerine açılan itirazın iptali davasıdır.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2022/623 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/781551700)
+
 Davalı ... ve ... vekilleri cevap dilekçesinde özetle; müvekkilinin davacıya herhangi bir borcunun bulunmadığını, hiç ödeme yapılmamış gibi borç kaydı çıkarıldığını, yapılan ödemelerin dikkate alınmadığını, faiz oranının fahiş olduğunu, takibin yetkisiz icra dairesinde başlatıldığını, yetkili mahkemenin Kızılcahamam mahkemeleri olduğunu, asıl borçlu şirketin iflas ettiğini, alacağın iflas müdürlüğünden tahsil edilebileceğini bildirerek davanın reddini istemişlerdir.
 
 …
@@ -44,6 +46,8 @@ Bu durumda mahkemece taraflar arasında akdedilen genel kredi sözleşmesinde da
 
 ## İstanbul BAM 12. HD 2022/598 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750132900)
+
 Dava, genel kredi sözleşmesine dayalı alacağa ilişkin icra takibine yönelik itirazın iptali istemine ilişkindir.
 
 …
@@ -60,6 +64,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Asıl ve birleşen davada davacı ve d
 
 ## İstanbul BAM 17. HD 2022/519 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/753762400)
+
 İLK DERECE MAHKEMESİ KARARI İlk derece mahkemesi 12/08/2021 tarihli ara karar ile; talep eden şirket tarafından verilen teminat mektuplarının paraya çevrilmesinin tedbiren önlenmesine karar vermiş, ... Bankası, ...
 
 …
@@ -75,6 +81,8 @@ Teminat mektubu nakde çevrildiği için konkordato talep eden borçlunun mal va
 
 ## İstanbul BAM 13. HD 2022/495 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750172500)
+
 2011/132K. ve 04.04.2011 tarihli kararında da bu talepler haklı bulunduğu ve karar Yargıtay denetiminden geçerek kesinleştiğini, müvekkili bankanın uyguladığı minimum komisyon oranı 30,00.TL olup bunun aksine olarak bilirkişi tarafından hesaplama yapılması kanuna ve usule aykırı olduğunu, Yerel Mahkeme tarafından, 22.04.2019 tarihli bilirkişi raporu mahkeme kararına dayanak yapılarak, Genel Kredi Sözleşmesinde gayrinakti krediler bakımından davalı kefilin sorumluluğu açıkça öngörülmediğinden gayrinakti krediden kaynaklanan borcunun bulumadığı sonucuna varıldığını, Bilirkişinin 22.04.2019 tarihli bilirkişi raporunda, “taraflar arasında imzalanan sözleşmede kefiller yönünden teminat mektubu depo talebine ilişkin net bir ifadeye rastlanılmadığı için müvekkili bankanın davalı kefilden teminat mektubu depo talebinde bulunamayacağı görüşünü terditli olarak belirttiğini, Davalı tarafça bu yönde bir itiraz bulunmadığı gibi, daha önce dosyadan hazırlanan bilirkişi raporunda da bu yönde bir tespit bulunmamakta olup, bilirkişi raporları arasında çelişki oluştuğunu, Bilirkişi görüşünün aksine, taraflar arasında imzalanan Genel Kredi Sözleşmesi'nin “Kefalet” başlıklı 20 maddesi hükmü aynen;
 "Bu sözleşmenin sonunda imzası bulunan kefil veya kefiller, Bankaya Müşterinin bu kredi sözleşmesinden ötürü veya her ne sebeple olursa olsun, gerek yalnız olarak, gerek diğer kişilerle birlikte borçlandığı ve borçlanacağı tutarları bankamnın müşteri lehine verdiği teminat mektubu veya diğer gayrinakit kredileri aşağıda imza bölümünde belirtilen miktara kadar müteselsil kefil olarak tekeffül ederler. Kefalet miktarına ana paranırı faizi , ana para ve akti faizler için hesaplanacak temerrüt faizi , komisyon, her türlü masraflar ve vekalet ücreti ilave edilecek, kefilin sorumluluğu bütün bu hususları kapsayacaktır....” 20.8 Kefil , borcun müşteri için her ne nedenle olursa olsun muaccel olması halinde kendisine herhangi bir ihbarda bulunmaksızın kefalet borcunun da muaccel olacağını kabul eder.
 
@@ -86,6 +94,8 @@ Maddesi ise “ işbu sözleşme gereği müşteri lehine verilen ve verilecek t
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2022/443 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758762200)
 
 Davacı vekili dava dilekçesinde özetle; dava dışı ... Tıp Teknolojileri İç ve Dış Tic.
 
@@ -118,6 +128,8 @@ Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili istemine iliş
 Ankara 17. İcra Müdürlüğü'nün 2018/661 Esas sayılı dosyasının incelenmesinde; 18.01.2018 tarihi itibariyle asıl borçlu ... ... ....... adına düzenlenen Ödeme Emri ile; 1.855,32 TL asıl alacak, alacağın takip tarihinden itibaren işleyecek %22,10 faizi, faizin %5 oranında BSMV'si, her türlü masrafları ile tahsili (ileride faiz oranları arttırıldığı takdirde artırılan faiz oranlarının tatbiki ile fazlaya ilişkin haklarımız saklı kalmak üzere) ayrıca 1.452.220 TL tutarındaki teminat mektubu ve 4.230 TL tutarındaki çek bedelinin depo edilmesi, gayri nakdi riskin talep tarihinden sonra kısmen veya tamamen tazmin edilmesi halinde %22,10 oranında temerrüt faizi üzerinden işleyecek % 5 oranında BSMV'si ile birlikte tahsili amacıyla takip başlatıldığı, davalıların tüm borca itiraz etmesi üzerine takibin durduğu, işbu davanın İİK'nın 67.maddesinde öngörülen 1 yıllık hak düşürücü süre içerisinde açıldığı görülmüştür.
 
 ## İstanbul BAM 17. HD 2022/195 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729302000)
 
 Diğer taraftan alacaklı banka tarafından, asıl borçlu haricinde kefiller yönünden de alacaklarının dikkate alınması gerektiğini iddia etmiştir.6098 sayılı TBK m 581. maddede kefalet sözleşmesi düzenlenmiştir. Maddede, kefalet sözleşmesi, kefilin alacaklıya karşı, borçlunun borcunu ifa etmemesinin sonuçlarından kişisel olarak sorumlu olmayı üstlendiği sözleşme olarak tanımlanmıştır. 585. maddede adi kefalet düzenlenmiş, adi kefalette alacaklının borçluya başvurmadıkça kefili takip edemeyeceği ancak, istinai haller arasında, borçlu aleyhine yapılan takibin sonucunda kesin haciz belgesi alınması, borçlu aleyhine Türkiye’de takibin imkansız hale gelmesi veya önemli ölçüde güçleşmesi, borçlunun iflasına karar verilmesi ve borçluya konkordato mehli verilmiş olması sayılmıştır. Aynı yasanın 586.maddesinde ise iş bu yargılamada değerlendirilmesi gereken müteselsilen kefalete yer verilmiştir.TBK 586/1. fıkrada “ Kefil, müteselsil kefil sıfatıyla veya bu anlama gelen herhangi bir yükümlülük altına girmeyi kabul etmişse alacaklı, borçluyu takip etmeden veya taşınmaz rehnini paraya çevirmeden kefili takip edebilir.
 Ancak, bunun için borçlunun, ifada gecikmesi ve ihtarın sonuçsuz kalması veya açıkças ödeme güçlüğü içinde olması gerekir “, 2.fıkrada, alacağın teslime bağlı taşınır rehni veya alacak rehni ile güvence altına alınmışsa, rehnin paraya çevrilmesinden önce kefile başvurulamayacağı, ancak alacağın rehnin paraya çevrilmesi yoluyla karşılanamayacağının önceden hakim tarafından belirlenmesi veya borçlunun İflas etmesi ya da konkordato mehli verilmesi halinde rehnin paraya çevrilmesinden önce de kefile başvurulabileceği belirtilmiştir. 590. maddede ise, kefilin takibi başlığı ile borçlunun iflası sebebiyle asıl borç daha önce muaccel olsa bile belirlenen vadeden önce kefile karşı takibat yapılamayacağı, 2. fıkrada, bütün kefalet türlerinde kefilin aynı güvence karşılığında hakimden mevcut rehinler paraya çevrilinceye veya borçlu aleyhine yapılan takip sonucunda kesin aciz belgesi alınıncaya veya konkordato kararına kadar kendisine karşı yöneltilen takibin durdurulmasına karar verilmesini isteyebileceği belirtilmiştir.

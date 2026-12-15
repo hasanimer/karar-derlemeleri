@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/329 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163306600)
+
 Davacı vekili; müvekkilinin alt işveren davalı ... Yemek ve San. Tic.
 
 …
@@ -40,6 +42,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay 9. HD 2025/9608 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189962800)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 13.11.2015-22.05.2018 tarihleri arasında davalılardan ... Adi Ortaklığı Ticari İşletmesinin müteahhitliğini yaptığı İstanbul 3. Havalimanı inşaatında alt işverenlik yapan davalı ...
 
 …
@@ -56,6 +60,8 @@ Tuğsavul, "Arabuluculuk Faaliyeti Sonunda Varılan Anlaşmanın Hukuki Niteliğ
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 10. HD 2024/8622 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101642600)
 
 Davacı vekili dava dilekçesinde özetle; davacının davalı iş yerinde akaryakıt satış görevlisi olarak çalışmaya başladığı, davalı iş yerinde başka bir çalışan tarafından işyerine gelen müşteriye yanlış yakıt ikmal edilmesinden kaynaklı (hakkında tefrik kararı verilen) davalılar ... ve ...'nın müvekkilinin çalıştığı işyerine geldiği, yaşanan tartışma neticesinde ...'nın silahla müvekkilini yaralandığını bu şekilde diz kapağı arka kısmına isabet eden saçmalar nedeniyle iş göremez durumda olduğunu beyanla geçici iş göremezlik devresi için 500 TL, sürekli iş göremezlik devresi için 10.000 TL ve manevi kaybını tazmin için 150.000 TL manevi tazminatın kaza tarihinden faiziyle davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -78,6 +84,8 @@ Arabuluculuk faaliyeti sonunda düzenlenecek anlaşma belgesi, her şeyden önce
 
 ## Yargıtay 10. HD 2024/8516 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1069999600)
+
 Davalı vekili cevap dilekçesinde özetle, kazanın davacının kusuru ile meydana geldiğini, kaza sonrasında davacının davalı şirket yetkilisinden tazminat talep etmesi üzerine davacının arabuluculuğa yönlendirdiklerini, arabuluculukta yapılan anlaşma uyarınca düzenlenen tutanağın usul ve yasaya uygun olduğunu davanın reddine karar verilmesini savunmuştur.
 
 …
@@ -95,6 +103,8 @@ Belirtmek gerekir ki hükümler dikkate alındığında, devletin yargı yetkisi
 İlk Derece Mahkemesi kararının sair yönler incelenmeksizin BOZULMASINA …
 
 ## Yargıtay 9. HD 2023/8312 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918627500)
 
 Davacılar vekili dava dilekçesinde; müvekkillerinin murisinin davalıların Ukrayna'da bulunan şantiyelerinde formen olarak 19.09.2017-14.08.2019 tarihleri arasında 1 yıl, 11 ay, 27 ... aralıksız olarak çalıştığını, aylık net 2.500 ,00 USD ücret aldığını, şantiye ve lojmanlardaki sağlıksız koşullar ve aşırı soğukların murisin bir virüs kapmasına ve ağır hastalanmasına yol açtığını, bulunduğu bölgede tedavi olanağı bulunmadığından şantiye yetkililerinin murisi 14.08.2019 tarihinde ...'ye gönderdiğini ve murisin 19.08.2019 günü vefat ettiğini, murisin ... sözleşmesinin davalı işverenlik tarafından 14.08.2019 tarihinde sona erdirildiğini, 2018 tarihli ve 14.08.2019 günlü ihtiyari arabuluculuk anlaşma tutanaklarının şekil ve esas yönlerinden usul ve kanuna aykırı olup geçersiz olduklarını ileri sürerek ihtiyari arabuluculuk anlaşma tutanaklarının geçersiz olduklarının tespiti ve iptali ile kıdem ve ihbar tazminatı, manevi tazminat, yıllık izin ücreti, fazla çalışma, hafta tatili, ... ... ve genel tatil ücreti alacaklarının davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -116,6 +126,8 @@ Bir yabancı hukuk kuralı ... hukukunun ... değerlerine, ... genel adap ve ahl
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 9. HD 2018/3550 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/411108200)
 
 Davacı vekili, davacının, 03.02.2008-25.08.2014 tarihleri arasında davalıya ait işyerinde çalıştığını, işe giriş tarihinden kısa süre sonra işyerinde Toplu İş Sözleşmesi(kısaca ...) imzalayan yetkili ... İşçileri Sendikası'na üye olduğunu ve ... kapsamında çalıştığını, 25.08.2014 tarihinde iş akdinin fesih edildiğini ve fesih tarihindeki ücreti esas alınarak yasal hak ve tazminatlarının ödendiğini, 31.08.2012 tarihinde işyerinde ...’in yürürlük süresinin sona erdiğini, ancak yetkili...Sendikası'nın bu tarihte ... yapma yetkisini kaybettiğini, bu nedenle de işveren sendikası olan .... tarafından davalı işverenin temsil edilmediğini ve 2012-2014 tarihleri arasında imzalanan grup ...’te davalı işverenin yer almadığını, iş akdinin fesih edildiği sıralarda....
 
@@ -157,6 +169,8 @@ Ticaret mahkemelerinin görevi TTK'nın 5. maddesinde düzenlenmiş ve maddenin 
 Davalı vekilinin istinaf başvurusunun 6100 Sayılı HMK m.353/1-b-1 gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2026/553 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201891100)
 
 HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere yapılan inceleme sonucunda: Dava, kasko sigorta poliçesi ile sigortalı ... plakalı aracın, 04/01/2021 tarihinde davalı sigorta şirketi tarafından... ile sigortalanan dava dışı ...'nın malik ve sürücüsü olduğu ... plaka sayılı araçla çarpması ile meydana gelen trafik kazasında hasara uğraması nedeniyle dava dışı sigortalısının zararını ödeyen sigorta şirketinin 6102 sayılı Türk Ticaret Kanunu'nun 1472. maddesi uyarınca hasar miktar için davalının kusurlu olduğu iddiası ile rücuen tahsili için başlatılan takibe itiraz üzerine itirazın iptali istemine dayanmaktadır.Kaza nedeniyle Jandarma tarafından düzenlenen kaza tespit tutanağına göre, kaza 04/01/2021 tarih saat 18.50 sıralarında meydana geldiği, kazanın oluşumunda...plakalı araç sürücüsü dava dışı ...'ın kavşaklarda sola dönüş kuralına uymayarak KTK 53/1-b maddesini ihlal ettiği, olay yerini terk eden ... plakalı araç sürücüsünün ise KTK 52/1-m maddesinde belirlenen aracın hızını aracın yük ve teknik özelliğine yol ve hava trafik durumuna uyma kuralını ihlal ettiği yazılıdır.
 Bu durumda davalı sigorta şirketine... sigortalı olan ... plakalı aracın kazaya karışmadığı iddiası, dosyada mevcut aksi ispat edilemeyen krokili kaza tespit tutanağına göre yerinde değildir.Mahkemece alınan 03/08/2022 tarihli rapora göre davalı sigorta şirketine... ile sigortalı ... plakalı olay yerini terk eden araç sürücüsü %25, davacıya kasko poliçesi ile sigortalı dava dışı ... plakalı araç sürücüsü ...'ın %75 kusurlu olduğu belirlenmiş, %25 denk gelen hasar bedelinin 16.089,60 TL olarak hesaplanmıştır. Hükme esas alınan kusur bilirkişi raporunun olay yeri, kaza tespit tutanağı, kazanın oluş şekli ve dosya kapsamına uygun olduğu anlaşıldığına göre Mahkemece bu bilirkişi raporunun hükme esas alınmasında usul ve yasaya aykırılık bulunmamaktadır. 6325 sayılı Kanun'un 18/A maddesinin 11 ve 14. fıkraları uyarınca arabuluculuk gideri yargılama gideri olup anlaşmaya varılamaması hâlinde ileride haksız çıkacak taraftan tahsil olunmak üzere Adalet Bakanlığı bütçesinden karşılanmaktadır.
@@ -202,6 +216,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 45. HD 2024/1361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084452100)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece "Mahkememiz dosyasında 29/11/2023 tarihli tensip zaptının 15 nolu ara kararı uyarınca davacı vekiline "7155 sayılı Kanunun 23.Maddesi ile 6325 Sayılı Kanunun 18/A-2 maddesi gereği "davacı, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır.
 
 …
@@ -214,6 +230,8 @@ Açıklanan gerekçelerle; incelenen mahkeme kararının istinaf sebepleri ve ka
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 17. HD 2024/936 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026293200)
 
 Dava, davacı tarafından tarafından yapılan gümrük işlem masraflarının yansıtılmasından ve cari hesaptan kaynaklanan alacak istemine ilişkindir.
 
@@ -231,6 +249,8 @@ Dosya kapsamındaki yazı, belge ve bilgilere, yasaya uygun gerektirici nedenler
 
 ## İstanbul BAM 14. HD 2022/963 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784932100)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Davacı tarafça eldeki dava yönünden taleplerinin İstanbul 10. Asliye Ticaret Mahkemesi'nin 2020/69 Esas sayılı dosyasında tespit edilemeyen zarara yönelik olduğu bu nedenle asıl dosya olan İstanbul 10.
 
 …
@@ -243,6 +263,8 @@ Asliye Ticaret Mahkemesinin 2020/69 E sayılı dosyasında dava açıldığı, m
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 14. HD 2021/797 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665404500)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Dava, 25/02/2020 tarihinde açılmış olup, arabulucuk sürecinin başladığı tarih davadan sonra 09/06/2020 tarihidir. Davacı vekili tarafından dosyaya sureti sunulan arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın düzenlenme tarihi 03/07/2020' dir.
 

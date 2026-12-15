@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2023/72 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872852300)
+
 Davacı vekili dava dilekçesinde özetle; davalı ... Şirketi'nin asıl borçlu, asıl borçlu şirketin ortağı olan diğer davalı ...'nın müteselsil kefil sıfatıyla müvekkili bankanın... Şubesi ile imzalanan Genel Kredi sözleşmesine istinaden kredinin ödenmemesi üzerine kredi hesabının kat edilerek Üsküdar 16.
 
 …
@@ -65,6 +67,8 @@ Davacı ve davalı vekillerinin İlk Derece Mahkemesi kararına ilişkin istinaf
 
 ## Kayseri BAM 6. HD 2023/11 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/850051300)
+
 Dosyada bulunan bilgi ve belgelere, istinaf edilen nihai kararda ayrıntıları yazılı açıklama, yasal sebep ve gerekçelere göre, ilk derece mahkemesince aldırılan bilirkişi heyet raporunda yapılan tespit hesaplama ve sair değerlendirmelerin dosya içeriğine ve yürürlükteki mevzuata uygun olduğu, mahkemenin kanıtları takdirinde herhangi bir isabetsizlik bulunmadığından davalı tarafın istinaf sebeplerinin yerinde olmadığı, ancak bilirkişi raporunda müteselsil kefil ... mirasçısı davalı ...'nun kredi kartı, kredili ticari mevduat hesabı (esnek hesap) ve DBS kredilerinden kaynaklanan 95.691,91-TL asıl alacak, 2.909,03-TL işlemiş temerrüt faizi ve 145,45-TL BSMV olmak üzere toplam 98.746,39-TL'dan genel toplamda (275.047,92-TL + 98.746,39-TL) 373.794,31-TL'dan sorumlu olduğu belirtilmesine karşın, mahkemece yapılan açık yazım hatası nedeniyle davalının sorumluluk miktarının sehven 343.794,31-TL olarak yazıldığı, bu yönüyle davacının istinaf sebebinin haklı ve yerinde olduğu, ancak işbu hususun da yeniden yargılamayı gerektirmemesi nedeniyle davacı tarafın bu yöndeki istinaf başvurusunun kabulü ile, HMK 353/1-b.2 maddesi gereğince ilk derece mahkemesinin kararının kaldırılmasına ve bu
 yönden düzeltilerek yeniden esas hakkında aşağıdaki gibi karar verilmesine dair işbu hüküm kurulmuştur.
 
@@ -91,6 +95,8 @@ vekilinin istinaf istemi yerinde değildir.
 
 ## İstanbul BAM 12. HD 2022/1819 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845567700)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; asıl borçlu şirket olan ... AŞ ile , sözleşmeye kefil olarak imza atan şirketlerin Bakırköy 7 ATM nin 2014/628 esas nolu dosyada 13/7/2015 tarihinde şirketlerin iflasına karar verildiği, iflas kararının yargılamanın devamı sırasında henüz kesinleşmediği , İİK nun 194.maddesi gereğince davanın ikinci alacaklılar toplantısından 10 gün sonrasına kadar durması gerektiğinden, bu davalılar hakkında devam eden davanın bu dosyadan tefrikine,davalı ... hakkındaki davanın kabul beyanı nedeniyle kabulü gerektiği,asıl borçlu ...
 
 …
@@ -106,6 +112,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; Davalılar ..., ..., ..., ... vekilin
 …
 
 ## İstanbul BAM 13. HD 2022/1800 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840643200)
 
 Asıl dava konusu takip dayanağı bono incelendiğinde; 30/09/2015 tanzim tarihli, 05/10/2016 vadeli 3.000.000,00-TL bedelli bononun lehdarının davalı banka, keşidecilerinin ... A,Ş, ... A.Ş, ... A.Ş, ... A.Ş, ... Ortaklığı A.Ş ve ... A.Ş (asıl dava davacısı tüm şirketler) olduğu, dava dışı ...'nin ise avalist olduğu anlaşılmıştır.
 Davacılar vekili dava konusu bononun teminat bonosu olduğunu, ayrıca bono vadesinin tarafların anlaşmasına aykırı olarak, davacıların rızası hilafına sonradan doldurulduğunu ileri sürmüş, davalı vekili ise ödeme amacıyla keşide edildiğini ileri sürmüş olup, taraflar arasındaki genel kredi sözleşmelerinde, müşterilerin davalı bankaya teminat amacıyla kambiyo senedi vereceklerine ilişkin düzenleme bulunmadığı, senet metninde teminat kaydının mevcut olmadığı, kayıtsız şartsız borç ikrarı içeren bononun teminat bonosu olduğunu yazılı delil ile ispat yükünün davacılar üzerinde olduğu, öte yandan bonodaki imzalarını inkar etmeyen davacıların bono vadesinin sonradan taraflar arasındaki anlaşmaya aykırı olarak doldurulduğunu da yazılı delil ile ispatla yükümlü oldukları, her iki iddianın yazılı delil ile ispat olunamadığı anlaşılmış olup, davacılar vekilinin bu yöndeki istinaf sebepleri de yerinde görülmemiştir. Dosyaya mübrez genel kredi sözleşmeleri incelendiğinde; 06/04/2015 tarih 3.000.000.00 TL limitli genel kredi sözleşmesinde; ... A.Ş, ... A.Ş, ... A.Ş, ... Yatırım Ortaklığı A.Ş, ... Yatırım Ortaklığı A.Ş ve ...
@@ -138,6 +146,8 @@ Mahallesi ... ada, ... parsel sayılı taşınmaz üzerindeki 9 nolu bağımsız
 
 ## Kayseri BAM 6. HD 2022/1725 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807042800)
+
 Buna göre, temerrüt tarihine kadar akdi faiz ve faizin gider vergisi hesaplanıp kapitalize edilerek temerrüt tarihindeki asıl alacağın bulunması, bu alacağa takip tarihine kadar temerrüt faizi ve BSMV işletilerek takip tarihindeki toplam alacak miktarının bulunması, takip tarihinden sonra yapılan ödemeler var ise bunların öncelikle masraf ve faizlere mahsubunun yapılması ve dava tarihindeki alacak miktarının belirlenmesi gerekir. Mahkememizce aldırılan bankacı bilirkişinin raporunda buna uygun hesaplama yapıldığı görülmekle mahkememizce benimsenmiş ve hükme esas alınmıştır. Bankacı bilirkişi raporunda taleple bağlılık ilkesi gereği icra takip tarihi ve dava tarihi itibarı ile davacı bankanın dava dışı asıl borçlu ...
 Tic. ve San.A.Ş. ve davalı kefil ... yönünden 13/04/2021 temerrüt tarihine göre davacı bankanın dava dışı asıl borçludan icra takip tarihi itibariyle 35988 nolu yapılandırma kredisinden kaynaklanan 513.082,16-TL asıl alacak, 5.451,50-TL işlemiş faiz ve 272,57-TL BSMV olmak üzere toplam 518.835,39-TL nakit alacağının bulunduğu, davacı bankanın belirlenen bu miktardaki nakit alacağına davalı ...'nun müteselsil kefaletinin olduğu, yine taleple bağlılık kuralına göre davalı kefil ... yönünden 10/04/2021 temerrüt tarihine göre davacı bankanın dava dışı asıl borçludan icra takip tarihi itibariyle 35988 nolu yapılandırma kredisinden kaynaklanan 513.082,16-TL asıl alacak, 6.413,53-TL işlemiş faiz ve 320,68-TL BSMV olmak üzere toplam 519.845,52-TL nakit alacağının bulunduğu, davacı bankanın belirlenen bu miktardaki nakit alacağına davalı ...'nun müteselsil kefaletinin olduğu hesaplanmış ve bu konudaki görüş ve kanaatini bildirilmiştir. Bilirkişi raporu dosya kapsamı ile uyumlu, denetime elverişli ve Yargıtay 19. Hukuk Dairesi Başkanlığı'nın konu ile ilgili içtihatları ile uyumlu bulunduğundan hükme esas alınarak, davanın kısmen kabulü ile davanın kısmen kabulü ile, ... İcra Dairesi'nin ...
 
@@ -147,6 +157,8 @@ KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 28/03/2022 tari
 
 ## İstanbul BAM 12. HD 2022/1564 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/852331600)
+
 …
 
 : TBK 100. maddesine göre icra takibine başlanılmasından sonra, itirazın iptali davasının açıldığı tarihten önce , yapılan kısmi ödemenin öncelikle işlemiş faiz, takip masraflarına mahsup edileceği göz önünde bulundurulmalıdır. Ayrıca, itirazın iptali yönünde bir karar verilmediği sürece icra müdürlüğünce icra dosyası üzerinde işlem yapılamayacağından, icra takip tarihinden itibaren işleyecek faiz ve icra giderleri hakkında mahkemece bir karar verilmesi gereklidir. Davacı vekilinin icra takip tarihi itibariyle yapılan borç hesabının dikkate alınması gerektiğine yönelik istinaf nedeni yerinde bulunmamaktadır. Davacı müteselsil kefil bakımından da rehin tutarını düşerek ilamsız takip başlattığından bu konudaki talebi ile bağlı sayılmalıdır. TBK m.100/II’ye göre, “Alacaklı, alacağın bir kısmı için kefalet, rehin veya başka bir güvence almış ise, borçlu kısmen yaptığı ödemeyi, güvence altına alınan veya güvencesi daha iyi olan kısma mahsup etme hakkına sahip değildir” Hüküm kısmi ifayı kabul eden veya kabul etmek zorunda kalan alacaklıyı, zarara uğramaktan korumayı amaçlamaktadır.
@@ -155,6 +167,8 @@ KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 28/03/2022 tari
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne; İstanbul 9. Asliye Ticaret Mahkemesi'nin 26/09/2019 Tarih 2015/582 Esas 2019/1176 Karar sayılı hükmün HMK.'nın 353(1)a-6 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine" Davacı tarafça yatırılan 44 …
 
 ## İstanbul BAM 12. HD 2022/1504 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/826946600)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, t nan sözleşmedeki limit dikkate alınarak davalının sorumluluğunu 20.000-TL asıl alacak ile sınırlı olarak tahsilde tekerrür olmamak kaydıyla talepte bulunulduğu, davalının diğer müteselsil kefillerin ödeme ve ibrasına ilişkin iddialarının öncelikli olarak değerlendirilmesi gerektiği, davacı temlik alan ile takibe konu kredilerde müteselsil kefil olarak yer alan dava dışı ...
 
@@ -168,6 +182,8 @@ Davacı temlik alan şirket tarafından 21/03/2014 tarihinde icra takibinin yeni
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2022/1422 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/826726100)
 
 Dava, genel kredi sözleşmesine dayalı alacağın tahsili için başlatılan icra takibine vaki itirazın iptaline ilişkindir.
 
@@ -184,6 +200,8 @@ Dosyadaki çek teslim beyannamelerine göre ... ve ... nolu çeklerin 11/03/2013
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2022/1406 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782804000)
 
 İlk derece mahkemesince 03/03/2022 tarihli ek karar ile; "... Borçlular vekilinin ihtiyati haciz kararına yönelik itirazlarının kısmen kabulüne, Mahkememizin 26/11/2021 tarihli ihtiyati haciz kararındaki borç miktarlarının ve buna bağlı olarak teminat miktarının düzeltilmesi gerekmekle; Mahkememizin 26/11/2021 tarihli 2021/67 d.iş 2021/65 karar sayılı ihtiyati haciz kararının borçlular Öner Modüler Mobilya San. ve Tic.
 

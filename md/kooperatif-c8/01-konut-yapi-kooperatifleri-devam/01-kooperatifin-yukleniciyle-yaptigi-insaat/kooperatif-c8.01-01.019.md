@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 14. HD 2024/1575 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080847300)
+
 Davalı vekili tarafından asıl davaya ilişkin verilen cevap dilekçesi ile özetle; Davalı tarafın sözleşmede kararlaştırılan bedelleri taksitler halinde süresinde ödemediğini, davacı tarafın ruhsatları zamanında alamadığını, müvekkil şirketin elektrik ve su giderlerinin müvekkil tarafından karşılandığını, ruhsatın 2,5 ay sonra alındığını, müvekkili tarafından İzmir 3.
 
 …
@@ -40,6 +42,8 @@ Davacı yapı kooperatifi iş sahibi ile davalı yüklenici şirket arasında 10
 …
 
 ## İstanbul BAM 17. HD 2024/1482 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098591800)
 
 Somut uyuşmazlıkta, işbu eldeki dava yasal bir aylık hak düşürücü süre içerisinde açılmadığından iptal talebine konu edilebileceği belirtilen gündemin 2, 5, 7, 8, 9, 11. maddelerine yönelik iptal nedenleri üzerinde durulması gerekmese de davacı davasını yokluk ve mutlak butlan iddiasına da dayandırdığından bu hususa yönelik iddiaların incelenerek kararların yokluk yada butlanını gerektirir bir halin bulunup bulunmadığının tespiti gerekir. "...Kooperatif genel kurul kararlarını sakatlayan hukuka aykırılıklar bakımından kararlar; yoklukla malul, mutlak butlanla malul ve iptal edilebilir kararlar olarak üçe ayrılmaktadır.
 Emredici kurallara aykırı kararlar bakımından kararın şekil ve kurucu unsurları bakımından emredici kurallara aykırılık halinde (örneğin, toplantı ve karar yeter sayılarının bulunmaması) yokluk yaptırımı ile karşı karşıya kalacağı, maddi-öze ilişkin kanunun emredici kurallarına aykırılık halinde ise (örneğin, kararın ahlaka ve adaba aykırı olması, konusunun imkansız olması, kesin hükme ve kanunun emredici madde hukuk kurallarına aykırı olması) alınan kararların mutlak butlanla malul olacağı, kişisel hakları ilgilendiren kanunun emredici olmayan hükümleri ile ana sözleşme ve iyiniyet kurallarına aykırı kararların ise iptal edilebilir kararlar olduğu öğreti ve yargı kararlarında kabul edilmektedir..." (Yargıtay 6. Hukuk Dairesinin 2022/4092 Esas 2023/4002 Karar sayılı ilamı). Somut olayda, davacının mutlak butlan iddiaları, yüklenici firma tarafından yapıların ayıplı ve ruhsatsız olarak yapılmasına rağmen kooperatif yönetimlerinin danışıklı hareket ederek ödeme yapılmasına yönelik alınan kararlar ile yüklenici firmaya haksız menfaat sağlandığına noktalarında toplanmaktadır.
@@ -72,6 +76,8 @@ Davalı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 45. HD 2024/989 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055266100)
+
 Noterliği'nde 27/07/2007 tarih ve ... yevmiye ile düzenlenen Taşınmaz Satış Vaadi ve Kat Karşılığı İnşaat Sözleşmesi'nin "Paylaşım" başlıklı 3. maddesi ve ilgili hükümler çerçevesinde tarafların karşılıklı mutabakatı sonucu Arsa Sahibi ve Yüklenici'ye isabet eden bağımsız bölümlerin ekli listede gösterilen şekilde belirlendiği, 2.maddesinde, "Arsa Sahibi sözleşme gereği yapılan bu mutabakat neticesinde kendisine isabet eden bağımsız bölümleri aynen kabul ettiğini, ekli listede belirtilen bağımsız bölümlerin dışında Yüklenici'den paylaşımla ilgili her ne nam altında olursa olsun başkaca alacağı kalmadığını, paylaşımla ilgili Yüklenici’yi ibra ettiğini beyan eder." ifadesine yer verildiği, Protokol ekinde yer alan liste incelendiğinde; dairelerin paylaşımının; "... Blok; 4 adet bahçe kat daire, 6 adet zemin kat daire, 125 adet 1-33. katlardaki daire olmak üzere toplam 135 adet dairenin ...na, 111 adet 1-29. katlardaki dairenin Kooperatif’e, ... Blok; 4 adet bahçe kat daire, 6 adet zemin kat daire, 126 adet 1-33. katlardaki daire olmak üzere toplam 136 adet dairenin ...’na, 110 adet 1-29. katlardaki dairenin Kooperatif’e ... Blok;
 6 adet bahçe kat daire, 8 adet zemin kat daire, 239 adet 1-31. katlardaki daire, 4 adet 32-33. katlardaki dubleks daire olmak üzere toplam 257 adet dairenin ..." ait olacak şekilde düzenlendiği, bu protokol uyarınca ... Blok'tan davalı kooperatife bağımsız bölüm verilmediği anlaşılmıştır. 10/05/2014 tarihli "İbra Protokolü"; Davalı ... Kooperatifi ile diğer davalı ... arasında imzalanan 9 maddelik İbra Protokolünün ilgili maddeleri aşağıdaki gibidir; "4.maddesinde; Taraflar arasında yapılan hesap mutabakatına göre Kooperatifin Yükleniciye olan cari hesap borcu 2.545.833,84 TL'dir. Kooperatif anılan borcunu kendisine isabet eden bağımsız bölümlerden metrekaresi 5.050,25 TL hesabı ile (2.545.833,84/5.050,25=) 504,10 m²'ye denk düşen miktarını yükleniciye bırakarak ödemiş olacaktır." 5.maddesinde; Karşılıklı arsa ve daire faturalaşmaları sonucu oluşacak 1.535.012,27 TL cari hesap borç bakiyesi için de Kooperatif, Yüklenici adına sözleşme gereği masraf yansıtma faturası düzenleyecektir. 6.maddesinde;
 
@@ -83,6 +89,8 @@ Blok 84 no'lu bağımsız bölümler verilmiştir. Yönetim Kurulu ve Genel Kuru
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2024/857 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051038500)
 
 Dava, kooperatif genel kurul kararının iptali istemine ilişkindir.
 
@@ -99,6 +107,8 @@ geçerliliği konusunda bir ayıklama yapılması sonucunda geçerli oy sayısı
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı ... vekilinin istinaf başvurusunun 6100 sayılı HMK'nin 353/1-b1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 31. HD 2024/616 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037951900)
 
 Davacı vekili; taraflar arasında alt yüklenici sözleşmesi aktedildiğini, sözleşme gereğince ...Kooperatifine ait olan sözleşmede belirtilen işe başlanılıp 03/11/2020 tarihinde eksiksiz şekilde işin tamamlandığını, müvekkilinin sözleşme ile yüklendiği edimlerini tam ve gereği gibi yerine getirdiğini, yapılan işler karşılığında davalı kooperatife ait D tipi 22 nolu villanın mülkiyetinin alt yüklenici sözleşmesine istinaden müvekkiline devredilmesini talep ettiğini, ancak henüz devir işleminin gerçekleşmediğini ileri sürerek, davanın kabulüne, davalı adına kayıtlı ...ada D tipi 22 nolu villanın tapu iptali ve müvekkil adına tescil edilmesini talep ve dava etmiştir.
 
@@ -135,6 +145,8 @@ Yerel mahkemenin, Antalya 2.Asliye Ticaret Mahkemesinin ... Esas sayılı dosyas
 
 ## Ankara BAM 27. HD 2024/541 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043544000)
+
 Mahkemece; somut olayda kat karşılığı inşaat sözleşmesinin geriye etkili feshi nedeniyle inşaat imalat bedeli ve menfi zararın tahsiline ilişkin davacı talebi taraf delilleri toplanmak suretiyle yapılacak yargılama neticesinde değerlendirilebileceğinden talep yargılamaya muhtaç bulunmakla mevcut dosya kapsamı uyarınca yasada aranan yaklaşık ispat koşulu yerine getirilmediği gibi nizalı alacağın ileride tahsilini sağlamaya yönelik olarak dava konusu olmayan malvarlığı unsurlarına ihtiyati tedbir konulamayacağından, dosya kapsamı uyarınca yerinde görülmeyen ihtiyati tedbir talebinin reddine karar verilmiştir.
 
 …
@@ -144,10 +156,14 @@ izahtan vareste olduğunu, dolayısıyla ihtiyati tedbir için kanunda aranan ş
 
 ## Ankara BAM 27. HD 2024/410 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031987600)
+
 İlk Derece Mahkemesince; "Taraf sıfatı, bir başka deyişle husumet ehliyeti, dava konusu hak ile kişiler arasındaki ilişkiyi ifade eder. Sıfat, bir maddi hukuk ilişkisinde tarafların o hak ile ilişkisinin olup olmadığının belirlenmesi anlamına gelir. Davacı sıfatı, dava konusu hakkın sahibini, davalı sıfatı ise dava konusu hakkın yükümlüsünü belirler. Uygulamada davacı sıfatı, aktif husumeti, davalı sıfatı ise pasif husumeti karşılayacak şekilde değerlendirilmektedir. Dava konusu şey üzerinde kim ya da kimler hak sahibi ise, davayı bu kişi veya kişilerin açması ve kime karşı hukuki koruma isteniyor ise o kişi veya kişilere davanın yöneltilmesi gerekir. Bir kimsenin davacı veya davalı sıfatına sahip olup olmadığı tıpkı hakkın mevcut olup olmadığının tayininde olduğu gibi maddi hukuka göre belirlenir. Taraf sıfatının bu anlamda önemli özelliği ise, def'i değil itiraz niteliğinde olması nedeniyle taraflarca süreye ve davanın aşamasına bakılmaksızın her zaman ileri sürülebileceği ve taraflar ileri sürmemiş olsalar bile mahkemece re'sen nazara alınmasıdır.
 14.01.2011 tarihli Düzenleme Şeklinde Gayrimenkul Satış Vaadi ile Villa Karşılığı İnşaat Sözleşmesinin dava dışı Yüklenici SS Ihlamurkent Havuzlu Villalar KYK ile davalı arasında akdedildiği, 01.03.2011 tarihli İnşaat Yapım Sözleşmesinin davacı ile dava dışı Yüklenici SS Ihlamurkent Havuzlu Villalar KYK ile akdedildiği anlaşılmaktadır. Dosya kapsamına alınan mutabakat tutanağının taraflar ve dava dışı kooperatif tarafından imzalandığı, mutabakat konusunun sözleşmenin 7. Maddesi kapsamında (madde 7: yüklenici kooperatif, sözlşemenin imza tarihinden itibaren 45 gün içinde taahhüdü altındaki işi, yeri ile İş kanunu, Çalışma Bakanlığı ile Sosyal Sigortalar Kurumunun ilgili bölge müdürlüklerine bildirmek mecburiyetindedir. Yüklenici kooperatif, işveren kooperatifin SSK'dan aldığı ... İşyeri numarasına çalıştıracağı işçileri bildirmek zorundadır) iş yeri ihbar işlemlerinin düzenlenmesine ilişkin olduğu, dolayısıyla davacı ile davalı arasında dava konusu talepler kapsamında akdedilen bir sözleşme bulunmadığı anlaşılmaktadır.
 
 ## İstanbul BAM 17. HD 2024/273 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011994000)
 
 Dava, kooperatif genel kurul kararının iptali istemine ilişkindir.
 

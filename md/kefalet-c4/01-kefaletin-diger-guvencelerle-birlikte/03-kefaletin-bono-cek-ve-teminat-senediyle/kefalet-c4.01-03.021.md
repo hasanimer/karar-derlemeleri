@@ -28,6 +28,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2024/1110 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1035845500)
+
 Dava, vekaletsiz iş görme nedeni ile rücu istemi ile yapılan takibe vaki itirazın iptali istemine ilişkin olup istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kabulüne karar verilmiştir.
 
 …
@@ -51,6 +53,8 @@ Bu durumda mahkemece HMK'nın 31. maddesi gereğince davacı vekiline talebi aç
 
 ## Ankara BAM 21. HD 2024/1060 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087942600)
+
 Davalı vekili cevap dilekçesinde özetle; davacının dava dışı şirketin kullandığı krediye ilişkin sözleşmeye müteselsil kefil olarak imza attığını, davacının bu sözleşmeden bağımsız olarak dava dışı şirketin 25/11/2011, 03/05/2011 ve 04/12/2012 tarihli kredi çerçeve sözleşmelerinden kaynaklı doğmuş ve doğacak borçlarının teminatını oluşturmak üzere 07/12/2012 tarihinde nakit mevduat hesabı üzerine rehin konulduğunu, davacının kefaletinin bulunduğu kredi sözleşmesine ilişkin borcun dava tarihinden sonra yapılandırıldığını, davacının kefalet nedeniyle borçlu olduğunu, davacının yaptığı ödemenin mevduat rehni sözleşmesi kapsamında yapılan ödeme olup, davacının kefalet borcundan kurtulmadığını, dava dilekçesinde belirtilen tutarlar ile müvekkili tarafından tahsil edilen tutarlar arasında miktar yönünden bir mutabakatsızlık bulunmadığını, müvekkili tarafından herhangi bir yasal işlem başlatılmadığını, davacının dava açmakta hukuki yararının bulunmadığını bildirerek davanın reddini istemiştir.
 
 …
@@ -67,6 +71,8 @@ Hal böyle olunca, mahkemece davacının 28/01/2014 tarihli 82.000,00 TL,06/02/2
 
 ## İstanbul BAM 12. HD 2024/1028 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045236600)
+
 Buna göre bankacılık hizmetleri sözleşmesinin bağımsız bir sözleşme olduğu kabul edilemez. Genel kredi sözleşmesine verilen kefalet bankacılık hizmetleri sözleşmesinden doğan borç için de teminat teşkil eder.
 Belirtilen sözleşmenin H.5 maddesinde, keşide edilen çeklerin kısmen ya da tamamen karşılığının bulunmaması nedeniyle Bankanın çek lehdarına çek yaprağı başına yasal olarak ödemekle yükümlü olduğu tutarı ya da hesaptaki tutarın bu tutardan eksik kalan kısmını ödemesi durumunda, Çek Kanunu gereğince kendisine kullandırılan kredinin nakdi krediye dönüşmüş olacağını, borç bakiyesinin doğduğu tarihten itibaren hesaplanacak borca da mevzuatın izin verdiği, bankanın bu dönemde en yüksek faiz oranı uyguladığı kredi türünün faiz oranı üzerinden hesaplanacak faizi ile birlikte ödeneceği, ihtar tarihinde Bankaca borçlu cari hesap şeklinde çalıştırılan kredilere uygulanan en yüksek cari faiz oranının iki katı oranında temerrüt faizi işletileceği kararlaştırılmıştır.Hesap kat ihtarnamesinde gösterildiği üzere, 7 adet çek için bankanın yasal sorumluluk tutarı olan 1.600-TL'nin ilgililere ödemesinin yapıldığı, bu nedenle de icra takibinde çek kredisi olarak adlarılan alacak kaleminin banka tarafından ödenen çek kanuni karşılık tutarları olduğu, müteselsil kefilin nakit krediden sorumlu olması için ayrıca bir hüküm bulunması gerekmediği "çek kredisi borcu" talebinden dolayı davalı müteselsil
 kefil genel kredi sözleşmesindeki kefaleti nedeniyle sorumlu bulunduğu halde, borcun bankacılık hizmet sözleşmesinden kaynaklandığı ,bu sözleşmede davalının kefalet imzası bulunmadığı gerekçesiyle davanın reddine karar verilmesi doğru olmamıştır. Davacı bu alacak için icra takibinde, 11.200-TL asıl alacak, 1.989,97-TL işlemiş temerrüt faizi (%58,50 16/01/2019-04/03/2019), 99,50-TL bsmv ve 485-TL ihtiyati haciz vekalet ücreti olmak üzere toplam 13.774,47-TL talep etmiştir.
@@ -79,6 +85,8 @@ Ayrıca genel kredi sözleşmesinin 14.2. maddesi uyarınca bankacılık hizmetl
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne; İstanbul 9. Asliye Ticaret Mahkemesi'nin 02/11/2021 Tarih 2020/529 Esas - 2021/696 Karar sayılı kararının HMK 353(1)b-2 maddesi gereği KALDIRILMASINA; "Davanın kısmen kabulüne; İstanbul 23. İcra Daire'sinin ... Esas sayılı dosyasına davalının yaptığı itirazın;Ticari kredili mevduat kredisi bakımından; 5.807 …
 
 ## İstanbul BAM 13. HD 2024/1013 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042198100)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 15/04/2019 tarih 2017/474 Esas - 2019/346 Karar sayılı kararında; "Dava konusu ihtilaf; taraflar arasında imzalanan Genel Kredi Sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takibine yapılan itirazın iptaline ilişkindir. Dosyamıza getirtilen İstanbul ....
 
@@ -93,6 +101,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalıların istinaf başvurusunun
 
 ## İstanbul BAM 17. HD 2024/1011 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072601100)
+
 Sözleşme uyarınca, davalı şirket, işbu sözleşme ile kendisine sağlamış olduğu imkanlar karşısında toplam 150.000 Euro'yu davacı ... ... AŞ'ye faizsiz avans olarak ödemeyi; davacı ... ... AŞ ise, işbu sözleşme ile sözleşme süresinde düzenlediği İstanbul Şehir Turları organizasyonlarında tura katılan turistlerin, bir tur faaliyeti olarak davalı şirketin satış dükkanını ziyaretinin teminini sağlamayı taahhüt etmiş olupcdavalı şirketin, işbu sözleşme kapsamında davacı ... ... AŞ tarafından satış dükkanına getirilen turistler ile elde edeceği satış ciro bedelinin %30'luk kısmını davacı ... ... AŞ'ye ödeyeceği kararlaştırılmıştır. Davacı ... ... AŞ'nin yetkilisi ... ise, sözleşmeyi müşterek borçlu ve müteselsil kefil sıfatıyla imzalamış olup ayrıca kendi adına kayıtlı Muğla İli, Datça İlçesinde bulunan gayrimenkulüne, davalı şirkete dilediği derece ve miktarda sözleşmeye teminat olması amacıyla ipotek kurulmasını kabul ve taahhüt etmiştir. Kurulacak ipotek bedelinin en fazla sözleşmenin 3.1 maddesinde belirtilen toplam 150.000 Euro veya bunun YTL karşılığı olabileceği; davalı şirketin, davacı ... ...
 AŞ'ye verdiği faizsiz avansın tamamını tahsil ettikten ve karşılıklı hesap mutabakatı yapıldıktan sonra ...'tan teminat olarak aldığı ipoteği zaman geçirmeden fek ettireceği hususları da sözleşmede kararlaştırılmıştır.Dosya kapsamında yer alan ipotek belgesi ve resmi senede göre, ... adına kayıtlı Muğla İli, Datça İlçesi, ..., .....Mevkiinde bulunan taşınmaz üzerine 11/08/2005 tarihinde davalı şirket lehine 200.000 YTL bedelle, fekki alacaklı tarafından bildirilinceye kadar %30 faizli ipotek tesis edildiği anlaşılmıştır.Somut olayda, davacılar vekili, öncelikle ipoteğin tesisine yönelik yapılan sözleşme geçersiz olduğundan bahisle müvekkilinin borçlu olmadığının tespitine ve taşınmazın tapu kaydındaki ipoteğin terkin edilmesine; öncelikli talebin kabul görmemesi halinde ise davalıya ödenen 75.000 Euro karşılığında müvekkilinin borcunun olmadığının ve davalının, müvekkilinden faiz alacağı olmadığının tespitine, bu şekilde ... Müdürlüğüne müzekkere yazılarak ipotek şerhinin düzeltilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -101,6 +111,8 @@ AŞ'ye verdiği faizsiz avansın tamamını tahsil ettikten ve karşılıklı he
 maddesinde, başvurma hakkından feragat düzenlenmiş olup maddenin ikinci fıkrasında, başvuru yapıldıktan sonra feragat edilirse, dosyanın bölge adliye mahkemesine gönderilmeyeceği ve kararı veren mahkemece başvurunun reddine karar verileceği; dosya, bölge adliye mahkemesine gönderilmiş ve henüz karara bağlanmamış ise başvurunun feragat nedeniyle reddolunacağı ifade edilmiştir.Somut olayda, davacı ... Datça Asliye Hukuk Mahkemesi aracılığıyla gönderdiği 15/08/2024 havale tarihli dilekçesinde, istinaf kanun yoluna başvurmaktan vazgeçtiğini ve aleyhe olan ilk derece Mahkemesi kararını kabul etmek istediğini belirtmiş olup adı geçenin kimlik tespitinin yapıldığı, feragat dilekçesinin usulüne uygun olduğu, dosya hakkında Dairemizce henüz karar verilmediği anlaşılmakla davacı ...'un istinaf başvurusunun feragat nedeniyle reddine karar verilmesi gerekmiştir.Açıklanan sebeplerle, davacı ...'un istinaf başvurusunun 6100 sayılı HMK'nun 349/2 fıkrası uyarınca feragat nedeniyle reddine; ilk derece mahkemesince tesis edilen kararda usul ve yasaya aykırılık bulunmadığı anlaşılmakla davacı ... ... AŞ'nin istinaf başvurusunun ise esastan reddine karar verilmesine dair aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 12. HD 2024/983 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042291400)
 
 Dava, genel kredi sözleşmesinden kaynaklanan borca müteselsil kefilin sorumluluğu nedeniyle başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
@@ -115,6 +127,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Taraf vekillerinin istinaf başvurula
 
 ## İstanbul BAM 13. HD 2024/901 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030830200)
+
 BSMV olmak üzere toplam 49.295,49-TL. nakit ve iade edilmemiş 17 adet çek nedeniyle bankanın sorumluluk tutarı olan 34.510,00-TL. gayri nakit alacağının bulunduğu, ancak davacı banka tarafından nakdi alacağı yönünden takip talebinde sadece asıl alacak talebinde bulunduğu, davalı borçlulardan takipte işlemiş faiz ve BSMV talebinde bulunmadığı, gayri nakit alacağı yönünden ise dava dilekçesinde sadece 29.590,00-TL. talep ettiği, bu nedenle taleple bağlılık ilkesi gözetilerek davacı bankanın davalılardan takip tarihi itibariyle sadece 47.204,75-TL. nakdi alacak ile 29.590,00-TL. çek depo bedeli (gayrinakdi) alacak talebinde bulunabileceği, kefalet sözleşmesinin yasal unsurları taşıması nedeniyle geçerli olduğu, dava konusu Genel Kredi Sözleşmeleri’ni toplam 550,000,00-TL. kefalet limitiyle müşterek borçlu - müteselsil kefil sıfatı ile imzalayan davalılardan gerçek kişi ...’nun raporda hesaplanan borcun tamamından kefalet limiti ile sorumlu tutulması gerektiği, özetle; takip tarihi itibariyle davacı bankanın davalılardan 47.204,75-TL. nakdi alacağının bulunduğu, bunun yanında gayri nakdi alacak kalemi olan çek depo bedelinden dolayı da davacı bankanın davalılardan 29.590,00-TL. talep
 etmekte haklı olduğu, gerek nakdi kredilerden dolayı gerek çek sorumluluk bedeline yönelik olarak bilirkişi raporunda hesaplanan alacak miktarına yönelik davalı borçluların itirazının haksız olduğu ve İİK.'nun 67. maddesi gereğince itirazın iptalinin gerektiği anlaşılmakla; kabul edilen nakdi alacak likit ve belirlenebilir nitelikte bir para alacağı olduğundan, kabul edilen alacağın %20'si oranında hesaplanan icra inkar tazminatının da davalıdan alınarak davacıya ödenmesine, kabul edilen kısım dışında kalan davacıbankanın fazlaya dair istemin ise reddine ilişkin olarak aşağıdaki şekilde karar vermek gerekmiştir..."gerekçesi ile, 1-Davanın KISMEN KABULÜ ile; davalıların İstanbul .... İcra Müdürlüğü'nün ... Esas sayılı dosyasında;
 
@@ -123,6 +137,8 @@ etmekte haklı olduğu, gerek nakdi kredilerden dolayı gerek çek sorumluluk be
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalıların istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2024/834 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019502800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davacı banka ile dava dışı borçlu ... arasında genel kredi sözleşmesi ile krediler kullandırıldığı, davalı ...'ın 200.000,00-TL tutarlı kefalet sözleşmesi imzaladığı, kredi borcunun ödenmemesi üzerine hesap kat edilerek davalı ve dava dışı borçlu ...' karşı alacağın tahsili amacıyla 360.830,54-TL asıl alacak, 6.341,89-TL faiz, 317,09-TL BSMV olmak üzere toplam 367.489,52-TL bedel ile takip başlatıldığı, davalının kefalet limitinin 200.000,00 TL ile sınırlı olduğu belirtilerek; davacının davasının kısmen kabulüne fazlaya ilişkin talebin reddine, icra inkar tazminatı talebinin yasal koşulları oluşmadığından reddine, karar verilmiştir.
 
@@ -143,6 +159,8 @@ Kabule göre de; dava, itirazın iptali davası olup, icra takibine sıkı sık�
 İzmir 6.Asliye Ticaret Mahkemesince verilen 28.02.2022 tarih 2020/15 Esas 2022/181 Karar sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2024/743 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038812000)
 
 Mahkemece; tüm dosya kapsamına göre; temlik eden ... Bankası A.Ş.'nin davalılardan icra takibine konu kredili mevduat alacağı bakımından 5.000-TL asıl alacak, 156,63-TL işlemiş temerrüt faizi, 7,83-TL BSMV; 02033593 nolu taksitli kredi alacağı bakımından 38.247,72-TL asıl alacak, 2.401,62-TL işlemiş temerrüt faizi, 120,08 TL BSMV; ticari kredi kartı alacağı bakımından 7.975,71-TL asıl alacak, 248,84-TL işlemiş temerrüt faizi, 12,44-TL BSMV; 0202599 nolu taksitli ticari kredi alacağı bakımından 37.320,22-TL asıl alacak, 2.334,03-TL işlemiş faiz, 116,70-TL BSMV olmak üzere toplam 93.941,82 TL alacaklı olduğu anlaşıldığından, davanın kısmen kabulüne, Ankara 18.
 

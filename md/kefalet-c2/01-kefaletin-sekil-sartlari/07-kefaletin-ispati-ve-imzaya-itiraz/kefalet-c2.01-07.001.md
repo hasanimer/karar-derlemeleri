@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 13. D. 2019/1022 E., 2022/4135 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872331800)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesi'nce, Dairemizin 11/03/2015 tarih ve E:2012/3043, K:2015/961 sayılı bozma kararına uyularak verilen kararda; ... tarih ve ... sayılı Fon Kurulu kararı ile toplam 74 gerçek ve tüzel kişiye ait kurumsal kredi borçlarından kaynaklanan ve 08/06/2007 tarihi itibarıyla temerrüt faizi ile birlikte 53.166.444,36-TL olan Fon alacağının 2004 sayılı Kanun uyarınca başlatılan icra takiplerinden sarfınazar edilerek tüm teminatları üzerinden, borçlu ve kefiller ile ilgili olarak kaldığı yerden 6183 sayılı Kanun hükümleri uyarınca tahsiline karar verildiği, bu karar ekinde yer alan listede ...
 
 …
@@ -32,6 +34,8 @@ KARŞI TARAFIN SAVUNMASI : Davalı idare tarafından, kredilerin şirkete şube 
 2\. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesi uyarınca ... İdare Mahkemesi'nin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Yargıtay HGK 2023/408 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905195400)
 
 Davacı vekili; dava dışı şirket ile yapılan kredi genel sözleşmesini davalının müteselsil kefil olarak imzaladığını, bu sözleşmeden kaynaklanan borcun keşide edilen ihtarnameye rağmen ödenmemesi üzerine davalı kefil hakkında borcun tahsili amacıyla Ereğli 2. İcra Müdürlüğünün 2014/3246 Esas sayılı icra dosyasında ilâmsız icra takibi başlatıldığını, davalı borçlu tarafından haksız olarak itiraz edilerek icra takibinin durdurulduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla, borçlunun itirazının iptaline, takibin devamına, davalı aleyhine asıl alacağın %20’sinden aşağı olmamak üzere icra inkâr tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -51,6 +55,8 @@ Davacı vekilinin temyiz itirazlarının kabulüyle direnme kararının Özel Da
 
 ## Yargıtay HGK 2022/1945 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879516300)
+
 Davacı vekili, davalının müvekkiline ihtarname göndererek müvekkili tarafından işletilen ...
 
 …
@@ -64,6 +70,8 @@ Bu durumda, dosyada delil başlangıcı bulunduğundan bahsedilemeyeceğine ve d
 Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı, 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/1051 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720099300)
 
 Davacılar vekili; davalılar murisi ...'ın 2005 yılı Aralık ayından vefat ettiği tarihe kadar dava dışı...nk hesabından toplam 700.000TL bedelli üç adet hatır çeki verdiğini,...’ın vefatından sonra ise ...’a olan borçların ödenmesi konusunda 11.11.2010 tarihli protokol imzalandığını, protokol gereğince davacılar murisi adına kayıtlı taşınmazın 600.000TL değerinde kabul edilerek alacaklı ... devir edilerek hatır çeklerinin geri alındığını, murisin kefil olarak 600.000TL ödeme yapmasıyla alacaklının haklarına halef olduğunu ileri sürerek 600.000TL'nin taşınmazın devredildiği tarihten itibaren faiziyle birlikte davalılardan müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -81,6 +89,8 @@ Sonuç olarak hükmün yukarıda açıklanan nedenlerle değişik gerekçeyle bo
 
 ## Yargıtay HGK 2019/67 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/498814600)
+
 Borçlu şirketlerin yetkilisinin takip konusu çekte, keşideci ve kefil sıfatı ile imzasının olmadığına ilişkin itiraz, İİK'nun 169/a maddesinde düzenlenen borca itiraz niteliğinde olup, mahkemece, borca itirazın kabulü kararı ile birlikte aynı maddenin 6. fıkrası uyarınca borçlular lehine tazminata hükmedilmesi gerekirken, bu konudaki talebin reddi yönünde hüküm tesisi isabetsizdir …
 
 …
@@ -88,6 +98,8 @@ Borçlu şirketlerin yetkilisinin takip konusu çekte, keşideci ve kefil sıfat
 SONUÇ: Borçlu şirketler vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda açıklanan nedenlerle 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3’üncü maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429’uncu maddesi gereğince ONANMASINA …
 
 ## Yargıtay HGK 2015/1277 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/169410000)
 
 Dava, itirazın iptali ve kötüniyet tazminatı istemine ilişkindir.
 
@@ -104,6 +116,8 @@ Bu durumda, dava konusu kredi sözleşmesinin düzenlenmesi aşamasında bu söz
 S O N U Ç : Davalı vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda açıklanan gerekçelerle ONANMASINA …
 
 ## Yargıtay HGK 2015/1072 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112994600)
 
 Davacı banka vekili, Karşıyaka Asliye Ticaret Mahkemesi'nin 2008/349 Esas sayılı dosyasında müvekkili ile dava dışı B. Ltd. Şti. arasında yapılan genel kredi sözleşmesini davalı H..
 
@@ -123,6 +137,8 @@ S O N U Ç : Asıl ve birleşen davacı banka vekilinin temyiz itirazlarının k
 
 ## Yargıtay 4. HD 2025/2725 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151938800)
+
 Davacı vekili dava dilekçesinde; davalı borçlu ... aleyhine Şanlıurfa 3.İcra Müdürlüğünün 2014/4925 sayılı takip dosyası ile icra emri gönderildiğini, ödeme emrinin 30.05.2014 tarihinde davalı borçluya tebliğ edildiğini, 5 gün sonra dava konusu gayrımenkullerin devredildiğini, davalı borçlu ...'in bugüne kadar müvekkiline herhangi bir ödeme yapmadığını müvekkilini zarara uğratmak amacıyla dava konusu gayrimenkulü kötü niyetli ve muvazaalı olarak devrettiğini belirterek dava konusu tasarrufun iptaline karar verilmesini talep etmiştir.
 
 …
@@ -138,6 +154,8 @@ Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki 
 Davalı ... vekilinin ve davalı ... vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 11. HD 2024/8888 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110265300)
 
 Davacı vekili dava dilekçesinde; temlik eden bankanın ... Ticarî Şubesi ile dava dışı “... İnş.
 
@@ -162,6 +180,8 @@ VI. SONUÇ: Yukarda açıklanan nedenlerle, temlik alan davacı vekilinin temyiz
 
 ## Yargıtay 11. HD 2024/8666 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105750900)
+
 Davacı vekili dava dilekçesinde; davalının maliki olduğu Mersin İli ... İlçesi 183 ada 35 parsel sayılı taşınmaza muz serası yaptırmak amacıyla ... Ekonomi Bankası ... şubesinden kredi kullandığını, müvekkili davacının bu kredi dosyasına kefil olduğunu, davalının ödeme güçlüğüne düşmesi nedeniyle kredi borçlarının müvekkili davacı tarafından ödendiğini, müvekkili davacı tarafından ödenen 328.874,00 TL’nin aradan geçen zaman ve defalarca istenmesine rağmen iade edilmediğini ileri sürerek 328.874,00 TL’nin ödeme tarihlerinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
 …
@@ -180,6 +200,8 @@ VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacının temyiz itirazının re
 
 ## Yargıtay 11. HD 2024/8260 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101722200)
+
 Bölge Adliye Mahkemesince, kredinin açılmasının salt kefil davalı ...'in kefilin kefaletinin güçlülüğünden kaynaklandığı anılan kefalet taahhütü olmaması halinde kredinin açılamayacağı ve kredinin kullanıldırılmasının salt kefilin davranışları ile uyandırdığı kefalete dayalı bulunduğu ispatlanamadığı, bu durumda kefil davalı ...'in şekil noksanlığını ileri sürmesinin hakkın kötüye kullanılmak vasfında olduğu, davacı tarafından açıkça ortaya konulamadığından kefaletin geçersiz adledilmesi gerektiği, açıklanan gerekçelerle davacının buna yönelik istinaf başvurusuna da itibar edilmedeği, öte yandan, davalı ...'in kredi sözleşmesindeki kefaleti TBK'nın 583. maddesindeki şekle uygun alınmadığından geçersiz olmasına rağmen davacı bankaca davalı ... hakkında icra takibine girişilmesinden ötürü davacı bankanın kötü niyetli olduğu kabul edilerek davalı ... yararına İİK'nın 72. maddesi gereğince %20 oranında kötü niyet tazminatına hükmedilmesi de usul ve yasaya uygun olduğu (Yargıtay 19.Hukuk Dairesi'nin 18/09/2017 tarih ve 2016/10364 E. 2017/5928 K. sayılı emsal içtihatı). gerekçeleriyle;
 İlk Derece Mahkemesinin davanın kısmen kabul kısmen reddi yönündeki kararında herhangi bir isabetsizlik görülmediğinden davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiş, karar davacı vekilince temyiz edilmiştir.
 
@@ -188,6 +210,8 @@ Bölge Adliye Mahkemesince, kredinin açılmasının salt kefil davalı ...'in k
 VI. SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz istemlerinin reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/6193 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074266300)
 
 Davacı vekili asıl dava dilekçesinde; davacı ile davalı ... İnş. San. ve Mad.
 
@@ -203,6 +227,8 @@ A.Ş. aleyhine açtığı davanın reddine, davacının kötü niyeti tespit edi
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/6068 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066219800)
 
 Davacı vekili dava dilekçesinde; müvekkili ile ... Pet. Ür.
 

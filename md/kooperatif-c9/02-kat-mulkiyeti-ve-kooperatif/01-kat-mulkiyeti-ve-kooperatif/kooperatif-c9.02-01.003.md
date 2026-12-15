@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2014/8937 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98606000)
+
 Davacı vekili, vekiledeni ile davalının 1998 evlenip 2005 yılında boşandıklarını, evlilik birliği içinde edinilen aile konutu niteliğindeki 137 ada 2 parselin edinilmesine çalışarak yapmış olduğu katkı nedeniyle taşınmazın değerinin yarısı olan 25.000 TL'nin davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı vekili, 1994 yılında başlayan kooperatif üyeliği peşinatı ile sonraki ödemelerinin davalının babası Hüseyin tarafından gerçekleştirildiğinden davanın reddine karar verilmesini savunmuştur.
@@ -39,6 +41,8 @@ Davacı vekilinin temyiz itirazları açıklanan nedenle yerindedir. Kabulü ile
 
 ## Yargıtay 6. HD 2014/8158 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97443700)
+
 Dava, reklam bedeli alacağının tahsiline yönelik icra takibine yapılan itiraz nedeniyle itirazın iptali istemine ilişkindir.
 
 …
@@ -52,6 +56,8 @@ Dosyada mevcut İstoç Ticaret Merkezi Site çalışma esasları 7. maddesinde; 
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/5924 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119988600)
 
 Davacı vekili, müvekkili ile davalıların murisi A.. O. Ö.. ve P..
 
@@ -71,6 +77,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı H.. Ö.. 
 
 ## Yargıtay 17. HD 2014/1284 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/365097500)
+
 Dava, ortak alana haksız yere müdahale edildiği iddiasına dayalı müdahalenin önlenmesi ve kal istemine ilişkindir.
 
 …
@@ -79,6 +87,8 @@ Somut uyuşmazlıkta, üzerinde kat mülkiyeti kurulmuş olan ve davacının ba�
 
 ## Yargıtay 17. HD 2013/6775 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601783000)
+
 Dava, kat irtifaklı taşınmazda bağımsız bölüm mülkiyetinin devri istemine ilişkindir.
 
 …
@@ -86,6 +96,8 @@ Dava, kat irtifaklı taşınmazda bağımsız bölüm mülkiyetinin devri istemi
 Somut olayda,davaya konu edilen 178 ada 1 parselde kayıtlı taşınmazla ilgili olarak, satış vaadinde bulunan mal sahibi ... ile satış vaadini kabul eden müteahhit ... arasında Kuşadası 2. Noterliğinin ... yevmiye nolu ve 19 Temmuz 1993 tarihli düzenleme şeklinde gayrimenkul satış vaadi ve dubleks daire karşılığı inşaat sözleşmesi yapıldığı, Tapu sicil müdürlüğünün 28/04/2010 tarihli cevabi yazıları ile ana taşınmazdaki kat irtifakının ... 'a vekaleten ... tarafından tesis edildiği, Kooperatifin 28 üyeli olduğu ve davalıların aynı kat irtifakı içinde muhtelif bağımsız bölümlere ait kat irtifaklı tapu malikleri olduğu, davanın,634 sayılı Kat Mülkiyeti kanununun 26/2. maddesi gereğince kat irtifakı sahibi olup davacı kooperatif ortağı olmayan davalılara karşı, kat irtifakı sözleşmesi hükümlerine uygun olarak yükümlülüklerini yerine getirmemeleri sebebiyle davalılara ait kat irtifakı arsa paylarının bedeli karşılığında davacı kooperatife kayıt ve tesciline, istemine ilişkin olduğu anlaşılmıştır.
 
 ## Yargıtay 23. HD 2013/6547 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510249800)
 
 Davacı vekili, müvekkili kooperatifçe ortağı olan davalı hakkında ödenmeyen aidat, elektrik vb. üyelikten kaynaklı toplam ....334,08 TL borcun tahsili amacıyla başlatılan ... takibine davalının itirazının haksız olduğunu ileri sürerek, vaki itirazın iptali ile %40 oranında ... inkar tazminatının tahsilini talep ve dava etmiştir.
 
@@ -106,6 +118,8 @@ SONUÇ: Yukarıda (...) no'lu bentte açıklanan nedenlerle, davacı vekilinin t
 
 ## Yargıtay 1. HD 2012/4175 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/79514100)
+
 Davacı, ortak miras bırakanları babası M.B.Y.'ın kendisinden mal kaçırmak amacıyla ve muvazaalı olarak dava konusu taşınmazları davalı oğluna devrettiğini ileri sürüp, tapu kayıtlarının iptali ile miras payı oranında adına tescilini olmazsa tenkis istemiştir.
 
 Davalı, davanın reddini savunmuştur.
@@ -121,6 +135,8 @@ Hemen belirtilmelidir ki, mirasbırakan kat mülkiyeti kurulduktan sonra adına 
 Davalının bu yöne değinen temyiz itirazları yerindedir. Kabulüyle hükmün açıklanan nedenlerle (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK.'nın 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/1257 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/530784300)
 
 Davacı vekili asıl ve birleşen davada, davalılardan ...’nın müvekkili kooperatifin ortağı olduğunu, kooperatif ana sözleşme hükümlerine aykırı olarak konutunu işyeri amaçlı olarak diğer davalı şirkete kiraya verdiğini, konutta plan ve projeye aykırı olarak tadilatların yapıldığının saptandığını, plan ve projeye aykırı olarak yapılan tüm tadilatların düzeltilerek eski hale getirilmesi ve işyeri olarak kullanılma son verilmesi, konut amaçlı olarak kullanılmasının ihtar edildiğini, ihtarnameye rağmen gerekli düzeltmelerin yapılmadığını, müvekkili kooperatifin 30.6.2002 tarihinde yaptığı genel kurulda ana sözleşmede belirtilen maddeler doğrultusunda üyelere teslimi yapılan konutların amaç dışı kullanılmaması, mecburi dükkanlar dışında sonradan fiilen işyeri ve dükkan olarak kullanılanların genel kuruldan sonra bir ay içinde eski hale iade edilerek konuta dönüştürülmesi, aksi takdirde üyelikten ihraç ve eski hale getirilmesi konusunda tüm harcamaların üyelerden tahsili yoluna gidileceği konusunda karar alındığını ileri sürerek, müvekkili kooperatif tarafından konut olarak kullanılmak amacıyla yapılan taşınmazda anasözleşmeye, plan ve projeye aykırı tadilat yaparak konut vasıflı
 taşınmazı işyerine dönüştürerek kullandıran davalı ortağın ve kullanan davalı kiracının haksız müdahalesinin giderilmesini ve yapılan değişikliklerin eski hale getirilmesini talep ve dava etmiştir.
@@ -141,9 +157,13 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ... vekilin
 
 ## Yargıtay 11. HD 2011/16110 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670330300)
+
 6110 sayılı Kanun’la 2797 sayılı Yargıtay Kanunu’nun 41/a maddesinde yapılan değişiklik uyarınca Yargıtay Hukuk Daireleri arasındaki işbölümünün belirlenmesinde mahkemenin kararındaki nitelendirme esas alınır. Temyize konu mahkeme kararında ise uyuşmazlık, Kat mülkiyeti kurulu 2 parsel üzerinde yapılı ana yapının yöneticiliğini yapan davacı kooperatif genel kurul kararı uyarınca ortak yerlerde otopark ücretinin tahsili istemi olarak değerlendirilmiştir.
 
 ## Yargıtay 1. HD 2011/7712 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78921000)
 
 Davacı, 8 parsel sayılı taşınmazda bulunan zemin kattaki daireyi, davalının haklı ve geçerli nedeni olmadan 2001 yılından beri işgal edilerek kullanıldığını ileri sürerek, elatmanın önlenmesi ve ecrimisile karar verilmesini istemiştir.
 
@@ -163,6 +183,8 @@ Davalının, değinilen hususlara ilişkin temyiz itirazları yerindedir. Kabul�
 
 ## Yargıtay 8. HD 2011/2973 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45345800)
+
 Dava konusu 879 parselde kayıtlı 60/71560 arsa paylı C 3 blok, A/8 kat 652 numaralı bağımsız bölüm kat mülkiyeti kurulmak suretiyle 27.08.1998 tarihinde Fevziye adına tescil edilmiştir. Öncesinde kat irtifaklı olarak S.S. B …
 
 Konut Yapı Kooperatifi ve hissedarları adına kayıtlı iken 634 sayılı Kanun gereğince kat mülkiyetinin oluşturulduğu belirlenmiştir. Bilindiği üzere ve kural olarak, taraflar arasındaki evlilik birliği kesinleşen ilamla sona erdiğine göre; taşınmaz kaydı üzerinde olmayan kişi o yerde oturmaya devam ederse haksız işgalci olacağı kuşkusuzdur. Rızanın geri alındığı tarih ise ihtarnamenin tebliğ edildiği ya da davanın açıldığı gündür. O tarihten itibaren işgalciden ecrimisil ya da haksız işgal tazminatı alınacağı kuşkusuzdur. Mahkemece bu konuda yanılgıya düşülmüş ise de, asıl dava temyize gelmediğinden bu husus bozma nedeni yapılmamıştır.
@@ -172,6 +194,8 @@ Konut Yapı Kooperatifi ve hissedarları adına kayıtlı iken 634 sayılı Kanu
 Yukarıda açıklanan nedenlerle yerinde görülen davalı-birleşen davanın davacısı Osman vekilinin temyiz itirazlarının kabulü ile asıl davada avukatlık ücretine ilişkin, birleşen davanın ise esasına yönelik bölümleri yönünden hükmün HUMK’nın 428. maddesi uyarınca (BOZULMASINA) ve 817 …
 
 ## Yargıtay 23. HD 2011/2681 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687341600)
 
 Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre her iki davanın reddine dair verilen ilk kararın, Yargıtay 11.Hukuk Dairesince bozulması üzerine, bozmaya uyularak yapılan yargılama sonunda bu kez, asıl davanın reddine, karşı davanın ise kabulüne ve müstakil bina verilmesinin mümkün olmadığının anlaşılması ve bozmadan sonra yapılan ıslah ile talebin tazminata dönüştürülmesi doğrultusunda, arsa bedeli hariç müstakil bina bedeli olarak talep edilen 120. 000.
 
@@ -185,6 +209,8 @@ aşılarak tümüyle kabul edildiği anlaşılmıştır.
 SONUÇ: Yukarıda açıklanan nedenlerle, asıl davacı-karşı davalı kooperatif vekilinin temyiz itirazlarının kabulü ile; hükmün temyiz eden asıl davacı-karşı davalı kooperatif yararına BOZULMASINA …
 
 ## Yargıtay 8. HD 2010/3337 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/540820600)
 
 Davacı vekili, evlilik birliği içinde edinilen dükkanın davalı adına satın alındığını, ancak bedelin vekil edeninin kıdem tazminatı ve geliri ile ödendiğini açıklayarak , fazlaya ilişkin hakları saklı tutularak 20.000 TL değer artış payı ve katılma alacağının dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -200,6 +226,8 @@ Davalı vekilinin temyiz itirazlarının açıklanan nedenle kabulü ile HUMK.nu
 
 ## Yargıtay 8. HD 2010/216 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515661600)
+
 Davalı vekili, dava konusu taşınmazın müvekkilinin geliriyle satın alındığını, davacının herhangi bir işte çalışmadığından gelirinin olmadığını açıklayarak davanın reddini savunmuştur.
 
 Mahkemece, bilirkişilerin raporları dikkate alınarak davanın kısmen kabulüne, 17.848,25 TL konuttaki katkı alacağı ile 828 TL eşyalardaki katkı alacağının davalıdan tahsiline, fazlaya ilişkin taleplerin reddine vs, karar verilmiştir.
@@ -212,6 +240,8 @@ Ne var ki, somut olayda, davacı, özellikle Dortmund Yerel Mahkemesi kararında
 Hal böyle olunca, davacının davasının reddine karar vermek gerekirken yazılı olduğu üzere kabul kararı verilmesi doğru değildir. Kabule göre ise, evlenme tarihinden itibaren davalı adına kooperatif üyeliğinin oluştuğu tarih dikkate alınarak en çok bu süre için katkı payı hesaplanması gerekirken evlenme tarihinden itibaren davalı adına kat mülkiyetinin oluştuğu tarih dikkate alınarak kabul kararı verilmesi isabetsizdir. Tüm bu sebeplerle mahalli mahkeme kararının bozulması gerektiği kanaatindeyim. Açıkladığım gerekçelerle Dairenin sayın çoğunluğunun görüşlerine katılmıyorum.
 
 ## Yargıtay 1. HD 2009/13712 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78786900)
 
 Davacılar, kayden paydaşı bulundukları 5545 sayılı parsel üzerine diğer paydaşlarla kat karşılığı inşaat sözleşmesi yapan davalı Kooperatifin kanunun aradığı usul ve şartlara aykırı olarak aldığı ruhsata istinaden bina ihşa ettiğini, kendilerinin inşaat sözleşmesinin tarafı olmadıkları gibi sözleşme yapan hissedarlara de yatki vermediklerini, haklarını koruyabilmek için eksiği bulunan bir daireyi işgal ettiklerini ileri sürüp elatmanın önlenmesi ve binanın yıkımını istemişlerdir.
 
@@ -233,9 +263,13 @@ Davacıların temyiz itirazları yerindedir. Kabulüyle hükmün HUMK'nun 428. m
 
 ## Yargıtay 20. HD 2007/13651 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898727400)
+
 Yargı yeri belirlemesi yapılabilmesi için, ... Mahallesi 463 ada 76 parsel sayılı S.S.... Konut Yapı Kooperatifi adına kat mülkiyeti oluşturulan taşınmaz için kura çekilip ferdi mülkiyete geçilip geçilmediği hususunun belli olması gerektiğinden, buna ilişkin kayıt ve belgelerin gönderilmesi gerekmektedir.
 
 ## Yargıtay 20. HD 2006/13376 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909717300)
 
 Davacı vekili, ... Köyü 2359 parsel üzerindeki 3 Blok 15 nolu bağımsız bölümün tapu kaydı üzerine 2/B şerhi konulduğunu, bu taşınmaz hakkında Hazinenin açtığı tapu iptali ve tescil davasının 3. Asliye Hukuk Mahkemesinin 2002/85 sayılı dosyası ile reddedildiğini ve kesinleştiğini belirterek 2/B şerhinin silinmesini istemiştir.
 

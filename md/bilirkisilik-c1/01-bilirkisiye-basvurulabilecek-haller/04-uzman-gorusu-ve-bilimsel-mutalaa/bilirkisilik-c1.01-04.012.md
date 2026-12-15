@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 15. HD 2026/541 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208371300)
+
 Davacı vekili 12/01/2022 tarihli dilekçesi ile; dava her ne kadar 101.000,00 TL üzerinden açılmışsa da taleplerini kar mahrumiyeti alacaklarına ilişkin bedel artırım ve fazlaya ilişkin her türlü hakları saklı kalması kaydı ile 581,729,00 TL arttırarak toplam 682.729,00 TL ye çıkartıklarını, bedel artırım talebimizin kabulüne karar verilmesini talep etmiştir.
 
 …
@@ -40,6 +42,8 @@ istatistik veri ortalamalarında yer alan analiz oranlarının davacının, dava
 
 ## İstanbul BAM 45. HD 2026/496 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204695000)
+
 İLK DERECE MAHKEMESİ KARARI:İlk Derece Mahkemesinin 23/09/2025 tarihli ilamı ile; " ...Davacının dava dışı sigortalısına ait ... adlı geminin bakım ve onarım işlemleri sırasında meydana gelen hasarın oluşmasında dava dışı sigortalının, davalıların veya üçüncü kişilerin kusurunun bulunup bulunmadığı, varsa kusur oranları, hasarın miktarı konularında rapor hazırlanması için dosya bilirkişi heyetine tevdi edilmiş, dava konusu hasarın meydana gelmesinde davalıların kusurunun bulunmadığı belirtilmiştir. Bilirkişi raporunun dosya kapsamına uygun ve denetime elverişli olması sebebiyle rapora itibar edilmiştir.
 
 …
@@ -47,6 +51,8 @@ istatistik veri ortalamalarında yer alan analiz oranlarının davacının, dava
 Bu sorumluluğunu yerine getirmediği tarafımca değerlendirilen alt yüklenici firma ... in kazanın meydana gelmesinde 2. derecede sorumluluğu bulunması gerektiği düşünüldüğü" tespiti yapılmıştır.Heyetimiz, olayın meydana gelişi ile ilgili olarak, ilgililerin ifade ve beyanları ile dosya içeriği diğer belgelerin değerlendirmesi sonucunda, davalının meydana gelen hasardan ötürü sorumlu tutulamayacağı kanaatine varmış olup, Uzman Görüşü raporunda bulunan bu yöndeki tespite iştirak edilmemiştir.Uzman Görüşü Raporu (Kök Rapor) sonrası, tersane mühendisi tarafından 09/12/2021 tarihinde yapılmış yeni bir beyan üzerine, Kök Raporu hazırlayan Gemi İnşa ve Gemi Makinaları Mühendisi ... tarafından hazırlanan 17/12/2022 tarihli Ek Uzman Görüşü Raporunda; ... (....
 
 ## İstanbul BAM 45. HD 2026/481 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202026700)
 
 Dava konusu yangın olayını bilirkişi Doç. Dr, ..., 24.12.2019 tarihli bilirkişi kök raporunda ve 20.03.202 tarihli bilirkşi ek raporunda, olayı, yangının başlangıç noktasını ve yangının oluş biçimini bilimsel vc teknik olarak kapsamlı bir şekilde tespit ettiği ve açıkladığı görülmektedir. Heyetimiz, dosya üzerinde yaptığı inceleme ve araştıma sonucunda bilirkişinin tespit ve görüşlerine katılıyoruz. Dava konusu ... olaydan bir gün önce yetkili serviste periyodik bakım görmüş olduğu, yangının kabin içinde başladığı tespitleri, yukarıdaki fotoğraflar ile birlikte yapılan açıklamalarla birlikte değerlendirildiğinde, biçerdöverde ''hasara neden olan yangının, bakım esnasında konektör bağlantılarında temas sonucu oluşmuş gevşemelere dayalı meydana gelen ve yüksek dirence neden olan zayıf bağlantının yarattığı aşırı ısınma sonucu meydana gelmiş olduğu ve çevresindeki plastik ve yanabilir aksamı tutuşturmak suretiyle alevli yangına dönüşerek hasara neden olduğu, yangının sebebin verilen servis hizmetine dayalı olarak değerlendirilmesi gerektiği, kanaati belirtilmiştir." şeklindeki bilirkişi tespitine keyetimiz aynen katılmaktadır.
 Ayrıca, 1000 saat çalışma süresince hiçbir sorun çıkarmadan kullanılmakta olan biçerdöverin bakımdan hemen sonraki ilk kullanımda yanmış olması, yangın olayındaki nedensellik bağı için varsayımdan öte yeterli somut veri olduğunu göstermektedir.
@@ -112,6 +118,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin ve davalı .... Şti. v
 
 ## İstanbul BAM 44. HD 2026/395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197805600)
+
 Dava; davacıya ait patentten doğan haklarına tecavüzün ve haksız rekabetin tespiti, önlenmesi, durdurulması ile maddi ve manevi tazminat istemlerine ilişkindir.
 
 …
@@ -129,6 +137,8 @@ Usûl ve yasaya uygun İstanbul Anadolu 2. Fikri ve Sınai Haklar Hukuk Mahkemes
 
 ## İzmir BAM 11. HD 2026/370 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196455300)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
 Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, inceleme konusu genel nakdi ve gayrinakdi kredi sözleşmesinin 53. ve 54. sayfalarında en alt sırada atılı imzalar ile ....'ın mukayese imzaları arasında; tersim biçimi, işleklik derecesi, alışkanlıklar, istif, eğim, doğrultu, seyir, hız ve baskı derecesi bakımından uygunluk ve benzerlikler saptandığından söz konusu imzaların ....'ın eli ürünü olduğu, inceleme konusu genel nakdi ve gayrinakdi kredi sözleşmesinin 53. ve 54. sayfalarındaki "...." yazısı ile ....'ın mukayese yazıları arasında; tersim biçimi, işleklik derecesi, alışkanlıklar, istif, eğim, doğrultu, seyir, hız ve baskı derecesi bakımından uygunluk ve benzerlikler saptandığından söz konusu yazıların ....'ın eli ürünü olduğu, inceleme konusu genel nakdi ve gayrinakdi kredi sözleşmesinin 53. ve 54. sayfasında "Müşterek Borçlu ve Müteselsil Kefil/Kefiller" bölümlerindeki diğer yazılar ile ....'ın mukayese yazıları arasında; tersim biçimi, işleklik derecesi, alışkanlıklar, istif, eğim, doğrultu, seyir, hız ve baskı derecesi bakımından farklılıklar saptandığından, söz konusu yazıların mevcut mukayese yazılarına kıyasla ....ın eli ürünü olmadığının
 anlaşıldığı gerekçesiyle davanın reddine, davacı tarafından açılan davanın haksız ve alacağın likit olduğu kabul edildiğinden hüküm altına alınan redde esas 84.307,91 TL alacak üzerinden hesaplanacak %20 kötüniyet tazminatının davacıdan tahsili ile davalıya verilmesine karar verilmiştir.
@@ -141,6 +151,8 @@ kararda bir hukuka aykırılık bulunmadığından bu kapsamda davacı istinafı
 
 ## İstanbul BAM 44. HD 2026/369 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200426100)
+
 Dosyada davacının ... sayılı ... modele ilişkin bir hükümsüzlük istemi bulunmamakta olduğunu, davacının hükümsüzlük istemi olmamasına rağmen, itiraza konu 06/07/2022 tarihli ihtiyati tedbir kararının gerekçesinde "davalıya ait ... modelin hükümsüzlüğüne," yazılarak taleple bağlılık ilkesi aşılarak ... sayılı ... model dava konusu olmamasına rağmen üçüncü kişilere devri engeller mahiyette ihtiyati tedbir kararı verilmiş olduğunu ve diğer taraftan davacının tecavüzün vaki olmadığının tespiti talebi doğrultusunda dosyada herhangi bir teknik bilirkişi raporu olmamasına rağmen 30.000,00 TL karşılığında ihtiyati tedbir kararı verilmiş olduğunu,marka ve patent hukukuna ilişkin davalarda da, ilk derece mahkemeleri tarafından istikrarlı bir şekilde, dosyada herhangi bir uzman görüşü yahut bilirkişi raporu olmadan ihtiyati tedbir kararları verilmemekte olduğunu, nitekim uyuşmazlıkların esasının genelde teknik incelemeyle aydınlığa kavuşmakta olup, HMK'nın 266. maddesi uyarınca çözümünün hukuk dışında teknik bilgiyi gerektirmekte olduğunu, davacının taleplerinin teknik bir bilgi ve incelemeyi gerektirmesine rağmen herhangi bir bilirkişi incelemesi yaptırılmadan, davacının soyut beyanlarıyla
 ihtiyati tedbir kararı verildiğini, üstelik davacı tarafın dava dilekçesinde İstanbul Anadolu 2. Fikri ve Sınai Haklar Hukuk Mahkemesi 2022/47 D. İş numaralı dosyadan bahsettiğini, işbu davayı açmasının gerekçesi olarak anılan dosyada yaptırılan delil tespiti dosyasını gösterdiğini, yine davacı tarafından sunulan mail yazışmalarında, 2022/47 D. İş numaralı dosyada bilirkişi tarafından yapılan inceleme sonucunda tecavüzün vaki olduğunun tespit edildiğinin yazılı olduğunu, davacıdan sadır olan tüm bu bilgilere rağmen, mahkeme tarafından Anadolu 2. FSHHM 22/47 D.
 
@@ -150,10 +162,14 @@ ihtiyati tedbir kararı verildiğini, üstelik davacı tarafın dava dilekçesin
 
 ## İstanbul BAM 44. HD 2026/351 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198929300)
+
 Numaralı belge ve ekleri ile ...'nin ... için bastırdığı broşür olduğu, broşür ve anlatımlarda tek tek, ... numaralı faydalı modelin istemlerinde yer alan unsurlardan teknik zorunluluk gereği bulunması gereken unsurlar ismen sayılmamakla beraber faydalı modelin tüm unsurlarının ve çalışma prensibinin ... broşüründe anlatıldığı, esas dava bakımından dava konusu faydalı modelin istemlerinde yer alan unsurların davalı tarafça kullanıldığı beyan edilen ve broşürle tanıtımı yapılan ... siteminde var olduğu bu anlamda davalı faaliyetinin... numaralı faydalı modelin kapsamında kaldığı, karşı dava bakımından dosyaya sunulan deliller ve davalı/karşı davacı tarafça sunulan Uzman görüşündeki bağlantı delillerin dikkate alınmasıyla dava konusu faydalı modelin istemlerinin karşılandığı, dava konusu ... numaralı faydalı modelin 1 numaralı isteminde korunmak istenen tüm unsurların dosyaya delil olarak sunulan video bağlantılar, ... broşürü, ... firmasına ait kayıtlarda yer aldığı, karşı Davacılar tarafından dosyaya sunulan delillerin dokümanların/yayınların) bazılarının kamuya sunulma tarihlerinin belirsiz olması, bazılarının da hükümsüzlüğü talep edilen faydalı modelin istemlerinde korunmak
 istenen unsurların var olup olmadığının teknik olarak değerlendirilmesine olanak tanıtacak özellikte olmadığından değerlendirilememiş olmakla birlikte, yukarıdaki web sitelerinde dava konusu faydalı modelin başvuru tarihinden önce kamuya açıklanmış olan videolar ve fotoğraflar dikkate alındığında dava konusu ... numaralı faydalı modelin 1 numaralı isteminin yenilik kriterini karşılamadığı "belirtilmiştir Hükümsüzlük davası baştan itibaren sonuç doğuracağından öncelikle karşı davanın incelenmesi gerekmektedir.Somut olayda, karşı davada, davalı/karşı davacı tarafından davacı adına... numara ile tescili faydalı modelin hükümsüzlüğünün talep ve dava edildiği anlaşılmaktadır. Dava dışı ...
 
 ## İstanbul BAM 45. HD 2026/318 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197525100)
 
 Şirketin öz kaynaklarının 31.12.2023 tarihi itibariyle TTK 376/3. Maddesinde tanımlanan aktiflerin satış fiyatı esasına göre değerleme yapıldığında 6.865.852,41 TL olarak bulunmuştur. Yukarıda tabloda da görüldüğü üzere şirketin değer Bilançolarına göre Özvarlığını korumakla birlikte borca batık olmadığı dolayısı ile iflas şartlarının oluşmadığı..." belirtilmiştir.Uzman görüşü akabinde bilirkişi heyetinden alınan ek raporda;"Uzman raporunda davacı şirketin mal sattığı şirketlere ilişkin bilgiler verilmiş ve davacı şirketin faaliyetinin devam ettiği belirtilmiştir. Davacı şirketin mal sattığı şirketlerde bir hissesi bulunmamaktadır. Bu şirketlerin ortakları farklıdır. Söz konusu şirketlerin mali tabloları ile davacı şirketin mali mali tabloları konsolide edilemez. Bayilik ve franchising ilişkisinin, davacı şirketin borcunu azaltacak bir etkisi yoktur. Davacı şirketten mal alan şirketler, davacı şirketin bağlı ortağı ve iştiraki değildirler. Olayımızda önemli olan, davacı şirketin başından beri kâr elde edememesidir.
 Davacı şirket sürekli olarak zarar etmiş ve bu nedenle borca batık hale gelmiştir.Davacı şirketin iflâstan kurtulabilmesi için borca batıklığın ortadan kaldırılması şarttır. Borca batıklık giderilmediği sürece başka yolların da denenmesi mümkün değildir.Borca batıklıktan kurtulmanın birçok yöntemi vardır. Sermaye artırımı, kârlılık bunların başında gelmektedir.Uygulamada mevcut zararın giderilmesi, ortaklarca karşılanması gibi yollar da kullanılmaktadır. Ortaklara olan borçların sermayeye ilâvesi veya ortakların alacaklarından vazgeçmesi de kolay bir yöntemdir.Uzman raporunda, davacı şirketten mal satın alan firmalar için ilişkili şirket nitelendirilmesi yapılmaktadır. Bu görüşe katılmamız mümkün olmasa da, eğer bu görüşte ısrar ediliyorsa, bu firmalar davacı şirkete fiyat farkı ödeyerek, zarar etmesini önleyebilirler.

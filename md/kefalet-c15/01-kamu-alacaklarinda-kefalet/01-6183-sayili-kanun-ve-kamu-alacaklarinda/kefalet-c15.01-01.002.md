@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 7. D. 2021/3580 E., 2023/4191 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075825100)
+
 İlk Derece Mahkemesi Kararının Özeti:
 Bozma kararı üzerine, davacı adına tescilli gümrük giriş beyannamelerinden kaynaklanan amme alacaklarının ödenmesini güvence altına almak amacıyla verilen teminat mektuplarının, ilgili gümrük beyannamesinden kaynaklanan borç kalemlerinin ödenmesi, taahhütlerin yerine getirilmesi ile bu hususların belgelerle de tevsik edilmesi halinde iade edilebileceği, davacı tarafından iadesi talep edilen teminat mektuplarına ilişkin borçların ve taahhütlerin yerine getirilmesi durumuna ilişkin olarak yapılacak incelemeye esas olmak üzere Mahkemelerince verilen ara kararları ile taraflardan bilgi ve belge istenilmiş olmasına rağmen, davacı tarafından ödeme makbuzu, taahhütlerin yerine getirildiğine veya dahilde işleme izin belgelerinin ihracat taahhütlerinin kapandığına dair herhangi bir belgenin ibraz edilmemiş olması ve davalı idarece de, söz konusu belgelerin kayıtlarında yer almadığı ve davacı adına kayıtlı dahilde işleme izin belgelerinin iptalinden kaynaklanan ödenmemiş amme alacağının bulunduğunun bildirilmesi nedeniyle, ödenmeyen kamu alacağının tahsiline yönelik işlemlerin varlığı karşısında teminat mektuplarının iade edilmemesi yolundaki işlemde hukuka aykırılık görülmediği gerekçesiyle
 davanın reddine karar verilmiştir.
@@ -37,6 +39,8 @@ hükümlerine yer verilmiştir.
 
 ## Danıştay 13. D. 2023/2159 E., 2023/4105 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041676000)
+
 Davacının kefil olarak sorumlu tutulduğu şirketin ... Kapital'den kullanmış olduğu kredi borçları nedeniyle dava konusu takip işleminin tesis edildiği, ... Kapital'in ortaklık yapısı ve ...a tüzel kişi ortaklarının ortaklık yapısına ilişkin idarece gönderilen tablodan, ... Sanayi Yatırım ve Turizm Anonim Şirketi'nin, (Eski Unvanı: ... İnşaat Taahhüt İthalat İhracat Limited Şirketi) ...a'nın % 94,80 hissedarı olduğu, ... Holding Anonim Şirketi'nin ise % 5,06 hissedar olduğu, ... Sanayi Yatırım ve Turizm Anonim Şirketi'nin ve ... Holding Anonim Şirketi'nin hissedarları arasında davacının da yer aldığı, davacının kefil olduğu şirketin ...a'nın hakim ortağı olan ... Grubu'na dahil kişiler arasında yer aldığı, 6183 sayılı Kanun'un 57. maddesinde, kefilin bu kanun hükümlerine göre ve aynen asıl borçluların tabi tutuldukları usullerle takip olunacağının hükme bağlandığı dolayısıyla davacının kefil sıfatıyla 6183 sayılı Kanun kapsamında takip edilmesinde hukuka aykırılık bulunmadığı, …
 
 …
@@ -44,6 +48,8 @@ Davacının kefil olarak sorumlu tutulduğu şirketin ... Kapital'den kullanmı�
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun gerekçeli olarak reddi yolundaki … Bölge İdare Mahkemesi ... İdari Dava Dairesi'nin … tarih ve E:…, K:… sayılı temyize konu kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından, anılan Bölge İdare Mahkemesi kararının ONANMASINA …
 
 ## Danıştay 13. D. 2023/2876 E., 2023/3714 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042251400)
 
 Bölge İdare Mahkemesi kararının özeti:
 
@@ -62,6 +68,8 @@ olduğu, bir başka deyişle, Fon tarafından ancak 4389 ve 5411 sayılı Kanunl
 Davanın reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun kabulü ile dava konusu işlemin iptali yolundaki … Bölge İdare Mahkemesi ... İdari Dava Dairesi'nin … tarih ve E:…, K:… sayılı temyize konu kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından, anılan Bölge İdare Mahkemesi kararının ONANMASINA …
 
 ## Danıştay 13. D. 2023/924 E., 2023/2504 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011988500)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesi'nce verilen …
 
@@ -125,6 +133,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare M
 
 ## Danıştay 3. D. 2021/405 E., 2023/1352 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913015500)
+
 Dava konusu istem: Davacının kanuni temsilcisi olduğu … Otomotiv Servis Hizmetleri Ticaret Limited Şirketi'nin vergi borçlarının tecili için teminat olarak gösterdiği ''Kocaeli ili, Gebze İlçesi, … Köyü, … ada, … parsel, … nolu bağımsız bölüm" de bulunan taşınmazı üzerine uygulanan haczin kaldırılması istemine ilişkindir.
 
 …
@@ -137,6 +147,8 @@ Temyize konu Vergi Dava Dairesi kararının BOZULMASINA …
 
 ## Danıştay 9. D. 2021/512 E., 2023/895 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/959437500)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -148,6 +160,8 @@ Aynı Kanunu'nun Kanundaki terimler başlıklı 3. maddesinde, Amme borçlusu ve
 … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının yukarıda belirtilen gerekçeyle ONANMASINA …
 
 ## Danıştay 4. D. 2019/6729 E., 2022/6573 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892879000)
 
 İlk Derece Mahkemesi kararının özeti: … Vergi Mahkemesince verilen … tarih ve E:…, K:
 
@@ -165,9 +179,13 @@ Anılan Vergi Dava Dairesi kararının 009 sayılı ödeme emrinin ilgili kısı
 
 ## Danıştay 3. D. 2022/2981 E., 2022/5816 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888697600)
+
 Bölge İdare Mahkemesi kararının özeti: 6183 sayılı Kanun'un 3. maddesinde "amme borçlusu veya borçlu" teriminin, amme alacağını ödemek mecburiyetinde olan hakiki ve hükmi şahısları ve bunların kanuni temsilci veya mirasçılarını ve vergi mükelleflerini, vergi sorumlusunu, kefili ve yabancı şahıs ve kurumlar temsilcilerini ifade edeceğinin belirtildiği, anılan hükümde sınırlı olarak sayılanların kamu borçlusu veya borçlu sıfatını haiz olduğundan koşulların gerçekleşmesi durumunda, bunlar adına ihtiyati haciz işlemi tesis edilebileceği, ancak, sayılanlar arasında limited şirket ortaklarına yer verilmediğinden, dolayısıyla limited şirket ortakları "kamu borçlusu veya borçlu" tanımında yer almadığından, ortaklar adına bu sıfatlarından hareketle ihtiyati haciz işlemi tesis edilmesi anılan hükümlere uygun düşmediği, dava konusu olayda da, davacı, hakkında ihtiyati tahakkuk ve ihtiyati haciz işlemleri tesis edilen limited şirketin yalnızca ortağı olup, bu sıfat kendisine "kamu borçlusu veya borçlu" sıfatını kazandırmadığından, dava konusu ihtiyati hacizde hukuka uygunluk görülmediği gerekçesiyle istinaf başvurusu reddedilmiştir.
 
 ## Danıştay 13. D. 2019/1022 E., 2022/4135 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872331800)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesi'nce, Dairemizin 11/03/2015 tarih ve E:2012/3043, K:2015/961 sayılı bozma kararına uyularak verilen kararda; ... tarih ve ... sayılı Fon Kurulu kararı ile toplam 74 gerçek ve tüzel kişiye ait kurumsal kredi borçlarından kaynaklanan ve 08/06/2007 tarihi itibarıyla temerrüt faizi ile birlikte 53.166.444,36-TL olan Fon alacağının 2004 sayılı Kanun uyarınca başlatılan icra takiplerinden sarfınazar edilerek tüm teminatları üzerinden, borçlu ve kefiller ile ilgili olarak kaldığı yerden 6183 sayılı Kanun hükümleri uyarınca tahsiline karar verildiği, bu karar ekinde yer alan listede ... Tekstil San. ve Tic. Ltd. Şti.'nin ... A.Ş.'den kullandığı kredilerden kaynaklı birikmiş alacak tutarının temlik tarihi itibarıyla 234.145,00-TL, alacağın 6183 sayılı Kanun hükümlerine göre hesaplanan toplam tutarının ise 486.621,00-TL olarak gösterildiği, bu tutarın adı geçen şirketten ve aralarında davacının da bulunduğu müşterek borçlu müteselsil kefillerden talep edilen toplam borç tutarı olduğu, davacının ... Tekstil San. ve Tic. Ltd.
 Şti.'nin hissedarı ve kefili olduğu dönemde, 09/10/1997 tarihi itibarıyla 23.191,85-TL ihtarname bedeli, 829,71-TL Banka dönemindeki masraf borç kısmı, 08/06/2007 tarihi itibarıyla 466.973,00-TL birikmiş faiz ve 398,00-TL Fon'a devir sonrası masraftan, 4.772,00-TL Banka dönemindeki yapılan tahsilat miktarı düşüldükten sonra kalan miktardan sorumlu tutulduğu, davacının hissedarı ve kefili olduğu ...Tekstil San. ve Tic. Ltd. Şti. tarafından Fon'a devredilen ...
@@ -179,6 +197,8 @@ A.Ş.'den kullanılan kredilerin geri ödenmemesi, meblağın büyüklüğü ve 
 
 ## Danıştay 13. D. 2020/1174 E., 2022/3719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933570300)
+
 İlk Derece Mahkemesi kararının özeti: .... İdare Mahkemesi'nce ... tarih ve E..., K:... sayılı kararda; davacının ... 23/03/2000 tarihli genel kurul kararı ile iki yıl süre ile yönetim kurulu üyeliğine seçildiği, ...'ın kefaleti altında ... Yağ Sanayi ve Ticaret A.Ş.'ne 29/11/1999 tarihli genel kredi sözleşmesi ile ... A.Ş. tarafından 1.000.000,00-TL tutarında teminat mektubu verildiği, bu mektubun 208.800,00-TL'lik kısmının muhatabın talebiyle tahsil edildiği, geriye 791.000,00-TL borcun kaldığı, kalan ve takibe konu edilen alacağın, anılan bankaca 01/11/2000 tarihinde düzenlenen ihtarname ile kat edildiği, daha sonra söz konusu alacağın ... A.Ş tarafından, Fon'a, 10/08/2001 tarihli alacağın temliki sözleşmesi ile temlik edildiği, davalı idarece kalan ihtarname bakiyesinin 805.800,00-TL, birikmiş temerrüt faiz tutarının 1.017.619,00-TL, sair giderlerin 1.106,00-TL, temlik sonrası masrafın 523,00-TL ve toplamda 1.825.048,00-TL asıl alacak, 9.849.485,00-TL gecikme zammı olmak üzere toplam 11.674.533,00-TL Fon alacağının hesaplandığı, ... Yağ Sanayi ve Ticaret A.Ş. (borçlu) ve Tasfiye Halinde ...
 (kefil) hakkında 6183 sayılı Kanun kapsamında yapılan mal varlığı araştırması sonucu borcu karşılayacak düzeyde mal varlığına rastlanılmadığından, amme alacağının tahsilini teminen dava konusu işlemin tesis edildiği, davacının 11.674.533,00-TL tutarındaki Fon alacağından kanunî temsilci sıfatı ile 6183 sayılı Kanun'un Mükerrer 35. maddesi gereğince sorumlu olduğu, mevzuat uyarınca temerrüt faizi ve gecikme zammı uygulandığı, bu nedenle, dava konusu ödemeye çağrı mektubunda hukuka aykırılık bulunmadığı sonucuna ulaşılmıştır.
 
@@ -188,6 +208,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay 7. D. 2021/5036 E., 2022/3605 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880001200)
+
 İlk Derece Mahkemesi kararının özeti: ... Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla, asıl amme borçlusu şirket adına 2008 ve 2009 yıllarında tescilli beyannameler nedeniyle alınan ek tahakkuk ve ceza kararlarının 4458 sayılı Gümrük Kanunu'nun 197. maddesi uyarınca gümrük yükümlülüğünün doğduğu tarihten itibaren üç yıl geçtikten sonra, 02/12/2015 tarihinde tebliğ edildiği, dolayısıyla zamanaşımına uğrayan söz konusu alacakların tahsili amacıyla davacı adına şirket ortağı sıfatıyla düzenlenen ödeme emrinde hukuka uyarlık görülmediği gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
 
 …
@@ -196,6 +218,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 Amme alacağının doğduğu ve ödenmesi gerektiği zamanlarda pay sahiplerinin farklı şahıslar olmaları halinde bu şahıslar, amme alacağının ödenmesinden birinci fıkra hükmüne göre müteselsilen sorumlu tutulur.” hükmüne yer verilmiş, 55. maddesinin 1. fıkrasında, amme alacağını vadesinde ödemeyenlere borçlarını ödemeleri lüzumunun bir ödeme emri ile tebliğ olunacağı, 58. maddesinin 1. fıkrasının olay tarihinde yürürlükte bulunan şeklinde, kendisine ödeme emri tebliğ olunan şahsın 7 gün içinde böyle bir borcu olmadığı, kısmen ödediği, alacağın zamanaşımına uğradığı iddialarıyla dava açabileceği, 8. maddesinde de, hilafına bir hüküm bulunmadıkça bu kanunda yazılı müddetlerin hesaplanmasında ve tebliğlerin yapılmasında Vergi Usul Kanunu hükümleri tatbik olunacağını hükme bağlanmıştır.
 
 ## Danıştay 13. D. 2017/1750 E., 2022/3525 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/928290300)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesi'nce verilen …
 
@@ -249,6 +273,8 @@ Davanın reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusu
 
 ## Danıştay 7. D. 2020/959 E., 2022/2730 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788086100)
+
 İlk Derece Mahkemesi kararının özeti: ...Vergi Mahkemesinin ...tarih ve E:..., K:...sayılı kararıyla; dahilde işleme rejimi kapsamında yapılan ithalatlarda gümrük yükümlülüğü rejim şartlarının ihlali halinde doğmakta olup, vergilerin de bu tarihten itibaren üç yıl içinde tebliğ edilmesi gerektiği; olayda, 10/03/2010 tarihinde yararlanma süresi sona eren dahilde işleme izin belgesinin kapatılıp kapatılmadığı hususu araştırılmadan süre bitiminden itibaren beş yılı aşkın süre geçtikten sonra 29/12/2015 tarihli Resmi Gazete'de yayımlanan ilanla belgenin re'sen kapatıldığı ve rejim şartlarının ihlal edildiğinin öğrenildiğinden bahisle zamanaşımı süresi geçirilerek yapılan tahakkuklarda hukuka uyarlık görülmediği gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
 
 …
@@ -261,6 +287,8 @@ Davanın reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusu
 
 ## Danıştay 4. D. 2020/438 E., 2022/580 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771965500)
+
 Dosyanın incelenmesinden; davacının ortağı olduğu ... Araştırma Danışmanlık ve Tur. Ltd. Şti. hakkında 2010, 2011 ve 2012 yılı hesaplarının incelenmesi neticesinde düzenlenen … tarih ve … sayılı Vergi Tekniği Raporu ile şirketin incelenen dönemlerde hizmet ifasına dayanan gerçek anlamda bir ticari faaliyetinin bulunmadığı, düzenlediği faturaların sahte faturalar olarak kabul edilmesi gerektiği sonucuna varılarak, şirket hakkında düzenlenen … tarih ve …, …, …, …, …, …, …, …, …, …, …, … sayılı Vergi İnceleme Raporları dayanak gösterilerek şirket hakkında tarhiyatlar yapılması üzerine … Vergi Mahkemesinde …, …, …, …, …, …, …, …, …, …, …, … Esas sayılı dosyalarında tarhiyatların iptali istemiyle açılan davalarda tarhiyatların dayanağı … tarih ve … sayılı Vergi Tekniği Raporunun tebliğ edilmemesi sebebiyle savunma hakkının ihlal edildiği gerekçesiyle Mahkemesince davaların kabulüne ve tarhiyatların iptaline karar verildiği, Danıştay Dördüncü Dairesi tarafından yerel mahkeme kararlarının bozulduğu, bu arada davalı idarece 2010, 2011, 2012 dönemlerine ait tarhiyatlara ilişkin yeniden ihbarnameler düzenlenerek davacıya tebliğ edilmesi üzerine …
 Vergi Mahkemesince ikinci kere düzenlenen ihbarnameler dava konusu edilerek tarhiyatların iptali istemiyle …, …, …, …, …, …, …, …, …, …, …, … Esas sayılı dosyalarda davalar açıldığı, Mahkeme tarafından bir kısım davalar hakkında kısmen kabul, kısmen ret bir kısmı hakkında dava ret kararları verildiği, söz konusu kararların Danıştay Dördüncü Dairesi tarafından bir kısmının onandığı, bir kısmının kısmen onanıp, kısmen bozulduğu, davalı idarece iki no'lu ihbarnameler düzenlenerek şirkete 16/05/2017 tarihinde tebliğ edildiği, iki no'lu ihbarnamelere karşı dava açılmayarak kesinleşmesi üzerine şirket hakkında ödeme emri düzenlendiği, şirket hakkındaki ödeme emrinin iptali istemiyle ...Vergi Mahkemesinde … Esas sayılı dosyada açılan davanın reddine karar verilerek amme alacağının kesinleştirildiği görülmüş olup, davacının ortağı olduğu … Araştırma Danışmanlık ve Tur. Ltd.
 Şti. hakkında ihtiyati tahakkuk ve ihtiyati haciz işlemi uygulanması yönünde Marmara Küçük ve Orta Ölçekli Mükellefler Grup Başkanlığının … tarih ve … sayılı yazısında şirket ortakları hakkında da hisseleri oranında ihtiyati haciz kararı alınması gerektiğinin belirtilmesi üzerine … tarih ve … sayılı işlemle şirket ortağı olan davacı hakkında %80 hissesi oranında ihtiyati haciz kararı alındığı anlaşılmıştır.
@@ -272,6 +300,8 @@ Kamu borçlusu teriminin; kamu alacağını ödemek zorunda olan gerçek veya t�
 Temyize konu … Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 4. D. 2017/2571 E., 2021/10768 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783405800)
 
 İlk Derece Mahkemesi kararının özeti: ....
 

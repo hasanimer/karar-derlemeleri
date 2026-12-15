@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 23. HD 2026/452 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199699900)
+
 Davacı vekili özetle: Davacının, 21.06.2005 tarihli sözleşme ile davalı kooperatife 2400,00 TL giriş aidatı ödeyerek üye olduğunu ve bu tarihten itibaren 2012 yılının Temmuz ayı da dahil olmak üzere aidatlarını her ay muntazam bir şekilde ödediğini, daha sonra kooperatif yönetimine yazılı bir dilekçe vererek üyelikten ayrıldığını ve kendisine ödediği aidatların iade edileceği söylenmiş olmasına rağmen herhangi bir ödeme yapılmadığını, 28.06.2013 ve 29.06.2014 tarihli genel kurul tutanakları incelendiğinde üyelikten ayrılan üyelerin aidatlarının ödenmesinin üç yıl ertelendiğinin görüldüğünü, genel kurul kararı bağlayıcı olduğundan bu alacağın bu karar tarihinden itibaren 3 yıl sonra istenebilir hale geleceğini ileri sürerek, fazlaya dair talep ve dava hakları saklı kalmak kaydıyla, üye aidatının şimdilik 31.920,00 TL'sinin ve 1.500,00 TL tapu masrafının her bir aidatın ödeme tarihinden ve tapu masrafının ödendiği tarihten itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
 
 Davalı vekili özetle: Alacak haklarının zamanaşımına uğradığını, davacının 10.07.2012 tarihli istifa dilekçesi ile istifa ettiğini ve 04.09.2012 tarihli kabul kararı ile istifasının kabul edildiğini ve üyeliğinin düştüğünü, çıkan ve çıkarılan ortaklar ile mirasçılarının alacak ve haklarının bunları isteyebilecekleri günden başlayarak beş yıl geçmekle zamanaşımına uğradığını, 3 yıl erteleme kararının şartlarının oluşmadığını ve istifasının kabulünde davacının alacaklı olması halinde 3 yıl erteleme kararının uygulanmasına dair Genel Kurul kararına istinaden alınmış bir kararın da mevcut olmadığını, bu bahisle erteleme şartları oluşmadığından zamanaşımı 29.08.2013 yılında başladığını ve 29.08.2018 yılında dolduğunu savunarak, davanın reddini istemiştir.
@@ -34,6 +36,8 @@ Somut olayda, hükme esas alınan bilirkişi raporunda, davacının ihracının 
 Eskişehir Asliye Ticaret Mahkemesi'nin 2019/322E., 2021/267K. sayılı 25/02/2021 tarihli kararın kaldırılmasına ve davanın yeniden görülmesi için dosyanın kararı veren mahkemeye gönderilmesine …
 
 ## Sakarya BAM 5. HD 2026/35 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186760700)
 
 Davacı vekili dava dilekçesinde; davalı İSU tarafından hukuki dayanaktan yoksun "ortak abonelik uygulaması" adı altında faturalar düzenlendiğini, bu faturaların tahsili için müvekkili aleyhine MTS 2023/923991 E nolu dosya ile takip başlatıldığını, takibe yapılan itirazlarının reddedilmesi üzerine Kocaeli İcra Müdürlüğü 2024/3935 E sayılı dosyası ile takibin kesinleştiğini belirttiğini, icra tehdidi altında dosyaya 17.01.2024 tarihinde 84.649,00 TL ve 01.02.2024 tarihinde 2.818,33 TL olmak üzere toplam 87.467,33 TL ödeme yapıldığını beyan ederek; müvekkilinin Kocaeli İcra Müdürlüğü 2024/3935 E nolu dosyasına borçsuz olduğunun tespiti ile icra dosyasına yapılan 87.467,33 TL ödemenin, ödeme tarihlerinden itibaren işleyecek ticari avans faizi, asıl alacağın %20'sinden az olmamak kaydıyla kötü niyet tazminatı ve vekalet ücreti ile birlikte davalıdan istirdatını talep ve dava etmiş, davacı ayrıca, ortak abonelik uygulamasının hukuka aykırı olduğunu, davalı kurumun altyapı arıza ve bakımsızlıklardan kaynaklı kayıp kaçak sulardan müvekkil kooperatifin sorumlu olmadığını ve caminin su giderinin de müvekkile yüklendiğini iddia etmiştir.
 
@@ -51,6 +55,8 @@ Mahkemece bekletici mesele yapılan ve aynı ihtilafa ilişkin açılan itirazı
 Davacı kooperatifi oluşturan dükkanlar arasını bölen sokak, cadde ve bulvarların mülkiyetinin müvekkil kooperatife ait olmadığı, Kartepe Belediye Başkanlığı'na ait olduğu ve bu yolların 24 saat kamuya açık olduğu, böylece davalının ortak abonelik uygulamasının ve bu doğrultuda tahakkuk ettirilen faturaların ve bu faturalar dayanak yapılarak başlattığı icra takibinin hukuka aykırı olduğundan kesinleşen icra takibi nedeniyle ödenen bedelin iadesine dair Mahkeme kararında bir isabetsizlik bulunmamıştır.
 
 ## İstanbul BAM 45. HD 2025/1196 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183054600)
 
 Davalı vekili cevap dilekçesinde özetle; öncelikle davanın hukuki yarar dava şartı noksanlığı sebebiyle usulden reddi gerektiğini, Kooperatifi'nin 2016 yılına ait 21/10/2017 tarihli olağan genel kurul toplantısının 10.maddesinde ayrıca önceki tarihli muhtelif genel kurullarda alınan kararlarda Kooperatifler Kanununun 17/2.
 
@@ -82,10 +88,14 @@ H Ü K Ü M : Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin is
 
 ## İstanbul BAM 3. HD 2024/2785 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075266500)
+
 Bu çerçevede, aslında ispat ölçüsü bakımından bir yenilik getiril- memekle birlikte, “yaklaşık ispat” kavramı kullanılarak, doktrinde kabul gören ifade tasarıya alınmış, ayrıca burada hem tam ispatın aranmadığı belirtilmiş hem de basit bir iddianın yeterli olmadığı vurgulanmak istenmiştir.Somut olayda;Davacı kooperatif ile davalılar ... ve ... arasında Tekirdağ İli, Ergene İlçesi, Esenler ... ada ... parsel nolu taşınmazın 2.700.000,00 TL bedelle davacıya satışı hususunda anlaşmaya varıldığı, bu sözleşme gereğince, sözleşme tarihinde davacı tarafça 500.000,00 TL kaparo verildiği, ayrıca ... tarafından ...'e, 12.10.2023 tarihinde "Ergene, Esenler, ... ada ... parsel ödeme" açıklaması ile 100.000,00 TL ve ... tarafından ...'e 12.01.2024 tarihinde "... adına kayıtlı Ergene Esenler ... ada ... parselin ödemesi" açıklaması ile 700.000,00 TL gönderildiği, ancak taşınmazın davacıya devrine ilişkin resmi işlemin yapılmadığı ve taşınmazın dava dışı kişiye satılıp devredildiği hususu dosyada mübrez sözleşme, banka dekontları, ihtarname, tapu kaydı ile yaklaşık olarak ispatlanmıştır.Davacı taraf ödenen paranın bir kısımının iade edildiğini, iade edilmeyen kısım için takip yapıldığını,
 borçluların itirazına rağmen daha sonra bir kısım daha ödeme yapıldığını, bakiye kısmın ödenmediğini beyanla ihtiyati haciz talep etmektedir. Dosya kapsamına göre, ... tarafından ...'e, ... tarafından ...'a yapılan ödemelerin dayanak sözleşme ile ilgili olup olmadığı hususu yargılama sırasında toplanacak deliller ile açıklığa kavuşturulacak olup davacı kooperatif tarafından ödendiği yaklaşık olarak ispatlanan 500.000,00 TL'lik kapora yönünden ihtiyati haciz kararı verilmesi gerektiği sonu- cuna varılmıştır.Açıklanan nedenlerle, ilk derece mahkemesince verilen kararda maddi vakıa ve hukuki değerlendirme noktasında usul ve yasaya aykırılık tespit edilmekle, davacının istinaf başvurusunun kabulüne, tespit edilen eksiklik yargılama gerektirmediğinden HMK 353/1-b-2 md gereğince, esasa ilişkin olarak yeniden aşağıdaki şekilde ara karar vermek gerekmiştir.
 
 ## İzmir BAM 20. HD 2024/1372 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076193000)
 
 Davacı vekili dava dilekçesinde özetle, müvekkili ...'ın kooperatifin satışa çıkardığı ... pafta, ... ada, ... parselde yapılan binanın 6.kat 26 no.lu dairesini 75.000,00 TL karşılığında 2011 yılı Temmuz ayında satın aldığını, 10.000,00 TL'sini peşin ödediğini, daha sonra dilekçe ekinde belirttikleri makbuzlar ile satış bedelinin tamamını ödediğini, ayrıca tapu masraflarının da ödendiğini, müvekkilinin paranın tamamını kooperatif görevlisi ...'a ödediğini, taşınmazın satın alma döneminde ...'ın kooperatif başkanı, ...'nın yönetim kurulu üyesi ve ...'ın kooperatif muhasebe görevlisi olduğunu, daireyi satın alırken sözlü olarak satın alma anlaşması yapıldığını, elden yapılan 10.000,00 TL için ödeme zamanında müvekkiline makbuz verilmediğini, makbuzların daha sonra düzenlendiğini, satın alma sözleşmesinden sonra kooperatif görevlisi ...'ın müvekkilinin kayınpederini arayarak şimdi o fiyata veremeyeceklerini, daireyi 100.000,00 TL'ye satabileceklerini söylediğini, bunun üzerine müvekkilinin kayınpederinin ödedikleri parayı geri istediğini, ancak karşı tarafın parayı iade etme yoluna gitmediğini, müvekkilini oyaladığını, kooperatif yetkililerinin paraya ihtiyaçları olduğunu
 söylediklerini, müvekkilinin de 2.000,00 TL daha ödeme yaptığını, ancak ödeme zamanında yine makbuz kesmediklerini, sonra keseceklerini söylediklerini, 28/05/2012 tarihinde sözleşme yapmak için tekrar müvekkilini çağırdıklarını, müvekkilinin 8.000,00 TL daha ödediğini ve sözleşmeyi imzaladıklarını, sözleşmeye göre 6.kat 26 no.lu dairenin 75.000,00 TL bedelle anahtar teslimi olarak müvekkiline satıldığını, müvekkilinden sadece çevre düzenlemesi ve altyapı için para isteneceğinin yazılı olduğunu, müvekkilinin yapmış olduğu ödemelerin asla bir kooperatifin aidat ve ara ödemesi şeklinde olmayıp tamamen satış bedelinin ödenmesini amaçladığını, yapılan ödemeler için tek makbuz düzenlenmediğini ve tek makbuz yerine birden fazla makbuz ödemesi düzenlenerek aidat ödemesi intibası verilmeye çalışıldığını, hatta bazı makbuzlara kooperatif borcu, bazı makbuzlara aidat borcu yazıldığını, müvekkilinin bağımsız bölümün teslimini talep etmesine rağmen kooperatif yöneticilerinin kat irtifakı çıkmadığını, kura çekilmediğini, tapuların hepsinin beraber çıkacağını, müvekkilinin kuraya girmeyeceğini söyleyerek müvekkilini oyaladığını, satış bedeli ve tapu masrafları ödendikten sonra kooperatif
@@ -113,6 +123,8 @@ Davacı vekilinin istinaf itirazlarının KABULÜNE; İzmir 3. Asliye Ticaret Ma
 
 ## Kayseri BAM 6. HD 2024/33 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982754600)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili ...'ın davalı kooperatifin üyeliğinden ...tarihinde Kayseri 9.
 
 …
@@ -129,6 +141,8 @@ Hukuk Dairesi 2016/9049 Esas 2020/1960 Karar, 2013/5291 Esas 2013/6520 Karar ) D
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 11/10/2023 tarih ve 2022/712 E. - 2023/878 K. sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2023/296 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867245900)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
 Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davacının davalı kooperatifin ortağı iken istifa etmek suretiyle ortaklıktan ayrıldığı, 09.02.2016 tarihli istifa dilekçesinin, 14.03.2016 tarih ve 2016/08 sayılı kararla kabul edildiği, buna göre taraflar arasındaki ortaklık ilişkisinin 2016 yılında sona erdiği, ortaklığı sona erenlerin sermaye ve diğer alacaklarının, ayrıldığı yılın bilançosuna göre hesaplanıp, bilanço tarihinden itibaren bir ay içinde ödenmesi gerektiği, bilanço tarihinin bilançonun genel kurulca onaylanarak kesinleştiği tarih olarak kabul edildiği, 2016 yılına ait olağan genel kurul toplantısının 30.06.2017 tarihinde yapılmasının kararlaştırıldığı, 30.06.2017 tarihinde ortakların çoğunluğunun katıldığı ancak çağrıyı yapan yönetim kurulunun toplantıya katılmaması nedeniyle GK toplantısının ertelendiği, 2016 ve 2017 yıllarına ait olağan genel kurul toplantılarının birleştirilerek, 29.06.2018 çoğunluk sağlanamadığı takdirde 06.07.2018 tarihinde yapılmasına karar verildiği, 06.07.2018 tarihinde yapılan genel kurul toplantısında, ibranın geriye bırakılması, hesap tetkik komisyonu kurulması, yönetim ve denetim kurullarının azledilerek, yenilerinin seçilmesi
@@ -148,6 +162,8 @@ Davacının 2016 yılı Şubat ayında davalı kooperatiften istifa etmiş olmas
 
 ## İzmir BAM 20. HD 2023/242 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/866954000)
+
 Mahkemece; asıl ve birleşen davaların reddine karar verilmiş olup, hüküm asıl davada davacı asil tarafından istinaf edilmiştir.
 
 …
@@ -160,6 +176,8 @@ Sitesi'ni kuruluş amaçlı olduğu, inşaatlarınm tamamlanmasıyla 2000 yılı
 Asıl davada davacının İzmir 4. Asliye Ticaret Mahkemesi'nin 2014/421 Esas - 2018/1425 Karar sayılı kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2023/103 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858221300)
 
 2018/440 K. sayılı ilamında; "...Direnme yoluyla Hukuk Genel Kurulu önüne gelen uyuşmazlık; istifasını noter kanalı ile kooperatife bildiren ortağın, istifanın kooperatife ulaştığı tarihten önceki döneme ait aidat borcu ve buna bağlı gecikme faizinden sorumlu tutulup tutulamayacağı; istifadan haberdar olan davacı kooperatifin dava açmakta hukuki yararının bulunup bulunmadığı noktalarında toplanmaktadır.Uyuşmazlığın çözümü için öncelikle Kooperatifler Kanunu'nun aidat ödeme yükümlülüğüne ve çıkma payı alacağına ilişkin hükümlerinin irdelenmesinde yarar vardır. 1163 sayılı Kooperatifler Kanunu'nun 13. maddesinde ortağın ana sözleşmeye uygun olarak istifa etmesine rağmen kooperatifin istifayı kabulden kaçınması hâlinde ortağın çıkma dileğini noter aracılığı ile kooperatife bildirmesiyle çıkmanın gerçekleşeceği düzenlenmiş olup, davacı kooperatif ana sözleşmesinin 13. maddesinde de bu hükme paralel bir düzenleme yer almıştır. Ortağın istifa bildirimi yenilik doğurucu nitelikte olup, kooperatife ulaştığı anda sonuç doğurur.
 Bu durumda ortağın yenilik doğurucu nitelikteki istifa iradesini ilk olarak noter vasıtasıyla kooperatife duyurması ortaklıktan çıkmanın gerçekleşmesi için yeterlidir. Ne var ki 1163 sayılı Kooperatifler Kanunu'nun 16/son maddesindeki …
@@ -177,10 +195,14 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin isti
 
 ## İstanbul BAM 3. HD 2022/463 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730279000)
+
 19.02.2016 tarihli adi "araç satış protokolü" başlıklı belge ile ... plaka sayılı aracın esnaf kefalet kooperatifine olan kredi borcu düştükten sonra 125 bin TL'nin natik olarak kapatılacak şekilde 200 bin TL satış bedeli karşılığı satıcı ... tarafından alıcı ...'ya satılarak teslim edildiği, sözleşmenin Kurtuluş korkmaz, ..., ... tarafından şahit sıfatıyla imzalanmış olduğu, davalı tarafından senet örneklerinin sunulduğu, senet örneklerine göre keşidecinin ... olan 19/02/2016 keşide tarihli düzenleme yeri İstanbul olan kefili (avalisti) ... olan ödeme tarihi 15/03/2016 olan 125.000,00 TL bedelli lehtarı ... olan senet ile bedeli 75.000 TL olan ödeme günü belirtilmeyen 19.02.2016 düzenleme tarihli senetler olduğu görülmektedir. Dava konusu araç satış sözleşmesinin resmi şekilde düzenlenmemiş olması nedeniyle, 2918 Sayılı Karayolları Trafik Kanunu'nun 20/d maddesi uyarınca geçersiz olduğu anlaşılmakta olup, bu tür geçersiz sözleşmelerde taraflar sözleşme uyarınca birbirlerine verdiklerini sebepsiz zenginleşme hükümleri uyarınca geri isteme hakkına sahiptirler.
 Geçersiz sözleşmeler taraflarca hak ve borç tahmil etmeyeceği için, taraflar ancak verdiklerini karşılıklı olarak haksız iktisap hükümleri uyarınca geri alabilirler. Bu bağlamda alıcı taraf satıcıdan ancak ödediği bedelin iadesini isteyebilir. Aracın alıcıda kaldığı dönem için kullanma bedeli kira, ecrimisil adı altında talepte bulunulamaz. Satıcı taraf ise sadece aracın iadesini isteyebilir. Satış bedelinin satıcıda kaldığı süre için faiz istenemez. Somut olayda taraflar arasında araç satış sözleşmesi yapıldığı, dava konusu senetlerin ise satış sözleşmesi gereğince davalıya verildiği konusunda ihtilaf yoktur. Davalı, aracın davacıya tesliminden sonra uğradığı kazanç kaybı, trafik cezaları gibi uğradığı zararları ancak davacıya yönelteceği dava ile talep etmesi mümkündür. Davalının cevap dilekçesi içeriğine gör, davacının borçlu olduğunun tespitini talep etmekle beraber usule uygun şekilde açtığı karşı dava bulunmamakta olup, bu talebi yönünden de tefrik kararı verilmiştir. Mahkemece bu yönler gözetilerek verilen karar usul ve yasaya uygundur.
 
 ## Kayseri BAM 6. HD 2021/1884 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692809700)
 
 1163 sayılı Kooperatifler Kanunu\`nun 17/2. maddesi hükmünde; ''Kooperatifin mevcudiyetini tehlikeye düşürecek nitelikteki iade ve ödemeler, anasözleşmede daha kısa bir süre tespit edilmiş olsa bile genel kurulca üç yılı aşmamak üzere geciktirilebilir...''denilmektedir.
 
@@ -192,6 +214,8 @@ Dolayısıyla bu husustaki eksikliğin giderilmesi amacıyla dosyaya rapor ibraz
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 03/06/2021 tarihli 2020/845 E - 2021/537 K sayılı kararın KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2021/1594 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/721334200)
 
 Davacı vekili dava dilekçesi ile; davacının davalı kooperatifin ortağı ve yönetim kurulu üyesi olduğunu, Mersin 4. Noterliği'nin 09.01.2013 tarih ve ... Yevmiye Sayılı istifa ihtarnamesini keşide ettiğini, ihtarname kapsamında ayrıca yıl sonu bilançosuna ödemiş olduğu aidatlarında yasal faizi ile birlikte ödenmesini talep ettiğini, ihtarnamenin 15.01.2013 tarihinde kooperatif tarafından tebellüğ edildiğini, istifa iradesinin noter aracılığı ile kooperatife bildirildiği anda çıkmanın gerçekleştiğini, davalı kooperatifin 2013 yılı genel kurulunun 20.07.2014 tarihinde gerçekleştiğini, genel kurulun gündeminin 4.
 
@@ -209,6 +233,8 @@ Somut olayda, davacının davalı kooperatiften 15.01.2013 tarihi itibari ile is
 Blokta bulunan 1,2,3,4 bağımsız bölümlerin ...'a daha önce teslim edilen tüm dükkanların anahtarlarının teslim alındığının belirtildiği, bu durumda davacının belirtilen dükkanları geri iade ettiği anlaşıldığından ve davanın çıkma payı alacağına ilişkin olması karşısında davalı vekilinin dört adet dükkanın davacı tarafından iki yaz kullanılmasına rağmen tapusunun alınmadığına ilişkin iddialarının sonuca etkili olmadığı, ilk derece mahkemesince davacının 26.285,03.TL alacağının olduğu gerekçesiyle davanın kısmen kabulüne ilişkin kararının usul, yasa ve dosya kapsamı ile uyumlu olduğu anlaşıldığından 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince davalı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun esastan reddine karar vermek gerekmiş ve 6100 sayılı HMK'nın 22/07/2020 tarih ve 7251 sayılı yasanın 38. maddesi ile değişik 359/3 maddesi gereğince aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 37. HD 2018/2067 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/453467500)
 
 Dava, kooperatif hisse devri sonucunda tespit ve ilgili kooperatif üye hakkının davacı adına tescili, olmadığı takdirde sebepsiz zenginleşme hükümlerine göre bedelin iadesi istemine ilişkindir.
 

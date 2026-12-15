@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2022/112 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/727296800)
+
 Dava; kooperatif üyeliğinin tespiti ile tahsis ve tapu işlemlerinin yürütülmesi istemine ilişkindir.
 
 …
@@ -33,6 +35,8 @@ Asliye Ticaret Mahkemesinin 2013/199 Esas sayılı dosyasında dava açtığı, 
 Davalılardan kooperatif vekilinin istinaf başvurusunda ise müvekkilinin yargılama giderlerinden sorumlu olmayacağına yöneliktir. Hüküm tarihinde yürürlükte bulunan 6100 sayılı HMK'nın yedinci kısmının birinci bölümünde yargılama giderleri düzenlenmiştir. Yasanın 323.maddesinde yargılama giderlerinin nelerden ibaret olduğu belirtilmiş, 326.maddede ise yargılama giderlerinden sorumluluk başlığı altında kanunda yazılı haller dışında yargılama giderlerinin aleyhine hüküm verilen taraftan alınmasına karar verileceği, davada iki taraftan her birinin kısmen haklı çıkması halinde mahkemenin yargılama giderlerini tarafların haklılık oranına göre paylaştıracağı ve aleyhine hüküm verilenlerin birden fazla ise yargılama giderlerinin bunlar arasında paylaştırabileceği gibi müteselsilen sorumlu tutulmalarına da karar verilebileceği belirtilmiştir.
 
 ## İstanbul BAM 45. HD 2021/1406 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714268800)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " Davacı taraf her ne kadar davalı aleyhin kooperatif aidat ve kooperatif genel kurul kararlarıyla üyelerden toplanması gereken ara ödemelerin tahsili istemi ile başlatılan icra takibinde davalı tarafından yapılan itirazın iptalini talep etmişse de; düzenlenen bilirkişi raporunun dosya kapsamına uygun ve denetime elverişli olduğu; davalı ile ... arasında yapılan devir sözleşmesi ve davalının ortaklık kaydının yapılması için kooperatife verdiği dilekçe mevcut olmamakla birlikte, davalının ... tarafından kooperatife verilen devir bildirimi dilekçesini " tebellüğ ettim" notuyla imzaladığı, adına Ortaklık Senedi düzenlendiği, 08.06.2014, 30.05.2015 , 12.06.2016, 15.01.2017 tarihli genel kurul toplantılarının çağrı listesinde yer aldığı, 08.06.2014 ve 12.06.2016 tarihli genel kurul toplantılarına ait Ortaklar Cetvelinde imzasının bulunduğu, davalının ortaklığa kabulü için kararın bulunmadığı, İstanbul 7 Asliye Ticaret Mahkemesi ile Zonguldak 1 Asliye Hukuk Mahkemesinin davalının kooperatif ortağı olmadığına karar verildiği ve kararların kesinleştiği de anlaşıldığından davalının kooperatif ortağı olmadığı bu nedenle kooperatif aidat borcundan da
 sorumlu olmadığı anlaşıldığından davanın pasif husumet yokluğu nedeniyle reddine" karar verilmiştir.
@@ -54,6 +58,8 @@ Nitekim dosya kapsamına göre davacı tarafından e-mail ile bilirkişiye ibraz
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin istinaf başvurusunun KABULÜNE, 2-İstanbul 20. Asliye Ticaret Mahkemesi'nin, 2020/152 Esas, 2021/495 Karar ve 15/06/2021 tarihli kararının HMK'nun 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2021/1138 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704500100)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemenin 24/02/2021 tarihli kararı ile; "...6100 sayılı HMK 389 ve devamı maddelerinde düzenleme alanı bulan ihtiyati tedbir müessesesinin uyuşmazlık konusu hakkında uygulanabileceği, "İstanbul İli Pendik İlçesi ... Mahallesi ...beyli Çiftliği ... ... numaralı Pafta ..., ... ve ... numaralı parseller" ile "...
 
@@ -88,6 +94,8 @@ Yine dava konusu yönetim kurulu kararında ortaklığa kabul edilen kişilerin 
 
 ## İstanbul BAM 17. HD 2021/961 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680984600)
+
 Dava, kooperatif genel kurul kararı gereğince aidat alacağının tahsili amacıyla başlatılan icra takibine karşı itirazın iptali davasıdır.
 
 …
@@ -101,6 +109,8 @@ Bu durumda davalı şirketin, daha önceden açılan ve kabul ile sonuçlanan ma
 Uygulamada, kooperatif ve ortak arasındaki anlaşmazlıkların çoğunun ödemelere ilişkin olduğu görülmektedir. Ortaklardan tahsil edilecek miktar, zaman ve ödeme koşullarının belirlenmesi genel kurulun devir ve temlik edemeyeceği yetkileri arasında sayılmıştır. (. 1163 sayılı Kooperatifler Kanunun 42. maddesi, Anasözleşme 23/6 ). Genel kurul bütün ortakları temsil eden en yetkili organdır. Genel kurul kararlarının iptali 1163 sayılı Kooperatifler Kanunun 53. maddesinde düzenlenmiştir. Genel kurul kararı iptal edilmedikçe taraflar yönünden bağlayıcı olacaktır.
 
 ## İzmir BAM 20. HD 2021/883 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694938300)
 
 Davalı vekili cevap dilekçesinde özetle; davacının sabit ödemeli ortak olmadığını, 1163 Sayılı Kanun’un 23.
 
@@ -122,6 +132,8 @@ Davalı vekilinin istinaf kanun yolu başvurusunun KABULÜ ile; İzmir 2. Asliye
 
 ## İstanbul BAM 45. HD 2021/873 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685447400)
+
 İLK DERECE MAHKEMESİ KARARI Bakırköy 6. Asliye Ticaret Mahkemenin 2016/285 E.
 
 …
@@ -142,6 +154,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 
 ## İzmir BAM 20. HD 2021/835 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687120200)
+
 Davacı vekili;müvekkilinin bir konut sahibi olmak niyetiyle davalıyla irtibata geçtiğini, mutabık kalınan çerçevede davalı hesabına 26/05/2011 tarihinde ...bank T.A.Ş. aracılığı ile 38.000,00 TL lık bir ödeme yaptığını, davalının kooperatif bünyesindeki bir takım sorunlar nedeni ile kooperatif yetkilileri ile görüşmek istendiğini ancak görüşme taleplerinin reddedildiğini, kimseye ulaşamaz hale gelen müvekkilinin kooperatif üyeliğini feshetmek için ihtarname keşide etmekten başka çözüm bulunamadığını, İzmir 20.Noterliğinin 30/11/2015 tarih 18587 yevmiye nolu ihtarnamesi ile davalı nezdinde kooperatif üyeliğini fesh ettiğini, Karşıyaka 1.İcra Müdürlüğünün 2016/12101 esas sayılı dosyası ile genel Haciz yolu ile icra takibine geçildiğini, yapılan icra takibinde ödeme emrinin davalıya tebliğ edildiğini, davalının itiraz etmesi nedeni ile takibin durduğunu, bu nedenlerle müvekkilinin tehlikeye giren alacağının teminat altına alınması için davalı/borçlunun adına kayıtlı T. ...
 
 …
@@ -158,6 +172,8 @@ sayılı HMK'nın 353/(1)-b-1. maddesi gereğince esastan reddine karar vermek g
 Karşıyaka Asliye Ticaret Mahkemesi'nin 2017/158 Esas- 2018/169 Karar sayılı kararına karşı davalı vekilinin istinaf başvuru sebeplerinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2021/602 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/654918900)
 
 Konut yapı kooperatifi tip ana sözleşmesinin 11. maddesinde ise gerekli şartları taşıyıp ta kooperatife ortak olmak isteyenlerin yazılı olarak yönetim kurulana başvuracakları, ortaklığa kabulün yönetim kurulunun kararı ile gerçekleşeceği, KK'nın 55.maddesinde, yönetim kurulunun ödev ve üye sayısına yer verilerek madde de, yönetim kurulunun kanun ve ana sözleşme hükümleri içinde kooperatifin faaliyetini yöneten ve onu temsil eden icra organı olduğu, yönetim kurulunun en az 3 üye ile kurulacağı, bunların ve yedeklerinin kooperatif ortağı olmalarının şart olduğu, 57.maddede, yönetim kurulu üyelerinin en çok 4 yıl için seçilebilecekleri, ana sözleşmede aksine hüküm olmadığı taktirde tekrar seçilmelerinin caiz olduğu, 58.maddede, ana sözleşmede genel kurula veya kooperatifin yönetimini ve temsilini kısmen veya tamamen kooperatif ortağı bulunmaları şart olmayan bir veya bir kaç müdüre veya yönetim kurulu üyesine tevdi etmek yetkisinin verilebileceği, 60.maddesinde kooperatifi yetkili kılınan kimselerin ancak kooperatifin unvanı altına imzalarını koymak suretiyle kooperatifi bağlayacağı, konut yapı kooperatifi tip ana sözleşmesinin 42.maddesinde, yönetim kurulunun genel kurulca en az 1,
 en çok 4 yıl için seçileceği, en az 3 üyeden oluşacağı, yönetim kurulunun asil ve yedek üyelerinin genel kurulda en çok oy alanlar arasından sıra ile belirleneceği, oylarda eşitlik halinde kuraya başvurulacağı, 44.maddesinde, yönetim kurulunun kanun ve ana sözleşme hükümleri içinde kooperatifin faaliyetini yöneten ve onu temsil eden icra organı olduğu, 46.maddesinde, kooperatif adına düzenlenecek evrakın muteber olması veya kooperatifi ilzamı için kooperatif unvanı altında temsile yetkili olanlardan ikisinin imzasının gerekli olduğu belirtilmiştir.KK'nın 51.maddesinde; kanun veya ana sözleşmede aykırı hüküm bulunmadıkça genel kurul kararlarında ve seçimlerde oyların yarıdan bir fazlasına itibar olunacağı belirtilmiştir.Davacı kooperatifin ana sözleşmesinin 11.maddesinde; ortaklığa kabulün yönetim kurulu kararı ile gerçekleşeceği, 42.maddesinde, yönetim kurulunun genel kurulca en az 1, en çok 4 yıl için seçileceği ve en az 3 üyede oluşacağı, genel kurulca böyle bir süre tespiti yapılmaması halinde 1 yıl için seçilmiş sayılacakları, 44.maddesinde, yönetim kurulunun kanun ve ana sözleşme hükümleri içinde kooperatifin faaliyetini yöneten ve onu temsil eden icra organı olduğu,

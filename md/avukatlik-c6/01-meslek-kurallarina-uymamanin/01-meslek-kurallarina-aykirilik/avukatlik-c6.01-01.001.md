@@ -107,6 +107,8 @@ Dava konusu, 18/05/2017 tarih ve 30070 sayılı Resmi Gazete'de yayımlanan Tür
 
 ## Danıştay 8. D. 2021/4167 E., 2024/6872 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187846700)
+
 Davalılar yanında müdahil olan avukatın yerine ...
 
 …
@@ -121,10 +123,14 @@ Açıklanan nedenlerle, dava konusu Türkiye Barolar Birliği Meslek Kuralları'
 
 ## Danıştay 8. D. 2019/5274 E., 2024/3315 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075619400)
+
 1136 sayılı Avukatlık Kanunu’nun 110. maddesinin 16. bendi uyarınca “uyulması zorunlu meslek kurallarını tespit ve tavsiye etmek”le Türkiye Barolar Birliği görevlendirilmiş olsa da; uyulması zorunlu Meslek Kurallarını tespit etmek, 1136 sayılı Avukatlık Kanunu’nun 117. maddesinin 7. maddesi uyarınca Birlik Genel Kurulu’na verilmiş bir yetki olduğu, yürürlükte bulunan Türkiye Barolar Birliği Meslek Kuralları da Türkiye Barolar Birliği’nin 8-9 Ocak 1971 tarihli IV Genel Kurul toplantısında kabul edilerek 26 Ocak 1971 tarihli ve 5 sayılı TBB bülteninde yayımlanarak yürürlüğe girdiği, sözü edilen Meslek Kuralının amacının kenar başlığından da anlaşılacağı üzere; iş sahibi müvekkili ile arasında çıkan ücret uyuşmazlığı sürecinde Baronun meslek saygınlığının zedelenmesine neden olacak herhangi bir sorun yaşanmadan önce bilgi sahibi olup gerekli görmesi halinde müdahale olanağına sahip bulunması olduğu, bu itibarla söz konusu Türkiye Barolar Birliği Meslek Kurallarının 47. maddesi hükmünün Baro’ya bildirim zorunluluğu kısmı açık olduğundan, bir avukat ücret alacağı konusunda dava açma yolunu tercih edebileceği gibi, elindeki ücret sözleşmesi ile ilamsız takip yapma yolunu da tercih
 edebileceğinden, icra rakibine başlamadan önce de bu kural gereği bildirim yapılması gerektiği kanaatine ulaşıldığı, böyle bir yükümlülüğün öngörülmüş olma sebebinin, meslek mensubunun dava konusu edeceği bu türden bir uyuşmazlıktan öncelikle meslek örgütünün haberdar olmasının sağlanması olduğu, böylece mesleğin saygınlığını zedeleyecek bir durumun oluşmasının önlenmesinin amaçlandığı savunulmaktadır.
 
 ## Danıştay 8. D. 2023/5706 E., 2024/2485 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078859400)
 
 …
 
@@ -140,6 +146,8 @@ KARŞI OY : (X)- Dava, İstanbul Barosu'na kayıtlı avukat olan davacının, ''
 
 ## Danıştay 8. D. 2022/3231 E., 2024/512 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063454300)
+
 Buradan hareketle 1136 sayılı Kanun'un 5. maddesinde "avukatlığa alınması isteği hakkındaki kararın kovuşturmanın sonuna kadar bekletilmesine karar verilebil\[eceğinin]" düzenlendiği gözetildiğinde hakkında bazı suçlardan kovuşturma olanlarla ilgili olarak kanun koyucunun doğrudan bir yasak öngörmediği, bu konuda baroya ve nihayetinde onay mercii olarak TBB'ye takdir yetkisi verdiği açıktır. Anılan kurumların takdir yetkisini baro levhasına kayıt talep eden kişinin avukatlık yapmaya engel bir hâlinin olup olmadığını araştırarak, araştırma sonuçlarını -varsa kovuşturmanın niteliğini- mevzuat kapsamında değerlendirerek kullanması gerektiği söylenebilir.
 
 Bu açıklamalar çerçevesinde, anılan takdir yetkisinin Baroların ve TBB'nin avukatlık mesleğinin geliştirilmesinde, mesleğin düzeninin ve saygınlığının sağlanmasında, meslek kurallarının tespitinde görevli ve yetkili kamu kurumu niteliğinde meslek kuruluşları olmasının (bkz. §§ 35,36) ve nihayetinde avukatlığın serbest bir meslek oluşunun gereği olduğu söylenebilir. Bu durum da gözetildiğinde anılan meslek kuruluşlarına takdir yetkisi verilmesinin amacının, kamusal menfaat ile kişinin hakkındaki yargılama sonuçlanıncaya kadar avukatlık mesleğini icra edebilmesindeki menfaati arasında -kovuşturmanın niteliği de gözetilerek- adil bir denge kurulmasını sağlamaya yönelik olduğu anlaşılmıştır.
@@ -151,6 +159,8 @@ Bu açıklamalar çerçevesinde, anılan takdir yetkisinin Baroların ve TBB'nin
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … gün ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2021/7259 E., 2023/6865 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045878800)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince hak ihlalinin sonuçlarının ortadan kaldırılması amacıyla yapılan yeniden yargılamada verilen 12/03/2021 tarih ve E:2021/432, K:2021/479 sayılı kararda; dava dosyasındaki bilgi ve belgeler ile UYAP kayıtlarının birlikte incelenmesinden; davacının, FETÖ/PDY silahlı terör örgütüne üye olma suçundan Konya 2.
 
@@ -172,12 +182,16 @@ Bu açıklamalar çerçevesinde, anılan takdir yetkisinin Baroların ve TBB'nin
 
 ## Danıştay 8. D. 2023/746 E., 2023/1164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/907479700)
+
 1136 sayılı Avukatlık Kanununun 141. maddesinde "Disiplin kovuşturması, yönetim kurulu tarafından verilen bir kararla açılır. Yönetim kurulu, ivedilikle ve her halde ihbar, şikayet veya istek tarihinden itibaren en çok bir yıl içinde disiplin kovuşturması hakkında bir karar vermeye mecburdur. Yönetim kurulu, ilgilinin ihbar ve şikayeti veya Cumhuriyet savcısının isteği üzerine yahut re'sen, disiplin kovuşturması açılmasına karar vermeye esas olacak soruşturmanın yapılması görevini kendi üyelerinden birine verebilir... Şikayet, ihbar veya istem konusu eylem veya davranış hakkında kovuşturma açılmasına yer olmadığına dair yönetim kurulu tarafından verilecek kararlar ilgililere ve Cumhuriyet savcısına tebliğ olunur.", 142. maddesinde "Baro yönetim kurulunun, disiplin kovuşturmasına yer olmadığına dair kararlarına karşı, tebliğ tarihinden itibaren 15 gün içinde şikayetçi veya Cumhuriyet savcısı tarafından Türkiye Barolar Birliği Yönetim Kuruluna itiraz olunabilir.
 Türkiye Barolar Birliği Yönetim Kurulu tarafından dosya üzerinde yapılacak inceleme sonunda şikayet, ihbar veya istem konusu incelemeye değer mahiyette görülürse, evvelki karar kaldırılarak, disiplin kovuşturmasının açılması için dosya evvelki kararı veren baroya gönderilir. Türkiye Barolar Birliği Yönetim Kurulunun bu kararları kesindir. Baro Yönetim Kurulunun disiplin kovuşturmasına yer olmadığına dair kararları süresi içinde itiraz edilmezse kesinleşir..." hükümleri yer almaktadır.
 
 Türkiye Barolar Birliğinin 8-9 Ocak 1971 tarihli IV. Genel Kurulu’nda kabul edilen ve 26 Ocak 1971 tarihli Türkiye Barolar Birliği Bülteninde yayımlanarak yürürlüğe giren Türkiye Barolar Birliği Meslek Kurallarının 38. maddesinde "Avukat, kendisine teklif edilen işi gerekçe göstermeden de reddedebilir. Takdirine esas olan nedenleri açıklamak zorunda bırakılamaz. Avukat, zamanının ve yeteneklerinin erişemediği bir işi kabul etmez. Avukat, davayı almaktan ve kovuşturmaktan çekinme hakkını müvekkiline zarar vermeyecek biçimde kullanmaya dikkat edecektir." düzenlemesine yer verilmiştir.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/2791 E., 2023/652 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912674500)
 
 Dava konusu meslek kuralı ile iş sahiplerinin ilk avukattan muvafakat alma yükümlülüğüne uymadığı haller için ikinci avukata yazılı bildirim yükümlülüğü getirildiği anlaşılmakta ise de; Kanun'da öngörülmemiş olan bir yükümlülüğe riayet edilmemesi nedeniyle ikinci avukatın cezalandırılması yoluna gidilmesi sebebiyle cezaların yasallığı ilkesine de aykırılık oluşturan dava konusu meslek kuralında üst hukuk normlarına ve hukuka uygunluk bulunmadığı sonucuna ulaşıldığı, …
 
@@ -186,6 +200,8 @@ Dava konusu meslek kuralı ile iş sahiplerinin ilk avukattan muvafakat alma yü
 Dava, İstanbul Barosu'na kayıtlı avukat olan davacının, ''uyarma cezası" ile cezalandırılmasına ilişkin İstanbul Barosu Disiplin Kurulunun … tarih ve E:…, K:… sayılı kararı ile bu kararın onanmasına dair Türkiye Barolar Birliği Disiplin Kurulunun … tarih ve E:…
 
 ## Danıştay 8. D. 2018/3442 E., 2022/3149 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811326000)
 
 Bu durumda, dava konusu meslek kuralı ile iş sahiplerinin ilk avukattan muvafakat alma yükümlülüğüne uymadığı haller için ikinci avukata yazılı bildirim yükümlülüğü getirildiği anlaşılmakta ise de; Kanunda öngörülmemiş olan bir yükümlülüğe riayet edilmemesi nedeniyle ikinci avukatın cezalandırılması yoluna gidilmesi sebebiyle cezaların yasallığı ilkesine de aykırılık oluşturan dava konusu meslek kuralında üst hukuk normlarına ve hukuka uygunluk bulunmadığı sonucuna ulaşılmaktadır.
 

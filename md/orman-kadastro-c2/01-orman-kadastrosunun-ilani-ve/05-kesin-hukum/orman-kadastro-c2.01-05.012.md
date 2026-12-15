@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2008/6667 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893910700)
+
 Davacı Hazine, 17.04.2006 tarihli dava dilekçesiyle ... Köyü (Mahallesi) 9287 ada 9 parsel sayılı taşınmazın, 1947 yılında yapılıp kesinleşen orman kadastro sınırları içerisindeyken, 1989 yılında 6831 Sayılı Yasanın 2/B madde uygulaması sonucu kesinleşen işlemle Hazine adına orman sınırları dışına çıkartıldığını, taşınmazın orman sınırları içinde olduğu göz önünde bulundurulmadan tapuya tescil edilip daha sonra ifraz edilerek dava konusu parselin davalılar adına tapu kaydı oluşturulduğunu, hukuki dayanaktan yoksun ve yolsuz tescil niteliğindeki davalı adına olan tapu kaydının iptali ile Hazine adına tescilini istemiştir. Mahkemece davanın kabulüne karar verilmiş, hüküm davalılar ..., ...., ..., ... vekili ile ..., ..., ..., .... tarafından temyiz edilmiştir.
 
 …
@@ -35,6 +37,8 @@ belediyeler adına oluşturulan tapuların hukuk değer verilemeyeceği, Hukuk G
 
 ## Yargıtay 20. HD 2008/6659 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893897800)
+
 Davacı gerçek kişiler 09.07.2007 tarihli dilekçesiyle, ... Köyü 306, 313 ve 1835 sayılı parsellerin tapuda adlarına kayıtlı olduğunu, Hazinenin tapu iptal tescil istemi ile açtığı davanın reddine ilişkin Asliye Hukuk Mahkemesinin kesinleşen kararının bulunduğunu, buna rağmen taşınmazların tapu kaydının beyanlar hanesinde taşınmazların 2/B madde uygulamasıyla Hazine adına orman sınırları dışına çıkarıldığına ilişkin şerh bulunduğunu, yasal olmayan bu şerhin iptalini istemişler, 313 sayılı parselle ilgili davalarını takipsiz bırakmışlardır. Mahkemece ...
 
 …
@@ -44,6 +48,8 @@ Davacı gerçek kişiler 09.07.2007 tarihli dilekçesiyle, ... Köyü 306, 313 v
 belirlenerek, davanın kabulüne karar verilmesinde isabetsizlik bulunmadığına göre, davalı Hazinenin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 20. HD 2008/6657 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893692100)
 
 Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 12.10.2006 gün ve 2006/14228-13321 sayılı bozma kararında özetle: "Yargıtay 1. Hukuk Dairesinin 19.11.2003 gün ve 2003/12093-12816 sayılı bozma kararında;
 6831 Sayılı Yasanın, 1744 Sayılı Yasa ile değişik 2. maddesi gereğince orman sınırları dışına çıkarılan yerlerin, sınırlaması itirazsız kesinleşen tapulu arazi ise tapu sahiplerine intikal edeceği, ancak burada sözü edilen tapu kaydının orman tahditi öncesindeki kayıt olduğu, davacıların tapu kaydının bu nitelikte olmadığına değinilmişse de, davalı tarafın tutunduğu tapu kaydının, 1948 yılında yapılan orman kadastrosundan daha önceki tarihli Mart 1329 tarih ve 26 sıra numaralı tapu kaydının bulunduğu iddiası göz ardı edildiği gibi, yine yukarıda sözü edilen ve çekişmeli parselin ... adına tapuya tesciline ilişkin, ... ...ve Hazinenin taraf olduğu Tapulama Mahkemesinin 15.05.1980 gün ve 1976/404-34 sayılı kararı ile Asliye Hukuk Mahkemesinin 30.04.1984 gün ve 1981/676-424 sayılı kararının irdelenmediği, tarafları bağlayan kesin hüküm bulunup bulunmadığı tartışılmadığı, şüphesiz, taraflarına tebliğ edilmek ve hükmüne uyulmak suretiyle kesinlik kazanan Yargıtay Kararlarının tarafları yönünden usulü kazanılmış hak oluşturacağı, somut olayda, Yargıtay 1.
@@ -56,6 +62,8 @@ Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak 
 
 ## Yargıtay 20. HD 2008/5030 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/902204200)
+
 Davacı ... Yönetimi, 10.11.1976 havale tarihli dava dilekçesinde davalılar adına, ... Köyü, Ziyaret yanı mevkiinde bulunan, tapunun Mart 1325 tarih 120 numarasında kayıtlı taşınmazın orman sayılan yerlerden olduğunu, tapunun gerçek yüzölçümünün 919 m2 ve yol, ..., ... sınırlarıyla değişik nitelikte olduğunu, Küre Asliye Hukuk Mahkemesinin 1971/216-1974/45 sayılı yüzölçümünün artırılması davasında, yüzölçümü düzeltilerek 26560 m2'ye çıkartıldığını, Mart 1325 tarihli ve 120 numaralı eski tapu kaydının, 1945 yılında yürürlüğe giren 4785 Sayılı Yasaya göre devletleştirildiğinden hukuki değerini yitirdiğini, 5658 Sayılı Yasaya göre de iadeye tabi yerlerden olmadığını ileri sürerek tapu kaydının iptali ile orman niteliği ile Hazine adına tescilini istemiştir.
 
 …
@@ -67,6 +75,8 @@ Kesin hüküm kabul edilen, Asliye Hukuk mahkemesinin 1971/216 sayılı dosyası
 SONUÇ: Yukarıda açıklanan nedenlerle; davacı ... Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2008/2401 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899190300)
 
 Davacılar vekili 14.11.2004 tarihli dilekçesiyle, ... İlçesi ... Mahallesi 411 ada 4 parsel sayılı 670 m2 yüzölçümündeki taşınmazın paylı olarak Hazine ve adlarına tapuda kayıtlı olduğunu, bu taşınmazın ifraz edildiği ... köyü 46 sayılı parselin ve 46 sayılı parselden müfrez 84 sayılı parselin orman sayılmayan yerlerden olduğuna ilişkin kesinleşmiş mahkeme kararları bulunduğu halde, 01.10.1997 tarihinde ilan edilen orman kadastrosunun aplikasyonu sırasında orman sınırları içinde aplike edilip, bir bölümünün 6831 Sayılı Yasanın 2/B maddesi gereğince Hazine adına orman sınırları dışına çıkarılması ve tapu kaydının beyanlar hanesine bu hususta şerh yazılmasının yasaya aykırı olduğunu, bu işleminin iptalini, ve taşınmazın orman sayılmayan yerlerden olduğunun tesbitini istemişlerdir.
 
@@ -84,6 +94,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Davacı gerçek kişilerin temyiz itira
 
 ## Yargıtay 20. HD 2008/1826 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895696400)
+
 Çekişmeli taşınmazın (A) harfli bölümünün davalı gerçek kişinin taraf olarak yer aldığı, Kkadastro Mahkemesinin 1983/5-1993/200 sayılı ilamı ile orman sayılan yerlerden olduğunun kabul edildiği, davalı gerçek kişi yönünden bu bölümle ilgili olarak ortada kesin hüküm bulunduğu, (C) ve (E) harfli bölümlerin ise, kesinleşen orman sınırları içinde kaldığı ve orman sayılan yerlerden olduğu anlaşıldığından davalının temyiz itirazları yerinde görülmemiştir.
 
 …
@@ -91,6 +103,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Davacı gerçek kişilerin temyiz itira
 2- 2. bentte açıklanan nedenler; davacı ... Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2008/800 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894120500)
 
 Davacı Hazine, Kargınkürü Köyü 110 ada 77 parsel sayılı 9246.63 m2 yüzölçümündeki davalılar adına tapuda kayıtlı olan taşınmazın, yörede yapılan orman kadastro çalışmalarında 2/B madde uygulaması sonucu Hazine adına orman sınırları dışına çıkarıldığını belirterek bu bölümün tapu kaydının iptali ile Hazine adına tapuya tesciline karar verilmesini istemiştir. Mahkemece çekişmeli taşınmazın 9191.83 m2 bölümünün 1941 yılında yapılıp kesinleşen orman sınırı içinde 54.82 m2 bölümün dışında kaldığı, eski tarihli memleket haritası ve ... fotoğraflarına göre de orman olduğu, ancak Hazinenin taraf olduğu ... Gezici Arazi Kadastro Mahkemesinin 19.09.1955 gün ve 1953/204 - 287 sayılı dosyasında çekişmeli taşınmazın orman olup olmadığının araştırılıp tartışıldığı ve bu kararın kesin hüküm niteliğinde olduğu gerekçesi ile davanın reddine karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
 
@@ -104,6 +118,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davacı Hazinenin temyiz itirazların�
 
 ## Yargıtay 20. HD 2008/572 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893275300)
+
 Mahkemece çekişmeli taşınmazların 1946 yılında kesinleşen orman kadastro sınırları dışında kaldığı gerekçesiyle davanın reddine karar verilmiş ise de, yapılan inceleme ve araştırma hüküm kurmaya yeterli değildir. Şöyle ki; Hazine, taşınmazların devletin hüküm ve tasarrufu altında bulunan, orman sayılan ve zilyetlikle kazanılamayacak yerlerden olduğu iddiasıyla 3402 Sayılı Yasanın 26/D maddesine göre davaya katılmıştır.
 
 …
@@ -114,6 +130,8 @@ bilirkişi ve tarafların gösterdiği tanıklardan ayrıntıları ile maddi ola
 SONUÇ: Yukarıda açıklanan nedenlerle; Orman Yönetimi ve Hazine vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2007/16856 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/901112400)
 
 Davacı ..., ... (..., ...) Köyü 795 parsel sayılı 10980 m2 yüzölçümündeki taşınmazın, yörede yapılarak kesinleşen orman kadastro çalışmalarında kısmen orman sınırları içinde kaldığını ileri sürerek, davalı adına kayıtlı olan tapunun iptali ve orman niteliği ile Hazine adına tapuya tescilini ve davalının elatmasının önlenmesini istemiştir. Mahkemece davanın kabulüne, çekişmeli taşınmazın (A) ile gösterilen 5961.80 m2 yüzölçümündeki bölümünün tapu kaydının iptal edilerek orman niteliği ile Hazine adına tapuya tesciline, davalının bu bölüme el atmasının önlenmesine karar verilmiş, hüküm davalı tarafından temyiz edilmekle dairece onanmıştır.
 
@@ -132,6 +150,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı ... vekilinin karar düzeltme i
 
 ## Yargıtay 20. HD 2007/14777 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/901856700)
+
 Davacı ... vekili, 14.11.2001 tarihli dava dilekçesi ile, Sarıyer Asliye (1) Hukuk Mahkemesinin 2001/1088 sayılı dosyasında açtıkları davada; şirketleri adına tapuda kayıtlı, ... Köyü ... Ayağı mevkiindeki 68 numaralı 149.080 m2 yüzölçümündeki kadastro parseli ile kadastro sırasında tesbit harici bırakılan 177.738 m2'lik yerin birleştirilmesi sonucu oluşturulan 301 numaralı parselin tapu kaydının beyanlar hanesine Orman Yönetiminin istemi üzerine 15.12.1998 tarihinde "177.738 m2 bölümü için Sarıyer 1.
 
 …
@@ -149,6 +169,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; DAVALI ... VEKİLİ’nin karar düzel
 
 ## Yargıtay 20. HD 2007/12640 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/901977800)
+
 Somut olayda; dava konusu taşınmazın orman olduğunu (maddi olguyu-yasak eylemi) belirleyen mahkumiyet hükmü H.Y.U.Y.'nın 237. maddesinde anılan kesin hüküm olmasa da, kesin delil sayılacağı gibi, taşınmazın eski tarihli memleket haritasında da orman sayılan yer olduğu belirlendiğinden, çekişmeli taşınmazın niteliğinin orman olduğunun kabulü zorunludur.
 
 …
@@ -156,6 +178,8 @@ Somut olayda; dava konusu taşınmazın orman olduğunu (maddi olguyu-yasak eyle
 SONUÇ: Yukarıda açıklanan nedenlerle; davacı ... Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2007/12271 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904904700)
 
 Davacı ..., 04.11.2003 tarihinde tapuda davalı gerçek kişiler adına kayıtlı ... Köyü 1798 sayılı parselin kesinleşmiş devlet ormanı sınırları içindeyken, kesinleşen 2/B madde uygulamasıyla Hazine adına orman sınırları dışına çıkartıldığı iddiasıyla, davalı adına olan tapu kaydının iptali ve Hazine adına tapuya kayıt ve tescilini istemiştir. Mahkemece davanın KABULÜNE, çekişmeli parselin davalılar adına olan tapu kaydını iptaline ve Hazine adına tapuya tesciline karar verilmiş, hüküm davalılar vekili tarafından temyiz edilmiştir.
 
@@ -170,6 +194,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı gerçek kişinin temyiz itirazl
 
 ## Yargıtay 20. HD 2007/9666 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899142200)
+
 Davacılar ... ve ..., 22.07.2005 tarihli dilekçeleriyle, ... (Köyü) Beldesi, 22100 m2 yüzölçümündeki 514 sayılı parsel ile 8200 m2 yüzölçümündeki 515 sayılı parselden müfrez 800 m2 yüzölçümündeki 877 ve 7400 m2 yüzölçümündeki 878 sayılı parsellerin, tapuda adına kayıtlı olduğunu, taşınmazların orman sayılmayan yerlerden olduğuna ilişkin kesin hüküm bulunduğu halde, tapu kayıtlarının beyanlar sütununda, 2/B madde uygulamasıyla Hazine adına orman sınırları dışına çıkarılmasına ilişkin şerh bulunduğunu, yasaya aykırı olarak beyanlar hanesine konulan 2/B şerhinin iptalini ve Hazinenin hak iddiasının önlenmesini istemişlerdir. Mahkemece davanın kabulüne, çekişmeli parsellerin beyanlar hanesinde bulunan, taşınmazın 2/B madde uyarınca orman sınırları dışına çıkarılmıştır şeklindeki şerhlerin iptaline karar verilmiş, hüküm Hazine tarafından temyiz edilmiştir.
 
 …
@@ -182,6 +208,8 @@ Yukarıda ikinci bendde açıklanan nedenlerle; Hazinenin temyiz itirazlarının
 
 ## Yargıtay 20. HD 2007/7214 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896846000)
+
 Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 11.04.2005 gün ve 13-4298 sayılı bozma kararında özetle; "Çekişmeli ... Köyü 526 parsel hakkında açılan orman tahdidine itiraz davasının kısmen kabulüne karar verilmişse de, önceki bozma gereklerinin tam olarak yerine getirilmediği; davacıların, ... ve Hazinenin taraf olduğu ... 1. Asliye Hukuk Mahkemesinin kesin hüküm oluşturan 1996/122-152 sayılı tescil kararı ile oluşan tapu kaydına dayandıkları, tescil ilamının dayanağı kroki kapsamında kalan taşınmaz hakkında davanın kabulü gerektiği, dava konusu olmayan ve tescil krokisi kapsamı dışında kalan (A) bölümü (3526 m2) hakkında hüküm kurulmasının doğru olmadığı" açıklanmıştır. Mahkemece, bozma kararına uyulduktan sonra davanın kabulüne ve dava konusu 526 parselin 26.11.2003 tarihli orman bilirkişi ve 03.11.2003 tarihli ... bilirkişi raporlarında koyu yeşil renkli (B)=15.749 m2 bölümünün orman sayılmayan yerlerden olduğuna, (A)=3526 m2 bölümü hakkında karar verilmesine yer olmadığına karar verilmiş, hüküm davalı ... tarafından temyiz edilmiştir.
 
 …
@@ -189,6 +217,8 @@ Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 11.04.2005 gün ve 13-4298 sayı
 İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve kesin hüküm kapsamında kalıp, 526 nolu parselden orman sınırı içinde kalan bölümün 25.02.2002 günlü ... Bilirkişi ... ... ..., Orman Mühendisi ... ... ve arkadaşlarının müştereken düzenlediği krokide a=9652 m2'lik bölüm olduğu anlaşılmakla, sadece bu bölümle ilgili orman kadastrosunun iptaline karar vermek gerekirken …
 
 ## Yargıtay 20. HD 2007/6887 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898584800)
 
 Davacı ... adına birlik başkanı ...Kaymakamı ... 30.09.2004 tarihli dilekçesiyle, birliğe ait ... Merkezi Arıtma tesisi, boru hatları ve bu tesise ulaşımı sağlayan yolların içinde bulunduğu ... beldesi 401, 2525 ve 2335 sayılı parseller ile kısmen Belediye hudutları içinde olup, imar planında kamunun kullanımına ayrılan taşınmazların orman sayılmayan yerlerden olduğu halde, 180 Numaralı Orman Kadastro Komisyonunca 1999 yılı ilâ 2003 yılları arasında yapılan ve 01.04.2004 ila 01.10.2004 tarihinde ilan edilen orman kadastrosunun aplikasyonu ve 3302 sayılı yasa ile değişik 6831 sayılı yasanın 2/B maddesi gereğince hazine adına orman sınırları dışına çıkarma işlemlerinde, orman olarak sınırlandırıldığından söz ederek, bu işlemin iptalini istemiştir.
 
@@ -202,6 +232,8 @@ Devlet Ormanını aplikasyonu sırasında hata yapılmadığı ve 6831 Sayılı 
 Yukarıda ikinci bendde açıklanan nedenlerle Orman Yönetim ve Hazinenin temyiz itirazlarının kabulü ile bilirkişi krokisinde (c) ve (d1) ile gösterilen bölümlere ilişkin hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2007/5644 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899715800)
 
 Davacı ... ... 11.05.2000 tarihli dilekçesiyle, ... köyünde bulunan, dava dışı 7 ada 31 sayılı parsel ile DSİ sulama kanalı arasında kalan Hazine arazisine ... yıllardır zilyet olduğu, ... asliye 1. Hukuk Mahkemesinin 1998/327 Esas ve 1999/641 Karar sayılı dosyasında, kendisine ait evin sadece 19.85 m2 bölümünün kesinleşen orman kadastrosu sınırları içinde kaldığı belirlendiği halde Orman Yönetiminin evin tamamının orman sınırları içinde kaldığını iddia ederek evin tamamını yıkmak istediğini, Hazine arazisi üzerinde bulunan evinin orman sınırları içinde kalıp kalmadığının tesbitini istemiştir.
 

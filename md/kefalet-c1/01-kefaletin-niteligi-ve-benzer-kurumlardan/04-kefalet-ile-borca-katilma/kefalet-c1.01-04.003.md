@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2025/334 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132240900)
+
 Maddesindeki yükümlülüklerini yerine getirmemesi nedeniyle iadesine, olmadığı taktirde şekil şartları bulunmayan kefalet sözleşmesinin geçerli olmaması nedeniyle ödenen bedelin iadesine karar verilmesi istemiyle eldeki dava açılmıştır.16.06.2013 tarihinde ... A.Ş. ile ... Arasında, bayilik protokolü ve standart bayilik sözleşmesi imzalanmıştır. Aynı tarihte ... A.Ş. ile de standart otogaz bayilik sözleşmesi imzalamıştır. Akaryakıt istasyonunun faaliyet gösterdiği taşınmaz 13/02/2014 tarihinde ... tarafından davacı şirkete satılmış ve ... A.Ş. İle fesih protokolü imzalanmıştır.Daha sonra 26/02/2014 tarihinde davacı ... A.Ş. ile davalı ... ile de ... Protokolü imzalanmıştır. Çerçeve Protokolün 7.
 Maddesinde, sözleşmeye konu akaryakıt kurulu bulunduğu gayrimenkul üzerinde ... lehine tescil edilmiş bulunan intifa hakkının Rekabet Kurulunun 12/03/2009 tarihli duyuru ve kararları çerçevesinde 5 yılı aşan sürelerin muafiyetten yararlanamamasına bağlı olarak ...'in, işbu akaryakıt istasyonu için gerçekleştirdiği nakdi/gayri nakdi yatırımların ve ivaz ödemelerinin muafiyet kapsamı dışında kalan(işlememiş süreye) süresine tekabül eden miktarın, münakit sözleşme çerçevesinde talep hakkı bulunduğu; bu kapsamda bayi; önceki bayi “... A.Ş.” ve malik ... T.C. Kimlik numaralı “...” ile birlikte, ... nezdinde muaccel hale gelen işlememiş intifa süresine tekabül eden 416.000,00 USD miktarındaki iade yatırım /ivaz borcunun ...'e ödenmesinden Türk Borçlar Kanunun 162 ve devamı maddeleri gereğince müteselsil borçlu sıfatıyla müştereken ve müteselsilen sorumlu olduklarını, ...'in işbu borcun tamamının ifasını talep edebileceğini, işbu borcun mevcudiyetine ilişkin her türlü itiraz, takas defi haklarından peşinen feragat ettiğini kabul ve taahhüt elmiştir.Aynı Çerçeve protokolün 7.1.
 Maddesinde, ..., sözkonusu miktarın 60.000,00 USD tekabül eden kısmını Bayinin akdettiği işbu 5 yıl süreli Bayilik anlaşması ve eklerini, mevzuatın hükümlerini ihlal etmemesi, anlaşmalardan kaynaklanan taahhütlerini tamamen yerine getirmesi kayıt ve şartıyla, Bayi lehine “yatırım destek bedeli” olarak indirilmek suretiyle Bayiden talep etmeyeceğini;
@@ -35,6 +37,8 @@ KARAR:Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Davacı vekilinin isti
 
 ## İstanbul BAM 13. HD 2024/2053 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105309900)
+
 Bir kimse bir kredi borcuna kefil olduğu hâlde, gerçekte bir kredi tahsisinin söz konusu olmaması, kredi olarak zikredilen hususun aslında bir borca katılmadan ibaret bulunması hâlinde, kefil olunan belli ferdileştirilmiş borç tahakkuk etmemiş demektir (Reisoğlu, Seza: Türk Kefalet Hukuku, Ankara 2013, s:36 vd.). Taraflar arasındaki sözleşme içeriği gözetildiğinde davalı kefillerin gayri nakdi kredi niteliğindeki çek taahhüt bedelini depo etmeleri noktasında davalı kefiller aleyhine açık, belirli ve bağlayıcı bir düzenlemenin mevcut olmadığı anlaşılmakla gayrinakdi çek taahhüt bedeli yönünden davalı kefillerin herhangi bir sorumluluğunu bulunmadığı kabul edilmiş, bu yöne ilişkin davalı kefiller aleyhine açılmış olan talebin reddolunması gerekmiştir. Nitekim "Yargıtay uygulamasında da kefillerin gayri nakdi kredilerin depo olunmasından sorumlu tutulabilmesi için sözleşmede açık ve net bir şekilde düzenleme bulunması gerektiği benimsenmektedir." (Yargıtay 19. HD 2016/6902E. 2017/7727K.sayılı ilamı) O halde bu kalem yönünden kefiller aleyhine açılan dava reddolunmuştur.
 Bilindiği üzere İİK.m.67/f.2 hükmüne göre itirazın iptali davalarında davalı borçlunun itirazının haksızlığına karar verilmesi karşısında borçlunun; takibinde haksız ve kötü niyetli olması halinde ise alacaklı tazminata mahkum edilir. Bu nedenle talebe konu olan nakdi krediler yönünden davacının haklı davalıların ise haksız bulunduğu miktarlar dikkate alınarak hükmedilen toplam miktarın %20'sine isabet eden icra inkar tazminatının -diğer davalılar dikkate alındığında tahsilde tekerrür olmamak üzere- tahsili ile tek olarak davacıya verilmesine gerekmiştir. Yapılan açıklamalar karşısında davacının davalılardan ... ile davalı kefil ... yönünden açtığı davada -davalı kefil ... dikkate alındığında tahsilde tekerrür olmamak üzere-davacının davasının kısmen kabulüne, nakdi krediler bakımından; ticari nitelikli krediler bakımından; İstanbul ...İcra Müdürlüğü'nün ... E.sayılı takip dosyasına konu alacak miktarlarından 648.827,77-TL asıl alacak;
 
@@ -45,6 +49,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; Davacının istinaf başvurusunun KIS
 …
 
 ## İstanbul BAM 12. HD 2024/1821 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097780700)
 
 Bunun yanında, halen 170 bin tutarındaki vadesi gelmiş borcun ve ... eski borcu için son 3 ayın ödemesi olan 7 bin x 3 = 21 bin USD’nin ödenmesini bekliyoruz. ... borcunu ...’undan alamayacağımızı anlamış bulunuyoruz.
 
@@ -64,6 +70,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle:Davalı vekilinin istinaf başvurusunun
 
 ## İstanbul BAM 17. HD 2024/1213 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083342100)
+
 Dava, takibe itirazın kaldırılması ve iflas talebine ilişkindir.
 
 …
@@ -72,6 +80,8 @@ Dava, takibe itirazın kaldırılması ve iflas talebine ilişkindir.
 201 hükmünde düzenlenen bir borca katılma sözleşmesi olarak yorumlanabileceği, bu durumda davacının, alacaklılara müteselsil borçlu sıfatıyla yaptığı ödemeyi protokol uyarınca borçlular davalı şirket ile ... İnşaat San Tic. Ltd. Şti.'nin, alacaklılara karşı borçlu oldukları (protokolde anılan icra dosyalarındaki) borç miktarını aşmamak kaydıyla TBK m. 167 ve 168 hükümleri uyarınca rücu edebileceği, davacının, dava dışı alacaklılarla yaptığı protokolün bir borca katılma sözleşmesi olarak değil, davacının herhangi bir borç üstlenmek iradesi taşımaksızın, doğrudan doğruya üçüncü şahıs sıfatıyla borcu ifa etme iradesiyle yapılan bir ifa protokolü olarak değerlendirilmesi halinde borçlular davalı şirket ile ... İnşaat San Tic. Ltd. Şti.'nin borçlarının sona ermiş olacağı, bu durumda davacının vekaletsiz işgörme hükümlerine göre, eğer vekaletsiz iş görmenin yasal koşullarının bulunmadığı kabul edilse dahi sebepsiz zenginleşme hükümleri uyarınca borçlulardan alacaklı sıfatıyla talepte bulunabileceği, her ihtimalde davacı tarafından yapılacak ödeme talebinin yine davalı şirket ile ...
 
 ## İstanbul BAM 13. HD 2024/1073 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042300600)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 27/02/2024 tarih 2016/1428 Esas sayılı ara kararında; "Ana davada talep konularından biri davacının 116.000 TL tutarlı ve 119.000 TL tutarlı senet ile 58.000 TL tutarlı çek nedeniyle borçsuzluğunun tespiti talep olunmuş, bu talep davacı tarafça 18/06/2014 tarihli "borç ödeme protokolü" başlıklı belgenin baskı altında imzalandığı iddiasına dayandırılmıştır. Anılan menfi tespit talebi yönünden Mahkememizin 30/05/2018 tarihli ara kararı ile davacıların tedbir talebinin kabulü ile İstanbul ...
 
@@ -90,6 +100,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacıların istinaf başvurusunun
 
 ## İstanbul BAM 14. HD 2024/1034 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049598600)
+
 AŞ adına verilen ipotek işlemine taraflarca ve yapılan işlemin maksadıyla hiçbir ilgisi olmayan üçüncü kişi konumundaki ... isminin de sonradan dahil edilmiş olması nedeniyle banka ile olan güven ilişkisinin bozulduğu, bu olayın öğrenilmesinden sonra müvekkilinin milyonlarca liralık işlemini azalttığı, çekleri iade ettiği, ilişkilerini asgari seviyeye düşürdüğü belirtilmek suretiyle işlemin sehven hatadan kaynaklanması durumunda ... lehine kurulan ipoteğin ihtarın tebliğinden itibaren 7 gün içerisinde kaldırılması ihmali olanlar hakkında soruşturma yapılarak idari yönden cezalandırılmaları, bu işlemin kasıtlı ve bilinçli olarak yapılan işlem ise yapılan ihtara rağmen hileli işlemin düzeltilmemesi halinde nitelikli dolandırıcılık ve zimmet suçunu oluşturmasına binaen Bağcılar Çiftlik şubesi yetkilileri ile öğrendiği halde banka genel müdürlük yetkilileri hakkında suç duyurusunda bulunulacağının belirtildiği ve davacı vekili tarafından iş bu davanın açılmış olduğu anlaşılmıştır.
 Yargılama aşamasında davacı vekili tarafından 09.07.2019 tarihinde dosyaya ibraz etmiş olduğu dilekçesinde söz konusu 732 nolu belgenin 29.11.2017 tarihinde dava konusu 12.01.2017 tarihinde alınan ikinci derece 1.500.000 TL bedelli ipotek olduğunu, önceden hazırlanmış maktu ipotek belgesi olduğunu, imzaların müvekkili adına vekaleten ... tarafından atıldığını, önceden hazırlanan ve tapuya verilen ipotek metninde sonradan bir değişiklik veya ilave yapılmasının mümkün olmadığı belirtilmiştir. 09.04.2019 tarihli bilirkişi raporunda; davalı banka ile dava dışı ....San.Ltd.Şti. arasında 26/05/2017 tarihinde Genel Kredi Sözleşmesi imzalandığı ve firmaya 06/06/2017 tarihli 95.951,18 TL'lik, 17/07/2017 tarihli 100.000,00 TL'lik ve 21/08/2017 tarihli 125.000,00 TL'lik krediler kullandırıldığı ve bu krediye dava dışı ... da müteselsil) kefalet hesap rehin sözleşmesi gereği firmanın bankaya karşı doğmuş ve doğacak borçlarına bağımsız. müteselsil kefil sıfatıyla kefalet imzasının alındığı, borçlu firmanın borcunu zamanında ödememesi üzerine, davalı bankanın 12/01/2017 tarihli ipotek akdine dayanarak, davacı ...
 
@@ -103,6 +115,8 @@ HÜKÜM:Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1 madde
 
 ## İstanbul BAM 13. HD 2024/500 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012079100)
+
 Yargıtay 3.Hukuk Dairesi Onursal Başkanı Sn...., (Borçlar Hukuku El Kitabı-2018 2.cilt sayfa 583,584) isimli eserinde; “İrade özerkliği ve sözleşme serbestisi uyarınca üçüncü bir kişinin alacaklı ile anlaşarak borca katılması olanaklıdır. Borca katılma sonunda mevcut borçlunun yanına yeni bir borçlu katılmaktadır. Borca katılma, üçüncü bir kişinin asıl borçlu yanında borcu onunla birlikte yüklenmesidir. Borca katılma da niteliği itibariyle bir sözleşmedir. Katılma sözleşmesiyle üçüncü kişi (borca katılan), alacaklıya borcu asıl borçlu ile birlikte yüklenmeyi taahhüt eder. Böylece borca katılan üçüncü kişi, asıl borçlu ile birlikte alacaklıya karşı müteselsil borçlu sıfatını kazanır ve müteselsil borç ilişkisi meydana gelir. Borca katılmanın geçerliliği özel bir şekil şartına tabi değildir. Şekle tabi olmadığı için borca katılma kefaletten ayrılır.
 
 …
@@ -110,6 +124,8 @@ Yargıtay 3.Hukuk Dairesi Onursal Başkanı Sn...., (Borçlar Hukuku El Kitabı-
 Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2023/1695 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/955522800)
 
 Dava, haciz baskısı ve tehdidi altında borçlu olunmadığı halde ödendiği iddiası ile ödenen bedelin istirdadı talebine ilişkindir.
 
@@ -124,6 +140,8 @@ korkutmanın etkisinin ortadan kalktığı andan başlayarak bir yıl içinde s�
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun USULEN KABULÜ İLE; İstanbul 4. Asliye Ticaret Mahkemesi'nin 11/04/2023 tarih ve 2022/895 Esas ve 2023/312 Karar sayılı kararının 6100 sayılı HMK'nın 353/1-b-2 maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 22. HD 2023/1406 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/962226300)
 
 Davacı vekili; davacı şirket ile dava dışı ... Ltd. Şti.
 
@@ -144,6 +162,8 @@ Ancak belirtmek gerekir ki, borca katılma her ne kadar kuruluş bakımından fe
 TBK’nun 603. maddesine göre, “Kefaletin şekline, kefil olma ehliyetine ve eşin rızasına ilişkin hükümler, gerçek kişilerce, kişisel güvence verilmesine ilişkin olarak başka ad altında yapılan diğer sözleşmelere de uygulanır.” Kanun koyucu, kefalet sözleşmesini sıkı geçerlilik kurallarına bağladıktan sonra, kişilerin başka bir şahsi teminat yoluna başvurarak kefaletin bu geçerlilik kurallarından kurtulmasının önüne geçmek için, 603. maddede ile kefalet sözleşmesi hakkında öngörülen geçerlilik şartlarının, gerçek kişilerce, kişisel güvence verilmesine yönelik başka ad altında yapılan sözleşmelere de uygulanacağını hüküm altına almıştır.
 
 ## İstanbul BAM 15. HD 2023/905 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/934078300)
 
 Avcılar Şubesine ait ... nolu 50.000 USD, 2360 nolu 100.000 USD ve 2361 nolu 200.000 USD bedelli çeklerin muhatap banka tarafından ödenmemesi ve takibe konu edilmemesi hususunda ihtiyati tedbir kararı verilmesine, dava haklarının saklı kalması kaydı ile, taraflar arasındaki 08.04.2019 tarihli sözleşme gereğince söz konusu çeklerin bedelsiz kaldığının tespiti ile bu çekler nedeniyle müvekkillerinin davalıya borçlu olmadıklarının tespitine karar verilmesini talep ve dava etmiştir. Mahkemece 14/05/2019 tarihli tensip ara kararı ile, davanın tarafları ile sınırlı olmak üzere 2.100.000,00 TL üzerinden %15 (315.000,00 TL) teminat ile İİK'nın 72/2.maddesi uyarınca davaya konu edilen çeklerin takibe konu edilmemesine, dava ve tedbir kararından sonra açılan takiplerin durdurulmasına karar verilmiştir. Taraf vekillerinin itiraz ve talepleri üzerine mahkemenin 25/07/2019 tarihli ara kararı ile, İstanbul 7.
 Asliye Ticaret Mahkemesinin 2019/726 D.İş sayılı dosyasında verilen 03/05/2019 tarihli ihtiyati tedbir kararının yerinde olduğu anlaşılmakla, ihtiyati tedbirin devamı ile %15 teminatın olması nedeniyle talep konusu çekler üzerine ödeme yasağı konulmasına, bu suretle ihtiyati tedbire yönelik itirazın reddine karar verilmiştir. Davalı vekilinin istinaf başvurusu üzerine Dairemizin 24/12/2019 tarih ve 2019/2249 Esas, 2019/1569 Karar sayılı kararı ile istinaf başvurusunun esastan reddine karar verilmiştir. Davalı ... San. ve Tic. A.Ş. vekili birleşen dava dilekçesinde, dava konusu geminin tacir işlerini yaptıklarını, taraflar arasında 08/04/2019 tarihli borca katılma ve ibra sözleşmesini düzenlendiğini, bununla davalıların 350.000 TL borcu ikrar ettiğini, buna rağmen bu borcun ödenmesi için verilen çeklerin bedelsiz kaldığının iddia edildiğini, açılan menfi tespit davasının usulden reddedildiğini, geminin zamanında teslim edildiğini, Tuzla Liman Başkanlığının geminin sefere çıkmasına onay verdiğini belirterek, muaccel olan 350.000 USD alacağın davalılardan tahsiline karar verilmesini istemiş, bilahare Yalova 4.

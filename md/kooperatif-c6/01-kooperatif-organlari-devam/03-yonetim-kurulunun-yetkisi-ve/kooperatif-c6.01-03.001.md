@@ -43,6 +43,8 @@ K.:2022/5738 sayılı kararı ile iptal bent) (Yeniden Düzenleme:RG-19/8/2025-3
 
 ## Danıştay 3. D. 2021/3654 E., 2023/3718 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020741100)
+
 1163 sayılı Kooperatifler Kanunu'nun 55. maddesinde, yönetim kurulunun, kanun ve anasözleşme hükümleri içinde kooperatifin faaliyetini yöneten ve onu temsil eden icra organı olduğu, 58. maddesinde, anasözleşmede, genel kurula veya yönetim kuruluna, kooperatifin yönetiminin ve temsilinin kısmen veya tamamen kooperatif ortağı bulunmaları şart olmayan bir veya birkaç müdüre veya yönetim kurulu üyesine tevdi etmek yetkisinin verilebileceği, 59. maddesinde, temsile yetkili şahısların kooperatif namına onun amacının gerektirdiği bütün hukuki işlemleri yapabileceği hükmüne yer verilmiştir.
 
 …
@@ -50,6 +52,8 @@ K.:2022/5738 sayılı kararı ile iptal bent) (Yeniden Düzenleme:RG-19/8/2025-3
 Temyize konu Vergi Dava Dairesi kararının BOZULMASINA …
 
 ## Danıştay 3. D. 2017/2754 E., 2021/2498 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668105100)
 
 KARŞI TARAFIN SAVUNMASI : 16/07/2011 ve 15/05/2013 tarihleri arasında yönetim kurulu üyesi olmasına rağmen, temsilci olmadığı dönemlerden de sorumlu tutulduğu, asıl borçlu adına kayıtlı başka taşınmazların da bulunduğu, kooperatifin hala aktif olduğu ve kamu alacağının tahsil imkanı bulunduğu savunularak istemin reddi gerektiği savunulmuştur.
 
@@ -59,6 +63,8 @@ KARŞI TARAFIN SAVUNMASI : 16/07/2011 ve 15/05/2013 tarihleri arasında yönetim
 
 ## Danıştay 3. D. 2009/780 E., 2011/1490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45387300)
+
 1163 sayılı Kooperatifler Kanunu'nun 3'üncü maddesinin 8'inci bendinde yönetim kurulu üyeleriyle kooperatifi temsile yetkili kimselerin ad ve soyadlarının tescil ve ilan olunacağı, 6762 sayılı Türk Ticaret Kanunu'nun 33'üncü maddesinin birinci fıkrasında; tescil edilmiş hususlarda vuku bulacak her türlü değişikliklerin de tescil olunacağı; 38'inci maddesinin birinci fıkrasında; ticaret sicili kayıtlarının üçüncü şahıslar hakkında, kaydın gazete ile tescil ve ilan edilmesinden sonra hüküm ifade edeceği, 39'uncu maddesinin ikinci fıkrasında da tescili lazım geldiği halde tescil edilmemiş veya tescil edilip de ilanı gerekirken ilan edilmemiş olan bir hususun ancak bunu bildikleri ispat edilmek şartıyla üçüncü şahıslara karşı dermeyan edilebileceği kurala bağlanmıştır.
 
 …
@@ -67,6 +73,8 @@ Açıklanan nedenlerle davalı temyiz isteminin kabulü ile … Vergi Mahkemesin
 
 ## Danıştay 11. D. 2004/3762 E., 2005/152 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17878500)
+
 7269 sayılı Kanuna 597 sayılı Kanun Hükmünde Kararnamenin 1.maddesiyle eklenen Geçici 21.maddesinde, 17.8.1999 ve 12.11.1999 tarihlerinde meydana gelen depremler nedeniyle yıkılan veya ağır ve orta derecede hasar gören % 70 seviyesinde tamamlanmış konut kooperatiflerinin üyelerine yalnız bir kooperatif ve bir tek üyelik için hak sahipliği tanınacağı. hak sahiplerinin tesbitinde, kooperatif yönetim kurulunca hazırlanmış ve imza altına alınmış olan noterden onaylı en son üye isim listesinin esas alınacağı belirtilmiştir.
 
 …
@@ -74,6 +82,8 @@ Açıklanan nedenlerle davalı temyiz isteminin kabulü ile … Vergi Mahkemesin
 Açıklanan nedenlerle temyiz isteminin kabulüyle, … İdare Mahkemesinin … günlü ve E:…, K:… sayılı kararının bozulmasına …
 
 ## Danıştay 3. D. 1995/3390 E., 1996/420 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17580400)
 
 İstemin Özeti : Demir doğrama faaliyeti nedeniyle götürü usulde Gelir Vergisi mükellefi olan davacının 21.7.1993 tarihinden itibaren gerçek usulde mükellefiyetinin tesisine ilişkin işlemin iptali istemiyle açılan davayı; dosyanın incelenmesinden götürü usulde vergi mükellefi olan davacının, …
 
@@ -97,6 +107,8 @@ Açıklanan nedenlerle temyiz isteminin kabulü ile, … Mahkemesinin … gün v
 
 ## Danıştay 3. D. 1988/1549 E., 1989/383 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18031100)
+
 Bu hale göre, yönetim kurulu üyesi bulunduğu kooperatiften tahsil edilemiyen vergi borcunun tahsili için önce kanuni temsilci olması nedeniyle ödeme emri düzenlenerek ilgiliye tebliğ olunması, ödeme emrinde gösterilen hususların yerine getirilmemesi halinde, ödeme emrinden sonraki aşama olan kat'i haciz işlemine tevessül olunması gerekir. Herhangi bir kamu borcu nedeniyle ödeme emri düzenlenip tebliğ edilerek borçluya ödeme emrine karşı yasal yollara başvurması veya mal beyanında bulunması için imkan tanınmadan, doğrudan malvarlığına haciz konulması 6183 sayılı Kanunun sistematiğine aykırı olur ve ödeme emrine karşı ileri sürülebilecek iddialardan kişileri yoksun kılar.
 
 …
@@ -104,6 +116,8 @@ Bu hale göre, yönetim kurulu üyesi bulunduğu kooperatiften tahsil edilemiyen
 Açıklanan nedenlerle, dava konusu haciz işleminin iptali gerekirken, davanın reddine karar verilmesinde yasal isabet bulunmadığından Vergi Mahkemesikararının bozulmasına ve 2577 sayılı İdari Yargılama Usulü Kanununun 49.maddesinin ikinci fıkrası uyarınca dava konusu haciz işleminin iptaline karar verildi.
 
 ## Yargıtay HGK 2023/355 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919426900)
 
 İlk Derece Mahkemesince verilen kararın davacılar vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince davacılar vekilinin istinaf başvurusunun kabulüne, İlk Derece Mahkemesinin kararının kaldırılmasına, davanın kabulü ile davacıların murisi ...'ın kooperatife üye olduğunun tespitine karar verilmiştir.
 
@@ -125,6 +139,8 @@ B bendinde (§4-32) gösterilen gerekçelerle, davalı vekilinin temyiz itirazla
 
 ## Yargıtay HGK 2021/1605 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729474000)
+
 4\.
 
 …
@@ -132,6 +148,8 @@ B bendinde (§4-32) gösterilen gerekçelerle, davalı vekilinin temyiz itirazla
 Kayyım ücreti yönünden ise öncelikle iflas erteleme talebi üzerine şirkete kayyım atanmasının hukukî niteliği üzerinde durulmalıdır. İflas erteleme talebinde uygulanması gereken İİK 179/a maddenin değişiklik öncesi hükmüne göre; mahkeme, iflâsın ertelenmesi isteminde bulunulması üzerine, envanter düzenlenmesi ve yönetim kurulunun yerine geçmesi ya da yönetim kurulu kararlarını onaylanması için derhal bir kayyım atar; ayrıca şirketin ve kooperatifin malvarlığının korunması için gerekli diğer önlemleri alır. Maddede, yönetim kurulunun yerine geçmesi ya da yönetim kurulu kararlarının onaylanması için kayyım atanacağı belirtildiğinden bunun iflas erteleme kapsamında bir temsil kayyımlığı olmayıp yönetim kayyımlığı olduğu anlaşılmaktadır. Yönetim kayyımının mahkemeye rapor sunmak zorunda olması kayyımlık ödevine bağlı bir yükümlülük olup mahkemenin HMK hükümlerine göre bilirkişi deliline başvurması niteliğini taşımamaktadır.
 
 ## Yargıtay HGK 2017/1719 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402881300)
 
 Davalı vekili, ....'in üç aylık hak düşürücü süre içerisinde dava açmadığını, davacının davada taraf ehliyeti bulunmadığını, ortaklığa kabul edildiğine ilişkin yönetim kurulu kararı da olmadığını savunarak, davanın reddini istemiştir.
 
@@ -153,6 +171,8 @@ Bu durumda, iptali istenen 08.10.2011 tarihli Yönetim Kurulu Kararı ile dava d
 
 ## Yargıtay HGK 2015/2347 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/328986000)
+
 Davalı, davanın reddini dilemiştir.
 
 Mahkemece yapılan yargılama sonunda; davalı kooperatifin bireysel kredi sözleşmesinde kefaleti için Genel Kurul tarafından borçlanma iradesinin bulunmaması sebebiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -166,6 +186,8 @@ Bu nedenlerle mahkemenin; yönetim kurulunun üyelerinin bireysel kredi sözleş
 S O N U Ç : Yukarıda belirtilen nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında belirtilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2011/689 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17159600)
 
 Davalı kooperatif, davanın reddini savunmuştur.
 
@@ -189,6 +211,8 @@ Usulü Muhakemeleri Kanunu'nun 429.Maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/2805 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176625100)
+
 Davacılar vekili dava dilekçesinde; müvekkillerinin davalı kooperatif üyesi olduklarını, ancak kooperatifin 27.08.2020 tarihinde yapmış olduğu genel kurula davacı ...'nun davet edilmediğini, diğer davacılar ... ve ...'e ise yapılan davetin kanun ve Anasözleşmeden yer alan usullere uyulmadan yapıldığını, davacı ...'nun kooperatifin genel kurul toplantısından tesadüfen haberdar olduğunu, usule uygun çağrı yapılması için bildirimde bulunduğunu, ancak bildirime cevap verilmediğini, 07.09.2020 tarih ihtarname ile genel kurul çağrısının yapılmamasının usulsüz olduğunu, toplantıda gündeme madde eklemek istediğini belirttiğini, ancak ihtarnameye bir cevap verilmediğini, davacılar ... ve ...'na gönderilen davetiyede 02.07.2020, 09.07.2020 ve 16.07.2020 tarihlerinde davacıların mazeret bildirmeden toplantıya gelmediklerinden olağan genel kurul toplantı kararının alınamadığı, bu sebeple genel kurula çağrının denetim kurulu tarafından yapıldığı iddialarının asılsız olduğunu, davacıların kooperatifinde katılmış olduğu son toplantının 28.06.2019 tarihli olduğunu, davalı kooperatif tarafından kötüniyetli olarak 2019 yılında yapılan genel kurul toplantısını yok sayılarak alınan kararları tescil
 ettirmeyerek kanuni sorumluluğun yerine getirilmediğini, sorumluluktan kurtulmak amaçlı karar defterinin bilinçli olarak kaybedildiğini, davacılar ... ile ... hakkında ilgili defterlerin kaybedildiği iddiaları ile suç duyurusunda bulunulsa da müvekkilleri lehine kovuşturmaya yer olmadığına karar verildiğini, dava konusu 27.08.2020 tarihli genel kurul toplantısının, yetkili organ olan 2019 yılı yönetim kurulu atlanmak suretiyle denetim kurulu adı altında yetkisiz kişiler tarafından çağrılarak yapıldığını, usulsüz olarak ..., ..., ... isimli kişilerin toplantıya katılarak oy kullandığı, Kooperatifler Kanununun 53. maddesine göre toplantıya yetkisiz olarak katılıp oy kullanmanın alınan kararların bozulması sonucunu doğuracağını açıkça belirttiğini, 27.08.2020 tarihli genel kurul toplantısında yönetim kurulu asil üyeliklerine ..., ..., ...'in seçildiğini, ancak ... ve ...'in kooperatif üye ve ortağı olmadığından seçilme şartlarını taşımadıklarını, aidatlar arttırılarak davacıların mağdur edildiğini belirterek dava konusu genel kurulda yönetim kurulu üyesi olarak seçilen ..., ... ve ...'in bu sıfatlarını kullanarak işlem yapmalarının tedbiren engellenmesine, 27.08.2020 tarihinde yapılan
 genel kurulunda alınan tüm kararların davacı ...'nun davet edilmemesi, davacılar ... ve davacı ... 'e yapılan davetin usulsüz yapıldığını belirterek davalı kooperatifin 27.08.2020 tarihli genel kurul toplantısında alınan kararların yokluğunun tespiti, aksi halde genel kurul kararının iptaline karar verilmesini talep etmiştir.
@@ -211,6 +235,8 @@ tüm üyelerce müzakere edildiği belirterek, davanın reddini istemiştir.
 
 ## Yargıtay 6. HD 2024/4673 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112746300)
+
 İlk Derece Mahkemesince; kooperatif üyeliğinden kaynaklanan tapu iptali tescil istemi davasından dolayı yapılan yargılama sonunda davanın reddine karar verilmiştir.
 
 …
@@ -220,6 +246,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 SONUÇ: Yukarıda açıklanan nedenlerle, Gaziantep Bölge Adliye Mahkemesi 11. Hukuk Dairesi kararına ilişkin davacı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2023/4240 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019225900)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl dava reddine, birleşen davada karar verilmesine yer olmadığına karar verilmiştir.
 
@@ -243,6 +271,8 @@ gerekçesiyle mahkemece asıl davada, genel kurul kararına dayalı olarak yöne
 kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2022/5199 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851170300)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili kooperatifin üyesi olan davalı aleyhine ödenmeyen aidat borçları nedeniyle icra takibi başlatıldığını, davalının borca itiraz ettiğini ileri sürerek, itirazın iptali ile takibin devamına, inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 

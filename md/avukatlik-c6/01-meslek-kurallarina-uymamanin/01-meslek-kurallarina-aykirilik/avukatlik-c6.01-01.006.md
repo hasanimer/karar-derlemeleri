@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2017/6255 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352863300)
+
 Davacı, üçüncü şahıstan temlik aldığı alacağının tahsili için davalı avukata vekalet verdiğini, temlik sözleşmesinde davalı avukatın görevlendirileceğinin ve verilecek ücretin düzenlendiğini fakat davalının gerekli özen yükümlülüğüne uymadığını bu nedenle azlettiğini, tahsil ettiği 10696,95 TL yi uhdesinde tuttuğunu ve hesap vermediğini, takip ettiği dosyalar için fazladan 2500 TL masraf aldığını, sözleşme gereği iade etmesi gereken 10.000 TL teminat miktarını iade etmediğini, icra dosyalarında sıra cetveline itiraz etmediğini, borçlunun bir kısım taşınmazlarında haciz istemediğini, kıymet takdir raporuna itiraz etmediğini bu şekilde alacağını tahsil etmesini engellediğini ve kendisini 30.000 TL zarara uğrattığını ileri sürerek, bu alacaklarının tahsiline karar verilmesini istemiş fazlaya ilişkin haklarını saklı tutarak dava değerini 53196,95 TL olarak göstermiştir.
 
 Davalı, davacıya birden fazla hukuki yardımda bulunduğunu, işini özenle yerine getirdiğini, davacının herhangi bir zarara uğramadığını ve usulüne uygun hapis hakkını kullandığını savunarak davanın reddini dilemiştir.
@@ -41,6 +43,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün davacılar yarar
 
 ## Yargıtay 13. HD 2017/3927 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/354469700)
+
 Davacı, davalının vekilleri olarak ... 3. Asliye Hukuk Mahkemesinin 2002/289 Esas sayılı dosyasını takip ettiğini, 13/11/2009 tarihinde lehlerine biten davanın Yargıtay 19.
 
 …
@@ -57,6 +61,8 @@ Ayrıca avukatın Avukatlık Kanununun 34. maddesinde yer alan “Avukatlar, yü
 SONUÇ: Yukarıda açıklanan nedenlerle nedenlerle temyiz edilen kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/3350 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/322888700)
 
 Davacı, davalı avukatın ....10. Sulh Hukuk Mahkemesinde görülen asıl ve birleşen davada vekilleri sıfatıyla kendilerini temsil ettiğini, davanın lehlerine sonuçlandığını, icra dosyasında alacaklarının tahsil edildiğini, tahsil edilen 6786,92 TL den 2000 TL kısmi ödeme yapılsa da bakiyenin ödenmediğini, davalının kendilerini bilgilendirmediğini bu nedenle azlettiklerini ileri sürerek ödenmeyen 4105 TL nin ve bu süreçte yaşadıkları elem için toplam 3000 tl manevi tazminatın davalıdan tahsiline karar verilmesini istemişlerdir.
 
@@ -77,6 +83,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün davacılar yarar
 
 ## Yargıtay 13. HD 2017/2534 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/318562700)
+
 Davacı, davalı avukatın vekili sıfatıyla toplam 51.247,00 TL'yi tahsil ettiğini, ancak kendisine bir ödeme yapılmadığını, bu nedenle de davalı avukatı 28.09.2009 tarihinde azlettiğini ileri sürerek, davalı avukat tarafından tahsil edilen ancak kendisine ödenmeyen 51.247,00 TL'nin tahsiline karar verilmesini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -96,6 +104,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, temyiz edilen kararın davacı yararı
 
 ## Yargıtay 13. HD 2016/17837 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/273595700)
+
 Davacı, avukat olduğunu, davalının çocuklarının maliki olduğu taşınmazın ... Askeri Hava alanı mania kriterleri içinde olması nedeniyle "askeri makamlardan inşaat izni alınması"na ilişkin 1 Temmuz 2008 tarihli avukatlık ücret sözleşmesini davalı avukatın müteselsil borçlu sıfatı ile imzaladığını, aldığı vekaletname ile gerekli makamlara başvurup işi sonuçlandırmasına rağmen, sözleşme ile kararlaştırılan ücretinin ödenmemesi üzerine başlattığı icra takibinin davalının itirazı ile durduğunu ileri sürerek, itirazının iptaline ve inkar tazminatına karar verilmesini istemiştir.
 
 Davalı, avukatlık sözleşmesinin ikinci maddesinde "işten dolayı avukata ödenecek ücretin bakiyesi iş bitiminde ödenecektir" yazdığını, yine aynı anlaşmanın altındaki imza kısmında "dava kazanıldığı takdirde, iş bitiminde 15.000 USD dolar Avukat ...'a ödenecektir "şerhinin bulunduğunu, sözleşmede vaat edilen iş bitirilmediği için bakiye vekalet ücreti alacağının olmadığını, tarafların anlaşmasının üzerinden iki buçuk yıl geçtiği halde bitirme şartı yerine getirilemediği için davalının bir alacağı olmadığını savunarak davanın reddini dilemiştir.
@@ -114,6 +124,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 13. HD 2016/12844 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/227851000)
+
 Davacı, davalı avukatın aralarındaki avukatlık sözleşmesi hükümlerine göre üstlendiği işi yerine getirmediğini ve aldığı 50.000,00 ABD doları tutarındaki peşinatı iade edeceğini 10.08.2010 tarihli teminat senedi ile taahhüt ettiği halde,noter ihtarnamesi ve ilamsız takibe rağmen borcunu ödemediğini ve borca itiraz ettiğini ileri sürerek, itirazın iptali ile takibin devamına, % 40 icra inkar tazminatına karar verilmesini istemiştir.
 
 Davalı,davanın reddini dilemiştir.
@@ -130,6 +142,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA �
 
 ## Yargıtay 13. HD 2016/11676 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/231022000)
+
 Davacı, avukat olduğunu, 2002 yılında davalının verdiği vekaletnameye istinaden 3 adet icra dosyasında davalının vekili olarak görev yaptığını, davalının yurtdışında yaşamasından dolayı Türkiye'ye yılda birkez geldiğinde icra takipleri ile ilgili bilgiler verdiğini, ilk takip harcı dışında gerekli masrafların davalı tarafından karşılanmamasından dolayı takiplerin sürümcemede kaldığını, takipleri yenileme masraflarını kendisinin karşılamasına rağmen davalının haksız olarak 25.08.2011 tarihinde kendisini azlettiğini, toplam 10.550.00.TL avukatlık ücretinin tahsili için yaptığı icra takibine davalının haksız olarak itiraz ettiğini ileri sürerek vaki itirazın iptaline karar verilmesini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -145,6 +159,8 @@ Buna göre avukat, üzerine aldığı işi özenle ve müvekkili yararına yür�
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/11475 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/229995400)
 
 Davacı avukatlar, davalı şirketin vekili sıfatıyla bir kısım icra takibi ve dava dosyalarını takip ettiklerini, vekalet ücretlerinin ödenmediğini, ücretin ödenmesi amacıyla davalıya ihtarname keşide ettiklerini, bunun üzerine vekillikten azlediklerini ileri sürerek fazlaya ilişkin haklarını sakları tutarak 10.000,00TL'nin ihtarnamenin tebliğ tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsilini istemişler, ıslah dilekçesi ile taleplerini 119.666,58TL'ye çıkartmışlardır.
 
@@ -163,6 +179,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle temyiz olunan kararın BO
 
 ## Yargıtay 13. HD 2016/9749 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/225999200)
+
 Davacı, 13/10/2010 günü tedavisi için davalı şirkete ait tıp merkezinin acil servisine müraacat ettiğini, acil serviste görevli doktor tarafından reçetesi yazıldıktan sonra görevli hemşire tarafından kendisine iğne yapıldığını, hemşirenin yapmış olduğu iğne sırasında tarifi imkansız bir acı duyduğunu, sağ ayağının üzerine basamaz hale geldiğini, yarım saate kadar durumun düzeleceği söylendiğini fakat ayağa kalkamadığını, daha sonra aynı şirketin tıp merkezinin nöroloji bölümüne başvurduğunu, muayene eden nörologun fizik tedaviye sevkettiğini, burada 15 gün fizik tedavi görmesine rağmen hiçbir düzelme olmadığını, bu nedenle ...Tıp Merkezi'ne kendi imkanları ile gidip gelmek zorunda kaldığını, aradan geçen süreye rağmen halen koltuk değnekleri ile yürüyebildiğini, ayak parmaklarını hareket ettiremediğini ileri sürerek fazlaya ilişkin hakları saklı kalması kaydı ile 16.400,00 TL maddi ve 50.000,00 TL manevi olmak üzere toplam 66.400,00 TL tazminatın olay tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsilini istemiştir.
 
 Davalı, tedavinin usulüne uygun olduğunu savunarak davanın reddini dilemişdir.
@@ -178,6 +196,8 @@ müdahaleyi güvence altına almaktadır. Ayrıca, uygulamanın tedavi yada yaş
 SONUÇ :Yukarıda açıklanan nedenlerle, temyiz olunan kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/2445 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/217389300)
 
 Davacı, 2012 yılı ocak ayında davalı hastanede bel fıtığı ameliyatı olduğunu fakat operasyon sonrası şikayetlerinin daha da fazlalaştığını ve iş gücü kaybının yaşandığını, ameliyatı yapan hekim ve hastanenin kusuru olduğunu ileri sürerek 10.000,00 TL maddi 10.000,00 TL manevi tazminatın davalılardan tahsiline karar verilmesini istemiştir.
 

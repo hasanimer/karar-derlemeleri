@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2015/10930 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/177693600)
+
 Davacılar, davalıların vekili olarak... 2. İdare Mahkemesi'nin 2007/81 Esas sayılı dosyası ile maddi ve manevi tazminat davası açtıklarını, davanın 24/03/2009 tarihinde kabul yönünde karara bağlandığını, ancak henüz gerekçeli karar yazılmamışken azledildiklerini ve başka avukatlara vekaletname verildiğini, davalılar aleyhine ilamda yer alan vekalet ücretinin tahsili için...
 
 …
@@ -47,6 +49,8 @@ SONUÇ : 1. bent gereğince, tarafların asıl davaya yönelik tüm temyiz itira
 
 ## Yargıtay 13. HD 2014/12985 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103248300)
+
 Davalı, müvekkili olan davacının Ö..-K..l Elektrik İnş. Taah.
 
 …
@@ -65,6 +69,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın davacı yararına BOZULMASINA 
 
 ## Yargıtay 13. HD 2012/17203 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/753975700)
+
 Davacılar, anne ...'nin doğum için 17.03.2007 tarihinde davalı hastaneye başvurduğunu, normal doğum için yönlendirilen ...'nin doğumunu, davalılardan nöbetçi doktorun refakati olmaksızın, davalılardan ebe Sevgi'nin yaptırdığını, onun da kusurlu hareketleriyle doğum sırasında büyük acı ve sıkıntılar çektiğini ve yine ebenin kusurlu hareketleriyle bebeğinin zorlanan omuzunda sinir ve his kaybı oluştuğunu belirterek, bebekleri için 1.000,00 TL maddi, 30.000,00TL manevi tazminat, ... için 7.500,00TL manevi tazminat, ... için 7.500,00TL manevi tazminat olmak üzere toplam 46.000,00TL'nin olay tarihi olan 17.03.2007 tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsiline karar verilmesini istemişlerdir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -80,6 +86,8 @@ Bir davada dayanılan maddi olguları hukuksal açıdan nitelendirmek ve uygulan
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz olunan kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2009/8952 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834695500) ⚠ Bedesten künyesindeki karar tarihi (29.06.2009) metindeki hüküm tarihiyle (26.06.2009) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı; davalı ile aralarındaki 15.6.2000 tarihli Avukatlık Ücret Sözleşmesine göre davalı avukatı olarak açacağı dava ya da icra takiplerinin %15'i oranında ücret ödenmesinin kararlaştırıldığını, davalı müvekkilinin talimatı üzerine 3.şahıs aleyhine ... 17.İcra Müdürlüğünde 2005/3388 ve 2005/4200 esas sayılı icra takip dosyaları ile başlattığı takiplere borçlunun itirazı üzerine ... 8.
 
@@ -99,6 +107,8 @@ Bu durumda davacı avukatın üstlendiği dava konusu işlerde gerek yanlışı 
 SONUÇ: Birinci bent gereğince davacının temyiz itirazlarının reddine, ikinci bent gereğince hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2008/12587 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845851600)
 
 Davacı, avukat olduğunu davalı ile aralarında 16.5.2005 tarihinde yaptıkları sözleşme gereğince davalıya vekaleten dava dışı ... Belediyesi ve ...
 
@@ -122,6 +132,8 @@ SONUÇ: Açıklanan nedenlerle temyiz olunan kararın davalı yararına BOZULMAS
 
 ## Yargıtay 13. HD 2006/12136 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841144700)
+
 Davacılar murislerinin vefatından sonra, murisin sağlığında yapmış olduğu muvazaalı satışın iptali için mahkemeye başvurmak zorunda kaldıklarını, tapu iptali ve tescili davası açılması için davalıya bu konuda yetki ve görev verdiklerini, davalı avukatın yeterince davayı takip etmemesi , gerçeğe aykırı mazeret beyan etmesi sonucunda açılan davanın 3. kez takipsiz bırakılması sonucu davanın açılmamış sayılmasına karar verildiğini, davalının ihmali nedeniyle hak kaybına uğradıklarını, ileri sürerek şimdilik davacı ... için 2.000.000.000 TL diğer, her bir davacı için 1.000.000.000 TL olmak üzere toplam 5.000.000.000 TL maddi ve her bir davacı için 4.000.000.000 TL olmak üzere 16.000.000.000 TL manevi tazminatın tahsiline karar verilmesini istemiştir.
 
 Davalı, cevap vermemiştir.
@@ -135,6 +147,8 @@ B.K'nun 390/2 maddesine göre vekil, müvekkile karşı vekaleti, sadakat ve öz
 SONUÇ: Yukarıda açıklanan gerekçelerle temyiz olunan kararın davacılar yararına BOZULMASINA …
 
 ## İstanbul BAM 14. HD 2026/285 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199146300)
 
 Davalı ... ... AŞ vekili cevap dilekçesinde özetle; ... şirketinin sorumluluğundan bahsedebilmek için öncelikle riskin ... şirketince teminat altına alınması gerektiğini, müvekkili şirket kayıtlarında yapılan incelemelerde hatalı uygulamayı yaptığı iddia edilen doktor ... hakkında herhangi bir tıbbi uygulamasına ilişkin poliçesi tespit edilemediğini, olay tarihinde teminat altına alan poliçeleri bulunmadığını, Adli Tıp Kurumundan rapor alınarak sonuca gidilmesi gerektiğini, izah olunan sebeple davanın reddini, yargılama giderleri ve vekalet ücretinin karşı tarafa tahmiline karar verilmesini talep etmiştir.
 
@@ -157,6 +171,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun e
 
 ## İstanbul BAM 43. HD 2025/1742 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184939800)
+
 Buna göre vekil, vekalet görevini yerine getirirken yöneldiği sonucun elde edilememesinden sorumlu değil ise de, bu sonuca ulaşmak için gösterdiği çabanın, yaptığı işlemlerin, eylemlerin ve davranışlarının özenli olmayışından doğan zararlardan sorumludur. O nedenle vekil konumunda olan ve tedavi işlemlerini yapanların bilim ve teknolojinin getirdiği bütün imkanları kullanmak suretiyle söz konusu özen borcunu yerine getirmeleri gerekir. Vekil özenle davranmak zorunda olup, en hafif kusurundan bile sorumludur. Doktor hastasının zarar görmemesi için, mesleki tüm şartları yerine getirmek, hastanın durumunu tıbbi açıdan zamanında ve gecikmeksizin saptayıp, somut durumun gerektirdiği önlemleri eksiksiz biçimde almak, uygun tedaviyi de yine gecikmeden belirleyip uygulamak zorundadır.
 Asgari düzeyde dahi olsa, bir tereddüt doğuran durumlarda bu tereddütünü ortadan kaldıracak araştırmalar yapmak ve bu arada da koruyucu tedbirleri almakla yükümlüdür.Biyoloji ve Tıbbın Uygulanması Bakımından İnsan Hakları Ve İnsan Haysiyetinin Korunması Sözleşmesi'nin 5. maddesinde, Tababet Ve Şuabatı San'atlarının Tarzı İcrasına Dair Kanun'un 70. maddesinde, Hasta Hakları Yönetmeliği'nin 15. ve 18. maddelerinde tıbbi müdahalenin muhatabını aydınlatma (bilgilendirme) yükümlülüğü düzenlenmiştir. Hukukumuzda, bu yükümlülük aydınlatılmış onam olarak yerleşmiştir. Geçerli bir aydınlatılmış onamdan bahsedilebilmesi için bilgilendirmenin mümkün olduğunca sade şekilde, tereddüt ve şüpheye yer verilmeden, hastanın sosyal ve kültürel düzeyine uygun olarak anlayabileceği şekilde yapılması gerekir. Burada tıbbi müdahalenin ne olduğu önem arz etmektedir. Hasta Hakları Yönetmeliği'nin 4/g maddesinde, tıbbi müdahale; Tıp mesleğini icraya yetkili kişiler tarafından uygulanan, sağlığı koruma, hastalıkların teşhis ve tedavisi için ilgili meslekî yükümlülükler ve standartlara uygun olarak tıbbın sınırları içinde gerçekleştirilen fizikî ve ruhî girişimi, ifade eder şeklinde tanımlanmıştır.
 Bu tanıma göre, gebelik takibinin de tıbbi müdahale kapsamında bulunduğu açıktır.
@@ -166,6 +182,8 @@ Bu tanıma göre, gebelik takibinin de tıbbi müdahale kapsamında bulunduğu a
 Davacılar vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 36. HD 2025/1578 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178568100)
 
 Dava, sözleşmeye aykırı avukatlık hizmetinden kaynaklanan kamu zararının tahsili için başlatılan icra takibine yapılan itirazın iptali istemine ilişkindir.
 
@@ -187,6 +205,8 @@ ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunm
 Davalıların istinaf başvurularının HMK'nın 353/1/b-1. maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2025/1502 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195953200)
 
 Davalı vekili cevap dilekçesinde; taraflar arasında 10.02.2015 tarihinde 1 yıl süreli finansal danışmanlık hizmet sözleşmesinin akdedildiğini, davacı hisse salış sürecine dahil olmadığını bu hukuki ilişkinin tesisinde hiçbir faaliyet göstermediğini, dosyaya sunduğu elektronik postalarda ...
 

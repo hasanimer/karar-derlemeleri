@@ -21,9 +21,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/131 E., 2022/1189 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/796894000)
+
 Ücretsiz izin süresi içerisinde Avukatlık Kanunu'nun 11. maddesine uygun olarak ve kesintisiz bir şekilde avukatlık stajını yapan ancak sağlık durumu sebebiyle stajına ara verdiği süreleri de sonradan yıllık izin kullanarak tamamlamak durumunda kalan davacının, mevcut sağlık problemi sebebiyle raporlu olduğu sürenin haklı mazeret kabul edilerek sonradan yıllık izin kullanmak suretiyle tamamlaması ve baro levhasına avukat olarak yazılmasında hukuka ve hakkaniyete aykırılık bulunmadığı; aksi yönde tesis edilen Türkiye Barolar Birliği Yönetim Kurulu kararı ile bu kararın onaylanmasına ilişkin Adalet Bakanlığı işleminde hukuka uyarlık görülmediği gerekçesiyle istinaf başvurusunun reddi yolundaki ilk kararda ısrar edilmiştir.
 
 ## Danıştay 8. D. 2017/4990 E., 2021/1263 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668371400)
 
 Kanun, avukatlıkla birleşen işleri sınırlı bir şekilde sayarak kanunda yer alan işler dışındaki tüm işlerin avukatlıkla birleşmeyen iş olduğunu kabul etmiş, baroya kayıtlı olarak avukatlık mesleğini icra eden avukatların avukatlık mesleği dışında bir işte çalışmasını yasaklamıştır. Yine avukatlık stajı yapacak adaylarda aranacak şartların belirtildiği Kanunun 16. maddesinde, avukatlıkla birleşmeyen bir işte çalışmama şartının staj aşamasında da geçerli olduğu kural altına alınmıştır.
 
@@ -37,6 +41,8 @@ Olayda, 1 yıl ücretsiz izin alarak 15/10/2014 tarihinde avukatlık stajına ba
 
 ## Danıştay 8. D. 1999/801 E., 1999/5772 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17349600)
+
 1136 sayılı Avukatlık Yasası 11.maddedeyle aylıklı, ücretli, gündelikli olarak yapılan hizmet ve görevlerin avukatlıkla bağdaşmazlığını belirtmiş, anılan yasanın 16. maddesinde de bu kurala getirilen istisna ile yükseköğretimde profesör, doçent ve yardımcı doçentlik meslekleri avukatlıkla birleşebilen işlerden sayılmıştır.
 
 …
@@ -44,6 +50,8 @@ Olayda, 1 yıl ücretsiz izin alarak 15/10/2014 tarihinde avukatlık stajına ba
 Vergi Mahkemesince verilen kararın dayandığı gerekçe Usul ve Yasaya uygun olup, bozulmasını gerektiren bir neden bulunmadığından, temyiz isteminin reddi ile anılan kararın onanmasına ve yargılama giderlerinin temyiz isteminde bulunan üzerinde bırakılmasına 3.11.1999 gününde oybirliği ile karar verildi.
 
 ## Yargıtay 3. HD 2024/1487 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1081024900)
 
 Davacı vekili; müvekkilinin İstanbul Barosuna bağlı avukat olduğunu, müvekkili ile davalılar arasında 06.12.2013 başlangıç tarihli, 3 yıl süreli, karşılıklı hak ve yükümlülükler içeren bir avukatlık ve danışmanlık sözleşmesi imzalandığını; sözleşme ile müvekkili ve birlikte çalıştığı Global Hukuk Bürosu ekibinin, davalılara, talep etmeleri halinde, istedikleri konularda hukuki danışmanlık ve avukatlık hizmeti vereceği, davalıların sahip olduğu, sözleşmede yazılı olan ve sözleşme dışındaki muhtelif taşınmazların satışı hususunda, hukuksal alt yapı oluşturarak, alıcı müşteriler ile müvekkilin bir araya getirileceği, hukuksal çerçevede organizasyon ve danışmanlık hizmeti verileceğinin; davalılardan ... adına İstanbul 14. Aile Mahkemesinin 2010/598 Esas sayılı dosyası ile devam eden boşanma davasının ve bu davaya bağlı olan ve İstanbul 14.
 

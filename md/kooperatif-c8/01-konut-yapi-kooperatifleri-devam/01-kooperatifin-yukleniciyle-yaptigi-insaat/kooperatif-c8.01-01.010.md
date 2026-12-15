@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 14. HD 2011/470 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767136600)
+
 Mahkemece, yargılama aşamasında saptanan taşınmaz değeri üzerinden eksik peşin karar ve ilam harcı tamamlanmadığından bahisle asıl davanın işlemden kaldırılmasına, birleşen davada Türk Medeni Kanununun 725. maddesindeki tescil koşulları oluştuğundan 680.400,00 TL zemin bedelinin ödenmesi şartıyla ...sayılı parsele taşkın yapılan zemine ait davacı ve birleşen davanın davalısı üzerindeki kaydın iptali ile birleşen davanın davacısı şirket adına tesciline karar verilmiştir.
 
 …
@@ -31,6 +33,8 @@ Kabule göre de; asıl davanın davacısı Uyum Konut Yapı Kooperatifi ile birl
 SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle asıl davanın davacısı kooperatifin diğer temyiz itirazlarının reddine, hükmün 2.bentte yazılı nedenlerle asıl davanın davacısı kooperatif yararına, BOZULMASINA …
 
 ## Yargıtay 14. HD 2010/8449 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/769224500)
 
 Dava, taşınmaz satış vaadi sözleşmesine dayalı tapu iptali ve tescil, ikinci kademedeki ve ıslah yoluyla artırılan istek satış vaadine konu taşınmaz bedelinin tahsili istemlerine ilişkindir.
 
@@ -50,6 +54,8 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle hükmün davacı yararına BOZ
 
 ## Yargıtay 15. HD 2010/7133 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778120600)
+
 Davacı arsa sahibi ile davalı yüklenici kooperatif arasındaki 24.02.1994 tarihli düzenleme şeklinde kat karşılığı inşaat sözleşmesini davalı ... da imzalamıştır. ...’un adı altında müşterek borçlu ve müteselsil kefil yazılıdır. Mahkemece davalı ...’un kefil konumunda olduğu, sorumluluğu için yasal koşulların oluşmadığı gerekçesiyle ... yönünden davanın reddine karar verilmiştir. Sözleşmenin 13. maddesinde ...’un kooperatifin arsa sahibine karşı bu sözleşmedeki tüm yükümlülüklerini yerine getirmesine kefil olduğu düzenlemesine yer verilmiştir. Sözleşmede kefil sözcüğü kullanılmışsa da, özellikle 13. madde içeriği sorumluluğun sınırlandırılmamış olması ve ...’un konumu dikkate alındığında, bu davalının yüklenici kooperatifin fiilini taahhüt eden durumunda olduğu, BK’nın 110. maddesine göre sorumluluğunun bulunduğu sonucuna varılmaktadır. Bu durumda davalı ... hakkında BK’nın 110. maddesine göre değerlendirme yapılıp hüküm kurulması gerekirken, sözleşmedeki kefil sözcüğü dikkate alınarak, sorumluluğu için yasal koşulların oluşmadığı gerekçesiyle hakkındaki davanın reddine karar verilmesi doğru olmamıştır.
 
 …
@@ -57,6 +63,8 @@ Davacı arsa sahibi ile davalı yüklenici kooperatif arasındaki 24.02.1994 tar
 SONUÇ:Yukarıda 1. bentte yazılı nedenlerle yüklenici kooperatifin tüm, arsa sahibi ...’ın sair temyiz itirazlarının reddine, kararın 2. bent uyarınca arsa sahibi yararına, davalı ... aleyhine, 3. bent uyarınca arsa sahibi yararına, kooperatif aleyhine BOZULMASINA …
 
 ## Yargıtay 15. HD 2010/6846 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778291200)
 
 Dava, yüklenicinin arsa payı karşılığı inşaat yapım sözleşmesi uyarınca edimlerini ifa etmiş olması sebebiyle kendisine ait taşınmaz üzerine konulan ipoteğin kaldırılması istemine ilişkindir.
 
@@ -71,6 +79,8 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davalıların diğer temyiz it
 
 ## Yargıtay 15. HD 2010/5830 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17016500)
+
 Dava, yanlar arasında yapıldığı ileri sürülen arsa payı karşılığı inşaat sözleşmesine dayalı olarak açılmış olup; tapu iptâli ve tescili istemlerine ilişkindir.
 
 …
@@ -82,6 +92,8 @@ Yanlar arasındaki arsa payı karşılığı inşaat sözleşmesinin 4. maddesi 
 SONUÇ:Yukarıda açıklanan sebeplerle davacı vekilinin temyiz itirazlarının kabulüne ve kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2010/5667 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778082000)
 
 Dava, arsa payı karşılığı inşaat yapım sözleşmesi uyarınca imar uygulaması sonucu davalı yüklenici adına oluşan tapu kayıtlarının iptâl ve tescili istemine ilişkindir.
 
@@ -95,6 +107,8 @@ Davalı yüklenici kooperatif de davacıların sözleşme gereği devrettikleri 
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün davacılar yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/5464 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020423300)
 
 Davacı, davalı kooperatifin ortağı olduğunu, aldığı duyumlara göre yüklenici firmaya 550.000,00 TL ödenmesi yönünde yönetim kurulunun karar aldığını, bu durumda ortaklara dağıtılması gereken daire satış bedelinden ortaklık payına düşen 2.546,29 TL’nin mahsup edilmesinin gerekeceğini oysa böyle bir kesinti yapılamayacağını ileri sürerek, borçlu olmadığının tespitini talep ve dava etmiştir.
 
@@ -112,6 +126,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacının temyiz itirazlarının reddi
 
 ## Yargıtay 11. HD 2010/5394 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018861200)
+
 Davalı vekili, davacı ...’ın kararlara muhalefetinin olmadığını, dava hakkının bulunmadığını, Sarıyer konutlarının yapımının yasal ve bürokratik engellerden dolayı geciktiğini, imar mevzuatı nedeniyle beklendiğini, 2003 yılında arsa için 329 konutluk imar izni alındığını, kesinleşmiş karar olmadığını, imar sonucu başta Sarıyer konutlarını tercih edenlere iki, Cevizli arsasını tercih edenlere bir adet konut inşa ettirmenin karara bağlandığını, kararların yerinde olduğunu savunarak, davanı reddini istemiştir.
 
 …
@@ -128,6 +144,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle müdahiller vekili
 
 ## Yargıtay 15. HD 2010/4547 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774973900)
+
 Davaya dayanak alınan 16.08.1995 tarihli sözleşmede inşaatın anahtar teslimi suretiyle ve iskan ruhsatı alınarak teslim edileceği kabul edilmiştir. Tapuların inşatın aşamasına göre devredileceği öngörülmemiştir. Bu durumda BK'nın 364. maddesi uyarınca inşaatın iskan ruhsatı alınmak suretiyle tesliminden sonra arsa sahiplerinin tapu devri borçlarının doğacağı ortadadır. Dosya kapsamı ve alınan bilirkişi raporlarına göre inşaatın proje ve ruhsatına göre tamamen ikmâl edilmediği anlaşıldığı gibi genel iskan ruhsatının alınmadığı da sabittir.
 Birleşen davalarda tapu iptâli ve tescil istemi kabul edilmiş ise de arsa sahiplerinden...dışındaki hissedarların davaya karşı çıktıklarından mahkemece inşaatla ilgili parsel hakkında idari yargıda açılan dava sonucu da gözetilirek iskan ruhsatı alma imkanı mevcut ise kooperatife bu konuda işlem yapmak ve inşaatı tamamlamak üzere yetki ve süre verilmeli bu süre sonunda inşaat ikmâl olunduğu ve iskan ruhsatı da alındığı takdirde birleşen davalar (tapu iptâli tescil davaları) kabul edilmeli, mehil sonunda iskan ruhsatı alınmadığı takdirde reddedilmeli, inşaat kısmen ikmâl edilmesine rağmen iskan ruhsatı alınabildiği takdirde ise inşaatın getirildiği seviyeye göre yüklenici kooperatifin hakettiği oranda tapu iptâli ve kooperatif adına tesciline karar verilmelidir.
 
@@ -136,6 +154,8 @@ Birleşen davalarda tapu iptâli ve tescil istemi kabul edilmiş ise de arsa sah
 SONUÇ:Yukarıda 1. bentte yazılı nedenlerle sair temyiz itirazlarının reddine, 2. bent uyarınca kabulüyle hükmün birleşen davaların davalıları ...,...,...,...., ...., ve... yararlarına BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/4498 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016742000)
 
 Davacı vekili, davalı kooperatife ait konutların yapım işinin davalı şirket tarafından üstlenildiğini, müvekkilinin de davalı şirketin ortağı olduğunu, dava dışı arsa sahipleri ile kooperatifin kat karşılığı inşaat sözleşmesi yaptığını, ... isimli arsa sahibinin 5 adet dairenin bedelini istemesi üzerine para veren şirket ortaklarından birisinin de müvekkilinin olduğunu ve müvekkilinin kooperatif ortağı olduğuna ilişkin ortaklık belgesi verildiğini, daha sonra müvekkilinin 03.09.2002 tarihinde şirketteki payını dava dışı üçüncü kişiye bir daire karşılığı devrettiğini, şirketin de 30.08.2002 tarihli ortaklar kurulu kararı ile arsa sahibi ...’in şirkete vermesi gereken “ D” bloktaki dairelerden birini müvekkiline vermeyi kabul ve taahhüt ettiklerini, ancak talebine rağmen dairenin teslim edilmediğini ileri sürerek, D bloktaki dairelerden bir tanesinin teslimine ve dairenin müvekkiline ait olduğunun tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -155,6 +175,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin 
 
 ## Yargıtay 15. HD 2010/4261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774824800)
+
 Her ne kadar sözleşmede üzerine inşaat yapılacak taşınmaz aynen “33 pafta 2079 adadaki 10.0404 m2’lik gayrimenkul” şeklinde tanımlanmış ve dava sırasında arsa sahipleri 2079 parsel alanının esasen 11.040 m2 olup bu miktarın 1000 m2’sinin yüklenici kooperatife devrini amaçlamadıklarını ileri sürmüşlerse de, dosya kapsamında mevcut bulunan 29.07.1986 tarihli akit tablosundan arsa sahiplerinin tapuda “bizzat” 11.040 m2 miktarlı ... parseli kooperatife devretmeleri, yine sözleşmede taşınmazın kısmen devrinin kararlaştırıldığına ilişkin herhangi bir ifadeye yer verilmemiş olması, hatta taşınmaz üzerinde bulunan arsa sahiplerine ait müştemilatın gerektiğinde yıkılarak kendilerine inşaatın bitimine kadar bir dairenin kiralanacağının belirtilmesi karşısında anılan savunmanın yerinde olmadığı anlaşılmıştır.
 
 Yanlar arasında düzenlenen ve uyuşmazlığın kaynağını oluşturan 25.06.1986 tarihli sözleşmede arsa devri karşılığında bağımsız bölüm teslimi taahhüt edilmiş olmakla hukuki niteliğince BK’nın 355 ve devamı maddelerinde düzenlenen eser sözleşmelerinin kendine özgü bir türü olan arsa payı karşılığı inşaat sözleşmesidir. Bahsi geçen sözleşmelerin tapu devri taahhüdü içermeleri nedeniyle BK’nın 213, MK’nın 706, Tapu Kanunu’nun 26 ve Noterlik Kanunu’nun 60. madde hükümleri gereğince bizzat tapu memuru huzurunda veya noter aracılığı ile düzenleme şeklinde yapılmaları geçerlik koşuludur. 25.06.1986 günlü sözleşme bu geçerlik koşuluna uygun olmayıp adi yazılı şekilde düzenlendiği için ilke olarak geçersiz ise de arsa sahiplerince devri taahhüt edilen taşınmaz 29.07.1986 tarihinde kooperatif adına tescil edilmiş olduğundan artık şekil eksikliğinin ileri sürülmesi hakkın kötüye kullanılmasını teşkil edeceği için (MK.2.m.) Yargıtay İçtihadı Birleştirme Büyük Genel Kurulu’nun 30.09.1988 T., 1987/2 E., 1988/2 K. sayılı içtihadı birleştirme kararı gereği anılan sözleşmenin geçerli hale geldiğinin kabulü zorunludur.
@@ -164,6 +186,8 @@ Yanlar arasında düzenlenen ve uyuşmazlığın kaynağını oluşturan 25.06.1
 SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davalı-birleşen dava davacıları arsa sahiplerinin diğer temyiz itirazlarının reddine, 2. ve 3. bentler uyarınca hükmün davalı-birleşen dava davacıları arsa sahipleri yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2010/4224 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774775200)
 
 Mahkemece, yüklenici payının %69,89, arsa sahipleri payının %30,11 olarak tespitine, bu oranların ve fiili paylaşım şeklinin kat irtifakı kurulması sırasında gözönünde tutulmasına, muarazanın bu şekilde giderilmesine, davacıların diğer istemleri ile arsa sahiplerinin gecikme tazminatı istemlerinin reddine, kat irtifakının kurulması yönünden mahkemenin görevsizliğine karar verilmiş, karar ... dışındaki taraf vekillerince temyiz edilmiştir.
 
@@ -177,9 +201,13 @@ SONUÇ: Yukarıda 1. bentte yazılı nedenlerle tarafların sair temyiz itirazla
 
 ## Yargıtay 15. HD 2010/4150 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774851400)
+
 Yargıtay ilamında belirtilen gerektirici nedenler karşısında ve özellikle 11 Kasım 2003 tarihli kat karşılığı inşaat sözleşmesinin 6. maddesindeki düzenleme sözleşmenin devrini içermeyip, yüklenici şirketin inşaatı herhangi bir kooperatife yaptırabileceğine ilişkin bulunmasına göre HUMK’nın 440.
 
 ## Yargıtay 15. HD 2010/3644 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775864000)
 
 Mahkeme kararına dayanak yapılan 06.03.2004 tarihli tutanak yüklenici ile dava dışı kooperatif üyeleri arasında imzalanmış ve kooperatif genel kuruluna sunularak kabul edilmiştir. 28.04.2004 tarihli belgede ise kooperatif yetkilileri ile yüklenicinin imzası yer almakta olup bu tutanak ile belli dönemlerdeki alacak miktarı kesinleştirilmiş ve teminatların yükleniciye iade edileceği kabul edilmiş ise de, 3/f maddesinde kesin hesabın 3 ay içinde çıkarılacağı, yüklenicinin yapılacak kesintiye itiraz etmemesi kaydıyla çıkacak hesap sonucuna göre borcun ödeneceği kabul edilmiştir. Bu haliyle sözkonusu belgelerin kesin ibra niteliğinde bulunmadığı ortadadır. Esasen her iki taraf açılan davalarda kesin hesabın çıkarılmasını da istemiş olduklarından mahkemece protokoller ile kesinleşen hususlarda varsa tarafların kazanılmış hakları gözetilerek 18 nolu hakedişten sonra gerçekleştirilmiş imalât olup olmadığı veya bedeli ödendiği halde yüklenici tarafından yapılmayan imalâtın bulunup bulunmadığı incelenerek işin kesin hesabının çıkartılması gereklidir.
 
@@ -188,6 +216,8 @@ Mahkeme kararına dayanak yapılan 06.03.2004 tarihli tutanak yüklenici ile dav
 SONUÇ: Yukarıda açıklanan sebeplerle temyiz itirazlarının kabulü ile hükmün davalı ve birleşen davanın davacısı ... lehine BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/3003 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009812800)
 
 Davacı vekili, davalı kooperatif tarafından düzenlenen 15.06.2005 tarihli daire dağıtım cetveline göre Çankaya ilçesi, İmrahor Mahallesi 7212 ada 38 parsel üzerinde bulunan 6 numaralı bağımsız bölümün 8 m2 sinin müvekkiline ait olduğunu, ancak davalı ...'in başka bir dağıtım cetveli düzenleterek taşınmazı davalı ... adına tapuya kayıt ve tescil ettirdiğini ileri sürerek, anılan taşınmazın 8 m2 lik kısımının tapusunun iptali ile müvekkili adına tesciline, bunun mümkün olmaması halinde rayiç bedelinin tespiti ile tahsiline karar verilmesini istemiş, ıslahla dava değerini 57.157,89 TL’ye çıkarmıştır.
 
@@ -205,6 +235,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 15. HD 2010/2983 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776252300)
+
 Taraflar arasındaki sözleşmede arsaların tamamının kullanılması ve üzerlerine konut yapılması kararlaştırılmıştır. Davaya konu teşkil eden 295 ada 2 parsel tapu kaydında gazino ve arsası niteliğinde, 295 ada 3 parsel ise arsa niteliğinde olup, imar planına göre yeşil alanın içerisinde yer almaktadır. Bu parselin bir bölümüne ruhsatsız olarak arıtma tesisi yapıldığı bilirkişi raporundan anlaşılmaktadır. Davaya konu teşkil eden her iki parsel üzerine konut yapılmamış olması ve yapılmasının mümkün bulunmaması, davacıların bu parsellerde hak sahibi olmalarını engelleyecek nitelikte değildir. Taraflar arasındaki sözleşmede konut yapılamayan alanlar veya parsellerin yüklenici kooperatife bırakılacağına ilişkin bir düzenleme yer almamaktadır.
 Bu durumda gazino binası arsası olarak tapuya kayıtlı olan 295 ada 2 parsel numaralı taşınmazın tamamıyla, tapu kaydına göre arsa niteliğinde olan 295 ada 3 parsel numaralı taşınmazdaki davalı kooperatif adına tapuda kayıtlı olan pay üzerinde davacıların kök tapu kayıtlarındaki payları dikkate alınarak hesaplanacak payları oranında davanın kabulüne karar verilmesi gerekirken, her iki parsel üzerine konut yapılmasının mümkün olmadığı gerekçesiyle yazılı şekilde davanın reddine karar verilmesi doğru olmamıştır.
 
@@ -214,6 +246,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle kararın davacılar yararına BOZULMASIN
 
 ## Yargıtay 15. HD 2010/2981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774304500)
+
 Davacı yüklenici, davalı iş sahibi olup, iş sahibi kooperatif yetkilileriyle davacı yüklenici haklarında ... Ağır Ceza Mahkemesi’nin 2005/2 Esas sayılı dava dosyasında nitelikli zimmet ile bu suça iştirak ve Kooperatifler Kanunu’na muhalefet suçlarından kamu davası açıldığı ve davanın halen derdest olduğu anlaşılmaktadır. BK’nın 53. maddesine göre hukuk hakimi kusur ve haksız fiil failinin temyiz kudretini haiz olup olmadığıyla ilgili ceza hukukunun mesuliyete dair hükümleriyle ve ceza mahkemesinin beraat kararıyla bağlı değil ise de maddi vakıaların sübutuna ilişkin mahkumiyet kararı hukuk mahkemesini de bağlar. Ayrıca dosya kapsamında 3-4-5 ve 7 nolu ara hakedişler mevcuttur. Bu ara hakedişler davalı iş sahibince onaylanmış ise de; Bayındırlık İşleri Genel Şartnamesi sözleşme eki olup anılan Şartnamenin 39/III. maddesine göre iş sahibi açısından buna bağlı olarak yapılan ödemeler avans niteliğinde olduğundan burada yazılı miktarlar iş sahibi açısından kesinleşmiş sayılmaz.
 
 …
@@ -221,6 +255,8 @@ Davacı yüklenici, davalı iş sahibi olup, iş sahibi kooperatif yetkilileriyl
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulüyle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2010/2891 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774129800)
 
 Davacı kooperatif ile davalı ... arasında “sözleşme” başlıklı ve adi yazılı şekilde tarihsiz sözleşme yapılmıştır. Sözleşme, Borçlar Kanunu’nun 355. maddesinde tanımlandığı üzere niteliğince bir eser sözleşmesi olup; ... tarafından yüklenici, davacı kooperatif tarafından ise iş sahibi sıfatlarıyla imzalanmıştır. Yüklenici davalı ..., sözleşmede gösterilen koşullarla davacıya ait inşaatlardaki PVC doğramalarının yapımını yüklenmiştir. Mahkemece, yaptırılan bilirkişi incelemesi sonucu sunulan 27.06.2007 tarihli bilirkişi kurulu raporunda; PVC doğramaları imalâtında kullanılan destek sacının ve kullanılan ısıcamlarının ayıplı oldukları açıklanmıştır. Borçlar Kanunu’nun 360. maddesi gereğince, eser iş sahibinin kullanamayacağı ve nısfet kurallarına göre kabule zorlanamayacağı ölçüde kusurlu veya sözleşmeye önemli ölçüde aykırı olursa, iş sahibi, o işi kabulden kaçınabilir. Eserdeki kusur veya sözleşmeye aykırılık az yukarıda belirtilen ölçüde önemli değilse eser-iş sahibi, eserin değerindeki eksiklik oranında, ücreti indirebilir; eğer kusurların giderilmesi büyük harcamaları gerektirmiyorsa yükleniciyi onarıma zorlayabilir.
 Teknik bilirkişi kurulu raporundaki açıklamalara göre, ayıplı işler, “gizli ayıp” niteliğindedir. Davada, davacı tarafın yaptığı açıklamalar ve dava dilekçesinin kapsamı değerlendirildiğinde; yüklenici ... tarafından yapılan işin davacı tarafça tümden reddedilmediği sonucuna varılmaktadır. Kaldı ki, bilirkişi kurulu raporu yeterli olmamakla birlikte işin tümden reddini gerektiren sebeplerin bulunduğunu da içermemektedir.
@@ -231,6 +267,8 @@ SONUÇ:Yukarıda 1. bentte belirtilen nedenlerle davacı vekili ile davalı şir
 
 ## Yargıtay 15. HD 2010/2628 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776427400)
+
 Yanlar arasında düzenlenen 28.04.1995 tarihli Düzenleme Şeklinde Kat Karşılığı İnşaat Sözleşmesine göre yapılacak inşaattan %33 oranına tekabül eden 8 adet daire arsa sahibine verilecek kalan bağımsız bölümler ise davalı yükleniciye ait olacaktır. İnşaatın kararlaştırılan sürede ikmâl edilmemesi nedeniyle taraflar arasında 09.07.2002 tarihli ek sözleşme düzenlenmiş, ek sözleşme ile asıl sözleşmenin paylaşım maddesi değiştirilerek, 8 adet dairenin yanı sıra zemin katta doğu-güney cepheli dükkanın %33’ünün arsa sahibine ait olacağı kararlaştırılmıştır. İnşaatta iki adet dükkan mevcut olduğundan ek sözleşmede tariflenen zemin kat doğu-güney cepheli dükkanın 25 ve 26 nolu dükkanlardan hangisinin olduğu bilirkişiden ek rapor alınarak belirlenmek suretiyle bu dükkanın %33 payının arsa sahibi üzerinde bırakılması, %67’sinin ise tapusunun iptâli ile yüklenici kooperatif adına tesciline karar verilmesi gerekirken her iki dükkanın tapu kayıtları tamamen iptâl edilerek yüklenici adına tesciline karar verilmesi doğru olmamıştır.
 
 …
@@ -238,6 +276,8 @@ Yanlar arasında düzenlenen 28.04.1995 tarihli Düzenleme Şeklinde Kat Karşı
 SONUÇ:Yukarıda 1. bentte yazılı nedenlerle davalı ve karşı davacı yüklenicinin tüm, davacı ve karşı davalı arsa sahibinin diğer temyiz itirazlarının reddine, hükmün 2. bent uyarınca temyiz eden davacı ve karşı davalı arsa sahibi yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2010/1910 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773953600)
 
 Mahkemece, davanın kabulüne, dava konusu trafo binasının mimari projeye uygun hale getirilmesi için davalı Kooperatife 30 gün süre verilmesine; bu süre içerisinde trafo binasının sökülerek eski hale getirilmemesi durumunda davacılar tarafından başvurulduğunda Seferihisar İcra Müdürlüğü tarafından trafo binasının sökülerek, taşınmazın eski hale getirilmesine; mimari projede yer almakla birlikte taşınmaz üzerinde inşaa edilmeyen bekçi evinin projede belirtilen yerine yapılmasına karar verilmiş ve verilen karar, davalı vekilince temyiz edilmiştir.
 
@@ -249,6 +289,8 @@ SONUÇ: Yukarıda açıklanan sebeplerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 15. HD 2010/1727 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773454100)
+
 Yanlar arasında imzalanan 08.12.1995 tarihli sözleşmenin davalı kooperatif temsilcisi ile davacı şirket temsilcisinin aynı şahıs olması sebebiyle 1163 Sayılı Kooperatifler Yasasının 59/6. maddesi gereğince geçersiz olduğunun kabulü yerindedir. Ancak sözleşme geçersiz olsa dahi taşeron tarafından geçersiz sözleşmeye dayalı bir takım imalâtlar gerçekleştirilmiş ise bu imalâtların yüklenici yararına olması durumunda, gerçekleşen imalât bedelinin yapıldığı yıl mahalli piyasa rayiçlerine göre taşerona ödenmesi gerekir.
 
 Bu durumda mahkemece hükme esas raporu veren bilirkişi kurulundan alınacak ek raporla davacı taşeronun geçersiz kabul edilen 08.12.2005 tarihli 2. sözleşme kapsamında yaptığı iş ve imalâtların yüklenici yararına olup olmadığı ve yapıldıkları yıl mahalli piyasa rayiçlerine göre bedelleri hesaplattırılıp, yüklenici kooperatifçe yapılan ödemeler düşüldükten sonra asıl davada sonucuna göre karar verilmesi ve davalı arsa sahibi şirket hakkındaki dava husumet yönünden reddedildiğinden davacının, bu davalıya karşı Avukatlık Asgari Ücret Tarifesi 7/3. maddesi ile 2. kısım 2. bölüm uyarınca maktu vekâlet ücretiyle sorumlu tutulmasına karar verilmesi gerekirken ve eksik incelemeyle asıl davanın tümden reddi ve davacının nispi vekâlet ücretiyle sorumlu tutulması doğru olmamış, kararın bozulması gerekmiştir.
@@ -256,6 +298,8 @@ Bu durumda mahkemece hükme esas raporu veren bilirkişi kurulundan alınacak ek
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı ... karşı davacı kooperatifin tüm, davacı karşı davalı taşeron şirketin diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile hükmün davacı karşı davalı taşeron Yörükler İnş. San. Tic. Ltd. Şti. yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2010/446 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773607600)
 
 Taraflar arasında 05.06.2001 tarihinde düzenlenen Kat Karşılığı İnşaat Yapım Sözleşmesine göre davacı arsa sahiplerine 1 nolu parsel üzerindeki bloktan 6 dükkan 27 adet daire teslim edilecektir. Sözleşmenin 3. maddesine göre inşaatın teslim tarihi 30.06.2006 tarihidir. Sözleşme uyarınca inşaat anahtar teslimi yapılarak davacılara teslim edilecek, kooperatifin arsa sahiplerine ait bağımsız bölümleri teslim ettiği zaman tapu kooperatife devredilecek, inşaatla ilgili her türlü masraflar ve Belediye ile ilgili harçlar ve vergiler yüklenici kooperatif tarafından karşılanacaktır. Davalı kooperatif sözleşmenin akdîni müteakip ruhsat almadan inşaata başlamış, 12.10.2006 tarihinde yapılan tespite göre 1 nolu parsel üzerindeki inşaat tamamen bitmiştir.
 Davacılara ait bağımsız bölümlerin dava tarihi itibariyle teslim edilmediği dosya kapsamı delillerle sabit olup, davalı yüklenici inşaata ruhsat almadan başladığından anahtar teslimi, teslim taahhüdünde bulunulması ve sözleşmenin 2. maddesinde Belediye ile ilgili her türlü harçların yükleniciye ait olduğunun kabul edilmesi, sözleşmenin akdinden sonra ruhsat alınması veya bu konuda vekâlet verilmesi için davacı arsa sahiplerinin temerrüde düşürülmemiş olması nedeniyle davalı kooperatif gecikmeden sorumlu olup sözleşmede kesin olarak belirtilen teslim tarihi ile dava tarihi arasında geçen süre için kira tazminatına hükmedilmesi gerekirken, inşaatın yapım süresinin henüz dolmadığı gerekçesiyle davanın reddine karar verilmesi doğru olmamış, kararın bozulması gerekmiştir.

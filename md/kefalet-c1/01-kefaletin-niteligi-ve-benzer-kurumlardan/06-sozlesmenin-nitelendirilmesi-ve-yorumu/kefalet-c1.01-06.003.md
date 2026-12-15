@@ -53,6 +53,8 @@ Hal böyle olunca, ek rapordaki bu yöne ilişkin tespit doğru görülmüş, da
 
 ## İstanbul BAM 45. HD 2025/1049 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178807000)
+
 Davalı vekili cevap dilekçesinde özetle; Müvekkili aleyhine İstanbul 2. İcra Dairesinin ...
 
 …
@@ -78,6 +80,8 @@ kanaat getirilmiştir.İlk derece mahkemesi ile çoğunluk görüşünde dile ge
 
 ## İstanbul BAM 13. HD 2025/1022 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160544200)
+
 İcra takibine vaki itirazın davacı tarafa tebliği durumu ve dava tarihine nazaran da, bu itirazın iptali davasının İİK.nun 67. maddesi hükmünde öngörülen ve hak düşürücü nitelikteki bir yıllık süresi içinde açıldığı da tespit olunmuştur. ... sayılı takip dosyası kapsamından; davacı banka tarafından davalılar hakkında toplam 90.857,38 TL alacağın eklentileri ile birlikte ödetilmesi istemiyle ve "kambiyo senetlerine özgü haciz yoluyla" icra takibinde bulunulduğu takibin dayanağının İstanbul 15 Asliye Ticaret Mahkemesinin 19.09.2014 tarihli 2014/399 D.iş dayılı ihtiyati haciz kararı ve 29.09.2010 tanzim, 25.09.2013 vade tarihli, 300.000,00 TL bedelli bir adet "bono" olduğu,... sayılı ve ... sayılı takip dosyaları ile tahsilde tekerrür olmamak üzere talepte bulunulduğu, takibin kesinleştiği, dosya hesabının 11.03.2015 tarihi itibarıyla ödenerek kapatıldığı tespit edilmiştir.
 Taraflarca gösterilen deliller toplanmış, takip dosyaları Genel Kredi Sözleşmeleri, ihtarname hesap özeti asılları kasaya, örnekler idosyaya alınmış, çekişme halinde kesin delil olacağı kararlaştırılan davacı bankanın uyuşmazlık konusu döneme ilişkin ticari defter ve kayıtları ile dayanağı belgeleri üzerinde uzman bilirkişi aracılığıyla inceleme yapılarak rapor düzenlenmiştir.Dosya arasında fotokopileri bulunan genel kredi sözleşmeleri incelendiğinde; 29/09/2010 tarihli genel kredi sözleşmesi incelendiğinde;davacı bankanın ...Şubesi ile ... A.ş. Arasında 300.000 TL. Miktarlı GKS. ni davalılar ...,..., ... ...'un kefil olarak imzaladıkları, sözleşmede kefillerin kefalet miktarının yazılı olmadığı ,28/12/2011 tarihli genel kredi sözleşmesi incelendiğinde;davacı bankanın ... Şubesi ile ... A.ş. Arasındaki.... ni davalılar ..., ...., ...'un kefil olarak imzaladıkları, sözleşmede ... Miktarının ve kefillerin kefalet miktarının yazılı olmadığı , 23/10/2012 tarihli genel kredi sözleşmesi incelendiğinde;davacı bankanın ... Şubesi ile ... A.ş. Arasında 480.000 TL.
 Miktarlı ... ni davalı ...'in kefil olarak imzaladığı, sözleşmede kefilin kefalet miktarının 480.000 TL. olarak yazılı olduğu görülmüştür.İstanbul Bölge Adliye Mahkemesi 13.
@@ -87,6 +91,8 @@ Miktarlı ... ni davalı ...'in kefil olarak imzaladığı, sözleşmede kefilin
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davalı / karşı davacı / birleşen dosya davacılar vekilinin asıl ve birleşen davaya yönelik istinaf başvurularının HMK'nın 353/1-b1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2025/868 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155803900)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; Davalı-Müflis kefilin iflas tarihi 18.04.2018 itibariyle, dava dışı kredi lehtarı şirkete (... A.Ş) kefaleten dolayı davacıya olan borcunun iflas tarihi itibariyle 51.990.592,81 TL asıl alacak, 10.528.094,88 TL işlemiş faiz olmak üzere toplam 62.518.687,69 TL alacağının belirlendiği, bilirkişi raporunun gerekçeli ve denetime elverişli olduğu ve hükme esas alındığı belirtilerek davacının benimsenen bilirkişi raporuyla belirlenen 62.518.687,69 TL alacağının tahsilde tekerrür olmamak kaydıyla müflisin iflas masasına İİK'nun 235. maddesi gereğince kayıt ve kabulüne karar verilmiştir.
 
@@ -105,6 +111,8 @@ Bu nedenle davalı vekilinin bu yöndeki istinaf nedeni yerinde görülmemiştir
 
 ## İstanbul BAM 14. HD 2025/663 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145085800)
+
 Esas sayılı dosyasında 39.976,65 TL asıl alacak ve ferileri olmak üzere toplam 40.287,31 TL alacağın tahsili amacıyla 29.01.2016 tarihinde ilamsız icra takibi başlatıldığı, davalı borçlunun icra takibine karşı itiraz ettiği, davalı kefilin aynı zamanda dosya içerisindeki 13.01.2015 tarihli vekaletname örneğinden anlaşıldığı üzere borçlu şirketin yetkilisi olduğu, davacının icra takibine itirazı üzerine İİK 67.maddesi gereğince bir yıllık hak düşürücü süre içerisinde harca esas dava değeri 19.413,67 TL üzerinden iş bu itirazın iptali davasını açmış olduğu, davacının dava dışı borçlu ... hakkında İstanbul Anadolu ... İcra Müdürlüğünün ... Esas sayılı dosyasında rehnin paraya çevrilmesi yolu ile icra takibi başlattığı, rehin dosyasında araç satışı neticesinde 30.700,73 TL ödeme alındığı, söz konusu ödemenin TBK 100.madde gereğince dava açılırken düşüldüğü ve iş bu davanın açılmış olduğu anlaşılmıştır.
 
 Taraflar arasında imzalanan ticari amaçlı taşıt kredi ve rehin sözleşmesinde, davacının kredi tahsis onayı ile birlikte müşterinin satıcıdan satın aldığı ürün/hizmetin teslim veya temin edilmesi ile birlikte müşterinin nam ve hesabına yetkili satıcı ve dağıtıcıya kredinin ödenmesi suretiyle kullanılacağının 2.maddede belirtildiği, devamında, sözleşmenin tamamlanması ve bağlayıcılığının davacı tarafından kredinin onaylandığına ilişkin onay bildiriminin kredi sistemi üzerinden satıcıya iletilmesi ardından sözleşmenin kredi müşterisi tarafından imzalanması ve kredi tutarının yetkili satıcıya gönderilmesi ile başlayacağı, davacının kredi tahsis onayını verip vermemede tamamen serbest olduğunun belirtildiği, sözleşmenin 4.maddesinde; kredinin geri ödenmesi, muacceliyet ve temerrüt başlığı ile düzenlemenin yer aldığı, 7.maddede müşterek borçlu müteselsil kefil düzenlemesinin olduğu, söz konusu maddede sözleşmenin sonunda imzası bulunan kefil ve/veya kefillerin kredi müşterisinin bu sözleşme ile borçlandığı bütün meblağları davacıya karşı 1.maddede yazılı kefalet miktarına kadar müşterek borçlu müteselsil kefil olarak üstlenmeyi, kefalet miktarının ana paradan ayrıca bu sözleşmede ve geri
@@ -120,6 +128,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyar�
 
 ## İstanbul BAM 14. HD 2025/594 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137965400)
+
 18.06.2021 tarihli bilirkişi heyet raporu, dosya kapsamına uygun, yeterli ve gerekçelidir.
 Bilirkişi raporunda ayrı ayrı her bir takip dosyası ve alacak miktarı ile tarafların sorumlulukları belirlenmiştir.İcra takip dosyasındaki tebligat ve itiraz dilekçelerinin incelenmesinden,..., ..., ..., ... sayılı dosyalarında, davalılardan borçlu şirkete ödeme emrinin 24.11.2014 tarihinde tebliğ edildiği, her iki borçlu tarafından aynı dilekçe ile 03.12.2014 tarihinde ödeme emrine itiraz edildiği, davalı şirket yönünden yapılan itirazın 7 günlük süre içerisinde gerçekleştirilmediği, itiraz süresinin geçirilmiş olduğu anlaşılmıştır. ... sayılı dosyasında ise ödeme emrinin davalı borçlu şirkete tebliğ edilemediği, tebligatın iade edildiği, her iki borçlu şirket adına 03.12.2014 tarihinde icra dairesinin yetkisine ve borca itiraz edildiği, ... sayılı dosyasında davalı borçlu şirkete ödeme emrinin tebliğ edilemediği, iade edildiği, diğer davalı kefile 11.11.2014 tarihinde ödeme emrinin tebliği ile birlikte her iki borçlu adına 17.11.2014 tarihinde icra dairesinin yetkisi ve borca itiraz edildiği anlaşılmıştır.Mahkemece bu tespitler sonrasında ... yukarıda yer verilen 4 ayrı dosyasında başlatılan icra takiplerine yönelik itirazın iptali davasında davalı şirket için açılan davanın
 takibin kesinleşmiş olması nedeniyle hukuki yarar yokluğundan reddine, davalı kefile ilişkin ise kefalet miktarı dikkate alınarak kısmen itirazın iptali ile takibin devamına karar verilmiştir. ... dosyaları yönünden ise her iki davalıya karşı açılan davanın kabulü ve yapılan itirazların iptali ile takibin aynen devamına karar verilmiştir.Dava itirazın iptali istemine ilişkindir. İtirazın iptali İİK'nın 67. maddede düzenlenmiştir. İİK'nın 66.madde gereğince müddeti içerisinde yapılan itiraz takibi durdurur. Söz konusu maddenin ilk fıkrasında; itirazın müddetinde olmadığı takdirde alacaklının talebi üzerine icra müdürünün takip muamelelerine alacağın tamamı için devam edeceği, borçlunun borcun yalnız bir kısmına itirazda bulunmasında kabul ettiği miktar için devam olunacağı ifade edilmiştir.
@@ -132,6 +142,8 @@ Yasal düzenleme kapsamında itirazın takibi durdurabilmesi için müddeti içe
 HÜKÜM:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı temlik alan vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 14. HD 2025/357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131975500)
 
 20.10.2016 tarihli ve 2016/9538 ayılı Bakanlar Kurulunun 6. maddesinde, temerrüt halinde takip süreçlerinin kredi verenlerce yürütüleceği, temerrüt durumunda teminatların nakde çevrilmesine ve kanuni takibe ilişkin işlemlerin kredi verenler tarafından yürütüleceği, kredi verenlerin nakde çevrilen teminatlar ve takip neticesinde elde edecekleri tahsilatın tazmin edilen kefalet oranında Kuruma aktarılacağı düzenlenmiştir. Bu hükümlere göre ... ile davacı banka arasındaki ilişki TBK'nın 583. maddesindeki müteselsil kefalet ilişkisinden farklı olup söz konusu Protokol ve anılan özel düzenlemelere tabi olduğu, bu hükümler karşısında ... AŞ tarafından yapılan kefalet ödemesi bulunması halinde, kredi veren bankanın icra takibine devam ederek tahsil ettiği bedelden tazmin edilen kefalet miktarını ... AŞ'ye aktaracağı anlaşılmaktadır.Yasal düzenlemeye karşılık, dava dışı ... tarafından dava tarihinden önce yapılan ödemenin mahsubu sonucunda bulunan miktarın kabulüne karar verilmiş olmasına rağmen gerekçesinin açıklanmamış olması yerinde görülmemiştir.
 Sonuç olarak, mahkemece hükme esas alınan bilirkişi raporu ile ... ile ilgili düzenlemeleri de bir bütün halinde değerlendirilmek suretiyle HMK'nın 297. maddesine uygun gerekçe oluşturulması, ilgili mevzuat kapsamında değerlendirme yapılarak sonuca gidilmesi gerekirken, bu konularda değerlendirme yapılmadan karar verilmesi usule aykırı olmuş ve hükmün kaldırılması gerekmiştir.Açıklanan bu gerekçelerle, HMK'nın 353/1.a.6 hükmü uyarınca dosya üzerinden yapılan istinaf incelemesi sonucunda, işin esası incelenmeksizin, ilk derece mahkemesini istinafa konu kararının kaldırılmasına dair aşağıdaki karar verilmiştir.

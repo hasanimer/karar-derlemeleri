@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2022/515 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046250600)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesi, itirazı değerlendirdiği 27/09/2021 tarihli ek kararıyla; ''...mal bedeli ve navlun faturasının ödendiği ve Haydarpaşa Liman İşletmeleri tarafından acenta onaylı konşimentonun verilmediği gerekçesi ile malın limandan çekilemediği anlaşılmakla, TTK'nun 1202. maddesi gereğince olası ek masraflara teminat olmak üzere mal bedeli olan 7.291,00 USD'nin %10 una tekabül eden 7.291,00 USD nin talep eden tarafça mahkememiz veznesine depo edilerek Haydarpaşa Gümrük Müdürlüğü’nün 07/04/2021 tarih ... no.lu beyanname ve ... nolu konşimentoya kayıtlı ... nolu konteynırdaki malların talep eden şirkete teslimine şeklinde verilen kararın usul ve yasaya uygun bulunduğu, kararda bir isabetsizlik bulunmadığı anlaşılmakla itirazın reddine karar vermek gerekmiştir." gerekçesiyle; 2021/91 Değişik iş- 2021/94 Karar numaralı ilamıyla verilen karara itirazın reddi ile ihtiyati tedbir kararın aynen devamına, karar verilmiştir.
 
 …
@@ -35,6 +37,8 @@ Taşıyanın, yükü, gerçek hak sahibi alıcısına teslim etme yükümlülü�
 KARAR : Gerekçesi yukarıda açıklandığı üzere; İhtiyati tedbir talep eden vekilinin ileri sürdüğü istinaf nedenleri yerinde görülmemiş olmakla birlikte, HMK'nın 33, 355 ve 353/1.b.2 maddeleri uyarınca kararın ve gerekçesinin resen düzeltilmesi gektiğinden, ilk derece mahkemesinin ihtiyati tedbire itiraz hakkında verdiği 2022/14 D.İş sayılı, 07.02.2022 tarihli (ek) kararın kaldırılmasına …
 
 ## İstanbul BAM 14. HD 2022/64 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/728680000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Toplanan deliller ve tüm dosya kapsamına göre; taraflar arasında düzenlenen yedieminlik ücret sözleşmesine göre davacı tarafın ödenen 2.800-TL ücretin mahsubundan sonra toplam 25.856-TL alacağının tahakkuk ettiği, iş bu alacaktan mahcuz malların belirlenen değeri ve yediemin deposunda kaldığı sürenin uzunluğu dikkate alınarak belirlenen alacaktan %20 oranında hakkaniyet indirimi yapılarak sonuçta 20.685-TL üzerinden icra takibinin devamına, likit olan alacağa yapılan itiraz nedeniyle davacı lehine %20 icra inkar tazminatına hakkaniyet gereğince alacaktan yapılan indirim nedeniyle Yargıtayın yerleşmiş içtihtarlarına göre davalı lehine yargılama gideri ve vekalet ücreti taktir edilmemesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
@@ -52,6 +56,8 @@ HÜKÜM:Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. madd
 
 ## İstanbul BAM 15. HD 2021/1951 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697696600)
+
 Davalılar ise, yargılama aşamasındaki cevap ve beyan dilekçelerinde, dava konusu hangar, konteyner ile içindeki alet, edevat ve malzemelere kendileri tarafından el konulmadığını savunarak davanın reddini talep etmiş iseler de, davalılar vekilince istinaf dilekçesinde bu kez sözleşmenin 9.3.maddesi gereğince gecikme cezası doğmasına yol açan bir sebebin vuku halinde müvekkili şirketin davacı taşerona ait, makine, teçhizat ve tüm mallara hak edişleri üzerinden hapis hakkı olduğu ve somut olayda müvekkili tarafından sözleşmedeki hapis hakkının kullanıldığını savunmuştur.
 Davacı tarafça dava konusu olaylarla ilgili olarak Fatih İlçe Emniyet Müdürlüğü Şehit Tevfik Fikret Polis merkezi amirliğine şikayet dilekçesi verildiğinin bildirilmesi üzerine, ilgili tahkikat dosyasının gönderilmesi istenmiş, gelen tahkikat dosyasında davacı şirket yetkilisi ...tarafından dava konusu olayla ilgili olarak 24/07/2013 tarihinde beyanının alındığı, beyana 1 adet konteyner ile konteyner içerisindeki malzemeleri listeleyen belge ile faturalar ve konteynırın ve konteynerin bulunduğu yeri ve içindeki malzemeleri gösterir fotoğrafların eklendiği tespit edilmiş, tahkikat dosyasının akıbetine ilişkin her hangi bir bilgi verilmediği görülmüştür. Dairemizce yapılan incelemede, davaya konu olayla ilgili soruşturmanın Fatih İlçe Emniyet Müdürlüğü Ş.T.F.
 
@@ -60,6 +66,8 @@ Davacı tarafça dava konusu olaylarla ilgili olarak Fatih İlçe Emniyet Müdü
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun KABULÜNE, Davalı vekilinin istinaf talebinin incelenmesine bu aşamada YER OLMADIĞINA, 2-İstanbul 2. Asliye Ticaret Mahkemesi'nin 17/11/2016 tarih, 2014/123 Esas, 2016/667 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2021/1156 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/672170600)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; taşınan malların davacı tarafından CIF teslim şekli ile satın alındığı, 161.568-usd mal bedeli ile 22.542-USD navlun bedelinden oluşan toplam 194.100-usd'nin satıcıya ödenmiş olduğu, malların gemiden tahliyesinden sonra gümrük işlemlerinin tamamlandığı, ancak taşıyıcı firma tarafından alıcıya ordino verilmemesi nedeniyle alıcının malları limandan çekemediği, alıcı ile taşıyıcı arasındaki uyuşmazlığın standart liman masraflarının ödenmesi ile ilgili olduğu, taşıyıcı tarafından sözkonusu masrafların ödenmesi halinde ordino verileceğinin bildirildiği, TTK'nın 1202. maddesinde taşıyanın alacakları hakkında uyuşmazlık çıktığında çekişmeli tutarın mahkemece belirlenecek yere yatırılır yatırılmaz taşıyanın eşyayı teslim etmek zorunda olduğunun düzenlendiği, taşıyıcının malın alıcısından konteyner başına 1235,40-usd olmak üzere taşınan toplam altı adet konteyner için toplam 7.412,40- USD liman masrafı ödenmesini talep ettiği gerekçesiyle, TTK'nın 1202. maddesi gereğince 7.412,40-usd'nin talep eden tarafça mahkeme veznesine depo edilmesi halinde taşınan emtianın talep eden şirkete teslimine karar verilmiştir.
 
@@ -72,6 +80,8 @@ teslim etmek zorundadır. Somut olayda mahkemece bu kapsamda karşı tarafça or
 HÜKÜM :Yukarıda açıklanan nedenlerle: İhtiyati tedbire itiraz eden vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2021/559 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/662132400)
 
 Bu ilişkide asıl işveren, alt işverenin işçilerine karşı o işyeri ile ilgili olarak bu Kanundan, iş sözleşmesinden veya alt işverenin taraf olduğa toplu iş sözleşmesinden doğan yükümlülüklerinden alt işveren ile birlikte sorumludur." hükmüyle alt işverenin işçilerine karşı iş kanunundan, bireysel ya da toplu iş sözleşmesinden doğan yükümlülüklerinden asıl işveren müteselsil sorumlu tutulduğu,İşçilerin imzaladığı tüm hak ve alacaklarını aldıklarına dair ibranameler veya istifa dilekçeleri davalıya verilinceye kadar, davalının ödemezlik def'i hakkının olduğu yönünde görüş sunulmuştur.Hapis hakkı 4721 sayılı TMK'nun 950.maddesinde; "Alacaklı, borçluya ait olup onun rızasıyla zilyedi bulunduğu taşınırı veya kıymetli evrakı, borcun muaccel olması ve niteliği itibarıyla bu eşyanın alacak ile bağlantısı bulunması hâlinde, borç ödeninceye kadar hapsedebilir. Zilyetlik ve alacak ticarî ilişkiden doğmuşsa, tacirler arasında bu bağlantı var sayılır. Alacaklı, borçluya ait olmayan taşınırlar üzerinde de zilyetliğin iyiniyetle kazanılmasının korunduğu ölçüde hapis hakkına sahip olur.",Aynı Kanun'un 951.maddesinde ise;
 "Nitelikleri itibarıyla paraya çevrilmeye elverişli olmayan taşınırlar üzerinde hapis hakkı kullanılamaz. Alacaklının üstlendiği yükümlülükle veya borçlunun teslim sırasında ya da daha önce verdiği talimatla veya kamu düzeniyle bağdaşmayan hâllerde de hapis hakkı kullanılamaz." düzenlemesi yer almaktadır.6098 sayılı TBK'nun 443.maddesinde; "Sözleşmenin sona ermesi durumunda, taraflardan her biri, diğerinden veya üçüncü bir kişiden diğerinin hesabına, hizmetle ilişkili olarak almış olduğu şeyleri geri vermekle yükümlüdür. İşçi, özellikle motorlu taşıtları ve trafik izin belgelerini, alacaklarından fazla olduğu ölçüde ücret ve masraf avanslarını geri vermekle yükümlüdür. Tarafların hapis hakları saklıdır." hükmüne yer verilmiştir. Madde hükmünde açıkça tarafların sözleşme kapsamında diğerinden almış oldukları şeyleri geri vermekle yükümlü oldukları ve bu kapsamda hapis haklarının saklı olduğu belirtilmiştir.
@@ -88,6 +98,8 @@ H Ü K Ü M :Gerekçesi yukarıda izah edildiği üzere,1-Davacı vekilinin isti
 
 ## İstanbul BAM 13. HD 2021/490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649663700)
+
 İddia, savunma, dosya içeriği deliller ve alınan bilirkişi raporuna göre; davacı banka ile davalı asıl borçlu ...arasında bağıtlanan 19/07/2012 tarihli, 5.000.000,00 TL limitli ve bila tarihli 1.250.000,00 TL limitli, Genel Kredi Sözleşmeleri uyarnıca; adı geçen şirkete kredi kullandırılmış ve teminat olarak 422.000,00 TL lik 10 adet çek alınmıştır. Kredinin ödenmemesi üzerine hesabın 30/06/2014 tarihinde kat edilerek ihtarname keşide edildiği ve davalı asıl borçlunun 07/07/2014 tarihinde temerrüde düştüğü tespit edilmiştir. Takip tarihi itibarıyla davacı bankanın asıl borçlu şirketten toplam 25.251,28 TL alacaklı bulunduğu ve asıl alacak tutarı olan 15.837,17 TL sına takip tarihinden itibaren %100 oranında temerrüt faizi yürütülebileceği sonucuna varılmıştır. Kredinin teminat olarak alınan 10 adet toplam 422.000,00 TL lik çeklerden 4 adedi toplam 102.000,00 TL olarak tahsil edilmiş ve kredi borcundan düşülmüştür. Geriye kalan 6 adet çekin ise bankaya ibraz tarihlerinde karşılığı bulunmadığndan tahsil edilemediği, zamanaşımı süresinde banka tarafından takip veya dava hakkının kullanılmadığı ve çeklerin davalı asıl borçluya iade edilmedikleri çekişmesizdir.
 Bilirkişi raporunda bu çeklerin zamanında iade veya tahsil edilmesi halinde borcun fazlasıyla kapatılacağı, bu nedenle karşı davacının toplam 404.961,34 TL tutarında zarara uğramış olduğu hesaplanmıştır. Davacı banka vekili TMK 950 maddesinde belirtilen hapis hakkının kullanıldığını, varsayıma dayalı olarak zarar hesabının yapılamayacağını, çeklerdeki zamanaşımı süresinin 3 yıl olduğunu ileri sürmüştür.Bağıtlandığı çekişmesiz bulunan Genel Kredi Sözleşmesinin 12.3 maddesinde davacı bankanın temlik aldığı ticari senetleri tahsile koyup koymamakta senet borçlularına müracatta serbest olduğu, bu yetkileri kullanıp kullanmamaktan dolayı müşteriye karşı hiçbir sorumluluğunun bulunmadığı belirtilmiştir. Açıklanan nedenlerle; davacı bankanın ödenmeyen kredi borcundan dolayı karşılıksız çıktğı çekişmesiz bulunan 6 adet çekle ilgili olarak hapis hakkını kullanabileceği, bunları kredi müşterisi olan karşı davacı ...
 
@@ -100,6 +112,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Asıl davada davalı/karşı davada
 
 ## İstanbul BAM 44. HD 2021/285 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/644177400)
+
 Avukatın, müvekkili nam ve hesabına tahsil etmiş olduğu alacak ve değerlerden, ücret ve masraf alacağından fazla bir miktarını “hapis hakkı” adı altında elinde tutması, bu hakkın yasaya konuluş amacına aykırı olduğu gibi, avukatlık meslek kurallarına da aykırı olduğu. aynı şekilde hapis hakkını kullanan avukatın, müvekkilin nam ve hesabına tahsil ettiği alacakları geciktirmeksizin iş sahibine bildirmesi, hangi işten dolayı ve ne miktarda ücret ve masraf alacağı olduğunu açıklaması ve konu ile ilgili karşı tarafı bilgilendirdikten ve gerektiği durumlarda yapılacak hesaplaşmadan sonra, alacağı oranında hapis hakkını kullanmasının gerektiği, bu durumun avukatın müvekkiline hesap verme yükümlülüğünün de tabii bir sonucu olduğu, yine Avukatlık Kanununun 34. maddesinde, “Avukatlar, yüklendikleri görevleri, bu görevin kutsallığına yakışır bir şekilde özen, doğruluk ve onur içinde yerine getirmek ve avukatlık unvanının gerektirdiği saygı ve güvene uygun biçimde davranmak ve Türkiye Barolar Birliğince belirlenen meslek kurallarına uymakla yükümlüdürler.” hükmü, Türkiye Barolar Birliği Meslek Kurallarının 43. maddesinde de, “Müvekkil adına alınan paralar ve başkaca değerler
 geciktirilmeksizin müvekkile duyurulur ve verilir.” hükmü bulunduğu, öte yandan avukat, ancak muaccel olan vekalet ücreti alacakları yönünden hapis hakkını kullanabileceği, yasada avukatlık ücretinin ne zaman muaccel olacağı konusunda açık bir hüküm bulunmamakla beraber, Avukatlık Kanunu'nun 171/1 maddesinde düzenlenen “Avukat üzerine aldığı işi kanun hükümlerine göre ve yazılı sözleşme olmasa bile sonuna kadar takip eder” ve Avukatlık Asgari Ücret Tarifesi'nin 2. maddesinde düzenlenen “ ücreti, kesin hüküm elde edilinceye kadar olan dava, iş ve işlemler ücreti karşılığıdır” hükümleri gereğince vekalet ücreti alacağının, üstlenilen işin bitmesi ile muaccel hale geldiğinin kabulü gerektiği, bu kabule göre avukat, aksine sözleşme yoksa, işi sonuna kadar takip edip sonuçlandırmadan ücretini isteyemeyeceği gibi bu noktada hapis hakkını da kullanamayacağı, somut olayda; davalının İstanbul ...
 
@@ -108,6 +122,8 @@ geciktirilmeksizin müvekkile duyurulur ve verilir.” hükmü bulunduğu, öte 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun İstanbul 16. Asliye Ticaret Mahkemesi'nin 11/04/2017 tarih ve 2014/1490 E., 2017/261 K. sayılı kararına karşı davalı ve asli müdahil vekilleri tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2020/1292 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/606116800)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 18/07/2017 tarih ve 2016/324 Esas - 2017/633 Karar sayılı kararı ile; ...Gebze İcra Hukuk Mahkemesi'nin 2015/331 Esas - 2015/366 Karar sayılı kararın incelenmesinde; TCDD Genel Müdürlüğü' nün Gebze ....İcra Müdürlüğü' nün ...
 
@@ -124,6 +140,8 @@ Rehnin paraya çevrilmesi yolu ile yapılan takipte hapis hakkına konu malları
 HÜKÜM Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 Sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2020/1230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/605401500)
 
 Davalının hapis hakkını kullandığı şaraplar 1686 adet olup, yapılan inceleme sonucu düzenlenen bilirkişi raporuna göre; ürünlerin davalı deposunda iken bozulduğu ve özelliğini yitirdiği, ticari değerinin kalmadığı belirlenmiştir. Davalının ticari defterlerine göre; davacıdan 45.608,82 TL tutarında cari hesap alacağının bulunduğu anlaşılmakta olup, bu tutar davacının da kabulündedir. Asıl davada davalının cari hesap alacağının mahsubu yapılarak talepte bulunulmuştur. Davalının hapis hakkı kullanımına konu ürünlerin biran önce satışını istemesi gerekirken elinde tutarak emtianın bozulmasına ve ticari değerini tamamen kaybetmesine yol açmıştır. Tam ziya gerçekleşmiş olup, buna sebebiyet veren davalının zayi olan ürünlerin toplam bedeli olan 33.214,20 TL tutarındaki davacı zararını karşılaması gerekmektedir. Davacının toplam alacağı 33.214,20 TL tutarındaki zayi ürün bedeli ile 26.974,33 TL tutarındaki fatura alacağına ilişkindir. Toplam alacak tutarı olan 60.188,53 TL.'den davalının 45.608,82 TL tutarındaki cari hesap alacağının mahsubu sonucunda davacının bakiye 14.519,21 TL. alacaklı olduğunun tespit edildiği anlaşılmakla;
 İlk Derece Mahkemesince sunulan deliller, bilirkişi kök ve ek rapor içeriğindeki tespitler de gözetilerek kurulan hüküm gerekçesinde Asıl davada davacı - birleşen davada davalı vekili ve Asıl davada davalı - birleşen davada davacı vekilinin istinaf nedenleri de karşılanmış olmakla; ilk derece mahkemesince verilen kararda yasa ve usule aykırılık bulunmadığı gibi kamu düzenine aykırılık da görülmediğinden, Asıl davada davacı - birleşen davada davalı vekili ve Asıl davada davalı - birleşen davada davacı vekilinin istinaf sebepleri yerinde görülmemiştir. Sonuç olarak; dosya kapsamı, mahkemenin kabul ve gerekçesi ve istinaf sebepleri gözetildiğinde; mahkeme kararı usul ve yasaya uygun bulunduğundan Asıl davada davacı - birleşen davada davalı vekili ve Asıl davada davalı - birleşen davada davacı vekilinin istinaf başvurusunun HMK 353/1-b1 maddesine göre ayrı ayrı esastan reddine karar verilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.

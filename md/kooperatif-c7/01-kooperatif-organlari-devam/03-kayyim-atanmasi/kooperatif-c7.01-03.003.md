@@ -78,6 +78,8 @@ Kaldı ki, davacı ... Bakanlığı'nın ilgili kooperatiflerin yönetim organla
 
 ## İstanbul BAM 17. HD 2026/382 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202352800)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili şirketin 18/06/2002 tarihinde kurulduğunu, faaliyet alanının her türlü gıda maddeleri ve temizlik maddelerinin pazarlama alım satımı menkul ve gayri menkul malların iktisap edilebilir olanlarına yönelik aracılık yapmak olduğunu, şirketin 30/04/2016 tarihli ara bilançoya göre 1.927.238,07 TL borca batık olduğunu, ancak mahkemeye sunmuş oldukları iyileştirme projesi kapsamında verilecek tedbir kararları ile şirketin mali yönden iyileşebileceğini belirterek İİK 179 ve TTK 377 maddeleri gereğince iflas erteleme kararı verilmesini talep etmiştir.Müdahil vekilleri yargılama aşamasındaki beyanlarında; davacı şirketin borca batık olduğunu, sunulan iyileştirme projesinin uygulanma kabiliyetinin bulunmadığını, şirketin yargılama süresince borçlarını ödemediğini belirterek iflas erteleme talebinin reddini savunmuşlardır.
 
 …
@@ -95,6 +97,8 @@ Dosya kapsamında alınan kayyım heyeti ve bilirkişi heyeti tarafından düzen
 
 ## Adana BAM 9. HD 2025/2804 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187274600)
+
 Dava, Kooperatif Genel Kurulu’nun Olağanüstü Toplantıya Çağrılması talebine ilişkindir.
 
 …
@@ -103,6 +107,8 @@ Kooperatifler Kanunu’nun 44. maddesinde “Dört ortaktan az olmamak kaydıyle
 Mahkeme toplantıya gerek görürse, gündemi düzenlemek ve Kanun hükümleri uyarınca çağrıyı yapmak üzere bir kayyım atar. Kararında, kayyımın, görevlerini ve toplantı için gerekli belgeleri hazırlamaya ilişkin yetkilerini gösterir. Zorunluluk olmadıkça mahkeme dosya üzerinde inceleme yaparak karar verir. Karar kesindir.” denilmektedir.
 
 ## İstanbul BAM 45. HD 2025/1513 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188213100)
 
 Davacı vekili yasal süresi içinde sunmuş olduğu istinaf dilekçesinde özetle; dava dilekçesindeki açıklamalarını tekrar ederek ara kararın kaldırılmasını, davalı şirkete yönetim kayyımı atanmasını talep etmiştir.
 
@@ -120,6 +126,8 @@ Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi
 
 ## Sakarya BAM 7. HD 2025/1337 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158929700)
+
 İlk derece mahkemesince 03/03/2025 tarihli ara karar ile; " ... Davacılar verilinin davalı kooperatife kayyım atanması talebinin REDDİNE ...
 
 …
@@ -136,6 +144,8 @@ Bu bağlamda; eldeki davanın konusu kooperatif genel kurul kararının iptali i
 
 ## İstanbul BAM 17. HD 2025/832 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155820300)
+
 26 ve 27. madde hükümlerine göre mutlak butlanla malul olduğu, bu kararların iptali için muhalefet şerhi koymaya gerek olmadığı için dava açma süresinin de herhangi bir kısıtlamaya tabi olmadığı, butlanın varlığı halinde KK. madde 53’deki itiraz şerhi zorunluluğu usulünün uygulanmadığı, genel kurulun 7/b maddesindeki Yönetim Kurulu Üyelerinin İbrasıyla ilgili maddede 707 kabul, 474 red, 74 çekimser oyun tutanağa geçirildiği, KK. madde 51/1 ve Ana Sözleşme madde 33/2 ye aykırı karar alındığı, 713 kişinin vereceği oy ile ibranın sağlanması gerektiği, 7b ibra maddesiyle ilgili hükümde yeterli kabul oyunun (713) alınmaması nedeniyle ibranın oluşmadığı, Kooperatif Ana Sözleşmesinin 386. maddesinde ibra edilmeyen yönetim ve denetim kurulu üyelerinin bu organlara aynı genel kurulda tekrar seçilemeyeceği düzenlendiğinden madde 14 ün seçim maddesi olarak değerlendirilmesi gerektiği, bu bağlamda 7b nolu kararın batıl/yok hükmünde olduğunun tespitine karar verilmesi gerektiği, 12.07.2019 tarihli bilirkişi kök raporunun 29. sayfasında bilanço ve gelir durumu tablolarında kooperatif yönetim kurulunun genel kurul kararı olmadan yaptığı harcamaların, aldıkları ücretlerin ve huzur haklarının
 varlığı dikkate alındığında Genel Kurula sunulan denetim raporunda bu durumların beyan edilmemesi nedeniyle gerçeği yansıtmayan bilançonun tasdikine yönlenilmiş olduğunun tespiti ile kayyum atanması taleplerinin delillendirilmesine rağmen mahkemece karara bağlanmadığı, dava dilekçesinde belirtilen TTK 449 a istinaden talep edilen ihtiyati tedbir taleplerinin de bilirkişi raporlarında tespit edilen olumsuz koşullara rağmen mahkemece karara bağlanmadığı iddia edilerek mahkeme kararındaki 7/b nolu karar yönünden açılan davanın dava şartı yokluğu nedeniyle reddine şeklindeki kararın kaldırılmasına, 7/b nolu kararın batıl-yok hükmünde olduğunun tespitine karar verilmesine, genel kurula tarafsız, objektif esas ve kurallarla gidilebilmesi ve gerçeği yansıtan faaliyet ve denetim raporunun oluşturulmasını temin edecek kayyım atanmasına, TTK 449. madde hükmüne istinaden talep edilen ihtiyati tedbir talebinin karara bağlanmasına karar verilmesi talep ve istinaf edilmiştir.Mahkemece verilen karar, davacı ... tarafından genel kurulda alınan 7/b maddesinin iptal edilmesi, TTK 449. maddesi gereğince ihtiyati tedbir talebi hakkında karar verilmesi ve kayyım atanması gerektiği yönünden istinafa
 konu edilmiştir.Toplantı ve karar nisabı sağlanmadan alınan kararlar, Kooperatifler Yasasının emredici hükümlerine aykırılık teşkil ettiğinden mutlak butlanla batıl (yok hükmünde) kararlardandır.Genel Kurulun bu tür kararlarının iptali, bir aylık hak düşürücü süreye de tabi olmaksızın her zaman istenebilir.
@@ -146,6 +156,8 @@ HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-Taraf vekillerinin istina
 
 ## İstanbul BAM 13. HD 2024/1667 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085641300)
+
 Şirketi'nin ... ve ... ile birlikte davacı şirketin kurucu ortağı olduğu, dava konusu sözleşmenin anılan soruşturmanın devam ettiği ve fakat henüz iddianame tanzim edilmediği dönemde yapıldığı, sözleşmenin sadece davacı lehine hükümler içermesinin de bu koşulların bir sonucu olduğu, davacı şirkete ve kooperatife kayyım atanması akabinde yapılan denetim ve tespitler ile Bakanlık teftiş kurulu raporuna göre sözleşmeye bu koşullar altında devam etmenin mümkün olmadığı, davacı şirket yetkililerinin davalı şirkete karşı suç teşkil eden eylemlerle şirketi zarara uğrattıkları şüphesi karşısında, sözleşmenin ileriye doğru haklı nedenle feshedildiğinin iddia edildiği, buna göre davacı şirket yetkililerinin kendilerine isnad olunan davalı şirkete karşı nitelikli dolandırıcılık eylemlerinin sabit görülmesi halinde sözleşme ilişkilerinde, sözleşme taraflarının birbirlerini zarara uğratmamaları gerektiğine yönelik özen yükümü çerçevesinde, sözleşmeyi bu şekilde devam ettirmesini beklemenin davalı şirketten dürüstlük kuralı çerçevesinde beklenip beklenemeyeceğinin, buna göre feshin haklı olup olmadığının tartışılıp değerlendirilmesinin zorunlu olduğu, mahkemece eksik gerekçe ile ceza davasının
 bekletici mesele yapılmasından vazgeçilmesinin isabetsiz olduğu, davalı yanın bu yöndeki istinaf sebebinin yerinde olduğu anlaşılmıştır. Kabule göre;
 
@@ -155,6 +167,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurusunun KA
 
 ## İstanbul BAM 17. HD 2024/1544 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099065700)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; Somut durumda talep dilekçesi incelendiğinde; 1163 sayılı Kanunun 98.
 
 …
@@ -163,6 +177,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurusunun KA
 "sözleşmeden veya işin niteliğinden aksi anlaşılmadıkça sözleşme, vekilin veya vekalet verinin ölümü, ehliyetini kaybetmesi ya da iflası ile kendiliğinden sona ermiş olur. Bu hüküm, taraflardan birinin tüzel kişi olması durumunda, bu tüzel kişiliğin sona ermesinde de uygulanır. Vekaletin sona ermesi vekalet verenin menfaatlerini tehlikeye düşürüyorsa, vekalet veren veya mirasçısı ya da temsilcisi, işleri kendi başına görebilecek duruma gelinceye kadar, vekil veya mirasçı ya da temsilcisi vekaleti ifaya devam etmekle yükümlüdür." düzenlemesi yer almaktadır. Yargıtay 11.
 
 ## İstanbul BAM 13. HD 2024/1471 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072805500)
 
 A.Ş. tarafından hazırlanan 01/09/2014 tarihli raporda ise şirketin 2012 ve 2013 yıllarında kâr ettiğinin açıklandığı, davalı .... A.Ş.'nin bono ihracı için...'ya başvururken sadece finansal durumunu iyi gösteren ... A.Ş. tarafından hazırlanan raporu sunduğu, esasında finansal durumunun bu raporda yer aldığı şekilde olmadığı, davalı .... A.Ş.'nin 26/02/2015 tarihinde borca batık olduğunu bildirerek Bakırköy 7. ATM'nin 2015/185 esas sırasında iflasın ertelenmesi talebi ile dava açtığı ve mahkemenin 03/03/2015 tarihli kararı ile şirkete kayyım atanmasına ve İİK 179-A maddesi uyarınca şirket hakkında yapılmış veya yapılacak icra takipleri ile ihtiyati haciz ve tedbir uygulamalarının tedbiren durdurulmasına karar verildiği, davalı..... A.Ş.'nin batık hale geldiğinin, sermayesinin karşılıksız kaldığının, bu nedenle iflas erteleme talebinde bulunduğunun, 09/03/2015 tarihinde ...'ta duyurulduğu, Bakırköy 7.
 ATM'nin yukarıda yazılı tedbir kararının da 10/03/2015 tarihinde kamuya açıklandığı, ...'taki bu duyuru ve özel durum açıklamalarının (...) ardından söz konusu (...) kodlu bonoların 19/03/2015 tarihinden itibaren işlem görmekten sürekli olarak men edildiği, itfa tarihi olan 15/07/2015 tarihinde ödenmediği ve davalı .... A.Ş. tarafından söz konusu bonolara ilişkin itfa yapılamayacağının 24/07/2015 tarihinde kamuya duyurulduğu sabittir. Davalı .... A.Ş.'nin yukarıda yazılı hukuka aykırı eylemleri nedeni ile ortakları ve aynı zamanda yönetim kurulu başkan ve üyeleri olan ..., ...ve .... hakkında atılı Sermaye Piyasası Kanunu'na muhalefet, tacir veya şirket yöneticileri ile kooperatif yöneticilerinin dolandırıcılığı ve özel belgede sahtecilik suçlarından cezalandırılmaları talebi ile Adana 3. Ağır Ceza Mahkemesi'nin 2018/114 esas sırasında dava açıldığı, anılan davanın derdest olduğu anlaşılmıştır. Diğer yandan .. Bankası ....'nın 26/02/2015 tarihli yönetim kurulu kararı çerçevesinde bankanın itibarının korunması ve fon yatırımcısının engellenmesi amacı ile bu bankaya ait fonlardaki davalı ..... A.Ş.'nin bonolarının ...
@@ -189,6 +205,8 @@ HMK m. 359/3 uyarınca; dosya kapsamındaki yazı, belge ve bilgiler, yasaya uyg
 Davalı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2023/317 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877509500)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; davalı kooperatifin en son yapılan 2016 yılındaki genel kurul toplantısında 4 yıl süreliğine seçilen yönetim ve denetim organlarının mevcut olduğu, kooperatifte organ yokluğunun olmadığı, 1163 sayılı Kooperatifler Kanununda yönetim kurulu üyelerinin azli ve yerine kayyım atanmasına ilişkin bir düzenleme olmadığı, anılan yasanın 98. maddesi yollaması ile 6102 sayılı TTK nun 364. maddesine göre ise yönetim kurulu üyelerini görevden alma yetkisinin TTK nun 334/2. maddesi hükmü saklı kalmak üzere münhasıran genel kurula ait olduğu, davacı ortakların, kooperatif yönetim kurulu üyelerinin görevden alınması konusunda öncelikle genel kurula müracaat etmesi, buradan verilecek karara göre dava açma hakkını kullanmaları gerektiği gerekçesiyle davanın reddine karar verilmiştir.
 

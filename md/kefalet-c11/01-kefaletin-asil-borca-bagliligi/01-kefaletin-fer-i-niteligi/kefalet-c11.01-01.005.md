@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2022/1671 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855427100)
+
 Davalılar ... ve ... vekili cevap dilekçesinde özetle; davalı şirketin bankadan kredi kullandığını, şirketin gayri resmi ortağı ve davacının eşi olan ... sebebiyle davacının şirkete kefil olduğunu, dava dışı ...'in uygulamaları nedeniyle şirketin battığını, davacının şirketin kullandığı krediyi kefaleten ödediğini, kefaleten ödenen bedel için davacının asıl borçlu şirkete rücu etme imkanı bulunduğunu, müvekkillerine rücu edemeyeceğini bildirerek davanın reddini istemiştir.
 
 …
@@ -43,6 +45,8 @@ Kefaletin fer’iliği niteliği itibarıyla kefilin sorumluluğu için öncelik
 
 ## İstanbul BAM 13. HD 2022/1227 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804533600)
+
 Dava; hisse devir bedeli alacağının tahsili amacıyla başlatılan ilamsız takibe itirazın iptali istemine ilişkindir.
 
 …
@@ -62,6 +66,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6
 
 ## İzmir BAM 17. HD 2022/1153 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786945500)
+
 Davacılar vekili, müvekkili... Şti nin ... Sokak ....
 
 …
@@ -75,6 +81,8 @@ malvarlığından karşılayıp sunmak olduğunu, gerçek kişi borçlu şirkett
 aşikar olduğunu, davacı şirketin projesinin geçerliliğinin en önemli kaynağının şahısların mal varlığının şirket borçlarında kullanılması olduğunu, eğer İİK 305 maddesi gereği şahısların konkordato projesi kabul edilmez ise, davacı şirketin sunduğu proje uygulanabilirliğini yitireceğini ve banka dışındaki adi alacaklılar alacaklarına kavuşamayacağı için, davacı şahısların projelerinin kabulünün önem arz ettiğini, …
 
 ## İstanbul BAM 14. HD 2022/1107 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/801885200)
 
 İLK DERECE MAHKEMESİ KARARI ÖZETİ İlk Derece Mahkemesi, itirazı değerlendirdiği 14.04.2022 tarihli ek kararında; "... alacaklı banka ile borçlu ... arasında düzenlenen 27/10/2015 tarihli Garanti Mektubunun tüm şekil şartlarını içermesi, söz konusu sözleşmenin kredi sözleşmesinden bağımsız olarak düzenlenmiş olması, söz konusu sözleşme içeriği ve 6098 Sayılı TBK'nun 128. maddesi hükümleri birlikte değerlendirildiğinde ...'in garantör sıfatıyla kefalet altına girmiş olması, bu nedenle garantörlük sözleşmesindeki limit ile sınırlı olarak kredi asıl borçlusunun fiilini üstlenmiş olması, alacaklı banka tarafından kredi hesabının kat edilmiş olması, ...'in, asıl kredi borçlusu ... Tic.
 
@@ -93,6 +101,8 @@ KARAR:Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1 ve HMK'
 
 ## İstanbul BAM 17. HD 2022/588 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759901400)
+
 Şirketine kullandırmış olduğu kredilere ...’un kefaletleri nedeni ile alacak kaydı yaptırdığı anlaşılmakla birlikte 15.816.018,31 TL borcun asli borçludan alacak talebinde bulunduğundan feri borçlu bakımından alacak kaydının kabul edilmeyeceği, bankanın konkordato nisabına dahil edilmemesi gerektiği, ... açısından yapılan inceleme ve değerlendirmede, ... Bankası A.Ş tarafından ... Şirketinin ve ... Şirketinin nakdi ve gayri nakdi kredilerinden ...’un sorumlu olduğunu belirterek 1.228.936,18 TL alacak kaydı yaptırıldığı, borcun asli borçlusundan alacak talebinde bulunduğundan feri borçlu için alacak kaydı kabul edilmeyeceği belirtilmiştir. 07.01.2021 tarihli çekişmeli alacaklar ile ilgili ara kararda, 24.12.2020 tarihli konkordato komiser heyetinin çekişmeli alacaklara İlişkin değerlendirme raporuna göre, alacaklıların konkordato oylamasında nisapta dikkate esas alınacak alacak miktarlarının tespit edilerek, gerçek kişi borçluların borçlu şirketlerin kullanmış olduğu kredilerde kefaletleri bulunmasına rağmen asıl borçludan alacak talebinde bulunulduğu, feri borçlu bakımından konkordato nisabına dahil edilemeyeceğine İlişkin karar verilmiştir.
 11.05.2021 tarihli çekişmeli alacaklara İlişkin ara kararda. ... Şirketi yönünden, ... Bankası A.Ş ‘nin çekişmeli alacaklara İlişkin değerlendirme raporuna itiraz etmediği, oylamada 2.908.296,19 TL olarak dikkate alınmasına, ... Bankası A.Ş ‘nin krediler ve kefalet borçlarınında dikkate alınması gerektiğini belirttiği, 14.210.105,73 TL alacakla nisapta oylamaya katılmasına, ... Şirketi yönünden, ... Bankası A.Ş’nin itirazında belirtilen gayri nakdi krediler için henüz risk oluşmadığı, ayrıca kefalet borçlarının mükerrerlik oluşturmaması açısından asıl borçlu açısından dikkate alındığı, bankanın ... Şirketinden olan alacağının bir kısmının rehinli olduğu bankaya ipotekli taşınmazın değerinin 10.575.000,00 TL olduğu, 3.540.061,33 TL alacak üzerinde rehin bulunduğu bu sebeple alacağın tamamı rehinli olduğundan konkordato oylamasına katılmamasına, ... Şirketi yönünden, ... Katılım Bankasının birinci raporda belirtildiği üzere alacaklılar toplantısına katılmamasına, ... Bankası A.Ş ‘nin ...
 
@@ -104,6 +114,8 @@ KARAR:Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1 ve HMK'
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: 1- Konkordato talep eden borçlular vekilinin tüm ve itiraz eden alacaklıların diğer istinaf nedenlerinin hükmün kaldırılma sebepleri nedeniyle şimdilik incelenmesine YER OLMADIĞINA, 2- İtiraz eden alacaklı Sosyal Güvenlik Kurumu Başkanlığının istinaf başvurusunun, 2004 sayılı İcra ve İflas Kanunun 308/a maddesi gereğince tasdik kararının İlan tarihinden itibaren 10 gün içinde istinaf yoluna başvurulmamış olması nedeniyle 6100 sayılı Hukuk Muhakemeleri Kanunun 352/1- c bendi gereğince REDDİNE, 3- İtiraz eden alacaklılar, ... A.Ş vekili, ... Bankası A.Ş vekili, ... Bankası A.Ş vekili, ... Bankası A.Ş vekili, ... Bankası A.Ş vekili, ... A.Ş vekilinin istinaf başvurusunun kısmen KABULÜNE, 4-Bakırköy 1. Asliye Ticaret Mahkemesinin 2019/462 Esas, 2021/795 Karar ve 09.09.2021 tarihli kararının KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2022/218 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736344700)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili şirketin, Karşıyaka Asliye Ticaret Mahkemesinin 08/10/2008 tarih, 2008/310 Esas ve 2008/313 Karar sayılı kararı ile iflasına karar verildiğini, tasfiye işlemlerinin Karşıyaka 1. İcra ve İflas Müdürlüğünün 2008/2 iflas sayılı dosyasında yürütüldüğünü, müvekkili şirketin, iflas tarihinden önce davalılar ile sözleşmeler imzaladığını, Muflis şirketin ortağı olan ...'nin şirketteki hisselerini ... ve ...'na sattığını, bu satış nedeniyle 05/12/2006 tarihli protokolün imzalandığını, fakat davalıların sözleşme gereklerini yerine getirmediğini, edimlerin yerine getirilmemesinden dolayı, taahhütte bulundukları bedellerin temini için İzmir 28.
 
@@ -146,6 +158,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanununun 353/1-b.1.m
 
 ## İstanbul BAM 14. HD 2021/1125 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686045200)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Tüm dosya kapsamı birlikte değerlendirildiğinde:araflar arasındaki kredi ilişkisi nedeniyle davalı tarafın elinde bulunan tedavüldeki çek yaprakları ile ilgili sorumluluk miktarından kaynaklanan 27.690 TL Gayri Nakdi kredi borcunun depo edilmesi talebine ilişkin davadır. Davacı bankanın Gayrettepe Ticari Merkez Şubesi tarafından ...
 
 …
@@ -159,6 +173,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; Davalılar vekilinin isti
 
 ## İstanbul BAM 43. HD 2021/1117 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/689719200)
+
 …
 
 : Talep, İİK'nın 265/son maddesi uyarınca, ihtiyati haciz kararına yapılan itirazın kabulüne ilişkin ek kararın istinafına ilişkindir. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, istinaf başvuru nedenleriyle ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır. Somut olayda, alacaklı banka ile asıl borçlu şirket arasında akdedilen 17.07.2018 tarihli 20.000.000 EURO limitli genel kredi sözleşmesinde, (aleyhlerine ihtiyati haciz verilen ve ihtiyati hacze itiraz eden) borçluların müşterek borçlu müteselsil kefil olarak yer aldıkları ihtilafsız olup, genel kredi sözleşmesi tacirler arasında düzenlenmiş ticari nitelikte bir sözleşme olduğundan HMK'nın 17.maddesi uyarınca, bu sözleşmedeki yetki şartının geçerli olduğu gibi, kefaletin feriliği ilkesi ve 6102 sayılı TTK'nın 7.maddesindeki ticari teselsül karinesi uyarınca genel kredi sözleşmesindeki yetki şartı sözleşmenin müteselsil kefili olan borçluları bağladığından mahkemenin yetkisine itirazın reddinde usul ve yasaya aykırılık yoktur.
@@ -170,6 +186,8 @@ KARAR:Yukarıda açıklanan nedenlerle: 1-İtiraz eden borçlular vekilinin isti
 …
 
 ## İzmir BAM 20. HD 2021/1109 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696208400)
 
 Mahkemece, yukarıda yazılı gerekçelerle ihtiyati haciz kararı verildiği, itiraz üzerine ihtiyati hacze itirazın reddine dair ek karar verildiği ve bu ek karara karşı da karşı taraf/borçlular vekili tarafından istinaf kanun yoluna başvurulduğu anlaşılmaktadır.
 

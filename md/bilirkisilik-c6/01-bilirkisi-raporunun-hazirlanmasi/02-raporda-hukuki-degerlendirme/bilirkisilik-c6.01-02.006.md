@@ -40,6 +40,8 @@ Davacı ...vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100
 
 ## İstanbul BAM 13. HD 2021/1921 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716692800)
+
 …
 
 bölümündeki "Huzurdaki davada...
@@ -55,6 +57,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6
 
 ## İstanbul BAM 44. HD 2021/1379 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/712911800)
+
 Endüstriyel Tasarım Uzmanı ... ve ... ile HMK 279/4 maddesi çerçevesinde yardımcı olması bakımından Türk-Alman Üniversitesi Hukuk Fakültesi Öğretim Üyesi ... tarafından sunulan 16/03/2015 tarihli raporda; ... no'lu tasarımın, gazete kağıtları ve kupürlerinin birbiri üzerine yapıştırılmasıyla oluşan kolaj tekniğiyle yapılmış bir desen olduğu, bu teknikle yapılmış kumaş desenlerinin yıllardır kullanılan tasarımlar olup, kullanılan gazete kupürlerinin niteliği, dili, yazı karakteri, yazı başlıklarının rengi farklı da olsa, desen tasarımının genel algısı öncekilerle benzer nitelikte olduğu ve dava konusu desen tasarımında tescil tarihi öncesine denk gelen örnekler kaşısında farklılaşacak şekilde yenilik ve ayırt edici nitelik taşımadığı, Endüstriyel Tasarımcı Akademisyen Dr. ..., Reklamcı ve Grafik Tasarımcı ... ile yardımcı olmak üzere Dr. ... tarafından sunulan 15/12/2015 tarihli raporda; ... no lu tescilli tasarımının örneklerle kıyaslandığında aynı tasarım akımında, gazete kupürlerinden oluşturulmuş tekstür özelliğinde olduğu, aynı tasarım akımından olmak, diğer tasarımlarla aynılık derecesinde benzer olmak anlamına gelmediği, her gazetenin kendine has harf karakterleri ve sayfa
 kompozisyon anlayışı olduğu ve bir gazeteyi diğerinden bu özelliklerin ayırt ettiği, bu niteliğin KHK'de ifadesini bulan ayırt edici özellik olduğu, tipografik dokulardan oluşmuş çeşitli gazete kupürlerinin değişik açılarda ve değişik büyüklülerde öbekler halinde yüzeye yerleştirilmesi, ayrıca bir tekstür oluşturduğu, bu tekstür içindeki harflerin sıklığı, koyuluğu açıklığı, renkleri, büyüklüğü vs. kornpozisyonun ve desenin bütünlüğünü oluşturduğu, grafik tasarım kuralları yönünden ve açıkladıkları gerekçelerle birlikte değerlendirildiğinde;
 
@@ -64,6 +68,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davacı vekilinin isti
 
 ## İstanbul BAM 44. HD 2021/1339 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713475500)
+
 Dosyaya ibraz edilen bilirkişi raporu mahkemece belirtilen hususlarda değerlendirme yapılmış olup, yeniden rapor ve ek rapor alınmasına yönelik hukuki değerlendirme hakime ait olup, yargılamanın ucuzluk ve basitlik ilkeside dikkate alınarak reddine karar verildi gerekçesi ile davacı tarafın itirazlarının reddine karar verildiği tespit edilmiştir. Bilirkişi raporunun 3.sayfasında; Davalı vekili tarafından cevap dilekçesinin ekinde yer alan internet çıktıları incelendiğinde ve heyetimizce re'sen google arama motoruna ... yazıldığında çıkan sonuçlar incelendiğinde; ...'nun “yaklaşık 300 yıl önce Çin'de din kökenli savaş sanatçıları tarafından geliştirilen bir dövüş sanatı olduğu” tespit edilmiştir. ... sözlüğüne ... yazıldığında aşağıda sonuç ile karşılaşılmıştır ifadeleri ile en gelişmiş arama motorlarından olan google arama motorunda araştırma yapıldığı, ancak bu arama motorundaki internet sayfasına raporda yer verilmediği, iddia edildiği gibi sadece ... arama motorundan yapılan araştırma ile rapor düzenlenmediği tespit edildiğinden davacı vekilinin bu yöne ilişkin istinaf sebebinin yerinde olmadığından reddi gerekmiştir.
 Mahkemece alınan raporda, bilirkişi heyetinin davalı tarafça sunulan Wikipedia internet sitesinden alınmış sayfayı, Türkçe tercümesi ve tasdikli ördeği olmayan ... belgeyi, ... tarafından ...i acma ve isletme hakkını devreden belge örneği ve Türkiye Wushu Federasyonu'nun 03.03.2016 sayfası dayanak alınarak rapor düzenlendiği, google arama motorunda araştırma yapıldığı, ancak bu arama motorundaki internet sayfasına raporda yer verilmediği, mecralardan araştırma yapılmadığı tespit edilmiştir.
 
@@ -72,6 +78,8 @@ Mahkemece alınan raporda, bilirkişi heyetinin davalı tarafça sunulan Wikiped
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun Bakırköy 1. Fikri Ve Sınaî Haklar Hukuk Mahkemesi'nin 14/11/2017 tarih ve 2017/256 E. 2017/216 K. Sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2021/1233 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/703149100)
 
 Tarafların tacir olması sebebiyle Türk Ticaret Kanunu’nun 23/1-c maddesi uyarınca satış sırasında açıkça belli olan ayıplarda iki gün içinde, muayene ile ortaya çıkan ayıplarda teslim alındıktan sonra 8 gün içinde incelenerek veya inceletilerek aynı süre içinde satıcıya bildirilmesi zorunlu olup gizli ayıp halinde, TBK 223. maddesinin uygulanacağı yasa gereğidir.Bilirkişi raporu ile araçtaki ayıbın kullanma ile ortaya gizli ayıp olduğu sübuta erdiğinden ihbar için TBK 223.maddesinin uygulanması gerekmektedir. Yargıtay Hukuk Genel Kurulu ve Yargıtay 11. Hukuk Dairesi'nin yerleşmiş kararlarında kabul edildiği üzere ayıp ihbarının yapılması şekle tabi değildir, her türlü delille kanıtlanabilir. Aracın, 04/12/2013 tarih ve ... seri numaralı fatura ile satın alındığı, ... Yetkili Bayii ... Mah. ... caddesi no:...
 İzmit Kocaeli adresinde bulunan ...'e 26/05/2014 tarihinde “ kaputta boya atması var” problemi ile başvuran müşterinin şikayetiyle ilgili iş emri açıldığı ve form no:... olan formun üzerine yetkililer tarafından müşteri beyanına göre : ön kaputta boya atması var denilmekte olup, “Garanti kapsamında onarılmasını müşteri kabul etmemiştir.” notu yazıldığını dosyada bulunan mevcut belgede görülmektedir. ... davalı ...'nin servis ve onarım hizmeti veren yetkili servisi olduğundan, davacı tarafça aracın arıza bildirimi ile servise götürüldüğü 26 /05/2014 tarihli iş emri ile sabit olup, davalı tarafça da onarılması gerektiği tespit edildiğinden, yerleşmiş Yargıtay uygulamaları uyarınca arıza bildirimi ayıp ihbarı niteliğinde olduğundan, arıza bildirimi ile ayıp ihbarının süresinde yapıldığı sübuta erdiğinden, TBK 223/2 maddesinin uygulanabilmesi için süresinde yapılmış usulüne uygun ayıp ihbarının bulunmaması gerekip, davalı tarafın süresinde ayıp ihbarı yapılmadığı ve TBK 223/2 maddesi gereğince mevcut hali ile kabul etmiş sayılması gerektiğine dair istinaf sebebi yerinde olmadığından reddine karar verilmiştir. 3-Mahkemece 02/05/2016 tarihli oturumda; Kocaeli 1.
@@ -112,6 +120,8 @@ Davacı ...’a velayetten ... ve ... .... vekilinin yerel mahkeme kararına yö
 
 ## İstanbul BAM 44. HD 2021/777 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670528300)
+
 İlk Derece Mahkemesince; ''Toplanan deliller, bilirkişi raporları ile tüm dosya içeriğine göre; taraflar arasında ticari alım satım ilişkisinin bulunduğu, davacı şirketin ticari defterlerinin usulüne uygun tutulduğu, dava konusu 11 adet faturanın davalı şirketin ticari defterlerinde kayıtlı olduğu, alacağa dayanak irsaliyeli faturalarda teslim alan isim ve imzaları bulunan ... davalı şirketin sigortalı çalışanı olarak SGK bordrolarında yer almamalarına rağmen, aynı kişilerin önceye dayalı ve ihtilafsız olan irsaliyeli faturalarda da emtiaları teslim alan isim ve imzalarının tespit edildiği, davalının ticari defterlerine dava konusu faturaların tümü kaydedildiğinden fatura konusu gıda ürünlerinin davalıya teslim edildiğinin kanıtlanmış sayılacağı, davalının ticari defterlerindeki kayıtların kendi aleyhine delil teşkil ettiği, davalı tarafça ödeme savunmasında bulunulmadığı, ödeme belgesinin ibraz edilmediği, neticeten davacının davalıdan takip tarihi itibariyle dayanak 11 adet faturadan kaynaklanan bakiye 10.000,05 TL alacaklı olduğu sonucuna varılmakla, Bakırköy ....İcra Müdürlüğü'nün ...
 Esas sayılı takip dosyasına davalı tarafından yapılan itirazın iptali ile takibin 10.000,05-TL asıl alacağa takip tarihinden itibaren yıllık %10,50 oranından başlamak ve talebi aşmamak üzere değişen oranlarda avans faizi yürütülmek suretiyle devamına, alacak likit olduğundan %20'si tutarı icra inkar tazminatının davalıdan tahsiline karar verilmiştir.Davalı vekili istinaf dilekçesi ile; 1-Bilirkişilerce takip konusu faturaların teslim edildiği şahısların müvekkili şirketin çalışanı olmadığı halde, ihtilaf konusu olmayan faturalarda da teslim alan sıfatıyla imzaları bulunduğundan bahisle tebliğ edildiği tespitinin hatalı olduğunu, Tebligat Kanunu'nun Madde 12'de; "Hükmi şahıslara tebliğ, salahiyetli mümessillerine, bunlar birden ziyade ise, yalnız birine yapılır.
 
@@ -126,6 +136,8 @@ alacağın %20sinden az olmamak üzere kötüniyet tazminatına hükmedilmesi ge
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun Bakırköy 1. Asliye Ticaret Mahkemesi'nin 11/09/2017 tarih ve 2015/1209 E. 2017/600 K. Sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2021/496 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/654406000)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece benimsenen 06/09/2018 tarihli rapor doğrultusunda, taraf defterleri arasındaki farka ilişkin faturaların dayanaklarının sunulamaması nedeniyle hesaplamada dikkate alınamayacağı, her iki taraf defterinde kayıtlı olan faturalara göre davacının takip tarihi itibarıyla 42.415,09 TL alacaklı olduğu, takipten sonra davadan önce davalı tarafından yapılan 18.000,00 TL ödemenin tenzili ile dava tarihi itibarıyla davacı alacağının 30.238,69 TL olarak tespit edildiği, davanın takipte istenen 79.807,63 TLasıl alacak üzerinden açıldığı bu durumda işlemiş faizin dava konusu yapılmadığı gerekçesiyle davanın 30.238,09 TL üzerinden kısmen kabulüne ve bu alacağa takipten itibaren yıllık % 20 oranında avans faizi uygulanmasına, icra inkar tazminatının davalıdan tahsiline karar verilmiştir.Bu karara karşı taraf vekillerince istinaf yoluna başvurulmuştur.
 

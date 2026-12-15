@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2012/1610 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787139400)
+
 Davacı vekili müvekkiline ait aracın, davalının trafik sigortalısı olduğu aracın çarpması sonucu hasarlandığını belirtip, fazlaya ilişkin hakları saklı kalmak üzere hasar bedeli olan 14.411,24 TL 'nin olay tarihinden itibaren işleyecek reeskont faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı vekili, sigortalı aracın kazaya hiç karışmadığını, kazaya ... plakalı trafik sigortası olmayan bir aracın sebebiyet verdiğini belirtip, hasara itiraz ederek davanın reddini savunmuştur.
@@ -36,6 +38,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davacı vekilinin sair te
 
 ## Yargıtay 7. HD 2012/1472 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099846800)
+
 Somut olaya gelince; davacı, davalılar tarafından yapılan çalışma nedeniyle işletmesini su bastığını öne sürmüştür. Mahkemece alınan ilk bilirkişi raporunda, hasar bedelinin 6.142,32 TL olduğu belirtilmiş, bu rapora davalının itirazı üzerine mahkemece mali müşavir bilirkişiden alınan ikinci raporda ise, hasar bedelinin 13.065,49 TL olduğu açıklanmış, mahkemece yeni bir bilirkişi incelemesi yaptırılmaksızın ikinci rapor benimsenerek karar verilmiştir. İlk bilirkişinin düzenlediği rapor ile hükme dayanak yapılan ikinci bilirkişi raporu arasında, işletmede oluşan hasar bedeli yönünden çelişki bulunmaktadır. Çelişkili raporlara dayanılarak karar verilemez. Öte yandan, ikinci raporu düzenleyen bilirkişinin davanın konusunu oluşturan işletmede oluşan hasar hesabı konusunda uzman olmadığı bu nedenle bilirkişi olarak dinlenemeyeceği kuşkusuzdur.
 
 Hal böyle olunca, mahkemece yukarıda açıklanan maddi ve hukuki olgular gözetilerek, dava dosyasının dava konusu hasar hesabı konusunda uzman olan bilirkişilere verilerek işletmede oluşan hasar bedeli yönünden ilk bilirkişinin düzenlediği rapor ile ikinci bilirkişi raporu arasındaki çelişkinin üçüncü kez bilirkişi incelemesi yaptırılarak giderilmesi, daha sonra toplanan ve toplanacak tüm deliller birlikte değerlendirilerek sonucuna uygun bir şekilde karar verilmesi gerekirken, eksik araştırma ve soruşturma ile konusunda uzman olmayan bilirkişiden alınan rapor doğrultusunda yazılı şekilde hüküm kurulması doğru görülmemiş, davalı BUSKİ’nin temyiz itirazlarının bu yönden kabulüne karar vermek gerekmiştir.
@@ -43,6 +47,8 @@ Hal böyle olunca, mahkemece yukarıda açıklanan maddi ve hukuki olgular göze
 SONUÇ :Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı BUSKİ’nin sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle kararın davalı BUSKİ yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2011/14402 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033609200)
 
 Davacı vekili, müvekkilinin ‘GÖLCÜKLER’ ibaresini 01.07.2003 tarihinde 20 ve 24. sınıf emtialarda kullanılmak üzere, 01.07.2003 tarihinde, 24., 25. ve 35. sınıf emtialar ve hizmetlerde kullanılmak için 17.12.2004 tarihinde marka olarak tescil ettirdiğini, öncesinde markasal kullanımının bulunduğunu, esasen ‘HALICI GÖLCÜKLER+Şekil’ ibareli markanın tescili için yapılan başvurunun kabul edildiğini, anılan ibarenin tanınmışlığından faydalanmak isteyen kötüniyetli kişiler olduğunu, davalının ibareyi unvanında kullandığını, ticari işletme adının terkini için açılan davanın derdest olduğunu, davalıların ticari faaliyetlerinde ibareyi markasal olarak kullandığının tespit edildiğini, müvekkilinin maddi ve manevi zararının doğduğunu ileri sürerek, marka hakkına tecavüzün tespitine, sona erdirilmesine, maddi durumun ortadan kaldırılmasına, 25.000 YTL maddi ve 5.000 YTL manevi tazminatın tahsili ile hükmün ilanına karar verilmesini talep ve dava etmiştir.
 
@@ -63,6 +69,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı-karşı da
 
 ## Yargıtay 2. CD 2011/13542 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/91797900)
+
 Atılı suçu kabul etmeyen sanık hakkında “ sayaca film şeridi takmak ” suretiyle kaçak elektrik kullandığına dair tutanak düzenlenmesi, keşif sonucu alınan bilirkişi raporunda, kurulu güce göre ayda 99 kwh elektrik tüketilmesi gerektiğinin hesaplandığı, incelenen tüketim föylerine göre de tutanaktan önceki 4 aylık dönemde 354 kwh, daha önceki 8 aylık dönemde de 816 kwh tüketim kaydı bulunması nedeniyle tüketimin bilirkişi tarafından hesaplanan kurulu güç ile uyumlu olmasına rağmen, uzmanlık alanı belirtilmeyen bilirkişi tarafından ayrıntılı hesaplama yapılmadan son 4 aylık dönemde ani düşüş bulunduğu ve kurulu güce göre de tüketimin düşük olduğu belirtilerek ve tutanak sonrası tüketimle ilgili bir değerlendirme yapılmadan soyut olarak kaçak elektrik kullanıldığın belirtilmesi karşısında; keşif sırasında tespit edilen elektrikli cihazların normal kullanımlarına göre tüketebileceği ortalama elektrik miktarı uzman bilirkişiye hesaplattırılarak, tutanak öncesi tüketim föyleriyle karşılaştırılıp, arasında aşırı bir oransızlık bulunup bulunmadığı, tutanaktan sonra tüketimde belirgin bir artış olup olmadığı konusunda uzman bilirkişiden denetime olanak verecek şekilde ayrıntılı rapor
 alınıp, sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken; eksik inceleme ile yetersiz bilirkişi raporuna dayanılarak yazılı şekilde sanığın mahkumiyetine karar verilmesi, …
 
@@ -71,6 +79,8 @@ alınıp, sonucuna göre sanığın hukuki durumunun belirlenmesi gerekirken; ek
 Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı isteme aykırı olarak (BOZULMASINA 28.06.2011 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 15. HD 2011/6203 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765181800)
 
 Dava, arsa payı karşılığı inşaat yapım sözleşmesi uyarınca davacılara isabet eden bağımsız bölümlerle ilgili tapu iptâli tescil ve gecikme tazminatı alacaklarının tahsili istemine ilişkindir.
 
@@ -86,6 +96,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının diğer temyiz iti
 
 ## Yargıtay 7. HD 2011/5680 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107807100)
+
 Dava, haksız fiilden kaynaklanan tazminat alacağının tahsili için başlatılan icra takibine karşı öne sürülen itirazın iptali istemine ilişkindir.
 
 Mahkemece benimsenen bilirkişi raporu doğrultusunda davanın reddine karar verilmiş ise de varılan sonuç yasal düzenlemelere uygun düşmemiştir.
@@ -99,6 +111,8 @@ Hal böyle olunca mahkemece dava dosyasının kaçak elektrik konusunda uzman ol
 SONUÇ :Yukarıda açıklanan nedenle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2011/3854 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058880300)
 
 Dava, kira alacağının tahsili amacıyla başlatılan icra takibine vaki itirazın iptali ve %40 icra tazminatı istemine ilişkindir.
 
@@ -115,6 +129,8 @@ Olayımızda da, kefaletin uzayan dönem için devam edeceği belirtilmiş ise d
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile HUMK.nun 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2011/2397 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016505800)
 
 Davacı vekili, müvekkili tarafından nakliyat emtia abonman sigorta poliçesi ile sigortalanan Dalan Kimya Endüstri AŞ’ ye ait sabun emtiasının Türkiye’den Mısır’a deniz yoluyla taşınması sırasında, taşımayı yapan davalıların sorumluluğu altındaki Teklivka isimli geminin Mısır’da batması sonucu emtianın zayi olduğunu, riziko değeri 50.422,35 YTL'nin sigorta ettirene ödendiğini ileri sürerek, bu meblağın davalılardan rücuan tahsilini talep ve dava etmiştir.
 
@@ -134,6 +150,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin 
 
 ## Yargıtay 17. HD 2011/2257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789610300)
+
 Davacılar vekili, plakası tespit edilemeyen bir aracın davacıların murisine çarparak ölümüne neden olduğunu davacıların desteklerini yitirdiklerini, davacılar murisinin % 50 oranında kusurlu olduğunu, davalı tarafından murisin eşi için 22.724 TL. ödeme yapıldığını, annesi için ödeme yapılmadığını belirterek fazlaya ilişkin hakları saklı kalmak üzere murisin eşi ... için 3.000 TL., murisin annesi... için 3.000 TL. destekten yoksun kalma tazminatının faizi ile davalıdan tahsilini talep etmiş, ıslah dilekçesi ile talebini 17.788,12 TL. olarak ıslah etmiştir.
 
 Davalı Güvence hesabı vekili; davacı ... için ödeme yaptıklarını belirterek davanın reddini savunmuştur.
@@ -150,11 +168,15 @@ SONUÇ; Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı vekilinin di
 
 ## Yargıtay 8. CD 2010/10782 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143308900)
+
 Bilirkişinin sıfatıyla rapor veren kişinin suça konu tarım gübresi ve mazot karışımından oluşan patlayıcı maddenin dinamit niteliğinde olmayıp, ses bombası olarak; yine kapsüllerin de sadece denizde balık avlamak için kullanılabileceğini beyan etmesi karşısında; ele geçen maddelerin 765 sayılı TCK.nun 264 ve 5237 sayılı TCK.nun 174. maddesi kapsamında olup olmadığının tesbiti açısından usulüne uygun bilirkişi raporu aldırılarak sonucuna göre sanıkların hukuki durumunun tayin ve takdiri yerine sıfatı ve uzmanlık alanı belirtilmeyen bilirkişi raporuna dayanarak eksik incelemeyle yazılı şekilde hüküm kurulması, …
 
 Bozmayı gerektirmiş sanıklar müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı istem gibi (BOZULMASINA)
 
 ## Yargıtay 15. HD 2010/6566 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/656281500)
 
 Dava, eser sözleşmesinden kaynaklanmış olup ayıplı ifa nedeniyle maddi ve manevi tazminat istemine ilişkindir.
 
@@ -168,6 +190,8 @@ Düğün töreninin hiç önemsenmeyecek bir kısmı çekildiği ve bu görünt�
 Belirtilen sebeplerle kararın bozulması gerekmiştir.SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle tarafların diğer temyiz itirazlarının reddine, diğer bentler uyarınca kabulü ile hükmün 2. bent uyarınca davalı, 3. bende göre de davacılar yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2010/4545 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537297400)
 
 Davacı vekili, müvekkili şirkete kasko sigortalı araçta meydana gelen 7.002,17 TL hasar bedelinin sigortalıya ödendiğini davalı sürücünün olayda tamamen kusurlu olduğunu belirterek bu meblağın ödeme tarihinden işleyecek yasal faizi ile davalılardan tahsilini talep etmiştir.
 
@@ -183,6 +207,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı BUGSAŞ vekilinin
 
 ## Yargıtay 7. HD 2010/2060 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111301300)
+
 Dava, haksız eylem sonucu oluşan zararın tazmini istemine ilişkindir.
 
 …
@@ -194,6 +220,8 @@ O halde mahkemece olayın teknik niteliği gözetilerek konusunda uzman bir bili
 SONUÇ:Yukarıda açıklanan nedenlerle davalının karar düzeltme itirazının kabulü ile Dairemizin 2.6.2009 tarih, 2008/6650-2009/2189 E.K. sayılı onama ilamının kaldırılması ve mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 17. HD 2009/4492 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879563000)
 
 Davacı vekili dava dilekçesinde, müvekkiline ait/sevk ve idaresindeki araca, davalıya ait aracın, tam kusurlu olarak çarpması sonucu hasar meydana geldiğini belirterek, hasar bedeli, değer kaybı ve araç mahrumiyeti toplamı olan 11.178.00 YTL maddi ve 2.000.00 YTL manevi tazminatın, olay tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -211,6 +239,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin sair
 
 ## Yargıtay 21. HD 2008/16936 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/82725500)
+
 Davacı alacaklı ,İİK’nun 99.maddesi gereğince 3.kişinin istihkak iddisının reddini istemiştir.
 
 Mahkemece,davacı alacaklının davayı takip etmediği ancak davalı 3kişinin davayı takip etmek istemesi üzerine ispat yükünün davalıya geçtiğini ve bilirkişi için gerekli giderleri ara karara rağmen yerine getirmediği gerekçesiyle davanın reddine karar verilmiştir.
@@ -224,6 +254,8 @@ Verilen bu ara kararında bilirkişinin kimliği ve uzmanlık alanı konusunda h
 SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 11. HD 2005/4042 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16420900)
 
 Davacı vekili, müvekkilin pay sahibi olduğu davalı şiketin 30.4.2003 tarihinde yapılan olağan genel kurul toplantısında gündemin 2. maddesindeki, yönetim kurulu faaliyet raporu, 3. maddesindeki bilanço, kar ve zarar hesapları, 4. maddesindeki, yönetim kurulu üyelerinin, müdürlerinin ve murakıbın karar, muamele ve tasarrufları, 5. maddesindeki yönetim kurulu üyelerinin seçimi, 7, maddesindeki eide edilen kardan yasa hükümleri uyarınca yapılması gereken ödemelerin yapılmasına, zorunlu ihtiyatların ayrılmasına, 1. temettü dağıtılmamasına bakiye karın fevkalade ihtiyat olarak şirket bünyesinde bırakılmasına, 8. maddesindeki şirket esas sözleşmesinin şirket sermayesine dair değişiklik metninde olduğu gibi değiştirilmesine ilişkin alınan kararların yasaya, ana sözleşmeye ve iyi niyet kurallarına aykırı olduğunu ileri sürerek, anılan genel kurul kararlarının iptalini talep ve dava etmiştir.
 

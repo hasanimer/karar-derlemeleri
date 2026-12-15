@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2008/17441 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899105300)
+
 Davacı Hazine, 05.01.2005 tarihli dilekçesiyle Göcek Beldesi 583, 584 ve 585 sayılı parsellerin davalı ... Yatırım A.Ş. adına kayıtlı olduğunu, bu parsellerin öncesi orman sayılan yerlerden iken 6831 Sayılı Yasanın 2/B maddesi gereğince Hazine adına orman sınırları dışına çıkarıldığını tapu kayıtlarının iptalini ve Hazine adına tapuya tescilini istemiştir. Tasarruf Mevduatı Sigorta Fonu 07.03.2005 tarihli dilekçesiyle ...
 
 …
@@ -34,6 +36,8 @@ Kesinleşmiş orman kadastrosunun uygulanmasına dayalı araştırma, inceleme v
 Yukarıda ikinci bentte açıklanan nedenlerle: Hazinen temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2008/3058 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/901696100)
 
 Davacı vekili, ... Köyünde bulunan 25.000 m2 yüzölçümündeki taşınmazın tapuda kayıtlı olmadığını, imar-ihya ve kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre davacı adına tescilini istemiştir. Mahkemece, davanın kısmen kabulü ile 30.01.2007 tarihli krokide (C) işaretli 15608 m2 yüzölçümündeki taşınmazın davacı adına tapuya tesciline, diğer bölümler hakkındaki davanın reddine karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
 
@@ -52,6 +56,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; Hazinenin temyiz itirazlarının kabul
 
 ## Yargıtay 20. HD 2008/1768 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894510200)
+
 Çekişmeli taşınmazlar 1985 yılında yapılan arazi kadastrosu sırasında dava dışı 591 parsele uygulanan 441 ve 442 tahrir numaralı 20’şer ar yüzölçümlü vergi kaydının miktar fazlası olması nedeniyle zeytinlik niteliğiyle hazine adına tespit edilmiş, davacıların satın almaya dayalı zilyetlik iddiasıyla açtıkları dava sonunda mahkemece 592 sayılı parselin çamlık, hali arazi niteliğinde, zilyet edilmeyen yer olduğu gerekçe gösterilerek tespit gibi Hazine adına, 590 sayılı parselin de orman sınırları dışında kaldığı gerekçe gösterilerek zeytinlik niteliğiyle davacı adına tesciline karar verilmiştir. Ne varki; hükme esas alınan uzman orman bilirkişi raporlarında çekişmeli taşınmazların eğiminin % 60-150 arasında değiştiği, dört tarafının delicelikle çevrili bulunduğu, üzerinde 15 ila 50 yaş civarında aşılanmış ... (aşı yaşı belirtilmemiş) ile 15 ila 40 yaşlarında kızılçam ve meşe ağaçlarının bulunduğu, 1959 tarihli ... fotoğraflarıyla 1961 tarihli memleket haritasında geniş yapraklı ağaç rumuzlu yeşil alanda kaldığı ve delicelerin aşılanması dışında tarımsal faaliyetin bulunmadığı açıklanmıştır.
 6831 Sayılı Yasanın 1/j maddesinin karşı kavramından funda ve makiliklerle örtülü orman ve ... muhafaza karakteri taşıyan yerler orman sayılır, bilimsel ve teknik olrak eğimi % 12'den fazla olan yerler orman ve ... muhafaza karakteri taşıdığı kabul edildiği gibi 15.07.2004 günlü Resmi Gazetede yayınlanan Orman Kadastro Yönetmeliğinin 23/9. maddesi gereğince eğimi % 12'den fazla olan yerler orman ve ... muhafaza karakteri taşır ve bu tür yerler o yerde …
 
@@ -60,6 +66,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; Hazinenin temyiz itirazlarının kabul
 SONUÇ: Yukarıda açıklanan nedenlerle; Orman Yönetimi ve Hazinenin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2007/12784 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904427600)
 
 Mahkemece, memleket haritasının uygulanmasına dayalı yapılan araştırma, inceleme ve keşif sonucu düzenlenen uzman bilirkişi raporuyla çekişmeli taşınmazın, % 60 eğimli, içinde dağınık halde, kapalılık oluşturmayacak şekilde yaşlı ve bakımlı ... ağaçları olduğu ve memleket haritasında açık alanda kaldığı gerekçesiyle davanın reddine karar verilmişse de yapılan araştırma ve inceleme hükme yeterli değildir.
 
@@ -71,6 +79,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davacı ... Yönetiminin temyiz itiraz
 
 ## Yargıtay 20. HD 2006/5773 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/903929300)
+
 Özetle, hangi açıdan ele alınırsa alınsın çekişmeli parselin ... mülkiyete konu edilemeyeceği açıktır. Nizayi ... 18.02.1969 tarihinde açtığı tescil davasından sonra, tüm yargılama aşamalarında yapılan keşifler ve teknik bilirkişi raporlarıyla, çekişmeli taşınmazın tutunulan vergi kaydı kapsamında kalmadığı, öncesi itibariyle büyük kısmı taşlık ve çalılık olduğu, üzerinde bulunan deliceler aşılanmak suretiyle zeytinlik haline getirilmiş ise de, davacı ve davalı ... kişilerin 3573 sayılı yasada öngörülen tevzii, tahsis ve imar ihya şartlarını birlikte gerçekleştirmedikleri, bu nedenle yüksek eğimli maki karakterli devlet ormanı niteliğindeki çekişmeli taşınmazın, delicelerin aşılanması suretiyle orman rejimi dışına çıktığının tabul edilemeyeceği,, orman kadastrosu dava sırasında yapıldığından davanın tarafları için kesinleşmediği anlaşılmaktadır. Bu nedenlerle ... kişilerin davasının reddine, Orman Yönetiminin davasının kabulüne, çekişmeli 123 ada 25 sayılı parselin orman niteliğiyle Hazine adına tapuya kayıt ve tesciline karar verilmesi gerekirken, eksik incelemeyle, yazılı olduğu biçimde karar verilmesi usul ve yasaya aykırıdır.
 
 …
@@ -78,6 +88,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davacı ... Yönetiminin temyiz itiraz
 Aynı nedenlerle davacı ... ve Davalı Hazinenin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2006/407 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16475600)
 
 Davacılar, dava dilekçesinde sınırlarını bildirdikleri ..... Köyü Üzümlü mevkiinde bulunan taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararlarına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adlarına tescilini istemişlerdir. Mahkemece, fen bilirkişi raporunda (A) harfi ile gösterilen 11.087.83 m2 yüzölçümündeki taşınmaz hakkındaki davanın kabulü ile davacı Ali oğlu 1962 doğumlu ..... ..... mirasçıları adına tapuya tesciline, fazlaya ilişkin talebin reddine karar verilmiş, hüküm davalı Hazine vekili tarafından temyiz edilmiştir.
 
@@ -93,6 +105,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davalı Hazine vekilinin temyiz itiraz
 
 ## Yargıtay 20. HD 2005/7871 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16475900)
+
 Mahkemece davanın kabulüne ve dava konusu parsellerin tapu kaydının beyanlar hanesindeki orman şerhinin kaldırılarak edinme sebebi olarak maki tefriki sonucu makilik ibaresinin eklenmesine karar verilmiş, hüküm davalı Orman Yönetimi ve katılan davalı Hazine tarafından temyiz edilmiştir.
 
 …
@@ -104,6 +118,8 @@ Diğer taraftan, bir an için 1951 yılında yapılan makiye ayırma işleminin 
 SONUÇ: Yukarıda açıklanan nedenlerle; davalı Orman Yönetimi ve katılan davalı Hazinenin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2004/6534 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16361600)
 
 Davacı, dava dilekçesinde sınırlarını bildirdiği O. Kasabası, Derindere Mevkiinde bulunan taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adına tescilini istemiştir. Mahkemece, dava dilekçesinin 10.830,64 m2 yüzölçümündeki taşınmaz hakkındaki davanın kabulü ile davacı adına tapuya tesciline karar verilmiş, hüküm davalı Hazine ve Orman Yönetimi tarafından temyiz edilmiştir.
 

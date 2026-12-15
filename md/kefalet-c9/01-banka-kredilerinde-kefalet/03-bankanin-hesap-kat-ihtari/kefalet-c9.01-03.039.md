@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Bursa BAM 5. HD 2022/737 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805551800)
+
 Davacı vekili, müvekkili ile Mba Dan. Kimya Müh. Ltd. arasında genel kredi sözleşmesi imzalandığını, davalıların ise sözleşmede kefil sıfatıyla yer aldığını, borcun ödenmemesi üzerine hesabın kat edildiğini, takibe haksız olarak itiraz edildiğini ileri sürerek, itirazın iptalini, icra inkar tazminatının tahsilini talep ve dava etmiştir.
 
 Davalılar vekili, eş rızası olmadığından kefaletin geçersiz olduğunu, kefaletin TBK’nın 583. maddesindeki şartları taşımadığını, kefalet borcunun ipotek ile teminat altına alındığını, İİK’nın 45. maddesine göre, davalılar aleyhine takip yapılamayacağını belirterek, davanın reddini istemiştir.
@@ -46,6 +48,8 @@ Mahkemenin 28/05/2019 tarih, 2018/852 esas, 2019/672 sayılı kararının KALDIR
 
 ## Ankara BAM 21. HD 2022/664 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779252400)
+
 Davacı vekili dava dilekçesinde özetle; davalı banka tarafından Beşiktaş 1. Noterliğinin 04/05/2016 tarih ... yevmiye nolu ihtarnamesinde asıl alacak, işlemiş akdi faiz, işlemiş gecikme faizi, vergiler dahil toplam 143.177,97 TL alacağın 1 gün içinde ödenmesi gerektiği belirtilerek şahsına ve kefillerine ihtarname keşide edildiğini, sözleşme kefili ... tarafından Ankara 12.
 
 …
@@ -65,6 +69,8 @@ Hal böyle olunca, dava konusu icra takiplerinde takip konusu borçların ödeme
 
 ## İzmir BAM 17. HD 2022/599 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748975700)
+
 Davacı vekili; mahkemenin icra takibenin usulsüzlüğüne ilişkin itirazlarını değerlendirmediğini, dava dilekçesinin 3. Maddesinde ana para ipoteği olmayan eldeki takibe dayalı ödeme emrinin örnek 9 a göre ilamsız takibe konu olması gerekirken ilamlı icraya başvurulmasının hatalı olduğunu belirttiklerini, bu hususun değerlendirilmediğini, müvekkilinin tacir sıfatına sahip olmadığından genel işlem şartlarına aykırı düzenlemeler ile borçlandırılmasının hatalı olduğunu, müvekkilinin lehine ipotek verdiği iki şirketin bankaya borcu olmamasına rağmen takip başlatılmasının usul ve yasaya aykırı olduğunu, resmi senedin 1. ve 13. Maddeleri arasında çelişki bulunması ve bu çelişkinin müvekkili lehine yorumlanması gerekmesine rağmen değerlendirilmediğini, tüm bu nedenlerle davanın kabulü gerektiğini ve yerel mahkeme kararının kaldırılmasını istinaf başvuru sebebi olarak ileri sürmüştür.
 
 Dava, dava dışı asıl borçluların davalı bankaya olan borçların ödenmesi nedeni ile, başlatılan ipoteğin paraya çevrilmesi yolu ile ilamsız icra takibinin iptali ve takibin fekki istemine ilişkindir.
@@ -80,6 +86,8 @@ Eldeki İzmir 15 İcra müdürlüğünün 2016/16107 sayılı takip dosyası tak
 
 ## İstanbul BAM 17. HD 2022/588 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759901400)
+
 İtiraz eden alacaklı vekilleri tarafından, borçlu şirket tarafından reddilen alacak miktarının haksız olduğu, çekişmeli alacak incelemesinin yeterli olmadığı iddia edilmişse de borçlu, bildirilen alacağı reddedebilir, bu takdirde reddedilen alacak çekişmeli ( nizalı ) alacak haline gelir ve bu alacağın konkordato çoğunluğunun hesaplamasında dikkate alınıp alınmayacağına, dikkate alınacaksa ne oranda dikkate alınacağına basit inceleme neticesinde mahkeme karar verir ( m.302.f.6).Söz konusu fıkrada, çekişmeli veya geciktirici koşula bağlı yahut belirli olmayan bir vadeye tabi alacakların hesaba katılıp katılmamasına ve ne oranda katılacağına mahkemenin karar vereceği, şu kadar ki bu iddialar hakkında ileride verilecek hükümlerin saklı olduğuna yer verilmiştir. Şu halde, alacak miktarının eksik ve /veya yanlış hesaplandığı iddialarının iş bu yargılamada alacak iddiasının ayrıntılı şekilde incelenmesi, talebin niteliği ve konkordato süreleri dikkate alındığında çok zor veya imkansız olabileceği gibi yasanın 302.f.6 bendi kapsamında ise hukuki yararı dahi tartışmalı olacaktır. Bu nedenle buna dair istinaf nedenlerinin kabule göre yerinde olmadığı kanaatine varılmıştır.
 2004 sayılı İcra ve İflas Kanunun 302. maddesinde “ Alacaklılar toplantısı ve projenin kabulü için gerekli çoğunluk “ düzenlenmiştir.Maddede, oylamada sadece konkordato projesinden etkilenen alacaklıların oy kullanabileceği ( İİK m.302.,f. 4, c.1), 206.maddenin birinci sırasında yazılı imtiyazlı alacakların alacaklıları ve borçlunun eşi, anası, babası ve çocuğu, alacak ve alacaklı çoğunluğunun hesabında dikkate alınamayacağı belirtilmiştir. Yasanın düzenlemesi tahdidi olup yorum yoluyla genişletilemeyeceği kabul edilmektedir. Somut yargılamada, borçlu şirketin alacaklılarından yine diğer borçlu şirketler ... Ltd.Şti ve ... Ltd.Şti ‘dir. Toplantıya katılarak oylamada kabul oyu kullanmışlardır. Bu duruma konkordato komiser heyet raporunda ayrıntılı olarak yer verilmiş ve oylamaya katılmamaları halinde dahi nisabın sağlanacağı beyan edilmiştir. Grup şirketlerin alacaklarından dolayı oylamaya katılmalarında usul ve yasaya aykırı bir husus yoktur.
 
@@ -91,6 +99,8 @@ Bankası A.Ş vekili tarafından istinaf konusu yapılmış olduğundan ve resen
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: 1- Konkordato talep eden borçlular vekilinin tüm ve itiraz eden alacaklıların diğer istinaf nedenlerinin hükmün kaldırılma sebepleri nedeniyle şimdilik incelenmesine YER OLMADIĞINA, 2- İtiraz eden alacaklı Sosyal Güvenlik Kurumu Başkanlığının istinaf başvurusunun, 2004 sayılı İcra ve İflas Kanunun 308/a maddesi gereğince tasdik kararının İlan tarihinden itibaren 10 gün içinde istinaf yoluna başvurulmamış olması nedeniyle 6100 sayılı Hukuk Muhakemeleri Kanunun 352/1- c bendi gereğince REDDİNE, 3- İtiraz eden alacaklılar, ... A.Ş vekili, ... Bankası A.Ş vekili, ... Bankası A.Ş vekili, ... Bankası A.Ş vekili, ... Bankası A.Ş vekili, ... A.Ş vekilinin istinaf başvurusunun kısmen KABULÜNE, 4-Bakırköy 1. Asliye Ticaret Mahkemesinin 2019/462 Esas, 2021/795 Karar ve 09.09.2021 tarihli kararının KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2022/580 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/777602400) ⚠ Bedesten künyesindeki karar tarihi (18.05.2022) metindeki hüküm tarihiyle (23.05.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, banka kredi alacağının tahsili için başlatılmış olan ilamsız icra takibine vaki itirazın İİK'nın 67.maddesi uyarınca iptali ve icra inkar tazminatının tahsili talebine ilişkindir. İlk derece mahkemesince yapılan yargılama sonucunda açıklanan gerekçeyle davanın kısmen kabulüne karar verilmiş; bu karara karşı, davacı vekilince, yasal süresi içinde istinaf başvurusunda bulunulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. İstanbul ... İcra Müdürlüğünün ... esas nolu dosyası incelendiğinde; alacaklının ...
 A.Ş, borçluların ... ve ... oldukları, 01/1/2018 - 09/03/2018 arasında işleyen akdi faiz 09/03/2018 - 09/04/2018 tarihleri arasında işleyen temerrüd faizi olmak üzere toplam 156.848,82TL işlemiş faiz, 7.842,43TL BSMV, 1.079,07TL ihtarname giderinden yapılan 63.690,79TL tahsilat mahsup edilerek kalan 3.529.608,75TL nakdi alacağın tahsili, ayrıca 6 adet çek yaprağı sorumluluk bedelinden kaynaklanan 9.600,00TL'nin depo edilmesi için talepte bulunulduğu , takip sebebi olarak Kahramanmaraş ...Noterliğinden keşideli 02.03.2018 tarihli ... sayılı ihtarname ek hesap özeti ve kredi sözleşmelerinin gösterildiği anlaşılmıştır. Takip talebi tarihi ise 10.04.2018'dir. Davacı banka ile davalı kredi borçlusu şirket arasında 28/02/2017 tarihinde 7.000.000,00 TL bedelli genel kredi sözleşmesi imzalanmış, diğer davalı aynı tarihte 7 milyon türk lirası limitle kefil sıfatı olarak sözleşmeye imza atmıştır. Sözleşmenin 23. maddesinde kefilden depo talebinde bulunabileceğine ilişkin düzenleme mevcuttur. Dosya içerisinde ... A.Ş ile ... arasında düzenlenen kefalet protokolü mevcuttur.
@@ -159,6 +169,8 @@ Beyoğlu 48. Noterliği aracılığıyla ..... no’lu kat ihtarnamesinin incele
 
 ## İstanbul BAM 12. HD 2022/449 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748605900)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, davacılar murisinin 18.03.2013 tarihinde vefat ettiği ve ölü kişiye takip yapıldığı; ölü kişiye takip yapılamayacağı gibi, takibin yapılmış olması halinde usule ilişkin bu eksikliğin sonradan mirasçılar takibe dahil edilerek de giderilemeyeceği, ayrıca menfi tespit davalarında aksine bir durum olmadığı müddetçe ispat yükü alacaklı olduğunu iddia eden davalı üzerinde olup, davalı tarafından alacaklı olduğuna dair mahkemece denetime elverişli delil sunulmadığından davacıların davalıya borçlu olmadığı kanaatine varıldığı,davacıların Bakırköy ...
 
 …
@@ -170,6 +182,8 @@ Esas sayılı dosyasında icra takibi iptal edilmiş olup , alacağın yeni bir 
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun kabulüne; Bakırköy 1. Asliye Ticaret Mahkemesi'nin 21/06/2021 Tarih 2021/103 Esas 2021/660 Karar sayılı kararın HMK.'nın 353(1)b-2 gereği KALDIRILMASINA; "Hukuki yarar yokluğundan davanın REDDİNE" İlk derece mahkemesine ilişkin olarak;"Alınması gereken 80 …
 
 ## Erzurum BAM 3. HD 2022/442 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/738844500)
 
 Davacı vekili dava dilekçesinde özetle; Müvekkili banka şubesi tarafından davalı ...'a aralarında düzenlenen sözleşmeye istinaden kredi kartı ve çek kredisi kullandırıldığını, diğer davalı ...'ın kredi sözleşmesinde müşterek borçlu ve müteselsil kefil olarak imzalarının bulunduğunu, sözleşmeden doğan borçlu kefil hakkında Erzurum ... Noterliğinin 07/01/2016 tarihli ve ... yevmiye nolu kat ihtarnamesinin keşide edildiğini, ihtarnameye rağmen borcun ödenmemesi üzerine Erzurum .... İcra Müdürlüğünün 2016/...
 
@@ -193,6 +207,8 @@ Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi
 
 ## Ankara BAM 21. HD 2022/364 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746083500)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili banka şubesi ile davalılardan ... İnş. Gıda Tem. ...Ltd.
 
 …
@@ -213,6 +229,8 @@ Dava; genel kredi sözleşmesine dayalı ilamsız takipte itirazın iptali istem
 Ankara 18. Noterliğinin 03/02/2017 tarih ve ... Yevmiye no'lu kat ihtarnamesinin incelenmesinde; keşidecisinin ... Bankası A.Ş,muhataplarının ... ... İnş. Gıda Temizlik Telekominikasyon Bilgisayar Elektrik Elektronik Kırtasiye Emlak Otomotiv Nak. İth. San. Ve Tic. Ltd. Şti., ... ve ... olup, toplam 33.107,40 TL'nin 24 saat içinde ödenmesinin talep edildiği ve 60.500,00 TL'lik teminat mektubunun deposunun talep edildiği, kat ihtarının borçlu şirkete 09/02/2017 tarihinde tebliğ edildiği, diğer iki davalıya ise davalıların adreste olmadığı beyan edilmekle TK'nın 21.maddesi gereğince 09/02/2017 tarihinde muhtara bırakıldığı, …
 
 ## Ankara BAM 21. HD 2022/357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746076000)
 
 Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, müvekkilinin kötüniyetli olarak takibe itiraz ettiklerinin kabul edilemeyeceğini, nitekim takibe konu borca ilişkin hesaplamanın ancak yargılama ile belirleneceğini, takibe dayanak olan alacağın tamamının nakit para alacağından oluşmadığını, alacağın 162.000,00 TL'lik kısmının meri teminat mektubu bedelinden oluştuğunu, dolayısıyla alacak tutarının doğru olmadığını, teminat mektubunun muhatabı tarafından teminat konusu iş bittiğinde iade edileceğini, davacı tarafından nakit para alacağına hatalı faiz oranı işletildiğini, davacının davalı-kefillerden talep ettiği tutarın haksız olduğunu, talep edilen faizin fahiş olduğu göz önünde bulundurularak re'sen faiz oranına müdahale edilmesini istediklerini, bu nedenlerle davanın reddine karar verilmesini istemiştir.
 

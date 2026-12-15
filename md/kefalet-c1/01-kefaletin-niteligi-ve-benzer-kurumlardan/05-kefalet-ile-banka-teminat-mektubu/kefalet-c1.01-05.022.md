@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2022/182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734665100)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; davalılardan ...Ltd.
 
 …
@@ -41,6 +43,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalılar vekilinin istinaf başvurus
 
 ## İstanbul BAM 13. HD 2022/174 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725045500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesi 17/01/2019 tarih ve 2015/1014 Esas - 2019/31 Karar sayılı kararında; "....Buna göre davalı şirketin kendi isteği ile teminat mektubunun süresinin uzatılmasını talep ettiği, davacı bankaca süre uzatım yazısının düzenlenmesinden ve davalı şirkete ve muhatap şirkete bildirilmesinden sonra ve muhatap ...
 
 …
@@ -57,6 +61,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalıların istinaf başvurusunun
 
 ## Sakarya BAM 7. HD 2022/118 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/727814200)
+
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; dava konusu alacağın farklı takip ve davalarla tahsil edilmeye çalışıldığını, davacının 20/01/2017 tarihinde Kocaeli 5. İcra Dairesi'nin 2017/568 sayılı takibi açtığını, haklı itirazlar sonucu icra konusu olan bononun sonradan doldurulduğu ve imzanın sahte olduğunu Kocaeli 2.
 
 …
@@ -69,6 +75,8 @@ Mahkemece 14/09/2020 tarihli istinaf başvurusu değerlendirme karar ile; " ... 
 Bu eksiklik ve çelişkileri içeren bilirkişi raporuna göre verilen kararın kaldırılması gerekmiştir.
 
 ## İstanbul BAM 12. HD 2021/1878 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715018000)
 
 İLK DERECE MAHKEMESİNİN KARARI: Davacı banka ile davalı şirket arasında yapılan kredi sözleşmesinde diğer davalının müteselsil kefil olduğu, 28/06/2017 ve 30/03/2018 tarihli bilirkişi raporlarının esas hakkında hüküm vermeye elverişli olduğu, dava konusu teminat mektuplarının paraya çevrildiği,teminat mektubu borcu yönünden toplam 44.654,30-TL üzerinden, ticari kredili mevduat borcu yönünden toplam 4.648,52-TL ve gayri nakit alacak yönünden toplam 2.800-TLnin deposunu teminen itirazın kısmen iptaline ,nakit alacaklar üzerinden icra inkar tazminatına hükmedilmesine karar verilmiştir.
 
@@ -85,6 +93,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı ... vekilinin istinaf başvuru
 
 ## Kayseri BAM 6. HD 2021/1773 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/690356100)
+
 Davalılar ... ve ... vekili tarafından mahkememize sunulan cevap dilekçesinde özetle; müvekkillerinin ikamet adreslerinin ... olduğunu, kredi sözleşmesinde Kayseri mahkemeleri ve icra dairelerinin yetkili olduğu belirtilmişse de dilekçelerinde açıkladıkları nedenlerle Kayseri icra dairesinin ve Kayseri mahkemesinin yetkisiz olduğunu, dosyanın yetkili Niğde Asliye Hukuk (Ticaret) Mahkemesine gönderilmesi gerektiğini, davacı bankanın bu takiple ilgisi olmayan ihtiyati haciz kararı aldırarak müvekkilinin malvarlığına haciz koydurduğunu, davacı banka tarafından ilamsız icra takibine başlandıktan sonra davacı bankanın Kayseri 2.
 
 …
@@ -100,6 +110,8 @@ suretiyle takibin devamına karar verilmesi gerekmiştir. Dosya kapsamındaki de
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 26/04/2021 tarih ve 2017/193 E - 2021/452 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalılar ... ve ... vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2021/1752 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714632100)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 06/03/2019 tarih ve 2015/602 Esas 2019/198 Karar sayılı Kararı ile; " 09/11/2018 tarihli bilirkişi ek raporu ile; ... Rize Şubesi'nin Şişli 3.
 
@@ -139,6 +151,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 12. HD 2021/1481 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/690523800)
+
 Dava, takibe vaki davalılar itirazlarının iptaline ilişkindir.
 
 …
@@ -156,6 +170,8 @@ Bununla birlikte; sözü edilen hata/eksiklik nedeniyle dosyada yeniden yargıla
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun KABULÜNE; İstanbul Anadolu 1. Asliye Ticaret Mahkemesi'nin 03.04.2019 Tarih 2018/884 Esas - 2019/397 Karar sayılı hükmün HMK 353(1)b-2 gereği KALDIRILMASINA; "1- Davanın kısmen kabulü ile; davalıların İstanbul Anadolu ... İcra Dairesi' nin ... esas sayılı takip dosyasına yapmış olduğu itirazların kısmen iptali ile; takibin nakdi kredilerden dolayı; 905.359 …
 
 ## İstanbul BAM 43. HD 2021/1442 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/707239200)
 
 Dava, genel kredi sözleşmesinden kaynaklı teminat mektubu komisyon alacağın tahsili ve meri teminat mektup bedelinin deposu istemli başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 

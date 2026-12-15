@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/9015 E., 2023/5008 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002026300)
+
 Söz konusu düzenlemeden anlaşılacağı üzere, ÇED Raporuna ilişkin olarak Yönetmelikte kabul edilen Genel Format uyarınca, proje alanıyla bu alana alternatif olarak değerlendirilen alanlara ait imar planlarının bulunması halinde, bunlara, ÇED Raporunun "Ekler" bölümünde yer verilmesi gerekmektedir. Ancak, söz konusu alanlara ait bir imar planı bulunmaması, çevresel etki değerlendirmesi süreci sonucunda verilmiş kararların iptalini gerektirmemektedir. Dairemizin istikrar kazanmış içtihatlarına göre de, çevresel etki değerlendirmesi süreci sonucunda verilen kararlara karşı açılan davalarda, imar planları tek başına iptal gerekçesi olarak kabul edilmemektedir. Öte yandan somut olayda, şehir ve bölge planlama bilirkişisinin uzmanlık alanına başvurulması, projenin kıyı mevzuatı kapsamında değerlendirilebilmesi açısından bir anlam ifade etmektedir. Bu hususta ise, bilirkişi raporunda herhangi bir olumsuzluk bildirilmemiştir.
 
 …
@@ -29,6 +31,8 @@ Söz konusu düzenlemeden anlaşılacağı üzere, ÇED Raporuna ilişkin olarak
 Öte yandan, İzmir İli, Aliağa İlçesi, Nemrut Körfezi Mevkiinde … Liman İşletmeleri ve Özel … Nakliye Ticaret A.Ş. tarafından yapılması planlanan "Liman Tevsii" projesi ile ilgili olarak verilen 06/01/2020 tarih ve 5758 sayılı "Çevresel Etki Değerlendirmesi Olumlu" kararının iptali istemiyle açılan davanın reddine ilişkin kararın temyiz edilmesi üzerine Dairemizin 03/11/2021 tarih ve E:2021/6675 …
 
 ## Danıştay 6. D. 2022/3343 E., 2023/4499 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995632800)
 
 İlk Derece Mahkemesi kararının özeti: Dava konusu işlemin, davacının 306,83 m² alan için para cezası ile cezalandırılmasına ilişkin kısmı ile yıkıma ilişkin kısmı yönünden davanın reddine, 40,00 m²'lik alanın dükkan ile birleştirilerek depo olarak kullanılması nedeni ile ceza verilmesine ilişkin kısmı yönünden ise, cezaların şahsiliği ilkesi gereği, para cezasının 40,00 m² lik depoya isabet eden kısmı yönünden işlemin iptali yolunda ...
 
@@ -41,6 +45,8 @@ Bu durumda, İdare Mahkemesince, bozma kararına uyulması yönünde karar veril
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:... , K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 4. D. 2020/4492 E., 2023/4365 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016643700)
 
 İlk Derece Mahkemesi kararının özeti: … Vergi Mahkemesince verilen … tarih ve E:…, K:
 
@@ -62,6 +68,8 @@ Temyize konu … Bölge İdare Mahkemesi … Vergi Dava Dairesinin … tarih ve 
 
 ## Danıştay 10. D. 2022/92 E., 2023/3461 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1032459900)
+
 Bu durumda, "adli belge incelemeleri" (el yazısı-imza ve sahtecilik), "adli trafik" ve "adli bilişim suçları" alt uzmanlık alanlarının davacının bilirkişilik alanından çıkarılmasına ilişkin işleme karşı yapılan itirazın reddine dair …
 
 …
@@ -70,6 +78,8 @@ sayılı işlemin davacıya yönelik kısmının iptali istemiyle açılan dava,
 
 ## Danıştay 6. D. 2019/13757 E., 2023/2521 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987003500)
+
 Davalı yanında müdahil ... Spor Turizm Hizmetleri İnşaat ve Ticaret Anonim Şirketi tarafından, kullanım kararları, büyüklüğü, yapılaşma koşulları önceden belirlenmiş olan konut alanının sadece münferit satışına imkan verilmesine ilişkin plan notu değişikliğinin bakılan davanın konusunu oluşturduğu, alana yeni bir kullanım kararı getirilmediği gibi davacı tarafından imar mevzuatının konusu olmayan toplumsal ayrımcılık, eşitsizlik şeklinde muğlak ve afaki iddialarla dava açıldığı, bilirkişi raporunda ise davanın konusunun dışına çıkılarak planın tamamının incelendiği, İdare Mahkemesince bu hatalı rapora yapılan itirazlar değerlendirilmeden iptal kararı verilmesinin hukuka ve usule aykırı olduğu, temyiz istemine konu edilen Bölge İdare Mahkemesi İdari Dava Dairesi kararının karşı oy gerekçesi doğrultusunda davanın reddine karar verilmesi gerektiği, bilirkişi heyetinin tamamının şehir ve bölge plancılarından oluştuğu, ancak raporda varılan kanaatlerin gerçekte çevre mühendisliği bölümünün uzmanlık alanına girdiği, bilirkişilerin uzmanı olmadığı konularda kişisel kanaatlerle yorum yaptığı ileri sürülmektedir.
 
 …
@@ -77,6 +87,8 @@ Davalı yanında müdahil ... Spor Turizm Hizmetleri İnşaat ve Ticaret Anonim 
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 10. D. 2019/8772 E., 2023/945 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987805000)
 
 DÜŞÜNCESİ : 8/4/2012 tarih ve 28258 sayılı Resmi Gazete'de yayınlanan "Bölge Adliye Mahkemesi Adli Yargı Adalet Komisyonlarınca Bilirkişi Listelerinin Düzenlenmesi Hakkında Yönetmeliğin" 4 üncü maddesinin 1 inci fıkrasının (b) bendinde yer alan "veya Kuruluşu" ibaresinin; 7 inci maddesinin 1 inci fıkrasının (b) bendinin, (c) bendinde yer alan "Affa uğramış, ertelenmiş olsa dahi Devlete karşı işlenen suçlar ile "," hükümlü bulunmamak" ibarelerinin, (ğ) bendinde yer alan "...meslek kuruluşunun mevzuatına göre bilirkişilik yapabilmek için uzmanlık alanını gösteren sertifika, uzmanlık belgesi yetki belgesi ve benzerlerinin alınmasının zorunlu olduğu hallerde bu belgeye sahip olmak." ibarelerinin; 13üncü maddesinin 1inci, 2nci ve 3üncü fıkralarının iptali istemiyle dava açılmıştır.
 
@@ -89,6 +101,8 @@ Dava konusu Yönetmelik'in 13. maddesinin 2. ve 3. fıkrası yönünden DAVANIN 
 …
 
 ## Danıştay 6. D. 2018/2678 E., 2022/6443 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789397400)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince; dosyadaki bilgi ve belgeler ile yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen raporun birlikte değerlendirilmesinden, bölgede bulunan iki üst geçidin yanında dava konusu üst geçidin varlığının bir ihtiyacı karşılar nitelikte ve kamu yararına uygun olduğu ancak, güneydeki konutlara yakın geçmesi, merdivenlerinin iniş yönündeki uyumsuzluklar, Zirve sokağın trafik akımını olumsuz etkilemesi, iniş ve çıkışlarının engellilerin kullanımına uygun olmaması gibi olumsuz durumların ortadan kaldırılıp üst geçidin standartlara uygun hale getirildikten sonra kullanıma açılmasının kamu yararına daha uygun olacağı anlaşıldığından davacının üst geçidin kaldırılması yolundaki başvurusunun reddine ilişkin dava konusu işlemin imar ve trafik mevzuatı ile kamu yararına uygun olmadığı gerekçesiyle iptaline karar verilmiştir.
 
@@ -108,6 +122,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin … İda
 
 ## Danıştay 13. D. 2021/3499 E., 2022/3727 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872416000)
+
 Bilirkişi olarak seçilen kişi veya kişilerin, görüşüne başvurulan alanda uzman olması gerekir. Seçilen bilirkişilerin dava konusu bakımından uygun uzmanlık alanından seçilmesi zorunludur (ATALAY Oğuz, Pekcanıtez Usûl Medeni Usûl Hukuku, 15. Bası, İstanbul, 2017, s.1933).
 
 …
@@ -116,11 +132,15 @@ Davanın yukarıda özetlenen gerekçeyle kabulüne ilişkin İdare Mahkemesi ka
 
 ## Danıştay 10. D. 2017/2865 E., 2022/3436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859967400)
+
 DAVALININ_SAVUNMASI :
 Davalı idare tarafından, bilirkişilik temel eğitiminin, bilirkişi adaylarının mesleklerine ve uzmanlık alanlarına yönelik bir eğitim olmayıp bilirkişilik görevinin ifası sırasında ihtiyaç duyacakları temel bilgilerin verildiği bir eğitim olduğu, temel eğitimin teori kısmında, akademik bilgi gerektiren bilirkişilerin yargılama hukukunun genel ilkeleri, bilirkişilik mevzuat hükümleri, bilirkişinin taşıması gereken nitelikler, bilirkişilerin yetkileri ve yükümlülükleri, uyması gereken temel ve etik ilkeler, ispat faaliyeti, bilirkişi incelemesinin usul ve esasları, teknik konu-hukuki konu ayrımına ilişkin usul ve esaslar, rapor yazım usul ve tekniği konularında bilirkişilik görevinin ifası sırasında ihtiyaç duyacakları temel bilgileri kazanmalarının hedeflendiği, bu hedeflerin gerçekleşmesi için teori eğitiminde asgari eğitici düzeyinin özellikle doktora seviyesi olarak belirlendiği, bu sayede bilirkişilik temel eğitiminden beklenen faydanın sağlanması ve eğitimlerde standart bir uygulamanın tesisinin de amaçlandığı, ayrıca bilirkişilik temel eğitimine ilişkin usul ve esasların Genelge ile belirleneceğinin Bilirkişilik Yönetmeliğinin 30. maddesi, 9. fıkrasında ifade edildiği, öte
 yandan, davaya konu Genelge'de, temel eğitimin teorik ve uygulamalı olmak üzere iki ayrı bölümünden oluştuğu, bu düzenlemeye göre teorik eğitimin; yargılama hukukunun genel ilkeleri, bilirkişilik mevzuat hükümleri, bilirkişinin taşıması gereken nitelikler, bilirkişinin yetkileri ve yükümlülükleri, bilirkişinin uyması gereken temel ve etik ilkeler, ispat faaliyeti ve bilirkişi incelemesinin usul ve esasları, teknik konu-hukuki konu ayrımına ilişkin usul ve esaslar ile rapor yazım usul ve tekniğini kapsadığı, bu sebeple bu konudaki eğiticilerin belli bir akademik düzeye (doktora) sahip olmalarının yerinde olduğu, belirtilen sebepler uyarınca dava konusu Genelge hükmünde hukuka aykırılık bulunmadığı ileri sürülerek davanın reddi gerektiği savunulmaktadır.
 
 ## Danıştay 8. D. 2021/5633 E., 2022/1515 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788112000)
 
 İlk Derece Mahkemesi kararının özeti: .... İdare Mahkemesince verilen ...tarih ve E:..., K:...sayılı kararda; dava dosyasının bilirkişi raporu ile birlikte değerlendirilmesinden, davalı idarece 22/01/2018 tarih ve 30309 sayılı Resmi Gazete'de yayımlanan ilanda İç Hastalıkları Anabilim Dalı'nda doçentlik kadrosuna alınacak adaylar için "Karaciğer Transplantasyonu ve Delta Hepatiti Tedavisi Konularında Çalışmalar Yapmış Olmak" kriterinin getirildiği, davacı ile birlikte iki adayın daha söz konusu kadroya başvuruda bulunduğu ve başvuru şartını da sadece ...'in taşıdığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -136,6 +156,8 @@ Her ne kadar 22/01/2018 tarih ve 30309 sayılı Resmi Gazete'de yayımlanan ilan
 2\. ...Bölge İdare Mahkemesi .... İdari Dava Dairesi'nin ...tarih ve E:..., K:...sayılı kararının BOZULMASINA …
 
 ## Danıştay 2. D. 2021/15777 E., 2022/1123 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765460500)
 
 …
 
@@ -153,6 +175,8 @@ yetersiz olacağı görüldüğünden, söz konusu sınavın davacı açısında
 
 ## Danıştay 6. D. 2019/21318 E., 2022/978 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762292600)
+
 Uyuşmazlığın çözümünün özel ve teknik bilgiyi gerektirmesi nedeniyle Danıştay Altıncı Dairesince ; ekolog ve zoolog, kıyı ve deniz mühendisi, peyzaj mimarı, bitki sistematikçisi ve bitki ekologu, entomolog ve hayvan sistematikçisi uzmanlık alanlarından oluşturulan bilirkişi kurulu ile birlikte mahallinde yapılan keşif ve bilirkişi incelemesi sonucunda bilirkişilerce hazırlanan raporda: bir alanın hangi nitelikler dolayısıyla doğal sit ilan edileceği ve edilecek ise hangi kategoriye gireceğine dair ölçütlerin (“ayırt edici özelliklerin”) 19/07/2012 tarih ve 28358 sayılı Resmi Gazete’de yayımlanan “Korunan Alanların Tespit, Tescil ve Onayına İlişkin Usul ve Esaslara Dair Yönetmeliği” tarafından düzenlendiği, bu Yönetmeliğin bazı maddelerinin 19 Şubat 2013 tarih ve 28564 sayılı Resmi Gazete’de, ayrıca 16 Mart 2020 tarih ve 31070 sayılı Resmi Gazete’de yayımlanarak değiştirildiği, Yönetmelik çerçevesinde yapılacak işlemleri daha ayrıntılı bir şekilde düzenleyen 109 sayılı “Doğal Sit Alanları Koruma ve Kullanma Koşulları İlke Kararı”nın 7 Aralık 2019 tarih ve 30971 sayılı Resmi Gazete’de yayımlandığı, son olarak, 24 Ekim 2020 tarih ve 31284 sayılı Resmi Gazete’de 109 sayılı İlke
 Kararı’nın bazı maddelerinin değiştirildiği, doğal sit alanlarının koruma statüsü değişikliği veya ilanına ilişkin başvuruların ilgili bölge komisyonunda olumlu değerlendirilmesi halinde; alana ilişkin ardışık dört mevsimi kapsayan ekoloji temelli bilimsel araştırma çalışması talep edileceği, mevcut ve potansiyel doğal sit alanı araştırma çalışmalarını gerçekleştirmek üzere Bakanlıkça araştırma ekibi oluşturulacağı, araştırma ekibinin en az 5 yıllık deneyime sahip orman mühendisi, ziraat mühendisi, biyolog, şehir plancısı, su ürünleri mühendisi, jeoloji mühendisi peyzaj mimarı, çevre mühendisi, harita kadastro mühendisi ve ilgili meslek gruplarından en az 5 uzmandan oluşması gerektiği, araştırma ekibinin hazırlayacağı bilimsel raporun (ETBAR) sırasıyla bölge komisyonu, genel müdürlük ve bakan onayı aşamalarından geçerek tescil işleminin tamamlanacağı, 2013 yılında Tabiat Varlıklarını Koruma Genel Müdürlüğü’nce yayımlanan “Doğal Sit Alanlarının Değerlendirilmesine İlişkin Teknik Esaslar”da genel değerlendirmenin nasıl yapılacağı, ön değerlendirme raporunun ve ekolojik temelli bilimsel araştırma raporunun nasıl ayrıntılandırılacağının kapsamlı bir biçimde belirtildiği, belgenin
 amacının “Doğal Sit Alanlarının güncel durumunun değerlendirilerek mevcut ve yeni ilan edilecek Doğal Sit Alanı kategorilerinin belirlenmesine ilişkin bilimsel temellere dayalı yöntemlerin ortaya konulması” olarak açıklandığı, bu ifadeden açıkça görüleceği üzere her türlü doğal sit kategori belirlenmesi kararında, bilimsel yöntemlerin kullanılarak üretilecek bilgilere dayanmanın esas olduğu, bu teknik esaslara göre bir alanın biyo-ekolojik öneminin, “kritik türlerin varlığı ve bu türlere ait habitatların durumu” ile ortaya konulmasının gerektiği, saha çalışmaları ile belirlenen türler içerisindeki “kritik türler (tehlike altında olan, endemik, dar yayılımlı ve yaşamlarının belirli dönemlerinde alana bağımlı olan türler) ve bu kritik türlerin habitatlarla olan ilişkilerinin (yayılım sınırları, habitat kalitesi ve işlevi) ortaya konulmasının beklendiği, ekolojik değerlendirmelerde, kritik tür veya türler ile habitatların, ekosistemin mevcut durumunun bir bütün olarak irdelenmesi gerektiği, alanın sınırlarının ise kritik türlerin yayılım sınırları da dikkate alınarak (alansal ve zamansal boyutta) belirlenmesi gerektiği, teknik esaslar belgesinde sadece bilimsel yöntem ön plana
@@ -163,6 +187,8 @@ amacının “Doğal Sit Alanlarının güncel durumunun değerlendirilerek mevc
 Dava konusu 05/10/2019 tarih ve 30909 sayılı Resmi Gazetede yayımlanan, … tarih ve … sayılı Cumhurbaşkanı kararının, davacının taşınmazlarını kapsayan kısmının İPTALİNE …
 
 ## Danıştay 2. D. 2021/4924 E., 2022/770 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786326400)
 
 İlk Derece Mahkemesi Kararının Özeti : ....
 
@@ -177,6 +203,8 @@ Bu durumda; İdare Mahkemesince, sözü edilen incelemeleri bilimsel verilerle o
 2\. .... İdare Mahkemesinin ...günlü, E:..., K:...sayılı kararın, 2577 sayılı Kanun’un temyize tabi ilk kararın verildiği tarih itibarıyla yürürlükte olan haliyle 49/1-b maddesi uyarınca BOZULMASINA;
 
 ## Danıştay 6. D. 2021/2536 E., 2021/13295 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/738312500)
 
 Uyuşmazlıkta; her ne kadar İdare Mahkemesince, bilirkişi raporundaki çevre mühendisinin değerlendirmeleri dikkate alınarak yetersiz bulunan ÇED raporuna dayanılarak verilen ÇED Olumlu kararının iptaline karar verilmiş ise de, hükme esas alınan konu başlıklarına ilişkin hususların, bilirkişi heyetinde yer alan meteoroloji mühendisinin, jeoloji/hidrojeoloji mühendisinin, ziraat mühendisinin de uzmanlık alanlarına dahil olan hususlardan olduğu anlaşılmış olup, anılan bilirkişiler tarafından ÇED raporu yeterli bulunmuştur. Örneğin iptal gerekçesi olan toprak kirliliği hakkında herhangi bir analiz ve önlem faaliyetinin ayrıntılı olarak açıklanmadığı hususuyla ilgili olarak ziraat mühendisi tarafından herhangi bir eleştiri getirilmediği gibi atık kontrollerinin yapılacağına yönelik taahhüt nedeniyle ÇED raporunun yeterli bulunduğunun belirtildiği veya diğer iptal gerekçesi olan ÇED raporunda tesisin hava kalitesine yapabileceği olası etkileri gidermek için yapılan açıklamaların yetersiz olduğu hususuyla ilgili bilirkişi raporunun bir başka kısmında, taahhütlere uyulması durumunda çevreye ciddi emisyon sorunu oluşturmayacağı yönünde değerlendirme yapıldığı görülmüştür.
 Dolayısıyla, bilirkişilerin uzmanlıklarına başvurulan konuyu birlikte tartışarak, ortak bir sonuç bildirmeleri gerekirken, her bir bilirkişinin ayrı değerlendirmede bulunduğu, başka bir ifadeyle, dava konusu projeyle ilgili eksiklik ve olumsuzluklar ortaya konulmuş olmasına rağmen, bu hususların, dava konusu işlemin dayanağı olan ÇED raporunu kusurlandırıcı nitelikte olup olmadığı yönünden ortak bir değerlendirme yapılmak suretiyle bir sonuca varılmadığı anlaşılmaktadır.

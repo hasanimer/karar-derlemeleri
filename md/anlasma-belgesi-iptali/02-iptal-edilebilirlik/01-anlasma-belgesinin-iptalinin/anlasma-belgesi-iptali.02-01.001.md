@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/539 E., 2023/1487 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997428400)
+
 Davacı tarafından, davanın reddine ilişkin kısmın ve davalı idare lehine vekalet ücretine hükmedilmesinin usul ve yasaya aykırı olduğu belirtilerek kararın anılan kısımlarının bozulması gerektiği ileri sürülmektedir.
 
 Davalı idare tarafından, Sivas ili, Gemerek ilçesi, Sızır Belediyesi ile Yozgat ili, Çayıralan ilçesi, Merkez Bucağına bağlı ... Köyü arasındaki sınır anlaşmazlığının mahallinde incelenmesi amacıyla bir komisyon görevlendirildiği, tarafların anlaşması üzerine 19/08/2008 tarihli Anlaşma Tutanağı düzenlendiği, teklif edilen sınırın mevzuata uygun görülerek sınır kararnamesinin yayımlandığı, yapılan işlemlerin mevzuata, usule ve hukuka uygun olduğu belirtilerek Daire kararının iptale ilişkin kısmının bozulması gerektiği ileri sürülmektedir.
@@ -208,9 +210,13 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 h
 
 ## Yargıtay 9. HD 2025/8431 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189365600)
+
 2797 sayılı Yargıtay Kanunu’nun 40. Maddesi ve Yargıtay İç Yönetmeliği’nin 18. maddesi uyarınca yapılan ön incelemede; dava konusu edilerek iptali istenen 2022/484965 sayılı ihtiyari arabuluculuk anlaşma son tutanağı içeriğinde taraflar arasında 23.12.2022 tarihli anlaşma belgesinin düzenlendiği belirtilmiş ise de söz konusu anlaşma belgesinin/belgelerinin dava dosyası içerisinde ve UYAP ile oluşturulan elektronik ortamda bulunmadığı belirlenmiştir.
 
 ## Yargıtay 9. HD 2025/6842 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203358600)
 
 Davacı vekili asıl dava dilekçesinde; müvekkilinin davalı ... AŞ bünyesinde teknik ofis ve planlama şefi olarak çalışırken ücretlerinin eksik ödendiğini, fazla çalışma yapmasına rağmen karşılığının ödenmediğini, istifa etmeye zorlandığını, davalı ... AŞ yetkilileri tarafından ihtiyari arabuluculuk anlaşması yapılması için zorlandığını, arabulucunun görüşme öncesi ve görüşme sırasında müvekkiline bilgi vermediğini, davet mektubu göndermediğini, görüşme sonrası da belge örneği vermediğini ileri sürerek kıdem ve ihbar tazminatları ile fazla çalışma, ulusal bayram ve genel tatil, yıllık ücretli izin ve bakiye ücret alacaklarının davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -231,6 +237,8 @@ Davalılar vekili cevap dilekçesinde; davacı ile imzalanan anlaşma tutanağı
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2025/6422 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201953100)
 
 1\.
 

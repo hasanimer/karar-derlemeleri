@@ -479,6 +479,8 @@ Davalılar vekillerinin temyiz itirazlarının kabulü ile direnme kararının �
 
 ## Yargıtay HGK 2026/228 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206876100)
+
 Davacı idare vekili dava dilekçesinde; Ankara-Niğde Otoyolu yol inşaat ve emniyet sahası içerisinde kalan ve kamulaştırılmasına karar verilen davalıya ait Ankara ili, Şereflikoçhisar ilçesi, ... Mahallesi 1805 55... parsel ve 1805 56... parsel sayılı taşınmazların kamulaştırma bedelinin tespiti ile yol olarak terkinine karar verilmesini talep etmiştir.
 
 …
@@ -490,6 +492,8 @@ Anayasa’nın 153 üncü maddesinin beşinci fıkrasında yer alan; “İptal k
 II. B bendinde (§11-26) belirtilen gerekçelerle, ikinci uyuşmazlık yönünden verilen direnme kararının oy çokluğu ile ONANMASINA …
 
 ## Yargıtay HGK 2025/726 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206075100)
 
 Davacı idare vekili dava dilekçesinde; davalı adına kayıtlı Balıkesir ili, Bandırma ilçesi, ... Mahallesi 136 parsel sayılı taşınmazın 3951, 70... ’lik bölümü ve 137 parsel sayılı taşınmazın 3955, 59... ’lik bölümü hakkında Enerji Piyasası Denetleme Kurulunca 29.01.2015 tarihinde kamu yararı kararı alındığını, Bakanlar Kurulunun 04.05.2015 tarihli ve 2015/7790 Karar sayılı kararı ile de acele kamulaştırma kararı verildiğini, Bandırma 1. Asliye Hukuk Mahkemesinin 04.11.2015 tarihli kararı ile taşınmazlara Hazine adına acele el konulmasına karar verildiğini ileri sürerek kamulaştırma bedelinin tespiti ile dava konusu taşınmazların Hazine adına tescilini talep etmiştir.
 
@@ -504,6 +508,8 @@ Davacı idare vekilinin temyiz itirazlarının kabulü ile direnme kararının �
 
 ## Yargıtay HGK 2025/474 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163851900)
+
 Davacı vekili; müvekkilinin temizlik hizmetleri işini üstlenen ... Orman Ürünleri İnş. Tur.
 
 …
@@ -511,6 +517,8 @@ Davacı vekili; müvekkilinin temizlik hizmetleri işini üstlenen ... Orman Ür
 Hukuk Muhakemeleri Kanunu'nun 317. maddesinin 3. fıkrası uyarınca, basit yargılama usulünde, dava ve cevap dilekçesi dışında cevaba cevap ve ikinci cevap dilekçesi verilmez. Bu çerçevede, taraflar dilekçeleriyle birlikte, tüm delillerini açıkça ve hangi vakıanın delili olduğunu da belirterek bildirmek, ellerinde bulunan delillerini dilekçelerine eklemek ve başka yerlerden getirtilecek belge ve dosyalar için de, bunların bulunabilmesini sağlayacak bilgilere dilekçelerinde yer vermek zorundadırlar.
 
 ## Yargıtay HGK 2025/136 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131919800)
 
 Hukuk Dairesinin 13.03.2017 tarihli ve 2015/1765 Esas, 2017/3428 Karar sayılı BOZMA kararı …
 
@@ -520,6 +528,8 @@ Davacı ... Hazinesi vekilinin temyiz itirazlarının kabulü ile direnme karar�
 
 ## Yargıtay HGK 2024/91 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018791200)
+
 Davacı vekili; müvekkilinin davalı ...
 
 …
@@ -527,6 +537,8 @@ Davacı vekili; müvekkilinin davalı ...
 Hukuk Dairesinin 01.06.2017 tarihli ve 2017/34312 Esas, 2017/13131 Karar sayılı; Yargıtay 9. Hukuk Dairesinin 21.06.2021 tarihli ve 2021/3721 Esas, 2021/10504 Karar sayılı kararı; Yargıtay 9.
 
 ## Yargıtay HGK 2023/933 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981319800)
 
 Davacı vekili dava dilekçesinde; dava konusu taşınmazın 1942 yılında yapılan orman tahdidi sonucunda kesinleşen orman sınırları içerisinde kaldığını, 1976 yılında ise 6831 sayılı Orman Kanunu'nun 2/B maddesi kapsamında çalışma yapıldığını ve taşınmazın orman sınırı dışına çıkarıldığını, buna karşın tapu kaydında 2/B parseli olduğuna dair şerh bulunmadığından müvekkilinin taşınmazı satın alamadığını ileri sürerek dava konusu taşınmazın tapu kaydına Orman Kanunu'nun 2/B maddesi uyarınca Hazine adına orman sınırı dışına çıkarılan yerlerden olduğu ve müvekkilinin 24.07.1990 tarihinden önceki zamandan beri taşınmazda zilyet/kullanıcı olduğunun şerh verilmesini talep etmiştir.
 
@@ -545,6 +557,8 @@ B bendinde belirtilen gerekçelerle davalı Hazine vekilinin temyiz itirazların
 
 ## Yargıtay HGK 2023/359 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920352000)
+
 Davacı vekili dava dilekçesinde; Artvin ili Borçka ilçesi Düzköy Köyü 108 ada 1, 145 ada 11,146 ada 1, 151 ada 1, 176 ada 1, 186 ada 6, 191 ada 2, 217 ada 20 ve 284 ada 8 parsel sayılı taşınmazların kadastro çalışmaları sonucu ... adına tespit edildiğini, söz konusu tespitin yerinde olmadığını, 3402 sayılı Kanun’un 16 ve 18. maddeleri uyarınca Hazine adına tescil edilmesi gerektiğini ileri sürerek söz konusu taşınmazların Düzköy Köyü tüzel kişiliğine ait olduğunu gösterir 10.01.2012 tarihinde askıya çıkan kadastro tespitlerinin iptali ile taşınmazların ve üzerindeki müştemilatın Hazine adına tesciline karar verilmesini talep etmiştir.
 
 …
@@ -557,6 +571,8 @@ Davacı Hazine temsilcisinin temyiz itirazlarının kabulü ile direnme kararın
 
 ## Yargıtay HGK 2022/1811 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863571900)
+
 Davacı asıl dava dilekçesinde; ... ili, ... ilçesi, ... köyü yapılan 106 ada 1 parsel, 115 ada 4 ve 5 parsel, 106 ada 4 parselin kendi fiili kullanımında olduğunu, tespit tutanağında edinme sebebi ve beyanlar hanesinde başka kişilerin isimlerinin yazıldığını ileri sürerek mevcut şerhlerin iptali ile lehine kullanıcı şerhi verilmesine karar verilmesini talep etmiştir.
 
 …
@@ -568,6 +584,8 @@ Hukuk Dairesinin 01.06.2017 tarihli ve 2017/2803 E., 2017/3918 K. sayılı karar
 Davalı Hazine vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun Geçici 3. maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2022/1681 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862635000)
 
 Davacı vekili davada dava dilekçesinde; müvekkillerinin murisi sigortalı ...’ün 19.08.2015 tarihinde geçirdiği kaza sebebiyle vefat ettiğini, davalı Kurum müfettişi tarafından düzenlenen 20.10.2016 tarihli ve 93464/26/İR sayılı raporda olayın iş kazası olmadığının belirtildiğini, ... Cumhuriyet Başsavcılığınca bahsi geçen olayın iş kazası olduğunun tespit edildiğini ileri sürerek müvekkillerinin murisi sigortalı ...’ün geçirdiği kazanın iş kazası olduğunun tespitine karar verilmesini talep etmiştir.
 
@@ -582,6 +600,8 @@ Davacı vekili davada dava dilekçesinde; müvekkillerinin murisi sigortalı ...
 Davalılar vekillerinin temyiz itirazlarının kabulü ile direnme kararının yukarıda belirtilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2022/1646 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847699700)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalılara ait maden ocağında davalı ... Madencilik Enerji Orman Ürünleri Nakliyat Sanayi ve Ticaret Limited Şirketi (...
 
@@ -599,6 +619,8 @@ Davalı ... Madencilik Enerji Orman Ürünleri Nakliyat Sanayi ve Ticaret Limite
 
 ## Yargıtay HGK 2022/1507 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848118800)
+
 Davacılar vekili dava dilekçesinde; müvekkillerinin ... ili ... ilçesi ... mahallesi 1903 parsel sayılı taşınmazın maliki olduklarını, davalı idare tarafından taşınmaza yol yapılmak suretiyle fiilen el atıldığını, yol nedeniyle taşınmazda değer düşüklüğü oluştuğunu, el atılan kısmın bedelinin hesaplanarak fazlaya dair hakları saklı kalmak kaydıyla 1.000TL’nin yasal faizi ile birlikte davalı idareden tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -613,6 +635,8 @@ Davacılar vekilinin temyiz itirazlarının kabulü ile direnme kararının Öze
 
 ## Yargıtay HGK 2022/1247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834046100)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalıya ait 2. Bölge Yol Bakım Onarım Bölge Müdürlüğünde hemzemin bariyer geçit bekçisi olarak alt işveren nezdinde çalıştığını, aynı bölümde davalının kadrolu işçilerinin bulunduğunu, işin tüm yönetiminin davalı tarafından yapıldığı gibi talimatların da davalı yetkililerince verildiğini, asıl işveren-alt işveren ilişkisinin muvazaalı olduğunu ileri sürerek davalı işçisi olduğunun tespitine, fark ücret ve toplu iş sözleşmesinden kaynaklanan alacakları ile ilave tediye alacağının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -624,6 +648,8 @@ Dairemizin 25/04/2017 tarihli 2017/30937 esas ve 2017/9566 karar sayılı ilamı
 Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2022/1222 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847945900)
 
 Davacı vekili dava dilekçesinde; müvekkilinin, davalı federasyon üyelerinden “... ... Spor Kulübü” üyesi olduğunu, davalı federasyonun 14.09.2014 tarihinde gerçekleştirilen 3.
 

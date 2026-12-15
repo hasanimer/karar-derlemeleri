@@ -29,6 +29,8 @@ Teminat mektubunun bir garanti sözleşmesi niteliğinde olduğu kabul edilmekte
 
 ## Danıştay 7. D. 2024/1062 E., 2025/3297 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1210062400)
+
 Bu Genel Tebliğ'in ''Amaç'' başlıklı 1. maddesinde, bu Tebliğ'in amacının, geçici ithalat rejimi kapsamında ithal edilen kişisel ve ticari kullanıma mahsus yabancı plakalı kara taşıtlarına uygulanacak işlemlere ilişkin usul ve esasları belirlemek olduğu, ''Kapsam'' başlıklı 2. maddesinde, ithalat vergilerinden tam muafiyet uygulanmak suretiyle geçici ithal edilecek kişisel kullanıma mahsus kara taşıtlarından; Çift uyruklu Türk vatandaşları hariç olmak üzere, belirli bir süre görev yapmak veya öğrenimde bulunmak amacıyla Türkiye’ye gelenler ile Türkiye’de geçici olarak oturma iznini haiz emekli yabancıların, ikamet yerlerinde üzerlerine kayıtlı bulunan ve geçici giriş belgesi, yabancı taşıtlar geçici giriş karnesi veya yabancı taşıtlar geçici giriş formu düzenlenmek suretiyle Türkiye’ye girişi yapılan taşıtlara ilişkin işlemler ile teminat hükmünde ibraz edilen belgeleri düzenlemeye yetkili kefil kuruluşların belirlenmesine ilişkin usullerin bu Tebliğ hükümlerine göre yürütüleceği, ''Tanımlar'' başlıklı 4. maddesinin 1. fıkrasının (e) bendinde, gümrüklerden geçiş karnesi (Carnet de passages en douane - CPD):
 Ticari ve kişisel kullanıma mahsus kara taşıtları için ulusal ve uluslararası kefil kuruluşlarca verilen teminat hükmünde olan belgeyi, (ğ) bendinde, kefil kuruluş: uluslararası sözleşmeler ve ulusal mevzuat uyarınca gümrük idarelerine teminat hükmünde ibraz edilen belgeleri düzenlemeye yetkili kılınan kuruluşları, (h) bendinde, kişisel kullanıma mahsus kara taşıtı: kişisel amaçlara yönelik ve ticari amaç dışında kullanılan her türlü motorlu kara taşıtı ile bunlarla birlikte kullanılabilecek karavan ve römorkları, (k) bendinde, teminat: geçici olarak ithal edilen taşıtların Türkiye’de kalma süreleri içinde vergi ve resimlerini garanti eden bu maddenin (d), (e), (o) bentlerinde belirtilen belgeler ile yabancı taşıtlar geçici giriş formu kapsamı taşıtlar için Gümrük Yönetmeliğinin 495 inci maddesinde sayılan teminatları, (o) bendinde, yabancı taşıtlar geçici giriş karnesinin, çift uyruklu Türk vatandaşları hariç olmak üzere, Türkiye Gümrük Bölgesi dışında yerleşik kişilerden, Türkiye’ye belirli bir süre görev yapmak veya öğrenimde bulunmak için gelenlerin ikamet yerlerinde adlarına kayıtlı kişisel kullanıma mahsus kara taşıtları için kefil kuruluşlarca verilen ve yalnız Türkiye için
 geçerli olan teminat hükmünde olan belgeyi ifade edeceği; 12. maddesinde, yabancı taşıtlar geçici giriş karnesi kapsamı taşıtlara, kişinin Türkiye’deki ikamet izin süresi ve diğer belgelerindeki süreler göz önünde bulundurularak 24 (yirmidört) ayı geçmemek üzere süre verileceği, "Giriş gümrük idarelerince, gümrük vergi ve cezaların takibine ilişkin yapılacak işlemler" başlıklı 20. maddesinin 1. fıkrasının (b) bendinde ise, giriş gümrük idarelerince, şartların ihlali (yurtta kalma süreleri içerisinde yurtdışına çıkarılmaması veya herhangi bir gümrük idaresine teslim edilmemesi) nedeniyle tahakkuk ettirilecek gümrük vergileri ile ilgili olarak; yabancı taşıtlar geçici giriş karnesi kapsamı taşıtlar ile kefil kuruluş kefaletindeki yabancı otomobil kulüplerince verilen gümrüklerden geçiş karnesi kapsamı taşıtlar için kefil kuruluş nezdinde takibat işlemlerine başlanacağı, ''Kefil kuruluşa ilişkin hükümler'' başlıklı 34. maddesinde, Bu Tebliğ'in 4 üncü maddesinin (e) ve (o) bentlerinde tanımlanan ve gümrük idarelerine teminat hükmünde ibraz edilen karneleri düzenlemeye yetkili kefil kuruluşlar, kapsam, yetki ve sorumlulukları düzenleyen bir protokol ile Müsteşarlıkça belirleneceği, ''Bu
@@ -39,6 +41,8 @@ Tebliğ'de yer almayan hususlarda takip edilecek mevzuat'' başlıklı 36. madde
 2.... Bölge İdare Mahkemesi ...Vergi Dava Dairesinin... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2021/439 E., 2024/3573 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182561300)
 
 İlk Derece Mahkemesi kararının özeti:... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; İzmir İl Sağlık Müdürlüğünün muvazaa raporunda belirtildiği üzere davacının eczanesine ilişkin mesleki ve eczane işletmeciliği ile ilgili sorulara cevap veremediği, eczanenin Sosyal Güvenlik Kurumu (SGK) ödemelerinin yattığı hesaptan çekilen yüksek miktardaki meblağların ne olduğuna ilişkin açıklamada bulunamadığı, eczanenin hesaplarından habersiz olduğu, ...
 
@@ -53,6 +57,8 @@ Davanın reddine ilişkin... İdare Mahkemesi kararına yönelik olarak yapılan
 
 ## Danıştay 3. D. 2023/4599 E., 2024/1160 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058925700)
+
 Dava konusu istem: Davacının banka hesaplarına, kanuni temsilcisi olduğu … Gaz İşletmeleri ve Taşımacılık Anonim Şirketinden alınamayan 2017 ve 2018 yıllarına ait muhtelif kamu alacağının tahsili amacıyla uygulanan hacizlerin kaldırılması istemine ilişkindir.
 
 …
@@ -65,6 +71,8 @@ Temyize konu Vergi Dava Dairesi kararının BOZULMASINA …
 
 ## Danıştay Vergi Dava Daireleri Kurulu 2022/1386 E., 2023/446 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/906486600)
+
 Söz konusu maddenin (3) numaralı bendinde borçlunun kaçmış olması durumu ile borçlunun kaçması, mallarını kaçırması ve hileli yollara sapması ihtimalleri ihtiyati haciz sebebi olarak sayılmıştır. Aynı maddenin (1) numaralı bendinde, Kanun'un 9. maddesi gereğince teminat istenmesini mucip hallerin mevcut bulunması; (4) numaralı bendinde ise borçludan teminat gösterilmesi istendiği halde belli müddette teminat veya kefil göstermemiş yahut şahsi kefalet teklifi veya gösterdiği kefil kabul edilmemiş olması hâli de ihtiyati haciz sebebi olarak tadat edilmiştir.
 
 …
@@ -72,6 +80,8 @@ Söz konusu maddenin (3) numaralı bendinde borçlunun kaçmış olması durumu 
 … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı ısrar kararının BOZULMASINA …
 
 ## Danıştay 4. D. 2018/7782 E., 2022/3732 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846533100)
 
 İlk Derece Mahkemesi kararının özeti: … Vergi Mahkemesince verilen … tarih ve E:…, K:
 
@@ -86,6 +96,8 @@ Söz konusu maddenin (3) numaralı bendinde borçlunun kaçmış olması durumu 
 Temyize konu … Bölge İdare Mahkemesi … Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 13. D. 2018/3036 E., 2018/3052 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586088300)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesi'nce verilen kararda;
 
@@ -154,6 +166,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptali yolundaki ... İdar
 
 ## Danıştay 9. D. 2007/5140 E., 2009/3918 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18410000)
+
 Dosyanın incelenmesinden, davacı bankaya borçlu olan ... A.Ş.'nin aldığı kredinin teminatı olan müteselsil kefili ...'e ait taşınmazın ... İcra Müdürlüğünün ... sayılı dosyasında 18.11.2005 tarihinde yapılan ihale sonucu davacı banka tarafından satın alınması üzerine dava konusu katma değer vergisinin ve damga vergisinin tahakkuk ettirildiği ve 1.12.2005 tarihinde ihtirazi kayıtla ödendikten sonra ödenen bu miktarın iadesi istemiyle iş bu davanın açıldığı, Vergi Mahkemesince, 3065 sayılı Katma Değer Vergisi Kanununun geçici 10. maddesinde, 5422 sayılı Kurumlar Vergisi Kanununun geçici 28. maddesi ile geçici 29. maddesinin birinci fıkrasının (6) ve (7) numaralı bentleri kapsamındaki teslimlerin vergiden müstesna olduğunun hükme bağlandığı, ilgili Kanunlarda borçlu şirketlerin ellerindeki taşınmazların devirlerinin rızaen veya icra kanalıyla yapılmış olması konusunda bir ayrım yapılmadığından, istisna hükümlerinin uygulanamayacağından bahsedilemeyeceği belirtilerek davacı banka tarafından ihtirazi kayıtla ödenen katma değer vergisi ve damga vergisinin iadesine hükmedildiği, davalı idarece de;
 5422 sayılı Kurumlar Vergisi Kanununa 4684 sayılı Kanunun geçici 18. maddesiyle 3.7.2001 tarihinden itibaren yürürlüğe girmek üzere eklenen geçici 29. maddesi hükmünün 31.12.2004 tarihine kadar uygulanacağı, bu tarihten sonra bu maddede sayılan işlemler ile ilgili olarak katma değer vergisi istisnası bulunmadığı, kurumlar vergisi istisnasının uygulanmayacağı bahse konu işlemler için 3065 sayılı Kanunun geçici 10. maddesinde yer alan katma değer vergisi istisnasının uygulanmasının mümkün olmadığı, bu nedenle tahakkuk ettirilerek tahsil edilen katma değer vergisinin ve damga vergisinin yasal olduğu ileri sürülerek kararın bozulmasının istenildiği anlaşılmıştır.
 
@@ -164,6 +178,8 @@ Dosyanın incelenmesinden, davacı bankaya borçlu olan ... A.Ş.'nin aldığı 
 Bu durum karşısında, vergi mahkemesince uyuşmazlığın 3065 sayılı Yasanın yukarıda belirtilen 17. maddesinin 4 nolu bendinin (r) alt bendi esas alınarak irdelenmek suretiyle karara bağlanması gerekirken, böyle bir irdeleme yapılmaksızın ve damga vergisi hiç irdelenmeksizin yazılı gerekçe ile davanın reddine karar verilmesinde mevzuata uyarlık görülmemiştir.
 
 ## Danıştay 4. D. 2002/4389 E., 2003/17 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18087500)
 
 Davacı tarafından ileri sürülen iddialar 2577 sayılı İdari Yargılama Usulü Kanunu'nun 54 üncü maddesinin 1 inci fıkrasının c bendi karşısında kararın düzeltilmesini gerektirecek nitelikte görüldüğünden Dairemizin 16.5.2002 günlü ve E:2002/100, K:2002/2068 sayılı kararının kaldırılmasına karar verilerek ... Vergi Mahkemesinin … günlü ve E:…, K:… sayılı kararına yönelik temyiz istemi incelendi:
 
@@ -193,6 +209,8 @@ Davacı vekilinin temyiz itirazlarının kabulüyle direnme kararının Özel Da
 
 ## Yargıtay HGK 2022/354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773477600)
+
 Davacı vekili dava dilekçesinde; BDDK kararı ile ...T.A.Ş.’nin tüm aktif ve pasifleri ile ... Bankası A.Ş. bünyesinde birleştirildiğini, davalı borçluların ...T.A.Ş. ...
 
 …
@@ -208,6 +226,8 @@ Teminat mektubu veren banka ile muhatap arasındaki sözleşme garanti sözleşm
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2011/438 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77085000)
 
 Davalı, galerici olduğunu bankanın talebi üzerine taksitle kendisinden araç satın alanları davacı bankadan kredi almaya yönlendirdiğini, sattığı her araca kefil olmasının hayatın olağan akışına uymadığını, davacı bankanın kendisini hile ile kefil yaptığını, ipotekler koyduğunu savunarak davanın reddini dilemiştir.
 
@@ -233,6 +253,8 @@ S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile, direnme karar
 
 ## Yargıtay 11. HD 2024/9383 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112320300)
+
 Davacı vekili dava dilekçesinde; müvekkili ile davalı ...Ş. arasında imzalanan kredi genel sözleşmesinde diğer davalıların müteselsil kefil olarak yer aldığını, anılan sözleşme uyarınca davalı şirkete 437.000,00 TL bedelli teminat mektubu verildiğini, teminat mektubunun halen mer'i olduğunu, kredi borcunun ödenmediğini, kredi hesabının kat edildiğini ileri sürerek, 437.000,00 TL'lik teminat mektubu bedelinin davacı bankada faiz getirmeyen bir hesapta (işbu teminat mektubunun dava sırasında nakde dönüşmesi halinde tazmin tarihinden itibaren davacı bankanın kısa vadeli kredilere uyguladığı en yüksek faiz oranının %50 fazlası üzerinden gecikme faizi yürütülerek %5 BSMV ile birlikte faiz artışları da tatbik edilerek tahsil edilmesi kaydıyla) depo edilmesine karar verilmesini talep etmiş; daha sonra davaya konu teminat mektubunun tazmin edildiğini belirterek bedelinin davalılardan tahsilini istemiştir.
 
 …
@@ -249,6 +271,8 @@ davasına dönüştürüldüğünden, kural olarak yargılama aşamasında nakde
 VI. SONUÇ: Yukarıda açıklanan nedenlerle, davacının temyiz itirazının reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/6068 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066219800)
 
 Davacı vekili dava dilekçesinde; müvekkili ile ... Pet. Ür.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2025/1895 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189601500)
+
 Davacı tarafça dayanılan delillerin dosyaya getirtilmeksizin karar verildiği ve gerekçede bu hususun tartışılmadığı ileri sürülmüştür.
 Gerçekten de her ne kadar ilk derece mahkemesince şirketin %50 payla ortağı olan kooperatif yönetim kurulu kararlarına ilişkin inceleme ve değerlendirme yapılmamış ise de, davacının dava dilekçesi ve somutlaştırmaya yönelik sunduğu dilekçelerde yer alan hususlarda kooperatif yönetim kurulunun direktifleri doğrultusunda karar alınmış olmasının tek başına özen ve bağlılık yükümlülüğünü ihlal mahiyetinde olduğunun kabulünün mümkün olmadığı, davalı şirket müdürünün bu bağlamda yer alan eylemlerinin eşit işlem, özen ve bağlılık yükümlülüklerinin ağır ihlali olarak değerlendirilebilmesi için alınan kararların müştereken imza yetkisi bulunan davacı şirket ortağı ve müdürünün kabulünde olmaması ve ayrıca şirket aleyhinde sonuç doğurması gerektiği ancak davacı tarafça kooperatif yönetiminin direktifleri doğrultusunda davalının gerçekleştirdiği hangi eylemlerin ne şekilde şirketin zararına sonuç doğurduğunun somut bir vakıa olarak ileri sürülmediği, her ne kadar aşamalarda bir kısım şirket çalışanlarının kooperatif yönetim kurulu başkanının onayı sonrasında çıkış işlemlerinin başlatıldığı belirtilmiş ve buna dair yazılı deliller sunulmuş ise de şirket çalışanlarının istifa ve izin
 belgelerinin kooperatif yönetim kurulunca görüşülmesinin ve sonrasında davalı şirket müdürü tarafından işlem yapılmasının ne şekilde şirketin zararına yol açtığının veya açabileceğinin açıklanmadığı anlaşılmıştır. Kaldı ki gibi davacının %50 paylı ortak ve şirket müdürü olarak yapılan bu işlemlerin kendi kabulünde olmadığına dair somut bir delil göstermediği, şirket kuruluş tarihinden itibaren kendisinin karar mekanizmasında yer almadığı ileri sürülmesine rağmen alınan karar ve yapılan yönetim işlerinde davalının gerçekleştirdiği işlemleri benimsemediğine dair bir delil bulunmadığı gözetildiğinde davacı vekilinin bu yöndeki iddialarının şirket müdürünün azlini gerektirecek nitelikte olmadığı değerlendirilmiş ve bu yöndeki istinaf sebepleri de yerinde görülmemiştir.
@@ -36,6 +38,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## Kayseri BAM 6. HD 2025/1812 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173874600)
+
 Kooperatifinde yapılan kura neticesinde kendisine ... ada ... blok ...kat no:... ile ... ada ... blok ...kat no:... nolu taşınmaz vasıflı daire isabet etmiş olduğunu, davacının davalı kooperatife düzenli olarak ödemelerini yapmış olup herhangi bir borcu bulunmadığı kanaatinde olduklarını, davacıya davalı kooperatifin kesin hesap maliyetini ödemeleri halinde tapularını vereceklerini taahhüt etmiş olduklarını, davacının iki farklı taşınmaz için ayrı ayrı üyelik bedellerini ödemiş olmasına rağmen sadece ...ada ... blok ...kat no:... nolu dairenin tapusunu almış ancak diğer taşınmazın başka birisine devrolduğunu öğrenmiş olduğunu, davacının kesin maliyet bedelini ödemiş olmasına rağmen davalı kooperatif davacının tapusunu başka birisine devretmiş olduğunu, davacı ile aynı şartlarda olan kooperatif üyeleri davacının ödemiş olduğu bedelin çok daha altında meblağlar ödemiş olmalarına rağmen tapularını almış olduklarını, bu şahısların isimleri ve davalı kooperatife ödemiş oldukları meblağlar detaylı şekilde mahkemeye haricen sunulacak olduğunu, bu hususlardan da anlaşılacağı üzere davalı kooperatif eşitlik ilkesini ihlal etmekte olduğunu, bu durumda davalı kooperatifin, 1163 Sayılı
 Kooperatifler Kanununun 23.
 
@@ -47,6 +51,8 @@ yürürlükte olan TTK’nın 224. ve 245. maddeleri uyarınca, üçüncü şah�
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 21/05/2025 tarih ve 2024/2 E - 2025/478 K sayılı kararın KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2025/1602 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185126800)
 
 Dava, kooperatifin eski ortağı olan davalılara davacı kooperatif tarafından tahsis edilen konut nedeniyle kullanım bedeli, genel gider bedeli ile diğer alacakların tahsili istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle haksız işgal tazminatının ve genel giderlere ilişkin talebin kısmen kabulüne, diğer tüm taleplerin ise reddine karar verilmiştir.
 
@@ -63,6 +69,8 @@ yeterli görülmekle soyut nitelikteki iş bu istinaf istemi yönünden davacı 
 Davacı vekilinin ve davalılar vekilinin istinaf başvurularının Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2025/1563 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181367100)
 
 Dava, kooperatif giderlerine katılım payı ve ihraç nedeniyle kooperatif kredisinden kaynaklı alacağın tahsili amacıyla başlatılan takibe yapılan itirazın iptali istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın reddine karar verilmiştir.
 
@@ -88,6 +96,8 @@ Yerel Mahkemece, davalı kooperatifin 16.07.2021 tarihli olağan genel kurul top
 
 ## İstanbul BAM 45. HD 2025/1217 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183126100)
+
 Yani, ispatı gereken hususların tam olarak değil; kuvvetle muhtemel gösterilmesi yeterlidir... yaklaşık ispat ispatsızlık veya sadece talepte bulunanın beyanlarıyla yetinileceği anlamına gelmemektedir. Talep eden, ispat ölçüsü düşürülmüş olsa dahi, bir ispat faaliyetinde bulunmak, bu çerçevede delillere dayanmak ve tam olmasa da iddia ettiği hususların gerçekliğini kuvvetle muhtemel olduğunu gösterecek şekilde ispat etmek durumundadır. Şu halde, ispat ölçüsünün düşürülmesi, tedbirin koşullarının, özellikle tedbire esas olan hakkın hüküm altına alınabilmesi için maddi hukuk kurallarında öngörülen koşul vakıaların bir kısmının incelenmeyeceği ya da üstün körü inceleneceği anlamına gelmemektedir. Zira ispat ölçüsü, incelemenin kapsamına değil, hakimdeki usuli kanaatin derecesine ilişkindir... Şüphesiz, talep eden bir ispat faaliyetinde bulunmuşsa bunu tam ispat seviyesinde aramamak gerekir; fakat tamamen ispatsız veya delile dayanmayan bir faaliyet de afaki tehlike olgusuna dayanılarak yeterli kabul edilemez (Pekcanıtez Usul, Prof. Dr.Hakan Pekcanıtez, Prof.Dr. Muhammet Özekes, Doç.Dr.Hülya Taş Korkmaz, Doç.Dr.Mine Akkan, Cilt.III, s.2476, 2477).
 Somut olayda, mahkemece, 6102 sayılı TTK'nın 449. maddesi uyarınca iptal talebine konu 11/01/2025 tarihli olağanüstü genel kurul toplantısının 3. maddesinin yürütülmesinin geri bırakılmasına ilişkin davacıların talebi hakkında, yazılı görüşlerini bildirmeleri için kooperatif yöneticilerine tebligat çıkartılmış olup kooperatif yöneticileri ... ... ve ... yazılı beyanda bulunmuşlardır. Tedbir talep edilen davalı kooperatifin 11/01/2025 tarihli olağan genel kurulu gündemin 10. Maddesi " "Kooperatifimize ait bulunan Muğla ili, Bodrum ilçesi, Türkbükü köyü, Kesire mevkiindeki Eski ... yeni ... ada 30 parsel sayılı gayrimenkulümüzün Muğla ili, Bodrum ilçesi, Türkbükü köyü, Kesire mevkii ... parsel sayılı ve kat mülkiyetine geçmiş bulunan arsadaki kat maliklerinin ortak alanı olarak tescili için Tapu Sicil Müdürlüğüne müracaat edilmesi gerekli işlemlerin yapılması, takibi ve sonuçlandırılması hakkında yönetim kuruluna yetki verilmesine" ilişkin olduğu görülmüştür.
 
@@ -99,6 +109,8 @@ Maddesinde, ihtiyati tedbir talep eden haksız çıktığı takdirde karşı tar
 Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2025/1169 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182512900)
 
 Davalı kooperatif vekili cevap dilekçesi ile; Davanın 06.05.2018 tarihli davalı müvekkili kooperatif genel kurulunda alınan kararların iptali olup, dava konusunun ancak, 06.05.2018 tarihli genel kurul toplantısının toplantı usuli işlemleri ve toplantının ve bu toplantıda alınan kararların, usule, hukuka aykırılığı iddiası ile bu toplantıda alınan kararların iptalinin talep edilebileceği, bu nedenle dava şartlarına aykırı olan taleplerin dava konusu yapılmasını kabul etmediklerini, genel kurulun Bakanlık Temsilcisi huzuru ile yapıldığı, bu konuya ilişkin Bakanlık Temsilcisinin raporunun incelenmesi ile davacının tüm ortaklık haklarını kullandığı, kararlara muhalif kaldığı ve durumun zapta geçtiği, bunun sonucu olarak davacının dava açma hakkının kısıtlanmadığı, genel kurullarda gündem dışı konularda konuşmak, görüşmek ve karar almanın hukuka aykırı olduğu, bu nedenle davacının 06.05.2018 tarihli genel kurul gündeminde olmayan konulara ilişkin beyanlarının hiçbir şekilde dava konusu olamayacağı beyan edilerek, hakkaniyete, usule ve hukuka aykırı olarak açılmış olan davanın reddine, yargılama giderlerinin davacı tarafa yükletilmesine karar verilmesi talep etmiştir.
 
@@ -120,6 +132,8 @@ Davacının istinaf başvurusunun KABULÜ ile, İSTANBUL ANADOLU 2. ASLİYE TİC
 
 ## Sakarya BAM 7. HD 2025/1161 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153336100)
+
 Davacı vekili cevap dilekçesinde özetle; davalı yanın haksız istinaf taleplerinin reddini talep etmiştir.
 
 …
@@ -138,6 +152,8 @@ Yukarıda yer alan yasal düzenlemeler (Koop. K. 46/3, 98 ve TTK 391) ve anlatı
 
 ## İzmir BAM 11. HD 2025/1088 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157232800)
+
 Dava, davalı kooperatif adına olan taşınmazın tapu kaydının iptali ile davacı adına tescili, olmadığı taktirde taşınmaz bedelinin ödenmesi istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davacının tapu iptali ve tescil talebinin kabulüne karar verilmiştir.
 
 …
@@ -149,6 +165,8 @@ Somut olayda, yerel mahkemece alınan raporlara göre, davalı kooperatifin üye
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2025/978 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159607800)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; davacının davalı kooperatifin üyesi olduğu, mali yükümlülüklerini yerine getirdiği, kooperatifin ferdileşmeye geçtiği ancak davacı adına tescil edilebilecek bağımsız bölüm bulunmadığı, birleşen dosya davalısı ...'ın tapu siciline güvenerek konutu iktisap ettiği, konutu kötü niyetle iktisap ettiğine dair delil bulunmadığı, bu nedenle tescil talebi yerinde olmayıp, bağımsız bölümün dava tarihindeki değerinin tahsili gerektiği, davacının davalı kooperatif aleyhine açtığı tapu iptal ve tescil, olmazsa tazminat isteğine dair asıl dava derdest iken, aynı nedenler ve taleple ile yeniden kooperatif aleyhine açılan birleşen davanın derdest olduğu gerekçesiyle (davalı kooperatif aleyhine açılan) asıl davada tapu iptal ve tescil talebinin reddine, 250.000,00 TL tazminatın 100.000.00 TL'sinin dava tarihinden, bakiyesinin ıslah tarihinden işleyecek yasal faizi ile birlikte davalı kooperatiften tahsiline, birleşen davada davalı kooperatif aleyhine açılan davanın derdestlik nedeniyle, davalı ... aleyhine açılan davanın esastan reddine karar verilmiştir.Karar yasal süresinde davacı ve davalı kooperatif vekili tarafından istinaf edilmiştir.
 
@@ -166,6 +184,8 @@ Açıklanan nedenler ile davacı vekilinin istinaf başvurusunun 2. madde de, bi
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin istinaf başvurusunun 2. maddede, birleşen dosyada davalı ...'ın istinaf başvurusunun 3.maddede belirtilen nedenlerle KABULÜ İLE Bakırköy 3. Asliye Ticaret Mahkemesinin 2023/511 Esas, 2024/1233 Karar ve 23/12/2024 tarihli kararının HMK'nın 353/1b-2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2025/935 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159095000)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; Kooperatif Sözleşmesinin 10. maddesinde kooperatif üyelik şartlarının belirlendiği, bu şartlardan bir tanesinin deniz taşımacılığı ile iştigal etmek, bir diğer şartın ise kooperatifin amacına uygun deniz motorlu aracı bulunmak olduğu, davacı tarafından her ne kadar kooperatife bu şartları sağladığına ilişkin belgeler sunulmuş ise de; yapılan incelemede sunulan belgelerin davacının kendi şahsına ait olmadığı, ortağı olduğu şirketlere ait olduğu, zira "..." isimli geminin davacı adına değil, davacının da şirket ortağı olduğu ...
 

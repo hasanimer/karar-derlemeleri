@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2023/283 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876021000)
+
 …
 
 : Dava, 2004 sayılı İcra İflas Kanunu'nun (İİK) 72/7. maddesi gereğince takip sırasında ödenen paranın istirdatı davasıdır. İstinafa gelen uyuşmazlık temelde, davacının icra tehdidi altında yaptığı ödeme sebebiyle borcun bulunup bulunmadığı noktasındadır. Davalı takip alacaklısı banka tarafından davacı ve diğer takip borçluları hakkında İstanbul ... İcra Müdürlüğünün ... Esas sayılı takip dosyası ile kredi sözleşmelerine dayanarak icra takibi başlatıldığı, davacı borçlu tarafından takibe itiraz edilmediğinden takibin kesinleştiği ve davacı tarafça 03/02/2016 tarihinde alacaklı bankaya haricen icra dosyasına mahsuben 60.475,00 TL ödeme yapıldığı ayrıca 04/02/2016 tarihinde icra harçları olarak 2.751,61 TL'nin ... Bankasında bulunan icra dairesi hesabına yatırılmış olduğu ihtilaf konusu değildir. Davacı tarafça takibe konu borcun kaynağı olan sözleşmede bulunan kefaletinin ödeme sebebiyle sona erdiği, bu sebeple borcu bulunmadığı gerekçesiyle icra dosyasına ödenen paranın istirdatı istemiyle eldeki dava açılmıştır.
@@ -32,6 +34,8 @@ Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtile
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Temlik alan davalı ... vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2023/202 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864281100)
 
 Dava, kefaletten dönme nedeniyle, genel kredi sözleşmesinden kaynaklanan alacaktan dolayı borçlu olunmadığının tespiti ile asıl borçlunun kredi borcunun teminatı olarak tesis edilen ipoteğin kaldırılması istemine ilişkindir.
 
@@ -49,6 +53,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle:Davacılar ve davalılar vekillerinin 
 
 ## Ankara BAM 21. HD 2023/37 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864529000)
+
 Davalılar vekili cevap dilekçesinde özetle; davacı banka tarafından davalılar hakkında yapılmış olan icra takibinin sadece Ankara 5.
 
 …
@@ -65,6 +71,8 @@ doğan borçları baki kaldıkça kefaletinin devam edeceğini, müteselsil kefa
 İstinafa başvuran davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2022/1727 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855430400)
 
 Davalı vekili cevap dilekçesinde özetle; talebin hukuki dayanağının bulunmadığını, davacının müşterek borçlu ve müteselsil kefil olup, aynı zamanda ipotek borçlusu sıfatı olduğunu, takip borcundan dolayı sorumluluğunun devam ettiğini belirterek davanın reddini istemiştir.
 
@@ -88,6 +96,8 @@ Yukarıda açıklandığı üzere somut olayda Türk Borçlar Kanunu ile ilk def
 
 ## Ankara BAM 21. HD 2022/1428 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842458200)
+
 Davalı vekili cevap dilekçesinde özetle; müvekkili ile dava dışı ... arasında imzalanan sözleşmede davacının müteselsil kefil olarak yer aldığını, davacının eşinin kefalete muvafakat ettiğini belirterek davanın reddini istemiştir.
 
 …
@@ -108,6 +118,8 @@ Dava; genel kredi sözleşmesindeki kefaletin iptali, uğranılan manevi zararı
 Hal böyle olunca, mahkemece yargılama aşamasında davacı muris kefilin öldüğü, ölüm tarihi itibarıyla kefaletin sona erdiği, davacı muris ve mirasçılarının kefilin ölüm tarihinden sonra kullandırılan kredilerden sorumlu tutulamayacağı, ölüm tarihinden önceki kredi borcunun ise dava dışı asıl borçlu tarafından ödendiği, davacı murisin ölümü ile kefaletin son bulduğu tarihte herhangi bir kredi borcu kalmadığı gözetilerek konusuz kalan davanın esası hakkında karar verilmesine yer olmadığına hükmedilmesi gerekirken, gerekçede yanılgıya düşülerek salt yargılama aşamasında kredi borcunun ödenmesi nedeniyle davanın konusuz kaldığı gerekçesiyle yazılı şekilde hüküm kurulmasında gerekçe yönünden isabet görülmemiştir.
 
 ## Ankara BAM 21. HD 2022/1084 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/823957000)
 
 Davalı vekili cevap dilekçesinde özetle; icra dosyasına ilişkin istirdat davası açması gereken davacının itirazın iptali davası açmasında hukuki yarar bulunmadığını, takibe dayanak ödemeye ilişkin dekontta ödemeyi yapan kişinin... olarak yazılı olduğunu, davacı ...’ın taraf sıfatı bulunmadığını, uyuşmazlık konusu 20.03.1998 tarihli kredinin 5661 sayılı Kanunun 1’inci maddesinin 6215 sayılı Kanunun 23’üncü maddesi ile değişik 6'ncı fıkrası kapsamına girmediğini, somut olayda söz konusu hükmün uygulanamayacağını, tarafların haklılık durumunun takip tarihine göre değerlendirilmesi gerektiğini, davacının sözünü ettiği kanun değişikliğinin takip tarihinden sonra gerçekleştiğini, haricen ödendiği iddia olunan meblağın gerçekten kredi borcuna istinaden mi yatırıldığının araştırılması gerektiğini, tarafların haklılık durumunun takip tarihine göre değerlendirilmesi gerektiğini, buna bağlı olarak müvekkili banka aleyhinde icra inkar tazminatına hükmedilemeyeceğini, ödenen paranın iade edilebileceği yönünde bir düzenleme getirilmediğini savunarak davanın reddine karar verilmesini istemiştir.
 
@@ -130,6 +142,8 @@ Bankası AŞ tarafından, asıl borçlu şirkete tarımsal krediler genel sözle
 
 ## İstanbul BAM 13. HD 2022/926 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/780426300)
+
 Dava, Genel Kredi Sözleşmesi, Kredi Kartı Sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takibine yapılan itirazın iptali istemine ilişkindir.
 
 …
@@ -146,6 +160,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalıların istinaf başvurusunun
 
 ## İzmir BAM 14. HD 2022/601 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759271600)
+
 Davalı vekili tarafından asıl davaya ilişkin cevap dilekçesinde özetle; Müvekkili ... ile dava dışı 3.kişi ... arasında 16.11.2011 tarihinde İzmir 3. Noterliği'nin 16452 yevmiye numaralı düzenleme şeklinde gayrimenkul satış vaadi ve kat karşılığı inşaat yapım sözleşmesi imzalandığını, müvekkili ... ile dava dışı 3.kişi ...
 
 …
@@ -158,6 +174,8 @@ Ne var ki, asıl borcun sona erişinde yan borçların da sona ereceğine ilişk
 
 ## İstanbul BAM 44. HD 2022/311 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/732968100)
+
 Davaya konu sözleşeme tarihinin 26.04.2004 tarihi olduğu, Mülga 818 sayılı Borçlar Kanunu'nun yürürlükte olduğu dönemde gerçekleştiği, takibe dayanak trafik cezalarının ödemelerinin 2011 yılında yapıldığı, takip ve dava masraflarının da 2011 yılında tahakkuk ettiği, ancak 01.07.2012 tarihinde 6098 sayılı Türk Borçlar Kanununun yürürlüğe girdiği, Türk Borçlar Kanunu’nun Uygulama Şekli Hakkındaki 6101 sayılı Kanun'un 1. maddesinin son cümlesinde ''....Ancak Türk Borçlar Kanununun yürürlüğe girmesinden sonra bu fiili ve işlemlere ilişkin olarak gerçekleşecek temerrüt, sona erme ve tasfiye Türk Borçlar Kanunu'nun hükümlerine tabidir'' denildiği, bu durumda somut olayda borcun sona ermesiyle ilgili olarak 6098 sayılı Türk Borçlar Kanununun hükümlerinin uygulanması gerektiğinin açık olduğu, Türk Borçlar Kanununun 598/4. maddesinde ''Kefalet 10 yıldan fazla bir süre için verilmiş olsa bile uzatılmış veya yeni bir kefalet verilmiş olmadıkça kefil, ancak 10 yıllık süre doluncaya kadar takip edilebilir.'' şeklinde düzenleme yapıldığı, Türk Borçlar Kanunu’nun 598/3. maddesi uyarınca, sözleşmelerin kurulduğu tarihten 10 yılın geçmesiyle kefaletin sona ereceğinin kabul edilmesi gerektiği, 6101
 sayılı Kanun'un 5/2. maddesinde Türk Borçlar Kanunu ile hakdüşürücü sürenin ilk defa öngörülmesi ve bu sürenin kanunun yürürlüğünden önce dolmuş olması halinde hak sahiplerine yürürlüğe girdiği tarihten itibaren başlayarak bir yıllık ek süreden yararlanabilme imkanının getirildiği, Türk Borçlar Kanunu'nun yürürlüğe girmesinden önce kefalet için öngörülen 10 yıllık sürenin dolduğu, kanunun 01.07.2012 tarihinde yürürlüğe girdiği ve bu tarihten itibaren hak sahiplerine bir yıllık sürenin tanındığı ve bu sürenin de 01.07.2013 tarihi itibariyle dolduğu, davaya esas icra takibinin ise 11.09.2015 tarihinde yapıldığı, buna göre yasayla tanınan ek sürenin dolmasından (01.07.2013) yaklaşık 2 yıl sonra yapılan bu takibe dayalı olarak açılan davanın dinlenmesinin mümkün bulunmadığı, zira davacının artık kefilleri takip etme hakkının ortadan kalktığı, davanın 6098 sayılı Kanun'un 598/3, 6101 sayılı Kanun'un 1. maddesi ve aynı kanunun 5/2. maddesi gereğince borcun zaman aşımına uğradığı, takibe dayanak trafik cezalarının ödemeleri 2011 yılında yapılmış olması takip ve dava masraflarının da 2011 yılında tahakkuk etmesinin zaman aşımını kesmeyeceği, bu nednlerle asıl dava olan menfi tespit
 davasının kabulü, birleşen itirazın iptali davasının ise reddi kararınında her hangi bir isabetsizlik bulunmadığı, davalı-birleşen dosya davacısının istinaf sebeplerinin yerinde olmadığı, bu doğrultuda ilk derece mahkemesince açıklanan ve benimsenen nedenlerle dosya içeriğine, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, hukuki ilişkinin nitelendirilmesine, dosyadaki tespitlere ve uyuşmazlığa uygulanması gereken hukuk kurallarına göre, 6100 Sayılı HMK'nın 355. maddesi gereğince istinaf sebepleriyle sınırlı olarak yapılan inceleme sonucunda ilk derece mahkemesi kararında esas yönünden yasaya aykırılık bulunmadığı anlaşılmakla, davalı-birleşen dosya davacı vekilinin istinaf talebinin, 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince esastan reddine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
@@ -165,6 +183,8 @@ davasının kabulü, birleşen itirazın iptali davasının ise reddi kararını
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun İstanbul 13. Asliye Ticaret Mahkemesi'nin 28/02/2018 tarih ve 2015/1009 E., 2018/127 K. sayılı kararına karşı davalı-birleşen dosya davacı Dünya Varlık Yönetim Anonim Şirketi vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2021/1937 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701925800)
 
 …
 

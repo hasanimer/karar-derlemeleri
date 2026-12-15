@@ -41,6 +41,8 @@ KARŞI TARAFIN SAVUNMASI : Davacı tarafından, Anayasa Mahkemesinin iptal karar
 
 ## Danıştay 8. D. 2023/2089 E., 2025/2434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162342200)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -58,11 +60,15 @@ hükümlerinin işletilmesi gerektiği gerekçesiyle kararın tekrar görüşül
 
 ## Danıştay 10. D. 2021/2127 E., 2024/956 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082591600)
+
 Bakanlığımız Ceza İşleri Genel Müdürlüğünce avukatlar hakkında soruşturma izni verilmesi, noterler hakkında ise izne gerek olmaksızın soruşturmayı yürütmekle görevli Cumhuriyet başsavcılığınca tüm delillerin toplanmasını müteakip dosyanın uzlaştırma hükümlerinin uygulanması amacıyla uzlaştırma bürosuna tevdii, uzlaştırma işlemlerinden sonra uzlaşma sağlanması halinde dahi doğrudan kovuşturmaya yer olmadığına dair karar verilmemesi, dosyanın soruşturma savcısı tarafından fezlekeye bağlanarak Ceza İşleri Genel Müdürlüğüne gönderilmesi, …
 
 Daha önce Bakanlığımızca avukat ve noterler hakkında kovuşturma izni verilip, son soruşturma aşamasında olan dosyalar bakımından ise 1136 sayılı Kanunun 59 uncu ve 1512 sayılı Kanunun 154 üncü maddelerinde belirtildiği üzere, suçun işlendiği yer Ağır Ceza Mahkemesine en yakın yer ağır ceza mahkemesi Cumhuriyet başsavcılığınca 5 gün içinde iddianame tanziminin zorunlu olduğu, uzlaştırma hükümlerinin uygulanması için yeterli sürenin ve koşulların bulunmaması, ayrıca son soruşturmanın açılmasına veya açılmamasına karar verecek en yakın ağır ceza mahkemesinin işin esasına girip delil takdiri ve sair hususları inceleme yetkisinin de bulunmadığı gözetildiğinde, merciince uzlaştırma hususu kapsam dışı bırakılarak sadece son soruşturmanın açılmasına veya açılmamasına dair bir karar verilmesinin düşünülmesi, uzlaştırma hükümlerinin somut olayda uygulama yeri bulunup bulunmadığının kovuşturmayı yapmaya yetkili suç yeri ağır ceza mahkemesince değerlendirilebileceği," konusuna yöneliktir.
 
 ## Danıştay 8. D. 2021/6614 E., 2023/7296 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078924700)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesi'nin ... tarih ve E:..., K:... sayılı kararıyla; ...
 
@@ -75,6 +81,8 @@ Bölge İdare Mahkemesi kararının özeti:... Bölge İdare Mahkemesi ... İdar
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının ONANMASINA …
 
 ## Danıştay 10. D. 2018/3244 E., 2021/1713 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692475500)
 
 Davacı tarafından disiplin hukukuna aykırı olarak, disiplin suç ve cezalarının Yasayla düzenlenmeyerek yönetmeliğe, davalı idarenin takdirine bırakıldığı ve daha önce verilmiş bir Anayasa Mahkemesi kararından bahisle hukuka aykırı bir düzenleme olduğu ileri sürülmekte ise de; söz konusu Anayasa Mahkemesi kararında; iptale konu Kanunda, disiplin suçları, disiplin cezalarının türleri, disiplin cezası vermeye yetkili amir ve kurullar, disiplin cezasında zamanaşımı, disiplin cezalarının uygulanma şekli, itiraz, savunma hakkı gibi disiplin hukukuna ilişkin hususlara dair herhangi bir düzenleme bulunmadığı gerekçesine yer verildiği halde, dava konusu yönetmeliğe dayanak oluşturan Kanun'da disiplin suçlarının ve karşılığında uygulanacak cezaların sayılmak suretiyle belirlendiği, cezaların verilme usulü, kim ya da kimler tarafından verileceği, tabi olunacak sürelerin, Disiplin Kurulunun oluşma şeklinin düzenlendiği, yönetmelik ile disiplin cezası uygulanacak eylemlerin ayrıntılarının belirlendiği görüldüğünden, iddiasında isabet bulunmamıştır.
 
@@ -93,6 +101,8 @@ Kuralın, kanunda çizilen çerçeveye uygun ve yasakoyucunun verdiğe yetkiye d
 18/05/2017 tarih ve 30070 sayılı Resmi Gazete'de yayımlanan Türk Patent ve Marka Kurumu Patent Vekilleri ve Marka Vekilleri Meslek Kuralları ve Disiplin Yönetmeliği'nin ''Vekillik meslek kuralları'' başlıklı 5. maddesinin 1. fıkrasının (l) bendindeki; '' Vekil hali hazırda başka bir vekil tarafından ele alındığını bildiği veya bilmesi gerektiği belli bir dosya hakkında, dosya sahibinin bağımsız bir görüş alma veya vekilini değiştirme isteğini açıkça beyan etmiş olması dışında, dosya sahibiyle görüş alışverişinde bulunamaz'' kuralının '' bir vekil tarafından ele alındığını bildiği veya bilmesi gerektiği'' ibaresi bakımından belirli ve açık bir düzenleme olmadığı, mesleki faaliyete ilişkin disiplin alanı düzenlenirken ilgililerinin muhatap oldukları kuralın açık, anlaşılır olması bu kuralların bir müeyyideye bağlanmış olmasının bir gereği olduğu, bu bakımdan hukuka uygun bulunmayan düzenleyici işlemin iptaline; aynı doğrultuda …
 
 ## Danıştay 8. D. 2018/810 E., 2020/5376 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/637679600)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesi'nin … tarih ve E: … K: … sayılı kararında; davacının hizmet nedeniyle güveni kötüye kullanma suçundan kesinleşmiş mahkumiyetinin bulunduğu, bu suçtan mahkumiyetin bulunmasının Avukatlık Kanunu'nun 5/1-a bendinde avukatlığa engel haller arasında sayıldığı, aynı Kanunun 136/1. maddesinde, 5. maddenin (a) bendinde yazılı bir suçtan kesin olarak hüküm giyme halinde meslekten çıkarma cezası verileceğinin açıkça düzenlendiği dikkate alındığında, davacının meslekten çıkarma cezasıyla cezalandırılmasına ilişkin işlemde hukuka aykırılık bulunmadığı, öte yandan aynı Kanunun 154. maddesinde, meslekten çıkarma cezası verilen avukatların işten yasaklanmalarının zorunlu olduğu hükme bağlandığından davalı Türkiye Barolar Birliği tarafından davacının tedbiren işten yasaklanmasına karar verilmesi işleminde de hukuka aykırılık bulunmadığı sonucuna varılarak davanın reddine karar verilmiştir.
 

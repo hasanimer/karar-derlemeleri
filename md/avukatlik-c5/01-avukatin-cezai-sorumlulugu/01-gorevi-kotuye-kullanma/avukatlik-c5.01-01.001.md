@@ -21,10 +21,14 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 8. D. 2021/3069 E., 2022/3819 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788503000)
+
 Düşüncesi : Olayda, .... Asliye Hukuk Mahkemesinin E:...sayılı dosyasında davacılardan H.A.'nın davadan feragati nedeniyle 19.04.2013 tarihli karar ile ihtiyati tedbir kararının kaldırılmasına karar verildiği, müdahil avukat tarafından ise tedbir kararının kaldırılmasını müteakip taşınmazlar üzerine tekrar tedbir konulabilmesi için müştekilerce masraf verilmediği iddia edilmekte ise de; yerleşik Yargıtay kararları uyarınca 1136 sayılı Avukatlık Kanununun 173. maddesinin ikinci fıkrasında yer alan hüküm gereği işin görülmesi için gerekli olan tüm masrafların iş sahibi tarafından işin başında avukata ödenmiş olduğu karine olarak kabul edildiğinden müvekkilinden masraflar için avans almadığını iddia eden avukatın bu iddiasını ispatla yükümlü olduğu açık olup dosyaya sunulan 25.05.2015 tarihli müdahale dilekçesinde masraf istendiğine dair yazılı bildirimde bulunduğu iddia edilmesine karşın bu hususu ispata elverişli herhangi bir belgenin dosyada mevcut bulunmadığı, öte yandan şirketin tasfiyesi ve kayyım atanması talebiyle açılan ....
 Asliye Hukuk Mahkemesinin E:...sayılı dosyasında dava dilekçesinde şikayetli avukat tarafından şirketin mevcut yönetim kurulunun usule aykırı işlemlerinden söz edildiği halde davalıların davayı kabulü ile mevcut yönetim kurulu başkanının tasfiye memuru olarak atanması yönünde Mahkemeye iletilen teklife tüm hissedarların rıza gösterdiği yönünde müştekilerin onayını almadan müştekiler adına irade açıklayan müdahil avukatın müştekilerin vekalet ilişkisinden doğan çıkarlarını koruma görevine aykırı davranışta bulunduğu görüldüğünden görevi kötüye kullanma/ görevi ihmal suçunun yasal unsurlarının mevcut olayda gerçekleşip gerçekleşmediğinin tespiti bakımından şikayetli avukat hakkında soruşturma izni verilmesi gerekirken aksi yönde tesis edilen işlemde hukuka uyarlık bulunmadığı, bu nedenle davacıların karar düzeltme istemlerinin kabulü ile davanın reddi yolunda karar veren İdare Mahkemesi kararının bozulması gerektiği düşünülmektedir.
 
 ## Danıştay 8. D. 2021/1893 E., 2021/7142 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730587800)
 
 Davacı tarafından şikayetli avukatlar aleyhine kendisine ait müvekkilleri etkileyerek azle neden oldukları ve azledenler açısından tahsil edilen paralardan %15 vekalet ücreti kaybına, büroya gelen işlerden de kazanç kaybına uğradığı iddiasıyla 5.000,00 TL maddi tazminatın yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesi istemiyle dava açıldığı, …İş Mahkemesi'nin E:…K:…sayılı kararında, taraflar arasında hizmet ilişkisinin olmadığı, 1136 sayılı Avukatlık Kanunu'nun 44-A bendinde belirtilen gider ortaklığına dayanan "aynı büroda birlikte çalışma" halinin mevcut olduğu, davalılarca dosyaya sunulan hizmet döküm cetvellerinden davacının işveren olarak kayıtlarda adının geçmediği ve "bağımlılık", "zaman", "iş görme", "ücret", "işin yönetim ve denetimi" unsurlarının taraflar arasında bulunmadığı, davacı ve davalıların müvekkillerinden aldığı ortak vekaletnameye istinaden işin yürütüldüğü bu nedenle taraflar arasında iş kanunu anlamında işçi-işveren ilişkisinin kurulmadığı, alacağın niteliği nazara alındığında görevli mahkemenin alacak miktarına göre genel mahkeme olan Asliye Hukuk Mahkemesinde görülmesi gerektiği gerekçesiyle görevsizlik kararı
 verilerek dosyanın …Asliye Hukuk Mahkemesine gönderildiği, …Asliye Hukuk Mahkemesinin …esasına kayıtlı olarak görülen davada, 149 kişiye ait azilname örneği, taraflar arasında uyuşmazlığa konu dava dosyaları, disiplin soruşturmalarıyla ilgili dilekçeler, bilirkişi raporu ve tanık beyanları da dikkate alınarak, davacı avukatın ameliyat olması nedeniyle belirli bir süre avukatlık yapamadığı, bu süreç içinde davalıların davranışları sonucu davacının bir kısım müvekkillerinin davacıyı azlettiği, azil nedeniyle davacının hak kazanabilecek vekalet ücretlerinden mahrum kaldığı, davacının uğradığı zararın davalıların haksız rekabet oluşturan eylemleri sebebiyle elde etmekten mahrum kalınan kazanca ilişkin olduğu, öte yandan davalıların birlikte çalıştığı süre zarfında sır sayılan müvekkil bilgilerini, dürüstlük kuralına aykırı olarak kendi menfaatlerine kullandıkları gerekçesiyle bilirkişi raporunda yer verilen tespitler ve davacının talebiyle de bağlı kalınarak davanın kabulüne karar verildiği anlaşılmaktadır.
@@ -41,6 +45,8 @@ Açıklanan nedenlerle, …İdare Mahkemesinin …tarihli E:…K:…sayılı kar
 
 ## Danıştay 8. D. 2017/4904 E., 2021/985 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669581300)
+
 Öte yandan, şikayetli avukat tarafından, her ne kadar davacının söz konusu taşınmazının geri alınabilmesi için açılacak tapu iptal ve tescil davasında davacıdan teminat ve masraf istediği halde davacı tarafından gereğinin yerine getirilmediği yönünde açıklamada bulunmuş ise de; 1136 sayılı Avukatlık Kanunu'nun 173/2. maddesinde, "Avukata tevdi edilen işin yapılması veya yapıldıktan sonra sonucunun alınması için gerekli bütün vergi, resim, harç ve giderler, iş sahibinin sorumluluğu altında olup, avukat tarafından ilk istekte avukata veya gerektiği yere ödenir. Bu harcamaların avukat tarafından yapılabilmesi için yeteri kadar avansın iş sahibi tarafından verilmiş olması gerekir." hükmü gereği, işin görülmesi için gerekli olan tüm masrafların iş sahibi tarafından işin başında avukata ödenmiş olduğu karine olarak kabul edilmiş olup, bunun aksi yönde iddiada bulunan avukata bu iddiasını ispat etme yükü yüklenmiştir. Olayda, bu iddianın ispatına yönelik herhangi bir bilgi ve belge de şikayetli avukat tarafından dava dosyasına sunulmamıştır.
 
 Bu durumda, şikayetli avukatın, davacının masraf vermediğinden bahisle davacı adına tapu iptal ve tescil davasını açmayarak görevi kötüye kullanma ve/veya görevi ihmal suçunun yasal unsurlarının somut olayda oluşup oluşmadığının değerlendirilebilmesi açısından, soruşturma izninin verilmesi gerekirken, aksi yönde tesis edilen işlemde hukuka uyarlık, aynı yönde karar veren İdare Mahkemesi kararında ise hukuki isabet bulunmadığı sonucuna ulaşılmaktadır.
@@ -52,6 +58,8 @@ Diğer taraftan, gerek savcılık fezlekesinde gerekse İdare Mahkemesi kararın
 İdare Mahkemesince verilen karar ve dayandığı gerekçe usul ve kanuna uygun olup, bozulmasını gerektiren bir neden bulunmadığından, temyiz isteminin reddi ile anılan kararın onanmasına ve temyiz giderlerinin istemde bulunan üzerinde bırakılmasına …
 
 ## Danıştay 8. D. 1998/6818 E., 2000/4887 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17748400)
 
 Barosu Yönetim Kurulunun …
 
@@ -91,6 +99,8 @@ Açıklanan nedenlerle, … İdare Mahkemesi kararının bozulmasına …
 
 ## Yargıtay HGK 2023/545 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919406700)
+
 Davacı vekili, müvekkilinin çeşitli icra ve dava dosyalarının takibi için davalı avukatı vekil tayin ettiğini ancak davalının vekilliğini yürüttüğü dosyaları takip etmemesi nedeniyle maddi ve manevi zarara uğradığını, şikâyeti üzerine görevi kötüye kullanma suçundan yapılan yargılama sonucunda cezalandırılmasına karar verildiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000,00 TL maddi tazminat ile 40.000,00 TL manevi tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -108,6 +118,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay CGK 2022/790 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865599300)
+
 Daire Üyesi İ.Pektaş; "Avukatlık Kanunu'nun 62. maddesinde 765 sayılı mülga TCK'ya uyum amacıyla yapılan değişiklik ile maddenin temel yapısı aynı tutulmuş, yalnızca TCK'nın 230'uncu ve 240'ıncı maddeleri yerine 5237 sayılı TCK'nın 257. maddesine atıf yapılmış; ancak, 62. madde yürürlükten kaldırılmadığı için Avukatlık Kanunu'nun 62. maddesi TCK tarafından yürürlüktedir. Yasa koyucu tarafından Avukatlık Kanunu'nun 62. maddesi iptal edilerek bu hükmün yerine, işledikleri her eylem açısından avukatların zaten TCK'nın 6/1-c maddesi gereğince kamu görevlisi olarak kabul edileceklerinden bahisle herhangi bir düzenleme getirilmeyip, bunun aksine 62. maddeyi iptal etmeyip hükmün esasını koruyarak revizyona gittiği gözetildiğinde Avukatlık Kanunu'nun 62. maddesinin TCK'nın 257. maddesi ile sınırlı olacak şekilde bir etki doğurması gerekmektedir. Avukatlık Kanunu'nun 62. maddesi ile TCK'nın 6. maddesi aynı konuda hükümler içeren normlar olmayıp Avukatlık Kanunu'nun 62. maddesi avukatlık mesleğine ilişkin doğrudan ve özel bir norm getirirken, TCK'nın 6/1-c maddesi genel olarak kamu görevlisini tanımlamakta, avukatlar için herhangi bir düzenleme içermemektedir.
 
 Avukatın TCK anlamında kamu görevlisi sayılıp sayılmayacağının salt TCK'nın 6/1-c maddesindeki tanımdan hareketle her suç tipi açısından genel olarak tespit etmek yerinde olmayacaktır. Avukatın müvekkili ile arasındaki ilişkinin kamu idaresinden ve kamusal otoritenin kullanılmasından bağımsız bir husus olduğu gözden uzak tutulmamalı, avukatın vekâlet ilişkisine dayalı olarak hareket ettiği gözetildiğinde bu vekâlet ilişkisinin TCK anlamında ortaya çıkan sorunlarda ön planda tutulmasına özen gösterilmesi gerektiği nazara alınmalıdır. Bu durum özellikle avukata karşı görevi nedeniyle işlenen suçlar ile avukat tarafından görevinin ifası kapsamında işlenen suçlar bakımından söz konusu olabilmektedir. Bu bakımdan örneğin, avukatın müvekkiline teslim etmesi gereken maddi değeri kendi malvarlığına dahil etmesi durumunda kamu idaresinin güvenilirliği ve işleyişinin bu eylemden etkilendiğini söylemek mümkün olmayacağından burada zimmet suçunun değil güveni kötüye kullanma suçunun gerçekleştiği" düşüncesiyle karşı oy kullanmıştır.
@@ -118,6 +130,8 @@ Erzurum 1. Ağır Ceza Mahkemesince verilen 18.03.2014 tarihli ve 271-67 sayıl�
 
 ## Yargıtay CGK 2021/591 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/732116000)
+
 Sanık avukat ... tarafından ... 3. Asliye Hukuk Mahkemesi nezdinde açılan alacak davası dilekçesine eklenen ve daha sonra yevmiye numarası üzerinde yapılan araştırmada ilgili yevmiye numarasının dava konusu ile alakası bulunmayan bir araç satış sözleşmesine ait olduğu anlaşılan ... 4. Noterliğince düzenlenmiş gibi gösterilerek sanık tarafından üzerine ‘aslı gibidir’ şerhi düşülen 04.10.2011 tarihli fotokopiden ibaret ihtarnamenin kanıt olarak değerlendirilebilmesi için aslının noterde mevcut olup olmadığı hususunun araştırılmasının hukuk mahkemelerince mutat bir uygulama olup olmadığı, mutat bir uygulama olması hâlinde belgenin aldatma yeteneğine haiz olamayacağı, bu durumda da 1136 sayılı Avukatlık Kanunu'nun 56/3 maddesinde öngörülen suçun unsurlarının gerçekleşmeyeceği, sanığın eyleminin 1136 sayılı Avukatlık Kanunu'nun 62. maddesi aracılığıyla TCK’nın 257/2. maddesine uyacağı gözetilmeden, eksik kovuşturma ile yetinilerek yazılı şekilde mahkûmiyet hükmü kurulması, …
 
 …
@@ -125,6 +139,8 @@ Sanık avukat ... tarafından ... 3. Asliye Hukuk Mahkemesi nezdinde açılan al
 3- ... 2. Ağır Ceza Mahkemesinin 26.10.2018 tarihli ve 19-354 sayılı mahkûmiyet hükmünün, sanığın eyleminin nitelendirilmesi bakımından eksik araştırma ile hüküm kurulması isabetsizliğinden BOZULMASINA …
 
 ## Yargıtay CGK 2021/287 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713565900)
 
 Avukatlık Kanunu'nun 62. maddesine göre avukatlar sadece görevi kötüye kullanma suçundan mı yargılanacaklar, yoksa yapılan açıklamalara göre, kamu görevlisi ve yargı görevi yapan olarak kabul edilen avukatların sadece kamu görevlisinin faili olabildiği özgü suç niteliğindeki zimmet suçunun da faili olabilecek midir?
 
@@ -139,6 +155,8 @@ Bir davanın avukat ile takip edilme zorunluluğu yoktur. Avukat ile takip edile
 
 ## Yargıtay CGK 2019/488 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/529909800)
+
 Sanık Av. ... tarafından, 06.10.2009 tarihinde, Kadıköy 5. Aile Mahkemesinin 2009/195 esas sayılı dosyasına, sahte olduğu iddia edilen 18.09.2006 tarihli kendisinde olmayan rapor aslının örneğini "aslı gibidir" şeklinde şerh düşerek onaylayıp delil olarak sunduğu olayda; raporun aslını muhafaza etmemesi sebebiyle sahtecilik iddiasına karşı rapor aslının talep edilmesine rağmen ibraz edilmemesi, boşanma davasına ait dosyaya delil olarak sunulan doktor raporunda mevcut olan doktorun isim ve sicilinin karalanarak kullanıldığı anlaşılan raporun aslının görülmediğinin sabit olması, 1136 sayılı Avukatlık Kanunu'nun 56. maddesinin birinci ve ikinci fıkralarıyla avukatlara tanınan hakların kendilerine verilen önem ve gösterilen itimadın sonucu olması nedeniyle bu itimada aykırı davranışların özel bir düzenlemeyle suç sayılması hususları dikkate alındığında, sanığın eyleminin aynı Kanun'un 62. maddesi delaletiyle TCK’nın 257. maddesinin birinci fıkrasında yer alan görevi kötüye kullanma suçuna göre özel norm niteliğindeki 1136 sayılı Avukatlık Kanunu'nun 56/3. maddesinde tanımlanan suçu oluşturduğu kabul edilmelidir.
 
 …
@@ -146,6 +164,8 @@ Sanık Av. ... tarafından, 06.10.2009 tarihinde, Kadıköy 5. Aile Mahkemesinin
 Kamu görevini ifa eden sanığın belgenin aslını görerek onaylaması gerekirken, aslını görmeden fotokopiden ibaret belgeyi onaylayarak mahkemeye ibraz etmekten ibaret eyleminde katılan açısından zararın doğduğu konusunda da kuşku bulunmamaktadır. Bu durumda sanığın eyleminin TCK'nın 257/1. maddesinde yazılı bulunan görevi kötüye kullanmak suçunu oluşturduğu halde Yerel Mahkemece 1136 sayılı Kanun'un 56/3. maddesindeki suçun oluştuğundan bahisle verilen mahkûmiyet hükmünün bozulması gerekirken, Yargıtay Yüksek 19. Ceza Dairesinin sayın çoğunluğunun Yerel Mahkemece verilen mahkûmiyet kararının düzeltilerek onanmasına dair kararına karşı Yargıtay Cumhuriyet Başsavcılığı tarafından yapılan itirazın reddine dair karara yukarıda arz ve izah edilen nedenlerle iştirak edilmemiştir." düşüncesiyle …
 
 ## Yargıtay CGK 2019/196 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499024900)
 
 1136 sayılı Avukatlık Kanunu ve 5237 sayılı Türk Ceza Kanunu'nun yukarıdaki maddeleri incelendiğinde, Türkiye Barolar Birliğinin kamu kurumu niteliğinde bir meslek kuruluşu olduğu, avukatların da yargının kurucu unsurları içerinde yer alan, soruşturulmaları özel usule tâbi, kendilerine karşı işlenen suçlar hakkında hakimlere karşı işlenmiş gibi uygulama yapılan ve kamu hizmeti gören kişiler olduğu anlaşılmaktadır. Uygulamada kabul edilen görüş de bu yöndedir.
 
@@ -158,6 +178,8 @@ Konya 3. Ağır Ceza Mahkemesi'nin 13.05.2013 tarihli ve 212-234 sayılı mahkû
 
 ## Yargıtay CGK 2008/56 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16687000)
+
 …
 
 ” gerektiğinden yerel mahkeme yasal zorunluluğa uyarak barodan müdafii tayinini istemiş, yetkili baro da sanığa usule uygun şekilde müdafii tayin etmiş, müdafi de duruşmaya katılarak sanık lehine taleplerde bulunmuştur.
@@ -169,6 +191,8 @@ Konya 3. Ağır Ceza Mahkemesi'nin 13.05.2013 tarihli ve 212-234 sayılı mahkû
 Yargıtay 9. Ceza Dairesinin 03.12.2007 gün ve 1080-8874 sayılı bozma kararının KALDIRILMASINA …
 
 ## Yargıtay CGK 2005/32 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16379500)
 
 …
 
@@ -200,6 +224,8 @@ Değerlendirme ve gerekçe bölümünde açıklanan nedenlerle sanığın ve kat
 
 ## Yargıtay 5. CD 2026/290 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204544300)
+
 1136 sayılı Kanun'un 62. maddesi "Bu Kanun ve diğer kanunlar gereğince avukat sıfatı ile veya Türkiye Barolar Birliğinin yahut baroların organlarında görevli olarak kendisine verilmiş bulunan görev ve yetkiyi kötüye kullanan avukat Türk Ceza Kanunu'nun 257. maddesi hükümlerine göre cezalandırılır." hükmünü içermekte olup müvekkilinin rızası hilafına hareket ettiğine dair iddia bulunmayan sanığın üzerine atılı suçun yasal unsurları oluşmadığından beraatine karar verilmesi gerektiğinin gözetilmemesi, …
 
 …
@@ -207,6 +233,8 @@ Değerlendirme ve gerekçe bölümünde açıklanan nedenlerle sanığın ve kat
 Değerlendirme ve gerekçe bölümünde açıklanan nedenlerle sanığın temyiz istemi yerinde görüldüğünden hükmün, 5271 sayılı Kanun'un 302/2 ve 307/5. maddeleri gereği, Tebliğname’ye uygun olarak, oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 5. CD 2026/71 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204303100)
 
 İddianame yerine geçen son soruşturmanın açılması kararı ile .... Barosuna kayıtlı avukat olan sanık hakkında, müvekkiline miras yolu ile intikal eden taşınmazla ilgili olarak ortaklığın giderilmesi davası açmadığı şeklindeki eylemi yönünden icrai davranışla görevi kötüye kullanma suçundan, Antalya Cumhuriyet Başsavcılığının 2020/32552 sayılı dosyası kapsamında hakkında soruşturma yürütülen eşi ... ile işbirliği içerisinde hareket ederek, katılanın hissedarı olduğu taşınmazların satışını gerçekleştirip bedeli üzerinden payına düşen meblağın tahsilini sağlamaya yönelik olduğundan bahisle yanılttığı katılana, 12.09.2017 tanzim, 29.09.2017 ödeme tarihli ve 850.000,00 Türk lirası bedelli senet imzalatıp belirtilen senede istinaden işlemiş faizi ile birlikte 850.628,77 Türk lirası alacağın tahsili amacıyla Antalya 12. İcra Müdürlüğünün 2017/11135 sayılı dosyası üzerinden hakkında muvazaalı icra takibi yürüttüğü, katılanın zararına olmak üzere haksız kazanç sağladığı şeklindeki eylemi yönünden ise nitelikli dolandırıcılık suçundan açılan kamu davalarında;
 İlk Derece Mahkemesince sanığın, katılana miras yolu ile intikal eden taşınmazla ilgili olarak ortaklığın giderilmesi davası açmadığı şeklinde eylemi ile ilgili değerlendirme yapılmayıp, nitelikli dolandırıcılık isnadıyla açılan davada, alacağın tahsili amacıyla muvazaalı icra takibi yürüttüğü, katılanın zararına olmak üzere haksız kazanç sağladığı şeklindeki eylemi ile ilgili olarak tek hüküm kurulması gerekirken vasfın bölünemeyeceği ilkesine aykırı olarak hem nitelikli dolandırıcılık suçunu oluşturduğu gerekçesi ile beraatine hem de aynı eylemden dolayı icrai davranışla görevi kötüye kullanma suçundan mahkumiyetine karar verilerek hükümde çelişkiye neden olunmasına rağmen ilk derece hükmünün kaldırılması yerine istinaf başvurusunun esastan reddine karar verilmesi,
@@ -219,11 +247,15 @@ Değerlendirme ve gerekçe bölümünde açıklanan nedenlerle sanık müdafiini
 
 ## Yargıtay 3. CD 2025/19127 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177176000)
+
 Sanıkların yargılandıkları dava dosyasında, silahlı terör örgütüne üye olmamakla birlikte örgüte bilerek ve isteyerek yardım etme suçundan beraat kararı, kamu görevlisinin zincirleme şekilde resmi belgede sahtecilik ve zincirleme şekilde görevi kötüye kullanma suçlarından ise düşme kararı verildiği, aynı davaya ilişkin olarak sanık müdafii tarafından sunulan avukatlık hizmetinin bölünmesi mümkün olmadığından sanıkların beraat ettiği suç açısından ayrıca vekalet ücretine hükmedilmemesinde isabetsizlik bulunmadığı nazara alındığında;
 
 Yapılan yargılama sonunda mahkemenin vekalet ücretine yönelik kabul ve takdirinde bir isabetsizlik bulunmadığından sanıklar müdafiilerinin vekalet ücretine ilişkin yerinde görülmeyen temyiz itirazlarının reddiyle hükmün ONANMASINA …
 
 ## Yargıtay 11. CD 2025/12139 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183771600)
 
 15.07.2020 tarihli ve 31186 sayılı Resmî Gazete’de yayımlanarak aynı tarihte yürürlüğe giren 7249 sayılı Kanun'un 10 uncu maddesi ile 1136 sayılı Avukatlık Kanunu’nun 59 uncu maddesine eklenen beşinci fıkra ile avukatların görevlerinden doğan veya görev sırasında işledikleri suçlar nedeniyle verilen bölge adliye mahkemesi ceza dairelerinin kararları hakkında 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 286 ncı maddesinin ikinci fıkrasının uygulanmayacağı şeklindeki düzenleme karşısında, sanık ... hakkında ilk derece mahkemesince "Serbest meslek sahibi kişiler tarafından, mesleklerinden dolayı kendilerine duyulan güvenin kötüye kullanılması suretiyle dolandırıcılık, görevi kötüye kullanma ve kamu görevlisinin resmi belgede sahteciliği suçlarından verilen beraat kararlarına yönelik istinaf başvurusu üzerine Bölge Adliye Mahkemesince esastan ret kararı verilmiş olup, bu karara yönelik katılan şirket vekillerince temyize tabi olduğu gerekçesi ile temyiz talebinde bulunulmuş ise de; avukat olarak görev yapan sanık ...'ın, katılan şirket yetkilisinin talebi ile özel vekaletname verildiği, bu vekaletname ile verilen yetkilerin sanığın avukat sıfatıyla yaptığı herhangi bir
 işlemin bulunmadığı, isnat edilen eylemin avukatlık görevinden kaynaklanmadığı gibi bu görevin ifası sırasında da gerçekleşmediği, bu suretle hükmün yukarıda belirtilen düzenlemeler kapsamında temyiz kanun yoluna tabi olmadığı kabul edilerek yapılan incelemede;

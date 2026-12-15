@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 1989/2697 E., 1992/209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18153000)
+
 Uyuşmazlığa konu … ve …da su ürünlerinin geliştirilmesi, bilimsel araştırma yapılması, ürütemin arttırılması hususlarında … Üniversitesi Su Ürünleri Yüksek Okulunun yararlı olacağı kuşkusuzdur. Ancak bu yerin mevzuatta öngörülmemiş bir biçimde üniversiteye tahsis edilmesi hukuken mümkün bulunmamaktadır.
 
 Bu itibarla, dava konusu uyuşmazlığın, 1380 sayılı Yasanın çerçevesi içinde kamu yararının ve istihsal bölgesinde yerleşik kooperatiflerin hakları da gözetilerek çözümlenmesi gerektiğinden, …
@@ -38,6 +40,8 @@ Açıklanan gerekçeyle, ... İdare Mahkemesinin davanın reddine ilişkin karar
 
 ## Danıştay 8. D. 1986/486 E., 1987/297 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18088700)
+
 Toptancı Halinde 1/2 hissesi davacıya ayrılan dükkanın tahsis kararının iptaline ilişkin Belediye Encümeni kararının iptali istemiyle açılan davayı; 80 sayılı Haller Kanununun 2.maddesinde; Halde toptan satışların kooperatif ve kooperatif birlikleri, üreticiler ve komisyoncular tarafından yapılabileceği kuralı getirildiğinden, halde dükkan …
 
 …
@@ -45,6 +49,8 @@ Toptancı Halinde 1/2 hissesi davacıya ayrılan dükkanın tahsis kararının i
 İdare Mahkemesince verilen kararın dayandığı gerekçe usul ve yasaya uygun olup, bozulmasını gerektiren başka bir neden de bulunmadığından; temyiz isteminin reddi ile anılan kararın onanmasına usulde oyçokluğuyla …
 
 ## Yargıtay HGK 2025/241 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145675600)
 
 Davacı ... Belediyesi (Belediye) vekili; Antalya Merkez ...
 
@@ -64,6 +70,8 @@ Ayrıca; çekişmeli taşınmazın geldilerinden 1530 ada 2 sayılı imar parsel
 
 ## Yargıtay HGK 2023/1045 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976255100)
+
 Davalı vekili cevap dilekçesinde; davacının kendi belirlediği kesin maliyet bedeli alacağının müvekkili tarafından ödenip kat mülkiyeti tapusu alınmasına rağmen 21.04.2019 tarihli genel kurul kararını dayanak göstererek yeniden kesin maliyet bedeli istemesinin haksız ve hukuka aykırı olduğunu, kooperatife olan borcunu ödeyerek 2011 yılında kat mülkiyeti tapusunu alan müvekkilinin kooperatifle ilişiğinin kesildiğini, zira müvekkilinin 2011 yılında tapuyu almasından sonra kooperatif tarafından yapılan genel kurul toplantıları ile hazirun listesinde adının bulunmadığını ve genel kurula da davet edilmediğini, davacı tarafından 21.03.2011 tarihinde daire kesin maliyetlerinin tespit edildiğine dair evrakın, 02.06.2011 tarihinde de taahhütname ve ilişik kesme belgesinin müvekkiline verildiğini, anılan belgelerden de anlaşılacağı üzere müvekkilinin belirlenen kooperatif kesin maliyet bedelini ödemesi sonucu tarafların birbirini ibra ettiğini, yapı kooperatifleri ana sözleşmesinin ortakların şahsi sorumlulukları başlıklı 20 nci maddesinde her ortağın kooperatifin borçlarına karşı taahhüt ettiği pay tutarı kadar sorumlu olduğu ve kooperatiften ilişkisi kesilen ortağın sorumluluğunun
 ayrıldığı tarihten itibaren iki yıl devam edeceğinin düzenlendiği, kooperatifle 2011 yılında ilişkisi kesilen müvekkiline bu kadar yıl sonra yeniden borç çıkarılmasının hukuka aykırı olduğunu ve davacının talebinin zamanaşımına uğradığını, davacı kooperatifin eşitlik ilkesine aykırı davrandığını belirterek davanın usulden, aksi hâlde esastan reddini savunmuştur.
 
@@ -81,6 +89,8 @@ Anılan ana sözleşme değişikliği doğrultusunda kooperatifin 21.04.2019 tar
 Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Kanun’un 371 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2023/848 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966718100)
 
 Davacı vekili; müvekkili ve davalının S.S. ... Küçük Sanayi Sitesi Yapı Kooperatifinin üyesi olduklarını, 14.04.1991 tarihinde gerçekleşen kura çekimi sonucunda müvekkiline ...
 
@@ -100,6 +110,8 @@ Davalı vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda
 
 ## Yargıtay HGK 2021/1701 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737182800)
+
 Davacı vekili dava dilekçesinde; müvekkilinin, dava dışı S.S. Ergin Konut Yapı Kooperatifinin üyesi iken, hakkında ihraç kararı olmadığı hâlde, kooperatife üye değilmiş gibi yıllık olağan genel kurula davet edilmediğini, sonradan müvekkilinin haberi olmadan kura çekimi yapıldığını, bu kura çekimine dâhil edilmeyen müvekkiline tahsis edilen bir daire de bulunmadığını, davalının daha önceki kooperatif üyesi ...’den yasal olmayan yollarla üyeliğini devralarak kooperatife üye olduğunu, müvekkilinin davalı ile dava dışı Hanifi ve kooperatif aleyhine Konya 1.
 
 …
@@ -115,6 +127,8 @@ Nitekim Kooperatifler Kanunu’nun 81. maddesinin ikinci fıkrasında; konut yap
 Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı, 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2017/963 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/348652400)
 
 Davalı TOKİ, diğer davalı şirket ile aralarında davaya konu taşınmaza komşu parselde anahtar teslimi inşaat yapılması için eser sözleşmesi imzaladıklarını, inşaat nedeniyle doğacak tüm sorumluluğun davalı şirkete ait olduğunu, davaya konu taşınmaza hafriyat dökümü ile ilgili diğer davalı ile Köy Muhtarlığı arasında yapılan anlaşmadan dolayı kendisine sorumluluk yüklenemeyeceğini ileri sürerek öncelikle husumet olmadığı takdirde esastan davanın reddini dilemiştir.
 
@@ -137,6 +151,8 @@ Somut olayda davacı dava konusu 381 parsel sayılı taşınmazı 29.12.1998 tar
 SONUÇ: Davacı vekilinin temyiz itirazlarının reddi ile yukarıda açıklanan nedenlerle direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2011/422 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77072400)
 
 Davalı vekili, davacının 04.10.2000 tarihli noterde düzenlenmiş devir sözleşmesiyle ortaklık ve hat hakkını ... adlı kişiye devrettiğini, devrin de ortaklıktan çıkarma nedeni olduğunu savunarak, davanın reddini istemiştir.
 
@@ -192,6 +208,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/4329 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199328700)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalı kooperatif üyesi olduğunu, Kayseri İli, ... İlçesi, ... Mahallesi, 3043 ada, 1 parsel, 4. kat, ... numaralı bağımsız bölümün müvekkili adına tescil edildiğini, müvekkile teslim edilen taşınmazın Kayseri 4.
 
 …
@@ -208,6 +226,8 @@ Davacıya tahsis edilen Kayseri İli, ... İlçesi, ... Mahallesi, 3043 ada, 1 p
 
 ## Yargıtay 6. HD 2025/3913 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193789300)
+
 Davacı dava dilekçesinde; davalı kooperatif ortağı olduğunu, kooperatife 12 yıl aidat ödediğini, Ankara İli, ... İlçesi, ... Mah., 45834 ada, 2-3 parselde bulunan 7 numaralı taşınmazın kura sonucunda kendisine isabet ettiğini, ancak davalı kooperatifin dava konusu taşınmazı bir başka kişiye devir ve tescil ettiğini ileri sürerek, dava konusu taşınmazın adına tescil edilmesini talep etmiş, davacı vekili 18.02.2019 tarihli ıslah dilekçe ile dava dilekçesini tamamen ıslah ettiğini, dava konusu taleplerinin tapu iptali ve tescili terditli olarak tazminat talebi olduğunu ve dava değerini 130.000,00 TL'ye artırarak harcı ikmal etmiştir.
 
 …
@@ -223,6 +243,8 @@ Her ne kadar Bölge Adliye Mahkemesince davacının üyesi olduğu davalı...Koo
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/3656 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181785700)
 
 Davacı vekili dava dilekçesinde; taraflar arasında düzenlenen özel mukavele ile D blok 18 nolu bağımsız bölümün müvekkiline satıldığını ve kooperatife üye kaydedildiğini, taşınmazın bedeli ödenmiş ve aynı durumda olan kişilere daire tapuları verilmiş olmasına rağmen, müvekkiline dairesinin tapusunun verilmediğini, dairenin diğer davalı şirkete devredildiğini ileri sürerek, müvekkilinin davalı kooperatifin üyesi olduğunun tespitine, davalı şirket adına olan tapu kaydının iptali ile taşınmazın müvekkili adına tesciline, bu talebin kabul edilmemesi halinde fazlaya ilişkin hakları saklı kalmak kaydıyla, 90.000,00 TL tazminatın davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -241,6 +263,8 @@ Somut olayda, davacının kooperatif üyeliğinin devam ettiği tespit edildikte
 Temyiz olunan Bölge Adliye Mahkemesi kararının HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2025/1184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144235800)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalı kooperatifin önceki ortağı ’dan ortaklığı devralmak suretiyle kooperatif üyesi olduğunu, yönetim kurulu tarafından davacıya numaralı konutun tahsis edildiğini, yasa gereği anasözleşme intibakını yaptırmayan kooperatifin tasfiyesine karar verildiğini, tasfiye memurlarının müvekkilinin ortaklığı konusunda muaraza çıkararak, adına tahsisli konutun tapusunu diğer davalı ... adına devrettiklerini ileri sürerek, davalı ... adına tescilli, 3 numaralı taşınmazın tapu kaydının iptali ile davacı adına tesciline karar verilmesini talep etmiştir.
 
@@ -261,6 +285,8 @@ Yargıtay bozma ilamında belirtilen, davacının davalı kooperatif üyesi 'dan
 İstanbul Anadolu 19. Asliye Hukuk Mahkemesince verilen karar usul ve yasaya aykırı olduğundan kararın BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/4841 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112658600)
 
 Davacı vekili; müvekkili kooperatifçe inşaatı devam eden kat irtifaklı bağımsız bölümlerin ferdileşmesi yapılarak tapuda bir kısım ortaklara devredildiğini, bu bağımsız bölümlerden 13 tanesinin ... adına kat irtifakı kurulduğunu, davalının B Bloktaki 29, 40, 52, 69, 71 ve 73 no’lu bağımsız bölümler yönünden devren ortak olarak kabul edildiğini ancak davalının taahhüt ettiği sermaye payını ödemediği gibi, genel giderler, alt yapı giderleri vs ortak giderleri ödememek için kooperatiften istifa ettiğini, kooperatif ortaklığı nedeniyle adına tahsis ve tescil edilen konutların ferdi tapularını da kooperatife iade etmediğini, müvekkili kooperatifin ödemiş olduğu aidatları davalıya iade etmeye hazır olduğunu ileri sürerek, davalının ödemiş olduğu aidatlardan genel giderler ve diğer giderler düşülmek suretiyle kalan alacaklarının iadesi koşulu davalı adına kayıtlı bağımsız bölümlerin tapu kayıtlarının iptali ile müvekkili adına tesciline karar verilmesini talep etmiştir.
 
@@ -283,6 +309,8 @@ Dava, kooperatif üyeliğinden istifa eden üyeye konut tahsisinin hatalı oldu�
 SONUÇ: Yukarıda açıklanan nedenlerle, Ankara Bölge Adliye Mahkemesi 23. Hukuk Dairesinin ilk derece mahkemesince verilen kararın kaldırılarak yeniden esas hakkında verdiği karar usul ve yasaya aykırı görüldüğünden BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/4708 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1121400900)
 
 Davacı vekili, taraflar arasında daha önce alacak davası olduğunu, davalı kooperatif ile anlaşarak bu alacak davasının kaldırılmasına karşılık müvekkilinin 13.000,00 Türk Lirası daha ek ödeme yapılarak C blok 1 numaralı dairenin en geç 30.10.2009 tarihine kadar müvekkiline teslim edileceğine karar verildiğini, davalının taahhüdü yerine getirmediği takdirde 40.000,00 Türk Lirası ceza-i şart ödemeyi kabul ettiğini, davalının anlaşmayı yerine getirmediğini ileri sürerek, 15.04.2013 tarihli ıslah dilekçesiyle; 58.991,29 Türk Lirası tazminatın dava tarihinden itibaren işleyecek yasal faiziyle tahsiline karar verilmesini talep ve dava etmiştir.
 

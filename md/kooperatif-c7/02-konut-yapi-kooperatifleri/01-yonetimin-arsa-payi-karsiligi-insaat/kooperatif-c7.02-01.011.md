@@ -39,6 +39,8 @@ Davacının İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun HMK'n
 
 ## İstanbul BAM 17. HD 2025/188 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118548000)
+
 14/09/2009 tarihli bilirkişi heyeti raporu ile, D Blokta bulunan 4 ve 5 numaralı dairelerin davalı ... tarafından davalı ...'a satış tarihi olan 21/09/2000 tarihi itibariyle her birinin değerinin 33.000,00 YTL; dava tarihi olan 10/01/2007 tarihi itibariyle her birinin değerinin ise 123.000,00 YTL olduğu tespit edilmiştir.Birleşen Kadıköy 4. Asliye Ticaret Mahkemesinin 2007/52 Esas sayılı dosyasında tapu iptali ve tescil talebine konu daire ... adına kayıtlı D blokta bulunan 8 numaralı bağımsız bölümdür. Dosya kapsamında yer alan resmi senede göre, D Blokta bulunan 8 numaralı dairenin önce ... tarafından 16/10/2003 tarihinde 4.000.000.000 TL bedelle davalı ...'ye; akabinde onun tarafından da aynı tarihte 4.000.000.000 TL bedelle ...'a; onun tarafından da 22/09/2004 tarihinde davalı ...'e 8.000.000.000 TL bedelle satıldığı anlaşılmıştır.
 14/09/2009 tarihli bilirkişi heyeti raporu ile, D Blokta bulunan 8 numaralı dairenin davalı ... tarafından ...'a satış tarihi olan 16/10/2003 tarihi itibariyle değerinin 91.000,00 YTL; bu kişi tarafından davalı ...'e satış tarihi olan 22/09/2004 tarihi itibariyle değerinin 106.000,00 YTL; dava tarihi olan 10/01/2007 tarihi itibariyle değerinin ise 123.000,00 YTL olduğu tespit edilmiştir.Yukarıda açıklandığı üzere o dönem kooperatifin başkanı olan davalı ...'nin sözleşmeye konu taşınmazlar üzerinde kat irtifakı kurulması sırasında tapuda kooperatife tescil edilmesi gereken bağımsız bölümleri kendi adına tescil ettirmesi bu tescilin yolsuz olduğunu göstermektedir. Davalı ...'nin, kooperatifin usulüne uygun şekilde aldığı bir karar olmadan kat karşılığı inşaat sözleşmesine konu daireleri kendi adına tescil ettirerek satmaya hakkı olmadığından yapılan bu işlemler davacı ... bağlamayacaktır. Bu durumda davalı ... adına oluşan tapuyu devralan üçüncü kişilerin sicilin dayanağını oluşturan kayıt ve belgeleri inceleme yükümlülüğü bulunmasa da satın alma işleminde gerekli özeni göstermesi ve tapu kaydının doğruluğu hususunda gerekli araştırmayı yapmış olması zorunludur.
 Somut olayda, dosya kapsamında yer alan resmi senetlere göre, davalılar ..., ... ve ... dava konusu kendi adlarına tescilli daireleri doğrudan davalı ...'den satın almıştır.
@@ -58,6 +60,8 @@ Maddesinin e, g, h maddeleri ile alınan daire bedellerini ödeyenlere kat irtif
 
 ## İstanbul BAM 17. HD 2024/1233 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083365900)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; icra dosyasının tarafları nazara alındığında iş bu dosyaya konu gayrimenkule yönelik (... ada, ... parsel) ihtiyati tedbir isteminin ancak davaya konu taleplere yönelik olarak istenebileceği, iş bu talebin somut yargılamadaki taleplere, dolayısıyla gayrimenkullerin aynına yönelik olmadığı anlaşılmakla HMK 389 ve devamı maddesinin koşulları oluşmadığından bir kısım davacılar vekilinin ihtiyati tedbir istemine yönelik HMK 389 vd. maddelerinde düzenlenen ihtiyati tedbir için aranan yaklaşık ispat olgusunun bu aşamada gerçekleşmediği belirtilerek ihtiyati tedbir talebinin reddine karar verilmiştir.
 
 …
@@ -66,6 +70,8 @@ Maddesinin e, g, h maddeleri ile alınan daire bedellerini ödeyenlere kat irtif
 Anılan hükümlerde de açıkça belirtildiği üzere, ihtiyati tedbir kararı, bir hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde ve talep edenin davanın esası yönünden kendisinin haklılığını yaklaşık olarak ispat etmesi şartıyla uyuşmazlık konusu hakkında uygulanacak geçici bir hukuki korumadır. Dava; davacıların bağımsız bölüm arsa paylarının tapudaki kaydının iptali ile davacılar adına tescili ve taşınmazlar üzerinde bulunan rehinlerin ve hacizlerin kaldırılması davasıdır. Dosya kapsamına göre, davalı ... Bankasının dava konusu taşınmazların üzerinde ipotek tesis eden banka olduğu, diğer davalı ... AŞ nin ise davalı kooperatifin Sarıyer'deki arsası üzerine kat karşılığı inşaat sözleşmesi ile yüklenici sıfatı ile inşaat yapan firma olduğu anlaşılmıştır. Davacılar, kendilerine ait taşınmazların üçüncü şahıslara devir, satış ve temlikinin önlenmesi ve icra-i işlemlere konu edilmemesi için tedbir kararı verilerek Ankara ... Genel İcra Dairesinin ... Esas sayılı dosyasında satışın durdurdurulmasına karar verilmesi talep edilmiştir.
 
 ## İstanbul BAM 45. HD 2024/989 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055266100)
 
 Yüklenici tarafından daha önce Kooperatife 23.399,28 m² yüzölçümünde bağımsız bölüm verilmiştir. Bu miktara yukarıda 4.maddede açıklanan 504,10 m² eklenerek (23.399,28 m² +504,10 m²=) 23.903,38 m² Kooperatife isabet eden 24.176,20 m²'den tenzil edildiğinde (24.176,20 m² - 23.903,38m² =272,82 m²), Yüklenici tarafından Kooperatife 272,82 m²lik daha bağımsız bölüm verilmesi gerektiğinden, Yüklenici toplam yüzölçümleri 272,82 m²'den ibaret ... Blok 20, ... Blok 84 no'lu bağımsız bölümleri Kooperatife vermiştir. Böylece Kooperatif sözleşmedeki paylaşım oranlarına göre kendisine isabet eden bağımsız bölümlerini eksiksiz almış olmaktadır." 7.maddesinde; Yüklenici, Kooperatife isabet eden tüm bağımsız bölümleri ekli teslim tutanağı ile Kooperatife teslim etmiştir.9.maddesinde; Taraflar, yukarıdaki hükümlerin karşılıklı olarak tam, eksiksiz ve süresinde yerine getirilmesi koşuluyla, Sözleşme nedeniyle birbirlerinden her ne nam akında olursa olsun hiçbir hak, alacak ve taleplerinin kalmadığını, birbirlerinin tüm borçların kesin ve geriye dönülemez biçimde ibra ettiklerini kabul ve beyan ederler." hükümleri yer almaktadır. Bu protokol uyarınca, davalı kooperatife ... Blok 20, ...
 Blok 84 no'lu bağımsız bölümler verilmiştir. Yönetim Kurulu ve Genel Kurul Kararları 1-21/10/2013 tarih 160 no.lu yönetim kurulu kararı;"21.10.2013 Tarihinde kooperatif merkezinde toplanan yönetim kurulumuz ...A.Ş ile yapılan kat karşılığı inşaat sözleşmesinde... parselde bulunan arsamizin üzerinde yapılan ... Projesinde tarafımıza düşen %25'lik inşaatın hesaplanması için ... Şti ve ... ile %50 peşin almak üzere 16.000,TL ücret karşılığı sözleşmenin imzalanmasına oybirliğiyle karar verilmiştir." şeklinde karar alındığı,2-30/04/2014 tarih 186 no.lu yönetim kurulu kararı; Şerefiye tespit komisyonu kurulması hakkında Kooperatif dairelerinin şerefiye farklarının belirlenmesi için inşaat mühendisleri ve mimarlardan oluşan teknik bir komisyon kurulmasına hazırlanan şerefiye raporlarının noter tastikli olmasına ve bu komisyonun ... TC nolu Mimar ... ... Te nolu Inşaat Mühendisi ... ...
@@ -78,6 +84,8 @@ AŞ ile yapılan Üsküdar ....Noterliğinin 27.7.2017 tarih ... sayılı Kat ka
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 27. HD 2024/915 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1090503700)
 
 Davalı S.S. ...
 
@@ -103,6 +111,8 @@ KYK’nin yükümlülükleri, “Dubleks Takas Protokolü” isimli belgede ve d
 
 ## Samsun BAM 2. HD 2024/883 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054041800)
+
 Davacı vekili dava dilekçesinde özet ile;müvekkili ile davalı ... arasındaki ilk inşaat yapım sözleşmesine istinaden karşılıklı edimlerin yerine getirildiğini ve hak edişlerin düzenlenerek ödemelerin yapıldığını, akabinde aralarında 29/03/2011 tarihli kat karşılığı inşaat yapım sözleşmesi imzalandığını, taraflar arasındaki ilk sözleşmeye istinaden ... Sitesinde ... blok yapıldığını ve ... ve ... bloklarının da kısmen tamamlandığını, inşaatlar bu durumda iken yeni sözleşmenin yürürlüğe konulduğunu, müvekkilinin sözleşmeye uygun olarak ..... Mahallesi,... ada...nolu parsellerin tapu devirlerini verdiğini, davalı ...
 
 …
@@ -114,6 +124,8 @@ Samsun 2. Asliye Hukuk Mahkemesi'nce; Her ne kadar daha önce verilen görevsizl
 Dosya kapsamındaki isteme yönelik olarak daha önce Asliye Hukuk Mahkemesi tarafından verilen görevsizlik kararının incelemesi sonucunda Samsun Bölge Adliye Mahkemesi 1. Hukuk Dairesi'nin 2019/37 Esas-2019/259 Karar sayılı ilamı ile görevsizlik kararının kaldırılmasına karar verilmiş olup …
 
 ## Kayseri BAM 6. HD 2024/681 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006919300)
 
 Davalı müflis şirket iflas idaresi memurlarına usulüne uygun meşruhatlı davetiye tebliğ edilmiş olmasına rağmen davaya karşı herhangi bir cevap dilekçesi sunmamıştır. Davalı iflas idaresi vekili duruşmaya katılmış ve davanın reddine karar verilmesini talep etmiştir.
 
@@ -132,6 +144,8 @@ Fakat bu husus ayrıca yargılama yapılmasını gerektirmediğinden davacılar�
 
 ## İstanbul BAM 17. HD 2024/273 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011994000)
+
 Dava, kooperatif genel kurul kararının iptali istemine ilişkindir.
 
 …
@@ -146,6 +160,8 @@ Somut olayda, dava konusu iptali talep edilen genel kurul gündeminin 6/a maddes
 Şti. arasında 18/08/2008 tarihinde yapılan protokol ile, otopark inşaatının yapılmaması veya yarıda kalması halinde Birlik uhdesinde tutulan dairelerin paraya çevrilerek satılıp inşaatın tamamlanacağı kararlaştırılmış olup teminat olarak tutulmak üzere 9 A ve 9 B blokta toplam 20 adet daire, numaraları da belirtilerek belirlenmiştir. Ayrıca 20 adet daireden ayrı olarak, 30/06/2012 tarihli genel kurul tutanağından, 3 adet dairenin de, cezai şart olarak tutulan daireler olduğu anlaşılmıştır. İşte somut olayda ise, dava konusu iptali talep edilen genel kurul gündeminin 6/b maddesinde alınan karar ile, söz konusu 23 adet dairenin, yüklenici ... San. Tic. Ltd. Şti.'nin kapalı otopark inşası, arsa peyzajının yapımı ve bina iskanlarının alınmasına ilişkin edimlerini yerine getirmesi karşılığında kendisine devredilmesine karar verilmiş olup esasen bu daireler, kat karşılığı inşaat sözleşmesi ve protokol uyarınca zaten teminat olarak tutulduğundan, belirlenen eksikleri tamamlaması halinde bu dairelerin yükleniciye devrinin yapılacağı da pek tabiidir. Bu nedenle işbu alınan kararın da, ana sözleşme, kanun ve iyi niyet esaslarına aykırı bir yönü bulunmamaktadır.
 
 ## İstanbul BAM 45. HD 2024/135 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008148300)
 
 Dava (asıl ve birleşen dosyada) taraflar arasındaki hizmet sözleşmesinden kaynaklı hizmet bedeli alacağına dayalı başlatılan takibe yapılan itirazın iptali istemine ilişkindir.
 

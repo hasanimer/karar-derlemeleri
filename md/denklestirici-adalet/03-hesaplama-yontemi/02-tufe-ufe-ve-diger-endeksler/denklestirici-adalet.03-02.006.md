@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2006/993 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16485300)
+
 Davacı, davalılarla aralarında düzenlenen gayrimenkul satış vaadi sözleşmesine dayanarak açtığı tescil davasında, 389. parselle ilgili davasının,,bu., parsel açısından sözleşmenin geçersiz olduğundan bahisle mahkemece red edildiğini, bu parselle ilgili ödediği para nedeniyle davalıların sebepsiz zenginleştiğini bildirip, akdin ifasının imkansız olduğunun anlaşıldığı tarihteki, ödediği bedelin ulaştığı değerin tesbitiyle, şimdilik 10.000.000.00 TL tazmi- natın tahsilini istemiştir.
 
 Davalılar, davanın reddini savunmuşlardır.
@@ -56,6 +58,8 @@ Denkleştirici adalet ilkesi uyarınca bedel belirlenirken ödenen paranın çe�
 
 ## Sakarya BAM 7. HD 2025/669 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134471700)
+
 Davalı vekili cevap dilekçesinde özetle; davacının davalı ... Turizm’e ait 2005 model ... plakalı minibüsü ve P plakayı 2013 yılında 80.000,00-TL’ye satın aldığını, işbu sözleşme çerçevesinde 71.000,00-TL'nin peşin ödendiğini, bakiye miktarın da daha sonra davalı ...
 
 …
@@ -72,6 +76,8 @@ O halde mahkemece yapılacak iş, dosyanın önceki bilirkişiye tevdi edilerek 
 
 ## İstanbul BAM 45. HD 2024/208 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008150300)
+
 Dava, kooperatif üyeliğinden kaynaklı üyeliğe isabet eden dairenin tapu iptal tescili, olmadığı takdirde muadil dairenin tescili, o da olmazsa dairenin rayiç bedeline yönelik alacak ve kira kaybından doğan tazminat istemine ilişkindir.
 
 …
@@ -86,6 +92,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı ... vekilinin istinaf başv
 
 ## İstanbul BAM 14. HD 2023/503 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876314400)
+
 16.000 TL / 5840 - 2.739 TL/gün ve kullanılmayan süre 3945 gün olduğundan, kullanılmayan süreye ilişkin bedelin, KDV dahil, 2.739 x 3945 — 10.805.35 TL olduğu, hesaplandığı, söz konusu süre için denkleştirici adalet sistemine (TEFE, Amerikan doları, Cumhuriyet altını,Banka mevduat faizi parametrelerine göre) hesaplama yapılmak istenilmiş ise de 22.03.2022 tarihten geri dönük 2014 yılına kadar olan veriler bilinemediğinden, bu hesaplamanın yapılamadığı, sebepsiz zenginleşmeden doğan borçtan kim ya da kimlerin sorumlu olduğu konusuna gelince; bayilik sözleşmesinin (davalı) bayi ... şirketi tarafından imzalandığı, “Garanti ve Taahhüt Edenler” başlığı altında (diğer davalı) ... ve (dava dışı)...'in imzasının olduğu, 10.06.2009 tarihli temlik edeni ... Gıda Sanayi Ticaret Limited Şirketi ile Temellük edeni ... Tic. A.Ş nin olduğu “Temlik Sözleşmesi” bulunduğu, Temlik sözleşmesinde gayri maddi hak bedeli nedeniyle doğmuş yükümlülüklerin de temellük edene devredildiği, bu kapsamda davalı -bayi (... şirketi) “Garanti ve Taahhüt Edenler” olan ... (davalı) ve ...
 (dava dışı), temellük eden-davalı ... şirketinden hangisi ya da hangilerinin sebepsiz zenginleşmeden doğan borçtan nasıl sorumlu olacakları, yine faturada yer alan “hibe” ibaresinin sebepsiz zenginleşmeden doğan alacağa olan etkisi konusunun borçlar hukuku alanında uzman olan bir bilirkişi tarafından çözümlenmesi gerektiği, bu kapsamda, sebepsiz zenginleşmeden doğan alacağın “denkleştirici adalet ilkesine” göre; enflasyon, tüketici eşya fiyat endeksi, altın ve döviz kurlarındaki artış, maaş artışları gibi ekonomik etkenlerin ortalamaları esas alınarak hesaplanması gerekip gerekmediği konusunun da borçlar hukukunda uzman olan bir bilirkişi tarafından çözümlenmesi gerektiği, davalılar vekilinin; bayilik sözleşmesinin altında imzaları yer alan ... ve ...'in imzalarının gerçek olmadığı, yine Temlik Sözleşmesinde ... şirketinin imzasının olmadığı konusundaki iddiası ile ilgili olarak imza uzmanı bir bilirkişi tarafından inceleme yapılması gerektiği belirtilmiştir.
 
@@ -97,6 +105,8 @@ Davacı vekili, 05.06.2015 tarihli bilirkişi raporuna karşı beyan dilekçesin
 KARAR: Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.a.6. maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 7. HD 2022/2122 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815197000)
 
 Köyünde bulunan, tapuda ... ada ... parsel olarak kayıtlı villa niteliğinde olan ... bağımsız bölüm numaralı taşınmazın müvekkili adına tapuya kayıt ve tesciline, tapu senedinin müvekkile teslimine, tapuya kayıt ve tescili mümkün olmaması durumunda; taşınmaz için davalıya ödenmiş olan bedellerin çeşitli ekonomik etkenlerin, ÜFE-TÜFE artış oranlarının, altın ve döviz kurlarındaki artışların, memur maaş ve işçi ücretlerindeki artışların ve benzeri ekonomik göstergelerin ortalamaları alınmak suretiyle paranın ulaşacağı alım gücünün denkleştirici adalet ilkesi gereğince güncellenmiş değerinin tespiti yönünden uzman bilirkişiden denetime elverişli rapor alınmak suretiyle belirlenecek olan tazminatın(rayiç değerden az olmamak kaydı ile) dava tarihinden başlamak üzere en yüksek avans faizi ile birlikte davalılardan müşterek ve müteselsilen tahsiline karar verilmesini talep etmiştir. Davalı ...
 A.Ş.vekili cevap dilekçesinde; davacı tacir ile davalı ... arasında yapılan taşeronluk sözleşmesi olarak kabul edilse dahi, sadece alt işveren ...’ı bağlamakta olup, müvekkili ... adına yapılmış bir sözleşme bulunmadığı gibi, davacının dayandığı Yargıtay kararları, hiçbir şekilde davacının haksız talebi ile ilgisi bulunmayan, içerik itibariyle de somut olaya uygulanamayacak kararlar olduklarını, Yargıtay 3. Hukuk Dairesi E. 2014/10780 K. 2014/10005 T. 23.6.2014 sayılı isabetli kararında da, benzer nitelikteki her sözleşmenin adi ortaklık sayılamayacağı açık bir şekilde ifade edildiğini, müvekkilinin ile davacı tarafın diğer davalı ... ile aralarındaki sözleşmeye taraf olmadığını, dava konusu ... ile ... arasındaki sözleşmede bulunmadığını, Yargıtay 3.

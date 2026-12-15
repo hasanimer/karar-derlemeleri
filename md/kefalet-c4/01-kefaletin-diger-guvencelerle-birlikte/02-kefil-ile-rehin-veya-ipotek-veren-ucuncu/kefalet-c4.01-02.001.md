@@ -29,6 +29,8 @@ Temyize konu Bölge İdare Mahkemesi kararı ve dayandığı gerekçe hukuk ve u
 
 ## Yargıtay HGK 2023/800 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943375500)
+
 Öte yandan, diğer borçlular ... ve ...’ın alacaklı ile borçlu şirket arasındaki kredi sözleşmesinde müteselsil kefil olarak yer aldıkları, ipotek veren sıfatlarının bulunmadığı ve haklarında aynı alacağa ilişkin olarak şikayete konu kambiyo takibi dışında bir takip başlatılmadığı görülmüş olup bu borçlular yönünden şikayete konu kambiyo senetlerine mahsus haciz yolu ile takip başlatılmasında usulsüzlük bulunmadığı gerekçesi ile şikayetin reddine karar verilmesi gerekirken yazılı gerekçe ile ret kararı verilmesi de doğru bulunmamıştır.
 
 …
@@ -36,6 +38,8 @@ Temyize konu Bölge İdare Mahkemesi kararı ve dayandığı gerekçe hukuk ve u
 A bendinde (§1-10) gösterilen gerekçeyle borçlu ... Bilişim Teknoloji Ürünleri Gıda Teks. Petr. İnş. Sağl. ve Med. Otomotiv İth. İhr. San. Tic. Ltd. Şti. vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen ve yukarıda açıklanan ilave gerekçe ve nedenlerden dolayı 5311 sayılı Kanun ile değişik 2004 sayılı Kanun'un 364 üncü maddesinin ikinci fıkrasının göndermesiyle uygulanması gereken 6100 sayılı Kanun'un 371 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2019/711 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/529807100)
 
 Yerel Mahkemece; iddia edilenin aksine icra takibinde şikâyetçi borçlunun yalnızca gayrimenkul sahibi ipotek veren değil, müteselsil borçlu ve kefil sıfatıyla da borçtan sorumlu tutulduğu, borçluların hepsinin müşterek ilişki içinde olduğu krediden dolayı borcun doğmuş olması sebebiyle tüm borçlular hakkında birlikte takip yapılabileceği, alacaklı banka tarafından İİK'nın 150/ı. maddesi gereğince ihtar koşulunun yerine getirildiği ve icra emri düzenlenebileceği, şikâyetçi borçlu hem müşterek borçlu müteselsil kefil hem de taşınmaz maliki olup alacak miktarının toplam limiti aşmamış olması ve ipotek bedellerinin (limit miktarlarının) ayrıca belirtilmiş olması karşısında limitin aşıldığı şikâyetinin yerinde olmadığı, icra mahkemesinin dar yetkili mahkeme olup inanç sözleşmesine uyulmadığı yönündeki tarafların iddialarının incelenemeyeceği, borçlunun iddialarını İİK'nın 149/a. maddesi gereğince uygulanması gereken aynı Kanun'un 33. maddesinde sayılı belgelerle ispat edilebileceği gerekçesiyle borçlunun takibin iptaline dönük şikâyetinin reddine karar verilmiştir.
 
@@ -50,6 +54,8 @@ Yerel Mahkemece; iddia edilenin aksine icra takibinde şikâyetçi borçlunun ya
 SONUÇ: Şikâyetçi borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2001/197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16652200)
 
 Davalı banka vekili ödenen 500.000.000 TL.nın ilamsız takibe konu edilen kefalet alacağına yönelik olduğunu belirterek davanın reddini istemiştir.
 
@@ -78,6 +84,8 @@ Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile 
 
 ## Yargıtay 12. HD 2023/8314 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997876000)
+
 Diğer taraftan, TMK'nın 884/1 maddesinde düzenlenen ipotekten kurtarma hakkının kullanılması sadece taşınmaz üzerindeki ipoteği sona erdirir; borcu sona erdirmez. Nitekim TMK'nın 884/2 maddesinde, ipotekten kurtarma hakkının kullanılması sonucunda, alacağın borcu ifa eden malike geçeceği açıkça hükme bağlanmıştır. Dolayısıyla, üçüncü kişi ipoteğinde taşınmaz malikinin, TMK'nın 884/1 maddesi uyarınca, borçluyla aynı koşullarda borcu ifa ederek alacaklıyı tatmin etmesi, alacağın sona ermesine değil; alacağın kanun gereği borcu ifa eden taşınmaz malikine geçmesine neden olur. Bu durum, borcu ifa eden taşınmaz maliki ile alacaklı arasında bir halefiyet ilişkisinin doğması sonucunu ortaya çıkarır. Tüm bunlar, TBK'nın 127. maddesinin taşınmaz rehni bakımından da uygulama alanı bulmasına yol açar ve alacaklıya ifada bulunan üçüncü kişinin alacaklının haklarına halef olması sonucunu doğurur. Önemle belirtmek gerekir ki, TMK'nın 884/1 ve TBK'nın 127. maddesindeki bu sonuçların doğabilmesi için, taşınmaz üzerinde ayni hakka sahip olan rehinli taşınmaz malikinin taşınmazla güvence altına alınan borcun kişisel borçlusu olmaması gerekir.
 Bu kapsamda, taşınmazını başkasının borcu için ipoteğe konu edene malik, aynı zamanda aynı borç için kefil olarak borç ilişkisine dahil olursa, ikincil borçlu statüsüne gireceğinden, rehne konu alacağın ipotekli taşınmazın maliki olan kefil tarafından ödenmesi halinde, kefil ve alacaklı arasındaki halefiyet ilişkisi sadece kefilin rücu hakkını düzenleyen yasal düzenlemelere tabi olur.
 
@@ -89,6 +97,8 @@ Somut olayda alacaklı T.C. ... tarafından 31.03.2008 tarihinde borçlu ...'ya 
 SONUÇ: Borçlunun temyiz itirazlarının kısmen kabulü ile Ankara Bölge Adliye Mahkemesi 32. Hukuk Dairesinin 21.12.2022 tarih ve 2022/2420 E. 2022/2233 K. sayılı kararının yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/1. maddeleri uyarınca KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2023/4502 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956286500)
 
 Davacı vekili dava dilekçesinde; davalı şirketin kullandığı krediler için müvekkilinin taşınmazı üzerine ipotek konulduğunu, davalı gerçek kişilerin ise kredinin müşterek ve müteselsil kefilleri olduğunu, kredilerin ödenmediğini öğrenen müvekkilinin bankanın takibinden önce toplam 116.959,81 TL tutarında ödeme yapıp borcu kapattığını, 4721 sayılı Türk Medeni Kanunu'nun (4721 sayılı Kanun) 884 üncü maddesinde borçtan şahsen sorumlu olmayan rehinli taşınmaz malikinin borçluya ait koşullar içinde borcu ödeyerek taşınmaz üzerindeki ipoteğin kaldırılmasını isteyebileceğini, alacağın da borcu ödeyen malike geçeceğini, müvekkilinin bankaya halef haline geldiğini, ödediği tutarın tahsili için davalılar aleyhine başlatılan takibe davalıların itirazının haksız olduğunu ileri sürerek davalıların takibe itirazlarının ayrı ayrı iptallerini, icra inkar tazminatının tahsilini talep ve dava etmiştir.
 
@@ -109,6 +119,8 @@ Rehin veren davacının taşınmazı üzerinde rehin sözleşmesinin kurulduğu 
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/139 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733749800)
 
 Davacı vekili, müvekkilinin davalılardan Pulcu Tarım İlaçları Ltd.
 
@@ -132,6 +144,8 @@ Yapılan yargılama ve saptanan uyuşmazlık bakımından uygulanması gereken h
 
 ## Yargıtay 11. HD 2021/5321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694270000)
+
 Davalı vekili, davacı bankanın aynı alacak nedeniyle ipoteğin paraya çevrilmesi ve genel haciz yolu ile iki ayrı icra takibi başlatmasının kanuna aykırı olduğunu, takipte istenen faiz miktarının fahiş olduğunu savunarak, davanın reddini istemiştir.
 
 İlk Derece Mahkemesince yapılan yargılama, toplanan deliller ve bilirkişi raporuna göre,davalı borçlu, 3. kişi ipoteği olarak ipotek vermeyip kendi kefaletinin teminatı olarak da ipotek verdiğinden, yani hem ipotek borçlusu hem müteselsil kefil olduğundan İİK'nın 45. maddesinin davalı yönünden de uygulanabileceği, ipoteğin paraya çevrilmesi yolu ile yapılan icra takiplerinden sonra davalı borçlu tarafından davacı bankaya 340.000,00 TL ödeme yapıldığı, takip tarihi itibari ile davacı bankanın ipotek tutarını aşan 20.000,00 TL alacağının bulunduğu, ancak banka tarafından karşı çıkılmayan, ipotekli takip dosyasından dava dışı ipotek veren ...hakkında başlatılan takip sonucu ipotekli taşınmazın 85.000,00 TL bedelle satılmış olması nedeniyle takip tarihi itibari ile davacı bankanın alacağının bulunmadığı gerekçesi ile davanın reddine, takibin kötüniyetli olması nedeniyle davalı lehine %20 tazminata karar verilmiştir.
@@ -149,6 +163,8 @@ Bu durumda İİK’nın 45. maddesine göre alacaklı,rehnin paraya çevrilmesi 
 SONUÇ: Yukarda açıklanan nedenlerle, davalının temyiz isteminin kabulü ile Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 19. HD 2019/4923 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/568450500)
 
 Davacılar vekili, davacı ... ... ..Ltd.Şti ile davalı banka arasında imzalanan genel kredi sözleşmesinin teminatı olmak üzere davacı ...’e ait birçok taşınmazın davalı banka lehine ipotek verildiğini ve daha sonra imzalanan genel kredi sözleşmesinin de davacı ... ve davalı ... tarafından kefaleten imzalandığını, davacı şirketin kredi borcunu ödeyememesi üzerine kefil davalı ...'ın kredi borcunu ödeyerek davalı banka tarafından davacılar aleyhine yapılan ipoteğin paraya çevrilmesi yolu ile başlatılan takiplerdeki banka alacağını ve bankanın ipotek haklarını devraldığını, halbuki davalı ...’ın davacı ... gibi aynı kredi sözleşmesinin kefili olduğunu belirterek davalı banka tarafından diğer davalıya yapılan temlikin hukuka aykırı olması nedeniyle iptalini ve yine diğer davalıya devredilen ipotek haklarının iptaline karar verilmesini istemiştir.
 
@@ -172,6 +188,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle, hükmün davalılar yararına BOZULMASI
 
 ## Yargıtay 23. HD 2019/395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/478720400)
+
 Davalı vekili; ipotek hakkının kefaletten önce geldiğini, davacı ile müvekkili arasında rücua ilişkin anlaşma olmadığını belirterek davanın reddini savunmuştur.
 
 Mahkemece iddia, savunma ve tüm dosya kapsamına göre; S.S...Esnaf ve Sanatkarlar Kredi Kooperatifi ortaklarından ...'un kullanmış olduğu 22/12/2010 tarihli 32.000,00 TL.lik kredinin 5.6.7.8 kredi taksitlerini kefili ve aynı zamanda ipotek vereni ... ödediği ve almış olduğu rücu belgesine dayalı olarak diğer kefil olan davalı ...'a karşı ilamsız takip yapmış ise de İİK. 45 /1. maddesi ve TBK.
@@ -188,6 +206,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 19. HD 2018/5280 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/464409600)
+
 Davalılar vekili, davanın bir yıllık hak düşürücü süre içinde açılmadığını, asıl borçlu...'ın çekmiş olduğu 39.500 TL bedelli krediye davalıların kefil olduğunu, bu kredinin 5 taksit, 5 yıl vadeli olduğunu, iki taksidin ödendiğini, diğer taksitlerin gününün gelmediğini, davalıların kefil olmadığı kredilerle birleştirilerek hesap kat ihtarnamesi gönderildiğini, ihtarnameye itiraz edildiğini, davalılar aleyhine rehnin paraya çevrilmesi yoluyla takip başlatıldığını, bu nedenle aynı alacağa ilişkin olarak ilamsız takip yapılamayacağını, kefalet için öngörülen şekil şartlarına uyulmadığını belirterek davanın reddini talep etmiştir.
 
 Mahkemece, yapılan yargılama ve toplanan delillere göre; dava konusu takip dışında borçlularla ilgili ... İcra Müdürlüğü'nün 2014/198 sayılı dosyada ipoteğin paraya çevrilmesi yoluyla icra takibi başlatıldığı, İİK.nın 45.maddesi uyarınca rehinle temin edilmiş bir alacağın borçlusu iflasa tabi şahıslardan olsa bile alacaklının yalnız rehnin paraya çevrilmesi yoluyla takip yapabileceği, ancak rehnin tutarı borcu ödemeye yetmezse alacaklının kalan alacağını iflas ve haciz yoluyla takip edebileceği bu nedenle davalı borçlular hakkında ilamsız takip yapılamayacağı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -198,6 +218,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2017/4276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/372504900)
+
 Mahkemece tüm dosya kapsamına göre; alacağın rehinle temin edilmemiş olması ve talebin İİK 257/1 maddesine uygun olduğu gerekçesiyle talebin kabulüne karar verilmiştir.
 
 …
@@ -207,6 +229,8 @@ Mahkemece tüm dosya kapsamına göre; alacağın rehinle temin edilmemiş olmas
 SONUÇ: Yukarıda açıklanan nedenlerle, ihtiyati hacze itiraz eden vekilinin temyiz itirazlarının kabulü ile kararın ihtiyati hacze itiraz eden yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2017/3508 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392866000)
 
 Davalı vekili, müvekkilinin, dava dışı asıl borçlu ... Temizlik ...Ltd.Şti.'nin kullandığı kredinin müşterek borçlusu – müteselsil kefili olmadığını, kullanılan kredinin teminatı olarak taşınmazını ipotek verdiğini, borçtan şahsi sorumluluğunun olmadığını, ipoteğin paraya çevrilmesi yoluyla başlatılan takipteki borcu ödeyerek, bankadan alacağı temlik aldıklarını savunarak, davanın reddini ve lehlerine tazminat ödenmesini istemiştir.
 
@@ -226,6 +250,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2015/18829 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/171529700)
+
 Yasa koyucu yukarıda açıklanan İİK’nun 45. maddesi ile alacaklının haklarını güvence altına almak istemiş ve ona asıl borçluyu takip etmese ve rehin gibi alacağın sağlam teminatına müracaatta bulunmasa dahi doğrudan kefili takip hakkı vermiştir. Bu durumda kredi sözleşmesine dayanılarak genel haciz yolu ile kefiller hakkında takip yapılmasında bir usulsüzlük bulunmamaktadır. Hukuk Genel Kurulunun 14.10.1972 tarih ve 1972/215-841 sayılı kararı da bu doğrultudadır. Kredi sözleşmesi müteselsil kefili hakkında ipotek veren üçüncü kişi sıfatı ile ipoteğin paraya çevrilmesi yolu ile takip yapılması, aynı zamanda aleyhinde genel haciz yolu ile tahsilde tekerrür olmamak kaydı konularak takip yapılmasına engel değildir. Ancak kredi sözleşmesinin müteselsil kefilleri kendi kefaletlerinin teminatı olarak ipotek vermişler ise haklarında öncelikle İİK.nun 45.maddesinde öngörülen rehnin paraya çevrilmesi yolu ile takip yapılması zorunluluğu vardır (Dairemizin 2009/13472 E. 2009/22005 K. sayılı ve 2010/3174 E., 2010/15516 K. sayılı içtihadı).
 
 …
@@ -233,6 +259,8 @@ Yasa koyucu yukarıda açıklanan İİK’nun 45. maddesi ile alacaklının hakl
 SONUÇ : Borçluların temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda (1) no'lu bentte açıklanan nedenlerle borçlu ... lehine; (2) no’lu bentte açıklanan nedenlerle borçlu ... ve ... lehine İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2014/29101 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85142000)
 
 5520 Sayılı Kanun'un 5/1-f maddesi gereğince; “Bankalara borçları nedeniyle kanunî takibe alınmış veya Tasarruf Mevduatı Sigorta Fonu'na borçlu durumda olan kurumlar ile bunların kefillerinin ve ipotek verenlerin sahip oldukları taşınmazlar, iştirak hisseleri, kurucu senetleri ve intifa senetleri ile rüçhan haklarının, bu borçlara karşılık bankalara veya bu Fona devri …
 
@@ -244,6 +272,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme karar�
 
 ## Yargıtay 8. HD 2014/18649 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/332080200)
+
 İİK'nun 152. maddesinde ise; ipotekli taşınmaz satılıp da tutarı takip olunan alacağa yetmezse, alacaklıya bütün veya geri kalan alacağı için bir belge verilir. Bu rehin açığı belgesi ile borçlu aleyhine takip yapılabilir, rehin açığı belgesi borçtan şahsen (kefil veya müşterek borçlu olarak) sorumlu olmayan ipotek veren aleyhine düzenlenemez ve bu belge ile üçüncü şahıs ipotek veren aleyhine takip yapılamaz.
 
 …
@@ -251,6 +281,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme karar�
 SONUÇ: Şikayetçi vekilinin karar düzelteme isteminin kısmen kabulü ile Dairemiz'in, 15.11.2013 tarih ve 2013/6403 Esas 2013/16778 Karar sayılı onama ilamının kaldırılmasına Mahkeme kararının yukarıda açıklanan nedenlerle 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2014/10347 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98688700)
 
 Mahkemece bilirkişi incelemesi yaptırılmasına ve bilirkişi raporu doğrultusunda takibin devamına karar verilmiştir.
 

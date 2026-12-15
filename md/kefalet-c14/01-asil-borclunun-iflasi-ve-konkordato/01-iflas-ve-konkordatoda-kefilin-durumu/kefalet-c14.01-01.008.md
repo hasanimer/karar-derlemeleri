@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 20. HD 2024/1436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072550000)
+
 Davalı vekili cevap dilekçesinde özetle; kaza tarihinin 06.03.2020 olup davaya konu taleplerin zamanaşımına uğradığını işbu davanın zamanaşımı yönünden reddinin gerektiğini, Karayolları Motorlu Araçlar Zorunlu Mali Mesuliyet Sigortası Ek 6. maddesi gereğince müvekkili şirkete başvuru yapılması esnasında davacı tarafça ibrazı zorunlu olan belgelerin dosyaya ibraz edilmediğini, davayı kabul anlamına gelmemek kaydıyla müvekkili şirketin sorumluluğunun sigortalısının kusuru oranında olduğunu, mahkemece bilirkişi marifeti ile yaptırılacak hasar incelemesinde, aracın tamirinin ekonomik olup olmadığının belirlenmesi, aracın tamirinin ekonomik olmadığının anlaşılması halinde, aracın “trafikten çekilme belgesi” alınarak hurdaya ayrılmasını ve bu belgenin ibrazı şartıyla aracın rayiç değerinden hurda bedelinin mahsup edilerek bulunacak tazminat değerinin ödenmesi gerekeceğini, poliçede sigorta bedellerine KDV dahil olduğuna dair bir ifade bulunmadığını, davacıya ait aracın davaya konu kazadan önceki tüm hasarlarının mahkemece tespitinin gerektiğini, açıklanan nedenlerle; karşı tarafın haksız ve yersiz davasının reddi ile yargılama giderleri ve vekalet ücretinin karşı yan üzerinde bırakılması
 yönünde karar verilmesini talep ve beyan etmiştir.
 
@@ -84,6 +86,8 @@ Asliye Ticaret Mahkemesi'nin 2018/690 Esas sayılı dosyasında davalı hakkınd
 
 ## Ankara BAM 21. HD 2024/1261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087942900)
+
 Mahkemece; talep eden vekilinin dilekçesi ekinde sunduğu dosyaya sunulan ipotek belgelerinin incelenmesinde toplam 12.000.000,00 TL ipotek bedeli bulunduğu, talep edilen alacak miktarı dikkate alındığında alacak miktarının üzerinde rehinle temin edilmiş alacağın olduğu anlaşılmakla, İİK'nun 257. maddesine göre ihtiyati haczin rehinle temin edilmemiş alacaklar için geçerli olduğu da dikkate alınarak, talep edenin ihtiyati haciz talebinin reddine karar verilmiştir.
 
 …
@@ -97,6 +101,8 @@ maddesi uyarınca ancak rehinin tutarı borcu ödemeğe yetmezse alacaklı kalan
 Eskişehir Asliye Ticaret Mahkemesi'nin 13/08/2024 tarih 2024/261 D. İş Esas 2024/261 D. İş Karar sayılı kararının 6100 sayılı HMK'nun 353/(1)-b-2.maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2024/1203 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1102576900)
 
 Davalı vekili cevap dilekçesinde özetle; dava dışı asıl borçlu şirket hakkında konkordato tasdik kararı verildiğini, asıl borçlunun borçlarının yapılandırıldığını, projede belirlenen vadede borcun ödenmesine karar verildiğini, İİK'nun 284. maddesine göre asıl borçluya takip yapılamadığından davacı tarafından müvekkili kefil aleyhine icra takibi yapıldığını, davacının kefil aleyhine icra takibi yapmakta hukuki yararının bulunmadığını bildirerek davanın reddini istemiştir.
 
@@ -114,6 +120,8 @@ Yukarıda açıklandığı üzere davalı icra takibinde borca itiraz ettikten s
 
 ## İstanbul BAM 44. HD 2024/1096 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042238200)
+
 İLK DERECE MAHKEMESİ KARARI: İlk Derece Mahkemesince; "...Huzurdaki davada talebin; aynı icra dosyasına dayalı kambiyo senedine dayalı alacak olarak ifade edildiği, senedin dayanağının 02/05/2007 tarihli finansal kiralama sözleşmesinden kaynaklı 31/10/2008 tarihli ihtarname olduğu belirtilmişse de talep sonucunun kambiyo senetlerine dayandırıldığı 2009, 2010, 2011 vade tarihli senetlere karşı 10/04/2023 tarihinde açılan dava hakkında zamanaşımının dolduğu, ayrıca finansal kiralama sözleşmesinden kaynaklı ihtarname ile başlayan temerrüt tarihinin üzerinden yine TBK 156 gereği 10 yıllık sürenin de geçtiği anlaşılmakla davanın zamanaşımı nedeniyle reddi..." şeklindeki gerekçeleri ile;"Davacının davasının zamanaşımı nedeniyle REDDİNE" şeklinde hüküm kurulmuştur.
 
 …
@@ -124,6 +132,8 @@ Zaman aşımının kesilmesi sebepler TBK 154.maddede düzenlenmiş olup, borçl
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun İstanbul 8. Asliye Ticaret Mahkemesi'nin 08/01/2024 tarih ve 2023/239 E., 2024/8 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2024/742 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040898300)
 
 Dava, İİK 235. maddesi gereğince açılmış olan sıra cetveline itiraz (kayıt kabul) davasıdır. İİK 235. maddede, sıra cetveline itiraz edenlerin, cetvelin ilanından itibaren 15 gün içinde iflasa karar verilen yerdeki ticaret mahkemesine dava açmaya mecbur oldukları, 223’üncü maddenin üçüncü fıkrası hükmünün mahfuz olduğu belirtilmiştir. Maddede düzenlendiği üzere, sıra cetveline itiraz davası açma süresi 15 gündür. Süre, sıra cetvelinin ilanından itibaren başlar. İflas masasına alacak yazdırırken, tebligatı kabulü elverişli adres gösterilerek, Adalet Bakanlığınca çıkarılan tarifede gösterilen yazı ve tebliğ giderlerini avans olarak vermek suretiyle, iflas idaresince alınacak kararların kendisine tebliğ edilmesini istemiş olan alacaklılara, alacaklarının kabul veya ret edildiği ayrıca tebliğ edilir(İİK 223. Madde). Bu alacaklılar için sıra cetveline itiraz davası açma süresi, sıra cetvelinin ilanından itibaren değil, bu tebligatın yapıldığı tarihten itibaren işlemeye başlar. İstanbul Anadolu ...
 İflas Müdürlüğünün 07/09/2018 tarihli cevabı yazısı ve eklerinden, kısmen temlik eden davacı bankanın masraf verdiği, ret kararının 16/08/2018 tarihinde davacıya tebliğ edildiği, davacının 15 günlük hak düşürücü süre içinde, 17/08/2018 tarihinde alacağın masaya kaydı için eldeki davayı açtığı anlaşılmıştır. Mahkemece, davanın kabulü ile 178.261.003,38 TL nakdi alacak ile 9.741.419,46 TL gayrinakdi alacak olmak üzere toplamda 188.002.422,84 TL alacağın iflas masasına kayıt ve kabulüne, davacı bankanın nakdi alacağının temlik alan ... AŞ adına masaya kayıt ve kabulüne karar verilmiştir, Karar yasal süresinde davalı müflis iflas masası vekili tarafından istinaf edilmiştir. İstinaf konusu edilen uyuşmazlık; eksik inceleme ile hüküm kurulup kurulmadığı, davacı bankanın kayıtları esas alınarak düzenlenen raporun hüküm kurmaya elverişli olup olmadığı, teminat mektubu riski yönünden yeterli inceleme yapılmadan kayıt kabul kararı verilip verilmediği, asaleten ve kefaleten sorumlu tutulan miktarın ayrı gösterilmesi gerekip gerekmediği hususlarında toplanmaktadır.
@@ -136,6 +146,8 @@ Dava, İİK 235. maddesi gereğince açılmış olan sıra cetveline itiraz (kay
 yazdırabileceği, kefilin iflas masasının, kefalet alacaklısına ödediği para oranında, kefalet alacaklısının yerine geçeceği, Yargıtay 6. HD'nin 2022/3344 Esas, 2023/4256 Karar sayılı kararı ile onanan Dairemizin 2019/588 Esas sayılı dosyası gözetildiğinde, alacaklının asaleten ve kefaleten alacağının ayrı ayrı kısa kararda gösterilmesine gerek olmadığı anlaşıldığından davalının bu yöndeki istinaf nedenin de reddi gerekmiştir. 4-Yargılama sırasında davacı bankanın nakdi alacaklarını, ... AŞ'ye temlik ettiği, bankanın gayri nakdi kredi alacakları ve ferilerinin ise devir kapsamında olmadığı anlaşılmaktadır. Bu nedenle mahkemece davacı bankanın 178.261.003,38 TL nakdi alacağı ile 9.741.419,46 TL gayrinakdi olmak üzere toplamda 188.002.422,84 TL alacağının iflas masasına kayıt ve kabulüne karar verildikten sonra, davacı bankanın nakdi alacağının temlik alan ... AŞ adına masaya kayıt ve kabulüne karar verilmesi de yerindedir. Açıklanan nedenler ile ilk derece mahkemesi kararında usul veya esas yönünden hukuka aykırılık görülmediğinden, davalı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1 bendi gereğince esastan reddine dair karar verilmesine dair aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 43. HD 2024/547 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1035279300)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "..Dava dışı borçlu ... Tic.
 
@@ -174,6 +186,8 @@ Tüm bu açıklamalar ışığında somut uyuşmazlıkta; alacaklılar toplantı
 -Davacı vekilinin ve müdahil ... A.Ş. vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurularının HMK'nın 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2024/334 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018647500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili Bankanın... Şubesi ile dava dışı ... San. ve Tic.
 

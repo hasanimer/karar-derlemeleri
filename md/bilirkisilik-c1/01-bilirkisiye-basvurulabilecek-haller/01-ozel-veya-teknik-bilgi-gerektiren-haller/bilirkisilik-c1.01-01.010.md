@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2021/3266 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685387100)
+
 Davacı vekili, 4857 sayılı yasa hükümleri uyarınca verilen idari para cezasının tahsili amacıyla icra takibi yaptıklarını, davalının takibe itiraz ettiğini, itirazın haksız olduğunu belirterek itirazın iptaline ve icra inkar tazminatına karar verilmesini istemiş hüküm davacı tarafından temyiz edilmiştir.
 
 Davalı vekili, davanın reddedilmesi gerektiğini savunmuştur.
@@ -36,6 +38,8 @@ SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA ve 4
 
 ## Yargıtay 15. HD 2021/1835 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/658542200)
+
 Davacı vekili, müvekkili şirketin borca batık durumda olduğunu, iyileştirme projesi kapsamında erteleme kararı verilmesi halinde borca batıklıktan çıkabileceğini ileri sürerek, müvekkili şirketin iflasının 1 yıl süre ile ertelenmesini talep ve dava etmiştir.Müdahiller vekilleri, davanın reddini istemişlerdir.İlk Derece Mahkemesince, iddia, savunma, bilirkişi raporları, kayyım raporları ve tüm dosya kapsamına göre; şirket ortaklarının geçen süreye rağmen şirketin öz sermayesini mevcut hali ile tamamlayamadıkları, davacı şirketin öz sermaye oranının -23,6096 olduğu, bu oranın normal şartlar altında %1 in üzerinde olması gerektiği, mevcut duruma göre davacı şirketin varlıkları ile borçların karşılanamadığı projenin ciddi ve uygulanabilir olmadığı gerekçesiyle davacı şirketin iflasına karar verilmiştir. Karara karşı davacı vekili ve Kayyum ...'un istinaf kanun yoluna başvurulması üzerine, ...
 
 …
@@ -44,6 +48,8 @@ Davacı vekili, müvekkili şirketin borca batık durumda olduğunu, iyileştirm
 İflas erteleme davalarında şirketin borca batık olup olmadığının belirlenmesi en önemli koşul olup borca batıklık tespitinde kaydi değerler değil satış sırasında gerçekleşecek rayiç değerler esas alınmalı borca batıklık kesin bir şekilde tespit edilmelidir. Alınan bilirkişi raporu kendi içinde çelişkili olup davacı şirketin borca batıklığının tespitinde tereddüt içermektedir. Bu nedenle hüküm kurmaya elverişli değildir.Öte yandan davacı vekilinin 31.01.2021 tarihli temyize ek beyan dilekçesinde şirketin aktifinin pasifinden 2,22 katı oranında fazla olduğunu beyan ederek; dilekçesine ek olarak bağımsız denetçi raporu ve gayrimenkul değerleme uzmanı raporlarını sunmuştur. Bu durumda mahkemece davacı şirketin son durumu itibariyle rayiç değerlere göre borca batık olup olmadığının tereddüte yer bırakmayacak şekilde belirlenerek oluşacak sonuç çerçevesinde bir karar verilmesi gerekirken, eksik ve hatalı değerlendirmelerle yazılı şekilde hüküm tesisinin doğru olmamıştır.SONUÇ:
 
 ## Yargıtay 15. HD 2021/1540 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/658710800)
 
 Diğer bir istisna da açık maddi hataya düşülmesi halinde de usuli kazanılmş haktan söz edilemez. Somut olayda usuli kazanılmış hakkın bir istisnası bulunmadığından usuli kazanılmış hak dikkate alınarak yargılama yapılması gerekmektedir.Uyuşmazlık konusu olayın incelenmesinde, Dairemizin 31.03.2016 tarih 2016/174 esas, 2016/2053 karar sayılı ilamında aynen “taraflar arasındaki uyuşmazlık, kesin hesap alacağı ile güçlendirme bedelinden kaynaklanmaktadır. Davacı kendi çıkardığı kesin hakedişe göre 651.738,00 TL kesin hesaptan, 362.000,00 TL de güçlendirme bedelinden olmak üzere toplam 1.013.732,00 TL alacaklı olduğunu ileri sürmüş ve dava dilekçesinde talebini bu şekilde sınırlandırmıştır. Davalı idare tarafından hazırlanan kesin hesap sonucuna göre ise yüklenicinin kesin hesaptan 336.541,00 TL, güçlendirmeden ise 228.976,00 TL alacaklı olduğu kabul edilmektedir. Mahkemece alınan 21.01.2014 tarihli bilirkişi raporunda davacının dava dilekçesinde sınırlandırdığı alacak tutarının da üzerine çıkılarak yüklenicinin kesin hesaptan alacağı 966.541,00 TL güçlendirme işinden dolayı alacağı ise 362.452,00 TL bulunmuştur.
 Bu rapor hükme esas alınmış ise de rapor içeriğinin kesin hesap niteliğinde olmadığı anlaşılmaktadır. İşin devamı sırasında altı adet hakediş tanzim edilerek yükleniciye ödeme yapılmış, yedi nolu hak ediş bedeli ise ödenmemiştir. İşin kesin hesabının çıkarılması için yapılan tüm işin bedeli belirlenmeli, bu tutardan yükleniciye hak edişlerle yapılan ödemeler mahsup edilerek sonuca gidilmelidir.
@@ -60,6 +66,8 @@ tarih olan 08.09.2008 tarihinden itibaren alınmış ise de, bu işlemler hükü
 
 ## Yargıtay 12. CD 2021/1149 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/650362200)
+
 Dairemizin 17/11/2016 tarih, 2015/4122 E, 2016/12817 K nolu bozma ilamının, 2-a nolu bendinde; “... olay yerinde keşif yapılması, soruşturma aşamasında tespit edilen proje dışı uygulamalar yerinde görülerek, niteliklerinin (basit - esaslı), tescilli kültür varlığında zarar oluşumuna sebebiyet verilip verilmediğinin, varlığın özgün yapısını kaybedip kaybetmediğinin, tescilli binanın mevcut halinin, onaylı projeye uygun olup olmadığının tereddütsüz şekilde belirlenmesi, böylece, suçun unsurları bütünüyle ortaya konulduktan sonra ulaşılacak kanaate göre sanığın hukuki durumunun takdir ve tayini gerektiği ” hususlarının belirtildiği, mahkemece bozma ilamına uyularak mahallinde keşif icra edildiği, 29/05/2018 tarihli bilirkişi heyeti raporunun incelenmesinde, dava konusu binanın, banyo çatı kısmının ruhsata esas projeye uygun hale getirildiğinin belirtildiği ve mahkemece de bilirkişi raporu hükme esas alınmak suretiyle sanığın beraatine karar verildiği anlaşılmakla;
 
 Dairemizin yukarıda izah edilen önceki bozma ilamında, soruşturma aşamasında tespit edilen projeye aykırı tüm uygulamaları kapsar ve yine bozma ilamında belirtilen tüm hususları irdeler biçimde bilirkişi raporu aldırılarak sanığın hukuki durumunun takdir ve tayini gerektiği belirtilmesine rağmen, bozma sonrası alınan bilirkişi raporunda irdelenen tek eylemin dava konusu yapının banyo çatı kısmı olduğu, CMK’nın 63/1. maddesi gereğince; çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hallerde bilirkişinin oy ve görüşünün alınmasına karar verilebileceği, ancak, mahkemenin, bilirkişi raporunun içeriğini, dosya kapsamına uygun hazırlanıp hazırlanmadığını denetleme yükümlülüğü bulunduğunun açık olduğu gözetilmeksizin, mahkemece, dava konusu eylemlerin yalnızca birine ilişkin olarak, bozma ilamı gereklerini karşılamayan eksik ve yetersiz bilirkişi raporu hükme esas alınmak suretiyle, yazılı şekilde hüküm tesisi, …
@@ -67,6 +75,8 @@ Dairemizin yukarıda izah edilen önceki bozma ilamında, soruşturma aşamasın
 Kanuna aykırı olup, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden, 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince hükmün isteme aykırı olarak BOZULMASINA …
 
 ## Yargıtay 8. CD 2020/12289 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/597151400)
 
 Bilirkişinin, incelemeye konu işi gerektiği gibi incelenmeksizin yada incelemesine karşın elde ettiği bilgi ve bulguları olduğu gibi değil de farklı oran, miktar ve nitelikte göstererek gerçeğe aykırı görüş açıklaması halinde de suç oluşacaktır.
 
@@ -77,6 +87,8 @@ Bilirkişinin, incelemeye konu işi gerektiği gibi incelenmeksizin yada incelem
 Yasaya aykırı, katılan ve vekilinin, temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 4. HD 2020/4643 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/654237600)
 
 Dava, trafik kazası nedeniyle araçta meydana gelen hasar bedelinin tazmini istemine ilişkindir.
 
@@ -98,6 +110,8 @@ SONUÇ: Temyiz edilen kararın, yukarıda gösterilen nedenlerle BOZULMASINA …
 
 ## Yargıtay 4. HD 2020/4597 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/654276200)
+
 Dava, itirazın iptali istemine ilişkindir.
 
 …
@@ -118,6 +132,8 @@ SONUÇ: Temyiz edilen kararın yukarıda (2) numaralı bentte açıklanan nedenl
 
 ## Yargıtay 22. HD 2020/4269 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586653700)
+
 Davacı vekili, müvekkilinin davalı yanında şirket avukatı olarak 26/01/2006-08/08/2014 tarihleri arasında çalıştığını, davacının iş sözleşmesinin işverence haklı neden olmaksızın feshedildiğini, davacının sadece sendikaya üye olduğunu, sendikaya üye olmanın Anayasal bir hak olduğunu, hiç kimsenin sendikaya üye olmaya ve üyelikten ayrılmaya zorlanamayacağını, davacının koşulları taşıması sebebiyle sendika üyesi olduğunu, kapsam dışı personel listesinde şirket avukatının bulunmadığını belirterek kıdem ve ihbar tazminatı, sendikal tazminat ile toplu iş sözleşmesinden kaynaklanan kıdem primi, giyim ödentisi ve yakacak yardımı alacaklarının tahsilini talep etmiştir.
 
 …
@@ -136,6 +152,8 @@ SONUÇ :Temyiz olunan hükmün yukarıda açıklanan sebeplerden BOZULMASINA …
 
 ## Yargıtay 3. HD 2020/3070 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/605159900)
+
 Davacı; davalı tarafından, kendisi hakkında, 2009 yılı eczane protokolünün 6.3.19 maddesinin 2012 yılı protokolündeki karşılığı olan 5.3.10 maddesinde yeralan ”eczacı ya da eczane çalışanlarınca kurumu zarara uğratmak amacı ile kasıtlı olarak kuruma sahte ilaç küpürü, sahte karekod, sahte reçete veya sahte rapor fatura edildiğinin tespiti halinde reçete bedelinin 10 katı tutarında cezai şart uygulanarak eczacı uyarılır.
 
 …
@@ -153,6 +171,8 @@ O halde mahkemece; uyuşmazlığın çözümünün hukuk dışında, özel ve te
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün HUMK.nun 428. maddesi gereğince davalı yararına BOZULMASINA …
 
 ## Yargıtay 22. HD 2020/2222 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/691167000)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin davalıya ait işyerinde 01.01.2010-27.05.2013 tarihleri arasında kapıcı olarak çalıştığını, taraflar arasında akdedilen belirsiz süreli iş akdinin davalı işveren tarafından haksız olarak feshedildiğini ve davalı işyerinde fazla mesai yaparak ve hafta tatillerinde de çalışarak görev yaptığını, ancak, yasal alacaklarının ödenmediğini ileri sürerek kıdem tazminatı, ihbar tazminatı, fazla mesai alacağı, ulusal bayram ve genel tatil ücreti alacağı, hafta tatili alacağı, yıllık izin ücreti alacağı ve asgari geçim indirimi alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -174,6 +194,8 @@ SONUÇ:Temyiz olunan kararın, yukarıda yazılı sebeplerden dolayı BOZULMASIN
 
 ## Yargıtay 11. HD 2020/2186 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/587546400)
+
 Davacı vekili, davacının 08/04/2004 tarihli fatura ile şirkete ait gemiyi davalı şirkete devrettiğini, aralarındaki 29.03.2004 tarihli sözleşme uyarınca 2004 ve 2005 yıllarına ait tekne gelirinin %25 hissesinin davacıya ödenmesi gerektiğini ileri sürerek, şimdilik 50.000,00 TL alacağın davalılardan müştereken ve müteselsilen en yüksek faiz oranı ile tahsiline karar verilmesini istemiştir.
 
 Davalılar vekili, geminin davalı şirkete satıldığını, bedelinin ödendiğini, adi yazılı sözleşmenin geçersiz hale geldiğini, sözleşme içeriğinden %25 kâr payı ödeneceği anlamı çıkmadığını savunarak davanın reddine karar verilmesini istemişlerdir.
@@ -188,6 +210,8 @@ Bu durumda mahkemece, davaya konu teknenin dava konusu yıllarda elde edebilece�
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı ... vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davacı vekili ile davalı ... vekilinin temyiz itirazlarının kabulüyle kararın taraflar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2020/1956 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579561200)
 
 Davacı; vasiyetnamenin mal kaçırma amacıyla ile yapıldığını, murisin vasiyetnamenin düzenlemesi sırasında düzenlenirken hastalığından dolayı aldığı ilaçların uyuşturucu etkisinin altında olduğunu, dolayısıyla tasarruf ehliyetinin olmadığını bu durumun hastaneden istenecek evraklarla ispatlanacağını, davalının murisi vasiyetname düzenlenmeye zorladığını, vasiyetnamenin yanılma, aldatma ve korkutma sonucu yapıldığını belirterek vasiyetnamenin iptalini, mümkün değilse saklı pay mirasçısı olan davacı lehine tenkisini talep etmiştir.
 
@@ -206,6 +230,8 @@ Bunun yanında her ne kadar, HMK' nın 282. maddesi uyarınca bilirkişilerin "r
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle 6100 sayılı HMK'nın 373/1. maddesi uyarınca temyiz olunan Bölge Adliye Mahkemesi kararının KALDIRILMASINA …
 
 ## Yargıtay 23. HD 2020/731 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/575082000)
 
 Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; davacı şirketin borca batık olduğunu ve borçları karşılama oranının %79 olduğunu, iyileştirme projesinin uygulanması ve alacakların süresinde tahsil edilmesi halinde borca batıklıktan kurtulabileceği gerekçesi ile davanın kabulüne karar verilmiştir.
 

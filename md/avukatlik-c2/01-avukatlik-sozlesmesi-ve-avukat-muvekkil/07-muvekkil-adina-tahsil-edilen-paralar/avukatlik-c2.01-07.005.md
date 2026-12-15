@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2011/1298 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/754667600)
+
 Davacı, davalıyı 27.01.2005 tarihli vekaletname ile avukat olarak temsil ettiğini,davalının kendisi haksız ve sebebsiz olarak azlettiğini,azil nedeniyle takip etmiş olduğu ... 14. İcra Müd.
 
 …
@@ -40,6 +42,8 @@ Davalı tarafından vekaletnamenin düzenlendiği 27.01.2005 tarihinde avans ola
 SONUÇ: Yukarıda açıklanan 1. Bent gereğince temyiz olunan kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2009/5950 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16818000)
 
 Davacı şirket, davalı avukatın şirketin vekili sıfatıyla üçüncü kişiden olan ipotek alacaklarının tahsili için İstanbul Dokuzuncu İcra Müdürlüğü'nün 1996/7243 E. sayılı takip dosyası üzerinden takip başlattığını, icra dosyasına üçüncü kişi tarafından çeşitli tarihlerde olmak üzere toplam 17.000,00 Dolar karşılığının yatırılmış olmasına ve bu paraların davalı tarafından da çekilmiş olmasına rağmen, şirkete ödenmediğini, ödenmeyen bedelin tahsili için başlatmış oldukları icra takibine de itiraz edildiğini ileri sürerek, itirazın iptaline, %40 inkar tazminatının ödetilmesine karar verilmesini istemiştir.
 
@@ -60,6 +64,8 @@ S o n u ç: 1. bent gereğince davalının temyiz itirazlarının reddine, temyi
 
 ## Yargıtay 13. HD 2008/4082 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838370600)
+
 Davacılar, yeğenleri olan davalı avukatın kendilerine vekaleten tezyidi bedel davaSı açtığını, davayı kısmen kazanıp işlemiş faizleriyle birlikte 390.000.000.000 TL olarak takibe koyduğunu, tahsil ettiğini paradan 57.785.000.000 TL'lık kısmı kendilerinden sakladığını, durumu öğrenince azlettiklerini, azilden sonra davalının icra dosyasından, daVa dışı idareden fazla para tahsil ettİğini, idarenin kendilerine karşı istirdat davası açtığını, davalının görevini özenle yapmadığını, tezyidi bedel davası açarken faizi düşük istediğini bu nedenle 96.206.897.710 TL faiz zararlarının olduğunu bu paranın ve 57.785.000.000 TL 'nın tahsilini, ayrıca ücret ve masraf adı altında fazladan ödenen 162.383.677.540 TL den fazlaya ilişkin hakların saklı tutulması kaydıyla şimdilik 66.176.779.830 TL'nın da ödetilmesine karar verilmesini istemişlerdir.
 
 …
@@ -77,6 +83,8 @@ Mahkemece açıklanan şekilde vekalet ücreti hesabı yapılmalı, bu ücerete 
 SONUÇ:Yukarıda birinci bentte belirtilen nedenlerle davalının tüm, davacıların diğer temyiz itirazlarının reddine, ikinci bentte belirtilen nedenlerle temyiz olunan kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2007/3184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890310100)
 
 Şikayetçi avukat, müvekkilinin alacaklı olduğu takip dosyası üzerine başka bir dosyadan haciz konulduğunu, dosyaya isabet eden paranın, vekalet ücreti alacağı ayrılmadan, haciz alacaklısına gönderildiğini ileri sürerek Avukatlık Kanunu’nun 164/5 nci maddesine aykırı icra müdürlüğü işleminin iptaline ve hesaplanacak vekalet ücretinin iadesiyle kendisine ödenmesine karar verilmesini talep etmiştir.
 
@@ -97,10 +105,14 @@ Usûl ve yasaya uygun ... .... Asliye Ticaret Mahkemesi'nin .../12/2023 tarih ve
 
 ## İstanbul BAM 3. HD 2025/1719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158719000)
+
 İcra Dairesinin ...(... sayılı dosyasıyla yetkisizlikle gönderilen) sayılı icra dosyasına yapmış olduğu itirazın kısmen iptali ile; takibin 35.837,65-TL asıl alacak +6.450,77-TL KDV alacağı ve 8.000,00-TL asıl alacak+1.440,00-TL KDV olmak üzere toplam 51.728,42-TL asıl alacak üzerinden devamına, asıl alacak tutarına takip tarihinden tahsil tarihine kadar işleyecek % 10,00 oranında ve değişen oranlarda avans faizi(% 10 oranını geçmemek kaydı ile) uygulanmasına, fazlaya ilişkin talebin REDDİNE,2-Alacağın varlığı ve miktarı yargılamayı gerektirdiğinden davacının icra inkar tazminatı talebinin reddine,3-Davalı tarafın kötü niyet tazminat talebinin reddine, karar verilmiştir.
 Karara karşı davacı ve davalı tarafça istinaf kanun yoluna başvurulmuştur.Davacı vekili istinaf başvurusunda önceki iddialarını tekrarla birlikte özet olarak; kök raporda davanın tam kabulüne yönelik haklılıklarını ispata elverişli tespitler yapılmış iken ek raporda değişik iş dosyasına göre değerlendirme yapılması usul ve yasaya aykırı olduğunu, müvekkilinin, sigorta şirketinin eksper raporuna göre davalının aracındaki onarım ve/veya değşimleri yaparak davalıya teslim ettiğini, davalının ayıp ihbarında bulunmadığını, faturalara itiraz etmediğini, kasko şirketinin tanzim ettiği kesin ekspertiz raporuna göre sigorta şirketinin davalıya ödemesi gereken miktarın 82.600,00 TL olduğunu, ...
 
 ## İstanbul BAM 44. HD 2024/1916 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089564100)
 
 Davalı vekili cevap dilekçesinde özetle; takibe konu borcun, ödeme emrinin müvekkiline tebliğinden önce davacıya ödendiğini, müvekkilinin icra takibinden habersiz şekilde ödeme yapmış olmasının müvekkilinin iyi niyetli olduğunu gösterdiğini, icra inkar tazminatının şartlarının oluşmadığını, tebliğden önce ödeme yapıldığından tahsil harcının tahakkuk ettirilemeyeceğini, davanın reddini talep etmiştir.
 
@@ -117,6 +129,8 @@ Dava, alacağın tahsili amacıyla feriler yönünden başlatılan ilamsız taki
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1- Davalı vekilinin istinaf başvurusunun HMK 353/1-b/2. maddesine göre KABULÜNE,2- İstanbul 7. Asliye Ticaret Mahkemesinin 27/09/2021 tarih, 2020/33 E., 2021/767 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2024/1439 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073808700)
 
 A.Ş. ile dava dışı aracı ....Şti (bundan sonra Hizmet Veren aracı şirket olarak bahsedilecektir) arasında hizmet veren aracı ...Şirketinin, davacının yaptığı işin asli unsuru olan akaryakıt satış faaliyetlerinde müşteri temini ve müşteri portföyü oluşturmasında aracılık hizmeti verilmesine, davacının ÖTV'siz akaryakıt satış yapabileceği müşteri grubunu tayin ve tespit ederek tüm mali ödeme sorumluluğunu uhdesinde kalmak üzere ürün alım-satımınıa dair ticari ilişkileri aracı olarak tesis etmesine, davacı nezdinde doğabilecek her türlü borçları 6098 sayılı kanunun "Üçüncü kişinin fiilini taahhüt" hükümleri çerçevesinde garantör sıfatıyla ifa etmesine, müşterilerin madeni yağ ihtiyaçlarının karşılanması için aracı şirkete, ....Şti'den madeni yağ satın alma yetkisi verilmesine, Hizmet Veren aracı şirketin bu aracılık hizmetleri ile garantörlüğü karşılığında aracılık-tellaliye ve sözleşmede belirtilen bedelleri ödemesine ilişkin karşılıkla hak ve yükümlülükleri düzenlemek amacıyla Çerçeve Sözleşmesi yapıldığını; taraflar arasında yapılan bu sözleşmenin 6102 sayılı Türk Ticaret Kanunu uyarınca acentelik sözleşmesi olduğunu; her ne kadar taraflar, sözleşmede bu durumu tellaliye yani
 simsarlık olarak nitelemiş olsa da TBK'nın simsarlıkla ilgili 520 ve devamı maddelerine bakıldığında simsarlık sözleşmesinin geçici nitelikte olduğunu, 6098 sayılı Kanun'un 520/1.maddesi uyarınca simsarlık sözleşmesinin, simsarın taraflar arasında bir sözleşme kurulması imkânının hazırlanmasını veya kurulmasına aracılık etmeyi üstlendiği ve bu sözleşmenin kurulması hâlinde ücrete hak kazandığı sözleşme olduğunu, kural olarak simsarın, belli bir sözleşmenin yapılması için görevlendirildiğini ve bu sözleşmenin yapılmasıyla da simsarın tacirle arasındaki ilişkinin son bulacağını; oysa davacı ile dava dışı hizmet veren aracı şirket arasındaki ilişkinin geçici nitelikte olmadığını, sürekli olduğunu; bu süreklilik unsurunun, aracının tek bir veya önceden saptanmış belirli sayıda sözleşmenin kurulmasına aracılık edilmesi için görevlendirilemeyeceğini göstereceğini;
@@ -135,6 +149,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun KA
 
 ## İstanbul BAM 45. HD 2024/226 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999906200)
+
 Buna aykırılık halinde yüklenici firma, işveren firmanın doğrudan çalışanlara ödeme yaparak bu bedelleri yüklenici firmaya yapacağı ödemelerden mahsup etme hakkı olduğunu kabul ve taahhüt eder..."Sözleşmenin 9.4.maddesinde; "Maliyet yapısını oluşturan ve Yüklenici Firma tarafından işi ifası için çalıştırılacağı beyan edilen personelin aylık hak edişlerinin ödendiğine ve SGK ve resmi mercilere yasal ödemelerin yapıldığına dair ilgili belgeler, talep edildiğinde ödeme dekontları şeklinde İşveren Firmaya ibraz edilecektir." düzenlemesine yer verilmiştir. Sözleşmenin 12.maddesinde; sözleşmenin 01/04/2016 tarihinde yürürlüğe gireceği ve 31/03/2018 tarihinde kendiliğinden sona ereceği düzenlenmiştir. Bu nedenle 30/03/2018 tarihinde imzalanan protokol ile sözleşmenin süresinin aynı koşullarla 01/07/2018 tarihine kadar uzatılması hususunda tarafların mutabık kaldıkları anlaşılmıştır. İhtarnameler;1-Davalı şirket vekili tarafından Beyoğlu ....
 Noterliğinden keşide edilen 14/06/2018 tarih ve ... yevmiye no.lu ihtarname; taraflar arasında imzalanan sözleşmenin 9.4.maddesi gereği ilgili belgelerin talep edilmesine rağmen ibraz edilmemesinin sözleşmeye aykırılık teşkil ettiği, sözleşmenin 9.3.maddesi gereği çalışanlara ödemelerin zamanında yapılmaması halinde müvekkilinin ödemeleri direkt çalışanlara yaparak davacı hakedişlerinden mahsup hakkına sahip olduğu, bu nedenle 18 Haziran 2018 tarihine kadar çalışanların mayıs ayı maaş ve SGK ödemelerinin yapıldığına dair kayıtların ibraz edilmemesi halinde ilgili ödemelerin müvekkili tarafından yapılarak, davacı hakedişlerinden mahsup edileceği ihtar edilmiştir.2-Davacı şirket vekili tarafından Beyoğlu ....
 
@@ -146,6 +162,8 @@ Noterliğinden keşide edilen 22/06/2018 tarih ve ... yevmiye no.lu ihtarnamede 
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin istinaf talebinin şimdilik incelenmesine YER OLMADIĞINA,2-Davacı vekilinin istinaf başvurusunun KABULÜ ile İstanbul 4. Asliye Ticaret Mahkemesinin 2018/612 E. 2020/165 K. sayılı 12/03/2020 tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 53. HD 2023/198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/874166100)
 
 Noterliğinin 30.11.2018 tarih ve ... yevmiye numaralı ihtarnamesi ile kumaşlar üzerinde hapis hakkını kullandığını, öncelikle iddia olunan borcun taraflarına ödenmesini buna müteakip kumaşların teslim edilebileceğini bildirdiğini, dava dilekçesinin 6. maddesinde "3919 metre kumaşın işlemleri müvekkil tarafından yapılmak üzere" ibaresiyle kumaşların kendileri tarafından teslim alındığını ve kendi deposunda tutulduğunu ikrar ettiğini, taraflar arasındaki ticari teamül ve adetlerin öncelikle kumaşların teslim alınması, daha sonra kumaşlara yapılması istenen işlemlerin tamamlandıktan sonra müvekkiline haber verilmesi, müvekkili tarafından kumaşların incelenip ayıp ve eksik, fire olmaması urumunda davacıya ücretinin ödenmesi şeklinde olduğunu, davacının tüm bu teamülü alt üst ederek, teslim etmediği ve ne halde olduğu hatta mevcut olup/olmadığı belli olmayan kumaşlara uygulama bedelini peşin olarak talep ettiğini, davacı tarafından işlenmek üzere teslim alınan kumaşların, işlemleri bitmesine müteakip müvekkiline teslimi ile birlikte iddia ettiği alacağına hak kazanabilecekken, sebebi anlaşılamaz şekilde müvekkilinden hak edilmeyen bir para talep edildiğini, bahsi geçen alacağın muaccel
 olmadığı gibi, taraflar arasındaki önceki döneme ilişkin ödeme teamüllerinin de bu şekilde olmadığını, mahkemenin gerekçeli kararında sanki ortada muaccel alacak varmışçasına ve taraflar arasında davacının uhdesinde kaldığı ihtilafsız olan malların teslimi hususunda hiçbir dayanak gösterilmeden, aleleacele işbu kanunsuz kararın verildiğini, ayrıca yine alacak yönünden inkar tazminatına mahkum edilmesinin de hiçbir gerekçesi olmadığını zira ortada teslim edilmeyen bir mal sebebiyle ihtilaf ve devamında yapılmış bir yargılama olduğunu, davalı vekili olarak taraflarına sadece “29,03-TL” vekalet ücreti takdir edildiğini, davanın kısmen red/kismen kabul edildiği değerlendirildiğinde, asgari ücret tarifesinde Asliye Ticaret Mahkemesinde görülen işlerdeki vekâlet ücret miktarının altında bir vekâlet ücretine karar verilmesinin hatalı olduğunu belirterek istinaf başvurusunda bulunmuştur.

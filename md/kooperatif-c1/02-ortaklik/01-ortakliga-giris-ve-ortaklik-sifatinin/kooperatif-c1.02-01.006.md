@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2026/456 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202621400)
+
 Davalı kooperatif vekili cevap dilekçesinde özetle; müvekkili kooperatif tarafından yapılan taşınmazların imara aykırı yapılar olduğundan kısmen yıkıldığını ve tamamı hakkında da ilgili yerel yönetim tarafından yıkımına karar verildiğini, taşınmazların ruhsatsız ve imarsız olması nedeniyle imar kanununa aykırılık taşıdığını, yapılar ekonomik değer ifade etmediğinden davacı lehine tescile hükmedilemeyeceği gibi tazminata da hükmedilemeyeceğini, davacı ve davalı ...’ın hukuken korunan geçerli bir kooperatif üyeliğinin bulunmadığını, davalı tarafından kooperatife üyelik bedeli bakımından herhangi bir ödemede bulunulmadığını, Kooperatif Yasasında vaki eşitlik ilkesi kapsamında davacının diğer kooperatif üyeleri gibi kooperatif aidatı ödemesinin yasal zorunluluk olduğunu, davacı tarafın bu zorunlulukları ihlal ettiğini, bu güne kadar kooperatife herhangi bir ödemede bulunmadığını, kooperatif yöneticilerinin vaki hukuka aykırılıkları bakımından ağır cezada yargılandıklarını, bu suçlamalarla ilgili dönemlerde esasen hiçbir parasal yükümlülük yerine getirilmeden hukuken korunmayacak bir kısım üyeliklerin kurulmak istendiğini ve bu yolla kooperatife zarar verilerek kişisel yarar elde
 edilmek istendiğini, ancak bu kabil işlemlerin hiç birisinin yasal olmaması nedeniyle hukuken korunamayacağını belirterek davanın reddini savunmuştur.
 
@@ -47,6 +49,8 @@ Açıklanan sebeplerle, ilk derece mahkemesi kararında hukuka aykırılık gör
 
 ## İstanbul BAM 45. HD 2026/363 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199591300)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; "...Davacının, Kooperatifler Kanunu ve ana sözleşme hükümlerine göre 06.11.1995 tarih ve 12 sayılı yönetim kurulu kararı ile asıl davalı kooperatif ortaklığına kabul edildiği; bu ortaklığı gereği 1995 ve 1996 yıllarında düzenlenen tahsilat makbuzları gereği kooperatife aidat ödediği;
 25.10.1996 tarih 15 sayılı yönetim kurulu kararı ile villa sahibi ortaklara tahsis edilecek villa arsasının bulunmaması nedeniyle villa arsası yerleşim planları kesinleşinceye kadar kooperatif bünyesinden çıkarılmasına karar verildiği ve kooperatifin 1997 tarihinden sonraki tüm genel kurul genel kurul hazirun cetvellerinde davacının kooperatif ortağı bulunmadığı, davacı tarafından bu karara karşı herhangi bir dava açmadığı; davalı kooperatifin 1995 yılından itibaren devam eden yıllara ilişkin genel kurul kararlarında tüm üyelerinden aldat, alt yapı, üşt birlik aidatı, arsa bedeli vb gibi ödemelerin tahsiline karar verildiği; genel kurul kararlarıyla kararlaştırılan akçeli yükümlülükleri yerine getirme yükümlülüğü bulunan davacının davalı kooperatife uzun süre uğramadığı, alidat borcunun bulunup bulunmadığını takip etmediği, 1995 ve 1996 yıllarında ödediği toplam 500,00 TL aidatın kooperatif tarafından davacıya iade edildiği, ortaklıktan çıkarıldıktan sonraki yıllarda bir aidat ödemesinin mevcut olmadığı, bu haliyle üyeliğinin sona erdiğinin zımnen kendisinin de kabul etmiş olduğu, eylemli olarak ortaklıktan çıkma iradesini sergilediği ve üyeliğin iptaline yönelik dava açmadığı; bu
 haliyle davacının taleplerinin iyiniyet kuralına uygun düşmediği mahkememizce kabul edilmiştir.
@@ -69,6 +73,8 @@ Davacı vekilinin asıl ve birleşen dava yönünden istinaf başvurusunun 6100 
 
 ## İstanbul BAM 45. HD 2026/343 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200037700)
+
 19.06.2014 dava tarihi itibariyle 116.367,23 TL olarak hesaplanmasının taşınmaz esas alınarak emsaller ile mukayese edilmek suretiyle satış değerinin ve kira değerlerinin tespit edilmiş olması sebebiyle , tespit olunan değerlerde bir değişikliğe gidilmediği, Davacının üyeliği gereği ödemelerin tamamını davalı kooperatife yapması nedeniyle ve diğer kooperatif üyelerine taşınmazların 10.03.2008 teslim edildiği dikkate alındığında davacının da eşitlik prensibi gereğince davalı kooperatiften adına tahsis edilen bağımsız bölümün 10.03.2008 tarihinde teslimini talep etmede haklı bulunduğu, 10.03.2008 teslim tarihi ile dava tarihi olan 19.06.2014 tarihi arasında mahrum kaldığı kira bedeli tutarı 40.395.00-TL nin tahsilini davalı kooperatiften talep edebileceği"21/02/2023 tarihli 2.
 Ek raporda özetle "Rapor içeriğinde detaylı şekilde hesaplamaları yapılan davacının davalı kooperatife ödediği 2008-2010 yıllarında toplamda 40.000,00 TL için altın, döviz, tefe, tüfe ve asgari ücret esas alınarak 19.06.2014 dava tarihi itibari 64.528,49 TL olarak hesaplandığı, davalı kooperatifin dava tarihinden sonra 25.02.2019 tarihinde davacıya ödediği toplam 40.000,00 TL'nin 19.06.2014 dava tarihi itibari ile geçmişe dönük ulaşabileceği tutarın 18.882,01 TL olarak hesaplandığı" yönünde tespit ve görüş bildirilmiştir.1163 sayılı Kooperatifler Kanunun ikinci bölümünde, ortaklık sıfatının kazanılması ve kaybedilmesi üst başlığı ile, “8.” maddede ortaklığa girme şartları düzenlenmiştir.
 
@@ -76,6 +82,8 @@ Birinci fıkrada, kooperatif ortaklığına girmek isteyen gerçek ve tüzel ki�
 Kooperatifinin 16.04.2006 tarihinde yapılan genel kurulun 13 nolu kararı ile ihracı kesinleşen ortaklardan boşalan konutlara asgari 25.000.00 TL fark alınarak yeni üye kaydının yapılmasına oy çokluğu ile karar verilmesi üzerine Davalı ... kooperatif yönetim kurulunun 10.03.2008 tarih 2 sayılı kararı ile ihracı kesinleştiğinden bahisle ...'a tahsis edilen ... nolu dairenin 40.000.00 TL bedel ile davacı ...'ya satılmasına, yeni üye ...'ya tahsis edilen ... nolu dairede oturanların tahliyesi ve gereken her türlü davayı açması için yetki verilmesi suretiyle davacı ...'nun kooperatif üyeliğine kabul edildiği, davacının üzerine düşen akçeli yükümlülükleri yerine getirdiği, taraflar arasında bu konuda bir ihtilaf bulunmadığı ancak davacıya tahsis edilen taşınmazın devrinin fiilen ve hukuken imkansızlığı nedeniyle davalı kooperatifin üzerine düşen edimini yerine getirmediği anlaşılmaktadır. Davalı vekili, davacının, kendi isteği ile kooperatiften ayrıldığı, ödenen bedelin kendisine iade edildiğini ileri sürmüştür. 1163 sayılı Kooperatifler Kanunu'nun 10. maddesinde; Her ortağın kooperatiften çıkma hakkı bulunduğu, 12. maddesinde;
 
 ## İstanbul BAM 3. HD 2026/136 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188888800)
 
 Davacı vekili dava dilekçesinde özetle; davalı ...'nın üyesi olduğu kooperatifteki ... nolu bağımsız bölümün tapusu çıktığında söz konusu bağımsız bölümü davacıya devretmeyi 21/01/2009 tarihli adi sözleşme ile davalı gerçek kişinin taahhüt ettiğini, satış bedeli olan 90.000 TL nin ise davacının ortağı olduğu diğer davacı şirkete intikal eden çek, senet ve davalı gerçek kişinin ortağı olduğu diğer davalı şirkete verilen mallarla ödendiğini, ancak davalının söz konusu daireyi devir etmediğini, bilahare davalı gerçek kişinin talebi üzerine İstanbul 5. noterliğinde düzenlenen sözleşme ile kooperatif hisse devrinin davacıya yapıldığını buna rağmen tapunun davacı adına çıkarılmadığını, neticede de sözleşmenin feshedildiği nedeni ile satış bedelinin tahsili için başlatılan takibe ise itiraz edildiği ileri sürerek itirazın iptali ile % 20 icra inkar tazminatına mahkum edilmesie karar verilmesini talep ve dava etmiştir.
 
@@ -110,6 +118,8 @@ Bası, syf 234-235.), bu durumda davacının ortaklığının sürdüğü ve ihr
 Davalı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2025/1429 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188424200)
 
 Davalı cevap dilekçesi sunmamıştır.
 

@@ -46,6 +46,8 @@ Serbest avukatlık mesleğinin anılan nitelikleri ve ilgili düzenlemelerde ist
 
 ## Danıştay 10. D. 2020/3289 E., 2024/2505 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082593800)
+
 DAVACININ İDDİALARI :
 Davacılar tarafından, kişisel verileri işleyen gerçek ve tüzel kişilere 6698 sayılı Kanun ile bir takım yükümlülükler getirildiği, bunlardan birinin de Veri Sorumluları Sicili (VERBİS) adındaki sicile kayıt olma yükümlülüğü olduğu, 6698 sayılı Kanun'un 16. maddesinde Kişisel Verileri Koruma Kurulu Başkanlığında kamuya açık olarak Veri Sorumluları Sicili'nin tutulacağı, kişisel veri işleyenlerin işlemlerine başlamadan önce bu Sicile kayıt olmak ve kaydın gerektirdiği yükümlülükleri yerine getirmek zorunda olduğunun düzenlendiği, işlenen kişisel verinin niteliği, sayısı, veri işlemenin kanundan kaynaklanması veya üçüncü kişilere aktarılma durumu gibi Kurulca belirlenecek objektif kriterler göz önüne alınmak suretiyle, Kurul tarafından Veri Sorumluları Siciline kayıt zorunluluğuna istisna getirilebileceğinin düzenlendiği, Veri Sorumluları Sicili Hakkında Yönetmeliğin 16. maddesinde, Kurulun istisnaları belirlerken esas alması gereken kriterlerin sayıldığı, Kanun'da ve ilgili Yönetmelikte kayıt yükümlülüğünün istisnalarını belirlerken tanınan yetkinin mutlak ve sınırsız bir yetki olmadığı, Kurul'un sayılan ölçütler ile bağlı olduğu, yapılan belirlemenin somut, objektif ve
 denetlenebilir biçimde ortaya konulabilmesi gerektiği, Kurulun bu konuyla ilgili verdiği ve Resmî Gazete'de yayımlanan kararlarında, anılan ölçütlere uygun davranmadığı, noterlik, avukatlık, arabuluculuk, serbest muhasebeci/mali müşavirlik, gümrük müşavirliği gibi mesleklerin VERBİS kayıt yükümlülüğünden istisna tutulduğu, ancak Kurulun hekimler yönünden sayılan ölçütleri dikkate almadığı, hekimlerin hastalarına sağlık hizmeti sunabilmekle sınırlı bilgileri, tanı ve tedavi hizmetinin gerektirdiği sınırlar içinde kendileri için kaydettikleri, bunun veri işleme değil, anamnez alma, hastayı muayene etme, tetkik yapma, yapılan tetkikleri değerlendirme gibi yürütülen işin/mesleğin uygulaması olduğunun göz ardı edildiği, Kurumun istisna kapsamına aldığı mesleklerin, özellikle de avukatlık mesleğinin tıpkı hekimlik gibi mesleğin doğası gereği bir takım kişisel veriler edinilmeden, o mesleğe ilişkin hizmetin sunulması olanaklı olmayan mesleklerden olduğu, bu meslek mensupları da mesleğini yürütürken tıpkı hekimler gibi 6698 sayılı Kanun'da sayılan özel nitelikli kişisel verileri edinmekte, bunları yürütülen hukuki girişimler kapsamında kullanmakta olduğu, bilgilerin uzun süreler ile
@@ -57,6 +59,8 @@ veya herhangi bir sağlık kuruluşunda salt hekimlik mesleğinin icrası kapsam
 Açıklanan nedenlerle, dava konusu işlemin hukuka aykırı olduğu anlaşıldığından iptaline karar verilmesi gerektiği oyu ile Daire kararına katılmıyoruz.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/1830 E., 2024/1165 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048284100)
 
 Davacı Baronun, dava konusu düzenlemenin amacı ve dayanakları da dikkate alınarak hukuk uyuşmazlıklarının alternatif çözüm yollarından olan arabuluculuk müessesesinin usul ve esaslarının belirlenmesine ilişkin mevzuat doğrultusunda düzenlenen meslek etik kurallarına karşı dava açmakta ehliyetli olduğu sonucuna varıldığından, davalı idarenin aksi yöndeki iddiasına itibar edilmediği, …
 
@@ -76,6 +80,8 @@ Yukarıda özetlenen gerekçeyle kısmen davanın reddi, kısmen iptale ilişkin
 
 ## Danıştay 10. D. 2018/62 E., 2022/6437 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904980800)
+
 22/06/2012 tarih ve 28331 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun "Amaç ve kapsam" başlıklı 1. maddesinin birinci fıkrasında, "Bu Kanunun amacı, hukuk uyuşmazlıklarının arabuluculuk yoluyla çözümlenmesinde uygulanacak usul ve esasları düzenlemektir." kuralına yer verilmiş; "Tanımlar" başlıklı 2. maddesinin birinci fıkrasının (b) bendinde, "arabuluculuk", sistematik teknikler uygulayarak, görüşmek ve müzakerelerde bulunmak amacıyla tarafları bir araya getiren, onların birbirlerini anlamalarını ve bu suretle çözümlerini kendilerinin üretmesini sağlamak için aralarında iletişim sürecinin kurulmasını gerçekleştiren, tarafların çözüm üretemediklerinin ortaya çıkması hâlinde çözüm önerisi de getirebilen, uzmanlık eğitimi almış olan tarafsız ve bağımsız bir üçüncü kişinin katılımıyla ve ihtiyarî olarak yürütülen uyuşmazlık çözüm yöntemi şeklinde tanımlanmış; "Görevin özenle ve tarafsız biçimde yerine getirilmesi" başlıklı 9. maddesinde, "(1) Arabulucu görevini özenle, tarafsız bir biçimde ve şahsen yerine getirir.
 (2) Arabulucu olarak görevlendirilen kimse, tarafsızlığından şüphe edilmesini gerektirecek önemli hâl ve şartların varlığı hâlinde, bu hususta tarafları bilgilendirmekle yükümlüdür. Bu açıklamaya rağmen taraflar, arabulucudan birlikte talep ederlerse, arabulucu bu görevi üstlenebilir yahut üstlenmiş olduğu görevi sürdürebilir. (3) Arabulucu, taraflar arasında eşitliği gözetmekle yükümlüdür. (4) Arabulucu, bu sıfatla görev yaptığı uyuşmazlıkla ilgili olarak açılan davada, daha sonra taraflardan birinin avukatı olarak görev üstlenemez." hükmüne; "Reklam yasağı" başlıklı 10. maddesinde, "Arabulucuların iş elde etmek için reklam sayılabilecek her türlü teşebbüs ve harekette bulunmaları ve özellikle tabelalarında ve basılı kâğıtlarında arabulucu, avukat ve akademik unvanlarından başka sıfat kullanmaları yasaktır.
 
@@ -87,6 +93,8 @@ Yukarıda özetlenen gerekçeyle kısmen davanın reddi, kısmen iptale ilişkin
 1\. 22/12/2017 tarihinde Adalet Bakanlığı internet sitesinde yayımlanan "Türkiye Arabulucular Etik Kuralları"nın 8. maddesinin üçüncü, dördüncü ve beşinci fıkralarının İPTALİNE …
 
 ## Danıştay 10. D. 2018/1269 E., 2022/5554 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894914700)
 
 Davacı tarafından cezaevinde ve adliyede görevli kişilerin görevlerinin ifası sırasında gerekli özeni göstermedikleri, olayda davalı idarenin hizmet kusurunun bulunduğu iddiasıyla uğranıldığı ileri sürülen manevi zararın tazminine karar verilmesi istemiyle bakılan dava açılmıştır.
 
@@ -102,6 +110,8 @@ Davanın reddine ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:..
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/271 E., 2022/1550 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/835773700)
+
 1136 sayılı Kanun'un 12. maddesinde, hakemlik, arabuluculuk, tasfiye memurluğu, yargı mercilerinin veya adli bir dairenin verdiği herhangi bir görev veya hizmetin, avukatlıkla birleşebilen işler arasında sayıldığı; aynı Kanun'un 35. maddesinde, kanun işlerinde ve hukuki meselelerde mütalaa vermenin,, mahkeme, hakem veya yargı yetkisini haiz bulunan diğer organlar huzurunda gerçek ve tüzel kişilere ait hakları dava etme ve savunmanın, adli işlemleri takip etmenin, bu işlere ait bütün evrakı düzenlemenin yalnız baroda yazılı avukatların yapabileceği işler arasında sayıldığı, …
 
 Yönetmelik'te yapılan değişikliklerde, açıkça "avukat" ifadesine yer verilmemekle birlikte, "kanuni temsilcilik dışında tarafları temsil edebilmesi mümkün kişiler" ifadesine yer verildiği ve yine Yönetmeliğe eklenen 14/A maddesinde de, fiilen sigorta hakemliği yapmak isteyen hakemlerin, sigorta davalarını vekil sıfatıyla takip etmeyeceğine dair taahhütname vermesi gerektiğinin belirtildiği, …
@@ -111,6 +121,8 @@ Yönetmelik'te yapılan değişikliklerde, açıkça "avukat" ifadesine yer veri
 Dava konusu düzenlemelerin yukarıda özetlenen gerekçeyle iptaline ilişkin Danıştay Onuncu Dairesinin temyize konu 13/10/2021 tarih ve E:2016/553 …
 
 ## Danıştay 8. D. 2018/2155 E., 2021/6046 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743568800)
 
 Ankara Barosuna kayıtlı avukat ve Adalet Bakanlığı Arabulucuk Daire Başkanlığı …
 
@@ -126,6 +138,8 @@ Dava konusu Yönergenin 4. maddesinin (c) bendi hariç 4. maddesi, 13. maddesi, 
 
 ## Danıştay 10. D. 2018/3449 E., 2021/1714 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692477900)
+
 02/06/2018 tarih ve 30439 sayılı Resmi Gazete'de yayımlanan Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu Yönetmeliği'nin (kararın devamında HUAKY olarak kısaltılacaktır.) 5. maddesinin 1. fıkrasında, ''Taraflar, arabulucuya başvurmak, süreci devam ettirmek, sonuçlandırmak veya bu süreçten vazgeçmek konusunda tamamen serbest olup, öncelikle uyuşmazlığı arabuluculuk yoluyla sonuçlandırma konusunda anlaşırlar. Taraflar, bu sürecin içine zorla dâhil edilemeyecekleri gibi her aşamada uyuşmazlığı arabuluculuk yoluyla çözmekten de vazgeçebilirler.
 Ancak dava şartı olarak arabuluculuğa ilişkin özel hükümler saklıdır.'' kuralının yer aldığı, bu düzenlemenin yasaya aykırı olduğu, zira maddenin son cümlesinde 7036 sayılı Kanun'un 3. maddesi ile getirilen dava şartı olarak arabuluculuğa ilişkin özel hükümlerin saklı tutulduğu, bu haliyle düzenlemenin arabuluculuğun özüyle uyuşmadığı, arabuluculuğu iradi olmaktan çıkardığı, kendi içerisinde çelişki oluşturduğu; yine HUAKY'nin 24. maddesinin 2. fıkrasında yer alan, '' Başvuran taraf, kendisine ve elinde bulunması hâlinde karşı tarafa ait her türlü iletişim bilgisini adliye arabuluculuk bürosuna verir.’’ düzenlemesinin 6698 sayılı Kişisel Verilerin Korunması Kanunu’na (KVKK) aykırı olduğu, zira 6698 sayılı KVKK'nın 5. maddesinde, ''Kişisel veriler ilgili kişinin açıkça rızası olmaksızın işlenemez.'', 8. maddesinde de ''Kişisel veriler, ilgili kişinin açık rızası olmaksızın aktarılamaz.’’ hükümlerinin düzenlendiği, 8. maddenin 3. fıkrasında bu hükmün istisnalarının sayıldığı ve ilgili Kanun maddesinde ''Kişisel verilerin aktarılmasına ilişkin diğer kanunlarda yer alan hükümler saklıdır.’’ hükmünün düzenlendiği, dolayısıyla kişisel verilerin aktarılması konusunda sadece kanunlarla
 istisnai hükümlerin konulabileceği, bu hususun bir yönetmelik maddesiyle düzenlenmesinin 6698 sayılı KVKK’nın 8. maddesine ve normlar hiyerarşisine aykırılık oluşturduğu; yine HUAKY'nin 25. maddesinin 2. fıkrasında yer alan, '' Arabulucu adliye arabuluculuk bürosu tarafından görevlendirildikten sonra ilk önce başvuran taraftan başlamak üzere asiller ile ön görüşme yapar, başvurucudan ve diğer taraftan uyuşmazlığın esasını öğrenir.'' düzenlemesinin bu şekilde emredici nitelikte olmasının ve arabulucunun ilk önce asille görüşecek olmasının Anayasa’ya ve 1136 sayılı Avukatlık Kanunu’na aykırı olduğu, zira Anayasa'nın 36. maddesine göre, herkesin, meşru vasıta ve yollardan faydalanmak suretiyle yargı mercileri önünde davacı veya davalı olarak iddia ve savunma ile adil yargılanma hakkına sahip olduğu, ancak daha iyi savunulmak ve hakkını aramak için kendisini vekille temsil ettiren bir kişinin tayin ettiği vekilini aradan çıkararak, yalnızca asille ön görüşme zorunluluğunun Anayasa'nın 36. maddesinde düzenlenen hak arama hürriyeti ile Avrupa İnsan Hakları Sözleşmesi'nin 6. maddesinde güvence altına alınan adil yargılanma hakkının bileşenlerinden olan etkin savunma hakkını ihlal ettiği,
@@ -138,12 +152,16 @@ kanunda olmayan bir düzenlemenin yönetmelikle getirilmesinin Anayasa’ya ve n
 
 ## Yargıtay 3. HD 2024/4021 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098486600)
+
 1\. 25.10.20017 tarihli ve 30221 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren 7036 sayılı İş Mahkemeleri Kanunu'nun (7036 sayılı Kanun) 24 üncü maddesi ile 6325 sayılı Kanun'un 18 inci maddesine eklenen dördüncü fıkrasında taraflar ve avukatları ile arabulucunun birlikte imzaladıkları anlaşma belgesinin, icra edilebilirlik şerhi aranmaksızın ilâm niteliğinde belge sayılacağı hükme bağlanmaktadır. Madde gerekçesinde ise; "Bu düzenleme yapılırken 19.03.1969 tarihli ve 1136 sayılı Avukatlık Kanunu'nun 'Uzlaşma sağlama' başlıklı 35/A maddesi dikkate alınmaktadır. Zira bu maddede 'Avukatlar dava açılmadan veya dava açılmış olup da henüz duruşma başlamadan önce kendilerine intikal eden iş ve davalarda, tarafların kendi iradeleriyle istem sonucu elde edebilecekleri konulara inhisar etmek kaydıyla, müvekkilleriyle birlikte karşı tarafı uzlaşmaya davet edebilirler. Karşı taraf bu davete icabet eder ve uzlaşma sağlanırsa, uzlaşma konusunu, yerini, tarihini, karşılıklı yerine getirmeleri gereken hususları içeren tutanak, avukatlar ile müvekkilleri tarafından birlikte imza altına alınır.
 Bu tutanaklar 09.06.1932 tarihli ve 2004 sayılı İcra ve İflas Kanununun 38 inci maddesi anlamında ilâm niteliğindedir.' hükmü yer almaktadır. ...
 
 Yine 7036 sayılı Kanun'un 24 üncü maddesi ile aynı maddeye eklenen beşinci fıkrası; "Arabuluculuk faaliyeti sonucunda anlaşmaya varılması halinde üzerinde anlaşılan hakkında açılan hususlarda dava açılamaz." hükmü içermekte olup, madde gerekçesinde; “... 6325 sayılı Kanun'un 18 inci maddesine eklenen beşinci fıkra ile, arabulucu huzurunda anlaşılması hâlinde, üzerinde anlaşılan hususlar hakkında taraflarca dava açılamayacağı hüküm altına alınmaktadır. Anlaşılan hususların bilahare dava edilemeyeceği dikkate alındığında arabulucu tarafından düzenlenecek ve taraflar ve varsa temsilcileri veya avukatları tarafından imzalanacak anlaşma tutanağında 'anlaşılan hususların' net bir şekilde ortaya konulmasında zorunluluk bulunmaktadır. Örneğin işçi ve işveren tarafı kıdem ve ihbar tazminatı ile fazla çalışma ücreti konusunda anlaştıklarında arabulucunun bu kalemleri ayrıca ve açıkça tutanağa bağlamasında fayda görülmektedir. Anlaşma tutanağının içeriğinden 'anlaşılan hususlar' net bir şekilde görülebilmeli ve bilahare dava açma yasağına tâbi olan bu hususlar tereddüde yer vermeyecek şekilde açıkça tespit edilebilmelidir. ...” şeklindedir.
 
 ## Yargıtay 1. HD 2023/6803 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019055100)
 
 Davacı vekili; vekil edenin, şirketlerinin idaresinde tespit ettiği sıkıntılara ilişkin hukuki destek almak amacıyla bir avukat arayışına girdiğini, ... tarafından kendisini avukat olarak tanıtan şikayetçi oldukları şüpheli ... ile tanıştırıldığını, şüpheli ...'ın vekil eden ile tanıştıktan sonra kendisinin avukat olduğunu ancak işleri nişanlısı yine şüphelilerden Av. ... in takip etmesi nedeniyle ... adına avukatlık vekaletnamesi verilmesini istediğini, müvekkilinin de Antalya 1.
 
@@ -165,6 +183,8 @@ Davaya son veren taraf işlemleri olan feragat, kabul ve sulh 6100 sayılı Huku
 
 ## Yargıtay 12. HD 2023/2210 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885661200)
+
 Her ne kadar Bölge Adliye Mahkemesinin gerekçeli kararında; takip dayanağının, 1136 sayılı Avukatlık Kanunu’nun 35/A maddesinde düzenlenen “uzlaşma tutanağı” niteliğinde olduğu değerlendirilerek, tutanağın karşılıklı edimler yüklediği ve şarta bağlı düzenlenmeler içerdiği gerekçesiyle İİK’nın 38. maddesi kapsamında belge olmadığından bahisle takibin iptali gerektiği sonucuna varılmış ise de, somut uyuşmazlıkta, takip konusu yapılan ... 4. Sulh Hukuk Mahkemesinin 01.9.2021 tarih ve 2021/1901 E. - 2021/2151 K. sayılı kararının, 08.02.2019 tarihli arabuluculuk anlaşmasının, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu’nun 18/3. maddesinde belirtildiği üzere arabuluculuğa ve cebri icraya elverişli olduğundan bahisle, arabuluculuk anlaşma tutanağına icra edilebilirlik şerhi verilmesine ilişkin olduğu görülmüştür. Buna göre Avukatlık Kanunu’nun 35/A maddesinin somut uyuşmazlıkta uygulama yeri yoktur.
 
 O halde, Bölge Adliye Mahkemesince, şikayetin, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu kapsamında incelenmesi suretiyle oluşacak sonuca göre karar verilmesi gerekirken, takip dayanağı ilamın konusu olan belgenin yanılgılı nitelendirilmesi ile yazılı şekilde sonuca gidilmesi isabetsizdir.
@@ -174,6 +194,8 @@ O halde, Bölge Adliye Mahkemesince, şikayetin, 6325 sayılı Hukuk Uyuşmazlı
 Temyiz olunan ... Bölge Adliye Mahkemesi 5. Hukuk Dairesinin 17.5.2022 tarih ve 2022/893 E. - 2022/914 K. sayılı kararının, 5311 sayılı Kanun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 373/2. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 4. HD 2023/255 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980594400)
 
 Davacı vekili; 19.03.2018 tarihinde motosiklet sürücüsü olan müvekkili ile davalıya zorunlu trafik sigortalı aracın yaptığı kaza neticesinde davacının %18 oranında malul kaldığını, davalıya sigortalı aracın %75 oranında kusurlu olduğunu iddia ederek, belirsiz alacak davası olarak ikame ettikleri davada fazlaya ilişkin hakları saklı kalmak kaydı ile 35.000 TL sürekli maluliyet tazminatın temerrüt tarihinden itibaren işleyecek faizi ile birlikte talep etmiştir. Davacı vekili talebini 12.04.2021 tarihinde 236.788,00 TL olarak artırmıştır.
 
@@ -190,6 +212,8 @@ Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki 
 Değerlendirme bölümünün (2), (3) ve (4) numaralı bentlerinde açıklanan sebeplerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan ... kararının BOZULMASINA …
 
 ## Yargıtay 9. HD 2022/11359 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839408600)
 
 Davacı vekili dava dilekçesinde; davacının davalı Bakanlığa bağlı olarak çalıştığını, 696 sayılı Kanun Hükmünde Kararname (696 sayılı KHK) kapsamında sürekli işçi kadrosuna geçirildiğini, taşeron bünyesinde çalışmakta iken ücretinin asgari ücretin belirli bir oran fazlası olarak belirlendiğini ve ödendiğini, kadroya geçerken bireysel ... sözleşmesi imzaladığını ve ücretinin yine asgari ücretin belirli bir oran fazlası olarak belirlendiğini ancak davalı tarafından eksik ödeme yapıldığını ... sürerek ödenmeyen ücret farkı, ilave tediye farkı, ikramiye farkı, fazla çalışma ücreti farkı, gece çalışması ücreti ile ulusal ... ve genel tatil ücreti farkı alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 

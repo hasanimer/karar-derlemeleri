@@ -26,6 +26,8 @@ Temel uyuşmazlık, iş sözleşmesi gerek TİS ve gerekse değiştiren anlaşma
 
 ## Yargıtay HGK 2025/329 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163306600)
+
 Davacı vekili; müvekkilinin alt işveren davalı ... Yemek ve San. Tic.
 
 …
@@ -70,6 +72,8 @@ Davacı vekili ile Davalı ... AŞ vekilinin yerinde görülmeyen tüm temyiz it
 
 ## Yargıtay 9. HD 2025/10371 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194659800)
+
 Davacı vekili dava dilekçesinde; davacının devreden işveren ...
 
 …
@@ -85,6 +89,8 @@ Somut olayda kıdem tazminatı alacağının arabuluculuk anlaşma tutanağında
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2025/7688 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204097200)
 
 Davacı vekili dava dilekçesinde; davacının, 21.10.2024 tarihinde davalı tarafından iş sözleşmesinin feshedildiğini, davacıya işe başlatmama tazminatı ve kıdem tazminatı ödemesi yapıldığını, ancak davalı işverenin davacının işten çıkış kodunu "..." olarak bildirdiğini ileri sürerek davacının işten çıkış kodunun "..." olarak tespiti ile düzeltilmesine karar verilmesini talep etmiştir.
 
@@ -102,6 +108,8 @@ Somut olayda dosyada mevcut arabuluculuk anlaşma belgesine göre davacıya işe
 
 ## Yargıtay 9. HD 2025/7102 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203199100)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 11.06.2021 tarihinde davalı işverene haklı sebeplerle işten ayrılma isteğini sözlü olarak bildirdiğini, davalı Şirket yetkilisinin davacıyı işten ayrılmaması için önce tehdit ettiğini, sorun çıkardığını, sonrasında davalının Sosyal Güvenlik Kurumu (SGK) çıkış kodunu Kod (46) (işçinin, işverenin güvenini kötüye kullanmak, hırsızlık yapmak, işverenin meslek sırlarını ortaya atmak gibi doğruluk ve bağlılığa uymayan davranışlarda bulunması) olarak bildirdiğini, davalı firmanın çıkış kodunu Kod (46) olarak bildirmesi nedeniyle davacının iş bulmakta zorlandığını ileri sürerek SGK çıkış kodunun düzeltilmesini ve davalı aleyhine kötüniyet tazminatına hükmedilmesini talep etmiştir.
 
 …
@@ -115,6 +123,8 @@ Davalı işveren davaya cevap vermemiştir.
 Dosya içeriğine göre davacı işçi tarafından dava şartı arabuluculuğa başvurulması üzerine 06.09.2021 tarihli (son tutanak) anlaşma belgesinin düzenlendiği ve davacıya kıdem tazminatı, yıllık ücretli izin, fazla çalışma, ücret ve hafta tatili ücreti ödenmesi konusunda tarafların anlaştıkları görülmektedir. İşten çıkış kodunun hatalı olduğu ve değiştirilmesine yönelik işbu dava ise 04.11.2021 tarihinde açılmıştır.
 
 ## Yargıtay 3. HD 2024/575 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018844500)
 
 Davacı vekili; davacı ile davalıların murisi arasında avukatlık ücret sözleşmesi imzalandığını, bu kapsamda kamulaştırmasız el atma davası açılmasının ve davanın lehe sonuçlanması durumunda kazanılan paranın tahsil zamanındaki işlemiş faizi ile birlikte toplam tutarının %55'inin avukatlık ücreti olarak ödenmesinin kararlaştırıldığını, İSKİ aleyhine açılan davanın kabulüne ve kamulaştırmasız el atma bedeli olan 3.750.000 TL'nin dava tarihinden itibaren yasal faizi ile birlikte İSKİ'den tahsiline karar verildiğini, davacının avukat olarak görevini tam ifa ettiğini, fakat davalıların murisinin vefat ettiğini, Avukatlık Kanunu m. 163 ve 164/2 hükümleri gereği davalılardan, tahsil edilen paranın %25'ini vekalet ücreti olarak talep edebildiğini belirterek davanın kabulü ile İstanbul Anadolu 9.
 
@@ -132,6 +142,8 @@ Davacı tarafın Mahkeme kararına yönelik temyiz itirazının kabulü ile hük
 
 ## Yargıtay 9. HD 2022/15998 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859272200)
+
 Davalı vekili cevap dilekçesinde; davacının davayı açmasında hukuki yararı bulunmadığını, zira davacının İdare bünyesinde çalışmakta iken emekli olmak istediğini, yıllık izin ücreti alacağının kendisine ödenmesi için arabulucuya başvurduğunu, taraflar arasında arabulucu nezaretinde yapılan görüşme sonucunda davacıya emekli olduğu tarihe kadar kullanmadığı tüm yıllık izinlerine karşılık gelen 33.026,00 TL yıllık izin ücretinin vergiler ve yasal kesintiler düşüldükten sonra kalan ...
 
 …
@@ -143,6 +155,8 @@ Davalı vekili cevap dilekçesinde; davacının davayı açmasında hukuki yarar
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 14. HD 2009/2599 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/844211800)
 
 Davacı ... ve ..., kadastro işlemi sonucu 4290 parsel sayısını alan taşınmazın bilirkişi krokisinde (H) harfi ile gösterilen bölümün 1959 yılında yapılan trampa ve 12.09.1990 tarihinde yapılan harici sözleşmeyle mülk edindiklerini, bu yer üzerine bina yaptıklarını, taşınmazın 5000 m2’lik kısmının adlarına tescilini, mümkün olmazsa harici satış nedeniyle ödedikleri beşmilyonbeşyüzbin TL’nin güncelleştirilmiş değeri ile sözleşmede yazılı onmilyon TL cezai şartın uyarlanmış karşılığından yirmibin TL’nin davalılardan ...’dan tahsilini, mümkün olmadığı takdirde yapı bedeline mahsuben de yirmibin TL’nin davalı ...’den tahsiline karar verilmesini istemiştir.
 
@@ -195,6 +209,8 @@ vasıtası olarak sunduğu sözleşmelerin konusu ve içeriğinin belirli olmad�
 
 ## Sakarya BAM 5. HD 2025/1786 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182016700)
+
 Davalı vekili cevap dilekçesinde özetle;
 
 …
@@ -203,6 +219,8 @@ Yerel mahkeme tarafından bam kaldırma kararı dikkate alınmadan,keşif yapıl
 20.11.2014,03.02.2016,17.04.2017,25.10.2017 tarihli 5 adet sözleşme imza altına alındığını, taraflar arasında protokol imza altına alındığını, ilgili prokolde davacının sadece 32 adet ilave oda,5.kata ilave mutfak ve bunlala ilgili elektirik ve mekaniksel ilave iş yaptığını, yapılan ilave işlerin toplam bedelinin 1.700.000,00 tl +kdv olduğunu, bu tutar haricinde hiçbir ücret talebinin olmayacağı kararlaştırıldığını, yerel mahkeme ilamına yönelik asıl dava ve birleşen dava yönünden ayrı ayrı istinaf başvuruların kabulü ile asıl davaya ilişkin ilamın kaldırılmasını ve davanın reddine karar verilmesini, birleşen davaya ilişkin ilamın kaldırılmasını ve davanın kabulüne karar verilmesini talep etmiştir.
 
 ## İzmir BAM 20. HD 2024/1995 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111721300)
 
 Davalı vekili cevap dilekçesinde özetle; davacı tarafından açılan davanın taraflar arasında düzenlenen belirsiz süreli iş sözleşmesine dayalı olması sebebi ile davaya bakma görevinin iş mahkemelerine ait olduğunu, görev itirazının reddi halinde davacı tarafça davadan önce iş mahkemelerinde açılacak davalar için zorunlu arabuluculuk başvurusunda bulunulmuş olması, Asliye Ticaret Mahkemelerinde görülecek davalar için usulüne uygun olarak gerçekleştirilmiş ve sonuçlandırılmış bir arabuluculuk görüşmesinden bahsedilemeyeceğinden davanın dava şartı eksikliği sebebi ile reddine karar verilmesinin gerektiğini, müvekkilinin davacı işyerinde sözleşme tarihinden daha önce eski faaliyet merkezinde çalışmaya başladığını, davacı şirket ile olan anlaşması nedeniyle düzenini değiştirdiğini, evini Fethiye'ye taşıdığını ve burada yaşamaya başladığını, davacı şirket kayıtları incelendiği takdirde bu hususun rahatlıkla görüleceğini, tadilat aşamasındaki şimdiki şirket merkezinin tamamlanması üzerine yeni yere taşınıldığını ve bu süreçte de davaya dayanak yapılan 12.06.2019 tarihli Süresi Belli Olmayan İş Sözleşmesinin müvekkiline imzalatılmak istendiğini, müvekkilinin sözleşmenin pek çok maddesine
 itiraz etmesine rağmen işveren tarafından çalışmasına şart olarak sunulan işbu sözleşmenin müvekkili tarafından tüm hayatını yeni işine göre planladığı için imzalanmak zorunda kalındığını, zorunluluk nedeniyle imzalanmak zorunda kalınan bu sözleşmedeki cezai şart maddelerinin bu sebeple yok hükmünde olduğunu müvekkilinin işten çıkışı 10.11.2020 olarak gözükse de müvekkilinin iş akdinin çok daha önce fiilen sonlandırıldığını, pandemi sürecinde işten çıkarma yasağı bulunduğu için davacı şirket tarafından müvekkilinin sürekli olarak ücretsiz izinde gösterildiğini, bu dönemde müvekkilinin çalışamadığı ve gelir elde edemediğini ekonomik olarak oldukça sıkıntı çektiğini, müvekkilinin çalıştığı dönemden alması gereken 12.000 Sterlin alacağının da davacı tarafından ödenmediğini, müvekkilinin daha da zor duruma düştüğünü, taraflar arasında akdedilen 18.03.2021 tarihli Arabuluculuk Anlaşma Belgesi ile 12.000 Sterlinin 18.03.2021 tarihinde müvekkiline ödenmesine karar verildiğini, davacının iş sözleşmesinin 11.
@@ -227,6 +245,8 @@ Cevap dilekçesinin ekinde sunulan, davalı işçi tarafından davacı işverene
 Davacı vekilinin istinaf itirazlarının KABULÜ ile, Muğla Asliye Ticaret Mahkemesi'nin 07/07/2022 tarihli 2022/513 Esas ve 2022/719 Karar sayılı kararının HMK 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2022/706 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778847600)
 
 Taraflar arasında akdedilen 22.07.2016 tarihli “Gayrimenkul Satış Vaadi Sözleşmesi” incelendiğinde, sözleşmenin İstanbul ili, Kadıköy İlçesi ... Mahallesi, ... pafta, ... ada ... parselde bulunan ana gayrimenkuldeki “...” isimli proje hakkında olduğu, satın alınacak bağımsız bölümün 10. kat, 214 no'lu bağımsız bölüm olduğu. İlgili taşınmazın net m2 59,50, brüt m2 97,33 alana sahip olduğu, sözleşmede gayrimenkulün satış fiyatının 442.365,00 TL. + KDV ilave edilmiş haliyle toplam satış yapım bedeli olarak belirlendiği, ödeme şeklinin, sözleşme ekindeki ödeme planına göre yapılacağı konusunda anlaşmaya varıldığı, bu ödeme planına göre, ön kaporanın peşin ve nakit olarak belirtilen banka hesabına ödenmesi gerektiği, vadeli ödemelerin ise ödeme planındaki tarih ve vadeler kapsamında satıcıya ibraz edilen çek veya senet marifetiyle yapılmasının ön görüldüğü toplam satış değerinin 437.985,00 TL. olduğu anlaşılmıştır.
 Alıcının satış bedelinin ödemesini satıcıya sözleşmenin eki olan ödeme planında belirtilen koşullara göre yapacağını kabul ve taahhüt ettiği, bağımsız bölümün tesliminin, satıcı tarafından inşaat ruhsatı alınmasından itibaren 24 ay içerisinde alıcıya anahtar teslim olacak şekilde kararlaştırıldığı, bu sürelere iskan alma süresinin dahil olmadığı, taşınmazın devredilme şartının alıcının satıcıya verdiği senetlerin ödenmesi ve tüm yükümlülüklerin alıcı tarafından yerine getirilmesine bağlı olduğu anlaşılmaktadır. Mahkememizin ön inceleme duruşmasında, satış bedelinin davacı tarafından davalıya ödenmiş olduğu hususunda uyuşmazlık olmadığı ve bu durumun davacı ve davalı tarafın imzalarıyla kabul edildiği anlaşılmıştır. Davalı taraftan projeye ilişkin tüm ticari kayıtlar ve mücbir sebeplere ilişkin resmi yazışmalar talep edilmiş, davacı tarafa davalı tarafın ödeme güçlüğü ve mal kaçırma iddiasına ilişkin somut delillerini bildirmesi için ön inceleme duruşmasında kesin süre verilmiştir. Ayrıca satışa konu gayrimenkulün bulunduğu inşaatta keşfen inceleme yapılmıştır. Taraflar arasında 22.07.2016 tarihinde, İstanbul ili, Kadıköy ilçesi, ... Mahallesi, ... Pafta, ... Ada, ...

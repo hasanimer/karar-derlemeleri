@@ -76,6 +76,8 @@ Bu durumda; bilirkişi olarak görev yapan davacının iki ay süreyle geçici o
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/2441 E., 2025/46 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209718400)
+
 Yönetmelik'in 16. maddesinin 12. fıkrası, "Hakem, çözümü hukuk dışında özel veya teknik bilgiyi gerektiren hallerde, taraflardan birinin talebi üzerine yahut kendiliğinden, bilirkişinin oy ve görüşünün alınmasına karar verir. Hakemler hakkındaki yasaklılık ve ret sebepleriyle ilgili kurallar, bilirkişiler bakımından da uygulanır. Bu kapsamda, hakem ve bilirkişi ile taraf ve bilirkişi arasındaki ilişki bakımından 17 nci ve 18 inci maddeler kıyasen uygulanır. Komisyon Müdürü Müsteşarlığın belirleyeceği esaslar çerçevesinde her yıl hakemlerin başvuracakları bilirkişi listesini düzenler. Bilirkişiler bu listelerden seçilir. Bilirkişiye, sarf etmiş olduğu emek ve mesaiyle orantılı bir ücret ile varsa diğer giderleri ödenir. Bu konuda, Adalet Bakanlığınca çıkarılan ve her yıl güncellenen tarifenin asliye ticaret mahkemelerinde görülecek işler için uygulanacak kısmı esas alınır.
 Komisyon Müdürü, Müsteşarlığın belirleyeceği esaslar çerçevesinde söz konusu tarifenin uygulanmasına ilişkin işlemleri yürütür." şeklinde iken, 14/06/2018 tarih ve 30451 sayılı Resmi Gazete'de yayımlanan dava konusu Yönetmelik değişikliği ile "Hakem, çözümü hukuk dışında özel veya teknik bilgiyi gerektiren hallerde, taraflardan birinin talebi üzerine yahut kendiliğinden, bilirkişinin oy ve görüşünün alınmasına karar verir. Hakemler hakkındaki yasaklılık ve ret sebepleriyle ilgili kurallar, bilirkişiler bakımından da uygulanır. Bu kapsamda, hakem ve bilirkişi ile taraf ve bilirkişi arasındaki ilişki bakımından 17 nci ve 18 inci maddeler kıyasen uygulanır. Komisyon Başkanlığı Müsteşarlığın belirleyeceği esaslar çerçevesinde her yıl hakemlerin başvuracakları bilirkişi listesini düzenler. Müsteşarlığın belirleyeceği esaslar doğrultusunda bilirkişiler bu listelerden seçilir. Bilirkişi ücret tarifesi Komisyon Başkanlığının görüşü alınarak Müsteşarlıkça belirlenir. Fiilen sigorta hakemliği ya da itiraz hakemliği yapan kişi, Komisyon tarafından oluşturulan bilirkişi listesinde yer alamaz." şeklinde değiştirildiği, …
 
@@ -85,9 +87,13 @@ Yukarıda özetlenen gerekçeyle kısmen davanın reddine …
 
 ## Danıştay 10. D. 2020/3598 E., 2024/4073 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119052000)
+
 DAVACININ_İDDİALARI : Sigorta eksperi ve Sigorta Tahkim Komisyonu nezdinde bilirkişi olarak görev yaptığını belirten davacı tarafından; sıra usûlüne yönelik düzenlemenin dayanağı olan Sigortacılıkta Tahkime İlişkin Yönetmelik'in 16. maddesinin 12. fıkrasında, Komisyon Başkanlığınca, Müsteşarlığın belirleyeceği esaslar çerçevesinde her yıl hakemlerin başvuracakları bilirkişi listesinin düzenleneceğinin, belirlenecek esaslar doğrultusunda bilirkişilerin bu listelerden seçileceğinin belirtildiği; ancak bilirkişilerin sıra ile seçileceğine ilişkin düzenleme bulunmadığı, bu nedenle 5684 sayılı Kanun'un 30. maddesinin 23. fıkrası uyarınca 6100 sayılı Hukuk Muhakemeleri Kanunu'nun uygulanması gerektiği, atıf yapılan 6100 sayılı Kanun'da sıra usûlü atama söz konusu olmadığından dava konusu düzenlemenin hukuka aykırı bulunduğu, ayrıca bilirkişi atamasının yapıldığı sistemde sigorta eksperinin hizmet verdiği sigorta şirketlerine bilirkişi olarak atanamaması yönünde bir kısıtlamanın bulunduğu, bu kısıtlamalar nedeniyle kendisinin bilirkişi olarak atandığı dosya sayısının oldukça azaldığı, getirilen bu kısıtlamaların yasal dayanağının bulunmadığı ileri sürülmektedir.
 
 ## Danıştay 10. D. 2020/2709 E., 2024/4072 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123978700)
 
 Davalı Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumu Başkanlığı (Hazine ve Maliye Bakanlığı) tarafından, dava konusu dikkate alındığında 2575 sayılı Danıştay Kanunu'un 24. maddesi kapsamında sayılan davalardan olmadığından davanın İdare Mahkemesinde görülmesi gerektiği, davanın süresinde açılmadığı, dava konusu işlemlerin mevzuat çerçevesinde yapıldığı savunulmaktadır.
 
@@ -98,19 +104,27 @@ Yine Onuncu Dairenin E:2017/1527 esasında; "19/01/2016 tarih ve 29598 sayılı 
 
 ## Danıştay 10. D. 2020/67 E., 2024/4070 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122374900)
+
 DAVALININ_SAVUNMASI :
 5684 sayılı Sigortacılık Kanunu'nun 30. maddesinin 21. fıkrası uyarınca çıkarılan Sigortacılıkta Tahkime İlişkin Yönetmelik'in 16. maddesinin 12. fıkrasında, Komisyon Başkanlığının, Bakanlığın belirleyeceği esaslar çerçevesinde her yıl hakemlerin başvuracakları bilirkişi listesini düzenleyeceğinin kural altına alındığı, söz konusu kuralın uygulanması amacıyla Bakanlıklarınca (mülga Hazine Müsteşarlığı) Sigorta Tahkim Komisyonu Nezdinde Bilirkişilik Yapacaklara İlişkin Usul ve Esaslar'ın hazırlandığı ve söz konusu düzenleme aleyhine açılan dava sonucunda bilirkişiliğe ilişkin düzenlemenin yönetmelik ile yapılması gerektiği gerekçesi ile yürütmenin durdurulmasına karar verildiği, bu çerçevede anılan yargı kararı ile mevzuat dikkate alınarak hazırlanan dava konusu Sigorta Tahkim Komisyonu Bilirkişilik Yönetmeliği ile bu Yönetmelik'e istinaden bilirkişi listesi oluşturması işleminin hukuka uygun olduğu, sigortacılığın teknik uzmanlık gerektiren bir yapıya sahip olduğu, bu nedenle, sigortacılıkta tahkim yargılamasında, konusunda uzman ve yetkin kişilerden faydalanabilmek amacıyla bilirkişi listesi oluşturulması ihtiyacının doğduğu, nitekim alanında uzman kişilerin Komisyon nezdinde
 bilirkişi olarak görev yapmasını sağlayacak dava konusu işlemin ihdas edildiği, kamu yararı gözetilerek yapılan işlemin hukuka aykırı olduğu iddiasının yerinde olmadığı, diğer yandan, 5684 sayılı Kanun'un 1. maddesinin 2. fıkrası uyarınca, sosyal güvenlik kurumları, Türkiye İhracat Kredi Bankası Anonim Şirketi ile Kanun'un denetimle ilgili hükümleri hariç olmak üzere özel kanunlarına göre sigortacılık faaliyetinde bulunan diğer kuruluşların bu Kanun kapsamında olmadığı, bu çerçevede, özel sigortalar ile sosyal sigortaların farklı düzenlemelere/prensiplere tabi olduğu dikkate alındığında, davacının Sosyal Güvenlik Kurumuna ilişkin edinmiş olduğu deneyimin, Sigorta Tahkim Komisyonunda bilirkişi olabilmek için dikkate alınması gerektiği iddiasının yerinde olmadığı, sonuç olarak, dava konusu mevzuatın hukuka uygun olarak ihdas edildiği, davanın reddi gerektiği savunulmaktadır.
 
 ## Danıştay 10. D. 2024/5050 E., 2024/3391 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180201000)
+
 Bu durumda, davacı tarafından Adana Bilirkişilik Bölge Kurulu listesine kayıtlı olarak bilirkişilik yapmakta iken, 1 yıl süre ile geçici olarak bilirkişilik listesinden ve sicilinden çıkarılmasına ilişkin Adana Bilirkişilik Bölge Kurulunun ... tarih ve ... sayılı kararı ile bu karara karşı yaptığı itirazın reddine dair ... tarih ve ... sayılı kararın iptali istemiyle açılan dava, 2577 sayılı Kanun'un 46. maddesinde sayılan temyize tabi davalar arasında yer almadığından, ... Bölge İdare Mahkemesi ... İdari Dava Dairesince davacının istinaf başvurusunun reddi yönünde verilen karar her ne kadar temyiz yolu açık olmak üzere verilmişse de kesin olup, temyizen incelenmesine hukuki olanak bulunmamaktadır.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/2442 E., 2024/352 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109522200)
+
 04/02/2011 tarih ve 27836 sayılı Resmî Gazete'de yayımlanan 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 268., 274. ve 445. maddelerine, 08/04/2012 tarih ve 28258 sayılı Resmî Gazete'de yayımlanan Bölge Adliye Mahkemesi Adli Yargı Adalet Komisyonlarınca Bilirkişi Listelerinin Düzenlenmesi Hakkında Yönetmelik'in 13. maddesine yer verildikten sonra, …
 
 ## Danıştay 10. D. 2019/11811 E., 2023/7363 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1062916300)
 
 Davalı Türkiye Sigorta, Reasürans ve Emeklilik Şirketleri Birliği Başkanlığı tarafından, usûle ilişkin olarak, Kurumlarının 5684 sayılı Kanun uyarınca faaliyet gösteren kamu kurumu niteliğinde bir meslek kuruluşu olduğu, Sigorta Tahkim Komisyonunun ise aynı Kanun uyarınca faaliyet gösteren bir kurum olduğu, bu nedenle, huzurda görülmekte olan davada idarelerinin taraf sıfatını haiz olmadığı; esasa ilişkin olarak, Sigorta Tahkim Komisyonunun adli yargıya alternatif bir yargılama mekanizması oluşturduğu, bu kapsamda tahkime özgü bilirkişilik usûl ve esaslarının dava konusu Yönetmelik ile belirlendiği, mevzuatın verdiği yetki uyarınca davacının başvurusunun değerlendirilmesinin hukuka uygun olduğu, davanın reddi gerektiği savunulmaktadır.
 
@@ -125,6 +139,8 @@ Anılan Kanun hükmü uyarınca çıkartılan ve 18/04/2019 tarih ve 30749 sayı
 Sigorta Tahkim Komisyonu tarafından yayımlanan Sigorta Tahkim Bilirkişileri 2019 Listesinin "Değer kaybı dahil motorlu araç sigortalarının hesaplanması" başlıklı kısmının, davacıya yer verilmemesi yönünden iptali istemi bakımından DAVANIN REDDİNE …
 
 ## Danıştay 10. D. 2019/11650 E., 2023/7362 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1062915600)
 
 Davalı Türkiye Sigorta Reasürans ve Emeklilik Şirketler Birliği Başkanlığı, usûle ilişkin olarak, Kurumlarının 5684 sayılı Kanun uyarınca faaliyet gösteren kamu kurumu niteliğinde bir meslek kuruluşu olduğu, Sigorta Tahkim Komisyonunun ise aynı Kanun uyarınca faaliyet gösteren bir kurum olduğu, bu nedenle, huzurda görülmekte olan davada idarelerinin taraf sıfatını haiz olmadığı; esasa ilişkin olarak, Sigorta Tahkim Komisyonunun adli yargıya alternatif bir yargılama mekanizması oluşturduğu, bu kapsamda tahkime özgü bilirkişilik usûl ve esaslarının dava konusu Yönetmelik ile belirlendiği, mevzuatın verdiği yetki uyarınca davacının başvurusunun değerlendirilmesinin hukuka uygun olduğu, davanın reddi gerektiği savunulmaktadır.
 
@@ -143,6 +159,8 @@ Sigorta Tahkim Komisyonunun … tarih ve … sayılı işlemi yönünden DAVANIN
 …
 
 ## Danıştay 6. D. 2023/2445 E., 2023/5899 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004278700)
 
 İdare Mahkemesince, ÇED raporunun tamamı hakkında bilirkişi incelemesi yaptırılmış ise de, ÇED raporunun, idarece henüz bütünüyle incelenmediği, dosyada yer alan tüm hususların Ek-3 Listede yer alan kriterler çerçevesinde değerlendirilmediği, dolayısıyla ÇED raporunda yer verilen muhtemel çevresel etkilerine ilişkin tespit edilen olumsuzlukların bertarafına veya kabul edilebilir düzeye indirilebilmesine ilişkin tedbirlerin yeterli olup olmadığı, yeterli görülmediği takdirde projede düzeltme vb. alternatif çözüm yolları ile eksikliği giderilip giderilemeyeceği hususunun değerlendirilmediği, davaya konu proje için verilen ÇED olumsuz kararının dayanağı ve dava konusu işlemin sebep unsuru olan "Santa Harabelerinin arkeolojik sit alanı ilan edilmesi, Yanbolu-Dumanlı (Santa) havzasının içerisinde kalan ve Yanbolu Vadisi'nden geçen turizm yolu niteliğindeki ulaşım güzergahı üzerinde yer alması, Yanbolu havzası içerisinden geçen Yanbolu Deresine bitişik konumda olması ve turizm açısından önemli doğal peyzaj alanının da bozulmasına neden olacağı, turizm faaliyetlerini olumsuz etkileyeceği" hususlarının denetlenmesi amacıyla sadece anılan hususlara ilişkin bilirkişi incelemesi
 yaptırılmasının uyuşmazlığın çözümü için yeterli olacağı değerlendirilmiştir.

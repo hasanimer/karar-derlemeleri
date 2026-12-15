@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2018/1087 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/407975900)
+
 Davacı, davalı ...'nın 17.7.2012 tarihinde aldığı vekalet ile diğer davalı şirketten olan işçilik alacağının tahsili için dava açıp takip ettiğini, davalı ...'nın diğer davalı şirketin uzlaşma teklifini kabul ederek sulh olduğunu ve kendisini haksız olarak 7.9.2013 tarihinde azlettiğini, vekalet ücretine ilişkin olarak 3.000,00 TL. dışında da bir ödeme yapılmadığını ileri sürerek, uzlaştığı 24.000,00 TL. üzerinden sözleşme ile kararlaştırılan % 15 oranı üzerinden hesaplanan vekalet ücreti bakiyesi ile karşı yan vekalet ücreti toplamı 4.128,00 TL.nin davalılardan müteselsilen ödetilmesini istemiştir.
 
 Davalı ... , davacı avukatın 20.000,00 TL. üzerinden dava açtığını ve karşı tarafla anlaşma ile 24.000,00 TL.nı haricen tahsil ettiğini ve davadan bu nedenle feragat ettiğini, sözleşmede kararlaştırılan ücret ile masrafları ödediğini savunmuş, davalı şirket de ortada bir sulhun bulunmadığını savunarak davanın reddini dilemiştir.
@@ -39,6 +41,8 @@ Dava konusu olayda da davacı, vekil olarak takip ettiği İş mahkemesi dosyas�
 SONUÇ:Yukarıda açıklanan 1. Bent gereğince, temyiz edilen kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/1073 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/407868600)
 
 Davacı, davalı kulüp ile dava dışı ... Ltd. şirketi arasında yapılan futbol karşılaşmaları yayın hakkı sözleşmesinden kaynaklanan uyuşmazlık nedeni ile dava dışı şirket tarafından davalı aleyhine açılan ve hakem heyetinde görülen davada avukatlığını yaptığını, tüm aşamalardaki avukatlık görevini yerine getirdiğini, davalı tarafça 27.11.2013 tarihinde haksız olarak azledildiğini, aralarında yazılı sözleşme bulunmadığını ve hakettiği vekalet ücretinin ödenmediğini ileri sürerek, fazla hakları kalarak 10.000 TL. akdi vekalet ücreti ile 90.475 TL. yasal vekalet ücretinin dava tarihinden yasal faizi ile ödetilmesini istemiş, ıslah ile talebini artırmıştır.
 
@@ -58,6 +62,8 @@ Mahkemece, Avukatlık Kanununun 171. maddesindeki düzenlemeler tartışılıp d
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle temyiz edilen kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/7086 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352404500)
 
 Davacılar vekili, müvekkilleri ile davalı şirket arasında imzalanan sözleşme gereğince davalıya hukuk muşavirliği ve avukatlık hizmeti verildiğini, bu sözleşmenin 1. maddesi gereğince davalıya ait Ar-Ge binasının yapım sözleşmesine aykırılık nedeniyle ... 4. Asliye Ticaret Mahkemesi'nin 2007/552 Esas sayılı dosyasında inşaatı yapan ...
 
@@ -82,6 +88,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacıların 3. bentte,
 
 ## Yargıtay 13. HD 2017/6255 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352863300)
+
 Davacı, üçüncü şahıstan temlik aldığı alacağının tahsili için davalı avukata vekalet verdiğini, temlik sözleşmesinde davalı avukatın görevlendirileceğinin ve verilecek ücretin düzenlendiğini fakat davalının gerekli özen yükümlülüğüne uymadığını bu nedenle azlettiğini, tahsil ettiği 10696,95 TL yi uhdesinde tuttuğunu ve hesap vermediğini, takip ettiği dosyalar için fazladan 2500 TL masraf aldığını, sözleşme gereği iade etmesi gereken 10.000 TL teminat miktarını iade etmediğini, icra dosyalarında sıra cetveline itiraz etmediğini, borçlunun bir kısım taşınmazlarında haciz istemediğini, kıymet takdir raporuna itiraz etmediğini bu şekilde alacağını tahsil etmesini engellediğini ve kendisini 30.000 TL zarara uğrattığını ileri sürerek, bu alacaklarının tahsiline karar verilmesini istemiş fazlaya ilişkin haklarını saklı tutarak dava değerini 53196,95 TL olarak göstermiştir.
 
 Davalı, davacıya birden fazla hukuki yardımda bulunduğunu, işini özenle yerine getirdiğini, davacının herhangi bir zarara uğramadığını ve usulüne uygun hapis hakkını kullandığını savunarak davanın reddini dilemiştir.
@@ -99,6 +107,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün davacılar yarar
 
 ## Yargıtay 15. HD 2016/2211 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/194823500)
+
 Davacı yüklenici ile davalı kooperatifi temsilen kooperatif yönetim kurulu arasında tarihsiz, mülkiyeti davalı kooperatife ait Kartal İlçesi sınırları içersinde bulunan .. ada 4 ve 7 parsellerin imar planlarında gerekli tadilatları yaparak imara açılması konusunda sözleşme imzalanmıştır. Davacı sözleşmenin yüklenicisi, davalı ise iş sahibi konumundadır. Sözleşmenin "ödemeler" başlıklı 6. maddesinde iş bedelinin nasıl ödeneceği kararlaştırılmış olup, maddede aynen "İmar plan tadilatının, ... tarafından yapılıp sonuçlandırılmasından ve durumun yazılı olarak Kooperatife iletildiği tarihten itibaren 6 (altı) ay içerisinde sözleşme konusu arsanın yapılan bu işlerin takibinin bedeli olarak satış bedelinin %25 (yüzde yirmi beş) verecektir. Ya da kooperatif bu süre içinde bu arsayı ya kendisi ya da başkalarına yaptırması halinde toplam inşaat alanının %10'unun ...'a ait olduğunu dikkate alarak Kat Karşılığı İnşaat Sözleşmesi yapabilicektir." şeklindedir. Sözleşmenin 7. maddesinde ise ceza-i hükümler düzenlenmiştir.
 Davacı yüklenici de, üzerine düşen edimleri yerine getirmesine karşın vekillikten azledilmek suretiyle sözleşmenin davalı tarafından haksız feshedildiğini ileri sürerek ceza-i şartın tahsilini istemiştir. Az yukarda sözü edilen sözleşmenin iş bedeline ilişkin 6. maddesinin ikinci cümlesi yani kooperatife ait arsanın inşaat alanının %10'unun davacıya ait olduğu düşünülerek kat karşılığı inşaat sözleşmesi yapılması gerektiğine dair hükmü, sözleşmenin geçerli kabul edilmesi halinde davacı iş bedelini talep ederken toplam inşaat alanının %10'unun adına tescilini talep hakkı doğuracağından, sözleşme, gayrimenkul mülkiyetini nakil borcu doğuran bir sözleşmedir. Bu nitelikdeki bir sözleşmenin geçerli olabilmesi için, sözleşmenin resmi şekilde yapılması zorunludur. Kaldı ki, sözleşmeyi imzalayan yönetim kuruluna kooperatifin taşınmazları üzerinde tasarruf hakkı veren bir genel kurul kararı da dosyaya sunulamamıştır. Şu halde bu sözleşmenin geçerliliğinden söz edilemez. Geçersiz bir sözleşmede yer alan ceza-i şart da geçersiz olacağından davacı sözleşmede yer alan ceza-i şartın tahsilini isteyemez.
 
@@ -107,6 +117,8 @@ Davacı yüklenici de, üzerine düşen edimleri yerine getirmesine karşın vek
 SONUÇ: Yukarıda 1. bentte açıklanan sebeplerle davacı vekilinin tüm temyiz itirazlarının reddine, 2. bent uyarınca davalı vekilinin temyiz itirazlarının kabulüyle kararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/31650 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/123998000)
 
 Davacı, davalılardan A.. Ş.., N.. Y.. ve R..
 
@@ -129,6 +141,8 @@ SONUÇ : 1. bentte açıklanan nedenlerle temyiz edilen hükmün davalılar yara
 
 ## Yargıtay 13. HD 2015/26538 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/176126200)
+
 Davacı avukat, 6.8.2003 tarihli vekaletname ile, bir kısım dava ve hukuki işlemleri takip ve sonuçlandırmak üzere davalı tarafından vekil tayin edildiğini, önalım, muhdesat aidiyet tespiti ve ortaklığın giderilmesi davalarında davalıyı temsil ettiğini, görevini özenle ve gereği gibi yerine getirmiş olmasına rağmen, davalı tarafından 17.8.2006 tarihli azilname ile haksız olarak azledildiğini, vekalet ücretlerinin ise ödenmediğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere, şimdilik 6.000,00 TL vekalet ücreti alacağının, azil tarihinden itibaren işleyecek faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı, azlin haklı olduğunu savunarak, davanın reddini dilemiştir.
@@ -149,6 +163,8 @@ SONUÇ: Yukarıda (1) ve (2) no’lu bentlerde açıklanan nedenlerle temyiz edi
 
 ## Yargıtay 13. HD 2015/23708 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/175611400)
+
 Davacı, 2005 yılında dava dışı .... ile yapmış olduğu vekalet sözleşmesi gereğince, adı geçen şirkete ait dava ve icra dosyalarını takip ettiğini, dava dışı şirketin, 2007 yılında davalı şirkete satıldığını, 2009 yılı Aralık ayında da tüzel kişiliğinin sona erdiğini, taraflar arasındaki e mail yazışmalarından anlaşılacağı üzere, talebine rağmen davalı tarafından kendisine vekaletname verilmediğini, bu nedenle davalı şirkete devreden dosyaları takip olanağının kalmadığını, bir kısım dosyalara ilişkin vekalet ücretlerinin hiç ödenmediği gibi, diğer bir kısım dosyalara ilişkin ise bakiye ücretlerinin ödenmediğini ileri sürerek, dava dilekçesinde ayrı ayrı belirtmiş olduğu, gerek sözleşme gerekse mahrum kaldığı karşı taraf vekalet ücreti alacakları ile, 10.000 TL bulunduğu yerden ayrılma tazminatı, 192 TL masraf alacağı ve 10.000 TL de manevi tazminatın, fazlaya ilişkin hakları saklı kalmak üzere, faiziyle birlikte tahsiline karar verilmesini istemiştir.
 
 Davalı, davacı avukat ile aralarında ücret sözleşmesi bulunmadığını, davacının dava dışı şirketin vekili olarak görevini gereği gibi yerine getirmediğini, dosyaların tahsil edilemediği gibi, tahsil aşamasına da getirilemediğini, talep edilen ücretlerin de haksız ve fahiş olduğunu, davacının kendilerinden ücret talep edemeyeceğini savunarak, davanın reddini dilemiştir.
@@ -164,6 +180,8 @@ Ne var ki vekalet sözleşmesinin, temelde güvene dayalı bir sözleşme olduğ
 SONUÇ : 1. bentte açıklanan nedenlerle, temyiz edilen hükmün taraflar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/14029 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/173215200)
 
 Davacı, davalının avukatlığını üstlenerek davalı tarafından açılan boşanma davasını takip ettiğini,davanın devamı sırasında davalı tarafından haksız olarak azledildiğini, ancak vekalet ücretinin ödenmediğini,İstanbul barosu avukatlık ücret tarifesine göre 6.000 TL olan alacağının tahsili amacıyla davalı aleyhine icra takibi yaptığını, icra takibine karşı davalı tarafından yapılan itiraz üzerine takibin durduğunu ileri sürerek itirazın iptali ile icra inkar tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -181,6 +199,8 @@ Mahkemece değinilen bu yön gözetilerek, davacının ancak hukuki yardımın b
 SONUÇ: Yukarıda 1.bentte açıklanan nedenle davalının sair temyiz itirazlarının reddine, 2. bentte açıklanan nedenle temyiz olunan kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2014/19583 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102179500)
 
 Davacı vekili, davalı şirket ortaklarından olan muris Ö..A..ın 13/11/2009 tarihinde ölmesi nedeniyle müvekkilinin oldukça zor günler yaşadığını, eşinin ölümünün üzerinden henüz bir ay dahi geçmeden 05/12/2009 tarihinde aile büyüklerinin de baskısıyla firmaya dair tüm yetkilerini ortağı olan A..
 

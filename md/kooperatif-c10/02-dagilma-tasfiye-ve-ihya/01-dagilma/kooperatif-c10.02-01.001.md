@@ -42,6 +42,8 @@ Satış kararında ilanın belediye aracılığıyla yapılacağına ilişkin bi
 
 ## Danıştay Vergi Dava Daireleri Kurulu 2025/187 E., 2025/705 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198110600)
+
 Davacı kooperatifin tüzel kişiliğinin ısrar kararının verilmesinden sonra sona erdiğinin anlaşılması karşısında İdari Yargılama Usulü Kanunu'nun 26. maddesindeki kural dikkate alınmak suretiyle yeniden karar verilmek üzere temyize konu ısrar kararının bozulması gerekmektedir.
 
 …
@@ -49,6 +51,8 @@ Davacı kooperatifin tüzel kişiliğinin ısrar kararının verilmesinden sonra
 2- ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının ONANMASINA …
 
 ## Danıştay 13. D. 2023/3407 E., 2024/513 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111655400)
 
 Esas yönünden ise, davacı ile davalı idare arasında 2019 yılında Kayseri Havalimanı Taksi Hizmetleri Kiralama İhalesine ilişkin sözleşmenin imzalandığı ve sonrasında ise yeniden ihaleye çıkılmayarak kira sözleşmesinin süresinin uzatılması suretiyle hizmetin devam ettirildiği, dava dışı başka bir kooperatif tarafından Kayseri Havalimanı taksi hizmetlerinin yürütülmesi amacıyla imzalanan sözleşme süresinin dolacak olması nedeniyle taksi hizmetleri için ihale yapılması talebiyle yapılan başvuruların reddine ilişkin işlemlerin dava konusu edildiği, ... Bölge İdare Mahkemesi ...
 İdari Dava Dairesi'nin ... tarih E:..., K:...; ... tarih ve E:..., K:... sayılı kararlarıyla dava konusu işlemlerde hukuka uygunluk bulunmadığına karar verilmesi üzerine, Mahkeme kararının uygulanması amacıyla davalı idarece yeniden ihale sürecinin başlatıldığı, davacı kooperatif tarafından, kira sözleşmelerinin feshedilmemesi nedeniyle sözleşme hükümleri uyarınca sözleşmenin bir yıl daha uzamış sayılacağı ve 2023 yılında da 8 ay boyunca kira bedeli adı altında ödeme yapıldığı, hâli hazırda kiracı oldukları yere ilişkin olarak yeniden kiralama ihalesi yapılamayacağı ileri sürülmüş ise de, davalı idarece yeniden ihaleye çıkılmasının dayanağı olan ... Bölge İdare Mahkemesi ...
@@ -60,6 +64,8 @@ Davanın yukarıda özetlenen gerekçeyle reddi yolundaki...İdare Mahkemesi'nin
 
 ## Danıştay 13. D. 2019/4440 E., 2023/5288 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047903200)
+
 Dağıtıcı lisansı sahibi davacı şirket hakkında farklı fiiller sebebiyle idari para cezası verilmesine ilişkin ... tarih ve ... sayılı Kurul kararı alınmış, anılan kararın "Sınırlı Sorumlu ... Kooperatifi" ile olan bayilik sözleşmesinin feshini Kurum'a süresi içerisinde bildirmediğinden bahisle 5015 sayılı Kanun'un 19. maddesinin yedinci fıkrası uyarınca 70.000,00-TL idari para cezası verilmesine ilişkin kısmının iptali ile yapılan ödemenin ödeme tarihinden itibaren işleyecek yasal faiziyle birlikte iadesi istemiyle bakılan dava açılmıştır.
 
 …
@@ -67,6 +73,8 @@ Dağıtıcı lisansı sahibi davacı şirket hakkında farklı fiiller sebebiyle
 Dava konusu işlemin iptaline ve yapılan ödemenin ödeme tarihinden itibaren işleyecek yasal faizi ile birlikte davacıya ödenmesine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesi'nin ... tarih ve E:...
 
 ## Danıştay 4. D. 2021/1053 E., 2023/4767 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021473200)
 
 Vergi Mahkemesinin …
 
@@ -111,9 +119,13 @@ Sözü edilen yasa kurallarında, idari yargıda istinaf başvurusunu inceleyen 
 
 ## Danıştay 4. D. 2022/7008 E., 2023/2327 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986130100)
+
 6102 sayılı Türk Ticaret Kanunu'nun geçici 7. maddesinde, maddede belirtilen hâlleri tespit edilen ya da bildirilen anonim ve limited şirketler ile kooperatiflerin tasfiyeleri ve ticaret sicilinden kayıtlarının silinmesinin, ilgili kanunlardaki tasfiye usulüne uyulmaksızın bu madde uyarınca yapılacağı hükme bağlanmış olup maddede geçen şirket ve kooperatifler için kendine özgü bir tasfiye ve ticaret sicilinden silinerek tüzelkişiliğin sona erme süreci öngörülmüştür.
 
 ## Danıştay Vergi Dava Daireleri Kurulu 2021/795 E., 2022/1091 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851913700)
 
 1163 sayılı Kooperatifler Kanunu'nun "Kooperatiflerin Dağılması" başlıklı Yedinci Bölümü'nde kooperatiflerin dağılması ve tasfiyesine ilişkin düzenlemelere yer verilmiş olmakla birlikte tasfiye kapandıktan sonra ek tasfiye işlemlerinin zorunlu olması halinde uygulanacak usul ayrıca düzenlenmemiştir. Ancak aynı Kanun'un "Çeşitli Hükümler" başlıklı Dokuzuncu Bölümü'nün "F) Anonim şirket hükümlerine atıf" başlıklı 98. maddesinde de bu Kanun'da aksine açıklama olmayan hususlarda Türk Ticaret Kanunu'ndaki anonim şirketlere ait hükümlerin uygulanacağı belirtilmiştir.
 
@@ -122,6 +134,8 @@ Sözü edilen yasa kurallarında, idari yargıda istinaf başvurusunu inceleyen 
 2- ... Vergi Mahkemesinin ... tarih ve E:..., K:... sayılı ısrar kararının BOZULMASINA …
 
 ## Danıştay 4. D. 2016/14603 E., 2021/2491 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/682669900)
 
 Dosyada mevcut bilgi ve belgeler ile ticaret sicil gazetelerinin birlikte incelenmesinden, davacı kooperatifin, Türk Ticaret Kanunu'nun geçici 7. maddesi uyarınca süresi içerisinde bildirimde bulunulmadığından bahisle 26/05/2015 tarihinde ticaret sicilinden re'sen silindiği, bu hususunda 01/06/2015 tarihli ve 8831 sayılı Ticaret Sicili Gazetesinde ilan edildiği görülmüştür.
 
@@ -132,6 +146,8 @@ Bu durumda; davacı kooperatifin, dava açıldığı tarihten önce tüzel kişi
 Temyize konu … Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay Vergi Dava Daireleri Kurulu 2019/308 E., 2019/900 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/558234400)
 
 İLGİLİ MEVZUAT: 5520 sayılı Kurumlar Vergisi Kanunu'nun 01/01/2006 tarihinden itibaren geçerli olmak üzere 21/06/2006 tarihinde yürürlüğe giren "Muafiyetler" başlıklı 4. maddesinin (1) numaralı fıkrasının uyuşmazlık konusu dönemde yürürlükte bulunan (k) bendinde, tüketim ve taşımacılık kooperatifleri hariç olmak üzere, ana sözleşmelerinde sermaye üzerinden kazanç dağıtılmaması, yönetim kurulu başkan ve üyelerine kazanç üzerinden pay verilmemesi, yedek akçelerin ortaklara dağıtılmaması ve sadece ortaklarla iş görülmesine ilişkin hükümler bulunup, bu hükümlere fiilen uyan kooperatifler ile bu kayıt ve şartlara ek olarak kuruluşundan inşaatın bitim tarihine kadar yönetim ve denetim kurullarında, söz konusu inşaat işlerini kısmen veya tamamen üstlenen gerçek kişilerle tüzel kişi temsilcilerine veya Kanun'un 13. maddesine göre bunlarla ilişkili olduğu kabul edilen kişilere veya yukarıda sayılanlarla işçi ve işveren ilişkisi içinde bulunanlara yer vermeyen ve yapı ruhsatı ile arsa tapusu kooperatif tüzel kişiliği adına tescil edilmiş olan yapı kooperatiflerinin kurumlar vergisinden muaf olduğu hükme bağlanmıştır.
 Parantez içi düzenleme ile de yapı koperatiflerinin kendilerine ait arsalarını kat karşılığı vererek her bir hisse için bir iş yeri veya konut elde etmelerinin ortak dışı işlem sayılmayacağı belirtilmiştir.
@@ -144,11 +160,15 @@ Vergi Mahkemesinin, ... tarih ve E:..., K... sayılı ısrar kararının BOZULMA
 
 ## Danıştay 8. D. 2004/1572 E., 2004/4798 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17931000)
+
 Bu durumda, dava konusu encümen kararının dayandığı gerekçenin somutlaştığı kooperatife kiraya verme işlemi idari yargı yerince iptal edilmiş ve hukuken geçerliğini yitirmiş olduğundan, halen varlığından söz etmek olanaksızdır. Başka bir anlatımla, kooperatif ile yapılan kira bağıtı hukuken varolmadığından, bu sözleşmeden söz edilerek sözleşmelerin salt bu yönden ve kooperatife üye olunmadığı gerekçesiyle feshi olanağı yoktur. Ayrıca eski yöntemin bırakılması ise, oluşan hukuki durum karşında, kamu hizmetinin aksatılmaması ve kamu görevinin yürütülmesi zorunluluğu karşısında, yeni bir yaklaşımın sergilenmesini engelliyecek bir etken olarak da görülemez.
 
 Açıklanan nedenlerle, … İdare Mahkemesi kararının bozulmasına …
 
 ## Danıştay 8. D. 2003/4768 E., 2004/2218 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17924700)
 
 Bu itibarla, tüzel kişiliğe sahip bir kooperatifin kuruluşu ve bu niteliğinin sona ermesi durumları ile bir kamu hizmeti olan toplu taşımacılığın yürütülmesine ilişkin düzenlemeler birbirinden farklı olup, bu yüzden dava konusu işlem tesis edilirken tüzel kişiliği haiz bir kooperatife iş yaratmaktan ziyade, toplu taşımacılığa ilişkin kamu hizmetinin daha iyi ve verimli bir şekilde yürütülmesinde yeni bir kooperatife ihtiyaç olup olmadığı hususlarının öncelikle gözönünde bulundurulması gerekmektedir.
 
@@ -166,6 +186,8 @@ Ancak 1163 sayılı Kooperatifler Kanunu’nun 1. maddesinde 21.04.2004 tarihli 
 Anılan düzenlemeler yanında 1163 sayılı Kanun ile “ortaklık/şirket” olarak kabul edilen kooperatiflerin, sonrasında yürürlüğe giren 6102 sayılı TTK’nin 124. maddesi ile ticaret şirketi oldukları açıkça düzenlenmiştir.
 
 ## Yargıtay HGK 2025/99 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131868000)
 
 İlk Derece Mahkemesince verilen kararın davacı vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararının kaldırılarak yeniden esas hakkında hüküm kurulmak suretiyle davanın kabulüne karar verilmiştir.
 
@@ -185,6 +207,8 @@ Eldeki davada davalı kooperatifin 12.10.1993 tarihinde tescil ve ilan edilerek 
 
 ## Yargıtay HGK 2023/848 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966718100)
+
 Davacı vekili; müvekkili ve davalının S.S. ... Küçük Sanayi Sitesi Yapı Kooperatifinin üyesi olduklarını, 14.04.1991 tarihinde gerçekleşen kura çekimi sonucunda müvekkiline ...
 
 …
@@ -203,6 +227,8 @@ Davalı vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda
 
 ## Yargıtay HGK 2023/156 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887046000)
+
 Davacı vekili dava dilekçesinde; davalı kooperatifin en son 11.07.2008 tarihinde genel kurul toplantısı yaptığını, 1163 sayılı Kooperatifler Kanunu’nun 81 inci maddesinin 6 ncı bendi gereğince üç yıl üst üste olağan genel kurul toplantısının yapılmaması hâlinde kooperatifin dağılacağının düzenlendiğini, ancak kooperatif dağılmış olsa da bu durumun kooperatifin tasfiye edilip sicilden silindiği anlamına gelmediğini, kooperatifin münfesih olduğunun tespiti ve ücreti kooperatifin malvarlığından karşılanacak tasfiye heyeti atanması için bu davanın açılması gerektiğini ileri sürerek davalı kooperatifin münfesih olduğunun (dağıldığının) tespitine ve kooperatife tasfiye heyeti atanmasına karar verilmesini talep etmiştir.
 
 …
@@ -218,6 +244,8 @@ Davalı usulüne uygun dava dilekçesi tebliğine rağmen davaya cevap vermemiş
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Kanun’un 371 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2018/1176 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421424200)
 
 Dava itirazın iptali istemine ilişkindir.
 
@@ -236,6 +264,8 @@ Her ne kadar yerel mahkemece, davalı kooperatifin 27.09.2011 tarihinde ticaret 
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen ve yukarıda açıklanan ilave nedenlerle 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2015/1057 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112921500)
 
 Davalı vekili, davanın reddini istemiştir.
 

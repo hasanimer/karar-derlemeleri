@@ -34,6 +34,8 @@ Bu halde mahkemece AYM verilen iptal kararı doğrultusunda belirlenen esaslara 
 
 ## İstanbul BAM 15. HD 2020/1055 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/604495400) ⚠ Bedesten künyesindeki karar tarihi (12.10.2020) metindeki hüküm tarihiyle (13.10.2020) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Bu durumda mahkemece son bilirkişi raporunu düzenleyen bilirkişi kurulu ile mahallinde keşif yapılarak 2015/618 D.iş sayılı tespit raporunda belirtilen dava konusu faturaların kapsamına girdiği tespit edilen imalatların mahalline uygun olup olmadığı belirlenip, sözleşmedeki fiyatlarla fiyatlandırması yapılarak, fatura bedellerinin kadri marufunda bulunup bulunmadığının araştırılması, fatura bedellerinin kadri marufunda bulunmaması halinde, sözleşmede belirtilen rakamlara göre davacı alacağının hesaplanması ve sonucuna göre karar verilmesi gerekirken, elektrik konusunda uzman olmayan inşaat mühendisi bilirkişi tarafından piyasa rayiçlerine göre düzenlenen miktar ve bedeller esas alınmak suretiyle yazılı şekilde karar verilmesi hatalı olmuştur.Açıklanan nedenlerle, davalı vekilinin istinaf talebinin kabulü ile usul ve yasaya uygun bulunmayan yerel mahkeme kararının 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince kaldırılarak yukarıda açıklanan şekilde inceleme ve araştırma yapıldıktan sonra oluşacak uygun sonuç dairesinde bir karar verilmesi için dosyanın yerel mahkemesine gönderilmesine karar verilmesi gerekmiştir.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istinaf başvurusunun KABULÜNE, 2-İstanbul 9. Asliye Ticaret Mahkemesi'nin 01/02/2018 tarih, 2015/669 Esas, 2018/52 Karar sayılı kararının KALDIRILMASINA …
@@ -63,9 +65,13 @@ Buna göre, eldeki dosyaya baktığımızda davacının yaralanmasına neden ola
 
 ## İstanbul BAM 45. HD 2020/354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/621727900)
+
 DELİLLERİN DEĞERLENDİRMESİ VE GEREKÇE Dava, İİK.nun 285 ve devamı maddelerince açılan konkordato talebine ilişkindir. Davacı şirketlerin, dava tarihi itibariyle İstanbul Ticaret Sicil Memurluğu'na kayıtlı olduğu, ticari merkezinin Pendik/İstanbul adresinde bulunduğu, davanın İİK.nun 285/3 ve 154/1.maddesinde öngörülen yetkili mahkemede açıldığı anlaşılmaktadır. Mahkemece, davacı vekilinin vekaletnamesinde eldeki davayı açmak üzere özel yetkisine istinaden konkordato geçici mühleti verilmesi talebi üzerine davacı şirket hakkında 16/04/2018 tarihinde 3 ay süreyle geçici mühlet kararı verilmiş ve 3 kişilik konkordato geçici komiser heyeti görevlendirilmiş, 18/07/2018 tarihli celsede geçici mühlet kararı 2 ay uzatılmış,14/09/2018 tarihli konkordato geçici komiser heyeti raporu sonrası duruşma açılarak 17/09/2018 tarihinde geçici mühlet kararı kaldırılarak davacı şirketlerin konkordato taleplerin reddine, şirketlerin iflasına karar verilmiştir. Konkordato talep eden şirketlerin tüm mal varlıkların rayiç değerlerinin tespiti noktasında konkordato komiserlerin uzmanlık alanına giren konularda komiserler, diğer alanlarda uzman bilirkişiler atanmak suretiyle rapor alınmıştır.
 
 ## İstanbul BAM 3. HD 2020/207 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577020000)
 
 Bu tanımdan yola çıkılarak, gelir paylaşımlı inşaat sözleşmesinin unsurları; arsa sahibinin bağımsız bölümlerin satışından elde edilecek geliri paylaşma borcu altına girmesi (arsa sahibinin satışı bizzat yapması ya da satışın gerçekleştirilmesi için yükleniciye vekalet vermesi), yüklenicinin sözleşmede kararlaştırılan bağımsız bölümleri yapma; arsa sahibi adına satma ve alıcılara teslim borcu altına girmesi ve tarafların anlaşması olarak tespit edilebilir.Buna göre yapılan değerlendirmede;
 16.04.2012 tarihli protokolü imzalayan ...'ın şirket yetkilisi olmadığı; ancak bu belgenin dosyada hükme dayanak alınmadığı,18.06.2012 tarihli ek sözleşme ve teslim tutanağının 4. maddesinde tutanakta sayılanların haricinde sözleşmeye konu binların ve dairelerin eksiksiz ve noksansız teslim alındığının belirtildiği, bu belgede gizli ayıpların ayrık tutulduğu ancak tespit bilirkişi raporundaki kalemlerin gizli ayıp olup olmadığı yönünde ayırım yapılmadığı gibi tasdikli projenin değil sözleşmenin esas alındığının belirtildiği ve bilirkişinin ihtisası dışındaki konularda değerlendirme yapılmadığının belirtildiği, yargılama sırasında alınan bilirkişi raporlarında da bu hususlara açıklık getirilmediği, alınan ilk bilirkişi raporunda bilirkişilerin uzmanlık alanının mimarlık ve gayrimenkul değerlendirme olduğu, ikinci heyette de inşaat bilirkişilerinin yer almadığı anlaşılmaktadır.
@@ -80,6 +86,8 @@ K A R A R : Yukarıda açıklanan nedenlerle; Davacı ve davalının istinaf ba�
 …
 
 ## İstanbul BAM 9. HD 2019/3850 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555227600)
 
 Dava trafik kazasından kaynaklanan maddi tazminatı istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -97,10 +105,14 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı vekilinin istinaf
 
 ## İstanbul BAM 3. HD 2019/641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/496880500)
+
 İcra Müdürlüğünün .... sayılı dosyası getirtilmiş, banka dekontları, takibe konu faturalar,ticari defterler ile faturaların gönderildiğine ve teslim alındığına ilişkin kargo takip formu ve faturası delil olarak değerlendirilmiş, bilirkişi incelemeleri yaptırılmış, yapılan yargılama sonunda; davanın reddine karar verilmiştir.Davacı vekili istinaf başvurusunda önceki iddialarını tekrarla birlikte özet olarak; dosyaya rapor sunun üç bilirkişinin de uzmanlık alanının farklı olduğunu, hükme dayanak alınan bilirkişi raporunda bilirkişinin olayı tamamen borçlar hukukunu nazara alarak değerlendirdiğini, bilirkişinin dava konusu olan sigortacılık ve finansal kiralama hukuku ile ilgili uzman olmadığı sonucunu çıkardığını, davalarında tamir ve onarım bedelinin 66.088,87 Euro’luk kısmının sigorta firmasınca, müvekkili davacıya ödenmek üzere davalıya ödendiğini, davalının tamir ve onarım bedeli olarak kendisine ödenen bu bedeli tamir ve onarımı yapan müvekkiline ödemesi gerekirken ödeme yapmayarak uhdesinde tuttuğunu ve sebepsiz zenginleştiğini, mahkemece hatalı değerlendirme yapıldığını, malikin sigortadan aldığı bedel, müvekkili firmanın giderdiği tamir ve onarım bedeli olduğu hususunun
 gözden kaçırıldığını, davacı firmanın malın sigortalı olduğunu bildiğinden bu tamir ve onarım yükümlülüğü altına girdiğini ve yaptığı hizmet karşılığında malın maliki olana davalının bir menfaat elde ettiğini, onarım bedelinin tamamının davalıdan talep edilmediğini, finansal kiralama sözleşmesi gereği hasar gören makinenin tamiri için makinenin kiracı tarafından müvekkiline tesliminin makine sahibinin mülkiyet hakkını ortadan kaldırmadığını, getirilen hasarlı makine hasarı giderildikten sonra kanun gereği sigortadan alınan bedel mucibince davalıya fatura edildiğini ve davalının bu faturaya usulüne uygun itiraz etmediğini, Finansal kiralama kanunu ilgili hükümdeki “bu sorumluluk, ödenen sigorta miktarının karşılanmayan kısmı ile sınırlıdır” düzenlemesinin emredici bir hüküm olduğunu ileri sürerek kararın kaldırılmasını ve davanın kabulüne karar verilmesini talep etmiştir.Dava, Finansal Kiralama Sözleşmesine konu aracın hasara uğramasından dolayı onarım bedelinin ödenmemesi nedeniyle malikten tahsili için başlatılan takibe vaki itirazın iptali davasıdır.Finansal Kiralama Kanununun 13. maddesi "Kiracının Hak ve Borçlarını" düzenlemiştir.
 
 ## İstanbul BAM 14. HD 2018/1149 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/448591400)
 
 Davacı vekili, taraflar arasında alım satım ilişkisi bulunduğunu, faturalardan kaynaklı cari hesap alacağın tahsili için davalı aleyhine başlatılan icra takibinin itiraz sonucu durduğunu ileri sürerek itirazın iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 

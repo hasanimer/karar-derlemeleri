@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2025/455 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152167000)
+
 Mahkemece, yargılama aşamasında alınan bilirkişi raporu ile takip tarihi itibarıyla davacının davalılardan alacaklı olduğu miktarın tespit edildiği, alacağın likit olduğu gerekçesiyle davanın kısmen kabulüne, davalıların icra takip dosyasına itirazlarının 9.636.295,92 TL asıl alacak, 27.058,28 TL sigorta prim alacağı, 357.506,58 TL işlemiş faiz, 1.506,02 TL ihtar masrafı olmak üzere toplam 10.022.366,80 TL (davalı ...'in 9.636.295,92 TL asıl alacak, 27.058,28 TL sigorta prim alacağı, 330.524,95 TL işlemiş faiz, 1.506,02 TL ihtar masrafı olmak üzere toplam 9.995.385,17 TL'sinden sorumlu olmak üzere) üzerinden iptaline, takibin bu miktar üzerinden devamına, asıl alacağa takip tarihinden itibaren yıllık %25,20 oranında faiz işletilmesine, fazlaya ilişkin istemin reddine, hükmolunan meblağın %20'si oranında hesaplanan 2.004.473,36 TL icra inkar tazminatının (davalı ... hakkında hüküm kurulan miktarın %20'si oranında hesaplanan 1.999.077,03 TL kısmından sorumlu olmak üzere) davalılardan müteselsilen alınarak davacıya verilmesine karar verilmiştir.
 
 …
@@ -41,6 +43,8 @@ Yargılama aşamasında alınan ve banka kayıtları üzerine yerinde yapılan i
 Davacı vekilinin istinaf başvurusu ile davalılar ... ve ... vekillerinin karara ve ek karara yönelik istinaf başvurularının HMK'nun 353/(1)-b.1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/440 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131417700)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ...Usulüne uygun olarak açılmış bir icra takibinin dava şartı olduğu ve Mahkemenin yetkisinden önce incelenmesi gerektiği, icra dosyasında birkaç sayfası taranan 20.02.2019 tarihli sözleşmenin 5.2 maddesinde uyuşmazlıklarda yetkili mahkeme el yazısı ile İstanbul olarak doldurulmuş olmakla birlikte davacı vekilinin 01.02.2024 tarihinde sunduğu 20.02.2019 tarihli sözleşmenin 5.2 maddesinde yetkili mahkeme kısmının boş olduğu, sonradan, muhtemelen icra takibi açılmadan önce doldurulmuş olduğu anlaşılmıştır.
 
@@ -89,6 +93,8 @@ Davalılar vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusun
 
 ## İstanbul BAM 13. HD 2024/1936 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099597500)
+
 389 gereğince "Mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşması ya da tamamen imkansız hale gelmesi veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğmasından endişe edilmesi hallerinde, uyuşmazlık konusu hakkında ihtiyati tedbir kararı alınabilir." ihtiyat-i haciz-tedbir şerhi tesis edilmesi gerektiğini, Taleplerinin; borçlunun ve kefilinin re'sen yapılacak araştırma sonrasında davacı şirketin her türlü fer'isiyle birlikte alacak miktarını karşılayacak kadar tüm ayni ve nakdi malvarlığı üzerine ihtiyat-i haczin uygulanması olduğunu; ihtiyat-i haciz kararı verilebilmesi için İİK'nın 257.Maddesindeki şartların tamamının somut olaylarında mevcut olduğunu; son derece iyiniyetli, dürüst, emekçi müvekkilimiz yıllardır dişinden tırnağından yaptığı birikim ile eşinin de talebi ve önerisi üzerine şık bir işletme açmak mevcut itibarını ve çevresini bu işletmede ağırlamak hizmet sektörünün bir başka dalında faaliyet göstermek istediğini, bu konuda ünü o dönemde itibarı ve birçok ortaklığı bulunan ...'nun hem kurumsal hem kişisel varlığına güvenmiş ayrıca meseleyi hukuken mevcut koşullarda yasal olarak da düzenleme altına
 aldığını ancak gelinen noktada kuvvetle muhtemel ticari bir kaybın, maddi tehlikenin eşiğinde olduğunu; borçlu tarafın, hem alacaklı uhdesinde oluşturduğu güven ve itibarı ağır şekilde sarsmış hem de o dönemde aracı olan müşterek itibarlı dostların varlığı ile alacaklının duyduğu güven neticesinde son derece iyiniyetli, hoşgörülü ve yapıcı davranması karşısında onu suiistimale uğrattığını;
 
@@ -99,6 +105,8 @@ aldığını ancak gelinen noktada kuvvetle muhtemel ticari bir kaybın, maddi t
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2024/896 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043181900)
 
 Somut olayda davacı banka, teminat mektubunun nakde çevrilme koşulları gerçekleşmediği hâlde davalının teminat mektubunu haksız olarak nakde çevirdiğini, garanti ilişkisine aykırı davrandığını iddia ederek talepte bulunduğuna göre, teminat mektubunu nakde çeviren davalı şirketin, somut olayda davalı sıfatının bulunduğunun kabulü gerekir. Bu durumda, ilk derece mahkemesinin, davanın esasını inceleyerek hüküm vermesi gerekirken, davalının pasif husumet ehliyetinin yani davalı sıfatının bulunmadığına dair değerlendirmesi hukuka aykırı olmuştur. İlk derece mahkemesince deliller toplanmış olup ek tahkikat işlemi yapılmasına gerek olmadığı, ilk derece mahkemesince hukukun olaya uygulanmasında hata edildiği anlaşılmakla, HMK'nın 33, 355 ve 353/1.b.2. maddeleri uyarınca işin esasına dair hukuki değerlendirme Dairemizce aşağıdaki şekilde yapılmıştır:Öncelikle teminat mektubunun hukuki niteliğinin açıklanması gerekmektedir.
 13.12.1967 tarihli, 1966/16 Esas, 1967/7 Karar sayılı ve 11.06.1969 tarihli, 1969/4 Esas, 1969/6 Karar sayılı İBK'da, banka teminat mektuplarının hukuki niteliği itibariyle garanti sözleşmesi olduğu belirtilmiş, o tarihten bu yana hukuki niteleme konusunda uygulamada ve öğretide görüş birliği sağlanmıştır. Buna göre, banka ile teminat senedinin muhatabı arasında garanti sözleşmesi mevcuttur. Anılan 1967 tarihli İBK'da "...Bankanın sıfatı teminat veren olduğundan, taahhüdü esas sözleşmeyi yapan taraflardan ve esas akitten ayrı ve tamamen müstakildir. Bankanın taahhüdü lehtarın borcunun geçerliliğine ve varlığına bağlı olmaksızın garanti taahhüdü olarak tecessüm eder. Bir kimse, asıl borçlunun ileri sürebileceği itirazlara bakılmaksızın borcun yerine getirilmemesinden doğan zararın tazminini kabul etmesi halinde o kimseye garanti veren durumundadır. Üçüncü şahsın fiilini garanti eden, yani bu şahsın bir şey yapacağını başkasına vadeden şahıs müstakil bir taahhüt altına girmiştir." denilerek, teminat mektubunun hukuki niteliği açıklığa kavuşturulmuştur.
@@ -114,6 +122,8 @@ Eğer lehtar, garanti edilen alacağın her hangi bir nedenle sona erdiğini idd
 HÜKÜM: Yukarıda açıklanan gerekçelerle; HMK'nın 33, 355 ve 353/1.b.2. maddeleri uyarınca dosya üzerinden yapılan istinaf incelemesi sonucunda, davacı vekili tarafından ileri sürülen istinaf başvuru nedenleri yerinde olmamakla birlikte, ilk derece mahkemesince verilen hükmün gerekçesinin yukarıdaki şekilde resen düzeltilmesi gerektiğinden, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## Ankara BAM 21. HD 2024/130 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999639300)
 
 Davalılar vekili cevap dilekçesinde özetle; dava dışı asıl borçlu hakkında kesin mühlet kararı verildiğini, davacının bu karara rağmen kredi ilişkisini sona erdirdiğini, müvekkilleri aleyhine başlatılan icra takibinin hukuki dayanaktan yoksun olduğunu, asıl borçlunun ifa güçsüzlüğünde olmadığını, alacaklılar tarafından konkordato hükümlerine bağlı kalındığında borcun ödenmesinde herhangi bir problem çıkmayacağını, faiz oranının fahiş olduğunu bildirerek davanın reddini, kötüniyet tazminatına hükmedilmesini istemiştir.
 
@@ -131,6 +141,8 @@ Dairemiz kararından sonra yargılamaya devam eden mahkemece banka kayıtları �
 
 ## İstanbul BAM 14. HD 2023/2046 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979264100)
+
 Kefilin, sorumlu olduğu azamî miktarı, kefalet tarihini ve müteselsil kefil olması durumunda, bu sıfatla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girdiğini kefalet sözleşmesinde kendi el yazısıyla belirtmesi şarttır." düzenlemesi bulunmaktadır. Aynı Yasa'nın 586. maddesinde ise müteselsil kefalete yer verilmiştir. Anılan madde uyarınca kefil, müteselsil kefil sıfatıyla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girmeyi kabul etmişse alacaklı, borçluyu takip etmeden veya taşınmaz rehnini paraya çevirmeden kefili takip edebilir. Ancak, bunun için borçlunun, ifada gecikmesi ve ihtarın sonuçsuz kalması veya açıkça ödeme güçsüzlüğü içinde olması gerekir. Emsal Yargıtay Hukuk Genel Kurulunun 2018/689 Esas, 2018/1624 Karar ve 16.11.2018 tarihli ilamı ile; "....'Kefalet sözleşmesi davanın açıldığı tarihte yürürlükte bulunan 6098 sayılı Türk Borçlar Kanunu’nun (TBK) 581 ila 603 üncü maddeleri arasında düzenlenmiştir. Kefalet sözleşmesi Türk Borçlar Kanunu'nun 581 inci maddesinde “kefilin alacaklıya karşı, borçlunun borcunu ifa etmemesinin sonuçlarından kişisel olarak sorumlu olmayı üstlendiği sözleşme' şeklinde tanımlanmıştır.
 Kanunda yer alan bu tanıma göre kefalet sözleşmesi, alacaklı ile kefil arasında kurulan ve alacaklıya kişisel güvence sağlayan bağımsız nitelikte bir borç ilişkisidir. Müteselsil kefalet ise aynı Kanun’un 586. maddesinde yer almıştır. Bu maddeye göre; 'Kefil, müteselsil kefil sıfatıyla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girmeyi kabul etmişse alacaklı, borçluyu takip etmeden veya taşınmaz rehnini paraya çevirmeden kefili takip edebilir. Ancak, bunun için borçlunun, ifada gecikmesi ve ihtarın sonuçsuz kalması veya açıkça ödeme güçsüzlüğü içinde olması gerekir...'. Görüldüğü gibi kefalet sözleşmesi kişisel bir teminat sözleşmesidir. Diğer sözleşmeler gibi kefil ile alacaklının karşılıklı ve birbirine uygun iradelerinin birleşmesi ile meydana gelir. Bu sözleşme ile kefil, asıl borçlunun borcunu alacaklıya karşı ifa edememesi tehlikesini kişisel olarak üstlenmektedir. Kefalet borcunun feri karakteri, ferdileştirilmiş bir borç için tekeffülü zorunlu kılmaktadır.
 
@@ -146,6 +158,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle; A- Haklarındaki hükme karşı is
 
 ## İstanbul BAM 16. HD 2023/967 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919524400)
+
 Somut olayda da davacı aval verenin, 6102 sayılı Kanun'un 702 nci maddesinin ikinci fıkrası gereğince, sadece bonodaki senet metninden anlaşılan mutlak defileri ileri sürebileceği, asıl borçlu ile hamil arasındaki temel ilişkiden kaynaklanan senedin Faktoring İşlemlerinde Uygulanacak Usul ve Esaslar Hakkında Yönetmelik' in 8.Maddesi kapsamında, faktoring şirketinin müşterisinden alınan "ek teminat" niteliğinde olduğuna ve "bedelsizliğine" ilişkin şahsi defileri ileri süremeyeceği (bkz Yargıtay 11. Hukuk Dairesi'nin 13/02/2023 tarihli 2022/7462 Esas-2023/789 Karar sayılı kararı) kanaatine varılmıştır.
 Davacı aval verenin sorumluluğu, davaya konu senetlerin kendisi ya da asıl borçlu tarafından borcun ödenmesi ile sona erecekse de, davaya konu senet bedellerinin ödendiğine yönelik yazılı delil sunulmadığı, davacı vekilinin davaya konu bonoları, kefili olduğu faktoring sözleşmeleri ile ilişkilendiren "davacının kulüp başkanlığından ayrıldığına ve ayrılma tarihine kadarki davalı alacaklarının, kulübün TFF'den alacaklarının temliki suretiyle ödendiğine" ilişkin savunmasının ise yerinde olmadığı,mahkemece alınan bilirkişi raporundan, davalı alacaklının kat ihtarnamesi ve takip tarihi itibarıyla alacaklı olduğunun tespit edildiği, davacı tarafça takibe konu senetlerin ödendiğinin yazılı belge ile ispatlanamadığı anlaşılmakla, ilk derece mahkemesince davanın reddine karar verilmesi gerekirken, TTK 702. Madde hükmü göz önüne alınmaksızın yazılı gerekçe ile davanın kabulüne karar verilmesi yerinde olmadığından, davalı vekilinin istinaf başvurusunun kabulüne, mahkeme kararının kaldırılmasına, davanın reddine karar verilmiştir.
 
@@ -154,6 +168,8 @@ Davacı aval verenin sorumluluğu, davaya konu senetlerin kendisi ya da asıl bo
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-Davacı vekilinin istinaf isteminin 6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2023/280 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/901348100)
 
 Yerel mahkemece verilen karar ile;" dava dışı kredi asıl borçlusu ... ...'a müşterek borçlu ve müteselsil kefil olan davacı ... ...'ın sorumluluğunun sadece 22/12/2011 tarihli GKS ve kefalet sözleşmesi tairhinde kullanılan ve kapatılan 5.000,00.TL anapara tutarlı taksitli ticari kredi ile sorumlu olmadığı, bu kredinin kapatılması ile sorumluluğunun sona ermediği, dava sonra ... ... tarafından kullanılan kredilerden de sorumluluğunun aynen devam ettiği, dolayısıyla davaya konu olan 20/05/2016 tarihli 49.500,00.TL anapara tutarlı taksitli ticari krediden de 50.000,00.TL kefalet limitine kadar sorumlu olacağı anlaşılmakla hükme esas alınan bilirkişi raporunda davacının borcunun 71.608,47.TL olduğu anlaşılmakla ...
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2022/2706 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840632600)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:Tekmil dosya mündericatı birlikte değerlendirildiğinde; "...Dosyamızda alınan bilirkişi raporunda ve dava dilekçesinin ekindeki davalı için 30/09/2014 tarihli maliyet raporunda 105.793,79 TL maliyet belirlendiği ve davalının yapmış olduğu ödeme miktarının ise 136.923,74 TL olduğu görülmüştür, 15/06/2022 tarihinde resmi gazetede yayınlanan 7410 sayılı kanunun 2. maddesi ile Kooperatifler Kanunu'na eklenen geçici 11.
 
 …
@@ -33,6 +35,8 @@ Maddesi uyarınca yeniden yapılarak 308 üyeye tebliğ edilmesine 2014 yılı h
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 22/09/2022 tarih ve 2021/616 E - 2022/670 K sayılı kararın KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2022/1634 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849825500)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince; davalının ...
 
@@ -54,6 +58,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf başvurus
 
 ## İstanbul BAM 17. HD 2022/1257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/822908900)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, iddia, savunma ve bilirkişi raporuna göre; davacıların ret oyu kullanıp tutanağın sonunda muhalefet şerhini tutanağa yazdırdıkları, tutanağın 5. maddesinde kapalı otoparkların yapımı konusunda önceden yapılan üçlü protokolün işlemesine mani olan ve İstanbul Anadolu 2.
 
 …
@@ -69,6 +75,8 @@ kooperatif uygulamalarına ters olduğu, Genel kurulun hangi işlemin yapılaca�
 
 ## İstanbul BAM 45. HD 2022/1253 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/835555800)
+
 Çiftliği Mevkii, ... Parsel sayılı 7.457,10 m2 yüzölçümlü, arsa vasıflı ana taşınmaz üzerinde kat irtifakı kurulu ... Blok ... numaralı bağımsız bölüm vasıflı taşınmazın tamamının keşif tarihindeki hali ile 1) dava tarihi 05/08/2014 tarihi itibari ile değerinin 640.000 TL olacağı 2) dava tarihi 08/09/2015 tarihi itibari ile değerinin 690.000 TL olacağı" yönünde görüş ve kanaat bildirilmiştir. Dosya kapsamına göre; davalı kooperatifin 11/04/2004 tarihli Olağan Genel Kurul'un 10. Gündem maddesi ile kooperatif ortaklara ait Uskumruköy'deki inşaatların yapımında finansman ihtiyacının karşılaması amacıyla, dava konusu 14 nolu bağımsız bölümünde yer aldığı, ortağı bulunmayan ihtiyaç fazlası Zekeriyaköy'de bulunan kat irtifaklı 51 konutun kabası, alt yapısı ve çevre düzenlemesi yapılarak mevcut hali konutların satışının ne şekilde yapılacağı kararlaştırılmış olup bu konuda kooperatif yönetim kuruluna yetki verilmiş olup kooperatif yönetim kurulu, genel kuruldan almış olduğu yetki ile davaya konu 14 nolu bağımsız bölümün satışı hususunda davacı ile bila tarihli adi yazılı konut satış vaadi protokolü Konut Taahhütnamesi düzenlemiştir.
 Söz konusu protokolde; davaya konu bağımsız bölümün mevcut haliyle alıcıya verilmesi, diğer tüm kaba ve ince işlerin ( mutfak, banyo, wc, şap ve döşeme kaplamaları, merdiven kaplaması ve korkulukları teras ve kaplaması, şömine ısınma ve şeylerin) alıcı tarafından yapılması, alıcının 439 konutluk bu sitede yapılacak tüm alt yapı ve kooperatifçe planlanmış tüm hizmetler için yapılacak harcamalara 1/439 oranında katılması, alıcının ikmal işlerinin tamamlanması ve ferdileşmeye kadar geçecek süre içinde, koaperatife, yönetim giderlerine katılma payı olarak ayda 50 TL, ödemesi, kat irtifak tapusunu borcunun bitmesinden sonra alması, konut bedeli 80.000 Doların %50 sinin peşin, bakiyesini yine Dolar olarak senet karşılığında veya ödeme tarihindeki T.C.
 
@@ -82,6 +90,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin ist
 
 ## İstanbul BAM 17. HD 2022/804 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785215900)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, davacı kooperatifin takip tarihi itibarıyla 4.371,57 TL aidat ve 1.755,95 TL gecikme faizi olarak toplam 6.127,52 TL alacağının bulunduğu gerekçesiyle davanın kabulü ile davalının takibe itirazının iptaline, taleple bağlı kalınarak takibin toplam 6.209,91 TL alacak yönünden devamına, 6.209,91 TL asıl alacağın % 20'si tutarında icra tazminatına hükmedilmesine karar verilmiştir.
 
 …
@@ -94,6 +104,8 @@ Açıklanan nedenler ile davalı vekilinin istinaf başvurusunun kabulü ile kar
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davalı ... vekilinin istinaf başvurusunun KABULÜNE, 2-Bakırköy 5. Asliye Ticaret Mahkemesi 2018/378 Esas, 2018/1452 Karar ve 20/12/2018 tarihli kararının KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2022/711 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774877600)
 
 Anılan hükümde de açıkça belirtildiği üzere, ihtiyati tedbir kararı, bir hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde, uyuşmazlık konusu hakkında uygulanacak geçici bir hukuki korumadır. İhtiyati tedbir verilebilmesinin en önemli şartlarında biri, ihtiyati tedbir sebebinin mevcut olmasıdır. Kanunda bu husus genel olarak düzenlenmiş, hâkime oldukça geniş bir takdir alanı bırakılmıştır.(m. 389/1). Kanun, burada "mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hale geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından" söz etmektedir. Bu hüküm dikkate alındığında, mevcut durumun değişmesi hâlinde,hakkın elde edilmesinin önemli ölçüde zorlaşması,hakkın elde edilmesinin tamamen imkânsız hâle gelmesi,gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğması tehlikesi varsa, ihtiyati tedbir sebebi var kabul edilecektir.
 Hâkim kararında somut sebep gösteremiyor, bunu en azından açıklayacak veya asgari ölçüde ikna edecek delil değerlendirmesi yapamıyor, yaklaşık ispat ölçüsünü yakalayamıyorsa tedbire karar vermemelidir. Ancak bu da hiçbir zaman tam bir ispat seviyesinde ispat şartına dönüşmemelidir.(Pekcanıtez,Hakan/Atalay,Oğuz/Özekes Muhammet; Hukuk Muhakemeleri Kanunu Hükümlerine Göre Medeni Usul Hukuku, 11. Bası, Ankara 2011-Sh.715-717) (Yüksek Yargıtay 11.Hukuk Dairesi'nin 24/04/2012 gün ve 2011/15388 esas,2012/6651 karar sayılı ilamında belirtildiği gibi) Somut olayda, mahkemece, 6102 sayılı TTK'nın 449. maddesi uyarınca iptal talebine konu 24/10/2021 tarihli olağanüstü genel kurul toplantısının gündem maddelerinin yürütülmesinin geri bırakılmasına ilişkin davacıların talebi hakkında, yazılı görüşlerini bildirmeleri için kooperatif temsilcilerine tebligat çıkartılmış olup kooperatif temsilcileri bu hususta yazılı görüşlerini dosyaya sunmuşlardır. Mutlak butlan (kesin hükümsüzlük) hali işlemin, başta Kooperatif Kanunu, Ticaret Kanunu ile ilgili kanunların emredici hükümlerine aykırı olmasıdır.
@@ -111,6 +123,8 @@ HÜKÜM: Gerekçesi Yukarıda Açıklandığı Üzere;1-Davalı ... Kooperatifi 
 
 ## İstanbul BAM 17. HD 2021/557 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/654585800)
+
 Sulh Hukuk Mahkemesinin 2016/63 Değişik İş sayılı dosyasında alınan bilirkişi raporuna istinaden icra takibi başlattığı, davalı borçlunun takibe ve borca yasal sürede itiraz ettiği, davacının ise İİK 67.maddesi gereğince bir yıllık hak düşürücü süre içerisinde iş bu davayı açmış olduğu, dava konusu bağımsız bölümün davacı adına tapuda kayıtlı olduğu, davacının 02/07/2019 tarihli yönetim kuruluna sunmuş olduğu dilekçe ile ortaklık devir protokolü gereği kooperatife ortak olması hususunda beyanda bulunduğu, aynı tarihli adi yazılı devir protokolü ile davacının dava konusu 98 nolu tip - 3 a konut hakkını ...'tan devir aldığı, davacının 25/11/2013 tarihli dilekçe ile kooperatifin 127 nolu ortağı olduğunu, ortaklığına bağlı 98 nolu villa hissesinin kat mülkiyeti tapusunu aldığını, yine aynı ortaklığına bağlı 142 bağımsız bölüm nolu boş villa arsası hissesini devir ettiğini, kooperatifle başkaca ilişiğinin kalmadığını, kooperatifi her konuda ibra ettiğini beyan ederek kooperatif ortaklığından istifasının kabulünü istediği, davacı tarafça 20/07/2016 tarihinde Büyükçekmece 1. Sulh Hukuk Mahkemesinin 2016/63 Değişik İş sayılı dosyasında tespit yaptırıldığı, tespitin konusunun ...
 Mahallesi ... Caddesi No:...
 
@@ -119,6 +133,8 @@ Mahallesi ... Caddesi No:...
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: 1-Bakırköy 5. Asliye Ticaret Mahkemesinin 2018/1283 Esas, 2019/610 Karar ve 20/05/2019 tarihli kararı usul ve esas yönünden hukuka uygun bulunduğundan davacı vekili ve davalı vekilinin istinaf başvurularının 6100 sayılı Hukuk Muhakemeleri Kanunun 353/1b-1 bendi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2018/1655 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/447532800)
 
 Dava kooperatif genel kurul kararlarının iptali davasıdır.
 
@@ -137,6 +153,8 @@ Maddesi ise " Gündemin 8. Maddesinde, arsa paylarının belirlenme yönteminin 
 Bakırköy 3.Asliye Ticaret Mahkemesince verilen 2017/630 Esas, 17/05/2018 tarihli ara kararı ile davalı kooperatifin 11/06/2017 tarihinde yapılan olağan genel kurul toplantısında alınan 8 ve 9 nolu kararların yürütülmesinin geri bırakılmasına dair tedbirin 362/1.f maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2018/785 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402609100)
 
 Dava, davalı kooperatifin 01/06/2014 tarihinde yapılan 2013 yılı olağan genel kurul toplantısında alınan bütün kararların iptaline ilişkindir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2021/746 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664396800)
+
 …
 
 : Dava; davacı bankadan kullanılan kredilerin geri ödemesi için müteselsil kefil davalı hakkında yapılan yapılan takibe yönelik itirazın iptali davasıdır. Davalı; elkonularak malvarlığı hazineye devredilen asıl borçluya başvurulamayacağından müteselsil kefilin de sorumluluğunun sona erdiğini ileri sürmüştür.
@@ -37,6 +39,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin ve davalı vekilini
 
 ## İstanbul BAM 18. HD 2021/679 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649707500)
+
 Dava, tüketici kredi sözleşmesi nedeni ile alacağın tahsili için kefil aleyhinde başlatılan icra takibine vaki itirazın iptali talebine ilişkindir.
 
 …
@@ -46,6 +50,8 @@ Davalının istinaf talebine gelince; her ne kadar icra inkar tazminat talebinde
 
 ## İstanbul BAM 43. HD 2021/490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/653375800)
+
 …
 
 : Dava, genel kredi sözleşmesi kapsamında kullandırılan kredilerin ödenmemesi üzerine, kredi alacağının kefilden tahsili istemi ile başlatılan takibe vaki itirazın iptali davasıdır. İstinafa gelen uyuşmazlık temelde, bilirkişi raporunun eksik ve hatalı incelemeye dayalı olup olmadığı noktasındadır. Dava dışı müflis ... A.Ş. İle davacı banka arasında imzalanan genel kredi sözleşmelerini davalı müteselsil kefil olarak imzalamıştır. 6100 sayılı HMK'nın MADDE 266/1. Maddesine göre; mahkeme, çözümü hukuk dışında, özel veya teknik bilgiyi gerektiren hâllerde, taraflardan birinin talebi üzerine yahut kendiliğinden, bilirkişinin oy ve görüşünün alınmasına karar verir. Taraflar, bilirkişi raporuna karşı itiraz edebilirler. HMK'nın 282. Maddesine göre de, hâkim, bilirkişinin oy ve görüşünü diğer delillerle birlikte serbestçe değerlendirir. Mahkemece itibar edilen bilirkişi raporunda, banka kayıtları üzerinde gerekli incelemeler yapılarak davacının kredi alacağı tespit edilmiştir. Bu haliyle bilirkişi raporu gerekçeli, denetime elverişli ve somut olaya uygundur.
@@ -54,6 +60,8 @@ Ayrıca davacı vekili 20/06/2017 tarihli duruşmada rapora itirazları olmadı�
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2021/482 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/654371900)
 
 Bankası tarafından bildirilen en yüksek faiz oranına %50 fazlası ilave edilmek suretiyle bulunacak olan oran üzerinden faiz yürütüleceği, 29. maddesinde, sözleşmeyi müşterek borçlu-müteselsil kefil sıfatı ile imzalayanların, bu sözleşme uyarınca kiracının kiralayana ödemeyi üstlendiği veya kiralayanın talep etmeye hak kazandığı her türlü taksit, borç ve benzeri diğer tüm ödeme ve bu ödemelere ilişkin temerrüt faizi, komisyon ve her türlü masraf sair giderleri, özel şartlarda belirtilen tutara kadar ödemeyi, kiracının sözleşmeden doğan her türlü edimini yerine getirmeyi, temerrüt faizi oranını ve temerrüt halinin başlangıcı konusunda, sözleşmenin kira bedelinin ödenmesi hususundaki usul ve esaslarına ilişkin hükümlerinin geçerliliğini, temerrüt halinin başlangıcı için kiralayan tarafından herhangi bir ihtarname çekilmesi gerekmediğini, asıl borçlu için başlayan temerrüt halinin kendileri içinde temerrüt tarihinin başlangıcı kabul edileceğini, işlemiş faiz konusunda TBK'nun 490/3 maddesinde belirtilen sınırlayıcı hükümlerin kendileri için geçerli olmadığını, işlemiş ve işleyecek faiz yönünden, tamamından sorumlu olduklarını kabul ettikleri, 33.maddesinde, kiracının sözleşmenin
 hükümlerine aykırı hareket etmesi ve yükümlülüklerini yerine getirmemesi halinde, hiç bir ihtara gerek kalmaksızın kiralayanın sözleşmeyi tek taraflı olarak feshedebileceği, 34.maddesinde, kiralayanın sözleşmede belirtilen fesih hakkını kullanarak sözleşmenin feshedilmesi halinde, kiracı fesih tarihinden itibaren 5 gün içinde kiralananı teslim etmeyi, 35.maddesinde, sözleşmede belirtilen fesih hakkı kullanılarak feshedilmesi halinde, kiracının vadesi gelmemiş kira borçları ile diğer borçlarının muaccel hale geleceği ve fesihten itibaren 5 gün içinde faizi ile birlikte ödemeyi taahhüt ettikler tespit edilmiştir.Davacılar vekilinin istinaf talebi yönünden;Dava, menfi tespit ve istirdat davasıdır. İİK'nun 72.maddesi uyarınca tazminata hükmedilebilmesi için, takibin kötü niyetle başlatıldığının ve devam ettirildiğinin borçlu tarafça kanıtlanması gerekir.
@@ -93,6 +101,8 @@ Kayseri 1. Asliye Ticaret Mahkemesinin 14/05/2019 tarih ve ..... Karar sayılı 
 
 ## İstanbul BAM 14. HD 2021/325 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643525900)
+
 İLK DERECE MAHKEMESİ KARARI ÖZETİ İlk Derece Mahkemesi, itirazı değerlendirdiği 04.09.2020 tarihli ek kararında; "... İİK'nın 265. maddesi uyarınca 04.09.2020 tarihinde duruşmalı olarak itirazın incelenmesine karar verilerek taraflara usulünce tebligat yapılmıştır.
 
 …
@@ -101,6 +111,8 @@ TBK'nın 586. maddesine göre asıl borçluyu takip etmeden veya taşınmaz rehn
 Alacaklı ile asıl borçlu arasında düzenlenen genel kredi sözleşmesinin 29.maddesinde uyuşmazlık halinde İstanbul mahkeme ve icra müdürlüklerinin yetkili olacağı düzenlendiğinden yetki şartının müteselsil kefil yönünden de geçerli olduğu, bu hususta sadece kefilin takip edilmesinin sonuca etkili olmadığı anlaşılmıştır. İhtiyati haciz nedeniyle İİK'nın 265.maddesinde sınırlı şekilde sayılmış olup buna göre, yokluğunda ihtiyati haciz kararı verilen teminata, mahkemenin yetkisine ve ihtiyati haczin dayandığı sebeplere itiraz edebileceği, mahkemece ihtiyati haczin borçlunun kefil olduğu genel kredi sözleşmesinden kaynaklanan borç nedeniyle verildiği, kefilin sorumluluğunun bulunup bulunmadığını, ihtiyati hacze itirazda değerlendirilebilecek itiraz nedenleri arasında bulunmadığı sonucuna varılmıştır. Bankaca keşide edilen kat ihtarına itiraz edilmiş olması, ihtiyati hacze itiraz nedeni olmayıp açılacak menfi tespit davasında veya itirazın iptali davasında ileri sürülebilecek husulardandır.
 
 ## İstanbul BAM 12. HD 2020/1302 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/623356000)
 
 İLK DERECE MAHKEMESİ KARARI : Mahkemece; her ne kadar davacılar vekili, takibe konu kredinin hiç bir zaman kullanılmadığını iddia etmiş ise de, gerek bilirkişi raporu gerekse temlik eden banka kayıtlarında borçlu şirkete ait hesap hareketleri incelendiğinde, temlik eden davacı banka ile davalılardan ...Şti arasında 12/07/2011 tarihli 500.000,00-TL lik Genel Kredi Sözleşmesine istinaden davalı banka tarafından borçlu şirkete nakit kredi hesabı açılarak kredi kullandırıldığı, hükme esas alınan bilirkişi raporunda belirtilen miktarlar bakımından asıl ve birleşen dava yönünden davanın kısmen kabul kısmen reddine karar verilmiş, birleşen itirazın iptali davasında alacak likit olduğundan alacaklı lehine icra inkar tazminatına hükmedilmiştir.
 
@@ -113,6 +125,8 @@ davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilme
 HÜKÜM :Yukarıda açıklanan nedenlerle: Asıl davada davacılar ve birleşen davada davalılar vekilinin istinaf başvurusunun KABULÜNE, İstanbul 18. Asliye Ticaret Mahkemesi'nin 2014/270 Esas - 2018/181 Karar sayılı 28/02/2018 tarihli kararının, HMK.'nun 353(1)a-6 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye GÖNDERİLMESİNE"İstinaf yoluna başvuran asıl davada davacılar ve birleşen davada davalılar tarafından yatırılan 2.468 …
 
 ## İstanbul BAM 12. HD 2020/1274 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/612628600)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; İ.İ.K.'nun 257. maddesi uyarınca "Rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı, borçlunun yedinde veya üçüncü şahısta olan taşınır ve taşınmaz mallarını ve alacaklarıyla diğer haklarını ihtiyaten haczettirebilir.
 
@@ -128,6 +142,8 @@ hÜKÜM: Yukarıda açıklanan nedenlerle: İhtiyati haciz isteyen davacı vekil
 
 ## İstanbul BAM 13. HD 2020/1136 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/600512900)
+
 DELİLLERİN DEĞERLENDİRİLMESİ: Asıl ve birleşen dava, davalıların asıl borçlu ve müteselsil kefil olduğu genel kredi sözleşmesinden kaynaklanan alacağın tahsili amacıyla yapılan icra takibine itirazın iptaline ilişkindir. Dava sırasında birleşen davanın davalısı ...'in 13/07/2019 tarihinde vefat ettiği anlaşılmıştır. HMK. 55. maddesinde "Taraflardan birinin ölümü hâlinde, mirasçılar mirası kabul veya reddetmemişse, bu hususta kanunla belirlenen süreler geçinceye kadar dava ertelenir. Bununla beraber hâkim, gecikmesinde sakınca bulunan hâllerde, talep üzerine davayı takip için kayyım atanmasına karar verebilir." TMK 612. Maddesinde "- En yakın yasal mirasçıların tamamı tarafından reddolunan miras, sulh mahkemesince iflâs hükümlerine göre tasfiye edilir." TMK 625. Maddesinde " Resmî defter tutulması devam ettiği sürece mirasbırakanın borçları için icra takibi yapılamaz. Bu süre içinde zamanaşımı işlemez. Acele hâller dışında, davalara devam edilemiyeceği gibi, yeni dava da açılamaz." hükümleri düzenlenmiştir. Bunun yanında her gerçek kişi, yaşadığı sürece taraf ehliyetine sahiptir. Dava devam ederken taraflardan birinin ölmesi halinde, ölen kişinin taraf ehliyeti son bulur.
 Genel olarak mirasbırakanın alacakları, hakları ve malları mirasçıya geçer. Bu nedenle dava sırasında taraflardan birisi ölürse, istek şahsa bağlı bir hak değilse dava mirasçılar tarafından yürütülür. Dava, devam ederken davalının ölmesi halinde mirasçıları arasında zorunlu dava arkadaşlığı bulunduğundan mirasçıların tümünün davayı birlikte yürütmeleri gerektiği HMK' nın 60. maddesi gereğidir. HMK' nun 55. maddesine göre de, taraflardan birinin ölümü halinde, mirasçılar mirası kabul veya reddetmemişse, bu hususta kanunda belirlenen süreler geçinceye kadar dava ertelenir. Mirasçılardan bazısı duruşmaya gelmezse, gelen mirasçıya, gelmeyen mirasçıların olurlarının alınması ya da TMK' nın 640. maddesi uyarınca terekeye temsilci atanması için süre verilir. Temsilci atanırsa davaya temsilci huzuru ile davaya devam edilir. (Yargıtay 1.HD 2016/16922 E. - 2019/6305 K.) Buna göre yukarıda yer alan hükümler gereğince, dava sırasında davalının ölmesi halinde HMK'nın 55. maddesine göre mirasın kabul ve reddi için gerekli süre için dava ertelenecektir.
 HMK'nın 355. maddesine göre istinaf incelemesi; istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırılık görüldüğü takdirde ise resen gözetilmek suretiyle yapılmıştır. Somut davada birleşen dosyanın davalısı ...'in 13/07/2019 tarihinde vefat etmesi sebebiyle mahkemece HMK' nun 55. Maddesine göre taraf teşkili sağlanmadan karar verilmesi usul ve yasaya aykırı olup bu nedenle mahkeme kararının davacının esasa yönelik istinaf sebepleri incelenmeksizin HMK'nın 355 ve 353/1-a-4 maddeleri gereğince kaldırılmasına ve yukarıda belirtilen şekilde işlem yapılarak sonucuna göre karar verilmek üzere dosyanın mahkemesine gönderilmesine karar verilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.
@@ -135,6 +151,8 @@ HMK'nın 355. maddesine göre istinaf incelemesi; istinaf dilekçesinde belirtil
 HÜKÜM : Yukarıda açıklanan nedenlerle; Asıl ve birleşen davalarda davacının istinaf başvurusunun KABULÜ ile; 1-İstanbul 1. Asliye Ticaret Mahkemesi' nin 20/02/2020 tarih ve 2015/673 Esas - 2020/116 Karar sayılı kararının HMK' nın 355 ve 353/1-a4 maddeleri uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2020/513 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577807300)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; devir öncesi ... Bankası A.Ş. tarafından 2000 yılında kredili müşterisi ...
 
@@ -150,6 +168,8 @@ Takibe konu alacak ödenen vergi borcundan kaynaklanan likit ve belirlenebilir o
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalılar vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 4. HD 2020/292 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577158000)
 
 Dava; davacı adına icra kefilliğinde atılan imzanın sahte olduğu iddiasıyla menfi tespit talebine ilişkin olup, İİK'nın 5. Maddesi kapsamında bir tazminat talebi söz konusu değildir. İlk derece mahkemesince de bu doğrultuda değerlendirme yapılarak dava pasif husumet yokluğundan reddedilmiştir. Buna göre, taraflar arasındaki uyuşmazlığın, kefalet sözleşmesinden kaynaklanan menfi tespit talebine ilişkin olduğu,Yargıtay uygulamasında iş bölümü BAM 18. ve 19. Hukuk Daireleri ile aynı olan Yargıtay 13. Hukuk Dairesince bu davalara ilişkin temyiz incelemesi yapıldığı,daha önce benzer mahiyetteki bir dosyaya Dairemizin 2018/1168 Esası üzerinden 19. H.D.'ye görevsizlik kararı verildiği ve bu dosyanın 19. H.D.'nin 2018/708 Esası üzerinden esastan karara bağlandığı, yine benzer mahiyette başka bir dosyada Dairemizin 2017/1100 Esası üzerinden 18. H.D.'ye karşı görevsizlik verildiği ve bu dosyanın 18.
 H.D.'nin 2017/1518 Esası üzerinden esastan karara bağlandığı anlaşılmaktadır.Hâkimler ve Savcılar Kurulu'nun, İstanbul Bölge Adliye Mahkemesi Hukuk ve Ceza Daireleri arasında yapılan iş bölümüne ilişkin 21/06/2019 gün ve 678 sayılı kararı gereğince, bu tür uyuşmazlıklara ilişkin istinaf başvurularını inceleme görevinin 18. ve 19. Hukuk Dairelerine ait olduğu anlaşıldığından, Dairemizin görevsizliğine ve dosyanın görevli Daireye gönderilmesine karar verilerek aşağıdaki şekilde hüküm kurulmuştur.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2012/2377 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/532887300)
+
 Davacı, davalı kooperatifin üyesi ve yönetim kurulu eski başkanı olduğunu, yönetim kurulu başkanı olarak görev yaptığı 01.01.2007 ila 31.12.2007 tarihleri arasında yönetim kurulu ve denetim kurulu üyeleri için huzur hakkı tahakkuk ettirilerek vergilerinin ödendiğini, 24.06.2004 'ten beri huzur haklarının tahakkuku ve ödemesinin yapıldığını, davalı kooperatifin 19.10.2008 tarihli olağanüstü genel kurulunda huzur haklarının görüşülerek geçmişe etkili olarak karar alındığını, alınan kararın usule, müktesep haklara, iyiniyet kurallarına ve hukuka aykırı olduğunu ileri sürerek, anılan genel kurul gündeminin 21. maddesinde alınan kararın iptalini talep ve dava etmiştir.
 
 Davalı vekili, davacının dava konusu ettiği huzur haklarının ödenmemesine ilişkin kararının 19.10.2008 tarihli genel kurulda değil, ondan önce yapılan 21.06.2008 tarihli genel kurulda alındığını, davacının 21.06.2008 tarihli genel kurul kararına karşı herhangi bir dava açmadığını, yeni yönetimin kooperatif defter ve kayıtlarında huzur haklarına ilişkin tahakkuklar yapıldığını ve kooperatifin borçlandırıldığını gördüklerini, tereddüdü ortadan kaldırmak için aynı konuda tekrar 19.10.2008 tarihli genel kurulda huzur haklarının ödenmemesi yönünde karar alındığını, huzur haklarının yalnızca tahakkuk işleminin gerçekleştirildiğini, stopajların ödenmediğini savunarak, davanın reddini talep etmiştir.
@@ -40,6 +42,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2012/762 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/528806100)
+
 Davacı vekili, Tarım ve Köy İşleri Bakanlığı ve Bakanlığın isteği üzerine ...'nin yasalara aykırı olarak kooperatifin anasözleşmesinin Anayasaya aykırı olarak değiştirme talebi ile genel kurula doğrudan müdahale ederek gündem maddesi ekletme isteğinde bulunduğunu ileri sürerek, Tarım Bakanlığının böyle bir yetkisinin bulunmadığının tespiti ile muarazanın giderilmesini talep ve dava etmiştir.
 
 Davalılar vekili, davanın yargı yolu yönünden reddi gerektiğini, ortada muaraza bulunmadığını, 1163 sayılı Kooperatifler Kanunu'nun 86/2 ve 90. maddelerine göre Ticaret Bakanlığının kooperatif iş ve işlemlerinin denetleme yetki ve sorumluluğunun bulunduğunu, kooperatiflerin denetim sonucuna göre Ticaret Bakanlığınca verilecek talimata uymak zorunda olduklarını, denetimi yaptıran ve denetim raporunda belirtilen talimatların uygulanmasını isteyen Bakanlık olduğundan davanın ... yönünden husumetten reddine karar verilmesi gerektiğini savunmuştur.
@@ -57,6 +61,8 @@ Tarım ve Köyişleri Bakanlığı'nca, ... Şeker Fabrikası A.Ş 'nin uğramı
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/719 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17207200)
 
 Davacı, 1163 sayılı Kooperatifler Kanunu'nun 44. maddesi gereği 110 çoğunluğun Bakanlığa müracaat yaptığını, sonuç alamadığını ileri sürerek, mahkemenin genel kurulu toplantıya çağırma yetkisi vermesini talep ve dava etmiştir.
 
@@ -78,6 +84,8 @@ Kabule göre; 1163 sayılı Kooperatifler Kanunu'nun 44. ve anasözleşmenin 27.
 S o n u ç: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına (BOZULMASINA)
 
 ## Yargıtay 23. HD 2011/2992 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692829000)
 
 Davacı vekili, müvekkili kooperatifçe, aidat ve diğer kooperatif borçları ile ilgili olarak aralarında devir işlemi olan davalılar hakkında alacağın tahsili için icra takibi başlatıldığını, davalıların itirazları üzerine takibin durduğunu, davalılardan Halkbankası'nın 06.11.2006 tarihinden itibaren borçlardan sorumlu olduğunu kabul ettiğini, 1163 sayılı Kooperatifler Kanunu'nun 35.ve anasözleşmenin 17/3 ve 20/3 maddeleri uyarınca yeni ortakların üyelik öncesinde doğan borçlardan da sorumlu olduklarını ileri sürerek, takibe yapılan itirazın iptaline ve %40 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -101,6 +109,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle taraf vekillerinin
 
 ## Yargıtay 11. HD 2011/2254 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016431700)
+
 Davacılar vekili, müvekkillerinin davalı kooperatifin yönetim kurulu üyesi olduklarını, davalı kooperatifin 213 ortağının yönetim kurulu kararı ile ortaklıktan ihraç edildiğini, bunlardan 30'unun noter kanalı ile karar itiraz ettiklerini ve itirazların genel kurul tarafından kabul edildiğini, bu kararın yasaya ve kooperatif anasözleşmesine aykırı olduğunu ileri sürerek, genel kurul kararının iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı, davanın reddini savunmuştur.
@@ -115,6 +125,8 @@ Genel kurul kararının iptalini düzenleyen TTK’nun 381. maddesi uyarınca, y
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacılar vekilinin sair temyiz itirazının REDDİNE, (2) numaralı bentte açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2011/2104 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560066800)
 
 Davacı vekili, davalı kooperatifin 28.02.2009 tarihli olağanüstü genel kurul toplantısı ile ilgili olarak kooperatif üyesi olduğu halde davacıya usulüne uygun çağrı ve tebligat yapılmadığını ileri sürerek, genel kurul toplantısı ve kararlarının iptalini talep ve dava etmiştir.
 
@@ -133,6 +145,8 @@ Mahkemece, dosya kapsamına göre genel kurul toplantısına çağrıda usulsüz
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2011/1681 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/558539700)
 
 Davacı vekili,müvekkilinin ... Konut Yapı Kooperatifine üye olduğunu, kur'ada adına isabet eden A Blok 5 nolu dairenin diğer davalı adına tapuya tescil edildiğini ileri sürerek, taşınmazın davalı adına olan tapu kaydının iptali ile davacı adına tapuya tesciline karar verilmesini talep ve dava etmiştir.
 
@@ -153,9 +167,13 @@ SONUÇ: Yukarıda (1) no'lu bentte açıklanan nedenlerle davacı vekilinin temy
 
 ## Yargıtay 23. HD 2011/1244 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/562541900)
+
 1163 sayılı Kooperatifler Kanunu'nun 89. maddesi uyarınca; "Genel kurul toplantıları Bakanlık temsilcisinin huzuru ile açılır ve devam .... Ancak usulüne uygun müracaat yapıldığı halde, temsilci toplantıya gelmez ise toplantı icrasını temin etmek üzere, mahalli idare amirine durum bildirilir. Temsilci yine gelmez ise bir saat sonunda toplantıya başlanır." Bu bilgiler ışığında; Kooperatifçe, 24.06.2007 tarihinde yapılan 2006 yılı olağan genel kurul toplantısına, Bakanlık temsilcisinin usulüne uygun çağırılıp çağrılmadığı, mahalli amire bildirilip bildirilmediği, heyetçe dosya içeriğinden anlaşılamadığından buna ilişkin eksikliğin giderilmesi için dosyanın mahalline geri çevrilmesi gerekmiştir.
 
 ## Yargıtay 11. HD 2011/998 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013867500)
 
 Davacılar, ortağı oldukları kooperatifin yüklenici firma ile yaptığı sözleşme gereğince yapılıp teslim edilmesi gereken sığınakların teslim edilmediğini, kooperatif hesaplarının yönetim kurulu tarafından incelenebilir şekilde ortaya konulamadığını, adresin sürekli kapalı olması nedeniyle yönetim ve denetim kuruluna tebligat yapılamadığını ileri sürerek, SS Altınyunus Konut Yapı Kooperatifinin olağanüstü genel kurul toplantısına çağrılması için mahkemeden izin talebinde bulunmuşlardır.
 
@@ -170,6 +188,8 @@ Dava, kooperatif ortaklarının, kooperatifin genel kurula çağrılması için 
 SONUÇ: Yukarıda açıklanan nedenlerle, ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2011/870 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009719400)
 
 Davacı, davalının ortağı olduğunu, 29.01.2006 tarihinde yapılan genel kurulda bir takım kararlar alındığını, bu kararlara muhalefet ettiğini, denetim kurulu raporunun okunmadığını, yönetim kurulunun 16 oya karşı 12 oyla ibra edilmemesine rağmen bakanlık temsilcisinin iknasıyla yineden oylama yapılarak 16 oya karşılık 12 oyla ibrasının sağlandığını, bu ibrada kooperatifin işlerini yapan ortak-yüklenici ile elektrik işlerini yapan ortağın oy hakları olmamasına rağmen toplam 4 oy kullandıklarını, ibranın esas itibariyle gerçek bir ibra da olmadığını, harcamaların usulsüz bulunduğunu, 2005 yılı genel kurulunda kredi kullanılmamasına karar verilmesine rağmen çok yüksek kredi çekildiğini ileri sürerek, re’sen de tatbik edilecek hükümler uyarınca alınan tüm kararların iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -188,6 +208,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı ile daval�
 
 ## Yargıtay 11. HD 2010/3524 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015012900)
+
 Davacı vekili, müvekkilinin davalı kooperatifin ortağı olduğunu, 24.09.2006 tarihli olağanüstü genel kurula davet edilmediğini, bu genel kurulun 6. gündem maddesinde ortaklara ek yükümlülük getiren karar alındığını, bu kararın toplantı ve karar nisabına uyulmadan alındığını, bu nedenle yoklukla malul olduğunu ileri sürerek, genel kurulda alınan kararın iptalini dava ve talep etmiştir.
 
 Davalı temsilcisi, davanın reddini istemiştir.
@@ -205,6 +227,8 @@ Bu itibarla, bilanço açığını kapatmaya yönelik olmayan bu karar, batıl b
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/2809 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013839000)
 
 Davacılar vekili, davalı kooperatifin ortağı olan müvekkilerinin murisi...'ın vefat ettiğini, müvekkilerinin üyelik ödentilerini devamlı olarak ödediklerini, davacıların veraset ilamını da ibraz ederek ortaklıklarının devamını istediklerini, yazılı bir bildirim yapılmamasına rağmen müvekkillerne ortaklıktan çıkarıldıklarının söylendiğini ileri sürerek, ihraç kararlarının iptalini talep ve dava etmiştir.
 

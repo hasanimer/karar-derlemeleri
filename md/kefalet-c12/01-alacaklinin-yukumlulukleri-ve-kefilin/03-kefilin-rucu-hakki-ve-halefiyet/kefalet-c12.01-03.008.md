@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2023/1743 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974894900)
+
 Müşteri işbu maddede belirtilen cezai şart dışında ...'dan faiz, tazminat, yoksun kalınan kar, menfi müspet zarar, doğrudan dolaylı zarar, eksik rant ve/veya herhangi bir ad altında hiçbir hak, alacak ve tazminat talebinde bulanamayacağını gayri kabili rücu olarak kabul beyan ve taahhüt eder.""Şahsi Kefalet" başlıklı 15.maddesinde; "İşbu sözleşmeden doğan ... ile ilgili edimlerin/...'nın edimlerinin ifasının tamamına, ...'nın işbu sözleşmeden doğan borçlarının ve yükümlülüklerinin tamamına ... tüm şahsi malvarlığı ile müşereken ve müteselisilen kefil olduğunu gayri kabili rücu olarak kabul ve beyan eder.İşbu sözleşmeden doğan Müşteri ile ilgili edimleri/Müşterinin edimlerinin ifasının tamamına, Müşterinin işbu sözleşmeden doğan borçlarının ve yükümlülüklerinin tamamına ... tüm şahsi malvarlığı ile müşereken ve müteselisilen kefil olduğunu gayri kabili rücu olarak kabul ve beyan eder." hükümleri yer almaktadır.İhtarnameler Davacı vekili tarafından Beyoğlu .... Noterliği'nden keşide edilen 02/04/2018 tarih ve ... yevmiye no.lu ihtarname ile; Keşideci müvekkili ile muhataplardan ... hakim ortağı olduğu ve 31/12/2012 tarihinde unvan değişikliği ile ... San. Ve Tic. A.Ş.ismini alan ...
 San. Ve Tic. Ltd. Şti'nin ... İli, ... İlçesi, ... Mah. Pafta ...
 
@@ -34,6 +36,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 
 ## Kayseri BAM 6. HD 2023/248 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/866729300)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkeme kararında; "...Davacı vekili dava dilekçesinde icra inkar tazminatı talep etmiştir.
 
 …
@@ -45,6 +49,8 @@ Davacının rücuya konu bononun ön yüzünde Aval veren sıfatıyla imzasını
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 01/11/2022 tarih ve 2022/250 E - 2022/773 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2023/219 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878391800)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...İstanbul ... İcra Müdürlüğü'nün ...
 
@@ -78,6 +84,8 @@ Genel kredi sözleşmeleri 6102 sayılı TTK'nın 4. maddesi kapsamında olup ti
 
 ## Ankara BAM 21. HD 2022/1671 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855427100)
+
 Davalılar ... ve ... vekili cevap dilekçesinde özetle; davalı şirketin bankadan kredi kullandığını, şirketin gayri resmi ortağı ve davacının eşi olan ... sebebiyle davacının şirkete kefil olduğunu, dava dışı ...'in uygulamaları nedeniyle şirketin battığını, davacının şirketin kullandığı krediyi kefaleten ödediğini, kefaleten ödenen bedel için davacının asıl borçlu şirkete rücu etme imkanı bulunduğunu, müvekkillerine rücu edemeyeceğini bildirerek davanın reddini istemiştir.
 
 …
@@ -99,6 +107,8 @@ Hal böyle olunca, mahkemece davacının dava konusu ödemeleri ipotek veren sı
 
 ## Adana BAM 9. HD 2022/1468 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843247700)
+
 Davacılar vekili dava dilekçesinde özetle; müvekkillerinden ...'in davalı şirketin kurucusu olup daha sonra şirketi davalı ...'ye devrettiğini ve şirkette sigortalı çalışan olarak görev almaya, şirkete müşteri getirmeye ve kurucusu olduğu şirket için çalışmaya devam ettiğini, yıllık cirosu çok yüksek olan şirketin müvekkilinin bilgisi dışında her nasılsa borçlandığını ve bankalardan kredi çekmeye başlar hale geldiğini, çekilen kredilere müvekkillerinin ve şirket yetkilisi sıfatıyla davalı ...'nin müşterek ve müteselsil kefil olduklarını, kredilerin şirket tarafından zamanında ödenmemesi nedeniyle müvekkillerine ...
 
 …
@@ -118,6 +128,8 @@ Davalı şirket tarafından dava dışı ... TAŞ'den krediler kullanıldığı,
 Her ne kadar davalı yan bir kısım kredinin gerçekte davacılar için çekildiğini, bu nedenle davacıların bankaya yaptığı ödemeyi davalılara rücu edemeyeceğini iddia etmese de, rücua konu kredilerin tamamının davalı şirket için çekildiği ve 08.01.2015 tarihli kredi dışındaki tüm kredilerin davalı şirket tarafından kullanıldığı, 08.01.2015 tarihli kredinin de aynı tarihte şirket temsilcisi olan diğer davalı ... tarafından çekildiği hususu bilirkişi raporu ve tüm dosya kapsamı ile sabit olup, aksinin yani kredinin davacılar için çekildiği ve davacı ...'a verildiği yönündeki iddianın yazılı belge ile ispat edilemediği ve miktar itibariyle davacıların açık muvafakatı bulunmadığından tanık dinlenmesinin de mümkün olmadığı anlaşılmakla davalı tarafın kredilerin davacıların ihtiyacı için çekildiği ve çekilen kredinin davacılara verildiği yönündeki istinaf sebepleri yerinde görülmemiştir.
 
 ## Ankara BAM 21. HD 2022/1320 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/836419900)
 
 Davalı vekili cevap dilekçesinde özetle; tarafların kardeş olduğunu, davacının maaşından yapılan kesintiye mukabil müvekkilinin her ay fazlasıyla davacıya ödeme yaptığını, davacının mükerrer olarak tahsil harcı ödediğini, davacının müvekkilinin ileri sürebileceği hiçbir itirazı öne sürmeden borcu ödediğini, hakkındaki icra takibine itiraz etmesi gerekirken etmediğini bildirerek davanın reddini istemiştir.
 
@@ -145,6 +157,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## Ankara BAM 21. HD 2022/1052 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817906900)
+
 Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, dava konusunun davacının şirket yetkilisi ve tam hissedarı olduğu zamanlarda çektiği krediler olduğunu, davacının bu kredileri şahsi işleri için kullandığını, ticari defterlerin incelenmesi sonucunda bu kredilerin müvekkilinin ticari faaliyetinde kullanılmadığının ortaya çıkacağını savunarak davanın reddine karar verilmesini istemiştir.
 
 …
@@ -156,6 +170,8 @@ Mahkemece 01.02.2019 tarihli celsede; davalı şirket ile banka arasında imzala
 Dava ve takip konusu rücuya esas alacağın doğduğu davacının müteselsil kefil sıfatıyla imzasının bulunduğu genel kredi sözleşmesinde ve business card üyelik sözleşmesinde yetkili mahkeme ve icra daireleri tayin edilmemiş, dava dışı ... Bankası'nın kredi kullandıran Şubesinin bulunduğu yer ile kanunen yetkili icra dairelerinin yetkili olacağı düzenlenmiştir. Bununla birlikte İİK'nın 50. Maddesinde yapılan atıfla HMK'nın 10. Maddesi delaletiyle TBK'nın 89. Maddesi uyarınca takip konusu rücuya esas kredi sözleşmesinden doğan kredi borcunu ödeyen davacının takip tarihinde yerleşim yerinin Keçiören/Ankara olduğu anlaşılmış olmakla, icra takibinin yapıldığı Ankara icra daireleri takipte yetkilidir. Bu durumda davalı vekilinin istinaf sebepleri yerinde değildir.
 
 ## Ankara BAM 21. HD 2022/864 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784176000)
 
 Davalı tarafa dava dilekçesinin tebliğ edildiği, davaya karşı cevap verilmediği, duruşmadaki beyanlarında açılan davayı kabul etmediklerini, davanın reddini talep ettikleri görülmüştür.
 
@@ -172,6 +188,8 @@ Söz konusu hükümler göz önünde bulundurulduğunda, davacı kefil tarafınd
 Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Gaziantep BAM 11. HD 2022/837 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759233200)
 
 Davacı vekili dava dilekçesinde özetle; davalı borçlunun, müvekkilin alcaklısı bulunduğu ..
 
@@ -211,6 +229,8 @@ Maddesi gereği davacı kefil davalı asıl borçlunun borcu için dava dışı 
 İstinafa başvuran davalı vekilinin istinaf başvurularının Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2021/748 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665308200)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu ilk derece Mahkemesince dava hakkında, " tarafların iddia ve savunmalarına, bilirkişi raporu içeriğine göre; davacının 27/11/2015 tarihinde kullandığı kredinin davacı şirket adına kullanıldığı ve davalının da kredi ödemesinde müteselsil kefil olduğu ve davalı tarafça müteselsil kefil sıfatıyla ödenen taksitlerin iadesi amacıyla davacı hakkında takip yapıldığı, takibe istinaden alacağın tahsil edildiği, davacı her ne kadar davalının şirkete borçlu olduğunu iddia etmiş ise de, bu husus davamızın ve takibin konusu olmayıp kefil sıfatıyla ödendiği sabit olan krediden dolayı başlatılan takipte tahsil edilen paranın istirdadına yönelik talep yerinde görülmeyerek davanın reddine," karar verilmiştir.
 

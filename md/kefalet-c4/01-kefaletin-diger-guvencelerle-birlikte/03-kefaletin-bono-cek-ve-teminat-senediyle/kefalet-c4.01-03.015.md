@@ -33,6 +33,8 @@ Ltd.Şti yönünden davanın reddine karar verilmesinde usul ve yasaya aykırı 
 
 ## İstanbul BAM 13. HD 2025/874 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158268000)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 29/06/2022 tarih ve 2017/830 Esas- 2022/452 Karar sayılı kararında;"Asıl dava, bayilik sözleşmesinden kaynaklı ve ... sayılı dosyasına konu 2004 sayılı İİK madde 67'ye göre açılmış itirazın iptali davasıdır.Birleşen dava, bayilik sözleşmesinden kaynaklı ve iade edilmeyen tüp bedelleri ve tazminat istemine ilişkindir.Mahkememizce tüm deliller toplanmış, gerekli inceleme ve araştırmalar yapılmış, ... sayılı dosyası dosyamız arasına alınmış ve Mahkememizce verilen 24/09/2019 tarihli ara karar ile; Mahkememiz dosyası ile birleşen İstanbul 6.
 
 …
@@ -49,6 +51,8 @@ Mahkemece yapılan bilirkişi incelemesinde mevcut satışın altı aylık ortal
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Asıl davada verilen karara karşı davalıların istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/854 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150929000)
 
 Mahkememizce görülüp karara bağlanan davanın,18/04/2014 tarihli ve 150.000,00-TL Limitli Genel Kredi Sözleşmesinden kaynaklanan bakiye alacağa dayanarak başlatılan ilamsız icra takibine vaki itirazın İİK'nın 67. maddesi hükmü gereği iptali ile icra inkar tazminatı istemine ilişkin olduğu, davacı/alacaklı banka ile davalı ... arasında 18/04/2014 tarihli ve 150.000,00-TL. limitli bir Genel Kredi Sözleşmesi imzalandığı, davalı ...'in iş bu sözleşmeyi 150.000,00 TL'lik limitle müşterek borçlu ve müteselsil kefil olarak imzaladığı, davacı banka tarafından kredi borçlarından doğan bakiye alacağın ödenmediğinden bahisle davalılar hakkında... sayılı icra dosyası ile; 57.731,45 TL. kredi alacağı, 1.876,27 TL İşlemiş Faiz, 93,81 TL. %5 BSMV si, 484,61 TL. İhtar Gideri, 606,00 TL.
 İhtiyati Haciz Vekalet Ücreti ve 123,90 TL. da İhtiyati Haciz Karar Harcı olmak üzere toplam 60.916,04 TL alacağın tahsili amacıyla ilamsız icra takibi başlatıldığı, davalı/borçluların yasal süresi içerisinde yetkiye, borca, faize, faiz oranına ve tüm fer'ilere itiraz ettiği, itiraz üzerine takibin durdurulmasına karar verildiği, davacı/alacaklı tarafça itirazın iptaline yönelik olarak eldeki davanın açıldığı, davacı/alacaklı banka ile davalılar arasında imzalanan Genel Kredi Sözleşmesi kapsamında kredi borçlarının ödenmemesi üzerine davacı/alacaklı banka tarafından ihtarname gönderilmek suretiyle kredi hesabının kat edildiği, mahkememizce Bankacılık ve Hesap işlemleri Konusunda uzman Nitelikli Hesap Bilirkişisinden rapor alındığı, alınan raporun ayrıntılı, gerekçeli ve hükme elverişli olduğu ve raporda, takip tarihi itibariyle davacı bankanın davalılardan 21.450,54 TL asıl alacak ile talebiyle bağlı olarak 1.876,27 TL. işlemiş faiz ve yine talebiyle bağlı olarak 93,81 TL. gider vergisi ile belgelenebilen masraflardan 484,61 TL.
@@ -85,6 +89,8 @@ Davacılar vekili ve davalı ... vekilinin İlk Derece Mahkemesi kararına iliş
 
 ## Sakarya BAM 5. HD 2025/822 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143697100)
+
 Davalı tarafın cevap dilekçesi sunmadığı görülmüştür.
 
 …
@@ -102,6 +108,8 @@ Teminat senedi sözleşmeden bağımsız olarak kambiyo senetlerine mahsus icra 
 Davacının işin yapılarak teslim edildiği veya davalıdan hak edişin bulunduğu ileri sürülmediğinden davacının sözleşmeden kaynaklanan edimlerini yerine getirmediği, bononun teminat olarak verilmesi senedin doğrudan bedelsizliğine sebebiyet vermeyeceği, teminatı veren teminat altına aldığı taahhüdü yerine getirmiş ise veya teminat gerektiren ihtiyaç ortadan kalkmış ise senet bedelsiz hale geleceği, yani senet teminat senedi olarak verildiğinde teminat rizikosunu gerçekleşinceye kadar geçici bedelsizlik gerçekleşince de kesin bedelsizliğin söz konusu olacağı, borçlu lehdara karşı teminatın kapsamına aldığı rizikonun gerçekleşmediğini yani temin edilen koşulların bulunmadığını senedin bedelsiz kaldığını şahsi defii olarak ileri sürebileceği, yukarıda da detaylı olarak vurgulandığı üzere davacı şahsi defiisi olan bedelsizliği ispat yükü altında olduğu, ancak bu ispat külfetini yerine getirmemiş olmakla davacının borçlu olmadığının tespiti davasının reddine dair Mahkeme kararında bir isabetsizlik bulunmamış, davacının bu yöne değinen istinaf isteminin esastan reddine karar vermek gerekmiştir.
 
 ## Erzurum BAM 3. HD 2025/775 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156084300)
 
 Davacı vekili, müvekkili bankanın ... Şube müşterilerinden dava dışı asıl borçlu ... Kollektif Şirketi ...Şirketi arasında Genel Kredi Sözleşmeleri imzalandığını, davalı borçluların ise Genel Kredi sözleşmeleri gereğince müşterek borçlu ve müteselsil kefil sıfatıyla bu kredilerden sorumlu olduklarını, asıl borçlu şirket tarafından kredi şartlarının ihlal edildiğini, bu nedenle kredi hesapları kat edildiğini ve asıl kredi borçlusu şirkete ve müteselsil kefillere Gebze ...
 
@@ -123,6 +131,8 @@ Davacı vekilinin istinaf isteminin KABULÜ ile, yerel mahkeme kararının, HMK�
 
 ## İstanbul BAM 12. HD 2025/774 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142659400)
+
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takibine itirazın iptali istemine ilişkindir.
 
 …
@@ -139,6 +149,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 İcra dosyasında açıkça .. TL gayrinakdi depo talebinde bulunulduğu, talebin aşılamayacağı, . .. maddesinde de açık bir şekilde kefillerin çek garanti tutarlarından sorumlu olacağı hükme bağlandığı, kaldırma sonrası yerel mahkemece ... maddesi gereğince talebin açıklattırılarak eksik harcın tamamlattırıldığı ve gayrinakdi çek depo istemi açısından ek rapor aldırıldığı, gayrinakdi çek riskinin halen devam ettiğinin ek raporla tespit edildiği anlaşılmakla davacı vekilinin gayri nakdi depo talebine dair istinafı yerinde görülmemiştir.
 
 ## Ankara BAM 21. HD 2025/622 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157724400)
 
 Mahkemece; dayanak icra takibinin başlatıldığı Ankara İcra Müdürlüklerinin yetkisiz olduğu, 6100 Sayılı Yasanın 114/2 maddesi uyarınca diğer yasalarda belirlenen özel dava şartlarından olan ve itirazın iptali davası için öngörülen özel dava şartı olan "Yetkili İcra Müdürlüğü'nde usulüne uygun şekilde başlatılmış icra takibi bulunması"na ilişkin dava şartı gerçekleşmediği gerekçesiyle; " 6100 sayılı HMK'nın 114/2, 115/2 maddeleri uyarınca davanın usulden reddine" dair karar verilmiş, karara karşı davacı tarafından istinaf kanun yoluna başvurulmuştur.
 
@@ -164,6 +176,8 @@ Hal böyle olunca, mahkemece, yetki itirazının reddine karar verilmesi gerekir
 Ankara 9. Asliye Ticaret Mahkemesi'nin 11/04/2022 tarih ve 2020/463 Esas 2022/237 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2025/569 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132891700)
 
 …
 

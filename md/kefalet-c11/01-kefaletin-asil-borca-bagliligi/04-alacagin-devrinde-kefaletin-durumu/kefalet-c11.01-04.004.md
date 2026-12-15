@@ -30,6 +30,8 @@ Teminat senedi olarak öngörülen 3.000.000,00 TL lik bononun menfi tesbit dava
 
 ## İstanbul BAM 13. HD 2025/375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126396000)
+
 A.Ş. ile davacı şirket arasında imzalanan genel kredi sözleşmesinden doğan borcun ifası uğruna verildiği konusunda bir ihtilaf olmadığı, davacı ...'nin 27/12/2006 tarihli genel kredi sözleşmesini müteselsil kefil olarak imzaladığı, dava dışı temlik eden banka tarafından davacılara gönderilen hesap kat ihtarnamesi ile ... ve taşıt kredisinden kaynaklanan alacakların ödenmesinin talep edildiği, kat ihtarnamesinde toplam alacağın 76.332,23 TL olduğu ve ardından dava konusu takibin başlatıldığı, davalı tarafça dosyaya bir adet 27/12/2009 tarihli ve ve 33.000 TL limitli genel kredi sözleşmesinin sunulduğu, davacı tarafın taşıt kredisine konu araca temlik eden banka tarafından rehin konulduğunu ve rehinli aracın satılarak bedelinin icra dosyasına yatırıldığını, yine temlik eden bankaya çekler verildiğini ve söz konusu borcun bu şekilde tamamen ödenmiş olduğunu, banka tarafından iadesi gereken çek ve senetlerin ise iade edilmediğini iddia ettiği, davacı tarafından sunulan çek tevdi bordrolarında dava dışı bankanın kaşesi ile yetkili imzasının bulunduğu, bu şekilde dava dışı bankanın çekleri davacıdan aldığının anlaşıldığı, aksine bir iddianın ileri sürülmediği, Mahkemece bir kaç kez dava
 dışı bankadan açık bir şekilde çeklerin akıbetlerinin sorulduğu, banka tarafından toplam 102.686,93 TL bedelli çekin akıbeti hakkında herhangi bir cevap verilmediği, çeklerin karşılıksız çıktığı, icra takibine konu edildiği veya davacı tarafa iade edildiği yönünde bir iddianın da ileri sürülmediği, kaldı ki yazı cevaplarında iade edilen çeklerin bildirildiği, buna göre Mahkemece akıbeti bildirilmeyen çeklerin dava dışı banka tarafından tahsil edildiğinin kabulünde bir isabetsizlik bulunmadığı, tahsil edilen çek bedeli takibe konu alacaktan fazla olup davacı tarafça borcun ödendiğinin anlaşıldığı, her ne kadar Mahkemece icra dosyasından rehinli aracın satışı ve bedelinin alacaktan mahsup edilip edilmediğinin sorulmaması bir eksiklik ise de, rehinli araç bedeli mahsup edilmeksizin çeklerle dahi borcun ödendiği anlaşıldığından bu hususun sonuca bir etkisinin olmadığı, davalı tarafça bononun icra takibine konu edilmiş olması karşısında temlik eden dava dışı bankanın kayıtlarına alıp almadığının araştırılmasına gerek olmadığı, Mahkemece verilen kararın usul ve yasaya uygun, davalının aksi yöndeki istinaf başvurusunun ise haksız olduğu anlaşılmıştır.Dava, İİK'nın 72. maddesi uyarınca
 icra takibi nedeniyle borçlu olmadığının tespiti talebi ile açılmıştır.
@@ -39,6 +41,8 @@ icra takibi nedeniyle borçlu olmadığının tespiti talebi ile açılmıştır
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Tarafların istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/202 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117323300)
 
 Yerel mahkemece verilen karar ile; " ....
 
@@ -60,6 +64,8 @@ hükümlerinin uygulanması gerektiği yönündeki istinaf sebebinin yerinde olm
 
 ## İstanbul BAM 14. HD 2025/182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120883400)
+
 Dava, davacıların murisi tarafından verilen vekaletle tesis edilen ipotek işleminin geçersiz olduğunun tespitine, ipotek nedeniyle davacıların borçlu olmadığının tespiti ile ipoteğin kaldırılması istemlerine ilişkindir. İlk derece mahkemesince yapılan yargılama sonucunda davanın reddine, karar verilmiş; bu karara karşı, davacılar vekilince, yasal süresi içinde istinaf başvurusunda bulunulmuştur.İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. Dosya kapsamındaki belgelerin incelenmesinde davacılara murisin ...'in Kadıköy ...Noterliğinin 05.07.2006 tarih ve ... yevmiye sayılı vekaletiyle, ...'e ipotek yetkisini de içeren vekalet verdiği, ...'in murisin torunu olduğu, dosyadaki beyanlardan anlaşılmaktadır. Bu vekalete istinaden ... tarafından 06.07.2006 tarih ve ... yevmiye numaralı işlemiyle Ümraniye 2. Bölge Tapu Sicil Müdürlüğünde murise ait Ümraniye ... Mahallesi, ... ada ... parselde kayıtlı 225 m2 arsanın kat irtifakı olan zemin kat 1 no'lu dükkana ayrılan ... arsa payı ile zemin kat 2 no'lu arsaya ait 5/100, 3 no'lu arsaya ait 30/100, 4 no'lu daireye ait 50/100 arsa payı üzerine ...
 Ltd.Şti'nin ...'ye olan ve olacak borçlarından dolayı ... lehine birinci dereceden 225.000,00 Euro bedelle fekki bildirinceye kadar geçerli olacak yıllık %15 faizli ipotek tesis edilmiştir. İncelenen tescili esas vekalette, ipotek yetkisinin bulunduğu açıkça anlatılmıştır. Vekalete göre muris ...'in Veis ve Muhabbet oğlu 1339 hicri ve miladi takvime göre 1923 doğumlu olduğu anlaşılmaktadır. Bu durumda vekaletin verildiği 2006 yılında murisin 83 yaşında olduğu anlaşılmaktadır. Muris ...'in 28.04.2012 tarihinde öldüğü Uyap ortamında alınan davacı ...'in nüfus belgesinden anlaşılmıştır. Davacıların murisinin lehine ipotek verdiği ... Ltd.Şti'nin ... Şirketinden kredi kullandığı, kullanılan krediye ilişkin 31.01.2007 tarihli sözleşmenin dosyada bulunduğu anlaşılmaktadır. Bu sözleşmede ... müteselsil garantör olarak dosyada bulunmaktadır. Bu sözleşmenin 15. maddesindeki düzenlemeye göre ve müteselsil ibaresinden, ...'nun müteselsil kefil olduğu anlaşılmaktadır.
 
@@ -72,6 +78,8 @@ HÜKÜM:Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.b.1 maddesi uyarın
 
 ## Kayseri BAM 6. HD 2025/14 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109831600)
+
 DAVALI VEKİLİNİN İLK DERECE MAHKEMESİNE SUNMUŞ OLDUĞU CEVAP DİLEKÇESİNDEN ÖZETLE:
 
 …
@@ -79,6 +87,8 @@ DAVALI VEKİLİNİN İLK DERECE MAHKEMESİNE SUNMUŞ OLDUĞU CEVAP DİLEKÇESİN
 Bu bilgiler ışığında dava konusu uyuşmazlık değerlendirildiğinde davacı kefilin yapmış olduğu ödeme ile dava dışı borçlu şirketçe borcun teminatı olarak verilen taşınmazdaki ipotek hakkını TBK’nın 596. maddesinde belirtilen kanuni halefiyet ilkesi uyarınca alacaklının haklarına halef olmak suretiyle temlik aldığı, kefaleten ödeme yapmasının yeterli olduğu ve bu ödeme nedeniyle ödediği borç miktarınca asıl borçludan talepte bulunabileceği, dava dışı şirkete rücu edebilmesi işin yasal bir engel bulunmadığı, davacı kefilin ipotek hakkını temlik alması için davalı alacaklı banka ile yeniden (temlik belgesi istenmesine dair) işlem gerçekleştirilmesinin şart olmadığı açıktır.
 
 ## İzmir BAM 11. HD 2024/1928 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088519700)
 
 Nitekim, davacı yukarıda açıklanan ... kefaletinde bankalarca kullandırılan kredilerin ödenmesi üzerine yine ... tarafından ödenmek zorunda kalınan kefalet tutarının tahsili istemi ile başlatılan takibe konu alacağı temlik aldığını ve bu nedenle davalının ipotekle teminat altına aldığı kredi borcunun da temlik alan davacıya geçtiğini, davacının alacaklı hale geldiğini ileri sürmektedir. Konuyu düzenleyen TBK 189.maddesine göre alacağın devri halinde bu alacağın devrine bağlı tüm hakların devir alana geçeceği düzenlenmiştir. Eldeki davada davacı taraf temlik alan sıfatında olup temlik sözleşmesi gereğince alacağı devir aldığı ve kredi kullandıran ...'nin tabi olduğu hak ve yetkilere sahip olup, dava konusu olayda temel ilişkinin alacağı temlik eden ...'nin kefaletinde dava dışı şirket ile bankalar arasında akdedilen genel kredi sözleşmeleri ve bu sözleşmeye göre kullanılacak olan kredilerin teminatı olarak davacı tarafça verilen ipotek resmi senedi oluşturmaktadır.
 Bu durum karşısında, davacının alacağını temlik aldığı ... ile dava dışı şirket arasında ki temel ilişkinin bu şirketin kullandığı ve kullanacağı kredi sözleşmeleri olup söz konusu sözleşmeler kapsamında alacağı temlik alan davacının da alacağın bulunup bulunmadığının usulünce tespit edilmesi elzemdir.
@@ -88,6 +98,8 @@ Bu durum karşısında, davacının alacağını temlik aldığı ... ile dava d
 İzmir 6. Asliye Ticaret Mahkemesinin 03/02/2022 tarih 2019/496 Esas 2022/75 Karar sayılı kararının KALDIRILMASINA …
 
 ## Erzurum BAM 3. HD 2024/1633 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078131300)
 
 Davalı vekili cevap dilekçesinde özetle; davacının dava konusu ettiği icra takibi vekili olarak taraflarınca yapıldığını, davacı dava dilekçesinde ileri sürdüğü asılsız ve mesnetsiz, hukuki dayanaktan yoksun iddialarını kabul etmediklerini, davacının ileri sürdüğü tüm asılsız iddialar davacının imzasını taşıyan bellerden anlaşıldığını, davacının haksız ve hukuki dayanaktan yoksun davası icra takibini engellemek amacıyla açılmış kötü niyetli bir dava olduğunu, davacının asılsız iddiaları ve gütmüş olduğu gayenin dikkate alınarak %20 aşağı olmamak üzere kötü niyet tazminatına mahkum edilmesini, yargılama giderlerinin ve ücreti vekaletin davacı üzerine bırakılmasını talep ettiği anlaşılmıştır.
 
@@ -113,6 +125,8 @@ Davacı vekilinin istinaf isteminin KABULÜ ile, Erzurum Asliye Ticaret Mahkemes
 
 ## İstanbul BAM 43. HD 2024/1496 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083821500)
+
 …
 
 : Dava, bireysel kredi sözleşmesinden kaynaklı kefil hakkında başlatılan ilamsız icra takibine vaki itirazının iptali davasıdır. İlk derece mahkemesince yukarıdaki gerekçelerle davanın kısmen kabulüne karar verilmiş, temlik alan davacı vekilince yukarıdaki nedenler ile istinaf kanun yoluna başvurulmuştur. İstinaf başvuru süresi içinde sunulan ikinci bir dilekçe ile ilk dilekçede ileri sürülmeyen bir husus hakkında istinaf talebinde bulunulmasında yasal bir engel yok ise de davacı vekilinin masraf kalemine ilişkin istinaf talebini içerir ek istinaf dilekçesini istinaf süresi içinde sunmadığı anlaşılmakla ek istinaf dilekçesi Dairemizce değerlendirilmemiştir. Temlik eden davacı banka tarafından davalı kefil ve dava dışı borçlular hakkında İstanbul ... İcra Müdürlüğünün ... esas sayılı dosyası ile 716,86 TL asıl alacak, 24.170,13 TL faiz, 1.208,51 TL BSMV olmak üzere 26.095,50 TL'nin tahsili istemiyle 03.02.2015 tarihinde ilamsız takip başlatılmış, davalının itirazı üzerine önce takibin durdurulmasına, sonrasında takibe konu alacağın fon alacağı olması nedeniyle satış işlemleri dışında itirazın reddine karar verilmiş ve eldeki itirazın iptali davası açılmıştır.
@@ -123,6 +137,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Temlik alan davacı v
 
 ## İstanbul BAM 14. HD 2024/1486 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082142100)
+
 Noterliğinde düzenlenen ihtarnamenin düzenlendiği, ihtarnamede, borçlu cari hesap kredilerine konu borcun 20.12.2016 tarihi itibariyle kat edilerek muaccel hale geldiğinin belirtilmek suretiyle 22.776,66 TL'nin ödenmesinin talep edildiği, ödemenin gerçekleştirmemiş olması üzerine temlik veren banka tarafından dava dışı şirket ve kefiller hakkında ... sayılı dosyasında 13.01.2017 tarihinde 23.529,52 TL asıl alacak ve ferileri olmak üzere toplam 24.125,41 TL alacağın tahsili amacıyla ilamsız icra takibi başlattığı, borçluların icra takibine karşı itiraz ettikleri, itirazlarında borçlu şirket hakkında iflas erteleme kararına istinaden ihtiyati tedbir kararı ile birlikte takibin durdurulması gerektiğinin belirtildiği, Beyoğlu .... Noterliğinde düzenlenen alacak devir-temlik sözleşmesi ile takip konusu alacağın temlik alan şirkete devir edildiği, temlik alan vekili tarafından Kocaeli 2.
 Asliye Ticaret Mahkemesine İİK 67. maddesi gereğince bir yıllık hak düşürücü süre içerisinde itirazın iptali davasının açılmış olduğu, söz konusu mahkemenin 2017/588 Esas, 2017/511 Karar ve 13.12.2017 tarihli kararı ile; yetki itirazının kabulüne ve mahkemenin yetkisizliğine karar verildiği, söz konusu kararın istinaf edilmeksizin kesinleşmiş olduğu anlaşılmıştır. Mahkemece, Kocaeli ... İcra Müdürlüğüne müzekkere yazılarak, borçlulara gönderilen ödeme emirlerinin ve sonuçlarının bildirilmesi talep edilmiştir. ... sayılı dosyasında 02.10.2019 tarihli cevabı yazı ile gönderilen ödeme emirlerine dair tebligatların ..., ..., .....
 
@@ -131,6 +147,8 @@ Asliye Ticaret Mahkemesine İİK 67. maddesi gereğince bir yıllık hak düşü
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin davalılar vekilinin istinaf başvurularının ayrı ayrı esastan reddine …
 
 ## İzmir BAM 20. HD 2024/1476 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089689900)
 
 Davacı vekili dava dilekçesinde özetle; davalı şirket ile dava dışı ... A.Ş ... Şubesi arasında imzalanan genel kredi sözleşmesine istinaden, davalı şirkete kredi açılıp kullandırıldığını, müvekkilinin bu genel kredi sözleşmesinin kefili olup ...
 
@@ -156,6 +174,8 @@ Maddesindeki düzenlemeye uygun olduğu, davacının icra takibinde kötüniyetl
 Asıl davada davacı ... vekilinin, Birleşen İzmir 8. Asliye Hukuk Mahkemesi'nin 2016/128 esas sayılı dosyasında davalı ... Sanayi ve Ticaret Limited Şirketi vekilinin, birleşen 3. Asliye Ticaret Mahkemesi'nin 2017/32 esas sayılı dosyasında davacılar ... ve ... Sanayi ve Ticaret Limited Şirketi vekilinin İzmir 3. Asliye Ticaret Mahkemesi'nin 2017/704 Esas, 2021/302 Karar sayılı kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1. maddesi gereğince AYRI AYRI ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/1438 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073808300)
 
 Bu kredi sözleşmesi bir çerçeve sözleşme olup bu sözleşme kapsamında kullandırılan kredilerin bir an için ödenerek borç bakiyesinin sıfır olması kefillerin kefaletini sona erdirmez ve tekrar kullandırılan kredilerde yine kefalet miktarı ile sorumlu olmaya devam ederler..." (Ek-3:
 Yargıtay Kararı) Yukarıda bahsedilen Yargıtay içtihatları, kanuni düzenleme ve dava dosyasından temin edilen bilirkişi raporları dikkate alındığında, davalı kefilin imzalamış olduğu 26.10.2011 tarihli genel kredi sözleşmesi çerçeve sözleşmesi olup, genel kredi sözleşmesi adı altındaki çerçeve sözleşmenin mevcut kefalet sorumluluğunun asıl kredi borçlusu şirketin bankadan temin edeceği tüm kredilere sirayet etmekle olup davalı kefilin sorumluluğu yine aynı çerçevede devam edeceğini, Ayrıca yukarıda bahsedilen davalı kefilin imzalamış olduğu, 26.10.2011 tarihli genel kredi sözleşmesinin "Kefalet"i düzenleyen 20.7.1 maddesinde açık bir şekilde sözleşmenin çerçeve sözleşme olduğu ve belirli bir krediye hasredilmemiş olduğu, dava dışı asıl borçlunun müşterinin sözleşmenin imzalanması sonrasında kullandırılan kredilere de teminat oluşturulduğunun, kabul ve taahhüt edildiğini, Yerel Mahkemenin dosyası ile yargılaması yapılan davada Bilirkişiler tarafından düzenlenen raporlar çerçeve sözleşmelerine ilişkin hukuki tanımlama ve değerlendirme yapılmış olup bu hususta bilirkişilerce tanımlamanın tamamıyla davaya konu sözleşmeye uygulanması gereken bir tanımlama olduğunu; davalı kefilin

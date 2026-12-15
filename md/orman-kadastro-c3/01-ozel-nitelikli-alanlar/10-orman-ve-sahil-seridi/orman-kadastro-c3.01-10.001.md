@@ -64,6 +64,8 @@ Nitekim, Yasanın 5/4. maddesi bu durumu aynen: "Kıyıda ve sahil şeridinde pl
 
 ## Yargıtay 5. HD 2025/11760 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178035300)
+
 Davacı vekili dava dilekçesinde özetle; ... ili, .... ilçesi, .... mahallesi 101 ada 20 (eski 208 parsel) ve 110 ada 17 (eski 230 parsel) sayılı taşınmazların kıyı kenar çizgisi içerisinde kaldığından belirlenecek tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak müvekkillere hisseleri oranında ödenmesine, yargılama harç ve giderleri ile her davacı için ayrı ayrı vekâlet ücretinin davalı yan üzerine bırakılmasına karar verilmesini dava ve talep etmiştir.
 
 …
@@ -78,6 +80,8 @@ Bu nedenle; hükme esas alınan bilirkişi raporunda uygulanan kıyı kenar çiz
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 1. HD 2023/4046 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/917721700)
 
 Mahkemece, bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -95,6 +99,8 @@ Davalılar vekilinin yerinde görülmeyen temyiz itirazlarının reddi ile usul 
 
 ## Yargıtay 1. HD 2022/8537 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892249200)
+
 Davacı dava dilekçesinde, dava konusu taşınmazda davalı ile ortak malik olduklarını, taşınmazdaki ortaklığın satış suretiyle giderilmesine karar verildiğini, dava konusu taşınmazda davalıya ait yapının yürürlükte bulunan imar planı uyarınca günü birlik alana tekabül ettiğini ve sahil şeridi içerisinde yer aldığını, bu yerde yapı yapılmasının mümkün olmadığını, 3621 sayılı Kanun’un 8 inci maddesine aykırılık olduğunu ve ilgili Yönetmelik uyarınca da müktesep hakkı olmadığını ileri sürerek davalının müdahalesinin meni ve yapının kaline karar verilmesini istemiştir.
 
 …
@@ -111,6 +117,8 @@ Açıklanan nedenlerle, davacı vekilinin yerinde görülen temyiz itirazların�
 
 ## Yargıtay 1. HD 2022/128 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729676700)
+
 Davacı Hazine vekili dava dilekçesinde; İznik İlçesi ...... Mahallesinde bulunan 186 ada 13 parsel sayılı taşınmazın, Çevre ve Şehircilik İl Müdürlüğü tarafında yapılan çalışmalar neticesinde İznik Gölü kıyı kenar çizgisi içerisinde kaldığını ileri sürerek tapu kaydının iptaline karar verilmesini talep etmiştir …
 
 …
@@ -123,6 +131,8 @@ Açıklanan nedenlerle davalılar vekilinin temyiz itirazlarının reddiyle usul
 
 ## Yargıtay 20. HD 2020/2878 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/598537300)
+
 O halde mahkemece dava konusu taşınmazların bulunduğu yerde imar planı yapılıp yapılmadığı, imar planı yapılmış olması halinde ne zaman yapıldığı ve kesinleşip kesinleşmediği ve dava konusu taşınmazların imar planında ne şekilde tespit gördüğü araştırılarak, alınacak cevabi yazılar ile araştırılan hususlara ait belge ve tutanaklar ile haritaların temin edilerek dosya içerisine alınmalı, çekişmeli taşınmazın bulunduğu yörede yapılan ve eldeki dava nedeniyle kesinleşmeyen orman tahdidi ve 2/B uygulamasına ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilan tutanakları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı orman tahdit harita örneği dosyada yer almalı, çekişmeli taşınmazların bulunduğı yörede ... sahil şeridi ile ... çayı ile ... çayına ait 3621 sayılı Kıyı Kanunu ve Uygulama Yönetmeliğine göre kıyı kenar tesbit işlemi yapılıp yapılmadığının sorulmalı, yapılmışsa buna ilişkin kıyı kenar haritasının ve müsbit evrakı getirtilmeli, çekişmeli taşınmazlara komşu tüm taşınmazlara ait (... çayı ile Acısu çayının karşı kıyılarındaki taşınmazlar da dahil olmak üzere) kadastro tutanakları, tutanaklar kesinleşmiş ise tapu kayıt
 örnekleri ve tapu kayıtları mahkeme kararı sonucu oluşmuş ise mahkeme karar örnekleri temin edilerek ... çayı ile Acısu çayının karşı kıyılarını da gösterir şekilde geniş kadastro paftası ile birlikte dosya arasına alınmalı, yine yöreye ait eski tarihli memleket haritası, hava fotoğrafları ile varsa amenajman planı ilgili yerlerden getirtilip önceki bilirkişiler dışında halen Tarım ve Orman Bakanlığı ve bağlı birimlerinde görev yapmayan bu konuda uzman orman mühendisleri arasından seçilecek üç orman mühendisi, üç fen elemanı, bir ziraat mühendisi bir arkeolog ve bir jeolog billirkişi aracılığıyla yeniden yapılacak inceleme ve keşifte, çekişmeli taşınmazlar ile birlikte ... çayı ve Acısu çayının karşı kıyıları da dahil olmak üzere çevre araziye uygulanmak suretiyle taşınmazların öncesinin memleket haritası ve hava fotoğraflarında ne şekilde nitelendirildiği belirlenmeli; 3116, 4785 ve 5658 sayılı kanunlar karşısındaki durumu saptanmalı; tapu ve zilyedlikle ormandan toprak kazanma olanağı sağlayan 3402 sayılı Kanunun 45. maddesinin ilgili fıkraları, Anayasa Mahkemesinin 01.06.1988 gün ve 31/13 E.K.;
 14.03.1989 gün ve 35/13 E.K. ve 13.06.1989 gün ve 7/25 E.K. sayılı kararları ile iptal edilmiş ve kalan fıkraları da 3.3.2005 gününde yürürlüğe giren 5304 sayılı Kanunun 14. maddesi ile yürürlükten kaldırılmış olduğu gözetilerek toprak yapısı, bitki örtüsü ve çevresi incelenmeli; keşifte, hakim gözetiminde, taşınmazın dört yönden renkli fotoğrafları çektirilip, onaylanarak dosyaya eklenmeli; kesinleşmiş orman kadastrosu bulunmadığından, yukarıda değinilen diğer belgeler fen ve uzman orman bilirkişiler eliyle yerine uygulattırılıp; orijinal-renkli (renkli fotokopi)hava fotoğrafları ve memleket haritasının ölçeği kadastro paftası ölçeğine, yine kadastro paftası ölçeği de hava fotoğrafları ve memleket haritası ölçeğine (Net-Cad veya benzeri programlar kullanılarak) çevrildikten sonra komşu ve yakın komşu parselleri de içine alacak şekilde birbiri üzerine aplike edilmek suretiyle, çekişmeli taşınmaz çevre parsellerle birlikte memleket haritası ve hava fotoğrafları üzerinde gösterilmeli, hava fotoğraflarının stereoskop vasıtasıyla üç boyutlu incelemesi yapılarak, temyize konu taşınmazın niteliği ve kullanım durumu ile tasarruf sınırlarını belirgin olarak görünüp görünmediği
@@ -133,6 +143,8 @@ belirlenmeli, taşınmazın üzerindeki bitki örtüsünün cinsi, yaşı, dağ�
 SONUÇ: Yukarıda açıklanan nedenlerle; tüm temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2013/5371 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/531160900)
 
 Davacı ..., sulh hukuk mahkemesine sunduğu 28.05.1990 tarihli dava dilekçesinde .... Mevkiinde bulunan taşınmazının 810 m2'lik bölümüne davalı ... , kaymakamlığa müracaat ederek men kararı aldırtmışsada, bu yerin Mayıs 1318 tarih 15 nolu tapu kaydı kapsamında kalıp kendisine ait olduğunun tesbiti ile muarazanın giderilmesini istemiş, yörede yargılama devam ederken genel arazi kadastrosunun 1993 yılında yapılması ve çekişmeli taşınmazın tesbit tutanağı düzenlenmesi üzerine 30.04.1993 tarihinde görevsizlik kararı ile dava dosyası kadastro mahkemesine devredilmiştir. Çekişmeli taşınmazlar 08.03.1993 tarihinde yapılan kadastroda ....
 
@@ -150,6 +162,8 @@ Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak 
 
 ## Yargıtay 20. HD 2012/9696 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817440500)
+
 Davacı ... Yönetimi, 25.09.2008 tarihli dilekçesiyle, ... köyü 2114 sayılı parselin, yörede 1942 yılında yapılıp kesinleşen orman kadastro sınırları içinde kaldığını ileri sürerek, davalı ... olan tapu kaydının iptalini ve orman niteliği ile Hazine adına tescilini istemiştir. Mahkemece davanın kabulüne ve çekişmeli parselin tapu kaydının iptali ile orman niteliğiyle Hazine adına tapuya tesciline karar verilmiş, mahkemece verilen bu ilk hüküm, davalının temyizi üzerine Yargıtay 20.
 
 …
@@ -163,6 +177,8 @@ konu (B) bölümünün niteliği belirtilmeden tescile karar verilmesi ve ayrıc
 Hukuk Dairesinin 03.06.2010 gün ve 2010/4753-7743 sayılı kararı ile onanarak kesinleştiğinden bu bölümler hakkında yeniden hüküm kurulmasına yer olmadığına, çekişmeli 2114 parsel sayılı taşınmazın geriye kalan ve fen bilirkişi raporuna ekli krokide (B) ile gösterilen 1279,82 m²’lik bölümünün orman niteliğiyle Hazine adına tesciline” cümlesinin yazılması suretiyle düzeltilmesine ve hükmün 6100 sayılı Yasanın geçici 3. maddesi göndermesiyle H.Y.U.Y.’nın 438/7. maddesine göre bu düzeltilmiş şekliyle ONANMASINA …
 
 ## Yargıtay 1. HD 2011/10609 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/79311600)
 
 Davacı Hazine, 51 ve 52 sayılı parsellerin mütegayyip eşhastan intikal eden yerlerden olduğunu ileri sürerek, tapu iptali-tescil istemiştir.
 
@@ -182,6 +198,8 @@ Bu aşamada, somut olayda olduğu gibi; yerel mahkemece hak düşürücü süren
 
 ## Yargıtay 20. HD 2010/16518 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/829797500)
+
 Yönetiminin çekişmeli parselin (A) ve ( D ) ile gösterilen toplam 5648 m2 bölümüne ilişkin temyiz itirazları red edilerek parselin bu bölümlerine ilişkin mahkeme hükmü onanmış, Orman Yönetiminin temyiz itirazı kabul edilerek çekişmeli parselin (B) ile gösterilen 410 m2 yüzölçümündeki bölümüne ilişkin hüküm “Dosya kapsamına ve yapılan uygulamada çekişmeli taşınmaz 1942 yılında yapılıp kesinleşen orman sınırı içinde kaldığı, 1952 yılında Yasa ve Yönetmelik hükümlerine uygun olarak kurulmayan ve yine Yasa ve Yönetmelik hükümlerine uygun olarak görev yapmayan maki komisyonunca kısmen 1942 yılında kesinleşen orman kadastrosu sınırları dışında, kısmen içinde bulunan ve Akdeniz sahil şeridine kadar dayanan köy toplu ... arazilerini, meraları tepeleri, tarıma uygun olmayan Devletin hüküm ve tasarrufu altında bulunan yerler ile ... Köyü Yerleşim yerini de içine alan çok geniş bir alanın makilik saha olduğundan söz edilerek makilik olarak belirlendiği, 1976 yılında görevlendirilen Orman Kadastro Komisyonu tarafından, 1952 yılı maki çalışmalarına değer vermeyerek ve 1942 yılında yapılan orman kadastrosunun sadece ... ...
 
 …
@@ -189,6 +207,8 @@ Yönetiminin çekişmeli parselin (A) ve ( D ) ile gösterilen toplam 5648 m2 b�
 Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve yasaya uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 20. HD 2010/3779 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/823081600)
 
 Davacılar vekili, 07/11/2003 tarihli dava dilekçesinde sınırlarını bildirdikleri ... Beldesinde 4 parça taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyedliği yoluyla taşınmaz edinme koşullarının yararlarına oluştuğunun iddia ederek Medeni Yasanın 713. maddesi hükmüne göre adlarına tescilini istemişlerdir. Mahkemece 03/12/2007 tarihli ... bilirkişi raporunda 3 nolu taşınmaz olarak gösterilen A (1196 m2), B (2613 m2), C (117 m2), D (789 m2), E (319 m2) ve 4 nolu taşınmaz olarak gösterilen A (1815 m2) işaretli taşınmazlar hakkındaki davanın kabulü ile davacılar adına tapuya tesciline diğer taşınmazlar hakkındaki davanın orman sayılan yer olmaları nedeniyle REDDİNE karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
 
@@ -203,6 +223,8 @@ Hazinenin ... bilirkişi raporunda 4 numara ile gösterilen taşınmazın (A) b�
 SONUÇ: Yukarıda açıklanan nedenlerle; Hazinenin temyiz itirazlarının kabulü ile hükmün BOZULMASINA 24.03.2010 günü oybirliği ile karar verildi.
 
 ## Yargıtay 20. HD 2009/15766 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896232200)
 
 Köyü 2144 sayılı parselin kesinleşmiş orman kadastrosu sınırları içeneyken 1988 yılında 6831 Sayılı Yasanın 2/B uygulamasıyla Hazine adına orman sınırları dışına çıkarıldığı ve eylemli orman niteliğinde olmadığı belirlenen ve 26.05.2006 tarihli bilirkişi krokisinde (A) ile gösterilen 609 m2 yüzölçümündeki bölümüne ilişkin hüküm, Orman Yönetiminin dava açmakta hukuki yararının bulunmadığı gerekçesiyle onanmış, aynı krokide (B) ile gösterilen bölüme ilişkin mahkeme hükmü ise özetle;
 “Mahkemece “çekişmeli taşınmazın çekişmeli parselin (B) ile gösterilen 366 m2 yüzölçümündeki bölümüne makiye ayrıldığı, bu konuda Hazine yönünden kesinleşmiş mahkeme kararı bulunduğu ve bu karar Orman Yönetimi yönünden kesin hüküm oluşturmasa da ... delil niteliğinde olduğu” gerekçesiyle davanın reddine karar verilmişse de, dosya kapsamına ve yapılan uygulamada çekişmeli taşınmazın bu bölümünün, 1942 yılında yapılıp kesinleşen orman sınırı içinde bırakıldığı, 1952 yılında kısmen 1942 yılında kesinleşen orman kadastrosu sınırları dışında, kısmen içinde bulunan ve ... sahil şeridine kadar dayanan köy toplu ... arazilerini, meraları tepeleri, tarıma uygun olmayan Devletin hüküm ve tasarrufu altında bulunan yerler ile ... Köyü Yerleşim yerini ve bu arada çekişmeli taşınmazı da içine alan çok geniş bir alanın makilik saha olduğundan söz edilerek makilik olarak belirlendiği, 1976 yılında görevlendirilen Orman Kadastro Komisyonu tarafından, 1952 yılı maki çalışmalarına değer vermeyerek ve 1942 yılında yapılan orman kadastrosunun sadece ... ...

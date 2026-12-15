@@ -103,6 +103,8 @@ Davalı Hazine vekilinin temyiz itirazlarının kabulü ile direnme kararının 
 
 ## Yargıtay HGK 2025/510 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174666100)
+
 Davalı ...
 
 …
@@ -116,6 +118,8 @@ deliceden aşılandığının, fidanların düzenli ve sıra ile dikili olduğun
 Asıl ve birleşen davanın davacılar vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay HGK 2025/130 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140759200)
 
 Davacı vekili dava dilekçesinde; müvekkilinin maliki olduğu Kocaeli ili Karamürsel ilçesi ... mahallesi 141 ada 20 parsel sayılı taşınmazın 16.083,67 m2'lik bölümünün Karamürsel Asliye Hukuk Mahkemesinin 2015/183 Esas, 2018/332 Karar sayılı kararı ile orman vasfıyla hazine adına tapuya kayıt ve tescil edildiğini, davacının tapuya güvenerek maliki olduğu taşınmazın elinden çıkması nedeniyle ve kendisine herhangi bir bedel ödenmediği için tazminat şartlarının oluştuğunu ileri sürerek şimdilik 100.000,00 TL tazminatın tapu kaydına şerhin konulduğu tarihten işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, talebini ıslah ile artırmıştır.
 
@@ -133,6 +137,8 @@ Bu itibarla somut olayın koşullarında; esasında orman niteliğinde bulunmas�
 
 ## Yargıtay HGK 2023/1212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981658900)
+
 Davacı vekili dava dilekçesinde; dava konusu taşınmazın 1942 yılında yapılan orman tahdidi sonucunda kesinleşen orman sınırları içerisinde kaldığını, 1976 yılında ise 6831 sayılı Orman Kanunu'nun 2/B maddesi kapsamında çalışma yapıldığını ve taşınmazın orman sınırı dışına çıkarıldığını, buna karşın tapu kaydında 2/B parseli olduğuna dair şerh bulunmadığından müvekkilinin taşınmazı satın alamadığını ileri sürerek dava konusu taşınmazın tapu kaydına Orman Kanunu’nun 2/B maddesi uyarınca Hazine adına orman sınırı dışına çıkarılan yerlerden olduğunun tapuya şerh verilmesini talep etmiştir.
 
 …
@@ -149,6 +155,8 @@ Davalı Hazine vekilinin temyiz itirazlarının kabulü ile direnme kararının 
 
 ## Yargıtay HGK 2023/1211 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981663800)
+
 Davacı vekili dava dilekçesinde; dava konusu taşınmazın 1942 yılında yapılan orman tahdidi sonucunda kesinleşen orman sınırları içerisinde kaldığını, 1976 yılında ise 6831 sayılı Orman Kanunu'nun 2/B maddesi kapsamında çalışma yapıldığını ve taşınmazın orman sınırı dışına çıkarıldığını, buna karşın tapu kaydında 2/B parseli olduğuna dair şerh bulunmadığından müvekkilinin taşınmazı satın alamadığını ileri sürerek dava konusu taşınmazın tapu kaydına Orman Kanunu’nun 2/B maddesi uyarınca Hazine adına orman sınırı dışına çıkarılan yerlerden olduğunun ve yarı payının zilyetliğinde bulunduğuna dair tapu kaydının beyanlar hanesine şerh verilmesini talep etmiştir.
 
 …
@@ -164,6 +172,8 @@ Bölge Adliye Mahkemesinin 27.03.2019 tarihli ve 2018/802 Esas, 2019/111 Karar s
 Davalı Hazine vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Kanun'un 371 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2023/1036 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978385000)
 
 Davacılar vekili dava dilekçesinde; dava konusu taşınmazların 1942 yılında yapılan orman tahdidi sonucunda kesinleşen orman sınırları içerisinde kaldığını, 1976 yılında ise 6831 sayılı Orman Kanunu'nun 2/B maddesi kapsamında çalışma yapıldığını ve taşınmazın orman sınırı dışına çıkarıldığını, buna karşın tapu kaydında 2/B parseli olduğuna dair şerh bulunmadığından müvekkillerinin taşınmazı satın alamadığını ileri sürerek dava konusu taşınmazların tapu kaydına Orman Kanunu'nun 2/B maddesi uyarınca Hazine adına orman sınırı dışına çıkarılan yerlerden olduğu ve müvekkillerinin 31.12.2011 tarihinden önceki zamandan beri taşınmazda zilyet/kullanıcı olduğunun şerh verilmesini talep etmiştir.
 
@@ -182,6 +192,8 @@ Davalı Hazine vekilinin temyiz itirazlarının kabulü ile direnme kararının 
 
 ## Yargıtay HGK 2023/1034 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978382000)
+
 Davacı vekili dava dilekçesinde; dava konusu taşınmazın 1942 yılında yapılan orman tahdidi sonucunda kesinleşen orman sınırları içerisinde kaldığını, 1976 yılında ise 6831 sayılı Orman Kanunu'nun 2/B maddesi kapsamında çalışma yapıldığını ve taşınmazın orman sınırı dışına çıkarıldığını, buna karşın tapu kaydında 2/B parseli olduğuna dair şerh bulunmadığından müvekkilinin taşınmazı satın alamadığını ileri sürerek, dava konusu taşınmazın tapu kaydına Orman Kanunu'nun 2/B maddesi uyarınca Hazine adına orman sınırı dışına çıkarılan yerlerden olduğu ve müvekkilinin 31.12.2011 tarihinden önceki zamandan beri taşınmazda zilyet/kullanıcı olduğunun şerh verilmesini talep etmiştir.
 
 …
@@ -198,6 +210,8 @@ Mahallesi, 28096 ada 8 parsel sayılı taşınmazın tapu kaydının beyanlar ha
 Davalı Hazine vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Kanun'un 371 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2023/1033 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978379100)
 
 Davacı vekili dava dilekçesinde; dava konusu taşınmazın 1942 yılında yapılan orman tahdidi sonucunda kesinleşen orman sınırları içerisinde kaldığını, 1976 yılında ise 6831 sayılı Orman Kanunu'nun 2/B maddesi kapsamında çalışma yapıldığını ve taşınmazın orman sınırı dışına çıkarıldığını, buna karşın tapu kaydında 2/B parseli olduğuna dair şerh bulunmadığından müvekkilinin taşınmazı satın alamadığını ileri sürerek dava konusu taşınmazın tapu kaydına Orman Kanunu'nun 2/B maddesi uyarınca Hazine adına orman sınırı dışına çıkarılan yerlerden olduğunun tespiti ile bu hususun tapuya şerh verilmesini talep etmiştir.
 
@@ -216,6 +230,8 @@ Davalı Hazine vekilinin temyiz itirazlarının kabulü ile direnme kararının 
 
 ## Yargıtay HGK 2023/1031 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978377800)
+
 Davacı vekili dava dilekçesinde; dava konusu taşınmazın 1976 yılında orman sınırı dışına çıkarıldığını, ancak taşınmazlarda 2/B şerhi olmadığından satın alamadıklarını ileri sürerek dava konusu taşınmazın Orman Kanunu'nun 2/B maddesi uyarınca Hazine adına orman sınırı dışına çıkarılan yerlerden olduğunun ve taşınmazda müvekkilinin 31.12.2011 tarihinden önceki zamandan beri zilyet olduğunun tapu kayıdına şerh verilmesini talep etmiştir.
 
 …
@@ -232,6 +248,8 @@ ilçesi, ... ... Mahallesi, 28145 ada, 15 parselde kayıtlı taşınmazın tapu 
 Davalı Hazine vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Kanun'un 371 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2023/963 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978202100)
 
 Davacı vekili dava dilekçesinde; dava konusu taşınmazın 1942 yılında yapılan orman tahdidi sonucunda kesinleşen orman sınırları içerisinde kaldığını, 1976 yılında ise 6831 sayılı Orman Kanunu'nun 2/B maddesi kapsamında çalışma yapıldığını ve taşınmazın orman sınırı dışına çıkarıldığını, buna karşın tapu kaydında 2/B parseli olduğuna dair şerh bulunmadığından müvekkilinin taşınmazı satın alamadığını ileri sürerek dava konusu taşınmazın tapu kaydına Orman Kanunu'nun 2/B maddesi uyarınca Hazine adına orman sınırı dışına çıkarılan yerlerden olduğunun tespiti ile bu hususun tapuya şerh verilmesini talep etmiştir.
 

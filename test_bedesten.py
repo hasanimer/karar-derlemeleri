@@ -88,10 +88,13 @@ def main():
     # kaldirilan.jsonl: geri alınan bağlantılar eklenmez, geçersiz satır reddedilir
     import json
     import tempfile
+    from pathlib import Path
+    from unittest.mock import patch
     import bedesten_bagla as BB
+    import bedesten_eslestir as BE
     with tempfile.TemporaryDirectory() as kok:
         os.makedirs(os.path.join(kok, "veri", "bedesten", "eslesmeler"))
-        satir = {"match_status": "kesin", "bedesten_document_id": "1145502000",
+        satir = {"match_status": "kesin", "bedesten_document_id": "1145502000", "neden": None,
                  "bedesten_url": "https://mevzuat.adalet.gov.tr/ictihat/1145502000"}
         with open(os.path.join(kok, BB.ESLESME_DIZIN, "parti-01.jsonl"), "w", encoding="utf-8") as f:
             for i in ("a:1", "a:2"):
@@ -102,6 +105,15 @@ def main():
         if set(BB.baglantilari_oku(kok)) != {"a:2"}:
             hata += 1
             print("HATA: kaldirilan.jsonl kaydı bağlantıyı kaldırmadı")
+        # Aynı belgeye bağlı iki kayıttan yalnız birinin bağlantısı geri alınmış.
+        with patch.object(BE, "ROOT", Path(kok)):
+            kayitlar = [{"id": i, "tur": "yargitay", "kod": "a"} for i in ("a:1", "a:2")]
+            j = BE.ilerleme_yaz(kayitlar, {})
+            rapor = (Path(kok) / "veri/bedesten/PROGRESS.md").read_text(encoding="utf-8")
+            if (j["islenen"], j["baglanti_mrfg_id"], j["baglanti_kaldirilan"], j["baglanti_aktif"]) != (2, 2, 1, 1) \
+                    or not all(f"| {k} | 1 / 2 (%50.0) |" in rapor for k in ("yargitay", "a")):
+                hata += 1
+                print("HATA: geri alınan bağlantı ilerleme sayımına yansımalı")
         for kotu in ({"id": "a:2", "bedesten_document_id": "999999", "neden": "bedesten_cift_kunye"},
                      {"id": "a:2", "bedesten_document_id": "1145502000", "neden": "baska"}):
             with open(kald, "w", encoding="utf-8") as f:
@@ -159,7 +171,7 @@ def main():
         print("HATA: uyarılı bağlantı satırı ayikla ile çıkmadı")
     if hata:
         sys.exit(f"test_bedesten.py: {hata} hata")
-    print(f"test_bedesten.py: {len(DURUMLAR)} başlık + {len(basliklar)} daire + 3 kaldırma + {len(HUKUM)} hüküm tarihi + bağlantı satırı denetimleri geçti")
+    print(f"test_bedesten.py: {len(DURUMLAR)} başlık + {len(basliklar)} daire + 3 kaldırma + ilerleme sayımı + {len(HUKUM)} hüküm tarihi + bağlantı satırı denetimleri geçti")
 
 
 HUKUM = [

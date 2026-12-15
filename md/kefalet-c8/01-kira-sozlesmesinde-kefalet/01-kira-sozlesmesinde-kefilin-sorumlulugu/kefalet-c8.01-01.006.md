@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2010/474 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/597633700)
+
 Dava itirazın kaldırılması, kiralananın tahliyesine ilişkindir.
 
 …
@@ -38,6 +40,8 @@ SONUÇ:Yukarıda 2.bentte yazılı nedenle kararın davalı kefil ... yönünden
 
 ## Yargıtay 19. HD 2008/8822 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891922100)
+
 Mahkemece, finansal kiralama konusu mallar finansal kiralama şirketine verilmiş olduğundan malın iadesi dışında tahsili gereken bir alacağın olup olmadığı yargılama ile belirlenebilecek nitelikte olduğundan ihtiyati haciz talebinin reddine karar verilmiştir.
 
 …
@@ -49,6 +53,8 @@ Finansal Kiralama Kanununun 25/1 hükmü uyarınca “Sözleşmenin kiralayan ta
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2007/10897 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16552300)
 
 Dava akte aykırılık nedeniyle kiralananın tahliyesine ilişkindir.
 
@@ -65,6 +71,8 @@ Taraflar arasında düzenlenen 20.1.2005 başlangıç tarihli ve 5 yıl süreli 
 SONUÇ:Hükmün yukarda açıklanan nedenle BOZULMASINA …
 
 ## Yargıtay 12. HD 2007/4009 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71903400)
 
 İİK.nun 60.maddesi uyarınca ödeme emrinin takip talebine uygun olarak düzenlenmesi zorunludur. Bu husus bir hakkın yerine getirilmesi ile ilgili olduğundan İİK.nun 16/2.maddesi uyarınca süresiz şikayete tabidir. Bu nedenle Mahkemenin takip dosyası içeriğine de aykırı olarak takibin kambiyo senetlerine mahsus yol ile yapıldığı ve şikayetin 5 günlük süreden sonra olduğuna ilişkin vasıflandırması ve süre yönünden ret kararı isabetsizdir. Ancak, icra takibinin kira sözleşmesine dayalı olarak ve tahliye istemli olarak kiracı ve kira sözleşmesinin kefili hakkında birlikte yapılmış olması karşısında, kira sözleşmesinin kefili olan borçlu S. E.’ye örnek 7 nolu ödeme emri, kiracı olan borçlu B. E.’ye ise tahliye ihtarlı örnek 13 nolu ödeme emri tebliğ edilmesinde takip talebine aykırılık bulunmadığından şikayetin reddi yönündeki Mahkeme kararı sonucu itibari ile doğru olup, onanması gerekmiştir.
 
@@ -84,6 +92,8 @@ Davalı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN 
 
 ## İstanbul BAM 17. HD 2026/350 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198421900)
+
 Davalı cevap dilekçesi sunmamıştır.
 
 …
@@ -100,6 +110,8 @@ Yevmiye No'lu, finansal kiralama sözleşmesinden doğan borçların 60 gün iç
 Açıklanan nedenlerle; asıl ve birleşen davalarda davalı vekillerinin istinaf başvurularının 6100 sayılı Hukuk Muhakemeleri Kanunun 353/1-b.1 bendi gereğince ayrı ayrı esastan reddine karar verilmesine dair aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 44. HD 2025/1681 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185939600)
 
 Davacı vekili dava dilekçesinde ve özetle; müvekkili şirket ile davalı ... Endüstri Ürünleri A.Ş. arasında 6361 sayılı Finansal Kiralama Faktoring ve Finansaman Şirketleri Kanunu çerçevesinde, Finansal Kurumlar Birliğinde 150712889 tescil no’lu 15.05.2015 tarihli 13886 sözleşme numaralı FK sözleşmesinin akdedildiğini, davalı Şirketin sözleşme hükümlerine aykırı davrandığından, davalı kiracı şirkete; Beşiktaş 16.Noterliğinden 21.03.2019 tarih ve ... yev.no’lu ihtarnamesinin keşide edilerek 60 günlük süre içerisinde temerrüde düşen borcunu ödemediği gibi, kendisine yüklenilen edimlerini kanuni süresi içinde yerinde getirmediğinden söz konusu FK sözleşmesinin feshedildiği, kanun ve sözleşmenin 13. maddesi vd. gereğince tüm kira alacaklarının muaccel hale geldiğini, müvekkili Şirketin vadesi gelen ve muaccel alacağı için takip talebinde bulunduğu, İst.34. İcra Müdürlüğünün ...
 
@@ -118,6 +130,8 @@ Usûl ve yasaya uygun İstanbul 6. Asliye Ticaret Mahkemesi'nin 14/02/2023 tarih
 
 ## İstanbul BAM 16. HD 2025/1330 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182365600)
+
 DELİLLER: İstanbul 36.İcra Müdürlüğü'nün ... Esas sayılı takip dosyası incelendiğinde; davacı tarafın davalılar hakkında 151.109,30 TL asıl alacak, 1.341,35 TL işlemiş faiz olmak üzere toplam 152.450,65-TL alacağın eklentileri ile birlikte ödetilmesi istemiyle 12/01/2022 tarihinde ilamsız takip yoluyla icra takibinde bulunduğu, takip dayanağının finansal kiralama sözleşmeleri olarak belirtildiği, davalılar tarafından yasal süresi içinde yapılan itirazlar sonucu, icra takibinin İİK'nın 62.maddesi uyarınca durduğu, itirazın iptali davasının İİK'nın 67.maddesinde belirlenen bir yıllık hak düşürücü süre içinde açıldığı tespit olunmuştur.Dosyaya sunulan Beşiktaş 16. Noterliğinin 05/04/2013 tarihli, ...
 Yevmiye numaralı Düzenleme Şeklinde Finansal Kiralama Sözleşmesi incelendiğinde; davalı şirket ile davacı arasında finansal kiralama sözleşmesi imzalandığı, Sözleşmenin 4/a. maddesinde hangi sebep ve gerekçe ile olursa olsun ödenmesi gereken mevcut ya da ileride konabilecek her türlü kategoride vergi, resim, harç, damga vergisi, fon, prim, komisyon, masraf, ...ile bunlara ait faiz, gecikme zammı, temerrüt faizi, cezai faiz, ceza, tazminat, masrafların kiracı tarafından ödeneceği, kiralayanın yaptığı veya yapacağı tüm masraf ve harcamaları ödeme planından ayrı olarak kiracıdan talep edebileceği, kiracının derhal, nakden, tamamen kiralayana ödeyeceğini kabul ve taahhüt ettiği konusunda anlaştıkları, diğer davalıların da müteselsil kefil olarak sözleşmeyi imzaladıkları tespit edilmiştir.Beşiktaş 16. Noterliğinin 01 Aralık 2021 tarihli, ... Yevmiye numaralı İhtarnamesi incelendiğinde; davacı tarafından davalılara İstanbul ili, Esenyurt ilçesi, Kıraç mahallesi, ... ada, 22 parsel, A Blok, Zemin+1. N.K. Kat, 1 nolu bağımsız bölüm ile 2.
 
@@ -130,6 +144,8 @@ ile BEŞİKTAŞ 16.
 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davalılar vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2025/938 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159099700)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; davanın İİK.nun 235.maddesi uyarınca 15 günlük hak düşürücü süre içinde açıldığı, dosyada toplanan deliller, alınan bilirkişi kök ve ek raporları neticesinde davacının müflis şirket ile aralarında imzalanan finansal kiralama sözleşmelerinden kaynaklı olarak toplam alacağının 11.878.236,09 TL olduğu, bu tutarın iflas masasına kayıt ve kabulünün gerektiği, buna karşılık müflis şirketin dava dışı ...Şti. firmasıyla davacı arasında imzalanan finansal kiralama sözleşmelerinden doğan borçtan ötürü müşterek borçlu müteselsil kefil sıfatıyla sorumlu olduğunun dosyada toplanan deliller itibariyle sabit olmadığı, söz konusu şirketin ticari defter ve dayanak kayıtlarında inceleme yapılamadığı, davacı vekiline bu konuda verilen kesin sürelere riayet edilmediği, delil olarak dayanmaktan vazgeçtiği gerekçesiyle davanın kısmen kabulüne 11.878.236,09 TL'nin davalı ... masasına kayıt ve kabulüne, fazla talebin reddine karar verilmiştir.
 
@@ -152,6 +168,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Tarafların istinaf ba�
 
 ## İstanbul BAM 17. HD 2025/413 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129089400)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; davacının gerçek zararının 1.520.000,00 TL olduğunun mahkemece değerlendirildiği, davacının gerçek zararını tespit ettikten sonra meydana gelen zararın doğum ve oluşumunda, davacının müterafık kusurunun bulunup bulunmadığı hususunun da değerlendirilmesi gerektiği, davacı davalı gibi tacir olduğu ve basiretli bir tacir gibi hareket etmek zorunda olduğu, davacı şirketin davalıya ilk değerleme yaptırdığı sırada basiretli bir tacir gibi davranıp, başka bir şirketten yeni bir değerleme yaptırması gerekirken, söz konusu değerlemeyi yaptırmadığı, ayrıca davacı şirket tarafından eksik teminat alındığı, bu nedenle meydana gelen olayda ve zararda davacının da %50 oranında müterafık kusurunun bulunduğu, bu kapsamda 1.520.000,00 TL'lik zararın 760.000,00 TL'sine davacının katlanması gerektiği, 760.000,00 TL'sinden ise davalının sorumlu olduğu gerekçesi ile 760.000,00 TL için davanın kabulüne karar verilmiştir.Karar yasal süresinde davacı vekili ile davalı vekili tarafından istinaf edilmiştir.Dairemizin 2020/1975 E-2024/235 K sayılı 22.02.2024 tarihli kararı ile, Yargıtay kararlarında da açıklandığı üzere, Mahkemece, davacı finansal kiralama şirketinin
 alacağını tahsil edebilmek için tüm yolları tüketip tüketmediğinin araştırılması gerektiği, buna göre, mahkemece davacı tarafa asıl borçlular hakkında varsa aciz vesikası sunulması için uygun mehil verilmesi, bakiye alacağın kalması halinde eldeki davaya devam edilmesi ve davacının dava tarihi itibariyle finansal kiralama sözleşmesinden kaynaklı alacağı bulunması, finansal kiralama sözleşmesi borçlularından tahsil edilememesi ve alacak miktarını da geçmemesi kaydıyla, somut olay sebebiyle davacının talep edebileceği zarar miktarının, taşınmazın değerleme tarihindeki gerçek değeri ile davalının belirlediği bedel arasındaki fark kadar olduğu kabul edilerek ve yine müterafik kusur yönünden de değerlendirme yapılmak suretiyle karar verilmesi gerekirken eksik incelemeyle yazılı olduğu şekilde hüküm kurulmasının doğru olmadığı gerekçesi ile kararın kaldırılmasına karar verilmiştir.
 
@@ -165,6 +183,8 @@ Esas sayılı dosyasından alınmış aciz belgesinin dosyaya sunması istenilmi
 bir ipoteğin paraya çevrilmesi yoluyla takip bulunmadığından İİK 152. Maddesi kapsamında rehin açığı belgesinden de söz edilemeyecektir. Bu durumda Mahkemece, davacı tarafından borçlular aleyhine başlatılan İstanbul ... İcra Müdürlüğü’nün ... E sayılı dosyasından aciz belgesi sunması için süre verilmesinde bir isabetsizlik görülmemiştir. Somut uyuşmazlıkta, icra takibinde yer alan borçlular hakkında aciz belgesi /rehin açığı belgesi alınmadan ve tüm takip yolları tüketilmeden, talep henüz istenebilir hale gelmeden yani zamanından önce davanın açıldığı anlaşılmıştır. Davacı tarafından, Mahkemece verilen kesin süre içinde, icra dosyasından alınmış bir kesin/geçici aciz belgesi sunulmamış, dava dışı borçluların her tür şahsi ve ayni teminatlara başvurulduğunu ve buna rağmen alacağını tahsil edemediğini ispatlayamamıştır. (Yargıtay 11 HD 2020/6855 E-2022/4075 K sayılı 26.05.2022 tarihli kararı) Bu nedenle Mahkemece yazılı şekilde karar verilmesinde bir isabetsizlik görülmemiştir. Açıklanan nedenlerle Mahkeme kararında usul ve yasaya aykırı bir yön görülmediğinden davacı vekilinin istinaf başvurusunun HMK 353/1.b.1. Maddesi gereğince esastan reddine dair aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 44. HD 2024/1799 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084983300)
 
 Maddesi "...iş bu sözleşmeyi müteselsil kefil sıfatı ile imzalayan gerçek ve/veya tüzel kişiler bu sözleşme hükümleri gereğince veya bu, sözleşmenin ihlal edilmesi nedeniyle kiracının Kiralayana ödemeyi yüklendiği veya kiralayanın talep etmeye hak kazandığı doğmuş ve doğacak her türlü alacak masraf ve sair giderlerden sözleşmenin 14.sayfasında kefil ad, soyad /ticaret unvanları, kefalet tutarları vb. ilerde yer alan tutarda müteselsilen sorumlu bulunmaktadırlar. ” düzenlemesi yer almaktadır. Somut olayda; taraflar arasında T.C Beyoğlu .... Noterliğinin 09.11.2012 tarih ve ... yevmiye numaralı ... sözleşme numaralı “Düzenleme Şeklinde Finansal Kiralama Sözleşmesi” akdedildiği, sözleşme konusu malın davalı kiracının talebi ve seçimi üzerine dava dışı satıcı ... Mak.ve Nak. Tic. Ltd. Şti’den ... nolu 13.11.2012 tarihli fatura karşılığında dava konusu malın satın alındığını, Gelirler İdaresi Başkanlığı İstanbul Vergi Dairesi Başkanlığı Boğaziçi Kurumlar Vergi Dairesi Müdürlüğü’nün 31.12.2016 tarihli ... sayılı yazısı ile dava dışı ... Tic. Ltd.
 Şti hakkında sahte belge ve muhteviyatı itibarıyla yanıltıcı belge kullanılmasına ve düzenlenmesine yönelik olumsuz tespit yapıldığının bildirildiği, davacı tarafından davalılara ve satıcıya ihtarname çekerek Gelirler İdaresi Başkanlığı İstanbul Vergi Dairesi Başkanlığı Boğaziçi Kurumlar Vergi Dairesi Müdürlüğü’nün 31.12.2016 tarihli ... sayılı yazısı uyarınca olumsuzluğun giderilmesini aksi halde davacı şirketçe ödenmek durumunda kalınan KDV, vergi cezası, faiz, harç masraf vs. her türlü tutar için kendilerine rücu edileceğinin ihtar edildiği davalılar tarafından ödenmemesi üzerine davacı tarafından ilamsız icra takibi başlatıldığı FKS nin 3-a maddesi ve 23 maddesi uyarınca davalıların sorumlu olduğu anlaşılmakla mahkemece itirazın kısmen iptaline dair verilen karar dosya kapsamına göre yerindedir. Davalılar istinaflarında faturanın sahte olup olmadığının bilirkişiler tarafından araştırılmadığını ileri sürmüş iseler de davacı tarafından vergi cezasının ödendiği ve davalıların sözleşme hükümlerine göre sorumlu olduğu anlaşılmakla bu istinaf sebebine itibar edilmemiştir.

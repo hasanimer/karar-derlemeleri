@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 7. HD 2015/20002 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/216600600)
+
 Davacı, davalı işyerinde 01.06.1990-18.07.2011 tarihleri arasında muhasebeci olarak çalıştığını, iş akdinin davalı tarafından haksız ve geçersiz şekilde feshedildiğini bildirerek kıdem ve ihbar tazminatı alacaklarının tahsilini talep etmiştir.
 
 Davalı, davacının muhasebe kayıtlarını yanıltıcı, gelişigüzel tutarak kooperatif kaynak ve varlıklarının belirsizliğine neden olunması nedeni ile davacı hakkında suç duyurusunda bulunulduğunu, davacının taleplerinin haksız ve hukuka aykırı olduğunu bildirerek davanın reddini istemiştir.
@@ -36,6 +38,8 @@ Davacının iş akdi davalı işverence 4857 sayılı İş Kanunu 25/II-e maddes
 SONUÇ: Temyiz olunan kararın yukarıda yazılı nedenlerle BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/8654 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/203841300)
 
 Davacı vekili; davalı ...'ın müvekkili kooperatifin üyesi olduğunu, kooperatif aidat borcunu ödemediğini, kendisine ihtar çekildiğini, borcun ödenmemesi üzerine davalı aleyhine ... İcra Müdürlüğü'nün 2013/6149 Esas sayılı dosyası ile icra takibine geçildiğini, davalının takibe haksız itiraz ettiğini, takibin durduğunu ileri sürerek, davalının itirazının iptali ile takibin devamına, % 20 icra inkâr tazminatının tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -52,6 +56,8 @@ Bu durumda, mahkemece, takip konusu edilen döneme ilişkin tüm genel kurul kar
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı mirasçıları vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, temyiz itirazlarının kabulü ile hükmün, davalı mirasçıları yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/7034 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/117645100)
 
 Davacılar vekili, müvekkillerinin, davalı kooperatifin 05.03.2011 tarihinden önceki yönetim kurulu üyeleri olduğunu, 05.03.2011 tarihinde yapılan genel kurul toplantısında, UEDAŞ’a ait elektrik faturası gideri, Belediye Başkanlığı'na ödenen su faturaları gibi ortak gider faturalarının yeterince açıklığa kavuşturulmadığı, yaz sezonunda 700.000,00- 800.000,00 TL tutarında su faturaları ödendiği, bu miktarların mevsime göre çok olduğu, bu tutarların gerçek durumu yansıtmadığı, gerçek tüketimden fazla ödeme gösterildiği iddia edilerek, genel kurul kararının 6. maddesi ile, müvekkillerinin oyçokluğuyla ibra edilmemelerine karar verildiğini, bu kararın somut verilere dayanmadığını, söylentilere dayanılarak bu şekilde karar verildiğini, kararın yeterli çoğunlukla alınmadığını, bu nedenlerle hukuki dayanağının bulunmadığını ileri sürerek, 05.03.2011 tarihli genel kurul kararının 6. maddesinin iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -73,9 +79,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlar�
 
 ## Yargıtay 4. HD 2015/5787 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/156288400)
+
 01/04/2015 tarihinde kabul edilip 11/04/2015 günlü Resmi Gazetede yayımlanarak yürürlüğe giren 6644 sayılı Yasa'nın 2. maddesi ile 2797 sayılı Yargıtay Kanunu'nun 60. maddesi başlığı ile birlikte değiştirilmiştir. Bu düzenlemeye göre, dosya kendisine gönderilen ilgili hukuk dairesi bir ay içinde yapacağı ön inceleme sonucunda işbölümü bakımından kendisini görevli görmez ise gerekçeleri ile birlikte dosyayı Hukuk İşbölümü İnceleme Kurulu'na gönderecektir. Dosya içeriğine, temyizin kapsamına, uyuşmazlığın davacı kooperatifin eski yöneticilerinden tazminat istemine ilişkin bulunmasına göre, temyiz inceleme görevi Yargıtay Kanunu'nun 14. maddesi ve Başkanlar Kurulu kararı uyarınca Yargıtay Hukuk Dairesine aittir. Yukarıdaki yasal düzenleme de dikkate alındığında dosyanın görevli Daire belirlenmek üzere Hukuk İşbölümü İnceleme Kurulu'na gönderilmesine 07/05/2015 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 20. HD 2015/5014 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/195448200)
 
 Dava, kişilik haklarına yapılan tecavüz nedeni ile manevî tazminat istemine ilişkindir.
 
@@ -85,9 +95,13 @@ Dava, kişilik haklarına yapılan tecavüz nedeni ile manevî tazminat istemine
 
 ## Yargıtay 23. HD 2015/3086 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/200774600)
+
 1163 sayılı Kooperatifler Kanunu'nun 98. maddesinin yollamasıyla 6762 sayılı TTK'nın 341. maddesi uyarınca sorumluluk davasının denetçiler tarafından ya da denetçilerin tümü tarafından verilen vekaletname ile vekil tarafından açılması ve takip edilmesi gerekir.
 
 ## Yargıtay 23. HD 2015/2622 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/203152200)
 
 Davacı vekili, kooperatif anasözleşmesinin 5. maddesi uyarınca kooperatif faaliyetlerinin 15 yıl ile sınırlandırıldığını, bu süre içerisinde kooperatif faaliyetlerinin tamamlanamadığını, bu sürenin uzatılması konusunda ...'na başvurulduğunu, ancak ilgili Bakanlığın kooperatifin faal olduğuna dair mahkeme kararı talep ettiğini ileri sürerek, kooperatifin faal olduğunun tespitine karar verilmesi talep ve dava etmiştir.
 
@@ -107,6 +121,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2015/2034 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/201332100)
+
 1163 sayılı Kooperatifler Kanunu'nun 98. maddesi yollaması ile uygulanması gereken, asıl ve birleşen davaların tarihleri itibariyle yürürlükte bulunan, 6762 sayılı ...'nın 340. maddesi atfı ile 309/3. maddesi uyarınca kooperatifin merkezinde dava açılması zorunluluğu bulunmamaktadır. Bu madde hükmü, davacı şirkete ya da kooperatife bir seçimlik hak tanımış olup, yetki konusunda seçimlik hakkın tanındığı hallerde 1086 sayılı HUMK'nın 9/1. maddesindeki genel kural gereğince sorumluluk davasının davalıların ikametgahı mahkemesinde de açılması mümkündür. Bu madde hükmü şirketin ya da kooperatifin davacı olduğu (...'nın 341. maddesine dayalı) sorumluluk davaları için de kıyasen uygulanmalıdır. Dava tarihi itibariyle yürürlükte bulunan ve ortak ile ortaklık, ortak ile ortak arasındaki davalar işin öngörülen HUMK'nın 17. (HMK'nın 14.) maddesindeki kesin yetki kuralı bu davada uygulanamayacaktır. Doktrin (Doç. Dr. ..., Anonim Ortaklıkta Yönetim Kurulu Üyesinin Hukuki Sorumluluğu, 2.Bası, 2001, İstanbul, Sh. 153; Prof.
 Dr...., Anonim Ortaklık Yönetim Kurulu Üyelerinin Sorumluluğu, 2.Bası, 2007,...Sh.158, 159, 160) ve Yargıtay uygulaması (Yargıtay 11.HD'nin 24.12.2001 tarih ve 7414 E., 10326 E; 12.11.2009 tarih ve 3719 E., 11775 K; Dairemizin 28.09.2012 tarih ve 4563 E., 5533 K. sayılı ilamı) bu yöndedir. Bu nedenle, davacı kooperatifin merkezi ... olmasına rağmen, davanın HUMK'nın 9. (HMK'nın 7.) madde hükmü uyarınca Dikili'de açılması ve görülmesi doğru olmuştur.
 
@@ -115,6 +131,8 @@ Dr...., Anonim Ortaklık Yönetim Kurulu Üyelerinin Sorumluluğu, 2.Bası, 2007
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl ve birleşen davalarda davacı vekilinin temyiz itirazlarının kabulü ile hükmün, asıl ve birleşen davalarda davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2015/1213 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/166941200)
 
 Davacı vekili, davalı şirketin 02/05/2012 tarihli 2011 yılı olağan genel kurul toplantısında alınan kararların yasaya, ana sözleşmeye ve iyi niyet kurallarına aykırı olduğunu ileri sürerek; davalı şirketin 02/05/2012 tarihli olağan genel kurulda alınan kararların iptalini talep ve dava etmiştir.
 
@@ -128,6 +146,8 @@ Baskı, sayfa: 2138; Paroy-Tekinalp-Çamoğlu Ortaklıklar ve Kooperatifler Huku
 SONUÇ : Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) ve (3) numaralı bentlerde yazılı nedenlerle davalı vekilinin temyiz itirazlarının kabulüyle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2014/16463 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102081900)
 
 Davacılar vekili, müvekkillerinin davalı şirketin ortağı olup 23.06.2010 tarihli olağan genel kurul toplantısında alınan yönetim kurulunun ibrasına dair kararın TTK'nın 374. madde hükmüne aykırı alındığını, yönetim kurulu üyelerinin kendi ibralarında oy kullandıklarını, yönetim kurulu üyelerinden M..
 
@@ -149,9 +169,13 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair 
 
 ## Yargıtay 12. HD 2014/11422 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/87909900)
+
 İnceleme konusu karar, 1163 Sayılı Kooperatifler Kanunu'nun 98. maddesinin göndermesi ile TTK'nun 341. maddesi gereğince kooperatif üyelerinin sorumluluğundan kaynaklanan itirazın iptali talebine şikayete ilişkin olup, yukarıda sözü edilen Yargıtay Büyük Genel Kurulu İş Bölümü kararına göre, belirgin biçimde Dairemizin inceleme alanı dışında kalmakta ve niteliği bakımından Yargıtay 23. Hukuk Dairesinin görevi içine girmektedir.
 
 ## Yargıtay 23. HD 2014/7715 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119271500)
 
 Davalı vekili, davacının müvekkili kooperatifin üyesi olmasına rağmen, hiç ödeme yapmadığını, hak sahipliği iddiasının temelinin Kadıköy Belediyesi’nin gecekondu önleme çalışması nedeni ile sağlayacağı tahsis olduğunu, davacı babasından kendisine intikal edeceği varsayılan bu hak nedeni ile dava dışı annesi A.
 
@@ -177,6 +201,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin karar düzeltme itir
 
 ## Yargıtay 23. HD 2014/6353 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118038400)
+
 Davacı vekili, davalının, uzun süre müvekkili kooperatifin yönetim kurulu başkanlığını yaptığını, mülkiyeti davalıya ait yerin kooperatif merkezi olarak kullanıldığını, 2006 yılında yapılan genel kurulda davalının seçilemediğini ve yeni yönetim kurulu oluştuğunu, davalının kooperatif defter ve kayıtlarını teslim etmediğini ve kayıtlara ulaşılamadığını, kooperatif merkezinin davalıya ait işyerinden nakledildiğini, ancak eskiye dair tüm envanterin davalının ofisinde kaldığını, yapılan tüm yazışmalara rağmen kooperatif merkezinin yeni yöneticilere açılmadığını ve ilgili envanterlerin teslim edilmediğini ileri sürerek, kooperatife ait bilgi, belge, defter ve sair eşyaları ile envanterin eski adresten alınarak mevcut yönetime teslim edilmesine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, müvekkilinin, 1993 yılından 30.04.2006 tarihine kadar yönetim kurulu başkanlığı yaptığını, inşaatların 1999 yılında tamamlandığını, evrak ve belgelerin 08.05.2006 tarihinde yeni seçilen yönetime teslim edildiğini, kasa devir teslim tutanağı yapıldığını, muhasebeye ilişkin evrakların kooperatif mali müşavirinde bulunduğunu savunarak, davanın reddini istemiştir.
@@ -193,6 +219,8 @@ Bu durumda, Mahkemece, defter, kayıt ve belgelerin yeni yönetime ya da tutanak
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/5407 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119124900)
 
 Davacı vekili, müvekkilinin dava dışı S.S. ....Konut Yapı Kooperatifinin üyesi, davalıların ise yöneticileri olduğunu, inşaatlar bitirildikten sonra kur'a çekildiğini ve ortakların dairelerine yerleştiğini, dairenin kullanılması aşamasında müvekkiline isabet eden dairede yapımındaki hatadan kaynaklanan rutubetlenme ve ıslaklığın meydana geldiğini ve aksaklığın giderilemediğini, kooperatif inşaatların kabulü aşamasında, kabul komisyonu ile kooperatif yönetimde görev alan davalıların gerekli özeni göstermediklerini ve müvekkilinin zarara uğramasına neden olduklarını ileri sürerek, 2.338,00 TL tazminatın 05.03.2003 itibaren tarihinden işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2024/1743 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100778100)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, genel kurulda alınan 7 ve 8 no'lu kararlara ilişkin ret oyu verildiği ve geçerli bir muhalefet şerhinin bulunduğu hususu ispat edilemediğinden bu kararlara yönelik iptal isteminin reddine, 5 ve 6 no'lu kararların iptaline yönelik talepleri bakımından, davacıların kararlara ret oyu verip, maddelere ilişkin usulüne uygun muhalefet şerhleri bulunduğundan bu maddelerin iptalini talep edebilecekleri sonucuna ulaşılmakla birlikte alınan kararların kanun, ana sözleşme ve objektif iyiniyet kurallarına bir aykırılık bulunmadığı tespit edilmekle bu maddelere yönelik iptal talebinin reddine karar verilmiştir.
 
 …
@@ -42,6 +44,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacılar vekilinin 
 
 ## İstanbul BAM 45. HD 2024/1660 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099446400)
+
 Dava, yargılamanın iadesi istemine ilişkindir.
 
 …
@@ -58,6 +62,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Yargılamanın iadesi
 
 ## İstanbul BAM 43. HD 2024/1615 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097761000)
+
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince ".. şirketin adresinin tespit edilememesi ve bu hali ile TTK'nın geçici 7. maddesi kapsamında kaldığının tespiti üzerine, davalı sicil müdürlüğünce 2 aylık süre içinde münfesih olma sebebinin ortadan kaldırılması, için ihtarname hazırlandığı ve ihtarnamenin Ticaret Sicil Gazetesinde yayınlandığı,bu kapsamda hazırlanan tebligatın bila tebliğ iade edildiğinin bilgisayar çıktısı olarak dosyaya sunulduğu ancak herhangi bir belgenin sunulmadığı,ayrıca şirketin Kanun'da belirtilmeyen bir sebepten ötürü sicil kaydının silindiği,buna göre davalı sicil müdürlüğünün işleminin usulsüz olduğu,ihyası talep edilen şirket aleyhine açılan davanın sonuçlandırılması için şirketin ihyasının zorunlu olmasına göre davacının hukuki yararının bulunduğu gözetilerek; davanın kabulü ile davalı Müdürlüğün işleminin kaldırılarak dava dışı resen terkin edilen şirketin ihyasına,ihyası istenilen şirketin terkin sebebi gözönüne alınarak tasfiye memuru atanmasına yer olmadığına, keyfiyetin karar kesinleştiğinde tescil ve ilanına.." karar verilmiştir.
 
 …
@@ -71,6 +77,8 @@ KARAR:Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 13. HD 2024/1508 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073555600)
+
 Şirketler İle Kooperatiflerin Tasfiyelerine ve Ticaret Sicili Kayıtlarının Silinmesine İlişkin Tebliğ’in 5’inci maddesi”, 6103 sayılı Türk Ticaret Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanun’un 20/1 maddesi ve Anonim ve Limited Şirketlerin Sermayelerini Yeni Asgari Tutarlara Yükseltmelerine ve kuruluşu ve Esas Sözleşme Değişikliği İzne Tabi Anonim Şirketlerin Belirlenmesine İlişkin Tebliğ’in 7. maddesi kapsamında;
 “Adresinin tespit edilemediği” hususunun belirlenmesinin ardından, 6102 sayılı Türk Ticaret Kanunu’nun Geçici 7’nci maddesi ile “...Şirketler İle Kooperatiflerin Tasfiyelerine ve Ticaret Sicili Kayıtlarının Silinmesine İlişkin Tebliğ”in 5’inci maddesi gereğince resen terkin kapsamına alındığın, tebligat ve ilan prosedürlerinin yerine getirilmesinin ardından 18.02.2015 tarihinde sicil kaydının resen terkin edildiğinin anlaşıldığını, 6102 sayılı Türk Ticaret Kanununun Geçici 7’nci maddesi uyarınca, resen terkin kapsamına alınan şirketlerin, bu durumun kendilerine tebliğinden itibaren iki ay içerisinde münfesih olma sebeplerini ortadan kaldırarak buna ilişkin ispat edici belgeleri Ticaret Sicili Müdürlüğüne ibraz etmesi ya da şirketin faaliyetinin devamının mümkün olmaması halinde aynı süre içerisinde tasfiye memurunu bildirmesi, ayrıca şirketin davacı ya da davalı sıfatıyla sürmekte olan davasının bulunması halinde, buna ilişkin yazılı beyanı müvekkiline vermesi gerektiğini, müvekkili Ticaret Sicili Müdürlüğünce söz konusu şirkete, belirtilen süre içerisinde münfesih olma sebeplerini ortadan kaldıran işlemlerin yerine getirildiğinin ispatlayıcı belgelerle birlikte bildirilmemesi ya
 da tasfiye memurunun bildirilmemesi halinde söz konusu şirketin unvanının ticaret sicilinden silineceği, şirkete ait malvarlığının kaydın silinme tarihinden itibaren on yıl sonra Hazineye intikal edeceği ve bunun kesin olduğu ihtarında bulunulduğunu, ancak bu ihtara rağmen söz konusu şirketin yükümlülüklerini yerine getirmediğini, işbu ilanın da, ihtarın ulaşmadığı durumlarda, 6102 sayılı Türk Ticaret Kanunu geçici madde 7/f.4-a’da, 7201 sayılı Tebligat Kanunu hükümlerine göre yapılmış tebligat hükümleri yerine geçtiği hükme bağlandığından; müvekkili tarafından davaya konu şirkete yapılan ihtarın dava konusu şirketin eline ulaşmadığı bir an için kabul edilse dahi, müvekkilinin re’sen terkine ilişkin prosedürde bir eksik işlem yaptığından bahsetmenin mümkün olmadığını, 6102 sayılı Türk Ticaret Kanunu m.7/f.4-a’da, “Kapsam dahilindeki şirket ve kooperatiflerin ticaret sicilindeki kayıtlı son adreslerine ve sicil kayıtlarına göre şirkete veya kooperatifi temsil ve ilzama yetkilendirilmiş kişilere bir ihtar yollanacağını, yapılacak ihtar, ilan edilmek üzere ...
@@ -80,6 +88,8 @@ da tasfiye memurunun bildirilmemesi halinde söz konusu şirketin unvanının ti
 HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun KABULÜ ile; İstanbul 19. Asliye Ticaret Mahkemesi'nin 01/03/2023 tarih ve 2022/790 Esas- 2023/138 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2024/1065 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065189000)
 
 İLK DERECE MAHKEMESİ KARARI Davacı tarafından, davalı ... aleyhine açılan davada İstanbul Anadolu 2. Asliye Ticaret Mahkemesi'nin 2020/26 E.
 
@@ -125,6 +135,8 @@ Dosya kapsamına göre, tasfiyeye giren davalı kooperatifin genel kurulca seçi
 
 ## Erzurum BAM 3. HD 2024/464 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007550000)
+
 Davalı taraf cevap dilekçesi sunmamıştır.
 
 …
@@ -149,6 +161,8 @@ Davalı vekilinin istinaf kanun yolu başvurusunun HMK'nın 353/1-b-1 maddesi uy
 
 ## İstanbul BAM 45. HD 2024/157 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016829200)
+
 Bu itibarla davalı kooperatifin tasfiye halinde olduğu, taşınmazların üyelere tashisi yapıldığı, dava konusu B Blok 2 nolu daire davalı adına ferdileşme işlemi yapılması gerekirken mahkeme kararına istinaden davalı ... adına tescil edilmesi ve davacıya devredilecek bağımsız bölüm kalmaması nedeniyle davacının uğradığı zarardan davalı kooperatif sorumlu bulunmaktadır.Kooperatif Eski Yöneticilerin Sorumluluğu Yönünden ; 1163 sayılı Kooperatifler Kanunun 59/3. Maddesinde; “Yönetime veya temsile yetkili şahısların kooperatife ait görevlerini yürütmeleri esnasında meydana getirdikleri haksız fiillerden doğan zararlardan kooperatif sorumludur “ hükmüne yer verilmiş, 62/1. maddesinde ise yönetim kurulu üyelerinin görevleri belirtilmiş, yönetim kurulunun, kooperatif amaçlarının gerçekleşmesi ve ortakların çıkarlarının koruması ile ilgili olarak yasalara, anasözleşme hükümlerine ve genel kurul kararlarına göre işleri titizlikle yürütecekleri ve kooperatifin başarısı ve gelişmesi yolunda gereken çabayı göstermekle görevli oldukları açıklanmıştır.
 62/3. fıkrada ise,“ Yönetim kurulu üyeleri ve kooperatif memurları, kendi kusurlarından ileri gelen zararlardan sorumludurlar “ hükmüne yer verilmiştir. Aynı yasanın 98. maddesi yollaması ile dava tarihi itibarı ile yürürlükte bulunan, 6102 sayılı TTK’nın 553/1. maddesi ‘Kurucular, yönetim kurulu üyeleri, yöneticiler ve tasfiye memurları, kanundan ve esas sözleşmeden doğan yükümlülüklerini kusurlarıyla ihlal ettikleri takdirde, hem şirkete hem pay sahiplerine hem de şirket alacaklılarına karşı verdikleri zarardan sorumludurlar.’ hükmünü içermektedir. Yönetim kurulu üyelerinin yapmış olduğu işlemlerden dolayı kusurlu olduklarının ispatı halinde zarardan sorumlu alacakları ilke olarak belirlenmiştir. Belirtilen yasal düzenlemeler ve açıklamalar doğrultusunda; Sorumluluğun söz konusu olabilmesi için de öncelikle bir zararın doğması şart olup uğranılan zarardan, davalı kooperatif yöneticileri 1163 Sayılı Kooperatifler Kanunu’nun 98. maddesi yollaması ile 6102 Sayılı TTK’nın 553/1 maddesi ve 1163 sayılı Kooperatifler Kanunun 62/3 maddeleri uyarınca kusurlarının ispat edilmesi şartı ile sorumlu tutulmaları mümkündür.
 
@@ -161,6 +175,8 @@ Bununla birlikte; davalılardan ... ile ...' de davacı kooperatif üyesi oldukt
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere,1-Davacı vekilinin istinaf başvurusunun, davalılardan ..., ... ve ... hakkında verilen red kararı yönünden, davalılar ..., ... ve Tasfiye Halinde ... vekillerinin istinaf başvurusunun temerrüt tarihi yönünden kabulü ile HMK 353/1.b-2 maddesi uyarınca Bakırköy 1. Asliye Hukuk Mahkemesinin 2014/816 Esas, 2020/246 Karar sayılı ve 05/03/2020 tarihli kararının KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE …
 
 ## İzmir BAM 20. HD 2024/95 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995408500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin, İzmir 1. Asliye Ticaret Mahkemesi'nin 2022/740 esas sayılı dosyasında, ortağı olduğu, .... Şti hakkında şirket ortaklığından çıkma talepli dava açtığını, yargılama sırasında şirketin, davalı tarafından resen terkin edildiğinin öğrenildiğini, yargılamaya devam edilmesi amacıyla davalı şirketin ihyası konusunda kendilerine süre verildiğini bildirmiş, terkin edilen ...
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2023/801 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896425300)
+
 İhtisas Kurulu tarafından düzenlenen rapora göre % 3.3 oranında meslekte kazanma gücünden kaybetmiş sayılacağı gerekçesi ile;
 "1-Davacının geçici iş göremezlik tazminatı davasının REDDİNE, 2-48.656,92 TL sürekli iş göremezlik tazminatının 05/01/2018 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan alınarak davacıya verilmesine" karar verilmiş, karara karşı davalı vekilince istinaf kanun yoluna başvurulmuştur.Davalı vekilinin istinaf nedenleri; davacı tarafça başvuru şartının usulüne uygun olarak yerine getirilmediği, başvuru sırasında maluliyet raporu sunulmadığı için davanın usulden reddi gerektiği, plakası tespit edilemeyen aracın varlığının ve kazaya karıştığının ispatı gerektiği, davacı tarafın beyanı dışında trafik kazası meydana geldiğini ispata yarar delil bulunmadığı, davacının kaza tarihinde 3 yaşında olması nedeniyle anne ve babasının gözetim ve bakım yükümlülüğü bulunduğu, müvekkili kuruma kusur izafe edilemeyeceği, kusur raporları arasındaki çelişkinin giderilmesi gerektiği, kusur raporlarına itirazlarının dikkate alınmadığı, maluliyete ilişkin raporun usulüne uygun düzenlenmediği ve hükme esas alınamayacağı, kaza sonrasında araç sürücüsünden şikayetçi olunmaması nedeniyle davacı tarafın araç sürücüsü ile uzlaşıp uzlaşmadığının tespiti ve uzlaşmış ise davanın reddi gerektiği,
 müvekkili kurumun usulüne uygun başvuru bulunmaması nedeniyle temerrüde düşürülmediği için ancak dava tarihinden itibaren faize hükmedilebileceği hususlarına ilişkindir. Dava, trafik kazasından kaynaklanan cismani zarar nedeniyle geçici ve sürekli iş göremezlik tazminatı talebine ilişkindir.(1) Haksız fiile dayalı tazminat davalarında kusurun belirlenmesi tazminatın doğru tespitinde önemli bir yer tutmaktadır.
@@ -35,6 +37,8 @@ alınarak hüküm kurulduğu anlaşılmış ise de; kusura ilişkin raporlar ara
 K A R AR/ Gerekçe uyarınca, 1/Davalı vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, istinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2023/763 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/961598300)
 
 Davacı vekili, 31.08.2017 tarihinde davalıya zorunlu mali mesuliyet sigorta poliçesi ile sigortalı dava dışı ...’nun sevk ve idaresindeki ... plakalı araçla yaptığı tek taraflı kazada araçta yolcu olarak bulunan davacının yaralandığını ve malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak üzere 100 TL sürekli, 900 TL geçici iş görmezlik tazminatının kaza tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; 23.11.2020 tarihli bedel artırım dilekçesi ile geçici iş göremezlik tazminatını 3.812,25 TL’ye, sürekli iş göremezlik tazminatını 20.643,62 TL’ye yükseltmiştir.
 
@@ -58,6 +62,8 @@ istinaf nedenleri incelenmeksizin, davanın yeniden görülmesi için dosyanın 
 
 ## İstanbul BAM 17. HD 2023/758 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916455900)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; sigortalı işyerinde hasara neden olan yangının klimadan kaynaklandığı, klimanın binanın demirbaşı olmayıp davacının sigortalısı tarafından satın alındığı, davacının sigortalısının klimanın bakım yükümlülüğünü ihlal etmesi nedeniyle kusurlu olduğu, buna göre davalı ... AŞ'nin olayda % 70 oranında, davacının sigortalısının ise % 30 oranında kusurlu olduğu, yangının klimadan kaynaklanması ve klimanın da davacının sigortalısına ait olması nedeniyle bina maliki davalının hasarda sorumluluğu olmadığı, hasar bedelinin 901.446,26 TL olduğu gerekçesiyle davanın kısmen kabulü ile davalı şirketin kusur oranına isabet eden 586.562,38 TL'nin davalı ...
 
 …
@@ -71,6 +77,8 @@ kaynaklandığını ispatlaması gerekir. Mahkemece hükme esas alınan raporda,
 
 ## İstanbul BAM 9. HD 2023/700 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890953100)
+
 Hükme esas alınan bilirkişi raporunda tespit edilen rayiç değerin hatalı olduğunu, başka bir bilirkişi raporu alınmasını talep ettiklerini, davacı ile yapılan sulh protokolü ile talep edilen hasar bedelinin de ödenmiş olduğunu, müvekkil şirket tarafından rayiç değerin 225.000,00 TL olarak tespit edilmiş olduğunu, davacı tarafından imzalanan mutabakatın geçerli olduğunu, ibra edildikten sonra tazminat iddiası ile yeniden müvekkili şirket aleyhine davanın devam ettirilmesinin de yersiz olduğunu, ibra işleminin yapıldığı dikkate alındığında, bu ibranın geçerli olmadığını ileri sürmenin, TMK’nın 2. maddesine açıkça aykırı olacağını belirterek istinaf yasa yoluna başvurmuştur. Dava, kasko poliçesine dayanan maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Davacı ve davalı ...
 Sigorta A.Ş. arasında 22/06/2018 tarihli mutabakatname yapıldığı ve anılan mutabakatname gereği davalı sigorta şirketince davacıya 67.248,00 TL ödeme yapıldığı, davacının dava dilekçesi ve davalının cevap dilekçesiyle sabit olduğu görülmektedir. Mutabakatname başlıklı belgede imza kısmının altında fazlaya ilişkin hakkın saklı tutulduğunun el yazısı ile yazılmış olduğu görülmüştür. Bu nedenle kesin bir ibradan bahsetmek mümkün değildir. Davalının bu yöne değinen istinafı yerinde değildir. Kasko Sigortası Genel Şartları'nın A.1. maddesinde, kasko sigortasının konusu düzenlenmiş olup, anılan maddenin (b) bendinde; sigortalı aracın hareket halindeyken sabit ya da hareketli bir cisme çarpması da sigorta teminatının kapsamındaki haller arasında sayılmıştır. Diğer yandan, anılan genel şartların B.3.3.1.1. maddesinde “ Sigorta şirketi aracı hasar tarihi itibariyle rayiç değerine kadar teminat altına almıştır. Sigorta tazminatının hesabında sigortalı menfaatlerin rizikonun gerçekleşmesi anındaki rayiç değerleri esas tutulur. Rayiç değer için esas alınacak referansa veya rayiç değeri belirleme yöntemine poliçede yer verilir.
 Bu yönde bir referans belirlenmemişse veya bu belirleme somut değilse ...
@@ -82,6 +90,8 @@ Bu yönde bir referans belirlenmemişse veya bu belirleme somut değilse ...
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Gaziantep BAM 17. HD 2023/678 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905847500)
 
 Davalı ............. Sigorta A.Ş. vekili cevap dilekçesinde; açılan davayı kabul etmediklerini, davacı iddialarının ispatlanması gerektiğini, müvekkili şirket aleyhindeki kesin ve somut delillere dayanmayan haksız ve hukuka aykırı davanın reddini ve gerekli yerlerden raporların alınması hususunu belirterek davanın reddini savunmuştur.
 
@@ -103,6 +113,8 @@ Hukuk Muhakemeleri Kanununun 353/1-a-6 maddesi gereğince Gaziantep 2. Asliye Ti
 
 ## Kayseri BAM 3. HD 2023/618 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876985000)
+
 İlk derece mahkemesince yapılan yargılama sonucunda davanın reddine dair karar verildiği görülmüştür.
 
 …
@@ -116,6 +128,8 @@ oranı kaza tarihindeki mevzuata uygun olarak belirlenmelidir. “Cismani Zarar 
 
 ## İstanbul BAM 8. HD 2023/569 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886260500)
+
 Sigorta A.Ş açısından davanın reddine karar verilmiş olmasının hatalı olduğu, değer kaybı tutarının fahiş hesaplandığı, sigortalı araç sürücüsüne atfedilen kusur oranının olması gerekenden yüksek olduğu, müvekkili şirketin bakiye teminat limiti 10.250,00-TL iken, yargılama gideri, mahkeme vekalet ücreti ve bakiye harç yönünden tüm tazminat üzerinden hesaplanan tutarlar hakkında hüküm kurulmasının hatalı olduğu hususlarına ilişkindir. Davalı ... vekilinin istinaf başvuru sebepleri; ... Sigorta tarafından daha önce 16.550-TL ödeme yapıldığı, 26.800-TL poliçe teminat limitinden bakiye 10.250-TL teminat limiti mevcut olduğu, şayet toplam zarar 15.409TL ise ve bunun %75'i 11.556,75-TL ... plakalı araca ait olacaksa ... Sigorta tarafından 10.250-TL ödendiğinde 1.306,75-TL'den ihtiyari mali mesuliyet sigorta poliçesi olan ... Sigorta AŞ'nin sorumlu olması gerektiği, ...
 Sigorta A.Ş açısından davanın reddinin hatalı olduğu, tramer kayıtlarında da görüleceği üzere dava konusu aracın daha önce 13.12.2013 ve 02.01.2014 tarihli 2 adet kazası mevcut olup bu hususun değer kaybını etkileyeceği, araçta meydana geldiği belirtilen 15.409,00 TL'lik değer kaybı tutarının fahiş hesaplandığı, raporlar arasındaki çelişki giderilmeden hüküm kurulmasının hatalı olduğu, müvekkilinin söz konusu kazada kusurunun bulunmadığı, müvekkili araç sürücüsüne atfedilen kusur oranının olması gerekenden yüksek olduğu hususlarına ilişkindir. Davalı ... Sigorta A.Ş vekilinin istinaf başvuru sebepleri; davalı ... ile aynı sebepleri ileri sürerek kararın kaldırılmasına karar verilmesini talep etmiştir. Dava, trafik kazası nedeniyle araçta oluşan değer kaybının tazmini istemine ilişkindir. Davacı vekili tarafından, dava dilekçesinde 18.000,00-TL tazminatın (araçta oluşan değer kaybının) davalılardan tahsiline karar verilmesi talep edilmiş, ilk derece mahkemesince yapılan yargılama neticesinde davacının talebinin kısmen kabulü ile 15.409,00-TL'nin davalıdan tahsiline karar verilmiştir. Dolayısıyla davacının reddedilen tazminat talebi 2.591,00-TL dir.
 
@@ -128,11 +142,15 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Yukarıda başlıkta yazılı bul
 
 ## İstanbul BAM 53. HD 2023/549 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/906655100)
+
 Asliye Hukuk Mahkemesi 'nin 2016/19 D.İş sayılı dosyasında bilirkişi heyeti raporunda herhangi bir değerlendirme ve tespit bulunmadığı, bu nedenle bu raporun hükme esas alınmasının mümkün olmadığı, sonuç itibariyle davaya konu her üç asansöründe ayıplı olmadığı, dolayısıyla takibin yersiz olduğu, davacı tarafın takibinde kötü niyetli olduğu ispatlanamadığından kötü niyet tazminatı şartlarının oluşmadığı gerekçesiyle davanın reddine karar verilmiştir.
 Davacı vekili istinafında; dosyaya sunulan bilirkişi raporları arasında çelişki olduğunu, çelişkinin giderilmeden hüküm kurulduğunu, revizyon işlemlerini bilirkişilerin gereksiz olarak gördüklerini fakat buna ilişkin bilgi ve belgelerin tutanakların incelenmeden rapor hazırladıklarını dava dışı ... firmasına revizyon işlemleri yaptırıldıktan sonra asansörlerin sorunsuz olarak çalıştığını, bilirkişi inceleme yaptığı sırada arızalı asansör sistemlerinin değiştirilmiş olduğunu, dava konusu uyuşmazlıkların 2016 yılında giderildiğini, kullanım hatası veya bina inşaatından kaynaklı hata olmadığını, başka bir firma tarafından yapılan işlemler sonrası hataların giderilebildiğini, asansörler ile ilgili muhtelif şikayetler ve arıza kayıtları mevcut iken bilirkişilerin mutat kullanımdan kaynaklı olduğu yönündeki görüşlerinin kabul edilemez olduğunu, dava dışı şirket tarafından giderilen arızlar üzerinden bilirkişilerin tespit yaptığını, 2012 yılında asansörü kullanımından 3-4 yıllık süreçte mutat kullanım hatası olmasının hayatın olağan akışına aykırı olduğunu iddia ederek istinaf talebinde bulunmuştur.
 Taraflar arasındaki uyuşmazlık, 6098 sayılı Türk Borçlar Kanunu 470 ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanmaktadır. Davacı iş sahibi davalı ise yüklenicidir. Taraflar arasında asansör yapım ilişkisine ilişkin yazılı eser sözleşme ilişkisi bulunduğu çekişmesiz olup davacı iş sahibi davaya konu takipli ayıplı iş bedelinin tahsilini istemiştir.
 
 ## İstanbul BAM 8. HD 2023/475 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879628600)
 
 Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
 
@@ -143,6 +161,8 @@ Zira ödeme yapılıp yapılmayacağı, ödeme yapılacaksa miktarı tespit edil
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Davalı vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, istinaf istemine konu olan ve başlıkta yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1-a/6 madde hükmü uyarınca KALDIRILMASINA …
 
 ## Adana BAM 6. HD 2023/389 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891633900)
 
 Davalı vekili cevap lahiyası ile, ... ... ile davacı arasında ...'ta bulunan Asayiş Genel Müdürlüğü ... binaları elektrik tesisatı taşeronluk sözleşmesi gereğince elektrik işlerinin tesis ve montaj işçiliklerinin sözleşmesinin 31/03/2012 tarihinde imzalandığı, davacının talebi üzerine 19/09/2013 tarihinde sözleşme süresinin 3 ay uzatıldığını, 26/12/2013 tarihli sözleşme ile 30/06/2014 olarak revize edildiğini, davacının işi süresinde teslim etmediğini, davacı şirketin edimini ifa etmemesi nedeniyle sözleşme süresinin aşılmasının şantiyedeki iş akışını bozduğunu, projenin uzamasından dolayı ...'ta bulunan ... ...'un zarara uğradığını, davacıya son kez bir aylık süre verilmesine rağmen davacının işçilerinin şantiyeyi terk ettiğini, ... ... adına davalı şirket tarafından keşide edilen ihtar ile davacının şantiyede iş başı yapmasının ve 30 gün içinde işi tamamlayarak teslim etmesini, aksi takdirde akdin feshi ile işin 3. bir şahsa yaptırılacağının ihtar edildiğini, davacının iş başı yapmadığını, davacı tarafından işin terk edilmesi üzerine mahallinde tespit yapılarak kalan işin tamamlanması ve eksik ve ayıplı imalatın giderilmesi işlerinin 3. şahıslara verilmesi nedeniyle ... ...'un
 zararının büyüdüğünü, davacının hakedişlerden bakiye bir alacağının bulunmadığını işi tamamlamadan şantiyeyi terk eden davacının ilave işinden bahsedilemeyeceğini belirterek davanın reddini savunduğu, …
@@ -169,6 +189,8 @@ saptanmalı ve sonucuna göre karar verilmesi gerektiğinden …
 bahisle kaldırma kararı verilerek dosyanın yerel Mahkemeye gönderildiği, …
 
 ## Gaziantep BAM 3. HD 2023/348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973666000)
 
 Davalı ...
 

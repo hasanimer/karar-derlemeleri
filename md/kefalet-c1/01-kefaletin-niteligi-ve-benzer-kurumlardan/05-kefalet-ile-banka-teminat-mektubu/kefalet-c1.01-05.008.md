@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2025/1736 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180247400)
+
 Davacı vekili dava dilekçesinde özetle;
 Davalı banka müvekkilinden herhangi bir yazılı-sözlü onay almaksızın haksız bir şekilde şirket hesaplarından mutabık kalınan komisyon oranları dışında kesinti oranlarını tek taraflı artırarak müvekkili hesabından kesintiler yaptığını, masraf anlaşmasına göre yapılacak EFT işlemlerinden bankanın herhangi bir komisyon almayacağı kararlaştırılmış olmasına rağmen davalının 1.800,00-TL EFT masrafı adı altında kesinti yaptığı tespit edildiğini, Davalı banka tarafından müvekkilinden herhangi bir onayı bulunmaksızın yapılan teminat mektubu komisyon kesintilerinin ve diğer bankacılık işlemlerinden yapılan haksız kesintilerin banka tarafından iade edilmemesi ve arabuluculuk görüşmelerden netice alınamaması üzerine iş bu davanın açıldığını. davanıın kabulüne, Euro cinsinden teminat mektupları için şimdilik 100-EURO, TL cinsinden teminat mektupları için şimdilik 100-TL, EFT işlemine ilişkin olarak şimdilik 100-TL, kesinti tarihleri itibariyle işleyecek avans faizi ile birlikte davalıdan tahsiline, yargılama giderleri ile vekâlet ücretinin karşı tarafa tahmiline karar verilmesini talep etmiştir.Davacı vekili 15/11/2022 tarihinde harçlandırılmış ıslah dilekçesi ile;
 Davanın kabulü ile 7.795,63-TL ve 18.933,17 Euro tutarın, kesinti tarihleri itibariyle işleyecek avans faizi ile birlikte davalıdan tahsiline, karar verilmesini talep etmiştir.Davalı vekili cevap dilekçesinde özetle; davacının davasını belirsiz alacak davası olarak ikame etmesinde hukuki menfaati bulunmadığını, davacı tarafından, müvekkil banka ile akdedildiği iddia edilen masraf anlaşmasını ispat edebilecek nitelikte hiçbir delil sunulmadığını, teminat mektupları bankalarca yurt içinde ve dışında bulunan gerçek ve tüzel kişiler lehine; borçlu teminat mektubu lehtarının alacaklısı teminat mektubu muhatabına karşı bir borç ilişkisinde edimini yerine getirmesini sağlamak üzere düzenledikleri garanti belgesi olduğunu, müvekkili bankanın maliyet unsuruna giren eft işlemi ücretinin talep edilmesi mümkün olmadığını, bankacılık kanunu ve ilgili merkez bankası tebliğ hükümleri gereğince de müvekkil bankanın ücret isteme hakkı bulunduğunu, davanın reddi ile yargılama gideri ve vekalet ücretinin karşı taraf üzerine bırakılmasına karar verilmesini talep etmiştir.
@@ -36,6 +38,8 @@ Davanın kabulü ile 7.795,63-TL ve 18.933,17 Euro tutarın, kesinti tarihleri i
 Davalının istinaf başvurusunun KABULÜ ile; İstanbul 7. Asliye Ticaret Mahkemesi'nin 22/11/2022 Tarih ve 2020/545 Esas - 2022/730 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2025/1735 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180287900)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ... ... ...'un dava dışı ... Yapı Ürünleri ve Tic. A.Ş'nin konkordato projesi sürecinde olması hasebiyle firma tarafından verilen 20/05/2020 tarihli avans teminat mektubuna teminat olmak üzere davalı banka nezdindeki vadesiz Euro hesabına bloke konulmasına muvafakat verdiğini, bahse konu blokeye muvafakat yalnızca avans teminat mektubuna teminat teşkil etmesi amacı ile olduğunu, avans teminat mektubunun 07/05/2021 tarihinde davalı bankaya hitaben yazılan talep dilekçesi ile ...
 
@@ -56,9 +60,13 @@ A-Davalının istinaf başvurusunun KABULÜ İLE,İstanbul Anadolu 6. Asliye Tic
 
 ## Ankara BAM 21. HD 2025/1668 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182239500)
+
 İhtiyati haciz talep eden tarafından karşı taraf asıl borçlu ve diğer kefil hakkında verilen ihtiyati haciz kararı nedeniyle alacağın %15 oranında teminat olarak alınan 505.545,19 TL bedelli teminat mektubunun karşı taraf ... ... hakkında verilen ihtiyati haciz kararının da alacağın %15'i oranında teminatı niteliğinde olduğu kabul edilerek teminat alınmasına ilişkin yeniden karar verilmesine yer olmadığına, …
 
 ## İstanbul BAM 14. HD 2025/1619 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182101300)
 
 Davacı vekili, dava dilekçesinde özetle; davalı şirketler ile davacı arasında 12.6.2012 tarihli ve 22.4.2015 tarihli grup genel kredi sözleşmeleri ve eklerinin imzalandığını, bu sözleşmeler kapsamında kullandırılan kredilere gerçek kişi davalıların müteselsil kefil olduğunu, sözleşme kapsamında davalıların talep ettiği teminat mektuplarının verildiğini, İstanbul Anadolu 6. İcra Müdürlüğünün... Esas sayılı dosyasına sunulan 22.4.2015 tarihli 51.910,00 TL bedelli teminat mektubunun 40.793,33 TL'sinin 23.7.2018 tarihinde tazmin edildiğini, İstanbul Anadolu 6.
 
@@ -81,6 +89,8 @@ HMK'nın 353/1.b.1 maddesi uyarınca, davalılar vekilinin istinaf başvurusunun
 
 ## İstanbul BAM 43. HD 2025/1531 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182912300)
+
 Davalı vekili cevap dilekçesinde özetle; teminat mektuplarının haksız olarak nakde çevrilmediğini, davalının haklı bulunduğunu, satış taahhüdünün ihlali nedeniyle İstanbul 18 ATM'nin 2015/538 E. sayılı dosyası ile dava açıldığını, bu dosyanın bekletici mesele sayılması gerektiğini,esasen davacının müvekkil şirkete kredi borcu ve cezai şart borcu bulunduğunu, bu nedenle açılan davanın reddi gerektiğini talep etmiştir.
 
 …
@@ -97,6 +107,8 @@ Asıl davada davalı birleşen davada davacı vekilinin istinaf başvurusunun KA
 
 ## İstanbul BAM 13. HD 2025/1481 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179296600)
+
 Davacı vekili istinaf dilekçesi ile, yerel mahkemece teminat mektubu ile 3. kişi lehine doğmuş ve doğacak olan bir hak bulunmadığından 3. kişinin borcu nedeniyle teminat mektubu hangi iş için verilmişse o iş için teminatın teşkil edip o nedenle haczedilebileceği belirtilmiş ise de; teminat mektubunun kalan bakiyesinin haczedilemeyeceği Yargıtay içtihatları ile de sabit olmasına rağmen yerel mahkemenin aksi yöndeki kararının taraflarınca anlaşılmış olmadığını, Yerel Mahkemenin 06.06.2017 tarihli kararında dayanak yaptığı raporda; teminat mektuplarının nakde çevrilmesi suretiyle dava dışı... firmasının davalıdan 299.282,74 TL alacaklı hale geçtiği, davalının uhdesinde kalan bu tutarı iade etmeyerek haciz ihbarnamesine istinaden Adana 11. İcra Müdürlüğü’nün ...
 
 …
@@ -109,6 +121,8 @@ Hükme esas alınan bilirkişi raporunda da belirtildiği üzere dava dışı ş
 Davacının istinaf başvurusunun USULEN KABULÜ ile; Kocaeli 1. Asliye Ticaret Mahkemesi' nin 26/05/2021 tarih ve 2019/187 Esas - 2021/287 Karar sayılı kararının HMK'nın 353/1-b2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2025/1408 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182905600)
 
 Davalı ... ... vekili, cevap dilekçesinde özetle, asıl borçlunun davaya dahil edilmesi gerektiğini, sonradan dahil edilmesine muvafakatlarının olmadığını, bu nedenle davanın usulden reddine karar verilmesini, alacağın usulüne uygun kat edilmediğini, fahiş oranda faiz işletildiğini, bu nedenle davanın reddi gerektiğini, ayrıca davacının borç miktarını bildiği halde fahiş istemde bulunduğunu, bu nedenle kötü niyet tazminatı talebinde bulunduklarını beyan etmiştir. Davalı ... vekili, ikinci cevap dilekçesinde, davacı vekilinin cevaba cevap dilekçesindeki iddialarına cevap vermiştir.
 
@@ -133,6 +147,8 @@ Davacı ve davalı vekillerinin istinaf başvurularının HMK'nın 353(1)b-1 mad
 
 ## Ankara BAM 21. HD 2025/1330 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184734000)
+
 Davalılar vekili cevap dilekçesinde özetle; kefillerin gayri nakdi risklerin deposundan sorumlu tutulabilmesi için taraflar arasında düzenlenen sözleşmede buna dair açık hüküm olması gerektiğini, taraflar arasında akdedilen sözleşmede ise davacının gayri nakdi bedel yönünden kefillerden depo talebinde bulunabileceğine dair açık bir hükmün mevcut olmadığını, talep edilen alacak miktarı kadar davacıya borçları bulunmadığını, kefile başvuru koşullarının oluşmadığını bildirerek davanın reddini istemiştir.
 
 …
@@ -150,6 +166,8 @@ Nakit alacak yönünden temlik eden - gayri nakit alacak yönünden davacı veki
 
 ## İzmir BAM 11. HD 2025/1282 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182150000)
+
 Dava, genel kredi sözleşmesi kapsamında müteselsil kefil tarafından verilen teminatın iadesi istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle konusuz kalan dava hakkında karar verilmesine yer olmadığına karar verilmiştir.
 
 …
@@ -162,6 +180,8 @@ tarihteki tarafların haklılık durumuna göre yargılama giderlerinin takdir e
 Davalının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/1265 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186242900)
 
 Davacı vekili dava dilekçesinde özetle; davacı ... Şubesi ile davalı asıl borçlu ... San ve Tic A.Ş. arasında akdedilen kredi sözleşmesi gereği borçluya kredi kullandırıldığını, davalı kefil ...'ın da sözleşmeyi müşterek borçlu ve müteselsil kefil sıfatıyla imzaladığını, davalının geri ödemelerini zamanında yerine getirmemesi üzerine taraflara Beşiktaş 17.
 
@@ -184,6 +204,8 @@ Buna göre, yukarıda belirtilen maddede davacı bankanın asıl borçlu şirket
 Bununla birlikte her ne kadar davacı yanca taraflar arasında akdedilen Kredi Çerçeve Sözleşmelerinin yer alan "Kefalet Sözleşmesi" başlıklı bölümün 2.8.maddesinde "kefiller müşteri ile Banka arasındaki tüm sözleşme maddelerini okuduğunu, bu maddelerin kendilerine de aynen uygulanacağı hususlarını kabul ve taahhüt eder." şeklindeki hüküm nedeniyle davalı kefil ...'dan da teminat mektubu ve çek asgari sorumluluk bedellerinin deposunun talep edilebileceği ileri sürülmüş ise de, söz konusu hükmün teminat mektubu ve çek asgari sorumluluk bedellerinin depo edilmesinin davalı müteselsil kefilden talep edilebileceğine ilişkin açık bir hüküm içermediği gibi taraflar arasında akdedilen sözleşmelerde bu yönde herhangi bir hüküm de bulunmadığından davalı kefil ... hakkında gayri nakit alacakların depo sistemi ile açılan davanın reddine karar verilmesinde usul ve yasaya aykırı bir yön görülmemiştir.
 
 ## İstanbul BAM 13. HD 2025/1201 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161384200)
 
 Takip talebinde açıkça takipten sonra alacağın nakdi alacağa dönüşmesi halinde bankaca ödenen tutarın %23,33 oranında temerrüt faizi ile isteneceği yazılıdır. Bu sebeple yeni bir takip yapılmasına gerek bulunmamaktadır. Teminat mektubunun nakde dönüştüğü günden itibaren faizi ile davalıdan istenebileceği açıktır. Bu sebeple 155.550 Euro bedelli teminat mektubu yönünden, takibin bu teminat mektubu yönünden 708.748,02 TL asıl alacak üzerinden, 17/11/2018 tarihinden itibaren %23,22 oranında temerrüt faizi ve %5 BSMV işletilerek devamına karar verilmiştir. Son olarak, davalının kefalet limiti 2.000.000 Euro olup, borcun bu limit dahilinde kaldığı da açıktır. Davalı cevap dilekçesinde kefalet sözleşmesinde miktarın belli olmadığını belirterek itirazda bulunmuşsa da, kefalet limiti bellidir. Kefalet limitinin belirli olması yeterli olup, asıl borçlunun borç tutarının yazılı olması gerekmez. Kefalet sözleşmesinin geçerli olduğu kabul edilmiştir. Davalı cevap dilekçesinde olmadığı halde, rakam ve yazılara da itiraz etmiştir. Ancak bu itiraz, ilk bilirkişi raporu geldikten sonra, rapora itiraz dilekçesinde dahi değil, takip eden duruşmada yapılmıştır.
 Savunmanın genişletilmesi niteliğindeki itiraz, süresinden sonra olması, davacının rızasının olmaması, cevap dilekçesinin ıslah da edilmemiş olması, TMK'nun 2. maddesinin de gözetilmesi sebebiyle, mahkememizce itibar görmemiştir.Açıklanan sebeplerle aşağıdaki şekilde karar verilmiştir..."gerekçesi ile, ''Davanın KISMEN KABUL KISMEN REDDİNE; 1-... sayılı takip dosyasında takibin, …

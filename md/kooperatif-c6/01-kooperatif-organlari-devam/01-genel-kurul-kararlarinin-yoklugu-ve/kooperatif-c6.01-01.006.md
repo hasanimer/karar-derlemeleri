@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2024/916 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050805100)
+
 Dava, davalı kooperatifin 02/04/2017 tarihli olağan genel kurulunda alınan 9 nolu kararın mutlak butlanla iptali istemine ilişkindir.
 
 …
@@ -37,6 +39,8 @@ O halde, yönetim kuruluna verilen yetkinin, imalat ve inşaat işlerinin belirl
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere,1-Davacılar ... ve ... vekilinin istinaf başvurusunun KABULÜNE,2-İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 25/12/2023 tarihli 2023/135 E. 2023/937 K. sayılı kararının HMK'nın 353/1.b.2 maddesi uyarınca KALDIRILMASINA ve YENİDEN HÜKÜM TESİS EDİLMESİNE …
 
 ## İstanbul BAM 45. HD 2024/732 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029905100)
 
 Dava, genel kurul kararının iptali istemine ilişkindir.
 
@@ -64,6 +68,8 @@ Davacı ve davalı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf ba
 
 ## İstanbul BAM 17. HD 2024/444 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018953100)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; genel kurulda davacı şirket adına oy kullanmasına müsaade edilmeyen ...'nun davacı şirket yönetim kurulunun 08/05/2018 tarihli kararıyla yetkilendirilmesine rağmen, yetkilendirilen şahsın kooperatif ortağı olmadığı, dolayısıyla 1163 Sayılı Yasa'nın 49.maddesi gereğince kooperatif adına oy kullanamayacağı sabittir.
 
 …
@@ -77,6 +83,8 @@ Bunların yok hükmünde olduğunun tespiti için açılacak davalarda genel kur
 
 ## İstanbul BAM 45. HD 2024/335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008958800)
+
 Kooperatifi'nin 26/06/2011 tarihli olağan genel kurulu toplantısında ve 30/06/2013 tarihli olağan genel kurul toplantısında toplantı ve karar yeter sayısı sağlanamadığından alınan kararların mutlak butlanla batıl olduğu iddiası ile iptallerine karar verilmesi istemine ilişkindir. Yargıtay bozma ilamı gereğince davacı tarafın temyiz taleplerinin tamamı reddedildiğinden, davalı tarafın 30/06/2013 tarihli olağan genel kurul toplantısında alınan 8 no.lu karar yönünden temyiz talebi kabul edildiğinden, bozma ilamına konu 8 no.lu karar yönünden inceleme yapılmıştır. Mutlak butlan (kesin hükümsüzlük) hali işlemin, başta Kooperatif Kanunu, Ticaret Kanunu ile ilgili kanunların emredici hükümlerine aykırı olmasıdır. Genel kurul kararlarının yokluğu, bunda hukuki yararı bulunan herkes tarafından ve bir süreye bağlı olmaksızın ileri sürülebilir. Bir genel kurul kararı şekil ve usul açısından geçerli olmakla birlikte, konusu bakımından TBK m. 27.maddesi uyarınca emredici hukuk kurallarına yahut ahlak ve adaba aykırı veya imkansız ise sonucu yine yokluktur. İptal edilebilirlik ise kanuna, esas mukaveleye ve afaki objektif iyi niyet kurallarına aykırılıktır.
 İptal edilebilir kararlar yönünden ise davanın 1 aylık hak düşürücü süre içerisinde açılması, red oyu kullanılması ve iptali talep edilen her bir madde bakımından muhalefet şerhinin sunulması gerekmektedir. "Genel kurul kararlarının oluşması için yasanın öngördüğü koşulların hiçbirisi yoksa veya karar içeriği ve esasa ilişkin ögeleri yönünden kamu düzeni, yasanın koruyucu kurallarına veya ahlak ve adaba aykırı yada konusu imkansız ise mutlak butlanla batıldır ve yok hükmündedir. Bu tür kararlar baştan beri hükümsüzdür. Sonradan geçerli duruma getirilemez. Her ilgili süreye bağlı olmadan geçersizliğin tespiti isteyebilir... Batıl genel kurul kararları baştan itibaren hüküm doğurmazlar ve daha sonra sağlığa kavuşturulamazlar; mahkemece re'sen dikkate alınırlar; bir davada itiraz olarak ileri sürülebilecekleri gibi süreye bağlı olmaksızın bir tespit davasının konusunu da oluşturabilirler. Diğer yandan söz konusu kararlar işlem güvenliği yönünden bir önemli sakıncayı içerirler.
 
@@ -84,6 +92,8 @@ Kooperatifin bir kararının, kararın alınmasından yıllar sonra bile butlan�
 Ortakların mutlak butlanla sakat kararların iptalini isteyebilmesi için genel kurul toplantısında hazır bulunması, itirazını tutanağa yazdırması da gerekmez... Kooperatifler Kanunu'nun; toplantı nisabı sağlanmadan alınan kararları (KK m.45, 21, 22); temsile ilişkin hükümlere uyulmaksızın alınan kararları (KK m.49) ve karar nisabına uyulmaksızın alınmış kararlar (KK m.22, 51, 52, 84) emredici kanun hükümlerine aykırılık teşkil ettiğinden mutlak butlanla batıl kararlardır (Kooperatifler Hukuku, ..., sayfa 741, 742, 743, 744)."1163 sayılı yasanın 48.maddesinde; "Genel Kurulda her ortak yalnız bir oya sahiptir. (Ek fıkra: 3/6/2010-5983/1 md.) Esnaf ve sanatkârlar kredi ve kefalet kooperatifleri hariç olmak üzere, ortak sayısı 500'den fazla olan kooperatiflerin ve üst kuruluşlarının genel kurul toplantılarındaki yönetim ve denetim kurulu belirleme seçimleri, gizli oy açık tasnif esasına göre yapılır. Kooperatiflerin organ seçimlerinde her ortak, en fazla bir ortağı temsilen oy kullanabilir. Anasözleşmelerin bu fıkraya aykırı hükümleri uygulanmaz." hükmü yer almaktadır.
 
 ## İstanbul BAM 45. HD 2024/333 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016771100)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " ...Davalı kooperatifin ana sözleşme hükümleri incelendiğinde ise Ana Sözleşmenin 33.maddesinde toplantı nisabının kayıtlı ortakların en az 1/4'ü olarak kabul edildiği, Sözleşmenin 87 maddesinde ise "Tasfiye kurulunun görevleri, tasfiyenin yürütülmesi" başlığı altında 9.bentte gayrımenkul satışının görüşüleceği toplantılar hariç olmak üzere tasfiye süresince yapılacak genel kurul toplantılarında toplantı nisabının aranmayacağının düzenlendiği anlaşılmıştır.
 
@@ -125,12 +135,16 @@ Kooperatifler Kanunu'nun 53. maddesi ‘... yazılı kimseler kanuna, ana sözle
 
 ## İstanbul BAM 17. HD 2024/142 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994851200)
+
 Buna göre, genel kurul toplantısına 253 ortak katıldığından söz konusu kararın alınması için en az 128 ortağın olumlu oyunun bulunması gerekirken 89 kabul oyu ile alının karar, karar nisabına ilişkin Kanun ve ana sözleşmede belirtilen emredici hükümlere aykırı olarak alınmıştır. Bu durumda alınan karar yok hükmünde olduğundan, buna yönelik açılan davada, genel kurulda karara karşı muhalefette bulunma şartı aranmayacağı gibi davanın, bir aylık hak düşürücü süre içinde açılması da zorunlu değildir. Öte yandan, dava konusu genel kurul kararının yok hükmünde olması sebebiyle, kararın yok hükmünde olduğunun tespitine karar verilmesi gerekirken Mahkemece, öngörülen nisapla alınmadığı belirlenmiş olmasına rağmen dava konusu genel kurul kararının iptaline karar verilmesi doğru görülmemiştir (aynı yönde Yargıtay 23. Hukuk Dairesinin 2016/726 Esas 2017/1453 Karar sayılı ilamı).
 Açıklanan sebeplerle, davalının istinaf başvurusunun kabulü ile, yeniden yargılama yapılmasına gerek olmadığından, HMK'nın 353/1.b.2 bendi gereğince ilk derece mahkemesi kararının kaldırılmasına, yeniden esas hakkında davalı kooperatifin 05/06/2016 tarihli genel kurulunun 13 no'lu gündem maddesinde alınan kararın yok hükmünde olduğunun tespitine dair aşağıdaki şekilde hüküm kurulmuştur.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı kooperatif vekilinin yapmış olduğu istinaf başvurusunun yukarıda belirtilen nedenlerle KABULÜ ile, İstanbul Anadolu 7. Asliye Ticaret Mahkemesinin 2016/780 Esas, 2018/111 Karar ve 15/02/2018 tarihli kararının HMK 353/1b-2 maddesi gereğince KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2024/63 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985370300)
 
 Davacı vekili dava dilekçesinde özetle; kooperatif eski yönetiminin gerçeğe aykırı bir şekilde kesin maliyet hesabı yaptığını, kesin maliyetin hatalı olduğunu, 18.06.2017 tarihli genel kurulda yeniden kesin maliyet hesabı yapıldığını, 4 taksitte ödenmesine karar verildiğini, son olarak 14.09.2019 tarihli genel kurul kararı uyarınca 5.000 TL ödeme yapmaları kararlaştırıldığı, yeniden kesin hesap yapılıp, üyelere tebliğ edildiğini, davalının genel kurul kararı uyarınca kira bedeli ve gecikme cezası borcu olduğunu, ileri sürerek, müvekkili kooperatifin 14/04/2019 tarihli olağan genel kurul toplantısının 13.gündem maddesinde alınmış karar uyarınca konut kesin hesabı ve işlemiş gecikme cezası alacakları istinaden şimdilik 5.000,00 TL, ayrıca müvekkili kooperatifin 26/06/2016, 18/06/2017 ve 14/04/2019 tarihli olağan genel kurullarında karar bağlanmış kira bedeli alacakları ve bunların süresinde ödenmemesi nedeni ile genel kurulda karar bağlanmış gecikme cezası alacaklarına istinaden şimdilik 5.000,00 TL olmak üzere toplamda 10.0000,00 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsiline, yargılama giderleri ve vekalet ücretinin davalı taraf üzerinde bırakılmasını
 talep ve dava etmiştir.

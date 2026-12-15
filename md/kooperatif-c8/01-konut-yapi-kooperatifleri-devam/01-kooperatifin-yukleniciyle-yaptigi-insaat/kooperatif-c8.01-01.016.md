@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2026/535 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203358500)
+
 Sunulan istinaf sebeplerinin incelenmesi:Somut uyuşmazlıkta, dosyada yer alan bilgi ve belgelerden , davacı kooperatifin İstanbul ili Sarıyer ilçesi 380 ada 79 parselde kayıtlı taşınmazın maliki olduğu, iş bu taşınmaz üzerinde daire yapılıp kooperatif üyelerine tahsis işleminin yapılması amacıyla dava dışı müteahhit.... A.Ş. ile kat karşılığı inşaat sözleşmesi düzenlendiği ve inşaatın yapıldığı, tapu masrafı ile devir edilen taşınmazın KDV ödemelerinin alıcıya ait olmak üzere tapuda devir ve tescil işleminin yapıldığı anlaşılmaktadır.Yukarıda belirtilen davaya dayanak teşkil eden 16.06.2015 tarih ve 2015-A-2113/19 sayılı vergi inceleme raporunda davacının, davalıya satışını yaptığı yapı değerinin düşük gösterildiği ve aradaki farka isabet eden KDV nin vergi ...tarafından davacıya tarh edildiği anlaşılmaktadır.Uyuşmazlıkta, davacı vekili tarafından sunulan istinaf dilekçesinde yapılandırma yapılarak ödemelerin gerçekleştiği ileri sürülmüştür.Mahkeme tarafından iş bu ödeme belgelerinin dosya arasına eksiksiz kazandırılması için davacı vekiline süre verilmesi gerekmektedir. Aksi halde ise, ilerideki (müstakbel) bir yarar davanın açılması için yeterli değildir.
 Davanın açıldığı anda da , hukuki yarar bulunmalıdır. Bu konuda yani erken dava açılması ile ilgili olarak Yargıtay 23.Hukuk Dairesi'nin 04.05.2023 tarih ve 2022/829 E 2023/1652 K sayılı ilamında "...Somut olayda; davacı yanca, taraflar arasındaki hizmet alım sözleşmesine dayalı olarak, toplu iş sözleşmesinden doğan maaş farkı ve fer'ileri talep edilmiş olup, davacının bu tutarı işçilerine ödemediği hususunda tartışma bulunmamaktadır.
 Bu durumda mahkemece, işçilerine henüz ödeme yapmamış olan davacı alt yüklenicinin davası erken dava olarak değerlendirilerek, HMK'nın 114/1-h maddesi uyarınca hukuki yarar yokluğu nedeniyle usulden reddine karar verilmesi ayrıca hükmedilecek yargılama giderleri ile vekalet ücreti takdirinde dava şartı yokluğunun ön şart yokluğu sayılacağının dikkate alınması gerekirken, yanılgılı gerekçelere dayalı olarak hüküm kurulması doğru olmamıştır.'' belirtildiği üzere, muaccel olmayan (müeccel) alacak için dava açılamayacağı ve açılması durumunda ise, alacağın muaccel hale gelmesinden sonra yeniden dava edileceği göz önünde bulundurulmalı ve eğer ödeme yapılmadan davanın açıldığının veya yargılama aşamasında da ödemelerin yapılmadığının tespiti halinde , davanın esasına girilmeden erken açılan davanın hukuki yarar yokluğundan reddine karar verilmesi gerekmektedir.Ödeme belgeleri sunulması halinde ise; iş bu ödeme belgeleri ve ekleri ile Uyap sisteminde yer alan taraflar arasındaki uyuşmazlığa dayanak vergi mahkemeleri tarafından yapılan yargılamaya dava dosyası evrakları dosya arasına alınarak esasa dair inceleme yapılarak varılacak sonuç dairesinde karar verilmesi gerekmektedir …
@@ -32,10 +34,14 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile, İstanbul 7. Asliye Ticaret
 
 ## İstanbul BAM 17. HD 2026/388 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202392100)
+
 Somut uyuşmazlıkta, davalı yüklenici ... ile İstanbul ili, Sancaktepe ilçesi, ... Mah. ... Mevkii, ... ada, 1 parselde (eski ... parsel) bulunan arsanın maliki ... arasında Kadıköy 12. Noterliğinin 03/07/1997 tarihli düzenleme şeklinde gayrimenkul satış vaadi ve kat karşılığı inşaat sözleşmesi düzenlenmiştir. Arsa maliki ...'nin Kartal 1. Noterliğinde düzenlenen 26/02/1998 tarihli muvafakatine isitnaden davalı yüklenici ... bu sözleşme uyarınca tarafına bırakılan 59/100 payın, 52/100 payını Kartal 1. Noterliğinde düzenlenen ... tarihli; bakiye 7/100 payını ise Kadıköy 12. Noterliğinde düzenlenen 17/05/2001 tarihli devir ve temlik sözleşmesiyle davacı kooperatife devretmiştir. Gayrimenkulün 100 hisse itibariyle 41/100 hissesi ise arsa sahibi ... uhdesinde bırakılmıştır. Bu şekilde davacı kooperatif 03/07/1997 tarihli sözleşmenin yüklenicisi konumuna gelmiş olup yüklenici sıfatıyla inşaatların yapımına başlamıştır.
 17/02/2000 tarihinde, ... maliki olduğu arsanın (100 hisse itibar edilerek) 75/100 hissesini üzerinde bırakarak 25/100 hissesini davalı ...'ye 5.000.000.000 TL bedelle sattığı, ...'un ise 19/100 hisseyi üzerinde bırakıp 6/100 hisseyi ...'e 1.000.000.000 TL bedelle sattığı, 05/07/2000 tarihinde, ...'in, adına kayıtlı 6/100 hisseyi (102/1700 hisse itibar edilerek) 40/1700 hissesini üzerinde bırakıp geri kalan 62/1700 hissesini ...'ye sattığı, sonuç olarak taşınmazın 1275/1700 hissesinin ...; ... hissesinin ...; 40/1700 hissesinin ise ... adına kayıtlı iken 05/07/2000 tarihinde ise, A, B, C, D ve E bloklardan oluşan kat irtifakının tesis edildiği, o dönem kooperatifin başkanı olan davalı ...'nin sözleşmeye konu taşınmazlar üzerinde kat irtifakı kurulması sırasında tapuda kooperatife tescil edilmesi gereken bağımsız bölümleri kendi adına tescil ettirdiği, bu nedenle tescilin, "yolsuz tescil" niteliğinde olduğu anlaşılmıştır.
 
 ## Ankara BAM 27. HD 2026/337 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199915100)
 
 B blokta yapılan imalatların bedelini davalı müteahhitin ödeyeceğinin, A bloku da kooperatifin KKİS koşullara göre müvekkilinin yapacağı, bunun bedelini de yine asıl müteahhit kooperatifin ödeyeceğinin kararlaştırıldığını, sözleşme dışında bırakılan B blokta yapılan imalatların bedeli ile A blokta yapılan ve sözleşmeye göre yapılacak inşaatların bedeline karşılık 870.000,00 TL ve üç daire verilmesi, ayrıca tanzim edilecek faturaların KDV'sinin ödemesinin kararlaştırıldığı, bu tasfiyeden ve A blok inşaatın bitirilmesinden sonra müvekkili ile davalı kooperatifin 22.9.2009 tarihli inşaat sözleşmesini imzaladıklarını, bu sözleşmede B blokta yapılan işler, A blokta yapılan işler ve tanzim edilecek faturaların KDV’si ve üç daire karşılığı iş yapılacağını, A bloktaki işlerin sözleşme şartlarına göre davalıya teslim edildiğini ve bu nedenle kesin kabul tutanağı da imzalandığını, ancak müvekkiline ödenmesi gereken 870.000,00 TL + KDV' si ve üç dairenin çok az bir kısmı ( asıl yüklenici bu dairelerin bir kısmını kendisi sattığı)ödenmiş ama geri kalan kısmının halen ödenmediğini, bu bedellere karşılık ;
 42.000,00 TL+ 7.560.00TL KDV, 828.000,00TL+ 149.040,00TL KDV ki toplam 870.000,00TL + 156.600,00TL ki toplam 1.026.600,00 TL nakit para ve üç adette daire verilmesi gerektiği, bu daireleri de davalı satmış ve bir kısım bedelleri müvekkile vermişlerse de bir kısmının halen uhdelerinde kaldığını, müvekkilinin elinde bedelin ödendiğini içeren tahsilat makbuzları olmadığını, ancak müvekkilin bir kısmını aldığını, diğer kalan kısmın yaklaşık 2014 yılı başlarından beri ödenmediğini, 22.09.2009 tarihli sözleşmenin cezai şartlar bölümündeki 5. maddesinde kooperatif ödemeleri gösterilen tarihlerde ödemediği geç ödediği takdirde yapılan her geç ödeme için aylık %5 cezai şart ödemeyi kabul ve taahhüt ettiğini, bu nedenle iş bitiminde ödenmesi gereken parayı ödemediği için iş bitimi de kesin kabul tutanağında (22.8.2011 ) gösterildiğine göre bu tarihten itibaren her ay için %5 gecikme cezai uygulanmasını talep ettiklerini, 22.9.2009 tarihli inşaat sözleşmesinde 870.000,00TL nakit ödemenin 30 Ekim 2009, 30 Kasım.
@@ -45,6 +51,8 @@ B blokta yapılan imalatların bedelini davalı müteahhitin ödeyeceğinin, A b
 Taraf vekillerinin istinaf başvurularının HMK'nın 353/1-b.1 maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 44. HD 2026/266 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194516700)
 
 Davalı vekili cevap dilekçesinde özetle; Davalı aleyhine bono sebebiyle başlatılan takibe itiraz ettiğini, borca itiraz davasının görüldüğü İstanbul 17 İcra Hukuk Mahkemesinin 2019/595 kara sayılı ilamı ile itirazının reddedildiğini, davacının borçlu olmadığını ispatlayamadığını, davacının senet üzerindeki isim soy isim ve imzaya ilişkin itirazlarını da ispatlayamadığını, iddialarını ispatlayamayan davacının açtığı davanın usulden ve esastan reddini, davacı aleyhine %20 tazminata hükmedilmesini talep etmiştir.İlk derece mahkemesince yapılan yargılama sonunda; "...Davacının iddiasını doğrular nitelikte ATK imza incelemesi raporu sunulduğu, davacının davasında haklı olduğu, davalı yanın alacağını ispatlayamadığı kanaatine varılarak davanın kabulüne karar verilmiş, davalı yanın icra takibinde haksız olduğu, belge aslı üzerinde oynama bulunduğu bu durumda kötü niyetli hareket edildiğine kanaat getirilerek kötü niyet tazminatının kabulüne" karar verilmiştir.
 
@@ -59,6 +67,8 @@ Maddesine ve HMK Madde -190. Maddesine aykırı olarak tesis edildiğini, -Yarg�
 Usûl ve yasaya uygun İstanbul 12. Asliye Ticaret Mahkemesi'nin 05/10/2023 tarih ve 2021/167 E., 2023/743 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 27. HD 2026/209 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197372700)
 
 …
 
@@ -86,6 +96,8 @@ Dava konusu somut olayda davacıı limited şirket olup tacir olduğu anlaşılm
 Taraf vekillerinin istinaf başvurularının HMK'nın 353/1-b.1 maddesi gereğince esastan reddine …
 
 ## İzmir BAM 11. HD 2026/193 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192688500)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davacının 07/10/2011 tarihinde davalı kooperatiften istifa ettiği, istifa nedeniyle 2011 yılı kooperatif bilançosuna göre davacının ayrılma payının belirlenmesi gerektiği, sunulan bilirkişi raporlarında 2011 yılı bilançosunun görüşüldüğü 25/05/2012 tarihli Genel Kurul' da kooperatifin borca batık olduğu ve ayrılma payı alacağının bulunmadığı belirtilmiş ise de; borca batıklığa sebep olan taşınmaza ilişkin belgeler celp edilerek alınan bilirkişi 2. ek raporunda borca batıklığın fiktif olabileceğinin değerlendirildiği, ayrıca davalının da ödeme emrine karşı kısmi itirazda bulunduğu görüldüğünden 2011 yılı bilançosuna göre davalının borca batık olmadığı, davacının İzmir 3.
 
@@ -124,6 +136,8 @@ Davacı iş sahibi kooperatif ile davalı yüklenici arasında 1993 yılında im
 
 ## Ankara BAM 27. HD 2026/29 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189503500)
+
 Davalı vekili; davacı ile yapılan sözleşmeler uyarınca verilen sürenin 31/12/2015 tarihinde dolduğunu, işin tamamlanmadığını, tanınan ek sürede de işin tamamlanmadığını, davacının ödeme talep etmesi üzerine; dış denetim yaptırıldığını alınan rapor doğrultusunda ödeme planı düzenlendiğini, ancak daha sonra bu dış denetimi yapan denetmenin de beyanından anlaşılacağı üzere hesaplamada hatalar yapıldığının anlaşıldığını bu nedenle yeni bir dış denetim yaptırıldığını ve durumun 13/10/2016 tarihli ihtarname ile davacıya bildirildiğini, gelinen bu aşamada, davalı kooperatif yönetiminin, davacı firmanın sözleşme ve mahal listesi temelinde yaptığını beyan ettiği imalatların hiçbirini tam ve eksiksiz olarak yerine getirmediğini tespit ettiğinden ve süreleri de dolduğundan dolayı sözleşmeleri yenilemeyeceğini bildirildiğini, yapılan değerlendirmeler sonucunda davacının değil; müvekkili kooperatifin 823.947,66,00 TL alacaklı olduğunun ortaya çıktığını belirterek davanın reddini talep etmiştir.
 
 …
@@ -142,6 +156,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince es
 
 ## Ankara BAM 27. HD 2025/1329 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185325500)
+
 Davacı vekili: Taraflar arasında akdedilen dava dilekçesi ekinde sunulan Ankara 50.
 
 …
@@ -158,6 +174,8 @@ Asliye Hukuk Mahkemesinin 2008/53 D.İş sayılı dosyasında düzenlenen 18.12.
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince esastan reddine …
 
 ## Ankara BAM 27. HD 2025/1324 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185326800)
 
 Noterliğinin 17670 yevmiye numaralı ikinci ihtarnamenin gönderilerek işlerin bir an önce bitirilmesi, villa ruhsatlarının alınması ve SGK borçlarının ödenmesinin ihtar edildiğini, ardından da 10.10.2016 tarihinde Ankara 2. Noterliğinin 18306 yevmiye numaralı ihtarnamesiyle davalıya 45 günlük ek süre verildiğini, bunun üzerine davalı tarafından müvekkiline gönderilen 11.10.2016 cevabi ihtarnamede; " inşaatın % 50 seviyesine getirildiği, sözleşme uyarınca bir villa tapusunun verilmesi gerektiği, villa ruhsatlarının kooperatife ait olduğu, inşaatın tamamlanması için ek süre talep edildiği" ileri sürülünce, davalı firma yetkilisinin kooperatif merkezine çağrıldığını ve davalıya 13.10.2016 tarihinde yazılı bir izahat ve mutabakat metninin elden teslim edildiğini ve davalı hakedişi açısından istenilen villanın davalı tarafından yapılmaması nedeniyle, sözleşme uyarınca, bunun yerine 165 m2'lik dükkan tapusunun verilmesi ve A ve B blokların bir an önce bitirilmesi konusunda anlaşmaya varıldığını, davalının bu ihtarlara ve son mutabakata rağmen de yükümlülüklerini yerine getirmeyince, müvekkili tarafından bu kez 03.01.2017 tarihinde Ankara 2.
 

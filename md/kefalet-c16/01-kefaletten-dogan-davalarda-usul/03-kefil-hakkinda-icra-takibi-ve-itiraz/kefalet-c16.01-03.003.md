@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2015/8348 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/390952800) ⚠ Bedesten künyesindeki karar tarihi (13.10.2015) metindeki hüküm tarihiyle (12.10.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Dava, kira alacağının tahsili için başlatılan takibe itirazın kaldırılması ve kiralananın tahliyesi istemlerine ilişkindir.
 
 …
@@ -42,6 +44,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 19. HD 2015/453 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/190069000)
+
 Davalı vekili, müvekkilinin genel kredi sözleşmesi adı altında bir sözleşme imzalamadığını, icra takip talebi ekinde sunulan belgenin dava dışı ... tarafından kullanılan tüketici kredisine ilişkin olduğunu ve söz konusu borcun 07/12/2007 tarihinde kapatıldığını savunarak davanın reddini istemiştir.
 
 Mahkemece toplanan delillere göre; davacı banka ile dava dışı ... arasında 22/09/2004 tarihinde 3.000,00 TL limitli genel kredi sözleşmesi imzalandığı, davalının da söz konusu sözleşmeyi müşterek ve müteselsil kefil sıfatı ile imzaladığı, sözleşmedeki imzanın davalıya ait olduğunun davalı tarafça kabul edildiği, davalının takip tarihi itibariyle davacı bankaya 3.000,00 TL asıl alacak, 339,58 TL işlemiş faiz, 16,98 TL bsmv olmak üzere toplam 3.356,56 TL borçlu olduğu, bunun yanında davacının depo talebinin haksız olduğu gerekçesiyle davanın kısmen kabulüne, davalının icra takibine yaptığı itirazın kısmen iptali ile takibin toplam 3.356,56 TL üzerinden devamına, fazlaya ilişkin istemin reddine karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
@@ -53,6 +57,8 @@ Kefil hakkında takip öncesinde temerrütten bahsedilmesi için hesap kat ihtar
 SONUÇ Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2014/13563 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97435000)
 
 Dava kira bedelinin tahsili için icra takibine yapılan itirazın iptali istemine ilişkindir.
 
@@ -69,6 +75,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 6. HD 2014/13475 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97428100)
+
 Dava, ödenmediği iddia olunan kira borcu nedeniyle davalı kiracı ve kefil aleyhine başlatılan icra takibine vaki itirazın kaldırılması ve kiralananın tahliyesi istemine ilişkindir.
 
 …
@@ -82,6 +90,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalı F.. Ö..'nın vekilinin temyiz i
 
 ## Yargıtay 12. HD 2014/6806 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85365300)
+
 Yukarıda belirtilen ilkeler uyarınca, alacaklının asıl borçlu hakkında takip yapıp, bu takip semeresiz kalmadan kefil hakkında takip yapması mümkün değildir. Bu husus kamu düzenine ilişkin ve süresiz şikayete tabi olup mahkemece de resen dikkate alınması gerekir.
 
 …
@@ -89,6 +99,8 @@ Yukarıda belirtilen ilkeler uyarınca, alacaklının asıl borçlu hakkında ta
 SONUÇ : Borçlu O.. B..'un temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda (2) nolu bentte yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 6. HD 2014/1614 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97256100)
 
 Dava, kira alacağının tahsili için icra takibine yapılan itirazın kaldırılması istemine ilişkindir.
 
@@ -107,6 +119,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 12. HD 2013/28252 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/53954600)
+
 İcra kefili olan borçlunun, icra emri tebliğ edilmeden ve dolayısıyla hakkındaki takip kesinleşmeden emekli maaşının haczi ile ilgili olarak verdiği muvafakat yukarıda anılan yasa maddesi gereğince geçersiz olup bir hukuki sonuç doğurmaz. Kaldı ki somut olayda icra kefili olan borçluya icra emri çıkartılmadığı, kambiyo senetlerine mahsus haciz yolu ile takibe ilişkin ödeme emrinin tebliğ edildiği anlaşılmaktadır.
 
 …
@@ -114,6 +128,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 6. HD 2013/16898 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521014600)
 
 Dava, borçlu olmadığının tesbiti istemine ilişkindir.
 
@@ -124,6 +140,8 @@ Takibe esas olan kira sözleşmesi 01.04.2004 başlangıç tarihli beş yıl sü
 SONUÇ:Yukarıda (2) No'lu bentte açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2013/14592 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/534400500)
 
 Dava, kira alacağının tahsiline yönelik icra takibine yapılan itirazın kaldırılması ve tahliye istemine ilişkindir.
 
@@ -138,6 +156,8 @@ Davada dayanılan ve hükme esas alınan 18.03.2004 başlangıç tarihli ve bir 
 SONUÇ:Yukarıda (2) No'lu bentte açıklanan nedenlerle davalı kefil yönünden temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/13970 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/523423200)
 
 Davacı vekili; tarafların müşterek borçlu müteselsil kefil sıfatıyla imzaladıkları genel kredi sözleşmesinden kaynaklanan alacağın tahsili amacıyla dava dışı bir banka tarafından taraflar hakkında icra takibi başlatıldığını, müvekkilinin takibe konu borcun tamamını ödediğini, hissesinden fazlası için yaptığı ödemeleri davalılardan talep etmesine rağmen ödeme yapılmaması üzerine alacağın tahsili amacıyla davalılar hakkında icra takibi başlattığını, ancak takibin davalıların haksız itirazları ile durduğunu belirterek itirazların iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -156,6 +176,8 @@ SONUÇ Yukarıda 1 nolu bentte açıklanan nedenlerle davalılar vekillerinin sa
 
 ## Yargıtay 6. HD 2013/5932 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404294800)
+
 Dava, kira alacağının tahsili için yapılan icra takibine itirazın iptali istemidir.
 
 …
@@ -172,6 +194,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 6. HD 2013/4520 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/546332700)
+
 Dava, itirazın kaldırılması ve kiralananın tahliyesi istemine ilişkindir.
 
 …
@@ -186,6 +210,8 @@ SONUÇ:Yukarıda (1) No'lu bentte yazılı nedenle kararın davalı kiracı şir
 
 ## Yargıtay 12. HD 2013/1881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55223600)
+
 Mersin Tüketici Mahkemesi'nin 2011/336 E.- 2012/46 K. sayılı ilamı ile kooperatifin açmış olduğu menfi tespit-istirdat davasının kısmen kabul edildiği, borçlu kefile karşı açılan itirazın iptali davası hakkında ise borcun ödenmiş olması gerekçesi ile karar verilmesine yer olmadığına karar verildiği anlaşılmaktadır. Bu durumda, Mersin Tüketici Mahkemesi tarafından itirazın iptali talebinin reddine karar verilmemiştir. HGK.nun. 08.10.1997 tarih ve 1997/12-517 E, 1997/776 K. sayılı kararında vurgulandığı üzere “ilamların infaz edilecek kısmı hüküm bölümüdür. Hükmün içeriğinin aynen infazı zorunludur.” Bu nedenle borçlu, hakkındaki itirazın iptali talebinin reddine ilişkin hüküm bulunmadığı için, anılan “karar verilmesine yer olmadığına” dair ilam ile hakkındaki takipte hacizlerin kaldırılmasını istemesine yasal imkan yoktur.
 
 …
@@ -193,6 +219,8 @@ Mersin Tüketici Mahkemesi'nin 2011/336 E.- 2012/46 K. sayılı ilamı ile koope
 SONUÇ :Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.'nun 366. ve HUMK.'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 6. HD 2013/1665 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/410146400)
 
 İcra takibinde ve davada dayanılan, karara esas alınan 01.03.2008 başlangıç tarihli ve iki yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Bu sözleşmeyi davalı ... kefil olarak imzalamıştır. Sözleşmede kefilin müteselsil kefil olduğuna ilişkin bir kayıt bulunmadığından adi kefil olduğunun kabulü gerekir. Adi kefil hakkında takip yapılabilmesi için Borçlar Kanununun 486.maddesi hükmü uyarınca, kefalet akdinden sonra borçlunun iflas etmesi veya hakkında takip yapılıp da alacaklının hatası olmaksızın semeresiz kalması veya borçlu aleyhine Türkiye'de takip yapılmasının imkansız hale gelmesi gerekir. Davada bu koşullar gerçekleşmediğine göre sözü edilen madde hükmü uyarınca kefil olan davalı ... hakkında doğrudan icra takibi yapılması ve buna dayanarak dava açılması olanaksızdır. Bu sebeple davalı ... hakkındaki davanın reddine karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru değildir.
 
@@ -202,17 +230,23 @@ SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle davalı ...’ın temyiz i
 
 ## Yargıtay 12. HD 2012/2489 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57211800)
+
 İİK'nun 38. maddesi uyarınca icra dairesindeki kefaletler ilamların icrası hakkındaki hükümlere tabidir. Ancak usulüne uygun icra kefaleti olsa dahi hakkında takip yapılan asıl borçlu yönünden takip kesinleşmedikçe icra kefiline icra emri çıkarılamayacağı gibi, borç miktarının kesinleşmemesi halinde de kefil hakkındaki takibin devamı mümkün değildir.Somut olayda asıl borçluya haciz ödeme emri tebliğ edilip, takip kesinleştirilmeden icra kefiline icra emri gönderilemeyeceği gibi, takip talepnamesinde borçlu olarak gösterilmeyen bu şahsa ödeme emri gönderilmesi de olanaklı değildir. Mahkemece şikayetçiye gönderilen ödeme emrinin ve icra emrinin iptaline karar verilmesi gerekirken bu hususlarda olumlu olumsuz karar verilmemesi isabetsizdir.
 
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2011/14889 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/62313200)
+
 Açıklanan bu şekli itibariyle, takip konusu borcun kesinleşmesinden sonra, icra müdürü huzurunda, tarafların imzalı beyanları ve icra müdürünün imzası ve kaşesi basılı olarak yapılan iş bu kefalet belgesi geçerli olup, ilam hükmündedir. Bu belgenin aksi, geçersiz olduğu, iptal edildiği de aynı kuvvette bir belge ile kanıtlanamadığına göre, mahkemece açıklanan nedenlerle icra kefili üçüncü kişinin şikayetinin redddine karar verilmesi gerekirken, yazılı gerekçe ile davanın kabulü ile "davacı yönünden ödeme emrinin iptaline" şeklinde karar verilmesi isabetsizdir.
 
 SONUÇ :Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2011/6521 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17144100)
 
 Davacı vekili, müvekkili ile dava dışı Ömer arasında yapılan Taksitli Ticari Kredi Sözleşmesini davalının müşterek borçlu ve müteselsil kefil olarak imzaladığını, kredi borcunun ödenmemesi üzerine toplam 257.698,14 YTL alacağın tahsili için yapılan icra takibinin davalının kısmi itirazı nedeniyle durduğunu ileri sürerek davalının kısmi itirazının iptaline, %40 tazminata karar verilmesini talep ve dava etmiştir.
 
@@ -226,6 +260,8 @@ Sonuç: Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı banka yara
 
 ## Yargıtay 6. HD 2011/5151 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059927800)
+
 Davacı vekili, dava dilekçesinde, Mehir senedinde yazılı ziynet ve ev eşyalarının aynen iadelerini, olmazsa bedellerinin davalılardan müştereken ve müteselsilen tahsilini istemiştir.Mahkemece, davanın kabulüne,ziynet ve ev eşyalarının aynen iadelerine, mümkün olmazsa bedellerinin davalılardan müştereken ve müteselsilen tahsiline karar verilmiştir.
 
 Borçlar Kanunu’nun 486. maddesine göre: adi kefalet nedeniyle, kefile başvurabilmesi için, kefalet sözleşmesinden sonra borçlunun iflas etmesi veya hakkında yapılan takibin alacaklının hatası olmaksızın sonuçsuz kalması, yahut borçlu aleyhine Türkiye'de takibat yapılmasının imkansız hale gelmesi gerekmektedir.
@@ -235,6 +271,8 @@ Olayımıza gelince; Davanın dayanağı durumundaki 4.1.2006 tarihli çeyiz sen
 SONUÇ:1-Davalılar vekilinin davalı ... yönünden karar düzeltme isteminin Reddine, 2- davalı ... yönünden karar düzeltme isteğinin kabulü ile, Dairemizin 2.11.2010 gün ve 2011/3369 esas, 2011/5151 karar sayılı onama kararının davalı ... yönünden kaldırılarak mahalli mahkemenin 4.6.2009 gün ve 2007/608 esas ve 2009/338 karar sayılı hükmünün davalılardan ... yönünden BOZULMASINA …
 
 ## Yargıtay 6. HD 2010/8795 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060225700)
 
 Adi kefalete ilişkin hükümleri düzenleyen B.K.nun 486.maddesine göre alacağın adi kefilden istenebilmesi, önce alacağın tahsili için borçlu hakkında takibat yapılması ve yapılan takibin semeresiz kalması koşuluna bağlanmıştır. Öte yandan B.K.nun 484.maddesine göre kefalet akdinin geçerli olması için yazılı şekilde yapılması ve kefilin sorumlu olacağı miktarın açıkça gösterilmesi gereklidir.
 
@@ -246,6 +284,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenle kararın davalı ... İnş.Ltd.�
 
 ## Yargıtay 19. HD 2009/5632 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886977700)
+
 Dosyadaki yazılara, mahkemece uyulan bozma kararı doğrultusunda inceleme yapılıp hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına, bozmanın kapsamı dışında kesinleşmiş olan yönlere ilişkin temyiz itirazları incelenemeyeceğine göre, davalıların bütün, davacının aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazlarının reddi gerekmiştir.
 
 Kefilin kefalet limiti 1.000 TL olup kefil kefalet limiti ve kendi temerrüdünün hukuki sonuçlarından sorumludur. Kefilin takip tarihi itibariyle sorumlu olduğu miktar bilirkişi tarafından 1.188.85 TL olarak saptanmıştır.Bu durumda kefilin kısmi itirazı gözetilerek itirazında haksız çıktığı kısım yönünden itirazın iptaline karar verilmesi gerekirken 500 TL üzerinden hüküm kurulması isabetsiz olup, bozmayı gerektirmiştir.
@@ -253,6 +293,8 @@ Kefilin kefalet limiti 1.000 TL olup kefil kefalet limiti ve kendi temerrüdün�
 SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenle davalıların bütün, davacı bankanın diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün davacı banka yararına BOZULMASINA …
 
 ## Yargıtay 12. HD 2008/9151 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/70016800)
 
 İİK'nun 38. maddesi gereğince icra dairesindeki kefaletler ilam hükmünde olup, her yerde takibe konulabilir ve asıl borçlu hakkındaki takip iptal edilmedikçe kefilin sorumluluğu devam eder. Yetkisizlik kararı verilmesi halinde yetkisiz icra dairesinde verilen kefaletnamelerde geçerlidir bu nedenle icra müdürünün 19.11.2007 tarihli icra kefaletinin yetkisiz icra dairesinden alındığından ve yetkisiz icra dairesince yapılan tüm işlemlerin geçersiz olduğundan bahisle alacaklı vekilinin kefile icra emri gönderilmesi talebini reddetmesi ve mahkemeninde icra müdürünün bu işlemini şikayet eden alacaklı vekilinin talebini bu nedenle reddetmesi doğru değildir. Ancak alacaklının icra kefiline icra emri gönderilmesini isteyebilmesi için borçlar hakkındaki takibin kesinleşmesi zorunludur. Somut olayda alacaklı vekilinin icra kefiline icra emri gönderilmesi talebi borçlulara henüz ödeme emri tebliğ edilmeden ve takip kesinleşmeden önce yapıldığı için bu nedenle reddedilmesi gerekirken yazılı şekilde karar verilmesi isabetsiz ise de sonuçta istem reddedildiğinden sonucu doğru kararın onanması gerekmiştir.
 

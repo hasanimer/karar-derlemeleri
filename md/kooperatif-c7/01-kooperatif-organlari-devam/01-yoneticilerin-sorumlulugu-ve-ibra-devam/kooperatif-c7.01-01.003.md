@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 23. HD 2024/1346 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078128300)
+
 İlk Derece Mahkemesince "...derdest iflas davası olan Ankara 3.ATM'nin 2022/47E. Sayılı dava dosyası yönünden gerekli ek tasfiye işlemlerini yapmak üzere dava konusu S.S. ...
 
 …
@@ -32,6 +34,8 @@ Bir şirketin (dolayısıyla kooperatifin) sona erme sebepleri Türk Ticaret Kan
 
 ## İstanbul BAM 45. HD 2024/1320 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082128000)
+
 Makbuzların matbaa yazı karakterleri tutmadığı, davacının 3.000.000 TL ödemeli 04.10.1994 Tarihli Makbuz No:...'nin Kooperatif Makbuzlarındaki karşılığı 8.000.000 TL ödemeli (... adına) 25.08.1994 Tarihli Makbuz No:..., davacının 3.000.000 TL ödemeli 07.11.1994 Tarihli Makbuz No:...'nin Kooperatif Makbuzlarındaki karşılığı 10.000.000 TL ödemeli (... adına) 23.09.1994 Tarihli Makbuz No:..., davacının 4.000,000 TL ödemeli 14.12.1994 Tarihli Makbuz No:...'nin Kooperatif Makbuzlarındakı karşılığı 3.000.000 TL ödemeli (... adına) 26.10.1994 Tarihli Makbuz No:... olduğu, kooperatif makbuzlarında tahsilâtların ... tarafından Kooperatif kaşesi altında yapıldığı belirgin olduğu, fakat davacının elindeki makbuzlardati Kooperatif kaşesi altında tahsilâtın kimin tarafından yapıldığı ve kooperatif kaşesi üzerindeki imzanın kime ait olduğu belli olmadığı, yine davacı tarafından “... Konut Yapı Koop” kaşe ve imzalı adi bir belge sureti sunulduğu, okunaksız bir şekilde kaşe olup, Boğaziçi kaşeli ve imzalı olduğu değerlendirilen dosyada suret görüldüğü, 100.000.000 TL tutarın ... tarafından ödendiği yazılı olduğu, aslının incelenmesinde takdir mahkemeye ait olduğu tespiti yapılmıştır.
 Her ne kadar davacı tarafından ödeme yapıldığına ilişkin olarak sunulan makbuzların davalı kooperatif kayıtlarında yer almadığı gibi makbuz numaraların, kooperatif makbuz numaralarından ve içeriğinden farklı olsa da davacı vekili, tahsilâtları o dönemin kooperatif yetkilisi ...'nın yaptığını ve kaşe üzerindeki imzalarında ona ait olduğunu iddia etmiştir. 1163 sayılı Kooperatifler Kanunun 59/3. maddesinde; “ Yönetime veya temsile yetkili şahısların kooperatife ait görevlerini yürütmeleri esnasında meydana getirdikleri haksız fiillerden doğan zararlardan kooperatif sorumludur “, 62/3. fıkrada ise, “ Yönetim kurulu üyeleri ve kooperatif memurları , kendi kusurlarından ileri gelen zararlardan sorumludurlar “ hükmüne yer verilmiştir. Aynı yasanın 98. maddesi yollaması ile dava tarihi itibarı ile yürürlükte bulunan, 6762 sayılı TTK ‘nın 336. madddesi uyarınca, genel olarak yönetim kurulu üyeleri kooperatif adına yapmış oldukları sözleşme ve işlerden dolayı şahsen sorumlu değildir.
 
@@ -39,6 +43,8 @@ Aynı maddede 5 bent halinde sayılan durumlar, bu genel ilkenin istisnaları ol
 Her ne kadar 100.000.000 TL( eski para) ödemeye ilişkin belge aslı sunulmamış ve diğer ödeme makbuzlardaki imzaların davalı ...'ya ait olup olmadığı araştırılmamış ise de, davalı ...'nın yasal süresi içerisinde sunduğu cevap dilekçesi ile zamanaşımı def'ini ileri sürdüğünden öncelikle talebin zamanaşımı yönünden değerlendirilmesi gerekir. Kooperatif ile ortağı arasında parasal yükümlülükler ile ilgili uyuşmazlıklarda 6098 sayılı TBK'nın 147 maddesi hükmü gereğince zamanaşımı süresi 5 yıl kararlaştırılmış ise de somut olayda kooperatif üyeliğinden kaynaklı parasal yükümlülük bulunmadığından TBK 156. Maddesinin tatbiki gerekecektir. TBK 156. Maddesinde, borç bir senetle ikrar edilmiş veya mahkeme ya da hakem kararına bağlanmış ise, yeni süre her zaman on yıl olduğu düzenlenmiştir.
 
 ## İstanbul BAM 45. HD 2024/1279 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1077458300)
 
 Dava, kooperatif üyeliğinin tespiti ile kooperatife sahte olarak üye kaydedilen kişilerin üyeliklerinin iptali istemine ilişkindir.
 
@@ -57,6 +63,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davacılar vekilinin is
 
 ## Sakarya BAM 7. HD 2024/1261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1069596000)
+
 İlk derece mahkemesince yapılan yargılama ve tüm dosya kapsamı birlikte değerlendirildiğinde; " ... 1-Davanın KABULÜNE, davacılara ait ... - ... - ... plakalı araçlarının davalı Kooperatifin D1 yetki belgesinden düşürülmesi ve buna bağlı taşıt kartlarının iptal edilmesine yönelik davalı Kooperatifin 07/09/2022 tarihli işlemlerinin BUTLAN SEBEBİYLE İPTALİNE ...
 
 …
@@ -64,6 +72,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davacılar vekilinin is
 Aynen genel kurul kararlarının butlanında olduğu gibi, TBK m. 27 dikkate alındığında yönetim kurulu kararlarının butlanından bahsedilebilir. Bunun yanında anonim şirkette en sık rastlanan butlan yaptırımına tabi olacak yönetim kurulu kararları TTK’nın 391. maddesinde yer almakta olup, Kooperatifler Kanununun m. 98 atfıyla, bu hüküm de kooperatif yönetim kurulu kararlarının butlanında uygulanacaktır.
 
 ## İstanbul BAM 17. HD 2024/1259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082561100)
 
 Dava, taşınmaza ilişkin ödenen emlak vergisi bedelinin tahsili amacıyla başlatılan icra takibine karşı yapılan itirazın iptali istemine ilişkindir.
 
@@ -95,6 +105,8 @@ Mahkemece taraf ticari defterleri üzerinden bilirkişi incelemesi yapılmasına
 
 ## İstanbul BAM 4. HD 2024/1078 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009359500)
+
 …
 
 : İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi gereğince istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Dava; Birlik genel kurul kararlarının iptali istemine ilişkindir. Davanın esası davacı birlik yöneticilerinin hukuki sorumluluğundan kaynaklanmaktadır. Davalı birliğin kuruluş belgesinini, birliğin görevleri başlıklı 3. maddesinde yer verilen üretim dağıtım satış ve pazarlama faaliyetlerinin ticari nitelikte faaliyetler olduğu, 17. maddeye göre davalının kuruluş sermayesine sahip olduğu, 21 ve 45. maddesine göre iflasa tabi olduğu, 24. maddesine göre ticaret siciline tescilli olduğu, 71. ve devamı maddesine göre bilanço esasına göre muhasebe defterlerini tuttuğu ve defterlerini Ticaret sicil memurluğuna tasdik ettirdiği, 88. maddesine göre de hüküm bulunmayan hallerde 1163 sayılı Kooperatifler Kanununun uygulanacağının yazılı olduğu anlaşılmıştır. Somut olayda davacıların sorumluluğuna ilişkin birlik kararının iptali hususunda uygulanacak hükümler davalının ticaret sicil kaydı ve kuruluş belgesine göre 1163 sayılı yasa ve Türk Ticaret Kanunudur.
@@ -103,6 +115,8 @@ Bu durumda davanın 6102 sayılı yasanın 4 ve 5. maddesi gereğince Ticaret Ma
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun Bakırköy 5. Asliye Ticaret Mahkemesi'nin 16/06/2022 tarih, 2021/676 Esas 2022/609 Karar sayılı kararına yönelik davalı vekili tarafından yapılan istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2024/989 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055266100)
 
 Fakat bu durumda alınan kararın, doğrudan ortağı ilgilendiren bir karar olması gerekmektedir. Üyeye doğrudan dava açma hakkı verilen kararlar incelendiğinde; üyeye şahsi olarak zarar veren, bütün üyeleri ilgilendirmeyen, açıkça hukuka aykırı kararlardır. Ayrıca konusu imkansız veya emredici hukuk kurallarına aykırı, ahlak ve adaba aykırılık bulunan batıl nitelikteki yönetim kurulu kararlarına karşı doğrudan iptal davası açılabilir, diğer hallerde ise öncelikle yönetim kurulu kararına karşı itiraz edilmesi, itiraz üzerine genel kurulda alınacak kararın, 1163 sayılı Kooperatifler Kanunu'nun 53. maddesi uyarınca dava edilmesi mümkündür. Bir ortağın yönetim kurulu kararına itirazının genel kurul gündemine alınması için yönetime yaptığını iddia ettiği başvurusu üzerine itirazı genel kurul gündemine alınmamış ve genel kurulca bir karar verilmemiş ise, davacının yönetim kurulu kararının iptali için doğrudan dava açılabileceğinin ilke olarak kabulü gerekir (Yargıtay 23. Hukuk Dairesi'nin 2014/2243 E. 2014/7665 K., 2013/7506 E. 2014/691 K., 2012/6937 E. 2013/2091 K., 2012/6311 E. 2013/1145 K., 2011/5071 E. 2012/223 K. sayılı kararları).Yargıtay 23.
 Hukuk Dairesi'nin 18/01/2013 tarihli 2012/6146 E. 2013/207 K. sayılı ilamında; "...Davacı kooperatifçe, davalı birlik yönetim kurulu ile müdahil arasındaki ibralaşma protokolünün kendisinin ve davalı birliğin üyesi bulunan diğer kooperatiflerin zararına olduğu ileri sürülerek iptali istenmiştir.Kooperatifler Kanunu'nun 59/3. Maddesinde; "Yönetime veya temsile yetkili şahısların kooperatife ait görevlerini yürütmeleri esnasında meydana getirdikleri haksız fiillerden doğan zararlardan kooperatif sorumludur" hükmüne, 62/3. maddesinde ise; "Yönetim Kurulu üyeleri ve kooperatif memurları, kendi kusurlarından ileri gelen zararlardan sorumludurlar" hükmüne, yine aynı Kanun'un 98. maddesinin yollamasıyla TTK 336/5. maddesinde ''idare meclisi azaları şirket namına gerek kanunun gerek esas mukavelelerinin kendilerine yüklediği sair vazifelerin kasden ve ihmal neticesi olarak yapılmamasından gerek şirkete, gerek münferit pay sahiplerine ve şirket alacaklılarına karşı müteselsilen mesuldürler'' hükmüne yer verilmiştir.
@@ -120,6 +134,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin isti
 
 ## Sakarya BAM 7. HD 2024/776 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027493700)
+
 Davalılar ... ve ... vekili cevap dilekçesinde özetle; haksız ve mesnetsiz bir şekilde açılan davanın öncelikli clarak dosya üzerinden yapılacak inceleme ile görevsizliğine, yine dosya üzerinden yapılacak inceleme ile HMK ilgili maddelere uygun olmaksızın ikame edilen davanın usulden reddine, esasa ilişkin beyanları ile takdir edilecek nedenler gözetilerek hukuki mesnetten yoksun ve kötü niyetli davanın esastan reddine karar verilmesini talep etmiştir.
 
 …
@@ -132,6 +148,8 @@ Dava; menfi tespit, bu mümkün değilse eski kooperatif yöneticilerinin nedeni
 Her ne kadar taraflar aralarında yetki sözleşmesi yaparak uyuşmazlık halinde Kocaeli Mahkemelerinin yetkili olacağını kararlaştırmış iseler de kesin yetki kuralının geçerli olduğu hallerde taraflar arasında yapılan yetki sözleşmesi kesin yetkiyi ortadan kaldırmayacağından ..." gerekçeleriyle yetkisizlik kararı verilmiş olup, ilk derece mahkemesi gerekçesinin somut olaya uygun ve isabetli olduğu, yetki sözleşmesinin kesin yetkiyi ortadan kaldırmayacağı, istinaf sebeplerinin yerinde olmadığı değerlendirilmiştir.
 
 ## İstanbul BAM 45. HD 2024/467 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026488500)
 
 Dava, asıl dava dosyasında genel kurul kararının iptali, birleşen dava dosyalarında ise davacının ortaklıktan çıkarılma kararlarının iptali istemidir.
 
@@ -148,6 +166,8 @@ Madde şartlarına uygun yapılıp yapılmadığının ilgili belgeler ibraz edi
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Birleşen davada (İstanbul Anadolu 8 ATM'nin 2017/965 E. 2018/786 K. sayılı dosya) davalının istinaf başvurusunun 6100 sayılı HMK'nin 353/1-b1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Erzurum BAM 3. HD 2024/362 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1001385900)
 
 Davalı cevap dilekçesinde özetle; İflas masasına geç başvurmadıklarını, kendisi ile aynı durumda olan kişilere yönelik dava açılmayıp alacaklarının kesinleştirilerek ödemelerinin yapıldığını, alacaklarının olmadığına yönelik iddianın afaki olduğunu, esas alacaklı ve mağdur edilen taraf olduklarını ve bu durumun ödedikleri nakdi makbuzlardan açıkça anlaşıldığını, davacı taraf ile ortaklık ve üyelik sözleşmesi yapılmış ise de ortaklık sözleşmesinin gereklerinden olan genel kurul ve yönetim gibi hiçbir hak ve yetkinin kendilerine kullandırılmadığını, haksız ve yersiz açılan davanın reddi ile yargılama harç ve giderlerinin davacı tarafa yükletilmesini talep etmiştir.
 

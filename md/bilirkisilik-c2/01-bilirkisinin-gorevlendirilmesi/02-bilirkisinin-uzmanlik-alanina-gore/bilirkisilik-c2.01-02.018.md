@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 9. HD 2023/318 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877806400)
+
 Hasar başvurusunda yapılan ödeme ile müvekkil şirketin teminat sorumluluğunu yerine getirmiş olduğunu, başkaca bir sorumluluğu bulunmaması sebebiyle davanın reddi gerektiğini, hesaplamaya konu sağlık raporunda belirtilen %18,2’lik maluliyet oranının fahiş olduğunu, kabulünün mümkün olmadığını, maluliyet oranının tespitinin teknik bir konu olduğunu, tahkim komisyonu hakemlerince takdirinin mümkün olmadığını, oranının doğruluğu teyit ettirilmeden kabul edilmemesi gerektiğini, maluliyetin belirlenmesi için dosyanın ATK ya da yetkili bir hastaneye gönderilerek maluliyetin belirlenmesinin gerektiğini, kazaya konu poliçe yeni genel şartlar öncesi düzenlendiğinden, hazine müsteşarlığı tarafından zorunlu sigortalar çerçevesinde aktüeryal hesaplamayı gerektiren tazminat ödemelerinde uygulamaya ilişkin 05.02.2010 tarih ve 2010/4 sayılı genelge kapsamında cso 1980 kadın/erkek ve teknik faiz oranı % 3 olarak alınarak tazminat tutarı hesaplanması gerektiğini, tazminat hesabının “aktüer” sıfatına sahip bir bilirkişi kanalı ile yaptırılması gerektiğini, %80'lik kusur oranını kabul etmediklerini, kusur raporu alınması gerektiğini, müvekkili şirket aleyhine bir tazminata hükmedilecek ise müterafik
 kusur indirimi yapılması gerektiğini belirterek istinaf yasa yoluna başvurmuştur.Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır. Haksız fiil sonucu çalışma gücünde kayıp olduğu iddiası ve buna yönelik bir talebin bulunması halinde, zararın kapsamının tespiti açısından maluliyetin varlığı ve oranının doğru bir şekilde belirlenmesi gerekmektedir.
 
@@ -39,6 +41,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı vekilinin istinaf
 
 ## İzmir BAM 17. HD 2023/244 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865780400)
+
 Davalı ... Şti vekili cevap dilekçesi ve duruşmalarda özetle; müvekkilinin, merkezi ABD'de bulunan sadece kadınlar için geliştirilmiş "Hidroluk Fittness - fast (hızlı) form" sistemi ile çalışan özel nitelikli spor aletleri ile spor yapılmasını sağlayan spor salonlarının Türkiye'de franchise hakkını verdiğini, müvekkili ...
 
 …
@@ -55,6 +59,8 @@ II-1-Asıl dava davacı vekilinin istinaf kanun yolu başvurusunun KABULÜ ile, 
 
 ## İstanbul BAM 53. HD 2023/143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870442800)
+
 Yürürlüğe giren imar plânına göre arazi kullanımı, yapı ve tesislerinin projelendirilmesi, inşası ve kullanımıyla ilgili ruhsat ve izinler ile işyeri açma ve çalışma ruhsatları OSB tarafından verilir ve denetlenir. ...
 " şeklinde düzenleme bulunduğunu, dava konusu olayda iş sahibi Kooperatif'in Organize Sanayi Bölgesi'ne dönüşmesi ile yapı ruhsatı düzenlenmesinin davalı OSB'nin yetkisinde olduğunu, ilk derece mahkemesinin hangi kanun ve/veya yönetmeliğe dayanarak yapının doğru şekilde SGK'ya bildirilmesinin yükümlülüğünü müvekkili şirkete yüklediğinin gerekçeli karardan anlaşılamadığını, davalının, dava dışı SGK'na verdiği beyan ve ekindeki yönetim kurulu kararı ile kuruma hatalı bildirim yaptığını açıkça belirttiğini, yargılama sırasında da bu beyanını ikrar ettiğini, hal böyleyken ilk derece mahkemesinin "... davalının hangi kusurlu davranışta bulunduğu ispatlanmış değildir ..." şeklindeki tespitinin kabulünün mümkün olmadığını, davalının, yapı sınıfını SGK'na hatalı bildirdiğinin her türlü tartışmadan uzak, davalı tarafça da kabul edilmiş bir husus olup çekişme konusu olmadığını, mahkemece ve bilirkişi heyetince aydınlatılması gereken hususun asgari işçilik oranının tespitinde davalının SGK'na yaptığı hatalı bildirimlerin etkisi olduğunu, uyuşmazlık konusunun yapı sınıflarının 4A ve/veya 3A olup olmadığı değil, yapı ruhsatı düzenleme yetkisine haiz davalının verdiği yanlış bilgi, belge ve
 beyanların Asgari İşçilik Oranının tespit edilmesinde esas alınması olduğunu, davalının, kanunun verdiği yetki ve imtiyazları kötüye kullanarak müvekkili şirketi ek prim ödemek mecburiyetinde bıraktığını, Mimarlık ve Mühendislik Hizmet Bedellerinin Hesabında Kullanılacak ...
@@ -68,6 +74,8 @@ mümkün olmadığını belirterek istinaf başvurusunda bulunmuştur. Dava, dav
 
 ## İstanbul BAM 45. HD 2023/96 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862129800)
+
 Yeminli mali müşavir ... ve hukukçu öğretim üyesi Doç. Dr. ...'den alınan 04/09/2015 tarihli kök raporda; taraflara ait ticari defter ve kayıtların usulüne uygun tutulduğu, davaya dayanak ve ihtilafa konu 17 adet faturanın davalıya tebliğ edildiği, davalının defterlerine kaydedildiği, davalı tarafça TTK hükümleri gereği 8 günlük süre içinde itiraz edilmediği gibi faturaların iade edilmediği, incelenen taraf ticari defter ve kayıtlarına göre dava konusu faturalara ilişkin davalı tarafça yapılan 7 adet fatura ödemesinin düşümü sonucu kalan talep konusu 10 adet faturadan dolayı davacının davalıdan 496.301,87 USD + 119.647,63 EURO karşılığı 1.169.030,70 TL alacaklı olduğu, taraflar arasındaki sözleşmenin 4.maddesinde yer alan "... Firma üzerinden Bölgeye gönderdiği ücretin kabulünden ve tedavi ücreti hesabına geçtikten sonra tedaviye başlar.
 Ücretin hesaba yatırılması ile tedavi ve ücret onaylanmış sayılacaktır." hükmüne davalının bağlı kalmayıp hastaların tedavilerini yaptığı, bu konuda davacının verdiği yazılı talimatının ve yönlendirmesinin olmadığı gibi davacının sözleşmedeki yükümlülüklerinin dışında başka yükümlülüğünün de olduğunun davalı tarafça kanıtlanamadığı, "özellikli tıbbi malzemelerin" dava konusu faturalarda belirtilmediği ancak davalının bu konudaki itirazlarının karşılanmasının uzmanlık alanlarının dışında kaldığı ve tıbbi konularda uzman bilirkişilerden görüş alınması gerektiği yönünde görüş bildirilmiştir. Heyete, hastane muhasebesi uzmanı mali müşavir ... ve medikal muhasebe uzmanı mali müşavir ...eklenerek ek rapor düzenlenmesi istenilmiştir. Ancak kök raporu düzenleyen bilirkişiler ile heyete eklenen bilirkişiler arasında görüş ayrılığı oluştuğundan, mali müşavirler ... ve ... ayrık rapor sunmuşlardır. Mali müşavirler ... ve ... tarafından sunulan 15/07/2016 tarihli ayrık raporda;
 
@@ -76,6 +84,8 @@ Yeminli mali müşavir ... ve hukukçu öğretim üyesi Doç. Dr. ...'den alına
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin istinaf başvurusunun KABULÜ ile İstanbul 11. Asliye Ticaret Mahkemesi'nin 2014/996 E. 2019/516 K. sayılı 11/07/2019 tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2023/79 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857053100)
 
 Davacı vekili dava dilekçesinde özetle, müvekkili olan ...in 18.03.2013 tarihinde alınan karar ile 19.03.2013 tarihinde noter tasdiki yapılmak suretiyle... Hız. Tic.
 
@@ -97,6 +107,8 @@ Yukarıda izah edilen gerekçelerle; davalı vekilinin istinaf başvurusunun kab
 
 ## İstanbul BAM 9. HD 2022/2169 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842817700)
+
 Dava, maddi hasarlı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -114,6 +126,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarı
 
 ## İstanbul BAM 15. HD 2022/2144 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855022800)
+
 09/06/2017 tarihli bilirkişi raporu esas alınarak taraflar arasında cari hesap mutabakatı bulunmadığı ve icra takibine konu alacağın hangi hakediş raporuna istinaden talep edildiğinin davacı tarafça somut olarak gösterilmediği gibi fatura edilen bu alacağın ifa edilip teslimatın yapıldığının belgelendirilemediği gerekçesiyle davanın reddine karar verildiği görülmüştür.Davacı 25/12/2017 tarihli istinaf dilekçesi ile, mahkemece tarafların ticari defterlerinin 24/05/2017 tarihinde incelenmesine karar verildiğini, davalılar vekilince 24/03/2017 tarihinde müvekkillerinin adreslerinin istanbul dışında olduğu bildirilerek defterlerinin talimatla incelenmesine karar verilmesini talep ettiğini, mahkemece davalılar vekilinin bu talepleri hakkında olumlu yada olumsuz bir karar verilmeden bilirkişi tarafından sadece müvekkili şirketin ticari defterlerinin incelenerek rapor hazırlandığını, hazırlanan raporda da müvekkili şirketin ticari defterlerinin yasaya uygun olarak tutulduğu, kesin delil vasfının taşıdığı, cari hesap ilişkisi için de 3.565.708,64 TL alacaklı gözüktüğü tespit edildiği halde, bilirkişinin uzmanlık alanı dışına çıkarak fatura konusu mal hizmetlerinin davacı tarafından
 davalılara verildiğinin somut delil ve belgelerle ispatlanması gerektiğinin belirtilmesi karşısında mahkemece davanın reddine karar verilmesinin usul ve yasaya aykırı olduğunu, davalıların vergi dairesine verdikleri BA ve BS formlarının ilgili vergi dairelerinden istenilmesi yönündeki taleplerinin dikkate alınmadığını, taraflar arasındaki sözleşme kapsamındaki işlerin yapılmadığıyla ilgili davalıların bir itirazlarının bulunmadığını, işin yapılarak otelin hizmete açıldığının sabit olduğunu, davalı ...
 
@@ -122,6 +136,8 @@ davalılara verildiğinin somut delil ve belgelerle ispatlanması gerektiğinin 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun KABULÜNE, 2-İstanbul 15. Asliye Ticaret Mahkemesi'nin 13/09/2022 tarih, 2019/605 Esas, 2022/610 Karar sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2022/1788 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859505900)
 
 Davalı vekili cevap dilekçesinde özetle; verilen karar ile birlikte, şirket fiilen çalışamaz ve iş yapamaz hale gelmiş olup davacının talebinin ortaklıktan çıkma olması karşısında verilen tedbir kararları orantılı olmadığını, şirket Merkez Kayseri ilinde bulunmasına karşın Sivas ilinde bulunan bir mali müşavirin şirkete kayyım olarak atanması dahi verilen kayyım kararının ve tedbirlerinin, şirketin durumunu olumsuz etkileyecek mahiyette olduğunu gösterdiğini, davanın görevsiz ve yetkisiz mahkemede açıldığını, yetki itirazında bulunduklarını, ihtiyati tedbir kararının kaldırılmasına karar verilmesini talep ettiğini, mahkemenin hiçbir yargısal işlem yapmaksızın, tensiple birlikte tedbir kararı vererek şirkete kayyım ataması ve şirket müdürünün görevine son vermesi ve ayrıca şirketin mal varlıklarına tedbir koyması kararlarını içerir tedbir kararı almasının da usule ve yasaya aykırı olduğunu, davacının iddia ettiği hususların doğruluğu hususunda herhangi bir bilirkişi raporu ve delil bulunmamakta olup iddia edilen hususlar gerçek olsa dahi bu durum kayyım tayinini ve şirketin mevcut müdürlük görevinin sonlandırılmasını gerektiren bir husus olmadığını, şirketin mal varlıklarına tedbir
 konulmuş olması da, şirket borçlarının ödenmesi için şirket üzerinde bulunan araçların satışını engellediği gibi bu durum şirket mal varlığı değeri aynı kalırken şirket borcunun gereksiz yere artmasına, faiz giderlerine ve masraflara yol açacağını, mal varlığına tedbir kararı, şirketin çalışmasını imkansız hale getirdiğini, dava dilekçesinde, şirket müdürü ortağı şirketi kötü yönettiği ifade edilmiş ise de bu husus gerçeği yansıtmadığı, şirket müdürü tarafından davalı şirket usulüne uygun, kanun ve kurallara riayet edilerek yönetilmiş olduğu, aksi iddiaların iyiniyetten uzak olup yanılgı içerdiğini, şirket karar defterinin, dava dilekçesi ekinde davacı küçük ortak tarafından sunulmuş olması dahi, bu defterin uzun zamandır davacının kendisinde olduğunu göstermekte olduğunu, davacı ortağın şirket çalışmalarından iyiniyetli hareket etmediği, şirket müdürünün uhdesinde bulunması gereken şirket karar defterini yasaya aykırı şekilde elinde tuttuğu, şirket müdürüne vermediğini, şirket çalışmalarını bu şekilde sekteye uğrattığını gösterdiğini, bu nedenlerle öncelikle yetki itirazında bulunduklarını, haksız ve yersiz açılan davanın reddine karar verilmesini, tüm tedbir kararlarının
@@ -146,6 +162,8 @@ Kayseri 2. Asliye Ticaret Mahkemesi'nin 12/10/2021 tarih ve 2018/380 Esas 2021/8
 
 ## İstanbul BAM 13. HD 2022/1430 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046839600)
+
 Mahkemece alınan ilk bilirkişi heyet raporu, aynı heyet tarafından düzenlenen ek rapor ve ikinci bilirkişi heyet raporu arasında, emtiada oluşan hasarın ne sebeple ve hangi aşamada meydana geldiği, sorumluluğun kime ait olduğu hususunda yapılan değerlendirmede bir farklılık ve çelişkinin olmadığı, her üç bilirkişi raporunda da asıl davada talep edilen, zayi olan emtianın imhası için yapılan masraf kalemleri yönünden teknik bir değerlendirme yapılmadığı, birinci heyet tarafından kök ve ek raporda, söz konusu masraf kalemlerini ispata yarar delil bulunmadığı, hasarın süresinde ihbar edilmediği ve navlun ücretinin TTK madde 1199 kapsamında talep edilemeyeceğine dair hukuki bir değerlendirme yapıldığı, ikinci heyet raporunda ise masraf kalemlerinin niteliği belirlenmekle birlikte Mahkemece değerlendirilecek hususlarda tespitlerin yapıldığı, taraf vekillerinin ek rapora itirazlarının son bilirkişi heyet raporunda değerlendirilmiş olduğu, yargılama sırasında davalı karşı davacı vekilince, seçilen bilirkişilerin uzmanlık alanları ile ilgili bir itirazda bulunulmadığı, hükme esas alınan son bilirkişi heyet raporunda Jebel Ali Limanı'nda yapılan ekspertiz incelemesi ile konteyner
 fotoğrafları ve tüm deliller incelenmek suretiyle, emtiadaki hasarın istifleme nedeniyle oluştuğunun teknik argümanları ile açıklandığı anlaşılmakla HMK'nın yukarıda yer verilen madde hükümleri uyarınca, Mahkemece yeni bir bilirkişi heyetinden rapor alınmaksızın karar verilmesinde bir isabetsizlik görülmemiştir. Davalı karşı davacı taraf davaya cevap, karşı dava ve cevaba cevap dilekçelerinde hasarın taraflarına zamanında bildirilmediği yönünde bir iddia ve savunmada bulunmamış, davacı karşı davalı tarafça dava dilekçesinde, taşımaya ilişkin fatura ve iade faturaları, muhtelif evraklara delil olarak dayanıldıktan sonra dilekçe ekinde fiili taşıyıcı olan dava dışı ... A.Ş.
 
@@ -154,6 +172,8 @@ Tarafından kendisi adına düzenlenen 29.11.2016 tarihli ve ... numaralı fatur
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı/ karşı davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2022/1031 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787160000)
 
 Davaya konu "..." ve "..." lafızlarının ana unsurunu oluşturduğu iki adet biblo için yaptırılan bilirkişi incelemesi için oluşturulan heyetin hüsnü hat(güzel yazma sanatı) ve arapça bilgisi yönünden uzman olması gerekirken, endüstri ürünleri tasarımcısı ve hukukçu mali müşavirin uzmanlık alanlarının dışında bilirkişilik yapmasının hukuka ve oluşa uygun olmadığını, bilirkişilerin uzmanlık alanları dışında görüş belirttiklerini ve dava konusu somut olay hakkında eksik mütalaa verdiklerini, 2-"..." ve "..." lafızlarının arap dilinde yazılışlarının çok farklı olmadığını, İslamiyet'in doğuşundan günümüze kadar geçen 1400 senede benzer şekilde yazıldığını, davacının patentini aldığı yazı biçiminin müvekkilin sattığı ürünle hatta patent alma tarihinden önce yapılan camilerin kubbesinde yazan lafızlarla benzerlik göstereceğini, hayatın olağan akışında tüm bunlar normal bir biçimde algılanırken yerel mahkemenin bu iddiaların tersine hüküm kurmasının hakkaniyete aykırı olduğunu, 3-Dini sembollerin tescil ettirilerek insanların dini inanç ve kanaatlerinden para kazanmaya yönelik ticari faaliyet göstermeyi hukukun korumayacağını, kişilerin dini hassasiyet ve kutsal düşüncelerinin ticarete konu
 edilmesinin mümkün olmadığı dikkate alındığında, davacının ticari faaliyeti ve dava açmaktaki amacının kötüniyetli olduğunu, 4-Davacı tarafın "mahkeme kararının, masrafları davalıya ait olmak üzere ülke çapında tirajı en yüksek günlük 5 gazeteden birinde yayımlanması" talebi olmasına rağmen, yerel mahkemenin gerekçeli kararında "yurt çapında yayın yapan tirajı en yüksek üç gazeteden birinde hükmün ilanına" karar verdiğini, bu durumun taleple bağlılık ilkesine aykırı olduğunu, 5-Yerel mahkemece, Türk Lirası'nın yabancı paralara ve enflasyona karşı değer kaybının değerlendirilmediğini, biblolar sadece Konya gibi dar bir pazarda satıldığından, pazar payı az olduğundan, davacının 2014, 2015 ve 2016 yıllarındaki satış düşüşlerinin müsebbibi olarak sadece müvekkilinin gösterilmesinin oluşa, olaya ve hayatın olağan akışına aykırı olduğunu, 6- Manevi tazminata hükmedilmesi için tarafın ağır ve açık kusurunun, talep edenin, dava konusu olaya dair telafisi mümkün olmayan mağduriyetinin bulunması gerektiğini, dosyada hiç delil bulunmadığını, hükmedilen manevi tazminatın yasal unsurlarının oluşmadığını, 7-Davacının mahrum kalınan karı dikkate alınırken, 2014 öncesi kar oranının

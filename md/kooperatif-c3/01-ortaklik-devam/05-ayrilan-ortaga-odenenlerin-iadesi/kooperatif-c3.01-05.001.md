@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2016/971 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/252800000)
+
 Davalı kooperatif temsilcisi, davacının aidatının 29.06.2010 tarihli genel kuruldan itibaren en geç üç yıl içerisinde ödenme koşulunun bulunduğunu, borcun muaccel olmadığını, kaldı ki üç yıllık süre geçmeden itirazın iptali davasının da açılmasının mümkün olmadığını savunarak, davanın reddini ve %40 kötüniyet tazminatına karar verilmesini talep etmiştir.
 
 Mahkemece, iddia, savunma ve dosya kapsamına göre; davacının istifasının davalı kooperatife 2010 yılında tebliğ edildiği, Kooperatifler Kanunu'nun 17/1. maddesi hükmü gereğince, davacının kooperatife yatırdığı paralarının iadesini ortaklıktan istifa ettiği 2010 yılı bilançosunun genel kurulca kabulünden bir ay sonra, aynı Kanun'un 17/2. maddesi uyarınca iade ve ödemelerin geciktirilmesi hakkında kararı yoksa isteme hakkını haiz olduğu, davaya konu icra takibi 10.08.2010 tarihinde yapılmış olmakla, davacının yatırmış olduğu paraların iadesini isteme hakkı henüz doğmadığından icra takibinin zamansız yapıldığı, davanın esası hakkında bir karar verilmediği ve davacının kötüniyetli olduğunun ispatlanamadığı gerekçesiyle, davanın ve davalının tazminat talebinin reddine karar verilmiştir.
@@ -38,6 +40,8 @@ Bu durumda mahkemece, davacının çıkma payı alacağının 29.06.2010 tarihli
 SONUÇ: Davacı ... vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma ilamında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2016/299 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/185728200)
 
 Davalı vekili, davacının 1997-2003 yılları arasında davalı kooperatife üye olduğunu, 2004 yılında üyelikten ayrıldığını, alacağın beş yıllık zamanaşımına uğradığını, faiz taleplerinin de yerinde olmadığını, davacının toplam aidat ödemesinin 19.909,00. TL, katkı payının ise 4.583,34 TL olduğunu savunarak, davanın reddini istemiştir.
 
@@ -57,6 +61,8 @@ S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile direnme karar�
 
 ## Yargıtay 6. HD 2024/4590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115346200)
+
 İlk Derece Mahkemesince, davacıların murisi ...'in kooperatif üyeliğinden çıkartılmasına ilişkin kooperatif yönetim kurulunun 25.02.2006 tarihli kararının iptali istemli davada, ihraç kararının tebliğinde usul ve yasaya aykırılık bulunmadığı, aradan yıllar geçtikten sonra davacıların bu davayı açmasının dürüstlük kuralı ile bağdaşmayacağı gerekçesiyle, davanın reddine karar verilmiştir.
 
 …
@@ -66,6 +72,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 SONUÇ: Yukarıda açıklanan nedenlerle Antalya Bölge Adliye Mahkemesi 11. Hukuk Dairesi kararına ilişkin davacılar vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2024/1927 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095126700)
 
 Davacı vekili dava dilekçesinde özetle; davacının üyesi olduğu davalı kooperatifin 46237 ada 1 parselde bulunan D Blok 22 no.lu bağımsız bölümü davacıya tahsis edileceğini kararlaştırdığını, bu arsa üzerinde dört bloktan oluşan binaları bitirdiğini, peşin bedelli ortak olan davacının tüm yükümlülüklerini yerine getirdiğini, bu durumun Ankara Batı Asliye Ticaret Mahkemesinin 27.11.2018 tarih ve 2017/750 E., 2018/761 K. sayılı kararı ile belirlendiğini, davalı kooperatifin bir kısım ortaklara konutlarını teslim ettiğini ve tapularının verildiğini, davacıya tahsis edilen konutun henüz teslim ve devir edilmediğini, davalı kooperatifin 19.06.2012 tarihli mahkeme kararı ile iflasına karar verildiğini, iflas idaresince tapuların müflis kooperatif adına kayıtlı olmasından dolayı iflas masasındaki borçlar nedeniyle iflas şerhi konularak satış işlemlerine başlandığını, iflasın açılmasından önce bu konutun davacıya tahsis edildiğini, iflas açılmadan önce ortaklara tahsis edilmiş olan hakların masaya girmeyeceğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere Etimesgut Tapu Müdürlüğü 46287 ada 1 parselde bulunan D Blok 22 no.lu bağımsız bölümün tapu kaydının iptali ile davacı adına
 tapuya tesciline, bu mümkün görülmez ise konut bedelinin yasal faiziyle birlikte tazminine karar verilmesini talep ve dava etmiştir.
@@ -84,6 +92,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/3312 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982897600)
+
 Davacı vekili; müvekkilinin davalı kooperatifin üyesi olduğunu, davalı kooperatif tarafından müvekkili adına tahsisli dükkanlara tekabül eden beş adet üyeliği yönünden ihraç kararı alındığını, hile ve sahtecilik ile alınan ihraç kararının yok hükmünde olduğunu, kooperatif tarafından ihraç kararına rağmen ödemelerin kabulü edildiğini ve üyeliğin devamının benimsendiğini ileri sürerek üyelikten ihraç kararının iptali ile, davacının üyeliğinin tespitine karar verilmesini, davacıya tahsis edilen her bir dükkan için fazladan ödenen bedellerin tespiti ile, yapılan fazla ödemeler nedeniyle şimdilik davalılardan müşterek ve müteselsil olarak 1.000,00-TL'nin tahsiline, 5.000,00-TL manevi tazminatın davalı ... ve ...'tan tahsiline, her bir dükkan yönünden, mahrum kalınan kullama bedeli olarak şimdilik 1.000,00TLnın olay tarihinden itibaren ticari avans faizi ile birlikte davalılardan müştereken müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -99,6 +109,8 @@ Bu durumda Mahkemece ek rapor alınarak, davacının kooperatife yatırdığı p
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/1444 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910151400)
 
 Davacı vekili dava dilekçesinde özetle; davalı kooperatifin dava dışı müteahhide verdiği bonoları müvekkilinin ciro yolu ile aldığını, davalı kooperatif bono bedellerini ödeyemeyince karşılığında müvekkilini kooperatife üye kaydettiğini, sonrasında müvekkilin kooperatiften istifa ettiğini, kooperatif tarafından 158.115,00 TL ödemenin ve üyeliğe istinaden verilen bonoların iadesine karar verildiğini, ancak herhangi bir ödeme yapılmadığını, bunun üzerine davalı aleyhine başlatılan icra takibine davalının haksız olarak itiraz ettiğini ileri sürerek itirazın iptaline karar verilmesini talep etmiştir.
 
@@ -116,6 +128,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 6. HD 2023/529 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885768700)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin kooperatif ortaklığından ayrıldığını, çıkma payı alacağının ödenmemesi üzerine açtığı davanın sonuçlanarak 10.000,00 TL alacağının hüküm altına alınarak Yargıtay denetiminden geçtiğini, Ankara 7. Asliye Ticaret Mahkemesinin 13.02.2013 tarihli, 2012/418 E., 2013/69 K. sayılı ilamında geçen 93.200,00 TL'lik alacağın saklı tutularak ıslah edilmeyen 83.200,00 TL'sinin yasal faiziyle birlikte tahsili için başlatılan icra takibine davalı kooperatifin itirazı üzerine durduğunu ileri sürerek davalının yaptığı haksız itirazın iptali ile icra inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -131,6 +145,8 @@ Davalı vekili cevap dilekçesinde özetle; davacı tarafın müvekkili kooperat
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2021/715 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701694500)
 
 Davacı vekili, davacı kooperatifin üyelerine taşınmaz edindirme amaçlı olarak kurulmuş bir konut yapı kooperatifi olarak faaliyet gösterdiğini ancak zaman içinde bilhassa bir kısım üyelerin ortaklıktan ayrılmasıyla ekonomik durumlarının bozulduğunu, inşaatları finanse edemez hale geldiğini ileri sürerek, İİK’nın 286.maddesi kapsamında davanın kabulü ile 3 aylık geçici mühlet kararı ve sonrasında kesin mühlet kararı verilmesini ve konkordato projesinin tasdikini talep ve dava etmiştir.
 
@@ -148,6 +164,8 @@ Bu durumda mahkemece, kooperatifin projeyi hayata geçirme imkanının bulunmad�
 SONUÇ: Yukarıda (1) numaralı açıklanan nedenlerle Kayseri Bölge Adliye Mahkemesi 6.Hukuk Dairesinin 08.02.2021 tarih ve 2020/1308 esas 2021/200 karar sayılı kararın kaldırılarak ilk derece mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2018/8114 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/465948500)
 
 Davacı vekili, davalı belediye meclisince 05.01.2007 tarih 2007/0428 sayılı karar ile toplu ulaşım sistemine dahil olacak minibüs esnafından belli miktar para alınmasının kararlaştırıldığını, bu karar uyarınca müvekkilince 45.000,00 TL toplu ulaşım hat uzatma bedelinin davalıya ödendiğini, belediyenin aldığı bu kararların ... İdare Mahkemesi tarafından iptali nedeniyle davalının tahsil işleminin hukuki dayanaktan yoksun hale geldiğini, paranın iadesi için davalı aleyhine başlattıkları takibe itiraz üzerine takibin durduğunu süresinde itirazın iptali davası açılmadığını ileri sürerek, davacının hat uzatım bedeli olarak yatırdığı 45.000,00 TL'den davacının sistemde kaldığı süre de dikkate alınarak 41.585,00 TL'sinin icra takibinin başlatıldığı 08.10.2010 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -167,6 +185,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 23. HD 2017/2019 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352318300)
+
 Davacı vekili, müvekkilinin davalı kooperatife üye iken 18.02.2008 tarihli ihtarname ile üyelikten istifa ettiğini, davalının ekonomik durumunun iyi olmasına ve davacı yerine ortak alınmasına rağmen usulsüz olarak ödemelerin ertelenmesi kararı aldığını ileri sürerek, ıslah dilekçesi ile toplam 202.400,00 TL'ye çıkardığı çıkma payı alacağının avans faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
 
 Davalı vekili, üyelikten istifa eden ortakların çıkma payı alacaklarının ödenmesinin genel kurul kararıyla üç yıl süreyle ertelendiğini, toplu istifalar nedeniyle üyeliklerin boşaldığını savunarak, davanın reddini istemiştir.
@@ -183,6 +203,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazının 
 
 ## Yargıtay 23. HD 2015/8542 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/203882100)
+
 Davacı vekili, müvekkilinin 1997 yılında davalı kooperatife üye olduğunu, genel kurul kararları ile belirlenen aidat tutarlarını kooperatifin banka hesabına makbuz karşılığında ödediğini, ödenen toplam tutarın 41.486,00 TL olduğunu, çekilen kur'ada davacıya A-20 Blok, 8. kat 33 numaralı dairenin isabet ettiğini, ancak söz konusu binaya ilişkin henüz inşaatın temelinin dahi atılmadığını, davalı kooperatife yapmış olduğu sözlü başvurulardan da olumlu cevap alamadığını, Yargıtay'ın yerleşik içtihatlarına göre aradan geçen uzun zamanın artık davacının tahammül sınırlarını aştığını, bu suretle davalı kooperatifin sözleşme ile yüklendiği edim borcunu ifada temerrüde düştüğünü, yapılacak inşaatın temelinin dahi atılmamış olmasının davacı açısından haklı nedenle üyelik sözleşmesinin feshine sebebi oluşturduğunu ileri sürerek, haklı sebeple üyeliğin feshini ve ödenen 41.486,00 TL'nin ödeme tarihinden itibaren ticari faizi ile tahsilini talep ve dava etmiştir.
 
 Davalı vekili, davacının usulüne uygun olarak kooperatif üyeliğinden istifa dilekçesi vermediğini, kooperatif anasözleşmesinde üyelikten istifa şeklinin belirtildiğini, yapmış olduğu aidat ödemelerini peşin tahsil etme çabası içine girdiğini, davacının üyeliği sona erdikten sonra kendisine anasözleşme hükümlerine göre ödeme yapılabileceğini, muaccel olmuş bir alacağın olmadığını, davacı gibi başka üyelerin de daire almak için beklediğini savunarak, davanın reddini istemiştir.
@@ -197,6 +219,8 @@ Bu durumda mahkemece, davacının noter aracılığıyla kooperatife duyurmasın
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle yerel mahkeme kararının gerekçesi değiştirilerek ve hüküm fıkrasının 1. bendindeki "davasının" ibaresi çıkartılarak, yerine "üyeliğin feshine ilişkin davasının usulden, çıkma payına ilişkin davasının erken açılması sebebiyle" ibaresinin yazılması suretiyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 23. HD 2015/7368 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/117725400)
 
 Davacı vekili, birkısım müvekkilleri ve diğer müvekkillerinin mirasçıları hakkında ihraç kararı verildiğini, kooperatifin edindiği arsaların müvekkillerinin katkıları ile edinildiğini, kooperatif üyeliğinden çıkarılma halinde ortağın katkıları ile edinilen aktifin, ihraç edilen ortağa isabet eden bölümünün iadesi gerektiğini, çıkma payı alacağı yönünden açılan davanın, erken açılması nedeniyle reddedildiğini, reddedilen davada yapılan inceleme sonucu, davacıların her birinin 16.08.2001 tarihinden itibaren işleyecek yasal faizi ile birlikte 2.500,00 TL çıkma payı alacağına hak kazandıklarının belirlendiğini ileri sürerek, her bir ortak için çıkma payı alacağının tahsilini talep ve dava etmiştir.
 

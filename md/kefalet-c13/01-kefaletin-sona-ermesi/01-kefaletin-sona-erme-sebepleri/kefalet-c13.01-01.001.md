@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 13. D. 2017/1750 E., 2022/3525 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/928290300)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesi'nce verilen … tarih ve E:…, K:
 
 … sayılı kararda; … Turizm İnş.
@@ -47,6 +49,8 @@ Davanın reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusu
 
 ## Danıştay 1. D. 2009/556 E., 2009/865 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18402200)
+
 Bugüne kadar ki uygulamada; söz konusu uluslararası sözleşmeler taraf olan ve Türkiye Turing ve Otomobil Kurumunun kefalet ettiği AIT ve FIA üyesi ülkelerin otomobil kulüplerince düzenlenen CPD karneleri kabul edilerek, söz konusu belgenin ibraz edilmemesi halinde ise herhangi bir kefalet sistemine dahil olmaksızın taşıt giriş çıkış formu düzenlenerek taşıt girişine izin verilmiş ve takibat işlemleri bu belge üzerinden yerine getirilmiş ise de, ülkemiz ile sınır komşularımız arasında kara sınır kapılarından yapılan giriş ve çıkış işlemlerindeki bürokrasinin ve kırtasiyeciliğin azaltılması, giriş ve çıkışların güvenli, hızlı ve kolay bir şekilde gerçekleştirilmesi amacıyla 24.03.2006 tarih ve 26118 sayılı Resmi Gazetede yayımlanan 2006/11 sayılı Başbakanlık Genelgesine istinaden 01.06.2006 tarihi itibariyle taşıt giriş çıkış formu uygulanmasına son verilmesi üzerine, özel taşıtlar 1 Nolu, ticari taşıtlar ise 2 Nolu Taşıt Takip Programına kaydelilmek suretiyle giriş, çıkış ve takip işlemleri yerine getirilmektedir.
 
 Diğer taraftan, Türkiye'ye belirli bir süredeki görevi yerine getirmek veya öğrenimde bulunmak için gelenler ile Türkiye'de geçici olarak oturan iznini haiz emekli yabancılar (çift uypruklu Türk vatandaşları ile Türk vatandaşlığından çıkanlar hariç) tarafından geçici ithalat rejimi kapsamında ithalat vergilerinden tam muafiyet uygulanmak suretiyle yurda getirilen özel kullanıma mahsus kara taşıtları, Türkiye Turing ve Otomobil Kurumu tarafından düzenlenen teminat hükmünde ulusal bir belge olan yabancı taşıtlar geçici giriş karnesi ile ithal edilmekte ve takibat işlemleri anılan Kurum nezdinde yapılarak taşıtın yurtdışı edilmesi veya yurtdışı edilme hükmünde gümrük idaresine teslim edilmesi halinde, kefaleti sona ermekte olup, aksi takdirde taşıta isabet eden gümrük vergi ve resimleri kurumdan tahsil edilmektedir.
@@ -65,6 +69,8 @@ Davacılar vekilinin temyiz itirazlarının kabulü ile direnme kararının Öze
 
 ## Yargıtay HGK 2022/1261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834177100)
+
 Davacı vekili; müvekkili ile dava dışı ... Akaryakıt ve Kimya San. ve Tic.
 
 …
@@ -78,6 +84,8 @@ Protokol üzerinde yapılan bir kısım değişiklikleri içeren Zeyilname-2’n
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/1145 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713218600)
 
 Davacı vekili; davalı ...’ın kiracı, davalı ... ise müteselsil kefil olduğunu, davalıların takip talepnamesinde belirtilen kira paralarını ödemediğini, bu nedenle davalılar hakkında Ankara 1. İcra Müdürlüğünün 2011/1678 sayılı dosyası ile icra takibi yaptıklarını, davalıların takibe itiraz ettiğini ve takibin durduğunu belirterek itirazın kaldırılması, %40 icra tazminatı ve kiralananın tahliyesine karar verilmesini istemiştir.
 
@@ -93,6 +101,8 @@ Bu açıklamalar ışığında somut olaya dönüldüğünde; kira sözleşmesin
 
 ## Yargıtay HGK 2006/300 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76789900)
+
 Dava, itirazın kaldırılması ve tahliye istemine ilişkindir.
 
 …
@@ -104,6 +114,8 @@ Yukarıda ayrıntıları belirtildiği üzere, davaya konu kira sözleşmesinin 
 Davalılar vekilinin Ö..Ç..yönünden temyiz itirazlarının kabulü ile, direnme kararının yukarıda ve Özel Daire bozma kararında gösterilen nedenlerden dolayı H.U.M.K.nun 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/5364 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205327000)
 
 Davacı vekili; davalı ...'nın 1416 sayılı Ecnebi Memleketlere Gönderilecek Talebe Hakkında Kanun (1416 sayılı Kanun) kapsamında ... Üniversitesi adına ABD'de öğrenim görmeye hak kazanması üzerine, .... ..... Noterliğinin 14.01.2008 tarihli taahhütnamesi karşılığında yurt dışına gönderildiğini, diğer davalılar ........ ve ..... 'in taahhütnamede kefil olduklarını, davalı ...'nın taahhütname hükümlerine aykırı hareket etmesi sonucu öğrencilikle ilişiğinin kesilmesi nedeniyle yapılan ödemelerin iadesinin davalılardan talep edildiğini, talep yazısına karşı davalı ...'nın iptal istemiyle Ankara 11.
 
@@ -122,6 +134,8 @@ Hal böyle olunca, Bölge Adliye Mahkemesince; kefilllerin sorumluluğu yönünd
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanununun 371. maddesi uyarınca davalılar yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/4553 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174990500)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalı şirkette %50 hissedar olmasına karşılık ekonomik koşullar sebebiyle davacıya ait dava dışı şirketin iş hacminin ve kredibilitesinin arttırılması ve davalı şirket ile grup şirket olmadığının gösterilmesi için hissesini nama yazılı pay senedi çıkarılmasına rağmen noterde Senede Bağlanmamış Anonim Şirket Pay Devri Sözleşmesi ile ve aynı tarihli Hisse Devrinden Sonraki İlişkiyi Düzenlemeye Dair Sözleşme uyarınca davalı ...’ya devrettiğini, davacının ekonomik dalgalanmanın geçmesinden sonra paylarını geri alacağını, nama yazılı hisse senetlerinin halen kendisinde olduğunu, hisse devrine karşılık davalı tarafından herhangi bir bedel ödenmediğini, davalıdan talep edilmesine rağmen hisselerin devredilmediğini ve kâr payının ödenmediğini ileri sürerek hisselerin davacıya iadesine ve geçmişe yönelik kâr payı alacağının tahsiline, mümkün olmadığı takdirde devredilen hisselerin gerçek değerinin ve sözleşmede kararlaştırılan cezai şart alacağının tahsiline karar verilmesini talep etmiştir.
 
@@ -143,6 +157,8 @@ takdirde kendisine devredilen hisse karşılığı beş milyon TL’yi davacıya
 VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalılar vekilinin temyiz dilekçesinin REDDİNE, (2) numaralı bentte açıklanan nedenlerle davacı vekilinin hisse iadesine yönelik temyiz itirazlarının REDDİNE, (3) numaralı bentte açıklanan nedenlerle davacı vekilinin kâr payına ilişkin temyiz itirazlarının kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 11. HD 2023/6353 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980895800)
 
 Davacı vekili dava dilekçesinde; davalının bankadan kredi çeken dava dışı üçüncü kişinin kefil olması nedeni ile ödenmeyen krediden dolayı başlatılan icra takibine davalının itiraz ettiğini, yapılan itirazın iptali ile davalının %40 dan az olmamak üzere icra inkâr tazminatına mahkum edilmesini talep etmiştir.
 
@@ -168,6 +184,8 @@ Davalı ve davacı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 11. HD 2022/6885 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840069000)
+
 Davacı vekili, Tarımsal Amaçlı Kooperatiflere Kullandırılacak Kredilere İlişkin Yönetmelik kapsamında Tarım ve Köy İşleri Bakanlığı bütçesine konulan ödenekten karşılanan ''Ortakların Mülkiyetinde Uygulanmak Üzere S.S Batman-Beşiri-İnpınar Tarımsal Kalkınma Kooperatifi 300 Başlık Damızlık Sığır Yetiştiriciliği (50 Aile X 6 Baş/Aile) Projesi''nden yararlanan davalı ... ile müvekkili banka arasında 04/09/2006 tarihinde, ''Ortaklar Mülkiyetinde Proje Uygulayan Kooperatiflerin Ortaklardan Alınan Taahhütname ve Borçlanma Sözleşmesidir'' başlıklı ortaklar sözleşmesi imzalandığını, sözleşmede davalı ...'un asıl borçlu, diğer davalıların ise müşterek ve müteselsil kefil olduklarını, sözleşmenin 16. maddesine göre kullanılan kredinin belli vadelerde geri ödenmesi gerektiğini, ancak davalıların sözleşme uyarınca üstlendikleri edimleri yerine getirmediğini ileri sürerek, 72.875,10 TL’nin (33.182,06 TL asıl alacak; 39,693,04 TL işlemiş faiz) dava tarihinden itibaren asıl alacağa işleyecek yasal faiziyle birlikte davalılardan tahsiline karar verilmesini istemiştir.
 
 Davalılar vekili, davacı ile davalılar arasında imzalanan bir sözleşme ve taahhütname olmadığı gibi davacının sunduğu sözleşmede de imza bulunmadığını, davalıların davacıdan böyle bir kredi kullanmadığını, sözleşmedeki kefilliğin de yasada aranan şartlara uygun olmadığını, alacağın zamanaşımına uğradığını, faiz talebinin de fahiş olduğunu, Bakanlık tarafından Proje kapsamında teslim edilen hayvanlarda brucella hastalığı çıktığını, köyün karantinaya alındığını, Bakanlık tarafından hastalıklı hayvanların teslim edilmesi sebebiyle davalıların zarara uğradığını, ortaklar sözleşmesi imzalandığında öngörülemeyen bu durum nedeniyle davalılardan ifanın istenilmesinin dürüstlük kuralına aykırı olduğunu, sözleşme şartlarının davalılar aleyhine değiştiğini ve sözleşmenin geçersiz hale geldiğini savunarak, davanın reddini istemiştir.
@@ -188,6 +206,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 11. HD 2022/4265 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790341700)
+
 Davalı vekili, icra takibine konu 65 adet bono altında davalının imzasının bulunmadığını, davalının 06/10/1997 tarihli kefaletnameye istinaden 100.000 USD kefaletnameden dolayı sorumlu tutulduğunu ancak kefaletnamenin zaman aşımına uğradığını ve geçersiz olduğunu, kefaletnamede müvekkili davalının kendi el yazısı bulunmadığını savunarak davanın reddini istemiştir.
 
 İlk derece mahkemesince, davacı ile dava dışı ...arasında 02/03/2011 tarihinde bayilik sözleşmesi imzalandığı, davalının ise dava dışı ... lehine vermiş olduğu 16/10/1997 tarihli kefaletnameden dolayı borçtan kefalet limiti dahilinde sorumlu olduğu, kefaletnamenin TBK'nun 598/3. maddesi ile getirilen düzenleme ile davalının süresiz kefaletinin yasanın yürürlüğe girdiği 01/07/2012 yılından itibaren 10 yıl geçmekle hükümsüz kalacağı dava tarihi itibariyle davalının kefaletinin halen devam ettiği, bilirkişi raporu ile tespit edildiği üzere dava dışı asıl borçlu ...'in davacıya dava tarihi olan 04/02/2015 tarihi itibariyle 485.146,48 TL borcunun bulunduğu, icra takip tarihi olan 29/09/2014 tarihi itibariyle 568.431,79 TL borcunun bulunduğu, davalının imzalamış olduğu 16/10/1997 tarihli kefalet nedeniyle bu borçtan kefalet limiti dahilinde sorumlu olduğu anlaşıldığından açılan davanın kısmen kabulü ile davalının İstanbul 27.
@@ -201,6 +221,8 @@ Kefalet süresi, en erken kefaletin sona ermesinden bir yıl önce yapılmak kay
 SONUÇ: Yukarda açıklanan nedenlerle, taraf vekillerinin temyiz istemlerinin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2022/2677 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773976000)
 
 Davacı vekili, davalılara kullandırılan kredinin, keşide olunan kat ihtarına rağmen ödenmemesi üzerine tahsili için başlatılan ilamsız icra takibine haksız olarak itiraz edildiğini ileri sürerek itirazın iptali ile takibin devamına, %40 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2023/796 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896724600)
+
 İLK DERECE MAHKEMESİ KARARI Dava, 2004 sayılı İİK'nun 285 vd. maddesine dayalı konkordato talebine ilişkindir.
 
 …
@@ -41,12 +43,16 @@ rayiç özvarlığının (-) 8.770.166,30 TL'dir olduğu, diğer bir anlatımla,
 
 ## İstanbul BAM 13. HD 2023/518 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877426200)
+
 TBK'nın 597/1 maddesinde düzenlenen "Borcu tamamen veya kısmen ödeyen kefil, durumu borçluya bildirmek zorundadır." hükmü, yapılan ödemeyi bilmeden iyiniyetle alacaklıya ödeme yapan asıl borçlunun korunması için düzenlenmiş olup, kefilin alacaklıya yaptığı ödemeyi asıl borçluya bildirmemesinin yaptırımı maddenin 2 fıkrasında belirtilen kefilin rucü hakkının kaybedilmesine ilişkindir.Somut olayda davacı kefilin dava dışı alacaklıya yaptığı ödemeyi davalı asıl borçluya bildirmemesi nedeniyle asıl borçlunun alacaklıya mükerrer ödeme yaptığı iddia ve ispat edilmediğinden ve bu yönde bir bilgi ve belge de bulunmadığından kefilin rucü hakkının düşmesinden bahsedilemeyecektir.
 Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp, değerlendirilmesinde usul ve yasaya aykırı bir yön bulunmamasına göre, ilk derece mahkemesince gerekçesi yazılmak suretiyle hüküm kurulduğu da gözetildiğinde; mahkemenin kabul ve gerekçesine göre davalı vekilinin mahkemenin kabulüne yönelik tüm istinaf sebepleri yerinde görülmemiştir.Sonuç itibariyle, davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b1 maddesi gereğince esastan reddine karar verilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.
 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2021/2246 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/728768200)
 
 Davalı vekili cevap dilekçesinde özetle; davalı ... tarafından Kocaeli 4. İcra Müdürlüğü'nün 2011/5100 Esas sayılı icra dosyasından Güröz Teknik ve Sosyal Hizmetler San.
 

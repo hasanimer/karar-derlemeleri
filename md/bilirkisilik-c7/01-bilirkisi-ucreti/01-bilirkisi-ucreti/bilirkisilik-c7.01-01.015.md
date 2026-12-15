@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2022/954 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/803204100)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacı kooperatifin 1.700,00 TL aidat alacağı bulunduğu, kooperatifin ancak yasal faizin iki katını geçmemek üzere temerrüt faizi talep edebileceği gerekçesiyle davanın kısmen kabulü ile takibin davalının 1.700,00 TL aidat alacağı ve 51,35 Tl gecikme tazminatı olmak üzere toplam 1.751,35 TL alacak yönünden takibe itirazının iptali ile bu miktar yönünden takibin devamına, fazla talebin reddine, alacağın bilirkişi incelemesi ile belirlenmesi nedeniyle davacının icra tazminatı talebinin ise reddine karar verilmiştir.
 
 …
@@ -39,6 +41,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istin
 
 ## İstanbul BAM 45. HD 2022/531 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782883000)
+
 Dava, tacirler arası hizmet sözleşmesinden kaynaklanan alacağın tahsili istemiyle başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -52,6 +56,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 
 ## İstanbul BAM 15. HD 2022/248 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/732029600)
+
 HMK'nın "Harç ve Avans Ödemesi" başlıklı 120. maddesinin birinci fıkrasında; harç ve avansların Bakanlıkça saptanacağı, dava açılırken mahkeme veznesine yatırılacağı, avansın yeterli olmadığının anlaşılması durumunda, davacıya iki haftalık kesin süre verileceği düzenlenmiştir. Adalet Bakanlığı tarafından, HMK'nın 120. maddesi gereğince hazırlanan Gider Avansı Tarifesi ile buna ilişkin tebliğ, 30/09/2011 tarih ve 28070 sayılı Resmi Gazete'de yayınlamıştır. 01/10/2011 tarihinden itibaren yürürlüğe giren tarifenin 3. maddesinde, gider avansının, her türlü tebligat ve posta ücretleri, keşif giderleri, bilirkişi ve tanık ücretleri gibi giderleri kapsadığı belirtilmiş; 4. maddesinde, taraf sayısı, tanık sayısı, başvurulan deliller (keşif gideri, bilirkişi ücreti vs.) gözetilerek belirlenen tahmini yargılama giderinin, gider avansı olarak önceden yatırılması amaçlanmıştır.
 "Delil ikamesi için avans" başlıklı HMK'nın 324. maddesinin birinci fıkrasında; taraflardan her birinin ikamesini talep ettiği delil için mahkemece belirlenen avansı, verilen kesin sürede yatırmak zorunda olduğu; ikinci fıkrasında ise, tarafların bu yükümlülüğü yerine getirmemesinin hukuki sonucu olarak, delil ikamesinden vazgeçmiş sayılacağı belirtilmiş olup, Hukuk Muhakemeleri Kanunu Yönetmeliğinin 45/4. maddesi de aynı doğrultuda hükümler içermektedir. Somut olayda, 14/06/2021 tarihli 2 nolu duruşmada mahkemece; " davacı vekiline bilirkişi ücreti olan toplam 6.000,00 TL gider avansını yatırmak üzere 1 aylık süre verilmesine, aksi takdirde dosya kapsamına göre karar verileceğinin ihtarına" dair kurulan ara karar, 6100 sayılı HMK'nın 324. maddesinde yazılı olan delil avansı niteliğinde olup, istenen avansın gider avansı olarak adlandırılması onun delil avansı olduğu gerçeğini değiştirmez. HMK'nın 324/2 maddesi "Taraflardan birisi avans yükümlülüğünü yerine getirmezse, diğer taraf bu avansı yatırabilir.
 
@@ -62,6 +68,8 @@ Aksi hâlde talep olunan delilin ikamesinden vazgeçilmiş sayılır" hükmü uy
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun KABULÜNE, 2-Bakırköy 1. Asliye Ticaret Mahkemesi'nin 18/10/2021 tarih, 2020/861 Esas, 2021/988 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2021/1904 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694732400)
 
 İLK DERECE MAHKEMESİ KARARI: İstanbul 15.
 
@@ -77,6 +85,8 @@ Delil avansının verilen kesin sürede yatırılmaması halinde, mahkemece ilgi
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf talebinin KABULÜNE, 2-İstanbul 15.Asliye Ticaret Mahkemesi'nin 11/12/2018 tarih, 2015/1083 esas, 2018/1297 karar sayılı kararının KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2021/1697 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711500700)
 
 Davalı vekili cevap dilekçesinde özetle; davalı şirket ile davalı şirket arasında personel temininde bulunulması hususunda sözleşme akdedildiğini, davacı şirketçe yatırılan personel sigorta primlerinin fazla tutarda davalıya fatura edildiğini, bazı işçilerin sigorta primleri yatırılmadığı halde veya görünmeyen günlerin örneğin raporlu oldukları dönemlere ilişkin primlerin de davalıdan istendiğini, Sosyal Hizmetler Sözleşmesinin 3.
 
@@ -115,6 +125,8 @@ Antalya 4. Asliye Ticaret Mahkemesi'nin ... Esas - ... Karar sayılı, 19/11/202
 
 ## İstanbul BAM 17. HD 2021/1136 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/690580400)
+
 Dava; acentelik hizmeti kapsamında bakiye grup konaklama bedelinin tahsili istemine ilişkindir.
 
 …
@@ -126,6 +138,8 @@ Kararın istinaf incelemesi neticesinde, Dairemiz kararı ile kaldırılması so
 Her ne kadar görevsiz mahkemede alınan bilirkişi raporunun hükme esas alınmasının ara karar sonucunda isabetli olmadığı iddia edilmiş ise de, mahkeme ara kararı doğrultusunda yeniden bilirkişi incelemesini talep etmeyen davacı tarafa bilirkişi ücretinin karşılanmasına dair edimin yüklenilmesi ve davalı tarafça 6100 sayılı HMK'nın 324.maddesi gereğince delil ikamesi için yani somut davada bilirkişi ücreti için masrafın karşılanması suretiyle itirazları doğrultusunda yeniden bilirkişi raporu alınmasının mahkemeden istenmeyerek buna dair bir istemde bulunmaması nedeniyle bilirkişi raporuna ilişkin iddialarının yerinde olmadığı kanaatine varılmıştır. Çünkü, yazılı yargılama usulüne tabi olan iş bu davada, HMK ve TMK hükümleri gereğince, ispat külfeti iddia da bulunan tarafa aittir. Bu durumda görevsiz mahkemede alınan bilirkişi raporuna karşı itiraz eden davalı tarafça masrafın karşılanması mümkün iken bu gereğin yerine getirilmeksizin mahkeme tarafından dosya kapsamına göre verilen karara yönelik istinaf nedenleri isabetli görülmemiştir.
 
 ## İstanbul BAM 17. HD 2021/1063 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686944000)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, yargılama sonucu alınan bilirkişi raporunda davacının talep edebileceği tazminat miktarının uzmanlık alanının dışında olduğunu belirttiği, uyuşmazlığın çözümü için yeni bilirkişi heyeti oluşturulması yönünde ara karar kurulduğu, verilen kesin süreye rağmen davacı tarafça bilirkişi ücretinin yatırılmadığı, mevcut dosya kapsamına göre davacının talebi hakkında bilirkişi incelemesi yapılmaksızın bir kanaate ulaşılabilmesi mümkün olmadığından ispatlanamayan davanın reddine karar verilmiştir.
 
@@ -142,6 +156,8 @@ Delil avansına yönelik ara kararında mahkemece, hangi delil için ne miktarda
 
 ## İstanbul BAM 8. HD 2021/1057 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669991200)
+
 Kusur ve hasar bedeli ve değer kaybı zararının ne olduğunun tespiti, uzmanlık gerektirdiğinden bilirkişi incelemesi de kural olarak gereklidir. Mahkemece bu gereklilik görülerek 18/04/2018 tarihli ilk celsede, "uyuşmazlık teknik çözümü gerektirdiğinden dava konusu olayla ilgili kusur tespiti, hasar bedeli ve tazminat miktarının belirlenmesi için davacı aracının modeli, markası, kaza tarihindeki yaşı, kilometresi gibi hususlar gözönünde bulundurularak kaza tarihi itibariyle serbest piyasadaki 2. el piyasa rayiç değeri (hasarsız haliyle) ile aracın hasarı onarıldıktan sonraki haline göre serbest piyasadaki 2. el piyasa değeri arasındaki fark (aradaki farkın değer kaybı olarak kabul edilmesi) hususlarında ayrıntılı, gerekçeli, denetime elverişli rapor için dosyanın bilirkişiye verilmesine, bilirkişi için 800 TL ücretin davacı vekili tarafından 2 haftalık sürede yatırılmasına, kesin sürede yatırmazsa bilirkişi delilinden vazgeçmiş kabul edileceği açıklanmış ve bu konuda gerekli ihtaratın yapıldığı bildirilmiş ise de, aynı günlü oturumda belirlenen 10, 11, 12, 13 nolu ara kararlarının yerine getirilmesinden sonra, dosyanın bilirkişiye tevdiine karar verilmiştir.
 6100 sayılı HMK'nın 94.maddesi uyarınca, kesin süreye ilişkin ara kararlarının hiçbir duraksamaya yer vermeyecek şekilde açık olması, taraflara yüklenen yükümlülüklerin, yapılması gereken işlemlerin neler olduğunun ve her bir iş için yatırılacak ücretin hiçbir şüpheye yer vermeyecek şekilde açıklanması gerekir. Ayrıca, verilecek sürenin amaca uygun, yeterli ve elverişli olması; davaların uzamasını ve uzatılmak istenmesini engellemek amacıyla getirilen kesin süre kuralının amacına uygun olarak kullanılması ve davanın reddi için bir araç sayılmaması gerekir. (Yargıtay 17.Hukuk Dairesinin 31/05/2017 gün 2016/13614 E.-2017/6158 karar sayılı emsal içtihadı) Dosya kapsamından, davacının, davacısı aynı olan bir dosyaları daha bulunduğu için bilirkişi ücretinin sehven 24/05/018 tarihinde İstanbul 15.Asliye Ticaret Mahkemesinin 2017/973 esas sayılı dosyasına yapıldığı, bilirkişi ücretinin sehven başka bir dosyaya yatırılması nedeniyle kesin süreye uyulmadığı anlaşılmaktadır.
 
@@ -150,6 +166,8 @@ Kaldı ki, kesin mehilli ara kararında, kesin mehilin ne zaman başlayacağı k
 HÜKÜM: Gerekçe uyarınca; 1-Davacı vekilinin istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, İstanbul 8. Asliye Ticaret Mahkemesinin 22/10/2018 tarih ve 2017/973 E., 2018/969 K. sayılı kararının HMK.m.353/1-a/6 hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2021/923 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/683377900)
 
 Taraf vekillerinin, celse arasında sundukları beyanlar doğrultusunda davalı defterleri üzerinde inceleme yapılmasına karar verilmesini talep ettikleri görülmekle; -Davalı şirketin ticari defter ve belgeleri üzerinde incelemenin mahkememiz kaleminde 12/09/2014 günü saat 10:00'da inceleme yapılmasına, her iki tarafın belirlenen inceleme gün ve saatinde ticari defter ve belgelerini hazır etmesi hususunda verilen sürenin kesin olduğu aksi halde ibrazdan kaçınmış sayılacakları hususunda uyarılmalarına, karar verildiği, ara kararının 23/07/2014 tarihinde davacı vekiline tebliğ edildiği, inceleme gününde davalı vekilinin hazır olduğu, inceleme gününden önce davalı defterlerinin mahallinde incelenmesi için dilekçe sunduğu, Davalı vekilinin hazır olduğu 26/01/2016 tarihli oturumda; -Davalı vekilinin zapta geçen beyanı da dikkate alınarak davalının 2009-2010-2011-2012-2013 yıllarına ait ticari defter ve kayıtları ile dosya üzerinde yeni bir malimüşavir bilirkişisi vasıtası ile bilirkişi incelemesi yaptırılmasına. -İncelemenin 25/03/2016 günü saat 09:30 itibarı ile MAHKEMEMİZ DURUŞMA SALONUNDA yapılmasına, davalı vekilinin önceki talepleri de dikkate alınarak bilirkişiye HMK 218/278 maddeleri
 uyarınca yerinde inceleme yetkisi verilmesine davacı vekiline inceleme günü mahkeme duruşma salonunda hazır olması gerektiği ve bilirkişi ile birlikte incelemenin yapılacak yere birlikte gidilmesi gerektiği hususu anlatıldı. -Davalı şirkete muhtıra gönderilerek inceleme gün ve saatinde incelemeye esas alınacak yıllara ait ticari defter ve kayıtlarını öncelikle mahkeme kaleminde hazır bulundurmaları, fiziki imkansızlık ve talep halinde ise şirket merkezinde hazır bulundurulmalarının belirtilmesine, ticari defter ve kayıtları ibraz etmedikleri takdirde defter ibrazından kaçınmış sayılacakları karşı tarafın delillerini kabul etmiş sayılacakları ve haklarında TTK 83, 84, 85 ve HMK 219-222 maddelerinin uygulanacağı hususunun muhtıraya yazılmasına, -Bilirkişi ücret tarifesinin 7. maddesi uyarınca tayin ve taktir edilen 700.00-TL bilirkişi ücretinin 6100 sayılı HMK'nın 120/2 maddesi uyarınca 2 haftalık kesin süre içerisinde mahkememiz veznesine yatırılması için davalı tarafa HMK 324.

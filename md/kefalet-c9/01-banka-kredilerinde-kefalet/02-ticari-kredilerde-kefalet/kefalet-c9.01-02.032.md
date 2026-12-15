@@ -43,6 +43,8 @@ Davacı vekilinin istinaf başvuru sebeplerinin HMK'nın 353/1-b-1. maddesi gere
 
 ## İstanbul BAM 14. HD 2021/1126 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686015900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Benimsenen bilirkişi raporunda da açıklandığı gibi senedin teminat senedi olduğuna ilişkin itirazın yazılı delil ile kanıtlanması gerekmektedir. Davalı bu savunmasını doğrular nitelikte ileri sürdüğü deliller olarak kredi sözleşmesini ihtarnameyi mahkememize ileri sürmüş ise de bunun yazılı delil kapsamında kabul edilmesinin mümkün olmadığı zira söz konusu senette 760.000 TL 'nin nakten borç olarak verildiği belirtilmiştir.
 
 …
@@ -61,6 +63,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. mad
 
 ## İstanbul BAM 12. HD 2021/1061 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670800200)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; davalının dava dışı asıl borçlunun 07.01.2011 tarihli kredide müteselsil kefil olduğu, 3 adet kredi kartına ilişkin sözleşmelerde kefilliğinin bulunmadığı, 07.01.2011 tarihli sözleşmeden dolayı asıl borçlunun ödenmemiş bir borcu bulunmadığı, davalının imzasının bulunmadığı sözleşmelerden kaynaklanan alacak talebinin yerinde olmadığı gerekçesi ile davanın reddine karar verilmiştir.
 
 …
@@ -71,6 +75,8 @@ Taraflar arasında imzalanan 90 maddelik Genel Kredi Sözleşmesinin A-2-5- B-1-
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2021/979 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685219400)
 
 İİK 45. maddesine göre, alacağın tahsilinde öncelikle rehne başvurulması zorunluluğu asıl borçlu için geçerlidir. Ne var ki mevduat rehninin niteliği itibarıyla teslime bağlı taşınır rehni olmasına göre yukarıda açıklandığı üzeri TBK 586/2 maddesi kapsamında, mevduat rehniyle karşılanan alacak yönünden müteselsil kefile başvurulamaz, alacaklı ancak rehni aşan tutar için müteselsil kefile müracaat edebilecektir. İstanbul ... İcra Dairesinin ... esasa sayılı dosyasında, davalı banka tarafından genel kredi sözleşmesi kapsamında Euro Taşıt Kredisinden kaynaklanan 759.308,75 Tl asıl, yıllık % 48 oranından işlemiş faiz ve fer'ileriyle birlikte 963.413,88 TL ve USD kredi hesaplarından dolayı 124.275,00 TL asıl ve yıllık % 22 oranı üzerinden işlemiş faiz ve gider vergisinden oluşan 136.794,68 TL ki toplam 1.100.208,56 TL alacağın tahsili için müteselsil kefil davacı ve dava dışı diğer müteselsil kefil ve asıl borçlu şirkete karşı 03/07/2013 tarihinde ilamsız icra takibi yapılmış, öncesinde 26/06/2013 tarihinde mahkemeye müraccatla 883.583,75 TL alacak için 02/07/2013 tarihli ihtiyati haciz kararı alınmıştır.
 07/05/2013 tarihli Mevduat Rehin Sözleşmesine göre, rehnedilen tutar ise 975.000 TL ve 279.000 USD 'dir. İhtiyati haciz tarihi itibarıyla banka alacağının mevduat rehin sözleşmesiyle karşılanan kısmı için müteselsil kefil olan davacı hakkında ihtiyati haciz isteminde bulunulamayacak olup, yine aynı şekilde icra takibi de yapılamayacaktır. Davacının iddiası, mevduat rehni ihtiyati haciz talep tarihi itibarıyla borcu karşıladığı halde rehne başvurulmadan doğrudan icra takibine geçilmesi nedeniyle fazladan işlemiş faiz ve icra masraflarının eklenmek suretiyle haksız ve fazla tahsilat yapıldığına yönelik olup, davaya esas icra takibi de, davalı banka tarafından, davacı ile birlikte dava dışı asıl borçlu ve müteselsil kefillere karşı genel kredi sözleşmesinden kaynaklanan alacağını tahsili için İstanbul ... İcra Dairesinin ... esas sayılı dosyasına konu borç nedeniyle mevduat rehin sözleşmesinden fazladan yapıldığı iddia edilen tahsilatın iadesi amacıyla yapılmıştır.
@@ -87,6 +93,8 @@ KARAR:Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 14. HD 2021/943 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670690000)
+
 HMK'nın 17.maddesinin ikinci cümlesine göre, “taraflarca aksi kararlaştırılmadıkça dava sadece sözleşmeyle belirlenen bu mahkemelerde açılır”. Bu hükme göre, yetki sözleşmesi (veya yetki şartı) yapan taraflar, aksine bir düzenleme yapmamışlarsa, dava sadece yetki sözleşmesinde kararlaştırılmış olan mahkemede açılabilir. Bu şekilde yapılmış olan, yetki sözleşmesinin münhasır yetkili olacağı madde gerekçesinde de açıkça belirtilmiştir. Görüldüğü üzere, taraflar, salt bir münhasır yetki sözleşmesiyle, kanunun öngörmüş olduğu genel ve özel yetkili mahkemelerin yetkisini kaldırmış olmaktadırlar. Taraflar, bu sonucun ortaya çıkmasını istemiyorsa, yani genel ve özel yetkili mahkemelerin yetkisinin devam etmesini istiyorlarsa yetki sözleşmesinde bunu ayrıca belirtmek zorundadırlar. Buna göre, münhasır yetki sözleşmesinden kasıt, tarafların yetki sözleşmesi ile kararlaştırılan mahkemeden başka bir mahkemede dava açılamaması üzerinde anlaşmalarıdır. Sözleşme serbestisi ilkesi gereğince kararlaştırılan yetkili yer mahkemesi tacir olan taraflar için bağlayıcı ve geçerlidir.
 Müteselsil kefil sıfatıyla sözleşmeyi imzalamış bulunan kefiller açısından da tacir olup olmadıklarına bakılmaksızın yetki şartı geçerlidir. Somut uyuşmazlıkta, banka şubesinin adres itibariyle Şişli İlçesinde olduğu, bu ilçenin İstanbul Adliyesinin yargı çevresinde olduğu, banka genel müdürlüğünün ise yine adres itibariyle Şişli İlçesi'nde bulunduğu anlaşılmakla talebe konu ihtiyati haciz kararı İstanbul Anadolu 8.ATM tarafından verilmiştir. Her ne kadar itiraz eden itiraz dilekçesinde ... Ticaret A.Ş.'nin merkez adresinin Fatih İstanbul olduğuna ilişkin beyanda bulunsa da uyuşmazlığa esas kredi sözleşmelerinin incelenmesinde ... A.Ş.'nin adresinin sözleşmede yer aldığı şekliyle Antalya'da bulunduğu görülmektedir. Ancak İTO kaydını incelenmesinde 25.09.2018 tarihinde adresin ... Mh. ... İş Hanı Ap.n.... Fatih adresine taşındığı anlaşılmakla, ihtiyati haciz talep tarihinden önce bu şekilde bir adres değişikliği yapılmıştır. Müteselsil kefillerden ...'in bahsi geçen sözleşmelerde geçen adresinin ... İstanbul olarak belirtildiği görülmektedir.
 
@@ -99,6 +107,8 @@ KARAR: Gerekçesi yukarıda açıklanan nedenlerle; 1-İhtiyati haciz talep eden
 
 ## İstanbul BAM 14. HD 2021/788 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668755200)
+
 Aksi takdirde yetki itirazı dikkate alınmaz" hükmü yer almaktadır. Bir davada, birden fazla genel ve özel yetkili mahkeme varsa, davacı bu mahkemelerden birinde dava açmak hususunda bir seçimlik hakka sahiptir. Davacı, davasını bu genel ve özel yetkili mahkemelerden hiçbirinde açmaz ve yetkisiz bir mahkemede açarsa, o zaman seçme hakkı davalılara geçer. Bu hüküm, icra dairesinin yetkisi açısından da geçerlidir. Davaya esas İstanbul Anadolu ... İcra Dairesinin ... E sayılı dosyasında alacaklının ... Bankası, borçluların ... ve ... oldukları, ticari krediden kaynaklı olarak 385.362,54 TL alacağın, business karttan kaynaklı olarak 212.068,97 TL alacağın talep edildiği, borç sebebi olarak kredi sözleşmesi, ihtarname ve hesap özetinin gösterildiği, borçlular vekilinin icra dosyasına olan itirazında, her iki borçlunun yerleşim yerinin bulunduğu yer itibariyle takipte Gebze İcra Dairelerinin yetkili olduğu gerekçesiyle, icra dairesinin yetkisine itirazda bulunduğu ve alacaklı görünene herhangi bir borçlarının olmadığını ileri sürerek borca da itiraz edildiği anlaşılmaktadır.
 Davalı borçlu vekili, icra dairesinin yetkisine itiraz ederken, yetkili icra dairesinin müvekkillerinin yerleşim yeri olan Gebze icra dairesi olduğunu belirtmiştir. Oysa, yukarıda açıklandığı üzere, kredi sözleşmesindeki yetki şartı, borçlu kefiller yönünden de geçerlidir. HMK'nın 17.maddesinin 1.fıkrasının son cümlesi uyarınca, taraflarca aksi kararlaştırılmadıkça, dava (takip) sadece sözleşmede kararlaştırılan yerde açılır. Yani, yetki sözleşmesinde aksi kararlaştırılmamışma, kanunen yetkili diğer mahkeme ve icra dairelerinin yetkisini kaldırır. Somut olayda da aksine anlaşma bulunmadığından, icra takibi bakımından yetkili icra dairesi İstanbul icra daireleridir. Davacı taraf, icra takibini doğru icra dairesinde açmamakla birlikte, davalı taraf yetki itirazında, yetkili icra dairesini doğru göstermediğinden, geçerli bir yetki itirazının bulunduğundan bahsedilemez. Bu nedenle davalı borçlular vekilinin icra dairesinin yetkisine yönelik geçerli bir itirazın bulunduğundan söz edilemeyeceğinden, ilk derece mahkemesince işin esasının incelenip karara bağlanması geekir.
 
@@ -107,6 +117,8 @@ Davalı borçlu vekili, icra dairesinin yetkisine itiraz ederken, yetkili icra d
 KARAR:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.a.4. maddesi uyarınca, işin esası incelenmeksizin, İlk Derece Mahkemesinin istinafa konu kararının KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2021/775 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670188300)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu ilk derece Mahkemesince dava hakkında, "Taraflar arasında akd edilen ve davacı ...'ın müteselsil kefil sıfatı ile imzası bulunan ... Bankası A.Ş.
 
@@ -123,6 +135,8 @@ KARAR:Yukarıda açıklanan nedenlerle: 1-Taraflar vekillerinin istinaf başvuru
 
 ## İzmir BAM 11. HD 2021/672 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660355900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : İzmir 5. Asliye Ticaret Mahkemesince esastan davanın açıldığı mahkemenin görevli olduğu gerekçesiyle verdiği görevsizlik kararı sonrasında İzmir 3.
 
 …
@@ -137,6 +151,8 @@ Asıl borçluya kat ihtarı tebliğ olunmakla TBK'nın 586. maddesinde düzenlen
 İhtiyati hacze itiraz eden davalı ..... vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 17. HD 2021/670 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/651164800)
 
 Davacı vekili istinaf başvuru dilekçesinde özetle; davalı ...'nun 17/01/2003 tarihinde genel kredi ve teminat sözleşmesi kapsamında kefil olduğunu, kefaletin 818 sayılı BK hükümlerine göre kurulduğunu, sıhhatinde sorun bulunmadığını, 818 sayılı BK'da kefaletin sona ermesine ilişkin hak düşürücü ya da zaman aşımı süresi ön görülmediğini dolayısıyla eski yasa döneminde işlemeye başlamış bir süre bulunmadığını beyanla kararın kaldırılmasını talep etmiştir.
 

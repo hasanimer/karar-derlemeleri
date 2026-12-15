@@ -22,12 +22,16 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 16. HD 2017/6475 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/369393200)
+
 Mahkemece çekişme konusu taşınmazın mera niteliğinde ve komşu mera parselinden açılma arazi olduğu kabul edilmek suretiyle hüküm kurulmuş ise de; yapılan araştırma, inceleme ve uygulama karar için yeterli bulunmamaktadır. Mahkemece taşınmaz başında yapılan keşifte davanın niteliği gereği menfaati bulunmayan komşu köylerden belirlenecek bilirkişilerin dinlenmesi gerekirken komşu köyden tek bilirkişi ve tutanak bilirkişilerinin dinlenilmesi ile yetinilmiş, dinlenen komşu köyden tek yerel bilirkişi de taşınmaz hakkında bilgisi olmadığını belirtmiştir. Ayrıca taşınmazın niteliğini ve sınırlarını belirleme maksadıyla hava fotoğraflarından yararlanılmamıştır. Dava konusu taşınmazın mera olduğu iddia edildiğine göre mahallinde yapılacak keşifte yöntemince mera araştırması yapılması gerekmektedir.
 Doğru sonuca ulaşılabilmesi için; taşınmaz başında yaşlı, tarafsız, yöreyi iyi bilen, komşu köylerde ikamet edip davada yararı bulunmayan şahıslar arasından seçilecek üç kişilik yerel bilirkişi ve aynı yöntemle belirlenecek taraf tanıkları, tüm tespit bilirkişileri, 3 kişilik ziraat mühendislerinden oluşan bilirkişi kurulu ve fen bilirkişi huzuruyla yeniden keşif yapılmalı, bilirkişi ve tanıklardan taşınmazın öncesinin ne olduğu, taşınmaz üzerinde zilyetliğin bulunup bulunmadığı, varsa hangi tarihte ve ne zaman başladığı, zilyetliğin sürdürülüş biçimi, kimden kime ve nasıl intikal ettiği, öncesinin kamu orta malı mer'a niteliği taşıyıp taşımadığı ve çevresinde kamu orta malı mera bulunup bulunmadığı etraflıca sorulup maddi olaylara dayalı olarak açıklattırılmalı, bilirkişi ve tanık sözleri komşu parsel tutanak ve dayanak kayıtlarıyla denetlenmeli, beyanlar arasında çelişki bulunduğu takdirde çelişkiler gerektiğinde yüzleştirme yapılmak suretiyle giderilmeli, 3 kişilik ziraat mühendislerinden oluşan bilirkişi kurulundan komşu parsellerle karşılaştırmalı biçimde taşınmazın toprak yapısı, eğimi, bitki deseni ve diğer yönlerden komşu mera parselinden nasıl ayrıldığı, mera ile arada
 doğal ya da yapay ayırt edici bir sınır bulunup bulunmadığı ve taşınmazın meradan açılan bir yer olup olmadığını açıklayıp, tarımsal niteliğini belirten, taşınmazın değişik yönlerden çekilmiş fotoğrafları ile desteklenmiş somut verilere dayalı ayrıntılı; fen bilirkişisinden keşfi ve uygulamayı izlemeye elverişli rapor alınmalı, fotoğraflar üzerinde çekişmeli taşınmaz işaretlettirilmeli, taşınmazın niteliğinin tespiti açısından taşınmaza komşu bulunan ve aynı şekilde davalı oldukları anlaşılan komşu parsellerin kesinleşme durumları da göz önünde bulundurulmalı, hava fotoğrafları jeodezi ve fotogrametri uzmanına tevdi edilerek taşınmazın geçmişteki niteliği, sınırları ve mera ile ayırıcı unsurlar bulunup bulunmadığı hususlarında dosya üzerinden rapor alınmalı, taşınmazın öncesinin mera olduğunun anlaşılması halinde meralar üzerinde sürdürülen zilyetliğin hukukça bir değer taşımayacağı düşünülmeli, bundan sonra tüm deliller birlikte değerlendirilerek sonucuna göre bir karar verilmelidir.
 Mahkemece, bu hususlar yerine getirilmeksizin eksik inceleme ile yazılı şekilde hüküm kurulması isabetsiz olup; davalılar ..., ... ve ...'ın temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulüyle hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz eden davalılara iadesine, …
 
 ## Yargıtay 9. HD 2016/12430 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/217396500)
 
 Yerel mahkemece, davanın kısmen kabulüne karar verilmiştir.
 
@@ -49,6 +53,8 @@ Temyiz olunan kararın, yukarıda yazılı sebepden dolayı BOZULMASINA …
 
 ## Yargıtay 21. HD 2016/3480 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/230379100)
+
 Davacı, Kurum müfettişince 01/01/2006-31/07/2006 dönemine yönelik yapılan asgari işçilik incelenmesi sonucu tahakkuk ve tebliğ edilen prim, işsizlik sigortası primi, idari para cezası ve gecikme zammına ilişkin Kurum işlemlerinin ve bu işlemler sonrasında Kurum alacaklarının icraen tahsiline yönelik ödeme emirlerinin iptaline karar verilmesini istemiştir.
 
 …
@@ -63,6 +69,8 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 3. HD 2016/2380 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/207525200)
+
 Davalı vekili cevap dilekçesinde , yapılan tahakkukukn mevzuata uygun olduğunu beyan ederek davanın reddine karar verilmesini istemiştir.
 
 …
@@ -74,6 +82,8 @@ Hal böyle olunca mahkemece, gerektiği takdirde dava konusu sayaç mahallinden 
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 22. HD 2015/29853 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113244000)
 
 Davalı E. B. vekili, zamanaşımı def'inde bulunmuş, davaya konu olayla ilgili somut ve kesin bir olgu bulunmadığını ve ispatlanmadığını, kendisinin hiç bir sorumluluğu bulunmadığını belirterek davanın reddini savunmuştur.
 
@@ -88,6 +98,8 @@ Dosya içeriğine göre; mahkemece yapılan inceleme ve araştırma hüküm kurm
 Sonuç: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/6876 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/201936400)
 
 Davacı vekili, ... Konut Yapı Kooperatifi'nin 1997 yılı içerisinde üyelik borçlarını yerine getirmeyerek ihraç edilen üyelerden dolayı kooperatife kalan konutların, 23.03.1997 tarihinde yapılan genel kurul toplantısı sonunda tahmin edilen bedeli belirlenerek 14 adet konutu ihale yöntemi ile satışa çıkardığını, müvekkilinin bu ihaleden dava konusu 11 ada, 9-A no'lu konutu satın aldığını, bu şekilde konutun sahibi olduğunu, müvekkiline satılan konutun daha önce aynı kooperatif üyesi bulunan davalıların murisi adına kayıtlı olduğunu, murisin kooperatife olan yükümlülüğünü yerine getirmemesi nedeni ile kooperatif üyeliğinden ihraç edildiğini, kooperatiften çıkarma kararının usul ve yasaya uygun olmaması nedeni ile çıkarma kararının iptali için muris tarafından dava açıldığını, mahkemece üyelikten ihraç kararının iptal edildiğini, ardından ...
 
@@ -109,6 +121,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin
 
 ## Yargıtay 23. HD 2015/6594 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119049200)
+
 Davacı vekili, müvekkilinin müflis A...Müh. ve İnş. San. Tic.
 
 …
@@ -125,11 +139,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. CD 2015/6008 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/111214100)
+
 Bonodaki borçlu imzasının katılanın ve oğlu A.. S..’in el ürünü olmadığının iddia edilmesi üzerine, soruşturmanın başlatıldığı A. Cumhuriyet Başsavcılığı tarafından Emniyet Kriminal Polis Laboratuvarlığından alınan uzmanlık raporunda, söz konusu bononun ön yüzündeki yazılar ve borçlu imzalarının R.. S.. ve A.. S..'in el ürünü olmadığının belirtildiği, aynı bono ile ilgili olarak mahkeme tarafından tek kişilik bilirkişiden alınan bilirkişi raporunda, inceleme konusıı bononun ön yüzündeki yazılar ve borçlu imzalarının A.. S..'in eli ürünü olduğunun belirtildiği, dosyada mevcut bilirkişi raporlarında ulaşılan sonuçlar bakımından çelişkiler bulunması karşısında. A.. S..'e ait kamu kurum ve kuruluşları ile banka, noter, odalar v.b. yerlerde bulunan önceden atılmış samimi imzasını içerir belgelerin araştırılarak sonucuna göre gerçeğin kuşkuya yer bırakmayacak şekilde tespiti için raporlar arasındaki çelişkiyi giderir mahiyette Adlî Tıp Kurumu Fizik İnceleme İhtisas Dairesinden yeni bir bilirkişi raporu tanzim edilerek sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken eksik inceleme ile yazılı şekilde hüküm kurulması, …
 
 Bozmayı gerektirmiş, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanun'un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nın 321. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/34268 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103102100)
 
 Davacı, Kültür ve Tabiat Varlıkları komisyoncusu iken davalı tarafından izin belgesinin 17.06.2009 tarihinde iptal edilmesinden dolayı üzerine kayıtlı 201 adet tarihi eseri davalı idareye bağlı Türk İslam Eserleri Müzesine değerlerinin takdirinin yapılması için 31.08.2009 tarihinde teslim ettiğini, davalının teslim edilen eserlerden 47 adedini satın almaya karar verdiğini ancak 126 numaralı çini eserin kültür varlığı parçası olduğunun belirtildiğini ve 26 adet eser yönünden de değerinden çok düşük olacak şekilde toplam 3.705.00.TL değer takdir edildiğini ileri sürerek 126 numaralı çininin taşınır kültür varlığı olup olmadığının tespiti ile 28, 40, 41, 44, 45, 46, 47, 48, 49, 50, 52, 53, 54, 55, 57, 72, 106, 113, 129, 135, 142, 145, 147, 156, 165 ve .. numaralı eserlerin gerçek bedellerinin tespiti ile bu eserler için şimdilik 14.000.00.TL' nın davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -143,6 +161,8 @@ O halde mahkemece, hükme esas alınan tek kişilik bilirkişi raporuna karşı 
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2014/9395 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102127300)
 
 Davacı vekili, müvekkilinin davalı şirketin kurucu ortaklarından olup, toplam 6660 hisseden 5326 hisseye sahip olduğunu, 2008 yılı itibariyle davacının eski eşi K.A. 333 adet hisse, davacının oğulları M. A.
 
@@ -165,6 +185,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 21. HD 2014/9246 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/108323800)
+
 Davacı, eksik işçilik bildirimi nedeniyle kuruma borçlu olmadığının tespitine karar verilmesini istemiştir.
 
 …
@@ -184,11 +206,15 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 9. CD 2014/6578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/99427200)
+
 Müteveffanın ölümü ile sonuçlanan iş kazası nedeniyle katılanın yetkilisi olduğu yapı denetim firmasının kusurlu olup olmadığı yönünden dosyanın işçi sağlığı ve iş güvenliği uzmanlarından oluşturulacak bir bilirkişi heyetine tevdi edilip alınacak raporun sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, tek kişilik bilirkişi raporlarına dayanılarak eksik soruşturma ile yazılı şekilde hüküm kurulması, …
 
 Kanuna aykırı olup, sanığın temyiz itirazları bu nedenle yerinde görülmüş olduğundan, hükmün bu sebepten dolayı BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/6472 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106904000)
 
 Davalı vekili; davaya ve takibe konu edilen bir kısım faturalarla ilgili mal teslimi yapılmadığı gibi mal tesliminin gerçekleştirildiği faturalara konu borcun ödendiğini, talep edilen tutar kadar davacıya borç bulunmadığını bildirerek davanın reddini savunmuştur.
 
@@ -206,6 +232,8 @@ SONUÇ: Yukarıda açıkalanan nedenlerle hükmün davacı yararına BOZULMASINA
 
 ## Yargıtay 7. CD 2013/21616 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078040300)
+
 Mahkemece sanıklar ..., ..., ... ve ... hakkında teşekkül oluşturmak suretiyle gümrük kaçakçılığı ve zincirleme sahtecilik suçundan, ... hakkında ise zincirleme sahtecilik suçundan açılan kamu davalarının yargılaması sonucunda sanıkların savunmalarının aksini gösterir, cezalandırılmalarına yeterli, her türlü şüpheden uzak kesin ve inandırıcı delil elde edilemediği gerekçesiyle ayrı ayrı beraatlerine karar verilmiş ise de;
 
 …
@@ -218,6 +246,8 @@ Ağır Ceza Mahkemesince yaptırılan bilirkişi heyeti incelemesi sonucu düzen
 Mahkeme kararında, hükmün kesinleşmesinden sonra anlam ifade edecek şekilde tedbirin kaldırılmasına karar verildiği halde mahkemenin kararından sonra kesinleşme beklenmeden dava konusu araçların tamamına yakını hakkında tedbir şerhlerinin kaldırılması için müzekkereler yazarak araçların koşulsuz iadesini sağlayan sorumlular hakkında gereğinin takdir ve ifası için …
 
 ## Yargıtay 23. HD 2013/3154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487463400)
 
 Davacılar vekili, müvekkilleri ile davalılardan yüklenici... İnş. San. ve Tic.
 
@@ -237,6 +267,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalılar vekillerinin temyiz itirazl
 
 ## Yargıtay 5. HD 2013/2797 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/522410800)
+
 Dava, kamulaştırmasız el atılarak üzerine pilon dikilip enerji nakil hattı geçirilen taşınmazın, pilon yeri bedeli ile irtifak hakkı karşılığının tahsili istemine ilişkindir.
 
 Mahkemece davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
@@ -253,6 +285,8 @@ Taraf vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nede
 
 ## Yargıtay 23. HD 2013/1954 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/481401600)
+
 Davacı vekili, ... Mahallesi ... mevkii, 1084 ada, ... parsel nolu gayrimenkuldeki ... nolu dairenin maliki olan davalının kooperatif üyeliğinin yok hükmünde olduğunu, davalının üyeliğe kabul edildiği tarihte boş üyeliğin olmadığını ve asıl üyelik hakkının... adına olduğunu ileri sürerek, taşınmazın tapu kaydının iptali ile davacı kooperatif adına tesciline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini istemiştir.
@@ -262,6 +296,8 @@ Davalı vekili, davanın reddini istemiştir.
 ... ilamında belirtilen gerektirici sebeplere ve özellikle bozma ilamındaki “bir bilirkişi” ibaresinin bilirkişi sayısı yönünden mahkemeyi sınırlayıcı nitelikte olmayıp, HMK'nın 267. maddesi uyarınca gerekçesi açıkça gösterilmek suretiyle, tek sayıda, birden fazla kişilerden oluşan bir kurulun bilirkişi olarak görevlendirilmesi de mümkün olmasına, bu hususun mahkemenin takdirinde bulunmasına göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
 
 ## Yargıtay 3. HD 2012/25941 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/486322000)
 
 Dosyada yeralan 06.04.2011 tarihli tek kişilik bilirkişi raporunda; davacının davalıdan motorun yanması ve yenisi ile değiştirilmesi sonucu yapılan 10.456 TL harcamayı ve 1.000 TL araçtan mahrum kalma bedelini talep edebileceğinin belirtildiği, 30.04.2012 tarihli üç kişilik bilirkişi kurulu raporunda da; davacının motorun değişiminden kaynaklanan ve 18.735.11 TL olan gideninin %50 amortisman ile ödenmesi gerektiğinin belirtildiği; tarafların hurda değerinin 2.000 TL olduğu konusunda aynı fikirde olduğu anlaşılmaktadır.
 

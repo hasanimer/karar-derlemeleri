@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2019/85 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/498877500)
+
 Davalı vekili, davanın reddini istemiştir.
 
 …
@@ -42,6 +44,8 @@ SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay HGK 2018/1948 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499682900)
+
 Dava, menfi tespit istemine ilişkindir.
 
 Davacı vekili müvekkilinin Suadiye Bağdat Cad.
@@ -61,6 +65,8 @@ Bu bağlamda hâkim, bilirkişi raporunu yeterli görmezse, bilirkişiden ek rap
 SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen ve yukarıda açıklanan ilave nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3’üncü maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429’uncu maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2018/1883 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470138600)
 
 Davalı vekili, ESOB tarafından fiyat tarifelerinde hizmetlerin asgari fiyatının belirlenebileceğini, serbest piyasa koşullarına göre fiyat belirleme hakkına sahip olduklarını, yıkıcı fiyat uygulamasının söz konusu olamayacağını, ayrıca müvekkilinin ESOB'ne değil Ticaret Odası üyesi olup, esnaf odalarının kararlarıyla bağlı olmadıklarını savunarak davanın reddini istemiştir.
 
@@ -84,6 +90,8 @@ SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay HGK 2018/1809 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470075800)
+
 Davalılar vekili, Asliye Hukuk Mahkemelerinin görevli olduğunu, davanın zamanaşımına uğradığını, davacının sözleşmedeki şartları yerine getirmediğini, yayınları geç gönderdiğini, bu nedenle sözleşmenin müvekkili tarafından haklı nedenle feshedildiğini, dershanedeki mali problemlerden dolayı şirket ortaklarının el değiştirdiğini, yeni ortakların da çözüm dershanesi yayınlarından memnun kalmadıklarından dolayı sözleşmeye devam etmek istemediklerini bildirdiğini, sözleşmenin 4.5. maddesinin hukukun genel ilkelerine aykırı olduğunu, savunarak davanın reddini istemiştir.
 
 Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, TTK.nun 20/3 maddesi uyarınca tacirler arasındaki fesih ihbarlarının noter marifetiyle, iadeli taahhütlü mektupla veya telgrafla yapılması gerektiği, davacının ibraz ettiği ihtarname başlıklı belgenin davalıya gönderildiğini ispat edemediği, sözleşmenin ne davalı ne de davacı tarafça usulüne uygun olarak fesih olunduğundan söz edilemeyeceği, sözleşmenin her iki tarafça eylemli olarak sona erdirildiği, yayınların davacı tarafça geç gönderildiği ve sözleşmenin feshinde davacı tarafın tam kusurlu olduğu, davalı şirketin ortaklık yapısında değişiklik için davacının onay vermesi gerektiğine ilişkin sözleşme hükmünün ise BK. nun 19. maddesine aykırı olduğu, gerekçesiyle davanın reddine, karar verilmiştir.
@@ -104,6 +112,8 @@ verilmesi için direnme kararının bu değişik gerekçe ile bozulması gerekmi
 S O N U Ç: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerle 6100 sayılı Hukuk Muhakemeleri Kanununun Geçici 3’üncü maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 429’uncu maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2018/1566 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470244700)
 
 Davacı vekili, davalıya ait geminin yolculuğun başlangıcında denize, yola ve yüke elverişli olmadığını iddia etmiş, davalı vekili ise aksini savunarak, TTK’nun yukarıda sayılan maddelerindeki kurtuluş beyyinelerinden yararlanmak için geminin teknik ve idari bakımdan sahip olması gerekli tüm belgelere sahip olduğunu bildirerek, buna dair delillerini ibraz etmiştir.
 
@@ -126,6 +136,8 @@ Mahkemece bilirkişi kurulundan rapor alındıktan sonra davanın reddine karar 
 
 ## Yargıtay 2. CD 2025/19221 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205695900)
+
 5271 sayılı CMK'nın 288. maddesinin "Temyiz, ancak hükmün hukuka aykırı olması nedenine dayanır. Bir hukuk kuralının uygulanmaması veya yanlış uygulanması hukuka aykırılıktır" ve aynı Kanun'un 294. maddesinin ise; "Temyiz eden, hükmün neden dolayı bozulmasını istediğini temyiz başvurusunda göstermek zorundadır.
 Temyiz sebebi ancak hükmün hukuki yönüne ilişkin olabilir" şeklinde düzenlendiği de gözetilerek sanıklar müdafiinin temyiz isteminin, dosyada müvekkili sanıkların atılı suçu işlediğini gösterir her türlü şüpheden uzak somut hiçbir delil bulunmadığına, müvekkillerin atılı suçu işlediğini gösterir, müşteki beyanı, müşteki teşhisi, parmak veya vücut izi gibi somut hiçbir delil olmadığına, dosyada olay anını gösterir kamera görüntülerinden yola çıkılarak yapılmış bir tespitin söz konusu olmadığına, olayın ardından aracın gittiği iddia edilen benzinlikten alınan görüntüler üzerinden bir değerlendirme yapıldığına fakat bu görüntüler olay anını göstermediği için bu değerlendirme ile bir cezalandırma yapılmasının hukuka aykırı olduğuna, yine bilirkişi raporunda araç şoförünün dosya kapsamındaki müvekkili sanık ... ile ilgili morfolojik, bileşeninde benzerlik gösterdiği, şahsın cerrahi maske takmasından dolayı diğer bileşenlerinden inceleme yapılmasının mümkün olmadığı değerlendirilmesi yapılmasına rağmen, meydana gelen şüphenin ceza hukukunun en temel ilkesine aykırı bir şekilde değerlendirilerek aleyhe yorumlama yapıldığına ve müvekkilinin hukuka aykırı bir karar sonucu
 cezalandırıldığına, yine bilirkişi raporunda müvekkili diğer sanıklar ... ve ... için ise "benzerlik gösterdiği" ifadesinin ardından çelişkili bir değerlendirme yapılarak" aynı şahıslar olduğu tespit edilmiştir" ifadesinin kullanıldığına, bu çelişkiye rağmen bilirkişi raporunun hükme esas teşkil etmesinin de hukuka aykırı olduğuna, ilişkin olduğu belirlenerek yapılan incelemede;
@@ -135,6 +147,8 @@ cezalandırıldığına, yine bilirkişi raporunda müvekkili diğer sanıklar .
 Sanıklar hakkında kurulan hükümlerde herhangi bir isabetsizlik bulunmadığı anlaşılmakla, sanıklar müdafiinin yerinde görülmeyen temyiz nedenlerinin reddiyle, 5271 sayılı CMK'nın 302/1. maddesi uyarınca, usûl ve yasaya uygun olan İstanbul Bölge Adliye Mahkemesi 7. Ceza Dairesinin kararlarına yönelik TEMYİZ İSTEMİNİN ESASTAN REDDİ ile HÜKÜMLERİN Tebliğname'ye uygun olarak ONANMASINA …
 
 ## Yargıtay 5. HD 2025/13064 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191046300)
 
 Davacı vekili dava dilekçesinde özetle; 07.10.2016 tarihli kat malikleri kurulu kararının iptaline karar verilmesini talep etmiştir.
 
@@ -153,6 +167,8 @@ içerik olarak Kanuna aykırı olduğu bu sebeple de iptalinin talep edildiğini
 
 ## Yargıtay 10. HD 2024/12245 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129411400)
+
 Davacılar vekili dava dilekçesinde özetle, davacılar murisi ...'ın 02.12.2012 günü meydana gelen iş kazasında vefat ettiğini iddia ederek maddi ve manevi tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -164,6 +180,8 @@ Davalı vekili cevap dilekçesinde özetle; tazminat davasına dayanak teşkil e
 Keza 6100 sayılı HMK 266 ve devamı maddeleri ile 6754 sayılı Bilirkişilik Kanunu’nun 3. maddesine göre Bilirkişiye çözümü özel veya teknik bir bilgiyi gerektiren hallerde başvurulur. Buradaki “özel bilgiden” kasıt, hukuk bilimi dışındaki belli bir bilim dalının araştırıp ortaya koyduğu sonuçlara ilişkin bilgidir.
 
 ## Yargıtay 3. HD 2023/1967 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968081500)
 
 Davacı; davalı tarafından yapılan başvurunun Muş İl Tüketici Hakem Heyeti tarafından kabulüne dair verilen karara itiraz ettiğini, zira elektrik dalgalanması sonucunda hasar gördüğü bildirilen sirkülasyon pompasının bulunduğu caminin Muş Merkez Camileri Yaptırma ve Yaşatma Derneği tarafından faaliyete açılmış olmasına rağmen cami imamı olan davalı hakkında karar verildiğini, hasarın voltaj kaynaklı olduğuna dair bir delil bulunmadığı gibi hakem heyeti tarafından bilirkişi incelemesi yaptırılmadığını, hasarı gideren servis tarafından düzenlenen fişte tamir ücreti 5.250 TL olarak belirtilmesine rağmen kararda 5.799,12 TL'ye hükmedildiğini ileri sürerek; 11.08.2021 tarihli kararın iptalini talep etmiştir.
 
@@ -178,6 +196,8 @@ Davalı; 40 yıldır aynı camide imam olarak görev yaptığını, yüksek geri
 Benzer bir konuda verilen Dairemizin 23.06.2021 tarihli ve 2021-3986 E., 2021/7143 K. sayılı ilamı şöyledir: "...Dosyadaki bilgi ve belgelerden; davalıya ait bulaşık makinesinin, yüksek voltaj nedeniyle zarar görmüş olduğu hususunun, özel ve teknik bilgiye sahip olan yetkili servis tarafından belirlenmiş olduğu anlaşılmaktadır. Bu belirleme, zararın neden kaynaklandığı hususunda kesin bir kanaat oluşturduğundan, hâkim tarafından bilirkişinin oy ve görüşüne başvurulmamış olmasında bir isabetsizlik bulunmamaktadır..."
 
 ## Yargıtay 1. HD 2023/435 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898682100)
 
 Mahkemece bozma kararına uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -200,6 +220,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 11. HD 2022/5588 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/822680600)
+
 Davacı vekili, müvekkilinin işveren sıfatıyla davalıya hafriyat taşıma işi yaptırdığını, bu çerçevede davalının, müvekkiline ait akaryakıt fişleriyle, İstiklal Akaryakıt ve Otomotiv Şirketi'nden çeşitli tarihlerde motorin ve mazot aldığını, bedellerinin müvekkili adına faturalandırılması nedeniyle müvekkili tarafından ödendiğini, akaryakıt fişleri ve sevk irsaliyesindeki araçların davalıya ait bulunduğunu, fiş ve irsaliye üzerinde ismi belirtilen kişilerin de davalı şirketin şoförleri veya yetkili temsilcileri olduğunu ileri sürerek, müvekkili tarafından ödenen 40.425.00 TL alacağın faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının bir işletme olarak yaptığı mal ve hizmet karşılığı fatura kesmesi ve bu faturayı da tebliğ etmesi gerektiğini, iddia edildiği üzere davacı tarafından davalının araçlarında kullanılan akaryakıtla ilgili ödeme yapılmış ise, dava dışı İstiklal Akaryakıt Şirketinin akaryakıt bedellerini davacıya fatura etmesinin anlamı olmadığı gibi aldığı faturalara da davacının itiraz etmediğini savunarak, davanın reddini istemiştir.
@@ -218,6 +240,8 @@ Bu durumda, teknik bilirkişilerce hafriyat yapılan yere ilişkin projeler ince
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin temyiz isteminin kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 1. HD 2021/4309 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696660600)
 
 Mahkemece, birleştirilen davada davalılar ... yönünden, bu davalıların asıl davada da davalı olduğu gerekçesiyle, davanın derdestlik nedeniyle reddine; dava konusu taşınmazın satışlarına ilişkin satış bedellerinin ödendiğine dair herhangi bir delil bulunmadığı, davalıların birbirleriyle akrabalık bağına sahip oldukları, TMK'nın 1023. maddesinde aranan iyiniyetli üçüncü kişi olamayacakları gerekçesiyle asıl ve birleştirilen davanın kabulüne karar verilmiş, kararın davalılar vekili tarafından istinafı üzerine, İstanbul Bölge Adliye Mahkemesi 2. Hukuk Dairesince; 6100 sayılı HMK’nin 353/1-b-1 maddesi uyarınca, davalıların istinaf başvurusunun esastan reddine karar verilmiştir.
 

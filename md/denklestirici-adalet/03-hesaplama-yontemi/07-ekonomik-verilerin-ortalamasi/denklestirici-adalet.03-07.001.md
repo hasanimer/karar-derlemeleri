@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2018/759 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403882800)
+
 Davacı; ... ili, ... ilçesi, ... Mahallesi, ... mevkii, 17992 parsel sayılı taşınmazda bulunan 15/200 hisseye karşılık gelen 1 adet bağımsız bölümü 2004 yılında 32.000 TL' yi peşin ödeyerek davalıdan satın aldığını, bir süre sonra aleyhine tapu iptali ve tescil davası açıldığını, ... 2.
 
 …
@@ -40,6 +42,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının sair temyiz 
 
 ## Yargıtay 3. HD 2016/5273 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/207585700)
+
 Davacı vekili dilekçesi ile; davaya konu 1070 ve 594 parseller dava dışı ... adına kayıtlı iken davalıların murisi...'ın her iki parseldeki miras payını harici sözleşme ile davacıya sattığını, satış tarihi olan 17.10.1982'de sözleşmede belirlenen 50.000 TL (eski TL.) bedelin davalıların murisine ödendiğini, ancak davaya konu taşınmazlarda ortaklığın giderilmesi davası açıldığını ve taşınmazın 2.005.000,00TL bedelle satıldığını, veraset ilamına göre bu yerdeki davalıların hisselerinin toplamının 90.225,00TL olduğunu ileri sürerek, 90.225,00 TL'nin dava tarihinden itibaren davalılardan alınarak, davacıya verilmesine, yargılama gideri ve vekalet ücretinin davalılara yükletilmesine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -57,6 +61,8 @@ Denkleştirici adalet ilkesi gereğince güncelleme yapılırken, güncellemeye 
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Sakarya BAM 7. HD 2025/669 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134471700)
 
 Davalı vekili cevap dilekçesinde özetle; davacının davalı ... Turizm’e ait 2005 model ... plakalı minibüsü ve P plakayı 2013 yılında 80.000,00-TL’ye satın aldığını, işbu sözleşme çerçevesinde 71.000,00-TL'nin peşin ödendiğini, bakiye miktarın da daha sonra davalı ...
 

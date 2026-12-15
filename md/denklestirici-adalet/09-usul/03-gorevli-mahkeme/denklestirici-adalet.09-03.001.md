@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2018/1752 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470086600)
+
 Mahkemece, asliye hukuk mahkemesinin görevli olduğu gerekçesiyle dava dilekçesinin görev yönünden reddine karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
 
 …
@@ -35,10 +37,14 @@ Dosya kapması itibariyle davacıların taşınmazları belirli bir meslek icras
 
 ## Yargıtay 3. HD 2012/3772 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618448300)
+
 Temyiz isteminin süresi içinde olduğu anlaşıldıktan sonra dosyadaki bütün kağıtlar okunup gereği düşünüldü. HUMK'un 4.maddesine göre dava edilen alacağın son kısmı olmadığı ve alacağın tamamı da münazalı bulunduğu takdirde alacağın tamamı gözönünde tutularak mahkemenin görevli olup olmadığı öncelikle saptanması gerekir. Davacılar, dava dilekçesinde, 28.01.1992 tarihinde davalıya ödenen 4.833.32 TL'nin denkleştirici adalet ilkesi gereğince dava tarihi itibariyle uluşacağı alım gücünün tespit edilerek taraflarına ödenmesini talep etmişlerdir.Mahkemece yaptırılan bilirkişi incelemesi neticesinde 4.833.32 TL'nin dava tarihinde ulaştığı rakam 827.860,91 TL olarak hesaplanmıştır.Davacılar 24.01.2008 tarihli dilekçelerinde fazlaya ilişkin haklarını saklı tuttuklarını belirterek dava dilekçesini tavzih ettiklerini belirtmişlerdir.
 Bu durumda 24.01.2008 tarihli dilekçe ıslah dilekçesi olarak kabul edilmesi halinde davacılardan ıslah harcı da alınmak suretiyle fazlaya ait dava hakkı saklı tutulan hallerde alacağın miktarı ve niteliği davacılara sorulup tespit edilmeli ve saklı tutulan hakla birlikte dava konusu edilen miktar 5.910 TL'yi geçtiği takdirde davaya Asliye Hukuk Mahkemesinde bakılacağı gözönünde tutularak görev yönünden dava dilekçesi rededilmelidir. Mahkemece, dava dilekçesinde saklı tutulan alacağın (hakkın) değeri araştırılmadan görev yönü incelenmeden davanın esası ile ilgili hüküm tesisi doğru değildir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 16.02.2012 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 17. HD 2011/11263 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793931100)
 
 Dava, davalıdan adi senetle satın alınan ve tapusu devredilmeyen taşınmazlar için ödenen para ile altının, altının aynen, mümkün olmadığında tutarının, nakit ödenen miktar ile tahsili istemine ilişkindir.
 
@@ -48,11 +54,15 @@ Asliye Hukuk Mahkemesi ise, bilirkişi tarafından para alacağı için yapılan
 
 ## İstanbul BAM 37. HD 2024/431 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002572000)
+
 K A R A R Malkara Asliye Hukuk Mahkemesince, "...işbu dava tarihinin 01/09/2021 tarihinden sonra olduğu ve yukarıda açıklandığı üzere Tekirdağ Asliye Ticaret Mahkemesinin yargı çevresinin ise Tekirdağ ili mülki sınırları olarak belirlenmesine karar verildiği ve faaliyete de 01/09/2021 tarihinden itibaren geçtiğinden Asliye Ticaret Mahkemesi sıfatıyla bakılması gereken iş bu dosyanın Tekirdağ Asliye Ticaret Mahkemesine görevsizlik ile gönderilmesine..." denilmek suretiyle görevsizlik kararı verilmiştir. Tekirdağ Asliye Ticaret Mahkemesi ise, "...dava ve satış vaadi sözleşmesine konu taşınmazın mesken niteliği ile davalı kooperatif adına tapuda kayıtlı olduğu dosyada mevcut tapu kaydından anlaşılmaktadır. Davacı ile davalı kooperatif arasında dava konusu mesken niteliğindeki taşınmaza ilişkin satış vaadi sözleşmesi akdedildiği, satış vaadi sözleşmesinin usul ve yasaya uygun şekilde noterde resmi şekilde düzenlendiği sabittir. Davacının davalı kooperatifin ortağı ve üyesi olduğu iddia edilmemiş, buna ilişkin belge, bilgi ve kayıt sunulmamıştır.
 Davacı ile davalı kooperatif arasında ortaklık ve üyelik ilişkisi bulunmadığından uyuşmazlığın 1163 sayılı Kooperatifler Kanunun 99.maddesine göre ticari dava olduğunun ve uyuşmazlığın çözümünde asliye ticaret mahkemesinin görevli olduğunun kabulü ile mümkün değildir. Davacı ile davalı kooperatif arasında imzalanan gayrimenkul satış vaadi sözleşmesinden kaynaklanan tapu iptali ve tescil davasında görevli mahkeme genel mahkeme olup asliye hukuk mahkemesidir. Davaya bakmaya Malkara Asliye Hukuk Mahkemesinin görevli olduğu..." gerekçesiyle görevsizlik yönünde karar vermiştir. Dava, davacıların murisi ile davalılar arasında yapıldığı iddia olunan kat karşılığı inşaat sözleşmesine istinaden davacının murisine kura ile bırakılacak 3 adet bağımsız bölümden teslim edilen 2 adet taşınmaz haricinde kalan 1 adet taşınmazın tapusunun devredilmediği gerekçesiyle davalı kooperatifin elinde kalan 3 numaralı bağımsız bölümün tapusunu iptali ile mümkün olmadığı takdirde tazminat ve ayrıca, kura çekme imkanı kalmadığından 3 numaralı bağımsız bölümün diğer taşınmazlara göre değerinin düşük olması halinde denkleştirici adalet ilkesine göre tespit edilecek değer farkının tahsili istemine ilişkindir.
 1163 sayılı Kooperatifler Kanunu'nun 99. maddesi uyarınca Kooperatifler Kanunu'ndan kaynaklanan hukuk davalarının tarafların sıfatlarına bakılmaksızın ticari dava olduğu kabul edilmişse de, taraflar arasındaki uyuşmazlığın, kat karşılığı inşaat sözleşmesinden kaynaklanmış olması ve davacılar murisinin kooperatif ortağı olmayıp, arsa maliki olması ve yine, kooperatifler kanunda düzenlenen herhangi bir husustan kaynaklanan uyuşmazlığın bulunmuyor olması karşısında, Kooperatifler Kanunu'nun anılan hükmünün somut olayda uygulama yeri bulunmamaktadır. Davacıların murisinin tüketici sıfatı da bulunmadığına göre taraflar arasında münakid olduğu iddia olunan mülkiyeti nakil borcu doğuran sözleşmeye dayalı açılan davaya bakmak görevi HMK 2. maddesi uyarınca genel mahkeme olan asliye hukuk mahkemesidir.
 
 ## İstanbul BAM 45. HD 2021/999 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696786000)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''... davacılar tarafından davalı ... dışındaki davalılar aleyhine açmış olduğu davanın, iş bu davalılar ile davacılar arasında herhangi bir akdi ilişki bulunmadığı, söz konusu davalılar tarafından davacılara yönelik herhangi bir taahhüdün söz konusu olmadığı, bu nedenlerle bu davalılar yönünden açılan davanın pasif husumet nedeniyle reddine; davacılar tarafından ortağı bulundukları ... ile ortaklık ilişkilerinin halen devam ettiği, ortağı oldukları kooperatifin hak kazandığı herhangi bir taşınmaz bulunmadığı, davacılar dışındaki diğer ortaklara tahsis ve tescil edilen herhangi bir bağımsız bölüm olmadığı, bu bağlamda davacıların üyesi bulundukları ...'dan adlarına bağımsız bölüm tahsis veya tescili; olmadığı taktirde taşınmazların bedelini talep edemeyecekleri, bu kapsamda kooperatif üyeleri arasında eşit işlem kuralına aykırı bir durumun da söz konusu olmadığı dikkate alınarak davalı ... aleyhine açılan davanın da sübuta ermediğinden reddine'' dair karar verilmiştir.
 

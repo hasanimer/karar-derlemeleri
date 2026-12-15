@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2020/806 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577383200)
+
 …
 
 ; Dava; kooperatif üyelik aidat bedelinin tahsili amacıyla başlatılan icra takibine karşı itirazın iptali davasıdır. Taraflar arasında; davacının dava dışı üçüncü kişiden üyeliği devralarak 22/05/2008 tarihinde kooperatif üyesi olduğu, 16 nolu daireyi üyelik nedeniyle devraldığı, 19/04/2011 tarihinde ise, devralmış olduğu daireyi dava dışı üçüncü şahıs ... adlı kişiye devrettiği konularında herhangi bir uyuşmazlık yoktur. Uyuşmazlık; kooperatif üyeliğinden kaynaklanan bağımsız taşınmazı üçüncü kişiye devreden üyenin, kooperatif üyeliği ile ilgili sorumluluklarının sona erip ermeyeceği ile mahkemece eksik inceleme yapılıp yapılmadığıdır. Kooperatif yönetim kurulunun 22/05/2008 tarihli sayılı kararı ile; kooperatif ortağı olan ...'un 22/05/2008 tarihli dilekçesi ile 16 daki hissesini aynı dilekçede adı soyadı yazılı ...'e devrettiğini, devir işleminin yapılmasını talep etmesi üzerine devir işleminin yapılmasına oy birliği ile karar verildiği, Bursa ... İcra Dairesinin ...
@@ -32,6 +34,8 @@ ana sözleşmelerine konulan madde ile kooperatifin amacının, ortaklarının k
 
 ## İstanbul BAM 17. HD 2019/672 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/491754700)
+
 DAVA:Kooperatif genel Kurul kararının geçersizliğinin tespiti ile iptali, Kooperatife kayyum atanması, genel kurulda alınan kararlara ilişkin yürütmenin durdurulması kararı alınması ve bağımsız taşınmazlar üzerine üçüncü kişilere devrinin engellenmesi amacıyla ihtiyati tedbir kararı verilmesi istemine ilişkindir.Birleştirilen Bakırköy 7. Asliye Ticaret Mahkemesinin 2018/355 esas 2018/690 karar sayılı dosyasında, mahkemece 12.04.2018 tarihli ara karar ile ihtiyati tedbir talebinin reddine karar verilmiş ayrıca asıl dava dosyasında, 12.11.2018 tarihli ara karar ile yine ihtiyati tedbir talebinin reddine karar verilmiş. İş bu ara kararlar nedeniyle asıl ve birleştirilen dosya davacıları tarafından istinaf kanun yoluna başvurulmuştur. Dosyanın incelenmesinden, davacılardan ... tarafından 26.11.2018 tarihli dilekçe ile asıl mahkeme dosyasında verilen 12.11.2018 tarihli ara karara ilişkin istinaf talebinde bulunulmuş, adı geçen davacı ile birlikte birleştirilen Bakırköy 5.
 Asliye Ticaret Mahkemesinin 2018/366 esas sayılı dosyasında dava açan ... tarafından söz konusu ara kararın istinaf edildiğine dair herhangi bir dilekçe ve istinaf harcı ile gider avansının dosya içerisinde mevcut olmaması ile birlikte davacılardan ... tarafından dosyaya ibraz edilen istinaf dilekçesinin başlığında DAVACILAR şeklinde ifade kullanıldığı ancak dilekçenin sonuç kısmında da davacılar ifadesinin kullanılmış olmasına rağmen davacı ...'ın söz konusu ara kararı istinaf ettiğine dair bilgi ve belge bulunmadığı ve bu durumun çelişki yarattığı anlaşılmakla birlikte, yine asıl dava dosyası davacısı ... tarafından 2018/354 esas sayılı dosyada verilen ara karara ilişkin 17.11.2018 tarihli söz konusu ara kararın istinaf edildiğine dair istinaf harç makbuzunun olmasına rağmen gerek fiziki inceleme sonucunda gerekse UYAP sisteminden yapılan inceleme neticesinde adı geçen davacının istinaf dilekçesinin dosya içerisinde bulunmadığı anlaşılmıştır.
 6100 sayılı Hukuk Muhakemeleri Kanununun 344 maddesinde ,istinaf dilekçesi verilirken, istinaf kanun yoluna başvuru için gerekli olan harçların ve tebliğ giderleride dahil olmak üzere tüm giderlerlerin ödeneceği, bunların hiç ödenmediği veya eksik ödenmiş olduğunun sonradan anlaşılması halinde, kararı veren mahkeme tarafından verilecek bir haftalık kesin süre içinde tamamlanması, aksi halde başvurudan vazgeçmiş sayılacağı hususunun başvurana yazılı olarak bildirileceği, verilen kesin süre içinde harç ve giderlerin tamamlanmadığı takdirde , mahkemece başvurunun yapılmamış sayılmasına karar verileceği düzenlenmiştir.
@@ -39,6 +43,8 @@ Somut olayda, istinaf kanun yoluna başvuran davacı ...'ın dosyaya ibraz etmi�
 Öncelikle söz konusu eksiklerin tamamlanması ve mümkünse birden fazla davanın birleşmiş olduğu, davacı sayısınında birden fazla bulunduğu, bu durumun karışıklığa neden olabileceği de göz önünde bulundurularak HMK'nın 347/2. Fıkrası gereğince dosyanın dizi listesine bağlı şekilde mahkememize gönderilmesi için dosyanın mahalline geri çevrilmesine dair karar verilmesi gerekmekle aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 17. HD 2018/642 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/399154000)
 
 Davacı kooperatifin 48 no.lu ortağı olan davalı, genel kurul kararlan doğrultusunda ödenmesi gereken parasal ödemeleri yapmaması nedeniyle, aleyhine İstanbul... İcra Müdürlüğünün...
 

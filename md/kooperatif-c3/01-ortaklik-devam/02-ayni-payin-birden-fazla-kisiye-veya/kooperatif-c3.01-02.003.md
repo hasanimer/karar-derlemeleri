@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2012/129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521490800)
+
 Davacı ... vekili, boşanma davası ile açtığı davasında, evlilik birliği içinde edinilerek davalı adına kayıtlanan üç parça taşınmaz üzerinde vekil edeninin mal rejiminin tasfiyesinden kaynaklanan hakkı bulunduğunu açıklayarak Davutlar Köyü 541 ada 1 parselde 3 nolu mesken bakımından davalıya ait tapu kaydının iptali ile vekil edeni adına tesciline, mümkün olmazsa kişisel mal kabul edilerek mal rejiminden kaynaklanan alacak hakkının davalıdan tahsiline, Avcılar 21630 parselin tamamı ile 4509 parselin 1100/14443 payı (21636 parsel) bakımından yasa gereği tasfiyeden doğacak alacak hakkının davalıdan tahsiline karar verilmesini, fazlaya ilişkin haklarının saklı tutulmasını ve alacaklar için dava tarihinden geçerli faize hükmedilmesini istemiş, dava değerini 100.000 TL olarak bildirmiştir.
 
 …
@@ -42,6 +44,8 @@ Davacı vekilinin temyiz itirazları yukarıda açıklanan nedenlerle yerinde g�
 
 ## Yargıtay 15. HD 2010/7136 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778353000)
+
 Kat karşılığı inşaat sözleşmesinin 4. maddesinde inşaatın anahtar teslimi suretiyle bitirileceği kabul edilmiştir. “Anahtar teslimi” ibaresi iskân ruhsatının alınmasını da içerir. Sözleşmenin 12. maddesinde “kooperatife kalan dairelerin tapu devir işlemleri, arsa sahiplerine ait bağımsız bölümler tamamlanıp tesliminden sonra yapılacaktır.” düzenlemesine yer verilmiştir. Dosyada bulunan 24.12.2002 tarihli noter teslim zaptından arsa sahiplerinin kendilerine ait 296 ada 4 parsel üzerindeki F blokta bulunan 14 adet bağımsız bölümün anahtarını teslim aldıkları anlaşılmaktadır. Dosya içerisinde bulunan Samsun 2. Asliye Hukuk Mahkemesi’nin 2004/946 E.-2005/72 K. sayılı dava dosyasıyla, Samsun 3. Asliye Hukuk Mahkemesi’nin 2003/224 E.-2004/921 K. sayılı dava dosyalarının incelenmesinden, davalı dahil tüm arsa sahiplerinin gecikme tazminatı ve ayıplı işlerin giderilme bedeli isteklerinin karar altına alındığı, bu dosyaların kararlarının kesinleştiği belirlenmiştir.
 
 Davalıyla diğer arsa sahiplerinin ve yüklenici kooperatifin imzaladığı 18.08.1995 tarihli sözleşmede iskân ruhsatı alma yükümlülüğünün davacı kooperatifte olduğu tartışmasızdır. Davacı kooperatifin iskân ruhsatını almadığı anlaşılmaktadır. Bu durumda davacı kooperatif diğer arsa sahipleriyle anlaşmış olsa dahi, davalı arsa sahibi iskân ruhsatı alınana kadar yeterli sayıda bağımsız bölümün satış yetkisini davacı kooperatife vermemekte haklıdır. Ancak, davalı arsa sahibinin adına kayıtlı ve davacı kooperatife ait olduğu uyuşmazlık konusu olmayan bağımsız bölümlerin tamamının satış yetkisini vermemesi, noter teslim tutanağıyla kendilerine ait bağımsız bölümleri teslim almış olmaları da dikkate alındığında, iyiniyet kurallarıyla bağdaşmaz. Mahkemece bu şekilde değerlendirme yapılıp, hüküm oluşturulması gerekirken, davacı kooperatifin davasının tamamen reddine karar verilmesi doğru olmamıştır.
@@ -51,6 +55,8 @@ Davalıyla diğer arsa sahiplerinin ve yüklenici kooperatifin imzaladığı 18.
 SONUÇ:Yukarıda açıklanan nedenle kararın temyiz eden davacı kooperatif yararına BOZULMASINA …
 
 ## Yargıtay 16. HD 2008/5273 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862841800)
 
 Davacı vekili, müvekkilinin davalı kooperatifte çalıştığı dönemde kendisine A-10 numaralı dairenin tahsis edildiğini, karşılığında tüm ödemelerini yaptığını, ancak kooperatifçe kendisine verilecek daire olmadığının bildirildiğini ileri sürerek, dairesinin müvekkiline teslimini, bu mümkün olmaz ise ıslahla birlikte daire bedeli 35.000.00.YTL.nin faiziyle davalı kooperatiften tahsilini talep ve dava etmiştir. Davalı vekili, davacının üyeliğe kabulü hakkında bir yönetim kurulu kararı olmadığını, yalnızca bir taahhütname verildiğini ve bunun üzerinde tahrifat yapıldığını savunmuştur.
 

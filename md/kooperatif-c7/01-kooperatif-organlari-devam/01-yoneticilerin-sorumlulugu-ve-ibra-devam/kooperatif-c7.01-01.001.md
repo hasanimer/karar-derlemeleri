@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2007/1079 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859267500)
+
 Davacı ... İnşaat Sanayi ve Ticaret Limited Şirketi, davasında; ... sahibi SS ... Konut ...
 
 …
@@ -37,6 +39,8 @@ SONUÇ:Yukarıda (1.) bentte belirtilen nedenle davalı-karşı davacı kooperat
 
 ## Yargıtay 12. HD 2006/4078 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/74058000)
+
 Mahkemece, takip konusu senetlerin 21.08.2003 tarihinde tanzim edildiğini, Türkiye Ticaret Sicili Gazetesinin 31.07.2003 tarihli nüshasında kooperatifle ilgili toplantı tutanaklarının ilan edildiği bu tutanaklarda kooperatifin temsil ve ilzama ilişkin olarak iki kişinin imzasının bulunması gerektiği hususunda herhangi bir kararın mevcut bulunmadığından 14.07.2004 tarihinde alınan kararın geçmişe yönelik olarak uygulanamayacağı gerekçesiyle itirazın reddine karar verildiği anlaşılmaktadır.
 
 Kooperatifler Kanununun 98.maddesinin göndermesiyle uygulanması gereken TTK.nun 321/3.maddesi hükmü aynen "anonim şirket adına tanzim edilecek evrakın muteber olması için aksine mukavelede hüküm olmadıkça temsile selahiyetli olanlardan ikisinin imzası kafidir" hükmünü içermektedir. Yasal bu düzenleme karşısında itirazın kabulü yerine reddine karar verilmesi isabetsizdir.
@@ -45,9 +49,13 @@ SONUÇ :Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının
 
 ## Yargıtay 12. HD 2006/3800 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/75064500)
+
 Kooperatifler Kanununun 98.maddesinin göndermesi ile TTK.nun 321/3.maddesi hükmü karşısında mahkemece takip alacaklısının İİK.nun 169/a-6.maddesi anlamında ağır kusurlu kabul edilmesinde bir isabetsizlik bulunmamasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz sebeplerinin reddiyle usul ve kanuna uygun mahkeme kararının İİK.nun 366. ve HUMK.nun 438.
 
 ## Yargıtay 14. HD 2006/130 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851526800) ⚠ Bedesten künyesindeki karar tarihi (24.01.2006) metindeki hüküm tarihiyle (26.01.2006) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacılar, davalı ... ile birlikte diğer davalı S.S. Zeytinler çiftlik evleri Konut yapı kooperatifinin üyesi olduklarını, kooperatifin ferdileşmediğini, ancak; 27 numaralı Dubleks mesken vasıflı bağımsız bölümün kendilerine, 26 numaralı Dubleks mesken vasıflı bağımsız bölümün davalılara tahsis edildiğini, davalı ... kendisine tahsis edilen bağımsız bölümün sınırına projeye ve komşuluk hukukuna aykırılık teşkil edecek şekilde istinat duvarı yaparak elattığını ileri sürerek, bağımsız bölümlerinde meydana gelen değer düşüklüğünün tespiti ile elatmanın önlenmesini ve duvarın yıkılmasını istemiştir.
 
@@ -154,6 +162,8 @@ Davacıların istinaf başvuru taleplerinin KABULÜ ile; Konya .... Asliye Ticar
 
 ## İstanbul BAM 45. HD 2026/488 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204720400)
+
 İLK DERECE MAHKEMESİ KARARI:İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile, davacı kooperatifin eski yöneticisi olan davalıların, davacı kooperatife zarar verici eylemlerinin bulunduğundan bahisle, bu zararın tazmini istemine yönelik müdür sorumluluk davasında, dava dilekçesinde sorumluluk isnadına gerekçe olarak, davacı kooperatifin eski üyesi ...’ya İstanbul Anadolu 12. Asliye Ticaret Mahkemesinin 2013/101 esas sayılı kararı gereğince 77.044,00 TL’nin temyiz aşaması tamamlanmadan, rızaen ödenmesi ile kooperatif zararının oluştuğu, İstanbul Anadolu 12.
 
 …
@@ -169,6 +179,8 @@ Tüm bu hususlar dikkate alındığında hukuk davasında izlenen yola ilişkin 
 Davacı vekilinin istinaf başvurusunun 6100 sayılı Kanunun 353/1.b.1 alt bendi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2026/450 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204378600)
 
 Davalı kooperatif vekili cevap dilekçesinde; davacılar tarafından açılan mahkemenin 2016/55 Esas sırasında kayıtlı, 22/12/2015 tarihli olağan genel kurul toplantısında alınan 3, 4, 5 ve 6 nolu kararların iptaline yönelik davanın, sonucu eldeki davayı etkileyeceğinden bekletici mesele yapılması gerektiğini, davacıların iddiasının, dava dışı ...
 

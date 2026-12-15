@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2024/318 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010694100)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda;
 "...olayın meydana geliş şekli itibariyle davalı şirketin uygun koordinasyon ve yönlendirmenin yapmadığı ve beton pompasının kurulması aşamasında ayaklarının sağlam zeminde bulundurulması veya zeminin sağlam olmaması halinde, sağlam hale getirilmesi için gereken çalışmaların tam olarak yapılmadığı, bu nedenle davalı şirketin Yapı İşlerinde Sağlık Ve Güvenlik Yönetmeliği'nin 8. maddesinde belirtilen hususlara uymadığı ve yine aynı yönetmeliğin, madde 5 ek 4 B bölüm 2/81'inde belirtilen yükümlülüklere aykırı davrandığı bu nedenle olayın meydana gelmesinde %60 oranında kusurlu olduğuna, dava dışı sigortalı şirketin, pompanın ayaklarının altına, ayaklara gelen yükün ayakları batırmasını önlemek amacıyla, yükü dağıtan takoz uygulamalarını yapmadığı, iş mevzuatı çerçevesinde bu sorumluluğun yerine getirilmesinde dava dışı şirketin sorumluluğunda olduğu, yine aynı yönetmeliğin, madde 5 ek 4 B bölüm 2/81'inde belirtilen yükümlülüklere aykırı davrandığı bu nedenle olayın meydana gelmesinde %35 oranında kusurlu olduğuna, dava dışı beton pompası operatörünün ise pompanın ayaklarının altına takoz yerleştirilmemesi nedeniyle %5 oranında kusurlu olduğuna karar verilmiş ve meydana gelen hasar ile
 kazanın uyumlu olması, yapılan masrafların makul olması sebebiyle, davacının ödemiş olduğu hasar bedelinin kusur oranları göz önünde bulundurularak %60'ını rücu edebileceğine karar verilmiş ve davacının, davasının davalı şirket yönünden kısmen kabulüne karar verilerek, aşağıdaki gibi hüküm kurulmuştur.Davacının, davalı gerçek kişi yönünden ise; davalı gerçek kişinin olayın meydana gelmesinde bir kusurunun bulunmayışı, taraflar arasındaki sözleşmedeki hükümler de göz önünde bulundurularak, bu davada, taraf sıfatının olmadığına..." gerekçesiyle davalı ... yönelik davanın husumet yokluğundan usulden reddine, davalı şirkete yönelik davanın kısmen kabulü ile 58.110,93 TL'nin 12.12.2017 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline, fazlaya ilişkin talebin reddine, karar verilmiştir.
@@ -41,6 +43,8 @@ HÜKÜM:Gerekçesi Yukarıda Açıklandığı Üzere;Davlı vekilinin istinaf ba
 
 ## İstanbul BAM 44. HD 2024/62 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989892200)
+
 İlk Derece Mahkemesince; "HMK'nun 282 maddesi uyarınca "hakim, bilirkişinin oy ve görüşünü diğer delillerle birlikte serbestçe değerlendirir." Ayrıca Yüksek Yargıtay Hukuk Genel Kurulu'nun 08/06/2016 tarih ve 2014/14-696 Esas ve 2016/778 Karar sayılı ilamında belirtildiği üzere markalar arasında karıştırılma ihtimalinin bulunup bulunmadığının değerlendirilmesi hukuki bir konu olup, bu yönüyle hakim bilirkişi tarafından yapılan değerlendirme ile bağlı değildir. Davalının "..." ibaresini taşıyan otobüsleri kiraladığını belirttiği ...
 
 …
@@ -54,6 +58,8 @@ Kara, hava ve deniz taşıtlarının kiralanması hizmetleri” açısından tes
 
 ## Ankara BAM 27. HD 2024/51 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987232100)
+
 Davalı özetle; davanın yasal süre içerisinde açılmadığını, alacağın zamanaşımına uğradığını, davacının alacaklı olmadığını savunarak davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -64,6 +70,8 @@ Somut olayda davacı iş sahibi, davalı yüklenici olup, taraflar arasında al�
 Yerleşik Yargıtay içtihatları gereğince 2015/477 esas sayılı kısmi davada alınan bilirkişi raporunun kesinlik kazanması ve usuli kazanılmış hak teşkil etmesi sadece bu dava için söz konusu olup, eldeki dava için bağlayıcı olmadığından mahkemesince hatalı değerlendirmeyle 2015/477 esas sayılı davada alınan bilirkişi raporuna göre yazılı şekilde hüküm kurulması usul ve yasaya uygun bulunmadığından davalının istinaf başvurusunun kabulüne, mahkeme kararının HMK 353/1.a.6 madde uyarınca kaldırılmasına, dosyanın Dairemiz kararına uygun şekilde yeniden görülmesi için ilk derece mahkemesine gönderilmesine karar verilmesi gerekmiştir.
 
 ## Erzurum BAM 3. HD 2023/1879 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973092000)
 
 Davalı vekili cevap dilekçesinde özetle; davacı ile müvekkili şirket arasında önceden davacı şirket tarafından işletilmekte olan akaryakıt istasyonunda bulunan market ürünlerinin devri hususunda anlaşma yapıldığını, bahse konu anlaşma gereği olarak davacıya 29/09/2015 tarihinde 23.175,00.-TL ödeme yaptığını, bu ödemenin dışında müvekkili şirketin Kamu Hastaneler Birliği'ne yakıt ücreti olarak 5.418,26.-TL, bir aylık kira bedeli olarak 3.000,00.- TL, Erzurum Su ve Kanalizasyon idaresine davacı şirketten kalmış olan su faturası borcu olarak 10.482,84.-TL, davacıya ait olan Belediye Totem Vergisi için de 1.200,00.-TL olmak üzere çeşitli ödemeler yaptığını, davacının gönderdiğini iddia ettiği ....-....-... seri numaralı faturaların müvekkiline tebliğ edilmediğini, bu nedenle 8 günlük süre içerisinde itiraz edilmesinin mümkün olmadığını, sözleşmede bulunmayan ve ifa ile ilgili hususlarda sonradan ortaya çıkan kayıtların faturaya konulduğunu, vade farkı faturasının da ifa ile ilgili olmadığını, bu nedenlerle davanın reddine karar verilmesini talep etmiştir.
 
@@ -85,6 +93,8 @@ Davacı vekilinin bilirkişi raporuna yönelik istinaf başvurusunun KABULÜ ile
 
 ## İstanbul BAM 13. HD 2023/1491 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/941816000)
+
 Davalı tanıklarının beyanları tutanak altına alınarak incelenmiştir.Konunun incelenmesinin uzmanlık gerektiren yönleri olması ve davacı tarafça delil olarak ticari defterlere dayanılmış olması sebebiyle dosya mali müşavir ...'a tevdi edilerek rapor alınmış, anılan bilirkişi tarafından sunulan 23/11/2018 tarihli bilirkişi raporunda; davacının inceleme gününde defter ve belgeleri hazır etmediği, dolayısıyla davacının defterleri üzerinde inceleme yapılamadığı, davalının 2013-2017 yılı arası ticari defterlerinin incelenmesinde ise defterlerin usulüne uygun olarak düzenlendiği, davacı yanın davalı yandan takip tarihi itibariyle 5.500,00 USD alacaklı alacaklı olduğu bildirilmiş, davacı vekilinin itirazları kapsamında dosya bu kez aynı mali müşavir ile nitelikli hesaplamalar uzmanı bilirkişilerden oluşan heyete tevdi yönünde ara karar kurulmuş ise de davacı tarafça bilirkişi ücreti yatırılmadığı gibi inceleme gününde defterler hazır edilmediği için inceleme yapılamamış, sunulan ilk bilirkişi raporunun ilgili kısımları HMK 282. Maddesi kapsamında denetime elverişli görülerek hükme esas alınmıştır.
 
 …
@@ -92,6 +102,8 @@ Davalı tanıklarının beyanları tutanak altına alınarak incelenmiştir.Konu
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KISMEN KABULÜNE, İstanbul Anadolu 5. Asliye Ticaret Mahkemesi'nin 02/02/2021 tarih ve 2017/1302 Esas - 2021/132 Karar sayılı kararının 6100 Sayılı HMK'nun 353/1-b2 maddesi uyarınca kaldırılmasına …
 
 ## İstanbul BAM 12. HD 2023/1488 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964272900)
 
 Dava, ticari satım sözleşmesi nedeniyle ihracat yolu ile davalıya satılan mal bedelinin davalıdan tahsili talebine ilişkindir.
 
@@ -109,12 +121,16 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 13. HD 2023/1386 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937102000)
+
 İdari yargı tarafından verilen iptal kararlarının, iptal davasının tarafları dışında üçüncü kişileri etkileyebilmesi için genel nitelikte olması zorunludur. Bu şekilde verilmiş iptal kararı ile idari karar geçmişe etkili olarak ortadan kalkacağından, kararla ilgili olan herkes bundan yararlanır. Somut olayda idare mahkemesi, ...Şirketi'nin 2012-2016 yılları arası doğal gaz perakende satış tarifelerinin belirlenmesine ilişkin EPDK kararının yalnızca ... A.Ş. ile ilgili kısmında hukuka uygunluk bulunmadığı gerekçesi ile iptal kararı vermiş, yoksa genel düzenleyici işlem niteliğindeki tarifenin tamamının hukuka aykırı olduğu na hükmetmemiştir. Şu halde genel nitelikte olmayan iptal kararından davacı .... faydalanamaz. Davacının, davalının yaptığı sistem kullanım bedeli tahsilatlarının sözleşmeye aykırı olduğunu ileri sürmediği, sözleşme kapsamında ancak; EPDK'nın iptal edilen kararındaki tarifeye göre hesaplanarak yapılan tahsilatların EPDK kararının iptali nedeniyle sebepsiz teşkil ettiği yönündeki iddiası ve istinaf sebepleri yukarıda açıklanan gerekçe ile yerinde görülmemiştir.
 Yine HMK'nun 282 maddesine göre, hakimin bilirkişi raporunu diğer delillerle ve serbestçe takdir edeceği, raporda yapılan hukuki değerlendirmelerin hakimi bağlamayacağı nazara alındığında, mahkemece alınan ve hukuki değerlendirme içeren bilirkişi raporunun hükme esas alınmasının hukuka aykırı olduğu yönündeki istinaf sebebi de yerinde görülmemiştir. Sonuç olarak; ilk derece mahkemesi karar ve gerekçesi usul ve yasaya uygun olup, kamu düzenine aykırılık da tespit edilmediğinden, davacı vekilinin istinaf başvurusunun 6100 Sayılı HMK'nun 353/1-b1 maddesi uyarınca esastan reddine karar vermek gerekmiştir.
 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2023/1152 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/917713000)
 
 HMK'nun 282 maddesi uyarınca hakim, takdiri delil mahiyetindeki bilirkişi raporunu diğer deliller ile birlikte değerlendirerek serbestçe takdir eder. Alınan kök ve ek bilirkişi raporlarında dosyadaki tüm delillerin değerlendirildiği, temerrüt tarihlerinin tebliğ şerhleri ve mehil süresi esas alınarak doğru tespit edildiği, akdi ve temerrüt faizi oranlarının ödeme planı ile sözleşmenin 43.18 maddesine uygun şekilde tespit edildiği, hesaplamanın tarih aralıkları belirtilerek, kalem kalem, mahkeme ve kanun yolu denetimine açık şekilde yapıldığı, bilimsel verilere dayalı, teknik açıdan yeterli ve davacı itirazlarını karşılar şekilde düzenlenmiş kök ve ek raporların hükme esas alınmasında usul ve yasaya aykırılık bulunmadığı, bu yöndeki istinaf sebebinin yerinde olmadığı anlaşılmıştır.
 
@@ -124,6 +140,8 @@ itiraz ettikleri, asıl alacağın itiraza uğramayan kısmı yönünden takibin
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2023/1078 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916239200)
 
 Kaldı ki, taraflar arasında imzalanan hizmet sözleşmesinde rekabet yasağına ilişkin bir düzenlemeye yer verilmemiş olup, bu hususta 03.09.2011 tarihinde ayrı bir sözleşme imzalanmıştır. Belirtilen nedenlerle mahkemenin anılan gerekçesi doğru bulunmamış, bölge adliye mahkemesi kararının bozularak kaldırılması gerekmiştir.", denilmiştir. Bozma kararı üzerine mahkememizce duruşma açılmış, taraf vekillerinin beyanı alındıktan sonra, HMK'nın 377/5. maddesi uyarınca, Dairemizin bozulun hükmünde direnilmesine karar verilmiştir. Direnme kararımızın davacı vekili tarafından temyizi üzerine, Yargıtay HGK'nun 2021/11-477 E- 2023/179 K sayılı, 08.03.2023 tarihli ilamıyla, mahkememizin hükmü bozulmuştur.Yargıtay HGK'nun bozma ilamında; işçinin rekabet yasağı içeren anlaşmada sadece işçi aleyhine ceza koşulu getirilmesinin mümkün olduğu, bu nedenle davacının bu sözleşmeye göre ceza koşulunu talep hakkının bulunduğu belirtilmiştir.HGK'nun bozma kararı üzerine duruşma açılmış ve davalının istinaf sebepleri değerlendirilmiştir.
 Davalı vekili, rekabet yasağı içeren sözleşmenin baskı ile imzalatıldığını ileri sürmüş ise de buna dair bir kanıt sunmadığı gibi TBK'nın 39. maddesinde öngörülen süre içinde yasal haklarını kullanmadığı anlaşılmakta olup, bu yöne ilişkin istinaf nedenleri yerinde görülmemiştir. Davalı vekili, sözleşmenin boş olarak imzalandığını, davacı tarafından sonradan doldurulduğunu ileri sürmüştür. Sözleşme iki sayfadan ibaret olup her iki sayfada davacının imzası mevcuttur. Sözleşmenin sonradan ve anlaşmaya aykırı olarak doldurulduğu savunması kanıtlanmamıştır. İşten çıkış tarihinin sözleşmeye yazılmış olması, tüm sözleşmenin sonradan ve anlaşmaya aykırı düzenlendiğini kanıtlamadığından, davalı vekilinin aksi yöndeki istinaf nedenleri yerinde görülmemiştir.Davalı vekili, müvekkillinin davacının iş sırlarına vakıf olmadığını, bu nedenle alacak talebinin reddi gerektiğini savunmuştur. İlk derece mahkemesi karar gerekçesinde vurgulandığı üzere, tanık beyanları ve bilirkişi rapor içeriklerine göre davalının, davacıya ait üretim sırlarına vakıf olduğu, bu nedenle rakip bir firmada çalışmaya başlamasının davacı bakımından zarar tehlikesi oluşturduğu anlaşılmaktadır.
@@ -136,6 +154,8 @@ Davalının sözleşmeyi haklı nedenlerle feshettiğine dair bir kanıt dosyaya
 HÜKÜM: Yukarıda açıklanan gerekçelerle; Davalının ileri sürdüğü istinaf nedenleri yerinde görülmemekle birlikte, Dairemizin bozulan kararları ve Yargıtay Hukuk Genel Kurulunun bozma ilamı doğrultusunda yeni gerekçe ile yeniden hüküm verilmesi gerektiğinden, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 13. HD 2023/1031 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913595800)
 
 A.Ş. le davacı kayıtlarının 30/11/2017 tarihine dek birbiri ile örtüştüğü, bu tarihten sonra davalı ...'un virman kaydı açıklaması ile davacı hesabına borç kaydettiği kayıtların davacı defterlerinde yer almadığı, davacının dava tarihi itibariyle davalı ... A.Ş.'den 51.124,71-TL, davalı ... A.Ş.'den 289.611,43-TL, davalı ... A.Ş.'den 438.653,00-TL bakiye cari hesap alacağı bulunduğu tespit edilmiştir. Davalılar vekilinin bilirkişi raporuna, taraflar arasında cari hesap sözleşmesi bulunduğu, cari hesap mutabakatı yapılıp yapılmadığının araştırılmadığı, kendi kayıtlarına göre davacının davalılardan alacağının bulunmadığı, taraflar arasındaki delil sözleşmesine göre davalıların kayıtlarının esas alınması gerektiği belirtilerek itiraz edilmiş, itirazlar üzerine ek inceleme yapılmasına karar verilmiş, davalılar vekilince ek incelemeye, davacıdan yapılan ceza kesintilerini gösterir muavin döküm sunulmuş, ancak bu kesinti kayıtlarının dayanaklarını gösterir deliller sunulmamış, yapılan ek inceleme sonucu kök rapordaki tespitler tekrar edilmiştir.
 Yukarıda değinildiği üzere taraflar arasındaki sözleşmelerin 31.5 maddesinde, yalnızca davalıların değil, tarafların defter ve kayıtlarının delil niteliğini haiz olduğu kararlaştırılmıştır. Taraflar arasındaki sözleşmelerin 21.1 maddesinde cari hesap kaydı mevcut olmakla birlikte, sözleşmelerin davalılar tarafından 01/08/2017 tarihli fesih ihtarnamesi ile sona erdirildiği, ana sözleşmeler ile birlikte, cari hesap sözleşmesinin de son bulduğu, cari hesaba kayıtlı ve sözleşmenin son bulmasıyla muaccel hale gelen alacaklar bakımından 20/07/2018 dava tarihi itibariyle taraflarca yapılmış bir kesin hesap mutabakatı bulunmaması nedeniyle, davacının bakiye cari hesap alacağının tespit ve tahsili için mahkemeye başvurabileceği açıktır. Aksi yöndeki istinaf sebepleri yerinde değildir.

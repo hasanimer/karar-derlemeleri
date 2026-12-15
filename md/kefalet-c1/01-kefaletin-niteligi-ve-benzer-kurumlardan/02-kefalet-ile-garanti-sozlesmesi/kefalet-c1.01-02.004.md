@@ -34,6 +34,8 @@ Bu durumda davalının garanti veren olarak yer aldığı sözleşmenin taraflar
 
 ## İstanbul BAM 13. HD 2024/319 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004612400)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi'nin 22/06/2021 tarih ve 2020/604 Esas - 2021/452 Karar sayılı kararında; "Dava; 2004 sayılı İcra ve İflas Kanunu'nun 67. maddesine göre açılmış itirazın iptali davasıdır.Mahkememizce dava dilekçesi, cevap dilekçesi, İstanbul Anadolu .... İcra Müdürlüğünün ...
 
 …
@@ -47,6 +49,8 @@ akaryakıt satış faturalarını davacı adına olan hesabın borç kısmına, 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/41 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986936800)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi'nin 09/12/2020 tarih ve 2020/63 Esas - 2020/674 Karar sayılı kararında;"Dava; hukuki niteliği itibariyle, dava dışı ... Tic.
 
@@ -66,6 +70,8 @@ Eğer lehtar, garanti edilen alacağın her hangi bir nedenle sona erdiğini idd
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2023/1563 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947028400)
 
 14.4.2016) Davacı taraf her ne kadar hisse devir işleminin yapılmadığını iddia ediyor olsa da bu iddiasının bizzat kendi imzası ile imzaladığı sözleşmede yer alan hükümle çelişmekTE OLDUĞUNU, Davacı tarafın, hisse devir sözleşmesinin geçersiz olduğunu ve yine hisse devir iradesini içermediğini iddia etmekte olduğunu, ancak hisse devir sözleşmesinin (6) numaralı bendinde davacı tarafın hisse devir işleminden doğan alacaklarını teminat altına almak üzere uyuşmazlık konusu şirket hisseleri üzerinden rehin tesisi edileceğinin düzenlenmiş olduğunu, söz konusu bu hususun taraf iradelerinin hisse devri üzerinde uyuştuğuna bir kez daha karine oluşturmakta olduğunu, zira davacı tarafın devir iradesi taşımadığı hisseler üzerinde rehin hakkı tesis etmeyi düşünmesinin hayatın olağan akışına tamamen aykırı olduğunu, Davacı tarafından hangi işlemin yok hükmünde olduğuna ilişkin tek bir somut açıklama bulunmamakta olduğunu, davacının taraflar arasında imzalanmış 11.07.2014 tarihli sözleşmenin hangi sebeplerle yok hükmünde olduğuna ilişkin tek bir iddia ortaya atmamakta olduğunu, taraflar arasındaki sözleşmenin geçerli olduğu hususunun ortada olup hisse devir işleminin usul ve yasaya uygun şekilde
 yapılmış olduğunu, davacı tarafın ortağı olduğu ve bizzat kendi kontrolü altında yapılmış 02.04.2014 tarihli pay defterine kayıt işlemine karşı işlemin yapıldığı tarihten bugüne herhangi bir dava açmadığı gibi bu tarihten sonra yapılan tüm genel kurullarda ortak sıfatıyla hareket eden müvekkil davalının iş ve işlemlerine karşı herhangi bir dava da ikame etmemiş olduğunu, Davacı tarafından hisse devir işleminin gerçekleşmediği yönündeki iddiasının MK anlamında hakkın kötüye kullanılması niteliğinde olduğunu, MK md. 2'nin “Bir hakkın açıkça kötüye kullanılmasını hukuk düzeni korumaz.” hükmüne havi olduğunu, bu düzenlemenin TTK ve bu kanundan doğan uyuşmazlıklar bakımından da uygulama alanı bulan genel nitelikli bir hukuk kuralı olduğunu, yüksek mahkeme tarafından verilmiş bir kararda “Davacılar ile davalı banka arasındaki kredi borcunun, yeniden yapılandırılması çerçevesinde taksitlere bağlandığı dosya içeriğinden anlaşılmaktadır.
@@ -96,6 +102,8 @@ Temlik eden banka vekili 28.06.2012 tarihli genel kredi sözleşmesinde çek gar
 
 ## İstanbul BAM 43. HD 2023/1148 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979643600)
+
 Ortak ve çalışanları ..., hakkında "Kamu Kurum ve Kuruluşlarının Zararına Dolandırıcılık, Resmi Belgede Sahtecilik," suçlarından yargılıma yürütüldüğünü, sanıkların delil yetersizliğinden beraatlerine karar verildiği, kararın temyizi üzerine Yargıtay 15. Ceza Dairesinin 2017/32310 E. 2021/3358 K sayılı ilamı ile eksik delillerin toplanarak hüküm kurulması gerekçesi ile kararın bozulduğu anlaşılmaktadır. Davalı taraf teminat mektubu aslının bankaya iade edilmiş olması nedeniyle sorumluluklarının bulunmadığını savunurken davacı taraf, bankanın teminat mektubu hakkında teyit yazısı düzenlediğini, mektup sahte olsa bile bu yazı nedeniyle sorumlu olduklarını, mektubun iadesi aşamasına muhatap ile bağlantı kurmaları gerektiğini, bankanın bu hususta ihmali bulunduğunu belirterek mektup bedelinin ödenmesi gerektiğini ileri sürmektedir. Hukukumuzda banka teminat mektupları konusunda açık bir düzenleme bulunmamakta, 6098 sayılı TBK’nun 128. maddesinde düzenlenen Üçüncü Kişinin Fiilini Üstlenme kapsamında bir tür Garanti Sözleşmesi olarak değerlendirilmektedir. Garanti veren banka, muhatabın ödeme talebi halinde ancak kendisine ait olan def’ileri ileri sürebilir.
 Teminat mektubunun zaman aşımına uğraması, sahte olması gibi veya teminatın ödenmemesi hususunda mahkemece verilen bir tedbir kararının bulunması halinde ödemekten kaçınabilir. Bu durumların söz konusu olmaması halinde ise, banka ancak ödeme talebinin hakkın kötüye kullanılması mahiyetinde olduğuna dair elinde likit delil bulunması halinde ödeme talebini reddedebilir. Likit delil ile kastedilen ise, bankanın yorumunu eklemeden ödeme talebinin dürüstlük kuralına aykırılığını ortaya koyan delildir. Banka ödeme talebini aldığında durumu derhal lehtara bildirmelidir ki, lehtar talebin haksızlığına ilişkin kendi elindeki likit delilleri bankaya ibraz edebilsin. “İlk talepte ödeme” kaydını havi teminat mektuplarında ise risk banka üzerinde değil lehtar üzerinde olduğundan ödeme talebi halinde esasa ilişkin inceleme yapılmaksızın ödeme yapılması gerekir. Teminat mektubunun, garanti sözleşmesi niteliğinde bulunduğu ve kıymetli evrak niteliğinde olmadığı açıktır.
 
@@ -106,6 +114,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Davacı vekilinin ist
 
 ## İstanbul BAM 14. HD 2023/841 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/903499700)
+
 Sözleşmenin mülga 818 sayılı BK'nın yürürlülükte bulunduğu tarihte imzalandığı dikkate alındığında 818 sayılı BK'nın 484-485. maddeleri kapsamında kefaletin geçerli olduğu, yine kredi sözleşmesinde müteselsil kefil için sözleşmede ayrıca kefalet limitinin bulunmadığı hallerde, geçerli bir kefalet mevcut olup, sözleşmedeki kredi limitinin kefalet limitini de belirlediği, sözleşmenin başında da kredi limitinin 15.000 TL olarak belirtildiği anlaşılmaktadır. Davalı tarafından genel kredi sözlemesinden kaynaklanan alacağın temlik alınması nedeniyle davacının husumet ehliyetinin bulunduğu görülmüştür. Dava konusu alacağın ilk derece mahkemesince isabetli şekilde değerlendirildiği üzere, 5411 sayılı Kanun'un 141. maddesine göre belirlenen zamanaşımı süresinde talep edilmesi nedeniyle zamanaşımına uğramadığı ve süresinde takip başlatıldığı, itirazın iptali davasının yasal bir yıllık süre içinde açıldığı açıktır. Temlik eden banka ile kredi borçlusu şiket arasında düzenlenen genel kredi sözleşmesine davalılar müteselsil kefil olarak katılmışlardır.
 Sözlemede kullanılan ibareler, davalıların üçüncü kişi konumunda olmaları, sözleşmenin garanti sözleşmesinin unsurlarını içermemesi ve davalıların asıl borçlu olarak değerlendirilmelerine gerektirir bir neden bulunmaması nedeniyle davalıların TBK'nın 487. maddesi kapsamında müteselsil kefil oldukları mahkemece isabetli şekilde belirlenmiştir. Kefilin sorumluluğu ile ilgili BK.nun 490.maddesi hükmüne göre kefil, borcun aslı ile beraber borçlunun kusur veya temerrüdünün kanuni neticelerinden de sorumludur. Başka bir anlatımla kefalet limitini geçmemek koşuluyla asıl borçlunun borcundan davalı müteselsil kefillerin sorumlu olacakları açıktır. Mahkemece genel kredi sözlemesinde belirlenen 15.000 TL limit dikkate alınarak kefillerin bu miktardaki ana para borcu yanı sıra, TTK'nın 8. maddesi hükmüne göre sözleme ile belirlenen faiz oranları üzerinden belirlenen akdi ve temerrüt faizlerinden de temerrüde düşen borçlunun sorumlu tutulması yerindedir. Zira temerrüde düşen kefil, asıl borç ile birlikte kendi temerrüdünün sonucu olan borçlardan da sorumlu olup, mahkemece kefilin bu şekilde sorumlu tutulması yerindedir.
 
@@ -114,6 +124,8 @@ Sözlemede kullanılan ibareler, davalıların üçüncü kişi konumunda olmala
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinini ve ... vekilinin istinaf başvurularının ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 53. HD 2023/338 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884761400)
 
 Ticaret Limited Şirketinin garantörlüğü kapsamında bu sözleşmenin imzalanması ise sözleşmede en azından bu yönde bir hüküm ya da bu anlama gelebilecek bir hükmün yer alması gerektiği, bu nedenlerle taraflar arasında imzalanan sözleşmenin kefaleti aşar şekilde garanti sözleşmesi niteliğine haiz olmadığı, kefalet sözleşmesi kapsamında değerlendirmesi gerekeceği ancak sözleşmenin imzalandığı tarih itibariyle yürürlükte olan BK 818 sayılı yasa hükümleri göz önüne alındığında yasal şartları taşımadığı anlaşılmakla davalı ... Ticaret Limited Şirketin sözleşme kapsamında bir sorumluluğunun bulunmadığı kanaatine varıldığı gerekçesiyle, davalı ... İmalat Ltd. Şti. Yönünden açılan davanın pasif husumet yokluğu nedeniyle usulden reddine, davalı ... Tic. Ltd. Şti. Yönünden açılan davanın esastan reddine, karar verilmiştir.Davacı vekili istinafında, dava dilekçesindeki beyan ve iddialarını tekrar etmiş, müvekkili tarafından yapılan toplam 25.000 Euro'luk ödemenin hem taraflar arasında akdedilen 14.04.2011 tarihli sözleşmede hem de müvekkilince davalılara gönderilen Kadıköy ... Noterliği'nin 21.11.2013 tarih ... yevmiye numaralı cevabi ihbarı ile ...
 Ticaret Limited Şirketi tarafından açıkça kabul edildiğini, düzenlenen bilirkişi raporunda "davacının davalılardan, dava tarihi itibariyle 25.000 Euro satım bedelinin iadesine ilişkin alacağı bulunduğu" hususunun açıkça tespit edildiğini, davalılardan ...nin ticaret sicilden terkin edilmesi sebebiyle davaya ... bakımından devam edilmesinin talep edildiğini, TTK'nın 7. Maddesindeki teselsül karinesi gereğince kefil sıfatıyla sorumluluğu bulunan ... bakımından davanın kabulüne karar verilmesi gerektiğini belirterek, kararının kaldırılmasına karar verilmesini talep etmiştir.Taraflar arasındaki uyuşmazlık, 6098 sayılı Türk Borçlar Kanunu 470 ve devamı maddelerinde düzenlenen eser sözleşmesinden kaynaklanmaktadır.
@@ -130,6 +142,8 @@ Yine 6100 sayılı HMK'nın Yetki Sözleşmesi başlıklı 17.maddesi: "Tacirler
 Şubesi olması nedeniyle HMK'nın 10.maddesi gereğince sözleşmenin ifa edileceği yer mahkemesinin de Niğde Asliye Ticaret Mahkemesi olacağı, bu itibarla ilk derece mahkemesinin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığı kanaatine varılarak, davacının istinaf başvurusunun HMK'nın 353/1-b.1. maddesi gereği esas yönünden reddine dair aşağıdaki hükmün kurulmasına karar vermek gerekmiştir.
 
 ## İstanbul BAM 14. HD 2022/1262 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/822961700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Davacı taraf inkar tazminatı talep etmiş olup, alacağın genel kredi sözleşmesine dayalı olduğu, tarafların borç miktarını belirleyebilecekleri ve buna göre de davacı alacağının likit olduğuna kanaat getirildiğinden, davacının kabul edilen 692.582,08 TL asıl, %18 akdi faiz üzerinden hesaplanan 52.636,24 TL işlemiş akdi faiz, 2.631,81 TL işlemiş akdi faizin %5 BSMV'si olmak üzere bulunan 747.850,13 TL dava değeri üzerinden takdiren %20 oranında hesaplanan 149.570,02 TL'nin davalı ... yönünden ,diğer davalılar ...
 

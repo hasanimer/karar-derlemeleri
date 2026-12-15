@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2006/1901 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/900594400)
+
 Davacı vekili, Kavaklıoluk Köyü 1976 parsel sayılı 10541.12 m2 yüzölçümündeki taşınmazın öncesinin, tapu kaydı revizyon gösterilerek tesbiti yapılıp kesinleşen 15620 m2 yüzölçümlü 124 numaralı kadastro parselinden geldiğini, önceki tapu malikinin Orman Yönetimi aleyhine ...
 
 …
@@ -101,6 +103,8 @@ Yine kabule göre ise dava dışı ... tarafındanİzmir 5.Asliye Hukuk Mahkemes
 
 ## Ankara BAM 23. HD 2026/562 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202200500)
+
 Davacı vekili özetle: Davacının davalı kooperatifin üyesiyken üyeliğinin sona erdiğini, kooperatifin davacı aleyhine mali yükümlülük yerine getiremeyeceğini, kooperatifin 25/03/2017 tarihli olağan genel kurul toplantısında alınan kararların davacıyı bağlamayacağını, davacıya kooperatif genel kurul toplantısı için usulüne uygun olarak bir çağrı da yapılmadığını, davalı kooperatifin ek ödeme getirebilmesi için yasanın aradığı nisap ile bir karar almadığını ileri sürerek, davacının davalı kooperatifin üyesi olmadığının tespiti ile davalı kooperatifin 25/03/2017 tarihli olağan genel kurul toplantısında aldığı kararların yoklukla malul olduğunun tespitini talep etmiştir.
 
 Davalı vekili özetle: Davacının davalı kooperatifte 572 ve 1078 numaralı iki adet üyeliğinin bulunduğunu, 572 nolu üyelik için davacının davalı kooperatife anasözleşmenin 61/E maddesinde belirtilen bedeli tam olarak ödemediğini, 1078 nolu üyelik için davacının üyeliğinin halen devam ettiğini, bu üyelik için davacıya bir ilişki kesme belgesi de düzenlenmediğini, bu üyelik için davacıdan anasözleşmenin 61/E maddesinde öngörülen %10 bedelin talep edildiğini, davacının iddia ettiği gibi kooperatif üyesi olmaması halinde genel kurul kararının iptalini talep edemeyeceğini, genel kurulda alınan kararların mevzuata uygun olduğunu savunarak, davanın reddini istemiştir.
@@ -131,6 +135,8 @@ davanın kabulüne karar verilmesi gerekirken, yazılı şekilde eksik incelemey
 
 ## İstanbul BAM 17. HD 2026/296 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198154600)
+
 Davalı ....... ...Kooperatifi vekilinin cevap dilekçesinde özetle; Davalı kooperatif mevcut yönetiminin 2009 yılında göreve geldiğini, eski yönetim tarafından kooperatife ait belge ve kayıtların yeni yönetime tam olarak teslim edilmediğini, mevcut kayıtlarda davacının devir sözleşmesi yaptığının beyan edildiğini ancak ... adına tahsise ilişkin bir kaydın bulunmadığını, davacının hissesini devraldığını beyan ettiği ...'in halen davalı kooperatif üyesi olarak göründüğünü, ancak bahse konu B2 Blok ...numaralı daire için kendisine verilen herhangi bir daire tahsis belgesi ve bu daireye ilişkin bir ödemenin bulunmadığını, Bakırköy 40.
 
 …
@@ -148,6 +154,8 @@ Kooperatifte ferdi ilişkiye geçilmiş ve ortaklarda tapunun verilmesini istemi
 Somut olayda, bağımsız bölümün davalı ... Kooperatifi ortağına tahsis edildiği ve ferdileştirildiği, alınan bilirkişi raporuna göre davacı kooperatif ortağının akçeli yükümlülüklerini tamamen yerine getirdiğinin ispatlanamadığı, tüm edimlerini yerine getirdiği ispat edilemeyen ortağın taşınmazın adına tescilini isteyemeyeceği, bu nedenle mahkemece birleşen davanın reddine karar verilmesi gerekirken kabulüne karar verilmesinde isabetli olmamıştır.
 
 ## İstanbul BAM 17. HD 2026/274 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196565300)
 
 Davalı vekili cevap dilekçesinde özetle; mahkemenin görevli olmadığını, davaya konu taşınmazın Başakşehir İlçesinde olduğundan Küçükçekmece Asliye Hukuk Mahkemesinin görevli olduğunu, davacının taleplerinin zamanaşımına uğradığını, davacının kooperatif ortaklığından doğan borcu nedeniyle ihraç edildiğini, ihraç işlemlerinin yasaya uygun olduğunu belirterek davanın reddini talep etmiştir.
 
@@ -173,12 +181,16 @@ Bakırköy 7. Asliye Ticaret Mahkemesinin 2024/685 Esas, 2024/1051 Karar sayıl�
 
 ## İstanbul BAM 45. HD 2026/266 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200000800)
+
 Sunulan istinaf sebeplerinin incelenmesi:Husumet yönünden inceleme:Sıfat (husumet) davanın esasına yani maddi hukuka ilişkin bir kavram olup dava konusu talep bakımından kimin hak sahibi, kimin yükümlü olduğunu ifade eder. Davada davacı ve davalı olarak yer almakla taraf olarak gösterilenlerin maddi hukuk bakımından gerçekten bu niteliği taşıyıp taşımamaları tümüyle birbirinden farklı kavramlardır. Sıfat, tarafın bir özelliği olmadığı gibi usule ilişkin bir kavram da değildir. Aksine sıfat, davanın taraflarının ihtilaflı maddi hukuk ilişkisinin gerçek süjesi olup olmadığı ile ilgilidir (Pekcanıtez Usul, Medeni Usul Hukuku, Prof. Dr. Hakan Pekcanıtez, Prof. Dr. Muhammet Özekes, Doç. Dr. Hülya Taş Korkmaz, Doç. Dr. Mine Akkan, C.I, s.607). Sıfat, nihai karar verildiğinde, davanın haklı veya haksız olduğunu ifade eder.
 Dava takip yetkisi ve sıfatın davadaki durumunu belirtmek bakımından, davanın yürütülmesi ve karara ulaşmasındaki sürecin dava takip yetkisini, bu sürecin sonunda maddi hukuka yönelik sonucun ise sıfatı karşıladığı söylenebilir (Pekcanıtez Usul, C.I, s.612) Bir subjektif hak kendisinden davalı olarak istenebilecek olan kişi, o hakka uymakla yükümlü (borçlu) olan kişidir (davalı sıfatı, pasif husumet). Mesela, bir alacak davasında davalı olma sıfatı, o alacağın borçlusuna aittir. Alacak davası o alacağın borçlusundan başka bir (üçüncü) kişiye karşı açılırsa, (dava konusu alacağın mevcut olmadığından dolayı değil) davalının davalı (borçlu) sıfatına sahip olmadığından (sıfat yokluğundan, husumetten) dolayı reddedilir (Medeni Usul Hukuku El Kitabı, Prof. Dr. Baki Kuru, Av. Burak Aydın, C.I, s.332).Yukarıda belirtildiği üzere birleşen dava dosyasında, davacı ... tarafından kooperatife ve mütevvaffa ...mirasçılarına yönelik aynı taşınmaza yönelik tapu iptal ve tescil davası açılmış olup, anılan taşınmaz tapu kaydında ... Kooperatifi adına tescil edilmiştir.
 Bilindiği üzere, tescili talep edilen taşınmazın dava tarihi itibariyle tapu kaydında malik olarak gözüken kişi ya da kişilere husumet yöneltilerek dava açılması gerekmektedir. Ancak, mütevvaffa ... mirasçıları tapu kaydında malik olarak yer almadığı açıktır. İş bu nedenle, mütevvaffa ... mirasçıları olan ..., ..., ... ve ... yönünden davanın pasif husumet yokluğu nedeniyle reddine dair karar verilmesi gerekmekte olup, bu husus gözardı edilerek hüküm tesis edilmesi hatalıdır. Aynı zamanda , asıl ve birleşen dava dosyalarının birbirinde ayrı bağımsız davalar olduğu nazara alınarak her dava dosyası yönünden ayrı ayrı hüküm tesis edilmesi gerekirken , tek hüküm kurulması yerinde olmayıp, asıl dava dosyası yönünden davacılar vekilinin bu yönde sunduğu istinaf sebebi yerinde görülmüştür. Davanın esasına dair inceleme:Somut davada, davalı kooperatifin 117 no lu ortağı olarak mütevaffa ... ve ...'un mirasbırakanı ...'a 17.01.1977 tarihinde çekilen kurada dava konusu ... nolu parselde kayıtlı arsanın davalı kooperatif tarafından tahsis edildiği, müteveffanın Eyüp ...
 Noterliğince 16.05.1978/... yevmiye nosu ile düzenlenen devir sözleşmesi ile davalı kooperatifin malik olarak bulunduğu ve uyuşmazlık konusu edilen taşınmazı 1/2 hisse ile ... ve Müteveffa ...'a devrettiği, davalı kooperatifin de muvafakatinin bulunduğu, asıl ve birleşen dosya davacısını destekler mahiyette tanık beyanları bulunduğu nazara alındığında mahkeme tarafından yapılan yargılama sonucunda , davalı kooperatif adına olan tapu kaydının iptali ile 1/2 oranında asıl ve birleşen dosya davacıları adına tapuya kayıt ve tesciline dair karar verilmesi yerinde olup, aksi yöndeki istinaf sebeplerinin reddine karar vermek gerekmiştir HMK'nin 353/(1)-b-2 maddesinde, "Yargılamada eksiklik bulunmamakla beraber, kanunun olaya uygulanmasında hata edilip de yeniden yargılama yapılmasına ihtiyaç duyulmadığı takdirde veya kararın gerekçesinde hata edilmiş ise düzelterek yeniden esas hakkında ..." duruşma yapılmadan karar verileceği hükmü düzenlenmiştir.
 
 ## Ankara BAM 27. HD 2026/262 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199005500)
 
 İnşaat şirketine karşı sözleşme konusu 10 adet dairenin teslim tarihi 31/12/2006 olarak kararlaştırılan tarihine kadar sözleşmeden kaynaklanan tüm yükümlülüklerini yerine getirerek davalı şirkete imalatlarının üzerinde para ödemesine rağmen davalı şirketin inşaatlarını bitiremediği gibi sözleşme ve projesine aykırı işler yaptığını, Ankara 7.Sulh Hukuk Mahkemesinin 2007/119 D.iş sayılı dosyasında yaptırdıkları delil tespitinde alınan bilirkişi raporu ile söz konusu inşaatın B blok yönünden %19, C blok yönünden ise %86 civarında olduğunun tespit edildiğini, buna rağmen davalı şirketin 2007 yılından itibaren müvekkili kooperatiften ödenmeyen hak edişlerinin bulunduğunu ileri sürerek talepte bulunduğunu, davalı şirketin müvekkiline ait 1700 m2 arsa emsali payının bir kısmını proje tadilatı yoluyla kendisine ait A bloka haksız yere kat olarak ilave ettiğini, taraflar arasında akdedilen sözleşmelere istinaden B ve C Blok inşaatların imalatlarının bedelinin davalı şirkete müvekkili tarafından ödendiğini, bu nedenle müvekkilinin anılan sözleşmeler gereğince kendisine verilmesi gereken dairelere hak kazandığını, müvekkili kooperatife ait emsalin davalı şirket tarafından kendi yararına
 olacak şekilde A blok üzerine eklenmesi sonucunda A blokta 1, 2, 3, 4, 45, 46, 47 ve 48 no'lu dairelerin imal edildiğini, söz konusu dairelerin de müvekkiline sözleşme kapsamında devri gereken diğer taşınmazlar ile birlikte tapu kayıtlarının iptali gerektiğini beyanla A blokta yer alan 1, 2, 3, 4, 45, 46, 47 ve 48 no'lu bağımsız bölümler ile B Blokta yer alan 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44 ve C Blokta yer alan 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41, 42, 43, 44 no'lu bağımsız bölümlerin kat irtifakı tapu kayıtlarının ayrı ayrı iptali ile müvekkili kooperatif veya dava sürecinde göstereceği üyeleri adına tapuya tesciline, 07/07/2023 tarihli ıslah dilekçesi ile de ... parsel sayılı gayrimenkul üzerindeki A Blokta yer alan 1, 2, 3, 4, 45, 46, 47, 48 nolu bağımsız bölümler B blokta bulunan 1, 2 ,3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28, 29, 30, 31, 32, 33, 34, 35, 36, 37, 38, 39, 40, 41,
@@ -189,6 +201,8 @@ olacak şekilde A blok üzerine eklenmesi sonucunda A blokta 1, 2, 3, 4, 45, 46,
 Ankara 4. Asliye Ticaret Mahkemesinin 03/10/2024 gün ve 2007/520 Esas, 2024/674 Karar sayılı kararının HMK'nın 353/1-a -4 maddesi gereğince kaldırılmasına …
 
 ## İstanbul BAM 7. HD 2025/2424 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173888400)
 
 Davacı süresi içerisinde gerekli harçları yatırarak istinaf talebinde bulunmuştur. İstinaf dilekçesi karşı tarafa tebliğ edilmiştir. Davacı vekili istinaf dilekçesi ile, taraflar arasında kooperatif hisselerine yönelik sözleşme olduğunu, kooperatif hisselerinin emanet olarak verildiğini, davalının cevap dilekçesi ile bunu kabul ettiğini, mahkeme kararının hatalı olduğunu ve kaldırılmasının gerektiğini bildirmiştir.Davalı ... ...
 
@@ -205,6 +219,8 @@ davanın esasına girerek davacının talebi hakkında HMK 297. Maddesi uyarınc
 ...-Davacı vekilinin istinaf başvurusunun 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 353/...-a/4. maddesi gereğince KABULÜNE,2-Bakırköy 7. Asliye Ticaret Mahkemesi'nin 15/10/2024 tarih, 2023/361 esas 2024/1004 karar sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2025/1833 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184641900)
 
 Dava, davacı yanın davalı kooperatife üye olduğunun tespiti ile diğer davalılar adına kayıtlı olduğu belirtilen taşınmazın davacı adına tapuya kayıt ve tesciline istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın reddine karar verilmiştir.
 

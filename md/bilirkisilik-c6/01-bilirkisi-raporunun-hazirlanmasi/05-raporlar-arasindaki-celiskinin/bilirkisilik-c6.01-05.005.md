@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2023/7052 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007024400)
+
 Davacı vekili dava dilekçesinde; 08.07.2017 tarihinde davalının zorunlu trafik sigortacısı olduğu araçta yolcu olarak bulunan davacının, dava dışı araç ile karıştığı trafik kazası neticesinde davacının yaralanarak %20 oranında maluliyetinin oluştuğunu, hakem heyetine başvuru neticesinde 55.587,75 TL tazminatın hesap edildiğini, talebin ıslah ile yükseltilemeden taleple bağlı kalınarak 2.847,00 TL'ye hükmedildiğini belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla bakiye kalan 52.740,75 TL tazminatın ek dava olarak 03.10.2019 tarihinden itibaren işleyecek faiziyle birlikte 1.553,00 TL maluliyet rapor ücretinin davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -39,6 +41,8 @@ Değerlendirme bölümünün (2), (3), (4) ve (5) numaralı bentlerinde açıkla
 …
 
 ## Yargıtay 4. HD 2023/7051 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007042400)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -60,6 +64,8 @@ Yargılama sırasında makine mühendisinden alınan 23.03.2015 tarihli raporda,
 Değerlendirme bölümünün (2-b) numaralı bendinde açıklanan sebeplerle ... İ.E.T.T İşletmeleri Genel Müdürlüğü vekilinin temyiz itirazının kabulü ile kararının BOZULMASINA;
 
 ## Yargıtay 5. HD 2023/6332 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/914890100)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -83,6 +89,8 @@ Taraf vekillerinin temyiz itirazlarının kabulü ile temyiz olunan Mahkeme kara
 
 ## Yargıtay 8. HD 2023/5624 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982045800)
+
 Davacı ... İdaresi vekili dava dilekçesinde; 32 parsel ... taşınmaz hakkında 20.03.1987 tarihinde açılan tapu iptali ve tescil davası devam ederken 07.01.1992 tarihinde taşınmazın tapu kaydına orman sınırları içeresinde bulunduğuna dair şerh verildiğini, 27.8.1992 tarihinde de davalıların murisi ...'a satılarak devredildiğini ancak yeni malikin davaya dahil edilmediğini, yapılan yargılama sonucunda ... 1.
 
 …
@@ -99,6 +107,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Bölge Adliye Mahkemesi kararının 610
 
 ## Yargıtay 5. HD 2023/5239 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/914604200)
+
 Davalı ... vekili cevap dilekçesinde özetle; dava konusu taşınmaza 1953 yılında ... tarafından kamulaştırmasız el atıldığını, 09.10.1956 tarihinden önce kamulaştırma yapılmaksızın idareler tarafından fiilen kamu hizmetine tahsis olunarak el konulan taşınmazların 221 sayılı Kanun uyarınca kamulaştırılmış sayılacağını, davacı dava açma hakkının zamanaşımına uğradığını, ...
 
 …
@@ -110,6 +120,8 @@ Dairemizce yapılan inceleme sonucu; dava konusu taşınmaza asıl dava dosyası
 Davalı idare vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 7. CD 2023/4090 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912944100)
 
 İlk Derece Mahkemesince yapılan yargılama neticesinde, sanığın aksi kanıtlanamayan savunması dışında atılı suçu işlediğine dair soyut iddiadan başka cezalandırılmasına yeterli, kesin ve somut bir delil bulunmadığından, 5271 sayılı Kanun'un 223 üncü maddesinin ikinci fıkrasının (e) bendi uyarınca beraatine karar verilmiştir.
 
@@ -123,6 +135,8 @@ sebeple ve nerede başladığının tespiti bakımından ek rapor aldırılarak 
 Bölge Adliye Mahkemesi 9. Ceza Dairesinin, 16.09.2021 tarihli ve 2018/4753 Esas, 2021/4045 Karar sayılı kararının 5271 sayılı Kanun’un 302 nci maddesinin ikinci fıkrası gereği, Tebliğname’ye aykırı olarak, oy birliğiyle BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/3691 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987847900)
 
 Davacı vekili; davalı tarafça aleyhinde başlatılan icra dosyasındaki borcunu, asıl ve ferileri ile birlikte ödeyerek ibraname aldığını, bu nedenle davalıya herhangi bir borcu kalmadığını ileri sürerek; ilgili icra dosyasında borçlu olmadığının tespitini ve davalının icra inkar tazminatına mahkum edilmesini talep etmiştir.
 
@@ -139,6 +153,8 @@ O halde Mahkemece; üniversitelerin ... Fakültesi öğretim üyelerinden (grafo
 Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 428 inci maddesi uyarınca davacı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/3327 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982916600)
 
 Davacı vekili dava dilekçesinde; taraflar arasında, TRT’nin radyo ve televizyon yayınlarına ait reklam ortamlarının azami 56 gün süreyle davacı tarafından pazarlanması konusunda 04.11.2015 tarihli sözleşme düzenlendiğini, bu sözleşme ile davacının, belirli bir sabit bedel ödeyerek, TRT’nin sözleşmede yazılı reklam kuşaklarının/sürelerinin satışını kendi nam ve hesabına 3. kişilere yapacağının kararlaştırıldığını, ne var ki, bedelleri ödendiği halde, davalı kurumun taahhütlerine uymadığını, belirlenen reklam kuşaklarının eksik verildiğini ya da hiç verilmediğini, müvekkilinin bu nedenle büyük zarara uğradığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, müvekkilinin mahrum kaldığı net kârının tespiti ile bu kapsamda davalıdan 400.000,00 TL’nin (belirsiz alacak) tahsilini, bu mümkün olmadığı takdirde, davalıya ödenen bedelden, hiç veya gereği kullandırılmayan saniyelere tekabül eden bedelin müvekkiline iadesini talep ve dava etmiş, ıslah yoluyla talebini 9.048.833,00 TL’ye yükseltmiştir.
 
@@ -158,6 +174,8 @@ Bu durumda, mahkemece, yukarıda yapılan açıklamalar nazara alınarak, konusu
 
 ## Yargıtay 6. HD 2023/3042 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972177100)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili şirketin 15.09.2005 tarihinde yapılan ihale ile davalı işletmeye ait beş trafo merkezinde bakım ve güvenlik hizmetleri hariç işletme hizmetleri yükümlülüğünün alındığını, 07.10.2005-01.02.2011 tarihleri arasında 4734 sayılı İhale Kanununun 3/g maddesine istinaden ...tarafından ihale edilen hizmet alımlarında uygulanacak götürü bedel sözleşmesinin imzalandığını, sözleşme süresince davalı işletmenin müvekkili şirketin keseceği hizmet faturalarını eksik hesaplayarak bildirdiği, bunun nedeninin fiyat farkı hesaplanacak değerin bulunmasında toplam hizmet bedelinden düşülmesi gereken işçilere ödenecek ücretlerin sözleşmeye aykırı olarak brüt ücret olarak değerlendirilmesi olduğu, davalı işletmenin hazinece müvekkiline sağlanan teşvik kapsamında verilen %5 prim iadesine de el koyduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 145.819,32 TL(KDV hariç) fiyat farkı alacaklarının ve sosyal güvenlik priminde yapılan %5 indirim konusu 22.394,02 TL olmak üzere toplam 168.213,34-TL'nin doğduğu tarihten itibaren yasal faizi ile tahsiline karar verilmesini talep etmiş, bilahare 23.10.2020 tarihli ıslah dilekçesi ile taleplerinden
 tahsil edilmeyen fiyat farkı istemini 164.550,84 TL'ye yükseltmiştir.
 
@@ -175,6 +193,8 @@ suretiyle gerekçeli ve Yargıtay denetimine elverişli rapor alınıp sonucuna 
 İlk Derece Mahkemesi kararının 2. bentte belirtilen nedenle temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/2389 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/927394400)
 
 Davacı vekili dava dilekçesinde; ... ilçesinde 12 Mart, 14 Mart, 23 Mart 2005 ve 06/06/2005 tarihlerinde meydana gelen depremlerle ilgili ilçe Jandarma Komutanlığı Hizmet Binası ve 10 daireleri lojman inşaatında oluşan hasarlarla ilgili 19/07/2006 tarihli müfettiş raporunda, davalı yüklenici ... İnş. Tic.
 
@@ -194,6 +214,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 12. HD 2023/2270 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899961100)
+
 Davacı -borçlu vekili dava dilekçesinde; takibe dayanak bonoda imzanın müvekkiline ait olmadığından bahisle takibin iptalini talep etmiştir.
 
 …
@@ -212,6 +234,8 @@ Bu durumda ilk alınan rapor ile Adli Tıp Kurumu'ndan alınan rapor arasında �
 
 ## Yargıtay 3. HD 2023/1269 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964510100)
+
 Davacı; davalı şirket ile Nişantaşı Valikonağı Cad. 30 Nolu binadaki satış mağazası için 01.07.1998 tarihli, mağazanın üst katında bulunan 30/2 nolu daire için depo ve ofis için 01.07.2003 tarihli kira sözleşmelerinin imzalandığını, kiralananların mağaza ile birlikte 1. kat 2 nolu bağımsız bölüm ve bodrum katı olduğunu, kira sözleşmesi feshedilmiş olup anahtarların 28.06.2017 tarihinde teslim alındığını, İstanbul 12.
 
 …
@@ -227,6 +251,8 @@ Delil tespiti dosyasında alınan bilirkişi raporunda, sonuç ve kanaat başlı
 İlk Derece Mahkemesi kararının davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/1020 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935594200)
 
 Davacı vekili; davalı şirketten Renault marka 2011 model aracı taşıt kredisi ile satın aldığını, aracı yaklaşık 8 ay kullandığını, aracın 13.000 km iken arka bagaj kapısında, ön tampon sağ kısmında ve sol dikiz aynasında boyanın kendiliğinden kalktığını farkettiğini, akabinde aracı satın aldığı yerin teknik servisine götürdüğünde aracın bu parçalarında boya olduğunun ve bu boyanın fabrika tarafından yapılan bir işlem olduğunun beyan edildiğini, bu nedenle davalının ayıplı mal satması sebebiyle aracının misliyle değiştirilmesini talep ettiğini, yetkili şirketin kanuni hiç bir mesuliyet almadığını belirterek Renault marka 2011 model aracın misli ile değiştirilmesine karar verilmesini talep etmiştir.
 
@@ -245,6 +271,8 @@ Kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/593 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980214700)
+
 Davacı vekili; davalı şirtetin 12.05.2006 başlangıç tarihli, beş yıl süreli kira sözlemesi ile kiracı, diğer davalının kefil olduğunu, davalı kiracının 05.01.2010 tarihli ihtarname ile kira sözleşmesini feshettiğini, anahtarın notere tevdi edildiğini bildirdiğini, notere tevdi edilen anahtarın 14.01.2010 tarihinde teslim alındığını, kiralanana 22.100 TL zarar verildiğinin tespit edildiğini, taşınmazın kiraya verilemediğini ve kira bedelinden yoksun kaldığını, erken tahliye nedeniyle zarara uğradığını ileri sürerek toplam 47.566,65 TL'nin tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -262,6 +290,8 @@ yıpranma payı da düşülmek suretiyle karar verilmesi gerekirken yazılı şe
 
 ## Yargıtay 12. CD 2023/578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880897300)
+
 Mahkemece, Hukukî Süreç başlığı altında (2) numaralı paragrafta bilgilerine yer verilen bozma ilâmına uyulmasına karar verilmiştir.
 
 …
@@ -273,6 +303,8 @@ Kovuşturma aşamasında düzenlenen bilirkişi raporlarının oluş, dosya kaps
 Gerekçe bölümünde açıklanan nedenlerle ... Asliye Ceza Mahkemesinin, 14.03.2022 tarihli ve 2022/181 Esas, 2022/95 Karar sayılı kararında sanık müdafii ve katılan vekilince öne sürülen temyiz sebepleri ve dikkate alınan sair hususlar yönünden herhangi bir hukuka aykırılık görülmediğinden sanık müdafii ve katılan vekilinin temyiz sebeplerinin reddiyle hükmün, Tebliğname’ye uygun olarak, oy birliğiyle ONANMASINA …
 
 ## Yargıtay 12. CD 2023/560 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880308300)
 
 2\. ... Bölge Adliye Mahkemesi 12.
 Ceza Dairesinde yapılan yargılamada, İlk Derece Mahkemesi tarafından alınan bilirkişi raporları arasındaki çelişkinin giderilmesi ve orman mühendislerinin de dahil edildiği yeni bir bilirkişi heyetinden rapor alınması gerektiği kanaati ile bilirkişiler orman yüksek mühendisleri ... ve ... ile makine mühendisi ve aynı zamanda A sınıfı ... güvenliği uzmanı ...'dan alınan 17.03.2017 havale tarihli raporda, ölenlerin her ikisinin de asli kusurlu, sanıklar ... ve ...'nun ise Çitdere Orman İşletme Şefliğine bağlı 80 numaralı bölmeyi Kesim Şartnamesi ve Bölme Teslim Tutanağı ile Tır Köyü Tarımsal Kalkındırma Kooperatifine teslim ettikleri, kooperatif yöneticileri ve aralarında ölen ...'ın da bulunduğu kesim işçilerine 02.03.2015 tarihinde orman işçiliğinde ... güvenliği ile ilgili olarak güvenlik kuralları ve riskler, koruyucu malzeme ekipmanlar ile motorlu testere tekniği konularında bilgilendirme amaçlı arazi tatbikatı yaptıkları, Orman Genel Müdürlüğünün üretimle ilgili 288 sayılı tebliğini eksiksiz olarak uyguladıkları, 2015 yılı kış kesiminde 80 numaralı bölmede 211 adet muhtelif orman ağacının kesileceği ve 7 adet bölmede daha ağaç kesiminin olduğu göz önüne alındığında, görevli iki

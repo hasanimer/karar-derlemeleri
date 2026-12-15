@@ -56,6 +56,8 @@ Türkiye Barolar Birliği Avukatlık Kanunu Yönetmeliğinin 18. maddesinin 2. f
 
 ## Danıştay 8. D. 2024/634 E., 2025/7856 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191624500)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -80,6 +82,8 @@ Soruşturma ile görevlendirilen üye, delilleri toplar, gerekli gördüğü kim
 
 ## Danıştay 8. D. 2022/6971 E., 2025/6420 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183053900)
+
 DAVALI İDARELERİN SAVUNMALARI :
 
 …
@@ -92,6 +96,8 @@ Avukatın tarafına usulüne uygun olarak verilmeyen bir yetkinin tevkil yolu il
 
 ## Danıştay 8. D. 2024/1502 E., 2024/1652 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127308800)
+
 İlk Derece Mahkemesi kararının özeti:...İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; davacının bir yıllık avukatlık stajını yaptığı dönemde 657 sayılı Kanun'a tabi memur olarak çalıştığı, bu hususun 1136 sayılı Kanun'un 72.maddesi kapsamındaki yasak işlerden olduğu ve stajın geçerliliği için anılan maddede yer alan yazılı şartlara tabi olunacağı, ancak, 10/05/2001 tarihinde yürürlüğe giren 4667 sayılı Kanun'la Avukatlık Kanunu'na getirilen geçici düzenlemeden yürürlük tarihi itibarıyla, 09/05/2000-09/05/2001 tarihleri arasında avukatlık stajını tamamlayan davacının da yararlanması gerektiği sonucuna varılmakla, ilgili hakkında 1136 sayılı Kanun'un 72.maddesine göre işlem yapılamayacağı anlaşıldığından Türkiye Barolar Birliği'nin... tarih ve E:..., K:... sayılı kararında hukuka uyarlık bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
 
 …
@@ -101,6 +107,8 @@ Avukatın tarafına usulüne uygun olarak verilmeyen bir yetkinin tevkil yolu il
 Levhadan ve avukatlık ortaklığı sicilinden silme kararı kesinleşinceye kadar ilgili avukat veya avukatlık ortaklığı avukatlık faaliyetini devam ettirme hakkına sahiptir. Şu kadar ki; levhadan silme ve avukatlık ortaklığı sicilinden silme kararı kesinleşinceye kadar avukatın veya avukatlık ortaklığının görevini sürdürmesinde sakınca görülmesi halinde baro yönetim kurulunun istemi ile baro disiplin kurulu avukatı veya avukatlık ortaklığını geçici olarak işten yasaklayabilir." hükmü; "Levhadan silinmeyi gerektiren haller" başlıklı 72. maddesinin 2. fıkrasında ise; "Şu kadar ki, staj sırasında mesleğin onuru ile bağdaşması mümkün olmayan işler müstesna olmak üzere, 11 inci maddede sayılan işlerden biri ile uğraştığı, ruhsatnamenin verildiği tarihten itibaren 5 yıl geçtikten sonra anlaşılan avukat, staj süresi içinde elde ettiği ödemelerin veya gelirlerin tutarının üç katını Baroya ödediği takdirde levhaya yeniden yazılır." hükmü yer almıştır.
 
 ## Danıştay 8. D. 2022/1242 E., 2023/7986 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041539200)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:... , K:... sayılı kararda; davacının, şikayetçi ... hakkında ...
 
@@ -117,6 +125,8 @@ Avukatlık ortaklığı için de baro avukatlık ortaklığı sicilinden silinme
 
 ## Danıştay 13. D. 2019/101 E., 2023/4905 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056721700)
+
 Avukatlık bürosu ile yapmış olduğu iş akdine hukuka aykırı şekilde müdahale edildiği, sözleşme hürriyetinin Anayasa’nın 48. maddesinde ve 6098 sayılı Türk Borçlar Kanunu’nda düzenlendiği, sözleşme hürriyetinin ancak kanunla sınırlanabileceği, sözleşme hürriyetinin hukuk devletinin bir gereği olduğu, temel hak ve hürriyetlere ancak kanunla müdahale edilebileceği, düzenlemenin Anayasa’nın 13. maddesine aykırı olduğu, dava konusu düzenleyici işlemlerin Anayasa ve kanuna uygun olmaları gerektiği, sözleşmedeki edim dengesinin çalışan açısından bozulduğu ileri sürülmektedir.
 
 …
@@ -124,6 +134,8 @@ Avukatlık bürosu ile yapmış olduğu iş akdine hukuka aykırı şekilde müd
 Dava konusu, 13/09/2018 tarih ve 30534 sayılı Resmî Gazete’de yayımlanan, 12/09/2018 tarih ve 85 sayılı Türk Parası Kıymetini Koruma Hakkında 32 Sayılı Kararda Değişiklik Yapılmasına Dair Karar'ın 2. maddesiyle anılan karara eklenen Geçici 8. maddesindeki ve 06/10/2018 tarih ve 30557 sayılı Resmî Gazete’de yayımlanan Türk Parası Kıymetini Koruma Hakkında 32 Sayılı Karara İlişkin Tebliğ (Tebliğ No: 2008-32/34)’de Değişiklik Yapılmasına Dair Tebliğ’in (Tebliğ No: 2018-32/51) 1. maddesiyle yeniden düzenlenen 2008-32/34 no.lu Tebliğ'in 8. maddesinin 23. fıkrasındaki kuralların "Türkiye'de yerleşik kişiler arasında daha önce akdedilmiş yürürlükteki sözleşmeler" yönünden DAVANIN REDDİNE oyçokluğuyla …
 
 ## Danıştay 8. D. 2020/5989 E., 2022/6652 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938491800)
 
 İptali istenen Yönetmelik maddelerinin dayandığı, 11.07.2020 tarihli ve 7249 sayılı Kanun’un ilgili maddeleri ile değişik, 1136 sayılı Kanun’un 44., 50., 66., 77., 82., 114., 177., Ek-1. maddelerinin ve 17.07.2004 tarihli ve 5233 sayılı Terör ve Terörle Mücadeleden Doğan Zararların Karşılanması Hakında Kanun’un 4/2. maddesinde geçen, “Birden fazla Baro kurulan illerde komisyona üye görevlendirilmesi, baroların eşit ve dönüşümlü temsili esas alınarak yapılır.”, 03.07.2005 tarihli ve 5402 sayılı Denetimli Serbestlik Hizmetleri Kanunu’nun 16/1. maddesinde geçen, “Birden fazla Baro kurulan illerde koruma kurullarına temsilci görevlendirilmesi, baroların eşit ve dönüşümlü temsili esas alınarak yapılır.”, 11.03.2010 tarihli ve 5957 sayılı Sebze ve Meyveler ile Yeterli Arz ve Talep Derinliği Bulunan Diğer Malların Ticaretinin Düzenlenmesi Hakkında Kanun’un 10/2. maddesinde geçen, “Birden fazla Baro kurulan illerde hal hakem heyetlerine üye görevlendirilmesi, baroların eşit ve dönüşümlü temsili esas alınarak yapılır.”, 07.11.2013 tarihli ve 6502 sayılı Tüketicinin Korunması Hakkında Kanun’un 66/2. maddesinde geçen, “Birden fazla Baro kurulan illerde il ve ilçe tüketici hakem heyetlerine
 üye görevlendirilmesi, baroların eşit ve dönüşümlü temsili esas alınarak yapılır.” cümlelerinin Anayasa’nın 2., 11, 13., 67., 123., 135. maddelerine çok yönlü aykırı olduğundan, bu maddelerin iptali amacıyla Anayasa Mahkemesi’ne müracaat edilmesi istemidir.
@@ -134,6 +146,8 @@ Dava konusu, 13/09/2018 tarih ve 30534 sayılı Resmî Gazete’de yayımlanan, 
 
 ## Danıştay 8. D. 2022/1452 E., 2022/1612 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783958700)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:… , K:… sayılı kararıyla; şikayetli avukata isnat edilen fiilin hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğunun … Ağır Ceza Mahkemesi kararı ile subuta erdiği ve bu kararın itiraz edilmeyerek 28.05.2019 tarihinde kesinleştiği, … tarihli ve … sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanun söz konusu suçun uzlaştırma kapsamına alınmasının, sözü edilen Mahkeme kararı ile subuta eren suçun niteliğini değiştirmeyeceği, davacının üzerine atılı fiilin Avukatlık Kanunu uyarınca disiplin yönünden değerlendirilmesine engel teşkil etmeyeceği anlaşıldığından, itiraza konu Baro Disiplin Kurulu Kararının esastan incelenerek bir karar verilmesi gerekirken, davacı Bakanlık oluruna uyulmayarak ilk kararda ısrar edilmesine ilişkin dava konusu işlemde hukuka uyarlık bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
 
 …
@@ -141,6 +155,8 @@ Dava konusu, 13/09/2018 tarih ve 30534 sayılı Resmî Gazete’de yayımlanan, 
 1136 sayılı Avukatlık Kanunu'nun "Disiplin cezaları" başlıklı 135. maddesinin 1. fıkrasının (4) numaralı bendinde, işten çıkarma, "avukatın veya avukatlık ortaklığının üç aydan az ve üç yıldan fazla olmamak üzere mesleki faaliyetlerin yasaklanması" olarak tanımlanmakta olup, "3 ay süre ile işten çıkarma" cezasından kaynaklanan davanın, 2577 sayılı İdari Yargılama Usulü Kanunu'nun temyiz kanun yoluna başvurulabilecek davaların tahdidi olarak sayıldığı 46. maddesinin 1. fıkrasının (c) bendinde yer alan "belli bir meslekten, kamu görevinden veya öğrencilik statüsünden çıkarılma sonucunu doğuran işlemlere karşı açılan iptal davası" olarak nitelendirilemeyeceği anlaşıldığından, temyiz yolu açık bulunmayan dava konusu uyuşmazlık hakkında yapılan temyiz başvurusunun esasını inceleme olanağının bulunmadığı sonucuna varılmıştır.
 
 ## Danıştay 8. D. 2016/4373 E., 2020/6357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648454200)
 
 Davacı tarafından, ceza yargılaması safhasına ilişkin ileri sürülen iddialar yönünden yapılan incelemede; bakılan davadaki uyuşmazlığın Avukatlık Kanunu'nun 5/1-a maddesi kapsamında kalan suç sebebiyle aynı Kanunun 74/1. maddesinin uygulanmasından kaynaklandığı, dolayısıyla temyiz incelemesinin de anılan maddelerin somut olaya tatbikinin hukuka uygunluğunun denetimi ile sınırlı olduğu, bu nedenle söz konusu iddiaların bakılan davada incelenmesine hukuken olanak bulunmadığı açıktır.
 
@@ -156,6 +172,8 @@ Açıklanan nedenlerle, davacının temyiz isteminin reddiyle … İdare Mahkeme
 
 ## Danıştay 8. D. 2007/9224 E., 2008/1793 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18355800)
+
 Uyuşmazlık, avukat olan davacıların kınama cezası ile cezalandırılmalarına ilişkin işlem ile işlemin dayanağı olan ... Barolar Birliği Reklam Yasağı Yönetmeliğinin 10. maddesinden kaynaklanmaktadır.
 
 1136 sayılı Avukatlık Yasasının, "Reklam Yasağı" başlıklı 55.maddesinde: "Avukatların iş elde etmek için, reklam sayılabilecek her türlü teşebbüs ve harekette bulunmaları ve özellikle tabelalarında ve basılı kağıtlarında avukat unvanı ile akademik unvanlarından başka sıfat kullanmaları yasaktır.(Ek : 2/5/2001 - 4667/35 md.) Bu yasak, ortak avukatlık bürosu ve avukatlık ortaklığı hakkında da uygulanır.(Ek : 2/5/2001 - 4667/35 md.) Yukarıdaki yasaklara ilişkin esaslar ... Barolar Birliğince düzenlenecek yönetmelikle belirlenir." hükmünü içermektedir.
@@ -168,11 +186,15 @@ Açıklanan nedenlerle; davanın reddine …
 
 ## Danıştay 1. D. 1990/30 E., 1990/46 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18069600)
+
 Diğer taraftan; 1580 sayılı Belediye Kanununun belediyelerin görevlerini belirleyen 15.maddesinin 3.fıkrasında "...lokanta, birahane, gazino, kahvehane, kıraathane, meyhane, han, otel, hamam, sinema, tiyatro, bar, dansing ve emsali yerler..." belediyelerden ruhsat almak zorunda olan iş ve eğlence yerleri olarak sayılmış anılan maddede sayılan işyerleri arasında avukatlık bürosu, noterlik dairesi, muayenehane ve eczaneler bulunmamakta ve bunlar maddedeki "emsalleri" sözcüğünün kapsamına da girmemektedir. Bu nedenle, söz konusu işyerlerinin açılmasıyla ilgili olarak belediyeden ruhsat alınması zorunluluğu da yoktur.
 
 Noterlik daireleri, avukatlık büroları, doktor muayenehaneleri ve eczaneler için mevzuatta öngörülen gerekli ve zorunlu hususları denetleme veya belirli hizmetleri yapma gibi harç alınmasını gerektirecek bir belediye faaliyetinin olmaması, işyerinin kazanç amacı gütmesinin harç alınmasını gerekli ve haklı kılmaması nedenleriyle sözü edilen daire, büro, muayenehane ve eczanelerin belediyeden işyeri açma izni almasına gerek bulunmadığı ve 2464 sayılı Yasanın 81.maddesinde yazılı işyeri açma izni harcına tabi olamayacağı mütalaa kılındı.
 
 ## Yargıtay HGK 2014/844 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84072600)
 
 Dava, Uluslararası Çocuk Kaçırmanın Hukuki Veçhelerine Dair Lahey Sözleşmesi hükümlerine göre, çocuğun mutad meskeninin bulunduğu ülkeye iadesi isteğine ilişkin olup; Sözleşme uyarınca dava, belirlenen merkezi makam adına mahalli Cumhuriyet Başsavcılığı tarafından davaname ile açılmıştır.
 
@@ -181,6 +203,8 @@ Dava, Uluslararası Çocuk Kaçırmanın Hukuki Veçhelerine Dair Lahey Sözleş
 Öte yandan, 1136 S.Avukatlık Kanunu 35/1.maddesinde; “Kanun işlerinde ve hukuki meselelerde mütalaa vermek, mahkeme, hakem veya yargı yetkisini haiz bulunan diğer organlar huzurunda gerçek ve tüzel kişilere ait hakları dava etmek ve savunmak, adli işlemleri takip etmek, bu işlere ait bütün evrakı düzenlemek yalnız baroda yazılı avukatlara aittir” düzenlemesi yer almıştır. Düzenleme karşısında, davacı adına direnme hükmünü temyiz eden ve Türkiye’deki Barolardan birisine kayıtlı bulunmayan Hollanda HAANS Avukatlık Bürosu’nda avukatlık yapan Av.D.R.M de Vos’un bu davada temsil ve dolayısıyla hükmü temyiz yetkisi bulunmamaktadır. Bu nedenle Av.Vos tarafından verilen temyiz dilekçesinin de reddi gerekir.
 
 ## Yargıtay HGK 2009/575 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77085800)
 
 1136 sayılı Avukatlık Kanunu’nun 02/05/2001 gün ve 4667 sayılı Kanunun 30.maddesi ile değişik “Avukatların Birlikte Veya Avukatlık Ortaklığı Şeklinde Çalışmaları” başlıklı 44.maddesine göre, avukatlar, mesleki çalışmalarını aynı büroda birlikte veya avukatlık ortaklığı şeklinde de yürütebilirler. Avukatlık ortaklığı, aynı baroya kayıtlı birden çok avukatın bu Kanuna göre mesleklerini yürütmek için oluşturdukları tüzel kişiliktir. Ana sözleşmesi tip ana sözleşmeye uygun olarak düzenlenen avukatlık ortaklığı, kurucularının kayıtlı bulunduğu baro yönetim kurulu tarafından Baro Avukatlık Ortaklığı Siciline yazılmasıyla tüzel kişilik kazanır. Vekaletnameler ortaklık adına düzenlenir. Ortaklık iş veya davayı takip edecek avukatlara yetki belgesi verir.
 

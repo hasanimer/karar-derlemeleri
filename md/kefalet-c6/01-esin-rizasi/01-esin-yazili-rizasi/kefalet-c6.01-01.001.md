@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay Vergi Dava Daireleri Kurulu 2021/862 E., 2023/102 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888153000)
+
 6098 sayılı Kanun'un 584. maddesinde yer alan "eşin muvafakati"nin, aynı Kanun'un 581. maddesinde düzenlenen "kefalet" müessesesi kapsamında değerlendirilemeyeceği, eş muvafakatinin, sözleşme ilişkisinden doğan bir yükümlülük niteliğinde olmadığı, Kanun'dan doğan bir ödev olduğu, eş muvafakatinin eş için ya da aile birliği için kazandırıcı ve gelir getirici bir işlem niteliğinde olmadığı dolayısıyla sırf eşin menfaatini koruma ve aile birliğinin devamlılığını sağlama ile sınırlı olduğundan kâğıdın hükmünde yararlanma halinin vukua gelmediği, bu nedenle dava konusu işlemin hukuka aykırı olduğu belirtilerek aksi yöndeki kararın bozulması gerektiği ileri sürülmektedir.
 
 …
@@ -38,6 +40,8 @@ Borçlu ... yönünden davaya konu kira sözleşmesi, kanunun yürürlüğe gird
 İstanbul 13. İcra Hukuk Mahkemesinin 30.01.2024 tarih ve 2023/458 E.-2024/97 K. sayılı kararının (BOZULMASINA)
 
 ## Yargıtay 3. HD 2025/3756 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158346200)
 
 Davacı vekili, müvekkilinin dava dışı asıl borçlu...'ya elden ve banka yoluyla para verdiğini, ancak asıl borçlu tarafından dolandırıldığını, asıl borçlunun borcunu kabul ederek taraflar arasında 30.05.2022 tarihli sözleşmenin imzalandığını, sonrasında asıl borçlunun şehri terk ederek birçok kişiyi dolandırması ve saadet zinciri kurduğunun anlaşılması üzerine savcılığa şikayette bulunduklarını, bunun üzerine ...'ın babası olan davalının borcu ödemeyi üstlendiğini, hatta teminat olarak taşınmazların verileceğinin belirtildiğini, ancak tapuda devrin yapılmaması üzerine davalı hakkında icra takibi başlatıldığını, davalının itirazı üzerine asıl borçlu ...'a yönelik de takip yaptığını, ancak asıl borçlunun da takibe itiraz ettiğini, asıl borçlunun diğer alacaklılara ilişkin borçlarını bir şekilde ödeyerek kapattığını, ancak geriye sadece müvekkilinin alacağının kaldığını, davalının haksız olarak ihtar çekerek sözleşmeden döndüğünü, taraflar arasında imzalanan sözleşmenin TBK'nın 196. maddesinde düzenlenen borcun dış yüklenilmesi olduğunu, bu sözleşme ile asıl borçlunun borçtan kurtulduğu, onun yerini borcu üstlenen kişinin aldığını, borcu üstlenen davalı yönünden takibe konu sözleşmenin
 bağlayıcı olduğunu, davalının, sözleşmenin hile ve korkutma ile yapıldığı iddiasının doğru olmadığını, sözleşmenin gerek asıl borçlunun gerekse davalının vekilinin bilgilendirmesi, onayı ve imzası ile imzalandığını, Mahkemece sözleşmenin borcun üstlenilmesi olarak kabul edilmesi dahi TBK'nın 201. maddesi uyarınca borca katılma sözleşmesi olarak kabul edilmesi gerektiğini ve davalının müteselsilen sorumlu olacağını ileri sürerek; itirazın iptali ile takibin devamına ve davalının icra inkar tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
@@ -58,6 +62,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 11. HD 2024/1812 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051039100)
+
 Davalılar vekili cevap dilekçesinde; davacı temlik eden bankanın davalıların murisi ...'e farklı tarihlerde kefil sıfatı ile genel kredi sözleşmeleri imzalattığını, icra takibinde talep edilen tutarın kefalet limitini aştığını, kredi szölşmelerindeki kefalet miktarı ve müteselsil kefil olduğunun murisin el yazısı ile yazılmadığından kefalet sözleşmesinin geçersiz olduğunu, alacak rehinle temin edilmişse rehinin paraya çevrilmesinde önce kefile başvurulamayacağını, kefalet süresi 10 yıl olup, bu sürenin geçtiğini, kefilin kefalet sözleşmesinden sonra doğan borçlardan sorumlu olduğunu savunarak davanın reddi ile kötü niyet tazminatına karar verilmesini istemiştir.
 
 …
@@ -72,6 +78,8 @@ Tüm bunlarla birlikte, sözleşmenin 70 inci maddesinde ise kefilin, müşterin
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/365 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730059900)
 
 Davacı vekili, müvekkilinin 50 adet büyükbaş hayvanını dava dışı ... Ürünleri İnşaat Gıda San. ve Tic. Ltd. Şti.'ye sattığını, karşılığında şirket yetkilisi ...'ın 49.780,00 TL bedelli bono imzaladığını, bono bedeli ödenmeyince ... aleyhine başlatılan Antalya 1.
 
@@ -92,6 +100,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 19. HD 2019/5520 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560404400)
+
 Davacı vekili, davalılardan ... Motorlu Araçlar Otomotiv Tic. Ltd.
 
 …
@@ -110,11 +120,15 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalılar vekilinin sa
 
 ## Yargıtay 12. HD 2017/9442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/354306400)
+
 TBK 584’e göre kefil olmak isteyen kişi kefalet sözleşmesi yapacağı sırada evli ise eşinin rızasını alması gerekir. Bunun için eşlerden birinin mahkemece verilmiş bir ayrılık kararı olmaması veya yasal olarak ayrı yaşama hakkının doğmaması gerekir. Eşinin rızasının kefalet sözleşmesinden önce veya en geç kurulması anında verilmiş olması şarttır.
 
 Aynı maddenin ikinci fıkrası ile birinci maddesine 6455 sayılı Kanunun 77. maddesi ile 28.08.2013 tarihinde eklenen fıkrada eşin rızasının aranmayacağı hal ve konular ayrı ayrı belirtilmiştir.
 
 ## Yargıtay 19. HD 2016/13868 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/277162600)
 
 Mahkemece, asıl borçlu şirket ve kefillerden ... hakkındaki talep kabul edilmiş, diğer kefil ...'un şirket ortağı olduğu dosya kapsamından anlaşılamadığı gibi eşinin rızasına dair bir belge de sunulmadığından bu kişi yönünden ihtiyati haciz talebinin reddine karar verilmiş, karar ihtiyati haciz talep eden vekilince temyiz edilmiştir.
 
@@ -126,6 +140,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, ihtiyati haciz isteyen alacaklı banka
 
 ## Yargıtay 12. HD 2015/24880 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/138153300)
+
 Alacaklı tarafından bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile borçlular E... D... ve Ş.. Ö.. aleyhine yapılan takibe karşı bonoda kefil olarak adı yazılı olan Ş.. Ö.. tarafından senette imzasının bulunmadığı ve kefaletin Türk Borçlar Kanunu'nun 584. maddesi uyarınca geçerli olmadığı belirtilerek hakkındaki takibin iptali talep edilmiş, mahkemece şikayetin kabulü ile takibin davacı kefil Ş.. Ö.. yönünde iptaline karar verildiği görülmüştür.
 
 Somut olayda, takip dayanağı bononun incelemesinde kefil olarak gösterilen Ş.. Ö..'in adının karşısında imzasının bulunmadığı anlaşılmıştır. Takip dosyası içerisinde bu borçlunun icra kefili olduğuna dair bir tutanak da tespit edilememiştir. Ayrıca alacaklı vekilinin temyiz dilekçesinde, şikayetçi borçlunun takibe ilişkin olarak icra kefaletinin olmadığını belirtmesi karşısında, mahkeme gerekçesindeki icra kefaletine ilişkin tespitler doğru değildir.
@@ -135,6 +151,8 @@ Somut olayda, takip dayanağı bononun incelemesinde kefil olarak gösterilen Ş
 SONUÇ: Alacaklının temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 11. HD 2015/9885 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/125423100)
 
 Mahkemece, iddia ve tüm dosya kapsamına göre, asıl borçlu ve kefile ihtarnamenin tebliğ edildiği, kredi sözleşmesinin 6098 Sayılı TBK'nın yürürlük tarihinden sonra yapıldığı, kefilin evli olduğu, gerek sözleşme tarihinin kefil tarafından elle yazılması, gerekse eşin rızasının bulunması hususlarının kefalet sözleşmesinin kurucu ve emredici hükümleri olarak düzenlendiği, dosya kapsamında bu unsurların yerine getirildiğinin sabit olmadığı gerekçesiyle 18.415,62 TL borcu karşılayacak şekilde asıl borçlu N.. T..'ün menkul ve gayri menkul malları ile üçüncü şahıslardaki hak ve alacakları üzerine ihtiyati haciz konulmasına, kefil Y..
 
@@ -146,6 +164,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle ihtiyati haciz kararı verilmesini iste
 
 ## Yargıtay 12. HD 2014/29790 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85584300)
+
 Alacaklı tarafından borçlu K.. A.. vs. hakkında kambiyo senetlerine mahsus haciz yoluyla yapılan icra takibi üzerine 07.05.2014 tarihinde borçlu adresinde yapılan haciz nedeniyle düzenlenen haciz tutanağında şikayetçi N.. A..'ın icra kefili olduğu ve adı geçenin henüz icra emri tebliğ edilmeden 12.05.2014 tarihinde icra mahkemesine yaptığı başvuruda, eşinin rızası bulunmaması nedeniyle TBK'nun 584. maddesi uyarınca geçersiz olduğunu ileri sürerek icra kefaletinin iptalini istediği anlaşılmıştır.
 
 …
@@ -154,6 +174,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2014/22238 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/87690700)
+
 Alacaklı tarafından borçlular hakkında kambiyo senetlerine mahsus haciz yoluyla yapılan icra takibinde 16.05.2013 günü borçlu adresinde yapılan hacizde düzenlenen haciz tutanağında şikayetçi ...'ın icra kefili olduğu ve adı geçene henüz bir icra emri tebliğ edilmeden 23.05.2013 tarihinde icra mahkemesine başvurusunda eşinin rızası bulunmaması nedeniyle BK. 584. maddesi uyarınca icra kefaletinin geçersiz olduğunu ileri sürerek iptalini istediği anlaşılmıştır.
 
 …
@@ -161,6 +183,8 @@ Alacaklı tarafından borçlular hakkında kambiyo senetlerine mahsus haciz yolu
 SONUÇ: Şikayetçinin temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK. 366. ve HUMK. 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 19. HD 2013/10719 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/100729700)
 
 Dava; genel kredi sözleşmesinden kaynaklanan alacağın tahsili amacıyla başlatılan icra takibine itirazın iptali istemine ilişkindir.
 
@@ -265,6 +289,8 @@ Zira tarafların iddia, savunma ve gösterdikleri delillere ilişkin ilk derece 
 Manisa Asliye Ticaret Mahkemesince verilen 14.10.2025 gün ve 2025/577 D.İş 2025/565 K. sayılı kararının karşı taraf borçlu..... yönünden KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2026/728 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204450400)
 
 Mahkemece; İstanbul Ticaret Sicili Müdürlüğü'ne müzekkere yazılarak davalı şirket ... Ltd Şti'nin ortaklarını ve yöneticilerini gösterir kayıtların getirtildiği, 14.11.2017 tarihinden itibaren davalı ...'ın davalı şirketin tek ortağı ve yetkilisi olduğu, TBK nın 584 maddesine 6455 sayılı kanunla eklenen 3. fıkrasına göre davalı ...'ın davalı şirkete verdiği kefalet için eşinin rızası gerekmediğinden davalılar vekilinin bu konuya ilişkin istinaf nedeni yerinde görülmemiştir.
 

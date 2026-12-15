@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2024/392 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019036400)
+
 …
 
 : Dava, cari hesap ekstresine dayalı olarak başlatılan icra takibine vaki itirazın iptali davasıdır. İstinafa gelen uyuşmazlık temelde, asıl alacağın ödenmesi halinde icra takibine ilişkin harç, masraf ve vekalet ücreti yönünden takibin devamı yönünde karar verilip verilemeyeceği noktasındadır. Davacı takip alacaklısı tarafından, davalı takip borçlusu hakkında, İstanbul Anadolu ... İcra Müdürlüğünün ... Esas sayılı takip dosyasında, "cari hesap borcu" sebebine dayalı olarak 52.857,69 TL asıl alacağın tahsili istemiyle 16/12/2016 tarihli takip talebi ile ilamsız icra takibi başlatılmış, itiraz üzerine takip durmuştur. Davacı tarafça, 2004 sayılı İcra ve İflas Kanunu(İİK)'nun 67. maddesi uyarınca itirazın iptaline karar verilmesi istemiyle eldeki dava açılmıştır. İcra takibine konu asıl alacağın 20/12/2016 tarihinde ödendiği taraflar arasında uyuşmazlık konusu değildir. Davacı takip alacaklısı takip talebinde alacağın icra masrafları ve ücret-i vekalet ile birlikte tahsilini istemiştir.
@@ -32,6 +34,8 @@ Zira HMK'da düzenlenen ve taraflarca verilecek dilekçeler, süreleri içinde b
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/283 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004696900)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 26/05/2021 tarih 2019/1119 Esas - 2021/388 Karar sayılı kararında; "Dava, genel kredi sözleşmesinden kaynaklı itirazın iptaline ilişkindir.Her ne kadar davalı icraya itirazında bir sözleşme yapmadığını ve borcu kabul etmediğini ileri sürmüş ise de, davacı tarafça sunulan kredi sözleşmesi, hesap özetleri ve ihtarname nazara alındığında, davalının itirazının yersiz olduğu, kredi sözleşmesi imzalanıp kredinin de kullanıldığı görülmüştür.
 
@@ -45,6 +49,8 @@ E. sayılı dosyasına bila tarihli dilekçe ile itiraz edilmiş olup haksız ol
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KABULÜ ile; İstanbul 21. Asliye Ticaret Mahkemesi 26/05/2021 tarih ve 2019/1119 Esas-2021/388 Karar sayılı kararının HMK'nın 355 ve 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2024/98 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992367300)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 09/06/2022 tarih ve 2015/1025 Esas - 2022/567 Karar sayılı kararı ile;
 " ....Somut olaya dönüldüğünde;Vekilin iade borcu, hesap vermesi veya sözleşme ilişkisinin sona ermesi ile muaccel olacağından, TMSF Denetleme Dairesinin 30/01/2006 tarih R1 Sayılı raporu ile davalı hakkında 09/02/2007 havale tarihli şikayet dilekçesi ile Şişli Cumhuriyet Başsavcılığına suç duyurusunda bulunulduğu, davalının ise soruşturma dosyasına 09/02/2007 havale tarihli dilekçe sunduğu, Adalet Bakanlığı Ceza İşler Genel Müdürlüğünün 13/11/2008 tarihli ''olur''u ile davalı hakkında soruşturma izni verilmediği, aynı zamanda davalı adına takip konusu bedellerin tahsili için ödemeye çağrı mektubu gönderildiği ve ödemeye çağrı mektubunun davalıya 13/07/2006 tarihinde tebliğ edildiği, davalı vekilin hesap verme sürecinin 09/02/2007 tarihli suç duyurusu ile başladığı, davalının vekalet sözleşmeleri kapsamında fazladan tahsil ettiği bedeli iade borcunun hesap vermeye başlaması ile muaccel hale geldiği, davalının 09/02/2007 tarihli dilekçe ile şikayetten haberdar olduğu ve vekalet görevi ile ilgili şikayetlere yönelik savunmada bulunarak hesap vermesi ile alacağın muaccel hale geldiği, davaya esas takibin ise 09/02/2007 tarihinden itibaren 5 yıllık zaman aşımı süresi geçtikten sonra
@@ -60,6 +66,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 
 
 ## İstanbul BAM 9. HD 2023/1943 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966810800)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -73,6 +81,8 @@ Davacı vekilinin, kararın gerekçesi ile hüküm arasında çelişki olduğu, 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekili ve davalı vekili vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2023/1833 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044999500)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "... her ne kadar dosyada alınan muhasip bilirkişi raporundaki hesaplamalara göre davalının 2.035,00 USD demuraj alacağı bulunduğundan bahsedilmişse da dava dışı fiili taşıyan ... şirketinden celp edilen belgelere göre davalının demuraj alacağının ancak fiili taşıyana ödediği 480,00 USD ile sınırlı olduğu mahkemece kabul edilmiştir.
 
@@ -88,6 +98,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. mad
 
 ## İstanbul BAM 12. HD 2023/1531 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/955102500)
+
 …
 
 : Davacı şirket hakkında, davalı şirket tarafından Büyükçekmece ... İcra Dairesi'nin ... E. sayılı icra takibiyle cari hesaptan kaynaklanan 647.651,33-TL alacağın tahsili talep edilmiş olup takibin davacının itirazı üzerine durduğu, devamında davacı şirket ile davalı şirketin temsilcileri arasında, tarafların vekili hazır bulunmaksızın 26/11/2014 tarihinde "Protokol ve İbraname" başlıklı anlaşma imzalandığı, bahsi geçen protokolle asıl alacak ve ferilerle birlikte dosya borcunun 165.000-USD olduğu hususunda mutabakata vardıkları, davalı alacaklının icra dosyasına konu borçla ilgili fazlaya dair tüm haklarından feragat ile dosya borçlusu olan davacından hiç bir hak ve alacağının kalmadığını belirterek ibra ettiği, davalı alacaklının takipte görev yapan vekilinin ücret alacağı ile ilgili ayrıca bir hüküm bulunmadığı, davalı alacaklının icra dosyasında görev yapan vekili Av. ... tarafından Büyükçekmece ... İcra Dairesi'nin ...
@@ -98,6 +110,8 @@ Esas sayılı dosyasından 38.906,05-TL asıl 230,24-TL işlemiş faiz alacağı
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun KABULÜNE, İstanbul Anadolu 11. Asliye Ticaret Mahkemesi'nin 2020/464 Esas - 2020/507 Karar sayılı 04/12/2020 tarihli kararının, HMK.'nun 353(1)b-2 gereği KALDIRILMASINA "Davanın kısmen kabulüne; 28.850 …
 
 ## İstanbul BAM 44. HD 2023/1147 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946391100)
 
 İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Dava, 2004 sayılı İİK'nın 67. maddesi gereğince saklama sözleşmesinden kaynaklanan alacağın tahsili için başlatılan ilâmsız icra takibine davalı tarafça yapılan itirazın iptali ve icra inkâr tazminatı istemine ilişkindir.6100 sayılı Hukuk Muhakemeleri Kanununda iki temel yargılama usulü düzenlenmiştir. Bunlar; yazılı (m.118-186) ve basit (m.316-322) yargılama usulleridir. 6100 sayılı HMK’nun “Basit yargılama usulüne tabi dava ve işler” başlıklı 316. maddesinin (g) bendi düzenlemesi uyarınca; “Diğer kanunlarda yer alan ve yazılı yargılama usulü dışındaki yargılama usullerinin uygulanacağı belirtilen dava ve işler” basit yargılama usulüne tabidir.
 Basit yargılama usulünde tahkikat tamamlandıktan sonra, yazılı yargılama usulünde olduğu gibi sözlü yargılama için ayrı bir kesit öngörülmeyip bunun için ayrıca süre verilmeyeceğinden, hakimin tahkikatın tamamlandığı duruşmada hazır olan tarafın son beyanını alıp yargılamanın sona erdirip hükmünü tefhim etmesinde 6100 Sayılı HMK.nun 321. maddesi hükmüne aykırı bir yön bulunmadığı, 24/09/2019 tarihli celsede ilk derece mahkemesince yargılamanın basit yargılama usulüne uygun olarak yürütülüp tamamlandığı anlaşılmakla davalı vekilinin usule ilişkin aleyhe istinaf itirazları yerinde görülmemiştir.Esasa ilişkin istinaf itirazlarının incelenmesinde; 6100 sayılı Hukuk Muhakemeleri Kanununun 357/1 maddesi gereği, Bölge Adliye Mahkemesince re'sen gözönünde tutulacaklar dışında, ilk derece mahkemesinde ileri sürülmeyen iddia ve savunmalar dinlenemez, yeni delillere dayanılamaz.
@@ -127,6 +141,8 @@ Davalı ... vekili davacı ile sadece aylık 1.000,-TL vekalet ücreti üzerinde
 
 ## İstanbul BAM 43. HD 2023/154 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871832400)
+
 Bu kapsamda davalı-kefiller ... ve ... bakımından açılan itirazın iptali davasının dava şartı yokluğu nedeniyle reddi ve buna bağlı olarak davalılardan ... ve ... yararına karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi’nin 7/2. maddesi uyarınca Tarifenin ikinci kısmının ikinci bölümünde yazılı miktarları geçmemek üzere üçüncü kısımda yazılı avukatlık ücretine hükmolunması gerekmekte iken dava esastan reddedilmiş gibi anılan davalılar yararına fazla vekalet ücretine hükmedilmesi doğru görülmemiştir.2004 sayılı İcra ve İflas Kanunu(İİK)'nun 67/2. Maddesine göre, itirazın iptali davasında takibinde haksız ve kötü niyetli görülürse alacaklının diğer tarafın talebi üzerine iki tarafın durumuna, davanın ve hükmolunan şeyin tahammülüne göre, red veya hükmolunan meblağın yüzde yirmisinden aşağı olmamak üzere, uygun bir tazminatla mahkum edileceği düzenlenmiştir.Hukuk Genel Kurulunun 23.03.1974 tarihli ve 1971/8-143 E., 1974/262 K. sayılı kararında da vurgulandığı üzere dava açan kişinin kötüniyetli olması, yani hiçbir hakkı olmadığını bilmesi ya da durumu icabı bilmesi gerektiği hâlde sırf aleyhine dava açtığı kişiyi ızrar kastı taşıması gerekmektedir.
 Kendisini haklı bilerek dava açan kişinin davasının reddedilmesi hâlinde maddenin uygulanması düşünülemez(Yargıtay HGK'nın 08.04.2021 tarih ve 2017/1-1228 E. - 2021/443 K. sayılı kararı).Görüldüğü üzere, borçlu lehine tazminata hükmedilebilmesi için alacaklının takibinde haksız olması yeterli olmayıp aynı zamanda kötüniyetli olması gerekir. Eldeki davada davalı-kefiller ... ve ... yönünden her ne kadar takip haksız ise de davacının takibinde kötü niyetli olduğu ispatlanamamıştır. Bu nedenle mahkemece davalı-kefiller ... ve ... lehine kötüniyet tazminatına hükmedilmesi doğru görülmemiştir.Davacı tarafça davalı-kefil ...'ün kendi kefaletinin sonuçlarından sorumlu olduğu ileri sürülmüştür. TBK'nın 589/1. maddesi gereği kefil, kefalet limiti ve kendi temerrüdünün sonuçlarından sorumludur. Kefil asıl borçlunun, asıl borcu ile temerrüt faizi borcundan kefalet limiti kadar sorumludur. Ancak kendi temerrüdü oluştu ise bu aşamadan sonra limit ile sınırlı olmaksızın kendi sorumluluğu başlar.
 
@@ -138,6 +154,8 @@ Bu nedenle davacı vekilinin davalı-kefil ...'ün sorumluluğuna ilişkin istin
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; Davacı vekilinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2023/127 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868582800)
 
 Davacılar vekili dava dilekçesinde: müteveffa ...'in 22/09/2018 tarihinde Çankırı Merkez Ufuk Sokak ile Kamelya Sokak kavşağı üzerinde ... ve ... plakalı araçlar arasında meydana gelen trafik kazasında vefat ettiğini, davacı ...’in desteğin eşi, diğer davacıların ise çocukları olup, zarar gören 3. kişi konumunda bulunduklarından ve müteveffadan maddi yönden düzenli ve eylemli bir yardım aldıklarından destekten yoksun kalma tazminatı talep etme yetkisini haiz olduğunu, kazanın gerçekleşmesinde müteveffanın herhangi bir kusurunun bulunmadığını, destek kusurlu olsa dahi kusurun davacılara yansıtılmasının mümkün olmadığını belirterek ...'in destekten yoksun kalma maddi zararlarına mahsuben şimdilik 50.000,00-TL, ... için şimdilik 10.000,00-TL,... için şimdilik 10.000,00-TL, toplamda 70.000,00-TL destekten yoksun kalma tazminatının temerrüt tarihi olan 08.11.2018'den itibaren hesaplanacak artan oranlardaki avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiş;
 28.08.2020 tarihli bedel artırım dilekçesi ile davacı ... için toplam 351.132.58-TL, davacı ... için toplam 40.011.69-TL, davacı... için toplam 89.752.26-TL destek tazminatının davalılardan tahsilini istemiştir.

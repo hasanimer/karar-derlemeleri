@@ -22,11 +22,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 37. HD 2024/431 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002572000)
+
 K A R A R Malkara Asliye Hukuk Mahkemesince, "...işbu dava tarihinin 01/09/2021 tarihinden sonra olduğu ve yukarıda açıklandığı üzere Tekirdağ Asliye Ticaret Mahkemesinin yargı çevresinin ise Tekirdağ ili mülki sınırları olarak belirlenmesine karar verildiği ve faaliyete de 01/09/2021 tarihinden itibaren geçtiğinden Asliye Ticaret Mahkemesi sıfatıyla bakılması gereken iş bu dosyanın Tekirdağ Asliye Ticaret Mahkemesine görevsizlik ile gönderilmesine..." denilmek suretiyle görevsizlik kararı verilmiştir. Tekirdağ Asliye Ticaret Mahkemesi ise, "...dava ve satış vaadi sözleşmesine konu taşınmazın mesken niteliği ile davalı kooperatif adına tapuda kayıtlı olduğu dosyada mevcut tapu kaydından anlaşılmaktadır. Davacı ile davalı kooperatif arasında dava konusu mesken niteliğindeki taşınmaza ilişkin satış vaadi sözleşmesi akdedildiği, satış vaadi sözleşmesinin usul ve yasaya uygun şekilde noterde resmi şekilde düzenlendiği sabittir. Davacının davalı kooperatifin ortağı ve üyesi olduğu iddia edilmemiş, buna ilişkin belge, bilgi ve kayıt sunulmamıştır.
 Davacı ile davalı kooperatif arasında ortaklık ve üyelik ilişkisi bulunmadığından uyuşmazlığın 1163 sayılı Kooperatifler Kanunun 99.maddesine göre ticari dava olduğunun ve uyuşmazlığın çözümünde asliye ticaret mahkemesinin görevli olduğunun kabulü ile mümkün değildir. Davacı ile davalı kooperatif arasında imzalanan gayrimenkul satış vaadi sözleşmesinden kaynaklanan tapu iptali ve tescil davasında görevli mahkeme genel mahkeme olup asliye hukuk mahkemesidir. Davaya bakmaya Malkara Asliye Hukuk Mahkemesinin görevli olduğu..." gerekçesiyle görevsizlik yönünde karar vermiştir. Dava, davacıların murisi ile davalılar arasında yapıldığı iddia olunan kat karşılığı inşaat sözleşmesine istinaden davacının murisine kura ile bırakılacak 3 adet bağımsız bölümden teslim edilen 2 adet taşınmaz haricinde kalan 1 adet taşınmazın tapusunun devredilmediği gerekçesiyle davalı kooperatifin elinde kalan 3 numaralı bağımsız bölümün tapusunu iptali ile mümkün olmadığı takdirde tazminat ve ayrıca, kura çekme imkanı kalmadığından 3 numaralı bağımsız bölümün diğer taşınmazlara göre değerinin düşük olması halinde denkleştirici adalet ilkesine göre tespit edilecek değer farkının tahsili istemine ilişkindir.
 1163 sayılı Kooperatifler Kanunu'nun 99. maddesi uyarınca Kooperatifler Kanunu'ndan kaynaklanan hukuk davalarının tarafların sıfatlarına bakılmaksızın ticari dava olduğu kabul edilmişse de, taraflar arasındaki uyuşmazlığın, kat karşılığı inşaat sözleşmesinden kaynaklanmış olması ve davacılar murisinin kooperatif ortağı olmayıp, arsa maliki olması ve yine, kooperatifler kanunda düzenlenen herhangi bir husustan kaynaklanan uyuşmazlığın bulunmuyor olması karşısında, Kooperatifler Kanunu'nun anılan hükmünün somut olayda uygulama yeri bulunmamaktadır. Davacıların murisinin tüketici sıfatı da bulunmadığına göre taraflar arasında münakid olduğu iddia olunan mülkiyeti nakil borcu doğuran sözleşmeye dayalı açılan davaya bakmak görevi HMK 2. maddesi uyarınca genel mahkeme olan asliye hukuk mahkemesidir.
 
 ## İstanbul BAM 17. HD 2024/345 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009567100)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; kooperatif üyelerine getirilecek maddi yükümlülüklerin talep edilebilmesi için öncelikle Genel Kurul Kararına ihtiyaç bulunduğunu, bu kapsamda davacının iptal edilmeyen kesinleşmiş genel kurul kararları gereği davalıdan tahsilini talep edebileceği miktarın tespiti için dosyanın bilirkişiye tevdii edildiği, düzenlenen 24.06.2020 tarihli raporun ayrıntılı ve denetime elverişli olduğu davacı kooperatifin 875,00TL asıl alacak, 243.08 TL gecikme faizi olmak üzere toplam 1.118,08 TL'nin tahsilini, takip tarihinden itibaren asıl alacağa işleyecek (aylık %1,5) gecikme faizi ile birlikte davalıdan talep edebileceğinin tespit edildiği, iş bu raporun hükme esas alınmak sureti ile açılan davanın kısmen kabulüne davalının Bakırköy ...
 
@@ -46,6 +50,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere, 1-Davacı vekilinin isti
 
 ## İstanbul BAM 17. HD 2024/236 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003461700)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; davacılar, davalı kooperatifin 11.06.2017 tarihinde yapılan olağan genel kurulunda gündemin 6,8 ve 9 nolu maddeleri ile alınan kararların iptali istemi ile huzurdaki davayı açmış iseler de, iptale konu maddeler konusunda 23.06.2018 tarihinde yapılan genel kurulda yeni kararların alındığı, buna göre iptal davasının konusu kalmadığından bir kısım davacılar tarafından açılan davanın konusuz kalması nedeniyle dava hakkında karar verilmesine yer olmadığına, davacı ...'in yargılama sırasında davalı kooperatif üyeliğinden ayrıldığı, artık aktif husumetinin kalmadığı gerekçesi ile bu davacının açtığı davanın ise aktif husumet yokluğu nedeniyle reddine karar verilmiştir.
 
 …
@@ -58,6 +64,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere, 1-Davacı vekilinin isti
 alındığı ve önceki kararların sonraki genel kurul kararı ile değiştirildiği anlaşılmakla ilk derece Mahkemesince verilen kararda bir isabetsizlik görülmemiştir. Diğer taraftan, 1163 sayılı Kooperatifler Kanununa Tabi Kooperatiflerde Bir Ortaklık Payının Değerinin 100 Türk Lirasına yükseltilmesi ve yeni Pay Değerine Göre Kooperatiflerce Yapılması Gerekli Olan İşlemlere ilişkin 2010/2 sayılı tebliğin 1.maddesinde; "halen faaliyetlerini sürdüren kooperatifler ve üst kuruluşlarının sermayelerinin anasözleşme değişikliğine ve genel kurul kararına gerek kalmadan bir ortaklık payının değeri 100 Türk Lirası olacak şekilde tamamlanmasına" şeklinde düzenlemenin yer aldığı, bahse konu tebliğ gereğince genel kurulda alınan iptal talebine konu kararın bir ana sözleşme değişikliği olarak değerlendirilemeyeceği ve bu madde yönünden iptal şartları oluşmadığından talebin reddine karar verilmesi gerektiği sonucuna varılmış ise de, istinafa gelenin sıfatına göre ilk derece Mahkemesi kararında bir isabetsizlik görülmemiştir.Açıklanan nedenler ile davacılar vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunun 353/1b-1 bendi gereğince esastan reddine dair aşağıdaki hüküm kurulmuştur.
 
 ## Kayseri BAM 6. HD 2024/176 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985486800)
 
 Davalı vekilinin cevap dilekçesinden özetle; Müvekkilinin kooperatif üyesi olmadığını, davalının kooperatif üyesi olmadığından aidat borcundan sorumlu tutulamayacağını, kooperatif ortaklık devrinin usul ve esasları 1168 kooperatif Kanununda ve Kooperatif Ana Sözleşmesinde açıkça düzenlendiğini, Ortaklığın devrinin yazılı olarak yönetim kuruluna bildirilmek suretiyle 10.
 
@@ -80,6 +88,8 @@ HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin i
 
 ## İstanbul BAM 45. HD 2024/157 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016829200)
+
 Bu itibarla davalı kooperatifin tasfiye halinde olduğu, taşınmazların üyelere tashisi yapıldığı, dava konusu B Blok 2 nolu daire davalı adına ferdileşme işlemi yapılması gerekirken mahkeme kararına istinaden davalı ... adına tescil edilmesi ve davacıya devredilecek bağımsız bölüm kalmaması nedeniyle davacının uğradığı zarardan davalı kooperatif sorumlu bulunmaktadır.Kooperatif Eski Yöneticilerin Sorumluluğu Yönünden ; 1163 sayılı Kooperatifler Kanunun 59/3. Maddesinde; “Yönetime veya temsile yetkili şahısların kooperatife ait görevlerini yürütmeleri esnasında meydana getirdikleri haksız fiillerden doğan zararlardan kooperatif sorumludur “ hükmüne yer verilmiş, 62/1. maddesinde ise yönetim kurulu üyelerinin görevleri belirtilmiş, yönetim kurulunun, kooperatif amaçlarının gerçekleşmesi ve ortakların çıkarlarının koruması ile ilgili olarak yasalara, anasözleşme hükümlerine ve genel kurul kararlarına göre işleri titizlikle yürütecekleri ve kooperatifin başarısı ve gelişmesi yolunda gereken çabayı göstermekle görevli oldukları açıklanmıştır.
 62/3. fıkrada ise,“ Yönetim kurulu üyeleri ve kooperatif memurları, kendi kusurlarından ileri gelen zararlardan sorumludurlar “ hükmüne yer verilmiştir. Aynı yasanın 98. maddesi yollaması ile dava tarihi itibarı ile yürürlükte bulunan, 6102 sayılı TTK’nın 553/1. maddesi ‘Kurucular, yönetim kurulu üyeleri, yöneticiler ve tasfiye memurları, kanundan ve esas sözleşmeden doğan yükümlülüklerini kusurlarıyla ihlal ettikleri takdirde, hem şirkete hem pay sahiplerine hem de şirket alacaklılarına karşı verdikleri zarardan sorumludurlar.’ hükmünü içermektedir. Yönetim kurulu üyelerinin yapmış olduğu işlemlerden dolayı kusurlu olduklarının ispatı halinde zarardan sorumlu alacakları ilke olarak belirlenmiştir. Belirtilen yasal düzenlemeler ve açıklamalar doğrultusunda; Sorumluluğun söz konusu olabilmesi için de öncelikle bir zararın doğması şart olup uğranılan zarardan, davalı kooperatif yöneticileri 1163 Sayılı Kooperatifler Kanunu’nun 98. maddesi yollaması ile 6102 Sayılı TTK’nın 553/1 maddesi ve 1163 sayılı Kooperatifler Kanunun 62/3 maddeleri uyarınca kusurlarının ispat edilmesi şartı ile sorumlu tutulmaları mümkündür.
 
@@ -92,6 +102,8 @@ Bununla birlikte; davalılardan ... ile ...' de davacı kooperatif üyesi oldukt
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere,1-Davacı vekilinin istinaf başvurusunun, davalılardan ..., ... ve ... hakkında verilen red kararı yönünden, davalılar ..., ... ve Tasfiye Halinde ... vekillerinin istinaf başvurusunun temerrüt tarihi yönünden kabulü ile HMK 353/1.b-2 maddesi uyarınca Bakırköy 1. Asliye Hukuk Mahkemesinin 2014/816 Esas, 2020/246 Karar sayılı ve 05/03/2020 tarihli kararının KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE …
 
 ## Kayseri BAM 6. HD 2024/117 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985320600)
 
 Davacı vekili dava dilekçesinde özetle; Davalı kooperatifin üyesi olduğunu, dava konusu olan ... Mah. ... ada ... Blok ...Kat ... nolu bağımsız bölümün kendilerine tahsis edildiğini, kooperatifin borcundan kaynaklı hacizler olduğunu ileri sürerek; davanın kabulü ile, hacizlerin kaldırılması suretiyle dava konusu taşınmazın kendilerine tescilini yargılama giderleri ve vekalet ücretinin davalı taraf üzerinde bırakılmasını talep ve dava etmiştir.
 
@@ -126,6 +138,8 @@ gerekçe gösterilmeden reddine karar verilmesi ve yetersiz bilirkişi raporuna 
 
 ## İzmir BAM 20. HD 2023/1741 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/961248200)
+
 Davacı vekili dava dilekçesinde özetle; müvekkiline ait olan ... San. Tic.
 
 …
@@ -148,6 +162,8 @@ Davalı vekilinin İzmir 5. Asliye Ticaret Mahkemesi'nin 2012/350 Esas - 2018/59
 
 ## İstanbul BAM 45. HD 2023/1719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978462700)
+
 Yapı Kooperatifi adına tahsis edilen bağımsız bölümü, davacı satın almak suretiyle kooperatife üye olarak kabul edildiği, bağımsız bölümün fiilen tamamlanarak tapuda 30/12/2016 tarihinde kat irtifakı tesis edildiği, davacının ortağı olduğu davalı ... kooperatifin, birleşen dosya davalısı Birlik Kooperatifine borcu bulunduğuna ilişkin bir iddia ileri sürülmediği, buna göre davacının tüm parasal yükümlülüklerini yerine getirdiği anlaşılmakla tapu iptal tescil talebi yönünden, davanın kabulüne karar verilmesi gerekirken dairemizce anlaşılamayan gerekçe ile reddine karar verilmesi hatalı olmuştur. Gecikme faizi oranı yönünden yapılan değerlendirme de 6101 sayılı Türk Borçlar Kanunu'nun Yürürlüğü ve Uygulama Şekli Hakkındaki Kanunu'nun 7. maddesi yollamasiyle somut olayda da uygulanması zorunlu olan 6098 sayılı TBK'nın 120. maddesi ile temerrüt faizi, temerrüt faizinin üst sınırı ve yürürlüğü düzenlenmiştir.
 " Kooperatif genel kurullarında kararlaştırılan faiz oranı, TBK 120. maddede düzenlenen temerrüt faizine ilişkindir.Davaya konu aidat miktarı kooperatif genel kurul kararlarıyla belirlendiği ve genel kurul kararları da sözleşme niteliğinde olduğundan ve kooperatif ile üyesi arasında ticari ilişki bulunmadığından davacının takip konusu alacak kalemlerine uygulanması gereken azami faiz oranı TBK’nın 120/2. maddesinde düzenlenmiş yıllık temerrüt faiz oranıdır. Dolayısıyla davacı kooperatif genel kurullarında kabul edilmiş temerrüt faiz oranı, faiz borcunun doğduğu tarihte yürürlükte olan mevzuata yani 3095 sayılı Kanuni Faiz ve Temerrüt Faizine İlişkin Kanun'un 2/1. maddesine göre belirlenen yasal faiz oranının yüzde yüz fazlasını aşamayacaktır. " ( Yargıtay 23. Hukuk Dairesi'nin 11/02/2015 tarih 2014/7422 E. 2015/766 K.
 
@@ -156,6 +172,8 @@ Sayılı ilamı) Mahkemece her ne kadar, davacıdan gecikme faizi adı altında 
 HÜKÜM: Gerekçesi Yukarıda Açıklandığı Üzere 1-Davacı vekilinin istinaf başvurusunun KABULÜ İLE, HMK' nın 353/1-b-2 bendi uyarınc Bakırköy 1. Asliye Ticaret Mahkemesinin 2018/62 Esas, 2019/1278 Karar ve 09/12/2019 tarihli kararının KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE …
 
 ## Kayseri BAM 1. HD 2023/1492 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/962288700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Kayseri 9. Asliye Hukuk Mahkemesince; "Tüm dosya kapsamı birlikte değerlendirildiğinde; Yukarıda açıklandığı üzere dava kooperatif üyeliğinden kaynaklanan el atmanın önlenmesi ve ecrimisil isteğine ilişkin olup davaya bakmakla görevli mahkemenin asliye ticaret mahkemesi olduğu (bkz aynı yönde Kayseri BAM 6.
 

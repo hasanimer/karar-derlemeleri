@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2020/1112 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/600689600)
+
 CMR 13.m. “(1)Yükün teslimi için belirtilen yere varışından sonra alıcı, makbuz karşılığında kendisine sevk mektubunun ikinci nüshasını ve yükü teslim etmesini istemek hakkına sahiptir. ....(2)Bu maddenin 1. paragrafında kendisine sağlanan haklardan yararlanan alıcı, sevk mektubundan doğan ödemeleri ödemekle yükümlüdür. Fakat bu konuda bir anlaşmazlık çıktığında taşımacı, alıcı tarafından teminat gösterilmedikçe yükü teslim etmek zorunda değildir.” şeklinde düzenleme mevcuttur. Yargıtay 11.Hukuk Dairesi’nin 26.04.2016 tarihli 2015/6665 E., 2016/4685 K. sayılı ilamında belirtildiği üzere, davalının navlun ücretini, ancak kendi akidi olan dava dışı ... Lojistik firmasından talep edebileceği anlaşılmakla birlikte, CMR 13/2.maddesi uyarınca fiili-alt taşıyıcı olduğu sabit olan davalı şirket, taşıma bedeli ödenmedikçe alıcıya karşı hapis hakkını kullanabilecektir. Dolayısıyla hapis hakkının kullanılabilmesi için taşıma ücretinin ödenmemiş olması zorunlu koşul olup, davacı tarafça taşıma ücretinin ödendiği ... Lojistik firması tarafından davalıya ödeme yapılıp yapılmadığının kesin olarak tespit edilmesi gerekmektedir.
 Zira, hapis hakkı kullanılmasının haksız olup olmadığı bu şekilde anlaşılacaktır. Davalı tarafça gerek bu dosyada gerekse Bakırköy 4. Asliye Ticaret Mahkemesi'nin 2016/194 Esas sayılı dosyasında dava konusu taşıma bedelinin kendilerine ödenmediği beyan edilmektedir. Davacı tarafça, taşıma ücretinin dava dışı ... firmasına ödendiği belirtilmekte, davalının, taşıma ücretini dava dışı firmadan tahsil ettiği yönünde herhangi bir iddia ya da bu hususun araştırılması yönünde herhangi bir talep bulunmamaktadır. Taraflarca ticari defter ve kayıtlara (davalı tarafça "Ticari defterler ve kayıtlara takibe konu edilen faturaların henüz ödenmediğinin delili olarak dayanılmıştır şeklindeki beyan ile) delil olarak dayanılmış ise de, mahkemece ticari defter ve kayıtlar üzerinde bilirkişi incelemesi yaptırılmadığı (Bakırköy 4.
 
@@ -32,6 +34,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 
 
 ## İstanbul BAM 4. HD 2020/741 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/593688300)
+
 Davacının; uçağı teslim alabilmek için hapis hakkına konu alacağı mahkeme kararı ile hemen yatırdığı, teslim almak için gecikmeksizin icra marifeti ile teslim talep ettiği, teslim edilen uçakta parça ve kayıtların eksikliğini tespit ettirdiği, teslimi sağlamak için yasal girişimlerde bulunduğu, özellikle kayıtların olmamasının uçağın bakımının yapılmasına engel olduğu, faaliyetini sürdürmek isteyen davacının uçak kiraladığı , basiretli bir tacir gibi elinden gelen her türlü tedbiri almaya çalıştığı dosya kapsamından anlaşılmış olup zararın artmasında davacıya atfı kabil bir kusur dosya kapsamında tespit olunmamıştır. Davalılar vekilinin bu yöndeki istinaf sebepleri yerinde görülmemiştir. Davacılar vekilinin MÖHUK uygulanması, işbu davanın açılması için Davacı şirketin genel kurulunda karar alınması gerektiği yönündeki istinaf sebebinin incelenmesinde haksız fiile dayalı iş bu davada MÖHUK m 34/1 uyarınca Türk Hukukunun uygulanmasında bir isabetsizlik bulunmamaktadır.
 Bilirkişilerin şahsına yönelik ilk derece yargılamasında ;bilirkişilerin reddi istenmemiş , rapora karşı itiraz mahkemece değerlendirilmiş ve mahkeme özellikle hapis hakkına ilişkin meşru hapis hakkının kullanıldığı zaman dilimini tazminat hesabında dikkate alarak bu döneme isabet eden miktarın zarara dahil edilmediği, kısmen uyulan bilirkişi raporunun usul ve yasaya uygun hüküm kurmaya elverişli olduğu anlaşılmakla bu yöndeki davalılar istinafı yerinde görülmemiştir. Yabancılık unsurundan kaynaklanan teminata ilişkin ilk derece mahkemesinin tensip kararına karşı çıkılmamış olması sebebi ile istinaf sebebi sayılan bu hususta HMK uyarınca ayrıca değerlendirme yapılmamıştır.
 
@@ -42,6 +46,8 @@ hesaplanan ve bedel arttırımı ile talep edilen bakiye 3.992.842,46-USD'nin is
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Bakırköy 4. Asliye Ticaret Mahkemesinin 11/09/2019 tarih, 2015/89 Esas - 2019/762 Karar sayılı kararına karşı davalı vekili tarafından yapılan istinaf başvurusunun HMK 353/1/b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2020/505 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/573801800)
 
 İLK DERECE MAHKEMESİNİN KARARI:İlk derece mahkemesince yapılan yargılama sonucunda; "Taraflar arasındaki 19/09/2014 tarihli tutanakta "Davacının borcuna karşılık başka bir şirketin çekini verdiği, bu çek sonrası davalının borcunun kalmadığı, yapılan icra takibinden de feragat edileceği" belirtilmiştir. Böylece davacı tarafın 12/06/2014 tarihli ihtarnamedeki sorunların tasfiyesi davalı ile bu tutanakta sonlandırılmıştır.
 
@@ -55,6 +61,8 @@ HÜKÜM : Gerekçesi ayrıntılı kararda açıklandığı üzere;1-6100 sayıl�
 
 ## İstanbul BAM 13. HD 2020/167 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/574480300)
+
 Şti. den hapis hakkı kullanılan malların taşıması dışındaki taşıma ücretlerinden kaynaklanan alacak olduğu, hapis hakkı kullanılan malların taşınmasından kaynaklanmadığı gözetildiğinde davacı yanca bu davalı aleyhine hapis hakkı kullanılması yasal değildir. İlk derece mahkemesince yanılgılı değerlendirme ile davalı ... A.Ş nin de takip konusu borçtan sorumlu olacağı gerekçesiyle yazılı şekilde hüküm kurulması doğru olmamıştır..." gerekçesi ile; A-Davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b1. maddesi uyarınca ESASTAN REDDİNE, B-Davalı ... vekilinin istinaf başvurusunun KABULÜ ile Bakırköy 6. Asliye Ticaret Mahkemesi'nin 18/04/2017 tarih 2015/140 Esas 2017/358 sayılı kararının HMK'nın 353/1-b2. maddesi uyarınca ORTADAN KALDIRILMASINA, dairemizce bu davalı yönünden esas hakkında yeniden hüküm kurularak, a-Davalı ... yönünden davanın REDDİNE, b-Diğer davalı ... Şti. Hakkında ilk derece mahkemesince, davanın KISMEN KABULÜ İLE, Büyükçekmece ...İcra Müdürlüğünün ... Esas sayılı takip dosyasındaki davalı borçlu ...
 Şti.'nin itirazının iptaline, takibin asıl alacak 143.665,54.TL üzerinden devamına, fazlaya ilişkin talebin reddine, asıl alacağın %20 oranında icra inkar tazminatının davalı borçlu ... Şti.'nden alınarak davacıya verilmesine, dair hüküm, bu davalının istinafı bulunmadığından kesinleşmekle, yeniden hüküm kurulmasına yer olmadığına c-Davacının takipte kötü niyeti sabit görülmediğinden, davalı ...'nin kötü niyet tazminatı talebinin reddine, d-Davalı ... vekilinin 12/12/2017 tarihli dilekçesi ile iadesini talep ettiği 381.871,09.TL teminatın dairemiz kararı kesin olmadığından kesinleştiğinde ilk derece mahkemesince iadesinin değerlendirilmesine, e-Davalı ... tarafından tehir-i icra kararı için yatırılan teminatın İİK 36/5 maddesi uyarınca iadesine karar verilmiş, karara karşı davacı vekili tarafından temyiz başvurusunda bulunulmuştur.
 
@@ -63,6 +71,8 @@ HÜKÜM : Gerekçesi ayrıntılı kararda açıklandığı üzere;1-6100 sayıl�
 HÜKÜM: Yukarıda açıklanan nedenlerle; A-Davalı ...'nin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2019/1597 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/553322700)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece 25/06/2019 tarihli tensip tutanağının 12.maddesi ile; dava konusu bakım-onarım hizmetlerinin ifa edilip edilmediği hususunun yargılamayı gerektirdiği gerekçesiyle mevcut delil durumu itibari ile ihtiyati tedbir talebinin reddine karar verilmiştir.
 
@@ -76,16 +86,22 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 15. HD 2019/1571 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/551962900)
+
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ : Dava, iki adet sürat teknesi inşası nedeniyle yazılı eser sözleşmesi ilişkisinden kaynaklanan sözleşmeye konu 1 adet teknenin davacıya teslimine ilişkin olup, davacı 05.04.2019 tarihli ıslah dilekçesi ile mahkemece belirlenecek bedelin depo edilerek .... adlı teknenin davacıya teslimi, davalının hapis hakkının mevcut olmadığının saptanması ile icra takibine konu 106.000 Euro yönünde davalıya borçlu olmadığının tesbiti talebine ilişkindir.
 Davacı asıl talebinin yanında icra takibine konu meblağ olan 106.000 Euro tutara ek olarak, davalının uğraması muhtemel diğer tüm menfi-müsbet zararlarını da teminat altına alacak şekilde mahkemece uygun görülecek bir miktarın ilave edilmesi suretiyle veya başka bir bedelin mahkeme veznesine teminat olarak depo edilmesi karşılığında davaya konu fantastic 26 adlı teknenin tedbiren öncelikle davacıya teslimine ya da mahkemece uygun görülecek yediemine teslimine dair talebi mahkemece istinafa konu 25.09.2019 tarihli ara kararı ile iş bu davada davacının istemi borçlu olmadığının ve hapis haklarının mevcut olmadığının tesbiti istemlerine ilişkin olduğu belirtilerek, davacıya tedbiren teslimi talep edilen teknenin dava konusu olmadığı belirtilerek ihtiyati tedbir talebi reddedilmiştir. Davacı iş sahibi şirket davada, davacı şirket ile davalı şirket ve dava dışı ....
 A.Ş arasında iki adet sürat teknesi inşası hususunda sözleşme imzalandığını, bir tekneyle ilgili herhangi bir uyuşmazlıklarının olmadığını, davalı şirketin alt yüklenici olduğunu, iş bedeli ödenmediğinden bahisle hapis haklarına dayanılarak teknenin teslim edilmediğini, oysa sözleşme gereği diğer şirket tarafından ödemelerin yapıldığını iddia etmiş; davalı şirket ise, sözleşme bedeli ile ilave işler bedeli dahil toplam 340.000 Euro'dan bakiye 106.000 Euro'nun ödenmediği belirtilerek TMK'nın m.950'ye göre hapis hakkını kullandıklarını belirterek davanın ve ihtiyati tedbir talebinin reddini talep etmiştir. Yukarıda yapılan açıklamalara göre, mahkeme gerekçesi ve yaklaşık isbat kuralı birlikte değerlendirildiğinde ve aşamada yeniden talep edilmesi halinde tekrar değerlendirilebileceğinin tabi bulunmasına göre mahkemece ihtiyati tedbir talebinin reddine dair verilen karar usul, yasa ve dosya kapsamına uygun olmakla davacı iş sahibi şirket vekilinin istinaf talebinin reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 3. HD 2019/1358 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/525935700)
+
 Sayılı dosyasına davalı tarafça yapılan KISMİ İTİRAZIN asıl alacak yönünden İPTALİ ile, takibin 43.556,07 TL asıl alacak üzerinden devamına, asıl alacağa takip tarihinden itibaren avans faizi işletilmesine, 2-Davacının icra inkar tazminatının talebinin kabulü ile asıl alacak miktarı 43.556,07 TL'nin %20'si oranında belirlenecek olan tazminatın davalıdan tahsili ile davacıya ödenmesine" karar vermiştir.Mahkemenin bu kararına karşı davalı vekili istinaf talebinde bulunmuştur.
 İstinaf dilekçesinde, davacının 2014 yılı yevmiye defterinin noter kapanış tastikinin olmadığını, bu defterin davacı lehine kesin delil olarak kabul edilerek incelenmesinin yasaya aykırı olduğunu, davacının verdiği hizmete ilişkin ispat yükü altında bulunduğunu ve bu konudaki deliller toplanarak bilirkişi incelemesi yapılması gerekirken yapılmadığını, davacının kestiği 5.621,10 TL'lık 5 adet faturanın davalı ticari defterlerinde kayıtlı bulunmadığının belirlendiğini, buna rağmen davalının 43.556,07 TL borçlu olduğuna dair bilirkişi raporu düzenlendiğini, ayrıca tamire ilişkin araç yönünden hapis hakkının kullanılarak ayrı bir mükerrer takip yapıldığını, her iki takiptede aynı alacağın tahsilinin istenildiğini, sigorta şirketleri tarafından yapılan ödemelerin davacı tarafça borçtan düşülüp düşülmediğinin araştırılmadığını, bilirkişi raporunun hukuka aykırı olduğunu belirterek kararın kaldırılmasını istemiştir.Dosya kapsamından; mahkemece davacı ve davalı defterleri ve dosya üzerinde inceleme yaptırılarak ve sadece mali müşavir bilirkişi raporu alınmak suretiyle karar verildiği görülmüştür.
 
 ## İstanbul BAM 15. HD 2019/1090 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/526692200)
 
 Davacı vekili, müvekkilinin tekstil boyama işi karşılığında davalıdan 323.810,40 TL alacağı bulunduğunu, davalının ödeme yapmadığı gibi, müvekkili nezdinde bulunan ürürleri de almadığını, alacağın tahsili için girişilen icra takibine itiraz edildiğini belirterek, İstanbul ... İcra Müdürlüğü'nün ... sayılı icra takibine yapılan itirazın iptaline takibin devamına, %20'den az olmamak üzere icra inkar tazminatının davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -100,12 +116,16 @@ Davacı vekili istinaf dilekçesinde; mahkemenin hapis hakkının kullanıldığ
 
 ## İstanbul BAM 18. HD 2019/999 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/501793900)
+
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ:Davacı, davalı aleyhine açtığı davada; davalı şirketin işlettiği www.....com adlı online alışveriş platformunun mağaza pozisyonunda bilgisayar olarak çalıştıklarını, davalı şirketin 18/11/2016 tarihinde mağazalarının satış işlemlerini tek taraflı olarak kapatarak davacıya ait mağazanın üyeliğinin hukuka uygun bir sebep gösterilmeksizin kaldırıldığını, ürünlere haksız el konulduğunu, davacının ticaretinin sonucu olan paralara el konulduğundan maddi ve manevi tazminat hakları saklı kalmak koşuluyla haksız şekilde üzerinde hapis hakkı uygulanan alacaklarının tespitine ve tahsiline karar verilmesini talep ve dava etmiştir.Davanın açıldığı İstanbul 2.Asliye Ticaret Mahkemesince, davanın belirsiz alacak davası şeklinde açıldığını, davanın niteliği gereğince belirsiz alacak davası olarak açılamayacağından bahisle davanın usulden reddine yönelik karar tesis etmiştir.Davacı vekili süresinde bu karara karşı istinaf talebinde bulunmuş ve dosya istinaf incelemesi amacıyla Dairemize gönderilmişse de; davalı internet ortamında yer sağlayıcı hizmetlerini veren şirket olup, uyuşmazlık bu şirkete ait platformda tahsis edilen yerin kaldırılmasından kaynaklandığından, dava
 tacirler arasında hizmet sözleşmesi niteliğindedir. O nedenle İstanbul Bölge Adliye Mahkemesi İş Bölümü kararı gereğince istinaf inceleme görevi 17 nci Hukuk Dairesine aittir. Bu itibarla; HMK m. 352 uyarınca Dairemizin görevsizliğine ve dosyanın İstanbul Bölge Adliye Mahkemesi 17 nci Hukuk Dairesine gönderilmesine karar vermek gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.
 
 H Ü K Ü M : Gerekçesi yukarıda açıklandığı üzere ;1.Dairemizin GÖREVSİZLİĞİNE, 2.Dosyanın görevli olan İstanbul Bölge Adliye Mahkemesi 17 nci Hukuk Dairesine gönderilmesine, Dair, HMK’nın 352 maddesi uyarınca dosya üzerinden yapılan inceleme sonunda, 16/05/2019 günü, kesin olarak, oy birliği ile karar verildi.
 
 ## İstanbul BAM 17. HD 2019/675 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/491275800)
 
 GEREĞİ DÜŞÜNÜLDÜ: Davacılar tarafından açılan konkordato talepli dava üzerine ilk derece mahkemesince 05/06/2018 tarihli tensip ara kararıyla davacılar hakkında geçici mühlet kararı verilerek;
 Konkordato geçici mühleti içinde borçlular aleyhine 21/7/1953 tarihli ve 6183 sayılı Amme Alacaklarının Tahsil Usulü Hakkında Kanuna göre yapılan takipler de dahil olmak üzere hiçbir takip yapılamayacağından hangi nedene dayanırsa dayansın borçlular hakkında muhafaza işlemleri de dahil tüm takip işlemlerinin yapılmasının önlenmesine ve evvelce başlamış takiplerin durdurulmasına, borçlular aleyhine ihtiyatî tedbir ve ihtiyatî haciz kararlarının uygulanmasının önlenmesine, Bir takip muamelesi ile kesilebilen zamanaşımı ve hak düşüren müddetlerin işlemeyeceğinin ve İİK'nın 206 ncı maddenin birinci sırasında yazılı imtiyazlı alacaklar için haciz yoluyla takip yapılabileceği hususunun belirtilmesine, takas ile ilgili olarak İİK'nın 200 ve 201 inci maddelerinin uygulanmasına, Hacizli mallar hakkında niteliğine uygun düştüğü ölçüde İİK'nın 186 ncı madde hükmünün uygulanmasına, Geçici mühlet sırasında rehinle temin edilmiş alacaklar nedeniyle rehnin paraya çevrilmesi yoluyla takip başlatılabileceği veya başlamış olan takiplere devam edilebileceği ancak bu takip nedeniyle muhafaza tedbirlerinin alınamayacağı ve rehinli malın satışının yapılamayacağı hususunun belirtilmesine, Borçluların,
@@ -117,6 +137,8 @@ Davacı firmanın hesaplarında bulunan ve müvekkili banka tarafından konulan 
 
 ## İstanbul BAM 12. HD 2019/673 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499297500)
+
 …
 
 : Talep, ticari mal satım sözleşmesinin feshi ve satış bedeli olarak verilen çeklerin iptali ile uğranılan zararı tazmini, ayrıca hapis hakkı tesisi istemiyle açılan davada, dava konusu çeklerin 3.kişilere ödenmesinin önlenmesi yönünde ihtiyati tedbir kararı verilmesi istemine ilişkindir.İlk derece mahkemesinin 01.03.2019 tarihli (04.03.2019 gerekçeli ara karar yazım tarihli) ara kararı ile yukarıda açıklanan gerekçelerle ihtiyati tedbir talebinin ve hapis hakkı talebinin reddine karar verilmiştir. HMK 389.maddesi uyarıca tüm koşulların mevcut olması halinde ancak uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir.Somut olayda, davacı iş bu davayı açmadan önce Bakırköy 5.Asliye Ticaret Mahkemesi’nin 2019/83 D.İş. Sayılı dosyası üzerinden de aynı taleplerde bulunmuş, Mahkemenin 20.02.2019 tarihli 2019/83 D.İş. 2019/107 K. sayılı kararı ile çeklerin davalı tarafından ibrazı halinde ödenmesinin önlenmesi yönündeki ihtiyati tedbir talebinin kabulüne karar verilmiş olup, iş bu davadaki ihtiyati tedbir talebi dava konusu çeklerin 3.kişilerce ibrazı halinde ödenmelerinin önlenmesine yöneliktir.
@@ -126,6 +148,8 @@ O halde ihtiyati tedbir talebi niteliğinde olmayıp dava konusu olan hapis hakk
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin ihtiyati tedbir istemine yönelik istinaf başvurusunun HMK 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2018/597 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/407886900)
 
 Davacı ... Ltd vekili, taraflar arasında davacıya ait geminin tadilatı konusunda 16/07/2014 tarihli sözleşme imzalandığını, 650.000 USD iş bedelinin ödenmesine rağmen geminin teslim edilmediğini, fazladan 315.785 USD istendiğini, geminin zorla alıkonulduğunu, HMK'nın 389. Maddesindeki ihtiyati tedbir şartlarının oluştuğunu, ancak davalı tarafından İstanbul Anadolu ..
 
@@ -141,6 +165,8 @@ Somut olay incelendiğinde, asıl davada davacı ... firmasınca gemi onarımı 
 Yukarıda ihtiyati tedbir hususunda yapılan genel açıklamalar kapsamında yapılan değerlendirme sonucunda, davalı ve birleşen davada davacı tarafından icra dairesine takip konusu borç miktarı depo edilmiş olup, yaklaşık ispat kuralı da gözetildiğinde mahkemece bu miktarın dava sonuna kadar alacaklısına ödenmesinin durdurulmasına dair verilen tedbir kararının yerinde olduğu anlaşıldığından, davacı ve birleşen davada davalı vekilinin istinaf talebinin reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 13. HD 2018/257 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397782200)
 
 Davacı vekili dava dilekçesi ile, .... Ltd. Şti. ile davalı...
 

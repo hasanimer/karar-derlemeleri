@@ -209,6 +209,8 @@ Bu itibarla; temyize konu kararın Bölge İdare Mahkemesinin 2577 sayılı Kanu
 
 ## Danıştay 8. D. 2023/6305 E., 2025/4714 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170649100)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ...tarih ve E:..., K:... sayılı kararıyla; 1136 sayılı Kanun'un 5/1-a bendinde yazılı bir suçtan kesin olarak hüküm giyen avukatlar hakkında meslekten çıkarma cezası uygulanacağı, bu kapsamda hakkında meslekten çıkarma cezasını gerektirebilecek mahiyette bir suçtan dolayı kovuşturması yapılan avukatın disiplin kurulu kararıyla, meslekten çıkarılabileceği ve baro levhasından silinebileceği açık olduğundan, hakkında kesinleşmiş mahkumiyet kararı bulunan davacı ile ilgili olarak tesis edilen dava konusu işlemde hukuka ve mevzuata aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …

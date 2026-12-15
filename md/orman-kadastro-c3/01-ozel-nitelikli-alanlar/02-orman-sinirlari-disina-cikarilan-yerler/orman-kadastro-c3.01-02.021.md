@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2013/10486 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819235500)
+
 Davacı ..., 28.11.1986 tarihli dilekçesiyle; tapuda kendi adına kayıtlı ... Köyü, 114 sayılı parselin yörede 1984 yılında yapılıp, 11.12.1985 tarihinde ilân edilen orman kadastrosu sırasında orman sınırları içine alınmasının yanlış olduğunu iddia ederek, bu yere ait sınırlamanın iptalini istemiş; Hazine, 09.06.2005 tarihli dilekçesiyle; çekişmeli taşınmazın yargılama sırasında yapılan 3302 sayılı Kanun ile değişik 6831 sayılı Kanunun 2/B maddesi gereğince Hazine adına orman sınırları dışına çıkarıldığını ileri sürerek, çekişmeli parselin orman niteliğiyle ya da orman dışına çıkarıldığı taktirde, bu niteliğiyle Hazine adına tapuya tescili istemiyle davaya katılmıştır.
 
 Mahkemece davanın kısmen kabulüne, çekişmeli ... Köyü, 114 sayılı parselin 18.03.2005 tarihli krokisinde (A) harfi ile gösterilen 31146 m2 yüzölçümündeki bölümünün ifraz edilerek ve sonra parsel numarası verilerek tarla niteliğiyle Hazine adına tapuya tesciline, beyanlar hanesine ... oğlu 1932 doğumlu ...’ün kullanımında olduğunun yazılmasına, aynı krokide (B) harfi ile gösterilen 66054 m2 yüzölçümündeki bölümünün ise orman niteliğiyle Hazine adına tapuya tesciline karar verilmiş; hüküm davacı gerçek kişi, davalı ve katılan Hazine ile davalı ...
@@ -37,6 +39,8 @@ Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak 
 
 ## Yargıtay 20. HD 2013/10426 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/612345600)
+
 Davacı, dava dilekçesi ile; ... Köyünde 3402 sayılı Kadastro Kanununun Ek - 4. maddesi kapsamında yapılan 2/B kadastro çalışmalarının 18/01/2012 ve 16/02/2012 tarihleri arasında askı ilânına çıkartıldığını, 966 parsel sayılı 1796,86 m2 yüzölçümlü taşınmazın 1981 yılından önce orman vasfını kaybettiği gerekçesi ile 6831 sayılı Kanunun 2/B maddesi gereği Hazine adına orman sınırı dışına çıkarıldığını ve davalı ...'ın kullanımında olduğunun ilân edildiğini, bu taşınmazın tamamının orman vasfında olduğunu ileri sürerek, çekişmeli taşınmazın orman sınırı dışına çıkarılma işleminin iptalini talep etmiştir.
 
 …
@@ -51,6 +55,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı ... Yönetiminin temyiz itirazl
 
 ## Yargıtay 20. HD 2013/9746 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/574379500)
+
 Davacı gerçek kişi vekili, 18.05.2011 tarihli dava dilekçesi ile ... Köyü, 424 parsel sayılı taşınmazın, kadastro tesbiti sırasında davacının babası adına tesbit edildiğini, ancak daha sonra dava konusu taşınmaz için tapulama mahkemesinde dava açıldığını ve taşınmazın hükmen orman olmasına karar verildiğini, buna rağmen kadastro çalışmaları sırasında taşınmazın orman olduğu gözetilmediğinden, 2/B uygulamasına konu edilmediğini ileri sürerek, dava konusu 424 parsel sayılı taşınmazın 6831 sayılı Kanunun 2/B maddesi gereğince orman sınırları dışına çıkarılmasını ve davacının 30 yılı aşkın süredir devam eden zilyetliğinin tesbiti ile bu hususun tapuya şerh verilmesini talep ve dava etmiştir.
 
 Mahkemece; davanın kabulüne, 2/B vasfında 424 parsel sayılı taşınmazın üzerindeki fındıkların davacının kullanımında olduğunun tesbiti ile bu hususun beyanlar hanesine şerh olarak yazılmasına karar verilmiş, hüküm davalılar Hazine ve Orman Yönetimi tarafından temyiz edilmiştir.
@@ -62,6 +68,8 @@ Her ne kadar; mahkemece, çekişmeli taşınmazın 2/B vasfında olduğu ve dava
 SONUÇ:Yukarıda açıklanan nedenlerle, davalılar Hazine ve Orman Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2013/9337 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/539884400)
 
 Davacılar vekili, 1979 yılı arazi kadastrosu ve mahkeme kararı ile tapuları alınan ...
 
@@ -79,6 +87,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlar�
 
 ## Yargıtay 20. HD 2013/9332 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/540005800)
+
 Yörede 1979 yılında yapılan arazi kadastrosunda, 19.622 m2 yüzölçümündeki taşınmaz 2719 parsel numarası ile sınırlandırılmış ve açılan dava sonucunda ... adına hükmen tescil edilmiştir.
 Davacılar vekili, 1979 yılı arazi kadastrosu ve mahkeme kararı ile tapuları alınan Zümrütkaya Köyü 2719, 2728, 2724, 2487, 2730 ve 2731 parsel sayılı taşınmazların ve bu taşınmazlardan (2719-2728) bir kısım parsellerin, 1948 yılında yapılan tahdit sınırı ve orman yönünden inceleme yapılarak Yargıtayca onanarak tapuların oluştuğu, bu nedenle bu parseller yönünden yeniden, ikinci kadastro anlamına gelecek kadastro çalışması yapılamayacağı, 3402 sayılı Kanunun Ek-4. maddesi ile 6831 sayılı Kanunun 2/B maddesi gereğince Hazine adına orman sınırları dışına çıkarılan yerlerin fiilî kullanım durumlarına göre kadastrosu ve ifraz tevhit işlemlerinin yapılmasında tesbit edilen hataların, sınır ve yüzölçüm yönünden düzeltilmesi ile ilgili yapılan çalışmada askıya çıkarılan krokide,fiilî zemine göre doğuya doğru kayma bulunduğu, orman sınır noktalarının, zeminde bulunduğu yerde olmadığı, 26 numaralı 2/B parselinin askıya çıkarıldığı şekilde kesinleşmesi durumunda köyün mezar yeri ve harman yeri dahil 1000 dönümü aşan arazinin 30 yılı aşan tapuları olduğu ve orman tahdit sınırları dışında kaldığı halde 2/B çalışma alanı olarak kalacağı iddiasıyla askıya çıkarılan kroki ve eklerindeki sınırların
 2719, 2728, 2724, 2487, 2730 ve 2731 sayılı parseller yönünden iptal edilerek, bu parseller yönünden 2/B çalışması yapılmaması ve bu parsellerin 2/B çalışma alanı dışında bırakılacak şekilde sınırın düzeltilmesi istemiyle dava açmıştır. Mahkemece, her parsel yönünden ayırma kararı verilmiştir. Mahkemece yapılan yargılama sonucunda, ... Kadastro Mahkemesinin görevli ve yetkili olduğuna ve davanın usûlden reddine karar verilmiş ve karar davacılar vekili tarafından, görev ve yetki incelemesinin ilk itirazlardan olduğu ve işin esasına girildikten sonra davanın usûlden reddine karar verildiği gerekçesi ile temyiz edilmiştir.
@@ -88,6 +98,8 @@ Davacılar vekili, 1979 yılı arazi kadastrosu ve mahkeme kararı ile tapuları
 SONUÇ: Yukarıda açıklanan nedenlerle; davacılar ... ve arkadaşları vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2013/9330 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/539974400)
 
 Davacılar vekili, 1979 yılı arazi kadastrosu ve mahkeme kararı ile tapuları alınan ...
 
@@ -105,6 +117,8 @@ Hukuk Dairesinin 14/10/1986 tarihli ve 1984/9292 E. - 1986/9266 K. sayılı kara
 SONUÇ: Yukarıda açıklanan nedenlerle; davacılar ... ve arkadaşları vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2013/9288 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/540230200)
 
 Davacı şirketler, adlarına tapuda kayıtlı bulunan ... Köyü 14 ada 28 ve 1 ada 46 parsel sayılı taşınmazların tapu kayıtlarında bulunan “6831 sayılı Kanunun 2/B maddesi uyarınca orman sınırı dışına çıkartılmıştır” şerhinin silinmesini, ... ise, karşı dava açarak 14 ada 28 ve 1 ada 46 parsel sayılı taşınmazların kesinleşen 2/B maddesi gereğince ... adına orman sınırları dışına çıkartılan yerlerden olduğunu ileri sürerek tapu kayıtlarının iptali ile ... adına tescilini istemiştir.
 
@@ -125,6 +139,8 @@ Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak 
 
 ## Yargıtay 20. HD 2013/8917 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/540476700)
+
 Kabule göre; çekişmeli 549 sayılı parselin 6831 sayılı Kanunun 2/B madde uygulamasıyla Hazine adına orman sınırları dışına çıkarılmasına ilişkin işlemin kesinleştiği, bu parsel üzerinde eylemli orman bulgularına rastlanmadığı, bu nedenle 4999 sayılı Kanun ile değişik 6831 sayılı Kanunun 11/5. maddesi kapsamında kalmadığı gözetilmeden, orman niteliğiyle Hazine adına tapuya tesciline karar verilmesi de doğru değildir." denilmiştir.
 
 …
@@ -133,6 +149,8 @@ Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak 
 
 ## Yargıtay 20. HD 2013/8762 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/536533500)
+
 Hazine adına orman sınırları dışına çıkarılan yerlerde 3402 sayılı Kanuna 5831 sayılı Kanunun 8. maddesi ile eklenen Ek 4. madde uyarınca yapılan kullanım kadastrosu sırasında, ....Köyü, 193 ada 16 parsel sayılı 666,31 m² yüzölçümündeki taşınmaz, 6831 sayılı Kanunun 2/B maddesi gereğince orman niteliğini kaybedip, orman kadastro komisyonlarınca orman alanı dışına çıkarılan yerlerden olduğu gerekçesiyle, tutanağın beyanlar hanesine "2/B madde ve davalı gerçek kişi lehine kullanım şerhi" verilerek, Hazine adına bahçe niteliğiyle tesbit edilmiştir.
 
 …
@@ -140,6 +158,8 @@ Hazine adına orman sınırları dışına çıkarılan yerlerde 3402 sayılı K
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı ... Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2013/8463 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/536178700)
 
 Davacı ... Yönetimi, VIII ve XXII nolu 2/B parsellerin 6831 sayılı Kanunun 1. maddesine göre orman alanı olduğunu belirterek ... adına orman sınırı dışına çıkarılmasının kanunlara aykırı olduğunu ileri sürerek, davalı adına yapılan tesbitin iptali ile çekişmeli taşınmazların orman vasfı ile ... adına tescili talebi ile dava açmıştır.
 
@@ -154,6 +174,8 @@ Ayrıca, davanın devamı sırasında dava konusu taşınmazların bulunduğu ye
 SONUÇ: Yukarıda açıklanan nedenlerle; davacı ... Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 14. HD 2013/8007 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527086000)
 
 Davalı Hazine vekili 20, 21 ve 30 parsel sayılı taşınmazların tapu kayıtlarında "6831 sayılı Kanunun 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkartılmıştır" şerhi bulunduğunu beyanla davanın reddini savunmuştur.
 
@@ -171,6 +193,8 @@ SONUÇ; Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 20. HD 2013/7756 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/535895200)
+
 Davacı 08.10.2004 günlü dilekçesiyle tapuda adına kayıtlı olan .... Köyü (Mahallesi) 248 sayılı parselden müfrez 861 sayılı parselin orman sayılan yerlerden olmadığına ilişkin kesinleşmiş mahkeme kararının bulunduğundan tapu kaydının beyanlar hanesindeki “6831 sayılı Kanunun 2/B maddesi gereğince Hazine adına orman sınırları dışına çıkarıldığı” şeklindeki kanunî dayanağı bulunmayan şerhin iptalini istemiştir.
 
 Mahkemece, davanın reddine karar verilmiş, hüküm, davacı gerçek kişiler vekili tarafından temyiz edilmiştir.
@@ -183,6 +207,8 @@ Hal böyle olunca, dava konusu taşınmazın orman sayılmayan yerlerden olduğu
 SONUÇ: Yukarıda açıklanan nedenlerle; davacı gerçek kişilerin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2013/7402 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/534990600)
 
 Davacı Hazine vekili, 25.04.2007 havale tarihli dilekçesiyle ... Köyü, 1119 parsel sayılı 3194,00 m² yüzölçümündeki taşınmazın, 6831 sayılı Kanunun 2/B madde uygulaması ile Hazine adına orman sınırları dışına çıkarılan yerlerden olduğu iddiasıyla taşınmazın tapu kaydının iptali ile Hazine adına tescili istemiyle dava açmıştır.
 
@@ -198,6 +224,8 @@ Davacı Hazinenin talep ve davası, 2/B kapsamında kalan taşınmazın tapu kay
 İkinci ve üçüncü bentlerde açıklanan nedenlerle; davalılar.... ve ...’un temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2013/6518 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/529870700)
 
 Davacılar vekili, 10/03/2010 tarihli dilekçesiyle Taşlıburun Mahallesi 206 ada 4 parsel sayılı 15001 m² yüzölçümündeki taşınmazın maliklerinden olduklarını ve taşınmazın 2009 yılında 180 nolu Orman Kadastro Komisyonu tarafından kısmen Hazine adına orman sınırı dışına çıkarıldığını iddia ederek, işlemin iptalini istemiş; diğer tapu maliki ...Tic. A.Ş.'de aynı iddia ile davaya katılmıştır.
 
@@ -215,6 +243,8 @@ Orman Yönetiminin (A) bölümüne yönelik temyiz itirazlarına gelince; mahkem
 
 ## Yargıtay 20. HD 2013/6061 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814659200)
+
 İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve bilirkişi raporlarına göre çekişmeli taşınmazın (C1-C2-C3) ile gösterilen kısımlarının yörede 1949 yılında yapılan ve kesinleşen orman tahdit sınırları içinde kaldığı; yörede 2005 yılında yapılan evvelce sınırlandırması yapılmış ve kesinleşmiş ormanlarda 6831 sayılı Kanunun değişik 2/B madde uygulaması çalışmaları ile henüz sınırlandırması yapılmamış ve herhangi bir nedenle orman sınırları dışında kalmış ormanların 6831 sayılı Kanuna göre orman kadastrosu ve aynı Kanunun 2/B madde uygulaması çalışmaları sırasında bu kısmın herhangi bir işleme tâbi tutulmadığı, sadece 1949 yılında yapılan orman tahdidinin aplikasyonu ile yetinildiği anlaşılmaktadır. 6831 sayılı Kanunun 11. maddesi uyarınca "Orman Kadastro Komisyonlarınca tutanakların askı suretiyle ilanı, ilgililere şahsen tebliğ hükmündedir. Tutanak ve kararlara karşı askı tarihinden itibaren altı ay içinde kadastro mahkemelerine .... müracaatla sınırlamaya ve bu Kanunun 2. maddesine göre orman sınırı dışına çıkarma işlemlerine Çevre ve Orman Bakanlığı (Orman ve Su İşleri Bakanlığı), Orman Genel Müdürlüğü ve hak sahibi gerçek ve tüzel kişiler itiraz edebilir. ...
 Kadastro mahkemeleri 6 aylık kanunî süre içinde açılan orman kadastrosuna itiraz davalarına bakmakla görevlidir. Çekişmeli taşınmazın (C1-C2-C3) ile gösterilen kısımlarının yörede 1949 yılında yapılan ve kesinleşen orman tahdit sınırları içinde kaldığı anlaşılmaktadır. Davacı ...
 Yönetiminin bu kısma ilişkin davası, tapu iptali ve tescil davası niteliğinde olup, bu davaya bakmakla kadastro mahkemesi görevli olmadığından; çekişmeli taşınmazın (B1, B2, B4, B5 ve B7) ile gösterilen kısımlarının yörede 1949 yılında yapılan ve kesinleşen orman tahdit sınırları içinde kaldığı; yörede 2005 yılında yapılan evvelce sınırlandırması yapılmış ve kesinleşmiş ormanlarda 6831 sayılı Kanunun değişik 2/B madde uygulaması çalışmaları ile henüz sınırlandırması yapılmamış ve herhangi bir nedenle orman sınırları dışında kalmış ormanların 6831 sayılı Kanuna göre orman kadastrosu ve aynı Kanunun 2/B madde uygulaması çalışmaları sırasında bu kısımların 2/B madde uygulaması ile orman sınırları dışına çıkarıldığı ve bu kısmın 2/B şartlarının taşımadığı, kendi haline bırakıldığında ormana dönüşebilecek yerlerden olduğu anlaşıldığından müdahil davacı ... ile davalıların bu kısımlara yönelik temyiz itirazlarının reddine karar vermek gerekmiştir .
@@ -224,6 +254,8 @@ Yönetiminin bu kısma ilişkin davası, tapu iptali ve tescil davası niteliği
 Dördüncü bentde açıklanan nedenlerle, Hazinenin (A), (B3) ve (B6) kısımlara yönelik temyiz itirazlarının kabulüyle bu kısımlara yönelik hükmün BOZULMASINA 23/05/2013 gününde oy birliği ile karar verildi.
 
 ## Yargıtay 20. HD 2013/5786 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815214200)
 
 Davacı Hazine, davalılar adına tapuda kayıtlı ... Mahallesi 2150 parsel sayılı 6870 m² yüzölçümündeki taşınmazın, dilekçe ekinde sunulan krokide (A1) ile gösterilen 185 m² ve (A4) ile gösterilen 19 m² olarak gösterilen bölümlerinin 6831 sayılı Kanunun 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı iddiasıyla tapu kaydının iptali ile bu bölümlerin 2/B niteliğiyle Hazine adına tesciline karar verilmesini istemiştir.
 
@@ -241,6 +273,8 @@ Yılıdrım’ın itirazı kabul edilerek toplam 6870 pay kabul edilerek, 2000 p
 
 ## Yargıtay 20. HD 2013/5672 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815042500)
+
 Davacı ... Yönetimi, taşınmazın bir kısmının 1991 yılında kesinleşen orman kadastro sınırları içinde kaldığını ileri sürerek dava açmıştır.
 
 Mahkemece; davanın kabulüne, ... Mahallesi, ...
@@ -252,6 +286,8 @@ Kabule göre ise, çekişmeli taşınmazın (A) harfi ile gösterilen 950,04 m2'
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı Hazine vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2013/5585 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814133300)
 
 Davacı ... Yönetimi, yörede 1948 yılında yapılıp kesinleşen orman kadastrosu sırasında Sarıdibek Köyünde bulunan ve dava dilekçesinin ekindeki haritada PXV ve PXX numaraları ile gösterilen taşınmazlar orman sınırları içinde olduğu halde, 3302 sayılı Kanun hükmüne göre 2008 tarihinde yapılıp 15/10/2008 - 15/04/2009 tarihleri arasında ilân edilen aplikasyon ve (2/B) uygulaması sonucu hatalı işlemle taşınmazların tamamının 2/B alanında bırakıldığını, işlemin iptali ile taşınmazların orman sınırları içinde bırakılmasını istemiştir. Mahkemece PXV nolu taşınmaza yönelik davanın kabulüne, 2/B uygulamasıyla orman dışına çıkarılmasına dair işlemin iptaliyle taşımazın orman niteliğiyle Hazine adına tapuya kayıt ve tesciline, PXX nolu taşınmaza yönelik davanın reddiyle taşınmazın kültür arazisi niteliğiyle Hazine adına tapuya tesciline karar verilmiş, davacı ...
 

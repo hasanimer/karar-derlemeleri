@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2017/1719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402881300)
+
 Davalı vekili, ....'in üç aylık hak düşürücü süre içerisinde dava açmadığını, davacının davada taraf ehliyeti bulunmadığını, ortaklığa kabul edildiğine ilişkin yönetim kurulu kararı da olmadığını savunarak, davanın reddini istemiştir.
 
 Mahkemece, iddia, savunma, dosya kapsamına göre; davacının dava dışı ....'in ortaklıktan çıkarılmasına ilişkin yönetim kurul karının iptaline ilişkin dava hakkı olmadığı, ayrıca ortaklığa kabul edildiğine ilişkin usulüne uygun olarak alınmış bir kararın da bulunmadığı gerekçesiyle, davanın reddine karar verilmiştir.
@@ -38,6 +40,8 @@ Hukuk Genel Kurulundaki görüşmeler sırasında davalı kooperatifin yönetim 
 Bu durumda, iptali istenen 08.10.2011 tarihli Yönetim Kurulu Kararı ile dava dışı ....'in kooperatiften ihracına karar verilmiş olduğundan bu kararın iptalini ancak dava dışı .... talep edebilir. .... hakkında verilen ihraç kararının iptalini istemekte davacının hiçbir hukuki yararı bulunmamaktadır. Davacı, ....'in ihracına ilişkin kararın iptalini sağlasa dahi Kooperatifler Kanunu'nun 14/2 maddesi gözönüne alındığında bu iptal kararı davacının ortak olduğunun tespiti için yeterli olmayacaktır. Davacı, kooperatif ortağı olduğu iddiasında ise açması gereken dava ortak olduğunu tespitine ilişkin bir dava olmalıdır. Ancak böyle bir davada ortaklık hakkını usulen devralıp almadığı incelenip araştırılacak ve olumlu sonuçlandığı takdirde kooperatife karşı ortaklık iddiasında bulunabilecektir. Hukuki yarar, dava şartıdır. Dava şartı gerek davanın açıldığı tarihte gerekse davanın devamı esnasında gerçekleşmemiştir. Bu nedenle davanın reddine ilişkin mahkeme kararı doğru olmakla onanması gerektiği görüşünde olduğumuzdan Sayın Çoğunluğun değişik bozma gerekçesine katılmıyoruz.
 
 ## Yargıtay HGK 2011/689 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17159600)
 
 Davalı kooperatif, davanın reddini savunmuştur.
 
@@ -83,6 +87,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141668700)
+
 Davalı vekili cevap dilekçesinde; davalı şirketin türü ve ticari unvanının değiştiğini, 27.11.2017 tarihli genel kurulu kararıyla ticari unvanının "Koru Sigorta A.Ş" olarak tescil edilerek 04.12.2017 tarihli ticaret sicil gazetesinde ilan edildiğini, 1163 sayılı Kanunda yönetim kurulu kararlarının iptaline dair bir hüküm yer almadığını, tek istisnasının ortaklıktan çıkarma kararları olduğunu, bu nedenle işbu davanın açılamayacağını, kooperatifin Anonim Şirkete dönüşüm süreci içerisinde tür değişikliğinin takvime uygun şekilde tamamlanmasını sağlamak amacıyla Hazine Müsteşarlığının görüşleri çerçevesinde kooperatif ara bilançosunun olumlu çıkmasına katkıda bulunulması için Koru Sigorta ortaklarına ihtiyari şekilde pay alım davetinde bulunulduğunu, bu davetin hem Koru Sigorta'nın internet sitesinde yayımlandığını ve buna ilişkin noter tespiti yaptırıldığını hem de her bir ortağa ayrı ayrı iadeli taahhütlü mektup gönderilmek suretiyle tek tek bilgilendirme sağlandığını, sürenin bu şekilde sınırlandırılmasının tür değişimine yönelik hazırlık ve süreçlerin sıhhati bakımından zorunlu olduğunu, bu nedenle 06.10.2017 tarihinden sonra yapılan başvuruların reddedildiğini, 06.10.2017
 tarihinin ise tüm ortaklar yönünden uygulandığını yani davacılara özel bir uygulama olmadığını beyanla asıl ve birleşen davaların reddini talep etmiştir.
 
@@ -105,6 +111,8 @@ Davacı ...’ın 30.10.2017 tarihinde, birleşen dava davacıları ... ve ...�
 
 ## Yargıtay 6. HD 2024/4079 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111928600)
+
 Davacı vekili, davalı kooperatifin üyesi olan müvekkiline kooperatif tarafından 1.017.840,00 Türk Lirası borcu olduğu gerekçesiyle noter kanalıyla iki ayrı ihtarname gönderildiğini, müvekkilinin borcu ödemek istediğini ancak gecikme cezasına itiraz ettiğini, davalı kooperatifin 13.08.2020 tarihli genel kurulunda aylık %4 gecikme cezasına ilave olarak bankadan alınan kredilerin ödenmemesi durumunda aylık %1,5 oranında gecikme cezası daha alınmasına ve yine aylık 20.000,00 Türk Lirası aidat alınmasına karar verildiğini, kooperatifin kur'alar çekilmiş olmasına rağmen aidat kararı almasının hukuka aykırı olduğunu ileri sürerek, müvekkilinin kooperatife olan borcunun tespiti ile aylık %4 olarak uygulanan gecikme cezasının kanuni sınırlara indirilmesine, 13.08.2020 tarihli genel kurulun 6 ncı maddesinde alınan 30.09.2020 tarihinde borcun defaten kapatılmasına ilişkin hükmü ile kapatılmaması halinde ekstra %1,5 gecikme cezası ve aylık 20.000,00 Türk Lirası aidat alınmasına ilişkin kararın iptalini talep ve dava etmiştir.
 
 Davalı vekili, davacıya gönderilen ihtarlarda gecikme cezası uygulanmadığını, genel kurulun 6 ncı maddesinin oy birliğiyle kabul edildiğini, genel kurulda alınan kararların hukuka uygun olduğunu savunarak, davanın reddini istemiştir.
@@ -121,6 +129,8 @@ SONUÇ: Yukarıda (1) no.lu bentte açıklanan nedenlerle davacı vekilinin temy
 
 ## Yargıtay 6. HD 2024/3527 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109154400)
+
 Davacılar vekili, davacıların davalı kooperatifin üyelerini olduğunu, 19.06.2016 tarihli genel kurulun Kooperatifler Kanunu'nun emredici hükümlerine aykırı olduğunu, toplantı ve karar nisabının sağlanmadığını, ayrıca toplantıya çağrı usulünün ve toplantı gündeminin de yasal şartları taşımadığını ileri sürerek, kooperatifin 19.06.2016 tarihli genel kurul kararlarının mutlak butlanla sakat olduğunun tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili davanın reddini istemiştir.
@@ -134,6 +144,8 @@ Somut olayda iptali istenen 19.06.2016 tarihli genel kurulun 18. maddesinde; koo
 SONUÇ: Yukarıda(1) no.lu bentte açıklanan nedenlerle davalı vekilinin tüm, davacılar vekilinin diğer temyiz itirazlarının reddine ( 2) no.lu bentte açıklanan nedenlerle ilk derece mahkemesi kararı ile bu karara karşı yapılan istinaf başvurusunun esastan reddine ilişkin kararın usul ve yasaya aykırı olması nedeniyle HMK'nın 373/1. maddesi gereğince İstanbul Bölge Adliye Mahkemesi 45. Hukuk Dairesi kararı KALDIRILARAK; ilk derece mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/2075 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095397500)
 
 Davacı vekili dava dilekçesinde özetle; davalının müvekkili kooperatif üyesi olduğunu, üyelik aidatlarını yatırmadığından hakkında başlatılan icra takibinin davalının itirazı üzerine durduğunu ileri sürerek, icra takibine itirazın iptali ile davalının % 40 oranında icra inkâr tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
@@ -151,6 +163,8 @@ Yukarıda 2. bentte açıklanan nedenlerle davacı vekilinin temyiz itirazların
 
 ## Yargıtay 6. HD 2024/1619 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058578400)
+
 İlk derece mahkemesince, kooperatif genel kurul kararının iptali ile kooperatif yönetimince yapılmış ruhsat yenileme taleplerinin iptali ve yok hükmünde olduğunun tespiti istemli açılan davada; kooperatif yönetimince yapılmış ruhsat yenileme taleplerinin iptali ve yok hükmünde olduğunun tespitine ilişkin talebin eylem mahiyetinde olması nedeniyle dava edilemez olduğu, genel kurul kararının yasa ve ana sözleşme hükümlerine uygun olduğu gerekçesiyle genel kurul kararının iptaline ilişkin davanın reddine karar verilmiştir.
 
 …
@@ -160,6 +174,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 SONUÇ: Yukarıda açıklanan nedenlerle İzmir Bölge Adliye Mahkemesi 11. Hukuk Dairesi kararına ilişkin davacılar vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 6. HD 2024/111 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1001804700)
 
 Davalılar vekili cevap vermemiştir.
 
@@ -173,6 +189,8 @@ Ne var ki ... bu dava, davalı yöneticilerin sorumluluğuna dayalı bir dava ol
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/3945 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989586500)
 
 Davacı dava dilekçesinde özetle; 30.06.2018 tarihinde yapılan 2017 yılı olağan genel kurul kararlarının Kooperatifler Kanununun 87. maddesinde emredilen yasal süreç tamamlanmadan icra edilmesi nedeniyle iptaline karar verilmesini talep etmiştir.
 
@@ -193,6 +211,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 6. HD 2023/3764 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989416500)
+
 3.1. Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki nitelendirilmesi ile uygulanması gereken hukuk kurallarına, dava şartlarına, yargılamaya hâkim olan ilkelere, ispat kurallarına ve temyiz olunan kararda belirtilen gerekçelere ve aynı Kooperatifin 2018 yılı genel kurul kararların iptali istemiyle açılan davada karar yeter sayısı sağlanmadığından tüm kararların yoklukla malul olduğuna dair verilen kararın eldeki dava açısından bağlayıcı bir yönünün bulunmamasına göre birleşen 2016/1288 E. sayılı davada davacılar vekilinin tüm, asıl davada davacılar vekilinin aşağıdaki paragrafların kapsamı dışındaki temyiz itirazları yerinde görülmemiştir.
 
 …
@@ -200,6 +220,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 Asıl davada davacı tarafın Bölge Adliye Mahkemesi kararına yönelik temyiz itirazının kabulü ile Bölge Adliye Mahkemesi kararının hüküm fıkrasının (II) numaralı bendinin ikinci paragrafının 6 ncı maddesinde yer alan “2.180,00 TL” ibaresinin çıkartılarak yerine “5.100,00 TL” ibaresinin yazılması suretiyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 6. HD 2023/2635 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/950738400)
 
 Davacı vekili dava dilekçesinde özetle; davalı kooperatifin üyesi olan müvekkiline kooperatif tarafından 1.017.840,00 TL borcu olduğu gerekçesiyle noter kanalıyla 1 ve 2. ihtarname gönderildiğini, müvekkilinin borcu ödemek istediğini ancak Yargıtay kararlarına aykırı olarak talep edilen %4 gecikme cezasına itiraz ettiğini, davalı kooperatifin 13.08.2020 tarihli genel kurulunda aylık %4 gecikme cezasına ilave olarak bankadan alınan kredilerin ödenmemesi durumunda aylık %1,5 oranında gecikme cezası daha alınmasına ve yine aylık 20.000,00 TL aidat alınmasına karar verildiğini, kooperatifin kuralar çekilmiş olmasına rağmen hangi sebeple ve ne için olduğu açıklanmayan böyle bir aidat kararı almasının hukuka aykırı olduğunu ileri sürerek, müvekkilinin kooperatife olan borcunun tespiti ile aylık %4 olarak uygulanan gecikme cezasının kanuni sınırlara indirilmesine, 13.08.2020 tarihli genel kurulun 6 ncı maddesinde alınan 30.09.2020 tarihinde borcun defaten kapatılmasına ilişkin hükmü ile kapatılmaması halinde ekstra %1,5 gecikme cezası ve aylık 20.000,00 TL aidat alınmasına ilişkin kararın iptalini talep etmiştir.
 

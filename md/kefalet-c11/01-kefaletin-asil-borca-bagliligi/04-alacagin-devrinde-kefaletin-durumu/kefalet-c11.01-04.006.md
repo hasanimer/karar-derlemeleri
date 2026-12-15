@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2023/970 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909565000)
+
 Yargıtay'ın yerleşmiş içtihatlarında belirtildiği üzere, cari hesap şeklinde işleyen genel kredi sözleşmelerinde ödeme nedeniyle borcun herhangi bir tarihte sıfırlanmış olması taraflarca aksi kararlaştırılmış olmadıkça çerçeve sözleşmesi niteliğindeki genel kredi sözleşmesini ve bu sözleşmede imzası bulunan kefilin sorumluluğunu sona erdirmeyecektir. Ancak kefil olan davalının imzası bulunmayan sözleşmeden dolayı kredinin kullandırılmış olması halinde ise, davalının sorumluluğundan söz etmek mümkün değildir. Dava konusu edilen uyuşmazlık noktasında deliller toplanıldıktan sonra dosyanın bankacı bilirkişiye tevdi edilmek suretiyle rapor alındığı, alınan bilirkişi raporunun hüküm kurmaya elverişli ve dosya kapsamının uygun bulunduğu, bilirkişi raporunda da tespit edildiği üzere takibe konu olan 100.000,00 TL'lik Genel Kredi Taahhütnamesi'nde davalının kefil olarak imzasının bulunmadığı, davalının müşterek borçlu ve müteselsil kefil sıfatıyla dava konusu alacağı davacı tarafa temlik eden ...
 T.A.Ş ile dava dışı asıl borçlu şirket arasında imzalanan 29.09.2004 tarih ve 30.000,00 TL'lik Genel Kredi Taahhütnamesi'ni müşterek borçlu ve müteselsil kefil sıfatıyla aynı limitle imzaladığı, davaya konu 31582-1-3 nolu 25.000,00 TL bedelli kredinin 23.11.2005 tarihinde kullandırıldığı ve bu kredinin dayanağının davacının kefil olarak imzasının bulunmadığı 10.11.2005 tarihli Genel Kredi Taahhütnamesi olduğunun banka belgelerinden tespit edildiği, takip ve davaya konu kredi borcunun davacının kefil olarak imzasının bulunmadığı 10.11.2005 tarih ve 100.000,00 TL'lik Genel Kredi Taahhütnamesi'nden kaynaklandığı sabit olmakla, ilk derece mahkemesinin davanın reddine dair verilen kararında herhangi bir usul ve yasaya aykırılık bulunmamaktadır.
 
@@ -30,6 +32,8 @@ T.A.Ş ile dava dışı asıl borçlu şirket arasında imzalanan 29.09.2004 tar
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2023/913 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947475100)
 
 Dava, temlik alınan alacağın tahsil edilememesi üzerine ödenen bedelin tahsili ve tazminat istemiyle başlatılan icra takibine vaki itirazın iptali davasıdır.
 
@@ -43,6 +47,8 @@ Sayılı kararı ile onanmış, karar düzeltme talebinin de reddedilmesiyle kar
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2023/368 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875302200)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin davalı ... Şubesi ile dava dışı .... A.Ş arasında 31.12.2015 tarihli 500.000,00.-TL bedelli olarak imzalanan genel kredi sözleşmesine müvekkili ile birlikte ....
 
@@ -67,6 +73,8 @@ Düzenlenen her iki sözleşmede de davacı yanın imzası bulunmadığından, d
 
 ## İstanbul BAM 14. HD 2023/291 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875865400)
+
 Davacının 2010 yılında düzenlenen bu sözleşmede ve sözleşmenin teminatı olarak verilen bono da kefaletinin bulunmaması nedeniyle davacı hakkında takip yapılmamıştır. Ancak 13.08.2013 tarihinde temlik eden banka bu kez İstanbul ... İcra müdürlüğünün ... Esas sayılı dosyasında 2006 ve 2010 yıllarında düzenlenen genel kredi sözleşmeleri ile 23.07.2013 tarihli kat ihtarına dayalı olarak takip başlatmıştır. Bu takipteki ödeme emri 23.09.2013 tarihinde borçlu şirketi tevdi edilmiş ve süresinde itiraz edilmemesi üzerine ödeme emri kesinleşmiştir. Temlik eden alacaklı ödeme emrinin kesinleşmesi üzerine borçluya ait mahalde haciz yapılmıştır. Taraflar arasındaki uyuşmazlıkta çözülmesi gereken sorun, 2006 yılında düzenlenen genel kredi sözleşmesine konu borcun tam olarak ödenmesi, bu borcu teminatı olarak alınan bononun iade edilmesi ve bundan sonra 2010 yılında temlik eden banka ile dava dışı borçlu arasında imzalanan ve davacıdan başka kişilerin kefaleti ile düzenlenen sözleşmede davacının kefil olarak sorunlu olup olmadığıdır.
 İlk derece mahkemesince yapılan bilirkişi incelemesi ve taraf beyanlarına göre menfi tespite konu takip dosyasının 2010 yılında imzalanan genel kredi sözleşmesinden kaynaklandığı açıktır. Davalı, 2006 yılındaki genel kredi sözleşmesinin 20. Maddesindeki hüküm nedeni ile davacının sonraki genel kredi sözleşmesinde de sorumlu olduğunu savunmaktadır. Kural olarak kefalet sözleşmesinden tek taraflı irade ile çıkılması mümkün değildir. Kefalet mevcut bir borcun teminatı olarak verilebileceği gibi sözleşme tarihinden önce doğmuş bir borç için veya sözleşme tarihinden sonra doğacak bir borç için belli bir kefalet limiti öngörülerek kefalet sözleşmesi düzenlenebilir. Somut olayda da 2006 yılında düzenlenen genel kredi sözleşmesinden konu kefaletin doğmuş ve doğacak borçlar için verildiği açıktır. Bu durumda kural olarak bankada daha sonra düzenlenecek kredi sözleşmeleri kapsamında verilecek kredilerden de kural olarak kefil sorumludur. Diğer yandan Yargıtay 19.
 
@@ -78,6 +86,8 @@ Hukuk Dairesinin birçok kararında kabul edildiği gibi kefalete konu borcun ta
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1 maddesi uyarınca, her iki taraf vekillerinin istinaf başvurularının ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 14. HD 2022/1480 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834573100)
 
 Dava; Genel kredi sözleşmesi nedeniyle açılan itirazın iptali istemine ilişkindir.
 
@@ -92,6 +102,8 @@ KARAR: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyarı
 
 ## Ankara BAM 21. HD 2022/1457 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842237500)
+
 Dava; genel kredi sözleşmesinden kaynaklanan alacağın tahsiline yönelik olarak başlatılan ilamsız icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -105,6 +117,8 @@ Temlik alan davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi
 
 ## İstanbul BAM 44. HD 2022/941 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786465500)
+
 Bu itibarla söz konusu kredi ile ilgili vade tarihinin gelmediği, temerrüt halinin oluşmadığı şeklindeki iddia ve görüşlerin yerinde olmadığı anlaşılmaktadır" tespiti yapıldığından, karar gerekçesindeki temerrüt koşullarının gerçekleşmediği ve alacağın tartışmalı olduğu yönündeki ifadelerin kabul edilemeyeceğini, Davalılarca da kabul edildiği üzere, tahsis olunan faktoring finansmanına konu yıllık akdi faiz oranının %19 olup, bu oranın sonradan %21 seviyesine uyarlandığını, sözleşmede yer alan faiz oranlarının değiştirildiğinin davalı borçlu ...'ne bildirildiğini ve 01.09.2014 tarihinde sözleşme tarafları arasında bu hususa ilişkin bir mutabakat yapıldığını, Talebe konu alacağın, tarafların üzerinde mutabık olduğu akdi faiz uygulaması ile ulaşılan bir alacak olup, %60 oranındaki temerrüt faizinin takip tarihinden itibaren talep edildiğini, temerrüt olgusunun gerçekleşmemiş olduğu kabul edilse dahi, takip talebi içeriğinde temerrüt faizi olmadığından bilirkişi tespitlerinin olaya uygulanamayacağını, Taraflar tacir olup, sözleşme serbestisi içerisinde akdetmiş bulundukları Genel Faktoring Sözleşmesi'nin;
 Faktoring Hizmetlerinin İşleyişine Genel Hükümler başlıklı "II." maddesinin 10 no.lu bendi, Sözleşmenin Süresi, Sona Ermesi ve Sonuçları başlıklı "IV." maddesinin 2 no.lu bendi, aynı maddenin 3. ve 4. nolu bendi Çeşitli Hükümler başlıklı "VI." maddesinin 2 no.lu bendi ile koşulları belirlenmiş faktoring ilişkisine girdiğini ve davalı müşterek borçlu müteselsil kefillerin de ticari mahiyetteki krediye kefil olduğunu, asıl kredi borçlusunun sözleşmenin henüz ilk yılında 2012 - 2013 futbol sezonu itibariyle bir alt lige düşerek Doğacak Alacakların Temliki Sözleşmesinde koşulları açıkça belirlenen "Süper Lig'de kaldığı müddet boyunca" koşulunu ihlal ettiğini, T.F.F. nezdinde herhangi bir hak ve alacağının bulunmadığının 14.05.2013 tarihli yazı ile ... Faktoring A.Ş.'ne bildirilmiş olması, davalı ... hakkında tüm alacaklılarca yoğun şekilde yasal takip işlemlerine girişilmiş olması karşısında ve ...'nce temlik işlemine bağlı olarak T.F.F.'na hitaben keşide edilerek ...
 
@@ -116,6 +130,8 @@ vadesinin tespit edilemediği kabul edilse dahi, T.B.K.'nun 90 maddesinin "İfa 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davalı ... vekilinin istinaf isteminin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE 2- Temlik alan davacı vekilinin istinaf talebinin KABULÜ ile …
 
 ## İstanbul BAM 14. HD 2022/497 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760849400) ⚠ Bedesten künyesindeki karar tarihi (21.04.2022) metindeki hüküm tarihiyle (22.04.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Dosya kapsamı ve toplanan deliller hep birlikte değerlendirildiğinde; dava, genel kredi sözleşmesine dayalı borcun tahsili maksadıyla müşterek ve müteselsil kefil aleyhine başlatılan ilamsız icra takibine itirazın iptali istemine ilişkin olup uyuşmazlığın, davacı ile dava dışı borçlu arasında aktedilen genel kredi ve teminat sözleşmesinde davalının müşterek ve müteselsil kefil olup olmadığı, takibe konu miktar bakımından davalının sorumluluğunun bulunup bulunmadığı, ödenmesi gerekli asıl borç ve faiz tutarları ile icra inkar tazminatına hükmedilmesinin gerekip gerekmediği noktalarında toplandığı anlaşılmıştır.
 
@@ -133,6 +149,8 @@ Sözleşmenin davalı şirket tüzel kişiliği tarafından borçlu sıfatıyla 
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davalı ... vekilinin istinaf başvurusunun esastan reddine …
 
 ## Ankara BAM 21. HD 2022/321 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746114400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili banka tarafından ... Dış Ticaret İnşaat A.Ş.'ye; ... İnş.
 
@@ -155,6 +173,8 @@ A.Ş.ile ... yönünden takip tarihine kadar işlemiş herhangi bir temerrüt fa
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2022/278 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729847900)
 
 Davalı vekili cevap dilekçesinde özetle; davalı bankanın Karasu şubesi kredi müşterisi olan dava dışı... lehine davalı ...'n müşterek borçlu müteselsil kefalet ile genel kredi sözleşmesine istinaden kredi açılıp kullandırıldığını, kullandırılan iş bu kredilere ilişkin olarak mevcut kredi hesapları, dava dışı asıl kredi müşterisinin taksitlerini vadesinde ödemediği için genel kredi sözleşmesi hükümleri doğrultusunda 30/10/2009 tarihinde kat edildiğini ve alacağın muaccel hale geldiğini, hesabın kat edildiği ve borcun ödenmesi gerektiğini, aksi takdirde alacağın tahsili için yasal yollara başvurulacağı hususlarını içerir Karasu Noterliği'nin 07/10/2009 tarih ve 7549 yevmiye numaralı ihtarnamesinin muhataplara gönderildiğini, kredinin geri ödenmesindeki düzensizlik nedeni ile kredi hesapları kat edilen muhataplara usulüne uygun olarak tebliğ edilen ihtarnamede verilen süreye rağmen borcun ödenmemesi üzerine kredi müşterisi ve davacı ... kefili aleyhine takip başlatıldığını, davacı tarafın hukuki dayanaktan yoksun ve mesnetsiz taleplerinin reddinin gerektiğini, davacı tarafın davalı bankanın usule uygun şekilde yasal prosedürü takip ederek huzurdaki davaya konu taşınmazı satın
 aldığını, davacı tarafın taşınmazın tahliye safhasını uzatmak maksadıyla mahkemeyi yanıltmaya çalıştığını ve birtakım mesnetsiz iddialarda bulunduğunu, davacı tarafın taşınmazın tahliye safhasına gelindiği son aşamada haczedilmezlik iddiasında bulunduğunu, haczedilmezlik iddiasının İİK'da belirlenen süreye tabi olduğunu, davacı tarafın 03/07/2008 tarihli sözleşmenin birinci sayfasında yer alan kredi limiti hanesinin sonradan doldurulduğu iddialarının gerçekle bağdaşmayan soyut iddialardan öteye geçemeyeceğini ve reddinin gerektiğini, kredi lehtarı hanesinde yer alan yazı karakterinin gerek sözleşmenin kapak sayfasında yer alan yazı karakteri ile gerekse de sözleşmenin 51. sayfasındaki yazı karakteri ile birebir aynı olduğunu, davacı tarafın tüm bu iddialarının süresinde yapılmadığını, yasal dayanaktan yoksun ve kötü niyetli olduğunu, tüm bu nedenlerle; süresinde yapılmayan haczedilmezlik itirazlarının reddine, genel kredi sözleşmesinin hükümsüzlüğü ve istirdat taleplerinin reddine, hukuki dayanaktan yoksun davanın esastan reddine karar verilmesini talep ve beyan etmiştir.

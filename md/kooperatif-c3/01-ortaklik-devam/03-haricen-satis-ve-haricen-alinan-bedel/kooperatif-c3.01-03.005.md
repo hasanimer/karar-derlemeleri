@@ -39,6 +39,8 @@ Konya ... Asliye Hukuk Mahkemesinin ... Esas sayılı dosyasından ve Yargıtay 
 
 ## İstanbul BAM 45. HD 2022/1545 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854356000)
+
 Konut Yapı Kooperatifine bu konuda dilekçe vermemesi nedeni ile halihazırda tapusu verilmeyen kooperatif hissesinin müvekkil adına tescili, tescile karar verilmediği takdirde, kooperatife ödenen tüm bedeller dikkate alınarak ödenen bu bedelin güncellenerek, güncellenen bu hali ile bu bedelin reeskont faizi ile birlikte müvekkile iadesine karar verilmesini talep ettiklerini belirterek, haricen satışı yapılan Çatalca İlçesi ... Köyü ... Pafta, ... ada, ... parsel de kayıtlı ... Konut Yapı Kooperatifi 5 nolu villaya ait ortaklık senedinin iptaline ile ortaklık senedinin müvekkile devrini, dava konusu ortaklık hissesinin 3 kişilere devrinin önlenmesi için tedbir kararı verilmesini, ortaklık senedenin devrine karar verilmediği takdirde müvekkilin ödediği 690.158.57 TL güncellenerek bu bedellerin ödeme tarihlerinden reeskont faizi ile tahsilini talep ve dava etmiştir. Mahkemenin 07/07/2022 tarihli ara kararı ile; talep eden vekilinin ihtiyati tedbir talebinin kabulü ile, Çatalca İlçesi ... Köyü ... Pafta, ... ada, ... parsel de kayıtlı ...
 Yapı Kooperatifi 5 nolu villaya ait kooperatif ortaklık senedinin 3.kişilere devredilmesinin önlenmesi yönünden dava değeri olarak bildirilen bedelin % 15 oranında 103.523,79 TL teminatın yatırılması şartıyla HMK 389 maddesi uyarınca ihtiyati tedbir konulmasına karar verilmiştir. Davalı vekilince verilen ihtiyati tedbir kararına itiraz edilmiş olup mahkemenin 20/09/2022 tarihli ara kararı ile " Davacı beyanlarına göre davalının 09/03/2010 tarihinde dava konusu kooperatifteki hisseyi satmaya karar verdiği iddiasında bulunulduğu, bu hususta taraflar arasında aynı tarihli Kooperatif Hisse Devir Sözleşmesi yapıldığı, sözleşmede davalının devir bedelini nakden ve tamamen aldığının belirtildiği, her ne kadar davalı tarafın imzası yok ise de sözleşme tarihinden sonraki kooperatife yapılan ödemelere ilişkin sunulan banka dekont suretleri sunulduğu anlaşılmakla; HMK 389. Madde kapsamında halen davalı uhdesinde bulunan Çatalca İlçesi ... Köyü ... Pafta, ... ada, ... parsel de kayıtlı ...
 
@@ -46,6 +48,8 @@ Konut Yapı Kooperatifi 5 nolu villaya ait ortaklık senedinin 3.kişilere devre
 Davalı vekili tarafından ihtiyati tedbire yönelik itirazın reddine dair karar istinaf edilmiş olup, itiraz nedeni olarak dava konusu hisselere yönelik kooperatif bünyesinde ferdileşme işlemi yapılmadığını, kooperatif tasfiye edilmediği için ara karar uyarınca tedbir konulması mümkün olmadığı gibi konulan tedbir kararı hukuka aykırı olduğunu, yaklaşık ispat şartı gerçekleşmediğini, teminat miktarı muhtemel zararları karşılayacak oranda ve miktarda olmadığını belirterek ihtiyati tedbir kararının kaldırılmasını talep emiştir. Geçici hukuki korumaların bir türü olan ihtiyati tedbirin şartları 6100 sayılı HMK'nun 389 uncu maddesinde düzenlenmiş olup, anılan düzenleme "Mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde, uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir." hükmünü haizdir.
 
 ## İstanbul BAM 45. HD 2022/519 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767927000)
 
 Devredenin borçları, devre ve devrin kabulüne engel değildir, devredenin borçları devir alana geçer ve ödemediği takdirde devralanın ihraç edilme olanağı da her zaman vardır. Daire satımında üyelik kendiliğinden alıcıya satım ile birlikte geçmez. Satıcının üye olması ve üyeliğinin alıcı tarafından ayrıca devir alınması gerekmektedir. Üyelik ayrıca devredilmedikçe satıcının üyeliği kooperatif nezdinde devam eder. Satıcının üye olması, alıcının bu üyeliği ayrıca devir alması, devir alanın kooperatif üyelik koşullarını taşıması halinde kooperatifin bu kişiyi 1163 sayılı Kooperatifler Kanunu'nun 14/3. ve ana sözleşmenin 17/2. maddesi uyarınca ortaklığa kabul etmesi zorunludur. Üyelik devir sözleşmesi yapıldığı tarih itibariyle sözleşmenin yanları arasında geçerli sonuç doğurmasına karşın, kooperatif bakımından ise 1163 Sayılı Kooperatifler Kanunu'nun 14/3. ve ana sözleşmenin 17/1. ve 2. maddeleri hükümleri gereği, devrin kooperatife bildirilmesi ve yönetimin makul sürede yapacağı inceleme sonunda devir alanın ortaklık şartlarını taşıması durumunda devir alanı makul süre içerisinde üyeliğe kabulü kararı verdiği tarihte hüküm ifade eder.
 17/1. madde hükmünde yer alan yazılı başvuru koşulu, devrin geçerliliğine ilişkin olarak değil, devrin kooperatife iletilmesi ve kabulü için ispat bakımından sevk edilmiştir. Bu nedenle, kooperatif üyelik hakkının devredildiğinin davadan önce davalı kooperatife bildirilmemesi, devir alanın hakkına olumsuz bir etki yapmaz. Devir alanın açtığı üyeliğin tespiti davası ile davalı kooperatife üyelik başvuru yapılmış gibi olduğundan, üyelik koşullarını taşıdığının belirlenmesi halinde devir alanın üyeliğinin tespitine karar verilmesi gerekir. (Yargıtay 23. Hukuk Dairesi'nin 03.11.2014 gün ve 2014/2015 E 2014/6905K sayılı ilamı) Yukarıdaki bilgiler ışığında dava konusu olay incelendiğinde, davacı ile davalılardan ... arasında 10 01.09.2004 başlangıç tarihli kira sözleşmesi bulunduğu, davaya konu 28 numaralı bağımsız bölümün davacı tarafça konut vasfı ile kiralandığı konusunda uyuşmazlık bulunmamaktadır. Uyuşmazlığa konu kooperatif hissesi Ankara ...
@@ -60,6 +64,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın isti
 
 ## İstanbul BAM 17. HD 2020/806 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577383200)
+
 …
 
 ; Dava; kooperatif üyelik aidat bedelinin tahsili amacıyla başlatılan icra takibine karşı itirazın iptali davasıdır. Taraflar arasında; davacının dava dışı üçüncü kişiden üyeliği devralarak 22/05/2008 tarihinde kooperatif üyesi olduğu, 16 nolu daireyi üyelik nedeniyle devraldığı, 19/04/2011 tarihinde ise, devralmış olduğu daireyi dava dışı üçüncü şahıs ... adlı kişiye devrettiği konularında herhangi bir uyuşmazlık yoktur. Uyuşmazlık; kooperatif üyeliğinden kaynaklanan bağımsız taşınmazı üçüncü kişiye devreden üyenin, kooperatif üyeliği ile ilgili sorumluluklarının sona erip ermeyeceği ile mahkemece eksik inceleme yapılıp yapılmadığıdır. Kooperatif yönetim kurulunun 22/05/2008 tarihli sayılı kararı ile; kooperatif ortağı olan ...'un 22/05/2008 tarihli dilekçesi ile 16 daki hissesini aynı dilekçede adı soyadı yazılı ...'e devrettiğini, devir işleminin yapılmasını talep etmesi üzerine devir işleminin yapılmasına oy birliği ile karar verildiği, Bursa ... İcra Dairesinin ...
@@ -70,6 +76,8 @@ Esas sayılı dosyasında davacı kooperatif tarafından davalı isme ... yazıl
 ana sözleşmelerine konulan madde ile kooperatifin amacının, ortaklarının konut ihtiyaçlarının karşılanması olacağı hususu belirtilmiştir. Bu amaçlarının gerçekleşmesi doğrultusunda kooperatif ana sözleşmesinin 21,23/6 ve 61.maddesi gereğince konutun ve işyerinin maliyet bedelini genel kurul kararları doğrultusunda ödeme yükümlülüğü bulunmaktadır. Parasal yükümlülük, kooperatife karşı her türlü akçeli yükümlülüğü ifade etmektedir.Uygulamada, kooperatif ve ortak arasındaki anlaşmazlıkların çoğunun ödemelere ilişkin olduğu görülmektedir. Ortaklardan tahsil edilecek miktar, zaman ve ödeme koşullarının belirlenmesi genel kurulun devir ve temlik edemeyeceği yetkileri arasında sayılmıştır. (1163 sayılı Kooperatifler Kanunun 42. maddesi, Anasözleşme 23/6 ). Genel kurul bütün ortakları temsil eden en yetkili organdır. Genel kurul kararlarının iptali 1163 sayılı Kooperatifler Kanunun 53.maddesinde düzenlenmiştir. Genel kurul kararı iptal edilmedikçe taraflar yönünden bağlayıcı olacaktır. Bu açıklamalardan sonra somut olay değerlendirildiğinde, davacının takibe konu ettiği alacak miktarı genel kurul tarafından belirlenmiş, genel kurul kararınının iptaline dair herhangi bir dava açılmamıştır …
 
 ## İstanbul BAM 17. HD 2020/569 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/575384100)
 
 …
 
@@ -85,6 +93,8 @@ ana sözleşmelerine konulan madde ile kooperatifin amacının, ortaklarının k
 Bu açıklamalardan sonra somut olay değerlendirildiğinde, davacının takibe konu ettiği alacak miktarı genel kurul tarafından belirlenmiş, genel kurul kararınının iptaline dair herhangi bir dava açılmamıştır …
 
 ## İstanbul BAM 17. HD 2019/1578 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527822900)
 
 Davalı vekili cevap dilekçesinde; davalı müvekkilinin kooperatif ortağı olmadığını, ortaklık için başvurusu ve imzasının bulunmadığını, tapu kaydında da görüleceği üzere davalının bu yere 18/05/2010 tarihinde Türkiye...
 

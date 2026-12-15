@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2015/10 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/92333200)
+
 Davalı vekili cevap dilekçesinde; müvekkili belediyenin, dava dışı kişilere yapılmış olan arsa tahsisleri nedeniyle açılan davalar sonucunda verilmiş olan emsal kararlar ve bu kararlara esas alınan bilirkişi raporları doğrultusunda ödeme yapılabileceğini davacıya yazılı olarak bildirdiğini, ancak bu bildirimlere rağmen başvuruda bulunmayan davacının kötüniyetli olarak dava açma yoluna gittiğini savunarak; davanın reddini dilemiştir.
 
 Mahkemece; davacıya tahsis edilmiş olan arsa için ödenen 1.656,92 TL'nin ifanın imkansız hale geldiği 12.09.2005 tarihine kadar ki çeşitli ekonomik etkenlerin ortalaması esas alınmak suretiyle ulaştığı alım gücünü belirleyen bilirkişi raporu esas alınmak suretiyle davanın kısmen kabulüne karar verilmiş, hüküm davacı ve davalı vekili tarafından temyiz edilmiştir.
@@ -47,6 +49,8 @@ SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile, direnme kararını
 
 ## Yargıtay HGK 2010/427 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76902400)
+
 Davalı, Kadastro Mahkemesi’nin 1998/164 esas sayılı davasının yargılamaları neticesinde satışı vaat olunan 110.000 metrekarelik taşınmazın Hazineye ait olduğunun anlaşıldığı, satış vaadi sözleşmesinin geçerli olmadığı, zamanaşımı süresinin dolduğunu savunarak davanın reddini istemiştir.
 
 Mahkemece, Hazineye ait taşınmazın satışının vaat edildiği, satış vaadi sözleşmesinin geçerli olmadığı, davacının ödediği bedelin dava tarihindeki güncel karşılığını isteyebileceği gerekçesi ile tapu iptali ve tescil isteminin reddine, tazminat isteminin kısmen kabulü ile 7.353.38 YTL’nin dava tarihinden itibaren yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiştir.
@@ -71,6 +75,8 @@ S O N U Ç : Davacı vekilinin temyiz itirazlarının kabulü ile direnme karar�
 
 ## Yargıtay HGK 2001/32 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16136700)
+
 Davalılar davanın zamanaşımına uğradığını esas yönden de davanın reddi gerektiğini, davacının ödediği bedelin 57.565.000 TL. olup birikmiş faizi ile birlikte 189.964.500 TL.talep edebileceğini zamanaşımı nedeniyle ve esas yönden davanın reddini dilemişlerdir.
 
 Mahkemece, 189.964.500 TL. alacağın tahsiline, fazla istemin reddine karar verilmiş hüküm taraflarca temyiz edilmiştir.
@@ -94,6 +100,8 @@ SONUÇ : Davacı vekilinin temyiz itirazlarının kabulü ile, direnme kararın�
 
 ## Yargıtay 3. HD 2025/3633 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160943300)
+
 Davacı vekili; müvekkili ile davalı ... (... İnşaat) arasında ... ...
 
 …
@@ -110,6 +118,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2024/3682 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114333000)
+
 Davacı vekili; müvekkili ile davalı şirket arasında ... Vadi adlı siteden bağımsız bölümün KDV hariç 328.100,00 TL bedelle satımına ilişkin .... Noterliği 05.02.2015 tarih ve 02032 yevmiye numaralı Düzenleme Şeklinde Taşınmaz Mal Satış Vaadi ve İnşaat Yapım Sözleşmesi imzalandığını, sözleşmeye göre bağımsız bölümün 30.11.2016 tarihinde teslim edileceğini ancak halen teslim edilmediğini, 15.07.2016 tarihi sonrası davalı şirketin bağlı olduğu ...
 
 …
@@ -122,6 +132,8 @@ Temyiz olunan kararda belirtilen gerekçeye ve özellikle, hükme dayanak teşki
 
 ## Yargıtay 7. HD 2023/6485 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108616600)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile Mahkemece, asıl davada harici taşınmaz satış sözleşmesinin varlığı kabul edilmek suretiyle davacı yararına denkleştirici adalet ilkesi uyarınca hesaplanan satış bedelinin ödenmesine karar verildiği ve asıl dava yönünden hükmün davalı tarafından istinaf edilmediği, bu durumda taraflar arasında harici satış sözleşmesinin varlığının kesinlik kazandığı, birleştirilen davada davacının istinaf itirazlarını yalnızca reddedilen ecrimisil talebine hasrettiği nazara alındığında, dava konusu taşınmazı harici satış sözleşmesine istinaden kullanan birleştirilen davada davalının haksız işgalinden söz edilemeyeceğinden davacının ecrimisil talebinin reddine karar verilmiş olmasında bir isabetsizlik bulunmadığından davacı ...’in asıl davaya yönelik İstinaf başvurusunun feragat nedeniyle reddine, birleştirilen davaya yönelik istinaf başvurusunun esastan reddine karar verilmiştir.
 
 …
@@ -133,6 +145,8 @@ Bilindiği üzere, gerek öğretide ve gerekse yargısal uygulamalarda ifade edi
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 7. HD 2023/171 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933421600)
 
 Davacı vekili; müvekkilinin dava konusu taşınmazı davalılardan haricen satın aldığını, taraflar arasında Yeşilhisar Asliye Hukuk Mahkemesinin 2011/109 Esas, 2013/9 Karar sayılı dosyasından görülen harici satın alamaya dayalı tapu iptal ve tescil istemli davada tapu iptali ve tescil isteminin reddedilerek Yargıtay onama ilamı sonrasında 27.02.2014 tarihinde kesinleşen karara göre harici satış işleminin geçersiz olup tarafların harici satış nedeniyle vermiş oldukları bedelleri geri isteyebileceklerini, bu kapsamda Kayseri ili, Yeşilhisar ilçesinde bulunan 76 ada 569 parsel sayılı taşınmazı haricen 3.742 USD (Dolar) karşılığı 3.000,00 TL’sini peşin olarak elden ödemek kaydıyla satın aldığını ancak davalıların taşınmazın devrini vermedikleri gibi aldıkları bedeli de iade etmediklerini, ayrıca sözleşmede davalı ...’in kayıt maliki kardeşlerini ikna edemeyip dava konusu taşınmazın devrini veremediği takdirde 5.000 USD (Dolar) cezai şartı vereceğini kabul ve taahhüt ettiğini ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla TBK'nin 77. maddesi ve devamındaki sebepsiz zenginleşme hükümleri uyarınca; davalılara ödediği harici satış bedelinin şimdilik 3.000,00 TL'nin ve satış
 işlemin gerçekleşmemesi nedeniyle 5.000 USD (Dolar) cezai şartın dava tarihinden itibaren işleyecek yasal faiziyle davalılardan tahsiline karar verilmesini talep etmiş; yargılama sırasında 12/07/2017 tarihinde ıslah suretiyle bilirkişi tarafından belirlenen 51.824,34 TL bedelin dava tarihinden işleyecek yasal faiziyle birlikte tahsilini istediğini beyan etmiştir.
@@ -151,6 +165,8 @@ Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile us
 
 ## Yargıtay 7. HD 2021/3532 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724638800)
+
 6.1. Asıl dava; harici satışa dayalı tapu iptali ve tescil, birleştirilen dava; harici satışa dayalı tapu iptali ve tescil, olmadığı takdirde Borçlar Kanunu 49. ve devamı maddeleri gereğince zararın tahsili, bu talebin de kabul edilmemesi halinde sebepsiz zenginleşme hükümleri çerçevesinde sözleşme ile ödenen bedelin denkleştirici adalet ilkesine göre davalıdan tahsili, olmadığı takdirde menfi zararın tazmini talebine ilişkindir.
 
 …
@@ -158,6 +174,8 @@ Taraf vekillerinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile us
 SONUÇ: Yukarıda 6.3 ve devamı bentlerde açıklanan nedenlerle davacılar vekilinin temyiz isteminin kabulü ile 6100 sayılı HMK'nın 373/2. maddesi uyarınca bölge adliye mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/4147 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/200428300)
 
 Davacı vekili, müflis şirket ile gayrimenkul satış vaadi sözleşmesi imzalandığını ve satın alınan taşınmazın satış bedelinin 169.720,00 USD olarak ödendiğini, dairenin müvekkiline teslim edilmediğini, sadece sözleşme gereğince davalıya ait masraflar da müvekkilince karşılanmak suretiyle kat irtifak tapusunun alındığını, gecikilen her ay için 190,00 USD gecikme cezası kararlaştırıldığını, 169.720,00 USD anapara alacağı, 8.170,00 USD gecikme tazminatı alacağı ve 22.492,00 USD iflas tarihine kadarki işlemiş faiz alacağı olmak üzere toplam 200.382,00 USD alacakların masaya yazdırılmaları talebinin reddedildiğini ileri sürerek, 200.382,00 USD alacağın davalı müflisin iflas masasına kayıt ve kabulüne karar verilmesini talep ve dava etmiştir.
 
@@ -179,6 +197,8 @@ Ankara 1998, sh: 561 ve devamı) Nedensiz zenginleşmede dava tarihinde yürürl
 SONUÇ: Yukarıda açıklanan nedenlerle, müflis davalı şirket iflas idaresi vekilinin temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA …
 
 ## Yargıtay 8. HD 2014/18281 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/304903600)
 
 Davacı ... vekili, davacı ile davalıların muris ...'in mirasçıları olduklarını, muristen kalan taşınmazların öncelikle mirasçılık belgesine göre intikallerinin yapıldığını, sonra kendi aralarında fiili taksim ve denkleştirme gereği paylaşmaya başladıklarını, bu paylaşıma göre ...’daki ortak binanın satılarak parasının paylaşıldığını, yine ...’da 4 katlı binanın mirasçılardan ...’e satıldığını ve ...’in ...’daki tüm paylarını diğer mirasçılara devrettiğini, ...’deki dairenin anne ... adına tescil edildiğini, Kızıltoprak’taki dairenin ...’a, ...’deki dairenin de ...’e satış gösterildiğini, son üç dairenin değerleri oldukça fazla olduğu için dava konusu taşınmazın bulunduğu yer, bina kalitesi ve diğer eksikleri nedeniyle diğerlerine göre değeri oldukça düşük olduğundan dava konusu binadaki hak sahiplerinin denkleştirme gereği binanın apartman daireleri girişindeki 1 ve 2 nolu taşınmazları davacıya sattıklarını, davacının değerler tam denkleşmemişse de sorun çıkarmadığını, bu şekilde dava konusu satış vaadi sözleşmesinin imzalandığını, 1 ve 2 nolu dairelerin satış vaadi gereği davacı tarafından teslim alınarak kiraya verildiğini, davacının asker dönüşü tapuda 1 ve 2 nolu dairelerin
 tapusunu almak istediğini ancak davalıların bazen işlerini bazen belediyedeki bazı sorunları ileri sürerek devre yanaşmadıklarını, davalılardan ...’in de payını davacı yerine diğer mirasçılara devrettiğini, oysa 1 ve 2 nolu dairelerdeki miras haklarının noterde düzenlenen 23.01.2002 tarihli satış vaadi sözleşmesi ile davacıya satışının vaat edildiğini, 5396 ada 12 parsel üzerinde iki paralel binada toplam 16 bağımsız bölüm bulunduğunu, bunlardan giriş …
@@ -202,6 +222,8 @@ Bu durumda Mahkemece satış vaadi sözleşmesinin miras taksim sözleşmesinden
 
 ## Yargıtay 8. HD 2014/16767 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/336740000)
+
 Davalı Maliye Hazine'si vekili ise, kendilerine husumet düşmeyeceğini belirterek, kendilerine karşı açılan davanın reddini talep etmiştir.
 
 …
@@ -219,6 +241,8 @@ Ne var ki davacı taraf temyiz dilekçesinde hesaplama şekli konusundaki talebi
 
 ## Yargıtay 13. HD 2013/28995 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/523570800)
+
 Davacı, ... İli, ... İlçesi, ...
 
 …
@@ -234,6 +258,8 @@ Tapuda kayıtlı taşınmazların satışının, MK.706, BK.213, Tapu K.26 ve No
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının ikinci bent kapsamı dışında kalan sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2013/12613 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/572752300)
 
 Davacı, davalı ile aralarındaki 18.4.2001 tarihli sözleşme ile kendisine ait taşınmazdaki payını davalıya devretmeyi ve davalının da yapacağı binanın zemin kat 1 nolu dairesini kendisine vereceğinin kararlaştırıldığını, kendi taşınmazının davalı tarafından yıkıldığını ancak davalının yaptığı binadaki 1 nolu daireyi kendisine vermediğini ileri sürerek, 1 parselde kayıtlı taşınmazın zemin kat dairesinin tapu kaydının iptali ile adına tescilini aksi takdirde dairenin değerine mahsuben 500,00 TL' nin faizi ile birlikte tahsilini mümkün olmadığı takdirde yıkılan binasına karşılık 1.000,00 TL tazminatın ve davalı tarafından evinin yıkılmasından dolayı kira kaybına yönelik olarak 500,00 TL'nin faizi ile tahsilini talep etmiş, 07.12.2007 tarihli ıslah dilekçesi ile kira tazminat talebini 1.500,00 TL ye, yıkılan ev bedeli olarakta dava değerini 28.500,00 TL olduğunu belirterek ıslah harcını yatırmıştır.
 

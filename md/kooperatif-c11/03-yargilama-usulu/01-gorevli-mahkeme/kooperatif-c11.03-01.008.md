@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2026/264 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198539700)
+
 İLK DERECE MAHKEMESİ KARARI İlk Derece Mahkemesince''... yukarıda tarih ve sayısı belirtilen kararı ile "Dava dosyası, İstanbul 1. Tüketici Mahkemesi'nin 2010/372 Esas 2018/41 Karar sayılı kararına karşı yağılan istinaf başvurusu sonucunda İstanbul Bölge Adliye Mahkemesi 18.
 
 …
@@ -36,6 +38,8 @@ belirterek, kararın kaldırılmasını talep etmiştir.
 Şti arasında satış sözleşmesi imzalandığı, davacının yapılacak konutlardan birini peşin ödeme yaparak satın aldığını, müvekkilinin peşin olarak daireyi satın aldığı halde, diğer davalı kooperatife üyeliğinin yapılmadığını ileri sürerek, davacının üyeliğinin tespitini ve hükmen tescilini, bunun mümkün olmaması halinde denkleştirici adalet ilkesi gereğince 29.08.1995 tarihinde ödenen 599,00 TL'nin dava tarihindeki değere taşınarak hesaplanacak bedelin dava tarihinden itibaren bankalarca mevduata uygulanan en yüksek faizi ile birlikte davalılardan müştereken vemüteselsilen tahsilini talep ettiği davada, mahkeme tarafından yapılan yargılama sonucunda ;davanın davalı ... Kooperatifi yönünden reddine, diğer davalı .... Şti. hakkında açılan davanın kısmen kabulü ile denkleştirici adalet ilkesine göre hesaplanan 26.758,83 TL alacağın dava tarihinden itibaren ticari avans faiziyle birlikte bu davalıdan alınarak davacıya verilmesine, davacının fazlaya ilişkin talebinin reddine karar verilmiştir. Uyap sisteminde yapılan incelemede, anılan karara yönelik temyiz yasa yoluna başvurulduğu ve Yargıtay 23 Hukuk Dairesi tarafından 2017/1633 E. 2020/3177 K.
 
 ## İstanbul BAM 45. HD 2026/244 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194521400)
 
 Davacı vekili dava dilekçesinde; müvekkili şirket ile davalı ... A.Ş. arasında 17.08.2022 tarihinde "Muhtelif Elektrik İşleri Hizmet Alım Sözleşmesi" imzalandığını, bu sözleşme çerçevesinde davalı-borçluya ...Bankası A.Ş. Sultanbeyli Şubesi tarafından düzenlenen 12.08.2022 tarihli... referans numaralı 102.000,00 TL tutarlı teminat mektubunun teslim edildiğini, teminat mektubunu sözleşme fesih edilene kadar muhafaza ile sorumlu olan davalının bu sorumluluğunu ihlal ederek teminat mektubunun bağlandığı sözleşme yürürlükte iken 19.06.2023 tarihinde teminatı mektubunu irad kaydettiğini, haksız ve hukuka aykırı biçimde irad kaydı üzerine Beşiktaş 28.
 
@@ -61,6 +65,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile, İstanbul Anadolu 10. Asliy
 
 ## Ankara BAM 31. HD 2026/221 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197067200)
+
 Davacı vekili; davacı kooperatif ile davalı arsa sahipleri ... ve ... arasında 08/04/2005 tarihinde düzenleme şeklinde gayrimenkul satış vaadi ile kat karşılığı inşaat sözleşmesi imzalandığını, ... Parsel, A Blok No: 22 numaralı bağımsız bölümün Sözleşmeye aykırı şekilde davalı ...'e devredildiğini, davacı kooperatifin malvarlığında olması gerektiğini, davacının borçlarını ödeyememesi nedeniyle Ankara Batı 1. Asliye Ticaret Mahkemesi'nin 2023/886 E.
 
 …
@@ -72,6 +78,8 @@ Dava, arsa payı karşılığı inşaat sözleşmesine dayalı tapu iptali ve te
 Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate alındığında, davanın Kooperatifler Kanunu 99 maddesi kapsamında kalmadığı, bu nedenle mutlak ticari davadan söz edilemeyeceği, davalı tarafın tacir olmadığı, bu nedenle nispi ticari dava da bulunmadığı, mahkemenin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığı anlaşılmakla, davacı vekilinin istinaf başvurusunun esas yönünden reddine dair hüküm kurmak gerekmiştir.
 
 ## İstanbul BAM 45. HD 2026/130 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190835200)
 
 Davacı vekili dava dilekçesinde; davacının ... Ltd. Şti. tarafından yapılacak olan ...
 
@@ -94,6 +102,8 @@ Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunun
 
 ## Ankara BAM 27. HD 2026/102 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192567500)
+
 Davacı vekili özetle; taraflar arasında 26.07.2017 tarihinde taşeron sözleşmesi imzalandığını İşbu sözleşme ile müvekkil davacı şirket, davalının S.S. ... Sanayi Toplu İşyeri Yapı Kooperatifine karşı yüklendiği 106 adet prefabrik işyeri inşaatının projesinde yer alan bims duvar, hatıl, kaba sıva, dış sıva, iç sıva, dış cephe boyası, iç cephe boyası, tavan boyası, mantolama, şap, saha betonu imalatlarının yapımını üstlenildiğini, müvekkil davacı, üstlenmiş olduğu işi eksiksiz bir şekilde yerine getirdiğini, davalıya hakediş faturalarını düzenleyerek gönderdiğini, davalı tarafından kısmi ödeme yapıldığını ancak Ankara 32. İcra Müdürlüğü'nün 2020/5704 sayılı dosyasına konu edilen alacak hiçbir şekilde ödenmediği gibi davalı aleyhine başlatılan icra takibine haksız ve dayanaksız bir şekilde itiraz edildiğinden bahisle davalının Ankara 32.
 
 …
@@ -109,6 +119,8 @@ hükümlerine göre %3 geçici teminat kesintisini tutma hakkının bulunduğunu
 Davacı vekilinin istinaf başvurusunun HMK.'nın 353/1-b.1 maddesi gereğince esastan reddine …
 
 ## Ankara BAM 23. HD 2026/55 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194021600)
 
 Davacı vekili özetle: Müvekkili ile davalı arsa sahipleri ... ve ... arasında 08.04.2005 tarihinde düzenleme şeklinde gayrimenkul satış vaadi ile kat karşılığı inşaat sözleşmesi imzalandığını, ... ... Parsel, A Blok 7 numaralı bağımsız bölümün sözleşmeye aykırı şekilde davalı ...'a devredildiğini, davacının borçlarını ödeyememesi nedeniyle Ankara Batı 1. Asliye Ticaret Mahkemesi'nin 2023/886 E. sayılı dosyasında davacı kooperatifin tasfiye sürecinin yürütülmesi için kayyum heyeti görevlendirildiğini iddia ederek öncelikle adli yardım talebinin kabulü ile taşınmaz hakkında ihtiyati tedbir kararı verilmesini, A blok 7 numaralı bağımsız bölümün kooperatif adına tescilini dava etmiştir.
 
@@ -138,6 +150,8 @@ Sonuç olarak mahkemece yapılması gereken iş, davalının ihraç savunmasına
 
 ## İstanbul BAM 37. HD 2025/3518 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185148500)
+
 Dava, Alacak talebine ilişkindir.
 
 Bakırköy 14. Asliye Hukuk Mahkemesince,"...Dava, Kooperatifler Kanunu'nun 98. maddesi delaletiyle 6102 sayılı TTK'nın 644. maddesi yollamasıyla aynı Kanunun 553 ve devamı maddeleri gereğince açılan sorumluluk davasıdır. Davacı kooperatif, davalı taraf davacı kooperatifin eski yönetim kurulu üyeleridir. 6102 sayılı TTK'nın 553. maddesi uyarınca, kurucular, yönetim kurulu üyeleri, yöneticiler ve tasfiye memurları, kanundan ve esas sözleşmeden doğan yükümlülüklerini kusurlarıyla ihlal ettikleri takdirde, hem şirkete hem pay sahiplerine hem de şirket alacaklılarına karşı verdikleri zarardan sorumludurlar. Bu düzenleme karşısında 6102 sayılı TTK'nın 4. ve 5. maddeleri de değerlendirildiğinde, yöneticilerin sorumluluğuna ilişkin davalar mutlak ticari dava niteliğinde bulunduğundan Asliye Ticaret Mahkemelerinde görülmesi gereken davalardan olup, Asliye Hukuk mahkemelerinin görevli olduğundan bahsedilemeyecektir. Buna göre uyuşmazlığın çözümünde Asliye Ticaret Mahkemesi görevli olduğundan mahkememizin görevsizliğine..." gerekçesiyle görevsizlik kararı verilmiştir. Bakırköy 8. Asliye Ticaret Mahkemesince,"...
@@ -148,6 +162,8 @@ Ancak, gönderilen mahkemenin davaya bakma zorunluluğu iş bölümü itirazın�
 Münhasıran iki tarafın arzusuna tâbi olmayan işlerle ilgili davalara mutlaka kanunda gösterilen mahkemelerde bakılır ve bu davalara ilişkin işbölümü itirazı ilk itiraz değildir. Bu davalar, tarafların sulh olamayacakları ve üzerinde serbestçe tasarruf edemeyecekleri davalardır. İflas davaları ticaret mahkemesi bakımından münhasıran iki tarafın arzusuna tâbi olmayan davalardandır. Bu davalara ilişkin işbölümü itirazının ilk itiraz olarak ileri sürülmesi şart değildir. Taraflar yargılama bitinceye kadar işbölümü itirazında bulunabilirler. Mahkeme de davanın her aşamasında kendiliğinden ve dava dosyasının işbölümüne sahip mahkemeye gönderilmesine karar verir. (... 6. baskı sh.
 
 ## İstanbul BAM 37. HD 2025/1964 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157265600)
 
 K A R A R Dava,22 Mart 2022 tarihli Kooperatif Olağan Genel Kurulunda toplu yapı ile ilgili kararların iptali, yönetim planının kat mülkiyeti kanununa aykırı maddelerin iptali, toplu yapı yönetim planının 35. Maddesinin iptali ve mahkemece tedbiren yönetici atanması talebine ilişkindir.Küçükçekmee 2. Sulh Hukuk Mahkemesince"...Somut olayda, dava konusu sitenin birden fazla taşınmaz üzerinde kurulu olduğu, siteyi oluşturan diğer parseller ile ilgili her hangi bir irtibat şerhinin bulunmadığı, dava konusu ... ada ... parsel sayılı taşınmazın diğer parseller ile irtibatının bulunduğu ve kat mülkiyetine geçtiğine ilişkin KMK'nın 66.ve 67. maddelerine uygun irtibat şerhinin tapu kaydında bulunmadığı ve sadece toplu yapı yönetimi oluşturmanın kat mülkiyeti kanununun uygulanması için yeterli olmadığı anlaşıldığından uyuşmazlığın genel hükümlere göre Asliye Hukuk Mahkemesinde çözümlenmesi gerektiği kanaati ile mahkememizin görevsizliğine, Küçükçekmece Nöbetçi Asliye Hukuk Mahkemesinin görevli olduğu..." gerekçesiyle görevsizlik kararı verilmiştir. Küçükçekmece 10.
 Asliye Hukuk Mahkemesi"...6102 sayılı Türk Ticaret Kanununda kooperatifler ayrıca ayrıntılı olarak düzenlenmemiş olmasına rağmen kooperatiflerin ticaret şirketi olduğu açıkça düzenlenmiş ve 124. Madde gerekçesinde de açıkça kooperatifin ticaret şirketi olduğu vurgulanmıştır.Davacı, öncelikle davalı kooperatifin 22 Mart 2022 tarihli Kooperatif Olağan Genel Kurulunda toplu yapı ile ilgili kararların ve yönetim planının kat mülkiyeti kanununa aykırı maddelerin iptali, toplu yapı yönetim planının 35. Maddesinin iptali ve mahkemece tedbiren yönetici atanması talebinde bulunduğu, davalı kooperatiye karşı açılan davanın niteliği ve tarafların sıfatı itibariyle davada Asliye Ticaret Mahkemelerinin görevli olacağı .." gerekçesiyle görevsizlik kararı verilmiştir. Bakırköy 4.

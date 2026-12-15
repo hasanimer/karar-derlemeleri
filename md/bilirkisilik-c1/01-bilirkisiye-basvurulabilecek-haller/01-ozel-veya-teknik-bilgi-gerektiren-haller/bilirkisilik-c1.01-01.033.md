@@ -41,6 +41,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurusunun K
 
 ## İstanbul BAM 17. HD 2024/238 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002385000)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; davaya konu zarara neden olan yangın olayının davalı tarafın icrai veya ihmali bir davranışı sonucu oluştuğunun davacı tarafından ispatlanamadığı ve davacı sigorta şirketinin sigortalısının yangını çıkartan soğutucudan kaynaklı zararlardan sorumlu olduğuna ilişkin alt ariyet sözleşmesinin varlığından bahisle davanın reddine karar verilmiştir.
 
 …
@@ -55,6 +57,8 @@ Yangının, dolabın üretimindeki bir hatadan mı, kullanımdan doğan bir hata
 Bununla birlikte davalının üretici firma olmadığı, ariyet veren davalının, söz konusu soğutucunun üretimle ilgili bir hatası olduğunu biliyorsa ancak o zaman sorumluluğunun söz konusu olabileceği, somut davada, davalının soğutucunun üretimle ilgili bir hatası olduğunu bildiği ve bunu dava dışı ariyet alan davacının sigortalısından sakladığı yönünde bir iddianın da bulunmadığı anlaşılmakla ilk derece Mahkemesince verilen kararda bir isabetsizlik görülmemiştir.
 
 ## İstanbul BAM 13. HD 2023/1930 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972066700)
 
 Davalı kargo şirketi tarafından dosyaya sunulan kargo belgeleri incelendiğinde taşınan kargonun içeriğinin elektronik eşya olarak yazılı olduğu görülmektedir. Davacı şirket davalının sorumluluğunun tespiti için hem 6098 sayılı TBK m.
 
@@ -74,6 +78,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Asıl ve birleşen davada davalın
 
 ## İstanbul BAM 13. HD 2023/1823 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972001700)
+
 Tutanak; taraflar, kanuni temsilcileri veya avukatlarınca imzalanmazsa, sebebi belirtilmek sureti ile sadece arabulucu tarafından imzalanır.” Dosyaya sunulan arabuluculuk tutanaklarına göre; tarafların uzman arabulucu Av.... nezaretinde telekonferans yöntemi ile bir araya geldikleri, ancak yapılan müzakereler sonucunda bir anlaşmaya varamadıkları, sonrasında ise arabulucu Av. ... tarafından tarafların anlaşmaya varamadıkları da belirtilerek 29/03/2019 tarihinde arabuluculuk anlaşmama son tutanağının tanzim edilerek imzalandığı, daha sonra davalı şirket vekili Av. ... tarafından 01/04/2019 tarihinde son tutanağın imzalandığı, davacı vekili tarafından ise 05/04/2019 tarihi itibariyle son tutanağını imzalanmadığı, bu durumun arabulucu Av. ... tarafından tutanak altına şerh düşülmek suretiyle imza altına alınarak tespit edildiği görülmüştür.
 Sonuç olarak; huzurda görülen ticari nitelikteki itirazın iptali davasının açılması öncesinde zorunlu arabuluculuğa başvurunun dava şartı olması, taraf vekillerinin telekonferans yöntemi ile dahi olsa arabuluculuk görüşmelerine katılmış olması, anlaşamama tutanağının görüşmeleri yürüten arabulucu tarafından yukarıda belirtilen yönetmelikteki usule uygun olarak düzünlenmiş bulunması, tarafların anlaşamaması ile sonuçlanan arabuluculuk görüşmelerinden sonra düzenlenen mevcut son tutanakta salt davacı vekilinin imzasının yer almamasının arabuluculuk dava şartının dava öncesinde yerine getirilmediği anlamına gelmemesi karşısında davalı şirket vekilinin bu yöndeki itirazları mahkememizce yerinde görülmemiş ve davanın esasına girilmiştir.Mahkememizce taraflarca celbi istenen deliller toplanmış, İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı dosyası celp edilip dosya içerisine alınmıştır. Mahkememizce İstanbul ... İcra Müdürlüğü'nün ...
 
@@ -87,6 +93,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1- Davalının istinaf başvurusunun
 …
 
 ## Sakarya BAM 7. HD 2023/1758 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/965605500)
 
 Davalı vekili cevap dilekçesinde özetle; davacı pay sahiplerinin iddialarının aksine usule ve yasalara uygun olarak sermaye artırım kararı alındığını, davalı şirketin, işletme sermayesi ihtiyacı belirdiğinde, şirket yönetiminin ilkin şirketin kullanılmayan ve boşta duran arsasının satışı için tüm pay sahiplerine teklif götürdüğünü, böylelikle pay sahiplerine hiçbir külfet yükletilmemesinin hedeflendiğini, ancak davacı pay sahipleri, TTK.m.
 
@@ -109,6 +117,8 @@ verilere dayalı varsayımsal olmayan tespitler yapılarak bu husustaki Yargıta
 
 ## İstanbul BAM 13. HD 2023/1589 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/950365500)
+
 A.Ş.'ye ait olması sebebiyle davalının adam çalıştıran olarak hasardan sorumlu tutulamayacağı, ayrıca hasarın dava dışı işçinin kusuru ile meydana gelmesi ve işçiye gerekli eğitimler verilerek hasarın meydana gelmesi için tüm özen gösterilmiş olduğundan davalıya sorumluluk yüklenemeyeceğine yönelik olduğu anlaşılmıştır.HMK'nın 266. maddesi uyarınca Mahkeme, çözümü hukuk dışında, özel veya teknik bilgiyi gerektiren hâllerde, taraflardan birinin talebi üzerine yahut kendiliğinden, bilirkişinin oy ve görüşünün alınmasına karar verir. 282. maddesi uyarınca Hakim bilirkişinin oy ve görüşünü diğer delillerle birlikte serbestçe değerlendirir. Somut dosyada Mahkemece dava konusu makinede meydana gelen hasarın şekli, kusur durumu ve zararın miktarı konusunda teknik bilirkişiden rapor alınmış, alınan rapor taraflara tebliğ edilmiş, davalı vekili 12.06.2017 tarihli dilekçesi ile rapora itiraz ederek ek rapor alınmasını talep etmiş, Mahkemece ek rapor alınması talebinin reddine karar verilmiştir.
 Davalı vekilinin rapora itiraz dilekçesinde ileri sürdüğü itirazların hasarın meydana geliş şekli veya zararın miktarı konusunda teknik bir konuya ilişkin olmadığı, Mahkemece değerlendirilmesi gereken sorumluluğun hukuki dayanağının bulunup bulunmadığına yönelik olduğu, bu sebeple ek rapor alınması talebinin reddine dair ara kararda bir isabetsizlik olmadığı, alınan teknik raporun dosyada bulunan ve olayın hemen sonrasında düzenlenmiş tutanak ve hasar dosyası dikkate alınarak düzenlendiği, denetime açık ve hüküm kurmaya elverişli olduğu, Mahkemece bu nitelikteki bilirkişi raporunun delil olarak karara dayanak yapılmasında usul ve yasaya aykırılık bulunmadığı, kararın gerekçesinde davalının sorumluluğun hangi hukuki sebebe dayandığının açıklandığı ve kararın HMK'nın 297. maddesinde sayılan şartları taşıdığı, davalı tarafça yargılama sırasında sunulan tüm dilekçeler ile istinaf dilekçesinde dava dışı ...'ın kendi işçisi ve dava dışı işçi tarafından yapılan işin, kendisi ile dava dışı ... A.Ş. arasındaki sözleşme kapsamında yerine getirilen bir iş olduğunun kabul edildiği, buna göre davalının TBK'nın 66. maddesi anlamında adam çalıştıran olduğu, hasarın ...
 
@@ -117,6 +127,8 @@ Davalı vekilinin rapora itiraz dilekçesinde ileri sürdüğü itirazların has
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2023/1486 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989888800)
 
 Yazılım Lisansları ve Hizmetleri Tedarik Sözleşmesi'nin varlığı her iki tarafın da kabulünde olduğu, taraflar arasındaki somut uyuşmazlığın niteliği itibari ile çözümü özel ve teknik bilgiyi gerektirdiğinden, tarafların karşılıklı iddia ve savunmaları, sundukları deliller ve tüm dosya kapsamı birlikte değerlendirilmek suretiyle taraflar arasındaki sözleşme konusu yazılımın ayıplı olup olmadığını ve buna bağlı olarak her iki tarafın istemlerinin yerinde olup olmadığını, yerinde ise miktarlarının tespiti için bilirkişi kurulu raporu alınmasına karar verildiği, taraf ticari defter ve kayıtları, getirtilen-sunulan belgelerle birlikte dosya konusunda uzman bilirkişiler Smmm ..., Bilgisayar Mühendisi Dr. ... ve Dr. ...'a tevdi edildiği, adı geçen bilirkişi kurulu tarafından düzenlenen 31/01/2018 tarihli raporun ve taraf vekillerinin itirazı üzerine aynı heyetten ve heyete eklenen Bilgisayar Mühendisi ...'dan alınan 05/11/2018 tarihli ek raporun dosya arasında olduğu, bilirkişi kurulu kök ve ek raporunda özetle; davalının kullanımında olan "..." yazılımına ilerleyen zamanlarda ... desteğinin kesilmesi ve daha iyi bir yazılım ihtiyacın doğması neticesinde, mevcut altyapı ve ihtiyaçların
 karşılanması için davalıya özel olarak üretilecek olan "..." yazılımının geliştirilmesi amacıyla taraflar arasında davaya dayanak sözleşmenin imzalandığı ancak, davacı tarafça hazırlanan "..." yazılımının eksiksiz çalışır hale getirilmediği, davalı şirketin canlı sistemde yani günlük operasyonel şirket işlerinde yazılımı kullanmadığı, yazılımın sürekli hata verdiği, davalı şirket kurulu hali üzerinde yapılan incelemelerde normal bir kullanıcı için anlaşılması mümkün olmayan hatalar ile karşılaşıldığı, bunların ancak davacının teknik yetkililerinin müdahalesi ile giderildiği ve yenilen kurulum yapılması gerektiği, bu müdahale sonrasında ekranların açıldığı ancak, işlem yapmak istendiğinde başka nedenlerle hatalarla karşılaşıldığı, bu hata ekranlarında belirtilen kodların da normal bir kullanıcı için anlaşılmasının veya giderilmesinin mümkün olmadığı, yine teknik yetkililerin müdahalesi ile çalıştırılabildiği, tespit edilen hataların normal bir kullanıcı için kabul edilebilir nitelikte olmadığı, kullanıcıların günlük faaliyetleri sırasında zaman kayıplarına yol açtığı ve sürekli teknik destek gerektiği, bu durumda kullanıcı için yazılımın doğru çalıştığından bahsetmenin mümkün
@@ -127,6 +139,8 @@ olmadığı; davalı şirketin dava konusu yazılımdan herhangi bir fayda sağl
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Asıl davada ve birleşen 2018/109 esas sayılı dava dosyasında davacı, birleşen 2018/364 esas sayılı dava dosyasında davalı ... Ltd.Şti vekilinin istinaf başvurusunun KABULÜNE, 2-İstanbul 11. Asliye Ticaret Mahkemesi'nin 12/11/2020 tarih, 2019/482 Esas, 2020/720 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2023/1308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/934740300)
 
 Dava, tacirler arası satıma konu aracın ayıplı olduğu iddiasına dayalı misliyle değişim veya bedel iadesi istemine ilişkindir.
 
@@ -144,6 +158,8 @@ Araçta ayıp bulunması halinde araçtaki sorunun DPF sisteminin tamamen deği�
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalılar vekillerinin istinaf başvurusunun KABULÜNE; İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 15/10/2020 Tarih 2018/497 Esas - 2020/472 Karar sayılı hükmün HMK.'nın 353(1)a-6 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye GÖNDERİLMESİNE" Davalı ... Tic. A.Ş tarafından yatırılan 10.224 …
 
 ## İstanbul BAM 44. HD 2023/1285 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/962655400)
 
 Eser hukuki bakımdan değer ifade eden ve toplumun kültürünü zenginleştiren ürünlerdir.Bir fikri ürünün eser niteliği taşıyıp taşımadığının mahkemece re'sen araştırılması gerekir. (Yargıtay 11. Hukuk Dairesi 01.11.2004 gün, 2004/1463 E. 2004/10641 K.)Eser nitelemesi özel ve teknik bilgiyi gerektirdiğiğnden eserin ilgili olduğu alandaki uzman bilirkişilerden görüş alınmalıdır. (Yargıtay 11. Hukuk Dairesi 10.06.2013 gün, 2011/12280 E.
 

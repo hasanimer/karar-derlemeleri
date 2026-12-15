@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2025/323 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118689500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sırasında, ihtiyati haciz talebinin değerlendirildiği 26.11.2024 tarihli ara kararla; "...Mevcut dosya delil durumu dikkate alındığında; ihtiyati hacze konu alacağın itiraza uğradığı, itirazın iptali için işbu davanın açıldığı, davada henüz tahkikata geçilip bilirkişi raporu alınmadığı, davacı tarafça ileri sürülen hususların yargılamaya muhtaç olduğu, toplanacak delillere göre yapılacak yargılama sonucunda değerlendirilebilecek olduğu, bu aşamada ihtiyati haciz talebi yönünden yaklaşık ispat koşullarının oluşmadığı..." gerekçesiyle ihtiyati haciz talebinin reddine, karar verilmiştir.
 
 …
@@ -75,6 +77,8 @@ Hal böyle olunca, mahkemece asıl ve birleşen dava konusu icra takip dayanağ�
 
 ## İstanbul BAM 43. HD 2025/276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129421400)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ...Tüm dosya kapsamından; davacının imzası bulunmayan ticari kredi sözleşmesinden doğan borçtan sorumlu tutulamayacağı, genel kredi sözleşmesinde imzasının olmasının davacıyı sorumlu kılamayacağı, iki farklı sözleşmenin söz konusu olduğu anlaşılmakla; davanın kabulü ile sözleşmede imzası olmadığı halde davacı aleyhine takip başlatan davalı banka iyiniyetli görülmediğinden % 20 kötüniyet tazminatının davalıdan alınarak davacıya verilmesine," karar verilmiştir.
 
 …
@@ -88,6 +92,8 @@ Mahkemece eldeki davanın kabulüne karar verilmesi isabetli görülmemiş ve bu
 HÜKÜM:Yukarıda açıklanan nedenlerle:Davalı vekilinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2025/252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130412700)
 
 Davacı vekili dava dilekçesinde özetle; davacı banka ile borçlu ... Mobilya Pazarlama San. ve Tic. A.Ş. arasında 02/02/2015 tarihli 1.500.000,00 TL ve 22/05/2018 tarihli 4.000.000,00 TL tutarlı genel kredi sözleşmeleri imzalanıp kredi kullandırıldığını, diğer davalıların müteselsil kefil olarak sözleşmeleri imzaladıklarını, kredinin zamanında ödenmemesi nedeniyle davalılar hakkında, Ankara 9.
 
@@ -114,6 +120,8 @@ sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2025/203 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134661400)
+
 Davacı vekili dava dilekçesinde özetle; davacının, davalıya ... ... Şubesinden çekilen kredi sebebiyle kefil olduğunu, davalının kredi borcunu ödememesi sebebiyle davacı müvekkilinin icra takibine düşmemek için davalının kredi borcunu ödediğini, ödenen paranın davalıdan istenildiği ancak davalının, davacı müvekkiline ödeme yapmadığını, davacının yapmış olduğu ödemenin tahsili için davalı hakkında Ödemiş İcra Müd'nün 2021/2923 E. Sayılı dosyası ile icra takibi yaptığını, davalının takibe itiraz ettiğini, itiraz üzerine takibin durduğunu ileri sürerek, itirazın iptali ile takibin devamına, % 20' den aşağı olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -138,6 +146,8 @@ Davalı vekilinin İzmir 5. Asliye Ticaret Mahkemesi'nin 2021/620 Esas - 2022/21
 
 ## Ankara BAM 21. HD 2025/192 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127549100)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın ... Şubesi ile dava dışı asıl borçlu ... İnşaat ve Ticaret Anonim Şirketi arasında genel nakdi ve gayrinakdi kredi sözleşmeleri akdedildiğini ve borçluya krediler kullandırıldığını, davalı borçlu ...'ın anılan borca kefil olduğunu, davalıya gönderilen ihtarnameye karşın borcun ödenmemesi nedeniyle borçlular hakkında Ankara 10.
 
 …
@@ -157,6 +167,8 @@ Ankara 10. İcra Müdürlüğünün 2019/3838 sayılı dosyasının incelenmesin
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2025/165 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110707200)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin böyle bir borcu bulunmadığını, ekte yer alan 15.08.2017 tarih ve ... sayılı Genel Kurul Kararına istinaden, müvekkilinin söz konusu şirketteki hisselerini, tüm hak ve borçları ile beraber ...
 
@@ -180,6 +192,8 @@ Somut olay yukarıdaki açıklamalar ile birlikte değerlendirilecek olursa; Dav
 Davacı ile dava dışı asıl borçlu Ünertok Yapı ve Lojistik İnşaat Gıda Turizm San. Ve Dış Tic. Ltd. Şti arasında 12.08.2015 tarihli 500.000,00 TL limitli Genel Kredi Sözleşmesi imzalandığı, davalının anılan sözleşmeye müteselsil kefil olarak, 12.08.2015 tarihinde 625.000,00 TL’ye kadar kefil olarak imza attığı, kefalet sözleşmesindeki kefaletin türünün müteselsil kefalet olduğu, kefil olunan miktarın 625.000,00 TL olduğunun yazıldığı, kefalet tarihinin 12.08.2015 tarihi olduğu ;yine sözleşmede kefil olunan miktarın, kefaletin türünün müteselsil olduğunun ve kefalet tarihinin el yazısı ile yazıldığı, davalının kefalet tarihinde asıl borçlu şirketin ortağı olduğu, bu nedenlerle sözleşme tarihi itibariyle 6098 sayılı yasanın 584/3.maddesi gereği anılan kefalet için eş rızasının da gerekmediği, bu şekilde 6098 sayılı yasanın 583.maddesindeki şekil şartlarının mevcut olayda bulunduğu görülmüştür.
 
 ## İstanbul BAM 14. HD 2025/153 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120563600)
 
 Kaldı ki takip talebinde de davacı alacaklı banka tarafından takipte istenen asıl alacak tutarının 87.913,53 TL'si yönünden davalı kefilden talepte bulunulduğu anlaşılmaktadır. Tüm bu hususlar dikkate alındığında, ilk derece mahkemesince takip ve dava konusu kredi borcunun davalı kefilin imzası bulunmayan 14.08.2020 tarihli genel kredi sözleşmesi uyarınca kullandırılan kredi borcu olduğu ve davalı kefilin sorumlu görülemeyeceği yönündeki gerekçesi isabetsiz olmuş, davacı vekilinin bu yöne ilişkin istinaf başvurusunun kabulü ile hükmün düzeltilmesi gerekmiştir. Dava her iki davalı bakımından konusuz kalmıştır. İcra takibine haksız itiraz nedeniyle her iki davalının icra inkâr tazminatından sorumlu olduğu anlaşılmaktadır. Ancak davalılardan ... hakkındaki asıl alacak talebi 87.913,53 TL ile sınırlandırılmıştır. Bu durumda, davalı ...'ın sorumlu olduğu icra inkâr tazminatı, bu tutarın %20'si olan 17.582,70 TL ile sınırlıdır.
 Bu tespit ve açıklamalar ışığında davacı vekilinin istinaf başvuru nedenleri ile sınırlı olarak dosya üzerinden yapılan istinaf incelemesi sonucunda, davacı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesinin istinafa konu kararının HMK'nın 353/1.b.2 maddesi uyarınca düzeltilmek üzere kaldırılmasına, davanın esası hakkında Dairemizce yeniden karar verilmesine dair aşağıdaki hüküm kurulmuştur.

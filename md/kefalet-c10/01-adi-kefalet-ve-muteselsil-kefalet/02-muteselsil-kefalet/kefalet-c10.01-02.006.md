@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2016/3036 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/230618400)
+
 Mahkemece bozmaya uyularak 2005/119 Esas, 2008/559 Karar sayılı karar ile davanın kısmen kabul, kısmen reddine karar verilmiş, bu kez hüküm Dairemizin 2010/1226 Esas ve 2010/523 Karar sayılı ilamı ile bozulmuştur. Bozma kararında "davacı vekilinin dahili davalılar ..., ... ve ...’a yönelik temyiz itirazları yönünden; adı geçen dahili davalılar kefil ....'ın yasal mirasçıları olmakla, kefil sıfatıyla isabet edecek borçtan sorumludurlar.
 
 …
@@ -31,6 +33,8 @@ Mirasçılar ..., ... ve ...’ın temyizine gelince; dosya içerisinde mevcut b
 SONUÇ: Yukarıda (1) sayılı bentte açıklanan nedenle davacı vekilinin temyiz itirazının reddine, (2) sayılı bentte açıklanan nedenlerle hükmün temyiz eden davalılar ..., ... ve ... yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2016/1277 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/215854800)
 
 Mahkemece, tüm dosya kapsamına göre; haklarında ihtiyati haciz istenilen ... ile ...'nın sözleşmelerde kefil durumunda bulunduğu, kefillerin evli olduğu, fakat Türk Borçlar Kanunu'nun 584.maddesi gereğince eşlerinin rızasının alındığına ilişkin evrak bulunmadığı ve ayrıca ihtiyati haciz dayanağı evrak asıllarının sunulmadığı gerekçesiyle talebin reddine karar verilmiştir.
 
@@ -46,6 +50,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, ihtiyati haciz isteyen (alacaklı) vek
 
 ## Yargıtay 20. HD 2016/1092 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/231028500)
+
 Dava, müteselsil kefil olunan finansal kiralama sözleşmesi uyarınca ödenen kira bedellerinin asıl borçludan tahsili amacıyla başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -55,6 +61,8 @@ Dava, müteselsil kefil olunan finansal kiralama sözleşmesi uyarınca ödenen 
 Somut olayda davacının, davalı ... ile ... Finansal Kiralama arasında düzenlenen finansal kiralama sözleşmesine davalılar ile birlikte müteselsil kefil olduklarını, finansal kiralama sözleşmesi uyarınca ödenmeyen kira borçlarının kefil sıfatıyla davacıdan tahsil edildiğini, tahsil edilen bedellerin davalı borçlu ve diğer müteselsil kefillerden tahsili amacıyla başlatılan ilâmsız icra takibine davalıların itiraz ettiğini ve takibin durduğunu belirterek takibe itirazın iptalini talep ettiği anlaşılmaktadır. Bu durumda uyuşmazlığın asliye hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 11. HD 2016/350 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/224082600)
 
 Mahkemece dosya üzerinden yapılan incelemeye göre; borcun 3.325.000,00 TL kısmının ipotekle temin edildiği, ipoteğin müteselsil kefil ... tarafından verildiği gerekçesiyle asıl borçlu .... ve ... yönünden toplam ipotek bedellerinin talep edilen miktara mahsubundan kalan 426.530,84 TL üzerinden, diğer borçlular yönünden ise 3.751.530,84 TL üzerinden ihtiyati haciz talebinin kabulüne karar verilmiştir.
 
@@ -67,6 +75,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle ihtiyati haciz talep eden vekilinin tem
 
 ## Yargıtay 11. HD 2016/97 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/214995200)
+
 Mahkemece, talebin ihtiyati hacze ilişkin olduğu, İİK m. 257 ve devamı maddelerinde ihtiyati haciz kararının rehinle temin edilmemiş bir para borcuna yönelik verilebileceği gerekçesiyle talebin reddine karar verilmiştir.
 
 …
@@ -78,6 +88,8 @@ SONUÇ: Yukarıda açıklanan nedenle, ihtiyati haciz talep eden vekilinin temyi
 
 ## Yargıtay 12. HD 2015/28567 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402125700)
+
 Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki alacaklı ...Dericilik Teks. İml. Pzr. Ltd. Şti. tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü:Alacaklı ...Bankası A.Ş. ile dava dışı borçlu ... Deri Tekstil San. Tic.Ltd.Şti. arasında imzalanan genel kredi sözleşmesinde; dava dışı borçlular ... ve ... ile birlikte, şikayet eden borçlu ... ve borçlu (temlik alan) ... Dericilik ve Tekstil İmalat Pazarlama A.Ş. nin müşterek borçlu müteselsil kefil olarak imzalarının bulunduğu, aynı zamanda şikayet eden borçlu ...tarafından , asıl borçlu ... Deri Tekstil San. Tic. Ltd. Şti. lehine, alacaklı bankaya , ... İli ... İlçesi ... Mahallesi,73 Pafta 438 Ada1 parselde kayıtlı ... kat:1 nolu bağımsız bölüm üzerinde ipotek tesis edildiği anlaşılmıştır.Alacaklı ... Bankası A.Ş. tarafından, anılan ipotek borcuna dayanarak, dava dışı asıl borçlu ... Deri Tekstil San. Tic.Ltd.
 Şti. ve ipotekli taşınmaz maliki , ... aleyhine, ipoteğin paraya çevrilmesi yoluyla takip başlatıldığı, belirtilen diğer borçlular aleyhine, alacaklı banka tarafından başlatılan bir icra takibi belirlenemediği görülmüş, aleyhine takip yapılmayan ... Dericilik ve Tekstil İmalat Pazarlama A.Ş. vekilinin takip konusu alacağı 931.769,16 TL olmak üzere alacaklı bankaya ödeyerek alacaklıya halef olduğunu ve alacağı temlik aldıklarını beyan ederek takip alacaklısı sıfatı ile takibe devam etmek isteminde bulunmuş, icra dairesince 09.01.2014 tarihli kararı ile istemin kabulüne karar verilerek, borçlu ...'a temlik muhtırası tebliğ edilmiştir.Şikayet eden borçlu ...'ın icra mahkemesine başvurarak ...
 Dericilik ve Tekstil İmalat Pazarlama A.Ş.nin genel kredi sözleşmesinde kendisi ile birlikte müşterek borçlu, müteselsil kefil olması nedeni ile kefilin, alacaklı bankanın tüm haklarına halef olmasının mümkün olmadığı ve kefilin kefile müracaat hakkı kapsamında sınırlı rücu hakkı olması nedeniyle temlik alan olarak takibe devam edemeyeceğinden bahisle 01.09.2014 tarihli icra müdürlüğü kararının iptalini talep ettiği, mahkemece; istemin kabulü ile dosyanın infaz sebebiyle işlemden kaldırılmasına karar verildiği belirlenmiştir.Görüldüğü üzere, aleyhinde icra takibi yapılan borçlular sadece ... Deri Tekstil San. Tic.Ltd.Şti. ve ipotekli taşınmaz maliki, ... olup, diğer borçlular aleyhine yürütülen bir icra takibi yoktur. Dolayısıyla ... Dericilik ve Tekstil İmalat Pazarlama A.Ş.nin icra tehdidi altında takip konusu borcu ödediğinden söz edilemez. Bu durumda...Dericilik ve Tekstil İmalat Pazarlama A.Ş.nin icra takibinde borçlu sıfatı bulunmadığından, takip konusu alacağı ödemek ve takip alacağını temlik almakla alacaklı ve borçlu sıfatlarının birleşmesinden de bahsedilemez. Öyleyse, alacaklı bankadan, takibe konu alacağı temlik alan ve ipotek sorumluluğu bulunmayan ...
@@ -86,6 +98,8 @@ Dericilik ve Tekstil İmalat Pazarlama A.Ş.nin temlik alacaklısı sıfatıyla 
 SONUÇ : Alacaklı ... Dericilik Teks. İml. Pzr. Ltd. Şti.'nin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 8. HD 2015/21912 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/400280400)
 
 Mahkemece, 6098 sayılı Türk Borçlar Kanunu'nun 583. maddesi gereğince müteselsil kefil olmak isteyen kişinin müteselsil kefil olmak istediğini, kefaletin tarihini ve sorumlu olacağı azami miktarı kendi el yazısı ile yazmasının zorunlu olduğu, somut olayda şikayetçinin sözleşmenin 6. sayfasındaki tabloya sadece imza attığı, el yazısı ile yukarıda belirtilen hususları yazmadığı ve ayrıca TBK'nun 584. maddesi gereğince sözleşme anından önce eşten yazılı rıza alınmadığı anlaşılmakla kefalet sözleşmesinin hükümsüz olduğu ve şikayetçi aleyhine takip yapılamayacağı gerekçesiyle şikayetin kabulüne karar verilmiş olup hüküm alacaklı vekilince temyiz edilmiştir.
 
@@ -99,6 +113,8 @@ SONUÇ: Alacaklı vekilinin temyiz itirazlarının kabulü ile Mahkeme kararın�
 
 ## Yargıtay 19. HD 2015/16034 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/192564400)
+
 Mahkemece dosyaya sunulan ipotek senedi içeriği ve tüm deliller birlikte değerlendirilerek somut olayda ipotek tesisi 6098 sayılı TBK yürürlükte bulunmadığı sırada düzenlenmiş ise de, 6101 sayılı TBK.nun Yürürlüğü ve Uygulama Şekli Hakkındaki Kanun'un 2. maddesi uyarınca 6098 sayılı TBK'nun 20 v.d. maddelerinde düzenlenen genel işlem koşulları hükümlerinin kamu düzeni ve genel ahlaka ilişkin bulunması nedeniyle davaya konu işleme de uygulanması gerektiği, bu bağlamda ipotek senedi 5. maddesinde yapılan müteselsil kefalete yönelik düzenlemenin taraflar arasında konuşulup tartışılarak genel işlem koşullarına uygun şekilda gerçekleştirildiğinin davacı yanca kanıtlanamadığı, o halde davalının ipotek tesisi yanısıra kefalet sorumluluğunun da kabulünün hayatın olağan akışına aykırı bulunduğu ve ipotek senedine yazılan bu hükmün 6098 sayılı TBK 21 ve 22. maddeleri uyarınca yok hükmünde olduğu, bu durumda davalının takibe konu borçtan sorumlu tutulamayacağı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
 
 …
@@ -109,6 +125,8 @@ Bu olgular karşısında ipotek senedinin düzenlendiği tarih itibariyle daval�
 
 ## Yargıtay 19. HD 2015/14519 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/192365200)
+
 Davalı vekili, dava dışı ...'in 45.000TL'lik borcu için ipotek verdiğini, 36 aylık eşit taksitlere bölünen bu bu kredinin 18 aylık taksidinin ödenmiş olduğunu, bankanın asıl borçlunun başka borçları dolayısıyla kendisini sorumlu tutarak evini icra kanalıyla sattırdığını,huzurdaki davanın haksız olduğunu savunarak davanın reddini istemiştir.
 
 Mahkemece, yapılan yargılama,toplanan deliller doğrultusunda, davalının dava dışı asıl borçlunun doğmuş ve doğacak borçlarına 45.000 TL limitli olarak taşınmazının tapu kaydı üzerinde ipotek tesis ettiği ve yine 45.000 TL limit ile borca müşterek borçlu müteselsil kefil olduğu, davacı bankanın icra takip dosyasında talep ettiği alacak kalemlerinin faiz oranının sözleşmeye uygun olduğunun bilirkişi raporu ile belirlendiği gerekçesiyle ...İcra Müdürlüğü'nün 2012/11042 esas numaralı dosyasına yönelik itirazın iptaline, takibin 45.000 TL asıl alacak , 8.741,25 TL işlemiş faiz, 437,06 TL BSMV üzerinden ve asıl alacağa takipten itibaren %94,5 oranında temerrüt faizi ve faizin %5'i oranında gider vergisi uygulanmak ve tahsilde tekerrüre yol açmamak suretiyle devamına, itirazın haksız olduğu anlaşıldığından %20 oranında icra inkar tazminatının davalıdan tahsiline karar verilmiş hüküm davalı asil tarafından temyiz edilmiştir.
@@ -118,6 +136,8 @@ Banka şahsi kefaleti bulunan davalı aleyhinde 14/12/2012 tarihinde ilamsız ic
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2015/12977 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/198580600)
 
 Davacı vekili, asıl borçlusu dava dışı .... olan Genel Kredi Sözleşmesini davalının müteselsil kefil sıfatı ile imzaladığını, girişilen icra takibine davalının haksız olarak itiraz ettiğini, borçluların Genel Kredi Sözleşmesi ile ... İcra ve Mahkemelerinin yetkili olduğunu kabul ettiğini, davalının aynı zamanda ....'nin yetkilisi olduğunu, davalı ile söz konusu şirket arasında zorunlu dava arkadaşlığının mevcut olduğunu, esas yönden de itirazın yerinde olmadığını ileri sürerek itirazın iptali ile takibin devamına, %20 tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -130,6 +150,8 @@ Davalı ...'un müteselsil kefil sıfatı ile imzasının bulunduğu, davacı ba
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2015/11432 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395112500)
 
 Mahkemece ana dosyada asıl davanın reddine karşı davanın kabulüne, birleşen dosyada asıl davanın kabulüne, karşı davanın derdest olması nedeniyle reddine karar verilmiştir.
 
@@ -151,6 +173,8 @@ SONUÇ:Yukarıda 2 nolu bentte açıklanan nedenlerle temyiz itirazlarının kab
 
 ## Yargıtay 19. HD 2015/11100 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/138327000)
+
 Mahkemece, her ne kadar bankaca talep konusu kredinin ticari kredi olduğu iddia edilmiş ise de ticari kredilerden KKDF kesintisi yapılması gerektiği halde talep konusu kredide bu tür bir kesinti yapılmadığı, söz konusu kredinin geri ödeme planının tüketici kredileri geri ödeme planı olarak düzenlendiği, bu durumda kullanılan kredinin tüketici kredisi olduğu, bu durumda Tüketici mahkemelerinin görevli olduğu gerekçesiyle Mahkemenin görevsizliğine dosyanın talep halinde Samsun Tüketici Mahkemesine gönderilmesine karar verilmiş, hüküm ihtiyati haciz talep eden vekili tarafından temyiz edilmiştir.
 
 …
@@ -161,6 +185,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün temyiz eden ihtiyati haciz ta
 
 ## Yargıtay 6. HD 2015/10718 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/148751500)
+
 Takibe dayanak yapılan ve hükme esas alınan 01.04.2011 başlangıc tarihli ve 4 yıl süreli kira sözleşmesinde taraflar arasında bir uyuşmazlık bulunmamaktadır. Sözleşmenin 20.maddesinde: ”iş bu kontrat Ağustos 2011 kirası ve 8.000 TL depozito ödendiğinde geçerli olacaktır. Ayrıca müşterek ve müteselsil kefil başlıklı maddede ise ”Ben kefil D.. C.. kefaletim iş bu kira akdinin daha sonraki yıllarda da kendiliğinden uzaması halinde de kefaletimin devam etmesi kaydıyla kiracının kira ve işletme giderlerinden çıkabilecek borcunun 45.000 TL'ye kadar borcuna müşterek ve müteselsil kefil sıfatıyla altı yıl süre ile sorumluyum“ diye matbu olarak yazılıp kefil D.. C.. tarafından imzalandığı anlaşılmaktadır. Kiralananın tahliye edilip anahtarları 10.03.2014 tarihinde kiraya verene teslim edilmiştir. Takibe konu kira bedeli tahliyeden sonraki makul süre tazminatına ilişkin olup kefil tazminattan sorumlu tutulamayacağından kefil hakkında açılan davanın reddine karar verilmesi gerekirken sorumlu tutulması doğru değildir.
 
 …
@@ -168,6 +194,8 @@ Takibe dayanak yapılan ve hükme esas alınan 01.04.2011 başlangıc tarihli ve
 SONUÇ:Hükmün yukarda 1 ve 2. bentlerde açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 11. HD 2015/9887 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/126213300)
 
 Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, itiraz dilekçesi ekinde sadece F.. F..'in vekâletinin bulunduğu belirtilerek anılan muteriz yönünden ihtiyati haczin kaldırılmasına, diğer borçlu hakkında devamına karar verilmiştir.
 
@@ -183,6 +211,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle alacaklı Banka vekilin
 
 ## Yargıtay 6. HD 2015/9825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113750700)
+
 Dava, kira alacağının tahsili için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -194,6 +224,8 @@ Davaya dayanak yapılan ve hükme esas alınan 01.06.2008 başlangıç tarihli v
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2015/8807 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/124358600)
 
 Dava, kira alacağının tahsili için icra takibine yapılan itirazın iptali istemine ilişkindir.
 
@@ -208,6 +240,8 @@ Davacı vekili, dava dilekçesinde; kiracısı H.I. Y.İnş. Nakl., Turzm, İth.
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2015/8302 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/195004100)
 
 Mahkemece; davalının takip dayanağı genel kredi sözleşmesinde kefalet imzasının bulunmadığını, davacının kötüniyetli olduğuna dair yeterli delil bulunmadığı gerekçesiyle davanın ve davalının tazminat talebinin reddine karar verilmiş, hüküm davacı (temlik alan) vekili ve davalı vekili tarafından temyiz edilmiştir.
 

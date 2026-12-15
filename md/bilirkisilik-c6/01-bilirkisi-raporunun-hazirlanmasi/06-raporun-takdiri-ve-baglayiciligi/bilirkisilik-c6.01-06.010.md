@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2024/1582 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089858400)
+
 Dava; CMR konvansiyonu kapsamında İtalya'dan Türkiye'ye yapılan taşımada hasar gören emtia zararını sigortalısına ödeyen davacının hasar bedelini halefiyete dayalı olarak rücuen tahsili istemine ilişkindir.
 
 …
@@ -40,6 +42,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı ve davalı ... Ltd. Şti. Veki
 
 ## İstanbul BAM 14. HD 2024/1361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075439600)
+
 Dava, sigorta poliçelerinden kaynaklanan alacak davasıdır.
 
 …
@@ -53,6 +57,8 @@ HÜKÜM:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarı
 
 ## İstanbul BAM 43. HD 2024/993 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050935500)
+
 Dava, acentelik sözleşmesi kapsamında eksik ödenen komisyon bedellerinin tahsili istemine ilişkindir.
 
 …
@@ -60,6 +66,8 @@ Dava, acentelik sözleşmesi kapsamında eksik ödenen komisyon bedellerinin tah
 Maddesi kapsamında taraflar arasında bir mutabakatname bulunmadığı, davacının bu madde kapsamında itirazının bulunmamış olmasının acentelik komisyonuna ilişkin alacak hakkını talep etmesine engel olmadığı, her ne kadar davalı vekilince dosya kapsamına alınan ilk ve ikinci bilirkişi raporu ile hükme esas alınan bilirkişi raporu arasında çelişki bulunduğu ileri sürmüş ise de HMK'nın 282. maddesine göre bilirkişi raporu takdiri delil niteliğindeki olup, raporlarda çelişki olarak görülen hususların esasen mahkemenin yapacağı hukuki değerlendirmeye ilişkin olduğu görülmekle bilirkişi raporları arasında çelişki bulunduğundan bahsedilemeyeceği, komisyonların eksik ödenmeye başlandığı tarihten sözleşmenin fesih tarihine kadar geçen 9 aylık süreçte davalı şirketin davacıya 11.740,00 TL eksik komisyon tahaakkuk ettirdiği ve davacının bu miktar yönünden alacaklı olduğu anlaşılmakla davanın kısmen kabulü ile 11.740,00 TL'nin dava tarihinden itibaren işleyecek avans faizi ile tahsiline karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 13. HD 2024/940 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047782100)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 04/11/2021 tarih ve 2019/880 Esas - 2021/971 Karar sayılı karar ile; " Dava, Anonim şirket genel kurul kararlarının butlan hükmünde olduğunun tespiti ve iptali talebine ilişkindir. Tarafların aktif ve pasif dava ehliyetleri denetlenip uyuşmazlık konuları re'sen belirlenerek taraflarca gösterilen deliller toplanmış ve konunun incelenmesinde uzmanlık gerektiren yönler olduğundan bilirkişi incelemesi yaptırılmasına karar verilmiştir.
 
@@ -82,6 +90,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacıların istinaf başvurusunun
 
 ## İstanbul BAM 14. HD 2024/915 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041450700)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda;
 "...Davacının davalıdan kaydi olarak 19.037.18 EURO Tutarında alacaklı olduğu açıklanmış, dava sigorta prim sözleşmesinden kaynaklanan itirazın iptali davası olup, alınan bilirkişi raporu ve tüm dosya kapsamından; davacının davalı aleyhine Çatalca İcra Dairesinin ... esas sayılı takip dosyası ile 19.037,18 Euro alacak için icra takibi yaptığı, davalının süresi içerisinde itirazı üzerine davacı tarafından iş bu davanın açıldığı, davacı tarafından davalıya 57.575 Euro tutarlı fatura düzenlendiği, davalının davacıya 38.537,82 Euro ödeme yaptığı, davalının davacıya 19.037,18 Euro borçlu olduğu, taraflar arasındaki ticari ilişkinin Euro üzerinden kurulduğu, faturaların da bu para cinsi üzerinden düzenlendiği, dolayısıyla davacının davalıdan Euro üzerinden talepte bulunabileceği..." gerekçesiyle, itirazın iptali davasının kabulü ile davalı borçlunun Çatalca İcra Dairesi ... esas sayılı dosyasına yapmış olduğu itirazın iptali ile, takip konusu asıl alacağın aynı cins kamu bankalarınca bir yıllık mevduata uygulanan faiz oranında faiz uygulanmak suretiyle devamına, takip konusu 19.037,18 Euro alacağın takip tarihindeki TL karşılığı olan 143.730,71 TL üzerinden % 20 icra inkar tazminatının
 davalıdan alınarak davacıya verilmesine, karar verilmiştir.
@@ -100,6 +110,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A-Davacı vekilinin istin
 
 ## İstanbul BAM 43. HD 2024/808 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044006300)
+
 Dolayısıyla aval veren kişinin teminat altına aldığı borç şekle ait noksandan başka bir sebepten dolayı batıl olsa da aval verenin taahhüdü geçerli olup, aval veren tarafından şekle ait noksanlıklar dışında itirazda bulunulması mümkün değildir.Somut olayda dava konusu çekin avalisti olan davacı ...'ın , çekin keşidecisi ve lehtarı arasındaki temel borç ilişkisinden kaynaklı kişisel defilere yönelik olarak kambiyo senedinin bedelsiz olduğunu ileri süremeyeceğinden mahkemece davacı ... yönünden de davanın reddine karar verilmesinde isabetsizlik yoktur.
 Her ne kadar davacılar vekilince bilirkişi heyetinin yetki aşımı yaptığı ileri sürmüş ise de HMK'nın 282. maddesine göre hâkimin, bilirkişinin oy ve görüşünü diğer delillerle birlikte serbestçe değerlendireceği hükmü karşısında bilirkişi raporu takdiri delil niteliğindeki olup, ilk derece mahkemesince salt bilirkişi raporuna göre karar verilmediği, hukuki değerlendirmenin mahkeme tarafından yapıldığı gözetildiğinde bu yöne ilişkin davacılar vekilinin istinaf sebebi yerinde görülmemiştir.HMK'nın 355. maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılan istinaf incelemesi sonunda; ilk derece mahkemesi kararının usul ve esas yönünden hukuka uygun olduğu anlaşıldığından davacılar vekilinin yerinde görülmeyen istinaf başvurusunun reddine dair aşağıdaki şekilde karar verilmiştir.
 
@@ -107,9 +119,13 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacılar vekilinin istinaf başvur
 
 ## İstanbul BAM 3. HD 2024/774 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004396300)
+
 Bilirkişi raporu ise takdiri delil olup, hükme esas alınıp alınmayacağı henüz belli değildir. Alacağın varlığı ve miktarı yargılamaya muhtaç olup somut olay bazında yaklaşık ispat sağlan- madığından ihtiyati haciz talebinin reddi yönünde verilen 17.01.2024 tarihli ara kararda isabetsizlik görülmemiştir.
 
 ## İstanbul BAM 12. HD 2024/741 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033697500)
 
 Somut olayda birleşen dosyada davacı, davalı ...'in münferit yetkilisi olduğu ...Ltd Şti'nin yeni proje ve iş almasını, ihaleye girmesini açıkça engelleyip, akabinde kendisinin tek yetkili ve hissedarı olduğu başkaca şirketleri aynı adrese taşıyarak, ...Ltd Şti'nin alması gereken iş ve projeleri bu şirketlere aktarmak veya almak sureti ile bu şirketi zarara uğrattığını, bu kapsamda tarafların ortağı olduğu ...Ltd Şti'nin Söğütlüçeşme AVM projesi için çalışmalar yaptığı halde davalı davalı ...'in bu proje için ...A.Ş.'yi satın aldığını ve ... İnşaat A.Ş. uhdesindeki "..." de kendi üzerine geçirdiğini, ...Ltd Şti'ye bu şekilde zarar verdiğini iddia etmektedir.
 Tarafların ortağı olduğu ...Ltd Şti'nin 2007 yılında kurulduğu, davalı ...'in ...A.Ş.'nin hisselerini 20/03/2018 tarihinde devralarak davalı ...A.Ş.'nin tek başına hissedarı ve yetkilisi olduğu anlaşılmakta olup birleşen dosya davacısı tarafından ...Ltd Şti'nin alması gereken ihale ve işlerin davalı ...A.Ş.'nin üzerine alınarak ...Ltd Şti'nin uğradığı zararı teminat altına almak için ihtiyati haciz talebinde bulunulmuş ise de,davacı ihtiyati haciz istemini bilirkişi raporuna dayandırmakta ise de ,bilirkişi raporu takdiri delil niteliğinde olup mahkemeyi tek başına bağlayıcı nitelikte değildir. Mahkemece yeniden bilirkişi incelemesi yapılmasına karar verildiği de dikkate alındığında muaccel alacağın varlığı hususunda yargılamanın bulunduğu aşama itibariyle duraksamadan delil değerlendirmesi yapılamamaktadır. Bu nedenle mahkemenin ihtiyati haciz koşullarının oluşmadığının kabulünde isabetsizlik bulunmamaktadır.
@@ -120,6 +136,8 @@ Diğer taraftan birleşen dosya davacısı, dava dışı ... şirketine devredil
 HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati tedbir/haciz talep eden davalı-birleşen davada davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/479 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011769600)
 
 Pay sahiplerinden herhangi birine bu sıfatı dolayısı ile genel kurul dışında bir konuda bilgi verilmiş ise diğer bir pay sahibinin istemde bulunması üzerine aynı bilgi gündemle ilgili olmasa da aynı kapsam ve ayrıntıda verilir. Bu halde yönetim kurulu bu maddenin 3.fırkasına dayanamaz.(3) Bilgi verilmesi, sadece, istenilen bilgi verildiği takdirde şirket sırlarının açıklanacağı veya korunması gereken diğer şirket menfaatlerinin tehlikeye girebileceği gerekçesiyle reddedilebilir.(4) Şirketin ticari defterleriyle yazışmalarının, pay sahibinin sorusunu ilgilendiren kısımlarının incelenebilmesi için, genel kurulun açık izni veya yönetim kurulunun bu hususta kararı gerekir. İzin alındığı takdirde inceleme bir uzman aracılığıyla da yapılabilir.(5) Bilgi ve inceleme istemleri cevapsız bırakılan, haksız olarak reddedilen, ertelenen ve bu fırka anlamında bilgi alamayan pay sahibi, reddi izleyen 10 gün içinde, diğer hallerde de makul bir süre sonra şirketin merkezinin bulunduğu asliye ticaret mahkemesine başvurabilir. Başvuru basit yargılama usulüne göre incelenir. Mahkeme kararı, bilginin genel kurul dışında verilmesi talimatını ve bunun şeklini de içerebilir. Mahkeme kararı kesindir.
 (6) Bilgi alma ve inceleme hakkı, esas sözleşmeyle ve şirket organlarından birinin kararıyla kaldırılamaz ve sınırlandırılamaz .'' Hükmü düzenlenmişdir.
@@ -133,6 +151,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6
 
 ## İstanbul BAM 14. HD 2024/408 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014277400)
+
 İmkân varsa, satılanın ayıpsız bir benzeri ile değiştirilmesini isteme.(2) Alıcının genel hükümlere göre tazminat isteme hakkı saklıdır.(3) Satıcı, alıcıya aynı malın ayıpsız bir benzerini hemen vererek ve uğradığı zararın tamamını gidererek seçimlik haklarını kullanmasını önleyebilir. (4)Alıcının, sözleşmeden dönme hakkını kullanması hâlinde, durum bunu haklı göstermiyorsa hâkim, satılanın onarılmasına veya satış bedelinin indirilmesine karar verebilir. (5)Satılanın değerindeki eksiklik satış bedeline çok yakın ise alıcı, ancak sözleşmeden dönme veya satılanın ayıpsız bir benzeriyle değiştirilmesini isteme haklarından birini kullanabilir." düzenlemesi bulunmaktadır.Arızanın ortaya çıkması üzerine alıcı, öncelikle aracın onarımını talep etmiş, ancak aracın kısa süre içerisinde aynı arızayı tekrar etmesi nedeniyle kendisinden yararlanılacak şekilde tamir edilmemesi üzerine ayıpsız misli ile değiştirilmesini talep etmiştir.
 Diğer bir anlatımla, bütün masrafları satıcıya ait olmak üzere satılanın ücretsiz onarılmasını isteme hakkını kullanmasına rağmen, araçtaki ayıplar garanti süresi içinde giderilememiş ve ayıpların tam ve kalıcı olarak giderilmemesi nedeniyle bu seçimlik hakkın kullanıldığından söz edilemez. TBK'nın 227. maddesinde ve garanti sözleşmesindeki seçimlik haklardan ücretsiz tamir hakkının seçilmesi ve araçtaki ayıbın giderilerek aracın ayıpsız şekilde davacıya teslim edilmiş olması halinde artık davacının başka bir hakkı kullanamayacağı kabul edilebilirdi. Araçtaki ayıbın kalıcı olarak giderilmemesi nedeniyle, ayıpsız misli ile değiştirilmesi talebi yerinde olup, mahkemece, araç üzerinde inceleme yapılarak konusunda uzman bilirkişilerden alınan ayıbın belirlenmesi nedeniyle aracın misli ile değiştirilmesinde mahkeme gerekçesinde bir isabetsizlik bulunmamakta olup davalılar vekilinin buna dair istinaf başvuru nedenleri yerinde görülmemiştir.Araçtaki arızaların kısmen giderilmesine rağmen sıfır km alınan aracın kısa sürede çok sayıda tamir görmüş olması nedeniyle, TBK'nın 219 ve 227. maddeleri kapsamında satıcının sorumluluğu bulunmaktadır.
 
@@ -144,6 +164,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle; HMK'nın 353/1.b.2. maddesi uyarı
 
 ## İstanbul BAM 14. HD 2024/382 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010756100)
+
 Şti.arasında 31.03.2014 tarihinde 750.000,00 TL limitli genel kredi ve teminat sözleşmesi imzalandığı, davalının bu krediye müteselsil kefil olduğu, dava dışı ... da diğer müteselsil kefil olduğu, davalı müteselsil kefilin 750.000,00 TL limitle sözleşmeyi müteselsil kefil sıfatıyla imzaladığı, sözleşmenin el yazısıyla, miktar belirtilerek imzalandığı, buna göre TBK'nın 583/1 maddesine göre davalının müteselsil kefaletinin geçerli olduğu anlaşılmaktadır. Davalı, sözleşme tarihinde ticaret sicil kayıtlarına göre asıl borçlu .... Tic. Ltd. Şti şirketinin aynı zamanda ortağıdır. Bu durumda TBK'nın 584/3 maddesi uyarınca eş rızası aranmamakta olup bu nedenle davalı vekilinin eş rızası bulunmadığından kefaletin geçersiz olduğu yönündeki istinaf sebebi yerinde görülmemiştir.Davalı vekili üçlü bilirkişi heyet raporu alınması gerektiğini, tek kişiden rapor alınmasının doğru olmadığını istinaf sebebi olarak ileri sürmüştür. Bilirkişi raporunun kaç kişilik bilirkişi heyetinden alınacağına dair yasada bir sınırlama bulunmamaktadır. HMK'nın 282. maddesi uyarınca hâkim, bilirkişinin oy ve görüşünü diğer deliller ile birlikte serbestçe değerlendirir.
 Bilirkişi raporları takdiri delil niteliğinde olup mahkemece sunulan deliller değerlendirilerek bir karar verilir. Raporun bir bilirkişiden mi yoksa üç kişilik bilirkişi heyetinden mi alınacağı hususu somut uyuşmazlığın niteliğine göre hakimin takdirinde olup davalı vekilinin somut bir itiraz da içermeyen bu yöndeki istinaf sebepleri yerinde görülmemiştir. Kaldı ki mahkemece hükme esas alınan bilirkişi raporu, hüküm kurmaya ve denetime elverişlidir.
 
@@ -153,6 +175,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyar
 
 ## İstanbul BAM 13. HD 2024/367 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005961800)
+
 Ön inceleme aşamasında belirlenen hukuki ihtilaf noktalarının teknik bilirkişi tarafından inceleme gerektirmesi sebebiyle dosya emekli bankacı bilirkişi ... tevdi edilerek rapor alınmış, anılan rapora karşı taraf vekillerinin itirazları doğrultusunda aynı bilirkişiden ek rapor alınmış sunulan rapor içeriklerinde özetle; davacının alacağının takibe konu edilen ... nolu kredi kartı alacağı için 5.846,88 TL asıl alacak, 193,42 TL işlemiş faiz ve 9,67 TL BSMV olmak üzere 6.049,97 TL ve 1242-43206 nolu kredi mevduat hesabı alacağı için 1.008,05 TL asıl alacak 28,97 TL işlemiş faiz ve 1,45 TL BSMV ile 246,37 TL ihtarname toplamı 1.284,84 TL olmak üzere toplam 7.334,81 TL olduğu yönünde görüş bildirilmiş, iş bu rapor içerikleri HMK 282. maddesi uyarınca denetime elverişli görülerek hükme esas alınmıştır.
 
 …
@@ -160,6 +184,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyar
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 Sayılı HMK'nun 353/1-b1 maddesi uyarınca esastan reddine …
 
 ## İzmir BAM 11. HD 2024/319 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998864300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davacı tarafından dava konusu kazaya ilişkin dava açılmadan önce 03/10/2019 tarihinde Sigorta Tahkim Komisyonu'na başvurulduğu ve K-2020/47741 sayılı 02/06/2020 tarihli Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyeti kararı ile hasar bedeli için fazlaya ilişkin hakları saklı kalmak kaydıyla bakiye 10,00-TL'nin 20/12/2019 tarihinden itibaren işleyecek yasal faiziyle birlikte sigorta şirketinden tahsili ile başvuru sahibine verilmesine kesin olarak karar verildiği, tahkim heyeti tarafından verilen kararın ilam niteliğinde ve kesin kararlardan olduğu, tahkime konu uyuşmazlığın taraflarının, konusunun ve talep sonucunun aynı olduğu, bu dava yönünden kesin hüküm teşkil ettiği, belirtilerek; aynı davanın daha önce kesin hükme bağlanmış olması nedeniyle davanın dava şartı yokluğundan usulden reddine karar verilmiştir.
 

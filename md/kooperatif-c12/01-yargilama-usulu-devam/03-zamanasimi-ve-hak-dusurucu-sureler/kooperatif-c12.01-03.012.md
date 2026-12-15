@@ -40,6 +40,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 17. HD 2023/1398 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977239300)
+
 İLK DERECE MAHKEMESİ KARARI İlk derece mahkemesince, davacıların toplantıda dava konusu ettikleri 12. maddeye ilişkin açık muhalefetleri olmadığı, toplantı öncesi hazırlanan dilekçelerin genel kurul toplantısında sunulduğu ve beyanlarınnın rapor içeriğine itiraz mahiyetinde olduğu anlaşılmaktadır. 16/06/2019 tarihli Genel Kurul usulüne uygun olarak toplanmış olup, Genel Kurullarda belirli hususlarda yönetim kuruluna yetki verilmesi usul ve yasaya uygundur.
 
 …
@@ -56,6 +58,8 @@ Bu kapsamda rapor okunduğunda görüleceği üzere; tespit edilen zararların h
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-İstanbul 13. Asliye Ticaret Mahkemesinin 2019/458 Esas, 2020/59 Karar 06/02/2020 tarihli karar usul ve yasaya uygun bulunduğundan davacılar vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunun 353/1b-1 bendi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2023/1362 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981354300)
 
 Yerel mahkemece verilen karar ile; " ihyası talep edilen kooperatifin TTK nun geçici 7.maddesi uyarınca 29/01/2014 tarihinde T.Sicilinden re'sen silindiği anlaşılmıştır. TTK geçici 7/15 maddesi; "Bu maddede düzenlenmeyen hususlarda, ilgili kanun ve esas sözleşmelerde öngörülen usullere göre hareket edilir.
 
@@ -74,6 +78,8 @@ Her ne kadar ilk derece mahkemesince karar tarihinde yürürlükte bulunan yasal
 TTK'nun geçici 7. maddesinin 15. fıkrasının son cümlesinde, ticaret sicilinden kaydı silinen şirket veya koperatifin alacaklıları ile hukuki menfaati bulunanların haklı sebeplere dayanarak, silinme tarihinden itibaren beş yıl içinde mahkemeye başvurarak şirket veya kooperatifin ihyasını isteyebileceği hükmü Anayasa Mahkemesi tarafından iptal edildiğinden artık beş yıllık hak düşürücü sürenin uygulanabilirliğinin kalmadığı ve davanın süresinde açıldığının kabulü gerekmektedir.
 
 ## İstanbul BAM 45. HD 2023/1299 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947018700)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''... davacı tarafından davalı aleyhine açılan İstanbul Anadolu 3. ATM'nin 2006/219 esas sayılı dosyasında görülmekte olan davada davacının dava dışı S.S İstanbul Kimya Sanayicileri Toplu İş Yeri Yapı Kooperatifi aleyhine dava açtığı, dava devam ederken kooperatifin tasfiye olduğu, mahkemece davacıya kooperatifin ihyası için süre verdiği, davacı tarafından İstanbul 2.
 
@@ -94,6 +100,8 @@ binde 68.31 oranında nisbi harç alınacağı",1/e maddesinde "(değişik:5235/
 
 ## İstanbul BAM 45. HD 2023/1093 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919430600)
+
 Tüm işlemler (tartışmalı olanlar dahil) genel kurulun bilgisine sunulmuştur. İbra kararı davalı kooperatifin anasözlemesindeki diğer hükümleri ihlal etmemektedir. Dolayısıyla değerlendirilmesi gereken husus somut olayda dürüstlük kuralına aykırılık olup olmadığıdır. Mübrez evrak ve bilgiden görüldüğü kadarıyla somut olayda dürüstlük kuralına bir aykırılık yoktur. Muhasebe incelemesinde alımların bazılarına ilişkin satın alma formu düzenlenmediği yolunda bir tespit söz konusu ise de bunun aradaki (davalı kooperatif ve karşı taraf) hukuki ilişkinin sıhhati bakımından bir ehemmiyeti yoktur, zira hiçbir satın alma formu olmasa ve bu konuda akit yapılmasına ilişkin yönetim kurulu kararı olmasa dahi imza sirkülerindeki temsil yetkisi çerçevesinde kalındığı sürece yapılmış olan sözleşme kooperatifi bağlar. Bunun ötesinde öncesinde yazılı sözleşme akdolunmadan (veya satın alma formu olmadan) tamamlanmış bir işlem için ödeme yapılması da gene hukuki ilişkinin kurulduğu gösterir. Bu işlemler sırasında mevcut iç yönergelere uyulmamış olması ibraya ilişkin genel kurul kararının iptalini gerektirmese de sorumluluk hukuku bakımından başkaca sonuçları olabilecektir.
 Dolayısıyla pay sahibinin, davalı kooperatifin zarara uğradığı kanaatini taşıması durumunda diğer hukuki yollara başvuru hakkının saklı olduğu şüphesizdir. Bu bağlamda genel kurulun ibra kararı, ibranın kapsadığı maddi olaylara ilişkin olarak, ibraya olumlu oy veren ortakların ve ibra kararını bilerek ortak olanların dava hakkını sona erdirir. Diğer ortakların dava hakları ise genel kurulun ibra kararı tarihinden itibaren altı ay içerisinde düşer (KoopK m. 98'in göndermesiyle TTK m. 558/2). Dolayısıyla davacının bu sürede ilgili hukuki yollara başvurması mümkündür." görüş ve tespitinde bulunulmuştur. Mahkemece yapılan yargılama sonucunda davanın reddine dair karar verilmiş olup davacı vekili tarafından istinaf yasa yoluna başvurulmuştur. Mutlak butlan (kesin hükümsüzlük) hali işlemin, başta Kooperatif Kanunu, Ticaret Kanunu ile ilgili kanunların emredici hükümlerine aykırı olmasıdır. Genel kurul kararlarının yokluğu, bunda hukuki yararı bulunan herkes tarafından ve bir süreye bağlı olmaksızın ileri sürülebilir.
 
@@ -109,10 +117,14 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacının istinaf b
 
 ## İstanbul BAM 17. HD 2023/774 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916740600)
+
 Yargıtay içtihatları ile kabul edilen “usulî kazanılmış hak” olgusunun, birçok hukuk kuralında olduğu gibi yine Yargıtay içtihatları ile geliştirilmiş istisnaları bulunmaktadır: a) Mahkemenin bozmaya uymasından sonra yeni bir içtihadı birleştirme kararı (09.05.1960 gün ve 21/9 sayılı YİBK) ya da geçmişe etkili yeni bir kanun çıkması karşısında, Yargıtay bozma kararına uyulmuş olmakla oluşan usulî kazanılmış hak hukukça değer taşımayacaktır. b) Benzer şekilde, uygulanması gereken bir kanun hükmü, hüküm kesinleşmeden önce Anayasa Mahkemesince iptaline karar verilirse, usulî kazanılmış hakka göre değil, Anayasa Mahkemesinin iptal kararından sonra oluşan yeni duruma göre karar verilebilecektir. c) Bu sayılanların dışında ayrıca görev, hak düşürücü süre, kesin hüküm itirazı ve harç gibi kamu düzeni ile ilgili konularda usulî kazanılmış haktan söz edilemez. d) Ayrıca Yargıtay bozma kararına uyulmakla meydana gelen usulî kazanılmış hak kuralı, usul hukukunun ana esaslarından olmakla ve Yargıtayca titizlikle gözetilmekle birlikte bu kuralın açık bir maddî hata hâlinde dahi katı bir biçimde uygulanması bazı Yargıtay kararlarında adalet duygusuyla, maddi olgularla bağdaşmaz bulunmuş ve
 dolayısıyla giderek uygulamada uyulan bozma kararının her türlü hukukî değerlendirme veya delil takdiri dışında maddi bir hataya dayanması hâlinde usulî kazanılmış hak kuralının hukukî sonuç doğurmayacağı esası benimsenmiştir..." (Yargıtay Hukuk Genel Kurulunun 2019/8-99 Esas 2022/872 Karar sayılı ilamı). Davacı taraf, hükme esas alınan bilirkişi raporunda, müvekkiline ödenmesi gereken tazminat miktarının eksik bir şekilde 196.792,29 TL olarak hesaplandığı ile teslim, devir ve tescil şartlarının oluşup oluşmadığına ilişkin yeterli değerlendirme yapılmadığından bahisle hükmü istinaf etmiştir. İlk derece mahkemesinin 30/11/2017 tarih ve 2014/514 Esas 2017/1322 Karar sayılı kararı ile, davacının alacak isteminin kısmen kabulü ile, 184.863,18 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmiştir. Karar, davalı kooperatif tarafından istinaf edilmiş olup Dairemizin 08/04/2021 tarih ve 2018/1341 Esas 2021/498 Karar sayılı kararı ile kaldırılmıştır.
 
 ## İstanbul BAM 15. HD 2023/770 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916451000)
 
 İnşaat ile yüklenici sıfatı ile sözleşme imzalandığını, iş bu dosyada davaya konu firma adına kayıtlı olan ve iptali istenilen tapular 06.09.2013 tarihinde taahhüt şartı ve nakden ödenmesi yapıldıktan sonra ilgili tapu dairesinde resmi satışla ... inşaat atına tescili yapılan sözleşme şartı olarak verilen tapular olduğunu, bu dönemde yapılan bütün işlemler davacı kooperatifin bilgisi ve onayı ile yapıldığını, mahkeme de daha önce davacı kooperatifin kendileri aleyhine Bakırköy 4.
 Asliye Ticaret Mahkemesinin 2017/98 esas sayısı ile ikame ettiği tapu iptali ve tescili talepli davanın Bakırköy 2.Asliye Ticaret Mahkemesinin 2014/959 esas sayılı dosyası ile birleştirme kararı verilen dosyada kendilerinin davaya dahil olmadan alınmış haksız ve dayanıksız bilirkişi raporundaki üçüncü şahıslar adına olan tapuların iptaline karar verileceğine ilişkin görüşü doğrultusunda aleyhe hüküm kurduğunu, bilirkişi raporuna yaptıkları itirazların bilirkişiler tarafından incelenmediğini, 14 yıldır dışarıdan kaba inşaat gibi görünmekte ise de kendileri tarafından daire içerisindeki ince işler yapılmak suretiyle aile konutu olarak kullandıklarını ve abonelikleri alarak ikamet adresini bu adres olarak belirlediklerini, ayrıca dosyaya sunulan dilekçelerden 4 adet kooperatif üyesinin de aynı şekilde ikamet ettiğini, kentsel dönüşüme ilişkin belediye dosyasının celbi talep edildiğini ancak mahkemece getirilmeden karar verildiğini, bu sebeple mahkemenin 25 yıl önce yapılmış paylı iş yapımı sözleşmesi uyarınca TBK 479 maddesinde belirtildiği şekilde hak edişlere karşılık muaccel olan 28.12.1995 tarihinde yüklenici şirkete geçen, 1998 yılında kurulmuş olan koopetarif üyelik haklarına
@@ -122,6 +134,8 @@ Asliye Ticaret Mahkemesinin 2002/687 Esas sayılı dava dosyasında verilen bili
 Konut Yapı Kooperatif üyeleri olduklarını, bu kooperatifin 13.11.1998 tarihinde kurulduğunu, imal edilen inşaatların plan, proje, kalıbı, duvarı, çatısı, demiri, elektrik, su vb. koopetarif üyesi olarak kendileri tarafından yapıldığını, binanın katı çalışılmakta iken 1999 yılı 17 Ağustos depreminin olduğunu, imar mevuzatının tamamen değiştiğini, bu kapsamda 3 parselde toplam 90 daireye düşürüldüğünü, kooperatif üyesi olarak kendilerine dairelerin teslim edildiğini, zamanaşımı süresinin kesilmesinin sözkonusu olmadığını, davanın istinaf eden tarafın taşınmazları kazanımından 22 yıl 1 ay 4 gün sonra açıldığı dikkate alındığında TBK'nın 478. maddesi gereğine zamanaşımı definde bulunmalarına rağmen bu konuda karar verilmemesinin hatalı olduğunu, mahkemenin taraflı davranarak karar verdiğini, mahkeme gerekçesinin tek yanlı olarak yazıldığını, TMK'nın 1023. maddesi gereğince iyiniyetli olduklarını, Yargıtay 15. Hukuk Dairesi’nin 2018/697 Esas, 2018/2914 Karar nolu 05.07.2018 tarihli kararı ile de kabul edildiği üzere kendilerinin kusurunun bulunmadığının anlaşıldığını belirtere, yerel mahkeme kararının kaldırılarak davanın reddine karar verilmesini talep etmiştir. Davalı ... ve ...
 
 ## İzmir BAM 11. HD 2023/717 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891587800)
 
 Davalı ... ve ... vekillerinin cevap dilekçelerinde; davanın zamanaşımına uğradığını, beş yıllık zamanaşımı süresinin dolduğunu, ayrıca kooperatifin 14.942 metrekare büyüklüğündeki bir araziye inşaat yapmak üzere arsa sahipleriyle görüşme yaptıklarını, arsa sahiplerinin arazisi içerisinde hazine arazisinin de bulunduğunu, 12.05.1197 tarihinde plan ve proje hazırlanıp Karşıyaka Belediyesine sunulduğunu, belediye tarafından hazine ile olan uyuşmazlığın çözülememesi nedeniyle ruhsatın bekletildiğini, binaların kaba inşaatının 1998 yılında tamamlandığı kooperatif tarafından 2000 yılından önce teslim alındığı, arsa sahipleri ile hazine arasında uyuşmazlık çıktığı, ifraz ve parselasyon işlemlerinin sonuçlandığı, eski projeye göre iskan ruhsatının alındığını, Karşıyaka Belediye Başkanlığı nezdinde dava konusu taşınmazla ilgili imar dosyasının bulunduğunu belirterek davanın reddini istemişlerdir.
 
@@ -138,10 +152,14 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 15. HD 2023/571 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899197600)
+
 Yapılan bu açıklamalar ışığında somut olayda, mahkemece Dairemizin kaldırma kararı doğrultusunda dinlenen davalı tanığının beyanları esas alınmak suretiyle davacı kooperatifin 2010 yılı yaz sezonunda davalıyı siteye almamakla davalı yönünden ifanın imkansız hale geldiği, dolayısıyla davacının eylemli olarak sözleşmeyi fesih iradesini ortaya koyduğu, zamanaşımı süresinin davalı yönünden ifanın imkansız hale geldiği 2010 yılı yaz sezonundan itibaren başlayacağı, TBK'nın 147/6. maddesinde düzenlenen 5 yıllık zamanaşımı süresinin icra takip tarihi olan 29/02/2016 tarihi itibariyle dolduğu gerekçesiyle davanın zamanaşımı nedeniyle reddine karar verilmesi dosya kapsamına göre usul ve yasaya uygun olmuştur.Açıklanan nedenlerle, 6100 sayılı HMK'nın 355. madde hükmü uyarınca istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzeni gözetilerek yapılan istinaf incelemesi sonucunda, dosya kapsamına, kararın dayandığı delillerle yasaya uygun gerektirici nedenler ve ileri sürülen istinaf sebeplerine göre, mahkeme kararında usul ve esas yönünden yasaya aykırılık bulunmadığı anlaşılmakla, davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b-1. bendi gereğince esastan reddine karar
 verilmesi gerekmiştir.
 
 ## Adana BAM 9. HD 2023/520 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916446500)
 
 Davacı Kooperatif Denetim Kurulu üyeleri 28/09/2007 havale tarihli ıslah dilekçesi ile; davanın açılmasından sonra mahkemece yaptıkları tespitler ile açtıkları başka hukuk davalarında ve soruşturma dosyası nedeniyle yapılan bilirkişi incelemesinde yaklaşık 2.205.683.483,042.TL (2.205.683,00.YTL) davalı kooperatif yöneticilerince, davalıların ortağı ve yöneticisi olduğu ... Pazarlama İnşaat Sanayi Ticaret A.Ş. şirketine iş avansı olarak verildiğini, inşaatta yaptırdıkları tespitlerde verilen iş avansları karşılığı inşaat yapılmadığını, avanslara karşılık hakediş, fatura vb. belgelerin de bulunmadığının anlaşılmış olduğunu, 04/11/2002 tarihli dilekçelerindeki taleplerini 400.000,00.YTL zararlarının doğduğu günden itibaren işleyecek yasal faizi ile birlikte davalılardan müşterek ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 

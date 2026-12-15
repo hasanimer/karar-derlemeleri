@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2023/1328 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/949463100)
+
 Her ortağın en az bir pay alması zorunlu olmakla birlikte, bir paya birden fazla şahsın sahip olması da mümkündür. Bu halde sermaye payı kooperatife karşı bölünemeyeceğinden hissedarlar kooperatife karşı haklarını aralarında seçecekleri ortak bir temsilci aracılığıyla kullanabileceklerdir. Müştereken bir temsilci tayin etmedikleri takdirde kooperatifçe bunlardan birine yapılacak tebliğ hepsi hakkında geçerli olacaktır (KK m.98, TTK m.447/1) (Kooperatifler Hukuku, ..., sayfa 378).Yargıtay 6. Hukuk Dairesi'nin 24/01/2023 tarihli 2021/5488 E. 2023/216 K sayılı kararında; "...1163 sayılı Kooperatifler Kanunu'nun 18. ve 19. maddesi hükümlerine göre her ortağın en az bir ortaklık payı olması gerekir ve bu ortaklık hakkı bölünemez. Birden fazla kişinin aynı pay için hisseli ortak olması mümkün değildir. Kooperatif yönetim kurulu kararıyla bir ortaklığa birden fazla kişinin hisseli olarak kaydedilmesi ve hisseli ortak olarak tespit ve tescil edilmesi kooperatif bakımından hüküm ifade etmez. Hisseli ortaklık ancak taraflar arasında hüküm ve sonuç doğurur. Bu nedenle Mahkemece;
 157 numaralı ortak ... dışındaki davacıların bir ortaklık üzerinde hisse oranlarına göre üyeliğinin tespitine karar verilmesi, usul ve yasaya aykırı görülmüştür."Yargıtay Hukuk Genel Kurulu'nun 30/05/2018 tarihli 2017/23-2539 E. 2018/1149 K. sayılı kararında; "...Dava; davalının kooperatif ortaklığının iptali ile davacının kooperatif ortağı olarak kaydedilmesi ve kooperatif ortaklığına tahsis edilen taşınmazın tapu kaydının iptali ile davacı adına tescili istemine ilişkindir....Direnme yoluyla Hukuk Genel Kurulu önüne gelen uyuşmazlık: kooperatif ortaklığının iptali ve buna bağlı olarak tapu iptali ve tescil istemli davada; çoğun içinde az da vardır kuralı gereği tespit kararı verilmesinin taleple bağlılık kuralına aykırılık oluşturup oluşturmayacağı; burada varılacak sonuca göre tespit kararı verilip verilemeyeceği noktalarında toplanmaktadır.Uyuşmazlık konusunun her iki davalı bakımından ayrı ayrı değerlendirilmesi gerekmektedir.I-Davacı vekilinin kooperatif aleyhine açmış olduğu davaya ilişkin temyiz itirazları bakımından;
 
@@ -33,6 +35,8 @@ Buna göre ortaklık payı kooperatife karşı bölünemeyeceğinden, bir paya b
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı ... vekilinin istinaf başvurusunun KABULÜ ile İstanbul Anadolu 5. Asliye Ticaret Mahkemesi'nin 2022/600 E. 2023/17 K. sayılı 17/01/2023 tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2023/1280 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939031100)
 
 Davalı kooperatif temsilcisi olarak ..., ..., ... sundukları 08/03/2017 tarihli cevap dilekçesi ile; davalılar vekili ile benzer yönde savunmada bulunmuşlardır.
 
@@ -59,6 +63,8 @@ Davacı vekili ve davalılardan ..., ..., ...,...,..., ... vekilinin İzmir 3. A
 
 ## İstanbul BAM 17. HD 2023/1269 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968302100)
+
 Noterliğinin 22.06.2010 tarih ve .. yevmiye numaralı Kooperatif Hisse Devir Sözleşmesine göre, dava dışı ...'in, 71 nolu üyelik hak ve hissesine isabet eden dairelerden İstanbul ili Beylikdüzü İlçesi ... Köyü'nde bulunan tapunun ... ada ... parsel numarasında kayıtlı ... Mah.... Bulvarı ... kent ... Sit. ... Blok ... Kat ... numaralı daire üzerindeki tüm hak ve hissesinin tamamını bütün aktif ve pasifi ile birlikte 59.000,00 TL bedelle ...'a devretmiştir. Devir işlemi sonrasında ...'ın, aynı Noterliğin aynı tarihli ve ... yevmiye numaralı davalı kooperatife çektiği ihbarnamesi ile, dava konusu taşınmaza isabet eden kooperatif üyelik hakkını devraldığını belirterek bundan dolayı üyeliğinin kabul edilerek pay defterine işlenmesini talep ettiği buna karşılık davalı kooperatif vekili Beyoğlu ....
 Noterliğinin 12.07.2010 tarih ve .. yevmiye numaralı ihtarnamesi ile, müvekkiline gönderilen ihtarname içeriğinde, devralındığı iddia edilen üyelik hakkının kimden ne şekilde devralındığına dair herhangi bir açıklama bulunmadığı gibi dayanak hisse devir sözleşmesinin de ihtarnameye eklenmediği belirtilerek üyelik kaydı talebinin değerlendirilmeye alınmadan reddedildiğinden bahisle cevap verilmiştir. Dava konusu dairenin kapı numarası sonradan "74" olarak değiştirilerek davalı kooperatif tarafından davalı ...'e tahsis edilmiş olup akabinde adı geçen kişi tarafından da 15/10/2015 tarih ve ... yevmiye numaralı resmi senet ile 100.000,00 TL bedelle ...'e satılmıştır. Öncelikle davalı kooperatif üyesi olduğu tartışmasız olan dava dışı ...'in dava konusu taşınmaza bağlı bir kooperatif hissesinin bulunup bulunmadığının tespiti gerekir. Zira söz konusu kooperatif hissesi, ancak adı geçenin, belirtildiği şekilde bir kooperatif hissesinin mevcut olduğunun tespiti halinde ancak devir işlemine konu olabilecektir.
 Dosya kapsamında yer alan ... ile davalı kooperatif adına ... ve ... tarafından imzalanan "Taahhütname" başlıklı belgede, dava konusu taşınmazın 02/08/2002 tarihinde ... adına tahsis edildiği kararlaştırılmıştır. Öte yandan Büyükçekmece ...
@@ -82,6 +88,8 @@ Davalı vekilinin istinaf başvuru talebinin ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2023/992 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919278100)
+
 Maddde, okunan 2008 yılı raporları ile 2008 yılı bilançosu ve gelir gider hesapları genel kurul müzakeresine açıldığı, gündem maddesi görüşüldüğü sırada söz alan davacı ..., " dubleks daireler ile normal daireler arasındaki fark 400.000,00 ABD doları iken 17.000 ABD doları olarak anlatılıyor, 140 adet normal dairenin sahibi 28 adet dubleks dairenin sahibini maddi olarak takviye etmekte, 2. Etapta da bunun tekrarını istemiyorum " şeklinde beyanda bulunduğu, söz alan kooperatif üyelerin sorularına ve tenkitlerine yönetim kurulu başkanınca karşılık verildiği, müzakerelerin tamamlanmasından sonra 2008 yılı raporları ile bilanço gelir gider hesapların oylamasına geçildiği, 9 ret oyuna karşılık 81 kabul oyu ile oy çokluğu ile kabul edildiği, yönetim kurulunun 2008 yılı faaliyetlerinden dolayı ibraya sunulduğu, 8 ret oyuna karşılık 72 kabul oyu ile oy çokluğu ile ibra edildiği, denetim kurulunun 2008 yılı faaliyetlerinden dolayı ibraya sunulduğu, 8 ret oyuna karşılık 77 kabul oyu ile oy çokluğu ile ibra edildiği görülmüştür. Mahkemece, tarafların iddia ve savunmaları doğrultusunda davalı kooperatif defterleri üzerinde bilirkişiler Prof. Dr. ..., Doç.
 Dr. ... ve mali müşavir ... marifetiyle bilirkişi incelemesi yaptırılmış, bilirkişi heyetinin ibraz ettiği 03/04/2012 havale tarihli raporda; Öncelikle üyelerin ödediği bedellerin ilgili üyenin sayfasına kaydedildiği, ancak defter sayfalarının dolması nedeniyle bu sayfaların üzerine Kooperatif Ortak Defteri başlıklı sayfaların zımbalanmış olduğu, ancak bu sayfalann tasdiksiz olduğu görülmektedir. Bu üye kayıt defterlerinin kendisine ayrılan dairenin başlık kısımlarında, çeşitli numaralar var ise de bunların dublex mi yoksa normal dairemi olduğu anlaşılmamaktadır.Yine bunun yanında defterlerde bazı pay sahiplerinin sahip oldukları hisseler ile ilgili olarak kurşun kalem ile A ve B grubu hisse ifadeleri mevcut ise de bunlarında neye göre yapıldığı tarafımızdan anlaşılamamıştır.
 
@@ -98,6 +106,8 @@ değerlendirmesine sunulması dışında, söz konusu mali ve teknik görüşler
 
 ## İstanbul BAM 17. HD 2023/874 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936632400)
+
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince, iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına nazaran, ortakların hangi sebeplerle kooperatif ortaklığından ihraç edilecekleri ve ihraç usulünün ana sözleşmede belirtildiği, davacının konut bedelinden bakiye 9.920,00 TL tutarındaki borcunu ödemediği için keşide edilen ihtarnamelerin usulüne uygun olduğu, buna rağmen davacının satış bedelinin bakiye kısmını ödemediği, bu nedenle davalı kooperatif kurulu kararı ile konut alım sözleşmesinin feshedilerek davacının kooperatif ortaklığından ihraç edilmesi işleminin Kooperatifler Kanunu ve ana sözleşme hükümlerine uygun olduğu gerekçeleri ile sübut bulmayan davanın reddine dair karar verilmiştir.
 
 …
@@ -110,6 +120,8 @@ Buna göre davalı tarafından, davacıya keşide edilip tebliği yapılan ihtar
 Davacının yukarıda açıklandığı üzere kooperatif üyesi olduğu sabit olup buna göre kendisine tahsis edilen konutun ruhsatsız olması ve ruhsatlandırılamaması halinde de davalı kooperatifin ortağı olan ve hakkındaki çıkarma kararı kesinleşmeyen davacının ödeme yükümlülüğü devam eder. Davacı, davalı kooperatif aleyhine, sözleşmenin feshi ve tazminat veya konut tahsisi istemiyle dava açabileceği gibi aidat ödeme yükümlülüğüne bu anlamda herhangi engel bulunmamaktadır. Mahkemece tesis edilen karar isabetli olduğundan istinaf başvurusunun reddine karar vermek gerekmiştir. Açıklanan sebeplerle, ilk derece mahkemesince tesis edilen kararda usul ve yasaya aykırılık bulunmadığı anlaşılmakla davacı vekilinin istinaf başvurusunun reddine dair aşağıdaki hüküm kurulmuştur.
 
 ## İzmir BAM 20. HD 2023/847 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/908208200)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin davalı kooperatifin üyesi olduğunu ve tüm yükümlülüklerini yerine getirdiğini, kooperatife bir borcu olmadığını, kooperatife ait ... köyü, ... ada, ... parselde kayıtlı N: ..., ... Blok, ... nolu mesken niteliğindeki bağımsız bölümü kendi adına tapuya tescil ettirdiğini, davalı kooperatifin piyasaya borçlarından dolayı hakkında icra takibi başlatıldığını, İzmir 4. İcra Dairesinin 2005/9041 Esas sayılı dosyasında Karşıyaka 3.
 
@@ -130,6 +142,8 @@ Dava, davalı kooperatif üyesi davacının, davalı kooperatif tarafından taah
 Açıklanan tüm bu hukuki ve maddi vakıalar karşısında; ilk derece mahkemesince kooperatif üyesi olup ödeme borcunu eksiksiz yerine getirmesine rağmen kendisine konut tahsis edilmemesi nedeniyle zarara uğrayan davacının maddi tazminat davasının taşınmazın dava tarihi itibariyle rayiç değeri olan 85.000,00-TL üzerinden kooperatifin daha önce temerrüte düşürülmemesi nedeni ile dava tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline, manevi tazminat talebinin ise yasal koşulları oluşmadığından reddine karar verilmesi gerekirken, yazılı şekilde hüküm kurulması doğru görülmemiştir.
 
 ## Kayseri BAM 4. HD 2023/770 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912741800)
 
 Davacı vekili, istinaf dilekçesinde özetle; davacının tapu iptal ve tescili olmadığı takdirde taşınmazın güncel değerini talep ettiği halde tazminata kararı verilmiş olmasının hatalı olduğunu, …
 

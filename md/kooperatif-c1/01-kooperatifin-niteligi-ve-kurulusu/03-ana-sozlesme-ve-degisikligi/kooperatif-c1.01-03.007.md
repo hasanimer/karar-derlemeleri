@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2026/363 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199591300)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; "...Davacının, Kooperatifler Kanunu ve ana sözleşme hükümlerine göre 06.11.1995 tarih ve 12 sayılı yönetim kurulu kararı ile asıl davalı kooperatif ortaklığına kabul edildiği; bu ortaklığı gereği 1995 ve 1996 yıllarında düzenlenen tahsilat makbuzları gereği kooperatife aidat ödediği;
 25.10.1996 tarih 15 sayılı yönetim kurulu kararı ile villa sahibi ortaklara tahsis edilecek villa arsasının bulunmaması nedeniyle villa arsası yerleşim planları kesinleşinceye kadar kooperatif bünyesinden çıkarılmasına karar verildiği ve kooperatifin 1997 tarihinden sonraki tüm genel kurul genel kurul hazirun cetvellerinde davacının kooperatif ortağı bulunmadığı, davacı tarafından bu karara karşı herhangi bir dava açmadığı; davalı kooperatifin 1995 yılından itibaren devam eden yıllara ilişkin genel kurul kararlarında tüm üyelerinden aldat, alt yapı, üşt birlik aidatı, arsa bedeli vb gibi ödemelerin tahsiline karar verildiği; genel kurul kararlarıyla kararlaştırılan akçeli yükümlülükleri yerine getirme yükümlülüğü bulunan davacının davalı kooperatife uzun süre uğramadığı, alidat borcunun bulunup bulunmadığını takip etmediği, 1995 ve 1996 yıllarında ödediği toplam 500,00 TL aidatın kooperatif tarafından davacıya iade edildiği, ortaklıktan çıkarıldıktan sonraki yıllarda bir aidat ödemesinin mevcut olmadığı, bu haliyle üyeliğinin sona erdiğinin zımnen kendisinin de kabul etmiş olduğu, eylemli olarak ortaklıktan çıkma iradesini sergilediği ve üyeliğin iptaline yönelik dava açmadığı; bu
 haliyle davacının taleplerinin iyiniyet kuralına uygun düşmediği mahkememizce kabul edilmiştir.
@@ -38,6 +40,8 @@ Davacı vekilinin asıl ve birleşen dava yönünden istinaf başvurusunun 6100 
 
 ## İzmir BAM 11. HD 2026/17 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190000200)
+
 Dava, kooperatif genel kurul kararlarının iptali istemine ilişkin olup, 1163 sayılı Kooperatifler Kanunu'nun 53.
 
 …
@@ -50,6 +54,8 @@ uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin doğr
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/2735 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187124000)
 
 Davalı vekilinin cevap dilekçesinde özetle; davanın reddini talep ettiklerini, davacının iddialarının asılsız olduğunu, iptali istenen toplantının usulüne uygun olduğunu, kararların kanuna ve ana sözleşmeye uygun olarak alındığını, akaryakıt ve Genel Kurul Toplantı giderlerinin doğru olduğunu, davanın haksız olduğunu beyan ederek reddini talep etmiştir.
 
@@ -72,6 +78,8 @@ Maddesindeki yönetim kurulunun ibrasına ilişkin kararların iptali gerektiği
 
 ## Kayseri BAM 6. HD 2025/2040 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178060400)
+
 Davacı vekili dava konusu genel kurul kararının tedbir yoluyla uygulanmasının durdurulmasını istemiştir. Davalı vekili gerek davaya gerekse istenen ihtiyati tedbire karşı cevap dilekçesini sunmuş, reddini talep etmiştir.
 
 …
@@ -84,6 +92,8 @@ Maddesinin uygulanmasının durdurulmasına yönelik ihtiyati tedbir talebinin k
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 15/10/2025 tarih ve 2025/649 E sayılı Müteferrik kararının hukuka uygun olduğu anlaşılmakla davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2025/1160 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167341400)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : İlk derece mahkemesince iddia, savunma ve toplanan tüm delillere göre; asıl dava yönünden davacı nın dava konusu davalı kooperatif 2019 ve 2020 hesap yıllarına ait 07/08/2021 tarihinde yapılan olağan genel kurul toplantısına katılmadığı, tutanata muhalefet şerhi bulunmadığı, iptal talep edilen;
 Madde 12 ve Madde 15-(Dava dilekçesinde sehven madde 16. olarak yazılmış) ilgili alınan kararların kanunun emredici nitelikte veya yokluk hali ile ilgili iddia bulunmadığından iptali talebinin aktif sıfat yokluğu nedeniyle usulden reddine karar verildiği, kanunun emredici nitelikte veya yokluk hali ile ilgili iddialar yönünden incelemede ise genel kurul toplantısının kooperatif ilk altı ay içerisinde yapılmamasının cezai olarak sorumluluğu düzenlendiği, bu süre içerisinde genel kurul toplantısının yapılmamasının, hukuki olarak genel kurulu toplantısını tamamen iptal edeceğine yada yok hükmünde olacağına ilişkin yasal düzenleme bulunmadığı, bakanlık temsilcisinin görevlendirilmesi için, davalı kooperatifçe Muğla Çevre ve Şehircilik İl Müdürlüğüne başvuru yapıldığı, 14/07/2021 tarihli ödeme makbuzunun yatırıldığı, 07.08.2021 Tarihli genel kurul toplantı tutanağında yazıldığı üzere, Bakanlık temsilcisinin çağrıya rağmen toplantıya katılmadığı, bakanlık temsilcisi çağrılmasına rağmen çoğunluk sağlandığı için toplantıya 1 saat beklendikten sonra başlanıldığının belirtildiği kanun ve usule aykırılık bulunmadığı, 07/08/2021 tarihli toplantı tutanağı incelendiğinde başlangıçta kooperatifin
@@ -108,6 +118,8 @@ Davaya konu kooperatifin 336 ortağı mevcut olup hazirun cetveline göre anıla
 Muğla Asliye Ticaret Mahkemesinin 21/09/2022 gün ve 2021/247 Esas 2022/815 Karar sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2025/852 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147850300)
 
 Dava, kooperatif genel kurul kararının iptali istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın reddine karar verilmiştir.
 
@@ -157,6 +169,8 @@ sayılı kararının HMK'nın 353/1-a.6 maddesi gereğince kaldırılmasına …
 
 ## İstanbul BAM 45. HD 2025/785 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160599200)
+
 Maddeye yönelik yönetim ve denetim kurulu için önerilen adaylar önceki dönem ibra olmadığı için uygun olmadığı , yönetim kurulu adaylarından ...'un salonda bulunmadığı, ...' ın geçmiş dönemde ibra olmadığı halde aday gösterildiği, nisabı doğru şekilde sağlanması yönünde itirazda bulunduğu belirtilmiştir. ...10-gündemin 10. maddesine geçildi.İmar ve tapu işlemleriyle ilgili bilgilendirmelerin yapılması , gelinen son durum ve bundan sonraki aşamada yapılacak iş yerinin karara bağlanması ,maddesine geçildi. 11-Gündemin 11. Maddesine geçildi.Gündemin 7. Maddesindeki işlemlerin en geç aralık ayının sonuna kadar yönetim kurulu tarafından tamamlanmasının ve takiben (gündeme yeni ilave ve gündem maddelerinin yer değiştirmesi nedeniyle bu maddede yer alan 7. Madde 10. Maddedir) kooperatifin yönetim ve denetim kurulunu seçilmesi için yeniden toplantı yapılması, maddesine geçildi.Yönetim ve denetim kurulunun yeniden seçilmesi konusundaki gündem maddesi gereği seçim yapılmış olduğundan yer olmadığına oybirliğiyle karar verildi.12-Gündemin 12. Maddesine geçildi. 24.10.2021 olağan genel kurul toplantısının 9.
 Gündem maddesi ile karara bağlanan kooperatifimizin geçmiş on yıl içerisinde yapılan işlemlerin denetlenmesiyle ilgilioluşturulan Hesap Tetkik Komisyonunca hazırlanan inceleme raporu sonrası , kooperatifin menfaati doğrultusunda gerekli hukuki işlemlerin yürütülmesi ve takibinin yapılması için yönetim kuruluna yetki verilmesi maddesine geçildi. Oynamaya sunuldu .oybirliği ile reddedildi .13-gündemin 13. Maddesine geçildi. Kooperatif tarafından kendilerine tahsis edilen konutları işyeri olarak kiraya veren veya kullanan kooperatif ortaklarının durumunun görüşülerek gerekli kararların alınması,13.1 İstanbul Anadolu 4. Asliye Ticaret Mahkemesi'nin 2016/281 E. Sayıda dosyasında tahliye kararı verilen ve B 26 nolu konutta ticari faaliyet gösteren ...marketler... A.Ş. Nin son durumunun görüşülerek karara bağlanması hususunda mahkeme ilamı olduğundan ve gündem maddesi ana sözleşmeye aykırı olduğundan oylanmasına yer olmadığına ,oybirliğiyle karar verildi.Divan Heyetine ... (Bu konuda karar alınamaz ana sözleşmeye aykırı bir maddenin oylanamayacağı şerhi verdi (EK:38) 13.2 ...
 
@@ -168,6 +182,8 @@ Maddesine geçildi.Dilekler ve kapanışta yeni yönetime seçilen ..., ..., ...
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1.Davacılar ...,...ve ... vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2025/689 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150635100)
 
 Davacı vekili dava dilekçesinde özetle; Müvekkilinin davalı kooperatifteki 87 no'lu bağımsız bölüme isabet eden üyelik hissesini Bodrum 4. Noterliği'nin 22/07/2015 tarih ve ... yevmiye numaralı noter işlemiyle ...tan devraldığını, bu devir işleminin davalı nezdinde kayıt ve tescil edildiğini, devir tarihinden itibaren davalı kooperatifin üyesi ve hissedarı olduğunu ve dava konusu bağımsız bölümü kullandığını, üyelerin büyük bir çoğunluğuna davalı kooperatif tarafından tapu devirleri gerçekleştirilmiş iken müvekkilinin de içinde bulunduğu yalnızca birkaç kişiye tapuların halen devredilmediğini, bu yöndeki taleplerinin çeşitli bahanelerle reddedildiğini, bunun üzerine Kadıköy 5. Noterliği ... yevmiye numaralı ve 19/09/2017 tarihli ihtarnamesiyle tapu devrinin gerçekleştirilmesi için davalıya ihtarname gönderildiğini, davalının ise Bodrum 9.
 

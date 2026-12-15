@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 8. D. 2022/7429 E., 2023/5692 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031908200)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -35,6 +37,8 @@ Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle v
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının yukarıda açıklandığı şekilde DÜZELTİLEREK ONANMASINA …
 
 ## Danıştay 8. D. 2022/7428 E., 2023/5691 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031884500)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararında; belediyenin yetki ve imtiyazları arasında yer alan toplu taşıma araçlarının sayılarını, zaman ve güzergâhlarını belirleme yetkisinin Belediye Meclisi'ne ait olduğu anlaşılmış olup şehir içi toplu taşıma araçlarının sayı ve güzergahlarının belirlenmesi ve buna yönelik olarak yapılan başvuruların değerlendirilmesi ile gerekli işlemlerin yapılmasına ilişkin yetkinin mevzuat hükümleri uyarınca belediye meclisine ait olduğu halde, Yüksekova Belediye Başkanlığı Ulaşım Hizmetleri Müdürlüğü tarafından tesis edilen, ... plakalı ticari hattın çalışma ruhsatının yenilenmesi talebiyle yapılan başvurunun reddine ilişkin dava konusu işlemde bu yönden hukuka uyarlık bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
 
@@ -50,6 +54,8 @@ Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle v
 
 ## Danıştay 8. D. 2022/7427 E., 2023/5690 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031884300)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -63,6 +69,8 @@ Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle v
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının yukarıda açıklandığı şekilde DÜZELTİLEREK ONANMASINA …
 
 ## Danıştay 8. D. 2022/7426 E., 2023/5689 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031884200)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -78,6 +86,8 @@ Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle v
 
 ## Danıştay 8. D. 2022/7425 E., 2023/5688 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031994600)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -91,6 +101,8 @@ Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle v
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının yukarıda açıklandığı şekilde DÜZELTİLEREK ONANMASINA …
 
 ## Danıştay 8. D. 2022/7424 E., 2023/5687 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031883900)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -106,6 +118,8 @@ Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle v
 
 ## Danıştay 9. D. 2021/1759 E., 2023/4324 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039706200)
+
 1136 sayılı Avukatlık Kanunu'nun 164. maddesinde, avukatlık ücretinin, avukatın hukuki yardımının karşılığı olan meblâğı veya değeri ifade ettiği, 168. maddesinin son fıkrasında da avukatlık ücretinin takdirinde, hukuki yardımın tamamlandığı veya dava sonunda hüküm verildiği tarihte yürürlükte olan tarifenin esas alınacağı belirtilmiş; 02/01/2020 tarih ve 30996 sayılı Resmî Gazete'de yayımlanan ve kararın verildiği tarihte yürürlükte bulunan 2020 yılı Avukatlık Asgari Ücret Tarifesinin "Karşılık davada, davaların birleştirilmesinde ve ayrılmasında ücret" başlıklı 8. maddesinde, bir davanın takibi sırasında karşılık dava açılması, başka bir davanın bu davayla birleştirilmesi veya davaların ayrılması durumunda, her dava için ayrı ücrete hükmolunacağı ifade edilmiştir.
 
 Öte yandan, aynı Avukatlık Asgari Ücret Tarifesinin 22. maddesinde "seri davalarda ücret" hususu düzenlenmiş olup, anılan düzenlemede, ihtiyari dava arkadaşlığının bir türü olan seri davaların ister ayrı dava konusu yapılsın ister bir davada birleştirilsin toplamda on dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam avukatlık ücretine, toplamda elli dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %50'si oranında avukatlık ücretine, toplamda yüz dosyaya kadar açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %40'ı oranında avukatlık ücretine, toplamda yüzden fazla açılan seri davalarda her bir dosya için ayrı ayrı tam ücretin %25'i oranında avukatlık ücretine hükmedileceği, duruşmalı işlerde bu şekilde avukatlık ücretine hükmedilmesi için dosyaya ilişkin tüm duruşmaların aynı gün aynı mahkemede yapılması gerektiği kuralı getirilmiştir.
@@ -117,6 +131,8 @@ Yukarıda metnine yer verilen Tarifenin 22. maddesinde, kademeli hesaplama yönt
 … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin .. tarih ve E:…, K:… sayılı kararının yukarıda belirtildiği şekilde düzeltilerek ONANMASINA …
 
 ## Danıştay 2. D. 2020/895 E., 2022/6482 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896734800)
 
 Davacı tarafından,375 sayılı KHK'inin Ek-32. maddesinde yeterlik sınavında sözlü sınav usulünün öngörülmediği, yeterlik sınavının esaslarının Başkanlıkça belirlenmesinin KHK hükmüne aykırı olduğu, yazılı ve sözlü sınavın aritmetik ortalamasının alınmasının keyfi uygulamalara sebebiyet verdiği ileri sürülmüştür.
 
@@ -136,6 +152,8 @@ Davacının, vergi müfettişliği yeterlik sınavının yazılı aşamasında b
 
 ## Danıştay 2. D. 2020/894 E., 2022/6481 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/907453200)
+
 Davacı tarafından,375 sayılı KHK'inin Ek-32. maddesinde yeterlik sınavında sözlü sınav usulünün öngörülmediği, yeterlik sınavının esaslarının Başkanlıkça belirlenmesinin KHK hükmüne aykırı olduğu, yazılı ve sözlü sınavın aritmetik ortalamasının alınmasının keyfi uygulamalara sebebiyet verdiği ileri sürülmüştür.
 
 …
@@ -153,6 +171,8 @@ Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle v
 Davacının, vergi müfettişliği yeterlik sınavının yazılı aşamasında başarılı olmasının ardından katıldığı sözlü aşamasında aldığı puan sonucuna göre, yeterlik sınavında başarısız sayılmasına ilişkin işlemin İPTALİNE;
 
 ## Danıştay 2. D. 2020/824 E., 2022/6480 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896730600)
 
 Davacı tarafından,375 sayılı KHK'inin Ek-32. maddesinde yeterlik sınavında sözlü sınav usulünün öngörülmediği, yeterlik sınavının esaslarının Başkanlıkça belirlenmesinin KHK hükmüne aykırı olduğu, yazılı ve sözlü sınavın aritmetik ortalamasının alınmasının keyfi uygulamalara sebebiyet verdiği ileri sürülmüştür.
 
@@ -172,6 +192,8 @@ Davacının, vergi müfettişliği yeterlik sınavının yazılı aşamasında b
 
 ## Danıştay 2. D. 2020/823 E., 2022/6479 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905983100)
+
 Davacı tarafından,375 sayılı KHK'inin Ek-32. maddesinde yeterlik sınavında sözlü sınav usulünün öngörülmediği, yeterlik sınavının esaslarının Başkanlıkça belirlenmesinin KHK hükmüne aykırı olduğu, yazılı ve sözlü sınavın aritmetik ortalamasının alınmasının keyfi uygulamalara sebebiyet verdiği ileri sürülmüştür.
 
 …
@@ -189,6 +211,8 @@ Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle v
 Davacının, vergi müfettişliği yeterlik sınavının yazılı aşamasında başarılı olmasının ardından katıldığı sözlü aşamasında aldığı puan sonucuna göre, yeterlik sınavında başarısız sayılmasına ilişkin işlemin İPTALİNE;
 
 ## Danıştay 2. D. 2020/822 E., 2022/6478 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896737900)
 
 Davacı tarafından,375 sayılı KHK'inin Ek-32. maddesinde yeterlik sınavında sözlü sınav usulünün öngörülmediği, yeterlik sınavının esaslarının Başkanlıkça belirlenmesinin KHK hükmüne aykırı olduğu, yazılı ve sözlü sınavın aritmetik ortalamasının alınmasının keyfi uygulamalara sebebiyet verdiği ileri sürülmüştür.
 

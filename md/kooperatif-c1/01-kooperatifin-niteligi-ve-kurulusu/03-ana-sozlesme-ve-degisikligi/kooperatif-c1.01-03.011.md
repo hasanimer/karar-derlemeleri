@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2022/1320 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/826978800)
+
 Noterliğinin ... yevmiye nolu işlemi ile 21/12/2016 tarihinde kooperatif hisse devri sözleşmesini düzenledikleri, sözleşmede, ...'in kooperatifteki ... nolu üyelik hak ve hissenini tamamını davacıya bedel karşılığında devir ettiğinin belirtildiği, davacıya ait ... plakalı kapalı kasa kamyonun araç kaydının mevcut olduğu, araca ait sigorta poliçesinin düzenlenmiş bulunduğu, dava konusu aracın 10/10/2016 tarihinde satın alınmış olduğu, davacı tarafça 22/12/2016 tarihinde davalı kooperatife ihtarname gönderilerek satın alınmış olan ... plakalı aracı ve devir aldığı ... nolu ortaklığın kooperatife kaydedilerek aracın sıraya yazılmasının talep edildiği, davacıya ait 14/12/2016 tarihli Kocaeli Kamyoncular ve Kamyonetçiler Esnaf Odası tarafından düzenlenen mesleki faaliyet belgesinin olduğu, mesleğin belgeden şehirler arası yük taşımacılığı olarak belirtildiği, oda kayıt tarihinin 12/12/2016 tarihi olduğu, kooperatif yönetim kurulunun daha önceki tarihli 13/10/2016 tarihinde 10/10/2016 tarihli noter ihtarnamesi ile kooperatif ortaklığına kabul başvurusunda bulunan davacının talebinin incelendiği, devir aslı belgesi ile araç ruhsatının ve diğer belgelerin mevcut olmadığının görüldüğü, ana
 sözleşme ve kanunun emredici hükümlerine göre davacının ortaklık şartlarını taşımadığı gerekçesiyle tescil talebinin reddedildiği, dava dışı kooperatif üyesi ...'nun 15/12/2016 tarihinde davacıya hisse devrinde bulunan ...'e hissenini devrettiği ve bu devirin kooperatif yönetim kurulu tarafından 17/12/2016 tarihli 226 numaralı karar ile uygun olduğunun belirtildiğinin görüldüğü, dava dışı ... tarafından kooperatif üyesi olarak taşıma yaptığı esnada trafik kazasının gerçekleştiği, davalı kooperatife ait ana sözleşme değişiklik metninin 10.maddesinde ortaklık şartlarının düzenlendiği, kooperatife ortak olabilmek için Türkiye Cumhuriyeti vatandaşı ve medeni hakları kullanma ehliyetine sahip gerçek kişi yada kamu ve özel hukuk tüzel kişisi olmak, yük taşımacılığı işe ilgi iştigal etmek, taşıma komisyonculuğu yapmamak, kooperatif amacına uygun kamyon, çekici ve benzeri araçlardan herhangi birine yahut birden fazlasına sahip olmak veya en az birini asgari iki yıl süre ile kiralamış olmak, aynı amaçlı başka bir taşıma kooperatifine ortak olmamak ve benzeri hususların düzenlendiği, davacının 22/12/2016 tarihli üyelik başvurusunun davalı kooperatif tarafından reddedildiğinin Kocaeli
 
@@ -33,6 +35,8 @@ Asliye Ticaret Mahkemesinin 08/02/2018 tarih ve 2017/329 Esas - 2018/69 Karar sa
 H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere,1- Davalı vekilinin istinaf başvurusunun yukarıda belirtilen neden ile KABULÜ ile Kocaeli 2. Asliye Ticaret Mahkemesi'nin 28/04/2022 tarih, 2021/178 Esas 2022/228 Karar kararının HMK'nın 353/1.b.2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2022/852 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785396600)
 
 Davalı vekili cevap dilekçesinde özetle; davacının 24/06/2016 tarihinde ortaklıktan çıkarılmasına rağmen davayı ortaklıktan çıkarıldıktan sonra 31/07/2017 tarihinde açtığını, davanın 3 aylık süre içinde açılmadığını, davacı şirketin 18/06/2012 tarihinde Grup Ferdi Kaza Sigorta Poliçesi yaptırarak ortak olduğunu, yaklaşık 6 ay sonra 01/12/2012 tarihinde ise poliçesini iptal ettirerek ortaklıktan ayrıldığını, aradan 3 yıl geçtikten sonra müvekkil kooperatif ortağı aynı zamanda davacı şirket yetkilisi olan ...'ın 1.450 adet payını, ...'ın ise 1.400 adet payını davacı şirkete devrettiklerini bildirdiklerini, pay devrine ilişkin durumun Yönetim Kurulunun 18/09/2015 tarihli 14 sayılı kararı ile tespit edildiğini, bunun üzerine davacıya devredilen toplam 2.850 adet payın pay defterine işlendiğini ve 18/09/2015 tarihi itibariyle davacı şirketin yeniden müvekkili kooperatif ortağı olduğunu, müvekkili kooperatifin tür değiştirme sürecinde (kooperatiften anonim şirkete) Hazine Müsteşarlığınca kooperatif ortak sayısının azaltılması yönünde talimatlar verdiğini, Hazine Müsteşarlığı'nın bu talimatı üzerine 27/04/2016 tarihli yönetim kurulu kararının 8/A fıkrası uyarınca mevcut ortakların bu
 kapsamda davacı şirketin sermaye payının geçmiş yıl zararlarına mahsup edilerek sıfırlanmasına karar verildiğini, 29/04/2016 tarihinde davacı şirkete yazılı bildirimde bulunularak kooperatifin mali bünyesinin güçlendirilmesi için Hazine Müsteşarlığı'nın talimatı doğrultusunda davacı şirkette dahil yüksek paya sahip ortakların sermaye paylarının kooperatifin geçmiş yıl zararlarına mahsup edilmek üzere sıfıra indirildiği ve davacı şirketin mevcut sermayesinin sıfır (0) olduğunun belirtildiğini, ayrıca yeniden pay alması için davette bulunulduğunu, Hazine Müsteşarlığı'nın ilgili yazısı ile müvekkili kooperatifin kapalı kooperatiften açık kooperatife dönüştürüldüğünü, yani kooperatif üyeleri dışındaki 3'üncü kişilere de sigorta poliçesi yapılması imkanı getirildiğini, bu nedenle artık her sigorta poliçesi düzenlettirenin kooperatife ortak alınmaması gerektiğinin belirtildiğini, müvekkili kooperatifin açık kooperatife dönüştükten sonra 01/07/2016 tarihinden sonra yeni ortak kaydı yapılmadığını, Hazine Müsteşarlığının görüş ve talimatlarının müvekkili kooperatif açısından bağlayıcı olduğunu, sermaye payı ve aktif poliçesi bulunmayan diğer ortaklar gibi davacı şirketinde ortaklığının son
@@ -47,6 +51,8 @@ Dava, davacının davalı kooperatife üyeliğinin tespiti istemine ilişkindir.
 38/5 ile kooperatif ana sözleşmesi 62/2 hükümleri gereği 31.12.2015 tarihli bilanço açığının bu tarih itibariyle ortakların taahhüt ettikleri sermaye payları ile kapanmasına karar verilmiş ve kooperatifin kuruluşunda işletme sermayesi sağlayan ortaklardan bu suretle sıfıra inen sermayelerini 5.000 paya yükseltmelerinin talep edilmesine karar verildiği, bu kapsamda kooperatifin, davacı ortağına 29.04.2016 tarihli yazılı bildirimde bulunduğunu iddia etmekte ise de bildirimin davacıya tebliğ edildiğine ilişkin belgenin dosyada bulunmadığı, 24.06.2018 tarihinde gerçekleştirilen kooperatif genel kurulunda, 9 nolu gündem maddesinde “2015 yılı içinde ortaklık şartlarını kaybedenlerin durumları ile sermaye paylarının görüşülmesi konusuna geçildi.
 
 ## Adana BAM 9. HD 2022/758 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776682500)
 
 Yerel mahkemece verilen karar ile; " davacı taraf, yöneticilerin görev suçu işledikleri iddiası ile kararların iptali gerektiğinin ileri sürmüş ise de mahkememizde açılan davanın niteliğine göre kararların kooperatifler kanunu ve ana sözleşme hükümlerine uygunluğuna göre değerlendirme yapılması gerekip, yönetim kurulu üyelerinin alınan bu kararların uygulanması sırasında suç teşkil eden eylemleri olup olmadığı hususu davanın esası ile ilgili olmadığından, yöneticilerin görevlerini yaparken yasa dışı eylem yaptıkları ve suç sayılan fiillerin olduğu iddiası ayrı bir davanın ceza ve soruşturmasının konusunu teşkil edebilirse de mahkememizdeki davanın esasına etkili olmadığı kanaatine varıldığından davanın reddine" şeklinde karar verilmiştir.
 
@@ -64,6 +70,8 @@ Somut olayda, iptali istenen 22/06/2017 tarihli, 333 nolu ve 30/06/2017 tarihli 
 
 ## İstanbul BAM 45. HD 2022/417 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749279800)
+
 Dava, kooperatif üyeliğinden ihraç kararının iptali istemine ilişkindir.
 
 …
@@ -80,6 +88,8 @@ Ortağın yeniden araç sahibi olma veya ortaklığı devir etme ihtimali mümk�
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacılar vekilinin istinaf başvurusunun KABULÜNE, 2-İstanbul 15. Asliye Ticaret Mahkemesi'nin, 2020/47 Esas, 2021/441 Karar sayılı ve 10/06/2021 tarihli kararının 6100 sayılı HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2022/28 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715343300)
 
 ATM'nin 2021/54 Esas sayılı dosyanın bekletici mesele yapılması gerektiğini, ayrıca davacı kooperatif 2019 yılı genel kuruluna 304 ortak olduğundan bahisle 304 kişi davet edilmesine rağmen yaklaşık 350 kişiye kesin maliyet yazısının tebliğ edildiğini, bu durumda kooperatifin ortak sayısının 304 kişi olmadığı dolayısıyla 80 kişi ile toplanamayacağı ve genel kurulun yoklukla malül olduğunun açık olduğunu, kaldı ki davacı kooperatifin 26.09.2021 tarihinde yapacağı genel kurul öncesi Çevre Şehircilik İl Müdürlüğü'ne vermiş olduğu tebligat listesinde yukarıda belirtilen 24 kişiyi davet ettiğini ve hazirunlarda üye olarak yer aldıklarını, bu tarihli genel kurulunun pandemi koşulları sebebiyle yapılamayıp 28.11.2021 tarihine ertelendiğini, akabinde Kayseri 1.
 ATM 2021/54 e. sayılı dosyada gelen raporda yukarıda belirtilen 24 üyenin istifa ettiği için genel kurula davet edilmediğinin düzenlendiğini, fakat davacı kooperatif tarafından 28.11.2021 tarihinde yapılan genel kurulda ise yukarıda isimleri belirtilen 24 kişinin yeniden üye olmadıklarından bahisle çağrılmamış ve hazirunlarda yer almadıklarını, davacı kooperatifin keyfi uygulamaları ile müvekkilinden haksız olarak alacak talebinde bulunduğunun son yapılan işlemlerle de ortada olduğunu, davacı kooperatifin gerek dava dilekçesinde gerek duruşmada bizzat kooperatif başkanının beyanı ile anlaşılacağı üzere kooperatifin inşaatlarının halen devam etmekte olduğunu belirttiğini, kooperatif ana sözleşmesi 61.
@@ -110,6 +120,8 @@ Davalı vekilinin istinaf başvuru talebinin ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2021/2309 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715914300)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkeme kararında "...Somut olayda, genel kurulda alınan kararlarda butlan sonucunu doğuracak bir hukuki sakatlık bulunmadığından davacıların ilk talebi olan 30/06/2017 tarihli genel kurul kararının iptali talebinin reddine karar vermek gerekmiş, ayrıca genel kurulun 7. maddesinde anılan konutunu teslim alanlardan 2017 Temmuz ayından itibaren 500,00-TL bira bedeli alınması kararı, kanuna ve ana sözleşmeye aykırı olmadığı gibi, konutunu teslim alanların teslim almayanlara göre avantajlı olması ve bu avantajın, eşitlik ilkesini bozması nedeniyle dengeleme amaçlı kira kararının dürüstlük ilkesine aykırı olmadığı anlaşılmakla davalı kooperatifin 30/06/2017 tarihli genel kurulda alınan kararlardan 7 nolu maddenin iptali talebinin de reddine karar vermek gerekmiş, asıl dava dosyası yönünden davacıların davasının reddine, birleşen mahkememizin 2017/1011 esas sayılı dava dosyası yönünden davacıların davasının kısmen kabulü ile,..." şeklinde karar verilmiştir.
 
 …
@@ -122,6 +134,8 @@ Asliye Ticaret Mahkemesinin 2016/1279 E sayılı dosyasına vermiş oldukları r
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 13/07/2021 tarih ve 2017/1013 E - 2021/602 K sayılı kararın KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2021/1296 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/708145400)
 
 Mahkemece; yapılan yargılama sonucunda yukarıda yazılı gerekçelerle asıl ve birleşen davanın reddine karar verildiği, karara karşı asıl/birleşen dava davacı vekili tarafından istinaf kanun yoluna başvurulduğu anlaşılmaktadır.
 
@@ -139,6 +153,8 @@ Bununla birlikte; davacı kooperatifin üyelerine konut edindirmek amacıyla kon
 Bununla birlikte bu protokolün yanısıra davalı bankanın savunmasına dayanak yaptığı kooperatif eski yönetimince imzalanmış olan "hesap rehin sözleşmeleri"nde de kooperatif hesapları üzerinde 3.kişi konumundaki yüklenici firmanın doğmuş-doğacak borç, kredi, kefalet vs. Tüm borçları bakımından bankaya rehin hakkı tanındığı görülmekle birlikte, kefalete ve aval vermeye ilişkin tüm açıklanan nedenler bu rehin sözleşmesi bakımından geçerli olup, bu sözleşmenin de yönetim kurulunun yetkilerini aştığı ve kooperatif amaç ve çıkarına olmadığı açıktır.
 
 ## İstanbul BAM 45. HD 2021/1154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/708807000)
 
 Dava, kooperatif üyeliğinden ihraç kararının iptali istemine ilişkindir.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2020/227 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577135200)
+
 Dava, genel kredi sözleşmesinden kaynaklı alacağın tahsili için yapılan takibe itirazın iptaline ilişkindir.
 
 Davacı, davalı ...'ün müteselsil kefil sıfatı ile imzaladığı, diğer davalı ...Taahhüt Hizmetleri ve Dış Tic. A. Ş. ile imzalanan 23/02/2004 tarihli genel kredi sözleşmesine dayalı olarak teminat mektubu düzenlendiğini, teminat mektubunun nakde çevrilmesi üzerine kredi hesabının kat edilerek borcun ödenmesi için asıl borçlu şirkete ihtarname gönderildiğini, ayrıca davalı şirketin iade edilmemiş 5 adet çek yaprağından dolayı gayrı nakdi kredi riski bulunduğunu, bu çek sorumluluk bedellerinin de depo edilmesinin istendiğini, buna rağmen borcun ödenmediğini, davalılar hakkında takip yapıldığını, takibe haksız itiraz edildiğini belirterek itirazın iptalini talep etmiş, mahkemece davanın kısmen kabulüne, davalıların itirazlarının kısmen iptali ile takibin devamına karar verilmiş, karara karşı davalılar istinaf başvurusunda bulunmuştur.
@@ -33,6 +35,8 @@ Buna rağmen mahkemece vadenin dolmadığı dikkate alınmadan davalı mütesels
 
 ## İstanbul BAM 43. HD 2020/210 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/600926200)
+
 …
 
 : Dava, kredi sözleşmesi nedeniyle kredi alacağının kefilden tahsili istemi ile başlatılan icra takibine vaki itirazın iptali davasıdır. İstinafa gelen uyuşmazlık temelde, icra takibinin yapıldığı icra dairesinin yetkili olup olmadığı noktasındadır. 2004 sayılı İcra ve İflas Kanunu(İİK)'nun 50/1. maddesinde, para veya teminat borcu için takip hususunda Hukuk Muhakemeleri Kanunu'nun yetkiye dair hükümlerinin uygulanacağı düzenlenmiştir. 6100 sayılı Hukuk Muhakemeleri Kanunu(HMK)'nun genel yetkiye ilişkin 6/1. Maddesine göre dava, davalının davanın açıldığı tarihteki yerleşim yeri mahkemesinde açılabileceği gibi sözleşmeden doğan davalarda yetkiye ilişkin 10. maddesine göre de sözleşmeden doğan dava, sözleşmenin ifa edileceği yer mahkemesinde de açılabilir. Her ne kadar davalının müteselsil kefil olarak imzaladığı genel kredi sözleşmesinin 13.4./e maddesinde "tacir olmayan gerçek kişiler" hariç tutularak bir yetki düzenlemesi yapılmış ise de bu halde yetkili icra dairesinin tespiti için HMK'nın yetkiye dair genel hükümlerinin uygulanması gerekir.
@@ -42,12 +46,16 @@ KARAR:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf isteminin KA
 
 ## İstanbul BAM 14. HD 2019/372 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/483401700)
+
 …
 
 ... ve ..., kredi sözleşmesinin müteselsil kefili olup dosya kapsamında ipoteğin sadece asıl borçlunun borcu için verildiği, asıl borcu teminat altına aldığı, diğer kefil ...'nın ise dava konusu kredi sözleşmesi kapsamında vermiş olduğu herhangi bir ipoteğin bulunmadığı anlaşılmaktadır. Talep dilekçesine bakıldığında, asıl borçlu yönünden ipotek ile teminat altına alınan miktarı aşan kısma ilişkin olarak ihtiyati haciz istenildiği anlaşılmakla, ipoteği aşan kısım için ihtiyati haciz talep edilmesinde yasaya aykırılık yoktur. TBK'nın 586.maddesi uyarınca, alacaklının rehni paraya çevirmeden önce, müteselsil kefiller hakkında takip yapmasına ve bu bağlamda ihtiyati haciz talep etmesinde hukuka aykırılık bulunmamaktadır. Bu durumda, alacaklı vekilinin, nakit alacak yönünden ihtiyati haciz talebinin tüm borçlular yönünden kabulüne karar verilmesi gerekirken, reddine karar verilmiş olması usul ve yasaya aykırı olup, nakit alacak yönünden istinaf başvurusunun kabulü gerekir.İİK'nın 257. maddesinde rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısının ihtiyati haciz talep edebileceği düzenlenmiştir.
 O halde, meri teminat mektup bedellerinden ve çek yapraklarından kaynaklı bankanın ödemekle yükümlü olduğu tutarın depo edilmesine ilişkin talep yönünden ise depo talebine ilişkin miktar yönünden bankanın riski henüz gerçekleşmediğinden, gayri nakit alacağa yönelik ihtiyati haciz talebinin, ilgili İBK'ya atıf yapılmak suretiyle reddine karar verilmesi isabetli olup, fayri nakit alacağa yönelik istinaf başvurusu yerinde görülmemiştir.Açıklanan bu gerekçelerle, HMK'nın 353/1.b.2 ve İİK'nın 258/son maddesi uyarınca dosya üzerinden yapılan inceleme sonucunda, istinaf başvurusunun kabulü ile ilk derece mahkemesinin istinafa konu ret kararının kaldırılmasına, ihtiyati haciz talebi hakkında dairemizce yeniden karar verilmesine dair aşağıdaki karar verilmiştir.
 
 ## İstanbul BAM 14. HD 2019/170 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/478459000)
 
 Asıl borçluya gönderilen ihtar, borçlunun temerrüdünün yanı sıra, 6098 sayılı TBK’nın 586. maddesinde öngörülen müteselsil kefilin takibi koşullarının gerçekleşmesi bakımından da gerekli bir unsurdur.TBK'nın 586. maddesine göre alacaklı, asıl borçluyu takip etmeden veya taşınmaz rehnin paraya çevrilmeden kefil aleyhine takip yapılması mümkün olup bunun için borçlunun ifada gecikmesi ve ihtarın sonuçsuz kalması gerekir.Taraflar arasında düzenlenen Genel Kredi Sözleşmesinin, “Müşterilerin kanuni yerleşim yeri ve meydana gelecek değişiklikler" başlıklı 28. maddesinde ''Taraflar, iş bu sözleşmede belirtilen adresi yasal tebligat adresi olarak belirlediği ve bu adrese yapılacak tebligleri kendisine yapılmış sayılacağını, adresi değiştirdiği taktirde en geç 15 gün içinde yeni adresini karşı tarafa iadeli taahhütlü veya noter kanalıyla bildirmeyi ...sözleşmede yer alan adrese yapılacak her türlü tebligatın noter veya postaya tevdi olunduğu tarihte kendisine yapılmış sayılacağını ...kabul ve taahhüt eder'' hükmüne yer verilmiştir.İİK 68/b maddesinde, “Borçlu cari hesap veya kısa, orta, uzun vadeli kredi şeklinde işleyen kredilerde krediyi kullandıran taraf, krediyi kullanan tarafın kredi
 sözleşmesinde belirttiği adresine, borçlu cari hesap sözleşmesinde belirtilen dönemleri veya kısa, orta, uzun vadeli kredi sözleşmelerinde yazılı faiz tahakkuk dönemlerini takip eden onbeş gün içinde bir hesap özetini noter aracılığı ile göndermek zorundadır. Sözleşmede gösterilen adresin değiştirilmesi, yurt içinde bir adresin noter aracılığıyla krediyi kullandıran tarafa bildirilmesi halinde sonuç doğurur; yeni adresin bu şekilde bildirilmemesi halinde hesap özetinin eski adrese ulaştığı tarih tebliğ tarihi sayılır” hükmü yer almaktadır.Kredi ilişkisinde asıl borçlu olan şirkete hesap kat ihtarnamesinin sözleşmede belirlenen adrese çıkarıldığı, adresin değişmiş olması sebebiyle tebligatın yapılamadığı anlaşılmaktadır. Bu durumda, hesap kat ihtarının İİK 68/b maddesi ve sözleşme hükmü uyarınca asıl borçluya tebliğ edilmiş sayılması gerekir. Yani, asıl kredi borçlusuna hesap kat ihtarı hukuken tebliğ edilmiş hükmündedir.
@@ -57,11 +65,15 @@ Ne var ki, kredi lehtarı asıl borçlu şirket yönünden hesap katının alaca
 
 ## İstanbul BAM 37. HD 2018/1838 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/449068100)
+
 Dava, kefalet sözleşmesinden kaynaklanan alacağın tahsili için yapılan icra takibine itirazın iptali istemine ilişkindir.
 
 İstanbul 24. Asliye Hukuk Mahkemesince, Dava, kefil sıfatıyla imzalanan bono-çek dayanılarak kambiyo senetlerine mahsus haciz yoluyla başlatılan takibe ilişkin olarak kefil sıfatıyla yapılan ödemenin asıl borçludan rücü için başlatılan takibe yapılan itirazın iptali istemine ilişkindir. 6102 Sayılı Türk Ticaret Kanunu'nun 4/1. maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmış, maddenin (a) bendinde bu kanunda öngörülen hususlardan doğan hukuk davaları ile çekişmesiz yargı işlerinin ticari dava ve çekişmesiz yargı işi sayılacağı belirtilmiştir. Diğer yandan aynı Kanununun 776.md ve devamında bonoya ilişkin düzenlemeler ve 780.md ve devamında çek'e ilişkin düzenlemeler yer alıp,6102 sayılı TTK'nın 4 ve 5. maddelerinde değişiklik öngören 6335 sayılı Yasa gereğince açıkça bu tür işlerde Ticaret Mahkemesi yetkili kılındığından görevsizlik kararı verilerek gerekçesiyle görevsizlik kararı verilmiştir.
 
 ## İstanbul BAM 14. HD 2018/781 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462316500)
 
 TBK 586.maddesine göre asıl borçluyu takip etmeden veya taşınmaz rehni paraya çevrilmeden kefil aleyhine takip yapılması mümkün değildir. Borçlunun ifada gecikmesi ve ihtarın sonuçsuz kalması halinde kefiller aleyhine de takip yapılabilir. Talep dilekçesinde ... yevmiye nolu ihtarnameden bahsedilmiş ise de talep dilekçesi ekinde ve itiraz dilekçesi ekinde bu belge ibraz edilmemiştir. ... yevmiye nolu hesap kat ihtarnamesi davacının istinaf dilekçesi ekinde dosyaya ibraz edilmiştir.
 

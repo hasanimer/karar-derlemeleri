@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2023/371 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886502400)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Somut olayda, davacı ile devren birleşen ... Bank A.Ş.
 
 …
@@ -56,6 +58,8 @@ Bu nedenle davalı vekilinin istinaf başvuru talebinin kabulü ile yerel mahkem
 
 ## İstanbul BAM 14. HD 2023/180 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861402000)
+
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili amacıyla başlatılan takibe karşı İİK'nın 72. maddesi uyarınca açılmış bir menfi tespit davasıdır. İlk derece mahkemesince yapılan yargılama sonucunda davanın kabulüne ve kötü niyet tazminatının davalıdan tahsiline karar verilmiş; bu karara karşı, davalı vekilince, yasal süresi içinde istinaf başvurusunda bulunulmuştur. İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. Davalı bankaya devir edilen dava dışı ... Bank TAŞ ile dava dışı borçlu ... Tic.AŞ arasında düzenlenen 13.06.2001 tarihli 200.0000,00 USD, 12.01.2001 tarihli 25.000,00 TL, 18.08.2000 tarihli 200.000,00 USD, 14.12.2000 tarihli 100.000,00-USD, 11.12.2000 tarihli 50.000,00 TL, 15.01.2001 tarihli 25.000,00 TL ve 15.09.2000 tarihli 50.000,00 TL bedelli kredi genel kredi sözleşmelerinde davacının müşterek borçlu ve müteselsil kefil olarak imzası bulunmaktadır.
 Uyuşmazlığa sözleşme tarihi itibariyle yürürlükte bulunan 818 sayılı BK'nın ilgili hükümlerinin uygulanması gerektiğinden, TBK'nın müteselsil kefilin sorumluluğunu düzenleyen hükümlerinin uygulama olanağı bulunmamaktadır. Sözleşmeler, yürürlükte bulunan kanun hükümlerine göre düzenlenmiş olup, 818 sayılı BK hükümlerine göre davacının kefaletinin geçerli olduğu anlaşılmaktadır. Davalı bankaca genel kredi sözleşmesi kapsamında, borçlu şirkete kullandırılan kredi borcunun ödenmemesi üzerine keşide edilen Beşiktaş ... Noterliğinin 03.09.2018 tarih ve ... yevmiye nolu ihtarı ile asıl borçlu ve kefillerden29.08.2018 tarihi itibariyle banka alacağı olan 15.647.251,56 TL nakdi ve 229,53 TL gayri nakdi kredi borcunun ödenmesi talep edilmiştir. Borcun ödenmemesi üzerine bankaca İstanbul Anadolu ... İcra Müdürlüğünün ... esas sayılı dosyasından toplam 17.090.711,88 TL asıl alacak ve işlemiş faizin tahsili amacıyla ilamsız takip başlatılmıştır. Başlatılan takipte davalının sorumluluğunun yukarıda belirtilen altı adet sözleşmeden kaynaklandığı ve kefalet limitinin 3.017.950,00 TL olduğu ödeme emrinde belirtilmiştir.
 
@@ -70,6 +74,8 @@ Hak düşürücü süre kamu düzenine ilişkin olup, HMK'nın 355. maddesi uyar
 HÜKÜM: yukarıda açıklanan gerekçelerle; HMK'nın 353/1.b.2, 33 ve 355. maddeleri uyarınca dosya üzerinden yapılan istinaf incelemesi sonucunda, davalı vekilinin istinaf başvurusunun kısmen kabulüyle ve resen gözetilen nedenlerle ilk derece mahkemesinin istinafa konu kararının ve ek kararının kaldırılmasına …
 
 ## Ankara BAM 21. HD 2022/1186 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/827265000)
 
 Davalılar vekili cevap dilekçesinde özetle; Gölbaşı icra müdürlüğünün ve mahkemelerinin yetkili olduğunu, davacının uyguladığı faiz oranının fahiş olup, müvekkili ...'ın herhangi bir şahsi sorumluluğu bulunmadığını belirterek davanın reddine, %20 oranında kötüniyet tazminatına hükmedilmesini istemiştir.
 

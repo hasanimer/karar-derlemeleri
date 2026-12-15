@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2019/796 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/513951400)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece 04/04/2019 tarihli ek karar ile; kefillerin kefalet borcunun teminatı olarak ipotek verilmediği, TBK 586.maddesi uyarınca asıl borçlu takip edilmeden veya taşınmaz rehni paraya çevrilmeden müşterek ve müteselsil kefillerin takip edilebileceği, hesabın katı ile beraber alacağın muaccel hale geldiği, şirket yönünden ihtiyati haciz talebinde bulunulmadığı gibi mahkemece de verilmiş bir ihtiyati haciz kararı olmadığı gerekçesiyle şirket açısından aktif husumet yokluğundan ihtiyati hacze itirazın reddine, diğer borçlular yönünden itiraz sebeplerinin İİK 265. maddesinde sayılan sebebler kapsamında kalmadığı gerekçesiyle ihtiyati hacze itirazın reddine karar verilmiştir.
 
 …
@@ -31,6 +33,8 @@ Sunulan taksit anlaşmasında ise protokolün borcun yenilenmesi anlamında olma
 HÜKÜM :Yukarıda açıklanan nedenlerle: Muterizler vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2019/708 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/502694000)
 
 İcra Müdürlüğü' nün ... sayılı takibin iptali için İstanbul 1.İcra Hukuk Mahkemesi'nin 2014/158 esas sayılı takip dosyasında dava açıldığı, mahkemece borçlunun, borçlu olmadığını İİK 169/a mad.belirtildiği şekilde ispat edemediği gerekçesi ile davanın reddedildiği, İstanbul CBS 2014/16949 soruşturma sayılı dosyasında davacının davalı hakkında bedelsiz senedi kullanma dolandırıcılık, tehdit suçlarından şikayetçi olduğu fakat senedin teminat senedi olduğuna dair herhangi bir yazılı belge bulunmadığı gerekçesi ile kovuşturmaya yer olmadığına dair karar verildiği, dava konusu senedin kefili olan ... katılan olarak yer aldığı ve davacının taraf olmadığı Nazilli 2.Ağır Ceza Mahkemesi'nin 31/03/2015 tarih ve 2014/83 E - 2015/65 K sayılı Kararı ile ...'in, ... karşı "hukuki ilişkiye dayanan alacağı tahsil amacıyla tehdit suçundan cezalandırılmış olduğu anlaşılmaktadır. Davacının istinaf nedenleri doğrultusunda yapılan değerlendirmede:
 Davacının defterlerinde dava konusu senedin yer almaması, davalının defterlerinde de davalının bir faturasına rastlanmaması ile taraflar arasında ticari ilişkiyi ortaya koyacak bir kayıt bulunmamasının dava konusu senedin teminat senedi olduğunu kanıtladığı öne sürülmüştür. Taraflar arasında ticari ilişki olduğu davacının iddiasıdır. Kendisi davalıya incir ve kestane sattığını öne sürmektedir. Bu durumda kendisi de yaptığı satışları faturalayarak davalıya göndermemiş olmaktadır ki mevcut durumda taraflar arasındaki ticari ilişkiyi yansıtır kayıt ve belgelerini olmamasının taraflar aralarındaki ticari ilişkinin kayıt dışı sürdürüldüğü anlamını taşıdığı, bu durumun davayı kanıtlayıcı bir niteliği olmadığı kabul edilmelidir. Davacı tarafın bu istinaf nedeni yerinde değildir. Senetteki yazı farklılıklarının olduğu sabittir. Fakat imza inkar edilmediğine göre senedin boş olarak verilmesi ve daha sonra doldurulması mümkündür. Davacının boş imzalı olarak verdiği senedin aralarındaki anlaşmaya aykırı doldurulduğunu HMK 200.maddesine uygun yazılı delillerle ispatlaması gerekir. Davacı bu iddiasını ispatlayamamıştır. Nazilli 2.
@@ -45,6 +49,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacı vekili ile davalı vekilin
 
 ## İstanbul BAM 14. HD 2018/1594 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/477968700)
+
 Davacı vekili istinaf başvuru dilekçesinde;Müvekkili banka lehine hükmedilmiş olan maktu vekalet ücretinin hatalı olduğunu, gerekçeli kararda yer alan 1.980,00 TL maktu vekalet ücretinin iptal edilerek harca esas değer üzerinden müvekkili banka lehine vekalet ücretine ödenmesine karar verilmesini, kararın bu yönden düzeltilmesine karar verilmesini talep etmiştir.Davalı vekilinin istinaf dilekçesine karşı cevap olarak, ilk derece mahkemesince müflis hakkındaki dava yönünden tefrik kararı verilmesinin hukuka uygun olduğunu, davaya konu teminat mektubunun lehtarının kredi müşterisi ...
 
 …
@@ -58,6 +64,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca davacı vekilinin ve davalılar verillerin
 
 ## İstanbul BAM 12. HD 2018/1354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/447325000)
+
 Öte yandan TBK nun 586/1. maddesi; '' Kefil, müteselsil kefil sıfatıyla veya bu anlama gelen herhangi bir ifade ile yükümlülük altına girmeyi kabul etmiş ise alacaklı, borçluyu takip etmeden veya taşınmaz rehnini paraya çevirmeden kefili takip edebilir. Ancak bunun için borçlunun ifada gecikmesi ve ihtarın sonuçsuz kalması veya açıkca ödeme güçsüzlüğü içinde olması gerekir '' düzenlemesini içermektedir.
 
 Somut olayda alacaklı banka tarafından hesap kat ihtarı düzenlenerek borçlulara tebliğ edildiği dosya kapsamı ile sabittir. Borçlu kefil alacağın rehinle teminat altına alındığını ve borcu karşılamaya yeterli olduğunu ileri sürmüş ise de, salt alacağın rehinle teminat altına alınması kefil hakkında ihtiyati haciz talep edilmesine engel teşkil etmeyeceğinden ve borçlu kefilin kendi kefaletinin teminatı olarak ipotek verildiği yönünde bir iddiası da olmadığından nakdi alacağa yönelik olarak kefil yönünden ihtiyati haciz kararı verilmesine bir engel bulunmamaktadır, dolayısıyla ek karar bu yönüyle hatalı olup nakit alacak bakımından ihtiyati hacze itirazın reddi gerekmektedir.
@@ -70,6 +78,8 @@ Gayrinakdi alacak yönünden ihtiyati haciz talebine gelince; ihtiyati haciz bir
 
 ## İstanbul BAM 12. HD 2018/666 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409758200)
+
 TTK nun 7/2 .maddesinde yazılı teselsül karinesi gereği genel kredi sözleşmesinde ki yetki koşulu muteriz kefili de bağlayıcı olup sözleşmede yetkili mahkeme ve icra daireleri olarak İstanbul mahkemelerinin yetkili kılındığı anlaşılmaktadır.
 
 Muteriz İstanbul ... İcra Müdürlüğü'nün... E dosyası ile ipoteğin paraya çevrilmesi yolu ile takip yürütüldüğünü, borcun ipotekle teminat altında bulunduğunu ileri sürmekte ise de ; muterize ait taşınmaz üzerine tesis edilen ipoteğin , borçlu.... Şti.'nin borcunun teminatı olduğu ,gayrımenkul maliki müteselsil kefilin kefalet borcunu temin etmediği ipotek resmi senedinden anlaşılmaktadır.Bu sebeble müteselsil kefilin borcun ipotekle temin edildiğine ilişkini itirazı da yerinde bulunmamaktadır.Takip borçlusu şirket hakkında ipoteğin paraya çevrilmesi yolu ile takip yapılması, davalı kefil hakkında tahsilde tekerrüre meydan vermemek koşulu ile haciz yolu ile takip yapılmasına engel teşkil etmeyeceği, genel kredi sözleşmesinde eş rızasının alındığı, kefalet verilen tarihin 13.11.2014 tarihi olduğu ,kefalet tarihi itibariyle yürürlükte bulunan kanun hükmü gereği kredinin niteliği itibariyle verlen kefalette eşin rızası gerekmediğinden hesabın kat edilerek muaccel hale gelen alacak nedeniyle verilen ihtiyati haciz kararına itirazın reddine ilişkin kararda isabetsizlik bulunmadığından muteriz borçlu vekilinin istinaf başvurusunun reddine karar verilmiştir.
@@ -80,6 +90,8 @@ Muteriz vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESA
 
 ## İstanbul BAM 14. HD 2018/294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/562511600)
+
 Alacaklı banka ile borçlulardan .... A.Ş. arasında çeşitli tarihlerde birden çok genel kredi sözleşmesi imzalandığı, borçlular .... ve ...A.Ş.'inin sözleşmeyi 284.250.000,00TL limitle müteselsil kefil sıfatıyla imzaladıkları, sözleşme kapsamında ... kredi kullandırıldığı, Kredi kullanan ... lehine ....Şirketine ait bir adet taşınmaz üzerine, kullanılan kredilerin teminatı olmak üzere, 19/07/2016 tarihinde üçüncü dereceden 25.000.000,00 TL bedelli ipotek tesis edildiği, Borcun ödenmemesi üzerine 04/05/2017 tarih ... yevmiye nolu ihtarname ile hesabın kat edildiği, ihtarnamede, borcun 49.718.701,82 TL'sinin gayri nakit, 118.772.630,56TL'sinin ise nakit olmak üzere toplam 168.491.332,38 TL olduğu belirtilmek suretiyle ödenmesinin talep edildiği, borcun ödenmemesi üzerine bu miktar üzerinden borçlular aleyhine ihtiyati haciz talep edildiği anlaşılmıştır.Sözleşmeyi müteselsil kefil sıfatıyla imzalayan.... ve ...A.Ş. 284.250.000,00 TL 'lik kefalet verdiğinden, istenilen miktar kefalet limiti altındadır.Mülkiyeti ...A.Ş.'ne ait gayrimenkul üzerine 19/07/2016 tarihinde, üçüncü dereceden 25.000.000,000 TL üzerinden ... lehine ipotek tesis edilmiştir. Bunun dışında ... A.Ş., .... A.Ş., ...
 A.Ş. ve .... A.Ş. lehine olmak üzerine 4 şirketin borçlarına teminat teşkil etmek üzere 17 adet ipotek daha alınmıştır. 17 adet taşınmaz üzerine tesis edilen ipotekler, bu şirketin kullandığı kredilerin teminatı ve bu şirketlerin kefil oldukları kredilerin teminatı amacıyla tesis edilmiştir. Bunun dışında 7.500.000,00 TL lik bir ipotek daha alınmıştır. Bu ipotek sadece ...A.Ş. lehine kullanılan kredilerin teminatını teşkil etmek üzere tesis edilmiştir.İlk derece mahkemesi itiraz üzerine, 25.000.000,00TL+12.810.000,00TL =37.810.000,00 TL'i düşerek .... aleyhine ihtiyati haciz kararı vermiş ise de 12.810.000,00 TL'lik ipotek, ... Firmasının asıl borçlu olduğu ve .... müteselsil kefil olduğu İstanbul 13.ATM'nin 2017/560 D.iş dosyasından düşülerek borçlular aleyhine ihtiyati haciz talep edildiğinden, aynı ipoteğin bu dosyadaki alacak miktarından da düşülerek karar verilmesi hatalı olmuştur.7.500.000,00 TL'lik ipotek sadece ... A.Ş.'nin kullanacağı kredilerinin teminatı için verilmiştir. İstanbul 11.ATM'nin 2017/559 d iş dosyasında bu ipotek miktarı düşülerek ihtiyati haciz talep edilmiştir. Zaten bu ipotek borçlu ...
 A.Ş.'nin kefil olduğu kredilerin teminatı amacıyla da verilmemiştir. ... A.Ş. borçlu ... A.Ş.'nin borcuna kefil olduğundan sorumlu olduğu miktardan 7.500.000,00 TL'nin düşülerek karar verilmesi isabetli değildir. ... A.Ş.'nin 20.310.000,00 TL'lik 17 adet taşınmazdan kaynaklı ipoteği mevcuttur. Bu ipotekten 12.810.000,00 TL'si hem kendi kullandığı krediler, hem de kefil olduğu krediler için verilmiştir. Bu ipotek miktarı da İstanbul 13 ATM'nni 2017/560 D.iş dosyasından düşülerek hesaplama yapılmıştır. Bu sebeple ... A.Ş. aleyhine ihtiyati haciz kararı verilirken tespit edilen miktar dosya içerisine uygun değildir. Dosya kapsamı itibariyle, borçlulardan ... aleyhine 25.000.000,00 TL'lik ipotek düşülerek ihtiyati haciz kararı verilmesi gerekirken ayrıca 12.810.000,00 TL ipotek bedeli de düşülerek yapılan hesaplama hatalıdır. Borçlu ... Şirketinin ... lehine vermiş olduğıu 12.810.00,00TL'lik ipotek 2017/560 değişik iş dosyasında düşüldüğünden yeniden bu ipotek miktarının düşülmesi suretiyle yapılan hesaplama da hatalıdır. İlk derece mahkemesince verilen 16/05/2017 tarihli karar dosya içeriğine uygundur.
@@ -88,6 +100,8 @@ A.Ş.'nin kefil olduğu kredilerin teminatı amacıyla da verilmemiştir. ... A.
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;A)HMK 353/1.b.1.maddesi uyarınca, ihtiyati hacze itiraz eden borçlular vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 13. HD 2018/257 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397782200)
 
 Davacı vekili dava dilekçesi ile, .... Ltd. Şti. ile davalı...
 
@@ -106,6 +120,8 @@ Davalı bankanın, davacının kefaleti bulunan 1.000.000,00.TL limitli 05.02.20
 Davacı vekilinin istinaf başvurusunun HMK 353/1-b1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2018/194 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/394452700)
 
 Davacı banka vekili, "müvekkili ile davalılardan ... arasında imzalanan 05.11.2013 tarihli 1.000.000 TL miktarlı, 04.07.2012 tarihli 2.000.000 TL miktarlı, 05.11.2013 tarihli 1.750.000 USD miktarlı kredi çerçeve sözleşmesi ile 26.03.2012 tarihli 5.000.000 TL miktarlı, 30.07.2009 tarihli 2.000.000 USD miktarlı GKS'lerine müşteriden davalı firmaya kredi kullandırıldığını, davalılar ... Tic. A.Ş. ve ...
 

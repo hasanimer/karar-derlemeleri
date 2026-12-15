@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2022/7516 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772771900)
+
 Dava, itibari hizmet süresinin tespiti istemine ilişkindir.
 
 İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalılar vekilleri tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 10.
@@ -38,6 +40,8 @@ toplamda yüzden fazla açılan seri davalarda her bir dosya için ayrı ayrı t
 SONUÇ: ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi hükmünün, davacı lehine hükmedilen vekalet ücretine ilişkin (4) nolu fıkrasında yer alan “5.100,00” rakamlarının silinerek yerine “2.550,00” rakamlarının yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 10. HD 2022/7515 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772768900)
 
 Dava, itibari hizmet süresinin tespiti istemine ilişkindir.
 
@@ -56,6 +60,8 @@ SONUÇ: ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi hükmünün, davacı lehin
 
 ## Yargıtay 10. HD 2022/7514 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772765000)
+
 Dava, itibari hizmet süresinin tespiti istemine ilişkindir.
 
 İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalılar vekilleri tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 10.
@@ -72,6 +78,8 @@ toplamda yüzden fazla açılan seri davalarda her bir dosya için ayrı ayrı t
 SONUÇ: ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi hükmünün, davacı lehine hükmedilen vekalet ücretine ilişkin (4) nolu fıkrasında yer alan “5.100,00” rakamlarının silinerek yerine “2.550,00” rakamlarının yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 10. HD 2022/7513 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767413000)
 
 Dava, itibari hizmet süresinin tespiti istemine ilişkindir.
 
@@ -90,6 +98,8 @@ SONUÇ: ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi hükmünün, davacı lehin
 
 ## Yargıtay 10. HD 2022/7512 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772640200)
+
 Dava, itibari hizmet süresinin tespiti istemine ilişkindir.
 
 İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalılar vekilleri tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 10.
@@ -106,6 +116,8 @@ toplamda yüzden fazla açılan seri davalarda her bir dosya için ayrı ayrı t
 SONUÇ: ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi hükmünün, 2 nolu fıkrasında yer alan “2.168” ve “542” rakamlarınınm silinerek yerlerine “3674” ve “918,5” rakamlarının yazılmasına, davacı lehine hükmedilen vekalet ücretine ilişkin (4) nolu fıkrasında yer alan “5.100,00” rakamlarının silinerek yerine “2.550,00” rakamlarının yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 10. HD 2022/7510 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767412000)
 
 Dava, itibari hizmet süresinin tespiti istemine ilişkindir.
 
@@ -124,6 +136,8 @@ SONUÇ: ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi hükmünün, davacı lehin
 
 ## Yargıtay 10. HD 2022/7509 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767401700)
+
 Dava, itibari hizmet süresinin tespiti istemine ilişkindir.
 
 İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalılar vekilleri tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 10.
@@ -140,6 +154,8 @@ toplamda yüzden fazla açılan seri davalarda her bir dosya için ayrı ayrı t
 SONUÇ: ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi hükmünün, davacı lehine hükmedilen vekalet ücretine ilişkin (4) nolu fıkrasında yer alan “5.100,00” rakamlarının silinerek yerine “2.550,00” rakamlarının yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 10. HD 2022/7508 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772761100)
 
 Dava, itibari hizmet süresinin tespiti istemine ilişkindir.
 
@@ -158,6 +174,8 @@ SONUÇ: ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi hükmünün, davacı lehin
 
 ## Yargıtay 10. HD 2022/7507 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772633500)
+
 Dava, itibari hizmet süresinin tespiti istemine ilişkindir.
 
 İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalılar vekilleri tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 10.
@@ -174,6 +192,8 @@ toplamda yüzden fazla açılan seri davalarda her bir dosya için ayrı ayrı t
 SONUÇ: ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi hükmünün, davacı lehine hükmedilen vekalet ücretine ilişkin (4) nolu fıkrasında yer alan “5.100,00” rakamlarının silinerek yerine “2.550,00” rakamlarının yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 10. HD 2022/7506 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772759900)
 
 Dava, itibari hizmet süresinin tespiti istemine ilişkindir.
 
@@ -192,6 +212,8 @@ SONUÇ: ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi hükmünün, davacı lehin
 
 ## Yargıtay 10. HD 2022/7505 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772662400)
+
 Dava, itibari hizmet süresinin tespiti istemine ilişkindir.
 
 İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalılar vekilleri tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 10.
@@ -208,6 +230,8 @@ toplamda yüzden fazla açılan seri davalarda her bir dosya için ayrı ayrı t
 SONUÇ: ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi hükmünün, davacı lehine hükmedilen vekalet ücretine ilişkin (4) nolu fıkrasında yer alan “5.100,00” rakamlarının silinerek yerine “2.550,00” rakamlarının yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 10. HD 2022/7504 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772758500)
 
 Dava, itibari hizmet süresinin tespiti istemine ilişkindir.
 
@@ -226,6 +250,8 @@ SONUÇ: ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi hükmünün, davacı lehin
 
 ## Yargıtay 10. HD 2022/7503 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767400400)
+
 Dava, itibari hizmet süresinin tespiti istemine ilişkindir.
 
 İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kabulüne dair verilen karara karşı davalılar vekilleri tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 10.
@@ -242,6 +268,8 @@ toplamda yüzden fazla açılan seri davalarda her bir dosya için ayrı ayrı t
 SONUÇ: ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi hükmünün, davacı lehine hükmedilen vekalet ücretine ilişkin (4) nolu fıkrasında yer alan “5.100,00” rakamlarının silinerek yerine “2.550,00” rakamlarının yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 10. HD 2022/7501 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/767410800)
 
 Dava, itibari hizmet süresinin tespiti istemine ilişkindir.
 

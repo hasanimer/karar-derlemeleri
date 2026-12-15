@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2024/10790 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129236200)
+
 Davacı vekili dava dilekçesinde; davacının geçirdiği iş kazası nedeniyle parmaklarının koptuğunu, davalı işverenin gerekli önlemleri almaksızın davacının ağır bir şekilde yaralanmasına ve sonucunda da sürekli şekilde malul kalmasına sebep olduğunu, işverenin arabuluculuk sonucunda düzenlenen anlaşma belgesinin imtiyazlarından faydalanmak amacıyla baskı ve zorlama ile evrakların imzalanmasını sağladığını, düzenlenen arabuluculuk tutanağının kesin olarak hükümsüz olduğunu belirterek Karaman Arabuluculuk Bürosu 2021/304885 dosya numaralı arabuluculuk ihtiyari anlaşma evrakının iptaline karar verilmesini talep etmiştir.
 
 …

@@ -63,6 +63,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## Ankara BAM 21. HD 2026/604 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209706400)
+
 Davacı vekili dava dilekçesinde özetle; davalı şirket tarafından Ankara 5. İcra Hukuk Mahkemesi'nin 2017/747 esas sayılı dosyasından konkordato talepli dava açıldığını ve ilgili mahkeme tarafından 15/03/2018 tarihli karar ile firmaya İİK 287/2 maddesi gereğince 3 ay konkordato mühleti verildiğini, konkordato komiserliği tarafından İİK 292. maddesi gereği ticaret sicil gazetesinde yapılan 24/04/2018 tarihli ilan ile alacaklıların alacaklarını kaydettirmelerinin istenildiğini, müvekkili banka tarafından Ankara 5. İcra Mahkemesi'nin 2017/747 esas sayılı dosyasına 03/04/2018 tarihli dilekçe ile söz konusu davaya müdahale talebinde bulunulduğunu, 18/04/2018 tarihli dilekçe ile de müvekkili bankanın, davalı şirketin kullandığı kredi nedeniyle ve müşterek borçlu müteselsil kefili olduğu ...
 
 …
@@ -86,6 +88,8 @@ Yine, yukarıda açıklanan gerekçeyle davalının dava tarihi itibariyle asale
 
 ## İstanbul BAM 43. HD 2026/570 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200374600)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "İİK'nın 265/1 maddesinde ihtiyati hacze itiraz düzenlenmiş olup, itiraz sebepleri mahkemenin yetkisine, teminata ve ihtiyati haczin sebebine ilişkin olarak sınırlandırılmıştır.
 
 …
@@ -102,6 +106,8 @@ Alacaklı banka ile asıl borçlu şirket arasında akdedilen kredi sözleşmesi
 Her ne kadar Mahkemece, önce asıl borçluya yapılacak ihtarın sonuçsuz kalması gerektiği, davacı tarafça kat ihtarının ve ödeme talebinin dava dışı asıl borçluya tebliğ edildiğine dair ... takip çıktısı sunulmuş ise de anılan çıktıda dava dışı borçlunun tam adı ve adresinin açıkça yer almadığı, isim ve adres kısmında \*\*\* şeklinde işaretler bulunduğu, gönderi türünde haberleşme/mektup yazdığı, bu haliyle ihtarnamenin asıl borçluya ve sözleşmede yer alan adresine gönderildiği hususunun ispatlanamadığından davanın reddine karar verilmişse de, ... gönderi takibinde söz konusu tebligatın dava dışı borçlunun sözleşmede belirtilen adresine çıkartıldığı ve tebligatın iade edildiği görülerek, davalı şirketin sözleşmede yazılı adresine gönderilen tebligatın iade edilmesi nedeniyle genel kredi sözleşmesinin yukarıda anılan 10.02. maddesi hükmüne göre tebligatın ulaştığı tarih olan 21.09.2019 tarihinde tebliğ edildiğinin kabulü gerekir.
 
 ## İstanbul BAM 45. HD 2026/547 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204716100)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, "... Davacı ile ,müflis şirket arasında genel kredi sözleşmesi imzalandığı,müflis şirket tarafından kullanılan kredinin geri ödemesinin yapılmadığı,bilirkişi raporu ve kredi sözleşmeleri dikkate alındığında alacağın varlığının ispat edildiği,alacağın gerçek varlığı yönünde yeterli delillerin bulunduğu" gerekçesiyle davanın kısmen Kabul kısmen Reddi ile; davalı tarafından iflastan sonra yapılan ¨439.000,00 TL" ödemenin mahsubu ile bakiye 746.804,36 TL alacağın müflis ....Şti'nin iflas masasına İİK'nın 235/1 nci maddesi uyarınca kayıt ve kabulüne, davacının fazlaya ilişkin talebinin reddine karar verilmiştir.
 
@@ -131,6 +137,8 @@ Mah, ... Mevkii, 741 Parselde” kain 11.350,00 m2 yüzölçümlü “... Restor
 
 ## Sakarya BAM 7. HD 2026/538 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202297900)
+
 Davacı vekili dava dilekçesinde özetle; dava dışı Finansbank A.Ş. şirketi tarafından müvekkili aleyhine Kocaeli İcra Müdürlüğünün 2022/52830 (eski no:
 2020/66614 - 2014/8512) esas sayılı dosyası ile ilamsız icra takibi gerçekleştirildiğini, davalı taraf alacağın temliki sözleşmesi ile dava dışı bankadan söz konusu icra takibe konu alacağı temlik almış ve icra takibinde alacaklı sıfatına haiz olduğunu, takip talebi incelendiğinde davalının 25 adet farklı kredi için müvekkilli aleyhine takibe geçmiş olduğu, iş bu talep edilen kredi alacağının 20 tanesinin çek taahhüt bedeli olduğu, kalan 5 tanesinin ise nakit kredi olduğu görüldüğünü, müvekkilinin şahsi olarak sorumluluk altına girmiş olduğu herhangi bir çek bulunmadığını, söz konusu çekler Özgürmak Makine şirketi tarafından keşide edilmiş olup, çek taahhüt bedellerinden de tüzel kişiliğin kendisi sorumlu olduğunu, müvekkil ...'un çek taahüt bedellerinden sorumlu tutulmasının mümkün olmadığını, dava dışı bankanın çek taahhüt bedellerini hamillere ödeyip ödemediği de belirgin olmadığını, ödenmemiş taahhüt bedellerinin icra dosyası ile talep edilemeyeceğini, alacaklı tarafın iş bu çek bedellerinin ödenmiş olduğunu, ödeme dekontları ile ispat etmesi gerektiğini, ödendiği iddia edilen çeklerin kambiyo vasfına sahip olup olmadığı, ibraz tarihlerinin geçip geçmediği, ciro silsilesinin
 kopuk olup olmadığı, dava dışı bankanın çek bedellerini gerçekten ödemesi gerekip gerekmediğinin tespit edilmesi gerektiğini, müvekkilinin nakit krediler sebebiyle de herhangi bir sorumluluğu bulunmadığını, kredi sözleşmesi dava dışı banka ile dava dışı Özgürmak şirketi arasında imzalandığını, bu sebeple tüzel kişililiğin borcunun müvekkilden talep edilmesi mümkün olmadığını, haricen öğrendiklerine göre müvekkilinin kefil sıfatıyla söz konusu borçlardan sorumlu tutulduğu ileri sürüldüğünü, fazlaya dair hakları saklı kalmak kaydıyla Kocaeli İcra Müdürlüğünün 2022/52830 (Eski no: 2020/66614) esas numaralı dosyasındaki takibin teminatsız olarak tedbiren dudurulmasını, hakimin teminatsız olarak tedbiren durdurulmasına ilişkin talebimiz sayın mahkemenizce kabul görmez ise; yine takdiren teminatsız olarak yada sayın mahkemenin belirleyeceği makul bir teminat karşılığında takip dosyasına yatıran paranın tedbiren alacaklıya ödenmemesine, ilişkin tedbir kararı verilmesini, müvekkil şirketin davalıya karşı Kocaeli İcra Müdürlüğünün 2022/52830 (Eski no:
@@ -153,6 +161,8 @@ Noterliğinin 08.09.2014 tarih ve 20802 yevmiye sayılı ihtarıyla kat edildiğ
 isabetlidir.
 
 ## Adana BAM 9. HD 2026/534 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198463600)
 
 Davacı tarafından, davalı asıl borçlu şirket ile 27/07/2018 tarihinde 1.500.000,00.TL limitli Genel Kredi ve Teminat Sözleşmesi imzalandığı ve diğer davalı ...'ın bu sözleşmeyi müteselsil kefil sıfatıyla imzaladığı, bu sözleşme kapsamında davalı şirkete taksitli kredi, çek kredisi, ticari kredi kartı, DBS ve KMH şeklinde krediler kullandırıldığı, kredilerin geri ödenmemesi üzerine hesabın kat edilerek, buna ilişkin ihtarnamenin davalılara tebliğine rağmen borcun ödenmediği, bu hususta başlatılan icra takibine yapılan itirazın haksız olduğu, kredinin teminatı olan 740.000,00.TL ipotek limitli ...'a ait taşınmaz için ....İcra Müdürlüğü'nün 2019/13867 E.
 

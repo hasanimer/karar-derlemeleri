@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 13. D. 2020/2845 E., 2025/352 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162473900)
+
 İlk Derece Mahkemesi kararının özeti:...
 
 …
@@ -37,6 +39,8 @@ Hukuk Muhakemeleri Kanunu'nun bilirkişi incelemesine ilişkin düzenlemelerine 
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Yargıtay CGK 2010/63 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76763500)
 
 Mahkemece 21.03.2006 tarihli oturumda, Adli Tıp Kurumu raporuna itiraz edildiği için İ.Ü. Adli Tıp Enstitüsünün grafoloji bölümünden rapor alınmasına karar verilerek duruşmanın 02.05.2006 tarihine bırakıldığı, ancak bu kurumda görevli olan Prof.
 
@@ -58,6 +62,8 @@ Yargıtay 4. Ceza Dairesinin 05.03.2009 gün 30-7 sayılı beraat hükmünün te
 
 ## Yargıtay 12. HD 2026/1479 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208404400)
+
 Şikayetçilerin;kıymet taktirine itirazları üzerine taşınmazların değerinin yeniden belirlendiğini ancak mahkemece eksik ve hatalı tespit yapıldığını, taşınmazların kullanım alanlarının raporda küçük gösterildiğini, emsal kıyaslamasının usule aykırı olduğunu ileri sürerek ihalenin feshi istemi ile İcra Mahkemesine başvuruları üzerine İlk Derece Mahkemesince aldırılan kök ve ek bilirkişi raporlarında taşınmazların muhammen bedelleri daha yüksek tespit edilmiş olduğu halde, bu raporlara itibar edilmeyerek kıymet takdirine itiraz davasının kabulü yönündeki kararın usul ve yasaya uygun olduğu gerekçesi ile ihalenin feshi isteminin reddine karar verilmiştir. Ancak yukarıda da izah edildiği üzere İlk Derece Mahkemesince aldırılan bilirkişi raporları değerlendirilerek sonuca gidilmesi gerekirken hatalı gerekçe ile ihalenin feshi talebinin reddine karar verilmesi yerinde görülmemiştir.
 
 Öte yandan, İlk Derece Mahkemesince aldırılan kök ve ek raporların incelenmesinde; kök raporu hazırlayan bilirkişi heyetinin bilirkişilikten çekilmesi üzerine farklı bir bilirkişiden aldırılan ek raporun, şikayetçilerin keşif yapılması talebine rağmen keşif yapılmaksızın dosyanın bilirkişiye tesliminden itibaren kısa bir sürede hazırlandığı ve taşınmazların değerinin dosyada mevcut önceki bilirkişi raporlarında tespit edildiği gibi olduğunun bildirildiği görülmekle, yargı denetimine ve hüküm kurmaya elverişli olmadığı değerlendirilmiştir.
@@ -69,6 +75,8 @@ O halde; İlk Derece Mahkemesince, farklı uzman bilirkişilerden oluşacak bir 
 Bursa 10. İcra Hukuk Mahkemesinin 16.09.2025 tarih ve 2024/20 E.-2025/700 K. sayılı kararının BOZULMASINA …
 
 ## Yargıtay 10. HD 2025/16785 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195081500)
 
 Davalı vekili cevap dilekçesinde özetle; açılan davanın haksız olduğunu, 506 sayılı Kanun ve 5510 sayılı Kanun'a aykırı olduğunu, 506 sayılı Kanun'un 77. maddesi birinci fıkarasında bir iş karşılığı olsun veya olmasın para biçiminde yapılan ödelemerin primlerin hesabında esas alınacağını, ikinci fıkrasında prim ödemesinde nazara alınmayacak olan ödemelerin sayıldığını, 5510 sayılı Kanun'un 80. maddesi (b) ve (c) bendlerine göre ayni yardım olarak değerlendirlmesi mümkün olmayan ödemelerin prime tabi tutulması gerektiğinin açık olduğunu, hukuki dayanaktan yoksun olan davanın reddinin gerektiğini beyan etmiştir.
 
@@ -85,6 +93,8 @@ Davacı vekili, davanın kabulü ile kararın bozulmasına karar verilmesini tal
 Temyiz olunan İlk Derece Mahkemesi kararının yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 10. HD 2010/2367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/491996400)
 
 Davacı şirket tarafından imal edilerek ......eslim edilen feribotlar nedeniyle % 9 olarak esas alınan işçilik oranı üzerinden yapılan müfettiş değerlendirmesi sonucunda, eksik işçilik belirlenip, Kurum tarafından prim tahakkuku yoluna gidilmiş; asgari işçilik oranıyla prim farkına ilişkin raporun tebliğ edilmediği, uygulanan oranın gerekçesiz olduğu, teknik farklılıkların gözetilmediği, maliyet değerinin matrah olarak esas alınmadığı, taşeronların yaptıkları iş ve işlemlerin hesaba katılmadığı ve haksız gecikme zammı uygulandığı itirazlarını ileri süren davacı, ihtirazi kayıtla yatırılan 285.183,39 TL’nin faiziyle iadesini dava etmiştir.
 
@@ -138,6 +148,8 @@ Asıl dava davacı-birleşen dava davalı vekilinin isitnaf kanun yolu başvurus
 
 ## İstanbul BAM 13. HD 2025/2117 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186812800)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkili şirketin ... yetkilisi olarak dünyadaki tüm havayolu şirketlerinin kargo taşımasında yetkili acenteliğini yaptığını, bu çerçevede müvekkili ile davalı yan arasında yurtdışı hava kargo taşımacılığı konusunda ticari bir ilişki bulunduğunu ve davalının yurtdışı hava kargo taşımalarının müvekkili şirket tarafından gerçekleştirildiğini, yapılan taşımalara ilişkin davalı yandan 32.337,55 USD cari hesap alacaklarının oluştuğunu, ancak tüm taleplere rağmen işbu tutarın ödenmediğini beyan ederek, icra takibine yapılan itirazın iptaline ve takibin devamına, yargılama giderlerinin davalı yana bırakılmasına karar verilmesini talep ve dava etmiştir.Davalı vekili cevap dilekçesinde özetle;
 Davacı yanın icra takibinde talep ettiği yabancı para miktarı ile itirazın iptali davasındaki talep ettiği yabancı para miktarının farklı olduğunu, davacının itirazın iptali davasını açarken yeni kur üzerinden talepte bulunmasının hukuken mümkün olmadığını, davacı yan tarafından düzenlenen faturaların gerçeği yansıtmaması nedeniyle müvekkilinin keşide ettiği ihtarname ile işbu faturaları iade ettiğini, 6098 Sayılı Türk Borçlar Kanunu'nun 139.maddesi hükmü kapsamında davacının alacak talebine karşı takas ve mahsup def'inde bulunduklarını, davacının başlatmış olduğu davanın hukuki ve kanuni dayanağının bulunmadığını beyan ederek, davanın reddine, yargılama giderleri ile vekalet ücretinin davacı yana bırakılmasına karar verilmesini talep etmiştir.
 
@@ -154,6 +166,8 @@ Bankası USD cinsinden döviz efektif kuru üzerinden TL karşılığının dava
 Tarafların istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/1789 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184207500)
 
 Davacılar şirketin feshini, mümkün olmaz ise şirketin dava tarihine en yakın tarihteki rayiç değerine göre ortaklık paylarını (ayrılma akçesini) almak suretiyle ortaklıktan çıkmak istediklerini, davacı şirket de davacıların ortaklıktan çıkma talebinin kabulü ile rayiç değere göre ortaklıktan çıkarılmalarını talep etmiştir.Taraflar arasında süregelen ihtilaf konuları ve tarafların dosyaya sunduğu beyanlar dikkate alındığında TTK m.531 anlamında haklı sebebin bulunduğu, davalı şirketin ticari faaliyetlerinin sürdüğü, bu çerçevede davalı şirketin yaşatılmasının ekonomik ve rasyonel olarak daha doğru olabileceği hususunun Sayın Mahkeme'nin takdirinde olduğu, Davanın konusu itibarıyla tarafların iddia ve savunmaları, talepleri dikkate alındığında, Sayın Mahkeme' nin davacıların ayrılma akçelerini alıp ortaklıktan ayrılmaları yönünde hüküm tesis etmesi halinde, davalı şirketin hesaplanan 411.502.134,15 TL rayiç değerine, marka değerleme uzmanı heyet üyeniz tarafından da hesaplanan 129.531.192,06 TL marka değeri ilave edilerek bulunan toplam 541.033.326,21 TL şirket değerinin ; ” davacılardan M.... ...' ün % 10 hissesinin 31.12.2018 tarihli rayiç değeri 54.103.332,62 TL, davacılardan
 Zühal ...' ün 706,067 hissesinin aynı tarihli rayiç değeri 36.086.922,86 TL olmak üzere toplam 90.190.255,48 hesaplanmıştır.Marka değeri dikkate alınmadan, sırf somut bilanço verilerine göre belirlenen 411.502.134,15 TL rayiç değerin davacı ortaklar yönünden aşağıdaki gibi toplam 68.597.405,76 TL olarak hesaplanmıştır.Yukarıda yapmış bulunduğumuz açıklamalar sonucunda, tüm bilgi ve belgelerin değerlendirilmesi ve 6100 sayılı HMK 'nın 266/c.2 hükmü uyarınca bilcümle hukuki takdir ve tavsif sadece Sayın Mahkemeye ait olmak üzere, kanaatimizi arz ederiz." şeklinde rapor tanzim etmiştir.

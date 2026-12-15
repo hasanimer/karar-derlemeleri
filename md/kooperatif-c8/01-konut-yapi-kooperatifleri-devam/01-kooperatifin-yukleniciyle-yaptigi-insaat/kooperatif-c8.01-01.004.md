@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2015/976 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/203007000)
+
 Davacı vekili, müvekkilinin davalı kooperatif temsilcilerinin de imzası olan satış ve devir protokolü ile dava dışı ...'ın davalı kooperatifteki payını ve D Blok 13 nolu daireyi 110.000,00 TL bedelle devraldığını, yönetim kurulunun da aynı tarihte karar alarak ortaklığa kabul ettiğini, ileride doğacak tapu ve ortak alan masrafları dışında hiçbir borcu olmadığının tevsik edildiğini, daha sonra 13 nolu dairenin numarası 14 olarak değiştirilerek kooperatif adına tescil edildiğini ileri sürerek, davalı kooperatif üyesi olduğunun tespiti ve kooperatif adına olan tapu kaydının iptali ile müvekkili adına tescilini talep ve dava etmiş, ıslah yoluyla dava sebebini davalı kooperatifin genel kurul kararlarıyla yönetim kuruluna vermiş olduğu yetkiye dayanarak müvekkilinin satın aldığı daireyi kat mülkiyetine geçerken haksız ve yolsuz olarak tescil ettiğinden dava konusu taşınmazın tapu kaydının iptali ile müvekkili adına tescili olarak değiştirmiştir.
 
 …
@@ -36,6 +38,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin
 
 ## Yargıtay 23. HD 2015/809 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/201569900)
+
 Ortakların dava açma hakları da doğrudan doğruya zarar ve dolaylı zarar durumuna göre değişiklik içerir. Yönetim ve denetim kurulu üyelerinin yasa ve anasözleşme hükümlerine aykırı davranışları ile ortaklığın malvarlığını azaltan veya kötüleştiren davranışları, ortaklar ve alacaklıların dolaylı zarar görmesine yol açar. Zira, bu tür tasarruflar payları oranında ortakları etkiler. Başka bir anlatımla, ortaklığın doğrudan doğruya zarar görmesi, ortakların dolaylı zararıdır. Ancak, ortak TTK’nın 340. madde yollaması ile 309/1. maddesi uyarınca dolaylı zarar dolayısıyla açtığı davada hükmedilecek tazminatı kendisi adına değil, ortaklığa verilmesi yönünde talepte bulunabilir. Bu tür zarar, kooperatif bakımından doğrudan, davacı bakımından dolaylı zarar olup, hükmedilecek tazminatı kendisi adına değil, ortaklığa verilmesi yönünde talepte bulunabilir. İkinci durum ise doğrudan zarar halidir. Bu halde yöneticilerin veya denetçilerin eylemleri sonucunda ortakların ortaklığın zararından müstakil olarak gördükleri zararlar söz konusudur. Anılan zarar türünde ortaklığın zarar görüp görmemesinin bir önemi bulunmamaktadır.
 Esasen, bu zararın üçüncü kişinin gördüğü zarardan tek farkı, ortak olmanın sonucu olmasıdır. TTK'nın 336/5. maddesinde anlamını bulan bu dava türünde ise ortaklar talep ettiği tazminatın kendisi adına hükmedilmesini isteyebilirler. Her iki davada da husumet yöneticilere ve/veya denetçilere yöneltilmekte, davacı taraf değişmektedir.
 
@@ -47,6 +51,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl ve birleşe
 
 ## Yargıtay 15. HD 2015/335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/181216900)
+
 27.06.1997 tarihli sözleşmenin 47. maddesinde, “Yönetim kurulu değişikliği olsa bile işin yapımını sonuna kadar devam ettirecektir. Kooperatif ve müteahhit karşılıklı rıza ile taahhütten vazgeçebilir. Bunun dışında cayan taraf karşı tarafa 10.000.000.000 (on milyar TL) tazminat ödemek zorunda kalacaktır. Müteahhidin muhatabı kooperatif tüzel kişiliğidir” hükmü getirilmiştir. Davacı yüklenici sözleşmenin bu hükmüne dayanarak 10.000.000.000 (10.000,00 TL)'nin tahsili için icra takibine girişilmiş, davalı iş sahibinin itirazı üzerine yerel mahkemede itirazın iptâli davası açmış ve yargılama sırasında da vermiş olduğu 24.05.1999 tarihli davanın konusunu açıklayan dilekçesinde de, sözleşmenin davalı tarafça tek taraflı olarak feshedilmesi sonucu sözleşmenin 47. maddesi gereğince ödenmesi gereken cayma cezası alacağının tahsili istemine ilişkin olduğunu belirtmiştir.
 
 …
@@ -54,6 +60,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl ve birleşe
 SONUÇ: Yukarıda açıklanan nedenlerle davacı yüklenici şirket vekilinin temyiz itirazlarının kabulü ile kararın yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2014/12708 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88449400)
 
 Davacı vekili dilekçesinde; davalılardan Adnan'ın yüklenici, diğer davalıların ise arsa sahibi olduklarını, davalıların aralarında kat karşılığı inşaat sözleşmesi yaptıklarını, davacının davalı yükleniciden kendine düşen dairelerden 3 adedini satın aldığını, ancak tapu devrinin gerçekleşmediğini beyan ederek, taşınmazların adına tapuya tesciline, bu mümkün olmadığı takdirde rayiç değerlerinin yasal faizi ile birlikte davalılardan tahsiline, ayrıca dairelerin belirtilen tarihte teslim edilmemesi nedeni ile uğranılan kira kaybı karşılığı şimdilik 20.000 TL'nin davalı yükleniciden tahsiline karar verilmesini talep ve dava etmiş, yargılama sırasında verdiği ıslah dilekçesi ile; taşınmazların 3.kişiye satılması neticesinde taşınmazların rayiç değerleri ile, kira kaybının davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -71,6 +79,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 17. HD 2014/12052 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/373897100)
+
 Dava, sebepsiz zenginleşme nedenine dayalı alacak istemine ilişkindir.
 
 …
@@ -78,6 +88,8 @@ Dava, sebepsiz zenginleşme nedenine dayalı alacak istemine ilişkindir.
 Somut olayda; davacı şirket ile davalı kooperatif arasında 26 adet viilanın yapımı konusunda eser sözeşmesi imzalandığı, akabinde viila sayısının 24 olarak belirlendiği ve bunlaradan 12 tanesine ilave imalatlar yapılması konusunda ek bir sözleşme daha imzalandığı anlaşılmaktadır. Davacı müteahhit şirket, davalı ile imzalanan ek sözlşme gereğince verilen ek imalat işi için 10000, 00 TL değerinde malzeme aldığını ancak sonarasında kooperatif yönetiminin değişmesi ve bu ek işten vazgeçilmesi nedeniyle kooperatif inşaat sahasında depolandığını iddia ettiği malzemenin kendilerine iadesini, bu mümkün olmaz ise 10000,00 TL olan bedelinin davalıdan tahsilini talep etmektedir. Bu halde; uyuşmazlığın, davalının ticari faaliyeti ile ilgili olmayan ve genel hükümlere göre çözümlenmesi gerekn alacak davası niteliğinde olduğu, ticari dava niteliğinde bulunmadığı anlaşıldığından, davanın genel hükümler çerçevesinde Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 8. HD 2014/11924 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/333760700)
 
 Davacı ... vekili, tarafların 1998 yılında evlendiklerini, evlilik süresince Almanya'da işçi olarak çalıştıklarını, yatırımlarını değerlendirmek maksadıyla inşaattan daire almak için 2004 yılında Kooperatife üye olduklarını, üyelik ödemeleri ve inşaatın yapım giderlerinin davacı tarafından yapıldığını, ancak boşanma sürecinde davacının tasfiye alacağını karşılıksız bırakmak maksadıyla muvazaalı olarak davalının taşınmazı üzerine devralmadığını, dairenin ilk maliki tarafından dava dışı...'e satıldığını açıklayarak fazlaya ilişkin haklar saklı kalmak üzere 40.000 TL tazminatın davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -96,6 +108,8 @@ Bu husus Daire'nin bozma ilamında da değişik kelimelerle açıklanmış, Mahk
 
 ## Yargıtay 23. HD 2014/7272 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119682400)
+
 Davacı vekili, davalı arsa sahipleri ile dava dışı E.... Birlik İnşaat Ltd.
 
 …
@@ -112,6 +126,8 @@ O halde,işin ve sözleşmenin, davacı kooperatife devrinin, arsa sahiplerince 
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 28.02.2013 gün 2012/5977 Esas, 2013/1174 Karar sayılı bozma ilamının kaldırılmasına …
 
 ## Yargıtay 23. HD 2014/7028 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118169500)
 
 Davacı vekili, müvekkilinin üyeliği İ. T. 20.08.2009 tarihinde devir aldığını, isteğine rağmen üyelik kaydının yapılmadığını, bunun üzerine noter aracılığı ile isteğini tekrarladığını, ortaklığa kayıt işleminin yine yapılmadığını ileri sürerek, kooperatif üyesi olduğunun tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -131,6 +147,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 15. HD 2014/6931 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105844600)
+
 Dava, taşeron tarafından yüklenici aleyhine girişilen icra takibinde taşeronun alacaklı olmadığının tespiti ve yargılama sırasında takipte ödenen bedelin taşerondan istirdaden tahsili istemine ilişkin olup, mahkemece davanın kısmen kabulüne dair verilen karar taraf vekillerince temyiz edilmiştir.
 
 …
@@ -143,6 +161,8 @@ Takip tarihi itibariyle belirlenen asıl alacak ile takip tarihine kadar işlemi
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle taraf vekillerinin sair temyiz itirazlarının reddine, 2 ve 3. bentler uyarınca kabulüyle hükmün 2. bent uyarınca taraflar, 3. bent uyarınca davalı taşeron şirket yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/6538 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118172000)
 
 Davalı .... Giyim A.Ş.
 
@@ -167,6 +187,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl ve birleşe
 
 ## Yargıtay 15. HD 2014/5271 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105820900)
+
 Dava, eser sözleşmesinden kaynaklanan bakiye iş bedeli alacağının tahsili için yapılan ilâmsız icra takibine itirazın iptâli ve takibin devamı istemine ilişkindir.
 
 …
@@ -181,6 +203,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının tüm, davalının
 …
 
 ## Yargıtay 23. HD 2014/5183 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/117632500)
 
 Davacı vekili, müvekkili kooperatifin önceki dönemdeki yönetim ve denetim kurulu üyesi olan davalıların kooperatif kasasında yeterli para bulunmasına rağmen vergi ve prim borçlarını ödemeyerek kooperatifin faiz ödemesine neden olduklarını, yükleniciye ödeme yapılmaması gerekirken ödeme yaptıklarını ileri sürerek, vergi ve prim borç faizleri nedeniyle 35.000,00 TL zararın davalılardan müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -197,6 +221,8 @@ Ancak, davalılar ve vekilleri sigorta pirimleri ile vergilerin kooperatif kasas
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin tüm, davalıların diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davalılar M.. A.. vekili, E.. E.., T.. G.. vekili, A.. Ö.. vekili, H.. S.. vekili, E.. Ü.. vekili ve C.. P..'ın temyiz itirazlarının kabulü ile hükmün, temyiz eden davalılar yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/5025 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/117870500)
 
 Davacı vekili, müvekkili ile davalı yüklenici arasında imzalanan 26.05.2009 tarihli arsa payı karşılığı inşaat sözleşmesi uyarınca, inşaatın 25.06.2009 tarihinde müvekkiline teslim edilmesi ve en geç Eylül 2009 tarihi sonuna kadar da iskân ruhsatının alınması kararlaştırıldığı halde, davalının edimini yerine getirmediğini ileri sürerek, müvekkiline verilecek olan 33 konut için 25.06.2009 tarihinden dava tarihine kadar olan dönem için şimdilik 10.000,00 TL tazminatın aylık ve kademeli olarak % 10 gecikme faizi ile birlikte davalıdan tahsilini talep ve dava etmiş, 26.05.2011 tarihli ıslah dilekçesi ile dava değerini 160.261,20 TL'ye arttırmıştır.
 
@@ -215,6 +241,8 @@ Bununla ilgili olarak ikinci maddede yazıldığı gibi tüm konutların kesin i
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, diğer temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2014/4547 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105933700)
 
 Davacı-karşı davalı iş sahibi kooperatif vekili, taraflar arasında düzenlenen sözleşmeler ve teklif mektupları ile kooperatife ait A, B ve E bloklarının çatı seramikleri, saha betonları ve bu sözleşme ve teklif mektuplarında gösterilen diğer işlerinin işçiliklerinin yapılması işinin davalı-karşı davacı yükleniciye verildiğini, yapılan incelemede hakedişlerin fazladan hesaplandığının, ödenmemesi gereken sigorta primlerinin kooperatife yüklendiğinin tespit edildiğini, ayrıca çatı seramikleri ve saha betonları işçiliklerinin ayıplı olduklarını belirterek 10.000,00 TL dava değeri üzerinden eksik ve hatalı işler nedeniyle oluşan kooperatif zararının ve haksız ödenen sigorta primlerinin tahsilini talep etmiş, 25.05.2012 tarihli ıslah dilekçesi ile dava değerini 99.574,74 TL olarak arttırmıştır. Davalı-karşı davacı yüklenici N..
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2021/476 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652897900)
+
 Dava, kooperatif üyeliğinden ihraca ilişkin yönetim kurulu kararının iptali istemine ilişkin ilişkindir.
 
 …
@@ -36,6 +38,8 @@ Kooperatif ana sözleşmenin 14. maddesinin parasal yükümlülükler ile ilgili
 Maddesi, ana sözleşmenin 14 maddesi ve emsal yargıtay kararları uyarınca bu sürenin bir ay olması gerekir. Bu itibarla ihtarnamenin tebliğ edildiği ay 30 gün çeken bir ay olması halinde ödemenin son günü değişmemiş olacağından bu durum 30 günlük süre ihtarını sakatlamayacaktır. Ancak ihtarname ağustos ayında tebliğ edilmiş olup Ağustos ayı 30 çeken bir ay olmadığından gönderilen ikinci ihtarda yasada yazılı ödeme süresini içermeyen bir ay olduğundan geçerli bir ihtarnameden söz edileyemeyecektir.Açıklanan nedenlerle davalı kooperatif tarafından davacıya gönderilen ihtarnamelerin ve ihraç kararının Kooperatifler Kanunu 16. ve 27. maddesi ile kooperatif ana sözleşmesinin 14. maddesine aykırı olduğundan bir hüküm ifade etmeyeceği, bu geçersiz ihtarnamelere dayanılarak alınan üyelikten ihraç kararının da yasaya aykırı olduğu anlaşılmakla İlk Derece Mahkemesince davanın kabulüne karar verilmesinde bir isabetsizlik görülmemiştir.Sonuç olarak mahkemece verilen kararın dosya içerisinde mevcut deliller kapsamında usul ve yasaya uygun olması nedeniyle davalı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1 maddesi gereği esastan reddine karar verilmiş aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 17. HD 2021/39 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/625212600)
 
 İLK DERECE MAHKEMESİ KARARI:İlk derece mahkemesince; davalı kooperatif tarafından inşa edilen binaların projeye aykırı imal edildiği, ruhsata uygun olmadığı, kooperatiflerin ortağın konut ihtiyacının giderilmesi karşılığında, ortağın da kooperatife karşı parasal hükümlülükleri yerine getirme zorunluluğu olduğu, taraflardan birinin yükümlülüğünü yerine getiremeyecek durumda bulunması halinde karşı taraftan yükümlülüğünü yerine getirmesinin istenmesinin beklenilemeyeceği gerekçesi ile ... Kooperatifinin 02.07.2015 tarih ve 739 nolu 739 karar nolu davacının ortaklıktan çıkarılmasına ilişkin yönetim kurulu kararının İptaline karar verilmiştir.
 
@@ -56,6 +60,8 @@ HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istinaf
 
 ## İstanbul BAM 17. HD 2020/1082 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579795600)
+
 Dava, kooperatif genel kurul kararının iptali istemine ilişkindir.
 
 …
@@ -69,12 +75,16 @@ genel kurul kararları ile de kabul edilebilir “ ifadelerine yer verilmiştir.
 
 ## İstanbul BAM 3. HD 2020/1025 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601492900)
+
 Bankaya haber verilmiş olsa idi sözleşmenin 19. maddesine göre yeni malikin sorumlu olacağı ancak bankaya bildirilmediği için bankanın eski malik olan ...’dan alacağını tahsil ettiği anlaşılmaktadır. Davacının da bu üyeliği/ortaklığı davalıya devrettiği tartışmasız olduğuna göre icra yoluyla ödediği tutarı davalıdan isteyebilecektir." gerekçesiyle davanın kabulüne karar vermek gerekmiştir.46.492,12 TL’nin dava tarihinden itibaren yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiştir. Davalı vekili istinaf başvurusunda müvekkilinin noter yoluyla davacıdan kooperatif hissesini, kooperatife olan tüm hak ve borçlarıyla satın aldığını, satış bedelinin o tarihteki daire emsallerine uygun olduğunu, borcun ferdi borç olduğunu, kredi borcunun müvekkiline bildirilmediğini, devir tarihinde kooperatiften borcun bulunmadığı bilgisinin alındığını, zamanaşımı süresinin dolduğunu, borcun kooperatife değil 3. Kişiye olan borç olduğunu, uygulama yönetmeliğine göre de borcun devir şartlarının oluşmadığını ileri sürmüştür.
 Dava, kooperatif eski ortağının kooperatifin bankaya olan borcu nedeniyle bankaya yaptığı ödemeyi, ortaklığı devrettiği davalıya rücu etmesine ilişkindir. Dosya kapsamından, Davacının 17.04.1997 tarihinde noterde dava dışı ... Yapı Kooperatifinin ... Blok ... numaralı dairesine ilişkin ortaklığını tüm hak ve borçlarıyla davalıya devrettiği, davalının da dört ay sonra kendisinin de ...’a devrettiği, dava dışı banka ile kooperatif arasında 20.04.1990 tarihinde bir borçlanma sözleşmesi yapıldığı, bilahare 16.10.1991 yılında ikinci bir kredi sözleşmesinin yapıldığı, dava dışı bankanın davacı aleyhine açtığı dava ve takip sonrası davacının toplamda 46.492,12 TL ödeme yaptığı anlaşılmaktadır. Kooperatif üyeliğinin devrinde, satıcının üye olması ve üyeliğinin alıcı tarafından ayrıca devir alınması gerekmektedir. Üyelik ayrıca devredilmedikçe satıcının üyeliği kooperatif nezdinde devam eder.
 
 Satıcının üye olması, alıcının bu üyeliği ayrıca devir alması, devir alanın kooperatif üyelik koşullarını taşıması halinde kooperatifin bu kişiyi 1163 sayılı Kooperatifler Kanunu'nun 14/3. ve anasözleşmenin 17/2. maddesi uyarınca ortaklığa kabul etmesi zorunludur. Devrin gerçekleşmesi halinde, devir alan davalı kooperatif anasözleşmesinin 17/3. maddesindeki “devir halinde eski ortağın kooperatife karşı tüm hak ve yükümlülükleri yeni ortağa geçer” hükmü uyarınca, devredenin borçlarından sorumlu olur. Buna göre, kooperatif eski ortağ olan davacının, devir tarihinden önce kooperatifin bankaya olan borcu nedeniyle bankaya yaptığı ödemeyi devrettiği davalıdan isteme hakkı bulunmaktadır. Bu itibarla, ilk derece mahkemesince verilen kararda mahkemenin vakıa ve hukuki değerlendirmesi bakımından usul ve esas yönünden yasaya aykırı bir durum bulunmamasına göre, davalının istinaf başvurusunun HMK 353/1-b-1 maddesi uyarınca reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 45. HD 2020/351 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/623574600)
 
 Dava, kooperatif üyeliğinin tespiti istemine ilişkindir.
 
@@ -95,6 +105,8 @@ bir hüküm kurulması gerekeceğinden , bozma ilamı vekalet ücreti ve yargıl
 
 ## İstanbul BAM 17. HD 2019/1052 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510567800)
+
 Uyuşmazlık, noterden kooperatif hisse devrini alan kişinin, kooperatif üyeliğininin kabülüne kooperatifin hangi organın karar vermesi gerektiği, başkan ve yönetim kurulu üyeleri ile ceza davaları olan kişinin bu durumunun üyeliğe engel olup olmayacağıdır.27.05.2017 tarihli bilirkişi heyet raporunda, Kooperatifler Kanunun 14. maddesine göre ortaklığın devredilebileceği, yönetim kurulunun ortaklığı devralan kişinin ortaklık niteliklerini taşıması halinde bu kişiyi ortaklığa kabul edeceği, ana sözleşmenin 11/2 ve 3. maddelerine göre de, ortaklığa kabülün yönetim kurulu kararı ile gerçekleşeceği, yönetim kurulunun ortaklar ile ortak olmak için başvuranların 10 uncu maddede gösterilen şartları taşıyıp taşımadığını araştırmak zorunda olduğu, Anasözleşmenin 10. maddesine göre, kooperatife ortak olabilmek için:1-Türkiye Cumhuriyeti vatandaşı olmak,2-Medeni hakları kullanma ehliyetine sahip gerçek kişi veya 1163 sayılı Kooperatifler Kanunun 9. maddesinde sayılan tüzel kişilerden olmak,3-Taşıyıcılığı bilfiil meslek edinmiş esnaf olmak,4-Taşıma komisyonculuğu yapmamak,5- Kooperatifin amacına uygun motorlu aracı bulunmak,6-Aynı amaçlı başka bir motorlu taşıyıcılar kooperatifine ortak
 olmamak,Nitelik ve şartların varlığının gerekli olduğu, Kooperatif Kanunun 14.maddesi gereğince, yönetim kurulunun, ortaklığı devralan kişinin ortaklık niteliklerini taşıması halinde bu kişiyi kooperatife kabul etmesi gerektiği, davalı kooperatife ortak olmak için varlığı gereken nitelik ve şartların, kooperatif anasözleşmesinin 10. maddesinde sayıldığını, davacının bu nitelikleri taşıması halinde yönetim kurulunun onun üyelik başvurusunu reddedemeyeceğini veya genel kurul kararına bırakamayacağı belirtilmiştir.Mahkemece, bilirkişi raporuna göre davanın kabulüne karar verilmiştir.1163 sayılı Kooperatifler Kanunun 14/3. fıkrasında, ortaklığın devredilebileceği, yönetim kurulunun, ortaklığı devralan kişinin ortaklık niteliklerini taşıması halinde, bu kişiyi ortaklığa kabul edeceği düzenlenmiştir. Yasal düzenleme emredici niteliktedir.
 
@@ -106,6 +118,8 @@ Yukarıda ifade edildiği üzere, 1163 sayılı yasanın 14/3. maddedeki koşull
 
 ## İstanbul BAM 17. HD 2019/38 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/465281000)
+
 Davalı vekili cevap dilekçesinde; müvekkilinin iş yerini kocasından devraldığını, kooperatif kayıtlarına dayandıklarını, dava konusu 1. blok 18 nolu işyeri ile ilgili olarak davacının hesap tetkik komisyonunun raporuna dayandığını, raporda, işyeri ile ilgili yönetim kurulu karar defterinin 357.
 
 …
@@ -113,6 +127,8 @@ Davalı vekili cevap dilekçesinde; müvekkilinin iş yerini kocasından devrald
 Bilindiği üzere, Kooperatifler Kanununa göre, kooperatif ortaklığı ancak, ortağın ortaklıktan çıkartılması, yasada öngörülen sürelere uyularak yazılı bildirim yapılmak suretiyle ortaklıktan istifa edilmesi veya kanunun 14.maddesi uyarınca ortaklığın devrinin yönetim kurulunca kabul edilmesi halinde sona ermektedir. Davacı kooperatifin ana sözleşmesinin 11.maddesinde, ortaklığa kabul şartları düzenlenmiş olup, bu düzenlemeye göre; kooperatife ortak olmak isteyenlerin yazılı olarak yönetim kuruluna başvurmaları zorunludur. Ortaklığa kabul yönetim kurulunun kararı ile gerçekleşir. Yönetim kurulu ortaklar ile ortak olmak için başvuranların 10.maddede gösterilen şartları taşıyıp taşımadığını araştırmak zorundadır.
 
 ## İstanbul BAM 17. HD 2018/786 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402601300)
 
 Davalı vekili cevabında; kooperatife ait tüm borçlarını ödediğini, davacının talebinin yerinde olmadığını savunarak davanın reddini ve tazminata mahkumiyetini istemiştir,.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2020/540 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/578551400)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 08/05/2018 tarih ve 2017/529 Esas - 2018/412 Karar sayılı kararında; "Somut olayda hukuki ihtilaf davacının " takibe konu ettiği " alacaktan davalı yanın sorumlu olup olmadığı noktasındadır. Davacı ile dava dışı kredi borçlusu ...A.Ş. arasında 2 ayrı genel kredi sözleşmesi imzalandığı tarafların sunduğu sözleşmelerden anlaşılmaktadır.
 
 …
@@ -37,6 +39,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvuruların
 
 ## İstanbul BAM 12. HD 2020/515 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579038000)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece davalı banka ile dava dışı ....İnş...ltd.
 
 …
@@ -50,11 +54,15 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 44. HD 2020/453 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620712400)
+
 Davalı kefillerin kefalet limitlerinin asıl borç miktarını ve ferilerini karşıladığı, bu sebeple ödenmeyen nakdi alacak yönünden sorumluluklarının bulunduğu, çek depo bedeli yönünden kefiller hakkında açık bir sorumluluk hükmü bulunmadığından bu kısma ilişkin talebin reddi gerektiği ancak bu durumun da davalı vekili tarafından istinaf konusu yapılmadığı anlaşılmıştır.Davacının açıklanan gerekçelerle istinaf isteminin kabulüne, Dairemizce, 6100 Sayılı HMK'nın 353/1-b-2. maddesine göre, yargılamada eksiklik bulunmamakla beraber, kanunun olaya uygulanmasında hata edilip de yeniden yargılama yapılmasına ihtiyaç duyulmadığından mahkemenin gerekçesi yönünden de hata edildiğinden "gerekçe düzeltilerek ve değiştirilerek yeniden esas hakkında" duruşma yapılmadan istinaf edenin sıfatı ve istinaf sebepleri doğrultusunda istinaf sebebi yapılmayan hususlar da aynen korunarak karar verilmesi gerekmiştir.
 
 HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;1-Davacı vekilinin istinaf isteminin KABULÜNE,2- 6100 Sayılı HMK.'nın 353/1-b-2 maddesi gereğince İstanbul 12. Asliye Ticaret Mahkemesi'nin 23/05/2017 gün ve 2014/1024 Esas, 2017/425 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2019/1893 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/558916000)
 
 Hesap kat ihtarının asıl borçluya tebliği veya sözleşmede öngörülen adresine tebliğe çıkarılması ile asıl borçlu temerrüde düşmüş olsa bile, kefil usulüne uygun olarak temerrüde düşürülmedikçe temerrüt faizinden sorumlu tutulamaz. Her ne kadar kefalet sözleşmesinin 2.3 maddesinde "Kefillerin sözleşmede yazılı adresleri ikametgah olarak seçtiği, adres değişikliklerini noter kanalı ile derhal ihbar etmeyi, aksi takdirde işbu sözleşmede yazılı adrese yapılan veya güvenli elektronik imza kullanılarak kayıtlı elektronik posta sistemi ile yapılacak her türlü tebligatın geçerli olacağı ve şahıslarına yapılmış sayılacağı" belirtilmiş ise de davalıya çıkartılan kat ihtarı sözleşmede yazılı adresten farklı bir adrese çıkarılmıştır. Bu nedenle davalı müteselsil kefilin usulüne uygun olarak temerrüde düşürüldüğünden bahsedilemeyeceğinden, davacının davalıdan temerrüt fazi talep edebilmesine olanak bulunmamaktadır.
 Bu nedenle davacının bu yöne ilişkin istinaf sebebi yerinde değilidir.Gayrınakdi kredi borcundan (çek yasal sorumluluk bedelleri) davalı müteselsil kefilin sorumlu olabilmesi için Yargıtay kararlarında da belirtildiği üzere (Yargıtay 19 HD 2017/2399 E., 2019/746 K.), taraflar arasında düzenlenen kefalet sözleşmesinde bu hususta açık bir hüküm bulunması gerekir. Dosyaya sunulan kefalet sözleşmesinde davalı kefilin gayrınakdi kredi borcundan sorumlu olacağına ilişkin açık bir düzenlemeye yer verilmemiştir. Bu nedenle bu yöne ilişkin istinaf sebebi de yerinde değildir.Davacı, takipte talep edilen asıl borç miktarı içerisinde, kat ihtarından sonra ancak takipten önce ibrazı nedeniyle yasal sorumluluk bedelinin banka tarafından ödendiği 3 adet çek nedeniyle gayrınakti riskin nakde dönüştüğünü, takipte yasal sorumluluk bedelleri ödenen bu 3 adet çekten dolayı oluşan nakdi alacağında talep edildiğini buna ilişkin talebin reddine karar verilmesinin usul ve yasaya aykırı olduğunu belirtmiş ise de, takipte bu yönde bir açıklık bulunmamaktadır.
@@ -65,6 +73,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 
 
 ## İstanbul BAM 36. HD 2019/487 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/488334000)
+
 Taraflar arasındaki sözleşmede, kiralayanın belirli marka ve mağazaların açılacağına ilişkin her hangi bir taahhütte bulunmadığı, AVM'nin açılışında gecikme olsa da bu gecikmeye rağmen yaklaşık iki yıl kiracı olarak kalıp iki yıl sonunda AVM'nin açılışındaki gecikmenin artık akdin feshi olarak ileri sürülemeyeceği, feshin haklılığına ilişkin ileri sürülen olguların varlığı davalı tarafından kanıtlanamadığı gibi sözleşmenin 12-27. maddesi gereğince ileri sürülen bu hususlar kiracının akdi feshetmesi için haklı neden de oluşturamaz. Bu durumda yukarıda açıklandığı üzere davalı kiracının erken fesihten kaynaklanan sorumluluğu gündeme gelecektir. Kiraya verenin erken feshe bağlı kaybının sözleşmenin 12.24. Maddesinde taşınmazın ilk 2 yıl içerisinde tahliye edilmesi halinde maktuen tayin edilen 500.000 Euro, müteakip dönemlerde tahliye edilmesi halinde ise bir yıllık kira bedeli kadar cezai şarttan ibaret olduğu kabul edilmiştir. Taraflar arasındaki kira sözleşmesinin 28.
 Maddesine göre sözleşmenin 24/09/2007 tarihinde yürürlüğe girdiği ve davalı kiracı şirketin 21/05/2009 tarihinde taşınmazı tahliye ettiği dolayısıyla taşınmazın ilk iki yıllık süre içerisinde tahliye edildiği anlaşılmıştır. Bu durumda davacı kiralayanın erken feshe bağlı kaybının sözleşmede maktuen tayin edilen 500.000 Euro cezai şarttan ibaret olduğu kabul edilmelidir. Davacının bunun yanında ayrıca makul süreye ilişkin kira tazminatı veya muaccel hale gelen kira bedeli adı altında bir bedel talep etmesi mümkün değildir. ( Dava konusu kiralananında bulunduğu aynı AVM deki başka bir kiracı ile ilgili olarak açılan bir dava sonucu verilen karara ilişkin Yargıtay 6. Hukuk Dairesinin 28/05/2013 tarih 2013/5848 esas 2013/9319 Karar sayılı ilamı) Taraflarca imzalanan kira sözleşmesinin 12.24 maddesinde kiracının sözleşme süre sona ermeden ilk 2 yıl içinde mecuru tahliye ederse sözleşme sonuna kadar işleyecek kira bedelleri ile birlikte 500.000 € cezai şart ödeyeceği belirlenmiş olup, tarafların serbest iradeleri ile kararlaştırılan bu şart geçerli olup tarafları bağlar.
 
@@ -72,6 +82,8 @@ Birleşen dosyada davacı kiralayan icra takip talebinde 50.000 Euro cezai şart
 Cezai şart alacağı likit bir alacak olmadığından birleşen dava yönünden davacı lehine icra inkar tazminatına hükmedilmesi mümkün değildir. Yine birleşen dava yönünden davalılar kötü niyet tazminatı talebinde bulunmuş iseler de; İİK'nın 67/2.maddesine göre alacaklı aleyhine icra inkar tazminatına hükmedebilmek için alacaklının takibinde haksız ve kötü niyetli olduğunun ispatı gerekmekte olup, birleşen dava yönünden alacaklının kötüniyetli olduğu ispat edilemediğinden davalılar lehine kötüniyet tazminatına hükmedilmesi mümkün de değildir. İlk derece mahkemesince tarafların davanın esası ile ilgili olarak gösterdikleri delillerin toplandığı, yargılamada eksiklik bulunmamakla beraber delillerin değerlendirilmesinde hata yapıldığı, bunun düzeltilmesi için yeniden yargılama yapılmasına gerek olmadığı kanaatine varıldığından, asıl davada davacı birleşen davada ise davacı olan .. San. ve Tic.
 
 ## İstanbul BAM 12. HD 2019/486 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/494693100)
 
 Anılan hüküm uyarınca kefil, asıl borç ile borçlunun kusur veya temerrüdünün yasal sonuçlarından, kefalet belgesinde belirtilen azami miktara kadar sorumlu olacaktır. Bu açık düzenlemeye göre kefil, kefalet sözleşmesinde gösterilen miktardan daha fazlasıyla sorumlu olmayacaktır. Kefil, kendi temerrüdünden dolayı ortaya çıkan temerrüt faizinden ise herhangi bir sınırlamaya bağlı kalmadan sorumludur. Asıl borçlunun kusur veya temerrüdünün yasal sonuçları, onun borcunu hiç veya gereği gibi ifa etmemesi ya da gecikerek ifası nedeniyle oluşan zararlardır. Asıl borcun para borcu olması durumunda, bu miktarda para ile temerrüt faizi kefilin sorumluluğunun kapsamına dahil olacaktır. Ne var ki, 6102 sayılı TTK’nun 7/1 maddesi uyarınca ticari bir borca kefalet söz konusuysa, kefile taahhüt veya ödemenin yapılmadığı veya yerine getirilmediği ihbar edilmeden temerrüt faizi yürütülemez. Somut olayda, asıl borçlunun sözleşme gereği edimlerini yerine getirmediğinin tespiti üzerine hesap kat edilerek düzenlenen ihtarnamenin asıl borçluya 27.02.2015 tarihinde tebliğ edildiği, davalı kefile ise tebliğ edilemediği görülmüştür.
 Bu durumda kefalet belgesinde belirtilen azami miktar içinde kalsa da davalı kefilin asıl borçlunun temerrüt tarihinden icra takip tarihine kadar işlemiş temerrüt faizi borcundan sorumlu tutulamayacağının, ancak icra takip tarihine kadar işlemiş akdi faiz tutarından sorumlu olduğunun kabulü gerekir. Kredi sözleşmesinden kaynaklı borcun ödenmemesi üzerine davacı banka tarafından borçlulara gönderilen hesap kat ihtarı davalıya tebliğ edilememiştir. İİK'nun 68/b maddesi “Borçlu cari hesap veya kısa, orta ve uzun vadeli kredi şeklinde işleyen kredilerde krediyi kullandıran taraf, krediyi kullanan tarafın kredi sözleşmesinde belirttiği adresine, borçlu cari hesap sözleşmesinde belirtilen dönemleri veya kısa, orta, uzun vadeli kredi sözleşmelerinde yazılı faiz tahakkuk dönemlerini takip eden onbeş gün içinde bir hesap özetini noter aracılığı ile göndermek zorundadır.

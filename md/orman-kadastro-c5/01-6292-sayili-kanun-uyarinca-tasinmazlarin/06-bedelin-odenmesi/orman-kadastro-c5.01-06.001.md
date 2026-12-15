@@ -24,6 +24,8 @@ Kurallarla idareye -6292 sayılı Kanun kapsamında satılmaması gereken taşı
 
 ## Danıştay 9. D. 2023/3771 E., 2023/6295 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1081700600)
+
 İlk Derece Mahkemesi kararının özeti: ... Vergi Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; davacının muhasebeciliğini üstlendiği ...
 
 …
@@ -35,6 +37,8 @@ Dava konusu ödeme emirlerinin içeriğinde yer alan alacaklara ilişkin, davac�
 ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2018/6888 E., 2021/247 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661450700)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararında; 6292 sayılı Kanun kapsamında bedelsiz iade talebiyle süresi içerisinde yapılmayan başvurunun reddine yönelik işlemde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -65,11 +69,15 @@ Davacı vekili ve davalı Hazine vekilinin temyiz itirazları yerinde görüldü
 
 ## Yargıtay 8. HD 2026/726 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209398200)
+
 Taraflar arasındaki 6292 sayılı Orman Köylülerinin Kalkınmalarının Desteklenmesi ve Hazine Adına Orman Sınırları Dışına Çıkarılan Yerlerin Değerlendirilmesi ile Hazineye ait Tarım Arazilerinin Satışı Hakkında Kanun (6292 sayılı Kanun) uyarınca taşınmazın bedelsiz iade edilmesi, mümkün olmaması halinde ise tazminat ödenmesi talebine ilişkin davadan dolayı yapılan yargılama sonunda İlk Derece Mahkemesince bedelsiz iade istemine ilişkin davanın reddine, tazminat talebi yönünden davanın kabulüne karar verilmiştir.
 
 Kararın davacılar vekili, davalılar Hazine vekili, ... vekili ve fer'i müdahiller vekili tarafından temyiz edilmesi üzerine, Dairemizin 03.07.2025 tarihli ve 2023/6328 Esas, 2025/5223 Karar sayılı ilamı ile İlk Derece Mahkemesi kararının bozulmasına karar verilmiştir.
 
 ## Yargıtay 8. HD 2025/2525 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141630400)
 
 Taraflar arasındaki 6292 sayılı Orman Köylülerinin Kalkınmalarının Desteklenmesi ve Hazine Adına Orman Sınırları Dışına Çıkarılan Yerlerin Değerlendirilmesi ile Hazineye ait Tarım Arazilerinin Satışı Hakkında Kanun (6292 sayılı Kanun) uyarınca satışı yapılan taşınmazın tapuya kaydının iptali, olmadığı takdirde tazminat ödenmesi istemli davada dolayı yapılan yargılama sonunda İlk Derece Mahkemesince, davanın reddine karar verilmiştir.
 
@@ -79,6 +87,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2025/1488 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141394000)
+
 Taraflar arasındaki kullanım kadastrosu kesinleşerek tapuya tescil edilen ve 6292 sayılı Kanun uyarınca satışı yapılan taşınmazın tapu kaydının iptali, olmadığı takdirde tazminat ödenmesi istemine ilişkin davadan dolayı yargılama sonunda İlk Derece Mahkemesince, davanın reddine karar verilmiştir.
 
 …
@@ -87,6 +97,8 @@ Davacılar vekilinin temyiz itirazlarının kabulü ile temyiz olunan Bölge Adl
 
 ## Yargıtay 8. HD 2024/7214 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110773600)
+
 Taraflar arasındaki 6292 sayılı Kanun'dan kaynaklanan tapu iptali ve tescil, olmadığı takdirde sebepsiz zenginleşme nedeniyle tazminat ödenmesi istemli davadan dolayı yapılan yargılama sonunda İlk Derece Mahkemesince, davanın reddine karar verilmiştir.
 
 …
@@ -94,6 +106,8 @@ Taraflar arasındaki 6292 sayılı Kanun'dan kaynaklanan tapu iptali ve tescil, 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2024/4632 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1077519400)
 
 Davacı ... ve arkadaşları dava dilekçesinde; Samsun ili Çarşamba ilçesi ... Mahallesi çalışma alanında bulunan 124 ada 364 parsel sayılı taşınmazın müşterek muristen intikal ettiği ve tüm mirasçıların hak sahibi olduğu iddiasına dayanarak tereke adına şerh verilmesini talep etmiştir.
 
@@ -113,9 +127,13 @@ yerlerine götürülmek zorunda kalınan kamu yatırımlarının yapılmasının
 
 ## Yargıtay 3. HD 2023/270 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885407000)
+
 2797 sayılı Yargıtay Kanunu’nun (2797 sayılı Kanun) 40 ıncı ve Yargıtay İç Yönetmeliği’nin 18 inci maddeleri uyarınca yapılan ön incelemede; dava konusu uyuşmazlığın niteliği ve temyizin kapsamının, 6292 sayılı Orman Köylülerinin Kalkınmalarının Desteklenmesi ve Hazine Adına Orman Sınırları Dışına Çıkarılan Yerlerin Değerlendirilmesi ile Hazineye Ait Tarım Arazilerinin Satışı Hakkında Kanun kapsamında düzenlenen muvafakatname bedelinin ödenmemesi nedeniyle iptali istemine ilişkin olduğu anlaşılmıştır.
 
 ## Yargıtay 7. HD 2022/6460 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858261200)
 
 Davacı vekili, davacı ile davalının kardeş olduğunu, dava konusu 929 parsel sayılı taşınmazın öncesinde 2/B vasfında olduğunu, taşınmazın zilyetliğini 1993 yılında birlikte satın alarak üzerine birlikte bina yaptıklarını, binanın alt katının davalı üst katının ise davacı tarafından o tarihten bu yana kullanıldığını, 2/B Yasasından faydalanmak için ilgili idareye birlikte başvurduklarını ve 2.000,00 TL peşinatı birlikte ödediklerini, kalan satış bedeli için davalının 2013 yılında kredi kullandığını ve davacının bu krediye kefil olduğunu, 6292 sayılı Yasa uyarınca satın alınan 1/2 hissenin davacı ve davalı arasındaki anlaşma uyarınca 29.04.2014 tarihinde davalı adına tescil edildiğini, davalının ise dava dışı yüklenici ile kat karşılığı inşaat sözleşmesi düzenleyerek 1/4 hisseyi yükleniciye devrettiğini, çekilen kredinin yüklenici tarafından ödendiğini, davacının taşınmazın bedelini ödemesine fırsat verilmediğini, esasında müvekkilinin hissesinin de yükleniciye devredilmiş olması nedeniyle, davacının da satış bedelini ödediğinin kabul edilmesi gerektiğini belirterek, dava konusu taşınmazda davalı adına kayıtlı hissenin yarısının davacı adına tesciline karar verilmesini ve yükleniciye
 devredilen hisse için şimdilik 1.000,00 TL maddi tazminatın; tescil talebi yerinde görülmediği takdirde gerek devredilen hisse için ve gerekse tüm taşınmaz için, fazlaya ilişkin haklar saklı kalmak kaydıyla şimdilik 1.000,00 TL maddi tazminatın yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
@@ -134,6 +152,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 16. HD 2021/5204 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685103300)
+
 Kadastro Mahkemesinde taşınmaz hakkında dava devam ederken tutanak aslının kesinleşmesi nedeniyle oluşan tapu kaydının yolsuz olduğunun kabulü gerekir. Diğer yandan taşınmazın her ne kadar 6292 sayılı yasa uyarınca davalı ...
 Belediyesine satışı nedeniyle Belediye adına tapu kaydı oluşmuş ise de, bu devrin 6292 sayılı yasanın 8. maddesi uyarınca devredildiği, anılan maddenin 2. bendinde, “... hak sahipleri ve mevcut hakları da belirtilmek suretiyle...” devrin yapılacağının düzenlendiği, 7. bendinde ise “Devralan idareler devraldıkları taşınmazları; hak sahiplerinin talebi üzerine fiili durumuna uygun olarak ifraz edilmek suretiyle müstakil parsel veya paylı olarak, üzerinde çok katlı bina bulunan taşınmazlarda ise kat mülkiyeti tesisi suretiyle, bunun mümkün olmaması hâlinde paylı olarak hak sahipleri ile bunların kanuni veya bu Kanunun yayımı tarihinden önce yapılmış olan akdî haleflerine tabi oldukları mevzuatına göre bu Kanunda belirtilen satış ve ödeme koşullarını da dikkate alarak rayiç bedel üzerinden doğrudan satabileceği gibi; hak sahipleri taşınmazı doğrudan satın almış olsaydı Hazineye ödeyeceği bedeli devralan idarelere ödemeyi kabul etmesi hâlinde, taşınmaz kendisine ait kabul edilerek hakları karşılanmak kaydıyla devir alan idarelerin kendi projelerinde ve mevzuatlarına göre değerlendirebileceği, üzerinde yapı ve eklentileri bulunan proje alanında kalan taşınmazların üzerindeki yapılar
 için; o yıla ait Çevre ve Şehircilik Bakanlığı yapı birim fiyatlarından eksik imalat bedeli ve yıpranma payı düşüldükten sonra kalan bedelin ödeneceği ya da bu bedelin, devralan idareler tarafından gerçekleştirilen projeler kapsamında hak sahiplerine verilecek taşınmazların bedelinden mahsup edileceği, bu durumda hak sahipleri, bu hakların dışında taşınmazların doğrudan satış hakkından yararlanamayacakları” hükmünün getirildiği anlaşılmaktadır.
@@ -144,14 +164,20 @@ Hal böyle olunca; dosya içeriğine, mahkemece hükmüne uyulan bozma kararınd
 
 ## Yargıtay 16. HD 2021/5174 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685785300)
+
 Çekişmeli taşınmazın 6831 sayılı Kanunun 3302 sayılı Kanunla değişik 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkartılan yerlerden ve halen davalı adına tapu sicilinde kayıtlı olduğu, tapu ve kadastro veya imar mevzuatına göre ilgilileri adına oluşturulduğu anlaşıldığına göre, 6292 sayılı Kanunun 7/1-a maddesi uyarınca dava konusu taşınmazın tapu kayıtları bedel alınmaksızın geçerli kabul edileceği ve tapu kütüklerindeki 2/A veya 2/B belirtmeleri terkin edilerek tescillerinin aynen devam edeceği, aynı gerekçeyle bu nitelikteki taşınmazlar hakkında dava açılmayacağı, açılan davalardan vazgeçileceğine ilişkin âmir yasa hükmünün re'sen gözetilmesi gerektiği, davadan vazgeçilmesi için tapu kayıt maliklerine idareye başvuruya ilişkin veya başkaca her hangi bir yükümlülük getirilmediği, açılan davalardan vazgeçilmesinin kanunun emredici hükmü gereği olduğu, buradaki vazgeçmenin H.M.K.'nın 307. maddesinde düzenlenen;
 “davacının, talep sonucundan kısmen veya tamamen vazgeçmesi” olarak tanımlanan "davadan feragat" niteliğindeki bir vazgeçme olmadığı, kanundan kaynaklanan ve davalının rıza ve muvafakatının da aranmadığı kendine özgü (davanın geri alınması niteliğinde) bir vazgeçme olduğu gözetilerek, "davacı Hazinenin 6292 sayılı Kanun uyarınca davasından vazgeçmiş sayılmasına" karar verilmesi gerekirken, yazılı gerekçelerle davanın kabulüne karar verilmesi isabetsiz olup,temyiz itirazları açıklanan nedenle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz edene iadesine, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 10.06.2021 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 16. HD 2021/2618 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687179700)
+
 Ancak dosya arasına alınan tapu kayıtlarından 1664 ada 1 parselden ifrazen oluşan çekişmeli 2692 ada 1 parsel sayılı taşınmaz da dahil tüm taşınmazların tevhit edilerek 1664 ada 1 parselin tekrar oluşturulduğu ve davacının hissesinin karar tarihinden sonra 22.07.2016 tarihinde 6292 sayılı Kanunun 7/1-a maddesi gereğince iade edilerek adına tapuya tescil edildiği anlaşılmakla, oluşan bu yeni durum karşısında davacının istemi hakkında 6292 sayılı Kanuna göre değerlendirme yapılarak sonucuna göre bir karar verilmesi gerektiğinden, sair yönler incelenmeksizin temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz edenlere iadesine, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 24.03.2021 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 20. HD 2014/4641 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107421700)
 
 Mahkemece; Aydıncık B.. B.. yönünden davanın reddine, davacı kooperatifin tescil talebinin reddine, tazminat isteminin kabulü ile davacı kooperatifin uğramış olduğu zarar ve arsa bedelinden oluşan toplam 1.712.399,16.-TL' tazminatın, dava tarihi olan 10/07/2008 tarihinden itibaren işleyecek kanunî faizi ile birlikte davalı M..
 
@@ -163,6 +189,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davalı Hazine vekilinin temyiz itiraz
 
 ## Yargıtay 20. HD 2012/12066 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/624679200)
+
 Davacı gerçek kişi, 05.03.2010 günlü dilekçesiyle ... Köyü, 461 sayılı parselin kesinleşmiş 6831 sayılı Yasanın 2/B madde uygulamasıyla Hazine adına orman sınırları dışına çıkarılan yerlerden olduğu, hak sahipleri tesbit komisyonu tarafından bu taşınmazda payları dahilinde hak sahibi olarak belirlendiği, parselin kendi paylarına düşen bölümünün rayiç bedelini ödeyip, tapuyu almaya hak kazandığı halde, tapuda devir işleminin yapılmadığı iddiası ile, çekişmeli parselin davalı Hazine adına olan tapu kaydının iptali ve adına tapuya tescili istemiyle dava açmıştır.
 
 …
@@ -170,6 +198,8 @@ Davacı gerçek kişi, 05.03.2010 günlü dilekçesiyle ... Köyü, 461 sayılı
 2011/30 K. sayılı kararının yukarda açıklanan 6292 sayılı Yasa nedeniyle BOZULMASINA, peşin alınan harcın istek halinde iadesine 05/11/2012 günü oy birliği ile karar verildi.
 
 ## Yargıtay 20. HD 2012/11547 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620829000)
 
 Davacı Hazine vekili, ... köyü (eski 35 parsel) yeni 763 sayılı parselin tapuda davalılar adına kayıtlı olduğunu, taşınmazın kesinleşmiş orman kadastrosu sınırları içinde iken, 1975 yılında 6831 sayılı Yasanın 1744 sayılı Yasa ile değişik 2. madde uygulaması sonucu Hazine adına orman sınırları dışına çıkartıldığını ve işlemin kesinleştiğini ileri sürerek davalılar adına olan tapu kaydının iptali ile Hazine adına tescilini istemiştir. Mahkemece, davanın KABULÜNE ve dava konusu ... köyü 763 parselin davalılar adına olan tapu kaydının iptali ile davacı Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm davalılar vekili tarafından temyiz üzerine Hükmüne uyulan Yargıtay 20.
 

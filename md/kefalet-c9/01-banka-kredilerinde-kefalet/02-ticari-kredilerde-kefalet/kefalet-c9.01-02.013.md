@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2025/2064 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186209800)
+
 Mahkemece; ihtiyati haciz talebinin dayanağı olarak, genel kredi sözleşmesi, ... Bank AŞ'ye ait temlik beyanı ve hesap özeti sunulduğu, sunulan belgeler ile ihtiyati haciz şartlarının oluştuğu ...
 
 …
@@ -38,6 +40,8 @@ Esas sayılı dosyasında istenilen alacak ile aynı alacak olup olmadığının
 
 ## İstanbul BAM 14. HD 2025/1900 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188376300)
+
 Bu hükme göre alacaklının, alacağının varlığını ve muaccel olduğunu tam ve kesin olarak ispat etmesi aranmamakta, bu konuda mahkemeye kanaat verecek delilleri göstermesi yeterli kabul edilmektedir. İİK'nın 257. maddesi uyarınca ihtiyati haciz kararı verilebilmesi için alacağın muaccel ve rehinle temin edilmemiş olması gerekmektedir.İİK'nın 265.maddesine göre, ihtiyati haczin dayandığı sebeplere, mahkemenin yetkisine ve teminata karşı itiraz edilebilecektir.İİK'nun 50. maddesinin birinci fıkrasına göre; HMK'nın yetkiye ilişkin hükümleri, para ve teminat alacaklarına dayalı takiplerde kıyas yolu ile uygulanır. Konusu para ve teminat alacaklarına ilişkin davalarda yetki, genel yetki kuralına göre çözümlenir. HMK’nun 6. maddesine göre genel yetkili mahkeme, davalı gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesidir.HMK’nun yetki sözleşmesini düzenleyen 17. maddesinde ise; "Tacirler veya kamu tüzel kişileri, aralarında doğmuş veya doğabilecek bir uyuşmazlık hakkında, bir veya birden fazla mahkemeyi sözleşmeyle yetkili kılabilirler.
 Taraflarca aksi kararlaştırılmadıkça, dava, sadece sözleşmeyle belirlenen bu mahkemelerde açılır" düzenlemesine yer verilmiştir.Görüldüğü üzere, yetki sözleşmesi düzenleyebilecek şahıslar sadece tacirler veya kamu tüzel kişileri olarak belirlenmiştir. Söz konusu düzenleme, yetki sözleşmesi yapılmasında, tarafların tacir veya kamu tüzel kişisi olmasının aranmasıdır. Diğer bir anlatımla, maddedeki tacirden anlatılmak istenen, işin ticari nitelikte olması değil, tarafların kanunlarda tacir olarak tanımlanan kişiler olmasıdır. Ancak TTK'nın "Teselsül karinesi" başlıklı 7. maddesine göre: İki veya daha fazla kişi, içlerinden yalnız biri veya hepsi için ticari niteliği haiz bir iş dolayısıyla, diğer bir kimseye karşı birlikte borç altına girerse, kanunda veya sözleşmede aksi öngörülmemişse müteselsilen sorumlu olurlar. Ticari borçlara kefalet hâlinde, hem asıl borçlu ile kefil, hem de kefiller arasındaki ilişkilerde de birinci fıkra hükmü geçerli olur.
 
@@ -49,6 +53,8 @@ HMK'nın 353/1.b.1 ve İİK'nın 265/son maddeleri uyarınca, ihtiyati hacze iti
 
 ## İstanbul BAM 13. HD 2025/1856 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184214600)
+
 Gayrinakdi kredi alacağının bankaya depo edilmesinin kefilden talep edilebilmesi için genel kredi sözleşmesinde kefilin bu hususta sorumlu olacağına dair bu yönde açık bir düzenleme bulunması gerektiğini ancak sözleşme maddeleri incelendiğinde kefilin sorumluluğuna ilişkin açık bir düzenleme bulunmadığını, bu itibarla henüz bankaya ibraz edilmemiş çek yapraklarına ilişkin olarak toplam 20.800,00-TL tutarındaki yasal bedelin bankaya depo edilmesinin davalı kefil ...'dan talep edilmesinin yasal dayanağı bulunmadığı belirtip itiraz ettiği halde bilirkişi raporunda ve mahkemece verilen hüküm gerekçesinde bu itirazın tartışılıp değerlendirilmediği, davalılar vekilince, bu itirazın istinaf sebebi olarak ileri sürüldüğü görülmüştür.HMK' nın 297/2 maddesine göre mahkemenin tarafların taleplerinin her biri hakkında karar vereceği düzenlenmiş olup, yine 297/1-c. fıkrasına göre gerekçe yazılması zorunlu bulunmaktadır.
 HMK' nın 297. maddesine uygun olarak verilmeyen kararın istinaf aşamasında denetlenmesine imkan bulunmamaktadır.Mahkemece, hükmedilen nakit alacak üzerinden icra inkar tazminatına hükmedilmesi gerekirken , gayrinakdi alacakların depo edilmesi istemiyle açılan itirazın iptali davası sonucunda bedeli ödenmemiş çeklerle ilgili İİK.nun 67.maddesi uyarınca inkar tazminatına hükmedilmesi doğru olmayıp davalılar vekilinin bu yöndeki istinaf sebebi yerinde görülmüştür. (Yargıtay 19. Hukuk Dairesinin 2014/20542 Esas - 2015/17473 Karar sayılı kararı benzer mahiyettedir.) 6100 sayılı HMK'nın 26. maddelerinde belirtildiği üzere hakim, tarafların talep sonuçlarıyla bağlı olup ondan fazlasına veya başka bir şeye karar veremez. Davacı, dava dilekçesinde 1.600- TL Nakit ... Kredi, 25.080-TL Gayrinakit alacak yönünden itirazın iptalinin talep edilip bu miktar üzerinden harç yatırıldığı halde, mahkemece HMK 26.maddesine aykırı biçimde talep aşılarak 1.600,00-TL asıl alacak, 202,21-TL işlemiş faizi, 10,06-TL BSMV olmak üzere toplam: 1.811,27-TL nakdi alacak yönünden takibin devamına karar verilmesi yerinde olmayıp bu durum HMK.
 355 Madde uyarınca kamu düzenine aykırılık oluşturduğundan resen gözetilmiştir.Karar tarihinden sonra temlik alacaklısı olarak ... ...
@@ -58,6 +64,8 @@ HMK' nın 297. maddesine uygun olarak verilmeyen kararın istinaf aşamasında d
 Davalıların istinaf başvurularının KABULÜ ile; İstanbul 13. Asliye Ticaret Mahkemesi'nin 21/12/2022 Tarih ve 2021/727 Esas - 2022/928 Karar sayılı kararının HMK'nın 355,297, 353/1-a6 maddeleri uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2025/1814 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184209200)
 
 Davalı vekili cevap dilekçesinde özetle; davaya konu takipte borçlu olarak Beşyıldız Pazarlamanın göründüğünü, ancak dosyaya sunulan sözleşmeleri ... Et ve Et Mamullerinin imzaladığını, hatta bazılarında ...
 
@@ -75,6 +83,8 @@ Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gere
 
 ## İstanbul BAM 43. HD 2025/1801 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187918100)
+
 İlk derece mahkemesince davanın kısmen kabulüne karar verilmiş olup, karara karşı davacı yukarıdaki gerekçeler ile istinaf yasa yoluna başvurulmuştur.İstinafa gelen uyuşmazlık temelde, davalının temerrüde düşüp düşmediği, bilirkişi raporunda hesaplamaların eksik yapılıp yapılmadığı noktalarındadır.Davacı alacaklı tarafından davalılar hakkında, İstanbul 14. İcra Müdürlüğü'nün ...
 Esas sayılı takip dosyası ile " 910,00 TL ihtiyati haciz vekalet ücreti, 76687,22 TL asıl alacak Tarih 04.01.2021 genel kredi sözleşmesi-şirket kredi kartı/Kobikartı üyelik ve Kredi Sözleşmesi Gereği 1.026,66 TL BSMV tutarı " nedeniyle 910,00 TL ihtiyati haciz vekalet ücreti alacağı, 0,90 TL yasal işlemiş faiz, 76.687,22 TL asıl alacak , 29.533,25 TL % 17,55 yıllık işlemiş faiz, 1.026,66 TL Bsmv toplam 99.158,03 TL alacağın tahsili istemiyle 05.01.2021 tarihimde ilamsız takip başlatılmış, davalı borçluların itirazı üzerine takibin durduğu ve süresinde itirazın iptaline ilişkin iş bu davanın açıldığı görülmüştür.Davacı tarafça, 2004 sayılı İcra ve İflas Kanunu(İİK)'nun 67. maddesi uyarınca itirazın iptaline karar verilmesi istemiyle eldeki dava açılmıştır.Davacı banka ile davalı ...arasında 09.03.2017 tarihli 400.00,00 TL limitli genel kredi sözleşmesi imzalanmış olup, davalı ...'in 09.03.2017 tarihli genel kredi sözleşmesini aynı limitle kefil sıfatıyla imzalamış, bu genel kredi sözleşmesi kapsamında davalı ...03.04.2017 tarihli 240.000,00 TL tutarlı taksitli ticari kredi kullanmış, borcun ödenmemesi nedeniyle, davacı banka tarafından, Ankara 18.
 Noterliği 01.11.2018 tarihli ihtarname ile hesap kat edilerek davalılara borcun 3 gün sonra ödenmesi ihtar edilmiş, sonrasında 18.12.2019 tarihinde 100.812,64 TL olarak yapılandırılmış, 16.06.2020 tarihinde 88.211,06 TL olarak yeniden yapılandırılarak, 21.12.2020 tarihinde hesabın bozulduğu anlaşılmıştır.Dava konusu genel kredi sözleşmesinin 4/c bendinde; müşterinin temerrüde düşmesi halinde temerrüt faizi uygulanacağının, temerrüt faizinin akdi faiz oranına azami %100'ü oranında ilave yapılmak suretiyle tespit edileceğinin, ancak cari faiz oranı akdi faiz oranından fazla ise cari faiz oranına azami %100'ü ilave edilmek suretiyle temerrüt faizinin tespit edileceği, kredi sözleşmesinin 4/d bendinde ise; Bankanın, kullandırılacak kredinin türüne göre sabit faiz uygulanmasının kararlaştırılmadığı hallerde uygulanacak faiz oranlarını günün koşullarına göre belirleme hakkına sahip olup cari, gecikme ve temerrüt faiz oranlarında ortaya çıkan artışlar, müşteriye aynen yansıtılalacağı kararlaştırılmıştır.
@@ -87,6 +97,8 @@ Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtile
 Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/1717 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184937300)
 
 …
 
@@ -121,6 +133,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## Adana BAM 9. HD 2025/1617 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159259800)
+
 Davalılar vekili cevap dilekçesinde; kefalet sözleşmesinin yasanın emredici hükümlerine aykırı bir şekilde yapıldığını, genel kredi sözleşmesindeki kefalet sözleşmesinin geçerliliği için kanunda aranan zorunlu koşulların gerçekleşmediğini, davalı alacaklı bankanın takibe ve davaya konu edilen genel kredi sözleşmesi ile tesis edilen kredi borçları ödendiğini ve kefaletin sona erdiğini, davalı müvekkillerin başkaca bir sözleşmede kefaletleri bulunmadığını, keşide ve ciro edilen çeklerden kaynaklanan asıl alacak başlığı altında talep edilen tutarları kabul etmediklerini müvekkillerinin müflis şirket tarafından keşide edilen çeklere karşı sorumlu tutulmasının kabul edilemez olduğundan bahisle davacının davasının haksız ve hukuki dayanaktan yoksun olduğundan davanın reddini, alacağın %20 sinden az olmamak kaydıyla davacının kötüniyet tazminatı ödemesine, yargılama gideri ve vekalet ücretinin karşı tarafa yüklenilmesine karar verilmesini talep etmiştir.
 
 …
@@ -141,6 +155,8 @@ Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gere
 A.Ş emrine keşide edilen 250.000,00TL lik çek nedeni ile davalı kefillerin sorumlu oldukları ileri sürülmüş ise de, kefillerin asıl borçlunun keşide ettiği çekten sorumlu olduğuna ilişkin genel kredi sözleşmesinde herhangi bir hüküm bulunmadığı, davacı tarafından dayanılan sözleşme hükümlerinin kefilin keşide edilen çek bedellerinden sorumlu olduğuna ilişkin olmadığı, mahkemece bu çek yönünden davalıların kefil sıfatıyla sorumlu olmadıklarının kabul edilerek davanın kısmen kabulüne ve alacak likid nitelikte olduğundan icra inkar tazminatına hükmedilmesinin yerinde olduğu taraf vekillerinin bu yönlerdeki istinaf sebeplerinin yerinde olmadığı anlaşılmıştır.
 
 ## İstanbul BAM 45. HD 2025/1589 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188773200)
 
 Mahkemece, hükme esas alınan bilirkişi raporu doğrultusunda davacıların borca batık olmadıkları, konkordatonun tasdiki için konkordato projesinin 302. maddede öngörülen çoğunlukla kabul edilmiş olması şartlarının gerçekleşmediği gerekçesiyle koşulları oluşmayan konkordatonun tasdiki talebinin reddine karar verilmiştir.
 

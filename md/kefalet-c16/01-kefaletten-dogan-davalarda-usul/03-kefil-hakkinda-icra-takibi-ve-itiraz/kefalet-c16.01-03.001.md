@@ -30,6 +30,8 @@ Daha sonra davalı idarece Gümrük Genel Tebliği (TIR İşlemleri)(Seri No:1)'
 
 ## Danıştay 7. D. 1996/1006 E., 1997/2294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17549400)
+
 İstemin Özeti : Yugoslavya Otomobil Klübünün gümrük geçiş karnesi ile yurda girişi yapılan taşıtın yurt dışı edilmediğinden bahisle söz konusu araca isabet eden gümrük vergi ve resimlerinin, kefil kuruluş sıfatıyla davacı kurumdan tahsili amacıyla düzenlenerek tebliğ edilen ödeme emrinin iptali istemiyle açılan davayı; Gümrük Kanununun 12. maddesi ile Gümrük Yönetmeliğinin 1335 ve 1336. maddeleri ve 28.5.1978 tarih, 16299 sayılı Resmi Gazetede yayımlanan 7/14975 sayılı Bakanlar Kurulu Kararı eki "Özel Karayolu Araçlarının Geçici İthaline İlişkin Sözleşme"nin 27. maddesi açıklandıktan sonra, olayda, Yugoslavya Otomobil Klübünün 346634 sayılı gümrüklerden geçiş karnesi ile 14.3.1990 tarihinde yurda girişi yapılan taşıtın süresi içinde yurt dışı edilmediğinin tespiti üzerine, 21.6.1991 gün ve 9445 sayılı idare yazısı ile yukarıda belirtilen sözleşme hükümleri uyarınca taşıtın tekrar ihraç edildiğinin ispatı amacıyla davacı kuruma (20.6.1992 tarihine kadar) 1 yıllık süre verildiği, bu süre içinde, taşıtın yurt dışı edildiği veya herhangi bir gümrüğe teslim edildiğinin belgelenememesinden dolayı, aynı sözleşmenin 27.
 Maddesinin 2. fıkrası gereğince taşıta isabet eden gümrük vergi ve resimlerinin tahsili için takibata geçildiği, takibin durdurulması yolundaki davacı kurum talebinin reddi üzerine de, 13.1.1994 gün ve 4532 sayılı ödeme emrinin tanzim ve tebliğ edildiği, söz konusu ödeme emrinin, takibata geçilen Bosna-Hersek bölgesine ait taşıtlarla ilgili araştırma süresinin 1.9.1994 tarihine kadar uzatıldığına ilişkin 10.9.1993 gün ve 8017 sayılı Başbakanlık Gümrük Müsteşarlığı yazısı uyarınca, ödeme emri içeriği vergi ve resimlerin kesinleşmediği gerekçesiyle .... Vergi Mahkemesinin ...günlü, E:...;
 K:...sayılı kararıyla iptal edildiği, davacı kuruma 1.9.1994 tarihine kadar verilen ek süre sonuna kadar, vergisi uyuşmazlık konusu taşıtın yurt dışı edildiğinin ispat edilememesi üzerine de, kesinleşen amme alacağının tahsili amacıyla davaya konu 16.3.1995 gün ve 1997 sayılı ödeme emrinin tebliğ edildiği hususlarının anlaşıldığı, davacı kurumun, kendisine tanınan yasal süre ile davalı idarece verilen ek araştırma süresi içinde, taşıtın yurt dışı edildiğini veya yurt dışında olduğunu, belgelemek suretiyle ispat edemediğinin açık olması karşısında, yukarıda belirtilen düzenlemelere göre, icrai takibe geçilmesinde ve araca ait gümrük vergi ve resimlerinin tahsili amacıyla ödeme emri tanzim ve tebliğinde yasal isabetsizlik görülmediği, davacı kurum vekilince, taşıtın yurt dışı edildiği ya da yurt dışında bulunduğuna ilişkin belgelerin aracın kayıtlı olduğu Bosna-Hersek'teki fiili durum nedeniyle temin edilemediği ileri sürülmekte ise de, anılan husus dikkate alınarak davalı idarece ek süre tanınmış olmasına rağmen bu süre bitimine kadar harhangi bir belge ibraz edilmediği gibi, ek süre sonuna kadar davalı idareye başvuruda da bulunulmadığı gerekçesiyle reddeden ....
@@ -40,6 +42,8 @@ Vergi Mahkemesinin ...günlü, E:...; K:... sayılı kararının; Bosna-Hersek't
 Açıklanan nedenlerle, temyiz isteminin kabulüne, mahkeme kararının bozulmasına …
 
 ## Yargıtay HGK 2021/1499 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726611100)
 
 Davacı vekili dava dilekçesinde; müvekkilinin oğlu ...'un hâkim ortağı ve müdürü olduğu ... Hay.
 
@@ -56,6 +60,8 @@ Davalı vekili cevap dilekçesinde; bononun teminat bonosu olarak verilmediğini
 Davalı vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2018/943 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/411967400)
 
 Davalı vekili; müvekkiline toplam 4.000-TL ödendiğini, davacının müvekkiline dosya borcunun tamamının tahsil edildiği şeklinde ibare bulunan belgeyi imzalatmak istemesi üzerine, müvekkilinin bu belge altına 4.000-TL yazarak imzaladığını, ancak davacının bu belgeye ekleme yaparak ''14.000-TL'' miktarın tahsil edildiğini yazdığını, oysa dosya borcunun 14.000-TL olmadığını belirterek, davanın reddini savunmuştur.
 
@@ -77,6 +83,8 @@ Hukuk Genel Kurulundaki görüşmeler sırasında, İİK'nın 72/5. maddesinin b
 
 ## Yargıtay 6. HD 2025/240 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131517500)
+
 İlk Derece Mahkemesince, dava konusu alacağa konu sözleşmede asıl borçlu olan dava dışı asıl borçlunun Türk vatandaşı olduğu ve Türkiye’de ikamet ettiği, bu durumda 6098 sayılı Türk Borçlar Kanunu’nun 585. maddesine göre sözleşmede adi kefil olarak imza atan davalı hakkında takip başlatılamayacağı, adi kefalette alacaklı, borçluya başvurmadıkça, kefili takip edemeyeceği gerekçesiyle davanın reddine, asıl alacak miktarının % 20’si oranında icra tazminatının davacıdan alınarak davalıya verilmesine karar verilmiştir.
 
 …
@@ -88,6 +96,8 @@ Hukuk Genel Kurulundaki görüşmeler sırasında, İİK'nın 72/5. maddesinin b
 2\. 4.a bölümünde açıklanan nedenlerle, davacı vekilinin Bölge Adliye Mahkemesi kararına yönelik temyiz itirazının kabulü ile Bölge Adliye Mahkemesi kararının hüküm fıkrasının B numaralı bölümünün 3 numaralı hükmünün çıkarılarak yerine, "Davalının kötüniyet tazminatı talebinin reddine, ibaresinin yazılması suretiyle hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 11. HD 2024/1734 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021563900)
 
 Davacı vekili dava dilekçesinde, müvekkilinin davalı hakkında ... 4. İcra Müdürlüğünün 2017/11260 sayılı dosyasında ilamsız icra takibi başlattığını, aynı icra müdürlüğünün 2017/3056 sayılı dosyasında icra baskısıyla alacaklı vekiline 128.000,00 TL ödeme yapıldığını, davalının takibe itirazının haksız olduğunu ileri sürerek itirazın iptali ile icra inkâr tazminatına karar verilmesini talep etmiştir.
 
@@ -107,6 +117,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 .
 
 ## Yargıtay 12. HD 2023/2226 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/922009900)
+
 Davalı alacaklı vekili cevap dilekçesinde; yargılamaya konu icra dosyasının örnek no 7 genel haciz yoluyla ilamsız takibe dayalı başlatıldığını, bu sebeple itiraz merciinin icra hukuk mahkemesi olmayıp takibin başlatıldığını icra dairesi olduğunu, bu sebeple davanın usulden reddinin gerektiğini, senedin teminat senedi olmadığını, yine dava dilekçesinde belirtilen ipotek senedinde davacının taraf olmadığını, kambiyo senetlerinin temelindeki borç ilişkisinden soyut olup mücerretlik ilkesinin haiz olduğunu belirterek reddini istemiştir.
 
 …
@@ -122,6 +134,8 @@ Somut olayda, şikayetçi borçlu ... hakkında bonoya dayalı olarak ... İcra 
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2021/5789 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696149500)
 
 Davacı vekili, davacı ile dava dışı Kaytes İnşaat ve Sıhhi Tesisat Ticaret ve Sanayi Ltd. Şti. arasında imzalanan genel nakdi ve gayri nakdi kredi sözleşmesini davalıların müşterek ve müteselsil kefil sıfatı ile imzaladıklarını, borcun ödenmemesi üzerine hesabın kat edildiğini, buna rağmen borcun ödenmemesi üzerine davalılar aleyhinde icra müdürlüğünde genel haciz yoluna özgü icra takibinin başlatıldığını, davalıların itirazlarının haksız ve kötü niyetli olduğunu belirterek davalıların borca vaki itirazının iptaline ve takibin devamına karar verilmesini, davalıların asıl alacağın %20' sinden az olmamak üzere icra inkar tazminatına mahkum edilmesini talep etmiştir.
 
@@ -145,6 +159,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 11. HD 2021/1956 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/656134400)
+
 Davacı vekili, davalı banka ile dava dışı Trakya Gübre Pazarlama San. ve Tic. Ltd.
 
 …
@@ -166,6 +182,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin 
 
 ## Yargıtay 13. HD 2019/2956 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510528800)
+
 Davacı banka, davalı ve dava dışı ... ile arasındaki 23.03.2012 tarihli tüketici kredisi sözleşmesindeki borcun, borçlu ve kefiller tarafından ödenmemesi üzerine borçlu ve kefillere 08.11.2013 tarihli muacceliyet ihtarnamesi keşide edildiğini, buna rağmen ... borcunun müteselsil borçlu ve kefilleri tarafından ödenmediğinden temerrüde düştüklerini, borçlu ...'in vefat ettiğini, muacceliyet ihtarnamesinde de anlaşılacağı üzere müteveffa ...'in mirasçıları olan ...-...... ile müşterek borçlu ve müteselsil kefil olan davalı ... hakkında hesap kat ihtarnamesinin tebliğinden sonra borçlu ... mirasçılarının ... 1. Sulh Hukuk Mahkemesi'nin 2013/389 E 2013/569 K sayılı kararı ile mirası reddettiklerinin anlaşılması üzerine müşterek borçlu müteselsil kefil olan davalı ... aleyhine ...
 
 …
@@ -185,6 +203,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz olunan kararın 
 
 ## Yargıtay 8. HD 2019/2664 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/498936900)
+
 Davacı üçüncü kişi vekili; 13.05.2014 ve 26.05.2014 tarihlerinde, müvekkilinin tek vergi kaydı altında "... Cafe" olarak işlettiği merkez ve şube adreslerinde haciz yapılarak mülkiyeti müvekkiline ait malların haczedildiğini, borçlu ... ile müvekkilinin bir dönem diğer takip borçlusu ... Gıda...
 
 …
@@ -202,6 +222,8 @@ Buna göre, haciz adreslerinin bir tanesinin alt katında bulunan depoda üçün
 SONUÇ: Yukarıda açıklanan nedenlerle davacı üçüncü kişi vekilinin temyiz itirazlarının kabulüyle hükmün İİK'nin 366 ve HUMK'un 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/2068 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/518618800)
 
 Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
 

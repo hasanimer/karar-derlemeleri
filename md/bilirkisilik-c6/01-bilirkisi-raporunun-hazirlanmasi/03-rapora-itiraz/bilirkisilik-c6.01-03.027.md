@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2021/1056 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668377600)
+
 ATM dosyasının tarafları farklı olduğundan bekletici mesele yapılması talebinin reddine denilerek verilen karar aynı kanunun 166/4.emredici hükmüne uyulmayarak adil yargılanma ve hukuki dinlenilme haklarının kısıtlanarak ortadan kaldırılması anlamı taşıdığını, Hakkında ilamsız takip talebiyle icra işlemleri başlatılmış olan icra müdürlüğü ve buna bağlı itirazın iptali davasında hüküm veren mahkemenin yetkili olmaması sebebiyle hakkındaki işlemlerin ve hükümlerin hukuksuz olduğunu, Eksik içerik ile tespit, ihmal, yanlış ve hatalı yönleri bulunan bilirkişi raporuna dayanılarak hakkında hüküm kurulmuş olması sebebiyle şahsının mağdur edildiğini, işbu mağduriyetin giderilmesi ve yapılan haksızlığın ortadan kaldırılması için, hakkında verilen tüm nihai kararların istinaf incelemesi sonucunda bozulmasına, gerekli ise yeni bilirkişi raporu alınması, aynı zamanda da İstanbul 9.
 ATM 2018/643 Esas sayılı menfi tespit davasının sonucunun beklenmesine karar verilmesi gerektiğini, Mahkeme gerekçeli kararında ve önceki safhalarda, dava dosyası münderecatında bulunan ve ön inceleme duruşması halen görülmeden ve usul ekonomisi açısından yargılamanın uzamasına sebebiyet verileceğinden, davaya ilişkin beyan ve delillerin sunulduğu 09/08/2018 ile 20/09/2018 tarihli dilekçeleri ile delillendirerek ileri sürdüğü gerekçelerin ön sorun gibi incelenmeyerek karar verilmesi gerekir iken, ileri sürülen gerekçelere hiç değinmeden HMK'nın 27.maddesi hükmüne aykırı olarak hukuki dinlenilme hakkının ihlal edildiğini, İleri sürerek, istinaf talebinin kabulü ile, istinaf incelemesinin duruşmalı yapılmasına, 6100 sayılı HMK 165/1-2 hükümleri nazarında mahkemenin 05/12/2018 tarihli 6 nolu ara kararı ile 03/04/2019 tarihli 1 nolu ara kararının hukuka uyarlılık bulunmaması sebebiyle, 24/09/1990 tarih ve 1990/31 Esas 1990/24 sayılı künyeli AYM kararında ifade edildiği üzere 6100 sayılı HMK mad.17 hükmü "...yeni bir durum yaratan ya da var olan bir durumu düzenleyen veya ortadan kaldıran .." nitelikte olduğu gerekçesi ile İstanbul 10.
 
@@ -36,6 +38,8 @@ Esas sayılı dosyasınca hakkında başlatılan ilamsız takibe dair cebi icra 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK' nun 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2021/930 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/688766700)
 
 Davalı vekili;davacı markası ile müvekkili şirket markasının benzer olmadığı gibi karıştırılma ihtimalleri de bulunmadığını, "..." ibaresinin sektörde bilinen bir cins ismi olup iddianın aksine taraf markaları arasındaki esas ve ayırt edici unsurun "..." ve "..." markaları olduğunu, ... ibaresinin boya sektöründe yaygın olarak kullanılan ve ayırt ediciliği bulunmayan bir renk adı olup davacı tekeline bırakılmasının söz konusu olmadığını haksız davanın reddini istemiştir.
 
@@ -62,6 +66,8 @@ Sayılı ilamı) Mahkemece yapılacak iş, bilirkişi heyetine içinde boya işi
 
 ## İstanbul BAM 9. HD 2021/798 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/655512900)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -75,6 +81,8 @@ HMK'nun 176. maddesinde ıslah;
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2021/635 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652428300)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 06/12/2018 tarih ve 2015/575 Esas - 2018/1234 Karar sayılı kararı ile; " ...Davacı ile davalı ... arasında sulh protokolü akdedilmiş ve borcun taksitler halinde ödeneceği kararlaştırılmıştır. Davacı vekilince 22.11.2018 tarihli dilekçe ile davalı ... yönünden borcun tamamen ödenmiş olması nedeniyle alacaklarının sona erdiği ve davanın konusunun kalmadığı, bu davalıdan vekalet ücreti ve yargılama gideri olmadığının beyan edildiği anlaşılmıştır.
 
@@ -118,6 +126,8 @@ Ankara 13. Asliye Ticaret Mahkemesi'nin 06/11/2018 gün ve ....Karar sayılı ka
 
 ## İstanbul BAM 13. HD 2021/372 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642658100)
+
 Dava, fatura alacağının tahsili talebiyle başlatılan icra takibine itiraz üzerine açılan itirazın iptali davasıdır.
 
 …
@@ -134,12 +144,16 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6
 
 ## İstanbul BAM 40. HD 2020/4147 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633845600)
+
 Taraf vekillerinin bilirkişi raporuna itirazlarını ileri sürerek yeniden rapor ve ek rapor alınması isteklerini bildirdikleri 15/05/2017 tarihli duruşmada, araştırılacak başka bir husus bulunmadığı kanaatine varan mahkemece, bu istemler konusunda ara kararı verildikten sonra hazır bulunan taraflara tahkikatın tümü hakkında açıklama yapabilmeleri (henüz tahkikat tamamlanmadığından davacı vekilinin ıslah isteminde de bulunabilmesi) için söz vermesi gerekirken "(...) ek rapor ya da yeniden rapor alınmasına yönelik taleplerinin reddine, (...) tahkikatın bitirilerek sözlü yargılama aşamasına geçilmesine," şeklinde ara kararı vererek sözlü yargılama aşamasına geçildiğinin bildirilmesi ve belirtilen şekilde tahkikatın sona erdirilmesi nedeniyle davasını ıslah olanağı verilmeyen davacının ıslah için süre isteminin bu kez 19/07/2017 tarihli oturumda "Tahkikat tamamlanmış olmakla davacı vekilinin ıslah için süre talebinin reddine"; hükmün verildiği 14/09/2017 tarihli oturumda da:
 "Mahkememizin 15/05/2017 tarihli celsesinde tahkikatın tamamlanmış olduğu nazara alınarak geçen celse verilen bir nodaki gereçe ile davacı vekilinin ıslah talebinin reddine" karar verilmesi, yukarıda sözü edilen yasa hükümlerine açıkça aykırı olduğu gibi, HMK'nin 27'nci maddesinde "Açıklama ve ispat hakkı"nı da kapsadığı ifade edilen hukuki dinlenilme hakkının sağlanmaması sonucunu doğurmuştur. Davacılar vekilinin istinaf itirazları yerinde görülmekle, kararın kaldırılma nedenine göre davacılar vekili ile davalı ... vekilinin dilekçelerinde ileri sürdükleri maddi tazminata ilişkin diğer istinaf itirazları inceleme dışı bırakılmıştır.
 
 KARAR: Gerekçesi yukarıda açıklandığı üzere: A-1-Davacılar ... ve ... vekili ile davalı ... vekilinin yukarıda esas ve karar numarası yazılı ilk derece mahkemesinin, manevi tazminata ilişkin kararına yönelik istinaf başvurularının HMK'nin 353/1-b/1'inci maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2020/1406 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/619939500)
 
 …
 
@@ -149,6 +163,8 @@ Somut olayda, 30.07.2019 tarihinde icra takibine başlandığı, ödeme emrinin 
 verilmesine yer olmadığına karar verilmiştir.
 
 ## İstanbul BAM 17. HD 2020/939 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/578536500)
 
 Dolayısıyla takip, davacının seçimine göre, hem genel ve hem de özel yetkili mahkemelerin bulunduğu icra dairesinde başlatılabilir.Somut olayda, hizmet sözleşmesinden kaynaklanan faturaya dayalı başlatılan itirazın iptali davasında alacağın tahsili için yetkili icra dairesi İİK'nın 50. maddesinin yollamasıyla HMK'nun 6 ve 10 maddeleri uyarınca davalının, TBK'nın 89. Maddesi uyarınca davacının adresinin bulunduğu icra daireleri yetkilidir.
 Bu itibarla davacının yerleşim yerindeki icra dairesi yetkili olduğu anlaşılmıştır.Dosyaya sunulan hizmet sözleşmesi taraflarca imzalanmamış ise mahkeme kararında belirtildiği şekilde e-posta çıktısında eğitim günleri ile birlikte sözleşmenin gönderilmesi davalı ile sözleşme kurulmasına yönelik icap niteliğinde olduğu, davalı sözleşme taslağı kendisine gönderildikten sonra sözleşmeyi değiştirmeyip açıkça reddetmediği gibi yazılı sözleşme imzalamamasına rağmen 135 personeline 3 gün 4'er saat davacıdan iş güvenliği ve iş yeri hekimliği eğitimin aldırması davranışı örtülü kabul niteliğinde olduğu, dosyaya sunulan sözleşme taslağında belirtildiği şekilde taraflar arasında şifaen hizmet sözleşmesinin kurulduğu kanaatine varılmıştır.Tarafların ticari defter ve kayıtları üzerinde ayrı ayrı bilirkişi incelemesi yaptırılmıştır Sunulan rapor uyarınca davacının, davalı adına düzenlendiği 30/04/2014 tarih ... nolu 5.444,00 TL tutarlı ve 30/06/2014 tarihli ... nolu 7.316,00 TL tutarlı faturaların davacının ticari defterlerine kaydettiği ve ticari defterlerine göre davalıdan 12.760,00 TL alacaklı olduğu, ancak söz konusu faturaların davalının ticari defterlerinde kayıtlı olmadığı tespit

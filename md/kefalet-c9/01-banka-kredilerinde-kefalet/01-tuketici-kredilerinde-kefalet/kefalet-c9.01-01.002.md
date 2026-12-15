@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2018/5655 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/424449000)
+
 Davacı, dava dışı asıl borçlu ... ile temlik eden dava dışı banka arasında 2004 yılında imzalanan tüketici kredisine kefil olduğunu, kefalet sözleşmesine istinaden davalı tarafından ... İcra Müdürlüğünün 2006/1308 E.sayılı takip dosyası ile icra takibi başlatıldığını, ... 2.
 
 …
@@ -40,6 +42,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz olunan hükmün 
 
 ## Yargıtay 13. HD 2018/956 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/414085300)
+
 Davacı, taraflar arasında imzalanan kredi sözleşmesine istinaden davalının müşterek borçlu ve müteselsil kefil olarak imza attığı kredi borcunu süresi içinde ödemediğini, davalıların borçlarını zamanında ödemeyince ...2. Noterliğinin 02.10.2009 tarih ....yevmiye numarası ile borçlarını bildirir ihtarname çekildiğini, buna rağmen borçluların ödemede bulunmadıklarını, ihtarname ile borçluların temerrüde düştüğünü, bunun üzerine ... 7.
 
 …
@@ -56,6 +60,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı mahkeme kararının BOZULMASIN
 
 ## Yargıtay 12. HD 2017/16017 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/389104400)
+
 Alacaklı tarafından tüketici kredisi ve rehin sözleşmesine dayalı olarak genel haciz yolu ile ilamsız icra takibi başlatıldığı, borçlunun icra mahkemesine başvurusunda; takip konusu borcun rehinle temin edilmiş olması nedeniyle, alacaklının asıl borçluya başvurup rehin tutarı alacağı karşılamaya yetmezse kendisine başvurabileceğini ve takip dayanağı olan kredi kartı alacağı yönünden şikayetçinin kefaleti bulunmadığını ileri sürerek takibin iptalini talep ettiği, mahkemece, İİK'nun 45. maddesinin asıl borçlulara matuf bir düzenleme olup kefiller hakkında uygulanmayacağından bahisle istemin reddine karar verildiği, borçlunun kredi kartı alacağı yönünden sorumluluğu bulunmadığına lişkin talebi yönünden ise herhangibir değerlendirme yapılmadığı görülmüştür.
 
 Takip dayanağı kredi sözleşmesi tarihi itibariyle yürürlükte olan 4077 sayılı Tüketici'nin Korunması Hakkındaki Yasa'nın 10. maddesinin 3. fıkrası "Tüketici kredisinin teminatı olarak şahsi teminat verildiği hallerde, kredi veren, asıl borçluya başvurmadan kefilden borcun ifasını isteyemez" hükmünü içermektedir. Bu nedenledir ki; alacaklı, asıl borçlu aleyhine icra takibi yapıp, takip semeresiz kalmadıkça kefilden borcun ifasını isteyemez.
@@ -66,6 +72,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 12. HD 2017/12204 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/376953700)
+
 Alacaklı banka tarafından, tarımsal kredi sözleşmesine dayalı olarak kredi borçlusu ... ve müteselsil kefiller hakkında yapılan ilamsız takibin kesinleşmesinden sonra, müteselsil kefillerden...'nın vefatı sebebiyle ödeme emri tebliğ edilen mirasçısı ...'nın icra mahkemesine başvurarak, takibe konu kredinin tüketici kredisi olması sebebiyle murisinin adi kefil olduğunu ve Türk Borçlar Kanununun 585. maddesi şartları oluşmadan adi kefil hakkında takip yapılamayacağını ileri sürerek, takibin kendisi yönünden iptali talebinde bulunduğu, mahkemece, takibe konu sözleşmesinin tüketici kredisi olduğu ve 4077 sayılı Tüketicinin Korunması Hakkındaki Kanunun 10/3. maddesi gereğince asıl borçlu hakkında takip yapılıp semeresiz kalması şartı gerçekleşmediği gerekçesiyle şikayetin kabulüne, takibin davacı açısından iptaline karar verildiği anlaşılmıştır.
 
 …
@@ -73,6 +81,8 @@ Alacaklı banka tarafından, tarımsal kredi sözleşmesine dayalı olarak kredi
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2017/10393 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/366889700)
 
 Borçlu ...'ın icra mahkemesine başvurusunda, sair iddiaları yanında, takip dayanağının “tüketici kredi sözleşmesi” olduğu ve kendisinin de anılan sözleşmede kefil olarak yer aldığından “Tüketicinin Korunması Hakkında Kanun” uyarınca asıl kredi borçlusu hakkında takip yapılıp sonuç alınmadan kendisi hakkında takip yapılamayacağını ve de kefaletine dair yapılan işlemlerin geçerli olmadığından takibin iptalini talep ettiği, mahkemece, takibin dayanağının tüketici kredi sözleşmesi olması, borçlu ...’ın da sözleşmede kefil olarak yer alması nedeniyle ... hakkında takip yapılamayacağı gerekçesiyle takibin iptaline karar verildiği görülmektedir.
 
@@ -83,6 +93,8 @@ Somut olayda, Van 1. İcra Müdürlüğü’nün 2013/205 Esas sayılı dosyası
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2017/10357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392198100)
 
 Davacı, müteveffa borçlunun, Türkiye Halk Bankası A.Ş.... Şubesi’nden kredi çektiğini, kendisinin ise müteselsil kefil sıfatıyla sorumlu olduğunu, kredi borcunun kendisi tarafından ödendiğini, borçlu müteveffanın dört mirasçısının borcu kabul ettiğini, ancak davalıların mirası reddetmemeleri nedeniyle kredi dolayısıyla kendisine bir ödeme yapmadıklarını, bunun üzerine davalılar yönünden takip başlattığını, davalıların takibe haksız ve kötüniyetli olarak itiraz ettiğini ileri sürerek, itirazın iptali ile takibin devamına ve icra inkâr tazminatına karar verilmesini talep etmiştir.
 
@@ -97,6 +109,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2017/9543 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/355493000)
+
 Mahkemece, ipotekle teminat altına alınan alacağın, “konut kredisi sözleşmesi”nden kaynaklanması nedeniyle alacağın varlığının ve miktarının, 4077 sayılı Tüketicinin Korunması Hakkındaki Kanun kapsamında yargılama yapılmasını zorunlu kıldığı gerekçesi ile şikayetin kabulü ile takibin iptaline karar verildiği görülmüştür.
 
 Takip dosyasının incelenmesinde; 22.04.2013 tarih ve 10791 yevmiye numaralı ipotek akdinin 1. maddesinde; ipotek veren ...’ın kefaletinden kaynaklı borcunu da karşılamak üzere 500.000 TL bedelli limit ipoteği tesis edildiği, takibin dayanağının, ticari nitelikte olduğu anlaşılan “09.04.2013 tarihli Genel Nakdi Ve Gayrinakdi Kredi Sözleşmesi” ile “Bankacılık Hizmet Sözleşmesi” olduğu, adı geçen sözleşmelerin ... Ltd. Şti. ile banka arasında imzalandığı, ...’ın da 09.04.2013 tarihli sözleşmeyi müteselsil kefil sıfatıyla imzaladığı, dolayısıyla, takibe konu alacağın, 4077 sayılı Tüketicinin Korunması Hakkındaki Kanun'un 10. maddesi kapsamında tüketici kredisi niteliğinde olmadığı görülmüştür.
@@ -107,6 +121,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 20. HD 2017/574 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/296828800)
+
 Dava, menfi tespit isteğine ilişkindir.
 
 …
@@ -114,6 +130,8 @@ Dava, menfi tespit isteğine ilişkindir.
 ...2. Asliye Ticaret Mahkemesince, davacı ...'ın tüketici kredisi nedeniyle kefaletine ilişkin kefilliğinin sahte olduğunu, imzanın kendisine ait olmadığını ileri sürdüğü dikkate alınarak 6502 sayılı Tüketicinin Korunması hakkında Kanunun 3. maddesi gereğince tüketici kredisi sözleşmesinden kaynaklanan uyuşmazlıklarda, uyuşmazlığın tüketici işlemi olması durumunda görevli mahkemenin tüketici mahkemesi olduğu gerekçesiyle görevsizlik kararı verilmiştir.
 
 ## Yargıtay 13. HD 2016/20509 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/281166900)
 
 Davacı, dava dışı şirket tarafından çekilen krediye davalının müteselsil kefil olarak imza attığını, borcun ödenmemesi nedeni ile borçlular hakkında yapılan takibe davalının itiraz ettiğini ileri sürerek vaki itirazın iptali ile icra inkar tazminatına hükmedilmesini istemiştir.
 
@@ -129,6 +147,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/9584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/224941300) ⚠ Bedesten künyesindeki karar tarihi (05.04.2016) metindeki hüküm tarihiyle (09.05.2016) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Davacı banka, davalıların tüketici kredisi asıl borçlusu ve kefili olduğu, borcun ödenmemesi nedeniyle alacağın tahsili amacıyla icra takibi başlatıldığını, itiraz üzerine takibin durduğunu ileri sürerek itirazın iptali ile %20 icra inkar tazminatına hükmedilmesini istemiştir.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -143,6 +163,8 @@ SONUÇ: Yukarıda 1. ve 2. bentlerde açıklanan nedenlerle kararın BOZULMASINA
 
 ## Yargıtay 12. HD 2016/8388 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/221581100)
+
 Takip dayanağı 03.04.2013 tarihli genel nakdi ve gayrinakdi kredi sözleşmesinin ... ile banka arasında düzenlendiği, borçlu ...'ın da sözleşmeyi müteselsil kefil sıfatıyla imzaladığı, sözleşmede, tüketici kredisi olduğuna dair bir ibarenin geçmediği, 07.04.2014 tarihli ihtarnamede, taksitli ticari kredi hakkında takip yapıldığının belirtildiği, dolayısıyla dayanak sözleşmenin 4077 Sayılı Tüketicinin Korunması Hakkındaki Kanun'un 10. maddesi kapsamında tüketici kredisi niteliğinde olmadığı anlaşılmaktadır.
 
 …
@@ -150,6 +172,8 @@ Takip dayanağı 03.04.2013 tarihli genel nakdi ve gayrinakdi kredi sözleşmesi
 SONUÇ : Borçlunun temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK'nun 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 13. HD 2016/3898 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/217384700)
 
 Davacı, dava dışı . . Ziraat Bankası Ergani Şubesinden kullanmış olduğu 30.000 TL krediye kefil olduğunu, kredi taksitleri zamanında ödenmediğinden hakkında Ergani İcra Müdürlüğünün 2013/237 esas ve 2013/82 esas sayılı dosyalarında icra takibi yapıldığını, kredi borcunu ödediğini, davalı bankanın asıl borçlu ... ... bankadaki başkaca borçları nedeniyle tekrardan icra takibine başlanılacağını bildirdiğini, icra takibine maruz kalmamak için davalı bankadaki ... ... diğer borçları nedeniyle yapılandırma ve ödeme formatlı belgeyi imzaladığını ve iki taksitte ödediğini ileri sürerek ödemiş olduğu 2 taksit ve ödeyeceği taksitlerinde ticari faiziyle birlikte iadesine, ... . Ziraat bankası Ergani Şube Müdürlüğünde bulunan borçları nedeniyle herhangi bir borcunun olmadığının tespitine karar verilmesini istemiştir.
 
@@ -163,6 +187,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına 
 
 ## Yargıtay 20. HD 2016/2408 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/234548500)
+
 Dava, davacının, davalının kefil sıfatıyla imzalamış olduğu bireysel kredinin geri ödenmediği iddiasıyla açmış olduğu alacak davasıdır.
 
 …
@@ -171,12 +197,16 @@ Bir hukukî işlemin 4077 sayılı Kanun kapsamında kaldığının kabul edilme
 
 ## Yargıtay 12. HD 2015/28411 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402860300)
+
 Alacaklı tarafından bireysel tüketici kredi sözleşmesine dayalı olarak genel haciz yolu ile ilamsız icra takibi başlatıldığı, borçlunun icra mahkemesine başvurusunda; 4077 sayılı Tüketicinin Korunması Hakkında Kanun'un 10/3. maddesi uyarınca; alacaklının asıl borçluya başvurup takibin semeresiz kalmasından sonra kendisine başvurabileceğini ileri sürerek mal varlığı üzerindeki haczin kaldırılmasını talep ettiği, mahkemece, istemin süreden reddine karar verildiği anlaşılmıştır.İcra takibinin dayanağı olan bireysel kredi sözleşmesinin incelenmesinde, şikayetçi borçlunun sözleşmenin kefili olduğu görülmüştür.Takibe dayanak bireysel kredi sözleşmesi, 4077 Sayılı Tüketicinin Korunması Hakkında Kanun'un 10/1. maddesinde düzenlenmiş olup, tüketici kredisi niteliğinde olduğundan hakkında bu yasa hükümleri uygulanır.4077 Sayılı Tüketicinin Korunması Hakkında Kanun'un 10. maddesinin 3. fıkrası; "Tüketici kredisinin teminatı olarak şahsi teminat verildiği hallerde, kredi veren, asıl borçluya başvurmadan kefilden borcun ifasını isteyemez" düzenlemesini içermektedir.
 Bu nedenledir ki; alacaklı banka, asıl borçlu aleyhine icra takibi yapıp, takip semeresiz kalmadıkça kefilden borcun ifasını isteyemez.
 
 Bu konudaki başvuru, İİK'nun 16. maddesi kapsamında şikayet olup, anılan hüküm emredici nitelikte ve kamu düzeni ile ilgili olmakla, borçlunun aynı maddenin 2.fıkrası uyarınca süreye bağlı olmaksızın icra mahkemesine başvuru hakkı bulunmaktadır.Bu durumda, mahkemece şikayetin esasının incelenmesi gerekirken, yazılı gerekçe ile istemin süre aşımından reddi yönünde hüküm tesisi isabetsizdir.SONUÇ: Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2015/13224 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/173176600)
 
 Takip dayanağı kredi sözleşmesi incelendiğinde, tüketici kredisi olduğu görülmektedir.Tüketicinin Korunması Hakkındaki Kanunun 10. maddesi uyarınca ise kefaletler adi kefalettir.
 
@@ -187,6 +217,8 @@ Bu durumda asıl borçlu hakkındaki takip semeresiz kalmadan kefile müracaat e
 SONUÇ :Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2014/17538 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103197600)
 
 Davacı, dava dışı 3. kişinin bankadan çekmiş olduğu tüketici kredi sözleşmesini davalı ile birlikte kefil sıfatı ile imzaladıklarını, kredinin ödenmemesi nedeniyle alacaklı banka tarafından icra takibi yapıldığını, takip nedeniyle borcu ödemek zorunda kaldığını, kefalet nedeniyle davalının borcun yarısından sorumlu olduğunu, yaptığı ödemenin yarısın tahsili için davalı aleyhine takip yaptığını, davalının icra takibine haksız olarak itiraz edildiğini ileri sürerek itirazın iptaline ve icra inkar tazminatına karar verilmesini istemiştir.
 
@@ -202,6 +234,8 @@ Davacının yasaya aykırı olarak yapılan icra takibi nedeniyle gerçekleştir
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/14751 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102958200)
 
 Davacı banka, davalıların dava dışı G. O. O. ile akdedilen konut kredisi sözleşmesini müşterek borçlu müteselsil kefil sıfatıyla imzaladıklarını, asıl borçlunun taksitlerini ödememesi nedeniyle hesabın kat edildiğini, ipoteğin paraya çevrilmesi yolu ile takip başlatıldığını, 73.096,30-TL rehin açığı kaldığını, bu meblağın tahsili için asıl borçlu hakkında başlatılan takibin sonuçsuz kaldığını, bunun üzerine davalı kefiller hakkında başlatılan ilamsız takibe haksız olarak itiraz edildiğini ileri sürerek itirazın iptaline, %20 icra inkar tazminatının tahsiline karar verilmesini istemiştir.
 
@@ -219,6 +253,8 @@ SONUÇ:1-Yukarıda açıklanan nedenlerle davalı H.. A..’ın temyiz itirazlar
 
 ## Yargıtay 13. HD 2014/9827 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102820000)
+
 Davacı, dava dışı arkadaşının asıl borçlu olduğu tüketici kredisi sözleşmesini kefil sıfatı ile imzaladığını, davalı bankanın kredinin ödenmemesi ile ilgili kendisine hiçbir bilgi verilmeden kötü niyetli olarak temerrüt faiz tahakkuk ettirerek hakkında icra işlemlerine giriştiğini, maaşından kesinti yapılmaması için borcu icra baskısı altında ödediğini ve 2.218.96 TL'nin kendisinden haksız olarak tahsil edildiğini ileri sürerek 2.218.96 TL'nin istirdadına karar verilmesini istemiştir.
 
 Davalı, davacının dava dışı üçüncü kişinin tüketici kredisi borcuna kefil olduğunu, kredi borcunun ihtarname tebliğine rağmen ödenmediğini, asıl borçlu ve kefilleri hakkında icra takibine girişildiğini, tahsilat yapıldığını ve yapılan işlemlerin yasal olduğunu savunarak davanın reddini dilemiştir.
@@ -234,6 +270,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen hükmün davacı yararına
 
 ## Yargıtay 12. HD 2014/9371 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84530100)
+
 4822 Sayılı Kanun'un 15.maddesi ile değişik 4077 Sayılı Tüketici'nin Korunması Hakkındaki Kanun'un 10.maddesine göre; "Tüketici kredisi, tüketicilerin bir mal veya hizmet edinmek amacı ile kredi verenden nakit olarak aldıkları kredidir". Aynı maddenin ikinci fıkrasının son cümlesinde; "Tüketici kredisinin teminatı olarak şahsi teminat verildiği hallerde, kredi veren asıl borçluya başvurmadan, kefilden borcun ifasını isteyemez" hükmü düzenlenmiştir.
 
 Bu hükümde belirtilen kefilden kasıt adi kefil olup takip tarihi itibariyle uygulanması gereken 818 Sayılı BK.nun 486/1.fıkrasına göre adi kefilin borç ile sorumlu olması ancak kefalet sözleşmesinden sonra borçlunun iflas etmesi veya hakkındaki icra takibinin alacaklının hatası olmaksızın semeresiz kalması yahut borçlu aleyhinde Türkiye'de icra takibinin imkansız hale gelmesine bağlıdır.
@@ -243,6 +281,8 @@ Bu hükümde belirtilen kefilden kasıt adi kefil olup takip tarihi itibariyle u
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2014/3663 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102911100)
 
 Davacı, dava dışı 3. kişinin davalı bankadan çekmiş olduğu tüketici kredisini kefil sıfatı ile imzaladığını, 2008 yılından itibaren maaş hesabından kesintiler yapıldığını, 2009 yılının mayıs ayında maaş hesabının tamamına davalı bankaca bloke konulması nedeni ile başka bankalardan çekmiş olduğu kredileri vadesinde ödeyememesi sonucu hakkında takipler başlatıldığını, kredi borçlarını yapılandırarak fazladan para ödemek zorunda kaldığını böylelikle maddi zarara uğradığını ayrıca faturalarını bile ödeyememesi nedeni ile de itibarı zedelenip manevi zarara uğradığını ileri sürerek fazlaya ilişkin haklarını saklı tutarak 4.000 TL maddi ve 4.000 TL manevi tazminat istemli dava açmıştır.
 

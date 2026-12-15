@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2025/4195 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164369800) ⚠ Bedesten künyesindeki karar tarihi (12.03.2025) metindeki hüküm tarihiyle (17.06.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Dava, harici satış sözleşmesine dayalı tapu iptali ve tescil, ikinci kademede tazminat istemine ilişkindir.
 
 …
@@ -31,6 +33,8 @@ Dava, harici satış sözleşmesine dayalı tapu iptali ve tescil, ikinci kademe
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/2625 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038150500)
 
 Davalı vekili cevap dilekçesinde; müvekkili şirket ile davacı şirket arasında imzalanan satış sözleşmesinin davacı tarafça belirtildiği üzere adi yazılı şekilde yapıldığını, ancak davacının basiretli bir tacir olarak bu hususu bilmekle birlikte anılan sözleşmenin 9.1 inci maddesinde "Konut Sahibi imza tarihinden itibaren şayet talep ederse en geç bir ay içinde işbu sözleşmelin aynı şartları dahilinde noterde resmen düzenleme şeklinde yapılabileceğini ancak noter harç ve masraflarının da kendisine ait olduğunu kabul ve taahhüt eder." hükmünün düzenlendiğini, davacı şirket tarafından talep edilmesi halinde sözleşmenin şekil şartı eksikliğinin giderilmesi imkanı varken davacı tarafça bu yönde bir talepte bulunulmadığını, sözleşme konusu inşaatın müvekkili şirket tarafından tamamlandığını, davacı taraf yetkilisine tapu devrine hazır olduğunun bildirildiğini, ancak davacı şirket tarafından tescil için gerekli harç bedeli ve bakiye borç bedelinin ödenmediğini, tapu tescil alınmadığını ve müvekkili şirkete ihtarname gönderilerek işbu davada iptali talep edilen icra takibinin açıldığını, davacı tarafın iddialarının gerçeği yansıtmadığını beyan ederek dava açılmadan önce müvekkili şirket
 tarafından davacının devre davet edilmesi, davacının bu hususa muvafakat etmesi ve dava konusu taşınmaza ilişkin inşaatın tamamlanarak teslime hazır hale getirilmiş olmasından bahisle bu aşamada sözleşmenin gereçsizliğinin ileri sürülmesinin hakkın kötüye kullanılması niteliğinde olmasından bahisle davacı tarafça haksız ve hukuka aykırı davanın reddine karar verilmesini talep etmiştir.
@@ -51,6 +55,8 @@ Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun kab
 
 ## Yargıtay 3. HD 2021/12472 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719398500)
+
 Davacı, davalıların murisi ...'ya vefatından evvel farklı zamanlarda toplam 12.500 TL borç verdiğini, bu borç karşılığında kendisine daire verileceğinin vaat edildiğini ancak davalıların murisinin vefatı nedeniyle bunu gerçekleştiremediğini, vefatından önce çocuklarına bu konuda vasiyette bulunduğunu ancak davalılar tarafından murise ödünç olarak verilen 12.500 TL'nin ödenmediğini ileri sürerek; bu meblağın 1981 yılından itibaren hesaplanacak yasal faizi ile birlikte davalılardan tahsilini istemiştir.
 
 …
@@ -68,6 +74,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK'nın 428. maddesi gereği
 
 ## Yargıtay 3. HD 2018/6082 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/423859600)
+
 Yasanın aradığı şekil şartlarına uyularak resmi merciler önünde yapılmış, bir satış sözleşmesi olmadığından yapılan bu arsa satış sözleşmesinin MK.706, BK.213, Tapu K.26 ve Noterlik K. 60 maddelerinde, tapulu taşınmazların satışına ilişkin sözleşmenin resmi biçimde yapılması gerektiği düzenlenmiştir. Resmi biçimde yapılmayan taşınmaz satım sözleşmesi hukuken geçersiz olup, geçerli sözleşmelerde olduğu gibi taraflarına hak ve borç doğurmaz. Bu durumda taraflar verdiklerini haksız iktisap kuralları gereğince geri isteyebilirler.Hukuken geçersiz sözleşmeden kaynaklanan bu nitelikteki bir uyuşmazlığın sebepsiz zenginleşme kurallarına göre çözümlenip tasfiye edilebilmesi için öncelikle sebepsiz zenginleşmenin kapsamını tespitteki ilke ve esasların açıklanmasında yarar vardır.Geçerli bir sebebe dayanmaksızın bir kişinin mal varlığından diğerinin mal varlığına kayan değerlerin eksiksiz iadesi denkleştirici adalet düşüncesine dayanır. Denkleştirici adalet ilkesi ise, haklı bir sebep olmaksızın başkasının mal varlığından istifade ederek kendi mal varlığını artıran kişinin elde ettiği bu kazanımı geri verme zorunda olduğunu ve gerçek bir eski hale getirme yükümlülüğü bulunduğunu ifade eder.
 
 …
@@ -75,6 +83,8 @@ Yasanın aradığı şekil şartlarına uyularak resmi merciler önünde yapılm
 SONUÇ: Yukarıda açıklanan nedenlerle birinci bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle hükmün HUMK.nun 428. maddesi gereğince davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2014/3750 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88068700)
 
 Davalı savunmasında; dava konusu taşınmazın el değiştirme aşamalarından ve yargı safhalarından davacının haberdar olduğunu, bu nedenle de iyiniyetli kabul edilemeyeceğini, ödediği satış bedelinin geri alma sürecinin uzamasına kendisinin sebebiyet verdiğini, beyan ederek davanın reddine karar verilmesini talep etmiştir.
 
@@ -91,6 +101,8 @@ Bugüne kadar uygulanan kurallara göre geçersiz sözleşme gereğince; alıcı
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 8. HD 2011/1618 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564280000)
 
 Davacı vekili, dava dilekçesinde; 27 parselin davalı tarafından yapılan parselasyonda 22 numaralı 250 m2 bölümünün vekil edeni ... tarafından 1997 yılında 50.000 marka satın alındığını, bedelin ödendiğini, satın alındığı tarihten itibaren taşınmazın vekil edeni tarafından tasarruf edildiğini açıklayarak 27 parselin satın alınan bölümüne ait tapu kaydının iptali ile vekil edenleri adına tapuya kayıt ve tesciline, bu mümkün olmadığı takdirde ödenen bedel yönünden fazlaya ilişkin hakları saklı kalmak koşuluyla şimdilik 10.000 TL.nin işleyecek faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 

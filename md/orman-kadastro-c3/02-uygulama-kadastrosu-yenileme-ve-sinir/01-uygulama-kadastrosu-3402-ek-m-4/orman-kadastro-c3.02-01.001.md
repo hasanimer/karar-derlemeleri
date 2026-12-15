@@ -82,6 +82,8 @@ beyanından sorumlu olacağı, 10. maddesinde ise, ithalatçının ithal ettiği
 
 ## Danıştay 4. D. 2023/11506 E., 2024/7253 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136989000)
+
 Dava konusu edilen Kararın; 2863 sayılı Kültür ve Tabiat Varlıkları Koruma Kanununun Ek 4. maddesi uyarınca düzenlenen Korunan Alanların Tespit, Tescil ve Onayına İlişkin Usul ve Esaslara Dair Yönetmelik esasları gereği doğal sit alanlarının yeniden değerlendirilmesi ile tesis edilerek tescil, onay ve ilan edilmiş olması ve söz konusu uyuşmazlığın çözümünün özel ve teknik bilgiyi gerektirmesi nedeniyle Dairemizin 23/05/2023 tarihli ara kararıyla keşif-bilirkişi incelemesi yaptırılmasına karar verilmesi üzerine, Naip Üye ... tarafından re'sen seçilen bilirkişiler; Ekolog ve Zoolog Prof. Dr. ...n, Peyzaj Mimarı Prof. Dr. ..., Bitki Sistematikçisi ve Bitki Ekologu Prof. Dr...., Ziraat Mühendisi Prof. Dr. ..., Hidrobiyolog Prof. Dr. ..., Çevre Mühendisi, Prof. Dr. ..., Hidrojeoloji Mühendisi Doç. Dr. ..., Orman Mühendisi Prof. Dr.... ve Harita Mühendisi ...'dan oluşan bilirkişi heyeti ile birlikte 26.02.2024 ve 27.02.2024 tarihlerinde mahallinde keşif ve bilirkişi incelemesi gerçekleştirilmiştir.
 
 …
@@ -89,6 +91,8 @@ Dava konusu edilen Kararın; 2863 sayılı Kültür ve Tabiat Varlıkları Korum
 Dava konusu 16/03/2018 günlü, 30362 sayılı Resmi Gazetede yayımlanarak yürürlüğe giren, Muğla İli, Menteşe, Milas, Marmaris ve Ula İlçelerinde bulunan, karar eki harita ve listelerde sınır ve koordinatları gösterilen bazı alanların kesin korunacak hassas alan olarak tescil ve ilan edilmesine ilişkin 17/01/2018 günlü, 2018/11264 sayılı Bakanlar Kurulu kararının İPTALİNE …
 
 ## Danıştay 6. D. 2020/10063 E., 2024/4789 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107254600)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -108,6 +112,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 4. D. 2023/13697 E., 2024/2241 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1067277500)
+
 2863 sayılı Kültür ve Tabiat Varlıklarını Koruma Kanununun 3. maddesinde, "Tabiat varlıkları; jeolojik devirlerle, tarih öncesi ve tarihi devirlere ait olup ender bulunmaları veya özellikleri ve güzellikleri bakımından korunması gerekli, yer üstünde, yer altında veya su altında bulunan değerlerdir." tanımına yer verilmiş, 6. maddesinde, özellik gösteren ağaç ve ağaç toplulukları ile benzerlerinin korunması gerekli taşınmaz tabiat varlığı örneklerinden olduğu, 7. maddesinde, korunması gerekli taşınmaz kültür ve tabiat varlıklarının ve doğal sit alanlarının tespitinin, Kültür ve Turizm Bakanlığının koordinatörlüğünde ilgili ve faaliyetleri etkilenen kurum ve kuruluşların görüşü alınarak yapılacağı ve tespit ve tescil ile ilgili usul ve esasların yönetmelikle düzenleneceği, hükme bağlanmış, Ek 4. maddesinde; taşınır tabiat varlıkları hariç tabiat varlıkları, doğal sit alanları ve bunlara ilişkin koruma alanları ile ilgili olarak bu Kanunda öngörülen iş, işlem ve kararlar bakımından görevli ve yetkili bakanlığın Çevre, Şehircilik ve İklim Değişikliği Bakanlığı olduğu, tabiat varlıkları, doğal sit alanları ve bunlara ilişkin koruma alanları ile ilgili hususlarda karar almak ve Kanunda
 öngörülen diğer iş ve işlemlerde Çevre ve Şehircilik Bakanlığına yardımcı olmak üzere; Çevre, Şehircilik ve İklim Değişikliği Bakanlığı merkez teşkilatı bünyesinde Bakan Yardımcısının başkanlığında, söz konusu varlıkların ve alanların özelliklerine göre konusunda uzmanlaşmış mimar veya şehir plancısı, orman veya çevre mühendisi ve hukukçular ile Bakanlıkça uygun görülecek uzmanlardan Tabiat Varlıklarını Koruma Merkez Komisyonu ve taşrada aynı meslek alanlarından yeterli sayıda uzmanın katılması suretiyle yeteri kadar Tabiat Varlıklarını Koruma Bölge Komisyonu teşkil edilleceği, bu komisyonların iş, işlem ve kararları konusunda, Kanunun Koruma Yüksek Kurulu ve koruma bölge kurulları ile ilgili hükümlerinin, Çevre, Şehircilik ve İklim Değişikliği Bakanlığınca alınan ilke kararları çerçevesinde kıyasen uygulanacağı hükmüne yer verilmiştir.
 
@@ -117,6 +123,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 4. D. 2023/11497 E., 2024/793 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066472800)
+
 DAVALI İDARELERİN SAVUNMALARI : Davalı idareler tarafından; davacının İstanbul ili, Beykoz ilçesi, ...
 
 …
@@ -125,6 +133,8 @@ Uyuşmazlık konusu işlemin, 2863 sayılı Kültür ve Tabiat Varlıkları Koru
 
 ## Danıştay 6. D. 2022/4311 E., 2022/7675 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846569000)
+
 Aynı Yönetmeliğin Ek-4 bölümünde; "1.Projenin Özellikleri: a) Projenin ve yerin alternatifleri (proje teknolojisinin ve proje alanının seçilme nedenleri), b) Projenin iş akım şeması, kapasitesi, kapladığı alan, teknolojisi, çalışacak personel sayısı, c) Doğal kaynakların kullanımı (arazi kullanımı, su kullanımı, kullanılan enerji türü vb.), ç) Atık miktarı(katı, sıvı, gaz ve benzeri) ve atıkların kimyasal, fiziksel ve biyolojik özellikleri, d) Kullanılan teknoloji ve malzemelerden kaynaklanabilecek kaza riski. 2.Proje Yeri ve Etki Alanının Mevcut Çevresel Özellikleri: a) Mevcut arazi kullanımı ve kalitesi (tarım alanı, orman alanı, planlı alan, su yüzeyi ve benzeri), b) Ek-5’deki Duyarlı Yöreler Listesi dikkate alınarak korunması gereken alanlar. 3. Projenin İnşaat ve İşletme Aşamasında Çevresel Etkileri ve Alınacak Önlemler" düzenlemesi yer almıştır.
 
 …
@@ -132,6 +142,8 @@ Aynı Yönetmeliğin Ek-4 bölümünde; "1.Projenin Özellikleri: a) Projenin ve
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:…
 
 ## Danıştay 6. D. 2021/6872 E., 2022/3546 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763204200)
 
 İlk Derece Mahkemesi kararının özeti: …İdare Mahkemesinin …tarih ve E:…, K:…sayılı kararıyla, hayvanaltı atıksularının tarla üzerinde toplanması nedeniyle çevre kirliliğine yol açtığının anlaşıldığı, dava konusu para cezasında hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -146,6 +158,8 @@ Yukarıda özetlenen gerekçeyle davanın reddi yolundaki İdare Mahkemesi karar
 
 ## Danıştay 6. D. 2021/1244 E., 2022/3160 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766230800)
+
 17/08/2011 tarih ve 28028 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 648 sayılı Çevre ve Şehircilik Bakanlığının Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararname ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun Hükmünde Kararname'nin 51. maddesi ile 2863 sayılı Kanun'a eklenen ek 4. maddenin; Birinci fıkrasında, taşınır tabiat varlıkları hariç tabiat varlıkları, doğal sit alanları ve bunlara ilişkin koruma alanları ile ilgili olarak 2863 sayılı Kanunda öngörülen iş, işlem ve kararlar bakımından görevli ve yetkili bakanlığın Çevre ve Şehircilik Bakanlığı olduğu, İkinci fıkrasında, tabiat varlıkları, doğal sit alanları ve bunlara ilişkin koruma alanları ile ilgili hususlarda karar almak ve bu Kanunda öngörülen diğer iş ve işlemlerde Çevre ve Şehircilik Bakanlığına yardımcı olmak üzere;
 Çevre ve Şehircilik Bakanlığı merkez teşkilatı bünyesinde Çevre ve Şehircilik Bakanlığı Bakan Yardımcısının başkanlığında, söz konusu varlıkların ve alanların özelliklerine göre konusunda uzmanlaşmış mimar veya şehir plancısı, orman veya çevre mühendisi ve hukukçular ile Çevre ve Şehircilik Bakanlığınca uygun görülecek uzmanlardan Tabiat Varlıklarını Koruma Merkez Komisyonu ve taşrada aynı meslek alanlarından yeterli sayıda uzmanın katılması suretiyle yeteri kadar Tabiat Varlıklarını Koruma Bölge Komisyonu teşkil edileceği, bu komisyonların iş, işlem ve kararları konusunda, bu Kanunun Koruma Yüksek Kurulu ve koruma bölge kurulları ile ilgili hükümlerinin, Çevre ve Şehircilik Bakanlığınca alınan ilke kararları çerçevesinde kıyasen uygulanacağı, Üçüncü fıkrasında, bu Kanunda Koruma Yüksek Kurulunca alınması öngörülen kararların, tabiat varlıkları, doğal sit alanları ve bunlara ilişkin koruma alanları bakımından Koruma Merkez Komisyonunca, koruma bölge kurullarınca alınması öngörülen kararların koruma bölge komisyonlarınca alınacağı ve Çevre ve Şehircilik Bakanlığının onayıyla yürürlüğe konulacağı, Dördüncü fıkrasında, bu Kanunda ve diğer mevzuatta tabiat varlıkları, doğal sit
 alanları ve bunlara ilişkin koruma alanları bakımından Koruma Yüksek Kuruluna ve koruma bölge kurullarına yapılan atıfların ilgisine göre Koruma Merkez Komisyonuna ve koruma bölge komisyonlarına yapılmış sayılacağı ve ilgili maddelerde geçen Koruma Yüksek Kurulundan Koruma Merkez Komisyonu ve koruma bölge kurullarından koruma bölge komisyonlarının anlaşılacağı, Altıncı fıkrasında, tabiat varlıkları, doğal sit alanları ve bunlara ilişkin koruma alanları ile ilgili iş, işlem ve kararlara ilişkin usul ve esaslar ile bu konularda görev yapacak komisyonların teşkili, çalışma usul ve esaslarının Çevre ve Şehircilik Bakanlığınca hazırlanacak yönetmelik ile düzenleneceği, hükme bağlanmıştır.
@@ -156,6 +170,8 @@ alanları ve bunlara ilişkin koruma alanları bakımından Koruma Yüksek Kurul
 
 ## Danıştay 6. D. 2021/6357 E., 2021/14036 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736011400)
+
 Dosyanın incelenmesinden; Bursa İli, Orhangazi İlçesi, ... Mahallesi, ... Ada, ... sayılı parselde yapılması planlanan Zeytinyağı Üretimi Tesisi (Olea Armunia) Projesi Tanıtım Dosyasının, konu başlıkları ve içermesi gereken bölümler itibarıyla, Yönetmeliğin E-4 bölümünde yer verilen kriterlere uygun olarak hazırlandığı; Proje Tanıtım Dosyasının 14. sayfasında, üretim sürecinde kimyasal madde kullanılmayacağının açıkça belirtildiği; bununla birlikte proje bütünü incelendiğinde de üretim sürecinde kimyasal madde kullanılacağına dair herhangi bir ibareye yer verilmediği; Proje Tanıtım Dosyasının 42. sayfasında, "Proje alanının 500 m. Kuzeyinde İznik Gölü bulunmaktadır. Proje alanının hassas bölgeye uzaklığından dolayı herhangi bir etkisinin olacağı öngörülmemektedir." ifadesine yer verildiği; Tarım ve Orman Bakanlığı Doğa Koruma ve Milli Parklar Genel Müdürlüğünün ... tarihli, E-... sayılı görüş yazısında, proje alanının İznik Gölü Ulusal Öneme Haiz Sulak Alan tescil sınırları içerisinde kaldığı, ancak, proje kapsamında rafinasyon yapılmayıp yalnızca sıkım işlemi yapılmasının öngörüldüğü, bu çerçevede söz konusu tesisin, Sulak Alanların Korunması Yönetmeliği Ek-2 Listesinin 8.14.
 Maddesinde yer alan "Kimyasal madde kullanılmadan üretim yapan zeytinyağı işletmeleri" kapsamında kaldığının tespit edildiği belirtilerek, faaliyet öncesinde Bakanlıktan "Sulak Alan Faaliyet İzin Belgesi" alınması kaydıyla tesisin yapılmasında herhangi bir sakınca bulunmadığı yönünde görüş bildirildiği; neticede, söz konusu proje ile ilgili olarak, davalı idare tarafından, .... tarihli, E:... sayılı ÇED Gerekli Değildir kararının verildiği ve bu işlemin iptali istemiyle bakılan davanın açıldığı; İdare Mahkemesince, keşif ve bilirkişi incelemesi yaptırılmasına gerek görülmeksizin, dava konusu karara esas Proje Tanıtım Dosyasının, projenin İznik Gölü Sulak Alanına etkilerine ilişkin bilimsel verilere yer vermemesi sebebeiyle Yönetmeliğin Ek-4’üne göre hazırlandığından söz edilemeyeceği gibi davalı idare tarafından da söz konusu projenin Sulak Alana ve genel olarak çevreye verebileceği olumsuz etkilerinin proje alanında incelenmediği gerekçesiyle dava konusu işlemin iptaline karar verildiği anlaşılmıştır.
 
@@ -164,6 +180,8 @@ Maddesinde yer alan "Kimyasal madde kullanılmadan üretim yapan zeytinyağı i�
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:...
 
 ## Danıştay 6. D. 2013/9073 E., 2020/2277 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677083500)
 
 Davalı idarenin savunmasında, Çevre Düzeni Planlarının uygulama imar planları gibi değerlendirilmemesi gerektiği, nitekim 3194 sayılı İmar Kanunu' nun 8. maddesinin (f) bendi uyarınca Kentsel asgari standartların, Bakanlıkça belirlenen esaslar doğrultusunda çevre düzeni planı ile belirlenebileceği, uygulamaya ilişkin kararların, yörenin koşulları, parselin bulunduğu bölgenin genel özellikleri, yapının niteliği ve ihtiyacı, erişilebilirlik, sürdürülebilirlik, çevreye etkisi dikkate alınarak ve ölçüleri verilerek Bakanlıkça belirlenen esaslara göre uygulama İmar planında belirleneceği bu çerçevede çevre düzeni planı kararları doğrultusunda uygulama yapılamamakta olup; mevzuat gereği 1/25.000 ölçekli Çevre Düzeni Planı ile nitelikli tarım alanlarının imara açılmasının söz konusu olmadığı, yerleşim alanlarının yasal, doğal ve yapay eşikler göz önüne alınarak, ilgili kurum ve kuruluşların görüşleri, Bakanlığın uygun görüşü doğrultusunda alt ölçekli plan çalışmalarında kesinleşeceği ileri sürülmüştür.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2024/454 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014794400)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; ''...Davacı ...davalı kooperatifin üyesi olan ... ... blok ... nolu daireyi Üsküdar ... Noterliğince düzenlenen 12/06/2002 tarihli ve ... yevmiye nolu devir sözleşmesiyle daireyi devir aldığı ve kooperatif yönetim kurulunun 12/06/2002 tarih ve ... sayılı kararıyla kooperatif üyesi olduğu, aynı tarihte nama yazılı ortaklık senedi düzenlendiği, düzenlenen ortaklık senedinde davacı ... nolu daireyi devir almasına rağmen kooperatifçe nama yazılı ortaklık senedinde 2 nolu dairenin yazıldığı, dava dışı ... tarafından 1.
 
 …
@@ -59,6 +61,8 @@ Davacı bu davayı hisse devir sözleşmesinin borçlu kusuruyla ifa edilmemesi 
 
 ## İstanbul BAM 17. HD 2023/1335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974453200)
+
 Noterinin 25.03.1985 tarihli ... sayılı onayını taşıyan "Kooperatif Hisse Devri" başlıklı belgeyle kazandığı) 1/4 hissedarlığının devam ettiğini kabul etmek gerektiğini bildirmiştir.
 Farklı bir bilirkişiden alınan 11.01.2019 tarihli raporda ise; kooperatif üyeliğini noterde düzenlenen sözleşme ile devir yoluyla elde eden davacının, üye olarak kabulüne havi yazı ile kaoperatif yönetimine bildirmesi gerekeceği, aksi halde taraflar arasında (devir alan-devir eden) yapılan bu devir işleminden kooperatifin haberdar olmaması nedeniyle üyeliğin kabul yada reddine yönelik bir karar verilemeyeceği gibi devir sözleşmesinin kooperatif nezdinde bir hüküm ifade etmeyeceği, davacının, 25.03.1985 tarihli devir sözleşmesine istinaden yönetim kuruluna üyelik başvuru müracaatını 1163 sayılı Kanun ve ana sözleşme hükümlerine uygun olarak yapmış olduğunu ispat edemediği, davacının, davalı kooperatifin üyesi olduğunun kabul edilebilmesi için ayrıca 25.03.1985 tarihinden beri üyelik gereği akçeli yükümlülüklerini (hissesi nispetinde) kooperatife karşı yerine getirdiğini ödeme belgeleri ile ispat etmesi gerektiğini, davacının, 16.07.1990 tarihli davalı kooperatife yönelik yazılı müracaatında ise, kooperatif ana sözleşme hükümlerini bütün hak ve ödevleri ile birlikte kabul ettiğini beyan ile üyeliğe kabul edilmesini kooperatiften talep etmediği, anılan yazı içeriğine göre müracaata
 konu asıl talebin kooperatif nezdinde ferdileşmeye ilişkin tapuların çıkması halinde tapudaki hisse paylarının, tarafların sunduğu hisse devir sözleşme paylarındaki esaslar dikkate alınarak, kooperatif tarafından tanzim edilecek tapu işleminde bu şekilde düzenlenmek suretiyle tapuda tescil edilmesinin sağlanması amacına yönelik olduğu, davalı kooperatifin amacına ulaşarak ferdileşme işlemlerinden sonra ana sözleşme değişikliği ile işletme kooperatifine dönüştüğünün dosya kapsamı ile sabit olduğu, davacının, davalı işletme kooperatifinin üyesi olduğu kabut edilse bile Örnek Tip İşletme Kooperatifi ana sözleşmesinin ortaklık şartlarının düzenlendiği 10/2 maddesine göre, davalı işletme kooperatifinin ortağı olabilmek için site dahilinde konut maliki, oturma hakkı sahibi, genel hizmet tesislerinden birinin maliki veya kiracısı olmak gerektiğini ispat etmesi gerektiğini, tapu kayıtlarıyla tevsik edildiği üzere davacının, davalı kooperatifteki 3/8 nispetindeki hisse payının tamamını 12.07.2014 ....
@@ -71,6 +75,8 @@ Dava dışı ... ise, 17/02/1998 tarih ve ... yevmiye sayılı resmi senet ile, 
 
 ## İstanbul BAM 17. HD 2023/1269 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968302100)
+
 Bilirkişi heyeti tarafından sunulan 19/06/2017 tarihli raporda; iddianın mahiyeti ve mevcut deliller itibariyle taraflar arasındaki ihtilafın ikiye ayrılmak suretiyle incelenmesi gerektiği, buna göre kooperatif ortaklığının tespiti talebi yönünden yapılan incelemede; dava konusu dairenin, kooperatif ortaklarından ...'e, dava dışı üç daire ile birlikte tahsis edilmiş daireler arasında bulunduğu, bu daire ile ilgili ortaklık payının usulüne uygun şekilde düzenlenen 22/06/2010 tarihli hisse devir sözleşmesi ile ... tarafından davacının annesi ...'a devredildiği, devir hususunun hisse devir sözleşmesi sureti eklenmeden aynı tarihli noterlik ihbarnamesi ile davalı kooperatife ihbar edilerek kooperatif ortaklığına kabul talebinde bulunulduğu, kooperatif vekili tarafından keşide edilen 12/07/2010 tarihli cevabi ihtarname ile talebe cevap verilerek hisse devir sözleşmesi ibraz edilmeden işlem yapılmasının mümkün olmadığı gerekçesi ile talebin reddedildiğinin bildirildiği, cevabi ihtarnamenin 22/07/2010 tarihinde mahalle muhtarına bırakılmak suretiyle davacının annesine tebliğ edildiği, bu tarihten kısa bir süre sonra 19/09/2010 tarihinde davacının annesinin vefat ettiği, dava tarihine
 kadar davacı veya annesi tarafından kooperatifin bu kararına karşı kooperatife veya yargı makamlarına herhangi bir başvurusunun bulunmadığının anlaşıldığı, "açık kapı" ilkesinin geçerli olduğu kooperatiflerde, ortaklık payının miras yolu ile intikal etmesi ve devredilmesinin mümkün olduğu (1163 Sayılı Kooperatifler Kanunu madde 14), dosyada davalı kooperatife ait ana sözleşme örneği mevcut değil ise de, tip sözleşme hükümleri itibariyle ana sözleşme hükümlerinin de, yasa hükmüne paralel şekilde düzenlendiği (ana sözleşme madde 16-17), hisse devri yolu ile kooperatif ortaklığına giriş talebinin reddedildiği tarihten (20/07/2010) dava tarihine (13/10/2015) kadar geçen sürede davalı kooperatifin bu kararı hakkında bir girişimde bulunulmadığı anlaşılmakta ise de, bu hususta yasal olarak öngörülmüş bir süre olmadığından, talebin bu dava içinde incelenmesinin mümkün olduğunun düşünüldüğü, mevcut delillerin, kooperatif ortaklığının davacının annesi ... tarafından usulüne uygun şekilde devir alınmış olması sebebiyle, davacının tek mirasçı sıfatı ile davalı kooperatif ortağı durumuna geçtiğini gösterdiği, bu sebeplerle tespit talebinin yasal hükümlere uygun olduğunun düşünüldüğü, tapu
 iptali ve tescil talebi yönünden yapılan incelemede ise; dava konusu dairenin 01/10/2015 tarihinde ferdileşme yolu ... oğlu ... adına tescil edildiği ve davanın açıldığı tarihten iki gün sonra 15/10/2015 tarihinde satış yolu ile ...'e (...) devredildiği ve halen adı geçen adına tapuda kayıtlı bulunduğunun anlaşıldığı, davacı tarafından verilen 26/10/2015 tarihli dilekçe ile, yeni malik ...'in davaya dahil edilmesi talep edilmiş olup 01/07/2016 tarihli oturumda davacı vekilinin, davanın daireyi devralan yeni malike karşı tapu iptali davası olarak devam ettirmek istediklerini bildirdiği, dava konusu dairenin, davalı kooperatif yönetim kurulu tarafından dava tarihinden önce 18/09/2015 tarihinde davalı ...'e tahsis edilmiş ve ferdileşme yolu ile yine dava tarihinden önce 01/10/2015 tarihinde tapuda tescil işlemi yapılmış ve daha sonra da davaya dahil edilen ...'e satış yolu ile devredilmiş olduğundan davalı ... aleyhine tapu iptali ve tescil kararı verilebilmesinin adı geçenin iyi niyetli olmadığının tespitine bağlı olduğu, mevcut deliller adı geçen davalının iyi niyetli olup olmadığının tespiti için yeterli olmadığından bu konuda delil ibrazı ve değerlendirilmesinin mahkenin
@@ -82,6 +88,8 @@ Dava dışı ... ve davacının murisi ... arasında yapılan Büyükçekmece ..
 
 ## İstanbul BAM 17. HD 2023/1261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974467500)
+
 İLK DERECE MAHKEMESİ KARARI İlk derece mahkemesince, davacının talebi taraflar arasında imzalanan 30/12/2021 tarihli Geçici Devir Sözleşmesine dayanmakta olup davalı yan aynı zamanda davacı yana tebliğ edilmiş ihtarnameyi de mahkememize sunmuştur. Durum ve koşullar gerektirdiğinden tüm dosya kapsamı dikkate alınarak bir miktar teminat mukabilinde davacının ihtiyati tedbir talebinin kabulüne karar verilmesi gedektiği gerekçesi ile davacı ... davalı Şirkete devredilen hisselerle sınırlı olmak üzere ... hissesinin dava sonuçlanıncaya kadar 3. kişilere devir ve temlikinin önlenmesi amacıyla ihtiyati tedbir konulmasına karar verilmiştir.
 
 …
@@ -90,6 +98,8 @@ Dava dışı ... ve davacının murisi ... arasında yapılan Büyükçekmece ..
 HMK’nin 391/3. maddesi uyarınca ihtiyati tedbir talebinin reddi kararına karşı ve HMK'nin 394/5. Maddesi uyarınca ihtiyati tedbir kararına itiraz hakkında verilen karar karşı kanun yoluna başvurma olanağı getirilmiştir.HMK'nin "İhtiyati Tedbirin Şartları" kenar başlıklı 389. maddesinde “(1) Mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde, uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir.(2) Birinci fıkra hükmü niteliğine uygun düştüğü ölçüde çekişmesiz yargı işlerinde de uygulanır.” hükmü yer almaktadır.
 
 ## İzmir BAM 20. HD 2023/726 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892013000)
 
 Davacı vekili dava dilekçesinde özetle; davalı kooperatifin 31/01/2015 tarihinde yapılan olağan genel kurulunda uygulanan gündemin 14. Maddesi gereği İzmir 12. Noterliğinin gözetiminde çekilen kura sonucu ...
 
@@ -116,6 +126,8 @@ Davalı vekilinin istinaf itirazlarının KABULÜ ile, İzmir 3. Asliye Ticaret 
 
 ## İzmir BAM 20. HD 2023/669 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889488900)
+
 Davalı vekili cevap dilekçesinde özetle; hem iddia edilen her bir alacak için 5 yıllık zamanaşımının dolması, hem de esası bakımından davanın reddini talep ettiklerini, üyelikten çıkma kararının iptal edilmesinin kanunen mümkün olmadığını, müvekkilinin kooperatif üyeliğinin 19.05.2008 tarihinde edinilen mülkle birlikte ...'e devredildiğini, davacı tarafça da doğrulanan ve sunulan aynı tarihli 64 sayılı Kooperatif Yönetim Kurulu kararıyla, müvekkilin üyeliğinin son bulduğunun tescil edildiğini, nitekim, davacı kooperatifin müvekkiline İzmir 20.
 
 …
@@ -141,6 +153,8 @@ Davalı vekilinin İzmir 4. Asliye Ticaret Mahkemesi'nin 2016/1436 Esas - 2020/2
 
 ## Ankara BAM 21. HD 2023/647 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899157400)
+
 Davalılar ......
 
 …
@@ -164,6 +178,8 @@ Somut olaya gelince; davacı yanca, muris ...'nın son eşi olan ...'dan olma o�
 Davalılar vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2023/415 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881867200)
 
 2000 7 yılı bilançosunda kesinleşen genel gider kalemlerinden 70.000 TL'nin 58 üyeye bölüştürülmesi sonucunda her bir üye yönünden 1.206,90 TL gider bedeli ödenmesi gerektiği nazara alındığında işbu hesaplanan 1.206,90 TL'nin davacının ödediği 57.985 ,51 TL den mahsup edilmesi sonucunda bakiye 56. 778 (56.778,10 TL) TL miktarı nazara alınarak alacak miktarının tespit edildiği anlaşılmaktadır.Faiz yönünden ise, yapılan incelemede 01.10.2007 tarihli yapılan olağanüstü genel kurulda ortaklıktan çıkarma kararları ortaklıktan çıkan, çıkarılanların geri iade alacağının 36 ay sonra ödenmesi yönündeki erteleme kararının alacağın muacceliyet tarihini etkilemeyeceği nazara alınması gerekmektedir. Emsal nitelikte yer alan Yargıtay 23. Hukuk Dairesi'nin 23/01/2015 tarihli 2014/10844 E. 2015/430 K. sayılı ilamında;
 "...Kooperatif üyeliğinden ayrılan ortak, ödemiş olduğu aidatın tamamını değil, 1163 sayılı Kooperatifler Kanunu'nun 17/1. maddesi ve anasözleşmenin 15/1. maddesi gereğince, ayrıldığı yıl sonu bilançosuna göre hesaplanacak olan masraf hissesi düşüldükten sonra bakiyesinin iadesini talep hakkını haiz olup, ayrıldığı yıl sonu bilançosunun genel kurulca kabulü suretiyle kesinleşmesinden itibaren bir ayın sonunda bu alacak temerrüt ihtarına gerek kalmaksızın muaccel olur ve talep edilebilir. Aynı Kanun'un 17/2. maddesi uyarınca kooperatifin mevcudiyetini tehlikeye düşüreceği gerekçesiyle ödemelerin 3 yıla kadar geciktirilmesine ilişkin alınan bir kararın, anılan aynı genel kurulda alınması ve mahkemece, ödemenin kooperatifin mevcudiyetini tehlikeye düşürecek nitelikte olduğunun bilirkişi raporu ile yargılama sırasında saptanması halinde, erteleme kararındaki süre geçmeden önce açılan dava, ödemeleri geciktirme süresinden önce (erken) açıldığı gerekçesiyle reddedilmelidir. Diğer anlatımla, erteleme kararı, kooperatife sadece yapacağı geri ödemeleri 3 yıla kadar geciktirme hakkı verir ise de, alacağın muacceliyet tarihini etkilemez.

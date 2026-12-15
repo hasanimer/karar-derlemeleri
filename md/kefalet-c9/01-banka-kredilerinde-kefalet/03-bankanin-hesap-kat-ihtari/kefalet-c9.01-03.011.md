@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2026/232 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198241500)
+
 A.Ş. arasında 31.03.2017 tarihinde 4.000.000 TL limitli genel kredi sözleşmesi ve 50.000 TL limitli şirket kredi kartı sözleşmesi imzalandığı, davalılar ... ve ...'ün bu sözleşmeleri müteselsil kefil sıfatıyla aynı limitle imzaladıkları, davalı kefillerin sözleşmelerin akdedildiği tarihlerde kredi borçlusu şirketin ortağı ve yetkilisi oldukları, anılan genel kredi sözleşmeleri kapsamında dava dışı kredi borçlusuna iskonto kredisi, kredili mevduat hesabı, taksitli ticari kredi kullandırıldığı, borcun ödenmemesi üzerine banka tarafından Beşiktaş ...Noterliğinin 07.12.2018 tarih ve ... yevmiye sayılı ihtarname ile hesap kat edilerek davalılara borcun 1 gün içinde ödenmesi ihtar edildiği anlaşılmıştır.Karar tarihinde yürürlükte bulunan Mevduat ve Kredi Faiz Oranları ve Katılma Hesapları Kâr ve Zarara Katılma Oranları Hakkında 2020/3 sayılı Tebliğin 4/1.
 Maddesinde Bankalarca, Türkiye Cumhuriyet Merkez Bankası kaynaklı reeskont ve avans kredileri dışındaki kredilere uygulanacak faiz oranları serbestçe belirleneceği; ikinci fıkrada ise kredili mevduat hesaplarında uygulanacak azami akdi ve gecikme faiz oranları 23.02.2006 tarihli ve 5464 sayılı Banka Kartları ve Kredi Kartları Kanununun 26. maddesi uyarınca Türkiye Cumhuriyet Merkez Bankası tarafından belirlenen azami oranları geçemeyeceği düzenlenmiştir. Ayrıca Tebliğin 6/1. maddesinde, bankalarca serbestçe belirlenen mevduat ve kredi işlemlerinde uygulanacak azami faiz oranları ile katılma hesaplarında uygulanacak kâr ve zarara katılma azami oranları, uygulamaya konulmadan önce Türkiye Cumhuriyet Merkez Bankasına tespit edilecek esaslar çerçevesinde bildirilmesi gerektiği düzenlenmiştir.
 
@@ -30,6 +32,8 @@ Maddesinde Bankalarca, Türkiye Cumhuriyet Merkez Bankası kaynaklı reeskont ve
 Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2026/231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198325800)
 
 Borçlu temerrüde düşürülmeden temerrüt faizi istenemez.HMK'nın 282. maddesinde "Hakim bilirkişinin oy ve görüşünü diğer delillerle birlikte serbestçe değerlendirir." yasal düzenlemesi yer almaktadır.Davacı vekili tarafından ileri sürülen istinaf sebebi, yargılama aşamasında sunulan bilirkişi kök raporuna karşı itiraz dilekçesinde de ileri sürülmüş , bilirkişi ek raporunda söz konusu itirazlar değerlendirilmiş ve Mahkemece bilirkişi ek raporu hükme esas alınarak karar verilmiştir.Somut olayda kat ihtarnamesi tarihi ile temerrüt tarihi arasında işleyen akdi faizin asıl alacağa eklenerek hesaplama yapılması, uygulanan faiz oranlarının taraflar arasındaki sözleşmeye, bankaca uygulanan fiili faiz oranlarına ve mevzuata uygun olması ve davalı kefil ...'a kat ihtarının usulüne uygun olarak tebliğ edilmemesi sebebiyle davalının icra takip tarihinde temerrüte düştüğü kabul edilerek temerrüt faizinin bu tarihten itibaren başlatılması yerinde olup, bu doğrultuda düzenlenen hüküm kurmaya ve denetime elverişli bilirkişi ek raporuna göre mahkemece davanın kısmen kabulüne karar verilmesinde isabetsizlik yoktur. HMK'nın 355.
 Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılan istinaf incelemesi sonunda; ilk derece mahkemesi kararının usul ve esas yönünden hukuka uygun olduğu anlaşıldığından davacı vekilinin yerinde görülmeyen istinaf başvurusunun reddine karar vermek gerekmiştir …
@@ -66,6 +70,8 @@ Buna karşılık bu davalarda, borç tamamen itfa edilmedikçe dava tarihinden s
 
 ## Ankara BAM 21. HD 2026/220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200485300)
+
 Davacı dava dilekçesinde özetle; Bankanın Ankara Ticari Şubesi ile dava dışı asıl kredi borçlusu ... İnşaat ve Tic.A.Ş. arasında davalıların müteselsil kefaleti ile Genel Kredi ve Teminat Sözleşmesi imzalanıp bu sözleşme uyarınca kredi hesapları açılarak krediler kullandırıldığını, dava dışı kredi borçlusunun kredi borçlarını ödememesi üzerine kredi hesaplarının kapatılarak davalı borçlulara Ankara 54. Noterliği vasıtası ile 04/01/2019 gün ve 00447 yevmiye numaralı ihtarname gönderilerek alacağın ödenmesi, gayrinakdi alacağın depo edilmesi ihtar edilmiş ise de bir netice alınamadığını, bunun üzerine davalı borçlular aleyhine 20/03/2019 tarihinde Ankara 16.
 
 …
@@ -90,6 +96,8 @@ Davacı tarafın istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince E
 
 ## İstanbul BAM 45. HD 2026/220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198116400)
+
 Alacaklılar arasında eşitlik esasına dayalı bir ödeme sağlanır ve borçlu iktisadi faaliyetlerine devam eder. Böylece borçlu, piyasadaki varlığını sürdürürken, piyasadaki istikrar ve istihdam imkanları da korunmuş olur. (Yargıtay 23.Hukuk Dairesi 2020/1165 E 2021/123 K sayılı ilam)Borçlu hakkında kesin mühlet verilmesinden sonra komiser tarafından İİK'nin 288. maddesinde; yapılacak ilanla alacaklılar alacaklarını bildirmeye davet olunacağı (İİK.m.289), İİK'nin 300. maddesinde; komiser, iddia olunan alacaklar hakkında borçluyu açıklamada bulunmaya davet edeceği, İİK'nin 302/6. maddesinde; çekişmeli alacakların hesaba katılıp katılmamasına ve ne oranda katılacağına mahkemenin karar vereceği düzenlenmiştir. Burada konkordatoyu inceleyecek olan mahkemenin bu talep üzerine vereceği karar, sadece konkordatonun nisabına dahil olmak bakımından bir sonuç doğuracaktır. Mahkemenin çekişmeli alacağın konkordatoya dahil olmasına ilişkin kararı maddi anlamda kesin hüküm teşkil etmeyecektir.
 Nitekim İİK 302/6 maddesinde çekişmeli alacaklılar bakımından ileride mahkemenin vereceği hükümlerin saklı olduğu ifade edilmiş olup bu bağlamda İİK 308/b bendinde alacakları itiraza uğramış olan alacaklıların, tasdik kararının ilan tarihinden itibaren bir ay içinde dava açabileceği hüküm altına alınmıştır.Somut davada, maliyetlerin artması, piyasa genelindeki talep düşüklüğü, yüksek faiz giderlerinin müvekkili şirketleri finansal dar boğaza soktuğunu, Covid-19 salgını ile dünya ve ülke genelinde yaşanan olağanüstü durumun küresel çapta bir kriz meydana getirdiğini belirterek tüm bu sebeplerden dolayı 2004 sayılı İİK'nun 285 ve devam eden maddeleri gereğince konkordato talebinde bulunulduğu, davacı gerçek kişilerin tasdikten sonra başlamak kaydıyla 3 yılda (36 ay) eşit taksitler halinde ödeme yapmayı taahhüt ettiği, alacaklılar toplantısı ve iltihak süresi sonunda konkordato teklifinin İİK 'nun 302 maddesinde aranan çoğunluk ile kabul edildiği, teklif edilen tutarın borçluların kaynakları ile orantılı olduğu anlaşılmaktadır.
 
@@ -98,6 +106,8 @@ Nitekim İİK 302/6 maddesinde çekişmeli alacaklılar bakımından ileride mah
 Alacaklı ... Bankası A.Ş vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2026/219 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198252700)
 
 İcra Müdürlüğü'nün ... sayılı takip dosyasında "şirket kredi kartı alacağı, tüzel kredili mevduat hesabı alacağı, ihtiyaç kredileri" sebebine dayalı olarak 4.517,16 TL şirket kredi kartı alacağı (asıl alacak), 3.172,90 TL işlemiş faiz, 158,63 TL BSMV olmak üzere toplam 7.848,69 TL ile 18.317,50 TL tüzel kredili mevduat hesabı (asıl alacak), 11.548,36 TL işlemiş faiz, 577,42 TL BSMV olmak üzere toplam 30.443,28 TL ve 438.889,76 TL ihtiyaç kredisi (asıl alacak), 493.098,13 TL işlemiş faiz, 24.654,90 TL BSMV, 1.454,51 TL diğer masraf olmak üzere toplam 958.097,30 TL alacağın tahsili istemiyle 17.07.2019 tarihinde ilamsız icra takibi başlatılmış, davalı borçluların itirazı üzerine takip durmuştur. Davacı tarafça, 2004 sayılı İcra ve İflas Kanunu(İİK)'nun 67. maddesi uyarınca itirazın iptaline karar verilmesi istemiyle eldeki dava açılmıştır.
 
@@ -110,6 +120,8 @@ hesaplandığı, TCMB'nin 01.10.2018 tarihinde (kredi hesaplarının kanuni taki
 Davacı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2026/209 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196794700)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 12/01/2023 tarih ve 2021/106 Esas - 2023/13 Karar sayılı kararında; "Dava, kredi sözleşmesinden kaynaklanan ilamsız icra takibine vaki itirazın İİK'nın 67/1. maddesi uyarınca iptali istemine ilişkindir.İstanbul Anadolu 18. İcra Dairesi’nin ... sayılı genel haciz yoluyla ilamsız takip dosyasının incelemesinde, alacaklının ...
 
@@ -145,6 +157,8 @@ alacaklarına ilişkin olarak bu alacak kalemlerinin reddedilen kısmı üzerind
 
 ## İstanbul BAM 43. HD 2026/169 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195952200)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "davacı tarafından davalılar aleyhine yapılan ilamsız icra takibine yönelik itirazın iptali davasında, icra takibinden sonra ancak dava tarihinden önce borca mahsuben 1.081.737,96TL tahsilat yapıldığı, iş bu tahsilat dikkate alındığında bilirkişi tarafından düzenlenen 25/07/2021 tarihli raporda da belirtildiği üzere davacı bankanın dava tarihi itibariyle 2.317.392,90TL asıl alacak, 411.252,52TL işlemiş faiz, 350,94TL ihtarname masrafı olmak üzere toplam 2.728.996,36TL olduğu, takibin dava tarihi itibariyle bu miktar üzerinden devamına, asıl alacağa dava tarihinden itibaren %49,50 oranında faiz uygulanmasına, davadan önce yapılan ödemenin mahsubundan sonra itiraza konu bakiye olan 1.521.899,00TL'nin %20'si üzerinden hesaplanan 304.379,00TL icra inkar tazminatının davalılardan tahsiline, ..." karar verilmiştir.
 
 …
@@ -160,6 +174,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu 
 
 ## İstanbul BAM 12. HD 2026/167 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191855300)
+
 Uygulanan akdi faiz oranları davacı banka tarafından sunulan faiz tablosundaki oranların altında kalmaktadır.Diğer taraftan davalı kefil yönünden temerrüt takiple gerçekleştiğinden takip tarihinden itibaren alacağa temerrüt faizi uygulanmasına karar verilmesi gerekirken akdi oranlarda faize hükmedilmesi davalı lehine olup, davalının bu istinaf nedeni de yerinde değildir.Yine hükmedilen alacak likit ve belirlenebilir nitelikte olduğundan icra inkar tazminatının koşulları oluşmadığına dair istinaf nedenleri isabetli görülmemiştir.Kredi kartı alacağı yönünden yapılan değerlendirme ise kredi kartı işlemlerinde uygulanacak azami faiz oranları hakkındaki Tebliğ (2006/1) RG nin 2 Nisan 2006 tarih ve 26127 sayılı nüshasında yayınlanarak yürürlüğe girmiş ve kredi kartı işlemlerinde uygulanacak azami faiz oranları Merkez Bankası tarafından belirlenmeye başlamış, 25.5.2013 tarih ve 28657 sayılı RG de yayınlanan 2013/8 sayılı tebliğ ile KMH kredilerinde uygulanacak azami akdi ve gecikme faizi oranları kredi kartlarına uygulanan akdi ve gecikme faizi oranlarını geçemeyeceği düzenlenmiştir.
 Yine 3.8.2013 tarihli 28727 sayılı RG de yayınlanan 2013/10 sayılı tebliğ ile 2006/1 sayılı tebliğin 3.maddesinden sonra 3/A maddesi eklenerek "Kurumsal kredi kartı işlemlerinde uygulanacak azami faiz oranları hakkında tebliğin 3.madde hükümleri uygulanır." denilmiştir. Buna göre kurumsal kredi kartı dahil olmak üzere, KMH kredileri de 2006/1 sayılı tebliğ hükümlerine tabi tutulmuştur.Hesabın kat edildiği ve takibin başlatıldığı 2012 yılı itibariyle TCMB tarafından belirlenen azami faiz oranlarına ilişkin Tebliğ hükümleri kurumsal kredi kartları yönünden geçerli olmadığı anlaşılmakta ise de temlik eden banka tarafından sunulan faiz tablosunda kredi kartları ile ilgili faiz oranlarına yer verilmemiş olup, bankaca daha yüksek oranda faiz uygulandığı ispat edilemediğinden TCMB tarafından belirlenen kredi faiz oranlarının dikkate alınmasında zorunluluk bulunmaktadır. Hesabın kat edildiği ve icra takibinin başlatıldığı tarih itibariyle kredi kartı için akdi faiz oranı (2,34X12=) 28,08 olarak belirlenmiştir. Buna göre değerlendirme yapıldığında;
 
@@ -168,6 +184,8 @@ Bu durumda davacının davadaki talebi 187.954,64-TL olduğu halde itiraz niteli
 Faizi (ve Bsmv'yi ) aşan ödeme tutarının ise ana para alacağından mahsubu neticesinde ticari artı para kredisi nedeniyle davacının 16/07/2012 tarihi itibariyle alacağı 18.055,46-TL asıl alacak olarak hesaplanmıştır.Ödeme tarihiAsıl alacak Faiz BsmvÖdenen tutar Bakiye 03/07/2012 18.721,73 655,26 32,76 809,43 18.600,32 04/07/2012 18.600,32 18,600,93 371 18.248,85 16/07/2012 18.248,85 218,99 10,94 423,32 18.055,46 İşlek krediler için ise 03/07/2012 tarihinde 6.778,57-TL ve 1.981,40-TL olmak üzere toplam 8.759,97-TL ödeme yapılmıştır. Ödemenin yapıldığı 03/07/2012 tarihi itibariyle 1.işlek kredi nedeniyle 53.907,15-TL asıl alacak, 786,15-TL işlemiş faiz, 39,30-TL BSMV, 2.
 
 ## İstanbul BAM 12. HD 2026/149 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193268200)
 
 26/07/2010 tarihinde 75.000-TL limitli KMK tahsis edildiği, aynı tarihte 45.000-TL'lik kısmının, 29/07/2010 tarihinde ise 30.000-TL'lik kısmının kasa yoluyla ödendiği, davalının bu fişlerdeki imzaların kendisine ait olduğunu kabul ettiği; kredinin ... ve ... tarafından kullanıldığı; davalının kredi ödeme fişlerini imzalarken muhteviyatını bilmediği ve kredi tahsis edildiğinden haberi olmadığına ilişkin somut bilgi bulunmadığı; davalının kefaleti dışında teminat bulunmadığı ve krediyi ödeme niyeti olmadığı dikkate alındığında, anapara alacağının banka zararına dönme ihtimali olduğu; banka müdürünün bankayı zarara sokacak şekilde görev/yetkilerini kötüye kullanarak dava dışı şirket üzerinden ... ve ...'a kredi kullandırılması sebebiyle kusurlu bulunduğu;
 (davalı) ...'nın kredi ödeme işlemlerinin fişlerini imzalarken bunların muhteviyatını bilmediği ve kredi tahsis edildiğinden haberi olmadığı yönündeki ifadelerini teyit edecek somut bilgilere ulaşılamadığı, ...'nın kredi kullanımından bilgisi olmadığı yönündeki beyanının gerçekçi olması, aksi ihtimale göre daha düşük bulunduğunu, söz konusu kredi borcundan sorumlu olduğunu görüşü edinilen ...'nın kredi tutarını ... ve ...'dan tahsil edilememesine bağlı olarak borcun kendisi üzerinde kalmış olması sebebiyle söz konusu şikayette bulunmuş olmasının da ihtimal dahilinde olduğu kanısına varıldığı, ... firmasından olan alacaklar için ...'nın kefaleti dışında bir teminatın bulunmadığını, ...'nın krediyi ödeme niyeti olmadığı dikkate alındığında 75.199-TL anapara alacağının banka zararına dönüşmesi ihtimalinin yüksek olduğu kanaati edinildiği, netice itibariyle şube müdürünün bankayı zarara sokacak surette görev/yetkilerini kötüye kullanarak ... firması üzerinden ... ve ...'a kredi kullandırması sebebiyle kusurlu bulunduğu, öte yandan ...'e ... firmasının ortaklık paylarını devralmasından daha önce, gerçek dışı bir gelir belgesine istinaden 07/01/2011 tarihinde 20.000-TL limitli ... tahsis

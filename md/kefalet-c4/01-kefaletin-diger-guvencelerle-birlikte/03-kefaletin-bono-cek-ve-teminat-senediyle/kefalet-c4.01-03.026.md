@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2023/1254 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/950100400)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili banka ile davalı .... Şti arasında 06.09.2017 tarihinde GKS imzalandığını, diğer davalılar ... ve ...’in işbu sözleşmeyi müteselsil kefil olarak imzaladıklarını, kredi borcunun ödenmemesi üzerine hesabın 02.01.2019 tarihinde noter ihtarı ile kat edildiğini, kat tarihindeki nakit alacak toplamının 265.606,59 TL, depo edilmesi gereken çek yaprağı blokaj bedelinin 16.000,00 TL olduğunun davalılar bildirildiğini ve alacağın tahsili için Ankara 12. İcra Müdürlüğünün 2019/9655 sayılı dosası ile icra takibi başlatıldığını, davalıların borca itiraz etmeleri nedeniyle takibin durduğunu, davalıların itirazının haksız ve kötü niyetli olduğunu, dava tarihi itibariyle depo edilmesi gereken çek blokaj bedelinin 8.120,00 TL olduğunu belirterek, davalıların itirazının iptaline ve %20 oranında icra inkar tazminatının tahsiline karar verilmesini istemiştir.
 
 …
@@ -35,6 +37,8 @@ rağmen gerek bilirkişi raporunda gerekse gerekçeli kararda gayrinakit alacağ
 "muacceliyet tarihindeki güncel kredilerin faiz oranı" yerine "kredilerin kullandırım tarihi itibari ile faiz oranı" dikkate alınarak hesaplama yapıldığını, bu nedenle temerrüt faizi hesabının tamamı hatalı olduğunu, son olarak yerel mahkeme tarafından vekalet ücretinin hesaplanmasında da hataya düşüldüğünü, reddedilen kısım yönünden vekalet ücretinin hesaplanması sırasında gayrinakit risk nakit risk gibi hesaplandığını, bu nedenlerle yerel mahkeme kararının bozulmasını talep etmiştir.
 
 ## Ankara BAM 21. HD 2023/1249 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947483000)
 
 Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, davacıların müvekkili bankanın ... Şubesinin müşterisi olduğunu, yine ...
 
@@ -58,6 +62,8 @@ Konya 1. Asliye Ticaret Mahkemesi'nin 29/03/2019 tarih ve2017/489 Esas 2019/301 
 
 ## İstanbul BAM 13. HD 2023/1246 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929931600)
+
 Dava, davalı şirketin iflası istemine ilişkin olup, yargılama devam ederken 09/10/2014 tarihinde davalı şirketin ticaret sicilinden re'sen terkin edildiği anlaşılmaktadır.
 
 …
@@ -74,6 +80,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-Davalı ... vekilinin istinaf ba
 
 ## İzmir BAM 11. HD 2023/1227 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932244900)
+
 Dava, itirazın iptali istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kabulüne karar verilmiştir.
 
 …
@@ -89,6 +97,8 @@ Noterliğinin 10.10.2012 tarih ve 16518 yevmiye sayılı hisse devir sözleşmes
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2023/1226 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954573500)
 
 İlk Derece Mahkemesi Kararı: Mahkemece; "Davanın KISMEN KABULÜ İLE 20/02/2015 tanzim tarihli 30/04/2015 vadeli 26.000,00-TL bedelli senet yönünden davacının davalı ... Taş.
 
@@ -109,6 +119,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davalı ... Taş. Tur. S
 
 ## İstanbul BAM 13. HD 2023/1163 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916176500)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi'nin 12/04/2023 tarih ve 2023/29 D. İş - 2023/35 Karar sayılı ek kararı ile; " htiyati haciz talebinin kabulü ile; 01.07.2020 ödeme tarihli, 27.06.2018 düzenleme tarihli, 1/1 nolu, 50.000 Dolar bedelli senet aslı üzerinden alacağın % 15 oranında teminat yatırılması halinde ihtiyati hacze itiraz eden karşı taraf ... aleyhine ihtiyati haciz talebinin kabulüne karar verildiği ve kararın İstanbul ...İcra Müdürlüğü'nün ...
 
 …
@@ -123,6 +135,8 @@ görünen şirket yetkisinin imzasının olmadığını, senet kefili olarak mü
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-İhtiyati hacze itiraz edenin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2023/1160 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967839500)
 
 Ancak mahkemece, talep edilen ve hükmedilen bu miktarın ne kadarının asıl alacak, ne kadarının işlemiş faiz olduğu davacıya açıklattırılmadığı gibi hükümde de belirtilmediğinden oluşturulan hüküm, 6100 sayılı HMK'nun 297. maddesine aykırı olmuştur.Ayrıca davaya konu icra takibine dayanak alacağın hangi genel kredi sözleşmesine dayandırıldığının yazılı olmamasına ve davalıların 04.07.2012 tarihli kredi sözleşmesinde müteselsil kefil sıfatıyla imzalarının bulunmamasına göre davalıların sorumluluklarının tespiti için takip ve dava konusu alacağın hangi genel kredi sözleşmesi kapsamında kullandırıldığının tespit edilmesi zorunludur. Bu tespit yapılmadan düzenlenen bilirkişi raporunun hükme esas alınması doğru olmamıştır. Öncelikle talep edilen miktarın ne kadarının asıl alacak, ne kadarının işlemiş faiz ve fer'ileri olduğu hususunun mahkeme tarafından davacıya açıklattırılması, İstanbul ...
 İcra müdürlüğünün ... esas sayılı icra dosyası getirtilerek bankacı bilirkişi vasıtasıyla banka kayıtları üzerinde inceleme yaptırılarak takip ve dava konusu kredinin hangi sözleşme kapsamında kullandırıldığı, davalıların müteselsil kefil olup olmadıkları, bu kapsamdaki davalı itirazları değerlendirilerek bir karar verilmesi gerekirken Mahkemece eksik incelemeyle davanın kabulüne karar verilmesi isabetli görülmemiştir. HMK'nın 355. maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılan istinaf incelemesi sonunda, Mahkemece eksik inceleme ile davanın sonuçlandırılması isabetli görülmemiş ve bu nedenle davalılar vekilinin istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararının kaldırılarak, kararın kaldırılma sebebine göre davalılar vekilinin sair istinaf sebepleri bu aşamada incelenmeksizin davanın yeniden görülmesi için dosyanın kararı veren mahkemeye gönderilmesine karar verilmiştir.
@@ -140,6 +154,8 @@ Maddesinde dava dışı ...'nin %50 ortağı olan davacının şirket hisselerin
 sözleşme hükümleri de dikkate alınarak, taraf iddia ve savunmaları çerçevesinde, taraflarca bildirilen deliller toplanarak sonucuna göre bir karar verilmesi gerekirken hatalı değerlendirme ve eksik inceleme ile yazılı şekilde karar verilmesi yerinde olmadığından davacının istinaf talebinin kabulü ile HMK'nın 353/1.a.6 maddesi gereğince ilk derece mahkemesi kararının kaldırılmasına, dosyanın mahkemesine gönderilmesine ilişkin aşağıdaki şekilde hüküm kurulmuştur.
 
 ## Adana BAM 9. HD 2023/1111 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972264300)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın Adana Ticari Merkez Bankacılık Şubesi ile dava dışı borçlulardan ... ... İnş. Taah.
 
@@ -161,6 +177,8 @@ Dava dışı borçlu ... ... İnş. Taah. San. Ve Tic. Ltd. Şti. ile davacı ba
 İİK'nun 67/2 maddesine göre, davalılar lehine kötü niyet tazminatına hükmedilebilmesi için takibin haksız ve kötü niyetli olmasının gerektiği, somut olayda; davalıların, haklarında başlatılan takip tarihinde davacı bankanın iddia ettiği gibi bir kefillikten kaynaklanan borçlarının bulunmadığı, bu durumun da banka yetkili ve çalışanlarınca basit bir tespit ile ortaya konabileceği, bu nedenle basiretli bir tacir gibi davranması gereken davalı bankanın kötü niyetli olduğu anlaşıldığından, davacı vekilince ileri sürülen istinaf sebeplerinin yerinde olmadığı anlaşılmıştır.
 
 ## Ankara BAM 27. HD 2023/1083 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960573100)
 
 Bu teminatlar, işin sonunda tüm sistemlerin çalışır vaziyette tesliminden sonra ve kabulde madde 13’de yer alan şartlara göre yükleniciye iade edilecektir.
 Sözleşme teminatı olarak 42.000,00 USD tutarında teminat senedi sözleşme imzalanmasında yüklenici tarafından işverene teslim edilecektir." düzenlemesi bulunduğunu, bu madde uyarınca sözleşmenin imzalanmasıyla birlikte ve aynı anda, verilecek avanslar için 12.000,00 USD, 7.000,00 USD ve 7.000,00 USD miktarlı ve sözleşme teminatı olarak 42.000,00 USD miktarlı, tanzim tarihi ve miktarları rakamla doldurulan, diğer kısımları boş bırakılmış haliyle davacıların keşideci ve kefil olarak imzalamış oldukları senetleri, vereceği avansların ve sözleşmenin teminatı olarak davalıya verdiklerini, taraflar arasında bu sözleşme dışında başkaca hiçbir ticari ve şahsi ilişki bulunmadığını, davalı tarafından icra takibine konulan bu senetlerin sözleşme uyarınca yapılacak avans ödemelerine karşılık teminat olarak alındığını, bu senetlerin davalı tarafından sonrasında sözleşmeye ve hukuka aykırı bir şekilde teminat olarak alınmasına karşın nakden, vade tarihi ve diğer boş kısımları yazılmak ve kendisini alacaklı/lehdar göstermek suretiyle doldurulduğunu ve takibe konulduğunu, davalının, senetlerin teminat senedi olmadığını, verdiği ödünç para karşılığı alındığını iddia ettiğini, davalının bu iddiasının

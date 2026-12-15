@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2009/15046 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896213800)
+
 İncelenen dosya kapsamına göre, mahkemece yaptırılan keşifte görev alan orman bilirkişinin hükme dayanak alınan raporunda, taşınmazın 1958 tarihli memleket haritasında açık alanda kaldığı ve orman sayılmayan yerlerden olduğu bildirildiğinden ve dava dilekçesinde orman iddiasından başka mera, yaylak, kışlak gibi devletin hüküm ve tasarrufu altındaki yer iddiası yer almadığından, davanın reddine karar verilmişse de; delillerin takdirinde yanılgıya düşülmüştür. Şöyle ki; bilirkişi raporuna ekli memleket haritasının incelenmesinde, taşınmazın güneyindeki orman parseli ile aynı görünümde olduğu ve üç yönü bu parselle çevrili bulunduğu ve bu parselin devamı niteliğinde olup, bu haliyle orman bütünlüğünü bozduğu, ziraat bilirkişi raporuna göre imar ve ihya edilmediği ve mera niteliğinde olduğu, zilyetlikle kazanılmaya elverişli olmadığı ve devletin hüküm ve tasarrufu altındaki yerlerden olduğu ve davalıların zilyetliklerinin de bulunmadığı bildirildiği halde, taşınmazın davalı gerçek kişi adına tesciline karar verilmesi doğru değildir. 3402 Sayılı Yasanın 30/2 maddesi gereğince, kadastro hakimi taşınmazın gerçek niteliğini belirleyerek doğru sicil oluşturmak zorundadır.
 Yukarıda açıklanan nedenlerle; dava konusu taşınmazın keşifte belirlenen niteliğine ve bitişik 394 sayılı parselle itirazlı olduğuna göre, toplam deliller buna göre değerlendirilip karar verilmesi gerekirken, taşınmazın özel mülke dönüşmesini sağlayacak şekilde davalı gerçek kişi adına tescil edilmesine karar verilmesi usul ve yasaya aykırıdır.
 
@@ -28,11 +30,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davalı Hazine ve Orman Yönetiminin t
 
 ## Yargıtay 20. HD 2009/5003 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897281600)
+
 4342 Sayılı Mera Yasasının 4/1. Maddesi gereğince “Mera, yaylak ve kışlakların kullanma ... bir veya birden çok köy veya belediyeye aittir. Bu yerler Devletin hüküm ve tasarrufu altındadır.” Resmi belge niteliğindeki eski tarihli memleket haritası, amenajman planı ve ... fotoğrafları ile kesinleşmiş orman kadastrosunun uygulanmasına dayalı araştırma, …
 
 inceleme ve keşif sonucu düzenlenen uzman bilirkişi raporlarıyla çekişmeli parsellerin eski tarihli haritalarda orman olarak nitelendirilmediği ve kesinleşmiş orman kadastrosu sınırları dışında bırakıldığı belirlenerek, her ne kadar yerel bilirkişi ve tanıklar çekişmeli parsellerin Ürün Yaylasında bulunduğunu bildirmişler, eski tarihli haritalarda çekişmeli parsellerin bulunduğu yer ..., ... ve Ürün Yaylası olarak adlandırılmış, H.Y.U.Y.nın 238/2. maddesinin “Maruf ve Meşhur olan hususlar münazaalı sayılmaz.” hükmü gereğince dava konusu parsellerin bulunduğu ..., ...başı ve Ürün Yaylası gibi aynı bölgede bulunan yaylalar, sadece bölge halkı tarafından bilinmeyip, herkesin bildiği ve tanıdığı, yurt genelinde maruf yerlerdense de Hazinenin dava açmadığı yada davaya katılmadığı da gözetilerek davanın reddine karar verilmesinde isabetsizlik bulunmadığına göre …
 
 ## Yargıtay 20. HD 2008/17776 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/902216300)
 
 4342 Sayılı Mera Yasasının 4/1. Maddesinin gereğince “ Mera, yaylak ve kışlakların kullanma ... bir veya birden çok köy veya belediyeye aittir. Bu yerler Devletin hüküm ve tasarrufu altında.” Olduğu gibi, çekişmeli taşınmazda ve aynı bölgedeki benzer taşınmazlar için yapılan keşiflerde yerel bilirkişi ve tanıklar bu taşınmazların ... Yaylasında bulunduğunu bildirdikleri, eski tarihli haritalarda çekişmeli taşınmazın bulunduğu yer ve etrafına ...
 Yaylası nitelendirilmesi yapılmak suretiyle harita üzerine yazıldığı, H.Y.U.Y.'nın 238/2. maddesinin “Maruf ve Meşhur olan hususlar münazaalı sayılmaz.” hükmü gereğince dava konusu taşınmazın bulunduğu ..., Büyükküreci, Oluk Başı, Mitisin, ve Ürün Yaylası gibi aynı bölgede bulunan yaylaların, sadece bölge halkı tarafından bilinmeyip, herkesin bildiği ve tanıdığı, yurt genelinde maruf yaylalar olduğu, umumun kullanımına ait yaylaların kazandırıcı zamanaşımı zilyetliği yoluyla edinilemeyeceği, bir an için taşınmazın kazandırıcı zamanaşımı zilyetliği yoluyla edinilebilecek yerlerden olduğu kabul edilse bile, sadece ev yapmak suretiyle sürdürülen zilyetliğin de taşınmazın ekonomik amacına uygun olmadığı, üzerindeki meyve ağaçlarının yaşı ve evin yapılma tarihi dikkate alındığında 20 yıllık kazandırıcı zamanaşımı zilyetliği süresinin dolmadığı hususları gözetilerek, öncelikle aynı parsele ilişkin derdest dava dosyalarının birleştirilmesinden sonra davanın tümden reddine ve bilirkişi krokisinde (A) ile gösterilen 110.60 m2 yüzölçümündeki bölümün de, çekişmeli ... köyü 113 ada 1 sayılı parselin orman olarak tesciline karar verilen diğer bölümleri ile birlikte tesbit gibi orman niteliğiyle
@@ -41,6 +47,8 @@ Hazine adına tapuya tesciline, şayet 113 ada 1 sayılı parselin tutanak aslı
 SONUÇ: Yukarıda açıklanan nedenlerle; davalı Hazinenin ve Orman Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2008/11924 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897037000)
 
 Yukarıda belirtilen usulde yapılacak uygulama sonucunda çekişmeli taşınmazın orman sayılmayan yerlerden olduğu saptandığında ise bu taşınmazın son kararda olduğu gibi mahkemece özel mülkiyete konu olabilecek yerlerden olduğu kabul edilerek gerçek kişi adına tapuya tesciline karar verilmesi de doğru değildir.Zira Yargıtay HGK nun 31.1.2002 tarih 2000/8-1836-13 sayılı ilamında belirtildiği gibi çekişmeli taşınmazın bulunduğu (... Beldesi ... Mahallesi ) mevkii herkesce bilinen maruf ve meşhur "...yaylası"dır, eski tarihli memleket haritasında dahi "... Yaylası" olarak harita üzerinde yazılı olup, bu taşınmazın bulunduğu yerde yaygın yapılaşma ve yerleşme olgusundan, halkın serinlemek için yaz aylarında kullandığından, ancak kullanım şekli ile genel tanımı yapılan yayla tipine uymadığından söz edilerek bu yerin yayla olmadığı ileri sürülmekte ve mahkemece de bu husus kabul edilmekte ise de, öncesi yayla olan yerin sakinleri tarafından amacının dışında kullanılarak yazlık evler yapmak sureti ile yapılaşma ve yerleşmeye sebebiyet vermeleri taşınmaz ile etrafının öncesinin kadim yayla olduğu gerçeğini ortadan kaldırmayacaktır.
 Öncesi kadim, maruf ve meşhur bir yayla iken sonradan yaygın bir yapılama haline getirilen ve ... nazaran daha serin olduğu için halk arasında da yayla olarak anılmaktadır şeklindeki düşünceler ile çekişmeli taşınmazın özel mülkiyete konu hale getirilmesi doğru değildir.bu hususlar göz önüne alındığında yerel bilirkişiler, tanık beyanları ve teknik bilirkişi raporlarına değer verilerek çekişmeli taşınmazın davalı gerçek kişi adına tesciline karar verilmesi doğru değildir. Kaldı ki, aynı yerlerde bir çok gerçek kişi tarafından Hazineye yönelik olarak Asliye Hukuk Mahkemesinde açılan tapu iptali tescil davalarında mahkemelerin çekişmeli taşınmazların yayla niteliğinde olduğu kabul edilerek davanın reddi yolunda kurduğu hükümler temyizen incelenerek kesinleşmiştir.(... Beldesi ... Mahallesi 432 ada 43 parsele ilişkin ... Asliye Hukuk Mahkemesinin 06.11.2001 tarih 2001/223-338 sayılı ilamı Yargıtay 8. Hukuk Dairesinin 12.12.2002 tarih 2002/8549-9069 ilamı ile onanır, ... Mahallesi 393 ada 49 parsele ilişkin aynı mahkemenin 13.06.2000 tarih 1999/74-174 sayılı ilamı Yargıtay 8. Hukuk Dairesinin 23.11.2000 tarih 2000/7892-8919 sayılı ilamı ile, yine ...
@@ -51,6 +59,8 @@ Mahallesi 397 ada 11 parsele ilişkin aynı mahkemenin 29.05.2001 tarih 2001/19-
 SONUÇ: Yukarıda açıklanan nedenlerle; Orman Yönetimi ve Hazinenin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2008/9033 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895431200)
 
 Mahkemece davanın reddine, 261 ada 7 parsel sayılı taşınmazın 49185,48 m2 yüzölçümü ile 3402 Sayılı Yasanın 16/B maddesi gereğince MERA OLARAK SINIRLANDIRILMASINA ve özel siciline yazılmasına karar verilmiş, hüküm davacı ... ve Orman Yönetimi vekili tarafından temyiz edilmiştir.
 
@@ -63,6 +73,8 @@ B) 4342 Sayılı Mera Yasası'nın 27/5/2004 tarih 5178 Sayılı Yasanın 3. mad
 SONUÇ: Yukarıda açıklanan nedenlerle; davacı Orman Yönetimi vekili ile ... ...’in temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2008/3699 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894981800)
 
 Davacı Bıçakkışla köyü Tüzel Kişiliğinin kendi köylerine ait mera olduğunu iddia ederek dava açtığı taşınmazın bir bölümünün ... Köyü 111 ada 639 parsel sayılı 2372 hektar 3156 m2 yüzölçümlü orman vasfı ile tespiti yapılan ve 29.12.1993 tarihinde kesinleşen orman parseli içinde kaldığı anlaşılmakta olup ; ormanların kullanım ... orman genel müdürlüğüne mülkiyeti ise hazineye ait olduğundan ve ormanlar üzerinde ... kullanma ... hakkında açılan davanın mahkemece dinlenme olanağı bulunmadığından , ormanlardan yararlanma ... orman yasası ve bu konuda çıkartılan yönetmelik hükümlerine göre tamamen orman yönetiminin iznine bağlı olduğundan ... köyü 111 ada 639 numaralı orman parseli içinde kalan bölüme ilişkin davanın reddine karar verilmesinde bir isabetsizlik bulunmadığından davacı Köl Tüzel kişiliğinin bu bölüme yönelik temyiz itirazlarının reddine;
 
@@ -78,11 +90,15 @@ Yukarıda 2. bentte açıklanan nedenlerle davacı Bıçakkışla Köyü Tüzel 
 
 ## Yargıtay 20. HD 2008/2924 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893562700)
+
 Ayrıca 1/5000 ölçekli ... ... köyüne ait köy genel krokisi üzerinde çekişmeli 222 parsel sayılı taşınmaz ile bu parsele komşu 215, 216, 217, 218, 219, 220, 221, 223, 224, 399, 398, 397 ve 396 parsel sayılı taşınmazların yeri gösterilmeli, idari sınırlar ile Yönetmeliğin 42. maddesi hükmüne göre belirlenen çalışma alanı sınırları bilirkişiler tarafından birlikte düzenlenecek askeri harita ve kadastro paftaları üzerinde işaretlenmeli, bundan sonra yukarıda açıklanan Yasa ve Yönetmelik hükümleri gözönünde bulundurularak davaya konu taşınmaz kesinleşen Yaylaçukurbuğ Köyü orman kadastrosu çalışma alanında kalıyorsa bu çalışma alanına ilişkin işlemler kesinleşmiş olduğundan, taşınmaz Yaylaçataloluk ya da ... Köyleri idari sınırlarından kalsa bile, bu durum o yerde kesinleşen orman kadastrosunu etkilemeyeceğinden başka bir araştırmaya gerek kalmadan davanın kabulüne karar verilmelidir. Açıklanan hususlar gözetilmeksizin, eksik inceleme ve yetersiz bilirkişi raporuna dayanılarak yazılı biçimde hüküm kurulması usul ve yasaya aykırıdır.
 
 SONUÇ: Yukarıda açıklanan nedenlerle; davacı ... Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2007/15486 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899045800)
 
 Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 30.06.2006 gün 2006/6652-9683 sayılı bozma karında özetle;
 “Orman bilirkişi tarafından yöntemine uygun olarak yapılan orman araştırması sonucunda düzenlenen aplikeli raporlarda çekişmeli taşınmazların orman sayılan yerlerden oldukları belirlendiği, kaldı ki; çekişmeli taşınmazların dört tarafının orman ile çevrili olduğu, üzerlerinde de orman ağaçları bulunduğu, orman bütünlüğünü bozucu nitelikte oldukları, Karabucak Köylülerinin orman sınırları içinde kalan taşınmazları 6831 Sayılı Yasanın 19, 20 ve 21. maddelerine uygun olarak kullanabilecekleri, Orman Yasasının 20, 21 ve 22. maddelerinde; orman içi meralar, yaylak ve kışlaklardan, otlaklardan ve sulama yerlerinden ne şekilde yararlanılacağının düzenlendiği, buna göre, Orman Bakanlığınca çıkarılacak yönetmelik hükümlerine göre, Orman Bakanlığının yapacağı planlamalar ve izinler ile bu tür yerlerden yararlanmak olanağının bulunduğu, dosya kapsamı karşısında ... tarafından açılan davanın kabulüne, yöntemine uygun olarak yapılan orman araştırması sonucunda orman sayılan yerlerden oldukları belirlenen çekişmeli taşınmazların tamamının orman sınırları içine alınmasına, ve 6831 Sayılı Yasanın 11/4 maddesi uyarınca çevrelerinde bulunan geniş orman arazisi ile birlikte orman niteliği ile Hazine
@@ -94,6 +110,8 @@ Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak 
 
 ## Yargıtay 20. HD 2007/11403 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912374400)
+
 Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 29/09/1992 tarih 1992/13717-4586 sayılı bozma kararında özetle; "Uzman bilirkişilerin çizdikleri krokiler birbirinden farklı olduğu gibi, çizilen krokilerde orman tahdit noktalarının yerleri de belirtilmemiştir. Uzman ziraat bilirkişi raporu da yetersizdir. Yörede kesinleşen orman tahdit harita ve tutanaklarının uygulanması yetersiz ve hatalıdır. Bu nedenle, yeniden uzman orman ve fen bilirkişiler ile kesinleşen orman tahdit harita ve tutanakların uygulanması ve taşınmazın orman sınırları dışında kaldığı belirlendiğinde ise yayla hususunda da araştırma yapılması" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın reddine ve dava konusu Bürücek Mahallesi 506 ada 331 sayılı parselin orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm davacı ... ve davalı Orman Yönetimi tarafından temyiz edilmiştir.
 
 …
@@ -101,6 +119,8 @@ Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 29/09/1992 tarih 1992/13717-4586
 SONUÇ: Yukarıda açıklanan nedenlerle; davacı gerçek kişi ile davalı Orman Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2007/9183 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909153100)
 
 Ancak, Orman Yönetimi tarafından aynı iddia ile birbirine komşu taşınmazlara yönelik olarak açılan ve aynı gün dairemizde temyiz incelemesi yapılan dava dosyalarında uzman bilirkişilerin (her ne kadar orman tahdit haritası ile kadastro paftasının ölçeklerini eşitleyerek çakıştırdıklarını belirtseler de) tek tek dava konusu taşınmazların kesinleşen orman tahdit haritasındaki konumlarını gösteren basit krokiler verdikleri, her iki harita çakıştırılarak denetime elverişli ve davalı olan taşınmazları ada bazında gösteren krokiler sunmadıkları, çizdikleri krokilerde orman tahdit noktalarının kadastro paftası üzerinde hangi ada parsele denk geldiğinin gösterilmediği saptanmıştır. Ayrıca, orman tahdit çalışma tutanağında “ ........
 Yaylayolu üst kenarında bulunan ...ya üzerine 46 nolu OS noktası tesis edildi.bu noktadan orman sınır hattının güneybatı yönde yayla badem ağacı yolunu takiben sağ taraf devlet ormanı ,sol taraf ... yaşar ..” denilmekte olup bilirkişiler tarafından kadastro paftasında çekişmeli taşınmazın hududunda bulunan yol orman çalışma tutanağında bahsedilen yayla yolu olarak kabul edilmiş ise de paftadaki yolun eğimi ve açısı ile orman tahdit haritasındaki 46 ve 47 nolu orman tahdit noktaları arasındaki hat birbirinden farklıdır.
@@ -111,6 +131,8 @@ SONUÇ: Yukarıda açıklanan nedenler ile davacı ... Yönetiminin temyiz itira
 
 ## Yargıtay 20. HD 2007/8762 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/908818900)
+
 Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 20.03.1995 gün ve 1994/137-3102 sayılı bozma kararında özetle: "Çekişmeli taşınmazın tapuda kayıtlı olup olmadığı hususunda alınan cevabi yazı yeterli değildir. Dosyaya orman tahdit evrakları getirtilmemiştir. Orman tahdit evraklarının getirtilmesi ve bilirkişi ile orman tahdit harita tutanaklarının uygulanması, ayrıca çekişmeli taşınmazın yayla olup olmadığının arıştırılması" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın reddine ve dava konusu ... Mahallesi 255 ada 3 parselin yayla niteliği ile özel siciline kaydedilmesine karar verilmiş, hüküm davacılar ve davalılar Hazine ve Orman Yönetimi tarafından temyiz edilmiştir.
 
 …
@@ -119,12 +141,16 @@ Toplanan deliller, uzman bilirkişi raporları ve tüm dosya kapsamından çeki�
 
 ## Yargıtay 20. HD 2006/12283 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/903059900)
+
 İncelenen dosya kapsamına, resmi belgelerin ve kesinleşmiş orman kadastro haritasının uygulanmasına dayalı araştırma, inceleme ve keşif sonucu düzenlenen uzman bilirkişi raporuyla çekişmeli taşınmazın öncesi itibariyle orman sayılan yerlerden olduğu, davacı ve davalı gerçek kişilerin ortak mirasbırakanı ... tarafından ... yeri olarak kullanıldığı, 1994 yılında kesinleşen orman kadastrosunda orman sınırları dışında bırakıldığı, üzerinde orman humusu bulunan % 25, eğimli sınırındaki devlet ormanı ile bütünlük arz eden keşif günkü ... yapısı itibariyle tarımda kullanılmayan, üzerinde dağınık meyve ağaçları bulunan yer olduğu belirlenmiştir.
 Çekişmeli taşınmazın belirlenen bu özellikleri ... yeri olarak kullanılması, yaylaların kamu malı niteliğinde olması nedeniyle kazandırıcı zamanaşımı zilyetliği yoluyla edinilemeyeceği, bir an için ... olmadığı kabul edilse dahi, öncesi itibariyle orman sayılan yerlerden olduğu, kesinleşen orman kadastrosunda orman sınırları dışında bırakıldığı 1994 yılından sonra kazandırıcı zamanaşımı zilyetliğine konu edilebileceği, bu tarihten sonra kadastro tesbit tarihine kadar 20 yıllık kazandırıcı zamanaşımı zilyetliği süresinin dolmadığı anlaşıldığından davacı gerçek kişinin davasının reddine karar verilmesi isabetlidir. Orman Yönetiminin katılma dilekçesi harçlandırılmadığı ve usulünce davaya katılmasına karar verilmediği, çekişmeli taşınmazın kesinleşmiş orman kadastrosu sınırları dışında bırakılmasına karşın, devletin hüküm ve tasarrufu altındaki yerlerden olduğu belirlendiğine, kadastro tesbitine karşı Hazinenin davasının, ya da davaya usulünce katılımı bulunmadığına göre, sadece gerçek kişinin davasının reddi ve taşınmazın tesbit gibi tesciline karar verilmesi gerekirken, taşınmazın …
 
 orman niteliğiyle Hazine adına tapuya kayıt ve tesciline karar verilmesi doğru değilse de, adına kadastro tesbiti yapılan davalı gerçek kişinin kararı temyiz etmediği anlaşıldığından, davacı gerçek kişinin tüm temyiz itirazlarının reddiyle, temyiz edenin sıfatına göre usul ve yasaya uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 20. HD 2006/9475 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/906368600)
 
 Davacılar ... Köyü, Pijli Yaylasında farklı mevkiilerde bulunan murislerinden kalma taşınmazların 07.01.2003 tarihinde ilan edilen orman kadastrosu sırasında orman sınırı içinde bırakıldığı iddiasıyla işlemin iptalini istemiştir. Mahkemece davanın kısmen kabulüne, Kaşlı Mevkii, ..., ...
 
@@ -140,6 +166,8 @@ Yaylası olarak adlandırıldığından 3402 Sayılı Yasanın 16/B maddesi gere
 SONUÇ: Yukarıda açıklanan nedenlerle; Orman Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2006/3436 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16475400)
 
 Ne var ki; dosya içindeki kayıt ve belgeler ile bilirkişi raporları birlikte incelendiğinde, kadastro tesbitine esas alınan Kasım 1950 tarih 275 sıra numaralı tapu kaydının geldiği T. Evvel 1333 tarh 4 numaralı sicilden gelen Haziran 1933 tarih 5 numaralı tapu kaydı, ..... Valide Sultan Vakfından gelen, 3000 dönüm yüzölçümlü orman tapusu olup, bu tapu kapsamında devletleştirilen orman bölümünü orman kadastro komisyonunca tahdidinin yapıldığı ve Temmuz 1948 tarih 3 numarada Hazine adına tapuya tescil edildiği, tapu kaydının iktisap sütununa yazılarak arazi kısmı için 52 hektar 3000 m2 yüzölçümünde, D: .... Köprüsü ve Öz Cebel, B: Kışla Gediği ve Dağ, K: Çene Dağı, G:
 İncir Dağı ve öz sınırlı Kasım 1950 tarih 275 sıra numaralı tapu kaydının .... ..... ve müşterekleri adına oluşturulduğu, 1953 yılında yapılan arazi kadastrosunda, 1942 yılı orman kadastrosunda haritası çizilmek suretiyle belirlenen devlet ormanı sınırlarına uyulmayarak, Kasım 1950 tarih 275 sıra numaralı tapu kaydı esas alınıp, çekişmeli parselin geldiği 3 sayılı kadastro parseli ile dava dışı 2 sayılı parsel tutanağının düzenlendiği, çekişmeli 639 sayılı çekişmeli parselin aynı zamanda, kesinleşen orman alanları için 1987 yılında oluşturulan 784 numaralı parsel içinde de kaldığı anlaşılmaktadır.

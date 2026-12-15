@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 20. HD 2025/107 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125673000)
+
 Davalı cevap dilekçesinde özetle; açılan davanın yerinde olmadığını, kooperatife olan aidat borçlarını düzenli olarak ödediğini, kooperatifin tüm genel kurul kararlarına uyduğunu, bu nedenle davanın reddine karar verilmesini talep ettiği görülmüştür.
 
 …
@@ -42,6 +44,8 @@ Davacı vekilinin istinaf itirazlarının KISMEN KABULÜ ile, Karşıyaka Asliye
 
 ## İstanbul BAM 57. HD 2025/102 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111239800)
+
 Somut uyuşmazlıkta, davalının da görev itirazı olduğu dikkate alınarak öncelikle mahkemenin görevli olup olmadığı tespit edilmelidir.6102 sayılı Türk Ticaret Kanunu (TTK) 4. maddesinin birinci fıkrası;"(1) Her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları (Ek ibare:
 26/06/2012-6335 S.K./l.md.) ve çekişmesiz yargı işleri ile tarafların tacir olup olmadıklarına bakılmaksızın; a) Bu Kanunda,b) Türk Medenî Kanununun, rehin karşılığında ödünç verme işi ile uğraşanlar hakkmdaki 962 ilâ 969 uncu maddelerinde,c) 11/1/2011 tarihli ve 6098 sayılı Türk Borçlar Kanununun malvarlığının veya işletmenin devralınması ile işletmelerin birleşmesi ve şekil değiştirmesi hakkındaki 202 ve 203, rekabet yasağına ilişkin 444 ve 447, yayın sözleşmesine dair 487 ilâ 501, kredi mektubu ve kredi emrini düzenleyen 515 ilâ 519, komisyon sözleşmesine ilişkin 532 ilâ 545, ticari temsilciler, ticari vekiller ve diğer tacir yardımcıları için öngörülmüş bulunan 547 ilâ 554, havale hakkındaki 555 ilâ 560, saklama sözleşmelerini düzenleyen 561 ilâ 580 inci maddelerinde,d) Fikrî mülkiyet hukukuna dair mevzuatta,e) Borsa, sergi, panayır ve pazarlar ile antrepo ve ticarete özgü diğer yerlere ilişkin özel hükümlerde, f) Bankalara, diğer kredi kuruluşlarına, fınansal kurumlara ve ödünç para verme işlerine ilişkin düzenlemelerde, öngörülen hususlardan doğan hukuk davaları ticari dava (Ek ibare: 26/06/2012-6335 S.K/l.md.) ve ticari nitelikte çekişmesiz yargı işi sayılır.
 Ancak, herhangi bir ticari işletmeyi ilgilendirmeyen havale, vedia ve fikir ve sanat eserlerine ilişkin haklardan doğan davalar bundan istisnadır. " düzenlemesi mevcuttur.Yasanın mevcut düzenlemesi kapsamında oluşturulan, Yargıtay Hukuk Genel Kurulu'nun 30.06.2020 tarih ve 2019/4-231 Esas - 2020/487 Karar sayılı kararında belirtildiği üzere; ticari davalar; mutlak ticari davalar, nispi ticari davalar ve yalnızca bir ticari işletmeyle ilgili olmasına rağmen ticari nitelikte kabul edilen davalar olmak üzere üç gruba ayrılır.Mutlak ticari davalar, tarafların tacir olup olmadığına ve işin bir ticari işletmeyi ilgilendirip ilgilendirmediğine bakılmaksızın ticari sayılan davalardır.
@@ -56,6 +60,8 @@ başvurusunun 6100 Sayılı HMK'nun 353/1-b-1 maddesi uyarınca oybirliğiyle es
 H Ü K Ü M:Gerekçesi yukarıda açıklandığı üzere ;1.Davalı vekilinin istinaf başvurusunun 6100 Sayılı HMK'nun m.353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2025/56 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112627500)
 
 İLK DERECE MAHKEMESİ KARARI İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; kooperatif üyeliğinden kaynaklı tapu iptal ve tescili davasında, davacı taraf dava konusu taşınmazın kooperatif temsilcileri tarafından ileride kendisine ait olacağı belirtilerek yerleştirildiğini, taşınmazın kendisine ait olduğunu ve davalı adına tapu kayıtlı olmasının usul ve yasaya aykırı olduğundan bahisle tapu kaydının iptal ile adına tescili talebinde bulunduğu, dava konusu taşınmazın ferdileşme işlemine istinaden resmi şekle uygun olarak davalı adına tescil edildiğinin anlaşılması, davacının kooperatife üye olma aşamasında kendisinin imzalı beyanı ile tahsisini talep ettiği taşınmasın dava konusu taşınmazdan farklı taşınmaz olması, tanık beyanlarından ve davacının cevabı ihtarnamelerinden dava konusu taşınmazın davacıya ait olan evin teslim edinceye kadar davacıya geçici olarak tahsis edildiğinin anlaşılması, dava konusu taşınmazın davacıya tesciline dayanak olacak taşınmaz vaadi veya kooperatifle düzenlenmiş yazılı belge sunulmaması karşısında davacının dava konusu taşınmazın kendisi adına tesciline ve tapu kaydının iptaline dayanak ispata elverişli belge sunulmadığı
 gerekçesiyle davanın reddine karar verilmiştir.
@@ -80,6 +86,8 @@ Bu durum karşısında; Mahkemece davacının davasının kabulüne karar verild
 
 ## İstanbul BAM 17. HD 2025/17 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104829000)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; tevdi mahalli tayini için yatırılan paranın davadan hemen önce yatırılması nedeniyle davacının ödemeleri arasında gösterilmediği, kendisine konut tahsis edilmeyen davacının ödediği 3.600,00 TL dikkate alınarak Yargıtay'ın yerleşik formülüne göre yapılan hesaplamaya göre davacının isteyebileceği tazminat tutarının 40.802,00 TL olduğu, bu miktara 120.000,00 TL'nin eklenmesi gerektiği, ancak davada kira kaybı olarak 45.000,00 TL, konut tahsis edilememesinden kaynaklı zarar olarak 105.000,00 TL olmak üzere toplam 150.000,00 TL talep edildiği gerekçesiyle taleple bağlı kalınarak 45.000,00 TL kira kaybı ile 105.000,00 TL konut tahsis edilememesinden kaynaklı tazminatın dava tarihinden işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.Karar yasal süresinde taraflarca istinaf edilmiştir.
 
 …
@@ -96,6 +104,8 @@ Bilirkişi heyeti 20.07.2017 tarihli ek raporunda, aynı sitede bile değerinin 
 
 ## İzmir BAM 11. HD 2024/2171 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099559600)
+
 Dava, kooperatif yönetim kurulu üyelerinin sorumluluğundan kaynaklanan maddi ve manevi tazminat istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle görevli mahkemenin Asliye Hukuk Mahkemesi olduğu gerekçesiyle davanın usulden reddine karar verilmiştir.
 
 …
@@ -107,6 +117,8 @@ Somut olayda, davacıların bir kısmının kooperatif üyesi oldukları, diğer
 İzmir 4. Asliye Ticaret Mahkemesi'nin 01.03.2024 tarih 2022/916 Esas 2024/159 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 37. HD 2024/1724 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039102300)
 
 K A R A R Dava, kooperatif hissesine yönelik üyelik devir sözleşmesinin gabin sebebiyle iptali talebine ilişkindir. İstanbul Anadolu 2. Asliye Hukuk Mahkemesince, "... davacı ile davalı arasında imzalanan 5/1/2023 tarihli kooperatif hissesine yönelik devir sözleşmesinin gabin sebebi ile iptali istemine ilişkin olup, 1163 sayılı Kooperatif Kanunundan kaynaklanan uyuşmazlığı çözme görevinin müstakar Yargıtay içtihatalarına göre Asliye Ticaret Mahkemesine ait olduğu..." gerekçesiyle yetkisizlik kararı verilmiştir. İstanbul Anadolu 9. Asliye Ticaret Mahkemesince, "...davacı tarafından davalı aleyhine 30.12.2021 tarihli devir sözleşmesinden kaynaklı dava ikame edildiği, davanın her iki tarafın ticari işletmesi ile ilgili olmadığı, davalı tacir olmasına rağmen davacının tacir olmadığı, taraflar arasında sözleşmesel ilişki olduğu, bu sözleşmenin kooperatifler hukuku ile ilgili olmadığı davacının TBK 28 maddesine dayalı sözleşmenin iptalini talep ettiği bu yönüyle bu uyuşmazlıkla ilgili genel mahkemeler olan Asliye Hukuk Mahkemelerinin görevli olduğu..." gerekçesiyle yetkisizlik kararı verilmiştir.
 6102 sayılı Türk Ticaret Kanununun 4/1. maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmıştır. Buna göre, bir uyuşmazlığın ticari nitelikte olabilmesi için, her iki tarafın da ticari işletmesini ilgilendirmesi yahut aynı maddenin alt bentlerinde düzenlenen istisnalardan birine dahil olması gerekmektedir. 1163 Sayılı Kooperatifler Kanununun 99. maddesi uyarınca, Kooperatifler Kanunundan kaynaklanan hukuk davalarının tarafların sıfatlarına bakılmaksızın ticari dava sayılacağı düzenlenmiş, Yargıtay Hukuk Genel Kurulu'nun 29/11/2017 tarih ve 2017/19-1658 Esas, 2017/1464 Karar sayılı ilamında da, yapı kooperatifleri dahil tüm kooperatiflerin ticari şirket, tacir olduğu belirtilmiştir.
@@ -132,6 +144,8 @@ Dava konusu alacağa dayanak olan davacı kooperatifin 05/04/2015 tarihinde yap�
 Hukuk Dairesinin 03.03.2020 tarihli ve ...E. - ...K. sayılı ilamı ile davacılar vekilinin tüm temyiz sebeplerinin reddine, 5. gündem maddesine ilişkin davalı kooperatifin temyiz sebepleri haklı görülerek kooperatif lehine bozulmasına karar verildiği, bozma kararı uyarınca Bursa 1. Asliye Ticaret Mahkemesinin 04.12.2020 tarihli ... E. -.... K. sayılı ilamı ile davacıların davasının reddine karar verildiği dosya kapsamından sabit olmakla; aidat alacağına dayanak olan genel kurul kararının iptali davasının sonuçlanarak kesinleştiği anlaşıldığından bu yöndeki davalı vekilinin istinaf sebebi yerinde değildir.
 
 ## İstanbul BAM 45. HD 2024/1551 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096270800)
 
 Bu nedenle ve 8 nolu kararın alınması ile ilgili tutanaktaki anlatım, tutanağa geçen eski yöneticilere ilişkin listenin 2. kez seçilemeyeceğine dair bakanlık temsilcilerinin seçime ilişkin zapta geçen beyanları nazara alındığında" tedbir talebinin kabulü ile ...ni 26/05/2024 tarihli olağan genel kurul toplantısında alınan 8 nolu kararın uygulamasının durdurulmasına, konunun niteliği gereği teminat alınmasına gerek bulunmadığına karar verilmiştir.Verilen karara davalı tarafça itiraz edilmesi üzerine mahkemece duruşma açılarak 06/09/2024 tarihli karar ile "...Genel kurul kararlarında toplantıya katılanların sayısı belirlendikten sonra kararın oylanmasına kadar toplantıyı terk edenlerin sayısının açıkça yazılması gerektiği, kararın oylanmasında da olumlu oy kullananların, olumsuz oy kullananların, çekimserlerin mutlaka yazılıp muhalefet şerhlerinin de karar altında yazılması gerektiği, bu düzenlemenin emredici düzenleme olduğu, iptali istenen genel kurul tutanağında bu emredici hükme itibaren edilmediği, bu hususta bakanlık temsilcilerinin uyarı ve görüşlerinin de mevcut bulunduğu kanaatiyle mahkememizce tedbir kararı verilmiş ise de, tedbir kararından sonra kooperatifin yeni seçilen
 yönetim kuruluyla ticaret sicili arasında da bir anlaşmazlığın çıktığı, ticaret sicil müdürlüğü tarafından da mahkememizin tedbir kararına benzer tespitlerle, genel kurul kararının tescilini gerçekleştirmedikleri; bunun üzerine İstanbul 20.Asliye Ticaret Mahkemesinin 2024/386 Esas sayılı dosyasında İstanbul Ticaret Sicil Müdürlüğü aleyhine tescile zorlayıcı dava açıldığı; mahkemece toplantı ve karar nisapları da incelenmek suretiyle davanın kabul edilip tescile karar verildiği; her ne kadar bu karar henüz kesinleşmemiş ise de artık mahkememizin ihtiyati tedbir kararına konu olan hususun esasa ilişkin bir davada incelenip karara bağlandığı, o karar kesinleşirse bir mahkeme kararıyla ticaret siciline tescilin yapılacağı, ancak mahkememizce ihtiyati tedbir kararı kaldırılmazsa bu kez o mahkemece verilen esasa ilişkin kararın mahkememizce verilen tedbir kararıyla engellenmesi gibi bir durum ortaya çıkacağı; esasa ilişkin hükmün bir başka mahkemenin aynı husustaki tedbir kararıyla engellenmesi mümkün olamayacağından; ve zaten İstanbul 20.Asliye Ticaret Mahkemesi kararın yargı yoluyla kaldırılması halinde ticaret sicil memurluğunca genel kurul kararı tescil edilmeyeceği "gerekçesiyle

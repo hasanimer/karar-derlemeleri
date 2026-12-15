@@ -89,6 +89,8 @@ Bankacı bilirkişi raporunda, davalı tarafından imzalandığı tespit edilen 
 
 ## Adana BAM 9. HD 2025/1329 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156647000)
+
 Davacı vekili dava dilekçesinde özetle; davacı banka ile dava dışı ... Ayakkabıcılık San. Tic.
 
 …
@@ -111,6 +113,8 @@ elverişli, dosya kapsamına ve kredi genel sözleşmesi hükümlerine uygun old
 
 ## İstanbul BAM 13. HD 2025/1321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168453400)
+
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili talebiyle başlatılan icra takibine itiraz üzerine açılan itirazın iptali istemine ilişkindir.
 
 …
@@ -120,6 +124,8 @@ Takip ve dava konusu her iki kredi borcunun, davalı ... 'in kefil sıfatıyla i
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının, davalı ...ı Dış Tic. Ltd. Şti. yönünden istinaf başvurusunun 6100 sayılı HMK'nın 341 ve 352/1 maddeleri gereğince USULDEN REDDİNE, 2-Davacının, davalı ... yönünden istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/1182 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177244500)
 
 İcra Müdürlüğünün ...Esas sayılı takip dosyasında "Bakırköy 19 Noterliği 20.07.2017 tarih ve ... yev no'lu ihtarnamesine konu borçtan doğan alacak" sebebine dayalı olarak 7.348,18 TL asıl alacak ve 2.389,26 TL faizi olmak üzere toplam 9.737,44 TL alacağın tahsili için 01.08.2017 tarihinde ilamsız takip başlatılmış, İstanbul 29. İcra Müdürlüğünün ... Esas sayılı icra dosyasına davacı tarafça sunulan 16.05.2018 tarihli “ibraname” sonrasında davalı banka vekilince 13.06.2018 tarihinde icra dosyalarına haricen tahsil bildirimi yapılmıştır.Eldeki davada davacı, 2010 tarihli kredi sözleşmesinden kaynaklı borcun ifa edilerek sona erdiğini, bu sözleşmede yer alan kefilliğin devam edecek kredi sözleşmelerini kapsamayacağını belirterek icra tehdidi altında ödenen bedelin İİK'nın 72/7.maddesi uyarınca istirdatını talep etmiştir. Davacının fazlaya ilişkin hakları saklı kalmak kaydıyla imzaladığı 16.05.2018 tarihli ibraname başlıklı belgeye göre davacı, takip borçlusu...
 Parça Ticaret Limited Şirketi'nin 29.04.2010 tarihli 500.000 TL, 12.02.2013 tarihli 500.000 TL, 08.02.2017 tarihli 2.000.000 TL bedelli kredi sözleşmesine istinaden kullandığı ve müşterek borçlu ve müteselsil kefil sıfatı ile sorumlu bulunduğunu kabul ettiği İstanbul 29. İcra Müdürlüğü'nün ... Esas sayılı icra dosyasına ve taraf olmadığı İstanbul 7. İcra Müdürlüğü'nün ...esas sayılı dosyasına konu kredi borçlarına mahsuben tarafınca muhtelif tarihlerde ödeme yapıldığını beyan etmiş, icra dosyasından maaş haczi kesintilerinden yapılan tahsilatlarla birlikte toplamı 202.467,29 TL ödeme karşılığında, kredi borçlarının icra tahsil ve cezaevi harçları hariç olmak üzere, indirimli faiz oranından tasfiye edilmiş sayılmasını, bankanın yapılan ödemenin ... Parça Tic. Ltd. Şti.'nin bankaya olan borçlarından dilediğine mahsup edilmesini kabul etmiştir.6098 sayılı Türk Borçlar Kanunu'nun (TBK) 581 ilâ 603. Maddeleri arasında düzenlenen kefalet sözleşmesiyle kefil, asıl borçlunun borcunu ödememesi durumda, söz konusu borçtan şahsen sorumlu olacağını taahhüt etmektedir. Daha yalın bir anlatımla bu sözleşme ile kefil, borçlunun asıl borcu ifa edememesi riskini üzerine alır.
@@ -132,6 +138,8 @@ Her ne kadar davacı tarafça icra tehdidi altında ödeme yapıldığı ileri s
 Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/1172 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176551300)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece Mahkemesi tarafından ihtiyati hacze itiraz hakkında yapılan inceleme ve değerlendirme sonunda 18.06.2025 tarihli istinaf incelemesine konu ek kararı ile "... İİK'nın 258. maddesinde ihtiyati hacze 50. maddeye göre yetkili mahkeme tarafından karar verileceği belirtilmiş, aynı yasanın 50. maddesiyle "Para veya teminat borcu için takip hususunda HUMKnun yetkiye dair hükümleri kıyas yolu ile tatbik olunur.
 
@@ -148,6 +156,8 @@ Diğer hukuki himaye tedbirlerinde olduğu gibi ihtiyati hacizde de amaç davaya
 İhtiyati hacze itiraz edenler vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/1166 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152345200)
 
 Davalı vekili cevap dilekçesinde özetle; Davanın yasal süresi içerisinde açılmadığını, davacıların açtığı .... İcra Hukuk Mahkemesinin ... esas ... karar sayılı dosyasının halen derdest olduğunu, davacılar tarafından açılan davanın mahkemece reddedildiğini ve davacılar tarafından istinaf edildiğini, davacılar aleyhine ....
 
@@ -166,6 +176,8 @@ Bu durumda, ilk derece mahkemesince öncelikle davaya konu icra takibinin dayana
 
 ## İstanbul BAM 43. HD 2025/1132 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171979500)
+
 Mahkemece bilirkişi raporu yeterli görülür ise bu rapora göre, yeterli görülmez ise ek rapor alarak veya yeniden bilirkişi incelemesi yaptırarak sonucuna göre karar verilir(Yargıtay HGK'nın 08.10.2019 tarihli ve 2017/(19)11-911 E. - 2020/736 K. sayılı kararı).İlk derece mahkemesince, davalı ...'nun mukayese imza ve yazı örnekleri usulünce toplanarak adli grafolog bilirkişiden rapor düzenlenmesi istenmiş olup 02/03/2021 tarihli raporda genel kredi sözleşmesindeki kefalet bölümünde ...(...) ...'na atfen atılan imzaların mukayese imzalara kıyasla davalı ...(...) ...'nun eli ürünü olmadığı tespit edilmiştir.Davalı ... imzayı inkar etmiş olmakla birlikte, imzanın bu davalıya ait olduğunu davacının ispat etmesi gerekir. Dosyaya sunulan deliller ve HMK'nın 211. Maddesi ve yukarıda anılan Yargıtay kararına uygun olarak yaptırılan bilirkişi incelemelerine göre imzanın davalıya ait olduğu ispat edilememiştir.
 Geçerli bir kefalet sözleşmesinden bahsedilebilmesi için kefil olacak kişinin sözleşmede imzasının bulunması şart olup, genel kredi sözleşmesinde davalı ...'nu bağlayan bir imza bulunmadığından bu sözleşmeye istinaden kullandırılan kredilerde davalı ...'nun herhangi bir sorumluluğu bulunmamaktadır. Dolayısıyla ilk dererce mahkemesince bu davalı yönünden davanın reddine karar verilmesinde herhangi bir isabetsizlik görülmemiştir. Ancak, nakdi kredi yönünden reddedilen kısım 2,17 TL(34.971,49-34.973,66) olmasına rağmen karar tarihinde yürürlükte bulunan A.A.Ü.T.'nin 13/2.
 Maddesindeki "Ancak, hükmedilen ücret kabul veya reddedilen miktarı geçemez." şeklindeki düzenlemeye aykırı olarak maktu vekalet ücretine hükmedilmesi doğru görülmemiştir.HMK'nın 355. maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılan istinaf incelemesi sonunda; ilk derece mahkemesince nakdi kredi yönünden maktu vekalet ücretine hükmedilmesi isabetli görülmemiş ve bu nedenle davacı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına, yeniden yargılama yapılmasına gerek bulunmadığından Dairemizce ilk derece mahkemesi kararı düzeltilerek yeniden esas hakkında aşağıdaki şekilde karar verilmiştir.
@@ -175,6 +187,8 @@ Maddesindeki "Ancak, hükmedilen ücret kabul veya reddedilen miktarı geçemez.
 Davacı vekilinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2025/1132 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151902500)
 
 İİK'nın 257. maddesinde ihtiyati haciz şartları düzenlenmiş olup maddede, rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısının, borçlunun yedinde veya üçüncü şahıstan olan taşınır ve taşınmaz mallarını ve alacakları ile diğer haklarını ihtiyaten haczettirebileceği belirtilmiş, maddenin 2. fıkrasında ise iki bent halinde, vadesi gelmemiş borçlardan dolayı, borçlunun muayyen yerleşim yerinin olmaması, borçlunun taahhütlerinden kurtulmak maksadı ile mallarını gizlemeye, kaçırmaya veya kendisi kaçmaya hazırlanır ya da bu maksatla alacaklının haklarını ihlal eden hileli işlemlerde bulunursa ihtiyati haciz istenebileceği düzenlenmiştir.İİK'nın 258. hükmüne göre, ihtiyati haciz kararı verilebilmesi için mahkemenin alacağın varlığı hakkında kanaat edinmiş olması yeterlidir. Mahkemenin alacağın varlığına kanaat getirmesinden anlaşılması gereken, alacağın usul kurallarına göre kesin bir şekilde ispat edilmesi değildir. Hesabın kat edilmesi, kredi sözleşmesinden kaynaklanan alacağın muacceliyeti için yeterlidir, ayrıca ihtarın tebliği şartı aranmaz.
 Asıl borçluya gönderilen ihtar, borçlunun temerrüdünün yanı sıra, 6098 sayılı TBK’nın 586. maddesinde öngörülen müteselsil kefilin takibi koşullarının da gerçekleşmesi bakımından gerekli bir unsurdur. İhtiyati hacze karar verilebilmesi için gerekli koşullardan biri de alacağın rehinle temin edilmemiş olmasıdır. 6098 sayılı TBK'nın 586. maddesi uyarınca, kefil, müteselsil kefil sıfatıyla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girmeyi kabul etmişse alacaklı, borçluyu takip etmeden veya taşınmaz rehnini paraya çevirmeden kefili takip edebilir. Ancak, bunun için borçlunun, ifada gecikmesi ve ihtarın sonuçsuz kalması veya açıkça ödeme güçsüzlüğü içinde olması gerekir. Alacak, teslime bağlı taşınır rehni veya alacak rehni ile güvenceye alınmışsa, rehin paraya çevrilmesinden önce kefile başvurulamaz. Ancak alacağın rehnin paraya çevrilmesi yoluyla tamamen karşılanamayacağının önceden hâkim tarafından belirlenmesi veya borçlunun iflas etmesi ya da konkordato mehli verilmesi hâllerinde, rehnin paraya çevrilmesinden önce de kefile başvurulabilir.

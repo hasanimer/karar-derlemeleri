@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2022/1313 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843027800)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " davacının arsa sahibi olmayan ancak yüklenici konumunda bulunan ... 'nin üyesi olduğu, söz konusu kooperatif tarafından dava konusu bağımsız bölümün kendi üyesine tahsis edildiği, söz konusu tahsisin alacağın temliki olarak değerlendirileceği, yüklenici olan kooperatifin arsa sahibi olan ...'ne karşı KKİS kapsamında tüm edimlerini yerine getirmediği, nitekim sözleşmenin 4/a maddesi gereğince arsa sahibine ait blok ve dairelerin iskana hazır hale getirilmesi yükümlülüğünün yüklenici kooperatife ait olduğu, bu kapsamda yapılan araştırmada taşınmazın iskanının alınmadığı, iskanının alınması için otopark ve yeşil alanların düzenlenip ayrıca her daireye bir otopark yeri tahsis edilmesinin gerektiği, ayrıca yapı kullanma izin belgesinin alınabilmesi için ilgili belediyeye toplam 1.841.619-TL ödeme yapılması gerektiği, yüklenici olan kooperatifin ayrıca SGK'ya toplam 269.934,11-TL borcu bulunduğu, bu bağlamda davalı kooperatifin arsa sahibine karşı olan tüm yükümlülüklerini yerine getirmediğinden davacının arsa sahibine yönelik olarak tapu iptal ve tescil talebinde bulunamayacağı (Yargıtay 23.HD 2016/1953 esas 2017/2740 karar sayılı ilamında da
 belirtildiği üzere) " gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -37,6 +39,8 @@ Oysa arsa sahibine ait blok ve dairelerin iskanının alınmadığı, mahkeme ka
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin istinaf başvurusunun KABULÜ ile Bakırköy 5. Asliye Ticaret Mahkemesinin 2016/839 E. 2019/426 K. Sayılı 10/04/2019 tarihli kararının 6100 sayılı HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2022/1210 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828819800)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''...
 
@@ -58,6 +62,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalı tarafın istin
 
 ## İstanbul BAM 17. HD 2022/1059 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812129100)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, ...'in kooperatife 1 adet üyeliğinin bulunduğu, 2007 yılında üyeliğin devrinin yapıldığı anlaşılmakta olup, bu tarihten sonra davalının genel kurul toplantı tutanaklarında imzasının bulunmadığı tespit edildiğinden ...'in isminin yer alması üyeliğinin devam ettiğine ilişkin bir delil niteliği taşımamaktadır. Davacı kooperatif kayıtlarında ki karışıklık, tutarsızlık ve çelişkiler sebebiyle davalının ortaklıktan ayrıldığı tarih olan 28/11/2007'den sonra davalı için aidat ve faiz tahakkuk ettirildiği görülmekte olup devir tarihinden sonra oluşacak borçlardan davalının sorumluluğunun bulunamayacağı göz önüne alınarak davanın reddine karar verilmiştir.
 
 …
@@ -66,6 +72,8 @@ Dava; kooperatif üyelik aidat bedelinin tahsili amacıyla başlatılan icra tak
 Yine istinaf dilekçesinde tapu sicil müdürlüğünden getirtilmesi istenilen akit tablosu dosyada mevcut olup üyelik sayısını göstermemekte hangi bağımsız bölümün kime tahsis edileceğini düzenlemektedir. Akit tablosunda birden fazla bağımsız bölüm tahsis edilen başka kişilerde vardır. Somut davada, davacı kooperatif davalının iki üyeliği olduğunu, bir üyelikten ayrıldığını, diğer üyeliğin aidatlarını ödemediğini iddia etmiş ise de davacı kooperatifte üye defteri bulunmamaktadır. Davalı taraf iki üyeliği olduğu iddiasını kabul etmemektedir. İspat külfeti belge ve kayıtları tutmakla yükümlü olan kooperatiftedir. Kooperatif, davalıya iki bağımsız bölüm verildiği için iki üyeliği bulunduğunu belirterek iddiasını ispat etmek istese de davalı tarafa iki bağımsız bölüm tahsis edilmesinin iki üyeliği bulunduğunun kesin kanıtı olamayacağı anlaşıldığından ispat olunamayan davanın reddine yönelik ilk derece mahkemesi kararında bir isabetsizlik bulunmamaktadır. Açıklanan nedenler ile davacı vekilinin istinaf başvurusunun ilk derece mahkemesi kararında hukuka aykırılık bulunmadığından HMK'nın 353/1.b.1 bendi gereğince esastan reddine karar verilmesine dair aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 45. HD 2022/916 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808387900)
 
 İLK DERECE MAHKEMESİ KARARI Kocaeli 1. Asliye Ticaret Mahkemesinin 2015/660 E.
 
@@ -87,6 +95,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin isti
 
 ## İstanbul BAM 45. HD 2022/795 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786131100)
+
 Davalı ... cevap dilekçesinde özetle; Küçükçekmece Mahkemelerinin yetkili olduğunu, dava konusu dubleks dairenin Kooperatif kayıtlarında görüldüğü üzere ...'a ait olup davacı ile bir ilgisi olmadığını, dairenin mal sahibi ....’ın bilgisi dahilinde 2005 yılından bu yana tarafından kullanılmakta olduğunu, Kooperatifin 01/08/2008 tarihli genel kurulunda dairelerin üyelere dağılımı yapılmış olup buna ilişkin karar örneğinin ilişikte sunulduğunu, davacı ...'a C 1 blok 1 no'lu daire isabet ettiğini, davacının dava konusu ettiği C 1 Blok 12 no'lu dubleks dairenin ise ...'a ait olduğunu ayrıca davacı tarafından ecrimisil talep edilebilmesi için gereken intifadan men koşulunun gerçekleşmediğini belirterek, öncelikle yetki yönünden, aksi halde haksız ve hukuki mesnetten yoksun açılan davanın esastan reddine karar verilmesini talep etmiştir.Davalı Kooperatif Yönetimi cevap dilekçesinde özetle;
 Kooperatifin adresi ve dava konusu taşınmazların Başakşehir’de olması itibarıyla davada Küçükçekmece Mahkemelerinin yetkili olduğunu, Kooperatifin 01/08/2008 tarihli genel kurulunda dairelerin üyelere dağılımı yapılmış olup, bu dağılım çerçevesinde davacı ...'a C 1 blok 1 no'lu dairenin isabet ettiğini, C 1 Blok (11-12) no'lu dairenin ... adına kayıtlı olduğunu ve halen (11) kapı numarası ile görülen ... adına olan dairenin oğlu ... tarafından kullanıldığını, C1 blok (12) no'lu dubleks dairenin ise üye dağılım listesinde (13-14) olarak görülmekte olup bu dubleks dairenin ... adına kayıtlı olduğunu, ..., Kooperatifimizin kayıtlı üyesi olup 2007 yılı Genel Kurul toplantımızın yapıldığı 24.06.2008 tarihinde, ...'ın katılmadığı toplantıda yer belirleme ve numaralandırma yetkisi Yönetim Kuruluna verilmesi yönünde karar alınmıştır.
 
@@ -103,6 +113,8 @@ Davacı taraf 18.5.2005 tarihindeki genel kurulda yapılan kura çekilişinde C�
 Davacı vekilinin istinaf başvurusunun KABULÜ ile Bakırköy 5. Asliye Ticaret Mahkemesinin 2014/362 E. 2018/891 K. Sayılı 12/07/2018 tarihli kararının 6100 sayılı HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2022/706 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/754696700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece, davalının davacı kooperatif ortağı iken ortaklığı nedeniyle arsa payının ve inşaat bedelini ödediği, davalı ile davacı arasında inşaat maliyet artışlarından kaynaklanan ihtilaflar bulunduğu, istifa edip ortaklıktan ayrıldığı, ancak kooperatifin istifa tarihinden önce inşaat imalatlarını tamamlayıp konutları ortaklara teslim etmekle amacına ulaştığı, konutların mülkiyetinin ortaklara devrinin de gerçekleştiği, her ne kadar tasfiye kararı alınmamış olsa da kooperatifin amacına ulaşması nedeniyle dağılma sürecine girdiği, Kooperatifler Kanunu'nun 81/2. maddesi kapsamında amacına ulaşmış ve dağılma sürecine girmiş kooperatifin başlangıçta arsa bedelini ve inşaat imalat bedelini peşinen aldığı, davalı ortağından ortaklık nedeniyle elde ettiği konutunu isteyemeyeceği gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -121,6 +133,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 45. HD 2022/663 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787370100)
+
 Dava, kooperatif üyeliğinden ayrıldığının tespiti ile ortaklıktan çıkma payının ödenmesi istemine ilişkindir.
 
 …
@@ -137,6 +151,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 
 ## İstanbul BAM 45. HD 2022/616 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786653300)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " ...Davaya konu "15 nolu dairenin bir başkası adına haksız ve kötü niyetli olarak tescili" olayını da içeren davacı ...
 
 …
@@ -152,6 +168,8 @@ Konut Yapı Kooperatifin açmış olduğu davanın esastan reddine karar verilmi
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı ... vekilinin istinaf başvurusunun KABULÜNE, 2-İstanbul Anadolu 1. Asliye Ticaret Mahkemesi'nin, 2014/428 Esas, 2019/1302 Karar ve 05/12/2019 tarihli kararının HMK'nun 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2022/363 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/741473600)
 
 Yerel mahkemece verilen karar ile;" davalının itirazının haksız olup iptali gerektiği, davalı tarafından dava açıldıktan sonra yapılan ve mahkememizin dosyasına dilekçe ekinde sunulan 19/11/2018 günlü makbuzla yapılan 6.400,00.TL ödemenin icra takibinde infaz aşamasında dikkate alınması gerektiği anlaşıldığından davanın kabulü ile davacı alacaklı kooperatif tarafından, davalı borçlu aleyhine yapılan Mersin 6 İcra Müdürlüğü'nün ... esas sayılı takip dosyasında 6.650,00.TL asıl alacak, 187,77.TL işlemiş faiz olmak üzere toplam 6.837,77.TL tutarındaki alacağın takip tarihinden itibaren asıl alacağa işleyecek yıllık %9 yasal faiz, icra gideri ve vekalet ücreti ile tahsiline yönelik davalı borçlunun itirazının iptali ile takibin devamına, itirazın iptali davası açıldıktan sonra yapılan ödemelerin icra takibinde infaz aşamasında dikkate alınması gerektiğinden, davalı tarafından dava açıldıktan sonra yapılan ve mahkememizin dosyasına dilekçe ekinde sunulan 19/11/2018 günlü makbuzla yapılan 6.400,00.TL ödemenin İcra Müdürlüğünde infaz aşamasında dikkate alınmasına, 6.650,00.TL asıl alacağın %20 si olan 1.330,00.TL icra inkar tazminatının davalı borçludan alınarak davacı alacaklıya
 verilmesine " şeklinde karar verilmiştir.

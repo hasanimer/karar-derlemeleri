@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/165 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141212200)
+
 Davacı ... vekili dava dilekçesinde; müvekkiline ait İstanbul ili Silivri ilçesi ... köyünde bulunan 1358 parsel sayılı taşınmazın tapu kaydına herhangi bir kamulaştırma yapılmaksızın "kısmen orman sınırları içinde kalmıştır" şerhi konulduğunu, davalının bu fiilinin müvekkilinin tapuda tasarrufunu engellediğini ileri sürerek orman olarak ayrılan bölümünün ifraz edilerek tapusunun iptali ile davalı adına tesciline, fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000,00 TL'nin davalıdan dava tarihinden itibaren yasal faiziyle birlikte tahsili ile müvekkiline ödenmesini talep etmiş, 13.04.2017 tarihli dilekçesiyle talebini artırmıştır.
 
 …
@@ -33,6 +35,8 @@ oluşturulacak bilirkişi kurulu vasıtasıyla keşif yapılarak, denetlemeye ol
 Davalı Hazine vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun Geçici 3. Maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2023/922 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954197800)
 
 Davacı ...
 
@@ -50,6 +54,8 @@ haritalar arasındaki çelişki tahdit tutanaklarına değer verilmek suretiyle 
 Davalı vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2023/1 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919410300)
 
 Davacı asıl dava dilekçesinde; ... ili Milas ilçesi Kızılağaç köyünde bulunan ve 6831 sayılı Orman Kanunu’nun 2/B maddesi uyarınca orman sınırları dışına çıkarılan 164 ada 21 parsel sayılı taşınmazın zilyetliğini 18.01.2010 tarihinde devraldığını, Milli Emlak Müdürlüğüne ödemelerde bulunduğunu, taşınmaza daha sonra mera şerhi verildiğini ileri sürerek, davalı Hazine adına olan tapu kaydının iptaliyle adına tesciline karar verilmesini talep etmiştir.
 
@@ -70,6 +76,8 @@ Mahkemece, davanın kabulüne karar verilmiştir.
 Yukarıda yapılan açıklamalar ışığında somut olay değerlendirildiğinde, çekişmeli 164 ada 21 parsel sayılı taşınmaz ... adına zeytinlik niteliğiyle kayıtlı olup; beyanlar hanesinde ise “Mera komisyonunun 22.01.2010 tarih, 343-712 sayılı yazılarına göre mera olarak tahsis yapılmıştır.”, “Parsel 2008 yılından beri Sabri oğlu ... tarafından kullanılmaktadır.”, “İşbu parsel 6831 sayılı Yasanın 2/B maddesi gereğince ... adına orman dışına çıkarılmıştır.”, “Taşınmazın tamamı 1. derece arkeolojik sit alanı içerisinde kalmaktadır.”, “3. derece arkeolojik sit alanında kalmaktadır.” şerhleri bulunmaktadır. Dolayısıyla bir sübjektif hakkı dava etme yetkisinin kural olarak o hakkın sahibine ait olduğu, somut olayda da orman sınırları dışına çıkartılan dava konusu taşınmazın davacının kullanımında olduğu hususunun beyanlar hanesine şerh edildiği, eldeki davada mülkiyet iddiasında bulunulmadığı, mera şerhinin davacının kullanımını engelleyeceği cihetle 6292 sayılı Kanun uyarınca kullanıcı olarak hak sahibi sayılan davacının mera şerhinin iptaline yönelik açılan davada aktif husumet ehliyetinin bulunduğu sonucuna varılmıştır.
 
 ## Yargıtay HGK 2021/1591 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729472600)
 
 Davacı ... İdaresi vekili Kadastro Mahkemesine sunduğu asıl ve birleşen dava dilekçelerinde; 3402 sayılı Kadastro Kanunu'nun 22/a maddesi uyarınca yapılan kadastro çalışmaları sırasında dava konusu 27631 ada 4 parsel (asıl dava), 27630 ada 1, 27631 ada 1 ve 2 parsel (birleşen dava) olarak tespitleri yapılan taşınmazların, bölgede 6831 sayılı Orman Kanunu'na göre yapılan orman kadastrosu ve 2/B uygulamalarında orman sınırları içerisinde kaldığını, orman kadastro çalışmalarının 19.09.2005 tarihinde kesinleştiğini, kesinleşen orman kadastrosu karşısında orman olduğu sabit olan taşınmazların davalılar adına yapılan tespitlerin hukuka aykırı olduğunu ileri sürerek dava konusu taşınmazların davalılar adına yapılan tespitinin iptali ile taşınmazların orman vasfı ile Hazine adına kayıt ve tesciline karar verilmesini istemiştir.
 
@@ -95,9 +103,13 @@ Davacı ... İdaresi vekilinin temyiz itirazlarının kabulü ile direnme karar�
 
 ## Yargıtay HGK 2021/1502 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724741600)
+
 Bu nedenle Dicle ilçesi Ulubaş Köyü 101 ada 1 parsel ve Bahçedere Köyü 101 ada 1 parsel sayılı taşınmazların kadastro tespit tutanaklarının, davalı iseler dava dosyalarının, itirazsız veya hükmen kesinleşmiş iseler tapu kayıtlarının, taşınmazların bulunduğu yerde yapılan tüm orman kadastro çalışmalarına ait işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilân tutanakları ile taşınmazların bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı orman tahdit harita örneğinin bulundukları yerlerden temin edilerek dosya arasına alınması gereklidir.
 
 ## Yargıtay HGK 2010/527 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76977800)
 
 Mahkemece yapılan keşif ve alınan raporlara göre, sabit görülmeyen davanın reddine karar verilmiş, hüküm Hazine vekili tarafından temyiz edilmiştir.
 
@@ -113,6 +125,8 @@ S O N U Ç: Davacı Hazine vekilinin temyiz itirazlarının kabulü ile, direnme
 
 ## Yargıtay HGK 2010/150 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76730600)
+
 Davacı M.... TİCARET SANAYİ Ü.P.SAN.TİC. A.Ş., K....
 
 …
@@ -127,6 +141,8 @@ bölgeye ait hava fotoğrafları ve memleket haritaları uygulanarak belirlenmel
 
 ## Yargıtay HGK 2008/200 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16606200)
+
 Bu nedenle; mahkemece, öncelikle 1989 yılında yapılan orman kadastro çalışmasının askı ilan tutanağı Orman İşletme Müdüriüğü'nden istenmeli, askı ilanı yapılıp işlemin kesinleştiğinin anlaşılması halinde, önceki bilirkişiler dışında serbest orman mühendisleri arasında seçilecek 3 uzman orman yüksek mühendisi ve bir fen elemanı aracılığıyla yeniden yapılacak keşifte tutanaklarda bahsi geçen sabit mevki ve yer adları konusunda yerel bilirkişi ifadelerinden yararlanılarak 1941 yılına ait orman kadastrosu, 1989 yılına ait orman kadastrosu, aplikasyon ve 2/B madde uygulamasına ilişkin tutanak ve haritalar ile arazi kadastro paftası, 6831 sayılı Yasa'ya göre orman kadastrosu ve aynı yasanın 2/B madde uygulaması hakkındaki yönetmelik ve bu yönetmeliğin 54. maddesi gereğince çıkarılan teknik izahatnamede tarif edilen yöntemle değişik açı ve mesafelerdeki en az 6-7 adet orman sınır noktalarını gösterecek şekilde çekişmeli taşınmaza geniş çevresi ile birlikte sağlıklı biçimde uygulanmalı, zeminde bulunmayan orman sınır noktaları, bulunanlardan hareketle, tutanak ve haritalardaki açı ve mesafelere göre bir bir bulunup zeminde işaretlenmeli …
 
 …
@@ -134,6 +150,8 @@ Bu nedenle; mahkemece, öncelikle 1989 yılında yapılan orman kadastro çalı�
 Sonuç: Davacı vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda açıklanan gerekçelerle (ONANMASINA)
 
 ## Yargıtay HGK 2006/284 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16049700)
 
 Davaya konu krokide D ile işaretli taşınmazın 1971 yılında yapılan genel arazi kadastrosunda ki tespit dayanağı tapu kayıtlarının ilk tesis tapusunun Eylül 1288 tarih 202 yoklama olduğu, hududunun (... oğlu Ağa ve Zehra ve Fatma) olup, miktarının 750 dönüm mevkiinin Karagöllü Mandırada cinsinin ise çalılık yeri olduğu, 306 ada 13 parsel sayılı taşınmazın 11.09.1995 tarihli ifraz beyanname ve krokisi incelendiğinde parselin F ile işaretli ve ifraz ile 13 parsel numarası verilen 781.049,33 m2 ve yine C ile gösterilen 570.910,32 m2 bölümünün orman tahdit haritasında tahdit dışında olduğu, tahdit içinde olan bölümün ise E ile gösterilip ifraz sırasında 16 parsel numarası verilen 395.207 m2 bölüm ile eldeki davanın konusu D ile gösterilen 644.211 m2 bölüm olduğu, 3116 sayılı Yasa'ya göre yapılan tahdit ile bir taşınmazın tapulu olduğu nedeniyle tapu kaydının miktarıyla kapsadığı alan ile sınırlı olarak iadesi söz konusu olup, gerçek kişilerin dayandıkları tapu kaydı çekişmeli taşınmazlara genel arazi kadastrosu sırasında uygulanıp önce 306 ada 1 parsel numarası ve 2.542.640 m2 yüzölçümünde çalılık vasfı ile tapu malikleri adına 20.05.1970 tarihinde tespitinin yapıldığı, tutanağı
 kesinleşmekle 06.04.1971 tarihinde tapuya tescil edildiği, bu parselin 1984 yılında karayolları istimlakinden geri kalan 2.443.955 m2 bölümün ise 306 ada 13 parsel numarası aldığı, yörede 1994 yılında 115 riolu orman kadastro komisyonunca "Gebze ilçesi Merkez sınırları içinde bulunan ormanların 6831 sayılı Orman Yasaşı'na göre orman kadastrosu ve aynı kanunun 2/B madde uygulama çalışması ile daha önce 1944 yılında 3116 sayılı Yasa'ya göre yapılan orman kadastro çalışmasında 782-783-784-785-786-787-788 nolu orman sınır noktalarından geçen hat ile X nolu poligon numarası verilerek Karagöllü Devlet Ormanı olarak sınırlandırılan; ancak, 25 Nisan 1926 tarih 7 ve 10 nolu tapu kayıt maliklerinin itirazı üzerine 3116 Sayılı Yasa'ya göre sadece devlet ormanlarının sınırlandırılması yapılabileceği nedeniyle sahipleri adına orman sınır noktalarını birleştiren orman sınır hatları ile orman sınırı dışında bırakılan, davaya konu 306 ada 13 parselin D bölümü ile dava dışı E bölümünün bulunduğu alanlar 3116 sayılı Yasa'ya göre 1944 yılında yapılan orman tahdidi çalışmasında belirlenen aynı orman sınır noktalarını birleştiren orman sınır hatları ile orman sınırı içine alınıp, 6831 sayılı Yasa'nın

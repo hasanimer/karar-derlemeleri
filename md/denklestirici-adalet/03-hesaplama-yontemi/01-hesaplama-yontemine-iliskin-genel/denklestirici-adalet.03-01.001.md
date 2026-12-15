@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/252 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152413700)
+
 Davacı vekili; müvekkilinin 1992 yılında 5.000.000,00 (E)TL bedelle satın aldığı Ankara ili, Polatlı ilçesi, Poyraz köyü, ... parsel sayılı taşınmazın zilyetliği kendisinde olmasına rağmen davalılarca tapuda devredilmediğini ileri sürerek söz konusu taşınmazın müvekkili adına tesciline, bu olmadığı takdirde taşınmazın rayiç değerinin tespiti ile davalılardan tahsiline karar verilmesini istemiş, 27.03.2012 tarihli duruşmada tapu iptali ve tescil talebinden vazgeçtiklerini belirterek taşınmazın rayiç değerinin davalılardan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -36,6 +38,8 @@ Yerleşik içtihatlara göre denkleştirici adalet ilkesi gereği hesaplama yap�
 Bu nedenlerledir ki, bir anlamda hukuk âleminde görünmez olan bir sözleşme metninin görünür kılınmasının ve bu metin göz önüne alınarak sözleşmeye konu maldaki değer artış oranının, paranın güncel değerini tespitte bir ölçüt olarak kullanılmasının mümkün olmadığı, bu mümkün olsaydı dahi, aksi yöndeki bir değerlendirmeyle bir taraf korunmak istenirken, içtihatlarla gelişen denkleştirici adalet ilkesiyle sağlanmak istenen amacın tam tersine, kanun gereği iyiniyetli olması hâlinde elinde kalanı iade etmekten başka borcu olmayan ve hukuken mülkiyet hakkı korunan taraf aleyhine olacak şekilde karşı tarafa, üzerinde hiçbir hak iddia edemeyeceği bir malın değerlenmesi ihtimalinden faydalanma imkânı verilmesinin taraflar arasındaki hak ve nesafet dengesinin bozulmasına neden olacağı görüşünde olduğumdan bu noktada Sayın Çoğunluğun değerlendirmesine iştirak etmem mümkün olmamıştır.
 
 ## Yargıtay 3. HD 2025/2776 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155355300)
 
 Davacı vekili; davacı şirkete davalı Organize Sanayi Bölgesinde (OSB) yaş/kuru meyve sebze alanında yatırım yapmak üzere 14.05.2015 tarihli müteşebbis heyet kararı ile yapılan sanayi alanı ön tahsis işlemi neticesinde davacı şirket tarafından ödemeler yapılmaya başlandığını, ancak şirketin içinde bulunduğu olağanüstü durumlar nedeniyle ödeme yapılamadığını, davalı tarafa alt yapı katılım payı ödemelerinin gerçekleştirilme ihtimali olmadığı bildirilerek öncelikle ödemelerin vadesinin uzatılmasının talep edildiğini, ardından da arsanın rayiç bedeli üzerinden bir ödeme yapılması durumunda arsa tahsis bedelinin iadesinin kabul edileceğinin bildirildiğini, ancak davalı tarafın bu durumu kabul etmeyerek 03.01.2020 tarihli karar ile davacı şirketin katılımcı vasfını sonlandırdığını, ardından davalı müteşebbis heyetinin 26.11.2020 tarihli kararı ile de arsa tahsis avans bedeli olarak 1.889.437,99 TL'nin davacı şirkete ödeneceği bildirilerek ödeme yapıldığını, davalı tarafından alınan karar ve hesaplanan meblağın hatalı olduğunu, hakkaniyet ve nefaset gereği taşınmazın rayiç bedeli üzerinden davacının ödediği meblağın iadesi, yahut Yargıtay kararları gereği denkleştirici adalet ilkesi
 dikkate alınarak hesaplama yapılması gerektiğini, ayrıca davalının 03.01.2020 tarihinde temerrüde düşmesine rağmen hiç faiz ödemediği gibi davalı tarafından yapılan kesintilerin de haksız olduğunu ileri sürerek; şimdilik 100.000,00 TL'nin işleyecek ticari faizi ile davalıdan alınarak davacıya verilmesine karar verilmesini talep etmiş; 12.10.2022 tarihli ıslah dilekçesi ile talebini, ödenen paranın güncellenmiş değeri 2.316.819,14 TL ve 14.170,78 TL faiz alacağı olmak üzere toplam 2.330.989,92 TL'ye yükseltmiştir.
@@ -56,6 +60,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2023/2881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985288600)
+
 Davalı banka cevap dilekçesinde, bağlı kredi ilişkisi bulunmadığından banka hakkındaki davanın husumetten reddi gerektiğini, davacının seçimlik haklarının bugüne kadar kullanma talebinde bulunmadığını, huzurda görülen davayı ikame etmeden önce ne davalı inşaat firmasına ne de bankaya herhangi bir başvuruda bulunulmadığını, teslim tarihinin geçmiş olduğuna ilişkin iddianın tamamen haksız ve mesnetsiz olduğunu, bankanın sadece kullandırdığı kredi miktarı ile sorumlu olacağını savunarak davanın reddini talep etmiştir.
 
 …
@@ -72,6 +78,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının usulden BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/2023 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963480300)
+
 Davacı; 115 ada 20 parselde kayıtlı ... Villa ... sitesi içerisinde bulunan 41CE ve 42CE numaralı bağımsız bölümlerin; ...
 
 …
@@ -87,6 +95,8 @@ Davalı; dava konusu 115 ada 20 parsel sayılı taşınmazın Maliye Hazinesine 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370 ... maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2021/10356 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704399000)
 
 Davacı; davalıların murisine ait taşınmazın 330 m²'lik bölümünü 14/11/1979 tarihinde noterde düzenlenen gayrimenkul satış vaadi sözleşmesi ile satın aldığını, taşınmazın tescilini sağlamak amacı ile açılan davanın reddi kararının temyiz incelemesinden geçerek kesinleştiğini, sözleşmenin ifa olanağının bulunmadığını ileri sürerek; satım bedeli olarak ödenen 33.000 liranın denkleştirici adalet kuralı gereğince ve taşınmazın bugünkü değeri de gözetilerek şimdilik 10.000TL’nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -106,6 +116,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK’nın 428. maddesi gere�
 
 ## Yargıtay 3. HD 2019/7055 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/544660100)
+
 Davalı; taşınmazın konut olarak kullanılmasının imar planına aykırı olup sözleşmenin imar mevzuatına aykırı olması nedeniyle başlangıçtan itibaren imkansız olduğunu, davacının sözleşmede yazılı aidatı ödemediğini, hizmet sunulmasındaki meydana gelen farklılıktan davacının da aralarında bulunduğu kullanıcıların sorumlu ve kusurlu olduğunu beyanla; davanın reddini istemiştir.
 
 Mahkemece, davacının, davalının haksız eylemlerinden ötürü tatil köyünden yasal olarak beklenen kullanım hakkını elde edemediği, kira bedelinden ayıplı orantılı bir indirim talep edilmesinin haklı olduğu, kişilik haklarına saldırı bulunmadığı gerekçesiyle, davanın kısmen kabulü ile davanın 3.508,00 TL yönünden kabulüne, bakiye tazminat talebinin reddine, manevi tazminat talebinin reddine karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
@@ -121,6 +133,8 @@ Somut olayda; davacı tarafından davalıya gönderilen 12/10/2012 keşide, 12/1
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacının tüm, davalının sair temyiz itirazlarının reddine, ikinci ve üçüncü bentlerde açıklanan nedenlerle hükmün HUMK.nun 428. maddesi gereğince davalı yararına BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 3. HD 2018/11664 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/463355800)
 
 Davacı; üçüncü kişiler adına tapulu taşınmazı, kendi hissesi bulunduğu, diğer hissedarların da adına hareket ettiğini söyleyen davalıdan özel parselasyon numarası ile 25.10.1986 tarihinde satın ve teslim aldığını, ancak taşınmazın üçüncü kişiler adına tescil edildiğini, bu yüzden aynı taşınmazı tapu maliklerinden yeniden rayiç bedel ödeyerek satın almak zorunda kaldığını bildirerek taşınmazın rayiç değeri ile, tapuyu alırken vakıf şerhi nedeniyle ödemek zorunda kaldığı taviz bedelinin faizi ile tahsiline karar verilmesini talep etmiştir.
 
@@ -140,6 +154,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 3. HD 2017/15918 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/385801500)
+
 Davalı ...; davaya cevap vermemiştir.
 
 …
@@ -157,6 +173,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 3. HD 2017/3414 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/324095300)
+
 Davacılar vekili; mirasbırakan ...'tan intikal eden malvarlığının paylaşımı amacıyla müvekkilleri ile davalı ... adına annesi davalı ... arasında 19.12.1990 tarihli miras taksim sözleşmesinin imzalandığını, anılan sözleşme uyarınca davalı ...'nın miras payına karşılık 140.000.000 TL'nin diğer davalı ...'a ödendiğini, ancak davalıların mirastan müvekkilleri lehine feragat etmediklerini, sonrasında müvekkillerinin miras taksim sözleşmesine dayanarak davalı ... aleyhine açmış oldukları tapu iptali ve tescil istemli davanın da reddedildiğini, bu nedenle davalıların sebepsiz olarak zenginleştiklerini ileri sürerek; davalılara ödenen 140.000.000 TL'nin dava tarihi ile ulaşacağı değerin 19.12.1990 tarihinden işleyecek faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiş, 10.12.2014 tarihli dilekçesi ile davalılardan Selvinaz'dan olan taleplerini 365.390,50 TL'ye artırdıklarını bildirmiştir.
 
 Davalılar vekili; davanın zamanaşımı süresi geçtikten sonra açıldığını, esas yönünden ise müvekkillerinden Sevda'nın sözleşmenin tarafı olmadığını, ayrıca miras taksim sözleşmesinin uygulanmadığını ve devamında iptal edildiğini savunarak, davanın reddini istemiştir.
@@ -170,6 +188,8 @@ Bundan ayrı, mali müşavir bilirkişi tarafından hazırlanan raporda; ekonomi
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalı tarafın sair temyiz itirazlarının reddine, ikinci ve üçüncü bentte açıklanan nedenlerle hükmün HUMK'nun 428. maddesi gereğince davalılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2016/194 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/230104100)
 
 Davacı vekili, dava dilekçesi ile; davacının, kendi evi ile komşusu davalının evinin arasına sınır duvarı yaptırmak istediğini, davacının harici sözleşme ile davalının arsasından 34 m2 bölümü (eski TL ile)320000 TL ödeyerek satın aldığını,aldığı yeri kendi arsasına kattığını,buraya duvar ördüğünü; davalının, taşınmazını 3. kişiye sattığını ,bu kişinin duvarın yıkılmasını istediğini ileri sürerek; duvar için 1.000.00.- TL, arsa için 1.000.00. - TL olmak üzere 2.000.00.- TL alacağın sözleşmenin yapıldığı 30/06/2000 tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiş,fazlaya ilişkin haklarını saklı tutmuştur.
 
@@ -185,6 +205,8 @@ Ayrıca, yukarıda anılan ilkeler nedeni ile duvar bedelinin de dava tarihine g
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 3. HD 2014/8752 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88172200)
 
 Davacı vekili dilekçesinde; davalıların murislerinin 25.11.1999 tarihli harici sözleşme ile 1574 Ada - 2 parselde kayıtlı taşınmazın 196.32 m² kısmını davacıya sattığını, zilyetliği devralan davacının arsa üzerine bina inşa ettiğini, böylelikle arsanın değerinin 100.000 TL üzerine çıktığını, 28.06.2011 tarihindeki tapunun devredilmeyip, davacının oyalandığını, bu tarihteki görüşmede ise ferağ için fahiş bedel talep edildiğini, geçersiz sözleşme nedeniyle arsanın ve binanın ulaştığı bedelin belirlenerek şimdilik 100.000 TL (ıslah ile 57.814 TL)'nin davalılardan tahsilini talep etmiştir. Yargılama esnasında bina bedeline ilişkin talep atiye terk edilmiştir.
 
@@ -208,6 +230,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 3. HD 2013/4039 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/259942000)
+
 Davacı vekili dava dilekçesinde, taraflar arasında 1996 tarihinde satış sözleşmesi imzalandığını, davacının davalılar adına kayıtlı daireyi üzerindeki kısıtlılıklar kaldırıldıktan sonra tapuda adına tescil edilmek kaydı ile satın aldığını 400,00 TL'yi nakden ödediğini, dairenin davacıya teslim edildiğini, ancak, ... Valiliği tarafından davalıların hak sahipliğini iddia edildiğini, ardından...Toplu Konut İdaresinin davalıların tapusunun iptal edildiğini, dairenin...kanalı ile satışa sunulduğu, davacının satış iadesine katılarak oturduğu daireyi 27.794,40 TL ödeyerek tekrar satın almak zorunda kaldığını belirtmek suretiyle 15.000,00 TL tazminatın davalılardan müştereken ve müteselsilen tahsilini vekaleten talep etmiş, ıslah dilekçesiyle talebini 35.000,00 TL'ye çıkarmıştır.
 
 Davalılar vekili, cevap dilekçesinde alacağın zamanaşımına uğradığını, sözleşme tarihi itibariyle davalı müvekkillerinden... ve...'nin reşit olmadıklarını, bu sebeple davanın onlara yöneltilmesinin yanlış olduğunu, satış sözleşmesinden dava tarihine kadar aradan 13 yıl geçtiğini bu süre zarfında davacının taşınmazı adına tescil için hiçbir başvuruda bulunmadığını belirterek davanın reddini savunmuştur.
@@ -223,6 +247,8 @@ Hukuken geçersiz sözleşmeler haksız iktisap kuralları uyarınca tasfiye edi
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 23. HD 2013/1448 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/476866100)
 
 Davacı vekili, müvekkilinin davalı kooperatife üye olduğunu, aidatlarını ödediğini, kooperatife yaptığı başvuru sonrasında kooperatif üyesi olmadığı belirtilerek müracaatının reddedildiğini, daha sonra müvekkilince üyeliğinin tesbiti talebiyle açılan davanın kabulüne karar verildiğini, müvekkilinin davalı kooperatife 04.03.1991 tarihi ile 04.01.1996 tarihleri arasında toplam 74,70 TL ödediğini, kooperatifçe dairelerin bitirildiğini, ancak kendisine daire verilmediği gibi, aidat ödemelerinin de iade edilmediğini, davalının bu işlemleri ile müvekkilini çok üzdüğünü ileri sürerek, davacıya bir dairenin teslimine, bu mümkün olmadığı takdirde kooperatife ödediği aidatların bugünkü rayicinin tespitine, şimdilik ....000,00 TL maddi tazminatın ödeme tarihinden itibaren faiziyle ve ....000,00 TL manevi tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiş, ........2011 tarihli, ıslah dilekçesiyle maddi tazminat miktarını 33.173,...
 

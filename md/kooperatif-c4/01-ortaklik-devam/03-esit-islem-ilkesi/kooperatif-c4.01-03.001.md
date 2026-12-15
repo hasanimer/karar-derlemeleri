@@ -31,6 +31,8 @@ olduklarının kabulü gerektiği, davacı dışında bir kısım kooperatif üy
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/3827 E., 2023/2900 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089467900)
+
 Davacı tarafından, 2019/1 sayılı Genelge'nin, 2020 yılına ilişkin kota dağıtımına dair maddelerinin hukuka aykırı olduğunun ileri sürüldüğü, …
 
 …
@@ -44,6 +46,8 @@ avcılık yapan diğer sekiz (8) balıkçı gemisi sahip/donatanları gibi davac
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Onuncu Dairesinin temyize konu 19/04/2022 tarih ve E:2019/10517, K:2022/2205 sayılı kararının ONANMASINA …
 
 ## Danıştay 6. D. 2003/5866 E., 2005/2170 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17955800)
 
 Dosyanın incelenmesinden, davacı kooperatifin belirtilen plan notundan muaf tutulmasının daha önce 31.5.2000 günlü, …
 
@@ -60,6 +64,8 @@ sayılı parselde bulunan kooperatife ait yapılarda yapılan bölme amaçlı du
 Açıklanan nedenlerle ....İdare Mahkemesinin ... günlü, E:..., K:...sayılı kararının BOZULMASINA …
 
 ## Yargıtay HGK 2025/10 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123682000)
 
 İlk Derece Mahkemesince verilen kararın davacı vekili ve katılma yoluyla davalı ... vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurularının ayrı ayrı esastan reddine karar verilmiştir.
 
@@ -89,6 +95,8 @@ B) bendinde (§1-20) belirtilen nedenlerle davacı vekilinin temyiz itirazların
 
 ## Yargıtay HGK 2024/156 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012703900)
+
 4\.
 
 …
@@ -104,6 +112,8 @@ Kooperatif ortakları arasında hak ve borçlar bakımından "eşitlik ilkesi" e
 Açıklanan easlara uygun olarak gereken inceleme yapılarak ayıba konu binanın kooperatife teslim tarihinin ne olduğu, bu tarihten itibaren 10 yıllık zamanaşımı süresinin hangi tarihte dolduğu, bu süre dolmadan önce davacının kooperatie gizli ayıpların varlığını öğrenir öğrenmez bildirip bildirmediği belirlenerek, şayet bildirilmiş ise zamanaşımı savunmasında bulunmanın hakkın kötüye kullanımı sayılacağı gözetilerek işin esasına girilmesi, şayet bu süre geçtikten sonra bildirim yapılmış ise şimdiki gibi davanın zamanaşımı nedeniyle reddine karar verilmesi gerekirken bu hususlar üzerinde durulmaksızın doğrudan 5 yıllık zamanaşımı süresinin dolduğu gerekçesiyle davanın reddine karar verilmesi doğru olmadığından direnme hükmünün bu değişik nedenle bozulması gerekir.
 
 ## Yargıtay HGK 2020/287 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602095700)
 
 5\.
 
@@ -123,6 +133,8 @@ Yukarıda (14) nolu ve devamı bentlerde açıklanan nedenlerle; davacı vekilin
 
 ## Yargıtay HGK 2018/561 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/411355300)
+
 Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; kooperatif tarafından yapılan konutların ortaklar adına tapuya tesciline karar verilebilmesi için asıl davada davacının hissesine düşen tüm ödemeleri yapmış olması ve hiç bir ediminin kalmaması gerektiği, birleşen dava tarihi itibariyle asıl davada davacının aidat borcunun olmadığı, ancak 11.532,50 TL gecikme cezası borcunun bulunduğu, aidat borcu toplama ve gecikme cezası tahakkuk ettirmede kooperatifçe ortaklara eşit muamele yapıldığı, her ne kadar davacı tarafından devir sözleşmesine göre devir öncesi borçlardan sorumlu olmadığı iddia edilmiş ise de, bu iddianın devir sözleşmesinde taraf olmayan kooperatifi bağlamayacağı, devredenin borçlarının devralana geçeceği gerekçesiyle, asıl davanın reddine; birleşen davada davacı kooperatif tarafından icra takibinde 14.150,00 TL asıl alacak ve 9.485,00 TL işlemiş faiz talep edilmiş ise de, açılan davada sadece 10.175,00 TL asıl alacağa yapılan itirazın iptalinin istendiği, birleşen davada davacının 11.532,50 TL gecikme cezası dışında aidat alacağının bulunmadığı gerekçesiyle, birleşen davanın reddine karar verilmiştir.
 
 …
@@ -138,6 +150,8 @@ Burada hemen belirtmek gerekir ki, kural olarak dava tarihinde borcu olan ortağ
 S O N U Ç: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı Hukuk Muhakemeleri Kanunu'nun Geçici 3’üncü maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429’uncu maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2018/246 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402665100)
 
 Davalı vekili, davanın reddini savunmuştur.
 
@@ -158,6 +172,8 @@ Yerel Mahkemece, bozma kararında belirtilenin aksine önceki kararda davacını
 SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının, Özel Daire bozma kararında yer alan “…Somut olayda, davacının peşin bedelli ortaklığı ile ilgili açıkça alınmış bir genel kurul kararı bulunmadığı gibi, sonradan böyle bir üyeliği açıkça benimseyen bir genel kurul kararı da alınmadığından, mahkemece davacının peşin bedelli ortak olduğunun kabulü doğru olmamıştır...” ifadeleri çıkartılmak suretiyle yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2015/1057 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112921500)
 
 Davalı vekili, davanın reddini istemiştir.
 
@@ -181,6 +197,8 @@ S O N U Ç : Davalı Tasfiye Halinde S.S. K..Konut Yapı Kooperatifi vekilinin t
 
 ## Yargıtay HGK 2014/287 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84018000)
+
 Davalı vekili, müvekkili kooperatifçe inşa edilen konutların tamamlandığını, şerefiye bedellerinin belirlenerek 1988 yılında çekilen kur'a sonucu konutların ortaklara verildiğini, ortaklar arasında mutlak eşitliğin sağlandığını, arsa maliklerine ödenen paraların genel kurul kararına dayanarak alındığını, genel kurul kararlarına karşı dava açılmadığını, tazminat isteminin yersiz olduğunu savunarak, davanın reddini istemiştir.
 
 Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre, imar yoğunluğundaki artış sonrası arsa maliklerince kooperatife karşı açılan tazminat davasında hükmedilen bedelden 1163 sayılı Kanunun 23. maddesi uyarınca tüm ortakların eşit olarak sorumlu olduklarından ödenen bu miktarların istirdadının istenemeyeceği, şerefiyelerin belirlenmesinden sonra imar planında değişiklik yapılarak kendilerine 6216 ve 6225 sayılı parsellerde konut isabet eden ortaklar lehine bir durum oluştuğu, ancak şerefiyelerin kesinleşmesi nedeniyle bu parsellerdeki konut yerleri üzerinde davalı kooperatife karşı istemde bulunulamayacağı gerekçesiyle asıl ve birleşen davaların reddine karar verilmiştir.
@@ -194,6 +212,8 @@ Eşitlik kavramı, kooperatif ortaklığı somutunda açıklanacak olursa; mutla
 SONUÇ: I- Davacılar vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında ve yukarıda gösterilen ilave nedenlerden dolayı 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. Maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2013/1591 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77617200)
 
 Davalı vekili, davanın reddini istemiştir.
 
@@ -218,6 +238,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel 
 
 ## Yargıtay HGK 2013/1506 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76501700)
+
 Davalı vekili, 27.05.2004 tarihinde istifa ederek ortaklıktan ayrılan davacının 19.295,00 TL gecikme faizi borcu bulunduğunu savunarak, davanın reddini istemiştir.
 
 Mahkemece, davanın kısmen kabulüne dair verilen karar, davalı vekilinin temyiz istemi üzerine, Yargıtay 11. Hukuk Dairesinin 24.01.2011 tarih, 2009/6488 E.
@@ -241,6 +263,8 @@ Davacı vekili dava dilekçesinde özetle; davacının, davalı kooperatif üyel
 SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile, direnme kararının yukarıda ve Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2011/179 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76963800)
 
 Dava, kooperatif konutunun aynen teslimi, olmazsa bedelinin tazmini istemine ilişkindir.
 
@@ -299,9 +323,13 @@ Temyiz olunan kararın BOZULMASINA …
 
 ## Yargıtay 1. HD 2025/5327 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186159400)
+
 2797 sayılı Yargıtay Kanunu’nun 40. ve Yargıtay İç Yönetmeliği’nin 18. maddeleri uyarınca yapılan ön incelemede; dava konusu uyuşmazlığın niteliği ve temyizin kapsamının, 1163 sayılı Kooperatif Kanunu'nun 23. maddesine dayalı olarak açılan tapu iptali ve tescil istemine ilişkin olduğu anlaşılmıştır.
 
 ## Yargıtay 6. HD 2025/4329 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199328700)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalı kooperatif üyesi olduğunu, Kayseri İli, ... İlçesi, ... Mahallesi, 3043 ada, 1 parsel, 4. kat, ... numaralı bağımsız bölümün müvekkili adına tescil edildiğini, müvekkile teslim edilen taşınmazın Kayseri 4.
 

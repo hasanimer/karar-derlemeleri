@@ -21,11 +21,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2008/9186 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897893100)
+
 İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve tespit maliki ... ... mirasçılarının kabul beyanları ile taşınmazın orman bütünlüğü içerisinde ve ormanın devamı niteliğinde olduğu gözetilerek mahkemece davanın kabulü ile çekişmeli taşınmazın orman niteliği ile Hazine adına tescili yolunda kurulan hükümde bir isabetsizlik bulunmamaktadır. Ancak; öncelikle dava, 5304 Sayılı Yasa ile değişik 3402 Sayılı Yasanın 4. maddesi uyarınca yapılan orman kadastrosuna itiraz davası olarak Hazine ve davalı köy tüzelkişiliğine husumet yöneltilerek açılmış, daha sonra yapılan arazi kadastrosunda ise, çekişmeli taşınmaz ile ilgili olarak ... ... adına düzenlenen tutanak kadastro mahkemesine gönderilmiş, mahkemece tespit maliki mirasçıları davaya dahil edilmiştir. Bu durumda dava hem orman, hem de kadastro tespitine itiraz niteliğindedir. Bu nitelikteki davalarda Hazine yasal hasım olduğundan mahkemece davalı Hazine aleyhine açılan davanın husumet nedeniyle reddi ve Hazine yararına vekalet ücreti takdirine karar verilmesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden …
 
 hükmün düzeltilerek onanması uygun görülmüştür. Bu nedenle; hükmün 1. ve 2. bendinin 8. fıkrasının hükümden çıkartılması ile düzeltilmesine ve hükmün H.Y.U.Y.'nın 438/7. maddesine göre bu şekliyle düzeltilerek ONANMASINA …
 
 ## Yargıtay 20. HD 2008/4450 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16743600)
 
 Bu ilkeler ve ayrıca Orman Yönetimi tarafından çekişmeli 474 ada 6, 7 ve 9 nolu parsellerinde içinde bulunduğu 3 nolu bölüm hakkında kadastro mahkemesinde dava açıldığı gözönünde bulundurularak, yukarıda belirtildiği şekilde 3 nolu bölme içinde kalan tüm parseller tespit edildikten ve 3 nolu bölme için açılan orman sınırlandırmasına itiraz davası ile bu dava dosyası ve bu bölme içinde kalan diğer parsellere yönelik olarak açılan tüm dava dosyaları birleştirildikten; dava açılmayan parsellerin ise kadastro tespit tutanakları getirtilip ,tespit malikleri davaya dahil edilerek taraf teşkili tamamlandıktan sonra mahkemece, eski tarihli memleket haritası, hava fotoğrafları ve varsa amenajman planı ilgili yerlerden getirtilip, önceki bilirkişiler dışında halen Çevre ve Orman Bakanlığı ve bağlı birimlerinde görev yapmayan bu konuda uzman yüksek orman mühendisleri arasından seçilecek üç mühendis ve bir fen elemanı aracılığıyla yeniden yapılacak inceleme ve keşifte, çekişmeli taşınmazlar ile birlikte çevre araziye de uygulanmak suretiyle taşınmazların öncesinin bu belgelerde ne şekilde nitelendirildiği belirlenmeli;
 3116, 4785 ve 5658 Sayılı Yasalar karşısındaki durumu saptanmalı; tapu ve zilyedlikle ormandan toprak kazanma olanağı sağlayan 3402 Sayılı Yasanın 45. maddesinin ilgili fıkraları, Anayasa Mahkemesinin 01.06.1988 gün ve 31/13 E.K.;
@@ -35,6 +39,8 @@ kesinleşmesi suretiyle yada hükmen belirlenen hukuki durumlarına göre, çeki
 SONUÇ: Yukarıda açıklanan nedenlerle; davacı Orman Yönetimi ve davalı Hazinenin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2008/3826 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/903899000)
 
 …
 
@@ -49,6 +55,8 @@ Diğer davacıların ve müdahillerin davalarının reddine ” cümleleri hük�
 
 ## Yargıtay 20. HD 2007/17222 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/900108500)
+
 Mahkemece, taşınmazın Hazine adına orman rejimi dışına çıkartıldığından Orman Yönetiminin 2.madde uygulamasına yaptığı itirazın reddine karar verilmişse de dava 2. madde uygulamasına itiraz niteliğinde olduğu halde, Hazine davaya katılarak husumetin yaygınlaştırılması sağlanmadan davanın esası hakkında karar verilmiş, Yönetimin davası tapu iptaliyle birlikte 2. madde uygulamasına itiraz olduğu, kadastro mahkemelerinin bu tür davalardaki görev ve yetkisisinin yöntemine uygun şekilde orman sınırları belirlenerek çekişme konusu taşınmazın orman niteliğini yitirip yitirmediğini tespit etmek olduğu, Orman kadastrosuna ve 2. madde uygulamalarına itiraz davalarında kadastro mahkemelerinin tapu kaydını iptal etme ve tescile yönelik hüküm kurma yetki ve görevi bulunmadığı ve tapu iptali - tescil ve elatmanın önlenmesi davalarının H.Y.U.Y.’nın 8. maddesi uyarınca taşınmazın değerine göre genel hukuk mahkemelerine ait olduğu düşünülmemiştir çekişmeli taşınmaz, davalı kişi adına tapuda kayıtlıdır.
 
 …
@@ -59,6 +67,8 @@ SONUÇ. Yukarıda açıklanan nedenlerle davacı ... Yönetiminin temyiz itirazl
 
 ## Yargıtay 20. HD 2007/16057 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/903448600)
+
 Çekişmeli parsel orman olarak tesbit edilmediği gibi, dava, hasımsız açılmış ve yargılama sırasında mahkeme kendiliğinden Orman Yönetimini davaya dahil etmiştir. Bu durum Orman Yönetimine taraf sıfatı vermeyeceği gibi, Yönetim tarafından açılan davaya usulen müdahalesi de bulunmadığından, davada taraf olmayan Orman Yönetiminin temyiz dilekçesinin reddi gerekmiştir.
 
 …
@@ -66,6 +76,8 @@ SONUÇ. Yukarıda açıklanan nedenlerle davacı ... Yönetiminin temyiz itirazl
 Hazinenin 188 ada 1 parsele yönelik temyiz itirazlarının kabulü ile hükmün BOZULMASINA 10/12/2007 gününde oybirliği ile karar verildi.
 
 ## Yargıtay 20. HD 2007/11866 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905038600)
 
 Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 07.04.2005 gün ve 2005/6839-9062 sayılı bozma kararında özetle; "Çekişmeli parseller Hazine adına orman rejimi dışına çıkartılıp tapu kaydı üzerine bu konuda şerh konulduğu iddia edildiğine göre, bu davada husumetin Hazineye yöneltilmesi gerekeceği, öncelikle, Hazinenin davaya dahil edilip husumetin yaygınlaştırılması,daha sonra, 269 sayılı parselin tesbit tutanak örneği ile varsa dayanak kayıtları, daha önce davaya konu olmuşsa dava dosyası ile komşu ve dava dışı 268 parsele ilişkin ve davacı üniversitenin dayandığı ... Tapulama Mahkemesinin 1969/87-1970/115 sayılı dava dosyası ve yine o dosya içerisinde bulunan 268 parsele ilişkin diğer dava dosyasının bulunduğu yerden getirtilmesi, ... 2. Asliye Hukuk Mahkemesinin 2004/130-203 sayılı Orman Kadastrosuna itiraz dava dosyasında bulunan, 20.
 Hukuk Dairesinin 26.06.2003 gün ve 2002/7324-2003/5540 sayılı bozma ilamındaki gerekçelerde dikkate alınmak suretiyle, uzman orman yüksek mühendisleri kurulu ve tapu ... ve harita mühendisi aracılığı ile yeniden yapılacak keşifte ilamların infazı sonucu oluşturulan en son kesinleşmiş tahdit haritası ve tapulama paftasının ölçekleri denkleştirilmek suretiyle sağlıklı bir biçimde zemine uygulanıp, çekişmeli taşınmazın tahdit hattına göre konumu duraksamaya yer veremeyecek biçimde saptanması, bilirkişilere değişik açı ve uzaklıklarda en az 8 ya da 10, orman tahdit sınırı (OTS) noktasını gösterecek biçimde, tahdit hattı ile irtibatlı müşterek kroki düzenlettirilmesi" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın KABULÜ ile, mülkiyeti davacı Vakfa ait ... Merkez ... ... Köyü 573, 574, 575 ve 576 sayılı parsellerin tapu kaydında bulunan “6831 Sayılı Yasanın değişik 2. maddesine istinaden Hazine adına orman sınırları dışında kalmaktadır” şeklindeki şerhin kaldırılmasına karar verilmiş, hüküm davalı Hazine ve Orman Yönetimince temyiz edilmiştir.
@@ -75,6 +87,8 @@ Hukuk Dairesinin 26.06.2003 gün ve 2002/7324-2003/5540 sayılı bozma ilamında
 İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve kesinleşmiş orman kadastrosunun uygulanmasına dayalı araştırma, inceleme ve keşif sonucu düzenlenen orman bilirkişi kurulu raporuyla çekişmeli parsellerin kesinleşmiş orman kadastrosu sınırları dışında bırakıldığı ve 6831 Sayılı Yasanın 2/B madde uygulamasına konu edilmediği, tapu kayıtlarının beyanlar hanesinde bu hususta bulunan şerhin yasal dayanağının bulunmadığı belirlenerek davanın kabulüne karar verilmesinde isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 20. HD 2007/2591 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896424900)
 
 Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 27.09.2005 gün ve 2005/6133-11155 sayılı bozma kararında özetle: Çekişmeli taşınmazın kesinleşen orman sınırları içinde kalan bölümünün tapusunun iptali ve orman niteliği ile Hazine adına tescili iddiasıyla Hazine tarafından açılan Dursunbey Sulh Hukuk Mahkemesinin 2001/201-389 sayılı dosyasında mahkeme ara kararı ile ... dahili davalı olarak davaya dahil edilmiştir. Bu dosyada Orman Yönetimce açılmış bir dava olmadığı gibi Yönetimin harcını vererek 3402 Sayılı Yasanın 26/D maddesi uyarınca, davaya katılımı da bulunmamaktadır. Bu durumda, 2001/201-389 sayılı dosyada Orman Yönetiminin taraf olmadığı, mahkemenin kendiliğinden Yönetimi davaya dahil etmesinin Yönetime gerçek anlamda taraf sıfatı vermeyeceğinden Orman Yönetimini bağlayıcı kesin hükmün varlığından söz edilmesi de mümkün değildir. Bu nedenle, işin esasına girilerek sonucuna göre karar verilmesi" gereğine değinilmiştir. Mahkemece, bozma kararına uyulduktan sonra davanın reddine ve karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
 

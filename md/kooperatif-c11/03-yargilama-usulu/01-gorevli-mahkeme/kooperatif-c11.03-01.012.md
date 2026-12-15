@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 7. HD 2024/1338 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073470600)
+
 Davacı vekili dava dilekçesinde özetle; davacının, davalı kooperatife üye olduğunu ve aidat ödemek suretiyle davalı kooperatiften bir daire sahibi olmak istediğini, ödemelerini düzenli olarak gerçekleştirdiğini, davalı kooperatif tarafından davacıya 26/01/2005 tarihinde Körfez 3.
 
 …
@@ -43,6 +45,8 @@ Kaldırma kararında “c-Bundan sonra yukarıda (a) maddesinde bulunan değerde
 
 ## İstanbul BAM 17. HD 2024/1278 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092174300)
+
 Bilirkişi heyetinde yer alan kooperatif uzmanı bilirkişi tarafından sunulan 09/11/2018 tarihli ek raporda; davacının, davalı kooperatife yaptığı ödemelerin Bakırköy 3.
 Asliye Ticaret Mahkemesinin 2010/8 Esas sayılı dosyasına kooperatif tarafından ibraz edilen cari hesap ekstresinde gösterildiği ve kooperatif tarafından kabul edilen ödemelerin dava tarihi itibariyle güncel değerinin 120.815,30 TL olduğu, aidatını normal ödeyen bir üyenin ödemelerinin ise dava tarihi itibariyle güncel değerinin 179.265,35 TL olduğu, taşınmazın dava tarihi itibariyle rayiç değerinin 270.000,00 TL olarak hesap edildiği, 115 m2 daire için kooperatife normal ödemesini yapan bir ortağın, bu ödemelerine karşı elde ettiği yararlanmanın 270.000,00 TL - 179.265,35 TL = 90.734,65 TL olacağı, davacının eksik ödemelerinin güncel değerinin sağladığı kazanımın 61.150,24 TL olacağı, buna göre davacının davalı kooperatiften talep edeceği tazminat tutarının 181.965,62 TL olacağı bildirilmiş olup aynı bilirkişi 27/01/2020 tarihli 2. ek raporunda ise, belirlenen tazminat tutarında değişiklik yapılacak bir durumun tespit edilmediğini belirtmiştir.Uyuşmazlık, kendisine konut tahsis edilmeyen davacının tazminat talebinde bulunup bulunamayacağı ve miktarı noktasında toplanmaktadır."...Yapı kooperatifinin ana amacı ortakların akçalı yükümlülüklerini yerine getirmeleri karşılığında
 anasözleşmeye uygun, konut ya da işyeri teslim etmektir. Konut karşılığı tazminat isteyebilmesi için, kooperatifin inşaatlarının bitirilip konut tahsisi aşamasına gelindiği ve diğer üyelere tahsis ve teslim yapıldığı halde davacıya konut tahsis ve tesliminin yapılmaması gerekir. Bu husus, bu tazminatın istenebilmesinin ön koşuludur. Bu ön koşulun gerçekleşmesinden sonra, davacı için çeşitli nedenlerle konut ya da işyeri tahsisi imkânsızlığı ortaya çıktığında ortağın uygun bir tazminat isteme hakkı bulunmaktadır.
@@ -52,6 +56,8 @@ Eksik ödemesi olan bir üyenin ise, konut karşılığı tazminat talep hakkı 
 miktarda yararlanması gerektiği orantı kurallarına göre belirlenmelidir. Yani sonuç olarak (d) maddesinde bulunan miktar (c) maddesinde bulunan değerle çarpıldıktan sonra bulunan rakamın (b) maddesinde bulunan miktara bölünmesi sonucu bulunacak miktarın (d) maddesinde bulunan davacı ödemelerinin güncel değerinin ilave edilmesi sonucu bulunacak miktar davacı ortağın davalı kooperatiften talep etmesi mümkün olan zarar tutarıdır..." (Yargıtay 6. Hukuk Dairesinin 2023/1415 Esas 2024/2062 Karar sayılı ilamı).
 
 ## Ankara BAM 13. HD 2024/1221 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066550800)
 
 Ankara 13.Sulh Hukuk Mahkemesince; 1163 sayılı Kooperatifler Kanunu'nun 99.maddesinde bu kanundan doğan hukuk davalarının tarafların tacir olup olmadıklarına bakılmaksızın ticari dava sayılacağının düzenlendiği, davacının talebinin kooperatif zamanında yapılan işlemin icrasına ilişkin olduğu kat mülkiyeti kanunu kapsamında değerlendirilebilecek bir talep olmadığı gerekçesiyle görevsizlik kararı verilmiştir.
 

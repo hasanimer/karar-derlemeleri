@@ -22,11 +22,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2010/20606 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/65492000)
+
 Muteriz borçlu Ş.kambiyo senedi niteliğinde olan bonoyu kefil şerhi ile imzaladığından aval veren durumunda olup, senede kefil ibaresinin konulması, aval veren kişi olarak nitelendirilmesine engel teşkil etmeyeceğinden, diğer borçlu ile birlikte TTK.nun 613.maddesi gereğince alacaklıya karşı müteselsilen borçludur. Bono niteliğinde olan kambiyo senedinin kefil adı altında imzalanması halinde, adi kefalet hükümleri uygulanmaz. Borçlunun itirazının reddine karar verilmesi gerekirken yazılı gerekçe ile kabulü isabetsizdir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 3. HD 2010/17426 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973633700)
 
 Davalı duruşmada; aralarında herhangi bir ticari ilişkinin ve kendisinin davacı tarafa herhangi bir borcunun olmadığını, ancak dava dilekçesinde belirtilen 2004 yılındaki borca kefil olduğunu beyanla davanın reddini savunmuştur.
 
@@ -40,6 +44,8 @@ O nedenle, dava dışı asıl borçlu arasındaki geçersiz araba satışı nede
 
 ## Yargıtay 12. HD 2010/17040 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/66622600)
+
 TTK’nun 690.maddesi yollamasıyla bonolar hakkında da uygulanan aynı yasanın 613/3.maddesine göre bononun önyüzüne atılan her imza aval niteliğinde olduğundan ve bono üzerine “kefil” ibaresi konulsa dahi, bu “aval” olarak nitelendirileceğinden, takip dayanağı bonoları kefil sıfatıyla imzalayan borçlu aval veren sıfatını taşır. TTK’nun 614.maddesi hükmüne göre de aval veren kimse kimin için taahhüt altına girmiş ise tıpkı onun gibi sorumludur. Ayrıca TTK’nun 636.maddesi hükmü gereğince de, kambiyo senetlerinde müteselsil sorumluluk esası olduğundan bu tür senetlerde imzası olan herkes hamile karşı müteselsilen sorumludur.
 
 Somut olayda takip konusu bonolarda yukarıda açıklandığı üzere borçlunun adının yanında yer alan kefil kısmının karalanmış olsa dahi şikayetçinin konumu aval veren olduğundan ve aval veren tıpkı keşideci gibi hamile karşı sorumlu olacağından istemin reddi gerekirken yazılı gerekçe ile kabulü isabetsizdir.
@@ -47,6 +53,8 @@ Somut olayda takip konusu bonolarda yukarıda açıklandığı üzere borçlunun
 SONUÇ :Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2010/4482 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811942400)
 
 Davacı vekili, takibe konu bonoda keşideci imzası bulunmadığından kambiyo senedi vasfında olmadığını ve müvekkilinin bono metnindeki kefaletinin de bu nedenle hükümsüz olduğunu iddia ederek borçlu olmadıklarının tespiti ile davalı aleyhine tazminata hükmolunmasını talep ve dava etmiştir.
 
@@ -63,6 +71,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA �
 
 ## Yargıtay 12. HD 2010/3241 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/64666700)
+
 Bonoda keşidecinin sorumluluğu için tek imza yeterlidir. Takip konusu bonoda, borçlu Ö. T.A.San. ve Tic. Ltd. Şti. ile birlikte kefil olarak borçlu M.N.Y.'in ismi yazılı olup iki imza mevcuttur. Bu durumda imzalardan birisinin şahsen, diğerinin ise şirket adına atıldığının kabulü gerekir. TTK.nun 613. maddesine göre bononun yüzüne konulan her imza aval niteliğinde olduğundan bonoyu imzalayan M.N.Y. de aval veren durumunda bulunmaktadır.
 
 Aval ile kefalet hukuki içerikleri ve sonuçları itibariyle birbirinden farklı müesseselerdir.. Kefalet, fer'i nitelikte olmasına karşın, aval bağımsız ve asli bir nitelik taşır. Aval veren lehine aval verilenin ileri sürebileceği ve senedin şekline ilişkin olanlardan başka geçersizlik sebeplerini def'i veya itiraz olarak alacaklıya karşı ileri süremez. Oysa kefil, asıl borçluya ait kişisel def'ilerden yararlanabilir. Kefaletin, mutlaka asıl borç senedi üzerinde gösterilmesine lüzum olmadığı halde aval şerhi bono ve poliçenin ön yüzü dışında arka yüzünde ise mutlaka poliçe, bono veya alonj üzerine yazılması gerekir. Bono üzerine "kefil" ibresi konsa dahi bu, aval olarak nitelendirilir ve aval veren bononun diğer borçlusu ile birlikte müteselsilen sorumlu olur (TTK.614). TTK.nun 636. maddesi hükmi gereğince kambiyo senetlerinde müteselsil borçluluk esas olduğundan bu tür senetlerde imzası olan herkes hamile karşı müteselsilen sorumludur.
@@ -73,6 +83,8 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 12. HD 2009/1390 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/66884200)
+
 Bonoyu düzenleyen keşideci o bononun asli borçlusu olarak bonoda yazılı borcun tamamını ödemek zorundadır. TTK.nun 614.maddesi gereği bonoda kefilde aval veren konumunda olup, hamile karşı borcun tamamından keşideci gibi sorumludur. İbrazında ödenmeyen bononun borçlusu mütemeri olacağından hamilin müracaat borçlularına başvurabilme hakkı doğar.... Ne varki bu hakkında kullanılması için TTK.nun 626.maddesindeki süre ve sartlarda senet keşidecisinin protesto edilmesi zorunludur. Aksi halde TTK.nun 642.maddesine göre hamili keşideci dışındaki müracaat borçlularına ('lehtar ve cirantalara) karşı sahip olduğu müracaat hakkını kaybeder. Ancak bu durum keşideci ve kefilin sorumluluğunu ortadan kaldırmaz.
 
 …
@@ -81,11 +93,15 @@ SONUÇ :Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın�
 
 ## Yargıtay 12. HD 2008/16310 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71286900)
+
 TTK.nun 690. maddesinin göndermesiyle bonolar hakkında da uygulanması gereken 626. ve 642. maddeleri gereğince keşideci protesto edilmediği takdirde hamil, ancak lehtar ve varsa diğer cirantalara karşı müracaat hakkını kaybeder. Somut olayda, lehtar şirket keşideci borçluyu takip ettiğinden bu durumda borçlunun protesto edilmemiş olması, hakkında takip yapılmasına engel değildir. (Ayrıca TTK.nun 614. maddesi gereği bonoda kefil, (aval veren) hamile borcun tamamından keşideci gibi sorumlu olup, kefilin takip edilmesi için protesto şart değildir.) Mahkemece yukarıda belirtilen gerekçelerle bu husustaki şikayetin reddi ile borçlunun diğer itiraz nedenleri incelenerek oluşacak sonuca göre bir karar vermek gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2008/11969 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17235100)
 
 Davacı, davalılardan A........ Y......'a vermiş olduğu ödünç karşılığında, adı geçen kişi tarafından, alacaklısı A...... Y......, borçluları da diğer davalılar olan 1.5.1999 tanzim ve 1.6.1999 vade tarihli 15.000.000.000 TL bedelli bononun imzalanarak kendisine verildiğini, vadesinde ödenmeyen bonodan kaynaklanan alacağının tahsili için başlatmış olduğu icra takibine ise itiraz edildiğini ileri sürerek, itirazın iptaline, %40 inkar tazminatının ödetilmesine karar verilmesini istemiştir.
 
@@ -107,6 +123,8 @@ SONUÇ: 1. bentte açıklanan nedenlerle davacı tarafın davalılardan H. Ö...
 
 ## Yargıtay 12. HD 2008/4023 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71426000)
+
 TTK.nun 613. maddesine göre bononun yüzüne konulan her imza aval niteliğinde olduğundan ve bono üzerine "kefil" ibresi konsa dahi bu, aval olarak nitelendirileceğinden, takip dayanağı senedi kefil sıfatıyla imzalayan muteriz borçluda aval veren sıfatını taşır.
 
 TTK'nun 614.maddesi hükmüne göre aval veren kimin için taahhüt altına girmiş ise tıpkı onun gibi sorumludur. Ayrıca, bonoda lehine aval verilen kimse mutlaka bono borçlusu olmalıdır. Bonoda sorumlu olarak görülmeyen bir kimse için verilen aval geçersizdir (Prof. Dr. ... Evrak Hukuku sayf. 802). Somut olayda, muteriz borçlu senette keşidecinin imzasının bulunmadığını ileri sürmektedir. Keşidecisinin imzasının bulunmaması halinde, keşideci için aval vermiş olan şikayetçi senet bedelinden dolayı sorumlu tutulamaz.
@@ -117,11 +135,15 @@ SONUÇ :Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının
 
 ## Yargıtay 12. HD 2007/8336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/74135800)
+
 TTK'nun 614/1.maddesi gereğince aval veren kimse, kimin için taahhüt altına girmişse, tıpkı onun gibi sorumludur. Takip konusu bonoda şikayetçi R. M. aval veren durumunda olup, yukarıda belirtilen yasa maddesi uyarınca asıl borçlu gibi bu bonodan sorumludur. Ancak, lehine aval verilen kimse (yani olayımızda E. M.) mutlaka bir bono borçlusu olmalıdır. Bonoda, sorumlu olarak görülmeyen bir kimse için verilen aval geçersizdir. Somut olayda gürüldüğü gibi bono keşidecisinin imzası bulunmamaktadır. Keşideci ... için aval vermiş olan şikayetçi borçlu bonoda keşidecinin imzası bulunmaması nedeniyle bono bedelinden sorumlu tutulamaz. Bu nedenle takibin iptaline karar vermek gerekirken müteselsil borçlu olduğundan bahisle yanlış değerlendirme ile şikayetin reddi isabetsizdir.
 
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/1283 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/73166500)
 
 Takip konusu bonoda keşideci borçlu olarak A..A..kefil olarak da A. B.nin adı yazılı olduğu ve her ikisi bakımından imzalarının bulunduğu, keşideci borçlu yönünden ise TTK. 688/6. maddesi hükmüne göre tanzim yerinin bulunmadığı, sadece kefil olarak bu bonoyu imzalayan A.B.'nin adresinin Tekirdağ olarak yazılı olduğu görülmektidir. Bu durumda tanzim yeri mevcut olmadığından aynı kanunun 689/son maddesinde öngörülen keşidecinin adı ve soyadı yanında yazılı ve idari birim olarak kabulü mümkün bir yer ismi de bulunmamaktadır. HGK'nın 02.10.1996 tarih ve 1996/12-590-1996/650 karar sayılı kararında da belirtildiği üzere bu durumda dayanak belge kambiyo senedi vasfını taşımaz. Anılan eksiklik mahkemece resen nazara alınarak, İİK'nun 170/a-2 maddesi gereğince takibin iptaline karar verilmesi gerekir. Ayrıca, takip konusu senette muteriz borçlu A. B. aval veren konumunda olup, TTK'nın 614. maddesi hükmüne göre, kimin için taahhüt altına girmiş ise tıpkı onun gibi sorumludur. Lehine aval verilen kimse mutlaka bir bono borçlusu olmalıdır.
 İş bu belgede borçlu olarak gözüken ...'ın imza itirazı kabul edilip, onun yönünden takip durdurulduğundan bonoda sorumlu olarak görülmeyen bir kimse için verilen aval geçersizdir. (prof. Dr. ...-Kıymetli Evrak Hukuk Sahife 802) O halde her iki yönden takibin iptaline karar verilmesi gerekirken yazılı nedenlerle itirazın reddi isabetsizdir.
@@ -129,6 +151,8 @@ Takip konusu bonoda keşideci borçlu olarak A..A..kefil olarak da A. B.nin adı
 SONUÇ :Borçlu A.B.nin temyiz itirazlarının kabulü ile mahkeme karırının yukarıda ( 2 ) nolu bendde yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2006/3890 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889423600)
 
 Davacılar vekili dava dışı borçlu ... ...’ya ait taşınmazın satışından sonra düzenlenen sıra cetvelinde müvekkillerinin işçi alacağı niteliğindeki alacaklarına, İcra ve İflas Kanunu’nun 206 ncı maddesine aykırı olarak üst sıranın verilmediğini ileri sürerek sıra cetvelinin iptaline karar verilmesini talep ve dava etmiştir.
 

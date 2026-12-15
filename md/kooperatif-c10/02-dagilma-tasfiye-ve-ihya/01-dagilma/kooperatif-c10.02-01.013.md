@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2022/1549 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840677800)
+
 22.08.2014 tarihinde davalı ... şirketi tarafından gönderildiği anlaşılan e-mail'de yapılan toplantı sonucuna göre, yıl sonuna kadar aylık 1.500.000 TL - 2.000.000 TL arası prim üretimi yapılması, tanzim edilecek her bir çekici poliçesine karşılık aynı müşteriye minimum 50 TL tutarında ferdi kaza poliçesi tanzim edilmesi taahhüdüne istinaden çekici tarifesinin aşağıda belirtilen şekilde revize edildiği belirtilerek daha düşük bedelle poliçe tanzimi için davacı acenteye olanak sağlanmıştır. 09.09.2014 tarihli e-mail'de, davacıya ihtiyacı olduğunda kullanılması için özel indirim tanımlanarak yeni prim oranları belirlenmiştir. Davacı tarafından 13.09.2014 tarihinde ekranının kapatıldığı ifade edilmiş, bunun üzerine davacı, ekranının açılması talebiyle, davalıya e-mail göndermiştir. Davalı tarafından gönderilen 16.09.2014 tarihli fesih name ile taraflar arasındaki sözleşmenin 4.8/son ve 36.maddelerine aykırı davranması nedeniyle sözleşmenin 15.09.2014 tarihi itibariyle fesih edildiği bildirilmiştir.
 Taraflar arasındaki sözleşmenin, davalı tarafından feshedildiği sabit olup, uyuşmazlık feshin haklı nedene dayanıp dayanmadığı, haklı nedene dayanmıyorsa talep edilen maddi tazminatın talep edilip edilemeyeceği ve hesaplama şekline ilişkindir. Davalı, fesihte sözleşmenin 4.8/son ve 36.maddelerine dayanmış olup, fesih sebebini değiştiremez. 4.maddede, aracının Mardin ili sınırları içerisinde faaliyette bulunacağı, faaliyet alanının ancak kooperatifin yazılı izni ile genişletilebileceği hüküm altına alınmıştır. 8/son maddede ise, acentenin yetkisiz veya yetkisini aşan aracılık hizmetlerinden bizzat sorumlu olacağı ve bu nedenle kooperatifin uğrayacağı zararları tanzimle yükümlü olacağı belirlenmiştir.
 
@@ -35,6 +37,8 @@ KARAR: Yukarıda açıklanan gerekçelerle;1-HMK 353/1.a.6. maddesi uyarınca, �
 
 ## İstanbul BAM 17. HD 2022/1494 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839910800)
+
 Ancak yapı kooperatiflerinin genel kurul toplantılarında ortakların en az 1/4'ünün şahsen veya temsilen hazır bulunmaları şarttır." düzenlemesi yer almaktadır. Somut olayda, toplantıya başlanmadan önce genel kurul toplantı tutanağında yapılan tespitlere göre, yönetim kurulu tarafından 1163 Sayılı Kooperatifler Kanununun 26. maddesindeki niteliklere ve ortaklar kayıt defterindeki kayıtlara uygunluğu onaylanıp hazırlanan ve ortakların incelemesine sunulan ortaklar listesinde kayıtlı 180 ortaktan 115 ortağın asaleten ve 13 ortağın vekaleten olmak üzere toplam 128 ortağın toplantıda hazır bulunduğu görülmekle buna göre az önce bahsedilen 1163 Sayılı Kooperatifler Kanunu ve kooperatif anasözleşmesi hükümlerine göre toplantı yeter sayısının mevcut olduğu anlaşılmıştır. Kooperatif anasözleşmesinin "Görüşme ve Karar Nisabı" başlıklı 33/2,3,4 fıkraları "Genel kurulda kararlar, ortaklar cetvelinde imzası bulunanların yarıdan fazlasının oyu ile alınır. Ancak kooperatifin dağılması, diğer bir kooperatifle birleşmesi veya anasözleşmede değişiklik yapılması ile ilgili kararlar ortaklar cetvelinde imzası bulunanların 2/3 çoğunluğu ile verilir.
 Sorumluluk hükümlerinin değiştirilmesine ilişkin genel kurul kararlarında 1163 Sayılı Kooperatifler Kanununun 52. maddesi hükmüne göre işlem yapılır." hükmünü içermektedir. 1163 Sayılı Kooperatifler Kanununun 51. maddesinde ise "Kanun veya anasözleşmede aykırı hüküm bulunmadıkça Genel Kurul kararlarında ve seçimlerde oyların yarıdan bir fazlasına itibar olunur. Kooperatifin dağılması veya diğer bir kooperatifle birleşmesi ve anasözleşmenin değiştirilmesi kararlarında fiilen kullanılan oyların 2/3'ü çoğunluğu gereklidir. Anasözleşme, bu kararların alınması için oy çoğunluğu hakkında daha ağır hükümler koyabilir." düzenlemesi yer almaktadır.
 
@@ -47,6 +51,8 @@ alınmıştır. Bilirkişi heyeti tarafından sunulan 20/03/2017 tarihli raporda
 A.Ş'den almış olduğu 500.000,00 USD'nin Türk Lirasına çevrilmeyen 413.966,02 USD'sinin davalı Kooperatifin döviz hesabında mevcut olduğu, toplantı ve kararlarının iptaline yönelik toplantı ve karar nisaplarının …
 
 ## Adana BAM 9. HD 2022/1365 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841653600)
 
 Davacı vekili, davalı Birliğin 11/06/2004 tarihinde ilanı yapılarak faaliyete başladığını, davalı Birliğin ilgili Yönetmelikte kullanıma sunulan ana sözleşmeye 9 ay içinde intibak yapmadığından Geçici maddenin 2. fıkrası uyarınca kendiliğinden dağılmış sayıldığını, ayrıca, kooperatif mal varlığının paraya çevrilmesi, alacaklarının tahsil edilip borçların ödenmesi, geriye bir miktar artarsa bu miktarın tasfiye bakiyesi dağıtımı hükümlerince dağıtılması, ortaklık kaydının sicilden terkin ettirilmesi için yapılması gereken işlemler için ilgili birliğin kurulu üyesi ve aynı zamanda son yönetim kurulu asıl üyeleri olan ..., ..., ..., ..., ..., ... ve ...'nin tasfiye heyeti olarak atanması gerektiğini belirterek, davalı Birliğin feshi ve tasfiyesini, tasfiye işlemleri için yukarıda isimleri yazılı birlik üyelerinin temsil heyeti olarak atanmasını istemiştir.
 
@@ -66,6 +72,8 @@ Yerel mahkemece verilen karar ile; " davalı birliğin yönetmeliğin yayını t
 
 ## İstanbul BAM 45. HD 2022/1253 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/835555800)
+
 Çiftliği Mevkii, ... Parsel sayılı 7.457,10 m2 yüzölçümlü, arsa vasıflı ana taşınmaz üzerinde kat irtifakı kurulu ... Blok ... numaralı bağımsız bölüm vasıflı taşınmazın tamamının keşif tarihindeki hali ile 1) dava tarihi 05/08/2014 tarihi itibari ile değerinin 640.000 TL olacağı 2) dava tarihi 08/09/2015 tarihi itibari ile değerinin 690.000 TL olacağı" yönünde görüş ve kanaat bildirilmiştir. Dosya kapsamına göre; davalı kooperatifin 11/04/2004 tarihli Olağan Genel Kurul'un 10. Gündem maddesi ile kooperatif ortaklara ait Uskumruköy'deki inşaatların yapımında finansman ihtiyacının karşılaması amacıyla, dava konusu 14 nolu bağımsız bölümünde yer aldığı, ortağı bulunmayan ihtiyaç fazlası Zekeriyaköy'de bulunan kat irtifaklı 51 konutun kabası, alt yapısı ve çevre düzenlemesi yapılarak mevcut hali konutların satışının ne şekilde yapılacağı kararlaştırılmış olup bu konuda kooperatif yönetim kuruluna yetki verilmiş olup kooperatif yönetim kurulu, genel kuruldan almış olduğu yetki ile davaya konu 14 nolu bağımsız bölümün satışı hususunda davacı ile bila tarihli adi yazılı konut satış vaadi protokolü Konut Taahhütnamesi düzenlemiştir.
 Söz konusu protokolde; davaya konu bağımsız bölümün mevcut haliyle alıcıya verilmesi, diğer tüm kaba ve ince işlerin ( mutfak, banyo, wc, şap ve döşeme kaplamaları, merdiven kaplaması ve korkulukları teras ve kaplaması, şömine ısınma ve şeylerin) alıcı tarafından yapılması, alıcının 439 konutluk bu sitede yapılacak tüm alt yapı ve kooperatifçe planlanmış tüm hizmetler için yapılacak harcamalara 1/439 oranında katılması, alıcının ikmal işlerinin tamamlanması ve ferdileşmeye kadar geçecek süre içinde, koaperatife, yönetim giderlerine katılma payı olarak ayda 50 TL, ödemesi, kat irtifak tapusunu borcunun bitmesinden sonra alması, konut bedeli 80.000 Doların %50 sinin peşin, bakiyesini yine Dolar olarak senet karşılığında veya ödeme tarihindeki T.C.
 
@@ -82,6 +90,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin ist
 
 ## Bursa BAM 5. HD 2022/1203 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816781300)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:
 İlk derece mahkemesince yapılan yargılama ve toplanan deliller doğrultusunda, asıl davada; davacı kooperatif üyesi, kendisine konut tahsis edileceği inancıyla bilirkişi raporunda tesbit edildiği üzere davalı kooperatife 17.860,00 TL ödeme yaptığı, ancak davacıya tapuda daire tahsis edilmediği, bu durumda davacı ödediği aidat bedeli kadar davalı kooperatiften alacaklı olup, dava dilekçesinde faiz veya uyarlama talep edilmediği için bu miktar yönünden davanın kabulüne karar verildiği, birleştirilen dava yönünden ise; davacı karşı davalının kabulünde olduğu üzere, davalı karşı davacı kooperatife üye olduğu tarihten 2004 Nisan ayına kadar aidatlarını ödediği, ancak dosya içerisindeki tapu kayıtlarından anlaşıldığı ve karşı bir iddia ileri sürülmediği üzere, davacı karşı davalıya başta tahsis edilen konutun dava dışı gerçek kişiler adına tapuda kayıtlı olduğu ve daha sonra da tapuda satışlarla başka kişilere geçtiği, yani davalı karşı davacıya tahsis edildiği belirtilen dairenin başkaları adına olduğundan söz konusu dairenin veya başka bir dairenin davalıya tahsisinin gerçekleşmediği, davacı karşı davalı kooperatifin amacını gerçekleştirmeden iflas ettiği ve sonuç olarak davalıya konut
 tahsisinin gerçekleştirilmediği, davacının iflas etmiş olması nedeniyle bunu gerçekleştirmesinin mümkün olamayacağı, gerçekleşmeyecek amaç doğrultusunda bu aşamada geçmişe dönük aidat alacak istemi, yasal düzenlemeler ile özelikle yapı kooperatiflerinin amacına uygun ve yerinde görülmediği gerekçesiyle asıl davanın kabulüne, birleşen davanın reddine karar verilmiştir.
@@ -91,6 +101,8 @@ tahsisinin gerçekleştirilmediği, davacının iflas etmiş olması nedeniyle b
 Kooperatif ortağının ödemelerini kooperatiften geri alabilmesi, başka bir anlatılma kooperatif ile hesaplaşabilmesi için kooperatif ortaklığının sona ermiş olması gerekir. Bu bağlamda, kooperatif ortaklığının 1163 sayılı Kooperatifler Kanununun 12.maddesi gereğince ortağın ortaklıktan istifası veya aynı yasanın 16.maddesine göre ortaklıktan ihracı ile sona erebilecektir. Bunun yanında, davalı kooperatifin iflasına karar verilmekle, davanın kayıt kabul istemli açılarak sonuçlandırılması gerekmektedir. 1163 sayılı Kooperatifler Kanunu'nun 98 maddesi uyarınca, özel yasada açık hüküm bulunmayan hallerde Türk Ticaret Kanunu'nun anonim şirkete ilişkin hükümleri uygulanır. 6762 sayılı TTK'nın 405/1. ( TTK'nın 480/3) maddesi hükmüne göre, pay sehipleri şirkete sermaye olarak verdiklerini geri isteyemez; tasfiye paylarına ilişkin hakları saklıdır. Bu nedenle de, kooperatifin ortağı olan davacı bu aşama itibariyle hak sahibi olmayıp, tasfiye sonucu artan miktar üzerinde hak sahibi olabilir ( Yargıtay 23 HD. 09.06.2015 tarih, 2014/9329 E., 2015/4423 K. sayılı kararı).
 
 ## İzmir BAM 14. HD 2022/1096 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799722000)
 
 Davalı ..., davaya cevap vermemiştir.
 
@@ -105,6 +117,8 @@ Karşıyaka Asliye Ticaret Mahkemesi'nin 29.01.2020 tarih ve 2017/393 Esas, 2020
 …
 
 ## İstanbul BAM 17. HD 2022/1075 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813647400)
 
 Noterliğinin 04/09/2007 tarihli ve ... sayılı ihtarnamesi ile daha önce kooperatiften istifa edildiği noter ihtarnamesi ile bildirdiğinden bahisle bundan böyle kooperatifle ilgili hiçbir şeyin kendisine gönderilmemesinin talep edildiği ve bu ihtarnamenin de birlikte çalışan ...'a 07/09/2007 tarihinde tebliğ edildiğini, davacının kooperatiften çıkma isteğini hesap dönemi sonundan en az 1 ay önce 24/10/2005 tarihli noter ihtarnamesi ile kooperatife ilettiğini, bu ihtarnamenin usulüne uygun olarak 27/10/2005 tarihinde kooperatife tebliğ edildiğini, bilahare davacının 22/06/2007 ve 04/09/2007 tarihli noter ihtarnameleri ile kooperatiften çıkma isteğini yinelediğini, davacının çıkma isteğinin kooperatife bildirimine ilişkin 24/10/2015 tarihli ihtarnamesinin kooperatife tebliğ edildiği 27/10/2005 tarihi itibari ile kooperatiften çıkmış olduğunun kabulü gerektiğini ve bu tarihten itibaren davacının kooperatif ortaklığının sona erdiği ve kooperatife herhangi bir ödeme yükümlülüğünün kalmadığını, davacının kooperatiften çıkmasından sonra ödemek zorunda olmadığı halde yapmış olduğu 1.750 TL tutarındaki paranın dava tarihinden itibaren hesaplanacak yasal faizi ile birlikte davalı kooperatif
 tarafından kendisine ödenmesi gerektiğini, kooperatifin talep ve iddialarını 13/06/2010 tarihli 5983 sayılı yasa ile değişik Kooperatifler Kanununun 81. maddesine dayandırdığını, davacının, kooperatiften çıkması 13/06/2010 tarihinde yürürlüğe giren 5983 sayılı Kanunun yürürlüğe girmesinden önce 27/10/2005 tarihinde gerçekleştiğinden tapusunu alarak kooperatiften 27/10/2005 tarihi itibariyle çıkmış olan davacının belirtilen yasa gereğince çıkmasından sonraki tasfiye masraflarına katılmasının istenemeyeceği, başka bir deyişle kooperatifin dava konusu yaptığı ve davacının çıkma tarihi olan 27/10/2005 tarihinden sonraki genel kurul karaları gereğince tahakkuk etmiş olan 6.750 TL tutarındaki bu tasfiye masraflarının davacıdan istenemeyeceğini, kooperatif tarafından davacının lokal ve sosyal tesislerde de hissedar olduğu, bu hisselerini devretmeden kooperatiften istifa edemeyeceği yolundaki iddiasının da değinilen kanun ve ana sözleşme hükümleri karşısında yerinde görülmediğini bildirmişlerdir.
@@ -124,6 +138,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı karşı davac
 
 ## Diyarbakır BAM 6. HD 2022/780 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/741256300)
+
 Davacı vekili; müvekkilinin \*\*\* tarihinde gerçekleşen \*\*\* İli Damızlık Koyun Keçi Yetiştiricileri Birliğinin 4.
 
 …
@@ -139,6 +155,8 @@ Dava, davalı birliğin olağan genel kurulunda alınan kararların iptali istem
 1-)Davalı vekilinin istinaf isteminin KABULÜ ile, İlk Derece Mahkemesinin yukarıda anılan kararının 6100 sayılı HMK m. 353(1)-a-3 hükmü uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2022/681 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786456700)
 
 Şti ile kooperatif arasında mevcut inşaat sözleşmelerinin feshi, tadili ve benzeri gelişmelere göre yönetim kuruluna alternatifli yetki verilmesine ilişkin olduğu, 11 alt madde halinde görüşülen konulara ilişkin yönetim kuruluna yetki verilmesi konusunda ayrı ayrı yapılan oylamalarda 8 ret oya karşılık diğer ortakların kabul oyu ile oyçokluğu sağlanarak karar alındığı, toplantı ve karar nisabının yeterli olduğu, 12.gündem maddesinin kooperatifin 2010 yılında elde ettiği karın ortaklara dağıtılmayıp kooperatifin menfaati doğrultusunda değerlendirilmesi amacıyla yedek akçe olarak ayrılmasına ilişkin olduğu ve oybirliği ile kabul edildiği anlaşılmakla, bu kararların gerek toplantı gerekse karar yeter sayısı bakımından emredici kanun hükümlerine aykırılık teşkil etmediği anlaşılmaktadır. Mahkemece butlan kararı verilen 8.madde ise yönetim kurulu ve denetim kurulu üyelerinin seçimlerine ilişkindir.
 1163 sayılı Kanunun 48.maddesinde her ortağın en fazla 1 ortağı temsilen oy kullanabileceği düzenlendiğinden, yönetim kurulu ve denetim kurulu seçimlerinde toplantıya asaleten katılan ortak sayısı kadar vekaleten temsil mümkündür ve toplantıya asaleten katılan ortak sayısı 306 olduğundan, bu durumda 306 X 2 = 612 olarak hesap edilmiştir. Bu sayı 1163 sayılı Kanunun 45/3 maddesinde öngörülen toplantı nisabı olan 564 (kooperatifin toplam ortak sayısı olan 2255'in 1/4'ü) ortak sayısından fazla olduğu için toplantı nisabı sağlanmıştır. Oylama neticesinde kullanılan oylarda ise 1.liste için 309 ve 2.liste için 135 olmak üzere toplam 444 geçerli oy sayılmıştır. Toplam kullanılabilecek oy sayısı 612 olarak hesap edildiğinden, bu sayısının salt çoğunluğu olan 307 oyun nazara alınması gerekmektedir. Yönetim kurulu ve denetim kurulu 309 oyla seçildiklerinden, 8.gündem maddesinin gerek toplantı gerekse karar yeter sayısı bakımından emredici kanun hükümlerine aykırılık teşkil etmediği anlaşılmakla butlan kararı verilmesi hatalıdır. 30/06/2013 tarihinde yapılan 2012 yılı olağan genel kurul toplantısı yönünden inceleme;

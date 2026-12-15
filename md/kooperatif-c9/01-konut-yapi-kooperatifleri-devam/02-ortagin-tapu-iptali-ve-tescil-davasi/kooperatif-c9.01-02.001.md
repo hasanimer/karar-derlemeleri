@@ -38,6 +38,8 @@ Yargılama sırasında davacılar vekilinin 1991 yılındaki paranın alım güc
 
 ## Danıştay 8. D. 2024/3122 E., 2025/2951 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161040600)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; ... ili, ... mahallesi, ... ada, ... parsel sayılı Belediye Başkanlığına ait taşınmazın, 2886 sayılı Devlet İhale Kanunu uyarınca satışına dair Belediye Meclisince Belediye Encümenine yetki verildiği, taşınmazın pazarlık usulüyle ..., ..., ...ve ... adlı şahıslara satışının yapıldığı, anılan şahısların bu taşınmazı ... tarih ve ... yevmiye numarası ile davacı kooperatife sattığı, daha sonra ... Belediye Başkanlığı tarafından .... Asliye Hukuk Mahkemesinde tapu iptali ve tescil davası açıldığı, ... Asliye Hukuk Mahkemesinin... tarih ve E:..., K:... sayılı kararı ile; "taşınmazın satışına dair ihale sürecinde bir çok usulsüzlük bulunduğu, belediye meclis kararının yok hükmünde olduğu, ... Yapı Kooperatifinin iyi niyetle taşınmazı edinmediği" tespitleri ile taşınmazın tapu kaydının iptali ile ... Belediye Başkanlığı adına tapuya kayıt ve tesciline karar verildiği, kararın 04/05/2017 tarihinde kesinleştiği, bu durumda davacı kooperatif tarafından, ...
 Asliye Hukuk Mahkemesinin ... tarih ve E:..., K:... sayılı kararının tebliği ve kesinleşmesi ile zarara neden olan işlemden haberdar olunduğu, kararın kesinleştiği 04/05/2017 tarihinden itibaren 60 gün içerisinde ve en geç 04/07/2017 tarihinde açılması gerekirken, 12/12/2017 tarihinde açılan davanın süre aşımı nedeniyle esasının incelenme olanağı bulunmadığı gerekçesiyle davanın süre aşımı nedeniyle reddine karar verilmiştir.
 
@@ -47,6 +49,8 @@ Asliye Hukuk Mahkemesinin ... tarih ve E:..., K:... sayılı kararının tebliğ
 
 ## Danıştay 3. D. 2023/6015 E., 2025/168 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203282700)
+
 Bölge İdare Mahkemesi kararının özeti: Davalı idarece, davacının üyesi olduğu sözü edilen kooperatif adına kayıtlı iken kooperatifin vergi borçları nedeniyle söz konusu taşınmaz üzerine haciz uygulanmış ise de haczin tapu kaydına işlenmesinden önce davacı tarafından açılan tapu iptali ve tescil davasında ... Asliye Hukuk Mahkemesince ihtiyati tedbir kararı alındığı ve bu hususun tapu kaydına işlendiği, bu haliyle, üzerine hak ve mükellefiyetler konulmaması bakımından ihtiyati tedbir kararına rağmen taşınmaz üzerine haciz uygulanmasının dolayısıyla tesis edilen işlemin hukuka aykırı düştüğü gerekçesiyle istinaf başvurusu kabul edilerek Vergi Mahkemesi kararı kaldırıldıktan sonra dava konusu işlem iptal edilmiştir.
 
 …
@@ -54,6 +58,8 @@ Bölge İdare Mahkemesi kararının özeti: Davalı idarece, davacının üyesi 
 Temyize konu Vergi Dava Dairesi kararının ONANMASINA …
 
 ## Danıştay Vergi Dava Daireleri Kurulu 2023/685 E., 2025/9 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123276700)
 
 19/10/2015 tarih ve 8928 sayılı Türkiye Ticaret Sicili Gazetesi'nden, münfesih olmalarına veya sayılmalarına rağmen 6102 sayılı Türk Ticaret Kanunu'nun geçici 7. maddesi uyarınca müdürlük tarafından kendilerine yapılan ihtar ve Türkiye Ticaret Sicili Gazetesi'nde yayımlanan ilâna rağmen süresi içerisinde bildirimde bulunmayan ve aralarında davacının da yer aldığı anonim ve limited şirketler ile kooperatiflerin 09/10/2015 tarihinde ticaret sicilinden re'sen silindiklerinin tescil ve ilan olunduğu anlaşılmaktadır.
 
@@ -63,6 +69,8 @@ Temyize konu Vergi Dava Dairesi kararının ONANMASINA …
 
 ## Danıştay 8. D. 2023/5697 E., 2023/5078 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1025531600)
+
 İşlem tarihinde yürürlükte bulunan 11/06/2009 tarihli ve 27255 sayılı Resmî Gazete'de yayımlanan Karayolu Taşıma Yönetmeliği'nin 13. maddesinin 8. fıkrasının (b) bendinde; "K1 yetki belgesi için başvuran kooperatifler dahil tüzel kişilerin, ticari olarak kayıt ve tescil edilmiş eşya taşımaya mahsus özmal taşıtlarla en az 75 ton taşıma kapasitesine ve 10.000 Türk Lirası sermaye veya işletme sermayesine sahip olmaları şarttır." hükmü yer almakta iken 23/10/2012 tarihli ve 28450 sayılı Resmî Gazete'de yayımlanan Yönetmeliğin 6. maddesiyle söz konusu bent değiştirilerek;
 "K1 yetki belgesi için başvuran kooperatifler dahil tüzel kişilerin, ticari olarak kayıt ve tescil edilmiş eşya taşımaya mahsus en az 3 adet özmal birim taşıta sahip olması, özmal çekici cinsi taşıtlarının katar ağırlıkları ile özmal kamyon ve özmal kamyonet cinsi taşıtlarının azami yüklü ağırlıkları toplamının 110 tondan az olmaması ve 10.000 Türk Lirası sermaye veya işletme sermayesine sahip olmaları şarttır." şeklinde düzenlenmiş, Yönetmeliğin "İptal" başlıklı 78. maddesinin 9. fıkrasında ise; yetki belgesi sahibinin faaliyeti esnasında, yetki belgesi alma şartlarından herhangi birini kaybetmesi ve bu konuda, bu Yönetmelikte bir süre öngörülmemiş olması halinde, kaybedilen şartın veya şartların giderilmesi için Bakanlıkça 90 gün bekleneceği, bu 90 günlük süre içinde eksikliğin giderilmemesi halinde yetki belgesinin iptal edileceği düzenlenmiştir.
 
@@ -71,6 +79,8 @@ Temyize konu Vergi Dava Dairesi kararının ONANMASINA …
 Bu durumda, Yönetmelikte taşıma kapasitesine ilişkin hükümlerde değişiklik yapılmadan, K1 yetki belgesi alma şartlarının normlar hiyerarşisine aykırı olarak Genelge ile getirilen düzenlemeye tabi tutulması mümkün bulunmadığından, ilgili Genelge gerekçe gösterilerek davacıya ait yetki belgesinin iptaline ilişkin dava konusu işlemde hukuka uyarlık bulunmadığı sonucuna ulaşılmış olup dava konusu işlemin iptali yolundaki İdare Mahkemesi kararında sonucu itibarıyla hukuka aykırılık bulunmamaktadır.
 
 ## Danıştay 6. D. 2021/348 E., 2023/3859 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991510600)
 
 Bölge İdare Mahkemesi …
 
@@ -122,6 +132,8 @@ Yukarıda özetlenen gerekçeyle davanın ehliyet yönünden reddine ilişkin Ma
 
 ## Danıştay 8. D. 2020/2655 E., 2023/1707 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938472800)
+
 Dava konusu istem: Davacı tarımsal kalkınma kooperatifi tarafından, 6831 sayılı Orman Kanunu'nun 34. ve 40. maddeleri uyarınca ağaç kesim işi verilmesi istemiyle yapılan başvurunun, çalışmak isteyen kooperatifin orman köylüleri ve kasabada kurulmuş olması gerektiği, ilgili kooperatifin ise kuruluş tarihi itibari ile çalışmak istediği … Orman Fidanlığı'nın mahalle kapsamında olduğu gerekçesiyle reddine ilişkin Orman Genel Müdürlüğü Kahramanmaraş Orman Bölge Müdürlüğü Göksun Orman İşletme Müdürlüğü'nün … tarih ve E.… sayılı işleminin iptali istenilmiştir.
 
 İlk Derece Mahkemesi kararının özeti: … .
@@ -146,6 +158,8 @@ Resmi Gazete'de yayımlandığı 06/12/2012 tarihinden sonraki bir tarihte kurul
 
 ## Danıştay 4. D. 2019/2861 E., 2022/2980 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840547200)
+
 İlk Derece Mahkemesi kararının özeti: … Vergi Mahkemesince verilen … tarih ve E:…, K:
 
 … sayılı kararda; olayda, her ne kadar davacı kooperatif adına sahibi olduğu arazinin trampa edilmesi işleminin ortak dışı işlem olduğu ve arazinin trampa edilmesi karşılığında kooperatif aktifine alınmaksızın doğrudan ortaklar adına tescil edilen otomobillerin ortaklara dağıtılmış kabul edilmesi görüşüyle dağıtımı yapılan otomobillerin tutarı üzerinden vergi ziyaı cezalı gelir stopaj vergisi tarhiyatı yapılmış ise de, üyelerine konut temini sağlamak maksadıyla kurulan kooperatifin amacını gerçekleştirmek maksadıyla uhdesinde bulunan araziyi … ile trampa etmek suretiyle üyelerine konut ve otomobil sağladığı, bu işlemin bir kazanç sağlama amacı gütmediği gibi yasanın aradığı anlamda ticari bir amaç taşımadığı ve aksi yönde herhangi bir tespit de bulunmadığı, ayrıca kanunda yer alan muafiyet şartının ihlal edildiğinin kabulüne hukuken olanak bulunmadığı anlaşıldığından yapılan vergi ziyaı cezalı gelir stopaj vergisi tarhiyatında hukuka uyarlık bulunmadığı sonucuna varılmıştır.
@@ -168,6 +182,8 @@ Bu durumda, söz konusu binek otomobili ve konutların ortaklarına dağıtıld�
 
 ## Danıştay Vergi Dava Daireleri Kurulu 2021/497 E., 2022/1720 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877832100)
+
 106 Seri No'lu Katma Değer Vergisi Genel Tebliği'nin "B-Konut Yapı Kooperatiflerine Verilen İnşaat Taahhüt İşlerinde İstisna veya İndirimli Oran Uygulaması" başlıklı bölümünde "KDV Kanununun geçici 15 inci maddesinde, 29/7/1998 tarihinden önce bina inşaat ruhsatı alınmış inşaatlara ilişkin olarak konut yapı kooperatiflerine yapılan inşaat taahhüt işleri 1/1/1998 tarihinden geçerli olmak üzere KDV'den istisna edilmiştir. Bina inşaat ruhsatını 29/7/1998 tarihinden sonra almış konut yapı kooperatiflerine yapılacak inşaat taahhüt işleri ise 2002/4480 sayılı Bakanlar Kurulu Kararına ekli I sayılı listenin 12. sırası uyarınca %1 oranında KDV'ne tabi bulunmaktadır." hükmüne yer verilmiştir.
 
 Aynı Tebliğ'de yer alan "Bu Tebliğin yayımlandığı tarihten itibaren sözleşmesi imzalanacak inşaat taahhüt işlerinde istisna veya indirimli oranda KDV uygulamasından yararlanılabilmesi için, yukarıda belirtilen düzenlemelerde aranılan şartların yanı sıra, inşaatın yapıldığı arsanın tapu sicilinde inşaat taahhüt hizmetini alan kooperatif tüzel kişiliği adına tescil edilmiş olması da gerekmektedir." şeklindeki hüküm ise Danıştay Dördüncü Dairesinin 29/03/2010 tarih ve E:2008/1245, K:2010/1565 sayılı kararıyla iptal edilmiştir.
@@ -177,6 +193,8 @@ Aynı Tebliğ'de yer alan "Bu Tebliğin yayımlandığı tarihten itibaren sözl
 2- ... Vergi Mahkemesinin … tarih ve E:…, K:… sayılı ısrar kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2021/3705 E., 2021/6399 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737515100)
 
 Dava konusu istem:Davacıların Kadastro Kanunu'nun Ek-4. maddesi uyarınca kullanıcısı olduğu yolunda tapu kaydının beyanlar hanesinde şerh bulunan, İstanbul İli, … İlçesi, … Mahallesi, … ada, … parselde (eski … ada, … parsel) kayıtlı taşınmazın, 6292 sayılı Kanun'un 6. maddesi çerçevesinde taraflarına doğrudan satılması yolundaki başvurularının reddine ilişkin … tarih ve … sayılı işlem ile söz konusu taşınmazın 6292 sayılı Kanun'un 7. maddesi kapsamında S.S. … Konut Yapı Kooperatifine iadesine ilişkin 11/02/2015 tarihli Bakanlık Oluru' nun iptali istenilmiştir.
 
@@ -204,6 +222,8 @@ Konut Yapı Kooperatifi'nin 6292 sayılı yasanın 7. maddesi kapsamında hak sa
 
 ## Danıştay 6. D. 2019/1523 E., 2021/5057 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676454300)
+
 Dosyanın incelenmesinden, Yalova İli, Çiftlikköy İlçesi, ... Belediyesi(Köyü), ... mevkisinde bulunan ... parsel sayılı taşınmazın davacı adına kayıtlı iken, davacının talebi üzerine alınan ... tarih ... sayılı Belediye Encümeni kararı ile yol ve yeşil alana denk gelen kısımlarının bedelsiz olarak terkin edilmesine ve kalan kısmının 24 parçaya ayrılmasına karar verildiği, davacının daha önce sahibi olduğu sonrasında yola ve yeşil alan olarak düzenlenen ve terkin edilen kısımları da kapsayan alanda Taşköprü Belediye Meclisi'nin ... gün ve ... sayılı kararı ile kabul edilen 1/1000 ölçekli İlave ve Revizyon Uygulama İmar Planı Değişikliği yapılmasının ardından davalı idarece ... tarih ... karar sayılı Taşköprü Belediye Encümeni kararı ile Yalova İli, Çiftlikköy İlçesi, ...
 Belediyesi ... pafta ...- ...- ... -...-...-...-...- ...- ...- ... -... sayılı parseller ile ... ada ...- ...- ...- ...- ...- ... sayılı parselleri kapsayan alanda 3194 sayılı İmar Kanunun 18. madde uygulaması yapılmasına karar verilmesi üzerine davacı tarafından daha önce sahibi olduğu ve bedelsiz olarak terk ettiği kısımların yapılan uygulama ile başkaları adına tescil edildiği halbuki kendi adına tescil edilmesi gerektiği, mağdur olduğu ileri sürülerek davacı kooperatife ait ... parsel sayılı taşınmazı da kapsayan alanda yapılan parselasyona ilişkin ... tarih ... karar sayılı Taşköprü Belediye Encümeni kararının iptali istemiyle bakılan davanın açıldığı anlaşılmıştır.
 
@@ -212,6 +232,8 @@ Belediyesi ... pafta ...- ...- ... -...-...-...-...- ...- ...- ... -... sayılı
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin ... İdare Mahkemesinin ... tarihli, E: ..., K: ... sayılı kararına karşı yapılan istinaf başvurusunun reddine dair ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen kararın BOZULMASINA …
 
 ## Danıştay 8. D. 2019/8478 E., 2021/592 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660638100)
 
 Bu durumda, yukarıda açıklanan şekilde tapusu oluşturulan dava konusu taşınmazı satış vaadi sözleşmesiyle satın alarak adına tescil ettiren ...'den taşınmazı satın alan S.S. ... Konut Yapı Kooperatifinin, mülkiyet hakkını hiçbir zaman elde edemediği, adına oluşturulan tapu kaydının usulüne uygun olarak oluşturulmuş ve hukuken geçerli bir kayıt olmadığı, S.S. ... Konut Yapı Kooperatifi adına yapılan tescilin, kadastro çalışmaları sonrası ... ve ... nolu parsellerin orman sınırları içine alınması işlemine karşı yapılan itiraz üzerine açılan davada ... Kadastro Mahkemesi'nce S.S. ... Konut Yapı Kooperatifi adına yapılan tescilin yolsuz tescil niteliğinde olduğu gerekçesiyle verilen davanın reddine yönelik kararın kesinleşmesi ile hukuki bir değeri kalmadığından, 6292 sayılı Kanunun 7. maddesi kapsamında iade edilebilecek taşınmazlar kapsamında bulunmayan ... ada ... parsel numaralı taşınmaz 6292 sayılı Kanunun 7. maddesi kapsamında iade edilebilecek taşınmazlar kapsamında bulunmamaktadır.
 
@@ -239,6 +261,8 @@ Açıklanan nedenlerle; ... İdare Mahkemesinin temyize konu kararının bozulma
 
 ## Danıştay 8. D. 2021/107 E., 2021/534 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668322800)
+
 Bölge İdare Mahkemesi ... İdari Dava Dairesinin …
 
 …
@@ -255,6 +279,8 @@ sayılı kararına karşı davacı tarafından yapılan temyiz başvurusunun esa
 
 ## Danıştay Vergi Dava Daireleri Kurulu 2018/1158 E., 2019/490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514671000)
+
 Türkiye Ticaret Sicili Gazetesi'nde yapılan sorgulamada, 27/10/2014 tarih ve 8681 sayılı Türkiye Ticaret Sicili Gazetesinde, münfesih olmalarına veya sayılmalarına rağmen Türk Ticaret Kanununun geçici 7. maddesi uyarınca müdürlük tarafından kendilerine yapılan ihtar ve 07/07/2014 tarih ve 8606 sayılı Türkiye Ticaret Sicili Gazetesinde yayımlanan ilana rağmen süresi içerisinde bildirimde bulunmayan ve içinde davacının da yer aldığı anonim ve limited şirketler ile kooperatiflerin 23/10/2014 tarihinde ticaret sicilinden re'sen silindiklerinin Ankara Ticaret Sicili Müdürlüğü tarafından tescil ve ilan olunduğu anlaşılmaktadır.
 
 …
@@ -262,6 +288,8 @@ Türkiye Ticaret Sicili Gazetesi'nde yapılan sorgulamada, 27/10/2014 tarih ve 8
 2577 sayılı İdari Yargılama Usulü Kanunu'nun 15. maddesinin birinci fıkrasının (b) bendinde, ehliyetsiz kişi tarafından açılan davanın reddine karar verileceği; 14. maddesinin altıncı fıkrasında ise 15. madde hükmünün davanın her safhasında uygulanacağı düzenlenmiştir.
 
 ## Danıştay 15. D. 2014/2478 E., 2017/6893 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/456646800)
 
 Davacı tarafından mahkeme kararının hukuka uygun olmadığı ileri sürülerek temyizen incelenerek bozulması istenilmektedir.
 
@@ -274,6 +302,8 @@ Açıklanan nedenlerle, … İdare Mahkemesi'nin … tarih ve E:… ; K: … say
 
 ## Danıştay 15. D. 2013/1799 E., 2017/1577 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/362821300)
+
 İstemin Özeti : Davacı tarafından noter satış sözleşmesiyle satın alınan ve idarece adına ... plakasıyla tescil edilen kamyonetin, çalıntı olduğu ve 2005 model ağır hasarlı başka bir kamyonun motor ve şase numarası üzerine işlenmek suretiyle change yapıldığının tespit edilmesinin ardından el konulması üzerine, aracın idarenin kayıtlarına güvenilerek satın alındığı, idarenin kusurlu olarak işlettiği trafik tescil ve kayıt hizmeti nedeniyle uğranıldığı ileri sürülen 65.000,00 TL maddi zararın yasal faiziyle birlikte tazmini istemiyle açılan dava sonucunda, .... İdare Mahkemesi'nce; olayda motor ve şase numarası kullanılan 2005 model ağır hasarlı kamyona ait tescil dosyası incelendiğinde, davacıya çalıntı ve change aracı satan M. E. G. isimli kişinin bu aracı ... Mensupları Üretim ve Pazarlama Kooperatifi'nden alınmış fatura ile tescil ettiği, ancak yapılan incelemede faturanın kooperatife ait olmadığı ve sahte olduğunun anlaşıldığı, bu durumda 2005 model ağır hasarlı kamyonun sahte belgelerle M. E.
 G. isimli kişi adına tescil edildiği, bu kişi tarafından söz konusu ağır hasarlı kamyonun motor ve şase numarasının çalıntı başka bir kamyonet üzerine işlendiği, idarece araç görülmeden ve fenni muayenesi yapılmadan M. E.
 G. isimli kişi ile davacı arasındaki satış sözleşmesine istinaden 25.10.2007 tarihinde davacı adına .... plaka sayısıyla tescil edildiği, davacı tarafından üç yılı aşkın süre kullanıldıktan sonra çalıntı ve change olduğunun tespiti üzerine araca el konulduğunun anlaşıldığı, motorlu araçlarda motorlu araçlardaki tasarruf güvenliğinin korunması ve sağlanmasının idarenin görevi olduğundan, trafik kayıt ve tescil hizmetinin gereği gibi yürütülmemesi sonucu meydana gelen zararın, hizmetin kusurlu işlemesi nedeniyle ortaya çıktığı ve idare tarafından tazmin edilmesi gerektiği gerekçesiyle, davanın kısmen kabulü ile aracın ikinci el satış bedeli olan 56.000.00 TL'nin davalı idareye yapılan başvuru tarihi olan 06.12.2010 tarihinden itibaren işleyecek yasal faiziyle birlikte davalı idarece davacıya ödenmesi, fazlaya ilişkin tazminat istemlerinin ise reddi yolunda verilen kararın, davalı idareler tarafından kabule ilişkin kısmının, hukuka uygun olmadığı ileri sürülerek temyizen incelenerek bozulması istenilmektedir.
@@ -284,6 +314,8 @@ Açıklanan nedenlerle, temyiz istemlerinin reddine, .... İdare Mahkemesi'nin .
 
 ## Danıştay 3. D. 2009/4934 E., 2011/49 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18446500)
+
 10.5.1969 gün ve 13195 sayılı Resmi Gazete'de yayımlanan 1163 sayılı Kooperatifler Kanununun 93'üncü maddesinin 3'üncü fıkrasında, Kooperatiflerin 5422 sayılı Kurumlar Vergisi Kanununun 199 sayılı Kanunla değişik 7'nci maddesinin 16'ncı bendindeki esaslar dahilinde kurumlar vergisi muaflığından faydalanacağı, 4'üncü fıkrasında ise kooperatiflerin, faaliyete geçen üst kuruluşlara girmedikleri takdirde, bu maddenin 1'inci fıkrasının (b) bendi ile 2'nci fıkrasından gayri fıkralarında yazılı muaflıklardan istifade edemeyeceği kurala bağlanmış, mülga 5422 sayılı Kurumlar Vergisi Kanununun 7'nci maddesinin kooperatiflerin muafiyet şartlarını belirleyen 16'ncı bendine 4369 sayılı Kanunla eklenen ve 29.7.1998 tarihinde yürürlüğe giren parantez içi hükümle, bentte öngörülen koşullara ek olarak, faaliyete geçen üst kuruluşlara üye olma koşulu getirilmiştir.
 
 5422 sayılı Kurumlar Vergisi Kanunu ile ek ve değişikliklerini yürürlükten kaldıran 5520 sayılı Kanunun 4'üncü maddesinin 1'nci fıkrasının (k) bendinde, tüketim ve taşımacılık kooperatifleri hariç olmak üzere, ana sözleşmelerinde sermaye üzerinden kazanç dağıtılmaması, yönetim kurulu başkan ve üyelerine kazanç üzerinden pay verilmemesi, yedek akçelerin ortaklara dağıtılmaması ve sadece ortaklarla iş görülmesine ilişkin hükümler bulunup, bu hükümlere fiilen uyan kooperatifler ile bu kayıt ve şartlara ek olarak, kuruluşundan inşaatın bitim tarihine kadar yönetim ve denetim kurullarında, söz konusu inşaat işlerini kısmen veya tamamen üstlenen gerçek kişilerle tüzel kişi temsilcilerine ve Kanunun 13'üncü maddesine göre bunlarla ilişkili olduğu kabul edilen kişilere veya yukarıda sayılanlarla işçi ve işveren ilişkisi içinde bulunanlara yer vermeyen ve yapı ruhsatı ile arsa tapusu kooperatif tüzel kişiliği adına tescil edilmiş olan yapı kooperatiflerinin kurumlar vergisinden muaf olduğu kurala bağlanmıştır.
@@ -293,6 +325,8 @@ Açıklanan nedenlerle, temyiz istemlerinin reddine, .... İdare Mahkemesi'nin .
 Açıklanan nedenlerle temyiz isteminin kısmen reddi ile … Mahkemesinin … gün ve E:…, K:…. sayılı kararının, 1.1.2001-31.12.2005 dönemine isabet eden mükellefiyete ilişkin hüküm fıkrasının onanmasına …
 
 ## Danıştay 7. D. 2000/3881 E., 2002/2826 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18240400)
 
 Damga Vergisi Kanununun 18'inci maddesinde ise, anonim, kooperatif, eshamlı, komandit ve limited şirket mukavelenameleriyle ikmalen vergi ve ceza tarhına konu teşkil eden kağıtların damga vergisinin makbuz karşılığında da ödenebileceği; 488 sayılı Damga Vergisi Kanununun 22'nci maddesinin (a) fıkrasında, anonim, kooperatif, eshamlı komandit ve limited şirket mukavelenamelerinin veya bunların sermaye artışlarıyla, süre uzatmaları hakkındaki kararlarının tescil ve ilan tarihinden itibaren 3 ay içinde vergi dairesine ödeneceği hüküm altına alınmıştır.
 

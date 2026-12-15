@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2020/7726 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629815300)
+
 Davalı, sözleşmedeki imzanın kendisine ait olmadığını ve tapu devrinde tüm bedelin ödenmiş olduğu hususunun belirtildiğini savunarak, davanın reddini ve davacı aleyhine %20 den aşağı olmak üzere icrainkar tazminatına hükmedilmesini dilemiştir.
 
 …
@@ -40,6 +42,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün HUMK.nun 428. m
 
 ## Yargıtay 15. CD 2020/7350 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/609657300)
+
 …
 
 .. Şubesine ait, keşidecisi ... Gıda Hayvancılık Limited Şirketi olan, 25.12.2012 keşide tarihli, 33.500TL bedelli çalıntı çeki, bir şekilde ele geçirdikleri ve bu çeki ciro ederek müştekiden saman aldıkları, bu şekilde üzerlerine atılı nitelikli dolandırıcılık suçunu işledikleri iddia olunan somut olayda; sanıkların savunması, katılan beyanı, bilirkişi raporları ve tüm dosya kapsamından, sanıkların üzerine atılı banka veya kredi kurumlarının araç olarak kullanılması suretiyle dolandırıcılık suçlarının sabit olduğu gerekçesine dayanan mahkemenin kabulünde bir isabetsizlik görülmemiş, 5237 sayılı TCK’nın 53.maddesinin (1), (2), ve (4) numaralı fıkralarıyla ilgili olarak Anayasa Mahkemesi'nin verdiği 08.10.2015 tarihli ve 2014/140 Esas, 2015/85 Karar sayılı kısmi iptal kararının, 24.11.2015 tarihli Resmi Gazete'de yayımlanarak yürürlüğe girdiğinden, koşulları oluşması halinde infaz aşamasında gözetilmesi mümkün görülmüştür.
@@ -49,6 +53,8 @@ Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin
 verilen kararın usul ve esas yönünden hatalı olduğunu ilişkin ve yerinde görülmeyen sair temyiz itirazlarının reddiyle, hükümlerin ONANMASINA …
 
 ## Yargıtay 14. HD 2020/6375 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/607438800)
 
 Dava, ipoteğin kaldırılması istemine ilişkindir.
 
@@ -66,6 +72,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 3. HD 2020/5500 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618669900)
+
 Davacı, davalı kiracının aylık brüt 1.125 TL kira ödediğini, ödenen kira bedelinin emsallerine göre düşük kaldığını belirterek 11/01/2014 tarihinden itibaren geçerli olmak üzere kira bedelinin aylık brüt 12.500 TL olarak tespitine karar verilmesini talep etmiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -79,6 +87,8 @@ Bu durumda; Mahkemece, raporlar arasındaki çelişki, tüm emsaller üzerinden 
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK'nun 428. maddesi gereğince davalı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2020/4769 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638110800)
 
 Davacı vekili, davalı ...'ın kusuru ile meydana gelen kazada davacıların murisi ...'ın vefat ettiğini belirterek, her bir davacı için 2.000 TL destek tazminatının davalılardan tahsilini talep etmiş yargılama esnasında talebini ... için 61.835,74 TL, ... için 9.932,20 TL olarak ıslah etmiştir.
 
@@ -96,6 +106,8 @@ SONUÇ; Yukarıda (1) nolu bentte açıklanan nedenlerle davacılar vekili ve da
 
 ## Yargıtay 8. HD 2020/4239 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/598181900)
+
 Davacı vekili, dava konusu 31 parsel sayılı taşınmazın muris ...’dan kaldığını, vekil edeninin rızası olmadığı halde davalıların taşınmazı ekip biçtiklerini açıklayarak, 10.000,00 TL ecrimisilin davalılardan alınmasına karar verilmesini istemiş, 02.05.2014 tarihli dilekçesi ile talebini 11.553,58 TL’ye yükseltmiştir.
 
 Davalılar vekili, taşınmazın vekil edenlerinden Raziye tarafından, annesi Refia’dan kiralandığını, kira bedelerinin de Refia’ya ödendiğini, taşınmazın, mirasçılar tarafından yapılan harici taksimde Refia’ya bırakıldığını ve Refia tarafından yıllarca kullanıldığını, vekil edenlerinden Hakkı’nın diğer davalı ...’nin eşi olduğunu ve taşınmazı eşi Raziye adına kullandığını, taşınmazın en son 2009 yılında kullanıldığını daha sonra boşaltıldığını beyanla davanın reddini savunmuştur.
@@ -108,6 +120,8 @@ SONUÇ: Davacılar vekili ile davalılardan ... vekilinin temyiz itirazları yuk
 
 ## Yargıtay 12. CD 2020/3141 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/597457000)
+
 …
 
 ..’ın ... İnşaat Ltd.
@@ -116,6 +130,8 @@ SONUÇ: Davacılar vekili ile davalılardan ... vekilinin temyiz itirazları yuk
 Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre, sanık ... müdafinin sanığın kusuru bulunmadığına, nitekim iş mahkemesinde alınan bilirkişi raporunda sanık ve şirkete kusur verilmediğine, bu nedenle raporlar arasındaki çelişkinin giderilmesi gerektiğine; sanık ... müdafinin ise fren sistemi ile ilgili alınan teknik raporun hatalı olduğuna, kamyonetin arka fren sisteminin çalışıp çalışmadığının incelenmediğine, cezanın fazla olduğuna ve iş arkadaşlarının ölümü nedeni ile sanık hakkında TCK’nın 22/6.
 
 ## Yargıtay 4. HD 2020/3008 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/607082800)
 
 Dava, şehit yakınları tarafından açılan maddi ve manevi tazminat istemine ilişkindir.
 
@@ -132,6 +148,8 @@ Mahkemece, davanın kısmen kabulüne dair verilen ilk karar, taraf vekillerince
 SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 11. HD 2020/2978 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/587604700)
 
 Davacı vekili, davacının 09.05.2015-09.10.2015 dönemi için davalı tarafından sigortalanan tarlasına ekili kavunların 03/04.08.2015 tarihinde yağan dolu nedeniyle zarar gördüğünü, Gölhisar Asliye Hukuk Mahkemesi’nin 2015/145 D.İş sayılı dosyasından 122.330,00 TL hasar oluştuğunun tespit edildiğini, bu tutarın ödenmesi talebinin davalı tarafından reddedildiğini ileri sürerek 122.330,00 TL'nin zarar tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -151,6 +169,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz isteminin kab
 
 ## Yargıtay 8. HD 2020/2373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588752400)
+
 Davacı, kayden paydaşı olduğu 814 ada 5 parsel sayılı taşınmaza davalının yapı yapmak suretiyle müdahale ettiğini ileri sürerek elatmanın önlenmesini, yapının yıkılmasını ve 01.01.1995 ilâ 31.10.2000 tarihleri için toplam 35.000,00 TL ecrimisilin kademeli faiziyle tahsilini istemiştir.
 
 Davalı, kendisine ait olan taşınmazı uzun zamandır kullandığını belirterek, davanın reddini savunmuştur.
@@ -164,6 +184,8 @@ Bu durumda, (önceki bozma ilamı da dikkate alınarak) harita mühendisi sıfat
 SONUÇ: Davacı vekilinin, temyiz itirazları yukarıda açıklanan nedenle yerinde olduğundan kabulüyle, usul ve yasaya uygun bulunmayan hükmün 6100 sayılı HMK'nin Geçici 3.maddesi yollamasıyla 1086 sayılı HUMK'un 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 1. HD 2020/2184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646534100)
 
 Davacılar, miras bırakanları ...’a ait taşınmazlardan 5384 ada 1 parsel sayılı taşınmazdaki miras paylarının davalı adına tescil edildiğini, ancak taşınmazları devir iradelerinin olmadığını ileri sürerek çekişme konusu taşınmazda davalı adına yolsuz şekilde tescil edilen payın miras payları oranında iptali ile adlarına tesciline karar verilmesini istemişlerdir.
 
@@ -181,6 +203,8 @@ Tarafların bu yönlere ilişkin temyiz itirazlarının kabulü ile hükmün aç
 
 ## Yargıtay 3. HD 2020/1830 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/645426300) ⚠ Bedesten künyesindeki karar tarihi (28.02.2020) metindeki hüküm tarihiyle (27.02.2020) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Davalı; davanın zamanaşımına uğradığını, faturanın 730 nolu görgü tespit tutanağına binaen çarpan hatasından dolayı eksik tahakkuk ettirilen bedel ve bu bedele ilişkin gecikme cezası ve KDV bedelinin yansıtıldığını savunarak; davanın reddine karar verilmesini istemiştir.
 
 Mahkemece; hükme esas alınan 05.10.2015 tarihli bilirkişi raporunda; davacının borçlu olduğu belirlenen kısım üzerinden davalının da %20 müterafık kusuru olduğu dikkate alınarak davacı lehine hesaplama yapılarak davanın kısmen kabulü ile; davacıya ait 303990 nolu abonelik bakımından tahakkuk ettirilen 26/09/2012 tarihli ve 196.246,40 TL bedelli fatura bakımından davacının davalıya 50.787,11 TL borçlu olmadığının (145.459,29 TL borçlu olduğunun) tespitine karar verilmiş; hüküm, davalı vekilince temyiz edilmiştir.
@@ -194,6 +218,8 @@ O halde, mahkemece; raporlar arasındaki çelişkinin giderilmesi amacıyla önc
 SONUÇ: Yukarıda açıklanan nedenlerle, hükmün HUMK’ nın 428. maddesi gereğince davalı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2020/1521 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/583540400)
 
 Davacı vekili; 29/11/2012 tarihinde davalı ... şirketi tarafından ZMMS poliçesi ile sigortalı, dava dışı ... sevk ve idaresindeki aracın manevra yaptığı esnada yol üzerinde bulunan mağdur yaya ...'a çarptığını ve Hasan'ın yaralandığını belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacaklarının tespiti ile tahsili için müvekkilinin meydana gelen kazadan dolayı uğradığı iş gücü kaybı, destekten yoksunluk ve maluliyet olmak üzere şimdilik 10.000,00 TL’nin olay tarihinden itibaren işleyecek reeskont faizi ile birlikte davalıdan tahsiline karar verilmesini dava ve talep etmiştir.
 
@@ -213,6 +239,8 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair t
 
 ## Yargıtay 8. HD 2020/476 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/592395900)
+
 Davacı vekili, müvekkili idarenin dava konusu 347 ada 31 parsel sayılı taşınmazın maliki olduğunu, davalının hiçbir hukuki sebebe dayanmaksızın taşınmazın üzerindeki 125m² bölümü cafe olarak kullanmak suretiyle tecavüz ettiğini, müvekkili idarece ihbarname gönderildiğini, ancak ödeme yapılmadığını belirterek, 01.06.2008-31.12.2012 tarihleri arasında birikmiş 108.192,00 TL haksız işgal tazminatının işgalin başlangıcından itibaren kademeli kanuni faizi ile birlikte davalıdan tahsilini talep etmiş, 27.11.2014 tarihinde talebini 161.097,96 TL olarak güncellemiştir.
 
 Davalı vekili, aynı taşınmaz için daha önce açılan İstanbul 18. Asliye Hukuk Mahkemesi'nin 2008/507 Esas, 2012/177 Karar sayılı dosyasında müvekkilinin kullandığı alanın 55 m² olduğunun belirlendiğini ve buna göre ecrimisile hükmedildiğini, önceki kesinleşmiş dosyada 55 m2 için 557 TL ecrimisile hükmedildiğini, dava konusu alanın yalnızca yaz aylarında kullanıldığının dikkate alınması gerektiğini belirterek, davanın reddini savunmuştur.
@@ -228,6 +256,8 @@ Hal böyle olunca, Mahkemece, öncelikle davalının ecrimisil talep edilen dön
 SONUÇ: Yukarıda (2) nolu bentte açıklanan nedenlerle, davalı vekilinin yukarıda belirtilen temyiz itirazları yerinde olduğundan kabulü ile Yerel Mahkeme hükmünün 6100 sayılı HMK'nin Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'un 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 17. HD 2020/86 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/584718900)
 
 Davacı vekili; davalı ...’nın maliki olduğu, diğer davalı ...’ın sevk ve idaresindeki sulama tankerinin geri manevra yaptığı sırada davacının murisi ve oğlu olan ...’a çarpması sonucu 26/09/2011 tarihinde meydana gelen trafik kazasında, ... ’ın hayatını kaybetmesi nedeniyle davacı olan babasının maddi ve manevi olarak zarara uğradığını beyanla, fazlaya ilişkin haklarını saklı tutarak destekten yoksun kalma için şimdilik 2.000,00 TL, cenaze giderleri için şimdilik 3.000,00 TL olmak üzere toplam 5.000,00 TL maddi, 80.000,00 TL manevi tazminatın davalılardan müştereken ve müteselsilen, tahsiline karar verilmesini talep etmiştir.
 
@@ -245,11 +275,15 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekili ve daval
 
 ## Yargıtay 12. HD 2019/13679 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/547343900)
+
 O halde, mahkemece, dosya kapsamında Adli Tıp Kurumu tarafından düzenlenen 21.04.2014 tarihli raporun varlığı da dikkate alınarak Adli Tıp Kurumu'nun Kuruluş, Görev ve Yetkilerine İlişkin Usul ve Esasları düzenleyen 15.07.2018 tarihli Resmi Gazetede yayımlanan 4 nolu KHK'nın 16/2 maddesindeki usul doğrultusunda raporlar arasındaki çelişkinin giderilmesi için Adli Tıp Kurumu Üst Kurulundan yeniden rapor alınması ve sonucuna göre karar verilmesi gerekirken, mevcut çelişki giderilmeksizin yazılı gerekçe ile imzaya itirazın reddi yönünde hüküm tesisi isabetsiz olup mahkeme kararının bozulması gerekirken onandığı anlaşılmakla, borçlu ... mirasçılarının karar düzeltme isteminin kabulü gerekmiştir.
 
 SONUÇ : Borçlu ... mirasçılarının karar düzeltme isteminin kabulü ile Dairemizin .../06/2019 tarih, 2019/7790 Esas - 2019/10107 K. sayılı onama ilâmının kaldırılmasına …
 
 ## Yargıtay 17. HD 2019/10967 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/605344200)
 
 Davalı vekili; davanın redddini savunmuştur.
 
@@ -267,6 +301,8 @@ SONUÇ:Yukarıda (1)numaralı bentte açıklanan nedenlerle davalı vekilinin sa
 
 ## Yargıtay 17. HD 2019/10437 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570409500)
+
 Davacı(başvuran) vekili; davacıya ait davalı ... şirketine kasko sigorta sözleşmesi ile sigortalı otobüsün kimliği belirsiz kişilerce çalındığını, 3 ay sonra hasarlı vaziyette terkedilmiş olarak bulunduğunu, yaptırılan tespit sonucu araçta 164.692,00 TL hasar bulunduğunun belirlendiğini belirterek hasar bedelinin tahsilini talep etmiştir.
 
 Davalı(karşı taraf) ... Sigorta A.Ş. vekili, sigortalı aracın çalındığı iddiasının doğru olmadığını belirterek davanın reddini savunmuştur.
@@ -281,6 +317,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı(karşı taraf) vekilinin temyiz
 
 ## Yargıtay 17. HD 2019/9847 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/557058700)
+
 Davalılar vekilleri, davanın reddini istemişlerdir.
 
 Mahkemece toplanan deliller ve benimsenen bilirkişi raporuna göre; maddi tazminat davasının kısmen kabulüne, 80.667,49 TL iş gücü kaybı tazminatı, 38.190,13 TL sürekli bakım gideri ve 8.000,00 TL protez masrafının davalılar ..., 5K İnş. San ve Tic.
@@ -294,6 +332,8 @@ Dava konusu olay ile ilgili olarak Antalya 2.Ağır Ceza Mahkemesi’nde iş mak
 SONUÇ:Yukarıda (1), (2) ve (3) numaralı bentlerde açıklanan nedenlerle davacılar vekilinin; (1) ve(4) numaralı numaralı bentlerde açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA ve 2.037 …
 
 ## Yargıtay 10. HD 2019/9223 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/567082600)
 
 Dava rücuan tazminat istemine ilişkindir.
 

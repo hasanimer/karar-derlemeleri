@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2025/1741 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184941500)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...Yargılama sırasında davalı ... ...'ın 15/01/2017 tarihinde vefat etmesi üzerine dava dışı Mirasçılar ... ... ile ...'ın İstanbul Anadolu 7. Sulh Hukuk Mahkemesi'nin 2017/108 Esas, 2017/87 Karar sayılı ilamı ile mirasın gerçek reddi hakkında karar verildiği anlaşılmakla; bu defa muris ... ...'ın terekesine İstanbul Anadolu 17.
 
 …
@@ -40,6 +42,8 @@ Temlik alan davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi u
 
 ## İstanbul BAM 43. HD 2025/718 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157345200)
+
 Zira ticari defterlerde bonodan kaynaklı alacağına ilişkin bir kayıt olmaması, bonodaki açık borç taahhüdünü hükümden düşürmez.Bu nedenle mahkemece davalının ticari defterleri üzerinde inceleme yapılmasına yönelik talebin reddine karar verilmesinde isabetsizlik yoktur.4.Davacı takibe konu bonolarda kefalete ilişkin zorunlu unsurlardan olan eş rızasının bulunması gerektiğini ileri sürmüş olup, bu yönden yapılan değerlendirmede;Yargıtay İçtihadı Birleştirme Genel Kurulu'nun 2017/4 Esas ve 2018/5 Karar sayılı 20.04.2018 tarihli kararında kefalette eşin rızasına ilişkin TBK'nun 584. maddesindeki düzenlemenin aynı Kanunun 603. maddesi uyarınca avalde uygulanmasının gerekmediği yönünde karar verilmiş olup, anılan kararda, kefalete ilişkin şartlardan biri olan eş rızasının avalde aranmasının kambiyo senetlerinin tedavül kabiliyeti ile örtüşmediği, bu durumun avalin evli olup olmadığının ve TBK'nın 584/3.maddesindeki istisnaların bulunup bulunmadığının araştırılması konusunda hamile külfet yükleyeceği belirtilmiştir.
 Bu durum karşısında mahkemece eş rızası aranmaksızın aval hükümleri uygulanarak sonuca gidilmesi isabetli olmuştur.Sonuç itibariyle davacı, aval olarak imzası bulunan takibe konu bonolar nedeniyle davalıya karşı borçlu ve sorumlu olup, mahkemece koşulları oluşmayan istirdat davasının reddine karar verilmesinde isabetsizlik yoktur.
 
@@ -48,6 +52,8 @@ Bu durum karşısında mahkemece eş rızası aranmaksızın aval hükümleri uy
 KARAR:Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Asıl ve birleşen davada davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/558 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147634900)
 
 Davacı vekili dava dilekçesinde özetle; davalı banka ile ... Turizm Oto Alım Satım Taş. İnş.
 
@@ -70,6 +76,8 @@ olunca geçersiz kefalete dayalı olarak yapılan ödemelerin ihtirazi kayıtla 
 
 ## Ankara BAM 21. HD 2025/488 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152906700)
+
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin davacı ile dava dışı asıl borçlu arasında imzalanan 15.000,00 TL bedelli genel kredi sözleşmesinde kefil olduğunu, asıl borçlunun taşınmazı üzerinde bu krediye ilişkin ipotek tesis edildiğini, müvekkilinin kredi borcunun ödenip ödenmediğini bankaya sorduğunda davacı banka yetkililerinin borcun tamamının ödendiğini, dosyanın kapatıldığını söylediğini, bu tarihten sonra davacının asıl borçluya birden fazla kredi kullandırdığını, takip dosyasına sunulmayan genel kredi sözleşmelerini inceleyemediklerinden altındaki imzalara ilişkin itiraz haklarını saklı tuttuğunu, 15.000,00 TL tutarındaki sözleşmedeki imza dışındaki diğer imzaların müvekkiline ait olmadığını bildirerek davanın reddini istemiştir.
 
 …
@@ -90,6 +98,8 @@ Dava; genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlat�
 Hal böyle olunca, mahkemece davacının dosyaya sunduğu delilleri arasında davalının şeklen imzasının bulunduğu 24/01/2014 tarihli genel kredi sözleşmesindeki kefaletine ilişkin eş muvafakat belgesinin bulunmadığı, dava dışı asıl borçlu ile davalı kefilin TC Kimlik numaraları açıkça yazılarak davalı bankadan kredi sözleşmesi suretleri istenmesine rağmen davalının eş rızasının da alındığını gösterir 24/01/2014 tarihli genel kredi sözleşmesi suretinin gönderilmediği, kefaletin geçerli bulunduğunu ispat yükü altında olan davacının yargılama aşamasında sunduğu bilgi ve belgeler ile ispatlayamadığı, kefalete ilişkin eş muvafakat belgesinin karar tarihinden önce dosyaya sunulmadığı, kefaletin şeklen geçersiz olduğu, geçersiz kefalet sözleşmesi nedeniyle davalının borçtan sorumlu tutulamayacağı, kefaletin yasanın aradığı şekil koşullarına uygun olup olmadığının yargılama aşamasında mahkemece re'sen gözetilmesi gerektiği gözetilerek yazılı şekilde hüküm kurulmasında bir isabetsizlik görülmemiştir.
 
 ## İstanbul BAM 14. HD 2025/434 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131865000)
 
 TBK'nın 583. maddesi uyarınca, kefilin sorumlu olduğu azami miktarı, kefalet tarihini ve müteselsil kefil olması durumunda bu sıfatla veya bu anlama gelen herhangi bir ifade ile yükümlülük altına girdiğini kefalet sözleşmesinde kendi el yazısıyla belirtmesi kefaletin geçerlilik koşuludur.Sözleşmenin imzalandığı tarihte borçlu şirketin ortağı olan kefil davalının sonradan şirket ortaklığından ayrılmış olması tek başına kefaletinin sona ermesi sonucu doğurmayacağından, davalı vekilinin bu yöndeki istinafı yerinde görülmemiştir.
 Her ne kadar ilk derece mahkemesince davalının şirket ortaklığından ayrıldığı ve bu durumu davacı bankaya bildirdiği gözetilerek ve alınan bilirkişi raporunda şirket ortaklığından ayrılmanın bildirildiği tarih itibariyle davalı kefilin sorumlu olacağı gerekçesiyle, bu şekilde hesaplanan tutara göre hüküm kurulması yasa ve usule aykırı ise de, yukarıda davacı vekilinin istinaf başvurusu kısmında yapılan değerlendirme kapsamında davacı yönünden kararın kesin nitelikte olması nedeniyle bu husus kararın kaldırılması veya düzeltilmesi nedeni yapılamamış, ilk derece mahkemesi kararı bu yönden eleştirilmekle yetinilmiştir.TBK'nın 584/1. maddesi uyarınca ise eşlerden biri mahkemece verilmiş bir ayrılık kararı olmadıkça veya yasal olarak ayrı yaşama hakkı doğmadıkça, ancak diğerinin yazılı rızasıyla kefil olabilir. Bu rızanın ise sözleşmenin kurulmasından önce ya da en geç kurulması anında verilmiş olması şarttır.
@@ -139,6 +149,8 @@ MUHALEFET ŞERHİ: Davacının eşi .......'ın kefalet sözleşmesinde eş rız
 
 ## İstanbul BAM 14. HD 2025/171 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123113300)
+
 Anılan bu maddeye 28/03/2013 tarihli ve 6455 sayılı kanunun 77. maddesi ile eklenen üçüncü fıkraya göre ise ticaret siciline kayıtlı ticari işletmenin sahibi veya ticaret şirketinin ortak ya da yöneticisi tarafından işletme veya şirketle ilgili olarak verilecek kefaletler, mesleki faaliyetleri ile ilgili olarak esnaf ve sanatkârlar siciline kayıtlı esnaf veya sanatkârlar tarafından verilecek kefaletler, 27/12/2006 tarihli ve 5570 sayılı Kamu Sermayeli Bankalar Tarafından Yürütülen Faiz Destekli Kredi Kullandırılmasına Dair Kanun kapsamında kullanılacak kredilerde verilecek kefaletler ile tarım kredi, tarım satış ve esnaf ve sanatkârlar kredi ve kefalet kooperatifleri ile kamu kurum ve kuruluşlarınca kooperatif ortaklarına kullandırılacak kredilerde verilecek kefaletler için eşin rızasının aranmayacağı hüküm altına alınmıştır.Yargılama aşamasında dosyaya eklenen davalının aile nüfus kayıt tablosundan davalı kefilin 29.03.1990 tarihinde evlendiği ve kefalet tarihinde de halen evli olduğu görülmüştür.
 
 Bu bilgilere göre somut olay incelendiğinde; dava konusu genel kredi sözleşmesi kapsamında davalının 03.07.2012 tarihli talimat ile sözleşmeye müteselsil kefil olarak imzaladığı, ancak sözleşme tarihinde yürürlükte bulunan TBK'nın 584/1 maddesi uyarınca aranan eş rızasının bulunmadığı anlaşılmaktadır Davalı müteselsil kefilin kredi sözleşmesinin düzenlendiği tarih itibariyle evli olduğu, sözleşmenin kurulmasından önce veya en geç sözleşmenin kurulduğu anda eşinin yazılı rızasının bulunduğuna dair herhangi bir belgenin dosyada bulunmadığı bu nedenle davalı müteselsil kefilin eşinin rızasının gerekli olduğu, ancak bu rızanın sözleşmede yer almadığı, 6098 sayılı TBK'nın 584/1. maddesindeki bu şartın şekil şartı olduğu, eşin yazılı rızasının kanun koyucu tarafından geçerlilik koşulu olarak öngörüldüğü, bu nedenle kefalet sözleşmesinin geçerli olmadığı anlaşılmaktadır.Davacı tarafça, kredi müşterisi şirket ortaklarından birinin davalının eşi olduğunu eşin rızasının olmadığı savunmasının hakkın kötüye kullanımı olduğunu iddia etmişse de yasanın emredici düzenlemesi kapsamında iddianın yerinde olmadığı sonucuna varılmıştır.Diğer taraftan, şekil noksanlığını sonradan ileri sürmek davalı
@@ -151,6 +163,8 @@ Aksi takdirde kanunun aradığı şekil şartının hiç bir önemi kalmayacakt�
 HÜKÜM:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin davalı ... vekilinin istinaf başvurularının ayrı ayrı esastan reddine …
 
 ## Ankara BAM 21. HD 2025/32 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117102800)
 
 Davacı; ... Şubesi ile dava dışı ... arasındaki 19/04/2017 tarihli Kredi Genel Sözleşmesi uyarınca, dava dışı ...'a, KGF kredisi kullandırıldığını, söz konusu kredi sözleşmesinde ...'ın müşterek borçlu müteselsil kefil sıfatıyla imzasının bulunduğunu, kefaletine ilişkin eşinin de muvafakatinin alındığını, dava dışı borçlu ...'ye kullandırılan kredinin ödenmemesi üzerine, kredi hesaplarının 13/08/2020 tarihinde kat edilerek tüm borçlulara, Ankara 38. Noterliği ihtarnamesinin gönderildiğini, ödeme yapılmaması üzerine, Ankara 7.
 
@@ -176,6 +190,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## Ankara BAM 3. HD 2024/2592 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085209600)
+
 Davacı ... Bankası A.Ş. vekili 08/08/2019 tarihli dava dilekçesiyle; müvekkil banka ile davalı ... Sanayi ve Ticaret A.Ş. arasında imzalanan Genel Kredi Sözleşmesi kapsamında davalı şirkete kredi kullandırıldığını, diğer davalılar ...'ün ve ...'ün (...) de söz konusu kredi sözleşmesini müteselsil kefil sıfatıyla imzaladıklarını, ancak davalı yanın kredi sözleşmesinden doğan borcu süresinde yatırmadığını, borcun süresinde yatırılmaması üzerine kredi hesabının kat edildiğini ve davalı borçlulara ihtarname gönderildiğini, ne var ki söz konusu borcun yine ödenmediğini, bu nedenle davalı borçlular hakkında Eskişehir 7.
 
 …
@@ -192,6 +208,8 @@ Borçlar kanunu 584. maddesine 11.04.2013 tarih 28615 sayılı Resmi Gazetede ya
 Dava dosyası kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri birlikte değerlendirildiğinde, HMK'nın 355. maddesi gereğince istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılan inceleme neticesinde; toplanan delillere, yerel mahkeme gerekçesine, hükme esas alınan ve taraf, Mahkeme ve kanun yolu denetimine elverişli olarak düzenlenen 20/05/2020 tarihli bilirkişi raporu içeriğine göre, mahkemece verilen kararda usul ve yasaya aykırılık bulunmadığından davalıların istinaf taleplerinin ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2024/1601 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116891600)
 
 Dava; genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 

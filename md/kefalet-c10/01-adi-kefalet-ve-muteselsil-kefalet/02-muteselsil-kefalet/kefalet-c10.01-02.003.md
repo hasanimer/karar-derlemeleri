@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2023/1355 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935877500)
+
 Davacı vekili dava dilekçesinde özetle; davalının 657 sayılı Kanunun 78, 79 ve 80 inci maddeleri ile Yetiştirilmek Amacıyla Yurt Dışına Gönderilecek Devlet Memurları Hakkında Yönetmelik hükümleri çerçevesinde, ABD Sam Houston State Üniversitesi ile Emniyet Genel Müdürlüğü arasında sürdürülen eğitim işbirliği faaliyetleri kapsamında ve ihtiyaç duyulan alanlarda bilimsel buluşmalarda bulunmak üzere, 25.02.2008 ve 13616 sayılı Bakanlar Kurulu Kararı ile 29 kişilik kontenjan kapsamında 2008 yılında Emniyet Genel Müdürlüğü makamının 14.08.2008 tarihli Bakan olur'u ile "kriminoloji" konusunda doktora programına katılmak üzere yurt dışına gönderildiğini, davalı süresinde eğitimini tamamlayamadığından 19.08.2011 tarihli olur ile eğitim süresinin uzatıldığını, ancak davalının görevine başladığı tarihte doktora diplomasını teslim etmediğini, davalının 11.08.2008 tarihinde imzaladığı taahhütü ihlal ettiğini ve yapılan tüm doktora masrafları olan 165.733,81 USD'yi iade etmesi gerektiğini ileri sürerek, şimdilik 165.733,81 USD'nin 13.08.2012 tarihinden itibaren Devlet Bankalarının USD ile açılmış bir yıl vadeli döviz mevduat hesabına uyguladığı en yüksek faizi ile birlikte tahsiline karar
 verilmesini talep ve dava etmiştir.
 
@@ -39,6 +41,8 @@ Yurt dışı eğitim masrafları nedeniyle ilgilinin sorumluluğun ve ödenmesi 
 Temyiz olunan, İlk Derece Mahkemesi kararına karşı İstinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2023/443 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980016900)
 
 Davacı vekili dava dilekçesinde özetle; İTÜ İnşaat Fakültesinde araştırma görevlisi olarak görev yapan davalı ...’in 01.12.1991 tarihinde doktorası ile ilgili araştırma çalışmalarına katılmak üzere Amerika’ya gönderildiğini, kendisine verilen süre içinde doktorasını tamamlayamayan davalının görevden çekilme isteğinin kabul edildiğini, davalının taahhüt ve kefalet senetleri imzaladığını, diğer davalıların ise müşterek ve müteselsil borçlu sıfatıyla bu taahhüt ve kefaletnameleri imzaladıklarını, davalılara mecburi hizmet borcunun ödenmesi yönünde ihbarname gönderilmesine rağmen yanıt verilmediğini ve ödeme yapılmadığını iddia ederek; fazlaya ilişkin hakları saklı kalmak kaydıyla, mecburi hizmet borcu olarak belirlenen 170.622.446.512 (170.622,45 TL) ETL'nin dava tarihinden itibaren işletilecek yasal faizi ile davalılardan müştereken ve müteselsilen tahsilini istemiş; yargılama devam ederken dava değerini 299.231.570.000 (299.231,57 TL) ETL olarak ıslah etmiştir.
 
@@ -62,6 +66,8 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle karar düzeltme isteğinin
 
 ## Yargıtay 12. HD 2023/96 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886303500)
+
 Davalı vekili cevap dilekçesinde özetle;
 
 …
@@ -74,6 +80,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 12. HD 2022/8142 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787373300)
+
 İcra takip dosyasının incelenmesinde; icra takibine konu edilen alacağın dayanağı ... A.Ş. ile borçlular arasında imzalanan 03/05/1995-06/09/1999 tarihli genel kredi sözleşmeleri olup ... A.Ş. tarafından asıl borçlu ile müşterek ve müteselsil kefillere gönderilen ... 11.Noterliğinin 08/05/2000 tarihli,3543 yevmiye numaralı hesap kat ihtarnamesi şikayetçi borçlu ...’a 17/05/2000 tarihinde tebliğ edilmiştir. TMSF.nin 2002 yılında aldığı karar ile ... A.Ş.nin davalı .... ile birleşmesi üzerine,.... tarafından da asıl borçlu ile müşterek ve müteselsil kefillere Beşiktaş 17.Noterliğinin 15/09/2009 tarihli hesap kat ihtarnamesi gönderilerek, daha önce gönderilen 08/05/2000 tarihli,3543 yevmiye numaralı ihtarnameden bahisle tüm kredi hesaplarının kat edildiği bildirilmiş ve işbu ihtarname de şikayetçi borçlu ...’a 17/09/2009 tarihinde tebliğ edilmiştir. Alacaklı .... tarafından genel kredi sözleşmelerine ve hesap kat ihtarnamelerine dayalı olarak asıl borçlu ile müşterek ve müteselsil kefiller aleyhine 08/03/2013 tarihinde ... 11.
 İcra Müdürlüğü’nün 2013/ 5163 Esas sayılı takip dosyasından genel haciz yolu ile ilamsız icra takibine geçildiği şikayetçi borçlu ...’un, borca ve ferilerine itiraz etmesi üzerine takibin durdurulması talebinin icra müdürlüğünce 5411 sayılı Bankacılık Kanunu’nun 138/4. maddesi gereği 01/12/2015 tarihinde reddedildiği anlaşılmıştır.
 
@@ -82,6 +90,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 SONUÇ: Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2022/5792 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819595400)
 
 Davacı vekili, müvekkili banka ile dava dışı ... Elektrikli Paz. İnş.
 
@@ -104,6 +114,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 11. HD 2022/5230 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793686200)
+
 Davacı vekili, müvekkili bankanın ...Şubesi tarafından borçlu ... ve müşterek borçlu müteselsil kefil sıfatıyla ...'in imzalamış olduğu 25.11.2010 tarihli Genel Kredi Sözleşmesine istinaden ...'e nakit kredi kullandırıldığını, 366.138,15 TL nakit borcun ödenmesi için 22.12.2011 tarihinde noter aracılığı ile ihtarname keşide edilerek borçluların temerrüde düşürüldüğünü, buna rağmen borçların ödenmemesi üzerine ipoteğin paraya çevrilmesi yoluyla icra takibine geçildiğini, satılan taşınmaz bedelinin alacağı karşılamaması üzerine rehin açığı belgesi alınarak Ankara 13.
 
 …
@@ -124,6 +136,8 @@ SONUÇ: Yukardaki (1) nolu bentte açıklanan nedenlerle davacı vekilinin sair 
 
 ## Yargıtay 11. HD 2022/4205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793311800)
+
 Davalı vekili, müvekkili hakkında ayrıca ipoteğin paraya çevrilmesi yoluyla takip yapıldığını, hesap kat ihtarının tebliğ edilmediğini, hesabın yanlış olduğunu savunarak davanın reddine, davalı lehine kötü niyet tazminatına hükmedilmesine karar verilmesini istemiştir.
 
 …
@@ -135,6 +149,8 @@ Müteselsil kefilin TBK 586. maddesinden kaynaklanan savunmaları, def’i nitel
 SONUÇ: Yukarda (1) nolu bentte açıklanan nedenlerle, davacı vekilinin temyiz isteminin kabulü ile Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/3700 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782532300)
 
 Davacı vekili, müvekkili banka ile davalı Şans Metal İnşaat Taah. San. ve Tic. Ltd.
 
@@ -153,11 +169,15 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 12. HD 2022/3435 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/754862400)
+
 O halde; asıl kredi borçlusu şirket yönünden takibe konu alacağın, rehin tutarı ile karşılanamayacağının belirgin bir şekilde anlaşıldığı ayrıca 21.02.2019 tarihli takip talebinde asıl borçlunun ...ipotek limit tutarı olan 2.000.000,00 TL 'yi aşan kısmından sorumlu olduğu belirtildiğinden, öte yandan müşterek borçlu müteselsil-kefil ... hakkında 6018 Sayılı Türk Borçlar Kanunu'nun 586. maddesindeki koşulların oluştuğu da dikkate alınarak genel haciz yoluyla ilamsız icra takibi yapılmasında İİK'nun 45. maddesi uyarınca engel bir hal bulunmadığından, borçluların şikayetinin bu nedenlerle reddine karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddesi uyarınca, İsanbul Bölge Adliye Mahkemesi 20. Hukuk Dairesi’nin istinaf talebinin esastan reddine ilişkin 08/09/2021 tarih …
 
 ## Yargıtay 12. HD 2022/3252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/754852900)
 
 Bu durumda, takip tarihi itibariyle yeni ipotek maliki 3. kişi ...'ın asıl borçlu ile zorunlu takip arkadaşı olarak takip talebinde birlikte taraf olarak gösterilmesi gerektiğinden, takip tarihinden önce ipotek konusu taşınmazı satan şikayetçi eski malik ve müteselsil kefilin takipte taraf olarak gösterilmesi doğru değildir. Şikayetçi, takip tarihi itibariyle kredi borçlusu olmadığı gibi, ipotek veren de olmadığından hakkında ipoteğin paraya çevrilmesi yoluyla takip yapılamaz ve kendisine icra emri gönderilemez.
 
@@ -166,6 +186,8 @@ Bu durumda, takip tarihi itibariyle yeni ipotek maliki 3. kişi ...'ın asıl bo
 Alacaklının temyiz itirazlarının kabulü ile yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddesi uyarınca,Kayseri Bölge Adliye Mahkemesi 5.Hukuk Dairesi'nin 09/09/2021 tarih ve 2021/1219 E. - 2021/1250 K. sayılı kararının KALDIRILMASINA ve Sivas 2.İcra Hukuk Mahkemesi’ nin 11.03.2021 tarih 2020/210 E. 2021/85 K. sayılı kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2022/448 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729865600)
 
 Davacı, davalılardan ...'ün 19.07.1993 tarihinde...-Edebiyat Fakültesi Matematik Bölümü Topoloji Ana Bilim Dalında araştırma görevlisi olarak göreve başladığını, Yüksek Öğretim Kurumunun Anayasa ve 2547 sayılı Kanundan aldığı yetki çerçevesinde davalı ...'nın master ve doktora eğitimini yapmak üzere İngiltere ve Amerika'ya gönderildiğini, bu işlemlerden evvel ..., Noterliğinden sadır davalı adına düzenlenmiş taahhütname alındığını, davalının eğitimini tamamlayamadığını diğer davalıların da ilgili taahhütnamede kefil sıfatıyla imzalarının bulunduğunu belirterek davanın kabulü 38.734,29 Sterlin ile 57.546,00 Dolar ile toplam 10.822.586,000 TL (eski) yurt içi aylık giderinin % 50 fazla alacağın sarf tarihinden işleyecek % 30 yasal faizi ile birlikte davalılardan tahsiline karar verilmesini istemiştir.
 
@@ -191,6 +213,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı ...'in sair karar dü
 
 ## Yargıtay 3. HD 2022/203 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730485900)
+
 Davacı, davalının emniyet müdürü olduğunu, bilimsel çalışmalar yapmak üzere yurtdışına gönderildiğini, eğitimini süresinde tamamlamadığını, yapılan masrafların iadesi gerektiğini ileri sürerek 157.054 ABD doları karşılığı 234.246,07 TL’nin 21.08.2009 tarihinden itibaren işleyecek faiziyle birlikte davalıdan tahsilini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -205,6 +229,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davacı yararın
 
 ## Yargıtay 11. HD 2021/6770 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723391800)
+
 Davalı ....... Ltd.
 
 …
@@ -218,6 +244,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davacı vekilinin temy
 
 ## Yargıtay 11. HD 2021/6581 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723553200)
+
 Mahkemece bozma ilamına uyularak yapılan yargılama sonucunda, kefalet sözleşmesinin 08.12.2014 tarihli olduğu ve TBK'nın kefalet hükümlerine tabi olduğu, buna göre müteselsil kefaletin şartı olan müteselsil kefil anlamına gelen herhangi bir ifadenin kefilin el yazısı ile yazılmamış olduğu, bu nedenle adi kefil olan davalı şahsa karşı TBK 586. maddesine göre davalı kefile başvurulabilmesi için, asıl borçlunun ifada gecikmesi ve ihtarın sonuçsuz kalması veya açıkca ödeme güçsüzlüğü içinde olması gerekeceği ve somut olayda bu şartların gerçekleşmediği gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -229,6 +257,8 @@ Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş
 Bozmaya uyan mahkemece, davalı gerçek kişinin imzası bulunan kefalet sözleşmesinde “müşterek müteselsil” ibaresinin kefilin el yazısı ile yazılmadığı belirtilmek suretiyle sözleşmenin müteselsil kefalete ilişkin olmadığı, davalı gerçek kişinin bu durumda sözleşme kefili sayılması (adi kefil) gerektiği açıklandıktan sonra, TBK’nın 586. maddesine değinilmek suretiyle adi kefil kabul edilen davalı ... hakkındaki davanın reddine karar verildiği anlaşılmaktadır.
 
 ## Yargıtay 3. HD 2021/3879 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/667567100)
 
 Davacı ,davalılardan ...'ın 2547 Sayılı Yasanın 33. maddesi gereğince lisansüstü eğitim yapmak amacıyla Amerika Birleşik Devletleri'ne gönderildiğini, davalının eğitimi devam etmekte iken 15.08.2000 tarihinde doktora eğitimini yarıda bırakarak üniversiteye geri döndüğünü belirterek, 389.709,78 TL alacağın dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan tahsiline karar verilmesini istemiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2022/849 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786401800)
+
 Dava özel ve teknik bilgi gerektiren 4691 sayılı Kanun ve bu Kanun'la ilgili yönetmeliğe ilişkindir.
 
 …
@@ -35,6 +37,8 @@ KARŞI OY Mahkememiz heyetince yapılan inceleme ve müzakereler sonucunda, dava
 
 ## İstanbul BAM 13. HD 2022/492 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760811600)
+
 Md.
 "Tarafların iddia ve savunmalarının özeti, anlaştıkları ve anlaşamadıkları hususlar, çekişmeli vakıalar hakkında toplanan deliller, delillerin tartışılması ve değerlendirilmesi, sabit görünen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebepleri kararda göstermelidir." hükümlerine amir olup bu konuda bir çok Yargıtay içtihatları bulunduğunu, Anayasa’nın 138 ve 141. maddeleri uyarınca Hakimler, Anayasa'ya, kanuna ve hukuka uygun olarak vicdanı kanaatlerine göre hüküm verirler ve bütün mahkemelerin her türlü kararları gerekçeli olarak yazılacağını, bu gerekçede hukuki esaslara ve kurallara dayanmalı, nedenleri açıklanması gerektiğini, Mevzuat ve mahkeme kararları ışığında, tatmin edici olmayan sayın yerel mahkemenin gerekçesi yasal anlamada gerekçe olarak kabul edilemeyeceğinden sırf bu yönüyle de aleyhe olan kararların kaldırılması gerekmekte olduğunu, Yerel mahkeme asıl davada işlemiş faiz talebini, davalının takip tarihinden önce temerrüde düşürmediği gerekçesi ile reddettiğini, yerel mahkemenin bu kararının usul ve yasaya aykırı olduğunu, Asıl davanın konusu, her iki tarafın ticari defterlerine kayıtlı olduğu ihtilaf konusu olmayan hatta davalı tarafında da ikrar edilmiş
 fatura alacaktan ibaret olduğunu, davalı işbu dava konusu fatura kadar borçlu olduğunu faturayı defterine işlediği anda bilmekte olduğunu, faturaya dayalı icra takiplerinde, takip öncesi faiz işletmek için takip konusu faturanın borçluya tebliğ edilmiş olması ve borçlunun da tebliğden itibaren 8 gün içerisinde faturanın içeriğine itiraz etmemesi yeterli olduğunu, dolayısı ile davalınn dava konusu faturayı aldığı ve 8 günlük süre içerisinde itiraz etmediği dosya kapsamı ile sabit olup işbu red kararının kaldırılması gerekmekte olduğunu, Yerel mahkeme davalı birleşen davacının davasını tanık anlatımları doğrultusunda kabul ettiğini belirttiğini, tanık anlatımlarına dava sürecinde taraflarınca beyanda bulunulduğunu, davalının tanıklarından birisi şirket sahibinin oğlu ... olduğunu, konumu gereğince huzurda yeminsiz dinlendiğini, bir diğer tanık ise davalı şirketin çalışanı olduğunu, mahkemenin kararını davalı şirkete organik bağlı iki tanığın beyanlarına oturtması başlı başına kaldırma sebebi olduğunu, tanıkların 1600 KW olan trafo gücünü 960 KW ye düşürmek için görevlendirildiklerini beyan etmişlerse de dava konusu yerin önceki sahibi tarafında da 960 KW ile kullanıldığının sabit
@@ -45,6 +49,8 @@ olduğunu, birleşen davacılar ayrıca dava konusu yere gelen cezaların düş�
 A)Asıl davada davacının asıl davaya yönelik istinaf başvurusunun HMK'nın 352.maddesi uyarınca USULDEN REDDİNE, B)Birleşen davada davalının birleşen davaya yönelik istinaf başvurusunun KISMEN KABULÜ ile; Bakırköy 2. Asliye Ticaret Mahkemesi'nin 28/11/2019 tarih ve 2017/490 Esas 2019/1279 Karar sayılı kararının HMK'nın 353/1-b2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2021/1822 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709375400)
 
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takibine itiraz üzerine açılan itirazın iptali istemine ilişkindir.
 
@@ -59,6 +65,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalıların istinaf başvurusunun
 
 ## İstanbul BAM 3. HD 2021/1773 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668556500)
+
 Dava, adi ortaklık sözleşmesine dayalı alacak talebine ilişkindir.
 
 …
@@ -68,6 +76,8 @@ Asliye Ticaret Mahkemesi'nin 2015/914 Esas sayılı dosyasında yargılama sıra
 bu yönde bir kayıt bulunduğu tesbiti de yapılmadığı ,böylece mahkemece verilen kararda bu yönlerden maddi olay ve hukuki denetim yönlerinden kararda usul ve hukuka aykırılık bulunmadığı anlaşılmış,bu yöndeki istinaf sebepleri yerinde görülmemiş,aşağıdaki gibi karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 9. HD 2021/1485 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/684963800)
 
 Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -112,6 +122,8 @@ Ankara 5. Asliye Ticaret Mahkemesi'nin 20/12/2018 tarih ve.... Karar sayılı ka
 
 ## Ankara BAM 26. HD 2021/526 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643636800)
+
 Davacı vekili, 12.10.2014 tarihinde davalıların zorunlu mali sorumluluk sigortacısı ve sürücüsü olduğu plaka sayılı aracın davacıya ait plaka sayılı araca çarpması sonucunda maddi hasarlı trafik kazası meydana geldiğini, olayda davalının kusurlu olduğunu, davalının zararı karşılayacağını beyan etmesi ile davacının uzlaşmayı kabul ettiğini, ancak davalının 500,00- TL bırakarak olay yerini terk ettiğini ve herhangi bir ödemede bulunmadığını belirterek fazlaya ilişkin hakları saklı kalmak üzere 6.303,51 TL fatura bedeli ve 3.000,00 TL değer kaybının davalılardan tahsiline karar verilmesini talep etmiştir.
 
 Davalı ..., tam kusuru kabul etmediğini, kazaya sebebiyet veren karşı tarafın % 50 kusurlu olduğunu, hasar gören aracın sürücüsü ile anlaşarak tutanak düzenlemek istediğini, kendisinden 500,00 TL istendiğini, bu miktarı verdiğini, bir gün sonra sulh olma teklifinin davacı tarafından kabul edilmediğini, kaza tutanağının tek taraflı düzenlendiğini, kazaya neden olan aracın kasko sigortası olduğunu ve zorunlu trafik sigortasının mevcut olduğunu, hasar bedelinin sigorta şirketinden talep edilmesi gerektiğini savunmuştur.
@@ -138,6 +150,8 @@ Davacı vekilinin İstinaf başvurusunun Hukuk Muhakemeleri Kanunun 353/1.b.1 ma
 
 ## İstanbul BAM 14. HD 2020/886 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/593825400)
+
 Dava, davacının ipotekli olarak satın aldığı taşınmazlar üzerindeki ipoteklerin fekki istemine ilişkin olup, davaya konu ipotekli taşınmazların asıl borçlunun borcundan dolayı cebri icra yoluyla satılması sonucu davanın konusuz kaldığı konusunda ihtilaf yoktur.
 
 …
@@ -151,12 +165,16 @@ HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1. mad
 
 ## İstanbul BAM 8. HD 2019/4002 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/544671800)
+
 Asliye Ceza Mahkemesinin 2016/856 Esas sayılı dosyasındaki 16/01/2017 tarihli rapor ile kazanın meydana gelmesinde ... plâkalı araç sürücüsü ...ile ... plâkalı araç sürücüsü ...asli derecede kusurlu olduklarının tespit edildiği bu anlamda sigortalı araç sürücüsünün %100 kusurlu bulunduğu, sigortalı araç sürücüsünün %50 kusurlu olduğu kabûl edilerek karar verilmesinin hatalı olduğu hususlarına ilişkindir.Dava trafik kazası nedeniyle destekten yoksun kalma tazminatına ilişkin bulunmaktadır.İstinaf edenin sıfatına, istinafın kapsam ve nedenine, dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde bir usulsüzlük bulunmamasına, dairemizce verilen kaldırma kararından sonra İtiraz Hakem Heyetinin 05/03/2019 tarihli ara kararı ile davacı tarafa kusur durumuna ilişkin bilirkişi raporu düzenlenmesi için 400,00-TL bilirkişi ücretinin 2 gün içerisinde yatırılması, ücretin yatırıldığına dair belgenin e-posta ile koordinatör hakeme gönderilmesi, belge aslının Sigorta Tahkim Komisyonuna gönderilmesi, bilirkişi ücretinin verilen süre içerisinde yatırılmaması halinde mevcut delillerle karar verileceğinin ihtar edilmiş olmasına,
 davacı vekiline ara kararın 05/03/2019 tarihinde e-mail yoluyla bildirilmesine, davacı vekilince kendisine verilen 2 günlük süre içerisinde bilirkişi ücretinin yatırılmamasına, yine hakem heyeti ara kararına karşı 2 günlük süre geçtikten sonra 11/03/2019 tarihinde itiraz edilmiş olmasına göre davacı vekilinin kendisine verilen süre içerisinde ara karar gereğini yerine getirmediğinin sabit olmasına göre, hakem heyetince verilen karar usûl ve yasaya uygun olup davacı vekilinin istinaf talebinin HMK.353/1-b/1 maddesi gereğince esastan reddine karar verilmesi gerekmiştir.
 
 HÜKÜM: Gerekçe uyarınca;1-Sigorta Tahkim Komisyonu İtiraz Hakem Heyetinin 03/04/2019 tarih ve 2017/İ.835-KIT/2019-52 sayılı kararına yönelik olarak davacı vekili tarafından yapılan istinaf başvurusunun HMK.353/1-b/1 madde gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2019/3345 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/526971400)
 
 Taraflar birlikte aynı delilin ikamesini talep etmişlerse, gereken gideri yarı yarıya avans olarak öderler.”, ikinci fıkrasında ise " Taraflardan birisi avans yükümlülüğünü yerine getirmezse, diğer taraf bu avansı yatırabilir. Aksi hâlde talep olunan delilin ikamesinden vazgeçilmiş sayılır. " düzenlemesi getirilmiştir.Ancak 324/2.fıkrasındaki sonucun doğması için delil avansının yatırılması için kesin süre verilmesi halinde taraflara yüklenen borçların açıkça ve ayrıntılı olarak tereddüte mahal bırakmayacak şekilde gösterilmesi gerekir. Bunun için delil ikamesi için yapılacak ihtaratta; verilen makul sürenin kesin olduğunun belirtilmesi, toplanacak delil için gereken masrafların kalem kalem miktarı da belirtilmek suretiyle gösterilmesi ve ayrıca masrafın yatırılmaması halinde o delile dayanmaktan vazgeçilmiş sayılacağının ve dosyadaki diğer delillere göre karar verileceğinin açıklanarak ihtar edilmesi gerekir. Aksi halde kesin süre verilmesinin sonuçları uygulanamaz.Eldeki davada;
 Mahkemece 06/06/2018 tarihli duruşmada verilen ara kararında, bilirkişiler için davetiye gideri ile bilirkişi raporunun taraflara tebliğ gideri gösterilmediği gibi davacı tarafa kesin süre verildiği de ara kararına yazılmamıştır. Bu durumda Mahkemece verilen süre içeren ara karar, yukarıda açıklanan niteliklere ve şartlara haiz olmadığından, davacı tarafa kesin süre verildiğinden ve sonuçlarının uygulanması gerektiğinden bahsedilemez. Aynı zamanda HMK'da tayin edilen süreler ile HMK' nın da düzenlenen gider avansının dava açılırken, yatırılmasının gerekliliği, yargılamanın hızlı bir şekilde çabuk bitirilmesini temin amacıyla getirilmiştir. Somut olayda davacının gider avansını 2 haftalık süre geçtikten sonra fakat duruşmadan önce 05/07/2018 tarihinde yatırdığı, dosyanın bilirkişiye tevdi edilerek raporun düzenlendiği dosya kapsamından anlaşılmakta olup, gerek usul ekonomisi açısından ve gerekse mahkemece verilen süre kesin süre şartlarına haiz olmadığından, bilirkişi incelemesi için gereken gider avansınında yatırıldığı gözeterek işin esasına girilerek sonucuna uygun bir karar verilmesi gerekirken davanın kesin süreye uyulmadığından reddine karar verilmesi doğru olmamıştır.
@@ -166,6 +184,8 @@ Mahkemece 06/06/2018 tarihli duruşmada verilen ara kararında, bilirkişiler i�
 Davacı vekilinin istinaf başvurusunun KABULÜNE, HMK'nın 353/1-a-6 maddesi gereğince istinafa konu yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2018/1149 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/448591400)
 
 Davacı vekili, taraflar arasında alım satım ilişkisi bulunduğunu, faturalardan kaynaklı cari hesap alacağın tahsili için davalı aleyhine başlatılan icra takibinin itiraz sonucu durduğunu ileri sürerek itirazın iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 

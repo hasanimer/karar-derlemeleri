@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2007/1206 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838359300)
+
 Davacı, murisi ..., 1.5.1998 tarihli peşin ödemeli konut tahsis sözleşmesi ile, ... ... ilçesi 3 parselde kayıtlı 8 no’lu daireyi kendisi adına vekaleten, aynı taşınmazın 12 no’lu dairesini de kendisi adına asaleten davalı şirketten satın aldığını, ...12.10.2001 tarihinde vefatı ile tek mirasçısının kendisinin kaldığını, satış bedeli olarak her iki taşınmaz için toplam 74.000 Dolar satış bedeli ile 635.000.000 TL komisyon ödendiğini, ancak bugüne kadar taşınmazlar fiilen teslim edilmediği gibi, tapuda tescil işlemlerinin de yapılmadığını ileri sürerek, söz konusu taşınmazların adına tesciline, tescilin mümkün olmaması halinde ise 74.000 Dolar ile 635.000.000 TL’nin ödeme tarihlerinden itibaren en yüksek ticari faizi ile birlikte davalıdan tahsiline karar verilmesini istemiş, 8.7.2005 tarihli dilekçe ile de, tapunun adına tescili isteminden vazgeçtiğini bildirerek, ödenen bedelin faizi ile birlikte tahsiline karar verilmesini istemiştir.
 
 Davalı, ... A.Ş. tarafından uygulanan haciz işlemleri ve ihtiyati tedbir uygulamaları nedeniyle satılan dairelerin tapularının verilemediğini, görüşmeler sonuçlandığında tapu tescil işlemlerinin yapılacağını savunarak, davanın reddini dilemiştir.
@@ -35,6 +37,8 @@ Davacı da davada 74.000 Doların iadesini talep etmek suretiyle bu şekilde ist
 SONUÇ : Yukarda açıklanan nedenlerle temyiz edilen hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2006/993 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16485300)
 
 Davacı, davalılarla aralarında düzenlenen gayrimenkul satış vaadi sözleşmesine dayanarak açtığı tescil davasında, 389. parselle ilgili davasının,,bu., parsel açısından sözleşmenin geçersiz olduğundan bahisle mahkemece red edildiğini, bu parselle ilgili ödediği para nedeniyle davalıların sebepsiz zenginleştiğini bildirip, akdin ifasının imkansız olduğunun anlaşıldığı tarihteki, ödediği bedelin ulaştığı değerin tesbitiyle, şimdilik 10.000.000.00 TL tazmi- natın tahsilini istemiştir.
 
@@ -53,6 +57,8 @@ Sonuç: Birinci bent gereği sair temyiz itirazlarının reddine, ikinci bent ge
 
 ## İstanbul BAM 53. HD 2025/434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146720800)
+
 ATM 2022/1046 E. sayılı dosyasının ''davanın uzamasında davalıya kusur atfedilemeyeceğinden'' reddine karar verilmesiyle davalının tam olarak ödüllendirildiğini, bam kaldırma kararı uyarınca tasfiye prosedüründen ayrılarak dava tarihindeki piyasa rayiçlerine göre müvekkilinin zararının hesaplandığın, bu zarara işleyen faiz ile müvekkilinin eline geçecek olan tutarın hiç bir şekilde müvekkilinin zararını tazmin etmeyeceğini, verilen bu kararla davalının 2013 yılında 100.000 Euro ödemesi gereken kazan için bugün 10.000 Euro bile ödemeden kurtulacağını, konunun yargılamanın uzun sürmesi değil ödeme yükümlüsünün sebepsiz zenginleşmesi olduğunu, mahkemenin aksi kanaatinin hatalı olduğunu, sözleşmeyi haksız ve hukuka aykırı bir şekilde feshettiği tespit edilmiş olan davalının kusurunun dikkate alınması gerektiğini, müvekkilinin bu ürünleri euro ödeyerek ithal ettiğini ve ülkemizin enflasyonist bir ekonomiye sahip olduğunu bilen davalının borcunu kötü niyetle 12 yıldır ödemediğini, her şeye itiraz eden, her bilirkişi raporuna itiraz eden, davanın 12 yıl sürmesine ve halen daha sürmesine sebep olan davalının kusurlu olduğunu, birleşen Bakırköy 2. Asliye Ticaret Mahkemesi'nin 2022/1046 E.
 Sayılı davalarındaki denkleştirici adalet ilkesi uyarınca paranın güncel alım gücüne uyarlanmasına ilişkin taleplerinin bir dayanağının da TBK 480/2. Maddesi olduğunu ve müvekkilinin bu kapsamda alacağının uyarlanmasını talep edebileceğini, Prof.
 
@@ -61,6 +67,8 @@ Sayılı davalarındaki denkleştirici adalet ilkesi uyarınca paranın güncel 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Taraf vekillerinin istinaf başvurularının asıl ve birleşen davalar bakımından KABULÜNE, 2-BAKIRKÖY 6. ASLİYE TİCARET MAHKEMESİ'nin 24/10/2024 tarih, 2021/884 Esas, 2024/963 Karar sayılı kararının asıl ve birleşen davalar bakımından KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2024/208 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008150300)
 
 Dava, kooperatif üyeliğinden kaynaklı üyeliğe isabet eden dairenin tapu iptal tescili, olmadığı takdirde muadil dairenin tescili, o da olmazsa dairenin rayiç bedeline yönelik alacak ve kira kaybından doğan tazminat istemine ilişkindir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2023/4141 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/926398600)
+
 Davacı vekili; davacının Yapı ve Kredi Bankası'nda çalıştığı dönemde malullük, yaşlılık ve ölüm sigortası prim kesintisinin yüksek orandan yapıldığından fazladan yapılan kesintilerin öncelikle yaşlılık aylığına intibakının yapılmasını, intibak sonucu eksik ödemeden kaynaklanan emekli maaşı farklarının geçmişe dönük faiziyle birlikte ödenmesini, intibakın mümkün olmaması halinde fazladan yapılan kesintilerin faiziyle birlikte ödenmesini, ayrıca bayram İkramiyesi hakkının olduğuna karar verilerek, ödenmeyen bayram ikramiyesi alacaklarının faiziyle ödenmesini talep etmiştir.
 
 …
@@ -40,6 +42,8 @@ Ne var ki bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmedi
 İlk Derece Mahkemesi kararının (5) nolu bendindeki "10.109,52" ibaresinin silinerek yerine "5.054,76 " ibaresinin yazılması suretiyle kararın DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 10. HD 2023/4140 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/926397300)
 
 Davacı vekili; davacının Yapı ve Kredi Bankası'nda çalıştığı dönemde malullük, yaşlılık ve ölüm sigortası prim kesintisinin yüksek orandan yapıldığından fazladan yapılan kesintilerin öncelikle yaşlılık aylığına intibakının yapılmasını, intibak sonucu eksik ödemeden kaynaklanan emekli maaşı farklarının geçmişe dönük faiziyle birlikte ödenmesini, intibakın mümkün olmaması halinde fazladan yapılan kesintilerin faiziyle birlikte ödenmesini, ayrıca bayram İkramiyesi hakkının olduğuna karar verilerek, ödenmeyen bayram ikramiyesi alacaklarının faiziyle ödenmesini talep etmiştir.
 
@@ -60,6 +64,8 @@ Ne var ki bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmedi
 
 ## Yargıtay 10. HD 2023/4139 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/926396000)
+
 Davacı vekili; davacının Yapı ve Kredi Bankası'nda çalıştığı dönemde malullük, yaşlılık ve ölüm sigortası prim kesintisinin yüksek orandan yapıldığından fazladan yapılan kesintilerin öncelikle yaşlılık aylığına intibakının yapılmasını, intibak sonucu eksik ödemeden kaynaklanan emekli maaşı farklarının geçmişe dönük faiziyle birlikte ödenmesini, intibakın mümkün olmaması halinde fazladan yapılan kesintilerin faiziyle birlikte ödenmesini, ayrıca bayram İkramiyesi hakkının olduğuna karar verilerek, ödenmeyen bayram ikramiyesi alacaklarının faiziyle ödenmesini talep etmiştir.
 
 …
@@ -78,6 +84,8 @@ Ne var ki bu hatanın giderilmesi yeniden yargılama yapılmasını gerektirmedi
 İlk Derece Mahkemesi kararının (5) nolu bendindeki "20,00" ibaresinin silinerek yerine "2.040,00" ibaresinin yazılması suretiyle kararın DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 3. HD 2023/3045 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017718400)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -98,6 +106,8 @@ Yargıtay (Kapatılan) 13. Hukuk Dairesinin 16.12.2019 tarihli ve 2016/21306 E. 
 Davacının yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan Mahkeme kararının ONANMASINA …
 
 ## Yargıtay 3. HD 2023/2281 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979003700)
 
 Davacılar; davalılardan ... ile ... vekili olarak davalılardan ..., ... ve ... aleyhine muvazaa nedeniyle tapu iptali ve tescil davası açtıklarını, vekil edenlerle 13.01.2012 tarihli vekalet sözleşmesi imzalandığını, taşınmazların toplam değerinin % 25'i üzerinden vekalet ücreti ödenmesinin kararlaştırıldığını, ... 5. Asliye Hukuk Mahkemesinin 2012/22 esas sayılı dosyasında, vekil eden ... ve ...' ın davadan feragat etmelerine rağmen vekalet ücreti ve dava masraflarını ödemediklerini ileri sürerek fazlaya ilişkin talep ve dava hakları saklı kalmak kaydı ile ...
 
@@ -120,6 +130,8 @@ Davalılar; verilen kararın, usuli mütesap hak teşkil eden bozma ilamına ayk
 Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Muhakemeleri Kanunu'nun 439 uncu maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/2017 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963477600)
 
 Davacı; davalı ...'ın 5 yıl boyunca boşanma davası ve boşanma sebebiyle malların tasfiyesi davasında avukatlığını yaptığını, boşanma davasında davalı lehine toplamda 100.000,00 TL maddi ve manevi tazminata hükmedildiğini, yaklaşık 3.000.000,00 TL olan malların tasfiyesi davasının son celsesinde haberi olmaksızın davalı ...'ın eski eşi ile sulh olduğunu, 28.04.2014 tarihinde eski eşi ile bir sulh sözleşmesi imzaladığını, dava süresince 23 duruşma ve 2 keşif için Ankara'dan Kayseri'ye gittiğini, davalı ... ile 2009 yılında imzaladıkları avukatlık ücret sözleşmesine göre davalının elde edeceği tazminatın % 25’ini vekalet ücreti olarak ödeyeceğinin kararlaştırıldığını, gizli yapılan sulh sözleşmesinden sonra davanın bitmesi sebebiyle davalı ...’a ihtar çekerek vekalet ücretinin ödenmesini talep etmesine rağmen davalının vekalet ücretini ödemediği gibi kendisini azlettiğini, gerek boşanma davasının gerekse sulh olunan malların tasfiyesi davasının akdi vekalet ücreti olan % 25'lik kısmı olan 314.956,25 TL'nin tahsili amacıyla davalı ... ile eski eşi hakkında icra takibi başlattığını, her iki davalının da akdi vekalet ücretinden müteselsilen sorumlu olduklarını, ancak davalıların takibe
 haksız yere itiraz ettiklerini ileri sürerek, itirazın iptali ile takibin devamını, % 20'den az olmamak üzere icra inkar tazminatının davalılardan tahsilini, 314.956,25 TL akdi vekalet ücreti alacağının takip tarihinden itibaren işleyecek faizi ile birlikte davalılardan tahsilini istemiştir.
@@ -144,6 +156,8 @@ Ankara Bölge Adliye Mahkemesi 4. Hukuk Dairesince verilen 29.06.2022 tarihli ve
 
 ## Yargıtay 3. HD 2023/1980 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968092900)
+
 Davacı; maliki olduğu taşınmazlar yönünden İSKİ Genel Müdürlüğü'nün aldığı kamulaştırma kararı kapsamında Gaziosmanpaşa 2.
 
 …
@@ -151,6 +165,8 @@ Davacı; maliki olduğu taşınmazlar yönünden İSKİ Genel Müdürlüğü'nü
 Davalı; dava konusu paranın veya şeyin %25'ini aşmayacak şekilde vekalet sözleşmesi yapılmasının mümkün olduğunu, sözleşme bulunmayan ya da geçersiz sayılan hallerde ise 1136 sayılı Avukatlık Kanunu'nun 164/4 maddesi uyarınca % 10'u ile % 20'si arasında avukatlık ücreti belirlenmesinin gerektiğini savunarak, davanın reddini dilemiştir.
 
 ## Yargıtay 3. HD 2023/700 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980460200)
 
 Davacılar dava dilekçesinde özetle; davalı şirkete ait ... ili, ...ı ilçesi, ... Mahallesi, 2404 ada, 11 parsel ve 2405 ada, 20 parselde kayıtlı taşınmazlarla ilgili hukuki ihtilafın çözülmesi için davalı tarafından vekil tayin edildiklerini, söz konusu taşınmazla ilgili ... 9.
 
@@ -171,6 +187,8 @@ itirazları ile azil tarihi itibariyle davalı şirket adına davacı avukatlar�
 Temyiz olunan Bölge Adliye Mahkemesi kararının davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/616 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980268200)
 
 Davacı, T.C. Ziraat Bankası ... Şubesi'nde sözleşmeli avukat olarak görev yaptığını, T.C.
 

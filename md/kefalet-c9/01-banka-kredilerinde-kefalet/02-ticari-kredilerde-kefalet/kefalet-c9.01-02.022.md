@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2024/310 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010716100)
+
 Dava konusu takip kefalete ilişkin olmayıp, rehinin paraya çevrilmesine ilişkindir.
 
 …
@@ -34,6 +36,8 @@ Dosyadaki belgelerden, rehin sözleşmesinin kefilin bankaya olan asaleten ve ke
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 43. HD 2024/307 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047457300)
 
 Bilirkişi raporunda davalı şirketin, davacı banka İle 05/10/2016 tarihinde imzalamış olduğu Üye İşyeri Sözleşmesi'nden sonra, İlk işlem tarihi 03/11/2016 gece yarısına doğru Saat 23.02 de olmak üzere, davacı banrka tarafından tahsis edilmiş olan sanal POS üzerinden, işyerinde kredi kart kabul etmeye başladığı ve işlem bedellerinin davalı şirketin davacı bankanın Beyoğlu Şubesi nezdindeki no.lu döviz tevdiat hesabına Euro döviz cinsinden alacak kaydedilerek davalı şirkete ödendiği, ilki 18/04/2016 tarihi olmak üzere, davacının işyerinde ( Sanal POS 'unda ) gerçekleşen ve kredi kartı ile yapılmış olan mesafeli işlemlerle ilgili olarak, kart sahiplerinin itirazları üzerine, kart sahibi bankalar tarafından chargebacklerin) gelmeye başladığı, 95 adette toplam Euro 204.108,03 tutarındaki işlemlerin davacı bankaya chargeback olarak geri gelmiş olduğu, davalı şirkete ait mevduat hesabının müsait olmaması ( bakiyesinin yetersiz olması ) nedeniyle, davalı şirkete ait işyerinde, sanal POS üzerinden yapılmış olan kredi kartı ile mesafeli işlemlerden kaynaklanan 204.108,03 Euronun davalı şirketten tahsil edilememiş olduğu ve davacı bankada 204.108,03 Euro tutarında maddi zarar meydana gelmiş
 olduğu belirtilmiştir. 5464 sayılı Banka Kartları ve Kredi Kartları Kanununun 32. maddesine göre,kart numarası bildirilmek sureti ile üye işyerinden telefon, elektronik ortam, sipariş formu veya diğer iletişim araçları yoluyla yapılan işlemlerden doğacak anlaşmazlıklarda ispat yükü üye işyerine aittir. Somut olayda taraflar arasında Üye İşyeri Sözleşmesi ve Genel Kredi Sözleşmesi tanzim edildiği, davalı üye iş yerine pos cihazı bağlandığı, pos cihazından itirazlı işlemlerin mail-order yöntemiyle gerçekleştirildiği, tele order/mail order yöntemiyle yapılan satışlardan doğan ihtilaflarda işlemler kartsız ve şifresiz yapıldığı için üye iş yerinin doğrudan sorumlu olduğu, davalı üye işyerinin 5464 sayılı Kanunun 32 maddesine göre ispat yükümlülüğünü yerine getiremediği,banka tarafından yapılan harcama belgeleri davalı üye işyerinden istenildiği halde davalı tarafından ibraz edilmediği anlaşılmaktadır.
@@ -48,6 +52,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; Davacı banka vekilini
 
 ## İstanbul BAM 12. HD 2024/282 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999148800)
+
 …
 
 :Dava; davacı bankanın Malta şubesinden davalı asıl borçlular ve müteselsil kefillerine kullandırılan kredi sözleşmelerinden doğan damga vergisi nedeniyle vergi dairesince davacı banka aleyhine tahakkuk ettirilen vergi ve cezalarına ilişkin alacağın davalılardan tahsiline ilişkin açılan icra takibine vaki itirazın iptaline ilişkindir. Davalı tarafın kullandığı krediler nedeniyle 01/12/2005 tarihinde Haziran 2000 dönemine ilişkin 2 adet vergi (damga vergisi) ceza ihbarnamesi davacıya 08/02/2006 tarihinde tebliğ edildiği,uzlaşma girişimlerinin vergi dairesince kabul edilmemesi üzerine davacı banka İstanbul 2. Vergi Mahkemesinin 2006/424 Esas sayılı dosyasında Vergi Dairesi aleyhine dava açarak tahakkuk ettirilen vergi ve cezanın iptalini istediğini, daha sonra haciz tehdidi altında 15/01/2007 tarihinde vergi ve cezalarını ödediği anlaşılmaktadır. Davacının Hazineye yaptığı ödeme ile birlikte rücu alacağı muaccel olup zamanaşımı süresi de işlemeye başlamıştır. Vergi cezasını ödedikten sonra İstanbul ...
@@ -57,6 +63,8 @@ Davacı vekilinin istinaf nedenleri yerinde olduğu, davalı asıl borçlunun if
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne; İstanbul 2. Tüketici Mahkemesi'nin 28/10/2022 Tarih 2008/61 Esas - 2022/680 Karar sayılı kararının HMK 353(1)a-6 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine" Dosya üzerinde yapılan inceleme sonunda HMK 353(1)-a maddesi uyarınca kesin olmak üzere oy birliği ile karar verildi. 21/02/2024 …
 
 ## İstanbul BAM 45. HD 2024/234 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016805700)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''...Düzenlenen bilirkişi raporu ile ; Davacı ... Bankası A.Ş. tarafından, dava dışı ...
 
@@ -74,6 +82,8 @@ HÜKÜM: Gerekçesi yukarıda izah edildiği üzere; 1-Taraf vekillerinin istina
 
 ## Ankara BAM 21. HD 2024/231 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002657800)
+
 Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, dava dışı .... Şti. ile davacı banka arasında imzalanan ve davalıların kefil olduğu Genel Kredi Sözleşmesi uyarınca kredi ödemlerinin aksamasından bahisle davacı tarafından Ankara 7.
 
 …
@@ -85,6 +95,8 @@ Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2024/226 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012687100)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Yapılan yargılama sonucu dosya Mahkememizce kül olarak değerlendirildiğinde; dava hukuki niteliği itibariyle İİK 72 maddesinde düzenlenen menfi tespit davası olup, temlik eden ... AŞ tarafından davacı aleyhine Büyükçekmece ...
 
@@ -111,6 +123,8 @@ Davacının istinaf başvuru talebinin ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2024/144 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994657800)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili aleyhine İzmir 28. İcra Müdürlüğü'nün 2018/14832 E. sayılı dosyası ile ilamsız icra takibine geçildiğini, ödeme emri ekinde yahut icra dosyasının içerisinde takibe dayanak evrakların yer almaması ve müvekkilinin takibin dayanağını bilmemesi sebebi ile takibe süresi içerisinde itiraz edemediğini ve takibin kesinleştiğini, müvekkilinin daha sonrasında hiçbir şekilde borcu olmadığını bildiği davalı taraftan, borçlu şirkete ait Genel Kredi Sözleşmesi suretlerini istediği ve söz konusu takibin genel kredi sözleşmesinden kaynaklandığı sonucuna vardığını, müvekkilinin sözleşmelerden yalnızca 02.03.2016 tarihli sözleşme altında borçlu lehine kefaleti bulunduğunu, diğer üç sözleşmede kefaleti ve imzasının bulunmadığını, ayrıca, 02.03.2016 tarihli kefalet sözleşmesinin TBK md.
 
 …
@@ -135,6 +149,8 @@ Davacı vekilinin İzmir 7. Asliye Ticaret Mahkemes'nin 2019/574 Esas - 2021/112
 
 ## İstanbul BAM 13. HD 2024/141 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989641700)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 24/11/2023 tarih ve 2023/1322 D.İş - 2023/1315 Karar sayılı kararı ile: "Mahkememizin 16/11/2023 tarih ve 2023/1322 D. İş Esas, 2023/1315 D.
 
 …
@@ -150,6 +166,8 @@ GKS'de yer alan diğer imzacıların kredi kullananın borçlarından aynen onun
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-İhtiyati hacze itiraz edenlerin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2024/2 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992876500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili banka ile ... arasında Genel Nakdi ve Gayrinakdi Kredi Sözleşmesi, Bankacılık Hizmet Sözleşmesi ve Vadematik Üyelik Sözleşmesi imzalandığını, davalılardan ...'ün 500.000 TL ...'ün 885.800 TL limitle söz konusu sözleşmelere kefil olduklarını, ayrıca her iki davalının Vadematik Üyelik Sözleşmesi'ne 55.000 TL limitle kefaletlerinin bulunduğunu, asıl borçlu tarafından sözleşme hükümlerinin yerine getirilmemesi nedeniyle kredinin kat edilerek ihtarnameler keşide edildiğini, ihtarnamelere rağmen ödeme yapılamaması üzerine asıl borçlu ... ve dava dışı ipotekli taşınmaz maliki ... hakkında Ankara 28 İcra Müdürlüğü'nün 2013/16504 E sayılı dosyası ile ipoteğin paraya çevrilmesi yolu ile takip başlatıldığını, tahsilde tekerrür olmamak kaydıyla davalı asıl borçlu ve davalı kefiller hakkında Ankara 28 İcra Müdürlüğü'nün 2013/16505 E sayılı dosyası üzerinden ayrıca başlatılan ilamsız icra takibine davalılarca haksız itiraz edildiğini ileri sürerek davalıların icra takibinde borca ve icra dairesinin yetkisine yapmış oldukları itirazların iptali ile icra takibinin devamına, %20 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -169,5 +187,7 @@ olarak asıl alacağa takip tarihinden itibaren işletilecek %54 temerrüt faizi
 Somut olayda, eldeki itirazın iptali davasına konu ilamsız icra takibine esas nakdi ve gayri nakdi kredi alacağı, aleyhine icra takibine girişilen kredi asıl borçlusu ... ve davalı müteselsil kefil ... tarafından ipotekle teminat altına alındığı halde anılan davalılar hakkında ipoteğin paraya çevrilmesi yoluna başvurulmaksızın eldeki dava konusu ilamsız icra takibine girişilerek itiraz üzerine açılan itirazın iptali davasında ilk derece mahkemesince adı geçen davalılar hakkında davanın reddine karar verilmiş …
 
 ## Ankara BAM 3. HD 2023/2443 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/942202000)
 
 Yerel mahkemece 05/07/2023 tarihli kararla, "Davalı gerçek kişinin dava dışı ....Şti. İle banka arasında düzenlenen genel kredi sözleşmesinde müteselsil kefil olarak yer aldığı, kefaletinin yasal koşulları taşıdığı anlaşılmaktadır. Davalı 31/08/2015 tarihinde bankaya ihtarname göndererek şirketteki ortaklığının sona erdiğini belirtmiş, dava konusu kredi kart bu tarihten sonra 16/05/2017 tarihinde dava dışı şirkete teslim edildiği anlaşılmaktadır. Her ne kadar şirket ortaklığından ayrılmak imzalanan genel kredi sözleşmesi kapsamında kullandırılan krediler yönünden kefilin sorumluluğunu sona erdirmeyecek ve bu tarihten sonra dahi kullandırılan krediler yönünden asıl borçlu ile birlikte sorumlu olacak ise de, dava konusu kredi kartı kullanmak suretiyle kredi kullnaılması sözleşmenin 5. maddesinde sayılan kullandırılacak krediler arasında yer almadığı gibi davalının imzasını taşıyan ayrı bir kredi kartı üyelik sözleşmesi de yapılmamıştır. Bu nedenle kredi kartı borcunun davalı kefil yönünden sorumluluk doğuracağı kabul edilemez. Kefaletin geçerli olabilmesi için kapsamının ve miktarının belirlenebilir olması gerekir.

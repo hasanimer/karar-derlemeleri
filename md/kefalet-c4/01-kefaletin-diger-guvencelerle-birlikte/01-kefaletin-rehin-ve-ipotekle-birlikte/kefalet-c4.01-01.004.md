@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2022/1288 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805717900)
+
 Dava, ipoteğin paraya çevrilmesi yolu ile başlatılan icra takibi ve ipotek bedeli kadar borçlu olmadığının tespiti, takibin iptali ve ipoteğin fekki istemine ilişkindir.
 
 …
@@ -41,6 +43,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6
 
 ## İzmir BAM 20. HD 2022/1077 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785964300)
+
 İlk derece Mahkemesince 13/10/2021 tarihli karar ile, alacaklı tarafça alacağın % 15'i oranında 150.000,00 TL nakit veya geçerli banka teminatı alınarak mahkeme veznesine yatırılması halinde, borçlunun 1.000.000,00 TL borç ve masrafa yeter miktarda taşınır ve taşınmaz malları ile üçüncü kişilerdeki hak ve alacakları üzerine İİK'nın 257 ve devam eden maddeleri gereğince ihtiyati haciz konulmasına karar verilmiştir.
 
 …
@@ -56,6 +60,8 @@ Kredi sözleşmesinin müteselsil kefillerinin kendi kefaletlerinin teminatı ol
 İhtiyati haciz isteyen banka vekilinin istinaf itirazlarının KABULÜ ile, İzmir 4. Asliye Ticaret Mahkemesi'nin 19/11/2021 tarihli 2021/352 D. İş Esas ve 2021/352 D.İş Karar sayılı ek kararının HMK 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2022/588 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759901400)
 
 585\. maddede adi kefalet düzenlenmiş, adi kefalette alacaklının borçluya başvurmadıkça kefili takip edemeyeceği ancak, istinai haller arasında, borçlu aleyhine yapılan takibin sonucunda kesin haciz belgesi alınması, borçlu aleyhine Türkiye’de takibin imkansız hale gelmesi veya önemli ölçüde güçleşmesi, borçlunun iflasına karar verilmesi ve borçluya konkordato mehli verilmiş olması sayılmıştır. Aynı yasanın 586.maddesinde ise iş bu yargılamada değerlendirilmesi gereken müteselsilen kefalete yer verilmiştir. TBK 586/1. fıkrada “ Kefil, müteselsil kefil sıfatıyla veya bu anlama gelen herhangi bir yükümlülük altına girmeyi kabul etmişse alacaklı, borçluyu takip etmeden veya taşınmaz rehnini paraya çevirmeden kefili takip edebilir.
 Ancak, bunun için borçlunun, ifada gecikmesi ve ihtarın sonuçsuz kalması veya açıkça ödeme güçlüğü içinde olması gerekir “, 2.fıkrada, alacağın teslime bağlı taşınır rehni veya alacak rehni ile güvence altına alınmışsa, rehnin paraya çevrilmesinden önce kefile başvurulamayacağı, ancak alacağın rehnin paraya çevrilmesi yoluyla karşılanamayacağının önceden hakim tarafından belirlenmesi veya borçlunun İflas etmesi ya da konkordato mehli verilmesi halinde rehnin paraya çevrilmesinden önce de kefile başvurulabileceği belirtilmiştir. 590. maddede ise, kefilin takibi başlığı ile borçlunun iflası sebebiyle asıl borç daha önce muaccel olsa bile belirlenen vadeden önce kefile karşı takibat yapılamayacağı, 2. fıkrada, bütün kefalet türlerinde kefilin aynı güvence karşılığında hakimden mevcut rehinler paraya çevrilinceye veya borçlu aleyhine yapılan takip sonucunda kesin aciz belgesi alınıncaya veya konkordato kararına kadar kendisine karşı yöneltilen takibin durdurulmasına karar verilmesini isteyebileceği belirtilmiştir.
@@ -92,6 +98,8 @@ Tüm dosya kapsamından; dosya içinde davalı alacaklı banka tarafından asıl
 
 ## İstanbul BAM 43. HD 2021/127 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634102900)
+
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince yapılan yargılama ve alınan bilirkişi raporu sonucunda, davacının kefil olduğu Genel Kredi Sözleşmesi'nin 09/08/2016 tarihinden önceki borçları kapsamadığı ancak davacının İstanbul ... İcra Müdürlüğü'nün 06/02/2018 tarih ve ...
 
 …
@@ -109,6 +117,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusu
 
 ## İstanbul BAM 17. HD 2020/2043 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/607787400)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; davacı gerçek kişilerin konkordato projelerinin kendine özgü tedbir ve hedef içermeyip, borçlu şirketlerin konkortado projesine bağlı olduğu, gerekçesiyle davacılar hakkındaki geçici mühletin kaldırılarak konkordato taleplerinin reddine karar verilmiştir.
 
 …
@@ -120,6 +130,8 @@ AŞ'nin projesinin gerçekleşmesine bağlı olduğu, Emay İnşaat AŞ'nin konk
 148)Somut olayda, davacıların borçlu şirketten bağımsız bir konkordato projesinin bulunmadığı, projenin kendine özgü hiçbir konkordato tedbiri ve hedefi içermediği, tamamen borçlu şirketin ön projesi üzerine temellendirildiği, alacaklılara sunulan bir proje bulunmadığı görülmektedir. Sırf alacaklıların icra takibine maruz kalmamak için konkordato talep edilmesi de müessesenin amacına uygun düşmeyecektir. Buna göre ilk derece mahkemesince davacılar hakkındaki geçici mühletin kaldırılarak konkordato talebinin reddine dair verilen karar sonuç olarak doğru görülmüştür.Açıklanan nedenlerle geçici mühlet kararının kaldırılarak, konkordato talebinin reddine dair verilen karar yerinde olduğundan davacılar vekilinin istinaf başvurusunun HMK'nun 353/1b.1 maddesi gereğince esastan reddine karar verilmesine dair aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 17. HD 2020/413 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571611000)
 
 Konkordato bir borçlunun teklifinin alacaklıların nitelikli çoğunluğu tarafından kabul edilmesi ve mahkemenin tasdiki ile oluşan, borçluya borçlarını daha elverişli koşullarda ödemesini sağlayan hukuki imkandır. Yukarıda ifade edildiği üzere, konkordatoyu tacir olsun olmasın her borçlu talep edebilir (İİK m.285). Alacaklı da talep edebilir. Konkordato teklif eden gerçek veya tüzel kişinin borca batık olma zorunluluğu bulunmamaktadır. Konkordato teklif eden gerçek veya tüzel kişinin, borçlarını, vadesi geldiği halde ödeyemiyorsa, vadesinde ödeyememe tehlikesi varsa, borçlarını ödeyebilmesi veya muhtemel bir iflastan kurtulmak için konkordato talep edebilir. Konkordato talep eden borçlunun mutlaka borca batık olması yönünde bir düzenleme bulunmamaktadır. Somut olayda olduğu gibi, konkordato teklif eden gerçek kişilerin borçlarının kaynağı ne olursa olsun konkordato teklif edebilir. Gerçek kişinin borcu ister kefaletten, isterse üçüncü şahsın fiilini taahhütten kaynaklansın, isterse 6183 sayılı kanuna göre kefaletten kaynaklansın, konkordato teklif edebilir.
 Konkordato talep eden gerçek veya tüzel kişinin sadece kefaletten borcu olması da konkordato talep etmesine engel bir durum değildir. Konkordato talep eden borçlunun dilekçesine konkordato ön projesini eklemesi gerekmektedir. Konkordato talebinin esasını konkordato ön projesi oluşturur. Borçlu ön projesini geçici mühlet ve kesin mühlet zarfında değiştirebilir ve böylece alacaklılar toplantısına başlangıçtaki ön projeden farklı bir konkordato projesi sunabilir. 6098 sayılı TBK ‘nun 586 hükmü “ Kefil, müteselsil kefil veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girmeyi kabul etmişse alacaklı, borçluyu takip etmeden veya taşınmaz rehnini paraya çevirmeden kefili takip edebilir. Ancak, bunun için borçlunun, ifade gecikmesi ve ihtarın sonuçsuz kalması veya açıkça ödeme güçsüzlüğü içinde olması gerekir....”, kefilin takibini düzenleyen TBK 590.hükmü “ Borçlunun iflası sebebiyle asıl borç daha önce muaccel olsa bile, belirlenen vadeden önce kefile karşı takibat yapılamaz.

@@ -29,6 +29,8 @@ Başvurucunun masumiyet karinesinin ihlal edildiğini ileri sürdüğü görülm
 
 ## Danıştay 13. D. 2021/4959 E., 2022/3780 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931015400)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesi'nce verilen …
 
 …
@@ -61,6 +63,8 @@ Davacı vekilinin Bölge Adliye Mahkemesince yapılan değerlendirmeye yönelik 
 
 ## Yargıtay 9. HD 2025/8918 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191576800)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 2005-2019 yılları arasında davalı Şirketin yurt dışı şantiyelerinde ince işler formeni olarak her gün 08.00-19.00 saatleri arasında çalıştığını, haftada 4 gün 22.00'ye kadar çalışmasının uzadığını, hafta tatili olan pazar günlerinde ise bir pazar istirahat edip bir pazar çalışmaya devam ettiğini, resmî bayramlarda çalıştığını, Ramazan ve Kurban bayramlarının yalnızca birinci günü istirahat ettiğini, davacının aylık sabit (fix) ücretinin net 2.500,00 Amerikan doları (USD) olduğunu, ödemelerin banka hesabına yatırıldığını, fazla çalışma, hafta sonu ve bayram çalışması yapmış olmasına rağmen ücretin her ay sabit ödendiğini, fazla çalışmaların ücrete eklenmediğini, müvekkilinin konaklama, ısınma, elektrik ve temizlik hizmetlerinin işverenlikçe sağlandığını, işverenliğin her gün üç öğün yemek verdiğini, iş sözleşmesinin haksız feshedildiğini ileri sürerek kıdem ve ihbar tazminatları ile yıllık ücretli izin, fazla çalışma, hafta tatili ile ulusal bayram ve genel tatil ücreti alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -81,6 +85,8 @@ Ayrıca ihtiyari arabuluculuk anlaşma belgesinin geçersizliğine karar verilme
 
 ## Yargıtay 9. HD 2025/5551 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162392100)
+
 Davacı vekili dava dilekçesinde; davacının 2014 yılından itibaren davalı alt işveren ...İnş Taah San ve Tic AŞ'ye (.............. Şirketi) bağlı olarak, asıl işveren ............İnşaat San ve Tic AŞ'nin (..........
 
 …
@@ -96,6 +102,8 @@ Açıklanan ilke ve esaslara göre öncelikle davacının, her iki anlaşma belg
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2024/1590 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058403600)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili Bankanın ... ... İnş. San. ve Tur.
 
@@ -115,6 +123,8 @@ Yukarıda ifade edildiği üzere, uygulamadaki belirsizlik neticesinde, dava aç
 
 ## Yargıtay 9. HD 2023/5013 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/917229400)
+
 Davacı vekili asıl dava dilekçesinde; müvekkilinin davalı Şirketin Arabistan'da bulunan işyerinde ambar şefi olarak ....00-18.00 saatleri arasında ayda iki hafta tatili kullanarak ve dinî bayramların ilk günü hariç tüm ... ... ve genel tatillerde çalıştığını, ... sözleşmesinin davalı işveren tarafından haksız feshedildiğini, tüm alacaklarının ve tazminatlarının verileceği söylenip ibraname ve birçok belge imzalatılarak pasaportunun verildiğini, tüm belgeleri imzalamadan çıkış verilmediğini, bir daha ilgili ülke kanunlarına göre aynı ülkede çalışma haklarından yoksun kalmamak için tüm belgeleri imzaladıktan sonra davacıya pasaportunun verildiğini, arabuluculuk makamına başvurulduğunu ve anlaşma sağlanamadığını beyan ederek kıdem ve ihbar tazminatı ile fazla çalışma, hafta tatili ile ... ... ve genel tatil ücreti alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -126,6 +136,8 @@ Uyuşmazlık, arabuluculuk sürecinin kanuna uygun şekilde yürütülüp yürü
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 ... maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2022/15395 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858315100)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 27.10.2010 tarihinde davalı bünyesinde şoför olarak çalışmaya başladığını, davalı Şirkette 26.02.2021 tarihinde araçlara usulsüz yükleme yapıldığının tespit edildiği, konu ile ilgili olarak 03.03.2021 tarihinde müvekkilinin bilgisine başvurulduğunu ve aynı tarihte müvekkilinden istifa dilekçesi alındığını, söz konusu olay ile ilgisi bulunmamasına rağmen müvekkilinin usulsüz işlemlerden dolayı ceza alacağı ve bir daha ... bulamayacağı iddiaları ile korkutularak tüm haklarından vazgeçmeye zorlandığını ve davalı işveren tarafından arabulucu O.D.'ye ait büroda ihtiyari arabuluculuk tutanağını imzalamak zorunda bırakıldığını, müvekkilinin herhangi bir başvurusu bulunmamasına rağmen ihtiyari arabuluculuk yoluna kendisi başvurmuş gibi gösterildiğini, müvekkilinin iradesini sakatlayan korku hâli ile ilgili sürece zorlanması nedenleriyle 04.03.2021 tarihli ihtiyari arabuluculuk tutanağının iptaline karar verilmesini talep etmiştir.
 
@@ -212,6 +224,8 @@ Mahkemece, kaza nedeniyle davalı...A.Ş. tarafından 21.08.2019 tarihinde 131.8
 Somut olayda; davacı ...'a davalı sigorta şirketi tarafından 21.08.2019 tarihinde ibraname gereği ödeme yapıldığı anlaşılmaktadır. Her ne kadar mahkemece davanın açıldığı 20.01.2022 tarihi itibariyle hak düşürücü sürenin dolduğu gerekçesiyle davanın sigorta şirketi yönünden reddine karar verilmiş ise de; davacılar vekili ile davalı sigorta şirketi arasındaki 09/07/2020 tarihli arabuluculuk anlaşmamazlık tutanağına konu ara buluculuk görüşmesinde bakiye tazminat talebinde bulunulduğu gibi, ibranamede fazlaya ilişkin haklarını saklı tuttuğu anlaşılmakla ibraname hükmünün kabul edilmediğine dair irade açıklaması ara buluculuk dilekçesi ile 2 yıllık sürede ileri sürülmüş olduğundan davalı sigorta şirketi yönünden ibra nedeniyle davanın hak düşürücü süreden reddine karar verilmesi usul ve yasaya aykırı olduğundan davacı vekilinin bu yöndeki istinaf isteminin kabulü gerekmiştir. ( Yargıtay 19/02/2024 tarih 2023/11179 E 2024/1742K)
 
 ## İstanbul BAM 17. HD 2024/678 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038070600)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; davacının dava tarihinden önce gerçekleştirilen arabuluculuk görüşmeleri sırasında 21/07/2022 tarihli 2022/71237 sayılı arabuluculuk anlaşmasının sağlandığı, Arabuluculuk Kanununun 18/3 maddesi uyarınca 21/07/2022 tarihli 2022/71237 sayılı arabuluculuk anlaşması ile ilgili olmak üzere Gebze Sulh Hukuk Mahkemesinin 2023/717 Esas 2023/787 Karar sayılı kararı ile icra edilebilirlik şerhi verildiği ve kararın 27/07/2023 tarihinde kesinleştiği, arabuluculuk görüşmeleri sonunda ilama bağlanan alacakla ilgili bu kez iflas takibine yapılan itirazın kaldırılması ve davalının iflasına karar verilmesine dair işbu davanın açıldığı oysa Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulunun 10/07/2017 tarih 2017/2 Esas 2017/3 Karar sayılı ilamında belirtildiği üzere ilama bağlanmış bir alacağın adi takip yoluyla iflas takibi yapılarak itirazın kaldırılması suretiyle yeniden ilama bağlanması ve takibin devam ettirilmesi isteminde davacının hukuki yararının bulunmadığı gerekçesi ile HMK'nın 114/1-h ve HMK'nın 115/2 maddeleri gereği davanın usulden reddine karar verilmiştir.
 

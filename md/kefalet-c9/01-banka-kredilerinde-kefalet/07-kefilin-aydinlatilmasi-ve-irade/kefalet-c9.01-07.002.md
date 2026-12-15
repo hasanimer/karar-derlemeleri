@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2010/15080 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968497800)
+
 Davacı vekili dilekçesinde; davalılardan ... Çevre Teknolojileri Danışmanlık Loj. San.
 
 …
@@ -35,6 +37,8 @@ Taraflar arasındaki davaya konu 01.01.2007 tarihli kira sözleşmesindeki daval
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 6. HD 2010/12349 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064835000)
 
 Dava kira alacağı nedeniyle haciz ve tahliye istekli olarak davalılar aleyhine başlatılan icra takibine davalıların itiraz etmesi üzerine davacı tarafça icra mahkemesinde açılan itirazın kaldırılması ve kiralananın tahliyesine ilişkindir.
 
@@ -54,6 +58,8 @@ SONUÇ:yukarıda 1.bentte yazılı nedenlerle kiralananın tahliyesine ilişkin 
 
 ## Yargıtay 6. HD 2010/8917 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060489300)
+
 Kefil ...'ın temyiz itirazlarına gelince; Takibe dayanak yapılan ve karara esas alınan 10.10.2006 başlangıç tarihli ve 1 yıl süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Bu sözleşmede ...’ın kefaleti adi kefalet niteliğindedir. BK.nun 484.maddesi uyarınca kefaletin geçerli olabilmesi için yazılı olması ve belli bir miktarı içermesi gerekir. Kefilin sorumluluğu kira sözleşmesi süresi ile sınırlı olup, takip talepnamesinde istenen 1.1.2009-9.1.2010 tarihleri arasına ait kira paraları kefilin sorumluluğu dışında kaldığı gibi B.K.nun 486.maddesi gereğince adi kefil hakkında takip yapılabilmesi için öncelikle asıl borçlunun takip edilmesi ve bu takibin alacaklının hatalı olmaksızın semeresiz kalması gerekir. Bu hususlar gözardı edilerek yazılı şekilde karar verilmesi doğru değildir.
 
 …
@@ -61,6 +67,8 @@ Kefil ...'ın temyiz itirazlarına gelince; Takibe dayanak yapılan ve karara es
 SONUÇ:Yukarıda (1) No’lu bentte açıklanan nedenlerle kararın ... yönünden ONANMASINA …
 
 ## Yargıtay 6. HD 2010/474 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/597633700)
 
 Dava itirazın kaldırılması, kiralananın tahliyesine ilişkindir.
 
@@ -78,6 +86,8 @@ SONUÇ:Yukarıda 2.bentte yazılı nedenle kararın davalı kefil ... yönünden
 
 ## Yargıtay 19. HD 2009/4051 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885338100)
+
 Dava kredi alacağının tahsili ve 5 adet çek yaprağına dayalı depo talebi ile girişilen takibe vaki itirazın iptali istemine ilişkindir.
 
 Mahkemece yapılan yargılamaya, toplanan delillere ve alınan bilirkişi raporuna göre davalının kefil olduğu, kefile asıl borçludan daha fazla sorumluluk yüklenemeyeceği gerekçesiyle itirazın iptali ile takibin 96.927,81 TL. üzerinden devamına, takip dayanağı kredi sözleşmesinde çek yapraklarından doğan gayrinakdi riske ilişkin hüküm bulunmadığından bu talebin reddine karar verilmiş; hüküm davacı banka vekili tarafından temyiz edilmiştir.
@@ -87,6 +97,8 @@ Kefil kefalet limiti ve kendi temerrüdünün hukuki sonuçlarından sorumludur.
 SONUÇ: Yukarıda açıklanan nedenle temyiz olunan hükmün davacı banka yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2009/744 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883195200)
 
 Davacı vekili müvekkilinin, dava dışı borçlunun T. İş Bankası AŞ.nden kullandığı krediye kefil olduğunu, ayrıca bedeli paylaşıma konu taşınmaz üzerinde banka lehine ipotek tesis edildiğini, müvekkilinin kefaleten borcu ödeyerek ipoteği devraldığını ancak kendilerine sıra cetvelinde yer verilmediğini ileri sürerek sıra cetvelinin iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -99,6 +111,8 @@ Borçlar Kanunu’nun 496 ncı maddesi kefilin, eda ettiği şey nisbetinde alac
 SONUÇ: Temyiz olunan hükmün yukarıda açıklanan nedenle BOZULMASINA …
 
 ## Yargıtay 19. HD 2008/4698 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886549200)
 
 Davacı vekili, kredi sözleşmesinden kaynaklanan alacaklarını tahsil için giriştikleri icra takibine davalıların haksız olarak itiraz ettiklerini iddia ederek itirazın iptaline ve icra inkar tazminatına hükmolunmasını talep ve dava etmiştir.
 
@@ -123,6 +137,8 @@ Bu durumda asıl borçlu şirkete usulüne uygun olarak hesap kat ihtarı tebli�
 
 ## İstanbul BAM 12. HD 2025/1965 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183950800)
+
 Kaldı ki; dosya borcunun ödenmesi nedeniyle ipotek satışının yapılmamış olması bu sonucu değiştirmeyecektir; ipotek bir kez kullanılmakla artık aynı ya da farklı bir borcun teminatını oluşturamayacaktır. Bu nedenle sırf ipotek şerhinin tapudan fek edilmemesi nedeniyle aynı ipotek, borçlunun alacaklı nezdinde doğmuş doğacak tüm borçlarının teminatını oluşturmayacağı gibi, tahsilde tekerrür olmamak üzere takip başlatılmış olması da sonucu değiştirmeyecektir.(Yargıtay 12 HD nin 2020/153 esas, 2020/6889 karar sayılı, 14.09.2020 tarihli ilamı )Somut olayda da davalı alacaklı banka tarafından ipotekli takip başlatılmakla; artık ipotek alacağı icra takibinde talep ettiği alacaklar ile sınırlı hale gelmiştir. Bir başka deyişle ... şirketinin davalı bankaya karşı icra takibine dahil etmediği bir başka borcu olsa dahi bu bedelden karşılanamayacaktır. İpotekli takip başlatıldıktan sonra doğan borçlar bu ipoteğin kapsamında değildir.Bilirkişi raporu alınmış ise de bilirkişi raporu hüküm için yeterli değildir. Davacının ödemesinin ancak İstanbul 10 İcra Dairesinin ... esas sayılı dosyada talep edilen alacaklar için kullanılabileceği gözönüne alınarak inceleme yapılması gerekir.
 Meri teminat mektuplarının bedelleri depo edilmeye devam edecektir. Teminat mektuplarının bir miktar komisyon borcu olduğu tesbit edilmiş ise de , bu miktarların ipotekli icra takibinde istenip istenilmediği anlaşılamamaktadır. İcra takibinde talep edilen nakit alacakların akıbeti belirlenmemiştir. Nakit alacakların ipotek bedelinden mahsup edilip edilmediği belli değildir. Eğer asıl borçlu tarafından ödenmiş ise ;ipotek bedelinden tahsil edilemeyeceği gözönünde bulundurulmalıdır. Özetle bankanın ipotekli takipte talep ettiği alacak ile sınırlı olarak inceleme yapılmak üzere ek rapor ve yeni bir rapor alınarak sonucuna göre karar verilmesi gerekir.Üzerinde durulması gereken bir diğer konu başka alacaklıların ipotek bedeline haciz konulmasının iadeye engel olup olmayacağıdır. Yukarıda yazıldığı üzere; ipotek bedeli icra takibinde talep edilen alacaklar ile sınırlı olsa da gayrinakit alacaklar teminat mektubuna ilişkin olup, tazmin edilmedikleri müddetçe depo edilen bedelden tahsilat yapılamaz.
 
@@ -137,6 +153,8 @@ Davacı vekilinin istinaf başvurusunun kabulüne; İstanbul 6. Asliye Ticaret M
 
 ## İstanbul BAM 3. HD 2025/1382 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147020800)
+
 Sayılı dava dosyası nezdinde ... abone numaralı ... seri numaralı sayaca ilişkin faturalar bakımından tüketimin gerçekleşip gerçekleşmediği hususu başta olmak üzere faturaya yansıtılan bedellerin sözleşme, tarife ve mevzuat hükümlerine uygun olup olmadığı hususlarında elektrik mühendisi bir bilirkişiden rapor alınarak tespit edilmesi gerekirken eksik inceleme ile karar verildiğini, sözleşmenin ihlalinin hal bile olmadığı, sözleşme hükmünden hangi dönemin kastedildiğinin belirlenemediğini ve faiz talebi de reddedilmişken alacağın likit olduğunundan bahisle icra inkar tazminatına hükmedilmesinin de hatalı olduğunu, cezai şart koşulunun genel işlem koşullarına aykırı olduğunu, kefaletnamenin geçerli olmadığını ileri sürerek kararın kaldırılmasını talep ve istinaf etmiştir.Dava, sözleşmenin süresinden önce feshedildiği iddiasına dayalı cezai şart alacağının tahsili talebiyle başlatılan takibe vaki itirazın iptali ve icra inkar tazminatı talebine ilişkindir.Davacı, davalı şirketin sözleşme gereği tahakkuk eden faturaları ödemediğini, sözleşme şartlarını hilal etmesi nedeniyle sözleşmenin feshedildiğini sözleşme gereği cezai şart alacağının doğduğunu ileri sürmektedir.Davalılar ise,
 kefaletnamenin geçersiz olduğunu, asıl borçluya başvurmadan kefile takip yapılamayacağını, düzenlenen faturaların hatalı olduğunu, bu amaçla açılan davanını derdest olup sonucunun beklenilmesi gerektiğini savunmuştur. Davacı... A.Ş. ile davalı ...
 
@@ -144,6 +162,8 @@ kefaletnamenin geçersiz olduğunu, asıl borçluya başvurmadan kefile takip ya
 Maddesindeki “Alıcı'nın işbu Sözleşme hükümlerine uymaması nedeniyle Satıcının işbu Sözleşme'yi feshetmesi halinde, Alıcı Satıcıya, son bir yıl içindeki faturalarından en yüksek bedelli olan iki aylık elektrik fatura bedelleri toplamını ceza-i şart olarak ödemekle yükümlü olduğunu kabul, beyan ve taahhüt eder.” Hükmü gereği, Sözleşmenin 9.2.3. maddesinde tanımlanan şekilde, davalının faturalarını zamanında ödemeyerek, 36 aylık sözleşme süresi dolmadan, sözleşmenin tek taraflı fesh edilmesine neden olduğundan, son bir yıl içindeki faturalardan en yüksek bedelli iki aylık elektrik fatura bedellerinin toplamı kadar ceza bedelini, davacı elektrik şirketine ödenmesi gerekmektedir.
 
 ## İzmir BAM 11. HD 2025/1318 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171649700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, tevdi üzerine alınan 10.06.2022 tarihli rapor göz önüne alınarak davacı banka ile davalılardan ....A.Ş.arasında 23.06.2015 tarihli ve 4.000.000,00 TL bedelli, 09.12.2019 tarihli 7.500.000,00 TL bedelli genel kredi sözleşmelerinin imzalandığı, söz konusu sözleşmelere diğer davalıların müteselsil kefil sıfatı ile imza attıkları, verilen kefaletin geçerli olduğu, davacı tarafından yapılan kat ihtarının yerinde olduğu gibi davacı yanca talep konusu edilen faiz oranının da talep edilebilir olduğu anlaşılmakla yapılan değerlendirme neticesinde asıl borçlu şirketin kat ihtaratında belirtilen sürede ödeme yapmaması sebebiyle 05.07.2021 tarihi itibariyle diğer davalılar-müteselsil kefiller yönünden isse kat ihtaratının tebliğ edilemediği ve bu nedenle temerrütlerinin takip tarihi itibariyle oluşacağı kanaatiyle kazandırılan rapor hükme esas alınarak davalı kredi asıl borçlusu yönünden tam, diğer davalılar yönünden ise kısmen kabul yönünde karar verilmiştir.
 
@@ -162,6 +182,8 @@ Davacı vekili ile davalı ... vekilinin istinaf başvurusunun Hukuk Muhakemeler
 
 ## İstanbul BAM 45. HD 2025/1205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183069900)
+
 Davalı iflas masası vekili cevap dilekçesi özetle; iflas kararının 18/04/2018 tarihinde verildiğini, tasfiye işlemlerinin İstanbul Anadolu 3. İcra ve İflas Müdürlüğünün ...
 
 …
@@ -177,6 +199,8 @@ Firmasının kullandığı ve davalı müflis şirketin müşterek borçlu müte
 Davacı (kısmen temlik alan) ...'nın istinaf talebinin bu aşamada incelenmesine YER OLMADIĞINA,2-Davacı... Bankası A.Ş. vekilinin ve davalı vekilinin istinaf başvurusunun AYRI AYRI KABULÜ ile İstanbul Anadolu 2. Asliye Ticaret Mahkemesi'nin 2018/1023 E. 2021/1125 K. sayılı 27/10/2021 tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2025/1066 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160221400)
 
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takibine davalı kefilin itirazının iptali istemine ilişkindir.
 
@@ -194,6 +218,8 @@ Bilirkişi tarafından bankaca talep edilen faiz oranının sözleşme hükmüne
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/901 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177478300)
 
 Davacı vekili dava dilekçesinde özetle; davacı bankanın ... şubesi ile davalı ... ...
 

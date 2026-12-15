@@ -22,12 +22,16 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 37. HD 2025/3518 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185148500)
+
 Dava, Alacak talebine ilişkindir.
 
 Bakırköy 14. Asliye Hukuk Mahkemesince,"...Dava, Kooperatifler Kanunu'nun 98. maddesi delaletiyle 6102 sayılı TTK'nın 644. maddesi yollamasıyla aynı Kanunun 553 ve devamı maddeleri gereğince açılan sorumluluk davasıdır. Davacı kooperatif, davalı taraf davacı kooperatifin eski yönetim kurulu üyeleridir. 6102 sayılı TTK'nın 553. maddesi uyarınca, kurucular, yönetim kurulu üyeleri, yöneticiler ve tasfiye memurları, kanundan ve esas sözleşmeden doğan yükümlülüklerini kusurlarıyla ihlal ettikleri takdirde, hem şirkete hem pay sahiplerine hem de şirket alacaklılarına karşı verdikleri zarardan sorumludurlar. Bu düzenleme karşısında 6102 sayılı TTK'nın 4. ve 5. maddeleri de değerlendirildiğinde, yöneticilerin sorumluluğuna ilişkin davalar mutlak ticari dava niteliğinde bulunduğundan Asliye Ticaret Mahkemelerinde görülmesi gereken davalardan olup, Asliye Hukuk mahkemelerinin görevli olduğundan bahsedilemeyecektir. Buna göre uyuşmazlığın çözümünde Asliye Ticaret Mahkemesi görevli olduğundan mahkememizin görevsizliğine..." gerekçesiyle görevsizlik kararı verilmiştir. Bakırköy 8. Asliye Ticaret Mahkemesince,"...
 23.09.2002 dava tarihi itibariyle Asliye Hukuk Mahkemeleri ile Asliye Ticaret Mahkemeleri arasındaki ilişki iş bölümü niteliğinde ve münhasıran iki tarafın arzularına tabi olan işlerden olup, 6762 sayılı TTK' nın 5/3 ve HUMK'nın 187 - 188. madde hükümleri uyarınca davalı taraflarca da süresinde iş bölümü itirazı yapılmadığından, Asliye Hukuk Mahkemesinin görevli olduğu anlaşılmıştır. Bu durumda davaya bakmaya Asliye Hukuk Mahkemesinin görevli olması nedeniyle mahkememizin görevsizliğine..." gerekçesiyle görevsizlik kararı verilmiştir.Dava tarihinde yürürlükte bulunan TTK hükümlerine göre, müstakil ticaret mahkemesi bulunan yerlerdeki ticaret mahkemesi ile asliye hukuk mahkemesi arasındaki ilişki (görev değil) işbölümüne ilişkindir. İşbölümü itirazı yalnız ilk itiraz olarak ileri sürülebilir. (6762 sayılı TTK'nın 5. m., HUMK. 187), İlk itiraz olarak ileri sürülmeyen işbölümü itirazının mahkemece kabul edilmemesi gerekir. İşbölümü itirazının uygun bulunması halinde mahkemece dava dosyasının ilgili mahkemeye gönderilmesine karar verilir.
 
 ## Sakarya BAM 7. HD 2025/1969 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183448900)
 
 Davalı ... cevap dilekçesinde özetle; davaya itiraz ettiğini, itiraz edilen her şeyi red ettiğini, davacının kooperatifin yönetim kurulunda görev yaptığı sürede alınan her kararın deftere yazıldığını ve dükkanların satışından elde edilen paraların inşaatta kullanıldığını, tüm ortakların bundan haberdar olduklarını, her yıl yapılan kongrelerde bu hususların görüşüldüğünü, konuşulduğunu ve ortakların olurları ve muvafakatı ile satış yapıldığını, tahsil edilen paraların ya nakit olarak kooperatif hesabına yatırıldığını ya da kooperatifin borçlu olduğu yerlere kooperatif adına ödeme yapıldığını ve alınan fiş, fatura ve makbuzların kooperatifin muhasebe kayıtlarında yer aldığını, her kongrede yapılan satışların onaylanarak faaliyet raporunun ibra edildiğini, on yıl içinde ibra edilmeyen faaliyet raporu olmadığını, denetçilerin de olumsuz rapor düzenlemediğini, ...'na satılan dükkanın parasının alacağı olan paradan düşülmek sureti ile tahsili yoluna gidildiğini, 6 ve 9 numaralı dükkanların kendisinin olduğunu, kooperatif hesabına dükkanların parasını yatırdığını, makbuzlarının ibraz edildiğinini, Öz - Ak firmasına yapılan ödeme ile ilgili olarak halen devam eden Asliye Ticaret
 Mahkemesi'nin 2010/14 Esas sayılı dosyasının olduğunu ve bu davanın bekletici mesele yapılmasının gerekli olduğunu, alınan kararda dairelerin hangi amaçla ve ne şekilde verildiğinin açık olduğunu ve karar altında da kendisinin imzasının olmadığını, ...'a satılan 31, 32 ve 48 numaralı dükkanların parasının da kooperatif hesabına yatırıldığını bildiğini, kayıtların kooperatif muhasebesinde olduğunu, ... ile ilgili iddiaları kabul etmediğini bu kişinin kendisi yönetim kurulundan istifa ettikten sonra yönetim kuruluna seçilip muhasip olarak görev yaptığını, yapılan işlerin kooperatif üyelerinin onayları ile gerçekleştirildiğini, her genel kurulda ibra edildiklerini, kendisine çekilen ihtara süresinde cevap verdiğini, kooperatifi zarara uğratmadığını ve özveri ile çalıştıklarını belirterek davanın reddine karar verilmesini talep etmiştir.
@@ -89,6 +93,8 @@ Sorumluluk davası konusunda Kooperatifler Kanunu'nda hüküm bulunmadığından
 
 ## İstanbul BAM 45. HD 2025/725 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160396600)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece ''...Davalı ... Kooperatifi Birliği hakkında dava açılmış ise de dava konusu bağımsız bölüm diğer davalı kooperatife devredildiğinden bu davalı yönünden davanın husumetten reddine karar vermek gerekmiştir Davalı ...
 
 …
@@ -108,6 +114,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davalı ... vekilinin i
 
 ## İstanbul BAM 45. HD 2025/395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137474600)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " ... Davacı avukat olup davalılardan ...
 
 …
@@ -121,6 +129,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1.Davacı vekilinin ist
 
 ## İstanbul BAM 45. HD 2025/363 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128194700)
+
 Konut Yapı Kooperatifi yönetim kurulu üyeleri olan katılanların, eski yönetim kurulu üyelerine yönelik Kooperatife ait defter, belge ve paraların süresi içerisinde yeni yönetim kuruluna teslim etmedikleri, Kooperatif adına özel bir şirket lehine senet düzenleyerek, muvazaalı bir şekilde kooperatifi borçlandırdıkları, bu özel şirkete verilen faturanın aslını gizleyip kayıtlara intikal ettirmeyerek vergi kaçırdıkları yönünde şikayette bulundukları, Şikayete konu iddialar yönünde kooperatifin ticari defter ve belgeleri üzerinde gereken araştırmanın yapılması için alınan bilirkişi raporu içeriğine göre sanıkların eylemlerinin sabit görüldüğü 1163 sayılı yasanın 62/son maddesi gereğince kooperatif yönetim kurulu üyeleri ve kooperatif memurlarının işledikleri suçlardan ötürü kamu görevlisi gibi cezalandırılacaklarının hükme bağlandığı, tüm dosya kapsamı bir bütün olarak değerlendirildiğinde ...
 Yapı Kooperatifi eski yönetim kurulu üyeleri olan ..., ... ve ...'in görevlerinin gereklerine aykırı hareket edecek şekilde Görevi Kötüye Kullanma suçunu işledikleri, anlaşılmakla eylemlerine uyan TCK 257-1 maddesi uyarınca cezalandırılmalarına karar vermek gerekmiş ve aşağıdaki gibi hüküm kurulmuştur." denilerek sanıkların cezalandırılmasına karar verilmiştir. Davacı vekili talep dilekçesinin ekinde, İstanbul Gayrimenkul Satış İcra Dairesinin ... talimat sayılı dosyasına ait 13/03/2024 tarihli kıymet takdiri raporunu eklediği görülmüştür. Mahkememizce UYAP sistemi üzerinden çıktısı alınan İstanbul ...İcra Müdürlüğünün ... esas sayılı dosyasına ait 04/01/2022 tarihinde kapak hesabı yapıldığı, borç miktarının 1.959.412,93TL olduğu görülmüştür. HMK'nun İhtiyati tedbirin şartları başlıklı 389.maddesinde "Mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde, uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir." denilmiştir.
 
@@ -129,6 +139,8 @@ Yapı Kooperatifi eski yönetim kurulu üyeleri olan ..., ... ve ...'in görevle
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-İhtiyati tedbire itiraz eden davalı vekilinin istinaf başvurusunun KABULÜ ile İstanbul 18. Asliye Ticaret Mahkemesi'nin 2020/105 E. sayılı doyasında verilen 17/01/2025 tarihli itirazın reddine dair ara kararının ve 10/10/2024 tarihli tedbir kararının 6100 sayılı HMK'nın 353/1.b.2 bendi uyarınca KALDIRILMASINA ve TEDBİR İSTEMİ YÖNÜNDEN YENİDEN KARAR VERİLEREK …
 
 ## İstanbul BAM 45. HD 2025/186 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117995900)
 
 Bunların suç teşkil eden fiil ve hareketlerinden ve özellikle kooperatifin para ve malları bilanço, tutanak, rapor ve başka evrak, defter ve belgeleri üzerinde işledikleri suçlardan dolayı kamu görevlisi gibi cezalandırılır." 1163 sayılı Kanun'un Muhasebe Usulü Ve Defterler başlıklı 89.maddesinde; "(Değişik: 15/2/2018-7099/9 md.) Kooperatiflerin, kooperatif birliklerinin, kooperatif merkez birliklerinin ve Türkiye Milli Kooperatifler Birliğinin muhasebe usulleri ve mecbur olarak tutacakları defterler hakkında 13/1/2011 tarihli ve 6102 sayılı Türk Ticaret Kanunu hükümleri uygulanır. Bu maddenin uygulanmasına ilişkin usul ve esaslar Gümrük ve Ticaret Bakanlığınca çıkarılacak tebliğ ile belirlenir..." 1163 sayılı Kanun'un Cezai Sorumluluk başlıklı Ek 2 maddesinde; "(Ek: 6/10/1988 - 3476/26 md.; Değişik:
 23/1/2008-5728/340 md.) 8 inci maddenin üçüncü ve dördüncü fıkralarına, 16 ncı maddenin beşinci fıkrasına, 24 üncü maddenin birinci fıkrasına, 46 ncı maddenin ikinci fıkrasına, 56 ncı maddenin ikinci ve altıncı fıkralarına, 59 uncu maddenin dördüncü, altıncı, yedinci ve sekizinci fıkralarına, 62 nci maddenin ikinci fıkrası gereği sorumlulukları altında bulunan para, mal, defter, belge ve diğer kooperatif varlıklarını teslim etmeyen ve 90 ıncı maddenin beşinci fıkrasına aykırı hareket eden kooperatif ve üst kuruluşlarının yönetim kurulu üyeleri ve memurları ile 72 nci maddenin dördüncü fıkrasına aykırı hareket eden kooperatif üst kuruluşlarının yönetim kurulu üyeleri üç aydan iki yıla kadar hapis ve elli günden beşyüz güne kadar adlî para cezası ile cezalandırılırlar." hükümleri yer almaktadır. Davacılar vekili 14/06/2024 tarihli dilekçesi ile genel kurul karar defteri, yönetim kurulu karar defteri ve sair belgelerin tedbir yoluyla teslimini talep etmiş, mahkemenin 25/06/2024 tarihli ara kararıyla "tedbir talebinin kabulü ile dava konusu ...
@@ -143,6 +155,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalılar vekilinin 
 
 ## İzmir BAM 11. HD 2024/2171 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099559600)
+
 Dava, kooperatif yönetim kurulu üyelerinin sorumluluğundan kaynaklanan maddi ve manevi tazminat istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle görevli mahkemenin Asliye Hukuk Mahkemesi olduğu gerekçesiyle davanın usulden reddine karar verilmiştir.
 
 …
@@ -156,6 +170,8 @@ Somut olayda, davacıların bir kısmının kooperatif üyesi oldukları, diğer
 İzmir 4. Asliye Ticaret Mahkemesi'nin 01.03.2024 tarih 2022/916 Esas 2024/159 Karar sayılı kararının KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2024/1393 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043523700)
 
 Davalı vekili cevap dilekçesinde özetle; görevli mahkemenin Asliye Hukuk Mahkemesi olduğunu, alacağın zaman aşımına uğradığını, aidat alacağının 5 yıllık zaman aşımına tabi olduğunu, müvekkili ile davacı kooperatif arasında 2022 yılına kadar herhangi bir fiili ya da hukuki bir ilişki olmadığını, kooperatif üyeliğine ilişkin herhangi bir faaliyette bulunulmadığını, bir borç ya da aidat adı altında maddi bir talepte de bulunulmadığını, usulüne uygun işletilmiş bir kesin hesap prosedürünün olmadığını, aidat alacağının neye göre belirlendiğinin ve hangi aylara ilişkin olduğunun belli olmadığını, alacağın olduğunu ispat yükünün tacir olan davacı tarafta olduğunu belirterek davanın reddine, davacının alacağın %20'sinden aşağı olmamak üzere kötü niyet tazminatına hükmedilmesine, yargılama gideri ve avukatlık ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
 

@@ -29,6 +29,8 @@ Hak ve nesafette takdir edilmesi gerekecek rücua ilişkin konuyu hakim halleder
 
 ## Yargıtay HGK 2021/1372 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720121800)
+
 4\.
 
 …
@@ -46,6 +48,8 @@ Eldeki davada takip konusu alacak, davalı borçlunun Yapı Kredi Bankasından 0
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2019/608 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520435400)
 
 Davalı vekili; davacının kefalet sözleşmesi başlığını taşıyan belgeyi zorlama ile BK 110. md hükümleri içinde değerlendirerek "başkasının fiilini taahhüt" nedeniyle alacak davası açtığını, belgenin hem kefalet sözleşmesi hem de BK 110. madde açısından hukuki olarak geçersiz olduğunu, her iki sözleşmenin de yasal unsurlarını taşımadığını, belgede gerek süre gerekse miktar sınırlamasının olmadığını, kefalet sözleşmesi açısından geçersiz olduğunu, çünkü kanunda öngörülen "belli bir miktar" şartını taşımadığını, davacının dayandığı BK 110. madde hükümlerinin dava konusu olayda uygulanamaz olduğunu, bununla ilgili Yargıtay Hukuk Genel Kurulu Kararı bulunduğunu, Kefalet Sözleşmesi başlıklı belgenin boyutları belli olmayan bir edim garantisi şeklinde olduğunu, bunun uygun ve müvekkilinin sorumluluğunu gerektirecek bir belge olmadığını savunarak davanın reddini istemiştir.
 
@@ -70,6 +74,8 @@ Nihayet 818 sayılı BK’nın 492. (6098 sayılı TBK’nın 598/1.) maddesi ge
 Yukarıda (II) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında açıklanan nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2018/1361 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457012500)
 
 Davalı ... davaya cevap vermemiştir.
 
@@ -96,6 +102,8 @@ S O N U Ç: Davalılar ..., ... ve ... vekilinin temyiz itirazlarının kabulü 
 
 ## Yargıtay HGK 2015/1713 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115141300)
+
 Davacı, “aile konutu” olarak özgülenen taşınmaz üzerine açık rızası alınmadan Türk Medeni Kanununun 194/1. maddesi hükmüne aykırı olarak tesis edilen ipoteğin iptalini istemiştir.
 
 …
@@ -108,6 +116,8 @@ Yukarda (II). numaralı bentte açıklanan nedenlerle feri müdahil bankanın te
 
 ## Yargıtay 11. HD 2024/5694 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064851400)
+
 Davalı vekili cevap dilekçesinde özetle; davalı şirkete yapılan tebligatın usulsüz olup geçersiz olduğunu, davalı şirketin Tasarruf Mevduatı Sigorta Fonu (TMSF) müdürler kurulu tarafından yöneltildiğini ve bu kurulun başkanının ... ...
 
 …
@@ -119,6 +129,8 @@ Dava dosyasının incelenmesinde, davacının davalı şirketin dava dışı ban
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/4093 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054614800)
 
 Davalı vekili cevap dilekçesinde; Davacı tarafından dava dışı ... şirketine kesildiği iddia olunan faturalar bedeli toplamı 160.064,49 TL nin ödenmemiş olması gerekçe gösterilmek suretiyle, müvekkili aleyhine garantör olduğu iddiasıyla, Denizli 2. Noterliğinin 07.06.2017 tarih ve 14523 yevmiye numarası ile haksız ve hukuka aykırı biçimde keşide olunan ödeme ihtarına cevaben, cevap metni ile itirazların bildirildiğini, ihtara cevap metninin davacı vekiline 20.06.2017 tarihinde tebliğ olunduğunu, ihtar ve ihtara cevap sonrası, davacı tarafından, müvekkili şirketle birlikte dava dışı ...
 
@@ -134,6 +146,8 @@ Kefalet sözleşmesi 6098 sayılı Kanun'un 581 ve 603 maddeleri arasında düze
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/3396 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053248200)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalı ile dava dışı banka arasında akdedilen genel kredi sözleşmesinde kefil olduğunu, taşınmazı üzerinde ipotek tesis edildiğini, kredi borcunun ödenmemesi nedeniyle müvekkilinin ipoteğin paraya çevrilmesinin önlenmesi için bankaya 172.400,00 TL ödeme yaptığını, ödenen bedelin rücuen tahsili için davalı aleyhine icra takibi başlattığını, davalının icra takibine haksız olarak itiraz ettiğini ileri sürerek itirazın iptaline, icra inkar tazminatına karar verilmesini talep etmiştir.
 
@@ -153,6 +167,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/2935 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086555600)
+
 İlk derece mahkemesince icra müdürlüğünce hazırlanan sıra cetvelinde 1. sırada ipotek alacağı imtiyazlı alacak olduğundan şikayetçi ...'ın yer alması gerektiği anlaşıldığından şikayetin kabulüne karar verilmiştir.
 
 …
@@ -163,6 +179,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Adana Bölge Adliye Mahkemesi 10. Hukuk
 
 ## Yargıtay 11. HD 2024/1288 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046970400)
+
 Bir kısım davalılar Aksoylar Tekstil San. ve Tic. A.Ş., Beysoylar Yapı ve Turizm San. ve Tic. A.Ş., Çağlar Holding A.Ş., Esbi Tekstil. San. ve Tic.A.Ş., Nergis Havacılık A.Ş., N.S.P Tekstil. San. ve Tic. A.Ş., ... San. ve Tic. A.Ş., Yeşim Turizm İşl. San. ve Tic. A.Ş. vekili cevap dilekçesinde;
 İnterbank A.Ş.' nin davacıların da dahil olduğu Çukurova grubunun yönetim ve denetiminde iken 09.03.1996 tarihinde "haksız fiil" niteliğindeki dolaylı veya dolanlı işlemlerle tahsis edilen kredilerin kullandırılması suretiyle bankanın Nergis grubuna devredildiğini, satış sırasında bu krediler ile ilgili herhangi bir takip girişi olmadan Çukurova hesaplarını kapatarak bankayı zarara uğrattıklarının tespiti üzerine TMSF tarafından bankaya el konulduğunu, TMSF' nin alacağının Fon alacağı sayıldığını ve tasfiyesi için TMSF ile Çukurova grubu arasında 1.10.2007- 15.05.2009 tarihli protokollerin imzalandığını, bu protokolde müvekkillerinin müşterek borçlu müteselsil kefil olarak hiçbir imzalarının bulunmadığını, davacıların haksız fiilden kaynaklanan sorumlulukları nedeniyle TMSF' ye ödedikleri miktarlar için rücu hakları olmadığını, davacı olma ehliyetlerinin de bulunmadığını, müvekkili davalıların Çukurova grubuna karşı herhangi bir sorumlulukları olmadığını, davanın zamanaşımına uğradığını savunarak davanın reddini istemiştir.
 
@@ -171,6 +189,8 @@ Bir kısım davalılar Aksoylar Tekstil San. ve Tic. A.Ş., Beysoylar Yapı ve T
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/6131 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963585400)
 
 Davalı vekili cevap dilekçesinde; davacı hakkında Ankara 29. İcra Müdürlüğünün 2017/90 E. sayılı dosyası ile 20.11.2014 tanzim, 01.04.2015 ödeme tarihli, 230.000,00 TL’lik senetten dolayı 130.000,00 TL'lik kısmın tahsili için icra takibi başlattıklarını, davalı ile davacının eşinin %50 oranında Y.C.
 
@@ -185,6 +205,8 @@ Medikal Zirai Aletler İnş. Gıda San. ve Tic. Ltd. Şirketi'nin, bankadan kull
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/4502 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956286500)
 
 Davacı vekili dava dilekçesinde; davalı şirketin kullandığı krediler için müvekkilinin taşınmazı üzerine ipotek konulduğunu, davalı gerçek kişilerin ise kredinin müşterek ve müteselsil kefilleri olduğunu, kredilerin ödenmediğini öğrenen müvekkilinin bankanın takibinden önce toplam 116.959,81 TL tutarında ödeme yapıp borcu kapattığını, 4721 sayılı Türk Medeni Kanunu'nun (4721 sayılı Kanun) 884 üncü maddesinde borçtan şahsen sorumlu olmayan rehinli taşınmaz malikinin borçluya ait koşullar içinde borcu ödeyerek taşınmaz üzerindeki ipoteğin kaldırılmasını isteyebileceğini, alacağın da borcu ödeyen malike geçeceğini, müvekkilinin bankaya halef haline geldiğini, ödediği tutarın tahsili için davalılar aleyhine başlatılan takibe davalıların itirazının haksız olduğunu ileri sürerek davalıların takibe itirazlarının ayrı ayrı iptallerini, icra inkar tazminatının tahsilini talep ve dava etmiştir.
 
@@ -206,6 +228,8 @@ Rehin veren davacının taşınmazı üzerinde rehin sözleşmesinin kurulduğu 
 
 ## Yargıtay 11. HD 2022/4933 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793483500)
+
 Davalı ... vekili, kefalet sözleşmesinin geçerli olmadığını savunarak davanın reddini istemiştir.
 
 …
@@ -218,6 +242,8 @@ yıllık zamanaşımına tabi olduğu, bu sebeple davalıların zamanaşımı it
 SONUÇ: Yukarda (1) nolu bentte açıklanan nedenlerle davalıların (her üç davalı) tüm, davacının sair temyiz itirazlarının REDDİNE, (2) nolu bentte açıklanan nedenlerle davacının temyiz isteminin kabulü ile Bölge Adliye Mahkemesi kararının 5-İlk derece mahkemesi tarafından yapılan yargılama giderleri; bölümünün D)-,E)- ve F)- bentlerinin tamamen hükümden çıkartılarak yerine tek bir D)- bendi olarak “Davalılar kendilerini vekille temsil ettirmiş olmakla reddedilen kısım/kısımlar yönünden hesaplanan 77.229,17 TL (tek) nispi vekalet ücretinin davacıdan alınarak davalılara verilmesine (davalı Özaslan Petrol Ürünleri Sanayi Tic. Ltd. Şti. bu miktarın tamamı üzerinde, davalı ... bu miktarın 43.590,66 TL’si üzerinde, davalı Özaslan Petrol Ürünleri Tic. Ltd. Şti. bu miktarın 21.729,45 TL’si üzerinde hak sahibi olmak üzere)”, sözcük ve rakam dizisinin eklenmesi suretiyle Bölge Adliye Mahkemesi kararının bu haliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 11. HD 2022/3809 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792739000)
 
 Davacı vekili, asıl davada müvekkilinin dava dışı Romar Pazarlama A.Ş.'nin hissedarı, davalının da mali ve idari işlerden sorumlu murahhas yönetim kurulu üyesi ve genel müdürü olduğunu, Romar A.Ş. tarafından kullanılan ve müvekkili ile davalının müteseselsil kefili oldukları kredi borçları kapsamında, dava dışı muhtelif bankalara müteselsil kefalet nedeniyle yapılan ödemenin davalı müteselsil kefilden payı oranında tahsili gerektiğini ileri sürerek, şimdilik 100.000.-TL’nin bankaların uyguladığı en yüksek ticari faizi ile birlikte davalıdan tahsilini; birleşen davada ise aynı gerekçelerle 373.396,00 Euro ve 508.166,66 USD'nin birleşen dava tarihinden itibaren 3095 sayılı Kanun'un 4-a maddesi uyarınca işleyecek faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
 
@@ -232,6 +258,8 @@ Davalı vekili, davanın reddini savunmuştur.
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin karar düzeltme isteminin reddine, (2) numaralı bentte açıklanan nedenlerle, davalı vekilinin asıl davaya ilişkin katılma yoluyla verdiği karar düzeltme dilekçesinin reddine, (3) numaralı bentte açıklanan nedenlerle, davalı vekilinin birleşen davaya ilişkin sair karar düzeltme itirazlarının reddine, (4) numaralı bentte açıklanan nedenlerle, davalı vekilinin birleşen davaya ilişkin karar düzeltme isteminin kabulü ile mahkeme kararının, Dairemizin 08.04.2021 tarih, 2019/4094 Esas-2021/3484 K. sayılı bozma ilamına yukarıda açıklanan bozma nedeninin (4) numaralı bozma bendi olarak eklenmesi suretiyle BOZULMASINA …
 
 ## Yargıtay 11. HD 2021/4651 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/681152900)
 
 Davacı vekili, davalılardan Semizoğlu Un-Yem San. Ve Tic. A.Ş.'nin 06/07/1997 tarihli genel kredi sözleşmesine istinaden T.
 

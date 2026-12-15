@@ -21,12 +21,16 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 7. HD 2023/274 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877255700)
+
 Davacı ile davalı şirket arasında 16/05/2018 tarihinde genel kredi sözleşmesi imzalandığı, davalı ...'nun sözleşmeye kefil olduğu, davacının sözleşme kapsamında davalı şirkete çek defteri verdiği anlaşılmıştır. Hükme esas alınan 22/02/2020 tarihli bilirkişi raporunda da belirtildiği üzere; davanın dayanağı icra takibine konu alacak karşılık çıkan çeklerle teslim edilmeyen çeklerin sorumluluk bedeli olup 10 adet çekin karşılıksız çıktığı ve 9 adet çek yaprağının de teslim edilmediği, davacı alacağının 40.325,00 TL olduğu belirlenmiştir. Davacı, icra takibinde nakte dönüşen çek sorumluluk bedellerinin tahsilini talep etmiş olmakla, davalı şirket genel kredi sözleşmesi uyarınca borcun tamamından sorumludur.
 
 Kefil yönünden yapılan değerlendirmede; çek depo bedeli ile teminat mektubu depo bedelinden davalı kefilin sorumlu olması için sözleşmede bu konuda hüküm bulunması gerekmekte ("Tüm bu açıklamalardan ve yasal düzenlemelerden ortaya çıkan sonuç, kefaletin verildiği anda borcun belirli ya da belirlenebilir olması gerektiği, kefalet sözleşmelerindeki belirlilik ilkesi uyarınca kefil olunan açısından belirli yani ferdileştirilmiş bir borcun varlığının arandığı, kefilin yalnızca kefalet limiti ve kendi temerrüdünün hukuki sonuçları ile bağlı olduğu, Çek Kanununun ödeme yükümlülüğü maddesi uyarınca, hesap sahibi ile banka arasında çek defterinin teslimi sırasında yapılmış olan dönülemeyecek bir gayrinakdî kredi sözleşmesi hükmünde bulunduğu, henüz risk gerçekleşmeden alacağın mevcudiyetinden de söz edilemeyeceği, belirsiz alacak için kefalet sözleşmesi kurulamayacağı, bu nedenle çek depo bedelinden hesap sahibinin sorumluluğunun bulunduğu ancak kredi sözleşmesini imzalayan müteselsil kefilin risk altındaki çek yaprakları nedeniyle bankanın Çek Kanunu uyarınca ödemesi gereken asgari miktarlarla ilgili olarak depo talebinden sorumlu olabilmesi için kredi sözleşmesinde bu yönde açık bir
 hüküm bulunması gerektiğidir." Yargıtay HGK., 06/11/2018 tarih, 2018/19-689 E., 2018/1624 K.) ise de risk gerçekleştikten sonra çek sorumluluk bedelleri ödendiğinden bankanın alacak hakkı doğduğundan kefalet limiti dahilinde olan alacaktan artık davalı kefil de sorumludur. Bu nedenle davanın davalı kefil yönünden de kabulü gerektiğinden ilk derece mahkemesi kararının kaldırılarak davanın her iki davalı yönünden kabulüne karar vermek gerekmiştir.
 
 ## İstanbul BAM 13. HD 2022/1696 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828596300)
 
 Maddesinde cezai şart olarak ödeme tarihindeki merkez bankasının döviz satış kuru üzerinden 85.000.USD.' nin karşılığı türk lirası ödemeyi taahhüt ettiğini bu durumda davacının USD ödemesi talep edemeyeceğini, ayrıca davacının temerrüt tarihi ve dolayısıyla faiz başlangıç tarihi iş bu dava tarihinden önceki bir tarih olamayacağını, davacının uğradığı zarar ceza tutarını aşıyorsa davacının müvekkilinin bir kusuru olduğunu ispat etmesi halinde ancak zararın ceza-i aşan miktarını isteyebileceğini,davacının ceza-i şart talebinin tamamının esastan reddi gerektiğini, bir an için bu talebin kısmen de olsa kabul edileceği düşünülse dahi, davacının maruz kaldığı zarar tutarından bu ceza-i şart miktarının öncelikle tenzili gerektiğini, müvekkili ...'ın kefalet akdinin geçersiz olduğunu, 17/06/2000 tarihinde evlenmiş olan müvekkili ...'ın bu kefaleti imzaladığı tarihte eşinin yazılı ve şifahi muvakkatinin bulunması gerektiğini, kanunda ön görülen diğer şartların da kefaletname metninde bulunmadığını, kefalet sınırı olarak 15.000 USD belirli bir miktar ise de yanlara ilişkin feri borçlar için verildiği iddia edilen kefalet somut ve belirli olmadığını, ayrıca alacaklının kefile müracaat
 edebilmesi için asıl borçlunun ifade gecikmesi ve kendisine yapılan ihtarın sonuçsuz kalması veya açıkça ödeme güçlüğü içinde olması gerektiğini, oysaki bu hallerden hiçbirinin iş bu dava için gerçekleşmediğini beyan ederek davanın her iki davalı yönünden rerdine karar verilerek yargılama gideri ve vekalet ücretinin davacı üzerine bırakılmasını talep etmiştir.
@@ -36,6 +40,8 @@ edebilmesi için asıl borçlunun ifade gecikmesi ve kendisine yapılan ihtarın
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurusunun usulen KABULÜ ile; İstanbul 4. Asliye Ticaret Mahkemesi'nin 21/11/2019 tarih ve 2014/614 Esas 2019/1044 Karar sayılı kararının HMK'nın 355, 353/1-a4,6 maddeleri uyarınca KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2022/1052 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779831500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkil Denizbank A.Ş. Körfez Şube Müdürlüğü tarafından dava dışı borçlu ... davalı borçlu kefil ... aleyhine taraflar arasında akdedilen işletme tahsisli ticari ihtiyaç kredi sözleşmesine istinaden kullandırılan kredi alacaklarından dolayı 15.716,75 TL, 1.796,00 TL, 8.767,00 TL, 40.037,97 TL tutarlarda genel haciz yoluyla ilamsız icra takipleri başlatıldığını, davalının 02/07/2019 tarihinde her bir icra dosyasında borca, faize ve ferilerine itiraz ettiğini, Kocaeli 8. İcra Müdürlüğünce de 03/07/2019 tarihinde tüm icra dosyalarının durdurulmasına karar verildiği, davalı müteselsil kefil sıfatıyla imza attığını, davalı borçlu kefil olarak imza ettiği Genel Kredi Sözleşmesinden kaynaklanan borcun ödemeleri yapılmadığından bahisle hesabı kat edildiğini ve borçluya Beyoğlu 48.
 
@@ -57,6 +63,8 @@ Tüm bu açıklamalara, dosya kapsamına, kararın dayandığı delillerle, yasa
 
 ## Kayseri BAM 6. HD 2022/1023 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758329300)
+
 Yevmiye Numaralı ihtarnamesi ile davacılara, dava dışı asıl borçlu ...'ın davalı bankadan kullandığı ek hesap-kredili mevduat hesabı olan hesaptan yaptığı harcamalar sonucu oluşan 11.111,79 TL bedelden ve yine dava dışı ...'ın karşılıksız çıkan 16 adet çeki için bankanın sorumlu olduğu ve çek alacaklılarına ödediği çek bedelleri olan 36.715,00 TL'den olmak üzere toplamda 47.827,47 TL'den sorumlu oldukları ve ödeme yapmaları gerektiğinin bildirilmiş olduğunu, davacıların söz konusu ihtarnameye karşı davalıya herhangi bir borçları bulunmadığını bildirmesi üzerine davalının davacılara tekrar ihtarname göndererek borçlu olduklarını iddia etmeye devam ettiğini, davacıların söz konusu ihtarnamede bahsi geçen 47.827,47 TL'den sorumlu olmadıklarını, bir krediye kefil olacak kimsenin kefil olduğu miktarı ve kefil olduğu alacak kalemlerini kefalet anında bilmesi yani belirlenebilir bir borçtan sorumluluk altına girmesinin esas olduğunu, kefalet ile sorumluluk altına giren kimsenin, asıl borçlunun banka nezdinde doğmuş ve doğacak olan tüm borçlarından sorumlu olacağına dair genel işlem şartı niteliğindeki ibareler, kefaletin söz konusu belirlenebilir olması ilkesine aykırı ve geçersiz
 olduğunu, davacıların imza attıkları sözleşmenin kefalete ilişkin 9.11.1 ve 9.11.17 arası maddelerinde davacıların kefil olduğu kalemlerin belirlendiğini, bunların içerisinde asıl borçlunun yazmış olduğu çeklerden dolayı bankanın sorumluluğundaki çek bedelleri ve asıl borçlunun krediden bağımsız olarak bankadan kullanmış olduğu ek hesap-kredili mevduat hesabından yapmış olduğu -kefiller açısından belirlenebilir bir miktarı içermeyen- borçlarından dolayı davacıların sorumlu tutulabilmesinin mümkün olmadığını, T.C. Yargıtay Hukuk Genel Kurulu E. 2018/19-689 K. 2018/1624 T.
 
@@ -65,6 +73,8 @@ olduğunu, davacıların imza attıkları sözleşmenin kefalete ilişkin 9.11.1
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 23/02/2022 tarih ve 2021/571 E. - 2022/141 sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacılar vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2022/515 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748759400)
 
 Bu haliyle özel nitelikte bir şahsi teminat türü olan aval bakımından genel nitelikli kefalet hükümlerine gidilmesine yasal olanak bulunmamaktadır. Avalin bu özel niteliği kambiyo senetlerine duyulan güven ve tedavül kabiliyeti ile de ilgilidir. Zira kefalette asıl borç bir sebeple geçersizse kefilin de sorumluluğuna gidilemezken, avalde lehine aval verilenin sorumluluğu bulunmasa bile avalistin sorumluluğu devam etmektedir. Kendisine böylesine önemli bir fonksiyon atfedilmiş aval müessesesinin kefalete ilişkin genel hükümlere tâbi kılınması doğru değildir. Her ne kadar Türk Borçlar Kanunu'nun 603. maddesinin gerekçesinde “madde kefili koruyucu hükümlerden kurtulmak amacıyla, başka adlar altında yaptıkları sözleşmelere de kefalet hükümlerinin uygulanacağını belirtmektedir. Böylece mesela kefalet sözleşmesi yerine, üçüncü kişinin fiilini üstlenme sözleşmesi yapılmasında olduğu gibi, alacaklıların kefili koruyucu hükümlerden kurtulmalarının ve bunları dolanmalarının önlenmesi amaçlanmıştır” denmişse de; bu düzenlemenin avali de kapsayacağına dair açıklık bulunmamaktadır.
 Hatta madde gerekçesi "kefili koruyucu hükümlerden kurtulmak amacıyla" yapılan diğer sözleşmeleri işaret ederken, avalin bu kapsamda kalmadığında da tereddüt bulunmamaktadır. Zira aval bir sözleşmeye değil kambiyo taahhüdüne verilir ve bu sahada kaçınılacak başka bir taahhüt türü bulunmamaktadır. Diğer bir ifade ile gerçek kişilerce verilen avaller Türk Borçlar Kanunu'nun 603. maddesine tâbi tutulmayacak ve kefil lehine olan hükümlerden kurtulmak için aval verildiği ileri sürülemeyecektir. Kaldı ki ticaret hayatındaki sürat ve güven ihtiyacı, ticari iş ve işlemlerin genel hükümlerden ayrı, özel kanuni şekil kuralarına bağlanmasını zorunlu kılmıştır. Tedavül kabiliyeti ve kambiyo senetlerinin soyutluğu ilkeleri de bu fonksiyona hizmet ederler. Tedavül kabiliyeti kambiyo senetlerini adi senetlerden ayırmaktadır. Bunun sağlanabilmesi de kambiyo senetlerinin temel ilişkiden bağımsız olmasına bağlıdır. Buna "soyutluk" ya da "illetten mücerret olma" denir.
@@ -86,6 +96,8 @@ Dava; genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlat�
 
 ## İstanbul BAM 13. HD 2020/540 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/578551400)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 08/05/2018 tarih ve 2017/529 Esas - 2018/412 Karar sayılı kararında; "Somut olayda hukuki ihtilaf davacının " takibe konu ettiği " alacaktan davalı yanın sorumlu olup olmadığı noktasındadır. Davacı ile dava dışı kredi borçlusu ...A.Ş. arasında 2 ayrı genel kredi sözleşmesi imzalandığı tarafların sunduğu sözleşmelerden anlaşılmaktadır.
 
 …
@@ -100,6 +112,8 @@ Cari hesap şeklinde işleyen genel kredi sözleşmelerinde ödeme sebebiyle bor
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurularının 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2020/82 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/569889700)
 
 Dava kredi sözleşmelerinden kaynaklanan alacağın tahsili için yapılan takibe itirazın iptaline ilişkindir.
 

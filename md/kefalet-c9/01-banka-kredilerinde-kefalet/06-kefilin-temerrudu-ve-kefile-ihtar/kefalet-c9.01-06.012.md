@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2023/218 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877251700)
+
 İLK DERECE MAHKEMESİ KARARI:
 İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Tüm dosya kapsamı, tarafların iddia ve savunmaları ile toplanan deliller ve alınan bilirkişi raporuna göre; davacı banka ile dava dışı ...dan arasında Genel Nakdi ve Gayri Nakdi Kredi Sözleşmesi imzalandığı, davalılarında bu sözleşmeyi müşterek borçlu ve müteselsil kefil sıfatıyla imzaladıkları, borçlu ve kefillerin ödemekle yükümlü oldukları tutarları ödemeyerek sözleşme hükümlerine aykırı davrandıkları, bunun üzerine hesap kat edilerek önce ihtar gönderildiği sonrasında icra takiplerine girişildiği, davalıların icra takiplerine itiraz ettikleri, itirazın iptali davaları açıldığı ve tüm dosyaların mahkememiz dosyasında birleştiği, bilirkişi incelemesiyle davalıların her bir icra dosyasında ödemeleri gereken asıl borç, faiz miktarı ve oranlarının tespit edildiği, davalılar işbu sözleşmeyi müşterek borçlu ve müteselsil kefil sıfatıyla imzaladıkları, sözleşmenin her maddesinden sorumlu olacaklarını beyan ve kabul ettiklerinden gayri nakdi kredilerden de sorumlu oldukları anlaşılmakla bilirkişi raporuyla tespit olunan değerler üzerinden asıl ve birleşen davaların kısmen
 kabulüne, davalılar likit olan borcu ödemedikleri gibi haklarında yapılan icra takibine de haksız olarak itiraz ettikleri anlaşıldığından icra inkar tazminatı ödemelerine " karar verilmiştir.
@@ -48,6 +50,8 @@ KARAR: Yukarıda açıklanan nedenlerle: 1-Asıl ve birleşen davalarda davalıl
 
 ## İstanbul BAM 12. HD 2023/202 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864281100)
+
 Dava, kefaletten dönme nedeniyle, genel kredi sözleşmesinden kaynaklanan alacaktan dolayı borçlu olunmadığının tespiti ile asıl borçlunun kredi borcunun teminatı olarak tesis edilen ipoteğin kaldırılması istemine ilişkindir.
 
 …
@@ -67,6 +71,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle:Davacılar ve davalılar vekillerinin 
 
 ## Gaziantep BAM 11. HD 2023/156 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872626500)
+
 Davacı vekili, müvekkili banka tarafından davalı aleyhine ödenmeyen kredi alacaklarının tahsili amacıyla ........ İcra Müdürlüğünün ........ esas sayılı dosyası ile ilamsız takiplerde haciz yolu ile icra takibi başlatıldığını, davalı borçlunun itirazı üzerine takibin durduğunu, müvekkili banka ile asıl borçlu dava dışı ............... arasında imzalanan genel kredi sözleşmesi ve Çek Kanunu gereğince 13 adet iade edilmeyen çek yaprağı sorumluluğundan kaynaklanan toplam .........
 
 …
@@ -85,6 +91,8 @@ Her ne kadar mahkemece karara esas alınan bilirkişi raporunu doğrultusunda in
 
 ## Ankara BAM 21. HD 2023/97 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872911500)
+
 Şti. ile aynı tarihte temerrüde düştüğünden sorumluluk miktarının asıl borçlu ile aynı olup, 452.762,50 TL'den ibaret olduğu, diğer kefillerin icra takibi ile birlikte temerrüde düştükleri anlaşıldığından asıl borç tutarı olan 446.241,09 TL ve 898,77 TL noter masrafı toplamı olan 447.139,86 TL'den sorumlu oldukları, davalı ...'ın kefalet borcu ipotekle temin edildiğinden 450.000 TL kefalet limitinin davalı kefilin sorumluluğunu karşıladığı, genel kredi sözleşmelerinde kefillere yönelik açık bir depo sorumluluğu getirilmediğinden gayrinakit alacaklar yönünden davalı kefillerin herhangi bir sorumluluğunun bulunmadığı, davalı asıl borçlu ....
 Şti. yönünden çek kredisi borcu için yapılan hesaplamada, hesap kat tarihi itibariyle banka alacağının 1.290,00 TL asıl alacak + 87,08 TL işlemiş akdi faiz + 04,35 TL BSMV = 1.381,43 TL olduğu, ancak takip talebinde asıl alacak 1.290,00 TL olarak belirtildiğinden taleple bağlı kalınarak hesaplama yapılması gerektiği, takip talebinde her ne kadar 228,033 TL temerrüt faizi talep edilmiş ise de, asıl borçlu ve kefillerin takip öncesi temerrüdün bulunmadığı, asıl borçlu ve kefillerin takiple birlikte temerrüde düştükleri anlaşıldığından bankanın temerrüt faizi talebinin yerinde olmadığı, buna göre takip talebindeki alacağın 1.290,00 TL asıl alacak, 430,76 TL ihtarname masrafından oluştuğu, iade edilmeyen çek yaprakları yönünden 9 adet çek yaprağı nedeniyle banka sorumluluk tutarının 11.610,00TL olduğu, bunlardan 4 adeti için banka sorumluluk tutarının hamile takipten sonra ödendiği, yapılan ödeme nedeniyle 5.610,00 TL tutarın nakde dönüştüğü, 5.000 TL tutarın ise deposunun gerektiği, sözleşmede açık hüküm bulunmadığından kefillerin herhangi bir depo sorumluluğunun bulunmadığının anlaşıldığı gerekçesiyle davanın kısmen kabulüne, ipoteğin paraya çevrilmesi yolu ile takip nedeniyle
 tahsilde tekerrür olmamak üzere asıl borçlu .... Şti. ve kefil ... yönünden itirazın 446.241,09 TL asıl alacak, 5.354,89 TL işlemiş faiz, 267,74 TL BSMV, 898,77 TL ihtarname masrafı olmak üzere 452.762,50 TL üzerinden iptaline, ....
@@ -94,6 +102,8 @@ tahsilde tekerrür olmamak üzere asıl borçlu .... Şti. ve kefil ... yönünd
 Bu durumda yukarıda açıklanan nedenlerle davacı vekilinin istinaf sebeplerinin HMK'nın 353/1-b-1. Maddesi gereği esastan reddine karar verilmesi görüşünde olduğumdan sayın çoğunluğun takip talebine aykırı düzenlenen ödeme emrinin Türk kamu düzenine aykırılık teşkil ettiği gerekçesiyle ilk derece mahkemesince verilen karar HMK'nın 353/1-b-2. Maddesi uyarınca kaldırılarak itirazın iptali davasında usulüne uygun takip yapılmamış olması sebebiyle dava şartı yokluğundan davanın usulden reddine dair kararına katılmıyorum.
 
 ## İstanbul BAM 13. HD 2023/75 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857659800)
 
 Dosyaya mübrez kat ihtarı kapsamından; davalı bankanın, dava dışı kredi lehtarı şirketin kredi hesabını 29/06/2013 tarihi itibariyle kat ettiği, 391.541,06-TL ana para, 22.606,77-TL işlemiş faiz, 993,30-TL BSMV ve 290,89-TL masraf toplamı 415.432,02-TL alacağın 10 gün içerisinde ödenmesi ihtarını içerir, Kartal .. Noterliği'nin 02/07/2013 tarihli ... nolu ihtarnamesini asıl borçlu ve diğer kefiller ile birlikte davacıya da tebliğe çıkarttığı, ihtarnamenin davacıya 05/07/2013 tarihinde tebliğ edildiği görülmüştür. İstanbul Anadolu ...
 İcra Müdürlüğü'nün ... esas sayılı takibinin bir kısmının fotokopisinin dosya arasında olduğu, ödeme emrinin ve ödeme emrinin davacıya tebliğine ilişkin tebligat parçasının fotokopi dosya içerisinde yer almadığı, yalnıza takip talebinin dosya arasında olduğu, anılan icra dosyasının UYAP sisteminde de taralı olmadığı, bu nedenle dairemizce sistem üzerinden de dosyanın incelenemediği, takip talebinden, davalı bankanın davacının içinde bulunduğu kefiller ile asıl borçlu aleyhine toplam 424.955,16-TL alacağın yıllık %22 temerrüt faizi ile birlikte tahsili amacıyla takip başlattığı anlaşılmış olmakla birlikte, ödeme emri ve harcın yatırıldığı tarihe ilişkin makbuz dosyada olmadığından takip tarihi tespit edilememiştir. Mahkemece; 12/11/2015 tarihli ön inceleme celsesinin 3 nolu ara kararı ile;
@@ -108,6 +118,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun K
 …
 
 ## İzmir BAM 17. HD 2022/1857 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830339100)
 
 Mahkemece yaptırılan bilirkişi incelemesinden, kredilerin katedildiği 02/04/2014 tarihinde 2013/11 sayılı tebliğ ile akdi faiz oranının yıllık %24.24, temerrüt faiz oranının yıllık %30.24 olduğu 390.811,04 TL asıl alacaktan 6.362,01 TL işlemiş faizden 318,18 TL faizin %5 gider vergisinden 1.675,86 TL ihtar gideri olmak üzere toplam 399.167,09 TL nakdi alacak, 91.120,00 TL gayri nakdi depo tutarından davacının tahsili tekerrür olmamak kaydı ile 23/08/2010 tarih ve 500.000,00 TL bedelli genel kredi sözleşmesinde ve ipotek senedinin 14.maddesindeki hükme göre 740.000,00 TL kefalet limitleri nedeni ile müşterek borçlu ve müteselsil kefil sıfatı ile sorumlu olduğunu, takip talebi ile aradaki farkın faiz farkının davalının temerrüt tarihi ve kredilerin akdi ve faiz oranları dikkate alınmadan kat tarihinden itibaren %100 temerrüt faiz oranı üzerinden yapılan hesaplamadan kaynaklandığı anlaşılmıştır.
 
@@ -136,6 +148,8 @@ Davacının dayandığı HGK kararı ise kefilin aynı zamanda limit ipoteği il
 Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2022/1809 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/836504100)
 
 Noterliğinin 17.10.2019 tarihli ... yevmiye nolu ihtarnamesi keşide edildiği, taraflar arasında imzalanan sözleşmenin 12nci maddesinde iade edilse bile tebligatın ve ihtarnamenin yapılmış sayıldığının bildirildiği, davalı banka ve davalı kefile gönderilen ihtarnamenin 22.10.2019 tarihinde tebliğ edildiği, davalılara gönderilen ihtarnamenin tebliğ edilmesi karşısında temerrütlerin ihtarname ile verilen 1 günlük sürenin sonunda 24.10.2019 tarihinde gerçekleşmiş sayıldığı, TCMB üçer aylık dönemlerdeki basın duyurularına göre 01.10.2019 tarihinden geçerli olmak üzere gecikme faizinin yıllık %24 olarak belirlendiği, ihtarname ile 24.10.2019 tarihinde temerrüde düşüldüğü, ancak davacı banka tarafından yasal süre beklenmeksizin icra takibine geçildiği, uygulanacak faiz oranının temerrüt tarihine kadar akdi faiz oranı, 24.10.2019 temerrüt tarihinden itibaren temerrüd faiz olacağı, 17.10.2019 tarihinden 23.10.2021 tarihine kadar işleyecek akdi faiz oranı ile 116,58-TL asıl alacak hesaplandığı, hükme esas alınan Bilirkişi Raporu'nda hesap edilen asıl alacağın 131.134,38-TL olduğu, bu nedenle davalıların İstanbul ... İcra Dairesi'nin ...
 E sayılı icra takibine yapılmış olan itirazlarının iptali ile davacının davasının kısmen kabulüne, İstanbul ... İcra Dairesi'nin ... E sayılı icra takibinin 131.134,38-TL asıl alacak, 393,42-TL işlemiş faiz ve 19,67-TL BSMV ve 454,27-TL masraf olmak üzere toplamda 132.002,64-TL üzerinden devamına, 131.018,19-TL asıl alacağa takip tarihinden itibaren %39 oranında temerrüt faizi ve bu faizin %5 BSMV'nin işletilmesine, 116,19-TL asıl alacağa takip tarihinde itibaren yıllık %24 ve TCMB'ce 3 ayda bir deklare edilen değişen oranlarda temerrüt faizi ve bu faizin %5 BSMV'nin işletilmesine, 132.002,64-TL alacağın %20'si icra inkar tazminatının davalılardan müştereken ve müteselsilen alınarak davacıya ödenmesine, fazlaya dair taleplerin reddine..."gerekçesi ile, "1-)Davalıların İstanbul ... İcra Dairesi'nin ... E sayılı icra takibine yapılmış olan İTİRAZLARININ İPTALİ ile davacının davasının KISMEN KABULÜNE, İstanbul ... İcra Dairesi'nin ...

@@ -22,12 +22,16 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2014/7087 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119548500)
+
 1163 sayılı Kooperatifler Kanunu'nun 23. maddesi hükmüne göre, ortaklar bu Kanun'un kabul ettiği esaslar dahilinde hak ve yükümlülüklerde eşittirler. Bu nedenle, davalı kooperatifin taşıma yaptıracağı ortakları belirlemede eşitlik ilkesine uygun davranması gerektiğinden ortaklar arasındaki eşitlik ilkesinin ihlal edilip edilmediği üzerinde durulması gerekeceğinden, kooperatifçe diğer ortaklara taşıma işinin ne şekilde verildiğinin, diğer ortaklar yönünden de talep aranıp aranmadığının belirlenmesi gerekli olup, mahkemece yapılan inceleme bu yönü ile eksiktir.
 Bu nedenle, öncelikle talep tarihlerinde davacıların kooperatif amaçları doğrultusunda taşıma yapmaya uygun araçlarının bulunup bulunmadığı belirlenmeli, ardından kooperatifin, anasazleşmesi varsa ortaklara iş verilmesine ilişkin talimat veya yönergeleri ile diğer kayıtları üzerinde bilirkişi incelemesi yapılarak, diğer ortaklara ne şekilde iş verildiğinin, bu ortaklar yönünden de başvuru koşulu aranıp aranmadığının konusunda uzman bilirkişiden alınacak raporla denetime elverişli bir şekilde belirlenerek bir karar verilmesi gerekirken, anılan ilke göz ardı edilerek, davacıların iş ve yük için başvuruları bulunmadığı gerekçesiyle davanın reddine karar verilmesi doğru olmadığından kararın bozulması gerekirken yanılgılı değerlendirme ile onanmasına karar verilmesi doğru görülmediğinden davacılar vekilinin karar düzeltme isteminin kabulü ile Dairemizin 04.02.2014 gün ve 2013/9281 Esas, 2014/740 Karar sayılı onama ilamının ortadan kaldırılarak mahkeme kararının bozulmasına karar vermek gerekmiştir.
 
 SONUÇ: Yukarıda açıklanan nedenlerle, asıl ve birleşen davada davacılar vekilinin karar düzeltme isteminin kabulü ile Dairemizin 04.02.2014 gün ve 2013/9281 Esas, 2014/740 Karar sayılı onama ilamının ortadan kaldırılarak mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/6757 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118231600)
 
 Davacı vekili, davalı kooperatifin üyesi olan müvekkilinin .... kasabasında çiftçilik ile uğraştığını, kendisine ve babasına ait taşınmazlarda mısır ektiğini, ancak davalı kooperatif tarafından su verilmemesi sebebiyle mahsulün hasadı yapılmadan tarlada kuruduğunu, bu sebeple maddi zarara uğradığını, delil tespiti dosyasıyla da tespit ettirdiği bu zarardan davalının sorumlu olduğunu ileri sürerek, 14.887,80 TL maddi, 5.000,00 TL manevi, 3.500,00 TL destekleme bedeli ile 446,34 TL delil tespiti giderinin dava tarihinden itibaren yasal faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
 
@@ -47,6 +51,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin 
 
 ## Yargıtay 23. HD 2014/6523 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/117748900)
+
 Davacı vekili, davalılar ile müvekkilinin üyesi bulunduğu dava dışı S.S..... Yapı Kooperatifi arasında arsa payı karşılığı inşaat sözleşmesi imzalandığını, kooperatifin inşaatı bitirmesinin ardından ferdileşmeye geçtiğini ve tüm üyelere tapularının dağıtıldığını, ancak kendisine halen ikamet etmekte olduğu 8 no'lu bağımsız bölümün tapusunun verilmediğini, kooperatif genel kurulunda tapusunun almayan üyelerin arsa sahiplerine müracaat etmesi yönünde karar alındığını, tapunun devri amacıyla davalı arsa sahiplerine yapılan sözlü ihtarlardan sonuç alınamadığını ileri sürerek, 8 no'lu bağımsız bölümün tapu kaydının iptali ile müvekkili adına tescilini talep ve dava etmiştir.
 
 Davalılar M.. U.., davalı ile yapılmış bir sözleşme bulunmadığını, arsa sahiplerinin muhatabının kooperatif olduğunu, davacının aktif husumet ehliyeti bulunmadığını, dava dışı yüklenici kooperatifin yol, çevre düzenlemesi gibi işleri tamamlamadığını savunarak, davanın reddini istemiştir.
@@ -65,6 +71,8 @@ alınarak, oluşacak uygun sonuç dairesinde bir karar verilmesi gerekirken, eks
 SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, hükmün, re'sen BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/6307 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/117994100)
 
 Davacı vekili, davalı kooperatif tarafından davacıya isabet etmiş bulunan bağımsız bölümün tesliminin yapılmadığını, İstanbul 4.
 
@@ -86,6 +94,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2014/5960 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/120016200)
+
 Davacı vekili, kooperatif yönetim kurulunca yaptırılan bilirkişi incelemesi neticesinde, müvekkiline kur'a sonucu düşen daireye 7.200,00 TL tutarında şerefiye farkı belirlendiğini, anasözleşmesinde ve genel kurul kararlarında yer almamasına rağmen yönetim kurulunca şerefiye farkının sitenin çevre düzenlenmesinde harcanmasına karar verildiğini ileri sürerek, şerefiye farkından kaynaklanan alacağın faiziyle birlikte tahsilini talep ve dava etmiştir.
 
 Davalı vekili, davalının 15.02.2007 tarihli ortaklık senedini imzalayarak kooperatife üye olduğunu, ortaklık senedinin not kısmında dairelerin şerefiye paralarının kooperatif giderlerinde kullanılacağının belirtildiğini, davacının da diğer tüm üyeler gibi bu şartı kabul ederek kooperatife üye olduğunu savunarak, davanın reddini istemiştir.
@@ -104,6 +114,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin 
 
 ## Yargıtay 23. HD 2014/5849 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119458100)
+
 Mahkemece, iddia, savunma ve kısmen benimsenen bilirkişi raporuna göre, birleşen ihraç kararının iptali davası yönünden, davalı kooperatifin 11.05.2007 tarihli genel kurul toplantısında " aidatların oturan ve mülk sahiplerinden ayda 500,00 TL, dairesi olmayıp oturmayanlardan ayda 100,00 TL olarak alınmasına " karar verildiği, davacıların da ayrı ayrı üye olmaları sebebiyle kendilerine birer tane daire tahsis edildiğinin tarafların kabulünde olup ihtilafsız olduğu, 01.06.2009 tarihli ve 09.09.2009 tarihli bilirkişi raporlarında açıklandığı üzere, davacıların dairede oturmaları sebebiyle aylık 500,00 TL aidat ödemeleri gerektiği ve bu şekilde yapılan hesaplamaya göre, kooperatif tarafından gönderilen ihtarnamelerde belirtilen parasal yükümlülüklerin gerçeği yansıttığı, yasaya ve kooperatif anasözleşmesine uygun olduğu, davacılarca söz konusu kararın eşitlik ilkesine aykırı olduğunu iddia edilse de, 11.05.2007 tarihli genel kurul kararının iptali için herhangi bir dava açmadıkları ve kararın kendileri yönünden bağlayıcı olduğu, bu nedenle ihraç kararının yerinde olduğunun anlaşıldığı, asıl dava yönünden, davalı kooperatifin ferdileştirme sürecini tamamlamadığı ve tüzel kişiliğinin
 devam ettiği, bu itibarla, arsa sahibi, eski kooperatif yöneticisi ve yüklenici olan (davalı kooperatif dışındaki ) davalılara, davada husumet düşmediği, davalı kooperatif yönünden, ihraç kararının yerinde olduğu, kooperatiften ihraç edilen davacıların üyelik hakkına dayalı olarak talepte bulunamayacağı, kaldı ki, üyelikleri devam etse dahi, kooperatifin ferdileştirme sürecini tamamlamadığı, faaliyetinin devam ettiği ve alınan genel kurul kararlarının ( tahsise ilişkin ve aidatlara ilişkin ) iptali için bir dava açılmadığı ve geçerliliklerini koruduğu, kooperatife aidat borçları bulunduğu ve bu nedenle davanın reddi gerektiği belirtilerek, asıl ve birleşen davanın reddine karar verilmiştir.
 
@@ -115,6 +127,8 @@ olmadığının tespiti halinde konut yerine tazminat talep hakkı doğduğu kab
 SONUÇ: Yukarıda (2-a) numaralı bentte açıklanan nedenlerle, asıl davada davacılar vekilinin diğer temyiz itirazlarının reddine, (1-a) numaralı bentte açıklanan nedenlerle, birleşen davada davacılar vekilinin, (2-b) numaralı bentte açıklanan nedenlerle, asıl davada davacılar vekilinin temyiz itirazlarının kabulü ile hükmün asıl ve birleşen davada davacılar yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/5462 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119143100)
 
 Davacı, davalı kooperatife üye olduğu 2003 yılında daire fiyatlarının 30.000,00-40.000,00 TL arasında olduğunu, 2005 yılında bölgede konut fiyatlarının artması ile birlikte kooperatif yönetiminin herhangi bir genel kurul kararı olmaksızın daire fiyatlarını 80.000,00 TL'ye çıkardığını, tapu vermeme tehdidi ile üyelere senet imzalatıldığını, kooperatifin işleyişinde pek çok usulsüzlükler bulunduğunu, defterlerin üyelere gösterilmediğini, yüklenici ile yapılan anlaşmalar konusunda bilgi verilmediğini, kooperatife borcu olan üyelere haksız olarak 1. katlardan kur'a çektirildiğini, iki buçuk yıldır genel kurul yapılmadığından oturma ruhsatının halen alınmadığını, bu nedenle evin 2008 yılındaki değeri ile 2010 yılındaki değeri arasında 5.000,00 TL tutarında bir kayıp meydana geldiğini, bazı dairelerin değerlerinin çok altında satıldığını, bu durumun da üye başına ek maliyet getirdiğini, projenin dışına çıkılarak yapılan imalatların da maddi kayıplara neden olduğunu, tapunun verilmemesi nedeniyle bankadan para çekmesi gerektiğinden fazladan 12.000,00 TL ödeme yapmak zorunda kaldığını, oysaki yüklenici diğer davalının, bir kısım üyelere bankadan para çekmelerine lüzum kalmadan taksitle
 daire verdiğini, bunun da üyeler arasındaki eşitlik ilkesine aykırı olduğunu ileri sürerek, toplam 34.000,00 TL maddi zararının davalılardan tahsilini, kur'a çekiminin iptalini talep ve dava etmiştir.
@@ -136,6 +150,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı B.. I..'a
 
 ## Yargıtay 23. HD 2014/4514 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115573900)
+
 Davacı vekili, davalının müvekkili kooperatif üyesi olduğunu ve çekilen kur'ada kendisine D Zemin kat 18 nolu bağımsız bölümün düştüğünü, denetçi olması nedeniyle tahsis yapılamayan davalının tapusunun, alınan genel kurul kararı gereği satış yoluyla verildiğini, ancak 105.000,00 TL ödemesi gereken davalının, 81.600,00 TL ödemede bulunduğunu, bakiye kalan 24.000,00 TL ile 600,00 TL trafo katılım payını ödemediğini, başlatılan icra takibinin davalının itirazı üzerine durduğunu ileri sürerek, itirazın iptali ile davalının icra %20 oranında icra inkâr tazminatına mahkum edilmesini talep ve dava etmiştir.
 
 Davalı, davacı kooperatif üyesi olarak çekilen kur'ada kendisine D Blok Zemin kat 18 nolu bağımsız bölüm isabet ettiği halde tapuda başkasına devredildiğini 2009 yılında öğrendikten sonra aidat ödemediğini, D Blok Zemin Kat 17 nolu bağımsız bölümü ise genel kurul kararına göre ayrıca peşin bedelle satın aldığından borcu bulunmadığını, 18 nolu bağımsız bölümün adına tescil edilmesi halinde borcu ödeyeceğini, aksi durumda ödediği aidatların iadesi gerektiğini savunarak, davanın reddini istemiştir.
@@ -149,6 +165,8 @@ Bu itibarla; trafo bedeli ile ilgili bilirkişinin yaptığı incelemede tüm ü
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalının diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, diğer temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/3739 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113972600)
 
 Davacılar vekili, müvekkillerinden Y.. C..'in davalı SS. Yeni H...
 
@@ -168,6 +186,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalılar vekilinin temyiz itirazlar�
 
 ## Yargıtay 23. HD 2014/3452 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113761300)
+
 Davacı vekili, müvekkilinin davalı kooperatif üyesi olduğunu, ödemelerini tam olarak yaptığını, üyelik haklarını Melahat isimli ortaktan devraldığını, önceki ortak davalı G.. S..'nın açtığı dava sonucunda müvekkiline yapılan tahsisin iptaline karar verildiğini, diğer davalılar Z.. S.. ve M..
 
 …
@@ -186,6 +206,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin 
 
 ## Yargıtay 23. HD 2014/2994 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112937500)
+
 Davacılar vekili, müvekkillerinin davalı kooperatifin ortakları olduğunu, ortaklığa kabul edildikleri tarihten beri ortaklığın taraflarına yüklediği tüm sorumlulukları yerine getirdiklerini, müvekkillerinin davalı kooperatife 2011 yılı fındık ürünlerinin teslim alınması için başvurduklarını ancak ürünlerinin teslim alınmadığını, sözlü başvurular dikkate alınmadığından müvekkillerinden bir kısmının yazılı başvuruda bulunduğunu, davalı kooperatifin kuruluş amacına aykırı davranarak ve geçerli olmayan sebeplerle ürünü teslim almayarak kuruluş sözleşmesini ihlâl ettiğini ileri sürerek, 2011 yılı fındık mahsullerinin davalı tarafça teslim alınmadığının tespiti ile teslim alınma taleplerinin reddine dair 29.06.2012 tarihli kararın iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, 2006 yılı ürün borcundan dolayı bir kısım ortaklarca açılan itirazın iptali davalarının kooperatif aleyhine sonuçlandığını, kooperatifin tüm mal ve alacaklarına haciz konulduğunu, faaliyetlerinin hukuki ve fiili olarak durdurulduğunu, fındık alımı yapmasının imkânsız hale geldiğini savunarak, davanın reddini istemiştir.
@@ -200,6 +222,8 @@ Mahkemece, davalı kooperatifin 1163 sayılı Kooperatifler Kanunu'nun 23. madde
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı S.. A.. vekilinin temyiz itirazlarının kabulü ile hükmün davacı S.. A.. yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/1782 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/111463000)
 
 Davacı vekili, davalı kooperatifin ortağı olan müvekkilinin ihracına ilişkin yönetim kurulu kararının iptaline karar verilerek kesinleştiği halde müvekkiline daire teslim edilmediğini ileri sürerek, tahsis edilen dairenin teslimi, aksi halde dairenin rayiç değeri karşılığı şimdilik 8.000,00 TL ile diğer ortaklara daire teslim edildiği tarihten itibaren şimdilik 2.000,00 TL kira tazminatının tahsiline karar verilmesini talep ve dava etmiş, 15.01.2013 tarihli ıslahla 9.616,44 TL kullanım kaybı bedeli ile 48.897,36 TL ödemelerin güncel değeri olmak üzere 58.513,80 TL nin tahsiline karar verilmesini talep ve dava etmiştir.
 

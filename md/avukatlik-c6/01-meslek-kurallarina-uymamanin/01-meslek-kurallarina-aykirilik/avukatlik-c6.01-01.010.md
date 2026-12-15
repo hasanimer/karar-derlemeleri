@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2013/5157 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537337200)
+
 Davacı, davalı avukat ile imzalanan 24.07.1998 tarihli yazılı sözleşme gereğince davalının, şirkete ait dava ve icra dosyalarını takip ettiğini, şirket adına para tahsil etme yetkisi de bulunan davalının, 23.01.2002 tarihinde takip ettiği dosyalardan tahsil ettiği paraların bir kısmını zimmetine geçirdiğinin tespit edildiğini, bu durumun davalı tarafından 23.1.2002 tarihinde tanzim ve imza edilen yazılı belge ile de ikrar edildiğini, bu nedenle vekalet ilişkisinin aynı tarihte sona erdirildiğini, sözleşmeye göre davalıya peşin olarak ödenen vekalet ücretlerinin iadesi gerektiğini ileri sürerek, iadesi gereken 23.750,00 TL'nin, her bir dosya için tediye tarihinden itibaren işleyecek reeskont faiziyle birlikte tahsiline, birleşen davada ise, davalının şirket adına yapmış olduğu tahsilatlardan, zimmetinde bulundurduğu miktar nedeniyle 75.000,00 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı, cevap ve karşı dava dilekçesinde, 1994-2002 yılları arası 8 yıl süreyle şirketin sözleşmeli avukatlığını yatığını, bu işlerin bir kısmı için yazılı ve sözlü sözleşmeler gereğince ücretinin bir bölümünün peşin, diğer bölümünün ise iş bitiminde verildiğini, 23.01.2002 tarihli el yazılı beyanı ile 24.01.2002 tarihli liste ve tutanağın, 2001 yılında takip edilen ve sonlandırılan 205 adet icra dosyasına ait bulunduğunu, kendi payına düşen vekalet ücretlerini mahsup ettikten sonra davacı şirkete tediye edilen meblağların belirlendiğini, uhdesinde kalan bir miktarın söz konusu olmadığını, davacının 31.01.2002 tarihindeki azli üzerine işten el çektiğini, hak ettiği vekalet ücretlerinin ödenmesi için keşide etmiş olduğu ihtardan sonuç alamadığını, azlin haksız olduğunu, pek çok işten dolayı ücretlerini alamadığını ileri sürerek, asıl ve birleşen davanın reddine, fazlaya ilişkin hakları saklı kalmak üzere şimdilik 1.000,00 TL vekalet ücretinin 31.01.2002 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep etmiştir.
@@ -35,6 +37,8 @@ O halde davalı avukatın, gerek “müvekkilin nam ve hesabına tahsil ettiği 
 SONUÇ : Yukarda açıklanan nedenlerle, temyiz edilen hükmün, temyiz eden davacı-karşı davalı .... yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2013/963 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/249689000)
 
 Davacı, davalının 11.6.2007 tarihli vekaletnamesi ile vekil tayin edildiğini, davalı tarafından 18.5.2009 tarihindede azledildiğini, azilin haksız olduğunu ve davalı için takip ettiği yasal önalım konulu davayı davalı lehine sonuçlandırdığını ve müteakip icra dosyasınıda takip ettiğini ancak davalının haksız azli nedeniyle vekalet ve karşı vekalet ücretlerini ödenmediğinden bahisle, fazlaya ilişkin haklarını saklı tutmak kaydıyla 2007/237 esas sayılı dosya için 15.192,00 TL, 2006/3911 sayılı dosya için 100.TL vekalet ücretinin azil tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini istemiştir.
 
@@ -53,6 +57,8 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle hükmün davalı yararına BOZ
 …
 
 ## Yargıtay 13. HD 2012/21778 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/712882800)
 
 Davacı, davalının vekili sıfatıyla, ... 2.
 
@@ -77,12 +83,16 @@ SONUÇ : Yukarda 1. ve 2. bentlerde açıklanan nedenlerle temyiz edilen kararı
 
 ## Yargıtay 3. HD 2012/20915 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/507339300)
+
 Türkiye Barolar Birliği Meslek Kuralları'nın 43. maddesinde de, müvekkil adına alınan paralar ve başkaca değerlerin geciktirilmeksizin müvekkile duyurulacağı ve verileceği hükmü bulunmaktadır.Avukatın, yüklendiği iş nedeniyle tahsil ettiği parayı, bizzat müvekkiline veya onun yazılı talimatı ile gösterdiği kişiye vermesi esastır. Müvekkil adına alınan paraları geciktirmeksizin müvekkile duyurmak ve vermek zorunluluğunda olan avukatın, iş sahibine herhangi bir nedenle ulaşamaması halinde mahkemeden tevdi mahalli tayini istemesi ve yükümlülüğünü bu şekilde yerine getirmesi gerekir.
 
 Diğer taraftan; hapis hakkını kullanan avukatın, müvekkilin nam ve hesabına tahsil ettiği alacakları müvekkile geciktirmeksizin bildirmesi, hangi işten dolayı ve ne miktarda ücret ve masraf alacağı olduğunu açıklaması ve konu ile ilgili karşı tarafı bilgilendirdikten ve gerektiği durumlarda yapılacak hesaplaşmadan sonra, alacağı oranında hapis hakkını kullanması gereklidir. Esasen bu durum, avukatın müvekkiline hesap verme yükümlülüğünün de tabii bir sonucudur.Avukatın, müvekkili nam ve hesabına tahsil ettiği alacak ve değerlerden, ücret ve masraf alacağından fazla bir miktarını "hapis hakkı" adı altında elinde tutması, bu hakkın yasaya konuluş amacına aykırı olduğu gibi, avukatlık meslek kurallarına da aykırıdır.Somut olayda; davalı avukat tahsil ettiği paranın bir kısmını, müvekkilinin açık ve yazılı talimatı olmadığı halde bir başkasına ödemiş, müvekkilinin vekaletnamede yazılı adresine bildirimde bulunmamış, avukatlık mesleğinin gerektirdiği güven ve özenli davranma ilkelerine uygun davranmamış, hapis hakkını yasaya uygun şekilde kullanmamıştır.Mahkemece, yukarıda belirtilen ilkeler göz ardı edilerek;
 Avukatlık Yasasının 34. ve 134. maddeleri ile, meslek Kurallarının 43. maddesindeki hükümlere aykırı olarak; davalı avukatın, davacı adına tahsil ettiği paraların bir kısmını davacının bir yakınına ödediği; bir kısmını da vekalet ücretine mahsup ettiği gerekçesi ile davanın reddi yönünde hüküm tesisi usul ve yasaya aykırı olup, bu husus bozmayı gerektirmiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 08.10.2012 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 22. HD 2012/16710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83910700)
 
 Davacı vekili, davalı Z. T.'ün davacı şirketin büyük hissedarı ve yönetim kurulu başkanı olan E.
 
@@ -139,6 +149,8 @@ SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA …
 
 ## Yargıtay 13. HD 2012/7179 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755104300)
+
 Davacı, davalı avukatın, dava dışı annesi ...’un vekili olarak DSİ Genel Müdürlüğüne karşı açmış olduğu dava sonunda tazminata hükmedildiğini, ilamlı alacağın tahsili için başlatılan icra takibine konu alacağı, 22/05/2008 tarihli temlikname ile kendisinin temlik aldığını, davalının icra dosyasından 479.000,00 TL tahsilat yapmış olmasına rağmen, bu paranın sadece 300.000,TL’lik kısmını banka hesabına yatırdığını, bakiyesi olan 179.000,00 TL'lik kısmını ise kendi uhdesinde tuttuğunu, bu nedenle haklı olarak azledildiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, şimdilik 100.000,00 TL'nin 23/03/2009 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı, temlikten haberdar olmadığı gibi, temlik konusu alacağın tamamının vekil edene ait olmadığını, vekil sıfatıyla yapmış olduğu tahsilattan, vekalet ücreti ve yargılama giderlerinden kaynaklanan kendi alacağını mahsup ederek, bakiyesini davalı adına banka hesabına yatırdığını, davacının herhangi bir alacağı bulunmadığını savunarak, davanın reddini dilemiştir.
@@ -155,6 +167,8 @@ Nitekim, Avukatlık Kanununun 34. maddesinde, “Avukatlar, yüklendikleri göre
 SONUÇ: 1. bent gereğince tarafların diğer temyiz itirazlarının reddine, temyiz edilen hükmün, 2. bent gereğince davacı, 3. bent gereğince davalı yararına BOZULMASINA …
 
 ## Yargıtay 1. HD 2011/1711 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78877300)
 
 Davacı (2.birleşen davada davalı) İlhan; kayden paydaşı olduğu 779 ve 780 parsel sayılı taşınmazların takriben 15000 m2'lik kısmına davalı İsmet'in haksız olarak müdahale ettiğinin yapılan harici kadastral ölçüm sonucu ortaya çıktığını ileri sürerek, elatmanın önlenmesi ve ecrimisil isteklerinde bulunmuş; aleyhindeki davayı kabul etmediğini beyan etmiştir.
 
@@ -175,6 +189,8 @@ Hemen belirtmek gerekir ki; Avukatlık Kanununun 34.maddesinde "Avukatlar, yükl
 Davalı İ.. A..ın temyiz itirazlarının kabulü ile, hükmün açıklanan nedenden ötürü HUMK.'nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 13. HD 2010/13961 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773896500)
 
 Davacı, davalı Banka ile imzalamış olduğu 14.5.1998 tarihli avukatlık sözleşmesinin, 8.11.2006 tarihli ihtarla, davalı tarafından haksız olarak feshedildiğini, oysa ki tevdi edilen işleri gereği gibi yerine getirip, aylık ve üç aylık raporlarla davalıyı düzenli olarak bilgilendirdiğini, haksız fesih nedeniyle takipten yoksun bırakıldığı dava ve takip dosyaları üzerinden sözleşmede öngörülen ve yargı mercilerince lehine hükmedilecek olan toplam 96.875,56 YTL vekalet ücretinin ödenmesi gerektiğini, ne var ki, ücret alacağının tahsili için göndermiş olduğu 14.11.2006 tarihli ihtardan sonuç alamadığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, şimdilik 10.000,00 YTL avukatlık ücretinin 14.11.2006 tarihinden itibaren yasal faizi ile birlikte tahsiline karar verilmesini istemiş, ıslah dilekçesi ile de talep miktarını, 96.875,56 YTL’ye çıkarmıştır.
 
@@ -197,6 +213,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle temyiz edilen hük
 
 ## Yargıtay 13. HD 2010/12681 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773080100)
+
 Davacı, 3.12.2002 tarihinde verilen vekaletnameyle davalı şirkete 6 yıldan fazla hukuki danışmanlık hizmeti verdiği gibi, 20’den fazla davasını da takip ettiğini, takip ettiği işlerle ilgili tüm yargılama harç ve masraflarını da kendisinin karşıladığını, ne var ki yaptığı giderler ve vekalet ücretlerinin ödenmediğini, davalı şirket yetkilisi ile yapılan görüşmede, vekalet ücretleri ile harç ve masraflar nedeniyle toplam 152.337,00 TL alacaklı olduğunun belirlendiğini, bu nedenle davalı şirketin alacaklısı olduğu İzmir 13.
 
 …
@@ -216,6 +234,8 @@ Hemen belirtmek gerekir ki, Avukatlık Kanununun 166. maddesinde tanımlanan hap
 SONUÇ: Temyiz edilen hükmün, 1. ve 2. bentlerde açıklanan nedenlerle temyiz eden davalı (birleşen davada davacı) yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2010/4539 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537730400)
 
 Davacı vekili, davalı şirkete trafik sigortalı aracın, müvekkiline ait araca çarparak hasar meydana getirdiğini, davalıya sigortalı aracın sürücüsünün olayda tamamen kusurlu olduğunu belirterek 5.000 TL hasar bedeli ile 2.500 TL değer kaybı ve kazanç kaybı toplamı 7.500 TL'nin dava tarihinden işleyecek faiziyle davalıdan tahsilini talep etmiştir.
 

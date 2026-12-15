@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2023/1314 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936325400)
+
 Dava, genel kredi kapsamında alacağın tahsili istemi ile yapılan takibe vaki itirazın iptali istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle asıl borçlu yönünden davanın kısmen kabulüne, fazlaya ilişkin talebin reddine, kefil yönünden ise davanın kabulüne, karar verilmiştir.
 
 …
@@ -31,6 +33,8 @@ Bankanın, alacağının dava konusu takip tarihi itibariyle bilirkişi tarafın
 Açıklanan tüm bu hukuki ve maddi vakıalar karşısında; bilirkişi raporunun hüküm kurmaya ve denetime elverişli olmasına, asıl borçlu davalı şirket ile diğer borçlu davalı yönünden temel ilişkinin varlığının ispatlanmasına, davacı bankanın genel kredi sözleşmesine dayalı takibe konu alacağının sözleşme hükümlerine uygun olarak tespit edilmesine, asıl borçlu yönünden aşan kısıma ilişkin takibin yerinde görülmemesine, tespit edilen borcunun ödendiğini gösteren her hangi bir delil sunulmamasına, tahsilde tekerrür düşülmemesi gerektiğinin ve takip masraf ile takip tarihinden sonra yapılan ödemelerin icra müdürlüğünce dikkate alınması gerektiğinin belirtilmesine, tarafların iddia ve savunmaları ile dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin doğru nitelendirilmesine, hükmün dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, aşağıda belirtilen hususlar dışındaki sair istinaf itirazlarının reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 13. HD 2023/1277 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/930111300)
 
 Dava, davalıların imzaladığı ileri sürülen genel kredi sözleşmesi çerçevesinde, davalı asıl borçlu ve davalı kefiller hakkında başlatılan takibe yönelik itiraz sonucunda duran takibin devamı için açılan itirazın iptali davasıdır.
 
@@ -52,6 +56,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının (Temlik Alan Şirket) i
 
 ## İstanbul BAM 13. HD 2023/1255 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929991300)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 27/04/2023 tarih ve 2023/73 D.İş - 2023/98 Karar sayılı ek kararı ile: "Talep, takibe konu Genel Kredi Sözleşmesine dayanarak verilen ihtiyati haciz kararına itiraz istemine ilişkindir.İstanbul 2. Asliye Ticaret Mahkemesi'nin 2018/1779 D.iş ve 2018/1780 D.
 
 …
@@ -64,6 +70,8 @@ Noterliği'nin 04/12/2018 tarihli ... nolu kat ihtarı ve tebliğ şerhleri ile 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-İhtiyati haciz talep edenin istinaf talebinin KISMEN KABULÜ ile; İstanbul 8. Asliye Ticaret Mahkemesi'nin 27/04/2023 tarih ve 2023/73 D.İş - 2023/98 Karar sayılı ek kararının 6100 Sayılı HMK'nun 353/1-b2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2023/1254 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/925025000)
 
 …
 
@@ -79,6 +87,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 43. HD 2023/1236 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979679300)
+
 Dava, genel kredi sözleşmesi kapsamında kullandırılan kredinin ödenmemesi üzerine kredi alacağının kredi borçlusu ve kefilden tahsili istemi ile başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -93,6 +103,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 45. HD 2023/1235 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/941868400)
+
 İİK'nun 288.maddesinde, mahkemece geçici mühlet kararının ticaret sicili gazetesinde ve Basın-İlan Kurumunun resmi ilân portalında ilan olunacağı kesin olarak düzenlenmiştir. Alacaklıları alacaklarını bildirmeye davet başlıklı İİK 299.maddede; "Alacaklılar, komiser tarafından 288 inci madde uyarınca yapılacak ilânla, ilân tarihinden itibaren onbeş gün içinde alacaklarını bildirmeye davet olunur. Ayrıca, ilânın birer sureti adresi belli olan alacaklılara posta ile gönderilir. İlânda, alacaklarını bildirmeyen alacaklıların bilançoda kayıtlı olmadıkça konkordato projesinin müzakerelerine kabul edilmeyecekleri ihtarı da yazılır." Alacaklar hakkında borçlunun beyana daveti başlıklı İİK 300.maddede; "Komiser, borçluyu iddia olunan alacaklar hakkında açıklamada bulunmaya davet eder. Komiser, alacakların varit olup olmadığı hakkında borçlunun defterleri ve belgeleri üzerinde gerekli incelemelerde bulunarak bunların neticesini 302 nci madde gereğince vereceği raporda belirtir." Alacaklılar toplantısına davet başlıklı İİK 301.maddede;
 "Konkordato projesinin hazırlanması, alacakların bildirilmesi ve tahkiki tamamlandıktan sonra komiser, 288 inci madde uyarınca yapacağı yeni bir ilânla alacaklıları, konkordato projesini müzakere etmek üzere toplanmaya davet eder..." İİK'nun 302/6 maddesinde "Çekişmeli veya geciktirici koşula bağlı yahut belirli olmayan bir vadeye tabi alacakların hesaba katılıp katılmamasına ve ne oranda katılacağına mahkeme karar verir." hükümlerine yer verilmiştir. Bu çağrının amacı borçlunun pasif malvarlığı değerlerini açıklığa kavuşturmak ve konkordato görüşmelerinde oy kullanacak alacaklıları belirlemektir. Alacaklılar listesi, konkordatonun hazırlanmasında ve tasdik edilmesinde temel rol oynamaktadır. Bildirilmeyen alacaklar, konkordato sürecine etki edebilecek bir rol oynayamayacaklardır. İlanda bulunan önemli hususlardan birisi de alacaklarını bildirmeyen alacaklıların bilançoda kayıtlı olmadıkça konkordato projesinin müzakerelerine kabul edilmeyeceklerinin ihtar edilmesidir...
 
@@ -105,6 +117,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-... Bankası A.Ş., .
 
 ## Ankara BAM 21. HD 2023/1234 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939801600)
+
 Dava; genel kredi sözleşmesinden kaynaklanan alacağın tahsiline yönelik olarak başlatılan ilamsız icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -113,6 +127,8 @@ Somut olaya gelince; davacı banka ile .... Şti. arasında genel kredi sözleş
 Şubesinde yerinde inceleme yapıldığı, temerrüt tarihi itibariyle davacı bankanın uyguladığı fiili faiz oranlarının istenmesine rağmen bankaca fiili faiz oranlarının bankacı bilirkişiye verilmediğinden ve davacı bankaca sözleşmede kararlaştırılan akdi %18 faizden temerrüt tarihi itibariyle daha yüksek oranda faiz uygulandığı ispatlanamadığından akdi faizin %18'i üzerinden genel kredi sözleşmesinin 10.5.maddesine göre temerrüt faizinin %36 üzerinde bir faiz uygulanması gerektiği davacı bankaca ispatlanamadığından davacının buna ilişkin istinaf sebebi yerinde değildir. Ayrıca davacı bankanın takip talebinde asıl alacak olarak 316.092,81 TL talep edildiği, davalı ...'e çıkartılan kat ihtarı tebliğ edilemediğinden takip tarihi itibariyle temerrüte düştüğü, takip talebinde davacı bankaca herhangi bir akdi faiz talep edilmediği, açılan davanın takiple sıkı sıkıya bağlı olduğu da gözetilerek takip tarihi itibariyle davalı ...'ın 316.092.81 TL borçlu olduğu anlaşılmakla açılan davanın davalı ... yönünden kısmen kabul kısmen reddine yönelik ilk derece mahkemesi kararı usul ve yasaya uygundur.
 
 ## Ankara BAM 21. HD 2023/1184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947081400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili banka ile davalı şirket arasında imzalanan kredi sözleşmesine dayalı olarak müvekkili banka tarafından kredi kullandırıldığını, diğer davalı ...'ın sözleşmeleri müşterek borçlu ve müteselsil kefil sıfatıyla imzaladığını, sözleşmeden doğan yükümlülüklerin yerine getirilmemesi üzerine borçlulara 14.01.2020 tarihli ihtarname gönderilerek usulüne uygun mehil verildiğini, ihtarname ile verilen süre içerisinde de borçlarını ödememeleri üzerine davalılar hakkında Ankara 20.
 
@@ -131,6 +147,8 @@ Ankara 20. İcra Müdürlüğünün 2020/3238 Esas sayılı dosyasının incelen
 10/05/2021 tarihli bilirkişi raporunun incelenmesinde; kredi borçlusu tarafından kredi taksitinin ödenmemesi üzerine hesabın katedildiği, kat ihtarnamesinin davalılardan asıl borçlu şirkete ve davalı ...'a 15/01/2020'de tebliğ edildiği, verilen 1 günlük atıfet süresi sonunda temerrüt tarihinin 17/01/2020 tarihi olduğu, taraflar arasındaki genel kredi sözleşmesinin temerrüt faizine yönelik (4.2.) maddesindeki düzenlemede, "bankanın akdi faiz oranının TCMB'na bildirdiği en yüksek cari faiz oranın akdi faiz olarak uygulanacağı, temerrüt faizinin ise cari akdi faiz oranının %50 oranına ilavesi sureti ile bulunacağının" düzenlendiği, temerrüt tarihi itibari ile bankanın TCMB'na bildirdiği orana göre cari faiz oranının %22 olduğu, buna göre %50 ilavesi ile hesaplanacak %33 oranında temerrüt faizi isteyebileceği, buna göre bankanın takipte talep ettiği %33 temerrüt faizi oranının sözleşmeye uygun olduğu, davacı bankanın takip tarihi itibari ile 1.241.871,12 TL asıl alacak, 38.724,87 TL işlemiş faiz, 1.936,24 TL BSMV ve 3.001,24 TL noter masrafı olmak üzere toplam 1.285.533,47 TL alacağı ile 13.350 TL nakde dönüşen gayri nakdi alacağı olduğu bildirilmiştir.
 
 ## Adana BAM 9. HD 2023/1101 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/969430600)
 
 Yerel mahkemece verilen karar ile; "davalıların borçtan kısmen sorumlu oldukları ve davalıların takip tarihi itibari ile 104.446,06.TL ticari kredi kartı borcundan ve dava tarihi itibariyle 104.234,90.TL ticari kredi kartı borcundan sorumlu tutulabileceğinin bildirilmesi karşısında davanın kısmen kabulü ile davalıların Adana 1 İcra Müdürlüğü'nün ... esas sayılı takip dosyasına yaptıkları itirazın kısmen iptali ile takibin davalılar yönünden icra takip dosyası ve dava dilekçesi ile bağlı kalınarak 101.907,74.TL asıl alacak, 1.694,71.TL takip öncesi işlemiş faiz, 84,72.
 
@@ -163,6 +181,8 @@ Dava itirazın iptaline, talep ise ihtiyati haciz kararı verilmesine ilişkindi
 2-6100 sayılı HMK'nın 353/1-b-2. maddesi gereğince ANTALYA 4. ASLİYE TİCARET MAHKEMESİnin 27/02/2023 tarih ve .... Esas sayılı ARA KARARININ KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2023/1012 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/958484900)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Davacı ile davalı şirket arasında Genel Nakdi Ve Gayrinakdi Kredi Sözleşmesi imzalandığı, davalı gerçek kişilerinde kefil olarak sözleşmeyi imzaladıkları, borçlar ödenmediğinden hesabın kat edildiği, çekilen ihtara rağmen yine ödenmeyince icra takibi yapıldığı, davalılarca asıl alacak dışındaki işlemiş faiz, BSMV, masraf, vekalet ücreti ve faiz oranları ile gayrinakdi alacağa itiraz edildiği, yaptırılan bilirkişi incelemesi sonucu davacı tarafın talep edebileceği işlemiş faiz, BSMV, masraf, vekalet ücreti ve faiz oranları ile gayrinakdi alacak miktarı tespit edildiğinden tespit olunan bu değerler üzerinden davanın kısmen kabulüne , ..." karar verilmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2025/5162 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174347900)
+
 Davacı vekili dava dilekçesinde; müvekkili Şirket ile dava dışı ... Özel Güvenlik Hizmetleri Ltd. Şti.
 
 …
@@ -44,6 +46,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 h
 
 ## Yargıtay 9. HD 2025/4671 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173587400)
+
 Davalı vekili cevap dilekçesinde; davacının 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu'na 7438 sayılı Kanun ile eklenen geçici 95. madde kapsamında emekliliğini talep ederek kendi isteği ile iş sözleşmesini sonlandırdığını, sözü edilen düzenlemeden faydalanmak isteyenlerin hak kaybına uğramamaları, başvuru yaptıkları ay itibarıyla emekli maaşına hak kazanmaları için salt bilgilendirme amaçlı e-posta gönderildiğini, işçilere gönderilen e-posta içeriğinde hiçbir zorlama söz konusu olmayıp emeklilik imkânından faydalanma düşüncesinde olanlar ibaresi ile başvurunun kişilerin ... iradelerine bırakıldığını, dolayısıyla çalışanlar üzerinde baskı yapılmadığını, davacının irade fesadı iddiasının ve sair iddialarının gerçeği yansıtmadığını savunarak davanın reddini istemiştir.
 
 …
@@ -62,6 +66,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 h
 
 ## Yargıtay 9. HD 2025/4670 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173586100)
+
 Davalı vekili cevap dilekçesinde; davacının 5510 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu'na 7438 sayılı Kanun ile eklenen geçici 95. madde kapsamında emekliliğini talep ederek kendi isteği ile iş sözleşmesini sonlandırdığını, sözü edilen düzenlemeden faydalanmak isteyenlerin hak kaybına uğramamaları, başvuru yaptıkları ay itibarıyla emekli aylığına hak kazanmaları için salt bilgilendirme amaçlı e-posta gönderildiğini, işçilere gönderilen e-posta içeriğinde hiçbir zorlama söz konusu olmayıp "emeklilik imkânından faydalanma düşüncesinde olanlar" ibaresi ile başvurunun kişilerin ... iradelerine bırakıldığını, dolayısıyla çalışanlar üzerinde baskı yapılmadığını, davacının irade fesadı iddiasının ve sair iddialarının gerçeği yansıtmadığını savunarak davanın reddini istemiştir.
 
 …
@@ -79,6 +85,8 @@ iddiası ve arabulucunun tarafsız olmadığının somut olarak ispat edilemedi�
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2025/1483 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125776200)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 10.08.2016 - 16.09.2017 tarihleri arasında davalı ... şahıs şirketinde, 10.10.2018 - 13.01.2022 tarihleri arasında ise davalı ... Hafriyat Şirketinde çalıştığını, 13.01.2022 tarihinde sebepsiz olarak işten çıkarıldığını, akabinde asıl şirkette işe başlatılacağına dair söylemler ile iradesi sakatlanarak arabulucuda anlaşmaya zorlandığını, müzakerelerin arabuluculuk usulüne uygun şekilde, tarafsız olarak devam etmediğini, son tutanakta düzenlendiği yer olarak “...Üniversitesi 15 Temmuz Şehitler Kampüsü Hukuk Fakültesi 7. Kat 714 ...
 
@@ -104,6 +112,8 @@ Yukarıda yapılan açıklamalara göre, arabuluculuk yoluyla yapılan anlaşman
 
 ## Yargıtay 9. HD 2025/347 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125660300)
+
 Davacı vekili dava dilekçesinde; iş sözleşmesinin işveren tarafından müvekkilinin iradesi sakatlanarak sonlandırıldığını, davacı ile davalı Şirket arasında imzalanan ihtiyari arabuluculuk anlaşma son tutanağında belirtilen tutarın müvekkilinin hak ettiği miktardan çok daha düşük olduğunu, arabuluculuk sürecinin usulüne uygun yürütülmediğini ileri sürerek ihtiyari arabuluculuk son tutanağının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -122,6 +132,8 @@ Dosyada mevcut arabuluculuk anlaşma tutanağından, davacının aynı gün içi
 
 ## Yargıtay 9. HD 2025/16 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120256000)
+
 Davacı vekili asıl dava dilekçesinde; müvekkilinin 12.02.2011 tarihinde alt işverenler nezdinde elektrik arıza işinde çalışmaya başladığını, sözleşmenin müvekkili tarafından haklı nedenlerle feshedildiğini ileri sürerek kıdem tazminatı ile fazla çalışma, ulusal bayram genel tatil, yıllık izin, asgari geçim indirimi alacaklarının davalı ...'tan tahsilini, birleşen dava dilekçesinde ise; birleşen davanın davalıları ile davacı arasında düzenlenmiş olan 15.02.2019 tarihli ihtiyari arabuluculuk tutanağının iptalini talep etmiştir.
 
 …
@@ -133,6 +145,8 @@ Davacı vekili asıl dava dilekçesinde; müvekkilinin 12.02.2011 tarihinde alt 
 \- 6325 sayılı Kanun'un 18/5 hükmüne göre açık hüküm nedeniyle, arabuluculuk anlaşma tutanağına bağlanan konularda sahtelik, irade fesadı veya arabuluculuk sürecinde usulsüzlük iddiasında bulunarak dava açmak isteyen kimse öncelikle müstakil bir arabuluculuk anlaşma tutanağının iptali davası açmalı, eğer tutanağın iptaline karar verilir ve bu karar kesinleşirse ancak bu kesinleşmeden sonra arabuluculuk anlaşma tutanağına konu hususlarda dava açılabilmelidir.
 
 ## Yargıtay 9. HD 2024/15379 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118382700)
 
 Davalı vekili cevap dilekçesinde; ...Holding AŞ ve bünyesindeki tüm grup firmalara Kayseri Cumhuriyet Başsavcılığınca yürütülen 2014/21792 sayılı FETÖ/PDY soruşturması kapsamında; Kayseri 2. Sulh Ceza Mahkemesi ve Kayseri 2.
 
@@ -147,6 +161,8 @@ kaldırılarak yeniden esas hakkında hüküm kurulmak suretiyle davanın reddin
 Arabuluculuk yoluyla yapılan anlaşmanın iptaline yönelik dava niteliği itibarıyla bir tespit davasıdır. Bu dava ile borçlar hukuku sözleşmesi niteliğindeki anlaşmanın geçersizliğinin tespiti istenmektedir. Her tespit davasında olduğu gibi burada da 6100 sayılı Kanun'un 106 ncı maddesi uyarınca güncel hukuki yararın varlığı aranacaktır. Davacı söz konusu davayı açmakta güncel hukuki yararının varlığını ortaya koymak durumundadır.
 
 ## Yargıtay 9. HD 2024/14020 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1079819100)
 
 Davacı vekili dava dilekçesinde; müvekkili ile birlikte diğer işçilere imzalatılan seri mahiyetteki ihtiyari arabuluculuk tutanaklarının ihtiyarilikten uzak olup mecburiyetle imzalattırıldığını, birçok işçinin davalı işyerinden servislerle toplu bir şekilde alınarak gruplar hâlinde arabulucunun çalışma ofisine götürüldüklerini ve hazır olan tutanakların bir dakika içerisinde arabuluculuk sürecindeki aşamalar gözetilmeden imzalattırıldığını, iş sözleşmesinin devamı açısından bu tutanakların imzalanması gerektiği ve imzalayanlara bir aylık ücret kadar ücret verileceğinin söylendiğini, müvekkiline arabuluculuk tutanağının bir suretinin verilmediğini, müvekkilinin UYAP vatandaş portal üzerinden 21.06.2022 tarihinde giriş yaptığında anlaşma ile neticelenen tutanağın kendisine imzalatıldığını öğrendiğini, oysaki müvekkilinin böyle bir iradesi olmadığını, iradesinin davalı tarafından sakatlandığını, davalı işverenin kendi vekilini tüm işçilere imzalatılan arabuluculuk tutanaklarında arabulucu tayin ettiğini, arabuluculuk sürecinin tamamen işverenin dikteleriyle yürütüldüğünü, gerekli bilgilendirme ve açıklamalar yapılmadan arabuluculuk sürecinin aşamaları atlanarak ve kanun gereği yasaklı
 olması gereken arabuluculu tarafından sürecin yürütüldüğünü, hem gabin hem irade sakatlığı hâlinin mevcut olduğunu beyan ederek 30.11.2020 tarihli ve 2020/173503 numaralı ihtiyari arabuluculuk anlaşma belgesinin iptaline karar verilmesini talep etmiştir.
@@ -169,6 +185,8 @@ Arabulucu olarak görevlendirilen kimse tarafsızlığından şüphe edilmesini 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2024/10319 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066829800)
 
 Davacı vekili dava dilekçesinde; davacının davalılardan asıl işveren ..., ... ve ... Şirketleri Adi Ortaklığı işyerinde diğer davalı alt işveren ... Yapı Madencilik ve İş Makinaları San. ve Tic.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2023/1198 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909982500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Tekmil dosya mündericatı birlikte değerlendirildiğinde; "...Dava, davacı kooperatif üyelerinin davalı kooperatif aleyhine açmış olduğu kooperatif ana sözleşmesi gereğince davalı kooperatifin davacı üyelere taahhüt ettiği taşınmazların davalılara devri kapsamında talep edilmiş tapu iptali ve tescil talebine ilişkindir.
 
 …
@@ -38,6 +40,8 @@ HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin i
 
 ## Erzurum BAM 3. HD 2023/1184 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933400300)
+
 İlk Derece Mahkemesince, yapılan yargılama toplanan deliller ve tüm dosya kapsamına göre, " Mahkememizin 2017/488 esas sayılı dosyasında; ...Tüm dosya kapsamı, 17/07/2019 tarihli kooperatif hesap uzmanı bilirkişi raporu, tekmil dosya kapsamı, alınan 13/10/2020 tarihli ek bilirkişi raporu gözönünde bulundurularak, davacıların asıl mahkeme dosyasında açılmış olan 2015/...
 
 …
@@ -53,6 +57,8 @@ Davalı kooperatiften ihraç edildiklerine dair 06/01/2015 tarih ve 55 sayılı 
 
 ## İstanbul BAM 17. HD 2023/1109 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/950579400)
+
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince, ihraç kararına konu Üsküdar ... Noterliğinin 26.02.2016 tarih ve ... yevmiye nolu ikinci ihtarnamesinde, 1 ay yerine 30 günlük süre verilmesi ve ihtarın tebliğ edildiği Mart ayının 31 gün olması nedeniyle ihtarın geçersiz olduğu gerekçesiyle davanın kabulü ile, davalı kooperatifin, davacının ihracına ilişkin 05/04/2016 tarih ve 2016/1 sayılı kooperatif yönetim kurulu kararı ile bu kararı onaylayan 10/06/2017 tarihli genel kurul toplantısının genel kurulun onayına sunulan 2 numaralı kararının iptaline dair karar verilmiştir.
 
 …
@@ -61,6 +67,8 @@ Davalı kooperatiften ihraç edildiklerine dair 06/01/2015 tarih ve 55 sayılı 
 Ayrıca genel kurulda itiraza konu edilen davacı hakkındaki yönetim kurulu kararının dayanağı, ihtarlara rağmen borcun ödenmemesi olduğundan ihtarların usul ve yasaya uygun olup olmadığının denetimi zorunluluk arzettiğinden davalı vekilinin, davacının sadece eşitlik ilkesine aykırılık sebebiyle iptal talebinde bulunduğu iddiası ile yine üyelikten çıkarma kararına yönelik işbu itiraz davasının niteliği dikkate alındığında davalı vekilinin genel kurul kararının ancak şeklen incelenebileceğine yönelik iddiası da yerinde değildir.Açıklanan sebeplerle, ilk derece mahkemesince tesis edilen kararda usul ve yasaya aykırılık bulunmadığı anlaşılmakla davalı vekilinin istinaf başvurusunun reddine dair aşağıdaki hüküm kurulmuştur.
 
 ## Ankara BAM 21. HD 2023/1053 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915637800)
 
 Davacı vekili dava dilekçesinde özetle; davacılar ... ve ...'ın terkin edilen ve ihyasını talep ettikleri ... Turizm Ticaret ve Pazarlama Ltd. Şti. unvanlı şirkette kurucular ve pay sahipleri olduğunu, davacılar dışında başka bir pay sahibi bulunmadığını, şirketin terkininden sonra davacılar yapılandırılan borçlarını ödediklerini ve araç üzerindeki hacizlerin kaldırıldığını, davacılar aracı kendi üzerlerine almak istediklerinde aracın şirket üzerine kayıtlı olması sebebiyle herhangi bir işlem yapamayacaklarını öğrendiklerini ve bu konuda mağdur olduklarını belirterek Ankara Ticaret Sicili Müdürlüğü sicilinde kayıtlı ...
 
@@ -78,6 +86,8 @@ Maddesinde Müdürlüklerce sayılı sebeplerle münfesih olan şirketlerin beli
 Davalı temsilcisinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2023/808 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897931400)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; davalı Kooperatifin 30.06.2002 tarihli 2001 yılı olağan genel kurul toplantısında kooperatife ait dükkânlara m2'si 300,00-TLdan az olmamak üzere şartlı üye kaydedilmesi yönünde yönetim kuruluna yetki verildiği, kooperatif yönetim kurulu tarafından alınan 04.07.2002 tarih 126 sayılı kararı ile genel kurul kararlarına uygun olarak dükkânların m2 satış fiyatının 350,00-TL olarak belirlendiği, kooperatif yönetim kurulunun 26.08.2002 tarih 129 sayılı kararı ile davacının davalı kooperatife peşin (sabit) fiyatlı ortak olarak kaydedildiği, ihraç prosedürünün işletildiğine veya alınan genel kurul ve yönetim kurulu kararlarının iptal edildiğine dair herhangi bir belgeye yada kesinleşmiş mahkeme kararına rastlanmadığı, davacının davalı kooperatifin peşin (sabit) ödemeli ortağı olduğu ve davacının kooperatife normal aidat ödeme yükümlülüğü bulunmadığından, genel kurulun yönetim kuruluna vermiş olduğu yetki ile davacının davalı kooperatife sabit ödemeli ortak olmak suretiyle kooperatif üyesi olduğu, belirtilerek; davanın kabulüne, karar verilmiştir.
 
@@ -101,6 +111,8 @@ Davalının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddes
 
 ## İzmir BAM 11. HD 2023/687 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889940600)
+
 Dava, kooperatif üyeliğinin düşürülmesine ilişkin yönetim kurulu kararının iptali ve davacıya tahsis edilen konutun tapuda müvekkili adına tescili istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kısmen kabulüne, davacının davalı kooperatif ortaklığının düşürülmesine ilişkin yönetim kurulu kararının iptaline, davacıya tahsis edilen taşınmazın davacı adına tescili isteminin ise reddine karar verilmiştir.
 
 …
@@ -112,6 +124,8 @@ Kooperatifler Kanunu'nun 16. maddesinde "Kooperatif ortaklığından çıkarılm
 Taraf vekillerinin istinaf başvurularının Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2023/685 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912405000)
 
 …
 
@@ -128,6 +142,8 @@ H Ü K Ü M: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf başv
 
 ## İstanbul BAM 17. HD 2023/628 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/900636500)
+
 Dava kooperatif üyeliğinden ihraç kararının iptali istemine ilişkindir.
 
 …
@@ -139,6 +155,8 @@ Somut olayda, davacının 10/01/2017 tarihli üyelik başvurusu üzerine davalı
 adet bononun davalı tarafından davacıya teslim edildiği dosya kapsamı ile sabit olup esasen bu hususlarda bir uyuşmazlıkta bulunmamaktadır. Davalı kooperatif tarafından davacıya keşide edilen Beşiktaş ... Noterliğinin 13.07.2017 tarih ve ... yevmiye sayılı ihtarnamesi ile, yüklenicilik ve danışmanlık sözleşmenin 9. maddesine göre plan tadili işlemlerinin 6 ayda tamamlanması gerektiği belirtilerek bu hususta yapılan çalışmalarla ilgili bilgi verilmesi ve söz konusu işin süresinde tamamlanması istenmiş olup Beşiktaş ... Noterliğinin 15/08/2017 tarih ve ... yevmiye sayılı ihtarnamesi ile ise, işin ifası için belirlenen 6 aylık sürenin sona ermesi sebebiyle sözleşmenin haklı nedenle feshedildiği, bonoların sebepsiz kaldığından bahisle tahsis olunan 100 adet üyeliğin de geçersiz hale geldiği belirtilerek iptal olunduğu bildirilmiştir. Davalı kooperatif tarafından davacıya keşide edilen Beşiktaş ...
 
 ## İstanbul BAM 45. HD 2023/552 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883621500)
 
 Dava, kooperatif üyelik aidatında talep edilen gecikme faiz oranının yasal faiz oranı olarak düzeltilmesi istemine ilişkindir.
 

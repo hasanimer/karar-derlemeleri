@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2012/10447 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054552500)
+
 Dava, kira alacağının tahsili amacıyla, kefil aleyhine yapılan takibe, davalı kefilin itiraz etmesi üzerine itirazın iptaline ilişkindir.
 
 …
@@ -36,6 +38,8 @@ Taraflar arasındaki yazılı kira sözleşmesinin, hususi şartlar bölümünde
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2012/8349 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053732500)
 
 Dava, itirazın iptali istemine ilişkindir.
 
@@ -55,6 +59,8 @@ SONUÇ: Yukarıda, 2 nolu bentte açıklanan nedenlerle davalılar vekilinin kir
 
 ## Yargıtay 6. HD 2012/6967 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/558626900)
+
 Dava, kira alacağının tahsili için yapılan icra takibine itirazın iptali istemine ilişkindir.
 
 …
@@ -67,6 +73,8 @@ SONUÇ:Yukarıda 2.bentte yazılı nedenlerle davacı vekilinin davalı ... ve .
 
 ## Yargıtay 6. HD 2012/3488 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564716200)
+
 Davacı kiralayan ile dava dışı ... Kuyumculuk İnş Teks. Turz. İht. İhr. San. ve Tic. Ltd. Şti. arasında düzenlenen 1.3.2005 başlangıç tarihli ve beş yıl süreli kira sözleşmesi ile kiralanan yıllık net 75.000 Dolar bedelle sözü edilen şirkete kiralanmış, davalı bu sözleşmeyi kefil sıfatı ile imzalamıştır. Sözleşmenin özel şartlar bölümü 12. maddesinde kefilin sorumluluğunun kira ilişkisi devam ettiği müddetçe devam edeceği, 14.maddesinde de, işbu kira sözleşmesinden doğan mali yükümlülüklerden ve kira sözleşmesinin tüm maddelerinden kiracılar ve müteselsil kefillerin bundan sonra bu kira sözleşmesine kiracı için kefil olacakları, şahsen ve müteselsilen yükümlülüklerin tamamından sorumlu olacakları, müteselsil kefilin sorumluluğunun bir yıllık kira dönemine ilişkin bu sözleşmede doğmuş ve doğacak tüm kira borçlarını kapsayacağı, kira sözleşmesi uzadıkça kefilin sorumluluğunun devam edeceği kararlaştırılmıştır. Bu şartlar geçerli olup tarafları bağlar …
 
 …
@@ -74,6 +82,8 @@ Davacı kiralayan ile dava dışı ... Kuyumculuk İnş Teks. Turz. İht. İhr. 
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2012/2282 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/574243700)
 
 Davacı vekili, dava dilekçesinde, müvekkiline ait taşınmazın ... Tekstil İnşaat San.Tic.Ltd.Şti. tarafından 01.01.2002 başlangıç tarihli ve 1 yıl süreli kira sözleşmesi ile kiralandığını, kiracı şirketin kiralananı kullandığı döneme ilişkin elektrik borcunu ödemeden 2004 yılı Mayıs ayında tahliye ettiğini ve elektrik bedellerinin davacı tarafından ödenmesi sebebiyle kefiller hakkında icra takibi başlatıldığını, davalı kefillerin itirazı üzerine takibin durduğunu belirterek itirazın iptaline karar verilmesini istemiştir.
 
@@ -84,6 +94,8 @@ Takipte dayanılan ve hükme esas alınan 01.01.2002 başlangıç tarihli ve 1 y
 SONUÇ:Yukarıda açıklanan nedenlerle davalılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2012/1903 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053324100)
 
 Dava, hor kullanma tazminatı ve mahrum kalınan kira bedelinin tahsili istemine ilişkindir.
 
@@ -97,10 +109,14 @@ SONUÇ: Hükmün yukarıda açıklanan 2 ve 3 nolu bentlerde yazılı nedenle BO
 
 ## Yargıtay 3. HD 2012/1814 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620767500)
+
 Kira sözleşmesi hükümlerine göre; kefilin, kefaletinin müteselsil olduğu ve aylık kira parasının zamanında ödenmemesi halinde, kira dönemi sonuna kadar işleyecek olan tüm kiraların muaccel hale geleceği kararlaştırılmıştır.Kira sözleşmesindeki muacceliyet şartı geçerlidir. Ancak kira dönemi sonuna kadar olan kira parasından sorumluluk taşınmazın dönem sonuna kadar kullanılması şartına bağlıdır. Davalının taşınmazın Aralık ayında yeni bir kişiye kiraya verildiğini savunduğu ve kira bedeline ilişkin ödeme dekontlarını dosyaya sunduğu anlaşılmaktadır. Davalı tarafın sunduğu belgeler mahkemece değerlendirilerek, kiralananın aralık ayından önce yeniden kiraya verildiği davalı tarafça kanıtlanamadığı da nazara alınarak; davalının kira bedellerinden sorumlu olduğu dönem ve miktar belirlenmelidir.Ayrıca; davalı, Şubat ve Mart aylarına ilşikin kira bedelini ödediğini yazılı belgeyle ispat edememiştir. Ne var ki, davalı cevap dilekçesinde "her türlü yasal delil" demek suretiyle yemin deliline dayanmıştır.
 Mahkemece, davalıya, davacıya yemin teklif etme hakkı olduğu hatırlatılmalı ve mahkemece hasıl olacak sonuca uygun bir karar verilmesi gerekmektedir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.
 
 ## Yargıtay 6. HD 2012/147 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687883000)
 
 Dava, kiralananın temerrüt nedeni ile tahliyesi ve kira alacağının tahsili istemine ilişkindir.
 
@@ -112,6 +128,8 @@ SONUÇ: Yukarıda (1) nolu bentte yazılı nedenlerle hükmün tahliyeye ilişki
 
 ## Yargıtay 6. HD 2011/16000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060845700)
+
 Dava, işyeri ihtiyacı nedeniyle kiralananın tahliyesine ilişkindir.
 
 …
@@ -121,6 +139,8 @@ Davada dayanılan ve hükme esas alınan 20.07.1999 başlangıç tarihli ve bir 
 SONUÇ: Yukarıda 2. bentte açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2011/13942 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059819800)
 
 Dava kira alacağının tahsili amacıyla başlatılan icra takibine itirazın iptali istemine ilişkindir.
 
@@ -138,6 +158,8 @@ SONUÇ: Yukarıda (2) nolu bentte açıklanan nedenlerle hükmün BOZULMASINA �
 
 ## Yargıtay 6. HD 2011/13199 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061413000)
+
 Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere, temerrüt olgusunun gerçekleşmesine, 1.4.2009 başlangıç tarihli ve iki yıl süreli kira sözleşmesini müşterek borçlu ve müteselsil kefil sıfatıyla imzalayan ...'ın sorumluluğunun devam etmesine göre temyiz eden davalı kefil ...'ın tüm, davalı kiracı ...'ın aşağıdaki bendin kapsamı dışında kalan temyiz itirazları yerinde değildir.
 
 …
@@ -145,6 +167,8 @@ Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, te
 SONUÇ:Yukarıda 1. bentte yazılı nedenle kararın tahliyeye ilişkin bölümünün ONANMASINA …
 
 ## Yargıtay 6. HD 2011/8957 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17141800)
 
 Davacı alacaklı tarafından davalı borçlu hakkında kira alacağının tahsili amacıyla tahliye istekli olarak başlatılmış olan icra takibine davalı borçlunun itirazı üzerine davacı alacaklı İcra Mahkemesine başvurarak itirazın kaldırılmasını istemiştir. Mahkemece istemin reddine karar verilmesi üzerine karar davacı alacaklı tarafından temyiz edilmiştir.
 
@@ -158,6 +182,8 @@ Sonuç: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile HUMK
 
 ## Yargıtay 6. HD 2011/7064 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057914900)
+
 Dava itirazın kaldırılması, tahliye ve icra tazminatı istemine ilişkindir.
 
 …
@@ -169,6 +195,8 @@ Sözleşme koşullarına göre davalı kefillerin sorumluluğu sözleşme süres
 SONUÇ: Yukarıda 2 ve 3 nolu bentte açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 6. HD 2011/6740 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057815500)
 
 Davacı kiralayan haksız fesih sebebiyle mahrum kalınan ve ödenmeyen kira alacakları, hor kullanım tazminatı ve ödenmeyen aidat tutarlarının davalılardan müşterek ve müteselsilen tahsilini istemiş, kiracı davalı ise birleşen davada; 1500 TL depozito, 1750 TL emlakçı komisyon bedeli ile 1750 TL pimapen yaptırma bedelinin davacı kiralayandan tahsilini istemiştir. Mahkemece asıl davada 7.990.00 TL alacağın davalılardan müştereken ve müteselsilen tahsiline, fazlaya ilişkin talebin reddine, birleşen davada ise 2.430.00 TL'nin davacıdan tahsiline karar verilmiş, hüküm davalılar vekilince temyiz edilmiştir.
 
@@ -182,6 +210,8 @@ SONUÇ:Yukarıda 2. bentte açıklanan nedenlerle hükmün davalılardan ... yar
 
 ## Yargıtay 6. HD 2011/2758 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058440700)
+
 Dava kira alacağının tahsili amacıyla başlatılan icra takibine itirazın kaldırılması, tahliye ve %40 tazminat istemine ilişkindir.
 
 …
@@ -194,12 +224,16 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle kararın borçlu ... hakk
 
 ## Yargıtay 6. HD 2011/2241 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056669800)
+
 Bu şartlar geçerli olup, tarafları bağlar. Sözleşmeyi ... Turizm İnşaat Gıda Petrol Ürünleri San.Tic.Ltd.Şti. kiracı, ... müşterek müteselsil kefil sıfatıyla imzalamıştır. Davacı alacaklı, davalılar hakkında 9.3.2010 tarihinde başlatmış olduğu icra takibinde 2009 yılı kira bedeli 12500 Euro, bu döneme ait 1500 Euro işlemiş faiz ile 2010 yılı kira bedeli 12500 Euro ve 250 Euro işlemiş faiz olmak üzere toplam 26.750. Euro karşılığı 55.998,45 TL'nin tahsilini istemiş, davalı borçlular vekili süresinde yaptığı kısmi itirazında 2010 yılı kira bedeli 12500 Euro'nun 30.7.2010 tarihinde ödenmesi gerektiğinden alacağın muaccel olmadığını bildirmiştir. İİK.'nun 269/1. maddesinin yollamasıyla uygulanması gereken Borçlar Kanunu'nun 260. Maddesi gereğince borcun istenebilmesi için öncelikle borcun muaccel olması gerekir.
 Takibe konu 2010 yılı kira bedelinin 13.6.2006 tarihli kira sözleşmesine göre ödeme günü 30.7.2010 tarihi olup henüz istenebilir hale gelmediğinden itirazın kaldırılması isteminin reddine karar verilmesi gerekirken yazılı şekilde hüküm kurulması ve Borçlar Kanunu 484 maddesi gereğince kefilin kefaletinin kira süresiyle sınırlı olduğunun gözetilmemesi doğru görülmediğinden kararın bozulması gerekmiştir.
 
 SONUÇ:Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 3. HD 2010/13030 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968815200)
 
 Dava, kiralanan meskenin kötü kullanımı nedeniyle tazminat istemine ilişkindir.
 
@@ -212,6 +246,8 @@ BK.nun 484. maddesine göre kefaletin geçerliliği yazılı şekilde olmasına 
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 6. HD 2010/12620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064528400)
 
 Dava, temerrüt nedeni ile tahliye istemine ilişkindir.
 
@@ -229,6 +265,8 @@ SONUÇ:Kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 6. HD 2010/12349 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064835000)
+
 Dava kira alacağı nedeniyle haciz ve tahliye istekli olarak davalılar aleyhine başlatılan icra takibine davalıların itiraz etmesi üzerine davacı tarafça icra mahkemesinde açılan itirazın kaldırılması ve kiralananın tahliyesine ilişkindir.
 
 …
@@ -245,11 +283,15 @@ SONUÇ:yukarıda 1.bentte yazılı nedenlerle kiralananın tahliyesine ilişkin 
 
 ## Yargıtay 6. HD 2010/10220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061328800)
+
 Takibe dayanak yapılan ve hükme esas alınan1.7.2005 başlangıç tarihli ve bir yıl süreli taraflar arasında uyuşmazlık bulunmayan kira sözleşmesini davalılardan ... kefil sıfatıyla imzalamıştır.Sözleşmenin 18 maddesinde "Kefilin kefaleti müşterek ve müteselsil olup, kefil kontratın ilk yapıldığındaki kira dönemi ve belirlenen süre için kefaletin mevcudiyetinin devamını beyan ve imzası ile kabul ve taahhüt eder”şartı bulunmaktadır.Sözleşmenin bu hükmünden kefilin sözleşme süresi olan bir yıllık süre ile sorumlu olduğunun kabulü gerekir.Bu nedenle takibe konu aylar kira paraları kefilin sorumlu olduğu ilk yıl içinde olmadığından kefil hakkında açılan davanın reddine karar verilmesi gerekirken yazılı şekilde karar verilmesi doğru olmadığından kararın bozulması gerekmiştir …
 
 SONUÇ:Yukarda bir nolu bentte yazılı nedenle kararın davalı kiracı hakkındaki itirazın kaldırılması ve tahliyeye ilişkin kısmının ONANMASINA …
 
 ## Yargıtay 6. HD 2010/7497 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/663288700)
 
 Davacı vekili ile müteselsil kefil davalıların temyizine gelince; davacı vekili 23.12.2008 tarihli takip talepnamesinde 1.3.2007 başlangıç tarihli 28.2.2009 bitiş tarihli kira sözleşmesi uyarınca aylık 520 TL'den 2008 yılı Mart-Haziran ayları kira farkı 2.080 TL ile aylık 3320 TL'den 2008 yılı Temmuz-Aralık ile muaccel olmuş 2009 Ocak-Şubat kiraları 26.560 TL olmak üzere 28.640 TL kira parasının tahsilini istemiştir. Aylık kira farkı ve aylık kira miktarları nazara alındığında istenen kira bedellerinin 2008 yılı 3.4.5.6. aylar kira farkı ile 2008 yılı Temmuz ayından 2009 yılı Şubat ayına kadar olan tüm kira bedelleri olduğu anlaşılmaktadır.
 
@@ -263,6 +305,8 @@ SONUÇ:Kararın yukarıda 2. bentte açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 6. HD 2010/4538 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/637295100)
+
 Hükme esas alınan kira sözleşmesi 20.11.2005 başlangıç tarihli ve bir yıl sürelidir.Sözleşmeyi kiralayan ..., kiracı ..., müşterek ve müteselsil kefil olarak da ... imzalamıştır. Sözleşmenin 12. maddesinde “ortaklaşa borçlu/zincirleme kefilin sorumluluğu yenilenen her dönemde yeni kira parasıyla sorumlu olarak sürer” hükmüne yer verilmiş ise de yeni dönem kira bedeli belirgin ve muayyen olmadığından bu şartın geçerli olarak kabul edilmesi mümkün değildir. B.K.484. maddesine göre de kefilin sorumluluğu sözleşme süresince olup istenilen ay kirası da bu bir yıllık süre içinde kalmadığından kefil kira bedelinden sorumlu tutulamaz.Öte yandan kefil sözleşme süresi içinde kira bedelleri ile sorumlu olup kötü kullanma nedeniyle meydana gelen hasar bedelinden de sorumlu tutulamayacağından kefil hakkında açılan davanın reddi gerekirken kabulü doğru olmadığı gibi, sözleşmenin 11. Maddesin de "taraflar en az iki ay önceden ihbar etmek koşuluyla bu sürenin sonuna isabet eden ay sonu için kira sözleşmesini bozar" şartı vardır. Bu şart geçerli olup tarafları bağlar.
 
 …
@@ -270,6 +314,8 @@ Hükme esas alınan kira sözleşmesi 20.11.2005 başlangıç tarihli ve bir yı
 SONUÇ: Yukarıda 2 nolu bentte yazılı nedenlerle kefil ve makul süre yönünden hükmün BOZULMASINA ve istek halinde peşin alınan temyiz harcının temyiz edene iadesine …
 
 ## Yargıtay 6. HD 2010/4055 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636104000)
 
 Davacı vekili, dava dilekçesinde, müvekkillerinden ...'in kiralanan ... parsel sayılı taşınmazın maliki, ...'in ise kiralayan olup davalılardan ... Ltd.Şti'nin 01.11.1998 başlangıç tarihli kira sözleşmesi gereğince kiracı olarak bulunduğu taşınmazı kira sözleşmesinin devir yasağına ilişkin 1. maddesine aykırı olarak bir bölümünü ...'e kiraladığını, bu kişinin de kullanım hakkını ... ve ...'e devrettiğini, bir kısmını ise ... Ltd.Şti 'ne kiraladığını, kiralananın boş arsa olarak kiralanmasına rağmen içine izinsiz olarak bina yapıldığını, Belediye yetkililerince binanın kaldırılmasına ve para cezasına mahkum edildiğini, ihtara rağmen akde aykırılığın giderilmediğini, kiralanandan haksız kazanç elde edildiğini ileri sürerek davalı ...
 
@@ -287,6 +333,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile HUMK.
 
 ## Yargıtay 6. HD 2010/3636 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633216800)
+
 Davacı vekili, dava dilekçesinde, davalılardan ...'in 15.06.2005 başlangıç tarihli kira sözleşmesi ile kiracı, diğer davalı ...'un sözleşmenin 8. madddesi gereğince müşterek borçlu olduğunu, davalının tahliyesine karar verilmesi üzerine kasıtlı olarak kiralanana zarar verildiğini, zararın 30 günde giderilebileceğinin tespit edildiğini ileri sürerek bilirkişi raporuyla belirlenen 9.168,00 TL zarar bedeli, 30 günlük kira bedeli olan 490,00 TL onarım süresi kira bedeli ile tespit masraflarının davalılardan tazminine karar verilmesini istemiştir. Davalılar vekili, davalı ...'un kefil sıfatıyla kira sözleşmesini imzalamış olduğundan hor kullanma tazminatından sorumlu tutulamayacağını, kiralanana tadilat yapıldığını, eskisinden de iyi durumda teslim edildiğini belirterek davanın reddine karar verilmesini savunmuştur.
 
 Davada dayanılan ve hükme esas alınan 15.06.2005 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Sözleşmeyi davalı ... kiracı, davalı ... ortak zincirleme kefil ve borçlu sıfatıyla imzalamıştır. Sözleşmenin özel şartlar bölümü 8. maddesinde, kiracı kefilinin sözleşmeyi müşterek borçlu ve müteselsil kefil olarak imzaladığı, kefaletinin sözleşme yürürlükte kaldığı sürece devam edeceği kararlaştırılmıştır. Borçlar Kanunun 484. maddesi uyarınca kefaletin …
@@ -296,6 +344,8 @@ Davada dayanılan ve hükme esas alınan 15.06.2005 başlangıç tarihli ve bir 
 SONUÇ: Yukarıda 1.bentte yazılı nedenle davalılardan ...'in temyiz itirazlarının reddine, 2. bentte yazılı nedenle ...'un temyiz itirazlarının kabulüyle hükmün bu davalı yönünden BOZULMASINA ve istek halinde peşin alınan harcın temyiz edene iadesine …
 
 ## Yargıtay 6. HD 2010/1877 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/625857700)
 
 Taraflar arasındaki 1.3.2004 başlangıç tarihli ve 4 yıl süreli kira sözleşmesi konusunda uyuşmazlık bulunmamaktadır. Bu kira sözleşmesinin kiracısı davalılardan ... Yayıncılık İletişim Tic.Ve San.A.Ş. Kefili ise davalılardan ...'dır.Kira sözleşmesinin 14. maddesinde kefaletin müteselsil kefalet olduğu hüküm altına almıştır. Davacı sözleşme süresi içerisinde bulunan 2006 yılı Mayıs kira bedelinin kiracı ve kefilden tahsilini istemektedir. Mahkemece istem kiracı ... Yayıncılık İletişimi Tic.Ve San. A.Ş. yönünden kabul edilmiş kefil ... yönünden kefaletin adi kefalet olduğu gerekçesiyle reddedilmiştir.Yukarıda da belirtildiği gibi kira sözleşmesinin 14. maddesinde kefaletin müteselsil kefalet olduğu açıkca belirtildiğinden hüküm altına alınan 2006 yılı Mayıs ayı kira alacağının kiracı yanında müteselsil kefil yönünden de kabulüne karar verilmesi gerekirken yazılı şekilde hüküm kurulması doğru değildir.
 

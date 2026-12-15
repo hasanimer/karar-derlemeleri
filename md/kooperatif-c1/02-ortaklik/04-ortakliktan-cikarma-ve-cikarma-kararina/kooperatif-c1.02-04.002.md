@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2023/1045 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976255100)
+
 Davalı vekili cevap dilekçesinde; davacının kendi belirlediği kesin maliyet bedeli alacağının müvekkili tarafından ödenip kat mülkiyeti tapusu alınmasına rağmen 21.04.2019 tarihli genel kurul kararını dayanak göstererek yeniden kesin maliyet bedeli istemesinin haksız ve hukuka aykırı olduğunu, kooperatife olan borcunu ödeyerek 2011 yılında kat mülkiyeti tapusunu alan müvekkilinin kooperatifle ilişiğinin kesildiğini, zira müvekkilinin 2011 yılında tapuyu almasından sonra kooperatif tarafından yapılan genel kurul toplantıları ile hazirun listesinde adının bulunmadığını ve genel kurula da davet edilmediğini, davacı tarafından 21.03.2011 tarihinde daire kesin maliyetlerinin tespit edildiğine dair evrakın, 02.06.2011 tarihinde de taahhütname ve ilişik kesme belgesinin müvekkiline verildiğini, anılan belgelerden de anlaşılacağı üzere müvekkilinin belirlenen kooperatif kesin maliyet bedelini ödemesi sonucu tarafların birbirini ibra ettiğini, yapı kooperatifleri ana sözleşmesinin ortakların şahsi sorumlulukları başlıklı 20 nci maddesinde her ortağın kooperatifin borçlarına karşı taahhüt ettiği pay tutarı kadar sorumlu olduğu ve kooperatiften ilişkisi kesilen ortağın sorumluluğunun
 ayrıldığı tarihten itibaren iki yıl devam edeceğinin düzenlendiği, kooperatifle 2011 yılında ilişkisi kesilen müvekkiline bu kadar yıl sonra yeniden borç çıkarılmasının hukuka aykırı olduğunu ve davacının talebinin zamanaşımına uğradığını, davacı kooperatifin eşitlik ilkesine aykırı davrandığını belirterek davanın usulden, aksi hâlde esastan reddini savunmuştur.
 
@@ -39,6 +41,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2022/1790 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863585400)
+
 Bu durumda mahkemece Özel Dairenin birinci bozma kararına uyulduktan sonra bilirkişiden alınan 03.09.2018 tarihli (10.09.2018 havale tarihli) ek raporda, bozma kararı doğrultusunda TBK’nın 120/2. maddesine göre asıl borca ilişkin hesaplanan faiz miktarının ihtarnamelerde bildirilen tutardan daha az bulunduğu ve aradaki farkın ihtarnamelerin geçerliliğini etkileyecek nitelikte olduğu, dolayısıyla gerçek borç tutarını yansıtmayan ihtarnamelere dayalı olarak verilen kooperatif üyeliğinden ihraç kararlarının kanuna ve ana sözleşmeye uygun olmadığı gözetilmek suretiyle asıl ve birleşen davada ihraç kararlarının iptaline karar verilmelidir.
 
 …
@@ -46,6 +50,8 @@ Bu durumda mahkemece Özel Dairenin birinci bozma kararına uyulduktan sonra bil
 Asıl ve birleşen davada davacı ... vekili ile birleşen davada davacı ... vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı, 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/1131 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715928900)
 
 Mahkemece, 22.07.2002 tarihli bilirkişi raporunda belirtilen görüş doğrultusunda, dinlenen tanık anlatımlarına nazaran 25.06.1998 tarihli genel kurul toplantısının belirtilen gün ve saatte ilan edilen yerde yapılmadığı, üyelerden ...'ın toplantı yapılmadığı hâlde katılmış gibi gösterildiği, toplantı nisabının oluşmadığı gerekçeleriyle açılan davaların kabulüne karar verilmiş ise de, yargılama esnasında alınan 03.07.2000 tarihli bilirkişi raporunda ortak sayısı 33 olarak kabul edilerek 16.08.1998 tarihli genel kurulda alınan ihraç kararları dışında, anılan genel kurulların iptaline yol açacak bir usulsüzlüğe rastlanmamış, ancak yerinde olarak 25.06.1998 tarihli genel kurul hazurun listesinde ismine rastlanamayan ve fakat 28.06.1998 tarihli genel kurul hazurun cetvelinde adları yazılı kişilerin ortaklıklarının kanıtlanması durumunda durumun yeniden değerlendirilmesi gerektiği vurgulanmıştır.
 
@@ -58,6 +64,8 @@ Mahkemece, 22.07.2002 tarihli bilirkişi raporunda belirtilen görüş doğrultu
 Asıl davanın davacıları ..., ... ve ... mirasçıları vekili, birleşen 1998/765 E., 1998/746 E., 1999/249 E., 1998/893 E., 1999/681 E., 2000/564 E., 1999/333 E. ve 2001/506 E. sayılı davaların davacıları ..., ..., ..., ..., ... (Çalık), ... ve ... vekili, birleşen 2013/12 E. sayılı davanın davacıları ... ve ... vekili Av. ..., birleşen Ankara 2. Asliye Ticaret Mahkemesinin 2003/500 E. sayılı davada davacı asıl ... ve vekilinin temyiz itirazlarının kabulü ile direnme kararının değişik gerekçe ve nedenlerden dolayı, 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA (III-B)
 
 ## Yargıtay HGK 2021/281 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660799800)
 
 Davacı vekili 28.12.2012 harç tarihli dava dilekçesinde; müvekkilinin davalı kooperatifin ortağı iken 25.09.2010 tarihli yönetim kurulu kararı ile ihraç edildiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla, 18.000TL çıkma payı alacağının temerrüt faizi ile davalıdan tahsiline ve bakiye alacağın tespitine karar verilmesini talep etmiştir.
 
@@ -80,6 +88,8 @@ Kooperatiften çıkan veya çıkarılan ortaklarla hesaplaşma yani çıkma pay�
 
 ## Yargıtay HGK 2020/433 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602863800)
+
 Davacı vekili 24.04.2012 tarihli dilekçesinde; müvekkilinin davalı kooperatifin üyesi iken Ankara 18.
 
 …
@@ -93,6 +103,8 @@ Anılan düzenlemelere göre, kooperatif ortağının ihraç edilebilmesi için,
 Davacı vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2018/440 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402701900)
 
 Davalı vekili, müvekkilinin kooperatif üyeliğinden istifa ettiğini noter ihtarnamesi ile davacıya tebliğ ettirdiğini, zaten müvekkilinin aidat borçlarına karşılık birçok ödemelerde de bulunduğunu, borcunun kalmadığını savunarak, davanın reddi ile davacının %20 oranında haksız takip tazminatına karar verilmesini talep etmiştir.
 
@@ -122,6 +134,8 @@ Hal böyle olunca, noter kanalıyla gönderilen istifa ile ortaklıktan çıkma 
 
 ## Yargıtay HGK 2017/1719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402881300)
+
 Davalı vekili, ....'in üç aylık hak düşürücü süre içerisinde dava açmadığını, davacının davada taraf ehliyeti bulunmadığını, ortaklığa kabul edildiğine ilişkin yönetim kurulu kararı da olmadığını savunarak, davanın reddini istemiştir.
 
 Mahkemece, iddia, savunma, dosya kapsamına göre; davacının dava dışı ....'in ortaklıktan çıkarılmasına ilişkin yönetim kurul karının iptaline ilişkin dava hakkı olmadığı, ayrıca ortaklığa kabul edildiğine ilişkin usulüne uygun olarak alınmış bir kararın da bulunmadığı gerekçesiyle, davanın reddine karar verilmiştir.
@@ -141,6 +155,8 @@ Bu durumda davacı, 25.01.2011 günlü yönetim kurulu kararı ile yerine ortak 
 Bu durumda, iptali istenen 08.10.2011 tarihli Yönetim Kurulu Kararı ile dava dışı ....'in kooperatiften ihracına karar verilmiş olduğundan bu kararın iptalini ancak dava dışı .... talep edebilir. .... hakkında verilen ihraç kararının iptalini istemekte davacının hiçbir hukuki yararı bulunmamaktadır. Davacı, ....'in ihracına ilişkin kararın iptalini sağlasa dahi Kooperatifler Kanunu'nun 14/2 maddesi gözönüne alındığında bu iptal kararı davacının ortak olduğunun tespiti için yeterli olmayacaktır. Davacı, kooperatif ortağı olduğu iddiasında ise açması gereken dava ortak olduğunu tespitine ilişkin bir dava olmalıdır. Ancak böyle bir davada ortaklık hakkını usulen devralıp almadığı incelenip araştırılacak ve olumlu sonuçlandığı takdirde kooperatife karşı ortaklık iddiasında bulunabilecektir. Hukuki yarar, dava şartıdır. Dava şartı gerek davanın açıldığı tarihte gerekse davanın devamı esnasında gerçekleşmemiştir. Bu nedenle davanın reddine ilişkin mahkeme kararı doğru olmakla onanması gerektiği görüşünde olduğumuzdan Sayın Çoğunluğun değişik bozma gerekçesine katılmıyoruz.
 
 ## Yargıtay HGK 2016/121 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/185559000)
 
 Davalı vekili, davanın süresinde açılmadığını, davacının ileri sürdüğü 40.000,00 TL'lik senet ile ilgili kayıt bulunmadığını, davacının iddialarının soyut olduğunu savunarak, davanın reddini istemiştir.
 
@@ -162,6 +178,8 @@ SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararını
 
 ## Yargıtay HGK 2016/99 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/210272900)
+
 Dava, ihraç kararının iptali ve üyeliğinin tespiti istemine ilişkindir.
 
 Davacı vekili, müvekkilinin kooperatif üyeliğinden ihracını 1999 yılında öğrendiklerini ileri sürmüştür. Davacı tarafın talebi üzerine yapılan tespitte, davacının kooperatif üyeliğinden 2002 yılında ihraç edildiği belirlenmiştir. Mahkemece, davacıya tebligat yapılmadığı gerekçesi ile dava süresinde kabul edilerek işin esasına girilmiştir.
@@ -176,6 +194,8 @@ S O N U Ç : Yukarıda (1) sayılı bentte açıklanan nedenlerle davalı vekili
 
 ## Yargıtay HGK 2014/118 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84045400)
+
 Davalı vekili, müvekkili kooperatifin 24.06.2006 tarihinde yapılan olağan genel kurulunda, 2005 yılına kadar yönetim kurul başkanlığı yapan davacının iş ve işlemlerinin denetlenmesi sonucu kooperatifi zarara uğrattığının tespit edildiğini, bu genel kurulda davacının zimmeti kabul ettiğini, 23.09.2006 günü gerçekleştirilen olağanüstü genel kurulda davacının oyçokluğu ile ihracına karar verildiğini, 24.06.2006 tarihinde yapılan olağan genel kurul toplantısında usulsüzlük olayları nedeniyle genel kurulun onayı olmadıkça davacı R.. Ç..'in payını başkasına devretmemesi yönünde karar alındığını savunarak her iki davanın reddini talep etmiştir.
 
 Mahkemece, Muğla 2. Ağır Ceza Mahkemesinin 2006/219 esas sayılı dosyası üzerinden yapılan yargılama ile davacı R..
@@ -189,6 +209,8 @@ KK'nun ortaklıktan çıkarılmaya ilişkin hükümleri 06.10.1988 tarih ve 3476
 SONUÇ: Birleşen dava davacısı M.. Ç.. vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında ve yukarıda gösterilen nedenlerden dolayı 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2013/1054 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77596100)
 
 Davalı vekili, ihracın yerinde olduğunu savunarak, davanın reddini istemiştir.
 
@@ -212,6 +234,8 @@ SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay HGK 2011/422 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77072400)
+
 Davalı vekili, davacının 04.10.2000 tarihli noterde düzenlenmiş devir sözleşmesiyle ortaklık ve hat hakkını ... adlı kişiye devrettiğini, devrin de ortaklıktan çıkarma nedeni olduğunu savunarak, davanın reddini istemiştir.
 
 Mahkemece, davanın reddine ilişkin ilk kararın temyizinde Dairemizin bozma kararı uyarınca verilen davanın kabulüne ilişkin kararın da temyizen ikinci kez Dairemizce bozulması sonrasında, bozma kararına uyan yerel mahkemece yeniden yapılan yargılamada, davacının 04.08.2000 tarihinde A. I..’den devraldığı dolmuş hattını 4.10.2000 tarihinde M..
@@ -234,6 +258,8 @@ S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile direnme karar�
 
 ## Yargıtay HGK 2010/211 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76799200)
+
 Dava, kooperatif üyeliğinden ihraç kararının iptali istemine ilişkin olup, mahkemece yukarıda yazılı gerekçelerle davanın reddine karar verilmiştir.
 
 …
@@ -249,6 +275,8 @@ Diğer yandan, kooperatif ana sözleşmesinin ortaklık şartlarını belirten 1
 SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda belirtilen ve Özel Daire bozma kararında gösterilen nedenlerden dolayı HUMK.’un 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2007/856 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76827100)
 
 Davalı vekili davacının uyarılara rağmen ödentilerini yerine getirmediği için üyelikten çıkarıldığını ve genel kurulun verdiği haktan yararlanmadığını savunarak, davanın reddini istemiştir.
 
@@ -267,6 +295,8 @@ Bu arada Kooperatif Olağan Genel Kurulunun 26.03.2000 tarihli toplantısında; 
 S O N U Ç : Davacı vekilinin temyiz itirazlarının reddi ile, direnme kararının yukarıda açıklanan nedenlerle ONANMASINA …
 
 ## Yargıtay HGK 2001/34 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16136900)
 
 Davalı temsilcileri, davanın yasal sürede açılmadığını, savunarak davanın reddini istemiştir.
 

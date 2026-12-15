@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2021/518 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/662133900)
+
 Medeni Kanun'un 2. maddesinin genel hükmü yanında menkul mallarda 988. ve 989., tapulu taşınmazların el değiştirmesinde ise 1023. maddesinin özel hükümleri getirilmiştir. Türk Medeni Kanunun'un1023. Maddesinde aynen “tapu kütüğündeki sicile iyi niyetle dayanarak mülkiyet veya başka bir ayni hak kazanan üçüncü kişinin bu kazanımı korunur” şeklinde yer almış, tamamlayıcı madde niteliğindeki 1024’de “bir ayni hak yolsuz olarak tescil edilmiş ise bunu bilen veya bilmesi gereken üçüncü kişi bu tescile dayanamaz” biçiminde vurgulanmıştır.Kural olarak, kooperatif ortağının tapu iptali ve tescil talebinde bulunabilmesi için davaya konu edilen taşınmaza yönelik olarak davalı kooperatife karşı tüm edimlerini yerine getirmiş olduğunu, hiçbir ediminin kalmadığını, diğer üyelerle eşit durumda olduğunun kanıtlanması gerekmektedir. Ayrıca, 1163 sayılı Kooperatifler Kanunu'nun 23. maddesinde karşılığını bulan eşitlik ilkesi gereğince, kooperatif ortakları hak ve yükümlülüklerde eşit olup, kooperatif aynı durumdaki ortaklarına eşit işlem yapmak zorunda olduğundan, davacı ile aynı durumda olan birçok ortağa borca rağmen tapularının verilip verilmediğinin belirlenmesi gerekir.
 (Yargıtay 23.Hukuk Dairesi 2014/9396 E., 2015/2142 K sayılı ilamı)Dosyada yer alan bilgi ve belgelerden davaya konu taşınmazın tapu kaydının incelenmesinde davacı ve dava dışı Tatotaş şirketinin malik sıfatıyla adlarına tescil yapılmadığı ve tüm edimlerini eksiksiz ödediğinin ispatlanmadığı,peşin bedelli ortağın kooperatif amacına ulaşıncaya kadar genel yönetim ve altyapı giderlerinden sorumluluğu kapsamında tüm giderleri ödediği husun ispatlanmadığı anlaşılmaktadır.Davalı tarafça her ne kadar davalı kooperatifin ticari defterlerinin incelenmesi gerektiği yönünde istinaf sebebi ileri sürülmüş ise de; mahkemece 10.01.2010 tarihli davalı ticari defterlerinin incelenmesi yönünde verilen ara kararın davalı taraf tebliğ edildiği ancak ticari defterlerin sunulmadığı ve iş bu nedenle dosyada mübrez belgelerin incelenmesi ile yetinildiği anlaşılmaktadır. Ödenen aidat bedelinin iadesi talebi yönünden;
 
@@ -35,6 +37,8 @@ Aynı konumda bulunan bir kısım üyenin konutunun tamamlanıp teslim edilmesi 
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı ve davalı istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2021/481 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652939100)
 
 İLK DERECE MAHKEMESİ KARARI İstanbul Anadolu 1. Asliye Ticaret Mahkemesinin 2015/414 E.
 
@@ -52,6 +56,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere,1-Davacı vekilinin isti
 
 ## İstanbul BAM 17. HD 2021/68 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626833200)
+
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince; bilirkişi raporu ve tüm dosya kapsamına göre; davacının davalı kooperatifin ortağı olduğu, davacının ödeme emri ile ilgili iddialarını ispat edemediği, davacı tarafın ödeme emrinin tebliğine ilişkin tebligatın usulsüz olduğuna dair icra mahkemesi nezdinde herhangi bir şikayetinin bulunmadığı, bu hali ile kanunun kendisine tanıdığı imkanları kullanmayarak ve herhangi bir ihtirazı kayıt koymaksızın takibe konu alacak miktarını ödeyen davacının tebligat usulsüzlüğü ile ilgili iddiasının dürüstlük kuralına aykırı düştüğü, bunun yanı sıra dava dilekçesinde anlatıldığı şekli ile takibi akim bırakmak için davacının üzerine kayıtlı olduğunu belirttiği bir taşınmazı oğlu ...'a devretmiş olması nedeni ile yapmış olduğu tapu harç ve masraflarının davalı kooperatiften talep edilmesinin yine dürüstlük kuralı ile bağdaşmayacağı, davacının davalı kooperatife aidat borcunun bulunduğu, haksız bir icra takibinin söz konusu olmadığı, manevi tazminat şartlarının oluşmadığından bahisle davanın reddine karar verilmiştir.
 
 …
@@ -68,6 +74,8 @@ Bu ilke ve açıklamalar ışığında somut olay değerlendirildiğinde; daval�
 
 ## İstanbul BAM 45. HD 2021/38 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631730600)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece '' davanın kısmen kabulü ile icra takip dosyasına davalı tarafından yapılan itirazın kısmen iptaline, takibin 13.143 -TL asıl alacak, 8.425,38-TL işlemiş faiz olmak üzere toplam 21.568,38-TL alacak üzerinden devamına, bu miktarın içerisindeki asıl alacak olan 13.143-TL'ye takip tarihinden itibaren aylık %1,5 oranından başlamak ve yasal faiz oranının %100'ünü aşmamak üzere temerrüt faizi uygulanmasına,hükmolunan asıl alacak miktarı( 13.143-TL) genel kurul kararları uyarınca belirlenmiş olduğundan likit kabul edilmekle asıl alacağın takdiren %20'si tutarı 2.628,60-TL davacı kooperatif yararına icra inkar tazminatına hükmedilmesine, davacının fazla isteminin reddine, davacının takipte kötü niyetli olduğu kanıtlamadığından davalı tarafın kötü niyet tazminat talebinin reddine " karar verilmiştir.
 
 …
@@ -81,6 +89,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalının istinaf b
 
 ## İstanbul BAM 17. HD 2020/2061 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/608954900)
+
 DELİLLERİN TARTIŞILMASI VE GEREKÇE; Dava kooperatif aidat alacağı sebebiyle başlatılan takibe itirazın iptali davasıdır.Dava şartları davada mevcut olması gereken, eksikliği davanın esasına girmeye engel oluşturan şartlardır. Dava şartlarındaki eksiklik yargılamanın her aşamasında taraflarca ileri sürülebilir ve mahkeme tarafından re' sen nazara alınır. Dava şartlarında eksiklik olması durumunda 6100 sayılı HMK madde 115/2 gereğince davanın usulden reddine karar verilmesi gerekir. 6100 sayılı kanununun yetkiye ilişkin hükümleri incelendiğinde yetkinin kesin yetki halleri ve kesin olmayan yetki halleri olarak ikili bir ayrıma tabi tutulduğu görülmektedir. Kesin yetki hallerinde mahkemenin yetkili olması madde 114/1-ç' de dava şartları arasında sayılmıştır. Yetkinin kesin olduğu hallerde mahkemenin yetkisi kamu düzenini ilgilendirdiğinden dolayı mahkemenin yetkisizliği, yargılamanın her aşamasında taraflarca ileri sürülebileceği gibi mahkeme tarafından da re'sen göz ününde bulundurulur. Kesin yetki kamu düzenine ilişkin olduğundan istinaf sebepleri arasında bulunmasa bile HMK'nın 355.
 Maddesi uyarınca bu husus istinaf aşamasında resen göz önünde bulundurulur.HMK madde 14/2 uyarınca özel hukuk tüzel kişilerinin, ortaklık veya üyelik ilişkileriyle sınırlı olmak kaydıyla, bir ortağına veya üyesine karşı veya bir ortağın yahut üyenin bu sıfatla diğerlerine karşı açacakları davalar için, ilgili tüzel kişinin merkezinin bulunduğu yer mahkemesi kesin yetkilidir. Bu hüküm uyarınca kooperatifin aidat borcunun tahsili amacıyla üyesine karşı açacağı davada kooperatif merkezinin bulunduğu yerdeki mahkeme kesin yetkilidir.
 
@@ -91,6 +101,8 @@ Dava dosyası ve takip dosyası incelendiğinde; davacı kooperatifin merkezinin
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı tarafın istinaf başvurusunun esasa ilişkin sebepler incelenmeksizin KABULÜNE,2-Bakırköy 7. Asliye Ticaret Mahkemesinin 2017/562 E. 2018/459 K. 11.05.2018 tarihli kararı, HMK 353.1.a.3 ve 355. maddeleri gereğince kamu düzeni ilişkin hususlar dikkate alınarak KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2020/2056 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/608691900)
 
 Dava, kooperatif üyesinin açmış olduğu tapu iptali ve tescili olmadığı takdirde uğranılan zararın tahsili istemine ilişkindir.
 
@@ -104,6 +116,8 @@ Taraflar arasında, kronolojik gelişmelere konu bilgi ve belgelere yönelik her
 20.11.2014 tarihli Adli Tıp Kurumu Başkanlığı Fizik İhtisas Dairesi Adli Belge İnceleme şube raporunda, inceleme konusu, çizgisiz beyaz kağıda bilgisayar ve ekipmanı İle düzenlenmiş 30.05.2009 tarihli kooperatif kaşesi basılmış belge üzerindeki söz konusu imzanın ... ‘ın eli ürünü olduğu belirtilmiştir. Davalılar vekili rapora yeniden itiraz ederek, Marmara Üniversitesi Grafoloji Araştırma ve Uygulama Merkezi aracılığıyla İle rapor düzenlenmesini istemiştir. 24.06.2015 tarihli bilirkişi kurul raporunda, tarafların, iddia ve beyanları, kooperatifin Genel Kurulu kararları, hazirun cetveli, ihtarnameler, Adli Tıp raporu ve diğer belgeler incelenerek, İstanbul ...
 
 ## İstanbul BAM 17. HD 2020/1972 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/603030800)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davanın kısmen kabulü ile davalının 12.793,08 TL asıl alacak ve 496,70 işlemiş faiz olmak üzere toplam 13.289,78 TL alacak yönünden takibe itirazının iptali ile bu miktar yönünden takibin devamına, fazla talebin reddine, alacağın bilirkişi incelemesi ile belirlenmesi nedeniyle davacının icra tazminatı talebinin ise reddine karar verilmiştir.
 
@@ -125,6 +139,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Dosya kapsamı ve del
 
 ## İstanbul BAM 45. HD 2020/127 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/607824300)
+
 1\. gündem maddesinin açılış, divan üyelerinin seçimi, 2. gündem maddesinin divan heyetine genel kurul tutanaklarını imzalamaya yetkisi verilmesine ilişkin olup, her iki maddenin oy birliği ile kabul edildiği, 3. gündem maddesinin tasfiye halinde olan kooperatifin, tasfiye halinin kaldırılarak "Sınırlı Sorumlu ..." şeklinde yeniden eski haline getirilmesine ilişkin olduğu ve 123 kabul oyu ile kabul edildiği, 4. gündem maddesinin İmar Barışı Kanunu kapsamında ilgili kamu kurum ve kuruluşlarına gerekli başvuru yapma yetkisinin kooperatif yönetim kuruluna verilmesine ilişkin olduğu ve oy birliği ile kabul edildiği, 5. gündem maddesinin imar barışına başvurulması, yapı kayıt belgesi alınması, mimari avan projesinin hazırlanması, iskan belgesinin alınması, kat mülkiyeti tapusunun çıkarılması konularında, yönetim kurulunun proje şirketleri ile 1.teklif olan azami 50.000,00 TL + KDV ile anlaşma yetkisi oylamasının 7 red oyuna karşılık 120 kabul oyu aldığı, 2.teklif olarak azami 150.000,00 TL + KDV ile anlaşma yetkisinin oylamasının oy birliği ile kabul edildiği,6. gündem maddesinin imar barışına başvurulması, yapı kayıt belgesi alınması, mimari avan projesinin hazırlanması, iskan
 belgesinin alınması, kat mülkiyeti tapusunun çıkarılması konularında imar komisyonunun kurulmasına; ortaklar arasından 8 kişilik imar komisyonuna seçilmesine ilişkin olduğu, oy birliği ile kabul edildiği,7. gündem maddesinin kooperatifin inşaat alanı içinde olan İstanbul ili, ... ilçesi, ... Mahallesi ... paftası, ... ada, ... parsel ve ... İli ... İlçesi, ... Mah, ... paftası, ... ada, ... parseldeki İstanbul Büyükşehir Belediyesine ait hissesini satın alınması, bedelinin tespit edilmesi hususlarında gerekli kararların alınmasına ilişkin olduğu, arsa alınmasının 1 red oyuna karşılık 108 kabul oyu ile, arsanın azami m² fiyatı 2.200,00 TL'den satın alınmasının ise 4 red oyuna karşılık 100 kabul oyu ile kabul edildiği, 8. gündem maddesinin hisseli mülkiyeti kooperatife ait olan İstanbul İli ...
 
@@ -132,6 +148,8 @@ belgesinin alınması, kat mülkiyeti tapusunun çıkarılması konularında ima
 Ancak yapı kooperatiflerinin genel kurul toplantılarında ortakların en az 1/4'ünün şahsen veya temsilen hazır bulunmaları şarttır." ve 51.maddesinde "Kanun veya anasözleşmede aykırı hüküm bulunmadıkça Genel Kurul kararlarında ve seçimlerde oyların yarıdan bir fazlasına itibar olunur.", kooperatif ana sözleşmesinin 33.maddesinde "genel kurulun toplanması ve gündemdeki konuların görüşülebilmesi için kooperatife kayıtlı ortakların en az 1/4'ünün şahsen veya temsilen hazır bulunmaları şarttır...genel kurulda kararlar ortakların en az 1/4'ünün hazır olması şartıyla oylama sırasındaki mevcudun yarıdan fazlasının oyu ile alınır. Ancak kooperatifin dağılması, diğer bir kooperatifle birleşmesi veya ana sözleşmede değişiklik yapılması ile ilgili kararlar ortaklar cetvelinde imzası bulunanların çoğunluğu ile karar verilir." düzenlemesi yer almaktadır.
 
 ## İstanbul BAM 17. HD 2019/2033 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/540869600)
 
 …
 

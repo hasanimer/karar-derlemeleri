@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2025/290 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127106400)
+
 2010 yılında yapılan 3402 sayılı Kadastro Kanunu'nun (3402 sayılı Kanun) Ek-4 üncü Maddesi uyarınca yapılan 2/B Kullanım Kadastrosu çalışması neticesinde 1061 nolu parsel, dava konusu parsel olan 115 ada 29 nolu parsel olarak Hazine adına çalılık vasfıyla sınırlandırılmış ve 30 günlük askı ilanına alınmak suretiyle kesinleştirilmiştir. Kullanım kadastro çalışması esnasında dava konusu taşınmaların tapu kayıtlarına kullanıcı belirtilmesi (şagil) yapılmamıştır.
 
 …
@@ -27,6 +29,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 20. HD 2018/6783 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/466558600)
 
 Davacı ... 09.09.2011 tarihli dilekçesiyle, ... beldesi 1723 parsel sayılı taşınmazın beyanlar hanesine lehine kullanım şerhi bulunduğunu ancak taşınmazın bulunduğu bölgede kadastro sırasında yapılan güncelleme çalışmalarında taşınmazın bir kısmının ... sınırları içinde gösterildiği iddiasıyla hatalı yapılan bu tespitin iptali istemiyle dava açmıştır.
 
@@ -39,6 +43,8 @@ Dava dilekçesindeki açıklamaya göre dava, 5831 sayılı Kanun ile 3402 sayı
 Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usul ve Kanuna uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 20. HD 2011/926 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817022300)
 
 Davacı Hazine ... Beldesi 1949 parsel sayılı taşınmazın muhdesatlar bölümünde 2914 Sayılı Yasanın 11. maddesi doğrultusunda ... adına iki katlı kagir bina, bir katlı ahşap ev ve kagir ahır şerhinin bulunduğunu taşınmazın Karıncalı Beldesinde bulunması nedeniyle böyle bir şerhin yazılamayacağı iddiasıyla beyanlar hanesindeki ... lehine olan şerhin iptalini dava etmiştir. Mahkemece dava konusu işlemin idari işlem olduğu gerekçesiyle davanın görev yönünden reddine karar verilmiş, hüküm davacı Hazine tarafından temyiz edilmiştir.
 

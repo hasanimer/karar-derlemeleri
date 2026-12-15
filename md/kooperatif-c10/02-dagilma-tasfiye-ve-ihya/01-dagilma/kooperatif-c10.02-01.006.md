@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2014/1611 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105705400)
+
 Yanlar arasında düzenlenen 18.07.2001 tarihli sözleşmenin 17. maddesinin (2) bendinde, “anlaşma hükümlerine uyulmaması hallerinde S.'un 3 gün süreli ihtarnamesine rağmen ihtarname gereklerinin yerine getirilmemesi hallerinde başka ihtar ve hüküm olmaya gerek kalmaksızın S.'ca sözleşme feshedilecektir” hükmü yer almaktadır. Bu hükme dayanılarak iş sahibi kooperatif tarafından gönderilen 12.09.2002 tarihli ihtarname ile 20 gün cezalı süre verildikten sonra sözleşme feshedilmiştir.
 
 Kural olarak sözleşmenin feshi halinde olumlu zarar niteliğindeki ifaya ekli gecikme cezası istenemez. Cezai şart (sözleşme cezası) sözleşmeden doğan borcun hiç veya gereği gibi ifa edilmemesi halinde ödenmek üzere, borçlunun alacaklıya önceden taahhüt ettiği bir edimdir. Cezai şart kararlaştırıldığı sözleşmenin bir hükmü ve bu şartın gerçekleşmesi üzerine doğan alacak da aynı sözleşmeden doğan fer'i bir alacak olduğundan, sözleşmenin feshi üzerine istenemez. Şu halde sözleşmeden dönen iş sahibi nasıl ki bu sözleşmeden doğan hiçbir hakkı ileri süremiyorsa kural olarak ifaya ekli cezai şartın ifasını da isteyemez. Taraflar, ifaya eklenen ceza ile asıl borcun zamanında ve belirlenen yerde ifa edilme ihtimalini kuvvetlendirmek istediğinden cezanın istenebilmesi için alacaklının ifayı talepten vazgeçmemesi gerekir. Başka bir deyişle sözleşme feshedilmemelidir. İfaya eklenen cezai şart kural olarak, ancak ifa ile birlikte talep edilebilirse de taraflar sözleşmelerinde akdin feshi halinde dahi cezanın istenebileceğini kararlaştırabilirler.
@@ -33,6 +35,8 @@ Mahkemece 307 gün üzerinden gecikme cezası hesabı yapan bilirkişi görüş�
 SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davalı ve birleşen 2003/939 Esas ve 2003/1111 Esas sayılı davalarda davacı olan yüklenici şirket vekilinin sair temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle kararın temyiz eden davalı ve birleşen dosyalarda davacı yüklenici şirket lehine BOZULMASINA …
 
 ## Yargıtay 14. HD 2014/1243 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105409300)
 
 Davalı vekili davanın reddini savunmuştur.
 
@@ -48,6 +52,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazları
 
 ## Yargıtay 15. HD 2014/998 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105781300)
+
 Gerçekten de, 09.11.2000 tarihli ek sözleşmenin herhangi bir hükmünde, asıl sözleşmede uygulanan birim fiyat esasından vazgeçildiği, arsa sahiplerine verilecek bağımsız bölümlerle ilgili olarak getirilen düzenleme haricinde işin götürü bedelle yapılacağı kararlaştırılmamıştır. Kaldı ki, ek sözleşmede arsa payı karşılığı inşaat yapım sözleşmesi gereği arsa sahipleri hissesine isabet eden bağımsız bölümlerle ilgili yukarıda izah edilen götürü bedel kabul edildikten sonra, yüklenici kooperatif hissesine düşen bağımsız bölümlerdeki eksik işler için ayrıca ek sözleşme düzenleneceği ifade edilmiştir. Buna göre, dava dışı arsa sahiplerine teslimi gereken 31 adet villa haricinde kalan diğer imalatlar bakımından yapılacak ödemelerde taraflar arasında imzalanan 08.06.1995 tarihli sözleşmenin 4 ve 9. maddeleri uyarınca birim fiyat esasının uygulanacağı kuşkusuzdur.
 
 Kesin hesabın sağlıklı bir şekilde çıkarılabilmesi için mahkemece yapılacak iş, dosyanın alanında uzman 2 inşaat mühendisi ve 1 mali müşavir bilirkişiye tevdiinin sağlanarak sözleşmenin feshinden sonra tüm işin tamamlanmış olmasına göre, dosya kapsamında bulunan tespit dosyaları ve her ne kadar kooperatifçe onaylanmamışsa da kooperatif kontrol görevlisinin imzasını taşıyan hakedişler gözetilerek, 09.11.2000 tarihi itibariyle arsa sahiplerine teslim edilecek 31 adet bağımsız bölümün eksik işleri tespit edilmeli, bu tarihten sonra yapılan tüm imalatın belirlenen eksik işlere fiziki oranının belirlenip, bu oranın 100.000,00 TL tutarlı götürü bedele oranlanması suretiyle arsa sahiplerine teslim edilecek bağımsız bölümler bakımından taşeronun 100.000,00 TL bedelin ne kadarını hak ettiği belirlenmeli; arsa sahiplerine teslimi gereken 31 adet villada 09.11.2000 tarihinden önce yapılan imalatlar ile arsa payı karşılığı inşaat yapım sözleşmesi gereği yüklenici kooperatife isabet eden, bağımsız bölümler bakımından 08.06.1995 tarihli sözleşme kapsamında birim fiyat usulüyle yapılan toplam imalat bedeli belirlenerek her iki sözleşme kapsamında kesin hesap çıkarılmalı; çıkan kesin hesap
@@ -59,6 +65,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle taraf vekillerinin temyiz itirazların�
 
 ## Yargıtay 8. HD 2013/18720 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/438815500)
+
 25.05.2007 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 5661 sayılı Türkiye Cumhuriyeti ... Bankası Anonim Şirketi ve Tarım Kredi Kooperatifleri Tarafından Kullandırılan Toplu Köy İkrazatı/Grup Kredilerinden Doğan Kefaletin Sona Erdirilmesi Hakkında Kanun'un 1. maddesinin 1.fıkrasına göre; Bu kanun, Türkiye Cumhuriyeti ... Bankası Anonim Şirketinden 20.08.2002, Tarım Kredi Kooperatiflerinden 30.01.2004 tarihinden önce birden çok üreticinin/kooperatif ortağının birbirlerine karşı müşterek borçlu ve müteselsil kefil sıfatı ile sorumlu olarak toplu köy ikrazatı/grup kredisi şeklinde kullandıkları tarımsal krediler hakkında uygulanır". Aynı maddenin 3. fıkrasında ise; “Bu Kanun, kapsamındaki sözleşmeleri kredi kullanmadığı halde müşterek borçlu müteselsil kefil olarak imzalamış olanların kefalet sorumluluğu bu Kanun yürürlüğe girdiği tarihte sona erer” düzenlemesine yer verilmiştir. Hal böyle olunca; anılan Kanun'un 3. fıkrasında "bu Kanun kapsamındaki sözleşmeler " tabiri kullanıldığına ve Kanun'un 1. maddesinin 1.fıkrasında Kanun kapsamındaki sözleşmeler açıkça belirtildiğine göre, Kanun'un 3. fıkrasındaki düzenlemenin de Türkiye Cumhuriyeti ...
 Bankası Anonim Şirketi'nden 20.08.2002, Tarım Kredi Kooperatiflerinden 30.01.2004 tarihinden önce birden çok üreticinin/kooperatif ortağının birbirlerine karşı müşterek borçlu ve müteselsil kefil sıfatı ile sorumlu olarak toplu köy ikrazatı/grup kredisi şeklinde kullandıkları tarımsal krediler için geçerli olduğunun kabulü gerekir.
 
@@ -67,6 +75,8 @@ Bankası Anonim Şirketi'nden 20.08.2002, Tarım Kredi Kooperatiflerinden 30.01.
 SONUÇ: Borçlunun temyiz itirazlarının kabulü ile Mahkeme kararının yazılı nedenlerle İİK'nun 366 ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddeleri gereğince BOZULMASINA …
 
 ## Yargıtay 8. HD 2013/9861 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/438014300)
 
 Davacı vekili, vekil edeni ile davalının 4.7.1996 tarihinde evlendiklerini, evlilik birliği devam ederken 995 ada 10 parselde kayıtlı ... Konut Yapı Kooperatifinin C Blok 3 nolu dairesini edindiklerini, kooperatif hissesinin davalı adına alındığını, kura çekildikten sonra aralarında anlaşmazlıklar başladığından davalının mal kaçırmak amacıyla muvazaalı olarak babası ...’a değerinin altında 26.3.2004 tarihinde satış göstermek suretiyle devrettiğini, taşınmazın edinilmesine katkısı bulunduğunu açıklayarak fazlaya ilişkin haklarının saklı tutularak 22.000 TL katkı alacağının davalıdan tahsiline karar verilmesini istemiştir. Davacı vekili sonradan birleştirilen 2006/114-158 Esas ve Karar sayılı dosyada ise, asıl davada sehven faiz isteğinde bulunulmadığını açıklayarak, talep edilen alacağa asıl dava tarihinden (24.11.2011) itibaren yasal faiz uygulanmasını talep etmiştir.
 
@@ -84,6 +94,8 @@ Davalı vekilinin faize ilişkin temyiz itirazları açıklanan nedenlerle yerin
 
 ## Yargıtay 23. HD 2013/7656 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/524848800)
+
 Davacı vekili, davalının müvekkili kooperatifin üyesi olduğunu, 2012 yılına ait aylık üyelik aidatlarını ödememesi üzerine ... 7. İcra Müdürlüğü'nün 2013/19 esas sayılı icra dosyasına davalının itiraz etmesi üzerine takibin durduğunu, itirazın haksız olduğunu iddia ederek, itirazının iptali ile takibin devamına ve icra inkar tazminatına mahkumiyetine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, müvekkilinin kooperatif üyeliğinden istifa ettiğini noter ihtarnamesi ile davacıya tebliğ ettirdiğini, zaten müvekkilinin aidat borçlarına karşılık birçok ödemelerde de bulunduğunu, borcunun kalmadığını savunarak, davanın reddi ile davacının %20 oranında haksız takip tazminatına karar verilmesini talep etmiştir.
@@ -100,6 +112,8 @@ Bu hüküm yapı kooperatiflerinin dışında kredi ve mal veren kooperatifler i
 
 ## Yargıtay 8. HD 2013/5740 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/438859800)
+
 Davacı ... vekili, tarafların evlilik birliği içinde birlikte çalışarak elde ettikleri gelirlerle edindikleri 1389 ada 1 parseldeki 14 numaralı mesken ile...plakalı aracın davalı adına tescil ettirildiğini açıklayarak müşterek katkı dikkate alınarak fazlaya dair hakları saklı kalmak üzere faizi ile birlikte yargılamada belirlenecek daire ve aracın yarı bedelinin davalıdan tahsiline karar verilmesini istemiş, dava dilekçesinde 5.000 TL olarak gösterdiği değerin 4.000 TL'sinin taşınmaza, 1.000 TL'sinin araca münhasır bulunduğunu açıklamıştır. Birleşen dosyada açtığı davada da Sapanca 230 ada 3 parsel bakımından fazlaya dair hakları saklı kalmak üzere 5.000 TL'nin davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı ... vekili, davanın haksız olduğunu, davalının 1991 yılından beri 1.sınıf savcı olup maddi durumu iyi olduğundan taşınmaz ve araç alabileceğini, davalının davacının 4 katı maaş geliri elde ettiğini, taşınmaz ve araç alımına davacının katkısı olmadığını, davalının aracı alırken eczacı arkadaşı ... 3 milyar TL borç aldığını, 5 yıl önce de at yarışından 600.000.000 TL ikramiye kazandığını, davacının ise maddi durumu iyi olmayan ailesine yardım ettiğini, 1 yıllık zamanaşımı süresinin de geçtiğini açıklayarak davanın reddini savunmuştur.
@@ -113,6 +127,8 @@ Dava konusu 1389 ada 1 parselde bulunan 14 numaralı meskenin tapuda edinme tari
 Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazları yerinde görülmediğinden reddi ile Usul ve Kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 23. HD 2013/3941 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490755900)
 
 Davacı vekili, davalı kooperatifin, son üç yıldır genel kurul yapmadığını ileri sürerek, 1163 sayılı Kooperatifler Kanunu'nun 81/.... maddesi gereğince tasfiyesine ve tasfiye işlemlerinin yürütülmesi için tasfiye memuru atanmasına karar verilmesini talep ve dava etmiştir.
 
@@ -132,6 +148,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2013/3228 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/486977000)
+
 Davacı vekili, komisyon marifetiyle yapılan inceleme sonunda kooperatifin genel kurul toplantılarını 2002 yılından bu yana yapmadığından kanuni organlarını teşekkül ettiremediğinin saptandığını, tanzim edilen inceleme raporu ile bahse konu kooperatifin kurulduğu tarihten itibaren herhangi bir faaliyette bulunmadığı gibi bu tarihten sonra da herhangi bir çalışma yapamayacağının tespit edildiğini ileri sürerek, davalı kooperatifin kendiliğinden münfesih sayıldığının tespiti ile kooperatife tasfiye heyeti atanmasına karar verilmesini talep ve dava etmiştir.
 
 …
@@ -148,6 +166,8 @@ SONUÇ: Yukarıda (...) no'lu bentte açıklanan nedenlerle, davacı vekilinin t
 
 ## Yargıtay 23. HD 2013/3181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487408500)
+
 Davacılar vekili, 02.....2010 tarihinde vefat eden müvekillerinin murisi...'ün davalı kooperatifin 152 nolu üyesi iken davalı kooperatif tarafından ....02.2010 tarih ve 153 karar nolu karar ile kooperatifteki taşınmazını üçüncü kişiye sattığından anasözleşmesinin .... maddesinin .... bendine göre " site dahilinde konut maliki, oturma hakkı sahibi, genel hizmet tesislerinden birinin maliki veya kiracısı" olmadığı gerekçesiyle ortaklıktan ihraç edildiğini, çıkarma kararınının tebliğ edilmediğini, ancak ....04.2010 tarihinde yapılan genel kurulda haricen öğrenen murisin, 06.....2010 tarihli ihtarname keşide ederek ihraç kararı aleyhine genel kurula yaptığı itirazın da ....04.2011 tarihinde reddedildiğini, genel kurul kararının da davacılara tebliğ edilmediğini ileri sürerek, murisin üyelikten ihracına ilişkin yönetim kurulu ve genel kurul kararının iptalini talep ve dava etmiştir.
 
 Davalı vekili, anasözleşmeye göre kooperatife ortak olmak için site dahilinde konut maliki, oturma hakkı sahibi, genel hizmet tesislerinden birinin maliki veya kiracı olmak gerektiğini, davacılar murisinin tahsis edilen konutunu üçüncü kişiye devrettiğini, başkaca da konutu olmadığını, yönetim kurulunun ihraç kararının yasaya uygun olduğunu savunarak, davanın reddini istemiştir.
@@ -162,6 +182,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin tüm temyiz itirazla
 
 ## Yargıtay 15. HD 2013/3029 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83840700)
+
 Az yukarıda metni yazılan sözleşmenin 10/c maddesi hükmü, iş sahibi kooperatifin sebep göstermeksizin tek yanlı irade beyanıyla sözleşmeyi keyfi olarak feshetmesi halinde ödemesi gereken tazminatı düzenlemektedir.
 Oysa davalı kooperatif fesih bildiriminde bulunduğu 10.12.2007 tarihli ihtarnamesinde “değişen şartlar ve müteahhidin iyiniyet kurallarına uygunsuz davranışlar sergilemesi” nedeniyle sözleşmeyi feshettiklerini belirterek fesih sebeplerini göstermiş, 20.03.2008 tarihli dilekçesinde ise fesih nedenlerini “paçal kazılarda kazı klaslarının fahiş düzenlenmiş olması, hak edişlerde arazi yapısı ve plankote hilafına suni olarak kazı kübajlarının fazla hesaplanarak haksız olarak bedelinin alınması, kalıp imalâtlarında yerinde yapılan kalıp imalâtı hilafına 21016 poz nolu birim fiyatı yüksek özel kalıp yapılmış gibi yükleniciye ödeme yapılması, atölye demir doğramalarının mevcut yapıların misli miktarı yapılmış gibi hak edişlerle tahsil edilmesi, şantiye taşımaları birim fiyatlara dahil olduğu halde beton taşıması pozu altında ayrıca ödeme yapılması, yıl içinde tahsis edilen ödemelerin aynı yıl içerisinde bire bir birim fiyatları ile dönüştürülmemesi neticesinde yapılan fazla ödemeler” olarak açıklanmıştır. Görüldüğü gibi iş sahibi feshi kendisince haklı gördüğü bir takım sebeplere bağlanmıştır. O halde sözleşmenin 10/c maddesi hükmü uygulanarak yüklenicinin kâr kaybı hesaplanamaz.
 Bu nedenle mahkemece iş sahibi kooperatif tarafından feshin 818 Sayılı Borçlar Kanunu’nun 369. maddesine dayalı olarak düzenlenen sözleşmenin 10/c maddesine göre yapıldığı kabul edilerek “Borçlar Kanunu’nun 369. maddesi ile sözleşmenin 10/c maddesine göre davacı yüklenici alacağının hesaplanması yoluna gidildiğinin” belirtilmesi ve davanın da bu doğrultuda sonuçlandırılması hatalı olmuştur.
@@ -173,6 +195,8 @@ Somut olayda, mahkemece toplanan delillerin değerlendirilmesi sonucu davalı ko
 SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davalı-karşı davacı iş sahibi kooperatif vekilinin sair temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle kararın davalı-karşı davacı iş sahibi yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/2044 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/482919700)
 
 Davacı vekili, müvekkilinin ortaklıktan ihraç edilmesi nedeniyle kooperatife yaptığı ödemelerin tahsili amacıyla ... takibine geçtiğini, ancak takibin itiraz üzerine durduğunu ileri sürerek, itirazın iptaline, takibin devamına ve ... inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -190,6 +214,8 @@ SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle davalı vekilini
 
 ## Yargıtay 15. HD 2013/1566 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/255395400)
+
 1163 Sayılı Kooperatifler Kanunu’nun 59. maddesi hükmü gereğince, yapı kooperatiflerinin yetkili temsil organı, yönetim kuruludur. Kooperatifin ticaret sicilinden terkini halinde, tüzel kişiliği sona erer ve dolayısıyla yönetim kurulunun da temsil görevi son bulur. Somut olayda ise, davacı kooperatifin tüzel kişiliği son bulduğu halde; mahkemece, bu husus gözetilmeden uyuşmazlık karara bağlanmıştır. Karar tarihinde 6100 Sayılı HMK yürürlüktedir. Anılan Yasa’nın 50 ve 51. maddeleri gereğince, tüzel kişilerin de taraf ve dava ehliyetlerinin bulunması gerekir. Aynı Kanun’un 52. maddesi hükmü gereğince de; tüzel kişiler davada yetkili organları tarafından temsil edilir. Diğer yandan TMK’nın 48. maddesi hükmüne göre tüzel kişinin hak ehliyeti; 49. maddesi hükmüne göre de fiil ehliyeti belirlenebilir. Az yukarıda açıklandığı üzere; davacı kooperatifin tüzel kişiliği ticaret …
 
 …
@@ -197,6 +223,8 @@ SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle davalı vekilini
 SONUÇ:Yukarıda açıklanan sebeplerle davalı vekilinin temyiz itirazlarının kabulüne ve kararın BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/380 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/248228800)
 
 Davacı vekili, müvekkilinin davalı kooperatifin üyesi olduğunu, 17.500,00 TL karşılığında daire satın aldığını, dairede eksik işleri yapıp daireyi oturulur hale getirdiğini, tapu işlemlerinin yapılması sırasında satın aldığı dairenin mimari projede depo olduğunu öğrendiğini, bunun üzerine davalı kooperatif tasfiye kurulunun gayrimenkul satış vaadi sözleşmesi düzenleyerek proje tadilatı yapıp söz konusu dairenin kendisine verilmesi hususunu taahhüt ettiğini, ancak taahhüdün yerine getirilmeksizin kooperatifin tasfiye edildiğini, kendisine herhangi bir daire verilmediğini, halen ortak gider talep edildiğini, elektrik ve suyu kesilmek suretiyle zor durumda bırakıldığını, doğalgaz başvurusu yapamadığını ileri sürerek, daire için ödediği 17.500,00 TL'nın ve dairenin oturulabilir duruma getirilmesi için yaptığı giderler karşılığı 22.500,00 TL'nın tahsiline, kooperatifin ihyasına ayrıca 30.000,00 TL manevi tazminata karar verilmesini talep ve dava etmiştir.
 
@@ -215,6 +243,8 @@ Asıl ve birleşen dava, davalı kooperatifin tüzel kişiliği sona erdikten so
 SONUÇ : Yukarıda (1) numaralı bentte açıklanan nedenlerle, hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/287 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/248566600)
 
 Mahkemece; daire tapusunu alan ve aidat istenen tarihte daireyi uhdesinde bulunduran davalı istifasının yükümlülüklerden kaçma amacına yönelik olduğu, bu nedenle aidat borcunu ödemesi gerektiği, yargılama sırasında tapuyu iade etmek istemesinin bu dava yönünden hukuki değer taşımadığı, davacı kayıtlarına göre davalının kooperatife 18.364,53 TL borçlu olduğu; davalı-davacı ...'in istifasının 17.05.2010 tarihinde davalı kooperatife tebliğ edildiğinin kabul edilmesi gerektiği, zira kooperatifin adresten taşındığını belirten ...ın kooperatif başkanı olduğu gerekçesiyle, 18.164,53 TL'nin yasal faiziyle davalıdan tahsiline, birleşen davanın ise reddine karar verilmiştir.
 

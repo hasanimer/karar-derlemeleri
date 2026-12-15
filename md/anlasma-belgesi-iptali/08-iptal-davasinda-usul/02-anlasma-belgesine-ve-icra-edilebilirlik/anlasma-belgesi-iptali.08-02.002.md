@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2022/8350 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798852600)
+
 Davacılar vekili dava dilekçesinde özetle; müvekkili Özak-Yenigün-Ziylan Adi Ortaklığının Büyükyalı isimli inşaat projesinin yüklenicisi olduğunu, proje inşaatının son aşamasına gelindiğini, davalı Granitsan Ltd. Şti.'nin müvekkil adi ortaklığın Büyükyalı Projesinde çalışan alt işveren olduğunu ve davalı işçi ... ile birlikte 2019/126317 dosya numaralı ve 06.11.2019 tarihli arabuluculuk anlaşma tutunağı ile 25.309,88 TL miktarlı prim ödenmesi yönünde bir tutanak imzalandığını ancak davalı alt işverenin hileli davranışları ve müvekkili adi ortaklığı temsilen görüşmelere katılan kişinin yanılması neticesinde gerçekte üstlenmek istenilen miktardan önemli ölçüde fazlasının müvekkili tarafından üstlenildiğini ileri sürerek arabuluculuk tutanağının iptalini, bu mümkün olmuyorsa yalnızca prim alacağı yönünden iptali talep etmiştir.
 
 …
@@ -37,10 +39,14 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 16. HD 2018/4855 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/460221800)
+
 Mahkemece; dava konusu taşınmazın ...'e ait olduğu, daha sonra ...'in babası ... tarafından kullanıldığı, davacıların iddialarını ispatladıkları gerekçeleri ile yazılı şekilde hüküm kurulmuş ise de varılan sonuç dosya kapsamına uygun düşmemektedir. Mahkemece yapılan 26.09.2014 tarihli keşifte dinlenen mahalli bilirkişi ve tanıklar ağırlıklı olarak, dava konusu taşınmazın davacıların murisine ait olduğunu, davalı taraf ile davacı yanın akraba olduklarını, taşınmazda davalı yanın kullanımı bulunduğunu ancak davacı tarafa ait olduğunu belirtmişler, davacı tanığı ... ile davalı tanığı ... taşınmazda hem davacıların murisi ...'in hem de davalı ...'in hakkı olduğunu belirtmişlerdir. Dosya arasında bulunan ve taraflarca imzalanan, 06.06.2013 tarihli anlaşma tutanağının ikinci fıkrasından da temyize konu 107 ada 2 parsel sayılı taşınmazda her iki tarafın kullandığı farklı bölümler olduğu anlaşılmaktadır.
 Ne var ki, Mahkemece tanık ve bilirkişilerin beyanları açıklattırılarak tarafların, dava konusu taşınmazın hangi bölümü üzerinde hangi tarihten beri ne sebeple zilyet olduğunun belirlenerek sonucuna göre hüküm kurulması gerekirken eksik inceleme sonucu yazılı şekilde hüküm kurulması isabetsiz olup, temyiz itirazlarının kabulü ile, hükmün açıklanan nedenle BOZULMASINA, peşin yatırılan temyiz karar harcının talep halinde temyiz edene iadesine, 19.09.2018 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 15. HD 2015/4175 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/132057300)
 
 Davalı cevabın da, fazla imalâtın taraflarca belirlenerek ödemesinin yapıldığını, başkaca alacağının kalmadığını belirterek davanın reddini savunmuştur.
 
@@ -54,6 +60,8 @@ Bu nedenle davacıya fazla işten kaynaklanan alacağı anlaşmayla ödendiğind
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulüyle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2012/4114 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/569542500)
 
 Dava bir adet taşınmazın paydaşlığının aynen taksimi suretiyle giderilmesi isteğine ilişkindir.
 
@@ -71,6 +79,8 @@ SONUÇ :Yukarda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının 
 
 ## Yargıtay 17. HD 2008/894 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869908000) ⚠ Bedesten künyesindeki karar tarihi (28.02.2008) metindeki hüküm tarihiyle (08.02.2008) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Davacı vekili, davalıya ait aracın kusurlu olarak müvekkiline ait araçta hasara neden olduğunu ve araç hasarı bedelinin davalının trafik ve kasko sigortalarından tahsil edildiğini açıklayarak, karşılanmayan değer kaybı zararı olarak 10.000.00.YTL.nın olay tarihinden itibaren yasal faizi ile davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili, davacı taraf ile dava dışı sulh olduklarını savunarak davanın reddini istemiştir.
@@ -85,6 +95,8 @@ SONUÇ;Yukarıda (1) nolu bentte yazılı nedenlerle,davalı vekilinin yerinde g
 
 ## Yargıtay 17. HD 2007/1822 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870865400)
+
 Davacı vekili, müvekkili şirkete kasko sigortalı araçta meydana gelen 10.555.982.500 TL.hasar bedelinin sigortalıya ödendiğini belirterek,davalı tarafın trafik sigortasından tahsil edilen 2.750.000.000TL.nin tenzili ile kalan 7.805.982.500 TL. tazminatın, davalılardan ödeme tarihinden itibaren işleyecek reeskont faizi ile birlikte müştereken ve müteselsilen tahsilini talep etmiştir.
 
 …
@@ -94,6 +106,8 @@ Mahkemece toplanan deliller, benimsenen bilirkişi raporuna göre davanın kabul
 Mahkemece toplanıp değerlendirilen delillere, özellikle oluşa ve dosya içeriğine uygun olarak düzenlenen uzman bilirkişi raporunda belirtilen kusur oranının ve tazminata ilişkin hesaplamanın hükme esas alınmasında bir usulsüzlük bulunmamasına , davalılar arasında düzenlenen ve dosyaya ibraz edilen 25.2.2004 tarihli anlaşma belgesinin davacıyı bağlamıyacağına göre davalı şirket vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usül ve yasaya uygun hükmün ONANMASINA, ve aşağıda dökümü yazılı 315.52 YTL kalan onama harcın temyiz edenden alınmasına 28.5.2007 gününde oybirliğiyle karar verildi.
 
 ## İstanbul BAM 16. HD 2026/248 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193464700)
 
 Davacı vekili dava dilekçesinde; müvekkili firmanın davalı bankanın ......... şubesinde TR......... İBAN numaralı hesabında mevcut dava ve takip miktarı kadar para bulunmakta olduğunu, davalı bankanın müvekkilinin hesabındaki bu parayı 9 aydır ödemediğini, müvekkilinin paranın ödenmesi için davalı bankaya bir çok başvuru yaptığını, en son İstanbul ...... İcra Müdürlüğünün ...
 
@@ -117,6 +131,8 @@ Somut uyuşmazlıkta; ilk derece mahkemesince arabuluculuk anlaşmazlık tutana�
 
 ## İstanbul BAM 8. HD 2026/26 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188160000)
+
 Esas sayılı 21.12.2021 tarihli arabuluculuk anlaşma tutanağının bizzat tarafların katılımıyla gerçekleşerek imza altına alındığı, dosya kapsamında sunulan ve davacı ... şirketi tarafından başvuru üzerine sağlık uzmanları tarafından düzenlenen 26.11.2021/25.12.2021 atama ve değerlendirme tarihli raporda Erişkinler İçin Engellilik Değerlendirmesi Hakkında Yönetmelik hükümlerince %0 oranında engelliliğe neden olacak nitelikte olduğu, Çalışma Gücü ve Meslekte Kazanma Gücü Kaybı Oranı Tespit İşlemleri Yönetmeliği hükümlerince yaşına göre %4,1 oranında iş göremezlik kaybına neden olacak nitelikte olduğu, yine dosya kapsamında sunulan 13.12.2021 müracaat ve rapor tarihli sağlık kurulu raporundan da davacı vekilinin dava dilekçesinde belirtildiği üzere haberdar olduğu, bu rapor sonucunda görülen lüzum üzerine tekrar davacı ... şirketinin talebi üzerine davalı tarafın hastaneye ikinci kez müracaat ettiği, bunun üzerine 20.01.2022 tarihli sağlık kurulu raporunun düzenlendiği, bu sırada düzenlenen tüm sağlık kurulu raporlarına rağmen davaya konu arabuluculuk anlaşma tutanağı gereği 24.12.2021 tarihinde davalı vekiline vekalet ücretinin havale edildiğinin dosya kapsamından anlaşıldığı, bu
 haliyle meydana gelen kaza sebebiyle oluşan zarara yönelik bedelleri davacının kendi isteği ile, karşı tarafın yanıltma, aldatma gibi hiçbir eylemi olmadan kendi iradesiyle ödediği, davacının bu aşamada basiretli bir tacir gibi davranmadığı, ayrıca davaya konu taleplerin bir kısmının belli miktarda paranın iadesine yönelik olduğu ve dosya kapsamında bu alacak talebine ilişkin arabuluculuk anlaşma tutanağı da sunmadığı gerekçesi ile;"Davanın REDDİNE" karar verilmiş, karara karşı davacı vekili tarafından istinaf kanun yoluna başvurulmuştur.Davacı vekilinin istinaf nedenleri; müvekkiline zorunlu trafik sigortalı aracın karıştığı trafik kazası neticesinde, davacının sürekli maluliyeti oluşmadığının raporlar ile sabit olduğu, buna rağmen arabuluculuk anlaşma tutanağının, TBK m.
 
@@ -128,6 +144,8 @@ haliyle meydana gelen kaza sebebiyle oluşan zarara yönelik bedelleri davacın�
 1/Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2025/1252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183486100)
 
 75.04.2013 tarihli sözleşme bedeli olarak tarafınıza toplam 1.829.247,00.-TL ödeme yapılmıştır. bu ödemelerin ne suretle kullanıldığına dair belge sunmamanız müvekkil şirketi zarara uğratmıştır. bu nedenle 13.01.2014 tarihli Anlaşma Tutanağı haricinde tarafınız adına ödeme yapılmayacaktır...” şeklinde yazılmış olup, bu tutar sözleşme bedeline yakın bir değer olduğu, bu tutarın davalının işveren idareden altığı toplam hakedişten sadece;
 (1.896.358,86 TL - 1.829.247,00 TL ) 67.111,86 TL eksik bulunduğu, bu tespitlerden de görüldüğü üzere konu izaha muhtaç olup, açıklanması ve konu ile ilgili açıklayıcı kanıt sunulması gerektiği, taraflar arasında akdedilen sözleşmenin 15.04.2013 tarihli olduğu, sözleşmede işin 02.05.2013 bitirileceğinin kararlaştırıldığı; ancak 13.01.2014 tarihinde taraflar bir anlaşma” akdettiği, davalının 03.01.2014 tarihli ihtarnamede davacıya ek süre verdiğini kabul ettiği, asıl işveren idarenin davalıya 244 gün süre uzatımı verdiği ve işin bitim tarihini 01.01.2014 tarihi olarak belirlendiği; ancak geçici kabulün 25.06.2014 tarihinde ( yaklaşık 6 ay gecikme ile ) yapıldığı, gecikmenin nedeninin ve kimden kaynaklandığının belirlenemediği, tarafların izaha muhtaç olan bu hususlarda açıklama yapması ve konu ile ilgili kanıt sunması gerektiği, davalının 28.01.2014 tarihli ihtarnamesinde eksik işleri maddeler halinde belirtmiş olduğu, eksik işlerin ne şekilde ve kim tarafından giderildiği belirlenemediği, dosyasında eksik işlerin ölçü, miktar ve metrajları ile tutarlarına ilişkin olarak bir bilgi de görülemediğinden, eksik işlerin kim tarafından yapıldığı ve ne tutarda harcama yapıldığı hususu da
@@ -151,6 +169,8 @@ Mahkemece dosya kapsamındaki bilgi, belge ve toplanan deliller değerlendiriler
 Davalılar vekillerinin istinaf başvurularının HMK'nın 353/1-b.1 maddesi gereğince esastan reddine …
 
 ## Adana BAM 3. HD 2024/3101 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098239400)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davanın kısmen kabulüne kısmen reddine, davacının tedavi giderleri talebi yönünden feragat ettiği anlaşılmakla bu talep yönünden davanın reddine, 247.960,00-TL kalıcı iş görmezlik tazminatı ve 40,00-TL geçici iş görmezlik zararının dava tarihinden itibaren işleyecek yasal faizi ile davalılardan alınarak davacıya verilmesine, fazlaya ilişkin taleplerin reddine karar verilmiştir.
 
@@ -189,10 +209,14 @@ Bu noktada menfi tespit davası bulunmasına, bu davada tedbir kararına hükmed
 
 ## İstanbul BAM 3. HD 2023/3309 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968026600)
+
 Dolayısı ile, 10/10/2017 tarihli Anlaşma Belgesinin bir abonelik sözleşmesi olarak kabul edilmeyeceği ,aksi yorum ve görüş ile düzenlenen ikinci bilirkişi raporunun hükme elverişli olmadığı ,bu sebeple hükme esas alınmamasında usul ve hukuka aykırılık bulunmadığı anlaşılmakla ,davacı tarafın istinaf sebepleri yerinde görülmemiştir.İlk bilirkişi heyeti raporunda ise ,18.10.2017 ve 27.11.2017 tarihinde akdedilen abonelik sözleşmelerinde “Ek-1 sunulan fiyat teklifine ilişkin belgeye” bir atıf yapılmamış olduğu, sözleşmelerde bu belgede tanımlanan “Firma içi yapılan analiz” tablosu ile eşleşen bir hat sayısı ve tarife bilgisi ile fiyat bilgisine toplamda ulaşılmasını sağlayan bir hesaplama yapılamadığı tespit ve değerlendirmeleri ile bu belgede belirtilen 6000.-TL tavan sınır rakamının “sözleşmeye esas bir değer olamayacağı, faturaların taraflar arasında akdedilen sözleşmeye uygun olarak düzenlendiği, ancak limitinde duran internet tarifesi aboneliği dolayısıyla sistemin limit aşımına izin vermemesi gerektiği bu özelliğin bazı dönemlerde çalışmaması nedeniyle faturalandırılan internet ücretlerinin yerinde olmadığı, dava konusu istirdat talebinin dayanağı icra takibi ile tahsile konan
 24.947,52 TL tutarındaki 4 adet fatura bedelinin, toplam 7.272,23 TL tutarindaki kısmının fazladan faturalandırıldığı anlaşılmakla birlikte icra takibi neticesinde tahsil edilen kısmının davacı borcu olmadığı belirtilmiştir.Mahkemece sözkonusu bilirkişi kurulu raporunun hükme esas alınmasında isabetsizlik bulunmamaktadır.Böylece ,mahkemece verilen kararda maddi vakıa ve hukuki denetim yönlerinden usul ve hukuka aykırılık bulunmadığı anlaşılmakla, davacı ve davalı tarafın istinaf talebinin reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 40. HD 2023/374 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883433600)
 
 Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
 

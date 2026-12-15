@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2012/532 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/566749100)
+
 Davacı vekili, müvekkili kooperatifin 1999-2005 yılları arasında yöneticileri ve müdürü olan davalıların SSK tarafından istenen defter ve belgeleri ibraz etmemeleri, verilmesi gereken bildirgeleri süresinde vermemeleri, prim, vergi ve elektrik borçlarını zamanında ödememeleri nedeniyle gecikme cezası, faiz ve idari para cezası ödenmesine neden olduklarını ileri sürerek, şimdilik 91.722,81 TL kooperatif zararının faiziyle birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalılar, muhasebe işlerinin muhasebecilerce takip edildiğini, kooperatif borçlarının zamanında ödendiğini savunarak, davanın reddini istemişlerdir.
@@ -38,6 +40,8 @@ Bu bakımdan, davacının son oturumda davalı ... hakkındaki davadan hangi ned
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalılar ... ve ... vekili ile davalı ...’in temyiz itirazlarının kabulü ile hükmün davalılar yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527531600)
 
 Davacılar vekili, müvekkillerinin 15 üyesi olan davalı kooperatifin kurucu üyesi olduklarını, TTK'nun 377.maddesi uyarınca genel kurulun bir ay ertelenmesini talep ettiklerini, kanunun emredici hükmüne rağmen dilekçelerinin oya sunulduğunu ve toplantıya devam edildiğini, bu nedenle toplantının yok hükmünde olduğunu, yönetim kurulu üyelerinin dükkan ve hisse taleplerinin olmadığını beyan etmelerine karşın üye olarak kabul edilmesinin de doğru olmadığını, üye olmayan kişilerle genel kurulun toplandığını ileri sürerek, genel kurulun yok hükmünde olduğunun tespiti ile katılma hakkı bulunmayan kişilerle yapılan genel kurulun iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -63,6 +67,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 23. HD 2012/207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527344500)
+
 Davacı vekili, kooperatifin eski yönetim kurulu başkan ve üyeleri olan davalıların, 12.07.2003 tarihinde yapılan genel kurulda ibra edilmediklerini, ve 2004 yılında yapılan genel kurulda da kooperatifin uğradığı zararların tazmini için dava açılmasına karar verildiğini, kooperatifin bilgisayarı olmadığı halde bilgisayar harcaması yapıldığı, cep telefonu faturası ve kontör ücretinin kooperatif hesabından ödendiği, dolgu malzemesi bedeli olarak her yıl fazlaca ödeme yapıldığı, davalıların kendi aidatlarından bir kısmını ödemediklerini, maaş ve huzur hakkı gibi iki ayrı tahsilat ile gelir elde edildiği, yapılan gider ve ödemelerde fazlalık bulunduğunu ileri sürülerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 35.000 TL zararın tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalılar cevap dilekçelerinde, davanın reddini talep etmişlerdir.
@@ -78,6 +84,8 @@ Kooperatif eski yönetim kurulu başkan ve üyeler hakkında sorumluluk davası 
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı ve davalılardan ..., ..., ... ve dahili davalıların temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2011/3639 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018215300)
 
 Davacı vekili, asıl ve birleşen davada, davalılardan Bilkoç İnş. Ltd. Şti’nin yüklenici, diğer davalıların kooperatifin eski yönetici ve çalışanı olduğunu, kooperatif inşaatları Erşah Ltd.
 
@@ -98,6 +106,8 @@ SONUÇ: Yukarıda (1) ve (2) nolu bentlerde açıklanan nedenlerle davalılar ..
 
 ## Yargıtay 23. HD 2011/1928 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559484300)
+
 Davacı vekili, müvekkilinin kooperatif yönetim kurulu başkanlığı yaptığı döneme ilişkin kendisine hiçbir ücret ödenmediğini, bu amaçla yapılan icra takibine davalının itiraz ederek takibi durdurduğunu ileri sürerek, itirazı iptali ile icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, dava konusu alacakla ilgili olarak davacının iddia ettiği yıllara ilişkin kooperatifin genel kurullarında huzur hakkı ya da maaş konusunda genel kurul kararı bulunmadığını, bu konuda genel kurul kararı bulunduğu varsayılsa bile huzur hakkı ve miktarının genel kurul tutanaklarına ekli bilançolarda açıkça gösterilmiş ve ibra edilmiş olması gerektiğini, bilançolarda yer almayan ödemeler için sonradan talepte bulunulamayacağını savunarak, davanın reddini ve kötüniyet tazminatının tahsilini talep etmiştir.
@@ -111,6 +121,8 @@ Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına gör
 SONUÇ:Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2011/1735 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/558886700)
 
 Davacı, 1983 yılından 2003 yılı Ağustos ayına kadar davalı kooperatifin başkanlığını yaptığını, birikmiş maaş alacağının tahsili için başlattığı icra takibinin davalı kooperatifin itirazı üzerine durduğunu, alacağının genel kurulda kabul ve ibra edilen bilanço ve tahmini bütçelerle sabit olduğunu ileri sürerek itirazın iptalini, %40 dan az olmamak üzere icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -130,9 +142,13 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin 
 
 ## Yargıtay 23. HD 2011/1314 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560256100)
+
 1163 sayılı Kooperatifler Kanunu'nun 98. maddesi yollamasıyla kooperatifler hakkında da uygulanan TTK'nun 341. maddesi uyarınca yöneticiler hakkındaki sorumluluk davası görülebilmesi, denetim kurulu üyelerince veya bu üyelerin denetçi sıfatıyla vekalet verdikleri avukat tarafından açılarak yürütülmesi gerekir. Dava dosyasındaki vekaletnamenin kooperatifin denetim kurulu üyelerince kooperatifi temsilen, denetçi sıfatıyla verilmediği, kendilerine ait davaları açmak üzere vekalet verildiği anlaşılmaktadır. Bu durumda, denetim kurulu üyelerince kooperatifi temsilen verilmiş bir vekaletname varsa eklenerek gönderilmesi, şayet yok ise mahkeme kararının temyiz edilen denetim kurulu üyelerine tebliğ edilmesi, temyiz süresinin geçmesi beklendikten sonra dosyanın Dairemize gönderilmesi için yerel mahkemesine geri çevrilmesi gerekmiştir.
 
 ## Yargıtay 23. HD 2011/1065 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/562117200)
 
 Davacı vekili, davalıların müvekkili kopoeratfin eski yönetim kurulu üyesi olduklarını ve bu görevler sırasında kooperatife ait olan J 17 blokta bulunan ve tapu kaydı olmadığı içinde satılması mümkün bulunmayan kapıcı dairesinin genel kurul kararı olmadan dava dışı ......'e 3.000,00 TL bedelle sattıklarını, adı geçen bu kişinin 05.03.1999 tarihinde kooperatif hesabına 3.000,00 TL yatırdığını, davalıların 30.07.2000 tarihli genel kurulda aynı dairenin 2.750,00 TL bedelden aşağı olmamak üzere satılması hususunda karar aldığı aynı daireyi 5.000,00 TL bedelle dava dışı ...'e sattıklarını, bu sürede ilk alıcı ...'in satım işleminden vazgeçtiğini, davalılar 2002 tarihli genel kurulda yöneticiliklerinin sona erdiğini ve davacı kooperatife kayyım atanması için dava açıldığını dava devam ederken dava dışı ...'in daire ve içine yaptığı masrafların bedeli için müvekkili hakkında dava açıp davayı kazandığını ve icra kanalı ile müvekkilinin ...'e 20.000,00 TL ödemek zorunda kaldığını, davalılar hukuka aykırı işlemleri için C.Savcılığına suç duyurusunda bulunduklarını ve müvekkilinin uğradığı zararın tazmini için dava açma zarureti doğduğunu ileri sürerek, 20.000,00 TL'nin faizi ile davalılardan
 müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
@@ -153,6 +169,8 @@ SONUÇ: Yukarıda 1 No'lu açıklanan nedenlerle davalı ... vekilinin temyiz it
 
 ## Yargıtay 23. HD 2011/697 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685125100)
+
 Davacı vekili, davalıların görevinin tasfiye kuruluna devretmeden önce kooperatif yönetim kurulu olarak görevlerini sürdürdüklerini, kooperatif kasasında bulunan 2.581,00 TL'yi kooperatif hesaplarını aktarmadıklarını ileri sürerek söz konusu miktarın davalılardan tahsilini talep ve dava etmiştir.
 
 …
@@ -166,6 +184,8 @@ Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına gör
 SONUÇ: Yukarıda açıklanan nedenlerle, davalılardan ... vekilinin tüm temyiz itirazlarının kabulüyle hükmün davalılardan ... yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2011/575 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009725400)
 
 Davacı vekili, 1995 yılında kurulan müvekkili kooperatifin konut inşaatlarına 1996 yılında başlandığını, inşaatların mevcut durumu ve malzeme stokuna göre davalı yönetim kurulu üyelerinin kooperatifi 13.357,68 TL zarara uğrattığının tespit edildiğini, 24.6.1997 tarihinde yapılan 1996 yılı olağan genel kurul toplantısında davalıların ibra edilmediklerini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla bu meblağın dava tarihinden itibaren işleyecek ticari faiziyle birlikte davalılardan tahsiline karar verilmesini istemiştir.
 
@@ -185,6 +205,8 @@ SONUÇ: Yukarda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının 
 
 ## Yargıtay 11. HD 2011/448 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008753500)
+
 Davacı kooperatif temsilcisi, davalılardan ...’nın kooperatifin 06.02.2000-19.01.2003 tarihleri arasında, davalı ...’nun 05.05.2001-20.11.2002 ve davalı ...’ın 19.4.2000-23.11.2004 tarihleri arasında yönetim kurulu üyesi olarak görev yaptığını, kooperatifin açtığı kısmi davanın Anamur Asliye Hukuk Mahkemesinin 1996/345-2001/136 sayılı kararı ile sonuçlanıp kesinleştiğini, ek davanın açılmasında davalıların avukatlara geç talimat vermeleri nedeniyle davanın zamanaşımı nedeniyle reddine karar verilip kesinleştiğini, davalılardan ... ve ... hakkında açılan ceza davasının derdest olduğunu, davalıların kooperatifi zarara uğrattığının kısmi dava ile tesbit edildiğini ileri sürerek, fazlaya dair talep ve dava hakları saklı kalması kaydıyla şimdilik, 78.000 YTL’nin zamanaşımı tarihinden itibaren faizi ile davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalılar vekili, kooperatifin arsa sahibi aleyhine açtığı davada 1000 YTL’lik kısmın kesinleştiğini ancak, kooperatifin arsa sahibinden 78.000 YTL alacaklı olduğu hususunun kesinleşmediğini, ceza davasının bekletici mesele yapılması gerektiğini, asıl davanın açılması için zamanında avukata harç ve masrafların imzalı belge karşılığında teslim edildiğini, müvekkillerinin kooperatifi zarara uğratmadığını savunarak davanın reddini istemiştir.
@@ -199,6 +221,8 @@ Davada taraf olmayan ancak sorumlu olduğu tesbit edilen yönetim kurulu üyeler
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2011/275 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17146800)
 
 Davacı vekili, müvekkilinin 23.03.2003 tarihli genel kurulda davalı kooperatif yönetim kurulu üyesi seçildiğini, müvekkilinin görevi devam ederken Tarım ve Köy İşleri Bakanlığının talebi ile kooperatife kayyım atandığını, kayyımın görevinin sona ermesinin ardından mahkeme tarafından yetkilendirilen kooperatif müdürü tarafından 06.03.2005 tarihinde genel kurul yapıldığını, bu genel kurulun yok hükmünde olduğunun mahkemece belirlenerek kararın 13.10.2006 tarihinde kesinleştiğini, bu durumda müvekkilinin yönetim kurulu üyeliğinin halen devam ettiğini, azle ilişkin bir karar bulunmadığını, aylık ücretlerin ödenmemiş olduğunu ileri sürerek, 01.04.2004 ile 13.10.2006 tarihleri arasındaki ücret alacağından şimdilik 6.100 TL.nın,1. ıslah dilekçesiyle 38137,58 TL.nin 2. ıslah dilekçesiyle 20.610,61 TL.nin 01/04/2004 tarihinden itibaren yasal faiziyle davalıdan tahsilini talep ve dava etmiştir.
 
@@ -220,6 +244,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 23. HD 2011/227 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17191600)
+
 Davacı vekili, davalı C.. P..'in davacı kooperatifin muhasebe işlerini yaptığını, davalı H.. G..'ın uzun yıllar kooperatif başkanlığı ve müdürlüğü yaptığını, davalı E..
 
 …
@@ -239,6 +265,8 @@ Yöneticilere karşı sorumluluk davasının görülebilmesi, 1163 sayılı Koop
 SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı yöneticiler N.. T.., S.. G.., V.. Ç.., G.. T.., L.. S.., H.. G.., M..Y.., R.. .., Y.. G.. vekilinin temyiz itirazlarının kabulü ile hükmün, bu davalılar yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/10945 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034448000)
 
 Davacı vekili, davalıların müvekkilinin önceki dönemde yönetim kurulu üyeleri olduklarını, görev yaptıkları dönemlerde usulsüzlüklerinin tespit edildiğini, belgeye dayanmayan harcamaların belirlendiğini, 2000 yılı ve onu takip eden genel kurullarda huzur hakkı ödenmesi kararı olmadan davalı ...’in personel ücret bordrosuna dahil edilerek kendisine asgari ücret üzerinden ödeme yapıldığını, önceki dönemde huzur hakkı ödenmesine rağmen bu davalıyla ilgili olarak geriye dönük Bağ-Kur prim borcunun yine kooperatif hesabından ödendiğini, dayanaksız şekilde davalı kooperatif başkanına benzin parası adı altında ödemenin yapıldığını, müvekkilinin işçilerinden bazılarına aldığı ücret dışında ayrıca ücret ödendiğini, temsil tarihinin sona ermesine rağmen daha sonra hesaptan para çektiklerini, çek düzenlediklerini, bu şekilde zarara sebebiyet verdiklerini ileri sürerek ve ıslah isteminde bulunarak, toplam 28.620.07 YTL’nın tahsiline karar verilmesini talep ve dava etmiştir.
 

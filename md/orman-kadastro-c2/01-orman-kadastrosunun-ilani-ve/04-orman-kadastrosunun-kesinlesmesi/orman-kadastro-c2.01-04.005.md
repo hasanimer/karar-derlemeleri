@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2025/1596 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154354800)
+
 Mahkemece uzman orman bilirkişi raporuna göre taşınmazın 1.855,35 metrekarelik kısmının kesinleşen orman sınırı içinde kaldığı anlaşıldığından bu bölümün orman vasfında Hazine adına tesciline karar verilmiş hüküm davacı ve davalı tarafından temyiz edilmiştir.
 
 …
@@ -36,6 +38,8 @@ Yukarıda açıklanan nedenlerle, temyiz itirazlarının kabulü ile hükmün BO
 
 ## Yargıtay 8. HD 2025/1305 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141282800)
+
 Yargıtay (Kapatılan) 20. Hukuk Dairesinin 26.03.2018 tarihli ve 2016/7077 - 2018/2203 sayılı kararıyla "Bilindiği üzere, orman kadastrosunun kesinleşmesiyle tahdit içinde kalan taşınmazlar kamu malı niteliğini kazanır ve her zaman açılacak dava ile tapu kaydı iptal ettirilebilir. Orman Genel Müdürlüğünün, kesinleşen orman tahdit haritası içinde kalan taşınmazların tapu kayıtlarının iptali ve orman niteliği ile Hazine adına tescili istemiyle her zaman dava açabileceği kuşkusuz olup Mahkemece işin esası hakkında hüküm kurulması gerekirken, dosya kapsamına uygun düşmeyen gerekçe ile yazılı şekilde karar verilmesinın doğru olmadığı" gereğine değinilerek hükmün bozulmasına karar verilmiştir.
 
 …
@@ -43,6 +47,8 @@ Yargıtay (Kapatılan) 20. Hukuk Dairesinin 26.03.2018 tarihli ve 2016/7077 - 20
 Temyiz itirazlarının kabulü ile hükmün 298 ada 1 parsel sayılı taşınmaza yönelik olarak BOZULMASINA …
 
 ## Yargıtay 8. HD 2025/883 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127474000)
 
 İlk Derece Mahkemesince, dava konusu taşınmazın bilirkişi raporunda (B) harfi ile gösterilen kısmının orman sayılan yerlerden olduğu, 2/B maddesi uygulamasına konu edilmediği gerekçesiyle davanın kabulüne, taşınmazın krokide (B) harfi ile gösterilen 1.567,90 m²lik kısmının tapusunun iptali ile taşınmaz üzerinde bulunan ipotek ve hacizlerden ari olarak bu kısmın orman vasfı ile Hazine adına tapuya kayıt ve tesciline, kalan kısmın aynı ada ve aynı parsel numarası ile davalılar adına bırakılmasına karar verilmiştir.
 
@@ -55,6 +61,8 @@ Bölge Adliye Mahkemesince, dava konusu taşınmazın bulunduğu yörede 1968 y�
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2025/880 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127472200)
 
 İlk Derece Mahkemesince yapılan yargılama sonucunda; dava konusu parselin sınırlarında bir değişiklik olmadığı, zeminde mevcut sınırları içerisinde kullanıldığı, ilk tesis kadastrosundaki yüzölçümle, yapılan kadastro güncelleme çalışmalarındaki yüzölçümü farklılıklarının hesap yöntemleri arasındaki hassasiyet ve teknoloji farkından kaynaklandığı, çalışmalara esas pafta ve teknik belgelerinde herhangi bir hata bulunmadığı gerekçesiyle güncellemeye itiraz yönünden davanın reddine, dava konusu yerin 1977 yılında kesinleşen ilk tesis kadastrosuyla tapuda tescilli olduğu, orman kadastrosu çalışmalarının ise tesis kadastrosundan sonra 1993 yılında gerçekleştiği, kesinleşen tutanak uyarınca sicil oluşan taşınmazlara ilişkin uyuşmazlıkların kadastro mahkemelerinin görev ve yetki kapsamı dışında kaldığı gerekçesiyle davacının mülkiyete yönelik iddiası yönünden davanın tefrikine, Kadastro Müdürlüğünün davada taraf sıfatı olmadığından kendisine karşı açılmış olan davanın pasif husumet yokluğu nedeniyle reddine karar verilmiştir.
 
@@ -70,6 +78,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2025/748 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127443900)
+
 Davacı vekili dava dilekçesinde özetle; 525 ada 1 parsel numaralı tapu kütüğünde davalı adına tespiti yapılan tarla vasfındaki parselin Kadastro Müdürlüğü ekiplerince 3402 sayılı Kanunun 22/2-a bendi gereğince yapılan çalışmalar sırasında kesinleşmiş orman sınır hat ve noktalarına (OS.20-21) uyulmaması nedeniyle kısmen 16.06.1996 tarihinde kesinleşen orman kadastro sınırının içerisinde kaldığını, dolayısıyla orman sayılan yerlerden olduğunu, bu nedenle taşınmazın 3402 sayılı Kanun'un 22/2-a bendi hükümlerine göre yapılan kadastro çalışmaları neticesinde kısmen kesinleşen orman sınırları içerisinde kalan ve askı ilanına çıkan 525 ada 1 nolu parselin orman sınır hattının içerisinde kalan kısmının tescilinin iptal edilerek orman vasfı ile Hazine adına kayıt ve tescili ile bitişiğindeki Yaylacık Devlet Ormanı parseli ile birleştirilmesine karar verilmesini istemiş, davacı İdare 19.07.2018 tarihli yazısında ise davanın, kadastro paftalarının güncellenmesine değil, mülkiyete ilişkin olduğu yönünde cevap vermiştir.
 
 …
@@ -82,6 +92,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2025/635 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141077600)
+
 Yargıtay (Kapatılan) 20. Hukuk Dairesince; "...yörede 1952 yılında yapılan kadastro çalışmaları sırasında çekişmeli taşınmaz gerçek kişi adına tesbit edilmiş, Orman Yönetiminin açtığı dava sonucu Köyceğiz Gezici Arazi Kadastro Mahkemesinin 03.11.1953 tarihli ve 1953/398 Esas, 1953/233 Karar sayılı ilamı ile çekişmeli taşınmazın 1941 yılında yapılıp kesinleşen orman tahdit sınırı dışında kaldığı ve tapulu olduğu gerekçeleri ile davanın reddi yolunda hüküm kurulmuş, hüküm temyiz edilmeden kesinleşmiştir. Bu davada sadece 3116 sayılı Orman Kanunu (3116 sayılı Kanun) gereğince yapılan tahdit hattı uygulanmıştır. Ortada 4785 sayılı Orman Kanununa Bazı Hükümler Eklenmesine ve Bu Kanunun Birinci Maddesinde Değişiklik Yapılmasına Dair Kanun (4785 sayılı Kanun) gereğince yapılan bir inceleme bulunmamaktadır. 3116 Sayılı Kanun ile sadece Devlet ormanları sınırlandırılmıştır. Orman Yönetimi ile taşınmazın önceki maliki arasında kurulan söz konusu hükmün yörede 1941 yılında 3116 Sayılı Kanun hükümlerine göre yapılan orman kadastro sınırlarının uygulanmasına ilişkin olduğu açıktır.
 4785 Sayılı Kanun hükümlerine göre istisnalar dışında gerçek ve tüzel kişiliklere ait tüm ormanlar hiçbir işleme gerek kalmadan devletleştirilmiştir. Yörede 1941 yılındaki orman kadastro çalışmasından sonra 1989 yılında 4785 Sayılı Kanun göz önüne alınarak yapılan orman kadastro çalışması yapılmıştır. Ancak, bu çalışmanın kesinleşip kesinleşmediği belli değildir. 1989 yılında yapılan orman kadastrosu aplikasyon ve 2/B madde uygulamasına ilişkin çalışmanın ilan edilerek itirazsız kesinleştiği ve çekişmeli taşınmazın kesinleşen orman sınırı içinde kaldığı usulüne uygun olarak yapılacak uygulama sonucunda saptandığında söz konusu kadastro mahkemesi kararının kesin hüküm oluşturduğu düşünülemez. Çünkü, 6831 sayılı Orman Kanunu'nun (6831 sayılı Kanun) 7 nci maddesi ve 02.09.1986 tarihli Resmi Gazetede yayınlanan orman kadastro yönetmeliğinin 23 üncü maddesi gereğince 4785 Sayılı Kanun gözetilerek bu Kanun ile devletleştirme kapsamındaki ormanların kadastrosu her zaman yapılabilir.
 
@@ -90,6 +102,8 @@ Yargıtay (Kapatılan) 20. Hukuk Dairesince; "...yörede 1952 yılında yapılan
 Temyiz olunan İlk Derece Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 8. HD 2025/534 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124579000)
 
 İlk Derece Mahkemesi kararının, davalılardan Mehmet vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verilmiştir.
 
@@ -109,6 +123,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2025/528 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135435200)
+
 İlk Derece Mahkemesi kararının, davalılardan Hazine vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurusunun kabulüne, İlk Derece Mahkemesi kararının kaldırılmasına, davanın kabulüne karar verilmiştir.
 
 …
@@ -127,6 +143,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2025/325 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120317900)
+
 İlk Derece Mahkemesince eksik belgeler dosya arasına alınarak yapılan yargılama sonucunda; 09.11.2021 havale tarihli bilirkişi raporunda (A) ve (C) harfi ile gösterilen alanının 1945 yılında kesinleşmiş olan orman kadastrosu ve sonrasında yapılan aplikasyon çalışmalarıyla orman tahdit sınırı içinde kaldığı, (B) harfi ile gösterilen alanın ise tahdit dışında kaldığı gerekçesiyle davanın kabulü ile (A) ve (C) harfi ile gösterilen alanın tapu kaydının iptali ile orman vasfı ile Hazine adına kayıt ve tesciline karar verilmiştir. Davalı Hazine vekili ile davalı ... vekili ilk istinaf gerekçeleriyle kararı istinaf etmiştir.
 
 Bölge Adliye Mahkemesince; dava konusu taşınmazın (A) ve (C) ile gösterilen kısımlarının 1945 yılında yapılan ilk orman kadastrosu çalışmasından itibaren kesinleşmiş orman tahdidi içinde kaldığı, taşınmazın makiye tefrik edildiği, 1942 tarihli ve 414 sıra numaralı tapu kaydının orman tahdidi sonucu hükmünün kalmadığı, tapu kaydının yolsuz tescile dayalı olduğu, taşınmazın sonradan makiye tefrikinin yolsuz tescile dayanan tapuya geçerlik tanımayacağı gerekçesiyle davalıların istinaf taleplerinin HMK'nin 353/(1)-b.1 inci maddesi gereğince reddine karar verilmiştir. Davalı Hazine vekili ile davalı ... vekili istinaf gerekçeleriyle kararı temyiz etmiştir.
@@ -136,6 +154,8 @@ Bölge Adliye Mahkemesince; dava konusu taşınmazın (A) ve (C) ile gösterilen
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2025/322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120312400)
 
 İlk Derece Mahkemesince 02.04.2014 tarihli ve 2013/153 Esas, 2014/73 Karar sayılı hükümle; dava konusu taşınmazın tamamının 1951 yılında ilan edilerek kesinleşen orman tahdidi içinde kaldığı gerekçesiyle davanın kabulüne karar verilmiştir.
 
@@ -149,6 +169,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 8. HD 2024/7565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139887900)
+
 Bölge Adliye Mahkemesince, çekişmeli taşınmazın (A) harfi ile gösterilen kısmının usul ve yasaya uygun ve yeterli nitelikteki hükme esas alınan orman ve harita bilirkişi raporlarında kesinleşen tahdit içinde kaldığının tespit edildiği, orman sayılan taşınmazlar üzerindeki mülkiyeti kısıtlayıcı her türlü şerh ve sınırlı ayni hakların terkininin gerektiği, buna göre davanın kabulüne karar verilmesinde bir usul ve yasaya aykırılık bulunmadığı gerekçesiyle, davalı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
 
 …
@@ -156,6 +178,8 @@ Bölge Adliye Mahkemesince, çekişmeli taşınmazın (A) harfi ile gösterilen 
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 8. HD 2024/7502 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111452000)
 
 Tavşanlı Kadastro Mahkemesinin 28.08.2018 tarihli ve 2018/62 Esas, 2018/57 Karar sayılı ilamı ile; davanın mülkiyete ilişkin olduğu gerekçesiyle Asliye Hukuk Mahkemesine yönelik görevsizlik kararı verilmiştir. Görevsizlik kararı sonrası dava dosyası Tavşanlı 1. Asliye Hukuk Mahkemesinin 2018/467 Esas sırasına kaydedilmiş, mahkemenin 09.01.2020 tarihli ve 2020/27 Karar sayılı ilamı ile; davanın kabulüne karar verilmiş, karara karşı davalı Hazine tarafından istinaf yoluna başvurulması üzerine Bursa Bölge Adliye Mahkemesi 10.
 Hukuk Dairesinin 03.06.2020 tarihli ve 2020/429 Esas, 2020/538 Karar sayılı ilamı ile; mahkemece yapılan araştırma ve inceleme ile alınan bilirkişi raporunun yeterli olmadığı gerekçesi ile İlk Derece Mahkemesi kararın kaldırılmasına karar verilmiş, kaldırma ilamı sonrası İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen ilamı ile; davaya konu OS 40 ve 41 noktalarından OS 40 sabit kaya, OS 41 ziyade pınarının beton duvarı olduğunun orman kadastro tutanaklarında ifade edildiği, bu OS noktalarının keşif, mahkeme gözlemi ve bilirkişi raporunda ifade edildiği üzere yerleri orman kadastro tutanaklarındaki tarif, mahalli bilirkişi beyanları ve GPS aletinin yardımı ile tespit edildiği, bu noktaların fiziken bulunarak tespit edildiği ve bilirkişi raporunda yer aldığı üzere fotoğraflandırıldığı, fakat bulunan bu fiziki noktaların üzerinde OS noktası olduğuna dair bir ibare veya işaret bulunmamakta olduğunu, geçen zaman dikkate alındığında böyle bir ibarenin obje üzerinde kalmasının da mümkün olmadığı, bulunan bu OS noktalarının yerlerinin tutanaktaki tarif ve GPS aleti ile teyit edildiği, yapılan keşif sonucu düzenlenen 05.01.2021 havale tarihli bilirkişi raporuna göre yapılan
@@ -168,6 +192,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2024/7309 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111517300)
+
 İlk Derece Mahkemesince yapılan yargılama sonunda; dava konusu taşınmazın kesinleşen orman tahdit sınırları içinde kaldığı gerekçesiyle davanın kabulüne karar verilmiştir.
 
 …
@@ -179,6 +205,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2024/7191 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110823300)
 
 Davacı ... idaresi vekili dava dilekçesinde özetle; Aydın ili Karpuzlu Mahallesi, Akçaabat Mahallesinde bulunan 1104 parsel sayılı taşınmazın, yörede 1967'de yapılan, 1968 yılında kesinleşen Kuyu Tepe Devlet Ormanı sınırları içinde kaldığını ileri sürerek, çekişmeli taşınmazın tapusunun iptali ile orman vasfıyla Hazine adına tesciline karar verilmesi istemiyle dava açmıştır.
 
@@ -193,6 +221,8 @@ Bölge Adliye Mahkemesince; dosya kapsamına ve uzman orman bilirkişi tarafınd
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2024/7009 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110437800)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir. İlk Derece Mahkemesi kararı davalı vekili tarafından temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, temyiz dilekçesinin kabulüne karar verildikten ve Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
 
@@ -211,6 +241,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 8. HD 2024/6736 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111354900)
+
 İlk Derece Mahkemesi kararının, davacı ... vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, istinaf başvurusunun esastan reddine karar verilmiştir.
 
 …
@@ -228,6 +260,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2024/6582 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132197700)
+
 İlk Derece Mahkemesince; uzman bilirkişi raporlarında dava konusu taşınmazın kesinleşmiş orman kadastro haritasına göre (A) ve (C) harfleri ile gösterilen bölümlerinin orman sayılan yerlerden olduğu, (B) harfi ile gösterilen bölümün ise 2/B parseli içinde kaldığı ve orman sayılmayan yerlerden olduğunun belirtildiği, raporun hükme dayanak teşkil eder mahiyette bulunduğu gerekçesiyle, davanın kabulüne, dava konusu taşınmazın (A) ve (C) harfleri ile gösterilen kısımlarının tapu kaydının iptali ile orman vasfıyla Hazine adına tapuya kayıt ve tesciline, tapu kaydının beyanlar ve şerhler hanesinde yer alan tüm ayni haklar ve şerhlerin kaldırılmasına karar verilmiştir.
 
 …
@@ -240,6 +274,8 @@ Bölge Adliye Mahkemesince, çekişmeli taşınmazın teknik bilirkişi raporlar
 
 ## Yargıtay 8. HD 2024/6580 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132167200)
+
 İlk Derece Mahkemesince yapılan yargılama sonucunda; uzman orman ve harita mühendisi bilirkişi tarafından kesinleşmiş orman tahdit haritasına dayalı olarak yöntemine uygun biçimde yapılan uygulama ve araştırmada, çekişmeli taşınmazın 18.12.2017-08.10.2018 tarihli bilirkişi raporlarında tamamının orman tahdit hattı içinde kaldığının belirlendiği gerekçesiyle davanın kabulüne, çekişmeli taşınmazın tamamının davalı adına olan tapu kaydının iptali ile orman vasfıyla Hazine adına tapuya kayıt ve tesciline, tapu kaydının beyanlar hanesinde bulunan tüm şerhlerin kaldırılmasına karar verilmiştir. Hüküm, davalı Hazine, davalı ... ve davalı DSİ Genel Müdürlüğü vekilleri tarafından istinaf edilmiştir.
 
 Bölge Adliye Mahkemesince; davacı vekilinin dilekçesi ekinde orman olarak gösterilen çekişmeli taşınmazın tamamının hükme esas alınan bilirkişi raporunda kesinleşen orman tahdidi içinde kaldığının anlaşıldığı, orman olan taşınmazlar üzerindeki mülkiyeti kısıtlayıcı her türlü şerh ve sınırlı ayni hakların terkininin gerektiği, buna göre davanın kabulüne karar verilmesinde usul yasaya aykırılık bulunmadığı gerekçesiyle istinaf başvurularının ayrı ayrı esastan reddine karar verilmiştir.
@@ -249,6 +285,8 @@ Bölge Adliye Mahkemesince; davacı vekilinin dilekçesi ekinde orman olarak gö
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2024/6460 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131916600)
 
 Davacı ... İdaresi vekili dava dilekçesinde; İstanbul ili ... ilçesi ...
 

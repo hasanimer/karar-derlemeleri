@@ -43,6 +43,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 8. HD 2026/2153 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208508700)
+
 Bu itibarla dava konusu 85 parsel sayılı taşınmazın bulunduğu yerde 1939 yılında 3116 sayılı Orman Kanunu'na göre yapılan orman tahdidinin, 1987 yılında yapılan 2/B uygulamasına ilişkin işe başlama, çalışma, iş bitirme tutanakları ile sonuçlarının ilânına ilişkin askı ilân tutanaklarının ve taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösteren her bir çalışmaya ait tahdit, aplikasyon ve 2/B madde uygulama harita örneklerinin orijinallerinden çekilmiş renkli fotokopilerinin, 2014 yılında 6292 sayılı Orman Köylülerinin Kalkınmalarının Desteklenmesi ve Hazine Adına Orman Sınırları Dışına Çıkarılan Yerlerin Değerlendirilmesi ile Hazineye ait Tarım Arazilerinin Satışı Hakkında Kanun'un 11. maddesinin 10. fıkrası uyarınca yapılan çalışmanın teknik rapor ve uygulama harita örneklerinin orijinalinden çekilmiş renkli fotokopilerinin Orman İşletme Müdürlüğünden temin edilmesi; öte yandan İstanbul Kadastro Mahkemesinin 2014/61 Esas ve 2017/163 Karar sayılı dava dosyasının da dosya arasına alınması suretiyle sözü geçen eksikliklerin giderilmesi gerekir.
 
 ## Yargıtay 8. HD 2026/1896 K.
@@ -101,6 +103,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1. 
 
 ## Yargıtay 8. HD 2025/5663 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183638300)
+
 Davacı ... ve arkadaşları vekili dava dilekçesinde; ... ili ... ilçesi ... köyü 2087 parsel sayılı taşınmazın, önceki kullanıcısı olan ... tarafından 2004 yılında harici devir sözleşmesi ile ...'e devredildiğini, ... tarafından etrafı çevrilmek, meyve ağaçları dikilmek suretiyle bahçe olarak zilyet ve tasarruf edilmesine rağmen, 2010 yılında yapılan çalışma sırasında gerçeğe aykırı olarak davalı ...'nın kullanıcı olarak yazıldığını ileri sürerek, bu şerhin iptali ile ... varisleri adına kullanıcı şerhi verilmesini, olmadığı taktirde ... varisi olan davacı ... adına kullanıcı şerhi verilmesini istemiştir.
 
 …
@@ -118,6 +122,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 8. HD 2025/5429 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183153200)
+
 İlk Derece Mahkemesince bozma ilamına uyularak yeniden yapılan yargılama sonucunda; davacı ... tarafından açılan davanın aktif husumet ehliyeti yokluğundan reddine, davacılar ... ve ... tarafından açılan davanın kabulüne karar verilmiştir.
 
 …
@@ -133,6 +139,8 @@ Dairenin 20.04.2022 tarihli ve 2021/17892 Esas, 2022/3764 Karar sayılı bozma k
 Temyiz olunan İlk Derece Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 8. HD 2025/5239 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171162000)
 
 İlk Derece Mahkemesince, bozma ilamına uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -153,6 +161,8 @@ Davacılar vekilinin temyiz itirazları yerinde görüldüğünden kabulü ile h
 
 ## Yargıtay 8. HD 2025/4448 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170176700)
+
 Davalı ... vekili cevap dilekçesinde; dava konusu taşınmazın, 6292 Sayılı Kanun kapsamında idarece orman vasfından çıkarılarak Hazine adına kayıt edilen bir taşınmaz olduğunu, söz konusu taşınmazın "öncelikli satın alma hakkı sahibi"nin ilgili kanun uyarınca davacılar murisi ... olduğunu, ancak ...'in öncelikli satın alma hakkı sahibi olduğu toplam 389,03 m²'lik taşınmazın %70'i olan 273 m² kısmına ait "öncelikli satın alma hakkını 6292 sayılı Kanun uyarınca ... 8.
 
 …
@@ -168,6 +178,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370. ma
 
 ## Yargıtay 8. HD 2025/3661 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169550800)
+
 Çekişmeli, İstanbul ili ...
 Mahallesinde orman tahdidi ve tapulama çalışmalarının Kemerburgaz Beldesi dahilinde yapılmış olduğu, Kemerburgaz Beldesinde ilk orman tahdidinin 1940 yılında 3116 sayılı Orman Kanunu'na (3116 sayılı Kanun) göre yapılarak tutanak özetlerinin 08.08.1940 tarihinde 4582 sayılı Resmi Gazete'de yayınlanarak ilan edildiği, Kemerburgaz Ormanının 30.07.1945 tarihinde 116 sayfa 11 cilt 48 no ile 608 hektar 3200 metrekare yüzölçümünde "Karışık Baltalık" vasfı ile Hazine adına tescil edildiği, arazi tapulamasının 1962 yılında 766 sayılı Kanuna göre yapıldığı, 1988 yılında eski tahdidin aplikasyonu ve 6831 sayılı Orman Kanunu'nun (6831 sayılı Kanun) 3302 sayılı 31.08.1956 tarihli ve 6831 Sayılı Orman Kanununda Değişiklik Yapılmasına Dair Kanun (3302 sayılı Kanun) değişik 2/B uygulama çalışmalarının 15.06.1988 tarihinde ilan edildiği, 2006 yılında 6831 sayılı Kanun'un 4999 sayılı Orman Kanununda Değişiklik Yapılmasına Dair Kanun'la (4999 sayılı Kanun ) değişik 9 uncu maddesi çalışmasının 08.11.2006 tarihinde ilan edildiği, 2010 yılında ... mahallesi olarak 3402 sayılı Kadastro Kanunu'nun (3402 sayılı Kanun) 5831 sayılı Tapu Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'la (5831
 sayılı Kanun) değişik Ek 4 üncü madde kapsamında 2/B alanlarında güncelleme ve kadastro çalışmaları yapılarak 23.06.2010 tarihinde ilan edildiği, 2015 yılında...a Mahallesinde 3302 sayılı Kanun'la değişik 2/B madde uygulamalarına ait tutanakları, haritaları, ayrıca arazinin incelenmesi yapılarak, varsa vasıf ve mülkiyet değişikliği dışındaki, aplikasyon, ölçü, çizim ve hesaplamalardan kaynaklanan yüzölçümü ve fenni hataların tespit edilmesi ve ... ile Tapu ve Kadastro Genel Müdürlüğü arasında imzalanan 15.01.2013 tarihli Uygulama Talimatının (C) bölümü, 6292 sayılı Orman Köylülerinin Kalkınmalarının Desteklenmesi ve Hazine Adına Orman Sınırları Dışına Çıkarılan Yerlerin Değerlendirilmesi ile Hazineye Ait Tarım Arazilerinin Satışı Hakkında Kanun (6292 sayılı Kanun) 11 inci maddesinin onuncu fıkrası, "Orman Kadastrosu ve 2/B Uygulama Yönetmeliğinin 35 inci maddesinin ikinci ve üçüncü fıkrası, TKGM'nün 09.05.2014 tarihli ve 2014/5 no.lu genelgesinin Il nci maddesi ve INL/B maddesinin altıncı paragrafı ile 05.06.2012 tarihli ve 4826 sayılı talimatının 1 inci maddesi ve 14.01.2013 tarihli ve 332 sayılı talimatları kapsamında 6292 sayılı Kanunun 13/3 ncü maddesi gereğince "en son ilan
@@ -178,6 +190,8 @@ edilen çalışma esas alınarak" tespit edilen fenni hataların düzeltilmesi s
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2025/3437 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163211600)
 
 Davacı ... vekili dava dilekçesinde; (2) numaralı bentte yazılı iddiaları tekrarlayarak, çekişmeli 114 ada 7 parsel sayılı taşınmaz üzerinde bulunan binanın 114 ada 6 ve 7 parsel sayılı taşınmazlarda eşit olarak kalacak şekilde kötü niyetle ve hatalı oluşturulan kayıt sebebiyle oluşan zararın tespiti ile belirsiz alacak kapsamında davalılardan müştereken ve müteselsilen tahsilini istemiştir.
 
@@ -191,6 +205,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370. ma
 
 ## Yargıtay 8. HD 2025/3196 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170952000)
+
 İlk Derece Mahkemesi kararının asıl ve birleşen dosya davacıları vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesinc istinaf başvurusunun esastan reddine karar verilmiştir.
 
 …
@@ -202,6 +218,8 @@ uyarınca taşınmazın satış işleminden önceki bir tarihte, Hazine ile şer
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2025/2889 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167798100)
 
 Davacı ... vekili dava dilekçesinde; ... ili ... ilçesi ... Mahallesi eski 738 yeni 135 ada 14 parsel sayılı taşınmaz davacının fiili kullanımında olduğu halde tapuda davalılar adına tescil edildiğini ileri sürerek, yolsuz tescilin iptali ile taşınmazın davacı adına tescilini istemiştir.
 
@@ -219,6 +237,8 @@ Davalılar cevaplarında; davanın reddini savunmuşlardır.
 
 ## Yargıtay 8. HD 2025/2100 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130438200)
+
 Davacı Hazine vekili dava dilekçesinde; 130 ada 4 parsel sayılı taşınmazın 6292 sayılı Kanun uyarınca davalıya satıldığını ancak satış işleminin aynı Kanun ve 355 sayılı Milli Emlak Genel Tebliği'ne aykırı olduğunu belirterek taşınmazın tapu kaydının iptali ile Hazine adına tapuya kayıt ve tesciline, tapu iptali ve tescili taleplerinin kabul edilmemesi halinde 6098 Türk Borçlar Kanun'nun (6098 sayılı Kanun) sayılı Kanun'un 77 nci ve devamı maddeleri uyarınca sebepsiz zenginleşme nedeniyle belirlenecek tazminat tutarının davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı; davanın reddine karar verilmesini savunmuştur.
@@ -234,6 +254,8 @@ Davacı Hazine vekilinin temyiz itirazları yerinde görülmediğinden reddiyle 
 
 ## Yargıtay 8. HD 2025/2096 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130436700)
+
 Davacı ... vekili dava dilekçesinde; 162 ada 21 parsel sayılı taşınmazın 2/5 hissesinin 6292 sayılı Kanun'un 12 nci maddesi uyarınca davalıya satıldığını ancak satış işleminin aynı kanun ve 355 sayılı Milli Emlak Genel Tebliği'ne aykırı olduğunu belirterek taşınmazın satış işleminin ve tapu kaydının aynı Kanun'un 11/4 üncü maddesi uyarınca iptali ile Hazine adına tesciline karar verilmesini istemiştir.
 
 Davalı vekili, davanın reddine karar verilmesini savunmuştur.
@@ -248,6 +270,8 @@ Davacı ... vekilinin temyiz itirazları yerinde görüldüğünden kabulü ile 
 
 ## Yargıtay 5. HD 2025/1360 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129532600)
+
 Taraflar arasındaki 6292 sayılı Orman Köylülerinin Kalkınmalarının Desteklenmesi ve Hazine Adına Orman Sınırları Dışına Çıkarılan Yerlerin Değerlendirilmesi ile Hazineye Ait Tarım Arazilerinin Satışı Hakkında Kanun'un (6292 sayılı Kanun) 7 nci maddesi kapsamında dava konusu taşınmazın bedelsiz iade suretiyle davacılar adına tescili mümkün olmadığı takdirde ise tapu kaydının mahkeme kararı ile iptal edilmesi nedeniyle uğranılan zararın 4721 sayılı Türk Medenî Kanunu’nun (4721 sayılı Kanun) 1007 nci maddesi uyarınca tazmini istemine ilişkin davada yapılan yargılama sonunda İlk Derece Mahkemesince davanın reddine karar verilmiştir.
 
 …
@@ -255,6 +279,8 @@ Taraflar arasındaki 6292 sayılı Orman Köylülerinin Kalkınmalarının Deste
 Davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2025/1110 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145735800)
 
 İlk Derece Mahkemesi kararının davacı vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, istinaf başvurusunun esastan reddine karar verilmiştir.
 

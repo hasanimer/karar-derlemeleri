@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 8. HD 2024/1217 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051105300)
+
 Sigorta A.Ş. nezdinde ... sayılı ZMMS poliçesi ile sigorta teminatı altına alınan ... plakalı aracın sokak üzerinde seyir halinde iken taşıt yoluna çıkan davacı yaya ...'a çarpması neticesinde meydana gelen yaralamalı trafik kazasında, davalı ...'ın yaralandığı, ceza yargılamasında alınan ATK raporunda ve Mahkememizce alınan üç kişilik heyet raporunda kazanın oluşumunda davacının %100 oranında kusurlu olduğunun, davalıya atfı kabil bir kusurun olmadığının tespit edildiği, gerek ceza yargılamasında gerekse dosyamız da alınan bilirkişi raporlarının aynı yönde olduğu, davalı sürücünün ceza yargılamasında beraatine dair verilen kararın kesinleştiği anlaşılmakla, davalı sürücü ...'un meydana gelen kazada kusursuz olması, davalı sigorta şirketinin ise sigortalısının kusuruna isabet eden miktar kadar zorunlu sigorta limiti dahilinde sorumluluğu olup davalı sigorta şirketinin sigortalısının kusuru olmadığından, davanın reddine dair aşağıdaki şekilde hüküm kurulmuştur." gerekçesiyle, davanın reddine karar verilmiştir.Karara karşı davacı vekili tarafından istinaf yasa yoluna başvurulmuştur.İstinaf nedenleri; dosyaya taraflarınca sunulan 24/09/2020 tarihli uzman mütalaasındaki belirlemeler
 ile hükme esas alınan 30/11/2020 tarihli heyet raporundaki kusura ilişkin tespitler arasında çelişki olduğundan, söz konusu raporlar arasındaki çelişki giderilmeden ve dahi uzman mütalaasındaki tespit ve değerlendirmeler irdelenmeden düzenlenen raporun hükme esas alınması suretiyle kazanın meydana gelmesinde davacının tam ve asli kusurlu olduğu kabul edilerek davanın reddine karar verilmiş olmasının usul ve yasaya aykırı olduğuna yöneliktir.Dava; trafik kazası neticesinde meydana gelen bedensel zarara dayanılarak açılmış, maddi ve manevi tazminat isteğine ilişkin olup; davacıların istinaf yasa yoluna başvuru dilekçesinde açıkça ileri sürülen sebeplerle sınırlı olarak yapılan inceleme sonucunda;Her ne kadar talep konusu kaza neticesinde davacı küçüğün vücudunda kemik kırığı oluşacak biçimde yaralandığı anlaşılmakta ise de; kazaya karışan aracın sürücüsü ve sigortacısı bulunan davalı şirketlerin oluşan zararın giderilmesinden sorumlu tutulabilmeleri için araç sürücüsünün kazanın oluşumunda az veya çok kusurlu olması yani ortada haksız bir fiil olması zorunludur.
 
@@ -30,6 +32,8 @@ ile hükme esas alınan 30/11/2020 tarihli heyet raporundaki kusura ilişkin tes
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1-Usul ve yasaya uygun olan ve yukarıdaki başlıkta yazılı bulunan ilk derece mahkemesi kararına yönelik olarak davacı vekili tarafından yapılan istinaf başvurusunun HMK'nın 353/1-b/1 madde hükmü gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 35. HD 2024/1213 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074219100)
 
 Davacı vekili bedel artırım dilekçesi ile, sürekli iş göremezlik nedeniyle hesaplanan 495.000,00TL maddi zararın 23.12.2022 tarihinden itibaren işleyecek ticari işlerde uygulanan temerrüt faizi ile birlikte, bakıcı gideri nedeniyle hesaplanan 5.000,00-TL maddi zararın 23.12.2022 tarihinden itibaren işleyecek ticari işlerde uygulanan temerrüt faizi ile birlikte tahsiline karar verilmesini talep etmiştir.
 
@@ -51,6 +55,8 @@ Her iki rapor arasında, trafik kazasına ilişkin benzer yaralanmalar tespit ed
 
 ## İstanbul BAM 8. HD 2024/1122 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048313300)
+
 Dava, trafik kazasından kaynaklanan bedensel zarar nedeniyle maddi (geçici ve sürekli iş göremezlik) tazminat istemine ilişkindir.
 
 …
@@ -63,6 +69,8 @@ Olayla ilgili olarak, kolluk kuvvetlerince düzenlendiği anlaşılan olay yeri 
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/İstanbul Anadolu 3.Asliye Ticaret Mahkemesinin 14/02/2024 tarih ve 2023/690 esas 2024/122 karar sayılı kararına yönelik olarak davacı vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle kısmen kabulüne ve kısmen reddine,a/İstinaf yasa yoluna başvuran davacı tarafından peşin olarak yatırılan nispi istinaf karar ve ilam harcının talep halinde kendisine iadesine,b/İstinaf yasa yoluna başvuran davacı tarafından, istinaf aşamasında yapılan diğer giderlerin ise takdiren üzerinde bırakılmasına, c/İncelemenin duruşmasız olarak yapılması nedeniyle avukatlık ücreti takdirine yer olmadığına, 2/İstanbul Anadolu 3.Asliye Ticaret Mahkemesinin 14/02/2024 tarih ve 2023/690 esas 2024/122 karar sayılı kararının HMK'nın 353/1-b/2 madde hükmü uyarınca kaldırılmasına …
 
 ## İzmir BAM 11. HD 2024/1121 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1035810000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davaya konu uyuşmazlığın davacı sigorta şirketi tarafından ... Büyükşehir Belediyesi İtfaiye Dairesi Başkanlığı tarafından düzenlenen 16/05/2019 tarihli yangın raporuna istinaden ...ne '...' çerçevesinde ödenen 132.944,00-TL'nin rizikoya konu '... ve ...
 
@@ -82,6 +90,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 8. HD 2024/1114 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044778400)
+
 Sigorta Tahkim Komisyonu İtiraz Hakem Heyeti tarafından verilen itirazın reddine ilişkin kararın, kararı saklamakla görevli İstanbul Anadolu Asliye Ticaret Mahkemesi'ne gönderilip gönderilmediği, gönderilmiş ise de mahkemece saklama kararı yazılıp yazılmadığı ve yazılmış ise kararın taraflara mahkemece tebliğ edilip edilmediği, bu suretle usulüne uygun şekilde kesinleşip kesinleşmediğinin araştırılıp belirlenmesi, henüz kesinleşmemiş ise talep edilen tazminat kalemleri yönünden (özellikle tedavi gideri yönünden) derdest dava niteliği taşıyıp taşımadığını değerlendirilerek, oluşacak sonuca göre bir karar verilmesi gerekirken yeterli inceleme ve araştırma yapılmadan davanın kesin hüküm nedeniyle reddine karar verilmesi isabetsizdir.anlaşılmıştır.
 (2)Haksız fiile dayalı tazminat davalarında kusurun belirlenmesi tazminatın doğru tespitinde önemli bir yer tutmaktadır.Sigorta Tahkim Komisyonu Uyuşmazlık Hakem Heyetine ait dosyanın incelenmesinde; dosyada kusurla ilgili bilirkişi raporu alındığı, bilirkişi tarafından verilen 01/12/2021 tarihli raporda; davalıya sigortalı araç sürücüsünün kusur olduğu, davacının tam kusurlu olduğunun tespit edildiği, yine bu dosyaya ibraz edilen 16/06/2021 tarihli kusur ile ilgili uzman mütalaasında ise davacının %65, davalıya sigortalı araç sürücüsünün %35 kusurlu olduğunun tespit edildiği, kusurla ilgili raporlar arasında çelişki bulunduğu, davacı tarafın itirazlarına rağmen kusura ilişkin raporlar arasındaki çelişkinin giderilmemiş olması nedeniyle kusura ilişkin yeterli inceleme yapıldığını söyleme imkanı bulunmamaktadır. Eksik inceleme ile karar verilemez.O halde mahkemece; tespit tutanağı, kroki ve uzman mütalaası ile tahkim kararına esas alınan rapor arasındaki çelişkinin giderilmesi için;
 
@@ -93,6 +103,8 @@ GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca,1/Davacı vekili tarafından yapıla
 
 ## İstanbul BAM 44. HD 2024/1077 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050977300)
+
 Noterliği'nin 22.12.2023 tarih ... yevmiye nolu marka devir sözleşmesinin karşı tarafın gerçek hak sahipliği iddiasını da çürüttüğünü, 32 sayfadan oluşan Uzman Görüşü dosyada mübrez olduğunu, karşı tarafın taklit ürünlerinin müvekkilinin orijinal ürünleri ile karıştırılacağının muhakkak olduğunu gösterir görseller ve taklit ürünlerin satışının yapıldığı ... isimli sitede müşterinin "...'nun reklam yaptığı ...?" sorusuna satıcı "..." şeklinde cevap verilerek müvekkil ürünü gibi tanıtım ve satışının yapıldığı ve şikayetlerin olduğuna dair delillerle haksız kullanımın ispatlandığını, istinaf talebinin reddine karar verilmesini talep etmiştir.İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Somut olayda ihtiyati tedbir talep eden taraf; karşı tarafın, davacı şirket adına TPE nezdinde tescilli olan "...”, “...”, "...", "...","...", "..." dan oluşan toplam 6 adet markayı, müvekkilinin tescil ve kullanımından çok sonraki tarihlerde ürünleri üzerine aynı formda yazarak, sosyal medya hesaplarında etiket olarak kullanarak
 müvekkilinin marka hakkına tecavüz ettiğini ve müvekkilinin markalarının da yer aldığı orijinal ürünlerin etiket, plastik ve kutu ambalajlarını, aynı ebatta, aynı renk kombinasyonu ve fotoğraf/marka yerleşimiyle, ipin rengi dahi aynı olacak aynı kutu tasarımıyla Türk Ticaret Kanunu'nunda haksız rekabet sayılacak şekilde üreterek sattığını beyan ederek, ihtiyati tedbir kararı verilmesini talep etmiştir. Bilirkişi heyeti tarafından hazırlanan 20/09/2023 tarihli raporda sonuç olarak, "bilirkişi olarak görevlendirildiğimiz dosyada, aleyhinde tespit istenen kullanıcı adı “...” (https://www.instagram.com/.../) olan Instagram sosyal medya hesabının hesabında “...” ibareli görselinin profil fotoğrafı olarak kullanıldığı, profil künyesi bölümünde “...
 
@@ -101,6 +113,8 @@ müvekkilinin marka hakkına tecavüz ettiğini ve müvekkilinin markalarının 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun Bakırköy 1. Fikri ve Sınaî Haklar Hukuk Mahkemesi'nin 22/02/2024 tarih ve 2024/24 D.iş sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2024/1033 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048202800)
 
 58/1 hükmünde sayılan manevi tazminat koşullarının gerçekleşip gerçekleşmediğinin irdelenmesi gerektiği; manevi tazminat talep edilebilmesi için kişilik hakkına hukuka aykırı tecavüzle, yani borca aykırı bir davranışla manevi zarar (kişilik hakkına vaki tecavüzden duyulan acı, elem ve ıstırap) da uygun illiyet bağının bulunması gerektiği; tüm bu açıklamalar çerçevesinde, davacının iddia ettiği olayların kişilik hakkını nasıl ihlal ettiği hususunun anlaşılamadığı kanaatine varılmakla birlikte sözleşmeye aykırılığın kişilik haklarına saldırı niteliğinde, olması zorunlu olduğundan. dosya kapsamında bu unsurun gerçekleşip gerçekleşmediği hususunda takdirin Mahkeme'ye ait olduğuna dair görüş bildirmişlerdir. İlk derece mahkemesince aynı bilirkişi heyetinden alınan 21/09/2021 tarihli ek raporda;
 20 nolu ekinde sunulan faturalar bakımından davacı yan iddialarının kabul edilmesi halinde; davacı yanın uğramış olabileceği zarar tutarının 9.731,28 TL olacağı, TCMB Euro döviz kurunun oldukça üstünde döviz kurlarının dayatılması bakımından davacı yanın, davalının TCMB Euro döviz kurunun oldukça üstünde döviz kurlarını dayatması nedeni ile zarara uğradığından bahsedilemeyeceği,Davacının mağaza devri ve fatura karşılığı alacağının tahsili bakımından davacının zarara uğradığından bahsedilemeyeceği,Sezonluk Satın Alma Hedefleri Bakımından davacının zarara uğradığından bahsedilemeyeceği, bununla birlikte, kök raporda yer verilen değerlendirmenin saklı tutulduğu,Ayıplı ürünler bakımından mali uzman görüşünde yer verilen, mail yazışmaları çerçevesinde davalı şirket kabulünde olduğu anlaşılan 16.209,09TL nin, davacı alacağı olarak kabulü hususunda takdirin mahkemeye ait olduğu, Kira Sözleşmelerindeki Fahiş Fiyatlar Bakımından dava dosyasına sunulu ...
@@ -113,6 +127,8 @@ AVM ile yapılan Temmuz/2016- Aralık/2017 arasındaki 13 USD/m2 indirim protoko
 H Ü K Ü M: Yukarıda açıklanan nedenlerle: 1-Davacı asil'in ve davalı vekilinin istinaf istemlerinin kısmen kabulü ile, 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince, İSTANBUL 15. ASLİYE TİCARET MAHKEMESİ'nin 06/06/2022 tarihli 2017/977 E. - 2022/471 K. sayılı kararının KALDIRILMASINA …
 
 ## Ankara BAM 35. HD 2024/990 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060746900)
 
 Davacı vekili dava dilekçesinde; 09.01.2019 tarihinde dava dışı ... sevk ve idaresinde olup davalı Sigorta şirketine ZMMS poliçesiyle sigortalı olan ... plakalı otobüsün tek taraflı yaptığı kaza sonucu araçta yolcu olarak bulunan davacının yaralandığını, bu sebeple; şimdilik geçici iş göremezlik zararı nedeniyle 100,00 TL, sürekli işgöremezlik zararı olarak toplam 100,00 TL tazminatın davalıdan kaza tarihinden itibaren yasal faizi ile tahsilini istemiştir.
 
@@ -135,6 +151,8 @@ Her iki rapor arasında, trafik kazasına ilişkin benzer yaralanmalar tespit ed
 
 ## İstanbul BAM 45. HD 2024/988 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050891300)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; "....Mahkememizce taraf delilleri toplanmış dosya alanında uzman bilirkişiye tevdii edilmiştir. Bilirkişi 24/12/2019 tarihli bilirkişi raporda özetle; ...yangının sebebin verilen servis hizmetine dayalı olarak değerlendirilmesi gerektiği şeklinde görüş bildirmiştir.
 
 …
@@ -153,6 +171,8 @@ H Ü K Ü M : Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin is
 
 ## İstanbul BAM 14. HD 2024/943 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043247900)
+
 Diğer faturaların da taraflar arasındaki ticari ilişki içinde düzenlendiği açıktır. Ancak, davacının faturaların karşılıklı mahsubu ile sonuç açık hesap alacağını talep etmediği, bu davada navlun faturalarının talep edilmesine rağmen, diğer davalarda ordino alacağına ilişkin faturaların talep edildiği anlaşıldığından, davaların ayrı görülmesi halinde davacının fazladan bir tahsilatının olamayacağı ve dosyanın geldiği aşama itibariyle birleştirme yönünden kararın kaldırılmasının usul ekonomisine uygun olmadığı, mevcut hali ile davaların ayrı görülmesinden kaynaklanacak bir davalı zararından söz edilemeyeceği anlaşıldığından bu yöne ilişkin istinaf başvuru nedeni yerinde değildir.Diğer yandan, dava konusu faturaların davalının ticari defterlerinde kayıtlı olduğu, davalının sonradan düzenlediği yansıtma faturası ile bu faturaları hükümden düşürdüğü, bu edenle, davalının kendi defterine göre alacağın likit olduğu anlaşılmakla icra inkar tazminatına yönelik istinaf başvurusu de yerinde değildir. Davalı tarafından istinaf başvurusuna eklenen ...
 AŞ tarafından düzenlenen uzman görüşünde, taraflar arasındaki ticari ilişkinin yabancı para cinsi üzerinden kurulup yürütülmediği, aksi halde belirli dönemlerle kur farkı faturasının düzenlenmesi gerektiği, dövizle işlem yapılmasının yasaklanmasına ilişkin mevzuat hükümlerinin değerlendirilmediği bu hususların raporda dikkate alınmadığı belirtilmiştir. Uzman görüşü HMK'nın 293.maddesine göre delil niteliğinde olup, sunulması halinde mahkemece değerlendirilmelidir. Mahkemece alınan bilirkişi raporunun incelenmesinde, tarafların ticari defterlerinin usulüne uygun düzenlendiği ve dava konusu dört adet navlun faturasının tarafların ticari defterlerinde kayıtlı olduğu; davalının faturalarına itiraz süresi geçtikten sonra yansıtma faturası düzenlendiği, CMR kapsamında taşınan emtianın teslim edildiği, faturaların ödeme tarihindeki kur üzerinden ödeneceğinin yazıldığı tespit edilmiştir. Takip konusu faturalara süresinde itiraz edilmemesi nedeniyle kesinleşen faturalara, süresinden sonra yansıtma faturaları düzenlenerek itiraz edilmesi usule uygun değildir. Ayrıca, davacının yansıtma faturalarının içeriğini ispatlaması gerekmektedir.
 
@@ -162,12 +182,16 @@ HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1. madde
 
 ## İstanbul BAM 14. HD 2024/883 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031079700)
+
 Mahkemece tedbir talebinin değerlendirildiği tarih itibariyle, davalı şirket ve davacı tarafından sunulan uzman görüşleri ile dosyadaki diğer deliller değerlendirilmiştir. Belirtilen delilere göre ve henüz ibraz edilen uzman görüşleri arasındaki çelişki giderilmeden, davacı tarafından sunulan uzman görüşündeki tespitler ile bu raporun fotokopi belge üzerinde inceleme yapılarak düzenlendiği dikkate alındığında tedbire ilişkin iddiaların yaklaşık ispat ölçüsünde kanıtlandığından söz edilemez. Mahkemece mevcut delillere göre inceleme yapılmış olup, ayrıca CMK'nın 133.maddesi kapsamında işlem yapılması için talepte bulunulmasına veya bu gerekçe ile talebin reddine gerek bulunmamaktadır. Dosyadaki belgelere göre mevcut durumda şirketin organsız kalmadığı ve genel kurul toplantısının çağrısı için yönetim kurulunun yetkili olduğu, yönetim kurulunun usulsüz oluştuğu iddiasının sunulan uzman görüşleri ve dosya kapsamına göre yaklaşık ispat ölçüsünde kanıtlanmadığı, ilerleyen yargılama sürecinde taraflarca sunulan delillerin toplanıp incelenmesinden sonra mahkemece her zaman ihtiyati tedbirin yeniden değerlendirilebileceği anlaşılmaktadır.
 Mahkemece sunulan deliler ve uzman görüşlerinin incelenmesine göre, ihtiyati tedbir kararı verilmemesi hâlinde hakkın elde edilmesinin önemli ölçüde zorlaşacağı veya imkânsız hale geleceği veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağına ilişki yaklaşık ispat şartının gerçekleşmediğine ilişkin ilk derece mahkemesi ara kararında bir isabetsizlik bulunmadığından, davacı vekilinin yerinde görülmeyen istinaf başvuru nedenlerinin reddi gerekmiştir. Açıklanan bu gerekçelerle, dosya üzerinde yapılan istinaf incelemesi sonucunda; davacı vekilinin istinaf sebepleri yerinde görülmediğinden, davacı vekilinin ilk derece mahkemesinin 22.02.2024 tarihli ara kararına yönelik istinaf başvurusunun HMK'nın 353/1.b.1 ve 391/3 maddeleri uyarınca esastan reddine dair aşağıdaki karar verilmiştir.
 
 KARAR: Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.b.1, 391/3 maddeleri uyarınca, ihtiyati tedbir talep eden davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 44. HD 2024/860 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1035622400)
 
 A.Ş.’ olduğu, ... alan adlı internet sitesinin 2005 yılında oluşturulduğu ve sitenin sahibi ve içerik sağlayıcısının ‘...’ olduğu, ... sitesi için Google Adwords’te reklam verildiği yönünde bir tespitin yapılamadığı, davalının kullanımının bir ürün grubunu işaret etmek için değil de markasal bir kullanımda bulunduğu, ... markasının tanınmış bir marka olduğu ve markayı meşru ve maruf hale getirenin davacı olduğu, davalının kendi internet sitesinde davacıya ait markaları kullanmasının marka tecavüzü ve haksız rekabete sebebiyet vereceği yönündedir.Bilirkişiler tarafından tanzim edilerek 17/10/2018 tarihinde dosyaya ibraz edilen 11 sayfadan oluşan bilirkişi ek raporunda özetle; bilirkişi heyetinin kök raporda ulaştıkları tüm kanaatlerde ve bulundukları tüm beyanlarda herhangi bir değişiklik bulunmadığı, 556 sayılı KHK’nın 66/2-b maddesi kapsamında iki seçenekli olarak hesaplanan yoksun kalınan kazancın sayın mahkeme takdirleri çerçevesinde 7.058,16 TL veya 10.587,24 TL olabileceği şeklinde görüş bildirdikleri anlaşılmıştır.Davalı karşı davacı vekili tarafından 17/12/2019 tarihinde verilen beyan dilekçesi ekinde sunulan ODTÜ Bilgisayar Mühendisliği Bölümü Öğretim Görevlisi Dr. ...
 tarafından tanzim edilen ve 349 sayfadan oluşan uzman görüşünde özetle; ... alan adlı sitenin 2002 yılında kurulmasına karşın halihazırdaki faaliyet alanında çalışan bir internet sitesi olarak ilk kez 2008 yılında kullanıldığı ve ... adı altında faaliyet gösterdiği, ... alan adlı internet sitesinin 2005 yılında tescil edildiği ve 2006 yılından bu yana aktif olarak kullanıldığı yönünde değerlendirmelerde bulunulduğu anlaşılmıştır.Davalı karşı davacı vekili tarafından 03/01/2020 tarihinde verilen beyan dilekçesi ekinde sunulan Ankara Üniversitesi Hukuk Fakültesi Fikri ve Sınai Haklar Anabilim Dalı Başkanı Prof. Dr. ... tarafından tanzim edilen ve 19 sayfadan oluşan uzman görüşünde özetle; SMK m.

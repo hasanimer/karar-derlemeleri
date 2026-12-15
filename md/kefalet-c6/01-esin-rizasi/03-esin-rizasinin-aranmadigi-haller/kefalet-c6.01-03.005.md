@@ -34,6 +34,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## Kayseri BAM 6. HD 2021/1295 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676888200)
+
 6098 sayılı TBK'nun "eş rızası" başlıklı 584/1. maddesinde; "Eşlerden biri mahkemece verilmiş bir ayrılık kararı bulunmadıkça yasal olmayan ayrı yaşama hakkı doğmadıkça ancak diğerinin yazılı rızasına kefil olan olabilir, bu rızanın sözleşmenin kurulmasından önce ya da en geç kurulması anında verilmiş olması şarttır." hükmü düzenlenmiştir.
 Aynı maddeye 11/04/2013 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 28/03/2013 tarihli 6455 sayılı yasanın 77. maddesi ile eklenen 3. fıkrasında ise "Ticaret siciline kayıtlı ticari işletmenin sahibi veya ticaret şirketinin ortak yada yöneticisi tarafından işletme veya şirketle ilgili olarak verilecek kefaletler, mesleki faaliyetleri ile ilgili olarak esnaf ve sanatkarlar siciline kayıtlı esnaf veya sanatkarlar tarafından verilecek kefaletler, 27/12/2006 tarihli ve 5570 sayılı Kamu Sermayeli Bankalar Tarafından Yürütülen Faiz Destekli Kredi Kullandırılmasına Dair Kanun kapsamında kullanılacak kredilerde verilecek kefaletler ile tarım kredi, tarım satış ve esnaf ve sanatkarlar kredi ve kefalet kooperatifleri ile kamu kurum ve kuruluşlarınca kooperatif ortaklarına kullandırılacak kredilerde verilecek kefaletler için eşin rızası aranmaz." hükmü düzenlenmiştir. Dosya içerisine alınan Ticaret Sicili Gazetesi örneğinden davacıların asıl borçlu dava dışı... Ltd.
 Şti.'nin ortakları olduğu, davalıların asıl borçlu şirketin borçlarına müteselsil kefil olduğu, kefil olunan tutar, kefalet tarihi ve müteselsil kefalet türünün davalılar tarafından el yazısı ile yazılıp imzalandığı, davalıların asıl borçlu şirketin ortakları olması nedeniyle 6098 sayılı TBK'nun 584/1. maddesin 3. fıkrası uyarınca eş rızasının gerekli olmadığı, davalıların sözleşmelerin altındaki adlarına atfen atılı olan imzalarına itiraz etmediği, dolayısı ile kefaletin geçerli bir şekilde alındığı görülmüştür.
@@ -43,6 +45,8 @@ Aynı maddeye 11/04/2013 tarihli Resmi Gazete'de yayımlanarak yürürlüğe gir
 Kayseri 1. Asliye Ticaret Mahkemesi 'nin 08/03/2021 tarih ve 2019/635 Esas 2021/264 Karar sayılı ilamına karşı incelenen kararın usul ve esas yönünden hukuka uygun olduğu anlaşıldığından davacı tarafın istinaf başvurusunun HMK'nın 353/1-b,1. maddesi gereğince ESASTAN REDDİNE.
 
 ## İstanbul BAM 13. HD 2021/226 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642166700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesi 26/12/2019 tarih ve 2019/1346 D.İş Esas 2019/1367 D.İş Karar sayılı ek kararında; "İİK 265 maddesi uyarınca 26/12/2019 tarihinde duruşmalı olarak itirazın incelenmesine karar verilerek taraflara usulünce tebligat yapılmıştır. İtiyati hacze itiraz eden vekili duruşmaya katılmış olup beyanı alınmış ve alacaklı vekili duruşmaya katılmamıştır.
 
@@ -60,6 +64,8 @@ Nedeniyle verilen krediden kaynaklı olmadığı, kefaletinin olmadığı kredi 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-İhtiyati hacze itiraz edenlerin (muterizlerin) istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2020/388 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577515300)
 
 İLK DERECE MAHKEMESİ KARARI:İlk derece mahkemesince yapılan yargılama sonucunda, taraflar arasında protokolün varlığı, hisse devri, ödeme miktar ve tarihleri bakımından bir uyuşmazlık bulunmamakta olduğu, ayrıca davanın açılmasından sonra 6.127-TL 'lik ana para borcundan 5.000- TL'nin davalı ... tarafından davacıya 02/02/2017 tarihinde ödendiği, dolayısıyla bu miktar yönünden davanın konusuz kaldığı, protokolde kararlaştırılan miktarlar ve cezai şart hükmü birlikte dikkate alınarak;
 1.127,00 TL ana para alacağın, 2.254,00 TL (1.127,00\*2) TL cezai şart bedeli, geç ödenen Mayıs Haziran ayları için 12.000,00 TL (6.000,00\*2) ve davadan sonra ödenen Ekim Kasım ayları içinde 10.000,00 TL (5.000,00\*2) olmak üzere talep edebilecek toplam alacak miktarının 25.381- TL olduğunun tespit edildiği gerekçesiyle dava konusu edilen 5.000-TL yönünden dava konusuz kaldığından bu miktara ilişkin esas hakkında hüküm tesisine yer olmadığına, toplam 25.381- TL alacağın, davalı ... yönünden dava tarihinden itibaren ve davalı ... yönünden de bu miktarın 15.381- TL’sine 27.06.2015 temerrüt tarihinden itibaren ve kalan 10.000- TL’lik kısmına da dava tarihinden itibaren değişebilir oranda yasal faiz uygulanmak suretiyle ve davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine karar verilmiştir.
@@ -83,6 +89,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davalılar vekilinin istinaf başvuru
 
 ## İstanbul BAM 13. HD 2019/99 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/467672800)
+
 Davacı vekili dava dilekçesi ile, müvekkili ...'un Genel Kredi ve Teminat sözleşmesine kefil olduğunu, bu kefillik işlemi yapılırken müvekkilinin işinin rızasının alınmadığını, müvekkilinin kefil olduğuna dair beyanının kendi el yazısı ile yazılmadığını, ayrıca kefilliği konusunda eşinin rızasının da alınmadığını, kredi borçlusu dava dışı ... Nak. Tic.
 
 …
@@ -94,6 +102,8 @@ Davacı vekili dava dilekçesi ile, müvekkili ...'un Genel Kredi ve Teminat sö
 Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2018/666 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409758200)
 
 …
 

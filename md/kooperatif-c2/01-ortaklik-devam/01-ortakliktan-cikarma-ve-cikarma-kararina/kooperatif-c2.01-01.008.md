@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2015/7101 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/132719400)
+
 Davalı vekili, davaların reddini istemiştir.
 
 …
@@ -35,6 +37,8 @@ Bu durumda mahkemece, kooperatifin defter kayıt ve belgeleri incelenerek, yukar
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl davada davacı H.. A.. vekilinin karar düzeltme isteminin reddine, (2-a) numaralı bentte açıklanan nedenlerle, asıl davada davacı M.. T.. vekili ile birleşen davada davacı K.. K..r vekilinin diğer karar düzeltme itirazlarının reddine, (2-b) numaralı bentte açıklanan nedenlerle, karar düzeltme itirazlarının kabulü ile Dairemizin 22.09.2014 tarih ve 5358 E., 5833 K. sayılı onama ilamı anılan kararlar yönünden kaldırılarak, yerel mahkeme kararının asıl davada davacı M.. T.. ve birleşen davada davacı K.. K.. yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/7095 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/143964200)
 
 Davacı vekili; müvekkilinin, davalı kooperatif üyesi Y..
 
@@ -58,6 +62,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin
 
 ## Yargıtay 23. HD 2015/7047 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/123361000)
+
 Davacı vekili, müvekkilinin davalı birliğin üyesi iken, 2009 yılı genel kurulunda aldığı ayrılma kararını davalıya bildirdiğini, davalının 13.05.2011 tarihli cevabi yazısı ile kooperatif anasözleşmesinin 23/6 ve Birlik anasözleşmesinin 8. maddelerine göre 2011 yılında olağanüstü genel kurul yaparak ayrılma kararı alınması gerektiğini belirterek, yönetim kurulunun 11.05.2011 tarihli kararı ile ayrılma talebini reddettiği, buna rağmen 31.03.2012 tarihli genel kurul toplantısında alınan karar uyarınca yönetim kurulunun ayrılma taleplerini gerekçe gösterek müvekkilinin üyeliğine son verildiğini bildirdiğini ileri sürerek, davalı üst birliğinin 31.03.2012 tarihli genel kurulunda alınan ve davalı birliğin 10.04.2012 tarihli yönetim kurulu kararı ile işleme konulan ihraç kararının iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davanın bir aylık süre içeresinde açılmadığını, istifa eden üyenin sonradan istifa talebinden vazgeçmesinin mümkün olmadığını savunarak, davanın reddini istemiştir.
@@ -74,6 +80,8 @@ Bu koşullar mevcutsa davacının kooperatif üyeliği devam etmiş olacağında
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/6945 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118839100)
 
 Davacı vekili, müvekkilinin davalı kooperatifteki ortaklıktan ihracı henüz kesinleşmeden adına tahsisli 3 adet dairenin davalı gerçek kişiler adına tescilinin muvazaalı ve usulsüz olduğunu, nitekim ihraç kararının iptali ile ilgili açtıkları davanın kabul edilerek kesinleştiğini ileri sürerek, davalı gerçek kişiler adına kayıtlı dava konusu ....... nolu dairelerin tapusunun iptali ile müvekkili davacı adına tapuya kayıt ve tesciline karar verilmesini talep ve dava etmiştir.
 
@@ -95,6 +103,8 @@ Mahkemece, yukarıdaki açıklamalar doğrultusunda yapılacak inceleme ve araş
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/6925 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118797800)
 
 Davacı vekili, müvekkilinin 06.04.2004 tarihinde, davalı S.S. B.. Bayındır Konut Yapı Kooperatifi'ne üye olduğunu, kooperatife, 10.000,00 TL kur'a katılım ve geri kalanı aidat olmak üzere toplam 32.250,00 TL ödediğini, kooperatifin 21.03.2006 tarih ve 2006/365 E. sayılı kararında, ilk konut tesliminin 2007 yılında yapılacağının belirtildiğini, 21.08.2006 tarihinde yapılan kur'a sonucunda, müvekkiline 46152/1 ada ve parselde,.... ....numaralı dairenin isabet ettiğini, daha sonra bu dairenin, kooperatifin kararı ile 46152 ada 3 parseldeki, ...... numaralı daire ile değiştirildiğini, şerefiye bedelini de ödediğini, müvekkilinin kooperatifin 2006/365 sayılı kararında belirtilen yükümlülüklerinin tümünü yerine getirdiğini, ödemelerinin 2008 yılından, 2009 yılının ortalarına kadar devam ettiğini, ancak kendisine kur'a ile isabet eden dairenin tapuda H..
 
@@ -118,6 +128,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin
 
 ## Yargıtay 23. HD 2015/6847 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118879900)
+
 Davacılar vekili, müvekkillerinin davalı kooperatifin üyesi olan A.... mirasçısı olduklarını, müvekkillerinin murisine kooperatif tarafından tahsis edilen 4b blok 10 nolu işyerinin murislerinin ölümünden sonra kendilerine verilmediğini, gerekçe olarak murislerinin üyeliğinin iptal edildiğinin bildirildiğini, oysa kendilerine bildirilmiş bir ihraç kararının bulunmadığını ileri sürerek, 10 no'lu işyerinin müvekkillerine teslimine, işyerini şimdiye kadar kullanamamaları nedeniyle müvekkilerinin uğradığı zarara karşılık şimdilik 2.500,00 TL'nin ve işyerinin kira gelirinden mahrum olmaları nedeniyle 6.000,00 TL kira bedelinin davalıdan tahsiline karar verilmesini istemiştir.
 
 …
@@ -136,6 +148,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2015/6820 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/120042500)
+
 Davacı vekili, davalı kooperatifin 19 no'lu üyesi olan müvekkilli hakkında alınan 06.08.1990 tarihli ihraç kararının mahkemece iptal edilmesi üzerine, üyeliğine isabet eden arsa ve konutun teslimi istemiyle davalı kooperatife başvuruda bulunduklarını, ancak davalı kooperatifin bu hususta herhangi bir işlem yapmadığını ileri sürerek, kooperatifin 19 no'lu üyesi olan müvekkili adına olması gereken konutun müvekkiline teslimi, şayet usulsüz ihraç kararı üzerine müvekkili yerine yeni üye alınmış ise bu üyenin üyeliğinin iptali ile bu üyeye isabet eden dairenin müvekkiline tahsisini talep ve dava etmiştir.
 
 Davalı vekili, kooperatif konutlarının tamamlandığını ve üyelere teslim edildiğini, hali hazırda davacıya verilecek konut kalmadığını savunarak, davanın reddini istemiştir.
@@ -151,6 +165,8 @@ Ortağın kooperatife borcu olması durumunda, konutun tahsis edildiğinin tespi
 Somut olayda, davacının, davalı kooperatif yönetim kurulunun 06.08.1990 tarih ve 55 sayılı kararıyla üyelikten ihraç edildiği, anılan kararın iptali istemiyle açılan dava sonucunda, Ankara 8. Asliye Ticaret Mahkemesi'nin 12.09.2001 tarih ve 2000/72 E., 2001/561 K. sayılı ilamıyla ihraç kararının iptaline karar verildiği ve bu kararın temyiz edilmeksizin 28.12.2001 tarihinde kesinleştiği …
 
 ## Yargıtay 23. HD 2015/6410 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118979700)
 
 Davacılar vekili, müvekkili N.. Y..'ın 12.08.1992 tarihinde davalı kooperatife üye olduğunu, 09.12.1995 tarihinde hissesini kardeşi F... devrettiğini, davalı kooperatifçe devre göre işlem yapmadan, müvekkili F....kendi ortaklığından gelen daire teslim edilmesine rağmen, davacı kardeşinden devraldığı hisseye göre teslim edilmesi gereken dairenin teslim edilmediğini, müvekkili F....tarafından Bakırköy 20. Noterliği'nce 1997/22448 yevmiye numarası ile ihtarname gönderildiğini, fakat sonuç alınamadığını, müvekkili N..
 
@@ -171,6 +187,8 @@ Kooperatif üyeliğinden istifa eden ya da ihraç edilen ortak, ödemiş olduğu
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/6288 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118173700)
 
 Davacı vekili, müvekkilinin davalı kooperatifin 140 numaralı üyesi olduğunu, davalı kooperatif tarafından Bursa 18. Noterliği'nin 13.03.2014 tarih ve 8066 yevmiye numaralı ihtarname gönderilerek 13.03.2014 tarihi itibariyle 152.499,90 TL aidat ve 17.634,50 TL gecikme faizi olmak üzere toplam 170.134,40 TL borcunun bulunduğu, bu borcun 10 gün içinde ödenmemesi halinde üyelikten çıkarılacağının bildirildiğini, müvekkilinin özel nedenlerden dolayı 5-6 ay aidat ödemediğini, borcunun bu kadar olmaması gerektiğini ileri sürerek, borcunun tespit edilmesini talep ve dava etmiştir.
 
@@ -193,6 +211,8 @@ Davalı kooperatifçe, ihtarname ile davacı tarafa kooperatif kayıtlarında g�
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, re'sen, (2) numaralı bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/6111 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119617500)
 
 Davacı vekili, davalı kooperatif üyesi olan müvekkilinin, parasal yükümlülüklerini yerine getirmediği gerekçesiyle ihraç edildiğini, müvekkiline gönderilen ihtarnamelerin usul ve yasaya aykırı olduğunu ileri sürerek, davalı kooperatif yönetim kurulunun 06.03.2014 tarih ve 2014/3 sayılı ihraç kararının iptalini talep ve dava etmiştir.
 

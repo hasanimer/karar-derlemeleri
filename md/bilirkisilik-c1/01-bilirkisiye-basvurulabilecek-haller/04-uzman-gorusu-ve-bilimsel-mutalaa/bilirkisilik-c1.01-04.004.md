@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay CGK 2007/198 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76556000)
+
 Yerel Mahkemece gerek ilk kararda, gerekse direnme kararında; “..her ne kadar bir kısım bilirkişi raporları ve bilimsel mütalaaların sonunda, “takdir mahkemeye ait olmakla birlikte sanıkların üzerlerine atılı suçu işlemedikleri” yolunda beyanlarda bulunulmuş ise de; önceki CMUK da olduğu gibi, 01.06.2005 tarihinde yürürlüğe giren Ceza Muhakemesi Kanunun 63/1-son cümlesinde, “Hakimlik mesleğinin gerektirdiği genel ve hukuki bilgi ile çözülmesi olanaklı konularda bilirkişi dinlenemez.” hükmü gereğince, bilirkişilerin ve bilimsel mütalaa sunan uzmanların sunmuş oldukları rapor ve mütalaalarında belirtilen “çözümü uzmanlığı ve özel veya teknik bilgi gerektiren haller” dışındaki açıklamalarına mahkemece itibar edilmemiştir. Aksi düşünce, Anayasanın 9. maddesinde düzenlenen “Yargı yetkisi Türk Milleti adına bağımsız mahkemelerce kullanılır” hükmüne ve yine Anayasanın 6. maddesinde düzenlenen, “Hiç kimse veya organ, kaynağını Anayasadan almayan devlet yetkisini kullanamaz.” hükmüne aykırı olarak hakimlik görevinin bilirkişilere ve mütalaa sunan uzmanlara bırakılması olur ki, ayrıca bu durum yargılamanın gereksizliği sonucunu doğurur.
 Yine bu düşünce, Anayasanın 138. maddesinin, “Hiçbir organ, makam, merci veya kişi yargı yetkisinin kullanılmasına mahkemelere ve hakimlere …
 
@@ -32,6 +34,8 @@ tavsiye ve telkinde bulunamaz.” hükmüne de aykırılık teşkil etmektedir.�
 İstanbul 8. Ağır Ceza Mahkemesi’nin 26.07.2006 gün ve 65-76 sayılı direnme kararının belirtilen usule aykırılıklar nedeniyle esasa ilişkin sair yönleri değerlendirilmeksizin BOZULMASINA …
 
 ## Yargıtay HGK 2005/460 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76853200)
 
 Dava, kadastro tespitine itiraza ilişkindir.
 
@@ -92,6 +96,8 @@ Davacı vekili ve davalı ... vekilinin temyiz itirazlarının değinilen yönde
 
 ## Yargıtay 3. HD 2025/2483 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162937600)
+
 Davacı vekili; davalı hakkında 24.09.2020 tarihinde çıkan orman yangınına sebebiyet verme suçunu işlediği iddiası ile idare personeli tarafından suç tutanağı düzenlendiğini, davalının suç tutanağı ile tespit edilen beyanına göre ...'ye giderken aracının tüpünün patladığını ve çıkan yangının ormana sirayet ettiğinin tespit edildiğini, davalı hakkında savcılığa suç duyurusunda bulunulduğunu ve akabinde ceza davası açıldığını, Ceza Mahkemesince yapılan yargılama sonucunda beraat kararı verildiğini ancak kesinleşmediğini, orman yangınının davalının arabasından kaynaklandığının sabit olduğunu, olayda Orman İşletme Müdürlüğü sınırları içinde bulunan 21,91 ha orman alanının yandığını, yangının söndürülebilmesi için yapılan çalışmada işçi prim giderleri, arazöz, su ikmal aracı, ilk müdahale araç gideri, pick-up gideri, dozer, treyler, helikopter, uçak masrafları ve ağaçlandırma masrafi olmak üzere toplam 2.583.084,18 TL idare zararı oluştuğunu ileri sürerek; fazlaya ilişkin hakları saklı kaydıyla, 2.583.084,18 TL'nin 24.09.2020 tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -107,6 +113,8 @@ Bilindiği üzere 6100 sayılı Kanunun 293. maddesinde düzenlenen uzman görü
 
 ## Yargıtay 6. HD 2025/1703 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168198000)
+
 Asliye Ticaret Mahkemesi'nin 2010/564 esas sayılı davada tazminat talep edilmiş ise de 01.07.2005 tarihli sözleşmenin 19. maddesine göre bu hallerin mücbir sebep olarak kabul edilemeyeceği, tüm dosya kapsamı, alınan 3. bilirkişi heyet raporu, uzman görüşü ve Ankara 9.
 İdare Mahkemesi'nin 2007/295 esas-2008/686 karar sayılı ve 31.03.2008 tarihli kesinleşmiş karar içeriği ile sabit olduğu, diğer yandan, yüklenici İş Ortaklığınca mücbir sebep halleri iddiasıyla sözleşmenin 19.2. maddesi anlamında belgeleri ile birlikte süresi içinde ve usulüne uygun süre uzatım talebi de yapılmadığı, bu durumda, sözleşmenin iş sahibi ... tarafından sözleşmeye aykırı olarak ve kusurlu bir şekilde tek taraflı feshedildiğinin kabul edilemeyeceği, bu gerekçelerle yüklenici İş Ortaklığınca sözleşmenin haksız feshedildiği iddiası ile açtığı tazminat talebinin reddi gerekeceği, aynı davada yüklenici İş Ortaklığınca sözleşmenin feshinden sonra teminat mektubunun irat kaydedildiği gerekçesiyle oluşan zararın tazmini talep edilmiş ise de 01.07.2005 tarihli sözleşmenin 26. maddesi, 27. maddesi ve 3.18. maddesi ve sözleşmenin iş sahibince haklı sebeplerle feshedildiği dikkate alındığında bu yöndeki talebin de reddi gerektiği, aynı davada yüklenici İş Ortaklığınca ihaleden yasaklılık kararı sebebiyle oluşan zararın tazmini de talep edilmiş ise de ihaleden yasaklılık kararının iptali talebiyle Ankara 9.
 İdare Mahkemesi'nin 2007/298 Esas sayılı dosyası ile açılan davanın reddedildiği ve kararın kesinleştiği anlaşılmakla bu talebin de reddi gerektiği, her ne kadar iş sahibi ... tarafından birleşik Ankara 9. Asliye Ticaret Mahkemesi'nin 2009/705 Esas sayılı dosyası ile çalışma alanında meydana gelen heyelan sebebiyle oluşan zararın 1/2 oranında yüklenici İş Ortaklığından tazmini talep edilmiş ise de, meydana gelen heyelan sebebiyle yüklenici İş Ortaklığının kusurunun bulunmadığının tüm dosya kapsamı ve alınan bilirkişi raporlarıyla sabit olduğu, bu gerekçelerle adı geçen birleşik davanın reddi gerektiği, davacı işveren ... tarafından yüklenici İş Ortaklığı aleyhine birleşik Ankara 1.
@@ -116,6 +124,8 @@ Asliye Ticaret Mahkemesi'nin 2010/564 esas sayılı davada tazminat talep edilmi
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370/1. maddesi hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2025/1284 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141105800)
 
 Davacı ... ve ... (Onay) taşınmazların murislerine ait Şubat 1962 tarih ve 1, 2 ve 3 sıra numaralı tapu kaydı kapsamında kaldığı, bir bölümü eski Gelibolu yeni adıyla Çamlı köyü sınırları içinde 373 ilâ 633 parsel sayısıyla tespit görmüşse de, Söğüt Çiftliği olarak geçen bölümünün Karaca köyü sınırları içinde kaldığı, tapudaki paydaşların ölümünden sonra davalı gerçek kişi yararına kazandırıcı zamanaşımı zilyetliği koşullarının oluşmadığı, kadastro tespitinin iptali ve tapudaki payları oranında, tapu makileri adına tapuya tescilini istemişlerdir.
 
@@ -133,6 +143,8 @@ Yukarıda 2. numaralı bentte açıklanan nedenlerle müdahil davacı Hazine vek
 
 ## Yargıtay 7. CD 2024/11441 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097638900)
+
 Yargıtay Cumhuriyet Başsavcılığının itiraz başvurusu; dosya arasında bulunan uzman mütalaasını hazırlayan ve sanık ... müdafii tarafından duruşma günü mahkemede hazır bulundurulan bilirkişinin, 5271 sayılı Kanun'un 68 inci maddesi kapsamında dinletilmek istenmesi talebinin reddine ilişkin ara kararın hukuka aykırı olmaması, ayrıca Yargıtay 7. Ceza Dairesi 20.06.2023 gün ve 2023/6424 Esas- 2023/6737 Karar sayılı kararındaki bozma gerekçesi de dikkate alındığında, delil durumu ve dosyanın geldiği aşama itibarıyla mahkûmiyet hükmünün onanması gerektiğinden bahisle bozma ilamının kaldırılmasına ve malen sorumlu ... Anonim Şirketi vekili, sanık ... müdafii, sanık ... müdafii, sanık ... müdafii, sanık ... müdafii, sanık ... müdafii, sanık ... müdafii ve sanık ... müdafiinin temyiz istemlerinin esastan reddi ile hükmün onanması talebine ilişkindir.
 
 …
@@ -140,6 +152,8 @@ Yargıtay Cumhuriyet Başsavcılığının itiraz başvurusu; dosya arasında bu
 2024/8624 K sayılı ilamıyla bozulmasına karar verilmiş …
 
 ## Yargıtay 4. HD 2024/10906 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139376300)
 
 Davacı vekili dava dilekçesinde; davalının Zorunlu Mali Sorumluluk Sigortası (ZMSS) poliçesi ile sigortaladığı ve davacının içerisinde yolcu olarak bulunduğu aracın 27.06.2020 tarihinde sürücünün direksiyon hakimiyetini kaybetmesi sonucunda tek taraflı trafik kazasının meydana geldiğini ve kaza nedeniyle davacının malul kaldığını, müvekkilinin kaza nedeniyle bir ay süreyle bakıcıya ihtiyaç duyduğunu, 6 aya kadar geçici iş göremezlik süresinin olduğunu ve sürekli iş göremezlik oranının %17 oranında olduğunu beyanla belirsiz alacak davası olarak fazlaya ilişkin hakların saklı kalması kaydıyla şimdilik 100,00 TL bakıcı, 200,00 TL geçici iş göremezlik ve 700,00 TL sürekli iş göremezlik tazminatı olmak üzere toplam 1.000,00 TL tazminatın temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiş; bedel arttırım dilekçesiyle talebini 110.534,33 TL'ye yükseltmiştir.
 
@@ -159,6 +173,8 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz i
 
 ## Yargıtay 11. HD 2024/9400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112746000)
+
 Davalı ... Şirketi vekili cevap dilekçesinde; doğum tarihinde müvekkilinin doktor ...'nun mesleki sigortacısı olduğunu ancak sigorta poliçesi gereğince doktorun mesleki hatalarından kaynaklanabilecek ve üçüncü şahıslara verilecek zararların sigorta limiti çerçevesinde giderilmesini üstlendiklerini, iş bu davada davacı tarafın bilgilendirilmemeye dayandığını, oysa sigortalısı tarafından CVS yaptırıldığını, gerekli bilgilerin verildiğini, bu nedenle sigortalısına yüklenebilecek herhangi bir kusur bulunmadığından aleyhlerine açılan davanın reddine karar verilmesini istemiştir.
 
 …
@@ -176,6 +192,8 @@ VI. SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle asıl davada dav
 
 ## Yargıtay 7. CD 2024/8624 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1077777200)
+
 İlk Derece Mahkemesince kurulan hükme yönelik malen sorumlu ... Anonim Şirketi vekili ve sanıklar müdafiilerinin istinaf başvuruları üzerine, Adana Bölge Adliye Mahkemesi 17.
 
 …
@@ -183,6 +201,8 @@ VI. SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle asıl davada dav
 Sanık ... müdafii tarafından uzman bilirkişi Prof. Dr. .... tarafından hazırlanan 07.11.2023 tarihli uzman mütalaasının dava dosyasına sunulmuş olması karşısında, duruşma günü hazır bulundurulan Prof. Dr..... ....'in uzman bilirkişi sıfatıyla dinlenilmesi talebinin, yargılamayı uzatmaya matuf olduğu gerekçesi ile, 29.10.2016 tarihinde değişiklik yapılan 5271 sayılı Kanun'un 178 inci maddesinin son cümlesi uyarınca reddine karar verilip, duruşmaya devamla malen sorumlu şirket ve sanıklar ..., ..., ..., ..., ... ve ... hakkında yazılı şekilde hüküm kurulması hukuka aykırı bulunmadığından, esastan reddiyle hükmün onanması yerine, bozulmasına dair sayın çoğunluğun kararına katılmıyorum. 09.10.2024 …
 
 ## Yargıtay 4. HD 2024/8376 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122667700)
 
 Davacı vekili dava dilekçesinde; müvekkiline ait aracın davalı ... nezdinde genişletilmiş kasko poliçesi bulunduğunu, söz konusu aracın 04.05.2020 tarihinde tek taraflı trafik kazası yaptığını ve aracın kullanılamaz(pert) ... geldiğini, ilgili sigorta şirketine 11.06.2020 tarihinde başvuru yapıldığını, aracın rayiç piyasa bedelinin ödenmesinin talep edildiğini, sigorta şirketi tarafından herhangi bir ödeme yapılmadığını, bu nedenle 19.02.2021 tarihli başvuru ile zararın talep edildiğini, Komisyonun 2021.E.33249 16.07.2021 K-2021/95802 sayılı kararı ile 100,00 TL'nin kabulüne karar verildiğini, iş bu dosyada fazlaya ilişkin hakları saklı tutulduğundan işbu başvuru ile 474.900,00 TL'nin 04.05.2020’den itibaren işleyecek avans faiziyle birlikte davalıdan tahsilini talep etmiştir.
 
@@ -200,6 +220,8 @@ Taraf vekillerinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz H
 
 ## Yargıtay 6. CD 2024/6399 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041728400)
+
 Katılanın atılı suça konu telefonunu ve sanığın telefonunun sinyal baz bilgileri üzerinde yapılan inceleme sonucunda sunulan bilirkişi raporunun sonuç bölümünde yer alan “... adına kayıtlı 535 ... .. .. Numarasına ait İletişim Tespiti (HTS) kayıtlarında 18.12.2020 Tarih ve akşam saatlerinde 539 ... .. .. Numarasının ... IMEI numaralı cihaz ile kullanıldığı baz bilgilerinin örtüşmediği (h-maddesi), her iki cihazı kullanan kişi veya kişilerin belirtilen zaman aralığında birbirlerine yakın olmadıkları değerlendirilmiştir. 535 ... .. .. Numarası ile 539 ... .. .. Numarasının verilen HTS kayıtlarındaki olay günü ve diğer tarih aralıklarında, aynı tarih ve yaklaşık saatlerdeki ortak baz kayıtları GPRS ve GSM sorgularına göre olduğu değerlendirilmiş olup, raporun (ı) maddesinde ayrıntılı olarak sunulmuştur.” tespiti ile katılan vekili tarafından sunulan uzman mütalaasında sanığın da aralarında bulunduğu kişilerle birlikte adli muayene için getirildiği Elazığ ...
 Sekin Şehir Hastanesi’ne ait kamera kayıtlarındaki görüntüler ile katılana ait cihazın sinyal baz bilgileri değerlendirildiğine şahısların hastaneye geliş ve ayrılış saatleri ile suça konu cihazın söz konusu hastaneden sinyal-baz vermeye başladığı saat ile son baz aldığı saatin birbirine paralel olduğu yönünde tespit yapıldığı, …
 
@@ -208,6 +230,8 @@ Sekin Şehir Hastanesi’ne ait kamera kayıtlarındaki görüntüler ile katıl
 Bozmayı gerektirmiş, sanık müdafinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA …
 
 ## Yargıtay 12. CD 2024/3763 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046325300)
 
 Yerel Mahkemece taksirle öldürme suçundan, sanığın 5271 sayılı CMK'nın 223/2-c maddesi gereğince beraatine karar verilmiş, Yargıtay Cumhuriyet Başsavcılığınca onama kararı verilmesi görüşünü içeren Tebliğname ile dava dosyası Daireye tevdi edilmiştir.
 

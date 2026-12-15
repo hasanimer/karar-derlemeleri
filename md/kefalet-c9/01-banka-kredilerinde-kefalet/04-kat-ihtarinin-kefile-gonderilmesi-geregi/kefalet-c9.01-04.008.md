@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2023/756 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915564300)
+
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin dava dışı asıl borçlu şirket ortaklığından ayrıldığını, şirket ortaklığından ayrılan davalının ayrıldığı tarih itibariyle şirket borçlarından sorumlu olmayacağını bildirerek davanın reddine karar verilmesini istemiştir.
 
 …
@@ -48,6 +50,8 @@ Taraf vekillerinin istinaf başvurularının HMK'nın 353/(1)-b.1 maddesi gereğ
 
 ## İzmir BAM 11. HD 2023/699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891426700)
+
 Davalı ..., belirtilen 1.000.000,00-TL limitli genel kredi sözleşmesinde imzası olmadığını, tarafına gönderilen ihtarnameye yasal süresi içinde cevap verdiğini, belirterek; davanın reddine, % 20 kötüniyet tazinatının tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -59,6 +63,8 @@ Davacı banka ile asıl borçlu şirket arasında imzalanmış bulunan davaya ko
 Davacının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2023/392 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882156800)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili banka ile ...Şti arasında imzalanan 30.04.2014 tarih ve 10.000.000 TL limitli Genel Kredi Sözleşmesi uyarınca, borçlu ... firmasına kredi kullandırıldığını, diğer davalılar ..., ..., ... ve .... Ltd Şti'nin müteselsil kefil olduklarını, kredi borcunun ödenmemesi üzerine hesabın 22.12.2012 tarihli hesap kat ihtarı ile kat edildiğini ve alacağın tahsili için Ankara 2. İcra Müdürlüğünün 2018/4166 esas sayılı dosyası ile icra takibi başlatıldığını, davalılara borca itirazı nedeniyle takibin durduğunu, itirazların haksız ve kötü niyetli olduğunu belirterek itirazın iptalini ve %20 oranında icra inkar tazminatının tahsiline karar verilmesini istemiştir.
 
@@ -83,6 +89,8 @@ Davacı istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN RE
 
 ## Ankara BAM 21. HD 2023/282 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873384300)
+
 Davalı ... Şirketi vekili cevap dilekçesinde özetle; dava konusu sözleşmenin müvekkilinin serbest iradesi ile kurulmadığını, emredici hükümlere, kamu düzenine ve kişilik haklarına aykırı olduğunu, talep edilen faizin yüksek olduğunu, takibe kötü niyetli olarak itiraz edilmediğini savunarak davanın reddine karar verilmesini istemiştir.
 
 …
@@ -100,6 +108,8 @@ O halde davalı kefiller yönünden takipte istenilen nakdi kredi alacağına sa
 İstinafa başvuran davalılar vekilinin istinaf ve davacı vekilinin katılma yolu ile istinaf başvurularının Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2023/252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872913100)
 
 İlk derece mahkemesince dosya üzerinde yapılan inceleme sonunda;
 İhtiyati haciz talep edilen kişi, genel kredi sözleşmesinde kefil olup, banka tarafından gönderilen kat ihtarı kefile tebliğ edilemeyip iade edildiği, TBK'nın 590/3. maddesi hükmü uyarınca kefilin takip edilebilmesi için alacaklı veya borçlunun önceden süre içeren bildirimde bulunmasına bağlı olması halinde kefalet borcu için bu sürenin bildirimin kefile yapıldığı tarihte işlemeye başlayacağı düzenlenmiş olup; genel kredi sözleşmesinin 24/a maddesinde asıl borcun muaccel olması sözleşmede süre içeren bir bildirimde bulunulması koşuluna bağlandığı değerlendirildiğinde kefil yönünden takip koşulunun oluşmadığı ve ayrıca İİK'nın 68/b-1 maddesinde hesap kat ihtarının krediyi kullanan kişi bildirilmesi, sözleşmede gösterilen adresi değişmesi halinde yeni adresin bu şirkete bildirilmemesi halinde hesap özetinin eski adrese ulaştığı tarihin tebliğ tarihi sayılacağı düzenlemesi asıl borçlu şirket yönünden geçerli olup kefil için bu yönde bir düzenleme bulunmamakla kefil adına çıkarılan tebligatın iade edilmesi halinde bu maddenin uygulanamayacağı kabul edilerek kefil yönünden ihtiyati haciz koşullarının oluşmadığı gerekçesiyle ihtiyati haciz isteminin oy çokluğuyla reddine karar
@@ -120,6 +130,8 @@ HD'nin 02.11.2020 tarih ve 2020/3334 Esas-2020/4631 Karar) Bu itibarla ilk derec
 
 ## İstanbul BAM 12. HD 2023/109 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863310400)
+
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takibine itirazın iptali istemine ilişkindir.
 
 …
@@ -135,6 +147,8 @@ Bu durumda mahkemece takip tarihinden önce yapılan 8.000-TL ödeme, davacını
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun kabulüne; İstanbul Anadolu 2. Asliye Ticaret Mahkemesi'nin 23/06/2020 Tarih 2017/276 Esas 2020/300 Karar sayılı kararın HMK.'nın 353(1)b-2 gereği KALDIRILMASINA; "Davanın kısmen kabulü ile; davalının İstanbul Anadolu ... İcra Dairesi'nin ... esas sayılı takip dosyasındaki itirazının 42.630 …
 
 ## Ankara BAM 21. HD 2023/91 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871555900)
 
 Mahkemece, ihtiyati haciz talep edilen kişiler, genel kredi sözleşmesinde kefil olup banka tarafından gönderilen kat ihtarının her iki kefile de tebliğ edilmediği, tebligatların iade edildiği, İİK'nun 68/b-1 maddesinde yer verilen kat ihtarı, sözleşmede bildirilen adrese tebligat çıkarılmasının yeterli olmasına dair düzenlemenin asıl borçlu yönünden uygulanabileceği, dosyada kefil olanlar yönünden İİK'nun 257. maddesi uyarınca ihtiyati haciz koşulları oluşmadığı gerekçesiyle ihtiyati haciz talebinin reddine karar verilmiştir.
 
@@ -164,5 +178,7 @@ Yukarıda yapılan açıklamalar doğrultusunda dava konusu somut olay değerlen
 Bu nedenle alacaklı vekilinin istinaf talebinin kabulü ile ilk derece mahkemesinin borçlu ... yönünden ihtiyati haciz talebinin reddine ilişkin kararının kaldırılmasına, alacaklı vekilinin ihtiyati haciz talebi hakkında yeniden hüküm kurularak ihtiyati haciz talebinin kabulü ile; ilk derece mahkemesi kararının kaldırılmasına, HMK'nın 353/1.b.2. maddesi gereğince yeniden karar verilmesi gerektiği sonuç ve kanaatiyle aşağıdaki şekilde hüküm kurulmuştur.
 
 ## Erzurum BAM 3. HD 2022/1314 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784289000)
 
 Ancak aleyhine ihtiyati haciz talep edilen ... ve ... kredi sözleşmelerini müşterek borçlu ve müteselsil kefil sıfatıyla imzalamış, kredi borcu vadesinde ödenmediği için borçluya hesap kat ihtarnamesi gönderilmiştir. Kredi borcunun teminatı olarak asıl borçlu şirketin borcunu teminen ... adına kayıtlı taşınmaz üzerinde ipotek tesis edilmiş ise de, söz konusu ipotek asıl borçlunun borcunu teminat altına almak üzere verilmiş olup, kefillerin kefalet borcunu teminen verilen bir ipotek bulunmadığı nazara alınarak, talep dilekçesi, hesap kat ihtarnamesi ve ekli diğer belgeler uyarınca kefiller ... ve ... bakımından ihtiyati haciz talebinin kabulüne karar vermek gerekirken yazılı şekilde kefiller bakımından red kararı verilmesi doğru olmamıştır. (Yargıtay 11. Hukuk Dairesi'nin 2017/2465 Esas-2017/4383 Karar; ,2016/13086 Esas, 2016/9051Karar sayılı ilamları)

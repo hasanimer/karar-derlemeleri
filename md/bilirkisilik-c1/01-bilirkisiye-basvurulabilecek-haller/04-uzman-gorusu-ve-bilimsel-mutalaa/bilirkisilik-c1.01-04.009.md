@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2013/101 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/246335000)
+
 Kesinleşmiş orman kadastro tutanak ve haritalarının uygulanmasına dayalı araştırma, inceleme ve keşif sonucu düzenlenen uzman bilirkişi raporuyla çekişmeli parselin orman bilirkişi tarafından düzenlenen raporda Ek-1 nolu krokide (A) ile gösterilen bölümünün kesinleşmiş orman kadastrosu sınırları dışında bırakıldığı belirlenerek, devlet ormanlarının tapu ve zilyetlikle edinilemeyeceği gözetilerek, Orman Yönetiminin bu bu bölüme ilişkin davasının kabulüne karar verilmesinde isabetsizlik yoktur. Ancak, orman bilirkişi krokisinde (A ve B) ile gösterilen bölümlerin infaza uygun ifraz krokisi düzenlettirilmediği gibi, çekişmeli parselin Ek-1 nolu krokide (B) ile gösterilen bölümünün, kesinleşmiş orman sınırları dışında bırakıldığı, eylemli olarak, 15 eğimli olduğu ancak eğimin beş adet terasla giderildiği, üzerinde 22 adet 45 - 50 yaşında zeytin ağaçları bulunan tarım alanı olduğu, çevresindeki taşınmazların çalılık ve taşlık olarak Hazine ve bir bölümünün de gerçek kişiler adına tesbiti itirazsız kesinleşen tarım alanı olduğu belirlenmiştir.
 
 1086 sayılı Hukuk Usulü Muhakemeleri Kanununun 74. maddesi ve 1086 sayılı Yasanın yerine yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunun 26. maddesi gereğince, hâkim dava ile bağlı olup, ondan başkasına ve başka bir şeye karar veremez. Orman Yönetimi tarafından çekişmeli parselin kesinleşmiş orman kadastro sınırları içinde kaldığı, orman sınırlarının daraltılamayacağı iddiasıyla tesbitin iptali ve orman niteliğiyle Hazine adına tescili istemiyle dava açıldığı, kesinleşmiş orman sınırları dışında kalsa bile, eylemli orman alanı olduğu ve 4999 sayılı Yasa ile değişik 6831 sayılı Yasanın 7 ve devamı maddeleri gereğince orman olarak sınırlandırılacak yerlerden olduğunu iddia edilmediği, Hazinenin de bu konuda davası ya da katılımı bulunmadığı gibi, çekişmeli parselin orman bilirkişi raporunda (B) ile gösterilen bu bölümünün öncesi ve eylemli durumu itibariyle orman sayılan yerlerden olmadığı belirlendiğine göre, mahkemece Orman Yönetiminin bu bölüme ilişkin davasının reddine karar verilmesi gerekirken, dava aşılarak, parselin tamamına ilişkin davanın kabulüne karar verilmesi usul ve yasaya aykırıdır.
@@ -32,6 +34,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı ve davalı gerçek kişilerin t
 
 ## Yargıtay 18. HD 2012/11001 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/797862900)
+
 Kat Mülkiyeti Yasasının 36. maddesinde belirtilen defterleri tutmak ve belgeleri saklamakla görevli olan ve aynı Yasanın 39. maddesi hükmüne göre, yöneticiliği döneminde elde ettiği gelirler ile yapılmış giderlerin hesabını vermekle yükümlü bulunan yöneticinin zimmetinde kalan ortak para bulunup bulunmadığı, tuttuğu defterler ve sakladığı belgelerin incelenmesi sonucunda saptanabileceğinden bunun için davalının yönetici seçildiği tarihte varsa kendisine devredilmiş olan para miktarının ne olduğu konusunda aynı bilirkişi tarafından düzenlenen raporlar arasındaki çelişkiyi giderecek şekilde inceleme yaptırılıp, o tarihteki borç ve alacakların tutarı, yöneticiliği döneminde toplanan avanslar ve yapılan harcamaların miktarları belirlenip gelir ve giderlere ilişkin olarak alınan makbuz, belge, fatura, fiş vs. evrak bilirkişiye incelettirilerek araştırıldıktan sonra alınmayan belge ve gider makbuzlarının karşılığının ilgililere ödenip ödenmediği konusunda gerektiğinde tanık da dinlenerek bu konuların açıklığa kavuşturulması sonucu davalının ödemesi gereken bir meblağ bulunup bulunmadığı belirlenip alınacak uzman bilirkişi raporu doğrultusunda hüküm kurulması gerekirken belirtilen
 hususlarda tüm deliller toplanmadan devir bakiyesi hususunda bilirkişi raporları arasında oluşan çelişki giderilmeden karar verilmiş olması, …
 
@@ -40,6 +44,8 @@ hususlarda tüm deliller toplanmadan devir bakiyesi hususunda bilirkişi raporla
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 7. HD 2012/6861 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104794800)
 
 Dava ayıplı hizmet nedeniyle tüketici tarafından açılan maddi tazminat istemine ilişkindir.
 
@@ -53,6 +59,8 @@ Hal böyle olunca, uzman bilirkişi raporuna yönelik ciddi itirazlar dikkate al
 
 ## Yargıtay 8. HD 2012/6675 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617525100)
+
 Davacı ... vekili, tarafların evlilik birliği içindeki tasarrufları ile tahminen 1996-97 yıllarında kurulan konut yapı kooperatifine üye olup dairenin ödemelerini tamamladıklarını, öncesinde davacı üye iken tamamlanma aşamasına gelindiğinde üyeliği davalıya jest olsun diye devrettiğini, aidatlar yanında tüm harcamaları davacının kendi geliri ile yaptığını açıklayarak taşınmazın TMK.nun ilgili hükümlerine göre belirlenecek değerinin 2/3’ü tutarındaki katkı payı alacağının davalıdan tahsiline karar verilmesini istemiş, dava değerini 80.000 TL olarak göstermiştir.
 
 Davalı ... vekili, dava konusu taşınmazın edinme tarihinin 2003 yılı ve taraflar arasında geçerli rejimin, edinilmiş mallara katılma rejimi olduğunu, davacının 1/2 oranda talepte bulunabileceğini, tasfiyede tarafların evlilik birliğindeki tüm maddi değerlerinin hesaplanarak bunun 1/2 oranda paylaştırılması gerektiğini, davacının gelirini bankada biriktirdiğini ve bu paranın yarısının davalıya ait olduğunu, bu miktar dikkate alındığında davacının taşınmaz bakımından talepte bulunamayacağını açıklayarak davanın reddine karar verilmesini savunmuştur.
@@ -62,6 +70,8 @@ Davalı ... vekili, dava konusu taşınmazın edinme tarihinin 2003 yılı ve ta
 Bu hesaplamada, mahkemece bağış olarak kabul edilen devir tarihi 01.06.2002 tarihine kadar yapılan tüm ödemeler ve o tarihteki taşınmazın inşaat durumu belirlenmeli, bu ödemelerin toplam ödemelere oranı davalının kişisel malı olarak kabul edilmeli, davacının ancak, kooperatifin bu tarih sonrası kısmı ve yapılan ödemeleri üzerinde usulüne uygun şekilde belirlenecek artık değerin yarısı oranında katılma alacağı hakkı bulunduğu gözetilmelidir. Bu kısımla ilgili 01.06.2002 sonrası yapılan ödemelerin tüm ödemelere göre belirlenecek oranının katılma alacağı hesabında dikkate alınması gerekir. Tüm bu tespitler ve hesaplamaların yapılabilmesi, oranların bulunabilmesi için dosyanın önceki bilirkişiler dışında konusunda uzman mali müşavir, inşaat mühendisi ve uzman görüşü bakımından hukukçu bilirkişiye verilerek tarafların ve Yargıtay’ın denetimine açık gerekçeli rapor alınması, ondan sonra tüm deliller birlikte değerlendirilerek sonucuna göre bir karar verilmesi gerekirken, hatalı değerlendirme sonucu yazılı şekilde hüküm kurulmuş bulunması usul ve kanuna aykırıdır.
 
 ## Yargıtay 8. HD 2012/275 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521513000)
 
 Davacı ... vekili, evlilik birliği içerisinde edinilen 4020 parselde kayıtlı 1 nolu bağımsız bölüme katkısı sebebiyle fazla hakkı saklı kalmak üzere, 35.000 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile beraber davalıdan alınmasına karar verilmesini istemiştir.
 
@@ -77,12 +87,16 @@ Davalı vekilinin temyiz itirazlarının kabulü ile usul ve yasaya aykırı bul
 
 ## Yargıtay 7. HD 2011/3994 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108213100)
+
 Hal böyle olunca, davalı tarafın tutunduğu 22.1.1979 tarihli köy senedinde imzası bulunan muhtar, azalar, yöreyi iyi bilen elverdiğince yaşlı, yansız, yerel bilirkişiler, tarafların aynı yöntemle gösterecekleri tanıklar, tespit tutanağı bilirkişilerin tümü ile uzman bilirkişi hazır olduğu halde dava konusu 263 ada 4 parsel sayılı taşınmazın uzman bilirkişi rapor ve eki 3 nolu haritada (A) harfiyle işaretli bölüm ile 206 ada 6, 9, 263 ada 3 ve 249 ada 73 parsel sayılı taşınmazların başında yeniden keşif yapılmalı, davalı tarafın tutunduğu köy senedi yönteme uygun şekilde keşif mahallinde uygulanmalı, söz konusu taşınmazları kapsayıp kapsamadığı, taşınmazların kimden kime nasıl intikal ettiği, zilyetliğin başlangıç tarihi, sürdürülüş biçimi, tarafların ortak miras bırakanı ... tarafından davalı tarafa bağışlanıp bağışlanmadığı 22.1.1979 tarihli köy senedinde imzası bulanan muhtar, azalar, yerel bilirkişi, taraf tanıkları ve tutanak bilirkişilerinden olaylara dayalı bilgi alınmalı, hükme dayanak yapılan keşifte dinlenen yerel bilirkişi sözleri ile tespit tutanağı bilirkişilerinin beyanları çeliştiği takdirde tespit tutanağı bilirkişileri taşınmaz başında ayrı ayrı dinlenerek yerel
 bilirkişi ve tanıkların anlatımları ile tespit tutanağı bilirkişilerinin beyanları arasındaki çelişki duraksamasız giderilmeli, bundan sonra toplanan ve toplanacak tüm deliller birlikte değerlendirilerek sonucuna uygun bir karar verilmelidir.
 
 Mahkemece bu olgular gözardı edilerek yazılı şekilde hüküm kurulması isabetsiz, davacı ...’nun temyiz itirazları 2-b bendinde belirtilen nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 4. HD 2010/5169 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015459900)
 
 Dava, savunma sınırları aşılarak kişilik haklarına saldırıda bulunulması nedeniyle uğranılan manevi zararın ödetilmesi istemine ilişkindir.
 
@@ -101,6 +115,8 @@ SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle davalı yararın
 
 ## Yargıtay 1. HD 2007/5597 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78015400)
+
 Davacılar, kayden paydaşı bulundukları . parsel sayılı taşınmazın 4000 m2 lik kısmına davalının .. yıl önce zeytin ağacı dikmek suretiyle, müdahalede bulunduğunu ileri sürerek, elatmanın önlenmesi, yıkım ve ecrimisile karar verilmesini istemişlerdir.
 
 Davalı karşı davacı, araziyi satın aldığı tarihdeki sınırları ile kullandığını, iyiniyetli zilyet olduğunu belirtip, davanın reddini savunmuş, arazinin uygun bir bedel karşılığında adına tescili ile faydalı ve zaruri masrafların tahsilini istemiştir.
@@ -116,6 +132,8 @@ Dava, çaplı taşınmaza elatmanın önlenmesi, yıkım, ecrimisil; karşı dav
 Hal böyle olunca, zeytin ağaçların başka bir yere dikilebileceği uzman bilirkişi raporu ile belirlendiğine göre, öncelikle davalıya bu hakkının hatırlatılması; kabul etmediği ve davacı da temellüke razı olmadığı takdirde Türk Medeni Kanununun 995 nci maddesi hükmünün gözetilmesi, hasıl olacak sonuca göre bir karar verilmesi gerekirken, söz konusu hususlar gözardı edilerek yazılı biçimde hüküm kurulması doğru değildir. Tarafların, temyiz itirazları yerindedir. Kabulüyle, hükmün belirtilen nedenlerden ötürü HUMK.'nun 428.maddesi gereğince BOZULMASINA, alınan peşin harcın temyiz edene geri verilmesine, 17.5.2007 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 16. HD 2006/447 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865690000)
 
 Mahkemece çekişmeli taşınmazın tarım arazisi niteliğinde bulunduğu, zilyetlikle mülk edinme şartlarının davacı taraf yararına gerçekleşmediği kabul edilmek suretiyle hüküm kurulmuş ise de; yapılan araştırma, inceleme ve uygulama hüküm için yeterli bulunmamaktadır. Kadastro tesbiti sırasında çekişmeli taşınmazın Devletin hüküm ve tasarrufu altında bulunan yerlerden olduğu belirtilmek suretiyle Hazine adına tesbit edilmiş; davacı, kazandırıcı zamanaşımı zilyetliği ile mülk edinme şartlarının adına gerçekleştiği nedenine dayanarak dava açmıştır. Mahkemece dosyanın ikmalinden sonra mahallinde yapılan keşifte dinlenen yerel bilirkişi taşınmazın öncesinin üzüm bağı olup 30 yılı aşkın süredir yenilenmek suretiyle davacı tarafça kullanıldığını ifade etmiş uzman ziraat mühendisi ise taşınmazın teraslamaya tabi tutulmadığını, üzerinde yeni dikilmiş 2000 adet bağ çubuğunun olduğunu ve kuru tarım arazisi niteliğinde bulunduğunu bildirmiştir.
 Yerel bilirkişi beyanıyla uzman bilirkişi raporu çeliştiği halde bu çelişkinin nedeni üzerinde durulmamış, usul hükümleri gereğince zilyet tanığının arazi başında dinlenilmesi gerekirken davacı tanığı duruşmada dinlenilmiş yerel ve uzman bilirkişi tarafından mahkemeye aktarılan bilgilerin doğruluğu, komşu parsel tutanak ve dayanaklarıyla denetlenmemiş, arazinin niteliğinin belirlenmesi ve kullanımı hususunun açıklığa kavuşturulması bakımından tesbit bilirkişileri dinlenilmeden hüküm kurulmuştur. Bu tür eksik ve yetersiz soruşturmaya dayanılarak karar verilemez. Doğru sonuca varılabilmesi için öncelikle taraflardan iddia ve savunmalarıyla ilgili tüm delilleri sorulup celbedilmeli, bundan sonra mahallinde yaşlı, yöreyi iyi bilen ve tarafsız kişiler arasından seçilecek yerel bilirkişilerle taraf tanıkları ve uzman bilirkişiler huzuruyla keşif icra edilmelidir. Keşif sırasında varsa tarafların dayandığı kayıtlar uygulanıp kapsamı belirlenmeli, dinlenecek yerel bilirkişi ve tanıklardan taşınmazın geçmişte ne durumda bulunduğu, kime ait olduğu, kimden nasıl intikal ettiği, varlığı ileri …

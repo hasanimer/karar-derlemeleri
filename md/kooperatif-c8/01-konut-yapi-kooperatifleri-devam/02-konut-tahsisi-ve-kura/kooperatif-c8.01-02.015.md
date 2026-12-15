@@ -41,6 +41,8 @@ Davalının İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun HMK'n
 
 ## İstanbul BAM 17. HD 2025/1208 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173645000)
+
 Davalı vekili cevap dilekçesinde; müvekkili kooperatifin 1991 tarihinde üzerinde bulunduğu gayrimenkulün o dönem ki sahipleri tarafından kurulduğunu, kooperatifin 4 blok olmak üzere 160 bağımsız bölümden oluştuğunu, uzun süre arsa sahipleri tarafından kooperatif yöneticiliği yapıldığını, akabinde arsa sahipleri tarafından kooperatifin kendilerine borçlandırılarak yönetimin kooperatif üyelerine terkedildiğini, eski arsa sahipleri lehine olan ipoteklerin terkini için bir kısım yargılamanın aleyhe sonuçlandığını, bir kısmının da halen devam ettiğini, müvekkili kooperatifin uzun süre sadece kağıt üzerinde yönetildiğini, olağan genel kurullarının dahi düzenli yapılmadığını ve tasfiye sürecine girdiğini, yeni yönetimin gayrimenkul üzerindeki ipotekler ile iskan alınması için yapılması gereken iş ve işlemlere ilişkin yaptığı çalışmada 2015 tarihi itibariyle üye başına ortalama 80.000,00 TL masraf çıkacağını öngördüğünü, sitenin kentsel dönüşüm çerçevesinde yenilenmesi halinde hem mülklerin değer kazanacağı, hem imar problemlerinin çözüleceği, hem de ipotek borçlarından kurtulma ihtimalinin olduğu düşüncesi ile üyelerin de onay vermesi üzerine bu çerçevede dava dışı ... firması ile anlaşma
 sağlandığını, bu safhaya kadar herhangi bir talebi olmayan davacının, inşaat şirketi tarafından projenin onaylatılmasını müteakip daha önceden site içinde kalan ve dükkan olarak bir değer ifade etmeyen bağımsız bölümüne karşılık yeni projede caddeye tam cepheli yeni iş yerlerinden birini talep ettiğini, bunun iyiniyetli olmadığını, ayrıca bu aşamaya kadar yapılan olağan ve olağanüstü toplantılarda davacının herhangi bir itirazı olmadığı gibi alınan kararların iptali yönelik bir başvurusunun da bulunmadığını, inşaat firması ile yapılan anlaşma uyarınca üyelerin daha büyük ve daha değerli bağımsız bölümlere sahip olacağını ve üyelerin ipoteklerden kaynaklı ödenmesi gereken yaklaşık 80.000,00 TL'den kurtarıldığını, yeni yönetimin oluşup kooperatif tasfiye halinden döndürüldükten sonra toplanan aidatlarda işyeri olması sebebiyle davacıdan daha yüksek bir aidat istenmediğini belirterek davanın reddine karar verilmesini savunmuştur.
 
@@ -60,6 +62,8 @@ sonra davalı kooperatifin 2017 yılı hesap yılına ilişkin yapılan 06/05/20
 
 ## İstanbul BAM 45. HD 2025/1109 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179763300)
+
 Davalı ... vekili tarafından sunulan cevap dilekçesinde özetle; birliğin 7388 konutluk yeri bedelini ödeyerek Gürpınar Belediye Başkanlığından tahsisen devraldığını, Belediyeden devir alınarak birlik ortaklıklarına tahsis edilen arsalar üzerinde konut ve iş yeri inşa edildiğini, mesken olarak yapılacak inşaatlarla ilgili alt yapı hizmetlerinin ifası ile ilgili iş ve işlemlerin tamamının birlik tarafından gerçekleştirildiğini, ...Konut Yapı Kooperatifi kendisine tahsis edilen arsa üzerine sözleşmede yazılı şartlar ile kat karşılığı inşaat yapılmak üzere 3. Şahıs...
 
 …
@@ -75,6 +79,8 @@ No lu 94 konutluk ve 2,3,4,5,6,7,9,10 no lu 64 konutluk 10 bloktan oluşan topla
 Davacılar ve davalı Tasfiye Halinde ... Konut Yapı Kooperatifi vekillerinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1.b.l bendi uyarınca AYRI AYRI ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2025/1088 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1146277100)
 
 Davacı vekili tarafından sunulan dava dilekçesinde özetle; davalının müvekkili kooperatifin üyesi olduğunu ve kooperatiften ferdileşme suretiyle taşınmaz temin ettiğini, kooperatifin halen tasfiye sürecine giremediğini, 10 yıldan fazla süredir kooperatife üye olan kişilere ve 15 yıl önce arsasını kat karşılığı devreden arsa sahiplerine konutunu teslim edemediğini, kooperatifin iflasa sürüklendiğini, mağdur üyelerin bir araya gelerek konutların yapımı ve teslimi ile önceki dönemlere ait borçların ödenmesi için çabaladıklarını, kooperatiften taşınmaz temin eden üyelerden kesin maliyet bedelinin alınmadığının anlaşıldığını, buna ilişkin Asliye Ticaret Mahkemelerinde 160'dan fazla dava açıldığını ve davaların kabulüne karar verildiğini, davalının 2003 yılı ocak ayından 2023 yılı nisan ayına kadar ödemesi gereken aidat borcunun hesaplanmasını davalının kooperatiften temin ettiği Kayseri ili ...
 
@@ -97,6 +103,8 @@ bağımsız olarak (hukuki) şekli (kalıbı) dolayısıyla tacir..." olduğunun
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 05/03/2025 tarih ve 2024/941 E - 2025/202 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2025/1013 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143232500)
 
 Davalı vekili dosyaya sunduğu cevap dilekçesinde; davacının yükümlülüklerini tam olarak yerine getirmediği için tapu devrinin gerçekleştirilmediğini, davanın reddine karar verilmesini talep etmiştir.
 
@@ -128,6 +136,8 @@ Davacının davalı kooperatif tarafından yapılan kura çekiminde dava konusu 
 
 ## İzmir BAM 11. HD 2025/791 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143870900)
+
 Davalılar vekilleri istinafa cevap dilekçesi ile davacının istinaf başvurusnunun reddini talep etmiştir.
 
 …
@@ -143,6 +153,8 @@ Toplan tüm deliller ile hukuki ve maddi vakıalar karşısında; kaldırma kara
 Davacının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Sakarya BAM 5. HD 2025/633 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134455700)
 
 SS Kartepe Küçük San. Hiz. Ve İşl. Kooperatifine vekil edence idarece yürütülen Ortak Merkezi Abone uygulaması kapsamında 04.01.2022 Ortak Merkezi Abone tahsis edildiğini, Sınırlı su kaynaklarının verimli bir şekilde kullanımı, su kayıp ve kaçakların azaltılması ve kontrol edilen alanların arttırılması ve su hatlarının sürdürülebilir kontrolü amacıyla ...
 Kartepe/Kocaeli adresinde bulunan site girişine Kartepedeki Şube Müdürlükleri tarafından ortak abone uygulaması kapsamında ortak abone sayacı takıldığını, davalının ... sicil nolu kullanıcı olduğunu, vekil eden idarenin borçlu aleyhine, 24.03.2022 ile 24.11.2022 tarihleri arasında 9 adet ödenmemiş dönemsel su faturasının mevcut olduğunu, bu faturaların su kullanım ve abonelik sözleşmesine ilişkin olduğunu, 22.12.2022 tarihi itibariyla borcun 231.985,43 TL olduğunu, icra takibine yapılan itiraz sonrası açtıkları itirazın iptali davalarında davanın kabul edilmesi ihtimalinde, kabul kararının esasa geçilmeden MTS ile yapılan takibe eklenerek takibe MTS'den devam edilmesi, gerek icra müdürlüklerinden gerekse de uyap avukat portaldan uyap arayüzünün imkan tanımaması sebebiyle mümkün olmadığını, itirazın iptaline dair verilen kabul kararlarının yeni bir ilamlı icra takibi açılmak suretiyle yerine getirildiğini ancak itiraza konu olan MTS'ye icra başlatılırken yapılan masraflar kabul kararında yer almadığından dolayı ilamlı icra yoluyla talep edilemediğini, kabul kararının da yeni bir ilamlı icraya konu edildiği takdirde, icra müdürlüğüne yeniden harç ve masraf ödendiğini ve müvekkili
@@ -163,6 +175,8 @@ Davacı kooperatifin ana sözleşmesinin 61. ve devamı maddelerinde şerefiyele
 2-6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince Antalya 4. Asliye Ticaret Mahkemesi'nin 22/09/2021 tarih ve ... Esas ve ... Karar sayılı kararının KALDIRILMASINA …
 
 ## Adana BAM 6. HD 2025/503 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131404300)
 
 DAVALI ... VEKİLİ CEVAP DİLEKÇESİNDE ÖZETLE: Bağımsız bölümün muvazaalı olarak alınmadığını, bedeli karşılığında satın alındığını, müvekkilinin babasına ait bağımsız bölümün ihtilaflı olduğunu bilmediğini, devir işleminin resmi şekilde yapıldığını, tapu siciline güvenerek işlemin gerçekleştirildiğini, müvekkili iyi niyetli olduğunu, davacının taahhüdünü yerine getirmediğini beyan ederek davanın reddini savunmuştur.
 

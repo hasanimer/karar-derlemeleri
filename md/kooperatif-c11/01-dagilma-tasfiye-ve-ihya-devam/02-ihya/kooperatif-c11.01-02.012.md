@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2019/1457 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/549602800)
+
 Bir diğer yol ise TTK'nın geçici 7. maddesi uyarınca sicilden terkin edilen şirketlerin yeniden tescilidir. Somut uyuşmazlıkta; TTK'nın 547.maddesi uyarınca sicilden terkin edilen şirketin ihya suretiyle tekrar sicile kaydedilmesi talep edilmektedir. Bu nedenle ilk derece mahkemesinin geçici 7.maddeye dayalı gerekçe yazması yasaya ve dosya kapsamına aykırı olmuştur. İhya davasının TTK'nın 547. maddesi uyarınca talep edilmesi halinde, şirketin tasfiye işlemlerini yapmış olan tasfiye memur ya da memurları ile birlikte bağlı bulunulan ticaret sicil müdürlüğünün davalı olarak gösterilmesi gerekmektedir. Başka bir ifadeyle TTK.nun 547.maddesine dayalı ihya davalarında davalı taraf, şirket veya kooperatifin en son tasfiye memuru veya tasfiye kurulu ile yasal hasım konumunda bulunan ticaret sicili müdürlükleridir. İlk derece mahkemesince yargılama neticesi verilen hükümde ... tasfiye memuru olarak atandığı, dosya kapsamındaki belgelerden ... önceden 16.07.2012 tarihi ile 04.12.2013 tarihi arasında tasfiye memurluğu görevini ifa ettiği anlaşılmaktadır. Dava dilekçesinde, davanın İstanbul Ticaret Sicil Müdürlüğü ve Tasfiye Halinde ....San ve Tic. Ltd.
 Şti.'nin tasfiye memuru ... karşı açılmış olduğu görülmektedir. Ancak istinafa konu gerekçeli karar başlığında İstanbul Ticaret Müdürlüğü ile birlikte sehven Tasfiye Halinde ...San ve Tic. Ltd Şti davalı olarak gösterilmiştir. Dairemizce bu husus maddi olarak değerlendirilmiş ve dava dilekçesine bağlı kalınarak davanın İstanbul Ticaret Sicil Müdürlüğü ve Tasfiye Halinde ...San ve Tic. Ltd. Şti.'nin tasfiye memuru ...'e karşı açılmış olduğu kabul edilmiştir.Davalı ticaret sicil memurluğu yasal hasım olduğundan yargılama giderleri ve vekalet ücretinden sorumlu tutulamaz. Dosya kapsamındaki belgelerden ... son tasfiye memuru olduğu anlaşılmaktadır. Davalı ..., eldeki ihya davasında isabetli şekilde taraf olarak gösterilmiştir. İş Mahkemesinde açılan davada şirketin temsili ve verilecek kararın infazı yönünden terkin edilmiş şirketin yeniden tescili zorunludur. Derdest dava mevcut iken yada şirketin SGK borcu varken tasfiye işlemlerinin eksiksiz olarak tamamlandığından bahsedilemeyecektir (Yargıtay 11.
 
@@ -30,9 +32,13 @@ HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;Davacı vekilinin istinaf
 
 ## İstanbul BAM 17. HD 2019/1312 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/523709400)
+
 GEREĞİ DÜŞÜNÜLDÜ: İstanbul 15. Asliye Ticaret Mahkemesinin 2018/828 Esas, 2019/448 Karar ve 18/04/2019 tarihli karara karşı davalı davacı tasfiye memurları tarafından istinaf kanun yoluna başvurulmuş, dosya istinaf incelemesi yapılmak üzere Dairemize gönderilmiştir.Dava, Ltd. Şti'nin ihyası istemine ilişkindir. 5235 sayılı Adli Yargı İlk Derece Mahkemeleri İle Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 7035 Sayılı Kanun İle değişik 35. maddesi uyarınca, ceza ve hukuk dairelerinin numaraları ile aralarındaki iş bölümünün belirlenmesine ilişkin Hakimler ve Savcılar Kurulu Birinci Dairesinin kararı gereğince, 6102 sayılı Türk Ticaret Kanununda yer alan şirketlerden ( anonim, limited, kollektif ve komandit), kaynaklanan davalar sonucu verilen hüküm ve kararlara yönelik istinaf kanun yolu başvurularını inceleme görevi İstanbul Bölge Adliye Mahkemesi 12, 13 ve 14. Hukuk Dairesine verilmiştir. 6102 sayılı TTK'nın ticari şirketler üst başlıklı, ticari şirketlerin türlerini belirten 124/1. Fıkrasında, ticari şirketler, kollektif, komandit, anonim, limited ve kooperatif şirketlerden ibarettir düzenlemesine yer verilmiştir.
 
 ## İstanbul BAM 12. HD 2019/1190 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/529644400)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, davacı sıfatı ile terkin edilen şirket vekilinin kendi adına dava açtığı ve ortaklığın giderilmesi davasının görüldüğü Bursa 3.
 
@@ -46,6 +52,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 12. HD 2019/790 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510063700)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece,ihyası istenen kooperatifin ticaret sicil dosyasına, Gaziosmanpaşa.... İcra Müdürlüğü'nün ...
 
 …
@@ -57,6 +65,8 @@ Yargıtay HGKnun 2017/11-2924 esas 2018/1935 karar sayılı ve 13.12.2018 tarihl
 HÜKÜM :Yukarıda açıklanan nedenlerle: Davalılar .... vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2018/836 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404462000)
 
 Mahkemece taleplerinin kabulü ile kooperatifin ihyasına, tasfiye memuruna aylık 750.00 TL ücret takdirine karar verildiği ancak tasfiye memuruna takdir edilen ücretin hangi tarafça ödeneceği konusunda hüküm kurulmadığı, hükmün bu hali ile açık olmadığı, …
 

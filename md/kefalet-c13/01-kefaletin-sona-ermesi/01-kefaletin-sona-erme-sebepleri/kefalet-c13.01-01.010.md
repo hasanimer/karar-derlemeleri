@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2021/1926 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714299600)
+
 Nolu ihtarnameye rağmen müvekkiline iletilmemesi, buna rağmen müvekkiline karşı takip yapılması, takip yapmakla yetinilmeyip haksız bir şekilde ve usulsüz bir şekilde müvekkilinin tüm varlığına ihtiyati haciz konulması, dosyadaki borcu müvekkili ile ilişkilendirebilmek için daha önce alınan ve hiçbir geçerliliği kalmamış olan 4 adet genel kredi sözleşmesinin ve kefalet sözleşmelerinin dosyaya icra dairesini ve Mahkemeyi yanıltmak için sunulması, davacı tarafın açıkça kötü niyetli olduğunu ortaya koyduğunu, hukuk düzeninin kötüniyeti himaye etmeyeceğini, Dolayısıyla, müvekkilinin davacı bankaya belirtilen şekilde bir borcu bulunmadığından, müvekkiline husumet yöneltilmesinin mümkün olmadığını, müvekkilinin borçlu veya kefil olmadığı bir sözleşme dayanak gösterilerek uygulanan ihtiyati haciz açıkça hukuka aykırı olduğunu, müvekkilinin malvarlığı haczedilerek davacı tarafından bilerek ve isteyerek zor durumda bırakılmak istenmesi söz konusu olduğunu, taraflar arasında husumet bulunmadığından bu nedenle başlatılan icra takibi ve müvekkili dinlenilmeden verilen ihtiyati haciz kararı hukuka aykırı olup, iptali gerektiğini, İddia edilen borç 25.08.2016 tarihli genel kredi sözleşmesi ile
 tecdit edildiği ve kabul anlamına gelmemekle beraber 25.08.2016 tarihli genel kredi sözleşmesi öncesindeki tüm kredi sözleşmelerine ilişkin, varsa, borçlar sona erdiğini, Davacı taraf 23.08.2011, 12.01.2012, 27.12.2012, 03.12.2015 ve 25.08.2016 tarihli genel kredi sözleşmeleri ile aynı tarihleri taşıyan kefalet sözleşmelerine istinaden müvekkiline İstanbul ... İcra Müdürlüğünün ... E. Sayılı dosyalarından takip başlatmış ve hukuka aykırı olarak ihtiyati haciz işlemleri başlattığını, ...
 
@@ -33,6 +35,8 @@ tutulmaları mümkün olmayacağını, Gerek yenilemede gerekse de borç doğura
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalılardan ...'nin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2021/1432 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709818600)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Dava konusu edilen teminat mektuplarının, müşterek borçlu müteselsil kefili olan ...’ın ölümünden sonra düzenlendiği taraflar arasında çekişme konusu olmayıp, uyuşmazlık, müteselsil kefilin ölümünden sonra düzenlenen teminat mektuplarından mirasçılarının sorumlu olup olmayacakları noktasında toplanmaktadır. Kural olarak kefilin ölümü onun kefalet borcunu ortadan kaldırmaz ve bu borç mirasçılarına geçer.
 
@@ -46,6 +50,8 @@ Ayrıca lehine kefil olunan şirket hisselerinin devredilmesi de kefaleti sona e
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacılar vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2021/1228 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700953300)
 
 Dava, İİK 285 vd maddelerinde düzenlenen konkordato talebidir.
 
@@ -79,6 +85,8 @@ Dava; genel kredi sözleşmesinden kaynaklanan alacağın tahsili amacıyla baş
 Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2021/1022 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692617400)
 
 Limited Şirketinin konkordato yargılamasının İstanbul 1. Asliye Ticaret Mahkemesinin 2018/927 E. sayılı dosyası üzerinden devam ettiği, davacıların ise şirket ortak ve yöneticileri olmaları nedeniyle müşterek kefaletleri bulunduğu, kredilerden kaynaklanan borçların olduğu ve şirketi konkordato sürecine götüren nedenlerin davacılar yönünden de geçerli olduğu, sıkıntıların şirket ile birlikte aşılacağı, İstanbul 1. Asliye Ticaret Mahkemesinin 2018/927 E. sayılı dosyasında şirket hakkında devam eden dava ile mevcut davanın sebebinin aynı borçlar ve ilişkilerden kaynaklandığı, İstanbul 1.
 Asliye Ticaret Mahkemesinin 2018/927 E. sayılı dosyasında şirket hakkında sunulan konkordato ön projesinin gerek teknik, gerek mali, gerekse hukuki açıdan inandırıcı ve samimi olup tüm verilerin somut bilgi ve belgelere dayandığı, kaynakların gösterildiği, bu proje ile şirketin yeniden geçmiş dönemdeki süt işleme ve üretim kapasitesine ulaşarak karlılığını maksimum düzeye çıkaracağından nakit akış dengesinin sağlanması halinde kardan feragat etmesi de gerekmeyecek olup maksimum kar ile borçlarını projede belirtilen vadelerin çok daha öncesinde ödemesinin mümkün hale geleceği, işletmenin faaliyetlerinin sürdürülmesi için şirket sahibi ve yetkililerine tedbir imkanlarının tanınması halinde şirket mali durumunun çok daha iyi hale geleceği, şirketin yeniden yapılanacağı, mevcut borçlarını ödeyerek üretmeye ve istihdama devam edeceğin ve şirketin bu projeyi başarıyla tamamlaması ile davacıların borçlarını ödemesine katkı sağlayacağı böylece konkordatoya tabi alacaklılara konkordatonun tasdikinin kesinleşmesinden sonra 12 ay ödemesiz 60 ay içerisinde, eşit taksitler halinde ve alacaklılar arasında eşitlik ilkesine uygun bir şekilde tüm borçlarını ödeneceği belirtilmiştir.
@@ -116,6 +124,8 @@ Dolayısıyla ilk derece mahkemesince davalının borcun teminat mektuplarının
 
 ## İstanbul BAM 12. HD 2021/746 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664396800)
+
 …
 
 : Dava; davacı bankadan kullanılan kredilerin geri ödemesi için müteselsil kefil davalı hakkında yapılan yapılan takibe yönelik itirazın iptali davasıdır. Davalı; elkonularak malvarlığı hazineye devredilen asıl borçluya başvurulamayacağından müteselsil kefilin de sorumluluğunun sona erdiğini ileri sürmüştür.
@@ -130,6 +140,8 @@ kapsamında olmadığı belirlenen varlıkları iadeye, kapatılanların gerçek
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin ve davalı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2021/557 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661187900)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, bilirkişi rapor ve ek rapor kapsamı, davalının genel kredi sözleşmesine müteselsil kefil olarak imza koymuş bulunması, talep konusu alacakların bu sözleşmeden kaynaklanması, davalının kefaletinden sonra asıl borçlu şirket ortaklığından ayrılmış olmasının tek başına kefaleti ortadan kaldırıcı niteliğinin bulunmaması, davalının ortaklıktan ayrıldığını ve kefaletini de sona erdirmek isteğini davacı bankaya bildirmemiş bulunması gerekçesiyle davacının talebi ile bağlı kalınarak davanın kabulüne karar verilmiştir.
 
@@ -148,6 +160,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 44. HD 2021/481 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652845600)
+
 Esas sayılı dosyasında kredi sözleşmesinden kaynaklanan 14.787,72 TL asıl alacak, 952,31 TL işlemiş faiz, 47,62 TL BSMV, 272,08 TL masraf olmak üzere toplam 16.059,73 TL alacağın tahsili için icra takibi başlatıldığı, davalı tarafından 04/03/2013 tarihinde borca ve ferilerine itiraz edildiğinden takibin durduğu, itirazın iptali ve takibin devamı için davanın açıldığı tespit edilmiştir.6098 Sayılı TBK'nın 589. maddesi gereğince kefil, kefil olduğu miktar ve bu miktara ilaveten kendi temerrütünün kanuni sonuçlarından sorumlu tutulmuştur. Davacı banka ile dava dışı .... San. Ve Tic. Ltd. Şti. arasında 12/08/2002 tarihinde 40.000,00 TL tutarlı süresiz genel kredi sözleşmesi mevcut olup, davalı ... ve ... müşterek müteselsil kefil sıfatı ile imzaladıkları, 30/08/2003 tarihinde 10.000,00 TL, 25/08/2004 tarihinde 50.000,00 TL, 16/10/2004 tarihinde 15.000,00 TL limit arttırımı yapıldığı, limit artırımlarında davalının da müşterek ve müteselsil kefil sıfatıyla imzasının bulunduğu, cari hesap usulü ile dava dışı .... San. ve Tic. Ltd. Şti. tarafından kredi kullanıldığı dosyaya sunulan özleşmeler ve cari hesap ekstreleri ile sabittir.
 Süresiz genel kredi sözleşmesinin feshedildiği veya tarafların anlaşması ile sona erdirildiği davacı tarafça iddia ve ispat edilmemiştir. İpotekler davacı bankanın 10/08/2007 tarih ve 1372 sayılı yazısı ile fek edilmiş ise de, ipoteğin fekki ile birlikte genel kredi sözleşmesinin sona ereceğine ilişkin sözleşmede hüküm olmadığı gibi, yasal düzenlemede bulunmadığından, ipotek fekki ile genel kredi sözleşmesi ve davalının kefaleti kendiliğinden sona ermeyeceğinden, davalı tarafça; TBK 599. maddesi uyarınca, kefaletin ipotek ile birlikte sona ermesi için zorunlu olan, ipotek ile eş zamanlı olarak kefillikten çekildiğine ilişkin noter ihbarının bulunduğu kanıtlanmadığından, süresiz genel kredi sözleşmesi ve davalının kefaleti devam ettiğinden, davacı bankanın, ...San. ve Tic. Ltd. Şti.'nin kredi kullanan, davalının müşterek- müteselsil kefil olduğu, aralarındaki "genel kredi sözleşmesi" ilişkisinden doğan hakkını kullanması iyi niyetli olmayan davranış olarak nitelendirilemeyeceğinden, dava dışı ... San. ve Tic. Ltd.
 
@@ -156,6 +170,8 @@ Süresiz genel kredi sözleşmesinin feshedildiği veya tarafların anlaşması 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun İstanbul Anadolu 6. Asliye Ticaret Mahkemesi'nin 25/04/2017 tarih ve 2014/1268 E., 2017/421 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin, 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2021/52 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/625238200)
 
 Türk Borçlar Kanununun yürürlüğe girmesinden önce yapılan kefalet sözleşmelerine de uygulanır." denildiğini ancak Anayasaya ve hukuka tamamen aykırı bu maddenin yürürlüğe girmediğini, yürürlüğe girseydi 01.07.2012 tarihinden önce yapılmış hiçbir kefalet sözleşmesinde azami miktar, kefalet tarihi kefilin el yazısı belirtilmiş olmadığından; diğer eşin rızası alınmadığından tüm kefalet sözleşmelerinin hükümsüz olacağını, bu maddenin Adalet Komisyonunda Tasarısından çıkarıldığını, dolayısıyla 01.07.2012 tarihinden önce yapılan tüm kefalet sözleşmelerinde 818 Sayılı Kanunu'nun uygulanacağının açık olduğunu,.
 818 Sayılı Kanunda kefalet sözleşmesinin zamanaşımı ile ilgili herhangi bir süre sınırı öngörülmediğini, yerel mahkemenin iş bu temyize konu kararını tesis ederken 6098 Sayılı Kanun'daki bir düzenlemeyi gerekçe gösterdiğini, taraflar arasındaki kefalet sözleşmesine 818 Sayılı Kanun uygulanması gerekirken 6098 Sayılı Kanunu'nun uygulanması usul ve yasaya aykırı olduğunu kararın kaldırılmasına karar verilmesini talep etmiştir.6100 Sayılı HMK'nın 355. maddesine göre istinaf incelemesi; istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırılık görüldüğü takdirde ise resen gözetilmek suretiyle yapılmıştır. Dava, genel kredi sözleşmelerine kefaletten kaynaklanan alacağın tahsili amacıyla açılmış alacak davasıdır.Mahkemece, TBK' nın yürürlüğe girmesinden önce 10 yıllık sürenin geçmesi sebebiyle kefaletin TBK' nın 598/ 3. maddesi gereğince kendiliğinden ortadan kalktığı, 6101 sayılı Kanunun 5. maddesi gereğince ek sürenin de 01/07/2013 tarihi itibariyle dolduğu, işbu davanın 01/07/2013 tarihinden sonra; 24/11/2014 tarihinde açıldığı belirtilmek suretiyle davanın hak düşürücü süre yönünden davanın reddine karar verilmiştir. Yargıtay 19.

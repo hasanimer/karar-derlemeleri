@@ -205,6 +205,8 @@ tarih olduğunun tespit edilmesi halinde senet kambiyo vasfını kaybedeceğinde
 
 ## İstanbul BAM 43. HD 2026/498 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205149200)
+
 Bank'tan kart hamili tarafından 10.11.2018 tarihinde 1.500 TL bedelli araç kiralama işlemi yapıldığı, belirtilen tutarın depozito olup, aracın teslim edilmesine rağmen geri ödenmediği yönünde davacı bankaya bildirimde bulunulduğu, itiraz üzerine davacı bankanın 1.500 TL'yi davalı adına açılan geçici hesaba 27.03.2019 tarihinde borç kaydettiği, davacı banka tarafından davalı üye işyerine yapılması gereken ... bilgilendirme ve davalı üye işyerinden dava konusu chargebackle ilgili gerekli evrakları istem yazısının davalıya gönderildiğini gösterir banka bilgi/talep yazısı ve tebligat bilgilerinin davacı banka vekilinden istenmesine rağmen dosyaya sunulmadığı, davacı bankanın ... işlemleri için yapılması gereken süreci tam olarak uygulamadığı, dava konusu ... itirazını davalıya bildirmediği belirtilmiştir.
 Mahkemece anılan bilirkişi raporu doğrultusunda davacı bankanın, itiraz eden kart hamillerinin bankalarının davacıya ilettiği .../kart hamilinin itirazının pos cihazı sahibi bankaya iletilmesi yönündeki taleplerini gösterir veya itiraza uğrayan bedellerin ilgili banka ve kart hamillerine ödendiği yönünde ispata yarar herhangi bir belgeyi dosyaya sunmadığı gerekçesiyle davanın reddine karar verilmiştir.HMK'nın 218/1.maddesine göre mahkemeye getirilmesi zor veya sakıncalı olan belgeler, hâkim veya görevlendireceği bilirkişi tarafından yerinde incelenir ya da bu belgelerin mahkemeye sunulmuş örnekleri asıllarıyla karşılaştırılır.HMK'nın 288.maddesine göre hâkim, uyuşmazlık konusu hakkında bizzat duyu organları yardımıyla bulunduğu yerde veya mahkemede inceleme yaparak bilgi sahibi olmak amacıyla keşif yapılmasına karar verebilir. Hâkim gerektiğinde bilirkişi yardımına başvurur.
 
@@ -219,6 +221,8 @@ Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtile
 SOMUT UYUŞMAZLIKTA:davacı tarafından İstanbul 33. İcra Müdürlüğünün .... sayılı dosyasıyla borcun sebebi olarak "asıl alacak, masraf" gösterilerek icra takibi başlatılmıştır. Ödeme emri davalı borçluya tebliğ edilmiş, borçlu tarafından takibe itiraz edilmiş ve takibin durduğu anlaşılmaktadır.Davacı tarafın davalıya gönderidği ihtar içeriğinden üye işyeri sözleşmesinin 3.2.8 maddesi gereği, yapılan harcama itirazları ve satış iptaline ilişkin işlemler nedeniyle davalı borç kaydedildiği …
 
 ## Kayseri BAM 6. HD 2026/270 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194178100)
 
 Davalı, ...
 

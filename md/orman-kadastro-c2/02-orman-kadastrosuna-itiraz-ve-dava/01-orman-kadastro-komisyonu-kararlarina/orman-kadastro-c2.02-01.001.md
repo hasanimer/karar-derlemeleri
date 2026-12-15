@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2023/1035 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978383200)
+
 Davacı vekili dava dilekçesinde; dava konusu taşınmazın 1942 yılında yapılan orman tahdidi sonucunda kesinleşen orman sınırları içerisinde kaldığını, 1976 yılında ise 6831 sayılı Kanun'un 2/B maddesi kapsamında çalışma yapıldığını ve taşınmazın orman sınırı dışına çıkarıldığını, buna karşın tapu kaydında 2/B parseli olduğuna dair şerh bulunmadığından müvekkilinin taşınmazı satın alamadığını ileri sürerek dava konusu taşınmazın tapu kaydına Orman Kanunu'nun 2/B maddesi uyarınca Hazine adına orman sınırı dışına çıkarılan yerlerden olduğunun tespiti ile bu hususun tapuya şerh verilmesini talep etmiştir.
 
 …
@@ -38,6 +40,8 @@ numaralı komisyon tarafından yapılan hiçbir işleme değer verilemeyeceği v
 Davalı Hazine vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Kanun'un 371 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/1591 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729472600)
 
 Davacı ... İdaresi vekili Kadastro Mahkemesine sunduğu asıl ve birleşen dava dilekçelerinde; 3402 sayılı Kadastro Kanunu'nun 22/a maddesi uyarınca yapılan kadastro çalışmaları sırasında dava konusu 27631 ada 4 parsel (asıl dava), 27630 ada 1, 27631 ada 1 ve 2 parsel (birleşen dava) olarak tespitleri yapılan taşınmazların, bölgede 6831 sayılı Orman Kanunu'na göre yapılan orman kadastrosu ve 2/B uygulamalarında orman sınırları içerisinde kaldığını, orman kadastro çalışmalarının 19.09.2005 tarihinde kesinleştiğini, kesinleşen orman kadastrosu karşısında orman olduğu sabit olan taşınmazların davalılar adına yapılan tespitlerin hukuka aykırı olduğunu ileri sürerek dava konusu taşınmazların davalılar adına yapılan tespitinin iptali ile taşınmazların orman vasfı ile Hazine adına kayıt ve tesciline karar verilmesini istemiştir.
 
@@ -61,6 +65,8 @@ Davacı ... İdaresi vekilinin temyiz itirazlarının kabulü ile direnme karar�
 
 ## Yargıtay HGK 2021/1253 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715949000)
+
 Davalı ...
 
 …
@@ -72,6 +78,8 @@ Davalı ...
 Davalı ... İdaresi vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerle 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi uyarınca uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2020/179 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602255400)
 
 Davacılar ... ve arkadaşları vekili 01.06.2010 tarihli dava dilekçesinde; Artvin ili Ardanuç ilçesi Anaçlı köyünde yapılan kadastro çalışmalarında müvekkillerine ait birbirine komşu, fiili kullanım sınırları belirgin, bir kısmı tarım arazisi, bir kısmı içerisinde dut, kiraz, erik, ayva, japon hurması, armut, elma, ceviz gibi çeşitli meyvelerin olduğu meyve bahçeleri olan arazilerinin tek parsel olarak 102 ada 1 parsel numarasıyla orman içerisinde tespit edildiğini ileri sürerek davaya konu taşınmazların fiili kullanım durumlarıyla sınırlarının ve yüzölçümlerinin hangi davacıya ait olduğu tespit edilerek ve 102 ada 1 numaralı orman parseli içerisinden çıkarılarak mevcut tapunun iptali ile her bir parseli kendi maliki olan müvekkili adına tesciline karar verilmesini talep etmiştir.
 
@@ -87,6 +95,8 @@ Davalılar Orman İdaresi vekili ve Hazine vekili temyiz itirazlarının kabulü
 
 ## Yargıtay HGK 2015/2729 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/329906100)
+
 Davacı, 113 ada 1 parsel sayılı taşınmazda bağ ve tarla olarak kullandığı bölümlerin atalarından intikalen uzun yıllardır zilyetliğinde bulunduğunu, arazi kadastrosu sırasında orman vasfı ile Hazine adına tescil edildiğini ileri sürerek, tapu iptali ve tescil isteğinde bulunmuştur.
 
 Davalılar, davanın reddini savunmuştur.
@@ -99,6 +109,8 @@ Mahkemece; 113 ada 1 parsel sayılı taşınmaz içerisindeki (A) ve (B) harfler
 Bu alanlarda orman kadastrosu yapılmış sayılır. Orman kadastrosu kesinleşmiş yerlerde bu sınırlara aynen uyulur.” şeklinde düzenlenmiştir.
 
 ## Yargıtay HGK 2010/527 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76977800)
 
 Mahkemece yapılan keşif ve alınan raporlara göre, sabit görülmeyen davanın reddine karar verilmiş, hüküm Hazine vekili tarafından temyiz edilmiştir.
 
@@ -114,6 +126,8 @@ parseller hakkında Asliye (1) Hukuk Mahkemesinin 1994/45-42-44 sayılı dosyala
 S O N U Ç: Davacı Hazine vekilinin temyiz itirazlarının kabulü ile, direnme kararının yukarıda açıklanan ve Özel Daire bozma kararında yer alan nedenlerden dolayı HUMK.nun 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 8. HD 2025/7543 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199412300)
 
 İlk Derece Mahkemesi kararının davacı / karşı davalı ... ve arkadaşları vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, istinaf başvurusunun esastan reddine karar verilmiştir.
 
@@ -133,6 +147,8 @@ Davalı / davacı ... İdaresi vekili Asliye Hukuk Mahkemesine sunmuş olduğu c
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2025/5885 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203835300)
 
 Davacı ... vekili dava dilekçesinde; dava konusu taşınmazın 1942 yılında yapılan orman tahdidi sonucunda kesinleşen orman sınırları içerisinde kaldığını, 1976 yılında ise 6831 sayılı Kanun'un 2/B maddesi kapsamında çalışma yapıldığını ve taşınmazın orman sınırı dışına çıkarıldığını, buna karşın tapu kaydında 2/B parseli olduğuna dair şerh bulunmadığından müvekkilinin taşınmazı satın alamadığını ileri sürerek, dava konusu taşınmazın tapu kaydına Orman Kanunu'nun 2/B maddesi uyarınca Hazine adına orman sınırı dışına çıkarılan yerlerden olduğu ve müvekkilinin 30.12.2011 tarihinden önceki zamandan beri taşınmazda zilyet/kullanıcı olduğunun şerh verilmesini talep etmiştir.
 
@@ -154,6 +170,8 @@ Davacı vekilinin yerinde görülmeyen temyiz itirazlarının reddi ile usul ve 
 
 ## Yargıtay 8. HD 2025/4205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173828300)
+
 İlk Derece Mahkemesince yapılan yargılama sonunda; davanın kabulüne, çekişmeli 28096 ada 8 parsel sayılı taşınmazın tapu kaydının beyanlar hanesine, ................ numarası ile Hazine adına orman sınırları dışına çıkarılmış olup, 2/B alanında kalmaktadır." şerhi ile "... kullanımındadır" şerhinin konulmasına karar verilmiş; hükme karşı, davalı Hazine vekili tarafından ve vekalet ücretine hasren davacı vekili tarafından istinaf başvurusunda bulunulması üzerine Bölge Adliye Mahkemesince; istinaf başvurularının kabulü ile İlk Derece Mahkemesi kararının kaldırılmasına, davanın kısmen kabulü ile çekişme konusu 28096 ada 8 parsel sayılı taşınmazın tapu kaydının beyanlar hanesine, "6831 sayılı Kanun'un 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarılan yerlerdendir." şerhinin yazılmasına, davacının 30.12.2011 tarihinin öncesinden bu yana zilyetliğinde bulunduğunun şerh verilmesi yönündeki talebinin reddine, davacının İlk Derece Mahkemesindeki yargılamada kendisini vekil ile temsil ettirmesi nedeniyle hüküm tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca hesaplanan 31.657.60 TL nispi vekalet ücretinin davalı Hazineden alınarak davacıya ödenmesine
 karar verilmiş; hükmün, davacı vekili ve davalı Hazine vekili tarafından temyiz edilmesi üzerine Dairemizin 17.03.2022 tarihli ve 2021/3553 Esas, 2022/2485 Karar sayılı ilamıyla; "... davacı ...'ın temyiz itirazlarının reddine karar verildikten sonra, davalı Hazine vekilinin temyiz itirazları bakımından, Bölge Adliye Mahkemesince yazılı şekilde karar verilmiş ise de bilirkişi raporları ve aynı bölgeye ait Dairemizin temyiz incelemesinden geçen diğer dosyalardaki tahdit evraklarından çekişmeli taşınmazın 3116 sayılı Kanun hükümlerine göre ilk kez 1942 yılında yapılıp kesinleşen orman sınırları içinde bulunduğu, Vakıflar İdaresinin ...
 
@@ -168,6 +186,8 @@ sayılmayan yerde bırakıldığı, söz konusu komisyon tutanağının 09.12.19
 Temyiz olunan Bölge Adliyesi Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 8. HD 2025/3323 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171662500)
 
 İlk Derece Mahkemesince bozma ilamına uyularak yeniden yapılan yargılama sonucunda davanın reddine karar verilmiştir.
 
@@ -187,6 +207,8 @@ Davacı ... İdaresi vekilinin temyiz itirazlarının kabulüyle hükmün BOZULM
 
 ## Yargıtay 8. HD 2025/2328 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141105700)
+
 İlk Derece Mahkemesince yapılan yargılama sonucunda; dava konusu taşınmazın en başından beri orman olmadığı iddiası ile tescil talebi ile açılan davada görevsiz mahkemece toplanan deliller nazara alındığında bilirkişi raporunda da belirtildiği üzere hava fotoğraflarında taşınmazın orman olarak göründüğü ve aksinin de somut delillerle ispatlanamadığı anlaşıldığından davanın reddine karar verilmiş, verilen karar davacı vekili tarafından istinaf edilmiştir.
 
 Bölge Adliye Mahkemesince;" 6831 sayılı Orman Kanununun 11. maddesi "Orman kadastro komisyonlarınca alınan kararlara ilişkin düzenlenen tutanak ve haritalar askı suretiyle otuz gün süre ile ilân edilir. Bu ilan ilgililere şahsen yapılan tebliğ hükmündedir. Tutanak ve haritalara karşı itirazı olanlar; askı tarihinden itibaren otuz gün içinde kadastro mahkemelerinde, kadastro mahkemesi olmayan yerlerde kadastro davalarına bakmakla görevli mahkemelerde dava açabilirler. İlan süresi geçtikten sonra, dava açılmayan kararlara ilişkin düzenlenen tutanak ve haritalar kesinleşir. Orman kadastro komisyonlarınca düzenlenen tutanak ve haritaların kesinleştiği tarihten itibaren on yıl geçtikten sonra, kadastrodan önceki hukuki sebeplere dayanarak Hazine hariç itiraz olunamaz ve dava açılamaz." hükmünü içermekte olup, bu maddeye göre orman olarak tesbiti yapılıp kesinleşen tutanaklara karşı 10 yıllık hak düşürücü süre içinde zilyetliğe dayalı olarak da dava açılabileceğinin kabul edildiği;
@@ -197,6 +219,8 @@ Bölge Adliye Mahkemesince;" 6831 sayılı Orman Kanununun 11. maddesi "Orman ka
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2024/1166 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040798700)
 
 İlk Derece mahkemesinin kararının temyiz edilmesi neticesinde Yargıtay (Kapatılan) 20. Hukuk Dairesince bozma kararı verilmiştir.
 

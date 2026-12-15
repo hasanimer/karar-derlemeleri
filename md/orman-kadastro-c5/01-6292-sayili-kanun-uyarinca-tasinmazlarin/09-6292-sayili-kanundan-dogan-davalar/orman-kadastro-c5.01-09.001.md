@@ -42,6 +42,8 @@ Satış işlemi sonrasında Kırklareli Çevre ve Şehircilik İl Müdürlüğü
 
 ## Danıştay 8. D. 2022/187 E., 2025/7425 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192573600)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen...tarih ve E:..., K:... sayılı kararda; tescil tarihi itibarıyla kayıt maliki olan davacı şirketin 6292 sayılı Kanun'un yürürlüğe girdiği tarih olan 26/04/2012 tarihinden itibaren iki yıl içerisinde davalı idareye taşınmazın devrine yönelik bir başvurusunun bulunmadığı, 22/04/2014 tarihinde -süresinde- yapılan devre yönelik talebin ise 14/06/2012 tarihinde taşınmazın 2.285,83 m2'lik kısmını devralan dava dışı ...
 
 …
@@ -54,6 +56,8 @@ Yukarıda aktarılan mevzuat hükümlerinin değerlendirilmesinden; 6292 sayıl�
 
 ## Danıştay 8. D. 2021/1413 E., 2025/4403 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169065800)
+
 Hazine ve Maliye Bakanlığının savunması;
 Dava konusu tebliğ ile tebliğin dayanağı olan 6292 sayılı Kanunun amacı, normal şartlarda özel mülkiyete konu olamayacak nitelikte olan orman arazilerinin kendi vasıflarına uygun şekilde değerlendirilmesi ve bu yapılırken özel mülkiyete konu edilen taşınmazların orman alanı olarak tescili esnasında geçmişte taşınmazlar üzerinde hak sahibi olan kişilerin mağduriyetlerinin önlenmesi olduğu, bu suretle her idari işlemin nihai amacı olan kamu yararı sağlanırken kamu menfaati ile şahıs menfaati arasında denge sağlandığı, menfaatler dengesinin hakkaniyetli şekilde sağlanabilmesi için gerek kanuni düzenlemede gerekse de bu düzenlemenin yansıması olan dava konusu Tebliğde; taşınmazların yerine istenilmesi halinde hak sahiplerine; hak sahibi oldukları taşınmazın rayiç değerine eşdeğer, öncelikle aynı il sınırları içerisinde bulunan 2/B alanlarındaki taşınmazların satışı yapıldığı, bu suretle şahıs hakları da korunmakta olup dava dilekçesinde iddia edildiği üzere hak gaspı yahut dayatmanın söz konusu olmadığı, dava konusu 345 sıra sayılı Milli Emlak Genel Tebliği 6292 sayılı Kanun hükümlerine dayanılarak Kanuna ve hukuka uygun olarak düzenlenmiş olup, davanın reddi gerektiği savunulmaktadır.
 
@@ -62,6 +66,8 @@ Dava konusu tebliğ ile tebliğin dayanağı olan 6292 sayılı Kanunun amacı, 
 Dava konusu Milli Emlak Genel Tebliği'nin 9. maddesinin 3. fıkrasının oybirliği ile İPTALİNE …
 
 ## Danıştay 8. D. 2022/1819 E., 2025/2031 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161032700)
 
 İlk Derece Mahkemesi kararının özeti:...İdare Mahkemesince verilen ... tarih ve E:..., K:...sayılı kararda; ... ili, ... ilçesi, ... mahallesi'nde bulunan ve tapunun ... ada, ... sayılı parselde kayıtlı taşınmazın, koruma alanında kalıp kalmadığının sorulması üzerine ... tarafından gönderilen cevabi yazı ve ekinde yer alan listenin incelenmesinden, dava konusu parselin, "... Barajı Mutlak Koruma Alanı" (300 metrelik bant) dışında ve "...
 
@@ -74,6 +80,8 @@ Dava konusu Milli Emlak Genel Tebliği'nin 9. maddesinin 3. fıkrasının oybirl
 2\. ... Bölge İdare Mahkemesi.... İdari Dava Dairesinin... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2021/581 E., 2024/5170 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114695100)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -88,6 +96,8 @@ Yapılmasına Dair Tebliğin (Sıra No:359) 1. maddesi ile, 04.07.2012 gün ve 2
 
 ## Danıştay 13. D. 2024/1355 E., 2024/4828 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135298200)
+
 Davacı tarafından, uyuşmazlığa konu taşınmaza ilişkin son teklif verme tarihi 09/05/2024 olan ihalenin hukuka aykırı olduğu ve iptali gerektiği iddiasıyla bakılan dava açılmıştır.
 
 …
@@ -97,6 +107,8 @@ Kadastro Mahkemesinin ... günlü, E:... , K:... sayılı kararıyla reddedildi�
 Asliye Hukuk Mahkemesinin... günlü, E:... , K:... sayılı kararına karşı yargılanmanın yenilenmesi talebinde bulunulmuş ise de, bu davanın halen derdest olduğu anlaşıldığından, bu iddiaya itibar edilmemiştir.
 
 ## Danıştay 8. D. 2020/6414 E., 2023/6282 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048019800)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -110,6 +122,8 @@ Asliye Hukuk Mahkemesi'nin ... tarih ve E:.., K:... sayılı kararı ile "1953 y
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... gün ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2021/292 E., 2023/3846 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992481600)
 
 İlk Derece Mahkemesi kararının özeti : ... İdare Mahkemesince verilen … tarih ve E:…, K:.. sayılı kararda; bir başka davacı tarafından dava konusu taşınmazın 6292 sayılı Kanunun 6. maddesi çerçevesinde doğrudan kendisine satılması istemiyle yapılan başvurunun reddine ilişkin işlem ile söz konusu taşınmazın 6292 sayılı Kanunun 7. maddesi kapsamında eski kayıt maliki (orman sınırları içine alınıp Hazine adına tescili yapılmadan önceki maliki) olan … Konut Yapı Kooperatifine iadesine ilişkin Bakanlık Olurunun iptali istemiyle açılan davada, anılan işlemlerin iptali yolundaki ...
 
@@ -129,6 +143,8 @@ Yukarıda özetlenen gerekçeyle davanın ehliyet yönünden reddine ilişkin Ma
 
 ## Danıştay 8. D. 2020/7514 E., 2022/2838 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807788900)
+
 İlk Derece Mahkemesi kararının özeti: …İdare Mahkemesinin …tarih ve E:…, K:…sayılı kararında; dava konusu olayda; davalı idare tarafından söz konusu taşınmazın 6292 sayılı Kanunun aradığı nitelikteki taşınmazlardan olup olmadığına dair, defterdarlık uzmanından inceleme talep edildiği, yapılan incelemede neticesinde, tanzim edilen ve …tarih ve …sayılı yazı eki ile idareye bildirilen raporda, "Hükmen orman vasfı ile Hazine adına tescil edildiğinden, 2/B nedeni ile iptal edilmiş bir tapu olmadığından iadesi uygun değildir" görüşüne yer verildiği, davalı idarece, taşınmazın orman vasfında olması nedeniyle 6292 sayılı Kanun kapsamı dışında olduğu gerekçesiyle talebin reddedildiğinin anlaşıldığı, bu durumda; davacıların murisi …adına kayıtlı iken …Asliye Hukuk Mahkemesi'nin kararıyla Maliye adına tescil edilen taşınmazın 6292 sayılı Kanunun 7. maddesi kapsamında kaldığı anlaşıldığından davacılara bedelsiz iadesi gerekirken, bedelsiz iadesi talebinin reddine ilişkin dava konusu işlemde hukuka uyarlık bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
 
 …
@@ -141,6 +157,8 @@ Anılan Bölge İdare Mahkemesi kararının temyiz edilmesi üzerine Dairemizin 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/2326 E., 2022/537 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/803033100)
+
 Uyuşmazlıkta, dava konusu taşınmazın dava dışı ... adına yapılan kullanıcı tespitine karşı açılan itiraz davasında, ilk olarak ... Kadastro Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla kadastro tespitinin iptali ile taşınmazın eylemli biçimde orman olduğu anlaşıldığından orman vasfı ile Hazine adına tapuya tesciline ve beyanlar hanesindeki şerhlerin silinmesine karar verildiği; bu kararın ... Hukuk Dairesinin ... tarih ve E:..., K:... sayılı kararıyla davanın mülkiyete ilişkin olmayıp 2/B şerhine yönelik olduğunun gözden kaçırıldığı, dava konusu taşınmazın mülkiyet durumunun kesinleşmiş olduğu gözardı edilerek taşınmazın orman vasfıyla Hazine adına tesciline karar verilmesinin isabetsiz olduğu, davada 6292 sayılı Kanun'un 9. maddesinin 2. fıkrasına göre durma kararı verilerek, taşınmazın tespit gibi Hazine adına tapuya tescili için kadastro tutanağının tapu müdürlüğüne gönderilmesine karar verilmesi gerektiği gerekçesiyle bozulduğu; ...
 Kadastro Mahkemesinin ... tarih ve E:... , K:... sayılı kararıyla bozma kararına uyularak 6292 sayılı Kanun'un 9. maddesi uyarınca Hazinenin davasının durdurulmasına, buna ilişkin tapu kaydına şerh yazılmasına karar verildiği ve bu kararın 05/01/2015 tarihinde kesinleştiği, …
 
@@ -149,6 +167,8 @@ Kadastro Mahkemesinin ... tarih ve E:... , K:... sayılı kararıyla bozma karar
 Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin Danıştay Sekizinci Dairesinin temyize konu 18/02/2021 tarih ve E:2017/7481 …
 
 ## Danıştay 8. D. 2017/3179 E., 2022/510 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773525600)
 
 Dosyanın incelenmesinden, dava konusu taşınmazla ilgili olarak, orman tahdit komisyonunca yapılan tahdidat ile orman tahdit sınırları içerisindeki P.VIII parsel olduğu halde arazi tapulama çalışmaları ile orman kadastrosu ile belirlenen sınırlar içinde yeniden... parselin oluşturulduğu ve … tarih ve … sıra numaralı … evlatları … ve … adına kayıtlı tapu kaydı ile ... parsele revizyon işlemi yapılarak 20/07/1981 tarihinde kesinleşen tapulama çalışmaları sonucunda ... sayılı parselin davacı … adına tescilinin yapıldığı, devam eden süreçte Orman Genel Müdürlüğü tarafından … sayılı parselin orman tahdit sınırları içinde kaldığı, söz konusu parselin tescil işlemlerinini 6831 sayılı Orman Kanunu'nun ilgili maddeleri ile 3402 sayılı Kanun ve ilgili yönetmelik hükümleri dikkate alınmadan orman ve 2/B kadastrosu kesinleşen sınırlar içinde genel tapulama ile yeni parsel oluşturulmaması gerektiği halde davacı adına tapu oluşturulduğu ve oluşturulan bu tapunun tapu ve kadastro mevzuatına uygun olmadığı gerekçesiyle tapu iptali davası açıldığı, …
 Sulh Hukuk Mahkemesi'nin … tarih ve E:…, K:… sayılı kararı ile, evvelce orman içinde kalmasına rağmen daha sonra yasa değişikliği nedeniyle orman dışına çıkarılan P.VIII no.lu parsel içinde kalan alanlardan olduğu gerekçeleri ile … parsel numarası ile … adına kayıtlı taşınmazın tapu kayıtlarının iptali ile Maliye Hazinesi adına tapuya tesciline karar verildiği ve taşınmazın Maliye Hazinesi adına tescilinin yapıldığı, 6292 sayılı Kanun'un yürürlüğe girmesi üzerine davacı tarafından söz konusu taşınmazın iadesinin talep edildiği, taşınmazın iadesinin uygun görülmediğine dair tesis edilen … tarih ve … sayılı işlemin iptali istemiyle bakılmakta olan davanın açıldığı anlaşılmaktadır.
@@ -159,6 +179,8 @@ Açıklanan nedenlerle; … İdare Mahkemesinin temyize konu kararının bozulma
 
 ## Danıştay 6. D. 2019/18517 E., 2021/11289 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717462300)
+
 Bakılan davada, davacının, dava konusu imar planlarında taşınmazın kısmen park alanı olarak ayrılan kısmının 6292 sayılı Kanun uyarınca hak sahiplerine doğrudan satılması söz konusu olduğundan anılan bu kısmın da konut alanı olarak ayrılması gerektiği nedeniyle itiraz ettiği, itirazının reddi üzerine aynı nedenlerle bu davayı açtığı görülmektedir.
 
 …
@@ -166,6 +188,8 @@ Bakılan davada, davacının, dava konusu imar planlarında taşınmazın kısme
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu … İdare Mahkemesince verilen … tarihli …
 
 ## Danıştay 8. D. 2019/3289 E., 2021/3411 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676110200)
 
 İlk Derece Mahkemesi kararının özeti: ....
 
@@ -179,6 +203,8 @@ Uyuşmazlık konusu taşınmazın zilyetlik veya imar ihyayla da iktisap edileme
 
 ## Danıştay 8. D. 2018/3039 E., 2021/3408 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676093900)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -191,6 +217,8 @@ Uyuşmazlık konusu taşınmazın geldisi olan taşınmazın zilyetlikle ve zama
 
 ## Danıştay 8. D. 2019/4674 E., 2021/720 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665757700)
+
 Öte yandan; taşınmazların kadastro tespiti üzerine, idari bir tasarruf sonucunda Hazine adına tescil edilmesi halinde de 6292 sayılı Kanunun 7. maddesinde aranılan şekilde, Hazine adına orman sınırı dışına çıkarıldığı gerekçesiyle açılan davalar sonucunda tapusunun iptal edilip 2/A veya 2/B niteliğinde Hazine adına tescil edilen bir taşınmazın bulunmadığı kabul edildiğinden, bu kapsamdaki taşınmazların da iade edilmesi mümkün olamamaktadır.
 
 …
@@ -198,6 +226,8 @@ Uyuşmazlık konusu taşınmazın geldisi olan taşınmazın zilyetlikle ve zama
 Açıklanan nedenlerle; ... İdare Mahkemesinin temyize konu kararının bozulmasına …
 
 ## Danıştay 8. D. 2018/2164 E., 2020/5380 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638761400)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararında; 6292 sayılı Kanun kapsamında davacılar tarafından yapılan başvurunun Hazine adına tescilli bir taşınmazın iadesi talebiyle yapılmadığı, talebin yalnızca tapu sicilinin beyanlar hanesinde bulunan şerhin terkini istemiyle yapıldığının açık olduğu; bu minvalde, öncelikli olarak talebin iade başvurusu niteliğinde değerlendirilmek yerine, şerhin terkini açısından Kanunda belirtilen şartları sağlayıp sağlamadığının değerlendirilmesi gerektiği, ayrıca her ne kadar idarece "iade başvuru dilekçesi" bulunmadığı gerekçesiyle söz konusu talep reddedilmiş ise de, dava dilekçesinin ekinde de yer aldığı üzere … tarih ve … dilekçe kabul sayılı, şerhin terkini istemli başvurunun mevcut olduğu ve bu başvuru üzerine, taşınmazın ve başvuranların 6292 sayılı Kanunun aradığı nitelikleri haiz olup olmadığının değerlendirilerek bir karara varılması gerektiğinden, bu yönde bir inceleme yapmaksızın reddedilmesine dair davalı idare işleminde hukuka uygunluk görülmediği gerekçesiyle işlemin iptaline karar verilmiştir.
 
@@ -210,6 +240,8 @@ KARŞI TARAFIN SAVUNMASI : Davacılar tarafından, dava konusu taşınmazın hal
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının yukarıda belirtilen AÇIKLAMA İLE ONANMASINA …
 
 ## Danıştay 8. D. 2016/13765 E., 2020/4581 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630711300)
 
 Bu durumda, yukarıda ayrıntısı yer alan ilkelerden hareketle, dava konusu …, …, …, …, …, …, …, …, … ve … parsel sayılı taşınmazların tapu kaydının, Hazine adına orman sınırı dışına çıkarıldığı gerekçesiyle Hazine tarafından açılan davalar sonucunda iptal edilerek, taşınmazların 2/A veya 2/B niteliğinde Hazine adına tescil edilmediği, aksine taşınmazların öncesinin orman olduğu gerekçesiyle tapularının iptal edildiği ve orman vasfıyla Hazine adına tescil edildiği, bu nedenle taşınmazların (daha sonradan Hazine adına orman sınırları dışına çıkarılmış olsa dahi) 6292 sayılı Kanunun 7. maddesinde iade edilecek taşınmazlar arasında sayılmadığı; … parsel sayılı taşınmazın ise, Mahkeme kararı sonucunda hükmen Hazine adına tescil edildiği ve 6292 sayılı Kanunun 7. maddesinde aranılan şekilde, açılan davalar sonucunda tapusunun iptaline karar verilmediği anlaşıldığından, dava konusu işlemde hukuka aykırılık, aksi yönde verilen Mahkeme kararında ise hukuki isabet bulunmamaktadır.
 

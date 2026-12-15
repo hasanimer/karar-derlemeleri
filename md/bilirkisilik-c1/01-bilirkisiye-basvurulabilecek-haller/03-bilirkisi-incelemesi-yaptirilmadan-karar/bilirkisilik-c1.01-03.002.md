@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2025/13306 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185441800)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalı ile işyerinde bulunan birçok unsurla birlikte ... marka "... 4 .../70" model makinenin kırılmasını temin edecek şekilde sigorta yapıldığını, makinede 28.12.2021 tarihinde valf ve cetvel arızaya ilişkin yapılan derinlemesine incelemede ELM adlı parçanın hasarlı olduğu ve sökülünce "stroke support machining" adlı parçanın hasarlı olduğunu, durumun davalıya ihbar edildiğini, ekspertiz raporundaki tespitlerin hatalı olduğunu ürünün hatalı üretildiğini beyanla 45.067,14 Avro (... Euro efektif satış kuru 21.5459 TL dikkate alınarak hesaplanmak üzere 971.012,10 TL olarak talep edilmiş olup, talebi avro birimi ve tutarı ile sürdürerek) zararın ihbar tarihinden itibaren ticari faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
 …
@@ -39,6 +41,8 @@ Hakem heyetince bilirkişi incelemesi yaptırılmadan başvurunun reddine karar 
 Davacı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/5855 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204894600)
 
 Davacı vekili; davacı şirketin gıda ve tekstil kimyasallarının ihraç ve dağıtım işi ile iştigal ettiğini, şirkete ait mamul ve hammaddelerin davalılardan... Ltd. Şti'ne ait depoda istiflendiğini, ancak 06.05.2008 tarihinde depoda çıkan yangın nedeniyle mamul ve hammaddelerin bir bölümünün zarar gördüğünü, Küçükçekmece 2.
 
@@ -60,6 +64,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Kanunun Geçici 3. maddesi sıfa
 
 ## Yargıtay 8. HD 2025/1741 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140950000)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -72,6 +78,8 @@ Ayrıca Mahkemece dava konusu taşınmazların bir kısmının 3 üncü derece a
 Davalılar Hazine, Orman İdaresi, davalı ... Belediye Başkanlığı ve davacı ...' un temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 4. HD 2022/13555 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883389200)
 
 Mahkemece, davanın kabulüne; dair hüküm, davalı .... San. ve Tic.
 
@@ -87,6 +95,8 @@ devri niteliğiyle alacaklı lehine karinenin oluştuğu, aksinin de davalı tar
 Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre davalı ... vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve 8.400 …
 
 ## Yargıtay 4. HD 2022/8660 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790490800)
 
 Davacı vekili, 15/03/2017 tarihinde plakası tespit edilemeyen aracın müvekkiline çarpması sonucunda yaralandığını belirterek, belirsiz alacak davası olarak fazlaya ilişkin hakları saklı kalmak kaydıyla 5.100,00 TL iş göremezlik tazminatının temerrüt tarihinden itibaren işleyecek faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, talebini 67.028,00 TL’ye yükseltmiştir.
 
@@ -104,6 +114,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair 
 
 ## Yargıtay 11. HD 2022/6609 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838678600)
+
 İstinaf Mahkemesince iddia, savunma ve tüm dosya kapsamına göre, dava dilekçesi içeriğine göre, davacı tarafın ticari işletmesinin yönetimiyle ilgili olarak davalı ...'ı ticari temsilci olarak belirlediği, market işletmesinin tamamen davalıya bırakıldığı davacının eskiden olduğu gibi pazarlama faaliyetlerine motorlu araçla devam ettiği, hangi çeklerin veya bankadan tahsil edilen hangi paranın işletme amaçları doğrultusunda kullanılmadığının davacı tarafından kanıtlanması gerektiği, çünkü işlemi yapanın davacının ticari temsilcisi olduğu, belirtilen şekilde ispatın sağlanabilmesi için davacının ticari defter ve belgelerinin incelenmesi zorunlu olduğu gibi davalı bankanın benzer şekilde işlemlere icazet verildiği ve dava dilekçesinde ileri sürülen işlemlerden sonra bizzat davacı tarafından hesaptan para çekilmek ve yatırılmak suretiyle işlemden haberdar olunduğu savunması içinde bilirkişi incelemesi zorunlu olup, incelemenin ticari defterler üzerinde yapılması gerektiği, yapılan işlemlerin işletmenin amacı dışında yapıldığı davacı kayıtları ile belirlenmesi halinde ise bu işlemlerin hangi işlemler olduğu ve zamana yaygın şekilde yapılan işlemler konusunda davacı ve davalı bankanın
 bir kusurunun bulunup bulunmadığının değerlendirilmesi gerekeceği ancak zararın belirlenmediği bir aşamada, mahkemece kusur yönünden bir değerlendirme yapılması mümkün olmadığı ve davalı gerçek kişinin ticari temsilci eliyle yaptığı işlemlerin işletme amacı doğrultusunda yapılıp yapılmadığının da davacı kayıtlarında yapılacak incelemelerle belirleneceğinden her iki davalının ispat edilmeyen zarardan sorumlu tutulmamalarına ilişkin mahkeme gerekçesinde bir isabetsizlik bulunmadığı gerekçesiyle HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
 
@@ -115,6 +127,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 15. HD 2019/2851 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514925700)
+
 Somut olayımıza gelince; dava tarihi 03.04.2006 tarihi olup, 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun yürürlükte olduğu dönemde açılmıştır. Anılan yasada HMK’nın 120. maddesinde düzenlenen gider avansına benzer bir hüküm bulunmadığı ve hükmüne uyulan Yargıtay 23. Hukuk Dairesi’nin 31.03.2016 tarih, 2015/856 Esas ve 2016/2020 Karar sayılı bozma ilâmı gereğince mahallinde keşif ve bilirkişi incelemesi yaptırılması zorunlu olduğundan davacının karşılaması gereken gider HMK’nın 120. maddesindeki gider avansı değil, 324. maddesinde düzenlenen delil avansı niteliğindedir. Aynı maddenin 2. bendine göre de delil avansının verilen sürede yatırılmaması halinde talep edilen delilin toplanmasından vazgeçmiş sayılıp, sonucuna göre karar verilmesi gerekir. Delil avansı dava şartı olmadığından davanın HMK’nın 114/1-g ve 115/2. maddeleri gereğince davanın usulden reddi mümkün değildir.
 
 …
@@ -122,6 +136,8 @@ Somut olayımıza gelince; dava tarihi 03.04.2006 tarihi olup, 1086 sayılı Huk
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2019/1879 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/493076700)
 
 Davalı, cevap dilekçesinde özetle; delil tespiti dosyasında aldırılan bilirkişi raporunu kabul etmediklerini, kiraya verenin bildirim yükümlülüğünü yerine getirmediğini, eve çeşitli masraflar yaptığını, 14/09/2014 tarihinde kiralananın tahliye edilmiş olduğunu, davacının gelip gördüğünü ve 3 adet yatak odasının boyatılmasını istediğini, boyacı çağırarak evi 600-TL'ye komple boyattığını, davacının sözleşmede iddia ettiği aylık yüzde 10 gecikme zammı talep etmesinin mümkün olmadığı, apartmanda doğalgaz kullandığı dönem boyunca aylık ödeme yaptığını, 9 yıl davacının uhdesinde tuttuğu depozito taleplerine ilişkin faiz istediklerini, belirterek davanın reddini talep etmiştir.
 
@@ -132,6 +148,8 @@ Somut olayda, taraflar arasında imzalanan sözleşme incelendiğinde hususi şa
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2018/13000 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/464289900)
 
 Davacı, davalı ile aralarında ......plaka sayılı aracın kullanımına ilişkin 01.01.2012 başlangıç tarihli ...... sözleşmesi bulunduğunu, davalının 01.01.2012- 11.02.2012 tarihleri arasında aracı kullandığı halde 7.000.-TL olarak kararlaştırılan ...... bedelini ödemediğini, aracın bakımını yaptırmadığını, yağsız çalıştırılması sebebiyle aracın arızalanıp hasar gördüğünü, buna ilişkin ...... 4.
 
@@ -151,6 +169,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının sair temyiz 
 
 ## Yargıtay 8. HD 2017/3873 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/325405600)
+
 Mahkemece şikayetin reddine karar verilmiş, hüküm, borçlu vekili tarafından temyiz edilmiştir.
 
 …
@@ -162,6 +182,8 @@ Takip dayanağı ilamda, "Küçük ile baba arasında her ayın ilk Cumartesi 09
 SONUÇ: Yukarıda (2) nolu bentte açıklanan nedenlerle borçlu vekilinin temyiz itirazları kısmen yerinde görüldüğünden kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 15. HD 2017/2421 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/351341100)
 
 Davacı taraflar arasında proje yapılması ve ilgili işlerin takibi için sözleşme yapıldığını, davalının edimlerini yerine getirmemesi nedeniyle sözleşmenin feshedildiğini, ödenen 18.000,00 TL'den yapılan mimari hizmet karşılığı 6.000,00 TL düşülerek kalan 12.000,00 TL'nin iadesinin istendiğini, ancak iade edilmediğini belirterek haksız yere ödenen 12.000,00 TL'nin ve ozalit çekim masrafı olan 205,00 TL'nin ticari temerrüt faiziyle tahsilini istemiş, davalı aralarındaki sözleşme gereğince kurul kararı öncesi saha çalışması için 8.000,00 TL kurul kararı sonrası işlemler için 10.000,00 TL aldığını ve her ikisinin ayrı sözleşme olduğunu, sözleşme gereklerini yerine getirdiğini, sözleşmenin haksız olarak feshedildiğini belirterek davanın reddini savunmuş, mahkemece davalının edimini yerine getirmediği, çizdiği projenin kurulca kabul edilmediği ve sözleşmenin haklı nedenle feshedildiği belirtilerek davanın kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
 
@@ -175,6 +197,8 @@ SONUÇ: Yukarıda 1. bentte yazılı nedenlerle davalı vekilinin diğer temyiz 
 
 ## Yargıtay 12. HD 2016/13593 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/221676100)
+
 İİK'nun 150/ı maddesine göre; krediyi kullandıran taraf, borcun ödenmesine ilişkin ihtarın noter marifetiyle, borçluya (krediyi kullanan tarafa), kredi sözleşmesinde yazılı ya da ipotek akit tablosunda belirtilen adrese gönderilmek suretiyle tebliğ edildiğini veya 68/b maddesi gereğince tebliğ edilmiş sayıldığını gösteren noterden tasdikli bir sureti icra müdürüne ibraz ettiği takdirde, borçluya icra emri gönderilir. Bunun için ipotek akit tablosunun kayıtsız ve şartsız bir para borcu ikrarını ihtiva etmesi şart değildir. Aynı maddeye göre, krediyi kullanan borçlunun, noter aracılığı ile 8 gün içinde hesap özetine itiraz ettiği ispat edildiği takdirde, krediyi kullandıran taraf, İİK'nun 68/b maddesi çerçevesinde alacağını diğer belgelerle ispat edebilir. Bu durumda mahkemece bilirkişi incelemesi yaptırılarak sonuca gidilmesi zorunludur.
 
 …
@@ -182,6 +206,8 @@ SONUÇ: Yukarıda 1. bentte yazılı nedenlerle davalı vekilinin diğer temyiz 
 SONUÇ : Borçluların temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 6. HD 2015/10850 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/149438100)
 
 Davacı vekili dava dilekçesinde, 01.01.2007 tarihli sözleşme ile kiralanan taşınmazın 30.06.2009 tarihinde teslim edildiğini, taşınmaza demirbaş niteliğinde harcama yapılarak dairelerin değer kazanmalarının sağlandığını, kiralanan hasarsız bir şekilde davalıya teslim edilmiş olmasına rağmen depozito olarak ödenen 1.500 USD'nin iade edilmediğini belirterek depozito bedeli dahil 15.529 TL'nin tahsili talep edilmiştir.
 
@@ -196,6 +222,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenle karşı davaya ilişkin hük
 
 ## Yargıtay 12. HD 2014/31290 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86946400)
+
 Borçlunun icra mahkemesine başvurusu İİK'nun 169. maddesi kapsamında borca itiraz olup borca itirazın incelenmesi usulü aynı kanunun 169/a maddesinde gösterilmiş olup, mahkemece, borçlunun sunduğu ödeme belgelerinin değerlendirilerek bir karar verilmesi gerekir. Çözümü özel veya teknik bir bilgi gerektirmediğinden bilirkişi incelemesi yapılmasını zorunlu kılacak bir durum yoktur.
 
 …
@@ -204,12 +232,16 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 18. HD 2014/12822 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106861600)
+
 Bozma ilamında; dava konusu taşınmazdaki ekili ürün bedelinin verilmesi için Kamulaştırma Yasası'nın 20.maddesi gereğince davalının bir istemi olmadığı halde bu bedele de hükmedilmesi ve kamulaştırmadan arta kalan 2575,62 m² lik bölümünün niteliği, yüzölçümü, konumu, kullanım amacı ve geometrik durumu dikkate alındığında kamulaştırma nedeniyle herhangi bir değer kaybı olmayacağının kabulü gerekirken, modern tarım yapılması olanaklarının azaldığı belirtilerek %30 değer kaybı veren bilirkişi raporuna göre karar verilmesi sebebi ile mahkeme kararı bozulmuştur. Bozmaya konu mahkeme kararında 06.03.2012 tarihli bilirkişi kurulu raporu ile 02.05.2012 tarihli bilirkişi kurulu raporlarında hesap edilen bedellerin ortalaması mahkemece kamulaştırma bedeli olarak kabul edilmiştir.
 Bozma ilamında 06.03.2012 tarihli bilirkişi kurulu raporuna yönelik herhangi bir bozma yapılmamış olduğuna göre, mahkemece ikinci bilirkişi kurulu raporunda hesap edilen ürün bedeli ile kamulaştırmadan arta kalan 2575,62 m² lik alan için hesap edilen %30 değer kaybına karşılık gelen miktarların düşülmesi ile her iki rapordaki bedelin ortalamasına hükmedilmesi gerekirken, sadece 02.05.2012 tarihli raporu sunan bilirkişi kurulundan ek rapor alınarak bozma konusu yapılmayan 1. bilirkişi raporu dikkate alınmaksızın- alınan bu ek rapora göre hüküm kurulması doğru görülmemiştir.
 
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 17. HD 2014/11621 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106602500)
 
 Davalı vekilleri, davanın reddi gerektiğini savunmuştur.
 
@@ -223,17 +255,23 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı İstanbul Büy
 
 ## Yargıtay 18. HD 2014/10314 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106887900)
+
 Dairemizin geri çevirme kararı sonrası ağaçlar için il tarım müdürlüğünce 2012 yılında belirlenen rayiç değerler değil müdürlüğün iki ziraat mühendisine hazırlattırdığı raporu gönderilmiştir. Gönderilen bu raporla hükme esas alınan bilirkişi kurulunda ağaçlara belirlenen değerler arasında fahiş fark bulunmaktadır. Dava konusu taşınmaz üzerindeki ağaçlara il tarım müdürlüğünün 2012 yılı için belirlediği rayiç değerler getirtilerek bilirkişi raporu denetlenmeden gerekirse ek rapor alınmadan hüküm kurulması doğru görülmemiştir.
 
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 8. HD 2014/7741 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/331146500)
+
 Çevresel gürültüye maruz kalınması sonucu kişilerin huzur ve sükûnunun, beden ve ruh sağlığının bozulmaması için gerekli tedbirlerin alınmasını sağlamak için düzenlenen 09.08.1983 tarihli ve 2872 sayılı Çevre Kanunu ile 01.05.2003 tarihli 4856 sayılı Çevre ve Orman Bakanlığı Teşkilat ve Görevleri Hakkındaki Kanun gereği hazırlanan Çevresel Gürültünün Değerlendirilmesi Ve önetimi Yönetmeliği'nde düzenlenen komşuluk hukukunun öngördüğü sınırları aşan kullanım halinin saptanması halinde zararlı davranışın giderim şeklinin ve taraf yükümlülüklerinin açıkça kurulacak hükümde gösterilmesi zorunludur. Davalı karşı davacının iddia ettiği zarar unsurunun varlığını belirleme ve bunun giderim şeklini saptama özel ve teknik bilgiyi gerektirdiğinden, sulama motorunun çıkarttığı gürültünün son teknoloji motor kullanılarak veya susturucu takılarak asgari düzeye indirilmesi gibi veya tamamen giderilmesi amacıyla ne gibi bir önlem alınması gerektiği hususunda bilirkişi incelemesi yaptırılmadan eksik inceleme ile yazılı şekilde karar verilmesi doğru görülmediğinden hükmün bozulması gerekmiştir.
 
 Yukarıda 1 nolu bentte açıklanan nedenlerle davalı karşı davacı ... vekilinin temyiz itirazlarının reddi ile hükmün ONANMASINA …
 
 ## Yargıtay 15. HD 2014/6591 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/298264800)
 
 Dava, eser sözleşmesinden kaynaklanmış olup temlik alacaklısı tarafından iş sahibi aleyhine yapılan ilâmsız icra takibine itirazın iptâli ve takibin devamı istemine ilişkindir.
 
@@ -250,6 +288,8 @@ Diğer yandan İİK'nın 67. maddesine göre takibe itiraz eden borçlunun icra 
 Bütün bu nedenlerle davalının takibe itirazında haksızlığından söz edilemez. İSKİ ... Dairesi Başkanı ve Muhasebe Müdürü tarafından imzalanarak davacıya gönderilen 24.09.2009 tarihli yazıda, temlik alacaklısı davacının 18.09.2009 itibariyle 760.132,28 TL alacaklı olduğunun bildirilmiş olması da alacağı likid kılmaz. Çünkü 2560 Sayılı ... Su ve Kanalizasyon İdaresi Genel Müdürlüğü Kuruluş ve Görevleri Hakkındaki Kanun'un 9/j maddesine göre yönetim kurulu ancak dava değeri 100.000,00 TL'nin altında olan davaları sulhen ortadan kaldırma yetkisine sahipken, daire başkanı ve muhasebe müdürü ünvanlı kişilerce yazılan bir yazının 760.132,28 TL tutarında …
 
 ## Yargıtay 15. HD 2014/782 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105721000)
 
 Dava, eser sözleşmesinin ayıplı ifası sebebiyle ödenen iş bedeli ile delil tespit ve noter masraflarının iade ve tahsili istemine ilişkindir.
 

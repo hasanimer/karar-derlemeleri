@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2021/1224 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720109700)
+
 Davacı vekili dava dilekçesinde; davalı banka ile dava dışı ... arasında 100.000TL limitli genel kredi sözleşmesi imzalandığını, davacının bu sözleşmede kefil olarak yer aldığını ve taşınmazına ipotek tesis edildiğini, dava dışı ...'in sözleşme gereğince 50.000TL kredi kullandığını ve borcunu 10.03.2011 tarihinde ödeyip tamamlayarak kredi ilişkisini sonlandırdığını, bunun üzerine davacının bankaya kefillikten vazgeçtiğine ilişkin ihtarname gönderdiğini, bu tarihten sonra davalı bankanın dava dışı ... Hafriyat İnş.
 
 …
@@ -36,6 +38,8 @@ Dolayısıyla kefaletten döndüğünü ve kefalet borcunun kalmadığını iler
 Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/1145 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713218600)
 
 Davacı vekili; davalı ...’ın kiracı, davalı ... ise müteselsil kefil olduğunu, davalıların takip talepnamesinde belirtilen kira paralarını ödemediğini, bu nedenle davalılar hakkında Ankara 1. İcra Müdürlüğünün 2011/1678 sayılı dosyası ile icra takibi yaptıklarını, davalıların takibe itiraz ettiğini ve takibin durduğunu belirterek itirazın kaldırılması, %40 icra tazminatı ve kiralananın tahliyesine karar verilmesini istemiştir.
 
@@ -61,6 +65,8 @@ Bu açıklamalar ışığında somut olaya dönüldüğünde; kira sözleşmesin
 
 ## Yargıtay HGK 2020/493 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615719100)
+
 Davacı vekili 19.01.2009 harç tarihli asıl dava dilekçesinde ve 10.07.2009 harç tarihli birleşen dava dilekçesinde; alacaklı Toprakbank A.Ş. ile dava dışı kredi borçlusu Bileks Tekstil San ve Ticaret Ltd. Şti. arasında, asıl ve birleşen dosya davalılarının müşterek borçlu ve müteselsil kefil oldukları genel kredi sözleşmeleri akdedildiğini, kredi devre sonu faizlerinin ödenmemesi nedeniyle kredi hesabının 03.10.1997 tarihi itibariyle kat edilerek, kat tarihi itibariyle bakiye 64.565,99TL alacağın ödenmesi gerektiği hususunda kredi borçlusuna ve müşterek borçlu müteselsil kefil sıfatıyla sorumlu bulunanlara Üsküdar 4.
 
 …
@@ -85,6 +91,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay 11. HD 2023/817 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932073800)
+
 Davacı vekili dava dilekçesinde; müvekkili ile dava dışı Acarağa Day...Ltd. Şti. arasında 26.11.2010 tarihli "BOSCH" münhasır Bayilik Sözleşmesi imzalandığını, dava dışı bayinin o dönem hissedarları olan davalıların 27.05.2011 tarihli kefaletnameyi imzaladıklarını, davalıların anılan kefaletnameden dolayı 100.000,00 TL' ye kadar müteselsil kefil olduklarını, bu kefaletname ile çek ve senetlerden veya diğer bir alacağın herhangi birinin ödenmemesi halinde vadesi gelmemiş diğer borçların da muaccel olacağının kabul edildiğini, dava dışı bayinin müvekkili şirketin alacaklı olduğu bonoları vadesinde ödememesi üzerine İstanbul 10. İcra Dairesinin 2017/3892 E. sayılı dosyası ile ipoteğin paraya çevrilmesi yoluyla icra takibi ile İstanbul 14.
 
 …
@@ -103,6 +111,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2020/128 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/574523400)
+
 Davacı; ödenmeyen kira bedelleri nedeniyle kefil olan davalılar aleyhine yapılan icra takibine itirazın iptali ile icra inkar tazminatına hükmedilmesini istemiştir.
 
 Davalılar; davacıya verilen senette teminat senedi yazıldığını, ödenmeyen kira borcu bulunmadığını, davacı ile kiracı şirketin mutabakatı ile sözleşmenin feshedildiğini ve kefaletin geçerli olmadığını belirterek davanın reddini dilemiştir.
@@ -116,6 +126,8 @@ Antalya Bölge Adliye Mahkemesi 6. Hukuk Dairesi 2017/698 E 2017/993 K sayılı 
 SONUÇ: Yukarıda açıklanan nedenlerle, Dairemizin 16.10.2019 günlü ve 2018/3316 E.- 2019/8027 K. Sayılı ilamının temyiz harcına ilişkin hükümdeki “3.379,60 TL bakiye temyiz harcının ise temyiz eden davalıya yükletilmesine,” ifadesinin ilamdan çıkarılarak yerine “8,50 TL bakiye temyiz harcının temyiz eden davalıya yükletilmesine,” ifadesinin ilama yazılması suretiyle MADDİ HATANIN DÜZELTİLMESİNE …
 
 ## Yargıtay 19. HD 2019/5618 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560689900)
 
 Davalı vekili, 14.12.2010 tarihli ihtarname ile dava dışı borçlu şirket ortaklığından ayrıldığını ve bundan sonraki kredilere kefil olmayacağı ve sorumluğunun bulunmayacağının davacı bankaya bildirdiğini, davacı bankaya keşide edilen ihtar sonrasında kullandırılan kredilerden kaynaklı borç çıkartıldığını, ihtar tarihi itibariyle davalının sorumluluğunun kalmadığını savunarak davanın reddine karar verilmesini istemiştir.
 
@@ -135,6 +147,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 19. HD 2016/8690 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/243121700)
+
 Davalı vekili, davanın reddini istemiştir.
 
 Mahkemece, dava konusu senedin krediye ilave teminat teşkil etmek üzere alınmış teminat senedi olduğu, davalının davacıyı kefaletten ibra ettiği, davacının kefalet imzası bulunmayan sözleşmeden sorumlu tutulamayacağı hususlarını tespit eden bilirkişi raporunun hüküm kurmaya elverişli olduğu gerekçesiyle davanın kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
@@ -146,6 +160,8 @@ HMK.nun 201. maddesi uyarınca senede bağlı her çeşit iddiaya karşı ileri 
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenle davalı vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2016/3755 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/210274800)
 
 Dava, bir kısım kira alacağının tahsili için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
@@ -168,6 +184,8 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle kefil hakkındaki hükm�
 
 ## Yargıtay 6. HD 2016/2185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/210052100)
+
 Dava, kira alacağının tahsili amacıyla başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -180,6 +198,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100
 
 ## Yargıtay 19. HD 2015/11167 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/190470300)
+
 Davalılar, şirket ortaklığından hisselerini devrederek çıktıklarını, kefil olarak imzaladıkları sözleşmeden doğan borcun bittiğini, asıl borçluya sonradan kullandırılan kredilerden sorumlu tutulamayacaklarını belirterek davanın reddini talep etmişlerdir.
 
 Mahkemece yapılan yargılama,toplanan delillere göre, davalıların hisselerini devrederek şirket ortaklıklarını sonra erdirmesinden sonra davacı banka ile asıl borçlu arasında davalıların kefalet imzasını içermeyen 1.000.000 TL limitli yeni bir sözleşme imzalanarak taraflar arasında yeni bir kredi ilişkisinin kurulduğu, davalıların imzalamadığı sözleşmeden doğmuş kredi borcundan sorumlu tutulamayacağı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
@@ -189,6 +209,8 @@ Banka ile borçlu arasında düzenlenen 10/10/2006 , 14/02/2005, 26/09/2003 tari
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2015/8176 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/124712000)
 
 Dava, menfi tespit istemine ilişkindir.
 
@@ -204,12 +226,16 @@ SONUÇ: Yukarıda açıklanan nedenle davacının temyiz itirazının kabulü il
 
 ## Yargıtay 6. HD 2015/5344 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/134775500)
+
 Davacı ile davalı kiracı ... arasında 15.11.2009 başlangıç tarihli ve 3 yıl süreli kira sözleşmesi düzenlendiği ve bu sözleşmeyi diğer davalı ...'ın müteselsil kefil sıfatıyla imzaladığı hususunda uyuşmazlık bulunmamaktadır. Davalı ... müşterek ve müteselsil kefil olarak dava tarihinde yürürlükte bulunan 6098 sayılı TBK'nun 586.maddesi(818 sayılı BK’nun 487.maddesi) gereğince kiralayanla birlikte kira borçlarından sorumludur. Ancak,15.11.2009 başlangıç tarihli kira sözleşmesi 3 yıllık olup,kefilin sorumluluğu da 3 yıl ile sınırlıdır. 6098 sayılı TBK'nun 600.maddesi(818 sayılı BK’nun 493.maddesi) gereğince süreli kefalette kefil,sürenin sonunda borcundan kurtulur. Davacı kiralayan tarafından 30.7.2013 tarihinde kiracı ve kefil hakkında başlatılan takip talebi ile 2011 ve 2012 yıllarına ait toplam 8.000 TL kira parasının tahsili talep edilmiştir. Taraflararasında uyuşmazlık konusu olmayan 15.11.2009 başlangıç tarihli ve 3 yıl süreli kira sözleşmesinin süresi 15.11.2012 tarihinde sona ermiş olup davacı alacaklı kira sözleşmesinin sona ermesinden sonra 30.7.2013 tarihinde takip başlattığından kefil Borcundan kurtulmuştur.
 Bu nedenle mahkemece kefil hakkındaki davanın reddine karar verilmesi gerekirken yazılı gerekçe ile kısmen kabul kararı verilmesi doğru değildir.
 
 SONUÇ;Yukarıda 1 nolu bentte açıklanan nedenlerle davalı kiracı .... hakkında verilen hükmün ONANMASINA …
 
 ## Yargıtay 6. HD 2014/8329 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97589600)
 
 Dava, kira alacağının tahsili için icra takibine yapılan itirazın iptali istemine ilişkindir.
 
@@ -226,12 +252,16 @@ SONUÇ:Yukarıda 2 nolu bentte yazılı nedenlerle temyiz itirazlarının kabul�
 
 ## Yargıtay 6. HD 2014/7947 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97601200)
+
 Davada dayanılan ve hükme esas alınan 01.04.2007 başlangıç tarihli ve iki yıl süreli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Sözleşme ile davacıya ait kiralanan davalı şirkete kiralanmış, sözleşmeyi diğer davalı B.. B.. müşterek ve müteselsil kefil sıfatıyla imzalamıştır. Davacı 30.09.2011 tarihinde açmış olduğu işbu davada davalı kiracının Temmuz- Ekim 2008 tarihleri arasındaki dört aylık kira parasını ödemediğini, iki yıllık sözleşme süresinin dolmasını da beklemeden Ekim 2008 ayında kiralananı tahliye ettiğini, aylık 8.500 TL'den ödenmeyen kira borcunun 34.000 TL olduğunu, ayrıca taşınmazın altı aya yakın boş kaldığını, bu şekildeki kira kayıplarının asgari 51.000 TL olduğunu belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 45.000 TL kira alacağının tahsilini talep etmiştir. Söz konusu kira paraları sözleşme süresi içinde ve müteselsil kefil davalının sorumlu olduğu dönem içinde kalmaktadır. Kiralananın Ekim 2008 ayı içinde tahliye edildiği davacı kiraya verenin kabulündedir. Taşınmazın tahliyesi ile taraflar arasındaki kira ilişkisi son bulmuştur.
 Taşınmazın tahliyesinden sonra dava tarihi olan 30.09.2011 tarihine kadar davacı gerek kiracı, gerek sözleşmenin müteselsil kefili davalı hakkında herhangi bir talepte bulunmamış, bir icra takibi yapmamış ya da dava açmamıştır. Mülga 818 sayılı Borçlar Kanunu'nun 493. maddesi ( 6100 Sayılı Türk Borçlar Kanunu'nun 600. maddesi ) hükmü gereği bir kimse belirli bir süre için kefil olup da bu zamanın sona ermesini takip eden bir ay içinde alacaklı icraya ya da mahkemeye başvurarak hakkını talep etmezse veya takibatına uzun süre ara verirse kefil kefaletten kurtulur. Dava konusu olayda da, davacı, kefil davalı hakkında tahliye tarihinden itibaren herhangi bir alacak talebinde bulunmamış, kira sözleşmesinin Ekim 2008 ayında sona ermesinden çok sonra da, 30.09.2011 tarihinde açmış olduğu işbu dava ile kira paralarının tahsilini talep etmiştir. Bu durumda anılan yasa hükmü gereğince kefalet süresini takip eden bir ay içinde söz konusu kira alacağı takibe veya davaya konu edilmediğinden kefil davalının sorumluluğundan söz edilemez. Mahkemece kefil davalı hakkındaki davanın reddine karar verilmesi gerekirken, yazılı şekilde hüküm kurulması doğru görülmediğinden hükmün bozulması gerekmiştir.
 
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2013/11826 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537935900)
 
 Dava, erken tahliye nedeniyle kira alacağının tahsili için yapılan takibe vaki itirazın iptali istemine ilişkindir.
 
@@ -248,6 +278,8 @@ Bu itibarla, sözleşmeyi haksız yere fesheden davalı kiracı ve kefalet döne
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2013/11418 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537953900)
 
 Davada dayanılan ve hükme esas alınan 6.3.2003 başlangıç, 31.12.2005 bitim tarihli kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Sözleşme ile davacıya ait kiralanan davalı kiracı ...'e kiralanmış, sözleşmeyi diğer davalılar ... ve ... müşterek borçlu ve müteselsil kefil sıfatıyla imzalamıştır. Davacı açmış olduğu işbu davada, aylık 2.130 TL'den Nisan 2003 ayı kirası ile, aylık 2.450 TL'den Ocak 2004 ayından 28.02.2005 tarihine kadar olan aylar kirası toplamı 36.430 TL'nin tahsilini istemiştir. Davacı daha önce aynı amaçla ve aynı kira paraları yönünden davalılar hakkında ... 1. İcra Müdürlüğü'nün 2005 / 4030 sayılı dosyası ile 25.02.2005 tarihinde icra takibi başlatmış, takibe davalıların itiraz etmeleri üzerine, takip o aşamada kalmıştır. Şimdi ise 27.01.2009 tarihinde açılan işbu dava ile anılan aylar kira parasının tahsili istenmektedir. Söz konusu kira paraları sözleşme süresi içinde ve müteselsil kefil davalıların sorumlu olduğu dönem içinde kalmaktadır.
 Yine aynı dönem kirasına ilişkin sözleşme süresi içinde icra takibi yapılmış ise de, takibe itiraz edilmesi üzerine itirazın kaldırılması ya da itirazın iptaline ilişkin herhangi bir dava açılmamış, dosya uzun süre takipsiz bırakılmıştır. Mülga 818 sayılı Borçlar Kanunu'nun 493. maddesi ( 6100 Sayılı Türk Borçlar Kanunu'nun 600. maddesi ) hükmü gereği bir kimse belirli bir süre için kefil olup da bu zamanın sona ermesini takip eden bir ay içinde alacaklı icraya ya da mahkemeye başvurarak hakkını talep etmezse veya takibatına uzun süre ara verirse kefil kefaletten kurtulur. Dava konusu olayda da, davacı, kefil davalılar hakkında yapmış olduğu icra takibini uzun süre takipsiz bırakmış, kira sözleşmesi süresinin 31.12.2005 tarihinde sona ermesinden çok sonra da, 27.01.2009 tarihinde açmış olduğu dava ile kira paralarının tahsilini talep …

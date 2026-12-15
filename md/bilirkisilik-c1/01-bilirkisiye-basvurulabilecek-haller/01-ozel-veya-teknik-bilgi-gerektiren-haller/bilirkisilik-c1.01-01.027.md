@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2007/2450 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/871738200)
+
 Davacı vekili, müvekkili şirkete kasko sigortalı araçta meydana gelen 2.007.430.000.TL hasar bedelinin sigortalıya ödendiğini belirterek olayda davalı vinç operatörü tam kusurlu olduğundan 2.007.43.YTL’nin ödeme tarihinden işleyecek reeskont faizi ile davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
 Davalılar vekili, kazanın Liman İşletmeleri ve Nak.San.Tic.A.Ş ile ilgilisinin olmadığını, müvekkilinin diğer davalı ...’nın işvereni olmadığı gibi yükleme işininde müvekkili şirketçe yapılmadığını, Liman İşletmeleri hakkındaki davanın husumet nedeni ile reddi gerektiğini, diğer müvekkili ...’ın olayda kusuru bulunmadığını, tazminat miktarının fahiş olduğunu, dava tarihinden itibaren yasal faiz istenebileceğini davanın reddini istemiştir.
@@ -36,6 +38,8 @@ SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle davalılar vekilinin sair 
 
 ## Yargıtay 15. HD 2007/25 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857719300)
+
 HUMK.nun 275. maddesine göre hakim, çözümü özel ve teknik bilgiyi gerektiren hallerde bilirkişinin oy ve görüşünün alınmasına karar verir, 284. maddesine göre de, hakikatin tezahürü için lüzum görülür ise, mahkeme evvelki veya yeniden intihap edeceği bilirkişi vasıtasıyla yeniden inceleme yaptırabilir.
 
 Her ne kadar hakim bilirkişi raporu ile bağlı değilse de, rapora aykırı karar verilmesi durumunda, rapordan ayrılma nedenleri somut nedenleri ile birlikte kararda açıklanması gerekir. Bilirkişi raporunda gizli ayıp olarak değerlendirilen bazı imalâtlar mahkemece rapordan ayrılınarak açık ayıp olarak kabul edilip buna göre hüküm kurulmuştur. İmal edilen eserdeki ayıbın niteliğini belirlemek teknik bir konu olduğundan mahkemece bilirkişi raporuna uygun karar verilmesi gerekirken, raporda gizli ayıp olarak açıklanan bir kısım imalâtlardaki ayıpların, açık ayıp olarak kabul edilerek hüküm kurulmuş olması doğru olmamış, kararın bozulması gerekmiştir.
@@ -45,6 +49,8 @@ Her ne kadar hakim bilirkişi raporu ile bağlı değilse de, rapora aykırı ka
 SONUÇ:Yukarıda açıklanan nedenlerden dolayı 1. bent uyarınca davacıların sair temyiz itirazlarının reddine, 2. bent uyarınca kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 14. HD 2006/7654 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854166500)
 
 Davalı orta yerde zarar bulunmadığını, meydana geldiği iddia edilen zararın da doğal sulardan kaynaklandığını, açılan davanın reddini savunmuştur.
 
@@ -61,6 +67,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2006/7361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/889806700)
+
 Böyle bir talep üzerine mahkemece bu şirketin öncelikle borca batık durumda olup olmadığı tespit edilmeli, borca batık durumda ise bu kez ıslahının mümkün olup olmadığı üzerinde durulmalıdır. Bunun için borçlu şirket tarafından mahkemeye ibraz edilen bilanço ile mali durumun iyileştirilebilmesi için şirket tarafından bildirilen proje üzerinde bilirkişi incelemesi yaptırılarak bir sonuca gidilmelidir. Zira önerilen iyileştirme tedbirlerinin şirketin mali durumunu düzeltmeye elverişli olup olmadığının belirlenmesi özel bir bilgiyi gerektirdiğinden, bu konuda bilirkişinin görüşüne başvurulması icap etmektedir.
 
 Mahkemece de bu yön gözetilerek bilirkişi incelemeleri yaptırılmış ve alınan raporlarda iflasın ertelenmesi için gerekli koşulların oluştuğu yönünde görüş bildirilmiştir. HUMK.nun 286 ncı maddesinde mahkemenin bilirkişinin oy ve görüşü ile bağlı bulunmadığı öngörülmüş ise de, anılan yasal düzenlemenin, hakimin özel veya teknik bilgiyi gerektiren bir konuda alınmış olan bilirkişi raporlarını bir kenara bırakarak uyuşmazlığı genel ve hukuki bilgisiyle çözümleyebileceği şeklinde anlaşılmaması gerektiği kuşkusuzdur. Bu nedenle yeni bir bilirkişi ya da gerekli görüldüğü takdirde bilirkişi kurulundan daha önce belirtilen görüşler de karşılanmak suretiyle ayrıntılı rapor alınması ve varılacak uygun sonuç dairesinde bir karar verilmesi gerekmektedir. Mahkemece bu hususlar dikkate alınmadan yazılı gerekçeyle davanın reddine karar verilmesi isabetli görülmemiştir.
@@ -68,6 +76,8 @@ Mahkemece de bu yön gözetilerek bilirkişi incelemeleri yaptırılmış ve al�
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2006/7269 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872812500)
 
 Davacı vekili, davalı ... ... adına kayıtlı, davalı ... idaresinde bulunan ... plakalı aracın müvekkiline ait ve idaresinde bulunan ... plakalı araca çarpması nedeniyle araçta 9.537.621.400TL hasar bedeli belirlendiğini, davalılara ait aracın sigorta şirketi tarafından 2.750.000.000TL ödendiğini belirterek, kalan 6.787.000.000TL tazminatın kaza tarihinden itibarin işleyecek yasal faizi ile davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -85,6 +95,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı ... ... vekilinin
 
 ## Yargıtay 14. HD 2006/6104 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851791000)
+
 Dava ve davaya katılanların istemi taşınmaz mal satış vaadi sözleşmesine dayalı tapu iptali ve tescil, birleştirilen davalar ise taşınmaz mal satış vaadi sözleşmelerinin iptali istemlerine ilişkindir.
 
 Mahkemece, davacı ... ... tarafından açılan satış vaadi sözleşmesine dayalı tescil isteminin kısmen kabulüne, ... ... mirasçıları tarafından açılan satış vaadi sözleşmesinin iptali davasının kısmen kabulüne, ... Gayrimenkul Tic.
@@ -98,6 +110,8 @@ Davada 45 ayrı parselden ibaret kayıtlarda düzeltme, yeniden hisse dağılım
 SONUÇ : Yukarıda 1.bentte açıklanan nedenlerle katılan ...’in tüm, hükmü temyiz edenlerden ... ... ve ... ...’nun diğer temyiz itirazlarının reddine, kararın 2.bentte açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 19. HD 2005/4139 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16415400)
 
 Davacı, satılan cihazın ayıplı olduğunu iddia ederek cihazın ayıptan ari benzeri İle değiştirilmesini ve maruz kalınan 30.000.000.000.-TL. tazminatın tahsilini istemiştir.
 

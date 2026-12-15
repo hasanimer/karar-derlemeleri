@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2018/1769 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470082300)
+
 634 Sayılı Kat Mülkiyeti Kanunu'nun 37. maddesinde; "Kat malikleri kurulunca kabul edilmiş işletme projesi yoksa, yönetici gecikmeksizin bir işletme projesi yapar. Bu projede özellikle: a) Ana gayrimenkulün bir yıllık yönetiminde tahmini olarak gelir ve gider tutarları; b) Tüm giderlerden her kat malikine, bu Kanunun 20. maddesindeki esaslara göre düşecek tahmini miktar; c) Tahmini giderlerle diğer muhtemel giderleri karşılamak üzere her kat malikinin 20. maddedeki esaslara göre vermesi gereken avans tutarı; gösterilir. Bu proje, kat maliklerine veya bağımsız bölümden fiilen yararlananlara, imzaları karşılığında veya taahhütlü mektupla bildirilir. Bildirimden başlayarak yedi gün içinde projeye itiraz edilirse, durum kat malikleri kurulunda incelenir ve proje hakkında karar verilir, gerekirse yeni bir proje hazırlanır. Kesinleşen işletme projeleri veya kat malikleri kurulunun işletme giderleri ile ilgili kararları, İcra ve İflas Kanunu'nun 68. maddesinin 1. fıkrasında belirtilen belgelerden sayılır" hükmü yer almaktadır.
 Anılan madde hükmüne göre, kat malikleri kurulu kararları ve kesinleşmiş işletme projeleri, İİK'nun 68/1. maddesinde yazılı belgelerden olup, geçersizliği genel mahkemelerde açılacak bir dava ile kanıtlanmadığı sürece ilamsız takibe konu edilebilir.
 
@@ -33,6 +35,8 @@ Takip konusu olan alacaklı S.S. Mashattan Site İşletme Kooperatifinin alacağ
 SONUÇ: Davalı-borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay HGK 2018/1768 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470082700)
 
 634 Sayılı Kat Mülkiyeti Kanunu' nun 37. maddesinde; "Kat malikleri kurulunca kabul edilmiş işletme projesi yoksa, yönetici gecikmeksizin bir işletme projesi yapar. Bu projede özellikle: a) Ana gayrimenkulün bir yıllık yönetiminde tahmini olarak gelir ve gider tutarları; b) Tüm giderlerden her kat malikine, bu Kanunun 20. maddesindeki esaslara göre düşecek tahmini miktar; c) Tahmini giderlerle diğer muhtemel giderleri karşılamak üzere her kat malikinin 20. maddedeki esaslara göre vermesi gereken avans tutarı; gösterilir. Bu proje, kat maliklerine veya bağımsız bölümden fiilen yararlananlara, imzaları karşılığında veya taahhütlü mektupla bildirilir. Bildirimden başlayarak yedi gün içinde projeye itiraz edilirse, durum kat malikleri kurulunda incelenir ve proje hakkında karar verilir, gerekirse yeni bir proje hazırlanır. Kesinleşen işletme projeleri veya kat malikleri kurulunun işletme giderleri ile ilgili kararları, İcra ve İflas Kanunu'nun 68. maddesinin 1. fıkrasında belirtilen belgelerden sayılır" hükmü yer almaktadır.
 Anılan madde hükmüne göre, kat malikleri kurulu kararları ve kesinleşmiş işletme projeleri, İİK'nun 68/1. maddesinde yazılı belgelerden olup, geçersizliği genel mahkemelerde açılacak bir dava ile kanıtlanmadığı sürece ilamsız takibe konu edilebilir.
@@ -47,6 +51,8 @@ SONUÇ: Davalı-borçlu vekilinin temyiz itirazlarının kabulü ile direnme kar
 
 ## Yargıtay HGK 2018/1767 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470082500)
+
 634 sayılı Kat Mülkiyeti Kanunu'nun 37. maddesinde; "Kat malikleri kurulunca kabul edilmiş işletme projesi yoksa, yönetici gecikmeksizin bir işletme projesi yapar. Bu projede özellikle: a) Ana gayrimenkulün bir yıllık yönetiminde tahmini olarak gelir ve gider tutarları; b) Tüm giderlerden her kat malikine, bu Kanunun 20. maddesindeki esaslara göre düşecek tahmini miktar; c) Tahmini giderlerle diğer muhtemel giderleri karşılamak üzere her kat malikinin 20. maddedeki esaslara göre vermesi gereken avans tutarı; gösterilir. Bu proje, kat maliklerine veya bağımsız bölümden fiilen yararlananlara, imzaları karşılığında veya taahhütlü mektupla bildirilir. Bildirimden başlayarak yedi gün içinde projeye itiraz edilirse, durum kat malikleri kurulunda incelenir ve proje hakkında karar verilir, gerekirse yeni bir proje hazırlanır. Kesinleşen işletme projeleri veya kat malikleri kurulunun işletme giderleri ile ilgili kararları, İcra ve İflas Kanunu'nun 68. maddesinin 1. fıkrasında belirtilen belgelerden sayılır" hükmü yer almaktadır.
 Anılan madde hükmüne göre, kat malikleri kurulu kararları ve kesinleşmiş işletme projeleri, İİK'nun 68/1. maddesinde yazılı belgelerden olup, geçersizliği genel mahkemelerde açılacak bir dava ile kanıtlanmadığı sürece ilamsız takibe konu edilebilir.
 
@@ -60,6 +66,8 @@ SONUÇ: Davalı-borçlu vekilinin temyiz itirazlarının kabulü ile direnme kar
 
 ## Yargıtay HGK 2018/1766 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470082900)
+
 634 Sayılı Kat Mülkiyeti Kanunu' nun 37. maddesinde; "Kat malikleri kurulunca kabul edilmiş işletme projesi yoksa, yönetici gecikmeksizin bir işletme projesi yapar. Bu projede özellikle: a) Ana gayrimenkulün bir yıllık yönetiminde tahmini olarak gelir ve gider tutarları; b) Tüm giderlerden her kat malikine, bu Kanunun 20. maddesindeki esaslara göre düşecek tahmini miktar; c) Tahmini giderlerle diğer muhtemel giderleri karşılamak üzere her kat malikinin 20. maddedeki esaslara göre vermesi gereken avans tutarı; gösterilir. Bu proje, kat maliklerine veya bağımsız bölümden fiilen yararlananlara, imzaları karşılığında veya taahhütlü mektupla bildirilir. Bildirimden başlayarak yedi gün içinde projeye itiraz edilirse, durum kat malikleri kurulunda incelenir ve proje hakkında karar verilir, gerekirse yeni bir proje hazırlanır. Kesinleşen işletme projeleri veya kat malikleri kurulunun işletme giderleri ile ilgili kararları, İcra ve İflas Kanunu'nun 68. maddesinin 1. fıkrasında belirtilen belgelerden sayılır" hükmü yer almaktadır.
 Anılan madde hükmüne göre, kat malikleri kurulu kararları ve kesinleşmiş işletme projeleri, İİK'nun 68/1. maddesinde yazılı belgelerden olup, geçersizliği genel mahkemelerde açılacak bir dava ile kanıtlanmadığı sürece ilamsız takibe konu edilebilir.
 
@@ -72,6 +80,8 @@ Takip konusu olan alacaklı S.S. Mashattan Site İşletme Kooperatifinin alacağ
 SONUÇ: Davalı-borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay HGK 2018/1765 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470083200)
 
 634 sayılı Kat Mülkiyeti Kanunu'nun 37. maddesinde; "Kat malikleri kurulunca kabul edilmiş işletme projesi yoksa, yönetici gecikmeksizin bir işletme projesi yapar. Bu projede özellikle: a) Anagayrimenkulün bir yıllık yönetiminde tahmini olarak gelir ve gider tutarları; b) Tüm giderlerden her kat malikine, bu Kanunun 20. maddesindeki esaslara göre düşecek tahmini miktar; c) Tahmini giderlerle diğer muhtemel giderleri karşılamak üzere her kat malikinin 20. maddedeki esaslara göre vermesi gereken avans tutarı gösterilir. Bu proje, kat maliklerine veya bağımsız bölümden fiilen yararlananlara, imzaları karşılığında veya taahhütlü mektupla bildirilir. Bildirimden başlayarak yedi gün içinde projeye itiraz edilirse, durum kat malikleri kurulunda incelenir ve proje hakkında karar verilir, gerekirse yeni bir proje hazırlanır. Kesinleşen işletme projeleri veya kat malikleri kurulunun işletme giderleri ile ilgili kararları, İcra ve İflas Kanunu'nun 68. maddesinin 1. fıkrasında belirtilen belgelerden sayılır" hükmü yer almaktadır.
 Anılan madde hükmüne göre, kat malikleri kurulu kararları ve kesinleşmiş işletme projeleri, İİK'nun 68/1. maddesinde yazılı belgelerden olup, geçersizliği genel mahkemelerde açılacak bir dava ile kanıtlanmadığı sürece ilamsız takibe konu edilebilir.
@@ -102,6 +112,8 @@ Temyiz olunan, Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 5. HD 2025/15806 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197947900)
+
 Davalı şirket vekili cevap dilekçesinde özetle; açılan davanın iyi niyetten yoksun, haksız ve kötü niyetli bir dava olmasının yanı sıra dava şartlarından ve somut dayanaktan yoksun olduğunu, tahkim şartının yerine getirilmediğini, davacı temsilcisinin genel kurula katıldığını, itiraz ileri sürmeden kararları imzaladığını, hukuka aykırı kat malikleri toplantısı veya yönetim planı değişikliği bulunmadığını beyanla davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -114,6 +126,8 @@ mahkemeye bildirilebileceği ve bu bilgilerin usulsüz olarak dosyaya girdiğind
 Davalılar vekillerinin temyiz itirazlarının reddi ile usul ve kanuna uygun olan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 5. HD 2025/7880 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199178900)
 
 Mahkemece bozma kararına uyularak yeniden yapılan yargılama sonunda davanın kabulüne karar verilmiştir.
 
@@ -135,6 +149,8 @@ kabul edilmesi uyuşmazlıkları çözümsüzlüğe terk etme sonucunu doğuraca
 Davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/4841 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112658600)
 
 Davacı vekili; müvekkili kooperatifçe inşaatı devam eden kat irtifaklı bağımsız bölümlerin ferdileşmesi yapılarak tapuda bir kısım ortaklara devredildiğini, bu bağımsız bölümlerden 13 tanesinin ... adına kat irtifakı kurulduğunu, davalının B Bloktaki 29, 40, 52, 69, 71 ve 73 no’lu bağımsız bölümler yönünden devren ortak olarak kabul edildiğini ancak davalının taahhüt ettiği sermaye payını ödemediği gibi, genel giderler, alt yapı giderleri vs ortak giderleri ödememek için kooperatiften istifa ettiğini, kooperatif ortaklığı nedeniyle adına tahsis ve tescil edilen konutların ferdi tapularını da kooperatife iade etmediğini, müvekkili kooperatifin ödemiş olduğu aidatları davalıya iade etmeye hazır olduğunu ileri sürerek, davalının ödemiş olduğu aidatlardan genel giderler ve diğer giderler düşülmek suretiyle kalan alacaklarının iadesi koşulu davalı adına kayıtlı bağımsız bölümlerin tapu kayıtlarının iptali ile müvekkili adına tesciline karar verilmesini talep etmiştir.
 
@@ -161,6 +177,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, Ankara Bölge Adliye Mahkemesi 23. Huk
 
 ## Yargıtay 6. HD 2024/4035 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111910000)
+
 Davalı vekili cevap dilekçesinde özetle; davacıların 14.06.2015 tarihli 2014 yılı olağan genel kurul toplantısına asaleten katıldıkları, gündem maddelerinin tamamının görüşülmesinden sonra divan başkanı tarafından muhalefet şerhi veren olup olmadığının sesli olarak sorulduğu, her iki davacının sadece gündemin 11. maddesinde alınan kararlara karşı muhalefet şerhinde bulunduğu, bunu tutanağa yazdırıp imzaladıkları, iptal konusu yaptığı "Yönetici ve Denetçi Seçimine" dair gündemin 8. maddesinde alınan kararların ve yapılan oylamaların kanuna, ana sözleşme hükümlerine uygun olduğu savunarak, davanın reddini istemiştir.
 
 …
@@ -181,6 +199,8 @@ Yöneticilik görevi yapmak ve benzeri tüm hususlarda Yönetim Kuruluna 6 red o
 İlk Derece Mahkemesi kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/2580 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085839700)
 
 İlk derece mahkemesince, harici satış sözleşmesine dayalı olarak açılan tapu iptal ve tescil kabul olmazsa bedel alacağına ilişkin davada, dava konusu bağımsız bölümün muvazaalı olarak el değiştirildiğinin kabulünün gerekeceği ancak bundan dolayı son malik, kooperatif ve Faruk'un sorumlu tutulamayacağı, bedel yönünden sadece yüklenicinin sorumlu olması gerektiği gerekçesiyle Uğur ve Timur açısından pasif husumet nedeniyle reddine, Kenan, kooperatif, Faruk ve site yönetimi yönünden reddine, Cevka yönünden tapu iptal ve tescil talebinin reddine, bedel yönünden kabulüne davanın kısmen kabulüne karar verilmiştir.
 

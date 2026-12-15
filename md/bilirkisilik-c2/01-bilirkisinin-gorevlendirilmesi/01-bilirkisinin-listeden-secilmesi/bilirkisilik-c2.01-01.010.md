@@ -50,6 +50,8 @@ Aynı kanunun 390 maddesi uyarınca tedbir talep eden taraf dilekçesinde dayand
 
 ## Ankara BAM 35. HD 2026/442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200712500)
+
 Davacı vekili 24/09/2024 tarihli harçlandırılmış talep artırım dilekçesi ile kalıcı iş göremezlik zararı için talebini 437.065,24-TL'ye, geçici iş göremezlik zararı için talebini 33.745,88-TL'ye çıkarmış ve bu miktarın hüküm altına alınmasını istemiştir.
 
 Davalı vekili cevap dilekçesinde; dava şartı yokluğu sebebiyle, davanın usulden reddi gerektiğini, başvuru şartının yerine getirilmiş kabul edilebilmesi için, gerekli belgelerin tamamının sigorta şirketine ibraz edilmesi ve kanunda öngörülen süre dolmasına rağmen ödeme yapılmamış olması gerektiğini, davacı tarafından müvekkili Şirkete başvuru yapıldığını, yapılan başvuru neticesinde 10.08.2022 tarihli İstanbul Medeniyet Üniversitesi Tıp Fakültesi Hastanesi Adli Tıp Anabilim Dalından verilmiş olan sağlık kurulu raporunda belirtilen %12 özür oranının yüksek olduğunun ve kabul edilebilir maluliyet oranının %8 olduğunun tespit edildiğini, açılan davayı kabul anlamına gelmemek kaydıyla kazaya karışan ... plakalı aracın 05.07.2021 - 05.07.2022 dönemine ilişkin olarak poliçe ile Zorunlu Mali Mesuliyet Sigortası ile sigortalısı olduğunu, bu poliçeden dolayı sorumluluklarının, sigortalının kusuru oranında olmak üzere, ölüm/sakatlık halinde azami 500.000,00-TL ile sınırlı olduğunu, müvekkili sigorta şirketin sorumluluğunun sigortalının kusurlu olması halinde söz konusu olduğunu, müvekkili şirketin hiçbir mesuliyeti olmamakla birlikte, tazminat hesabı yapılması halinde asgari ücret üzerinden
@@ -62,6 +64,8 @@ Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
 Kusur raporuna ilişkin olarak, 6100 sayılı HMK’nın 367. maddesinde; “Madde 267 - (1) Mahkeme, bilirkişi olarak, yalnızca bir kişiyi görevlendirebilir. Ancak, gerekçesi açıkça gösterilmek suretiyle, tek sayıda, birden fazla kişiden oluşacak bir kurulun bilirkişi olarak görevlendirilmesi de mümkündür.” hükmü yer almakta olup, mahkemece görevlendirilen bilirkişinin adli trafik bilirkişisi olarak listede yer aldığı anlaşılmakta olup, raporun dosya kapsamına uygun olduğu anlaşılmakla hükme esas alınmasında bir isabetsizlik görülmemiştir.
 
 ## Diyarbakır BAM 11. HD 2026/403 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203839900)
 
 Davalı davaya cevap vermemiştir.
 
@@ -86,6 +90,8 @@ geçmesinde kusuru, bankanın mevzuat gereği almak yükümlü olduğu tedbirler
 1-) Davalı vekilinin istinaf isteminin KABULÜNE, İlk Derece Mahkemesinin yukarıda anılan kararının 6100 sayılı HMK m. 353(1)-a-6 uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 13. HD 2025/1026 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143713600)
 
 İncelenen dosya kapsamına göre, bilirkişi ...’nin bilirkişi listesinden reddi hakim talebinden sonra çıkarıldığı, hakimin reddi için ileri sürülen hususların HMK’nun 36.maddesinde düzenlenen nedenlerden olmadığı, hakimin tarafsızlığından şüpheyi gerektiren bir durumun bulunmadığı, merciinin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılığın mevcut olmadığı anlaşılmakla reddi hakim talebinin reddine karar verilmesinde isabetsizlik bulunmamaktadır.
 
@@ -117,6 +123,8 @@ Davacı vekilinin ve davalı vekilinin ilk derece mahkemesi kararına ilişkin i
 
 ## Ankara BAM 31. HD 2025/212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129053600)
+
 Davalı ...vekili istinaf başvuru dilekçesinde özetle; taleplerin zamanaşımına uğradığını, davanın bu nedenle reddinin gerektiğini, davacı zararının bilirkişi tarafından ne şekilde hesaplandığının belli olmadığını, davacının davasını ispatlayamadığını, bu durumun bilirkişinin 06/02/2018 - 14/12/2018 tarihli raporlarıyla da sabit olduğunu, dava tarihi itibariyle davacının zararı olmadığının sabit olduğunu, dava açıldıktan 3 yıl sonra gerçekleştirilen ikmal ihalesinin delil olarak kabul edilmesini hatalı olduğunu, mahkemenin kusur oranlarını yok sayarak karar verdiğini, tam kusuru kabul etmediklerini, davacının denetim görevini yerine getirmediğinin tespit edildiğini, mahkemenin teknik bir konuda bilirkişiye itibar etmediğini, taleple bağlılık ilkesine aykırı şekilde karar verildiğini belirterek yerel mahkeme kararının kaldırılmasını ve davanın reddini talep etmiştir.
 
 …
@@ -129,6 +137,8 @@ O halde Mahkemece yapılacak işlem; konunun önemi ve yaygın bir iş sahası o
 yükümlülüğü ve Türk Borçlar Kanunu hükümlerine göre genel ihbar yükümlülüğü bulunup bulunmadığının tartışılması, kabule göre ayıp veya eksikliğin giderilmesinin piyasa rayicinin yabancı para olması halinde yukarıdaki açıklamalara göre ayıp veya eksikliğin giderilmesi gerektiği tarihin belirlenerek bu tarih itibariyle Türk lirasına çevrilmesi, bu şekilde ulaşılacak sonuca göre karar verilmesinden ibaret olacaktır.
 
 ## İstanbul BAM 15. HD 2025/125 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117418400)
 
 İşleri Yüklenici Sözleşmesinden kaynaklanan bakiye iş bedelinin tahsili için başlatığı icra takibine davalı yanın yaptığı itirazın iptalini talep etmiş, davalı iş sahibi ise henüz ödeme planına göre son kısım olan %15 lik dilimin işin tamamlanmasından sonra ödeneğini, iş tamamlanmadığı halde son %15 lik dilimin yarısını bile iyi niyetle ödediklerini belirterek davanın reddini savunmuş, mahkemece alacağın tarafların ticari defterlerinde kayıtlı olduğu gerekçesi ile davanın kabulüne karar verilmiştir.Somut olayda; mahkemece davanın çözümü için sözleşme ve taraflar arasındaki yazışmalar ile taraf defterleri incelenerek bilirkişi raporu alınmasına karar verilmiş ise de; çift sayıda atanan bilirkişilerin davaya konu sözleşme içeriği dikkate alındığında, dava konusunda uzmanlıkları olmayan hukukçu bilirkişi ve hesap bilirkişinden oluştuğu ve bu bilirkişilerce de ticari defterler ve yazışmalar incelenmiş ise de doğal olarak teknik terimler içeren sözleşme ve şartnamenin incelenmediği, mahkemece hak edişlerin dosyaya celb edilmeden dosyanın bilirkişiye tevdi edildiği, yazışma içeriğinden işin henüz tamamlanmadığı, bu bilirkişilerin ancak şartlar oluşmuşsa hesap konusunda rapor
 verebilecekleri anlaşılmıştır. O halde mahkemece öncelikle davaya konu iş hakkında düzenlenen hak edişlerin dosyaya celbinden sonra, konusunda uzman elektrik-eloktronik mühendisi, makine mühendisi ve mekatronik mühendisinden oluşan 3 kişilik bilirkişi heyetinden ( bilirkişi listesinde bulunmamaları halinde üniversitelerin ilgili bölümlerince görevlendirilecek) ; davaya konu sözleşme, sözleşme eki şartname, hak edişler ve yazışmalar incelenerek davacının talep ettiği bedeli işin geldiği aşama dikkate alınarak talep hakkı doğup doğmadığı, doğmamış ise bu konunun hangi tarafın kusurundan ya da henüz yapmadığı veya temin etmediği bir işten kaynaklandığının tespitinin denetime elverişli şekilde açıklayacak rapor tanziminin istenilmesine ve raporun sonucuna göre bir karar verilmesi gerekirken eksik inceleme ve bu aşamada yetersiz bilirkişi hesap raporu ile davanın kısmen kabulüne karar verilmesi doğru olmamıştır.
@@ -153,6 +163,8 @@ Diğer taraftan HMK'nın 268. maddesine göre, mahkemenin yargı çevresinde bul
 
 ## İstanbul BAM 13. HD 2024/1959 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091927300)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi'nin 2020/263 Esas ve 15/10/2024 tarihli ara kararında; "... ŞİRKETİ'ne şirkete kayyım atanması şeklindedir.İstanbul BAM 13.
 
 …
@@ -168,6 +180,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun KA
 
 ## İstanbul BAM 9. HD 2024/1136 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051665400)
+
 Hukuk Dairelerinin Anayasa Mahkemesi'nin yukarıda bahsedilen kararı sonrasında vermiş olduğu güncel kararları gereğince tazminat hesaplarında bakiye ömrün belirlenmesinde TRH 2010 tablosu uygulanacak, bilinmeyen (işleyecek) devre bakımından da "progresif rant" formülü kullanılarak tazminatın hesaplanması gerekecektir (Yargıtay 4. Hukuk Dairesinin 2022/6135 E. ve 2022/10604 K., 2021/16078 E. ve 2022/10550 K., 2021/13398 E. ve 2022/10498 K. sayılı kararları). Somut uyuşmazlıkta, İlk Derece Mahkemesince hükme esas alınan aktüerya bilirkişi raporunda TRH 2010 yaşam tablosu ve progresif rant yöntemi esas alınarak tazminat belirlenmiştir. Anayasa Mahkemesi iptal kararı gereğince genel şartlarda belirtilen 1,8 teknik faiz esas alınarak hesaplama yapılması olanaklı olmadığından, bu hususa değinen istinaf talebi yerinde değildir.Aktüerya hesabı yapan bilirkişi ...'ın aktüerya (iş göremezlik /destekten yoksun kalma)] konusunda bilirkişi olduğu bilirkişi listesinden anlaşıldığından bilirkişinin uzmanlığına;
 Kazaya ilişkin tutulan trafik kazası tespit tutanağında davacının emniyet kemeri takmadığına ilişkin bir saptama bulunmadığı gibi aksinin davalı tarafça da ispat edilememiş olması nedeniyle müterafik kusura; Mahkemece, istinaf eden davalı sigorta şirketinin zaten dava tarihinden itibaren ve yasal faizle sorumlu tutulduğu anlaşılmakla faize yönelik istinaf itirazları yerinde görülmemiştir.
 
@@ -176,6 +190,8 @@ Kazaya ilişkin tutulan trafik kazası tespit tutanağında davacının emniyet 
 KARAR: Gerekçesi yukarıda açıklandığı üzere:1-Davalı ... Sigorta A.Ş. vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2024/981 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041231800)
 
 Dava, trafik kazasından kaynaklanan tedavi gideri ve manevi tazminat istemlerine ilişkindir.
 

@@ -118,6 +118,8 @@ Davalılar vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca E
 
 ## Adana BAM 9. HD 2026/929 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204270900)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili davacı banka tarafından imzalanan genel kredi sözleşmesine istinaden ... Dış Tic. Paz.
 
 …
@@ -151,6 +153,8 @@ kefilin borcuna yönelik mi olduğunun anlaşılamadığı, zira bu kapsamda yap
 İzmir 6. Asliye Ticaret Mahkemesinin 08/01/2026 tarihli 2025/1913 D.iş esas ve 2025/1913 karar sayılı itirazın reddi kararının KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2026/881 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207446800)
 
 Davacı vekili dava dilekçesinde özetle; davalı .... ve ... ... arasında ... tarihinde imzalanmış olan Genel Kredi Sözleşmesini müvekkili ...'nün müteselsil kefil olarak imzaladığını, sözkonusu sözleşmelere istinaden şirket lehine krediler tesis edildiğini, ancak tesis edilen kredilere ilişkin geri ödemelerin yapılmaması nedeniyle davalı bankanın ... Noterliği'nden keşide ettiği ... tarih ve ... yevmiye numaralı ihtarnameyle ... ... ve kefil olan müvekkilini ihtar edildiğini, ihtarnameye rağmen borçların ödenmemesi üzerine ... İcra Müdürlüğü'nün ...
 
@@ -224,6 +228,8 @@ Davacı ve Davalı tarafların istinaf başvurularının HMK'nın 353/(1)-b.1 ma
 
 ## Kayseri BAM 6. HD 2026/736 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203163000)
+
 Davalı vekilinin cevap dilekçesinde özetle;Davalı vekilinin cevap dilekçesinden özetle; Davacı aleyhine ilk olarak dava dışı ... A.Ş. tarafından Kayseri Banka Alacakları İcra Müdürlüğü'nün ... sayılı dosyası ile icra takibi başlatıldğını, icra takibinin kesinleştiğini,akabinde Beyoğlu 23.
 
 …
@@ -244,6 +250,8 @@ Dairemizce yapılan inceleme sonucunda; Mahkemece, yargılamanın HMK'da düzenl
 
 ## İzmir BAM 11. HD 2026/726 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206611200)
+
 Somut olayda, davacı banka ile dava dışı .....
 Şti. arasında genel kredi sözleşmesi imzalandığı, sözleşmede davalı ....'ın kefil olarak gösterildiği, 818 sayılı BK döneminde düzenlenen kredi sözleşmesine göre kefalet sözleşmesinin geçerli olduğunun tespit edilmesi nededeniyle asıl kredi borçlusu şirket borcundan müteselsil kefil sıfatıyla davalının sorumlu olduğu yönündeki yönündeki yerel mahkeme kararında isabetsizlik bulunmadığı, diğer taraftan taraflar arasında düzenlenen kredinin ticari nitelikteki genel kredi sözleşmesi olup, aldırılan bilirkişi raporuyla hesaplanan faiz miktarı ile ödeme emrinde talep edilen faiz miktarı arasındaki farkın kredinin 12.07.2015 tarihinden itibaren kalan anapara üzerinden gecikme faizi hesaplaması yerine, kalan taksit tutarlarının toplamı ve taksitlere tekabül eden gecikme faizi üzerinden hesaplanmasından kaynaklandığının tespit edildiği, zira kredi taksitleri 12.07.2015 tarihinden itibaren ödenmediği, ancak davalıya bu hususta gönderilen herhangi bir ihtarname bulunmadığından, bilirkişi tarafından temerrüt tarihinin takip tarihi olarak değerlendirilmesinde ve mahkemece davanın kabul red oranına göre tarafların yargılama giderinden sorumlu tutulmasında isabetsizlik bulunmadığı, davacı
 vekilinin bu yöndeki istinaf itirazlarının yerinde olmadığı değerlendirilmiştir.
@@ -253,6 +261,8 @@ vekilinin bu yöndeki istinaf itirazlarının yerinde olmadığı değerlendiril
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2026/694 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208366500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı arasında düzenlenen 21/02/2020 tarihli şirket hisse devri sözleşmesi kapsamında müvekkilinin hisselerini davalıya devrettiği, sözleşmenin 7.maddesi kapsamında müvekkilinin şahsi kefaletinin makul sürede kaldırılması yönünde davalının taahhütte bulunduğu, ancak dava tarihi itibariyle müvekkilinin kredi sözleşmesine ilişkin şahsi kefaletinin borcun ödenmemesi nedeniyle kaldırılmadığını, bu nedenlerle 7.maddede belirtilen 1.000.000-TL cezai şartın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 

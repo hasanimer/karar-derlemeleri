@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2024/1120 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095161000)
+
 Davacı vekili dava dilekçesinde özetle; davalıların, müvekkili bankadan çeşitli tarihlerde krediler çektiklerini, çekilen kredilerin zamanında ödenmemesi üzerine davalılara hesap kat ihtarnamesi gönderildiğini, bahsi geçen şirketlerin keşide ettikleri çeklerin karşılıksız çıkmaya başlaması ve aleyhlerine icra takipleri başlaması sebebi ile davalıların mal kaçırma olasılığı sebebiyle alacağın tahsili amacıyla 2018/247-248 D.iş sayılı kararı ile ihtiyati haciz kararı aldıklarını, daha sonra da genel haciz yolu ile Eskişehir 1.İcra Müdürlüğünün 2018/2814 Esas sayılı dosyası ile icra takibine başladıklarını, davalıların itirazı üzerine takibin durduğunu, imzalanan sözleşmeler gereğince davalıların bankaya borçlu olduklarını, yapılan itirazın kötü niyetli olduğunu, taraflar arasında imzalanan sözleşme hükümleri uyarınca anapara miktarı,faiz oranı ve ödeme koşulları belirlendiğini, davalılarca sözleşme hükümlerine aykırı hareket edildiğini iddia ederek itirazın iptali ile takibin devamına, % 20 icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -46,6 +48,8 @@ B)1-Davalı ... vekilinin ve temlik alan davacı vekilinin istinaf başvurusunun
 
 ## İstanbul BAM 13. HD 2024/964 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038767800)
+
 Zira davacı kefil ... anılan sözleşmeyi müşterek borçlu ve müteselsil kefil olarak imzalamış, dolayısıyla sözleşmeden doğan tüm borçlardan kefelat limiti kapsamında sorumlu olduğunu kabul ve taahhüt etmiştir.Çek karnesi veren banka ile muhatap arasındaki sözleşme, bankaca keşideci dışındaki hamile ödemekle yapmakla yükümlü olduğu tutarlar bakımından garanti sözleşmesi niteliğinde olup, bankanın sorumluluğu fer’i olmayıp asıl borçtan bağımsız ve asıldır. Çek yaprakları için belli bir riziko garanti edilmekte ve çek hesabında nakit bulunmadığı takdirde banka, çekin hamiline belli bir miktarı ödemeyi taahhüt etmektedir. Çekin hamiline ödeme yapma yükümlülüğü altına giren banka, çek hesabı sahibine bir kontrgaranti imzalatmaktadır. Uygulamadaki adı kontrgaranti olan bu belge bankanın açtığı gayri nakdi kredi nedeniyle müşterisinden aldığı bir taahhütnamedir. İşte somut olayda davacının kefil olarak imzaladığı Gayri Nakdi Çek Kredi Sözleşmesi bu nitelikte bir sözleşmedir.Davalı banka sözleşmenin 11. maddesine göre dava dışı müşterisi şirketten “banka çek sorumluluk bedelinin deposunu" talep etme hakkına sahip bulunduğundan ve müşteri, keşide edeceği her çek yaprağı için ...
 Çek Kanunu veya bunun yerine geçecek Kanun veya mevzuat gereğince bankanın karşılıksız çekin lehdarına çek başına yasal olarak ödemekle yükümlü olduğu miktarın çek yaprağı sayısı ile çarpımı sonucunda bulunacak tutarın hesabından alınarak bloke bir hesaba aktarılmasını kabul ettğinden davacı kefil banka sorumluluk bedelinin deposundan sorumludur.Kefalet sözleşmesi, kişisel bir teminat sözleşmesidir. Diğer sözleşmeler gibi kefil ile alacaklının karşılıklı ve birbirine uygun iradelerinin birleşmesi ile meydana gelir. Bu sözleşme ile kefil, asıl borçlunun borcunu alacaklıya karşı ifa edememesi tehlikesini kişisel olarak üstlenmektedir. Kefaletin asıl borçlunun çeşitli yükümlülüklerinden sadece birisi için verilmesi zorunlu değildir.
 
@@ -58,6 +62,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun K
 
 ## İstanbul BAM 14. HD 2024/849 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038437300)
+
 Diğer taraftan, bilirkişinin ödemelerin mahsubunu TBK 100. madde göz önünde bulundurularak mahsup etmesi neticesinde bulduğu sonucun kabulünde bir isabetsizlik görülmemiştir. Dava dışı kredi kullanan şirket ile davacı banka arasında imzalanan kredi sözleşmesinde davalılar müteselsil kefil olarak yer almışlardır. Kredi tarihi olan 17.07.2018 tarihinde yürürlükte bulunan TBK'nın 583.maddesinde, kefalet sözleşmesinin yazılı şekilde yapılmadıkça ve kefilin sorumlu olacağı azami miktar ile kefalet tarihi belirtilmedikçe geçeri olmayacağı, kefilin sorumlu olduğu azami miktarın, kefalet tarihinin ve müteselsil kefil olması durumunda, bu sıfatla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girdiğini kefalet sözleşmesinde kendi el yazısı ile belirtmesinin şart olduğu düzenlenmiştir. Somut olayda, davalı kefilen kefil olduğu azami miktarı, kefalet tarihini, müteselsil kefil olduğu hususunu kendi el yazısını yazarak belirtmiş olduğu ve sözleşmedeki şekil şartının yerinde olduğu sonucuna ulaşılmıştır.
 Genel kredi sözleşmesinin 6.2 maddesinde yetkili madde ve uygulanacak hukuk başlığı ile sözleşmeden doğacak her türlü anlaşmazlıklarda anlaşmazlıkları çözümlemeye, İstanbul merkez mahkeme ve icra müdürlüklerinin yetkili olacağı düzenlenmiştir. Sözleşmedeki düzenleme kapsamında, davalı kefilin icra dairesinin yetkisine ve mahkemenin yetkisine itirazının yerinde olmadığı anlaşılmıştır . Davalı kefillere takip öncesinde gönderilen kat ihtarnamesinin tebliğ edilememesi üzerine, bilirkişi raporunda işlemiş faizden kefillerin sorumlu olmayacaklarına dair tespiti ve buna uygun mahkeme kabulü isabetli olmuştur. Uyuşmazlık konusu olan genel kredi sözleşmesidir. Bu kapsamda, HMK 266. maddesi gereğince bankacı bilirkişiden rapor alınmasında herhangi bir usulsuzluk mevcut değildir. HMK 266.madde de bilirkişiye başvurulması gereken haller başlığı ile 1.fıkrada, ancak genel bilgi veya tecrübeyle ya da hakimlik mesleğinin hukuki bilgi ile çözümlenmesi mümkün olan konularda bilirkişiye başvurulamayacağı belirtilmiştir.
 
@@ -66,6 +72,8 @@ Bu kapsamda, davalının, hukukçu bilirkişinin de içinde yer aldığı bilirk
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin ve davalı ... vekilinin istinaf başvurularının ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 43. HD 2024/643 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044038700)
 
 Dava; genel kredi sözleşmesinden kaynaklanan kredi alacağının kefillerden tahsili için başlatılan icra takibine vaki itirazın iptali davasıdır.
 
@@ -84,6 +92,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalılar vekilinin istinaf başvur
 
 ## İstanbul BAM 43. HD 2024/548 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1035309400)
+
 Kefilin, sorumlu olduğu azamî miktarı, kefalet tarihini ve müteselsil kefil olması durumunda, bu sıfatla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girdiğini kefalet sözleşmesinde kendi el yazısıyla belirtmesi şarttır" düzenlemesi mevcuttur. TBK'nın 584/1 ve 2.maddeleri "Eşlerden biri mahkemece verilmiş bir ayrılık kararı olmadıkça veya yasal olarak ayrı yaşama hakkı doğmadıkça, ancak diğerinin yazılı rızasıyla kefil olabilir; bu rızanın sözleşmenin kurulmasından önce ya da en geç kurulması anında verilmiş olması şarttır.
 Kefalet sözleşmesinde sonradan yapılan ve kefilin sorumlu olacağı miktarın artmasına veya adi kefaletin müteselsil kefalete dönüşmesine ya da kefil yararına olan güvencelerin önemli ölçüde azalmasına sebep olmayan değişiklikler için eşin rızası gerekmez." hükümlerini içermektedir.28.03.2013 tarihinde yürürlüğe giren TBK'nın 584/3.maddesi ile "Ticaret siciline kayıtlı ticari işletmenin sahibi veya ticaret şirketinin ortak ya da yöneticisi tarafından işletme veya şirketle ilgili olarak verilecek kefaletler, mesleki faaliyetleri ile ilgili olarak esnaf ve sanatkârlar siciline kayıtlı esnaf veya sanatkârlar tarafından verilecek kefaletler, 27/12/2006 tarihli ve 5570 sayılı Kamu Sermayeli Bankalar Tarafından Yürütülen Faiz Destekli Kredi Kullandırılmasına Dair Kanun kapsamında kullanılacak kredilerde verilecek kefaletler ile tarım kredi, tarım satış ve esnaf ve sanatkârlar kredi ve kefalet kooperatifleri ile kamu kurum ve kuruluşlarınca kooperatif ortaklarına kullandırılacak kredilerde verilecek kefaletler için eşin rızası aranmaz" şeklinde düzenleme yapılmıştır. 6455 sayılı Kanun’un 77. maddesiyle yapılan bu değişikliğin Resmi Gazete’de yayımı tarihinde yürürlüğe gireceği belirtmiştir.
 Anılan değişikliğin geçmişe şamil olacağı şeklinde bir hüküm bulunmamaktadır.Kefalet sözleşmesinde (belirli şartlarda) eşin rızasının aranmasının sebebi ne kanun metninde ve ne de gerekçede belirtilmemiş, düzenleme yapılırken kaynak İsviçre Borçlar Kanunu'nun 494.maddesinin göz önünde tutulduğu ifade edilmiştir.
@@ -100,6 +110,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalılar vekilinin istinaf başvur
 
 ## İstanbul BAM 14. HD 2024/309 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010717900)
+
 Dava, İİK'nın 72.maddesi gereğince takip talebinden sonra açılan menfi tespit talebine ilişkindir. İlk derece mahkemesince yapılan yargılama sonucunda davanın kabulüne, karar verilmiş; bu karara karşı, davalı vekilince, yasal süresi içinde istinaf başvurusunda bulunulmuştur.İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Davacı vekili, dava dışı banka tarafından İstanbul ....İcra Müdürlüğünün ... Esas sayılı dosyasında borçlu .... Ltd. Şti. ve kefiller ... ile müvekkili aleyhine takip başlatıldığını, müvekkilinin borçlu şirketin ortağı olduğunu, şirketin eşi ... tarafından yönetildiğini, şirketin nakit ihtiyacı için kredi çekilmek istendiğini, ancak şirketin mali durumu nedeniyle müvekkilinin kefil olmak istemediğini, müvekkiline atfen genel kredi sözleşmesine atılan imzaların, müvekkilinin eli ürünü olmadığını ileri sürerek, menfi tespit talebinde bulunmuştur. İstanbul .... İcra Müdürlüğünün ...
 Esas sayılı dosyasının incelenmesinde; ... tarafından borçlu şirket ile kefiller ... ve davacı aleyhine genel kredi sözleşmelerine ve hesap özetleri ile 21.06.2013 tarihli kat ihtarına dayalı olarak 203.435,40 TL asıl alacak, 8.193,15 TL işlemiş faiz, 409,65 TL BSMV ve 1.229,50 TL masraf olmak üzere toplam 213.267,70 TL alacağın tahsili amacıyla ilamsız takip başlatılmıştır. Ödeme emrinin tebliği üzerine süresinde itiraz edilmemesi üzerine takip kesinleşmiştir. Takibe dayanak olarak Üsküdar ... Noterliğinin 21.06.2013 tarihli ihtarnamesi, hesap özetleri ve genel kredi sözleşmelerinin gösterilmiştir. Takip talebine borçlusu ... Tic. Ltd. olan ve davacının müteselsil kefil olduğu 17.07.2012 tarihli 500.000,00 TL limitli ve 12.03.2010 tarihli 115.000,00 TL limitli genel kredi sözleşmeleri ile 07.03.2012 tarihli limit artırım sözleşmeleri eklenmiştir. Kefalet sözleşmesinin geçerlilik koşulları 818 sayılı BK ile 6098 sayılı TBK'da düzenlenmiştir. TBK 01.07.2012 tarihinde yürürlüğe girmiştir.
 
@@ -115,6 +127,8 @@ HÜKÜM: Ayrıntısı ve gerekçesi yukarıda açıklandığı üzere:Davalı ve
 
 ## İstanbul BAM 14. HD 2024/213 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004871500)
+
 Bankası AŞ'ye kredi temini için verilmek üzere, 04.08.2014 tarihli 350.000,00 EURO bedelli ,13.01.2015 tarihli 350.000,00 EURO bedelli, 03.12.2014 tarihli 270.000,00 EURO bedelli, 20.10.2014 tarihli 400.000,00 EURO bedelli, 19.08.2014 tarihli 1.120.000,00 EURO bedelli teminat mektubu talep formlarının düzenlendiği, formlarda sadece müşteri olan borçlu şirketin kaşe ve imzasının mevcut olduğu ve teminat mektuplarının düzenlendiği, genel kredi sözleşmesinin 11. maddesinde, kredinin teminat mektubu ve sair garanti taahhütleri şeklinde kullandırılması başlığı ile 11.1.maddede kapsamın ve bu kredilerin tümünün taahhütleri olarak nitelendirilmesi 11.5 bentte, garanti taahhütlerinin iadesinin ve bankanın ibrasının sağlanması, teminat verilmesi veya bedellerinin bloke edilmesinin belirtildiği, 11.6 maddede, müşterinin kontrgaranti taahhüdü ve garanti taahhüdü borçlarının müşteri tarafından ödenmesi, 11.7.bentte, sözleşme hükümlerinin kredinin teminat mektubu ve sair garanti taahhütnameleri şeklinde kullandırılması için geçerli olduğu hususuna yer verildiği, 23.2.3.maddede, muaccaliyet halinde bankanın alacağının tamamını veya bir kısmını tahsil edebilmek için emredici kanun hükümlerine
 uygun olarak müşteri kefil rehin veren ve avalist ve ilgililerin tamamı için ihtiyati haciz, ihtiyati tedbir vb teminat mektupları ve sair garanti taahhütlerinin tanzim edilmesi vb yasal yollardan dileğine ve dilediklerine veya tümüne aynı anda başvurulabileceğinin düzenlendiği, 24.1.maddede hesapların kesilmesine yer verildiği, sözleşmesinin 27.maddesinde, kefalet sözleşmesinin düzenlendiği, 27.1.1maddede kefilin müşterinin bankada kullandığı veya kullanacağı kredilerden dolayı doğmuş doğacak borçlardan sözleşmenin kefalet miktarı bölümünde yazılı miktar kadar kısmına kefil olduğunu kabul ettiği hususuna yer verildiği, sözleşmenin sonuç kısmında kefillerin imzaları ile birlikte kefalet miktarlarının el yazılı olarak yer aldığı, davacı banka tarafından davalılar ve dava dışı kişilere Üsküdar ....
 
@@ -123,6 +137,8 @@ uygun olarak müşteri kefil rehin veren ve avalist ve ilgililerin tamamı için
 HÜKÜM: Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İzmir BAM 11. HD 2024/206 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997929100)
 
 6101 sayılı Türk Borçlar Kanunu'nun Yürürlüğü ve Uygulama Şekli Hakkında Kanun'un 1. maddesinde "Türk Borçlar Kanunu'nun yürürlüğe girdiği tarihten önceki fiil ve işlemlere, bunların hukuken bağlayıcı olup olmadıklarına ve sonuçlarına, bu fiil ve işlemler hangi kanun yürürlükte iken gerçekleşmişse kural olarak o kanun hükümleri uygulanır." şeklinde düzenleme bulunmaktadır. Açıklanan yasal düzenleme karşısında, 15.06.2006 tarihli borçlu ... ile davacı arasında imzalanan Genel Kredi Sözleşmesi'nin eki mahiyetindeki 08.10.2007 tarihli Kredi Genel Sözleşmesi Limitinin Arttırılması sözleşmesi/kefalet sözleşmesinin 818 sayılı BK yürürlükte iken kanuna uygun olarak kurulduğundan, kefaletlere yürürlükten kaldırılan 818 sayılı Borçlar Kanunu hükümlerinin uygulanması gerekmektedir. (Yargıtay 11. HD 28.09.2022 tarih 2021/4626 E. 2022/6431 K.; 25.04.2018 tarih, 2016/11051 E. ve 2018/3070 K. sayılı kararları)
 
@@ -135,6 +151,8 @@ Kefalet sözleşmesinin düzenlendiği 08.10.2007 tarihinde yürürlükte olan m
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/65 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992185500)
 
 Dava, kredi sözleşmesinden kaynaklanan alacağın tahsiline yönelik icra takibine yapılan itirazın iptali istemine ilişkindir.
 

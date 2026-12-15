@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2024/1816 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104431000)
+
 Senede bağlı alacakların rehni hariç hak rehninde, zilyetliğin nakli müessesi bulunmadığı için rehin verilen hak üzerinde hak sahibinin hâkimiyeti fiilen ancak rehinle sınırlı olarak devam etmektedir. (Yasaman/Altay, s. 703; Oğuzman/Seliçi/Oktay-Özdemir, s. 802) TBK'nun 586/1. Maddesinde kefilin, müteselsil kefil sıfatıyla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girmeyi kabul etmişse alacaklı, borçluyu takip etmeden veya taşınmaz rehnini paraya çevirmeden kefili takip edebileceği, bunun için borçlunun, ifada gecikmesi ve ihtarın sonuçsuz kalması veya açıkça ödeme güçsüzlüğü içinde olmasının gerektiği düzenlenmiştir. TBK'nın 586/2.maddesinde ise alacağın, teslime bağlı taşınır rehni veya alacak rehni ile güvenceye alınması halinde rehnin paraya çevrilmesinden önce kefile başvurulamayacağı ancak alacağın rehnin paraya çevrilmesi yoluyla tamamen karşılanamayacağının önceden hâkim tarafından belirlenmesi veya borçlunun iflas etmesi ya da konkordato mehli verilmesi hâllerinde, rehnin paraya çevrilmesinden önce de kefile başvurulabileceği düzenlenmiştir.
 Söz konusu bu düzenleme uyarınca müteselsil kefil hakkında alacağın teslime bağlı menkul rehni (TMK'nın 939. mad.) veya alacak rehni (TMK'nın 954. vd. mad.) ile güvence altına alınması hâli hariç olmak üzere, asıl borçluya ve taşınmaz rehnini paraya çevirmeden başvurabilmek için borçlunun, ifada gecikmesi ve ihtarın sonuçsuz kalması veya açıkça ödeme güçsüzlüğü içinde olması gerekmektedir. Alacağın teslime bağlı menkul rehni veya alacak rehni ile güvence altına alınması hâlinde rehnin paraya çevrilmesinden önce müteselsil kefil hakkında takip yapılamayacaktır. Somut olayda, rehin konusu marka hakkı olup, marka rehni niteliği itibarıyla teslime bağlı rehin olmadığından, Türk Patent Enstitüsü tarafından tutulan resmi bir sicil olan marka siciline "rehin" kaydının işlenmesi ile tesis edilebilecektir.
 
@@ -37,6 +39,8 @@ KARAR:Yukarıda açıklanan nedenlerle: 1-Davalılar ... ve ... vekilinin istina
 
 ## İstanbul BAM 13. HD 2024/1776 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085499000)
+
 Sözleşmedeki bu yetki şartının 6102 sayılı TTK 7. maddesinde hükme bağlanan teselsül karinesi ve kefaletin fer'iliği ilkesi gereği kefil olan borçluyuda bağlayacağından.... ce yetki itirazının reddine yönelik karar yerinde olup davalı vekilinin bu yöndeki istinaf sebebi yerinde görülmemiştir.Davalı vekilinin TBK. 586 md uyarınca kefile başvuru şartlarının oluşmadığına yönelik istinaf sebebi incelendiğinde,Davalı vekili cevap dilekçesi ile; Asıl borçlu adına kayıtlı araç üzerine rehin konulduğunu, kanun hükmü uyarınca öncelikle taşınır rehninin paraya çevrilmesi gerektiğini, TBK. 586 md uyarınca kefile başvuru şartlarının oluşmadığını ileri sürdüğü , aynı sebeplerle bilirkişi raporuna itiraz ettiğ, mahkemece 14/03/2023 tarihli duruşmanın ara kararı ile;
 Davalı vekilinin dosyanın yeniden bilirkişiye gönderilmesi talebinin reddine, karar verildiği halde mahkemece verilen hüküm gerekçesinde davalı vekilinin bu itirazının tartışılıp değerlendirilmediği ve aynı itirazların istinaf dilekçesinde istinaf sesebi olarak ileri sürüldüğü görülmüştür.HMK' nın 297/2 maddesine göre mahkemenin tarafların taleplerinin her biri hakkında karar vereceği düzenlenmiş olup, yine 297/1-c. fıkrasına göre gerekçe yazılması zorunlu bulunmaktadır. HMK' nın 297. maddesine uygun olarak verilmeyen kararın istinaf aşamasında denetlenmesine imkan bulunmamaktadır.Bu nedenle mahkemece, davalı vekilinin cevap dilekçesinde ileri sürdüğü, asıl borçlu adına kayıtlı araç üzerine rehin konulduğu, kanun hükmü uyarınca öncelikle taşınır rehninin paraya çevrilmesi gerektiğinden TBK.
 
@@ -45,6 +49,8 @@ Davalı vekilinin dosyanın yeniden bilirkişiye gönderilmesi talebinin reddine
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davalının istinaf başvurusunun KISMEN KABULÜ ile; İstanbul 9. Asliye Ticaret Mahkemesi'nin 14/03/2023 tarih ve 2022/351 Esas - 2023/180 Karar sayılı kararının HMK'nın 297, 353/1-a6 maddeleri uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2024/1218 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066801000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Dava hukuki niteliği itibariyle, İstanbul Anadolu ... İcra Müdürlüğünün ...
 
@@ -62,6 +68,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. mad
 
 ## İstanbul BAM 44. HD 2023/1710 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981967000)
+
 Noterliği'nin 05/07/2007 tarih ... yevmiye numaralı finansal kiralama sözleşmesinin alacak davalı ve dava dışı ... arasında akdedilmiş olduğu, davacının sözleşmeyi müteselsil kefil sıfatı ile imzaladığı, kiralama sözleşmesinin 7.1 maddesinde; borçlu ve kefillerin sözleşmenin düzenlenmesi sırasında belirttikleri adreslerin geçerli tebligat adresi olarak kabul edileceği ve bu adreslere yapılan tebligatın geçerli olacağının düzenlendiği, ayrıca anılan kiralama sözleşmesinin kefillerin sorumluluğuna ilişkin 46. Maddesinde; kefilin kiracının borcunun muacceliyet tarihinin kendisinin de muacceliyet tarihi olduğunu, kiracının temerrüde düştüğü tarihin kendisi için de temerrüt tarihi olduğunu ve temerrüt için kendisine ayrı bir ihtar veya ihbarname gönderilmesine gerek bulunmadığını kabul ve taahhüt ettiği, 54. maddesinde ise; kiralama şirketinin alacağının temin ve tahsili için kefillere ayrıca ihtarname gönderilmesine gerek olmadığının düzenlendiği görülmektedir.
 12/11/2018 tarihli ve 30/09/2019 tarihli bilirkişi kök ve ek raporunda özetle " dava tarihi olan 30.06.2016 itibariyle; davalının, müteselsil kefil sıfatıyla davacı dahil olmak üzere borçlulardan 144.380,00TL anapara ve 68.705,54TL işlemiş faiz olmak üzere toplam 213.085,54TL alacaklı olduğu, Davalı tarafa yapılan ödemelerin tutan, kim tarafından yapıldığı ve hangi tarihte hangi açıklama ile yapıldığının tespit edilebilmesi kapsamında yapılan yerinde incelemede davalı firma uhdesinde gerekli bilgilerin mevcut olmadığı, davalı taraf ile dava dışı ... arasında düzenlenen 21/10/2014 tarihli protokolün rapor yazım tarihi itibariyle dosya kapsamında yer almadığı..." bildirilmiştir. Dosya kapsamına göre, davalı ve dava dışı ... arasında finansal kiralama sözleşmesi akdedildiği, davacı ...'in anılan sözleşmeyi müteselsil kefil sıfatı ile imzaladığı,818 sayılı BK.
 
@@ -73,6 +81,8 @@ Bu durumda, alacaklı banka tarafından hesabın kat edildiği ve tebliğ edilem
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Usûl ve yasaya uygun İstanbul 3. Asliye Ticaret Mahkemesi'nin 05/12/2019 tarih ve 2016/711 E., 2019/1115 K. sayılı kararına karşı taraf vekilleri tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2023/1015 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913818000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davalı ...'ın ortağı olduğu davacı kooperatifin kefaletiyle ... Bankası ...
 
@@ -102,6 +112,8 @@ Noterliğinde düzenlenmiş kat ihtarnamesinin bulunduğu dosya arasında buluna
 
 ## İstanbul BAM 13. HD 2022/1800 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840643200)
+
 Sayfasının başında temerrüt tarihi hesaplanırken 26.09.2016 tarihinin tüm müvekkilleri için temerrüt tarihi olarak hesaplanmasının nedeninin anlaşılamadığını, bu hesaplamanın hatalı ve hukuka aykırı olduğunu, zira tüm müvekkillere aynı tarihte tebligat yapılmadığını, İhtarnamedeki 60 günün dikkate alınmadığını, davalı tarafından müvekkillere gönderilen İhtarname’nin ikinci sayfasında finansal kiralamadan dolayı olan borçların 60 gün içerisinde ödenmesinin istenildiğini, ancak davalının bu süreyi dikkate almadığını, bu hususun bilirkişiler tarafından incelenmeden rapor tanzim edildiğini, davalının bir finansal kiralama şirketi olmadığını ve finansal kiralamadan dolayı borç olup olmadığının da bilirkişler tarafından incelenmediğini, yine böyle bir borç varsa 60 gün hesabı yapılıp yapılmadığının da inceleme konusu edilmediğini, davalı bankanın ihtarnamesinde 60 gün süre vermesine karşın ihtarname tarihinden bir ay sonra 26.10.2016 tarihinde icra takibi yaptığını, 60 gün beklemeden nasıl takip yapıldığının bilirkişilerce inceleme konusu edilmediğini, ayrıca ihtarnamede davalı bankaca kar payı ile ilgili bir oran vs de belirtilmediğini, Müvekkilleri, müşterek ve müteselsil sorumlu
 olmamasına rağmen davalı tarafından haksız bir şekilde müşterek ve müteselsil sorumlu tutulduklarını, genel kredi sözleşmesi incelendiğinde imza bölümünde sadece “müşteri” ibaresinin yer aldığını, eğer müşterek/müteselsil borçluluk söz konusu olsaydı 30.09.2015 tarihli genel kredi sözleşmesine bağlı olan kefil sözleşmelerinde de müteselsil kefil ve rehin veren sıfatıyla imzalarının bulunacağını, ancak söz konusu sözleşmelerde müvekkillerinin müteselsil olarak imzaları bulunmadığını, bu anlamda tüm müvekkillerinin ayrı ayrı borcunun olup olmadığı yada fazladan ödeme yapıp yapmadığının incelenmesinin gerektiğini, Müşterek ve Müteselsil borçluluk söz konusu olmadığından; bilirkişi raporunun sonuç bölümünde, “….
 
@@ -115,6 +127,8 @@ Sayılı dosyasında yine söz konusu icra dosyasına yönelik olarak müvekkill
 B)BİRLEŞEN DAVADA;1-Dairemizce verilen kararın mahiyetine göre birleşen davada davacının, birleşen davaya yönelik konusuz kalan istinaf başvurusu hakkında KARAR VERİLMESİNE YER OLMADIĞINA, 2-Davalı vekilinin istinaf başvurusunun KABULÜ ile İstanbul 10 Asliye Ticaret Mahkemesi'nin; Birleşen İstanbul 13 Asliye Ticaret Mahkemesi'nin 2017/970 esas sayılı davasında verdiği, 16/10/2019 tarih ve 2019/779 Karar sayılı kararının HMK'nın 353/1-b-2 maddesi gereğince KALDIRILMASINA ve dairemizce yeniden esas hakkında hüküm kurulmak suretiyle;
 
 ## Erzurum BAM 3. HD 2022/1480 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799989600)
 
 Davalılar vekili cevap dilekçesinde özetle; dava konusu olaya dayanak gösterilen sözleşmenin geçersiz olduğu ve herhangi bir takibe konu olamayacağını, sözleşmenin geçerli olması için gerekli olan unsurların sözleşmede bulunmadığını, bu nedenlerle haksız açılan davanın reddine, ilamsız takibin iptaline ve kötüniyet tazminatına karar verilmesini talep etmiştir.
 

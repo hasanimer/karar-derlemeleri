@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2014/12724 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98796200)
+
 Davacı-karşı davalı D.. Ö.. vekili, tarafların 1995 yılında evlendiklerini, 1999 yılında üye olunan kooperatif aracılığı ile edinilen 108 ada parsel üzerindeki nolu bağımsız bölümün 03.12.2003 tarihinde davalı adına tahsis edilerek kooperatiften ayrıldığını, müvekkilinin Ç.. A.Ş.'de mühendis olarak çalıştığı süre boyunca yılda 12 maaş ve 7 ikramiye aldığını ve kooperatif ödemelerinin tamamını vekil edenin geliri ile ödendiğini, davalının ise ev hanımı olup herhangi bir işte çalışmadığını, açıklayarak, fazlaya ilişkin haklar saklı kalmak kaydıyla mal rejiminin tasfiye edilerek karşı tarafın artık değerinin 1/2'si olan katılma alacağının, katkı payı ve değer artış payı alacağının dava tarihinden itibaren yasal faiziyle birlikte karşı taraftan alınmasına karar verilmesini istemiştir.
 
 Davalı-karşı L.. vekili, dava konusu yapılan taşınmazın üyelik devir parası ve tüm aidatlarının müvekkilinin anne ve babası tarafından ödenerek kooperatife üye olunduğunu, annesine ait lokantada çalışarak gelir elde ettiğini, annesinin yaptığı yardımlarla evin iyileştirildiğini davanın haksız açıldığını ileri sürerek davanın reddine karar verilmesini savunmuş, davacı-karşı davalının müvekkilinin yaptığı birikimler sonucu D plaka sayılı 2005 model Ford Focus marka aracı kendi adına aldığını, bu nedenle boşanma kararı kesinleştikten sonra mal rejimi tasfiye edilerek davalı adına kayıtlı D plaka sayılı araçtaki 1/2 katılım payı olan 16.000,00.TL'nin yasal faizi ile birlikte karşı taraftan alınmasına karar verilmesini istemiştir.
@@ -37,9 +39,13 @@ Davacı-karşı davalı D.. vekili ile davalı-karşı davacı L.. vekilinin yer
 
 ## Yargıtay 18. HD 2014/9388 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/315966700)
+
 Dava konusu taşınmazın tapu kaydında... Demiryolu Memurları Yapı Kooperatifi adına şerh mevcut olup, dava konusu taşınmazın bu şerhle birlikte idare adına tapuya tesciline karar verilmesi gerektiğinin düşünülmemesi doğru değil ise de, bu hususun düzeltilmesi yeniden yargılamayı gerektirmediğinden, gerekçeli karar hüküm fıkrasının 2. bendinin 4. satırında "taşınmazın" sözcüğünden sonra gelmek üzere "tapudaki şerhleriyle birlikte" ibaresi yazılmak suretiyle 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici 3. madde gözetilerek HUMK.nun 438.
 
 ## Yargıtay 23. HD 2014/7746 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119281800)
 
 Davacılar vekili, müvekkillerinin 1995 yılında kurulan dava dışı S.S. H. A.
 
@@ -62,12 +68,16 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazların
 
 ## Yargıtay 23. HD 2014/6304 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/117995800)
+
 Öte yandan, HMK'nın 297/2. maddesi," Hükmün sonuç kısmında, gerekçeye ait herhangi bir söz tekrar edilmeksizin, taleplerden her biri hakkında verilen hükümle, taraflara yüklenen borç ve tanınan hakların, sıra numarası altında; açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gereklidir." hükmünü içermektedir. Birleşen dava, kooperatif üyeliğine dayalı tapu iptali ve tescil ile müdahalenin önlenmesine, bu taleplerin uygun görülmemesi halinde konutun rayiç değeri kadar tazminatın ve ecrimisil bedelinin tahsili istemlerine ilişkin olup, mahkemece asıl istemin tapu iptal ve tescil; diğer istemlerin terditli istem olduğu belirtilmiş ve birleşen dava tarihi itibariyle borcu olan davacının tapu iptal ve tescil istemi ile terditli diğer istemlerinin yerinde olmadığı sonucuna varılmıştır.
 Oysa, mahkemece asıl istemlerden tapu iptal ve müdahalenin önlenmesi isteminin reddi gerektiği sonucuna varılması halinde, terditli istemlerden diğeri olan konut karşılığı tazminat ve ecrimisil istemleri yönünden inceleme ve değerlendirme yapılması gerekirken, asıl ve terditli istemlerin ve inceleme sırasının karıştırılması, özellikle üye olup ta konut verilemeyen üyelerin eksik ödemesinin bulunması halinde dahi konut karşılığı tazminat isteyebileceğinin gözden kaçırılması doğru olmamış, her bir talebin ayrı ayrı ele alınıp, gerekçelendirilmesi gerekirken, HMK'nın yukarıda belirtilen hükümlerine aykırı yazılı şekilde hüküm kurulması nedeniyle kararın bozulması gerekmiştir.
 
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, birleşen davada davacı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, temyiz itirazlarının kabulü ile hükmün, birleşen davada davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/6234 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/117913800)
 
 Mahkemece, davaların kabulüne ilişkin verilen karar Yargıtay 15.
 
@@ -83,6 +93,8 @@ davacı S.S. Z.. Yeşili Konut Yapı Kooperatifi vekilinin temyiz itirazlarını
 
 ## Yargıtay 20. HD 2014/5358 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107315100)
+
 Davacı vekili, 14.4.2010 tarihli dilekçesi ile; ... Bucağı, ....
 
 …
@@ -96,6 +108,8 @@ Diğer taraftan, davacı yanın tescil talebi bulunmadığı halde, lehine tesci
 SONUÇ: Yukarıda açıklanan nedenlerle; davalı Hazinenin temyiz itirazının kabulüyle, usûl ve kanuna aykırı olan hükmün BOZULMASINA 12/05/2014 günü oy birliği ile karar verildi.
 
 ## Yargıtay 23. HD 2014/3477 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113827800)
 
 Davacı vekili, müvekkilinin davalı kooperatifin üyesi olduğunu, müvekkili tarafından açılan ihraç kararının iptali davası devam ederken, daha önce müvekkiline tahsis edilmek üzere ayrılmış olan A/1 Blok 1 no'lu bağımsız bölümün bu durumu bilen davalı A.. S..'ye usulüne aykırı bir şekilde satıldığını ileri sürerek, anılan taşınmazın davalı A.. S.. adına olan tapu kaydının iptali ile müvekkili adına tapuya kayıt ve tescilini, mümkün olmadığı taktirde dairenin rayiç değeri olarak 25.090,00 TL'nin davalı kooperatiften tahsilini talep ve dava etmiştir.
 
@@ -121,6 +135,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin 
 
 ## Yargıtay 23. HD 2014/2814 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113062000)
+
 Davacı kooperatif vekili ve davacılar, kooperatifin 18.01.2008 tarihinde yapılan 2007 yılı genel kurul toplantısının 5. gündem maddesine, 2044 ada ve 1 parselde Y... Paz. San.
 
 …
@@ -140,6 +156,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı kooperatif vekilinin tüm temy
 
 ## Yargıtay 23. HD 2014/339 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/110198300)
+
 Mahkemece, iddia, savunma ve dosya kapsamına göre; E.. İ..'e vekaleten M.
 
 …
@@ -148,6 +166,8 @@ Mahkemece, iddia, savunma ve dosya kapsamına göre; E.. İ..'e vekaleten M.
 Nitekim bu görüşten hareketle "kötüniyet iddiasının def'i değil itiraz olduğu, iddia ve müdafanın genişletilmesi yasağına tabii olmaksızın her zaman ileri sürülebileceği ve mahkemece kendiliğinden (re'sen) nazara alınacağı" ilkeleri 08.11.1991 tarih 1990/4 Esas 1991/3 sayılı İçtihatı birleştirme kararında kabul edilmiş bilimsel görüşlerde aynı doğrultuda gelişmiştir.
 
 ## Yargıtay 11. HD 2013/23286 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/574347100) ⚠ Bedesten künyesindeki karar tarihi (19.12.2013) metindeki hüküm tarihiyle (12.12.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacılar vekili, müvekkillerinden ...’un babası olan davalı ... ile yaptığı protokolle paydaşı bulundukları davacı şirket ve dava dışı İston Yapı End.
 
@@ -174,6 +194,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacılar vekilin
 
 ## Yargıtay 8. HD 2013/13876 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/433356700)
+
 Davacı-birleşen dosyada davalı ... vekili, boşanmadan tefrik edilen davasında, ...’da evlenen tarafların 1990 yılında zorunlu göçle Türkiye’ye geldiklerini, iki tarafın da çalışarak gelir elde ettiğini, davacının babasının ...’da iken tarafların konut ihtiyacını karşılamaları için ... Mahallesi'nde ev aldığını, ...’ye geldiklerinde bu evin satılarak ...
 
 …
@@ -186,6 +208,8 @@ Ayrıca 27.10.2010 tarihli inşaat mühendisi bilirkişinin raporunda taşınmaz
 miktar ile bilirkişi raporu ile 01.01.2002 öncesi ödemeler gözetilerek bulunacak olan oranın (davalı ...’in babası tarafından ödenen 5.000 TL gözetilerek 01.01.2002 öncesi yapılan ödemelerin, toplam ödemelere oranı) da çarpılması ile davacının katkı alacağının bulunması şeklinde hesabın yapılması gerekir. Bilirkişi raporunda da bu açıklamalar yapılarak takdir Mahkemeye bırakılmıştır. Mahkemece 01.01.2002 öncesi yapılan ödemelerle ilgili davacı ...’nın katkı payı alacağı hesabı yapılarak bu alacakla ilgili de hüküm kurulması gerekirken bu hususta hatalı şekilde katkının bulunmadığı kabul edilerek fazlaya ilişkin talepler içerisinde redde karar verilmiş olması doğru değildir. ... vekilinin temyiz itirazları ise bu bakımdan yerindedir.Davacı-birleşen dosyada davalı ... vekilinin araçla ilgili alacak ve meskenle ilgili katılma alacağına işletilen faiz, davalı-birleşen dosyada davacı ... vekilinin ise meskenle ilgili 01.01.2002 öncesi döneme ait katkı payı alacağı talebine ilişkin bölümler yönünden temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulüyle hükmün 6100 sayılı HMK’nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 1. HD 2013/13706 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/258056900)
 
 Dava, muris muvazaası hukuksal nedenine dayalı tapu iptali ve tescil olmadığı takdirde tenkis isteği ve muvazaa nedeni ile araç satışının iptali ve tenkis isteğine ilişkindir.
 
@@ -201,6 +225,8 @@ Tarafların temyiz itirazları yerindedir. Kabulü ile, hükmün açıklanan ned
 
 ## Yargıtay 1. HD 2013/12941 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/79606500)
+
 Dava, çaplı taşınmaza elatmanın önlenmesi ve yıkım isteklerine ilişkin olup, mahkemece Daire bozma ilamına uyularak yapılan yargılama sonunda davanın reddine karar verilmiştir.
 
 …
@@ -210,6 +236,8 @@ Hal böyle olunca, anılan hususların tespiti ve çekişme konusu taşınmaza k
 Davacı Hazine’nin temyiz itirazının kabulü ile, hükmün açıklanan nedenlerle (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 14. HD 2013/12410 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/566600300)
 
 Davalı yüklenici şirket davaya cevap vermemiş, diğer davalılar davanın reddini savunmuşlardır.
 
@@ -222,6 +250,8 @@ Yargılama sırasında ve karar tarihinden önce dava konusu bağımsız bölüm
 SONUÇ: Yukarıda (1) numaralı bentte yazılı nedenlerle, davacı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bent uyarınca kabulü ile hüküm sonucunun sekizinci bendinin ikinci satırında “8.250 TL’nin” ibaresinin hükümden çıkarılarak yerine “600 TL’nin” ibaresinin eklenmesine, hükmün DÜZELTİLMİŞ bu şekli ile ONANMASINA …
 
 ## Yargıtay 1. HD 2013/8023 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/249369300)
 
 Davacılar, miras bırakanları olan ,,,,in bedelini ödemek suretiyle üçünçü kişiden satın aldığı dava konusu 1289 ada, 20 parsel sayılı taşınmazda bulunan 2 nolu bağımsız bölümü ikinci eşi ve davalıların annesi olan ....e adına tescil ettirdiğini, yapılan işlemin mirasçıdan mal kaçırmak amaçlı ve muvazaalı olduğunu ileri sürerek miras payları oranında tapu iptal ve adlarına tescile karar verilmesini istemişlerdir.
 
@@ -240,6 +270,8 @@ Dava, muris muvazaası hukuksal nedenine dayalı tapu iptali ve tescil isteğine
 Davacıların temyiz itirazlarının reddi ile yukarıda belirtilen gerekçelerle hükmün ONANMASINA …
 
 ## Yargıtay 23. HD 2013/7519 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/523244100)
 
 Davacı vekili, müvekkilinin davalı kooperatifin C0018 no'lu üyesi olduğunu ve kooperatif binalarının bulunduğu B blok 8 no'lu bağımsız bölümün kur'a sonucu müvekkiline isabet ettiğini müvekkilinin 22.12.2009 tarihinde kooperatif merkezine uğradığında adına kur'ada isabet eden dairenin kendi bilgisi ve rızası dışında hiçbir devir işlemi yapılmadan, üyeliğine son verilmeden, diğer davalı adına tapuya tescil edildiğini öğrendiğini, tapu kaydında dairenin müvekkiline isabet ettiğinin şerh edildiğini, ancak davalı ... ile dava dışı ...'ın aralarında alım-satım yaptıklarını, dava dışı ...'ın kooperatif yönetimine müvekkilini temsilen dilekçe verip hissesinin davalı ...'ya satıldığını bildirdiğini, davalı kooperatifinde vekaletname sormadan talebi kabul ettiğini, davalıların birlikte hareket ederek hileli yollarla müvekkilinin hissesini devrettiklerini ileri sürerek, dava konusu taşınmazın tapu kaydının iptali ile müvekkili adına ya da ileride müvekkiline devredilmek üzere davalı kooperatif adına tesciline karar verilmesini talep ve dava etmiştir.
 

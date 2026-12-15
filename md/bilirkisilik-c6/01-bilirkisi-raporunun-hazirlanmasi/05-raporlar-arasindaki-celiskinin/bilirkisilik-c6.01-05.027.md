@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2024/1568 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073679200)
+
 Dr. hakemden oluşan kararının yer almakta olduğunu; bu delillerin tamamının dosyada kendileri için yazılı delil olmakla beraber aynı zamanda uzman görüşü niteliğindeki delillerinin olduğunu, Bu kapsamda Yargıtay'ın uzman görüşü ile ilgili üç adet kararını aşağıda sunuyoruz: Oy birliğiyle verilen Yargıtay 15. HD. 2019/748 E. 2019/3857 K. 09.10.2019 T. sayılı kararına göre;"...Alınan raporların çelişkili olduğu belirtilmesine rağmen çelişki giderilmediği gibi 18.12.2009 tarihli raporda görev alan bilirkişi ...'nın bozma sonrası düzenlenen 25.07.2018 tarihli raporda da görev almış olması usul ve yasaya aykırı olmuştur. Nitekim alınan rapor çelişkinin giderilmesi bir yana aynı raporun tekrarı niteliğindedir. Öte yandan alınan bilirkişi raporuna davalı vekili esaslı itirazlarda bulunmuş ve bu itirazlarına 6100 sayılı HMK'nın 293. maddesi gereğince alınan uzman görüşünü dayanak olarak eklemiştir.
 Bilindiği üzere 6100 sayılı HMK'nın 293. maddesinde düzenlenen uzman görüşü, tarafların uyuşmazlığın aydınlanabilmesi, anlaşılabilmesi ve iddia ve savunmaların ispatı içeren kendisinin belirlediği özel ve teknik bilirkişiden bir konuda bilgi alması olarak düzenlenmiş olup, uygulamada özel bilirkişi adı da verilmektedir. Taraflar kendi menfaatlerini koruyabilmek ve alınan bilirkişi raporundan tatmin olmamaları halinde olayın tam olarak aydınlanmasını sağlamak ve doğru ve adil kararın verilmesi için uzman görüşü alıp mahkemeye ibraz edebilecektir. Mahkeme özellikle özel ve teknik bilgiyi gerektiren konularda, tarafın sunduğu uzman görüşünün dava konusuyla ilgili olması halinde mutlaka dikkate almak ve değerlendirmek zorundadır. Bu anlamda alınan bilirkişi raporuna, taraflardan biri, uzman görüşüne dayanmak suretiyle itiraz etmiş ve bu itirazlar mahkeme tarafından hiç değerlendirmeye alınmamış ve itirazlar gerekçeli bir şekilde karşılanmamış ise uzman görüşüne dayanan tarafın 6100 sayılı HMK'nın 27. Anayasa'nın 36. ve Avrupa İnsan Hakları Sözleşmesi'nin 6. maddesinde düzenlenen adil yargılanma hakkının en önemli unsuru olan hukuki dinlenme hakkını ihlal etmiş olabilecektir.
 
@@ -57,6 +59,8 @@ Davacı ve davalı vekilinin istinaf isteminin KABULÜNE, kararın 6100 Sayılı
 
 ## Ankara BAM 26. HD 2024/1337 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089476700)
+
 Davacı vekili, 16.03.2019 tarihinde, davacıya zorunlu mali sorumluluk sigorta poliçesi ile sigortalı, davalılardan ... Ecza Deposu San Tic Ltd Şti’ne ait ...’nin sevk ve idaresindeki ... plakalı araçla kavşakta sağından gelen dava dışı ...’in sevk ve idaresindeki ... plakalı aracın sol yan orta kısmına çarpması sonucu meydana gelen trafik kazasında davalı ...’nin ağır kusurlu olduğunu, davacı tarafından ... plakalı araç sahibi ...’e 15.800 TL hasar ödemesi yapıldığını, davalı ...’nin kaza sırasında 1,84 promil alkollü olması nedeniyle ZMMS Genel Şartları B/4-c maddesi gereğince rücu şartları bulunduğundan davalılar aleyhine 30.10.2020 tarihinde 15.800 TL asıl alacak 1.1698,61 TL işlemiş faiz olmak üzere toplam 17.498,61 TL üzerinden Eskişehir 2.
 
 …
@@ -75,6 +79,8 @@ Davacı vekili ile davalılar vekilinin istinaf başvurusunun ayrı ayrı kabul�
 
 ## İstanbul BAM 14. HD 2024/1321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072216800)
+
 Noterliğinde düzenlenen ihtarname ile ... isimli gemi yükünün taşınmasının tamamlanması ve teslimi, aksi takdirde 30.045,40 USD zararının tazmininin talep edildiği, içeriğinde şirketin kimyevi madde ticari ile iştigal ettiği, sipariş uyarınca Libya'da bulunan müşterisine toplam 216 varilde 49.560 kg nitrik asit %55 malı satmak üzere anlaştığını, yükün İstanbul/Mardaş Limanından Libya/Misurata Limanına taşınması hususunda üst taşıyan konumunda bulunan 1 numaralı muhatap ile varılan anlaşma uyarınca 2 numaralı muhatap tarafından gemiye kusursuz olarak yüklendiğini, müvekkilinin öğrendiğine göre konteynerlerden birinin muhatapların kötü elleçlemesi veya benzeri sebeplerle ile bir kısım malların hasarlandığı ve döküldüğünün konteynerlerden dışarıya sızdırıldığının bildirildiği, muhatapların anlaşmaya aykırı olarak eşyayı Bingazi Limanına tahliye ile terk ettiklerini belirttiği, zararın tahsilini talep ettiği, talebindeki mal bedeli olarak 23.045,40 USD ile kazanç kaybı toplamı 7.000,00 USD 30.045,40 USD alacağın ödenmemesi üzerine davacının söz konusu zarar kalemleri için asıl davadaki davayı 26.05.2015 tarihinde açtığı, birleşen davada ise davacı gemi işleten ... tarafından davalı ...
 Şirketine karşı 23.11.2015 tarihli açılan dava ile gemi üzerinde oluşan toplam 40,200 USD tutarındaki zararın TTK 1208 maddesi uyarınca zararın tahsilinin talep edildiği anlaşılmıştır. Uyuşmazlık, gemide taşınan eşyaların ziyaından dolayı hangi tarafın kusurlu olduğu, mahkemece hükme esas alınan bilirkişi raporu ile önceki bilirkişi raporları arasında çelişkinin olup olmadığı, çelişki giderilmeksizin karar verildiğinin kabulünün gerekip gerekmediği ile mahkeme kararının usul ve yasaya uygun bulunup bulunmadığına ilişkindir. Taraflarca, tüm deliller dosyaya ibraz edilmiş, mahkeme tarafından gerekli bilgi ve belgeler dosya içerisine celp edilmiştir. Dava dışı .... şirketi vekili tarafından 13.04.2017 tarihli cevabı yazıda, geminin o dönemde firmanın işletmesinde bulunduğu ve ... Şirketine zaman esaslı olarak kiralandığı, gemide yük sızıntısı ile oluşan hasarların kiracı ....
 
@@ -85,6 +91,8 @@ Noterliğinde düzenlenen ihtarname ile ... isimli gemi yükünün taşınmasın
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1. maddesi uyarınca, asıl ve birleşen davalarda davacılar vekillerinin asıl ve birleşen davalara yönelik istinaf başvurularının ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 45. HD 2024/1315 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076321700)
 
 Ancak kaldırma kararından önce alınan raporda dava konusu olaya ilişkin bir tespit yapılmaması ve dava konusu olmayan ikinci olayın değerlendirilmesi nedeniyle bilirkişi heyet raporunun hükme elverişli olmadığı açıktır. Dairemizin kaldırma kararında bu hususlar açıklanmış ve mahkemece alınan bilirkişi heyet raporunda dava konusu olayın incelenmemiş olması sebebiyle hükme elverişli olmadığı, bu durumda tespit raporuna dayalı olarak da karar verilemeyeceğine işaret edilmiştir. Ancak, tespit raporunun hükme esas alınmaması söz konusu raporun delil olma niteliğinin mevcut olmadığı anlamına gelmemektedir. Zira mahkemece yapılması gereken, yeni bir bilirkişi raporu almaktır. Alınacak bilirkişi raporuyla delil tespit raporu olayın oluş şekli itibariyle birbiriyle uyumlu ve hüküm kurmaya elverişli ise bu durumda mahkemece hükme esas alınmasında usul ve yasaya aykırılık bulunmayacaktır. Ancak raporlar arasında çelişki olursa bu kez çelişkinin giderilmesi gerekecektir.
 Somut olayda ise kaldırma kararının ardından alınan bilirkişi heyet raporunda gerekli inceleme ve açıklamalar yapılmış, olayın hangi nedenle gerçekleştiği belirlenmiş, tespit raporunun oluşa uygun olduğu bilirkişi heyet raporuyla tespit edilmiştir. Bu durumda davalı vekilinin işbu tespit raporuna dayalı olarak karar verildiği yönündeki itirazları yerinde görülmemiştir. Dava dışı sigortalı ... A.Ş. ile davalı şirket arasında 3 durak makaslı araç platformunun aylık periyotlar halinde bakımına ilişkin 24/08/2014 tarihinde 1 yıl süreli bakım sözleşmesi imzalanmış ve 1 ay öncesinde fesih edilmediği takdirde aynı şartlarla 1 yıl uzayacağı kararlaştırılmıştır. Dava konusu hasarın ise gerek tespit raporu gerekse bu rapor ile uyumlu ve kaldırma kararının ardından alınan bilirkişi heyet raporuyla, davalının periyodik bakım konusundaki yükümlüklerini tam olarak yerine getirmemesi ve ihmali nedeniyle meydana geldiği tespit edilmiştir. Bu durumda davalı oluşan zarardan sorumludur. Yargıtay Hukuk Genel Kurulu'nun 06/12/2022 tarihli 2021/11-478 E.
@@ -97,6 +105,8 @@ Bilirkişi raporlarında sigortalı işyerinde meydana gelen hasarın onarım gi
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalı tarafın istinaf başvurusunun 6100 sayılı HMK'nın 353/1.b.1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/1239 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048370400)
 
 Dava; uluslararası karayolu taşıması sırasında hasarlandığı iddia olunan emtia nedeniyle sigortalıya ödenen bedelin davalı taşıyıcılardan rücuen tahsili amacıyla başlatılan takibe vaki itirazın iptali istemine ilişkin olup,mahkemece itirazın iptali istemi kabul edilmiş, inkar tazminatı istemi ise reddedilmiş, karara karşı taraf vekillerince istinaf kanun yoluna başvurulmuştur.
 
@@ -132,6 +142,8 @@ olarak kullandırdığı, kefalet çerçeve sözleşmesinin 4.2.6 maddesi uyarı
 
 ## İzmir BAM 11. HD 2024/1218 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039170900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, olayda ... plakalı kamyonet sürücüsü davalı ...'ın % 100 asli tam kusurlu, emniyet şeridinde park halinde bulunan ... plakalı araç sürücüsü müteveffa ... ile ... plakalı motosiklet sürücüsü yaya konumundaki davacı ... 'in olayda kusursuz oldukları, olay nedeni ile davacının % 30.2 (yüzdeotuznoktaiki) oranında sürekli olay tarihinden itibaren 9 (dokuz) ay süre ile geçici maluliyetin oluştuğu, davacının bu mevcut yaralanması nedeniyle talep edebileceği 13.944,61-TL geçici, 312.759,66-TL daimi iş göremezlik tazminatı olmak üzere toplam 326.704,27-TL tazminatına hak kazandığı, davacı hasara ilişkin talebinden feragat ettiği, davacı lehine 50.000,00-TL manevi tazminat takdir edilmesi gerektiği, belirtilerek; davacının davasının davalılar ...
 
 …
@@ -142,6 +154,8 @@ HD'nin 16.03.2022 tarih ve 2021/11592 E. - 2022/5037 K)
 Bu çerçevede, hükme esas alınan 05.11.2018 tarihli ATK 2. İhtisas Kurulu tarafından düzenlen maluliyet raporunda kaza tarihi ( 26.08.2015) itibariyle yürürlükte bulunan anılan yönetmelik ( Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik ) hükümlerine göre maluliyet değerlendirmesi yapılmadığının anlaşılması karşısında, söz konusu rapor maluliyet oranı tespitine elverişli olmadığından hükme esas alınamaz. Esasen, davacının maluliyetinin itiraz üzerine ATK 2. İhtisas Kurulu tarafından kaza tarihinde yürürlükte olan Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik hükümleri esas alınarak düzenlenen 31.07.2019 tarihli kök ve 31.01.2020 tarihli ek rapora da belirtilen daimi ve geçici iş görmezlik oranına göre belirlenmesi gerekir. Bir an olsun anılan raporlar arasındaki oran farklılığı raporlar arasında çelişki olduğunu akla getirebilir ise de maluliyet raporlarındaki bu farklılığın nedeni, uygulanan yönetmelik hükümlerindeki farklılıktan kaynakladığını için giderilmesi gereken mevcut bir çelişkiden de söz edilemez.
 
 ## Adana BAM 3. HD 2024/1142 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023317700)
 
 İlk derece mahkemesince yukarıda da belirtildiği üzere öncelikle 28/06/2021 tarihli bilirkişi kurulu raporu alınmış, davacı ve davalılardan ... Ltd.
 

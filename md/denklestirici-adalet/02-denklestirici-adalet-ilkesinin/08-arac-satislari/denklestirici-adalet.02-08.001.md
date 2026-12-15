@@ -38,6 +38,8 @@ Yoksun kalınan kâr, sözleşmenin kusurlu iptaline dayanan bir yaptırım tür
 
 ## Yargıtay 8. HD 2018/10592 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/419166100)
+
 Davacı ... vekili, dava dilekçesinde belirtilen taşınmazlar ve araç nedeniyle mal rejiminin tasfiyesi ile alacak isteğinde bulunmuştur.
 
 Davalı ... vekili, davanın reddini savunmuştur.
@@ -51,6 +53,8 @@ SONUÇ: Davacı vekili ile davalı vekilinin temyiz itirazlarının bu nedenle k
 
 ## Yargıtay 13. HD 2011/7188 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752527900)
+
 Davacı, davalı ... ile yaptığı sözlü araç satış sözleşmesi ile kendisine teslim edilen traktörün araç maliki davalı ...' in borcu nedeniyle satıcı davalı ... tarafından haciz yolu ile zaptedilerek elinden alındığını ileri sürerek araç bedeli olarak şimdilik 15.000.00.TL' nın tahsiline karar verilmesini istemiştir.
 
 Davalılar davanın reddini dilemişlerdir.
@@ -62,6 +66,8 @@ Taraflar arasındaki araç satışına ilişkin sözlesme, Karayolları Trafik Y
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı ... yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2007/11101 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839642400)
 
 Davacı, davalı ...’nun diğer davalı araç maliki ...’den almış olduğu vekaletname ile davaya konu aracın satışına ilişkin kendisi ile 21.11.1994 tarihinde noterden Kati satış sözleşmesi yaptığını,aracın çalıntı olduğundan ... araç sahibi tarafından 20.5.2005 tarihinde elinden alındığını, olay nedeniyle manevi zarara da uğradığını ileri sürerek fazlaya dair hakları saklı kalmak kaydıyla aracın dava tarihindeki sürüm değeri olan 12000 YTL ile 1000 YTl manevi zararı toplamı 13000 YTl nın faizi ile tahsiline karar verilmesini istemiştir.
 
@@ -80,6 +86,8 @@ plaka numaralı aracı 21.11.1994 tarihinde davalıdan noter senedi ile satın a
 SONUÇ : Birinci bent gereğince davacı ile davalı ...’in sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle temyiz olunan hükmün temyiz edenler yararına BOZULMASINA …
 
 ## İstanbul BAM 18. HD 2025/297 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117176700)
 
 Dava, araç satış sözleşmesi nedeniyle uğranılan zararın tazmini olup, talep ihtiyati haciz istemine ilişkindir.
 

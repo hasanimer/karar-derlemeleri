@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2023/3832 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989471400)
+
 Davacı vekili dava dilekçesinde; müvekkilinin dava dışı yükleniciler ile arasındaki kat karşılığı inşaat sözleşmesi kapsamında yüklenici sıfatının en son davalı ...’a sözleşme ile devredildiğini, sözleşme kapsamında davalı ...’a teminat senedi verildiğini, ...’ın sözleşme gereği edimlerini yerine getirmemesine rağmen senedi diğer davalı ...’a ciro ettiğini ve bu davalının Konya 14.
 
 …
@@ -37,6 +39,8 @@ Davalı ... vekili cevap dilekçesinde; edimlerini sözleşmeye uygun olarak yer
 50.000,00 TL’sinin 31/03/2015 tarihinden itibaren işleyecek olan avans faizi ile davalıdan alınarak davacıya verilmesine, ’’ yazılmasına, kararın değiştirilmiş bu haliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 6. HD 2023/3599 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985144300)
 
 Davacı-birleşen davada davalı vekili istinaf dilekçesinde özetle;
 Hükme dayanak alınan bilirkişi raporu ile ek raporunun sözleşme hükümlerine aykırı düzenlendiğini, dosya kapsamı ile tam örtüşmediğini, hüküm kurmaya elverişli ve yeterli olmadığını, sözleşmede kararlaştırılan teslim süresinin 31.12.2003 tarihinde sona erdiğini, bu tarihten itibaren cezalı sürenin başladığını, süre uzatımı verilmediğini ve ödenek aktarımı da yapılmadığı halde bilirkişilerce sanki süre uzatımı verilmiş ve ödenek aktarımı yapılmış gibi 2004, 2005, 2006 ve 2007 yıllarında yapılan imalatın bedelinin yapıldığı yılın BİB birim fiyatlarıyla hesaplanması ve fiyat farkı verilmesinin sözleşme ve ekleri ile yasa hükümlerine aykırı olduğunu, sözleşmenin 4. maddesindeki hükmün ancak sözleşme süresi içinde yapılan imalatlar için geçerli olduğunu, cezalı sürede yapılan imalatlar için geçerli olmadığını, davalıya süre uzatımı verilmediğini, davalının süre uzatımına hak kazanamadığını, buna göre bilirkişinin zımnen sürenin uzatıldığı görüşünden hareketle düzenlediği kesin hesabın hükme esas alınmasının mümkün olmadığını, ara hakedişlerde gecikme cezası kesilmemesinin ve eskalasyon fiyat farkı uygulanmasının zımni süre uzatımı olarak değerlendirilmesi gerektiğine dair davalı şirket
@@ -58,6 +62,8 @@ fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/3578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985137500)
+
 Davalılar vekili cevap dilekçesinde özetle; davacılar tarafından açılan haksız ve yersiz davanın reddine karar verilmesinin talep edildiği, dava dilekçesindeki açıklamalardan da anlaşılacağı üzere 499 pafta, 5718 parsel 2 de bulunan davalılar ve taraf olmayan ... ve ... ile 28.12.2010 tarihinde Kayseri 1.
 
 …
@@ -69,6 +75,8 @@ Davalılar vekili cevap dilekçesinde özetle; davacılar tarafından açılan h
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/2600 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/926476300)
 
 İlk Derece Mahkemesi kararı davacılar vekili tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda 05.07.2023 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -90,6 +98,8 @@ Davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile 
 
 ## Yargıtay 3. HD 2023/2287 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963596400)
+
 Davacı; davalılardan ... adına hareket eden vekili ... ... ile yapılan Mudanya Noterliğinin 15.09.2004 tarih ve 8810 yevmiye nolu düzenleme şeklindeki taşınmaz satış vaadi sözleşmesi gereğince ... ili, Mudanya ilçesi, ... mahallesi, 335 ada 60 parselde kayıtlı taşınmazda yapılan apartmandan diğer davalı ile aralarındaki arsa payı karşılığı inşaat sözleşmesi çerçevesinde ... uhdesinde kalan G Blok 1 nolu dairenin tamamı ve arsa payının tarafına satılmasının kararlaştırıldığını, taşınmazın sözleşme tarihinden itibaren on ay içinde teslim edileceği kararlaştırılmasına rağmen bu sürede teslim edilmediğini, geç teslim nedeniyle uğranılan zararın tazmini yönünde keşide edilen ihtarnameden de sonuç alınamadığını ileri sürerek fazlaya ilişkin haklar saklı kalmak kaydıyla taşınmazın teslim edilmemesi nedeniyle rayiç kira bedeline karşılık olmak üzere 1.000,00 TL maddi tazminatın ve 9.000,00 TL manevi tazminatın faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesiyle maddi tazminat talebini 18.410,00 TL’ye yükseltmiştir.
 
 …
@@ -107,6 +117,8 @@ Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 6. HD 2023/2207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/921083600)
+
 İlk Derece Mahkemesi kararı davalılar ..., ..., S.S. ... Motorlu Taşıyıcılar Kooperatifi, ...
 
 …
@@ -122,6 +134,8 @@ Aydın 3. Noterliğinin 03.06.1996 tarih ve 10789 yevmiye no.lu Düzenleme Şekl
 Temyiz olunan Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/1608 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910643100)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -146,6 +160,8 @@ Bozma ilamı ile, davaya konu bağımsız bölümün yüklenici kooperatife kala
 Davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/626 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885940300)
 
 İlk Derece Mahkemesi kararı davacı-birleşen davada davalı ... vekilince duruşmasız, davalı-birleşen davada davacı ... vekilince duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 31.01.2023 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir..
 
@@ -173,6 +189,8 @@ Asliye Hukuk Mahkemesinin 2018/109 Esas sayılı dosyası üzerinden sözleşmes
 
 ## Yargıtay 6. HD 2022/5475 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864808300)
+
 Davacı vekili, müvekkilinin S.S. ... Konut Yapı Kooperatifinin üyesi olduğunu, davacının kooperatif toplantılarına katıldığını, diğer davalıların kooperatif başkanı, onun akrabaları ve arsa sahipleri olduğunu, davacının ... Mah.
 
 …
@@ -190,6 +208,8 @@ Bu durumda mahkemece harcın tamamlanması için davacı tarafa süre verilmeli,
 SONUÇ: Yukarıda açıklanan nedenlerle Antalya Bölge Adliye Mahkemesi 11. Hukuk Dairesinin 25.12.2020 tarih ve 2019/2534 Esas, 2020/1757 Karar sayılı kararın kaldırılarak ilk derece mahkemesi kararının 1 nolu bentte gösterilen gerekçeyle davacı yararına, 2 nolu bentte yazılan gerekçeyle re’sen BOZULMASINA …
 
 ## Yargıtay 6. HD 2022/4637 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837859100)
 
 Davacı vekili, müvekkilinin kooperatif üyesi olduğunu, kura çekiliş tutanağına göre isabet eden dairenin tapusunun davalılar tarafından verilmediğini, üyelik yükümlülüklerinin yerine getirdiğini ileri sürerek tapu iptal ve tescile ve kira kaybından dolayı tazminata karar verilmesini talep ve dava etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2015/8658 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/203417000)
+
 Davacı vekili, müvekkili kooperatifin üyelerinin ihtiyaçlarını görmek amacıyla varlığını idame ettirmekte olduğunu, bu amaçla üyelerden aidat topladığını, 15.05.2003 tarihli genel kurul kararında aidat bedellerini ödemeyenler hakkında icra takibi başlatılacağına ilişkin karar alındığını, davalının aidat borcu, elektrik kabloları, alt yapı masrafları, su kuyusu masrafı, taşınmazın arsasının kepçe ile temizlenmesi masraflarını ödemediğini, 4.320,00 TL asıl alacak, 71,22 TL işlemiş faiz olmak üzere, toplam 4.391,22 TL'nin tahsili için icra takibine girişildiğini, davalının ise borca itiraz ettiğini ileri sürerek, itirazın iptali ile takibin devamını, davalının %20 icra inkâr tazminatına mahkum edilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının dava konusu tüm taleplerinin zamanaşımına uğradığını, müvekkilinin davacı kooperatife hiçbir borcu bulunmadığını, zira kooperatif üyesi de olmadığını, yasal olarak kooperatif üyeliğinin sona erdiğini, .... Noterliği'nin 04.05.2001 tarih ve 7626 yevmiye numaralı ihtarnamesi ile kooperatif üyeliğinden istifa ettiğini yazılı olarak bildirdiğini, artık kooperatifin istifayı kabul etmesi veya bir şarta bağlanmasının hukuken mümkün olmadığını savunarak, davanın reddini istemiştir.
@@ -43,6 +45,8 @@ Bu durumda, takibe konu alacaklar istifanın ulaşması ya da ihracın kesinleş
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/7540 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/123383200)
 
 Davacı, davalılardan kooperatifin ortağı iken parasal edimlerini yerine getirmediğinden bahisle ihraç edildiğini, açtığı dava sonunda ihraç kararının iptal edildiğini, ihracı kesinleşmeden diğer davalı Elif'in davacıya tahsis edilen konuta ilişkin ortak olarak kooperatife kabul edildiğini, müvekkilinin en başta taahhütte bulunduğu 120.000,00 TL'yi ödediğini, borcunun bulunmadığını ileri sürerek, kira ve diğer tazminat hakları saklı kalmak kaydı ile en başta davacıya tahsis edilen K Blok ... kat .. nolu bağımsız bölümün tapusunun iptali ile davacı adına tesciline karar verilmesini talep ve dava etmiştir.
 
@@ -66,6 +70,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacının temyiz
 
 ## Yargıtay 23. HD 2015/7353 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/161660500)
+
 Davalı ....., ...., .... ve ... vekili, indirimli tapu harcından yararlanılabilecek süre 30.06.2009 tarihinde dolmasına rağmen, davacının tapu harcını eksik olarak 24.06.2009 tarihinde ...
 
 …
@@ -77,6 +83,8 @@ Bu durumda mahkemece, davacının, üyesi olduğu kooperatife ödediği, bu koop
 SONUÇ : Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/7137 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/161543300)
 
 Davacı, davalı kooperatife yaptığı ödemeler ve belgelerle, kendisinin 200 m²'lik yani 2 paylı dükkan sahibi olmasına rağmen, bir paylı üye olarak kabul edildiğini, kendisinden az ödeme yapan ortaklara yerlerin hatalı tahsisinden zarar gördüğünü ileri sürerek, davalı kooperatifte iki paylı (200 m²'lik) üye olduğunun tespitini talep ve dava etmiştir.
 
@@ -99,6 +107,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacının tüm temyiz itirazlarını
 
 ## Yargıtay 23. HD 2015/7095 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/143964200)
+
 Davacı vekili; müvekkilinin, davalı kooperatif üyesi Y..
 
 …
@@ -119,6 +129,8 @@ ortaklara borca rağmen tapuları verilmediğinin tespiti halinde şimdiki gibi 
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/4905 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/203304100)
 
 Davacı vekili, müvekkili murisinin davalı kooperatif üyesi olduğunu, davalı kooperatif tarafından mirasçılar hakkında takibe girişildiğini ancak takibe konu borcun ödendiğini ileri sürerek, borçlu olmadığının tespiti ile takibin iptaline ve %40 kötüniyet tazminatının tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -143,6 +155,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, tarafların temyiz itirazlarının kab
 
 ## Yargıtay 15. HD 2015/3772 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/136430400)
+
 Mahkemece, davalının üstlenmiş olduğu işi eksik bıraktığının yaptırılan bilirkişi incelemesi sonucu anlaşılmış olduğu gerekçesiyle asıl davanın ıslah olunan haliyle aynen ve birleşen davanın kısmen kabulüne, davacının tazminat isteminin reddine karar verilmiş, karar davalı vekilince temyiz edilmiştir.
 
 …
@@ -155,6 +169,8 @@ Gerçekten 25 günlük teslim süreli bir işin varlığına karşın aradan 2 y
 SONUÇ:Yukarıda 1.bentte açıklanan nedenlerle davalının diğer temyiz itirazlarının reddine, 2 ve 3. bentlerde açıklanan nedenlerle temyiz itirazlarının kabulüyle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/3739 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/201138800)
 
 Davacı vekili, kooperatif aidatı ile işlemiş faizlerinin tahsiline yönelik yapılan icra takibine haksız olarak itiraz edilmesi sonucu takibin durduğunu ileri sürerek, davalının itirazının iptali ile %40 oranında icra inkâr tazminatının tahsilini talep ve dava etmiştir.
 
@@ -173,10 +189,14 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin
 
 ## Yargıtay 23. HD 2015/2185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/201089800)
+
 Somut olayda, asıl dava kooperatif aidat alacağınn tahsili amacıyla başlatılan icra takibine vaki itirazın iptali, karşı dava kooperatife fazladan yapıldığı ileri sürülen ödemelerin tahsili, birleşen davalar yine çeşitli dönemlerde biriken kooperatif aidat alacakları ile şerefiye bedellerinin tahsili için başlatılan icra takiplerine vaki itirazın iptali istemlerine ilişkin olup, asıl davada davacı-karşı davada davalı ve birleşen davalarda davacı kooperatif vekili, tüm davalara ilişkin temyiz itirazlarını ileri sürerek, hem asıl dava, hem karşı dava ve hem de birleşen davalarda verilen hükümleri temyiz ettiği halde, sadece asıl dava yönünden maktu temyiz harcı ile temyiz başvuru harcı ve karşı dava yönünden nisbi temyiz harcı yatırmış, asıl davada davalı-karşı davada davacı vekili de, her iki davaya ilişkin temyiz itirazlarını ileri sürerek, hem asıl dava ve hem karşı dava yönünden verilen hükümleri temyiz ettiği halde, asıl dava yönünden nisbi temyiz harcı ile temyiz başvuru harcı ve karşı dava yönünden maktu temyiz harcı yatırmıştır.
 Oysa, 03.04.2012 tarihinde yürürlüğe giren Hukuk Muhakemeleri Kanunu Yönetmeliği'nin 48. maddesi uyarınca süresinde temyiz kaydı yapılmış ise de, asıl davada davacı-karşı davada davalı, birleşen davalarda davacı tarafça, karşı dava yönünden bir adet temyiz başvuru harcı ile birleşen davalar yönünden ayrı ayrı maktu temyiz harcı ve temyiz başvuru harçları, yine asıl davada davalı-karşı davada davacı tarafça, karşı dava yönünden bir adet temyiz başvuru harcının yatırılması gerekmektedir. Dosya arasında anılan harçların yatırıldığına ilişkin herhangi bir belgeye rastlanmamıştır. Asıl davada davacı-karşı davada davalı, birleşen davalarda davacı vekili ile asıl davada davalı-karşı davada davacı vekili tarafından anılan harçlar yatırılmışsa buna ilişkin belgenin eklenmesi, harçları yatırılmayan davalar yönünden, taraf vekillerine yatırmaları için HUMK'nın 434/3. maddesi uyarınca muhtıra çıkarılması, sonucuna göre gerektiğinde aynı hüküm uyarınca mahkemece bir karar verilmesi, harçları yatan davalar yönünden dosyanın temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
 
 ## Yargıtay 23. HD 2015/1399 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/199646700)
 
 Davacı vekili, müvekkilinin davalı kooperatifin D4 grubu A blok 9. katta bulunan güneybatı cepheli dairesi yönünden üyeliği davadışı ...'dan devraldığını, ancak arsa sahibi ile yüklenici arasındaki inşaat sözleşmesinin feshi nedeniyle dairenin inşaatının yapılamadığını ve kooperatif tarafından kendisine teslim edilemediğini ileri sürerek, daire yerine bedeli olan 7.800.00 TL'nin 24.10.2003 tarihinden itibaren işleyecek avans faiziyle davalıdan tahsilini talep ve dava etmiştir.
 
@@ -193,6 +213,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin
 
 ## Yargıtay 23. HD 2015/1330 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/199164300)
+
 Davacı vekili, davalı ...'ın müvvekkili kooperatifin üyesi olduğunu, ancak aidat borcu ve gecikme zamlarından dolayı müvekkiline borçlu olduğunu ileri sürerek, bu bedelin faizi ile birlikte tahsilini talep ve dava etmiştir.
 
 Davalı, davacı kooperatife bir borcu olmadığının aidatlarını düzenli olarak ödediğini savunarak, davanın reddini istemiştir.
@@ -207,6 +229,8 @@ anılan yasal düzenlemeye uygun inceleme yapılmadan karar verilmesi nedeniyle 
 
 ## Yargıtay 8. HD 2015/1019 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/155552600)
+
 Davacılar vekili, tarafların evlilik birliği içinde üye olunan kooperatif vasıtası ile edinilen 1432 ada 1431-B numaralı taşınmazın muvazaalı olarak dava dışı üçüncü kişiye devredildiğini açıklayarak takas sonucunda arta kalan 158.700 TL katılma alacağı ile yazlık niteliğindeki taşınmazdan kaynaklanan katkı payı alacağının davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı vekili, yazlık niteliğindeki taşınmazda davacının katkısı bulunmadığı ve katılma alacağının ıslah ile artırılan kısmı zamanaşımına uğradığından davanın reddine karar verilmesini savunmuştur.
@@ -220,6 +244,8 @@ Dava konusu 1432 parsel 1431-B numaralı mesken niteliğindeki taşınmaz daval�
 Davalı vekilinin temyiz itirazları açıklanan nedenle kabulüyle hükmün, 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/678 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/201414800)
 
 Davacı vekili, davalıların murisi ...ın kooperatife olan borçlarından dolayı mirasçıları aleyhine... İcra Müdürlüğü'nün 2013/71 sayılı dosyası ile takip başlattıklarını, ancak davalılarca takip dosyasına haksız yere itiraz edilmesi sonucu takibin durduğunu ileri sürerek, itirazın iptaline ve takip konusu alacağın %20'sinden aşağı olmamak üzere icra inkâr tazminatına mahkûm edilmesine karar verilmesini talep ve dava etmiştir.
 

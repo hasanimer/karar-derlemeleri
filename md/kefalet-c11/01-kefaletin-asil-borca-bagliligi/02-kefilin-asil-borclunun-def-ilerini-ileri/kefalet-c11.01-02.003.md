@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2023/1093 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909988600)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkeme kararında; "...Mahkememizce dosya arasına getirtilen tüm kayıt ve belgeler, bilirkişi raporları, icra takip dosyaları ve Kayseri 3. Aile Mahkemesi'nin 2021/180 Esas sayılı dosyası bir bütün halinde değerlendirildiğinde; Kayseri 2.
 
 …
@@ -34,6 +36,8 @@ gerektiğini, kural olarak inşai davalarda ve eda davalarında hukuki yararın 
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 13/12/2022 tarih ve 2021/211 E - 2022/894 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Gaziantep BAM 11. HD 2023/1003 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952961200)
 
 Davacı vekili dava dilekçesinde özetle; davalı asıl borçlu şirket ile banka arasında ............ USD bedelli Kredi Genel Sözleşmelerine istinaden kredi kullandırıldığını, davalıların müşterek borçlu müteselsil kefil sıfatıyla imzaladığını, kredi borcunun ödenmemesi üzerine hesapların kat edildiğini, ............ yevmiye no.lu ihtarnamesi keşide edildiğini, ............. E. sayılı dosyası ile takibe geçildiği, takibe itiraz edildiğini, tüm bu nedenlerle, .............
 
@@ -52,6 +56,8 @@ Mahkemece yapılan yargılama kapsamında ticaret sicil kayıtlarının getirtil
 Eldeki dava, davacı banka tarafından asıl borçlu ve kefil olan davalılar aleyhine başlatılan icra takibine davalılar tarafından yapılan itirazın iptaline ilişkin olup, alacaklı banka asıl borçlu dışındaki diğer borçlular yönüyle kefalet ilişkisine dayanmaktadır. Bu sebeple, takibe konu edilen alacak yönüyle kefil olan davalılar bakımından kefalet şartlarının gerçekleşip gerçekleşmediğinin HMK.'nın 31.maddesi kapsamında re'sen araştırılması gerekmektedir. Mahkemece bankaya müzekkere yazılarak genel kredi sözleşmesi, kat ihtarı ve ihtara ilişkin tebliğ evrakları istenilmiş ise de bu belgeler kefil olan davalılar yönüyle davayı aydınlatmaya yeterli değildir. Bu sebeple davacı bankaya müzekkere yazılarak davaya konu edilen genel kredi sözleşmeleri kapsamında davalıların kefaletine ilişkin eş rıza belgeleri dahil tüm belgeler dosya arasına getirtildikten sonra Borçlar Kanunu 584. madde kapsamında kefalet şartlarının kefil olan davalılar yönüyle oluşup oluşmadığı değerlendirilerek sonucuna göre karar verilmesi gerekirken eksik incelemeyle karar verildiği anlaşılmıştır.
 
 ## Ankara BAM 21. HD 2022/1442 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848612100)
 
 Davalı vekili cevap dilekçesinde özetle; görev, derdestlik, husumet, hak düşürücü süre itirazı ve zamanaşımı def’inin yanı sıra müvekkili hakkında ayrıca ipoteğin paraya çevrilmesi yoluyla takip yapıldığını, hesap kat ihtarının tebliğ edilmediğini, hesabın yanlış olduğunu bildirerek davanın reddine, davacının % 20'den aşağı olmamak üzere kötü niyet tazminatına hükmedilmesine karar verilmesini istemiştir.
 
@@ -72,6 +78,8 @@ Dairemiz, TBK anlamında def'i itiraz ayrımının usul hukuk penceresinden değ
 savunmanın müteselsil kefil tarafından ileri sürülmesi gereken def'i niteliğinde olduğu, hakimin görevi gereği göz önünde tutulamayacağı ileri sürülmektedir. ( Özen, Burak, Kefalet sözleşmesi, İstanbul 2012, s. 305;) O halde hükmün düzenleniş gayesi ve koruduğu taraf menfaati, esasen davalı müteselsil kefil tarafından yargılama sırasında def'i olarak ileri sürülmemiş olması göz ardı edilerek hükmün salt emredici nitelikte düzenlenmiş olduğundan hareketle işbu düzenlemeye aykırı olarak eldeki davada olduğu gibi davalı müteselsil kefil aleyhine başlatılan ilamsız icra takibine vaki itirazın iptali istemiyle açılan davada ilk derece mahkemesince davanın kısmen kabulüne karar verilmesi üzerine üstelik istinaf kanun yoluna başvuran taraf sadece davacı olduğu halde, aleyhe hüküm kurma yasağına aykırı düşecek şekilde işbu hükme aykırılığın kamu düzenine aykırılık olarak kabulü ile yazılı şekilde davanın reddine dair sayın çoğunluk tarafından verilen karara katılmadığımdan Yargıtay'ın söz konusu bozma ilamına uyularak bozma ilamında belirtilen gerekçe doğrultusunda bir karar verilmesi gerektiği görüşünde olduğumdan sayın çoğunluğun aksi yöndeki direnme kararına katılmıyorum. 22/11/2022 …
 
 ## İstanbul BAM 12. HD 2018/522 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404603100)
 
 Buna göre itiraz sebeb ve gerekçesi ile bağlı kalınarak yapılan inceleme neticesinde ; İİK 45/1 madde uyarınca muteriz müteselsil kefil itirazında haklı olup , muteriz hakkında verilen ihtiyati haciz kararının bu sebeble kaldırılması gerekirken muteriz tarafından ileri sürülmeyen sebeblerle ihtiyati hacze itirazın kabulune karar verilmesi doğru değil ise de sonuç itibariyle ihtiyati hacze itiraz kabul edilerek ihtiyati haczin kaldırılmasına karar verilmiş olması nedeniyle gerekçe düzeltilmek suretiyle alacaklı vekilinin istinaf sebebleri yerinde görülmeyerek başvurunun esastan reddine karar verilmiştir.
 

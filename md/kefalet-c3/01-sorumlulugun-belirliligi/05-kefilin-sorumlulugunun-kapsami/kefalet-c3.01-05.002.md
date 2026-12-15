@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2011/12376 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809715300)
+
 Davacı vekili, müvekkilinin dava dışı borçlu ...’ın davalı banka ile imzaladığı krediye kefil olduğunu, bu sözleşmeden kaynaklanan bakiye borcun müvekkilince ödenerek borcun kapatıldığını, müvekkili ile hiçbir ilgisi olmadığı halde çek yaprağı başına ödemekle yükümlü olduğu miktar için aleyhine icra takibine girişilmesinin doğru olmadığını ileri sürerek müvekkilinin icra takibi nedeniyle borçlu olmadığının tespiti ile %40 kötüniyet tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı banka vekili, davacının asıl borçlu ...’ın Genel Kredi Sözleşmesine istinaden kullandığı tüm kredilere kefil olduğunu belirterek davanın reddi gerektiğini savunmuştur.
@@ -34,11 +36,15 @@ Sonuç: Yukarıda açıklanan nedenlerle hükmün davalı banka yararına BOZULM
 
 ## Yargıtay 12. HD 2008/12670 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/70176300)
+
 İcra kefili, şikayetçi 19.11.2007 tarihinde yapılan haciz sırasında zaptı borcun tamamını ferileriyle birlikte icra kefili olduğunu beyan ederek imzalamıştır. Borç miktarının bildirilmediği iddia edilmişse de; haciz zaptında borcun takip talepnamesindeki miktarı yazılı olup faiz oranı yazılmamışsa da açıkça bu dosya borcuna kefil olunduğu belirtildiğine göre tüm takip miktarıyla faiz ve oranlarıyla sorumludur. Ayrıca alacaklı temsilcisinin huzurunda yapılan bu işlem için vekilin oluru aranmaz. Bu durumda şikayetin reddine karar vermek gerekirken yazılı gerekçeyle kabulü isabetsizdir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 18. HD 2008/6657 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876292900)
 
 2- -Davacı ..., davacı yükümlü ...’un askeri liseye girişi sırasında verdiği ve ... 3. Noterliğince 6.9.1999 tarihinde 21661 yevmiye ile düzenlediği kefalet senedinde yükümlü asılın okulla ilişiğin kesilmesi halinde, yükümlü asıl adına tahakkuk edecek okul masraflarını ve bu masrafların yapıldığı tarihten itibaren tahakkuk edecek kanuni faizi toplamı olan 17.989.258.000 lirayı geçmemek üzere müteselsil kefil ve müşterek borçlu sıfatı ile ödeyeceğini taahhüt etmiştir. Mahkemece bu kefil davacı açısından sadece askeri lise masrafları ve işlemiş faizinden sorumlu tutulması gerekirken, harp okulu masraflarından da sorumlu tutulmuş olması, …
 
@@ -47,6 +53,8 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 18. HD 2007/8782 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880281100)
 
 Davacılar vekili dava dilekçesinde, yükümlü ...’nın 2001-2005 yılları arasında ... Lisesinde eğitimini tamamladıktan sonra 2005-2006 eğitim yılında Kara Harp Okulunda eğitime başladığını; ancak, 24 Ağustos 2005 tarihinde kendi isteğiyle eğitimini bıraktığını, bunun üzerine davalı idare tarafından 29.239,80 YTL asıl alacak ile 24.8.2005 tarihine kadar işlemiş 17.625,04 YTL faiz borcu olmak üzere toplam 46.864,84 YTL borç tahakkuk ettirildiğini; bildirilen bu borcun 500 YTL.sini ödediklerini, oysa yüklenme senedinde yer almayan personel ve amortisman giderinden sorumlu olmadıklarını, bu nedenle kendilerine bildirilen toplam 46.864,84 YTL borcun 26.500 YTL.sinden sorumlu olmadıklarının tespitini istemiş, mahkemece davanın reddine karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
 
@@ -59,6 +67,8 @@ Yukarıda belirtilen yüklenme senedinin kefalet kısmında davacı kefil ... �
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 18. HD 2007/8781 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880277800)
 
 Davacılar vekili dava dilekçesinde, yükümlü ...’nun 2001-2005 yılları arasında Maltepe Askeri Lisesinde eğitimini tamamladıktan sonra 2005-2006 eğitim yılında Kara Harp Okulunda eğitime başladığını; ancak, 24.11. 2005 tarihinde kendi isteğiyle eğitimini bıraktığını, bunun üzerine davalı idare tarafından 32.534,00 YTL asıl alacak ile 24.11.2005 tarihine kadar işlemiş 18.424.81 YTL faiz borcu olmak üzere toplam 50.958,81 YTL borç tahakkuk ettirildiğini; bildirilen bu borcun 500 YTL.sini ödediklerini, oysa yüklenme senedinde yer almayan personel ve amortisman giderinden sorumlu olmadıklarını, bu nedenle kendilerine bildirilen toplam 50.958,81 YTL borcun 28.000 YTL.sinden sorumlu olmadıklarının tespitini istemiş, mahkemece davanın kısmen kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
 
@@ -73,6 +83,8 @@ Yükümlü ...’nun Maltepe Askeri Lisesine girerken düzenlenen 6.8.2001 günl
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 19. HD 2006/8751 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891344600)
 
 Davalı vekili, asıl ve birleşen davada, ipoteğin dava dışı ... Sahil Ekmek Ltd.Şti'nin bankaya doğmuş ve doğacak bütün borçlarının teminatı için verildiğini, taşıt kredisi sözleşmesinin de teminatı olduğunu bildirerek davanın reddini istemiştir.
 

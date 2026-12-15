@@ -83,6 +83,8 @@ Somut olayda ilk derece mahkemesi tarafların ticari defter ve kayıtları incel
 
 ## İstanbul BAM 15. HD 2026/453 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208326400)
+
 Davalı vekili, davacının sözleşme kapsamında meydana getirdiğini ileri sürdüğü eseri ayıplı ayıplı meydana getirdiğini ve üstelik taahhüt etiği sürelere de uymadığını, davacının üstlendiği edimlerini sözleşmenin özel şartlar saşlıklı 14.2. Maddesi uyarınca 10/12/2012 tarihinde bitirmeyi taahhüt ettiğini, ancak bu tarihte edimlerini yerine getirmediğini savunarak davanın reddini talep etmiştir.
 
 …
@@ -103,6 +105,8 @@ Açıklanan nedenlerle, 6100 sayılı HMK'nın 355. madde hükmü uyarınca isti
 
 ## İstanbul BAM 14. HD 2026/109 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195466000)
+
 Davacı vekili, dava dilekçesinde özetle; müvekkilinin İskenderun ... Tesislerini, Beyoğlu 31. Noterliğinin 03/04/2007 tarih ... sayılı işlemi ile onaylı "İskenderun ...
 
 …
@@ -118,6 +122,8 @@ Bunlardan 21.10.2011 tarihli 30.000 USD tutarlı ödeme dekontunun hemen alt tar
 Birden çok muaccel borç var ise ödeme ilk olarak takip edilen borca, takip yapılmamış ise vadesi ilk önce gelmiş olan borca yapılmış sayılır. Somut olayda da davalının savunmasına dayanak yaptığı ödeme dekont tarihleri dikkate alındığında, davalının bu ödemeleri daha önceki KDV alacaklarına mahsup etmesi bu kanuni düzenlemeye uygundur. Kaldı ki davalı taraf davacı defterlerinde yer alan ödemeler dışında daha önce doğmuş olan KDV borçlarını da ödediğini dair herhangi bir belge sunmamıştır. Bu durumda davalının üzerine düşen ispat yükünü yani ödeme savunmasını kanıtlayamadığının kabulü ile davanın kabulüne karar verilmesi gerekirken ilk derece mahkemesince davanın reddine karar verilmiş olması usule ve yasaya aykırı bulunmuş bu nedenle davacı vekilinin istinaf başvurusunun kabulü gerekmiştir. Sözleşmede ve Protokolde KDV alacağının ayrıca talep edileceğinin belirtilmesine ve sözleşmede ödeme tarihlerinin belirtilmiş olmasına göre, temerrüt ihtarına gerek bulunmadığından, davacının işlemiş faiz talebinde hukuka aykırılık görülmemiştir.
 
 ## Erzurum BAM 3. HD 2026/53 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193301800)
 
 Davalı vekili cevap dilekçesinde özetle; davacı dilekçesinde ve ekinde sunmuş olduğu belgeler eksik ve gerçeği yansıtmadığını, 07/10/2019 tarihli ve ... numaralı olarak düzenlenen e-fatura ek tahakkuk kapsamında düzenlendiğini, herhangi bir yanlışlık bulunmadığını, tahakkuk formu dağıtım şirketlerince belirlenmekte olduğunu, bildirimi yapılınca müvekkili şirketçe faturalandırılıp tüketiciye bildirildiğini, bu ek tüketim bedeli, sayaç veya diğer ölçümlenemeyen elektrik tüketiminizin karşılığı olarak ya da dağıtım şirketi /tedarikçi şirket kaynaklı düzeltmeler nedeniyle belirlenen tüketim karşılığı olarak faturalandırıldığını, bu kapsamda davacı tarafça kullanılan sayaç sanayi tipi sayaç olduğunu, belirtilen sayaçlarda 3 faz koruma sistemi bulunmakta olup bunlardan her hangi bir soruna karşı tesisatı tamamını koruduğunu, arızalı olduğu dönemde elektrik tüketimi devam ettiğini ancak bu durum faturalara yansımadığını, daha sonrasında Elektrik Dağıtım Şirketi ekiplerince 6 aylık sayaç okuma süreçlerinde durum fark edildiğini ve daha öncesinde kullanım olmasına rağmen arızalı sayaç için sadece geriye dönük altı aylık (180 gün) için ek tahakkuk işlemi uygulandığını ve bu durum görevli
 perakende şirketine bildirilince faturalandırılma işlemi yapıldığını, davanın reddine karar verilmesini talep ettiği anlaşılmıştır.
@@ -163,6 +169,8 @@ ek kararın 02/07/2020 tarihinde kesinleştiği, davacının 03/11/2020 tarihind
 
 ## Kayseri BAM 6. HD 2026/27 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187226900)
+
 Hasarın teminat dışı kalabilmesi için kazanın meydana geliş şekli itibariyle sürücünün salt (münhasıran) alkolün etkisi altında kaza yapmış olması gerekmektedir. Diğer bir anlatımla sürücünün alkollü olması tek başına hasarın teminat dışı kalmasını gerektirmez. Üstelik, böyle bir durumda hasarın teminat dışı kaldığının ispat yükü TTK gereğince davacı sigortacıya düşmektedir. Yargıtay'ın yerleşik uygulamalarında; mahkemece nöroloji uzmanı, hukukçu ve trafik konusunda uzman bilirkişilerden oluşan bilirkişi kurulu aracılığıyla olayın salt alkolün etkisiyle gerçekleşip gerçekleşmediğinin, alkol dışında başka unsurlarında olayın meydana gelmesinde rol oynayıp oynamadığının saptanması gerekmektedir. (YHGK 23.10.2002 gün ve 2002/11-768-840; YHGK 7.4.2004 gün ve 2004/11-257-212; YHGK 2.3.2005 gün ve 2005/11-81-18; YHGK 14.12.2005 gün 2005/11-624-713 sayılı ilamları). Yerel mahkeme tarafından dosyamız bu durumun tespiti için bilirkişiye gönderilmiş oldukça ayrıntılı bir rapor düzenlenmiştir. Dosya içerisinde mevcut ... TARİHLİ 10 SAYFADAN İBARET HEYET RAPORUNU;
 Kazanın münhasıran alkolün etkisi altında olmadığı, bu sebeple davacı sigorta şirketinin başlattığı haksız icra takibinin iptali gerektiği sabit olmuştur. Dosya istinaf incelemesinden dönmüş, üst mahkeme kararında rapor düzenlenirken nöroloji uzmanının da dahil edilmesi ve yeni bir bilirkişi HEYETİNDEN rapor alınması gerektiğini belirtmiştir. Yerel mahkeme ise dosyayı yalnızca nöroloji uzmanına göndermiş ve 23.05.2023 tarihli tek kişilik bir bilirkişi ile rapor aldırmıştır. İş bu rapor incelendiğinde görülecektir ki tek bir bilirkişi daha önce verilen HEYET RAPORU ile tam tersi görüş bildirerek kazanın alkolün etkisiyle meydana geldiğini belirtmiştir. Yerel mahkeme tarafından sırf bu rapor doğrultusunda karar verilmiştir.
 
@@ -178,6 +186,8 @@ Dolayısıyla yerel mahkeme tarafından bu hususa ilişkin çelişki giderilmede
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 05/02/2025 tarih ve 2022/1063 E - 2025/118 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı ... vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 3. HD 2025/2203 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167629300)
 
 Esas sayılı takip dosyasında davalının yaptığı itirazın iptali ile takibin 740.000,58-TL asıl alacak, 8.682,67-TL işlemiş faiz, 1.562,88-TL faizin KDV'si olmak üzere toplam 750.246,14-TL alacağın yıllık %19,2 oranında işleyecek faiz ve faizin KDV'si yürütülmek suretiyle devamına, Kabul edilen asıl alacağın %20'si oranında icra inkar tazminatına hükmedilmesine, davalıdan tahsiline" karar vermiştir.Kararı asıl ve birleşen dava yönünden davacı karşı davalı vekili ile birleşen dosya davacı vekili birleşen dava yönünden istinaf etmiştir.Asıl dosya davalısı birleşen dosya davalı vekili istinaf dilekçesinde;...'ın bu davalar nedeniyle ciddi kazanç elde ettiğini,dosya alınan tek bilirkişi raporu ile hüküm kurulduğunu,ek rapor alınmadığını,Yargıtay kararları ile ortada olduğu üzere kaçak elektrik tüketimine dayalı olarak tahakkuk ettirilen fatura nedeniyle açılan icra takibinde somut olaya göre öncelikle davacının abonelik sözleşmesi ve tüketim endeksleri ile davalı elektrik şirketinin kaçak ve ek tahakkuk bedellerini ne şekilde hesaplandığına ilişkin belgelerin dosyaya getirtilmesi, dosyanın konusunda uzman bilirkişi heyetine verilmesi, belirlenen bilirkişi heyetince davalının davacı
 taraftan isteyebileceği kaçak ve ek tahakkuk bedelinin, Elektrik Piyasası Müşteri Hizmetleri Yönetmeliği ve bu yönetmelik gereğince yayınlanan 622 sayılı EPDK kararında belirlenen usul ve esaslarda açıklanan yönteme göre yeniden hesaplanması için rapor alınması, kaçak tespit tutanağına konu yerde ne zamandan beri çalışıldığının, kaçak kullanımın ne zaman başladığının ticaret sicili, vergi kayıtları, devir tarihi gibi araştırmalar ile kesin olarak saptanması ,keşif yapılıp tüketim ihtiyacına göre tutanakta belirtilen kaçak tüketim miktarına, ihtilafsız aynı dönemdeki tüketim miktarına göre veya aynı yörede bulunan benzer kullanım yerlerine göre, suç tarihine kadar tüketilmesi gereken enerji miktarının ve vergiler dahil cezasız usulsüz elektrik kullanım bedelinin tespitine yönelik yeterli içerik ve nitelikte bilirkişi raporu alınması gibi hususlara dikkat edilmesi gerektiğini,ancak bu hususların hiçbirine dikkat edilmeden dosya karara çıkartıldığını belirterek,asıl davanın kabulüne,birleşen davanın reddine karar verilmesi için kararın kaldırılmasını talep etmiştir.Birleşen dosya davacısı ... vekili istinaf dilekçesinde;Huzurdaki birleşen davaya konu İstanbul 5.

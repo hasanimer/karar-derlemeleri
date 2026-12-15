@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2025/1080 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165877800)
+
 Şti. arasında Sarıyer ilçesinde ... grupları kurup işletmek amacıyla 23.01.2024 tarihli alt franchise sözleşmesinin akdedildiği, diğer davalı ...'nın ise sözleşmeye ek olarak akdettiği kefalet sözleşmesi ile sözleşmeye müşterek ve müteselsil kefil olduğu, 24.01.2024 tarih ... numaralı faturasının ödenmeyen 41.311 TL bakiyesinin ve bakiye franchise bedeline hasren (şimdilik) 100 USD'nin tahsili, cezai şartın ödenmesi ve sözleşmenin feshi nedeniyle uğranılan zararların tazmininin talep edildiği görülmüştür.İlk derece mahkemesi tarafından; davacı tarafından davalının haksız feshi nedeniyle fatura alacağı, ödenmeyen franchise bedeli, cezai şart ve sözleşmenin feshi nedeniyle uğranılan zararların tazmini istemiyle davanın açıldığı ve taraflar arasındaki sözleşmenin 18.4. maddesine göre sözleşmenin feshi ve sözleşmeden kaynaklanan tüm anlaşmazlıkların tahkim yolu ile çözülmesi gerektiği hususunda taraflarca anlaşılmış olduğu gerekçesi ile tahkim ilk itirazının kabulüne ve davanın usulden reddine karar verilmiştir.İstinaf kanun yoluna başvuran davacı vekili; taraflar arasındaki sözleşmenin 18.3 maddesine göre sözleşmeden kaynaklı ihtilafların öncelikle arabuluculuk yoluyla çözülmesini
 bunda başarılı olunamazsa tahkim yoluna başvurulabileceğinin belirtildiğini, 18.4 maddesi ve sonrasında ise tarafların tahkime başvurmayı tercih etmesi halinde tahkimle ilgili genel düzenlemeleri içerdiğini, netice olarak maddi vakıada tahkime başvurunun zorunlu olmadığını savunmuştur.Taraflar arasındaki uyuşmazlıkların mahkemeler yerine hakem veya hakem kurulu tarafından çözümlenmesini öngören “tahkim” kurumu, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 407 vd. maddeleri çerçevesinde düzenlenmiş olup HMK'nın ''Tahkim itirazı'' başlıklı 413. maddesi; ''(1) Tahkim sözleşmesinin konusunu oluşturan bir uyuşmazlığın çözümü için mahkemede dava açılmışsa, karşı taraf tahkim ilk itirazında bulunabilir.Bu durumda tahkim sözleşmesi hükümsüz, tesirsiz veya uygulanması imkânsız değil ise mahkeme tahkim itirazını kabul eder ve davayı usulden reddeder.'' şeklinde düzenlenmiştir.Tahkim; istisnai ve alternatif bir uyuşmazlık çözüm yolu olduğundan dolayı tahkim sözleşmesi yahut tahkim şartının geçerliliği incelenirken öğretide ve Yargıtay kararlarında temel koşullar belirlenmiş olup tahkim anlaşması veya tahkim şartındaki uyuşmazlığın hakem veya hakem kurulunca çözümlenmesine ilişkin irade
 beyan ve açıklamasına ilişkin tahkim şartı, sözleşmenin temel unsuru olarak kabul edilmiştir.Tahkim şartı veya anlaşmasının geçerli olabilmesi için yanların, tahkim iradesini açıkladıkları tahkim şartının sözleşmede tartışma veya karışıklığa neden olmayacak biçimde açık ve kesin olarak belirtmiş olmaları zorunludur.Nitekim yerleşik Yargıtay içtihatlarında geçerli bir tahkim şartı için uyuşmazlığın kesin olarak hakem nezdinde çözümleneceğinin net bir şekilde kararlaştırmış olması aranmaktadır.Aksi halde kesin iradeyi ortadan kaldıran yahut zayıflatan kayıtların tahkim sözleşmesi veya şartını geçersiz/ hükümsüz kılacağı kabul edilmektedir. (Emsal ilam: Yargıtay 11.
@@ -31,6 +33,8 @@ beyan ve açıklamasına ilişkin tahkim şartı, sözleşmenin temel unsuru ola
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-Davacı vekilinin istinaf isteminin KABULÜ ile; 2-İstanbul 3. Asliye Ticaret Mahkemesi'nin 30/05/2025 tarih, 2025/99 E. 2025/457 K. sayılı kararının 6100 sayılı HMK'nın 353/1-a-4,6. maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2025/1070 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157333300)
 
 Davacılar vekili istinafa cevap dilkeçesi ile davalının istinaf başvurusunun reddini talep etmiştir.
 
@@ -74,6 +78,8 @@ Somut olayda; Antalya 3. İcra Müdürlüğü'nün ... Esas sayılı dosyasında
 
 ## İstanbul BAM 13. HD 2025/1022 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160544200)
+
 A.Ş arasında 29.09.2010, 28.12.2011 ve 23.10.2012 tarihinde 3 ayrı Genel Kredi Sözleşmesi imzalandığı, söz konusu sözleşmelerden 29.09.2010 tarihli Genel Kredi Sözleşmesinde, kefillerin kefalet tutarının yazılmadığı, 28.12.2011 tarihli Genel Kredi Sözleşmesinde, hem sözleşme tutarının hem de kefillerin sorumlu oldukları tutarların yazılmadığı, 23.10.2012 tarihli Kredi Çerçeve sözleşmesinde ise sadece ...k'in kefalet imzasının bulunduğu, asıl davaya konu alacak tutarının banka tarafından davalı kredi borçlusu şirkete kullandırılan ..., ..., ..., ... ve... no.lu kredilerin 28.12.2011 tarihli Genel Kredi Sözleşmesinden ... ve ... no.lu kredilerin ise 23.10.2012 tarihli Kredi Çerçeve Sözleşmesinden doğmuş olduklarının somut olaya uygun denetime elverişli bulunan 24.01.2022 tarihli bilirkişi raporu tespit edildiği, bu durumda 29.09.2010 tarihli 300.000,00-TL tutarlı Genel Kredi Sözleşmesinde, davalı karşı davacılar ... ile ...'in 300.000,00-TL lik geçerli kefaletlerinin bulunduğu, ancak 28.12.2011 tarihli sözleşmede ise sözleşmenin yapıldığı tarihte yürürlükte bulunan 818 sayılı BK'nun 484.
 Maddesi gereğince, sözleşmede herhangi bir tutar bulunmadığından davalı-karşı davacılar ... ile .... bakımından geçersiz olduğu, 23.10.2012 tarihli kredi sözleşmesinde ise davalı-karşı davacılar... ile ...'in kefaletleri bulunmadığından, takip tarihi itibariyle dava konusu kredilerden dolayı hesaplanan borçtan, davalı-karşı davacı kefillerin sorumlu tutulamayacağı anlaşıldığından asıl davada ... ve ... aleyhine açılan davanın reddine karar vermek gerekmiştir.Diğer davalılar ...A.Ş. Ve ... yönünden yapılan değerlendirmede ise; asıl davaya konu alacak tutarının davacı banka ile davalı asıl borçlu....A.Ş.
 
@@ -106,6 +112,8 @@ Ancak; Antalya 4. İcra Müdürlüğünün ... esas sayılı takip dosyasının 
 
 ## İstanbul BAM 12. HD 2025/945 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159994300)
+
 İcra Dairesi'nin ... sayılı icra takip dosyasının incelenmesinde, davacının alacaklı, davalıların borçlu, davalı şirketin ... teminatlı 23.602, 29.069 ve 31.085 karton numaralı taksitli ticari kredi borcu için 468.172,82-TL asıl alacak, 46.096,63-TL işlemiş faiz ve %66 faiz üzerinden 23/06/2019-20/08/2019 için 2.304,83-TL bsmv olmak üzere toplam 516.574,28-TL'nin tahsilinin istenildiği ve davalıların itirazı üzerine takibin durduğu görülmüştür.Yargılama aşamasında bankacı bilirkişiden alınan kök raporda, davacı ile davalı şirket arasında 03/02/2014 tarihli 38.500-TL limitli sözleşmenin akdedildiği, sözleşmeyi davalılar ...'in müteselsil kefil olarak imzaladığı, kredi ve kefalet limitinin sonradan 113.500-TL'ye çıkartıldığı; ayrıca davacı ile davalı şirket arasında 12/04/2014 tarihli 113.500-TL limitli sözleşme akdedildiği, sözleşmeyi davalılar..., ...' ve ...'ın müteselsil kefil olarak imzaladığı, kredi ve kefalet limitinin sonradan 1.250.000-TL'ye çıkartıldığı; icra takibine üç farklı kredinin konu edildiği,ilkinin ... nolu 05/04/2017 tarihinde 60 ay vadeli aylık %1,21 (yıllık 14,52) faiz oranlı 200.000-TL tutarlı, ikincisinin ...nolu 23/03/2018 tarihli 60 ay vadeli aylık %1,41
 (yıllık 16,92) faiz oranlı 150.000-TL tutarlı ve üçüncüsünün ... nolu 29/06/2018 tarihli 36 ay vadeli aylık %1,90 (yıllık 22,80) faiz oranlı 200.000-TL tutarlı taksitli ticari kredi olduğu; ... nolu krediye ait05/07/2019 tarihli ihtarda 147.784,15-TL anapara, 1.080,58-TL işlemiş faiz ve 155,12-TL olmak üzere toplam 149.019,85-TL istenildiği, ihtarın 06/07/2019 tarihinde davalılara tebliğ edildiği, temerrüdün 15/07/2019 tarihinde oluştuğu; ... nolu krediye ait 28/06/2019 tarihli ihtarda 180.713,35-TL anapara, 1.316,99-TL işlemiş faiz ve 267,52-TL olmak üzere toplam 182.297,86-TL istenildiği, ihtarın 29/06/2019 tarihinde davalılara tebliğ edildiği, temerrüdün 06/07/2019 tarihinde oluştuğu; taraflar arasındaki sözleşmenin 10. maddesine göre, temerrüt faiz oranının bankaca borçlu cari hesap şeklinde çalıştırılan kredilere uygulanan en yüksek cari faiz oranının 2 katı oranında uygulanacağı belirtilmiş ise de,Yargıtay HGK'nın 2017/19-1650 E., 2019/507 K.
 
@@ -118,6 +126,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle:Davacı vekilinin istinaf başvurusunun
 
 ## İstanbul BAM 43. HD 2025/940 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161297700)
+
 …
 
 : Dava, genel kredi sözleşmesi kapsamında kullandırılan krediden kaynaklanan alacağın tahsili istemiyle başlatılan icra takibine vaki itirazın iptali davasıdır. İstinafa gelen uyuşm.azlık temelde, kefaletin geçerli olup olmadığı, kredi borcunun davalıların kefil olduğu kredi sözleşmesinden kaynaklanıp kaynaklanmadığı ve davalıların sorumluluğunun bulunup bulunmadığı noktasındadır. Davacı banka ile dava dışı ...San. Ve Tic. Ltd. Şti. arasında 28/01/2008 tarihinde 750.000,00 TL limitli genel kredi sözleşmesi imzalanmış ve davalılar ..., ... ve ... 28/01/2008 tarihinde 750.000,00 TL limit ile; 24/11/2011 tarihinde 950.000,00 TL limitli genel kredi sözleşmesi imzalanmış ve davalılar .., ... ve ... 24/11/2011 tarihinde 950.000,00 TL limit ile; 14/09/2012 tarihlerinde 1.000.000,00 TL limitli genel kredi sözleşmesi imzalanmış ve davalı ... ve ... 14/09/2012 tarihinde, davalı ... 17/09/2012 tarihinde bu sözleşmeye aynı tarihte 1.000.000,00 TL limit ile müteselsil kefil olmuştur. Temlik eden takip alacaklısı tarafından, davalı takip borçluları hakkında, İstanbul ... İcra Müdürlüğünün ...
@@ -128,6 +138,8 @@ Bu halde, ilk derece mahkemesince yeni bir bilirkişiden rapor alınarak dava ko
 KARAR:Yukarıda açıklanan nedenlerle: 1-Davalılar vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2025/852 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142681500)
 
 Dava hukuki niteliği itibarıyla ihtiyati haciz talebine ilişkin olup, istinafa konu uyuşmazlık ise ihtiyati haciz kararına yapılan itirazın reddi kararının kaldırılması talebine ilişkindir.
 
@@ -154,6 +166,8 @@ Bank A.Ş.'ye temlikine ilişkin sözleşmenin yerine getirilmemesi sebebi ile �
 Antalya 4. Asliye Ticaret Mahkemesi'nin 25/12/2024 tarih ve ... Esas - ... Karar sayılı kararının KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2025/808 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143784700)
 
 Davalı banka vekilinin tarihli cevap dilekçesinde özetle; Takip konusu taşınmazı dava dışı ...’nın kendi asalet borçları ve kefillikten kaynaklanan üçüncü kişi ... Ltd.
 

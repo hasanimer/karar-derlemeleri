@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2012/6917 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808075700)
+
 Davalı vekili; müvekkilinin asıl borçlu şirketteki ortaklığından ayrıldığını savunarak davanın reddini istemiştir.
 
 Mahkemece; davalının 11.11.2005 tarihinde Genel Kredi Sözleşmesini kefil olarak imzaladığı, 17.12.2007 tarihli Türkiye Ticaret Sicil Gazetesinde bulunan ilan gereği hissesini devrettiği ve dava dışı asıl borçlu şirket ortaklığından ayrıldığı, dava tarihi itbarıyla şirket ortağı olmadığı, dava dışı şirketin 05.06.2008 tarihli Türkiye Ticaret Sicil Gazetesinde ünvanının değiştirildiği, yeni ünvanlı olarak şirketin yetkili müdürünün ve hissedarlarının müşterek borçlu ve müteselsil kefil sıfatıyla sözleşmeyi imzaladığı, davalının borçtan sorumlu olmadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -31,6 +33,8 @@ Dava konusu icra takibine dayanak 11.11.2005 tarihli Genel Kredi Sözleşmesi, d
 SONUÇ : Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/6261 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806540200)
 
 Davalılar ... ve ... vekili, müvekkillerinin üyesi bulunduğu ... Tarımsal Kalkınma Kooperatifinin orman ve tali ürünleri üretim ve pazarlama projesini gerçekleştirebilmek için davacı banka ile tarımsal krediler ikraz sözleşmesi imzaladığını, müvekkillerinden ...’in üç adet sözleşmede kefaletinin bulunduğunu, bunların da önemli bir kısmının geri ödendiğini, müvekkili ...’nın 27.09.2001 tarih ve 161 sayılı sözleşmede imzası bulunmadığını, takibe konu borcun hangi sözleşmeden kaynaklandığının belli olmadığını, her bir sözleşme için faiz oranı ve tutarlarının belli olmadığını bildirerek davanın reddi gerektiğini savunmuştur.
 
@@ -43,6 +47,8 @@ Mahkemece, toplanan delillere ve bilirkişi raporlarına göre, davanın kısmen
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün davalılar yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/1202 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808592700)
 
 Davacı vekili, müvekkilinin dava dışı asıl borçlu ...'in davalı bankadan kullandığı ticari krediye 20.000.00 TL limitle kefil olduğunu, bankanın alacağını ipotekle teminat altına almasına rağmen ipotekli, takip ile birlikte aynı gün hukuka aykırı olarak müvekkili aleyhine de genel haciz yolu ile takibe giriştiğini, müvekkilinin ani haczin şoku ile 3.000 TL.'lik ve 5.000 TL'lik müşteri çeklerini davalı bankaya verdiğini, bankanın ipoteğin paraya çevrilmesi yolu ile takipte 45.000 TL tahsil ettiğini kabul ve ikrar ettiğini, bankanın çek yaprağı riski nedeniyle 5.170 TL alacağı olduğu ve bundan da müvekkilinin sorumluluğunun bulunduğu yönündeki beyanının doğru olmadığını, ipotekli takipte müvekkilinin kefil olduğu limit karşılandığı için borçtan sorumluluğunun sona erdiğini, davalı bankanın kötü niyetli olduğunu ileri sürerek müvekkilinin icra takip dosyası nedeniyle borçlu olmadığının tespitine, ödemelerin istirdatına karar verilmesini talep ve dava etmiştir.
 
@@ -58,6 +64,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün davalı banka yararına BOZULMA
 
 ## Yargıtay 3. HD 2011/13366 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/962006800)
+
 Mahkemece, taşınmazın 4.11.2009 tarihinde tahliye edildiği, akdin 14.12.2009 tarihinden itibaren yenilenmediği, bu tarihten itibaren bir ay içinde dava açılması gerektiği, davanın BK.’nun 493. maddesi gereğince bir aylık hak düşürücü süre içinde açılmadığı gerekçesi ile reddine karar verilmiştir.
 
 …
@@ -70,6 +78,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 6. HD 2011/11449 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1079680900)
+
 Dava, kira alacağının tahsili için yapılan ilamsız takibe yönelik itirazın kaldırılması istemine ilişkindir.
 
 …
@@ -81,6 +91,8 @@ Davalı borçlunun takibe dayanak yapılan 1.2.2006 başlangıç tarihli ve on y
 SONUÇ: Yukarıda yazılı nedenlerle davacının temyiz itirazının kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 12. HD 2008/15232 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/70784400)
 
 Davacı Ş. ve F. B. 5661 sayılı TC.
 
@@ -211,6 +223,8 @@ Yargıtay 6. Hukuk Dairesinin 12.03.2025 tarih ve 2024/3717 E., 2025/1008 K. say
 Konkordato talep eden vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2026/694 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208366500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı arasında düzenlenen 21/02/2020 tarihli şirket hisse devri sözleşmesi kapsamında müvekkilinin hisselerini davalıya devrettiği, sözleşmenin 7.maddesi kapsamında müvekkilinin şahsi kefaletinin makul sürede kaldırılması yönünde davalının taahhütte bulunduğu, ancak dava tarihi itibariyle müvekkilinin kredi sözleşmesine ilişkin şahsi kefaletinin borcun ödenmemesi nedeniyle kaldırılmadığını, bu nedenlerle 7.maddede belirtilen 1.000.000-TL cezai şartın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 

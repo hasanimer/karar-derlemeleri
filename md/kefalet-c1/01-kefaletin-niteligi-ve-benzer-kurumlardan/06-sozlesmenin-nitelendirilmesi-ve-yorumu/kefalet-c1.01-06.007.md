@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2021/1287 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695748200)
+
 Müvekkilinin hiçbir kusuru bulunmamasına rağmen sadece bankanın basiretsiz davranması nedeni ile sahte imza ile yaratılan kefalet kaydına dayalı olarak icra tehdidi altında bırakılmış olup, müvekkilinin sadece anapara borcu olan 10.000,00,- TL yi ödeyerek müvekkil hakkında yapılan icra takibi dolayısı ile ibra edilmesine karar verilmesini talep" ettiğini, davacının iddia ettiği gibi imzayı ve borcu kabul ettikleri için uzlaşma talep edilmediğini bildirerek davanın reddine, davacının % 20 den aşağı olmamak üzere TTK hükümleri gereği basiretsiz ve özensiz davrandığından kötü niyet tazminatı ödemeye mahkûm edilmesine, yargılama giderleri ve vekâlet ücretinin davacıya tahmiline karar verilmesini talep etmiştir.İlk Derece Mahkemesince; ''Davacı banka ile dava dışı kredi borçlusu ... Ltd. Arasında 01/05/2006 tarihinde 10.000TL limitli genel nakti ve gayri nakti kredi sözleşmesi akdedildiği, ...'in bu sözleşmeyi kefil sıfatı ile imzaladığı, davacı banka tarafından 22/10/2008 tarihinde hesabın kat edildiği, Beyoğlu 22.
 Noterliğinin 22/10/2008 ve 24665 yevmiye sayılı hesap kat ihtarının davalıya tebliğ edilemediği, davalının takip tarihi 05/03/2009 tarihi itibari ile temerrüde düştüğü, kefalet limitinin 10.000 TL olarak belirlendiği, GKS nin 71. Maddesinde de temerrüt halinde bankaca borçlu cari hesap şeklinde çalıştırılan kredilere uygulanan en yüksek cari faiz oranının iki katı oranında gecikme faizi uygulanacağının kararlaştırıldığı, cari hesap şeklinde çalıştırılan kredilere uygulanan en yüksek cari faizin % 40 olarak bildirildiği bunun iki katı olan % 80 oranının temerrüt faizi olarak uygulanması gerektiği, davalı tarafından kefalet imzasına itiraz edildiği, mahkememizce aldırılan Adli tıp Kurumu Başkanlığı raporu ve bir grafolog bilirkişiden alınan raporlardan kefalet imzasının davalı ...'in eli ürünü olduğunun tespit edildiği, her nekadar CBS ce yapılan soruşturma dosyasına ibraz edilen tek kişilik grafolog incelemesine dayalı raporda;
 
@@ -46,6 +48,8 @@ Yargılama sırasında alınan bilirkişi raporunda her ne kadar kat tarihi olan
 
 ## İstanbul BAM 43. HD 2021/1064 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686986400)
+
 …
 
 : Dava, bayilik sözleşmesinin sona ermesi nedeniyle kalan sözleşme süresine isabet eden peşin satış destek priminin istirdatı davasıdır. İstinafa gelen uyuşmazlık temelde, davalı ...'ın kalan sözleşme süresine isabet eden peşin satış destek priminden davacıya karşı sorumlu olup olmadığı, geçerli bir kefaletinin bulunup bulunmadığı noktasındadır. Davacı, davalı ... Ltd. Şti. ve dava dışı taşınmaz maliki ... arasında 14/09/2010 tarihinde davalının taşınmazda 18/09/2010 tarihinden itibaren 5 yıl süre ile davacı bayii olarak faaliyette bulunması için protokol imzalanmıştır. Bu bayiilik sözleşmesi davacı tarafça keşide edilen Beyoğlu ... Noterliği'nin 17/06/2013 tarih ve ... YN'lu ihtarnamesi ile "ticari koşullarda anlaşma sağlanamadığı" gerekçesiyle feshedilmiştir. Dosya arasında bulunan bila tarihli "taahhütname" başlıklı belge ile, davalı ..., davalı ... Ltd. Şti.'nin davacı şirkete karşı doğmuş ve doğacak borçlarına karşılık 750.000,00 USD limitle müşterek borçlu ve müteselsil kefil olmayı kabul ve taahhüt etmiştir. Davacı taraf davalı ...'ın sorumluluğunu bila tarihli taahhütnameye dayandırmaktadır.
@@ -60,6 +64,8 @@ KARAR:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 13. HD 2020/1438 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/616195000)
+
 Arasında imzalandığı, davalılar ... ve ...'nin sözleşmeyi müşterek borçlu ve müteselsil kefil olarak imzaladıkları, sözleşmenin ilk sayfasında sözleşme sayısı, düzenleme tarihi ve sözleşme tutarının yazılı olmadığı, bu kısımların boş olarak bırakıldığı, sözleşmenin son sayfasında davalı kefillerin müşterek borçlu ve müteselsil kefil olarak imzalarının alındığı sayfada sadece kefillerin ad ve soyadlarının yazılı olduğu ve imzalarının atılı olduğu, kefil olunan miktarın yazılı olmadığı, kredi genel sözleşmesi limitin artırılması başlıklı sayfada da sadece müşteri ve kefillerin ad ve soyadlarının yazılı olduğu ve diğer kısımların doldurulmayıp boş olduğu görülmüştür.Davacı banka tarafından 17/07/2017 tarihli müzekkere ekinde gönderilen genel kredi sözleşmesinde ise, dava dilekçesine eklenen genel kredi sözleşmesinde boş bırakılan yerlerin doldurulduğu, sözleşme tarihinin 22/06/2012, sözleşme tutarının 2.500.000 TL., kefalet miktarınında 2.500.000 TL.
 Olduğunun yazıldığı ancak kredi genel sözleşmesi limitin artırılması başlıklı sayfada da sadece müşteri ve kefillerin ad ve soyadlarının yazılı olduğu ve diğer kısımların doldurulmayıp boş olduğu görülmüştür.Mahkemece genel kredi sözleşme aslının 22/03/2018 tarihli müzekkere ile istenilip sözleşme aslının incelendiği, sözleşme aslının dosya arasında olmadığı anlaşılmıştır.818 Sayılı B.K.nun 484. maddesinde kefalet akdinin yazılı şekilde yapılmasının yanı sıra kefilin sorumlu olacağı muayyen miktarın açıkça gösterilmesi gerektiği de öngörülmüştür. Somut olayda, davacı tarafça dava dilekçesine ve icra dosyasındaki icra takibine ekli GKS. Dava dışı asıl borçlu ... SAN. TİC. LTD. ŞTİ. için uygun görülen kredi limiti hanesinin ve tarih kısmı ile kefillerin imzalarının olduğu sayfadaki kefalet miktarı bölümünün boş olduğu, yargılama aşamasında mahkemece davacı bankadan istenilen GKS.de İse daha önceden boş olan yerlerin doldurulmuş olduğu açıkca görülmekte olup, bu husus kredi limitinin, tarih kısmının ve kefillerin imzalarının olduğu sayfadaki kefalet miktarının yazılı olduğu kısımların sonradan doldurulduğuna karine teşkil eder.
 Dolayısıyla geçerli bir kefalet sözleşmesinin bulunmadığı anlaşılmıştır.(Yargıtay 13.
@@ -69,6 +75,8 @@ Dolayısıyla geçerli bir kefalet sözleşmesinin bulunmadığı anlaşılmış
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A-Davacının istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2020/1425 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586020400)
 
 DELİLLERİN TARTIŞILMASI VE GEREKÇE Dava, hukuki niteliği itibariyle 7101 sayılı Kanun ile değişik İİK'nın 285 ve devamı maddeleri gereğince geçici mühlet ve akabinde kesin mühlet kararı verilerek konkordatonun tasdikine ilişkindir.Mahkemece, davacı gerçek kişilerin kesin mühlet ve konkordato taleplerinin reddine karar verilmiş, karara karşı davacılar vekili istinaf yoluna başvurmuştur. 2004 sayılı İİK'nın 285. maddesinde, yetkili ve görevli mahkeme düzenlenmiş, yasada iflasa tabi olan borçlu için, İİK'nın 154. maddesine atıf yapılarak ilgili maddenin birinci veya üçüncü fıkradaki yazılı yerlerdeki, iflasa tabi olmayan borçlu için yerleşim yerindeki asliye ticaret mahkemesinin yetkili ve görevli olduğu vurgulanmıştır. Somut olayda, davanın, iflasa tabi olmayan davacı gerçek kişilerin yerleşim yerindeki asliye ticaret mahkemesinde açıldığı ve 6100 sayılı Hukuk Muhakemeleri Kanunun 74. maddesinde belirtilen şekilde davacılar vekilinin konkordato ile ilgili özel yetkinin mevcut olduğu anlaşılmıştır.
 Dosya kapsamından, gerçek kişi davacıların, ortağı oldukları şirketlerin borçlarına kefil oldukları, davacıların konkordato tasdiki davasının, şirketler ile birlikte aynı dava dilekçesinde açıldığı, mahkemece İİK'nın 286. maddesinde sayılan belgelerin eksiksiz olarak sunulduğu belirtilerek davacı gerçek kişiler ve şirketler lehine 30/05/2019 tarihinden geçerli olmak üzere 3 aylık geçici mühlet kararı verildiği, 29/08/2019 tarihli duruşmada 30/08/2019 tarihinden geçerli olmak üzere geçici mühletin süresinin 2 ay daha uzatıldığı, 30/10/2019 tarihli duruşmada borçlu şirketler için 1 yıllık kesin süre verildiği, davacı gerçek kişiler yönünden ise dosyanın tefrik edilerek davacıların kesin mühlet ve konkordato taleplerinin reddine karar verildiği görülmektedir.İİK 289. maddesinde, konkordatonun başarıya ulaşmasının mümkün olduğunun anlaşılması halinde borçluya 1 yıllık kesin mühlet verileceği düzenlenmiştir. Borçlunun iyileşmesi ve konkordatonun tasdiki ihtimali "konkordatonun başarı şansı" kavramı altında ifade edilmiştir. Başarı olasılığı kavramından anlaşılan husus, konkordato projesinin gerçekleşme şansına sahip görülmesidir.
@@ -82,6 +90,8 @@ Ancak tüm kefillerin birlikte ve belirli paylarla 81.115.606,24 TL borcun öden
 
 ## İstanbul BAM 12. HD 2020/985 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/607615900)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; Davalı .... Ltd.
 
 …
@@ -94,6 +104,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 44. HD 2020/4 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/591561900)
+
 Hukuk Dairesi tarafından, TMK'nın 194.maddesinden kaynaklı Aile Konutu Şerhi ve aile konutu üzerinde kurulan İpoteğin Fekkine ilişkin talebi içeren davanın birlikte Aile Mahkemesinde görülmesi gerektiğinden, bu konuda görevsizlik kararı vermesinin usul ve yasaya aykırı olduğu için istinaf talebinin kabulüne, davacının istinaf isteğinin BK'nın 584/1. Maddesi gereğince kefalet sözleşmesinin geçersizliğine ilişkin istekle ilgili ise görevsizlik kararı yerinde görüldüğünden bu karara yönelik istinaf isteğinin esastan reddine karar verilmiştir.Görevsizlik kararı üzerine, İstanbul Anadolu 18. Asliye Ticaret Mahkemesince, Davalı banka ile dava dışı ... Ltd Şti arasında imzalanan ve diğer davalı ...'ın kefaleti bulunan 12/5/2014 tarihli genel kredi sözleşmesi incelendiğinde ...'ın 1.500.000 TL limitle ... LTd Şti 'nin kullanacağı krediye müteselsil kefil olduğu, ancak eş rızasının alınmadığı yine davalı banka ile dava dışı ... Ltd Şti arasında imzalanan ve diğer davalı ...'ın kefaleti bulunan 27/12/2012 tarihli genel kredi sözleşmesi incelendiğinde ...'ın 02/5/2014 tarihinde 3.000.000 TL limitle ...
 Ltd Şti 'nin kullanacağı krediye müteselsil kefil olduğu, ancak eş rızasının alınmadığı tespit edildiği, Kefalet miktarlarına göre, nisbi harcın davacı tarafa tamamlattırıldığı, Her iki genel kredi sözleşmesi de 6098 Sayılı Borçlar Kanunun yürürlüğe girdiği 01/7/2012 tarihiden sonra imzalanmış olup, Borçlar Kanunun 584/1.maddesine göre, kefalet sözleşmesinin geçerli olabilmesi içinde eş rızasının da alınmış olası gerektiği, alınan aile nüfus kayıt tablosuna göre davacı ile davalı ... 24/7/1989 tarihinden itibaren evlidirler. 28/03/2013 tarihinde BK 584.maddesine ek fıkra eklenerek , buna göre borçlu şirketin ortak ve yöneticileri kefaleti sırasında eş rızası aranmamaktadır. Bu durumun tespiti amacıyla borçlu ... Ltd Şti sicil kayıtları alınıp incelendiğinde ...'ın borçlu şirketin ortak yada yöneticisi olmadığı, BK. 584.maddesine göre kefalet sözleşmesi kurulurken eş rızası alınmadığından davaya konu kefalet sözleşmeleri geçersiz olduğundan davanın kabulüne karar verilmiştir.Karara karşı davalı ... Bankası A.Ş. vekili tarafından istinaf yoluna başvurulmuştur.
 
@@ -102,6 +114,8 @@ Ltd Şti 'nin kullanacağı krediye müteselsil kefil olduğu, ancak eş rızas�
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun İstanbul 18. Asliye Ticaret Mahkemesi'nin 16/05/2017 tarih ve 2017/85 E., 2017/459 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin HMK 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2019/1876 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559876800)
 
 Dava, genel kredi sözleşmesine dayalı alacağın tahsili için yapılan takipten dolayı borçlu olunmadığının tespiti davasıdır.
 
@@ -113,6 +127,8 @@ Davacı, dava dışı asıl borçlu ile temlik eden alacaklı arasında imzalana
 Hesap kat ihtarında belirtilen alacak miktarı dikkate alınarak ve müteselsil kefil davacı borçlunun kendi temerrüdü, kefalet miktarı, takipte kabul ettiği alacak, kat ihtarından sonra ancak takipten önce yapılan ödemeler dikkate alınarak bilirkişi tarafından takip tarihi itibarıyla tespit edilen miktarda borçtan davacının müteselsil kefil sıfatı ile sorumlu olduğu, bu miktarın üzerinde alacaktan sorumlu olmadığı kanaatine varılmıştır.Bu nedenle davalı alacaklının istinaf başvurusunun kısmen kabulü ile ilk derece mahkemesi kararının kaldırılmasına, davaya konu takipte dairemizce alınan bilirkişi raporunda belirlenen miktarda davacı borçlunun, davalıya borçlu olmadığı, alacaklının davacının sorumlu olduğu alacak miktarından fazla miktarda takip yaptığı anlaşılmakla davanın kısmen kabulüne, bilirkişice hesaplanan miktar kadar davacının davalıya takipten dolayı borçlu olmadığının tespitine dair yeniden karar vermek gerektiği sonuç ve kanaatine varılmakla aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 13. HD 2019/531 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/492746900)
 
 Dava genel ticari kredi sözleşmesi kapsamında kullandırılan kredilere müşterek borçlu ve müteselsil kefil olan davalılar aleyhine yapılan ilamsız icra takibine itirazın iptaline ilişkindir.
 
@@ -126,6 +142,8 @@ Maddesi ve 6100 sayılı TMK' nın 29/1.maddesi uyarınca dürüstlük kuralına
 HÜKÜM : Yukarıda açıklanan nedenlerle; Davacı vekilinin istinaf başvurusunun KABULÜ ile; 1-İstanbul 14. Asliye Ticaret Mahkemesi' nin 25/01/2018 tarih ve 2014/1475 Esas - 2018/99 Karar sayılı kararının HMK 353/1-a-6 maddesi uyarınca ORTADAN KALDIRILMASINA ve dosyanın mahkemesine İADESİNE …
 
 ## Trabzon BAM 4. HD 2019/102 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696226600)
 
 Davalılar vekili cevap dilekçesinde özetle; Davacı tarafın müvekkiller aleyhine borçlu olmadıkları alacak iddiası ile yapmış oldukları takiplerin taraflarınca yine süresinde itirazla durdurulduğunu, davacının alacak iddiasının bankanın müvekkili ile yapmış bulunduğu iddia edilen genel ve gayri nakdi kredi sözleşmesine dayandığını, davacı alacaklı bankanın müvekkillere kullandırmış olduğu kredilere ilişkin bir takım sözleşmelere imza attırılmış, bu imza atım aşamasının sonrasında müvekkillerinin kullanmış oldukları krediler ödenmiş ve kapatılmış olmasına rağmen daha sonra müvekkiline tekrar kredi kullandırıldığından bahisle hiçbir kredi çeşitlendirilmesi dikkate alınmayarak ödenmiş olan kredinin hiç ödenmemiş gibi ve kredi sözleşmesinde boş olan alanların tarih miktar ve taraf isimleri davacı banka tarafından sonradan doldurulduğunu, bu nedenlerle davalı müvekkillerin borçlu olmadığının tespiti ile davanın reddine davacı alacaklının kötü niyetli olması sebebiyle %20 oranında icra inkar tazminatına mahkum edilmesini talep etmiştir.
 

@@ -78,6 +78,8 @@ Ayrıca, temyize konu Bölge İdare Mahkemesi kararında, dava konusu işlemin "
 
 ## Danıştay 8. D. 2024/416 E., 2025/9899 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203374600)
+
 İlk Derece Mahkemesi kararının özeti:... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; İstanbul ili, Üsküdar ilçesi, ...
 
 …
@@ -90,6 +92,8 @@ Ayrıca, temyize konu Bölge İdare Mahkemesi kararında, dava konusu işlemin "
 
 ## Danıştay 8. D. 2022/7641 E., 2025/8019 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194694600)
+
 Dava konusu edilen ağaçlandırma bedeli de ormanlık alanda maden işletme için davacıya verilen izne ilişkin olarak tahsil edilen bir bedel olduğundan, uyuşmazlığın bu kapsamdaki mevzuat hükümlerine göre çözümlenmesi gerekmektedir.
 
 …
@@ -97,6 +101,8 @@ Dava konusu edilen ağaçlandırma bedeli de ormanlık alanda maden işletme iç
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2023/2457 E., 2025/7801 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192469000)
 
 İlk Derece Mahkemesi kararının özeti: .... İdare Mahkemesince verilen ... tarih ve E:...
 
@@ -120,6 +126,8 @@ E:..., K:... sayılı kararda; 6831 sayılı Kanun'un 17. maddesinin 3. fıkras�
 
 ## Danıştay 8. D. 2022/4273 E., 2025/7727 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192098400)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; ...
 
 …
@@ -133,6 +141,8 @@ Elkonulan mallar, Türk Ceza Kanunu hükümlerine göre müsadere edilir. (...)"
 b) İstinaf başvurusunun kısmen reddine (davacının idare nezdinde bulunan teminat mektuplarının iadesine karar verilmesi istemi yönünden davanın incelenmeksizin reddine ilişkin İdare Mahkemesi kararı yönünden) ilişkin kısmının ONANMASINA …
 
 ## Danıştay 8. D. 2023/3429 E., 2025/7006 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189321500)
 
 DANIŞTAY TETKİK HÂKİMİ ...'İN DÜŞÜNCESİ :
 İlk derece Mahkemesi kararında yer verilen "arazi izin bedelinin, izin başlangıç tarihi esas alınarak bildirime gerek kalmaksızın her yıl defaten izin sahibi tarafından ödeneceği ve müteakip yıllara ait arazi izin bedeli bedel artış katsayısı (BAK) oranında arttırılmak suretiyle izin sahibi tarafından bildirime gerek kalmaksızın ödenmeye devam edileceği hususu dikkate alındığında, ilk tespit sonucu belirlenen bedelin yıllara sâri olarak etkisinin devam edeceği, bu doğrultuda davalı İdarece yapılacak bu tespitin önem arz ettiği ancak dava dosyasına ibraz edilen bilgi ve belgeler ile davalı idarenin savunması içeriğinden davalı İdarece arazinin (herhangi bir firma yada davacı tarafından) madencilik faaliyetine başlanmadan önceki doğal yapısının, meşçere tipinin ve orman yoğunluğunun somut olarak ortaya konulamadığı, bu konuda gerçekleştirilen herhangi bir tespitin olmadığı bu doğrultuda ekolojik denge katsayısının ''2'' olarak belirlenebilmesi için sahanın işletme öncesi ''%71 ve üstü kapalı ormanlar ve ağaçlandırma sahaları'' kriterine uygun olması gerektiği, davaya konu sahanın madencilik faaliyetinden önceki yapısı ve halihazırdaki yapısının tespit edilerek aradaki farkın somut
@@ -149,6 +159,8 @@ ağaçlandırma bedelinin ve ağaçlandırılan bu alanın üç yıllık bakım 
 
 ## Danıştay 8. D. 2021/4383 E., 2025/5896 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180108000)
+
 Her ne kadar dava konusu işlemde, 16.091 m2 lik alan için "2016 yılı öncesi ağaçlandırma bedeli" ifadesine yer verilmişse de ilk derece Mahkemesinin ara kararına verilen cevaptan, izin devri istenilen orman izni için daha öncesinde ağaçlandırma bedeli ödendiğine dair belge bulunmadığı, ağaçlandırma bedeli hesabının, izin olurunun düzenlendiği 2016 yılı birim fiyatı üzerinden hesaplandığı anlaşılmaktadır.
 
 …
@@ -156,6 +168,8 @@ Her ne kadar dava konusu işlemde, 16.091 m2 lik alan için "2016 yılı öncesi
 b) Dava konusu işlemin, 16.091 m2 lik kısmı için idarece istenilen 2016 yılı öncesi arazi izin bedeli yönünden verilen iptal kararının ONANMASINA …
 
 ## Danıştay 8. D. 2020/4507 E., 2025/4962 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170385500)
 
 Uyap üzerinden yapılan incelemede, Yargıtay .... Hukuk Dairesinin ... tarih ve Esas:..., K:... sayılı kararı üzerine ilgili mahkemece eksikliklerin giderilerek dosya temyizen incelenmek için yeniden Yargıtay .... Hukuk Dairesine gönderildiği, anılan Dairece verilen...tarihli E:..., K:... sayılı karar ile ilk derece mahkemesi kararının, eksik inceleme ve araştırmaya dayandığı sonucuna varılarak kararın bozulmasına karar verildiği, dosyanın bozma üzerine mahkemesine gönderilerek, ... Asliye Hukuk Mahkemesinin E.... esasına kaydedildiği,...
 Asliye Hukuk Mahkemesi'nin ... tarihli E...., K:... sayılı kararı ile dava konusu taşınmazın evveliyatı itibari ile özel mülkiyete konulu tapulu bir taşınmaz olduğu, tapu kaydının 1957 yılında oluşturulduğu ve bu kayda istinaden 1970 yılında kesinleşen kadastro çalışmalarında tespite esas alındığı, icra edilen keşif neticesinde dava konusu taşınmazın 2000 yılında kesinleşen orman tahdit çalışması içerisinde kaldığı, ancak öncesi itibarıyla orman olmayan ve özel mülk olarak tapuda kayıtlı bir yerin, sonradan kamulaştırma yapılmaksızın ağaçlandırılmasının taşınmazı kamu malı haline getirmeyeceği ve bu kapsamda davacı tarafından yapılmış bir kamulaştırma işleminin de bulunmadığı, sonrasında ağaçlandırılarak orman vasfı kazandırılan özel mülkiyete tabi taşınmazın bu haliyle orman sayılamayacağı ve bu şekilde taşınmazın özel mülkiyete tabi olma niteliğini ortadan kaldıramayacağı sabit olduğundan davacı ... Orman İşletme Müdürlüğü'nün sübut bulmayan davasının reddine karar verilmesi üzerine anılan karar ilgili idarece temyiz edilmiş ve gelinen bu aşamada Yargıtay ... Hukuk Dairesinin E:...... esasına kaydedilerek temyiz isteminde bulunulmuştur.
@@ -166,6 +180,8 @@ Açıklanan nedenlerle, ... İdare Mahkemesinin ... tarih ve E:..., K:... sayıl
 
 ## Danıştay 8. D. 2021/1413 E., 2025/4403 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169065800)
+
 6292 sayılı Orman Köylülerinin Kalkınmalarının Desteklenmesi ve Hazine Adına Orman Sınırları Dışına Çıkarılan Yerlerin Değerlendirilmesi ile Hazineye Ait Tarım Arazilerinin Satışı Hakkında Kanun'un "Hak sahibi, başvuru ve doğrudan satış" başlıklı 6. maddesinin 1. fıkrasında; belirtilen şartlarda bu taşınmazları satın almak için süresi içerisinde idareye başvuran ve idarece tespit edilen satış bedelini itiraz ve dava konusu etmeksizin kabul edenlerin bu Kanuna göre hak sahibi sayılacağı, 2. fıkrasında, 2/B alanlarında bulunan taşınmazlar hakkında bu Kanunun yürürlüğe girdiği tarihten sonra düzenlenecek güncelleme listelerine veya kadastro tutanaklarına ya da kesinleşmiş mahkeme kararlarına göre oluşturulacak tapu kütüklerinin beyanlar hanesine göre; bu taşınmazların 31/12/2011 tarihinden önce kullanıcısı ve/veya üzerindeki muhdesatın sahibi olarak gösterilecek kişilerden bu taşınmazları satın almak için süresi içerisinde idareye başvuran ve idarece tespit edilen satış bedelini itiraz ve dava konusu etmeksizin kabul edenler de hak sahibi sayılır, 3. fıkrasında; hak sahiplerinden birinci fıkra kapsamında olanların bu Kanunun yürürlüğe girdiği tarihten itibaren altı ay içinde, ikinci
 fıkra kapsamında olanların ise, güncelleme listelerinin tescil edildiği veya kadastro tutanaklarının kesinleştiği tarihten itibaren sekiz ay içinde idareye başvurarak, bu taşınmazların bedeli karşılığında kendilerine doğrudan satılmasını isteyebilecekleri, 8. fıkrasında; satış bedelinin peşin veya taksitle ödenebileceği, satış bedelinin tamamının peşin ödenmesi hâlinde yüzde yirmi, en az yarısının ödenmesi hâlinde yüzde on oranında indirim uygulanacağı ve bu bedellerin idarece yapılan yazılı tebligat tarihinden itibaren en geç üç ay içinde ödeneceği, tebliğ edilen satış bedeline itiraz edilemeyeceği ve dava açılamayacağı, 12. fıkrasında, Bu maddeye göre hak sahiplerine doğrudan satılması gereken taşınmazlardan ağaçlandırılmak üzere Orman Genel Müdürlüğüne tahsis edilen, kamu hizmetlerine ayrılan veya bu amaçla kullanılan ya da Maliye Bakanlığınca belirlenen taşınmazlar ile ilgili idarelerce bu Kanunun yürürlüğe girdiği tarihten itibaren en geç üç ay içerisinde idareye bildirilmesi şartıyla özel kanunlar gereğince değerlendirilmesi gerekenler ile içme ve kullanma suyu havzalarında maksimum su seviyesinden itibaren üç yüz metrelik bant içerisinde kalan yerler hak sahiplerine
 satılmaz. Bu taşınmazların yerine istenilmesi hâlinde hak sahiplerine, hak sahibi oldukları taşınmazın rayiç değerine eşdeğer öncelikle aynı il sınırları içerisinde bulunan 2/B alanlarındaki taşınmaz, bu maddenin dördüncü fıkrasına göre hesaplanacak satış bedeli karşılığında doğrudan satılabilir. 13. fıkrasında; hak sahiplerinden idarenin teklifini kabul etmeyenlerin doğrudan satış hakkından yararlanamayacakları, başkaca talepte bulunamayacakları, hak ve tazminat talep edemeyecekleri ve dava açamayacakları yolunda" şeklinde düzenlenmiştir.
@@ -175,6 +191,8 @@ satılmaz. Bu taşınmazların yerine istenilmesi hâlinde hak sahiplerine, hak 
 Dava konusu Milli Emlak Genel Tebliği'nin 9. maddesinin 3. fıkrasının oybirliği ile İPTALİNE …
 
 ## Danıştay 6. D. 2019/12045 E., 2025/3758 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191416700)
 
 Davacı tarafından İzmir- Manisa Planlama Bölgesi 1/100.000 ölçekli Çevre Düzeni Planında genel olarak 1/25.000 ölçekli Çevre Düzeni Planı kararlarının göz önüne alınması gerektiği ileri sürülmüş ise de, dava konusu planın üst ölçekli çevre düzeni planı olması ve plan kademelenmesi açısından alt ölçekli planları yönlendirebilecek yeni ve farklı stratejik mekansal kararlar üretilebilecek nitelikte olması nedeniyle 1/25.000 ölçekli plan ile tamamıyla örtüşmesi ve her kararında bu plana uygun olması gibi bir zorunluluk bulunmadığından davacının bu iddiasına itibar edilmemiştir.
 

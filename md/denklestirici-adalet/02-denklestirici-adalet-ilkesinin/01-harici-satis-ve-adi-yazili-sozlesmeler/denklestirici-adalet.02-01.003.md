@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2010/4915 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/546595300)
+
 Davacı vekili; 6570 ada 45 parsel olarak davalı adına kayıtlı taşınmaz üzerinde bulunan ve gene davalı tarafından yapılan binadaki 10 nolu bağımsız bölümün, vekil edeninin binanın yapımı sırasında davalıya verdiği 23000 Amerikan Doları katkı bedeli karşılığında davalı tarafından 2000 yılında na tamam şekliyle vekil edenine satılıp teslim edildiğini, vekil edeninin bu meskeninin bitirilerek oturulabilir hale getirilmesi için 3000 Dolar masraf yapıldığını ve o tarihten beri vekil edeninin tasarrufu altında bulunduğunu ileri sürerek, dava konusu taşınmaza ait davalı adına olan tapu kaydının iptali ile meskenin vekil edeni adına tapuya tesciline karar verilmesini istediklerini, bu istekleri kabul edilmediği takdirde dava konusu taşınmazın dava tarihindeki değerinin belirlenmesini ve belirlenecek bu bedelin davalıdan alınarak vekil edenine verilmesini istediklerini bildirmiş; daha sonra ıslahla bedele ilişkin isteklerinin 90000 TL olduğunu açıklamıştır.
 
 Davalı vekili ise; dava konusu taşınmazın edinilmesinde ve üzerinde bulunan binanın yapımında davacının maddi bir katkısının bulunmadığını, taraflar arasında yapılmış bir satış sözleşmesinin olmadığını, vekil edeninin kardeşi olan davacının dava konusu meskeni 5.7.2000 tarihinden beri haksız bir biçimde işgal ettiğini belirterek; davanın reddine karar verilmesini savunmuştur.
@@ -35,6 +37,8 @@ Geçerli bir sebebe dayanmaksızın bir kişinin malvarlığından diğerinin ma
 Davacı vekilinin hükmün esasına, davalı vekilinin ise hükmün avukatlık ücretine ilişkin olan temyiz itirazları bu bakımdan yerinde olduğundan kabulü ile usul ve yasaya aykırı bulunan hükmün HUMK.nun 428. maddesi uyarınca BOZULMASINA bozma sebebine göre; davacı vekilinin diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına ve 17 …
 
 ## Yargıtay 8. HD 2010/2925 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/518190600)
 
 Davacı vekili dava dilekçesinde; davalı adına tapuda kayıtlı bulunan 719 ada 28 parsel sayılı taşınmazın 200 m2 lik kısmına isabet eden ve ekli planda 27 numarayla belirlenen üzerinde vekil edenine ait binanın bulunduğu taşınmaz bölümünün tapu kaydının iptaliyle vekil edeni adına tapuya kayıt ve tesciline, aksi takdirde fazlaya ilişkin haklar saklı kalmak üzere arsa ve bina bedeli karşılığı olarak şimdilik 20.000 YTL maddi tazminat ve 10.000 YTL manevi tazminatın yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -59,6 +63,8 @@ Davalı vekilinin alacağa ilişkin temyiz itirazları yerinde bulunmadığında
 
 ## Yargıtay 13. HD 2009/1810 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/832038800)
+
 Davacı, davalıdan 24.2.2004 tarihli sözleşme ile haricen bir daire satın aldığını,sözleşme tarihinde hazine adına kayıtlı olan taşınmazın 10.8.2004 tarihinde davalı adına tapuda tahsisi yapılmasına rağmen devrini vermediğini ileri sürerek uğradığı zararın tahsiline karar verilmesini istemiş;12.3.2008 tarihinde verdiği ıslah dilekçesiyle de 21.000 YTL nın ödetilmesini istemiştir.
 
 Davalı,haricen düzenlenen sözleşmenin geçersiz olduğunu,davacıdan aldığı 15.000 YTL satış bedeline karşılık teminat senedi verdiğini,senedin İade edilmesi halinde aldığı parayı ödemeye hazır olduğunu savunmuştur.
@@ -74,6 +80,8 @@ Tapulu taşınmazın harici satışı(MK.706, BK 213, Tapu Kanunu 26 md.)uyarın
 SONUÇ:Yukarıda birinci açıklanan nedenlerle tarafların diğer temyiz itirazlarının reddine,temyiz olunan kararın ikinci bentte açıklanan nedenle davacı yararına,üçüncü bentte açıklanan nedenle de davalı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2008/6910 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858095000)
 
 Dava, harici taşınmaz satış sözleşmesi ile satılıp davacı yanca üzerinde bağımsız bölüm inşa edilen taşınmazın tapuda pay devri yapılmamasından kaynaklanan alacak istemine ilişkin olup, mahkemece davanın kısmen kabulüne dair verilen karar davalı yanca temyiz edilmiştir.
 

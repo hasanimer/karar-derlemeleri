@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2023/558 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893400000)
+
 İlanda bulunan önemli hususlardan birisi de alacaklarını bildirmeyen alacaklıların bilançoda kayıtlı olmadıkça konkordato projesinin müzakerelerine kabul edilmeyeceklerinin ihtar edilmesidir... Başvuruları alan komiserin, alacaklıların kimlik bilgilerini, adreslerini, başvuru tarihlerini, alacak sebebini ve miktarını, rehinli alacakların rehin dışında kalmış kısmını, varsa imtiyazlarını gösteren bir liste oluşturması gerekmektedir. Yabancı para cinsinden olan alacakların Türk Lirasına çevrilerek listeye geçirilmesi gerekmektedir. Komiser, bildirilen alacakları kayıt etmeden önce borçlunun bu alacaklar hakkındaki görüşlerini de alır ve borçlunun kabul etmediği alacaklar, çekişmeli alacak olarak kayıt edilir. Borçlu, bildirilen alacakları kabul edeceği gibi, kısmen veya tamamen reddedebilir. Alacak taleplerini reddeden borçlunun, ret sebeplerini de belirtmesi gerekmektedir... Bu şekilde oluşan çekişmeli alacakların konkordatoya katılıp katılmayacakları, katılacaklarsa da hangi oranda katılacakları konkordatoyu inceleyecek mahkeme tarafından belirlenecektir (m. 302 f.6) (Kale, Serdar, İstanbul Medipol Üniversitesi Hukuk Fakültesi Dergisi 5, 2018 s.
 240,242).Alacakları çekişmeli hale getirme yetkisi borçluya aittir. Borçludan gerek 15 günlük sürede bildirilen alacaklar hakkındaki (İİK 300) gerekse bu süre geçtikten sonra bildirilen alacaklar hakkında görüşü sorulur. Komiser bilahare alacaklar toplantısına vereceği raporda alacakların muvazaalı olup olmadığı konusunda görüşünü bildirir (İİK. 300/2.Cümle) (Pekcanıtez/Erdönmez, Konkordato shf:57) Çekişmeli veya geciktirici koşula bağlı yahut belli olmayan bir vadeye tabi alacakların hesaba katılıp katılmaması ne ve ne oranda katılacağına mahkeme karar verir şu kadar ki bu iddialar hakkında ileride mahkemece verilecek hükümler saklıdır. Bu halde alacağının borçlu tarafından itiraz edilen alacaklı konkordato müzakerelerine katılmak için konkordatoyu inceleyen mahkemeye başvurabilir. Mahkeme dilekçe üzerine alacağın varlığını ve miktarını yaklaşık ispat derecesiyle tespit ederek karar verir. Bu karar maddi anlamda sonuç doğurmayıp sadece nisaba katılıp katılmamaya etkili bir karardır.
 
@@ -34,6 +36,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Alacaklılardan ... v
 
 ## Ankara BAM 21. HD 2023/546 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890007700)
+
 Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, müvekkili şirketlerden ... ile davacı banka ... Şubesi arasında Genel Kredi Sözleşmesi imzalandığını ve bu sözleşme uyarınca kredi kullandırıldığını, diğer davalı ... ...
 
 …
@@ -45,6 +49,8 @@ Maddelerindeki faize ilişkin sınırlamaların ticari işlerde geçerli olmadı
 
 ## İstanbul BAM 17. HD 2023/493 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891974600)
+
 İflas idaresi tarafından, iflas masasına kaydı talep edilen alacak ile ilgili verilen karar incelendiğinde, İstanbul ... İcra Müdürlüğünün..., ... ve ... Esas sayılı takip dosyalarında, tahsil harçlarının da borca ilave edildiğini, ancak tahsil harcının alacak olarak yazdırılamayacağından 1.294.465,59 TL tutarındaki kayıt kabul talebinin reddine; İstanbul ... İcra Müdürlüğünün ... Esas sayılı dosyanda işletilen %94,5 oranındaki temerrüt faiz oranının TBK'nun 122/2 maddesinde öngörülen yıllık azami temerrüt faiz oranını aşması nedeniyle hesap tablosunda toplam faiz miktarı olarak belirtilen 4.273.656,03 TL'lik kısmının reddine; aynı gerekçelerle İstanbul ... İcra Müdürlüğünün ... Esas sayılı dosyasındaki 3.127.980,66 TL ve İstanbul ... İcra Müdürlüğünün ...
 Esas sayılı dosyasındaki 5.439.149,42 TL'lik kısmın reddine; bakiye 15.591.398,08 TL'lik kısmın kabulü ile sıra cetvelinde 4. sıraya kaydının yapılmasına, gayrinakdi alacaklarla ilgili talep edilen 354.803,37 TL alacağın ilgili teminat mektubundan doğan 282.023,37 TL'lik kısmının kabulü ile şarta bağlı alacak olarak sıra cetveline kaydının yapılmasına; çek karnelerinden kaynaklanan 187.440,00 TL'lik gayrinakit alacağın, dayanak olarak sunulan belgelerin yetersiz olması ve yargılamayı gerektirmesi, çek koçanlarına ilişkin teslim belgesinin bulunmaması ve ilgili tutarın tespit edilememesi nedeniyle 72.780,00 TL'lik kısmının reddine oybirliği ile karar verilmiştir. Davacı bankanın Maslak Şubesi ile müflis şirket arasında 08/10/2010 tarihli 1.575.000,00 TL limitli, 01/11/2010 tarihli 250.000,00 TL limitli, 25/04/2011 tarihli 4.050.000,00 TL limitli ve 19/07/2012 tarihli 6.555.500,00 TL limitli Genel Kredi ve Teminat Sözleşmesi imzalandığı, dava dışı ... AŞ ile ... Tic. AŞ'nin bu sözleşmelere kefil olduğu, ayrıca davacı bankanın Maslak Şubesi ile dava dışı ... San. Tic.
 AŞ arasında imzalanan 08/10/2010 tarihli 2.030.000,00 TL limitli, 01/11/2010 tarihli 500.000,00 TL limitli, 25/04/2011 tarihli 3.350.000,00 TL limitli ve 19/07/2012 tarihli 4.952.750,00 TL limitli Genel Kredi ve Teminat Sözleşmesi ile yine davacı bankanın Maslak Şubesi ile dava dışı ...
@@ -53,6 +59,8 @@ AŞ arasında imzalanan 08/10/2010 tarihli 2.080.000,00 TL limitli, 01/11/2010 t
 Somut davada, davalı, matbu olarak düzenlenen genel kredi sözleşmelerinin tek taraflı olarak davacı banka tarafından hazırlandığını ve sözleşme içeriğinde yer alan faiz oranları ile diğer rakamsal unsurların genel işlem şartı niteliğinde olduğunu belirterek genel kredi sözleşmelerine dayanılarak işletilen faiz oranının fahiş olduğunu savunmuştur. İstinaf sebebine göre yapılan değerlendirmede, her ne kadar davalı, davacı banka tarafından kredi ve kefalet sözleşmeleri nezdinde öngörülen faiz oranlarının fahiş olduğunu ileri sürmüş ise de, tacir olan tarafların sözleşmede kararlaştırdıkları temerrüt faizi oranı ve buna göre bilirkişi heyeti tarafından iflas tarihi itibari ile yapılan hesap bakımından usul ve yasaya aykırılık bulunmadığı anlaşılmakla bu anlamda davalının istinaf sebepleri yerinde görülmemiştir.
 
 ## Ankara BAM 21. HD 2023/461 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882200200)
 
 Davacılar vekili dava dilekçesinde özetle; müvekkili ...'nun diğer müvekkili şirketin sahibi olduğunu, dava dışı ...
 
@@ -78,6 +86,8 @@ Davacılar vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğin
 
 ## Ankara BAM 21. HD 2023/181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868368300)
+
 Mahkemece; aleyhine açılan dava tefrik edilen davalı ... Üniversiesi ile davalı banka arasında akdedilen genel kredi sözleşmesinde davacıya atfen atılan imzanın mevcut olduğu, davacının kefaletinin TBK'nun 586. maddesinde yer alan geçerlilik koşullarına uygun bulunduğu, imza itirazının maddi ve hukuki dayanaktan yoksun olduğu, yargılama aşamasında bankacı bilirkişiden alınan ek rapor dikkate alındığında davacının dava konusu davalı bankanın keşide ve tebliğ ettiği ihtarnameye konu 5.153,90 TL POS ücreti haricinde kalan dava konusu diğer alacak kalemleri yönünden borçlu olmadığının anlaşıldığı gerekçesiyle davanın kısmen kabulüne, davacının davalıya Üsküdar 21.
 
 …
@@ -89,6 +99,8 @@ Dava; genel kredi sözleşmesine istinaden gönderilen hesap kat ihtarnamesi ned
 Yargılama aşamasında bankacı bilirkişiden dosya üzerinde yapılan inceleme sonucunda alınan kök ve ek raporda, taraflar arasında akdedilen genel kredi sözleşmesinin 34. maddesinde davalının asıl borçludan teminat mektup bedellerinin deposunu talep etme hakkı düzenlenmişse de kefile ilişkin bir hüküm bulunmadığı, davalı bankanın çek ve teminat mektup bedellerinin depo edilmesini davacıdan talep edemeyeceği, davalının verdiği 15/01/2016 tarihli ibra yazısında gayri nakdi borçların depo edildiğinin yazılı bulunduğu, davacının borcunun olmadığı, teminat mektup komisyon alacağına davalının sunduğu ekstrelerde rastlanmadığı, borcun bulunmadığı, davacının davalıya sadece hesap kat ihtarnamesinde yer alan 5.153,90 TL pos ücreti borcu bulunduğu yönünde kanaat bildirilmiştir.
 
 ## İstanbul BAM 12. HD 2023/64 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853301000)
 
 Dava, genel kredi sözleşmesinden kaynaklanan teminat mektubu komisyonlarından doğan alacağın tahsili ve 450-TL teminat mektubu bedelinin depo edilmesi amacıyla başlatılan takibe yönelik itirazın iptali istemine ilişkindir.
 
@@ -103,6 +115,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle:Davacı vekilinin istinaf başvurusunun
 
 ## İstanbul BAM 12. HD 2022/1679 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830820100)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, temlik eden ... A.Ş. temlik alan ...
 
 …
@@ -115,6 +129,8 @@ Temlik sözleşmesinde,borçlu (SGS şirketi) nakit alacağın tüm teminatları
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne; Bakırköy 6. Asliye Ticaret Mahkemesi'nin 15/09/2022 Tarih 2021/886 Esas - 2022/752 Karar sayılı kararın HMK'nun 353(1)a-4 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye GÖNDERİLMESİNE" Davacı tarafından yatırılan 80 …
 
 ## Ankara BAM 21. HD 2022/1453 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854625100)
 
 Davacı vekili dava dilekçesinde özetle; borçlu ... A.Ş. İle müvekkili bankanın ...
 
@@ -134,6 +150,8 @@ ipoteklerin davalı ...'in kefaletinden kaynaklanan borçlarının teminatını 
 
 ## İstanbul BAM 13. HD 2022/1386 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815273800)
+
 A.Ş ye verilen teminat mektubu esas Borçlu Şirket ile muhatap şirket arasında yapılan inşaat sözleşmesine dayandığını, inşaat Sözleşmesine göre ise, teminatın nakde çevrilmesinin ön koşulu yüklenicinin edimini yerine getirmesi koşuluna bağlı olup, yüklenici edimini sözleşmeye uygun yerine getirmediğinden tahsil kabiliyeti olmadığını, bu bakımdan alacak likit olmadığından davaya konu takip talebi yoluyla takip edilemeyeceğini, henüz nakde çevrilmemiş teminat mektupları ve akreditif bedellerinin depo edilmesine ilişkin talebin ise yerleşmiş yargı kararlarına göre hukuki dayanağı olmadığını, (19. HD 21.9.2004, 293/8986 (Deynekli/Kısa s.738); 19. HD 2.7.2001, 1147/5122 (Uyar, c.3, s.4363-4364).
 Ayrıca dava istemlerinden bir diğeri olan henüz tazmin edilmeyen mektup bedellerinin depo edilmesinin borçlusu müvekkilleri değil, lehine teminat mektubu verilen ve kontrgarantiyi amir sıfatıyla imzalayan kredi borçlusu olduğunu, bu hususun incelenmediğini,Esas borçlunun borcunu ödeyemez duruma düşmesinde alacaklı kusurunun bulunup bulunmadığının, bir başka deyişle, hukuki geçerli bir temerrüdün gerçekleşip gerçekleşmediğinin kefiller açısından değerlendirilmeksizin TBK 20-25 hükümleri uyarınca geçerli olmayan sözleşme maddelerini esas alarak müvekkillerinin sorumlu tutulması hukuka aykırı olduğunu, Müvekkilleri Genel Kredi Sözleşmesi maddeleri uyarınca müşterek borçlu müteselsil kefil kabul edildiği fakat davacı talebinin, Alacaklının Kefilin Güvencelerine TBK’nun 592 Maddesindeki özen yükümlülüğünü gösterip göstermediği açısından, değerlendirilmediğini, Açıklanan fer’i nitelikteki kefalet Kefile, borçlunun alacaklıya karşı ileri sürebileceği bütün def’ileri, alacaklıya karşı ileri sürme hakkını vereceğini, (TBK 591 m.f.1) ayrıca alacaklıya karşı TBK’nun 592.
 
@@ -145,6 +163,8 @@ P.) BK 592/1. maddeye göre alacaklı, kefalet sırasında var olan veya daha so
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı ... terekesi tasfiye memurunun istinaf başvurusunun 6100 sayılı HMK' nın 352 maddesi gereğince USULDEN REDDİNE,2-Davalılar ..., ..., ..., ..., ..., ... Tic. Ltd. Şti., ...Tic. A.Ş. vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2022/1322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834740000)
 
 Davalı asil ... cevap dilekçesinde özetle; dava konusu borcun kefili olmadığını, bahse konu kredinin 140.000,00.TL'sinin ödendiğini, kalan 60.000,00.TL'sini de dava konusu kredi ile satın alınan tapu devrinden sonraki sahibinin sorumluluğunda olduğunu, bankanın söz konusu ücreti borcun gerçek sahibinden talep etmesi gerektiğini, ayrıca kredinin sigortasının olduğu ve sigorta şirketinden de istenebileceğini, 19/04/2017 tarihinde oğlunun ısrarı üzerine kefil olduğunu, kefilliğinin miktarının 100.000,00.TL olduğunu, ancak bankanın 500.000,00.TL'ye kadar teminat olarak bu meblağ üzerinden kefilliğini kabul ettiğini, banka yöneticilerinin bu hususta suçlu olduklarını, bankanın sigorta şirketi ile aynı şirket grubuna mensup olduğu için alacağını ondan talep etmediğini, adına SGK emekli aylığı ve ev eşyası dışında hiçbir malvarlığının bulunmadığını, vefat eden kişinin borcunun sigorta şirketi tarafından ödenmesi ödenen kısmın iadesi kalan borcun silinmesi gerektiğini savunarak davanın reddine ve davacı aleyhine tazminata karar verilmesini talep etmiştir.
 
@@ -167,6 +187,8 @@ Davalı, 19/04/2017 tarihli Genel Kredi Sözleşmesinin kefili olup, yalnızca b
 Bu nedenle ilk derece mahkemesince davalının .... nolu taksitli ticari kredi borcuna itirazında haklı olduğu gözetilip, bu talep yönünden davanın reddine karar verilmesi gerekirken kabulü doğru olmamış ise de, kararda hata edilmesi yeniden yargılama yapılmasını gerektirmediğinden, davalının istinaf başvurusunun esastan kabulü ile ilk derece mahkeme kararının kaldırılmasına, davanın takibe konu edilen ticari esnek artı para kredisi, kredi kartı, .... nolu taksitli ticari kredi ve 4 adet ödenen çek sorumluluk bedeli yönünden kabulü ile bu alacaklara yönelik itirazın iptaline, .... nolu taksitli ticari kredi borcuna yönelik itiraz haklı olduğundan bu talep yönünden davanın reddine, kabulüne karar verilen alacağın likit olması ve davalının itirazında haksız bulunması nedeniyle, kabul edilen asıl alacağın %20'si oranında icra inkar tazminatının davalıdan alınarak davacıya verilmesine, reddedilen kısım yönünden davacının kötüniyetli olarak takip başlatığı ispat edilemediğinden davalının kötüniyet tazminatı talebinin reddine karar verilerek buna dair aşağıdaki hüküm kurulmuştur.
 
 ## İzmir BAM 20. HD 2022/1124 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783041600)
 
 Mahkemece , ''... Kredi borcunun ödenmemesi nedeniyle karşı taraf borçlulara Üsküdar 32.
 

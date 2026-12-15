@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2021/26 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626138500)
+
 Bu anlamda eksik inceleme yapıldığının kabulü ile kaldırılan hüküm sonucunda mahkemece ilgili yerlere müzekkereler yazılmıştır. Müzekkerelerden, Trabzon İş Adamları ve Bürokratları Derneğinin 16.07.2020 tarihli, davalının derneğin üyesi olduğuna dair cevabı yazısı haricinde olumlu bir cevap gelmemiştir. Aynı cevapta dernekte yöneticilik yapmadığı belirtilmiştir. Dairemiz kararında emsal olarak belirtilen, Yargıtay 19. Hukuk 2000/5828 Esas, 2000/7383 Karar ve 02.11.2000 tarihli ilamında, sanayici sıfatıyla, iş adamı derneklerine üye olan şahısların veya ticaret odasında yöneticilik yapanların tacir sayıldığı belirtilmiştir. Somut davada, davalının sanayici olduğuna dair bir bilgi veya belge yoktur. Cevabı yazılarda, davalının sanayici olduğuna dair bir ifade yer almamıştır. Emsal ilamda, derneklere üye ve başkan olanların tacir kabulü için sanayici sıfatına yer verildiği anlaşılmaktadır. Buradan hareketle, şirket veya şirketlerin, yönetim kurulu başkan veya üyelerinin, iş adamı derneklerine üye olmaları tacir sıfatı için yeterli kabul edilemeyecektir. Tüm cevabı yazılardan, davalı gerçek kişinin kendi adına ticari işletmesi olmadığı anlaşılmaktadır.
 Her ne kadar, ticaret siciline kayıtlı olmak tacir olmaya karine ise de, karinenin aksinin ispat edilemesi gerekmektedir. Gerçek kişinin kendisini iş adamı olarak tanıtmış olması, TTK anlamında tek başına tacir olması için yeterli kabul edilemeyecektir. Davalı gerçek kişinin, yazılı veya görsel basında, yönetim kurulu başkanı olduğu şirketlerin, faaliyet alanları ile ilgili reklamlarını yapması, TTK ‘nin 12/2. fıkrasında ki, bir ticari işletmeyi kurup açtığını, sirküler, gazete, radyo, televizyon veya diğer ilan araçları ile ilan etmiş olan tacir olarak kabulü için yeterli olmayacaktır. 6102 sayılı TTK kapsamında, tek kişilik anonim ve limited şirket gibi sermaye şirketlerinin tek ortaklı olabilecekleri dikkate alındığında, firma sahiplerinin yapmış olduğu reklam vb eylemler, o kişinin tacir olması sonucunu doğuracaktır ki, bu husus yasanın tacirle ilgili düzenlemelerine uygun düşmeyecektir.
 
@@ -29,6 +31,8 @@ Aksi halde, tek kişilik şirket ortaklarının da aynı zamanda tacir olduğunu
 Maddenin ilk fıkrasında, her türlü ticari ve sınai faaliyetlerden doğan kazançların ticari kazanç olduğu belirtilerek, ticari kazançlar arasında, gayrimenkullerin alımı, satım ve inşa işleriyle devamlı olarak uğraşanların bu işlerinden olan alacakları da sayılmıştır. Davacı vekili, davacının çok sayıda gayrimenkul alıp sattığını bu yasal düzenleme kapsamında tacir olduğunu iddia etmiştir. Yasa gerçek kişilerin gelirleri ile ilgili olup, gerçek kişi tacirler şeklinde bir ayrım yapılmamıştır. Diğer yandan, yasal düzenleme kapsamında, ticari kazanç için, gayrimenkul alım, satım ve inşa işleri ile devamlı uğraşanlara yer verilmiş olmakla birlikte, kısa süreli ancak çok sayıda alım satıma yer verilmemiştir. Davacı çok sayıda alım satım yaptığını iddia ederek yeterli araştırma yapılmadığını istinaf konusu yapmıştır.
 
 ## İstanbul BAM 16. HD 2020/1712 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/599726600)
 
 Davalı vekili, temlik eden ... Kadıköy Şubesi ile dava dışı ...
 
@@ -40,6 +44,8 @@ Yine yargılama süreçleri incelendiğinde, sözleşmenin aslının araştırı
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Taraf vekillerinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2020/1290 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/606440400)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 16/07/2020 tarih 2020/417 Esas sayılı ara kararında;" İhtiyati haciz talep eden davacı vekilinin dava dilekçesinin incelenmesinde; ihtiyati haciz talebinin yukarıda açıklanan iki hukukî sebepten, muaccel bir alacak için ihtiyati haciz talebinde bulunulduğu anlaşılmaktadır.İhtiyati haciz talep eden davacı vekilinin dava dilekçesi ve ekinde sunduğu belgeler incelendiğinde, davacı vekili, davalının kefili olduğu genel kredi sözleşmesi uğrattıklarından davalıların menkul ve gayri menkul mallarına ihtiyati haciz konulmasını talep etmiş ise de; bilirkişi raporunun takdiri delil olup bu rapora karşı bir kısım davalıların beyanlarının alınamadığı, davacı vekili tarafından dosyaya sunulan bilgi ve belgelerin alacağın ve ihtiyati haciz sebeplerinin varlığı hakkında mahkemede kanaat uyandırmaya yeterli olmadığı, söz konusu ihtiyati haciz talebinin İİK’nın 257/I hükmündeki hukukî sebep açısından reddedilmesi gerektiği ..."gerekçesi ile, -İhtiyati haciz isteyen vekilinin talebinin reddine, karar verilmiş ve karara karşı davacı vekili tarafından istinaf başvurusunda bulunulmuştur.
 
@@ -56,6 +62,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; Davacının istinaf başvurusunun KI
 
 ## İstanbul BAM 14. HD 2020/1211 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/614814100)
+
 Dava, muhtelif tarihlerde alınan davalı şirket yönetim kurulu kararlarının yokluğunun tespiti talebine ilişkindir.İlk derece mahkemesince yapılan yargılama sonucunda, yukarıda açıklanan gerekçelerle, asıl ve birleşen davaların kabulüne karar verilmiş; bu karara karşı, davalı vekili tarafından, yasal süresi içerisinde istinaf kanun yoluna başvurulmuştur.İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, istinaf başvuru nedenleri ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır. Tüm dosya kapsamında yapılan değerlendirmede; 2017/1077 Esas sayılı dosya üzerinde, 2017/1078 Esas, 2017/1079 Esas, 2017/1080 Esas sayılı dosyaların birleştirilmiş olduğunu, esas ve birleşen dosya davacılarının ..., ... ve ... A.Ş., davalının ise ....
 A.Ş. olduğu, esas ve birleşen dosyalarda nitelik ve tarih itibariyle farklı dört adet yönetim kurulu kararının davacı ...'nın hiçbir toplantıya davet edilmeyerek çağrısız şekilde yönetim kurulu toplantısı yapılmış olduğu gerekçesiyle yokluklarının tespitinin talep edildiği; ana davaya konu 2003/5 sayılı yönetim kurulu kararının içeriğinin davalı şirketin sosyal sorumluluk projelerinde yer alması gerektiğinden bahisle faaliyet karının en fazla %25'ine kadar bir tutarın bağışta bulunulması hususuna yönelik olduğu, TTK'nın 523/3.maddesi uyarınca, bağışa ilişkin tasarrufun genel kurulun münhasır yetkileri arasında olması sebebiyle zaten yönetim kurulunun bağış konusunda karar alamayacağı, bu sebeple bahsi geçen 20.08.2013 tarih, 2013/05 karar sayılı kararı yoklukla malul olduğunun tespit edilmesi gerektiğinin ileri sürüldüğü anlaşılmaktadır.
 Birleşen 2017/1078 Esas sayılı dosyanın incelenmesinde, dava dilekçesine 10.03.2014 tarihli, 2014/02 karar numaralı kefalet verilmesi hakkındaki yönetim kurulu kararının konu edildiğini, söz konusu kararın davalı şirketin bağlı ortaklıklarından olan ve grup şirketlerinden olan dava dışı üç adet şirketin 31.12.2015 tarihine kadar mali kuruluşlarla imzalayacakları kredi sözleşmeleri, ilgili munzam senetler ile ilgili finansal sözleşmelerde davalı şirketin müteselsil kefil olunmasına yönelik alındığı anlaşılmaktadır.
@@ -69,6 +77,8 @@ arasında olmadığını, zaten 2016 tarihinde şirketin tüm kar payının 19.0
 KARAR : Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.a.6.maddesi uyarınca, işin esası incelenmeksizin, ilk derece mahkemesinin istinaf konu kararının kaldırılmasına …
 
 ## İstanbul BAM 13. HD 2020/1172 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/603994700)
 
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili için yapılan takibe itirazın iptaline ilişkindir.
 
@@ -86,6 +96,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı ...'un istinaf başvurusunu
 
 ## İstanbul BAM 14. HD 2020/1162 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/613506400)
+
 Somut olayda imzalanan genel kredi sözleşmesinde bulunan kefalete ilişkin hükümlerde kefilin gayrinakdi kredilerin deposuna ilişkin bir düzenleme bulunmamaktadır(Yargıtay 19.HD'nin 19.03.2018 tarih, 2016/16369 E. 2018/1334 K. Sayılı ilamı). Yargılama aşaması ve istinafta ileri sürülün sözleşmenin on ikinci sayfasında kefillerin gayri nakdi kredilerin depo edilmesine ilişkin açık bir hüküm bulunmaması nedeniyle ilk derece mahkemesinin bu kısma yönelik red gerekçesi yerinde olup davacı vekilinin istinaf istemi yerinde görülmemiştir. Davalılar vekilinin istinaf nedenlerinin incelenmesinde, taraflar arasında düzenlenen 20.07.2012 tarihli genel kredi sözleşmesine davalıların müşterek borçlu ve müteselsil kefil olarak imza attıkları sabittir. Yukarıda incelenen sözleşmenin on ikinci sayfasındaki kefillerin sorumluluğuna ilişkin hükümde kefaletin doğmuş ve doğacak kredi borçlarını kapsayacağı düzenlenmiştir. Davalıların şirket ortaklığından ayrılmış olması ve bu ayrılmanın bankaya bildirilmiş olması kefaletten istifa olup kural olarak kefilin tek yanlı iradesiyle kefalet sözleşmesinden istifa etmesi mümkün değildir.
 Diğer yandan bilirkişi tarafından banka kayıtları ve sözleşme asılları üzerinden yapılan incelemeye göre, davalıların borçlu şirket ortaklık paylarını devir ettiği tarih itibariyle şirketin, davalılarında kefil olduğu genel kredi sözleşmesinden kaynaklı 305.968,13 TL borçları bulunduğu anlaşılmış olup, bankaya gönderilen ihtardan borcun belirlenmesi ve ödenmesi de teklif edilmemiştir. Bu durumda kefillerin kefalet limiti içerisinde kalan borçtan sorumlu olduklarını kabulü gerekir.
 
@@ -94,6 +106,8 @@ Diğer yandan bilirkişi tarafından banka kayıtları ve sözleşme asılları 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1.maddesi uyarınca, her iki taraf vekillerinin istinaf başvurularının esastan reddine …
 
 ## İstanbul BAM 14. HD 2020/1152 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/613479000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; ''... Toplam 37 adet teminat mektubu bedeli olan 1.457.033,50 TL ve 150.000 USD nin ( yabancı para gayri nakit alacağın fiili ödeme günündeki TCMB efektif satış kuru Türk Lirası karşılığının) davacı banka nezdinde açılacak faizsiz bir hesaba davalı şirket tarafından depo edilmesine daha sonra tazmin edilerek nakde dönüşmesi halinde tazmin tarihinden tahsil tarihine kadar işleyecek yıllık %76,50 temerrüt faizi ve faizin %5 BSMV si ile tahsili şeklinde takibin devamına karar vermek gerekmiştir.
 
@@ -109,6 +123,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1. madd
 
 ## İstanbul BAM 16. HD 2020/985 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/583749200)
+
 …
 
 : Dava, bankacılık işleminden kaynaklanan itirazın iptali davasıdır. Davacı banka, dava dışı asıl borçlu şirkete nakdi ve gayrinakdi krediler kullandırmış, davalılar ise kredi sözleşmelerine kefil olmuşlardır.Mahkemece verilen kararı davacı banka vekili istinaf etmiştir. Davacı banka vekilinin istinafı iki husustadır.Bu hususlar ise davalılar vekilinin vekillikten çekilmesine rağmen davalılar yararına vekalet ücretine hükmedilmesinin doğru olmadığı ve gayrinakit alacak yönünden 862,62 TL depo talebinin reddi kararının doğru olmadığına yöneliktir. Davalılar, yargılamanın bir kısmında kendilerini vekilleri aracılığıyla temsil ettirmişler, ancak yargılama devam ederken davalılar vekili vekillikten istifa etmiştir. 1136 Sayılı Avukatlık Kanunu'nun 164.maddesi uyarınca avukatlık ücreti avukatın hukuki yardımın karşılığı olan meblağ veya değeri ifade eder. Öte yandan AAÜT'nin 2/1 maddesinin 1.cümlesi gereğince tarifede yazılı avukatlık ücreti kesin hüküm elde edilinceye kadar olan dava, iş ve işlemler ücreti karşılığıdır. Yine aynı tarifenin 5/1 maddesinde ise hangi aşamada olursa olsun dava ve icra takibini kabul eden avukat ücretin tamamına hak kazanır düzenlemesi vardır.
@@ -120,6 +136,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin
 
 ## İstanbul BAM 16. HD 2020/732 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577321300)
+
 …
 
 : Dava, bankacılık işleminden kaynaklanan itirazın iptali davasıdır. Davacı ile davalılardan ... LTD.ŞTİ arasında kredi sözleşmeleri düzenlenmiş, diğer davalılar da bu sözleşmeyi müteselsil kefil sıfatıyla imzalamışlardır. Davacı taraf, alacağın tahsili için icra takibi başlatmış, davalıların itirazı üzerine eldeki itirazın iptali davası açılmıştır. Yargılama sonunda davanın kısmen kabulüne karar verilmiştir. Davalılar vekili kararı istinaf etmiş ise de, mahkemece istinaf nispi harcının ikmali için çıkarılan muhtıranın 29/06/2017 tarihinde davalılar vekiline tebliğ edildiği, ancak verilen kesin sürede harcın ikmal edilmediği anlaşılmış olup HMK'nun 344.maddesi uyarınca davalılar vekilinin istinaf talebinin yapılmamış sayılmasına karar verilmesi gerekmiştir. Her ne kadar istinaf talebinin yapılmamış sayılmasına dair kararın ilk derece mahkemesince verilmesi gerekmekte ise de, HMK'nun 360.maddesindeki yollama nedeniyle dairemizce de bu konuda bir karar verilebileceğinden davalılar vekilinin istinaf talebinin yapılmamış sayılmasına karar vermek gerekmiştir. Davacı vekilinin istinaf talebi harca yöneliktir. Gerçekten de davacı ...
@@ -128,6 +146,8 @@ Bankası A.Ş harçtan muaf olduğu halde mahkemece peşin harcın yatırılmas�
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalılar vekilinin istinaf talebinin HMK'nun 344.maddesi uyarınca YAPILMAMIŞ SAYILMASINA, 2- Davacı vekilinin istinaf talebinin KABULÜNE, 3-Bakırköy 7.Asliye Ticaret Mahkemesi'nin 19/01/2017 tarih, 2015/1055 esas, 2017/63 karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2020/638 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585309000)
 
 A.Ş. arasında toplam tutarı 4.425.405 YTL tutarında Kredi Sözleşmesi imzalandığı, diğer davalılardan işbu sözleşmeyi, müşterek borçlu ve müteselsil kefil olarak imza ettikleri, Genel Kredi Sözleşmesine göre, Kullandırılan kredi için bankaca tespit ve ilan edilecek oranda faiz tahakkuk ettirileceği, borçlu, faiz dışında KKDF ve gider vergisini de ödemeyi kabul ve taahhüt edeceği, davacı banka, Faiz oranını mevzuatın verdiği yetkiler içinde değiştirmeye yetkili olduğu, müşteri bankaca üç ayda bir tahakkuk ettirilecek faiz, fon, gider vergisi ve komisyonu bankaya derhal ve nakden ödemekle yükümlü olduğu, Genel Kredi Sözleşmesinin 12. maddesine göre, temerrüd faizi oranı ise, bankanın uyguladığı faizin %50 fazlası üzerinden uygulanacağı kabul edildiği, bankanın uyguladığı akdi Kredi faiz oranı %26 olarak tespit edilmiş olduğundan dolayı, bu oranın %50 fazlası olan %39 nisbetinde temerrüd faizi talep edilmesinin mümkün olduğu, davacı banka icra takip talebinde %39 nisbetinde temerrüd faizi talep etmiş olup, talep edilen oran sözleşmede belirlenen orana uygun bulunduğu, Davacı banka, Kredi Sözleşmelerine istinaden ...
 A.Ş. ne ... numaralı kredi hesabından 4.425.405 TL tutarında nakdi kredi kullandırdığı, işbu kredi aylık %1,20 faiz ve 36 eşit taksitte ödenmek üzere 06.09.2012 tarihli Protokol ile yeniden ödeme planına bağlanmış ise de iki taksit ödemesinden sonra alacaklı bankaya bir ödeme yapılmadığı ve Protokolün ihlal edildiği, Davacı bankaca asıl borçlu ....A.Ş.' ne kullandırdığı Krediler, ödeme planına bağlandığı halde ödeme planındaki taksitlerin arka arkaya ödenmemesi üzerine, borçlu şirketin sözleşmede üstlendiği edimlerini ifa etme yükümünü ihlal etmiş olduğundan dolayı, davacı banka, Sözleşme'nin verdiği yetkiye dayanarak, Beşiktaş .... Noterliği' nden keşide ettiği 08.05.2013 tarih ve ... yevmiye sayılı ihtarnameyi davalılara gönderdiği, bankanın kredi alacağı ile ilgili 4.682.468,47 TL borç bakiyesinin bankaya ödenmesi, aksi takdirde yasal yollara gidileceği ihtaren bildirildiği, Davacı bankanın Dolayoba Şubesi tarafından asıl borçlu ....A.Ş. 'ne kullandırdığı krediden kaynaklanan banka alacağı 06.06.2013 icra takip tarihi itibariyle;

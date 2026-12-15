@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2016/12962 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/226304400)
+
 Davacı, davalı ile imzalanan devre tatil sözleşmesi gereğince, ... İlçesi,...mevkiinde bulunan 911 ve 1139 parsel sayılı taşınmazlar üzerindeki ... Sitesinde D bölgesinde bulunan 107 kapı nolu evin 10 nolu döneminin devre tatil hakkına sahip olduğunu, davalının sözleşmenin 12.
 
 …
@@ -38,6 +40,8 @@ SONUÇ: Yukarıda açıklanan 1, 2 ve 3. bent gereğince temyiz olunan kararın 
 
 ## Yargıtay 13. HD 2011/14243 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758868800)
+
 Davacı, davalı şirket temsilcisi olarak diğer davalı şirketi tek başına temsile yetkili ...'in ... köyü ... Konut Yapı Kooperatifine ait 4 pafta 75, 76, 7, 78, 79, 80 parsel sayılı taşınmazlar üzerinde inşaa edilen siteden D blok 3.kat 17 ve 18 Nolu 2 adet bağımsız bölümü 10/07/1995 tarihli satış protokolü ile kendisine sattığını, aradan 10 yılı aşkın zaman geçmesine rağmen dairelerin tamamlanıp teslim edilmediğini, davacıya teslim edilmeyen iki daire için 01/08/2000 tarihinden itibaren aylık 100,00 TL üzerinden başlamak koşuluyla her bir daire için 5.000,00'er TL olmak üzere toplam 10.000,00 TL ecrimisil alacağının ait olduğu aylar itibariyle işleyecek yasal faizleriyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
 
 …
@@ -51,6 +55,8 @@ Denkleştirici adalet ilkesi uygulanırken dikkate alınan banka faizleri ile il
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının temyiz itirazlarının reddine, ikinci bent gereğince hükmün davacı yararına BOZULMASINA …
 
 ## İstanbul BAM 45. HD 2026/264 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198539700)
 
 İLK DERECE MAHKEMESİ KARARI İlk Derece Mahkemesince''... yukarıda tarih ve sayısı belirtilen kararı ile "Dava dosyası, İstanbul 1. Tüketici Mahkemesi'nin 2010/372 Esas 2018/41 Karar sayılı kararına karşı yağılan istinaf başvurusu sonucunda İstanbul Bölge Adliye Mahkemesi 18.
 
@@ -67,6 +73,8 @@ belirterek, kararın kaldırılmasını talep etmiştir.
 
 ## İstanbul BAM 13. HD 2025/746 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144885600)
+
 Davalı ... tarafından İskenderun 3.Noterliği aracılığıyla davacı ...'e gönderilen 11/10/2010 tarih ve ... Yevmiye nolu cevabi ( Kadıköy 29.
 
 …
@@ -82,6 +90,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle;1-Taraf vekillerinin istinaf başvurusu
 
 ## İstanbul BAM 3. HD 2025/503 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118339400)
+
 Dava ,kaçak tahakkuk bedeli nedeniyle istirdat ve munzam zarar talebine ilişkindir.
 
 …
@@ -94,11 +104,15 @@ Yargılama sırasında 2 ayrı elektrik mühendisi bilirkişiden alınan bilirki
 
 ## İstanbul BAM 15. HD 2023/777 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913695300)
+
 Blok ... kat ... nolu bağımsız bölümlerin tapu kaydına bu taşınmazların 3. kişilere devir ve temlikini engelleyici nitelikte ihtiyati tedbir konulmasına, bu talebin kabul edilmemesi halinde taşınmazın kaydına "davalıdır" şerhi düşülmesine, sözleşmenin 17.2 . maddesi ile hüküm altına alındığı üzere taşınmazların toplam bedeli ile müvekkili şirketin davalılardan alacağı arasındaki fark tutarı olan 85.482,07 TL'nin müvekkili şirketten alınarak mahkeme veznesine depo edilmesine ve İstanbul İli, Başakşehir İlçesi ... Mah., ... Ada, ... Parsel, ... Blok ... kat ... bağımsız bölüm numaralı ve ...
 Blok .... kat ... bağımsız bölüm numaralı taşınmazların tapu kaydının iptali ile müvekkil şirket adına tesciline, tapu iptali ve tescil talebinin kabul edilmemesi halinde; müvekkili şirketin davalılar tarafından kurulan iş ortaklığına vermiş olduğu mal ve hizmetin karşılığı bakiye 1.485.320,93 TL'nin, sebepsiz iktisap ve denkleştirici adalet ilkesi kuralları gereğince, dava tarihinde ulaşacağı alım gücü üzerinden ve dava tarihinden itibaren işleyecek ticari avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, bu alacak talebi yönünden davalı şirketler adına kayıtlı İstanbul İli, Başakşehir İlçesi, ... Mah., ... Ada, ... Parsel, ... Blok ... kat ... bağımsız bölüm numaralı ve ...
 Blok ... kat ... bağımsız bölüm numaralı taşınmazların tapu kaydına ihtiyati haciz zımnında ihtiyati tedbir kararı verilmesine, müvekkilişirketin davalı şirketlere ait iş ortaklığına sözleşmenin 9. maddesi uyarınca 28/12/2020 tarihinde vade ve tanzim tarihi boş olarak düzenleyip verdiği 490.000,00 TL bedelli bono/senet nedeniyle borçlu olmadığının tespitine ve senedin iptaline, dava konusu senedin tahsili halinde, müvekkili şirketin ileride telafisi imkansız maddi ve manevi zarara uğrayacağı muhtemel olduğundan dava konusu senedin, teminatsız veya mahkemenizce uygun görülecek bir teminat mukabilinde ve bu dosya kapsamında yapılacak yargılama neticesi verilecek mahkeme kararının kesinleşmesine kadar, davaya konu senedin ödenmesini engeller mahiyette ve muhtemel icra takiplerinin durdurulması amacıyla ihtiyat-i tedbir kararı verilmesine karar verilmesini talep ve dava etmiştir.
 
 ## İstanbul BAM 13. HD 2023/501 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876876200)
 
 Noterliğinin 21/02/2014 tarih ve ... yevmiye numaralı ihtarnamesi ile iş bu davaya konu alacaklarının ödenmesinin talep edildiğini, davalıların anılan ihtarnameye rağmen müvekkili şirketin alacaklarını ödemediklerini beyanla her türlü talep hakları saklı kalmak kaydıyla intifa hakkı kapsamında ödenen gayri maddi hak bedellerin işlemiş süresine isabet eden denkleştirici adalet ilkesi uyarınca belirlenecek güncel değeri karşılığında şimdilik 5.419.637,34 TL'nin, intifa hakkı kapsamında ödenen ve bedeli müvekkili tarafından karşılanan yatırım bedellerinin işlememiş süresine isabet eden denkleştirici adalet ilkesi uyarınca belirlenecek güncel değeri karşılığında şimdilik 284.778,84 TL'nin temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan müştereken ve müteselsilen tahsil edilerek müvekkili şirkete ödenmesine, yargılama gideri ve vekalet ücretinin davalılara yükletilmesine karar verilmesini talep ve dava etmiştir. Davalı ... Akaryakıt Ltd. Şti. vekili cevap dilekçesi ile; davacı tarafından müvekkili aleyhine açılan iş bu davanın sebepsiz zenginleşmeye dayalı olarak açıldığını, davacı yanca diğer davalı ... Akaryakıt... Ltd.
 Şti.'ne intifa hakkı kapsamında ödediğini iddia ettiği gayri maddi hak bedeli olan 5.419.637,34 TL'yi ve akaryakıt inşaatı ile ilgili diğer teknik yatırımların bedeli olan 284.778,84 TL'yi müvekkili şirketten talep ettiğini, bu talebin kabul edilemez olduğunu, müvekkili şirketin davacının hissedarı olan dava dışı ... Petrol A.Ş. ile imzalamış olduğu bayilik sözleşmesi uyarınca Bursa İli, Osmangazi İlçesi, ... Mah., ... Ada, ... parselde faaliyete başladığını, akaryakıt istasyonunun bulunduğu taşınmazın İstanbul ... İcra Müdürlüğünün ... Esas, Bursa ... İcra Müdürlüğünün ... Talimat sayılı dosyası ile davalı ... Akaryakıt... Ltd. Şti.'ne satılması ile beş, altı ay kadar süren ticari faaliyetinin sona erdiğini, müvekkili şirketin de bu beş, altı aylık sürede dava dışı ... Petrol A.Ş.'nin ürünlerini EPDK lisansı ile ... A.Ş. ürünlerini sattığını, davacı şirketin müvekkili şirket ile olan ilişkisinin müvekkili şirketin dava dışı ...

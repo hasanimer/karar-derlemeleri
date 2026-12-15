@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2024/1743 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100778100)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, genel kurulda alınan 7 ve 8 no'lu kararlara ilişkin ret oyu verildiği ve geçerli bir muhalefet şerhinin bulunduğu hususu ispat edilemediğinden bu kararlara yönelik iptal isteminin reddine, 5 ve 6 no'lu kararların iptaline yönelik talepleri bakımından, davacıların kararlara ret oyu verip, maddelere ilişkin usulüne uygun muhalefet şerhleri bulunduğundan bu maddelerin iptalini talep edebilecekleri sonucuna ulaşılmakla birlikte alınan kararların kanun, ana sözleşme ve objektif iyiniyet kurallarına bir aykırılık bulunmadığı tespit edilmekle bu maddelere yönelik iptal talebinin reddine karar verilmiştir.
 
 …
@@ -44,6 +46,8 @@ Maddelerine müvekkillerince red oyu verilmesine rağmen tutanağa oy birliği i
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacılar vekilinin istinaf başvurusunun KISMEN KABULÜ ile Bakırköy 2. Asliye Ticaret Mahkemesi'nin 2024/379 Esas - 2024/562 Karar sayılı 29/05/2024 tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2024/1642 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108285000)
 
 Davalı vekili cevap dilekçesinde özetle; davacı ...'nun diğer davacılar gibi 27/08/2020 tarihinde yapılması kararlaştırılan 2019 yılı olağan genel kuruluna Ana Sözleşmenin 28. maddesine uygun şekilde taahhütlü mektup gönderilmek suretiyle davet edildiğini, çağrı mektubunun davacının Mernis sisteminde kayıtlı ... Mah. ...
 
@@ -75,6 +79,8 @@ Davacılar vekilinin İzmir 1. Asliye Ticaret Mahkemesi'nin 04/11/2021 tarihli 2
 
 ## İstanbul BAM 17. HD 2024/1482 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098591800)
+
 Gündemin 1. maddesinin, açılış ve saygı duruşuna ilişkin olduğu; gündemin 3. maddesinin, yönetim ve denetim raporlarının okunmasına ilişkin olduğu ve bir karar alınmadığı; gündemin 4. maddesinin, 2013-2014 tarihli bilanço ve gelir gider tablosunun okunması ve müzakeresine ilişkin olduğu ve bir karar alınmadığı; gündemin 6. maddesinin, tapularla ilgili bilgi verilmesine ilişkin olduğu ve bir karar alınmadığı; gündemin 10. maddesinin, yönetim ve denetim kurulu üyelerine verilecek huzur hakkının görüşülmesine ve gündemin 12. maddesinin ise, kentsel dönüşüm konusunun görüşülerek komisyon kurulmasına ilişkin olduğu, ancak her iki maddede alınan kararın da icrai mahiyette bir karar olmadığı; gündemin 13. maddesinin, dilek ve temennilere ilişkin olduğu; gündemin 14. maddesinin ise, kapanışa ilişkin olduğu anlaşılmıştır. Dava konusu edilen genel kurul toplantısında gündemin 2, 5, 7, 8, 9, 11. maddeleri ile ilgili oylama yapılarak karar alındığına göre iptale tabi olan kararların bu kararlar olduğunu kabul etmek gerekmekte olup inceleme de bu doğrultuda yapılmıştır. Somut olayda, dava kooperatif merkezinin bulunduğu yerdeki Asliye Ticaret Mahkemesinde açılmıştır.
 1163 sayılı Kooperatifler Kanununun 53. maddesi uyarınca, genel kurulda alınan kararların geçersiz olması (yokluk) hali, oyunu kullanmasına haksız yere izin verilmemesi, çağrılmama, çağrının usulsüzlüğü, gündemin gereği gibi ilan veya tebliğ edilmemesi veya toplantıya ve karara yetkili olmayan kimselerin iştirak etmesi iddiaları dışında yasaya, anasözleşmeye ve iyiniyet kurallarına aykırı olduğu ileri sürülerek iptalleri isteminde bulunabilmek için toplantıya katılan ortağın ret oyu kullanıp, alınan kararlara muhalif kalarak, keyfiyeti tutanağa geçirdikten sonra kararın iptali için toplantıyı kovalayan günden başlamak üzere bir ay içinde dava açması gerekmektedir."...Davacı genel kurullara çağrılmamış olup, bu hal 1163 sayılı Kooperatifler Kanunu’nun 53. maddesine göre, çağrılmayan ortağa genel kurulda alınan kararlara muhalif kalıp, keyfiyeti tutanağa geçirtme koşulları aranmaksızın iptal davası açma hakkı bahşeder.
 
@@ -86,6 +92,8 @@ Somut olayda ise, dava konusu genel kurul 03/05/2015 tarihlinde yapılmış olup
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun yukarıda belirtilen nedenlerle KISMEN KABULÜ ile, İstanbul Anadolu 10. Asliye Ticaret Mahkemesinin 2019/1061 Esas, 2021/49 Karar sayılı ve 20/01/2021 tarihli kararının 6100 sayılı HMK'nun 353/1-b.2 maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2024/1369 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1071075600)
 
 Davalı tarafa usulüne uygun olarak tebligat yapılmış olup, ancak savunma ve delil sunmadıklarından, münkir kabul edildikleri görülmüştür.
 
@@ -109,6 +117,8 @@ Davacı vekilinin istinaf itirazlarının ESASTAN KABULÜNE; Karşıyaka Asliye 
 
 ## İstanbul BAM 45. HD 2024/1310 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083803600)
+
 Birleşme sözleşmesinin 9.maddesindeki sorumluluk ise kooperatif ortaklarının, genel giderlere ilişkin aidat ödeme yükümlülüğüdür Dava konusu edilen masraflar ise, davacıların sorumlu olduğu 9.maddede ifade edilen genel giderlere ilişkin aidat bedeli değildir.Davalı tarafça, birleşme protokolünde geçen 128 ortaktan süreç içerisinde ortaklık hisselerini devir alan kişilerin devir esnasında kooperatifte imzalamış oldukları taahhütnamelerde "Kooperatifimizin Ana Sözleşmesinde yazılı olan bütün hükümleri, lüzumu halinde yapılacak değişiklikleri, Kooperatifin kuruluşundan itibaren yaptığı işlerden, aldığı arsalardan, yaptığı sözleşmelerden doğabilecek olan mesuliyetleri, Kanun ve Ana Sözleşme hükümleri dahilinde olmak şartıyla Genel Kurul ve Yönetim Kurulunca alınmış, alınacak bütün kararları kabul ettiğimi, Kanun ve esas mukavele ile ve bunlara müsteniden çıkarılacak nizamname, talimat, tamim ve kararlar hilafında ve Kooperatifi menfaatlerine aykırı davranışta bulunmayacağıma Çek, Senet ödemelerini ve aidatlarımı, ödeme programında belirtilen aylık ödemeleri muntazam ödeyeceğimi, aksi takdirde Kooperatif Yönetim ve Genel Kurulca hakkımda verilecek her türlü karar ve işlemlere itiraz
 etmeyeceğime ve bu kişilerin takibatından dolayı hiçbir hak ve menfaat iddiasında bulunmayacağımı, Yönetim Kurulunca yapılacak bütün çağrılara ve tebliğlere aynen uyacağımı taahhüt ederim." şeklinde taahhütte bulunduklarını bu nedenle dava konusu giderlerden sorumlu olduklarını ileri sürmektedir. Ancak birleşme sözleşmesinde kişi bazında değil, ortaklık bazıda değerlendirme yapılmış ve 128 ortaklık için davalı ... Kooperatifi tarafından masrafların karşılanacağı kararlaştırılmıştır. Bu nedenle ... Kooperatifi ortaklarından, ortaklığı devralan kişiler de, aynı koşullarla devraldıkları için, birleşme sözleşmesindeki hükümlerin devralan kişiler yönünden geçerli olması, masrafların ... Kooperatifi tarafından karşılanması gerekmektedir.
 
@@ -117,6 +127,8 @@ etmeyeceğime ve bu kişilerin takibatından dolayı hiçbir hak ve menfaat iddi
 H Ü K Ü M:Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2024/1163 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075237000)
 
 Dava, kooperatif aidat alacağının tahsili için başlatılan ilamsız icra takibine yapılan itirazın iptali istemine ilişkindir.
 
@@ -134,6 +146,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı asillerin ist
 
 ## İstanbul BAM 17. HD 2024/1057 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074820800)
+
 Buna göre, davacı 2001 yılında bağımsız bölümünü dava dışı kişiye satmış ise de kooperatif ortaklığını devretmediğinden istifa iradesinin noter ihtarnamesi ile ortaya konduğu 24/10/2005 tarihine kadar üye olduğu, söz konusu istifa bildiriminin kooperatife ulaştığı 27/10/2005 tarihinde davacının kooperatif ortaklığından çıktığını kabul etmek gerekmekte ise de 2006-2016 tarihleri arasında yapılan genel kurullarda davacının ortaklar arasında gösterildiği, katılım sağlamasa da ... yoluyla kendisine tebliğ yapılmak suretiyle davacının genel kurul toplantılarına çağrıldığı, ayrıca çağrılmasına rağmen davacının sessiz kalarak istifa ettiğinden ve istifasının kabul edilmesi gerektiğinden bahisle herhangi bir ses çıkarmadığı, davacı 2007 yılında çektiği ihtarnameler ile kooperatif üyeliğinden istifa ettiğini ve kooperatif ile hiçbir ilişkisinin kalmadığını önceki ihtarnamelerle bildirdiğinden bahisle kendisine kooperatif ile ilgili herhangi bir şeyin gönderilmemesini talep etmiş olsa da 2009, 2010, 2011 yıllarında yapılan icra takipleri sebebiyle davacı tarafından ödemeler yapıldığı, icra takibi baskı ve tazyiki altında yapıldığı iddia edilen ödemeler yönünden bir ihtirazı kaydın
 bulunmadığı gibi buna yönelik herhangi bir davanın da açılmadığı dikkate alındığında davacının davranışlarıyla ortaklığı zımnen kabul ettiği ve bu nedenle halen kooperatif üyesi olduğunu kabul etmek gerekir (Benzer yönde Yargıtay 11. Hukuk Dairesinin 2007/14610 Esas 2009/9794 Karar, 2007/14680 Esas 2009/9758 Karar sayılı ilamları).Açıklanan sebeplerle davacı karşı davalı vekili, müvekkilinin kooperatif üyesi olmadığının tespitine yönelik davasında haklı olmadığından Mahkemece, Dairemiz ilamı doğrultusunda tesis edilen karar isabetli olup istinaf başvurusunun reddi gerekmiştir.Davacı karşı davalı vekilinin karşı dava yönünden istinaf başvurusunun değerlendirilmesi;6100 sayılı HMK'nun 341. maddesinde istinaf yoluna başvurulabilen kararlar gösterilmiştir.
 
@@ -142,6 +156,8 @@ bulunmadığı gibi buna yönelik herhangi bir davanın da açılmadığı dikka
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere,1-Davacı karşı davalı vekilinin asıl dava yönünden istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-/b/1. bendi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2024/989 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055266100)
 
 Yönetim kurulunun 14/06/2014 tarihinde 2013 hesap yılı genel kurulunun yapılmasına ilişkin karar aldığı, 14/06/2014 tarihinde çoğunluk sağlanamaması halinde 21/06/2014 tarihinde yapılmasına karar verildiği,Gündem maddelerinin ise;(6 nolu) Şerefiye farklarının görüşülüp karar bağlanması, (8 nolu) Kooperatifin daireleriyle ilgili kura çekimi hakkında bilgi verilmesi (genel kurul bitiminde kura çekimi yapılması), (9 nolu) Kura sonucu belirlenecek daireleri üyeler adına tapuya tescil ettirme, ipotek koyma, kaldırma, tedbir koyma, tedbir kaldırma hususunda yönetim kuruluna yetki verilmesi, (10 nolu) Küsürat m2'lerin payına düşen dairelerde hak sahibi olan üyelerin belirlenmesi, yönetim kuruluna yetki verilmesi,8-14/06/2014 tarihinde yapılan 2013 hesap yılına ilişkin genel kurul kararları (dava konusu olup tefrikten sonra asıl davada değerlendirilen kararlar);
 (6) nolu gündem maddesinde; şerefiye farklarının daha önce Yönetim Kurulunca üyelere duyurduğu/gönderdiği şekilde uygulanması konusunun oylamaya sunulduğu, oylama sonucunda 8 ret oyuna karşılık oy çokluğu ile kabul edildiği, şerefiye farklarının üyelerden 30 Haziran 2014, 30 Temmuz 2014 ve 30 Ağustos 2014 tarihine kadar üç eşit taksitte ödenmesinin genel kurula sunularak, oybirliği ile kabul edildiği, (9) nolu gündem maddesinde; kura sonunda kendilerine çıkan daireleri başka üyelerle bacayiş yapmak için 30 Temmuz 2014 tarihine kadar süre tanınmasının oybirliği ile kabul edildiği, (10) nolu gündem maddesinde; kura sonucu belirlenecek dairelerin üyeler adına tapuya tescil ettirmeye, daireler üzerine ipotek koymaya, ipotek kaldırmaya, tedbir koymaya veya kaldırmaya yönetim kuruluna yetki verilmesine 4 ret oyuna karşılık oy çokluğu ile karar verildiği,(11) nolu gündem maddesinde; küsüratlı metrekalere düşen daireler olarak kura çekilen dairelerle ilgili metrekare birim fiyatı 5.000-TL'den az olmamak üzere üye kaydı yapmaya, bunlardan elde edilecek tutarın hazırlanan küsürat hak sahipleri listesinde belirtilen üyelere hisseleri oranında dağıtılmasına, kura dışı kalan ... blok 9.

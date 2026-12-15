@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2024/2069 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105076300)
+
 Sayılı ve 02.11.2023 tarihli güncel kararı da bu hususta emsal teşkil etmektedir:"...İİK'nun 258. maddesi hükmüne göre, ihtiyati haciz talebinde kesin ispat aranmayıp alacağın varlığının yaklaşık ispatı yeterli bulunduğundan, kredi sözleşmelerine dayalı ihtiyati haciz taleplerinde taraflarca imzalanmış ve imzası inkar edilmeyen kredi sözleşmesinin bulunması, bu sözleşme gereği borçlunun borcunu ödeyememesi nedeniyle bankanın hesabı kat edip, kat ihtarnamesini asıl borçluya tebliğ edilerek ihtiyati haciz isteminde bulunabilecektir. İhtiyati haciz isteyen alacaklı banka vekili, talep dilekçesi ekinde taraflar arasındaki kredi sözleşmesi ile hesabın kat'ı suretiyle muaccel kılındığını gösteren ve aleyhine ihtiyati haciz istenene tebliğ edildiğine dair tebliğ şerhini ihtiva eden kat ihtarnamesini ibraz etmiştir. Hesabın kat edildiği, alacağın muaccel hale geldiği anlaşılmakla ihtiyati haciz talep edebilme şartlarının oluştuğu anlaşılmaktadır..."Sayın Mahkemece ilk olarak ihtiyati haciz talebimizin "yaklaşık ispat" koşulunun gerçekleştiği gerekçesiyle kabul edilmesi usul ve yasaya uygun bir karardır.
 Ancak borçlunun itirazı üzerine Sayın Mahkemece yeniden yapılan değerlendirmede ilk kararın tam aksine bir görüşle yaklaşık ispat koşullarının tamamen dışına çıkılmış, adeta alacağın esasına yönelik bir uyuşmazlık hakkında inceleme yapılır gibi kesin ispat koşulları irdelenmiştir.Müvekkil Banka ile borçlular arasında imzalanan Genel Kredi Sözleşmesi çerçevesinde borçlulara kredi limiti tahsis edilmiş, bu limit dahilinde borçlulara kredi kullandırılmıştır. Ana sözleşme niteliğindeki Genel Kredi Sözleşmesi kapsamında bir kısım alt sözleşmelerle müşteriye ayrı ayrı kredilerin kullandırılmış olması neticeye tesiri olmayan bir detaydır. Kredi süreci genel bankacılık teamüllerine ve özellikle katılım bankacılığı prosedürlerine uygun şekilde ilerletilmiştir. Bir başka deyişle, taraflar arasındaki borç ilişkisinin temelinde Genel Kredi Sözleşmesi bulunmaktadır. Borçlu ... sözleşmeyi müşterek borçlu / müteselsil kefil sıfatıyla imzalamıştır.
 
@@ -34,6 +36,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle; 1 -İhtiyati haciz talep edenin istina
 
 ## İstanbul BAM 13. HD 2024/2037 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099630600)
+
 A.Ş.'ye kullandırılan ticari krediler ile kredili mevduat hesabından doğan borçların vadesinde ödenmemesi sebebiyle davacı banka tarafından hesapların 28/04/2017 tarihinde kat edildiği, davalılara 30/05/2017 tarihinde kat ihtarnamesinin tebliğ edildiği, kat ihtarnamesinin tebliği ile temerrüdün 01/06/2017 tarihinde gerçekleştiği, Mahkemece tek bir bankacı bilirkişiden dosya kapsamı ve davacı banka kayıtları üzerinde inceleme yapılmak suretiyle rapor alındığı, taraflar arasındaki genel kredi sözleşmesinin 20. maddesinin buna cevaz verdiği, alınan rapora yalnızca davacı vekilince ve kredi alacaklarına temerrüt faizinin işletilmeye başladığı tarih yönünden itiraz edildiği, Mahkemece davacı vekilinin itirazları karşılanmak üzere bilirkişiden ek rapor alındığı, bilirkişinin ek raporunda bu kez alacağa, temerrüt tarihinden değil davacı tarafın talep ettiği gibi kat tarihinden itibaren temerrüt faizi işleterek hesaplama yaptığı, ek rapora taraflarca itiraz edilmesi üzerine Mahkemece bu kez oluşturulan 3 kişilik bilirkişi heyetinden rapor alınmasına ve düzenlenecek raporda, hesap kat tarihinden önce işleyen devre faizleri ilave edilerek ana paranın tespiti, hesap kat tarihinden temerrüt
 tarihine kadar akdi faiz üzerinden hesaplanan faizin ana para ile kapitalize edilmesi ve bu miktara temerrüt tarihinden takip tarihine kadar temerrüt faizi uygulanarak nihai alacağın belirlenmesine karar verildiği, bilirkişi heyetince düzenlenen kök raporda; ticari krediler yönünden asıl alacağa hesapların kat edildiği tarihe kadar %24,76 oranında akdi faiz işletildiği, kat tarihine kadar işlemiş akdi faiz ve ferilerinin hesaplandığı, yine kat tarihinden temerrüt tarihine kadar davacı bankanın talep ettiği şekilde yalnızca asıl alacağa akdi faiz işletildiği, işlemiş akdi faizlerin asıl alacağa eklenmediği, temerrüt tarihinden takip tarihine kadar ise yine asıl alacağa akdi faizin %50 fazlası olan %37,14 oranında temerrüt faizi işletildiği, komisyon ve bsmv'nin de bu miktarlar üzerinden hesaplandığı, taraflar arasındaki genel kredi sözleşmesinin "Temerrüt Faizi ve Oranı" başlıklı 19. maddesinde davacı bankanın, borçlunun temerrüdü halinde bankaca kredilere uygulanan en yüksek faiz oranına bu oranının %50'sini ilave ederek bulunacak oran üzerinden temerrüt faizi uygulayabileceğinin kabul edildiği, davacı banka tarafından temerrüt tarihinde uygulanan en yüksek akdi faiz oranının %26
 olduğu, buna göre davacı bankanın taraflarca imzalanan ve ayakta olan sözleşme hükmü gereği %39 oranında temerrüt faizi talep edebileceği, Mahkemece hükmedilen faiz oranlarının bu oranlardan da düşük olduğu, taraflar tacir olup TTK'nın 8. maddesi uyarınca uygulanacak akdi ve temerrüt faiz oranını serbestçe belirleyebilecekleri, TBK'nın 88 ve 120. maddelerinin somut olayda uygulanamayacağı, davacı vekili tarafından ikinci bilirkişi heyetinin kök raporuna itiraz edilmediği, rapor doğrultusunda karar verilmesinin talep edildiği, buna göre raporda tespit edilen akdi ve temerrüt faizi oranları ile temerrüt tarihinin davacı aleyhine kesinleştiği, davalılar vekilleri tarafından rapora itiraz edildiği ancak itirazlarda işletilecek faiz oranları yönünden açık bir beyan ileri sürülmeyip, faiz oranlarının fahiş olduğu beyan edilerek TBK'nın 88 ve 120. maddeleri uyarınca belirlenmesinin talep edildiği, Mahkemenin kendisi tarafından raporda hatalı olarak görülen hususlarda bilirkişi heyetinden ek rapor alınmasına karar verildiği, bilirkişi heyetindeki iki bilirkişi tarafından ek raporun düzenlendiği, üçüncü bilirkişi tarafından ise ayrık rapor verildiği, bu raporda bilirkişinin asıl alacak
@@ -45,6 +49,8 @@ miktarının tespiti yönünden ikili hesaplama yaptığı, temerrüt tarihini d
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı ... İlaç San. Ve Tic. A.Ş.'nin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2024/1994 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092128300)
 
 Davalılar ..., ..., ... ve ... vekilinin cevap dilekçesinde özetle; davacı delillerinin HMK 121. maddesi hükmü gereğince taraflara tebliğ edilmediğini, murisin şirkete herhangi bir borcunun bulunmadığını belirterek davanın reddine ve davacının %20 tazminata mahkum edilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -66,6 +72,8 @@ Re'sen seçilen bankacı bilirkişiden alınan bilirkişi raporunda; 30.000,00.T
 
 ## İstanbul BAM 13. HD 2024/1992 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103816100)
+
 Somut olayda, ihtiyati haciz kararı genel kredi ve kefalet sözleşmesi ile kat ihtarına dayalı verilmiş olup, incelenen kat ihtarnamesi kapsamından, ihtiyati haciz talep eden banka tarafından, aleyhine ihtiyati haciz talep edilenlere çıkartılan 28/05/2024 tarihli kat ihtarnamesinde, kredi lehdarı ...'e kullandırılan kredilere ilişkin hesabın 27/05/2024 tarihinde kat edildiğinin, 616.321,77-TL nakdi kredi alacağının bir gün içerisinde ödenmesi ve 55.620,00-TL çek sorumluluk bedelinin banka nezdindeki hesaba bir gün içerisinde depo edilmesi gerektiğinin aleyhine ihtiyati haciz talep edilenlere ihtar edildiği, ihtarnamenin muhataplara 29/05/2024 tarihinde tebliğ edildiği, banka tarafından mahkemeden anılan kat ihtarı ile genel kredi ve kefalet sözleşmesi dayanak gösterilerek 616.321,77-TL nakdi ve 55.620,00-TL gayrınakdi alacak toplamı 671.941,77 TL alacak yönünden ihtiyati haciz talep edildiği, talebin kabul edildiği anlaşılmıştır. Aleyhine ihtiyati haciz talep edilenler tarafından itiraz dilekçesi ekinde ödeme dekontları sunulmuş ise de, bu ödemelerin kat ihtarına konu nakdi krediye ilişkin olduğuna dair açıklık bulunmamaktadır.
 Öte yandan İİK'nun 257/1 fıkrası uyarınca ihtiyati haciz kararı verilebilmesi için ön koşul muaccel ve rehinle temin edilmemiş bir para alacağının alacağının varlığıdır. İhtiyati haciz talep tarihi itibariyle davalı bankanın 616.321,77-TL nakdi alacağının muaccel ve rehinle temin edilmemiş olduğuna dair yaklaşık ispat koşulu oluşmuştur. İtiraz edenlerce nakdi alacağa yönelik ileri sürülen istinaf sebepleri yerinde bulunmamıştır. Ancak Yargıtay İçtihatları Birleştirme Genel Kurulunun 27/12/2018 tarih 2016/1 esas 2017/6 karar sayılı ve bağlayıcı nitelikteki ilamında belirtildiği üzere; "Banka ile müşterisi arasında yapılan teminat mektubu veya çek hesabı açma sözleşmelerinde banka lehine “risk gerçekleşmeden teminat mektubu bedeli veya karşılıksız çek bedelinden bankanın ödemek zorunda kalacağı meblağın depo edilmesini isteme yetkisi, söz konusu alacağın mevcut olduğunu göstermediği gibi, istenebilir olduğunu da göstermez. Zira “depo etmek” ifa etmek değildir.
 
@@ -74,6 +82,8 @@ Somut olayda, ihtiyati haciz kararı genel kredi ve kefalet sözleşmesi ile kat
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-İhtiyati hacze itiraz edenlerin istinaf başvurusunun KISMEN KABULÜ ile; İstanbul Anadolu 6. Asliye Ticaret Mahkemesi'nin17/09/2024 ( Ek Karar Tarihi) tarih ve 2024/834 D.İş - 2024/834 Karar sayılı ek kararının HMK'nın 353/1-b-2 maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2024/1978 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109101100)
 
 Davalılar ... ve ... vekili cevap dilekçesinde özetle; haksız ve hukuki mesnetten yoksun davanın reddi gerektiğini, şöyle ki; müvekkili ...'nın, kefil olduğu borcu ödediğini, alacaklı bankanın faizli anapara borcuna karşılık, yasa dışı biçimde faizin faizi uygulamasına giriştiğini, sözde kat ihtarından sonra da iki kez tahsilat yapan (dekontları ekte bulunan) alacaklı bankanın iyi niyetinden söz etmenin olanaklı olmadığını, müvekkillerinin davacı banka tarafından mağdur edildiğini, hukuka aykırı ihtiyati haciz işlemleri ile muhatap olunmasına sebebiyet verildiğini, banka dekontlarıyla borcun bulunmadığına ilişkin ödeme olgusu da ortaya konulmuş iken davalı banka tarafından işbu davanın ikamesinde hukuki dayanağın olmadığını beyanla, davanın reddine, hukuka aykırı icra takibi nedeniyle davacı aleyhine %20'den aşağı olmamak üzere kötü niyet tazminatına karar verilmesini talep etmiştir.
 
@@ -112,6 +122,8 @@ Hükme esas alınan bilirkişi raporunda hesap kat ihtarnamesinin tebliği sonra
 
 ## İstanbul BAM 43. HD 2024/1808 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104243700)
+
 Dava, genel kredi sözleşmesi kapsamında kullandırılan kredi alacağının kefilden tahsili istemiyle başlatılan icra takibine vaki itirazın iptali davasıdır.
 
 …
@@ -125,6 +137,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin is
 
 ## İstanbul BAM 12. HD 2024/1799 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093622600)
+
 …
 
 : Talep, ihtiyati haciz kararına itiraza ilişkindir. İİK'nın 257/1.maddesine göre, rehinle temin edilmemiş ve vadesi gelmiş bir para borcunun alacaklısı... ihtiyati haciz talebinde bulunabilir. İİK'nın 265. maddesi hükmüne göre "borçlu kendisi dinlenmeden verilen ihtiyatî haczin dayandığı sebeplere, mahkemenin yetkisine ve teminata karşı; huzuriyle yapılan hacizlerde haczin tatbiki, aksi hâlde haciz tutanağının kendisine tebliği tarihinden itibaren yedi gün içinde mahkemeye müracaatla itiraz edebilir. Mahkeme, gösterilen sebeplere hasren tetkikat yaparak itirazı kabul veya reddeder." İİK’nın 45/1 maddesi “Rehinle temin edilmiş bir alacağın borçlusu iflasa tabi şahıslardan olsa bile alacaklı yalnız rehinin paraya çevrilmesi yoluyla takip yapabilir. Ancak rehinin tutarı borcu ödemeye yetmezse alacaklı kalan alacağını iflas veya haciz yoluyla takip edebilir.” hükmünü içermektedir. İhtiyati haciz kararına itiraz eden borçlular vekili; alacağın rehinle teminat altına alındığını, genel kredi sözleşmelerinde Anadolu Mahkemelerinin yetkili kılındığını ileri sürerek, devam eden ipotekli takip dosyasının numarasını bildirerek ihtiyati haciz kararına itiraz etmiştir.
@@ -136,6 +150,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati hacze itiraz eden borçlular
 
 ## İstanbul BAM 14. HD 2024/1748 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104440800)
+
 Şubesi ile davalı şirket arasında 03.10.2017 tarihli 1.500.000,00 TL bedelli ve 21.12.2017 tarihli 3.500.000,00 TL bedelli genel kredi sözleşmelerinin imzalandığı, davalı gerçek kişinin sözleşmede müştereken ve müteselsil kefil olarak yer aldığı, kredi sözleşmesinin 3.maddesinde, teminatlarla ilgili hükümlerin düzenlendiği, 3.5.maddesinin kredinin kefalet karşılığı kullandırılması ve kefillerin sorumluluğu başlığını taşıdığı, 3.5.1.maddesinde, sözleşmede imzası bulunan kefillerin birbirlerinden bağımsız olarak ayrı ayrı müteselsil kefil sıfatıyla kefalet vermeyi kabul edecekleri, kefalet limiti sınırlı olmak üzere müteselsil kefaletin ana para ve akdi faizine, mer'i teminat mektupları, çek kredisi gibi tüm gayri nakdi kredileri bilcümle işlemiş işleyecek temerrüt faizlerini, fonları, komisyonları, her türlü masrafları, gayri nakdi kredilerinin depo edilmesinin talep edilebileceğini kabul ve taahhüt ettiğinin belirtildiği, temerrüt faizinin sözleşmenin 2.7 maddesinde düzenlendiği, tebligat adresinin 6.3.maddesinde düzenlendiği, maddede müşteri ve kefillerin sözleşmede yer alan hususların yerine getirilmesi ve bankaca gerekli tebligatın yapılabilmesi için yazılı yerin kanuni
 ikametgah kabul edildiği, belirtilen adresin yazılmaması halinde sicil dosyalarında son adreslerinin yerleşim yeri olarak kabul edileceği, herhangi bir değişikliğin noter aracılığıyla bankaya bildirilmedikçe doğan zarardan bankanın sorumlu olmayacağının belirtildiği, davacı banka tarafından davalılara 21.08.2019 tarihinde Üsküdar ... Noterliğinde düzenlenen ihtarnamenin keşide edildiği, 19.08.2019 tarihi itibariyle kredi borcunun ödenmemesi sebebiyle kat edilmiş olduğu ve diğer alacak kalemlerine yer verildiği, kat ihtarnamesinin davalılara tebliğ edilemediği, davacı banka tarafından davalılar hakkında ... sayılı dosyasında, 248.495.92 TL rotatif, 46.567,46 TL işlemiş faiz, 3.105,93 TL rotatif, 582,04 TL işlemiş faiz ve 2.357,47 TL BSMV olmak üzere toplam 301.108,83 TL alacak ile 185.230,00 TL gayri nakdi alacağın tahsili amacıyla 04.12.2019 tarihinde ilamsız icra takibi başlattığı, takip öncesinde nakdi alacaklar için İstanbul 6.
 
@@ -146,6 +162,8 @@ Asliye Ticaret Mahkemesinin 2019/1562 Değişik İş sayılı dosyasında, 09.12
 HÜKÜM:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 12. HD 2024/1729 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093200800)
 
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili amacıyla başlatılan icra takibine yönelik itirazın iptali istemine ilişkindir.
 
@@ -162,6 +180,8 @@ Bu nedenle protokoldeki "haciz uygulanmayacağı" taahhüdünün "takip başlat�
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1- Davacı vekilinin istinaf başvurusunun kabulüne, İstanbul Anadolu 9. Asliye Ticaret Mahkemesi"nin 2019/438 Esas - 2021/546 Karar sayılı 07/07/2021 tarihli kararının, HMK.'nun 353(1)b-2 gereği KALDIRILMASINA; "Davanın kabulüne …
 
 ## Adana BAM 9. HD 2024/1713 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080279400)
 
 Davacı vekili, müvekkili banka ile davalı ... arasında Genel Kredi ve Teminat sözleşmesi akdedildiğini, işbu sözleşmeyi diğer davalı ...'in ise müteselsil kefil sıfatıyla imzalamış olduğunu, kullandırılan kredinin süresinde ödenmediğinden ....Noterliği'nin 12/03/2019 tarih ve ... yevmiye nolu ihtarnamesi ile borcun ödenmesi için ihtar edildiğini, borçluların ihtarnameye rağmen borcu ödememesi üzerine ....İcra Müdürlüğü'nün ... esas sayılı dosyasında haciz yolu ile icra takibine geçildiğini, ancak borçluların icra takibine haksız ve hukuki dayanaktan yoksun itirazları nedeniyle takibin durduğunu, müvekkili tarafından arabuluculuğa müracaat edildiğini, borçlulara usulüne uygun davet mektubu gönderilmesine rağmen borçluların herhangi bir mazeret bildirmeden toplantıya katılmadıklarını, davalıların, icra dairesinin yetkisine ilişkin itirazlarını kabul etmediklerini, sözleşmenin 13.4/e maddesinde Adana İcra Daireleri ve Mahkemelerinin yetkisini kabul ettiklerinden bahisle 610.947,97.TL asıl alacak, 3.054,73.TL akdi faiz, 152,73.TL akdi faizin %5 gider vergisi, 18.267,34.TL temerrüt faizi, 913,36.TL temerrüt faizinin %5gider vergisi ve 350,94.TL masraf olmak üzere toplam 633.687,07.TL
 alacaklı olduğunu, 610.947,97.TL'lik asıl alacağa 08/04/2019 tarihinden ödeninceye kadar işleyecek ve TBK 100.

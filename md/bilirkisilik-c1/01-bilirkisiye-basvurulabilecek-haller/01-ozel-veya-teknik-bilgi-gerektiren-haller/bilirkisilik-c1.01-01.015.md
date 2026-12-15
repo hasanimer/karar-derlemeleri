@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2017/2342 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359807300)
+
 Dava, eser sözleşmesinden kaynaklanan iş bedeli alacağının tahsili için yapılan ilâmsız icra takibine itirazın iptâli ve takibin devamı istemine ilişkindir.
 
 …
@@ -34,6 +36,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının tüm temyiz itira
 
 ## Yargıtay 15. HD 2017/1922 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/331885100)
+
 6100 sayılı HMK hükümlerine göre; Mahkeme, çözümü hukuk dışında, özel veya teknik bilgiyi gerektiren hâllerde, taraflardan birinin talebi üzerine yahut kendiliğinden, bilirkişinin oy ve görüşünün alınmasına karar verir (HMK 266/...). Bilirkişiler, bölge adliye mahkemelerinin yargı çevreleri esas alınmak suretiyle bilirkişilik bölge kurulu tarafından hazırlanan listede yer alan kişiler arasından seçilir. Ancak kendi bölge listesinde ilgili uzmanlık alanında bilirkişi olmasına rağmen diğer bir bölgedeki bilirkişinin, görevlendirme yapılan yere daha yakın bir mesafede bulunması durumunda, bu listeden de görevlendirme yapılabilir (HMK 268/...). Bölge kurulunun hazırladığı listede bilgisine başvurulacak uzmanlık dalında bilirkişi bulunmaması hâlinde, diğer bölge kurullarının listelerinden; burada da bulunmaması hâlinde, Bilirkişilik Kanunu’nun ...’uncu maddesinin (ç), (d) ve (e) bentleri hariç birinci fıkrasında yer alan şartları da taşımak kaydıyla listelerin dışından bilirkişi görevlendirilebilir. Listelerin dışından görevlendirilen bilirkişiler, bölge kuruluna bildirilir (HMK 268/...).
 Kanunların görüş bildirmekle yükümlü kıldığı kişi ve kuruluşlara görevlendirildikleri konularda bilirkişi olarak öncelikle başvurulur. Ancak kamu görevlilerine, bağlı bulundukları kurumlarla ilgili dava ve işlerde, bilirkişi olarak görev verilemez (HMK 268/...).
 
@@ -42,6 +46,8 @@ Kanunların görüş bildirmekle yükümlü kıldığı kişi ve kuruluşlara g�
 SONUÇ: Yukarıda yazılı nedenlerle davacılar ve davalı vekilinin temyiz itirazlarının kabulü ile hükmün temyiz eden davacılar ve davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2017/521 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/301961000)
 
 Davacılar vekili, müvekkilleri ile yüklenici davalılar arasında imzalanan 30.05.2007 tarihli arsa payı karşılığı inşaat sözleşmesi gereği taşınmaz üzerinde 2 bodrum + Zemin ve 7 normal kat olmak üzere toplam 10 kattan oluşacak bina yapılmasının kararlaştırıldığını, davalının sözleşmedeki tüm işleri yerine getirdiğini, ancak sözleşmenin dışında ilave bir kat daha yapıldığını, müvekkillerinin inşaatın bitiminden sonra durumu fark ettiklerini ve 8. katta 29, 30 ve 31 no'lu bağımsız bölümlerin fazladan yapılmış olduğunu ve müvekkillerine pay verilmediğini ileri sürerek, 29, 30 ve 31 no'lu çatı arası dubleks dairelerin tapu kayıtlarının iptali ile arsa payları oranında müvekkilleri adına tapuya kayıt ve tesciline, bu talebin mümkün olmaması halinde fazlaya ilişkin hakları saklı kalmak koşulu ile rayiç bedellerinin faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -61,6 +67,8 @@ SONUÇ: Yukarıda (1) ve (2) no'lu bentlerde açıklanan nedenlerle, davalılar 
 
 ## Yargıtay 3. HD 2016/9544 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/221305200)
+
 Davacı vekili, dava dilekçesi ile; tarafların 2014 yılında boşandıklarını,davacının korkudan mahkemeye gidemediğini, nafakaya ihtiyacı olduğunu ileri sürerek; aylık 1.000.00 TL yoksulluk nafakası ödenmesine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, cevap dilekçesi ile ; davanın reddini istemiştir.
@@ -78,6 +86,8 @@ Hele ayırt etme gücünün nisbi bir kavram olması, kişiye eylem ve işleme g
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 21. HD 2016/8313 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/215796600)
 
 Davacı, taşınmaz üzerine konulan haczin kaldırılmasına karar verilmesini istemiştir.
 
@@ -97,11 +107,15 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 12. CD 2016/7346 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/224599100)
+
 CMK'nın 63. maddesi uyarınca çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hallerde bilirkişi görüşüne başvurulabileceği, 2918 sayılı Karayolları Trafik Kanunu'nun 48.maddesi uyarınca 1.00 promilin üzerinde araç kullananlar hakkında TCK'nın 179/3 maddesinin uygulanacağına ilişkin açık düzenleme karşısında 1,13 promil alkollü olan sanık hakkında, bu miktarın güvenli sürüş yeteneğini etkileyip etkilemeyeceği konusunda trafik bilirkişi görüşüne başvurularak bilirkişi ücretinin sanığa yükletilmesi, …
 
 Kanuna aykırı olup, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebepden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK’un 321. maddesi uyarınca, hükmün isteme uygun olarak BOZULMASINA …
 
 ## Yargıtay 17. HD 2016/6873 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/227286300)
 
 Davacı vekili; davalı şirkete sigortalı aracın davacıya ait araca çarpması ile meydana gelen trafik kazasında %100 kusurlu olduğu iddiasıyla ...İcra Müdürlüğünün 2006/7442 sayılı dosyası ile davalı şirket tarafından rücu alacağını tahsil için aleyhinde icra takibine geçildiğini, davacının takibe itiraz etmesi üzerine davalı şirket tarafından davacı aleyhinde itirazın iptali davası açıldığını ve karara bağlandığını, mahkemece yapılan kusur tespitine göre olayda davalı şirkete sigortalı aracın sürücüsünün de olayda kusurlu olması nedeniyle icraya verilen alacak miktarının şirket sigortalısına davalı tarafından ödenen 5.000 TL üzerinden 2.000 TL olması gerekirken davalı şirketin kendilerinden 10.232.63 TL tahsil ettiğini, kendilerinin ödemesi gerekenin ise 2.041,20 TL olduğunu, davacıdan fazla tahsil edilen 8.191,43 TL alacağın ödeme tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -116,6 +130,8 @@ Bu durumda mahkemece, farklı tarihlerde yapılan fazladan ödenen miktarın bel
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz isteminin kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 10. HD 2016/6804 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/221977400)
 
 Dava rücuan tazminat istemine ilişkindir.
 
@@ -134,6 +150,8 @@ SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/6578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232410700)
+
 Davacı vekili, müvekkilinin dava dışı ... Elektronik Ltd. Şti. lehine keşide ettiği her biri 5.000 TL bedelli iki adet çekten birisinin rakamının önüne ‘2’ rakamı eklenerek 25.000 TL, diğerinin rakamının önüne ‘3’ rakamının eklenerek 35.000 TL yapılmak suretiyle tahrif edildiğini, yapılan tahrifatın gözle dahi görülebildiğini, davalının Samsun 2.
 
 …
@@ -150,6 +168,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2016/6038 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/227687800)
+
 Mahkemece, iddia, savunma, toplanan deliller ve bilirkişi raporuna göre, davanın kısmen kabulü ile 5.000,00 TL'nin dava tarihinden itibaren işleyecek yasal faiz ile birlikte ... ve ...'dan müteselsilen alınarak davacı tarafa verilmesine, davaya konu tazminat poliçe klozundaki garanti kapsamı dışında olduğundan sigortaya yönelik davanın reddine, karar verilmiş, hüküm davalılar ve ... tarafından temyiz edilmiştir.
 
 …
@@ -161,6 +181,8 @@ Bu durumda mahkemece, mahkemece, konusunda uzman bilirkişi veya bilirkişi heye
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalılar ... ve ...'ın yerinde görülmeyen sair temyiz itirazlarının reddine, (2)ve (3) numaralı bentlerde açıklanan nedenlerle davalılar ... ve ...'ın temyiz isteminin kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2016/3665 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/217673700)
 
 Davacı yüklenici vekili, davalı iş sahibi ile aralarında ... inşaatının yapımı konusunda ... tarihli sözleşme imzalandığını, işin birim fiyat esasına dayalı olduğunu, yapımının sözleşme ve eklerine uygun sürdürüldüğünü ve ... ara hakediş düzenlendiğini, ödemelerin yapıldığı ... tarihinde ... , ... tarihinde ..., toplamda ...oranında keşif artışı gerçekleştiğini, işin ... tarihinde geçici kabulü, ... tarihinde ise kesin kabulünün yapıldığını, idarece düzenlenen ... nolu hakedişte uyuşmazlık çıktığını, itirazı kayıtla imzalandığını, hesaplamalara göre müvekkilinin ...
 
@@ -178,6 +200,8 @@ SONUÇ, Yukarıda açıklanan nedenlerle temyiz olunan hükmün davalı-birleşe
 
 ## Yargıtay 17. HD 2016/3487 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/185531100)
+
 Davalı ...; kendisi adına kayıtlı kamyoneti satış senedi düzenlemeden diğer davalı ... isimli şahsa sattığını, ...'nun ise aracın satışını üzerine almadığını, bu sebeple araç ile fiili olarak bir alakasının bulunmadığını beyan etmiş ve bu sebeple davanın reddini talep etmiştir.
 
 …
@@ -194,6 +218,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı ...'in sair temyi
 
 ## Yargıtay 23. HD 2016/2511 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232658300)
+
 Davacı vekili, müvekkilinin dış cephe kaplama sektöründe faaliyet yürüttüğünü, ekonomik kiriz nedeniyle borca batık hale gelindiğini, yapılan sözleşmeler kapsamında devam eden projelerin tamamlanması, tasarruf tedbirlerinin uygulanması halinde borca batıklıktan çıkılacağını ileri sürerek, davacının iflasının bir yıl süre ile ertelenmesine karar verilmesini talep ve dava etmiştir.
 
 Mahkemece, iddia, benimsenen bilirkişi raporu ve dosya kapsamına göre, davacının borca batık olduğu, şirket varlıklarının borçlarını karşılama oranının % 84 olduğu, asgari % 10 oranında kar elde edilmesi halinde 3 yıl gibi bir zamanda borca batıklıktan kurtulacağı gerekçesiyle, davacının iflasının bir yıl süre ile ertelenmesine karar verilmiştir.
@@ -206,6 +232,8 @@ Borca batıklığın ve iyileştirme projesinde belirtilen tedbirlerin, şirketi
 Somut olayda, şirketin varlıklarının borçlarını karşılama oranı % 84 olduğu; borçların, varlıklar toplamından 10.567.028 TL fazla olduğu, dolayısıyla şirketin borca batık olduğu sabittir. Şirketin iyileştirme projesinde yer verdiği 16 işten dokuz işin henüz tamamlanmadığı yedi işin tamamlandığı anlaşılmıştır. Bilirkişi heyetinin raporuna göre, şirket iyileştirme projesinde yer verdiği bütün işleri tamamlasa ve tüm hak edişlerini tahsil etse bile elde edeceği kar 3.479.000 TL dir. Bu durumda (10.567.028- 3.479.000) = 7.088.028 TL borçlu kalacağı açıktır. Davacı şirket bu borcu, hangi projelerle, nasıl ve hangi sürede kapatarak borca batıklıktan kurtulacağına dair bir iddia ve inandırıcı delil sunmadığına göre, sunulan iyileştirme projesinin ciddi ve inandırıcı olmadığı ortadadır. Her şeyden önce projede somut bir veri ve hedef sunulmamıştır. Sunulan proje ile şirketin borca batıklıktan kurtulması mümkün olmadığına göre yerel mahkemenin İİK nın 179. maddesi gereğince iflas kararı vermesi gerektiği belirtilerek kararın bozulması gerekirken, “iflas erteleme” kararının onanmasına dair Sayın çoğunluğun görüşüne karşıyım.
 
 ## Yargıtay 23. HD 2016/1455 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232856900)
 
 Davacı vekili, müvekkili ile davalı şirket arasında kat karşılığı inşaat sözleşmesi imzalandığını, davalı şirketin sözleşmeye aykırı olarak inşaatı eksik işler varken teslim ettiğini ve iskan ruhsatını almadığını, iskan ruhsatı alınması koşuluna bırakılan son dairenin davalı şirket yetkililerinin eksik işlerin yapılacağı ve iskanın alınacağı taahhütü üzerine davalı.....'ye verildiğini ancak davalı şirketin taahhütünü yerine getirmediğini ileri sürerek, davalı ....'ye verilen dairenin tapu iptali ile müvekkili adına tesciline, kabul edilmezse eksik işler ve iskan rutsatı bedeli için şimdilik ... TL'nin davalılardan tahsilini istemiştir.
 
@@ -223,6 +251,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin
 
 ## Yargıtay 11. HD 2016/1108 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/215142200)
+
 Davalı vekili, davacının açtığı davanın hükümsüzlük koşullarını taşımadığını, davacı aleyhine müvekkili tarafından açılan davanın sonuçlarından kurtulmak için hükümsüzlük davası açıldığını, müvekkilinin tasarımının yeni ve ayırt edici niteliğe sahip olmasından dolayı TPE'de tescil edildiğini, davanın reddini talep etmiştir.
 
 Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, asıl dava yönünden, dava konusu 2011 07875/1, 3 ve 4 sıra numaralı tasarımların, hükümsüzlüğüne mesnet tasarımlar karşısında yeni ve ayırt edici oldukları, tecavüz iddiası da hükümsüzlüğü mesnet tasarımlar üzerinden yapıldığından tecavüz eyleminin de mevcut olmadığı, 2011 07875 2 numaralı tasarımın yenilik ve ayırt edicilik kriterlerini sağlamayacağı, söz konusu 2 numaralı tasarıma dayanılmak suretiyle iddia olunan tecavüz iddialarının ise anılan tasarımın hükümsüzlüğü geçmişe yönelik etki doğuracağından yerinde olmadığı belirtildiğinden 2013/345 esas sayılı dosyada açılan tecavüzünün tespiti, men'i, maddi, manevi tazminat istemli davanın reddine, birleşen dava yönünden ise hükümsüzlük koşulları oluşmadığından davanın reddine karar verilmiştir.
@@ -237,6 +267,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerden dolayı, taraf vekilleri
 
 ## Yargıtay 15. HD 2016/787 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/195726500)
+
 Taraflar arasındaki uyuşmazlık 24.01.2012 tarihli 20 adet camlı, 2 adet camsız yangın kapısı yapımı konulu sözleşmeden kaynaklanmaktadır. Davada kapıların sözleşmeye uygun ifa edilmediği ve ayıplı oldukları iddia edilmiş, davalı ise imal edilen kapıların ayıplı olmadığını, davacı tarafından kapıların amacına aykırı olarak kullandırıldığını savunmuştur. Bu durumda kapıların ayıplı olup olmadığı ve amacına aykırı kullanıp kullanılmadığının incelenmesi gerekir. Nitekim mahkemece bu husus özel ve teknik bilgiyi gerektirdiğinden bilirkişi incelemesi yaptırılmış ise de, alınan raporlar arasında büyük oranda çelişki bulunmaktadır. Mahkemece alınan ilk raporda; kapıların ayıplı olduğu fakat davacı tarafından kapıların amacına aykırı kullanıldığı belirtilerek tarafların %50 oranında kusurlu olduğu belirtilirken ikinci raporda; kapıların ayıplı olduğu, ayıpların imalat hatasından kaynaklandığı ve %100 davalının kusurlu olduğu kanaatine varılmıştır. Yine ikinci raporda kapıların demontaj bedeli her bir kapı için 100,00 TL olarak belirlenmiş fakat aynı heyetin ek raporunda hiçbir açıklama yapılmadan demontaj bedeli 200,00 TL olarak kabul edilmiştir.
 Mahkeme tarafından raporlar arasındaki çelişki giderilmeden ek rapor alınarak hükme varılmıştır. Bu haliyle yeterince inceleme yapıldığından söz edilemez.
 
@@ -245,6 +277,8 @@ O halde mahkemece yapılması gerekin iş, 6100 sayılı HMK'nın 266. maddesi h
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının diğer temyiz itirazlarının reddine, 2. bent uyarınca kararın temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2016/608 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/224781700)
 
 Dava, eser sözleşmesinden kaynaklanan iş bedeli alacağının tahsili için yapılan ilâmsız icra takibine itirazın iptâli ve takibin devamı istemine ilişkindir.
 

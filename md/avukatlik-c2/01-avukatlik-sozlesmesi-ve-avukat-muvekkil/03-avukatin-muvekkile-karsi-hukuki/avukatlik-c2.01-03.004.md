@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 18. HD 2025/1762 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182922700)
+
 Davalı ...
 
 …
@@ -44,6 +46,8 @@ sayılı 01.11.2012 tarihli ilamı ile “davalı yanın ıslah edilen miktarla 
 
 ## Ankara BAM 36. HD 2025/1578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178568100)
+
 Dava, sözleşmeye aykırı avukatlık hizmetinden kaynaklanan kamu zararının tahsili için başlatılan icra takibine yapılan itirazın iptali istemine ilişkindir.
 
 Mahkemece, önceki karar ile, "Davacının yerinde görülmeyen davasının REDDİNE," karar verilmiş; karara karşı, davacı ve davalı ... Sigorta A.Ş. tarafından istinaf kanun yoluna başvurulması üzerine Dairemizin 08/10/2024 tarih, 2023/1261 Esas, 2024/1388 Karar sayılı ilamı ile;
@@ -64,6 +68,8 @@ ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunm
 Davalıların istinaf başvurularının HMK'nın 353/1/b-1. maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2025/325 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127289300)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; "Somut olayda; dava dışı ... Sanayi Ltd.
 
@@ -104,6 +110,8 @@ Davacı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## Ankara BAM 4. HD 2024/1653 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085213400)
+
 Davacı, davalı Av. ...'ın vekil olarak işe iade istemiyle Ankara 10. İş Mahkemesi'nin 2018/123, Ankara Bölge Adliye Mahkemesi 8. Hukuk Dairesi'nin 2019/1283, İstanbul 6.
 
 …
@@ -123,6 +131,8 @@ Yargıtay (kapatılan) 13. Hukuk Dairesi'nin yerleşmiş içtihatlarında belirt
 
 ## İstanbul BAM 12. HD 2024/1598 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087988600)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; dosyaya sunulan ... numaralı poliçede "Poliçe başlangıç tarihinden itibaren bir yıl içinde meydana gelen olaylar, sigortalının bilinen herhangi bir hasarının ve/ veya hasara yol açabilecek herhangi bir olayın/davanın bulunmaması şartıyla poliçe teminatı kapsamındadır" düzenlemesi olduğu, Silivri 1. Asliye Hukuk Mahkemesinin 2007/185 Esas sayılı dava dosyasının 14/12/2012 tarihinde işlemden kaldırıldığı, poliçenin düzenleme tarihinin 22/01/2013 olduğu, hasara yol açabilecek nitelikte olan dava dosyasının işlemden kaldırılma tarihinin poliçe tarihinden önce olduğu gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -138,6 +148,8 @@ Dosyada alınan aktüer raporunda davacı baba ...'in müteveffanın desteğinde
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne; İstanbul Anadolu 2. Asliye Ticaret Mahkemesi'nin 28/09/2021 Tarih 2015/217 Esas - 2021/980 Karar sayılı kararının HMK'nın 353(1)b-2 gereği KALDIRILMASINA; "Davanın kısmen kabulüne; -7.593 …
 
 ## Adana BAM 3. HD 2023/2255 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964871500)
 
 Davalı ... Anonim Türk Sigorta Şirketi vekili cevap dilekçesinde özetle; ... plakalı aracın müvekkili şirket tarafından 04/11/2016-2017 tarihleri arasında geçerli olacak şekilde ZMMS poliçesi ile sigortalı olduğunu, müvekkilinin sorumluluğunun poliçe limiti ve sigortalısının kusur oranı ile sınırlı olduğunu, tarafların kusur oranlarının ve dava dışı ... ...'in maluliyetinin tespiti için Adli Tıp Kurumundan rapor alınması gerektiğini, dava dışı ... ...'in gerekli emniyet tedbirlerini alıp almadığının tespiti ile müterafik kusur indirimi yapılması gerektiğini, davacı yanın faiz talebinin hukuka aykırı olduğunu belirterek davanın reddine karar verilmesini talep etmiştir.
 
@@ -156,6 +168,8 @@ Yine ... Sigorta yönünden davanın tümden reddine karar verilmiş ve nispi ve
 HMK'nın 355. Maddesi gereği, kamu düzenine aykırılık teşkil eden hususlar hariç tutularak, istinaf neden ve gerekçeleri ile sınırlı olmak üzere yapılan incelemede;
 
 ## Diyarbakır BAM 6. HD 2022/1709 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816268200)
 
 Davacı vekili; müvekkili şirket yetkilisi .... tarihinde ...le birlikte ....'nin tüm hisselerini devraldığını, ....
 
@@ -184,6 +198,8 @@ Bilindiği üzere, bir özel mahkemenin görevine giren dava genel mahkemede ba�
 1-)Davalı... vekilinin ve katılma yoluyla davacı vekilinin istinaf başvurularının, esasa ilişkin istinaf sebepleri incelenmeksizin kamu düzeni ilkesi yönünden re'sen KABULÜNE, İlk Derece Mahkemesinin yukarıda anılan kararının 6100 sayılı HMK'nın 353(1)-a-3 ve 355 maddeleri uyarınca esası incelenmeksizin KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2020/1219 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618533000)
 
 İLK DERECE MAHKEMESİ KARARI VE SÜREÇ: İlk Derece Mahkemesi; avukat olan davacının özen yükümlülüğüne aykırı davranışı neticesinde müvekkiline icra dosyasının kapak borcunu ödeyerek zararını karşıladığı ve davalı ile aralarında 18/10/2012 tarihinde tanzim edilen mesleki sorumluluk sigorta poliçesi gereğince davalıya 16/07/2013 tarihinde hasar ihbarında bulunduğu,İcra dosyası kapsamında haciz şerhinin 08/04/2011 tarihinde konulduğu bu durumda satış talebi için son tarihin 08/04/2013 olduğu, bu tarihi kapsar şekilde 21/10/2012 başlangıç tarihli ve bir yıl süreli mesleki sorumluluk sigorta poliçesinin mevcut olduğu, hasar tarihinin poliçe süresi kapsamında olduğu,davacının bu poliçeden önce 21/10/2011-2012 tarihleri arasında ... Sigorta A.Ş. ile ve sonrasında ise 21/10/2013-2014 tarihleri arasında ise yine ... Sigorta A.Ş. İle düzenlemiş sigorta poliçelerinin olduğu tespit edilmekle davacının önceki yıla ilişkin de poliçesinin mevcut olduğu gereçesiyle davanın kabulü ile 48.000-TL'nin 22/11/2013 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmiştir.
 Bu karara karşı davalı vekili istinaf başvuru dilekçesinde; davacı ile müvekkil şirket arasında düzenlenen Avukatlık Mesleki Sorumluluk poliçesinin yenilenen bir poliçe olmayıp , taraflar arasında ilk kez akdedilmiş bir poliçe olduğunu, nitekim avukatlık mesleki sorumluluk poliçesinin istisnalar bölümünde ilk kez düzenlenmiş olması halinde sözleşme yapılmadan önceki dönemde sigortalının mesleki faaliyetlerine göre hatalı olarak işlem yapılması nedeniyle sigortalıya yöneltilebilecek talepler sigortalının bilgisi dışında olsa dahi her türlü sigorta teminatı kapsamı dışında olduğunu, icra dosyasında bazı hacizlerin fek edildiğini, satış işlemi gerçekleşmiş olsaydı dahi tüm dosya borcunun tahsil edileceği anlamına gelmediğini belirterek kararın kaldırılarak davanın reddine karar verilmesini talep etmiştir. Dairemizin;

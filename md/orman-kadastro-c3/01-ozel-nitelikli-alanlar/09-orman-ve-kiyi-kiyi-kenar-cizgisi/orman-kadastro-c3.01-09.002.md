@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 7. HD 2023/1212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/908555500)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
 …
@@ -44,6 +46,8 @@ Davalılar vekillerinin (2) numaralı bentte açıklanan nedenlerle temyiz itira
 
 ## Yargıtay 1. HD 2023/1146 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899418400)
+
 Davacı ... vekili, tapu sicilinde davalı adına kayıtlı 1139 parsel sayılı taşınmazın kıyı kenar çizgisi içinde kalan kısmının tapu kaydının iptaliyle tescil harici bırakılmasına karar verilmesini talep etmiştir.
 
 …
@@ -59,6 +63,8 @@ Mahkemenin, 16.02.2017 tarih, 2016/648 Esas, 2017/199Karar sayılı kararı ile;
 Davacının temyiz itirazlarının açıklanan nedenlerle kabulü ile hükmün 1. fıkrası hükümden tamamen çıkarılarak yerine 1. fıkra olarak "Davanın REDDİNE”” ibaresi yazılarak hükmün bu hali ile 6100 sayılı HMK'nın geçici 3. maddesi yollamasıyla 1086 sayılı HMK'nın 438/7. maddesi gereğince DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 1. HD 2023/638 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/908597900)
 
 Davacı Karayoları Genel Müdürlüğü vekili, çekişmeli 197 ada 15 parsel (eski 612 parsel) sayılı taşınmazın yol inşaat ve emniyet sahası içinde kalan 688,00 m²'lik kısmının idare lehine terkin edildiği halde, ekli planda boyanarak gösterilen kısımlarının kadastro çalışmaları sırasında özel mülkiyet olarak tahdit ve tespit edildiğini, bu kısmın özel mülkiyete konu olamayacağını ileri sürerek, kamulaştırma planları nazara alınmadan davalı adına yapılan tespit ve sınırlandırmanın iptali ile yola terkinine ve kamulaştırma hudut genişliğinin korunmasına karar verilmesini istemiştir.
 
@@ -79,6 +85,8 @@ Davacı tarafın değinilen yönden yerinde bulunan temyiz itirazlarının kabul
 
 ## Yargıtay 1. HD 2022/6571 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842032700)
+
 Davacı vekili dava dilekçesinde; davalı adına kayıtlı 1410 parsel sayılı taşınmazın 1.136,23 metrekare ve 1413 parsel sayılı taşınmazın 5.053,95 metrekare yüzölçümlü kısımlarının idarece belirlenen kıyı kenar çizgisi içerisinde kaldığını ileri sürerek, 3621 sayılı Kıyı Kanunu uyarınca bu kısımların tapu kayıtlarının iptali ile terkinini talep etmiştir.
 
 …
@@ -95,6 +103,8 @@ Açıklanan nedenlerle; davacı vekilinin temyiz itirazının kabulü ile hükm�
 
 ## Yargıtay 8. HD 2022/6010 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784031000)
+
 Mahkemenin verdiği önceki karar Yargıtay tarafından “Dosya kapsamından çekişmeli taşınmaz bölümünün aktif kullanılan yol olmadığı, kamulaştırma işlemine tabi tutulan özel mülk olduğu anlaşılmaktadır. Bilindiği gibi; 3402 sayılı Kadastro Kanunu'nun 12/3. maddesinde kadastro tespit tutanaklarda belirtilen haklara, sınırlandırma ve tespitlere ait tutanakların kesinleştiği tarihten itibaren on yıl geçtikten sonra, kadastrodan önceki hukuki sebeplere dayanarak itiraz olunamayacağı ve dava açılamayacağı düzenlenmiştir. 3402 sayılı Kanun'un 12/3. maddesinde öngörülen süre hak düşürücü süre olup kamu düzeni ile ilgilidir ve Mahkemece davanın her aşamasında re'sen gözetilmesi gerekli olumsuz dava şartlarındandır.
 14 Mart 2009 tarihli Resmi Gazete'de yayımlanarak yürürlüğe giren 5841 sayılı Kanun'un 2. maddesi ile 3402 sayılı Kadastro Kanunu'nun 12. maddesinin üçüncü fıkrasına “Bu hüküm, iddia ve taşınmazın niteliğine yahut devlet veya diğer kamu tüzel kişileri dahil, tarafların sıfatına bakılmaksızın uygulanır.” cümlesi ve aynı Kanun'un 3. maddesi ile de 3402 sayılı Kanun'a “Bu Kanun'un 12'nci maddesinin üçüncü fıkrası hükmü, devletin hüküm ve tasarrufu altında olduğu iddiası ile yürürlük tarihinden önce açılmış ve henüz kesin hükme bağlanmamış olan davalarda dahi uygulanır.” şeklindeki geçici 10. madde eklenmiştir. Ancak anılan Yasa Anayasa Mahkemesi'nin 12.05.2011 tarihli ve 2009/31 Esas, 2011/77 Karar sayılı kararı ile iptal edilmiş ve daha sonra karar Resmi Gazete'de yayımlanarak iptal hükmü yürürlüğe girmiştir. İptal kararının gerekçesinde "Anayasa'nın 43. ve 169. maddelerinde temel bir değer olarak çevrenin korunması ve herkesin çevreden eşit şekilde yararlanması hakkını güvence altına almak amacıyla kıyıların ve ormanların devletin hüküm ve tasarrufu altında olduğu belirtilerek bu alanlarda özel mülkiyet yasaklanmıştır.
 Bu nedenle belli bir sürenin geçmesiyle söz konusu alanlarda özel mülkiyet edinilmesi olanaklı değildir." denilmek suretiyle kıyı kenar çizgisi ve orman iddiası ile açılan davalarda on yıllık hak düşürücü sürenin uygulanmayacağı belirtilmiştir. Diğer bir anlatımla kamu malları (kıyı kenar çizgisi ve orman iddiası gibi) dışında kalan yani özel mülke konu olabilecek taşınmazlar yönüyle on yıllık hak düşürücü süre uygulanacaktır. Dairemizin uygulamayla kararlılık kazanmış görüşü de bu yöndedir.
@@ -104,6 +114,8 @@ Bu nedenle belli bir sürenin geçmesiyle söz konusu alanlarda özel mülkiyet 
 Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve uyulan bozma ilâmında açıklandığı üzere işlem yapılıp sonucu dairesinde hüküm tesis edildiğine göre yerinde olmayan temyiz itirazlarının reddi ile usul, kanun ve bozma gereklerine uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 1. HD 2022/4035 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793448600)
 
 Davalı Hazine vekili cevap dilekçesinde, Beyşehir... sınırları içinde kalan taşınmazların, zilyetlik yoluyla mülkiyetinin kazanılmasının ve tapuya tescilinin mümkün olmadığını, dava konusu taşınmazlar sit alanı içinde kaldığından Tapu Kadastro Genel Müdürlüğü Tasarruf İşleri Daire Başkanlığının 07.03.2005 tarih 183-618 sayılı yazılarına göre 2863 sayılı Yasa'nın 11. maddesinde 5226 sayılı Yasa'nın 5. maddesiyle yapılan değişiklikle 3402 sayılı Yasa'nın 14. ve 17. maddeleri uyarınca zilyetlik yoluyla tespitin yapılamayacağından ve tutanağın beyanlar hanesine "korunması gerekli kültür ve tabiat varlığıdır" yazılarak Hazine adına tespit edildiklerini, bu şekilde tutanakların kesinleştiğini belirterek davanın reddini savunmuştur.
 
@@ -118,6 +130,8 @@ alınarak hüküm kurulması cihetine gidilmiştir. Bu şekilde eksik araştırm
 Açıklanan nedenlerle; davalı Hazine vekilinin temyiz itirazları yerinde görüldüğünden kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 1. HD 2022/1747 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766050100)
 
 Davacı ... vekili, davalı adına kayıtlı 1172 parsel sayılı taşınmazın kıyı kenar çizgisi içinde kalan kısmının tapu kaydının iptaliyle tescil harici bırakılmasına karar verilmesini istemiştir.
 
@@ -136,6 +150,8 @@ Açıklanan nedenlerle; davacının yerinde bulunmayan temyiz itirazının reddi
 
 ## Yargıtay 20. HD 2020/2878 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/598537300)
+
 Orman Yönetimince taşınmazların orman sayılan yerlerden olduğu iddiasıyla tespite itiraz edilmesi üzerine kadastro tutanakları tapulama mahkemesine devredilmiş, mahkemece her bir taşınmaz için ayrı dava dosyaları üzerinden yapılan yargılama sonucunda çekişmeli taşınmazların orman sayılan yerlerden olduğu gerekçesiyle tespit harici bırakılmalarına karar verilmiş, hükümlerin temyizi üzerine Yargıtay 7.
 Hukuk Dairesinin 1988 ve 1989 yıllarında verdiği karar ile özetle “parsellere revizyon gören tapu kayıtlarının kapsamlarının belirlenmesi, taşınmazların revizyon tapu kayıtları kapsamında kaldığının belirlenmesi halinde 6831 sayılı Kanunun 1/F maddesi gözönünde bulundurularak orman sayılan yerlerden olup olmadığının araştırılması, kıyı kenar çizgisi yönünden jeolog bilirkişi aracılığıyla araştırma yapılması, taşınmazların orman sayılan yerlerden olduğunun belirlenmesi halinde 766 sayılı Kanunun 2. maddesi uyarınca tapulama dışı bırakılması, tapu kayıtları kapsamında kaldığının belirlenmesi halinde tapu kaydı gereğince işlem yapılması, tapu kayıtlarının taşınmazları kapsamadığı ve taşınmazların orman sayılan yerlerden olmadığının belirlenmesi halinde ise tespit malikleri yönünden zilyetlikle kazanma koşullarının araştırtılması” gereğine değinilerek hükümlerin bozulmasına karar verilmiştir.
 
@@ -144,6 +160,8 @@ Hukuk Dairesinin 1988 ve 1989 yıllarında verdiği karar ile özetle “parsell
 SONUÇ: Yukarıda açıklanan nedenlerle; tüm temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2018/6980 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/464987400)
 
 Davacı ... Yönetimi vekili 6.1.2012 tarihli dava dilekçesinde; davalılardan ...'ın, ... Kum mahallesi, Taşdibi mevkiinde bulunan 304 nolu bölmede büfe ve kafeterya olarak ...
 
@@ -160,6 +178,8 @@ Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak 
 
 ## Yargıtay 20. HD 2016/5846 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/231577400)
+
 Davalı Hazine vekili, davanın reddini istemiştir.
 
 Mahkemece, davanın kabulü ile 301.000,00.-TL maddi tazminatın dava tarihinden itibaren işleyen yasal faizi ile birlikte davalıdan alınarak davacı ...'a verilmesine karar verilmiş, hüküm davalı Hazine vekili tarafından temyiz edilmiştir.
@@ -170,6 +190,8 @@ Ancak, kıyı kenar çizgisi olarak belirlenen hattan içeride kalan kumsal nite
 
 ## Yargıtay 16. HD 2016/4092 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/207986000)
+
 Yargıtay bozma ilamında özetle; “dava konusu 139 ada 62 parsel sayılı taşınmazın 22.09.2000 tarihinde tapuya tescil edildiği, Hazine’nin ise 02.11.2010 tarihinde taşınmazın, devletin hüküm ve tasarrufu altında olan yerlerden olduğu iddiası ile davaya müdahale talebinde bulunduğu, bu durumda Kadastro Kanunu'nun 12/3. maddesi uyarınca 10 yıllık hak düşürücü sürenin geçtiği, her ne kadar 5841 sayılı Yasa'nın 2. maddesi ile Kadastro Kanunu'nun 12. maddesinin 3. fıkrasına eklenen “ Bu hüküm, iddia ve taşınmazın niteliğine yahut Devlet veya diğer kamu tüzel kişileri dahil, tarafların sıfatına bakılmaksızın uygulanır.”cümlesi ve Kadastro Kanunu'nun geçici 10. maddesi, Anayasa Mahkemesinin 12.05.2011 tarih 2009/... Esas, 2011/... Karar sayılı kararı ile iptal edilmiş ise de kararın gerekçesinde kamu malları (kıyı kenar çizgisi ve orman iddiası gibi) dışında kalan yani özel mülkiyete konu olabilecek taşınmazlar yönüyle 10 yıllık hak düşürücü sürenin Hazine tarafından açılan davalarda uygulanacağı belirtilmiş olmakla Hazine tarafından açılan davanın reddine karar verilmesi” gereğine değinilmiştir.
 Mahkemece bozma ilamına uyularak yapılan yargılama sonunda “davanın reddine, dava konusu 139 ada 62 parsel sayılı taşınmazın kadastro tespit tutanağında tespit ile tesciline” karar verilmiş; hüküm, davacı ... mirasçıları vekili ve müdahil Hazine temsilcisi tarafından temyiz edilmiştir.
 
@@ -177,9 +199,13 @@ Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici ned
 
 ## Yargıtay 20. HD 2016/3776 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232437200)
+
 Dosya kapsamına, iddia ve savunmaya, mahkemece kabul edilen hukukî niteliğe göre uyuşmazlık, kıyı kenar çizgisine dayanılarak açılan tapu iptali ve tescile ilişkin olup, taşınmazın orman sayılan yerlerden olduğuna ilişkin bir iddia ve savunma da olmadığına göre, 2797 sayılı Yargıtay Kanununun 14. maddesi ve Yargıtay Büyük Genel Kurulunun 12.02.2016 gün ve 2016/1 sayılı İşbölümü Kararı uyarınca temyiz incelemesinin Dairemizin görevi dışında olup 16. Hukuk Dairesine ait olduğu düşünüldüğünden, 2797 sayılı Yargıtay Kanununun 1/4/2015 tarihli ve 6644 sayılı Kanunun 2. maddesiyle değişik 60/3. maddesi uyarınca görevli Dairenin belirlenmesi için dosyanın Hukuk İşbölümü İnceleme Kuruluna gönderilmesine karar vermek gerekmiştir.
 
 ## Yargıtay 5. HD 2014/12131 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/304768000)
 
 Mahkemece, davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
 
@@ -190,6 +216,8 @@ Dosyada bulunan kanıt ve belgelerden; davacı adına kayıtlı olan taşınmaz�
 Hükmün böylece DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 20. HD 2014/9081 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/379810400)
 
 Davacılar ... ... ... vekili 21/05/2003 havale tarihli dilekçesiyle, ... Köyünde kain dava konusu 103 ada 37 saylı parsel yönünden müvekkilleri yararına zilyetlikle mülk edinme koşullarının kadastro tespit tarihinden önce oluştuğu iddiasıyla, ... adına olan tapu kaydının iptali ile taşınmazın müvekkilleri adına tescili istemiyle dava açmıştır.
 
@@ -209,6 +237,8 @@ hakkında 09/06/2010 tarih 2005/822 – 2010/425 sayılı ilk kararla verilen h�
 
 ## Yargıtay 20. HD 2014/6831 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107478500)
+
 Davacı F.. G.. vekili, 12.10.1989 hâkim havale tarihli dilekçesiyle; dava konusu taşınmazın S. V. zilyetliğindeyken ölümüyle eşi F.
 
 …
@@ -225,6 +255,8 @@ HMK'nın 65. maddesine göre bir yargılamanın konusu olan hak veya şey üzeri
 İkinci bentde açıklanan nedenlerle, katılan V.. B..'nın temyiz itirazlarının kabulü ile, çekişmeli taşınmazın (C) ve (D) bölümleri üzerindeki muhdesatlar yönünden hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2014/2259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/374784300)
 
 Davacı ..., irsen intikal ve tapu kaydına dayanarak, birleşen dosya davacısı Hazine ise, taşınmazın Kıyı Kanunu ve Kıyı Yönetmeliği gereğince kıyı şeridi içinde kaldığı iddiası ile dava açmışlardır.
 

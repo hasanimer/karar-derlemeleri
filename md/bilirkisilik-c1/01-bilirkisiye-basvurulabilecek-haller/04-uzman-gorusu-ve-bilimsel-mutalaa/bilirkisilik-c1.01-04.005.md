@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 5. CD 2024/2658 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019829500)
+
 Bu kapsamda somut olay değerlendirildiğinde; merciince, nakil yapan araçların numunelerin alındığı 03.03.2022 tarihinden önce yakıtlarını nereden sağladığının araştırılması, gerekli görülmesi halinde yakıt alımına ilişkin faturaların ve şirketin ticari kayıtlarının incelenmesi, analiz ölçümlerinin en önemli belirleyici kriterinin CFPP değeri olması karşısında sivil motorin yakıtında haricen katkı maddesi kullanılması halinde soğuk filtre tıkanma noktası değerinin değiştirilip değiştirilemeyeceği hususunda uzman görüşüne başvurulması, 22.08.2022 tarihli araştırma tutanağının yeterli görülmemesi halinde taşınan akaryakıt nakline ilişkin Ant Başkanlığı akaryakıt tankeri çıkış fişleri, taşınır mal işlem belgeleri, kantar ölçüm fişleri ve akaryakıt teslim tesellüm tutanaklarının incelenerek teslim alınan akaryakıt miktarı ile teslim edilen miktar arasında fark olup olmadığının belirlenmesine ilişkin bilirkişi raporu alınması sonrasında şüphelilerin hukuki durumlarının değerlendirilmesi gerektiğinden bahisle soruşturmanın genişletilmesine karar verilmesi yerine itirazın reddine karar verildiği anlaşılmakla kanun yararına bozma talebi yerinde görülmüştür.
 
 …
@@ -29,6 +31,8 @@ Bu kapsamda somut olay değerlendirildiğinde; merciince, nakil yapan araçları
 2.... Sulh Ceza Hakimliğinin, 09.01.2023 tarihli ve 2023/29 Değişik iş ... Kararının 5271 ... Kanun’un 309 uncu maddesinin üçüncü fıkrası gereği, oy birliğiyle KANUN YARARINA BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/1486 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094580900)
 
 Davacı vekili dava dilekçesinde özetle; taraflar arasında 08.06.1998 tarihli arsa payı karşılığı inşaat sözleşmesi düzenlendiğini, yapım aşamasında çıkan uyuşmazlık sebebiyle inşaatın tamamlanamadığını, inşaat seviyesi %70 oranında olup, kesinleşen mahkeme kararında, taraflar arasındaki sözleşmenin geçersiz olduğunun tespit edildiğini, davalıların, arsalarına yapılan imalatların ekonomik değer taşıması nedeniyle sebepsiz zenginleştiklerini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 100.000,00 TL'nin ihtarname tarihi olan 05.05.2003’den itibaren işleyecek yasal faizi ile birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiş, ıslah dilekçesi ile talebini 1.727.346,10 TL'ye arttırmıştır.
 
@@ -46,6 +50,8 @@ Temyiz olunan Mahkeme kararının davalılar yararına BOZULMASINA …
 
 ## Yargıtay 1. CD 2023/8391 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013248600)
+
 İlk Derece Mahkemesince verilen ve kısmen re'sen de istinafa tabi olan kararlara yönelik katılanlar vekilleri ve sanıklar ... ile Abdulaziz müdafiilerinin istinaf başvurularının 5271 sayılı Kanun’un 280 ... maddesinin birinci fıkrasının (a) bendi uyarınca esastan reddine karar verilmiştir.
 
 …
@@ -59,6 +65,8 @@ Gerekçe bölümünde açıklanan eksik araştırma ile karar verilmiş olması 
 
 ## Yargıtay 11. HD 2023/6403 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990562000)
+
 …
 
 hükümlerini haizdir. Yenilik ve sanayiye uygulanabilirlik hususunda yukarıdaki mevzuat uyarınca uzman kişilerden denetime elverişli rapor alınıp varılacak sonuca göre hüküm kurulması gerekir. Hal böyle olmakla, İlk Derece Mahkemesince biri makine mühendisi biri marka patent vekili olmak üzere iki kişilik bilirkişi heyetinden alınan rapora istinaden hüküm kurulmuş ise de verilen kararda asıl dava davalısının rapora itirazlarının değerlendirilmediği gibi bilirkişi raporu da karar vermek için yeterli değildir; ayrıca dosyaya istinaf aşamasında sunulan uzman görüşündeki açıklamalar ile hükme esas alınan dosyada mevcut rapor çelişkilidir. Zira kıyasa konu buluşlardaki malzemelerin kullanım amaçları ve yapısal bileşenlerin birbirlerine denk düşüp düşmediği üzerinde durulmamıştır.
@@ -68,6 +76,8 @@ hükümlerini haizdir. Yenilik ve sanayiye uygulanabilirlik hususunda yukarıdak
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 1. HD 2023/3931 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/917676500)
 
 Davacı, ... ili, ... ilçesi, ... Mahallesinde bulunan 108 ada 173, 244, 248 ve 270 parsel sayılı taşınmazların 25 yılı aşkın zamandır malik sıfatıyla eklemeli zilyetliğinde iken kadastro çalışmaları sırasında davalı Maliye Hazinesi adına tespit ve tescil edildiğini, ileri sürerek tapu kayıtlarının iptali adına tesciline karar verilmesini istemiştir.
 
@@ -84,6 +94,8 @@ Hal böyle olunca, öncelikle çekişmeli taşınmaza ait kadastro tespit tarihi
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/3833 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985323100)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalı idare arasında 04/12/2014 tarihli Yozgat Yerköy İlçesi Merkez 24 Derslikli Endüstri Meslek Lisesi, 200 Öğrencili Pansiyon Binası ve 3 adet (motor,metal,elektrik) Atölye Yapım işi konulu, 10.730.000,00 TL götürü bedelli sözleşme imzalandığını, iş kapsamında düzenlenen 8 no.lu hakedişte müvekkilinin hak ettiği bedelden 86.367,58 TL’sinin ödenek yokluğu nedeni ile ödenemediğini, müvekkilinin 15/01/2016 ve 30/01/2017 tarihli dilekçeleri ile fiyat farkı talebinin reddedildiğini, işin tamamlanarak geçici kabulünün yapıldığını ancak 23 no.lu son hakedişte müvekkilinden 19 günlük gecikme cezası olarak 122,322,00 TL kesildiğini, müvekkilinin söz konusu hakedişi ihtirazi kayıt ile imzaladığını, müvekkili şirkete fiyat farkı ve fiyat farkı nedeni ile 39 gün süre uzatımı verilmesi gerekirken haksız olarak fiyat farkı verilmediğini ve gecikme cezası kesildiğini, haksız gecikme cezasına ilişkin kesilen 122,322,00 TL’nin ve fazlaya ilişkin hakları saklı kalmak kaydı ile 10.000,00 TL fiyat farkı alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -105,6 +117,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 11. HD 2023/2963 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954167400)
+
 Davalılar vekili asıl ve birleşen davada cevap dilekçesinde; davanın reddini istemiştir.
 
 …
@@ -121,6 +135,8 @@ haksız rekabette bulunanın davranışı sonucu elde etmesi mümkün bulunan me
 Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/2682 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/958166100)
 
 Davacı vekili dava dilekçesinde; Balıkesir Ağız ve Diş Sağlığı Merkezi Hizmet Binası yapım işi ile ilgili sözleşme imzalandığını, sözleşmede belirtilen işin idareden kaynaklanan sebeplerden dolayı uzadığını, projede bazı değişiklikler yapılması gerektiğinden inşaattaki ve imalatlardaki üretim maliyetlerinin arttığını, fiyat farkı ödenmesi zorunluluğunun doğduğunu, sözleşmede fiyat farkı ödenmesi koşullarının belirlendiğini, yönetmelik hükümleri uyarınca hesaplanacak işin tamamının fiyat farkının davacıya ödenmesinin gerektiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000,00.- TL'sının sözleşme tarihinden itibaren işleyecek ticari faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -139,6 +155,8 @@ Davacı vekilinin Bölge Adliye Mahkemesince yapılan değerlendirmeye yönelik 
 
 ## Yargıtay 12. HD 2023/2144 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/894084300)
+
 Özel raporların mahkeme tarafından aldırılan rapor bakımından çelişki sonucunu yaratmayacağı, mahkemece yaptırılan bilirkişi incelemesi sonucunda düzenlenen raporun denetime ve hüküm kurmaya elverişli olduğu gibi bilirkişinin grafoloji ve sahtecilik uzmanı olması dikkate alındığında mahkeme kararına dayanak gösterilmesinde yasaya uymayan yön bulunmadığı, borçlu tarafından alınan raporu düzenleyen bilirkişi ile mahkemece dosyanın tevdi edildiği bilirkişinin aynı kurumdan olmasının tek başına raporun geçersiz kabul edilmesini gerektirmeyeceği, alacaklının mukayeseye esas alınan belgeler yönünden bir iddiada bulunmadığı ve ispat külfeti kendisinde olduğu halde başka mukayese belgelerin dosyaya kazandırılarak bir inceleme yapılmasını talep etmediği, Adli Tıp Kurumunun son merci olmadığı, imzaya itirazın kabulü ile takibin durdurulmasına karar verilmesinde isabetsizlik görülmediği gerekçesi ile alacaklının istinaf başvurusunun İİK'nın 366 ve HMK'nın 353/1-b-1 maddesi gereğince esastan reddine karar verilmiştir.
 
 …
@@ -146,6 +164,8 @@ Davacı vekilinin Bölge Adliye Mahkemesince yapılan değerlendirmeye yönelik 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/1777 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931221600)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalı şirkette hesap sahibi olduğunu, 1 Mayıs 2015 tarihinde hesabına toplamda 11.600,00 usd depozito yatırdığını ve bu tarihte açtığı işlemler sonunda 183.807,77 usd kazanç elde ettiğini, müvekkilinin aynı günün sabahında mail adresine sistemde yaşanan sorun nedeniyle piyasa ile uyumlu fiyatlardan gerçekleştirilmeyen 3:56 ve sonrasındaki emirleriniz silinmiştir şeklinde mesaj geldiğini, müvekkilinin kazandığı paranın silinmesinin mevzuata aykırı olduğunu, alacağın tahsili için başlattıkları icra takibinin davalının haksız itirazı sonucu durduğunu ileri sürerek itirazın iptaline karar verilmesini talep etmiştir.
 
@@ -165,6 +185,8 @@ Bu durumda mahkemece öncelikle konuya ilişkin şikayet üzerine inceleme yapan
 
 ## Yargıtay 9. HD 2023/99 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873347500)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 01.04.2002-09.01.2015 tarihleri arası davalıya ait işyerinde en son kıdemli sondaj mühendisi olarak çalıştığını, ... sözleşmesinin geçerli bir neden olmaksızın feshedilmesi sonrası açılan işe iade davasının lehine sonuçlanarak kesinleşmesi üzerine davacı işçinin işe başlatılma talebinde bulunduğunu, davalı tarafından ...'da bulunan işyerine davet edildiğini, söz konusu işe başlatma davetinin samimi olmadığını, önceki çalışma koşullarının işçi aleyhine değiştirildiğini, davalı davetinin gerçek bir davet olmadığını belirterek boşta geçen süre ücreti, işe başlatmama tazminatı, fark kıdem tazminatı, fark ihbar tazminatı ile yıllık izin ücreti alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -182,10 +204,14 @@ Dosyaya sunulan 28.02.2019 tarihli "Teknik Mütalaa" başlıklı uzman görüş�
 
 ## Yargıtay 1. CD 2022/9575 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/850315400)
+
 27.12.2021 tarihli uzman mütalaasında yer alan "olaya ilişkin kolluk tarafından yapılan araştırma sonucunda; iddia edilen suç aletinin (delgecin) muhafaza altına alınamadığının ve olay yerinden DNA incelemesi/eşleşmesine yönelik kan izi, vücut sıvısı vb. herhangi bir biyolojik örnek bulunamadığının belirtilmesi, ... alete (delgeçe) yönelik balistik incelemenin yapılmaması ve dosya içerisinde çelişkili tanık/taraf ifdeleri dışında delgeç vb. bir cisim kullanıldığına dair herhangi bir fotoğraf,.. olmaması nedeniyle; söz konusu olayda delgeç vb. herhangi bir cisim kullanıldığına ve ...'ta tanımlanan yaraların delgeç ile meydana geldiğine dair objektif bilimsel bir kanıt olmadığı, ...'ta tanımlanan yaraların (laserasyon, ekimoz ve dermabrazyon) mekanizmaları itibariyle künt travmatik nitelikte kuvvetlerle oluşabilecek olması, ... söz konusu olay yerinde laserasyon, ekimoz ve dermabrazyon benzeri yaralanmaları meydana getirebilecek (mekanik künt kuvvet oluşturabilecek) nitelikte (zemin, masa, çekmece ve bilgisayarın kenar kısmı vb.) eşya ve bölgeler bulunması.. ...'ta olay sonrası tanımlanan yaralanmaların kesin olarak delgeç vb. bir cisimle meydana geldiğinin tıbben söylenemeyeceği,
 ... olay sonrası ...'ta tanımlanan yaralanmaların ...'ın öyküsünde (ifadesinde) belirttiği travma ile uyumlu olarak; karşı karşıya (yüz yüze) rastgele bir boğuşma esnasında zemin, masa, çekmece ve bilgisayarın kenar kısmı gibi bölgelerle temas sonucu oluşabilecek nitelikte yaralar olduğu tıbbi görüşüne varılmıştır." şeklindeki tespitler dikkate alındığında, yargılamanın yenilenmesi talebi olarak ileri sürülen delillerin 5271 sayılı Ceza Muhakemesi Kanunu'nun 318 ilâ 321. maddeleri uyarınca yargılamanın yenilenmesini gerektirecek mahiyette olup olmadığının tespiti bakımından, kabule değer görülerek, sanığın eylemini silahtan sayılan delgeçle gerçekleştirip gerçekleştirmediğinin tespiti için gerektiğinde Adli Tıp Kurumundan rapor alınmak suretiyle, toplanacak diğer delillerle birlikte değerlendirildikten sonra, yargılamanın yenilenmesinin kabul veya reddine karar verilmesinin uygun olacağı gözetilmeden, yazılı şekilde itirazın reddine karar verilmesinde isabet görülmediğinden bahisle, 5271 sayılı CMK'nin 309. maddesi gereğince anılan kararın bozulması lüzumunun ihbar olunduğu anlaşıldı.
 
 ## Yargıtay 1. HD 2022/8376 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881811000)
 
 Davacı, Beykoz .... Noterliğinin 23.10.2014 tarihli vekaletnamesi ile vekil olarak tayin ettiği davalılardan ...’ın vekalet görevini kötüye kullanmak suretiyle adına kayıtlı 1355 parsel sayılı taşınmazını satış sureti ile diğer davalı ....’a devrettiğini, devir işlemi ile ilgili bilgi verilmediği gibi herhangi bir ödeme de yapılmadığını, davalıların el ve iş birliği içerisinde hareket ederek kendisini zarara uğrattıklarını ileri sürerek, dava konusu taşınmazın tapu kaydının iptali ile adına tesciline karar verilmesini istemiştir.
 
@@ -208,6 +234,8 @@ Hal böyle olunca, öncelikle taraflardan varsa yeniden emsal taşınmaz bildiri
 Açıklanan nedenlerle; davalıların değinilen yönden yerinde bulunan temyiz itirazlarının kabulü ile, hükmün 6100 sayılı Yasa'nın geçici 3. maddesi yollaması ile 1086 sayılı HUMK'un 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/7654 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858403700)
 
 Davalı vekiline dava dilekçesi usulüne uygun olarak tebliğ edilmiş, cevap verilmemiştir.
 

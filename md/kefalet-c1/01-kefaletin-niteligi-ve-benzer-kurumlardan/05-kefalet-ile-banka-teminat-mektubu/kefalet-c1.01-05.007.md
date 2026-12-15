@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 18. HD 2026/250 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194883100)
+
 Davalı vekili cevap dilekçesinde özetle; ihtiyati tedbir talebinin reddini talep etmiştir. İlk derece mahkemesince verilen 18.12.2025 tarihli ara kararı ile; " ..İhtiyati tedbir talebinin REDDİNE,..
 
 …
@@ -38,6 +40,8 @@ Davacının istinaf talebinin kısmen kabulüne, HMK m. 353/1-b-2 uyarınca İST
 
 ## İzmir BAM 11. HD 2026/145 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191478000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece, dosya üzerinden yapılan inceleme neticesinde, Genel Kredi Sözleşmesi, Kefalet beyanı ve T.C. Ankara 62.
 
 …
@@ -45,6 +49,8 @@ Davacının istinaf talebinin kısmen kabulüne, HMK m. 353/1-b-2 uyarınca İST
 Kaldırılan kararın yerine geçmek üzere yeniden hüküm tesisi ile;İhtiyati haciz isteminin KABULÜ ile, 258.251,03 TL alacağı karşılayacak miktarda karşı taraf davalının haczi caiz taşınır ve taşınmaz malları ile üçüncü şahıslardaki hak ve alacaklarının kanun sınırları dahilinde borca yeter miktarının İİK'nun 257/1 maddesi uyarınca İHTİYATEN HACZİNE, karşı tarafın ve üçüncü şahısların muhtemel zararlarına karşılık olarak takdiren (%15) 38.737,65 TL nakit veya bir banka (kesin) teminat mektubunun ibrazında kararın yerine getirilmesi için bir örneğinin ilgili icra müdürlüğüne ilk derece mahkemesi Yazı İşleri Müdürlüğünce gönderilmesine, …
 
 ## Ankara BAM 22. HD 2026/121 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196791000)
 
 Dava; davalı tarafından bayilik sözleşmesinin haksız olarak feshedildiği iddiasına dayalı, portföy tazminatı ile uğranılan zararın tahsili, birleşen davalarda ise davacı tarafından davalıya keşide edilerek verilen senetlerden dolayı borçlu olmadığının tespiti, garantörlük sözleşmesi kapsamında fazladan yapılan ödemenin tahsili istemine ilişkindir.
 
@@ -59,6 +65,8 @@ Asıl ve birleşen dava davacısı tarafından, bayilik sözleşmesi çerçevesi
 Davacı tarafından davalıya verilen teminat mektuplarının 16/03/2020 tarihinde nakde tahvil edildiği anlaşılmakla, taraflar arasındaki bayilik ilişkisi kapsamında cari hesaba konu borç alacak ilişkisinin tespitiyle, asıl ve birleşen davada davalının sözleşmeyi fesih sebebi olarak gösterdiği cari hesaptan kaynaklanan alacak miktarının tayini ile davacının sözleşmeyi tadil ettiği satış yapmadığı iş yerini kapattığı hususu sözleşmenin feshedildiği tarih öncesi davacının ticari defter kayıtları incelenerek, geçmiş yıllara ilişkin cirosunun düşüp düşmediği, davacı satış performansının düşüklüğü ve cari hesaba konu borcun tespitiyle, sözleşmenin davalı yanca feshedildiği gözetilerek bu feshin haklı olup olmadığı, şartların gerçekleşip gerçekleşmediğine yönelik bir değerlendirme yapılarak oluşacak sonuca göre bir karar verilmesi gerekirken eksik inceleme ve araştırmaya dayalı asıl ve birleşen davanın reddine diğer birleşen davanın ise kısmen kabulüne karar verilmesi doğru olmamıştır.
 
 ## Adana BAM 9. HD 2025/2758 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188382700)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın ... Şubesi ile davalı ... arasında Genel Nakdi ve Gayrinakdi Kredi Sözleşmesi imzalandığını ve ...'ın kefil olduğunu, bahsi geçen şirkete ... ve... nolu Taksitli Ticari Kredi, Gayrinakdi Kredi ve Şirket Kredi Kartı kullandırıldığını, kredi borçlarının geri ödemesinin aksatılması nedeniyle davalılara ... Noterliği'nin ... tarihli ... yevmiye sayılı ihtarnamesinin gönderildiğini ve dava tarihi itibarıyla borcun ödenmediğini, borcun ödenmemesi üzerine alacaklarının tahsili amacı ile ...
 
@@ -79,6 +87,8 @@ kurumuna yapılacak ödemenin asıl borçlu ve müteselsil kefilin borcuna bir e
 1)-...Asliye Ticaret Mahkemesi'nin ... tarih, ... Esas ve ...Kararına karşı davalılar vekili tarafından yapılan istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/2348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184172700)
 
 DAVACI TARAFINDAN İLERİ SÜRÜLEN İSTİNAF SEBEPLERİ :
 
@@ -114,6 +124,8 @@ davacıya verilmesine şeklinde karar verilmiş olmasında usul ve yasaya aykır
 
 ## Adana BAM 9. HD 2025/2047 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175169500)
+
 Davalı vekili, davacı tarafın ....İcra Müdürlüğü'nün 2009/10175 esas sayılı dosyasında başlattığı takibin haksız ve hukuka aykırı olduğunu, davacı tarafça sözleşme yapıldığını, sözleşmeye göre cari hesap alacağının zamanında ödenmemesi halinde ihtara gereksinim duymaksızın teminat mektuplarının nakde dönüştürülebileceğini, bu nedenle ödenmeyen tutarlar nedeniyle teminat mektuplarının nakde dönüştürüldüğünü, davacı tarafından ileri sürülen düzenli tahsil edildiği iddiasının gerçeği yansıtmadığını, bu nedenlerle davanın reddini, %40'tan aşağı olmamak üzere kötü niyet tazminatına ve yargılama gideri ile ücreti vekaletin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
 …
@@ -125,6 +137,8 @@ Davacı tarafından dava ve birleşen davalarda, davalı şirket ile dava dış�
 Teminat mektubu, mevzuatımızda açıkça düzenlenmemiştir. Pozitif bir temele dayanmayan teminat mektubu kurumu, ticari hayatın bir gereği olarak ve sözleşme serbestisi kapsamında vücut bulmuştur. Muhatap, lehtar ve garanti eden olmak üzere bünyesinde üçlü bir ilişki içeren teminat mektubu, (doktrinde tartışmalar mevcut olmakla birlikte) esas olarak üçüncü kişinin fiilini taahhüt niteliğinde olması nedeniyle bir tür garanti sözleşmesidir. 11.06.1969 Tarih 1969-4 Esas-1969-6 Karar sayılı İçtihadı Birleştirme Kararında da teminat mektubunun mahiyeti itibariyle BK'nın 110. Maddesinde (TBK madde 128) sözü edilen üçüncü kişinin fiilini taahhüt niteliğinde bir garanti sözleşmesi olduğu kabul edilmiştir. Yargıtayın yerleşik uygulamasında da teminat mektubunun BK'nın 110. Maddesi (TBK madde 128 ) çerçevesinde bir garanti sözleşmesi olduğu yönü benimsenmiştir. Banka teminat mektubu ile garanti eden banka, kayıtsız ve şartsız bir ödeme yükümlülüğü altına girmemekte, aksine üçüncü kişi durumunda bulunan lehtarın edimini ifa etmemesi ya da sair rizikoların ortaya çıkması halinde muhatabın uğrayacağı zararları teminat altına almayı amaçlamaktadır.
 
 ## İstanbul BAM 12. HD 2025/1974 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186094700)
 
 Dava; davacı tarafından bayilik sözleşmesi kapsamında verilen teminat mektubunun haksız tazmin edildiği ileri sürülerek teminat mektup bedelinin davalıdan tahsili istemine ilişkindir.
 
@@ -141,6 +155,8 @@ Davacı vekilinin istinaf başvurusunun kabulüne; Bakırköy 3. Asliye Ticaret 
 
 ## İstanbul BAM 14. HD 2025/1786 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184646200)
+
 İlk Derece Mahkemesince yapılan yargılama sonucunda verilen 15.05.2025 tarihli kararla; ihtiyati haciz talebinin kabulü ile 5.400.000,00 TL alacağın temini için borçluların alacağa yeter miktarda taşınır ve taşınmaz malları ile alacakları ive diğer haklarının ihtiyaten haczine, karar verilmiştir.
 
 …
@@ -156,6 +172,8 @@ Borçluların, borcun esasına ilişkin itirazları İİK'nın 265.maddesine gö
 HMK'nın 353/1.b.1 ve İİK'nın 265/son maddeleri uyarınca, ihtiyati hacze itiraz eden borçlular vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 13. HD 2025/1786 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183694500)
 
 Fıkrasında “Kefil, her durumda kefalet sozlesmesinde belirtilen azami miktara kadar sorumludur.” hükmü ile kefilin sözleşmede belirtilen azami miktar ile sorumluluğunun sınırlı olduğunun düzenlendiği, takibe konu edilen tazmin olan teminat mektubu Asıl Alacak tutarının (işleyen faiz ve ferilerinin de dahil edildiği) 63.018,22 TL olduğu, ancak davalı kefilin Umumi Kredi Taahhütnamesi'nde 13.150,00 TL kefaletinin olması sebebi ile davacı yanın iş bu kefalete istinaden davacı kefilden 13.150,00 TL talep edebileceği; başka bir deyişle; davalı kefilin temerrüt tarihindeki kefalet limitinden ve kendi temerrüdünün sonuçlarından sorumlu olacağından (kefalet limit kadar) 13.500,00 TL asıl alacak üzerinden sorumlu olması gerektiği kanaatine varılmış olup, takdirin Sayın Mahkemenize ait olduğunu belirtmiştir.Mahkememizce yapılan yargılama sonucunda; tarafların beyanları, deliller ve tüm dosya kapsamına göre;Dava, davacı alacağının tahsili için başlatılan icra takibine yönelik itirazın iptali istemine ilişkindir.Davacı taraf davadışı banka ile davalı arasında imzalanan sözleşme uyarınca davalıya kredi kullandırdıklarını, ihtarnameye rağmen ödeme yapılmadığı için davalı hakkında icra takibi
 başlattıklarını ileri sürmekte, davalı ise davacıya borcu olmadığı söylemektedir. Dava dışı ...Bankası T.A.Ş. ile dava dışı asıl borçlu “... Un ve Makarna San. Ve Tic. A.Ş. ” arasında, 10/11/1997 tarihli 2.850,00 TL limitli Umumi Kredi Taahhütnamesi imzalandığı, yapılan limit artırımı sonucunda iş bu sözleşmenin limitinin 13.150,00 TL'ye ulaştığı, sözleşmeye ... ve ...’ın müşterek borçlu ve müteselsil kefil olarak imzaladıkları anlaşılmıştır.Davacı vekili, davalı tarafa icra takip dosyasını başlatanın ilk şirketin ...Yönetim A.Ş. olduğunu, ...Bankası T.A.Ş.'nin Tasarruf Mevduatı Sigorta Fonu (TMSF) 'ye 2002'de devredildiğni, TMSF'nin mezkur bankanın tüm alacaklarını 02/02/2006'da ...Yönetim A.Ş.'ye temlik ettiğini, davacı ... .....A.Ş'nin 06/03/2017'de ...Yönetimi A.Ş. İle birleştiğini, ...Yönetim A.Ş. Bu birleşme ile tasfiyesiz infisah ettiğinden bu tarih itibariyle yönetim bünyesindeki tüm alacakların takibi ... ...

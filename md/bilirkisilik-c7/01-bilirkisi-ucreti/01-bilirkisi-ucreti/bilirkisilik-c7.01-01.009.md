@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2025/2234 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181491200)
+
 Davalılar ...ve ...vekili cevap dilekçesinde özetle; müvekkillerinin davacı bankaya bu tutarda borcunun bulunmadığını, kefiller açısından Borçlar Kanunu'na göre geçerli kefalet olmadığını, davacı bankanın asıl borçlu ile olan iş ve işlemlerinde, kefillerin durumlarını ağırlaştıran işlemler yaptığını, bu işlemler için müvekkillerinden ve eşlerinden usulüne uygun rıza alınmaması nedeniyle müvekkillerinin borçtan sorumlu tutulamayacağını, hesabın kat edilmediğini, borcun muaccel hale gelmediğini, davacı tarafından dava dilekçesinde dile getirildiği üzere, asıl borçlu şirket tarafından 4 adet GKS imzalandığını, her bir kredinin borcunun, yeni çekilen kredi tutarından kapatıldığını, dolayısıyla GKS'lere konu borcun sona erdiğini, alacaklının bildirim yükümlülüğünü yerine getirmediğini, temerrüt faizi işletilmesi için gerekli şartların oluşmadığını, talep edilen faizin hukuka aykırı olduğunu beyan ederek davanın reddine, davacı aleyhine %20'den aşağı olmamak üzere kötü niyet tazminatına hükmedilmesine karar verilmesini istemiştir.
 
 …
@@ -39,6 +41,8 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 03/06/2025 tari
 
 ## İstanbul BAM 9. HD 2025/2033 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183453500)
+
 Davacı vekili dava dilekçesinde; 25.07.2019 günü saat 18:30 sıralarında D-010-04 Karasu- Kocaali yolunda ... (Alman plakalı) aracıyla seyrederken ... plakalı yönetiminde İsmail ... yönetimindeki aracın kavşakta geçiş önceliğine uymayarak yola çıkması neticesinde trafik kazası meydana geldiğini, meydana gelen trafik kazasında müvekkilin aracının ağır hasar aldığını, ... plakalı araç sürücüsü İsmail ... ve araç sahibi ... ... Kuyumculuk İnşaat San. ve Tic.
 
 …
@@ -55,6 +59,8 @@ Duruşmanın bırakıldığı 08/11/2022 tarihli celseye de davacı vekilinin ye
 Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2025/1758 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187485500)
 
 Davalı vekili cevap dilekçesinde özetle; itfaiye raporunun uzmanlıktan uzak oluşu ve sadece tahmini kanaatlerden oluşması sebepleriyle kabulünün mümkün olmadığını, müvekkili şirket tarafından üretilen hammadde ve maddelerin yanıcı parlayıcı ve kolay tutuşabilir maddeler olmayışı ve yanma hali için dışarıdan müdahale gerekliliği açık olup bu hususta kamera görüntülerinde varlığı tespit edilen yan dükkana gelen kişinin olay ile bağlantısının araştırılması gerektiğini, itfaiye raporunda belirsizlikler üzerinden hareket edilerek yangının kim tarafından çıkartıldığı araştırılmadan kendiliğinden meydana geldiği sonucuna varılmasının kabul edilemeyeceğini, ekspertiz raporunda hiç bir inceleme ve değerlendirme yapılmadan fizik ve kimya kurallarına aykırı olan itfaiye raporuna atıf yapılarak aynı kanaate varıldığını, kamera kayıtları incelendiğinde plastik tankların arka kısmında başlayan yanmanın daha sonra tanklara sirayet ettiğini, yani yanmanın dış etkenler ile başladığının çok açık olduğunu, reaksiyona girerek kendiliğinden yandığı iddia edilen plastik tanklar içerisinde bulunan maddelere ilişkin özel rapor alınması gerektiğini, müvekkili şirketin ürettiği hammadde ve maddelerin 2007
 tarihli Yangından Korunma Yönetmeliği 4.
@@ -88,6 +94,8 @@ Bakırköy 7. Asliye Ticaret Mahkemesinin 2021/475 Esas, 2025/752 Karar sayılı
 
 ## İstanbul BAM 43. HD 2025/1701 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187910800)
+
 İLK DERECE MAHKEMESİ KARARI : İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ,Somut uyuşmazlıkta davacı vekili davasının maddi tazminat istemi yönünden zararının bilirkişi hesaplaması sonucu belirlenebileceğini ve şimdilik 5000 TL maddi zararın tahsilini talep etmiş olup davacının, davalının eylemleri nedeniyle zararının oluşup oluşmadığı ve davalı eylemlerinin haksız rekabet oluşturup oluşturulmadığının tespiti tarafların ticari defter kayıtları üzerinde yapılacak bilirkişi incelemesi ile tespit edilebilecek olup mahkememizce teknik bilgi gerektiren bu hususta bir inceleme yapılması mümkün olmayıp davacı vekiline bilirkişi ücretini yatırması için usulüne uygun olarak süre verilmiş olmasına rağmen bilirkişi ücretini yatırmadığı dolayısıyla davacının davalının eylemlerinin haksız rekabet oluşturduğunu ve bu nedenle maddi ve manevi zarara uğradığının ve maddi zararın miktarını ispat edemediği sonuç ve vicdani kanaatine varılarak ispatlanamayan davanın reddine ..." karar verilmiştir.
 
 …
@@ -106,6 +114,8 @@ Medya şirketinin davacı ile aralarındaki sözleşmeyi haksız olarak feshetti
 Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/1627 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184086200)
 
 İLK DERECE MAHKEMESİ KARARI : İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ...Yapılan açıklamalar ve belirtilen yasal düzenlemeler çerçevesinde, uyuşmazlığın çözümü için mahkememizce tarafların ticari defterleri üzerinde bilirkişi incelemesi yaptırılmasına karar verilmiş olup, mahkememizin 25/03/2025 tarihli ara kara kararı ile, taraflara inceleme günü defterlerini ibraz etmeleri, ayrıca davacı tarafa gerekli bilirkişi ücretinin yatırılması hususunda kesin süre verilerek kesin süreye uymamanın sonuçları ayrıntılı bir şekilde ihtar edilmiş, söz konusu ara karar davacı vekiline 30/03/2025 tarihinde tebliğ edilmiş, ancak davacı taraf gerekli bilirkişi ücretini yatırmadığı gibi, inceleme için belirlenen günde hazır olmamış, defterlerini sunmamış, bunları süresinde yapamamasına dair herhangi bir makul mazeret bildiriminde de bulunmamıştır.
 
@@ -130,6 +140,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu 
 Eldeki itirazın iptali davasında ispat yükümlülüğü davacı banka üzerinde olup, banka alacağını genel kredi sözleşmesi ve ihtarnameye dayandırmıştır. Davacının alacağının ispatı zımnında bankacılık alanında uzman hesap bilirkişisinden rapor alınması gerekmektedir. Davacı da dava dilekçesinde bilirkişi incelemesine delil olarak dayanmıştır. Mahkemece davacının davaya konu edilen alacağının tespiti için bankacı bilirkişi görevlendirmesine, bilirkişi için .. ücret takdirine ve bu bilirkişi ücretinin iki haftalık kesin süre içerisinde mahkeme veznesine depo edilmesine, aksi takdirde bilirkişi deliline dayanmış olmaktan vazgeçilmiş olacağının ihtarına karar verilmiş ve ihtarat duruşmada hazır bulunan davacı vekiline bildirilmiştir. Verilen kesin süre içerisinde dosya kapsamı itibariyle zorunlu olan bilirkişi incelemesi yaptırılması için gereken delil avansı yatırılmadığından mevcut halde de davacının davasını ispat edemediğinden verilen karar isabetli görülmüştür.
 
 ## İstanbul BAM 44. HD 2025/1296 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182736400)
 
 Yevmiye Numaralı ihtarname ile borçlarını ve temerrüt faizlerini yasal sürede ödemesinin ihtar edildiği, ihtarın sözleşme adresine gönderildiği, davalı adresten taşındığından18.08.2020 tarihinde evrak çıkış merciine iade edildiği, davalı tarafça, davacıya başka bir adres bildirilmediği için tekrar aynı adrese finansal kiracıya 25.12.2020 tarihinde tebliğ edildiği anlaşılmıştır.Somut olayda toplanan tüm deliller birlikte değerlendirildiğinde, Mahkemenin 25/10/2021 tarihli ara kararı ile, Davacı şirkete ait ticari defterleri sunması için karar verilmiş ise de, ara kararının usulen yerinde olmadığı, tebligat giderinin belirtilmediği, bilirkişi ihtaratının da usulüne uygun olmadığı geçersiz olduğu ve bu ara karara istinaden davacı tarafından süresinde bilirkişi ücreti yatırılmadığı gerekçesi ile hüküm kurulmasının yerinde olmadığı, kesin süreden sonra yatırılan bilirkişi ücretinin dikkate alınması gerektiği, tüm bu nedenlerle davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince kabulüne, mahkeme kararının kaldırılmasına, dosyanın esastan incelenmesi için ait olduğu mahkemeye iadesine karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm
 kurulmuştur.

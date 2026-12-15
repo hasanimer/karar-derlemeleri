@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2022/1436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847959700)
+
 Genel kurul kararlarının iptali için dava açabilecek kişiler ve dava açma süresi 1163 sayılı Kooperatifler Kanunun 53. maddesinde düzenlenmiş olup, genel kurul toplantısında hazır bulunup da, karara aykırı kalarak keyfiyeti tutanağa geçiren ortağın toplantıyı kovalayan günden başlamak üzere bir ay içinde dava açabileceği belirtilmiştir. Davacılar, dava konusu genel kurul kararının iptali davalarını, bir aylık hak düşürücü süre içerisinde açmışlardır. ( Birleşen davalar her ne kadar 30/03/2015 tarihinde açılmış ise de 28/03/2015 günü Cumartesi gününe denk geldiğinden bir aylık hak düşürücü sürenin son günü, 30/03/2015 pazartesi gününe uzatılmış olmakla birleşen davaların da süresinde açıldığı anlaşılmıştır) Genel kurul kararının iptali için aranan koşullar, 1163 sayılı Kooperatifler Kanunun 53. maddesinde düzenlenmiştir. İptali talep edilen gündem maddelerinden 4. maddeye yönelik her bir davacı tarafça muhalefet edildiği ve muhalefet şerhinin tutanağa geçilmiş olduğu, red oyunun kullanıldığı, dava açma koşulunun yerine getirildiği, ancak yönetim ve denetim kurulunun seçimine ilişkin 10.
 Maddeye sadece asıl davacı ... tarafından muhalefet edildiği ve muhalefet şerhin tutanağa geçirildiği anlaşılmıştır. Bu nedenle birleşen davalarda, iptali istenen yönetim ve denetim kurulunun seçimine ilişkin 10. Maddesine, davacıların muhalefet şerhi ve imzasının olmadığı, bu itibarla1163 sayılı Kooperatifler Kanunun 53. maddesi gereğince, dava konusu genel kuruldaki kararın iptali davası açamayacağı anlaşıldığından, 10. Maddeye yönelik talebin HMK.'nın 114/2 ve 115/2 maddeleri uyarınca dava şartı yokluğundan usulden reddine karar verilmesi gerekirken işin esasına geçilmesi hatalı olmuştur. Gündem maddeleri incelendiğinde;
 
@@ -33,6 +35,8 @@ Bununla beraber bilançoda bazı hususlar belirtilmemekte veyahut bilanço şirk
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacıların istinaf başvurularının KABULÜNE,2-İstanbul Anadolu 3. Asliye Ticaret Mahkemesi'nin, 2015/451 Esas, 2019/209 Karar sayılı ve 27/02/2019 tarihli kararının HMK'nun 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2022/590 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759261400)
 
 Dava, kooperatif genel kurul kararının iptali istemine ilişkindir.
 
@@ -50,6 +54,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istin
 
 ## İstanbul BAM 45. HD 2022/285 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739467600)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " ...Genel kurul toplantılarına ilişkin ne suretle olacağının ana sözleşmenin 28. Maddesinde düzenlendiği, yönetim kurulu üyelerinin haberleşmelerine ilişkin...
 
 …
@@ -58,6 +64,8 @@ Somut olayda yönetim kurulu üyelerinin haberleşme amacıyla whatsapp grubunu 
 Oysa ki yönetim kurulu üyesinin özürsüz olarak üst üste üç toplantıda hazır bulunmaması halinde üyenin çekilmiş sayılacağı hususu, mahkeme gerekçesinde belirtildiği gibi fiili bir durumun tespiti olup bu konuda genel kurulda karar alınmasına gerek olmadığı, bu durumun tespiti yönetim kurulunca alınacak karar ile mümkündür. Aksi halde özürsüz üst üste 3 toplantıya katılmayan üyenin, ana sözleşmenin 45. Maddesi uyarınca üyeliği düşmesine rağmen genel kurul kurul toplantısına kadar görevi devam edeceği anlamına gelir ki buda kanunun amacına ile bağdaşmamaktadır. Davacı vekili diğer bir istinaf nedeni olarak, davacının kronik rahatsızlığı olup, pandemi sürecinde fiilen toplantılara katılması yasak olduğuna ilişkindir. Davacı vekili bu hususta sunduğu, İstanbul Ümraniye ... nolu AHB Tek Hekimli 09/09/2020 tarihli Sağlık Raporu'nda " hastanın uzun süredir kullandığı diyabet ve kollestrol ile ilgili raporları mevcuttur. Hasta Covid 19 Pozitif sebebi ile riskli hasta grubunda olduğu için karantinada" belirtilmiştir.
 
 ## İstanbul BAM 17. HD 2022/41 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722387000)
 
 DELİLLERİN DEĞERLENDİRİLMESİ VE HUKUKİ NİTELENDİRME: Dava hukukî niteliği itibariyle, kooperatifin önceki yönetim kurulu üyelerinin sorumluluğuna ilişkin tazminat davasıdır. 1163 sayılı Kooperatifler Kanununun 62. maddesinde yönetim kurulu üyelerinin görevleri belirtilmiş, yönetim kurulunun kooperatif amaçlarının gerçekleşmesi ve ortaklarının çıkarlarının korunması ile ilgili olarak yasalara, ana sözleşme hükümlerine ve genel kurul kararlarına göre işleri titizlikle yürütecekleri ve kooperatifin başarısı ve gelişmesi yolunda gereken çabayı göstermekle görevli oldukları açıklanmış, 1163 sayılı yasanın 98. maddesi yollamasıyla dava tarihinde yürürlükte bulunan 6762 sayılı TTK'nun 336/1 ve 5. maddesine göre kanun ve ana sözleşmenin kendilerine yüklediği vazifeleri kasten veya ihmal neticesi olarak yapmayan yönetim kurulu üyelerinin müteselsilen sorumlu olacakları belirtilmiştir. TTK'nun 341. nci maddesi hükmü uyarınca, şirket yönetim kurulu aleyhine genel kurulda ister çoğunlukla, isterse azlık tarafından dava açılmasına karar verildiği takdirde, bu davanın yalnızca denetçiler tarafından açılabileceği hükme bağlanmış bulunmaktadır.
 Usule ilişkin bu hususun, mahkemece re’sen göz önüne alınması gerekir. Aksi halde mahkemece, TTK'nun 341. maddesinde öngörülen bu hususun ikmali için davacı tarafa uygun mehil verilmesi ve bu eksiklik tamamlandıktan sonra davaya devam olunarak davanın esası hakkında karar verilmesi gerekir. Mahkemece 27/10/2011 tarihli celse 2. Nolu ara karar gereğince davacı kooperatif denetim kuruluna ait vekaletnameyi dosyaya ibraz etmesi için davacı tarafa 2 haftalık süre verildiği, davacı tarafça 15/05/2011 tarihli genel kurulu kararı ve aynı genel kurulda seçilen denetim kurulu üyelerine ait 07/06/2011 tarihli vekaletnamenin dosyaya sunulduğu, adı geçen genel kurulda davalı yöneticiler hakkındaki sorumluluk davasının oylandığı ve davanın takip edileceği yönünde nisabın sağlandığı anlaşılmıştır. Uyuşmazlık, sorumluluk döneminde davalıların kooperatif yönetim kurulu üyesi olup olmadıkları, kooperatifi zarara uğratıp uğratmadıkları noktasında toplanmıştır.
@@ -82,6 +90,8 @@ Davanın açılış tarihi itibariyle Kooperatifler Kanunun 98. maddesinin atfı
 
 ## Sakarya BAM 7. HD 2021/1801 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711519500)
+
 Davacı vekili dava dilekçesinde özetle;
 Tebligat Kanuna göre genel kurul tebliği yapmadan bu kanunu hiçe sayarak belli kişileri toplayarak 09/07/2017 de genel kurul yapan kooperatif yönetimi suç teşkil eden kararla alarak toplantıdan haberi dahi olmayan diğer üyeleri ve şahsımı ağır borç yükü altına soktuğunu, şu ana kadar hiçbir genel kurul tutanağını üyelerin tebliğ etmeyen kooperatif yönetimi suç işlediğini, bu genel kurulda da genel kurul tebliği yapılmadığını, tesadüfen facebookta Umutevler villaları isimli grup sayfamızda 07/08/2017 tarihinde gece saat 23.00 sıralarında yayınlanan genel kurul evrağı ile üyeler ve şahsının 175000.00 TL borç altına sokulduğunu öğrendiğini, 09 Temmuz 2017 tarihinde bilgimiz haricinde olağan genel kurulu yaptığını iddia eden Kooperatif yönetimi toplantı yeter sayısını sağlayarak aşağıdaki sebeplerden dolayı yasal olmadığını iddia ettiği bir karar alındığını, ekte toplantı anında bir üyemizin fotoğrafını çekerek haberdar olduğunu, çağrı pusulasında görüleceği üzere yönetim kurulu üyeleri üyelerimizi yanıltıcı şekilde 18 yılını dolduran ve hale bir çok sorunu olan mahkemeleri devam eden bu kooperatifi tasfiye edeceğiz izlenimi yaratarak tasfiye sürecini başlatacaklarını ancak 211 000 00
 TL ederek davamızı ilgilendiren çağrı pusulasının aşağıdaki maddelerince 6. madde 2017 yılının tahmini bütçesinin görüşülmesi ve üye aidat miktarlarının belirlenmesi 8. madde tasfiye kararının alınıp yönetim kurulunun tasfiye kurulu olarak görevlendirilmesi gereken gündemle toplantıya geçtiğini, toplantıya katılan şahit üyelerimizin vereceği ifade de görüleceği üzere hiçbir ortak gündem değişikliği talebi yapmamasına rağmen önce yönetim ve hesapların ibrası yapılmış bilanço ve raporlar okunarak kabul edilmiş adından kooperatifin tasfiye edileceği beyan edilerek 211.000.00 TL alacaklarının olduğunu raporlara geçmiş olmasına rağmen SGK ve diğer ödemelere ait 175 000 00 TL üyelerden talep edilmiş uzun konuşmalar sonucu o an toplantıda olan ancak daireyi yeni aldığını beyan eden ... isimli 66 nolu daire sahibi kendi ikrarı ile üye olmadığını beyan etmiş ve üye olmayan başka daire sahipleri de olduğunu, bunların oy kullanamayacağı üyeler tarafından zapta geçirilmesi istemi ile talepte bulunmasına rağmen divan başkanı ve hükümet komiseri oylamayı geçerli saydığını beyan ederek 175 000 00 TL'lik ek ödemeyi tapuları 10 yıl önce verilmiş olan ve ana yapıda her hangi bir sorumluluğu kalmayan
@@ -104,6 +114,8 @@ Bu durumda mahkemece yapılacak iş; davalı kooperatifin iptali istenen genel k
 
 ## İstanbul BAM 45. HD 2021/1203 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/707334400)
+
 Dava, kooperatif yönetiminde görev alan davalıların kooperatife verdikleri zararların tazminine ilişkindir.
 
 …
@@ -120,6 +132,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ve 
 
 ## İstanbul BAM 45. HD 2021/1167 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/712155800)
+
 İcra müdürlüğünün ... esas sayılı dosya alacağı olarak belirtildiği anlaşılmaktadır. Dava dışı ...'ın icra takibinde ödenmesini talep ettiği miktardaki ödemenin davalı şirket hesabına yapmasının mümkün olmadığı, şirkete borcu bulunan 3. Kişilerin talimatı ile yine ödeme yapması için kendisine gönderilen para ile dava konusu ödemeleri yaptığı, ...'ın bu ödemeleri gerçekte 3. Kişilerin nam ve hesabına yapmasına rağmen 3. Kişilerle muvazaalı hareket ederek sanki kendi nam ve hesabına yapmış gibi gösterdiği iddia edilerek davanın reddine karar verilmesi talep edilmiştir. Mahkemece dava dışı temlik eden ...'ın davalı şirket adına ( ... Koop.) ödemeyi yapıp yapmadığının araştırılması amacıyla yazılan müzzekkere cevaplarında: -... Bankası A.Ş. Yönünden; 30.07.2012 tarihinde ... nolu Toki hesabına ... tarafından kamulaştırma bedeli olarak 1.562.478,65 TL yatırıldığı ... yönünden 31.05.2011 tarihinde cari hesaptan kooperatif adına 44.891,84 TL tutarında ... sicil nolu ... Kooperatif emlak vergisi ödemesidir açıklamasıyla Tuzla Belediye Başkanlığı'na ... sorgu numarasıyla EFT yapıldığı -... Bankası yönünden ;
 04.09.2012 işlem tarihli ve alıcının kooperatif olarak belirtildiği 480.000,00 TL , 04.09.2012 tarihli alıcının ... gayrimenkul olarak, 35.000,00 TL, 07.09.2012 işlem tarihli alıcının ... olarak, 20.500,00 TL, 10.10.2012 işlem tarihli 3.690 TL bedelli ve alıcının ... gayrimenkul olarak belirtildiği ve 21.09.2012 işlem tarihli 6.500,00 TL, 10.10.2012 işlem tarihli 7.470,00 TL bedelli ödeme makbuzlarının dosyaya ibraz edildiği anlaşılmaktadır. Toplu Konut İdaresi Başkanlığınca mahkemeye gönderilen yazı cevabında 1.562.478,65 TL 'nin 30.07.2012 tarihinde yatırıldığına dair dekont örneği sunulmuş ve bedelin temlik eden tarafından yatırıldığı belirtilmiştir. İstanbul Ticaret Sicil Müdürlüğünce mahkemeye gönderilen 16.03.2016 tarihli yazı cevabında dava dışı temlik edenin gerçek kişi ticari işletme kaydının bulunmadığı belirtilmiştir.
 
@@ -131,6 +145,8 @@ Temlik eden ... tarafından icra dosyasına sunulan ödeme belgelerinin incelenm
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2021/1026 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/698465100)
 
 Yönetim ve denetim kurulunun ibrasının görüşüldüğü, yönetim ve denetim kurulu üyelerinin ayrı ayrı yapılan oylamasında oy birliği ile ibra edilmelerine karar verildiği, 5. gündem maddesinin; 2015 yılı tahmini bütçesinin görüşüldüğü, yıllık ödeme aidatının 250,00 TL olarak önerildiği, oy birliği ile önergenin kabulüne karar verildiği, binanın iskanını almak için sorumluluğunu yerine getirmeyen üyeler yönünden yetkili mercilere başvurulması hakkında yönetime yetki verilmesinin oylamaya sunulanarak oy birliği ile kabulüne karar verildiği, 6. gündem maddesinin: Borcunu ödemeyen üyelere geçmiş yıllar genel kurulunda alınan %2 gecikme faizi kararının uygulanması, alacağın tahsili için yönetim kuruluna yetki verilmesi hususunun görüşüldüğü bu madde de kooperatif kanununa göre faiz uygulanmasına oy birliği ile karar verildiği, 7.gündem maddesinin tasfiye kurulunun, 9.gündem maddesinin yönetim ve denetim kurulunun seçimine ilişkin olduğu, 7.maddede;
 7.ve 9.gündem maddelerine geçilmeden önce divan başkanlığına sunulan dilekçe ile değerlendirilerek birlikte görüşüldüğü ifade edilmiş ve yönetim kurulu üyeliğine 1 yıllığına asil olarak ..., ..., ...'in yedek olarak ..., ..., ...'in, denetim kurulu üyeliklerine 1 yıllığına asil olarak ..., ..., yedek olarak ... ve ...'nın seçilmesine oy birliği ile karar verildiği, yönetim kurulu üyelerinin aynı zamanda tasfiye kurulu üyelerin olarak da görev yapmalarına oy birliği ile karar verildiği, 8. gündem maddesinin; Tapu kadastro, belediye, vergi daireleri, mahkemeler, SSK ve bütün resmi daire ve mercilerde kooperatifi temsil etmek, iskan çalışmalarını yürüterek iskan almak için tasfiye kuruluna (yönetim kuruluna) yetki verilmesine oy birliği ile karar verildiği, 9 gündem maddesinin; yönetim ve denetim kurulu üyelerinin seçimine ilişkin olup divana verilen dilekçeye göre 7.ve 9.maddenin bir arada görüşülerek değerlendirildiği belirtilmiş, 10 gündem maddesinin;

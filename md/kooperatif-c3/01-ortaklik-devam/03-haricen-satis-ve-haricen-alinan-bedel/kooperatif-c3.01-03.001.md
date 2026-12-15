@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2016/195 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/186169200)
+
 Mahkemece, bilirkişi raporları dikkate alınarak, inşaatın seviyesinin %78.88 olduğu, genel kurul tutanakları ve tarafların şimdiye kadar ses çıkarmamaları nedeniyle sözleşmenin geçersizliğinin ileri sürülemeyeceği, davalı kooperatifin teslimde temerrüde düşmekle gecikme tazminatını ödemesi gerektiği, sözleşme geçerli kabul edilmekle TMK'nun 724. maddesine dayanılamayacağı ve bağımsız bölümleri henüz teslim etmediğinden tapu devrinin istenemeyeceği gerekçesiyle, asıl davanın kısmen kabulüne, birleşen davaların reddine karar verilmiştir.
 
 …
@@ -32,6 +34,8 @@ Taraflar arasında tarihsiz olarak imzalanan arsa payı karşılığı inşaat s
 S O N U Ç : Davalı/birleşen davacı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2011/689 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17159600)
 
 Davalı kooperatif, davanın reddini savunmuştur.
 
@@ -53,6 +57,8 @@ Usulü Muhakemeleri Kanunu'nun 429.Maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/4141 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112028700)
+
 İlk Derece Mahkemesince; eser sözleşmesinden kaynaklanan maddi ve manevi tazminat istemine ilişkin davada, davacı yüklenicinin ödeme güçlüğüne düşmesinde ve iflasında davalı iş sahibinin bir kusurunun olduğunun ispatlanamadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -63,6 +69,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Antalya Bölge Adliye Mahkemesi 7. Huku
 
 ## Yargıtay 6. HD 2024/2580 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085839700)
+
 İlk derece mahkemesince, harici satış sözleşmesine dayalı olarak açılan tapu iptal ve tescil kabul olmazsa bedel alacağına ilişkin davada, dava konusu bağımsız bölümün muvazaalı olarak el değiştirildiğinin kabulünün gerekeceği ancak bundan dolayı son malik, kooperatif ve Faruk'un sorumlu tutulamayacağı, bedel yönünden sadece yüklenicinin sorumlu olması gerektiği gerekçesiyle Uğur ve Timur açısından pasif husumet nedeniyle reddine, Kenan, kooperatif, Faruk ve site yönetimi yönünden reddine, Cevka yönünden tapu iptal ve tescil talebinin reddine, bedel yönünden kabulüne davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -70,6 +78,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Antalya Bölge Adliye Mahkemesi 7. Huku
 SONUÇ: Yukarıda açıklanan nedenlerle Çorum Tüketici Mahkemesi kararına ilişkin davalı ... vekilinin tüm temyiz istemleri reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 7. HD 2024/1046 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015589600)
 
 Davacı vekili, davalı kooperatif tarafından önceki malik ...’dan satın alınan 378 parsel sayılı arsanın 12.05.2015 tarihli ve 26 No.lu Kooperatif Yönetim Kurulu kararı ile 60.000 m²'sinin müvekkiline devredilmesine karar verildiğini, davalının daha sonra 60.000 m²’den 30.000 m²'lik yeri müvekkilinin bilgisi dahilinde satarak müvekkilinin ortağı ...'ın ve Kooperatifin kredi borcunun ödendiğini, 12.04.2016 tarihli ve 7 No.lu kararla en geç 12.04.2017 tarihine kadar kalan 30.000 m²'lik kısmının tapusunun müvekkiline verileceğine karar verildiğini, 14.500 m²'ye karşılık gelecek şekilde nakit ödeme ve başka yerlerden taşınmaz verilerek kısmen ifa yapıldığını belirterek, 15.500 m²'yi karşılayacak büyüklükte olan 378 No.lu parselin ifrazıyla oluşan, 840, 841, 842, 843, 860, 861, 862, 863, 864, 865, 866, 867, 868, 870.
 
@@ -87,6 +97,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 15. HD 2020/1234 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/589188800)
+
 Dava, dava dışı arsa sahipleri ile yüklenici arasında imzalanan arsa payı karşılığı inşaat yapım sözleşmesi gereğince davalı yüklenici tarafından yapılan inşaatta yükleniciye isabet eden bağımsız bölümün satın alınması sebebiyle temliken tescil, mümkün olmadığı takdirde tazminat istemine ilişkindir.
 
 …
@@ -99,6 +111,8 @@ Dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici n
 …
 
 ## Yargıtay 14. HD 2019/7178 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/565081800)
 
 Dava, yükleniciden temlik alınan şahsi hakka dayalı tapu iptali ve tescil, ikinci kademede tazminat istemine ilişkindir.
 
@@ -119,6 +133,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hük
 
 ## Yargıtay 13. HD 2018/8190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/442789800)
+
 Davacı, davalılardan yüklenici ... İnşaat Tic. ve San. Ltd.
 
 …
@@ -136,6 +152,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün davalı koopera
 
 ## Yargıtay 15. HD 2018/5247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/466994200)
+
 Davacı vekili, müvekkili kooperatif ile davalılardan ... İnş. Tur.
 
 …
@@ -152,6 +170,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme istem
 
 ## Yargıtay 23. HD 2018/4 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405036300)
+
 Davacı, 08.05.2003 tarihli 4 no'lu yönetim kurulu kararıyla ortaklığa kabul edildiğini, tahsis edilen D blok 14 no'lu daire için 30.11.2005 tarihine kadar 19.500,00 TL ödeme yaptığını, kooperatife bir çok kez müracaat ettiğini, üye tespiti listesinde isminin yer almadığını bildirdiklerini, 2005 yılından itibaren hiç bir genel kurula çağrılmadığı gibi hazirun cetvellerinde de isminin olmadığını ileri sürerek, ortaklığının tespiti ile D blok 14 no'lu dairenin adına tahsisini talep ve dava etmiştir.
 
 Davalı vekili, müvekkili kooperatif hakkında davalının soyadını taşıyan başka şahıslarca aynı taleple açılmış dava dosyalarının mevcut olduğunu, kooperatifin eski üyesi ...'in kooperatifi 1999 yılı itibariyle zarara uğrattığını, hakkında kıymetli evrakta sahtecilik, zimmet suçlarından soruşturma açıldığını, defter kaşe ve mühürleri de iade etmediğini, bu davaların da onun tarafından hazırlandığını, davacının kooperatif üyesi olmadığını, kooperatif üye listesinin ... 1.
@@ -162,6 +182,8 @@ Mahkemece, iddia, savunma, dosya kapsamı ve benimsenen bilirkişi raporuna gör
 delillerle davacının üyeliğinin varlığının ispat edilemediği gerekçesiyle davanın rrddine dair verilen kararın davacı vekili tarafından temyiz edilmesi üzerine Dairmez'in 2014/11246 E., 2015/2576 K. sayılı ilamı ile onanmıştır.
 
 ## Yargıtay 8. HD 2017/15538 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/391214300)
 
 Davacı vekili, haricen satın alma ve kazanmayı sağlayan eklemeli zilyetlik hukuki nedenlerine dayalı olarak dava konusu 239 ada 2, 239 ada 6 ve 300 ada 1 parsel sayılı taşınmazların tapu kayıtlarının iptali ile vekil edeni adına tesciline, mümkün olmadığı takdirde taşınmazlar ve içinde bulunan muhdesatların değerinin tespit edilerek davalılardan tahsiline karar verilmesini istemiştir.Davalı ... 4.2.2008 tarihli kimlik fotokopisi ekli ve parmak izi bulunan dilekçesi ile davalılar ..., ..., ...
 
@@ -177,6 +199,8 @@ Davacı tarafın tazminat isteğine gelince; Mahkemece; yukarıda yapılan açı
 
 ## Yargıtay 23. HD 2017/1702 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/351420200)
+
 Davacı, 30.08.2002 tarihli yönetim kurulunun 46 no'lu kararıyla ortaklığa kabul edildiğini, tahsis edilen B blok 3 no'lu daire için çeşitli tarihlerde 24.400,00 TL ödeme yaptığını, genel kurullara çağrılmadığından kooperatife müracaat ettiğini, defterde ismi olmadığından ortaklığının kabul edilmediğini ileri sürerek, ortaklığının tescili ile B blok 3 no'lu dairenin adına tespiti, ödemiş olduğu aidatın karar altına alınmasını talep ve dava etmiştir.
 
 Davalı vekili, hem ortaklığın tespiti hem de yapmış olduğu ödemenin iadesi talebinin aynı davada karar altına alınamayacağını, davacının kooperatifle üyelik ilişkisi olmadığını, kooperatife ödeme yapmadığını, kooperatif eski yöneticisi olan ...'in kooperatifi zarara uğrattığını ve görevden uzaklaştırıldıktan sonra kooperatifi ele geçirmek için bir çok girişimde bulunduğunu, kampanya halinde üyelik tespiti davaları açıldığını, bu kişilerin çoğunun adresinin aynı olduğunu savunarak, davanın reddini istemiştir.
@@ -186,6 +210,8 @@ Asliye Ticaret Mahkemesi'nin 17.09.2003 tarih ve 2004/1121 D.İş sayılı dosya
 kooperatif kayıtları ile doğrulanmadığı, davacının hak iddia ettiği bağımsız bölümün başka bir kişi adına tahsisli olduğu, bu davada verilecek herhangi bir kararın bu kişinin haklarını etkileyeceği, ortaklık payının bölünmezliği ilkesi dışında değerlendirme yapılmasının zorunlu olduğu, Yargıtay uygulamaları da dikkate alındığında davada kesin ve inandırıcı delillerle davacının üyeliğinin varlığının ispat edemediği gerekçesiyle, kanıtlanamayan ve yasal koşulları oluşmayan davanın reddine dair verilen karar Dairemizin 15.04.2015 tarihli ilamı ile onanmıştır.
 
 ## Yargıtay 23. HD 2016/4029 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/238717000)
 
 Davacı vekili, davalının kooperatif ortağı olduğunu, 2009 yılı Nisan, Mayıs, Haziran, Temmuz ve Ağustos aylarına ilişkin kooperatif aidatlarını ödemediğinden, hakkında icra takibi yapıldığını, davalının haksız olarak takibe itiraz ettiğini ileri sürerek, itirazın iptali ile takibin devamına, % 40 icra inkâr tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -208,6 +234,8 @@ Bu durumda, mahkemece üyeliği devrettiğini savunan davalı ile dava dışı .
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2016/3520 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/238472500)
 
 Davacı vekili, arsa maliki olan müvekkiline ait taşınmaz üzerinde konut yapılmak üzere davalı kooperatif yetkililerine vekaletname verildiğini, ancak inşaat alanının konut alanı olmaması nedeniyle davalı kooperatifin anasözleşmesini değiştirerek turizm amaçlı kooperatife dönüştüğünü ve inşaat ruhsatı alınarak inşaata başlandığını,.... no'lu ... Koruma Kurulu'nun şikayeti üzerine arsanın üçüncü derece sit alanı ilan edildiğini, daha sonra 6 kat inşaat yapılmasına izin verildiğini ve taraflar arasında 04.03.1997 tarihli sözleşme imzalandığını, sözleşme uyarınca inşaatın 28 ay içinde bitirilmesi gerektiğini, ancak davalının edimini yerine getirmediğini ileri sürerek, sözleşmenin geriye dönük olarak feshi ile davalı kooperatife devredilen tapunun iptaline ve müvekkili adına tesciline karar verilmesini talep ve dava etmiştir.
 

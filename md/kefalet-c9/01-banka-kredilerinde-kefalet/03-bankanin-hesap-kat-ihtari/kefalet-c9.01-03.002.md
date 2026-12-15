@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2023/7661 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003535000)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl davada davacı ... ve ... yönünden davanın reddine diğerleri yönünden kısmen kabulüne, birleşen menfi tespit davasının kısmen kabulüne, birleşen itirazın iptali davasının reddine karar verilmiştir.
 
 …
@@ -39,6 +41,8 @@ ve ...'ın, davalı ...Ş.'ye karşı açtıkları menfi tespit davasının kabu
 Mahkeme kararının re'sen BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/6726 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981694600)
 
 Davacı vekili dava dilekçesinde; müvekkili bankanın Ostim ... Ankara Şubesi ile davalı ... Gayrimenkul Yatırım inşaat Sanayi ve Ticaret Ltd.
 
@@ -58,6 +62,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 11. HD 2023/6028 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964237000)
+
 Şti'ye kefalet limiti tutarında kredinin kullandırıldığı, kredi borcunun süresinde ödenmemiş olması nedeniyle alacaklı bankanın hesabı kat ederek davalılara kat ihtarnamesini gönderdiği, davalıların hesap kat ihtarnamesinin tebliğ edildiği 08.09.2010 tarihinden bir gün sonra 09.09.2010 tarihinde mütemerrit oldukları, kredi sözleşmesi uyarınca temerrüt faiz oranının yıllık %80 olup itirazın iptali davası olan asıl dava dosyasına ilişkin olarak talep konusu 954.914,02 TL asıl alacak miktarı ile %80 temerrüt faizi oranı üzerinden 418.040,14 TL temerrüt faizi ve 20.902,01 TL faizin %5'i BSMV olmak üzere toplam 1.393.856,16 TL üzerinden takip yapılabileceği, takip tarihi olan 25.03.2011 tarihinden itibaren asıl alacak miktarı üzerinden %80 temerrüt faizi ve faizin %5'i oranında BSMV'nin talep edilebileceğinin bilirkişi raporları ve tüm dosya kapsamından anlaşıldığı, davacı banka tarafından icra takibinin 25.03.2011 tarihinde başlatıldığı, takibe davalı borçlularca 04.05.2011 tarihinde itiraz edildiği, taraflar arasındaki protokolün ise 23.06.2011 tarihinde akdedildiği, yaptırılan bilirkişi incelemesi ile tespit edilen alacak miktarı, protokolün 1. maddesi ile belirlenen borç miktarları
 itibariyle davalıların müteselsil kefil olarak borçlu bulundukları, her ne kadar 6098 sayılı Kanun'un 592 nci maddesi hükmü kefiller yönünden alacaklıya karşı davalılarca belirtildiği gibi şahsi def'i hakkı imkanı vermekte ise de, protokol hükümleri borcu ortadan kaldırıcı nitelikte hükümler içermemekte olup tam tersi satış aşamasına kadar davacı alacaklıya icra takiplerini devam ettirme hakkı, borçlular yönünden ise takiplere vaki itirazları geri çekme yükümlülükleri içerdiği, icra takibi ile yukarıda tespit edilen alacak tutarı, alacağın 500.000,00 TL'lik kısmı yönünden takip başlatıldığı gözetildiğinde, icra takip tarihinde davacının ileri sürdüğü alacağın sabit olduğu, yine takibe itiraz tarihinde itiraz eden davalı kefillerin itirazlarının haksız olduğunun anlaşıldığı, bu nedenle davalı tarafın yerinde görülmeyen itirazlarının iptali ile takibin devamına ve alacak likit olmakla davalı tarafın itiraz tarihi itibariyle geçerli oran olan alacağın %40'ı oranında icra inkar tazminatı ile mahkumiyetine karar vermek gerektiği, birleşen menfi tespit davası yönünden ise, banka tarafından başlatılan İstanbul Anadolu 12.
 
@@ -67,6 +73,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 12. HD 2023/3712 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918841400)
+
 Yukarıda yer alan bilgilere göre, ... kredi sözleşmesinde müteselsil kefil olup, ipotek asıl borçlu şirket ve kefil ...'nin borcunu teminat altına almak üzere tesis edildiğinden hesap kat ihtarnamesinin tebliğine rağmen ihtarın sonuçsuz kalması, ipotekli takip dosyasında yapılan kıymet takdir raporuna ve rehin limitine göre de alacağın tamanının rehin tutarı ile karşılanamadığı belirgin olduğundan alacağın tamamı üzerinden ... aleyhine takip başlatılmasında hukuka aykırı bir durumun bulunmadığı, öte yandan müşterek borçlu müteselsil kefil ...'nin verdiği ipoteğin 3.000.000,00 TL' ye kadar asıl borçlu şirket ile kendisinin kefalet borçlarının teminatı olarak tesis edildiği, ipotek teminat limiti olan 3.000.000,00 TL'nin alacak miktarını karşılamayacağı açık olduğu, buna göre aleyhlerine ipotekli takip yapılabileceği, ipoteğin karşılamadığı arta kalan borç miktarı için ise İİK'nın 45. maddesi kapsamında olmadığından ilamsız icra takibi başlatılabileceği, dolayısıyla 3.000.000,00 TL yönünden takibin asıl borçlu şirket ve kefil ... yönünden iptali ve bakiye alacak için genel haciz yoluyla takibe devam olunabileceği göz ardı edilerek, yanılgılı değerlendirme ile yazılı şekilde hüküm
 tesisi isabetsiz olup Bölge Adliye Mahkemesi kararının bozulması gerekmiştir.
 
@@ -75,6 +83,8 @@ tesisi isabetsiz olup Bölge Adliye Mahkemesi kararının bozulması gerekmişti
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/662 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883029000)
 
 Davacı vekili dava dilekçesinde; davacı banka ile davalı asıl borçlu Mak Mühendislik Sanayi ve Tic. A.Ş. arasında imzalanan genel nakdi ve gayrinakdi kredi sözleşmelerini diğer davalının müşterek borçlu ve müteselsil kefil sıfatıyla imzaladığını, sözleşmeye istinaden davalı şirkete krediler kullandırıldığını, kredi borcunun ödenmemesi üzerine davalılar hakkında başlatılan takibe davalıların haksız olarak itiraz ettiğini ileri sürerek itirazın iptaline, takibin devamına ve davalılar aleyhine icra inkar tazminatına karar verilmesini talep etmiştir.
 
@@ -93,6 +103,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 12. HD 2022/8142 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787373300)
+
 İcra takip dosyasının incelenmesinde; icra takibine konu edilen alacağın dayanağı ... A.Ş. ile borçlular arasında imzalanan 03/05/1995-06/09/1999 tarihli genel kredi sözleşmeleri olup ... A.Ş. tarafından asıl borçlu ile müşterek ve müteselsil kefillere gönderilen ... 11.Noterliğinin 08/05/2000 tarihli,3543 yevmiye numaralı hesap kat ihtarnamesi şikayetçi borçlu ...’a 17/05/2000 tarihinde tebliğ edilmiştir. TMSF.nin 2002 yılında aldığı karar ile ... A.Ş.nin davalı .... ile birleşmesi üzerine,.... tarafından da asıl borçlu ile müşterek ve müteselsil kefillere Beşiktaş 17.Noterliğinin 15/09/2009 tarihli hesap kat ihtarnamesi gönderilerek, daha önce gönderilen 08/05/2000 tarihli,3543 yevmiye numaralı ihtarnameden bahisle tüm kredi hesaplarının kat edildiği bildirilmiş ve işbu ihtarname de şikayetçi borçlu ...’a 17/09/2009 tarihinde tebliğ edilmiştir. Alacaklı .... tarafından genel kredi sözleşmelerine ve hesap kat ihtarnamelerine dayalı olarak asıl borçlu ile müşterek ve müteselsil kefiller aleyhine 08/03/2013 tarihinde ... 11.
 İcra Müdürlüğü’nün 2013/ 5163 Esas sayılı takip dosyasından genel haciz yolu ile ilamsız icra takibine geçildiği şikayetçi borçlu ...’un, borca ve ferilerine itiraz etmesi üzerine takibin durdurulması talebinin icra müdürlüğünce 5411 sayılı Bankacılık Kanunu’nun 138/4. maddesi gereği 01/12/2015 tarihinde reddedildiği anlaşılmıştır.
 
@@ -101,6 +113,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 SONUÇ: Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2022/7935 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853320600)
 
 Davacı vekili, müvekkili bankanın ticari faaliyetlerini devam ettirdiği dönemde, kullanılan Genel Kredi Sözleşmesi nedeniyle Borçlu Mendel Tekstil San. ve Tic. Ltd. Şti, ve müşterek borçlu ve müteselsil kefilleri Örmen Kumaşcılık Tekstil San. ve Tic.
 
@@ -120,6 +134,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz istemlerinin 
 
 ## Yargıtay 11. HD 2022/7037 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840389600)
+
 İlk derece mahkemesince, davalının kefaletini içeren 2008 tarihli kredi sözleşmelerinin imzalanması sonrasında kredi borcunun hiç bir dönemde yani ek sözleşmelerin imzalanması dönemlerinde de sıfırlanmamış olması nedeniyle davalının kefalet sorumluluğunun devam ettiğinin belirlenmesi ve kefalet limitinin 80.000.-TL olması karşısında, bilirkişinin 2010 yılı sonrası ek teminat alınan ve davalının imzasının bulunmadığı sonraki sözleşmeler gereği kullandırılan krediler nedeniyle davalının sorumluluğunun bulunmadığına ilişkin son 2 ek raporundaki görüşüne itiraz edilmeyerek yukarıda açıklanan sebeple ilk 2 raporda belirtildiği üzere davalı kefil 80.000.-TL'yi aşan borç nedeniyle kefalet limiti dahilinde sorumlu bulunmakla, takibe yönelik itirazın haksız olduğu gerekçesiyle davanın kabulüne, davalının takip dosyasına konu alacağa ilişkin itirazın iptaline, alacağın %20'sine karşılık gelen 16.000,00 TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine karar verilmiştir.
 
 …
@@ -134,6 +150,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin red
 …
 
 ## Yargıtay 11. HD 2022/5230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793686200)
 
 Davacı vekili, müvekkili bankanın ...Şubesi tarafından borçlu ... ve müşterek borçlu müteselsil kefil sıfatıyla ...'in imzalamış olduğu 25.11.2010 tarihli Genel Kredi Sözleşmesine istinaden ...'e nakit kredi kullandırıldığını, 366.138,15 TL nakit borcun ödenmesi için 22.12.2011 tarihinde noter aracılığı ile ihtarname keşide edilerek borçluların temerrüde düşürüldüğünü, buna rağmen borçların ödenmemesi üzerine ipoteğin paraya çevrilmesi yoluyla icra takibine geçildiğini, satılan taşınmaz bedelinin alacağı karşılamaması üzerine rehin açığı belgesi alınarak Ankara 13.
 
@@ -155,6 +173,8 @@ SONUÇ: Yukardaki (1) nolu bentte açıklanan nedenlerle davacı vekilinin sair 
 
 ## Yargıtay 11. HD 2022/1194 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748889500)
+
 Davacı vekili; müvekkilinin, ...'ın çekeceği kredi için kefil sıfatıyla davalı banka ile 17/09/2015 tarihli kefalet sözleşmesi imzaladığını, fakat söz konusu sözleşmedeki müvekkilinin sorumlu olacağı azami miktar ile müteselsil kefil olduğuna ilişkin yazıların müvekkilin el yazısıyla yazılmadığını ve davalı banka tarafından gerçeğe aykırı olarak doldurulduğunu, kefalet sözleşmesinin şekil şartlarına aykırılıktan kefaletin geçersizliğinin tespiti için Samsun Asliye Ticaret Mahkemesi'nin 2018/854 esas sayılı davasının ikame edildiğini, ancak davalı bankanın bu kefalet sözleşmesi ile aynı gün 17/09/2015 düzenleme tarihini içeren bir bonoyu boş bir şekilde kefalet sözleşmesiyle aynı anda imzalatttığını, daha sonra bononun miktarını 3.500.000.-TL ve ayrıca bedeli nakden ahzolunmuştur şeklinde doldurduğunu, bu suretle müvekkilinin açığa imzasını kötüye kullandığını, davalı bankanın dava konusu bonoya istinaden yapabileceği takibin yargılama sonuçlanıncaya kadar tedbiren durdurulmasının elzem olduğunu ileri sürerek ihtiyati tedbir talebinin teminatsız olarak kabulü ile dava konusu bonoya istinaden yapılacak muhtemel icra takiplerinin durdurulmasına, davanın kabulü ile kesin hükümsüz
 kefalet sözleşmesine dayalı, gerçeğe ve hukuka aykırı doldurulan bono dolayısıyla müvekkilinin davalı bankaya herhangi bir borcunun olmadığının tespitine karar verilmesini talep ve dava etmiş; ıslah dilekçesi ile bono nedeniyle borçlu olmadığının tespiti, davalı bankanın başlattığı icra takibinin iptali ile %20’den az olmayan kötüniyet tazminatına hükmedilmesini talep etmiştir.
 
@@ -172,6 +192,8 @@ Bu durumda mahkemece, genel kredi sözleşmesi hesabının kat edilmesi sonrası
 SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 12. HD 2021/3271 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/653277300)
 
 İpotekli taşınmaz malikleri ..., ..., ... Kimya San. ve Tic.
 A.Ş ile asıl borçlu ... hakkında başlatılan ipoteğin paraya çevrilmesi yolu ile ilamlı icra takibinde taşınmaz malikleri ve kredi sözleşmesinde müşterek müteselsil kefil olan borçluların sair itiraz ve şikayetlerinin yanı sıra; alacaklı banka tarafından asıl borçlunun kredi sözleşmesindeki adresi olan Portekiz adresine hesap kat ihtarı gönderilmediğini, belirterek Türkiye'deki adresine yapılan hesap kat ihtarı tebliğinin ise tebligat yapılan yer asıl borçlunun kredi sözleşmesindeki adresi olmadığı nedenle usulsüz olduğundan kendilerine icra emri gönderilemeyeceğini belirterek takibin iptalini talep ettikleri, ilk derece mahkemesince; asıl borçlunun kredi sözleşmesinde belirtilen adresinden farklı bir yere hesap kat ihtarı gönderildiği, ipotek maliki olmadığından ipotek adresinin bulunmadığı nedenle diğer borçlular hakkında da ilamlı ipotek takibi yapılamayacağı gerekçesiyle icra emrinin iptaline karar verildiği, kararın alacaklı tarafından istinaf edilmesi üzerine bölge adliye mahkemesince; asıl borçluya yasaya uygun şekilde hesap kat ihtarnamesi gönderilmesinin kamu düzeninden ve ilamlı takip şartı olup, süresiz şikayete tabi olduğu, mahkemece re'sen nazara alınması gerektiği

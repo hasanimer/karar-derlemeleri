@@ -153,6 +153,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1. 
 
 ## Yargıtay 8. HD 2025/7713 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205964000)
+
 Davacı vekili dilekçesinde özetle; dava konusu taşınmazın tapuda davacının murisinden intikal eden taşınmaz olduğunu, taşınmazın 708,01 m²sinin yapılan çalışma ile ... sınırları içerisine alındığını ileri sürerek, tespitin iptaline karar verilmesini talep etmiştir.
 
 İlk Derece Mahkemesince yapılan yargılama sonucunda; "İstanbul ili ... ilçesi .... Mahallesi ...
@@ -168,6 +170,8 @@ Düzeltme işlemi bu Kanun'un 11. maddesine göre yapılacak askı ilanını mü
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 8. HD 2025/5403 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183117200)
 
 Davacı Hazine vekili dava dilekçesinde özetle; ... ilçesi ... köyünde kain 1 parsel nolu taşınmazın kadastro tesbiti sırasında davalı adına tespit ve tescil edildiğini, süresi içinde itiraz edilmediği için kesinleştiğini, dava konusu taşınmazın 1949 yılında 3116 sayılı Orman Kanuna göre yapılan orman tahdidi sırasında ... ormanları adı altında 592 parsel numarası verilmek suretiyle 53.783.500 metrekare miktarında tespit, 27.03.1956 yılında Hazine adına tescil edilmiş taşınmaz sınırları içinde bulunduğunu, kadastro tespitinde 1949 yılında yapılan orman sınırlandırılması, sahanın 592 parsel numarası ile tapuda görüldüğü üzere Hazine adına tescil edilmiş sahanın içinde kaldığını, Hazine adına tapulu olan bu yerin zamanaşımı veya başka bir sebeple özel mülkiyet konusu edilemeyeceği nazara alınmadan kamu malı niteliğindeki bu taşınmazın çevre parselleri ile birlikte yapılan hatalı ve yanlış değerlendirme sonucu davalı adına tespit edilip tespitin kesinleştiğini, evveliyatı 592 parsel numaralı Hazine adına tapulu taşınmaz iken orman niteliğini kaybetmesi halinde dahi Hazine adına orman sınırları dışına çıkarılması gerekirken kadastroca şahıs mülkü olarak davalı adına yapılan tespitin ve
 tescil edilen ... köyünde kain 1 parsel sayılı taşınmazın tapu kaydının iptali ile Hazine adına tesciline karar verilmesini talep etmiştir.
@@ -186,6 +190,8 @@ Yukarıda açıklanan nedenlerle; bir kısım dahili davalılar vekillerinin tem
 
 ## Yargıtay 8. HD 2025/5210 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168688800)
+
 Davalılar cevaplarında; davanın reddini savunmuşlardır.
 
 …
@@ -199,6 +205,8 @@ düzeltilmesine ilişkin olduğu, 6292 sayılı Kanun'un 11. maddesine göre yap
 Davalı ... İdaresi vekili ile davalı Hazine vekilinin yukarıda 2 no.lu bentte açıklanan nedenlerle temyiz itirazlarının kabulü ile İlk Derece Mahkemesi kararına karşı istinaf başvurularının esastan reddine ilişkin Bölge Adliye Mahkemesi kararının ORTADAN KALDIRILMASINA …
 
 ## Yargıtay 8. HD 2025/5055 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171451400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin ekli tapu kaydında görüleceği üzere tapu ile malik ve zilyet bulunduğu ... ilçesi ... köyü ... mevkinde bulunan 17 parsel sayılı taşınmazın 92 no.lu Orman Kadastro Komisyon Başkanlığı tarafından yürütülen orman kadastro çalışmaları sırasında orman alanı içerisine alındığını ve 01.07.2008 tarihli ekli askı ilanı ile de askıya çıkarıldığını, müvekkili il dışında ikamet ettiğinden yapılan orman çalışmalarından ve askı ilanından haberdar olamadığını, yasal 6 aylık süre içerisinde kadastro mahkemesinde dava açarak itiraz edemediğini, ekli tapu kaydında görüleceği üzere dava konusu yerin tapulu olduğunu, yine ekli pafta örneğinden görüleceği üzere dava konusu yerin bulunduğu eski ...
 
@@ -217,6 +225,8 @@ Hal böyle iken, davacının orman kadastrosundan önce geçerli bir tapu kaydı
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 8. HD 2025/4367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169990200)
 
 Davacı vekili temyiz dilekçesinde özetle; istinaf dilekçesinde ileri sürülen gerekçeleri tekrar ederek Bölge Adliye Mahkemesi kararının bozulmasını istemiştir.
 

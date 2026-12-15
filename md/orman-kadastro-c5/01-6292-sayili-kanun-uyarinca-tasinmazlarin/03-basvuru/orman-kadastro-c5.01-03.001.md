@@ -101,6 +101,8 @@ Bu taşınmazların yerine istenilmesi hâlinde hak sahiplerine, hak sahibi oldu
 
 ## Danıştay 8. D. 2024/4615 E., 2025/9840 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200600700)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; davacının Hatay ili, Arsuz ilçesi, ..
 
 …
@@ -114,6 +116,8 @@ Bu itibarla, İdare Mahkemesince;
 
 ## Danıştay 8. D. 2022/2626 E., 2025/8205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193670000)
+
 Bu durumda, dava konusu taşınmazın evveliyatının orman olduğuna dair ... Asliye Hukuk Mahkemesi kararı uyarınca, her ne kadar dava konusu işlemde Kanun'da belirtilen süreler içerisinde başvuru yapılmadığı gerekçesiyle başvurunun reddine karar verilmiş olsa da, süresi içerisinde iade talebiyle başvuru yapılmış olsaydı dahi taşınmaz, 6292 sayılı Kanun'un 7. maddesi kapsamında iade edilebilecek taşınmazlar kapsamında bulunmadığından davacı lehine iade hakkı doğurmayacağı anlaşılmaktadır.
 
 …
@@ -121,6 +125,8 @@ Bu durumda, dava konusu taşınmazın evveliyatının orman olduğuna dair ... A
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının yukarıda belirtilen gerekçeyle ONANMASINA …
 
 ## Danıştay 8. D. 2022/5151 E., 2025/3855 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163480500)
 
 Davacı tarafından, mahkemece dava konusu işlemin iptaline karar verilirken, iptal kararının taşınmazların davacı adına tescil edilmesi veya davacıya iade edilmesi anlamına gelmediği önündeki gerekçenin hukuka uygun olmadığı, mahkeme kararının gerekçe yönünden bozulması gerektiği, orman niteliğini kaybedip 2/B vasfında bulunan söz konusu taşınmazların 1956 yılından beri nizasız ve fasılasız şekilde zilyetliklerinde bulunduğu ve tarım arazisi olarak kullanılmaya devam edildiği ileri sürülmektedir …
 
@@ -137,6 +143,8 @@ Davacının murislerince 1987 yılında yapılan orman dışına çıkarma işle
 
 ## Danıştay 8. D. 2021/581 E., 2024/5170 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114695100)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -148,6 +156,8 @@ Davacının murislerince 1987 yılında yapılan orman dışına çıkarma işle
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 4. D. 2024/1443 E., 2024/5008 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105991300)
 
 İlk Derece Mahkemesi kararının özeti: Danıştay bozma kararı üzerine İdare Mahkemesince verilen kararda;
 6292 sayılı Kanunun 11. maddesinin 6. fıkrasına dayanılarak, 6292 sayılı Kanunun 2/B maddesi uyarınca satın alınan taşınmazlar için,, satın alma başvurusunda bulunulduğu tarih itibariyle son beş yıl için tahakkuk ettirilen ecrimisilin terkin edileceğinin sabit olduğu, dava konusu parsellerin, bu parsellerde hak sahibi olan ... ve ...'in muvafakatiyle akdi halefleri ... ve ... adına satışın yapıldığı, ... tarafından 21/05/2012, ... tarafından ise 17/05/2012 tarihli dilekçe dava konusu taşınmazın 6292 sayılı Kanun kapsamında satışı için idareye başvuru yapıldığı, davacıların satın alma tarihinden geriye doğru son beş yıllık dönemde işgal bulunması halinde bu kısım için ecrimisil ihbarnamesi düzenlenemeyeceği, ... ada, ... parsel sayılı taşınmazın davacı ... tarafından satın alındığı, ... ada ... parsel sayılı taşınmazın 6292 sayılı Kanun kapsamında satışı için ise ... tarafından 21/05/2012, ... tarafından 17/05/2012 tarihli dilekçe ile kuruma başvurulduğu, dava konusu işlemde ecrmisil istenen dönemin 05/12/2007-28/09/2009 tarihleri arasında olduğu, dolayısıyla yukarıda anılan düzenlemelere göre ecrimisilin terkin edilmesi gereken süre aralığında kaldığından tesis edilen işlemde
@@ -164,6 +174,8 @@ Mahkeme kararının, davacılardan ... ve...'e ilişkin kısmının BOZULMASINA 
 
 ## Danıştay 8. D. 2022/4924 E., 2024/4734 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175218500)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen davanın görev yönünden reddine ilişkin kararın, ...
 
 …
@@ -177,6 +189,8 @@ değerlendirilmesi gerekirken, davacılar başvurusunun salt uyuşmazlığa konu
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının ONANMASINA …
 
 ## Danıştay 6. D. 2022/1586 E., 2024/1542 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057604700)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarihli, E:…, K:… sayılı kararda;
 Danıştay Altıncı Dairesinin 16.10.2018 tarih ve E:2015/4317, K:2018/7828 sayılı bozma kararına uyularak, mahallinde yaptırılan keşif ve bilirkişi incelemesi sonucunda düzenlenen bilirkişi raporu ve dosyadaki bilgi ve belgelerin birlikte değerlendirilmesinden, 1/5000 ölçekli nazım imar planı ve 1/1000 ölçekli uygulama imar planı ile kullanma türü ve kullanım yoğunluğu açısından birbiri ile tutarlı kararlar üretildiği, planlar arasında hiyerarşik ilişkinin kurulduğu anlaşıldığından uygulama imar planı yönünden hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine, davacının kullandığını iddia ettiği dava konusu … parsel sayılı taşınmazın büyük bir kısmının … ada … parsel sayılı taşınmazda, bir kısmının … ada, … parsel sayılı taşınmazda, bir kısmın da … ada, … parsel sayılı taşınmaz üzerinde kaldığı, parselasyon işlemi sonucunda oluşturulan … ada … parsel sayılı taşınmazın, … ada, … parsel sayılı taşınmaza göre daha üst kotlarda, ekonomik olarak daha değerli olduğu, … parsel sayılı taşınmazın dağıtımının … ada, … parsel sayılı taşınmazdan verilmesi gerekirken, daha alt kotlarda verilmesi ile bu parsel yönünden değer kaybına yol açıldığı anlaşıldığından parselasyon işleminde hukuka
@@ -192,6 +206,8 @@ Dava konusu parselasyon işleminin yukarıda özetlenen gerekçeyle iptaline …
 
 ## Danıştay 8. D. 2023/6299 E., 2023/7484 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047103200)
+
 Dosyasının incelenmesinden, kadastro çalışmaları sırasında dava konusu İzmir ili, Menderes ilçesi, … mahallesinde bulunan ve tapunun … ada, …sayılı parseline kayıtlı taşınmazın kök parseli olan … sayılı parselin, 27.03.1956 tarihli tapulama suretiyle davacının murisi … adına tescil edildiği, taşınmazın 1949 yılında 3116 sayılı Kanuna göre yapılan orman sınırlandırmasında Akkaya Tekke Madendağı Ormanları adı altında … parsel numarasıyla ve orman vasfıyla 53.783.500,00 m² yüzölçümle 27.03.1956 tarihinde Hazine adına tescil edilen taşınmazın sınırları içerisinde olduğu, dava konusu yerin hatalı ve yanlış değerlendirme sonucunda ... adına tespit edilmiş olduğundan bahisle 201 parsel numarasıyla … adına kayıtlı olan taşınmazın tapu kaydının iptali ile Hazine adına tesciline karar verilmesi yönünde Maliye Hazinesi tarafından dava açıldığı, … Asliye Hukuk Mahkemesinin … günlü ve E:…, K:… sayılı kararıyla;
 1949 yılında tahdidi yapılan ve kesinleşen Akkaya-Tekke-Madendağı Ormanı içerisinde bulunan …numaralı taşınmaz içerisinde kaldığı, evveliyatının orman olduğu gerekçesiyle 201 sayılı parselin tapu kaydının iptal edilerek Hazine adına tesciline karar verildiği ve taşınmazın 29.12.1995 tarihinde Hazine adına tescil edildiği, 01.07.2010 tarihinde, 3402 sayılı Kanun'un Ek 4. maddesi uyarınca 32.892,14 m² yüzölçümlü tarla vasfıyla kullanıcısının davacı olarak ve 6831 sayılı Kanun'un 2/B maddesi uyarınca Hazine adına orman dışına çıkarıldığı beyanıyla … ada … parsel, …ada … ve … parsel, … ada … parsel, … ada … parsel numarasını aldığı, davacı tarafından …ada … parsel sayılı taşınmazın 6292 sayılı Kanun uyarınca bedelsiz olarak devri istemiyle yapılan … tarih ve … sayılı başvurunun … tarih ve … sayılı işlemle reddi üzerine açılan davanın, … İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararıyla reddine karar verilmesi ve diğer mirasçı … adına kayıtlı parseller yönünden Anayasa Mahkemesi'nin hak ihlali kararı sonucu yeniden yargılama yapılarak … İdare Mahkemesinin … tarih ve E:
 E:…, K:… sayılı kararıyla işlemin iptaline karar verilmesi üzerine yargılamanın yenilenmesi ve dava konusu işlemin iptali istemiyle bakılmakta olan davanın açıldığı anlaşılmaktadır.
@@ -201,6 +217,8 @@ E:…, K:… sayılı kararıyla işlemin iptaline karar verilmesi üzerine yarg
 Açıklanan nedenlerle; … İdare Mahkemesinin temyize konu kararının bozulmasına …
 
 ## Danıştay 8. D. 2020/1604 E., 2023/6292 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068580500)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -213,6 +231,8 @@ Açıklanan nedenlerle; … İdare Mahkemesinin temyize konu kararının bozulma
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının ONANMASINA …
 
 ## Danıştay 6. D. 2021/348 E., 2023/3859 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991510600)
 
 İlk Derece Mahkemesi kararının özeti : ... İdare Mahkemesince verilen … tarih ve E:…, K:
 

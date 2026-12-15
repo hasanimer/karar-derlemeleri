@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2022/200 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740947900)
+
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin üçüncü kişi sıfatıyla önce eski kocası sonradan da kızının ortağı bulunduğu davacı şirket lehine ... Bankası Mersin ...
 
 …
@@ -100,6 +102,8 @@ HMK m. 359/3 uyarınca; dosya kapsamındaki yazı, belge ve bilgilere, yasaya uy
 
 ## İzmir BAM 17. HD 2022/2 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/721386000)
+
 Dava; genel kredi sözleşmesine istinaden yapılan takipte itirazın iptali istemine ilişkindir.
 
 …
@@ -116,6 +120,8 @@ Davalı tarafça mahkemenin ve icra dairesinin yetkisine itiraz edilmiş ise de,
 
 ## İstanbul BAM 13. HD 2021/1693 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701640300)
+
 İtiraz eden ..., ... ve ... LTD. ŞTİ. asıl borçlu hakkında konkordato başvurusunda bulunulduğundan ve geçici mühlet verildiğinden dolayı ihtiyati haciz kararının kaldırılması gerektiğini ileri sürmüşlerdir. Ne var ki İİK m. 294 f.1 hükmü sadece mahkemelerce verilen ihtiyati haciz kararlarının uygulanmasına engel oluşturur. Bir başka deyişle geçici mühlet verilmiş olması, mahkemelerce somut olayda olduğu üzere şartları oluştuğu taktirde ihtiyati haciz kararı verilmesine engel değildir. Nitekim ihtiyati haciz şartları oluşmuştur. Bu nedenle bu yöne ilişkin tüm borçluların itirazlarının kabulü mümkün bulunmamıştır. Yine itiraz eden ...'ın borçluluk sıfatının dayanak kredi sözleşmesinde bulunmadığına dair iddiası önem arz etse dahi bu iddia ancak menfi tespit davasında ileri sürülebilecek bir talep olduğundan bu yöne ilişkin itirazın dahi kabulü mümkün görülmemiştir. İtiraz edenlerin diğer talebi ihtiyati hacze konu borcun muaccel olmadığına ve geçerli bir kefalet sözleşmesi bulunmadığına yöneliktir.
 Mahkememizce ihtiyati haciz kararı verilebilmesi açısından rehinle temin edilmemiş ve vadesi gelmiş bir alacağın mevcudiyeti, İİK m.257 hükmü uyarınca anlaşıldığından ihtiyati haciz kararı verilebilmesi için başkaca şartın gerçekleşip gerçekleşmediği ise araştırılamaz. O halde dayanılan belgelerin içeriği karşısında borçlunun mal kaçırma gibi bir durumu bulunmasa dahi ihtiyati haciz kararı verilebilmesine yasal bir engel bulunmadığı gibi yukarıda açıklanan nedenlerle yoklukta karar verilmesine de engel hal bulunmamaktadır. Bu yana ilişkin tüm itirazların da reddi gerekir. Yine itiraz eden gerçek kişilerin, ihtiyati hacze esas hesap kat ihtarı ve hesap özetinde bildirilen miktarlara itiraz edilmesi önemli olmakla birlikte bu talepler ile ilgili hususlar gerekirse menfi tespit davasına konu olabilecek niteliktedir. Bu nedenle bu yöne ilişkin itirazların kabulü mümkün değildir. Esasen ihtiyati haciz kararı verilebilmesi için İİK m. 258 hükmünde belirtildiği üzere "kanaat getirecek" deliller gösterilmesi yeterlidir.
 Nitekim Yargıtay uygulamasında da kabul olunduğu üzere dayanak belgeler incelenmiş olup bu belgelere göre " alacaklı banka ile asıl borçlu arasında imzalanmış bulunan genel kredi sözleşmesine, diğer borçlu eş müteselsil kefil olmuş ve işbu sözleşme çerçevesinde tahakkuk eden alacak tutarları için borçluya hesap kat ihtarı gönderilmiştir. Hesabın kat edilmesi, kredi sözleşmesinden kaynaklanan alacağın muacceliyeti için yeterlidir, ayrıca ihtarın tebliği şartı aranmaz. Asıl borçluya gönderilen ihtar, borçlunun temerrüdünün yanı sıra, 6098 sayılı TBK’nın 586'ncı maddesinde öngörülen müteselsil kefilin takibi koşullarının gerçekleşmesi bakımından da gerekli bir unsurdur. Bu itibarla, mahkemizce yukarıda da açıklandığı üzere, kat ihtarının alacağı muaccel hale getirdiği ve ayrıca ihtarın tebliğinin gerekmediği, TBK'nın 586. maddesine göre de borçluya gönderilen kat ihtarnamesinin sonuçsuz kalması halinde müteselsil kefil hakkında da ihtiyati haciz talep edilebileceği ve İİK'nın 257. madde koşullarının oluştuğu" nazara alınmalıdır. (Yargıtay 11. H.D 2016/13792 Esas 2016/9336 Karar) Bu açıdan alacağın muaccel olmadığına yönelik itirazların kabul edilmesi mümkün değildir.
@@ -127,6 +133,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-İhtiyati hacze itiraz eden ...'ın
 
 ## İstanbul BAM 13. HD 2021/1507 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692144800)
+
 A.Ş.'nin borç miktarının saptanması ve buna göre kefalet kuralları dikkate alınarak davalının sorumluluk kapsamı belirlenip sonucuna göre karar vermekten ibarettir” şeklinde verdiği karar ile yine kefilin asıl sözleşmedeki sorumluluğunun borç ilişkisi sona erene dek devam edeceği açıkça belirtilmekte olduğunu, Yerel mahkemeye sunulan ve müvekkili banka ile borçlular arasında düzenlenen protokolün 6.3 Maddesinde de açıkça belirtildiği üzere bu protokol daha önce imzalanan ve itiraz eden borçlunun imzasının da bulunduğu Genel Kredi Sözleşmesini değiştirmemekte, ortadan kaldırmamakta ve yenilememekte olduğunu, bu sebeple Bankanın, borçlulara ve müşterek kefillere karşı sahip olduğu hakları ortadan kaldırmamakta Kredi Genel Sözleşmesinde belirtilen sınırlarla sorumluluğu devam etmekte olduğunu, Söz konusu protokolde “borç tasfiyesine yönelik” imzalandığı, (yani borcu sonlandırmadığı) 4.3 Maddesinde “Kredi Genel Sözleşmesi hükümlerinden hareket edileceği” 6.2 Maddesinde “protokolün imzalanmasının Bankanın, borçlulara ve müşterek kefillere karşı sahip olduğu hakları ortadan kaldırmadığı” 6.3 maddesinde önceden akdedilen 18.04.2018 tarihli Kredi Genel Sözleşmesini değiştirmediği, ortadan
 kaldırmadığı ve yenilemediği açıkça belirtildiğini, borcun yenilenmesi, sözleşen tarafların eski borcun yerine yeni borcu geçirme yönünde hiçbir şek ve şüpheye yol açmayacak derecede açık irade beyanlarına bağlı olduğunu, bu açık irade beyanı, önceki sözleşme ilişkisinin tüm unsurlarıyla açıkça ve tamamen ortadan kaldırıldığı, tarafların yepyeni sözleşme koşullarını benimsendiği yönünde bir irade beyanı olmalısı gerektiğini, hiçbir yoruma ihtiyaç duymayan açıklıkta olması gerektiğini, oysaki kefaletin sona erdiğine sebep olarak gösterilen yapılandırma protokolü kapsamında, borcun yenilendiğinin tam aksine mevcut borcun tüm hükümleriyle taraflar arasında cari olması niteliğini yani yürürlüğünü devam ettirdiği açıkça gösterildiğini, protokol kapsamında yukarıda belirtilen maddelerin haricinde de neredeyse protokolün her hükmünde, muteriz müteselsil kefil borçlunun kefaletinin yer aldığı kredi sözleşmesine referans ve atıflar bulunmakta olduğunu, kısaca borcun yenilenmesi değil, açıkça mevcut borcun yapılandırılarak taksitlere bölünmesi ve böylece tahsili suretiyle tasfiyesi amaçlandığını, Ekte sunulan protokol ile yukarıda kısaca özetlenen Yargıtay 19.
 
@@ -135,6 +143,8 @@ kaldırmadığı ve yenilemediği açıkça belirtildiğini, borcun yenilenmesi,
 HÜKÜM: Yukarıda açıklanan nedenlerle; İhtiyati haciz talep edenin istinaf talebinin KABULÜ ile; İstanbul 13. Asliye Ticaret Mahkemesinin 21/01/2021 tarih ve 2020/554 D.İş Esas 2020/563 D.İş Karar sayılı ek kararının HMK'nın 353/1-b2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2021/1441 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715631800)
 
 Davacı vekili, davasında özetle; müvekkillerinden ...'un davalı bankanın Tarsus Şubesinden kullanmış olduğu ticari kredi hesabını taahhüt ettiği taksitlerin ödenmesinde temerrüte düşmesi nedeniyle tarafına ihtarname gönderildiğini, ardından diğer müvekkili ...'a da aynı noterlik vasıtasıyla ihtarname gönderildiğini, ....'un maliki bulunduğu ve aynı davalıdan temin ettiği kredi ile satın aldığı ... plakalı aracının icra takibindeki alacağına mahsuben davalı tarafından 39.000,00 TL bedelle satın alındığını ve borcun kısmen eda edildiğini, ancak alacaklı görünen davalının yüksek oranla ticari faiz ile birlikte hakkaniyete aykırı bir usul izlediğini, müvekkili ...'un söz konusu kredilerde kendisini borçlandıran herhangi bir imzasının olmadığı halde onun hakkında da aynı konuda icra takibi başlatılmış olduğunu belirterek, öncelikle İstanbul 14.
 
@@ -157,11 +167,15 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davacılar vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 13. HD 2021/1398 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687565600)
+
 İNCELEME VE GEREKÇE: Talep, alacaklı ... A.Ş. İle borçlu ... arasında imzalanan, diğer borçluların müteselsil kefil sıfatıyla imzalamış olduğu genel kredi sözleşmelerinden kaynaklanan alacağın (... 500.000,00 TL kefalet limitinden sorumlu olmak üzere) tahsiline yönelik ihtiyati haciz talebine ilişkindir. Mahkemece talebin kabulüne karar verilmiş, verilen karara karşı borçlulardan ... ve ... tarafından itiraz kanun yoluna başvurulmuştur. Mahkemece 14/07/2021 tarihli ek karar ile itiraz kanun yoluna başvuran borçlulardan, ...'ın itirazının kısmen kabulüne, ... ile ...'nın itirazlarının reddine karar verilmiş, ek karara karşı, yine ..., ... ve ... tarafından istinaf kanun yoluna başvurulmuştur. HMK'nın 345.maddesinde;" İstinaf yoluna başvuru süresi iki haftadır. Bu süre, ilamın usulen taraflardan her birine tebliğiyle işlemeye başlar. İstinaf yoluna başvuru süresine ilişkin özel kanun hükümleri saklıdır." hükmü yer almaktadır. Dava dosyasının incelenmesinde; ilk derece mahkemesinin 14/07/2021 tarih ve 2021/168 D.
 İş - 2021/165 Karar sayılı Ek Kararının, e -tebligat yolu ile ihtiyati hacze itiraz edenler vekiline tebliğe gönderildiği ve 10/08/2021 tarihinde " Tebligat, alıcının hesabına iletilmesine müteakip mevzuat gereği belirlenen süre sonunda otomatik olarak okundu sayıldı. " açıklaması ile tebliğ edilmiş olduğu, ihtiyati hacze itiraz edenlerin 2 haftalık istinaf başvuru süresinin 24/08/2021 günü mesai bitiminde sona erdiği (UYAP sistemi üzerinden yapılan işlemler açısından saat 00:00'a kadar ), ancak ihtiyati hacze itiraz edenler vekilince istinaf dilekçesinin - UYAP kayıtlarına göre - 26/08/2021 günü saat 18:24:32 itibariyle sunulduğu, Bu durumda istinaf başvurusunun HMK.nun 345. maddesinde öngörülen 2 haftalık süre içerisinde yapılmadığı anlaşılmaktadır. Çünkü, HMK.nun 92. maddesi uyarınca süre hafta olarak belirlenmiş ise, başladığı güne son hafta içindeki karşılık gelen günün tatil saatinde biter. HMK.nun 103/1-a maddesi uyarınca, ihtiyati haciz talebi, adli tatilde görülebilecek davalardandır. Bu nedenle HMK.nun 104. maddesinde süreyi uzatan kural somut olay da uygulanamaz.
 Öte yandan istinaf başvurusunun süresinde olup olmadığı konusunda ilk derece mahkemesince bir değerlendirme yapılarak karar verilmesi gerekirken, bu hususun gözden kaçırılmış olması durumunda istinaf dairesince de HMK.'nun 352. maddesince bu konuda bir karar verilebilecektir. Yukarıda ayrıntılı olarak açıklanan nedenlerle; HMK.'nın 352. maddesi gereğince, ihtiyati hacze itiraz edenler vekilinin istinaf başvurusunun süresinde yapılmamış olması nedeniyle usulden reddine karar verilmiştir.
 
 ## İstanbul BAM 43. HD 2021/1350 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/703616300)
 
 İLK DERECE MAHKEMESİ KARARI:İhtiyati haciz talep eden vekili tarafından, genel kredi sözleşmesi uyarınca kullandırılan kredinin ödenmediğinden bahisle kefil hakkında ihtiyati haciz kararı verilmesi talep edilmiş, Mahkemece talep kabul edilerek ihtiyati haciz kararı verilmesinin ardından aleyhine ihtiyati haciz talep edilen vekilince karara itiraz edilmesi üzerine, istinaf incelemesine konu ara kararı veren ilk derece Mahkemesi tarafından ihtiyati hacze itiraz hakkında yapılan inceleme ve değerlendirme sonunda, "İhtiyati hacze itiraz İİK 265. maddesinde düzenlenmiştir.
 

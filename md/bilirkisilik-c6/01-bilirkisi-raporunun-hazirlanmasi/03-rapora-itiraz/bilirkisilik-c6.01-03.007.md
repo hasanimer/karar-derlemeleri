@@ -22,11 +22,15 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2019/703 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487943800)
+
 Bu durumda mahkemece bozmaya uyulmak suretiyle bozmadan önce alınan bilirkişi raporunun, heyetin oluşum şekli itibariyle hükme esas alınmasının mümkün olmadığı kabul edildiğine göre, bozmadan sonra alınan her iki bilirkişi raporu arasında çelişki bulunduğundan, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 281/3. maddesi uyarınca maddi gerçeğin ortaya çıkması için yeniden oluşturulacak uyuşmazlık konusunda uzman teknik bilirkişi kurulundan, eserin ayıplı olup olmadığı, varsa ayıbın niteliği, bedel indirimi gerekip gerekmediği ile indirilmesi gereken miktar, ayıp giderim bedeli konusunda sözleşme hükümleri ve davacının talepleri, tarafların önceki raporlara yaptıkları itirazları göz önünde bulundurulmak suretiyle gerekçeli ve denetime elverişli rapor alınıp değerlendirilmek suretiyle ulaşılacak sonuca uygun karar verilmesi gerekirken eksik inceleme sonucu asıl ve birleşen davalarda yazılı şekilde hüküm tesisi doğru görülmemiş, kararın taraflar yararına bozulması gerekmiştir.
 
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle tarafların sair temyiz itirazlarının reddine, 2. bent uyarınca kabulüyle hükmün taraflar yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2019/677 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/483467200)
 
 Davacı vekili, davacının, dava dışı ... Şirketler Grubuna 2004 yılından itibaren brokerlik hizmeti verdiğini, ...’a ait sigorta programının ilk defa 2004 yılında davacı tarafından oluşturduğunu, 2008-2009 yılı sigorta programının yenilenmesi sürecinde 2008 yılı Mayıs ayından Ağustos ayına kadar yoğun bir çalışma ile sigorta programının oluşturulduğunu, bu süreçte sigortalı ... ve sigortacı ... Sigorta A.Ş. ile defalarca görüşüldüğünü, programın tüm ayrıntılarının netleştirildiğini, bedel tespitlerini yaparak makine, demirbaş ve emtia envanterini çıkarıp, işletme risklerini incelendiğini, ... firmasının Garanti Bankası ile olan kredi ilişkilerinin bozulacağı tehdidini ima ederek davacı ile çalışamayacaklarını bildirdiğini, davacının 4 yıllık çalışması sonucu oluşturduğu bilgi ve raporların davalı ...
 
@@ -43,6 +47,8 @@ Bu kapsamda mahkemece, dava dışı ... Şirketinin ticari defterleri incelenere
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulüyle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2018/13000 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/464289900)
 
 Davacı, davalı ile aralarında ......plaka sayılı aracın kullanımına ilişkin 01.01.2012 başlangıç tarihli ...... sözleşmesi bulunduğunu, davalının 01.01.2012- 11.02.2012 tarihleri arasında aracı kullandığı halde 7.000.-TL olarak kararlaştırılan ...... bedelini ödemediğini, aracın bakımını yaptırmadığını, yağsız çalıştırılması sebebiyle aracın arızalanıp hasar gördüğünü, buna ilişkin ...... 4.
 
@@ -62,6 +68,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının sair temyiz 
 
 ## Yargıtay 3. HD 2018/11295 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/454724000)
+
 Davalılar vekili cevabında; davalı şirketin, taraflar arasındaki şifahi anlaşma doğrultusunda mecuru boş ve hasarsız teslim ettiğini, davacının haksız kazanç elde etmek saikiyle hareket ettiğini, taşınmazın yeniden kiraya verilmesinin ne kadar süreceğinin tespiti gerektiğini, davalı ... yönünden davanın husumetten reddi gerektiğini belirterek, davanın reddini istemiştir.
 
 Mahkemece; dosya kapsamında alınan bilirkişi raporu doğrultusunda dava konusu taşınmazın teslim tarihinden itibaren 45 gün süre içinde kiraya verilebileceği, bu süreye isabet eden kira bedeli ile davalı şirketin su ve elektrik fatura borçları yönünden davanın kısmen kabulüne, 3.246,66 TL kira alacağın ile 267,40 TL elektrik ve su bedeli olmak üzere 3.514,06 TL'nin davalılardan müştereken ve müteselsilen tahsili ile davacıya verilmesine, fazlaya ilişkin talebin reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
@@ -73,6 +81,8 @@ O halde mahkemece; konusunda uzman bilirkişi marifetiyle keşif yapılarak dava
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK'nun 428. maddesi gereğince davacı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2018/10089 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/460865100)
 
 Davacı vekili, müvekkiline ait aracın dava dışı sürücü idaresinde iken karıştığı çift taraflı kazada, sürücünün alkollü olduğu gerekçesi ile karşı araç kasko sigortacısı olan davalı ... şirketinin, sigortalısına ödediğini iddia ettiği 7.580,50 TL hasar bedelinin müvekkilince ödenmesi için ihbarda bulunduğunu ve ... takibine geçileceği endişesinde olduklarını belirterek, davalıya borçlu olmadıklarının tespitini istemiştir.
 
@@ -92,6 +102,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı vekilinin temyiz 
 
 ## Yargıtay 15. HD 2018/5232 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/466835500)
+
 Bu durumda mahkemece 6100 sayılı HMK’nun 281/3. maddesi hükmünce maddi gerçeğin ortaya çıkması için mahallinde keşif de yapılmak suretiyle Dairemiz bozma ilâmı doğrultusunda davalı iş sahibinin bozmadan sonra alınan bilirkişi raporlarına yaptığı teknik içerikli itirazlarını, işin fesih tarihindeki seviyesini, hakedişlere itiraz bulunup bulunmadığını dikkate almak ve fesih tarihi itibariyle davacı yüklenicinin gerçekleştirdiği imalâtın davalı iş …
 
 …
@@ -99,6 +111,8 @@ Bu durumda mahkemece 6100 sayılı HMK’nun 281/3. maddesi hükmünce maddi ger
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün asıl ve birleşen dosya davalısı iş sahibi yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2018/5146 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/424241800)
 
 Davacı, ... ilçesi, ... Köyü, ... Mevkii, 568-596 nolu bölmelerde bulunan Devlet Ormanlarında 29/10/2011 günü meydana gelen orman yangını neticesinde 4,5 ha. lık devlet ormanının yandığını, yapılan inceleme sonunda yangının ...'a ait yüksek gerilim hattının dibinden başladığı ve şiddetli rüzgarın etkisi ile hızla yayılması ile çıktığının tespit edildiğini,...
 
@@ -116,6 +130,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacının karar düzeltme isteğinin
 
 ## Yargıtay 3. HD 2018/5129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/424114200)
+
 Davacı, avukatlık yaptığını, 2 hat için 1 yıllık abonelik taahhüdünde bulunduğunu, konuşmaların kesildiğini, arayanların "ulaşılamadığı" şeklinde bant kaydı ile karşılaştığını, müşteri hizmetlerini aradığını, sözleşmeyi feshedeceğini söylediğini, taahhüt nedeni ile ceza faturası düzenleneceğinin bildirildiğini ileri sürerek sözleşmenin haklı nedenle feshedildiğinin tespitine, 1 yıllık abonelik taahhütlerinin iptaline, tazminat davası açma hakkının saklı olduğuna karar verilmesini talep etmiştir.Davalı, davanın reddini istemiştir .Mahkemece, davacının davasının kabulüne, davacının davalı şirket ile yaptığı 25.02.2013 tarihli abonelik sözleşmelerini haklı nedenle feshettiğinin tespitine, haklı nedenle fesih nedeniyle davalı şirkete verdiği 1 yıllık abonelik taahhütlerinin iptaline karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir .HMK'nın 266 ve devamı maddeleri uyarınca hakim; çözümü özel ve teknik bilgiyi gerektiren hallerde bilirkişinin oy ve görüşünün alınmasına karar verir.
 
 …
@@ -123,6 +139,8 @@ Davacı, avukatlık yaptığını, 2 hat için 1 yıllık abonelik taahhüdünde
 Bilirkişi raporu kural olarak hâkimi bağlamaz. Hâkim, raporu serbestçe takdir eder. Hâkim, raporu yeterli görmezse, bilirkişiden ek rapor isteyebileceği gibi gerçeğin ortaya çıkması için önceki bilirkişi veya yeniden seçeceği bilirkişi vasıtasıyla yeniden inceleme de yaptırabilir. Çelişkiler giderilmeden karar verilemez .Somut olayda, avukat bilirkişi tarafından hazırlanan bilirkişi raporunda haklı nedenle feshin kanıtlanamadığı belirtilmiş, davacının itirazı üzerine alınan ve hukukçu bilirkişinin hazırladığı raporda ise hizmet nedeni ile beklenen faydayı görmeyen davacının sözleşmeyi feshetmesinin haklı olduğu belirtilmiş, davalı bu rapora itiraz etmiş, mahkemece sonra alınan rapor dayanak alınarak hüküm oluşturulmuştur.Mahkemece; konunun uzmanı olmayan bilirkişiler tarafından hazırlanan çelişkili raporlardan ikincisine dayanılarak yazılı şekilde karar verilmesi bozmayı gerektirmiştir. Alınacak uzman bilirkişi raporu (bilişim uzmanı) ile raporlar arasında oluşan çelişkinin giderilerek, itirazların karşılanarak varılacak sonuca göre karar verilmesi gerekirken yazılı şekilde karar verilmesi isabetli bulunmamıştır.SONUÇ:
 
 ## Yargıtay 15. HD 2018/4269 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462151900)
 
 Dava, arsa payı karşılığı inşaat yapım sözleşmesi gereğince davacı arsa sahiplerine bırakılan 3 adet dükkan niteliğindeki bağımsız bölümlerde ortaya çıkan gizli ayıp giderim bedelinin tahsili istemine ilişkindir.
 
@@ -135,6 +153,8 @@ Bu durumda mahkemece öncelikle hükme esas alınan raporu düzenleyen bilirkiş
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle tarafların diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile hükmün taraflar yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2018/3577 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/449001500)
 
 Dava, eser sözleşmesi niteliğindeki diş tedavisinden kaynaklanan maddi ve manevi tazminat talebine ilişkindir.
 
@@ -156,6 +176,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı yararına, 2. bentte 
 
 ## Yargıtay 15. HD 2018/3438 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/444540100)
+
 Dava, eser sözleşmesinin bir türü olan kat karşılığı inşaat sözleşmesinden kaynaklanan alacak davasıdır.
 
 …
@@ -169,6 +191,8 @@ Alınan iki bilirkişi raporu arasında büyük oranda ve açık bir şekilde ç
 …
 
 ## Yargıtay 23. HD 2018/2945 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/427231500)
 
 Davacı vekili, müvekkili ile davalı şirket arasında Sistem Kullanım Anlaşması bulunduğunu, davalı şirket tarafından, anlaşmanın 10. maddesi uyarınca, müvekklinin ölçüm noktasından çektiği endüktif reaktif enerjinin ve vereceği kapasitif reaktif enerjinin, aktif enerjiye oranının mevzuat ve sözleşmeye uygun olmadığı gerekçesiyle ceza faturalarının gönderildiğini, fatura bedellerinin ihtirazi kayıtla ödenmek zorunda kalındığını, müvekkili şirket tarafından enerji alışına ilişkin herhangi bir ihlâlin söz konusu olmadığını, ihlâl olduğu kabul edilse dahi, anılan madde uyarınca ihlâl sebebiyle cezai şart uygulanabilmesi için kullanıcıya yazılı bir uyarıda bulunulmasının ve bu uyarıda, ihlâlin ortadan kaldırılması için kullanıcıya makul bir süre tanınmasının zorunlu olduğunu, bu hususun yerine getirilmemesi nedeniyle ceza faturalarının sözleşmeye aykırı olduğunu ileri sürerek, 473.997,45 TL'nin ödeme tarihinden itibaren işleyecek amme alacaklarına uygulanan faiziyle istirdadını talep ve dava etmiştir.
 
@@ -188,6 +212,8 @@ SONUÇ: Yukarıda (1-a) numaralı bentte açıklanan sebeplerle, davalı vekilin
 
 ## Yargıtay 15. HD 2018/2276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/425859800)
+
 Davalı iş sahibi vekili ; davacı tarafça düzenlenen faturanın gerçeğe aykırı olduğunu ve itiraz edildiğini, faturaya konu edilen işlerin gereği gibi yapılmadığını ve tamamlanmadığını, söz konusu dekorasyon işi kapsamında defolu olan kapıların değiştirileceğinin söylendiğini, fakat yama yapıldığını, ayrıca takılan süpürgeliklerin hatalı ve eksik olduğunu, elektrik işlerinin tamamlanmadığını, aksine müvekkili tarafından başka bir şirkete tamamlatıldığını, alçıpanların patladığını ve benzer bir kısım başka edimlerin de yerine getirilmediğini, bir çok işin müvekkili tarafından ikmâl edildiğini, yapılan işlerinse eksik ve ayıplı olduğunu belirterek belirterek davanın reddini savunmuştur..
 
 Mahkemece davanın kısmen kabul ve kısmen reddine karar verilmiş, karar davacı vekili tarafından yasal süresi içerisinde temyiz edilmiştir.
@@ -201,6 +227,8 @@ Taraflar arasında yazılı sözleşme bulunmasa da sözlü eser sözleşmesi il
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/1822 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/412080000)
 
 Davacı, 14.07.2011 tarihli satış vaadi sözleşmesi ile davalı şirketten bağımsız bölüm satın aldığını, ancak davalının sözleşme gereği edimini yerine getirmediğini ve dava tarihi itibari ile teslimi gerçekleştirmediğini, tüm edimlerini yerine getirmesine karşın teminat olarak verdiği 35.000,00 TL'lik senede dayanarak davalı şirket tarafından hakkında icra takibi başlattığını ve takibin haksız olduğunu ileri sürerek takip dosyasından dolayı davalıya 35.000,00 TL borçlu olmadığının tespitine ve davalı aleyhine % 20'den az olmamak üzere tazminata karar verilmesini istemiştir.
 
@@ -218,6 +246,8 @@ SONUÇ: Yukarıda 1.bentte açıklanan nedenle kararın BOZULMASINA …
 
 ## Yargıtay 3. HD 2018/312 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405644500)
+
 Davalı, cevap dilekçesinde; süresinde faturaya itiraz etmediğinden davanın zamanaşımı nedeniyle reddi gerektiğini; yapılan işlemin mevzuata uygun olduğunu savunarak; haksız ve yersiz açılan davanın reddini istemiştir.
 
 Mahkemece; bilirkişi raporunun Yargıtay denetimine elverişli olduğu görüldüğünden bilirkişi raporuna itibar edilerek, ayrıca her ne kadar davalı vekili tarafından sunulan Yargıtay kararında yapılandırma olduğu takdirde mahkemece karar verilmesine yer olmadığına kararının verilmesi gerektiği belirtilmiş ise de; söz konusu durumun 2011 yılında yürürlüğü giren 6111 sayılı yasanın 17.
@@ -230,6 +260,8 @@ SONUÇ: Yukarıda açıklanan esaslar göz önünde tutulmaksızın yazılı şe
 
 ## Yargıtay 15. HD 2018/225 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405802200)
+
 Davacı taraflar arasında sentetik yüzeyli futbol sahası yapımına ilişkin sözleşme bulunduğunu, işin yapılıp teslim edilmesine rağmen 2011 yılında ödenmesi gereken 40.621,61 TL alacağın ödenmediğini bu alacakla ilgili itiraz edilen faiz bölümü yönünden açtıkları itirazın iptâli davasının sürmekte olduğunu, 2012 yılında yapılması gereken 156.800,00 TL'lik ödemenin ise hiç yapılmadığını ve ... İcra Müdürlüğü'nün 2013/59 Esas sayılı dosyası ile yapılan icra takibinde borca itiraz edildiğini, itirazın haksız olduğunu belirterek itirazın iptâline takibin devamına ve icra inkâr tazminatına karar verilmesini istemiş, davalı; yapılan işte eksiklikler olduğu gibi işin sözleşmeye aykırı yapılması nedeniyle maddi zarar oluştuğunu ve sahanın kullanılamayacak hale geldiğini belirterek davanın reddini savunmuştur.
 
 …
@@ -241,6 +273,8 @@ Yukarıda yapılan açıklama ve sözü edilen kurallarla birlikte somut olay de
 SONUÇ: Yukarıda yazılı nedenlerle davalı-karşı davacı vekilinin temyiz itirazlarının kabulü ile hükmün temyiz eden davalı-karşı davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2017/7012 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/389582600)
 
 Davacı vekili, davacı tarafından davalı hakkında 14/05/2013 tarihli sözleşme gereğince ödenmeyen alacağın tahsili için ilamsız takip yapıldığını, takibe konu alacağın 127.723.00 TL'lik kısmına itiraz edildiğini, sözleşme veya imzaya itiraz olmadığını, davalının sözleşme gereğince peşin ödemesi gereken 50.000,00 TL'yi ödediğini geriye kalan 150.000,00 TL'nin ise ödemediğini ileri sürerek, icra takibine yapılan itirazın iptaline, davacı lehine icra inkar tazminatına hükmedilmesine karar verilmesi talep ve dava etmiştir.
 
@@ -255,6 +289,8 @@ Bu halde dava konusu alacakla ilgili, borçlunun 3. Kişi ve kurumlara yaptığ�
 SONUÇ : Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin tüm temyiz itirazlarının davacı vekilinin ise diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2017/5706 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/360700000)
 
 Davacı vekili; davacıya ait araç ile davalıların işleteni, sürücüsü ve trafik sigortacısı olduğu aracın trafik kazası yaptığını, kazanın oluşumunda davalı sürücünün kusurlu olduğunu, fazlaya dair hakları saklı kalmak kaydıyla şimdilik 3.000 TL değer kaybı ve 2.000 TL aracın onarım süresi zarfında kullanılamamasından kaynaklanan zararın olay tarihinden itibaren işleyecek faizi ile birlikte olmak üzere davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 

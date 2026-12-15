@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2025/466 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123600700)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 19.09.2020-06.07.2022 tarihleri arasında davalı Şirketin Almanya'daki şantiyesinde çalıştığını, haksız, bildirimsiz ve kötüniyetli olarak işten çıkartıldığını, işten çıkartıldığı gün usulüne uygun arabuluculuk başvurusu olmamasına rağmen, görüşme yapılmadan önce baskı, zorlama, korkutma ve aldatma ile iradesinin fesada uğratılarak müvekkiline ihtiyari arabuluculuk anlaşma tutanağı imzalattırıldığını, tutanağın davalı tarafından müvekkiline olduğu gibi şantiyedeki tüm işçilere de çeşitli baskı ve zorlama yapılarak imzalattırılmış olduğunu, müvekkili ile davalı Şirket arasında imzalanmış olan ihtiyari arabuluculuk anlaşma tutanağının hukuken hiçbir geçerliliği olmadığını ileri sürerek ihtiyari arabuluculuk tutanağının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -41,6 +43,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 h
 
 ## Yargıtay 9. HD 2024/9226 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053738600)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalıya ait yurt dışında bulunan işyerinde formen olarak çalıştığını, iş sözleşmesinin davalı işverence haklı bir sebebe dayanmaksızın feshedildiğini, akabinde davacıya çeşitli baskı ve zorlamalar yapılarak ihtiyari arabuluculuk tutanağı imzalattırıldığını belirterek söz konusu tutanağın iptali ile bir kısım işçilik alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -56,6 +60,8 @@ Yanılma veya aldatma sebebiyle ya da korkutulma sonucunda sözleşme yapan tara
 6325 sayılı Kanun'un 18 inci maddesinin beşinci fıkrasındaki açık hüküm nedeniyle, arabuluculuk anlaşma tutanağına bağlanan konularda sahtecilik, irade fesadı veya arabuluculuk sürecinde usulsüzlük iddiasında bulunarak dava açmak isteyen kimse; öncelikle müstakil bir arabuluculuk anlaşma tutanağının iptali davası açmalı, eğer tutanağın iptaline karar verilir ve bu karar kesinleşirse ancak bu kesinleşmeden sonra arabuluculuk anlaşma tutanağına konu hususlarda dava açılabilmelidir.
 
 ## Yargıtay 9. HD 2024/4042 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031420600)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 23.07.2013-14.04.2021 tarihleri arasında davalı asıl işveren ... Elektrik Dağıtım AŞ'ye (... AŞ) ait işyerinde alt işveren ...
 
@@ -78,6 +84,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; D
 
 ## Yargıtay 9. HD 2024/1941 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017771000)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 14.01.2014-14.04.2021 tarihleri arasında davalı asıl işveren Akdeniz Elektrik Dağıtım AŞ'ye (Akdeniz AŞ) ait işyerinde alt işveren Ak-Den Enerji Dağıtım ve Perakende Satış Hizmetleri AŞ (Ak-Den AŞ) bünyesinde muhasebe ve insan kaynakları biriminde çalıştığını, görevlerinin sözleşmeye aykırı şekilde sürekli genişletildiğini, 2021 yılı başından itibaren müvekkiline sürekli mobbing (psikolojik taciz) uygulandığını, 2021 yılı Ocak ayında davalı tarafından emsal çalışanlara ortalama %20 oranında zam yapılmasına rağmen müvekkiline bu zammın uygulanmadığını, davacının attığı e-postalarda bu baskılar nedeniyle ... sözleşmesinin dayanılmaz bir hâl aldığını dile getirdiğini, bunun üzerine davalının kıdem tazminatı adı altında bir kısım ödeme yapmayı kabul ettiğini, ancak bunun için Şirketle anlaşmalı olarak arabulucunun tutacağı anlaşma tutanağının imzalanmasını şart koştuğunu, müvekkilinin maddi durumu itibarıyla haklarını alabilmek için işverenin bu dayatmasını kabul ettiğini, davalının ... sözleşmesini sonlandırmasına rağmen aynı zamanda müvekkilinden baskı ile istifa dilekçesi aldığını, aynı gün 15.04.2021 tarihli arabuluculuk tutanağı tanzim
 edilerek imzalandığını, sonrasında kıdem tazminatı ödendiğini, müvekkilinden alınan istifa dilekçesi ile 15.04.2021 tarihli arabuluculuk anlaşma tutanağının geçersiz olduğunu ileri sürerek arabuluculuk anlaşma tutanağının geçersizliğinin tespiti ile kıdem ve ihbar tazminatları ile ücret, yıllık izin, fazla çalışma, hafta tatili, ... ... ve genel tatil ücreti alacaklarının davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -98,6 +106,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; d
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 ... Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2022/7792 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798223200)
 
 Davacı vekili dava dilekçesinde; davacının davalı işverenler Mütevelli ... İnş. ve ...İnş. Şirketleri bünyesinde 18.04.2014-19.05.2019 tarihleri arasında kesintisiz şekilde iş makinesi operatörü olarak çalıştığını, son ücretinin 2.750,00 TL olduğunu, öğle yemeklerinin işyeri tarafından karşılandığını ve iş sözleşmesinin 19.05.2019 tarihinde işveren tarafından haksız bir şekilde feshedildiğini ileri sürerek ihtiyari arabuluculuk son tutanağı ile anlaşma belgesinin hükümsüzlüğüne ve kıdem tazminatı, ihbar tazminatı, yıllık izin ücreti, fazla çalışma, hafta tatili ile ulusal bayram ve genel tatil ücreti alacaklarının davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -143,6 +153,8 @@ Talep eden vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 madd
 
 ## İzmir BAM 11. HD 2026/468 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200691400)
+
 Kanunda hilenin tanımına doğrudan yer verilmemiş ise de aldatma (hile); genel olarak bir kimseyi irade beyanında bulunmaya, özellikle sözleşme yapmaya sevk etmek için onda kasten hatalı bir kanı uyandırmak veya esasen var olan hatalı bir kanıyı korumak yahut devamını sağlamak şeklinde tanımlanır. Yanılma (hata) ise; irade ile beyan arasında istemeyerek meydana gelen bir uyumsuzluk hâlidir. Hatada yanılma, hilede ise kasıtlı olarak yanıltma söz konusudur.
 
 Aldatmanın (hilenin) varlığının kabulü için bazı şartların gerçekleşmesine ihtiyaç vardır: Birinci şart aldatma fiilidir. Aldatan şahıs diğerini yanıltmış (hataya düşürmüş) olmalıdır. Fakat karşı tarafın düştüğü bu yanılmanın esaslı olması gerekmez (6100 sayılı Kanun madde 36/1). Çünkü aldatan hiçbir surette korunmaya layık değildir. Aldatan, sözleşmenin yapılması ve özellikle görüşmeler sırasında, belirli konu ve hususlarda doğru olmayan bilgiler vermekte veya bazı hususları dürüstlük kuralına göre açıklaması gerekirken kasten gizlemektedir. İkinci şart; aldatma kastıdır. Aldatan, karşı tarafı sözleşme yapmaya ikna etmek için ona bilerek ve isteyerek (kasten) gerçek dışı beyanda bulunmuş olmalıdır. Başka bir deyişle, yalan söyleyende karşı tarafı aldatmak ve onun gerçeği bilmesi hâlinde yapmayacak olduğu bir sözleşmeyi yapmaya sevk etmek niyeti bulunmalıdır. Eğer bir kimse, bilmemesi ağır bir kusur teşkil etmesine rağmen, durumu bilmeden bir beyanda bulunmuş ise aldatma kastı yoktur. Üçüncü şart ise illiyet bağıdır. Sözleşme aldatma sonucu, onun etkisi ile yapılmalıdır.
@@ -154,6 +166,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 15. HD 2026/351 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201225200)
+
 Mahkemece 05.06.2024 tarihli karar ile; davacının her ne kadar; taraflar arasında 20/12/2022 tarihinde ... numaralı İhtiyari Arabuluculuk anlaşma tutunağının, davacı şirket yetkilileri tarafından özgür iradeleriyle imzalamadığı, hile ile ve korkutularak arabuluculuk sürecine ve imzalara zorlandıkları iddia edilmişse de; İhtiyari Arabuluculuk anlaşma tutunağında, taraflara arabuluculuk görüşmeleri ile ilgili taraflara bilgilendirme ve aydınlatma yapıldığı, söz konusu tutanağın taraflarca ve arabulucu tarafından ihtirazi kayıtsız imzalandığının görüldüğünü, İhtiyari Arabuluculuk Son Oturum Tutanağı başlıklı belgede; ihtiyari arabuluculuk görüşmelerinin 6325 sayılı Kanun 17.maddesi çerçevesinde 20/12/2022 tarihinde anlaşma ile sona erdiğinin yazılı olduğu, davacı vekilinin davacının iradesinin fesada uğratıldığı iddiasını ispata yarar delil dosyaya sunmadığı, tanık beyanlarınında tek başına iddiaların ispatına elverişli olmadığı, HMK' nun 190.maddesine göre ispat yükü kendi üzerinde olan davacı tarafın davasını ispatlayamadığı, gerekçesi ile davanın reddine karar verilmiştir.Davacı vekili istinaf dilekçesi ile; davacı şirketin, ...
 Şti. ile akdettiği anlaşma uyarınca inşaat işlerini fiilen ifa etmekte olup, davalı tarafın inşaata ilişkin herhangi bir katkısı veya faaliyeti bulunmadığını, buna rağmen taraflar arasında 20.12.2022 tarihinde düzenlenen ... sayılı ihtiyari arabuluculuk tutanağının, davacının tüm hak ve yetkilerini davalıya devretmeyi öngören, muvazaalı ve kanunun emredici hükümlerine açıkça aykırı bir belge niteliğinde olduğunu, tutanağın imzalanmasından önce taraflar arasında herhangi bir ticari veya hukuki ilişkinin mevcut olmadığını, davacı şirket yetkililerinin hile ve korkutma altında imzaya zorlandıklarını, bu suretle irade fesadına maruz kaldıklarını ve ayrıca tutanağın aşırı yararlanma (gabin) ile de sakatlandığını, bu durumun tanık beyanları ile ispatlandığını, belirterek; yerel mahkeme kararının kaldırılması için istinaf kanun yoluna başvurmuştur.Uyuşmazlık; 6098 sayılı Türk Borçlar Kanunun 470. ve devamı maddelerinde düzenlenen eser özleşmesinden kaynaklanmaktadır. Somut uyuşmazlıkta davacı vekili; davacı ile dava dışı ....
 
@@ -162,6 +176,8 @@ Mahkemece 05.06.2024 tarihli karar ile; davacının her ne kadar; taraflar aras�
 BAKIRKÖY 2. ASLİYE TİCARET MAHKEMESİ'nin 05/06/2024 tarih, 2023/569 Esas, 2024/607 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 8. HD 2026/26 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188160000)
 
 36 gereğince aldatma nedeniyle müvekkili şirketin iradesi sakatlandığından geçersiz olduğu ve müvekkilini bağlayıcı nitelikte olmadığı, davalının maluliyetinin bulunmadığına dair belgelerin davalı tarafça sunulmamış olmasının kasti bir davranış olduğu, müvekkili şirketin anlaşma tutanağı ile bağlı olmamasına rağmen Lüleburgaz Sulh Hukuk Mahkemesi tarafından söz konusu arabuluculuk tutanağına icra edilebilirlik şerhi işlenmesine ilişkin talep neticesinde verilen kararın İstanbul Bölge Adliye Mahkemesi 36. Hukuk Dairesi'nin 18.05.2022 tarihli 2022/1196 Esas ve 2022/1033 Karar sayılı ilamı ile kaldırıldığı, arabuluculuk tutanağının artık ilam niteliği taşımadığı hususlarına ilişkindir.Dava, arabuluculuk anlaşma tutanağının aldatma hukuki sebebine dayalı iradenin fesada uğratılması nedeniyle iptali ve anlaşma gereğince ödenen vekalet ücretinin iadesi istemine ilişkindir.6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18. maddesinin beşinci fıkrasında; "(Ek:
 12/10/2017-7036/24 md.) Arabuluculuk faaliyeti sonunda anlaşmaya varılması hâlinde, üzerinde anlaşılan hususlar hakkında taraflarca dava açılamaz." düzenlemesine yer verilmiştir.Bu düzenlemeyle kanun koyucu arabuluculuk anlaşma belgesindeki anlaşmanın iptal edilmesine ilişkin bir yasak getirmemiş olup hükmün amacı, arabuluculuk anlaşma belgesinin geçerli olması hâlinde aynı konularda dava açılamayacağının düzenlenmesidir. 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu 3. maddesinde “Taraflar, arabulucuya başvurmak, süreci devam ettirmek, sonuçlandırmak veya bu süreçten vazgeçmek konusunda serbesttirler.” düzenlemesine yer verilerek, arabulucuya başvurunun, sürecin devamının ve sonlanmasının iradiliğinden bahsedilmektedir. Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu Yönetmeliği m. 5/1'e göre taraflar bu sürecin içine zorla dahil edilemezler. İradilik ilkesi ihlal edilen arabuluculuk görüşmeleri ve bu doğrultuda düzenlenen tutanaklar, taraflardan birinin gabine uğramasına sebebiyet vereceği veya zarar uğratacağından arabuluculuk kurumunun kötüniyetle kullanılmasının önüne geçmek açısından bu maddeler kanun koyucu tarafından düzenlenmiştir.
@@ -175,6 +191,8 @@ Fiil ehliyetsizliği, irade fesadı gibi iddialar somut bir şekilde kanıtlanab
 
 ## İstanbul BAM 12. HD 2025/1653 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180237600)
+
 Yani borçlunun şirket sahibi olması ile ilgili bir sorunu yoktur ancak her nedense sıra kendi borçlarını ödemeye gelince ödemelerden kurtulmak için uğraş verdiklerini belirterek kararın kaldırılarak ihtiyati haciz kararı verilmesini talep etmiştir.Dosya kapsamından tarafların arabulucu sürecinde; talep edenin şirket paylarının davalıya devri hususunda anlaştıkları; davacının paylarının 1.020.000-USD bedelle devir edileceği, bedelin 15.12.2025 'tarihinde 200.000- USD olarak başlamak ,son taksidi 15.12.2027 tarihinde 200.000-USD olarak ödeneceği ve her bir taksit tutarınca senet verildiği, senetlerin ilkinin 15.12.2025 tarihi olduğu ancak, hisse devir bedelinden önce günü gelen tutanağın 17 bendindeki cari hesap borcunun ödenmediği, şirket muhasebecisinin mailinde ekonomik zorluk yaşadıklarını bildirerek ellerinde ki üç adet ileri tarihli çekin gönderilebileceğini bildirdiği, ancak ihtiyati haciz isteyenin bu teklifi kabul etmeyerek icra takipleri başlattığı, ardından arabulucu anlaşma tutanağının iptali için dava açtığı anlaşılmaktadır.İlk derece mahkemesince talep konusu alacağın faturaya dayalı olduğu; talep konusu alacakların başka mahkemelerde dava konusu edildiği, senetlerin
 günü gelmediği belirtilerek ihtiyati haciz talebinin reddine karar verilmiştir. İhtiyati haciz talebi anlaşma tutanağında yazılı hisse devir bedeline ilişkin olup; başka mahkemelerde görülen davalar ise hisse devir bedelinde önce ödeme günü gelen cari hesap alacağıdır. Alacaklının talebi muaccel olmayan alacaklara ilişkin olup, İİKnın 257-2 maddesi "vadesi gelmemiş borçtan dolayı yalnız aşağıdaki hallerde ihtiyati haciz istenebilir: 1 – Borçlunun muayyen yerleşim yeri yoksa; 2 – Borçlu taahhütlerinden kurtulmak maksadiyle mallarını gizlemeğe, kaçırmağa veya kendisi kaçmağa hazırlanır yahut kaçar ya da bu maksatla alacaklının haklarını ihlâl eden hileli işlemlerde bulunursa;" şeklinde düzenlenmiştir.Mahkemece senetlerin günü gelmediği belirtilmiş ise de; günü gelmeyen senetler nedeniyle ihtiyati haciz talep koşulları, bu yolda sunulan deliller incelenip değerlendirilmediği gibi; gerekçede somut taleple ilgisiz tespitlere yer verilmiştir.
 
@@ -183,6 +201,8 @@ günü gelmediği belirtilerek ihtiyati haciz talebinin reddine karar verilmişt
 İhtiyati haciz talep eden vekilinin istinaf başvurusunun kabulüne, İstanbul Anadolu 11. Asliye Ticaret Mahkemesinin 2025/1049 D.İş esas - 2025/1082 D.İşkarar sayılı 04/09/2025 tarihli kararının HMK 353(1)a-6 gereği KALDIRILMASINA …
 
 ## İstanbul BAM 15. HD 2021/1508 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677151000)
 
 Bu sözleşme kapsamında devam eden süreçte taraflar arasında yaşanan anlaşmazlık üzerine arabuluculuk yoluna başvurulmuş ve bunun neticesinde de taraflar arasında Ankara Arabuluculuk Dairesi'nin 2020/15765 Büro Dosya No, 2020/132513 Arabululucuk Dosya nolu arabuluculuk anlaşma tutanağı imzalanmıştır.İhtiyati haczi düzenleyen İ.İ.K.'nın 257. maddesi uyarınca, rehinle temin edilmemiş ve vadesi gelmemiş bir para borcunun alacaklısı, borçlunun yedinde veya 3. şahısta olan menkuller ve gayri menkul mallarını ve alacaklarıyla diğer haklarını ihtiyaten haczettirebileceği, borçlunun muayyen ikametgahı yoksa veya borçlu taahhütlerinden kurtulmak maksadıyla mallarını gizlemeye kaçırmaya veya kendisi kaçmaya hazırlanır yahut kaçar ya da bu maksatla alacaklının haklarını ihlal eden hileli işlemlerde bulunursa, borcun vadesi gelmemiş olsa bile ihtiyati haciz istenebileceği düzenlenmiştir. İ.İ.K.'nın 258. maddesine göre, ihtiyati haciz talep eden, öncelikle dilekçesinde dayandığı ihtiyati haciz sebebini açıkça belirtmek ve davanın esası yönünden kendisinin haklılığını yaklaşık olarak, yasal delillerle ispat etmek zorundadır.Dosya kapsamı değerlendirildiğinde;
 İstinaf dilekçesinde arabuluculuk anlaşma belgesinde "... 01/05/2021 tarihine kadar REDCO Proses...'e sözleşme bedelinin KDV dahil fiyatının bakiye kalan %20'si olan 705.286,00 TL ödeneceği..." hususunun kararlaştırıldığı ve şarta bağlanmadığı belirtilmiş ise de, tutanağın alıntı yapılan ilgili kısmı incelendiğinde o kısımda yazılan metnin "Söz konusu teslim edilen malzemeler en geç 01.04.2021 tarihinde sözleşme ve şartnameye uygun olarak monte edilerek çalıştırılacak. Çalıştırıldıktan 1 ay sonra is 1(bir) ay sonra 01.05.2021 tarihine kadar, sözleşme bedelinin KDV dahil fiyatının bakiye kalan %20'si olan 705.286,00 TL, ...Teknolojileri A.Ş.'nin toplam bedelin %10'u karşılığı şahsi cirolu teminat çekin verilmesine müteakip ....A.Ş.'nin banka hesabına ödenecektir." şeklinde olduğu görülmüştür.

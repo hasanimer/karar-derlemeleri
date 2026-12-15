@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2013/7487 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/523229700)
+
 Davacı vekili, kooperatif ortağı olan müvekkilinin yönetim kurulunun almış olduğu bir karar ile ortaklıktan çıkarıldığını, davacının site içinde bir taşınmazı olduğunu, ayrıca kooperatifçe yapımına başlanan ve inşaatı devam eden ek dükkanlardan hissesine düşen tapusu henüz olmayan bir dükkanı da olup dükkanı satmak amacı ile oğlu...'na vekaletname verdiğini, oğluna verdiği vekaletnameye dayanılarak tüm hakları ile birlikte kooperatif ortaklığının da dükkan alıcısı olan ....u'na devredildiğini, verilen vekaletnamenin bu yönde bir yetki içermediğini ileri sürerek, ortaklıktan çıkarılmasına ilişkin kararın iptal edilmesini ve yeniden ortaklığa kaydının yapılmasına karar verilmesini talep ve dava etmiştir.
 
 Davalı, davaya cevap vermemiştir.
@@ -37,6 +39,8 @@ rapor alınıp, sonuç olarak davacının talebinin TMK'nın 2. maddesine uygun 
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/7483 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/523213300)
 
 Davacı vekili, müvekkili kooperatifin ortağı olan davalının, 1.800,00 TL anapara ve 6.369,00 TL faiz borcunu ödememesi üzerine hakkında alacağın tahsili için icra takibi yapıldığını, davalının 5.946,00 TL'lik faiz kısmına itiraz ettiğini ileri sürerek, itirazın iptali ile %40 icra inkar tazminatının tahsilini talep ve dava etmiştir.
 
@@ -56,6 +60,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalının temyiz itirazlarının kab
 
 ## Yargıtay 23. HD 2013/5963 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/482288800)
+
 Davacı, davalı kooperatiften peşin ödemeli üye olarak konut satın aldığını, ancak kendisinin katılmadığı ....05.2011 tarihinde yapılan genel kurul toplantısında ... no'lu başlıkla alınan kararla ....000,00 TL borçlandırıldığını, ferdileştirme işleminin 2007 yılında yapıldığını, genel kurul toplantısı için çağrı yapılmadığını ve itirazların deftere işlenmediğini ileri sürerek, ....05.2011 tarihinde yapılan genel kurul toplantısında alınan ... no'lu kararın kendisi yönünden yok hükmünde olduğunun tespiti ile iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının davayı bir aylık süre geçtikten sonra açtığını, ilgili karar alınırken davacının muhalefet şerhi koydurmadığını, alınan kararın yasaya ve anasözleşme hükümlerine uygun olduğunu savunarak, davanın reddini istemiştir.
@@ -71,6 +77,8 @@ yokluk sebeplerinden herhangi biri olmadığı halde genel kurulun ilgili maddes
 SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle, davalı vekilinin diğer temyiz itirazlarının reddine, (...) numaralı bentte açıklanan nedenlerle, temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/732 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/473431700)
 
 Davacı vekili, müvekkili hakkında kooperatif anasözleşmesinde emredici bir kural bulunmamasına rağmen ... İlçesinde tarımsal faaliyette bulunmadığı gerekçesiyle verilen davalı kooperatif ortaklığından çıkarılmasına dair kararın tebliğ edilmediğini ileri sürerek, ihraç kararının iptaline, ortaklıklarının devamına karar verilmesini talep ve dava etmiştir.
 
@@ -90,6 +98,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2012/540 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/566850900)
+
 Davacı vekili, ortağı olduğu kooperatifin 21.03.2009 tarihli genel kurulunda, yönetim ve denetim kurulunun ibrası, bilanço ve gelir gider hesaplarının onaylanmasına ilişkin 6. maddenin, yasa, anasözleşme ve iyi niyet kurallarına aykırı olduğunu, bilanço ve gelir gider hesaplarının 1163 sayılı Kanun’un 24. maddesi gereğince toplantı tarihinden en az 15 gün önce ortakların incelemesine sunulmadığını, bilanço ve gelir gider hesaplarının ortakların anlamayacağı şekilde düzenlendiğini, gelirlerin nereden elde edildiği ve harcamaların nereye yapıldığının anlaşılamadığını, yönetim ve denetim kurulu faaliyet raporlarının gerçeği yansıtmadığını ileri sürerek, anılan genel kurulun 6. maddesindeki bilançonun onaylanması, yönetim ve denetim kurulunun ibrasına ilişkin kararın iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının iddialarının doğru olmadığını savunarak, davanın reddini istemiştir.
@@ -104,6 +114,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı vekilinin tüm te
 
 ## Yargıtay 23. HD 2011/61 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/565199100)
+
 Davacı, denetim kurulu üyesi olduğu ...Konut Yapı Kooperatifinin, üyelerinin istifaları nedeniyle dört ortaklı kaldığını, organları oluşmadığından münfesih duruma geldiğini, duruma düştüğünü, menkul ve gayrımenkulünün bulunmadığını ileri sürerek, anılan kooperatifin münfesih olduğunun tespiti ile ticaret sicilinden kaydının silinmesine karar verilmesini talep ve dava etmiştir .
 
 Mahkemece, kooperatifin feshini talep etme hakkının Sanayi ve Ticaret Bakanlığında olduğu gerekçesiyle aktif husumet ehliyeti olmayan davacının açtığı davanın reddine karar verilmiştir.
@@ -117,6 +129,8 @@ Bu durumda, mahkemece, davacıya feshini istediği kooperatife husumet yöneltme
 SONUÇ: Yukarıda açıklanan nedenlerle, davacının temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 20. HD 2008/11603 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/896582300)
 
 Red edilen Hakim ... (...)’ın 15.05.2008 tarihli duruşmada ve 21.05.2008 tarihli mütalaa yazısında ;” red talebinin yerinde olmadığı ancak davalı tarafın Bakanlık nezdinde yaptığı şikayet nedeniyle dosyanın müfettiş soruşturmasına alındığı ve dosyanın duruşma aralığında devamlı müfettişte kaldığı, dosyayı sağlıklı olarak inceleyemediği,ileride verilecek kararın davalı kooperatifin tüm üyelerinin değişik kesimlerinde güven yaratmayacağı,bu nedenlerle davadan çekindiğine ilişkin “ görüşü üzerine dosyayı inceleyen merci hakimliğince reddi hakim talebinin reddine ve H.Y.U.Y.’nın 36. maddesi gereğince 500,00.- YTL para cezasının red talebinde bulunandan alınmasına , hakimin davaya bakmaktan çekinmesinin ise yerinde olduğuna karar verilmiş, hüküm davacı vekili tarafından hakimin davaya bakmaktan çekinmesinin yerinde olduğuna ilişkin kısım yönünden süresinde temyiz edilmiştir.
 
@@ -218,6 +232,8 @@ Eldeki davanın; davacı kooperatif yetkilileri yönünden yapılan şikayetler 
 …
 
 ## İstanbul BAM 17. HD 2026/151 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193220700)
 
 Davacı vekili dava dilekçesi ile; davalı ... ve müteveffa ...'a ait arsa üzerinde davalı kooperatifin yapacağı kat karşılığı inşaat için müvekkili yapı denetim şirketi ile 19.03.2004 tarihinde yapı denetim hizmet sözleşmesi düzenlendiğini, 25.03.2004 tarihinde yapı ruhsatı alınması ile fiilen inşaatın başladığını ve müvekkili şirketin yapı denetim hizmeti vermeye devam ettiğini, hakedişlerinin ödenmemesi üzerine belediyeye yaptıkları başvuru sonucunda, .....
 

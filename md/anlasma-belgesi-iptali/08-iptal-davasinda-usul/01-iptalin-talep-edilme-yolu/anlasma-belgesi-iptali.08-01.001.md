@@ -32,6 +32,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2025/9369 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175881200)
+
 Davalı vekili cevap dilekçesinde; davacının müvekkili şirket nezdinde iş akdi ile çalışan bir işçi olmadığını, davacının davalı aleyhine tazminat davası ikame etmeden önce ... Valiliği aleyhine Kocaeli 1.
 
 …
@@ -57,6 +59,8 @@ Anlaşma belgesinin geçersizliğini ileri süren taraf, bu belgenin iptalini ay
 
 ## Yargıtay 9. HD 2025/8679 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198533400)
+
 Davacı vekili dava dilekçesinde; davalı Şirketin dava dışı ... Telekomikasyon Dış Ticaret Ltd. Şti.nin alt işvereni olarak Antalya-Burdur-Isparta bölgesindeki faaliyetlerinde çalışmak üzere müvekkilini işe aldığını, dava dışı Şirketin iş ilişkisinin 02.10.2019 tarihinde sona ermesi üzerine davalı Şirket tarafından müvekkilinin de aralarında olduğu yaklaşık 150 kadar çalışanın iş sözleşmesine son verdiğini, 02.10.2019 tarihinde müvekkilinin davalı Şirket yöneticileri ve insan kaynakları yetkililerinin bulunduğu ...
 
 …
@@ -77,6 +81,8 @@ Bu açıklamalara göre somut olay değerlendirilecek olursa; davacı vekili dav
 
 ## Yargıtay 9. HD 2025/7562 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204081000)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalıların Ukrayna'daki işyerinde 15.05.2020-15.12.20 20... .03.2021-10.12.2021 tarihleri arasında topograf olarak çalıştığını, iş sözleşmesi sonlandırılırken baskı altında toplu olarak evrak imzalatıldığını, inceleme imkânı tanınmadığını, evrakları imzalamadan pasaport ve diğer belgelerin verilmeyeceğinin belirtildiğini, davacının arabuluculuk belgesi imzaladığından dahi haberdar olmadığını ve anlaşma belgesinde hiçbir bedel olmadığını, müvekkilinin hiçbir suretle fizikî olarak arabuluculuk toplantısına katılmadığını, arabulucu ile görüşmediği ve arabulucu tarafından telefon vasıtasıyla aranmadığını, müvekkilinin hiçbir alacak almayarak anlaşmasının olağan olmadığını, işverence arabuluculuk tutanağının ibra vasfına sokulmaya çalışıldığını, tüm bu nedenlerle arabuluculuk anlaşma belgesinin geçersiz olduğunu, iş sözleşmesinin işveren tarafından ihbarsız ve tazminatsız olarak haksız feshedildiğini, işçilik alacaklarının ödenmediğini ileri sürerek ihtiyari arabuluculuk son tutanağının (anlaşma belgesinin) iptali ile kıdem tazminatı, ihbar tazminatı, ücret, yıllık ücretli izin, fazla çalışma, hafta tatili, ulusal bayram ve genel tatil
 ücreti alacaklarının davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -93,6 +99,8 @@ Yukarıda açıklanan ilke ve esaslara göre somut olay değerlendirildiğinde; 
 \- 6325 sayılı Kanun'un 18/5 açık hükmü nedeniyle, arabuluculuk anlaşma tutanağına bağlanan konularda sahtecilik, irade fesadı veya arabuluculuk sürecinde usulsüzlük iddiasında bulunarak dava açmak isteyen kimse öncelikle müstakil bir arabuluculuk anlaşma tutanağının iptali davası açmalı, eğer tutanağın iptaline karar verilir ve bu karar kesinleşirse ancak bu kesinleşmeden sonra arabuluculuk anlaşma tutanağına konu hususlarda dava açılabilmelidir.
 
 ## Yargıtay 9. HD 2025/5683 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172918900)
 
 Davacı vekili asıl dava dilekçesinde; müvekkilinin 15.02.2016-20.12.2016 ve 25.01.2019-31.08.2019 tarihleri arasında alt işveren ... Şirketinin olduğu ... Şirketine ait hastane inşaatında ve 27.09.2019-30.08.2020 tarihleri arasında yine ...
 
@@ -116,6 +124,8 @@ Diğer taraftan anlaşma belgesinin geçersizliğinin tespitine ilişkin bir dav
 
 ## Yargıtay 9. HD 2025/4852 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175650200)
+
 Davacı vekili asıl dava dilekçesinde; müvekkilinin 1987-2021 tarihleri arasında aralıklı şekilde davalı işveren nezdinde tır şoförü olarak çalıştığını, ücretlerinin ödenmemesi, primlerin düşük ücretten yatırılması ve psikolojik taciz (mobbing) uygulanması nedeniyle davacının iş sözleşmesini 05.01.2021 tarihinde haklı nedenle feshettiğini, işten ayrılışı sırasında baskıyla ve bir kısım alacaklarının ödeneceği taahhüt edilerek içerikleri okutulmadan bir kısım evraklar imzalatıldığını, işten ayrılmasının ardından dava açmadan önce arabulucuya başvurulduğunda, davalı tarafından aralarında, daha önce ihtiyari arabuluculuk anlaşma tutanağı düzenlendiğinin belirtildiğini, ihtiyari arabuluculuk tutanağı düzenlenip düzenlenmediğinin taraflarınca bilinemediğini, zira davacının bilerek ve isteyerek böyle bir faaliyet içerisinde bulunmadığını, imzalanmışsa eğer, tutanağın imzalanması sırasında davacının irade fesadına uğratıldığını, davacının hizmet süresi itibarıyla 200.000,00 TL'nin üzerinde alacağı bulunduğunu, cüzi bir alacağı olmadığını ileri sürerek kıdem tazminatı, prim alacağı, yıllık ücretli izin, fazla çalışma, hafta tatili, ulusal bayram ve genel tatil ücreti alacaklarının davalıdan
 tahsilini, birleşen dava dilekçesinde ise; davalı ile davacı arasında düzenlenmiş olan 05.01.2021 tarihli ihtiyari arabuluculuk tutanağının iptalini talep etmiştir.
 
@@ -135,6 +145,8 @@ Anlaşma belgesinin geçersizliğinin tespiti alacak davasında ön sorun olarak
 
 ## Yargıtay 9. HD 2024/9582 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054543000)
+
 Davacı vekili dava dilekçesinde; davacının davalıya ait Kuveyt'teki işyerinde 07.07.2018-11.12.2019 tarihleri arasında kalıp ustası olarak 1.600,00 USD ücretle çalışmakta iken işverence iş sözleşmesinin feshedildiğini, davacının işçilik alacaklarını tahsil edebilmesini engellemek amacıyla davacının iradesinin fesada uğratılarak, kamu düzenine ve mevzuata aykırı 11.12.2019 tarihli arabuluculuk anlaşma belgesi imzalatıldığını, davacıya son ay ücreti dâhil işçilik alacaklarının arabuluculuk anlaşma belgesini imzalaması hâlinde ödeneceğinin aksi takdirde bir ödeme yapılmayacağının söylendiğini, davacının belgeyi imzalamak zorunda kaldığını, arabuluculuk görüşmelerinin toplu şekilde yapıldığını, toplantıya işçilerin 5'er kişi alındığını, işçilere aynı anda evrakın imzalatıldığını, arabuluculuk anlaşma belgesinin geçerli olmadığını belirterek kıdem ve ihbar tazminatı ile yıllık izin, fazla çalışma, hafta tatili, ulusal bayram ve genel tatil ücreti alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -150,6 +162,8 @@ Somut olayda davacı taraf, ihtiyari arabuluculuk anlaşma belgesinin geçersizl
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/6249 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088904700)
 
 Davalı vekili cevap dilekçesinde; davacının üzerinde kayıtlı taşınmaz mallara, kara, deniz ve hava ulaşım araçlarına, banka ve diğer mali kurumlardaki her türlü hesaba, gerçek veya tüzel kişiler nezdindeki her türlü hak ve alacaklara, kıymetli evraka, ortağı bulunduğu şirketteki ortaklık paylarına, kiralık kasa mevcutlarına ve diğer mal varlığı değerlerine el konulmasına karar verildiğini ve müvekkili şirkete TMSF'nin kayyım olarak atandığını, TMSF tarafından muhtelif tarih ve sayılı kararlarıyla davacının mal varlığı değerlerine de kayyım temsilciliklerine atanan kurul üyelerinin atandığını, adı geçen kayyımlar tarafından yapılan arabuluculuk başvurusunun konusunun ise bir başka yargı kararına dayandığını, müvekkili şirket nezdinde 2014-2015-2016 ve 2017 yıllarında çeşitli tarihlerde Türk Lirası ve döviz cinsinden belirlenen bedellerle hisse devirleri yapıldığını ve hisse devirleri neticesinde şirketlerin ortaklık yapılarının değiştirildiğini, bazı grup şirketlerine ait ortaklık paylarının devrinde, hisse devrini yapan ortakların söz konusu devirden kaynaklanan alacaklarını borçlu oldukları şirketlere temlik ettiklerinin belirlendiğini, anlaşmalara taraf olan şirketler nezdinde
 çeşitli tarihlere gerçekleştirilen hisse devirlerine ilişkin olarak İstanbul 12.
@@ -172,6 +186,8 @@ VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekili
 
 ## Yargıtay 9. HD 2023/4821 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/924584700)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 02.08.2005-19.08.2015 tarihleri arasında davalının ...'daki işyerinde, 29.08.2015-09.01.2017 tarihleri arasında ise Arabistan'daki işyerinde net 7.500 SAR ücretle üç öğün yemek ve barınmanın işverence karşılanmak suretiyle çalıştığını, çalışmasının haftanın 7 günü 07.00-21.00 arası devam ettiğini, dinî bayramların ilk günü hariç tüm ... bayram ve genel tatil günlerinde çalıştığını, ... sözleşmesi işveren tarafından haksız nedene dayalı olarak feshedilmesine rağmen kıdem ve ihbar tazminatları ile bir kısım işçilik alacaklarının ödenmediğini ileri sürerek kıdem ve ihbar tazminatı, fazla çalışma, hafta tatili ile ... bayram ve genel tatil ücreti alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -192,6 +208,8 @@ Bu durumda mahkemece anlaşma belgesinin geçersizliğinin aynı Kanun’un 164 
 
 ## Yargıtay 5. HD 2017/13702 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/373198900)
+
 Mahkemece, asıl davanın açılmamış sayılmasına, birleşen davanın ise kısmen kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
 
 Dosyada bulunan kanıt ve belgelere, göre taraflar arasında anlaşma tutanağı düzenlenerek kamulaştırma bedeli davalıya ödenmiş ve bina davalı idare tarafından yıkılmış ise de, süresi içinde davacı tarafından idare mahkemesince kamulaştırma işleminin iptali için dava açıldığı ve bu aşamada davalı idare tarafından kamulaştırma işlemi kesinleşmeden kamulaştırma işleminden vazgeçtiği 2942 sayılı Kamulaştırma Kanununun 21. maddesine göre de kamulaştırma kesinleşmeden kamulaştırmanın her safhasında kamulaştırmadan tek taraflı olarak vazgeçilebileceğinden, davalılara ödenen çekişmesiz bedelin dava tarihinden itibaren yasal faizi ile birlikte tahsiline karar verilmesinde bir isabetsizlik görülmemiştir.
@@ -201,6 +219,8 @@ Dosyada bulunan kanıt ve belgelere, göre taraflar arasında anlaşma tutanağ�
 Davalı- karşı davacı vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 5. HD 2014/9819 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/300170200)
 
 Dava, kamulaştırmadan vazgeçme kararının iptali istemine ilişkindir.
 

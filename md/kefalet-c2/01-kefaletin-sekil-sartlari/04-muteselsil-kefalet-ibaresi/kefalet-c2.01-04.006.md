@@ -36,6 +36,8 @@ Tarafından imzalanmamış olup sadece davacı ... tarafından borçlu ve/veya m
 
 ## İstanbul BAM 14. HD 2021/1441 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715631800)
+
 Davacı vekili, davasında özetle; müvekkillerinden ...'un davalı bankanın Tarsus Şubesinden kullanmış olduğu ticari kredi hesabını taahhüt ettiği taksitlerin ödenmesinde temerrüte düşmesi nedeniyle tarafına ihtarname gönderildiğini, ardından diğer müvekkili ...'a da aynı noterlik vasıtasıyla ihtarname gönderildiğini, ....'un maliki bulunduğu ve aynı davalıdan temin ettiği kredi ile satın aldığı ... plakalı aracının icra takibindeki alacağına mahsuben davalı tarafından 39.000,00 TL bedelle satın alındığını ve borcun kısmen eda edildiğini, ancak alacaklı görünen davalının yüksek oranla ticari faiz ile birlikte hakkaniyete aykırı bir usul izlediğini, müvekkili ...'un söz konusu kredilerde kendisini borçlandıran herhangi bir imzasının olmadığı halde onun hakkında da aynı konuda icra takibi başlatılmış olduğunu belirterek, öncelikle İstanbul 14.
 
 …

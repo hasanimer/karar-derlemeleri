@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2024/6451 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089262900)
+
 Davalılar vekili cevap dilekçesinde; taraflar arasındaki ortaklık ilişkisinin, müvekkillerinin hisselerini 11.12.2017 tarihli "Limited Şirket Pay Devri Sözleşmesi" ile ... ...'e devri ile sona erdiğini, ilgili sözleşmede de hisselerin devrinin ve tarafların yükümlülüklerinin açıkça belirtildiğini, iddia olunan alacakların zamanaşımına uğradığını, kuruluş esnasında gerekli tüm masraf ve muhasebe ücretlerinde ... ...'ün herhangi bir katkısının olmadığını, müvekkilleri ... ve ... tarafından karşılandığını, yine söz konusu tesis ile ilgili tüm projelerin müvekkilleri tarafından hazırlatılıp, tüm masrafların yapıldığını, kuruluşun akabinde öncelikle mülkiyeti davacıya ait taşınmazı şirket adına davacıdan tapuda resmi şekilde satın aldıklarını, taşınmazın ıslah edildiğini, ... ...'ün herhangi bir katkısının olmadığını, bu kapsamda bedelin karşılanmasını teminen krediler çekildiğini, kuruluş aşamasındaki masrafların tamamının ... ... ve ... tarafından yapıldığını, ... ...'ün usulsüz işlemler yaptığını, şirkete hiçbir katkı sağlamadığını, uyuşmazlıklar neticesinde 11.12.2017 tarihli sözleşme ile resmi şekilde hisse payı devri sözleşmesinin gerçekleştirildiğini ve mevcut davalardan
 karşılıklı feragat edildiğini, iddia edildiği gibi şirketin müvekkilleri tarafından boşaltılması gibi bir durumun mevzu bahis dahi olmadığını, basiretli bir tacir gibi hareket etmesi gereken ... ...'ün gelinen süreçte hisse devrinden önce ayrıntılı şekilde değerlendirerek resmi olarak devir aldığını, iddialarının hukuki dayanağının bulunmadığını savunarak davanın reddine karar verilmesini istemiştir.
 
@@ -35,6 +37,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 6. HD 2024/5077 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112753500)
+
 İlk Derece Mahkemesi kararına karşı davacılar ... ve ... vekilince istinaf yoluna başvurulması üzerine, Bölge Adliye Mahkemesince başvurunun kabulü ile İlk Derece Mahkemesi hükmü kaldırılarak yeniden esas hakkında hüküm kurulmak suretiyle davacı ... yönünden karar verilmesine yer olmadığına, davacı ... yönünden dava dosyasının işlemden kaldırılmasına, davacılar ... ve ... yönünden davanın kabulü ile davalı kooperatiften çıkarılmalarına ilişkin 02.04.2017 tarihli Olağan Genel Kurul Toplantısının 9 no'lu kararının iptaline karar verilmiştir.
 
 …
@@ -48,6 +52,8 @@ Yine davacı ... 23.05.2019 tarihinde kooperatif hissesini devir ile ortaklıkta
 SONUÇ: Yukarıda açıklanan nedenlerle, İstanbul Bölge Adliye Mahkemesi 45. Hukuk Dairesi kararına ilişkin, davacılar vekilinin ve davalı kooperatif vekilinin temyiz sebeplerinin kabulü ile sonucu itibariyle doğru olan İstanbul Bölge Adliye Mahkemesi 45. Hukuk Dairesi kararın gerekçesi değiştirilerek ve hüküm fıkrasının 5 numaralı bendinde yer alan "5-Davacılardan ... ve ... yönünden açılan davanın KABULÜ, ibaresinden sonra gelen kısımlar çıkarılarak yerine "davalı kooperatifin 02.04.2017 tarihli Olağan Genel Kurul Toplantısının 9 no'lu kararının MUTLAK BUTLAN İLE MALUL OLDUĞUNUN TESPİTİNE" ibaresi yazılmak suretiyle kararın DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 6. HD 2024/4195 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111862000)
 
 Davacılar vekili; davacıların davalı kooperatifin ortakları olduğunu, İzmir'in Dikili ilçesindeki kooperatif arsasının 2013 yılında satılması akabinde elde edilen bedelin 88 ortağın arsa paylarına konut inşası için kullanıldığını, davacıların da aralarında olduğu 72 ortak hissesi için hiçbir harcama yapılmadığını, davalı kooperatifin 11.11.2018 tarihli tasfiye genel kurulunda bahsi geçen satış nedeniyle tespit edilecek denkleştirme payının satış tarihindeki paydaşlara ödenmesi yönünde komisyon kurulmasına karar verildiğini, davacıların ortaklıklarına bağlı hisseleri tüm aktif ve pasifleriyle devralmış olmaları nedeniyle satıştan gelen bedelin güncel değerinin davacılara ödenmesinde yasal zorunluluk bulunduğunu ileri sürerek, arsa satışından gelen bedelin güncel değerinin denkleştirme payı olarak her bir davacı için şimdilik 100,00 TL olmak üzere davalıdan tahsilini talep etmiş, bilahara talebini her bir davacı için 900,00 TL olarak ıslah etmiştir.
 
@@ -71,6 +77,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, İlk Derece Mahkemesi kararı ile bu k
 
 ## Yargıtay 6. HD 2024/2660 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091938200)
+
 İlk derece mahkemesince; kooperatif üyeliğinin tespiti davasında yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
 …
@@ -80,6 +88,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 SONUÇ: Yukarıda açıklanan nedenlerle İstanbıul Bölge Adliye Mahkemesi 17. Hukuk Dairesi kararına ilişkin davacı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 7. HD 2024/2471 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052043400)
 
 Davacılar vekili; ortaklığın giderilmesine konu 1 parsel sayılı taşınmazda bulunan üç katlı betonarme binanın müvekkili ... tarafından, iki katlı betonarme binanın ise müvekkili ... tarafından inşa edildiğini ileri sürerek muhdesatın mülkiyetinin müvekkillerine ait olduğunun tespiti ve tapuya gerekli şerhlerin düşülmesine karar verilmesini istemiştir …
 
@@ -96,6 +106,8 @@ Türk Medeni Kanunu'nda düzenlenen, taşınmazın heyelan bölgesinde kalması 
 Davacılar vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2024/2074 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095354400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin peşin paralı devirle D Blok 23 ve 30 no.lu dairelerin kooperatif üyeliğini devraldığını, davalı kooperatifin iflas ettiğini, müvekkilinin kooperatife karşı tüm yükümlülüklerini yerine getirdiğini ileri sürerek, dava konusu iki taşınmazın iflas masasından çıkartılarak müvekkili adına tesciline karar verilmesini talep etmiştir.
 
@@ -115,6 +127,8 @@ Bölge Adliye Mahkemesince yapılan değerlendirmeye yönelik sonucu itibarıyla
 
 ## Yargıtay 6. HD 2024/1699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094876800)
+
 İlk derece mahkemesince, kayıt kabul davasında davacının İİK'nın 198. maddesi uyarınca tapu iptali ve tescil isteyemeyeceği, ancak davacı kooperatif ortağının terditli taşınmazın bedelinin tahsili isteminin, 1163 sayılı Kooperatifler Kanunu'nun 98. maddesi yollamasıyla, dava tarihi itibariyle yürürlükte bulunan 6102 sayılı TTK'nın 379. ve 480/3. maddeleri kapsamında bir alacak olmayıp, iflas masasına kaydı mümkün alacaklardan olduğu, dava tarihi itibariyle davacının müflis kooperatife borcu olmadığından adına tahsis edilen taşınmazın iflasın açılma tarihindeki bedelini ve iflas masasına başvuru tarihine kadar geçen sürede işleyecek yasal faiziyle birlikte talep etmekte haklı olduğu gerekçesiyle tapu iptal tescil talebinin reddine, toplam 133.048,77 TL alacağın masaya kayıt ve kabulüne karar verilmiştir.
 
 …
@@ -126,6 +140,8 @@ Kooperatifler Kanunu'nun 98. maddesinde "bu kanunda hüküm bulunmayan hususlard
 SONUÇ: Yukarıda açıklanan nedenlerle Kayseri Bölge Adliye Mahkemesi 6. Hukuk Dairesi kararına ilişkin davacı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 6. HD 2023/3809 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985294400)
 
 Davacı vekili dava dilekçesinde özetle; davacı ile davalıların murisi arasında 28.09.1976 tarihinde murisin kooperatif hissesini 1/2 oranında üye olmak koşuluyla satış vaadi sözleşmesi imzalandığını, sözleşmeye uygun olarak aidat ve kooperatif alacaklarının her iki tarafça eşit olarak ödendiğini, murisin 17098 ada, 1 parsel 26 no.lu bağımsız bölüm tapusunun 1/2’sini 20.10.1991’de davalıya devrettiğini, sonradan yapılan inşaatlardan murise düşen 4 adet dükkan payları ile bunlar haricinde taksimi mümkün bulunmayan arsa ve payların satılarak oluşan fon ile kurulan 3 şirketten hisseler bulunduğunu, davacının bunlarda da haklarının bulunduğunu ileri sürerek, sözleşme gereğince davalılar adına tahsis edilen hisselerin 1/2’lik kısmının davacıya ait olduğunun tespiti ile tapuların hisse payını dikkate alarak çıkartılmasına karar verilmesini talep etmiş;
 01.12.2008 tarihli ıslah işlemi ile 17098 ada 14 parseldeki dükkan hakkındaki talepleri konusuz kaldığından vazgeçtiklerini, 42736 ada 1 parsel 13, 42733 ada 1 parsel 30 no.lu dükkandaki hisselerin tamamından ve 42721 ada 1 parsel A blok 7 no.lu dükkanın 247/1290 hissesinden ½ hisselerini talep ettiklerini, 05.10.2011 tarihli duruşmadaki beyanında da Ostim Endüstriyel Yatırımlar ve İşletme A.Ş. dışındaki diğer iki şirket hakkındaki taleplerinden feragat ettiklerini beyan etmiştir.
@@ -144,6 +160,8 @@ Davalılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile 
 
 ## Yargıtay 7. HD 2022/7202 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842283500)
+
 Davacı vekili, müvekkilinin davalının oğlu olduğunu, müvekkilinin ve davalının murisi olan ...’in 13.02.2012 tarihinde vefat ettiğini, muris ile davalının evli oldukları dönemde sık sık boşanma aşamasına geldiklerini, son olarak davalının 2006 yılının sonuna doğru açtığı boşanma davasında murisin tüm malvarlıklarına tedbir koydurduğunu, murisin davalının boşanma davasında almış bulunduğu tedbir kararının uygulamaya konulmasını önlemek amacı ile davaya konu kooperatif hissesini arkadaşı olan ... isimli şahsa bila bedel devir ettiğini, daha sonra şartlı barışmaya istinaden satış yapmış gibi göstererek davalıya 28.05.2007 tarihinde hissenin devir edildiğini, gerçekte bu devrin bir satış olmadığını müvekkilinden mal kaçırılmasının amaçlandığını, muris muvazaası olduğunu, murisin arzusu üzerine bila bedel devri yapılmış gibi gösterildiğini, ortada gerçekten bir ortaklık devir sözleşmesi olmadığını ileri sürerek, davalı adına kayıtlı bulunan taşınmazdaki hissenin muris muvazaası nedeniyle iptali ile hissesi oranında müvekkili adına tescilini bunun mümkün olmaması halinde ise tenkisini talep ve dava etmiştir.
 
 …
@@ -157,6 +175,8 @@ Somut olayda, 28.05.2007 tarihinde dava konusu hisse davalıya devredilmiş, tar
 SONUÇ: Yukarıda (1, 2, 3) nolu bentlerde açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 1. HD 2022/5032 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/818567000)
 
 Davacı, yurt dışında yaşaması nedeniyle işlerini takip etmesi amacıyla davalı ...’i 25.08.2005 tarihli vekaletname ile vekil tayin ettiğini, davalı ...’nin ise vekalet görevini kötüye kullanarak maliki olduğu 4094 ada 11 sayılı parseldeki 5 no’lu bağımsız bölümü oğlu olan diğer davalı ...’a devrettiğini, kendisine bir bedel ödenmediğini, davalı ...’ın da anılan taşınmazı diğer davalı ...’e temlik ettiğini, bu temlikin de muvazaalı olduğunu ileri sürerek, 5 no’lu bağımsız bölümün tapu kaydının iptali ile adına tescilini, olmadığı takdirde fazlaya dair hakları saklı kalmak kaydıyla 26.000,00TL’nin yasal faizi ile birlikte davalılar ...ve ...’dan tahsilini istemiş, yargılama sırasında bedel isteğini 170.000,00TL’ye yükseltmiştir.
 
@@ -178,6 +198,8 @@ Asliye Hukuk Mahkemesinin 28.05.2013 tarihli ve 2009/196 E 2013/245 K sayılı d
 Açıklanan nedenlerle; davacının değinilen yönlerden yerinde görülen temyiz itirazlarının kabulü ile hükmün 6100 sayılı Yasanın geçici 3.maddesi yollaması ile 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 1. HD 2021/5022 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/728760800)
 
 Davacılar, mirasbırakan anneleri ...’nın maliki bulunduğu 365 parsel sayılı taşınmazda yer alan 34 numaralı bağımsız bölümü muvazaalı olarak diğer mirasçılardan mal kaçırmak amacıyla davalı babaları ...’a devrettiğini, ...’ın ise daha sonra taşınmazı ikinci eşi olan ve devirlerden haberdar olan davalı ...’e temlik ettiğini, yapılan işlemin bağış niteliğinde olduğunu, murisin tek malvarlığı olan taşınmazını satmaya ihtiyacı olmadığı gibi terekede buna ilişkin bir bedelin de bulunmadığını ileri sürerek taşınmazın tapusunun iptali ile miras payları oranında adlarına tescilini, bu mümkün olmadığı takdirde bedelin ...’dan tahsilini; cevaba cevap dilekçesinde ise davanın taşınmazın bulunduğu sitede ortak alan olarak kullanılan 365 parsel 2, 3, 6, ve 7 numaralı bağımsız bölümleri yönünden genişletilmesini, davanın sebebi kısmen değiştirilerek kooperatif hissesinin muvazaalı devrine ilişkin işlemin iptalini, tescil ve tazminat taleplerinin kabul görmemesi halinde saklı paylarının tenkisini talep etmişlerdir.
 

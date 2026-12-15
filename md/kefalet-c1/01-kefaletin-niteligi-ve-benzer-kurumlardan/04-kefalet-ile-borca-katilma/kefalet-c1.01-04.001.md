@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2023/8 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919400900)
+
 Davalı vekili; senet bedellerinin ödenmesi konusunda davacı ile senet borçluları ve üçüncü kişiler arasında 09.03.2007 tarihli protokol düzenlendiğini, bu protokole göre senet bedellerinin Hastuğ Toprak San. ve Tic. AŞ adına ...
 
 …
@@ -35,6 +37,8 @@ Hemen belirtilmelidir ki dava konusu bonoların düzenleme tarihlerinin 09.03.20
 
 ## Yargıtay HGK 2020/96 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579554400)
+
 4\.
 
 …
@@ -46,6 +50,8 @@ Davalı tarafça süresinde davaya cevap verilmemiş, celselere katılan davalı
 Anılan sözleşmenin 13. maddesinde “iskân edilen ve tapuda aslarına başka hisse kaydı bulunan aile fertlerinin bu sözleşmenin imzalanmasıyla tapudaki hisseleri oranında sözleşmedeki borca katılmayı ve sözleşme hükümlerini kabul ve taahhüt” ettikleri açıklanmış olmakla birlikte; devam eden 14. maddesi hükmünde açıkça “Borçlular konut ve işletme binası inşaatı kesin hesabı sonucunda çıkan borç miktarı borçlanma sözleşmesinin 1. maddesinin a bendinde kayıtlı borç miktarını aştığı takdirde ek borçlanma sözleşmesi yapmayı, az çıktığı takdirde lehine meydana gelecek farkın borç bedelinden düşürülmesini kabul eder.” şeklinde kararlaştırma bulunduğu da sabittir.
 
 ## Yargıtay HGK 2019/917 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/554345500)
 
 Davalı vekili, taraflar arasında taşıma sözleşmesi olmadığını, taşınan makinenin dava dışı kişiye kiralandığını nakliyenin de bu kişi tarafından gerçekleştirildiğini savunarak davanın reddini istemiştir.
 
@@ -62,6 +68,8 @@ Gönderilenin eşyanın teslimini (veya tazminatı) istemesi, taşıma sözleşm
 Borca katılma “mevcut bir borca borçlunun yanında yer almak üzere, katılan ile alacaklı arasında yapılan ve katılanın, borçlu ile birlikte borçtan sorumlu olması sonucunu doğuran bir sözleşmedir” şeklinde ifade edilir. Başka bir deyişle borca katılma durumunda da aynı müteselsil sorumlulukta olduğu gibi asıl borçlu, borçlu olarak kalmaya devam ederken borca katılan kişi de asıl borçlunun yanında yeni ve ikinci bir borçlu olarak yer almaktadır. Bu çerçevede gönderilen, eşyanın teslimini (veya tazminatı) isteme hakkını kullanarak, daha önceki bir anda taşıma sözleşmesinden doğan borçlardan (taşıma ücreti ve diğer alacaklar) dolayı gönderen ile birlikte müteselsil sorumlu olmaktadır. Ayrıca bu durum, 6102 sayılı TTK’nın 871/4. maddesinde; “Gönderenin sorumluluğu, sözleşmeye göre ödenmesi gereken bedeller için devam eder” şeklinde ifade edilmiştir.
 
 ## Yargıtay HGK 2009/543 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77067200)
 
 Davalılar vekili, davanın reddi gerektiğini savunmuştur.
 
@@ -81,6 +89,8 @@ S O N U Ç : Davacı/alacaklı vekilinin temyiz itirazlarının kabulü ile, dir
 
 ## Yargıtay 3. HD 2025/3699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160908800)
+
 Davalı ... vekili; davacının katılımcılardan biri olduğunu, işletmenin ortağı olmadığını, işletmenin demirbaşına mallarına, hayvanlarına ortak olmadığını, sadece katılımcı sözleşme kapsamında alacak hakkının olduğunu, davacının dava dilekçesinde iddia edilen miktarda katılım bedeli ödemesinin söz konusu olmadığını, 2018 yılı Mayıs ayına kadar müvekkili tarafında iyi niyetli olarak sözleşmeden doğan borçların davacının hesabına yatırıldığını, sözleşmeye göre işletmenin kârı olmadan kâr payı dağıtımının mümkün olmayacağını savunarak, davanın reddini istemiştir.
 
 …
@@ -92,6 +102,8 @@ Borca katılma sözleşmesi borca katılacak olanla alacaklı arasındadır. Mev
 İlk Derece Mahkemesi kararının aynı Kanun'un 371. maddesi uyarınca davacı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/2414 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186938800)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalı (dosyası sonradan tefrik edilen) ... Bilgi Danışmanlık Hiz. AŞ'den alacaklı olduğunu, borcun kaynağının borçlanma araçlarının satışı suretiyle piyasadan nakit toplanmasına ilişkin olduğunu, alacak tutarı resmi olarak belgelendirildiği gibi Merkezi Kayıt Kurumundan alınan belgelerle de alacağın sabit olduğunu, davalının piyasadan borçlanıp ödemediği toplam alacak tutarının ise 124.150.000,00 TL olduğunu, müvekkili şirket de dahil olmak üzere bu şekilde alacaklı hale gelen yatırımcıların alacaklarının ödenmesinde sorunlar çıkması sonucunda borçların tahsili amacıyla davalılar ile protokol yapıldığını, protokol ile borcun davalılar tarafından kabul edildiğini, bu protokolün 11. maddesi gereğince davalı ...
 
@@ -111,6 +123,8 @@ Davalı vekilinin Bölge Adliye Mahkemesince yapılan değerlendirmeye yönelik 
 
 ## Yargıtay 3. HD 2022/7499 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834324900)
+
 Davacı, davalı ... 1 Sitesinin İstanbul 23. Asliye Hukuk Mahkemesinin 2013/361 Esas sayılı dosyasında ...
 
 …
@@ -126,6 +140,8 @@ Adalet Bakanlığının 08/08/2022 tarihli yazısında; taraflar arasındaki anl
 SONUÇ: Yukarıda açıklanan nedenlerle Adalet Bakanlığı’nın kanun yararına bozma talebinin kabulü ile kararın sonuca etkili olmamak üzere KANUN YARARINA BOZULMASINA …
 
 ## Yargıtay 6. HD 2022/2944 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791158900)
 
 Davacı vekili, müvekkili şirket ile davalı ... şirketi arasında saha araştırmaları hususunda hizmet sözleşmesi imzalandığını, davalı ... şirketine hizmetin verildiğini ancak hizmet kapsamında faturaların diğer davalı ... . Araştırma Danışmanlık şirketine kesilmesi gerektiği, aksi takdirde çeşitli karışıklıkların olabileceği konusunda müvekkili şirkete mail gönderildiğini, iyi niyetli müvekkilinin şirket yöneticilerinin talebe uygun işlem yaptığını, mailde söylendiği gibi faturaların ...
 
@@ -145,6 +161,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, İstanbul Bölge Adliye Mahkemesi 17. 
 
 ## Yargıtay 6. HD 2022/1629 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752758100)
+
 Davacı vekili; müvekkili şirket ile davalı ... Müh. A.Ş. arasında vinç kiralama sözleşmesi imzalandığını, daha sonra alt taşeronlara yapılacak ödemelerin davalı ...
 
 …
@@ -163,6 +181,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davacı yararın
 
 ## Yargıtay 11. HD 2021/1440 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/657867800)
+
 Davacı vekili, davalılar tarafından imzalanan 09.01.2010 tarihli protokol ve eki belgelerde, müvekkilinin dava dışı şirkete vermiş olduğu borcun üstlenildiği, Protokol hükümleri uyarınca şirket ortaklarının bir araya gelerek şirket borçlarını çıkardıkları ve her bir ortağın bu borçları ortak sayısına bölerek şahsen ödemeyi kabul ve taahhüt ettiğini, buna rağmen müvekkili alacağının ödenmemesi üzerine davalılara ihtarname gönderildiğini ancak yine davalılar tarafından ödeme yapılmadığını ileri sürerek, 300.000,00 TL’nin faiziyle davalılardan tahsilini talep ve dava etmiştir.
 
 Davalı ... vekili, müvekkilinin şirketteki payını 09.01.2010 ve 12.01.2010 tarihli ortaklık devri sözleşmeleri ile ticaret sicil gazetesi ve ortaklar pay defterinden de anlaşılacağı üzere 2010 yılında diğer davalı ...'a devrettiğini, müvekkilinin dava konusu borçtan herhangi bir sorumluluğunun bulunmadığını savunarak, davanın reddini istemiştir.
@@ -178,6 +198,8 @@ Her ne kadar mahkemece, söz konusu uyuşmazlıkta borcun üstlenilmesi yerine b
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2019/7401 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/562419400)
 
 Davacı vekili, müvekkilinin ... San. Tic. A.Ş'deki hisselerinin davadışı şirket ortaklarına devrettiğini, satış bedeline karşılık alacaklısı ..., müşterek borçluları ... San.
 
@@ -196,6 +218,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz isteminin kab
 
 ## Yargıtay 19. HD 2014/1228 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106972100)
+
 Davacı vekili, müvekkili şirket tarafından davalı şirketten 02.09.2004 tarihli fatura karşılığında .
 
 …
@@ -208,6 +232,8 @@ Davacı finansal kiralama yoluyla davalıdan satın alınan iş makinesinin ayı
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 7. HD 2013/1222 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1113710100)
 
 Dava, elektrik aboneliğine dayalı fatura alacağı bakımından ödenen miktarın istirdatı ve manevi tazminat istemine ilişkindir.
 
@@ -223,6 +249,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalının sair t
 
 ## Yargıtay 7. HD 2012/6648 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104483200)
+
 Dava, elektrik aboneliği sözleşmesinden kaynaklanan alacağın tahsili istemi ile başlatılan icra takibine yapılan itirazın iptali istemine ilişkindir.
 
 …
@@ -232,6 +260,8 @@ Somut olayda eski abone olan davalı ile yeni abone dava dışı şahıs arasın
 SONUÇ: Yukarıda açıklanan nedenlerle davacı tarafın temyiz itirazlarının kabulü ile kararın davacı taraf yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2010/6727 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811195500)
 
 Davacı vekili, davalı şirketin hakkında diğer borçlularla birlikte icra takip işlemini yürüttüğü müvekkilinin arkadaşı ... isimli şahsın bu borcunu, müvekkilinin davalı ile yapılan 07.12.2007 tarihli öngörüşmede, uygun anlaşma hazırlandığı takdirde ödeyeceğini bildirmiş olması karşısında davalıya teminat olarak 07.12.2007 keşide tarihli 30.06.2008-30.01.2010 vadeli aylık ve her birinin değeri 5000’er YTL olan toplam 100.000 YTL’lik bedelli 20 adet senedi müvekkiline imzalattığını, davalının senetleri imzalarken, factoring kuruluşu olduklarından ayrı bir protokol metni hazırlamadan hukuken işleme koyamayacaklarını ve senetlerin protokol imzalandığı takdirde geçerli olacağını beyan ettiğini, davacının da bu durumu bilerek senetleri imzaladığını, davalının hazırladığı protokolün müvekkilince kabul edilmediğini ve iade edilerek senetlerin geri istendiğini, senetler iade olmadığı gibi protesto edileceğinin ihbarname ile bildirildiğini, davalı şirketin her türlü işleminin belgelere bağlanmasının zorunlu olduğunu, senetlerde nakden ibaresi bulunduğunu, davalının para verdiyse bunun kayıtlarında olması gerektiğini ileri sürerek müvekkilinin senetlerden dolayı borçlu olmadığının tespitini
 talep ve dava etmiştir.
@@ -246,6 +276,8 @@ SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenle davacı vekilinin tüm, d
 
 ## Yargıtay 19. HD 2008/1197 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886696600)
+
 Davacı Tasarruf Mevduatı Sigorta Fonu vekili 4389 sayılı Bankalar Kanunu’nun 17.maddesi uyarınca davalıların iflasına karar verilmesini talep etmiş, mahkemece ... ile Medya Grubu ve Merkez Grubu arasında imzalanan 17.11.2003 tarihli protokol ve 3.5.2005 tarihli protokole göre protokolün taraflarının fona yapacağı ödemelerle borcun sona ereceği, fonun protokole taraf olanlar yönünden iflas davasının durdurulmasına karar verirken, diğer borçluların iflasını istemesinin MK.nun 2.maddesinde düzenlenen dürüstlük kuralına aykırı olduğu gerekçesiyle 17.11.2003 ve 3.5.2005 tarihli protokollerin yürürlükte bulunduğu sürece iflas davasının durdurulmasına karar verilmiş, hüküm davacı ve bir kısım davalılar vekillerince temyiz edilmiştir.
 
 17.11.2003 ve 3.5.2005 tarihli protokolde eski borçluların borcundan kurtulacağına ilişkin bir ibare yer almadığından protokoller borcun nakli olarak kabul edilemez.Protokolleri imzalayan kişilerin borcun ödenmesindeki ekonomik ve hukuki çıkarları gözetildiğinde protokollerin borca katılma sözleşmesi niteliğinde olduğu anlaşılmaktadır.
@@ -255,6 +287,8 @@ Davacı Tasarruf Mevduatı Sigorta Fonu vekili 4389 sayılı Bankalar Kanunu’n
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2006/12006 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912191700)
 
 Davacı vekili, BDDK' nun 27.10.2000 tarih ve 2000/86 sayılı kararıyla Etibank A.Ş' nin temettü hariç ortaklık hakları ile yönetim ve denetiminin ...' na devredildiğini, bankanın yönetici görevlileri olan davalıların bankaya zarar verdiğini, davalıların zarardan müteselsilen sorumlu olduğunu ileri sürerek Bankalar Kanunu'nun 17. maddesi uyurınca davalıların iflasına karar verilmesini talep ve dava etmiştir.
 

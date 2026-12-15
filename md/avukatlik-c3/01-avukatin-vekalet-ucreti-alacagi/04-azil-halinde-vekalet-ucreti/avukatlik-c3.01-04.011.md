@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2019/3040 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/513626400)
+
 Davacı-birleşen dosya davalısı, davalı şirkette 2001 yılından itibaren sözleşmeli avukat olarak çalıştığını, 08.05.2003 tarihinde hiçbir gerekçe gösterilmeksizin bir ay sonrasından geçerli olmak üzere sözleşmesinin feshedildiğinin kendisine bildirildiğini, feshin haksız ve hukuka aykırı olduğunu, haksız olarak azledilmesi nedeni ile Avukatlık Kanunu uyarınca tam ücrete hak kazandığını, sözleşmesinin 08.05.2003 tarihinde bir ay sonrasından geçerli olmak üzere feshedildiğini, ancak sözleşme haksız olarak feshedilmeseydi Ekim 2003 tarihine kadar devam edeceğini ve en az dört ay daha ücret alacağını ve bu ücretin de aylık 330 TL olduğundan 1.320,00 TL ücret alacağı bulunduğunu ileri sürerek ve fazlaya ilişkin hakları saklı kalmak kaydı ile kendisi tarafından açılmış veya takibi yapılmış tüm dava ve icra takipleri için tam vekalet ücretlerinin sözleşmenin feshi tarihinden itibaren reeskont faizi ve katma değer vergisi ile birlikte hesaplanarak tarafına ödenmesini, kendisi tarafından takibi yapılan dava ve işlere ilişkin gerek sözleşme süresince ve gerekse sözleşmenin feshinden itibaren karşı taraflardan tahsil edilen ve münhasıran kendisine ait olan vekalet ücretlerinin hesaplanarak
 tahsil tarihlerinden itibaren reeskont faizi ve katma değer vergisi ile birlikte tahsilini, sözleşme gereğince kısmi zamanlı çalışması karşılığı ödenen ve haksız fesih nedeniyle ödenmeyen yaklaşık 1.320,00 TL'nin sözleşmenin fesih tarihinden itibaren reeskont faizi ve katma değer vergisi ile birlikte tarafına ödenmesini istemiştir.
 
@@ -39,6 +41,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı-birleşen dava 
 
 ## Yargıtay 13. HD 2019/1649 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512475900)
+
 Davalı, davanın reddini dilemiştir.
 
 Mahkemece, davanın kısmen kabulü ile; toplam 4.510,00 TL nin dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsili ile davacıya verilmesine karar verilmiş; Hüküm, davalı tarafından temyiz edilmiştir.
@@ -54,6 +58,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA 
 
 ## Yargıtay 21. HD 2019/1146 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479911800)
+
 Davacı, murisinin iş kazası sonucu ölümünden doğan maddi ve manevi tazminatın ödetilmesine karar verilmesini istemiştir.Mahkeme bozmaya uyarak ilamında belirtildiği şekilde, isteğin kısmen kabulüne karar vermiştir.Hükmün davacı ve davalılardan ... vekillerince temyiz edilmesi üzerine temyiz isteğinin süresinde olduğu anlaşıldıktan sonra düzenlenen raporla dosyadaki kağıtlar okundu, işin gereği düşünüldü ve aşağıdaki karar verildi.
 
 …
@@ -65,6 +71,8 @@ Feri hakların sonuçlandırılması ve karara bağlanması, asıl hakkın sonu�
 Bu itibarla, Borçlar Kanunun 43, 44, 161/son ve 325/son (6098 Sayılı Kanunun 51, 52, 182/son, 408/son) maddelerinin uygulamasından kaynaklanmış olsa dahi, kısmen reddedilen miktar için davalı yararına vekalet ücret takdir edilemez.” (Yargıtay 9. Hukuk Dairesinin vekalet ücretine ilişkin Daire ilke Kararları) “Maddi tazminat davası, SGK (SSK) tarafından bağlanan gelirlerin peşin sermaye değerinin tazminatı karşılaması nedeniyle reddedilirse, davalı yararına vekalet ücreti hükmedilemez. Dava, hakkaniyet indirimi veya SGK' nın bağladığı peşin sermaye değerinin düşülmesi nedeniyle kısmen reddedilirse, yine davacı aleyhine avukatlık ücreti takdir edilmemesi gerekir.” (... - İş Kazası veya Meslek Hastalığı Davaları Uygulaması - Genişletilmiş 2.
 
 ## Yargıtay 13. HD 2019/307 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/486684500)
 
 Davacılar, babalarından miras kalan gayrimenkuller ile ilgili olarak izaleyi şuyu davası açması, intikal, kira bedellerinin tahsili ile ihtarname keşidesi gibi işlemler için davalıya 27.05.2009 tarihli vekaletname verildiğini, davalının bu vekaletnameye istinaden ... 4.
 
@@ -89,11 +97,15 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle temyiz olunan kararın da
 
 ## Yargıtay 12. HD 2018/8247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/452124200)
+
 Kötü niyetli olmasada alacaklı tarafından yasadaki boşluktan yararlanılarak bir ilamdaki haklar için ayrı ayrı takip başlatılarak sebepsiz zenginleşmeye neden olacak şekilde fazladan avukatlık ücreti talep edilmesi hakkın kötüye kullanılmasıdır ve hukuk düzeni tarafından korunamaz. Hakim yukarıda belirtilen yasa maddeleri gereğince yasadaki boşluğu objektif iyi niyet kuralları içinde doldurmak zorundadır. İlam bir bütün olmasına rağmen yasal ve geçerli bir neden olmaksızın alacaklının üç ayrı takip başlatmak suretiyle yasalarda belirtilen ......lük kuralına uymadığı, borçlunun zarara uğramasına neden olduğu anlaşılmıştır. Yukarıda belirtilen yasal düzenlemeler karşısında alacaklının bu davranışı hukuk düzeni tarafından korunamayacağı için takibin ilk takipte devam etmesi gerektiğinden sonraki takip/takiplerin iptali gerektiğinden mahkeme tarafından borçlunun şikayetinin kabulü yerine reddine karar verilmesi isabetli olmamıştır.
 
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2018/5361 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/423969500)
 
 Davacı avukatlar, davalı ...'ın ... 1.Asliye Hukuk Mahkemesi’nin 2007/258 ve ... 3.Asliye Hukuk Mahkemesi’nin 2007/300 esas numaralı dosyalarında vekilliğini yaptıklarını davalı ...'ın ...
 
@@ -111,6 +123,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davalı yararın
 
 ## Yargıtay 13. HD 2018/5349 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/423952400)
+
 Davalı, davanın reddini dilemiştir.
 
 Mahkemece, davacı ...'in İİK 67 maddesi uyarınca itirazın iptali davasının reddine,davacı davasında haksız ve kötü niyetli olduğu için 1.500,00 TL tazminatın davacıdan tahsili ile davalı ...'a verilmesine karar verilmiş;hüküm,davacı tarafından temyiz edilmiştir.
@@ -127,6 +141,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle temyiz olunan hük
 
 ## Yargıtay 3. HD 2018/4751 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/422098300)
+
 Davacı; 21 Ağustos - 19 Eylül 2009 Tarihinde...
 
 …
@@ -138,6 +154,8 @@ Mahkemece; TRT 6'da 30 bölüm olarak yayınlanan programın jenerik kısımlar�
 Bu aşamalardan sonra ise; tasfiye memurunun yaptığı tasfiye işleminin sonuç bilançosuna göre hakim, (HMK'nun 297.maddesi uyarınca) tarafların hak ve yükümlülüklerini saptayıp, tasfiye işlemini sonlandırmalı ve bu doğrultuda hüküm oluşturmalıdır.Bütün bu açıklamalar ışığında, mahkemece, taraflar arasındaki adi ortaklığın varlığının ispat edildiği ve ortaklık konusu işte gerçekleştirildiği dikkate alınarak uyuşmazlığın yukarıda açıklanan ve maddeler halinde belirtilen sıra ve yöntem izlenerek çözümlenmesi gerekirken TRT Bütçe (Bölüm hesapları iki çekim günü üzerinden) başlıklı belgede davacıya verilecek ücretin belirlendiği bütçe planlaması doğrultusunda bölüm başı ücreti belirlenerek 30 bölüm üzerinden hesaplama yapan bilirkişi raporu doğrultusunda yazılı şekilde hüküm tesisi doğru görülmemiş, bozmayı gerektirmiştir.SONUÇ: Yukarıda birinci bendde açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, ikinci bendde açıklanan nedenlerle hükmün HUMK.nun 428.
 
 ## Yargıtay 13. HD 2018/4596 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/420698200)
 
 Davacı, davalı avukatın kendisine vekâleten ... Asliye 1.Ticaret Mahkemesi'nin 2007/243 esas sayılı dosyası üzerinden ... İletişim Hizmetleri A.Ş aleyhine 39.789 TL'lik alacak davası açtığını, yapılan yargılama sonucunda davanın kabulüne ilişkin verilen kararın davalı tarafından ...
 
@@ -157,6 +175,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz olunan kararın 
 
 ## Yargıtay 13. HD 2018/4002 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/420361600)
+
 Davalı, davacının haklı olarak azledildiğini savunarak davanın reddini dilemiştir.
 
 Mahkemece; subut bulmayan davanın reddine karar verilmiş; hüküm, davacı tarafça temyiz edilmiştir.
@@ -172,6 +192,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının sair temyiz itira
 
 ## Yargıtay 15. HD 2018/3302 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/437131500)
+
 Dava ve karşı dava, Arsa Payı Karşılığı İnşaat Yapım Sözleşmesi'nden kaynaklanmakta olup asıl dava tapu iptâli ve tescil ile süresinde teslim etmeme nedeniyle uğranılan zararın tahsili, karşı dava ise eksik ve kusurlu işlerin giderim bedeli ve gecikme tazminatı alacaklarının tahsili istemine ilişkindir. Mahkemece asıl davanın tapu iptâli ve tescil yönünden depo ettirilen 22.944,00 TL eksik ve kusurlu işlerin giderim bedelinin davalı-karşı davacıya ödenerek (birlikte ifa suretiyle) kabulüne, yüklenicinin yoksun kalınan kira bedeli talebinin reddine, karşı davacının kira kaybı ile ilgili talebinin ıslahla arttırılan miktar da dikkate alınarak kabulüne, değer kaybı ve eksiklerin tazmini talebinin reddine dair verilen kararın taraf vekillerince temyizi üzerine Yargıtay 23. Hukuk Dairesi'nin diğer temyiz itirazlarını reddederek karşı dava yönünden vekâlet ücretinin düzeltilerek onanmasına dair verdiği 23.01.2017 gün 2015/1844 Esas 2017/144 Karar sayılı ilama karşı yasal süresi içerisinde taraf vekillerince karar düzeltme isteminde bulunulmuştur.Kural olarak; karar düzeltme talebinin temyiz incelemesini yapan Yargıtay Dairesince incelenmesi gerekmekte ise de;
 Yargıtay Büyük Genel Kurulu'nun 09.02.2018 gün 1 sayılı iş bölümü kararı ile 01.07.2016 tarihinden sonra Arsa Payı Karşılığı İnşaat Yapım Sözleşmelerinden kaynaklanan davalar sonucu verilen kararlarla ilgili temyiz ve karar düzeltme talebi üzerine Yargıtay'a gönderilen dosyalarda temyiz ve karar düzeltme istemlerini inceleme görevi Yargıtay 15. Hukuk Dairesi'ne verildiğinden, karar düzeltme talebi Dairemizce incelenmiştir.
 
@@ -180,6 +202,8 @@ Yargıtay Büyük Genel Kurulu'nun 09.02.2018 gün 1 sayılı iş bölümü kara
 Yukarıda 1. bentte açıklanan nedenlerle davacı-karşı davalının tüm, davalı-karşı davacının diğer karar düzeltme taleplerinin reddine, 2. bent uyarınca kabulüyle mahkeme kararının hüküm kısmının Ç-Asıl dava yönünden başlıklı bölümün 1. maddesi 3. paragrafında "Davalı-karşı davacıdan" kelimelerinin karar metninden çıkartılarak yerine "Davacı-karşı davalıdan" kelimelerinin yazılmasına, aynı bölüm 2. ve 3. maddesinin tamamının karar metninden çıkartılarak yerine 2. madde olarak "Arsa sahibi asıl davaya karşı çıkmakta haklı olduğundan yargılama giderlerinin tamamı ile yatırdığı peşin harç ile ikmâl harcının davacı-karşı davalı üzerinde bırakılmasına" cümlesinin yazılmasına ve 4. maddenin de tamamının karar metninden çıkartılarak yerine 3. madde olarak "Asıl davada davalı-karşı davacı arsa sahibi davaya karşı çıkmakta haklı olduğundan aleyhine vekâlet ücreti takdirine yer olmadığına, 1.500,00 TL vekâlet ücretinin davacı-karşı davalıdan alınarak, davalı-karşı davacıya verilmesine" cümlesinin yazılmasına, ve Yargıtay 23. Hukuk Dairesi'nin 23.01.2017 gün 2015/1844 Esas 2017/144 Karar sayılı düzeltilerek onama ilamına bu hususlar da ilave edilerek hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 13. HD 2018/3036 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/412503900)
 
 Davacı, davalının vekili olarak nafaka alacağının tahsili için icra takibi başlattığını, borçlunun taşınmazının haczedildiğini ve satış aşamasına kadar tüm işlemleri yerine getirdiğini, satış yapıldığını, ancak alıcı satış bedelini ödemediğinden 2. kez satışa gidildiğini, bu satış aşamasında ise borçlu ile davalının anlaşarak, hacizli 3 adet taşınmazı davalının üzerine geçirerek dosyayı kapattıklarını, taraflar anlaştığı için dosyadan feragat edilmesi sebebiyle davalının ödemesi gereken vekalet ücretini ödemediğini, Avukatlık Kanununun 164. maddesinde düzenlenen alacak miktarının % 20'sine tekabül eden vekalet ücretine ve karşı taraf vekalet ücretine hak kazandığı için bu amaçla davalı hakkında icra takibi yaptığını, davalının takibe haksız yere itiraz ettiğini ileri sürerek, şimdilik fazlaya ilişkin haklar saklı kalmak kaydıyla takibin 10.000,00 TL'lik kısmına ilişkin itirazın iptali ile takibin devamına, % 40 icra inkar tazminatına karar verilmesini istemiştir.
 

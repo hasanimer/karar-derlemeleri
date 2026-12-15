@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2010/17491 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776825600) ⚠ Bedesten künyesindeki karar tarihi (21.12.2010) metindeki hüküm tarihiyle (24.12.2010) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Davacı, davalılardan asıl borçlu ...’in ...Esnaf ve Sanatkarlar Kredi ve Kefalet Kooperatifinden kredi çektiğini, davalıya kefil olduğu gibi ayrıca taşınmazını da ipotek verdiğini, diğer davalılar... ve ...’ın da kendisi ile birlikte müşterek ve müteselsil kefil olduklarını, davalı-asıl borçlu ...’ın kredi borcunu ödememesi üzerine, borca karşılık ipotek verdiği evinin satılmaması için dava dışı kooperatife 23.060,24 TL ödemek durumunda kaldığını, ancak davalı-asıl borçlunun çeşitli bahanelerle ödeme yapmaktan kaçındığını ileri sürerek fazlaya ilişkin hakları saklı olmak üzere 23.060,24-TL’nin davalı-asıl borçlu ...’in borcun tamamından, diğer davalıların kefalet miktarı kadar sorumlu olmak üzere her bir ödeme için ayrı ayrı ödeme tarihlerinden itibaren ticari faiziyle birlikte müştereken ve müteselsilen davalılardan tahsiline karar verilmesini istemiştir.
 
 Davalılar, davanın reddini dilemiştir.
@@ -82,6 +84,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davalı gerçek kişiler vekilinin istina
 
 ## İstanbul BAM 46. HD 2026/397 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198675600)
+
 Bankası A.Ş avukatı tarafından kendi imzası ile sunulan ancak ekinde banka kayıtları yer almayan ödemeye ilişkin belgeleri kabul etmediklerini, bankaya müzekkere yazılarak davacının hesap hareketlerinin kredi sözleşmesine yapılan ödemelerin bankadan istenmesi halinde paranın kime ödendiğinin açıklığa kavuşacağını, davacının müvekkili .... Şirketine ödediği paranın kredi borcuna mahsuben ödendiğinin kabul edilemeyeceğini, BK'nun 83. maddesi uyarınca borcun ifasının kural olarak alacaklıya yapılacağını, davacı ile müvekkili .... Şirketi arasında yapılan karz sözleşmesi ile diğer müvekkilerinin bir ilgisinin bulunmadığını, davacının kredi borcunu ödemesinin kabul edilmesi halinde ise BK'nun 596/4 maddesi uyarınca ipotek borçlusunun ödediği parayı kefillere rücu etmesinin mümkün olmadığını, kefil olan müvekkileri ile ipotek borçlusu davacı arasında yasanın aradığı anlamda bir anlaşmanın olmadığını, davacının tüm alacaklarının zaman aşımına uğradığını belirterek davanın reddine, % 20'den az olmamak üzere kötü niyet tazminatına karar verilmesini istemiştir.
 Dairemizin 14/.../2021 T. - 2020/1256 E.- 2021/1812 K.- sayılı;"Dava konusu olayda, bilirkişi heyeti davacının, 200.000 TL'yi dava dışı banka kredi hesabı yerine kredi borçlusu şirketin hesabına ödediği havaleler ve sahibi lehine delil olma niteliğindeki defter kayıtlarına dayanarak tespit etmiştir.
 
@@ -94,6 +98,8 @@ olarak kredinin borçlusu gibi görünse de taraflar arasında ödünç içere b
 sorumlu oldukları anlaşılmış, bilirkişi raporundaki hesaplamalara göre karar verilmiş olmasında isabetsizlik görülmemiş, davacının, banka ile yaptığı protokol uyarınca dava konusu toplam 200.000,00 TL ödemeyi dekont açıklamaları ile de davalıların borçlu ve kefili oldukları kredi borcuna mahsuben yaptığı, davalıların, kullanılan kredinin 413.000,- TL sini ipotek borçlusu davacıya "ödünç" olarak verdiğini ve bu ödemelerin ödünce istinaden yapıldığı savunmasını usulüne uygun olarak ispat edemediklerine dair İlk Derece Mahkemesinin kararında usul ve yasaya aykırılık görülmediğinden davalıların tüm istinaf başvurularının reddine karar vermek gerekmiştir. Bu itibarla; davalıların istinaf talebinin dosyadaki yazılara, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere ve 6100 sayılı HMK 355. maddedeki, kamu düzenine aykırılık halleri resen gözetilmek üzere istinaf incelemesinin, istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılacağı kuralına uygun biçimde yapılan inceleme neticesinde; özellikle delillerin takdirinde bir isabetsizlik bulunmamasına göre istinaf talebinin HMK/353.1.b.1 maddesi gereğince esastan reddine karar vermek gerektiği kanaatine varılmakla …
 
 ## İstanbul BAM 14. HD 2026/352 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199079800)
 
 Davacı vekili dava dilekçesinde özetle; davalı borçlu .... Ltd. Şti ile müvekkili banka arasında akdedilen Genel Kredi Sözleşmesini, davalı borçlular ..., ... ve ...'nın müşterek borçlu müteselsil kefil sıfatı ile imzaladıklarını, müvekkili banka tarafından kullandırılan kredinin geri ödenmemesi üzerine, Üsküdar 6.
 
@@ -120,6 +126,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun e
 
 ## İzmir BAM 11. HD 2025/1499 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180410700)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davalı yan yönünden verilen kefaletin geçerli olduğu, davalının sorumlu olduğu 21.06.2016 tarihli genel kredi sözleşmesi sebebiyle dava dışı şirket lehine düzenlenen teminat mektubunun nakde çevrilmesine yönelik işlem bakımından davacı banka nezdinde oluşan zararın bilirkişi marifetiyle tespiti suretiyle davacının davalıdan dayanak icra dosyası üzerinden alacaklı olduğu kanaatiyle davanın kabulüne yönelik karar verilmiştir.
 
 …
@@ -141,6 +149,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 14. HD 2025/1396 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171654300)
+
 Sözleşme tarihinde yürürlükte bulunan HMK 17.madede; yetki sözleşmesi düzenlenmiştir. Söz konusu maddede, tacirler veya kamu tüzel kişilerinin aralarında doğmuş veya doğabilecek bir uyuşmazlık hakkında bir veya birden fazla mahkemeyi sözleşme yetkili kılabileceği, taraflarca aksi kararlaştırılmadıkça davanın sadece sözleşme ile belirlenen bu mahkemelerde açılacağı belirtilmiştir. Somut davada, dava dışı kredi borçlusu şirket ile banka yetki sözleşmesine dair hükümle birden fazla mahkeme ve icra dairelerini yetkili kılmıştır. Davacı banka yetkili kabul edilen yerlerden İstanbul İcra Dairesini tercih ederek icra takibi başlatmıştır. Aleyhine takip başlatılan davalı taraf her ne kadar gerçek kişi ise de TTK'nın 7.maddesinin 1.fıkrasında; iki veya daha fazla kişinin içlerinden yalnız biri veya hepsi için ticari niteliği haiz bir iş dolayısıyla diğer bir kimseye karşı birlikte borç altına girerse kanunda veya sözleşmede aksi öngörülmemişse müteselsilen sorumlu olacakları belirtilmiştir. 2. Fıkrasında ise, yukarıda belirtildiği üzere, ticari borçlara kefalet halinde hem asıl borçlu ile kefil, hem de kefiller arasındaki ilişkilerde 1. fıkra hükmünün geçerli olacağı düzenlenmiştir.
 Bu nedenle müteselsil sorumlu olan davalı kefil yönünden mahkemenin yetkili olduğuna dair kabulünde bir isabetsizlik görülmemiştir. Davalı kendisinin konkordato başvurusunda bulunulduğunu, verilen süre içerisinde kredi sözleşmesinin feshedilemeyeceğini, faizlerin işlemeyeceğini ve konkordato talebinin reddi kararının henüz kesinleşmediğini, davacı bankanın icra takibinin haksız olduğunu iddia etmiştir. Dosya içerisindeki Denizli Asliye Ticaret Mahkemesinin 2018/1371 Esas, 2020/1274 Karar sayılı dosyasının ilgili evrakları ve karar örneği incelenmiştir. İnceleme neticesinde, konkordato talep tarihinin 14.11.2018 , davacı bankanın kat ihtarname tarihinin 13.11.2018 olduğu, davacı banka alacağı konkordato talep tarihinden daha önceki tarihte gerçekleşmiştir. Davalı vekilinin İİK 296.maddesi kapsamında kesin mühlet içerisinde kredi sözleşmesinin feshedilemeyeceğine dair istinaf nedeninin yerinde olmadığı sonucuna ulaşılmıştır.
 
@@ -154,6 +164,8 @@ HMK'nın 353/1.b.1 maddesi uyarınca, davalı vekilinin istinaf başvurusunun es
 …
 
 ## Ankara BAM 21. HD 2025/1365 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187446500)
 
 Davacı vekili ıslah dilekçesi kapsamında 138.769,59-TL'nin davalıdan yasal faiziyle tahsilini talep etmiştir.
 

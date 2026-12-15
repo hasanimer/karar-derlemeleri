@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 7. HD 2023/3419 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/930331400)
+
 Davalı ...; dava konusu taşınmazların muris dedeleri ...'dan intikal ettiğini, taşınmazlar üzerindeki dikililerin muris dedeleri ... tarafından dikildiğini, ancak dedelerinin vefatından sonra taşınmazların davacılar tarafından benimsendiğini, tarafınca ortaklığın giderilmesi davası açtığını, davayı yavaşlatmak için hiçbir haklı gerekçe olmadan davacıların iş bu davayı açtığını belirterek davanın reddini istemiştir.
 
 …
@@ -37,6 +39,8 @@ Arzdan ayrı olarak muhdesatla ilgili tapu kütüğünün beyanlar hanesine aç�
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 6. HD 2023/32 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869967100)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin kooperatif üyeliğini ...'dan devraldığını, üye olduktan sonra ve halen A Blok 2 nolu dairede oturduğunu, davalı ...'ın davacıdan habersiz dava açarak daireyi adına tescilini sağladığını, bu durumu 2009 yılında komşularından öğrendiğini, diğer davalı koop ile muvazaalı işlem yaptıklarını, kooperatif yöneticilerinin davaya konu evin adına tahsis edildiğini boşta ev olmadığını bilmesine rağmen bu konuda beyanda bulunmadıklarını, tutanaklara göre evinde keşif yapıldığının yazılı olduğunu, ancak evine gelen gören olmadığını ileri sürerek tapu iptal ve tescil aksi halde bedelinin tahsiline karar verilmesini talep etmiştir.
 
@@ -54,6 +58,8 @@ Kararın bu gerekçe ile bozulmasına katılmıyorum. Şöyle ki;
 
 ## Yargıtay 5. HD 2021/13199 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/706148500)
+
 Mahkemece davanın kısmen kabulü ile davalı ... için açılan davanın husumetten reddine, diğer davalılar yönünden arsa payı düzeltilmesi isteminin kabulü ile yeni arsa paylarının tapuya tesciline karar verilmiş; hüküm, davacı ... vekili ve bir kısım davalılar vekili tarafından temyiz edilmiştir.
 
 …
@@ -66,6 +72,8 @@ Dosya da mevcut bilirkişi raporunda bağımsız bölümlerin kat mülkiyetinin 
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK’un 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 20. HD 2020/1846 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/599102200)
 
 Mahkemece davanın usulden reddine, mahkememizin görevsizliğine, mahkememizce verilen görevsizlik kararının kesinleştiği tarihten itibaren iki hafta içerisinde taraflardan birisinin mahkememize başvurarak dosyasının görevli mahkemeye gönderilmesini istemeleri halinde, dosyanın görevli ve yetkili Keşan Sulh Hukuk Mahkemesine gönderilmesine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
@@ -81,6 +89,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 20. HD 2019/4065 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520789600)
+
 Davalı vekili cevap dilekçesinde ve aşamalarda davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -94,6 +104,8 @@ aksi halde ise şimdi olduğu gibi sulh hukuk mahkemesinin görevli olduğu göz
 Dosya içindeki bilgi ve belgelerle, tapu kaydı ve yönetim planının incelenmesinden; davaya konu sitenin birden fazla parsel üzerinde kurulu olduğu ve Kat Mülkiyeti Kanununda değişiklik yapılmasına ilişkin 5711 sayılı Kanunun 22. maddesi ile Kat Mülkiyeti Kanununun 66. ve devamı maddelerinde düzenlenen Toplu Yapılara İlişkin Özel Hükümler uyarınca sitede henüz toplu yapı yönetimine geçilmediği anlaşılmaktadır. Bu nedenle, uyuşmazlıkta Kat Mülkiyeti Kanunu hükümlerinin değil, genel hükümlerin uygulanması gerekmektedir. Buna göre görev hususu da genel hükümler uyarınca belirlenmelidir. Dairemizin 2017/905 E. - 2017/10114 K. sayılı kararında her ne kadar sehven toplu yapıya geçilmesi durumunda asliye hukukun görevli olacağı yazılmış ise de mahkemece bozmadan sonra dosyaya celbedilen yönetim planı ve tapu bilgisinden Kat Mülkiyeti Kanununda aranılan toplu yapı şartlarının gerçekleşmediği böylelikle neticesi itibari ile doğru olan görevsizlik kararının dosyadaki yazılara, kararın bozmaya uygun olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, yerinde görülmeyen bütün temyiz itirazlarının reddi ile usule ve kanuna uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 23. HD 2019/3697 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/538979600)
 
 Davacı vekili, davalının davacı kooperatifte kat maliki olduğunu, davalının 2008 yılından itibaren aidatlarını ödememesi nedeniyle başlatılan icra takibine haksız olarak itiraz ettiğini Kat Mülkiyeti Kanunu’nun 20. maddesi gereğince davalının giderlere katılmakla yükümlü olduğunu ileri sürerek itirazın iptali ile takibin devamına karar verilmesini talep ve dava etmiştir.
 
@@ -113,6 +125,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalının temyiz
 
 ## Yargıtay 15. HD 2019/3672 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/539195900)
+
 Davacılar arsa sahipleri, davalı kooperatif yüklenicidir. Davalı yüklenici kooperatif ile davacılar ve dava dışı ... arasında 15.01.1997 tarihinde ... 17824 ada 4 parsel sayılı taşınmaz üzerinde kat karşılığı inşaat yapımı konusunda sözleşme imzalanmıştır.
 
 …
@@ -125,6 +139,8 @@ Bu durumda ilk derece mahkemesince dava konusu olan ... Mahallesi 17824 ada 4 pa
 SONUÇ: Yukarıda açıklanan nedenlerle davacıların temyiz itirazlarının kabulü ile ... Bölge Adliye Mahkemesi 27. Hukuk Dairesi'nin kararının kaldırılarak ilk derece mahkemesi hükmünün davacılar yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2018/2717 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421745200)
 
 Davacı vekili; ödenmeyen apartman yakıt parası ve apartman aidat giderine ilişkin davalı hakkında takip başlattığını, davalı tarafından takibe itiraz edildiğini ve takibin durdurulduğunu ileri sürerek davanın kabulü ile davalı borçlunun itirazlarının iptaline, alacağın takipten sonra işleyecek yasal faizi ile davalıdan tahsiline, davalı aleyhine %20'den az olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -142,6 +158,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, hükmün davacı yararına BOZULMASINA
 
 ## Yargıtay 20. HD 2018/1133 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/411908400)
+
 Mahkemece tapu kayıtlarından yapılan incelemede dava konusu yerin kat mülkiyetine geçtiği anlaşıldığından ve Kat Mülkiyeti Kanunu gereğince kat mülkiyetine geçilmiş olan yerlerle ilgili davaların bakma görevi sulh hukuk mahkemesine ait olduğundan dava dilekçesinin görev yönünden reddine, karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
 
 Dava müdahalenin meni istemine ilişkindir.
@@ -153,6 +171,8 @@ Dosya içindeki bilgi ve belgelerin incelenmesinde; davacının talebinin birden
 SONUÇ: Yukarıda açıklanan nedenlerle; davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2016/11735 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/278296900)
 
 Davalı borçlu ... vekili, davanın reddini savunmuştur.
 
@@ -173,6 +193,8 @@ Mevcut delillerden davacının 2010 yılında yapılan düzenleme şeklinde taş
 
 ## Yargıtay 20. HD 2016/11212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/285379500)
+
 Dava, el atmanın önlenmesi ve kal' istemine ilişkindir.
 
 …
@@ -181,9 +203,13 @@ Uyuşmazlığın tasfiye halinde bulunan ... Tatil Köyü Konut Yapı Kooperatif
 
 ## Yargıtay 20. HD 2016/7123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/212201200)
+
 Dosya kapsamından, davalı şirket hakkında iflasın 13.10.2011 tarihinde açıldığı, henüz iflas masası oluşturulmadığı, ancak bu konudaki çalışmaların Sincan 6. İcra Müdürlüğünün 2012/3 sayılı dosyasında devam ettiği anlaşılmaktadır. Davacı, müflis kooperatifin malvarlığına dahil olan malların, iflas masasına dahil edilmeden, üyelerin üzerine geçirilmeye başlandığını, bu durumda alacağını davalıdan tahsil edemediğini ileri sürerek, arsa maliki davalı şirket adına kurulan kat irtifakının iptali ile 288 konut ve 84 dükkanın, müflis kooperatifin iflas masasına dahil olduğunun tespitini istemektedir. Davacının talep ettiği alacağın, iflasın açılmasından sonra doğan bir alacak olduğu kuşkusuzdur. Bu hali ile sözkonusu alacak, bir iflas alacağı değil, masa alacağıdır. Bu halde, iflas alacakları hakkında uygulanan İİK'nın 235. vs maddelerin, masa alacakları hakkında uygulanamayacağı açık olduğuna göre uyuşmazlığın genel mahkeme olarak asliye hukuk mahkemesinde görülüp, sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 1. HD 2016/4228 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/203745400)
 
 Dava, ehliyetsizlik ve muris muvazaası hukuksal nedenine dayalı tapu iptali ile miras payı oranında tescil olmazsa tenkis istemine ilişkindir.
 
@@ -200,6 +226,8 @@ Dosya içeriği, toplanan deliller ve geri çevirme neticesinde temin edilen bel
 Davacı vekilinin bu yönlere değinen temyiz itirazı yerindedir. Kabulü ile yerel mahkeme kararının açıklanan nedenlerden ötürü (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 8. HD 2016/3134 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/219030200)
 
 Davalı yargılama aşamalarında yinelenen cevap ve beyan dilekçelerinde; kooperatif aidat ve diğer ödemelerini tamamen kendi gelirinden karşıladığını, davalının herhangi katkı ve ödemesinin bulunmadığını savunarak;davanın reddine karar verilmesini istemiştir.
 
@@ -221,6 +249,8 @@ SONUÇ: Temyiz edilen hükmün yukarda 2. bentte gösterilen sebeple BOZULMASINA
 
 ## Yargıtay 23. HD 2016/1757 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232673700)
+
 Davacılar vekili, müvekkillerinin Tasfiye Halinde........ooperatifi'nin olağan genel kurul toplantısına kooperatif üyesi olarak katıldıklarını, muhalefet şerhini genel kurul tutanağına yazdırdıklarını, davalı kooperatifin 3 yıl üst üste olağan genel kurul toplantısını yapmadığı için organsız kaldığını, genel kurul kararlarının yok hükmünde olduğunu, genel kurulda kooperatifin kapatılması ve ticaret sicilinden terkin edilmesi kararı alındığını, oysa iskân sorununu çözmeden dağılma kararı almasının doğru olmadığını genel kurul toplantısında usule uygun şekilde verilen gündeme madde eklenmesi taleplerinin toplantıda gündeme alınmadığını, kooperatife ait iki adet dairenin genel kuruldan karar alınmadan ve kooperatifi zarara uğratacak şekilde ucuza satıldığını, tasfiye memurlarının genel kurulda ibrasını kabul etmediklerini ileri sürerek, genel kurul kararlarının iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalılar vekili, husumet itirazında bulunduğunu, .... tarihinde yapılan genel kurul toplantısında yönetim kurulu ve denetim kurulunun 4 yıllığına seçildiğini, hali hazırda iskân alınmasının mümkün olmadığını, iskânın alınması ile ilgili olarak bugüne kadar da bir karar alınmadığını, gündeme alınmadığı belirtilen hususlarda yasal düzenlemeye riayet edilmediğini, bilançolar ile ilgili olarak ileri sürülen iddiaların tamamen haksız olduğunu savunarak, davanın reddini istemiştir.
@@ -234,6 +264,8 @@ Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacılar vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, temyiz itirazlarının kabulü ile hükmün, davacılar yararına BOZULMASINA …
 
 ## Yargıtay 20. HD 2015/6345 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/196442600)
 
 Dava, kat mülkiyetinin iptali ve arsa payının düzenlenmesi istemine ilişkindir.
 

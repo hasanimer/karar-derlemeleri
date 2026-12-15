@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2024/4841 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112658600)
+
 Davacı vekili; müvekkili kooperatifçe inşaatı devam eden kat irtifaklı bağımsız bölümlerin ferdileşmesi yapılarak tapuda bir kısım ortaklara devredildiğini, bu bağımsız bölümlerden 13 tanesinin ... adına kat irtifakı kurulduğunu, davalının B Bloktaki 29, 40, 52, 69, 71 ve 73 no’lu bağımsız bölümler yönünden devren ortak olarak kabul edildiğini ancak davalının taahhüt ettiği sermaye payını ödemediği gibi, genel giderler, alt yapı giderleri vs ortak giderleri ödememek için kooperatiften istifa ettiğini, kooperatif ortaklığı nedeniyle adına tahsis ve tescil edilen konutların ferdi tapularını da kooperatife iade etmediğini, müvekkili kooperatifin ödemiş olduğu aidatları davalıya iade etmeye hazır olduğunu ileri sürerek, davalının ödemiş olduğu aidatlardan genel giderler ve diğer giderler düşülmek suretiyle kalan alacaklarının iadesi koşulu davalı adına kayıtlı bağımsız bölümlerin tapu kayıtlarının iptali ile müvekkili adına tesciline karar verilmesini talep etmiştir.
 
 …
@@ -46,6 +48,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, Ankara Bölge Adliye Mahkemesi 23. Huk
 
 ## Yargıtay 6. HD 2024/4306 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1121316200)
+
 Mahkemece, kooperatif üyeliğinden kaynaklı tapu iptali ve tescili davasında, tapu iptal ve tescil davalarının tapu maliklerine karşı açılması gerektiği, her ne kadar davacı vekili tapu kayıt maliklerini davaya dahil edeceğini beyan etmiş ise de dahili davayla davaya dâhil edilemeyeceği gerekçesiyle, davacı ... tarafından açılan davanın feragat nedeniyle reddine, davacıların tapu maliklerine karşı dava açma hakkı saklı tutularak davalı kooperatife karşı açtıkları davanın husumetten reddine karar verilmiştir.
 
 …
@@ -55,6 +59,8 @@ Kamu düzenine aykırılık halleri ile uyulan bozma ilamının içeriği ve usu
 SONUÇ: Yukarıda açıklanan nedenlerle İstanbul Anadolu 4. Asliye Ticaret Mahkemesi kararına ilişkin birleşen 2018/117 E. sayılı davada bir kısım davalılar vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2024/3612 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109225000)
 
 İlk derece mahkemesince, asıl dava kooperatif üyeliğinden ihraç kararının iptali, birleşen dava ise kooperatife olan aidat borcuna ilişkin itirazın iptali istemlerine ilişkin olup, asıl dava davacı-birleşen dava davalının kooperatife üyelik devralma ile değil, direkt olarak üye olduğu, kooperatife aidat borçlarının ödenmediği ve ihraç için gönderilen ihtarnamelerin ve ihraç kararının usulüne uygun olduğu gerekçesiyle asıl davanın reddine, birleşen davanın kabulüne karar verilmiştir.
 
@@ -67,6 +73,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 SONUÇ: Yukarıda 4. bentte açıklanan nedenlerle Gaziantep Bölge Adliye Mahkemesi 11. Hukuk Dairesi kararına ilişkin asıl davada davacı-birleşen davada davalı vekilinin asıl davaya yönelik temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2024/3337 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109286300)
 
 Davacı vekili dava dilekçesinde özetle; davalının müvekkili kooperatife 06.03.2005 tarihinde üye olduğunu ve bu üyeliğin dolayısıyla dava konusu bağımsız bölümün tahsis ve devir edildiğini, davalının 06.08.2015 tarihli ihtarnamesi ile kooperatif üyeliğinden istifa ettiğini, istifa eden üyenin istifasının hüküm ve sonuç doğurabilmesi için kooperatiften edinmiş olduğu hakkı, yani konutunu kooperatife iade etmesi gerektiğini ileri sürerek, davalı adına kayıtlı dava konusu taşınmazın tapu kaydının iptali ile müvekkili kooperatif adına tesciline, bunun mümkün olmaması halinde fazlaya ilişkin talep hakları saklı kalmak üzere 10.000,00 TL daire bedelinin davalıdan tahsiline karar verilmesini talep ve dava etmiş; 11.04.2022 tarihli ıslah dilekçesiyle, taşınmaz malikinin 3. kişi olması nedeniyle tapu iptal ve tescil taleplerinin devam etmediğini, daire bedeli 10.000,00 TL olan talebini 520.000,00 TL'ye arttırdığını belirtmiştir.
 
@@ -84,6 +92,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Ankara Bölge Adliye Mahkemesi 23. Huku
 
 ## Yargıtay 6. HD 2024/3286 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1079356600)
+
 İlk derece mahkemesince, kooperatif üyesi davacının açtığı tapu iptal ve tescil, olmadığı takdirde taşınmaz bedeli ve kira tazminatı istemli davada, davacının her iki kooperatif üyeliğini dava dışı... ....’dan devraldığı, ... ....’ın davalı kooperatife yaptığı iş karşılığında üyelik hakkı kazandığı, bu kişinin aidat ödemeyeceğine dair davalı kooperatifçe alınmış bir karar olmadığı, üyeliği devralan davacının da bu nedenle aidattan muaf olmadığı ve davacının aidat ödeme yükümlülüğünü yerine getirmediği gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -95,6 +105,8 @@ Kamu düzenine aykırılık hallerinin resen gözetildiği, istinaf nedenleriyle
 Sonuç itibariyle yeterli araştırma ve inceleme yapılarak, üyeliği devreden...’in yaptığı işin bedelinin, davacıların murisi ...’ya devredilen üyeliklerin aidatını karşılayıp karşılamadığı açıkça belirlendikten sonra, sonucuna göre karar verilmesi gerekirken, genel kurulca karar alınmaması gerekçesiyle davanın reddine ilişkin kararın onanması yönündeki çoğunluk görüşüne katılmıyorum.
 
 ## Yargıtay 6. HD 2024/3198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109034500)
 
 Davacı vekili, davalı kooperatifin ortağı olan müvekkilinin yükümlülüklerini eksiksiz olarak yerine getirmesine rağmen davalı kooperatifin müvekkilini ortaklıktan çıkarma ve dairesini vermeme eğiliminde olduğunu, daha önce verilen çıkarma kararlarının iptal edildiğini, kooperatifin, müvekkiline daire vermemek amacıyla müvekkiline ait değişik adreslere ihtar ve tebligat gönderilerek yargı kararlarının uygulanmasını engellediğini, müvekkiline ait dairenin başka ortağa tahsis edildiğini ileri sürerek müvekkiline tahsis edilen dairenin iadesine, konuta ilişkin yoksun kalınan kira tazminatının tahsiline, konut verilmemesi halinde ise emsal değerinin tazminine karar verilmesini talep ve dava etmiştir.
 
@@ -116,6 +128,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle ilk derece mahkemesi kararının BOZULM
 
 ## Yargıtay 6. HD 2024/3068 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108990000)
+
 İlk Derece Mahkemesi kararı davacı vekili tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 01.10.2024 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
 …
@@ -135,6 +149,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Konya 2. Asliye Ticaret Mahkemesi’nce
 
 ## Yargıtay 6. HD 2024/3024 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142046400)
+
 Davacı vekili; müvekkilinin halen üyesi bulunduğu davalı kooperatifin amacını gerçekleştirmek için dava dışı yüklenici ile yaptığı kat karşılığı inşaat sözleşmesine konu edilen arsaların temini sırasında müvekkilin yaptığı katkının karşılığının müvekkilince tahsil edilemediğini ileri sürerek, davalı kooperatifçe üyeleri adına yapılan tüm tahsislerin ve bu tahsisler doğrultusunda üyeler adına yapılan tescil ve ferdileştirme işlemlerinin iptaline, yapıldı ise kura çekiminin iptaline, arsaların temini sırasında müvekkilinin yaptığı aidat ödemesinin davalı kooperatifin arsaların alımları için ödemiş olduğu toplam bedele oranı kadarının müvekkile aidiyetinin tespitine, adına tahsis edilen bağımsız bölümlerin tapusunun iptali ile müvekkil adına tapuya tescil suretiyle tahsis edilmesine, mümkün bulunmaması durumunda taşınmazların rayiç bedellerinin dava tarihinden itibaren avans faiz oranında işleyecek faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 Davalılar vekili; müvekkili kooperatifin üyelerinin çoğunluğunun tarla üzerinde hissesi olan, gerçek taşınmaz payını kat karşılığı vermek ve pay oranında daire almak üzere kooperatife ortak olduklarını, bir kısım üyelerin ise arsa maliki olmayıp sonradan arsa payı verdiklerini ya da diğer üyelerden temlik almış olduklarını, davacının sadece bir miktar ödeme yaptığını, bunun tasfiye sürecinde hesaplamalar yapılarak iade edileceğini, sadece arsa verenlere daire verildiğini, bu nedenle davacının daireye hak kazanamadığını, kooperatif yöneticilerinin kusuru olmadığını savunarak, davanın reddini istemiştir.
@@ -152,6 +168,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı kooperatif vekilinin 2. bendin kapsamı dışında kalan diğer temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle davacı ve davalı kooperatif vekillerinin temyiz itirazlarının kabulü ile İlk Derece Mahkemesi kararı ile bu karara karşı yapılan istinaf başvurusunun esastan reddine ilişkin kararın usul ve yasaya aykırı olması nedeniyle HMK'nın 373/1. maddesi gereğince Ankara Bölge Adliye Mahkemesi 23. Hukuk Dairesi kararının KALDIRILARAK; Kayseri 1. Asliye Ticaret Mahkemesi’nin 25.02.2019 tarihli …
 
 ## Yargıtay 6. HD 2024/2432 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085670500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı kooperatif arasında daha önce görülen Kastamonu 1. Asliye Hukuk Mahkemesinin 2014/47 Esas sayılı dosyasında kooperatif üyeliğinden ihraç kararının iptali davasının kabul edildiğini, bu karar üzerine müvekkilinin kooperatife yaptığı başvuru üzerine kendisine Kastamonu 2.
 
@@ -172,6 +190,8 @@ Dava kooperatif üyeliğinden ihraç kararının iptali ve borcunun tespiti iste
 Davacı vekilinin temyiz itirazlarının kabulüyle temyiz olunan Bölge Adliye Mahkemesi kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/2062 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095321700)
 
 Davacılar vekili dava dilekçesinde özetle; davalı kooperatifin 1985 yılında kurulduğunu, 1988 yılında davacıların kooperatif üyesi olduklarını, 1986 yılında ... ve 1985 yılında Sarıyer ilçelerinde birer adet konut yapmak amacıyla arsa satın alındığını, kooperatifin 1992 yılında Cevizlideki arsada inşa ettiği binada aralarında davacıların da bulunduğu 195 ortağa birer adet konut tahsis işlemi yaptığı, kooperatifçe ayrıca Sarıyerde alınan arsaya 2005 yılında inşaata başlandığı, bu konutlar davacılar dışında bir kısım ortaklara kura yoluyla dağıtılarak tahsis edildiği, Sarıyer ilçesinde yapılan bu tahsis işleminde kendilerinin kuraya katılmalarına imkan tanınmadığını, bu nedenle konut sahibi olamadıklarını, kura çekiminin de açılan dava sonucunda iptal edildiğini, 2000 yılından itibaren kendilerinden hiç aidat talep edilmediğini, müvekkillerinin üyeliklerinin düştüğü gerekçesiyle genel kurul toplantılarına alınmadığını, sonrasında ihraç edildiklerini, ihraç kararının iptal edildiğini, kooperatifin kötü niyetli olduğunu, eşitlik ilkesine aykırı hareket edildiğini kira gelirinden de mahrum kaldıklarını ileri sürerek Yargıtay'ın 6’lı formül hesabı uyarınca uğradığı zararın hesaplanarak
 şimdilik her bir davacı için 10.000,00'er TL nin davalı kooperatiften tahsiline karar verilmesini talep etmiştir.
@@ -195,6 +215,8 @@ Davacı tarafça bir kısım müvekkili tarafından alınan ödemelerin arsa pay
 
 ## Yargıtay 6. HD 2024/1618 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058577800)
+
 İlk derece mahkemesince, kooperatif üyeliğinden ihraç kararının iptali davasında; davacının üyeliği devraldığı...'ın 19/06/2007 tarihli yönetim kurulu kararı ile tercihli üyeliğe kabul edildiği ve başkaca ödeme yapmayacağı hususunda karar alındığı, Konya 2.
 
 …
@@ -206,6 +228,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Konya Bölge Adliye Mahkemesi 6. Hukuk 
 
 ## Yargıtay 6. HD 2024/1302 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094009400)
+
 İlk Derece Mahkemesince; kooperatif genel kurul kararının iptali isteminde, dava konusu genel kuruluna katılıp muhalefet şerhini yazdırır şekilde red oyu kullanmayan davacıların bir kısım maddeler yönünden iptal davası açma hakkının bulunmadığı, diğer maddelere ilişkin genel kurul kararında kooperatif üyesi olan davacıların menfaatlerini etkileyen kanuna, hukuka ve iyiniyet kurallarına aykırı bir husus söz konusu olmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -215,6 +239,8 @@ Kamu düzenine aykırılık hallerinin resen gözetildiği, bozma doğrultusunda
 SONUÇ: Yukarıda açıklanan nedenlerle Antalya Bölge Adliye Mahkemesi 11. Hukuk Dairesi kararına ilişkin davacı müteveffa ... mirasçıları vekili ve davalı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 6. HD 2024/1294 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094005800)
 
 Mahkemece, bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -241,6 +267,8 @@ Bu nedenle mahkemece davalı kooperatifin defter, kayıt ve belgelerinin önceli
 Davalı ...'ın temyiz itirazlarının kabulü ile hükmün bu davalı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/1040 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084620500)
 
 Dava, hakem kurulu kararının iptaline ilişkindir.
 

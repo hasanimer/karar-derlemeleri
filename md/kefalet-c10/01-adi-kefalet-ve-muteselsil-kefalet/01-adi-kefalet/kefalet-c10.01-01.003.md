@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2024/1123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083489700)
+
 Davalılar vekili cevap dilekçesinde özetle; müvekkillerinin kefil olma iradelerinin bulunmadığını, sözleşmelerdeki imzalara itiraz ettiklerini, el yazılarının müvekkillerinin elinden çıkmadığını, ipotek verme iradesi ile işlem yaptıklarını, ipotek limitlerinin borçtan düşülmediğini, faiz oranlarının fahiş olduğunu, banka tarafından faize faiz işletildiğini bildirerek davanın reddine, % 20 oranında kötü niyet tazminatına karar verilmesini istemiştir.
 
 …
@@ -39,6 +41,8 @@ Hal böyle olunca, davalı kefiller ... ve ...'in kefaletlerinde kefalet türün
 
 ## İstanbul BAM 13. HD 2023/2109 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984619900)
+
 No.lu Taksitli Ticari Kredi Ödeme Planı'ndaki imzaların müvekkiline ait olmamakla ve müvekkilinin herhangi bir borcu ve sorumluluğu bulunmamakla birlikte ve hiçbir şekilde kabul anlamına gelmemek üzere; anılan taksitli kredi ödeme planında müvekkilinin adi kefil olarak belirtilmiş olup, bu yönüyle de davacının bu kaleme dair alacak iddialarının açıkça haksız ve dayanaksız olduğunu, taksitli ödeme planındaki imzaların müvekkile ait olduğunun kabulü varsayımı halinde dahi -ki mübrez imza incelemesi raporları ile sabit olduğu üzere böyle olmadığını, davacı tarafın var olduğunu iddia ettiği söz konusu alacağını öncelikle asıl borçludan tahsil etmesi, yukarıdaki varsayımda ancak borcun tahsil edilemeyen kısmına ilişkin kesin aciz vesikası aldıktan sonra varsa bakiye alacak için müvekkile yönelmesinin gerektiğini; davacı tarafça var olduğu iddia edilen alacağın asıl borçludan tahsiline yönelik bütün yolların tüketilmemiş olduğundan, müvekkile yönelen dava konusu taleplerin bu açıdan da haksız ve dayanıksız olduğunu; yerel mahkemenin aksi yöndeki kısmen kabul kararına bu sebeple de itiraz edildiğini, Kredi sözleşmelerinde yer alan ve davacının taleplerine dayanak gösterilen maddelerin
 açıkça “genel işlem şartı/koşulu” mahiyetinde düzenlemeler olup, davacının müvekkile yönelik taleplerinin, bu yönüyle de TBK düzenlemelerine aykırı ve haksız ve dayanaksız olduğunu, hükme esas alınan bilirkişi raporlarında ve Yerel Mahkemenin gerekçeli kararında da anılan sözleşme düzenlemelerinin genel işlem şartlarını haiz olduğunun açıkça belirtilmiş olmasına rağmen, bir kısım sübjektif ve hatalı görüş ve değerlendirmelerle bu sözleşme maddelerinin geçerli olduğu kabulüyle hüküm kurulmasının yasaya ve usüle aykırı olduğunu, davacı tarafça işbu dava konusu alacak talebine dayanak gösterilen kredi sözleşmelerinde yer alan ve bilirkişi raporlarında da aynen hesaplamaya esas alınan borcun varlığının tespitine, muacceliyet, faiz, temerrüt vb. uygulamalara ilişkin tüm maddeler açıkça “genel işlem şartı/koşulu” mahiyeti ve içeriğinde düzenlemeler olup, yasa gereği geçersiz olduğunu, Nitekim Yerel Mahkemece aynen hükme esas alınan bilirkişi raporunda ve dolayısıyla Yerel Mahkemenin gerekçeli kararında dahi anılan sözleşme düzenlemelerinin; genel işlem şartlarına haiz olduğu belirtilmiş ve tespit edilmiş olmasına rağmen yine aynı raporun devamında ve itirazlarına rağmen ek rapor ve Yerel
 Mahkemenin gerekçeli kararında bankanın kredi uygulamalarına dair birtakım hatalı ve sübjektif değerlendirmelerle sözleşme hükümlerinin geçerli olduğu yönünde görüş bildirilmesinin çelişkili olduğunu, yerel mahkemece anılan sözleşme düzenlemeleri geçerli görülerek bu düzenlemeler doğrultusunda müvekkili aleyhine hüküm kurulmasının yasaya ve usüle aykırı olduğunu, Müvekkil tarafından imzalanmamış olduğu sabit bulunan sözleşmeler hariç olmak üzere ve bu kapsamda imza itirazlarına ilişkin tüm beyan ve itirazlarının saklı kalmak kaydıyla; öncelikle, müvekkilinin, davacı bankaya, 27.05.2008 tarihli sözleşmeden veya başkaca bir sözleşme veya düzenlemeden kaynaklanan hiçbir borcu bulunmadığını, kaldı ki, kabul anlamına gelmemek üzere bir an için gerçekten 27.05.2008 tarihli sözleşme kapsamında bir borcun varlığı varsayımı halinde dahi -ki olmadığını- TBK m.
@@ -48,6 +52,8 @@ Mahkemenin gerekçeli kararında bankanın kredi uygulamalarına dair birtakım 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun KISMEN KABULÜ ile; İstanbul Anadolu 1. Asliye Ticaret Mahkemesi'nin 25/05/2021 tarih ve 2014/1226 Esas - 2021/419 Karar Sayılı kararının HMK'nın 353/1-b-2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2023/558 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893400000)
 
 İİK'nin 23. maddesinde ifade edildiği gibi rehin: ipotek ve taşınır rehni tabirlerine giren bütün taşınır ve taşınmaz rehinlerini, ipotek: ipoteklere, ipotekli borç senetlerinin, irat senetlerini, eski hukuk hükümlerine göre tespit edilmiş taşınmaz rehin lerinin, taşınmaz mülkiyetinin, bazı taşınmazlar üzerindeki hususi imtiyazları ve taşınmaz eklenti üzerine rehin muamelelerini ifade eder. (bkz Mahmut Coşkun , Konkordato ve İflas Hukuku, s: 135) Alacaklı banka alacağını Kredi Garanti Fonu kefaleti ile kullandırdığı belirtilmekle mahkemece banka alacağının tamamının imtiyazlı olarak değerlendirilip değerlendirilmeyeceği hususunun da tartışılması gerekmektedir. 6098 sayılı TBK m 581. maddede kefalet sözleşmesi düzenlenmiştir.
 Maddede, kefalet Sözleşmesi, kefilin alacaklıya karşı, borçlunun borcunu ifa etmemesinin sonuçlarından kişisel olarak sorumlu olmayı üstlendiği sözleşme olarak tanımlanmıştır. 585. maddede adi kefalet düzenlenmiş, adi kefalette alacaklının borçluya başvurmadıkça kefili takip edemeyeceği ancak, istinai haller arasında, borçlu aleyhine yapılan takibin sonucunda kesin aciz belgesi alınması, borçlu aleyhine Türkiye’de takibin imkansız hale gelmesi veya önemli ölçüde güçleşmesi, borçlunun iflasına karar verilmesi ve borçluya konkordato mehli verilmiş olması sayılmıştır. Aynı yasanın 586. maddesinde ise iş bu yargılamada değerlendirilmesi gereken müteselsilen kefalete yer verilmiştir.
@@ -61,6 +67,8 @@ TBK 586/1. fıkrada “Kefil, müteselsil kefil sıfatıyla veya bu anlama gelen
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Alacaklılardan ... vekilinin istinaf başvurusunun HMK 352/1-c bendi uyarınca USULDEN REDDİNE, diğer alacaklıların istinaf başvurusunun ise KABULÜNE, 2-İstanbul 3. Asliye Ticaret Mahkemesi'nin, 2018/881 Esas, 2021/22 Karar sayılı ve 22/01/2021 tarihli kararının HMK'nin 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2023/219 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878391800)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...İstanbul ... İcra Müdürlüğü'nün ...
 

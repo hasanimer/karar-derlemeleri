@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2021/10356 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704399000)
+
 Davacı; davalıların murisine ait taşınmazın 330 m²'lik bölümünü 14/11/1979 tarihinde noterde düzenlenen gayrimenkul satış vaadi sözleşmesi ile satın aldığını, taşınmazın tescilini sağlamak amacı ile açılan davanın reddi kararının temyiz incelemesinden geçerek kesinleştiğini, sözleşmenin ifa olanağının bulunmadığını ileri sürerek; satım bedeli olarak ödenen 33.000 liranın denkleştirici adalet kuralı gereğince ve taşınmazın bugünkü değeri de gözetilerek şimdilik 10.000TL’nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
 Davalılar; taşınmazın murisleri tarafından önceki maliklerden haricen satın alındığını, parselleme sırasında yeni parsel numarası alarak her nasılsa ilk malikler adına tescil edildiğini, zilyetliğin devri ile sorumluluğun yerine getirildiğini, savunarak, davanın reddini dilemişlerdir.
@@ -44,6 +46,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK’nın 428. maddesi gere�
 
 ## Yargıtay 3. HD 2020/2182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579061500)
+
 Davacı vekili, 16.02.2015 tarihli dava dilekçesinde, davacı ile davalıların, davalıların oluşturduğu proje ortaklığındaki C Blok 15. Kat 173 numaralı dairenin davacıya satımı konusunda haricen anlaştıklarını, bu anlaşma uyarınca davacının davalılara toplam 169.750 TL ödeme yaptığını, bedelini ödediği ve inşaat tamamlandığı halde dairenin tapuda kendisine devrinin gerçekleşmeyip, dava dışı 3. bir şahsa devredildiğini, ödemiş olduğu bedelin ve menfi müspet zararı ile yoksun kalınan karın tespiti ile tahsiline ilişkin olarak ...
 
 …
@@ -63,6 +67,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalıların sair temyi
 
 ## Yargıtay 13. HD 2019/11900 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/554175500)
+
 Davacı, davalıdan 01.10.1986 tarih ve 237 no'lu belediye encümen kararı ile toplam 166.540,00 TL bedelle bir taşınmaz satın aldığını, ancak geçen süre içinde davalının dava konusu taşınmazın bedeli peşin ödenmesine rağmen tapu devrini yapmadığını, bu konudaki tüm başvurularının sonuçsuz kaldığını, bu arada taşınmazın mülkiyetinin hazineye geçtiğini henüz öğrendiğini, davalının edimini yerine getirmediğini, arsa bedelini peşin ödediği halde hem satın aldığı arsayı alamadığını hem de ödediği bedeli geri alamadığını, davalının haksız ve sebepsiz olarak aldığı arsa bedelini denkleştirici adalet ilkesi gereğince dava tarihindeki arsanın değeri üzerinden iade etmesi gerektiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 20.000,00 TL'nin davalıdan tahsilini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -79,6 +85,8 @@ Mahkemenin açıklanan bu ilkeler doğrultusunda inceleme ve araştırma yaparak
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz olunan kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/4147 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/200428300)
 
 Davacı vekili, müflis şirket ile gayrimenkul satış vaadi sözleşmesi imzalandığını ve satın alınan taşınmazın satış bedelinin 169.720,00 USD olarak ödendiğini, dairenin müvekkiline teslim edilmediğini, sadece sözleşme gereğince davalıya ait masraflar da müvekkilince karşılanmak suretiyle kat irtifak tapusunun alındığını, gecikilen her ay için 190,00 USD gecikme cezası kararlaştırıldığını, 169.720,00 USD anapara alacağı, 8.170,00 USD gecikme tazminatı alacağı ve 22.492,00 USD iflas tarihine kadarki işlemiş faiz alacağı olmak üzere toplam 200.382,00 USD alacakların masaya yazdırılmaları talebinin reddedildiğini ileri sürerek, 200.382,00 USD alacağın davalı müflisin iflas masasına kayıt ve kabulüne karar verilmesini talep ve dava etmiştir.
 
@@ -101,6 +109,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, müflis davalı şirket iflas idaresi 
 
 ## Yargıtay 8. HD 2014/16767 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/336740000)
+
 Davalı Maliye Hazine'si vekili ise, kendilerine husumet düşmeyeceğini belirterek, kendilerine karşı açılan davanın reddini talep etmiştir.
 
 …
@@ -118,6 +128,8 @@ Ne var ki davacı taraf temyiz dilekçesinde hesaplama şekli konusundaki talebi
 
 ## Yargıtay 3. HD 2014/3854 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88096700)
+
 Davacı vekili, müvekkilinin S.. B..ne ait K... köyü 785 parsel sayılı 361.15 m2 yeri 18.11.1992 tarihinde ihale yolu ile 12.093.525 TL bedelle satın aldığını, satış bedelinin yarısı olan 6.050.000 TL nin 02.12.1992 tarihinde ödendiğini, yarı bedelinin de taşınmaz üzerindeki tedbirler kaldırıldıktan sonra ödeneceğini, yarı bedelin tahsilinin müvekkilinden istenmediğini, tedbirlerin kaldırılıp taşınmazın tapuda devrinin müvekkiline verilmediğini, davalı belediyenin müvekkilinin vermiş olduğu parayı hazineye irat kaydettiğini, bu işlemin haksız olduğunu ileri sürerek, müvekkilinin 02.12.1992 tarihinde vermiş olduğu 6.050.000 TL nin, dava konusu yerin gerçek değeri üzerinden hesaplanarak müvekkiline iadesine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davanın zamanaşımına uğradığını, davacı ödeme yapmadığından dolayı ihalenin bozulduğunu, açılan davanın haksız olduğunu belirterek, davanın reddini savunmuştur.
@@ -133,6 +145,8 @@ O halde mahkemece, davalı belediyenin geçerli bulunan satım sözleşmesi uyar
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 14. HD 2013/15749 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/659176200)
 
 Davacı ..., 3 parsel sayılı taşınmazın maliki olduğunu, davalı yüklenici ... ile 02.03.1998 günü noterde düzenledikleri arsa payı karşılığı inşaat sözleşmesinin yüklenicilerin edimlerini yerine getirmediği gerekçesiyle hükmen geriye etkili feshedildiğini, kararın infazında taşınmazın davalılar tarafından işgal edildiğini öğrendiğini ileri sürerek, elatmanın önlenmesini, kal ile taşınmazların boş olarak tarafına teslimini ve şimdilik 5.000 TL ecrimisilin davalılardan alınmasını istemiştir.
 
@@ -155,6 +169,8 @@ SONUÇ: Yukarıda (1.) bentte açıklanan nedenlerle davalı ... vekilinin tüm;
 
 ## Yargıtay 14. HD 2013/8792 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649276500)
+
 Davacılar, davalı ... ile 09.07.2003 günü ... 1. Noterliği’nde düzenledikleri sözleşme ile 1 parsel sayılı taşınmazın devrinin düzenlendiğini, tahsis hakkı davalıya ait olan dava konusu taşınmazın dava dışı ...
 
 …
@@ -175,6 +191,8 @@ SONUÇ: Yukarıda (1.) bentte açıklanan nedenlerle davalı vekilinin tüm, dav
 
 ## Yargıtay 3. HD 2013/4044 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/259923500)
+
 Dava, gayrimenkul satış vaadi sözleşmesinin feshi nedeniyle sözleşmeye konu daire bedelinin sebepsiz zenginleşme hükümleri doğrultusunda davalı yüklenici ve davalı arsa sahibinden müştereken ve müteselsilen tahsili istemine ilişkindir.
 
 Mahkemece; davalı arsa sahibi aleyhine açılan davanın husumet yokluğu nedeniyle reddine; davalı yüklenici aleyhine açılan davanın kısmen kabulü ile denkleştirici adalet ilkesine göre hesaplanan 5.448,90 TL'nin davalı yükleniciden tahsiline karar verilmiş; hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -193,6 +211,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 13. HD 2012/16177 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752882300)
+
 Davalılar, davanın reddini dilemişlerdir.
 
 Mahkemece, davacılar ile müteahhit arasındaki gayrimenkul satış sözleşmeleri de resmi şekilde yapılmadığından dolayı davacıların dairelerin rayiç bedellerini isteyemeyecekleri ancak denkleştirici adalet ilkesi gereği belirlenen güncel değerlerinin tahsilini isteyebilecekleri ve davalı arsa sahiplerine ve ...'e husumet yöneltilemeyeceği gerekçesi ile davacı ...'un tapu iptali ve tescil talebinin reddine, davacılar ... ve ...'un alacak talepleri yönünden davalarının kısmen kabulü ile, 30.417,00 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılar ...,... ve ... ... 'ten müştereken ve müteselsilen alınarak davacı ...'e verilmesine, 46.412,68 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılar ...,... ..., VE ..'ten müştereken ve müteselsilen alınarak davacı ...'a verilmesine, davacıların fazlaya ilişkin taleplerinin reddine, davacıların kira alacağı talebi yönünden davalarının reddine, davalılar ..., ..., ..., ..., ..., ... ve ... yönünden davacıların davalarının husumetten reddine karar verilmiş; hüküm, davacılar ve davalı ... mirasçıları tarafından temyiz edilmiştir.
@@ -210,6 +230,8 @@ Toplanan delillerden ve dosya kapsamından davaya konu taşınmazın davalı mü
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı ... mirasçılarının tüm temyiz itirazlarının, davacıların davalı ...'e yönelik temyiz itirazlarının reddine, 2. ve 3. bentte açıklanan nedenlerle hükmün davacılar yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2011/10373 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031227800)
 
 Davacılar vekili, tarafların kardeş olduklarını, uzun yıllar birlikte çalışıp, ticaret yaptıklarını, elde edilen gelirlerle genelde en büyük kardeş olan davalı ... adına taşınmaz alındığını, daha sonra taraflar arasında anlaşmazlık çıktığını, bunun üzerine 10/6/2003 tarihinde Hisse Devir Tutanağı düzenlenerek, aralarındaki ortaklığa son verildiğini ancak davalının adına kayıtlı olan Hisse Devir Tutanağında yer alan taşınmazlardaki müvekkillerine vermesi gereken hisseleri tapuda devretmediğini ileri sürerek Ankara ili Yenimahalle ilçesi 290, 366 ve 446 parsellerdeki davalıya ait hisselerin her bir müvekkili açısından % 25 oranında iptali ile adlarına tesciline, bu mümkün olmaz ise, fazlaya ilişkin haklar saklı kalmak kaydıyla her bir müvekkili açısından % 25'er hisseye isabet eden 120.000'er YTL'den toplam 360.000 YTL'nin davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 

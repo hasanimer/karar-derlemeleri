@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 7. HD 2022/5322 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828963400)
+
 Davacı vekili dava dilekçesinde, taşınmaz alımı konusunda davalı ...’nu vekil tayin ettiğini, 2005 yılında adı geçen davalının Ürgüp’te çok kazançlı taşınmazların bulunduğunu ve müvekkilinin para göndermesi halinde tapu toplayabileceğini söylemesi üzerine, müvekkilinin dönem dönem para göndermeyi kabul ettiğini ve dava konusu 385 ada 65 ve 68 parsel sayılı taşınmazların alımı için 2005 yılında toplam 45.000,00 TL ödediğini ancak davalı ...’nun taşınmazları birlikte hareket ettiği davalı ... üzerine tescil ettirdiğini, bilahare müvekkilinin davalı ... ile 01.08.2012 tarihli protokolü düzenlediklerini, davalının söz konusu protokolün gereklerini yerine getirmediğini ileri sürerek; dava konusu taşınmazların tapu kayıtlarının iptali ile müvekkili adına tesciline, olmadığı taktirde tespit edilecek alacak ile müvekkilinin maddi ve manevi zararının davalılardan tahsiline karar verilmesini talep etmiş;dava değerinin keşif ve bilirkişi incelemesi ile tespit edilecek değere göre arttırılmak üzere fazlaya ilişkin hakları saklı kalmak üzere 10.000,00 TL olduğunu belirtmiştir.
 
 …
@@ -38,6 +40,8 @@ O halde mahkemece, TEFE ve TÜFE endekslerinin Devlet İstatistik Enstitüsünde
 Mahkemece verilen ilk kararın, Yüksek Yargıtay tarafından bozulması sonrası, mahkemece işbu temyize konu yeni karar tesis edilmekle, Dairemiz tarafından yapılan inceleme sonucu, sayın çoğunluk yukarıda belirtildiği şekilde kararın bozulmasına karar vermiş bulunmakla karşı oyumuz aşağıdaki şekilde açıklanmıştır.
 
 ## Yargıtay 3. HD 2022/2026 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/757832700)
 
 Davacı, ...Köyü, ...mevkinde bulunan doğusu devlet ormanı, batısı ... tarlası, kuzeyi devlet ormanı, güneyi devlet ormanı ile çevrili 2.500 m2 miktarlı taşınmazı bedelini ödemek suretiyle 09.08.1989 tarihli taşınmazın zilyetlik yolu ile satışına satışına dair senet başlıklı satış sözleşmesi ile davalıdan satın aldığını, malik sıfatıyla kullanmaya başladığını, 2003 yılında tapu alabilmek için ... 2. Asliye Hukuk Mahkemesi'nin 2003/537 E. sayılı dosyası ile dava açtığını, taşınmazla ilgili ellerinde tapu kaydı bulunduğunu ileri süren ...ve dava arkadaşlarının kendisini hasım göstermek suretiyle tescile itiraz ve meni müdahale talebiyle mahkemenin 2004/158 E. sayılı dosyası ile dava açtıklarını, bu davanın birleştirme kararı ile tarafından açılan 2.
 
@@ -58,6 +62,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle tarafların sair temyiz itira
 
 ## Yargıtay 8. HD 2021/3705 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664497600)
+
 Davacılar vekili, vekil edenlerinin ... mirasçıları olduğunu, muris ...’nın bir kısım gerçek kişi davalıların murisi ...’ndan 1.2.1980 tarihinde dava konusu .... mevkinde bulunan 1 nolu özel parselden 4000 m2 yer satın aldığını, taşınmaz üzerine 1982 yılında ev yaparak 31.8.1993 tarihinde Ümraniye Belediyesine beyanda bulunduklarını, kalan kısımda yine bir gecekondu inşa ettiklerini ve kavak ağaçları diktiklerini, bugüne kadar ihtilafsız olarak kullandıklarını, ancak murisin satın almış olduğu taşınmazın davalıların adına tescil edildiğini öğrendiklerini açıklayarak, davalılar adına olan tapu kayıtlarının iptali ile vekil edenleri adına tesciline, mümkün olmaz ise taşınmazın değerinin hesaplanarak davalılardan alınmasına karar verilmesini istemiştir.
 
 …
@@ -73,6 +79,8 @@ Tüm bu açıklamalara göre, ... mirasçıları olan bir kısım davalıların 
 SONUÇ: Yukarıda 2. bentte açıklanan nedenle davacılar vekilinin yazılı temyiz itirazları yerinde görüldüğünden kabulü ile Bölge Adliye Mahkemesinin istinaf isteminin esastan reddine dair kararının KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2020/8151 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648167900)
 
 Davacılar, davalı ile 27/08/1979 tarihli arsa satış senedi ile ... ilçesi ...
 
@@ -95,6 +103,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle kararın BOZULMASI
 
 ## Yargıtay 8. HD 2020/5473 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/609600500)
+
 Davacı vekili, vekil edeninin 04.03.1993 tarihinde 91 parsel sayılı 377 m2’lik arsayı 5.000,00 TL’ye harici gayrimenkul satış ve zilyetliğin devri sözleşmesi ile satın aldığını ve bedelini nakden ödediğini, satın aldığı tarihten itibaren de nizasız ve fasılasız olarak kullandığını belirterek, bahsi geçen taşınmazın tapu kaydının iptali ile adına tescilini, bu talepleri kabul görmez ise denkleştirici adalet ilkesine göre belirlenecek bedel yönünden fazlaya dair haklarını saklı tutarak 7.250,00 TL’nin tahsilini talep etmiş, ıslah ile taleplerini 42.423,76 TL’ye yükseltmiştir.
 
 Davalı taraf cevap dilekçesi vermemiş, yargılamada davanın reddini savunmuştur.
@@ -114,6 +124,8 @@ SONUÇ: Davalı vekilinin temyiz itirazlarının yukarıda yazılı nedenlerle k
 
 ## Yargıtay 3. HD 2020/5283 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/618535400)
+
 Davacı, davalı şirketten 'hisseli gayrimenkul satış sözleşmesi' ile tatil amaçlı devre mülk adı altında gayrimenkul hissesi satın aldığını, sözleşmeye konu ... İli, ... İlçesi Yaylabağı köyü, 105 ada 128 parsel sayılı arsa vasıflı taşınmazda C blok 2.
 
 …
@@ -127,6 +139,8 @@ Her dava açıldığı tarihteki fiili ve hukuki duruma göre karara bağlanır.
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, (2) numatralı bentte açıklanan nedenlerle hükmün HUMK'un 428. Maddesi uyarınca, davalı yararına BOZULMASINA …
 
 ## Yargıtay 8. HD 2020/3373 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648232200)
 
 Davacılar vekili, davacıların maliki olduğu 16 ada 168 parsel sayılı taşınmaz ile davalı ...'ın maliki olduğu 16 ada 167 parsel sayılı taşınmaz arasındaki bir kısım yerin davalı ... tarafından bir kısım davacıların mirasbırakanı ...'a 24.02.1972 tarihli sözleşme ile haricen satıldığını, dava konusu taşınmazın tesciline esas olan Arsin Kadastro Mahkemesinin 2003/4 Esas, 2006/11 Karar sayılı dava dosyasında yapılan yargılamada tarafların birlikte savunma yapıp 24.02.1972 tarihli sözleşmeyi Mahkemeye sunduklarını, bahsi geçen davada hükme esas alınan bilirkişi raporundaki maddi hata sebebiyle taşınmazlar arasındaki sınırın yanlış gösterildiğini ileri sürerek; 24.02.1972 tarihli sözleşmedeki şekliyle 16 ada 167 ve 168 sayılı parseller üzerindeki binalar arasında bulunan taşınmazın tapu kaydının iptali ile eşit olarak 16 ada 167 ve 168 parsel sayılı taşınmazlara ilavesini, bu mümkün olmadığı takdirde 24.02.1972 tarihli sözleşme ile ödenen 4.000 TL'nin ve faizle karşılanamayacak zararın davalı ...'dan alınarak vekil edenlerine verilmesini talep ve dava etmiştir.
 
@@ -148,6 +162,8 @@ SONUÇ: Davalılar vekilinin temyiz itirazları yukarıda 2. bentte gösterilen 
 
 ## Yargıtay 3. HD 2020/1943 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579502800)
+
 Davacılar; müşterek murisleri ... ile davalı arasında, davalının hissedar olduğu taşınmazın, davacılara satışı konusunda 30/09/1970 tarihinde harici bir satış anlaşması yapıldığını, anlaşmaya konu olan taşınmaz üzerindeki davalının hissesi kadar bir taşınmaz parçasının zilyetliğinin, aynı tarihte müşterek murisine geçtiğini, satış bedelinin tamamının peşinen ödendiğini, murisin vefatından sonra da söz konusu taşınmazı nizasız ve fasılasız olarak kullana geldiklerini ancak ... Sulh Hukuk Mahkemesinin 2010/166 Esas sayılı dosyası ile iş bu taşınmaz için ortaklığın giderilmesi davası açıldığı ve davanın halen derdest olduğunu ileri sürerek, harici satış anlaşması ile davalıdan satın alınan taşınmaz bölümünün kendilerine ait olduğunun tespiti ile, bu kısmın bedelinin taşınmazın tümünün toplam değeri üzerinden hesaplanmasına, ...
 
 …
@@ -166,6 +182,8 @@ SONUÇ: Yukarıda açıklanan esaslar göz önünde tutulmaksızın yazılı şe
 
 ## Yargıtay 5. HD 2019/16057 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/539000900)
+
 Mahkemece davanın kabulüne karar verilmiş, hüküm davalı idare vekilince temyiz edilmiştir.
 
 …
@@ -177,6 +195,8 @@ Bu itibarla; zararın Türkiye İstatistik Kurumu tarafından açıklanan Yurt �
 Davalı idare vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya uygun hükmün ONANMASINA …
 
 ## Yargıtay 8. HD 2019/10333 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/567235200)
 
 Davacı vekili, 04/11/1980 tarihli gecekondu enkaz satış senedi ve zilyetliğin devri sözleşmesi gereğince 2 katlı evin zemin kattaki gecekondu binası, arsa vs mütemmim cüzleri ile birlikte 95.000,00 TL bedelle müvekkili tarafından satın alındığını ve zilyetliğin müvekkiline devredildiğini, tapu kaydına 64 numaralı binanın müvekkiline ait olduğu şerhinin düşüldüğünü, buna rağmen ortaklığın satış sureti ile giderilmesi davasında bina bedelinin davalılara payları oranında ödenmesine karar verildiğini belirterek tapunun iptali ile belirlenecek bölümün müvekkili adına tescilini, olmadığı takdirde taşınmaz bedelinin, bu da olmadığı takdirde muhtesat bedelinin davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -196,6 +216,8 @@ SONUÇ: Yukarıda 2 nolu bentte açıklanan nedenlerle davacı vekilinin temyiz 
 
 ## Yargıtay 3. HD 2019/9998 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/569121600)
+
 Davacı, davalı ile yapılan 04.12.2009 tarihli satış vaadi sözleşmesi ile davalı adına kayıtlı daireyi satın aldığını, karşılığında davalının 8.500,00 TL elden ödeme yaptığını, ayrıca 66.500,00 TL konut kredisini davalının bizzat bankadan teslim aldığını, dairenin satış bedeline ilişkin olarak davalıya toplam 75.000,00 TL ödeme yaptığını, inşaat tamamlanmadığı için daireyi satın aldıktan sonra daire için faydalı masraflar yaptığını, bir süre sonra davalı tarafından açılan tapu iptali ve tescil davası üzerine mahkemece, adına olan tapu kaydının iptaline, dairenin davalı adına tesciline karar verildiğini, tapunun iptali neticesinde davalının, ödenen satış bedeli ve yapılan faydalı masraflar kadar sebepsiz zenginleştiğini ve bu miktarların tarafına iade edilmesi gerektiğini belirterek; toplam 109.993,84 TL'nin ödeme tarihlerinden itibaren reeskont faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı, davanın zamanaşımına uğradığını, diğer taraftan davacının kendisini zarara uğrattığını, kendisine ait daireyi üniversite öğrencilerine kiraya vererek kira geliri elde ettiğini, bu nedenle de o yerin masraflarına katlanması gerektiğini savunarak; davanın reddine karar verilmesini istemiştir.
@@ -212,6 +234,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının sair temyiz 
 
 ## Yargıtay 3. HD 2019/3398 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514679300)
+
 Davacı; yap-sat tabir edilen inşaat işleri yapan ve uzaktan akrabası olan davalı ...'e 1997 yılında 1.000 DM borç verdiğini, davalının borcuna karşılık kendisine daire vermeyi teklif ettiğini, dairenin satışı hususunda anlaşmaları üzerine ayrıca 3.035 DM ile 1.000 USD'yi nakit olarak davalıya ödediğini, bakiye kalan satış bedeli içinde 30 adet 30.000.000 TL(yeni 30 TL)'lik bono düzenleyerek davalıya teslim ettiğini, 16 adet bonoyu bazen elden bazen de davalının gösterdiği banka hesabına ödediğini, bu aşamada davalının geriye kalan tutarı biriktirerek toplu olarak ödemesini teklif ettiğini, bu nedenle 14 adet bono bedelini hesabında biriktirdiğini ve 1999 yılının ilk aylarında davalıya ödemek istediğini, ancak davalının bonoların süresinde ödenmediğini bildirerek her bir bono için ayrıca 50.000.000 TL (yeni 50 TL) ödenmesini istediğini, dairenin tapusunu alabilmek için bu durumu kabul etmesine rağmen davalının tapuyu vermeyeceğini söylediğini, bunun üzerine hakkında savcılığa suç duyurusunda bulunduğunu, ancak davalının taşınmazdaki payının bir bölümünü anne bir kardeşi olan diğer davalı ...'e muvazaalı olarak devrettiğini ileri sürerek; muvazaalı işleme dayanan yolsuz tescilin
 iptalini, bu talebinin kabul edilmemesi halinde ise; fazlaya ilişkin hakkı saklı kalmak üzere, dairenin bedeli olan 1.000.000.000 TL (yeni 1.000 TL)'nin dava tarihinden itibaren işleyecek faizi ile birlikte davalı ...'den tahsilini talep etmiştir.
 
@@ -226,6 +250,8 @@ Buna göre mahkemece; davacı ile davalı ... arasında şifahen düzenlenen dai
 SONUÇ: Yukarıda birinci bendde açıklanan nedenlerle davalı ve dahili davalıların sair temyiz itirazlarının reddine, hükmün HUMK'nın 428 inci maddesi gereğince ikinci bendde açıklanan nedenlerle davalı ... yararına, üçüncü bentte açıklanan nedenlerle dahili davalılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2019/2601 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/504032300)
 
 Davacı; davalı ile imzalanan 27/04/2013 tarihili harici yazılı sözleşme ile 115.000 TL bedelle ... ilçesi,... Mah, 2945 ada, 36 Parsel de yapımına başlanılacak olan İnnova 4 adlı projeden A4 Blok, 7.
 

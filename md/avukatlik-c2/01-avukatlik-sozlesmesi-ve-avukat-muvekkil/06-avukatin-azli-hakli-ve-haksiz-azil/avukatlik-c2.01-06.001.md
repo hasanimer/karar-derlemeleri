@@ -33,6 +33,8 @@ Olayda İdare Mahkemesince; Cezaevi yiyecek bedellerinin (...) tahsili amacıyla
 
 ## Danıştay 4. D. 2023/4723 E., 2024/6236 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114908900)
+
 İlk Derece Mahkemesi kararının özeti: İdare Mahkemesince verilen kararda; dosyadaki bilgi ve belgeler ile bilirkişi raporu birlikte değerlendirildiğinde, Hazineye ait taşınmazın davacı şirket tarafından fuzulen işgal edilmesi nedeniyle toplam 30.323,55 TL ecrimisil bedeli istenebileceği, bu durumda, dava konusu işlemin anılan miktara ilişkin kısmında hukuka aykırılık, bu tutarı aşan kısmında ise hukuka uyarlık bulunmadığı sonucuna varılmıştır. Belirtilen gerekçelerle dava konusu işlemin 23.532,52 TL'lik kısmının iptaline, 30.323,55 TL'lik kısmı yönünden ise davanın reddine karar verilmiştir.
 
 …
@@ -46,6 +48,8 @@ Aynı Kanunun 31. maddesinde, yargılama giderleri ile ilgili olarak bu Kanunda 
 Temyize konu ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının, dava konusu işlemin ... TL'lik kısmının iptaline …
 
 ## Danıştay 13. D. 2023/3111 E., 2024/26 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1057548100)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -61,6 +65,8 @@ Bu kapsamda, yargılamanın yenilenmesi isteminin reddedilmesi nedeniyle yeni bi
 
 ## Danıştay 10. D. 2019/10134 E., 2023/6564 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063008500)
+
 DAVANIN_KONUSU : 21/06/2019 tarih ve 30808 sayılı Resmî Gazete’de yayımlanan Kişisel Sağlık Verileri Hakkında Yönetmeliğin “Sağlık verilerine avukatların erişimi” başlıklı 10. maddesinin iptali istenilmektedir.
 
 DAVACININ İDDİALARI :
@@ -68,6 +74,8 @@ Davacı tarafından, dava konusu düzenlemenin başta adil yargılanma hakkı, s
 edilmesi ve çabuklaştırılmasına ve gerekli bilgi ve belgelerin toplanabilmesine yardımcı olmaları gerektiği, avukatların teklif edilen her işi kabul zorunluluğu bulunmadığından, dava konusu hükümde, avukatın haksız veya meslek anlayışına uygun düşmeyen bir davayı almasını önlemek ve tüm hazırlıklarını yaparak dava açmasını sağlamak için hüküm altına alınan Avukatlık Kanunu hükümlerine aykırı bir düzenleme yapıldığı, 6698 sayılı Kişisel Verilerin Korunması Kanunu'nun 6. maddesinde özel nitelikli kişisel verilerin işlenme şartlarının düzenlendiği, 1136 sayılı Avukatlık Kanununda da avukatın sır saklama yükümlülüğü bulunduğunun hüküm altına alındığı, dolayısıyla uymakla yükümlü oldukları, sonucunda hukuki, cezai ve disiplin anlamında sorumluluklarının doğacağı "sır saklama yükümlülüğü" nedeniyle avukatların müvekkillerinin sağlık verilerine ulaşmasında herhangi bir sakınca bulunmadığı, dava konusu düzenlemenin iptaline karar verilmesi gerektiği ileri sürülmektedir.
 
 ## Danıştay 8. D. 2020/7195 E., 2022/6335 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879102100)
 
 Adli Yardım Bürosunda 50 avukat görevlendirilmesi düzenlemesi ile neyin kastedildiğinin belirgin olmadığı, şayet düzenleme ile büro faaliyetlerinin yürütülmesi kastediliyorsa hizmetin özelliği gereği sayının yetersiz olduğu, düzenlemenin hukuki belirlilik ilkesine aykırı olduğu; Avukatlık Kanunu'nun 177/1. maddesinde Adli Yardım Bürosunun Baro Yönetim Kurulunun gözetiminde çalışacağının düzenlendiği, münhasıran Baro Yönetim Kurullarına ait bulunan bu yetkinin adli yardımdan sorumlu yönetim kurulu üyelerine devredilmesinin hukuka aykırı olduğu, Avukatlık Kanununun 178/2. maddesinde, adli yardım isteminin reddi halinde ilgilisi tarafından yazılı veya sözlü olarak baro başkanına başvuruda bulunulabileceği hususunun düzenlendiği, dava konusu Yönetmeliğin 3. maddesiyle ana Yönetmeliğin 5. maddesinin 3. fıkrasında ise, yasada yer almayan ve yasa ile yetki verilmeyen itiraz süresi belirleme, karar verme gibi konularda düzenleme yapıldığı, hak arama hürriyeti ile ilgili idarenin doğrudan düzenleyici işlem yapma yetkisinin bulunmadığı ifade edilmiştir.
 
@@ -79,6 +87,8 @@ yetkinin Adli Yardım Bürosu'na devredilmesinin ve uyuşmazlık halinde Türkiy
 c- 5. maddesi ile aynı Yönetmeliğin 7. maddesine eklenen 6. fıkra yönünden DAVANIN REDDİNE …
 
 ## Danıştay 8. D. 2021/1893 E., 2021/7142 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/730587800)
 
 Davacı tarafından şikayetli avukatlar aleyhine kendisine ait müvekkilleri etkileyerek azle neden oldukları ve azledenler açısından tahsil edilen paralardan %15 vekalet ücreti kaybına, büroya gelen işlerden de kazanç kaybına uğradığı iddiasıyla 5.000,00 TL maddi tazminatın yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesi istemiyle dava açıldığı, …İş Mahkemesi'nin E:…K:…sayılı kararında, taraflar arasında hizmet ilişkisinin olmadığı, 1136 sayılı Avukatlık Kanunu'nun 44-A bendinde belirtilen gider ortaklığına dayanan "aynı büroda birlikte çalışma" halinin mevcut olduğu, davalılarca dosyaya sunulan hizmet döküm cetvellerinden davacının işveren olarak kayıtlarda adının geçmediği ve "bağımlılık", "zaman", "iş görme", "ücret", "işin yönetim ve denetimi" unsurlarının taraflar arasında bulunmadığı, davacı ve davalıların müvekkillerinden aldığı ortak vekaletnameye istinaden işin yürütüldüğü bu nedenle taraflar arasında iş kanunu anlamında işçi-işveren ilişkisinin kurulmadığı, alacağın niteliği nazara alındığında görevli mahkemenin alacak miktarına göre genel mahkeme olan Asliye Hukuk Mahkemesinde görülmesi gerektiği gerekçesiyle görevsizlik kararı
 verilerek dosyanın …Asliye Hukuk Mahkemesine gönderildiği, …Asliye Hukuk Mahkemesinin …esasına kayıtlı olarak görülen davada, 149 kişiye ait azilname örneği, taraflar arasında uyuşmazlığa konu dava dosyaları, disiplin soruşturmalarıyla ilgili dilekçeler, bilirkişi raporu ve tanık beyanları da dikkate alınarak, davacı avukatın ameliyat olması nedeniyle belirli bir süre avukatlık yapamadığı, bu süreç içinde davalıların davranışları sonucu davacının bir kısım müvekkillerinin davacıyı azlettiği, azil nedeniyle davacının hak kazanabilecek vekalet ücretlerinden mahrum kaldığı, davacının uğradığı zararın davalıların haksız rekabet oluşturan eylemleri sebebiyle elde etmekten mahrum kalınan kazanca ilişkin olduğu, öte yandan davalıların birlikte çalıştığı süre zarfında sır sayılan müvekkil bilgilerini, dürüstlük kuralına aykırı olarak kendi menfaatlerine kullandıkları gerekçesiyle bilirkişi raporunda yer verilen tespitler ve davacının talebiyle de bağlı kalınarak davanın kabulüne karar verildiği anlaşılmaktadır.
@@ -92,6 +102,8 @@ Asliye Hukuk Mahkemesince yapılan yargılamada dinlenen ve şikayetli avukatlar
 Açıklanan nedenlerle, …İdare Mahkemesinin …tarihli E:…K:…sayılı kararının bozulmasına …
 
 ## Danıştay 6. D. 2017/4638 E., 2020/13401 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786932400)
 
 Davacı tarafından, fiilen 7-10 metre genişliğinde olan yolun 17 metre olarak düzenlenmesinin kamu yararı bakımından bilirkişilerce değerlendirilmediği, davanın reddi yolunda verilen İdare Mahkemesi kararının bozulması gerektiği ileri sürülmektedir.
 
@@ -110,6 +122,8 @@ Yine aynı Kanunun 168. Maddesinde; hukuki yardımın tamamlandığı veya dava 
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin temyize konu ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının esasına ilişkin kısmının ONANMASINA vekalet ücretine yönelik olarak BOZULMASINA …
 
 ## Danıştay 10. D. 2004/10375 E., 2007/891 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18309400)
 
 Davacılar, 1136 sayılı Avukatlık Kanununun 4667 sayılı Kanunla değişik 2. maddesinde kamu kurumlarının avukatlara görevlerinin yerine getirilmesinde yardımcı olmak zorunda oldukları ve kanunlarındaki özel hükümler saklı kalmak kaydıyla, bu kurumların avukatın gerek duyduğu bilgi ve belgeleri incelemesine sunmakla yükümlü bulundukları hükme bağlandığı için davalı idarece herhangi bir kanundaki özel hüküm gösterilmeden Tıbbi Farmasötik Ürünler Ruhsatlandırma Yönetmeliğinin 36. maddesi hükmü ileri sürülmek suretiyle kısaltılmış ruhsat başvuru dosyalarının avukat tarafından incelenmesine izin verilmemesinin Avukatlık Kanununun 2. maddesine aykırı olduğunu iddia ettiklerinden, dava konusu bireysel ve düzenleyici işlemlerin hukuka aykırı olup olmadıklarının belirlenebilmesi için avukatın gerek duyduğu bilgi ve belgelerin avukatın incelemesine sunulmasına engel teşkil eden herhangi bir kanun hükmü bulunup bulunmadığının incelenmesi gerekir.
 
@@ -137,6 +151,8 @@ Davalı vekilinin temyiz itirazlarının kabulüyle direnme kararının birinci 
 
 ## Yargıtay HGK 2025/224 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152352000)
+
 5\.
 
 …
@@ -151,6 +167,8 @@ Sözleşmeye bağlılık olarak tanımlanan bu ilkeden ayrılmayı gerektirecek 
 Açmış olduğu kısmi davanın yargılaması sırasında haksız azledilmesiyle davacı avukatın sözleşmede kararlaştırılan ek davayı açma imkânı elinden alınmış olmaktadır. Azil haklı veya haksız her zaman kullanılabilecek bir hak olmakla birlikte 4721 sayılı Türk Medeni Kanun’un 2. maddesinde düzenlenen “Dürüst davranma” ilkesine göre, “Herkes, haklarını kullanırken ve borçlarını yerine getirirken dürüstlük kurallarına uymak zorundadır. Bir hakkın açıkça kötüye kullanılmasını hukuk düzeni korumaz”. Her ne kadar Özel Dairece henüz başlanmayan ve verilmeyen hizmetin bedelinin isteyemeyeceği ilkesinden bahsedilmişse de somut olayda bu durumun davalının haksız azlinden kaynaklandığı açıktır. Bu durumda davalının kendi hareketinin sonuçlarına katlanması gerektiğinden sözleşmeyle kararlaştırılan şekilde ek dava açması, haksız şekilde engellenen davacı avukatın sözleşmeyle belirlenen tüm vekâlet ücretini alabileceği kabul edilmelidir.
 
 ## Yargıtay HGK 2023/440 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919423600)
 
 Davacı vekili; müvekkilinin davalı ...’ın vekili olarak Kemer Kadastro Mahkemesinin 1995/140 Esas (yeni esas 2006/6) sayılı dava dosyasını takip ettiğini, taraflar arasındaki 01.07.2003 tarihli avukatlık ücret sözleşmesine göre bu dosya için 500.000 USD vekâlet ücretinin 10.12.2006 tarihinde ödeneceğinin kararlaştırıldığını, müvekkilinin üzerine düşen edimi ifa ettiğini, on yıl boyunca davayı kesintisiz olarak takip ederek lehe sonuçlandırdığını ve kararın kesinleşerek infaz edilmesini müteakip vekillik görevini başarıyla tamamladığını, buna rağmen vekâlet ücretinin ödenmediğini, ücret alacağının tahsili için başlatılan icra takibinde davalının hem imzaya hem de borca haksız şekilde itiraz ettiğini ileri sürerek itirazın iptali ile takibin devamına karar verilmesini talep etmiştir.
 
@@ -170,6 +188,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarı
 
 ## Yargıtay HGK 2022/1329 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877659300)
+
 Davacı vekili; ... ili, ... ilçesinde ... inşaatına ilişkin olarak verilen ruhsatların ve Kültür ve Tabiat Varlıklarını Koruma Kurulunun 10.03.2004 tarihli karar ve projesinin iptali için dava dışı şirket tarafından ... İdare Mahkemesinin 2005/218 E. sayılı dosyası ile dava dışı ...
 
 …
@@ -181,6 +201,8 @@ Avukatlık Kanunu’nun 174/2. maddesinde “Avukatın azlî hâlinde ücretin t
 Anılan düzenlemeye göre; avukat haklı bir nedenle azledildiği takdirde ücrete hak kazanamaz. Azîl haklı kabul edildiği hâlde, hakkaniyet gereğince ücrete hak kazanıldığından da söz edilemez. Haksız azîl hâlinde ise, avukat hangi aşamada olursa olsun, üstlendiği işe dair avukatlık ücretinin tamamının ödenmesi gerekir. Bu hâlde de, hak edilecek ücretten hakkaniyet indirimi yapılması doğru olmayacaktır.
 
 ## Yargıtay HGK 2021/59 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646417000)
 
 Davacı dava dilekçesinde; davalıların avukatı olarak Kütahya 1.
 
@@ -199,6 +221,8 @@ Anılan düzenlemeye göre; avukat haklı bir nedenle azledildiği takdirde ücr
 Davacının temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2017/1006 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/342586200)
 
 Davalılar, taşınmazı satın aldıkları dava dışı ... ile aralarında yaptıkları protokol gereğince dava dışı belediye ile bedelsiz terk işlemlerini yürütmeleri için vekalet verilmesine ve herhangi bir şekilde el atma olayı olmamasına rağmen davalıların kamulaştırmasız el atma nedeniyle tazminat davasını açtıklarını, tüm masrafları da dava dışı ...' ndan aldıklarını, ayrıca aleyhlerine açılan kamulaştırma davasının kendilerine tebliğ edilmeden davacıların elden tebligatları alarak kendilerini temsil ettiklerini öğrendiklerini, davalıların görevlerinin gereklerini yerine getirmediklerinden dolayı haklı olarak azlettiklerini, aralarında yazılı ücret sözleşmesini de bulunmadığını savunarak davanın reddini dilemişlerdir.
 

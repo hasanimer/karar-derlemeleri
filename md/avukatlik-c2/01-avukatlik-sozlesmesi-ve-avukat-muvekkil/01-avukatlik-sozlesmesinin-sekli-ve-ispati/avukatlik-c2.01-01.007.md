@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 18. HD 2025/1762 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182922700)
+
 Davalı ...
 
 …
@@ -50,6 +52,8 @@ sayılı 01.11.2012 tarihli ilamı ile “davalı yanın ıslah edilen miktarla 
 
 ## İstanbul BAM 44. HD 2025/1314 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182729200)
+
 Davacı vekili dava dilekçesinde özetle; davalı tarafından İstanbul 24. İcra Müdürlüğünün ... E. sayılı dosyası ile müvekkili aleyhine 25.000 TL tutarındaki bono (faiz ve masraflar hariç olmak üzere) ile kambiyo senetlerine özgü haciz yolu ile takip başlatıldığını, icra takibinin açılmasının hem ardından müvekkili İstanbul 20.
 
 …
@@ -62,6 +66,8 @@ toplanıp değerlendirilen delillere göre kararda gösterilen yasal ve yeterli 
 Usûl ve yasaya uygun İstanbul 9. Asliye Ticaret Mahkemesi'nin 28/02/2023 tarih ve 2022/711 E., 2023/137 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 27. HD 2023/381 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883995600)
 
 Davacı vekili özetle; müvekkili şirket ile davalı şirket arasında 22/10/2020 tarihli sözleşmenin akdedildiğini, taraflar arasında akdedilen sözleşmenin ...adresinde bulunan yonga levha üretim tesisindeki binaların çatısındaki mevcut ondüle levhaların sökülmesi ve yerine yenilerinin monte edilmesine ilişkin olduğunu, müvekkili tarafından bahse konu işin yapıldığını, yapılan iş karşılığında 12/11/2020 tarihli ... nolu 91.774,45 TL'lik faturanın kesildiğini, kesilen faturaya ilişkin bedelden davalı şirketin kısmi ödemelerde bulunduğunu ancak kalan fatura tutarının 13.770,70TL'lik kısmının ödenmediğini, buna ilişkin Ankara 10.
 

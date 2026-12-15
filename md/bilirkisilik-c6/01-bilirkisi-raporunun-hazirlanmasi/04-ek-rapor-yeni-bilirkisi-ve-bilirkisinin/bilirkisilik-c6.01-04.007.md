@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2025/447 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126665600)
+
 Dava, işletenin hukuki sorumluluğu ve ZMMS poliçesi kapsamında ölümlü trafik kazası nedeni ile davacıların maddi ve manevi tazminat istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kısmen kabulüne, fazlaya ilişkin talebin reddine karar verilmiştir.
 
 …
@@ -34,6 +36,8 @@ Karşıyaka Asliye Ticaret Mahkemesinin 15/10/2024 gün ve 2023/63 Esas 2024/670
 
 ## İstanbul BAM 13. HD 2025/411 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130682200)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 21/06/2022 tarih ve 2022/45 Esas - 2022/522 Karar sayılı kararında; "Mahkememizce İstanbul ... İcra Dairesine ait ...
 
 …
@@ -45,6 +49,8 @@ Sonuç itibariyle, davacı yanın istinaf başvurusunun kabulü ile ilk derece m
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KABULÜ ile; İstanbul 18. Asliye Ticaret Mahkemesi'nin 21/06/2022 tarih ve 2022/45 Esas ve 2022/522 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 27. HD 2025/105 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114919900)
 
 Davalı ... vekilinin cevap dilekçesinde özetle; davacının İzmir Ticaret Odasınca görevlendirilen, doğalgaz tesisatı yapımı ile iştigal eden konunun uzmanı olmayan tüccar bilirkişiler tarafından laboratuvar incelemesi yapılmaksızın sadece göz kontrolüne dayanarak oluşturulan tespite istinaden dava açtığını, raporda boru imalatında kullanılan sacın haddeleme sırasında içerisinde tufal (cüruf) kaldığının tespit edildiğini, yarılmanın bu nedenle meydana geldiği kanaatinin doğru olmadığını, inceleme sırasında özenle yapılan izolasyonun boru üstüne dökülen kaya parçaları nedeniyle ne hale geldiğinin görüldüğü, boru üzerinde koruyucu izolasyon kalmadığını, raporun kimyasal ve mekanik analiz, metalürjik fotoğraf yani laboratuvar incelemesi olmaksızın yapılan inceleme ile düzenlendiğini, davacının mahkemece belirlenecek bilirkişi yerine bilirkişinin ticaret odası tarafından tespitini tercih ettiğini, müvekkili ile ... ve ... şirketlerinin oluşturduğu iş ortaklığının akdettiği 16.12.2005 tarihli ... mal alım sözleşmesinin 41.1 maddesi gereğince malların kabulünden sonra asgari 2 yıl garanti süresi öngörüldüğünü, davacının ayıbı 2 yıl içinde bildirmek zorunda olduğunu, garanti süresi sona
 erdikten sonra talepte bulunamayacağını, davanın zamanaşımına uğradığını, gaz boru imalinde kalite kontrol sisteminin American Petroleum Institut (API) tarafından onaylandığını, boruların imal edildiği 2005 yılı için düzenlenen API inceleme belgesini dosyaya sunduklarını, belgede API QR kayıt programına ve İSO 9001.2000 koşullarına uygun olduğu sonucuna varıldığının belirtildiğini, sözleşmenin eki zeyilnamenin II. maddesinde boru imalatları test denetim kontrol ve kabullerinin fabrikada üretim sırasında ...'ın onaylayacağı ve tüm masrafları imalatçı firma tarafından karşılanarak bir üçüncü taraf kontrol kuruluşu gözetiminde yapılacağının kararlaştırıldığını, Türk Loydu firmasının görevlendirildiğini, Türk Loydu uzmanlarının üretim süresi boyunca 3 vardiya halinde sürekli gözetim yaptıklarını, kalite kontrol yönetmeliği gereğince düzenlenen raporları ve laboratuvar raporlarını inceleyerek sevk müsaadesi raporu düzenlediklerini, 5600 sayılı borunun lavinasyon testlerinin ekli olduğunu, hiçbir olumsuzluk bulunmadığını, yırtığın müdahale ile oluşmasının mümkün olmadığına dair tespitin statik kurallarına aykırı olduğunu, davacı ile inşa işini üstlenen yükleniciler arasında düzenlenen
@@ -63,6 +69,8 @@ geldiği yerin 20-30 metre uzağında yapılan 2.kazı neticesinde ise, diğer h
 Davacı tarafça davaya dayanak yapılan İzmir Ticaret Odasınca görevlendirilen bilirkişiler tarafından düzenlenen rapordaki yapılan imalatlara ilişkin fiziki tespitler ile yargılama aşamasında alınan bilirkişi heyet raporundaki imalatlara ilişkin fiziki tespitler farklı olduğu gibi, her iki rapordaki olayın meydana gelme nedenine ilişkin tespitlerin de farklı olduğu ve davacı tarafça hükme esas alınan bilirkişi raporuna karşı teknik hususları da içerir şekilde itiraz edildiği halde mahkemece raporlardaki çelişik tespit ve değerlendirmelerin giderilmesi yönünde işlem yapılması ve davacı tarafın teknik itirazlarını karşılar ek rapor alınması gerekirken eksik incelemeyle yazılı şekilde hüküm tesisi dosya kapsamına, usul ve yasaya uygun bulunmadığından davacı vekilinin istinaf başvurusunun kabulüne, mahkeme kararının HMK 353/1.a.6 madde gereğince kaldırılmasına, Dairemiz kararına uygun biçimde yargılama yapılmak üzere dosyanın kararı veren ilk derece mahkemesine gönderilmesine karar verilmiştir.
 
 ## Kayseri BAM 6. HD 2024/2069 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078991600)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin 2007 yılında kooperatife üye olduğunu ve üye olduğu tarihten itibaren aidatlarını düzenli olarak ödediğini, davalı tarafından müvekkiline usul ve yasaya aykırı hazırlanmış kesin maliyet hesabının gönderildiğini ancak müvekkilinin bu kesin maliyet hesabını kabul etmediğini ve itirazlarını davalı kooperatife bildirdiğini, davalı tarafından yapılan kesin maliyet hesabı açık, şeffaf ve denetime açık olmadığını, davalı tarafından kesin maliyet raporu adı altında bir kısım imzasız, bir kısım noterden onayı yapılmadan gönderilen evraklar ile müvekkilinden ödeme talep edilemeyeceğini, müvekkilinin halen davalı kooperatifin üyesi olduğunu, davalı tarafından müvekkiline kesin maliyet raporu adı altında usul ve yasaya aykırı şekilde 377.429,13-TL borç hesabı gönderildiğini, çıkarılan meblağın gerçeği yansıtmadığını ve son derece fahiş bir bedel olduğunu, davalı kooperatifin elindeki belgelere ulaşamadıklarından bahisle fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 1.000,00-TL kısmı için borçlu olmadığının tespitine, davalı tarafından gönderilen kesin maliyet raporunun iptaline, yargılama giderlerinin davalı tarafa tahmiline karar
 verilmesini dava ve talep etmiştir.
@@ -119,6 +127,8 @@ Taraf vekillerinin istinaf talebinin KABULÜ ile ... ....Asliye Ticaret Mahkemes
 
 ## İstanbul BAM 8. HD 2024/1755 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087017500)
+
 Dava; trafik kazası neticesinde meydana gelen cismani zarara dayanılarak açılmış maddi tazminat isteğine ilişkindir.
 
 …
@@ -146,11 +156,15 @@ Hukuk Muhakemeleri Kanunu'nun 266 ve devamı maddelerinde "bilirkişi incelemesi
 
 ## İstanbul BAM 44. HD 2024/1660 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078192400)
+
 Sınıfta tescilli olduğu alt sınıflarının, davacı marka sınıfları ile karşılaştırılması yapılarak tümüyle hükümsüzlük koşullarının oluşup oluşmadığının değerlendirilmesi gerekirken, gerekli araştırma yapılmadan tümüyle hükümsüzlüğüne karar verilmesi yerinde olmadığından, ek rapor alınarak gerekirse yeni bir heyetten rapor alınarak karar verilmesi, sair istinaf sebepleri incelenmeksizin 6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince Mahkeme kararının kaldırılmasına karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davalı vekilinin istinaf isteminin KABULÜ ile;2- İstanbul 2. Fikrî ve Sınaî Haklar Hukuk Mahkemesi'nin 01/10/2020 tarih, 2018/8 E. 2020/295 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2024/1319 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082094400)
 
 Dava, rezervasyon sistemi kullanım sözleşme ilişkisinden kaynaklanan faturaya dayalı başlatılan icra takibine yapılan itirazın iptali istemine ilişkindir.
 
@@ -169,6 +183,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin ist
 
 ## Sakarya BAM 7. HD 2024/1264 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1069612000)
+
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; İz Tad Restoran Gıda Turz. Ltd.
 
 …
@@ -181,6 +197,8 @@ Eldeki davada, davacı aleyhine davalı tarafından başlatılan Gölcük İcra 
 davacının dava dilekçesinde ileri sürmüş olduğu ibranamelere ilişkin tahsilatların davalı ticari defterlerinde tahsil kaydı ile işlenmiş olması karşısında, ilk derece mahkemesince açıklanan tüm bu neden ve gerekçelerle davanın reddine şeklinde karar verilmesinde usul ve yasaya aykırı bir yön bulunmadığı, hukuki değerlendirme ve varılan sonucun yerleşik Yargıtay İçtihatlarına ve Daire'mizin uygulamalarına da uygun olduğu, yapılan tahkikatın yeterli ve ilk derece mahkemesince verilen hükmün davacının istinaf nedenlerini karşılar nitelikte bulunduğu anlaşıldığından, davacının istinaf nedenleri yerinde görülmemiştir.
 
 ## İstanbul BAM 44. HD 2024/1141 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055279900)
 
 İLK DERECE MAHKEMESİ KARARI İlk Derece Mahkemesince; asıl ve karşı davanın reddine karar verilmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2014/10938 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107268000)
+
 Davalı vekili, davalıya sadece ipotek belgesi imzalatıldığını, kredi sözleşmesi imzalatıldığını bilmediğini, kaldı ki, ipoteğin paraya çevrilmesi yolu ile aleyhine takip yapılan borçlu hakkında aynı zamanda ilamsız icra takibi yapılamayacağını, sözleşmenin geçersiz olduğu gibi gabin, hile, hata nedeniyle de davanın reddini istemiştir.
 
 Mahkemece, banka kayıtları, Adli Tıp Kurumu' nun ''belgelerdeki davalıya atfen atılı imzaların davalının eli ürünü olduğu'' na dair raporu, toplanan delillere göre, davalının itirazının iptaline, icra dosyasındaki asıl alacağın % 20' si oranında icra inkar tazminatının davalıdan alınarak, davacıya verilmesine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
@@ -37,6 +39,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/784 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/346298100)
+
 Davacı, arkadaşı olan davalının ekonomik sıkıntı çekmesi nedeni ile kendisinden kredi çekmesini istediğini, kredisi müsait olmadığı için muhasebecisi ...'ya... Bankası ... Şubesinden 20.000,00-TL kredi çektirdiğini, kefillerin... ve ... olduğunu, kredinin davalı tarafından kullanıldığını, 04/07/2005 tarihli belge ile davalının kredi borcunu ödeyeceğini beyan ve imza ettiğini, kredinin 9.000,00-Tl'sinin ödenmemesi üzerine bu meblağın kendisi tarafından bankaya ödendiğini, alacağın tahsili için davalı aleyhine başlatılan icra takibine haksız itiraz edildiğini ileri sürerek itirazın iptaline ve %40 icra inkar tazminatının davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı, takibe dayanak belgenin içeriğinin ve tarihinin kendisi tarafından yazılmadığını, kendisi ile bir irtibatının bulunmadığını, davacıya bir borcunun olmadığını savunarak davanın reddini dilemiştir.
@@ -51,6 +55,8 @@ Bu durumda mahkemece, bakiye kredi borcunun davalı yerine davacı tarafından �
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2013/17233 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521350800)
 
 Dava, kiracı ve kefil hakkında kira alacağının tahsili istemiyle yapılan takibe vaki itirazın iptali istemidir.
 
@@ -69,6 +75,8 @@ SONUÇ:Yukarıda (2) No'lu bentte açıklanan nedenlerle davalı ... vekilinin t
 
 ## Yargıtay 6. HD 2013/15094 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521822200)
+
 Davacı alacaklı tarafından 01.01.2006 başlangıç tarihli ve on yıl süreli yazılı kira sözleşmesine dayalı olarak ... 2. İcra Müdürlüğü’nün 2011/15749 esas sayılı takip dosyası ile 26.08.2011 tarihinde başlatılan icra takibinde 2011 yılının Ağustos ayı kira parasının tahsili istenmiştir. Sözleşmenin müteselsil kefili olan davalı borçlular yasal süre içerisinde borca itiraz etmişler, imza inkarında bulunmamışlardır. Kira sözleşmesinin 15. maddesine göre kiracı şirketin imza sahibi yetkililerinin, müşterek ve müteselsil kefil oldukları anlaşılmaktadır. İİK'nun 269/2 maddesi hükmüne göre borçlu itirazında kira akdini ve varsa buna ait sözleşmedeki imzasını açık ve kesin olarak reddetmezse akdi kabul etmiş sayılır. Davalı borçlular takibe itirazlarında açıkça ve ayrıca kira sözleşmesindeki imzalarına karşı çıkmadıklarına göre kira ilişkisi kesinleşmiştir. Davacı alacaklının, icra takibine itiraz üzerine icra takibinde dayandığı kira sözleşmesine istinaden itirazın kaldırılmasını istemesinde bir usulsüzlük bulunmamaktadır. Bu nedenle mahkemece, işin esası hakkında bir karar verilmesi gerekirken yazılı şekilde istemin reddine karar verilmesi doğru değildir.
 
 …
@@ -76,6 +84,8 @@ Davacı alacaklı tarafından 01.01.2006 başlangıç tarihli ve on yıl süreli
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK'ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK'nın 428 ve İİK'nın 366.maddesi uyarınca kararın BOZULMASINA …
 
 ## Yargıtay 6. HD 2013/14690 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/532750700)
 
 Dava, kira alacağının tahsili için başlatılan icra takibine itirazın iptali istemine ilişkindir.
 
@@ -89,6 +99,8 @@ Kira ilişkisi yazılı kira sözleşmesi ile ispatlandığı halde ve kiracı k
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/3419 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/489604900)
 
 Davacı vekili, davacının akrabası olan davalıya dava dışı kooperatiften aldığı kredi için kefil olduğunu, davalının kredi borcunu ödemediğinden, adı geçen dava dışı kooperatifin müvekkili hakkında ... takibi yaptığını ve servis otobüsünün haczedildiğini, müvekkilinin aracını kurtarmak için davalının borcunu ödediğini, ancak davalının tüm taleplere rağmen ödeme yapmadığını ileri sürerek, ....994,60 TL'nin faizi ile davalıdan tahsilini talep ve dava etmiştir.
 
@@ -107,6 +119,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin karar düzeltme tale
 
 ## Yargıtay 13. HD 2013/1808 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/255207400)
+
 Davacı, davalıların 7 adet bono karşılığı toplam 7.000,00 TL asıl alacak miktarlı borçlu olduklarından bahisle davalılar aleyhine icra takibi başlattıklarını, davalıların itirazı üzerine takibin durduğunu, itirazın iptali ile takibin devamını, %40'tan aşağı olmamak üzere icra inkar tazminatının davalılardan tahsilini istemiştir.
 
 Davalı ..., borcu ödediğinden bahisle davanın reddini dilemiştir.
@@ -121,6 +135,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 19. HD 2012/8768 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810062100) ⚠ Bedesten künyesindeki karar tarihi (24.05.2012) metindeki hüküm tarihiyle (27.05.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Davalı vekili, müvekkilinin bankadan ev kredisi için 20.000,00 TL kredi talebinde bulunduğunu, banka görevlileri tarafından üvey oğlu ....'un hesabından bu kredinin verilebileceğinin söylenerek, limit hanesi boş olan evraklara imza attığını, bir kaç gün içerisinde çektiği krediyi ödeyerek hesabı kapattığını bildirerek, davanın reddini istemiştir.
 
 Mahkemece toplanan delillere ve benimsenen bilirkişi raporuna göre; davacı tarafın alacağını ispatlayamadığı gerekçesi ile davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -132,6 +148,8 @@ Hal böyle olunca, mahkemece yapılması gereken iş davalının kefil olarak im
 SONUÇ: Yukarıda açıklanan nedenlerle yerel mahkeme hükmünün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2011/15988 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966476700)
 
 Davacı, kira alacağı için verilen bonoda kefil olan davalı aleyhine icra takibi başlattığını, davalının takibe haksız itiraz ettiğini ileri sürerek, icra takibine vaki itirazın iptaline karar verilmesini istemiştir.
 
@@ -149,6 +167,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 12. HD 2011/1181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17215800)
+
 Ayrıca İİK'nun 8/son maddesine göre icra tutanakları kapsadıkları husus hakkında aksi ispat edilebilen karine teşkil ederler. Yani icra tutanakları aksi sabit oluncaya kadar geçerlidir. Ancak icra tutanağı bu hukuki işlemi belgelendiriyorsa (örneğin icra kefilliğinde-tutanak altı imzalanmış ise) o zaman tutanağın aksini ispat etmek ancak yazılı delil ile mümkündür.
 
 O halde mahkemece istemin reddine karar verilmesi gerekirken yazılı gerekçeyle şikayetçilerin icra kefilliklerinin iptali şeklinde hüküm tesisi isabetsizdir.
@@ -156,6 +176,8 @@ O halde mahkemece istemin reddine karar verilmesi gerekirken yazılı gerekçeyl
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK'nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2008/1851 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885983800)
 
 Davacılar vekili, davalı ......’nın sıra cetveline kaydedilen 3.066.735.892.000. TL alacağının gerçek bir alacak olmaması nedeniyle terkinine, söz konusu miktarın müvekkil banka ve şirkete tahsis edilmesine karar verilmesini talep etmiştir.
 

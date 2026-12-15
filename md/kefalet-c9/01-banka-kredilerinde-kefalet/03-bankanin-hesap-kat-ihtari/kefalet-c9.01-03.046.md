@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2020/443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617617700)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, talepçi vekili tarafından ibraz edilen bilgi ve belgelere göre İİK 257. maddesindeki ihtiyati haciz koşullarının bulunmadığı gerekçesiyle ihtiyati haciz isteminin reddine karar verilmiştir.Bu karara karşı alacaklı/ihtiyati haciz isteyen vekili tarafından ihtiyati haciz yoluna başvurulmuştur.
 
 …
@@ -34,6 +36,8 @@ Ancak mahkemece 2020/216 D.İş dosyasında talep konusu ihtiyati haczin yanılg
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1- Alacaklı vekilinin istinaf başvurusunun KABULÜ İLE; İstinafa konu İlk Derece Mahkemesi kararının HMK 353(1) a-6 gereği KALDIRILMASINA; 2-İhtiyati haciz talebinin 2020/216 D.İş dosyasında değerlendirilmek üzere dosyanın ilk derece mahkemesine GÖNDERİLMESİNE; 3-İstinaf yoluna başvuran alacaklı/davacı tarafça yatırılan istinaf başvuru harcının hazineye gelir kaydına …
 
 ## İstanbul BAM 13. HD 2020/227 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577135200)
 
 Taraflar arasında akdedilen Gayrinakit kredilerle ilgili Nakit Depo ve/veya Teminat Talep Hakkı; ile ilgili 35. madde hükmü ve 3167 Sayılı Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkındaki Kanun’ un lO. maddesindeki hüküm gereği, davacı bankanın, çek karnesi kullanan ve yukarıdaki bölümde dökümü yapılan 11 adet karşılıksız çıkan çek yapraklarından dolayı; Her bir çek yaprağı için kanun hükmüne göre 2015 yılı için 1.200,00TL sorumlu olan davacı bankanın ;
 1.200,00 x 5 adet çek yaprağı = 6.000,00TL tutarın faiz getirmeyen bir hesapta bloke edilmesi hakkının doğduğu , ancak davacı bankanın talebinin 3.500,00TL olması ve taleple bağlılık ilkesi nedeni ile davacı banka talebi olan 3.500,00TL nin dikkate alınması gerektiği, 29.07.2015 kat ihtar tarihi itibariyle blokesi talep edilen 5 adet çek yaprağı karşılığında 3.500,00TL tutarın , dava tarihine kadar çek lehtarları tarafından herhangi bir talebin olmadığı ve davacı bankaca herhangi bir ödemenin yapılmadığı hususu tespit edilmiş olmakla birlikte; davacı banka ile davalının kefil sıfatı ile akd edilen Genel kredi ve teminat sözleşmesinin, Gayrinakit kredilerle ilgili Nakit Depo ve/veya Teminat Talep Hakkı ile ilgili 35. maddesi hükmü ve 3167 Sayılı Çekle Ödemelerin Düzenlenmesi ve Çek Hamillerinin Korunması Hakkındaki Kanun’un 10. maddesindeki hükmü ve Merkez Bankasının 17.01.2007 tarihli 26406 sayılı resmi gazetede yayımlanan 2006/1 sayılı TCMB tebliğinin 1. maddesi gereği ve davacı bankanın talebinin 3.500,00TL olması ve taleple bağlılık ilkesi nedeni ile davacı banka talebi olan 3.500,00TL nin dikkate alınması gerektiği hususu tespit edildiğinden davanın kısmen kabulü ile
@@ -50,6 +54,8 @@ Noterliğinin 22/03/2019 tarih ... yevmiye numarasıyla devredildiği, devre ili
 
 ## İstanbul BAM 13. HD 2019/1828 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555755000)
+
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili için yapılan takibe itirazın iptaline ilişkindir.
 
 …
@@ -60,6 +66,8 @@ Bu itibarla 5411 sayılı Yasanın Geçici 16. maddesinde yeralan zaman aşımı
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK' nun 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2019/1470 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/545263100)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, ihtiyati haczin bir icra işlemi olmayıp, geçici hukuki koruma kurumu olduğu, İİK 257. maddesinde ihtiyati haciz sadece para alacakları için öngörüldüğü, talep tarihi itibarıyla risk gerçekleşmediğinden muaccel bir alacaktan söz edilemeyeceği,ihtiyati haciz talebinin kat edilen nakit alacak tutarı olan (502.302,06- TL) ile sınırlı olmak üzere kabulüne,gayrinakdi alacak talebi bakımından ihtiyati haciz kararı verilmesi talebinin reddine karar verilmiştir.
 
@@ -72,6 +80,8 @@ Müşteri ve kefil veya kefiller bu sözleşmeden doğacak her türlü anlaşmaz
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı .... Tic. Ltd. Şti. vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2019/1411 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/536110800)
 
 Davacı vekili dava dilekçesi ile, müvekkilinin varlık yönetim şirketi olduğunu, ...'den dava konusu alacağa temlik aldıklarını ... ile davalılardan şirket ile kredi sözleşmesi imzalandığını, diğer davalıların sözleşmeyi kefil sıfatıyla imzaladıklarını, davalı şirketin kredi borcunu ödememesi üzerine hesabın kat edildiğini ve icra takibine başlandığını, davalıların haksız itirazı ile takibin durduğunu, buna ilişkin olarak açılan itirazın iptali davasının takipsiz bırakılması sonucu açılmamış sayılmasına karar verildiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak üzere 909.526,00.-TL alacağın temerrüt faizi ile birlikte davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -91,6 +101,8 @@ Bilirkişi uygulaması taraflar arasındaki sözleşmeye uygun görülmekle buna
 Davacının istinaf başvurusunun 6100 sayılı HMK' nun 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2019/1217 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/528450700)
 
 Davacı vekili dava dilekçesi ile, davacı şirketin ...Bankası Şişli Şubesi USD döviz hesabında bulunan 625.000,00-USD'nin davacı şirketin talimatına rağmen başka bankada bulunan hesabına EFT yapılmaması üzerine banka genel müdürlük ve Şişli şubesine Beyoğlu 18.Noterliği'nin 01.11.2011 tarih 25279 yevmiye sayılı ihtarnamesi ile davalı banka şubesi nezdindeki döviz tevdiat hesabında bulunan 625.000-USD'nin 3 işgünü içinde ... Bankası Harbiye Şubesi nezdindeki hesaba EFT yapılması, aksi halde alacağın tahsili için hukuki yollara başvurulacağının ihtar edildiğini, ihtarnameden sonra da yerine getirilmeyen talimat nedeniyle Kadıköy ... Noterliği' nin 21.01.2012 tarih ...yevmiye sayılı ihtarnamesi ile son kez ihtar edildiğini, paranın davacı şirkete ödenmediğini, 17.02.2012 tarihinde İstanbul 9.
 
@@ -117,6 +129,8 @@ Türk Borçlar Kanunu'nun 586/1. maddesi uyarınca, müteselsil kefil olan borç
 
 ## İstanbul BAM 13. HD 2019/532 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/492790200)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İstanbul 11. Asliye Ticaret Mahkemesi 2018/1203 Esas 13/02/2019 tarihli ara kararında; " ...
 
 …
@@ -130,6 +144,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; İhtiyati haciz talep eden davacı v
 
 ## İstanbul BAM 12. HD 2019/387 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/482310300)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; hesabın kat edilmesini gerektirir düzeyde yoğun bir temerrüt halinin bulunmadığı, ihtiyati haciz talebinin İİK 257. ve 258. maddeleri kapsamında yaklaşık ispat ölçülerinde kanıtlanamadığı gerekçesiyle yerinde görülmeyen ihtiyati haciz talebinin İİK 257 ve müteakip maddeleri ile MK.nun 2. maddesi gereğince reddine karar verilmiştir.
 
 …
@@ -142,6 +158,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle,İhtiyati haciz isteyen alacaklı veki
 
 ## İstanbul BAM 12. HD 2019/218 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479525700)
+
 İLK DERECE MAHKEMESİ KARARI : Mahkemece 20/09/2018 tarihli ek karar ile;ihtiyati haciz kararının; Genel Kredi Sözleşmeleri'nden kaynaklanan ve vadesinde ödenmeyen kredi taksitlerinin hesap kat ihtarı keşide edilerek muaccel hale gelen borç için, yetkili ve görevli mahkemece alacaklının talebi doğrultusunda verildiği,gerekli teminatın alındığı, hesap kat ihtarına itirazda, hesap miktarına yönelik bir itiraz bulunmadığı ve ihtarnamedeki sürenin geçmesiyle alacağın muaccel hale geldiği itiraz nedenlerinin yasada sayılan nedenlerden hiçbirine uymadığından itirazın reddine karar verilmiştir.
 
 …
@@ -153,6 +171,8 @@ ihtarının asıl borçlu ve kefillere tebliğ edildiği,talep dilekçesi ekinde
 HÜKÜM: Yukarıda açıklanan nedenlerle: Muterizler vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2019/204 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/477666300)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece karar ve ek karar ile ; alacağın alınmasının temini bakımından vaki isteği İİKnun 257/1. maddesine uygun bulunduğu, alacağın rehinle temin edilmediği ve diğer taraflarla üçüncü şahısların muhtemel zarar ve ziyanlarına karşı kafi teminat da alındığı da belirtilerek; alacaklının borçlulardan alacağı olan (1.510.215,96)-TL alınmasının temini bakımından vaki isteği İİKnun 257. maddesinin 1.fıkrasına uygun bulunarak, asıl kredi borçlusu ... Ltd.
 

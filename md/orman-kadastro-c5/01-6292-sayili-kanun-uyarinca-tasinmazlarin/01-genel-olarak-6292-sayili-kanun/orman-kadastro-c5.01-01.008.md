@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2014/2699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/378838200)
+
 Davacı ... Yönetimi, ... Köyü, 1219 parsel sayılı 17200,00 m² yüzölçümündeki taşınmazın (yenileme kadastrosu ile 18528,62 m² yüzölçümüyle 174 ada 1 parsel sayısını almıştır) kesinleşmiş orman kadastro sınırları içinde bulunduğu iddiasıyla tapu kaydının iptali ile Hazine adına tapuya tescilini istemiş, Hazine 09.11.1995 tarihinde davaya katılmıştır.
 
 Mahkemece, davanın reddine karar verilmiş; davacı ... Yönetimi ile müdahil davacı Hazinenin temyizi üzerine hüküm, Yargıtay 20.
@@ -34,6 +36,8 @@ Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak,
 Bu itibarla, mahkemece hükme dayanak yapılan kanunî düzenlemede ifade edilen şekliyle, "davacı Hazinenin, davadan kanun gereği vazgeçmiş sayılmasına" karar verilmesi gerekirken, bu hükme aykırılık oluşturacak ve taşınmazın 2/A veya 2/B madde kapsamında kalan yerlerden olmadığı sonucunu doğuracak şekilde "davanın reddi" yönünde hüküm kurulması doğru değildir. Ancak, belirtilen bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple; hüküm fıkrasının 1. bendinde yer alan “davacı ... idaresi ve müdahil Hazinenin açmış olduğu davaların REDDİNE” cümlesi hükümden çıkartılarak yerine, “davacı ... Yönetiminin davasının REDDİNE, müdahil davacı Hazinenin ise 6292 sayılı Kanun gereğince davadan vazgeçmiş sayılmasına” ibaresinin yazılması suretiyle düzeltilmesine ve hükmün 6100 sayılı Kanunun geçici 3. maddesi atfıyla H.U.M.K’nın 438/7. maddesine göre düzeltilmiş bu şekliyle ONANMASINA …
 
 ## Yargıtay 20. HD 2014/1556 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107287800)
 
 Davacı Hazine, tapuda davalı adına kayıtlı .. Köyü 497 parsel sayılı 5000 m² yüzölçümlü taşınmazın kesinleşen orman tahdidinde 2/B madde niteliğiyle orman sınırları dışına çıkarılan yerlerden olduğu iddiasıyla, 2/B niteliğinde olan bölümünün tapu kaydının iptaliyle Hazine adına tesciline karar verilmesi istemiyle dava açmıştır.
 
@@ -50,6 +54,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davalı M.. U..’ın temyiz itirazlar
 
 ## Yargıtay 20. HD 2014/1492 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/378295400)
+
 Davacı Hazine, Doğanşehir Asliye Hukuk Mahkemesine verdiği 15.10.2010 tarihli dava dilekçesi ile; dava konusu Küçüklü Köyü 46 ada 1 nolu 2125 m2 yüzölçümlü parselin, davalıların murisi ....adına tapuda kayıtlı olduğunu, 3402 sayılı Kanun gereğince yapılan orman kadastrosu ve 2/B madde uygulaması ile önce orman sınırı içine alınıp, sonra nitelik yitirmesi nedeniyle orman sınırları dışına çıkarıldığını ve bu işlemin 02.09.1988 tarihinde kesinleştiğini iddia ederek, tapu kaydının iptali ile Hazine adına tesciline karar verilmesini istemiştir.
 
 Mahkemece, davalıların 6292 sayılı Kanun gereğince İdareye başvurup başvurmadığı sorulmuş, Mal Müdürlüğünün 21.01.2013 tarih ve 93 nolu yazısı ile davalıların bu Kanundan yararlanmak için başvuruda bulundukları bildirildiğinden, davanın 6292 sayılı Kanunun 7/1-a maddesi uyarınca usûlden reddine, 6099 sayılı Kanun ile 3402 sayılı Kanuna eklenen 36/A maddesi gereğince yargılama giderlerinin davacı üzerinde bırakılmasına, davalı lehine vekâlet ücreti takdirine yer olmadığına karar verilmiş, hüküm Hazine tarafından 6292 sayılı Kanunun 9/2. maddesi gereğince durma kararı verilmesi gerektiği; davalı vekili tarafından ise lehlerine vekâlet ücreti takdir edilmesi gerektiği iddiasıyla temyiz edilmiştir.
@@ -63,6 +69,8 @@ bu tür davalarda yargılama giderlerinin taraflar üzerinde bırakılması ve t
 İki numaralı bentde açıklanan nedenlerle Hazinenin temyiz itirazlarının kabulü ile hükmün BOZULMASINA 10/02/2014 günü oy birliğiyle karar verildi.
 
 ## Yargıtay 20. HD 2013/9336 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/539902500)
 
 Davacı vekili, ...
 
@@ -81,6 +89,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı ... vekilinin temyiz itirazlar
 
 ## Yargıtay 20. HD 2013/8614 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/539295200)
+
 Davacı ..., ... Köyü 103 ada 35 sayılı parselin tapuda davalı adına kayıtlı olduğunu, kısmen kesinleşmiş orman kadastrosu sınırları içinde iken, yine kesinleşmiş 6831 sayılı Kanunun 2/B madde uygulaması sonucu Hazine adına orman sınırları dışına çıkartıldığını ileri sürerek davalı adına olan tapu kaydının iptali ile Hazine adına tescili istemiyle dava açmıştır.
 
 Mahkemece, davanın kabulüne ve dava konusu parselin (B) ile işaretli 9661 m2 bölümünün tapu kaydının iptaline, 2/B niteliği ile Hazine adına tapuya tesciline karar verilmiş, hüküm verildikten sonra davacı ... vekili hükmü eylemli orman olduğu iddiasıyla ıslah ve temyiz etmiştir.
@@ -93,17 +103,23 @@ SONUÇ: Yukarıda açıklanan nedenlerle Hazinenin temyiz itirazlarının kabul�
 
 ## Yargıtay 20. HD 2013/3003 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813215100)
+
 Dairemiz kararı bu konulara cevap teşkil edecek nitelikte olduğundan, davalı Hazinenin tüm; davacı gerçek kişinin ise, karar düzeltme istemini dayandırdığı diğer nedenler yerinde değildir.
 Ancak, yerel mahkeme kararı ile Yargıtay onama kararından sonra, 26/04/2012 tarihli ve 28275 sayılı Resmî Gazetede yayımlanarak, aynı tarihte yürürlüğe giren, 6831 sayılı Orman Kanunun 1744 sayılı Kanun ile değişik 2, 2896 ve 3302 sayılı kanunlar ile değişik 2/B maddesi gereğince, nitelik kaybı nedeniyle Hazine adına orman sınırları dışına çıkarılan yerlerin değerlendirilmesi, yeni orman alanlarının oluşturulması, nakline karar verilen Devlet ormanları içinde veya bitişiğinde bulunan köyler halkının yerleştirilmesi ve orman köylülerinin kalkındırılmasının desteklenmesi ile Hazineye ait tarım arazilerinin satışına ilişkin usûl ve esasların belirlenmesi amacıyla düzenlenen, 19/4/2012 tarihli ve 6292 sayılı “Orman Köylülerinin Kalkınmalarının Desteklenmesi ve Hazine Adına Orman Sınırları Dışına Çıkarılan Yerlerin Değerlendirilmesi İle Hazineye Ait Tarım Arazilerinin Satışı Hakkında Kanun” 17/10/1983 tarihli ve 2924 sayılı Orman Köylülerinin Kalkınmalarının Desteklenmesi Hakkında Kanun ile 16/2/1995 tarihli ve 4070 sayılı Hazineye Ait Tarım Arazilerinin Satışı Hakkında Kanun yürürlükten kaldırılmış, 6831 sayılı Kanunun bazı maddelerinde de değişiklikler yapılmış, bu cümleden olarak,
 diğer bir çok hükmün yanı sıra, 6831 sayılı Kanunun 2/B maddesi gereğince Hazine adına orman sınırları dışına çıkarılan alanlara ilişkin olarak Hazine tarafından açılan tapu iptal tescil davası ile tapusunun iptaline karar verilen yerlerin tekrar tapu sahibine iadesi gibi konular düzenlenmişse de, davacı gerçek kişi tarafından Şubat 1934 tarih 2057 sıra numaralı tapu kaydı kapsamında kalıp, kesinleşmiş orman kadastrosu sınırları içinde bırakılan ve daha sonra 6831 sayılı Orman Kanunun 2/B uygulamasıyla Hazine adına orman sınırları dışına çıkarılan yerlerin saptanarak kendisine iadesi için idareye başvurabileceğine göre, yerel mahkeme kararı ile bu kararın onanmasına ilişkin daire kararı, bu nedenle de usûl ve kanuna uygundur.
 
 ## Yargıtay 5. HD 2012/26591 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024330300)
+
 Tapusu iptal edilen dava konusu taşınmazların 6292 sayılı Yasanın sözü edilen hükümlerine göre, tekrar tapu sahiplerine iadesi hususunda taraflara sözü edilen yasadan kaynaklanan haklarının kullandırılması ve sonucuna göre işlem yapılması için yerel mahkeme kararının bu gerekçelerle bozulması yerine başka gerekçelerle bozulduğu bu kez yapılan incelemede anlaşılmakla, davalı idare vekilinin karar düzeltme talebinin kabulüyle Dairemizin 04.06.2012 gün 4812/11662 sayılı bozma ilamının kaldırılmasına, …
 
 Hükmün yukarıda açıklanan nedenlerle HUMK.'nun 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 20. HD 2012/11507 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/621019600)
 
 …
 
@@ -112,6 +128,8 @@ taşınmazlardan tapuda Hazine adına tescilli olan taşınmazlar hakkında ayn�
 SONUÇ: Yukarıda açıklanan nedenlerle; davacı vekilinin karar düzeltme isteminin kabulüne; Dairenin 28.12.2012 gün ve 2011/17668 - 2012/2843 sayılı ONAMA kararının kaldırılarak hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2012/9639 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816485400)
 
 Davacılar, dava konusu taşınmazın arazi kadastrosu sırasında 810 parsel sayısı ile tarla niteliğinde tespit edilerek kesinleştiğini, yenileme çalışması ile 165 ada 75 parsel sayısı alarak halen murisleri adına tapuda kayıtlı bulunan taşınmazın, yapılan aplikasyon ve 2/B madde uygulaması ile tamamının Hazine adına orman sınırları dışına çıkarıldığını iddia ederek kadastro işleminin iptaline karar verilmesini istemişlerdir. Mahkemece, davanın ispatlanamadığı gerekçe gösterilerek davanın reddine karar verilmiş, hükmün davacılar vekili tarafından temyiz edilmesi üzerine Dairece onanmış, davacılar vekili karar düzeltme talebinde bulunmuştur.
 
@@ -124,6 +142,8 @@ Davacılar, dava konusu taşınmazın arazi kadastrosu sırasında 810 parsel sa
 SONUÇ: Yukarıda açıklanan nedenlerle; davacılar vekilinin karar düzeltme isteminin kabulüne, 02.04.2012 gün ve 2011/16879 - 2012/4977 sayılı onama kararının KALDIRILMASINA …
 
 ## Yargıtay 20. HD 2012/7120 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817287200)
 
 Davacı Hazine 14.04.2006 tarihli dilekçesiyle, ..... mahallesi (köyü) 6666 ada 2 sayılı parselin 1947 yılında yapılıp kesinleşen orman kadastro sınırları içerisindeyken, 1988 yılında yapılan ve kesinleşen 3302 sayılı Yasanın 2/B madde uygulaması sonucu Hazine adına orman sınırları dışına çıkartıldığını, taşınmazın kesinleşen orman sınırları içinde olduğu göz önünde bulundurulmadan 1970 yılında yapılan genel kadastro sırasında tapu kayıtlarına dayanılarak gerçek kişiler adına tespiti kesinleşen taşınmazın ifrazıyla dava konusu parselin gerçek kişiler adına tapu kaydı oluşturulduğunu ileri sürerek, hukuki dayanaktan yoksun ve yolsuz tescil niteliğindeki davalılar adına olan tapu kaydının iptali ile Hazine adına tescilini istemiştir.
 

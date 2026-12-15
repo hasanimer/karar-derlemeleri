@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2020/888 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/596554000)
+
 Bu belgelerin içeriğinin aksi davacı tarafça ispat edilememiş olup, yerleşik Yargıtay içtihatları doğrultusunda tutanakların içeriğinin doğru kabul edilmesi gerekmektedir. ..hem laboratuvar sonucunun aksinin ispat edilememiş olması, hem de tüketimlerin tespitten sonra artması nedeniyle sayacın eksik tüketim kaydettiği ve yönetmelik hükümleri gereği ek tüketim tahakkuku yapılması gerektiği, neden üstünlük tanındığı gerekçelendirilmeden aksi yöndeki rapora göre karar verilmesi,bilirkişi heyeti tarafından tahakkuk bedelinin hesaplanmasında kayıp bedelleri faturaya yansıtılmaması mevzuata aykırıdır,.. davacı yanın ihtirazi kayıt koymadan ödemede bulunduğu bedellerin geri iadesini talep etme hakkı bulunmadığından bu kalem istemin reddine karar verilmesi gerekmekte iken, istemin kabulü yönünde tesis edilen istinafa konu iş bu karar hukuka aykırı " olduğu ileri sürülerek,kararın kaldırılması istenmiştir. ...nun 355. maddesi uyarınca, ileri sürülen istinaf sebepleri ile sınırlı olarak yapılan inceleme sonucunda; dava, kaçak elektrik kullanıldığı iddiası ile yapılan tahakkukta ,menfi tesbit talebi iken, yargılama sırasında ödeme yapılması sebebiyle istirdat talebine dönüşmüştür.
 Usuli itirazlar yönünden yapılan incelemede ;bilirkişi raporu tamamı elektrik mühendislerinden oluşan heyet taarfından oybirliği ile düzenlenmiş olup,diğer heyet üyelerinin muhalefeti de bulunmadığından ,bilirkişinin reddi iddiasının ve istinaf sebebinin sonuca etkisi bulunmadığı kanaatiyle ,bu istinaf sebebi yerinde görülmemiştir.Esasa ilişkin istinaf sebeplerinin incelenmesiyle, bilirkişi kurulu ,kaçak elektrik kullanılmadığını gerekçeleri ile raporlarında açıklamışlardır. Davacının tutanak tarihinden önceki ve sonraki tüketim ekstreleri bilirkişi heyetince karşılaştırılmıştır.Mühür kopukluğu olmadığına dair laboratuar tesbiti de dikkate alınmıştır.
 
@@ -30,6 +32,8 @@ K A R A R: Yukarıda açıklanan nedenlerle; Davalı tarafın istinaf talebinin 
 
 ## İstanbul BAM 4. HD 2020/741 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/593688300)
+
 Davacının; uçağı teslim alabilmek için hapis hakkına konu alacağı mahkeme kararı ile hemen yatırdığı, teslim almak için gecikmeksizin icra marifeti ile teslim talep ettiği, teslim edilen uçakta parça ve kayıtların eksikliğini tespit ettirdiği, teslimi sağlamak için yasal girişimlerde bulunduğu, özellikle kayıtların olmamasının uçağın bakımının yapılmasına engel olduğu, faaliyetini sürdürmek isteyen davacının uçak kiraladığı , basiretli bir tacir gibi elinden gelen her türlü tedbiri almaya çalıştığı dosya kapsamından anlaşılmış olup zararın artmasında davacıya atfı kabil bir kusur dosya kapsamında tespit olunmamıştır. Davalılar vekilinin bu yöndeki istinaf sebepleri yerinde görülmemiştir. Davacılar vekilinin MÖHUK uygulanması, işbu davanın açılması için Davacı şirketin genel kurulunda karar alınması gerektiği yönündeki istinaf sebebinin incelenmesinde haksız fiile dayalı iş bu davada MÖHUK m 34/1 uyarınca Türk Hukukunun uygulanmasında bir isabetsizlik bulunmamaktadır.
 Bilirkişilerin şahsına yönelik ilk derece yargılamasında ;bilirkişilerin reddi istenmemiş , rapora karşı itiraz mahkemece değerlendirilmiş ve mahkeme özellikle hapis hakkına ilişkin meşru hapis hakkının kullanıldığı zaman dilimini tazminat hesabında dikkate alarak bu döneme isabet eden miktarın zarara dahil edilmediği, kısmen uyulan bilirkişi raporunun usul ve yasaya uygun hüküm kurmaya elverişli olduğu anlaşılmakla bu yöndeki davalılar istinafı yerinde görülmemiştir. Yabancılık unsurundan kaynaklanan teminata ilişkin ilk derece mahkemesinin tensip kararına karşı çıkılmamış olması sebebi ile istinaf sebebi sayılan bu hususta HMK uyarınca ayrıca değerlendirme yapılmamıştır.
 
@@ -38,6 +42,8 @@ Bilirkişilerin şahsına yönelik ilk derece yargılamasında ;bilirkişilerin 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Bakırköy 4. Asliye Ticaret Mahkemesinin 11/09/2019 tarih, 2015/89 Esas - 2019/762 Karar sayılı kararına karşı davalı vekili tarafından yapılan istinaf başvurusunun HMK 353/1/b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2018/471 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/406423200)
 
 Davacı vekili dava dilekçesi ile, davacı şirket ile sigortalı ... Ltd. Şti.
 

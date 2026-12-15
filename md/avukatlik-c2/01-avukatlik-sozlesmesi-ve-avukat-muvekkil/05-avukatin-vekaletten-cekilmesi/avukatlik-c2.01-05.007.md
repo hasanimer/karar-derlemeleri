@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2025/2609 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178610300)
+
 Davacı vekili dava dilekçesinde; müvekkili şirketin kullanımda olan ... sayaçta, davalı çalışanları tarafından 21.06.2022 tarihinde yapılan kontroller sırasında, davalı çalışan- larının pense yardımı ile mühürü kesip ,akabinde sayaca bir takım müdahalelerde bulunduklarını, bariz, çekincesiz ve hayretler uyandıracak şekilde suç işlediklerini, daha sonra müvekkilinin yoklu- ğunda, sadece ceza kesebilmek için gerçeğe aykırı olarak "sayacın S fazına ait akım trafosunun gerilim kablosunun kesilmiş olduğu ve birleştirilerek temas etmeyecek şekilde üzerinin bantlandığı, S fazında kayıt yapamaz hale getirildiği"nden bahisle kaçak tespit tutanağı düzenlendiğini, bilahare bu tutanak gere- ğince 22.06.2022 tanzim ve 04.07.2022 son ödeme tarihli ... fatura numaralı 93.549,30 TL ve ... fatura numaralı 22.140,78 TL bedelli iki adet fatura tahakkuk edildiğini, fatura bedelleri ödenmeyince elektriğin kesildiğini beyanla; müvekkilinin söz konusu fatu- ralar nedeniyle davalıya borçlu olmadığının tespitine elektrik kesintisinin ve icra takibinin durdurul- masını tedbiren durdurulmasını talep ve dava etmiştir.Davalı ....Perakende Satış A.Ş. vekili cevap dilekçesinde; davacının gerçeklerle bağdaşmayan
 soyut iddialarda bulunduğunu, ... tarafından düzenlenen 21.06.2022 tarihli Kaçak/ Usulsüz Elektrik Kullanım Tutanağı ile ... ...
 
@@ -39,6 +41,8 @@ Asıl ve birleşen davacının istinaf başvurusunun kabulü ile, kararın, HMK 
 
 ## Ankara BAM 26. HD 2025/1549 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182546400)
+
 Dava, trafik kazasından kaynaklı sürekli iş göremezlik, geçici iş göremezlik, bakıcı giderlerinden oluşan manevi tazminat istemine ilişkindir.
 
 …
@@ -46,6 +50,8 @@ Dava, trafik kazasından kaynaklı sürekli iş göremezlik, geçici iş göreme
 Öncelikle Tebligat Kanunu'nun 11. Maddesi "Vekille takip edilen işlerde tebligat zorunlu olduğundan vekillerin vekillikten çekildiğine ve azledildiğine dair belge varsa dosyasına konulması, aksi halde dosyadaki vekaletnameye göre, gerekçeli kararın ve davacının istinaf başvuru dilekçesinin vekillik görevi devam eden davalı ... vekili Av. ...'ya tebliği ile istinaf süresinin beklenilmesi, istinaf edildiği takdirde istinaf dilekçesinin karşı tarafa tebliği ile cevap süresinin beklenmesi, vekalet ilişkisi sona ermiş ise gerekçeli kararın ve davacının istinaf başvuru dilekçesinin davalı asile tebliği, …
 
 ## İstanbul BAM 44. HD 2025/1497 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184189100)
 
 Davalı vekili cevap dilekçesinde özetle; davacı tarafın isnatlarının haksız ve hukuki dayanaktan yoksun olduğunu.
 
@@ -65,11 +71,15 @@ HMK'nın 355. Maddesi gereği, kamu düzenine aykırılık teşkil eden hususlar
 
 ## İstanbul BAM 13. HD 2025/816 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148085000)
+
 GEREĞİ DÜŞÜNÜLDÜ: Dairemizce UYAP sistemi ve dava dosyası üzerinde yapılan incelemede; davalı ... adına dosyaya 25/07/2023 tarihinde vekalet pulu yatırılarak sunulan Kartal ... Noterliği'nin 17/10/2022 tarihli ve ... yevmiye numaralı vekaletnamesinde, davalı vekili olarak Av. ..., Av...., Av. ... ve Av. ...'ün davalı vekili olarak göründükleri, vekillerden Av ...'ın 07/11/2023 tarihli dilekçesi ile iş bu davadaki davalı vekilliğinden çekildiğini bildirir dilekçe sunduğu ve UYAP kaydının silinmesini talep ettiği, vekaletnamede davalı vekili olarak görünen diğer vekillerin vekillikten çekilme dilekçesi sunmadıkları, Av. ...'ın istifa dilekçesi HMK'nun 82 maddesi uyarınca davalıya tebliğ edilmediği gibi, gerekçeli karar ve davacı yanın istinaf dilekçesinin de, vekalet görevi devam eden diğer vekillere değil davalı asile tebliğ edildiği anlaşılmıştır. 7201 Sayılı Tebligat Kanunun 11/1 fıkrası uyarınca; vekil ile takip edilen işlerde vekile tebligat yapılması zorunludur. Vekil birden çok ise bunlardan birine tebligat yapılması yeterlidir. Eğer birden fazla vekile tebligat yapılmış ise, bunlardan ilkine yapılan tebliğ tarihi asıl tebliğ tarihi sayılır.
 HMK'nun 82/1 fıkrası ve 1136 Sayılı Avukatlık Kanunun 41/1 fıkrası uyarınca; istifa eden vekilin vekalet görevi, istifanın müvekkiline tebliğinden itibaren iki hafta süreyle devam eder. 6100 Sayılı HMK' nın 301/1. maddesi; "Hüküm yazılıp imza edildikten ve mahkeme mührü ile mühürlendikten sonra, nüshaları yazı işleri müdürü tarafından taraflardan her birine imza karşılığında verilir ve bir nüshası da gecikmeksizin diğer tarafa tebliğ edilir." hükmünü içermektedir. 6100 Sayılı HMK'nın 347/1 fıkrası; "İstinaf dilekçesi kararı veren mahkemece karşı tarafa tebliğ olunur" hükmünü içermektedir. 6100 Sayılı HMK'nun 348/1 fıkrası; "İstinaf dilekçesi kendisine tebliğ edilen taraf, başvurma hakkı bulunmasa veya başvuru süresini geçirmiş olsa bile, vereceği cevap dilekçesi ile istinaf yoluna başvurabilir. İstinaf yoluna asıl başvuran taraf, buna karşı iki hafta içinde cevap verebilir."hükmünü içermektedir.
 Yukarıda anılan düzenlemeler birlikte dikkate alındığında; davalı vekillerinden Avukat ...n'ın istifa dilekçesinin davalı asile HMK'nun 82/2 fıkrasını içerir meşruhatı içerir şekilde tebliği, mahkeme gerekçeli kararının ve davacının istinaf başvuru dilekçesinin, davalının vekillikten çekilmemiş ve halen vekalet görevi devam vekillerinden birine tebliği zorunludur. İlk derece mahkemesinin, istinafa konu 12/12/2024 tarihli gerekçeli kararının davalının vekalet görevi devam eden vekillerinden birine tebliği yapılmış ise tebligat parçasının dosya içerisine konulması, tebligat yapılmamış ise gerekçeli kararın usulüne uygun olarak vekile tebliğ edilmesi, yine davacı vekili tarafından sunulan istinaf dilekçesinin davalının vekalet görevi devam eden vekillerinden birine tebliği yapılmış ise tebligat parçasının dosya içerisine konulması, tebligat yapılmamış ise istinaf dilekçesinin vekile usulüne uygun olarak tebliğ edilerek HMK'nın 345. ve 347. maddesindeki süreler dolduktan sonra ve her halükârda yeniden dairemize gönderilmek üzere dosyanın bu aşamada ilk derece mahkemesine geri çevrilmesi gerektiği sonucuna ulaşılmıştır. 06/05/2025 …
 
 ## Ankara BAM 27. HD 2025/668 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152053700)
 
 Davacı S.S. ... Konut Yapı Kooperatifi vekili; müvekkili kooperatife ait inşaatın bir kısım işlerinin yapımı hususunda davalı şirketler ile ayrı ayrı asıl ve ek sözleşmeler imzalandığını, şirketlerin ortaklarının aynı kişiler olması nedeniyle aralarında organik bağ olduğunu, davalılardan ... A.Ş. tarafından yapılan altyapı imalatlarının projesine uygun olmadığını, sökülerek yeniden yapılması gerektiğini, bu işler esnasında diğer davalı şirketin yaptığı yol ve kilit parke kaplamasının da söküleceğini, Ankara 18.
 
@@ -92,6 +102,8 @@ Ankara 3. Asliye Ticaret Mahkemesi'nin 21/06/2022 tarih ve 2020/335 Esas-2022/52
 
 ## İstanbul BAM 8. HD 2024/1655 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076668100)
+
 Dava, trafik kazasına bağlı ölüm nedeniyle tazminat istemine ilişkindir.
 
 …
@@ -102,6 +114,8 @@ Bu durumda, mahkemece, Av. ... tarafından sunulan vekillikten çekilme dilekçe
 GEREĞİ DÜŞÜNÜLDÜ/ Gerekçe uyarınca, 1/Davalılar ... ve ... vekili tarafından yapılan istinaf başvurusunun yukarıda açıklanan nedenlerle KABULÜ ile, başlıkta bilgileri yazılı bulunan ilk derece mahkemesi kararının HMK'nın 353/1-a/4 madde hükmü uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 26. HD 2024/1390 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093200100)
 
 Dava trafik kazasından kaynaklanan tazminat istemine ilişkindir.
 
@@ -118,6 +132,8 @@ Davalı ... vekili olarak dosyada vekaletname, cevap dilekçesi ve istinaf dilek
 Mahkemece dairemizin 28.06.2024 tarihli geri çevirme kararında sonra kararda belirtilen tebligat eksikliği giderilmeden Tebligat kanununun 21/2. Maddesine göre yapılan eski tebligatların (02.03.2022 ve 14.04.2022 tarihli tebligatlar) dosyaya eklenerek gönderildiği anlaşılmıştır. Yeni bir geri çevirmeye neden olabilecek tutum ve davranışlardan kaçınılarak davalı ...’a 22.07.2024 beyan ve tescil tarihli mernis adresi olan ... adresinde Avukat ...’in vekillikten çekilme dilekçesi ile mahkemenin 14.04.2022 tarihli istinaf başvurusunun yapılmamış sayılmasına ilişkin ek kararın usulüne uygun tebliği ile istinaf başvuru süresi beklendikten sonra gönderilmesi için dosyanın mahkemesine geri çevrilmesine karar vermek gerekmiştir.
 
 ## Ankara BAM 31. HD 2024/449 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1025236300)
 
 Davalı vekili; sözleşmenin 3. maddesi gereği işin teslim süresinin 60 gün olduğunu; işin zamanında teslim edilmediği gibi eksik ve hatalı olduğunu; işin hatalı olması nedeniyle projenin kontrol firmasınca ve idarece onaylanmadığını belirterek bu nedenlerle davanın reddini istemiştir.
 
@@ -141,6 +157,8 @@ Somut olayda davalının önceki vekillerinin 23/03/2023 tarihinde vekillikten �
 Maddesi gereğince Av. ...'ın onayı alınmaksızın 10/05/2023 tarihinde bu defa istinaf dilekçesini dosyaya sunan ... tarafından davalı adına vekaletname sunulduğu; duruşma arasında bilirkişi raporunun ve yargılama sonunda gerekçeli kararın Av. ...'a tebliğ edilmesine rağmen söz konusu vekil tarafından istinaf süresi içinde tebligatın geçersiz olduğu veya vekalet ilişkisinin sona erdiğine dair bir başvuru yapılmadığı gibi süre sonunda da eski hale getirme talebinde bulunulmadığı; yukarıda bahsedilen Tebligat Kanunu hükmüne göre Av. ...'a davalı vekili olarak gerekçeli kararın tebliğinde usul ve yasaya aykırı bir durum bulunmadığı anlaşılmakla Mahkemece Av. ... tarafından asıl karara karşı yapılan istinaf başvurusunun süresinde olmadığından bahisle reddine dair 13/02/2023 tarihli ek kararın usul ve yasaya uygun olduğu değerlendirilmiştir.
 
 ## İstanbul BAM 44. HD 2023/279 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880950200)
 
 TV ekranında programa çıktıklarını, davalı ...'ın Müvekkili ... ve şirketini kast ettiği ve hedef aldığını, -Davalı'nın özellikle "... ve ... birlikte bir operasyona girdikleri malum ortadadır...", "... zaten bütün gerçekleri öter bana...", "..., ... de senin peşinde koşsun bakalım. yada yazancın peşinde koşsun bakalım...", "...siz lanetsiniz itirazı olan..." şeklindeki iddia ve beyanlarında Müvekkilleri ..., ... isimlerinin üstü dahi örtülmeden, açıkça, vurguyla, dikkat çekici biçimde yer aldığını, Yerel Mahkeme'nin söz konusu beyanların doğrudan müvekkillerine yönelik olup olmadığının açıklık-netlik kazanmadığına ilişkin kanaat ve hükmüne itiraz ettiklerini, bir bütünlük meydana getiren paragrafların içerisinden çekilen tek bir cümle esas alınarak yapılan değerlendirmenin doğru olmadığını, -Hem uyap sisteminde, hem de dosyada mübrez istifa dilekçelerinde, duruşma zaptına geçen açık istifa iradelerine ve buna göre asile tebligat yapılması ara kararlarına kadar herşey çok açık ortada iken, davalıların olmayan vekilleri lehine yasal vekalet ücretine hükmedilmesine itiraz ettiklerini, 20.7.2018 tarihli Av. ..., 17.9.2018 tarihli Av. ..., 24.9.2018 tarihli Av. ...'un vekillikten
 çekilme dilekçelerini karar tarihi olan 16.4.2019 tarihinden çok çok önce dosyaya ibraz ettiklerini, davalılar tek bir vekaletname ile dört avukata vekalet görev ve yetkisi verdiklerini, bu dört avukatın 3 tanesinin açıkça kendi adlarından sisteme istifa dilekçesi ibraz ederek, ofislerinde birlikte çalıştıkları dört avukat için de söz konusu istifa dilekçelerini kaleme alıp sunduklarını, dilekçelerde yukarıdaki tüm dört avukatın da adını yazarak hepsinin toplu şekilde istifa ettiği yönündeki ortak iradenin beyan edildiğini, tek vekaletname ile aynı ofiste çalışan avukatlara birlikte yetki verilmesi sıkça karşılaşılan bir usul olmakla, istifa ve azil gibi durumlarda da yine söz konusu vekaletnamedeki tüm avukatların istifa ve azledilmelerinin gündeme geldiğini, Av. ...'ın da dosyayı takip ettiğine dair hiçbir girişimde bulunmadığını, Av. ... bir kez bile duruşmalara katılmadığını, bir kez bile tek satır dilekçe yazıp dosyaya ibraz etmediğini, karar günü de yine davalıları temsilen hiçbir vekilin hazır bulunmadığını, vekalet ücretine hak kazanacak hukuki hiçbir iş ve işlem yapmamış olmasına rağmen sırf adı UYAP sisteminden silinmesi ihmal edildi diye Yerel Mahkeme tarafından hatayla

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2026/456 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202621400)
+
 Davalı kooperatif vekili cevap dilekçesinde özetle; müvekkili kooperatif tarafından yapılan taşınmazların imara aykırı yapılar olduğundan kısmen yıkıldığını ve tamamı hakkında da ilgili yerel yönetim tarafından yıkımına karar verildiğini, taşınmazların ruhsatsız ve imarsız olması nedeniyle imar kanununa aykırılık taşıdığını, yapılar ekonomik değer ifade etmediğinden davacı lehine tescile hükmedilemeyeceği gibi tazminata da hükmedilemeyeceğini, davacı ve davalı ...’ın hukuken korunan geçerli bir kooperatif üyeliğinin bulunmadığını, davalı tarafından kooperatife üyelik bedeli bakımından herhangi bir ödemede bulunulmadığını, Kooperatif Yasasında vaki eşitlik ilkesi kapsamında davacının diğer kooperatif üyeleri gibi kooperatif aidatı ödemesinin yasal zorunluluk olduğunu, davacı tarafın bu zorunlulukları ihlal ettiğini, bu güne kadar kooperatife herhangi bir ödemede bulunmadığını, kooperatif yöneticilerinin vaki hukuka aykırılıkları bakımından ağır cezada yargılandıklarını, bu suçlamalarla ilgili dönemlerde esasen hiçbir parasal yükümlülük yerine getirilmeden hukuken korunmayacak bir kısım üyeliklerin kurulmak istendiğini ve bu yolla kooperatife zarar verilerek kişisel yarar elde
 edilmek istendiğini, ancak bu kabil işlemlerin hiç birisinin yasal olmaması nedeniyle hukuken korunamayacağını belirterek davanın reddini savunmuştur.
 
@@ -51,6 +53,8 @@ Açıklanan sebeplerle, ilk derece mahkemesi kararında hukuka aykırılık gör
 
 ## İstanbul BAM 17. HD 2026/450 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204378600)
+
 Davalı kooperatif vekili cevap dilekçesinde; davacılar tarafından açılan mahkemenin 2016/55 Esas sırasında kayıtlı, 22/12/2015 tarihli olağan genel kurul toplantısında alınan 3, 4, 5 ve 6 nolu kararların iptaline yönelik davanın, sonucu eldeki davayı etkileyeceğinden bekletici mesele yapılması gerektiğini, davacıların iddiasının, dava dışı ...
 
 …
@@ -70,6 +74,8 @@ Kooperatifçe bir dairenin geçerli bir tahsis işlemiyle bir ortağa tahsisi ha
 Somut olayda, davacılar, davalı kooperatif üyeliğine 06/11/2006 tarihinde kabul edilmiştir. Davacıların her biri üye giriş beyannamesinde yer alan şartları kabul ve imza etmiş olup kooperatif yönetim kurulu ise, imza ve kaşesi ile davacıların her birinin üyeliğinin kabulünü 06/11/2006 tarihi itibariyle uygun görmüştür. Ayrıca kooperatif yönetim kurulunun 06/11/2006 tarihli kararı ile, davacıların üyeliklerinin kabulüne ve davacıların üye giriş beyannamesinde kendi istekleri ile seçtiklerini belirttiği dairelerin davacılar adına tesciline karar verildiği anlaşılmıştır. Davacılara, yönetim kurulu kararı ile, kooperatife ilk girişte kendi seçtikleri dava konusu daireler tahsis edilmiş olup davalı kooperatifin 24/06/2009 tarihinde yapılan 2008 yılı olağan genel kurul toplantısının 7. maddesi ile, daire tahsislerinin kura ve girişte tahsis ile yapılmasına oybirliği ile karar verildiği dikkate alındığında davacılara bu şekilde ilk girişte yapılan tahsisler, işbu genel kurul kararı ile benimsendiğine göre dava konusu dairelerin davacılar adına tahsisli olduğunu kabul etmek gerekir.
 
 ## Sakarya BAM 7. HD 2026/87 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191819800)
 
 Davalı vekili cevap dilekçesinde özetle; husumet ve zaman aşımı yönünden usule ilişkin itirazlarının ardından esasa ilişkin olarak, Yönetim Kurulu Başkanı ...'nin kooperatifi zarara uğratması hususunda müvekkil bankanın kusuru bulunmadığını, iddiaların soyut olduğunu; davacı kooperatifin hiçbir kusurunun bulunmadığı iddiasının kabulü mümkün olmadığını; kabul anlamına gelmemek kaydıyla, bir zarar varsa eğer bu zarara sebebiyet verirken kimin ne kadar kusurlu olduğunun da tespit edilmesi gerektiğini, zira 2012 yılından 2018 yılına kadar kooperatifin yönetim kurulu üyeleri, başkanı ve imza yetkisine dair herhangi bir hususun müvekkil bankaya bildirilmediğini; davaya konu işlemlerin yapılmasına davacı tarafın kendi ağır kusuru ile sebebiyet verdiğini; davacının kendi kusurlu eylemleri neticesinde hak kaybına uğradıklarını iddia etmesinin dürüstlük kuralına aykırı olduğunu, kimsenin kendi kusurlu eylemi nedeniyle hak kaybına uğrayacağını iddia edemeyeceğini; davacı kooperatifin yönetim kurulu başkanı tarafından gerçekleştirilen zimmete para geçirme eylemlerinin iddia olunduğu gibi kabulü ihtimalinde dahi, bu eylemlerin gerçekleştirildiği 2009-2019 yılları arasındaki oldukça uzun bir
 zaman dilimi içerisinde kooperatifin olağan ve olağan dışı teftişler suretiyle denetlenerek zararın ortaya çıkartılıp boyutlarının büyümesine engel olunması gerekir iken Yönetim Kurulu Başkanı ...'nin hiçbir denetim ve kontrolden geçirilmemiş olması sebebiyle basiretli bir iş adamı gibi davranma yükümlülüğüne açıkça aykırı davranan davacı kooperatifin ağır kusurunun kabulü gerektiğini; kooperatifi taahhüt altına koyacak işlemler nedeniyle müşterek imza gerektiğini; davacı kooperatifin müvekkil bankada bulunan hesabından para çekme, para yatırma, havale gibi bankacılık işlemlerinin kooperatifi taahhüt altına sokan işlemler olmadığı gibi yapılan işlemlerin bankacılık mevzuatına uygun olarak gerçekleştirildiğini ve davacı kooperatifin zararının ortaya çıkmasına denetim görevinin ihmaliyle sebebiyet verildiğinin açık olduğunu; ...'nin başkanlığı süresince karar defterinde diğer üyelerin imzalarını taklit etmek suretiyle aldığı kararlarla ve tüm işlemlerde yetkisi olmaksızın tek başına imza kullanarak kendi yararına pek çok hukuki işlem yaptığının kabulü halinde müvekkil bankanın değil davacı kooperatifin diğer yönetim kurulu üyelerinin ihmali sebebiyle tüm bu işlemleri yaptığının
@@ -119,6 +125,8 @@ satın aldığını belirten tarihsiz bir dilekçe bulunmakta olup bu konuda da 
 
 ## Ankara BAM 21. HD 2025/238 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132841800)
+
 Davacı; kooperatifin, ... ... Bankası A.Ş'nin Ankara'da bulunan...
 
 …
@@ -134,6 +142,8 @@ Dava; bankacılık işlemlerinden kaynaklanan alacak istemine ilişkindir.
 Kooperatif ana sözleşmesinin "Avans ve Ödemeler" başlıklı 74. Maddesinde; " Kooperatifin amaç ve işleri dışında avans verilemez ve ödeme yapılamaz. Her türlü ödemelerin geçerli belgelere dayandırılması şarttır." hükmüne, "Kooperatifin Temsil ve İlzamı" başlıklı 46. Maddesinde; " Kooperatif adına düzenlenecek evrakın muteber olması veya kooperatifi ilzamı için, kooperatif unvanı altında temsile yetkili olanlardan ikisinin imzası gereklidir. Yönetim Kurulu, kooperatifi temsil ve kooperatif adına imza atmaya yetkili şahısları kararla tesbit eder ve bu kararın noterlikçe onaylanmış bir sureti, imzalarla birlikte tescil edilmek üzere Ticaret Sicil Memurluğuna verilir. Gerektiğinde, yukarıdaki fıkra hükmüne göre hareket edilerek imza yetkisine sahip kimseler değiştirilebilir." hükmüne yer verilmiştir.
 
 ## İstanbul BAM 43. HD 2025/194 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141075300)
 
 Sayılı dosyası ile reddetmiş oldukları anlaşılmakla haklarındaki davanın ... mirasçıları sıfatıyla açılmış olması nedeniyle haklarındaki davanın husumet yokluğundan reddine karar verilmesinde bir isabetsizlik yoktur.Davacı taraf dava dilekçesinde 2 numaralı davalı olarak herhangi bir mirasçı ismi zikretmeden"... mirasçıları"nı taraf olarak göstermiştir. Dava açıldıktan sonra mahkemenin verdiği yetki ile Bakırköy 40. Noterliğininden 04/08/2015 tarihnide mirasçılık belgesi almıştır. Bahsi geçen mirasçılık belgesinde... mirasçılarının mirası reddettiklerine dair herhangi bir şerh yoktur. Davalılar ..., ... ve ... vekili davaya cevap dilekçesinde müvekkillerinin mirası reddettiklerini beyan etmesi üzerine dosyaya celp edilen Manisa 1. Sulh Hukuk mahkemesinin 2014/639 E. 2015/317 Karar numaralı 17/03/2015 tarihli kararı ile mirası red vakıası davacı tarafça bilinir hale gelmiştir.
 Bu durumda ilk derece mahkemesince mirası redden davalılar hakkında tebligat çıkarılarak husumet yöneltilmesinde davacının bir kusuru bulunmamakla bu davalılar yararına vekalet ücretine hükmedilmesi isabetli olmamıştır.Davalı ...'nin pasif husumetine yönelik istinaf sebepleri yönünden yapılan değerlendirmede; davacı şirketin müşterilerine ait bir kısım paket ve kargonun İstanbul'dan İzmir'e taşınması hususunda 09/05/2014 tarihli "emtia taşıtma sözleşmesi (tek seferlik)" imzalandığı, sözleşmenin taraflarının taşıtan... A.Ş. ile taşımacı ... Koop. olarak belirtildiği, davacı beyanı ile sözleşmenin sürücü vefat eden sürücü...' tarafından imzalandığı, davalı kooperatifçe sözleşme üzerindeki imzaların kooperatifi temsile yetkili kişilere ait olmadığı, ayrıcı KK ve ana sözleşme gereği iki imza ile kooperatifin temsil edildiği belirtilerek davacı ile taşıma sözleşmelerinin bulunmadığı, pasif husumetlerinin olmadığı savunulmuştur.1163 sayılı Kooperatifler Kanunu 58.

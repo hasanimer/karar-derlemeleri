@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 7. HD 2023/5494 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986628100)
+
 Davacı vekili; müvekkilinin Giresun ili, ... ilçesi, ... Köyü, 291 ada 85 parselde bulunan (6363,15 m²) taşınmazın 2807 m²'sini 03/05/2015 tarihli adi yazılı sözleşme ile davalıların murisi ... ...'...
 
 …
@@ -36,6 +38,8 @@ Davacı ve davalılar murisince yapılan sözleşmenin bir taşınmaz satım sö
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 ... maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/3312 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/996163800)
 
 Davacı vekili; müvekkili ile davalı arasında 08.06.2016 tarihinde harici gayrimenkul alım satım sözleşmesinin imzalandığını, davalı tarafından sözleşmede nitelikleri belirtilen bir adet dairenin 15.10.2016 tarihinde tapuda devredilmesinin taahhüt edildiğini, müvekkili tarafından sözleşmenin yapıldığı 08.06.2016 tarihinde 10.000,00 TL, 09.06.2016 tarihinde 105.000,00 TL ve 27.06.2016 tarihinde 30.000,00 TL olmak üzere toplamda 145.000,00 TL'nin davalıya ödendiğini, 15.10.2016 tarihinde teslim edilmesi gereken dairenin halen teslim edilmediğini, inşaatın yapımına dahi başlanılmadığını, sözleşmenin konusu taşınmaz satışı olduğundan ve adi yazılı şekilde düzenlendiğinden işbu sözleşmenin geçersiz olduğunu beyan ederek müvekkili ile davalı arasında yapılan satış sözleşmesinin feshine, fesih mümkün olmadığı takdirde sözleşmenin geçersiz olduğunun tespiti ile 145.000,00 TL'nin denkleştirici adalet ilkesi gereğince ödendiği tarihteki alım gücüne karşılık gelen dava tarihindeki ulaştığı değerinin tespit edilerek davalıdan tahsiline karar verilmesini istemiş, 01.10.2019 tarihli ıslah dilekçesiyle dava değerini 193.291,73 TL'ye yükseltmiştir.
 
@@ -57,6 +61,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 13. HD 2018/10931 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/480212900)
+
 Davacı, davalı ile aralarında, davalının yapımını üstlendiği taşınmazın satışı hususunda 24/08/2012 tarihinde sözleşme imzaladıklarını, ödemeler bittikten sonra sözleşme gereği davalı şirketin davacı adına söz konusu taşınmazı tescil ettireceğini, ancak sözleşme gereği tüm ödemeler 25/07/2014 tarihinde yapılmasına rağmen davalı şirketin tescil konusunda çeşitli bahaneler ileri sürerek tescili gerçekleştirmediğini, yaptığı ödemelerin nemalandırılarak iade edileceğinin vadedildiğini fakat bugune kadar herhangi bir ödeme yapılmadığını, zaman zaman inşaat alanına davet edildiğini, davalı şirket tarafından dairenin iç yapımında kullanılacak olan malzemenin beğeni ve seçimi için kendisine tercihlerinin sorulduğunu, ev sahibi olma hayali suistimal edildiğinden manevi tazminat talep etmek gerektiğini belirterek; yaşanan gecikmeden dolayı aylık 400,00 TL tazminatın hesap edilerek ve yine daire bedelinin %15 oranındaki cezai şartın belirlenerek dairenin bedeline eklenmesiyle oluşacak meblağın davalıdan en yüksek faiz oranıyla tahsil edilmesini, bu talebin kabul edilmemesi halinde davacı tarafından ödenen miktarların, tarihler esas alınarak denkleştirici adalet ilkesi gereğince ve aylık
 400,00 TL tazminatın hesap edilerek ve yine daire bedelinin %15 oranındaki cezai şartın belirlenerek meblağa eklenmesiyle davalıdan tahsiline, fazlaya ilişkin hak ve taleplerin saklı tutulmasına, ayrıca 15.000,00 TL manevi tazminatın davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -75,6 +81,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının tüm, davacının
 
 ## Yargıtay 3. HD 2018/6082 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/423859600)
+
 Yasanın aradığı şekil şartlarına uyularak resmi merciler önünde yapılmış, bir satış sözleşmesi olmadığından yapılan bu arsa satış sözleşmesinin MK.706, BK.213, Tapu K.26 ve Noterlik K. 60 maddelerinde, tapulu taşınmazların satışına ilişkin sözleşmenin resmi biçimde yapılması gerektiği düzenlenmiştir. Resmi biçimde yapılmayan taşınmaz satım sözleşmesi hukuken geçersiz olup, geçerli sözleşmelerde olduğu gibi taraflarına hak ve borç doğurmaz. Bu durumda taraflar verdiklerini haksız iktisap kuralları gereğince geri isteyebilirler.Hukuken geçersiz sözleşmeden kaynaklanan bu nitelikteki bir uyuşmazlığın sebepsiz zenginleşme kurallarına göre çözümlenip tasfiye edilebilmesi için öncelikle sebepsiz zenginleşmenin kapsamını tespitteki ilke ve esasların açıklanmasında yarar vardır.Geçerli bir sebebe dayanmaksızın bir kişinin mal varlığından diğerinin mal varlığına kayan değerlerin eksiksiz iadesi denkleştirici adalet düşüncesine dayanır. Denkleştirici adalet ilkesi ise, haklı bir sebep olmaksızın başkasının mal varlığından istifade ederek kendi mal varlığını artıran kişinin elde ettiği bu kazanımı geri verme zorunda olduğunu ve gerçek bir eski hale getirme yükümlülüğü bulunduğunu ifade eder.
 
 …
@@ -82,6 +90,8 @@ Yasanın aradığı şekil şartlarına uyularak resmi merciler önünde yapılm
 SONUÇ: Yukarıda açıklanan nedenlerle birinci bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle hükmün HUMK.nun 428. maddesi gereğince davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2015/12048 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/146720400)
 
 Davacı vekilinin dava dilekçesinde, davacının davalıdan 05.09.1991 tarihli harici satış sözleşmesi ile ... nolu daireyi satın aldığını, sözleşme gereğince davalıya 45.000.000 TL (45 TL) ödendiğini, anlaşmazlık halinde 30.000.000 TL (30 TL) cezai şartın ödeneceğinin kararlaştırıldığını, davalının taşınmazın devrini vermediğini belirterek ödenen paranın ve cezai şartın dava tarihi itibariyle güncel değerinin tespiti ile şimdilik 10.000 TL, ıslah ile 52.792.09 TL'nin tahsilini talep etmiştir.
 

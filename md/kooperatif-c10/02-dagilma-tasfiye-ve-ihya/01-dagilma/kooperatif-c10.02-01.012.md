@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2023/871 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937384500)
+
 Genel kurul toplantısı bittikten sonra, Çevre ve Şehircilik İl Müdürlüğü İskan ve Kooperatif Şube Müdürlüğüne sunulan 25/06/2015 tarihli dilekçe ile, davacı ...'ın kendi adına asaleten diğer davacı ... adına vekaleten muhalefet ettikleri genel kurul maddelerine yönelik gerekçelerini sunmuş olmaları da varılan sonucu değiştirmez. Çünkü önemli olan, muhalefetin, toplantı sırasında tutanağa yazılmasıdır.Öyleyse, davacı ... incelemeye konu genel kurul kararlarına yönelik muhalefetini vekili vasıtasıyla toplantı tutanağına yazdırarak muhalefet iradesini ortaya koymuş olup öte yandan davanın ise, 08/07/2015 tarihinde yani 1 aylık hak düşürücü süre içerisinde ve kooperatif merkezinin bulunduğu yerdeki mahkemede açıldığı anlaşılmıştır.
 Buna göre adı geçen davacı bakımından 1163 sayılı Kooperatifler Kanununun 53. maddesinde belirtilen şartlar gerçekleşmiş olup davanın dinlenebilmesine yasal olarak bir engel bulunmamaktadır.Dava konusu genel kurul kararları bakımından 1163 sayılı Kooperatifler Kanununun 53. maddesinde belirtilen şartların tartışılmasından sonra söz konusu kararların toplantı ve karar yeter sayısına uygun olarak alınıp alınmadığının değerlendirilmesi gerekmektedir.1163 Sayılı Kooperatifler Kanununun 45/2,3 fıkralarında "Genel kurul, anasözleşmede gösterilen şekil ve surette toplantıya çağrılır. Toplantı nisabı anasözleşmede gösterilir. Ancak yapı kooperatiflerinin genel kurul toplantılarında ortakların en az 1/4'ünün şahsen veya temsilen hazır bulunmaları şarttır." düzenlemesi yer almaktadır.
 Somut olayda, toplantıya başlanmadan önce genel kurul toplantı tutanağında yapılan tespitlere göre, yönetim kurulu tarafından 1163 Sayılı Kooperatifler Kanununun 26. maddesindeki niteliklere ve ortaklar kayıt defterindeki kayıtlara uygunluğu beyan ve tasdik edilerek hazırlanan ve ortakların incelemesine sunulan hazirun cetvelinde kayıtlı 110 ortaktan 44 ortağın asaleten ve 28 ortağın vekaleten olmak üzere toplam 72 ortağın toplantıda hazır bulunduğu görülmekle toplantı yeter sayısının mevcut olduğu anlaşılmıştır.
@@ -37,6 +39,8 @@ Firmasının 195-verilen avanslar hesabında 12.854.570,00 TL borcu, 320-satıc�
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istinaf başvurusunun yukarıda belirtilen nedenler ile KISMEN KABULÜ ile, İstanbul 8. Asliye Ticaret Mahkemesinin 2015/716 Esas, 2019/506 Karar ve 20/06/2019 tarihli kararının HMK 353/1b-2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2023/563 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887179400)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''... davacının Tasfiye Halinde ...
 
@@ -55,6 +59,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacının istinaf b
 
 ## İstanbul BAM 45. HD 2023/368 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878456400)
+
 30 numaralı dairenin davacıya tahsis edildiği, 30.05.2009 tarihli belgede, 29.06.2011 tarihli hazirun listesinde, 08.01.2013 tarihli noter tasdikli üye listesinde açıkça belirtildiği, davacının parasal yükümlülüğünün yerine getirildiğinin 30.05.2009 tarihli belgede belirtiliği, 3 numaralı dairenin fiilen de davacıya fiilen teslim edildiği, davacı tarafça tüm ödemelerin tarih ve miktarların gösterir bilgi belgelerin sunulmasından ve taşınmazın dava değerin teknik bilirkişi heyetince belirlenmesinden sonra yapılabileceği yönünde görüş ve tespitte bulunulmuştur.Bilirkişi heyetince düzenlenen ek raporda ise; kooperatif defter ve kayıtlarında yapılan incelemede 2014 yılına ait defter ve kayıtlar ibraz edilmediğinden dava tarihi itibariyle değerlendirme yapılamadığı, kooperatif kayıtlarında düzenlenen ödeme yapan herhangi bir üyenin cari hesabına da rastlanılmadığından düzenli ödeme yapan ortaklar ile davacının yaptığı ödemelerin karşılaştırılmadığı, ortakların kooperatife aidatları ödeyip ödemediği hususun kayıtlardan anlaşılamadığı, 30.05.2009 öncesi dönem için bu tarihli belge uyarınca bu tarihten önceki dönemle ilgili olarak borcu bulunmadığı kanaatine ulaşıldığı, 30.05.2009 sonrası
 dönem için ise Genel Kurul karalarına göre ortakların 7.450 TL ödemesinin gerektiği ancak incelenen muhasebe kayıtları ve belgelere göre, kooperatif G.K. kararları uyarınca ortaklar adına tahakkukları yapılmış olsa da, bu aidatların ortaklardan tahsil edildiğine ilişkin herhangi bir bilgi ve belge bulunmadığı tespitinde bulunulmuştur.Davaya konu taşınmazın değerin tespiti amacıyla düzenlenen keşif sonucunda bilirkişi heyetince düzenlenen raporda; dava tarihinde taşınmazın değeri 310.00 TL, keşif tarihinde taşınmazın değeri 400.000 TL olarak tespit edilmiş, davacı tarafça taşınmazın dava değeri nazara alınmak suretiyle (310.000TL) dava miktarının ıslah edildiğini belirtir ıslah dilekçesi ve ıslah harcı yatırıldığına dair sayman mutemedi alındısı sunulmuştur.
 
@@ -66,6 +72,8 @@ Noterliği'nin 15.01.2014 tarih ve ... yevmiye sayılı ihtarnamesinde kooperati
 binde 68.31 oranında nisbi harç alınacağı", 1/e maddesinde "(değişik:5235/m. 52) yukarıdaki nisbetlerin Bölge Adliye Mahkemeleri, Bölge İdare Mahkemeleri, Danıştay ve Yargıtay'ın tasdik veya işin esasını hüküm altına aldığı kararları içinde aynen uygulanacağı" belirtilmektedir. Yargıtay 11. Hukuk Dairesi'nin 27.12.2021 tarih ve 2021/9035 E. 2021/7367 K. sayılı ilamında da ''... Bölge Adliye Mahkemesince verilen karara yönelik olarak yapılan temyiz başvurusu üzerine HMK'nın 344 maddesi uyarınca, Bölge Adliye Mahkemesince davalı vekiline usulüne uygun şekilde tebliğ edilen muhtıra kapsamında 1 haftalık kesin süre içerisinde gerekli harç ve giderlerin yatırılmadığı gerekçesiyle Bölge Adliye Mahkemesince HMK'nin 366/1 maddesi yollamasıyla aynı Kanun'un 344/1 maddesi uyarınca davacının temyiz başvurusunun yapılmamış sayılmasına ilişkin olarak verilen 05/11/2021 tarihli ek kararda hukuk kurallarına aykırı bir yön olmadığı gibi HMK'nin 369/1. ve 371. maddelerinin uygulanmasını gerektirici nedenlerin de bulunmamasına göre usul ve yasaya uygun Bölge Adliye Mahkemesi 05/11/2021 tarihli ek kararının onanmasına'' dair karar verildiği nazara alındığında; nisbi değere tabi bulunan davalarda …
 
 ## İzmir BAM 14. HD 2023/319 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868689500)
 
 Davacı avukatı tarafından verilen ihtiyati tedbir talepli dava dilekçesinde özetle; dava konusu .... ili, ... ilçesi, ... mah., ... ada, ... parsel, A Blok, 16 numaralı bağımsız bölümde bulunun taşınmaz üzerine, yahut bağımsız bölüme karşılık gelecek arca payının üçüncü kişilere devir ve temlikinin önlenmesi ile sınrılı ayni hak kurulmasını ve cebri icra yoluyla satışının engellenmesi için ihtiyati tedbir konulması iled avalı arsa sahipleri tarafından diğer davalı ... Konut Yapı Kooperatifi aleyhine İzmir 5. İcra Müdürlüğünün 2021/1709 Esas sayılı dosyasıyla başlatılan ve dolaylı olarak kooperatif üyesi müvekkilinde bağımsız bölümü-dairesi tahliye edileceğinden bu aşamada telafisi imkansız zararların ve mağduriyetlerin yaşanmaması için dava sonuna kadar müvekkil ...'ın hissesi olan ... ili, ... ilçesi. ...
 
@@ -85,6 +93,8 @@ Buna ise usulen ve yasal olarak olanak bulunmamaktadır.
 İzmir 7. Asliye Ticaret Mahkemesi'nin 2022/921 Esas sayılı dosyasından verilen 05.01.2023 tarihli ara kararı, usul ve esas yönünden hukuka uygun bulunduğundan davacı vekilinin bu ara karara karşı yapmış olduğu istinaf kanun yoluna başvurusunun, 6100 sayılı HMK'nın 353/(1)-b-1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2023/257 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869453400)
 
 İLK DERECE MAHKEMESİ KARARI İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 10/05/2018 tarihli 2015/521 E.
 
@@ -106,6 +116,8 @@ intikallerinin yapılarak kat irtifak tapularının verildiği, böylelikle Koop
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere,1-Davacı vekilinin istinaf başvurusunun KABULÜNE,2-İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 10/11/2022 tarihli 2021/777 E. 2022/741 K. sayılı kararının HMK'nın 353/1.b.2 maddesi uyarınca KALDIRILMASINA ve YENİDEN HÜKÜM TESİS EDİLMESİNE …
 
 ## İstanbul BAM 45. HD 2023/165 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862352200)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''Dava kooperatif aidat borcundan kaynaklanan itirazın iptali davasıdır. Tarafların iddia ve savunmaları, sunulan ve sağlanan bilgi ve belgeler, icra dosyası, bilirkişi raporu ve tüm dosya kapsamından anlaşılacağı üzere; Davacının davalı aleyhine Büyükçekmece ...
 
@@ -155,6 +167,8 @@ Yukarıda yapılan açıklamalardan sonra somut olaya gelindiğinde ise, dava ko
 Davalılar ..., ... ve ...'ın istinaf başvuru taleplerinin ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2022/1894 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830308300)
 
 Davacı vekilinin dava dilekçesinde özetle;
 Kocaeli İli Kartepe İlçesinde faaliyet gösteren S.S Eksi Eşme Yeni Eşme Tarımsal Kalkınma Kooperatifi'nin 1163 sayılı Kooperatifler Kanunu kapsamında 24/12/2010 tarih ve bakanlığın 37778 sayılı oluru ile kurulduğunu, yapılan inceleme sonucunda kooperatifin genel kurul toplantılarındı 20/07/2015 yılından bu yana yapmadığından kanuni organlarını teşekkül ettiremediğini, kooperatifin kapatılmasını talep eden dilekçenin kooperatif yönetim kurulu üyeleri tarafından Kocaeli İl Gıda Tarım ve Hayvancılık Müdürlüğü'ne sunulduğunu, kooperatifin artık amacına ulaşma imkanının bulunmadığının tespit edildiğini, kooperatif mal varlığının paraya çevrilmesi, alacaklarının tahsil edilip borçların ödenmesi, geriye bir miktar artarsa bu miktarın tasfiye bakiyesi dağıtımı hükümlerince dağıtılması, ortaklık kaydının sicilden terkin ettirilmesi için gereken işlemlerin yapılması, kooperatifin tüzel kişiliğinin sona erdirilebilmesi adına yapılması gerekli işlemler için tasfiye heyeti atanmasını talep etmeleri zaruretinin hasıl olduğunu, mahkeme tarafından yönetim kurulu üyelerinden tasfiye memuru atanmasını, atanamaması durumunda mahkemece resen tasfiye memuru atanmasını belirterek mahkeme tarafından

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2020/312 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571144200)
+
 …
 
 : Dava, kooperatif genel gider ve ortaklık borçlarının tahsili amacıyla başlatılan icra takibine karşı itirazın iptali davasıdır. Uyuşmazlık, iş bu davada icra takibinin mutlak yetkili olan yer icra müdürlüğünde başlatılmamış olması, davanın usulden reddini gerektirip gerektirmediğidir. Takip konusu Çerkezköy İcra Müdürlüğünün ... Esas sayılı dosyasının incelenmesinden; davacı alacaklı vekilinin davalı hakkında, tahsilde tekerrür olmamak kaydı ile 10.312,05 TL asıl alacak ve işlemiş faiz olmak üzere 17.459,57 TL alacağın tahsili amacıyla 30/03/2012 tarihinde ilamsız icra takibi başlattığı, davalı borçlunun takibe karşı yasal süre içerisinde itirazda bulunduğu, davacı alacaklının İİK 67.maddesi gereğince bir yıllık hak düşürücü süre içerisinde itirazın iptali davasını açtığı anlaşılmıştır. Taraflar arasında davacı kooperatifin merkezinin Beyoğlu/İSTANBUL'da bulunduğuna ilişkin herhangi bir uyuşmazlık mevcut değildir. Mahkeme tarafından iki ayrı bilirkişi incelemesi yaptırılmıştır.
@@ -30,6 +32,8 @@ Dava konusu olayda, davacı kooperatifin merkezinin İstanbul ili Beyoğlu ilçe
 
 ## İstanbul BAM 45. HD 2020/127 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/607824300)
+
 Bu nitelikteki kararların yokluğunun tespiti davası açabilmek için kararlara muhalif olmak gerekmediği gibi, açılacak dava herhangi bir süreye de tabi değildir. Somut davada ise davacının 18/11/2018 tarihli genel kurulda alınan kararların iptali için 18/12/2018 tarihinde bir aylık hak düşürücü süre içerisinde dava açtığı anlaşılmıştır.Kooperatif ana sözleşmenin 28.maddesi; "olağan ve olağanüstü toplantılara çağrı taahhütlü mektupla ayrıca gerektiğinde gazete ile gazete olmayan yerlerde mahalli örf ve adetlerle ilan yoluyla yapılır...çağrının toplantı gününden en az 30 gün önce ve en çok iki ay içinde yapılması, toplantının gün ve saati ile yerinin ve gündem maddelerinin bildirilmesi zorunludur" şeklinde olup, davalı kooperatifin 183 ortağı olduğu ve 18/11/2018 tarihli olağanüstü genel kurul toplantısının tüm ortaklara posta yolu ile tebliğ edildiği, davacının da dava dilekçesinde bildirdiği adres ile aynı olan adresine gönderilen taahhütlü mektupla toplantıya davet edildiği tespit edilmiştir.
 Davalı kooperatifin 18/11/2018 tarihli olağanüstü genel kurul toplantısında, Çevre ve Şehircilik İl Müdürlüğü temsilcileri ... ile ... gözetiminde toplantının başlatıldığı, toplam 183 ortaktan 84 ortağın asaleten, 45 ortağın vekaleten olmak üzere 129 ortağın katılımı ile toplantı için gerekli çoğunluğun sağlandığı belirtilerek, gündem maddelerinin görüşülmesine geçildiği;
 
@@ -38,6 +42,8 @@ belgesinin alınması, kat mülkiyeti tapusunun çıkarılması konularında ima
 
 ## İstanbul BAM 17. HD 2019/454 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/482055500)
+
 Taraflar arasındaki uyuşmazlık, davacının, kooperatiften ihracına yönelik yönetim kurulu kararının usul ve yasaya aykırı olup olmadığı ve kooperatif üyeliğinin devam edip etmediği ve davanın yasal sürede açılıp açılmadığıdır.27/02/2017 tarihli bilirkişi raporunda, kooperatiflerde ortakların kooperatife ortak olmakla kooperatifin bütün malvarlığı hakkında bir ortaklık hakkına sahip olacağı, ortaklığın sadece ortağa tahsis edilen bağımsız bölümün ortağa teslimi ile ortaklık ilişkisinin son bulmadığını, hiçbir kooperatifte ortağa tahsis edilen bağımsız bölümün ortağa teslimi ile ortaklık ilişkisinin son bulmayacağını, kooperatiflerde, yapılan ve ortaklara ait bağımsız bölüm dışında kalan arsalarda, sosyal tesislerde her türlü kooperatif varlığı üzerinde ortağın ortaklıktan kaynaklanan hak ve mükellefiyetlerinin mevcut bulunduğunu, anasözleşmenin 64’ncü maddesi ile konutların ortaklara teslimi ile sadece kredi borcu bakımından ortağın kooperatif ile ilişkisinin kesileceğinin belirlenmiş bulunduğu, 1163 sayılı K.K 16’ncı maddesinin ise ortaklıktan çıkarılmayı düzenlediği, ortakların anasözleşmede gösterilmeyen sebeplerle ortaklıktan çıkarılamayacağının belirlediğini, ortaklıktan çıkmayı
 düzenleyen anasözleşme hükmünün ise 14’ncü madde olduğunu, ortağın konutunu teslim almasının ortaklıktan çıkarma sebebi olarak sayılmadığını, dolayısı ile davalı kooperatifin 14.02.2013 sayılı 20 nolu kararının yasa ve anasözleşmenin amir hükümlerine aykırı olduğunu geçerli bir ihraç kararı sayılamayacağını, ihraç kararının ortaklara hangi tarihte tebliğ edildiğine dair bir tebligat şerhi mevcut olmamakla birlikte esasen alınan ihraç kararlarının geçerli ihraç kararları olmadığından tebligat şerhlerinin de bir önemi olmayacağını, sonuç olarak, ihraç kararının geçerli bir ihraç kararı olmadığı ve amir hükümlere aykırı bulunduğu bu sebeple davacıların ortaklıklarının devam ettiği belirtilmiştir.Mahkemece, dosya tefrik edilerek bilirkişi raporuna göre karar verilmiştir.1163 sayılı Kooperatifler Kanunun 16. maddesinde “ Ortaklıktan çıkarılma esasları ve itiraz “, Konut Yapı Kooperatifi Anasözleşmesi’nin 14. maddesinde ise “ Ortaklıktan Çıkarma “ düzenlenmiştir.
 
@@ -45,6 +51,8 @@ Ortaklıktan çıkarma (ihraç) ortaklığı sona erdiren yasal olgulardan birid
 Ancak dava dilekçesinde, söz konusu işlemin yasal olarak mümkün olmayacağı iddia edilmiştir.Kooperatif organlarının, hukuki işlem yapma gücüne sahip olmalarına veya işlemle ilgili yasal faaliyetlerine karşın, hukuka aykırı işlem yapmaları da söz konusu olabilmektedir. Kooperatif işleminin hukuka aykırılığı, işlemin ana unsurlarından olabileceği gibi, ikincil unsurlarından da olabilir. Hukuka aykırılık işleme uygulanacak normun niteliğine göre de farklılık gösterebilir. Emredici normdaki aykırılık, sonuçları itibariyle, diğer aykırılıktan ağır olacaktır. Kesin hükümsüzlükte, işlemin ana unsurlarında ve emredici norma aykırılıkta mutlak butlan söz konusudur. Mutlak butlanda (kesin hükümsüzlük), işlemin, başta Kooperatif Kanunu, Ticaret Kanunu ile ilgili kanunların emredici hükümlerine aykırı olmasıdır. Bu nedenle kooperatifin işlemi, hukuki varlık kazanmamıştır. Mutlak butlanla geçersiz kooperatif işlemi hukuki sonuç doğurmayacaktır. Somut olayda, davalı kooperatifin ihraç kararı bilirkişi raporunda ifade edildiği üzere, yasa ve anasözleşmenin amir hükümlerine aykırıdır.
 
 ## İstanbul BAM 17. HD 2018/1899 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/453023900)
 
 Davacı vekili 27.04.2015 tarihli dava dilekçesinde, davacı kooperatifin, 77 nolu ortağı olan davalının, genel kurul kararları doğrultusunda ödenmesi gereken parasal ödemeleri yapmaması nedeniyle, İstanbul ....İcra Müdürlüğünün ... Esas sayılı dosyasında icra takibi başlatıldığını, takibe kötü niyetli ve haksız itiraz ettiğini, davacı kooperatifin ana sözleşmeden doğan edimlerini yerine getirerek konutu davalıya teslim edip tapusunu adına tescil ettirdiğini, buna rağmen davalının kooperatif ortaklığından kaynaklanan genel kurul kararları ile saptanmış parasal ödemeleri yerine getirmediğini iddia ederek, icra takibine karşı yapılan İtirazın iptali ile takibin devamına, %20’den az olmamak üzere icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -65,6 +73,8 @@ Dava, kooperatif ortağından alacağın tahsili amacı ile başlatılan icra ta
 Mahkemece, bilirkişi raporlarına göre davanın reddine karar verilmiştir.
 
 ## İstanbul BAM 17. HD 2018/719 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/401357400)
 
 Davalı vekilinin mahkememize sunmuş olduğu 28/03/2016 havale tarihli cevap dilekçesinde; davacının, davalı aleyhine açılan icra takibinde Haziran/2007- Aralık /2015 arası döneme ait kooperatif aidat alacağı talep edilmiş ise de, 6098 s.TBK nun 147.
 

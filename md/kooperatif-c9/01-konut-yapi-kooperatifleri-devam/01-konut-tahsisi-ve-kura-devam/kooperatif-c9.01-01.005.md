@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 27. HD 2023/589 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/906852200)
+
 Davacı vekili; müvekkili ile davalılar arasında ... parsel sayılı taşınmaz (imardan önce ... ada) üzerine bina inşa edilmek üzere Yenimahalle 3. Noterliği’nin 17/08/1994 tarih ve 37974 yevmiye nolu, aynı noterliğin 23/08/1994 tarih ve 38984 yevmiye nolu kat karşılığı inşaat sözleşmeleri akdedildiğini ve sözleşmelerin tapuya şerh edildiğini, davalılardan ...… Ltd. Şti’nin müvekkili ile kat karşılığı inşaat sözleşmesi yapan arsa sahiplerinden daha sonra hisse satın alan şirket olup, satın alma nedeni ile sözleşmelere halef olduğunu, inşaatın bitme aşamasına gelmesine rağmen davalıların sözleşme gereğince vermeleri gereken tapu ferağlarını vermemeleri nedeniyle diğer arsa sahipleri aleyhine Ankara 7.
 
 …
@@ -38,6 +40,8 @@ Paragrafında yapılacak olan binalar belediyece imarca tasdik edilecek projeye 
 tespitinin hatalı olduğunu, yine dava konusu taşınmaz üzerine yapılan iş yerlerinin konutlara göre daha değerli olduğu ve bu yüzden konutlardan dolayı verilmesi gerekli olduğu belirtilen kısımların belirlenmemesi ve tamamının iş yerlerinden verilmesi gerektiği şeklindeki tespitin de hatalı olduğunu belirterek; mahkeme kararının kaldırılarak, asıl davada 8.282 m²'lik davalı adına olan kısmın iptali ile müvekkili adına tesciline, birleşen Ankara 6. Asliye Ticaret Mahkemesi'nin 2008/42 Esas sayılı davanın ise reddine karar verilmesi talep etmiştir.
 
 ## Bursa BAM 5. HD 2023/557 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/931277100)
 
 İlk derece mahkemesince yapılan yargılama sonucunda, birleşen dosya yönünden davacının kooperatif üyeliğine üyelik kaydı yapıldığı için davanın konusuz kaldığı, asıl dava yönünden ise, kooperatif kayıtlarında kooperatif genel kurulunda sabit fiyat ve peşin ödeme ile üye kaydedilmesi ve konut tahsisine ilişkin alınmış bir genel kurulu kararı bulunmadığı, kooperatif kayıtları incelendiğinde davacının halen kooperatife borcunun bulunduğu, bu sebeple taşınmazın davacı adına tescili koşulları oluşmadığı gerekçeleriyle asıl davanın reddine, birleşen davanın konusuz kaldığından karar verilmesine yer olmadığına karar verilmiştir.
 
@@ -64,6 +68,8 @@ Davacının istinaf talebinin KABULÜ ile; Konya ... Asliye Ticaret Mahkemesi'ni
 
 ## İstanbul BAM 17. HD 2023/404 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/884590800)
+
 Dava, tapu iptali ve tescil, olmadığı takdirde tazminat istemine ilişkindir.
 
 …
@@ -79,6 +85,8 @@ Ayrıca söz konusu iddiaların kabulü halinde dahi 2. kat 8 numaralı dairenin
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı ... ve ... vekilinin istinaf başvurusunun yukarıda belirtilen nedenlerle KABULÜ ile, Bakırköy 2. Asliye Ticaret Mahkemesinin 2014/629 Esas, 2019/224 Karar ve 07/03/2019 tarihli kararının HMK 353/1b-2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2023/378 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877146600)
 
 Mali müşavir bilirkişi ... tarafından düzenlenen 14/04/2017 tarihli ilk raporda; dosya kapsamında yer alan belgeler uyarınca inceleme yapıldığı, davalı kooperatife ait kayıtların incelenmediği, davacı tarafça 272.000,00 TL ödendiği tespitinin yukarıda yer verilen "Maliyet ve Yapım Taahhütnamesidir" başlıklı belgeye istinaden yapıldığı anlaşılmıştır. Raporun devamında davalı tarafça dükkanların zamanında teslime hazır olduğuna dair bir belge sunulmadığından zamanında teslim edilmediğinin anlaşıldığı, davacının gerçek kira bedelini talep edebileceği, gerçek kira bedeli ise Vergi Usul Kanununa göre belirlenmiş vergi değerinin %5'i olup bu durumda yıllık kira bedelinin 272.000,00 X 0,05 = 13.600,00 TL, aylık kira bedelinin ise 13.600,00 TL / 12 = 1.133,33 TL olarak hesaplandığı, takip dosyasında 10 aylık kira talep edildiği için 1.133,33 TL X 10 = 11.333,30 TL hesap edildiği anlaşılmıştır.
 Davalı vekili rapora karşı itiraz dilekçesinde; bilirkişi tarafından kooperatif kayıtlarında inceleme yapılması gerekirken defter ve kayıtların incelenmediğini, davacıya tahsis edilen 3 adet taşınmazın 31/05/2013 tarihinde tapuda davacı adına tescil edildiğini, 1 adet taşınmazın ise davacı tarafından bakiye 42.000,00 TL bedel ödenmediği için tescil edilmediğini, davacıya tahsisli dükkanlara bitişik olan dükkanların yıllardır konfeksiyon atölyesi, terzi, market olarak işletildiğini ve kiraya verildiğini, taşınmazların kullanılmasında engel hal olmadığını, elektrik, su doğalgazın bağlı olduğunu, bodrum katındaki bağımsız bölümlere ilişkin ruhsat veren ve projeyi onaylayan Taşoluk Belediyesi ile sonradan ihdas olan Arnavutköy Belediyesi arasındaki uygulama farkından kaynaklanan sorunlar oluştuğunu ifade etmiştir. Gayrimenkul değerleme uzmanı bilirkişi ... tarafından düzenlenen 19/02/2019 tarihli raporda ise dava konusu taşınmazlara ilişkin Ocak 2015-Temmuz 2015 arası 7 aylık toplam kira bedelinin 11.200,00 TL olabileceği belirtilmiştir. Mahkemece bilirkişiler harita mühendisi ...r ve inşaat mühendisi ...'tan alınan 14/04/2021 tarihli raporda;
@@ -102,6 +110,8 @@ Mh. ... ada, ... parsel ... katında bulunan ... bağımsız bölüm numaralı d
 
 ## İstanbul BAM 45. HD 2023/20 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848854100)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''... İstanbul Bölge Adliye Mahkemesinin 26/02/2021 tarihli 2021/286 Esas-2021/353 Karar sayılı ilamı ve 19/12/2018 günü Resmi Gazetede yayımlanarak yürürlüğe giren 7155 Sayılı Kanunun 20. madddesi ile 6102 Sayılı TTK'nın 5. maddesine eklenen 5/A maddesi gereğince, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabuluculuğa başvurulmuş olması dava şartı haline getirilmiş ve 7155 Sayılı Kanun'un 23.
 
 …
@@ -118,6 +128,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın isti
 
 ## Kayseri BAM 6. HD 2022/2792 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845287900)
+
 Dava, kooperatif hukukuna dayalı olarak taşınmazın tahsis edildiğinin tespiti ve varsa el atmanın önlenmesi istemlerine ilişkindir.
 
 …
@@ -131,6 +143,8 @@ alındığında davacının istinaf baş vurusunun HMK 353/1-b-1 uyarınca esast
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 12/10/2022 tarih ve 2021/133 E - 2022/721 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2022/2287 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849831400)
 
 Davalı tarafça, istinaf dilekçesine karşı cevap dilekçesi verilmemiştir.
 
@@ -170,6 +184,8 @@ Karar sayılı kararının gerekçesinde belirtilen dairenin dava konusu daire o
 3-6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince ANTALYA 3. ASLİYE TİCARET MAHKEMESİnin 08/09/2020 tarih ve ... Esas ... Karar sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2022/1473 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815024500)
 
 Davalı ... Yapı Kooperatifi davaya cevap vermemiştir.
 

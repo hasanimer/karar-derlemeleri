@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2023/1322 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985203800)
+
 …
 
 : Dava; genel nakdi ve gayri nakdi kredi sözleşmesi, bankacılık hizmet sözleşmesi ve ... üyelik sözleşmesine istinaden başlatılan ilamsız icra takibine vaki itirazının iptali davasıdır. İlk derece mahkemesince yukarıdaki gerekçelerle davanın kısmen kabulüne karar verilmiş, davalılar vekilince yukarıdaki nedenler ile istinaf kanun yoluna başvurulmuştur.İstinafa gelen uyuşmazlık temelde; 2 ayrı takip için bir itirazın iptali davası açılıp açılamayacağı, kefil davalı ...'un eş rızası bulunmadığı gerekçesiyle kefaletinin geçerli olup olmadığı, hesaplamanın doğru yapılıp yapılmadığı, faiz oranının sözleşmeye uygun olup olmadığı, çek depo bedelinin doğru belirlenip belirlenmediği, noktasındadır. Davalılar hakkında İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı dosyası ile kullandırılan krediler ile ödenerek nakde dönen çek bedelleri için her bir borçlunun sorumlu olduğu miktar ayrı ayrı gösterilerek toplam 83.907,93 TL nakdi alacağın tahsili için takip başlatılmış, İstanbul ... İcra Müdürlüğü'nün ...
@@ -35,6 +37,8 @@ Bir başka deyişle temerrüt tarihine kadar kullandırılan kredinin aslı ile 
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davalılar vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2023/911 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/959592100)
 
 Yerel mahkemece verilen karar ile;" davalıların icra takip tarihi itibari ile davacı bankaya olan borcun davalı ... Dağıtım..Ltd.Şti.veKemal ... yönünden 1.166.497,85.TL asıl alacak, 27.490,47.TL işlemiş faiz, 1.374,52.TL %5 BSMV, 641,91.TL noterlik ücreti, olmak üzere toplam 1.196.004,75.TL alacağının olduğunu, davalı ...
 
@@ -59,6 +63,8 @@ TBK.’nun 584. Maddesine göre “Eşlerden biri … ancak diğerinin yazılı 
 
 ## İstanbul BAM 14. HD 2023/462 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881551100)
+
 Dava, taraflar arasındaki 24.02.2011 tarihli bayilik sözleşmesinin 7. maddesi uyarınca cari hesap alacağının tahsili için başlatılan ilamsız takibe vaki itirazın İİK'nın 67. maddesi uyarınca iptali ve inkar tazminatı taleplerine ilişkindir. İlk derece mahkemesince yapılan yargılama sonucunda davanın kabulüne karar verilmiş; bu karara karşı, davalı vekilince, yasal süresi içinde istinaf başvurusunda bulunulmuştur.İstinaf incelemesi, HMK'nın 355 maddesi uyarınca, istinaf başvuru nedenleriyle ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır. Davacı yanca, davalılar ile ... A.Ş arasında imzalanan 24.02.2011 tarihli bayilik sözleşmesinin 7. maddesi uyarınca davalı şirket ile sözleşmeyi müteselsil kefil olarak imzalayan davalı ...' ın, sözleşme tarihi itibariyle ... 23.766,00 TL borçlu olduğunun ve beş taksitte ödenmesinin taaahhüt edildiğini , ...
 A.Ş ile imzalanan varlık devri sözleşmesi uyarınca 24.02.2011 tarihli sözleşmeden doğan hak ve ödevlerin 01.01.2012 tarihi itibariyle müvekkiline aktarıldığını, davalıların bayilik sözleşmesinin 7. maddesinde hüküm altına alınan ve kabullerindeki borç tutarının takip konusu yapılan 23.583,78 TL sini ödemediklerini ileri sürerek, alacağın tahsili için başlatılan takibe yöneltilen itirazın iptali için eldeki itirazın iptali davasının açıldığı anlaşılmaktadır.HMK'nın 17. maddesinde tacirler veya kamu tüzel kişilerinin aralarında doğmuş veya doğabilecek uyuşmazlıklar hakkında sözleşme ile mahkemeleri yetkili kılabilecekleri, aksi kararlaştırılmadıkça davanın sadece sözleşme ile belirtilen mahkemede açılacağı, aynı Kanun’un 448. maddesi gereğince kanun hükümlerinin tamamlanmış işlemleri etkilememek kaydıyla derhal uygulanacağı belirtilmektedir.
 HUMK döneminde yapılmış olan yetkiye dair sözleşmeler HMK döneminde de geçerliliğini korur.Tarafların imzasını inkar etmedikleri anlaşılan ve HUMK'un yürürlükte olduğu dönemde imzalanan 24.02.211 tarihli sözleşmenin 20. maddesinde İstanbul Mahkeme ve icra dairelerinin yetkili olacağına yönelik yetki şartı düzenlenmiş olmakla, davalı vekilinin icra dairesi ve mahkemenin yetkisine yönelik itirazı yerinde değildir.
@@ -71,6 +77,8 @@ Buna göre, bilirkişi raporları takdiri delil niteliğinde olup, mahkemece sun
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarınca, davalılar vekilinin istinaf başvurusunun esastan reddine …
 
 ## Sakarya BAM 7. HD 2023/440 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877293000)
 
 Davalı vekili cevap dilekçesinde özetle; davacının icra takiplerinde zorunlu takip arkadaşlığı kuralı gereğince sadece taşınmaz maliki sıfatı ile muhatap bulunduğunu, öncelikle davacı borçlunun tarafı olmadığı icra takibi ile ilgili iddialarının mesmu olmadığını, huzurdaki davada ileri sürülmesinin mümkün olmadığını, haksız ve hukuka aykırı iddialarının bulunduğunu, davanın süreci sebepsiz sürüncemede bırakmak adına tamamen kötü niyetli açıldığını, alacak rehinle teminat altına alınmış olsa bile borçlu aleyhine kambiyo senedine mahsus haciz yolu ile takip yapılabileceğinin İİK'nın 167. maddesinin istisna, açık ve amir hükmü gereğince tartışmasız olduğunu, TTK'nın 776. maddesinde yazılı tüm unsurları taşıyan mezkur bononun kredi borçlarının ödenmesi amacı ile verildiğini, teminat senedi niteliği olmadığını, takip dayanağı bononun teminat senedi olarak verilmiş olduğu iddiasının soyut ve asılsız olduğu gibi yerleşik Yargıtay kararları gereğince de yazılı ispata mecbur olduğunu, bononun teminat seneni olduğuna dair asılsız iddialarının yanı sıra bononun üzerinde oynama yapıldığı iddiasının da dayanıksız ve asılsız olduğunu, ipotek konusu taşınmazın mesken niteliğinde olmadığını
 TMK'nın 194. maddesi gereğince aile konutu kavramına dahil edilemeyeceğinden eş rızasının aranmasına gerek olmadığını, takdir dilen teminat miktarının İİK'nın 72/3 maddesine aykırı olduğunu, icra takibinden sonra %115 oranında teminat alınması gerektiğini, davacı ve beraberindeki diğer kişilerce açılan ihalenin feshi davasının reddedildiğini, haksız ve kötü niyetle açılan davada tarafın adli teşkilatı kötü niyetle meşgul etmesi nedeni ile cezalandırılması gerektiğini, davacının ipotek maliki sıfatı ile ipotekli taşınmazla sınırlı olarak borçlu olduğunun tartışması olması nedeni ile de haksız ve hukuka aykırı davanın reddine karar verilmesi gerektiğini, tüm bu nedenlerle; haksız ve hukuka aykırı davanın esastan reddine, tedbire ilişkin tensiben verilen kararın kaldırılmasına yahut teminat miktarının değiştirilmesine, davacının HMK'nın 329 maddesi kapsamında disiplin ve tazminata hükmedilmesine, davacılar aleyhine harca esas değer üzerinden en az %20 oranında tazminata hükmedilmesine karar verilmesini talep etmiştir.
@@ -91,6 +99,8 @@ esastan reddine karar verilmesi gerekmiştir.
 
 ## Erzurum BAM 3. HD 2022/2248 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/844294500)
+
 Dava, cari kredi sözleşmesi nedeniyle alacağın tahsili için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -109,6 +119,8 @@ Diğer taraftan ipotek resmi senedinin incelenmesinde; davalı ...'un resmi sene
 
 ## İstanbul BAM 16. HD 2022/1761 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817963700)
+
 Mat A.Ş. arasındaki faktoring sözleşmesi olduğu hususunda bir uyuşmazlık bulunmadığını, mahkemece eksik inceleme tamamlanarak karar verilmesi gerekirken davanın reddine karar verilmesinin yerinde olmadığını. -Esasa ilişkin istinaf sebeplerinde; dava konusu icra takibinin dayanağı takip talebinde “ faktoring sözleşmesi “ olarak belirtilerek, takip talebi ekinde takibe dayanak olan davacı ile ... mat A.Ş. arasında aktedilen faktoring sözleşmesi alacak miktarı olan 13.575.754,31 TL'yı gösterir hesap dökümü ile birlikte eklendiğini, takip talebine kefalet sözleşmelerini içeren başkaca faktoring sözleşmeleri de eklendi denilerek alacağın kaynağı olan sözleşmenin takip dayağı olmadığının iddiasının usul ve yasaya aykırı olduğunu, davacı tarafın açıkça icra dosyasında ... (... Mat A.Ş. ) ile davacı arasındaki Faktoring Sözleşmesi onaylı örneğini takip açılırken icra dosyasına eklediklerini , bir şekilde icra dosyası içerisinde dayanak sözleşme yoksa aslının kendilerinde olması nedeniyle başkaca onaylı örneğini de icra dosyasına sunabileceklerini belirttiğini, mahkemece kararında “Davacının ...
 Mat A.Ş. arasında akdedilen Faktoring Sözleşmesine dayanmış olabileceği düşünülse de Davacı ile ... arasında imzalanan faktoring sözleşmelerine kefil olan ... aleyhine de takip yapılmış olması ve takip talebi ekindeki faktoring sözleşmeleri nazara alındığında davacı tarafın mütebariz olarak takip sebebi itibariyle davacı ile ... arasında aktedilen faktoring sözleşmesine dayanmak suretiyle takip yapmış olduğu görülmektedir. “ demek suretiyle davanın reddine karar verdiğini, bu kararın hatalı olduğunu, sözleşme aslının sunulmasını isteyerek kasaya alması gerektiğini. - Alacaklının dava konusu icra takibinde takip dayanağını “ FAKTORİNG SÖZLEŞMESİ “ olarak hiçbir sınırlama koymadan belirttiğini, takip konusu alacağın kaynağı ve miktarına ilişkin üzerinde ... A.Ş. ve ... A.Ş. yazılı hesap dökümünün de takibe ekli belgeler arasında yer alıp açıkça belirtilmiş olduğu üzere takibe konu edilen 13.575.754,31 TL alacağın , davacının dava dışı ...
 
@@ -117,6 +129,8 @@ Mat A.Ş. arasında akdedilen Faktoring Sözleşmesine dayanmış olabileceği d
 H Ü K Ü M: Yukarıda açıklanan nedenlerle:1-Davacı vekilinin istinaf isteminin kabulü ile, 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince, İSTANBUL 1. ASLİYE TİCARET MAHKEMESİ'nin 09/07/2020 tarihli 2019/443 E. - 2020/260 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 2. HD 2022/1637 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811597100)
 
 Dava, yolsuz tescil (ehliyetsizlik) hukuksal nedenine dayalı tapu iptali ve tescil ile bu mümkün olmaz ise tazminat istemine ilişkindir.
 
@@ -134,6 +148,8 @@ E. 2018/2531 K. 2018/11280 T. 19.06.2018) Mahkemece, 24/12/2020 tarihli 2020/686
 
 ## İstanbul BAM 43. HD 2022/1295 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846505300)
+
 Türk Borçlar Kanunu'nun eş rızasının kişisel güvence verilmesine ilişkin başka adlar altında yapılan diğer sözleşmelerde de aranacağına ilişkin 603'üncü maddesi ile bu maddenin gerekçesinde de bir açıklığa yer verilmemiştir. Fakat bu düzenlemenin amacının aile birliğinin korunması olduğu anlaşılmaktadır. 2709 sayılı Türkiye Cumhuriyeti Anayasası'nın 41'inci maddesinde, ailenin, Türk toplumunun temeli olduğu ve eşler arasında eşitliğe dayandığı belirtildikten sonra ailenin huzur ve refahı ile özellikle ananın ve çocukların korunması ve aile plânlamasının öğretimi ile uygulanmasını sağlamak için gerekli tedbirleri almak ve teşkilatı kurmak konusunda Devlete görev verilmiştir. 6098 sayılı Türk Borçlar Kanunu'nun yürürlüğünden önce insanların aile bütçesini değerlendirmeden ve hatta aile fertlerine haber vermeden, çok defa asıl borçlunun borcu ödeyeceği yönündeki samimi niyetlerle kefil oldukları, kefalet sözleşmesinden doğan sorumluluk nedeniyle ailelerinin temel yaşama ihtiyaçlarını dahi karşılayamayacak duruma geldikleri ve bunun sonucu olarak ailelerin dağıldığı, hatta intiharla sonuçlanan vakalara rastlandığı sosyolojik bir gerçeklik olarak kendisini göstermiştir.
 Kefalet sözleşmesinde eş rızasının aranmasının temel hareket noktalarından birinin bu olduğu kabul edilmelidir (İBK, 2017/4 E-2018/5 K. 20/04/2018 tarihli). Hal böyle olunca, eşin rızası, sözleşmenin kurulmasından önce yada en geç kurulması anında verilmiş olması geçerlilik şartıdır. Şekle ilişkin hüküm emredici kural olarak düzenlenmiş olup, kamu düzenine ilişkindir. Dolayısıyla, davacı bankanın istinafına dayanak 22.08.2012 tarihli 1.250.000,00 TL tutarına koni kefaletle ilgili rıza, geçersiz bir sözleşmeyi geçerli bir hale getirmez. Eşin rızasının aranmasının temelinde yatan amaç eşin ve ailenin korunmasıdır.
 
@@ -148,6 +164,8 @@ Sıradaki ... kredinin ana parası olan 100.000,00TL’sinin tasfiye edildiği t
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2022/1260 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782011400)
 
 Davalılar vekili cevap dilekçesinde özetle; dava dilekçesi ve sunulan belgelerde yer alan ve aleyhlerine olan hususları kabul etmediklerini, davacı bankaya talepte belirtilen miktarda borçları olmadığını, banka kredilerine ilişkin takiplerde temerrüt faizinin uygulanabilmesi için kredi asıl borçlularına usulüne uygun şekilde tebliğ edilmesi gerektiğini, oysa kat ihtarnamesinin ne asıl borçluya ne de kefillere usulüne uygun tebliğ edilmediğini, şirket adına çıkartılan tebligatın daimi çalışan ...'a tebliğ edildiği şeklinde kayıtla tebliğin yapıldığı, genel kredi sözleşmesinde kefalet imzası bulunan ...'nın kefaletine ilişkin eş rızası bulunmadığını, davacı tarafça sunulan kredi sözleşmesi dikkate alındığında talep edilen faiz oranının hukuka aykırı olduğunu, haksız ve kötü niyetli olarak başlatılan işbu davanın tüm davalılar yönünden reddine karar verilmesini, mahkeme aksi kanaatte ise takipte talep edilen işlemiş faiz yönünden reddine karar verilmesini ve davacının %20'den az olmamak üzere kötü niyet tazminatına mahkum edilmesini, davanın ... yönünden usulüne uygun kefalet sözleşmesinin bulunmadığının tespiti ile davanın reddine karar verilmesini ve %20'den az olmamak üzere kötü
 niyet tazminatına mahkum edilmesini talep etmiştir.

@@ -71,6 +71,8 @@ Bu durumda, davacının avukatlık staj listesine yazılması talebinin uygun g�
 
 ## Danıştay 8. D. 2022/5120 E., 2025/3829 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169062900)
+
 1 Haziran 2022 tarih 31863 sayılı Resmi Gazete’de yayımlanan 7409 sayılı Kanun’un 1. maddesi ile 1136 sayılı Avukatlık Kanunu’nun 16. maddesine “Avukatlık stajına fiilen engel olmamak şartıyla herhangi bir işte sigortalı olarak çalışılması avukatlık stajının yapılmasına engel değildir. Adli ve idari yargı hâkim ve savcı adayları ile hâkim ve savcılar hariç olmak üzere, kamu kurum ve kuruluşlarının kadro veya pozisyonlarında görev yapanlar da görevleri sırasında avukatlık stajı yapabilir. İlgili birimlerce stajın yapılması konusunda gereken kolaylık sağlanır.
 Bu fıkraya ilişkin usul ve esaslar Adalet Bakanlığınca çıkarılan yönetmelikte düzenlenir.“ hususunun eklendiği, Yasal düzenlemenin uygulanması amacıyla Adalet Bakanlığınca hazırlanan ve 22.06.2022 tarih ve 31874 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren Kamu Kurum ve Kuruluşlarında Görev Yapanlar ile Sigortalı Olarak Çalışanların Avukatlık Stajı Hakkındaki Yönetmelik hükümlerinin 1136 sayılı Avukatlık Kanunu hükümleri ile çeliştiği; öyle ki, dava konusu Yönetmeliğin 5. maddesi gereğince, kamu kurum ve kuruluşların kadro ve pozisyonlarında görev yapanlara avukatlık stajını yapabilmeleri için ilgili birimlerce gerekli kolaylığın sağlanması ve bu stajyerlerin yarı zamanlı, dönüşümlü, vardiyalı, nöbet usulü, uzaktan veya esnek çalışma gibi imkanlardan yararlanmalarının sağlanması gerektiği hususunun düzenlendiği; ancak, 1136 sayılı Avukatlık Kanunu’nun 16. maddesinde, “avukatlık stajına fiilen engel olmama” şartı, yine aynı Kanun’un 23.
 Maddesinde “stajın kesintisiz yapılacağı” hususunun belirtildiği, “stajın mevcut çalışma koşulları gözetilerek ifa edileceği” hususunu düzenleyen dava konusu yönetmeliğin 5. maddesinin uygulamada Avukatlık Kanunu’nun 16 ve 23. maddelerine açıkça aykırı olduğu, işbu davaya konu Yönetmeliğin dayanağı olan yasa değişikliğinin de Anayasa’nın 5 ve 10. maddeleri gereğince “hukuk devleti”, “hukukun üstünlüğü” ve “eşitlik” ilkelerine aykırı olması nedeniyle iptali için Anayasa’nın 152. maddesi uyarınca Anayasa Mahkemesi’ne başvurulması istenmiştir.
@@ -83,6 +85,8 @@ açısından stajyer avukatın yükümlülüklerini yerine getirmesinin amaçlan
 Dava konusu Yönetmeliğin İPTALİNE …
 
 ## Danıştay 8. D. 2022/6602 E., 2025/3809 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1166672900)
 
 DAVALI İDARELERİN SAVUNMASI :
 
@@ -97,6 +101,8 @@ Hazine ve Maliye Bakanlığı'nın Savunmasının Özeti: 1136 sayılı Avukatl�
 Hazine ve Maliye Bakanlığı tarafından tesis edilen ... tarih ve ... sayılı işlemin İPTALİNE …
 
 ## Danıştay 8. D. 2022/4637 E., 2025/3808 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169062700)
 
 1136 sayılı Kanun'un 16. maddesine 7409 sayılı Kanun'un 1. maddesi ile eklenen hükümde, "Avukatlık stajına fiilen engel olmamak şartıyla..." ifadesinin geçtiği, dava konusu yönetmeliğin 5/1. maddesinde, "Adli ve idari yargı hâkim ve savcı adayları ile hâkim ve savcılar hariç olmak üzere, kamu kurum ve kuruluşlarının kadro veya pozisyonlarında görev yapanlar ile sigortalı olarak çalışanlar, Kanunda yazılı staja kabul şartlarını haiz olmak şartıyla staj yapabilirler." hükmüne yer verilerek 7409 sayılı Kanun'un 1. maddesinde ifade edilen "avukatlık stajına fiilen engel olmamak" şartının görmezden gelindiği, tabiri caizse bu hükmün yönetmelik ile ortadan kaldırıldığı ve Avukatlık Kanunu'nun stajın kesintisiz yapılmasını düzenleyen 23. maddesindeki hükme aykırı olduğu ileri sürülmüştür.
 
@@ -118,6 +124,8 @@ Dava konusu ... tarih ve ... sayılı Türkiye Barolar Birliği Sosyal Yardım v
 
 ## Danıştay 3. D. 2025/1277 E., 2025/2934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193690600)
+
 Davacı tarafından, serbest muhasebeci ve mali müşavirlik faaliyet kodu,1136 sayılı Avukatlık Kanunu'ndaki mevzuat hükümleri uyarınca avukatlık stajına başlaması nedeniyle 08/07/2021 tarihinde kapattırılmış ve stajın sona ermesinin ardından 06/10/2022 tarihinde, serbest avukatlık sıfatıyla mükellefiyet açılışı yapılmak üzere interaktif vergi dairesi üzerinden elektronik ortamda işe başlama bildiriminde bulunulmak istenildiğinde, 213 sayılı Kanun'un 153/A maddesi kapsamında olması nedeniyle başvurusunun elektronik ortamda gerçekleştirilmesinin mümkün olmadığı, vergi dairesine başvuruda bulunulması gerektiği uyarısı alındığı için ...tarihinde ... sayılı dilekçeyle davalı idareye serbest avukatlık sıfatıyla mükellefiyet tesisi için işe başlama bildiriminde bulunulmuş, davalı idarece, 213 sayılı Vergi Usul Kanunu’nun 153/A maddesinin birinci/ikinci fıkrası kapsamında olduğunun tespit edildiğinden, mükellefiyet tesis edilebilmesi için, münhasıran sahte belge düzenlediği tespit edilerek mükellefiyet kaydı terkin edilmiş olan kendine ve kendinin fiillerinin işlenmesinde bilfiil bulundukları tespit edilen kişilerle ilgili bulunduğu şirketlere ait tüm vergi borçlarının ödenmesi,
 292.473.848,05-TL tutarında teminat verilmesi, şartlar yerine getirilmediği takdirde mükellefiyet kaydının tesis edilmeyeceği, koşulların yerine getirilmesi halinde ise bu tarih itibariyle mükellefiyet tesis edileceği, yazının tebliğ tarihinden itibaren otuz günlük süre içerisinde şartlar yerine getirilmez ise işe başlama bildirimine ilişkin evrakların saklıya alınacağına yönelik ... tarih ve ... sayılı işlem tesis edilmiştir.
 
@@ -127,9 +135,13 @@ Temyize konu Vergi Dava Dairesi kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2020/6275 E., 2024/4392 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127749800)
+
 DÜŞÜNCESİ : Dava, ... adliyesinde bulunan kısıtlı alanlara giriş imkanı veren avukat ve stajyer avukat kimlik kartlarında tanımlanan yetkinin iptaline ilişkin işlem ile bu işlemin dayanağı olan 06/08/2015 tarih ve 29437 sayılı Resmi Gazete'de yayımlanan Bölge Adliye ve Adli Yargı İlk Derece Mahkemeleri ile Cumhuriyet Başsavcılıkları İdari ve Yazı İşleri Hizmetlerinin Yürütülmesine Dair Yönetmelik'in 7. maddesinin 1. fıkrası "f" bendinin iptali istemiyle açılmıştır.
 
 ## Danıştay 8. D. 2022/3392 E., 2024/2217 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072315500)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -146,6 +158,8 @@ Aynı Kanunun "Avukatlık ruhsatnamesi ve yemin" başlıklı 9. maddesinin birin
 
 ## Danıştay 10. D. 2020/2572 E., 2024/1954 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082541200)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; davanın reddine karar verilmiştir.
 
 …
@@ -160,6 +174,8 @@ Davacıların temyiz başvurusunun süre aşımı nedeniyle reddine ilişkin ...
 
 ## Danıştay 8. D. 2024/992 E., 2024/1086 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112888100)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -172,9 +188,13 @@ Uyuşmazlıkta;...'in Bilecik Barosu staj listesine yazılma talebinin reddine i
 
 ## Danıştay 8. D. 2023/3946 E., 2023/5738 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047068500)
+
 09/05/2023 tarih ve 32185 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Türkiye Barolar Birliği Avukatlık Staj Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin 2. maddesi ile aynı Yönetmeliğin 4. maddesinin ikinci fıkrasına eklenen (ğ) bendinin iptali istenilmektedir.
 
 ## Danıştay 8. D. 2021/5624 E., 2023/5600 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034921700)
 
 'ın avukatlık mesleğine ait unvan ve yetkilerin kullanılması, mesleki statünün elde edilmesi gibi hususların baro levhasına yazılma ile başladığı, dava konusu şahsın ise baro levhasına yazılmak suretiyle henüz avukatlık mesleğine kabulünün yapılmadığı, dolayısıyla staj evresinin ilk basamağı olan staj listesine yazılma aşamasında doğan uyuşmazlığın avukatlık mesleğinin sonlandırılması olarak değerlendirilemeyeceği, bu nedenle temyize konu Bölge İdare Mahkemesi kararının kesin olduğu ve bu karara karşı temyiz yoluna başvurulamayacağı yönündeki ayrışık oylarına karşın; müdahilin baro staj listesine yazılması yönündeki itirazının kabulüne dair ilk kararda ısrar edilmesine ilişkin …
 
@@ -188,12 +208,16 @@ sayılı Türkiye Barolar Birliği Yönetim Kurulu kararı ile ilgilinin staj li
 
 ## Danıştay 8. D. 2023/1813 E., 2023/1962 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/996391500)
+
 Dosyanın incelenmesinden; Türkiye Barolar Birliği Avukatlık Staj Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik taslağının Resmi Gazete'de yayımlanması talebinin, 1136 sayılı Avukatlık Kanununun 16. maddesine 11.06.2022 tarih ve 31863 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren 7409 sayılı Kanunun 1. maddesi ile eklenen "Avukatlık stajına fiilen engel olmamak şartıyla herhangi bir işte sigortalı olarak çalışılması avukatlık stajının yapılmasına engel değildir. Adli ve idari yargı hakim ve savcı adayları ile hakim ve savcılar hariç olmak üzere, kamu kurum ve kuruluşlarının kadro veya pozisyonlarında görev yapanlar da görevleri sırasında avukatlık stajı yapabilir. İlgili birimlerce stajın yapılması konusunda gereken kolaylık sağlanır.
 Bu fıkraya ilişkin usul ve esaslar Adalet Bakanlığınca çıkarılan yönetmelikte düzenlenir." hükmü gereği kamu kurum ve kuruluşlarının kadro veya pozisyonlarında görev yapanlar ile herhangi bir işte sigortalı olarak çalışanlarla ilgili yönetmelik çıkarma yetkisinin münhasıran Adalet Bakanlığında olduğu, 1136 sayılı Kanunun 182. maddesi uyarınca avukatlık stajı hakkında yönetmelik ihdasında Türkiye Barolar Birliği yetkili olsa da aynı Kanunun 16/2. maddesinin özel hüküm niteliğinde olduğu, dolayısıyla Türkiye Barolar Birliği tarafından ilgili kişilerin stajına ilişkin hüküm ihdas edilemeyeceği, bu nedenle söz konusu Yönetmelik taslağının yeniden değerlendirilmek üzere 10 sayılı Resmi Gazete Hakkında Cumhurbaşkanlığı Kararnamesinin 6. maddesinin birinci fıkrasının ikinci cümlesi ile aynı maddenin ikinci fıkrası gereğince iade edilmesi üzerine bakılmakta olan davanın ilk derece olarak Danıştay'da açıldığı anlaşılmaktadır.
 
 Buna göre, Türkiye Barolar Birliği Avukatlık Staj Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin henüz taslak aşamasında olduğu ve Resmi Gazete'de yayımlanarak yürürlüğe girmediği, uyuşmazlığın da Cumhurbaşkanlığı İdari İşler Başkanlığı tarafından 10 sayılı Cumhurbaşkanlığı Kararnamesinin 6. maddesi uyarınca yapılan inceleme sonucu Resmi Gazete'de yayımlanma aşamasında ortaya çıktığı, dolayısıyla dava konusu işlemin 2575 sayılı Danıştay Kanununun 24/1-c bendinde yer verilen "Bakanlıklar ile kamu kuruluşları veya kamu kurumu niteliğindeki meslek kuruluşlarınca çıkarılan ve ülke çapında uygulanacak düzenleyici işlemler" kapsamında bulunmadığı, bu nedenle uyuşmazlığın ilk derece sıfatıyla Danıştayca incelenebilecek davalar arasında bulunmadığı sonucuna ulaşılmaktadır.
 
 ## Danıştay 8. D. 2021/6211 E., 2023/779 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/907448200)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararında; Gaziantep Barosu levhasına yazılmak için başvuran ... hakkında FETÖ/PDY Silahlı Terör Örgütüne üye olma suçundan ...
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2020/6605 E., 2021/1913 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788965300)
+
 İlk Derece Mahkemesi kararının özeti: .... İdare Mahkemesince verilen ...tarih ve E:..., K:...sayılı kararla; dava dosyasında yer alan bilgi ve belgelerden, Atölye Şefi ..., Başrealizatör ... ve Dekoratör ... tarafından tutulan 11/03/2015 tarihli tutanak ile, ...
 
 …
@@ -35,6 +37,8 @@ Davalı idarenin temyiz isteminin kısmen kabulü ile ...Bölge İdare Mahkemesi
 
 ## Danıştay 15. D. 2015/2219 E., 2018/3722 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/447676700)
+
 Davacı tarafından, anılan mahkeme kararının hukuka aykırı olduğu ileri sürülerek kararın bozulması istenilmektedir.
 
 …
@@ -45,6 +49,8 @@ Açıklanan nedenlerle, … İdare Mahkemesi'nin … tarih ve E: …; K: … say
 
 ## Danıştay 14. D. 2015/793 E., 2017/525 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/313233600)
+
 Kılavuz uyarınca toplam sistem maliyetinin, toplama, taşıma, aktarma, geri kazanım, bertaraf aşamalarına ilişkin ayrı ayrı belirlenmesi, toplam atık miktarları, atık üreticilerinin özellikleri (hanehalkı sayısı, binaların büyüklüğü, ticari kuruluşun türü, kamuda çalışan personel sayısı vs.) gibi birçok verinin toplanması ve 1 ton atığın yıllık maliyetinin belirlenmesi, Kılavuz ekinde yer alan Ek-5 saylı tabloda verilen örnek sabit atık miktarlarından da faydalanılmak suretiyle konut, hastane, okul, sanayi kuruluşları gibi değişik birçok kategori için ücret belirlenmesi gerektiği, sanayi kuruluşları için değişken tarifenin önerildiği, eğer değişken tarife kullanılamıyorsa yine hizmet alınan Katı Atık Yönetim süreci dikkate alınarak Ek-5 de verilen örnek sabit atık miktarları aracılığıyla sabit tarifenin belirlenmesi gerektiği, dolayısıyla Kılavuzda açıklandığı üzere evsel katı atık ücret tarifesi belirlenmesi işleminin ayrıntılı ve kapsamlı çalışma gerektirdiği açıktır.
 Katı atık toplama, taşıma ve bertaraf ücretinin mevzuata uygun olarak belirlenip belirlenmediği hususunda hukuka uygunluk denetiminin yapılabilmesi için katı atık toplama, taşıma ve bertaraf ücretinin belirlenmesine dayanak teşkil eden hesaplama çalışma raporunun ve hesaplamaların Kılavuza uygun olarak yapılıp yapılmadığının, uyuşmazlığın çözümünün özel ve teknik bilgi gerektirmesi halinde bilirkişi incelemesi de yaptırılması suretiyle mahkemece değerlendirilmesi gerekmektedir.
 
@@ -53,6 +59,8 @@ Katı atık toplama, taşıma ve bertaraf ücretinin mevzuata uygun olarak belir
 Açıklanan nedenlerle; .... İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 15. D. 2013/4526 E., 2016/3551 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/222255200)
 
 Davacı tarafça, anılan mahkeme kararının hukuka aykırı olduğu ileri sürülerek temyizen incelenip bozulması istenilmektedir.
 
@@ -66,15 +74,21 @@ Açıklanan nedenlerle, 2577 sayılı Kanun'un 49. maddesine uygun bulunan davac
 
 ## Danıştay Vergi Dava Daireleri Kurulu 2008/10 E., 2009/415 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18481900)
+
 Açıklanan nedenlerle; davanın çözümü için gereken özel ve teknik bilgiye sahip ve aralarında inşaat mühendisi bir kimsenin de bulunduğu bir bilirkişi kurulu oluşturulmasından sonra karar verilmek üzere ... Vergi Mahkemesinin ... günlü ve E: ..., K: ... sayılı kararının bozulmasına, yeniden verilecek kararda karşılanacağından yargılama giderleri hakkında hüküm kurulmasına gerek bulunmadığına, 30.9.2009 gününde görev yönünden oyçokluğu; esasta, 2577 sayılı İdari Yargılama Usulü Kanununun 22'nci maddesinin 2'nci fıkrası uyarınca oybirliği ile karar verildi.
 
 ## Danıştay Vergi Dava Daireleri Kurulu 2008/890 E., 2009/178 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18418100)
 
 2577 sayılı İdari Yargılama Usulü Kanununun 20'nci ve 31'inci maddesinin 2'nci fıkrası gerekleri yerine getirilmeksizin; 31'inci maddenin 1'inci fıkrasında gönderme yapılan Hukuk Usulü Muhakemeleri Kanununun 275'inci maddesinin, çözümü özel ve teknik bilgi gerektiren durumlar için öngördüğü bilirkişinin görüşüne başvurma ile ilgili kuralına dayanarak hukuksal çözüm gerektiren noktada bilirkişi incelemesi yaptırılarak ve aynı Yasanın 286'ncı maddesinde, takdiri delillerden olması nedeniyle bilirkişi raporunun hakimi bağlamayacağı yönündeki kural ihmal edilerek verilen ısrar kararının bozulması gerekmiştir.
 
 Açıklanan nedenlerle, ... Vergi Mahkemesinin, ... günlü ve E:..., K:... sayılı ısrar kararının, dava hakkında yargılama usulünün gerektirdiği saptama, değerlendirme ve incelemeler yapıldıktan sonra karar verilmek üzere bozulmasına …
 
 ## Danıştay 7. D. 1999/868 E., 1999/3418 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17348600)
 
 2577 sayılı İdari Yargılama Usulü Kanununun 31'inci maddesiyle atıfta bulunulan Hukuk Usulü Mahakemeleri Kanununun 276'ncı maddesinde, bilirkişi incelemesine, dava ile ilgili olup, çözümü hakim tarafından bilinmeyen özel ve teknik bilginin gerekli olduğu hallerde başvurulacağı; 286'ncı maddesinde de, hakimin delilleri serbestçe takdir edeceği yolundaki genel ilkeye paralel olarak, bilirkişi raporunun hakimi bağlamayacağı hükmüne yer verilmiştir.
 
@@ -86,6 +100,8 @@ Açıklanan nedenlerle, temyiz isteminin kabulüne, mahkeme kararının bozulmas
 
 ## Danıştay 7. D. 1998/804 E., 1999/1935 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17380200)
+
 Yargılama Hukuku'nda, bilirkişi, davanın çözümünün gerektirdiği özel veya teknik bilgiyi yargıca sağlayan kişi olarak tanımlanmaktadır. Hukuk Usulü Muhakemeleri Kanununun, 2577 sayılı İdari Yargılama Usulü Kanununun 31'inci maddesinin 1'inci fıkrasında göndermede bulunulan, "Eklivukuf" başlıklı 275'inci maddesinde, mahkemenin, çözümü özel veya teknik bir bilgiyi gerektiren hallerde bilirkişinin oy ve görüşünün alınmasına karar vereceği yolundaki düzenlemesi, Kanun Koyucu'nun da bu tanımı benimsediğini göstermektedir. Buna göre; çözümü, yargıcın mesleği gereği bilmek durumunda olmadığı, özel veya teknik bir bilgiyi gerektiren davada bilirkişilik yapabilecek olanların, kendilerinden istenilen bu bilgi konusunda uzman olmaları, bilirkişilik müessesinin, yapılan bu tanımında ortaya konulan, niteliği gereğidir. Ayrıca; yargılama sonunda verilen kararın güvenirliliği bakımından seçilen bilirkişinin kendisinden istenilen özel veya teknik bilgi konusundaki uzmanlığının, davanın taraflarında herhangi bir kuşkuya yol açmayacak biçimde açık olması da zorunludur.
 Söz konusu açıklık ise, ancak, bilirkişinin kendisinden istenilen bu bilgiye mesleği gereği sahip bulunması ile sağlanabilir niteliktedir.
 
@@ -95,6 +111,8 @@ Bu kişiden, bilgisayar programcılığı veya mühendisliği ile ilgili teknik 
 Açıklanan nedenle, temyiz isteminin kabulüne; dava hakkında, konunun uzmanı bilgisayar mühendislerinden seçilecek bilirkişiye yeniden inceleme yaptırılmak suretiyle, karar verilmek üzere, mahkeme kararının bozulmasına; bozma kararı üzerine mahkemece yeniden verilecek kararla birlikte yargılama giderleri de hüküm altına alınacağından …
 
 ## Danıştay 9. D. 1997/3926 E., 1998/452 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17501600)
 
 2577 sayılı yasanın 31. maddesinin atıf yaptığı Hukuk Usulü Muhakemeleri Kanununun 275. maddesine göre, bilirkişi incelemesine, dava ile ilgili olup, çözümü hakim tarafından bilinemiyen özel ve teknik bilginin gerekli olduğu hallerde başvurulacağı belirtilmiştir. Öte yandan hakimin delilleri serbestçe takdir edeceği yolundaki genel ilkeye paralel olarak anılan yasanın 286. maddesinde de, bilirkişi raporunun hakimi bağlamıyacağı hükmü yer almıştır. Buna göre, hakimin, bilirkişi raporunda yazılı olan bilgi ve açıklamalardan bu raporun sonucunun doğru olmadığını takdir edebilecek ölçüde bilgi sahibi olduğu ve konuyu bu bilgilerle çözümleyebileceği kanısına varabiliyorsa, yeni bir bilirkişi incelemesi yoluna gitmeden de, bilirkişi raporundaki sonucun aksine bir karar verebileceği kabul edilmelidir. Başka bir deyimle, yargıç bilirkişi raporunda varılan sonucu yeterli ve uygun görmemekle beraber, raporda yazılı olan özel ve teknik açıklamaların, kendisinde bu dava için başlangıçta eksik olan özel ve teknik bilgiyi sağladığı, yani bu bilgilere raporu okuduktan sonra sahip olduğu kanaatine ulaşırsa, yeni bir bilirkişi incelemesi yaptırmadan raporun aksine de karar verebilir.
 
@@ -106,6 +124,8 @@ Açıklanan nedenlerle taraflar temyiz istemlerinin reddine, … Vergi Mahkemesi
 
 ## Danıştay Vergi Dava Daireleri Kurulu 1997/66 E., 1998/307 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17453800)
+
 2577 sayılı İdari Yargılama Usulü Kanununun 31 inci maddesiyle atıfta bulunduğu Hukuk Usulü Muhakemeleri Kanununun 275-286 ncı maddelerinde düzenlenen bilirkişi müessesesi ile hakime, davanın çözümü için gerekli olan özel ve teknik bilgilerin sağlanması amaçlanmıştır.
 
 …
@@ -113,6 +133,8 @@ Açıklanan nedenlerle taraflar temyiz istemlerinin reddine, … Vergi Mahkemesi
 Bu nedenlerle temyiz isteminin kabulü ile ... Vergi Mahkemesinin, ... günlü ve E:..., K:... sayılı ısrar kararının yukarıda belirtilen çelişki giderildikten sonra belirecek duruma göre bir karar verilmek üzere bozulmasına …
 
 ## Danıştay Vergi Dava Daireleri Kurulu 1994/379 E., 1996/137 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17579600)
 
 2577 sayılı İdari Yargılama Usulü Kanununun atıfta bulunduğu Hukuk Usulü Muhakemeleri Kanununun 275 inci maddesinde, çözümü özel veya teknik bilgiyi gerektiren hallerde mahkemenin, bilirkişinin oy ve görüşünün alınmasına karar vereceği, 281 inci maddesinde ise bilirkişinin çözümü ile görevlendirildiği hususların, inceleme konusu yapılan maddi olayların, gerekçe ve sonucunun bilirkişi raporunda gösterileceği kuralı yer almıştır. Bu nedenle, çözümü özel ve teknik bilgiyi gerektirdiği için bilirkişi incelemesi yaptırılan hallerde, düzenlenen bilirkişi raporlarının varılan sonuçlarla ilgili yeterli gerekçeyi taşıması gerekmektedir. Olayda vergi mahkemesince yaptırılan bilirkişi incelemesi sonucu düzenlenen bilirkişi raporunda ise tola ağırlığı konusunda yükümlü tarafından belirtilen ortalama değerler ile inceleme raporunda kimyasal madde kullanım oranları konusunda esas alınan ... Eğitim ve Araştırma Enstitüsü verilerinin aşılma nedeni gösterilmediği gibi, kabul edilen ortalama tola ağırlıkları ile kimyasal madde kullanım oranları konusunda herhangi bir bilimsel dayanağa da yer verilmemiştir.
 
@@ -159,12 +181,16 @@ Davacı vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun olan dir
 
 ## Yargıtay HGK 2025/696 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200915000)
+
 Buna göre, HMK'nın 211/1-a maddesi uyarınca yapılan incelemeye rağmen sahtelik konusunda hâkimde kesin bir kanaat oluşmamış ise HMK'nın 266 ve devamı maddelerine göre çözümü özel veya teknik bilgi gerektirdiğinden bilirkişi incelemesine karar verilir. HMK'nın 211/1-b maddesine göre bilirkişi incelemesinden önce mevcutsa o tarafa ait karşılaştırma yapmaya elverişli yazı ve imzalar ilgili yerlerden getirilir. Bilirkişi o mahkemede elde edilen yazı ve imzalarla inceleme yapar. Bu husus maddenin gerekçesinde "...Bilirkişi incelemesinde, bu yazı ve imzalarla mahkemece elde edilen yazı ve imzalar esas alınır. Bilirkişi inceleme için gerekli görürse kendi huzurunda tarafın yeniden yazı yazması veya imza atmasını mahkemeden talep edebilir..." şeklinde açıklanmıştır. Bu hükümden anlaşılacağı üzere takibe dayanak senedin sahteliğinin bilirkişi raporu ile ispatlanması gerekir. Bilirkişi incelemesinde kullanılacak belgeler mahkeme veya bilirkişi huzurunda alınan imza örnekleri ve karşılaştırma yapmaya elverişli belgelerdir.
 
 İmza incelemesinde öncelikle senedin düzenleme tarihinden öncesine ilişkin borçluya ait olduğu muhakkak olan karşılaştırma yapmaya elverişli imzalarını taşıyan belgeler, keşide tarihine en yakın tarihli olanından başlayarak bilirkişi tarafından karşılaştırmaya esas alınmalıdır. Yapılacak bilirkişi incelemesinin, konunun uzmanınca ve yeterli teknik donanıma sahip bir laboratuvar ortamında, optik aletler ve o incelemenin gerektirdiği diğer cihazlar kullanılarak, grafolojik ve grafometrik yöntemlerle yapılması, bu alet ve yöntemlerle gerek incelemeye konu ve gerekse karşılaştırmaya esas belgelerdeki imza veya yazının tersim, seyir, baskı derecesi, eğim ve doğrultu gibi yönlerden taşıdığı özelliklerin tam ve kuşkuya yer vermeyecek şekilde belirlenip karşılaştırılması; sonuçta, imza veya yazının atfedilen kişiye ait olup olmadığının, dayanakları gösterilmiş, tarafların, mahkemenin ve Yargıtayın denetimine elverişli bir raporla ortaya konulması, gerektiğinde karşılaştırılan imza veya yazının hangi nedenle farklı veya aynı kişinin eli ürünü olduklarının fotoğraf ya da diğer uygun görüntü teknikleriyle de desteklenmesi şarttır.
 Nitekim bu ilkeler Yargıtay Hukuk Genel Kurulunun 08.10.2019 tarihli ve 2017/12-2692 Esas, 2019/1003 Karar; 26.04.2023 tarihli ve 2022/12-332 Esas, 2023/358 Karar ile 31.05.2023 tarihli ve 2022/12-1037 Esas, 2023/531 Karar sayılı kararlarında da benimsenmiştir.
 
 ## Yargıtay CGK 2025/264 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167408000)
 
 CMK'nın 63. maddesinin birinci fıkrasında çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hâllerde bilirkişinin oy ve görüşünün alınmasına re'sen de karar verilebileceği belirtilmiş, 83. maddesine göre duruşma evresinde mahkeme veya naip ya da istinabe olunan hâkim tarafından keşif yapılabileceği hükme bağlanmıştır.
 
@@ -173,6 +199,8 @@ CMK'nın 63. maddesinin birinci fıkrasında çözümü uzmanlığı, özel veya
 İstanbul ... 6. Ağır Ceza Mahkemesinin 29.03.2019 tarihli ve 230-160 sayılı direnme kararına konu hükümlerinin, Yerel Mahkemenin re'sen delil toplama yetki ve görevinin bulunduğunun ve bu bağlamda dosya kapsamı itibarıyla toplanan delillerin işin esası hakkında karar verilmesine yeterli olmadığının gözetilmeyerek eksik araştırma ile sanıklar hakkında beraat hükümleri kurulması isabetsizliğinden BOZULMASINA …
 
 ## Yargıtay HGK 2024/412 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1077208100)
 
 Davacı vekili dava dilekçesinde; müvekkili adına kayıtlı 9181 ada 6 sayılı parselde ruhsatlı, imara ve kat mülkiyetine uygun vaziyette inşaat yapılması için müvekkili ile davalı yüklenici ...'in 27.05.1996 tarihli arsa payı karşılığı inşaat sözleşmesi düzenlediğini, aynı şekilde komşu 7 ve 8 sayılı parsel malikleri ... ve ... ile de davalı ... ve dava dışı ... arasında arsa payı karşılığı inşaat sözleşmesi düzenlendiğini, ancak yüklenicilerin her üç parseli de kapsar şekilde taşınmazlar üzerinde sözleşmeye ve belediye imar planına aykırı biçimde ruhsatsız ve kaçak olarak bina inşa ettiklerini, müvekkilinin inşaatın kaçak yapıldığını öğrenince belediyeye başvurduğunu, belediye tarafından inşaatın mühürlendiğini, para cezası ve yıkım kararı verildiğini, ancak yıkım kararının uygulanmadığını, bunun üzerine müvekkilinin yüklenici aleyhine Şişli 5.
 
@@ -186,6 +214,8 @@ Asıl davada davalılar ..., . birleşen İstanbul 18. Asliye Hukuk Mahkemesinin
 
 ## Yargıtay HGK 2024/184 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031692400)
+
 Çekin keşide tarihinde tahrifat yapıldığı, paraf imzasının da sahte olduğu yönündeki itirazlar çözümü özel ve teknik bilgiyi gerektirdiğinden 6100 saylı Kanun'un 266 ncı maddesi uyarınca bilirkişi incelemesi yapılması gerekir. Çek keşideci tarafından düzenlenmiş olduğundan çek üzerindeki çıkıntı ve değişikliklerin keşideci tarafından paraf edilmesi gerektiğinden somut olayın özelliği ve iddianın ileri sürülüşü gereğince 20.04.2009 tarihi itibariyle keşideci şirket yetkililerinin araştırılarak yöntemince imza incelemesi yapılmalıdır.
 
 …
@@ -193,6 +223,8 @@ Asıl davada davalılar ..., . birleşen İstanbul 18. Asliye Hukuk Mahkemesinin
 Borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında belirtilen ve yukarıda açıklanan genişletilmiş ilave gerekçe ve nedenlerden dolayı BOZULMASINA (III-B)
 
 ## Yargıtay HGK 2023/223 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895333400)
 
 Davacılar vekili; müvekkillerinin ... ili, Osmangazi ilçesi, ... mahallesi, 4518 ada, 10 parsel sayılı, şeftali bahçesi vasıflı taşınmazın paydaşları olduğunu, söz konusu taşınmaz üzerinde ... Gazi Vakıf şerhinin bulunduğunu, bu vakfın gayri sahih vakıflardan olması nedeniyle taviz bedeli ödenmeksizin sicilden terkini gerektiği hâlde müvekkillerinden 22.02.1978 tarihinde 1/3 payları karşılığı 20.000 (E)TL tahsil edildiğini, bu bedel ödenmesine rağmen vakıf şerhinin kaldırılmadığını ileri sürerek vakıf şerhinin taviz bedeli ödenmeksizin terkini ile müvekkillerinden tahsil edilen bedelin uyarlanarak davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -213,6 +245,8 @@ Diğer taraftan, ... ili, ... mahallesinde bulunan bir başka taşınmazda ... V
 Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanun’un 30 uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen "Geçici madde 3" hükmü uyarınca uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429 uncu maddesi gereğince BOZULMASINA …
 
 ## Yargıtay CGK 2023/210 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920637900)
 
 Ceza Muhakemesi Kanunu'na Göre İl Adlî Yargı Adalet Komisyonlarınca Bilirkişi Listelerinin Düzenlenmesi Hakkında Yönetmelik'in 3. maddesinde bilirkişi; "Çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hâllerde oy ve görüşünü sözlü ya da yazılı olarak vermesi için başvurulan gerçek veya tüzel kişi" şeklinde tanımlanmıştır. Bu tanımdan da hareketle denilebilir ki, sahip bulunduğu uzmanlık bilgisiyle mahkemeye bir ispat sorununda yardımcı olup raporu delil değil, delil değerlendirmesi aracı olan bilirkişiye başvurmanın amacı, çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hâllerde görüş alınmasıdır. Bununla birlikte ceza yargılamasında bilirkişi kendiliğinden bir rol üstlenemeyecektir. Bir sorunun ne zaman uzmanlığı ya da özel veya teknik bir bilgiyi gerektirip gerektirmediğine, bilirkişi görevlendirmekle yetkili olan Cumhuriyet savcısı veya hâkim karar verecektir.
 

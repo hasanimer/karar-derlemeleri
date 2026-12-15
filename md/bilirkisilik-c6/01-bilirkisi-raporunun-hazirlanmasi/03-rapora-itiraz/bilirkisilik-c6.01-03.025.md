@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2022/447 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744187800)
+
 Bilirkişiler tarafından davalıya ait ... numaralı tasarımın yenilik ve ayırt edicilik yönünden incelemesi yapılarak rapor oluşturulduğu, ek raporda yenilik vasfı açısından davalı tasarımından önce kamuya sunulan çeşitli çakmak tasarımlarının incelendiği, bu tasarımlar ile davalı tarafa ait çakmak tasarımı karşılaştırıldığında, gövdede silindir formunun kullanımı ve çakmağa ait teknik zonunluluklar dışında benzerlik barındıran ve tarih bilgisi içeren tasarım görsellerine rastlanmadığı tespit edildiğinden, raporda yenilik ve ayırt edicilik unsurları tartışılmadığına ve yenilik unsuru yönünden, davalı tasarımından önce kamuya sunulmuş başka tasarımlarla karşılaştırma yapılmadığına ilişkin istinaf sebebinin reddine karar verilmesi gerekmiştir. 2-HMK 281.maddesinde; "Taraflar, bilirkişi raporunun kendilerine tebliğinden itibaren iki hafta içinde, raporda eksik gördükleri hususların, bilirkişiye tamamlattırılmasını, belirsizlik gösteren hususlar hakkında ise bilirkişinin açıklama yapmasının sağlanmasını veya yeni bilirkişi atanmasını mahkemeden talep edebilirler.
 Mahkeme, bilirkişi raporundaki eksiklik yahut belirsizliğin tamamlanması veya açıklığa kavuşturulmasını sağlamak için, bilirkişiden, yeni sorular düzenlemek suretiyle ek rapor alabileceği gibi, tayin edeceği duruşmada, sözlü olarak açıklamalarda bulunmasını da kendiliğinden isteyebilir. Mahkeme gerçeğin ortaya çıkması için gerekli görürse, yeni görevlendireceği bilirkişi aracılığıyla, tekrar inceleme de yaptırabilir." düzenlemesi mevcuttur. Bilirkişi kök ve ek raporlarında davacı ve davalının tescilli tasarımlarının görsellerine yer verilerek karşılaştırmalı olarak benzeyen ve benzerlik arz etmeyen hususların açıklandığı, yenilik unsuru açısından internette birçok farklı çakmak görsellerinin eklendiği, eklenen görseller ile davalı görselleri arasında mukayese yapıldığı tespit edildiğinden, davalı vekilinin raporda bilirkişilerin, yenilik ve ayırt edicilik vasfı yönünden inceleme yapılmadığına ilişkin itirazı yerinde olmadığı tespit edilmiştir.
 
@@ -30,6 +32,8 @@ Mevcut rapor ve ek raporda, mahkemeye yeni heyetten rapor alınma takdir hakkı 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun İstanbul Anadolu 2. Fikrî ve Sınaî Haklar Hukuk Mahkemesi'nin 05/10/2017 tarih ve 2016/6 E. 2017/190 K. Sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2022/417 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/741328000)
 
 Dava, taraflar arasında ticari alım satıma konu makinenin teslim edilmediği iddiasından kaynaklanan, davacı tarafça davalıya ödenen bedelin iadesi istemine ilişkindir.
 
@@ -44,6 +48,8 @@ Kabule göre de, davalının zamanaşımı def'inin incelenmesine dair "Sözleş
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurularının KABULÜ ile; Bakırköy 5. Asliye Ticaret Mahkemesi'nin 20/09/2019 tarih ve 2018/271 Esas - 2019/1004 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## Sakarya BAM 5. HD 2022/352 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737078400)
 
 Davacı vekili dava dilekçesinde özetle; vekil edilen şirket ile davalı yan arasında 05/06/2018 tarihinde imzalanan sözleşme ile davalı yanın Dilovası Tesisleri içerisindeki muhtelif inşaatlarının tadilat- onarım işlerini üstlendiğini, 29 MART 2019 tarihli sözleşme ile "Polisan Holding 2'e ait Kocaeli İli, Dilovası İlçesi, Dilovası Org. San. Bölgesi 1 .Kısım Liman Cad.
 
@@ -105,6 +111,8 @@ Ankara 11. Asliye Ticaret Mahkemesi'nin 01.10.2019 gün ve 2014/834 E., 2019/725
 
 ## İstanbul BAM 53. HD 2022/308 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837268000)
+
 Hazır bulunsun veya bulunmasın sözlü yargılama için taraflara ayrıca davetiye gönderilmez. (2) Sözlü yargılamada mahkeme, taraflara son sözlerini sorar ve hükmünü verir" hükmü düzenlenmiş olup, somut olayda, 16/11/2021 tarihli duruşmada, mahkemece davacı vekilinin bilirkişi raporuna itirazı reddedilmiş olup, tahkikatın tümü hakkında açıklama yapmaları için süre verilmiş, taraf vekillerinin davanın kabulü ve reddi beyanlarından sonra, tahkikat aşamasının bittiği tehfim edilmiş, sözlü yargılama için süre talebi olmadığından sözlü yargılama aşamasına geçilmiş ve taraf vekillerinin son sözleri sorularak istinafa konu karar verilmiştir. Anılan duruşmada yapılan işlemler usul ve yasaya uygun olduğundan davacı vekilinin bu yöne ilişkin istinaf sebebi yerinde değildir. Dava, hafriyat işinden kaynaklı ödenmeyen bedelin tahsili istemine ilişkindir. Davaya konu, taraflar arasında düzenlenmiş sözleşme birim fiyatlı olup iş bedelinin, yapılan iş miktarı tespit edilerek hesaplanması ve var ise ek işler bedelinin eklenmesi ile belirlenmesi gerekir.
 Sözleşmede yapılan işin ölçümünün haritacı tarafından yapılacağı kararlaştırılmış ise de ölçümü yapacak haritacının kimin tarafından seçileceği ve hesaplama yol ve yöntemi açıkça belirlenmemiştir. Buna göre taraflardan birinin (somut olayda davalı) seçtiği harita mühendisi aracılığı ile yapılan ölçümlemeye itibar edilerek sonuca gidilmesi doğru değildir. Mahkemece yapılacak iş tarafların tüm delilleri toplanarak konusunda uzman bilirkişi aracılığı ile mahallinde keşif yapılarak sözleşme kapsamında ve ek iş olarak yapılan işler belirlenerek, sözleşme kapsamında olan işler için sözleşmede kararlaştırılan bedel, sözleşme dışı yapılan işler yönünden yapıldığı tarihteki mahalli rayiç göre tespit edilecek bedel üzerinden toplam yapılan iş miktar ve bedeli konusunda bilirkişi raporu alınarak ve tespit edilen iş bedelinden ispatlanan davalı ödemeleri (488,630 TL ödeme) düşülmek suretiyle sonucuna göre karar vermek olmalıdır.
 
@@ -113,6 +121,8 @@ Sözleşmede yapılan işin ölçümünün haritacı tarafından yapılacağı k
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davacı vekilinin istinaf başvurusunun KABULÜNE, 2-İstanbul Anadolu 3. Asliye Ticaret Mahkemesi'nin 16/11/2021 tarih, 2020/254 Esas, 2021/1225 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2022/306 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740749600)
 
 Şirketinden olan, şirket kayıtlarında 31.12.2017 tarihinden beri şüpheli alacak olarak yer alan 11.955.669,20 TL alacağın borçlusunun iflas etmiş olması nedeniyle tahsilinin mümkün olmadığı, ayrıca şirket ortağından olan alacağın borca batıklık hesabında dikkate alınmaması sonucunda şirketin 30.06.2021 tarihi itibariyle 8.529.381.80 TL borca batık olduğunun hesaplandığı, sonuç olarak davacı ... Şirketinin 30.06.2021 tarihi itibariyle borca batık olmadığı, 177 adet gayrimenkulün davacı şirket aktifinde yer almadığından ve taşınmazlarla ilgili olarak ...la başka dava da olduğundan borca batıklık hesabında dikkate alınmadığı, davacı ... Şirketinin 30.06.2021 tarihi itibariyle 8.529.381,87 TL borca batık olduğunun tespit edildiği, şirketlerin iyileşmesinin dava dışı adi ortaklık ve ... arasında ki hukuki ihtilafın çözümüne bağlı olduğu, davacı şirketler tarafından ...a açılan davanın İstanbul Anadolu 8.
 Asliye Ticaret Mahkemesinin 2020/567 Esas sayılı dosya ile devam ettiği, davacı iki şirket tarafından, dava dışı iki kurum ( Adi Ortaklık ve ... ) arasındaki anlaşmazlığın çözüme kavuşması ve 177 adet gayrimenkulün dosyaya rapor sunan bilirkişinin belirlediği fiyatla satılması, bedellerin sözleşmedeki oranlara göre adi ortaklığa aktarılması, adi ortaklığın karının belirlenmesi, kardan kurumlar vergisi düştükten sonra kalan tutarın davacı şirketlere aktarılması sonucunda davacı şirketlerde iyileşmenin gerçekleşmesinin beklenmekte olduğunu ancak bu beklentinin gerçekleşmediğinin görüldüğünü, bu aşamada tedbir tarihi olan 24.02.2016 dikkate alındığında davacı şirketler açısından İflas erteleme süresi olan 1+4 yılın aşılmış olduğunu, her iki şirket yönünden iyileştirme projesinde belirlenmiş olan hedeflere ulaşılmamış olması nedeniyle şirketler açısından iflasın ertelenmesi şartlarının yerine gelmemiş olduğu belirtilmiştir. Müdahil ... A.Ş tarafından kayyımın 16. raporuna karşı itiraz edilerek, müvekkili şirket ile ... İnşaat- ... Elektrik Adi Ortaklığı arasında akdedilen İstanbul Ümraniye 1.
@@ -124,6 +134,8 @@ Davacılar vekili, 21.09.2021 tarihli dilekçe ile HMK 309. maddesi gereğince d
 376/3. fıkrada, şirketin borca batık durumda bulunduğu şüphesini uyandıran işaretler varsa, yönetim kurulunun aktiflerin hem işletmenin devamlılığı esasına göre hem de muhtemel satış fiyatları üzerinden bir ara bilanço düzenleneceği, bu bilançodan aktiflerin şirket alacaklarının alacaklarını karşılamaya yetmediğinin anlaşılması halinde yönetim kurulunun bu durumu şirket merkezinin bulunduğu yer asliye ticaret mahkemesine bildirileceği ve şirketin iflasını isteyeceği, mahkemeye bilirkişi incelemesi için yapılmış başvurunun İflas bildirimi olarak kabul olunacağı belirtilmiştir.Dava tarihinde yürürlükte bulunan 2004 sayılı İcra ve İflas Kanunun 179. maddesinde, sermaye şirketleri ve kooperatiflerin iflası düzenlenmiştir.Maddede, şirket veya kooperatifin mali durumunun iyileştirilmesinin mümkün olduğuna dair bir iyileştirme projesinin mahkemeye sunularak iflasın ertelenmesinin istenebileceği belirtilmiştir.Yasal düzenleme kapsamında, İflas erteleme talebinde zorunluluk bulunmadığı açıktır. Çünkü taraf talebi gerekmektedir. Ne var ki bu talep için öncelikle şirketin borca batıklık durumu nedeniyle mahkemeye bildirim yükümlülüğü yasal zorunluluktur.
 
 ## İstanbul BAM 43. HD 2022/112 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/732624900)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece toplanan deliller ve benimsenen bilirkişi raporu doğrultusunda; taraflar arasında Portföy Yönetimi sözleşmesi imzalandığı, davacıların, davalı şirkete kar amaçlı yatırdıkları portföyün büyüklüğü dikkate alındığında, davacıların portföyleriyle/talepleriyle uzman yatırımcılarının ilgilenmesi gerekirken, sıradan bir çalışan ...'ın ilgilenmesi, daha sonra davalı tarafından, hatalı işlemlerinden dolayı işten çıkartılması, ...'ın, davacılara hesap bilgileri hakkında çelişkili bilgiler vermesi, SPK mevzuatına aykırı işlemerin yapılması, sözleşmeyle atanan yöneticiden başka bir kişinin davacıların pörtföyüyle ilgilenmesi, davalıların Portföy Yönetim Sözleşmesi ve portföylerine satın alınmış olan ...
 
@@ -144,6 +156,8 @@ altına alınması da isabetli değildir. Eksik inceleme ve yetersiz bilirkişi 
 HÜKÜM: Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusunun KABULÜ İLE, İstinaf incelemesine konu ilk derece mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca, KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2022/89 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/728188300)
 
 Dava yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

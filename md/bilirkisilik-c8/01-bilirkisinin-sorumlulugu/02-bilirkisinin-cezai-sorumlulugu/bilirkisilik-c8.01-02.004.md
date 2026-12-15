@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. CD 2014/7161 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/99497800)
+
 Sanığa atılı “Gerçeğe aykırı bilirkişilik” suçunun oluşabilmesi için; yargı mercileri veya suçtan dolayı kanunen soruşturma yapma veya yemin altında tanık dinleme yetkisine sahip kişi veya kurul tarafından görevlendirilen bilirkişinin gerçeğe aykırı mütalâada bulunması gerektiği, bunun dışındaki durumlarda ise TCK'nın 6. maddesinin birinci fıkrasının (c) bendi kapsamında kamu görevlisi sayılan bilirkişinin gerçeğe aykırı mütalâada bulunması eyleminin TCK'nın 257/1. maddesinde düzenlenen “görevi kötüye kullanma” suçunu oluşturabileceği, …
 
 Somut olayda; sanığın, bilirkişi olarak görevlendirilip mütalâada bulunduğu Bodrum 1. İcra Müdürlüğünün TCK'nın 276/1. maddesinde sayılan yargı merci veya suçtan dolayı kanunen soruşturma yapma veya yemin altında tanık dinleme yetkisine sahip kişi veya kurul olarak değerlendirilemeyeceğinden sanığın kanıtlanan eyleminin TCK’nın 257/1. maddesi kapsamındaki suçu oluşturacağı, hukuki durumunun buna göre takdir ve tayini gerektiği gözetilmeden suç vasfında yanılgıya düşülerek yazılı şekilde hüküm kurulması, …
@@ -31,6 +33,8 @@ Somut olayda; sanığın, bilirkişi olarak görevlendirilip mütalâada bulundu
 Kanunu aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün bu sebeplerden dolayı BOZULMASINA …
 
 ## Yargıtay 9. CD 2014/6040 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/99448400)
 
 Gerçeğe aykırı bilirkişilik yapma suçundan şüpheliler M.. T.., İ.. U.., O.. Ö.. ve M.. A.. haklarında yapılan soruşturma evresi sonucunda İstanbul Cumhuriyet Başsavcılığınca düzenlenen 16.11.2012 tarihli ve 2012/47004 soruşturma, 2012/59599 sayılı kovuşturmaya yer olmadığına dair karara karşı yapılan itirazın reddine ilişkin Bakırköy 7. Ağır Ceza Mahkemesinin bila tarihli ve 2013/191 değişik iş sayılı kararı ile ilgili olarak;
 
@@ -44,15 +48,21 @@ Kanun yararına bozma talebine dayanılarak düzenlenen tebliğnamedeki bozma is
 
 ## Yargıtay 9. CD 2014/3879 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/256608000)
+
 Gerçeğe aykırı bilirkişilik yaptıkları iddia edilen sanıkların raporlarındaki hakim havalelerine göre suç tarihlerinin "28.06.2005, 15.07.2005, 18.07.2005, 15.10.2008, 07.11.2008, 18.12.2008" yerine "2005-2008 yılları" olarak gösterilmesi mahalinde düzeltilmesi mümkün maddi hata kabul edilmiştir.
 
 Yapılan yargılama sonunda sanıklara yüklenen suçların unsurlarının oluşmadığı gerekçeleri gösterilerek mahkemece kabul ve takdir kılınmış olduğundan, katılan vekilinin yerinde görülmeyen temyiz itirazlarının reddiyle beraate ilişkin hükümlerin ONANMASINA …
 
 ## Yargıtay 5. CD 2014/2269 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/250010700)
+
 İddianame içeriğinde "... ... İcra Müdürlüğü'nün 2009/355 talimat sayılı dosyasında bilirkişi olarak görev yapan sanıkların 18/05/2009 tarihinde taşınmazın değerini 2.471.320,00 TL olduğu şeklinde rapor düzenlemek suretiyle fazla gösterdiklerinin..." iddia edildiği anlaşılmakla, sevk maddesi olarak 5237 sayılı TCK'nın 257/1. maddesi gösterilmiş ise de, niteleme ve anlatımın aynı Kanunun 276. maddesinde düzenlenen gerçeğe aykırı bilirkişilik suçuna ilişkin olduğu, Yargıtay Kanununun 14. maddesi ve yukarıda açıklanan Ceza Daireleri Başkanlar Kurulu kararlarında ortaya konan ilkeler doğrultusunda, tesis edilen hükmün incelemesini yapmakla görevli dairenin belirlenmesinde, yanlış gösterilen sevk maddelerinin değil vasfı iddianame metninde açıkça anlatılan suçun dikkate alınması gerektiği ve bu durumda temyiz incelemesi yapma görevinin Yüksek 9. Ceza Dairesine ait bulunduğu anlaşıldığından Dairemizin GÖREVSİZLİĞİNE, dosyanın ilgili daireye GÖNDERİLMESİNE, 04/03/2014 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 4. CD 2013/24712 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/971209400)
 
 Sanığa yükletilen gerçeğe aykırı bilirkişilik yapma eylemiyle ulaşılan çözümü haklı kılıcı zorunlu öğelerinin ve bu eylemin sanık tarafından işlendiğinin Kanuna uygun olarak yürütülen duruşma sonucu saptandığı, bütün kanıtlarla aşamalarda ileri sürülen iddia ve savunmaların temyiz denetimini sağlayacak biçimde ve eksiksiz sergilendiği, özleri değiştirilmeksizin tartışıldığı, vicdani kanının kesin, tutarlı ve çelişmeyen verilere dayandırıldığı, …
 
@@ -61,6 +71,8 @@ Sanığa yükletilen gerçeğe aykırı bilirkişilik yapma eylemiyle ulaşılan
 Anlaşıldığından sanık ...'in ileri sürdüğü nedenler yerinde görülmemiş olmakla, tebliğnameye aykırı olarak, TEMYİZ DAVASININ ESASTAN REDDİYLE HÜKMÜN ONANMASINA …
 
 ## Yargıtay 9. CD 2013/4213 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144040200)
 
 TCK'nın 276/2. maddesinde tanımlanan suçun oluşması için, tercüman olan failin, anılan maddenin 1. fıkrasında belirtilen yargı mercileri veya suçtan dolayı kanunen soruşturma yapmak veya yemin altında tanık dinlemek yetkisine sahip bulunan kişi veya kurul tarafından görevlendirilmesi gerektiği, Doğanşehir Asliye Hukuk Mahkemesinin 2005/272-381 sayılı dosyası kapsamında 28.11.2005 tarihli tensip tutanağında davacı vekilinin tarafların boşandıklarına dair Dijon Asliye Hukuk Mahkemesinin 06.04.2008 tarih ve 2004/04827 sayılı kararının aslını ve tercümesini dilekçesine ekli olarak ibraz etmesi nedeniyle yeniden tercüme yapılmasına gerek duyulmaksızın davanın kabulüyle yabancı mahkeme tarafından verilen boşanma kararının tanınmasına (tenfizine) karar verilen somut olayda, mahkeme tarafından sanığa herhangi bir tercüme görevinin tevdi edilmediği anlaşıldığından, gerçeğe aykırı bilirkişi veya tercümanlık suçunun yasal unsurlarının oluşmadığı gözetilmeden beraati yerine yazılı gerekçe ile mahkumiyetine karar verilmesi,
 
@@ -71,6 +83,8 @@ TCK'nın 276/2. maddesinde tanımlanan suçun oluşması için, tercüman olan f
 Kanuna aykırı, sanık müdafiinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün bu sebeplerden dolayı BOZULMASINA …
 
 ## Yargıtay 4. CD 2012/15655 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978941200)
 
 Gerçeğe aykırı bilirkişilik yapma suçundan şüpheliler ... ve ... haklarında yapılan soruşturma evresi sonucunda Bursa Cumhuriyet Başsavcılığınca düzenlenen 09/08/2011 tarihli ve 2011/46340 soruşturma, 2011/21910 sayılı kovuşturmaya yer olmadığına dair karara karsı yapılan itirazın reddine ilişkin Yalova Ağır Ceza Mahkemesinin 02/11/2011 tarihli ve 2011/1980 müteferrik sayılı kararının Adalet Bakanlığınca 30.01.2012 gün ve 5522 sayılı yazı ile yasa yararına bozulmasının istenmesi üzerine Yargıtay Cumhuriyet Başsavcılığının 21.02.2012 gün ve 39566 sayılı istem yazısıyla dava dosyası Daireye gönderilmekle incelendi:
 
@@ -83,11 +97,15 @@ Açıklanan nedenlerle, istem yerinde bulunduğundan, gerçeğe aykırı bilirki
 
 ## Yargıtay 4. CD 2012/14551 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003246500)
+
 Suça konu olay hakkında öncesine ait iki tane bilirkişi raporu bulunması ve raporların birincisinde maktule kusur verilmemesine karşın ikinci raporda maktule 3/8 oranında kusur verilmesi üzerine sanıkların yaptığı bilirkişilik sonucu ikinci rapor esas alınarak rapor düzenlendiği ve gerçeğe aykırı bilirkişilik suçunun kasten ve mütalaanın gerçeğe aykırı olduğunu bilerek işlenmesi gerektiği gözetildiğinde sanıklar hakkında yetersiz gerekçe ile mahkumiyet hükmü kurulması, …
 
 Yasaya aykırı, sanıklar ... ve müdafii, ... ile ...'ın temyiz nedenleri yerinde görüldüğünden onama düşüncesinin reddiyle HÜKÜMLERİN BOZULMASINA …
 
 ## Yargıtay 11. CD 2012/13075 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084667700)
 
 17.05.2000 tarihli tapusuz gayrimenkul satış sözleşmesi başıklı belgeden de anlaşılacağı üzere sanık ...'ın sanık muhtar ... ile işbirliği yaparak kendisinin olmayan orman vasfındaki taşınmazı iktisap etmek için mahkemeden lehine hüküm tesis ettirmeye çalıştığı, fen memuru olan sanıklar ... ve ...'in yapılan keşiflere istinaden gerçeğe aykırı bilirkişi raporları düzenledikleri, mahalli bilirkişi ve davacı tanığı sıfatıyla gerçeğe aykırı beyanda bulunan diğer sanıkların ise sahte mahkeme ilamı alınması suçuna iştirak ettiklerinin kabulü halinde; Dairemizin 08.10.2007 tarih ve 2006/4983-2007/6393 E.K. sayılı uyulmasına karar verilen bozma ilamı doğrultusunda 5237 sayılı TCK'nun 40/2. maddesinde özgü suçlarda özel faillik niteliği taşıyan kişilerin fail olabileceği bu suçun işlenişine iştirak eden diğer kişilerin ise ancak …
 
@@ -97,15 +115,21 @@ Yasaya aykırı, sanıklar ..., ..., ..., ..., müdafileri ile sanıklar ..., ..
 
 ## Yargıtay 9. CD 2012/5842 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148884700)
+
 Sanıklara atılı gerçeğe aykırı bilirkişi veya tercümanlık suçu için 765 sayılı TCK'nın 290. maddesinde öngörülen cezanın süresi itibariyle, anılan Kanunun 102/4. maddesinde belirlenen zamanaşımı, sorgu tarihi olan 21.11.2003 ile karar tarihi olan 03.12.2009 tarihleri arasında gerçekleştiği dikkate alınmadan yargılamaya devamla beraat kararı verilmesi kanuna aykırı olup hükmün bu nedenle BOZULMASINA, bu husus yeniden yargılamayı gerektirmediğinden CMUK'nın 322. maddesine istinaden, sanıklar hakkında açılan davanın zamanaşımı nedeniyle DÜŞMESİNE, 08.05.2012 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 7. CD 2011/17764 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082417600)
 
 Dosya kapsamına göre iddianameye konu, ithali yaş sınırına tabi eşyayı yaşını küçük gösteren gerçeğe aykırı bilirkişi raporuyla ithal etmeleri şeklinde gerçekleşen sanıkların eylemlerinde sahte belgeyi gümrük vergilerinden kaçınmak amacıyla değil, eşyanın ithali için istenen izin şartını dolanmak amacıyla kullandıklarının anlaşılması karşısında, eylemin karar tarihinde yürürlükte bulunan 5607 sayılı yasanın 3/11 maddesi kapsamında kaldığı ve uygulanabilecek yaptırımın idari para cezasını gerektiği düşünülmeden yazılı şekilde hüküm tesisi, …
 
 Yasaya aykırı, katılan vekilinin temyiz itirazları bu nedenle yerinde görüldüğünden hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2011/3715 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763451300)
 
 Dosya kapsamı ve beyanlardan yanlar arasında sözleşme ilişkisinin tamamlanmadan fesih ile sonuçlandırıldığı ve kalan işin iş sahibi tarafından üçüncü kişiye ikmâl ettirildiği anlaşılmaktadır. Her iki bilirkişi kurul raporlarından da mahallinde keşif yapılmakla birlikte taraflarca fesihten sonra düzenlenmiş ve imza altına alınmış protokol ve tutanak bulunmaması, fesih kesin hesabının ilgili ünitelerde yapılacak ölçümler neticesi elde edilecek veriler ışığı altında tatbikat projeleri ile taraflarca imzalanan röleve, protokol ve tutanaklar nazara alınmak suretiyle yapılması zorunlu olup, yeterli sayıda teknik elemanlardan oluşturulacak bir heyet tarafından yapılabileceği belirtilmekle birlikte bu şekilde bir kesin hesap yoluna gidilmeksizin taraflarca müştereken imzalanıp, iş sahibi tarafından onaylanan hakedişler ile yalnızca yüklenici tarafından düzenlenip iş sahibi tarafından onaylanmamış hakediş raporlarına itibar edilerek raporların düzenlendiği anlaşılmakta olup iş sahibi tarafından dosyaya sunulan bir kısım delillerin ayrıntılı olarak incelenip değerlendirildiği anlaşılamamaktadır.
 Bunun yanında bir ve ikinci bilirkişi kurul raporları arasında alacak kalemi ve miktarları arasında fark bulunduğu gibi hükme esas alınan raporu düzenleyen 2. bilirkişi heyeti içerisinde yer alan inşaat mühendisi ...’ın iş sahibinin Düziçi Asliye Hukuk Mahkemesi’nin 1994/89 D.iş sayılı delil tespit dosyasında yaptırdığı delil tespitinde rapor düzenleyerek görüşünü açıkladığı halde heyete dahil edildiği 1. bilirkişi kurulunda yer alan bilirkişiler hakkında rüşvet almak suçlarından Adana 5. Ağır Ceza Mahkemesi’nin 2004/114 Esas ve 1. Ağır Ceza Mahkemesi’nin 2006/178 Esas sayılı dosyalarında kamu davası açılmış olup, bu davaların derdest olduğu ve davalı tarafça rapor ve ek raporlarının kabul edilmediği görülmektedir.
@@ -117,6 +141,8 @@ Bu durumda mahkemece yeniden oluşturulacak konusunda uzman inşaat, jeoloji, ma
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün taraflar yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2011/1282 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17043300)
 
 Dava, eser sözleşmesinden kaynaklanan bakiye iş bedelinin tahsili istemine ilişkindir.
 
@@ -132,11 +158,15 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle tarafların diğer temyiz itir
 
 ## Yargıtay 5. CD 2011/815 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016681100)
+
 Gerçeğe aykırı bilirkişilik suçundan sanıklar ... ve arkadaşlarının yargılanmaları sırasında; ... 22. Asliye Ceza Mahkemesi ile ... 2. Asliye Ceza Mahkemesi arasında oluşan olumsuz yetki uyuşmazlığının giderilmesi ve yargı yerinin belirlenmesi istemiyle gönderilen dosya Yargıtay C.Başsavcılığından tebliğname ile daireye verilmekle incelenerek gereği düşünüldü:
 
 İncelenen dosya içeriğine, sanıkların üzerine atılı suçun niteliğine, iddianamede olayın anlatılış biçimine ve ... 2. Asliye Ceza Mahkemesi kararındaki gerekçeye göre, yerinde görülmeyen ... 22. Asliye Ceza Mahkemesinin 06.09.2010 gün ve 2010/325 E. 2010/650 K. sayılı YETKİSİZLİK kararının KALDIRILMASINA …
 
 ## Yargıtay 4. CD 2010/12354 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997416600)
 
 CYY.nın 160. maddesi uyarınca, bir suç işlendiği bilgisini öğrenen C. savcısının, soruşturma başlatarak, toplayacağı deliller çerçevesinde kamu davasının açılmasına gerek olup olmadığını değerlendirip, sonucuna göre karar vermesi gerekmektedir.
 Yasa yararına bozmaya konu olayda şüpheli hakkındaki iddianın TCY.nın 276/1. maddesinde yer alan, ‘gerçeğe aykırı bilirkişilik yapma’ suçunu oluşturabileceğinin anlaşılması ve yakınan vekilince dilekçede hacizli malların gerçek değerlerinin bilirkişi raporundakinden çok daha düşük miktarlarda olduğuna ilişkin olarak bazı bilgiler de verilmesi karşısında, C. başsavcılığınca ilgili dosyanın getirtilip incelenmesi, şüphelinin ifadesinin alınması, yakınma dilekçesinde ileri sürülen delillerin toplanması ve gerekirse bilirkişi incelemesi de yaptırılarak sonucuna göre karar verilmesi gerekirken, hiçbir soruşturma işlemi yapılmaksızın ve eylemin hangi nedenle suç oluşturmadığına ilişkin olarak gerekçe belirtilmeksizin kovuşturmaya yer olmadığı kararı verilmesi karşısında, ortada yasaya uygun bir soruşturma bulunmaması nedeniyle CYY.nın 171/3. maddesi uyarınca merciin soruşturmanın derinleştirilmesi yoluna gitmeksizin itirazı kabul ederek kovuşturmaya yer olmadığı kararını kaldırması gerekirken, yetersiz gerekçeyle itirazın reddine karar verilmesi yasaya aykırı görüldüğünden, …
@@ -144,6 +174,8 @@ Yasa yararına bozmaya konu olayda şüpheli hakkındaki iddianın TCY.nın 276/
 5271 sayılı CYY’nın 309/4-a maddesi uyarınca; İSTANBUL 3. AĞIR CEZA MAHKEMESİNİN 5.11.2008 tarih ve 1282 müt. sayılı kararının YASA YARARINA BOZULMASINA …
 
 ## Yargıtay 4. CD 2010/8397 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/996077300)
 
 Gerçeğe aykırı bilirkişlik suçundan şüpheliler ... ve ... haklarında yapılan soruşturma evresi sonucunda ... Cumhuriyet Başsavcılığınca düzenlenen 24.07.2008 tarihli ve 2008/29651-24931 sayılı kovuşturmaya yer olmadığına dair karara karşı yapılan itirazın reddine ilişkin mercii ... 3.Ağır Ceza Mahkemesi Başkanlığınca verilen 22.10.2008 tarihli ve 2008/1536 değişik iş sayılı kararın Adalet Bakanlığınca 09.04.2009 gün ve 2009/21344 sayılı yazısı ile yasa yararına bozulmasının istenmesi üzerine Yargıtay Cumhuriyet Başsavcılığının 14.05.2009 gün ve 100907 sayılı tebliğnamesiyle dava dosyası Daireye gönderilmekle incelendi:
 
@@ -153,9 +185,13 @@ Yargıtay Cumhuriyet Başsavcılığının düzenlediği tebliğnamedeki düşü
 
 ## Yargıtay 11. CD 2010/1982 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687711200)
+
 Şikâyet dilekçesi ve kovuşturmaya yer olmadığına dair kararın, 5237 sayılı TCK’nın 276. maddesinde düzenlenen “gerçeğe aykırı bilirkişilik” eylemine yönelik bulunmasına, kanun yararına bozma isteminin kapsamı ile Yargıtay Kanununun 14. maddesine göre kanun yararına bozma istemini inceleme görevi Yüksek Yargıtay 4. Ceza Dairesine ait olduğundan, Dairemizin GÖREVSİZLİĞİNE, dosyanın görevli Daireye gönderilmek üzere Yargıtay Cumhuriyet Başsavcılığına TEVDİİNE, 26.02.2010 gününde oybirliğiyle karar verildi.
 
 ## Kayseri BAM 6. HD 2026/1033 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208429100)
 
 Tarafından tanzim edilen 14.09.2023 Tarihli Bilirkişi Heyet Raporundan anlaşılacağı üzere Rapor hazırlamak amacıyla gerekli olan ... Şubesinden talep edilen belgeler temin edilememiş; dolayısıyla inceleme eksik kalmış Bilirkişiler Tarafından görüş belirtilemediğini, şüphelinin Görevi Kötüye Kullanmak, Güveni Kötüye Kullanmak suçlarını işlediği tüm dosya kapsamından anlaşılmakla ve Şüphelinin cezalandırılması yönünde hüküm tesis edilmesi ve bu sebeple müvekkilin uğradığı zararların, mağduriyetlerin tazmin edilmesi için işbu suç duyurusunu yapma zorunluluğu hâsıl olduğunu, müvekkilin haklılığı sübut bulduğunu , böylece suçun yasal unsurları oluşmakla birlikte Şüphelinin kastı da sabit olduğunu, şüpheli suçun vasıf ve mahiyeti Savcılıkça belirlenmek üzere Görevi Kötüye Kullanmak, Güveni Kötüye Kullanmak suçlarını işlediğini, Kayseri Cumhuriyet Başsavcılığının 24.04.2025 Tarihli, 2024 / 10688 Soruşturma ve 2025 / 13869 Karar Sayılı soruşturmaya yer olmadığına dair kararında Kayseri 2.
 Asliye Ticaret Mahkemesine ...bank Tarafından cevap verilmemesinin ihmal suretiyle görevi kötüye kullanma suçuna vücut vermeyeceği, görevi kötüye kullanma suçunun yasal unsurlarının oluşmadığı, 5326 Sayılı Kabahatler Kanununun 32. Maddesine göre emre aykırı kabahat davranışı olduğu sonuç ve kanaatine varılarak kamu adına soruşturma yapılmasına yer olmadığına dair hüküm tesis edildiğini, şüpheli ... Anonim Şirketi ... Şubesi Yetkilileri, Müvekkil ... aleyhine olacak şekilde Kayseri 2. Asliye Ticaret Mahkemesinin 2022 / 343 Esas sayılı dosyasında Bilirkişi Emekli Banka Şube Müdürü ...'nun 06.11.2022 Tarihli Bilirkişi Raporundan anlaşılacağı üzere Rapor hazırlamak amacıyla gerekli olan ...

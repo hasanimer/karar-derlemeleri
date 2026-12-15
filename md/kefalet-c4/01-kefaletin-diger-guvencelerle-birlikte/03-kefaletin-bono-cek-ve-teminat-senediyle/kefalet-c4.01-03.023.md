@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2024/307 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047457300)
+
 Bilirkişi raporunda davalı şirketin, davacı banka İle 05/10/2016 tarihinde imzalamış olduğu Üye İşyeri Sözleşmesi'nden sonra, İlk işlem tarihi 03/11/2016 gece yarısına doğru Saat 23.02 de olmak üzere, davacı banrka tarafından tahsis edilmiş olan sanal POS üzerinden, işyerinde kredi kart kabul etmeye başladığı ve işlem bedellerinin davalı şirketin davacı bankanın Beyoğlu Şubesi nezdindeki no.lu döviz tevdiat hesabına Euro döviz cinsinden alacak kaydedilerek davalı şirkete ödendiği, ilki 18/04/2016 tarihi olmak üzere, davacının işyerinde ( Sanal POS 'unda ) gerçekleşen ve kredi kartı ile yapılmış olan mesafeli işlemlerle ilgili olarak, kart sahiplerinin itirazları üzerine, kart sahibi bankalar tarafından chargebacklerin) gelmeye başladığı, 95 adette toplam Euro 204.108,03 tutarındaki işlemlerin davacı bankaya chargeback olarak geri gelmiş olduğu, davalı şirkete ait mevduat hesabının müsait olmaması ( bakiyesinin yetersiz olması ) nedeniyle, davalı şirkete ait işyerinde, sanal POS üzerinden yapılmış olan kredi kartı ile mesafeli işlemlerden kaynaklanan 204.108,03 Euronun davalı şirketten tahsil edilememiş olduğu ve davacı bankada 204.108,03 Euro tutarında maddi zarar meydana gelmiş
 olduğu belirtilmiştir. 5464 sayılı Banka Kartları ve Kredi Kartları Kanununun 32. maddesine göre,kart numarası bildirilmek sureti ile üye işyerinden telefon, elektronik ortam, sipariş formu veya diğer iletişim araçları yoluyla yapılan işlemlerden doğacak anlaşmazlıklarda ispat yükü üye işyerine aittir. Somut olayda taraflar arasında Üye İşyeri Sözleşmesi ve Genel Kredi Sözleşmesi tanzim edildiği, davalı üye iş yerine pos cihazı bağlandığı, pos cihazından itirazlı işlemlerin mail-order yöntemiyle gerçekleştirildiği, tele order/mail order yöntemiyle yapılan satışlardan doğan ihtilaflarda işlemler kartsız ve şifresiz yapıldığı için üye iş yerinin doğrudan sorumlu olduğu, davalı üye işyerinin 5464 sayılı Kanunun 32 maddesine göre ispat yükümlülüğünü yerine getiremediği,banka tarafından yapılan harcama belgeleri davalı üye işyerinden istenildiği halde davalı tarafından ibraz edilmediği anlaşılmaktadır.
 
@@ -34,6 +36,8 @@ Buna göre asıl alacak hesap kat tarihi itibari ile belirlendikten sonra hesap 
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; Davacı banka vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2024/300 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990330900)
 
 Davalı vekilinin cevap dilekçesinden özetle; Dava dilekçesinde kredi sözleşmesinin hangi tarihte imzalandığı, hangi krediler için imzalandığı, hangi kredilerin kapatıldığı v.s. Bilgilerin bulunmadığı, dilekçe ekinde sözleşme örneği bulunmadığını, sözleşmede kefil şartlarının bulunmadığını, eş rızasının bulunması gerektiği, kefilin sorumlu olacağı tutarın kendi el yazısı ile yazılması gerektiği, kefalet için şekil şartları sağlanmadığından kefilden talep edilemeyeceği, kefalet süresinin 10 yıl olduğu, davalının asıl borçlu şirketten 10.12.2005 tarihinde ayrıldığını ve hiçbir bağının kalmadığını, davanın reddine karar verilmesini talep etmişlerdir.
 
@@ -55,6 +59,8 @@ HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin i
 
 ## İstanbul BAM 43. HD 2024/285 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024843100)
+
 Dava; genel kredi sözleşmesinden kaynaklanan alacağın tahsili amacıyla yapılan icra takibine itirazın iptali istemine ilişkindir.
 
 …
@@ -70,6 +76,8 @@ Maddesine göre, para veya teminat borcu için takip hususunda Hukuk Usulü Muha
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2024/241 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1001843100)
 
 Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, Ankara 1. Asliye Ticaret Mahkemesinin 2018/690 esas ve 2020/538 karar sayılı dosyasında verilen kararın usule uygun olduğunu, nitekim mahkemenin 16/04/2020 tarihli ara karar ile rehinle teminat altına alınan alacak miktarı mahsup edilerek davacının 2.399.060,68 TL alacağının olduğunun tespitine karar verdiğini ve bu kararın hukuka ve kanuna uygun olduğunu, davacı şirketin hukuka ve kanuna aykırı olarak alacaklı olmadığı halde ... bu davayı açmasında hukuki yararın olmadığını, bu nedenlerle haksız açılan davanın reddini istemiştir.
 
@@ -101,6 +109,8 @@ Davanın istihkak davasına ilişkin yasal süreç tamamlanmadan açıldığı, 
 
 ## İstanbul BAM 45. HD 2024/234 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016805700)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''...Düzenlenen bilirkişi raporu ile ; Davacı ... Bankası A.Ş. tarafından, dava dışı ...
 
 …
@@ -116,6 +126,8 @@ Ve ...'e karşı yürütülen alacak davasının açık duruşmasına devam olun
 HÜKÜM: Gerekçesi yukarıda izah edildiği üzere; 1-Taraf vekillerinin istinaf başvurularının KABULÜNE,2-İstanbul Anadolu 2. Asliye Ticaret Mahkemesi'nin, 2018/1001 E., 2022/213 K. sayılı ve 16/03/2022 tarihli kararının HMK'nin 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2024/228 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/995548400)
 
 İlk Derece Mahkemesi Kararı: Mahkemece; "Davanın KABULÜ ile; davacının senet ve icra takibinden dolayı borçlu bulunmadığının tespiti ile senet ve Bakırköy .... İcra Müdürlüğünün ...
 
@@ -145,6 +157,8 @@ Karar sayılı ilamlarında da belirtildiği gibi davalılar ..... ve .....'in i
 
 ## Ankara BAM 21. HD 2024/199 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005559400)
+
 Davalılar vekili cevap dilekçesinde özetle; asıl borçlu şirket yararına gecici mühlet kararı verildiğini, konkordato mühletinin verildiği tarihte asıl borçlu şirketin davacı bankaya muaccel bir borcu bulunmadığını, asıl borçlu için muaccel olmayan borcun müvekkilleri kefiller için de muaccel olmayacağını, müvekkilleri aleyhine takip başlatılamayacağını bildirerek davanın reddini istemiştir.
 
 …
@@ -170,6 +184,8 @@ Hal böyle olunca mahkemece, davacı bankanın İİK'nun 303/1. maddesi uyarınc
 Davalılar vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 35. HD 2024/194 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002542300)
 
 İlk derece mahkemesince gerekli ve yeterli inceleme yapmaksızın, salt davalı beyanlarına istinaden kira ilişkisinden doğan alacak için dava konusu bonoların alındığı kararını verdiğini ancak müvekkilinin böyle bir senet imzalayıp vermediğini, açıkça imza itirazında bulunulan verilmediği söylenen senetlerin salt davalı beyanına dayanılarak kira ilişkisinden doğan alacak için alındığının kabul edilip, bonolardaki alacağın varlığı ve miktarının saptanmasının kira ilişkisinin irdelenmesine bağlı tutulmasının açılan davadaki iddiaları yok saydığını, görevsizlik kararı verilmesinin açıkça usule, yasaya ve hakkaniyete de aykırı olduğunu belirterek kararın kaldırılmasına karar verilmesini talep etmiştir. İstanbul ... İcra Müdürlüğünün ... Esas sayılı (eski esas ...) dosyasının incelenmesinde; davalı alacaklı tarafından ... Tic. Ltd. Şti., ... ve ...'ya karşı 18.600,00 USD asıl alacak, 69,56 USD işlemiş faiz, 160,15 USD komisyon olmak üzere 18.829,71 USD üzerinden takip başlatıldığı, takibe dayanak yapılan 29/07/2015 düzenleme, 27/10/2015 vade tarihli 18.600,00 USD bedelli bonoda davacının kefil olarak isim ve imzasının bulunduğu görülmüştür. İstanbul ... İcra Müdürlüğünün ...
 Esas sayılı (eski esas ...) dosyasında 18.600,00 USD asıl alacak, 123,07 USD işlemiş faiz, 55,80 USD komisyon olmak üzere 18.778,87 USD üzerinden takip başlatıldığı, takibe dayanak yapılan 29/07/2015 düzenleme, 28/09/2015 vade tarihli 18.600,00 USD bedelli bonoda davacının kefil olarak isim ve imzasının bulunduğu görülmüştür.Dosyaya sunulan 01/06/2014 başlangıç tarihli 1 yıl süreli iş yeri kira sözleşmesinde kiracının dava dışı ... Tic. Ltd. Şti., kiraya verenlerin ..., ... olduğu, aylık kira bedelinin 18.600 USD olarak tespit edildiği, davacı ...'un kefil olarak isim ve imzasının yer aldığı anlaşılmıştır. Dava, Kira Alacağının Tahsili İçin Başlatılan İcra Takibinden Dolayı Borçlu Olmadığının Tespiti talepli bir davadır.Yasal dayanağı İİK'nun 72. maddesidir.
@@ -205,6 +221,8 @@ Bu durumda mahkemece söz konusu icra dosyası ile ipotek resmi senet ve akit ta
 2-6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince DENİZLİ 1. ASLİYE TİCARET MAHKEMESİ'nin 02/10/2020 tarih ve .... Esas .... Karar sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 17. HD 2024/59 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993278200)
 
 Davacı tanığı ... 25/10/2016 tarihli celsede "2007 yılı sonunda ... ... ... Bulvarı'nda ... isimli bir yer açtım.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 7. D. 2024/1765 E., 2025/268 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204810900)
+
 Bölge İdare Mahkemesi kararının özeti: Bozma kararı üzerine, olayda TIR karnesinin tesciline ilişkin sonlandırma işleminin yanıltıcı bilgi ve belgelerle yapıldığının iki yıl içerisinde davacı kefil kuruluşa bildirildiği, ödeme talebinin ise bu bildirimden itibaren en az üç ay sonra ve en geç iki yıl içinde yapılması mümkün olmakla birlikte, iki yıllık süre içerisinde ... tarihinde ilgililer hakkında ... Ağır Ceza Mahkemesinin E:... sayısına kayden açılan ceza davasının derdest olduğu, bu durumda, anılan ceza davasında verilecek kararın infaz edilebilir hale geldiği tarihten itibaren 1 yıl içerisinde ödeme talebinde bulunulması gerekirken 15/02/2019 tarihinde tanzim edilerek 25/02/2019 tarihinde davacıya tebliğ edilen işlemde hukuka uygunluk bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
 
 …
@@ -28,6 +30,8 @@ Bölge İdare Mahkemesi kararının özeti: Bozma kararı üzerine, olayda TIR k
 2\. ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının ONANMASINA …
 
 ## Yargıtay 11. HD 2024/7031 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083695100)
 
 Davacı vekili dava dilekçesinde; davacının dava dışı ... ... Eğitim A.Ş.'nin hissedarı ve imza yetkilisi olduğunu, bu şirketin davalı bankadan 25.07.2012 tarihli kredi sözleşmesi ile kredi kullanıp, kredi karşılığında banka lehine ipotek tesis ettiğini, ... ... Eğitim A.Ş.'nin kredi borcu ödenirken banka tarafından kendilerine, davacının hissedar olduğu ...
 
@@ -45,6 +49,8 @@ VI.SONUÇ: Yukarıda açıklanan nedenlerle, davacının isteminin reddi ile Bö
 
 ## Yargıtay 11. HD 2022/4812 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794355100)
+
 Davacı vekili, müvekkili ile davadışı borçlu şirket arasında imzalanan kredi sözleşmesinde davalıların kefil sıfatına haiz olduklarını ancak borcun ödenmemesi üzerine, davalılara ihtarname keşide edilip, takibe geçildiğini, davalıların takibe haksız olarak itiraz ettiklerini ileri sürerek itirazın iptali ile icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
 Davalılar, davaya cevap vermemiştir.
@@ -59,6 +65,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 …
 
 ## Yargıtay 10. HD 2018/479 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403868100)
 
 Dava, ödeme emirlerinin iptali istemine ilişkindir.
 
@@ -115,6 +123,8 @@ Davacı ve davalı tarafların istinaf başvurularının HMK'nın 353/(1)-b.1 ma
 
 ## İstanbul BAM 16. HD 2025/1740 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187181900)
+
 DELİLLER: İstanbul 11.İcra Müdürlüğü ... Esas sayılı dosyası incelendiğinde; alacaklısının ... ... Anonim Şirketi, borçluların ..., ... Mimarlık İnşaat Otomotiv Sanayi ve Ticaret Limited Şirketi, ... olduğu, 32.030,00 TL asıl alacak olmak üzere toplam 35.637,76 TL alacak için 21/04/2021 tarihinde kambiyo senetlerine mahsus icra takibine başlandığı, takip dayanağının 30/03/2021 günlü, 23946 seri numaralı, 32.030,00 TL bedelli çek olarak gösterildiği tespit edilmiştir.Davalı tarafından dosyaya sunulan ... Sözleşmesi incelendiğinde; 12/12/2017 tarihinde davalı ... ... ile ... Mimarlık İnş. Otomotiv San. Ve Tic. Ltd. Şirketi arasında 1.000.000,00 TL tutarlı ... Sözleşmesi imzalandığı, ...'nun da sözleşmeyi kefil olarak imzaladığı, davaya konu çekin bu kapsamda davalıya verildiğine dair 30/11/2020 tarihli Ödeme Araçları Tevdi Bordrosu, Alacak Bildirim Formu (ABF)/Kambiyo Senetlerinin Tevdii-Ödeme Talimatı belgelerinin düzenlendiği, 30/11/2020 tarihli dava dışı ... Mimarlık Şirketi tarafından davacı adına düzenlenen 71.552,25 TL tutarlı fatura örneğinin ve davalı tarafından ...
 Mimarlık Şirketi'ne 30.750,00 TL para gönderildiğine dair 30/11/2020 tarihli banka dekontunun örneğinin de mevcut olduğu tespit edilmiştir.Takibe konu çek örneği incelendiğinde; ... Seyrantepe/Diyarbakır Şubesi'ne ait, ... seri numaralı, 30/03/2021 keşide tarihli, 34.700,00 TL bedelli çek olduğu, keşidecinin ..., lehtarın ... Mimarlık İnşaat Otomotiv Sanayi ve Ticaret Limited Şirketi olduğu, çekin arkasında sırasıyla ... Mimarlık İnşaat Otomotiv Sanayi ve Ticaret Limited Şirketi, ... ... Anonim Şirketi'nin cirolarının bulunduğu, 31/03/2021 tarihinde bankaya ibraz edildiği ve karşılıksız olduğunun çek arkasına yazıldığı tespit edilmiştir.İlk derece mahkemesince Prof. Dr. ...'tan alınan 23/12/2023 tarihli bilirkişi raporunda; "...Karşılaştırmada, imzanın başlangıç ve bitiriliş çizgi ve hareketleri, iç gövde büklümleri, harf ve gramaların şekil ve biçimlendirilişi ile bağlantı ve orantıları, imza eğim ve ölçüsü, hız, genel görünüm ve işlekliği ve tüm bunların oluşturduğu imza ritim ve formu ile ritim/form dengesi unsurları bakımından yeterli düzeyde benzerlik olmadığı, farklılıklar olduğu belirlendiğinden, çek keşideci imzasının ...'nun eli ürünü olmadığı..." kanaati bildirilmiş.
 
@@ -123,6 +133,8 @@ Mimarlık Şirketi'ne 30.750,00 TL para gönderildiğine dair 30/11/2020 tarihli
 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davalı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/741 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158589100)
 
 Davalılar usulüne uygun davetiye tebliğine rağmen dosyaya herhangi bir cevap dilekçesi sunmamıştır.
 
@@ -141,6 +153,8 @@ Hal böyle olunca, mahkemenin, davacı müteselsil kefil ...'ın, ödemiş oldu�
 Yine davacının, taksit ödemeleri devam ederken (henüz tamamlanmamışken) ödemeler konusunda davalı şirkete bildirimde bulunduğu, ödemesi yapılan taksitli ticari kredinin taksitlerinin tümünün vadesinin geçmiş olduğu, davalı asıl borçlu şirket bakımından muaccel hâle geldiği, ödemeler tamamlanarak kredi borcu kapandıktan sonra asıl borçluya herhangi bir bildirimde bulunulmadığı anlaşılmakta ise de; davacı müteselsil kefilin yaptığı ödemelerden sonra davalı asıl borçlu şirket tarafından yapılmış herhangi bir taksit ödemesi (mükerrer ödeme) bulunmamakta olup az yukarıda sözü edilen yasal düzenlemeler ( TBK 597/1-2) uyarınca rücu hakkının sona ermediği, bir başka deyişle, davacı müteselsil kefil ...'ın usulüne uygun olarak bildirimde bulunmamış olmasının, davalı asıl borçlu şirketin, dava dışı alacaklı bankaya ödeme yapmasına (mükerrer ödemeye) yol açmadığı, bu nedenle, ödeme yapan müteselsil kefilin rücu hakkını kaybetmemiş olduğu açıktır. Bu hususa ilişkin davalılar istinafı da yerinde görülmemiştir.
 
 ## Ankara BAM 21. HD 2025/417 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149382000)
 
 Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, alacağın muaccel olmadığını, davacı bankanın kullandırılan kredinin vade tarihini beklemeden hesabı kat edip takip başlattığını, davalıların kredi taksitlerini ödemede temerrüde düşmediklerini, 1603 7820602 nolu 1.570.000-TL bedelli kredinin ilk taksidinin 22/02/2019 olduğunu, kat ihtarnamesinin ise 14/02/2019 tarihinde gönderildiğini, diğer yandan kat ihtarnamesine konu edilen diğer kredi borçlarının Haziran 2019 ayına kadar ödemesinin yapılabilmesi amacıyla davalı ... Seyahat ...
 
@@ -190,6 +204,8 @@ Dava; genel kredi sözleşmesinden kaynaklanan rücuen alacağın tahsili için 
 Taraflar arasında davacının, dava dışı banka ile davalı arasında akdedilen genel kredi sözleşmesinde müteselsil kefil olduğu, taşınmazı üzerinde ipotek tesis edildiği, kredi hesabı kat edilmeden krediye yönelik bankaya ödemeler yapıldığı, davacının kefil sıfatıyla ödediğini bildirdiği miktarların tahsili için davalı aleyhine icra takibi başlatıldığı hususlarında herhangi bir ihtilaf bulunmamaktadır.
 
 ## İstanbul BAM 14. HD 2024/315 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010706800)
 
 Dava, kefalet sözleşmesi nedeniyle ödenen asıl borçluya ait borç nedeniyle, alacaklı bankanın haklarına halef olunmasına rağmen, davalı bankanın alacağın teminatı olan rehin hakkını davacıya devretmemesi nedeniyle uğranılan zararın tazmini talebine ilişkindir. İlk derece mahkemesince yapılan yargılama sonucunda davanın reddine karar verilmiş; bu karara karşı, davacı vekilince, yasal süresi içinde istinaf başvurusunda bulunulmuştur.İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Davacı ... Limited Şirketi ile ... arasında düzenlenen Beyoğlu .... Noterliğinin 15.05.2019 tarihli alacağın devri sözleşmesiyle dava dosyasındaki alacağın tamamı devir edilmiştir. Davalı banka ile dava dışı borçlu ... Tic. AŞ arasında düzenlenen 03.05.2007 tarihli ve 2.000.000 TL bedelli genel kredi sözleşmesi davacı tarafından müşterek borçlu ve müteselsil kefil olarak imzalanmıştır. Sözleşmede davacı dışında ... ve ... da kefil olarak yer aldığı anlaşılmıştır. Genel kredi sözleşmesi kapsamında, dava dışı ... ait ... Mahallesi ... ada ... parselde bulunan taşınmaz davalı banka lehine ... Tic.
 AŞ'nin asaleten ve kefaleten doğmuş ve doğacak kredi borçları için 1.187.540,00 TL bedelle ve % 75 yıllık faizle birinci dereceden ipotek edilmiştir. Resmî senedin birinci maddesinde, ipoteğin doğmuş veya doğacak borçlar için verildiği açıklanmıştır. Genel kredi sözleşmesinden kaynaklanan alacağın ödenmemesi üzerine bankaca keşide edilen Beyoğlu ... Noterliğinin 17.09.2010 tarihli ihtarıyla hesap kat edilmiştir. Kat ihtarında toplam 297.987,87 TL nakdî kredi borcunun 24 saat içerisinde ödenmesi, 5.730,00 TL çek garanti bedelinin aynı süre içerisinde depo edilmesi istenmiştir.İstanbul ....İcra Müdürlüğünün ... Esas sayılı dosyasında, 05.06.2013 tarihinde ikinci derece ipotek ipotek alacaklısı ... tarafından, ipotek borçlusu ... aleyhine 600.000 TL alacağın tahsili amacıyla ... ilçesi ... Mahallesi ... ada ... parselde kayıtlı taşınmazın üzerinde kurulu ipoteğin paraya çevrilmesi yoluyla takip başlatılmıştır. Taşınmaz yapılan kıymet takdiri sonucu 712.350,00 TL bedelle ihale edilmiştir.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 1. HD 2015/10779 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/139849900)
+
 Dava, çaplı taşınmaza elatmanın önlenmesi isteğine ilişkindir.
 
 Davacı, kayden maliki olduğu 259 parsel sayılı taşınmazın 267.42 m²'sinin davalı tarafından tarım yapılmak suretiyle tasarrufta bulunulduğunu, sözlü uyarılara rağmen müdahalesine devam ettiğini ileri sürerek, elatmanın önlenmesine karar verilmesini istemiştir.
@@ -35,6 +37,8 @@ Hâl böyle olunca; üç kişilik kadastro mühendisi veya kadastro fen memuru s
 Davacının temyiz itirazları yerindedir. Kabulü ile hükmün açıklanan nedenlerle (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 17. HD 2015/10620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/126320800)
 
 Davacı vekili, davalıların işleteni ve sürücüsü olduğu çekicinin davacılar İlknur ve B. N.r’un babası Bayram idaresinde bulunan araca çarptığını, kazada davacıların babası Bayram ve annesi Yasemin’in vefat ettiğini, davacılar Muharrem ve Hanife’nin Yasemin’in anne ve babası olduğunu belirterek fazlaya ilişkin hakları saklı kalmak üzere B. N. için babasının vefatı nedeniyle 29.000,00-TL maddi, 15.000,00-TL manevi, annesinin vefatı nedeniyle 1.000,00-TL maddi, 15.000,00-TL manevi, Muharrem ve Hanife için ayrı ayrı kızlarının ölümü nedeniyle 15.000,00-TL damatlarının ölümü nedeniyle 5.000,00-TL manevi tazminatın davalılardan tahsiline karar verilmesini talep etmiş, davacı İ..
 
@@ -54,6 +58,8 @@ SONUÇ: Davacı İ.. B.. vekilinin, yukarıda açıklanan (1) numaralı bentte a
 
 ## Yargıtay 17. HD 2015/10492 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/126142700)
+
 Davalılar vekili 08.08.2012 tarihinde, müvekkillerden Ü.. Y.. adına kayıtlı olan ve diğer müvekkil H..
 
 …
@@ -71,6 +77,8 @@ Dava, trafik kazasından kaynaklanan maddi tazminat istemine ilişkindir.
 SONUÇ: Yukarıda açıklanan nedenlerle davalılar Ü.. Y.. ve H.. Y.. vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2015/10114 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/141853200)
 
 Davacı vekili dava dilekçesinde; davalı Ankara İl Özel İdaresinin mülkiyetinde bulunan Modern Çarşı isimli binanın 24.12.2003 tarihinde yandığını, yangından dolayı çarşı içindeki iş yerlerinin önemli ölçüde hasar gördüğünü, bir çok iş yeriyle birlikte müvekkilinin kiracı olarak ticari faaliyetini sürdürdüğü ..../... numaralı iş yerindeki malların da yanarak kullanılamaz hale geldiğini, müvekkilinin yangından sonra ticari faaliyetlerini yürütemediğini, bundan dolayı kar kaybına uğradığını, başka bir işyerinde faaliyetini sürdürebilmek için bir takım masraflar yaptığını belirterek; yanan emtia, demirbaş ve malzeme bedelleri için 40.000,00 TL ve dolaylı zararlara ilişkin olarak da 20.000,00 TL olmak üzere toplam 60.000,00 TL'nin olay tarihinden itibaren işleyecek reeskont faiziyle birlikte tüm davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, 03.07.2012 günlü oturumda davalı Bedaş hakkındaki davayı atiye terkettiklerini bildirmiştir.
 
@@ -92,11 +100,15 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 18. CD 2015/10098 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/123225400)
+
 23/05/2013 tarihli bilirkişi raporu ile 24/12/2012 tarihli bilirkişi raporu arasında suça konu kapalı alanların yapım tarihinin farklı olarak belirlenmesi karşısında, bina komşuları kamu tanığı olarak dinlenip, inşaatın 12.10.2004 tarihinden sonra yapılıp yapılmadığı konusunda görgülerinin sorulması, binaya ait elektrik, su ve telefon aboneliklerine ile numarataj belgesi ve emlak vergisi kayıtlarının getirtilip dosya içerisine konulması, kuşkuya yer bırakmayacak şekilde yeni bir teknik bilirkişi marifetiyle yeniden ayrıntılı rapor tanzimi, bilirkişi raporları arasındaki çelişkinin giderilmesi ile tüm kanıtlar birlikte değerlendirilerek sonucuna göre sanığın hukuksal durumunun belirlenmesi gerektiği gözetilmeden, eksik inceleme ve yetersiz gerekçeyle beraat kararı verilmesi, …
 
 Kanuna aykırı ve katılan ... Başkanlığı vekilinin temyiz nedenleri yerinde görüldüğünden tebliğnameye aykırı HÜKMÜN BOZULMASINA …
 
 ## Yargıtay 1. HD 2015/8989 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/141049300)
 
 Dava, çaplı taşınmaza elatmanın önlenmesi isteğine ilişkindir.
 
@@ -116,6 +128,8 @@ Davalının temyiz itirazı açıklanan nedenlerle yerindedir. Kabulü ile hükm
 
 ## Yargıtay 3. HD 2015/8538 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/142294800)
+
 Davacı vekili, dava dilekçesinde; 09/10/2011 tarihinde yüksek gerilim hattından elektrik telinin kopması neticesinde çıkan yangın nedeniyle; davacıya ait meyve bahçesindeki meyve ağaçları, ağaç üzerindeki meyveler ve sulama tesisatının zarar gördüğünü; davacının kusurunun bulunmadığını, yangın nedeniyle İtfaiyeye ve İlçe Jandarma Komutanlığına gerekli ihbar ve şikayetlerin yapıldığını; elektrik hattında arıza olduğunu, gerekli bakım ve gözetimin yerine getirilmediğini; zararla ilgili Sincan 2.
 
 …
@@ -132,6 +146,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 20. HD 2015/7416 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/129737100)
+
 Davacı Hazine, zilyetlik koşullarının oluşmadığı devletin hüküm ve tasarrufu altında olan yerlerin kazandırıcı zamanaşımı ile iktisap edilemeyeceği iddiasıyla, tesbitin iptali ile ... adına tesbit ve tescili istemiyle dava açmıştır.
 
 Mahkemece, taşınmazın evveliyatının orman olması sebebi ile açılan davanın kabulü ile yapılan tespitin iptaline, ... ili ... ilçesi ... köyü 102 ada 553 parsel nolu taşınmazın orman niteliği ile ... adına kayıt ve tesciline karar verilmiş; hüküm, davalı ... vekilinin tarafından esasa yönelik olarak temyiz edilmiştir.
@@ -146,12 +162,16 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davalı ... vekilinin temyiz itirazlar
 
 ## Yargıtay 19. CD 2015/6340 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/125452200)
+
 Öncelikle suça konu faturaların onaylı suretleri getirtilip incelenmesi, faturaların mevcut olmadığının ya da kanunda öngörülen şekil şartlarını taşımadığının tespiti halinde beyannameye fatura eklenmesinin zorunlu olmaması nedeniyle sanığın gerçeğe aykırı beyanname vermesi şeklinde gerçekleşen eyleminin özel usulsüzlük cezasını gerektireceği, faturaların mevcut ve şekil şartlarını haiz olduğunun tespiti halinde ise; kullanıldığı ve sahte olduğu iddia edilen faturayı düzenleyen firmalar hakkında sahte fatura düzenlemek suçundan açıldığı belirtilen davaların akibeti araştırılarak mümkün olması halinde birleştirilmesi, aksi halde dava dosyasının özetinin duruşma tutanağına geçirilip, bu davayı ilgilendiren ve sahteliği belirleyen delillerin onaylı örneklerinin dava dosyasına intikal ettirilmesi, bilirkişi raporları arasındaki çelişkinin giderilmesi amacıyla dosyanın yeniden alanında uzman bilirkişi heyetine tevdii edilerek faturaları düzenleyen firmalar ile sanığa ait şirketin ticari defter ve belgeleri üzerinde karşılaştırmalı inceleme yaptırılması ve şirketin muhasebe işlerini yürüten kişi ya da kişilerin de tanık sıfatıyla dinlenilmesinden sonra sanığın hukuki durumunun takdiri
 gerekirken bilirkişi raporları arasındaki çelişki giderilmeden ve hangi rapora üstünlük tanındığı da karar yerinde tartışılmadan eksik kovuşturma ve yetersiz gerekçe ile sanığın beraatine karar verilmesi, …
 
 Kanuna aykırı ve katılan vekilinin temyiz nedenleri yerinde görüldüğünden tebliğnameye aykırı olarak, HÜKMÜN BOZULMASINA …
 
 ## Yargıtay 6. HD 2015/4981 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/147021200)
 
 Dava, kira bedelinin tesbiti istemine ilişkindir.
 
@@ -166,6 +186,8 @@ Mahkeme gerekçesinde hukukçu bilirkişi raporu dikkate alınmadan ilk iki rapo
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2015/4490 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/143281300)
 
 Davacı vekili, dava dilekçesinde; müvekkilinin, davalı kurumun abonesi olduğunu; elektriğinin kesilmesi üzerine, enerji affından faydalanmak için, davacı kuruma başvurduğunu; buna rağmen, davalı kurumca, müvekkiline çıkarılan elektrik borcunun olması gerekenden oldukça fazla olduğunu ileri sürerek; müvekkilinin, fazladan istenen 27.926,99 TL borçtan dolayı sorumlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -185,11 +207,15 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 21. CD 2015/4313 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/126911000)
+
 Kiralayan olan katılanların kira alacaklarının ödenmemesi nedeniyle sanıklar hakkında icra takibi başlattıkları, olay tarihinde sanıkların kira bedeli ödenmediği halde ödenmiş gibi makbuz düzenleyerek İzmir 4. İcra Mahkemesine sunmak suretiyle özel belgede sahtecilik suçunu işlediklerinin iddia olunması, alınan bilirkişi raporlarında önce imza, sonra da yazı ve rakamların grafolojik olarak incelenmesi neticesinde adlarına atfen atılan imzaların şikayetçilerin eli ürünü olduğunun ve makbuzlarda silinti, kazıntı, ekleme veya tahrifatın bulunmadığı bildirilmiş ise de, temyiz dilekçesi ekinde sunulan İcra mahkemesince aldırılan 22/03/2013 tarihli Adli Tıp Kurumu Başkanlığının raporunda "söz konusu makbuzlarda miktar kısmında farklı kalemle ekleme yapıldığı, farklı kalemle yazıldığı belirtilen bölümlerin birlikte ve sırası dahilinde yazılmamış olduğunun tespit edilmesi karşısında; 3 kişilik uzman bilirkişi kurulundan yeniden rapor aldırılıp raporlar arasındaki çelişkinin giderilmesi, sonucuna göre sanıkların hukuki durumunun takdir ve tayini gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi, …
 
 Yasaya aykırı, katılanlar vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK'nun 321. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 23. CD 2015/3386 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/188269100)
 
 Sanık hakkında icra edilen soruşturma ve kovuşturma işlemleri neticesinde sanığın söz konusu su deposunda hangi tarihlerde bekçi olarak görev yaptığının açık bir şekilde tespit edilmediği, yürütülen soruşturma kapsamında aldırılan iki bilirkişi raporunda söz konusu su deposunun bulunduğu yerde meydana gelen elektrik kesinti süreleri ile bu kesinti sırasında devreye giren jeneratörün harcadığı mazot miktarına ilişkin yeknesaklık bulunmasına karşın, elektrik kesintisinin meydana geldiği tarihler hususunda her iki rapor arasında farklılık bulunduğu, yine tanık olarak dinlenen belediye çalışanı ...’ın bazı zamanlarda mazotu depoya götürecek aracın mazotu kalmadığından su deposunda bulunan jenaratöre götürmek üzere teslim alınan mazottan yaklaşık 50 litreyi kendi araçlarına koyduklarını beyan ettiği, bu bilgiler ışığında gerçeğin kuşkuya yer vermeyecek şekilde tespiti bakımından öncelikle sanığın söz konusu su deposunda hangi tarihlerde bekçi olarak görev yaptığının, görev yaptığı süre içerisinde sanığa teslim edilen mazot miktarının, bu dönem içerisinde meydana gelen elektrik kesintisi süresi ile bu sürelerde jeneratör tarafından sarf edilen mazot miktarının, yine sanığın görev yaptığı
 su deposuna mazot taşıyan araçlar için kullanılan mazot miktarının tespiti ile yukarıda içeriklerinden bahsedilen bilirkişi raporları arasındaki çelişkin giderilmesinden sonra sanığın hukuki durumunun tayin ve takdirinin gerektiği gözetilmeden eksik incelemeyle yazılı şekilde hüküm verilmesi, …
@@ -200,11 +226,15 @@ Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görül
 
 ## Yargıtay 13. CD 2015/2907 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/166504400)
+
 Sanığın aşamalarda suçlamayı reddeden ve suça konu abonelik sözleşmesinin bulunmadığı yönündeki savunmaları ile ...Cumhuriyet Başsavcılığının 2013/10274 soruşturma sayılı dosyasında ... Abonelik Sözleşmesindeki yazı ve imzaların sanığın eli ürünü olmadığı yönündeki bilirkişi raporu karşısında; ... Cumhuriyet Başsavcılığının 2013/10274 soruşturma sayılı dosya akıbetine göre dosyanın ilgili yerden getirtilip Yargıtay denetimine imkan verecek şekilde incelenmesi ve dosyadan esasa etkili sayfaların onaylı suretleri dosyaya eklenip, ayrıca bilirkişi raporları arasındaki çelişkiyi gidermek için Adli Tıp Kurumu Başkanlığından rapor alınıp tüm deliller birlikte değerlendirilerek sonucuna göre sanığın hukuki durumunun belirlenmesi gerektiğinin gözetilmemesi, …
 
 Bozmayı gerektirmiş, sanık ...'nın temyiz istemi bu itibarla yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye aykırı olarak BOZULMASINA …
 
 ## Yargıtay 11. HD 2015/2819 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/166685500) ⚠ Bedesten künyesindeki karar tarihi (02.03.2015) metindeki hüküm tarihiyle (23.02.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili, müvekkili şirket tarafından ... ilçesinden İtalya'nın ... şehrine gönderilen emtianın, davalı şirkete ait araçlarla taşınması sırasında araçların soğutma sisteminden kaynaklanan sorun nedeniyle hasara uğradığını, hasar bedelinin tahsili amacıyla başlatılan icra takibine davalı tarafça itiraz edildiğini, haksız itiraz nedeniyle takibin durduğunu ileri sürerek, itirazın iptali ile %40'tan aşağı olmamak üzere icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
 
@@ -224,6 +254,8 @@ SONUÇ: (1) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz ist
 
 ## Yargıtay 1. HD 2015/2403 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/128908600)
+
 Dava, el atmanın önlenmesi,yıkım ve ecrimisil isteğine ilişkindir.
 
 Davacı, kayden paydaşı olduğu 325 parsel sayılı taşınmazın bir kısmına davalının 8 yıldan beri haksız olarak müdahale ederek zeytin ve incir ağacı diktiğini ileri sürerek eldeki davayı açmıştır.
@@ -239,6 +271,8 @@ Hâl böyle olunca, öncelikle davaya hangi dönemler için ne kadar ecrimisil i
 Davalının temyiz itirazları bu sebeple yerindedir. Kabulüyle, hükmün açıklanan nedenlerle (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'un 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 1. HD 2015/2368 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/128914700)
 
 Dava, itirazın iptali isteğine ilişkindir.
 
@@ -256,6 +290,8 @@ Tarafların temyiz itirazları yerindedir. Kabulü ile, hükmün açıklanan ned
 
 ## Yargıtay 17. HD 2015/2264 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/189577000)
+
 Davacılar vekili, davalıların işleteni, sürücüsü ve trafik (ZMSS) sigortacısı oldukları araçların karıştığı trafik kazasında davacılar ... ile ...'nın oğlu, diğer davacıların kardeşleri olan ...'in vefat ettiğini ileri sürerek, ıslahla birlikte davacı baba için 20.800,10 TL, davacı anne için 30.333,49 TL destekten yoksun kalma tazminatının tüm davalılardan, davacı baba ve anne için 25.000,00'er TL, diğer davacı kardeşler için ise 10.000,00'er TL manevi tazminatın ise sigorta şirketi dışındaki davalılardan faiziyle tahsiline karar verilmesini talep etmiştir.
 
 Davalı Satılmış ile diğer davalılar vekilleri, ayrı ayrı davanın reddini savunmuştur.
@@ -272,6 +308,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalılar vekillerini
 
 ## Yargıtay 19. HD 2015/2091 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/396781500)
+
 Mahkemece davanın kısmen kabulüne yönelik olarak verilen 03/11/2010 tarihli ilk hüküm taraf vekillerinin temyizi üzerine Dairemizin 26/01/2012 tarihli kararı ile bozulmuştur. Hükmüne uyulan 2011/10196 E.- 2012/862 K. sayılı bozma ilamında; "...Mahkemece daha önceki bozma ilamına uyularak 25.02.2009 tarihinde bilirkişi kurulundan rapor alınmış olup, bu rapora taraf vekilleri tarafından itiraz edildiğinden mahkemece itirazlar yerinde görülerek yeni bir bilirkişi kurulundan rapor alınmasına karar verilmiştir.
 
 …
@@ -285,6 +323,8 @@ Mahkemece bankacılık konusunda uzman bilirkişi ya da 3 kişilik bilirkişi he
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/1099 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/172726400)
 
 Davacı, davalıya ihale söleşmesi uyarınca yemek hizmeti veren dava dışı ....'nin eylül 2007 tarihinde edimini yerine getirmemesi üzerine, davalının teklif almak suretiyle kendisinden ekmek satın aldığını, ekmek bedellerinin kısmen ödendiğini, bakiye alacağın ödenmemesi üzerine başlattığı icra takibine itiraz edildiğini ileri sürerek itirazın iptalini, %40 tazminata karar verilmesini istemiştir.
 

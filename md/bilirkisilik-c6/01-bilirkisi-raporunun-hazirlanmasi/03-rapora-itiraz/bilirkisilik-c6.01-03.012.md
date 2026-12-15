@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2012/1834 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810935900)
+
 Davalı temsilcisi, şirket tarafından kullanılan elektriğin düzenli olarak ödendiğini, takibe konu bir borcun olmadığını bildirerek davanın reddini savunmuştur.
 
 Mahkemece, toplanan delillere ve bilirkişi raporuna göre davanın kısmen kabulü ile, Beyoğlu 5. İcra Müdürlüğü'nün 2008/5721 E.
@@ -36,6 +38,8 @@ SONUÇ: Yukarıda (1-2) nolu bentlerde açıklanan nedenlerle hükmün davacı y
 
 ## Yargıtay 7. HD 2012/1274 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106784600)
+
 Dava haksız fiilden kaynaklanan maddi tazminat alacağının tahsili istemine ilişkindir.
 
 …
@@ -45,6 +49,8 @@ O halde mahkemece gerçek zarar miktarının belirlenmesi için ayrıca bilirki�
 Mahkemece böylesine bir araştırma ve soruşturma yapılmaksızın, eksik araştırma ve soruşturma ile yazılı şekilde hüküm kurulması isabetsiz, davalı tarafın temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün (2) numaralı bentte açıklanan nedenlerle davalı taraf yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/1236 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/530261700)
 
 Davacı vekili, müvekkilinin davalı kooperatifteki ortaklığından 18.02.2008 tarihli ihtarname ile istifa ettiğini, ayrıldığı yıl bilançosunun onaylandığını, aidat alacağının muaccel hale geldiğini, müvekkilinin ayrıldığı yıla ait genel kurulun 05.04.2009 tarihinde yapıldığını, kooperatifçe 3 yıl erteleme kararı verilmiş ise de müvekkili yerine ortak kaydedildiği gibi erteleme kararının usulüne uygun bir karar olmadığını ileri sürerek, şimdilik 10.000,00.TL aidat alacağının tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -61,6 +67,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin 
 
 ## Yargıtay 11. HD 2011/17020 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039427000)
+
 Davacı vekili, davacı şirketin Türkiye'de ve dünyanın 97 ülkesinde 1-42. sınıfları kapsayan eşya ve hizmetler için tescilli İKEA+Şekil markasının maliki olduğunu, davalı adına 6, 8, 17, 19, 20 ve 24. sınıflarına dahil emtialar için "YAĞMUR", 20. sınıfa dahil emtialar için "ALMİNA", "SİERRA", "GRANADA" markaları tescilli olduğunu ancak davalının 556 sayılı KHK'nın 14. maddesine uygun bir kullanımının bulunmadığını ileri sürerek bu markaların tüm emtialar yönünden 556 s. KHK 14, 42/c maddeleri uyarınca hükümsüzlüğüne karar verilmesini talep etmiştir.
 
 Davalı vekili davanın reddini savunmuştur.
@@ -76,6 +84,8 @@ Bu bakımdan mahkemece, davacı vekilinin YAĞMUR markası ile ilgili olarak 2. 
 SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle davacı vekilinin sair karar düzeltme itirazlarının HUMK 442.maddesi uyarınca REDDİNE, 2 nolu bentte açıklanan nedenlerle davacı vekilinin karar düzeltme itirazlarının HUMK' nun 442.maddesi uyarınca kabulü ile Dairemizin 25.01.2011 gün 2009/9903 esas 2011/1153 karar sayılı ilamındaki bozma nedenlerine ilaveten yerel mahkeme hükmünün yukarıda 2 nolu bente açıklanan nedenlerle de davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2011/15087 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034627000)
 
 Davacı vekili, müvekkili şirkete makine kırılması poliçesi ile sigortalı bulunan vincin, sigorta ettiren tarafından davalı Arter Ltd. Şti'ne kiraya verildiğini ve İzmir ili Aliağa İlçesi'nde bulunan TÜPRAŞ A.Ş.'ne ait dolum tesislerinde yapılan çalışma sırasında denize devrildiğini, (103.500) Euro hasar bedelinin sigorta ettirene ödendiğini, zarardan davalıların sorumlu olduğunu ileri sürerek, anılan meblağın temerrüt faiziyle birlikte davalılardan müteselsilen tahsilini talep ve dava etmiştir.
 
@@ -95,6 +105,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalılar ... İn
 
 ## Yargıtay 17. HD 2011/5259 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792086400)
+
 Davacı vekili, müvekkili şirkete kasko sigortalı araçta meydana gelen 22.884 TL hasar bedelinin sigortalıya ödendiğini, davalı sürücünün olayda asli ve tam kusurlu olduğunu davalı aracının trafik sigortasından 6.000 TL tahsil edildiğini belirterek bakiye 16.884 TL.nin ödeme tarihinden işleyecek yasal faizi ile davalılardan tahsilini talep etmiştir.
 
 Davalılar vekili kusuru kabul etmediğini olayda davacıya sigortalı araç sürücüsünün tamamen kusurlu olduğunu aynı olaya ilişkin Gömeç Asliye Ceza Mahkemesinin 2007/86 Esas sayılı dosyasında açılan davanın derdest olduğunu ve sonucunun beklenmesinin gerektiğini belirterek davanın reddini savunmuştur.
@@ -108,6 +120,8 @@ Bu durumda mahkemece, Asliye Ceza Mahkemesinin 2007/86 Esas sayılı dava dosyas
 SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle davacı ... Oyak Sigorta A.Ş vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA ve peşin alınan harcın istek halinde temyiz eden davacı ... şirketine geri verilmesine 26.5.2011 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 11. HD 2011/4247 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021092200)
 
 Davacı vekili, davalı tarafından sel ve su baskını rizikolarına karşı sigortalanan müvekkiline ait petrol istasyonunda meydana gelen sel nedeniyle oluşan hasara ilişkin tazminatın talep edilmesine rağmen davalı tarafından ödenmediğini ileri sürerek, 72.935,76 YTL’nin olay tarihinden itibaren yasal faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
 
@@ -129,6 +143,8 @@ SONUÇ: Yukarıda 1, 2, 3, ve 4 nolu bentlerde açıklanan nedenlerle davalı ve
 
 ## Yargıtay 11. HD 2011/2198 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016423800)
+
 Davacı vekili, müvekkili şirkete sigortalı bulunan işyerinde elektrik direğinden dükkanlara giden tellerin şase yapması sonucu çıkan kıvılcımlar nedeniyle meydana gelen yangında oluşan 62.844,49 YTL hasar bedelinin müvekkili tarafından sigortalıya ödendiğini ileri sürerek, anılan miktarın faiziyle birlikte davalıdan rücuan tahsilini talep ve dava etmiştir.
 
 Davalı vekili, davaya konu yangının iç tesisattaki bir sorundan kaynaklandığını, bu nedenle müvekkilinin sorumlu olmadığını savunarak, davanın reddini istemiştir.
@@ -145,6 +161,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 19. HD 2010/11587 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/815361500)
+
 Davacı vekili, müvekkilinin davalıya iki adet vinç kiraladığını, 90 tonluk vinç için günlük (8 saat) 1000 USD, 300 tonluk vinç için günlük (8 saat) 3000 USD olmak üzere toplam 4000 USD günlük 8 saat üzerinden kira bedelinin ödeneceğinin kararlaştırıldığını, vinç kiralama piyasasındaki teamüle göre günlük çalışmaların 8 saat üzerinden hesap edildiğini, 8 saati aşan çalışmaların fazla mesai olarak değerlendirildiğini, kira alacağının tahsili için girişilen icra takibine haksız olarak itiraz edildiğini ileri sürerek itirazın iptali ile takibin devamına, %40 tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, taraflar arasında yazılı bir kira sözleşmesinin bulunmadığını, müvekkili firmanın vinçleri ile davacı şirketin vinçlerinin limanda bulunan yükün kaldırılması işinde hep birlikte çalıştığını, işin parça başı iş olarak alındığını ve kabul edildiğini, müvekkilinin kusuru olmadan meydana gelen iş kazası nedeniyle adli makamların soruşturma başlattığını, bundan dolayı vinçlerin olay mahallinde kaldığını, bu süre zarfında vinçler 24 saat çalışmış gibi fahiş kira bedeli talep edilmesinin doğru olmadığını, ayrıca söz konusu vinçler için yeniden iş bulma imkanının da araştırılması gerektiğini belirterek davanın reddi ile %40 tazminatın davacıdan tahsili gerektiğini savunmuştur.
@@ -159,6 +177,8 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin öteki
 
 ## Yargıtay 19. HD 2010/4241 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812463500)
+
 Mahkemece, benimsenen bilirkişi raporuna göre davacının ruhsat sahibi olduğu ocakların faaliyete geçmesi ile projenin uygulanabilir olduğu gerekçesiyle davanın kabulüne karar verilmiş, hüküm müdahil alacaklılar vekillerince temyiz edilmiştir.
 
 …
@@ -168,6 +188,8 @@ Bu durumda davacı şirketin mali durumunun iyileştirilmesi ümidi yönünden a
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 1. HD 2010/2993 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78948400)
 
 Mahkemece, iddianın sabit olduğu gerekçesiyle, ecrimisil talebinin kısmen kabulüne karar verilmiştir.
 
@@ -185,6 +207,8 @@ O halde, tarafların temyiz itirazları yerindedir. Kabulüyle, hükmün HUMK.'n
 
 ## Yargıtay 17. HD 2009/2423 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868803400)
+
 Davacı vekili dava dilekçesinde, davalı şirket nezdinde kasko sigortası bulunan müvekkiline ait aracın karıştığı trafik kazası sonucunda ağır şekilde hasarlandığını, davalı şirkete olayın ihbarına rağmen araç bedelinin ödenmediğini belirterek fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 31.000.-YTL araç bedelinin olay tarihinden işleyecek reeskont faizi ile davalıdan tahsilini talep etmiştir.
 
 Davalı vekili, müvekkili şirketçe görevlendirilen eksper raporuna göre sigortalı araçtaki hasarın sigortalının iddia ettiği yerde ve şekilde meydana gelemiyeceğini, davacı aracı ile dava dışı araçtaki hasarların birbiri ile uyuşmadığını, hasar miktarının fahiş olduğunu, dava tarihinden yasal faiz istenebileceğini, hasarın teminat dışı olduğunu belirterek, davanın reddini istemiştir.
@@ -201,11 +225,15 @@ SONUÇ: Yukarıda açıklanan sebeplerle davacı vekilinin temyiz itirazının k
 
 ## Yargıtay 12. HD 2009/1375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/66883400)
+
 Ayrıca BK. 84. maddesine göre yapılacak hesaplamada; dosyada alınan bilirkişi raporuna taraf itirazları değerlendirilerek gerekirse bilirkişiden ek rapor alınarak denetime elverişli biçimde sonuca gidilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2008/4959 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887278600)
 
 Mahkemece yapılan yargılamaya ve toplanan delillere göre taraflar arasında genel kredi sözleşmesi akdedildiği, kredinin cari hesap şeklinde işlediği ve ödeme ile kefillerin sorumluluğunun ortadan kalkmadığı gerekçesiyle 3.744.014,67 YTL.nin tahsilde tekerrür olmamak kaydıyla iflas masalarına yazılmasına; davalı ...’ın itirazının 1.946.341,50 USD üzerinden iptaline karar verilmiş; hüküm davalılar vekillerince temyiz edilmiştir.
 
@@ -215,6 +243,8 @@ SONUÇ: Yukarıda açıklanan nedenle temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 14. HD 2007/5309 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849569100)
+
 Geçit hakkı kurulması davalarında mahkemenin görevini geçit güzergahı olarak saptanan yerin değeri belirler. Somut olayda, geçit güzergahından 40-50 yaşlarında 10 adet mahsül veren zeytin ağacı bulunduğu bilirkişice saptandığından eldeki davada değer zemin değeri ile kesilmesi zorunlu görülen zeytin ağaçlarının değeri toplamıdır. Ne var ki, bilirkişi zemin için ayrı kesilmesi zorunlu zeytin ağaçları için ayrı bir değer takdir etmemiş, soyut “zeytin ağaçlı tarım taşınmazlarının dekar değerine göre” geçit bedeli takdir etmiştir. Kaldi ki, hükmü temyiz eden davalı bilirkişi raporunun değer biçme yöntemine itiraz etmiş, bu itiraz ek rapor alınarak karşılanmadığı gibi hangi nedenle yerinde görülmediği de karar gerekçesinde açıklanmamıştır.
 
 …
@@ -222,6 +252,8 @@ Geçit hakkı kurulması davalarında mahkemenin görevini geçit güzergahı ol
 SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 15. HD 2003/1919 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16312000)
 
 Öncelikle belirtmek gerekir ki HUMK.nun 368 ve devamı maddelerine dayanılarak yaptırılan delil tesbiti sonucu düzenlenen rapor da Yasanın 374. maddesince asıl dava dosyasının eki sayılırsada, Yasada taraflara tebliğ edilen bu rapora itiraz edilmemişse veya hangi sürede itiraz olunmamışsa raporun kesinleşeceğine dair bir hüküm yoktur. Delil tesbiti yolu ile alınan bilirkişi raporuna itiraz etmemiş olan yan bu itirazını hüküm verilinceye kadar mahkemeye bildirebilir. Kaldı ki, tesbit raporunun iddia ve savunmayı karşılayıp karşılamadığı hüküm kurmaya yeterli olup olmadığını denetleme işi hakime ait bir görevdir. Burada mahkemenin rapora itiraz edilip edilmediğinden önce raporun hükme yeterli olup olmadığına bakması gerekir. Diğer yandan, taraflar bakımından önemli olan defillerini bildirmesi, mevcut bir delile dayanmasıdır. Bildirilerek dayanılmış bir delilin geç ibraz edilmesi onun değerlendirilmesine engel olmaz.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 8. D. 2022/2689 E., 2024/2207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072315300)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -32,6 +34,8 @@ Buna göre, davacı hakkında mahkumiyet kararını veren Ağır Ceza Mahkemesi 
 2\. ...Bölge İdare Mahkemesi .... İdari Dava Dairesinin ...gün ve E:..., K:...sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2022/3403 E., 2024/599 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063455500)
 
 İlk Derece Mahkemesi kararının özeti: …. İdare Mahkemesince verilen … tarih ve E:…, K:
 
@@ -47,6 +51,8 @@ Buna göre, davacı hakkında mahkumiyet kararını veren Ağır Ceza Mahkemesi 
 
 ## Danıştay 8. D. 2019/10070 E., 2021/4730 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/705349900)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -58,6 +64,8 @@ Birliği'nin Savunması: Avukatlık Kanunu'nun 5/1-a maddesinde güveni kötüye
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının ONANMASINA …
 
 ## Danıştay 8. D. 2021/6189 E., 2021/4578 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709270200)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla, davacı hakkında disiplin kovuşturmasına konu eylemi nedeniyle Adalet Bakanlığınca soruşturma ve kovuşturma izinlerinin verilmesi üzerine hizmet nedeniyle güveni kötüye kullanma suçundan açılan ceza davası sonucunda, ...
 
@@ -75,6 +83,8 @@ tarihli ek kararı ile ortadan kaldırılmasına ve kamu davasının düşürül
 
 ## Yargıtay CGK 2022/790 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865599300)
+
 Çoğunluk görüşüne katılmayan Ceza Genel Kurulu Üyeleri ... ve ...; "Sanık ... hakkında Erzurum 1. Ağır Ceza Mahkemesince TCK'nın 247/1, 43/1, 248/2, 62, 53/1-5. maddeleri uyarınca neticeten 3 yıl 5 ay 20 gün hapis ve hak yoksunluğu ile cezalandırılmasına karar verilen olayda; hükmün maliye hazinesi ve sanığın temyizi üzerine Yargıtay 5. Ceza Dairesi tarafından oy çokluğu ile onanmasına karar verildiği, muhalif üyenin eylemin TCK'nın 155/2. maddesindeki güveni kötüye kullanma suçunu oluşturduğu gerekçesiyle karşı oy kullandığı, bu karşı oy doğrultusunda Yargıtay Cumhuriyet Başsavcılığı tarafından eylemin TCK'nın 155/2. maddesindeki hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğu gerekçesiyle CMK'nın 308. maddesi gereğince itiraz kanun yoluna başvurulduğu, Yargıtay Ceza Genel Kurulunca yapılan görüşmede sanığın, katılanın icra marifeti ile tahsil ettiği parasını müvekkiline vermemesi eylemini TCK'nın 155/2. maddesindeki güveni kötüye kullanma suçunu oluşturduğuna oy çokluğuyla karar verilmiş olup bu olayda sanık avukatın eylemini TCK'nın 247. maddesindeki zimmet suçunu oluşturduğu kanaatinde olduğumuzdan Yüksek Yargıtay Ceza Genel Kurulunun çoğunluk görüşüne katılmıyoruz.
 
 …
@@ -82,6 +92,8 @@ tarihli ek kararı ile ortadan kaldırılmasına ve kamu davasının düşürül
 Erzurum 1. Ağır Ceza Mahkemesince verilen 18.03.2014 tarihli ve 271-67 sayılı sanık hakkında zimmet suçundan kurulan mahkûmiyet hükmünün, sanığın eyleminin TCK’nın 155/2. fıkrasında düzenlenen hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğunun gözetilmemesi isabetsizliğinden ve CMK'nın 253. maddesinde 24.10.2019 tarihli Resmî Gazete'de yayımlanarak yürürlüğe giren 7188 sayılı Kanun ile yapılan değişiklik sonucu sanığın eylemine uyan hizmet nedeniyle güveni kötüye kullanma suçunun uzlaştırma kapsamına alınması karşısında, CMK'nın 253. maddesinde belirtilen esas ve usule göre uzlaştırma işlemleri yerine getirildikten sonra sonucuna göre sanığın hukuki durumunun yeniden değerlendirilmesinde zorunluluk bulunması nedeninden BOZULMASINA …
 
 ## Yargıtay CGK 2022/467 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840549900)
 
 Hizmet nedeniyle güveni kötüye kullanma suçundan açılan kamu davasında yapılan yargılama sonucunda sanıklar ... ve . (.) .'nın beraatlerine ilişkin ... 3. Asliye Ceza Mahkemesince verilen 09.05.2016 tarihli ve 277-411 sayılı hükümlerin katılan vekili tarafından temyiz edilmesi üzerine dosyayı inceleyen Yargıtay (Kapatılan) 23.
 Ceza Dairesince 15.12.2016 tarih ve 12403-10779 sayı ile;"Katılanın istikrarlı bir şekilde tüm aşamalarda 'eniştesi olan ...'ın yönlendirmesi sonucu diğer sanık ...'a vekâletname verdiğine' ilişkin beyanları, sanıkların ise birbirlerini tanımadıklarına ve sanık ...'ın da 'katılanın daha önce çalıştığı ... yerini harita ve planlama işi ile ilgili başvurusu nedeni ile tanıdığını, emlakçı ... aracılığı ile ... isimli kişiye suça konu yeri sattığına ve parayı da emlakçı ve ... yerinde bulunan ... ve ...'ın yanında katılanın gönderdiği bir bayana teslim ettiğine' ilişkin savunmaları karşısında, gerçeğin kuşkuya yer bırakmayacak şekilde tespiti bakımından, öncelikle 10.07.2011-19.07.2011 tarihleri arasındaki sanıklar, katılan ve ...'a ilişkin HTS kayıtlarının getirtilerek bu tarihlerde birbirleri ile görüşme yapıp yapmadıkları, dolayısıyla birbirlerini tanıyıp tanımadıklarının tespiti, ayrıca emlakçı ...'in kimlik bilgilerinin tespiti ile tanık sıfatıyla beyanın alınarak 'suça konu taşınmazın satılması talimatının kim tarafından verildiği, sanık ...'ın taşınmazın satımı konusunda herhangi bir müdahalesinin olup olmadığının' sorulması, ayrıca yine ..., ... ve ...'ın tanık sıfatıyla
@@ -95,11 +107,15 @@ b) Sanık ... (...) ... hakkında hizmet nedeniyle güveni kötüye kullanma su�
 
 ## Yargıtay CGK 2019/598 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/553936200)
+
 Üsküdar 3. Noterliğinin 16.05.2006 tarihli ve 43961 yevmiye numaralı sirkülerine göre kooperatifi müşterek imza ile temsil etme yetkisine sahip kooperatif temsilcisi ...'nın sanık ... hakkında aşamalarda şikâyetinin bulunmaması, kooperatif temsilcisi...'in ise kovuşturma aşamasında sanık ... hakkındaki şikâyetinden vazgeçmesi ve CMK’nın 237. maddesinin birinci fıkrasında, mağdur, suçtan zarar gören gerçek ve tüzel kişiler ile malen sorumlu olanların, ilk derece mahkemesindeki kovuşturma evresinin her aşamasında hüküm verilinceye kadar şikâyetçi olduklarını bildirerek kamu davasına katılabileceklerinin düzenlenmesi nedeniyle, kooperatif temsilcileri... ve ...'nın sanık ... hakkında yürütülen kamu davasına katılmalarının mümkün olmaması ve CMK’nın 234. maddesinin birinci fıkrasının (b) bendinde düzenlenen davaya katılmış olma koşuluyla davayı sonuçlandıran kararlara karşı kanun yoluna başvurma hakkına sahip olma koşulunun gerçekleşmemesi karşısında vekilin de bu haktan yararlanamaması karşısında, katılan kooperatif vekilinin sanık ... hakkında verilen hükmü temyiz etme hakkının bulunmadığı kabul edilmelidir.
 
 TCK’nın 73. maddesinin beşinci fıkrasının, “İştirak halinde suç işlemiş sanıklardan biri hakkındaki şikâyetten vazgeçme, diğerlerini de kapsar” şeklinde düzenlenmesi, anılan madde başlığının “Soruşturulması ve kovuşturulması şikâyete bağlı suçlar” olması, şikâyetten vazgeçmenin sirayetinin; suçun takibinin şikâyete bağlı suçlardan olması ve suçun iştirak hâlinde işlenmesi şartlarına bağlı bulunması, uyuşmazlık konusu olayda sanık ... ve Nidai hakkında zimmet suçundan kamu davasının açılması, Yerel Mahkemece sanık ...’ın eyleminin hizmet nedeniyle güveni kötüye kullanma, sanık ...’nin eyleminin ise güveni kötüye kullanma suçunu oluşturduğunun kabul edilmesi karşısında anılan kooperatif temsilcileri... ve ...’nın sanık ... hakkındaki şikâyetlerinden vazgeçmelerinin sanık ...’a sirayet etmeyeceği anlaşılmakla, katılan kooperatif vekilinin sanık ... hakkında verilen hükme yönelik temyiz isteminin reddine karar verilmesi gerektiği sonucuna varılmalıdır.
 
 ## Yargıtay CGK 2017/521 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/456723800)
 
 Avukat olan sanığın İzmir 11. Noterliğinin 12.05.2005 tarihli ve 11861 yevmiye numaralı vekaletnamesinde ahzu kabz yetkisi bulunmadığı hâlde İzmir 22. İcra Müdürlüğünün 2007/4204 esas sayılı dosyasından 26.02.2007 tarih ve 242 sayılı reddiyat makbuzu ile kendisine 156.824,82 Lira ödeme yapıldığı, sanığın ahzu kabz yetkisinin olmadığını fark edince aynı gün mahkeme vekalet ücretinin yarısını, faizini ve icra vekalet ücretinin tamamını düştükten sonra, geri kalan kısmı katılan kurum hesabına yatırması biçiminde gerçekleşen olayda; sanığın eyleminin TCK'nun 155/2. maddesinde tanımlanan hizmet nedeniyle güveni kötüye kullanma suçunu oluşturup oluşturmadığı araştırılıp tartışılmadan eksik inceleme ile beraat kararı verilmesi yasal düzenleme ve uygulama ile bağdaşmamaktadır" görüşüyle itiraz kanun yoluna başvurmuştur.
 
@@ -108,6 +124,8 @@ Avukat olan sanığın İzmir 11. Noterliğinin 12.05.2005 tarihli ve 11861 yevm
 Bu itibarla, yerel mahkeme hükmü ile bu hükmün onanmasına ilişkin Özel Daire kararı isabetli olup …
 
 ## Yargıtay CGK 2017/468 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/456661300)
 
 Sanık ...'in nitelikli dolandırıcılık ve hizmet nedeniyle güveni kötüye kullanma suçlarından ikişer kez, sanıklar ... ve ...'nın nitelikli dolandırıcılık suçundan ayrı ayrı üçer kez cezalandırılmaları istemiyle açılan kamu davalarında yapılan yargılama sonucunda, sanık ... hakkında; katılan ...'e yönelik olarak dolandırıcılık ve hizmet sebebiyle güveni kötüye kullanma suçlarından kamu davası açıldığı kabul edilerek suçun anneye karşı işlendiği gerekçesiyle 5237 sayılı TCK'nun 167/1-b maddesi uyarınca ceza verilmesine yer olmadığına, katılanlar ... ve ...'in sanık ... ile birlikte hareket eden ... hakkında şikâyetçi olmadıkları ve şikâyetten vazgeçmenin sirayet edeceği gerekçesiyle 2007 yılı öncesi eylemlerle ilgili olarak açılan kamu davasının 5237 sayılı TCK'nun 73/5. maddesi delaletiyle 73/4. maddesi uyarınca düşmesine,.....'den ölümünden önce aldığı vekaletnameye istinaden adı geçenin ölümünden sonra İsviçre'de bulunan bankalardaki hesaplarından para çektiği yönündeki iddiayla ilgili olarak süresinde şikâyette bulunulmadığından bahisle açılan kamu davasının TCK'nun 73 ve CMK'nun 223/8. maddeleri uyarınca düşmesine, katılan ...'in Langtry Trust Company (Cannel Izlands) Ltd.
 Şti.'ndeki hisselerini B grubu, kendi hisselerini A grubu hâline dönüştürdüğü iddiasıyla ilgili olarak, hizmet sebebiyle güveni kötüye kullanma ve dolandırıcılık suçları kapsamında mal edinmenin söz konusu olmadığı, aradaki çekişmenin hukuki ihtilaf niteliğinde olduğu gerekçesiyle beraatine, sanık ... hakkında katılan ...'in hisselerinin eksiltildiği iddiası yönünden hizmet sebebiyle güveni kötüye kullanma suçundan kamu davası açıldığı kabul edilerek suç tarihinin 2002 yılı öncesi olduğundan bahisle kamu davasının 765 sayılı TCK'nun 102/4 ve 104/2. maddeleri uyarınca gerçekleşen zamanaşımı nedeniyle ortadan kaldırılmasına, Almanya'da faaliyet gösteren Holder adlı şirketle ....Makine arasındaki teknik bilgi alışverişi konusunda yapılan işlemlerin hukuki işlemler olduğu ve yine adı geçen sanığın 2007 yılı öncesinde gerçekleştirilen diğer eylemlere herhangi bir iştirakinin bulunmadığı gerekçesiyle bu eylemlerden ayrı ayrı beraatine, sanık ...'nın 2007 yılı öncesinde yapılan işlemlerde herhangi bir iştirakinin bulunmadığı gerekçesiyle beraatine, sanık ...'in sabit görülen eylemlerinin hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğu kabul edilerek 5237 sayılı TCK'nun 155/2,
@@ -163,6 +181,8 @@ Yasaya aykırı, sanık müdafiinin temyiz nedenleri bu itibarla yerinde görül
 
 ## Yargıtay 5. CD 2025/14397 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203045900)
+
 33/1. maddesi ve 2797 sayılı Yargıtay Kanunu'nun 1. maddesi de gözetilerek, katılanlar vekillerinin anılan hükümlere yönelik istemlerinin istinaf olarak kabulü ile Bölge Adliye Mahkemesi ilgili Dairesince incelenmesi için bu hususta keza sanıklardan ... hakkında hizmet nedeniyle güveni kötüye kullanma, ... hakkında nitelikli dolandırıcılık, ..., ..., ..., ... ve ... haklarında zincirleme nitelikli dolandırıcılık suçlarından verilen hükmün açıklanmasının geri bırakılmasına dair kararların, 5271 sayılı Kanun'un 231/12. maddesinin karar tarihi itibariyle yürürlükte olan haline göre itiraza tabi olduğu ve temyizi mümkün bulunmadığından aynı Kanun'un 264. maddesi hükmü de gözetilerek katılanlar ... ile ... vekillerinin ve sanıklar ..., ..., ..., ... ile ... müdafiilerinin, sanık ...'ün temyiz taleplerinin itiraz mahiyetinde kabul edilmesi gerektiği ve hükmün açıklanmasının geri bırakılması kararlarına yönelik itirazların ... 4.
 Ağır Ceza Mahkemesinin 2024/12 Değişik iş sayılı Kararı ile incelenerek bu hususta gerekli kararın verildiği anlaşıldığından, dosyanın bu yönlerden mahalline İNCELENMEKSİZİN İADESİNE, Dairemizce de benimsenen Yargıtay Ceza Genel Kurulunun 14.02.2017 tarihli, 2015/5-95 Esas, 2017/71 sayılı ve benzer Kararlarında da belirtildiği üzere "suçtan zarar görme" kavramının "suçtan doğrudan doğruya zarar görmüş bulunma hali" olarak anlaşılması gerektiği, dolaylı veya muhtemel zararların davaya katılma hakkı vermeyeceği, bu kapsamda Hazinenin sanıklar haklarında nitelikli dolandırıcılık, hizmet nedeniyle güveni kötüye kullanma, nitelikli tehdit, kişiler arasındaki konuşmaların dinlenmesi ve kayda alınması, nitelikli tehdit suçuna azmettirme, 6136 sayılı Kanun'a muhalefet, mala zarar verme ve bu suça azmettirme, ..., ... Fabrikası Anonim Şirketi ve Sınırlı Sorumlu ..
 Pancar Ekicileri Kooperatifinin ise sanıklar haklarında nitelikli tehdit, kişiler arasındaki konuşmaların dinlenmesi ve kayda alınması, nitelikli tehdit suçuna azmettirme, 6136 sayılı Kanun'a muhalefet, mala zarar verme ve bu suça azmettirmeden açılan kamu davaları yönünden 5271 sayılı Kanun'un 237. maddesine göre doğrudan zarar görmedikleri ve anılan suçlara ilişkin katılma ve hükümleri temyiz haklarının olmadığı, mahkemece usulsüz olarak verilen katılma kararlarının da temyiz hakkı vermeyeceği, bu itibarla ..., ..., ... Fabrikası Anonim Şirketi ve Sınırlı Sorumlu .. Pancar Ekicileri Kooperatifi vekillerinin bu suçlardan kurulan beraat, mahkumiyet ve düşme hükümlerine yönelik temyiz istemlerinin 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un (5320 sayılı Kanun) 8/1. maddesi de gözetilerek 1412 sayılı Ceza Muhakemeleri Usulü Kanunu'nun (1412 sayılı Kanun) 317.
@@ -173,9 +193,13 @@ Kanuna aykırı, O yer Cumhuriyet savcısının ve katılanlar vekillerinin temy
 
 ## Yargıtay 11. CD 2025/14247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197163600)
+
 Yasaya aykırı, sanığa yüklenen dolandırıcılık suçununun Kanundaki cezasının türü ve üst sınırına göre, 5237 sayılı TCK’nin 66/1-e ve 67/4. maddelerinde öngörülen olağanüstü dava zamanaşımının, suç tarihinden temyiz inceleme tarihine kadar gerçekleştiği, sanık hakkındaki güveni kötüye kullanma suçundan açılan kamu davasının ise 5237 sayılı Kanun 73 üncü maddesinin birinci fıkrası ve 5271 sayılı Kanun’un 223 üncü maddesinin sekizinci fıkrası gereği şikayetin süresinde yapılmadığının tespit edildiği ve bu itibarla katılan vekilinin temyiz nedenleri yerinde görüldüğünden, diğer yönleri incelenmeyen hükümlerin 5320 sayılı Kanun’un 8/1. maddesi gereğince uygulanması gereken 1412 sayılı CMUK’nin 321.
 
 ## Yargıtay 11. CD 2025/13251 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181258700)
 
 Sanık avukat hakkında TCK'nın 155/2. maddesinde yer alan hizmet nedeniyle güveni kötüye kullanma suçundan kamu davası açılıp İlk Derece Mahkemesince bu suçtan 2 yıl hapis ve 2.000,00 TL adli para cezasına hükmedildiği, Bölge Adliye Mahkemesince de esastan ret kararı verildiği, İlk Derece Mahkemesi ve Bölge Adliye Mahkemesince sadece emeklilik işi için verilen paranın TCK'nın 155/2. maddesine temas ettiğinin kabul edildiği, sanığın diğer fillerinin hukuki ihtilaf mahiyetinde olduğunun belirtildiği olayda;
 
@@ -185,11 +209,15 @@ Gerekçe bölümünde açıklanan nedenle sanığın temyiz istemleri yerinde g�
 
 ## Yargıtay 11. CD 2025/12290 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184076600)
+
 Bu kapsamda inceleme konusu soruşturma dosyası değerlendirildiğinde; 1136 sayılı Kanun'un 58... . maddeleri uyarınca, avukatların avukatlık veya Türkiye Barolar Birliği ya da baroların organlarındaki görevlerinden doğan veya görev sırasında işledikleri suçlardan dolayı haklarında soruşturma ve kovuşturma yapılması Adalet Bakanlığının iznine tâbi olup avukat olan şüpheliler hakkındaki şikâyet konusu eylemler bu kapsamda değerlendirilerek, soruşturma izni verilip verilmeyeceğinin takdiri için dosyanın Adalet Bakanlığına gönderildiği, soruşturma izni verilmesini müteakip, atılı hizmet nedeniyle güveni kötüye kullanma suçu yönünden uzlaşmanın sağlandığı gerekçesiyle Bakırköy Cumhuriyet Başsavcılığının 05.06.2023 tarihli ve 2023/36044 Soruşturma, 2023/29775 Karar sayılı kararı ile kovuşturmaya yer olmadığına dair karar verildiği, bu kararın itiraz edilmeden kesinleşmesi sonrası Bakırköy Cumhuriyet Başsavcılığının 22.02.2024 tarihli yazısı ile sehven karar verildiği belirtilerek, bahse konu kovuşturmaya yer olmadığına dair kararın kaldırılmasının talep olunduğu, Bakırköy 3.
 Sulh Ceza Hakimliğinin 23.02.2024 tarihli ve 2024/1709 Değişik İş sayılı kararı ile de "...CMK 172/2 maddesinde düzenlenen şartın talep içeriğinde bulunmadığı, KYOK kaldırılmasını gerektirir yeni delilden bahsedilmediği..." gerekçesiyle talebin reddine karar verildiği belirlenerek yapılan incelemede; her ne kadar soruşturma izni verilmesini müteakip gerekli işlemler yapıldıktan sonra dosyanın kovuşturma izni bakımından yeniden Adalet Bakanlığına gönderilmesi ve sonucuna göre bir karar verilmesi yerine, genel hükümler uyarınca kovuşturmaya yer olmadığına dair karar verilmiş ise de;
 5271 sayılı Kanun'un 172/2. maddesinin, “Kovuşturmaya yer olmadığına dair karar verildikten sonra kamu davasının açılması için yeterli şüphe oluşturacak yeni delil elde edilmedikçe ve bu hususta sulh ceza hâkimliğince bir karar verilmedikçe, aynı fiilden dolayı kamu davası açılamaz“ hükmünü haiz olduğu, aynı Kanun‘un 173. maddesi uyarınca da kovuşturmaya yer olmadığına dair kararlara yönelik yalnızca suçtan zarar görenin itiraz hakkının bulunduğu, 5271 sayılı Kanun'un 172/2. maddesinde belirtilen şartların gerçekleşmesi hali dışında, Cumhuriyet savcısının sehven kovuşturmaya yer olmadığına dair karar verildiğinden bahisle merci Sulh Ceza Hakimliklerinden talepte bulunmasının ve Sulh Ceza Hakimliğinin de Cumhuriyet savcısının talebi üzerine kovuşturmaya yer olmadığına dair kararı kaldırmasının hukuken mümkün bulunmadığı anlaşılmakla; kanun yararına bozma isteminin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 11. CD 2025/11081 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180424400)
 
 15.07.2020 tarihli ve 31186 sayılı Resmî Gazete'de yayımlanarak aynı tarihte yürürlüğe giren 7249 sayılı Kanun'un 10. maddesi ile 1136 sayılı Avukatlık Kanunu'nun (1136 sayılı Kanun) 59. maddesine eklenen 5. fıkra ile avukatların görevlerinden doğan veya görev sırasında işledikleri suçlar nedeniyle verilen bölge adliye mahkemesi ceza dairelerinin kararları hakkında 5271 sayılı Ceza Muhakemesi Kanunu'nun (5271 sayılı Kanun) 286/2. maddesinin uygulanmayacağı hükmünün getirildiği ayrıca 7343 sayılı Kanun'un 15. maddesi ile 1136 sayılı Kanun'a eklenen ve 30.11.2021 tarihinde yürürlüğe giren geçici 24. madde ile de anılan Kanun'un 59/5. maddesinin, bu tarihten itibaren 15 gün içinde talep etmek koşuluyla avukatların görevlerinden doğan veya görev sırasında işledikleri suçlar nedeniyle bölge adliye mahkemesi ceza dairelerince 15.07.2020 tarihinden önce verilmiş kesin nitelikteki kararları hakkında da uygulanmasına olanak sağlandığı ve sanığın Bölge Adliye Mahkemesince verilen karara yönelik incelemeye konu 02.12.2021 tarihli temyiz isteminin 1136 sayılı Kanun'un geçici 24. maddesindeki 15 günlük süre içinde yapıldığı anlaşılmış ise de; sanık hakkında İlk Derece Mahkemesi tarafından
 zimmet suçundan verilen hapis cezasıyla cezalandırılmasına ilişkin mahkumiyet hükmünün Bölge Adliye Mahkemesi tarafından kaldırılarak sanık hakkında hizmet nedeniyle güveni kötüye kullanma suçundan hükmün açıklanmasının geri bırakılmasına karar verildiği, Bölge Adliye Mahkemesi tarafından verilen kararın, karar tarihinde yürürlükte bulanan düzenlemelere göre 5271 sayılı Kanun'un 268/3-e maddesi gereğince itiraza tabi olduğu ve itiraz edilmeksizin kesinleştiği, 1136 sayılı Kanun'un geçici 24. maddesindeki kesin nitelikteki kararlardan olmadığı anlaşıldığından, sanığın temyiz isteminin, 5271 sayılı Kanun’un 298/1.

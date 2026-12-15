@@ -35,6 +35,8 @@ Dair Yönetmelik m.30/1). Yönetmeliğin 30. maddesi, tebliğ memuruna ilgilinin
 
 ## İstanbul BAM 15. HD 2019/1 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/466016000)
+
 Dava , ince inşaat işleri yapım işini konu alan yazılı eser sözleşmesi kapsamında hakediş ve ek işler bedeli ile kesinti bedeli alacağının tahsili talebine ilişkin olup; mahkemece, davanın kısmen kabulüne dair verilen karar taraf vekillerince süresinde ve usulünce istinaf edilmiştir.
 
 …
@@ -48,6 +50,8 @@ Taraflarca imzası ve içeriği inkar edilmeyen 26.02.2009 tarihli protokolle to
 
 ## İstanbul BAM 17. HD 2018/719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/401357400)
+
 Davalı vekilinin mahkememize sunmuş olduğu 28/03/2016 havale tarihli cevap dilekçesinde; davacının, davalı aleyhine açılan icra takibinde Haziran/2007- Aralık /2015 arası döneme ait kooperatif aidat alacağı talep edilmiş ise de, 6098 s.TBK nun 147.
 
 …
@@ -55,6 +59,8 @@ Davalı vekilinin mahkememize sunmuş olduğu 28/03/2016 havale tarihli cevap di
 Sunulan raporlarda özetle; 1163 sayılı Kooperatifler Kanunu çerçevesinde, kooperatif ile ortağı arasındaki parasal yükümlülüklerle ilgili uyuşmazlıklarda 818 sayılı BK'nın 126/4 maddesi gereğince zamanaşımı süresinin 5 yıl olduğu, buna göre, 2011 öncesi dönemin zamanaşımına uğradığı, davacı ticari defterleri ve genel kurul kararlarına göre, 2011 den itibaren zamanaşımına uğramamış alacaklar olarak, davacının davalıdan talep edebileceği alacakların 5.951,10 +¨1.008,00 + sermaye payı ¨98,00) asıl alacak toplamı 7.057,10 + 2.335,74 gecikme faizi =9.392,84 olduğu, kooperatif genel kurullarında kararlaştırılan faiz oranınında, TBK'nın 88.maddesinde düzenlenen anapara faizi olmayıp, 120.maddede düzenlenen temerrüt faizine ilişkin olduğu, gecikme faizi hesabınında buna göre yapıldığı belirtilmiş olup, bilirkişi raporlarının dosya kapsamına uygun ve hüküm kurmaya elverişli olduğu görülmüştür.
 
 ## İstanbul BAM 17. HD 2018/192 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/394936100)
 
 Davacılar vekili dava dilekçesinde özetle; davacıların 1988 yılında davalı kooperatife ortak olduklarını, kooperatif tarafından ana gayenin gerçekleştirilmesi amacıyla arsa satın alındığını ve Kartal ilçesinde bulunan arsanın üzerine işyeri ve konutların yapılarak 1992 yılında hak sahiplerine teslim edildiğini, Sarıyer ilçesindeki arsaya inşaat yapımına ise 2005 yılında başlanıldığını, ancak söz konusu inşaat bakımından davacıların hak sahibi oldukları mahkeme kararı ile belirli olmasına rağmen dışlanarak Kartal'da konut sahibi olan ve Sarıyer'de konut bekleyen ortaklar arasında kura çekilerek konutların paylaştırıldığını ve 2010 yılında konutların fiilen işgal edildiğini, davacıların belirlenen aidatları eksiksiz ödediğini, 2010 yılından itibaren aidat istenilmediği gibi 1996 yılına ait aidatların ise davacılara iade edildiğini, 2000 yılında yapılan genel kurul toplantısına üyeliklerinin düştüğünden bahisle de davacıların kabul edilmediklerini ve Sarıyer'deki konutlardan faydalandırılmadıklarını, ancak davacıların hak sahibi olduğunun mahkeme kararı ile belirlendiğini, davalının aidat talep etmeyerek davacıların haklarını kendiliğinden gasp ettiğini, Sarıyer'deki konutların için
 yapılan kura töreninde hazır bulunmalarına rağmen dinlenmediklerini ve kura çekimine alınmadıklarını, kuraya ilişkin olarak yaptıkları başvurunun mahkeme tarafından kabul edildiğini ve kuranın iptal edildiğini, davacıların yükümlülüklerini yerine getirmek için yaptıkları tüm başvurulara davalının kayıtsız kaldığını, bu nedenle davacıların aidat ödememelerindeki kusurun davalı kooperatife ait olduğunu, kura töreninin iptaline ilişkin mahkeme ilamının uygulanmasını talep etmeleri üzerine haklarında borç çıkartıldığını, mahkeme ilamının icrası için davalı hakkında icra takibi başlattıklarını ancak buna rağmen ilamın uygulanmadığını, 25/05/2913 tarihinde yapılan olağan genel kurul toplantısında da davacılara tazminat ödenmesine ve diğer üyelerin konutlarda oturmalarına karar verildiğini, ancak önerilen tazminatın hukuki olmadığını, davalı tarafça mahkeme kararı dikkate alındığında yeni bir kura çekimi yapılması gerektiği, davalının evvelinde istemediği aidatları genel kurul kararı olmadan gecikme cezası ile birlikte ödenmesinin talep ettiğini ve ihtarname gönderildiğini, ancak gönderilen ihtarnamenin, ihtarı çeken kişiye verilen vekaletin ortak ve yönetim kurulu üyesi olmayan

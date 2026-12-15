@@ -43,6 +43,8 @@ Silivri 2. İnfaz Hâkimliği 6/11/2020 tarihinde şikâyeti reddetmiştir. Kara
 
 ## Danıştay Vergi Dava Daireleri Kurulu 2022/767 E., 2024/138 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063209700)
+
 1136 sayılı Avukatlık Kanunu'nun 163. maddesinin birinci fıkrasında, avukatlık sözleşmesinin serbestçe düzenleneceği, avukatlık sözleşmesinin belli bir hukuki yardımı ve meblağı yahut değeri kapsaması gerektiği, yazılı olmayan anlaşmaların genel hükümlere göre ispatlanacağı ve yasaya aykırı olmayan şarta bağlı sözleşmelerin geçerli olduğu düzenlenmiştir. Aynı Kanun'un 164. maddesinin dördüncü fıkrasında, avukatlık asgari ücret tarifesi altında vekalet ücreti kararlaştırılamayacağı, ücretsiz dava alınması halinde durumun baro yönetim kuruluna bildirileceği, avukatlık ücretinin kararlaştırılmamış olduğu veya taraflar arasında yazılı ücret sözleşmesinin bulunmadığı yahut ücret sözleşmesinin belirgin olmadığı veya tartışmalı olduğu veya ücret sözleşmesinin ücrete ilişkin hükmünün geçersiz sayıldığı hallerde, dava ve işin değerinin para ile ölçülüp ölçülememesine göre belirlenen farklı yöntemler uyarınca ücretin belirleneceği hükme bağlanmıştır.
 
 Dava konusu cezalı tarhiyata dayanak alınan vergi tekniği raporunun 10. sayfasında, davacı tarafından 2007 yılında 5233 sayılı Kanun kapsamında verilen hizmetler nedeniyle düzenlenen on dört adet serbest meslek makbuzunda toplam hizmet bedeli tutarının 6.839,20 TL olarak gösterildiği, 2007 yılında davacının hesabına yatırılan toplam tazminat tutarının ise 1.183.965,00 TL olduğu tespit edilmiştir. Tahsil edilen bu tazminatlar nedeniyle elde ettiği komisyon oranı, davacının tutanağı imzadan imtina etmesi sebebiyle tespit edilememiştir. Yapılan araştırmalar sonucu, terörden zarar gören vatandaşların vekilliğini üstlenen avukatlar tarafından, valiliklerce vatandaşlara ödenen tazminat tutarları üzerinden %6 oranında vekalet ücreti istendiği tespit edildiğinden bahisle toplam tazminat tutarına %6 oranı uygulanmak suretiyle vekalet ücreti hesap edildiği ve bu ücretin yıllık gelir vergisi matrahına ilave edildiği belirtilmiştir.
@@ -53,17 +55,23 @@ Dava konusu cezalı tarhiyata dayanak alınan vergi tekniği raporunun 10. sayfa
 
 ## Danıştay 4. D. 2020/6207 E., 2021/445 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687223400)
+
 1136 sayılı Avukatlık Kanunu'nun 163. maddesinde, avukatlık sözleşmesinin serbestçe düzenleneceği, avukatlık sözleşmesinin belli bir hukuki yardımı ve meblağı yahut değeri kapsamasının gerektiği, yazılı olmayan anlaşmaların, genel hükümlere göre ispatlanacağı, yasaya aykırı olmayan şarta bağlı sözleşmelerin geçerli olacağı belirtilmiştir.
 
 Tüm bu hususların birlikte değerlendirilmesinden, avukatlık sözleşmesinin hukuki niteliğinin vekalet sözleşmesi ya da vekalet sözleşmesinin kanunda düzenlenmiş özel bir türü olduğu, bu sözleşmenin de 6098 sayılı Türk Borçlar Kanunu'nun 502. maddesinde belirtildiği üzere ancak, vekilin vekâlet verenin bir işini görmeyi veya işlemini yapmayı üstlenmesi ile kurulacağı, avukata verilen temsil yetkisinin, diğer bir ifade ile vekaletnamenin, taraflar arasındaki vekalet veya avukatlık sözleşmesinin kendisi değil, ancak bunun kanıtı olabileceği anlaşılmaktadır. Nitekim, uygulamada, noterde vekaletname düzenlenirken, vekil olacak avukatın onayı alınmamakta, avukatın hiçbir bilgisi olmadan adına vekaletname düzenlenebilmektedir.
 
 ## Danıştay 1. D. 2002/26 E., 2002/52 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18003200)
+
 Bu hükümlere göre avukatlar, her türlü hukuki mesele ve anlaşmazlıkların her derecede yargı organları, hakemler, resmi ve özel kişi, kurul ve kurumlar nezdinde çözümlenmesi, hukuk kurallarının tam olarak, adalet ve hakkaniyete getirirlerken maddede sayılan mercilere kendilerine yardımcı olma zorunluluğu getirilmiştir. Buradaki yardımcı olma zorunluluğu, avukatlık görevinin yerine getirilmesiyle sınırlıdır. Ayrıca bu kurumlara kanunlarındaki özel hükümler saklı kalmak kaydıyla avukatın gerek duyduğu bilgi ve belgeleri incelemesine sunma yükümlülüğü de getirilmiştir. Görüldüğü üzere Yasa hükmüyle kanunlardaki özel hükümler saklı tutulmuş ve avukatın gerek duyduğu bilgi ve belgelerden söz edilmiş bulunulmaktadır. Bu durumda avukatın gerek duyduğu bilgi ve belge ifadesinin ne anlama geldiği, bu ifadeye hangi amacı sağlamak üzere yer verildiği üzerinde de durulması gerekmektedir.
 
 1136 sayılı Kanunun 163 üncü maddesinde, avukatlık sözleşmesinin belli bir hukuki yardımı kapsaması gerektiği, yazılı olmayan anlaşmaların genel hükümlere göre ispatlanacağı, yalnız avukatların yapabileceği işler başlıklı 35 inci maddesinde, gerçek ve tüzel kişilere ait hakları dava etmenin, savunmanın, adli işlemleri takip etmenin, bu işlere ait bütün evrakı düzenlemenin avukatlara ait olduğu belirtilmiştir.
 
 ## Danıştay 7. D. 1997/97 E., 1997/3388 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17367500)
 
 Hukuk Usulü Muhakemeleri Kanununda "vekalet ücreti" yargılama giderleri arasında sayılmış ise de; 1136 sayılı Avukatlık Kanununun 163'üncü maddesinin 1'inci fıkrasında, "Avukatlık ücreti, avukatın vekalet hizmeti karşılığı olan meblağı ifade eder" hükmü karşısında, avukatla takip edilen davalarda yargılama gideri olarak avukatlık ücretine hükmedilmesi mümkün olup, davasını avukatla takip etmeyen taraf için, bir avukatın vekalet hizmeti söz konusu olmadığından, yargılama gideri olarak vekalet ücreti takdir edilmesi hukuken mümkün bulunmamaktadır.
 
@@ -79,6 +87,8 @@ Avukatlık Kanununun 163 ncü maddesinde öngörüldüğü üzere, tarifedeki as
 Danıştay, vergi itiraz ve temyiz komisyonları gibi mercilerde görülen dava ve işlerde de bu merciler, tarifede yazılı avukatlık ücretine hükmederler» denilmek suretiyle bunun bir mahkeme masrafı olduğu kesinlikle belirtilmiş ve 521 sayılı Danıştay Kanununun mahkeme masrafları başlığını taşıyan 103 ncü maddesinde de, taraflardan birinin isteği üzerine, Danıştay'da açtığı dava dolayısiyle ödediği harç, kaydiye ve posta ücretleriyle bilirkişi incelemeleri, delil tesbiti ve keşif için yaptığı harcamalar ve avukat marifetiyle takip olunan davalarda, tarifesine göre hesaplanacak avukatlık ücretinin haksız çıkan tarafa yükletileceği hükme bağlanmak suretiyle vekâlet ücretinin, mahkeme masraflarının bir unsuru olduğu bir kez daha açıklığa kavuşturulmuş bulunmaktadır.
 
 ## Yargıtay HGK 2025/551 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175447400)
 
 Davacı vekili; kesinleşmiş mahkeme kararına dayanılarak müvekkiline aylık bağlanması talebi ile Kuruma başvurduklarını ancak hükme aykırı olarak aylığın bağlanmadığını ileri sürerek müvekkiline sigortalılık başlangıç tarihinden itibaren hesaplanarak emekli aylığı bağlanmasına, hak kazandığı tarihten itibaren her bir emekli aylığına işleyecek yasal faizleri için fazlaya ilişkin haklar saklı kalmak kaydı ile 1.000,00 TL alacağın ödenmesine karar verilmesini talep etmiştir.
 
@@ -98,6 +108,8 @@ Davacı vekilinin temyiz itirazlarının reddi ile usul ve yasaya uygun olan dir
 
 ## Yargıtay HGK 2025/224 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152352000)
+
 5\.
 
 …
@@ -113,6 +125,8 @@ Açmış olduğu kısmi davanın yargılaması sırasında haksız azledilmesiyl
 
 ## Yargıtay HGK 2015/1291 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/104922500)
+
 Avukatın hangi hallerde ne şekilde ücret alacağı 1136 sayılı Avukatlık Kanunu’nun 163 ve 164 maddelerinde hükme bağlanmıştır. 1136 sayılı Avukatlık Kanunu’nun 164/1. maddesi hükmüne göre avukatlık ücreti, avukatın hukuki yardımının karşılığı olan meblağı veya değeri ifade etmekte olup “AVUKATLIK ÜCRETİ” başlıklı madde metni aynen;
 
 …
@@ -120,6 +134,8 @@ Avukatın hangi hallerde ne şekilde ücret alacağı 1136 sayılı Avukatlık K
 S O N U Ç : Davacı vekilinin temyiz itirazlarının kabulüyle direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2013/1367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76488900)
 
 Davalı, karşı taraf ile ilişkilerinin bozulmaması için hüküm altına alınan paranın icra takibine girişmeden tahsil etmeyi düşündüklerini, vekillikten azil etmediklerini, avukatlıktan çekilmesinin haksız olduğunu savunarak davanın reddini dilemiştir.
 
@@ -142,6 +158,8 @@ Yukarıda yapılan açıklamaların ışığında somut olay değerlendirildiği
 Mahkemece, davanın reddine dair verilen hüküm dairemizce onanmış …
 
 ## Yargıtay HGK 2010/303 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16992800)
 
 Davalılar, 1136 sayılı Avukatlık Kanununun 164 üncü maddesinde yapılan değişiklik nedeniyle mahkemece Avukatlık Ücret Tarifesine istinaden davadan haksız çıkan tarafa yükletilen vekalet ücretinin tamamının kendilerine verilmesinin özel kanuna uygun olduğu nedeniyle davanın reddini savunmuşlardır.
 
@@ -172,6 +190,8 @@ Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu’nu
 
 ## Yargıtay 3. HD 2025/4440 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176017100)
+
 Davacı vekili; müvekkilinin ... Şubesi'nde sözleşmeli avukat olarak görev yaptığını, şubeye ait tarımsal kredilerden kaynaklanan borçların tahsili amacı ile icra takipleri başlattığını ve dosya borçluları hakkında borç ödemeden aciz vesikaları alındığını, Erciş İcra Müdürlüğünce banka alacağı açısından aciz vesikasına hükmedildiğini, ancak talebine rağmen icra dosyalarında alınan aciz vesikaları neticesinde hükmedilen vekalet ücreti ile sözleşmeden kaynaklanan akdi vekalet ücretlerinin ödenmediğini, sözleşme hükümlerine göre alacağın aciz vesikasına bağlanması halinde vekalet ücretinin ödenmesi gerektiğini ileri sürerek, fazlaya ilişkin hakları ve akdi vekalet ücreti hakları saklı kalmak üzere; şimdilik 38.151,79 TL kanuni vekalet ücretinin davalıya başvuru tarihi olan 19.03.2010 tarihinden itibaren işleyecek yasal faizi ile birlikte tahsilini talep etmiştir.
 
 …
@@ -187,6 +207,8 @@ Dairenin 15.03.2023 tarihli ilamıyla; davalının sair temyiz itirazlarının r
 Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 439. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/3516 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159354500)
 
 Davacı vekili; müvekkilinin avukat olduğunu, davalılar ve dava dışı davalı ... 'ın eşi ...'ın müvekkilinden hukuki yardım talebinde bulunduklarını, ... İnşaat Emlak Gayrimenkul ve Yatırım Uzmanlığı Yatırım Ltd. Şti.'nin yaptığı inşaatın bağımsız bölümlerini gayrimenkul satış vaadi ve inşaat sözleşmesi imzalayarak 23.10.2012 tarihinde anahtar teslim şeklinde satın aldıklarını, ancak anahtar teslim süresinin üzerinden 1 yıl 5 ay geçtiğini, bu süreçte yeni müteahhit sıfatıyla dava dışı olan ...
 
@@ -207,6 +229,8 @@ Somut olayda; davacı avukat tarafından dava konusu taşınmazın satımına y�
 İlk Derece Mahkemesi kararının aynı Kanun'un 371. maddesi uyarınca davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2025/3243 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158141200)
 
 Davacı vekili; müvekkilinin davalı ...’ın vekili olarak Kadastro Mahkemesinde görülen dava dosyasını takip ettiğini, taraflar arasındaki 01.07.2003 tarihli avukatlık ücret sözleşmesine göre bu dosya için 500.000 USD vekâlet ücretinin 10.12.2006 tarihinde ödeneceğinin kararlaştırıldığını, müvekkilinin on yıl boyunca davayı kesintisiz olarak takip ederek lehe sonuçlandırdığını ve kararın kesinleşerek infaz edildiğini, buna rağmen vekâlet ücretinin ödenmediğini, ücret alacağının tahsili için başlatılan icra takibinde davalının hem imzaya hem de borca haksız şekilde itiraz ettiğini ileri sürerek, itirazın iptali ile takibin devamına karar verilmesini talep etmiştir.
 

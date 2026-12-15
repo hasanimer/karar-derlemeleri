@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2025/207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117736900)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın asıl borçlu davalı ... Metalurji Sanayi Ticaret A.Ş ile müvekkili banka arasında imzalanan 12.01.2015 tarihli Genel Nakdi ve Gayrinakdi Kredi Sözleşmesine istinaden kullanmış olduğu kredi borçları nedeniyle ödemesi gereken borçlarını zamanında ödemediği için hesapların kat edildiğini, diğer davalı/borçlular ..., ..., ... ve ... İnşaat ve Ticaret AŞ de borca dayanak sözleşmeyi müteselsil kefil sıfatıyla imzaladıklarını, ..., ... ve ... asıl borçlu şirket olan ...
 
 …
@@ -45,6 +47,8 @@ olduğu, ayrıca bankanın takibinde kısmen haksız olmasının bankanın köt�
 
 ## İzmir BAM 20. HD 2025/199 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126571100)
+
 Davacı vekili dava dilekçesinde özetle; müvekkil banka ile dava dışı kredi borçlusu ... arasında 28.07.2016 yılında Genel Kredi Sözleşmesi, Ticari Kart Sözleşmesi imzalanmış ve bu sözleşmeye istinaden dava dışı borçlu ...'a nakdi krediler açılarak Ek- Cari Hesap Kredisi Sözleşmesi imzalatıldığını, davalı/ borçlular ... ve ... ise söz konusu Genel Kredi Sözleşmesi ve bu sözleşmeye istinaden akdedilen ek sözleşmeleri müşterek borçlu ve müteselsil kefil sıfatı ile imzaladıklarını, kredi borcunun ödenmemesi üzerine dava dışı kredi borçlusunun hesapları kat edilerek, ... taahhüt numarası ile 18.12.2020 tarihli ihtarnamesi ve eki hesap özetleri ile nakit borçların ödenmesi ihtar edilmişse de borcun ödenmediğini, İşbu hesap kat ihtarnamesinin sonuçsuz kalması sebebiyle, kredi borçlusu şahıs ve müteselsil kefil davalılar ... ve ... hakkında İzmir 9. İcra Dairesi 2021/398 E.
 
 …
@@ -67,6 +71,8 @@ Davalılar vekilinin İzmir 7. Asliye Ticaret Mahkemesi'nin 2021/324 Esas - 2022
 
 ## İstanbul BAM 13. HD 2025/160 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117162700)
+
 A.Ş. arasında 08/06/1998 ila 28/07/1998 tarihleri arasında toplam 6 adet genel kredi sözleşmesinin imzalandığı, davalılar ... ile ...'ın söz konusu sözleşmeleri müteselsil kefil sıfatı ile imzaladıkları, bilirkişi ek raporunda dava konusu komisyon alacağının 03/07/1998 tarihli genel kredi sözleşmesinden kaynaklandığının tespit edildiği, davacı tarafından davalılara 31/03/2016 tarihli kat ihtarnamesinin gönderildiği ve ardından 04/08/2016 tarihinde dava konusu takibin başlatıldığı, davanın ise 08/02/2017 tarihinde açıldığı anlaşılmıştır. 5411 sayılı Bankacılık Kanunu ve mülga 4389 sayılı Bankalar Kanunu'nda fon alacakları için açılacak takip ve davalar yönünden özel olarak 20 yıllık zamanaşımı süresi öngörülmüştür. 20 yıllık zamanaşımı süresinin uygulanması için öncelikle alacağın fon alacağı olup olmadığının tespit edilmesi gerekir. 5411 sayılı Bankacılık Kanunu sisteminde iki grup alacağa Fon alacağı hukuki statüsü tanınmıştır. Bunlarda birincisi Kanun’un açıkça Fon alacağı statüsü tanıdığı alacaklardır. İkincisi ise Kanun’da bu statünün bulunduğuna dair açık bir düzenleme bulunmamakla birlikte, bu alacakların Fon alacağı olduğu işin mahiyetinden anlaşılan alacaklardır.
 İlk grup alacaklara ilişkin düzenleme Kanun’un 132/8. maddesinde;“Bu Kanunun 107 nci maddesi uyarınca bir bankanın alacaklarının devralınması hâlinde bu alacaklar, devir tarihi itibarıyla Fon alacağı hâline gelir ve bu alacaklarla ilgili olarak borçlu aleyhine 2004 sayılı İcra ve İflas Kanunu hükümlerine göre başlatılmış bulunan takipler ile alacağın tahsiline yönelik davalara kaldığı yerden devam edilir” şeklinde yer almaktadır. Kanunun 107. maddesi ise fona devredilen bankalar ile ilgili hükümleri ihtiva etmektedir. Buna göre ... tarafından 5411 sayılı Kanun'un 107. maddesi uyarınca devralınan bankaların alacakları fon alacağı haline gelmektedir. 5020 sayılı Kanun'un 27. maddesiyle mülga 4389 sayılı Bankalar Kanunu'na eklenen ve 26/12/2003 tarihinde yürürlüğe giren ek 3. maddeyle fon alacaklarına ilişkin dava ve takiplerde zamanaşımı süresi yirmi yıl olarak düzenlenmiştir.
 
@@ -76,6 +82,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davalı ... A.Ş.'nin istinaf başvur
 
 ## İzmir BAM 11. HD 2025/153 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124878100)
+
 Dosya içerisindeki bilgi ve belgelere, tarafların iddia ve savunmaları ile dayandıkları delilere göre, hükme esas alınan bilirkişi raporundaki tespit ve değerlendirmelerin dosya kapsamına uygun olmasına, raporun denetime ve hüküm kurmaya elverişli olmasına, davalıya hesap kat ihtarnamesinin tebliğ edilemediği dikkate alındığında mahkemece uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin doğru nitelendirilmiş olmasına, hükmün dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, ilk derece mahkemesince verilen kararda bir hukuka aykırılık bulunmamakla, istinaf itirazlarının yerinde olmadığı değerlendirilerek, yerinde görülmeyen istinaf itirazlarının HMK'nun 353/1-b.1 maddesi gereğince reddine karar verilmesi gerekmiştir.
 
 …
@@ -83,6 +91,8 @@ Dosya içerisindeki bilgi ve belgelere, tarafların iddia ve savunmaları ile da
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/138 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123492500)
 
 Bu hükme göre, asıl borçlu hakkında konkordato geçici mühleti kararı verilmişse, artık müteselsil kefile karşı alacaklının doğrudan başvuru hakkı doğmaktadır. Alacaklının kefile karşı İİK m 303’deki imkândan tam olarak faydalanabilmesi için onun alacağını kaydettirmesi gerekir. Her ne kadar İİK m 303’de alacaklının kefile karşı başvuru hakkını koruyabilmesinin bir şartı olarak alacaklının alacağını kaydettirmesi öngörülmüş olmasa da, TBK m 594’de açıkça alacaklının alacağını kaydettirmesi gerektiği hükme bağlanmıştır. Alacaklının alacağını konkordato komiserine ilandan itibaren belirli süre içerisinde bildirmesinden sonra, komiser bu alacak bildirimi üzerine borçlunun beyanını alır. Eğer alacaklının alacağını veya alacağın miktarını borçlu kabul etmezse, alacak veya miktarı çekişmeli duruma gelir. Alacağı itiraza uğramış olan alacaklı, konkordatonun tasdiki durumunda tasdik kararının ilanından itibaren bir ay içinde dava açmalıdır (İİK m 308/b,I).
 Kefaletle güvence altına alınmış çekişmeli alacak sahibi söz konusu bu davayı açmazsa TBK m 594, II’deki hakların korunması için gerekeni yapmamış olur ve böylece kefil zarara uğramış olabilir; bu halde ise TBK m 594, III gereği, alacaklı kefilin uğradığı zarar miktarı ölçüsünde ona başvuru hakkını kaybeder. Dolayısıyla bu tür çekişmeli alacaklarda alacaklının alacağını sadece konkordatoya kaydettirmesi yeterli olmayıp, ayrıca kanunda hakkın korunması için gerekli diğer işlemlerin de yerine getirilmesi gerekir. İİK m 303, I’e göre, konkordatoyu reddeden (muvafakat etmeyen) alacaklı borçtan birlikte sorumlu olanlara karşı bütün haklarını muhafaza eder ve alacaklı asıl borçluya kefil olan kimseden sanki konkordato yokmuş gibi alacağının tamamını talep etme hakkına sahip olur. Başka bir deyişle, konkordatonun tasdik edilmesi ile birlikte konkordato projesinde asıl borcun vade veya tenzilat ile ödenmesi öngörülmüş olsa dahi, alacaklı alacağını herhangi bir vadelendirme veya tenzilat yapılmaksızın kefalet borcunun normal vadesinde tam olarak kefilden talep edebilme hakkına sahip olur(Levent Börü, "Konkordatonun Kefalet Sözleşmesine Etkileri", İstanbul Hukuk Mecmuası, sayı:78/3, sayfa:
@@ -118,6 +128,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İzmir BAM 11. HD 2025/122 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126618000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, davacı banka ile dava dışı borçlu arasında akdedilen Genel Kredi Sözleşmesi ve Ticari Kart Sözleşmesini davalıların müşterek borçlu ve müteselsil kefil sıfatıyla imzaladıkları, kefalet limitinin sözleşmede yazı ile ve rakamla belirtildiği, yine kefalet türünün müteselsil kefalet olduğu hususunun yazılı olduğu, bu itibarla da davalıların kefaletlerinin geçerli olduğunun mahkemece kabul edildiği, diğer yandan dava dışı borçlunun kredi hesapları kat edilip bu hususa ilişkin ihtar sadece dava dışı asıl borçluya tebliğ edildiği, kat ihtarının davalılara tebliğ edilmediğinin anlaşıldığı, bu itibarla davalılar yönünden temerrüt tarihi takip tarihi olarak kabul edilmesi gerektiği, bu sebeplerle takibe vaki itirazın kısmen iptaline karar verilmesi gerektiği anlaşıldığından davanın kısmen kabulü ile, davalıların İzmir 9.
 
 …
@@ -137,6 +149,8 @@ Davalılar vekilinin istinaf başvurusunun KABULÜ ile İzmir 7. Asliye Ticaret 
 
 ## Ankara BAM 21. HD 2025/88 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122701700)
+
 Davacı; Bankanın kredili müşterilerinden olan dava dışı ... İnşaat Tur. Tic. ve San.
 
 …
@@ -153,6 +167,8 @@ Tarafların istinaf başvurularının HMK'nın 353/(1)-b.1 maddesi gereğince ay
 
 ## İstanbul BAM 43. HD 2025/33 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116038400)
+
 …
 
 :Dava, genel kredi sözleşmesi kapsamında kullandırılan krediden kaynaklanan alacağın tahsili istemiyle başlatılan icra takibine vaki itirazın iptali davasıdır.İlk derece mahkemesince davanın kısmen kabulüne karar verilmiş olup, reddedilen kısım yönünden davacı vekili istinaf yasa yoluna başvurmuştur. Davacı banka ile davalı ... arasında 18.11.2013 tarihli 60.000 TL tutarlı kredi çerçeve sözleşmesi imzalandığı, kredi sözleşmesi kapsamında davalıya 02.07.2015 tarihinde 19.000 TL, 16.10.2015 tarihinde 20.000 TL, 09.02.2016 tarihinde 10.000 TL, 09.03.2016 tarihinde 17.000 TL tutarında ticari kredi kullandırıldığı anlaşılmıştır.Davalılar ... ve ...'in 18.11.2013 tarihinde 50.000 TL tutarlı kefalet sözleşmesi imzaladıkları, imzalanan sözleşmenin 6098 sayılı Türk Borçlar Kanunu'nun (TBK) 583.maddesinde "Kefalet sözleşmesi, yazılı şekilde yapılmadıkça ve kefilin sorumlu olacağı azamî miktar ile kefalet tarihi belirtilmedikçe geçerli olmaz.
@@ -167,6 +183,8 @@ Ek bilirkişi raporunda ise davalı ...'in temerrüt tarihinin düzeltilmesi net
 KARAR:Yukarıda açıklanan nedenlerle:1-Davacı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## Ankara BAM 3. HD 2024/2816 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100715100)
 
 Davacı vekili dava dilekçesiyle; dava dışı asıl borçlu ... şirketi için ... ve ... ...'in kefaleti ile kullandırılan ticari kredi kartı harcamalarının ödenmemesi nedeni ile alacağını kendilerine temlik eden bankanın alacaklı hale geldiğini, borçlular hakkında başlattıkları icra takibi sırasında kefil borçlu ... ...'in öldüğünü öğrenmeleri üzerine ölen ... ...'in mirasçıları ... ve ... için ödeme emri gönderdiklerini, davalının borca itiraz ettiğini, itirazın yerinde olmadığını belirtip, itirazın iptali ile icra inkar tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -185,6 +203,8 @@ Dava, kredi kartı borcundan kaynaklı başlatılan icra takibine itirazın ipta
 Alacağını davacıya temlik eden ... Şubesi ile dava dışı ... Ltd.Şti arasında 23/09/2011 tarihinde, 250.000,00 TL bedelli kredi sözleşmesi düzenlenmiştir. Bu sözleşmeye ... ile ... ... kefil olarak katılmıştır. Sözleşme uyarınca asıl borçlu şirkete ticari kredi kartı verilmiş, kart ile yapılan ve asıl borçlu tarafından ödenmeyen banka alacaklarının ödenmesi için hesap kat edilip ödeme yapılması istenilmiş, yine ödeme yapılmadığı için banka tarafından alacaklarının tahsili amacı ile 01/09/2015 tarihinde Ankara 13.İcra Müdürlüğü'nün 2015/19267 Esas numaralı icra takibi başlatılmıştır. İcra takibi ile 20.454,00 TL asıl alacak, 1.082,43 TL işlemiş faiz, 54,12 TL BSMV ve 523,61 TL masraftan oluşan toplam 22.114,16 TL'nin davalıdan tahsili talep edilmiştir.
 
 ## Adana BAM 9. HD 2024/2324 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1109197400)
 
 Davacı vekili dava dilekçesinde özetle; Müvekkili banka ile asıl borçlu ... Lastikçilik Ltd. Şti. arasında genel kredi sözleşmesinin imzalandığını, davalının bu sözleşmeye kefil olarak katıldığını, kredi borçlarının ödenmemesi üzerine gönderilen ihtarnamenin sonuçsuz kaldığını, davalı ...'nun konkordato talebinin ....
 

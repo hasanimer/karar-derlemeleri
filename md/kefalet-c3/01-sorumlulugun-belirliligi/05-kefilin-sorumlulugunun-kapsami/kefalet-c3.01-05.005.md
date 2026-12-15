@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2024/265 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014931500)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "..Alınan ek rapor ile bilirkişinin kök rapordaki hatasını düzelttiği, belirlenmekle ve alınan raporun dosya kapsamına, delil durumuna uygun, denetime elverişli olduğu tespit edilmekle anılan ek rapor mahkememizce de hükme esas alınmıştır. Davalılardan ... yargılama sırasında vefatı nedeniyle yargılamaya mirasçılarının dahil edilmesi suretiyle devam edilmiş ancak mirasçılarından üçünün mirası reddetmesi nedeniyle mirasçılarından ... hakkında hüküm kurulmuştur.
 
 …
@@ -39,6 +41,8 @@ Euro cinsi kredi için temerrüt tarihine kadar %9 oranında akdi faiz uygulanı
 KARAR:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2024/190 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005556200)
 
 Davacı vekili dava dilekçesinde özetle; davalı borçlu ...'ın, asıl borçlu dava dışı .... ... San.Tic.Ltd.
 
@@ -62,6 +66,8 @@ Ankara Batı Asliye Ticaret Mahkemesi'nin 12/10/2021 tarih 2020/413 Esas 2021/76
 
 ## Ankara BAM 21. HD 2023/1899 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982372200)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın kredi sözleşmelerine dayalı olarak alacağının tahsili amacı ile davalı borçlular hakkında icra takibi başlattıklarını, davalıların haksız ve takibi sürüncemede bırakmak amacıyla takibe itiraz ettiklerini iddia ederek borçluların haksız itirazının iptaline karar verilerek takibin devamını, %20 oranında icra inkar tazminatının davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -82,6 +88,8 @@ ihtarın tebliğ edilmesinin şart olduğu, genel kredi sözleşmesindeki adresi
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2023/1788 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981619400)
 
 Davacı vekili dava dilekçesinde özetle; davalı ... İnş. Tic.
 
@@ -119,6 +127,8 @@ Eldeki kredi sözleşmesinin çek karnesi verilmesine bağlı gayrinakdi kredi b
 
 ## Ankara BAM 22. HD 2023/1406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/962226300)
+
 Davacı vekili; davacı şirket ile dava dışı ... Ltd. Şti.
 
 …
@@ -139,6 +149,8 @@ Buna karşılık borca katılma teminat amacıyla yapılmadığı hallerde herha
 
 ## Kayseri BAM 6. HD 2023/1299 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/928948900)
+
 Davalı vekili cevap dilekçesinde özetle; Asıl borçlu firmada ortaklığının bulunmadığını, ortaklığının eski döneme ait olduğunu ve banka ile de doğrudan ticari ilişkisinin bulunmadığını, ticari kredi sözleşmesinde borçlu değil kefil olarak yer aldığını, şirketteki hisselerini 18.12.2019 tarihinde devrettiğini, davacı bankaya Kayseri 9. Noterliğinin ... tarih ve ... yevmiye nolu istifanamesi gönderilmek suretiyle hisse devri ve kefillikten istifa edildiğinin bildirildiğini, Banka tarafından sözleşmenin kat edilmediğini ihtarname gönderilmediğini, uygulanan faiz başlangıç tarihinin hatalı olduğunu, beyan ederek davanın reddine karar verilmesi talep edilmiştir.
 
 …
@@ -153,6 +165,8 @@ yönünden takip talebinin taraflar arasındaki sözleşmeye uygun olması neden
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 02/02/2023 tarih ve 2022/306 E - 2023/73 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı ...'ın istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2023/1133 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920312400)
 
 Dava, genel kredi sözleşmelerinden kaynaklanan gayrı nakti alacağın deposu ve işlemiş komisyonlardan oluşan nakti alacağın tahsili amacıyla yapılan icra takibine yapılan itirazın iptali davasıdır.
 
@@ -169,6 +183,8 @@ Davacı vekilinin bu konuda dayanak yaptığı Yargıtay kararlarının alacağ�
 HÜKÜM;Yukarıda açıklanan gerekçelerle; Davacı vekilinin istinaf başvurusunun HMK'nın 353.1.b.2 maddesi uyarınca kısmen kabulü ile ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## Ankara BAM 21. HD 2023/786 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/907241100)
 
 Davalı vekili cevap dilekçesinde özetle; yetki itirazında bulunarak müvekkillerinin usulüne ve hukuka uygun bir şekilde temerrüde düşürülmediğini, talep edilen faiz miktarının fahiş olduğunu, bankanın çek yaprakları için ancak asgari ödeme yükümlülüğünün ödenmesi halinde müvekkillerine müracaat edilebileceğini, davacı bankanın ise başlatılan icra takibinde 182 adet çek için depo talebinde bulunduğunu, temerrüt şartlarının gerçekleşmeden haksız ve hukuka aykırı olarak dava konusu icra takibinin başlatıldığını ileri sürerek davanın reddini istemiştir.
 
@@ -189,6 +205,8 @@ işlemiş akdi faiz BSMV 257,06TL, işlemiş temerrüt faiz 13.031,56 TL, temerr
 182 adet mer'i çek yapraklarından dolayı 268.977 TL, Mer'i teminat mektubundan kaynaklı 20.450 TL, olmak üzere toplam 289.427 TL depo talebinin davalı asıl borçlu şirket ve davalı kefillerin sorumlu olduğu tutara ilavesi gerektiği, dava tarihine göre; takip talebi ile dava tarihi arasındaki süreçte 51 adet çek yaprağı yasal yükümlülük tutarı olarak 81.157 TL ödeme yapıldığı, bu suretle dava tarihi itibariyle depo talebine konu çek adedinin 131'e düştüğü, dava tarihi 18.06.2018 itibariyle yasal yükümlülük tutarı 1.600 TL'den depo edilmesi gereken tutarın 187.820 TL olduğu; halihazırda iade edilmemiş olan 131 adet çek dolayısıyla depo talebine konu edilecek tutarın, davanın sonuçlandığı tarihe göre Merkez Bankası tarafından belirlenmiş yasal yükümlülük tutarı esas alınarak belirlenmesi gerektiği belirtilmiştir.
 
 ## İstanbul BAM 43. HD 2023/617 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913119200)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "...Somut olayda, alacağı davacıya temlik edilen ... A.Ş.
 

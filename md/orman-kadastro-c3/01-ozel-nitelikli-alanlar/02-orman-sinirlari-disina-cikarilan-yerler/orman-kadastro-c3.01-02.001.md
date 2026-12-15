@@ -97,6 +97,8 @@ Aynı Yönetmeliğin "Uygulama şartları" başlıklı 7. maddesinde; "(1) Bu Y�
 
 ## Danıştay 8. D. 2024/5341 E., 2025/9839 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200742900)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -117,6 +119,8 @@ Samsun ve Zonguldak illeri sınırları dahilindeki orman vasfındaki taşınmaz
 
 ## Danıştay 8. D. 2022/1193 E., 2025/8335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191903000)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; söz konusu taşınmazın orman niteliğinde olduğunun yargı kararıyla sabit olduğu, orman sınırları içinde kalan alanlarda her çeşit bina, ağıl ve hayvanların barınmasına mahsus yerler yapılması, tarla açılması, işlenmesi, ekilmesi ve orman içinde yerleşilmesi yasak olduğundan mevcut işgallerin kaldırılması amacıyla davacıya ait bina, müştemilat ve bahçenin tahliye edilmesine ilişkin tesis edilen dava konusu işlemde hukuka aykırılık bulunmadığı sonucuna varıldığı gerekçesiyle dava konusu işlem hukuka uygun bulunarak davanın reddine karar verilmiştir.
 
 …
@@ -128,6 +132,8 @@ Uyuşmazlıkta; dava konusu taşınmaz için ... Asliye Hukuk Mahkemesi'nin E:..
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının yukarıda belirtilen gerekçeyle ONANMASINA …
 
 ## Danıştay 8. D. 2022/1026 E., 2025/7426 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188006800)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; davaya konu işlem içeriğinde, tahliye işleminin hangi mevzuat kapsamında tesis edildiğine yönelik bir ifadenin yer almadığı gibi verilen süre içerisinde taşınmazın tahliye edilerek teslim edilmemesi halinde ilgili kişiler hakkında hapis cezası ve diğer müeyyideler uygulanmasına dayanak alınacağı belirtilen 6831 sayılı Orman Kanunu'nun 17.maddesi ile bir tahliye prosedürünün öngörülmemesi karşısında, tesis olunan dava konusu işlemde bu yönüyle hukuka ve mevzuata uyarlık bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
 
@@ -161,9 +167,13 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Onüçünc
 
 ## Danıştay 8. D. 2023/1412 E., 2025/650 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199906100)
+
 Orman Genel Müdürlüğü'nün Savunması: Usule ilişkin olarak, davanın ehliyet yönünden reddi gerektiği; esasa ilişkin olarak, dava konusu alanlara ilişkin alınan inceleme raporlarına göre söz konusu alanların 6831 sayılı Orman Kanunu'nun Ek 16. maddesindeki şartları sağlaması nedeniyle orman sınırları dışına çıkartıldığı, işlemin hukuka uygun olduğu savunulmaktadır.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/528 E., 2025/269 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170977000)
 
 "Orman ve Su İşleri Bakanlığınca, bilim ve fen bakımından orman olarak muhafazasında hiçbir yarar görülmeyen ve tarım alanına dönüştürülmesi de mümkün olmayan yerler ile bu maddenin yürürlüğe girdiği tarihte üzerinde yerleşim yeri bulunan ya da yerleşim yeri oluşturulması uygun olan taşlık, kayalık, verimsiz ve fiilen orman vasfı taşımayan alanlardan, sınırları Cumhurbaşkanınca belirlenen alanlar, Cumhurbaşkanınca belirlenecek usul ve esaslara göre Orman Genel Müdürlüğünce orman sınırları dışına çıkartılarak tapuda Hazine adına tescil edilir. Orman sınırları dışına çıkartılan alanın iki katından az olmamak üzere Devletin hüküm ve tasarrufu altında veya Hazinenin özel mülkiyetinde bulunan taşınmazlar Orman Genel Müdürlüğüne orman tesis etmek üzere tahsis edilir.
 
@@ -172,6 +182,8 @@ Orman Genel Müdürlüğü'nün Savunması: Usule ilişkin olarak, davanın ehli
 Dava konusu işlemin iptaline ilişkin Danıştay Sekizinci Dairesinin temyize konu 13/10/2023 tarih ve E:2021/390 …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/3010 E., 2025/122 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155442800)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -208,6 +220,8 @@ Yukarıda özetlenen gerekçeyle davanın kısmen reddine, kısmen dava konusu d
 
 ## Danıştay 8. D. 2024/5799 E., 2024/7995 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147391800)
+
 Dosyanın incelenmesinden, dava konusu Cumhurbaşkanı Kararıyla Bingöl, Bursa, Elazığ, Eskişehir, Kastamonu, Kocaeli, Konya, Kütahya, Manisa, Muğla, Sinop, Tokat ve Zonguldak illerinde bulunana bazı alanların orman sınırları dışına çıkartılmasına karar verilmiş olup, söz konusu işlemin iptali istemiyle açılan davada Dairemizin 28/05/2024 tarih ve E:2024/1493, K:2024/3254 sayılı kararıyla, her bir davacı tarafından ve her bir il yönünden ayrı ayrı dava açılması ve ilgili derneğin dava konusu işlemde yer alan illerden hangisi ile menfaat bağı varsa o ile yönelik dava açması gerektiği gerekçesiyle 2577 sayılı Kanun'un 5. maddesi uyarınca dava dilekçesinin reddine karar verilmiştir.
 
 …
@@ -216,6 +230,8 @@ Diğer davacılar yönünden DAVANIN REDDİNE …
 
 ## Danıştay 8. D. 2024/5969 E., 2024/5768 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187028300)
+
 Dava dilekçesinin konu ve sonuç kısmında, İzmir İli, Bayraklı İlçesinde 3.753.603,97 m2 orman alanının orman sınırı dışına çıkarılmasına ilişkin 31/08/2024 tarih ve 32648 sayılı Resmî Gazete'de yayımlanan 8903 sayılı Cumhurbaşkanı Kararının iptali istemine yer verilmiş, dilekçenin içeriğinde ise, orman sınırları dışına çıkarılması uygun görülen alanın yaklaşık 90 hektarlık kısmının yanan ormanları kapsadığı, yanarak tahrip olan yaklaşık 90 hektarlık orman alanının tekrar orman haline getirilmesi yerine orman sınırları dışına çıkarılmasının Anayasa'ya ve hukuka aykırı olduğu iddia edilmektedir.
 
 …
@@ -223,6 +239,8 @@ Dava dilekçesinin konu ve sonuç kısmında, İzmir İli, Bayraklı İlçesinde
 Yeniden açılacak dava için ayrıca harç alınmayacağının ve aynı yanlışlıkların yapılması halinde davanın reddine karar verileceğinin davacı vekiline bildirilmesine …
 
 ## Danıştay 8. D. 2022/5968 E., 2024/4731 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107345800)
 
 İlk Derece Mahkemesi kararının özeti:....
 
@@ -236,6 +254,8 @@ Yeniden açılacak dava için ayrıca harç alınmayacağının ve aynı yanlı�
 
 ## Danıştay 8. D. 2024/845 E., 2024/4256 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080743800)
+
 Yukarıda ilgili kısmına yer verilen mevzuata göre, birden fazla şahsın müşterek dilekçe ile dava açabilmesi için davacıların hak ve menfaatlerinde iştirak bulunması zorunludur. Dava konusu işlemde birden fazla ilde bulunan bazı alanların orman sınırları dışına çıkartılmasına karar verilmiş olup, her bir il, ilçe, mahalle bazında işlem ayrı ayrı değerlendirileceğinden davacı dernekler ile davacı gerçek kişilerin dava konusu işlemde yer alan illerden hangisi ile menfaat bağı varsa o ile yönelik olarak ayrı ayrı dava açmaları gerekmektedir.
 
 …
@@ -243,6 +263,8 @@ Yukarıda ilgili kısmına yer verilen mevzuata göre, birden fazla şahsın mü
 Yeniden açılacak dava için ayrıca harç alınmayacağının ve aynı yanlışlıkların yapılması halinde davanın reddine karar verileceğinin davacılar vekiline bildirilmesine …
 
 ## Danıştay 8. D. 2021/4262 E., 2024/3544 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076612100)
 
 6831 sayılı Kanun'un Ek 16. maddesinin Anayasaya aykırı olduğu, bu maddenin Orman Kanunu’ndaki diğer maddeler ile de çelişen bir düzenleme olduğu, buna bağlı olarak kabul edilen dava konusu Yönetmeliğin de bütün hükümleriyle birlikte hukuka aykırı olduğu, Anayasa’nın 170. maddesinde bilim ve fen bakımından orman olarak muhafazasında yarar görülmeyen yerlerin tespiti ve orman sınırları dışına çıkarılmasına ilişkin düzenlemenin kanun ile yapılmasının zorunlu kılındığı, ancak dava konusu Yönetmelik ile bu yetkinin Cumhurbaşkanı'na verildiği, Orman Kanunu’nun 7. maddesinin açık ve net şekilde orman arazilerinin sınırını belirleme, sınır dışına çıkarma ve anlaşmazlıkların çözümü noktasında tüm iş ve işlemlerle yetkili birim olarak orman kadastro komisyonlarını yetkili kıldığı, oysa dava konusu Yönetmelik ile bu yetkinin hiçe sayılarak tüm yetkinin Cumhurbaşkanı'na ve inceleme heyetine verildiği, dava konusu Yönetmelik ile orman ekosisteminin ayrılmaz parçası olan taşlık, kayalık, verimsiz ve fiilen orman vasfı taşımayan alanların yapılaşmaya açılmasının hedeflendiği, bunun Anayasa’nın 169. maddesine aykırı olduğu, Yönetmelik ile belirlenen koşul ve kriterlerin Anayasa ve 6831 sayılı
 Kanunda öngörülenlerden farklı olduğu, Anayasa’da yer alan “31/12/1981” tarihinin kanunla değiştirildiği, orman sınırları dışına çıkartılacak yerlerin Anayasa ve Orman Kanunu’nun 2. maddesine aykırı olacak şekilde belirlendiği ileri sürülmektedir.
@@ -252,5 +274,7 @@ Kanunda öngörülenlerden farklı olduğu, Anayasa’da yer alan “31/12/1981�
 1\. 6831 sayılı Orman Kanununun Ek 16 Ncı Maddesi Kapsamında Orman Sınırları Dışına Çıkarma İşlemlerine İlişkin Yönetmelik'in 4. maddesinin 1. fıkrasının (c) bendi yönünden "Ağaççık" ibaresi bulunmadığından eksik düzenleme nedeniyle oybirliği ile İPTALİNE …
 
 ## Danıştay 8. D. 2021/2406 E., 2024/3539 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078098200)
 
 Dava konusu kararın 6831 sayılı Kanuna göre alındığı belirtilmekle birlikte kararda gerekçe bulunmadığı, dava konusu yayla alanlarının daha önce 2013 yılında Bakanlar Kurulu kararı uyarınca yayla alanı olarak ilan edilen ve 7-8 yıldır bu vasıfla kullanılan yerler olduğu, yaylaların vasfında, fiziki ve ekolojik yapısında herhangi bir değişiklik olmaması karşısında dava konusu kararın alınmasının hukuki ve bilimsel bir yanı bulunmadığı, söz konusu alanların orman içinde bütünlük oluşturduğu ve mera işlevi dışında orman içi boşluk görevi de ifa ettiği, bu alanların yayla statüsünün kaldırılmasının yöre halkının hukuki hak ve faydalanma imkanlarını yok edeceği, hayvancılığa zarar vereceği, dava konusu kararın, bahsi geçen alanların yayla vasfını kaybettiği için değil, orman dışına çıkartılarak imara açılması için alındığı ileri sürülmektedir.

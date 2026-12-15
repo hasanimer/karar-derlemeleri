@@ -27,6 +27,8 @@ Parasını geri alamayanların birçoğu taahhüt edilen konutlarının teslim e
 
 ## Yargıtay 3. HD 2024/4323 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105052200)
+
 Davacı vekili; müvekkilinin davalıların mirasbırakanı olan ... ile paydaş olduğu Silivri İlçesi, ...
 
 …
@@ -43,6 +45,8 @@ Karar düzeltme yoluyla incelenen karar, tarafların karşılıklı iddia ve sav
 
 ## Yargıtay 3. HD 2024/4279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144071000)
+
 Davalı vekili, davaların reddini istemiştir.
 
 …
@@ -58,6 +62,8 @@ Davacılar; davalının "protokol" başlıklı adi yazılı, henüz inşa edilme
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/1141 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044623700)
 
 Davacılar vekilleri; davalıların, Başakşehir (eski Küçükçekmece) ......,....., Mahallesi, 13 Pafta, 188 parselde tapuya kayıtlı taşınmazın sahibi...'in mirasçıları olduklarını, davalıların murisi ...in, davacıların murisi ve kendisinin de öz amcası olan...'in ölümünden sonra, sağlığında eşi ...'a verdiği vekaletnameyi kullanarak, ...'ın yaşlılığından ve hukuki muamele yapma olanağının olmamasından yararlanmak suretiyle dava konusu 188 parsel sayılı taşınmazı üzerine geçirdiğini, bu işlemin iptali için açılan davada devir işleminin iptaline ve bu taşınmazın... mirasçıları adına tapuya tesciline karar verildiğini ancak söz konusu parselin Arsa Ofisi Genel Müdürlüğünce kamulaştırılması ve kamulaştırma bedeli davalılar murisi ...in taşınmazı muvazaalı olarak devrettiği kişiye ödenmiş olması nedeniyle hükmün infaz edilemediğini, bunun üzerine bedelin tahsili için fazlaya ilişkin haklarını saklı tutarak açtıkları kısmi davaların kabulüne karar verildiğini, kısmi davalarda dava konusu taşınmazın değerinin hükme esas alınan 06.02.2012 tarihli bilirkişi raporunda 63.330.172,50 TL ve davacıların hissesine düşen miktarın ise 13.712.113,11 TL olarak belirlendiğini ileri sürerek; kısmi davada
 hüküm altına alınan 120.000,00 TL'nin mahsubu ile bakiye 13.592.113,11 TL'nin, kısmi davanın açıldığı 25.11.2005 tarihinden itibaren işleyecek yasal faizi ile birlikte ...in mirasçıları olan davalılardan müştereken ve müteselsilen tahsilini talep etmişlerdir.
@@ -80,6 +86,8 @@ Somut olayımızda, davalılar; kamulaştırılan taşınmazı haksız eylemleri
 
 ## Yargıtay 3. HD 2021/381 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630994500)
+
 Davacı, davalıların murisi ... aleyhine başlatılan icra takibine kesinleştikten sonra iki kez İcra Tetkik Merciine itiraz edildiğini ve mahkemece itirazın reddine karar verildiğini, akabinde açılan menfi tespit davasının da reddine karar verildiğini, alacaklarının kesin yargı kararına bağlandığını, 1990 yıllarına ait alacaklarının enflasyon nedeniyle değer yitirdiğini, reeskont faizinin uğradıkları zararın telafisinden uzak kaldığını, denkleştirici adalet kuralının da açtığı bu davayı destekler nitelikte olduğunu ileri sürerek; paralarının dava tarihi itibariyle değerinin tespiti ile şimdilik 1.000,00 TL munzam zarar alacaklarının tahsiline karar verilmesini istemiş, ıslah ile talep miktarını 153.092,03 TL'ye artırmıştır.
 
 Davalılar, davanın reddini dilemişlerdir.
@@ -95,6 +103,8 @@ Hal böyle olunca, davanın reddine karar verilmesi gerekirken, aksine düşünc
 SONUÇ: Yukarıda ikinci bendde açıklanan nedenlerle hükmün HUMK'nun 428. maddesi gereğince davalılar yararına BOZULMASINA …
 
 ## Yargıtay 14. HD 2020/5868 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/622572000)
 
 Dava, tapu iptali ve tescil olmazsa tazminat isteğine ilişkindir.
 
@@ -115,6 +125,8 @@ Dairemizin 30.04.2019 tarih, 2016/16635 E-2019/3836 K sayılı ilamında, “...
 SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin karar düzeltme istemi kabul edilerek Dairemizin 30.04.2019 tarih, 2016/16635 Esas, 2019/3836 Karar sayılı bozma ilamının KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2016/4835 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/213805600)
 
 Davacılar vekili (asıl dava) dilekçesinde; dava konusu 188 parsel sayılı taşınmazın ½ payının, davacıların murisi olan ...'ı evlat edinen ...'ın eşi ... adına kayıtlı iken, davalılardan ...'ın geçersiz vekaletname ile...e kendi adına tapuya tescil ettirdiğini, daha sonra da arkadaşı olan diğer davalı ... adına devrettiğini, açılan tapu iptali ve tescil davası sonucunda, davanın davacılar lehine sonuçlanıp kesinleştiğini; fakat, taşınmazın dava dışı Arsa Ofisi Genel Müdürlüğü tarafından kamulaştırılmış olması nedeniyle tapuda işlem yapılamadığını; kamulaştırma bedelinin davalılar tarafından alındığını, kamulaştırma bedeline yasal faiz talep edilerek tahsilinin istenmesi halinde zararlarının karşılanmayacağını; bu nedenle, taşınmazın sanayi bölgesinde olduğu ve şu anki değerinin 88.000 TL.nin üzerinde olması gözetilerek, munzam zarar alacağı olarak; fazlaya ilişkin hak saklı kalmak üzere 88.000 TL'nin davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -139,6 +151,8 @@ Bu halde TBK'nın 122. maddesinde karşılanması öngörülen faizi aşan-munza
 
 ## İstanbul BAM 13. HD 2025/1676 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180260400)
+
 Dolayısıyla hukukumuzun ve Yargıtay içtihatlarının da kabul ettiği üzere geçersiz hukuki işlem karşılığı yapılan işlemlerde zarar ortaya konulurkar, denkleştirici adalet kuralı ve hakkaniyet gözetilerek, sözleşme tarihinde satış bedeli olarak verilen paranın, taşınmazın iadesinin talep edildiği dava tarihi itibariyle enflasyon, tüketici eşya fiyat endeksi, altın ve döviz kurlarındaki artışlar, memur maaş ve işçi ücretlerindeki artışlar gibi çeşitli ekonomik etkenlerin ortalamaları alınmak sureti ile uyarlama sonucu ulaşacağı alım gücü, paranın reel değeri tespit edilerek, belirlenmesi gerektiği de bilinmektedir.Anlatılan kapsamda bilirkişi heyetine bankacı bilirkişi de eklenmek suretiyle ek rapor alınmasına karar verilmiştir.
 22.12.2023 tarihli 2. bilirkişi ek raporunda, yukarıda bahsedilen denkleştirici adalet ilkesi kapsamında bilirkişi raporunda 669.015,46 TL olarak tespit edilmiş ise de, kamulaştırma davalarında kendi özgü olarak oluşturulan hükümde depo edilen miktarın üçer aylık vadeli hesaplarda nemalandırılması gerekeceği ve bu kapsamda hesaplanan 786.129,58 TL bedelin davalıdan alınarak davacıya verilmesi gerektiği anlaşılmıştır.Davacının munzam zarar yönünden talebinin değerlendirilmesinde ise; 6098 sayılı TBK'nın 131. maddesinde; "(1)Asıl borç ifa ya da diğer bir sebeple sona erdiği takdirde, rehin, kefalet, faiz ve ceza koşulu gibi buna bağlı hak ve borçlar da sona ermiş olur. (2) İşlemiş faizin ve ceza koşulunun ifasını isteme hakkı sözleşmeyle veya ifa anına kadar yapılacak bir bildirimle saklı tutulmuş ise ya da durum ve koşullardan saklı tutulduğu anlaşılmaktaysa, bu faizler ve ceza koşulu istenebilir. (3)Taşınmaz rehnine, kıymetli evraka ve konkordatoya ilişkin özel hükümler saklıdır." düzenlemesi yer almaktadır.
 
@@ -153,6 +167,8 @@ Tarafların istinaf başvurularının 6100 sayılı HMK' nın 353/1-b-1 maddesi 
 
 ## İstanbul BAM 3. HD 2025/503 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118339400)
+
 Dava ,kaçak tahakkuk bedeli nedeniyle istirdat ve munzam zarar talebine ilişkindir.
 
 …
@@ -166,6 +182,8 @@ Yargılama sırasında 2 ayrı elektrik mühendisi bilirkişiden alınan bilirki
 Alınan elektrik mühendisi bilirkişi raporları kapsamında davacı tarafça kaçak elektrik kullanımın bulunmadığı açıklığa kavuştuğundan,son elektrik mühendisi bilirkişi raporu kapsamında toplam tüketim bedelinin 90.107,18 TL olduğu ve fazladan ödenen 441.080,19 TLnın davacıya iadesi gerektiği belirlenmekle,mahkemece de iadesi gereken tutar yönünden bu hesaplamanın dikkate alınmasında aykırılık görülmemiştir.Ayrıca davacının tacir olduğu ve davalıya kaçak elektrik kullanmamasına rağmen ödemek zorunda kaldığı tutar için munzam zararının oluştuğu ,bu hususta son mali müşavir bilirkişi raporunun hükme esas alınarak;davacının toplam 438.899,97 TL ortalama munzam zararının tespitinde de aykırı hususa rastlanmamıştır. Davacının iadesi gereken tutarda enerji verilmesine dair istinaf sebebi de yerinde görülmemiştir.Bu nedenle mahkemenin kararı usul ve hukuka uygun bulunmuştur. Bu itibarla, ilk derece mahkemesince verilen kararda mahkemenin vakıa ve hukuki değerlendirmesi bakımından usul ve esas yönünden yasaya aykırı bir durum bulunmamasına göre davacının ve davalının istinaf başvurusunun HMK 353/1-b-1 maddesi uyarınca ayrı ayrı reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 35. HD 2022/1032 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/746380200)
 
 Ayrıca alınan tüm raporlar arasında çelişki bulunup son raporun çelişkileri giderecek mahiyette olması gerektiğinden ilk raporlarla farklı olan düşüncelerin neden kaynaklandığının raporda açık bir şekilde ifade edilmesi gerektiği ve en önemlisi davacı tarafın kar mahrumiyetine ilişkin talebi yönünde raporda değerlendirme yapılması gerektiği, dava dilekçesinde davacının 818 sayılı TBK 105. maddeye taalluk eden ve fazlaya ilişkin hertürlü hakkı saklı tutularak 951.983,00.TL zararın tahsilini talep ettiği, munzam zararın kazanç kaybınıda içerdiği ve ayrıca 6098 sayılı TBK 112. madde ve 818 Sayılı BK'nun 96. maddesine göre alacaklının borçludan borcun hiç veya gereği gibi ifa edilmemesi nedeniyle tazminat isteyebilmesi için bu yüzden bir zarara uğramış olması şartını araması ve sözleşmeden kaynaklanan zararın müsbet zarar olabileceği gibi menfi zarar da olabileceği, borçlunun edayı gereği gibi ve vaktinde yerine getirseydi alacaklının mameleki ne durumda olacak idi ise aradaki farkın müsbet zararı göstereceği ve bu zararın kar mahrumiyetini de kapsadığı hususları dikkate alınarak, kar mahrumiyetine ilişkin delillerin toplanıp değerlendirilmesi" gerektiği kanaatiyle verilen kararın
 temyizi kabil olarak kaldırıldığı, Dosyanın gönderildiği ilk derece mahkemesince yeniden inceleme yapılmaksızın Dairemizce karar verilmesinin mümkün olduğu belirtilerek dosyanın iade edilmesi üzerine verilen kararın Dairemizin 2018/628-779 Esas ve Karar sayılı ilamıyla yeniden ve kesin olarak kaldırıldığı, Mahkemece devam eden yargılamada mali müşavir, hukukçu ve uzman entomologtan oluşan bilirkişi heyetinden iki ayrı ek rapor alındığı, bilirkişilerin; taraflar arasındaki ilişkiye konu mecurun davacıya gizli ayıplı olarak teslim edildiğinin dosyadaki mevcut raporlar ile sabit olduğu, davacının bu nedenle kâr mahrumiyet talebinde bulunabileceği, önceki bilirkişi heyetlerince, dosyaya mübrez emsal nitelikteki Çobançeşme Fidanlığına ait fizibilite raporunun ve Yalova Bahçe Kültürleri Araştırma Enstitüsünün 09/07/1996 ve 15/06/1990 tarihli Ankara Ziraî Mücadele Araştırma Enstitüsünün 05/07/2000 tarihli raporları incelendiğinde taraflar arasındaki ilişkiye konu mecurun ayıplı olarak teslim edildiği ve davacının kâr mahrumiyetinin dayanağı hususlarında çelişki kalmadığı, davacının 01/01/2001 tarihinden itibaren 4.955.000,00 TL kâr mahrumiyeti ve 951.963,00 TL yatırım harcama tutarları

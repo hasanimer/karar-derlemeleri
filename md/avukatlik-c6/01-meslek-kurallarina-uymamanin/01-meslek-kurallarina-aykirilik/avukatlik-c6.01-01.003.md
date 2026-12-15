@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2019/655 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520446400)
+
 Davalı davanın reddini dilemiştir.
 
 Mahkemece davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafından temyiz edilmiştir.
@@ -37,6 +39,8 @@ Nitekim bu doğrultuda, 1136 sayılı Avukatlık Kanunu’nun 34. maddesindeki �
 S O N U Ç: Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının açıklanan değişik gerekçe ve nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2019/46 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/498768100)
 
 Davalı, yargılama giderlerinin davacı tarafından ödenmediğini, davacının gerekli belgeleri tüm ısrarlarına rağmen getirmemesi nedeniyle davaların kaybedildiğini, avukatlık görevini gereği gibi ifa ettiğini savunarak davanın reddini dilemiştir.
 
@@ -58,6 +62,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay HGK 2017/418 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/315587700)
+
 Mahkemece, asıl ve birleşen davanın ayrı ayrı reddine karar verilmiş, davacı vekilinin temyizi üzerine karar, Özel Dairece başlıkta yazılı olan karar ile bozulmuştur.
 
 …
@@ -68,6 +74,8 @@ Yine, 6100 sayılı Hukuk Muhakemeleri Kanununun 77. maddesinin 1. fıkrası “
 
 ## Yargıtay HGK 2013/1612 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77620300)
+
 Dava, vekalet görevinin ihmali iddiası dayalı maddi ve manevi tazminat istemine ilişkindir.
 
 …
@@ -77,6 +85,8 @@ Ayrıca, 7201 sayılı Tebligat Kanunu’nun 11.maddesi gereğince: “Vekil vas
 Nihayet, 1136 sayılı Avukatlık Kanunu’nun 34.maddesine göre: “Avukatlar, yüklendikleri görevleri bu görevin kutsallığına yakışır bir şekilde özen, doğruluk ve onur içinde yerine getirmek ve avukatlık unvanının gerektirdiği saygı ve güvene uygun biçimde davranmak ve Türkiye Barolar Birliğince belirlenen meslek kurallarına uymakla yükümlüdürler.
 
 ## Yargıtay HGK 2012/45 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/62567300)
 
 Davacı vekilinin karar aşamasından tebligat aşamasına kadar adres değişikliği ya da vekillikten ayrıldığına ilişkin mahkemeye yapılmış bir bildirimi bulunmadığı gibi asilin de bu yönde bir bildirimi olmamıştır. Avukatlığı bıraktığını yasal temyiz süresi geçtikten sonra ileri süren adı geçen vekilin bu durumu müvekkiline ve mahkemeye bildirdiğine ilişkin bir bilgi ya da belge dosya kapsamında yer almamaktadır. Mahkemenin müvekkil-vekil arasındaki ilişki kapsamında değerlendirilmesi gereken hususları araştırma ve bildirme yükümü bulunmamaktadır.
 
@@ -110,6 +120,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 m
 
 ## Yargıtay 3. HD 2025/4644 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184410400)
+
 Davacı vekili; müvekkilinin noterlik görevine başlamadan önce davalıların vekili olduğunu, avukatlık mesleğinden noterlik mesleğine geçiş yaparken tüm dosyalarına dava dışı Avukat ..'i yetkilendirerek davalardaki hukuki hizmetin aksamadan devamını ve müvekillerinin zarar görmemesini sağladığını, davalıların müvekkiline hiç avukatlık ücreti ödemediklerini, Amasya İcra Dairesinin 2018/346 94... /35073 esas sayılı dosyalardaki 4.000,00 TL kıymet takdiri masrafı dışındaki davalarla ilgili tüm masrafları müvekkiline ödettiklerini, Amasya İcra Dairesinin 2018/24558 esas sayılı dosyasının 27.08.2018 tarihinde infaz olduğunu, dosyadaki 4.106,50 TL'nin müvekkilinin alacağı ücret alacaklarına mahsup edildiğini, davalıların bu hususta da bilgilendirildiğini, davalıların avukatlık ücreti ödeme yükümlülüğünden kaçınmak için 22.05.2019 tarihli azilname ile müvekkili avukatı ve yetkilendirilen avukat Enes'i haksız olarak azlettiklerini, Amasya İcra Dairesinin 2018/24558 esas sayılı dosyadan tahsil olunan paradan müvekkil alacağı mahsup edildiği için müvekkilinin Amasya Cumhuriyet Başsavcılığı 2020/5095 sayılı dosyası ile şikayet konusu yapıldığını, davalıların şikayetinde haksız olduğunu ve
 bakiye ücret borcunu ödemekle yükümlü olduklarını belirterek şimdilik 10.000,00 TL avukatlık ücreti alacağının faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -128,6 +140,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 m
 
 ## Yargıtay 3. HD 2024/613 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016572500)
+
 Davacılar vekili; müvekkillerin avukat olduğunu, bugüne kadar davalıyı hiç görmedikleri gibi telefonla dahi konuşmadıklarını, yalnızca müvekkillerden avukat ...'in davalının ... isimli kardeşiyle tanıştığını, bu kişinin murislerinden intikal eden taşınmazla ilgili kamulaştırmasız el atmadan kaynaklı tazminat davası açılmasını istemesi üzerine, ...'ın kendisi de dahil 10 kişi adına düzenlenmiş 02.04.2013 tarihli vekaletnameleri ofise getirerek bahse konu davanın açılmasını istediğini, sadece ... isimli şahısla görüşülmesi nedeniyle doğal olarak sadece onunla vekalet sözleşmesi imzalandığını, geriye kalan 9 kişi ile herhangi bir sözleşme akdedilemediğini, davalı asilden almış oldukları vekaletnameye istinaden Ankara 1. Asliye Hukuk Mahkemesinin 2015/182 esas ve 2016/402 karar sayılı dosyasını, Ankara 17.
 
 …
@@ -140,6 +154,8 @@ Nitekim, Avukatlık Kanununun 34 üncü maddesinde, “Avukatlar, yüklendikleri
 İlk Derece Mahkemesi kararının, değerlendirme bölümünün 4. nolu bendinde yazılı gerekçeyle BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/3852 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009549300)
 
 Davacı vekili; müvekkili ile avukat olan davalı arasında ... 1.
 
@@ -158,6 +174,8 @@ Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu
 
 ## Yargıtay 3. HD 2023/3122 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985396600)
+
 Davacı vekili; müvekkilinin ... Barosuna kayıtlı avukat olup, davalının ... 44.
 
 …
@@ -170,6 +188,8 @@ Nitekim, Avukatlık Kanununun 34 üncü maddesinde, “Avukatlar, yüklendikleri
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/2634 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980347700)
 
 Davacı; davalılardan ...'in 28.03.2005 tarihli vekaletname ile kendisini vekil tayin ettiğini ve aralarında 28.10.2014 tarihli avukatlık ücret sözleşmesinin imzalandığını, sözleşmenin 6. maddesinde kendisine net olarak 200.000,00 TL ücretin peşin ödeneceğinin, ücretin peşin ödenememesi halinde imza tarihinden ücretin ödenme tarihine kadar geçecek zaman için ücret alacağına yasal faiz uygulanarak ödenmesinin taahhüt edildiğini, diğer davalı ...'ün ise sözleşmede kefil olarak imzasının bulunduğunu, davalı ...'in 09.10.2018 tarihli azilnamede "gördüğüm lüzum üzerine" ifadelerine yer vererek kendisini azlettiğini, haksız azil ile ücret alacağı muaccel hale geldiğinden başlattığı takibe davalıların haksız olarak itiraz ettiklerini ileri sürerek; itirazın iptali ile takibin devamına, lehine icra inkar tazminatına hükmedilmesini, alacağın müştereken ve müteselsilen borçlulardan tahsiline karar verilmesini talep etmiştir.
 
@@ -184,6 +204,8 @@ Aynı Kanun'un 174 üncü maddesi; "Avukatın azli halinde ücretin tamamı veri
 " 7-Davacı tarafından yapılan 200,00 TL araç ücreti ve 358,00 TL tebligat/posta masrafı toplamı 558,00 TL'nin davalı ... mirasçıları olan dahili davalılardan müştereken ve müteselsilen alınarak davacıya verilmesine," ibarelerinin yazılması suretiyle kararın DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 3. HD 2023/2626 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977423600)
 
 Davacı; davalı avukatlar ile kurum arasında 11.06.2015 tarihinde karşılıklı olarak avukatlık sözleşmesi düzenlendiğini, bu sözleşmeye binaen ...
 
@@ -200,6 +222,8 @@ Kural olarak belli bir olayın gerçekleşip gerçekleşmediğini, tarafların i
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 Sayılı Hukuk Muhakemeleri Kanunu’nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/2625 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979663600)
 
 Davacı;
 04.05.2009 tarihinden itibaren davalı kurumun avukatlığını üstlendiğini, davalının kendisini haksız yere 04.06.2014 tarihinde azlettiğini, azilnamede, bir mesleki sigortasının bulunmadığı gerekçe gösterilerek avukatlık sözleşmesinin feshedildiğinin bildirildiğini, davalı kurumca sunulan bu gerekçenin salt bir kurmacadan ibaret olduğunu, zira davalı kurum avukatlığını üstlendiği her dönemde mesleki sigortasının bulunduğunu, bu durumun dilekçe ekinde sunulan poliçeden de anlaşıldığını, davalı kurumun hak kazanmış olduğu alacak kalemlerinin de hiçbirini ödemediğini, taraflar arasında akdedilen avukatlık sözleşmesi uyarınca her ay maaş başlığı altında 1.245,76 TL miktarında bir ödeme yapılacağının kararlaştırıldığını, davalı kurumca ödenmesi gereken iki aylık maaş bedelinin de ödenmediğini beyan ederek; fazlaya ilişkin hakları ile diğer konulara dair talepte bulunma ve dava açma haklarının saklı kalması kaydıyla şimdilik, 1.000,00 TL mahkeme işlemlerinden doğan vekalet ücreti alacağına tahakkuk tarihinden itibaren yasal oranı uygulanarak davalı kurumdan tahsilini, 1.000,00 TL takip edilen icra işlemlerinden doğan vekalet ücreti alacağına tahakkuk tarihinden itibaren yasal faizi ile
@@ -222,6 +246,8 @@ Aynı Kanunun 174 üncü maddesi "Avukatın azli halinde ücretin tamamı verili
 
 ## Yargıtay 3. HD 2023/2593 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980747900)
+
 1\.
 
 …
@@ -243,6 +269,8 @@ Davacının yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uy
 
 ## Yargıtay 3. HD 2023/2572 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979650300)
+
 Davacı; davalı borçlu aleyhine alacağının tahsili için ... 2. İcra Müdürlüğünün 2014/10056 E. sayılı dosyası ile icra takibi yapıldığını, açılan takibin davalı borçluların vekili aracılığı ile 11.09.2014 tarihinde yapılan itirazla takibin durduğunu, davalı borçlu tarafın itiraz dilekçelerinde herhangi bir borçlarının olmadığını, azlin haklı olduğunu beyan ettiklerini, 18.06.2010 tarihli avukatlık ve hukuki danışmanlık sözleşmesi ile davalıya hizmet verdiğini, ...
 
 …
@@ -260,6 +288,8 @@ Aynı Kanun'un 34 üncü maddesi; "Avukatlar, yüklendikleri görevleri bu göre
 İlk Derece Mahkemesi kararının davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/2029 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963541100)
 
 Davalı vekili; davacının davalıya verdiği vekaletnamede tevkil yetkisini de verdiğini, Avukatlık Kanunu'nun 171 ... maddesinin ikinci fıkrasına göre başka bir avukata yetki vererek davayı takip ettirebileceklerini, sözleşmede tevkil yetkisini kullanmamak gibi aksine açık bir hükmün bulunmadığını, dosyanın Yargıtay'da bir başka dosyayı beklediğini, hakim değişikliği nedeniyle geçici hakim tarafından bakıldığını, sonuçta yargılamanın uzamasına neden olunmadığı, Kahramanmaraş 2. Asliye Hukuk Mahkemesi dosyasının yasal süre içinde davalı tarafından temyiz edildiğini ve 09.06.2015 tarihinde Yargıtay 8.
 
@@ -280,6 +310,8 @@ Avukatlık Kanunu’nun "Avukatlık sözleşmesinin kapsamı" başlıklı 163 ü
 Temyiz olunan Bölge Adliye Mahkemesi kararının davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/2028 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963484400)
 
 Davacı/karşı davalı dava dilekçesinde; avukat olduğunu, İstanbul 18. Asliye Ticaret Mahkemesinin 2011/364 E. sayılı dosyasında davalıyı vekili olarak temsil ettiğini, dosyanın lehe neticelenmesi ve temyiz aşamasının da sonlanmasının ardından, davalının hiçbir haklı neden yokken kendisini 13.01.2014 tarihinde azlettiğini, 15.02.2011 tarihli avukatlık ücret sözleşmesi gereği yargılama sırasındaki tüm dava masraflarının kendisi tarafından ödendiğini, davalının azil sebebinin sonuca etkili olmadığını, karar her ne kadar "paranın bankaya yattığı tarihten itibaren akdi faizi ile birlikte tahsiline karar verilmesi gerektiği" şeklinde temyiz edilmişse de, bu taleplerinin Yargıtay 11.
 

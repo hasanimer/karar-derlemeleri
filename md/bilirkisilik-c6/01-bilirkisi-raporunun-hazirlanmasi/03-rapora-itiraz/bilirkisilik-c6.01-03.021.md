@@ -38,6 +38,8 @@ Zira davanın, niteliği itibarıyla, kamu düzeninden olmayan ve dava malzemesi
 
 ## İzmir BAM 20. HD 2023/1883 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975335000)
+
 Davacı vekili dava dilekçesinde özetle; davalı şirket ile müvekkili banka arasında davaya konu genel kredi sözleşmeleri imzalandığını, davalı gerçek kişilerin sözleşmede müşterek borçlu ve müteselsil kefil sıfatıyla yer aldıklarını, davalı şirkete kullandırılan kredi borcunun ödenmemesi üzerine hesabın kat edilerek davalılara ihtarnamenin tebliğ edildiğini, ihtarnameye rağmen ödeme yapılmaması üzerine icra takibine geçildiğini, alacağın sözleşmeye dayanmakta olup sözleşmede temerrüt halinde uygulanacak faiz oranının ne şekilde hesaplanacağının belirlendiğini, talep edilen faiz ve oranının kredi sözleşmesi ile banka uygulamasına uygun olduğunu, kredi garanti fonu teminatlı olarak kullandırılan kredilere ilişkin tahsilatın tazmin edilen kefalet oranında kuruma aktarılacağını, tahsilat yükümlülüğünün müvekkili bankada olduğunu bildirmiş itirazın iptali ile takibin devamına, davalıların icra inkar tazminatı ile sorumlu tutulmalarına karar verilmesini talep etmiştir.
 
 …
@@ -62,6 +64,8 @@ Davacı vekili ve davalılar vekilinin İzmir 7. Asliye Ticaret Mahkemesi'nin 17
 
 ## İstanbul BAM 16. HD 2023/1857 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975908700)
+
 …
 
 : Dava, davacı adına tescilli ... numaralı endüstriyel tasarımın koruma kapsamında kalan ürünlerin benzerinin davalı tarafça üretilip, Butik Melike isimli işyerine satılmak suretiyle meydana geldiği iddia edilen tasarım haklarına tecavüzün ve haksız rekabetin tespiti, durdurulması ve önlenmesi ile maddi ve manevi tazminata ilişkindir. İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. İlk derece mahkemesince yukarıda yazılı şekilde davanın kısmen kabulüne karar verilmiştir.
@@ -70,6 +74,8 @@ Karar davacı vekili tarafından istinaf edilmiştir.Dosya kapsamı, mevcut deli
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2023/1831 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974132200)
 
 07.09.2015 tarihli bilirkişi raporunda; davalılardan ... ile ...'ın, davacıdan elde ettikleri müşteri listelerini tek başına ticari sır sayılamayacağı, işten ayrılırken başkaca hangi bilgi ve belgeleri kopyaladığının tam olarak tespit edilemediği, dolayısıyla o bilgi ve belgelerin ticari sır teşkil edip etmedikleri konusunda takdirin mahkemeye ait olduğu, bu bilgilerin ticari sır sayılsa bile dava dosyasından anlaşıldığı kadarıyla, davalıların bu bilgileri ifşa ettiklerine veya değerlendirdiklerine dair somut bir bilginin bulunmadığı, davacı şirketin eski müşterilerinden birinin sonradan davalı şirket ile çalışmaya başlamış olmasının tek başına ticari sırrın değerlendirilmesi veya müşteri ayartılması olarak görülemeyeceği, bu sebeple gerçek kişi davalıların, iş sözleşmelerindeki sir saklama yükümlülüklerini ihlal ettikleri iddiasının da ispatlanamadığı, bununla birlikte davah şirketin davacının hak sahibi olduğu iş ürünü olan ... adlı programı kullanması veya bu programı kullanmayı taahhüt ederek ticari faaliyette bulunmasının TTK m.
 55/1-c bendinde belirtilen haksız rekabet fiilini teşkil ettiği, yine, davacı şirketle kısmen de olsa aynı konularda faaliyette bulunan bir şirket kurması ve ortak olması sebebiyle davalılardan ...'in davacı şirketle arasındaki iş sözleşmesinin 1l. maddesinde belirtilen rekabet yasağını ihlal ettiği belirtilmiştir. Davacı şirket tarafından bilirkişi raporuna karşı yazılı beyan ve itirazda bulunularak davalı eylemlerinin TTK 54 madde hükmünce de değerlendirilmesi gerektiğini, rakipler arasındaki ilişkiyi etkilediğini, haksız rekabet olarak nitelendirilmesi gerektiğini belirterek, yeni bir bilirkişi heyetinden rapor alınmasını ve taleplerinin kabulüne karar verilmesini istemiştir. Davalılar vekili bilirkişi raporuna karşı yazılı beyan ve itirazlarında ,aleyhe olan hususları kabul etmediklerini belirterek yeniden inceleme yapılmasını ve ek rapor hazırlanmak üzere dosyanın bilirkişiye tevdiini istemişlerdir.
@@ -82,6 +88,8 @@ defter ve belgeler sunulduğu takdirde, tazminat talebine ilişkin bir değerlen
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyarınca, her iki taraf vekillerinin istinaf başvurularının ayrı ayrı esastan reddine …
 
 ## Ankara BAM 21. HD 2023/1722 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985925500)
 
 Davalı vekili cevap dilekçesinde özetle; taraflar arasında akdedilen 14/12/2001 tarihli protokolün 5.maddesi gereğince tahkim itirazında bulunduklarını, dava konusu talepler yönünden zamanaşımı sürelerinin geçtiğini, Başkanlıkça devralınan hak ve yükümlülüklerin sadece mülkiyeti Başkanlığa devredilen taşınmazlarla sınırlı olduğunu, Başkanlığa devredilen taşınmazlarla ilgili hak ve yükümlülüklerden sadece devir protokol tarihi olan 14/12/2001 tarihinden sonraki iş ve işlemlerden kaynaklananların Başkanlığa ait olduğunu 14/12/2001 tarihinden önceki iş ve işlemlerle ilgili hak ve yükümlülüklerin ise tasfiye halindeki Bankaya ait olup bunlarla ilgili hukuki işlemlerinde Bankanın sorumluluğunda olduğunu savunarak davanın usul ve esastan reddini istemiştir.
 
@@ -113,6 +121,8 @@ Birleşen dosya yönünden yapılan istinaf incelemesinden; HMK'nun 186. Maddesi
 
 ## İzmir BAM 20. HD 2023/1625 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960168200)
+
 Davalılar ... Sanayi Ticaret Limited Şirketi, ...
 
 …
@@ -133,6 +143,8 @@ Davalı ... vekilinin İzmir 7. Asliye Ticaret Mahkemesi'nin 2019/728 Esas - 202
 
 ## İstanbul BAM 9. HD 2023/1579 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946166500)
+
 Dairemiz kararı doğrultusunda İTÜ öğretim üyesi bilirkişi heyetinden alınan kusur raporunda kazanın oluşumunda sürücü ve yayaların %50 oranında kusurlu oldukları tespit edilmiştir. Mahkemenin ilk kararına karşı yalnızca davalı sigorta şirketi kusur yönünden itirazda bulunmuştur. Ancak Dairemiz kararından sonra alınan İTÜ bilirkişi heyetince düzenlenen kusur raporu davalı sigorta şirketi vekiline HMK 281. maddesi gereğince ihtarat içeren tebligat ile tebliğ edildiği halde davalı vekilinin süresi içerisinde rapora itiraz etmediği görülmektedir.
 
 …
@@ -140,6 +152,8 @@ Dairemiz kararı doğrultusunda İTÜ öğretim üyesi bilirkişi heyetinden al�
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacılar vekili ile davalı ... Sigorta A.Ş. vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2023/1566 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946989500)
 
 DAVACI VEKİLİ İSTİNAF DİLEKÇESİNDE ÖZETLE; Mahkemenin, eksik inceleme ile verilen bilirkişi raporuna itibar etmiş olup hatalı ve itiraz görmüş bilirkişi raporu baz alınarak kurulan hükmün kaldırılması gerektiğini, Yargıtay içtihatlarının da bu yönde olduğunu, Yargıtay 22. Hukuk Dairesi'nin E 2019/5678 - K 2019/20807 T. 11/11/2019 sayılı kararda; " ...
 
@@ -155,6 +169,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvuruların�
 
 ## İstanbul BAM 3. HD 2023/1457 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891769500)
+
 Dava, kaçak tahakkukuna adayalı başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -167,6 +183,8 @@ Tüm bu açıklamalar ışığında somut olay değerlendirildiğinde; ticaretha
 "(1) Taraflar, bilirkişi raporunun, kendilerine tebliği tarihinden itibaren iki hafta içinde, raporda eksik gördükleri hususların, bilirkişiye tamamlattırılmasını; belirsizlik gösteren hususlar hakkında ise bilirkişinin açıklama yapmasının sağlanmasını veya yeni bilirkişi atanmasını mahkemeden talep edebilirler." hükmünü içermektedir. Tüm bunlara göre, davalı şirket tarafından takibe itirazda elektriğin usule uygun olmadan kesildiği ileri sürülmüş olup, mahkemece davalının tutanak öncesi aboneliğinin olup olmadığı, varsa aboneliğin sona erdirilme nedenleri tartışılmamış, varsa önceki tüketimleri ve faturalandırmalar raporda değerlendirilmemiştir. Bilirkişi raporuna karşı her iki taraf da itiraz etmiştir. Mahkemece bu itirazlar değerlendirilmeksizin tutanakların aksi sabit oluncaya dek geçerli olduğu gerekçesiyle yazılı şekilde karar verilmesi usul ve yasaya uygun değildir.
 
 ## Ankara BAM 21. HD 2023/1164 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/945290600)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin davalı şirketin eski ortağı olduğunu, ortaklar arasında yaşanan uyuşmazlık sonrasında 02/07/2018 tarihinde hisselerini devrederek ortaklıktan ayrıldığını, hisseleri devir tarihinde müvekkilinin davalı şirkete bir borcu bulunmadığını, devir tarihinden sonraki sürece ait hiçbir borçtan müvekkilinin sorumluluğunun kalmadığı, önceki dönemlere dair şirket borçlarından da berî kılındığının hisse devir kararında yazıldığını, buna karşın, davalı şirketin müvekkiline yüklü miktarda borcu bulunduğunu, davalı şirketin ortağı olduğu dönemlerde müvekkili tarafından şirkete borç para verildiğini, 31/12/2017 tarihi itibariyle güncel ortaklara borç durumunu gösterir davalı şirket mizanına göre davalı şirketin müvekkiline 384.202,82 TL borcu bulunduğunu, 2018 senesi içerisinde davalı şirkete ilave olarak 87.262 TL daha borç olarak verildiğini, alacağını tahsili için Ankara 14.
 

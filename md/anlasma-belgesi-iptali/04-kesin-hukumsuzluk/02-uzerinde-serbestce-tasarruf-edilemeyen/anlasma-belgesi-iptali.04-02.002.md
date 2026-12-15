@@ -45,6 +45,8 @@ Somut olayda; davacı 11.04.2023 tarihinde meydana gelen trafik kazasında yaral
 
 ## İstanbul BAM 9. HD 2026/840 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204112200)
+
 Dava, yarala-malı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -78,6 +80,8 @@ Buna göre arabuluculuk faaliyeti sonunda düzenlenen anlaşma belgesine icra ed
 Karşı taraf (davalı) vekilinin istinaf başvurusunun kabulü ile H.M.K.'nun 353/1-b-2 maddesi gereğince İstanbul Anadolu 29. Sulh Hukuk Mahkemesinin 2025/161 E. - 2025/654 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2024/678 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038070600)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; davacının dava tarihinden önce gerçekleştirilen arabuluculuk görüşmeleri sırasında 21/07/2022 tarihli 2022/71237 sayılı arabuluculuk anlaşmasının sağlandığı, Arabuluculuk Kanununun 18/3 maddesi uyarınca 21/07/2022 tarihli 2022/71237 sayılı arabuluculuk anlaşması ile ilgili olmak üzere Gebze Sulh Hukuk Mahkemesinin 2023/717 Esas 2023/787 Karar sayılı kararı ile icra edilebilirlik şerhi verildiği ve kararın 27/07/2023 tarihinde kesinleştiği, arabuluculuk görüşmeleri sonunda ilama bağlanan alacakla ilgili bu kez iflas takibine yapılan itirazın kaldırılması ve davalının iflasına karar verilmesine dair işbu davanın açıldığı oysa Yargıtay İçtihadı Birleştirme Hukuk Genel Kurulunun 10/07/2017 tarih 2017/2 Esas 2017/3 Karar sayılı ilamında belirtildiği üzere ilama bağlanmış bir alacağın adi takip yoluyla iflas takibi yapılarak itirazın kaldırılması suretiyle yeniden ilama bağlanması ve takibin devam ettirilmesi isteminde davacının hukuki yararının bulunmadığı gerekçesi ile HMK'nın 114/1-h ve HMK'nın 115/2 maddeleri gereği davanın usulden reddine karar verilmiştir.
 

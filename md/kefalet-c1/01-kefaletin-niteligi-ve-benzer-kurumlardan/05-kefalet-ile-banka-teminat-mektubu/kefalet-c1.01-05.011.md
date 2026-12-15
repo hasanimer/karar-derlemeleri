@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2025/449 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152162300)
+
 Davalı vekili cevap dilekçesinde özetle; davacılar tarafından keşide edilerek müvekkiline sunulan vekaletnameye göre kredinin yetkili kişi tarafından kullanıldığını, kullanılan kredinin bch kredisi olduğunu, 24/12/2017 tarihinden bu yana farklı tarihlerde kullanılan kredilerin şirketin bilgisi dışında kullanıldığı iddiasının hayatın olağan akışına aykırı olduğunu, davacının iradesi dışında kullanıldığını ileri sürdüğü krediyi bir yıl boyunca harcadığını, kredinin varlığından habersiz olmadığını, dava konusu hesap üzerinde yapılan işlemler karşısında herhangi bir ihtirazi kayıt ileri sürmediğini, çek sorumluluk bedellerinin sözleşme gereğince müvekkili tarafından talep edilebileceğini, takip tarihinden sonra davacı tarafından bazı çeklerin iade edildiğini, cevap dilekçesi tarihi itibarıyla 7 adet çek yaprağının iade edilmemiş durumda bulunduğunu, 7.840,00 TL bedelin depo edilmesi gerektiğini belirterek davanın reddini istemiştir.
 
 …
@@ -40,6 +42,8 @@ Anılan davada hükme esas alınan bilirkişi raporunda, davacı şirketin verdi
 TL BSMV olmak üzere toplam 500.712,68 TL toplam alacak bulunduğu tespit edilmiştir.
 
 ## Ankara BAM 21. HD 2025/442 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152146400)
 
 Davalı ... İnşaat...AŞ vekili cevap dilekçesinde özetle; davacının takibe konu edilmeye elverişli bir alacağı bulunmadığını, alacaklı bankalar, TMSF ile müvekkili ve ...
 
@@ -62,6 +66,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## Ankara BAM 21. HD 2025/417 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149382000)
+
 Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, alacağın muaccel olmadığını, davacı bankanın kullandırılan kredinin vade tarihini beklemeden hesabı kat edip takip başlattığını, davalıların kredi taksitlerini ödemede temerrüde düşmediklerini, 1603 7820602 nolu 1.570.000-TL bedelli kredinin ilk taksidinin 22/02/2019 olduğunu, kat ihtarnamesinin ise 14/02/2019 tarihinde gönderildiğini, diğer yandan kat ihtarnamesine konu edilen diğer kredi borçlarının Haziran 2019 ayına kadar ödemesinin yapılabilmesi amacıyla davalı ... Seyahat ...
 
 …
@@ -82,6 +88,8 @@ Banka'nın bu maddeye atıfla haklarını kullanmaya karar vermesi halinde, teme
 Hukuk Dairesinin istikrar kazanmış uygulaması olduğu, gayri nakdi kredilere ilişkin davalı kefillerin çek yaprağı banka yükümlülük bedelinin depo edilmesinden ve teminat mektubu bedellerinin depo edilmesinden sorumluluğu olmadığının bilirkişi rapor ve ek raporu kapsamında usulünce tespit edilmiş olması dikkate alındığında, mahkemece, rapor doğrultusunda karar verilmesinde bir isabetsizlik bulunmayıp davacı bankanın, bu hususa ilişkin itirazlarının yerinde olmadığı anlaşılmıştır. Yine yukarıda kapsamlı şekilde açıklandığı üzere davalı kefil ... şirketi yönünden temerrüt tarihi olarak takip tarihinin esas alınmasında da bir isabetsizlik bulunmamaktadır.
 
 ## İstanbul BAM 14. HD 2025/357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131975500)
 
 Noterliğinde 15.12.2017 tarihinde noter ihtarnamesinin düzenlendiği,ihtarnamede, şirkete kredilerin tahsis edildiği, 15.12.2017 tarihi itibari ile borç tutarının ayrı ayrı ne kadar olduğunun ve ayrıca teminat mektubu ile çek karnesinden kaynaklanan depo bedeli ile sorumluluk miktarlarının belirtilerek 24 saat içerisinde ödenmesinin talep edildiği, talep dilekçesinde; kredilerden ve Türk Lirası borçlardan kaynaklanan 769.525,77 TL'nin nakden, gayri nakdi kredilerden kaynaklanan 140.400,00 TL'nin depo edilmesi, Çek Kanununa tabi 17 adet iade edilmemiş karşılıksız çek sebebi ile 23.970,00 TL'nin nakden depo edilmesinin belirtildiği, aynı ihtarnamede ... ve ...'ın maliki bulunduğu taşınmazdan dolayı teminat olarak taşınmazın ipotek edildiğinden borçtan ayrıca sorumlu oldukları ve yine...'nun başka bir taşınmaz yönünden borca ilişkin verdiği ipotek nedeni ile sorumlu olduğu hususlarına yer verildiği, müteselsil kefillerin sorumlu olduğu kredilerin ayrı ayrı numaraları ile birlikte teminat mektup ve iade edilmeyen karşılıksız çıkan çeklerden ve müteselsilen sorumlu olduklarının belirtildiği, davacı banka tarafından davalı kefiller hakkında ... sayılı dosyasında 19.01.2018 tarihinde
 tahsilde tekerrür olmamak, fazlaya ilişkin haklar saklı kalmak kaydı ile banka tarafından kredi sözleşmelerine bağlı olarak şirket lehine tesis edilen kredilerden kaynaklanan 15.12.2017 tarihli ihtarnameye konu ticari kredilerden kaynaklanan toplan 655.696,84 TL asıl alacak ile ferileri olmak üzere 684.280,65 TL alacağın tahsili amacı ile ilamsız icra takibi başlattığı, takip talebinde yıllık %48 faiz oranında temerrüt faizi talep edildiği, davacı banka tarafından... sayılı dosyasında ise 29.01.2018 tarihinde bu kez dava dışı şirket ile birlikte davalılar..., ... ve dava dışı ... aleyhine ipoteğin paraya çevrilmesi yolu ile icra takibi başlattığı, takip talebinde tahsilde tekerrür olmamak kaydına yer verildiği, davalıların itirazı üzerine davacı vekili tarafından ... sayılı dosyasında davalı kefiller hakkında başlatılan ilamsız icra takibine itiraz üzerine İİK 67.maddesi gereğince bir yılık hak düşürücü süre içerisinde iş bu itirazın iptali davasını açılmış olduğu, dava dilekçesinde ... ödemesi ile ilgili herhangi bir açıklamaya yer verilmediği, yargılama aşamasında davalı borçlulardan ...'a gönderilen ödeme emrine yasal süresi içerisinde itiraz edilmemiş olduğunun icra müdürlüğü
@@ -114,6 +122,8 @@ Yargılama aşamasında alınan ve banka kayıtları üzerinde yerinde yapılan 
 bırakıldığı, avans mektup bakiyesi 318.114,39 TL'nin 16/11/2020 tarihinde, 346.000,00 Usd mektubun 150.682,35 TL kısmının 17/07/2020 tarihinde tazmin olduğu, tazmin olan mektupların tazmin, tahsil tarihleri arasında geçecek süre için %40 temerrüt faizi üzerinden hesaplanacak faiz ve BSMV ile davalılardan tahsili gerektiği, tazmin dava tarihinden sonra olduğundan borç hesabına dahil edilmediği, infaz sırasında dikkate alınması gerektiği, kalan 3 adet teminat mektup bedeli 1.828.421,57 TL ile 346.000,00 Usd bedelli teminat mektubundan kalan 184.329,91 Usd'nin kefillerden deposunun talep edileceğine dair açık hüküm bulunmadığından davalı kefillerin borçtan sorumlu olmadıkları, 3 adet çekten kaynaklanan 6.090,00 TL'nin deposundan açık hüküm bulunmaması nedeniyle davalı kefillerin sorumlu olmadığı yönünde kanaat bildirilmiştir.
 
 ## Ankara BAM 21. HD 2025/295 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141698600)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili banka ile dava dışı ... arasında akdedilen genel kredi sözleşmesine davalıların müşterek borçlu ve müteselsil kefil sıfatıyla imzaladığını, asıl borçlu tarafından anılan sözleşme hükümleri gereğinin yerine getirilmemesi üzerine ihtarname keşide edildiğini ve akabinde başlatılan icra takibine davalıların itiraz etmesi üzerine takibin durduğunu, davalıların müşterek borçlu - müteselsil kefil sıfatıyla sözleşmeyi imzalamış olmaları nedeniyle bankanın rehni paraya çevirmeden önce doğrudan müteselsil kefile müracaat edebileceğini, davalıların kefalet limitlerinin ve temerrüt faizi oranının sözleşme ile belirlenmiş olduğunu ve sözleşme ile belirlenmiş temerrüt faizi oranının uygulanmasında yasaya aykırı bir durum bulunmadığını iddia ederek haksız ve hukuki dayanaktan yoksun olan itirazın iptali ile takibin devamına, %20'den aşağı olmamak üzere icra inkar tazminatının davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 

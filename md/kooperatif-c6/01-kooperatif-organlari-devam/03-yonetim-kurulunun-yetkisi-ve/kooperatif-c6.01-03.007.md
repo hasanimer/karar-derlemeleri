@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2020/2056 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/608691900)
+
 Dava, kooperatif üyesinin açmış olduğu tapu iptali ve tescili olmadığı takdirde uğranılan zararın tahsili istemine ilişkindir.
 
 …
@@ -34,6 +36,8 @@ Diğer yandan, davalılar vekili tarafından, hakkında açılan dava pasif husu
 
 ## İstanbul BAM 17. HD 2020/1920 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601733500)
+
 30.09.2015 tarihli bilirkişi heyet raporunda, özü itibariyle incelenmesi gereken konunun dava dışı kooperatifin ortaklık hissesinin devrinin geçerli olup olmadığı ve davacının kooperatif ortağı olarak sayılması gerekip gerekmeyeceği hususu olduğu, böyle bir davada verilecek kararın dava dışı kooperatif kayıtlarına dayanmanın yanında aynı zamanda kooperatif ortaklık ilişkilerini de ilgilendiren bir karar olacağı, davacı iddiasının yasa ve ana sözleşme hükümleri gereğince geçerli bulunmadığı, öncelikle kooperatiflerde hisselerin bölünmesinin kural olarak mümkün olmamakla birlikte ölüm halinde mirasçıların kooperatifte ortak olarak kalmalarının mümkün olduğu, 1163 sayılı Kanunun 14.maddenin bu hususu düzenlediği, ölen ortağın mirasçılarının kooperatif ortağı olarak ortaklığa devam etmelerini mümkün kıldığı, dolayısıyla davacının ortaklığa devam edebilmesi için herhangi bir yasal engel olmadığı, buna rağmen davacının 27.09.2011 tarihli bir ortaklık pay senedi devri imzaladığını, dava dışı kooperatifteki 71 nolu ortaklığa ait miras hissesini ... ‘ya devretmiş bulunduğu, devir senedi sözleşmesinin yönetim kurulu huzurunda yapıldığı, yönetim kurulu üyelerinin imzalarının olduğu, yönetim
 kurulu kararı ile ... ‘nın 383 nolu ortak olarak ortaklığa kabul edildiği, mevcut durumda hiçbir yasal zorunluluk bulunmamasına rağmen davacının kooperatif hissesinin elbirliği ile mülkiyete konu olamayacağı gerekçesiyle evraklar imzaladığı ve bu arada farkında olmadan istem dışı devir senedini tanzim etmiş olduğu hususunun geçerli bir iddia sayılamayacağı, davacı tarafından devir tarihinden dava tarihine kadar 3 yıllık bir zaman süreci içinde kooperatifle ortaklık konusunda ilişkilerini devam ettirip ettirmediği hususlarının dava dışı kooperatifle ilgili olduğu, davacının taleplerinin haklı bulunmadığı belirtilmiştir. 19.08.2016 tarihli 2.
 
@@ -44,6 +48,8 @@ Bilirkişi raporunda, davalı kooperatifin kuruluş tarihinden itibaren tüm gen
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-A) Davacı vekilinin aşağıdaki bendin kapsamı dışında kalan diğer istinaf nedenlerinin REDDİNE, 2- B)Davacı vekilinin istinaf başvurusunun asıl davada takdir edilen vekalet ücreti yönünden KABULÜNE, 3- C)Bakırköy 4.Asliye Ticaret Mahkemesinin 2014/706 Esas, 2017/934 Karar ve 28.09.2017 tarihli kararının KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2020/408 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/572933800)
 
 1163 sayılı Kooperatifler Kanununun 23. maddesinde hak ve vecibelerde eşitlik düzenlenmiştir."Ortaklar bu Kanunun kabul ettiği esaslar dahilinde hak ve vecibelerde eşittirler"ifadesine yer verilmiştir. Ortakların hakları, bireysel olarak kullanabilecekleri ve toplu olarak kullanabilecekleri haklardır. Ortakların bireysel olarak kullanabileceği hakları, ortaklıktan çıkma hakkı, payını devir hakkı, bilgi edinme hakkı, genel kurula katılma hakkı, genel kurul kararını iptal için dava açma hakkı gibi haklar, toplu kullanılacak haklar ise, genel kurulu toplantıya çağırma ve gündeme ilave yapılmasını isteme haklarıdır. Ortakların yükümlülük ve sorumlulukları ise, parasal yükümlülüğün yerine getirilmesi ödevi ve sır saklama yükümlülüğüdür. Somut olayda; 1163 sayılı Kooperatifler Kanunun 53.maddede belirtildiği şekilde, iptali talep edilen genel kurul kararının kanuna, ana sözleşme hükümlerine, iyi niyet kurallarına aykırı olduğu kabul edilemeyecektir. Çünkü yukarıda ayrıntılı şekilde belirtildiği üzere, genel kurulda alınan kararın dayanağı kooperatif ana sözleşmesinden kaynaklanmakta olup, bütün üyelere aynı şekilde uygulandığı farklı bir uygulamanın olmadığı anlaşılmaktadır.
 Yine mutlak butlan ile geçersiz olduğu iddiası ise, somut olaydaki alınan kararın niteliği, kooperatif ana sözleşmesinin içeriği ve kooperatifin kuruluş amacı ve ilgili kuralları itibari ile kooperatif kararın mutlak butlan ile batıl olduğunun kabulü mümkün görülmemiştir. Davacılar, cezai yaptırımın alınması yönünden davalı kooperatifin yetkisi ve görevi olmadığını belirtmiş ise de; söz konusu alınan karar TCK kapsamında veya kamu düzenine ilişkin genel kapsamda bir ceza değildir. Alınan karar, kooperatifle ilgili üyelerin uymakla mükellef olduğu, aksi takdirde uygulanması gereken tazmini nitelikte kararlar olup, cezai nitelikte kararlar olarak kabulü de mümkün değildir.

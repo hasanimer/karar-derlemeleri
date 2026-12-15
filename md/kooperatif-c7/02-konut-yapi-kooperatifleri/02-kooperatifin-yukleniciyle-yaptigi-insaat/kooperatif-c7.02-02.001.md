@@ -27,6 +27,8 @@ Başvurucu, Kooperatifin yönetim kurulu başkanıdır. İflasının sona erdiğ
 
 ## Danıştay 9. D. 2024/891 E., 2024/4403 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112321600)
+
 Bu nedenle, anılan kooperatif tarafından dairelerin ve iş yerinin arsa sahibine teslimlerinin arsa karşılığı inşaat sözleşmesi uyarınca 3065 sayılı Katma Değer Vergisi Kanununun 1. maddesi kapsamında bir teslim sayılması mümkün değildir. Aksi düşüncenin varsayımla mükellefiyet yaratılması sonucunu doğuracağı, bununda "verginin kanuniliği" ilkesi ile bağdaşmayacağı kuşkusuzdur.
 
 Bu durumda, anılan kooperatif tarafından arsa karşılığı inşa edilen daire ve iş yeri teslimlerinin katma değer vergisine tabi olmadığından ve dava konusu cezalı tarhiyata dayanak inceleme raporunda bir kat vergi ziyaı cezasının kesilmesi gerektiği belirtilmesine karşın Vergi Dairesi Müdürlüğünce düzenlenen ihbarnamede vergi ziyaı cezasının tekerrür hükümleri uygulanmak suretiyle artırıldığından, vergi ziyaı cezasının tekerrür hükümleri nedeniyle artırılan bu kısmı yönünden temyize konu kararda gerekçe oluşturulmadığı ve hüküm kurulmadığı görüldüğünden, davanın reddine ilişkin Bölge İdare Mahkemesi kararının bu kısımlar yönünden bozulması gerekmektedir.
@@ -37,6 +39,8 @@ Bu durumda, anılan kooperatif tarafından arsa karşılığı inşa edilen dair
 
 ## Danıştay 13. D. 2021/4606 E., 2021/4494 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/741566900)
+
 Öte yandan, davacı tarafından, ihale şartnamesinin tek bir kooperatife özel olarak hazırlandığı, ihaleyi kazanan kooperatifin şartnameye uygun olmadığı, zira güzergâh izin belgesinin iptal edildiği, bu nedenle C plakanın da iptal edilmesi gerektiği iddia edilmiş ise de, ileri sürülen iddiaların soyut nitelikte olduğu, ihaleye davacı da dahil başkaca herhangi bir isteklinin katılmadığı, sözleşmeyi imzalayan yüklenici tarafından kira sözleşmesi kapsamında kullanılacak araçlar için kira sözleşmesinin sona ereceği güne kadar C Plaka Yönetmeliği'nin ilgili maddesine göre, her yıl 01-31 Ocak tarihleri arasında işletme izin belgesi işlemlerinin gerçekleştirmek zorunda olunduğu, ayrıca sözleşmede 3 ay içerisinde C Plaka İşletme İzin Belgesi almak için Ulaşım Dairesi Başkanlığı'na başvuru yapılması şartının getirildiği anlaşıldığından söz konusu iddialara itibar edilmediği belirtilmiştir.
 
 …
@@ -44,6 +48,8 @@ Bu durumda, anılan kooperatif tarafından arsa karşılığı inşa edilen dair
 Davanın yukarıda özetlenen gerekçeyle reddi yolundaki .... İdare Mahkemesi'nin ...tarih ve E:..., K:...sayılı temyize konu kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından anılan Mahkeme kararının ONANMASINA …
 
 ## Danıştay 4. D. 2021/6046 E., 2021/4369 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714303700)
 
 İlk Derece Mahkemesi kararının özeti: ... Vergi Mahkemesince verilen …
 
@@ -57,6 +63,8 @@ sayılı kararda; Kurumlar Vergisi Kanunu'nda öngörülen muafiyet şartların�
 
 ## Danıştay Vergi Dava Daireleri Kurulu 2019/1280 E., 2021/181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652967900)
+
 Uyuşmazlığın çözümünü teminen verilen 15/03/2012 tarihli ara kararına cevaben, davacı kooperatife kat karşılığı inşaat sözleşmesine istinaden konut teslimi yapan müteahhit ... tarafından dosyaya sunulan 2006 ilâ 2009 yıllarına ait yevmiye defterleri, katma değer vergisi beyannameleri, tahakkuk fişleri ve diğer belgeler incelenmiş ve davacı kooperatif tarafından 2006 yılının Ocak, Nisan, Ağustos, Kasım dönemleri ile 2007 yılının Ocak dönemine ilişkin olarak ödenen toplam 1.047.679,36 TL tutarındaki hakediş bedelleri üzerinden ... tarafından %1 oranında katma değer vergisi hesaplanıp tahsil edildiği ve katma değer vergilerinin bağlı olduğu Burdur Vergi Dairesi Müdürlüğüne beyan edilerek ödendiği, Burdur Vergi Dairesi Müdürlüğü tarafından söz konusu dönemlere ilişkin olarak katma değer vergilerinin %18 oranında hesaplanıp beyan edilmesi gerektiğinden bahisle ... adına %17 oranı üzerinden ikmalen yapılan vergi ziyaı cezalı katma değer vergisi tarhiyatlarının yapılan uzlaşma sonucunda ...'dan tahsil edildiği, anılan şahıs adına ikmalen tarh edilen söz konusu katma değer vergilerinin 26/03/2007 tarihli fatura ile davacı kooperatiften tahsil edildiği, dolayısıyla, davacı kooperatif
 tarafından düzeltme-şikayet yoluyla iadesi talep edilen ihtilaf konusu katma değer vergilerinin müteahhit ... tarafından Hazineye intikal ettirildiği anlaşılmıştır.
 
@@ -67,6 +75,8 @@ Bu durumda, 17/07/2002 tarihli ve 2002/4480 sayılı Bakanlar Kurulu kararı ve 
 2- ... Vergi Mahkemesinin ... tarih ve E:..., K:... sayılı ısrar kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2019/10690 E., 2020/10731 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/662507600)
 
 Dosyanın İncelenmesinden; mülkiyeti S.S. ...Arsa ve Konut Yapı Kooperatifine ait, müteahhitliğini davacı şirketin yaptığı davaya konu yapıda yapı denetim kuruluşu ile yapı sahibi arasındaki hizmet sözleşmesinin 18.05.2016 tarihinde feshedilmesi üzerine yapılan incelemede, A blok bitmiş sıvaya hazır halde (%80 seviyede), B blok duvarı bitmiş durumda (%70 seviyede), C blok +23,50 kotu tabliyesinin kalıpları çakılmış ,demirleri döşenmiş durumda (%55 seviyede), D blok +20,50/+23,50 kotları arasında kolonları dökülmüş 23,50 kotunun tabliyesi çakılmış durumda (%55 seviyede), E, F ve K blokları başlamamış halde (%10 seviyede), G blok +20,50/+23,50 kotları arasında kolonları dökülmüş durumda (%55 seviyede), H blok 23,50 kotu tabliyesi dökülmüş durumda (%60 seviyede), I blok karkası bitmiş ve +14,50 kotuna kadar duvarları örülmüş durumda (%66 seviyede), J blok iç ve dış sıvası bitmiş durumda (%85 seviyede), site içi kapalı otopark imalatlarına başlanmış iken Yapı Denetim Uygulama Yönetmeliği'nin 23. maddesi uyarınca inşaatın durdurulduktan ve
 
@@ -90,6 +100,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay 13. D. 2014/2114 E., 2020/3892 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669221400)
+
 …
 
 ...
@@ -97,6 +109,8 @@ Müdürlüğü tarafından, usul yönünden, davanın süresinde açılmadığı
 maddesi kapsamında verildiği, idarenin bir yandan orman köylüsünün kalkındırılmasına yönelik tedbirler alması görevi varken diğer yandan ormanların en doğru şekilde işletilmesi için gerekli tedbirleri alma yükümlülüğünün bulunduğu, davacının iddiasının aksine tamimin 5/b maddesinin kooperatif ortağı olan köylülerin çalıştırılmalarını güvence altına almaya yönelik olduğu, alt yüklenici kabul edilmeyişinin sebebinin de aynı nedene dayandığı, kooperatifler ile idare arasındaki ilişkinin de İş Kanunu'nda yer alan iş ilişkisi olmadığı, Ağaçlandırma, Erozyon Kontrolü ve Silvikültür İşlerinde Birim Fiyat Usulü İle Hizmet Alımlarına Dair Yönetmelik'e göre istisna akdi olduğu, sorumluluğun kabul edilmediği durumun ise, idarenin bilgisi dışında 3. kişilerin çalıştırılması hâli için geçerli olduğu, sözleşmeye aykırı davranan tarafın bu aykırılıktan faydalanmasının sözleşme hukuku ilkelerine aykırı olduğu savunulmuştur.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/910 E., 2020/1699 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/635501100)
 
 Yukarıda aktarılan mevzuat düzenlemeleri birlikte değerlendirildiğinde; tarımsal amaçlı kooperatiflerin, Tarımsal Amaçlı Kooperatiflere Kullandırılacak Kredilere İlişkin Yönetmelik uyarınca, Bakanlık tarafından, süt sığırcılığı, damızlık sığır yetiştiriciliği, damızlık koyun yetiştiriciliği, arıcılık ve seracılık konulu projeler ile programa alındığı ve kredi ile desteklendiği ve 1163 sayılı Kooperatifler Kanunu'na göre kurulan özel hukuk tüzel kişilikleri niteliğindeki söz konusu kooperatiflerin kamu kaynaklarından kredi kullandırılmak suretiyle desteklenen projeleri için gerekli olan alımların, 4734 sayılı Kanun kapsamında olmadığı görülmektedir.
 
@@ -109,6 +123,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin … İda
 
 ## Danıştay 3. D. 2002/3459 E., 2004/1151 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18199200)
+
 Sözleşmenin eki özel şartnameye, müteahhitin bir takvim yılı içinde yaptığı işler için yıl sonunda yapılan tespit hakedişine göre kooperatife fatura vereceği ve o yıl içinde elde ettiği hakedişi ve yapılan giderleri o yılın beyannamesi ile beyan edeceği yolunda hüküm konulması, inşaat işinin yıllara yaygın olma özelliğini değiştirmeyeceği gibi işin yıllara yaygın olmaması nedeniyle kooperatif tarafından tevkifat yapılmayacağı açıklanan söz konusu özel şartname, Vergi Usul Kanununun 8'inci maddesinin üçüncü fıkrasında yer alan, vergi kanunlarıyla kabul edilen haller müstesna olmak üzere mükellefiyete veya vergi sorumluluğuna müteallik özel mukavelelerin vergi dairelerini bağlamayacağı yolundaki kural karşısında hukuki sonuç doğurmaz. Kaldı ki, müteahhit firma yüklendiği inşaat işinin yıllara yaygın inşaat işi olduğundan bahisle 1999 takvim yılı kurumlar vergisi beyannamesini matrahsız vermiş ve karını 2000 yılı beyannamesiyle beyan etmiştir.
 
 Bu durumda, Gelir Vergisi Kanununun 94'üncü maddesinin 3'üncü bendi gereği 42'nci madde kapsamına giren konut inşaatı nedeniyle müteahhit firmaya 1999 yılında ödediği avans ve istihkak bedellerinden tevkifat yapma zorunluluğu bulunan davacı kooperatifin bu yükümlülüğünü yerine getirmeyerek verginin zamanında tahakkuk ettirilmemesine yol açması nedeniyle Vergi Usul Kanununun 344'üncü maddesi uyarınca kesilen vergi ziyaı cezasında yasaya aykırılık bulunmadığından, aksi yolda verilen vergi mahkemesi kararı hukuka uygun düşmemiştir.
@@ -116,6 +132,8 @@ Bu durumda, Gelir Vergisi Kanununun 94'üncü maddesinin 3'üncü bendi gereği 
 Açıklanan nedenlerle, temyiz isteminin kabulü ile … Vergi Mahkemesinin … gün ve E:…, K:… sayılı kararının bozulmasına …
 
 ## Danıştay 9. D. 1996/6035 E., 1997/4079 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17525500)
 
 Kooperatifiyle yaptığı sözleşme ile 40 dairelik konut inşaatı işinin yapımını üstlenen yükümlü şirketin, inşaatı tamamlamadan, başka bir müteahhide devretmesi nedeniyle inşaat sözleşmesinin düzenlenmesi sırasında baştan 2982 sayılı Kanun hükümleri uyarınca alınmayan noter harcı ile damga vergisinin anılan Kanun hükümlerinin ihlal edildiğinden bahisle ağır kusur cezalı olarak tarh edilmesi üzerine açılan davayı;
 2982 sayılı Kanunun 8. maddesinde bu Kanunda yer alan istisna ve muafiyetlerden konut inşaatı yapmak için yararlananların 9. maddede yazılı süre içinde konut inşaatına başlayıp projenin tamamını bitirmemeleri veya konut dışında herhangi bir inşaat yapmaları veya inşa ettikleri binayı konut dışında başka bir amaçla kullanmaları halinde daha önce alınmayan vergi, resim ve harçların ağır kusur cezalı olarak tahsil edileceğinin hükme bağlandığı, Kanun ile teşvik edilenin konut yapımı olduğu, kanun koyucunun istisna ve muafiyetler tanınması yoluyla konut edinme maliyetini düşürmek suretiyle konut üretimini artırmayı amaçladığı, bu nedenle 40. dairelik konut inşaatının belirtilen süre içerisinde bitirilmediği veya konut amacının dışında yapıldığı veya kullanıldığı yolunda idarece yapılmış bir tespit olmadan salt inşaatın başka bir müteahhide devredildiği nedeniyle daha önce alınmayan vergi ve harcın ağır kusur cezalı olarak tarh olunmasında yasaya uyarlık bulunmadığı gerekçesiyle kabul ederek cezalı tarhiyatı terkin eden …
@@ -134,6 +152,8 @@ Temyiz edilen … Vergi Mahkemesinin … tarih ve … sayılı kararında, 2577 
 
 ## Danıştay 7. D. 1994/2233 E., 1996/755 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17588100)
+
 Davacı tarafından borç para verilmesi karşılığında faiz alınmadığı ileri sürülmekte ise de, günümüzün ekonomik koşulları nedeniyle aralarında yakın akrabalık bağı veya iş münasebeti bulunmayan kimseler arasında önemli sayılabilecek meblağların karşılıksız alınıp verilebileceğinin kabulü mümkün değildir. Öte yandan, inceleme raporu ve eklerinin incelenmesinden de, kooperatif tarafından, müteahhit vekili ... emrine keşide edilen çeklerin davacı ...'e ciro edilmesi karşılığında, davacı tarafından kooperatife toplam 346.200.000.- lira borç para verildiği, faiz alacağına karşılık olarak da kooperatiften 350.000.000.- liralık senet alındığı, her ne kadar çeklerin keşide tarihleri farklı ise de, bununla ödeme kolaylığı sağlanmanın amaçlandığı, kooperatife bir defada borç verildiği ve menkul sermaye iradı elde edildiği sonucuna varılmaktadır.
 
 …
@@ -141,6 +161,8 @@ Davacı tarafından borç para verilmesi karşılığında faiz alınmadığı i
 Açıklanan nedenlerle, temyiz isteminin kabulüne, mahkeme kararının bozulmasına …
 
 ## Danıştay 3. D. 1992/523 E., 1992/1458 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18137000)
 
 Dosyanın incelenmesinden davacı kooperatifin yıllara sirayet eden inşaat işinden dolayı müteahhide 1986-1987-1988 yıllarında yaptığı istihkak ödemelerinden 193 sayılı Gelir Vergisi Kanununun 94.maddesi uyarınca gelir vergisi tevkifatı yapmadığı, muhtasar beyanname vermediği ve gelir (stopaj) vergisi ödemediği; ancak inşaatın 1988 yılında bitirilmesi üzerine müteahhitçe elde edilen kazancın Mart 1989 ayında beyan edilerek ödendiği; bu nedenle vergi isorumlusu kooperatifce tevkif edilerek istihkak ödenelerinin yapıldığı ayı takip eden ayların 20. günü akşamına kadar beyan edilip ödenmeyen vergilerin mükerrer salınmasını önlemek için vergi tarhiyatı yapılmadığı, vergi sorumlusunun ödemek zorunda olduğu vergi miktarı üzerinden kesilen kaçakçılık cezasına karşı açılan dava sonucu mahkemece kaçakçılık cezasının kusur cezasına çevrilmesine karar verildiği, mahkeme kararına göre hesaplanan kusur cezası için düzenlenen ihbarnameye, ayrıca geç ödenen vergi aslı için uygulanan gecikme faizinin eklendiği ve ödenmesinin davacıdan istendiği anlaşılmaktadır.
 
@@ -170,6 +192,8 @@ Direnme kararının Özel Daire bozma kararında belirtilen ve yukarıda açıkl
 
 ## Yargıtay HGK 2023/411 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905208000)
+
 Davacılar vekili dava dilekçesinde; müvekkilleri ile yüklenici kooperatif arasında ... ili, ... ilçesi, ... Mahallesi 47357 ada 1 parsel sayılı taşınmaz üzerinde bina inşa edilmesine ilişkin ...
 
 …
@@ -185,6 +209,8 @@ Bu durumda davacı arsa sahipleri ile kooperatif arasından imzalanan düzenleme
 Davalı ... vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2022/1399 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847922600)
 
 Davalı muris ... vekili cevap dilekçesinde; taraflar arasında imzalanan sözleşmeler gereğince paylaşımın %32 oranında müvekkiline, %68 oranında ise kooperatife ait olmak üzere belirlendiğini, ayrıca A bloğun zemin katındaki dükkânların müvekkiline verilmesi gerektiğini, ancak kooperatifin fazla daire alabilmek için inşaatlardaki kat sayısını yükselttiğini, müvekkiline teslim etmesi gereken dükkânların teslim edilmediğini, hâlen iskânın alınmadığını belirterek davanın reddini savunmuştur.
 
@@ -204,6 +230,8 @@ Davalı ... dışındaki diğer davalılar vekilinin temyiz itirazlarının kabu
 
 ## Yargıtay HGK 2022/643 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792161100)
+
 Davacı vekili 28.10.2011 tarihinde harçlandırdığı ıslah dilekçesinde; mahkemece yapılan keşif sonucu alınan 07.07.2011 tarihli bilirkişi heyeti raporunda dava konusu yedi adet dairenin toplam bedeli 751.740TL hesaplandığından fazlaya ilişkin haklarını saklı tutarak dava değerini bu tutar üzerinden ıslah etmiş, 555.000TL’nin davanın ikame edildiği tarihten, bakiye 196.740TL’nin ise ıslah tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -221,6 +249,8 @@ Devam eden süreçte davalı arsa sahipleri tarafından yüklenici Ayhan’a dav
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda belirtilen genişletilmiş gerekçe ve Özel Daire bozma kararında gösterilen nedenlerden dolayı, 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/420 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686388300)
 
 Davalı muris ... vekili cevap dilekçesinde; taraflar arasında imzalanan sözleşmeler gereği paylaşımın %32 oranda müvekkiline, %68 oranda ise kooperatife ait olmak üzere belirlendiğini, ayrıca A bloğun zemin katındaki dükkânların müvekkiline verilmesi gerektiğini, ancak kooperatifin fazla daire alabilmek için inşaatlardaki kat sayısını yükselttiğini, müvekkiline teslim etmesi gereken dükkânların teslim edilmediğini, hâlen iskânın alınmadığını belirterek davanın reddini istemiştir.
 

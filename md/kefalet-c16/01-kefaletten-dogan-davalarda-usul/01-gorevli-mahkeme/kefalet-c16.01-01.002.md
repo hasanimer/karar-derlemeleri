@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2025/1842 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184214200)
+
 Arıtma ve ...’in pay sahibi olduğu şirket olduğunu, alacaklı ve borçlu kavramlarının birleştiğini, temlik alan ile borçlu şirket arasında iştirak ve pay sahipliği varsa, bu durumun davanın esasına etkisi, işlemin kötüye kullanılıp kullanılmadığına bakılması gerektiğini, alacaklı ve borçlu sıfatının birleşmesinin, bir borçtaki alacaklı ve borçlu sıfatlarının, aynı kişinin, aynı malvarlığı kesimi üzerinde bir araya gelmesi olduğunu ve bu durumun borcu sona erdiren bir sebep olduğunu, bu hususun 6098 sayılı Kanun madde 135'de düzenlendiğini, bir kimsenin kendisine karşı hem alacaklı hem de borçlu olmasının mümkün olmadığını, diğer borçlu ...’in şahsen tüm borca kefil olduğu düşünüldüğünde durumun çarpıcılığının daha da aşikâr olduğunun ortada olduğunu, Yerel mahkeme tarafından verilen ek kararda bu hususa ilişkin herhangi bir değerlendirme yapılmadığını, eksik incelemeye dayalı olarak ihtiyati haciz kararına karşı itirazlarının reddedildiğini, bu nedenlerle taraflar arasındaki ilişkinin ihtiyati haciz kararının sonucunu etkileyecek nitelikte olup olmadığının değerlendirilmesi gerektiğini ve Protokol kapsamında diğer borçlu tarafından borcun üstlenilmesi ile müvekkillerinin temlik eden
 bankaya kefaletinin sona ermiş olduğu göz önünde bulundurularak Yerel Mahkeme tarafından tesis edilen ek kararın kaldırılmasına karar verilmesi gerektiğini;İhtiyati haciz kararını vermeye yetkili mahkemenin tespitinin, 2004 sayılı Kanun’un 258. maddesi doğrultusunda, 2004 sayılı Kanun’un 50. maddesi ile yapıldığını, ilamsız icra takipleri için yetkili olan icra dairesinin bulunduğu yer mahkemesinin, ihtiyati haciz talepleri için de yetkili olduğunu, işbu ihtiyati haciz kararına konu Genel Kredi Sözleşmeleri'nde bulunan yetki hükümlerinin yalnızca asıl borçlu dava dışı ...
 
@@ -33,6 +35,8 @@ Arıtma ve İnşaat Anonim Şirketi aleyhine temlik eden banka tarafından rehne
 
 ## Diyarbakır BAM 2. HD 2025/1660 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185166100)
+
 Dava, kefalet sözleşmesi uyarınca teminat senedi olarak verilen bonodan dolayı başlatılan icra takibine ilişkin manevi tazminat istemine ilişkindir.
 
 …
@@ -41,6 +45,8 @@ Diyarbakır Asliye Ticaret Mahkemesi;
 "Davacının dava dışı....... ile davalı şirket arasında imzalanan sözleşmeye kefil olduğu ve .......'un borçlarının teminatı olarak takibe dayanak senetlerin düzenlendiğinin her iki tarafın kabulünde olduğu, davacının sorumluluğunun kefalet sözleşmesine dayandığı, kefalet sözleşmesiyle kefilin, asıl borçlunun borcunu ödememesi durumda, söz konusu borçtan şahsen sorumlu olacağını taahhüt ettiği, davanın dayanağı temel ilişkinin, davacının eşi ...... ile davalı şirket arasında imzalanan Çekilişli Tasarruf Finansman Sözleşmesi olduğu görevli mahkememin de temel ilişki kapsamında belirlenmesi gerektiği, dava dışı ....... ile davalı arasında imzalanan Çekilişli Tasarruf Finansman Sözleşmesinde dava dışı.......'un konut edinme amacıyla hareket ettiği, bu haliyle ......'un tüketici, taraflar arasındaki ilişkinin ise tüketici işlemi niteliğinde olduğu, davacı kefil tarafından açılan davada haksız hacze dayanak olarak ödeme emrinin usulsüz tebliği ve haksız haciz uygulandığı iddiası yanında davalının sözleşmeye aykırı olarak icra takibi başlattığının iddia edildiği, bu haliyle, uyuşmazlığın çözümünde Tüketici Mahkemelerinin görevli olduğu" gerekçesiyle karşı görevsizlik kararı vermiştir.
 
 ## Sakarya BAM 5. HD 2025/1609 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177513300)
 
 Davacı vekili dava dilekçesinde özetle; Türkiye İş Bankası Maltepe Şubesi ile Amasyalı Yapı İnşaat San.ve Tic. Ltd Şti. arasında 15.12.2009 tarihinde ... referans numarası ile 830.980,00.-TL için Genel Nakdi ve Gayri Nakdi Kredi Sözleşmesi imzalanarak Krediler kullandırıldığını, Müvekkili, eşi ... ve Oğlu ...'nın söz konusu sözleşmeye kefil olarak imza attığını, faiz oranlarının tek haneli yıllık rakamlara düşmesi nedeniyle alacaklı bankanın borç muaccel olmadan kredilerin ivedi geri ödenmesini talep ettiğini, devamında müvekkiline ve diğer borçlulara Kartal 11.nci noterliğinin 27.08.2010 gün 17171 yevmiyeli numaralı ihtarnamesi ile Türkiye İş Bankasına olan borçların ödenmesini istediğini, alacaklı İş Bankasının kötü niyetli olduğunu, Kadıköy 2.
 
@@ -67,6 +73,8 @@ gereğince Antalya Mahkemeleri olduğu, bu yetki anlaşmasının müteselsil kef
 
 ## İstanbul BAM 45. HD 2025/813 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161189000)
+
 Somut dosyada; tasdik koşulları yönünden yapılan incelemede şirketin 46.698.235,41 TL rayiç ile borca batık olmadığı, buna rağmen ödemelerini 4 yıllık süreye yayarak kısmen faiz ile ödemeyi teklif ettiği, faiz oranının ise yıllık %3 ve %5 oranlarda olduğu anlaşılmakla, somut dosyada her ne kadar sair yönlerden tasdik koşulları sağlanmış ise de, borç tutarı ve rayiç nazara alındığında, kaynaklarla orantılılık şartı yönünden süreç içerisinde mahkemece projeye müdahale edilerek vadenin kısaltılması ve faiz oranının artırılması gibi hususların nazara alınması gerekirken bu hususların düşünülmemesi dosya kapsamına uygun değil ise de gelinen aşama itibariyle neredeyse tüm ödemelerin yapılmış olması karşısında açıklanan nedenlerden dolayı süreç eleştirilmiş ancak borçlunun alacaklılara ödeme planı uyarınca ödemelerini yapmış olduğu da nazara alınarak ve yukarıda yer verilen emsal Yargıtay kararında da ifade edildiği gibi kaldırma gerekçesi yapılmamıştır. Alacaklı ...bank A.Ş.'nin istinaf sebepleri incelendiğinde; Ödeme planı uyarınca, ödemelerin tam olarak yapılmadığını ileri sürmektedir. Dosyanın yapılan incelemesinde; ...bank A.Ş. tarafından İstanbul Anadolu 9.
 Asliye Ticaret Mahkemesi'nin 2021/65 esas sayılı dosyası ile çekişmeli alacak davası açıldığı, ayrıca banka alacaklarına şirket yetkilisinin kefil olması sebebiyle bu kişi hakkında başlatılan icra takibi neticesinde ... İcra Dairesinin ... sayılı dosyasından gayrimenkul satışı yapıldığı, borçlu şirketin konkordato projesi kapsamında taksit ödemelerini yapmamasına işbu dosyada yapılan tahsilatı gerekçe gösterdiği, yine taraflar arasında menfi tespit istemli davaların mevcut olduğu, anılan dosyaların derdest olduğu anlaşılmaktadır. Konkordato tasdik kararına istinaden, borçlu şirket tarafından, alacaklı ...bank A.Ş. hariç ödeme planında yer alan tüm alacaklılara ödemeler yapılmış olup alacaklı ...bank A.Ş.'ye ödeme yapılmamasının sebebinin ise alacağın tahsil edilip edilmediği ve alacak miktarı noktasında taraflar arasında çıkan ihtilaftan kaynaklanmıştır.
 
@@ -75,6 +83,8 @@ Asliye Ticaret Mahkemesi'nin 2021/65 esas sayılı dosyası ile çekişmeli alac
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Alacaklı ... Şti. vekilinin istinaf başvurusunun HMK'nın 352/1.ç maddesi uyarınca USULDEN REDDİNE, 2-Alacaklı...bank A.Ş.'nin vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2025/455 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126664600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, somut olayda davacı ... Bankasıyla dava dışı ...
 
@@ -92,6 +102,8 @@ Somut olayda, davacı banka ile kredi müşterisi dava dışı şirket arasında
 İzmir 6. Asliye Ticaret Mahkemesinin 12.11.2024 tarih 2024/957 Esas 2024/843 Karar sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2024/1295 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1070947800)
 
 Davalı vekili asıl dava cevap dilekçesinde özetle; kredi ilişkisinin taraflarının dava dışı ... İşl.
 
@@ -117,6 +129,8 @@ Yukarıda anlatılan nedenlerle Asliye Ticaret Mahkemelerinin görevine ilişkin
 
 ## İstanbul BAM 45. HD 2024/21 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999762600)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, bilirkişi raporunun teknik hesaplamalarının usul ve yasaya uygun olduğu, denetime ve hüküm kurmaya elverişli olduğu, olayın oluşuna, Yargıtay uygulamalarına uygun olduğu gerekçesiyle davanın kısmen kabulü ile 191.584.593,64 TL alacağın İstanbul Anadolu ... İcra İflas Müdürlüğünün ... iflas sayılı dosyasında iflas masasına kayıt ve kabulüne, fazlaya ilişkin kısmın reddine karar verilmiştir.
 
 …
@@ -133,6 +147,8 @@ E sırasında başlatılan takibe ilişkin ve davalılardan müflis ... A.Ş. il
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Taraf vekillerinin istinaf başvurularının KABULÜ ile İstanbul Anadolu 3. Asliye Ticaret Mahkemesinin 2019/582 E. 2020/1034 K. Sayılı 09/12/2020 tarihli kararının 6100 sayılı HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2023/1014 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/959557400)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Yapılan yargılama, davacının iddiaları, davalının beyanları, ibraz edilen deliller, mahkememizce yaptırılan bilirkişi incelemesi sonucu ibraz edilen bilirkişi raporu ve tüm dosya kapsamı birlikte değerlendirildiğinde; temlik eden ... AŞ ile dava dışı ...
 
@@ -154,6 +170,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Davacı vekilinin ist
 
 ## İstanbul BAM 18. HD 2023/395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872321300)
+
 Şti.'nin sözleşmede yazılan sürede işlerini teslim edememesi nedeniyle müvekkilinin uğradığı zararın karşılanması amacıyla teminat mektubunun tazmini yoluna başvurduğunu, davacının dava açmasının dürüst davranma ilkesine aykırı olduğunu, davacı ile dava dışı taşeron firmanın organik bağının bulunduğunu belirterek, açılan davanın reddini, yargılama giderleri ve vekalet ücretinin davacıya yükletilmesini talep etmiştir.İlk derece mahkemesince; "Davanın KABULÜNE; ... Bankası AŞ.nin Gebze şubesince 703163 sayılı 25/08/2017 tarihli 350.000 TL bedelli teminat mektubunun 08/03/2018 tarihinde nakde çevrilen 200.000 TL lik kısmı yönünden 200.000 TL nin davacı tarafça ödenmek zorunda kalındığı 12/03/2018 tarihiden itibaren avans faizi ile davalıdan alınarak davacıya verilmesine; Anılan bu banka teminat mektubunun nakde çevrilmeyen 150.000 TL lik kısmı yönünden de davacının borçlu olmadığının tespitine..." karar verilmiş olup, karar süresinde davalı vekilince istinaf edilmiştir.
 Dava, geçersiz kefalet nedeni ile borçlu olmadığının tespiti, geçersiz kefalete dayalı olarak alınan teminat mektubunu ödemekten sorumlu olmadığının tespiti, haksız tazmin nedeni ile ve geçersiz sözleşmeye dayalı olarak kefalet baskısı altında ödemek zorunda kaldığı 200.000,00 TL'nin davalı şirketten tahsili talebine ilişkindir.İlk Derece Mahkemesince; taraf delilleri toplanmış, davacının kefilliğinin geçerli olup olmadığı yönünde inceleme yapılmıştır.
 
@@ -169,6 +187,8 @@ nitelikte çekişmesiz yargı işi sayılır. Ancak, herhangi bir ticari işletm
 H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere; 1.Davalının istinaf başvurusunun kabulüne, HMK m. 353/1-a-3 uyarınca İSTANBUL ANADOLU 3. ASLİYE TİCARET MAHKEMESİ'nin 04/12/2019 tarih, 2018/349 Esas, 2019/1304 Karar sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2023/206 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862626000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davacının muris ...'ın mirasını reddettiği sabit olup bu nedenle takip yapılamayacağından davanın kabulüne karar verilmiştir.
 
@@ -192,6 +212,8 @@ Aydın Asliye Ticaret Mahkemesinin 23.06.2022 tarih 2022/170 E. - 2022/462 K. sa
 
 ## Bursa BAM 5. HD 2022/1647 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/852103900)
+
 Davacı vekili, müvekkil banka ile dava dışı ... arasında genel kredi sözleşmesi imzalandığını, davalının ise sözleşmede kefil sıfatında bulunduğunu, borcun ödenmemesi üzerine hesabın kat edildiğini, icra takibine haksız olarak itiraz edildiğini ileri sürerek, itirazın iptaline ve icra inkar tazminatının tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı, kredi borcunun asıl borçlu olan eşi tarafından ödendiğini, eşinin yapılandırma yaptığını, borcunu ödemeye devam ettiğini beyanla davanın reddini talep etmiştir.
@@ -205,6 +227,8 @@ Balıkesir Asliye Ticaret Mahkemesinin 2021/291 Esasına kaydedilerek, yapılan 
 Balıkesir Asliye Ticaret Mahkemesinin 02/02/2022 tarih, 2021/291 Essa, 2022/188 sayılı kararının KALDIRILMASINA …
 
 ## Samsun BAM 2. HD 2022/974 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819231800)
 
 Davalı vekili cevap dilekçesi ile özetle: Davanın reddini dilemiştir.
 

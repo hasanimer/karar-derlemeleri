@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2014/844 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105776300)
+
 Mahkemece, 6102 sayılı TTK.'nın 5/1 maddesine göre davaya bakmakla görevli mahkemenin Asliye Ticaret Mahkemesi olduğu, 6100 sayılı HMK'nın 114/1-c maddesine göre de mahkemenin görevli olmasının dava şartı olduğu gerekçesiyle mahkemenin görevsizliğine, davanın usulden reddine, dosyanın görevli Ankara Asliye Ticaret Mahkemesi'ne gönderilmesine karar verilmiş, karar davacı vekili tarafından temyiz edilmiştir.
 
 …
@@ -39,6 +41,8 @@ Sonuç olarak; TTK’nın 124/1. maddesinin gerekçesi ile ilmî içtihatlar bir
 
 ## Yargıtay 17. HD 2013/15806 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786351000)
+
 Dava, ödenmeyen su bedeline ilişkin başlatılan takibe vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -46,6 +50,8 @@ Dava, ödenmeyen su bedeline ilişkin başlatılan takibe vaki itirazın iptali 
 4077 Sayılı Tüketicinin Korunması Hakkındaki Yasa’nın 1. maddesinde Yasa’nın amacı; “... ekonominin gereklerine ve kamu yararına uygun olarak tüketicinin sağlık ve güvenliği ile ekonomik çıkarlarını koruyucu, aydınlatıcı, eğitici, zararlarını tazmin edici, çevresel tehlikelerden korunmasını sağlayıcı önlemleri almak ve tüketicilerin kendilerini koruyucu girişimlerini özendirmek ve bu konudaki politikaların oluşturulmasında gönüllü örgütlenmeleri teşvik etmeye ilişkin hususları düzenlemektir” şeklinde belirtilmiştir.Aynı Yasanın 3/e bendinde “tüketici; bir mal veya hizmeti özel amaçlarla satın alarak nihai olarak kullanan veya tüketen gerçek veya tüzelkişi” olarak tanımlanmıştır. Maddede, gerçek kişiler yanında tüzel kişilerden söz edilmesi bazı duraksamalara neden olabilirse de, tacir olmayan tüzel kişiler yönünden, sözgelimi; dernek, vakıf ve kooperatiflerin de, tüketici tanımı içinde kabulü gerekir.
 
 ## Yargıtay 19. HD 2012/18027 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819785300)
 
 Davalı vekili, müvekkilinin iyi niyetli hamil olduğunu, bononun lehtar ... tarafından alacağına karşılık müvekkiline ciro edildiğini bildirerek davanın reddini istemiştir.
 
@@ -60,6 +66,8 @@ Davalılar ve dava dışı ... aleyhine Ankara 9. Ağır Ceza Mahkemesinin 2012/
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/4955 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/550307700)
 
 Davacı vekili, kooperatif ortağı olan davalının müvekkili hakkında icra takibi başlattığını, faiz talep hakkı bulunmayan davalıya %25 faiz uygulanarak 5.269,45 TL fazla ödeme yapıldığını ileri sürerek, 5.269,45 TL'nin ödeme tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -81,9 +89,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 16. HD 2011/9949 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789728700)
+
 Sanıkların üzerlerine atılı suçun oluşabilmesi için takibin kesinleştiği tarih itibariyle ticaret şirketinin borcu ödeme gücüne sahip olması ve şirketi hukuken veya fiilen yönetim yetkisine sahip olan ortağın alacaklıyı zarara uğratmak kastiyle şirket borcunu kısmen ya da tamamen ödememesi gerekmektedir. Somut olayda borçlu konut ... kooperatifi olup, ticari bir faaliyetinin bulunmadığı, ortaklarını konut sahibi yapma amacıyla kurulduğu dikkate alındığında, İİK'nun 333/a maddesinde belirtilen "ticari işletme" olarak değerlendirilmeyecek olması nedeniyle atılı suçun unsurlarının oluşmadığının kabulü zorunludur.
 
 ## Yargıtay 11. HD 2010/6736 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022722700)
 
 Davacılar vekili, müvekkillerinin davalı kooperatifin ortakları olduklarını, oturdukları konutların tapularının davalı kooperatif üzerinde gözüktüğünü, davalı şahısların davalı kooperatiften alacakları olduğu iddiasıyla başlattıkları icra takiplerinin itiraz edilmeksizin kesinleştirilmiş olduğunu, ayrıca taşınmazlar üzerinde vergi dairesinin ve belediyenin hacizleri bulunduğunu, oysaki müvekkillerinin herhangi bir vergi borcunun olmadığını ileri sürerek, dilekçede belirtilen taşınmazların müvekkillerine ait olduğunun tespiti ile davalı kooperatif üzerindeki kaydın iptaline, müvekkilleri adına tapuya tesciline, çekişmelerin önlenerek tapu kaydında bulunan hacizlerin kaldırılmasına karar verilmesini talep ve dava etmiştir.
 
@@ -102,6 +114,8 @@ Somut olayda, davacılar kooperatif ortaklığından kaynaklanan haklara dayalı
 SONUÇ:Yukarıda (1) ve (2) numaralı bentlerde açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 15. HD 2010/5141 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775211500)
 
 Mahkemece, takip dosyasına vâki itirazın 2.500,00 TL asıl alacak kısmı için iptâline, fazla istemin reddine karar verilmiş, verilen karar, davalı vekilince temyiz edilmiştir.
 
@@ -130,6 +144,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 14. HD 2006/8339 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/852418700)
+
 Davacı, davalılardan...Limited Şirketi ile dava dışı arsa sahipleri arasında arsa payı devri karşılığı inşaat yapım sözleşmesi bulunduğunu,...Limited Şirketinin bu sözleşme ile kendisine bırakılması kararlaştırılan konutlardan 147 adedini davalılardan ... Konut Yapı Kooperatifine temlik ettiğini, kendisinin kooperatif üyesi olduğunu, bu yüzden temlik alınan A blok 3 numaralı bağımsız bölümün kooperatif tarafından tahsis edildiğini, buna rağmen yüklenici şirketin bağımsız bölümü tapudan davalı ...’na sattığını, satışın danışıklı olduğunu belirterek ... adına kayıtlı tapunun iptali ile adına tescili isteğinde bulunmuştur.
 
 Davalı ... davacı ile davalılardan ... Konut Yapı Kooperatifi arasındaki ilişkinin kendilerini bağlamayacağını, tapudaki satışın gerçeğe yansıttığını söylemiş, davanın reddini istemiştir.
@@ -146,6 +162,8 @@ Kamu düzeninden olan ve resen gözetilmesi gereken yönler üzerinde durulmadan
 SONUÇ: Yukarıda açıklanan nedenlerle davalıların (... mirasçıları) temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2003/5494 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16361000)
 
 Yanlar arasında imzalanan sözleşmenin 19. maddesinde sözleşmenin noterden tasdik tarihinden itibaren 40 ay içerisinde inşaat bitirilmediği takdirde yükleniciden her daire için aylık 150 ABD doları gecikme cezası alınacağı kabul edilmiştir, inşaatın yapılacağı 2 nolu imar parselinin bulunduğu sahada parselasyon çalışması yapılıp yapılmadığı, imar durumunda bir değişiklik olup olmadığı belli değildir. Yine inşaat süresi içinde 19 Ağustos 1999 depremi olduğu ve bu nedenle inşaatlar için ek tedbirler ve kararlar alındığı ve bu işlemlerin de inşaat faaliyetlerini durdurup inşaat süresini etkilediği ortadadır. Yüklenici, işe ruhsat alarak başlamak zorunda olup ruhsat almadan inşaata başlamak sureti ile kusurlu davranmış olmakla kusurundan kaynaklanan bir nedene dayanarak sorumlu olmadığını ileri sürmesi iyiniyet kurallarıyla bağdaşmaz. HGK.nun 9.10.1991 gün 1991/15-340 Esas, 1999/467 Karar sayılı içtihadında da işin teslimine kadar geçen sürede yüklenicinin cezai şart ödemesi kabul edilmiştir. Bu nedenle davalı, sözleşmenin noterden tasdik edildiği tarihten sonraki 40 aylık sürenin sonundan itibaren gecikme cezasından sorumludur.
 Ne var ki depremin ve varsa imar çalışmalarının neden olduğu süre uzatımları belirlenerek teslim tarihine eklenip bulunacak süre için cezai şarta hükmedilmesi gerektiği gibi, davalı kooperatifin tacir olmadığı da dikkate alınarak münasip bir indirim (BK. Madde 161/son) yoluna da gidilmelidir.
@@ -240,6 +258,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun e
 
 ## İstanbul BAM 17. HD 2026/94 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190569900)
+
 Mahkemece; Gelir İdaresi Başkanlığı'nın 11/06/2025 tarihli cevabında davacının yalnızca kira geliri beyannamesi veren mükellef olduğunun bildirildiği, Ticaret Sicil Müdürlüğünden yapılan sorgulamada da davacının şirket ortaklığının ya da gerçek kişi tacir kaydının bulunmadığının tespit edildiği, taraflar arasındaki ilişkinin mutlak ticari davalardan olmadığı, dava tarihi itibariyle Ticaret Sicilde kaydı bulunmayan davacının herhangi bir ticari faaliyetinin olmadığı, davacının takip ve dava tarihi itibariyle tacir olmadığı ve taraflar arasındaki uyuşmazlığın nispi ticari davalardan da olmadığı, bu nedenlerle davaya bakma görevinin Asliye Hukuk Mahkemesine ait olduğu gerekçesiyle Mahkemenin görevsizliğine, dosyanın talep halinde ve karar kesinleştiğinde, yetkili ve görevli İstanbul Asliye Hukuk Mahkemesi'ne gönderilmesine karar verilmiştir.
 
 …
@@ -255,6 +275,8 @@ Mutlak ticari davalar, TTK 4/1-(a) -(f) ‘de sayılan hallerle sınırlı deği
 Açıklanan nedenlerle; ilk derece mahkeme kararı usul ve yasaya uygun olduğundan davalı vekilinin HMK'nın 353/1.b.1 maddesi gereğince istinaf başvurusunun esastan reddine karar verilmesine dair aşağıdaki hüküm kurulmuştur.
 
 ## Ankara BAM 27. HD 2026/29 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189503500)
 
 Davalı vekili; davacı ile yapılan sözleşmeler uyarınca verilen sürenin 31/12/2015 tarihinde dolduğunu, işin tamamlanmadığını, tanınan ek sürede de işin tamamlanmadığını, davacının ödeme talep etmesi üzerine; dış denetim yaptırıldığını alınan rapor doğrultusunda ödeme planı düzenlendiğini, ancak daha sonra bu dış denetimi yapan denetmenin de beyanından anlaşılacağı üzere hesaplamada hatalar yapıldığının anlaşıldığını bu nedenle yeni bir dış denetim yaptırıldığını ve durumun 13/10/2016 tarihli ihtarname ile davacıya bildirildiğini, gelinen bu aşamada, davalı kooperatif yönetiminin, davacı firmanın sözleşme ve mahal listesi temelinde yaptığını beyan ettiği imalatların hiçbirini tam ve eksiksiz olarak yerine getirmediğini tespit ettiğinden ve süreleri de dolduğundan dolayı sözleşmeleri yenilemeyeceğini bildirildiğini, yapılan değerlendirmeler sonucunda davacının değil; müvekkili kooperatifin 823.947,66,00 TL alacaklı olduğunun ortaya çıktığını belirterek davanın reddini talep etmiştir.
 

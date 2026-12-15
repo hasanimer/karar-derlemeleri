@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 5. HD 2022/3762 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/764600300)
+
 Yapılan incelemede; tazminat istemine dayanak yapılan İsmetpaşa Köyü, 4 ada, 4 parsel sayılı taşınmazın davacılar tarafından Bergamalılar Sahil Sitesi Kooperatif üyeliği nedeniyle yasal olarak edinildiği, ancak Hazine tarafından açılan dava sonucu Dikili Asliye Hukuk Mahkemesi'nin 1989/136 E. - 1991/15 K. sayılı kararı ile taşınmazın üzerinde bulunan yapının kıyı kenar çizgisi içinde kalması nedeni ile müdahalenin men'i ve binanın kal’ine tapu kaydının iptali ile kıyı olarak kamuya terkinine karar verildiği, hükmün 02.11.1992 tarihinde kesinleştiği, 25.07.2011 tarihinde davacılar tarafından TMK'nın 1007. maddesince Hazine'ye karşı açılan davanın Dikili Asliye Hukuk Mahkemesi'nin 2011/269 E. - 2012/62 K. sayılı kararı ile zamanaşımı nedeniyle reddedilerek 30.01.2013 tarihinde kesinleştiği anlaşılmıştır.
 
 …
@@ -29,11 +31,15 @@ Davacılar vekilinin temyiz itirazları yerinde olmadığından usul ve yasaya u
 
 ## Yargıtay 8. HD 2017/5636 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/361536200) ⚠ Bedesten künyesindeki karar tarihi (17.04.2017) metindeki hüküm tarihiyle (24.04.2017) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Kooperatifin, ortaklardan alacağının bulunması halinde, kooperatif alacaklıları, kooperatif ortağına bu alacaklar için üçüncü kişi sıfatıyla haciz ihbarnamesi gönderebilir. Bu halde, Mahkemece şikayetin kabulüne karar verilmesi gerekirken yazılı şekilde reddi yönünde hüküm kurulması isabetsizdir.
 
 SONUÇ: Yukarıda açıklanan nedenlerle, alacaklılar vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA; taraflarca İİK'nun 366/3. maddesi gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine …
 
 ## Yargıtay 8. HD 2016/2043 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/158155600)
 
 Mahkemece, haciz ihbarnamelerin iptalini borçlu Kooperatif değil, kendisine haciz ihbarnamesi gönderilen kooperatif üyelerinin talep etmesi gerektiği, borçlu Kooperatifin bu davayı açmakta hukuki yararı olmadığı gerekçesi ile şikayetin aktif husumet yokluğu nedeniyle usulden reddine karar verilmiş, hüküm borçlu vekili tarafından temyiz edilmiştir.
 
@@ -45,6 +51,8 @@ SONUÇ: Borçlu vekilinin temyiz itirazının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2015/10321 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/398514600)
+
 Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki şikayetçi tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :Alacaklı tarafından kooperatifin borcundan dolayı kooperatif üyesine İİK'nun 89/1. maddesi uyarınca 1. haciz ihbarnamesi gönderildiği, şikayetçinin, kooperatif üyesi olduğunu ve dolayısıyla 3.kişi sayılamayacağını belirterek 1. haciz ihbarnamesinin iptalini talep ettiği, mahkemece şikayetçi ile borçlu kooperatif arasında üyelik ilişkisinden başka bir hukuki nedene dayalı alacağın mevcut olabileceği gerekçesiyle istemin reddine karar verildiği anlaşılmaktadır.Kooperatif ile ortağı arasında ortaklıktan kaynaklanan hukuki ilişkide ortak kooperatife karşı 3. kişi olarak kabul edilemez. Borçlu kooperatif ile ortağı arasında, ortaklık ilişkisi dışında bir sebeple alacak mevcutsa bu alacağın haczi mümkündür.
 Ancak bunun için, haciz ihbarnamesinde, haczi talep edilen alacağın, kooperatif ortaklık ilişkisinden başka bir sebebe dayalı alacak olduğunun, ayrıca ve açıkça belirtilmesi gerekir.
 
@@ -52,17 +60,23 @@ Somut olayda, şikayetçi kooperatif ortağına gönderilen haciz ihbarnamesinde
 
 ## Yargıtay 12. HD 2015/9743 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397349500)
+
 Borçlu kooperatifin borcu için kooperatif ortaklarına İİK.nun 89/1. maddesinde öngörülen haciz ihbarnamelerinin gönderildiği ileri sürülerek, borçlu kooperatif tarafından, ortakları olan kişilere gönderilen haciz ihbarnamelerinin iptali istemiyle icra mahkemesine başvurulduğu, mahkemece şikayetin reddine karar verildiği görülmektedir.Kooperatifin kuruluş amacı gözetildiğinde, 1163 Sayılı Kooperatifler Kanunu'nun 28. maddesi uyarınca kural olarak, kooperatif alacaklılarına karşı sadece kooperatifin sorumlu olması nedeniyle ve ortağın kooperatifle olan ilişkileri bakımından kooperatife karşı üçüncü kişi sayılamayacakları için kendilerine İİK.nun 89. maddesine göre haciz ihbarnamesi gönderilemez. Bu husus kamu düzenine ilişkin olup, şikayet süreye tâbi olmadığı gibi, bu şikayeti kooperatif ortakları ya da borçlu kooperatif yapabilir. Mahkemece duruşma açılıp, kendilerine haciz ihbarnamesi gönderilen kişilerin kooperatif ortağı olup olmadığı belirlenerek, oluşacak sonuca göre karar verilmesi gerekirken, yazılı gerekçe ile hüküm tesisi isabetsizdir.
 
 SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2014/18063 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86691500)
+
 Bu durumda, mahkemece yukarıda değinilen açıklamalar doğrultusunda, tarafların delilleri toplandıktan sonra, borçlunun 3. kişi nezdindeki alacağının saptanması ve bu suretle ihbarnamenin ulaştığı tarihte, borçlunun 3.kişiden istenebilir, kesin nitelikte bir alacağının mevcut olup olmadığı belirlenerek oluşacak sonuca göre karar verilmesi gerekirken, bu hususta bir inceleme yapılmaksızın, 89/1 ihbarnamesinin tebliğ tarihi itibariyle borçlunun kooperatiften ayrıldığının kabulü ile yetinilerek yazılı gerekçe ile davanın reddine karar verilmesi isabetsizdir.
 
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2013/40114 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/469915800)
 
 Bononun düzenlenme tarihi itibariyle yürürlükte bulunan 6762 sayılı TTK'nun 688/7. maddesi gereğince, takip konusu belgenin kambiyo vasfını taşıması için "senedi tanzim edenin imzasını" ihtiva etmesi zorunludur. Anılan maddede sorumluluk için sadece imzadan söz edilmiş, birden fazla imzanın bulunması koşul olarak kabul edilmemiştir. TTK'nun 690. maddesi göndermesiyle bonolar hakkında da uygulanması gereken aynı Kanun'un 589. maddesi gereğince, kooperatifi temsile yetkili temsilcinin şirket kaşesi dışında senet üzerine atmış olduğu imza bizatihi kendisini sorumlu kılar. Yine TTK'nun 690. maddesi göndermesi ile bonolar hakkında da uygulanması gereken aynı Kanun'un 613 ve 614/l. maddeleri gereğince, keşideci imzası dışında bononun ön yüzüne konulan her imza aval şerhi sayılır. Aval için sadece imza yeterli olup, ayrıca ad ve soyadın yazılması gerekli değildir.
 
@@ -75,6 +89,8 @@ SONUÇ : Borçlular ... ve ...'nin karar düzeltme isteminin kısmen kabulü ile
 …
 
 ## Yargıtay 15. HD 2012/7425 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/517967200)
 
 Dava, eser sözleşmesinden kaynaklanan alacak talebine ilişkin olup, mahkemece davanın kabulüne dair verilen karar davalı tarafından temyiz edilmiştir.
 
@@ -92,6 +108,8 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davalının sair temyiz itiraz
 
 ## Yargıtay 16. HD 2012/3926 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519217100)
+
 Sanıkların birinci haciz ihbarnamesine 04.03.2010 tarihinde itiraz etmesi, şikayetin ise 25.05.2010 tarihinde olması karşısında, tebliğnamedeki İİK'nun 347. maddesindeki şikayetin süresinde yapılmadığı yönündeki görüşüne iştirak edilmemiştir.
 
 Kooperatifin kuruluş amacı gözetildiğinde, kural olarak alacaklılarına karşı sadece kooperatifin sorumlu olması nedeniyle ve ortakların kooperatifle olan münasebetleri bakımından kooperatife karşı üçüncü kişi sayılamayacağı için kendilerine üyelik aidatının ödenmesi konusunda birinci haciz ihbarnamesi gönderilmesinin yasal dayanağı bulunmadığına göre, sair temyiz itirazlarının reddi ile sonucu itibariyle doğru olan hükmün kısmen istem gibi ONANMASINA, …
@@ -102,9 +120,13 @@ Müşteki vekili şikayet dilekçesinde sanıkların İİK'nun 89/4. maddesi uya
 
 ## Yargıtay 19. HD 2012/2010 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811048900)
+
 Uyuşmazlığın Tüketici Kredisi niteliğindeki geri ödeme planlı 2985 sayılı Toplu Konut Kanunu'na göre Toplu Konut Fonu'ndan 89/1 sayılı Tebliğ kapsamında kredilendirilen kooperatif ortaklarının borçlandırılmalarına ilişkin sözleşmeden kaynaklanmasına, davalının tacir sıfatının bulunmamasına ve kararın Sulh Hukuk Mahkemesince verilmiş olmasına göre dosyanın temyiz incelemesi Dairemizin görevi dışındadır.
 
 ## Yargıtay 12. HD 2011/25817 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/61788100)
 
 Takip dosyasında borçlu kooperatifin üyeleri A. D.., V. Y.., S. D.., F. Ö. ve İ. D.'e 89/1. haciz ihbarnamesi tebliğ edilmiştir. Borçlu kooperatifin, üyelerine 89/1 haciz ihbarnamesi çıkarılamayacağından bahisle şikayette bulunduğu görülmektedir. Kooperatifin kuruluş amacı kural olarak alacaklılarına karşı sadece kooperatifin sorumlu olması ve ortağın kooperatifle münasebeti sebebi ile 3. şahıs olarak kabulü mümkün değildir. Borçlu kooperatifin ortakları adına şikayete gelmekte hukuki yararı vardır. İncelemenin şikayet prosedürüne göre yapılıp işin esası incelenerek sonuçlandırılması gerekir. Borçlunun şikayet hakkı bulunmadığından bahisle istemin reddi isabetsizdir.
 
@@ -112,11 +134,15 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 12. HD 2011/23592 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/64831900)
+
 Borçlu kooperatifin borcu için kooperatif ortaklarına İİK.nun 89/1.maddesinde öngörülen haciz ihbarnamelerinin gönderildiği ileri sürülerek, borçlu kooperatif tarafından, ortakları olan kişilere gönderilen haciz ihbarnamelerinin iptali için icra mahkemesine başvurulmuştur. Kooperatifin kuruluş amacı gözetildiğinde 1163 Sayılı Kooperatifler Kanunu'nun 28.maddesi uyarınca kural olarak, kooperatif alacaklılarına karşı sadece kooperatifin sorumlu olması nedeni ile ve ortağın kooperatifle olan ilişkileri bakımından kooperatife karşı üçüncü kişi sayılamayacakları için kendilerine İİK.nun 89.maddesine göre haciz ihbarnamesi gönderilemez. Bu husus kamu düzenine ilişkin olup, şikayet süreye tabi olmadığı gibi, bu şikayeti kooperatif ortakları yada borçlu kooperatif yapabilir. Mahkemece duruşma açılıp, kendilerine haciz ihbarnamesi gönderilen kişilerin kooperatif ortağı olup olmadığı belirlenerek, işin esası hakkında bir karar verilmesi gerekirken, şikayetin kooperatif tarafından yapılamayacağı gerekçesi ile reddine karar verilmesi isabetsizdir.
 
 SONUÇ :Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 15. HD 2010/2983 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776252300)
 
 Sözleşmeye konu teşkil eden taşınmazların bulundukları bölgede 04.05.1992 tarihinde imar uygulaması yapılmış, bunun sonucunda taşınmazlar çeşitli ada ve parsellere bölünmüştür. Davaya konu teşkil eden ve üzerine konut inşaatı yapılmadığı anlaşılan 295 ada 1 parsel numaralı taşınmaz 17.03.1994 tarihinde yeniden yapılan imar uygulaması sonucu 295 ada 2 ve 3 parsellere bölünmüştür. Tapu kayıtlarına göre 295 ada 2 parselin tamamı davalı adına, 295 ada 3 parselin ise 418/1507 payı ... Belediyesi, 1089/1507 payı ise davalı kooperatif adına tapuda kayıtlıdır. Tapu kayıtlarına göre 295 ada 2 parsel numaralı taşınmaz kargir gazino ve arsası, 295 ada 3 parsel numaralı taşınmaz ise arsa niteliğindedir.
 
@@ -128,17 +154,23 @@ SONUÇ:Yukarıda açıklanan nedenlerle kararın davacılar yararına BOZULMASIN
 
 ## Yargıtay 12. HD 2009/6802 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/69429600)
+
 Borçlu kooperatifin aidat alacağı bulunduğundan bahisle kooperatif üyelerine 89/1 haciz ihbarnamesi tebliğ edilmiştir. Borçlu kooperatifin, ortağın kooperatife göre üçüncü kişi sayılamayacağından bahisle mahkemeye şikayette bulunduğu görülmektedir. Kooperatifin kuruluş amacı, kural olarak alacaklılarına karşı sadece kooperatifin sorumlu olması nedeniyle ortağın kooperatifle olan ilişkileri gözetilerek üçüncü kişi olarak kabulü mümkün bulunmadığından borçlunun şikayette hukuki yararı vardır. Incelemenin şikayet prosedürüne göre yapılıp işin esası incelenerek sonuçlandırılması gerekirken sıfat yokluğundan bahisle istemin reddi isabetsizdir.
 
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/21392 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/74102400)
+
 Üyelerin kooperatife ödemekte oldukları üyelik aidatlarının kooperatifin bir banka hesabında toplanması halinde bu paranın haczi mümkün ise de, kooperatifin kuruluş amacı itibari ile kural olarak alacaklılarına karşı sadece kooperatifin sorumlu olması ve ortağın kooperatif ile olan münasebetlerinde 3. kişi olarak kabulü mümkün bulunmadığına ilişkin kamu düzeni ile ilgili kural nazara alınarak, başvurunun hukuki tavsifi HUMK.nun 76. maddesi gereğine hakime ait olduğu da gözetilerek kooperatif üyesine gönderilen haciz ihbarnamesinin iptali gerekirken yazılı gerekçe ile şikayetin reddi isabetsizdir.
 
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 16. HD 2007/2605 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865538600)
 
 Dosya kapsamına göre; Alacaklı ... Asansör malzemeleri San. ve Tic. Ltd. Şti'nin borçlu ... Yapı San. Tic. Ltd. Şti. hakkında taplam 9.153,00 YTL alacağın tahsili amacıyla Eskişehir 1. İcra ve İflas Müdürlüğünün 2004/4292 esas sayılı dosyası ile yapılan takipte, borçlu şirketin üçüncü şahıs S.S. Hizmet Kent Yapı Kooperatifinde olan alacağı nedeniyle İİK'nun 89. maddesi uyarınca çıkarılan birinci haciz ihbarnamesinin anılan kooperatife 26.4.2004 tarihinde tebliğini müteakip 28.4.2004 tarihinde borçlu ... Yapı San. Tic. Ltd. Şti'nin bir süre kooperatifin inşaatlarını yaptığı, ancak işleri eksik bıraktığı için sözleşmenin haklı sebeplerle feshedildiğini, yaptığı işler karşılığının ödendiğini, kooperatiften hiç bir hak ve alacağının bulunmadığını bildirerek itirazda bulunduğu, ancak birinci haciz ihbarnamesinin üçüncü şahsa tebliğinden önce 1.4.2004 günü asıl borçlu ... Yapı San. Tic. Ltd. Şti'nin ... Konut Yapı Kooperatifi hakkında Eskişehir Asliye Ticaret Mahkemesinde 133.292.902.000 TL'lik alacak davası açtığı, davalının davanın reddini talep ettiği, yargılama sonunda 3.5.2006 tarihinde 23.862.567.292.
 TL'nin davalıdan tahsiline, fazla istemin reddine, bu miktara dava tarihinden itibaren yasal faiz yürütülmesine karar verildiği anlaşılmıştır.
@@ -157,6 +189,8 @@ Dosyaya sunulan bilgi ve belgelere göre, davacının sözleşmeden doğan edimi
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 15/09/2026 tarih ve 2026/911 E. sayılı ara kararının KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2026/501 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202787500)
 
 İcra Müdürlüğü'nün ... sayılı takip dosyasında icra veznesine yapılacak ödemelerin (müvekkillerin murisinin Kooperatifte esasen 2 hissesi/üyeliği olduğu ve Kooperatifin esasen 153 üyeli olduğu dikkate alınarak icra dosyasındaki toplam alacağın 2/153 oranı bakımından uygulanacak tedbir ile) alacaklıya verilmemesini / belirtilen kısım bakımından paraların dağıtılması aşamasının tedbiren durdurulması talebinin HMK 389/1 gereği uyuşmazlık konusu olmadığından reddine" karar verilmiştir.Davacılar vekili tarafından talep dilekçesindeki nedenler tekrarlanarak istinaf yasa yoluna başvurulmuştur.Dava; kooperatif üyeliğinin tespiti ( davacılar murisinin ikinci üyeliğinden kaynaklanan) istemine ilişkin olup uyuşmazlık; tasfiye aşamasında olduğu bildirilen davalı kooperatif ile dava dışı idare arasında "..." sonucunda kooperatif lehine hükmedilen bedelin tahsili amacıyla başlatılan takip dosyasında icra veznesine giren paranın, davaya konu üyeliğe tekabül eden kısmın ödenmemesine, olmadığı takdirde davalı kooperatifin banka hesapları ile taşınır ve taşınmaz tüm malvarlıkları üzerine işlem yapılmasını engellenmesine yönelik ihtiyati tedbir şartlarının oluşup oluşmadığı noktasında
 toplanmaktadır.İhtiyati Tedbir, 6100 sayılı Hukuk Muhakemeleri Kanununun 389. maddesinde, ihtiyati tedbirin şartları düzenlenmiş olup, 1. fıkrasında "Mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde, uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir. " hükmüne yer verilmiş,, son cümlede ise, uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebileceği belirtilmiştir.
@@ -200,6 +234,8 @@ Davaya konu icra takibine konu aidat borçlarının...ödeme tarihli ....TL ve .
 
 ## İstanbul BAM 45. HD 2025/802 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165379600)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; kooperatif yönetim kurulu kararının iptaline ilişkin asıl ve birleşen davalarda davalı kooperatif yönetim kurulunda kooperatifin tür değiştirme işlemlerinin tamamlanması için 06.10.2017 tarihi ile tür değişimi kararının alınacağı olağan üstü genel kurul toplantısı arasında pay sahiplerince yapılacak yeni pay alımı tekliflerinin reddine ilişkin yönetim kurulu kararında hukuka aykırılık bulunmadığını, davalı kooperatifin Kooperatifler Kanunu'nun 23. maddesine uygun şekilde tüm ortaklarına eşit hak ve imkanlarla ihtiyari pay artırım hakkı tanıdığı, ortaklarını bu haklarından gerek internet sitesinde yapılan duyuru ile gerekse de adreslerine gönderilen iadeli taahhütlü mektup ile bilgilendirdiği, davacıların 6 Ekim 2017 tarihinden sonra ve pay alım davetindeki şarta uymaksızın pay alım talebinde bulundukları, davalı kooperatifin tür değişikliği sürecinde sermayesini ve ortaklık yapısını nihai hale getirebilmek için yeni pay alımları için tarih sınırı koymasında davalı kooperatif ana sözleşmesi ve mevzuat anlamında bir aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -218,6 +254,8 @@ TTK'nın 189.maddesine göre ise yönetim organının tür değiştirme planı i
 H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere; 1-Yargıtay 6. Hukuk Dairesi'nin 21/01/2025 tarihli 2025/46 Esas, 2025/185 Karar sayılı bozma ilamına DİRENİLMESİNE, 2-Davacılar vekilinin asıl ve birleşen davalar yönünden istinaf başvurusunun HMK'nın 353/1.b.1 maddesi uyarınca AYRI AYRI ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2024/1855 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1069739400)
 
 Davacı vekili 20/07/2024 tarihli talep dilekçesinde, davalı ... adına kayıtlı taşınmazlar üzerine ihtiyati tedbir kararı verilmesini talep ettiğini, …
 

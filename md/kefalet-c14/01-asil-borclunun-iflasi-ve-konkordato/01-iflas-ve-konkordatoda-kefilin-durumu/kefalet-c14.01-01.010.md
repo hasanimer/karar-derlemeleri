@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2022/1146 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788752700)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece duruşma açılarak yapılan inceleme neticesinde, ihtiyati haciz talebinin genel kredi sözleşmesine dayalı olarak talep edildiği nazara alındığında göreve ilişkin itirazların sübut bulmadığı , ihtiyati haciz talep eden tarafça Ankara 31.
 
 …
@@ -41,6 +43,8 @@ Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf istemleri nazara 
 
 ## İzmir BAM 11. HD 2022/690 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/751436800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece, dosya üzerinden yapılan inceleme neticesinde, alacağın varlığının yanı sıra vadesinin geldiği konusunda mahkemeye kanaat verecek delillerin getirilmesi gerektiği bu yönde ipotek resmi senedinin tam okunaklı olarak eksiksiz sunulmadığı, ipoteğin borçlu mu yoksa şahıs için mi verildiğinin anlaşılamadığı bordun rehinle temin olasılığı bulunu yargılamayı gerektirdiğinden talebin reddine karar verilmiştir.
 
 …
@@ -53,6 +57,8 @@ Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf istemleri nazara 
 İhtiyati haciz isteyen alacaklı vekilinin istinaf başvurusunun KABULÜ ile İzmir 6. Asliye Ticaret Mahkemesinin 21.02.2022 tarih 2022/192 D.İş sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2022/627 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778028100)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece;
 "...Mahkememizce yapılan yargılama sırasında toplanan deliller ve hükmü esas alınan ve bankacı bilirkişiler ... ve ... tarafından düzenlenen kök ve ek raporlar ile tüm dosya kapsamının birlikte değerlendirilmesi neticesinde davacı banka tarafından her ne kadar dava dilekçesinde davalı müflis şirket iflas idaresi tarafından davalı müflisin kefaletten kaynaklı alacağının masaya kaydedildiği, ancak davalının asıl borçlu olarak imzalamış olduuğu genel kredi sözleşmelerinden kaynaklanan kredi borcunun da bulunduğu, bu nedenle müflis iflas masası tarafından reddedilen bakiye kısmınında iflas masasına kayıt ve kabulüne karar verilmesi talep edilmiş ise de, davacı banka tarafından müflis şirket iflas masasına müracaat edilen dilekçenin incelenmesinden sadece müflis davalı şirketin kefaletinden kaynaklanan alacağın iflas masasına kayıt ve kabulü için talep de bulunulduğu, davalının asaleten imzalamış olduğu genel kredi sözleşmelerinden dolayı herhangi bir talebin bulunmadğı, bu nedenle iflas masası tarafından da sadece dilekçe ekinde davalının kefil olarak imzalamış olduğu genel kredi sözleşmeleri esas alınarak, bu sözleşmelerde ki kefalet limiti ile bağlı kalınarak talebin kabulüne karar
@@ -72,6 +78,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 
 ## Adana BAM 9. HD 2022/574 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/753624600)
+
 İlk Derece Mahkemesi kararında özetle; alacaklılar toplantısında İİK'nin 302. maddesinde belirtilen projenin kabulü için gerekli çoğunluk oranının sağlanamadığı, diğer konkordato talep eden şahıslar bakımından şahıs borçlarının şirket tarafından kullanılan kredilere olan kefaletleri ile sınırlı olduğu ve davacı ... ...'nın iflasa tabi olmadığından ilgili kişi bakımından da İİK.
 
 …
@@ -84,6 +92,8 @@ Somut olayda, davacı şirket ile birlikte şirket ortağı ve aynı zamanda şi
 Buna göre, ilk derece mahkemesince, davacı gerçek kişi yönünden, konkordato talebinin reddine karar verilmesinde usul ve yasaya aykırı bir durum görülmediğinden davacı ... ... vekilinin istinaf başvurusunun esastan reddine karar vermek gerekmiştir.
 
 ## Sakarya BAM 7. HD 2022/278 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729847900)
 
 Davalı vekili cevap dilekçesinde özetle; davalı bankanın Karasu şubesi kredi müşterisi olan dava dışı... lehine davalı ...'n müşterek borçlu müteselsil kefalet ile genel kredi sözleşmesine istinaden kredi açılıp kullandırıldığını, kullandırılan iş bu kredilere ilişkin olarak mevcut kredi hesapları, dava dışı asıl kredi müşterisinin taksitlerini vadesinde ödemediği için genel kredi sözleşmesi hükümleri doğrultusunda 30/10/2009 tarihinde kat edildiğini ve alacağın muaccel hale geldiğini, hesabın kat edildiği ve borcun ödenmesi gerektiğini, aksi takdirde alacağın tahsili için yasal yollara başvurulacağı hususlarını içerir Karasu Noterliği'nin 07/10/2009 tarih ve 7549 yevmiye numaralı ihtarnamesinin muhataplara gönderildiğini, kredinin geri ödenmesindeki düzensizlik nedeni ile kredi hesapları kat edilen muhataplara usulüne uygun olarak tebliğ edilen ihtarnamede verilen süreye rağmen borcun ödenmemesi üzerine kredi müşterisi ve davacı ... kefili aleyhine takip başlatıldığını, davacı tarafın hukuki dayanaktan yoksun ve mesnetsiz taleplerinin reddinin gerektiğini, davacı tarafın davalı bankanın usule uygun şekilde yasal prosedürü takip ederek huzurdaki davaya konu taşınmazı satın
 aldığını, davacı tarafın taşınmazın tahliye safhasını uzatmak maksadıyla mahkemeyi yanıltmaya çalıştığını ve birtakım mesnetsiz iddialarda bulunduğunu, davacı tarafın taşınmazın tahliye safhasına gelindiği son aşamada haczedilmezlik iddiasında bulunduğunu, haczedilmezlik iddiasının İİK'da belirlenen süreye tabi olduğunu, davacı tarafın 03/07/2008 tarihli sözleşmenin birinci sayfasında yer alan kredi limiti hanesinin sonradan doldurulduğu iddialarının gerçekle bağdaşmayan soyut iddialardan öteye geçemeyeceğini ve reddinin gerektiğini, kredi lehtarı hanesinde yer alan yazı karakterinin gerek sözleşmenin kapak sayfasında yer alan yazı karakteri ile gerekse de sözleşmenin 51. sayfasındaki yazı karakteri ile birebir aynı olduğunu, davacı tarafın tüm bu iddialarının süresinde yapılmadığını, yasal dayanaktan yoksun ve kötü niyetli olduğunu, tüm bu nedenlerle; süresinde yapılmayan haczedilmezlik itirazlarının reddine, genel kredi sözleşmesinin hükümsüzlüğü ve istirdat taleplerinin reddine, hukuki dayanaktan yoksun davanın esastan reddine karar verilmesini talep ve beyan etmiştir.
@@ -107,6 +117,8 @@ satışını istemekten bile feragat ettiklerini, muaccel olur olmaz borcu derha
 
 ## İstanbul BAM 3. HD 2022/218 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723397000)
+
 Dava, İİK 72 maddesine dayalı menfi tespit talebine ilişkin olup takip ve dava konusu borç, elektrik aboneliği kapsamında tahakkuk edilen ve ödenmeyen elektrik tüketim bedelinden kay naklanmaktadır.
 
 …
@@ -117,6 +129,8 @@ Anılan yasa hükmünde düzenlenen ve ‘kötü niyet tazminatı’ olarak adla
 Burada takibin haksız olması tek başına yetmemekte, ayrıca kötü niyetli olması da gerekmekte olup, ispat yükü; takibin kötü niyetli olduğunu iddia eden davalı (borçlu)’nun üzerindedir. ( Yargıtay Hukuk Genel Kurulu'nun 2017/(19911-2837 E, 2021/1271 K. sayılı 19/10/2021 tarihli ilamı) Tüm bu açıklamalar ışığında somut olay ele alındığında; davalının abonelik sözleşmesi kapsamında tahakkuk edilen normal tüketim faturalarına dayanarak ve alacaklı olduğuna inanarak yaptığı takipte kötü niyetli olduğu hususu ispat edilemediğinden davacının kötü niyet tazminatına ilişkin talebi yerinde değildir.
 
 ## Sakarya BAM 7. HD 2022/188 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737215200)
 
 Davacı vekili dava dilekçesinde özetle; davacıların Eran Mühendislik Proje End. İnş. Tes.
 
@@ -131,6 +145,8 @@ Konkordato; borçlu ile alacaklıları arasında mahkemenin gözetiminde yapıla
 Bu bilgiler ışığında somut olay değerlendirildiğinde; konkordato talebinde bulunan davacıların ortağı bulundukları şirketin kredi borçlarına müşterek borçlu ve müteselsil kefil sıfatıyla kefil oldukları, borçlular hakkındaki verilen mühletler neticesinde 05/03/2021 tarihinde yapılan alacaklılar toplantısında İ.İ.K'nın 302. maddesinde yer alan nisapların sağlanmadığının sabit olması, mahkemece yapılan tefrikin mevcut olgulara göre usule aykırı görülmemesi karşısında aksine dair davacıların istinaf sebeplerinin yerinde olmadığı değerlendirilmiştir.
 
 ## Kayseri BAM 6. HD 2021/1877 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695684800)
 
 Davacı vekili dava dilekçesinde icra inkar tazminatı talep etmiştir. İİK 67/1.maddesine göre "Bu davada borçlunun itirazının haksızlığına karar verilirse borçlu; takibinde haksız ve kötü niyetli görülürse alacaklı; diğer tarafın talebi üzerine iki tarafın durumuna, davanın ve hükmolunan şeyin tahammülüne göre, red veya hükmolunan meblağın "yüzde yirmisinden" aşağı olmamak üzere, uygun bir tazminatla mahkum edilir." Buna göre davacı lehine icra inkar tazminatına hükmetmek için İİK 67.maddesindeki itirazın iptaline özgü dava şartlarının yanında, davalının haksız olması, itirazın iptaline karar verilen alacağın likit olması ve davacının talebi gerekir.
 
@@ -149,6 +165,8 @@ Müşteri ve Müteselsil kefiller işbu sözleşmede yer alan hususların yerine
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 02/07/2021 tarih ve 2019/748 E - 2021/531 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2021/1276 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711337000)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; "...Konkordato talep eden şahıslar ..., ..., ... yapılan yargılama değerlendirme sonucunda; Somut olayda gerçek kişiye sadece icra takiplerinden korunmak amacıyla konkordato tasdik kararı verilmesi, konkordatonun amacıyla bağdaşır nitelikte değildir. Türk Borçlar Kanunu’nun kefalete ilişkin hükümlerini ve icra ve İflas Kanununun menfi tespit davası hakkındaki bölümlerini işlevsiz hale getireceği açıktır.
 

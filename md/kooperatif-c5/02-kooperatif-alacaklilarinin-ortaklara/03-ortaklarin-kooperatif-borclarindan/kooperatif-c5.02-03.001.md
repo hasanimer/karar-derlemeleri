@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 4. D. 2018/6440 E., 2021/8030 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/764299200)
+
 İlk Derece Mahkemesi kararının özeti: ....
 
 …
@@ -31,6 +33,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 Temyize konu ...Bölge İdare Mahkemesi .... Vergi Dava Dairesinin ...tarih ve E:..., K:...sayılı kararının BOZULMASINA …
 
 ## Yargıtay HGK 2006/113 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76666500)
 
 Kooperatifin borçlarından dolayı ortağın sorumluluğu ana sözleşme ve Kooperatifler Kanunundaki hükümlerle sınırlıdır. Nitekim, 1163 sayılı Kooperatifler Kanununun 28.maddesinde; “ana sözleşmede aksine hüküm olmadıkça kooperatif, alacaklılarına karşı yalnız mamelekleriyle sorumludur” denmektedir. O halde, ana sözleşmede kooperatifin sorumluluğu başka türlü düzenlenmedikçe dış borçlar ancak malvarlığı ile ödenecek, bunun dışında kooperatiften herhangi bir istek yapılmayacaktır. Kuşkusuz malvarlığına üyelerin yüklendikleri sermaye payı dahildir. HGK.da bu esası benimseyerek 17.9.1997 tarih, 1997/11-44 Esas, 1997/649 sayılı kararında; “1163 sayılı Kooperatifler Kanununun 28.maddesine göre kooperatif mamelekleriyle sorumludur. Kooperatifin sorumlu olduğu hususlarda ortaklara gidilebilmesi için kooperatifin tasfiye edilmiş sicilden silinmiş olması yeterli değildir. Kooperatifler Kanununda TTK.nun 179.maddesinden farklı bir hüküm getirilmiştir. Ancak, kooperatif aleyhine gerekli takibat yapılarak sonuç alınmaz ise sorumluluk durumlarına göre ortaklarına müracaat edilebilir” ifadesine yer verilmiştir.
 
@@ -53,6 +57,8 @@ Kooperatifler Kanunu'nun 28. maddesine göre, Anasözleşme'de aksine hüküm bu
 Kooperatifin iflası halinde, üyelerin kooperatif sermayesiyle ilgili nasıl bir işlem yapılacağına dair Kooperatifler Kanunu'nda açık hüküm bulunmamaktadır. Ancak 1163 sayılı Kooperatifler Kanunu'nun 98. maddesinde ''Kooperatifler Kanunu'nda açık hüküm bulunmayan hallerde Türk Ticaret Kanunu'nun anonim şirkete ilişkin hükümleri uygulanır.'' hükmü gereğince TTK'nın 480/3. maddesi hükmünü kooperatiflere uygulamak mümkündür. Bu hükme göre, pay sahipleri şirkete sermaye olarak verdiklerini geri isteyemez; tasfiye paylarına ilişkin hakları saklıdır. Dolayısıyla, kooperatifin iflasına karar verilmesi halinde, kooperatifin iflas masasına kaydedilmesini isteyemezler. Zira üyelerin kooperatif sermayesi mahiyetinde ödedikleri meblağlar öncelikle ''kooperatif borçlarının'' ödenmesi için kullanılır. Şayet iflas tasfiyesi sonucunda artan meblağ kalırsa, kalan bu meblağ üzerinde kooperatif üyeleri payları oranında hak sahibi olurlar.
 
 ## Yargıtay 6. HD 2023/3674 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985355300)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili idare ile S.S. Sultaniçe Sulama Kooperatifi arasında düzenlenen 08.01.2009 tarihli devir sözleşmesi ile 171.384,00 TL bedel karşılığında üç adet su sondaj kuyusu, bu kuyulara ait motopomplar ve enerji nakil hattının kooperatif yönetimine devredildiğini ancak herhangi bir ödeme yapılmadığını, kooperatifin müvekkili idareye 171.384,00 TL borcu olduğunu ileri sürerek S.S Sultaniçe Sulama Kooperatifinin ihyasına karar verilmesini talep etmiştir.
 
@@ -78,6 +84,8 @@ Davacı tarafça kooperatif ile aralarında imzalanan devir sözleşmesi ile son
 
 ## Yargıtay 23. HD 2019/1358 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499335100)
+
 Davacı vekili, davacının davalının ortağı olduğu kooperatifden aciz belgesine dayalı alacağı bulunduğunu, alacağını tahsil amacıyla davalı aleyhine ortaklık hissesi oranında ... takibi başlattığını, ancak takibin davalı itirazı neticesinde durduğunu ileri sürerek itirazın iptali ile %... ... inkâr tazminatının tahsilini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini istemiştir.
@@ -96,9 +104,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 8. HD 2016/8296 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/212029500)
+
 Ortakların sorumluluğunun varlığı ve miktarı 1163 sayılı Kooperatifler Kanunu'nun 28. maddesi ve devamı maddelerine göre genel yargılaması yerinde görülüp karara bağlanacağına, düzeltilmesi istenen Yargıtay ilamıyla bunda atıf yapılan mahkeme kararında yazılı gerekçeler ve dosyada mevcut belgeler karşısında karar düzeltme isteği yerinde görülmediği gibi HUMK'nun 440. maddesinde yazılı dört halden hiç birine de uymadığından İİK'nun 366. ve HUMK'nun 442.
 
 ## Yargıtay 12. HD 2014/23991 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86274700)
 
 Kooperatif ortaklarının, mevzuat veya kooperatif ana sözleşmesi gereğince, kooperatif borçlarından sorumlu oldukları kabul edilse dahi, yukarıda da açıklandığı üzere, icra takibinde borçlu sıfatı bulunmayan şikayetçi adına kayıtlı taşınmazın haczi mümkün değildir.
 
@@ -107,6 +119,8 @@ Kooperatif ortaklarının, mevzuat veya kooperatif ana sözleşmesi gereğince, 
 SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 23. HD 2014/6127 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/117902400)
 
 Davacı vekili, müvekkilinin davalı kooperatife Ağustos 2009 tarihinde üye olduğunu, 01.02.1010 tarihinden itibaren kooperatif aidatlarını toplu ödemeye başladığını, ancak müvekkilinin, sorumlu olmadığı önceki dönemlere ilişkin ait borçlarının tahsili amacıyla aleyhinde başlatılan icra takibi sonucunda davalı kooperatife 4.631,74 TL ödeme yapmak zorunda kaldığını ileri sürerek, bu miktarın davalıdan tahsilini talep ve dava etmiştir.
 
@@ -124,10 +138,14 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin 
 
 ## Yargıtay 15. HD 2014/5379 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/291765200)
+
 Taraflar arasında eser sözleşmesi bulunmamaktadır. Davacı, dava dışı kooperatiften olan ve aciz belgesine bağlanan tahsil edemediği alacağın kooperatif üyesi olan davalıdan tahsili için yaptığı ilâmsız icra takibine itiraz üzerine eldeki itirazın iptâli davasını açmıştır. Kooperatifler Kanunu'nun 28/29/30 ve 31. maddelerinde kooperatifin borçlarından sorumluluk ve ek ödeme yükümlülükleri düzenlenmiş olup, uyuşmazlığın buna göre çözümü gerekmektedir. Mahkemece de eser sözleşmesinin tarafı olması nedeniyle değil, tasfiye edilen kooperatifin ortağı olması sebebiyle davalının sorumluluğuna karar verilmiştir. Davanın bu niteliğine göre uyuşmazlık Kooperatifler Kanunu'ndan kaynaklandığından kararın temyizen incelenmesi görevi Dairemize ait olmayıp ... .... Hukuk Dairesi'nin görev alanında kalmaktadır. Yine bu davanın davacısı yüklenici ile dava dışı iş sahibi kooperatifin üyeleri arasında benzer nitelikli itirazın iptâli davalarından olan ... .... Asliye Hukuk Mahkemesi'nin 2012/89-2013/268 Karar sayılı kararının temyiz incelemesi hakkında özel daireler arasında oluşan görev uyuşmazlığı nedeniyle ...
 Hukuk Daireleri Başkanlar Kurulu'nun ....01.2014 tarih ve 2014/...-216 Esas-Karar sayılı kararı ile dosyanın ... .... Hukuk Dairesi'ne gönderilmesine karar verilmiştir. Ancak bu dairece daha önce 06.....2013 tarih ve 2013/6591-7767 Esas-Karar sayılı kararı ile Dairemize gönderme kararı verildiğinden, görev uyuşmazlığının çözülmesi için dosyanın ... Hukuk Daireleri Başkanlar Kurulu'na gönderilmesi gerekmiştir.
 
 ## Yargıtay 8. HD 2013/4255 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/437677100)
 
 Konuyla ilgili 1163 sayılı Kooperatifler Kanunu’nun 28. maddesinde; “Ana sözleşmede aksine hüküm olmadıkça kooperatif, alacaklılarına karşı yalnız mamelekleri ile sorumludur.” hükmünü içermektedir. HGK’nun 14.04.1999 tarih ve 1999/12-210 Esas, 1999/206 Karar sayılı kararında; “…kooperatifin sorumlu olduğu hususlarda ortaklara gidilebilmesi için, kooperatifin tasfiye edilmiş, sicilden silinmiş olması yeterli değildir. Kooperatifler Kanunu’nda TTK’nun 179. maddesinden farklı bir hüküm getirilmiştir. Ancak kooperatif aleyhine gerekli takibat yapılıp sonuç alınamaz ise sorumluluk durumlarına göre ortaklarına müracaat edilebilir…” ifadesine yer verilmiştir.
 
@@ -139,6 +157,8 @@ SONUÇ: Borçlunun temyiz isteminin kabulü ile Mahkeme kararının yukarıda ya
 
 ## Yargıtay 12. HD 2010/25391 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/63431700)
+
 1163 Sayılı Kooperatifler Yasası’nın 29.maddesine göre; “Ana sözleşme, kooperatifin varlığı borçlarını karşılamaya yetmediği hallerde, ortaklarının da şahsen ve sınırsız olarak sorumlu tutulacaklarını hüküm altına alabilir. Bu takdirde alacaklılar, kooperatifin iflası veya diğer sebeplerle dağılması halinde alacaklarını tamamen sağlayamazlarsa, kooperatifin borçlarından dolayı, kooperatif ortakları zincirleme ve bütün varlıklarıyla sorumlu olurlar.
 
 …
@@ -147,9 +167,13 @@ SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararını
 
 ## Yargıtay 11. HD 2010/4459 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017335200)
+
 Kooperatif borcundan dolayı ortakların sorumluluğu, 1163 sayılı Kooperatifler Kanunu’nun 29, 30, 31. maddelerinde düzenlenmiş olup, aynı yasanın 99/2. maddesi uyarınca, bu kanunda düzenlenen hususlardan doğan hukuk davalarında basit yargılama usulü uygulanır. HUMK’nun 176/11. maddesine göre, basit yargılama usulüne bağlı dava ve işler adli tatilde de görülür ve tüm süreler, bu arada temyiz ve karar düzeltme süreleri işlemeye devam eder.
 
 ## Yargıtay 15. HD 2007/6810 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861884600)
 
 Sözü edilen kooperatifin ana sözleşmesi hükümlerinde "sınırlı sorumluluk esası" kabul edilmiştir. 1163 Sayılı Kooperatifler Kanunu’nun 30. maddesi hükmü gereğince ana sözleşmeye kooperatif borçları için her ortağın kendi payından fazla olarak şahsen ve belirli bir miktara kadar kooperatiften sonra sorumlu olacakları hususunda bir hüküm konulabilir ise de; az yukarıda açıklandığı gibi ana sözleşmeye göre her ortağın pay tutarı kadar sorumlu olacağı öngörülmüştür. Kooparetifler Kanunu’nun 29. maddesi hükmünde öngörülen “sınırsız sorumluluk” koşulları somut olayda gerçekleşmediği gibi; aynı kanunun 28. maddesi gereğince ana sözleşmede aksine hüküm olmadıkça kooperatif alacaklılarına karşı yalnız mal varlığı ile sorumludur. Bu yasal nedenlerle, kooperatifin alacaklarına karşı kooperatifin borçlarından dolayı ortağın sorumluluğu ana sözleşmede öngörülen kurallara göre saptanır. Davalının kooperatif borçlarından dolayı sınırsız olarak sorumlu tutulmasını gerektiren hukuksal sebep bulunmadığına göre, alacaklı olduğunu ileri süren davacı doğrudan doğruya davalı ortağa başvuramaz.
 
@@ -204,6 +228,8 @@ Konut Yapı Kooperatifi'nin 29/06/2008 tarihli genel kurulunda tasfiye kararı a
 
 ## İstanbul BAM 45. HD 2024/330 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014736800)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, "...1163 sayılı Koop.Kan. Göre alacakların tahsilinde 5 yıllık zamanaşımı süresinin bulunduğu 2012 tarihli genel kurul kararının süresi içinde 2016 tarihinde icra takibine konu edildiği bu nedenle yasal süresi içerisinde talep edildiği bu nedenle de zamanaşımı itirazının da kabul edilmeyeceği, bilirkişi raporu gereğince üyeliğin devrinin yasal yollardan davacı kooperatife yazılı olarak bildirilmediğinden davacı üyeliğinin dava tarihi itibariyle devam ettiği, 20.05.2012 tarihli genel kurul kararı gereğince 9000 Tl nın üyelerden talep edileceği bu nedenle davacının talebinin yasal olduğu," gerekçesiyle Büyükçekmece ...
 
 …
@@ -223,5 +249,7 @@ Maddesi uyarınca kooperatif üyeliğinden çıktığına ilişkin bir iddiası 
 binde 68.31 oranında nisbi harç alınacağı",1/e maddesinde " (değişik:5235/m. 52) yukarıdaki nisbetlerin Bölge Adliye Mahkemeleri, Bölge İdare Mahkemeleri, Danıştay ve Yargıtay'ın tasdik veya işin esasını hüküm altına aldığı kararları içinde aynen uygulanacağı" belirtilmektedir.Yargıtay 11.Hukuk Dairesinin 27.12.2021 tarih ve 2021/9035 E 2021/7367 K sayılı ilamında da ''...... Bölge Adliye Mahkemesince verilen karara yönelik olarak yapılan temyiz başvurusu üzerine HMK'nın 344 maddesi uyarınca, Bölge Adliye Mahkemesince davalı vekiline usulüne uygun şekilde tebliğ edilen muhtıra kapsamında 1 haftalık kesin süre içerisinde gerekli harç ve giderlerin yatırılmadığı gerekçesiyle Bölge Adliye Mahkemesince HMK'nın 366/1 maddesi yollamasıyla aynı Kanun'un 344/1 maddesi uyarınca davacının temyiz başvurusunun yapılmamış sayılmasına ilişkin olarak verilen 05/11/2021 tarihli ek kararda hukuk kurallarına aykırı bir yön olmadığı gibi HMK'nın 369/1. ve 371. maddelerinin uygulanmasını gerektirici nedenlerin de bulunmamasına göre usul ve yasaya uygun Bölge Adliye Mahkemesi 05/11/2021 tarihli ek kararının onanmasına ''dair karar verildiği nazara alındığında; nisbi değere tabi bulunan davalarda …
 
 ## İstanbul BAM 15. HD 2020/832 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/590450300)
 
 Taraflar arasında bir eser sözleşmesi bulunmadığı ve uyuşmazlık eser sözleşmesinden kaynaklanmayıp, 1163 sayılı Kooperatifler Kanunu gereğince kooperatif üyelerinin kooperatif borçlarından sorumluluğu kuralından kaynaklandığı, yine uyuşmazlığın çözümünde eser sözleşmesi hükümlerinin değil, 1163 sayılı Kooperatifler Kanunu hükümlerinin uygulanması gerektiğinden, istinaf incelemesi görevi Dairemiz'e ait değildir.

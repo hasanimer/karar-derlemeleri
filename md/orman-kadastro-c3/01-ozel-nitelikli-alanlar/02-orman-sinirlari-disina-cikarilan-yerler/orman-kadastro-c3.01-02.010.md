@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2025/870 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135958700)
+
 Davacı Hazine vekili, dava dilekçesinde özetle; Sultanbeyli ilçesi Mecidiye Mahallesi ve ...
 
 …
@@ -39,6 +41,8 @@ olmadığı ve davada taraf sıfatlarını kazandıklarını söylebilme olanağ
 Asli müdahiller vekillerinin temyiz itirazları yerinde görülmediğinden reddi ile, Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 8. HD 2025/743 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163543700)
 
 Davacı ..., davalı ... ile dava konusu taşınmazın satımına ilişkin 1993 tarihli adi yazılı senet düzenlediklerini, senette parsel numarasını sehven komşu 6098 (yeni 213) olarak yazdıklarını, 2010 yılında yapılan kullanım kadastrosu sırasında ise dava konusu 177 parsel yerine hata ile komşu 213 parselin kendi adına yazıldığını öne sürerek 177 parselin adına kayıt ve tesciline karar verilmesini talep etmiştir.
 
@@ -58,6 +62,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Kanun'un Geçici 3
 
 ## Yargıtay 8. HD 2024/7570 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1138449100)
+
 Bölge Adliye Mahkemesince; orman tahdidi içinde bulunan taşınmazların, hangi nedenle olursa olsun orman sınırları dışına çıkartılması isteğiyle orman idaresini zorlayıcı nitelikte davanın dinlenme olanağının bulunmadığı, orman kadastrosu yapma ve orman rejimi dışına çıkarma yetkisinin orman kadastro komisyonlarına ait olduğu, kaldı ki öncesi Devlet Ormanı olan bir yerin 2/B uygulaması ile ancak Hazine adına orman sınırları dışına çıkarılabileceği, yalnız özel ormanların tapu sahipleri adlarına orman sınırları dışına çıkartılabileceği, bu nedenle davacının zilyetliğinin tespiti ile beyanlar hanesinde lehine kullanıcı şerhi verilmesine yönelik davasında hukuki yararının bulunmadığı, mahkemece davanın dava şartı yokluğundan usulden reddine karar verilmiş olmasının usul ve yasaya uygun olduğu gerekçesiyle istinaf başvurusunun esastan reddine karar vermiştir.
 
 …
@@ -65,6 +71,8 @@ Bölge Adliye Mahkemesince; orman tahdidi içinde bulunan taşınmazların, hang
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2024/7200 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165430800)
 
 Davacı ... İdaresi vekili, .. ili .. ilçesi .. Mahallesinde 160 no.lu Orman Kadastro Başmühendisliğince yapılan 30.
 
@@ -79,6 +87,8 @@ Mahallesi (124), (181), (184), (185), (187), (189), (195), (196), (332), (333), 
 Temyiz olunan Bölge Adliye Mahkemesi kararının, yukarıda yazılı sebepten dolayı BOZULMASINA …
 
 ## Yargıtay 8. HD 2024/6304 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101643900)
 
 İlk Derece Mahkemesi kararının, davacılar vekili, bir kısım asli müdahiller vekilleri, davacılar ve asli müdahiller vekili ile birleşen davacılar vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurularının esastan reddine karar verilmiştir.
 
@@ -98,6 +108,8 @@ Davacılar vekili, asli müdahil ... vekili ile davacılar ve asli müdahiller v
 
 ## Yargıtay 8. HD 2024/6103 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101136000)
+
 Davacı Isparta Kadastro Mahkemesine sunduğu 23.01.2019 harç tarihli dava dilekçesiyle; Isparta ili ... ilçesi ... Köyünde 156 nolu Orman Kadastro Komisyonu tarafından 2/B çalışması yapıldığı ve sonuçlandığı, dava konusu 4 parça taşınmazının atalarından miras kaldığı ve eklemeli olarak 60-70 yıldır tasarruflarında olduğu, taşınmazların tarım arazisi niteliğinde olup orman özelliği taşıyan ağaç ve ağaççıkların bulunmadığı, içinde babasından kalma taş duvarlı 5 adet ev bulunduğu, 156 nolu komisyon çalışmasının eksik inceleme sonucunda yapıldığı iddiasıyla, dava konusu 4 adet taşınmaz hakkında yapılan tespitin iptaline, taşınmazların orman sınırları dışına çıkartılmasına ve taşınmazlara zilyet ettiğinin tespitiyle tapuya tescil edilmesine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -112,6 +124,8 @@ Bendinde yer alan "Mahkemenin görevli ve yetkili olmasına rağmen görevsizlik
 SONUÇ: Yukarıda açıklanan nedenlerle, her ne kadar Antalya Bölge Adliye Mahkemesi 8. Hukuk Dairesince başvurunun esastan reddine ilişkin 2021/ 811 Esas …
 
 ## Yargıtay 8. HD 2024/6037 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100951300)
 
 Davacı ... dava dilekçesinde; Antalya ili ... ilçesi ... Mahallesinde 29739 ada 1 parselin güney kısmında kalan 2618 m2 lik alanın eskiden beri ekilip dikilen arazi olduğunu, orman kadastro çalışmalarında taşınmazın orman sınırlarında bırakıldığını, bu taşınmazınla ilgili orman kadastro komisyonu tarafından hatalı tespit yapıldığını, hatalı tespitin iptali ile taşınmazın orman sınırları dışına çıkarılmasını istemiştir.
 
@@ -130,6 +144,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2024/5774 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098204200)
+
 Davacılar vekili dava dilekçesinde özetle; Antalya ili ... ilçesi ...
 
 …
@@ -141,6 +157,8 @@ Bölge Adliye Mahkemesince; çekişmeli taşınmazın Hazine adına orman sını
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2024/5732 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110156200)
 
 İlk Derece Mahkemesince verilen önceki hüküm Yargıtay (Kapatılan) 20. Hukuk Dairesinin 09.01.2014 tarihli ve 2013/7262 Esas, 2014/252 Karar sayılı kararı ile "Mahkemece yeterli inceleme ve araştırma yapılmadan hüküm kurulmuştur.
 
@@ -154,6 +172,8 @@ Yukarıda açıklanan nedenlerle; İlk Derece Mahkemesi kararının (1) nolu ben
 
 ## Yargıtay 8. HD 2024/5418 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1090001000)
+
 Bursa Bölge Adliye Mahkemesince; davanın 101 ada 1 sayılı orman parseli içinde kalan ve halen orman parseli içinde bırakılan taşınmaz bölümünün 6831 sayılı Kanun’un 2/B maddesi uyarınca orman sınırları dışına çıkarılması istemine ilişkin olduğu, orman tahdidi içinde bulunan taşınmazların, hangi nedenle olursa olsun orman sınırları dışına çıkartılması isteğiyle Orman İdaresini zorlayıcı nitelikte davanın dinlenme olanağının bulunmadığı, orman kadastrosu yapma ve orman rejimi dışına çıkarma yetkisinin Orman Kadastro Komisyonlarına ait olduğu, bu nedenle mahkemece davanın reddine karar verilmesi gerekirken kabulüne karar verildiği, ayrıca davalılar Hazine ve Orman idaresinin harçtan muaf olduklarının hükümde gözetilmediği gerekçesiyle 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 353/1-b-2 nci maddesi gereğince İlk Derece Mahkemesi kararının kaldırılmasına, yeniden esas hakkında karar verilmesi ile davanın reddine karar verilmiştir.
 
 …
@@ -161,6 +181,8 @@ Bursa Bölge Adliye Mahkemesince; davanın 101 ada 1 sayılı orman parseli içi
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2024/5072 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1077565400)
 
 Davacı vekili dava dilekçesinde; 13 nolu Antalya ili Konyaaltı ilçesi ...-...
 
@@ -180,6 +202,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2024/5067 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1077563700)
+
 Davacı ... vekili dava dilekçesinde; 13 nolu Antalya ili Konyaaltı ilçesi ...
 
 …
@@ -198,6 +222,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2024/4822 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075043100)
+
 İlk Derece Mahkemesince; davacının idareyi 2/B işlemi yapmak konusunda zorlayıcı nitelikte böyle bir dava açmakta hukuki yararı ve dolayısı ile aktif husumet ehliyeti bulunmadığı gerekçesiyle davanın reddine karar verilmiş, bu karara karşı davacı vekili istinaf yasa yoluna başvurmuştur.
 
 Bölge Adliye Mahkemesince; talebin orman parselleri içinde kalan taşınmaz bölümlerinin 2/B madde uygulaması ile orman sınırları dışına çıkarılması ve davacı taraf adına tescili istemine ilişkin olduğu, davacı gerçek kişinin taşınmazın orman rejimi dışına çıkartılması konusunda orman yönetimini (idareyi) zorlayıcı nitelikte dava açmasına imkan bulunmadığı, 6831 sayılı Kanun'un 2/B maddesi uyarınca orman sınırları dışına çıkarılacak alanların Devlete ait ise Hazine adına, kamu tüzel kişiliğine haiz kamu kurumları adına ise bu kurumlar adına, özel orman ise sahipleri adına orman dışına çıkarılacağı, kanundan kaynaklanan bu zorunluluk nedeniyle kesinleşen orman sınırı içinde kalan taşınmazlar bölümlerinin orman rejimi dışına çıkarılmasında davacıların aktif dava ehliyeti ve hukuki yararının bulunmadığı (benzer hususta Yargıtay 20. Hukuk Dairesinin 30/06/2020 tarihli, 2017/6327 E., 2020/2271 K. sayılı kararı; Yargıtay 16. Hukuk Dairesinin 02.04.2021 tarihli ve 2020/4189 E., 2021/3239 K. sayılı kararı), bu haliyle mahkemenin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığı görülmediğinden davacının istinaf isteminin esastan reddine karar verilmiştir.
@@ -207,6 +233,8 @@ Bölge Adliye Mahkemesince; talebin orman parselleri içinde kalan taşınmaz b�
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2024/4689 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092959300)
 
 İlk Derece Mahkemesince bozma ilamına uyularak yapılan yargılama sonunda; "davacı yararına 4721 sayılı Türk Medeni Kanunu'nun 713. maddesinde öngörülen olağanüstü zamanaşımı ile taşınmazın kazanılmasının tüm koşulların gerçekleştiği" gerekçesiyle davacıların davalarının kabulüne, çekişmeli 125 ada 28, 29,31,33 ve 127 ada 1 parsel sayılı taşınmazların tapu ve kadastro tespitlerinde davalılar adına yazılan zilyetlik şerhinin iptaline, Hazine adına kadastro tutanağındaki vasıf ve niteliği ile birlikte tapuya kayıt ve tescil edilen dava konusu taşınmazların tapu sicilinin beyanlar hanesine her bir taşınmaz için ''Taşınmazın tamamı 6831 sayılı Kanun'un 2/B maddesi uyarınca Hazine adına orman sınırı dışına çıkarılmıştır.
 
@@ -220,8 +248,12 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 sayılı Kanun'un Geçici 3
 
 ## Yargıtay 8. HD 2024/3997 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061861100)
+
 Yargıtay 1. Hukuk Dairesi tarafından dava konusu taşınmazlardan bir kısmının 6831 sayılı Orman Kanunu'nun 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarılan yerlerden olduğu ve bu sebeple temyiz inceleme görevinin Dairemize ait olduğu gerekçesiyle gönderilen dava dosyası üzerinde, 2797 sayılı Yargıtay Kanunu’nun (2797 sayılı Kanun) 40 inci ve Yargıtay İç Yönetmeliği’nin 18 inci maddeleri uyarınca yapılan ön incelemede; davanın kadastro öncesi nedene dayalı tapu iptali ve tescil isteğine ilişkin olduğu, Mahkemece Hazine adına orman sınırı dışına çıkarılan 144 ada 57 ve 160 ada 21 parsel sayılı taşınmazlar yönünden pasif husumet yokluğundan davanın reddine karar verilmiş ise de; davacılar vekilince temyiz dilekçesinde belirtildiği üzere, yargılama aşamasında bu parseller yönünden davanın atiye terk edildiğinin Mahkemeye bildirildiği ve söz konusu taşınmazlar yönünden esasa yönelik temyiz itirazlarının bulunmadığı, esasa yönelik temyiz itirazlarının ise davalı gerçek kişiler adına tapuda kayıtlı taşınmazlara yönelik olduğu anlaşılmıştır.
 
 ## Yargıtay 5. HD 2024/3951 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028766300)
 
 Bu maddeye göre yapılacak kadastro sırasında orman ve Hazine adına orman sınırları dışına çıkarılan yerlerin sınır nokta ve hatları; orman kadastro tutanakları esas alınmak suretiyle orman işletme müdürlüğünce görevlendirilecek en az bir orman yüksek mühendisi ya da orman mühendisinin iştirak ettirildiği kadastro ekibince zemine aplike edilir. Bu çalışmalar sırasında kadastro veya orman haritalarında düzeltmeyi gerektiren tutanak, pafta ve zemin uyumsuzluğunun tespiti halinde, yukarıda oluşturulan kadastro ekibince teknik mevzuata uygun hale getirilir. Bu çalışmalara kadastro kontrol mühendisi de iştirak ettirilir. Çalışma sonucunda bir zabıt düzenlenir ve bu zabıt ekip görevlileri ile kontrol mühendisi tarafından birlikte imzalanır. Düzeltme işlemleri, orman mevzuatı ile tapu ve kadastro mevzuatına göre yapılmış ve bu Kanuna göre yapılacak askı ilanı ile de ilan ve tebliğ edilmiş sayılır.

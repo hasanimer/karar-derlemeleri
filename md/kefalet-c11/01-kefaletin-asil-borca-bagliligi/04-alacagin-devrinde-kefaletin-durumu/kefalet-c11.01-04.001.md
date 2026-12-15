@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 13. D. 2018/803 E., 2024/213 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053826300)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesi'nce verilen ... tarih ve E: ..., K: ... sayılı kararda; asıl borçlu olan ...
 
 …
@@ -33,6 +35,8 @@ alacağını borçlunun mirasçılarından kamu gücü kullanarak takibi mirası
 Dava konusu işlemin iptaline ilişkin İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun gerekçeli reddi yolundaki temyize konu ...Bölge İdare Mahkemesi ...İdari Dava Dairesi'nin ...tarih ve E:...
 
 ## Danıştay 8. D. 2020/5863 E., 2022/5840 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865295800)
 
 İlk Derece Mahkemesi kararının özeti: …İdare Mahkemesince verilen …tarih ve E:…, K:…
 
@@ -50,6 +54,8 @@ ile muvazaalı eczane işletmesi sebebiyle Şişli Kaymakamlığı'nın yazısı
 …Bölge İdare Mahkemesi …İdari Dava Dairesinin …gün ve E:…, K:…sayılı kararının BOZULMASINA …
 
 ## Danıştay 13. D. 2017/1566 E., 2022/862 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774052000)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesi'nce Dairemizin 15/12/2015 tarih ve E:2011/40, K:2015/4567 sayılı bozma kararına uyularak verilen kararda; yönetim ve denetimi … Fonuna intikal eden … A.Ş.’nin, davacının kanuni temsilcisi olduğu şirketten olan alacakları için şirketin amme borcuna yetecek miktarda mal varlığının bulunmaması nedeniyle alacağının tamamen veya kısmen tahsil edilemeyeceğinin anlaşılması üzerine, şirketin kanuni temsilcisi olduğundan bahisle davacı hakkında 6183 sayılı Kanun uyarınca takip yapılmasına karar verildiği ve davacıya … tarih ve … sayılı ödemeye çağrı mektubunun gönderildiği, davacı tarafından ödemeye çağrı mektubuna dava açılmamış olması ve alacağın ödenmemesi nedeniyle 7.062.786,21-TL tutarlı … tarih ve … sayılı ödeme emri düzenlenerek davacıya tebliği üzerine ödeme emrinin iptali istemiyle bakılan davanın açıldığı, davacının 03.07.2000 tarihinde sahip olduğu hisseyi Bakırköy 23.
 
@@ -83,6 +89,8 @@ Dava konusu işlemin iptali yolundaki … İdare Mahkemesi'nin … tarih ve E:�
 
 ## Yargıtay 11. HD 2024/8888 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110265300)
+
 Davacı vekili dava dilekçesinde; temlik eden bankanın ... Ticarî Şubesi ile dava dışı “... İnş.
 
 …
@@ -105,6 +113,8 @@ dolayı sorumluluk yüklenmedikçe, salt "evet" beyanı nedeniyle önceki kredil
 VI. SONUÇ: Yukarda açıklanan nedenlerle, temlik alan davacı vekilinin temyiz itirazların reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/1113 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018309900)
 
 Davacı vekili dava dilekçesinde; davalıların dava dışı ... A.Ş. ile 07.01.2005 tarihli genel kredi sözleşmesi yaparak ticari işlek kredi, taksitli ticari kredi ve acil ihtiyaç kredisi kullandıklarını, kredi borçlarının ödenmeyerek hesapların kat edildiğini, alacağın tahsili için başlatılan icra takibine davalıların haksız olarak itiraz ettiğini, icra takibine konu alacağın davacı tarafından 03.06.2008 tarihli temliknameyle dava dışı ... A.Ş.'den temlik alındığını iddia ederek itirazın iptaline ve davalılar aleyhine icra inkâr tazminatına karar verilmesini talep etmiştir.
 
@@ -130,6 +140,8 @@ Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/7743 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847749100)
+
 Davacı vekili, dava dışı asıl borçlu şirketin imzaladığı genel kredi sözleşmeleri ve 13 adet taşıt rehni sözleşmeleri gereğince dava dışı şirkete krediler kullandırıldığını, bu kredi sözleşmelerinden 29.03.2005 tarihli, 750.000,00 TL miktarlı genel kredi taahhütnamesinin davalı ... tarafından müşterek borçlu ve müteselsil kefil sıfatıyla imzalanmış olması nedeniyle davalının genel kredi taahhütnamesi tutarı kadar asıl alacaktan ve temerrüt faizinden sorumlu olduğunu, kullanılan kredinin geri ödenmemesi üzerine davalıya...4.Noterliği’nin 26.02.2013 tarih ve 4324 yevmiye numaralı ihtarnamesinin gönderildiğini, ihtara rağmen borcun ödenmemesi üzerine borcun tahsili amacıyla davalı ve diğer borçlular hakkında Ankara 23.
 
 …
@@ -146,6 +158,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle hükmün taraflar 
 
 ## Yargıtay 11. HD 2022/7463 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840684800)
+
 Davacı vekili, müvekkili ...’in kullandığı krediye diğer davacı ile davalının kardeşi olan ... olduğunu, icra takibine konu borç aslında kefil ... tarafından ödendiği halde dosyalardaki yüksek faizden yararlanmak için muvazaalı olarak davalı tarafından ödenmiş gibi gösterildiğini ve banka alacağının davalıya temlik edildiğini, icra dosyasında mevcut % 90 faiz oranın yasal ve haklı olmadığını, davalının icra dosyasındaki faiz oranında yararlanamayacağını ileri sürerek, icra dosyalarında borçlu olmadıklarının tespitini, fazlaya ilişkin talep ve dava hakları saklı kalmak kaydıyla fazla tahsilatlardan şimdilik 50.000.- TL'nin fazla ödeme tarihinden itibaren işleyecek faizi ile davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili, davanın reddini savunmuştur.
@@ -160,6 +174,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacılar vekilinin temyiz isteminin re
 …
 
 ## Yargıtay 11. HD 2022/1248 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744271100)
 
 Davacılar vekili, müvekkillerinin müteveffa ...'nın yasal mirasçıları olduğunu, murisin ise davalı şirketin vefat ettiği tarihteki ortağı olduğunu, müvekkillerinin 09.07.2014 tarihli adi şirket hisse devri sözleşmesi ile şirkette bulunan hisselerini davalı ...’e devretme konusunda anlaşmaya vardıklarını, bu sözleşmede davalı ...’in şirketin tüm alacak ve borçlarını devraldığını kabul ettiğini, 09.07.2014 tarihli noter hisse devir sözleşmeleri ile hisselerin devredilerek devir işleminin ticaret sicil gazetesinde ilan edildiğini, müteveffanın davalı ... idaresi sırasında şirket adına taşıt kredisi kullandığını, şirket hisse devir sözleşmesinde şirket kredilerinin 620.934,65 TL olarak belirtildiğini, müteveffanın kullandığı taşıt kredilerinde lehine ölüm teminatı olarak hayat sigorta poliçelerinin düzenlendiğini, müvekkillerinin hayat sigortalarından dolayı sigorta şirketinden mirasçı olarak almaları gereken hisselerine düşen 168.457,02 TL'nin 18.08.2014 tarihinde davalı şirketin kullandığı kredilerin kapatılması için dain-i mürtehin bankaya ödendiğini öğrendiklerini, davalıların müvekkilleri aleyhine sebepsiz zenginleştiğini iddia ederek fazlaya ilişkin hakları saklı kalmak kaydıyla
 müvekkili ... yönünden şimdilik 1.000,00 TL'nin, müvekkili ... yönünden ise şimdilik 3.000,00 TL'nin sebepsiz zenginleşme tarihi olan 25.08.2014 tarihinden itibaren işleyecek avans faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
@@ -180,6 +196,8 @@ temyiz sebebi yaptığı, ancak Yargıtay bozma ilamında bu hususun bozma sebep
 SONUÇ: Yukarıda açıklanan nedenlerle davalı ...’in temyiz isteminin reddi ile Bölge Adliye Mahkemesince verilen kararın HMK’nın 370/1. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2021/6255 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/712095300)
 
 Davacı vekili, dava dışı ... Tarım Hayvancılık Gıda Turizm Taşımacılık Tekstil Sanayi ve Ticaret Ltd. Şti. asıl borçlu, ..., ..., ...
 
@@ -202,6 +220,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 11. HD 2020/4858 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629723800)
+
 Davalılar, davacının dava dışı banka ve dava dışı şirket arasında imzalanan kredi sözleşmelerinin çoğunda kefil ve şirket ortağı olduğunu, davacının kredi ödemelerinin davalılar tarafından yapılmasını temin ettikten sonra kredi sözleşmesinde kendi adına bulunan teminatı bankadan temlik alarak iyiniyet kuralların aykırı bir şekilde icra takibi başlatamayacağını ileri sürerek davanın reddini istemiştir.
 
 Mahkemece, tüm dosya kapsamına göre, davacının Aksaray 2. İcra Müdürlüğü'nün 2014/1601 esas sayılı takip dosyasında borcun sebebi olarak "Aksaray 2.
@@ -214,6 +234,8 @@ Dosyadaki yazılara, kararın dayandığı delillerle, gerektirici sebeplere gö
 
 ## Yargıtay 19. HD 2018/484 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409314600)
+
 Davalı vekili, davalının icra dosyasını kül halinde temlik aldığını, temlik almakla icra dosyasına kaldığı yerden temlik alanın devam edeceğini, dosya alacaklısının değişmiş olmasının dosya borcunu değiştirmeyeceğini, davacı tarafından ileri sürülen temlik tarihinden önceki döneme ilişkin ve icra dosya hesabına yansımamış olan ödeme iddialarının ve ibraz ettiği makbuzları kabul etmediklerini belirterek, davanın reddini istemiştir.
 
 Mahkemece, yapılan yargılama ve benimsenen bilirkişi raporuna göre, davaya konu alacağın temlik sözleşmesinde asıl alacağın 25.000,00 olduğu bu miktardan yapılan 6.400,00 TL’ lik ödemeler düşüldüğünde kalan ana para borcunun 18.600.00-TL olacağı, temlik eden bankanın yazısında bu miktar üzerinden alacağın temlik edildiğinin anlaşıldığı, davacıların bu miktar ve ferileri dışında borçlu olmadıklarının tespitine ve davalının temlik edilen miktarın üzerinde takibe devam ederek davacıları haksız icra takibi ile zarara uğratmayı amaçladığı gerekçesiyle, % 20 kötü niyet tazminatının davalıdan tahsiline karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
@@ -223,6 +245,8 @@ Dava alacağın tahsiline yönelik yapılan icra takibinde davacıların kısmi 
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2015/26112 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/182427200)
 
 Öte yandan alacağın temliki sözleşmesi ekindeki listede, asıl borçlunun adı yazılmış olup, temlik sözleşmesinde, temliğin ayrıca kefaletleri de kapsadığının açıkca belirtilmiş olması karşısında, kredi sözleşmesinin kefili olan ... yönünden de alacağın temlik edildiğinin kabulü gerekir.
 

@@ -86,6 +86,8 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle İlk Derece Mahkemesi kara
 
 ## Yargıtay 9. HD 2026/741 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203087500)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 01.12.2006-01.08.2022 tarihleri arasında kesintisiz olarak konfeksiyon makine ustası olarak çalıştığını, aylık ücretlerinin asgari ücret üzerinden gösterildiğini, yıllık ücretli izinlerin hepsinin kullandırılmış gibi imzasının alındığını, iş sözleşmesini haklı nedenlerle feshettiğini, ödenmeyen ücret alacakları olduğunu iddia ederek kıdem tazminatı, yıllık ücretli izin, asgari geçim indirimi alacağı, fazla çalışma ile ulusal bayram ve genel tatil ücreti alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -109,6 +111,8 @@ Yukarıda yapılan açıklamalar doğrultusunda bilirkişi raporunun takdiri del
 
 ## Yargıtay 3. HD 2026/85 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195764000)
+
 Davacılar vekili; davalı ... İnş.Taah. Ltd.
 
 …
@@ -125,6 +129,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Ge
 
 ## Yargıtay 3. HD 2025/6352 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207689100)
+
 Davacı vekili; taraflar arasında yapılan sağlık hizmeti satın alma sözleşmesi kapsamında faaliyet yürüten müvekkili aleyhine, davalı Kurum tarafından gönderilen 18.02.20 13... .10.2013 tarihli yazılarla cezai şart ve yersiz ödeme olmak üzere toplam 1.531.159,48 TL kesinti yapıldığını bildirdiğini; anılan dönemde bir çok kez ilave ücrete dayalı ceza uygulandığını, yersiz ödemenin dayanağının bulunmadığını belirterek, fatura edilen işlemlerden dolayı yapılan kesintilerin iptali ile 1.531.159,48 TL borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
 …
@@ -136,6 +142,8 @@ Hal böyle olunca, ilk Derece Mahkemesince; davacının sadece mükerrerlik iddi
 İlk Derece Mahkemesi kararının aynı Kanunun 371. maddesi uyarınca davacı yararına BOZULMASINA …
 
 ## Yargıtay 10. HD 2025/5871 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157656200)
 
 Davacı vekili dava dilekçesinde; davacının inşaatta sıva, duvar ustası olarak çalışırken 03.06.2010 günü inşaatın dördüncü katından düşerek yaralandığını, işverenin gerekli önlemleri almaması sonucu iş kazasının meydana geldiğini, sağlık kurulu raporuna göre müvekkilinin %100 oranında sakat kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 1.000,00 TL maddi tazminat ve 100.000,00 TL manevi tazminatın kaza tarihinden faizi ile davalıdan tahsiline karar verilmesini talep etmiş, yargılama sırasında maddi tazminata ilişkin talebini 363.690,60 TL olarak arttırmıştır.
 
@@ -152,6 +160,8 @@ Bu açıklamalar doğrultusunda; davacının davalı işveren şirket nezdinde i
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/4415 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200252700)
 
 Mahkemece bozmaya uyularak verilen karar, taraf vekillerince duruşmalı olarak temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 16.12.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -172,6 +182,8 @@ O halde mahkemece yapılacak iş; 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 28
 Yukarıda 2. bentte açıklanan sebeplerle temyiz olunan Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/4134 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197886100)
 
 Davacılar vekili dava dilekçesinde; müvekkili yüklenici şirketler ile davalı iş sahibi arasında düzenlenen 14.08.2017 tarihli sözleşme ile bitümlü sıcak karışım asfalt yapım işinin kararlaştırıldığını, müvekkillerinin üstlenmiş olduğu işi sözleşme ve eklerine uygun olarak tamamlayarak davalı idareye 06.11.2018 tarih ve 498 sayılı, 19.
 
@@ -195,6 +207,8 @@ ibarettir.
 
 ## Yargıtay 3. HD 2025/1521 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163483100)
+
 Davacılar vekili; murisleri ...'ün kasık ve bel ağrısı şikayetiyle davalı davalı hastanenin acil servisine başvurduğunu, hastanedeki doktoru bilgilendirmek amacı ile daha önce stent takıldığı bilgisinin ilgili doktora iletildiğini ancak doktor tarafından bu beyanların hiç dikkate alınmayarak fıtık ameliyatı olması gerektiği yönünde telkin edildiğini, davalı hastanenin acilinde sadece serum takılarak tedavi edilen müteveffanın, serum bitince evine gönderildiğini ancak eve varamadan fenalaşması üzerine tekrar aynı hastaneye getirildiğini, bu defa müteveffanın hemen ameliyata alındığını, aynı gün ikinci ameliyatı geçirdiğini, ikinci ameliyat sonrası hastanın tansiyonu düştüğünü ve vefat ettiğini, ancak ilk müracaatından sonra hastayı eve gönderen hastanenin yaptığı hatayı fark ederek müteveffanın evini arayarak, hastanın derhal hastaneye gelmesini söylediğini, ilk hastaneye müracaatta stentte yaşanan kanamanın fark edilmemiş olması nedeniyle davalıların kusurlu olduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, davacı eş için şimdilik 1.000,00 TL maddi, 150.000 TL manevi, çocuklar için ayrı ayrı 100.000,00'er TL manevi tazminatın tahsilini talep etmiştir.
 
 …
@@ -213,6 +227,8 @@ Bilindiği üzere 6100 sayılı HMK’nın 293. maddesinde düzenlenen uzman gö
 İlk Derece Mahkemesi kararının davacılar yararına BOZULMASINA …
 
 ## Yargıtay 10. HD 2024/8346 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080674000)
 
 İlk Derece Mahkemesi kararının davalılardan ... vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine dair karar verilmiştir.
 
@@ -236,6 +252,8 @@ Somut olayda; davacının iş kazasından iş göremezliğe uğramasından kayna
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2024/8062 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149426800)
 
 Davacılar vekili dava dilekçesinde; 20.06.2021 tarihinde davacıların desteğine davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı aracın çarpması sonucu oluşan trafik kazasında desteğin vefat ettiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak olarak davacılardan her biri için şimdilik 1.750,00’şer TL olmak üzere toplam 5.250,00 TL destekten yoksun kalma tazminatı ve 3.000,00 TL hastane-cenaze-defin giderinin poliçe teminat limiti dahilinde temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş; talep artırım dilekçesiyle taleplerini davacılardan ... için 122.758,06 TL, ... için 4.830,83 TL’ye yükseltilmiştir.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 7. D. 2021/522 E., 2023/4305 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072879300)
+
 …
 
 tarih ve E:., K:
@@ -39,6 +41,8 @@ sayılı kararı ile reddedildiği, idarenin davada ret edilen kısım için dav
 
 ## Yargıtay HGK 2024/4 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007526100)
+
 Davacı vekili; müvekkili banka ile dava dışı Neba Grup Oto İnş. Mak. İml.
 
 …
@@ -55,6 +59,8 @@ Davacı vekilinin temyiz itirazlarının kabulüyle direnme kararının Özel Da
 
 ## Yargıtay HGK 2022/1648 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858628900)
+
 Bu durumda davacı ... ile dava dışı şirket arasında imzalanan genel faktoring sözleşmesi ve bu sözleşme uyarınca yapılan işlemlerin, diğer bir deyişle aralarındaki faktoring ilişkisinin sözleşme kapsamında incelenmesi, gerektiğinde bilirkişi incelemesi de yaptırılarak sonucunda davacı ... şirketinin alacağının belirlenmesi hâlinde, davalı kefillerin kefalet limitleri ile sınırlı olarak sorumlu olduklarının kabulüne, aksi hâlde asıl ve birleşen davaların reddine karar verilmesi gerekirken, dava dışı ... İnşaat ve Tic. Ltd. Şti. ile davacı arasında görülen ve faktoring şirketine verilen dört adet çeke ilişkin menfi tespit davasının eldeki asıl ve birleşen davada kesin delil olduğu gerekçesiyle verilen direnme kararı yerinde değildir.
 
 …
@@ -62,6 +68,8 @@ Bu durumda davacı ... ile dava dışı şirket arasında imzalanan genel faktor
 Asıl ve birleşen davada davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında belirtilen ve yukarıda açıklanan genişletilmiş gerekçe ve nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2022/287 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/781962500)
 
 Davacı vekili; müvekkilinin yetkilisi ve ortağı olduğu dava dışı ... Klima Soğutma Danışmanlık Oto ve İş Makineleri A.Ş. tarafından keşide edilip davalı şirketin eline geçen 15.300TL bedelli çeke dayanılarak davalı şirket tarafından keşideci şirkete yöneltilen icra takibinde müvekkilinin, yetkilisi ve ortağı bulunduğu anılan şirketin mallarının haczedilip muhafaza altına alınmasını önlemek amacı ile haciz baskısı altında kefil sıfatı ile borcu ödemek zorunda kaldığını, ...
 
@@ -79,6 +87,8 @@ Bu açıklamalar ışığında somut olay değerlendirildiğinde, davacının ye
 
 ## Yargıtay HGK 2021/152 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660792100)
+
 Tüm bu açıklamalar ışığında somut olayın incelenmesinde; alacaklı tarafından borçlu aleyhine başlatılan kambiyo senetlerine özgü haciz yolu ile takibe dayanak bononun 28.11.2013 düzenleme tarihli, 90.000TL bedelli olduğu, vadeyi içermediği, lehtarın alacaklı Türkter Tersane ve Deniz İşletmeciliği A.Ş., düzenleyenin borçlu ... olduğu, üzerinde teminata ilişkin bir kaydın yer almadığı, alacaklı ile borçlu arasında 28.11.2013 tarihli ve YS-NB079-BELEN-01 sayılı yüklenici sözleşmesi ile 28.11.2013 tarihli ek protokolün düzenlendiğinin ihtilafsız olduğu, 28.11.2013 tarihli ek protokolün “teminat ve teminat senedi” başlıklı 5-a) maddesinin “28.11.2013 tarihli, YS-NB079-BELEN-01 sayılı yüklenici sözleşmesi ve bu sözleşmenin eki niteliğinde olan iş bu protokol kapsamında doğabilecek zararları ve ek olarak cezai şartı teminen Yüklenici, Tersaneye 90.000TL (Doksan Bin Türk Lirası) bedelli açık teminat senedi (bono) verecektir. Mezkur bononun arkasına ciro edilemez kaydı konulacaktır. Mezkur bono sözleşmeye aykırılık hâlinde alacak senedine dönüşecektir ve Yükleniciye ve kefile karşı takibe konulacaktır.
 Teminat senedi işçilerin talep haklarının zamanaşımına uğraması ile işlevini yitirecektir” şeklinde düzenlendiği görülmektedir.
 
@@ -87,6 +97,8 @@ Teminat senedi işçilerin talep haklarının zamanaşımına uğraması ile iş
 Alacaklı vekilinin temyiz itirazlarının reddi ile direnme kararının yukarıda açıklanan gerekçelerle, 03.03.2016 tarihli gerekçeli kararın hüküm fıkrasının 1. bendinde geçen “iptaline” ibaresinin çıkartılarak …
 
 ## Yargıtay HGK 2009/51 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16785800)
 
 Yükümlü ve kefillerin birlikte açmış oldukları davada, gerçek borç ve borçlu olunmayan miktar yükümlünün sorumluluğu çerçevesinde tayin edilir. Bu sebeple davada kendisini vekille temsil ettiren taraflar yararına karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca yükümlü asıl borçlu yönünden ret ve kabul edilen miktarlar üzerinden vekalet ücretine hükmedilmesi gerekirken, kefil M..... Ö.... yönünden kabul edilen miktar üzerinden davacı yararına vekalet ücretine hükmedilmesi doğru görülmemiştir
 
@@ -130,6 +142,8 @@ VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekili
 
 ## Yargıtay 11. HD 2025/4792 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177090400)
+
 Davacı vekili dava dilekçesinde; davalı şirket, müvekkili banka ile imzalanan genel kredi sözleşmesine istinaden kullanmış olduğu kredi borçlarını zamanında ödemediği için hesapların kat edildiğini, anılan sözleşmeyi diğer davalının müteselsil kefil olarak imzaladığını, müteselsil kefilin diğer davalı şirketin ortak ve yetkilisi olması nedeniyle eş rızasına gerek bulunmadığını; sözleşme kapsamında davalı şirkete taksitli ticari kredi kullandırıldığını borçların geri ödemesinin aksaması üzerine hesaplar kat edilerek borçlulara ihtarnamenin keşide edilmesine rağmen herhangi bir ödeme yapılmaması üzerine İstanbul Anadolu 21. İcra Müdürlüğü'nün 2019/23351 E. sayılı icra dosyası üzerinden takibe geçildiğini, itirazın haksız olduğunu, tahsilde tekerrür olmamak kaydıyla davalılar hakkında genel haciz yolu ile takip yapıldığını, şirket hakkında İstanbul 10.
 
 …
@@ -153,6 +167,8 @@ VI. SONUÇ: Yukarda (1) numaralı bentte açıklanan nedenlerle davacı vekilini
 
 ## Yargıtay 11. HD 2025/43 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116365300)
+
 Davacı vekili dava dilekçesinde; müvekkili banka ile dava dışı ... Pazarlama İnşaat Ltd. Şti. arasında imzalanan genel kredi sözleşmesine davalının müşterek borçlu müteselsil kefil sıfatıyla imza attığını, davalının kullandırılan kredinin tamamından sorumlu olduğunu, asıl borçlunun kullandığı kredi borcunu ödememesi üzerine asıl borçlu ve kefillerine gönderilen kat ihtarnamesi ile kredi sözleşmesinin kat edildiğini, yine borcun ödenmemesi üzerine giriştikleri icra takibine davalının asıl alacak ve tüm ferilerine itiraz ettiğini ileri sürerek davalının itirazın iptali ile takibin devamına ve icra inkâr tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -169,6 +185,8 @@ olduğunun bildirildiği, bilirkişi raporunun denetime elverişli ve açıklay�
 V. SONUÇ: Yukarıda açıklanan nedenlerle, davacının temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın HMK'nın 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/8289 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101199200)
 
 Davacı vekili dava dilekçesinde; müvekkilinin genel kredi sözleşmesinden kaynaklanan alacağının tahsili için başlatılan icra takibine davalıların haksız olarak itiraz ettiğini ileri sürerek davalıların icra takibine itirazının iptaline, %20 oranında icra inkar tazminatına karar verilmesini talep etmiştir.
 
@@ -187,6 +205,8 @@ rehni sözleşmesinde davalı gerçek kişilerin yer alan müteselsil kefaletler
 VI.SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz istemlerinin reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/2176 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051290900)
 
 Davacı vekili dava dilekçesinde; müvekkilinin yetkilisi olduğu AFM İnş. Tic. Ltd.
 
@@ -208,6 +228,8 @@ Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/843 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033777600)
+
 Davacı vekili; davalı ...'a imzaladığı sözleşme uyarınca kredi kullandırıldığını, diğer davalıların sözleşmeyi müşterek borçlu ve müteselsil kefil sıfatıyla imzaladıklarını, kredinin geri ödenmemesi üzerine davalı borçlulara ihtarname keşide edildiğini, borcun ödenmemesi nedeniyle, takip başlatıldığını ileri sürerek takibe vaki haksız itirazın iptali ile davalılar aleyhine icra inkar tazminatına hükmedilmesini talep etmiştir.
 
 …
@@ -228,6 +250,8 @@ Dairece verilen 31.05.2021 tarihli ve 2020/6061 E., 2021/5711 K. sayılı ilamla
 Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 428 inci maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/95 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016740700)
 
 Davacı vekili dava dilekçesinde; müvekkili ile dava dışı asıl borçlu şirket ... Mersin Petrol Gıda İnşaat Ltd. Şti. arasında ticari kredi sözleşmesinde, davalılar ... ve ...’nin müşterek borçlu müteselsil kefil olduklarını, 11.08.2004 tarihli 35.000,00 TL bedelli kredi limitinin, 05.06.2006 tarihinde 80.000,00 TL’ye, 15.04.2010 tarihinde 100.000,00 TL'ye 24.12.2010 tarihinde 150.000,00 TL'ye ve en son 28.03.2012 tarihinde 250.000,00 TL'ye çıkarıldığını, kredi sözleşmesini davalıların kefalet limitlerinin her biri için 104.000,00 TL olduğunu, sözkonusu kredi borcunun geri ödenmemesi nedeniyle takip başlatıldığını, takibin davalılar ... ... ve ...’nin yetkiye, borca, zamanaşımına itirazları ile durduğunu belirterek, davalıların itirazlarının iptaline ve icra takibinin devamına ve icra inakâr tazminatına hükmedilmesini talep etmiştir.
 

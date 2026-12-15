@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2020/314 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/572815000)
+
 Dava, dava dışı kooperatifin, eski yönetim kurulu üyeleri, kooperatife vermiş olduğu zararın tahsili ile birleşen dava ise kooperatif eski yönetim kurulu üyelerinin davalı çalışana vermiş olduğu avans nedeniyle avans bedelinin tahsili amacıyla başlatılan icra takibine karşı itirazın iptali davasıdır.
 
 …
@@ -34,6 +36,8 @@ kesinleşmediği, davacı kooperatifin henüz kesinleşmiş bir zararının sabi
 
 ## İstanbul BAM 17. HD 2020/289 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/569611600)
+
 Noterliğinin 14/12/2004 tarih ve ... nolu yevmiye numarasıyla tasdikli 06/12/2004 tarih ve 111 sayılı yönetim kurulu kararı ile muris ...'in kooperatif ortaklıktan çıkarıldığı, ihraç kararı merhum ...'e birlikte çalışan olduğunu beyan eden ... tebliğ edildiği görülmüştür. 1163 sayılı Kooperatifler Kanunun 16. maddesinde "ortaklıktan çıkarılma esasları ve itiraz", ... Kooperatifi Anasözleşmesi’nin 14. maddesinde ise “ Ortaklıktan Çıkarma “ düzenlenmiştir. Ortaklıktan çıkarma (ihraç) ortaklığı sona erdiren yasal olgulardan biridir. Ortaklar anasözleşmede açıkça gösterilmeyen nedenlerle ortaklıktan çıkarılamazlar. İhraç edilen ortağın iki seçimlik hakkı bulunmaktadır. Ortak bu ihraç kararının kendisine tebliğ tarihinden itibaren 3 ay içinde mahkemeye başvurarak, verilen ihraç kararının iptalini isteyebilir. Ortak kendisine tebliğ edilen ihraç kararına karşı mahkeme yoluna gitmek istemezse, yine genel kurul nezdinde itiraz edip, ihraç kararının genel kurulda görüşülmesini ve bir karar verilmesini isteyebilir.
 1163 sayılı K.K ‘nun 16/3. maddesinde belirtilen, üç aylık süre içinde, genel kurula veya mahkemeye başvurmak suretiyle itiraz edilmeyen çıkarılma kararının kesinleşeceğine dair düzenlemede ifade edilen 3 aylık süre hak düşürücü süredir. Mahkemece bu sürenin resen göz önüne alınması gerekir. 7201 Sayılı Tebligat Kanununun tebligat esasları başlıklı ikinci faslı ve tebligat kanununun uygulanmasına dair yönetmeliğin tebligat esasları başlıklı üçüncü bölümünde aynı konutta oturan kişilere veya hizmetçiye tebligat usulü düzenlenmiştir. 7201 Sayılı Tebligat Kanununun aynı konutta oturan kişilere veya hizmetçiye tebligat başlıklı 16.maddesinde; Kendisine tebliğ yapılacak şahıs adresinde bulunmazsa tebliğ kendisi ile aynı konutta oturan kişilere veya hizmetçilerinden birine yapılacağı, aynı kanunun yaş ve ehliyet şartı başlıklı 22. maddesinde; muhatap yerine kendisine tebliğ yapılacak kimsenin görünüşüne nazaran onsekiz yaşından aşağı olmaması ve bariz bir surette ehliyetsiz bulunmaması gerektiği belirtilmiştir. Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin, aynı konutta oturan kişilere veya hizmetçiye tebligat başlıklı 25. maddesinde;
 
@@ -42,6 +46,8 @@ Noterliğinin 14/12/2004 tarih ve ... nolu yevmiye numarasıyla tasdikli 06/12/2
 H Ü K Ü M : Gerekçesi yukarıda izah edildiği üzere;1-Davacılar vekilinin istinaf başvurusunu KABULÜ İLE, HMK' nın 353/1-b-2 maddesi uyarınca Bakırköy 6. Asliye Ticaret Mahkemesinin 2017/146 Esas, 2019/128 Karar, 07/02/2019 tarihli kararının KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE 2- Davanın KABULÜ İLE 2-a Davacıların murisi ...'in kooperatif üyeliğinden çıkarılmasına ilişkin davalı kooperatif yönetim kurulunun 06/12/2004 tarih ve 111 sayılı ihraç kararının İPTALİNE …
 
 ## İstanbul BAM 45. HD 2020/127 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/607824300)
 
 Bu nitelikteki kararların yokluğunun tespiti davası açabilmek için kararlara muhalif olmak gerekmediği gibi, açılacak dava herhangi bir süreye de tabi değildir. Somut davada ise davacının 18/11/2018 tarihli genel kurulda alınan kararların iptali için 18/12/2018 tarihinde bir aylık hak düşürücü süre içerisinde dava açtığı anlaşılmıştır.Kooperatif ana sözleşmenin 28.maddesi; "olağan ve olağanüstü toplantılara çağrı taahhütlü mektupla ayrıca gerektiğinde gazete ile gazete olmayan yerlerde mahalli örf ve adetlerle ilan yoluyla yapılır...çağrının toplantı gününden en az 30 gün önce ve en çok iki ay içinde yapılması, toplantının gün ve saati ile yerinin ve gündem maddelerinin bildirilmesi zorunludur" şeklinde olup, davalı kooperatifin 183 ortağı olduğu ve 18/11/2018 tarihli olağanüstü genel kurul toplantısının tüm ortaklara posta yolu ile tebliğ edildiği, davacının da dava dilekçesinde bildirdiği adres ile aynı olan adresine gönderilen taahhütlü mektupla toplantıya davet edildiği tespit edilmiştir.
 Davalı kooperatifin 18/11/2018 tarihli olağanüstü genel kurul toplantısında, Çevre ve Şehircilik İl Müdürlüğü temsilcileri ... ile ... gözetiminde toplantının başlatıldığı, toplam 183 ortaktan 84 ortağın asaleten, 45 ortağın vekaleten olmak üzere 129 ortağın katılımı ile toplantı için gerekli çoğunluğun sağlandığı belirtilerek, gündem maddelerinin görüşülmesine geçildiği;
@@ -53,6 +59,8 @@ belgesinin alınması, kat mülkiyeti tapusunun çıkarılması konularında ima
 Ancak yapı kooperatiflerinin genel kurul toplantılarında ortakların en az 1/4'ünün şahsen veya temsilen hazır bulunmaları şarttır." ve 51.maddesinde "Kanun veya anasözleşmede aykırı hüküm bulunmadıkça Genel Kurul kararlarında ve seçimlerde oyların yarıdan bir fazlasına itibar olunur.", kooperatif ana sözleşmesinin 33.maddesinde "genel kurulun toplanması ve gündemdeki konuların görüşülebilmesi için kooperatife kayıtlı ortakların en az 1/4'ünün şahsen veya temsilen hazır bulunmaları şarttır...genel kurulda kararlar ortakların en az 1/4'ünün hazır olması şartıyla oylama sırasındaki mevcudun yarıdan fazlasının oyu ile alınır. Ancak kooperatifin dağılması, diğer bir kooperatifle birleşmesi veya ana sözleşmede değişiklik yapılması ile ilgili kararlar ortaklar cetvelinde imzası bulunanların çoğunluğu ile karar verilir." düzenlemesi yer almaktadır.
 
 ## İstanbul BAM 45. HD 2020/96 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/605290200)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece verilen ihtiyati tedbir kararının temyiz edilmesi üzerine yargıtay bozma ilamında belirtilen gerekçe dikkate alınmak suretiyle tapu iptali ve tescili davasının ihraç kararı iptali davası ile birlikte görülemeyecek olması karşısında ihraç kararının iptali davasının, iş bu dosyadan tefrikine karar verilmiş, mahkemenin 2014/392 esasına kaydedilmiştir.
 
@@ -72,6 +80,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın isti
 
 ## İstanbul BAM 45. HD 2020/84 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/604780900)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece " '....Tüm dosya kapsamı değerlendirildiğinde her ne kadar davacı taraf davalı hakkında aidat borcu olduğu gerekçesiyle ilamsız icra takibinde bulunmuş ve kooperatifin 30.06.2007 tarihli genel kurul toplantısında üyelik aidatlarını ödeyen ,dairelerini ve tapularını alan üyelerin kooperatiften ayrılmalarını onaylayan kararın Kocaeli 1.Asliye Ticaret Mahkemesi'nin 2011/143 E 2011/315 K sayılı ilamı ile ''kooperatifte eşitlik ilkesine aykırı'' gerekçesi ile iptal edilmiş ise ,davalının 09.06.2008 tarihinden kooperatif üyeliğinden ayrıldığı, davacı kooperatifin 30.11.2008 tarihli genel kurul kararının 4.maddesinde '...
 
 …
@@ -85,10 +95,14 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; Davacının istinaf başvurusunun KA
 
 ## İstanbul BAM 17. HD 2019/1464 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/523191500)
+
 GEREĞİ DÜŞÜNÜLDÜ: İstanbul 11. Asliye Ticaret Mahkemesinin 2018/1153 Esas, 2019/317 Karar ve 18/04/2019 tarihli karara karşı davacı tasfiye memurları tarafından istinaf kanun yoluna başvurulmuş, dosya istinaf incelemesi yapılmak üzere Dairemize gönderilmiştir.Dava, şirketin feshi, feshin mümkün olmaması halinde ortaklıktan çıkartılmak istemine ilişkindir. 5235 sayılı Adli Yargı İlk Derece Mahkemeleri İle Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 7035 Sayılı Kanun ile değişik 35. maddesi uyarınca, ceza ve hukuk dairelerinin numaraları ile aralarındaki iş bölümünün belirlenmesine ilişkin Hakimler ve Savcılar Kurulu Birinci Dairesinin kararı gereğince, 6102 sayılı Türk Ticaret Kanununda yer alan şirketlerden ( anonim, limited, kollektif ve komandit) kaynaklanan davalar sonucu verilen hüküm ve kararlara yönelik istinaf kanun yolu başvurularını inceleme görevi İstanbul Bölge Adliye Mahkemesi 12, 13 ve 14. Hukuk Dairesine verilmiştir. 6102 sayılı TTK'nın ticari şirketler üst başlıklı, ticari şirketlerin türlerini belirten 124/1.
 Fıkrasında, ticari şirketler, kollektif, komandit, anonim, limited ve kooperatif şirketlerden ibarettir düzenlemesine yer verilmiştir.
 
 ## İstanbul BAM 17. HD 2019/454 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/482055500)
 
 Ortaklıktan çıkarma (ihraç) ortaklığı sona erdiren yasal olgulardan biridir. Ortaklar anasözleşmede açıkça gösterilmeyen nedenlerle ortaklıktan çıkarılamazlar. İhraç edilen ortağın iki seçimlik hakkı bulunmaktadır. Ortak bu ihraç kararının kendisine tebliğ tarihinden itibaren 3 ay içinde mahkemeye başvurarak, verilen ihraç kararının iptalini isteyebilir. Ortak kendisine tebliğ edilen ihraç kararına karşı mahkeme yoluna gitmek istemezse, yine genel kurul nezdinde itiraz edip , ihraç kararının genel kurulda görüşülmesini ve bir karar verilmesini isteyebilir. 1163 sayılı K.K ‘nun 16/3. maddesinde belirtilen, üç aylık süre içinde, genel kurula veya mahkemeye başvurmak suretiyle itiraz edilmeyen çıkarılma kararının kesinleşeceğine dair düzenlemede ifade edilen 3 aylık süre hak düşürücü süredir. Mahkemece bu sürenin resen göz önüne alınması gerekir.Somut olayda, davalı kooperatifin yönetim kurulunun ihraç karar tarihi 14.02.2013 olup usulüne uygun tebliğ edildiğine dair dosyada yeterli ve açık belgeler olmasa dahi dava karar tarihinden 3 yıl sonra açılmıştır.
 Ancak dava dilekçesinde, söz konusu işlemin yasal olarak mümkün olmayacağı iddia edilmiştir.Kooperatif organlarının, hukuki işlem yapma gücüne sahip olmalarına veya işlemle ilgili yasal faaliyetlerine karşın, hukuka aykırı işlem yapmaları da söz konusu olabilmektedir. Kooperatif işleminin hukuka aykırılığı, işlemin ana unsurlarından olabileceği gibi, ikincil unsurlarından da olabilir. Hukuka aykırılık işleme uygulanacak normun niteliğine göre de farklılık gösterebilir. Emredici normdaki aykırılık, sonuçları itibariyle, diğer aykırılıktan ağır olacaktır. Kesin hükümsüzlükte, işlemin ana unsurlarında ve emredici norma aykırılıkta mutlak butlan söz konusudur. Mutlak butlanda (kesin hükümsüzlük), işlemin, başta Kooperatif Kanunu, Ticaret Kanunu ile ilgili kanunların emredici hükümlerine aykırı olmasıdır. Bu nedenle kooperatifin işlemi, hukuki varlık kazanmamıştır. Mutlak butlanla geçersiz kooperatif işlemi hukuki sonuç doğurmayacaktır. Somut olayda, davalı kooperatifin ihraç kararı bilirkişi raporunda ifade edildiği üzere, yasa ve anasözleşmenin amir hükümlerine aykırıdır.
@@ -113,6 +127,8 @@ Davacının, kooperatifin ortağı olarak, kooperatifin en yetkili organı olan 
 
 ## İstanbul BAM 17. HD 2019/256 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/475995000)
+
 Davalı adına çıkartılan meşruhatlı davetiyeye rağmen süresinde cevap dilekçesi sunmadığı anlaşılmışıtr.
 
 …
@@ -126,6 +142,8 @@ Bursa 2. Asliye Ticaret Mahkemesinin 08/05/2017 tarih 2015/986 Esas 2017/613 Kar
 
 ## İstanbul BAM 17. HD 2018/2238 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/458367800)
+
 Dava kooperatif genel kurul kararlarının iptaline ilişkindir.
 
 Davacılar vekili, davalı kooperatifin 21/05/2017 tarihli olağan genel kurul toplantısında alınan bir kısım kararların mutlak butlanla sakat ve yoklukla malul olduğunun tespiti ile iptaline ve adı geçen genel kurulda 6, 11 ve 13 numaralı gündem maddeleri ile görüşüp karara bağlanan kararların yürütmesinin tedbiren durdurulmasına karar verilmesini talep etmiştir.
@@ -135,6 +153,8 @@ Davacılar vekili, davalı kooperatifin 21/05/2017 tarihli olağan genel kurul t
 Dosya kapsamına göre, davalı kooperatif 21/05/2017 tarihli genel kurulda alınan kararların yürütmesinin durdurulması yönünde ihtiyati tedbir kararı verilmesini istediği, 6 nolu gündem maddesinin 12 red oyuna karşılık 180 kabul oyu ile karara bağlandığı, konusunun yönetim kuruluna tahliye taahhütnamesi düzenleme ve imzalama hususu ile yeni yerler kiralaması için yetki verilmesine ait olduğu, 11 nolu gündem maddesinin ise 18 red, 180 kabul oyu ile alındığı ve arsa katılım payı ile aidat ödemeyenler hakkında ihraç sürecinin başlatılması için yönetim kuruluna yetki verilmesine ilişkin bulunduğu, bu maddedeki düzenlemenin, ana sözleşmedeki ihraç düzenlemesini ağırlaştırıcı veya tadil eder mahiyette olmadığı, düzenlenen diğer talep konusu 13 nolu gündem maddesinin ise 18 red oyuna karşılık 172 kabul oyu ile alındığı ve kooperatif aleyhine açılan kira tespit davasında artışa karar verilmesi halinde artış tutarının kooperatif üyelerine payları oranında dağıtılması hususunda yönetim kuruluna yetki verilmesine ilişkin bulunduğu, davacılardan sadece ...'ın adı geçen maddelere muhalefet şerhi koyduğu ve muhalefet şerhininde divana sunulduğu anlaşılmaktadır.
 
 ## İstanbul BAM 17. HD 2018/1852 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/453054900)
 
 Davalı vekili davaya cevap vermemiştir.
 
@@ -149,6 +169,8 @@ Dava, Kooperatif üyeliğinden kaynaklanan alacak davasıdır.
 Davacının istifasının davalı kooperatife 10.12.2012 tarihinde tebliğ edildiğine göre, istifa 2013 yılı hesap dönemi için geçerli olacaktır. 2013 yılına ilişkin genel kurul toplantısı 27/09/2014 tarihinde yapıldığına göre, alacağın istenebilir (muaccel) olduğu tarih 27/10/2014 tarihidir. Davanın 26/12/2012 tarihinde açıldığı göz önüne alındığında alacak henüz muaccel değildir. Erken açılmış dava nedeniyle davacının bu tarihte dava açmasında hukuki yararı bulunmamaktadır. Bu nedenle ilk derece mahkemesinin kararında bir isabetsizlik bulunmadığından 6100. Sayılı HMK'nun 354/1. Maddesi gereğince dosya üzerinde yapılan inceleme sonucunda, HMK'nun 353/1b.1 maddesi gereğince istinaf başvurusunun esastan reddine dair aşağıdaki karar verilmiştir, …
 
 ## İstanbul BAM 17. HD 2018/1520 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/438360800)
 
 Davacı vekili dava dilekçesinde özetle; davalı Kooperatifin Eyüp ... Noterliği'nin ... yevmiye ve 25/08/2015 tarihli ihtarnamesiyle, kooperatif yönetim kurulunun 02/07/2015 tarih ve 739 sayılı kararı gereğince kooperatife borcunun bulunduğu gerekçesiyle kooperatif ortaklığından çıkarıldığının ihtar edildiğini, kooperatifin 14/06/2015 tarihli genel kurul toplantısının toplanma ve karar nisabının gerçeği yansıtmadığını, genel kurul çağrısının usulsüz olduğunu, genel kurul toplantısının ve alınan kararların yok hükmün de olduğunu, kooperatifin çıkarma kararının usul hükümlerine aykırı olduğunu, kooperatife üye kaydının yapılmadığını, buna rağmen çıkarma kararı verildiğini, 14/06/2015 tarihli genel kurulda alınan kararların iptali için İstanbul 14.
 

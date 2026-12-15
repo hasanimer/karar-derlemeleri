@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2025/381 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136386100)
+
 Somut olayda, rehin konusu araç olup, araç rehni teslime bağlı olmadığından, trafik kaydı üzerine "rehin" kaydının işlenmesi ile tesis edilebilecektir. Dolayısıyla teslime bağlı taşınır rehni için öngörülen TBK 586/2 maddesinin olayda uygulanma imkanı bulunmadığı gibi "tahsilde tekerrür olmamak üzere" rehnin paraya çevrilmesi yoluyla takip ile birlikte müteselsil kefile karşı ilamsız takip yapılması da TBK 586. maddesine aykırılık teşkil etmez. İİK.'nın 45. maddesine göre, rehinle temin edilmiş bir alacağın borçlusu iflâsa tabi şahıslardan olsa bile alacaklı yalnız rehnin paraya çevrilmesi yolu ile takip yapabilir. Ancak rehinin tutarı borcu ödemeye yetmezse alacaklı kalan alacağını iflâs veya haciz yolu ile takip edebilir. Anılan hüküm, asıl borçlu ile ilgili olarak düzenlenmiş olup, alacağı rehinle temin edilen bir kimsenin “rehni veren” hakkında doğrudan doğruya genel haciz yolu ile takibe geçmesini önlemekte ve rehinle temin edilmiş bir alacağın borçlusu iflasa tâbi şahıslardan olsa bile, alacaklının yalnız rehnin paraya çevrilmesi yoluyla takip yapabileceğini düzenlemektedir.
 Buna göre, İİK'nun 45. maddesi asıl borçlu için getirilmiş bir kural olup, müteselsil kefiller hakkında uygulanmaz. Ancak rehin, müteselsil kefilin, kendi kefaletinin teminatı olarak verilmişse, müteselsil kefil asıl borçlu konumuna geleceğinden İİK. 45. maddesi artık müteselsil kefil hakkında da uygulama alanı bulacaktır.Somut olayda; asıl borçlu tarafından alacaklı lehine sözleşme ile kurulan rehnin kefilin kefaletini kapsadığına dair bir düzenleme bulunmamaktadır. Bu durumda davalının mükerrer takip bulunduğuna, rehin paraya çevrilmeden kefil hakkında takip yapılamayacağına ilişkin istinaf sebepleri yerinde görülmemiştir. Davalı şirket Tüzel kişiliğe sahip tacir sıfatına haiz ticaret şirketi olup 6102 Sayılı Türk Ticaret Kanunu (TTK)'nun 18. maddesinin 2. fıkrası gereğince ticaretine ait bütün faaliyetlerinde basiretli iş adamı gibi hareket etmesi lazımdır. TTK 8. Maddesi gereği Ticari işlerde faiz oranı serbestçe belirlenir.
 
@@ -33,6 +35,8 @@ Buna göre, likit bir alacaktan söz edilebilmesi için ya alacağın gerçek mi
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalılar vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2025/323 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118689500)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sırasında, ihtiyati haciz talebinin değerlendirildiği 26.11.2024 tarihli ara kararla; "...Mevcut dosya delil durumu dikkate alındığında; ihtiyati hacze konu alacağın itiraza uğradığı, itirazın iptali için işbu davanın açıldığı, davada henüz tahkikata geçilip bilirkişi raporu alınmadığı, davacı tarafça ileri sürülen hususların yargılamaya muhtaç olduğu, toplanacak delillere göre yapılacak yargılama sonucunda değerlendirilebilecek olduğu, bu aşamada ihtiyati haciz talebi yönünden yaklaşık ispat koşullarının oluşmadığı..." gerekçesiyle ihtiyati haciz talebinin reddine, karar verilmiştir.
 
@@ -51,6 +55,8 @@ KARAR: Yukarıda açıklanan gerekçelerle; HMK'nın 353/1.b.2 ve İİK'nın 258
 
 ## İstanbul BAM 43. HD 2025/257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132053100)
+
 Ancak bu ek süre, Türk Borçlar Kanununda öngörülen süreden daha uzun olamaz.'' 6. maddesinde ise ''Bu kanunun 5. maddesi uygun düştüğü ölçüde Türk Borçlar Kanununda öngörülen diğer süreler hakkında da uygulanır.'' şeklinde düzenleme yapılmıştır.TBK’nun 598/3. maddesi, ''Bir gerçek kişi tarafından verilmiş olan her türlü kefalet, buna ilişkin sözleşmenin kurulmasından başlayarak 10 yılın geçmesiyle kendiliğinden ortadan kalkar.'',598/4. maddesi, ''Kefalet 10 yıldan fazla bir süre için verilmiş olsa bile uzatılmış veya yeni bir kefalet verilmiş olmadıkça kefil, ancak 10 yıllık süre doluncaya kadar takip edilebilir.'' hükmünü içermektedir. 818 sayılı BK.'nun yürürlükte olduğu dönemde akdedildiği anlaşılan genel kredi sözleşmesi, 6101 sayılı 6098 sayılı kanunun yürürlüğü ve Uygulama Şekli Hakkında kanunun 1.maddenin 2.cümlesi uyarınca, TBK.'nun yürürlüğe girmesinden sonraki sona erme, tasfiye ve temerrüd 6098 sayılı TBK hükümlerine tabi olup, buna göre kefaletin 10 yıl için verildiğinin kabulü gerekmektedir.
 6098 sayılı kanunun 598. maddesinde kefalet için öngörülen 10 yıllık sürenin kendiliğinden sona ereceği düzenlenmesi karşısında; sürenin kamu düzenine ilişkin resen nazara alınması gerekli hak düşürücü süredir. Türk Borçlar Kanunu ile 10 yıllık hak düşürücü süre ilk defa öngörülmüş olup, başlangıç tarihi itibarıyla bu süre dolduğundan, hak sahipleri 6101 Sayılı 5.
 
@@ -63,6 +69,8 @@ Bu durumda ilk derece mahkemesince açıklamalara uygun olarak düzenlenmiş bil
 HÜKÜM:Yukarıda açıklanan nedenlerle:1-Davacı ve davalılar vekilinin istinaf başvurularının HMK'nın 353(1)b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/228 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131202400)
 
 Davalılar vekili cevap dilekçesinde özetle; takibe konu alacağın rehinle temin edildiğini, alacaklı tarafından ipoteğin paraya çevrilmesi yoluyla takip yapıldığını, davaya konu borcun mevcut olmadığını, takipten önce yapılan ödemenin takip talebini yansıtılmadığını bildirerek davanın reddini istemiştir.
 
@@ -88,6 +96,8 @@ Davacı vekilinin ve davalı ... vekilinin istinaf başvurusunun HMK'nın 353/(1
 
 ## Ankara BAM 21. HD 2025/204 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128599000)
+
 Davalı; usulüne uygun tebligata rağmen davalı taraf cevap dilekçesi sunmamıştır.
 
 …
@@ -108,6 +118,8 @@ Ankara 6. Asliye Ticaret Mahkemesi'nin 21/06/2022 tarih ve 2020/131 Esas 2022/49
 
 ## İstanbul BAM 13. HD 2025/34 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115404700)
+
 "....Delillerin değerlendirilmesi ve sonuç: Sonuç olarak davacı ... Bankası A.Ş. ile dava dışı ... San. Ve Tic. A.Ş. arasında 17.06.2016 tarihinde 5.000.000 ABD Doları limitli Genel Kredi Sözleşmesi ve İhracata Yönelik İşletme Sermayesi Kredisi Firma Taahhütnamesinin akdedildiği, bu sözleşmede davalı ...’ın müteselsil kefil sıfatıyla imzasının bulunmadığı, davacı ... Bankası A.Ş. ile dava dışı ... San. Ve Tic.
 A.Ş. arasında, davalı ...’ın müteselsil kefaleti ile, 08.11.2018 tarihinde, 2.000.000 USD limitli Genel Kredi Sözleşmesi ve Taahhütnamenin akdedilerek, bu sözleşmenin imza tarihinden önce, davacı banka ile dava dışı şirket arasında imzalanan bütün Genel Kredi Sözleşmelerinin 08.11.2018 tarihli yeni Genel Kredi Sözleşmesi ile revize edildiği, 08.11.2018 tarihli Genel Kredi Sözleşmesi’nin 6098 sayılı Türk Borçlar Kanunun kefalete ilişkin 583. maddesinde belirtilen hususları içerdiği ve kefaletin geçerli olduğu, 08.11.2018 tarihli tarihli Genel Kredi Sözleşmesi ve Taahhütnamesi ile “müteselsil kefaletin sözleşme nedeniyle doğmuş önceki borçları da kapsayacağı” hususunun hüküm altına alındığı, davalının da bunu kabul ederek ve kendi el yazısı ile Taahhütnamenin altına bu hususu derç etmek suretiyle imzaladığı, bu sebeple de sözleşmeye göre, davacı alacaklı ... Bankası A.Ş.‘nin, davalı müteselsil kefil ...'dan İstanbul Anadolu ... İcra Müdürlüğünün ... E. sayılı 16.06.2020 takip tarihi itibariyle, dava dışı ... San. ve Tic.
 
@@ -123,6 +135,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurusunun 6
 
 ## İstanbul BAM 13. HD 2024/2053 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105309900)
+
 Özelikle gerek ikinci bilirkişi raporu gerekse bu rapor ile uyumlu bilirkişi ek raporunda davacı nakdi alacaklarının Yargıtay HGK'nin benimsemiş olduğu yönteme uygun olarak davacının alacağının kat tarihi itibariyle kayıtlardan tespit edilmesi, kat tarihinde bulunan alacağa temerrüt tarihine (kat ihtarının kefile tebliği ile verilen sürenin sonu) kadar akdi faiz ve ferilerinin uygulanması, temerrüt tarihi itibariyle bulunan akdi faiz ve ferileri kapitalize edilerek temerrüt tarihinde borçlunun sorumlu olacağı asıl alacağın tespit edilmesi, bu safhadan sonra temerrüt tarihinden icra takip tarihine kadar, daha önce belirlenen asıl alacağa temerrüt faizi ve ferilerinin uygulanması ve takip tarihinde talep edilebilecek asıl alacak ile birlikte temerrüt faizi miktarı ve ferilerinin ayrı ayrı tespit olunması, alacaklı bankanın borçludan takip tarihi itibariyle talep edebileceği alacak miktarının tespit olunması gerçekleştirilmiş, buna göre davacı bankanın davalı kefiller aleyhine başlatmış olduğu davada her bir kefil yönünden takip tarihi itibariyle sorumluluk miktarı hesaplanmıştır.
 Öte yandan taraflar arasındaki sözleşme hükümleri taraflar açısından bağlayıcı olup öncelikle bu hükümlerin uygulanması gerekmektedir. Ne var ki itibar edilen ikinci bilirkişinin kök raporunda da belirtilmiş olduğu üzere Yargıtay HGK uygulaması gereği bankaların Merkez Bankasına bildirdikleri ancak müşterilere uygulamadıkları akdi faizlerin temerrüt faizlerinin tespitinde esas alınmayacağı, sözleşmede ayrıca bir temerrüt faiz oranı belirlenmemiş ise hesabın kapatıldığı tarih itibariyle kullanılan ticari krediye uygulanan akdi faiz belirlendikten sonra temerrüt tarihine kadar alacağa akdi faiz işletilmesi, temerrüt tarihinden icra takip tarihine kadar ise akdi faizin sözleşmede belirtilen oransal fazlasının temerrüt faizi olarak uygulanarak takip tarihi itibariyle alacağın tespit olunması ve yine takipten sonra ise temerrüt faizinin ise asıl alacağa uygulanmasını sağlayacak şekilde gerekli hesabın yapılması gerekmektedir. (Yargıtay HGK 2017/19-1650E.
 
@@ -133,6 +147,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; Davacının istinaf başvurusunun KIS
 …
 
 ## İstanbul BAM 13. HD 2024/1772 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084628400)
 
 Bu nedenle davacı bankanın takip talebinde her bir kredi kalemi yönünden hangi oranda temerrüt faizi talep edebileceği, yukarıda belirtilen esaslara göre tespit edilmek durumundadır. Bankaca dava dışı kredi lehdarına üç ayrı taksitli ticari kredi için yıllık %27 akdi faiz uygulanmıştır. Buna göre davacı banka, sözleşmenin 11/b maddesi uyarınca bu akdi faiz oranına %30 ilave ile bulunan temerrüt faiz oranını talep edebilecektir. Yapılan hesaplama ile yıllık temerrüt faiz oranının taksitli ticari krediler için %35,10 olduğu tespit mahkemeizce kabul edilmiştir. Davacı banka takip talebinde taksitli ticari krediler için yıllık %48,60 n %46,80 oranında temerrüt faizi talep etmiştir. Bu oran yukarıda yapılan açıklamalar çerçevesinde sözleşmeye uygun olmayıp bankaca talep edilebilecek temerrüt faiz oranı yıllık %35,10'dur Bilirkişi tarafından bu orana göre de ihtimalli hesaplama yapıldığı tespit edilmiştir. Davacı banka tarafından kredi kartı ve kredili mevcuat hesabı alacağı için yıllık %24 oranında temerrüt faizi talep edilmiştir.
 5464 Sayılı Kanunun kredi kartlarında faiz hesaplanmasına ilişkin 26/4 maddesi uyarınca;Türkiye Cumhuriyet Merkez Bankası, azami akdi ve gecikme faiz oranlarını tespit ve ilan etmeye yetkilidir. Mevduat ve Kredi Faiz Oranları ve Katılma Hesapları Kar ve Zarara Katılma Oranları ile Kredi İşlemlerinde Faiz Dışında Sağlanacak Diğer Menfaatler Hakkında Tebliğ (Sayı: 2006/1)' de Değişiklik Yapılmasına Dair Tebliğ (Sayı: 2014/6) gereğince; "kredili mevduat hesaplarında uygulanacak azami akdi ve gecikme faiz oranları 5464 sayılı Banka Kartları ve Kredi Kartları Kanununun 26 ncı maddesi uyarınca TCMB tarafından belirlenen azami oranları geçemez" hükmü gereği kredili mevduat hesabı borçlarına TCMB tarafından belirlenen kredi kartlarına uygulanan faiz oranlarının uygulanması gerekmektedir. Hesabın kat tarihi itibariyle yürürlükte bulunan TCMB'nin 2019/51 sayılı tebliğine göre kredi kartlarına uygulanacak azami akdi faiz oranı yıllık %16,80, azami temerrüt faizi oranı yıllık 20,40'dır. Bilirkişi tarafından bu oranlar esas alınarak hesaplama yapılmıştır.
@@ -145,6 +161,8 @@ Yine davacı banka tarafından ihtarname makbuzu dosyaya sunulmamış olduğunda
 İSTİNAF SEBEPLERİNİN DEĞERLENDİRİLMESİ: HMK'nın 355. maddesine göre istinaf incelemesi; istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırılık görüldüğü takdirde ise resen gözetilmek suretiyle yapılmıştır. Dava, genel kredi sözleşmesinden kaynaklı alacağın tahsili talebiyle başlatılan icra takibine itiraz üzerine açılan itirazın iptaline ilişkindir. Mahkemece …
 
 ## İstanbul BAM 13. HD 2024/1750 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088365700)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 09/02/2022 tarih ve 2020/438 Esas - 2022/60 Karar sayılı kararında;
 "Mahkememizce tüm deliller toplanmış, gerekli inceleme ve araştırmalar yapılmış, 21/04/2021 tarihli ara karar ile iddia ve savunma hudutları doğrultusunda dosya içeriği delil ve belgeler üzerinde davacının alacağının varlığının ve miktarının tespiti amacıyla bilirkişi incelemesi yapılmasına karar verilmiştir.08/08/2021 tarihli raporunda bilirkişi; davacı banka ile davalı asıl borçlu ....Şti. arasında, 18.04.2017 tarihinde 500.000.00 TL limitli, Genel Kredi Sözleşmesi imzalandığı, davalı kefil söz konusu sözleşmeyi müşterek borçlu ve müteselsil kefil olarak imzaladığından doğan tüm borçlardan 500.000.00 TL kefalet limiti kapsamında sorumlu olduğu, davacı banka Taksitli (Ticari alacağına ilişkin, davalıların .... sayılı takip dosyasına yapımış oldukları İtiraz nedeniyle yapılan hesaplamalar neticesinde davacı bankanın davalılardan mahkememizce kabul edilmesi halinde 12.03.2020 takip tarihi itibarı ile tahsilde tekerrür olmamak kaydı ile 138.426.95 TL asıl alacak 497.15TL işlemiş faiz 21.437.47TL takip öncesi işlemiş akdi faiz 276.91 TL masraf olmak üzere toplam 161.710.36 TL alacaklı olduğu, 138.426.095 TL asıl alacağa takip tarihinden itibaren yıllık %36.94 - temerrüt faizi ve bu

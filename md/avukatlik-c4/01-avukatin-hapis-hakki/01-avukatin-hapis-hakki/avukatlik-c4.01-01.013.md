@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2024/1784 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092997800)
+
 Dava, davalı taşıyıcı tarafından davacı gönderen adına düzenlenen bekleme ücreti faturası nedeniyle ödediği bedelin istirdadı için başlatılan takibe yönelik itirazın iptali istemine ilişkindir.
 
 …
@@ -35,6 +37,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 13. HD 2024/1689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087995000)
+
 Davacının davalı aleyhine 17.10.2019 tarihinde 18.617,34 TL.- asıl alacak, 487,37 TL.- işlemiş faizle toplam 19.104,71 TL.- alacak üzerinden ilamsız icra takibi başlattığı, davada, davacının düzenlediği faturaların, davalı adına düzenlenip düzenlenmemesi yönünden uyuşmazlık olduğundan, esas dosyada yapılan teknik bilirkişi incelemesinde, "davacının navlunu öncelikle alıcısından tahsil etmesi gerektiği, hapis hakkı kullanılmadan ve gönderen davalıdan talimat alınmadan malın teslim edilmesi, taşıma sözleşmesine uymamak olup, alıcıdan navlun tahsil etme çabası gösterilmeksizin doğrudan davalı gönderenden navlun talebinin somut olaya uymadığı, şeklinde kanaat ve sonuca varıldığı", yönünde raporun görüldüğü, davacının, incelenen yasal defterlerinde davalıdan kalan alacağın davalı adına düzenlendiği... nolu 29.08.2019 tarihli 15.812,24 TL.- lik fatura ile ... nolu 22.08.2019 tarihli 2.805,10 TL.- fatura toplamı 18.617,34 TL.- kadar alacaklı olduğunun tespit edildiği, davalının, incelenen yasal defterlerine göre davacıdan 2 adet fatura toplamı 53,28 TL.- lik hizmet aldığı, bedelinin ödendiği, davaya ve icraya konu edilen 2 adet faturanın yasal defterlerinde kayıtlı olmadığından 18.617,34
 TL.- borç/alacak tutarı yönünden tarafların yasal defterlerinin birbirini teyit etmediğine dair kanaat ve sonucuna ulaşıldığı bildirilmiştir.İncelenen tüm dosya kapsamı, tarafların iddia ve savunmaları, hükme esas alınan bilirkişi raporu ve talimat bilirkişi raporu içeriğine göre; davacı ile davalı arasında taşıma sözleşmesi bulunduğu, söz konusu sözleşme kapsamında, davacının yapacağı taşımada navlunun alıcı tarafından karşılanacağı kararlaştırılmış olup, davacının iş bu taşımaya istinaden düzenlediği faturaların, davalı adına düzenlenip düzenlenmemesi yönünden uyuşmazlık olduğundan, öncelikle sözleşme hükümleri dikkate alınarak davacının navlunu alıcısından tahsil etmesi gerektiği sabit görülerek hapis hakkı kullanılmadan ve gönderen davalıdan talimat alınmadan malın teslim edilmesi, taşıma sözleşmesine uymamak olup, alıcıdan navlun tahsil etme çabası gösterilmeksizin doğrudan davalı gönderenden navlun talebinin somut olaya uymadığı anlaşılmakla ve yine tarafların incelenen yasal defterleri ile alacak-borç tutarı yönünden birbirini teyit etmediği de tespit edildiğinden, davanın reddine karar vermek gerekmiş olup, aşağıdaki şekilde hüküm tesis edilmiştir."gerekçesi ile, ''Davanın
 REDDİNE,Davalının kötü niyet tazminatı talebinin reddine, '' karar verilmiş ve karara karşı davacı vekili tarafından istinaf başvurusunda bulunulmuştur.
@@ -44,6 +48,8 @@ REDDİNE,Davalının kötü niyet tazminatı talebinin reddine, '' karar verilmi
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KABULÜ ile; Bakırköy 7. Asliye Ticaret Mahkemesi'nin 28/01/2022 tarih ve 2020/80 Esas - 2022/83 Karar sayılı kararının HMK'nın 297, 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2024/1529 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074879200)
 
 Bunun tespiti için bilirkişi incelemesi yapılmasına karar verilmiş, SPK uzmanı bilirkişi raporunda davacı-karşı davalı talebi gibi gerçekleştirilen kaldıraçlı işlemler sonucu elde edilen kazancın davacıya ödenmediği, davacı/karşı davalının talebinin yerinde olduğu raporlanmıştır. Davalı/karşı davacı her ne kadar davacı/karşı davalının bir grup ile birlikte hareket ederek aynı anda işlem yaptığı, paraları aynı anda çektikleri ve avukatlarının aynı olduğundan bahisle hileli işlemler yapıldığı ve bilerek müvekkilinin zararına hareket edildiği iddiasında bulunmuş ise de bilirkişi tarafından aynı anda yapılan işlemlerin robot yazılımlar ile gerçekleştirildiği, bunun SPK mevzuatı açısından yasal olduğu, bu robot yazılımların brokerler tarafından da kullanıldığı, böylece aynı IP adresi üzerinden birden fazla hesaba aynı anda birden fazla emir verilmek sureti ile işlemler gerçekleştirilebildiği, bu nedenle davalı/karşı davacının belirtmiş olduğu durumun müşterilerin aynı uzman robotu kullandıklarını gösterdiğini tafsilatı ile açıklamıştır. Ayrıca davalı/karşı davacı yanca iddiasının ve bilirkişi raporunun aksi ispat edilememiştir.
 Davalı/karşı davacının, farklı dosyalarda birden fazla kişinin avukatının aynı olduğu iddiası ise dosyanın sübutu açısından esasa etkili görülmemiştir. Bilirkişi raporunda yer verildiği gibi Sermaye Piyasası Kurulu' nun 01.02.2018 tarih ... Nolu kararının 2. Maddesine göre davalı/karşı davacı ... A.Ş. Bilgi işlem alt yapısı ve risk yönetim sisteminin kurulması ve sağlıklı şekilde yürütülmesinden kendisi sorumlu olup sözleşme maddesini dayanak göstererek kazançlara bloke koyamaz. Buna göre davalı/karşı davacının, davacı/karşı davalının icra takibinde talep edilen asıl alacak tutarı olan 43.021,62 USD kadar kazancına haksız şekilde bloke koyduğu sabittir. Davalı/karşı davacının ise davacı/karşı davalının sebep olduğu ve ispatlanmış bir zararı bulunmamaktadır. Tezgahüztü türev araç işlemleri ile ilgili olarak müşterilerin kesinleşmiş nakit alacaklarının müşteri talebi üzerine en geç 3 iş günü içinde tam ve nakden ödenmesi gerekir.
@@ -58,6 +64,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun �
 
 ## İstanbul BAM 14. HD 2024/1473 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1081336000)
+
 Şti arasında imzalanan 18.10.2016 tarihli tedarikçi taşıma sözleşmeleri ile 11 adet tırın şoförleri ile birlikte taşıma hizmeti için anlaşıldığı, yine davacının davalı ile akdedilen 19.10.2016 tarihli tedarikçi taşıma sözleşmeleri ile davalının mallarının Polanya' dan Türkmenistan' a taşınması için anlaşıldığı ihtilafsızdır. Yine davacının dava dışı ( sonradan ihbar olunan) ... Ltd. Şti ile akdettiği taşıma sözleşmesinde ödeme şeklinin %80 avans kalan % 20 nin boşaltmaya müteakip ödeneceği kararlaştırıldığı anlaşılmaktadır. Buna göre davalı gönderen( taşıtan) davacı akdi taşıyan ve dava dışı ( sonradan ihbar olunan) ... Ltd. Şti fiili taşıyan olup, taşıma ilişkisi CMR hükümlerine tabi bir taşımadır.
 Davalı fiili taşıyanın hapis hakkı kapsamında akdi taşıyandan alacağı nedeniyle hapis hakkını kullandığını ileri sürerek fiili taşıyıcının akdi taşıyıcı davacıdan olan alacağını ödemek zorunda kaldığını, bu surette davacıya olan borcunun bu ödemeyle sona erdiğini ileri sürmüş, mahkemece de alının bilirkişi raporlarında işaret edilen TTK'nın 870, 871 ve 891 maddeleri kapsamında taşıyanın hapis hakkı hükümleri ile ihbar olunan beyanları ışığında davanını reddine karar verildiği anlaşılmıştır. Oysa yukarıda açıklandığı üzere, davacı akdî taşıyan, davalı gönderen (taşıtan) ihbar olunan ise fiiili taşıyıcı konumunda olup, taşıma CMR hükümlerine tabi bir taşımadır.
 Oysa taşımanın niteliği ile taraflarının taşımadaki sıfatları değerlendirilmediği gibi, davacı ile dava ihbar olunan fiili taşıyıcı arasındaki taşıma sözleşmelerinde navlunun ödeme şekli hiç değerlendirilmeden ve bu surette dava ihbar olunan fiili taşıyanın sözleşme hükümleri kapsamında hapis hakkı kullanmasınını mümkün olup olmadığı, bu surette eldeki davada taşıtan (gönderen) konumunda olan davalının fiili taşıyanın hapis hakkı kapsamında davacı navlun borcunu (fiili taşıyana) ödemesinin kendisini davacıya karşı borçtan kurtarıp kurtarmayacağı değerlendirilmemiştir.Yukarıdaki açıklamalar ışığında, ilk derece mahkemesince davacı vekilinin alınan 2.
@@ -67,6 +75,8 @@ Oysa taşımanın niteliği ile taraflarının taşımadaki sıfatları değerle
 KARAR:Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.a.6 maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 13. HD 2024/1439 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073808700)
 
 A.Ş. ile dava dışı aracı ....Şti (bundan sonra Hizmet Veren aracı şirket olarak bahsedilecektir) arasında hizmet veren aracı ...Şirketinin, davacının yaptığı işin asli unsuru olan akaryakıt satış faaliyetlerinde müşteri temini ve müşteri portföyü oluşturmasında aracılık hizmeti verilmesine, davacının ÖTV'siz akaryakıt satış yapabileceği müşteri grubunu tayin ve tespit ederek tüm mali ödeme sorumluluğunu uhdesinde kalmak üzere ürün alım-satımınıa dair ticari ilişkileri aracı olarak tesis etmesine, davacı nezdinde doğabilecek her türlü borçları 6098 sayılı kanunun "Üçüncü kişinin fiilini taahhüt" hükümleri çerçevesinde garantör sıfatıyla ifa etmesine, müşterilerin madeni yağ ihtiyaçlarının karşılanması için aracı şirkete, ....Şti'den madeni yağ satın alma yetkisi verilmesine, Hizmet Veren aracı şirketin bu aracılık hizmetleri ile garantörlüğü karşılığında aracılık-tellaliye ve sözleşmede belirtilen bedelleri ödemesine ilişkin karşılıkla hak ve yükümlülükleri düzenlemek amacıyla Çerçeve Sözleşmesi yapıldığını; taraflar arasında yapılan bu sözleşmenin 6102 sayılı Türk Ticaret Kanunu uyarınca acentelik sözleşmesi olduğunu; her ne kadar taraflar, sözleşmede bu durumu tellaliye yani
 simsarlık olarak nitelemiş olsa da TBK'nın simsarlıkla ilgili 520 ve devamı maddelerine bakıldığında simsarlık sözleşmesinin geçici nitelikte olduğunu, 6098 sayılı Kanun'un 520/1.maddesi uyarınca simsarlık sözleşmesinin, simsarın taraflar arasında bir sözleşme kurulması imkânının hazırlanmasını veya kurulmasına aracılık etmeyi üstlendiği ve bu sözleşmenin kurulması hâlinde ücrete hak kazandığı sözleşme olduğunu, kural olarak simsarın, belli bir sözleşmenin yapılması için görevlendirildiğini ve bu sözleşmenin yapılmasıyla da simsarın tacirle arasındaki ilişkinin son bulacağını; oysa davacı ile dava dışı hizmet veren aracı şirket arasındaki ilişkinin geçici nitelikte olmadığını, sürekli olduğunu; bu süreklilik unsurunun, aracının tek bir veya önceden saptanmış belirli sayıda sözleşmenin kurulmasına aracılık edilmesi için görevlendirilemeyeceğini göstereceğini;
@@ -85,6 +95,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun KA
 
 ## İstanbul BAM 13. HD 2024/1022 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048820100)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 18/01/2023 tarih 2021/531 Esas - 2023/56 Karar sayılı kararında;"Dava, davalı şirketin 23/02/2021 tarihinde yapılan olağanüstü genel kurul toplantısında alınan kararların iptali istemine ilişkindir. Mahkememizce bilirkişi heyetinden rapor alınmasına karar verilmiş ve bilirkişi heyetinin 06/04/2022 tarihinde kök ve 25/10/2022 taarihli ek rapor dosyaya sunmuştur.
 
 …
@@ -99,6 +111,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6
 
 ## İstanbul BAM 43. HD 2024/617 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019619100)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Tedbir talep edilen uyuşmazlık kapsamında ardiye ve depolama ücretinin ödenip ödenmediği hususunda ihtilaf bulunduğu, taraflar arasındaki ticari ilişki kapsamında alacak/borç durumunun yargılamayı gerektiği, depoda bulunan malların ne olduğunun belirtilmediği ya da yakın zamanda bozulma ihtimali bulunan olup olmadığı ve dolasıyla tedbir verilmemesi halinde telafisi imkansız zararın da oluşacağı anlaşılamamakla ihtiyati tedbir şartları oluşmayan tedbir talebinin reddine" karar verilmiştir.
 
 …
@@ -111,6 +125,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle:1-İhtiyati tedbir talep eden davacı v
 
 ## İstanbul BAM 9. HD 2023/2302 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984160700)
+
 Bankası A.Ş.’nin Balıkesir şubesi nezdinde bulunan sigortalının rehine konu kredi hesabına yapıldığını, davacı davaya konu kredi alacağının tahsil edemediğini beyan etse de davalıca ödenen hasar tazminatı üzerinde 4721 sayılı MK 950 ve devamı maddelerine göre rehin alacaklısı olarak hapis hakkı bulunduğunu, banka kayıtları incelenerek davacı şirketin ödenen tazminata ilişkin hapis hakkı uygulayıp uygulamadığı, söz konusu borcun sigortalı tarafından ödenip ödenmediğinin sorulması gerektiğini, davacının talep ettiği icra inkar tazminatı talebinin de haksız olup reddini talep ettiklerini belirterek davanın reddini talep etmiştir.Mahkemece yapılan yargılama sonucunda, "Davanın kısmen kabul kısmen reddi ile; davalının İstanbul ...İcra Müdürlüğünün ... Esas sayılı icra takibine yaptığı itirazın 20.000,00 TL asıl alacak, 4.019,18 TL işlemiş faiz olmak üzere toplam 24.019,18 TL yönünden iptaline, takibin bu miktar üzerinden devamına, asıl alacağa takip tarihinden itibaren avans faizi uygulanmasına, fazlaya ilişkin talebin reddine, icra inkar tazminatı talebinin reddine" karar verilmiştir. Bu karara karşı davacı vekili ile davalı ... Sigorta A.Ş. vekili istinaf başvurusunda bulunmuştur.
 Davacı vekili istinaf başvuru dilekçesinde özetle; müvekkili şirketin dain-i mürtehin sıfatı ile sigortalı aracın 06/07/2008 tarihinde maddi hasarlı trafik kazası nedeni ile fiilen perte ayrıldığını, aracın davalı sigorta şirketine sigortalı olduğunu, davalı sigorta şirketinin müvekkili bankanın dain-i mürtehin alacaklısı olmasına rağmen müvekkili bankayı devre dışı bırakarak sigortalıya direkt ödeme yaptığını, davalı sigorta şirketi kötü niyetli olarak hasara uğrayan araca ait hasar dosyasını, hasara ait fotografları mahkemeye ibraz etmediğini, dava konusu olayda ısrarla davalı şirketin hasar dosyasını ibrazdan kaçındığını, dosyada mübrez ...
 
@@ -121,6 +137,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davacı vekili ile daval�
 …
 
 ## İstanbul BAM 13. HD 2023/1866 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973287800)
 
 AHL Gümrük Müdürlüğü, Adnan Menderes Gümrük Müdürlüğü ve ...
 Bölge Gümrük Müdürlüğü tarafından çıkış kontrol fişi düzenlenmesi ile birlikte artık davalı şirketin ayrıca bir belge talep etme yetkisi/görevi ve sorumluluğu yokken davacı şirketten haksız şekilde ordino-yük teslim formu talep edilerek malın teslim edilmediğini, kanun dışı taleplerin gümrüğe bildirildiği ama netice gelmemesi sebebi ile davacının haksız hapis hakkı baskısı altında malların daha fazla geçici depolarda tutularak zararının artmaması adına malını geçici gümrük deposundan alabilmek için davalı şirketin ödeme isteğini ihtirazi kayıtlı olarak yerine getirdiğini, ihtirazi kaydın ödeme dekontunda belirtildiği, depo işletmesinin davacıya ait malları haksız şekilde teslim etmediğini gibi bir de davacı şirketten mallarını haksız şekilde tuttuğu süre için fazladan depo ve ardiye masrafı talep ettiğini, davacının bu süre zarfında malın tesliminde gecikilen her gün için gümrüklenmiş değeri üzerinden finans maliyeti, gecikilen her gün için gümrüklenmiş değeri üzerinden finans maliyeti, gecikilen her gün için doğmuş ve doğacak olan kâr kaybı, nakliyeci iptal masrafları, hukuk danışmanlık ve avukatlık masrafları ve 3. kişilere verilmiş olan taahhütlerin yerine getirilememesinden
@@ -135,6 +153,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun K
 
 ## İstanbul BAM 14. HD 2023/1833 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044999500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "... her ne kadar dosyada alınan muhasip bilirkişi raporundaki hesaplamalara göre davalının 2.035,00 USD demuraj alacağı bulunduğundan bahsedilmişse da dava dışı fiili taşıyan ... şirketinden celp edilen belgelere göre davalının demuraj alacağının ancak fiili taşıyana ödediği 480,00 USD ile sınırlı olduğu mahkemece kabul edilmiştir.
 
 …
@@ -144,6 +164,8 @@ Davalı tarafça her ne kadar konşimento sözleşmesi kapsamında rehin hakkı 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Ankara BAM 21. HD 2023/1291 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947498900)
 
 Davalı vekili cevap dilekçesinde özetle; eldeki davada mahkemenin görevli olmadığını, davacı tarafından dava dilekçesinde her ne kadar Ticaret Kanununun 3. ve 4. maddelerine dayanmak suretiyle, dava konusunun her iki tarafında ticari işletmesinden kaynaklanan ticari dava niteliğinde olduğu iddia edilmiş ise de dava konusu işlemlerin tamamen icra dosyasına bağlı işlemler olduğunu, ayrıca esasa yönelik olarak dava konusu olay ile ilgili olarak müvekkili tarafından gerçekleştirilen işlemin Ankara 22.
 

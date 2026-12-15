@@ -25,6 +25,8 @@ Yargılama sırasında davacılar vekilinin 1991 yılındaki paranın alım güc
 
 ## Yargıtay 23. HD 2015/1180 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202071300)
+
 Davacılar vekili, davalılar arasında imzalanan arsa payı karşılığı inşaat sözleşmesinin 24.02.2004 tarihli ek sözleşme ile 3. ve 4. maddelerinin değiştirildiğini, davacıların murisi ... ile arsa sahibi davalı ... arasında yapılan 08.10.2004 tarihli taşınmaz satış sözleşmesine konu taşınmazın fiilen 2005 Mayıs tarihinde teslim edildiğini ve halen kullanımlarında olduğunu ileri sürerek, davalı kooperatif tarafından yapılarak arsa sahibi ...'a verilen 3 nolu bağımsız bölümdeki dairenin mimari projesine göre olması gereken arsa payı miktarının tapu kaydının iptali ile müvekkilleri adına tesciline, söz konusu dairenin müvekkillerine ait olduğunun tespitine, davacıların davalı kooperatife borçlu olmadıklarının tespitine, davalı kooperatifin müdahalesinin önlenmesine, davalı kooperatife yapılan ödemelerin istirdadına dair talep ve haklarının saklı tutulmasına, tapu iptali ve tescili talepleri kabul görmediği taktirde dava konusu dairenin bedelinin işleyecek faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı ... vekili, şekil kurallarına uymayan dava konusu sözleşmenin geçersiz olduğunu, davacının bütün taleplerinin zamanaşımına uğradığını, yüklenici kooperatif ile yapılan arsa payı karşılığı inşaat sözleşmesinden sonra ek sözleşme ile müvekkiline düşecek dairelerden üç tanesinin kooperatife verildiğini, sonra da müvekkilinin kooperatife terk etmeyi kabul ettiği dairelerden birini davacılar murisi kooperatif üyesine sattıklarını, ancak resmi işlemler için imza atması istendiğinden önceden hazırlanmış belgenin müvekkiline imzalatıldığını, müvekkiline davacı murisi tarafından para ödenmediğini, dava konusu sözleşmeyi imzaladığı sırada 65 yaşın üstünde olan ve saf bir kişiliğe sahip müvekkilinin kandırıldığını savunarak, davanın reddini istemiştir.
@@ -39,6 +41,8 @@ Bu durumda, mahkemece, birden fazla borçlunun bir borçtan müteselsilen soruml
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı ... vekili ile davacılar vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, davacılar vekilinin; (3-a) numaralı bentte açıklanan nedenlerle davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün, adı geçen taraflar yararına ayrı ayrı BOZULMASINA …
 
 ## Yargıtay 3. HD 2013/322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/240067000)
 
 Davalı vekili; davacının, satış tarihinde........'ın da üye olduğunu bilerek taşınmazı satın aldığını bu nedenle iyi niyetli olmadığını, ancak dava kabul edilecek olursa davacının ancak yatırdığı bedelleri geri isteyebileceğini fakat davacının kooperatif hesabına ödediği bir bedel bulunmadığını savunarak davanın reddini dilemiştir.
 
@@ -71,6 +75,8 @@ edebileceği anlaşılmakla, İlk Derece Mahkemesince davacının itirazın ipta
 
 ## İstanbul BAM 17. HD 2026/274 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196565300)
+
 Davalı vekili cevap dilekçesinde özetle; mahkemenin görevli olmadığını, davaya konu taşınmazın Başakşehir İlçesinde olduğundan Küçükçekmece Asliye Hukuk Mahkemesinin görevli olduğunu, davacının taleplerinin zamanaşımına uğradığını, davacının kooperatif ortaklığından doğan borcu nedeniyle ihraç edildiğini, ihraç işlemlerinin yasaya uygun olduğunu belirterek davanın reddini talep etmiştir.
 
 …
@@ -95,6 +101,8 @@ Bakırköy 7. Asliye Ticaret Mahkemesinin 2024/685 Esas, 2024/1051 Karar sayıl�
 
 ## İstanbul BAM 45. HD 2026/264 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198539700)
+
 İLK DERECE MAHKEMESİ KARARI İlk Derece Mahkemesince''... yukarıda tarih ve sayısı belirtilen kararı ile "Dava dosyası, İstanbul 1. Tüketici Mahkemesi'nin 2010/372 Esas 2018/41 Karar sayılı kararına karşı yağılan istinaf başvurusu sonucunda İstanbul Bölge Adliye Mahkemesi 18.
 
 …
@@ -110,6 +118,8 @@ Blok ... numaralı dairenin tapu kaydına rastlanılmadığı, davacı adına te
 satıldığının anlaşıldığı, davacının ödediği konut bedelinin davalı kooperatife aktarılmadığı ve iş bu nedenle kooperatifin davacıya karşı bir yükümlülüğünün bulunmadığı, davacının davalı şirkette ödediği konut bedeli karşılığında sadece davalı şirket davacıya teslim ve temlik etmekle sorumlu olduğu bunun mümkün olmaması halinde davalı şirketin tazminat ödeme yükümlülüğü bulunduğu belirtilerek; davacının 16.09.1997-20.01.2000 tarihleri arasında yaptığı toplam ödemenin 4.640,00 TL olduğu görüşünde bulunulmuştur.
 
 ## İstanbul BAM 17. HD 2025/1208 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173645000)
 
 Davalı vekili cevap dilekçesinde; müvekkili kooperatifin 1991 tarihinde üzerinde bulunduğu gayrimenkulün o dönem ki sahipleri tarafından kurulduğunu, kooperatifin 4 blok olmak üzere 160 bağımsız bölümden oluştuğunu, uzun süre arsa sahipleri tarafından kooperatif yöneticiliği yapıldığını, akabinde arsa sahipleri tarafından kooperatifin kendilerine borçlandırılarak yönetimin kooperatif üyelerine terkedildiğini, eski arsa sahipleri lehine olan ipoteklerin terkini için bir kısım yargılamanın aleyhe sonuçlandığını, bir kısmının da halen devam ettiğini, müvekkili kooperatifin uzun süre sadece kağıt üzerinde yönetildiğini, olağan genel kurullarının dahi düzenli yapılmadığını ve tasfiye sürecine girdiğini, yeni yönetimin gayrimenkul üzerindeki ipotekler ile iskan alınması için yapılması gereken iş ve işlemlere ilişkin yaptığı çalışmada 2015 tarihi itibariyle üye başına ortalama 80.000,00 TL masraf çıkacağını öngördüğünü, sitenin kentsel dönüşüm çerçevesinde yenilenmesi halinde hem mülklerin değer kazanacağı, hem imar problemlerinin çözüleceği, hem de ipotek borçlarından kurtulma ihtimalinin olduğu düşüncesi ile üyelerin de onay vermesi üzerine bu çerçevede dava dışı ... firması ile anlaşma
 sağlandığını, bu safhaya kadar herhangi bir talebi olmayan davacının, inşaat şirketi tarafından projenin onaylatılmasını müteakip daha önceden site içinde kalan ve dükkan olarak bir değer ifade etmeyen bağımsız bölümüne karşılık yeni projede caddeye tam cepheli yeni iş yerlerinden birini talep ettiğini, bunun iyiniyetli olmadığını, ayrıca bu aşamaya kadar yapılan olağan ve olağanüstü toplantılarda davacının herhangi bir itirazı olmadığı gibi alınan kararların iptali yönelik bir başvurusunun da bulunmadığını, inşaat firması ile yapılan anlaşma uyarınca üyelerin daha büyük ve daha değerli bağımsız bölümlere sahip olacağını ve üyelerin ipoteklerden kaynaklı ödenmesi gereken yaklaşık 80.000,00 TL'den kurtarıldığını, yeni yönetimin oluşup kooperatif tasfiye halinden döndürüldükten sonra toplanan aidatlarda işyeri olması sebebiyle davacıdan daha yüksek bir aidat istenmediğini belirterek davanın reddine karar verilmesini savunmuştur.
@@ -137,6 +147,8 @@ Davalı kooperatifin 14/02/2016 tarihinde yapılan 2000-2015 arası hesap yılla
 sonra davalı kooperatifin 2017 yılı hesap yılına ilişkin yapılan 06/05/2018 tarihli olağan genel kurulunda, yönetim kurulunun 2017 yılı faaliyet raporunun okunarak müzakereye açıldığı ve oybirliği ile kabul edildiği dikkate alındığında sözleşmenin okunmadığı, üyelerin bilgilendirilmediği ve paylaşımın üyelerin menfaatine olmadığı iddiaları ile bu toplantıda alınan kararlar aleyhine bir iptal davası açılmadığından davacının 2017 yılında yüklenici ile yapılan sözleşmeyi ve sözleşmede kararlaştırılan paylaşım usulünü benimsediğinin kabulü gerekir. Kaldı ki toplantı tutanağından anlaşılacağı üzere aynı toplantıda dükkana karşılık daire verildiğini ileri sürerek mağdur edildiğini beyan ettiğine göre davacının sözleşmenin içeriğinden ve paylaşım usulünden haberdar olduğu da sabittir. Ayrıca davacının, sadece konut inşa edilmesi amacıyla yönetim kuruluna yetki verildiği iddiası da ispata muhtaçtır. O halde davacının, kendisine dükkan yerine daire tahsis edildiğine ve bu nedenle zarara uğradığına yönelik iddiaları kanıtlanamadığından Mahkemece davanın reddine yönelik tesis edilen karar isabetli olup davacı vekilinin istinaf başvurusu yerinde görülmemiştir.Açıklanan sebeplerle …
 
 ## İstanbul BAM 37. HD 2024/431 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002572000)
 
 K A R A R Malkara Asliye Hukuk Mahkemesince, "...işbu dava tarihinin 01/09/2021 tarihinden sonra olduğu ve yukarıda açıklandığı üzere Tekirdağ Asliye Ticaret Mahkemesinin yargı çevresinin ise Tekirdağ ili mülki sınırları olarak belirlenmesine karar verildiği ve faaliyete de 01/09/2021 tarihinden itibaren geçtiğinden Asliye Ticaret Mahkemesi sıfatıyla bakılması gereken iş bu dosyanın Tekirdağ Asliye Ticaret Mahkemesine görevsizlik ile gönderilmesine..." denilmek suretiyle görevsizlik kararı verilmiştir. Tekirdağ Asliye Ticaret Mahkemesi ise, "...dava ve satış vaadi sözleşmesine konu taşınmazın mesken niteliği ile davalı kooperatif adına tapuda kayıtlı olduğu dosyada mevcut tapu kaydından anlaşılmaktadır. Davacı ile davalı kooperatif arasında dava konusu mesken niteliğindeki taşınmaza ilişkin satış vaadi sözleşmesi akdedildiği, satış vaadi sözleşmesinin usul ve yasaya uygun şekilde noterde resmi şekilde düzenlendiği sabittir. Davacının davalı kooperatifin ortağı ve üyesi olduğu iddia edilmemiş, buna ilişkin belge, bilgi ve kayıt sunulmamıştır.
 Davacı ile davalı kooperatif arasında ortaklık ve üyelik ilişkisi bulunmadığından uyuşmazlığın 1163 sayılı Kooperatifler Kanunun 99.maddesine göre ticari dava olduğunun ve uyuşmazlığın çözümünde asliye ticaret mahkemesinin görevli olduğunun kabulü ile mümkün değildir. Davacı ile davalı kooperatif arasında imzalanan gayrimenkul satış vaadi sözleşmesinden kaynaklanan tapu iptali ve tescil davasında görevli mahkeme genel mahkeme olup asliye hukuk mahkemesidir. Davaya bakmaya Malkara Asliye Hukuk Mahkemesinin görevli olduğu..." gerekçesiyle görevsizlik yönünde karar vermiştir. Dava, davacıların murisi ile davalılar arasında yapıldığı iddia olunan kat karşılığı inşaat sözleşmesine istinaden davacının murisine kura ile bırakılacak 3 adet bağımsız bölümden teslim edilen 2 adet taşınmaz haricinde kalan 1 adet taşınmazın tapusunun devredilmediği gerekçesiyle davalı kooperatifin elinde kalan 3 numaralı bağımsız bölümün tapusunu iptali ile mümkün olmadığı takdirde tazminat ve ayrıca, kura çekme imkanı kalmadığından 3 numaralı bağımsız bölümün diğer taşınmazlara göre değerinin düşük olması halinde denkleştirici adalet ilkesine göre tespit edilecek değer farkının tahsili istemine ilişkindir.

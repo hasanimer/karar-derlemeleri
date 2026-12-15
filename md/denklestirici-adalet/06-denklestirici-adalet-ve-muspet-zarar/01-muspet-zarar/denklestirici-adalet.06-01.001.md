@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2017/1748 E., 2022/3207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834796200)
+
 İlk Derece Mahkemesi kararının özeti: …. İdare Mahkemesince, dava dışı … Sağlık Tesisleri San.
 
 …
@@ -32,6 +34,8 @@ Dava konusu uyuşmazlıkta, 22/05/2015 tarihli bilirkişi raporunda, davacının
 Davanın kabulüne ilişkin …İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Yargıtay HGK 2024/241 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055537900)
 
 Davacı ... kendi adına asaleten diğer davacı adına vekâleten verdiği dava dilekçesinde; 2011 yılında imzalanan satış vaadi sözleşmeleriyle davalının inşa edeceği projeden devre mülk satın aldıklarını, sözleşmelerde devre mülklerin 2013 yılında teslim edileceğinin taahhüt edildiğini ancak aradan geçen zamana ve ısrarlı taleplerine rağmen teslim gerçekleşmediği gibi ikâme tatil hakkı da sağlanmadığını, emsal kira araştırmalarında söz konusu devre mülkün getirebileceği kirayı 3.000,00 TL olarak tespit ettiklerini, talep edilmesine rağmen bu bedelin davalı tarafça ödenmediğini ileri sürerek iki devre mülke ilişkin olarak 2013, 2014, 2015 yıllarına ait toplam 18.000,00 TL mahrum kalınan kira bedelinin tazminat olarak davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -51,6 +55,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararın Özel Dair
 
 ## Yargıtay HGK 2018/1752 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470086600)
+
 Mahkemece, asliye hukuk mahkemesinin görevli olduğu gerekçesiyle dava dilekçesinin görev yönünden reddine karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
 
 …
@@ -65,6 +71,8 @@ Somut olayda davacı ... iki adet,diğer davacı ... üç adet daire satın ald�
 Dosya kapması itibariyle davacıların taşınmazları belirli bir meslek icrası veya ticari amaçlarla satın aldıklarına dair herhangi bir bilgi ve belge bulunmadığı gibi, bu konuya ilişkin bir itirazın da bulunmadığı anlaşılmaktadır. Hâl böyle olunca taraflar arasındaki hukuki ilişkinin tüketici işlemi olduğunun kabulü gerekir. Bu itibarla uyuşmazlığın Tüketicinin Korunması Hakkındaki Kanun kapsamında kaldığına göre davaya bakmaya Tüketici Mahkemesi görevli olduğundan, özel daire bozma kararının doğru olup, direnme kararının bozulmasına karar verilmesi gerektiği düşüncesinde olduğumuzdan, sayın çoğunluğun düşünce ve görüşlerine katılmıyoruz.
 
 ## Yargıtay HGK 2018/1360 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/457012300)
 
 Davalı, davanın reddini dilemiştir.
 
@@ -83,6 +91,8 @@ Akit öncesi sorumluluk kurallarının geçersiz sözleşmelerde de uygulanması
 S O N U Ç: Davacı vekilinin sıfata ilişkin temyiz itirazlarının reddine, sair temyiz itirazlarının bozma nedenine göre incelenmesine yer olmadığına, davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3’üncü maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429’uncu maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2015/10 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/92333200)
 
 Davalı vekili cevap dilekçesinde; müvekkili belediyenin, dava dışı kişilere yapılmış olan arsa tahsisleri nedeniyle açılan davalar sonucunda verilmiş olan emsal kararlar ve bu kararlara esas alınan bilirkişi raporları doğrultusunda ödeme yapılabileceğini davacıya yazılı olarak bildirdiğini, ancak bu bildirimlere rağmen başvuruda bulunmayan davacının kötüniyetli olarak dava açma yoluna gittiğini savunarak; davanın reddini dilemiştir.
 
@@ -109,6 +119,8 @@ Ayrıca, davacının ödediği satış bedelinin Yerel Mahkemece başlangıçtan
 SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile, direnme kararının yukarıda ve Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanunun 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2010/427 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76902400)
 
 Davalı, Kadastro Mahkemesi’nin 1998/164 esas sayılı davasının yargılamaları neticesinde satışı vaat olunan 110.000 metrekarelik taşınmazın Hazineye ait olduğunun anlaşıldığı, satış vaadi sözleşmesinin geçerli olmadığı, zamanaşımı süresinin dolduğunu savunarak davanın reddini istemiştir.
 
@@ -160,6 +172,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2025/6113 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189014100)
+
 Davacı vekili; müvekkilinin davalı ile 17.09.2020 tarihinde adi yazılı emlak alım satım sözleşmesi yaptığını, sözleşme ile ...Mahallesi 3 24... Parsel A Blok 6. KB cepheli dairenin 315.000,00 TL'ye satımı hususunda anlaşıldığını, bahse konu dairenin arsa sahibine denk gelmesinden dolayı 09.08.2022 tarihinde yeni bir sözleşme yapıldığını, bu sözleşmeye göre 3 24...
 
 …
@@ -176,6 +190,8 @@ Davalı vekili tarafından temyiz olunan Bölge Adliye Mahkemesi kararının 610
 
 ## Yargıtay 3. HD 2024/3682 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114333000)
+
 Davacı vekili; müvekkili ile davalı şirket arasında ... Vadi adlı siteden bağımsız bölümün KDV hariç 328.100,00 TL bedelle satımına ilişkin .... Noterliği 05.02.2015 tarih ve 02032 yevmiye numaralı Düzenleme Şeklinde Taşınmaz Mal Satış Vaadi ve İnşaat Yapım Sözleşmesi imzalandığını, sözleşmeye göre bağımsız bölümün 30.11.2016 tarihinde teslim edileceğini ancak halen teslim edilmediğini, 15.07.2016 tarihi sonrası davalı şirketin bağlı olduğu ...
 
 …
@@ -189,6 +205,8 @@ Temyiz olunan kararda belirtilen gerekçeye ve özellikle, hükme dayanak teşki
 İlk Derece Mahkemesi kararının aynı Kanun'un 371 inci maddesi uyarınca davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2024/1554 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086402400)
 
 Davacı vekili; yukarıda açıklanan aynı sebeplerle, sözleşmede kararlaştırılan konut bedeli olan 110.000,00 TL'yi yüklenici şirkete ödemelerine rağmen tapuda devir yapılmadığını, davalı arsa sahibi ile yüklenici kötü niyetli olduklarından dava konusu konutun tapusunun iptali ile müvekkil adına tescilini, eksik iş bedelinin tespiti ile sözleşme tarihinden itibaren en yüksek reeskont faizi ile davalılardan tahsilini veya tapu iptal ve tescil işlemlerinin kabul edilmediği takdirde ödenen 110.000,00 TL'nin denkleştirici adalet kuralına göre ilk ödeme tarihindeki alım gücüne ulaştırılarak davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -208,6 +226,8 @@ Asıl ve birleşen davalarda davalı ... vekilinin; asıl dava ile birleşen 201
 
 ## Yargıtay 7. HD 2023/6485 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108616600)
+
 Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile Mahkemece, asıl davada harici taşınmaz satış sözleşmesinin varlığı kabul edilmek suretiyle davacı yararına denkleştirici adalet ilkesi uyarınca hesaplanan satış bedelinin ödenmesine karar verildiği ve asıl dava yönünden hükmün davalı tarafından istinaf edilmediği, bu durumda taraflar arasında harici satış sözleşmesinin varlığının kesinlik kazandığı, birleştirilen davada davacının istinaf itirazlarını yalnızca reddedilen ecrimisil talebine hasrettiği nazara alındığında, dava konusu taşınmazı harici satış sözleşmesine istinaden kullanan birleştirilen davada davalının haksız işgalinden söz edilemeyeceğinden davacının ecrimisil talebinin reddine karar verilmiş olmasında bir isabetsizlik bulunmadığından davacı ...’in asıl davaya yönelik İstinaf başvurusunun feragat nedeniyle reddine, birleştirilen davaya yönelik istinaf başvurusunun esastan reddine karar verilmiştir.
 
 …
@@ -219,6 +239,8 @@ Bilindiği üzere, gerek öğretide ve gerekse yargısal uygulamalarda ifade edi
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/1674 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/965304700)
 
 Davacı vekili; davalı ...
 
@@ -243,6 +265,8 @@ Mahkemenin kabulünde olduğu gibi davacının kâr kaybı talebinin olduğu kab
 İlk Derece Mahkemesi kararının davalı yararına BOZULMASINA …
 
 ## Yargıtay 7. HD 2023/171 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933421600)
 
 Davacı vekili; müvekkilinin dava konusu taşınmazı davalılardan haricen satın aldığını, taraflar arasında Yeşilhisar Asliye Hukuk Mahkemesinin 2011/109 Esas, 2013/9 Karar sayılı dosyasından görülen harici satın alamaya dayalı tapu iptal ve tescil istemli davada tapu iptali ve tescil isteminin reddedilerek Yargıtay onama ilamı sonrasında 27.02.2014 tarihinde kesinleşen karara göre harici satış işleminin geçersiz olup tarafların harici satış nedeniyle vermiş oldukları bedelleri geri isteyebileceklerini, bu kapsamda Kayseri ili, Yeşilhisar ilçesinde bulunan 76 ada 569 parsel sayılı taşınmazı haricen 3.742 USD (Dolar) karşılığı 3.000,00 TL’sini peşin olarak elden ödemek kaydıyla satın aldığını ancak davalıların taşınmazın devrini vermedikleri gibi aldıkları bedeli de iade etmediklerini, ayrıca sözleşmede davalı ...’in kayıt maliki kardeşlerini ikna edemeyip dava konusu taşınmazın devrini veremediği takdirde 5.000 USD (Dolar) cezai şartı vereceğini kabul ve taahhüt ettiğini ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla TBK'nin 77. maddesi ve devamındaki sebepsiz zenginleşme hükümleri uyarınca; davalılara ödediği harici satış bedelinin şimdilik 3.000,00 TL'nin ve satış
 işlemin gerçekleşmemesi nedeniyle 5.000 USD (Dolar) cezai şartın dava tarihinden itibaren işleyecek yasal faiziyle davalılardan tahsiline karar verilmesini talep etmiş; yargılama sırasında 12/07/2017 tarihinde ıslah suretiyle bilirkişi tarafından belirlenen 51.824,34 TL bedelin dava tarihinden işleyecek yasal faiziyle birlikte tahsilini istediğini beyan etmiştir.

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 13. D. 2024/2731 E., 2024/3868 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177860500)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesi'nce verilen ... tarih ve E:..., K:... sayılı kararda; ... A.Ş. ile ... A.Ş. birleştirildikten sonra alacağın Fon tarafından ... A.Ş.'den devralındığı, davacının Fon'a borçlu olan şirketin kullandığı kredinin kanuni temsilcisi ve kefili olması nedeniyle hakkında 412.378,60 TL tutarındaki borcun 6183 sayılı Kanun kapsamında tahsili amacıyla ... tarih ve ... sayılı ödemeye çağrı mektubunun düzenlenip tebliğ edildiği, borcun süresi içerisinde ödenmediğinden bahisle de ... tarih ve ... sayılı ödeme emrinin düzenlenmesi üzerine bakılan davanın açıldığı; davacının zamanaşımına yönelik iddialarına itibar edilmediği, davacının, kanuni temsilci ve kefil sıfatıyla ... Tarım Ürünleri Ticaret ve Sanayi A.Ş. için kredi kullandığı ve kredi sözleşmelerini bizzat kanuni temsilci ve kefil sıfatıyla imzaladığı, dolayısıyla davacının, ... Tarım Ürünleri Ticaret ve Sanayi A.Ş.’nin ...
 A.Ş.’den kullandığı krediden dolayı sorumlu olduğu, bu itibarla, söz konusu kredilere kefaletten kaynaklanan Fon alacağının tahsili amacıyla davacı hakkında 6183 sayılı Kanun hükümleri uyarınca düzenlenen dava konusu ödeme emrinde hukuka aykırılık bulunmadığı sonucuna varılmıştır.
 
@@ -30,6 +32,8 @@ Davanın reddine dair İdare Mahkemesi kararına yönelik istinaf başvurusunun 
 
 ## Danıştay 13. D. 2018/201 E., 2024/211 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055125500)
+
 KARŞI TARAFIN SAVUNMASI : Davalı idare tarafından, dava konusu borç ödenmediği için takip yapıldığı, borçlu firmanın müflis olmasının kefilin sorumluluğunu ortadan kaldırmayacağı, zamanaşımı itirazının hukuki dayanağının bulunmadığı, Fon alacaklarına ilişkin dava ve takiplerde zamanaşımının 20 yıl olduğu belirtilerek istemin reddi gerektiği savunulmuştur.
 
 …
@@ -37,6 +41,8 @@ KARŞI TARAFIN SAVUNMASI : Davalı idare tarafından, dava konusu borç ödenmed
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesi'nin … tarih ve E:…, K:… sayılı kararının 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesi uyarınca BOZULMASINA …
 
 ## Danıştay 13. D. 2018/2757 E., 2023/5177 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041434900)
 
 KARŞI TARAFIN SAVUNMASI: Davalı idare tarafından, Fon'un mevzuat çerçevesinde mülga 4389 sayılı Bankalar Kanunu ve 5411 sayılı Bankacılık Kanunu ile kendisine verilen yetki ve görevleri yerine getirmekle yükümlü olduğu, Fon kaynakları ile her türlü alacaklarının 6183 sayılı Kanun uyarınca takip edilebileceğinin anılan Kanun'larda düzenlendiği, dava konusu ödeme emri ile dayanağı ödemeye çağrı mektubunun usul ve yasaya uygun olduğu, davacının kredilerin geri ödenmesi gerektiği süreç içerisinde şirketin kanuni temsilcisi olduğu, Fon'un kefil firma ve mal varlığı araştırması sonucuna göre kanuni temsilcileri hakkında takip yapma hakkına sahip olduğu, Fon alacaklarında zamanaşımı süresinin 20 yıl olduğu, ayrıca yasal takip işlemleri ile zamanaşımının defaten kesildiği belirtilerek istemin reddi gerektiği savunulmuştur.
 
@@ -46,6 +52,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kara
 
 ## Danıştay Vergi Dava Daireleri Kurulu 2008/100 E., 2010/157 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18443800)
+
 Israr kararı gümrük idaresi tarafından temyiz edilmiş ve TIR karnesi kapsamındaki eşyanın yurt dışına çıkarılmaması nedeniyle vergilerin, öncelikle sorumlu firmadan istendiği ancak, tahsil edilememesi ve tahakkuk zamanaşımı süresinin dolma ihtimali göz önüne alınarak kefil kuruluştan istenmesinin hukuka uygun olduğu ileri sürülerek bozulması istenmiştir.
 
 …
@@ -53,6 +61,8 @@ Israr kararı gümrük idaresi tarafından temyiz edilmiş ve TIR karnesi kapsam
 Bu nedenle, temyiz isteminin ısrar hükmü yönünden reddine, kararın, işlemin iptaline ilişkin hüküm fıkrası temyizen incelenmek üzere dosyanın Danıştay Yedinci Dairesine gönderilmesine …
 
 ## Yargıtay HGK 2022/1665 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862096700)
 
 Davacı vekili; müvekkilinin kredi borçlusu olan dava dışı ... Tarım Ürünleri San. ve Tic.
 
@@ -71,6 +81,8 @@ Borçlunun borcunu ikrar etmesi, borçlunun borcunu kabule yönelik irade açık
 Davacı vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2021/57 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660712700)
 
 İİK’nın 38. maddesine göre icra dairesindeki kefaletler ilam niteliğindedir. Belirtilen maddede icra kefaletlerinin müteselsil kefalet niteliği taşıdığı açıkça hükme bağlanmıştır. İcra daireleri huzurunda yapılan kefaletler, icra edilebilirlik açısından ilamlarla aynı hukuki rejime tabi tutulmuştur. İcra kefaletlerinin icrası diğer mahkeme ilamlarının icrasından herhangi bir farklılık göstermez (Tanrıver, s. 132). İcra kefilinin sorumluluğunun başlayabilmesi için kefile icra emri tebliği gerekir. İcra emri tebliğ edilmeden kefile karşı takip işlemi yapılamaz.
 
@@ -101,6 +113,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 11. HD 2024/8960 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110587800)
+
 Davacı vekili dava dilekçesinde, müvekkili banka ile davalı ... Sağlık Hizmetleri İnşaat Elektronik Gıda Ürünleri Bilgisayar Temizlik İnsan Kaynakları ve Taahhüt Sanayi Ticaret Limited Şirketi arasında genel kredi sözleşmesi imzalandığını, davalı şirkete kredi kullandırıldığını, diğer davalıların aynı limitle sözleşmenin müteselsil kefili olduklarını, borcun ödenmemesi üzerine hesabın kat edildiğini, kat ihtarına rağmen davalılarca borcun ödenmemesi üzerine alacağın tahsiline yönelik olarak ilamsız icra takibi başlatıldığını, davalıların haksız itirazları üzerine takibin durdurulduğunu, bu nedenlerle haksız itirazın iptaline karar verilmesini talep etmiştir.
 
 …
@@ -118,6 +132,8 @@ itirazlarının yerinde olmadığı, …
 VI.SONUÇ: Yukarda açıklanan nedenlerle, davacının temyiz itirazlarının reddi ile Bölge Adliye Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/7360 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093869300)
 
 Davacı vekili dava dilekçesinde; davalının ... lehine imzalamış olduğu, 21.12.2001 tanzim tarihli 20.06.2002 vade tarihli 490,00 TL lik 21.12.2001 tanzim tarihli 20.05.2002 vade tarihli 490,00 TL lik 21.12.2001 tanzim tarihli, 20.04.2002 vade tarihli 490,00 TL lik, 21.12.2001 tanzim tarihli 20.03.2002 vade tarihli 490,00 TL lik, 21.12.2001 tanzim tarihli 20.02.2002 vade tarihli 490,00 TL lik, 21.12.2001 tanzim tarihli 20.01.2002 vade tarihli 490,00 TL lik olmak üzere toplam değeri 2.940,00 TL olan 6 adet kambiyo senedi düzenlediğini, söz konusu kambiyo senetlerinin lehtar tarafından müvekkili ...’ a ciro yoluyla devir ve temlik ettiğini, söz konusu senetlere ilişkin olarak alacağı tahsil amacıyla işlemiş faizle birlikte Kadirli İcra Müdürlüğünün 2009/2358 E. sayılı dosyası ile takip başlattıklarını, yapılan takibe davalının itiraz etiğini beyanla itirazın iptaline karar verilmesini talep etmiştir.
 
@@ -141,6 +157,8 @@ V.SONUÇ: Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının red
 
 ## Yargıtay 3. HD 2024/868 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026701200)
+
 Davacı vekili; müvekkilinin hem Alman hem de Türk vatandaşlığının bulunduğunu, müvekkilinin müteveffa ...'le 12.09.1986 tarihinde evlendiklerini, evlenmeden önce sık sık Almanya ile Türkiye arasında gidip gelen çiftin, evlendikleri zaman Türkiye'ye temelli taşınmak istediklerini, bunun için Edirne'de ikamet edecekleri bir ev inşa etmeye karar verdiklerini...'in maddi gücünün azlığı sebebiyle müvekkilinin birikimleri kullanılarak inşaatın yaptırıldığını...'in vefatına kadar da birlikte bu evde yaşadıklarını, müvekkilinin 12.03.1997 tarihinde Almanya'da Almanca yazdığı vasiyetinde “Kapıkule yolu üzerinde Aslanlı tesisleri yanındaki 1 numaralı bahçeli evini oğlu Marcus'a" bıraktığı, eşi mütevveffa ...'in Edirne 2.
 
 …
@@ -159,6 +177,8 @@ Hukukumuzda zamanaşımının kesilmesi, borçlunun veya alacaklının ya da hâ
 
 ## Yargıtay 12. HD 2023/960 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885093500)
+
 Davacı/ borçlular vekili dava dilekçesinde; takibin kesinleşmesinden sonraki zamanaşımının gerçekleştiğini ileri sürerek icranın geri bırakılmasına karar verilmesini talep etmiştir.
 
 …
@@ -170,6 +190,8 @@ O halde, ilk derece mahkemesince, borcun zamanaşımına yönelik icra kefilleri
 Temyiz olunan Mahkeme kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/562 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920491900)
 
 Davacı vekili dava dilekçesinde; davalılar ile müvekkili arasında 04.09.2006 tarihinde taahütname ve borçlanma sözleşmeleri imzalandığını; ancak borçluların sözleşmede belirlenen tarihlerde üzerlerine düşen sorumlulukları yerine getirmediklerini, müvekkilince başlatılan icra takibinin borçluların itirazı üzerine durduğunu ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 72.875,10 TL toplam alacağın dava tarihinden itibaren işleyecek faizi ile birlikte davalılardan müşterek ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -186,6 +208,8 @@ Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki 
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/6697 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842821400)
 
 Davacı vekili; 06/07/2001 tarih ve 24474 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Tarımsal Amaçlı Kooperatiflere Kullandırılacak Kredilere İlişkin Yönetmelik kapsamında Tarım ve Köyişleri Bakanlığı bütçesine konan ödenekten ortakların mülkiyetinde uygulanmak üzere S.S.Batman-Beşiri-İnpınar T.T.K.
 
@@ -210,6 +234,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin red
 
 ## Yargıtay 9. HD 2022/480 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/728710500)
+
 Davacı vekili, müvekkilinin davalı şirket nezdinde mimar - mühendis olarak 20.05.1992 tarihinde çalışmaya başladığını, 08.02.2013 tarihinde iş akdinin haksız olarak feshedildiğini, davacının çalıştığı süre boyunca ağır iş ve mesai koşulları altında çalıştırıldığını, yıllık izin verilmediğini, cumartesi ve pazar günleri de çalıştırıldığını ileri sürerek, yıllık izin ücreti, fazla mesai ücreti ve hafta tatili ücreti alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -231,6 +257,8 @@ SONUÇ: Temyiz olunan kararın yukarıda yazılı sebeplerden dolayı BOZULMASIN
 
 ## Yargıtay 10. HD 2021/11535 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725744000)
+
 Dava ödeme emirlerinin iptali istemine ilişkindir.
 
 Mahkemece, (kapatılan) 21. Hukuk Dairesi bozma ilamına uyularak davanın kabulüne karar verilmiştir.
@@ -247,6 +275,8 @@ Somut olayda; öncelikle 25.07.2008 tarihinde yapılandırma talebinde bulunan..
 SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 9. HD 2020/7544 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/612995400)
 
 Davacı vekili; müvekkilinin davalı işyerinde 26.02.2007-2013/Mayıs ayına kadar radyoloji teknikeri olarak çalıştığını, en son net maaşı 1.978 TL olup servis, yemek sağlandığını, hamileliği döneminde radyasyonlu ortamda çalışamayacağı için işveren tarafından çağrı merkezinde görevlendirildiğini, muvafakat alınmadan çalışma koşullarında esaslı değişiklik yapılarak ücretinin 378 TL ücret düşürülerek çağrı merkezinde net ücreti 1.600 TL'ye düştüğünü, 2007/2-2010/7 tarihleri arasında 08.00-17.00 arası haftada 5 gün 3153 sayılı Radyoloji, Radyonom ve Elektrikle Tedavi Müesseseleri Hakkında Nizamnameye aykırı çalışıp mesai yaptığını, 2010/7-2011/2 tarihleri arasında hamile olduğundan onay alınmadan teknisyen maaşından yaklaşık 378 TL indirim yapıldığını, çağrı merkezinde 08.00-17.00 arası 5 gün çalıştığını, doğum sonrası 2012/1 tarihinde yeniden çalışmaya başladığını ve 2012/3 ayına kadar teknisyen olarak haftada 5 gün 08.00-17.00 arası çalıştığını, 2012/3-2012/12 tarihleri arasında çağrı merkezinde aynı saatlerde çalıştığını, 2013/1-2013/5 tarihleri arası teknisyen olarak aynı şekilde çalıştığını, radyoloji teknikeri olan müvekkilinin çalışma saatlerinin 3153'e uygun olması gerektiğini,
 işyerinde 5 saatten fazla çalıştığı gibi şua izni kullandırılmadığını, davacı çağrı merkezinde vasıfsız işte ücreti düşürülerek çalıştırıldığını, sonrasında görevine geri dönmek istemişse de kadro olmadığından reddedildiğini, aralarda görevlendirilmişse de çağrı merkezinde çalıştırılmaya devam edildiğini, son olarak Üsküdar’a gönderilmek istediğini tüm bu sebeplerle başka iş arayışına girdiğini ve devlet kadrosuna geçmesi nedeniyle istifa ettiğini iddia ederek kıdem tazminatı, şua izni alacağı, fazla mesai ücreti, maaş farkı alacağının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.

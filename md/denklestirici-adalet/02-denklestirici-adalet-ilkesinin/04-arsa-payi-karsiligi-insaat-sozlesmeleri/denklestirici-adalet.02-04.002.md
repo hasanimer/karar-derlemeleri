@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2010/16558 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773094200)
+
 Davacı, davalılardan ...’ın müteahhit, diğer davalının da ...’nın kefili olduğunu, ...’nın yaptığı inşaattan bir adet daireyi 18.10.1995 tarihli sözleşme ile kendisine sattığını, 1999 yılında eksik bir şekilde teslim ettiğini, eksiklikleri kendisinin tamamlayıp oturmaya başladığını, daha sonra ...’nın arsa sahipleriyle anlaşıp, kendisine satılan dairenin de içinde bulunduğu binayı 2006 yılında üçüncü şahsa sattığını, ileri sürerek daire satış bedeli olarak ödediği 1.050-YTL’nin, yaptığı faydalı imalat bedeli tutarı olan 3.950-YTL’nin ve daire rayiç değeri olan 15.000-YTL’nin tahsiline karar verilmesini istemiştir.
 
 …
@@ -39,6 +41,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacının sair t
 
 ## Yargıtay 13. HD 2009/13158 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834822300)
+
 Davacı, 15.02.2007 tarihli harici sözleşme ile davalı müteahhitten iki adet bağımsız bölüm satın aldığını, sözleşmeye göre her bir bağımsız bölüm için 70.000 YTL olmak üzere toplam 140.000YTL bedelle anlaştıklarını, 80.000 YTL’sini sözleşme tarihinde ödediğini, davalının bağımsız bölümlerden birini tapuda devrettiğini, ancak diğerini halen vermediğini, yaptırdığı tespite göre bağımsız bölümün değerinin 130.000YTL olarak belirlendiğini, müspet ve menfi zararlarının bulunduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 30.000 YTL’nin faiziyle birlikte davalıdan tahsilini istemiştir. Davalı, davanın reddini dilemiştir.
 
 Mahkemece,davacının ancak fazladan ödediği 10.000 YTL’nin dava tarihindeki alım gücünü isteyebileceği gerekçesiyle bu hususta düzenlenen bilirkişi raporu esas alınmak suretiyle davanın kısmen kabulü ile; 12.000,20 YTL’nin dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline, fazla istemin reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
@@ -50,6 +54,8 @@ Taraflar arasındaki gayrimenkul satış sözleşmesi haricen yapılmış olsa d
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacının ikinci bendin kapsamı dışında kalan sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2009/5584 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840116000)
 
 Davacı,davalı yüklenicinin malik olduğu 625 ada 10 nolu parselde inşa edeceği binanın 1 nolu dairesini 25.5.1998 tarihli harici sözleşme ile satın aldığını, tapuda satışın gerçekleşmediğini,sözleşme uyarınca ödediği satış bedelinin tahsili için davalı aleyhine başlattığı icra takibinde davalının sadece sözleşmede kararlaştırılan satış bedelini geri ödediğini,davalı yüklenici ile aralarındaki sözleşmenin yasalarımızın öngördüğü şekil koşuluna uygun olarak resmi biçimde yapılmadığından geçersiz olduğunu,geçersiz sözleşme uyarınca yüklenici davalıya ödediği satış bedelinin denkleştirici adalet ilkesi uyarınca ödenen bedelin ilk ödeme günündeki alım gücüne göre hesaplanması gerektiğini ileri sürerek, fazla hakları saklı 500,00 YTL tazminatın faizi ile tahsiline karar verilmesini istemiştir.
 
@@ -66,6 +72,8 @@ Mahkemece, davacı ile davalı yüklenici arasında yapılan daire satışından
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz olunan kararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2006/13919 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842153900)
 
 Davacı, yüklenici olan davalı ...’dan satın aldığı dairenin, arsa sahibi olan diğer davalılar tarafından dava dışı üçüncü kişiye satıldığını öne sürerek 15.000.000.000 TL.nın tahsiline karar verilmesini istemiştir.
 
@@ -85,6 +93,8 @@ Davalı ile müvekkili ... arasında imzalanmış olunan ‘Gayrimenkul Alım-Sa
 Enerji Aydınlatma Endüstri Mühendislik İnşaat Taahhüt ve Ticaret Limited Şirketi tarafından ve vadesinden sonra ödendiği iddia edilerek bunun sözleşme feshi için haklı neden oluşturduğu, 300.000,00 + 147.000,00 TL olmak üzere 447.000,00 TL’lik ödemenin de müvekkiline iade edileceği ihtaren bildirildiğini, davalının sözleşmeyi haksız feshinden kaynaklanan zararın (denkleştirici adalet ilkesi ve emsal taşınmaz değerinin dikkate alınarak) tespiti ile bilirkişi ile değer tespitinin ardından artırılmak üzere şimdilik 15.000,00 TL olarak davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 ## İstanbul BAM 17. HD 2025/1208 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173645000)
 
 Davalı vekili cevap dilekçesinde; müvekkili kooperatifin 1991 tarihinde üzerinde bulunduğu gayrimenkulün o dönem ki sahipleri tarafından kurulduğunu, kooperatifin 4 blok olmak üzere 160 bağımsız bölümden oluştuğunu, uzun süre arsa sahipleri tarafından kooperatif yöneticiliği yapıldığını, akabinde arsa sahipleri tarafından kooperatifin kendilerine borçlandırılarak yönetimin kooperatif üyelerine terkedildiğini, eski arsa sahipleri lehine olan ipoteklerin terkini için bir kısım yargılamanın aleyhe sonuçlandığını, bir kısmının da halen devam ettiğini, müvekkili kooperatifin uzun süre sadece kağıt üzerinde yönetildiğini, olağan genel kurullarının dahi düzenli yapılmadığını ve tasfiye sürecine girdiğini, yeni yönetimin gayrimenkul üzerindeki ipotekler ile iskan alınması için yapılması gereken iş ve işlemlere ilişkin yaptığı çalışmada 2015 tarihi itibariyle üye başına ortalama 80.000,00 TL masraf çıkacağını öngördüğünü, sitenin kentsel dönüşüm çerçevesinde yenilenmesi halinde hem mülklerin değer kazanacağı, hem imar problemlerinin çözüleceği, hem de ipotek borçlarından kurtulma ihtimalinin olduğu düşüncesi ile üyelerin de onay vermesi üzerine bu çerçevede dava dışı ... firması ile anlaşma
 sağlandığını, bu safhaya kadar herhangi bir talebi olmayan davacının, inşaat şirketi tarafından projenin onaylatılmasını müteakip daha önceden site içinde kalan ve dükkan olarak bir değer ifade etmeyen bağımsız bölümüne karşılık yeni projede caddeye tam cepheli yeni iş yerlerinden birini talep ettiğini, bunun iyiniyetli olmadığını, ayrıca bu aşamaya kadar yapılan olağan ve olağanüstü toplantılarda davacının herhangi bir itirazı olmadığı gibi alınan kararların iptali yönelik bir başvurusunun da bulunmadığını, inşaat firması ile yapılan anlaşma uyarınca üyelerin daha büyük ve daha değerli bağımsız bölümlere sahip olacağını ve üyelerin ipoteklerden kaynaklı ödenmesi gereken yaklaşık 80.000,00 TL'den kurtarıldığını, yeni yönetimin oluşup kooperatif tasfiye halinden döndürüldükten sonra toplanan aidatlarda işyeri olması sebebiyle davacıdan daha yüksek bir aidat istenmediğini belirterek davanın reddine karar verilmesini savunmuştur.
@@ -112,6 +122,8 @@ Davalı kooperatifin 14/02/2016 tarihinde yapılan 2000-2015 arası hesap yılla
 sonra davalı kooperatifin 2017 yılı hesap yılına ilişkin yapılan 06/05/2018 tarihli olağan genel kurulunda, yönetim kurulunun 2017 yılı faaliyet raporunun okunarak müzakereye açıldığı ve oybirliği ile kabul edildiği dikkate alındığında sözleşmenin okunmadığı, üyelerin bilgilendirilmediği ve paylaşımın üyelerin menfaatine olmadığı iddiaları ile bu toplantıda alınan kararlar aleyhine bir iptal davası açılmadığından davacının 2017 yılında yüklenici ile yapılan sözleşmeyi ve sözleşmede kararlaştırılan paylaşım usulünü benimsediğinin kabulü gerekir. Kaldı ki toplantı tutanağından anlaşılacağı üzere aynı toplantıda dükkana karşılık daire verildiğini ileri sürerek mağdur edildiğini beyan ettiğine göre davacının sözleşmenin içeriğinden ve paylaşım usulünden haberdar olduğu da sabittir. Ayrıca davacının, sadece konut inşa edilmesi amacıyla yönetim kuruluna yetki verildiği iddiası da ispata muhtaçtır. O halde davacının, kendisine dükkan yerine daire tahsis edildiğine ve bu nedenle zarara uğradığına yönelik iddiaları kanıtlanamadığından Mahkemece davanın reddine yönelik tesis edilen karar isabetli olup davacı vekilinin istinaf başvurusu yerinde görülmemiştir.Açıklanan sebeplerle …
 
 ## İstanbul BAM 37. HD 2024/431 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002572000)
 
 K A R A R Malkara Asliye Hukuk Mahkemesince, "...işbu dava tarihinin 01/09/2021 tarihinden sonra olduğu ve yukarıda açıklandığı üzere Tekirdağ Asliye Ticaret Mahkemesinin yargı çevresinin ise Tekirdağ ili mülki sınırları olarak belirlenmesine karar verildiği ve faaliyete de 01/09/2021 tarihinden itibaren geçtiğinden Asliye Ticaret Mahkemesi sıfatıyla bakılması gereken iş bu dosyanın Tekirdağ Asliye Ticaret Mahkemesine görevsizlik ile gönderilmesine..." denilmek suretiyle görevsizlik kararı verilmiştir. Tekirdağ Asliye Ticaret Mahkemesi ise, "...dava ve satış vaadi sözleşmesine konu taşınmazın mesken niteliği ile davalı kooperatif adına tapuda kayıtlı olduğu dosyada mevcut tapu kaydından anlaşılmaktadır. Davacı ile davalı kooperatif arasında dava konusu mesken niteliğindeki taşınmaza ilişkin satış vaadi sözleşmesi akdedildiği, satış vaadi sözleşmesinin usul ve yasaya uygun şekilde noterde resmi şekilde düzenlendiği sabittir. Davacının davalı kooperatifin ortağı ve üyesi olduğu iddia edilmemiş, buna ilişkin belge, bilgi ve kayıt sunulmamıştır.
 Davacı ile davalı kooperatif arasında ortaklık ve üyelik ilişkisi bulunmadığından uyuşmazlığın 1163 sayılı Kooperatifler Kanunun 99.maddesine göre ticari dava olduğunun ve uyuşmazlığın çözümünde asliye ticaret mahkemesinin görevli olduğunun kabulü ile mümkün değildir. Davacı ile davalı kooperatif arasında imzalanan gayrimenkul satış vaadi sözleşmesinden kaynaklanan tapu iptali ve tescil davasında görevli mahkeme genel mahkeme olup asliye hukuk mahkemesidir. Davaya bakmaya Malkara Asliye Hukuk Mahkemesinin görevli olduğu..." gerekçesiyle görevsizlik yönünde karar vermiştir. Dava, davacıların murisi ile davalılar arasında yapıldığı iddia olunan kat karşılığı inşaat sözleşmesine istinaden davacının murisine kura ile bırakılacak 3 adet bağımsız bölümden teslim edilen 2 adet taşınmaz haricinde kalan 1 adet taşınmazın tapusunun devredilmediği gerekçesiyle davalı kooperatifin elinde kalan 3 numaralı bağımsız bölümün tapusunu iptali ile mümkün olmadığı takdirde tazminat ve ayrıca, kura çekme imkanı kalmadığından 3 numaralı bağımsız bölümün diğer taşınmazlara göre değerinin düşük olması halinde denkleştirici adalet ilkesine göre tespit edilecek değer farkının tahsili istemine ilişkindir.

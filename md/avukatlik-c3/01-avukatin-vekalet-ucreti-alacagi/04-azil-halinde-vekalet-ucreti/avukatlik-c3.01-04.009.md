@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2022/8535 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854347300)
+
 Davacı, Konya barosuna kayıtlı avukat olarak mesleki faaliyetlerini yürüttüğünü, davalı ile mirasçılık sıfatından dolayı üzerinde mülkiyet hakkının bulunduğu gayrimenkuller için satış yolu ile ortaklığın giderilmesi davası açılması ve bu davaların takibi hususunda 25/11/2019 tarihli Avukatlık Sözleşmesi imzaladığını, sözleşmede vekalet ücretinin belirlendiğini, bu anlamda Konya 1. Sulh Hukuk Mahkemesinin 2019/195 Esas ve Konya 4.
 
 …
@@ -39,6 +41,8 @@ Hal böyle olunca, 25.11.2019 tarihli Avukatlık Sözleşmesinin ücrete yöneli
 
 ## Yargıtay 3. HD 2022/7921 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838429700)
+
 Davacı, davalılardan ...'ın 12/01/2008 tarihinde, diğer davalıların ise farklı tarihlerde kendisini vekil olarak tayin ettiklerini, taraflar arasında yazılı ücret sözleşmesinin bulunmadığını, takip edilen davanın masraflarının da kendisi tarafından karşılandığını, ancak dava devam ederken haksız olarak azledildiğini ileri sürerek, vekalet ücreti ve dava masraflarının ihtarnamelerin davalılara tebliğ tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müteselsilen tahsiline karar verilmesini istemiştir.
 
 Davalılar, azlin haklı olduğunu savunarak davanın reddini dilemişlerdir.
@@ -55,6 +59,8 @@ Hal böyle olunca, vekalet ücretine dayanak asıl ve birleşen dava yönünden;
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının sair temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle 6100 sayılı HMK'nın 371. maddesi uyarınca temyiz olunan bölge adliye mahkemesi kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 7. HD 2022/7079 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873759300)
 
 Davacı vekili, müvekkilinin Akhisar ilçesi, ... Mahallesi 694 parsel sayılı taşınmazın maliki olduğunu, sınırdaş 692 parsel sayılı taşınmazın, gerçekte satış bedelinin 245.000,00 TL olmasına rağmen müvekkilinin önalım hakkının bertaraf edilmesi için bedelde muvazaa yapılarak 300.000,00 TL gösterilmek suretiyle davalıya satıldığını, davalının Eskişehir 1. Noterliği'nin 17.07.2017 tarih ve 15039 yevmiye numaralı ihtarnamesini gönderdiğini ileri sürerek, Manisa ili, Akhisar ilçesi, ...
 
@@ -78,6 +84,8 @@ Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin sair tem
 
 ## Yargıtay 3. HD 2022/7075 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862428300)
+
 Davacı, serbest avukat olarak çalıştığını, davalı kooperatif ile aralarında 01.05.2012 tarihli 1 yıl süreli avukatlık sözleşmesi düzenlendiğini, sözleşmenin bitiş tarihinin 01.05.2013 olduğunu, davalı tarafın hiçbir gerekçe ve haklı hiçbir sebep göstermeden 28.08.2012 tarihinde kendisini azlettiğini, sözleşmenin fesih tarihine kadar davalının taraf olduğu dava dosyaları ile soruşturma dosyalarında davalı tarafı temsilen avukat olarak görev yaptığını, davalı ile yaptığı sözleşmenin haksız yere feshedildiğini, davalı aleyhine Ankara 16. İcra Müdürlüğünün 2013/848 Esas sayılı dosyasında icra takibi yaptığını, takibin davalının itirazı üzerine durduğunu ileri sürerek, fazlaya ilişkin hakkı saklı kalmak üzere davalının Ankara 16.
 
 …
@@ -94,6 +102,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle kararın davacı yararı
 
 ## Yargıtay 3. HD 2022/5537 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/779220000)
+
 Davacı, avukat olduğunu, davalıların 04.07.2001 tarihinde verdiği vekaletname ile 2001 yılından beri dava ve icra dosyalarında vekilliğini yaptığını, davalıların 01.02.2007, 02.11.2007 ve 13.11.2007 tarihlerinde kendisini haksız olarak azlettiklerini, şimdiye kadar davalılar tarafından kendisine 100.000,00 TL ödendiğini, takip ettiği dosyalardan toplam 5.750.000,00 TL vekalet ücretine hak kazandığını ileri sürerek; İstanbul Barosu' nun belirlediği Avukatlık asgari ücret tarifesi gereğince asgari %15' den aşağı olmamak üzere şimdilik 400.000,00 TL’nin tahsiline karar verilmesini istemiş, ıslah dilekçesi ile talebini 600.000,00 TL' ye yükseltmiştir.
 
 Davalılar, davacının görevini layıkı ile yapmadığını, kendilerine gerekli bilgilerin verilmediğini, zarara uğrattığını, haklı olarak azlettiklerini belirterek davanın reddini dilemişlerdir.
@@ -106,6 +116,8 @@ Bozma sonrası mahkemece tarafların usulü müktesep hakkını ihlal edecek şe
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalı ... mirasçılarının tüm, davacı ve temyiz eden diğer davalıların sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle hükmün davacı yararına, üçüncü bentte açıklanan nedenlerle hükmün temyiz eden diğer davalılar yararına BOZULMASINA …
 
 ## Yargıtay 9. HD 2022/4838 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765752700)
 
 Mahkemece arabuluculuk aşamasında tarafların vekille temsili halinde vekalet ücretinin ayrıca takdir edilip edilemeyeceğinin uyuşmazlık konusu olduğu, zorunlu arabuluculuk görüşmelerinin yapıldığı tarihte geçerli olan 2019 yılı Avukatlık Asgari Ücret Tarifesi'nin 16/2-c maddesindeki yasal düzenlemenin, avukat ile müvekkili arasındaki vekalet ilişkisine dayanan akdi vekalet ücretinin miktarına yönelik olduğu, bu miktarın arabuluculuk sonrasında açılan davadaki yargılama gideri kapsamında karşı tarafın sorumlu olacağı vekalet ücreti olarak değerlendirilemeyeceği, bu itibarla mahkemece davacı yararına Avukatlık Asgari Ücret Tarifesi'nin 16. maddesi göre ayrıca bir vekalet ücretine hükmedilmesinin hatalı olduğu gerekçesiyle davalı vekilinin istinaf başvurusunun kabulü ile hükmün tamamlanmasına dair ek karar kaldırılarak “Davacı vekilinin 04.10.2021 tarihli arabuluculuk vekalet ücretine yönelik HÜKMÜN TAMAMLANMASI TALEBİNİN REDDİNE” kesin olmak üzere karar verilmiştir.
 
@@ -123,6 +135,8 @@ Avukatlık Asgari Ücret Tarifesi’nin “Arabuluculuk, uzlaşma ve her türlü
 Kanun hükmüne göre gerek ( c) bendindeki maktu ücretin, gerekse ( ç) bendindeki mahsup sonucu oluşan ücretin “vekil edenin avukatına ödeyeceği ücret” olduğu anlaşılmaktadır. Bu miktarın Mahkemece yapılan yargılama sonucunda karşı taraftan tahsili gerektiğine yönelik hüküm kurulması mümkün değildir.
 
 ## Yargıtay 3. HD 2022/3291 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760210000)
 
 Davacı; avukat olduğunu, davalı ... tarafından vekaletname ile vekil tayin edildiğini, davalı ...'un diğer davalı ...'dan alacaklı olduğu 01.10.2008 keşide, 01.10.2011 vade tarihli, 300.000,00 TL bedelli senedin tahsili için ihtiyati haciz talebinde bulunduğunu, ardından icra takibi başlattığını, haciz işlemlerini gerçekleştirdiğini, bu sırada davalı ...'un diğer davalı ile bilgisi haricinde senet bedelinden çok daha az bir bedel üzerinden anlaşarak ibraname düzenlediğini, davalıların vekalet ücretini ödemediklerini, Kayseri 2. Asliye Ticaret Mahkemesinin 2013/168 Değişik iş sayılı dosyasında lehine hükmedilen 245,00 TL karşı yan vekalet ücreti, Kayseri 4.
 
@@ -143,6 +157,8 @@ SONUÇ: Yukarıda açıklanan birinci bent gereğince, davacı ve davalı ...’
 
 ## Yargıtay 3. HD 2022/1286 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740785100)
+
 Davacı, davalının vekilliğini yaptığını, dava dosyalarında asaleten tahsil beyanı ile dosyaların haberi olmaksızın kapatıldığını, ödenmeyen vekalet ücreti ve masraflardan dolayı toplamda 2.084,26-TL alacağın tahsili için ilamsız icra takibine geçtiğini ve ödeme emrinin gönderildiğini, davalının İcra Müdürlüğünün yetkisine ve borca itiraz ettiğini ve takibin durduğunu belirterek itirazın iptaline ve takibin devamına karar verilmesini talep etmiştir.
 
 Davalı, cevap vermemiş ve ön inceleme duruşmasında “açılan dava haksızdır ben Bolu 2 . İcra Müdürlüğü’nün 2013/91 E. sayılı takip dosyasında takibe dayanak senede konu alacağımı tahsil için davalıya vekalet vermiştim.
@@ -160,6 +176,8 @@ SONUÇ: Yukarıda 1. açıklanan nedenlerle Adalet Bakanlığı’nın kanun yar
 
 ## Yargıtay 11. HD 2022/1148 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758609300)
+
 Davacı/Başvuran vekili; Sigorta Tahkim Komisyonuna başvurusunda; 06/07/2011 tarihinde meydana gelen iş kazasında sigorta şirketinin İşveren Mali Mesuliyet Sigortası ile sigortalı işyerinde çalışan ... ‘nın yaralanması nedeniyle sorumlu olduğu maddi manevi tazminatın %50 kusur oranında ödendiği ancak faiz,mahkeme karşı vekalet ücreti, icra takibi karşı vekalet ücreti, tahsilat harcı, nispi karar harcı ve yargılama gideri olmak üzere toplam 64.046,70 TL.’nin 31/03/2018 tarihinden işleyecek temerrüt faiziyle birlikte sigorta şirketinden tahsiline karar verilmesini talep etmiştir.
 
 Davalı ... başvuruya cevap vermemiştir.
@@ -176,6 +194,8 @@ Açıklanan nedenlerle, davalı ... şirketinin temyiz isteminin bu yönden de r
 
 ## Yargıtay 11. HD 2022/443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740466900)
+
 Mahallesi ... Caddesi ... Palas No:59/7 Taksim/İSTANBUL adresinde yapıldığı, takip eden toplantının da aynı yerde yapıldığı, daha sonra ... Mahallesi ...
 Caddesi No.127 ... /İSTANBUL adresinde toplantılar yapıldığı, son duruşmanın da bu son adreste 29.03.2019 tarihinde her iki taraf vekilinin katılımıyla yapıldığı ve hüküm verildiği, davacının hakem toplantılarının yapılacağı yerlerden haberdar edilmediğine ve toplantılara katılmasına imkan sağlanmadığına dair bir iddiası bulunmadığı, tahkim yerinin İstanbul olarak hakemlerce belirlenip, farklı adreslerde toplantıların tarafların bilgisi dahilinde yapıldığı anlaşıldığından bu iptal sebebinin de yerinde görülmediği, davacı vekilinin, hakem kurulunun yargılama sırasında tebligatları HMK'nın 438. maddesindeki düzenlemeye rağmen Tebligat Kanunu hükümlerine göre yapmayıp elektronik tebligat yolunu seçtiğini, güvenli elektronik tebligat şeklinde tebligat yapmayıp internet üzerinden tebligatlar yaparak yargılamayı sürdürdüğünü belirterek, HMK'nın 439/2.b maddesi uyarınca, hakem kararının iptaline karar verilmesini istediği, HMK'nın 438. maddesi uyarınca, taraflarca aksi kararlaştırılmamışsa tebligatın, 7201 sayılı Tebligat Kanunu hükümlerine göre yapılacağı, yasal düzenlemenin emredici olmadığı, taraflarca aksinin kararlaştırabileceği, tarafların bu konudaki anlaşmasının açık bir sözleşme
 hükmü şeklinde olabileceği gibi yargılama sürecinde zımni olarak ortaya çıkan bir irade şeklinde de tecelli edebileceği, yargılama süreci boyunca tarafların, hakemlerce yapılan tebligatlara bir itirazlarının olmadığı, tebligat şekliyle ile ilgili bir ihtilafın çıkarılmadığı, temel dilekçelerin iadeli taahhütlü posta yoluyla tebliğ edildiği, tarafların yargılamayla ilgili süreçlerden haberdar olmadıklarına dair bir iddianın da ileri sürülmediği, bu durumda tebligatla ilgili usulsüzlük iddialarının iptal sebebi olarak kabulünün mümkün görülmediği, somut olayda davacının, hakemin veya karşı tarafın yaptığı herhangi bir usul işleminden haberdar olmadığını, böylece hukuki dinlenilme hakkının ihlal edildiğini iddia etmediği, açıklanan bu nedenlerle bu konuda ileri sürülen iptal sebebinin de yerinde görülmediği, davacı vekilinin, hakem kurulunun tahkim sözleşmesi dışında kalan bir konuda karar verdiğini, bu nedenle kararın HMK'nın 439/2.d maddesi uyarınca iptali gerektiğini ileri sürdüğü, davacı vekilinin, karşı tarafın tahkim yargılamasında tahsilini istediği alacağın faturaya dayalı alacak olduğunu, tahkim yargılamasındaki davacının düzenlediği faturanın karşı tarafın kabulünde olduğu,
@@ -187,6 +207,8 @@ değerlendirmelerinin isabetli olup olmadığının iptal davasında denetlenmes
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 3. HD 2021/13365 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/727200100)
 
 Davacı, avukat olduğunu, davalı ... ve diğer tüzel kişi davalılar aleyhine İskenderun 1.
 

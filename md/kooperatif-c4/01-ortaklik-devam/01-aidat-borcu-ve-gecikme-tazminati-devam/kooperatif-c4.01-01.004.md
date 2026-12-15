@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2007/8085 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861177300)
+
 Davada gecikme tazminatı ile birlikte yapı kullanma izin belgesi harcının davalı kooperatifçe yatırılmasına karar verilmesi de istenilmiştir. HUMK’nın 533/4.maddesinde hakemlerin iki tarafın iddialarından her biri hakkında karar vermemeleri bozma nedenleri arasında sayılmıştır. Hakemlerin davacının bu talebi hakkında olumlu veya olumsuz bir karar vermemeleri kabul şekli itibariyle usul ve yasaya aykırı bulunmuştur.
 
 …
@@ -30,11 +32,15 @@ SONUÇ:Yukarıda (1.)bentte açıklanan nedenlerle davalının temyiz isteminin 
 
 ## Yargıtay 15. HD 2007/400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857927700)
+
 Davacı tarafından keşide edilen 15.4.2003 tarihli ihtarnamede yalnızca değer kaybının ödenmesi talep edilmiş, noksan işler bedeli ve gecikme tazminatı yönünden miktar gösterilmek suretiyle bir ödeme talebinde bulunulmamıştır. Bu haliyle ihtarname ancak değer kaybı yönünden temerrüt oluşturmakta, diğer alacaklar yönünden temerrüt oluşturmamaktadır. İhtarname davalı kooperatife 25.4.2003 tarihinde tebliğ edilmiş, tanınan 15 günlük sürenin ilavesiyle temerrüt 10.5.2003 tarihinde oluşmuştur. Davacı değer kaybı alacağı yönünden bu tarihten itibaren faize hak kazanmış ise de dava dilekçesinde 5.3.2004 tespit tarihinden itibaren faiz talep ettiğinden HUMK.m.74 hükmü gereği taleple bağlı kalınarak faize 5.3.2004 tespit tarihinden itibaren hükmedilmesi gerekir. Noksan işler bedeli ve gecikme tazminatı yönünden dava öncesi temerrüt gerçekleşmediğinden bu kalem alacaklar bakımından ise faize dava tarihinden itibaren hükmedilmesi gerekir. Mahkemece faize başlangıç alınan tarihlerin hatalı saptanması doğru olmamış, kararın bu yönden de bozulması gerekmiştir.
 
 SONUÇ: Yukarıda 1.bentte yazılı nedenlerle davalı kooperatifin sair temyiz itirazlarının reddinde. 2,3 ve 4.bentler uyarında kararın temyiz eden davalı kooperatif yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2006/4883 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859770200)
 
 Davacı arsa sahibi 26.06.1992 tarihli kat karşılığı inşaat sözleşmesi gereği kendisine teslimi gereken 3 adet daire için, dairelerin sözleşme gereği teslimi gereken 28.08.1996 tarihinden başlamak üzere 2 daire için dava tarihine kadar, 1 daire için ise teslimin gerçekleştiği 23.07.2000 tarihine kadar kira tazminatı olarak 8.575.000.000 TL.nın yasal faiziyle birlikte tahsilini istemiştir.
 

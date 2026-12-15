@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 17. HD 2023/33 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856117100)
+
 Davalı ... vekili cevap dilekçesinde özetle; davacı ile diğer davalı arasında akdedilen sözleşmenin TBK 26 ve Rekabetin Korunması Hakkındaki Kanun hükümlerine aykırı olduğundan geçersiz olup, geçersiz sözleşmeye dayalı olarak davalıdan alınan kefalet kaydının da hükümsüz olduğunun belirtildiğini, davacının sözleşmeye göre var olduğunu iddia ettiği alacağı zamanaşımına uğramış olduğunu, müvekkilinin ner ne kadar sözleşmede müşterek borçlu ve mütesilsil kefil sıfatı ile alınmış ve bu şekilde müvekkile imzası arttırılmış ise de müvekkilden alınan kafaletin geçersiz olduğunu, yerleşmiş Yargıtay içtihatları uyarınca kefilin kefalet limitinin açıkça belirli olması ve kefilin sorumlu olduğu miktarı açıkça yazması kefalet sözleşmesinin geçerli olabilmesi için aranan koşullar olduğunu açıklanan nedenlerle öncelikle davanın usulden reddine, sonrasında esastan reddi ile kötüniyet tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
 …
@@ -40,6 +42,8 @@ Bu durumda oranlama yapılması, tarafların sözleşmeye yansıyan gerçek irad
 
 ## İzmir BAM 11. HD 2022/1982 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/846119400)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece, dosya üzerinden yapılan inceleme neticesinde, hesap kat ihtarında alacak miktarının 662.030,31 TL gösterildiği, ipotek bedelinin ise 840.000,00 TL olduğu, ihtiyati haciz koşullarının oluşmadığı, kredi borcunun ipotek ile teminat altına alındığı, bu hususun yargılamayı gerektirdiği , İİK 257 vd maddesinde yer alan koşullar oluşmadığı gerekçesiyle ihtiyati haciz isteminin reddine karar verilmiştir.
 
 …
@@ -54,6 +58,8 @@ Böylelikle mahkemece rehinle temin edilmeyen 221.180,40 TL alacak yönünden İ
 İhtiyati haciz isteyen vekilinin istinaf başvurusunun KABULÜ ile İzmir 6. Asliye Ticaret Mahkemesinin 26.10.2022 tarih 2022/1072 D.İş. 2022/1072K sayılı kararının Hukuk Muhakemeleri Kanunu'nun 353/1-b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2022/1930 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842561200)
 
 İlk derece mahkemesince; "...1-Görevli mahkemenin İzmir 6. Asliye Ticaret Mahkemesi olması ve Mahkememizin GÖREVSİZLİĞİ nedeniyle HMK nun 114(1)/c maddesinin yollaması ile HMK nun 115(2) maddesi uyarınca davanın dava şartı yokluğu nedeni ile usulden REDDİNE, 2-HMK'nun 20 (1) maddesi uyarınca karar kesinleştiğinde ve yasal süre içinde istem halinde dosyanın görevli İZMİR 6.
 
@@ -70,6 +76,8 @@ Somut olayda; taraflar arasında ticari nitelikli genel kredi sözleşmelerinin 
 Davacı vekilinin İzmir 7. Asliye Ticaret Mahkemesi'nin 2022/394 Esas - 2022/410 Karar sayılı kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2022/940 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784220800)
 
 Davalılar vekili cevap dilekçesinde; kefaletin şekil koşullarına uygun olmadığını, asıl borçlu şirketin 2013 yılında devredildiğini, devir sebebiyle devreden ortakların sorumluluklarının devamına ilişkin sürelerin geçtiğini, şirket ortağı olarak kefaleti alınan müvekkillerin murisinin sorumluluk süresinin geçtiğini, kefaletin geçersiz olduğunu bildirerek davanın reddini, %20 oranında kötü niyet tazminatına hükmedilmesini istemiştir.
 
@@ -91,6 +99,8 @@ Hal böyle olunca, mahkemece davalılar murisi olan kefilin vefat ettiği tariht
 
 ## İstanbul BAM 43. HD 2021/1432 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709818600)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Dava konusu edilen teminat mektuplarının, müşterek borçlu müteselsil kefili olan ...’ın ölümünden sonra düzenlendiği taraflar arasında çekişme konusu olmayıp, uyuşmazlık, müteselsil kefilin ölümünden sonra düzenlenen teminat mektuplarından mirasçılarının sorumlu olup olmayacakları noktasında toplanmaktadır. Kural olarak kefilin ölümü onun kefalet borcunu ortadan kaldırmaz ve bu borç mirasçılarına geçer.
 
 …
@@ -104,11 +114,15 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacılar vekilinin
 
 ## İstanbul BAM 17. HD 2021/1394 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709748200)
+
 30.01.2017 tarihli bilirkişi raporunda; sözleşmenin 53. sayfasında yer alan bölümde açıkça kefil olunan tutarın 50.000.000.000.-ETL olduğunun davalı el yazı ve imzasının bulunması nedeniyle kefalet limitinin: 50.000.000.000.00 ETL (50.000.00 TL) olduğu, ancak sözleşmenin 1. sayfasında ve Taraflar Kredinin Açılması ve Limiti başlıklı 1. maddesi ile kefillerin bulunduğu 53. sayfada yer alan kefil olunan miktar bölümünde yazı ve rakamla yazılan tutarlar üzerinde oynamalar olduğu, farklı Kalemler ile eklemelerin yapıldığı bu eklemeler yanında paraf ve temlik eden banka yetkililerinin imzasının bulunmadığı. 50.000.000.-ETL ve Elli Milyon yazılı bulunan kısımda çıplak gözle bile fark edilecek tahribatlar yapıldığı, davalı vekilince Grafolog ... tarafından düzenlen 14.07.2014 tarihli özel raporun sonuç bölümünde; " Tetkik konusu ... Bankası Kemerburgaz Şube Müdürlüğü ile ... Ltd. Şti. arasında tanzim edilmiş, üzerinde tarih bulunmayan 50.000,000,000.-ETL değerli Genel Nakdi ve Gayrinakdi Kredi Sözleşmesi fotokopisinin 1 ve 53 sayfalarında bulunan kredi limitiyle ilgili yazı ve rakamların sözleşmenin tanzimi sırasında, (50.000.000)
 
 (ELLİ MİLYON) olarak yazıldığı sonradan farklı evsafta kalemle yukarıda belirtilen ilave ve değişikliklerin yapılması suretiyle miktarın (50.000.000.000)(ELLİ MİLYAR) şekline getirildiği" tespitinin yapıldığı, 50.000.000 ETL'nin kabulü halinde kefalet limitinin 50,00 TL olduğu, 50.000.000.000 ETL'nin kabulü halinde ise kefalet limitinin 50.000,00 TL olduğu, kefalet limitinin 50,00 TL olduğunun kabulü halinde davalının sorumlu olduğu miktarın 50,00 TL Asıl alacak, % 100 temerrüt faiz oranından hesaplanan 10,27 TL Temerrüt faizi ve 0,51 TL Temerrüt faizin % 5 gider vergisi olmak üzere toplam 60,78 TL olduğu, kefalet limitinin 50.00,00 TL olduğunun kabulü halinde ise davalının kefalet limiti içinde kalan 45.234,02 TL asıl alacak, % 100 temerrüt faiz oranından hesaplanan 9.298,10 TL Temerrüt faizi ve 464,90 TL Temerrüt faizin % 5 gider vergisi olmak üzere toplam 54.988,02 TL'den sorumlu olduğu belirtilmiştir. 30.05.2018 tarihli ek bilirkişi raporunda kök rapor aynen tekrar edilmiştir.
 
 ## İzmir BAM 11. HD 2021/1254 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692717800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece duruşma açılarak yapılan inceleme neticesinde, müteveffa ...' nın mirasçılarının mirası reddettikleri, alacaklı banka tarafından mirası red kararının iptali yönünde bir dava açılmadığı, bu sebeple müteveffanın kredi sözleşmesinden kaynaklanan kefalete dayalı borcundan adı geçenlerin yasal sorumlulukları bulunmadığı, ayrıca alacaklı bankanın, borçlu mirasçılarının, miras bırakanın ölümünden önceki beş yıl içerisinde muristen edindikleri mallardan dolayı murisin alacaklılarına karşı sorumlu olduğuna dair herhangi bir iddiasının da bulunmadığı gerekçesiyle, ihtiyati hacze itiraz edenlerin itirazının kabulü ile borçlular ...., .... ve .... yönünden ihtiyati haciz kararının kaldırılmasına karar verilmiştir.
 
@@ -121,6 +135,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacılar vekilinin
 İhtiyati haciz isteyen vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 13. HD 2021/1214 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/679183300)
 
 İLK DERECE MAHKEMESİ KARARI ÖZETİ: Mahkemece, mirasçıların tereke borcundan müteselsilen sorumlu oldukları, davalınında, ....'ın mirasçılarından birisi olduğu, takibe konu borçların tümünün sayacın kaydetmiş olduğu endeks değerlerine göre tahakkuk etmiş normal elektrik borçlarından oluşmakta olduğu, dava konusu abonelikte 02.05.2011 tarihinde .... tarafından ödenmeyen elektrik borçlarının 6111 sayılı yasadan yararlanılarak taksitle ödenmesi için müracaat edildiği, yapılandırma kapsamındaki borçlar ödenmediğinden taksitlendirmenin iptal edildiği, bu arada yapılandırma tarihinden sonra aboneliğe tahakkuk eden tüketime dayalı normal dönem borçlarının da ödenmediği, davalının ....'ın mirasçısı sıfatıyla borçtan sorumlu olduğu her ne kadar davalı, mirasın hükmen reddini talep etmiş ise de; yapılan araştırma ve toplanan delillere göre murisin terekesinin borca batık olmadığı gerekçesiyle davanın kısmen kabulü ile takibin 7.738,23 TL asıl alacak, 2.079,71 TL işlemiş faiz, 374,33 TL işlemiş faiz KDV si olmak üzere toplam 10.192,17 TL üzerinden devamına, fazlaya ilişkin istemin reddine, alacak yargılamayı gerektirdiğinden icra inkar tazminatı talebinin reddine karar verilmiştir.
 
@@ -160,6 +176,8 @@ B)1-Davacı vekili ile davalı ... vekilinin istinaf başvurularının HMK'nın 
 
 ## İstanbul BAM 44. HD 2021/479 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/650231900)
+
 Davacı vekili dava dilekçesi ile; Müvekkili banka ile dava dışı ...a ve Tic. Ltd. Şti arasında imzalanan Genel Kredi Sözleşmesi, ticari kart sözleşmesi ve işletme kart taahhütnamesi gereğince, asıl borçlu şirkete ticari krediler kullandırılarak, kredi mevduat hesabı tahsis edildiğini, borçlu kefil ...ı'nın sözleşmeyi müşterek müteselsil kefil olarak imzaladığını, şirket ve ...nın kullanılan kredileri ödememesi üzerine ihtar gönderildiğini, tahsilat mümkün olmadığından, icra takibi başlatıldığını, ...ı'nın vefatı nedeniyle, İstanbul 3.
 
 …
@@ -173,6 +191,8 @@ Usûl ve yasaya uygun İstanbul 14. Asliye Ticaret Mahkemesi'nin 14/06/2017 tari
 
 ## İstanbul BAM 13. HD 2020/227 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577135200)
+
 Dava, genel kredi sözleşmesinden kaynaklı alacağın tahsili için yapılan takibe itirazın iptaline ilişkindir.
 
 Davacı, davalı ...'ün müteselsil kefil sıfatı ile imzaladığı, diğer davalı ...Taahhüt Hizmetleri ve Dış Tic. A. Ş. ile imzalanan 23/02/2004 tarihli genel kredi sözleşmesine dayalı olarak teminat mektubu düzenlendiğini, teminat mektubunun nakde çevrilmesi üzerine kredi hesabının kat edilerek borcun ödenmesi için asıl borçlu şirkete ihtarname gönderildiğini, ayrıca davalı şirketin iade edilmemiş 5 adet çek yaprağından dolayı gayrı nakdi kredi riski bulunduğunu, bu çek sorumluluk bedellerinin de depo edilmesinin istendiğini, buna rağmen borcun ödenmediğini, davalılar hakkında takip yapıldığını, takibe haksız itiraz edildiğini belirterek itirazın iptalini talep etmiş, mahkemece davanın kısmen kabulüne, davalıların itirazlarının kısmen iptali ile takibin devamına karar verilmiş, karara karşı davalılar istinaf başvurusunda bulunmuştur.
@@ -184,6 +204,8 @@ Davalılar ... ve ... Taahhüt Hizmetleri ve Dış Tic. A.Ş. ayrı ayrı istina
 Buna rağmen mahkemece vadenin dolmadığı dikkate alınmadan davalı müteselsil kefilin takibe itirazının kısmen haksız olduğundan bahisle bu davalı hakkında davanın kısmen kabulüne karar verilmesi hatalı olmuştur. Bu nedenle, davalı ... Yapı Taahhüt Hizmetleri ve Dış Tic. A.Ş. hakkında verilen karar usule uygun istinaf edilmediinden bu davalının istinaf başvurusunun usulden reddine, davalı ... yönünden verilen karar usul ve yasaya aykırı olup, bu davalının ihtarnamenin asıl borçluya tebliğ edilmediğine ilişkin istinaf sebebi yerinde olmakla istinaf talebinin kabulü ile mahkeme kararının davalı ... yönünden kaldırılmasına, ... hakkında açılan itirazın iptali davasının reddine hükmedilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 12. HD 2019/1667 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560707100)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; davacıya davalının imzasının bulunduğu sözleşme aslını sunması için birden fazla kez müzekkere yazıldığı ve süre verildiği ancak sözleşme aslının sunulamadığı bu nedenle imza incelemesi yaptırılamadığı, davacıya davalının murisinin imzasının bulunduğu ve kabul edilmediği sözleşme dışında davalının imzasının bulunduğu başka bir sözleşmenin olup olmadığı sorulduğu ve bulunmadığının beyan edildiği,ibraz edilen sözleşmelerdeki ... ve .... adına atılan tüm imzaların gözle görülür şekilde aynı olduğu, diğer sunulan sözleşmelerdeki davalının murisinin imzasının da kardeşi ... imzası ile aynı olması nedeniyle sözleşmede sehven ... isminin yazıldığının değerlendirildiği, bu nedenlerle davalının İst. ...
 
@@ -198,6 +220,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 13. HD 2019/1489 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/536154700)
+
 Yine Genel Kredi Sözleşmesi’nin imzaların bulunduğu bölümde, müteselsil kefiller Borçlar Kanunu’nun aradığı şekilde kendi el yazıları ile kefaletin türünü, hangi tarihe kadar, ne miktar borç için ve kime kefil olduklarını, ad ve soyadlarını açıkça yazıp imzaladıklarını, Açıklamalar kapsamında, ihtiyati haciz talebinde deliller arasında yerel Mahkemeye sundukları ihtarname, asıl kredi borçlusu ve kefillerin Genel Kredi Sözleşmesindeki adreslerine yani kanuni ikametgah adreslerine gönderildiği, Genel Kredi Sözleşmesi’nin 6.3 Tebligat Adresi maddesindeki hüküm gereği, bu adreslerdeki muhtarlığa tebligat evrakı bırakılmak suretiyle yapılacak her türlü tebligatın geçerli olacağını ve hukuki sonuç doğuracağını, İleri sürerek istinaf başvurusunun kabulü ile, ilk derece mahkemesinin müteselsil Kefiller ... yönünden ihtiyati haciz talebinin reddine dair verilen kararın istinaf yolu ile kaldırılmasına, ihtiyati haciz talebimizin Müteselsil Kefiller ... yönünden kabulüne, yargılama giderleri ve vekalet ücretinin karşı tarafa yükletilmesine karar verilmesini talep etmiştir.
 
 …
@@ -205,6 +229,8 @@ Yine Genel Kredi Sözleşmesi’nin imzaların bulunduğu bölümde, müteselsil
 İstanbul Anadolu 6. Asliye Ticaret Mahkemesi'nin 25/04/2019 tarih ve 2019/361 D.iş 2019/361 Karar sayılı kararının HMK 353/1-b2 maddesi uyarınca borçlular/kefiller ...yönünden KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2018/558 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/408631100)
 
 Davacı vekili, müvekkillerinin müteveffa ...ı'nın yasal mirasçıları olduğunu, murisin ise davalı şirketin vefat ettiği tarihteki ortağı olduğunu, müvekkillerinin 09.07.2014 tarihli adi şirket hisse devri sözleşmesi ile şirkette bulunan hisselerini davalı ...’e devretme konusunda anlaşmaya vardıklarını, bu sözleşmede davalı ...’in şirketin tüm alacak ve borçlarının devraldığını kabul ettiğini, 09.07.2014 tarihli noter hisse devir sözleşmeleri ile hisselerin devredilerek devir işleminin ticaret sicil gazetesinde ilan edildiğini, müteveffanın davalı şirketi idaresi sırasında şirket adına taşıt kredisi kullandığını, şirket hisse devir sözleşmesinde şirket kredilerinin 620.934,65 TL olarak belirtildiğini, müteveffanın kullandığı taşıt kredilerinde lehine ölüm teminatı olarak hayat sigorta poliçelerinin düzenlendiğini, müvekkillerinin hayat sigortalarından dolayı sigorta şirketinden mirasçı olarak almaları gereken hisselerine düşen 168.457,02 TL'nin 18.08.2014 tarihinde davalı şirketin kullandığı kredilerin kapatılması için dain-i mürtehin bankaya ödendiğini öğrendiklerini, davalıların müvekkilleri aleyhine sebepsiz zenginleştiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı
 ile müvekkili ... yönünden şimdilik 1.000,00 TL'nin, müvekkili ... yönünden ise şimdilik 3.000,00 TL'nin davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.

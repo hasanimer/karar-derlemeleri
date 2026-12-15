@@ -44,6 +44,8 @@ Davacı vekilinin istinaf isteminin 6100 sayılı HMK 353/1-b-1 maddesi gereğin
 
 ## İstanbul BAM 14. HD 2024/1625 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1093024100)
+
 Kefalet süresi, en erken kefaletin sona ermesinden bir yıl önce yapılmak kaydıyla, kefilin kefalet sözleşmesinin şekline uygun yazılı açıklamasıyla, azamî on yıllık yeni bir dönem için uzatılabilir." hükmünün düzenlendiği, 6101 sayılı Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkındaki Kanun'un 5. maddesinde ise "Türk Borçlar Kanununun yürürlüğe girmesinden önce işlemeye başlamış bulunan hak düşürücü süreler ile zamanaşımı süreleri, eski kanun hükümlerine tabi olmaya devam eder. Ancak, bu sürelerin henüz dolmamış kısmı, Türk Borçlar Kanunu'nda öngörülen süreden uzun ise, yürürlüğünden başlayarak Türk Borçlar Kanunu'nda öngörülen sürenin geçmesiyle, hak düşürücü süre veya zamanaşımı süresi dolmuş olur." düzenlemesi yer almaktadır. Yargıtay 11. HD'nin 2020/7503 E- 2022/4265 K sayılı, 31/05/2022 tarihli emsal karar içeriğinde de belirtildiği üzere; Türk Borçlar Kanunu ile hak düşürücü süre veya özel bir zamanaşımı süresi ilk defa öngörülmüş olup da başlangıç tarihi itibarıyla bu süre dolmuşsa, hak sahipleri Türk Borçlar Kanunu'nun yürürlüğe girdiği tarihten başlayarak bir yıllık ek süreden yararlanırlar.
 Ancak bu ek süre, Türk Borçlar Kanunu'nda öngörülen süreden daha uzun olamaz. Kefaletteki on yıllık hak düşürücü süre ilk kez 6098 sayılı TBK'nın 598. maddesiyle getirilmiş olup, davaya konu kredi sözleşme ve kefaletnamenin 08.03.2020 tarihli tarihli olduğu ihtilafsızdır. Dosya içindeki bilgi ve belgeler birlikte değerlendirildiğinde, davalılar hakkında önce devreden banka tarafından 13.03.2001 tarihinde ... icra müdürlüğünün ... E sayılı dosyasında icra takibi başlatılmış, sonrasında ise davalılar hakkında eldeki dava konusu 26/06/2013 tarihinde İstanbul ... İcra Müdürlüğünün ... esas sayılı dosyasından davalılar hakkında genel haciz yolu ile yeniden takip başlatılmıştır. Somut olayda, kredi kefalet tarihinin 08.03.2020 yılı olduğu dikkate alındığında ve dava konusu takibin daha önce başlatılan takip sonrasında yeniden temlik alacaklısı tarafından 26/06/2013 tarihinde İstanbul ...
 
@@ -55,6 +57,8 @@ Kabule göre de, ilk derece mahkemesince davalı asıl borçlu yönünden 09.06.
 KARAR:Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.a.6 maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## Kayseri BAM 6. HD 2024/1519 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046044200)
 
 Dosyaya sunulan 31.07.2023 tarihli bilirkişi raporunun sonuç ve kanaat kısmında "kefil imzalarında imzaların oluşturulma şekli, baskı, fulaj işleklik özellikleri dikkate alındığında kefil imzalarının da ...'in çizim alışkanlıkları ile uyumlu olduğu görülmekle, borçlu imzasında olduğu gibi kefil imzasının da ...'in eli ürünü olduğu kanaatine varılmıştır" şeklinde tespit yapıldığını, ... bakımından dosyada verilen davanın kabulü kararını kabul anlamına gelmemek kaydı ile bilirkişi tarafından yapılan bu tespit ile ...'in eşi ... yerine imza attığı sabit hale geldiğini, müvekkilin ..., davacı ...'in kendisine olan borcu için kefilli bir senet vermesini istediğini, bunun üzerine ..., müvekkilin talebini kabul ederek icra takibine konu bonoyu hazırlayarak müvekkile verdiğini, dolayısı ile bono üzerindeki imzalar müvekkilin huzurunda atılmadığını, müvekkile karşı yana duyduğu güven ile bonoyu ...'den teslim aldığını, davacı ... hileli bir şekilde, müvekkili kandırmak amacı ile eşi ...'in imzasını attığı tarafa karşı yanın İcra Hukuk Mahkemesi'nde ve huzurdaki davada yapılan bilirkişi incelemesi sonucu öğrenildiğini, ... bu eylemi ile TCK bağlamında resmi evrakta sahtecilik ve sair diğer
 suçları da müvekkile karşı işlendiğini, şikayet hakkını şimdilik saklı tuttuğunu, yerel mahkeme tarafından davacı ... bakımından davanın kabulünün yanısıra " davalının senedin lehtarı olarak bu davacı adına atılan imzanın bu davacıya ait olup olmadığını bilebilecek durumda olması gerekçesiyle " İİK'nun 72/5 maddesi uyarınca dava değeri olan ve harçlandırılan 590.082,19-TL'nin takdiren %20'si oranında tazminatın davalıdan alınarak davacı ...'e ödenmesine karar verdiğini, dava konusu bono üzerindeki imzaların müvekkil huzurunda atılmadığını, yerel mahkeme tarafından bu konuda hiç bir araştırma yapılmaksızın kambiyo senetlerinde borçluların imzalarının alacaklının huzurunda atılması gibi bir kural olduğu varsayımı yapıldığını, müvekkilin bono üzerindeki ... hanesine atılmış imzanın ona ait olduğunu bilmesi gerekirdi varsayımı ile iyi niyetli olan müvekkil aleyhine tazminata hükmedildiğini, davacı ...'in hileli bir şekilde, müvekkili kandırmak amacı ile eşi ...'in imzasını attığı tarafça karşı yanın icra hukuk mahkemesi'nde ve huzurdaki davada yapılan bilirkişi incelemesi sonucun öğrenildiğini, somut olayda aslında kötü niyetli olan ve hileli davranışa başvuran kişi davacı ... iken
@@ -84,6 +88,8 @@ BSMV olmak üzere toplam 923.842,03-TL'den, davalı ...'nın 899.284,70-TL asıl
 
 ## İstanbul BAM 12. HD 2024/1487 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1081821200)
+
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takibine yapılan itirazın iptali istemine ilişkindir.
 
 …
@@ -96,6 +102,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 14. HD 2024/1486 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082142100)
+
 15.11.2013 tarihinde Genel Nakdi ve Gayri Nakdi Kredi Sözleşmesi, (GNGNKS) imzalandığı; davalı ...'in 15.11.2013 tarihli Genel Kredi Sözleşmesi'ni 170.000,00 TL limitli müteselsil kefil olarak, imzaladığı, 24.01.2014 tarihinde limitin 670.000 TL, 15.05.2014 kefalet tutarında artış ile 2.775.000,00 TL limitli, müteselsil kefil olarak, imzaladığı, davalı ...'in 15.11.2013 tarihli Genel Kredi Sözleşmesi'ni 170.000,00 TL limitli, müteselsil kefil olarak, imzaladığı, 24.01.2014 tarihinde limitin 670.000 TL, 15.05.2014 tarihinde kefalet tutarında artış ile 2.775.000,00 TL limitli, müteselsil! kefil olarak, imzaladığı, davalı ...'in 15.11.2013 tarihli Genel Kredi Sözleşmesi'ni 170.000,00 TL limitli, müteselsil kefil olarak, imzaladığı, 24.01.2014 tarihinde limitin 670.000 TL, 15.05.2014 tarihinde kefalet tutarında artış ile 2.775.000,00 TL limitli, müteselsil kefil olarak, imzaladığının görüldüğü, dava dosyasına sunulan belgeler içerisinde yukarıda belirtilen sözleşmeler dışında taraflar arasında imzalanan sözleşme veya ürün talep formunun görülmediği, davacı bankanın 21.071,80 TL matrah üzerinden, takip tarihinden itibaren borç tamamen ödeninceye kadar takipte yıllık % 40,00 temerrüt
 faizi ve faizin gider vergisini talep edebileceği belirtilmiştir.Mahkemece, davanın kısmen kabulüne karar verilmiştir.Taraflar arasında, genel kredi sözleşmesinin varlığı ve genel kredi sözleşmesinde davalıların müştereken ve müteselsilen kefil olarak yer aldıkları konusunda uyuşmazlık mevcut değildir. Dava İİK 67.maddesinde düzenlenen itirazın iptali davasıdır. İtirazın iptali davasının görülebilmesi için borçlulara usulüne uygun ödeme emrinin tebliği ile birlikte borçlunun ödeme emrine karşı yasanın belirlediği süre içerisinde usulüne uygun şekilde itiraz etmesi gerekmektedir. Somut davada, icra müdürlüğünün mahkemeye vermiş olduğu cevabı yazıdan da anlaşıldığı üzere, davalılardan ...'e ödeme emrinin tebliğ edilemediği, vekaletname sunulmadığı ve takibin devamına karar verilmiş olduğu anlaşılmaktadır.
 
@@ -106,6 +114,8 @@ faizi ve faizin gider vergisini talep edebileceği belirtilmiştir.Mahkemece, da
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin davalılar vekilinin istinaf başvurularının ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 43. HD 2024/1477 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088252500)
 
 Dava; taraflarca akdedilen Borç Tasfiye Protokolün zorla imzalatılması nedeniyle uğranılan zararın tazmini istemine ilişkindir.
 
@@ -119,6 +129,8 @@ Davacı tarafın protokolün zorla imzalatıldığı yönündeki iddialarını i
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/1344 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068499900)
 
 Davacı vekili dava dilekçesinde özetle; davalı kardeşlerin ...
 
@@ -151,6 +163,8 @@ Davalı vekilinin istinaf başvuru talebinin ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2024/1289 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049883300)
+
 Davacı vekili dava dilekçesi ile; Davacı ... T.A.Ş. ... ... Şubesi'nce davalı kredi asıl borçlusu ...
 
 …
@@ -172,6 +186,8 @@ Somut olayda, davacı banka ile davalı ... Doğalgaz Soğ. Ve Isıt. Mak. Müh.
 olduğu anlaşılmıştır.
 
 ## İzmir BAM 20. HD 2024/1256 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066933900)
 
 Davalılar vekili cevap dilekçesinde özetle; 06.06.2012 tarihli kredi sözleşmesine konu borç müvekkili şirket tarafından kapatıldığını ve sonraki tarihlerde farklı risk numaraları ile müvekkili şirkete çok sayıda kredi kullandırıldığını, bu nedenle borcun kabul edilmesinin mümkün olmadığını, müvekkili ...'in evvelce asıl borçlu şirket ...
 
@@ -208,6 +224,8 @@ Maddesi gereğince dava konusu kredi alacağının tahsilinde davalı müteselsi
 Asıl ve birleşen davada davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2024/1189 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1090567700)
 
 Mahkemece; davalının icra idaresinin yetkisine itiraz ettiği ve ikametgahının Yahyalı olduğu, Yahyalı icra dairelerinin yetkili olduğundan, genel kredi sözleşmesinde yetkiye dair anlaşma maddesi dava dışı asıl borçlu tacir olmadığından ve geçerli olamayacağından, usule uygun bir takip bulunmadığından davanın usulden reddine karar verilmiştir.
 

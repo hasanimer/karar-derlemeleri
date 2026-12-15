@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2020/1082 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579795600)
+
 Dava, kooperatif genel kurul kararının iptali istemine ilişkindir.
 
 …
@@ -37,6 +39,8 @@ Taraflar arasında, davacıların, daha önceden Kooperatifte yönetim kurulu ba
 genel kurul kararları ile de kabul edilebilir “ ifadelerine yer verilmiştir. Somut davada olduğu gibi, konut yapı kooperatiflerinin amacı, tip ana sözleşmenin 6/1. bendinde, kooperatifin amacının ortaklarının konut ihtiyaçlarını karşılamak olarak belirtilmiştir. Yani kooperatife taşınmaz ( konut veya işyeri ) edinmek amacı ile ortak olunur. Doğaldır ki ortak, sahip olacağı taşınmaz karşılığı bazı ödemeler yapacaktır. Uygulamada, kooperatif ile ortak arasındaki anlaşmazlıklarının çoğunluğunun ödemelere ilişkin olduğu görülmektedir. Parasal yükümlülük, kooperatife karşı her türlü akçeli yükümlülüğü ifade etmektedir. Kooperatif amacının gerçekleşebilmesi için üyelerinin yükümlülüklerini yerine getirmesi beklenen bir sonuçtur. Ancak, bu yükümlülüğünün yerine getirtilmesi için alınan kararların, kanuna, ana sözleşme hükümlerine ve iyi niyet esaslarına aykırı olmaması gerekir. Aksi halde, 1163 sayılı Kooperatifler Kanunun 53. maddesi kapsamında genel kurul kararının iptali sonucu doğabilecektir. Somut olayda, davalı kooperatifin almış olduğu genel kurul kararları, genel kurul kararlarının iptaline dair verilen kararlar ve özellikle gecikme zammını ödeyen üyelerin varlığı karşısında …
 
 ## İstanbul BAM 17. HD 2020/805 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577383100)
 
 Dava, dava dışı kooperatifteki 1/2 pay devrine dair sözleşme kapsamında öncelikle, davalıya ait kooperatif hissesinin tesciline, olmadığı takdirde sözleşme kapsamında ödenen bedelin tahsili istemidir.
 
@@ -56,6 +60,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere, 1- Davalının istinaf ba
 
 ## İstanbul BAM 17. HD 2020/800 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577300300)
+
 Dava, sigorta hasar bedelinin rücuen tahsili amacı ile başlatılan icra takibine karşı itirazın iptali istemine ilişkindir.
 
 …
@@ -68,6 +74,8 @@ Davanın TTK 1472. maddeden kaynaklanmış olması nedeniyle halefiyet ilkesi di
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın istinaf başvurusunun esasa ilişkin sebepler incelenmeksizin KABULÜNE, 2- Bakırköy 6. Asliye Ticaret Mahkemesinin 2018/1051 Esas, 2019/311 Karar 25/03/2019 tarihli kararının HMK'nın 353/1.a.3 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2020/355 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620389600)
 
 Kooperatifi olarak kayıtlı olduğu, TTK'nun 3, 4 ve 5 maddeleri gereğince davacının iş yeri zararı ile ilgili kooperatif ve güvenlik şirketi aleyhine açtığı tazminat davasının ticari nitelikte olduğundan ve bu dava itibari ile mahkememiz görevli olacağından görev itirazının reddine,''dair ara karar oluşturulduğu anlaşılmaktadır. Sınırlı sorumlu ...Kooperatifinin ana sözleşmesinin 6. Maddesinde kooperatifin amacının ortakların sahibi bulunduğu iş yerleri ile kooperatifin mülkiyet ve tasarrufunda bulunan genel hizmet tesisleri ve ortak kullanım alanlarının müşterek ihtiyaçlarını karşılamak, mülkiyetinde olan ortak ve genel hizmet tesislerinin işletilmesini sağlamak, 634 sayılı Kat Mülkiyeti Kanununa göre yetki verildiğinde site yönetimini üstlenmek siteyi geliştirmek ve güzelleştirmek , kooperatifin yurt içinde ve yurt dışında etkin ve yaygın tanıtımını yaptırmak olduğu, bu amaçla;
 Kat Mülkiyeti Kanununa göre oluşan Kat Malikleri Kurulu veya alt kurullarınca yönetici seçilmesi halinde, anılan kanun hükümlerine göre yöneticilik görev ve yetkilerini kullanarak siteyi yönettiği, sitede yer alan iş yerlerinin site yönetim planı hükümlerine göre kullanılmasını sağladığı, site yönetim planını uyguladığı belirtilmektedir. 634 sayılı Kat Mülkiyeti Kanunu'nun 19. maddesinde, her kat malikinin anagayrimenkule ve diğer bağımsız bölümlere, kusuru ile verdiği zarardan dolayı diğer kat maliklerine karşı sorumlu olduğu hüküm altına alınmıştır. Aynı Kanun'un Ek 1. maddesinde ise, kat mülkiyetinden kaynaklanan her türlü uyuşmazlığın değerine bakılmaksızın Sulh Hukuk Mahkemesi'nde çözümleneceği öngörülmüştüSomut olaya bakıldığında; davacının kullanımında olan işyeri ile davalı ....
@@ -86,6 +94,8 @@ Konya ... ASLİYE Ticaret Mahkemesince ise; dava konusu olayda tapunun dava önc
 Kooperatif ile ortağı arasındaki ortaklık ilişkisi 1163 Sayılı Kanunda düzenlenmiş olup Kanunun 99. Maddesine göre "Bu kanunda düzenlenen hususlardan doğan hukuk davaları ticari dava sayılır." Kooperatif üyelik devri sözleşmeleri şekil şartına bağlı olmadığı gibi bu devir niteliği itibariyle herhangi bir b.bölüm satışı yada satış vaadi değildir.
 
 ## İstanbul BAM 45. HD 2020/252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615342900)
 
 İLK DERECE MAHKEMESİ KARARI İstanbul Anadolu 2. Asliye Ticaret Mahkemesinin 2020/26 E.
 
@@ -107,6 +117,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 
 ## İstanbul BAM 45. HD 2020/44 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601436600)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, birleşen 2 Asliye Ticaret Mahkemesinin 2010/513 esas sayılı dosyanın davacılarından ... ve ... davadan feragat ettiğinden bu davacılar yönünden feragat nedeniyle davanın reddine, asıl ve birleşen davalardaki diğer davacılar yönünden davanın kısmen kabulü ile davalı kooperatifin 27/06/2010 tarihli genel kurulunda alınan 4, 9 ve 11. maddesi kapsamındaki kararların kanuna, ana sözleşmeye ve iyi niyet kurallarına aykırı olduğu kanaatine varılarak iptaline diğer kararların iptali gereken bir hususun bulunmadığından talebin reddine karar verilmiştir.
 
 …
@@ -123,6 +135,8 @@ Bu nedenle mahkeme kararında belirtilen daha önceki genel kurulun kapsamında 
 HÜKÜM: Gerekçesi Yukarıda Açıklandığı Üzere 1-Dosya kapsamı ve delil durumuna göre davalı kooperatif vekili ile asıl davadaki davacı ...'nın istinaf başvurularının HMK 353/1-b bendi gereğince esastan REDDİNE, 2- Birleşen İstanbul 2. Asliye Ticaret Mahkemesinin 2010/513 esas sayılı dosyasındaki davacılar vekilinin istinaf başvurusunun KISMEN KABULÜ İLE, HMK' nın 353/1-b-2 bendi uyarınca İstanbul 2. Asliye Ticaret Mahkemesinin 2014/322 Esas, 2017/595 Karar ve 04/05/2017 tarihli kararının KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE …
 
 ## İstanbul BAM 17. HD 2019/1055 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/509575100)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, dosyaya sunulan belge ve kayıtlarla birlikte bilirkişi heyetinin düzenlemiş olduğu 23/01/2012 tarihli bilirkişi raporlarında, davacıların davalı ...Yapı Kooperatifi ortağı oldukları, davacıların diğer davalılar ile herhangi bir akdi ilişkilerinin bulunmadığı, davalı...yönünden tescil ve alacak taleplerinin davanın erken açılması nedeniyle henüz doğurmadığına ilişkin beyanın yeterli görülerek hükme esas alındığı, her ne kadar yargılama aşamasında İstanbul Anadolu 9.
 
@@ -147,6 +161,8 @@ Konya ... Asliye Ticaret Mahkemesi ise; davanın kooperatifler kanununda düzenl
 Somut olayda, muvazaa nedeniyle davaya konu yapılan taşınmazın 28.12.2012 tarihinde yapılan ferdileşme suretiyle satış işleminin cebri icra yoluyla alacağın tahsiline yetki vermek suretiyle iptali talep edildiği, davacı ile davalı kooperatif arasında daha önce üyelik ilişkisi bulunuyor ise de dava tarihinde üyelik ilişkisinin sona erdiği ve davacının ödediği üyelik bedellerinin tahsili için icra takibi başlattığı, davalı kooperatifin yukarıda belirtilen tarihte yaptığı tasarrufu işlemin mal kaçırmaya yönelik olduğu iddiasının ileri sürüldüğü, TBK'nın 19. ve İİK'nın 277. ve devamı maddelerine dayalı tasarrufun iptali davasının Asliye Hukuk Mahkemesinde görülmesi gerektiği anlaşıldığından, Konya ... Asliye Hukuk Mahkemesi'nin yargı yeri olarak belirlenmesine karar vermek gerekmiştir.
 
 ## İstanbul BAM 17. HD 2019/650 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/496407400)
 
 İLK DERECE MAHKEMESİ KARARI;İlk derece mahkemesince, davacının 8588,36 TL takipten doğan istirdat alacağı ve 4,501,47 TL aidat iade alacağı bulunduğu gerekçesiyle davanın kabulüne karar verilmiştir.
 

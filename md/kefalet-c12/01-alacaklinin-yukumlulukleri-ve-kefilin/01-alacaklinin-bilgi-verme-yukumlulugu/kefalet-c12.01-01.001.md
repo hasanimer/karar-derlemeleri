@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2013/10701 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/535804300) ⚠ Bedesten künyesindeki karar tarihi (10.06.2013) metindeki hüküm tarihiyle (15.07.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Mahkemece toplanan deliller ve dosya kapsamına göre; aynı ihtarname ile alacağın asıl borçlu ve kefillerden talep edilmesinin TBK'nın 586/1. maddesinde yer alan yasal düzenlemeye aykırı olduğu, davalı kefil yönünden alacağın henüz istenebilir olmadığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
 Davacı banka 13.07.2012 tarihli ihtarname ile kredi borçlusu müteselsil kefilin belirtilen borcun 1 gün içinde ödenmesini istemiştir. Verilen sürede kredi borcunun ödenmemesi üzerine, borcu ... A.Ş. ve müteselsil kefiller aleyhine takibe geçilmiş, müteselsil kefillerden ...'nin itirazı üzerine takip durmuştur.
@@ -33,6 +35,8 @@ Oysa takip ve dava konusu sözleşmede bu yönde bir hüküm bulunduğu iddia ve
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## İstanbul BAM 13. HD 2024/328 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998398300)
 
 Her ne kadar Mahkemece genel kredi sözleşmesine ilave edilen madde hükmüne dayanılarak yazılı şekilde hüküm kurulmuş olsa bile, genel kredi sözleşmesinde imzası bulunan, fakat kredi kartı sözleşmesinde imzası bulunmayan kefili, sorumluluk altına sokacak biçimde yorumlanamaz …
 
@@ -54,6 +58,8 @@ Asliye Ticaret Mahkemesince verilen 2017/938 E. ve 2021/313 K. sayılı, 19/04/2
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı ...'in istinaf başvurusunun 6100 Sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2023/1299 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/928948900)
 
 Davalı vekili cevap dilekçesinde özetle; Asıl borçlu firmada ortaklığının bulunmadığını, ortaklığının eski döneme ait olduğunu ve banka ile de doğrudan ticari ilişkisinin bulunmadığını, ticari kredi sözleşmesinde borçlu değil kefil olarak yer aldığını, şirketteki hisselerini 18.12.2019 tarihinde devrettiğini, davacı bankaya Kayseri 9. Noterliğinin ... tarih ve ... yevmiye nolu istifanamesi gönderilmek suretiyle hisse devri ve kefillikten istifa edildiğinin bildirildiğini, Banka tarafından sözleşmenin kat edilmediğini ihtarname gönderilmediğini, uygulanan faiz başlangıç tarihinin hatalı olduğunu, beyan ederek davanın reddine karar verilmesi talep edilmiştir.
 
@@ -79,6 +85,8 @@ Maddesi hükmüne göre ödeme planına bağlı taksitler halinde kullandırıla
 
 ## İstanbul BAM 13. HD 2022/1187 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798836200)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesinin 01/06/2022 tarih ve 2021/138 D.İş.
 
 …
@@ -96,6 +104,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-İhtiyati hacze itiraz edenin istin
 
 ## İstanbul BAM 13. HD 2022/171 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725249800)
+
 Dava, teminat mektubu komisyon alacağından kaynaklanan alacağın tahsili için başlatılan icra takibine itiraz üzerine açılan itirazın iptali istemine ilişkindir.
 
 …
@@ -108,6 +118,8 @@ Maddesindeki düzenlemenin asıl borçluya ilişkin olduğu ve kefilleri kapsama
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 Sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2020/413 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571611000)
 
 Bankası' na olan 5.000,00 TL 31/07/2019 tarihine kadar ödeyeceğini vaat etmiş kefaletler konusunda herhangi bir vade belirlememiştir. 28.02.2018 tarihinde kabul edilerek, 15 Mart 2018 tarihli Resmî Gazetede yayınlanarak yürürlüğe giren, “İcra Ve İflas Kanunu ve Bazı Kanunlarda Değişiklik Yapılması Hakkında Kanun'un 13 vd maddelerinde, 2004 sayılı İİK ‘nun “ Konkordato İle Sermaye Şirketleri ve Kooperatiflerin Uzlaşma Yoluyla Yeniden Yapılandırılması “ üst başlığını taşıyan on ikinci babında değişiklikler yapılmış, İflasın ertelenmesi kaldırarak konkordato yeni bir içeriğe kavuşturulmuştur. Geçici mühlet başlığını taşıyan 287/1. Fıkrada, mahkemenin konkordato talebi üzerine 286. maddede belirtilen belgelerin eksiksiz olarak mevcut olduğunu tespit ettiğinde derhal geçici mühlet kararı vereceği ve 297’ nci maddenin ikinci fıkrasındaki haller de dahil olmak üzere borçlunun malvarlığının muhafazası için gerekli gördüğü bütün tedbirleri alacağı düzenlenmiştir.
 Yasanın 288/1. fıkrasında, geçici mühletin, kesin mühletin sonuçlarını doğuracağına yer verilmiş, İİK 294. maddesinde, kesin mühletin alacaklılar bakımından sonuçları, 297. maddesinde ise, kesin mühletin borçlu bakımından sonuçlarına ilişkin düzenleme yer almıştır. Kanun koyucu, 7101 sayılı Kanunda, uygulama alanını genişleterek konkordatoyu, borçlarını vadesi geldiği halde ödeyemeyen veya vadesinde ödeyememe tehlikesi altında bulunan herhangi bir borçlunun, vade verilmek veya tenzilat yapılmak suretiyle borçlarını ödeyebilmek veya muhtemel bir iflastan kurtulabilmek için başvurabileceği bir hukuki çare olarak betimlemiştir. İİK 285. maddesinde konkordato talebi düzenlenmiştir. Konkordato öncelikle borçlu tarafından talep edilmektedir. Borçlu ise, iflasa tabi olan veya olmayan bir gerçek veya tüzel kişi olabilmektedir. 15.03.2018 tarihli Resmî Gazetede yayınlanarak yürürlüğe giren 7101 sayılı Kanunun 65. maddesi ile, 2004 sayılı İcra ve İflas Kanunun 179/a, 179/b, 179/c, 298/a ve 329/a maddeleri yürürlükten kaldırılmıştır.

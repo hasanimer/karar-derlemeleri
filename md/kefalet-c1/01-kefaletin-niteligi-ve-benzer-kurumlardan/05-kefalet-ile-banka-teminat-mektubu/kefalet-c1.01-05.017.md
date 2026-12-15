@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2023/1106 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964642700)
+
 …
 
 : Dava, genel kredi sözleşmesine dayalı gayri nakdi kredi alacağının depo edilmesi, nakde dönüşmesi halinde ise tahsili davasıdır. İstinafa gelen uyuşmazlık temelde, davalı kefilin teminat mektubu verilmesi ile oluşan gayri nakdi risk nedeniyle, meri teminat mektubu bedellerini depo sorumluluğu olup olmadığı ve dava sırasında tazmin edilen teminat mektubu bedellerinin tahsiline karar verilmesinin gerekip gerekmediği noktasındadır. Genel nakdi ve gayrinakdi kredi sözleşmelerinin imzalanmasından sonra dava dışı asıl borçlu ... Tic. A.Ş. lehine davacı banka tarafından gayrinakdi kredi olarak 05.01.2011 tarihli, ... no'lu, 165.000,00 TL bedelli, 23.06.2011 tarihli, ... no'lu, 92.000,00 TL bedelli, 29.12.2011 tarihli, ... no'lu, 275.000,00 USD bedelli ve 24.04.2012 tarihli, ... no'lu 100.000,00 TL bedelli teminat mektupları verilmiştir. Davacı tarafça, teminat mektubu bedellerinin bankada faiz getirmeyen bir hesapta depo edilmesine, teminat mektupları bedellerinin tazmin edilmesi halinde; tazmin edilen bedelin tazmin tarihinden itibaren işleyecek temerrüt faizi, faizin gider vergisi ve masrafları ile birlikte tahsil edilmesine karar verilmesi istemiyle eldeki dava açılmıştır.
@@ -31,6 +33,8 @@ Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtile
 KARAR:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2023/989 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915576000)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın ... ... Şubesi ile borçlu ... .....arasında genel ... sözleşmesi imzalandığını, davalı şirkete ... kullandırıldığını, diğer davalılar ... ... ve ... ...'nün aynı limitle sözleşmenin müteselsil kefili olduklarını, kredilerin zamanında ödenmemesi üzerine Beşiktaş 17. Noterliğinin 17/01/2018 tarih ve ... yevmiye no'lu ihtarnamesi ile hesabın kat edildiğini, kat ihtarına rağmen borcun ödenmemesi üzerine alacağın tahsiline yönelik olarak ...
 
@@ -50,6 +54,8 @@ A)1-Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereği
 
 ## Ankara BAM 21. HD 2023/865 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910454300)
+
 Davalılar ... vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, davanın zamanaşımına uğradığını, müvekkillerinin hukuka aykırı eylemlerinin bulunmadığını ve ibra edildiğini, dava konusu işlem zamanında memur statüsünde çalıştıklarını bu nedenle davanın reddini istemiştir.
 
 …
@@ -64,6 +70,8 @@ davalıların herhangi bir kusurlarının ve sorumluluğunun bulunmadığı, …
 
 ## İstanbul BAM 14. HD 2023/813 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/903240600)
+
 Sözleşmenin 8. maddesinde, faiz, komisyon, vergi ve diğer yükümlükler başlığı altında düzenlemenin yer aldığı, düzenlemenin tamamında kredi müşterisi ile ilgili hususlara yer verildiği 8.7 maddede müşterinin kredi sözleşmesinin verilen veya verilecek her türlü teminatlarla ilgili işlemlerin gerektirdiği ve gerektireceği her türlü masrafların halen mevcut veya ileride konulacak gider vergisiyle diğer her türlü vergi, resim ve harçlarla tarh edilebilecek cezalarının, sigorta pirim ve masraflarının bunlardan meydana gelebilecek artışların kendisine ait olacağını, bunları ödeyeceğini kabul ettiğine yer verildiği, 11.maddede kredinin teminat karşılığı kullandırılması başlığı altında düzenlemelere yer verildiği, düzenlemede yine müşteri ile banka arasındaki hususların yer aldığı, müşteri edimlerinin bulunduğu sözleşmenin 13.maddesinde ise bankanın nakit depo edilmesini ve ek teminat verilmesini isteme yetkisi başlığı altında 13.1.maddede bankanın dilediği her zaman kullandırılan kredi karşılığında müşterinin borçlarından gerekli gördüğü kısmına teminat olmak üzere tayin edeceği miktarda nakdin depo edilmesini isteyebileceği tazmin edilmemiş teminat mektuplarından, kontrgarantilerden veya
 diğer garantilerden doğacak alacakları için bankaya rehnedilmiş olduğu bankanın alacağını mahsup edebileceğinin belirtildiği, sözleşmenin 20. maddesinde kefalet başlığı ile sözleşmenin sonunda imzası bulunan kefil veya kefillerin bankanın müşteri lehine verdiği teminat mektubu veya diğer gayrinakdi kredileri belirtilen miktara kadar müteselsil kefil olarak tekeffül edecekleri, kefalet miktarına ana paranın faizi, ana para akdi faizler için hesaplanacak temerrüt faizi komisyon her türlü masraflar ve vekalet ücreti ilave edileceği, kefilin sorumluluğunun bütün bu hususları kapsayacağının 1.bentte belirtildiği, maddenin 20/13.son bendinde kefilin banka ile genel kredi sözleşmesinin 13.maddesinin ve kefalet niteliğine aykırı olmayan diğer maddelerinin tamamının kendi hakkında da aynı uygulanmasını taahhüt ettiğini kabul ettiği ifadesine yer verildiği, teminat mektubuna dair mektup bedelinin depo edilmesi ile ilgili olarak açıkça bir düzenlemeye yer verilmediği anlaşılmıştır.
 
@@ -74,6 +82,8 @@ Açıklanan bu gerekçelerle, HMK'nın 353/1.a.6 maddesi uyarınca dosya üzerin
 KARAR: Yukarıda açıklanan gerekçelerle: 1-HMK'nın 353/1.a.6. maddesi uyarınca, esasa ilişkin istinaf sebepleri incelenmeksizin, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## Ankara BAM 21. HD 2023/786 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/907241100)
 
 Davalı vekili cevap dilekçesinde özetle; yetki itirazında bulunarak müvekkillerinin usulüne ve hukuka uygun bir şekilde temerrüde düşürülmediğini, talep edilen faiz miktarının fahiş olduğunu, bankanın çek yaprakları için ancak asgari ödeme yükümlülüğünün ödenmesi halinde müvekkillerine müracaat edilebileceğini, davacı bankanın ise başlatılan icra takibinde 182 adet çek için depo talebinde bulunduğunu, temerrüt şartlarının gerçekleşmeden haksız ve hukuka aykırı olarak dava konusu icra takibinin başlatıldığını ileri sürerek davanın reddini istemiştir.
 
@@ -95,6 +105,8 @@ işlemiş akdi faiz BSMV 257,06TL, işlemiş temerrüt faiz 13.031,56 TL, temerr
 
 ## İstanbul BAM 13. HD 2023/617 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881402700)
+
 İlk derece mahkemesi tarafından davacının teminat mektubu komisyon bedeli alacağı yönünden davanın kısmen kabulü ile 1.526,62 TL asıl alacak yönünden davalıların takibe itirazının iptaline, teminat mektubu depo bedeli bakımından davanın konusuz kaldığı için karar verilmesine yer olmadığına karar verilmiştir. İstinaf önüne gelen uyuşmazlık; davacının takip ve dava tarihi itibariyle, konusuz kalan teminat mektubu depo talebi yönünden haklılık durumuna göre davalılardan nispi vekalet ücreti talep edip edemeyeceği, yine teminat mektubu bedeli üzerinden davalılar aleyhine inkar tazminatına hükmedilip edilemeyeceği hususundadır. Mahkeme kararlarının neleri kapsaması gerektiği HMK'nin 297. maddesinde düzenlenmiştir. Ayrıca Anayasa’nın 141. maddesi “Bütün mahkemelerin her türlü kararları gerekçeli yazılır” hükmünü amirdir. Anılan HMK'nın 297/1-c maddesinde, hükmün, iki tarafın iddia ve savunmalarının özetlerini, anlaştıkları ve anlaşamadıkları hususları, çekişmeli vakıalar hakkında toplanan delilleri, delillerin tartışılması ve değerlendirilmesini, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebepleri de kapsaması gerektiği öngörülmüştür.
 Kararlarda bulunması gereken gerekçeler sayesinde taraflar, hükmün hangi maddi ve hukuki sebebe dayandırıldığını anlayabilecekleri gibi, karar aleyhine kanun yoluna başvurulduğunda da kanun yolu incelemesi bu gerekçe ve hüküm sonucuna göre yapılabilecektir. İstinaf Kanun Yoluna tabi olan mahkeme kararının HMK’nin 297. maddesine uygun ve denetime elverişli gerekçeli biçimde oluşturulması gerekmekte olup anılan niteliklere uygun olmayan kararlar Anayasa'nın 2. maddesinde düzenlenen hukuk devleti ilkesini, HMK'nın 27. maddesinde düzenlenen hukuki dinlenilme hakkını ve Avrupa İnsan Hakları Sözleşmesi'nin 6. maddesinde düzenlenen adil yargılanma hakkını ihlal edecektir. HMK 297/1-c ve 297/2. maddesi uyarınca taleplerden her biri hakkında ne hüküm verildiği ve gerekçesinin açıklanması gerekmektedir.
 
@@ -105,6 +117,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacının istinaf başvurusunun KA
 
 ## İstanbul BAM 13. HD 2023/611 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881405900)
+
 Genel kredi sözleşmesinin temerrüt faizine ilişkin 22. maddesinde; temerrüdün gerçekleşmesi halinde, kredi borcunun muaccel olduğu tarihte cari olan bankanın TCMB'ye bildirdiği en yüksek kredi faiz oranına yüzde yüz ilave ile bulunacak temerrüt faiz oranının esas alınacağı düzenlenmiştir. Mahkemece hükme esas alınan bilirkişi raporunda dava dilekçesine ekli 21/03/2014 tarihi itibariyle bankanın TCMB'ye bildirildirdiği en yüksek akdi kredi faiz oranı esas alınarak hesaplama yapılmıştır. Öncelikle bankaların müşterileni fiilen uygulamadıkları ancak TCMB'ye bildirdikleri faiz oranlarının temerrüt faizi hesabında esas alınamayacağı dairemizin yerleşik uygulamasıdır. Öte yandan nakde dönüşen gayrınakdi krediler tazmin tarihleri itibariyle muaccel hale geleceklerinden, bu tarihlerdeki akdi faiz oranları esas alınarak temerrüt faizi belirlenmelidir.
 Mahkemece HMK 31 maddesi uyarınca davacı banka vekiline, ... nolu 50.000,00-TL bedelli teminat mektubunun nakde dönüştüğü 26/03/2015 tarihi ile ... nolu teminat mektubunun nakde dönüştüğü 04/03/2016 tarihleri itibariyle bankaca TCMB'ye bildirilen ve müşterilere fiilen uygulanan en yüksek kredi akdi faiz oranlarının sunulması için kesin süre verilmesi ve buna göre ek rapor alınması, verilen kesin süre içerisinde davacı tarafından gereğinin yerine getirilmemesi halinde davalı kredi lehdarına fiilen uygulanan en yüksek akdi faiz oranı esas alınarak temerrüt faizinin tespiti için ek rapor alınması gerekirken, davalıların bilirkişi raporuna itirazları karşılanmaksızın yazılı şekilde sonuca gidilmesi isabetsiz olmuş, davalılar vekilinin bu yöndeki istinaf sebebi yerinde bulunmuştur. Kabule göre de; yargılamanın devamı sırasında davacı ... Bank A.Ş. ile temlik alan davacı ... Yönetim A.Ş. arasında yapılmış, iş bu davaya konu nakdi alacağı da kapsayan 25/11/2016 tarihli temlik beyanı dosyaya ibraz edilmiştir. Husumet(taraf sıfatı) kamu düzenine ilişkin olup, mahkemece yargılamanın her aşamasında re'sen gözetilir.
 Anılan temlik beyanının 5. maddesinde gayrınakdi alacakların temlik dışında tutulduğu anlaşılmıştır. Temlik tarihi itibariyle nakde dönüşmemiş 10.000,00-TL tutarında gayrınakdi alacak bakımından davacı ...
@@ -114,6 +128,8 @@ Bank A.Ş.'nin taraf sıfatının devam edip etmediği, temlik alan ... Yönetim
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalıların istinaf başvurusunun KABULÜ ile; İstanbul 14. Asliye Ticaret Mahkemesi'nin 06/12/2017 tarih ve 2016/298 Esas - 2017/957 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2023/529 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904529700)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın ... Şubesi nezdinde, davalı ... A.Ş. lehine ve diğer davalıların müşterek borçlu ve müteselsil kefaleti ile imzalanmış Genel Kredi Sözleşmesine istinaden kredi kullandırıldığını, kredi sözleşmelerine istinaden kredi hesaplarının kapatılarak borçlulara ihtarname gönderildiğini, borcun ödenmemesi üzerine banka alacağının tahsili için Ankara 12.
 
@@ -132,6 +148,8 @@ Ankara 12. İcra Müdürlüğü’nün 2014/14511 sayılı dosyasının incelenm
 Şti, ..., ve ... yönünden 25.070,94 TL lik asıl alacağın; 9.675,83TL’lik kısmına (teminat mektubu komisyonundan kaynaklanan 9.675,83TL) 25.07.2014 tarihinden ödeninceye kadar işleyecek ve T.B.K.100. md. uyarınca kısmi ödeme öncelikle faize mahsup edilerek hesaplanacak yıllık %76,50 temerrüt faizi ve faizin % 5 gider vergisi ile birlikte, 9.494;96TL’lik kısmına (Esnek Ticari Hesaptan kaynaklanan 9.438,45 TL, Business Card’tan kaynaklanan 12,77 TL, Business Card’tan kaynaklanan 43,74 TL) 25.07.2014 tarihinden ödeninceye kadar işleyecek ve T.B.K.100. md. uyarınca kısmi ödeme öncelikle faize mahsup edilerek hesaplanacak yıllık %30,24 temerrüt faizi ve faizin % 5 gider vergisi ile birlikte tahsili ayrıca mer’i teminat mektupları için 2.990.000,00 TL ve bankaya iade edilmeyen 4 adet çek yaprağı için toplam 4.480,00 TL’nin depo edilmesi talebiyle ilamsız icra takibi başlatıldığı, davalıların borca ve ferilerine süresinde itirazları sonucu takibin durduğu, eldeki itirazın iptali davasının İİK.nun 67.maddesinde öngörülen 1 yıllık hak düşürücü süre içerisinde açıldığı görülmüştür.
 
 ## Ankara BAM 21. HD 2023/510 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888339600)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili banka tarafından ... lehine, diğer borçlu davalıların müteselsil kefaleti ile krediler açıldığını ve kullandırıldığını, sözleşme hükümlerinin yerine getirilmemesi üzerine, kredi hesaplarının 01.02.2018 tarihi itibariyle kat edilerek davalı-borçlulara Beyoğlu 48. Noterliği'nin 02.02.2018 tarih, ... yevmiye nolu ihtarnamesinin gönderildiğini, verilen sürede borcun ödenmediğini, davalılar aleyhine Samsun 9.
 
@@ -153,6 +171,8 @@ Temerrüt maddesinde “müşteri ve teminat verenler... hallerinden herhangi bi
 Müşteri bankanın bu maddeye dayalı taleplerini derhal yerine getirerek nakit yatırmayı veya bankaca talep ve kabul edilecek teminatları, bankanın uygun göreceği şartlarla vermeyi peşinen kabul ve taahhüt ederler '' hükmü gereğince davalılardan 2 adet mer'i teminat mektubundan kaynaklanan 152.569,00 TL tutarın depo edilmesi talebinin yerinde olduğu anlaşılmakla ilk derece mahkemesince davanın kabulüne yönelik kararı usul ve yasaya uygun olduğundan davacı vekilinin istinaf sebeplerine itibar edilmemiştir.
 
 ## İstanbul BAM 14. HD 2023/501 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883539200)
 
 Kefalet süresi, en erken kefaletin sona ermesinden bir yıl önce yapılmak kaydıyla, kefilin kefalet sözleşmesinin şekline uygun yazılı açıklamasıyla, azamî on yıllık yeni bir dönem için uzatılabilir." hükmünün düzenlendiği, 6101 sayılı Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkındaki Kanun'un 5.maddesinde ise "Türk Borçlar Kanununun yürürlüğe girmesinden önce işlemeye başlamış bulunan hak düşürücü süreler ile zamanaşımı süreleri, eski kanun hükümlerine tabi olmaya devam eder. Ancak, bu sürelerin henüz dolmamış kısmı, Türk Borçlar Kanunu'nda öngörülen süreden uzun ise, yürürlüğünden başlayarak Türk Borçlar Kanunu'nda öngörülen sürenin geçmesiyle, hak düşürücü süre veya zamanaşımı süresi dolmuş olur" düzenlemesi yer almaktadır. Yargıtay 11. HD'nin 2020/7503 E- 2022/4265 K sayılı, 31/05/2022 tarihli emsal karar içeriğinde de belirtildiği üzere; Türk Borçlar Kanunu ile hak düşürücü süre veya özel bir zamanaşımı süresi ilk defa öngörülmüş olup da başlangıç tarihi itibarıyla bu süre dolmuşsa, hak sahipleri Türk Borçlar Kanunu'nun yürürlüğe girdiği tarihten başlayarak bir yıllık ek süreden yararlanırlar.
 Ancak, bu ek süre, Türk Borçlar Kanunu'nda öngörülen süreden daha uzun olamaz. Kefaletteki on yıllık hak düşürücü süre ilk kez 6098 sayılı TBK'nın 598. maddesiyle getirilmiş olup, davaya konu kredi sözleşme ve kefaletnamenin 1999 tarihli olduğu ihtilafsız olduğundan, TBK'nın yürürlük tarihi olan 01.07.2012 tarihi itibariyle on yıllık süre dolmuş olup, davacının anılan kefaletnameye dayalı olarak bir yıllık ek süre içinde takipte bulunma hakkı 01.07.2013 tarihinde dolacaktır. Bu tarihten önce ihtar keşide edilerek 14.06.2013 tarihinde takip başlatılması nedeniyle, kefaletin süre yönünden geçerli olduğu anlaşılmıştır. Davacının talebi genel kredi sözleşmesinden kaynaklı teminat mektubu komisyonlarına ilişkin olup, teminat mektubunun iade edilmemesi nedeniyle sözleşme ilişkisinin devam ettiğinden alacağın zamanaşımına uğradığından söz edilemez.

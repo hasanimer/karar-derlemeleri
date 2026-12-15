@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2006/4322 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905640700)
+
 O halde, mahkemece var ise 1963 yılından daha önce basılan en eski tarihli memleket haritası ... fotoğrafı ve amenajman planı ilgili yönetimlerden getirtilmeli, geniş sahaların ölçülmesinde kullanılan topografya cihazları ile birlikte, önceki bilirkişiler dışında serbest orman mühendisleri arasından seçilecek üç uzman orman mühendisi ve bir harita mühendisi ve bir ... elemanı bilirkişi vasıtasıyla çekişmeli parselin ... Köyünde bulunan bölümünde yeniden yapılacak keşifte, en eski tarihli memleket haritası, amenajman planı ve ... fotoğrafları, çekişmeli taşınmazın bu bölümü ile birlikte ... araziye de uygulanmak suretiyle, taşınmazın öncesinin bu belgelerde ne şekilde nitelendirildiği, birbirinden farklılık arz eden bölümleri yönünden ayrı ayrı belirlenmeli; 3116, 4785 ve 5658 Sayılı Yasalar karşısındaki durumu saptanmalı; tapu ve zilyetlikle ormandan ... kazanma olanağı sağlayan 3402 Sayılı Yasanın 45. maddesinin ilgili fıkraları, Anayasa Mahkemesinin 01.06.1988 gün ve 31/13 E.K.;
 14.03.1989 gün ve 35/13 E.K. ve 13.06.1989 gün ve 7/25 E.K. sayılı kararları ile iptal edilmiş ve kalan fıkraları da 22.02.2005 gün ve 5304 Sayılı Yasanın 14. maddesi ile yürürlükten kaldırılmış olduğundan, bu yollarla ormandan yer kazanılamayacağı, öncesi orman olan bir yerin üzerindeki orman bitki örtüsü yok edilmiş olsa dahi, salt orman toprağının orman sayılan yer olduğu düşünülmeli; yine taşınmazların birbirinden farklılık arz eden bölümleri yönünden ayrı ayrı ... yapısı, bitki örtüsü ve çevreleri incelenmeli; taşınmazlar üzerindeki ağaçlarının cinsi sayısı, dağılımı, taşınmazların hangi bölümlerini kapladığı belirlenmeli, ... ve uzman orman bilirkişiler eliyle yerine uygulanacak ...
 Köyündeki kesinleşmiş orman tahdit haritası ile irtibatlı, taşınmazın konumunu gösteren orijinal-renkli (renkli fotokopi) memleket haritasının ölçeği kadastro paftası ölçeğine, yine kadastro paftası ölçeği de memleket haritası ölçeğine çevrildikten sonra, her iki harita komşu ve yakın komşu parselleri de içine alacak şekilde birbiri üzerine ablike edilmek suretiyle, çekişmeli taşınmazın konumunu ... parsellerle birlikte haritalar üzerinde gösterecekleri ayrı renklerle işaretli ve bilimsel verileri bulunan yeterli rapor alınmalı, çekişmeli taşınmazın ... Köyünde kalan bu bölümünün orman sayılan yerlerden olup olmadığı belirlenip, ölçekli krokiye işaretlettirilmeli, oluşacak sonuca göre bir karar verilmelidir. Açıklanan hususlar gözetilmeksizin, eksik inceleme ve yetersiz bilirkişi raporuna dayanılarak yazılı biçimde hüküm kurulması usul ve yasaya aykırıdır.
@@ -28,6 +30,8 @@ Köyündeki kesinleşmiş orman tahdit haritası ile irtibatlı, taşınmazın k
 SONUÇ : Yukarda açıklanan nedenlerle; Orman Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2006/2062 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/899749400)
 
 Davacı ..., çekişmeli taşınmazın devletin hüküm ve tasarrufu altında olan ve memleket haritasında da orman sayılan, zilyetlikle kazanılamayacak yer olduğu iddiası ile tespitin iptalini ve Hazine adına tescilini istemektedir.
 
@@ -42,6 +46,8 @@ Bu nedenle; mahkemece, önceki bilirkişiler dışında bu konuda uzman serbest 
 SONUÇ: Yukarıda açıklanan nedenlerle; Hazinenin temyiz itirazlarının kabulü ile hükmün BOZULMASINA 21.02.2006 günü oybirliği ile karar verildi.
 
 ## Yargıtay 20. HD 2006/1683 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/900847000)
 
 Davacılar ... ... ve arkadaşları yörede 1944 yılında yapılıp kesinleşen kadastrosu sırasında Kızılkaya Köyü Çayiçi Mevkiindeki ... 1279 tarih 147 sayılı tapu kaydı kapsamında kalan 1703, 1704 ve 1705 parsel sayılı taşınmazların tamamının orman sınırı dışında olduğu halde, 3302 Sayılı Yasa hükmüne göre 1993 yılında tarihinde yapılıp 30.12.1993 ila 30.06.1993 tarihleri arasında ilan edilen aplikasyon sınırlaması yapılmamış ormanların kadastrosu ve 2/B uygulaması sonucu hatalı işlemle taşınmazların kısmen 2/B alanında bırakıldığı iddiasıyla işlemin iptalini istemişlerdir.
 

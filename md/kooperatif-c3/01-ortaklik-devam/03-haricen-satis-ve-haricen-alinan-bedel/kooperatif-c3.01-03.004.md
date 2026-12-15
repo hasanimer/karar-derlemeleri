@@ -86,6 +86,8 @@ Asıl davada davalı, birleşen davada davacı vekilinin istinaf başvurusunun H
 
 ## İzmir BAM 11. HD 2026/6 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186542000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, 16/02/2023 tarihli bilirkişi raporunda, davalının davacı kooperatifin 10/08/2013 tarihinden itibaren... Blok ... kat ... numaralı daire bakımından kayıtlarda halen üyesi göründüğü, söz konusu bağımsız bölümün tapuda ferdileşme yolu ile 27/02/2013 tarihinde tahsis edildiği, genel kurul tutanakları tüm ortakları bağladığından, 14/01/2018 tarihinde yapılan genel kurul toplantısında alınan karar gereğince 18.300,00 TL 15/06/2019 tarihinde yapılan genel kurul toplantısında alınan karar gereği 4.150,00 TL ödeme yapmakla yükümlü olduğu, davalı tarafça dava konusu bağımsız bölüm dava dışı 3.
 
 …
@@ -112,12 +114,16 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 7. HD 2024/1804 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068212600)
+
 Beylikdüzü/İstanbul adresindeki taşınmazla ilgili 19/10/2020 tarihli harici taşınmaz satış sözleşmesi uyarınca tapu iptal tescil talebinde bulunmuş olup, İstanbul BAM 45 HD kararında belirtildiği üzere davacı tarafın kooperatif üyeliğinin devrine ilişkin herhangi bir iddia ve talebi bulunmadığı gibi, kooperetif üyeliğinin devri halinde de 1163 sayılı Kooperatifler Kanunu'nun 14/3 maddesi gereği, devrin kooperatife bildirilmesi ve yönetimin makul sürede yapacağı inceleme sonunda devir alanın ortaklık şartlarını taşıması durumunda bu kişiyi ortaklığa kabul edeceği, buna ilişkin dosya kapsamında herhangi bir bilgi ve belgeye de rastlanamadığı, tapu iptal ve tescil talebinin davalı ... ile davacı arasında düzenlenen 19/10/2010 tarih tarihli harici satış sözleşmesine dayandığı anlaşılmakla davaya bakmakla görevli mahkeme Büyükçekmece 4.Asliye Hukuk Mahkemesidir.Yukarıda açıklanan nedenler ve tüm dosya içeriğine göre; ilk derece mahkemesince verilen kararda usul ve esas bakımından hukuka aykırılık bulunmadığı anlaşıldığından davacı vekilinin istinaf başvurusunun 6100 Sayılı HMK'nun 353/1. fıkrası (b-1), 362/1-c bendi uyarınca kesin olmak üzere esastan reddine karar verilmesi gerektiği
 kanaatine varılmış ve açıklanan nedenlerle aşağıdaki hüküm kurulmuştur.
 
 HÜKÜM:Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin istinaf başvurusunun 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2024/1527 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046304200)
 
 …
 
@@ -131,6 +137,8 @@ Hukuk Dairesi 2018/2379 E. 2018/8069 K.)
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 04/06/2024 tarih ve 2023/910 E - 2024/567 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2024/208 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008150300)
 
 Dava, kooperatif üyeliğinden kaynaklı üyeliğe isabet eden dairenin tapu iptal tescili, olmadığı takdirde muadil dairenin tescili, o da olmazsa dairenin rayiç bedeline yönelik alacak ve kira kaybından doğan tazminat istemine ilişkindir.
 
@@ -149,6 +157,8 @@ Mahkemece, 13/07/2010 tarihinde ödenen 140.000,00 TL'nin denkleştirici adalet 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı ... vekilinin istinaf başvurusunun KABULÜ İLE, İstanbul Anadolu 7. Asliye Ticaret Mahkemesinin 2014/1767 E. 2018/928 K. sayılı ve 13/09/2018 tarihli kararının 6100 sayılı HMK'nun 353/1.b.2 bendi uyarınca KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE …
 
 ## İzmir BAM 20. HD 2023/1066 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912758700)
 
 Davalılar vekili cevap dilekçesinde özetle; müvekkillerine usulüne uygun tebligat yapılmadığından müvekkillerinin davadan haricen henüz haberdar olduklarını, öncelikle davacı yanın talep konusu alacak kalemlerinin ne olduğunun anlaşılamadığını, taraflar arasındaki ortaklık ilişkisinin, müvekkillerinin hisselerini 11.12.2017 tarihli "Limited Şirket Pay Devri Sözleşmesi" ile ...'e devri ile sona erdiğini, ilgili sözleşmede de hisselerin devrinin ve tarafların yükümlülüklerinin açıkça belirtildiğini, davacının hisse devir tarihinden çok uzun süre sonra ikame ettiği işbu davanın dayanağının ve talep konusu alacaklarının somut bir şekilde dava dilekçesinde belirtilmediğini, açıklattırılmasını talep ettiklerini, öte yandan ileri sürülen hususların hukuki dayanağı olmadığı gibi, iddia olunan alacakların zamanaşımına uğradığının da anlaşılmakta olduğunu, ortaklık ilişkisinin 11.12.2017 tarihli "Limited Şirket Pay Devri Sözleşmesi" ile sona erdiğini, artık resmi senedin aksini iddia eden davacının iddialarını aynı mahiyette resmi senetle ispatı gerektiğini, başkaca delille ispatına muvafakatlerinin bulunmadığını, ...
 

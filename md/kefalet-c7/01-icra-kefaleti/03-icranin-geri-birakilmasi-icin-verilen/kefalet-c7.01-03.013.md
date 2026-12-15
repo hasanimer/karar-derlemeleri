@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2021/553 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/662067100)
+
 Kendi adına kefil olma konusunda özel yetki verilmesi ve diğer tarafa veya bir üçüncü kişiye kefil olma vaadinde bulunulması da aynı şekil koşullarına bağlıdır. Taraflar, yazılı şekle uyarak kefilin sorumluluğunu borcun belirli bir miktarıyla sınırlandırmayı kararlaştırabilirler. Kefalet sözleşmesinde sonradan yapılan ve kefilin sorumluluğunu artıran değişiklikler, kefalet için öngörülen şekle uyulmadıkça hüküm doğurmaz." hükmü yer almaktadır. Somut olayda, 11/10/2016 tarihinde Borç Kabul ve Teminat Sözleşmesinde, davalı ... AŞ'nin müteselsil kefil olarak yer aldığı yukarıda belirtilen sözleşme hükümleri ile bellidir. Ancak TBK'nun 583.maddesi uyarınca kefilin sorumlu olduğu azamî miktarı, kefalet tarihini ve müteselsil kefil olması durumunda, bu sıfatla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girdiğini kefalet sözleşmesinde kendi el yazısıyla yazması kefaletin geçerlilik şartı olmasına rağmen, kefalet limiti ve tarihin el yazısı ile yazılmadığı açıktır.
 Bu durumda olaya TBK'nun 583.maddesinde yer alan şekil şartları yönünden bakıldığında, kefaletin şekil şartına uygun olmadığı sabittir.Ancak bu aşamada incelenmesi gereken konu; şekle aykırılığın, dürüstlük kuralına ve hakkın kötüye kullanılması yasağına aykırılık teşkil edip etmediğidir. Kefalet sözleşmelerinde öngörülen şekil şartı, kefilin hangi hükümler ile sözleşmeyle bağlı olduğunu, kefalet miktarını ve kefil olduğu miktardan hangi tarihten itibaren sorumlu olduğunu bilmesi ve bu durumu bildiğini kendi yazısı ile teyit etmesi sonucu, düşünme imkanı sağlanması suretiyle acele kararlar alınarak hataya düşmelerinin önüne geçmek için getirilmiştir. Burada maksat sözleşme ile kefil olan tarafın mağdur olmasını önlemektir. Kefalet sözleşmeleri bilindiği üzere günümüzde daha çok banka kredileri nedeniyle verilen kefalet olarak karşımıza çıkmaktadır. Banka kredi sözleşmeleri, sözleşmenin güçlü tarafı olan bankalar tarafından tek taraflı olarak düzenlenen, kredi kullanacak kişinin sözleşmenin hükümlerini değiştirmesi, sözleşmeye ek hüküm tesis etmesi genellikle mümkün olmayan tip sözleşmelerdir.
 
@@ -34,6 +36,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 
 ## İstanbul BAM 13. HD 2021/294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642236300)
+
 Beyoğlu ...Noterliği'nin 14.01.2013 tarih, ... yevmiye no.lu hesapkat ihtarı hem kredi borçlusuna hem de kefil davacı ...'a keşide edildiği, Yine ödeme olmaması üzerine, İstanbul ... İcra Müdürlüğü'nün ... E. Sayılı dosyası ile icra takibine geçildiği, Davacı tarafın takibe konu 10.02.2012 tarih, ... sözleşme no.lu Genel Kredi ve Teminat Sözleşmesinde davacının müşterek borçlu ve müteselsil kefil olarak imzası bulunduğu, Daha sonra İstanbul 7.İcra Hukuk Mahkemesi'nin 2015/271 Esas sayılı dosyasıyla takibe konu kredi sözleşmesinde adı ve imzası bulunmadığı gerekçesi ile takibin iptalini talep ettiği, mahkeme tarafından ilamsız takibe itiraz süresi geçtiği" gerekçesi ile söz konusu davanın reddine karar verildiği, Usul ve yasalara uygun başlatılan ve huzurdaki dava açılmadan çok önce kesinleşen icra takibinin iptali ve borçlu olmadığının tespiti talepli açılan davanın bu nedenle reddi gerekirken kısmen kabul edilmesi usul ve yasaya aykırı olduğu, Yargıtay’ın emsal kararlarında belirtildiği üzere, müvekkili ...
 AŞ'nin temlik alıcısı olması ve takibin temlik öncesi dönemde başlatılması sebebiyle müvekkili temlik alıcısının kötü niyet tazminatından sorumlu olmayacağı, bu sebeple kötü niyet tazminatına hükmedilmesi yasa ve usule aykırı olduğunu, İleri sürerek istinaf kanun yoluna başvurusunun kabulü ile, ilk derece mahkemesi kararının istinaf incelemesi sonucunda kaldırılmasına, davanın reddine, müvekkili aleyhine hükmedilen % 20 kötü niyet tazminatının kaldırılmasına, borcunu ödememek için her yolu deneyen davacının haksız ve kötü niyetli davası nedeniyle %20 icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -42,6 +46,8 @@ AŞ'nin temlik alıcısı olması ve takibin temlik öncesi dönemde başlatılm
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2021/235 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/641850600)
 
 İcra Müdürlüğünün ... esas sayılı dosyası ile 240.000,00 TL ipotek bedeli karşılığı 55.077,33 TL borç için ipoteğin paraya çevrilmesi yoluyla icra takibine başlanılmış olup takibin derdest olduğu, ipotekle teminat altına alınmış bir borç bulunduğundan ve teminat tutarının borcun çok üzerinde olduğu sebepleriyle esasen alacaklının kefile başvuramayacağı, yine asıl alacağa uygulanan faiz oranında fahiş olduğu, yetkili icra müdürlüğünün de müvekkilinin konutunun bulunduğu Çorlu İcra Müdürlüğü olması sebebiyle yetkiye de itiraz ettiklerini beyan ederek sonuç olarak icra dairesinin yetkisine, borcun aslına ve faize ilişkin itirazlarının bulunduğunu belirtmiştir. İcra dosyası içerisinde ... vekili Av. ... ait vekaletnamelerin bulunduğu görülmektedir. Eldeki itirazın iptali davasında ... tensip zaptı ve dava dilekçesinin ayrı ayrı tebliğ edilmiş olduğu görülmektedir. İlk derece mahkemesinin 28.03.2017 tarihli duruşmasının 1 nolu ara kararında davalı yanın takibe vaki yetki itirazının, sözleşmenin 6. Maddesindeki yetki şartı nedeniyle reddedilmiş olduğu anlaşılmaktadır.
 
@@ -59,12 +65,16 @@ Bu nedenle ihtiyati haciz kararının esasına yönelik itirazlar yönünden yap
 
 ## İstanbul BAM 16. HD 2020/2106 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615414700)
+
 Sözleşmenin 12. Maddesi gereğince, davacının davalı borçludan gayrı nakdi kredilerle ilgili nakit depo veya teminat talep hakkı bulunmasına rağmen Kefillerin sorumluluğunu düzenleyen 35. Maddesinde; kefillerin Çek Kanunu uyarınca Banka'nın ödemekle yükümlü olduğu yasal ödeme tutarlarından sorumlu olduğuna yahut kefillerden nakit depo talebinde bulunmaya hakkı olduğuna dair bir düzenlemeye yer verilmemiştir. Davalı ... kefil olup, Yargıtay'ın uygulamaları gereğince davalı kefilden depo talebinde bulunabilmek için bu konuda sözleşmede açık hüküm bulunması gerekir. Sözleşmenin tüm hükümlerinin davalı kefile de uygulanacağına ilişkin sözleşme hükmü kefilden depo talebinde bulunmak için yeterli değildir. Sözleşmede açık ve tereddüte yer vermeyecek şekilde gayrı nakdi krediler yönünden kefillerden depo talebinde bulunulabileceğinin hükme bağlanması gerekir. Sözleşmenin 35. Maddesi hükmünde nakit depo talep edilebileceği düzenlenmediğinden, davalı ... yönünden, davanın reddine karar verilmesi gerekirken kısmen kabulüne karar verilmesi yerinde görülmemiştir. Kocaeli 1.
 Asliye Ticaret Mahkemesi'nin 2010/286 Esas sayılı dosyası ile dayanak icra dosyası incelendiğinde, mükerrer takip bulunmadığı, davalı ... şirketinin, sözleşme kapsamında verilen çek karneleri nedeniyle ve sözleşmenin 12. Maddesi gereğince iade edilmeyen çekler nedeniyle garanti bedellerini depo etmekle yükümlü olduğu, nakdi alacağın likit olup inkar tazminatına hükmedilmesinde usul ve yasaya aykırılık bulunmadığı kanaatine varılmış, davalı vekilinin davalı ... yönünden istinaf başvurusunun reddine karar verilmiştir. Yukarıdaki paragrafta açıklanan gerekçelerle, davalı vekilinin ,davalı ... Yönünden istinaf başvurusunun kabulüne , mahkeme kararının bu davalı yönünden kaldırılmasına, davalı ... yönünden davanın reddine karar verilmiş, davalı vekilinin davalı ... yönünden istinaf başvurusunun reddine karar verilmekle bu davalı ve istinaf başvurusunda bulunmayan davalı ... yönünden hüküm aynen tekrar edilmiştir.
 
 H Ü K Ü M /Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurusunun HMK 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 37. HD 2020/1961 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601401900)
 
 Davacının dava konusu İstanbul İli, Silivri İlçesi, ... Mah. ... parsel sayılı taşınmazı üzerindeki ipotek hakkı ile birlikte dava dışı önceki kayıt maliki ...'ten 04/06/2015 tarih, ... yevmiye numaralı resmi senet ile satın almış olduğu, taşınmaz üzerindeki ipoteğin eski kayıt maliki ... tarafından dava dışı ... Ltd. Şti. İle davalı ipotek hakkı sahibi ... Bankası ile aralarında yapılan genel kredi sözleşmesine dayanan borcuna teminat olarak tesis edilmiş olduğu söz konusu genel kredi sözleşmesine ihbar olunan ... Ltd.
 Şti'nin müteselsil kefil sıfatı ile taraf olduğu, dolayısı ile taşınmazın dava dışı tüzel kişi tacirin davalı bankaya genel kredi sözleşmesinden kaynaklanan borcuna teminat oluşturduğu anlaşıldığı, Görüldüğü üzere her ne kadar ipoteğin sebebi genel kredi sözleşmesi ise de davacı tarafın bu sözleşmenin tarafı olmadığı, kefil olarak imzasının bulunmadığı ve ipoteğin de eski malik ... tarafından tesis edildiği, davacının ipotek tesisinden sonra iş bu taşınmazı satın aldığı, dolayısıyla iş bu davanın 6102 sayılı TTK'nun 4/1-f maddesi uyarınca genel kredi sözleşmelerinden kaynaklanan bir dava olmadığı, TTK da sayılan diğer mutlak ticari davalardan da olmadığı ve iki tarafın ticari işletmesini ilgilendiren nispi anlamda da bir ticari dava olmadığı, dolayısıyla iş bu davaya bakma görevi Asliye Hukuk Mahkemesi... ” gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
@@ -84,6 +94,8 @@ Dava; genel kredi ve teminat sözleşmesinden kaynaklanan icra takibine karşı 
 
 ## İstanbul BAM 12. HD 2020/284 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577277200)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, asıl kredi borçlusuna hesap kat ihtarının hukuken tebliğ edilmiş hükmünde olduğu, kredi lehtarı asıl borçlu şirket yönünden hesap katının alacağın muaccel olması için yeterli olup, bu borçlu yönünden somut olayda ihtiyati haciz koşulları oluştuğu ve yine hesap kat ihtarnamesi gönderildiğine ve borcun da halen ödenmediği, müteselsil kefiller aleyhine de nakti alacak yönünden ihtiyati haciz talep edilebileceği; ihtiyati haciz talep eden alacaklı bankanın talebine konu 2.555.531,15-TL gayrinakit alacak yönünden yapılan değerlendirmede ise gayrinakit alacak yönünden yapılmış bir ödemenin iddia ve ispat edilmediği, bu haliyle bankanın ödemekle yükümlü olduğu miktar yönünden henüz riskin gerçekleşmediği gerekçesiyle 690.583.683,69-TL nakit alacak yönünden talebin kabulüne, 2.555.531,15-TL gayrinakit alacak yönünden ise talebin reddine karar verilmiştir.
 
 …
@@ -98,6 +110,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: İhtiyati haciz talep eden vekilinin 
 
 ## İstanbul BAM 13. HD 2020/262 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/574689700)
+
 6098 sayılı Türk Borçlar Kanunu'nun (TBK)'nın 586. maddesine göre, kefil, müteselsil kefil sıfatıyla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girmeyi kabul etmişse alacaklı, borçluyu takip etmeden veya taşınmaz rehnini paraya çevirmeden kefili takip edebilir. Ancak, bunun için borçlunun, ifada gecikmesiyle ihtarın sonuçsuz kalması veya açıkça ödeme güçsüzlüğü içinde olması gerekir. 5411 sayılı Bankalar Kanunu’nda “gayri nakdi kredi” kavramı tanımlanmamıştır. Ancak, 5941 sayılı Çek Kanunu'nun 3. maddesi uyarınca; muhatap banka, süresinde ibraz edilen çekin karşılığının bulunmaması hâlinde yasal sorumluluk miktarına kadar ödeme yapmak; çekin karşılığının kısmen bulunması durumunda ise, kalan meblağı tamamlamakla yükümlüdür. Aynı maddede ödeme yükümlülüğü ile ilgili bu hususun, hesap sahibi ile muhatap banka arasında çek defterinin teslimi sırasında yapılmış olan dönülemeyecek bir gayri nakdi kredi sözleşmesi hükmünde olduğu açıklanmıştır.
 Banka ile müşterisi arasında yapılan teminat mektubu veya çek hesabı açma sözleşmelerinde banka lehine risk gerçekleşmeden teminat mektubu bedeli veya karşılıksız çek bedelinden bankanın ödemek zorunda kalacağı meblağın depo edilmesini isteme yetkisi, söz konusu alacağın mevcut olduğunu göstermediği gibi, istenebilir olduğunu da göstermez (Yargıtay İçtihatları Birleştirme Hukuk Genel Kurulunun, 27.12.2017 tarih, 2016/1 E., 2017/6 K. sayılı kararı). Yargıtay İçtihatları Birleştirme Büyük Genel Kurulu'nun 27.12.2017 tarih, 2016/1 Esas, 2017/6 karar sayılı kararında belirtildiği üzere, ihtiyati haciz icra işlemi olmayıp özel geçici hukuki koruma müessesesi olup, ancak İİK'nın 257. maddesindeki şartlar çerçevesinde sadece para alacakları için öngörüldüğünden teminat alacakları için ihtiyati haciz kararı verilemez. Bu nedenle henüz ibraz edilmemiş çek yapraklarının kanuni karşılıkları ile teminat mektubu bedeli yani teminat gösterme borcu (gayri nakdi alacak) için ihtiyati haciz kararı verilemeyecektir. Somut olayda, talep eden Banka'nın Şişli Hürriyet Mah. Şubesi kredi müşterisi olan ... LTd. Şti. lehine, ...'nin müteselsil kefaletiyle GKS.
 
@@ -108,6 +122,8 @@ Banka ile müşterisi arasında yapılan teminat mektubu veya çek hesabı açma
 HÜKÜM : Yukarıda açıklanan nedenlerle; İhtiyati haciz talep eden alacaklının istinaf başvurusunun KISMEN KABULÜ ile, İstanbul 21. Asliye Ticaret Mahkemesi'nin 14/11/2019 tarih ve 2019/254 D.İş Esas, 2019/252 D.İş Karar sayılı kararının HMK 353/1-b2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2020/246 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/614373100)
 
 Dava, bankanın Fon'a devredilmesine bağlı olarak yöneticilerin karar ve işlemlerinden dolayı bankanın uğramış olduğu zararın tazmini, olmadığı takdirde 4389 sayılı yasanın 17/2 fıkrası gereğince şahsi iflası istemine ilişkindir.
 
@@ -126,6 +142,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın isti
 
 ## İstanbul BAM 16. HD 2019/2905 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/554123200)
+
 …
 
 : Talep, finansal kiralama sözleşmesine dayalı olarak kiralanan taşınmazın teminatsız olarak tedbiren yediemin sıfatıyla talepte bulunana verilmesine ilişkindir. Mahkemece taşınmazın teminat mukabilinde ihtiyati tedbir isteyene teslimine karar verilmiş ve ihtiyati tedbir isteyen tarafından bu karara karşı istinaf yoluna başvurulmuştur. İhtiyati tedbir isteyen vekili, sözleşme gereğince ihtiyati tedbirin teminatsız verilmesi gerektiğini ileri sürmüştür. Gerçekten de taraflar arasındaki finansal kiralama sözleşmesinin 121.maddesinde kiralayan tarafından ihtiyati tedbir talebinde bulunulması halinde kiralayanın teminat yatırmak zorunda olmadığının kiracı ve kefiller tarafından kabul edildiği hükme bağlanmıştır. HMK'nun 390/1 maddesi uyarınca ihtiyati tedbir dava açılmadan önce esas hakkında görevli ve yetkili olan mahkemeden, dava açıldıktan sonra ise asıl davanın görüldüğü mahkemeden talep edilir.
@@ -134,6 +152,8 @@ Her ne kadar taraflar arasındaki sözleşmenin 125.maddesinde İstanbul/Merkez 
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-HMK'nun 353/1-b-2 maddesi uyarınca İstanbul 14.Asliye Ticaret Mahkemesi'nin 05/09/2019 gün, 2019/1236 D.İş Esas, 2019/1201 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2019/1549 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/545467100)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 05/04/2018 tarih 2016/281 Esas - 2018/318 Karar sayılı kararında; " ...
 

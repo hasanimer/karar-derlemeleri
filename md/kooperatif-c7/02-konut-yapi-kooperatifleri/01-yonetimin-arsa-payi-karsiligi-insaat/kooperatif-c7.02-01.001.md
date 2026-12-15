@@ -35,6 +35,8 @@ M.Y. Eskişehir'in Odunpazarı ilçesi Yıldıztepe Mahallesi'nde bulunan 1.072 
 
 ## Danıştay 6. D. 2024/4719 E., 2024/7018 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185300000)
+
 Kooperatifi ile davacı arasındaki husumette gerek adli yargı yerlerinde, gerekse idari yargıda açılan ve halen devam eden davalar olduğu, davalı idarece yargı kararlarının uygulanması kapsamında idari işlemler tesis edilmekle birlikte her iki tarafça açılmış davalar da gözetilerek iki tarafında hukuki menfaatinin korunmaya çalışıldığı, davacının iddiası ile yönetsel işlemlerin hukuka aykırı olarak tesis edilmesinin her zaman manevi zararlardan hukuksal sorumluluğu doğuran bir "ağır hizmet kusuru" oluşturmayacağı, davacının dava dışı kooperatif ile yaptığı kat karşılığı inşaat sözleşmesinin feshedilmesi sonrasında aralarında doğan hukuki ihtilaflardan biri haline gelen yıkım işleminin tesis edilebilmesinin koşullarının, yasal yetkiler kullanılarak ve yöntemine uygun olarak tesis edilen işlemlerin idarece ortaya konulan neden ve amaçları, davacının zarara ilişkin açıklamaları göz önünde bulundurulduğunda; davacının öznel etkilenmeleri dışında süreç içinde kendisine yönelik işlemlerin davacının fizik yapısını zedeleyen, yaşama ve kazanma gücünün azalması sonucunu doğuran, ağır bir elem ve üzüntünün duyulmasına veya davacının şeref ve haysiyetinin rencide olmasına neden olan
 uygulamalar olarak kabul edilemeyeceğinin görüldüğü, davacı yönünden ağır manevi zararlar bulunmadığı, davalı idarenin bu zararlardan hukuksal olarak sorumlu tutulmasını gerektirir "ağır hizmet kusurundan" söz etmeye olanak bulunmadığı, Mahkeme kararı uyarınca davacıya daha önce 50.000,00-TL manevi tazminat ödendiği, bu kapsamda manevi zararlarının karşılandığı, diğer yandan davacının tazminat talep ettiği dönemin 10/11/2020-04/04/2022 tarihleri arasındaki 17 aylık süreyi kapsadığı göz önüne alındığında manevi tazminat koşullarının tahakkuk etmediği, davacının manevi tazminat isteminin reddi gerektiği, davaya konu yapılara dair yıkımın icrasının yerine getirilmesi ve mühürlü yapılara sağlanan hizmetlerin sonlandırılması talebiyle davalı idareye yapılan başvurunun zımnen reddine ilişkin işlemin iptali yönünden incelenmesinde, davalı idarenin ...
 
@@ -44,6 +46,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve
 
 ## Danıştay 6. D. 2021/7757 E., 2024/3747 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165456500)
+
 İSTEMİN ÖZETİ : Edirne ili, merkez, ... Mahallesi, ... ada, ... sayılı parsel (eski ... ada, ... sayılı parsel) malikleri ile imzalanan gayrimenkul satış vaadi ile kat karşılığı inşaat sözleşmesi uyarınca hak sahibi olan davacı kooperatif tarafından, ... ada, ... sayılı parsele 2863 sayılı Yasa uyarınca 0,52 emsal artışı tanınmasına ilişkin Edirne Belediye Meclisinin ... tarihli, ... sayılı kararının, tevhit işlemi sonucunda oluşan yeni parsele isabet ettiği ölçüde uyarlanarak uygulanması istemiyle yapılan başvurunun reddine yönelik ... tarihli, ... sayılı belediye meclisi kararının iptali istemiyle açılan davanın reddi yolunda ... İdare Mahkemesince verilen ... tarihli, E: ..., K: ... sayılı karara karşı yapılan istinaf başvurusunun, Danıştay Altıncı Dairesinin 08/03/2021 tarihli, E:2020/10752, K:2021/3217 sayılı bozma kararına uyularak kabulüne, Mahkeme kararının kaldırılmasına, dava konusu işlemin iptaline dair ... İdari Dava Dairesince verilen ...tarihli, E: ..., K: ...sayılı kararın, davacı tarafından kararın temyize tâbi bir karar olmadığı yönünden, davalı idare tarafından esas bakımından usul ve hukuka aykırı olduğu ileri sürülerek bozulması istenilmektedir.
 
 …
@@ -51,6 +55,8 @@ Temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve
 ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ...tarihli, E: ..., K: ... sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 9. D. 2023/540 E., 2023/4225 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1069754500)
 
 İSTEMİN KONUSU:
 Davacı tarafından, kat karşılığı inşaat sözleşmesi kapsamında arsa maliki konut yapı kooperatifine yapılan teslimlere istinaden düzenlenen faturanın ortalama satış tutarı üzerinden düzenlenmemesi gerektiği ihtirazi kaydıyla kanuni süresinden sonra verilen düzeltme beyannamesi üzerine 2011/Aralık dönemi için tahakkuk eden katma değer vergisi ve damga vergisinin kaldırılması istemiyle açılan davayı incelenmeksizin reddeden Vergi Mahkemesi kararının temyizi üzerine Danıştay Dokuzuncu Dairesince verilen bozma kararına uymak suretiyle davacının verdiği ikinci beyannamenin de özgür iradeyle oluştuğundan söz edilemeyeceğinden, ihtirazi kayıtla verilen düzeltme beyannamesi üzerine yapılan tahakkuk işleminde hukuka uygunluk görülmediği gerekçesiyle verilen kabul kararının Danıştay Dokuzuncu Dairesince olayda, ihtirazi kayıtla düzeltme beyannamesinin verilmesinin sahte fatura kullanımı ve benzeri gibi katma değer vergisi indiriminin reddini gerektiren bir durumdan kaynaklanmadığı, uyuşmazlığın kat karşılığı inşaat sözleşmesi uyarınca arsa sahibi kooperatife yapılan teslimlere ilişkin olarak düzenlenen faturanın hesaplanmasında kullanılan hesaplama yöntemindeki görüş farklılığından
@@ -66,6 +72,8 @@ sayılı kararının, Danıştay Vergi Dava Daireleri Kurulu'nun 26/10/2022 tari
 İleri sürülen iddialar temyize konu Vergi Mahkemesi kararının bozulmasını sağlayacak durumda bulunmadığından, temyiz isteminin reddine ve kararın onanmasına …
 
 ## Danıştay 4. D. 2020/3558 E., 2023/2389 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000631600)
 
 Davacı hakkında düzenlenen …
 
@@ -91,6 +99,8 @@ Grup İnşaat Sanayi ve Ticaret Anonim Şirketi'nin ortaklarına satışından e
 
 ## Danıştay 4. D. 2023/735 E., 2023/2009 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/928409500)
+
 5520 sayılı Kurumlar Vergisi Kanunu'nun 4/1-k maddesinde; Tüketim ve taşımacılık kooperatifleri hariç olmak üzere, ana sözleşmelerinde sermaye üzerinden kazanç dağıtılmaması, yönetim kurulu başkan ve üyelerine kazanç üzerinden pay verilmemesi, yedek akçelerin ortaklara dağıtılmaması ve sadece ortaklarla iş görülmesine (Yapı kooperatiflerinin kendilerine ait arsalarını kat karşılığı vererek her bir hisse için bir iş yeri veya konut elde etmeleri ortak dışı işlem sayılmaz) ilişkin hükümler bulunup, bu hükümlere fiilen uyan kooperatifler ile bu kayıt ve şartlara ek olarak kuruluşundan inşaatın bitim tarihine kadar yönetim ve denetim kurullarında, söz konusu inşaat işlerini kısmen veya tamamen üstlenen gerçek kişilerle tüzel kişi temsilcilerine veya Kanunun 13. maddesine göre bunlarla ilişkili olduğu kabul edilen kişilere veya yukarıda sayılanlarla işçi ve işveren ilişkisi içinde bulunanlara yer vermeyen ve yapı ruhsatı ile arsa tapusu kooperatif tüzel kişiliği adına tescil edilmiş olan yapı kooperatiflerinin kurumlar vergisinden muaf olduğu düzenlenmiştir.
 
 Dosyanın incelenmesinden, 2009 ila 2013 yıllarına ilişkin yapılan inceleme sonucunda, kat karşılığı inşaat sözleşmeleri konusu arsaların tapu kaydının kooperatif tüzel kişiliği adına olmadığı ve kooperatif ile inşaat şirketi organları arasında ilişkinin tespit edilmesi nedeniyle 5520 sayılı Kurumlar Vergisi Kanunu'nun 4/1-k maddesinde düzenlenen muafiyetten yararlanamayacağı, teslim edilen 88 bağımsız bölüm için fatura düzenlenmediği, ödemelerini banka benzeri finans kurumları veya posta idarelerince düzenlenen belgelerle tevsik etme zorunluluğuna uyulmadığından bahisle davacı yapı kooperatifi hakkında … tarih ve … sayılı Vergi Tekniği Raporunun düzenlendiği, anılan vergi tekniği raporuna göre 2013 yılına ilişkin hesap ve işlemlerinin kurumlar ve geçici vergi yönünden incelenmesi sonucu … tarih ve …, … sayılı Vergi İnceleme Raporlarının düzenlendiği, belirtilen inceleme raporlarına istinaden dava konusu cezalı tarhiyatların yapıldığı ve özel usulsüzlük cezalarının kesildiği anlaşılmıştır.
@@ -103,6 +113,8 @@ Anılan Vergi Dava Dairesi kararının, cezalı tarhiyatlara ilişkin kısmını
 
 ## Danıştay 3. D. 2022/1700 E., 2022/4178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919821600)
+
 KARŞI TARAFIN SAVUNMASI : Davalı idarenin yaklaşık 3 yılda %950 gibi bir oranda kazanç sağlandığı iddiasının kabul edilemeyeceği, dava konusu taşınmazın 1996 yılında üyesi olduğu Kooperatif tarafından satın alındığı, 1998 yılında söz konusu taşınmazın niteliğinin arsa olarak değiştirildiği, 1999 tarihli arsa payı karşılığı inşaat sözleşmesi ile taşınmaz üzerinde konut yapılmasına başlanıldığı, kura çekilişi sonucu kendisine düşen bağımsız bölüm üzerinde 12/09/2006 tarihinde adına kat irtifakı tesis edilerek 2009 yılında satışa konu edildiği, dolayısıyla taşınmaz satın alındığı tarihten beş yıl içinde elden çıkarılmadığından değer artışı kazancının söz konusu olamayacağı belirtilerek istemin reddi gerektiği savunulmaktadır.
 
 …
@@ -111,6 +123,8 @@ Temyize konu Vergi Mahkemesi kararının ONANMASINA …
 
 ## Danıştay Vergi Dava Daireleri Kurulu 2022/1475 E., 2022/1727 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877518200)
+
 Gayrimenkullerde iktisap, Türk Medeni Kanunu'nun 705. maddesi uyarınca, tapuya tescille olmaktadır. Buna göre, kat karşılığı müteahhide veya kooperatiflere verilen arsa karşılığında alınan gayrimenkuller dahil, iktisap edilen gayrimenkullerin elden çıkarılması halinde, ticari kazancın veya değer artış kazancının tespiti yönünden vergiyi doğuran olayın meydana geldiği tarih olarak gayrimenkulün tapuya tescil edildiği tarihin esas alınması gerekmektedir.
 
 …
@@ -118,6 +132,8 @@ Gayrimenkullerde iktisap, Türk Medeni Kanunu'nun 705. maddesi uyarınca, tapuya
 2- ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:... , K:... sayılı ısrar kararının BOZULMASINA …
 
 ## Danıştay Vergi Dava Daireleri Kurulu 2021/497 E., 2022/1720 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877832100)
 
 Taşınmaz maliki, herkese ve resmi mercilere karşı ileri sürülebileceği mutlak ve ayni bir hakka sahip olmasına karşın malike karşı yapı inşaı taahhüdünü içeren sözleşmenin müteahhit yönünden kişisel hak yaratacağı açıktır. Müteahhit, tapu sicil müdürlüğü veya belediye ve valiliklerde malik adına ve onun tanıdığı özel yetkiye dayanarak işlem yapabilecektir. Bu nedenle de arazi veya arsa maliki ile arsa payı karşılığı yapı taahhüdünü yüklenenin bu taahhüdü, yaptığı ikinci bir sözleşme ile bir inşaat şirketi aracılığıyla yerine getirmesi halinde de yapının bütünü üzerindeki tasarruf yetkisi, arsa veya arazi malikinde kalacaktır. Arsa sahiplerinin onayı olmadıkça yapıdaki herhangi bir bağımsız bölümün veya yapının belli bölümlerinin kooperatif tüzel kişiliği adına tesciline olanak bulunmadığından kooperatifin, ortaklarına mülkiyetini intikal ettirebileceği herhangi bir irtifak payının varlığından söz edilemeyecektir. Arsa payı karşılığı inşaat sözleşmesinin yerine getirilmesinden dolayı sözleşmenin tarafları arasında çıkabilecek herhangi bir uyuşmazlık halinde kooperatif ancak arsa üzerine inşa olunan yapı maliyetinden doğan alacaklarını talep edebilecektir.
 
@@ -129,6 +145,8 @@ Bu durumda, indirimli oranda katma değer vergisi uygulanabilmesinin ön şartı
 
 ## Danıştay 9. D. 2019/5474 E., 2022/184 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/795571000)
+
 DAVALININ İDDİALARI: Menkul ve gayrimenkul mallar hakkında alım, satım, taahhüt ve rehinle ilgili her nevi mukavele, senet ve kağıtlarda değer gösterilmesinin mecbur olduğu, bu değer üzerinden nispi harç alınması gerektiği, davacı kooperatifin tarafı olduğu kat karşılığı inşaat yapım işine ilişkin sözleşmede inşa edilmesi taahhüt edilen daireler için herhangi bir değere yer verilmediği, sözleşmede taahhüt edilen daire sayısı ve metrekareleri belli olduğundan, bu kapsamda 28/04/2012 tarih ve 28277 sayılı Resmi Gazetede yayımlanan, Mimarlık ve Mühendislik Hizmet Bedellerinin Hesabında Kullanılacak Yapı Yaklaşık Birim Maliyetleri Hakkında Tebliğinin esas alınarak yapılan hesaplama uyarınca belirlenen matrah üzerinden tarhiyat yapılmasında hukuka aykırılık bulunmadığı iddiasıyla kararın aleyhe olan kısmının bozulması istenilmektedir.
 
 …
@@ -136,6 +154,8 @@ DAVALININ İDDİALARI: Menkul ve gayrimenkul mallar hakkında alım, satım, taa
 2\. ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyizen incelenen kısım yönünden ONANMASINA …
 
 ## Danıştay 9. D. 2021/614 E., 2021/1614 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/654910000)
 
 İSTEMİN KONUSU :Davacı kooperatif adına, kat karşılığı inşaat sözleşmesi uyarınca edindiği dairelerin satışından kaynaklanan hasılatı kayıt ve beyan dışı bıraktığı yolunda düzenlenen vergi inceleme raporuna dayanılarak 2008 yılı için re'sen tarh edilen kurumlar vergisi ile kesilen bir kat vergi ziyaı cezasının ve 213 sayılı Vergi Usul Kanunu'nun 353/1 ve mükerrer 355/1-(1),(4). maddeleri uyarınca kesilen özel usulsüzlük cezasının kaldırılması istemiyle açılan davayı; Danıştay Dokuzuncu Dairesince özel usulsüzlük cezasına ilişkin hüküm fıkrası yönünden verilen bozma kararına uyarak yeniden incelemek suretiyle, 213 sayılı Kanun'un mükerrer 355/1. maddesi uyarınca kesilen özel usulsüzlük cezasının 1.600,00-TL tutarındaki kısmı yönünden kabul eden, kalan kısım yönünden reddeden …
 
@@ -152,6 +172,8 @@ sayılı kararının; aleyhe olan kısmının temyizen incelenerek bozulması is
 İleri sürülen iddialar temyize konu Vergi Mahkemesi kararının bozulmasını sağlayacak durumda bulunmadığından, temyiz isteminin reddine ve kararın onanmasına …
 
 ## Danıştay 4. D. 2016/11992 E., 2021/246 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/659856700)
 
 İlk Derece Mahkemesi kararının özeti: Vergi Mahkemesince verilen kararda; davalı idarece söz konusu taşınmazların alım ve satımıyla ilgili taraflar nezdinde yeterince inceleme ve araştırma yapılarak davacının ticari organizasyon dahilinde faaliyet yürüttüğünün ortaya konulamadığı, salt gayrimenkullerin satış işlemlerinin çokluğuna dayanılarak ticari faaliyet yürüttüğü değerlendirmesinde bulunulduğu ihtilaf konusu dönemde yaptığı satışların ticari organizasyon dahilinde ve ticari kazanç elde edilmesi gayesiyle değil, servetin nitelik değiştirerek muhafazası şeklinde olduğu, bu satışları nedeniyle beyanname verme yükümlülüğü bulunmayan davacının takdire sevkinde ve takdir komisyonunca belirlenen matrahlar üzerinden yapılan dava konusu cezalı tarhiyatta hukuka uygunluk bulunmadığı, takdir komisyonu kararının İptali istemine gelince; takdir komisyonu kararının cezalı tarhiyatın ihbarnameyle istenilmesinden önceki aşamalarla ilgili hazırlayıcı-ön işlem niteliğinde olduğu, ortada kesin ve yürütülmesi gerekli bir işlemin söz konusu olmadığından kararının iptaline yönelik isteminin incelenmeksizin reddi gerektiği sonucuna varılmıştır.
 
@@ -185,6 +207,8 @@ Mahkeme kararının resen tarhiyata ilişkin kısmının BOZULMASINA …
 
 ## Danıştay Vergi Dava Daireleri Kurulu 2019/308 E., 2019/900 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/558234400)
+
 Ortaklarına konut edindirmek amacıyla kurulan davacı kooperatifin, bu amacını gerçekleştirebilmek için kooperatif adına kayıtlı olmayan arsa üzerine kat karşılığı inşaat sözleşmesi uyarınca inşaat yapmasının ortak dışı işlem olduğu sabit olup bunun ticari faaliyet olarak kabul edilmesi gerekmektedir. Bu durumda, Kurumlar Vergisi Kanunu'nun 4. maddesinin 1. fıkrasının (k) bendinde yer alan muafiyet şartı ihlal edildiğinden, davacı kooperatif adına kurumlar vergisi mükellefiyeti tesis edilmesinde hukuka aykırılık bulunmadığından Vergi Mahkemesi kararının bozulması gerekmiştir. Öte yandan, bozma kararı uyarınca verilecek kararın sonucu dava konusu özel usulsüzlük cezalarını etkileyeceğinden, özel usulsüzlük cezalarının bozma kararı üzerine oluşacak duruma göre yeniden değerlendirileceği tabiidir. Daire bu gerekçeyle kararı bozmuştur.
 
 …
@@ -192,6 +216,8 @@ Ortaklarına konut edindirmek amacıyla kurulan davacı kooperatifin, bu amacın
 Vergi Mahkemesinin, ... tarih ve E:..., K... sayılı ısrar kararının BOZULMASINA …
 
 ## Danıştay 7. D. 1997/4632 E., 1998/1609 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17622600)
 
 İstemin Özeti : Muris ...'ın 15.6.1995 tarihinde vefatı nedeniyle verilen veraset ve intikal vergisi beyannamesinde beyan edilen arsanın murisin sağlığında kat karşılığında …
 
@@ -206,6 +232,8 @@ eden bina tamamlanmadan, murisin sağlığında yaptığı sözleşme gereği ta
 Temyiz dilekçesinde ileri sürülen iddialar, mahkeme kararının bozulmasını sağlayacak durumda bulunmadığından, temyiz isteminin reddine; kararın onanmasına …
 
 ## Danıştay 4. D. 1995/3870 E., 1996/1074 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17968600)
 
 Davanın Özeti : 6.7.1995 gün ve 22335 sayılı Resmi Gazete'de yayımlanan 51 Seri No'lu Kurumlar Vergisi Genel Tebliği'nin III. Kısmının "İştirak Hisseleri veya Gayrimenkullerin Satışından Doğan Kazançlara İlişkin İstisna" başlıklı A/bölümünün" İstisnadan Yararlanacak Olan Mükellefler"i açıklayan 1 inci maddesinin dördüncü fıkrasında yer alan istisnanın ortak sayısı kadar iktisap edilen konut veya işyerinden doğan kazanç için söz konusu olacağı, kat karşılığı arsa satışında ortak sayısından fazla konut veya işyeri alınması halinde bunlara isabet eden kazanca söz konusu istisnanın uygulanmayacağı hükmü ile buna bağlı olan 3 üncü fıkradaki "bir" ve beşinci fıkradaki "birer" sözcüklerinin iptali istemiyle dava açılmıştır.
 Davacı kooperatif, 5422 sayılı Kurumlar Vergisi Kanunu'nun geçici 23 üncü maddesinin 7 nci fıkrasında kooperatiflerin, ortağın sahip olabileceği en fazla pay tutarı dikkate alınmaksızın, gayrimenkul ve iştirak hisselerinin satışından doğan kazanç istisnasından yararlanacaklarının öngörüldüğü, Tebliğle getirilen, kooperatiflerin ortakları için inşa ettirdikleri dairelerden bir adetten fazlasının istisnadan yararlanamayacağına ilişkin hükmün Kurumlar Vergisi Kanunu'nun bu hükmüne aykırı olduğunu ileri sürmektedir.
@@ -256,6 +284,8 @@ Davalı kooperatif tarafından arsa payı karşılığı inşaat sözleşmelerin
 Direnme kararının Özel Daire bozma kararında belirtilen ve yukarıda açıklanan genişletilmiş gerekçe ve nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2022/1399 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847922600)
 
 Davalı muris ... vekili cevap dilekçesinde; taraflar arasında imzalanan sözleşmeler gereğince paylaşımın %32 oranında müvekkiline, %68 oranında ise kooperatife ait olmak üzere belirlendiğini, ayrıca A bloğun zemin katındaki dükkânların müvekkiline verilmesi gerektiğini, ancak kooperatifin fazla daire alabilmek için inşaatlardaki kat sayısını yükselttiğini, müvekkiline teslim etmesi gereken dükkânların teslim edilmediğini, hâlen iskânın alınmadığını belirterek davanın reddini savunmuştur.
 

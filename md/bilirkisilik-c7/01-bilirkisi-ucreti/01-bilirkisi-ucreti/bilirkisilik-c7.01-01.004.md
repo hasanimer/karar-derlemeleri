@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2019/4572 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/549629800)
+
 Bu durumda birleşen 2015/290 Esas sayılı dava dosyasında hükme esas alınan raporu düzenleyen bilirkişi kurulu 09.02.2017 tarihli ek raporunda 10 aylık gecikme nedeniyle arsa sahiplerinin isteyebileceği toplam 9.000,00 TL gecikme nedeniyle uğranılan zarardan cezai şart olarak hükmedilen 5.000,00 TL çıkartıldıktan sonra, gecikmede de yükleniciler kusurlu olduğundan, gecikme nedeniyle davacıların uğradığı 4.000,00 TL cezayı aşan zararın davalı yüklenicilerden tahsiline karar verilmesi gerekirken yanlış değerlendirme ile kira kaybı talebinin reddi doğru olmamıştır.
 
 Yüklenicilerin açtığı birleşen 2014/339 Esas sayılı dava dosyasında talep edilen yetki ve alacak istemlerinin incelenmesi için mahkemenin 16.02.2016 tarihli oturumunun 1. maddesinde yükleniciler tarafından yatırılması istenen 1.000,00 TL bilirkişi ücreti, 6100 sayılı HMK'nın 324/1. maddesinde belirtilen delil avansı niteliğinde olup mahkemece aynı maddenin 2. bendine göre yüklenicilere avansın yatırılmaması halinde, talep edilen delilin gösterilmesinden vazgeçilmiş sayılacağına dair ihtarda bulunulmamış ise de; söz konusu dava davacıları yükleniciler, keşif ve bilirkişi ücretinden ibaret delil avansını yatırmayacaklarını beyan ettiklerinden mahkemece yüklenicilerin keşif ve bilirkişi incelemesi yapılması …
@@ -33,6 +35,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle birleşen 2015/290 Esas sayı
 …
 
 ## Yargıtay 13. HD 2019/4071 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514056200)
 
 Davacı, dava konusu taşınmazı kadastrosu yapılmazdan evvel tapusuz iken 08.06.1990 tarihli harici satış sözleşmesi ile davalıdan satın aldığını, söz konusu sözleşmeye dayanarak taşınmazın adına tespit ve tescili amacı ile açtığı davanın kadastro çalışmalarının başlaması nedeni ile görevsizlik kararı ile kadastro mahkemesine gönderildiğini, yargılama sonucunda aleyhine karar verildiğini ve tescili gerçekleştiremediğini, ifa imkansızlığının söz konusu olduğunu, taşınmazı 18.000 DM'ın TL karşılığı 24.751,00 TL'ye satın aldıını, davalıya ödenen satış bedelinin bugün itibari ile Euro değerinin 8.180 Euro olduğunu, taşınmazın kendisinin olduğu inancı ile masraf yaptığını, ayrıca tapu almaya çalışırken de 1000 Euro masrafı olduğunu, 9180 Euronun karar tarihindeki kur değeri üzerinden ve avlu masrafı 1000 TL nin dava tarihinden itibaren işleyecek yasal faizi ile tahsiline, mümkün olmaz ise taşınmazın dava tarihindeki değerinin tespiti ile fazlaya ilişkin hakları saklı kalmak kaydı ile 22.593,00 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile tahsiline karar verilmesini istemiştir.
 
@@ -48,6 +52,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 11. HD 2019/3979 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/508729800)
+
 Davacı vekili, müvekkilinin DAVARO adlı filmin mali haklarının sahibi olduğunu, davalı şirkete ait Shopping Chanel isimli kanalda müvekkiline ait filmin 8.4.2013 tarihinde saat 00:50'de izinsiz yayınlandığını, davalının bu eyleminin FSEK 68. maddesi uyarınca müvekkilinin mali haklarına tecavüz teşkil ettiğini ileri sürerek fazlaya dair haklar saklı kalmak kaydıyla emsal rayiç bedelin üç katı olan 30.000,00 TL'nin yayın tarihinden itibaren işleyecek ticari faiziyle birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının dava konusu eser üzerinde hak sahibi olduğunu ispat etmesi gerektiği, sunulan belgelerden bu durumun ispat edilemediğini, savunarak davanın reddini istemiştir.
@@ -61,6 +67,8 @@ FSEK'na dayalı maddi tazminat istemli davada mahkemece davanın kabulüne karar
 SONUÇ: Yukarıda (1) no'lu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine; (2) no'lu bentte açıklanan nedenlerle hükmün 6. numaralı bendinden "ve bozma sonrası yapıldığı anlaşılan 2.250,00TL bilirkişi ücreti" ibaresinin çıkarılmasına, yine aynı bentte yer alan "4.766,70TL" ibarenin çıkarılarak yerine "2.516,7TL" ibaresinin yazılmasına, hükmün bu haliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 19. HD 2018/6083 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/463059200)
 
 Davacı vekili, davacının davalıya sattığı ve teslim ettiği elektronik eşya ve televizyona istinaden düzenlenen fatura bedellerinin ödenmemesi nedeniyle başlatılan icra takibine davalının itiraz ettiğini ileri sürerek, itirazın iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -76,6 +84,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2018/5727 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/425590000)
+
 Davacı; davalının tahakkuk ettirilen fatura bedellerini ödemekten imtina ettiğini, alacağın tahsili amacıyla davalı aleyhine ilamsız icra takibi başlattıklarını, davalının haksız itirazı nedeniyle takibin durduğunu ileri sürerek, itirazın iptali ile takibin devamına ve alacağın %20’sinden az olmamak üzere icra inkar tazminatına karar verilmesini istemiştir.Davalı; abonelik sözleşmesinin uzatma süresinin bitiminden sonra başka bir ... öperatörü ile sözleşme akdedildiğini, tüm taahhütlerini yerine getirmiş olmasına rağmen, davalının haksız şekilde uzatma süresi boyunca yaptığı indirimleri talep ettiğini savunarak, davanın reddini dilemiştir.
 
 …
@@ -87,6 +97,8 @@ Somut uyuşmazlıkta; bilirkişi delili masraflarının karşılanması amacıyl
 önceki rapor doğrultusunda karar verilmesi isteğini duruşma sırasında sözlü olarak beyan ettiği, mahkemece yeniden bilirkişi raporu alınması gerektiği kanaatinin açıklanmış olması nedeniyle artık bilirkişiye yönelik giderin taraflarca yatırılmaması halinde, usul yasasındaki düzenleme gereğince bu delile özgü olmak üzere masraflarının suç üstü ödeneğinden karşılanarak temini yoluna gidilebileceği gözetilerek, toplanan deliller çerçevesinde bir karar verilmesi gerekirken, yazılı şekilde karar verilmesi doğru olmamış, bu husus bozmayı gerektirmiştir.SONUÇ:
 
 ## Yargıtay 14. HD 2018/3098 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421070200)
 
 Dava, suya vaki elatmanın önlenmesi ve eski hale getirilmesi istemine ilişkindir.
 
@@ -107,6 +119,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 8. HD 2017/16385 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/384841400)
+
 Şikayetçiler borçlu ... ve ... ..., icra takibine dayanak yapılan ilam hakkında yargılamanın yenilenmesi talebinde bulunduklarını, davanın halen derdest olduğunu, ayrıca taraflar arasında halen dayanak ilamda hükme esas alınan kat malikleri kurulu kararlarının iptali istemiyle görülen dava bulunduğunu ileri sürerek, bu davalar sonuçlandıktan sonra borcun belirlenmesini ve dosya borcunun yanlış hesaplandığını açıklayarak düzeltilmesini talep etmişlerdir. Mahkemece şikayetçi ... ...’nun icra takibinin tarafı olmaması sebebiyle şikayetinin reddine; diğer şikayetçi ...’nun talepleri yönünden ise, takibe dayanak ilamın kesinleştiği, İcra Hukuk Mahkemesi’nin dar yetkili olması sebebiyle diğer davaların bekletici mesele yapılamayacağı gerekçesiyle bu yöndeki taleplerin reddine; kapak hesabına yönelik şikayet bakımından ise, verilen kesin süre içerisinde bilirkişi ücreti yatırılmaması sebebiyle şikayetçinin talebinden vazgeçtiği kabul edilerek şikayetin reddine karar verilmiştir.
 Kararın borçlular tarafından temyizi üzerine şikayetçi.’nun temyiz itirazları yönünden; tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz taleplerinin reddine, borçlu ...’nun temyiz itirazları yönünden ise, şikayetçinin sair temyiz itirazlarının reddine, 11.06.2015 tarihli tensip zaptının 4. bendinde, “şikayetçilere tebliğinden itibaren 2 haftalık kesin süre içerisinde kapak hesabına itiraz ettikleri için 250 TL bilirkişi ücreti yatırılmasına, verilen kesin süreye uyulmaz ise şikayetçilerin kapak hesabına itirazdan vazgeçmiş sayılacaklarına, ihtarlı meşruhatlı davetiyenin tebliğine” şeklinde karar verildiği , tensip zaptının şikayetçilere tebliğ edildiği, tebligat zarfındaki açıklamaya göre zarfta, 11.06.2016 tarihli tensip zaptının bulunduğunun belirtildiği ancak, açıkça hükme bağlanmasına rağmen, tebligat zarfında bilirkişi ücreti konusundaki ihtar ve meşruhata yer verilmediği, bu nedenle, şikayetçiye bilirkişi ücretini yatırması için usulüne uygun kesin süre verildiğinin kabul edilemeyeceğinden bahisle şikayetin reddine karar verilmesinin doğru olmadığı gerekçesiyle hükmün bozulması
 üzerine;
@@ -118,6 +132,8 @@ lehine olduğu için şikayetçilerin kapak hesabına itirazlarının...reddine,
 Borçluların temyiz itirazlarının reddi ile usul ve kanuna uygun olan ... 1. İcra Hukuk Mahkemesi’nin 27/09/2016 tarih 2016/825 Esas 2016/989 Karar sayılı kararının İİK'nun 366. ve 6100 sayılı HMK'nun Geçici 3. maddesinin yollamasıyla 1086 sayılı HUMK'nun 438. maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 22. HD 2017/8750 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/331485600)
 
 Davacı, dava dilekçesinde fazla çalışma ücreti, ikramiye, maddi ve manevi tazminatlarının davalıdan tahsilini talep etmiştir.
 
@@ -135,6 +151,8 @@ Hüküm fıkrasında, “Davalı tarafından sarf edilen 75,00 TL bilirkişi üc
 
 ## Yargıtay 20. HD 2017/7502 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/369556300)
+
 Mahkemece davacı kesin süre içerisinde gider avansını yatırmadığından HMK'nın 115/2 maddesi gereğince davanın usulden reddine karar verilmiş, hüküm asli müdahil ... vekili tarafından temyiz edilmiştir.
 
 Dava 6100 sayılı HMK'nın yürürlükte bulunduğu tarihte açılmıştır. 01/10/2012 tarihinde yürürlüğe giren 6100 sayılı HMK'nın 114/g maddesinde gider avansı dava şartı olarak düzenlenmiştir. HMK'nın 120. maddesinde “davacı, yargılama harçları ile her yıl Adalet Bakanlığınca çıkarılacak gider avansı tarifesinde belirlenecek olan tutarı, dava açarken mahkeme veznesine yatırmak zorundadır. HMK'nın 324. maddesinde ise delil ikamesi avansı düzenlenmiştir. 03/04/2012 tarihli Resmi Gazete'de yayımlanan Hukuk Muhakemeleri Kanunu Yönetmeliğinin 45/1. maddesi “davacı, yargılama harçları ile her yıl bakanlıkça çıkarılacak gider avansı tarifesinde belirlenecek olan tutarı dava açarken mahkeme veznesine yatırmak zorundadır. Gider avansı, her türlü tebligat ve posta ücretleri, keşif giderleri, bilirkişi ve tanık ücretleri gibi giderler için davacıdan alınan meblağı ifade eder.” düzenlemesini haizdir. Yönetmeliğin 45/3. maddesi uyarınca gider avansının verilen kesin süre içerisinde yatırılmaması halinde dava, dava şartı yokluğundan reddedilecektir. Yönetmeliğin 45/4. maddesine göre ise, delil avansının yatırılmaması halinde, o delilden vazgeçilmiş sayılacaktır.
@@ -146,6 +164,8 @@ Yukarıda yazılı düzenlemeler uyarınca, dosya kapsamından, 31/03/2015 tarih
 SONUÇ: Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK'nun 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 1. HD 2017/6090 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/380917000)
 
 Dava, çaplı taşınmaza el atmanın önlenmesi, muarazanın giderilmesi olmadığı takdirde tazminat isteğine ilişkindir.
 
@@ -163,6 +183,8 @@ Ne var ki, anılan husus yeniden yargılama yapılmasını gerektirmediğinden; 
 
 ## Yargıtay 3. HD 2017/4340 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/357324700)
+
 Mahkemece, gider avansının tamamlanması için davacı vekiline verilen kesin süreye rağmen gider avansının tamamlanmadığı gerekçesiyle davanın usulden reddine karar verilmiş, hüküm süresi içinde davacı vekili tarafından temyiz edilmiştir.
 
 …
@@ -172,6 +194,8 @@ Somut olayda, davacı tarafın yatırması gereken bilirkişi ücreti, niteliği
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince davacı yararına BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 3. HD 2017/3688 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/329073300)
 
 Davacı vekili dilekçesinde; halen 4.865 TL olan aylık kira bedelinin 01.08.2012 tarihinden itibaren aylık net 9.500 TL olarak tespitini istemiştir.
 
@@ -189,6 +213,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan esaslar gözönünde tutulmaksızı
 
 ## Yargıtay 11. HD 2017/1888 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/357747600)
+
 Davacı vekili, dilediği an geri almak kaydıyla davalıya 68.860,00 DM borç para verdiğini, müvekkilinin verdiği parayı davalı şirket yetkililerinden geri istediği halde davalı şirketin her hangi bir ödemede bulunmadığından bahisle 68.860,00 DM karşılığı olan 34.430,00 EURO'nun 15/05/2001 tarihinden itibaren faiziyle birlikte aynen veya fiili ödeme tarihindeki TL karşılığının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının müvekkili şirketin ortağı olduğunu, TTK'nın 329 ve 405. maddeleri gereğince şirket ortaklarının hisse bedellerini şirketten geri istemesinin mümkün olmadığını, davacının müvekkiline her an geri alabileceği garantisi ile para verdiğine ilişkin iddianın gerçek olmadığını, davacının dayandığı makbuzdaki imzaların müvekkili şirket ile hiç bir ilgisinin olmadığını, davacının şirket paylarını üçüncü kişilerden edindiğini bu nedenle şirketin kâr ve zararına ortak olduğunu, BK'nın 126. maddesi gereğince şirket ile ortaklar arasındaki davaların 5 yıllık zamanaşımı süresine tabi olduğunu, 15/05/2001 tarihinden dava tarihine kadar zamanaşımı süresinin geçtiğini, hatta BK'nın 66. maddesindeki 1 yıllık ve 10 yıllık zamanaşımı sürelerinin de geçtiğini, yine haksız fiiller ile ilgili zamanaşımı süresinin dahi geçtiğini, davacının dayandığı makbuzun aslının sunulması gerektiğini, müvekkilinden döviz olarak para istenemeyeceği gibi faiz de istenemeyeceğini savunarak, davanın usulden ve esastan reddini talep etmiştir.
@@ -203,6 +229,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin bütün temyiz itiraz
 
 ## Yargıtay 8. HD 2017/1843 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/318337700)
+
 Borçlu asil, 2004 yılından itibaren düzenli olarak nafaka borcunu ödediğini, sadece 2007 – 2008 yılları arasında ödeme yapmadığını ileri sürerek borca ve fer’ilerine itiraz etmiştir.
 Mahkemece, borçlunun ne kadar borcunun bulunduğunun tespiti yönünden yaptırılacak bilirkişi incelemesi için gerekli avansın yatırılması için verilen kesin süreye ilişkin muhtıranın borçluya önce 21.04.2014 tarihinde ve daha sonra da 11.07.2014 tarihinde tebliğ edilmesine rağmen verilen kesin süre içerisinde avans yatırılmadığından bu konuda rapor alınamadığı gerekçesiyle talebin HMK’nun 114/g, 115, 120 ve 94. maddeleri uyarınca usulden reddine karar verilmiş, kararın borçlu vekili tarafından temyizi üzerine Dairemizce, 300,00 TL bilirkişi ücretinin 2 haftalık kesin süre içerisinde yatırılması gerektiğine ilişkin tensip zaptının, 21.04.2014 tarihinde borçluya tebliğ edildiği, bilirkişi ücretinin 28.04.2014 tarihinde PTT şubesinden yatırıldığının dosya kapsamından anlaşıldığı Mahkemece, borçlu tarafından yatırılan avansın, PTT şubesinden süresi içerisinde çekilmediğinden borçluya iade edildiği borçlunun paranın iade edildiğini hükümden sonra öğrendiği, paranın PTT şubesinden çekilmeyerek, iade edilmesinde, borçluya atfedilebilecek bir kusur bulunmadığından, borçluya tekrar süre verilerek yargılamaya devam olunması gerektiğinden bahisle hükmün bozulması üzerine Mahkemece, borçluya
 bilirkişi ücretinin yatırılması için 2. kez verilen kesin süreye ilişkin muhtıranın 11.07.2014 tarihinde tebliğ edildiği ve bu kesin süreye rağmen de bilirkişi ücretinin yatırılmadığı açıklanarak ilk kararda direnilmiştir. 02.12.2016 tarihinde yürürlüğe giren 6763 sayılı Kanun'un 45. maddesi ile 6100 sayılı HMK'na eklenen Geçici 4/1. maddesi uyarınca, inceleme yapılmak üzere, dosya Dairemize gönderilmekle yeniden yapılan inceleme sonucunda;
@@ -212,6 +240,8 @@ bilirkişi ücretinin yatırılması için 2. kez verilen kesin süreye ilişkin
 SONUÇ : 1-Dairemizin 29/02/2016 tarih ve 2014/23030 E.- 2016/3593 K. sayılı bozma kararının kaldırılmasına …
 
 ## Yargıtay 17. HD 2017/536 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/322294800)
 
 Davalı 05.05.2014 tarihli cevap dilekçesinde; açılan davanın haksız bir dava olduğunu, suç işlemediğini, meydana gelen kazada davacının kusurlu olduğunu, aracı kullanan kişinin alkollü olduğunu, savunarak davanın reddini talep etmiştir.
 

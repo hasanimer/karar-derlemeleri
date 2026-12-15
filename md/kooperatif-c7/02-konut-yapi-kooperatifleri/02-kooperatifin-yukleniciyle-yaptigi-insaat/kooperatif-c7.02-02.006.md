@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2019/5277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555899000)
+
 Asıl dava yönünden de; iş sahibince davalıya ciro edilerek verilen çekin tahsil edilip edilmediği araştırılıp, birleşen davada tespit edilecek eksik ve kusurlu işlerin giderim bedeli de dikkate alınarak menfi tespit isteminin esası ile ilgili hüküm kurulması, tamamı ile ilgili menfi tespit isteminde haklı olduğu kabul edilse dahi yapılacak araştırma sonucuna göre ciro edilen çek ödenmişse çekin ödendiği tarihten itibaren avans faizi ile birlikte bedelinin istirdatına karar verilmesi, icra takibine konu edilip ihtiyatî tedbir nedeni ile ödenmeyen bono ile ilgili istirdat kararı verilemeyeceğinden sadece borçlu bulunulmadığının tespitinin gerektiği'' belirtilmiş ise de; bu kez yapılan incelemede dosyada bulunan Türkiye İş Bankası ... Şubesi'nin 24.12.2012 tarihli yazısından asıl davanın konusu olan ve iş sahibi kooperatif tarafından davalı yükleniciye ciro edilerek verilen 25.08.2011 keşide tarihli, 12.500,00 TL bedelli 3240458 seri nolu çekin 25.08.2011 tarihinde ödendiği anlaşılmıştır.
 
 Bu durumda mahkemece davacı iş sahibince ciro edilip, davalı yükleniciye verilen 25.08.2011 keşide tarihli, 12.500,00 TL meblağlı çekin 25.08.2011 tarihinde ödendiği anlaşıldığından; birleşen davada tespit edilecek eksik ve kusurlu işlerin giderim bedeli de dikkate alınarak menfi tespit isteminin esası ile ilgili hüküm kurulması, tamamı ile ilgili menfi tespit isteminde haklı olduğu kabul edilse dahi ciro edilip, ödenen çekle ilgili çekin ödendiği tarihten itibaren işleyecek avans faiziyle birlikte bedelinin istirdatına karar verilmesi, icra takibine konu edilip, ihtiyatî tedbir kararı verildiği için ödenmeyen bono ile ilgili istirdat kararı verilemeyeceğinden, sadece borçlu bulunulmadığının tespitine karar verilmesi gerekirken; asıl ve birleşen dosya davacısı iş sahibince ciro edilerek davalıya verilen çekin ödendiğine ilişkin bankanın yazı cevabı gözden kaçırılarak çekin ödenip ödenmediğinin araştırılması yönünden de hükmün bozulduğu bu kez yapılan incelemede anlaşıldığından, asıl ve birleşen dosya davacısı iş sahibi kooperatifin ve asıl dosya davacıları ... ile ...'ın karar düzeltme isteminin bu yönden kabulü gerekmiş; kararın bu sebeple de bozulması uygun bulunmuştur.
@@ -30,6 +32,8 @@ Bu durumda mahkemece davacı iş sahibince ciro edilip, davalı yükleniciye ver
 dikkate alınarak menfi tespit isteminin esası ile ilgili hüküm kurulması, tamamı ile ilgili menfi tespit isteminde haklı olduğu kabul edilse dahi ciro edilerek ödenen çekle ilgili çekin ödendiği tarihten itibaren işleyecek avans faizi ile birlikte bedelinin istirdatına karar verilmesi, icra takibine konu edilip, ihtiyatî tedbir kararı verildiği için ödenmeyen bono ile ilgili istirdat kararı verilemeyeceğinden, sadece borçlu bulunulmadığının tespitine karar verilmesi gerektiği''ne ilişkin gerekçe ilave edilerek hükmün değiştirilen bu gerekçe ile BOZULMASINA …
 
 ## Yargıtay 15. HD 2019/5161 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/558516300)
 
 Davalı ise, davacının sözleşme gereği edimlerini yerine getirmediğini, sözleşmede devir ve temlik yasağı olmasına rağmen inşaat yapımı ile ilgili bilgileri ve muvafakatleri dışında ... Ltd.
 
@@ -46,6 +50,8 @@ Kat karşılığı inşaat yapım sözleşmeleri, tapuda pay devrini de içerdi�
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalılar vekilinin 2. bendin kapsamı dışında kalan diğer temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle davalılar vekilinin temyiz itirazlarının kabulü ile hükmün davalılar yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2019/5081 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/553111100)
 
 Davacı, 2013 yılı olağan genel kurul kararında müteahhide 60.000,00 TL ödenmesine karar verildiğini, 26.02.2016 tarihinde yapılan 2015 yılı olağan genel kurulunda ise haklı gerekçe olmaksızın bu ödemeden imtina edildiğini, yapılan tebligatların uygun olmadığı halde toplantının düzenlendiğini, genel kurul kararının hukuka aykırı olduğunu ileri sürerek 2015 yılı olağan genel kurul kararının iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -64,6 +70,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı yetkilisinin temyiz itirazları
 
 ## Yargıtay 15. HD 2019/4372 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/549883500)
+
 Davacı ... ili ... ilçesi ... Mahallesi 1618 ada 1 parselde kayıtlı E Blok 29/1 bağımsız dubleks mesken, 1618 ada 1 nolu parselde E Blok 29/2 bağımsız dükkan, 1618 ada 2 parselde kayıtlı D Blok 2 nolu bağımsız bölümde bulunan mesken daire ile 1618 ada 2 nolu parselde kayıtlı D Blok 5 nolu bağımsız mesken daireyi taraflar arasındaki ... Noterliği'nce düzenlenen 30.10.1989 tarih 4413 yevmiye nolu Kat Karşılığı İnşaat Sözleşmesi ile davalılardan alma hakkını kazandığı halde, davalıların bu daireleri teslim etmediklerini, Yargıtay derecatından da geçerek kesinleşen ...
 
 …
@@ -76,6 +84,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalılar vekilinin temyiz itirazları
 
 ## Yargıtay 15. HD 2019/3877 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537502500)
+
 Menfi zarara da, sözleşmenin yapılmasına ilişkin giderler, sözleşmenin yerine getirilmesi ve karşılıklı edimin kabul edilmesi için yapılan masraflar, sözleşmenin geçerliliğine inanılacak başka bir sözleşme fırsatının kaçırılması dolayısıyla ve başka bir sözleşmenin yerine getirilmemesi dolayısıyla uğranılan zararlar ve dava masraflarının gireceği kabul edilmektedir ( Yargıtay 15. Hukuk Dairesi'nin 01.12.2016 gün 2016/4313 Esas, 2016/4946 Karar, 27.02.2009 gün 2008/1658 Esas, 2009/1058 Karar sayılı ilamları).Sözleşmenin ifası için yapılması gereken masraflar kural olarak talep edilemez. Çünkü yapılacak işte kâr edilebilmesi için bu masrafların yapılması zorunludur ve yapılan iş bedeline dahildir. Ancak işin bir bölümü yapıldıktan sonra ve iş tamamlanmadan önce sözleşmenin feshedilmesi-dönülmesi halinde eksik kalan kısmın ifası için yapılan masrafların isteneyemeceğinin kabulü haklı sayılamayacağından yapılan zorunlu giderlerin işin ifa edilen kısmına oranlanarak bulunacak miktarın ödenecek ya da ödenmiş iş bedeline dahil kabul edilip ödendiğinin kabulü, yapılmayan bölüme isabet edecek oranda yapılan masrafın yükleniciye iade edilmesi gerekir. (Yargıtay 15.
 Hukuk Dairesi'nin 21.02.2008 gün 2006/6555 Esas, 2008/1047 Karar ve 09.02.2016 gün 2015/5062 Esas, 2016/766 Karar sayılı ilamları).Arsa payı karşılığı inşaat yapım ve satış vaadi sözleşmesinin feshi halinde ödenmesi yükleniciye yükletilse dahi inşaat yapılacak arsanın emlak vergisi yükümlüsü ve Yapı Denetim Kanunu'na göre yapı denetim hizmet sözleşmesinin tarafı arsa sahibi olacağından bunları ödeyen arsa sahibi yükleniciden istirdadını talep edemez ise de; yüklenicinin gerçekleştirdiği imalâtlarla ilgi çalıştırdığı işçilerin SGK primleri ve vergilerini iş ve imalât bedeline dahil olarak iş-arsa sahibinden tahsil ettiği veya edeceği ve bunların ödeme yükümlüsü yüklenici olacağından, bunları yüklenici adına ödediğini kanıtlayan iş-arsa sahibi kendisine sebepsiz zenginleşme yükümlerine göre ödenmesini isteyebilir.Arsa sahibi kooperatifin ... 2. Asliye Ticaret Mahkemesi'nin 2012/447 Esas sayılı dosyasında açıp görevsizlikle ... 19.
 
@@ -87,6 +97,8 @@ Asliye Hukuk Mahkemesi'nin 2013/19 Esas ve bozmadan sonra 2018/521 Esas numaras�
 Kararın belirtilen sebeplerle bozulması uygun bulunmuştur.SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı-birleşen dosya davacısı arsa sahibinin diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile hükmün davalı-birleşen dosya davacısı arsa sahibi kooperatif yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2019/3872 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/535012000)
 
 Davacı vekili, taraflar arasında imzalanan 23.08.2011 tarihli sözleşmenin mahkeme kararı ile feshedildiğini, davacı yüklenicinin fesih aşamasına kadar inşaata başlamak üzere bir kısım masraflar yaptığını ileri sürerek fazlaya ilişkin hakları saklı kalmak üzere 10.000 TL’nin davalıdan tahsilini talep ve dava etmiştir.
 
@@ -104,6 +116,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 23. HD 2019/3780 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/543284900)
+
 Mahkemece, iddia, savunma, bilirkişi raporu ve dosya kapsamına göre kooperatif yöneticisi olan davalılar arsa payı karşılığı inşaat sözleşmesi gereğince yüklenicinin edimini ayıpsız ve tam ifa etmesi konusunda gereken tedbirleri almadıklarından eksik ve kusurlu imalatlardan ve binanın iskanın alınamaması nedeniyle davacının uğramış olduğu zarardan sorumlu olduklarından davanın kabulü ile davacının eksik ayıplı ifa ve değer kaybı nedeniyle uğradığı toplam 33.100 TL'nin taşınmazın teslim tarihinden itibaren işleyecek değişen oranlardaki reeskont faizi ile birlikte davalılardan müştereken ve müteselsilen alınarak davacıya ödenmesine, fazlaya ilişkin talebin reddine karar verilmiştir.
 
 …
@@ -116,12 +130,16 @@ SONUÇ:Yukarıda (1) no'lu bentte açıklanan nedenlerle asıl ve birleşen dava
 
 ## Yargıtay 15. HD 2019/3756 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/541527100)
+
 Yargıtay'ın bozma kararına uyan mahkeme, bozma kararı uyarınca işlem yapmak ve hüküm vermek zorundadır. Çünkü, mahkemenin bozma kararına uyması ile, bozma kararı lehine olan taraf yararına bir usulü müktesep hak doğmuştur. Dairemizin 24.12.2012 tarih ve 2011/6132 Esas 2012/8049 Karar sayılı ilamıyla kooperatif ile şirket arasındaki sözleşme konusu işin bedelinin götürü bedel olarak değerlendirildiği, 10.02.2004 tarihli protokol ile iş bedelinin 200.000,00 TL’ye indirildiğinin taraflarca kabul edildiği, davaya konu asıl ve birleşen davalarda borçlu olmadığının tespiti ve istirdat talepleri dile getirildiğinden, fazla ödeme miktarı bulunup bulunmadığının tespiti açısından, taşeron şirketin yaptığı iş miktarının hesaplanması sırasında fiziki oranlama yapılarak, eksik ve ayıplı işlerin de dikkate alınarak, eserin gerçekleştiği oran bulunduktan sonra bu oranın 200.000,00 TL götürü bedele oranlanması suretiyle kooperatifin fazla ödeme yapıp yapmadığının tespit edilmesi gerektiği gerekçesiyle bozma yapılmıştır.
 Mahkeme tarafından bozmaya uyulmasına karşın, alınan ek raporun bozmaya uygun olarak düzenlenmediğinin anlaşılması karşısında, aynı gerekçeyle fiziki oran kurularak hesaplama yapılması gerektiği gerekçeyle Dairemizin 13.04.2017 tarih 2016/5686 Esas 2017/1695 Karar sayılı ilamıyla tekrar bozma yapılmıştır. Yerel mahkemece Dairemizin yukarıda belirtilen 2. bozma ilamına uyularak 4. ve 5. ek raporlar da alınmıştır.İkinci bozma sonrası alınan 23.01.2018 tarihli ek raporda, bozma ilamında belirtildiği gibi bir hesaplama yapılmaksızın kök rapordaki veriler esas alınmış, kök raporda ise fiziki oran kurulmaksızın gerçekleşen imalât tutarının Bayındırlık birim fiyatlarına göre hesaplandığı anlaşılmıştır. Yine 17.08.2018 tarihli 5. ek rapor sunulmuş, bu ek raporda da şimdiye kadar alınan kök ve ek raporlar tek tek sıralandıktan sonra, kök rapordaki 2013 yılı Bayındırlık Birim Fiyatları esas alınmış, fiziki gerçekleşme oranı da bu fiyatlara göre değerlendirilmiştir. Netice itibariyle verilen kararlardaki hesaplamanın bozma ilamlarında belirtilen götürü bedel ve fiziki gerçekleşmeye göre hesaplanmadığı anlaşılmaktadır.
 
 Yukarıda belirtildiği gibi mahkemece bozma ilamına uyulması sonucunda bozma ilamı lehine olan taraf yönünden usulü müktesap hak doğacağından, uyulan bozma ilamına göre yargılamanın neticelendirilmesi gerekmektedir.Tüm bu hususlar dikkate alındığında, mahkemece yapılması gereken iş; taraflar arasında 10.02.2011 tarihli protokol ile iş bedelinin götürü bedel olarak 200.000,00 TL olarak belirlendiği dikkate alınarak, yapılan işin gerçekleşme oranı mevcut eksik ve ayıplar da dikkate alınarak tamamına oranlanması, işin ne kadarının yapıldığı konusunda yapılmayan kısımlar ve ayıplı yapılan kısımların değeri de dikkate alınarak, yapılan işin tamamına oranı fiziki olarak belirlenmeli, eserin bu şekilde bulunacak gerçekleşme oranı, götürü bedel olan 200.000,00 TL’ye oranlanması, bu şekilde yüklenicinin iş sahibi kooperatiften, yapılan iş nedeniyle, ne kadar alacağı bulunduğunun belirlenmesi, bu belirlendikten sonra kooperatif tarafından yapılan 193.000,00 TL ödemeden yüklenicinin alacağından düşülerek, fazla bir ödeme yapılıp yapılmadığı belirlenerek asıl dava ve birleşen davalardaki menfi tespit ve istirdat talepleriyle ilgili karar verilmesi gerekmektedir.
 
 ## Yargıtay 15. HD 2019/3672 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/539195900)
 
 Davacılar arsa sahipleri, davalı kooperatif yüklenicidir. Davalı yüklenici kooperatif ile davacılar ve dava dışı ... arasında 15.01.1997 tarihinde ... 17824 ada 4 parsel sayılı taşınmaz üzerinde kat karşılığı inşaat yapımı konusunda sözleşme imzalanmıştır. Sözleşme adi yazılı şekilde düzenlenmiş olup TMK 706, 818 sayılı BK 213, Noterlik Kanunu'nun 60 ve Tapu Kanunu'nun 26. maddeleri hükümleri gereğince noterde düzenleme şeklinde yapılmadığından geçersiz ise de; söz konusu sözleşme uyarınca davalı kooperatife tapuda pay devri yapıldığından ve bu halde sözleşmenin geçersizliğini ileri sürmek hakkın kötüye kullanılması niteliğinde olacağından sözleşme arsa sahipleri ile yüklenici arasında bağlayıcı hale gelmiştir.
 
@@ -133,6 +151,8 @@ Davalı kooperatifin diğer davalı gerçek kişilerin oturduğu bağımsız bö
 SONUÇ: Yukarıda açıklanan nedenlerle davacıların temyiz itirazlarının kabulü ile ... Bölge Adliye Mahkemesi 27. Hukuk Dairesi'nin kararının kaldırılarak ilk derece mahkemesi hükmünün davacılar yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2019/3281 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519364800)
 
 Dava, kat karşılığı inşaat sözleşmesinden kaynaklanan alacak talebine ilişkin olup, mahkemece davanın kısmen kabulüne dair verilen karar, taraflarca temyiz edilmiştir.
 
@@ -153,6 +173,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının tüm, davacının
 
 ## Yargıtay 15. HD 2019/2832 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514922600)
+
 Davacı H.. K.. ile davalı S.. K.. arasındaki davadan dolayı ...
 
 …
@@ -170,6 +192,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının tüm karar düzel
 
 ## Yargıtay 23. HD 2019/2498 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514233000)
+
 Her ne kadar bozma ilamının 2. bendinin 5. paragrafında; dava dışı yüklenici şirket tarafından yeterli imalat yapılmadığının belirlenmesi durumunda, davacının normal kooperatif üyesi olarak değerlendirilmesi ve şimdiki gibi menfi tespit isteminin reddine karar verilmesi gerektiği belirtilmiş ise de, mahkemece menfi tespit talebi yönünden yapılması gereken, bozma içeriğinde bahsi geçen bilirkişi incelemesi sonucunda tespit edilecek davacı borç miktarı nispetinde, dava değeri de dikkate alınarak, hüküm kurulması olup, bozma ilamından şimdiki gibi menfi tespit isteminin reddine karar verilmesine ilişkin kısım çıkarılarak, bozma gerekçelerinin kısmen değiştirilmesine karar vermek gerekmiştir.
 
 …
@@ -178,12 +202,16 @@ SONUÇ: Yukarıda açıklanan nedenlerle, asıl davada davalı vekilinin karar d
 
 ## Yargıtay 15. HD 2019/2342 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/507221300)
+
 Dosya kapsamı, yapılan yazışmalar ve alınan bilirkişi raporları ile taraflar arasındaki sözleşmenin imzalanmasından sonra imar durumundaki değişiklik sebebiyle proje ve ruhsat tadilatı yapılarak bir kat fazla ve altı dubleks daire inşaatının yapıldığı anlaşılmaktadır. Eser ve bunun bir türü olan arsa payı karşılığı inşaat yapım sözleşmelerinde teslimi gereken tarihin saptanmasında sözleşme dışı fazla imalât yapılması halinde yasal olup, iş sahibi yararına da olan bu fazla imalâtın işin yapım süresine etkisinin saptanarak eklenmesi gerektiği kabul edilmektedir.
 Sözleşmenin arsa sahibi ve müteahhidin müşterek beyanları başlıklı bölümünün 1. maddesinde kat sayısında artma veya azalma olması halinde sözleşme çerçevesinde arsa sahipleri ile yüklenici kooperatifin arsa üzerinde, %40 arsa sahiplerine %60 kooperatif-yükleniciye kalmak kaydıyla inşaat yapmak üzere anlaştıkları, imar durumu, kat sayısındaki artış veya azalışların nedeniyle bağımsız bölüm sayılarındaki azalış ve artışların taraflara aynı oranda yansıtılacağına dair hüküm, sözleşme dışı, imar durumundaki değişiklik sebebiyle fazladan yapılan bağımsız bölüm ve inşaatın yapım süresinin işin teslim süresine eklenmesine engel değildir.6100 sayılı HMK’nın 297/II. maddesi gereğince hükmün sonuç kısmında taleplerden her biri hakkında verilen hükümler, taraflara yüklenen borç ve tanınan hakların sıra numarası altında açık, şüphe ve tereddüt uyandırmayacak şekilde gösterilmesi gerekli ve zorunludur.
 Asıl davada kurulan hükümde gecikme bedeli ile ilgili faizin başlangıç tarihi, ihtarın tebliğ tarihi şeklinde yazılmış ise de ihtarın tebliğ tarihi gösterilmemiş, eksik imalât bedeliyle ilgili faizin başlangıç tarihi gösterilmemiş, fazladan yapılan daireler nedeniyle arsa sahipleri yararına hükmedilen imalât bedeli ile ilgili faizin başlangıç tarihi olarak belirtilen dava ve ıslah tarihleri hüküm kısmına yazılmamıştır.
 Hükmün bu haliyle infazında güçlükler olacağı gibi taraflara yüklenen borç ve tanınan haklar tereddüt uyandırmayacak şekilde gösterilmediğinden HMK’nın 297. maddesine uygun değildir.Bu durumda mahkemece hükme esas alınan raporu düzenleyen bilirkişi kurulundan, sözleşmenin imzalanmasından sonra imar durumundaki değişiklik nedeniyle proje tadilatı ve ruhsatı yapılıp alınarak inşaa edilen 6 dubleks daireden ibaret, bir kat fazla inşaat ve imalâtın inşaatın tamamlanma ve teslim süresine etkisi ve saptanacak bu süreye eklenmek suretiyle belirlenecek teslimi gereken tarihten gecikme tazminatı talep edilen tarihe kadar asıl davada arsa sahiplerinin paylarına düşen bağımsız bölümlerle ilgili istemekte haklı oldukları gecikme tazminatı miktarı konusunda gerekçeli ve denetime elverişli ek rapor alınıp değerlendirilerek asıl davada sonucuna uygun bir karar verilmesi, kurulacak hükümde faizin başlangıç tarihlerinin açık olarak gösterilmesi gerekirken eksik inceleme ve yanlış değerlendirme ile ve infazda tereddüt yaratacak şekilde hüküm kurulması doğru olmamış, kararın bozulması uygun bulunmuştur.
 
 ## Yargıtay 15. HD 2019/2340 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/518959500)
 
 Davacı vekili, arsa sahibi müvekkili ile dava dışı ...
 
@@ -194,12 +222,16 @@ Davalılar, edimini taahhüt ettikleri kooperatifin üyesi ve yöneticisi, akdî
 
 ## Yargıtay 15. HD 2019/2200 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519007300)
+
 6100 sayılı HMK’nın 266. maddesine göre, çözümü hukuk dışında, özel veya teknik bilgiyi gerektiren hallerde bilirkişinin oy ve görüşünün alınmasına karar verilebileceği düzenlenmiştir. Söz konusu uyuşmazlığımızda, dava dışı Büyükşehir Belediyesinin yol çalışması nedeniyle sözleşmeye konu taşınmaza yapılan tecevüzün ve belediye tarafından yapıldığı anlaşılan istinat duvarı ile bir kısım davacının davalı yükleniciyi vekâletten azletmeleri nedeniyle bu azlin, yapılacak olan inşaatın süresine etki edip etmediği ile mahkeme tarafından hesaplanan cezada %55 oranında yapılan tenkisin davalı yüklenicinin kooperatif olduğu da gözetilerek makul olup olmadığı hususlarında konusunda uzman bilirkişi kurulundan rapor alınıp, inceleme ve araştırma yapılması gerekirken, bu hususlar üzerinde durulmadan yazılı şekilde karar verilmesi doğru olmamıştır.Mahkeme tarafından hükmedilen alacak miktarına temerrüt oluşturmayan, inşaatların teslim edilmesi gerektiği ve kira tazminatının başlatıldığı 24.05.2011 tarihinden itibaren temerrüt faizine hükmedilmesi de doğru olmamıştır.
 Asıl ve birleşen dava tarihlerinden önce davalı yüklenicinin usulüne uygun temerrüde düşürülmediği anlaşıldığından asıl ve birleşen davada kabul edilen alacak kalemleri için dava ve ıslah tarihlerinden itibaren faize hükmedilmesi gerekmektedir.
 
 Yerel mahkeme kararının davalı kooperatif'in usuli kazanılmış hakkı da gözetilerek belirtilen gerekçelerle davalı yüklenici yararına bozulması gerekirken onandığı bu kez yapılan incelemede anlaşıldığından davalı yüklenicinin karar düzeltme taleplerinin kabulü uygun bulunmuştur.SONUÇ:
 
 ## Yargıtay 15. HD 2019/2034 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/500550500)
 
 Dava, arsa payı karşılığı inşaat yapım sözleşmesinden kaynaklanmış olup, inşaatın süresinde tamamlanıp teslim edilmemesi sebebiyle kararlaştırılan cezai şart alacağının tahsili istemine ilişkindir.
 

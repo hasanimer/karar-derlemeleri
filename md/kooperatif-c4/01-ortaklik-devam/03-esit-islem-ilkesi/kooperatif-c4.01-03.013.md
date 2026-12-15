@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2025/836 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152323000)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; yapılan işlemlerin öncesinde inşaat ve imar hususunun genel kurulda görüşüldüğü, imara aykırılıklarının giderilmesi ve imar mevzuatına uygun hale getirilmesinin kararlaştırıldığı, bu genel kurul kararlarının ferdileşmeye geçilmeden alındığı, kat mülkiyeti tesis edilmeden ve davacıya ait kat mülkiyeti tapudan verilmeden öncesinde bu işlemlerin yapıldığı, imara ilişkin düzenlemelerin davalının tasarrufu dışında İOSB ve Belediye tarafından imar işlemlerinde davalı kooperatifin herhangi bir kusurunun bulunmadığı, yapılan tüm işlemlerin imar mevzuatına uygun olarak yerine getirildiği, davacıya ait bağımsız bölüm tapusunun verilmesinden önceye ilişkin işlemler ile ilgili doğrudan bir zarar talebinde bulunmasının da mümkün olmadığı gerekçesi ile asıl ve birleşen davanın reddine karar verilmiştir.
 
 …
@@ -36,6 +38,8 @@ karar verilmiştir.Kararı, davacı vekili temyiz etmiştir.Dosyadaki yazılara,
 
 ## İstanbul BAM 45. HD 2025/827 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159971700)
+
 Yani sonuç olarak (d) maddesinde bulunan miktar (c) maddesinde bulunan değerle çarpıldıktan sonra bulunan rakamın (b) maddesinde bulunan miktara bölünmesi sonucu bulunacak miktarın (d) maddesinde bulunan davacı ödemelerinin güncel değerinin ilave edilmesi sonucu bulunacak miktar davacı ortağın davalı kooperatiften talep etmesi mümkün olan zarar tutarıdır.Açıklandığı üzere, kooperatif üyesinin ödemelerini hiç yapmamış olması halinde tazminat talep etme hakkı bulunmamakta ise de, eksik ödeme yapmış olması durumunda kural olarak konut karşılığı tazminat talep hakkı bulunduğu kabul edilmelidir...."Somut olayda, davacı/karşı davalı tarafın davalı/karşı davacı kooperatifin üyesi olduğu konusunda uyuşmazlık bulunmamaktadır.Davacı kooperatif üyesine çekiliş ile taşınmaz isabet ettiğine dair çekiliş zaptı, yönetim kurulu ve genel kurul kararı da bulunmamaktadır.
 Davacı üye davalı kooperatifin 105 metrekarelik taşınmaza ilişkin fiil teslim ile tapu iptal ve tescil talebi yönünden üyelikten kaynaklanan mali yükümlülüklerinin yerine getirip getirmediği konusunda bilirkişiler tarafından yapılan değerlendirmede kooperatif kayıtları ve davacı üyenin senet ile para makbuzu suretleri esas alınarak hesaplama ve değerlendirme yapılmıştır. 05.10.2022 havale tarihli rapordaki mali müşavir tespitine göre kooperatif kayıtları usulüne uygun tutulmadığından sahibi lehine delil özelliğine sahip olmadığı bildirilmiştir. Mahkemece itibar edilen 05.06.2020 havale tarihli raporda da davacı üyenin ödemeleri hesaplanırken sunduğu senet ile para makbuzlarındaki bedellerde dikkate alınmasında bu nedenle isabetsizlik bulunmamaktadır.Davacı üyenin ödemelerini eksik yapmış olduğu yargılama boyunca aldırılan tüm bilirkişi raporlarında ortak kanaat olarak bildirilmiştir.
 
@@ -47,6 +51,8 @@ davalı kooperatifin genel kurullarında bu yönde kira ödemesine yapılmasına
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davacı/karşı davalı ve davalı/karşı davacı vekillerinin istinaf başvurularının 6100 sayılı Kanunun 353/1.b.1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2025/725 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160396600)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece ''...Davalı ... Kooperatifi Birliği hakkında dava açılmış ise de dava konusu bağımsız bölüm diğer davalı kooperatife devredildiğinden bu davalı yönünden davanın husumetten reddine karar vermek gerekmiştir Davalı ...
 
@@ -77,6 +83,8 @@ Kooperatif genel kurulunun şerefiye bedeline ilişkin kararlarında toplanan ş
 
 ## İzmir BAM 20. HD 2025/578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149310600)
+
 Davalı vekili cevap dilekçesinde özetle; kooperatif ve ortakları arasındaki uyuşmazlıklarda zamanaşımı süresinin 5 yıl olup davanın zamanaşımına uğradığını, davacı yanın aracı ile yıllara göre ne kadar kazanabileceğini bilecek durumda olduğunu, bu nedenle belirsiz alacak davası açmasının hukuken mümkün olmadığını, gerek Aliağa ve gerek çevre ilçeler ile illerde pek çok sayıda nakliye kooperatifi bulunduğunu, kaldı ki, bazı kişilerin pek çok kooperatifte üyelikler gerçekleştirdiklerinin de bilinen bir durum olduğunu, hiç kimsenin üyeliğini kullanamadı diye ekmek kapısı olarak gördüğü aracını satmayacağını, bunun hayatın olağan akışına da aykırı olduğunu, bu nedenle de öncelikle Kooperatifler Kanununun üyelik için aradığı şartları ve Kooperatif Ana Sözleşmesinin 10. maddesinde belirtilen şartları taşımasının gerektiğini, davacının mahkeme Uyap sisteminden sorgulaması yapıldığında güncel olarak araç maliki olduğu sonucuna ulaşılır ise halen bir şekilde nakliyecilik işi ile uğraştığının da sabit olacağını, zira, nakliye aracı olup taşıma işi yapan bir araç sahibinin vergi mükellefiyetinin aktif olması halinde de gelir elde ettiğinin ve maddi tazminat isteyemeyeceğinin açıkça sabit
 olacağını, davacı yan açısından talep edilen maddi tazminatın, tamamen varsayıma dayalı hesaplar neticesinde ortaya atılmış bir alacak kalemi olup fahiş olduğunu, kaldı ki manevi tazminat talebinin de dayanaksız olup reddinin gerektiğini, gerek Borçlar Kanunu hükümleri ve gerek Yargıtay içtihatları dikkate alındığında manevi tazminat talebinde bulunmasının hukuken mümkün olmadığı gibi istenen manevi tazminatın çok yüksek olduğunu, tazminat yönünden faiz taleplerinin de yerinde olmadığını bildirerek; davanın reddine karar verilmesini talep ettiği görülmüştür.
 
@@ -101,6 +109,8 @@ nakline uygun olup olmadığının belirlenmesi, davacının amaca uygun bir ara
 Davacı vekilinin istinaf itirazlarının yukarıda açıklanan gerekçelerle KISMEN KABULÜ ile, Karşıyaka Asliye Ticaret Mahkemesi'nin 25/12/2020 tarihli 2019/134 Esas ve 2020/450 Karar sayılı kararının HMK 353/1-a-6. maddesi gereğince ORTADAN KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2025/499 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133161900)
 
 Davalı tarafından cevap dilekçesi sunulmadığı anlaşılmıştır.
 
@@ -136,6 +146,8 @@ Bu itibarla, yerel mahkemece yapılması gereken, 1163 sayılı KK’nun 8. madd
 
 ## İstanbul BAM 17. HD 2025/140 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118822500)
+
 12/06/2012 tarihli ve 200 numaralı kararı ile ise, kooperatifi taahhüt altına sokmaya ve ilzam edecek her türlü sözleşme, senet, makbuz, çek ve belge imzalamaya yönetim kurulu başkanının yanında yönetim kurulu üyelerinden herhangi birisinin kooperatif ünvanı üzerine atacakları 2 imza ile kooperatifi temsil ve ilzam etmesine karar verildiği, davalı kooperatifin 29/06/2013 tarihinde yapılan genel kurul toplantısında yönetim kurulu asil üyeliklerine ..., ... ve ...'nın seçildiği, ancak bu genel kuruldan sonra kimin yönetim kurulu başkanlığına seçildiği ile kooperatifin temsil ve ilzamı ile ilgili yönetim kurulu tarafından alınmış bir karara rastlanmadığı anlaşılmış ise de, bahsi geçen makbuzlar ve belgede yer alan kooperatif kaşesi üzerine atılı tek imzaların o dönemin yönetim kurulu başkanı olan ...'e ait olduğu tarafların kabulünde olup ayrıca kooperatif ana sözleşmesinin 46. maddesi uyarınca, kooperatif adına düzenlenecek evrakın muteber olması veya kooperatifi ilzamı için kooperatif ünvanı altında temsile yetkili olanlardan ikisinin imzasının gerekli olduğunun kararlaştırılmış olmasına göre yönetim kurulunun, temsil ve ilzam ile ilgili aksine bir karar alması mümkün olmadığından 2
 imza şartının geçerli olduğu noktasında bir tereddütün bulunmadığı değerlendirilmiştir.Dairemiz kaldırma kararından sonra talimat yoluyla aldırılan bilirkişi raporunda, davalı kooperatife ait tahsilat makbuzlarının bulunmadığı, davalı kooperatife ait 2012-2013 yılları bilanço-gelir tablosu ve 2013 yılı mizan mali belgelerinin incelenmesi neticesinde davacıya ait bir mali kaydın görülmediği tespit edilmiş olup buna göre davalı kooperatif yönünden makbuz üzerine tek imza ile tahsilat yapılmasının teamül halini aldığı ve böyle bir uygulamanın kooperatif tarafından benimsendiği söylenemez. Kooperatif ana sözleşmesinin 46. maddesi uyarınca, kooperatif adına düzenlenecek evrakın muteber olması veya kooperatifi ilzamı için kooperatif ünvanı altında temsile yetkili olanlardan ikisinin imzasının gerekli olduğu kararlaştırılmıştır.
 
@@ -147,6 +159,8 @@ bulunduğuna yönelik davalı kooperatifin 2016 yılına ait mizan kaydı zaten 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istinaf başvurusunun yukarıda belirtilen nedenlerle KABULÜ ile, İstanbul Anadolu 4. Asliye Ticaret Mahkemesinin 2023/108 Esas, 2024/781 Karar sayılı ve 23/10/2024 tarihli kararının 6100 sayılı HMK'nun 353/1-b.2 maddesi gereğince KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2024/2478 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096707300)
 
 Davalı vekilince verilen cevap dilekçesinde özetle; davalı müvekkilinin davacı ...'nin üyesi olduğunu, müvekkilinin üyelik dönemi boyunca aidatları başta olmak üzere kendi üzerine düşen ödemelerin hepsini eksiksiz yerine getirdiğini, akabinde 18/12/2019 tarihinde davacı kooperatifle taahhütname imzalandığını, davalı müvekkilinin 01/01/2019 tarihi itibariyle herhangi bir borcu olmadığının taahhüt altına alındığını, mezkur taahhütnamenin içeriğinin; ''...Kooperatifi'nin ... sıra nolu ortağı olan ...'e ait olan ... pafta,... ada, ... parselde bulunan ... blok, ...kat,... nolu dairenin kendisine 30/03/2013'de yapımı bitirilerek teslim edilmiştir.
 

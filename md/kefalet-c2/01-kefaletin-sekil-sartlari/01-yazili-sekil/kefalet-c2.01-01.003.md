@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2026/425 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205375700)
+
 Davacı vekili dava dilekçesinde özetle; bankanın ... Şubesi ile ... Oto.
 
 …
@@ -48,6 +50,8 @@ Ankara 7.Asliye Ticaret Mahkemesi'nin 08/06/2023 tarih ve 2022/273 Esas 2023/450
 
 ## İstanbul BAM 44. HD 2026/406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199439800)
+
 Hukuk Dairesi’nin 2023/4484 E., 2023/4518 K. sayılı ilamıyla reddedildiği anlaşılmıştır.Mahkemece, davanın kabulüne, davacının takip nedeniyle borçlu olmadığının tespitine, 227.698,30 TL’nin ödeme tarihi 04.10.2021’den itibaren avans faiziyle davacıya iadesine şartları oluşmadığından kötüniyet tazminatı talebinin reddine karar verilmiş, taraf vekilleri istinaf talep etmiştir.Dosya kapsamına göre,uyuşmazlığın, davacının icra dosyasında düzenlenen kefalet tutanağına dayalı olarak borçlu olup olmadığının tespiti ile bu kapsamda yapılan ödemelerin istirdadının mümkün olup olmadığı noktasında toplandığı, davacı tarafından, Bakırköy 2. İcra Müdürlüğü’nün... sayılı dosyasında 21.07.2017 tarihli icra kefalet tutanağı ile 226.575,79 TL yönünden kefil olduğu, ancak bu kefaletin TBK’nın 583. maddesinde öngörülen şekil şartlarını taşımadığı sabittir. İİK'nun 38. maddesi uyarınca icra dairesindeki kefaletler, müteselsil kefalet niteliğinde olup, ilamların icrası hakkındaki hükümlere tâbidir.
 Buna göre, ilamlı icra takibine konu edilebilmesi, bir diğer ifade ile icra kefiline icra emri tebliğ edilebilmesi için, icra kefaletinin yasada öngörülen şekil şartlarına uygun olarak yapılmış olması gerekir.Bu nedenle, TBK m.583’te düzenlenen şekil şartlarının mahkemece re’sen dikkate alınması gereken geçerlilik şartı olarak düzenlendiği, TBK m.12/2 gereği geçerlilik şartlarındaki eksikliğin hükümsüzlük sonucunu doğuracağı bu nedenle taraf beyan ve kabulleri ile hükümsüzlük sonucunun bertaraf edilemeyeceği açıktır. "Kefalet sözleşmesinin şekle aykırılık nedeniyle hükümsüzlüğünü hâkimin re’sen göz önünde tutması gerekir (Tandoğan, s. 741). Alacaklı kesin hükümsüz bir kefalet sözleşmesine dayanarak kefilden ifa talebinde bulunamayacağı gibi, kefilin yapacağı ifanın hükümsüzlüğü düzeltici etkisi de olmaz. Alacaklı ifa talebini dava yolu ile ileri sürerse, hâkim kefil tarafından ileri sürülmese bile şekle aykırılığı görevi gereği göz önünde tutar.
 
@@ -56,10 +60,14 @@ Hatta kefil, kefalet sözleşmesinin şekle aykırılığına dayanmak istemedi�
 
 ## İstanbul BAM 3. HD 2025/2648 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178827200)
+
 Noterliğinin ... yevmiye no.lu ihtarnamesi ile iade edildiğini, tüm bu nedenlerle; davacının dava konusu haksız ve mesnetsiz icra takibine ilişkin itirazlarının kabulü ile birlikte takibin iptalini, yine davacının haksız ve hukuki dayanaktan yoksun davasının reddini, davacının tazminata mahkum edilmesini talep etmiştir.Mahkeme, davalının sözleşme süresi bitmeden tedarikçi değiştirdiği, bu kapsamda davalıya tahakkuk ettirilen cezai şart konulu takibe konu faturaların usulüne uygun düzenlendiği, davalılardan ...'ın kefaletinin TBK'daki şekil şartlarını taşıyıp geçerli olduğu, bu kapsamda alacağın tahsili için yapılan icra takibine yönelik davalı itirazının haksız olduğu gerekçesi ile;"1-Davacının davasının KABULÜ İLE, Davalıların ...'nin 2021/1020346 esas sayılı dosyasına yaptığı itirazın iptali ile, takibin 70.384,20-TL asıl alacak+taleple bağlı kalınarak 633,70-TL işlemiş faiz olmak üzere toplam 71.017,93-TL üzerinden devamına, 2-Asıl alacak miktarı olan 70.384,20-TL'nin %20'si oranında icra inkar tazminatının davalılardan müştereken ve müteselsilen tahsili ile davacıya ödenmesine" karar vermiştir.Kararı davalılar vekili istinaf etmiştir.İstinaf dilekçesinde; bilirkişi raporlarına
 yapıkları itirazlarınını değerlendirilmeden eksik inceleme ile karar verildiğini,ayrıca davalı ... yönünden kefalet hükümleri açısından kefaletin gerçekleşmediğini,bu davalı kefilliğin geçerli olmadığını ve davanın reddi gerektiğini,ayrıca davacı temsilcisi ...'nun borçlandırıcı işlem yetkisinin olup olmadığının sorulması taleplerinin de dikkate alınmadığını,davacının başka tedarikçiye geçmesinden sonra geç ödenen fatura nedeniyle davacının sözleşmeyi feshettiğini,cayma bedeli alınmayacağının davacı temsilcisi Bekir tarafından kendilerine sözlü olarak bildirildiğini,davacının cayma bedeli talep edemeyeceğini,yetkili icra dairesinin Ankara olduğunu,yeniden rapor alınmasını ve davanın reddine karar verilmesi için kararın kaldırılmasını talep etmiştir.6100 sayılı HMK'nun 355 md gereğince, istinaf sebepleri ile sınırlı olarak yapılan incelemeye göre;Dava,cayma bedeli faturalarının tahsiline yönelik yapılan takibe karşı itirazın iptali ve icra inkar tazminatı talebine ilişkindir.
 
 ## İzmir BAM 11. HD 2025/1759 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183669800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davacının, dava dışı borçlunun davalı bankadan kullanmış olduğu krediye kefil olduğu, kefaletin usulüne uygun olarak düzenlendiği gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -73,6 +81,8 @@ benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delille
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2025/1518 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179198100)
 
 Takibe girişmekte kötüniyetli bulunduğu borçlu tarafından açıkça kanıtlanmış olan ya da öyle olduğu ayrıca kanıtlanmasına gerek olmadan dosya kapsamından açıkça anlaşılabilen alacaklı aleyhine kötü niyet tazminatına hükmedilebilir. Somut olayda ise bir finansman şirketi olarak kredi sözleşmesindeki imzanın huzurunda atılmasını sağlamayan davacı, sözleşmeye imzalar atılırken imzaların atan kişiye aidiyeti noktasında gerekli dikkat ve özeni göstermek mecburiyetinde olup, kredi sözleşmesindeki imzanın davalıya ait olup olmadığını da bilebilecek durumdadır. Bu durumda sözleşmedeki kefalet imzasının davalıya ait olmadığının belirlenmesi nedeniyle, davacının kötü niyetli olduğunun kabulü gerekmekte olup, davacı aleyhine kötü niyet tazminatına hükmedilmesi gerekirken reddine karar verilmesi doğru olmamıştır.Davalı ... ... vekili, kefalet sözleşmesinin TBK'nın 20 vd maddeleri gereği genel işlem koşulları kapsamında denetlenmesi gerektiğini ileri sürmüştür. Davaya dayanak kefalet sözleşmesi ise 6098 sayılı TBK'nın yürürlük tarihinden önce imzalanmıştır.
 Bu nedenle söz konusu sözleşmenin, 818 sayılı BK'da bulunmayan ve sonradan yürürlüğe giren 6098 sayılı TBK'da düzenlenen genel işlem koşulları denetimine tabi tutulması mümkün değildir. Bu itibarla davacı vekilinin kefalet sözleşmesinin şekil şartlarına aykırı ve genel işlem koşulları bakımından geçersiz olduğu yönündeki istinaf sebebi yerinde görülmemiştir.Kefalet sözleşmeleri 6098 sayılı TBK'nın yürürlük tarihinden önce 02.11.2011 tarihinde imzalanmış olup, sözleşmenin geçerliliği bakımından o tarihte yürürlükte olan 818 sayılı BK hükümlerine tabidir.818 sayılı BK'nın 484. maddesi uyarınca ise, kefalet sözleşmesi nin geçerli olması için yazılı şekilde yapılması ve kefilin sorumlu olduğu kefalet limitinin gösterilmesi gereklidir. Somut olayda da kefalet sözleşmesi yazılı olarak düzenlenmiş olup kefalet limiti gösterildiğinden, sözleşme geçerli ve bağlayıcı niteliktedir.
@@ -129,6 +139,8 @@ Hükme esas alınan bankacı bilirkişi raporunda kefilin kefil olduğu miktarı
 
 ## Ankara BAM 21. HD 2025/1330 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184734000)
+
 Davalılar vekili cevap dilekçesinde özetle; kefillerin gayri nakdi risklerin deposundan sorumlu tutulabilmesi için taraflar arasında düzenlenen sözleşmede buna dair açık hüküm olması gerektiğini, taraflar arasında akdedilen sözleşmede ise davacının gayri nakdi bedel yönünden kefillerden depo talebinde bulunabileceğine dair açık bir hükmün mevcut olmadığını, talep edilen alacak miktarı kadar davacıya borçları bulunmadığını, kefile başvuru koşullarının oluşmadığını bildirerek davanın reddini istemiştir.
 
 …
@@ -148,6 +160,8 @@ Bu durumda davalı ...'nin teminat mektuplarının tahsis edildiği 01/08/2012 v
 Nakit alacak yönünden temlik eden - gayri nakit alacak yönünden davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/1285 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184360900)
 
 Davalı vekili cevap dilekçesinde özetle; taraflar arasında akdedilen protokolün hiçbir ihtirazi kayıt öne sürülmeden imzalandığını, protokol kapsamında yapılan ödemelerin ihtirazi kayıt ileri sürülmeden ödendiğini, davacıların protokol imzalanıp, müvekkili tarafından icra dosyaları kapatıldıktan sonra fazla tahsilat yapıldığı gerekçesiyle bedel iadesi talebinin dürüstlük kuralına aykırılık teşkil ettiğini, müvekkilinin davacılara kolaylık sağlayarak faizsiz tutar üzerinden icra dosyaları kapsamındaki borcun protokole bağlandığını, davacılardan fazla tahsilat yapılmadığını, kredi sözleşmesinden kaynaklı borç ödemelerinin aksatılması üzerine hesap kat ihtarnamesinin düzenlendiğini, ihtarnamenin davacılara tebliğ edilmesine rağmen herhangi bir ödeme yapılmadığını, davacılar aleyhine icra takibi başlatıldığını, KGF ile müvekkili arasında akdedilen protokole istinaden KGF'nin yaptığı ödemenin müvekkili tarafından KGF adına tahsil edilmek üzere takip edildiğini belirterek davanın reddini istemiştir.
 
@@ -173,6 +187,8 @@ Davacılar vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğin
 
 ## Adana BAM 9. HD 2025/921 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142437700)
+
 Davacı vekili dava dilekçesinde özetle; ... A.Ş. Müşterisi ... ...
 
 …
@@ -193,6 +209,8 @@ Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gere
 Maddesinde belirtilen şekil şartlarına uygun olduğu, dosya kapsamında bulunan genel kredi sözleşmesi incelenmek suratiyle düzenlenen bilirkişi raporunda dava dışı bankanın sözleşme şartlarına uygun temerrüt faizi talep ettiğinin tespit edildiği, bilirkişiye dava dışı banka tarafından ihtar sonrası temlik işlemine kadar herhangi bir ödeme bulunmadığının bildirildiği, davacının usulüne uygun olarak dava dışı bankadan yazılı sözleşme ile alacağı temlik aldığı, noter ihtarname masrafına ilişkin makbuzun dosya kapsamına sunulduğu, sonuç olarak ilk derece mahkemesince verilen kararın usul ve yasaya uygun olduğu anlaşılmıştır.
 
 ## Ankara BAM 21. HD 2025/715 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158597200)
 
 Davalılar vekili cevap dilekçesinde özetle; taraflar arasında çok sayıda kredi ilişkisi bulunduğunu, 26/10/2016 tarihinde kullandırılan 300.000,00 TL miktarlı kredi için ipotek ve rehin teminatı bulunduğunu, bu kredi dışında kullandırılan krediler için müvekkilleri tarafından davacıya verilen ipotek ve rehin bulunmadığını, anılan kredi borcu ödendiği sırada müvekkili şirkete 800.000,00 TL miktarlı kgf teminatlı kredi kullandırıldığını, ipotek ve rehin teminatlı olan kredi borcu ödendikten sonra kgf teminatlı krediye ilişkin taksit ödemeleri geciktiğinden bu kredinin yapılandırıldığını, işbu davaya konu kredilerin kullandırıldığını, müvekkili ... ... takip dayanağı kgf teminatlı kredi sözleşmesinde kefil olarak imzasının bulunmadığı gibi, yapılandırma kapsamında kullandırılan diğer kredilerde de kefil olarak imzasının bulunmadığını bildirerek davanın reddini istemiştir.
 
@@ -230,6 +248,8 @@ Dosyadaki belgelere, mevcut delil durumuna, kararın dayandığı delillerle bel
 1-... Mahkemesi'nin ... tarih, ... Esas ... Karar sayılı kararına karşı davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2025/207 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117291800)
 
 İLK DERECE MAHKEMESİ KARARI:İlk Derece Mahkemesince "Dava konusu 23/09/2013 düzenleme tarihli keşidecisi ..., .... Şti imzasını içeren ...
 

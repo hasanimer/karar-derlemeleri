@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2022/1397 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816365700)
+
 Dava, ticari satış ilişkisine dayalı tanzim edilen mal iade faturasından bakiye alacağın tahsili amacıyla başlatılan ilamsız icra takibine vaki itirazın iptali iptali istemine ilişkin olup, mahkemece yukarıda açıklanan gerekçelerle davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -38,6 +40,8 @@ Davalı tarafından fiyat farkı faturasına ilişkin taraflar arasında yazıl�
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A-Davalının istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2022/1357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785871000)
 
 Davacının değer kaybı dahil tüm masrafları aracın sigortasından alması mümkün iken kötü niyetli olarak davayı açtığını, kazada %100 kusurlu bulunmasının hatalı olduğunu belirterek istinaf yasa yoluna başvurmuştur. Dava, maddi hasarlı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.Dosya kapsamından; 25/05/2016 tarihinde saat 14.20 sularında davalı sürücü ... sevk ve idaresindeki ... plaka nolu aracı ile, Esenyurt, ... Mahallesi, ... Sokakta seyri sırasında yolun sağında park halinde bulunan aracı sollamak için karşıdan gelen aracın şeridine girip aracının ön kısmı ile, karşı istikametten gelen davacı sürücü ... sevk ve idaresindeki ... plaka nolu aracın çarpışması nedeniyle meydana gelen trafik kazasında, maddi tazminat talep edildiği anlaşılmaktadır.
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 281. maddesinde tarafların, bilirkişi raporunun, kendilerine tebliği tarihinden itibaren iki hafta içinde, raporda eksik gördükleri hususların, bilirkişiye tamamlattırılmasını; belirsizlik gösteren hususlar hakkında ise bilirkişinin açıklama yapmasının sağlanmasını veya yeni bilirkişi atanmasını mahkemeden talep edebilecekleri hüküm altına alınmıştır. HMK'nun 357/1. maddesi uyarınca, Bölge Adliye Mahkemesince re'sen göz önünde tutulacaklar dışında, İlk Derece Mahkemesinde ileri sürülmeyen iddia ve savunmalar dinlenemez, yeni delillere dayanılamaz Dosya kapsamında 25/09/2019 uyap kayıt tarihli bilirkişi raporu ile kusur açısından değerlendirme yapılarak davalı sürücü ...'ın % 100 kusurlu olduğu açıklanmış, değer kaybı açısından ön değerlendirme yapılmış, eksiklerin ikmali talep edilmiştir. Eksiklerin ikmali ile 13/02/2019 tarihli bilirkişi ek raporu sunulmuş, ek raporda yine aynı kusur oranı açıklanmış ve günlük kira 90,00 TL hesabıyla 15 günlük süre için 1.350,00 TL hesaplama yapılmıştır.
@@ -71,6 +75,8 @@ Davalı ... Sigorta A.Ş. vekilinin istinaf başvurusunun KABULÜ İLE; HMK.nın
 
 ## Bursa BAM 5. HD 2022/1040 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805539500)
+
 Davacı vekili vermiş olduğu dava dilekçesi ile; davacı bankanın Orhangazi Şubesi ile davalılardan ... Ltd Şti arasında Genel Kredi Sözleşmesi imzalandığını, bu sözleşmede diğer davalıların müteselsil kefil sıfatıyla imzası bulunduğunu, kredi ilişkisi sürerken sözleşmeye uygun biçimde hesabın kat edildiğini ve davalılara ihtarname gönderildiğini, davalıların mal kaçırma girişiminde bulunduklarının belirlendiğini, alacağın tahsili için ihtiyati haciz kararı alınmak suretiyle Bursa 14.İcra Dairesinin 2017/2263 sayılı dosyasıyla takip başlatıldığını, davalı tarafın takipte borca ve yetkiye haksız biçimde itiraz ettiğini ileri sürerek itirazın iptaline, takibin devamına ve davalıların icra inkar tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
 Davalı tarafın davaya cevap verilmemiş olduğu görülmüştür.
@@ -89,6 +95,8 @@ Raporda takipten sonra ancak davadan önce toplam 48.020,00 TL tahsilat olduğu 
 
 ## Sakarya BAM 3. HD 2022/1008 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773266500)
+
 Davalı vekili cevap dilekçesinde; öncelikle zamanaşımı itirazında bulunduklarını, iş bu davanın anılan zamanaşımı süreleri geçtikten sonra açılmış olduğunu, itirazları doğrultusunda davanın reddine karar verilmesi gerektiğini, dava konusu trafik kazası nedeniyle davacı tarafa müvekkili sigorta şirketi tarafından 24/09/2020 tarihinde 14.850,00-TL tazminat ödemesinin yapıldığını, yapılan iş bu ödeme ile müvekkili sigorta şirketinin sorumluluğunun sona erdiğini, bu nedenle de davanın reddi gerektiğini, davayı kabul anlamına gelmemekle birlikte müvekkili sigorta şirketinin Karayolları Trafik Kanununun 91.maddesi ve ZMMS uyarınca sigortalısının kusuru ile 3.şahıslara verdiği zararı poliçe teminat limiti ile sınırlı olmak üzere tazmin etmekle mükellef olduğunu, davanın reddini, yargılama giderleri ile vekalet ücretinin davacı tarafa yükletilmesini talep etmiştir.
 
 Mahkemece davanın kabulü ile; 6.983,28 TL'nin 13/08/2020 tarihinden itibaren işleyecek avans faizi ile birlikte davalı sigorta şirketinin sorumluluğu poliçe teminat limiti ile sınırlı olmak üzere davalıdan tahsili ile davacıya ödenmesine karar verilmiştir.
@@ -102,6 +110,8 @@ Dava, maddi hasarlı trafik kazasından kaynaklanan değer kaybının tahsili is
 Bilirkişi raporunda davacı şirkete ait aracın değer kaybı ZMMS Genel Şartları ekindeki formüle göre hesaplanmıştır. Davacıya ait aracın daha önce karışmış olduğu bir kaza bulunmadığına göre rapordaki hesaplamada isabetsizlik görülmemiştir. Kaldı ki bilirkişi raporu 21.05.2021 tarihinde davalı tarafa tebliğ edilmiş olup davalı taraf HMK m. 281 uyarınca bilirkişi raporuna itiraz etmemiştir. Şu durumda; davacı yararına usuli kazanılmış hak oluştuğundan bilirkişi raporuna yönelik istinaf itirazlarının reddi gerekir. Tarafların tacir olmaları nedeniyle mahkemece avans faizine hükmedilmiş olmasında da hukuka aykırılık bulunmamaktadır.
 
 ## İstanbul BAM 9. HD 2022/851 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/763818100)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
@@ -118,6 +128,8 @@ Bir ceza olmadığı gibi mal varlığı hukukuna ilişkin zararın karşılanma
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davalı vekilinin istinaf başvurusunun HMK 353/1-b-1 maddesi gereğince REDDİNE, Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## Sakarya BAM 5. HD 2022/714 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759736900)
 
 Davacı vekili dava dilekçesinde özetle; davacı alacaklı ile davalı/borçlu Remkar Taşımacılık ve Danışmanlık Ltd. Şti. arasında, "Çayırova-15 Depo, Cephe, Çatı ve Merdiven Çelik İşleri" konulu bir eser sözleşmesi akdedildiğini, bu sözleşme gereğince müvekkili şirketin, "... Mahallesi,...
 
@@ -141,6 +153,8 @@ Taraflar arasındaki ilişki eser sözleşmesi niteliğinde olup davalının ilk
 
 ## İstanbul BAM 3. HD 2022/683 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739605600)
+
 Abone Hizmetleri Uygulama Yönergesi'nin 12-aa) maddesinde "Kolon ve dizi sistemli binalarda polietilen hortumun bittiği noktaya kadar İdare, hortumun kolon içi bina tesisatına bağlandığı noktadan sonra abone; tek sayaçtan su kullanan ve/veya birden fazla yapının su kullandığı site, kooperatif, iş merkezi, villa benzeri toplu yapıların parsel girişine kadar idare, parsel içi tüm bağlantı ve hatların üzerinde meydana gelen arızalardan abone sorumludur. ” hükmü bulunduğu, mahkemenin 'davalı ...'nin ilgili yönerge gereğince davacının iç tesisatındaki arızadan kaynaklı olarak sorumluluklarının bulunmadığını ileri sürmüş ise de davacının davalıdan su almayıp sadece atık su hizmeti alması ve su sayacından geçen su nedeni ile artış söz konusu olmaması nedeni ile davalının bu yöndeki savunmasına itibar edilemeyeceği kanaatine varıldığı...' gerekçesiyle hüküm kurduğu, bu hükmün hukuki dayanaktan yoksun olduğu, dava dilekçesinde ve bilirkişi raporlarına itirazlarında belirttikleri gibi idare ekiplerince yapılan incelemede sayaçla ilgili arızanın olmadığı tespiti yapıldığı, buna ilişkin dava sürecinde inceleme yapılmadığı gibi, ayrıca bilirkişi raporlarında da sayacın arızalı olduğuna dair
 herhangi bir belge ve kanıt sunulmadığı halde sayaç bozukmuş gibi tamamen varsayımlarla bedel tespiti yapıldığı, kaldı ki itirazlı dönemde sayaç bozuk ise sonrasındaki dönemde yapılan tahakkukların da hatalı ve fahiş hesaplanmasının muhtemel olduğu, ancak böyle bir durumun söz konusu olmadığı, davacının sayaçlı tanker abonesi olduğu, bilirkişinin hesap yaparken itiraz edilen döneme ait tanker suyu faturalarını da incelemesi gerektiği, zira ...'nin sadece kanal hizmetinden yararlandığı için davacıya kullanılmış suları uzaklaştırma bedeli tahakkuk ettirildiği, itiraz edilen dönemde ne kadar tanker suyu satın almış, bu aldığı suyla sayaçtan geçen su miktarına uyuyor mu bu hususunda incelenmesi gerektiği belirtilmiş ise de bu husustada inceleme yapılmadığı, müvekkili İdarenin bir kamu kurumu olup yaptığı iş ve işlemlerde hukuk kurallarına göre hareket etmek zorunda olduğu, bu nedenle ... nolu sözleşmeye tahakkuk ettirilen bedellerin de hukuka ve ilgili yönetmeliklere uygun olduğu, verilen kararın usul ve hukuka aykırı olduğu ileri sürülerek,kaldırılması istenmiştir. ...nun 355. maddesi uyarınca, ileri sürülen istinaf sebepleri ile sınırlı olarak yapılan inceleme sonucunda; dava , menfi
 tesbit talebine ilişkindir.
@@ -163,6 +177,8 @@ Davacılar vekili ve davalı ... vekilinin istinaf başvurusunun ayrı ayrı KAB
 
 ## Bursa BAM 13. HD 2022/485 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809933100)
+
 Davalı vekili cevap dilekçesinde, itirazları baki kalmak ve hiçbir surette kabul anlamına gelmemek kaydıyla müvekkili şirket tarafından Pamukova Asliye Hukuk Mah'nin 2010/132 E/2011/365 karar sayılı ilamı gereğince aleyhlerine başlatılan Bursa 19.İcra Müd.'nün 2011/14972 esas sayılı dosyasına 50.943,00 TL.anapara ve ferileri olmak üzere toplamda 68.105,00 TL.ödeme yapıldığını, yine müvekkili şirket tarafından Pamukova Asliye Hukuk Mah'nin 2015/91E/2019/116 Karar sayılı ilamı gereğince başlatılan Bursa 9.İcra Müd.'nün 2016/11940 esas sayılı dosyasına müvekkili şirket tarafından 20.920,04 TL.ödeme yapıldığını, müvekkili şirket tarafından yapılan ödemeler neticesi poliçeden doğan sorumluluğun tamamen yerine getirilmiş olduğunu, Pamukova Asliye Hukuk Mah'nin 2015/91 E, 2016/116 karar sayılı dosya kapsamında aldırılan 29/01/2016 tarihli hesap bilirkişi raporunun, mahkemece hükme esas alınmadığını, raporda bildirilen 81.889,00 TL. yönünden usulü kazanılmış hak oluştuğu yönündeki iddialarının usul ve yasaya aykırı olduğunu, müvekkili şirket tarafından yapılan işbu ödemenin nemalandırılmak suretiyle davacı yanca uğradığı iddia olunan destek zararından mahsup edildiğinde davacı yanın destek
 zararının kalmadığının açık olduğunu, davacının müteveffadan sürekli ve eylemli olarak destek gördüğünün ispatı gerektiğinin, SGK ödemelerinin tevsiki için ilgili kuruma müzekkere yazılarak ödeme miktarının sorulması, davacı yanca iddia olunan tazminattan yüksek mahkeme içtihatları doğrultusunda hatır taşımacılığı indirimi yapılması gerektiğinin, davanın öncelikle zamanaşımı ve hak düşürücü süre sebebiyle reddine, davanın esastan dahi reddine, sorumluluğu kabul etmemekle beraber davacı yanın icra inkar tazminatı taleplerinin dahi reddine karar verilmesini talep etmiştir.
 
@@ -182,6 +198,8 @@ Bursa 2. Asliye Ticaret Mahkemesi'nin 10/10/2019 tarih ve 2017/1334 - 2019/1369 
 …
 
 ## İstanbul BAM 15. HD 2022/453 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/744304700)
 
 Mahkemece hükmüne uyulan bilirkişi raporunda yapılan hesaplamada ise bu konuda açıklık bulunmayıp, bilirkişiler raporlarında sözlü sözleşme kapsamında ... blokta yapılan işler ile ilgili bedeli, taraflar arasında yapılan yazılı sözleşmede yer alan aynı işler için kararlaştırılan bedele göre ve yazılı sözleşmenin 5.3 maddesi gereğince yazılı sözleşmede de fiyatı bulunmayan işlerle ilgili bedeli sözleşmedeki benzer işler için belirlenen fiyat ve oranlar uygulanmak suretiyle belirlediklerini açıklamışlar, tarafların kök bilirkişi raporuna itirazı üzerine, her hangi bir gerekçe belirtmeden bazı iş kalemlerine ilişkin bedelde değişikliğe gitmişler, yine tarafların itirazı üzerine düzenlenen ek raporda kök raporda yer alan belirlemelere yer vererek mahalli rayici taraflar arasındaki yazılı sözleşmede belirlenen fiyat ve oranlara ve sözleşmenin 5.3 maddesine göre belirlediklerini ifade etmişler ancak bazı iş kalemlerinde kök rapordaki birim fiyatlar ile hükme esas alınan ek rapordaki birim fiyat değişikliğinin nedenlerini açıklamamışlardır.
 Taraflar bilirkişilerce düzenlenen 2. ek rapora da gerekçeli olarak itiraz etmişler ve farklı bir bilirkişi heyetinde rapor alınmasını talep etmişlerdir. Taraflar bilirkişi raporunun yetersiz olduğu konusunda hem fikir olup, itirazlarının karşılanmadığını gerekçeli olarak belirtiklerinden ve mahkemece hükme esas alınan bilirkişi ek raporu taraf itirazlarını karşılamaktan uzak, denetime elverişli olmayan kök ve ek rapor arasında tarafların da itiraz dilekçelerinde belirtikleri farklılıklar bulunan bu nedenle hükme esas alınamayacak olan bilirkişi raporu esas alınmak suretiyle karar verilmesi hatalı olmuştur. Mahkemece yapılacak iş, taraflar arasındaki asıl ihtilaf ... projesi ... bloka ilişkin sözlü anlaşma gereğince yapılan işler bedelinden kaynaklandığından ve taraflar arasında bedelde uyuşmazlık bulunduğundan konusunda uzman bilirkişi veya bilirkişilerden oluşturulacak heyetten Yargıtay içtihatları doğrultusunda yapılan iş bedelinin TBK 481. (eski B.K. 366) maddesinde yazıldığı şekilde yapıldığı yıl ve yer mahalli rayiçlerine göre tespit ederek var ise ödemelerinde düşülerek sonucuna göre uyuşmazlığı çözmek olmalıdır.

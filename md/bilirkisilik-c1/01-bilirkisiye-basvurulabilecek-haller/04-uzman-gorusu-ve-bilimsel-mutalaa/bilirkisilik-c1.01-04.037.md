@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 37. HD 2019/1695 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510905800)
+
 V..’dan alınan 23.05.2016 tarihli uzman görüşü ile açıkça çelişen davaya konu bilirkişi raporundaki mübayenetin giderilmesi taleplerimizin reddi,İki basiretli tacir arasındaki 31.03.2013 tarihli sözleşmeyi hiç dikkate almayan bilirkişi raporu ile yetinilmesi,Yargılamanın başından beri takdir hakkının tüm taleplerimizle ilgili müvekkil aleyhine kullanılması HMK 38. Maddenin 8. Fıkrası uyarınca hakimi çekilmeye davet nedenlerimizin özünü oluşturmaktadır.Müvekkil, mahkeme başkanı hakkında yapılan HSK şikayeti nedeniyle mahkemenin tarafsızlığını kaybettiğini, bunun da sıraladığımız sebeplerle kendini gösterdiğini değerlendirmektedir.
 Özellikle usul ve yasaya aykırı surette üstelik yargı alanı dışında Yargıtay kararlarına aykırı surette şehir dışı şirket merkezinde bilirkişilerin inceleme yapması, buna karşılık hükmedilen yasal tüm gider ve ücretler yatırıldığı halde resen görevlendirilen bilirkişilerin müvekkilin Ataşehir/İSTANBUL adresinde inceleme günü hazır edilen ve halen hazır bekletilen defterlerinde inceleme yapmayışı müvekkilin HMK 38/8 uyarınca başvuruyu haklı kılmaktadır..." şeklinde belirterek hakimin reddi talebinde bulunmuştur.Reddedilen hakim tarafından, istemin reddinin gerektiği yönünde görüş belirtilmesi üzerine, dosyayı inceleyen merci tarafından reddi hâkim talebinin reddine, 1.500,00 TL disiplin para cezasına hükmedilmesine ilişkin verilen karar, davalı-karşı davacı vekili tarafından istinaf edilmiştir.Hakimin reddi HMK'nın 36. ve devamı maddelerinde düzenlenmiş olup, HMK 36.maddesi hakimin tarafsızlığından şüpheyi gerektiren önemli bir sebebin bulunması halinde taraflardan birinin hakimi reddedebileceğini, hakimin de bizzat çekilebileceğini hükme bağlamıştır.
 
@@ -28,6 +30,8 @@ Yine aynı maddede, davada iki taraftan birine öğüt vermiş ya da yol göster
 Anayasaya, kanuna ve hukuka uygun olarak vicdani kanaatlerine göre hüküm verirler. Bu nedenle hakimler önüne gelen uyuşmazlıkları kanuni çerçevesinde çözmek zorundadırlar. Bu işlemi yaparken hakim bir olay ile ilgili kuracağı hükümle tarafların adalet duygusunu zayıflatacağını değil, güçlendireceğini düşünüp hedefleyerek çalışmalı, kanunlardan aldığı güçle hareket etmelidir. Hakim tarafların geçerli ve kanuni delillere dayanmayan soyut iddiaları karşısında başkalarına ve kendisine yabancı kalarak hukukun ne dediğini söyleme yetkisini kullanıp, yargılama işlemi ile yargı kararlarının kişisel görüş, inanç ve duyguların aracı olamayacağını, aksine hakimlerin yansız ve kanunlardan aldığı güçle adaleti sağlamaya çalıştığını davanın taraflarına inandırmalıdır.
 
 ## İstanbul BAM 14. HD 2019/1552 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/554101100)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesi 10/07/2018 tarihli, 2015/340 Esas - 2018/793 Karar sayılı kararında, "...Dosya içerisinde bulunan tüm kanıt ve belgeler bir arada değerlendirildiğinde; davalı şirket tarafından davacı şirkete satışı yapılan ... marka ... Tipi C200-TS=24 ticari adlı ...
 
@@ -42,11 +46,15 @@ HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1. mad
 
 ## İstanbul BAM 16. HD 2019/1461 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/513050700)
+
 HMK'nın 396/1. maddesi uyarınca durum ve koşulların değiştiği sabit olursa, talep üzerine ihtiyati tedbirin değiştirilmesine veya kaldırılmasına teminat aranmaksızın karar verilebileceği düzenlenmişse de, davalının mahkemece alınan bilirkişi raporu ile çelişen uzman görüşü dışında dosyaya yeni bir delil sunulmadığı, bu nedenle durum ve koşullarda bir değişiklik bulunmadığı, ihtiyati tedbirin kaldırılması halinde davacının zarar görme ihtimali bulunduğu anlaşılmakla, davalı vekilinin itirazının reddine karar vermiştir.Davalı vekilinin istinaf dilekçesinde; taraflarında 15/03/2019 tarihinde dosyanın ve ara kararın esasını etkileyecek nitelikte "Uzman Görüşü" dosyaya sunduklarını ve haksız tedbirin kaldırılmasını talep ettiklerini ancak taleplerinin 18/03/2019 tarihli ara kararı ile reddedildiğini, itiraz üzerine de mürafaa duruşmasında reddine karar verildiğini,- Dairemizce yapılan istinaf incelemesi sırasında; delil listesinde bulunmayan "Uzman Görüşü"nün tedbir kararını etkileyen nitelikte yeni bir delil olduğunu beyanla, davanın ve tedbirin esasına ilişkin itirazlarını tekrarla tedbir kararının kaldırılmasını istemiştir.
 
 G E R E K Ç E :Davacı vekilinin dava dilekçesinde; davalının davacı ...'ya ait ... sayılı patentin koruma kapsamında kalan medikal ürünü ürettiğinden bahisle tecavüzün durdurulması ve önlenmesi talepli dava açtığı, ilk derece mahkemesinin tedbir talebinin kabulü kararına karşı 01/11/2019 tarihli itirazın reddi kararı verildiği, davalı vekilinin istinaf başvurusunun Dairemizin 25/01/2019 tarihli 2019/62 Esas - 2019/159 Karar sayılı kararıyla; kısmen kabul edilerek teminat miktarının arttırıldığı görülmüştür.Davalı vekili tarafından 15/03/2019 tarihinde dosyaya uzman görüşü sunduklarını bu uzman görüşünün istinaf incelemesi sırasında bulunmadığını ve tedbir kararını, patentin geçerliliğini etkileyecek nitelikte olduğunun beyan edildiği anlaşılmışsa da HMK'nın 396.madde gereğince "durum ve koşulların değiştiği sabit olursa, talep üzerine ihtiyati tedbirin değiştirilmesine veya kaldırılmasına teminat aranmaksızın karar verilebilir. İtiraza ilişkin 394.maddenin 3. ve 4. fıkrası kıyas yoluyla uygulanır." hükmü düzenlenmiştir. Madde gerekçesinde de açıklandığı üzere durum ve koşulların değişmesi halinde verilen kararlara karşı kanun koyucu tarafından sadece itiraz yolunun açıldığı …
 
 ## İstanbul BAM 13. HD 2019/1091 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/524537500)
 
 Dava; ticari ilişkiye dayanan faturalardan kaynaklı alacağın tahsiline yönelik takibe itirazın iptali davasıdır.
 
@@ -62,6 +70,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacı ve davalı tarafın istina
 
 ## İstanbul BAM 16. HD 2019/556 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/482034800)
+
 …
 
 : Dava, haksız rekabetin tespiti, men'i, tasarıma tecavüzün tespiti ve men'i, markaya tecavüz fiilleri nedeniyle maddi ve manevi tazminat talebine ilişkindir. Dairemiz önüne gelen uyuşmazlık ise ihtiyati tedbire itirazın kabulü kararına yöneliktir. Davacı taraf, davalının müvekkilinin marka haklarına, tasarımına tecavüz ettiğini, bu durumun aynı zamanda haksız fiil olduğunu iddia etmiştir. Başlangıçta mahkemece ihtiyati tedbir kararı verilmiş ise de, davalı tarafın itirazı üzerine markalar arasında benzerlik bulunmadığı ve davalı tarafça sunulan uzman görüşün de bu yönde olduğu, yaklaşık ispat koşulunun gerçekleşmediği gerekçeleriyle itirazın kabulüne karar verilmiştir. Davacı taraf istinafında kendilerinin itiraza karşı verdikleri beyan dilekçesinin incelenmediğini, ayrıca sundukları uzman görüşünün de değerlendirilmediğini ileri sürmüştür. Gerçekten de karar yerinde davacı tarafın itiraza karşı yaptığı beyanların değerlendirilmediği görülmüştür.
@@ -70,6 +80,8 @@ Davanın niteliği, ihtiyati tedbir ve ihtiyati tedbire itiraz edildiği de göz
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacı vekilinin istinaf talebinin KABULÜNE,2-Bakırköy 1.Fikri ve Sınai Haklar Hukuk Mahkemesinin 20/12/2018 tarih ve 2018/444 esas sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2019/90 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/466408800)
 
 Davacı vekili dava dilekçesi ile, müvekkili sigorta şirketi tarafından ...gemisinin 2.200.000.USD bedelle sigortalandığını, ... gemisi ile davalının donatanı olduğu ...
 
@@ -93,6 +105,8 @@ Temlik alan davacı ile davacı - karşı davalı ... ile karşı davada davalı
 
 ## İstanbul BAM 17. HD 2018/424 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/396844400)
+
 Davacı vekili dava dilekçesi ile; davacılar murisinin davalı ...
 
 …
@@ -112,6 +126,8 @@ Bunun üzerine, mahkemece, değişik hayat sigortası şirketlerinden muhtemel p
 Yukarıda yapılan açıklamalar ve anılan maddeler ışığında, sigortalı müteveffanın hastalığını daha önce biliyor olmasına ve hastalığına ilişkin sigorta poliçe soru formunda soru sorulmuş olmasına rağmen, hastalığını kasten sigortacıya bildirmediği, sigortalının ölüm nedeni ile bildirilmeyen hastalık arasında illiyet bağı bulunduğu, sigorta priminin yüksek miktarlı olarak belirlenmesi nedeniyle tek başına, sırf bu nedenle, ölüme sebebiyet veren hastalığın sigortacı tarafından bilindiği sonucuna varılamayacağı, hastalığın sigortacı tarafından sözleşme sırasında bilindiğine dair dosyada başkaca somut delil bulunmadığı, bu nedenle sigortalının TTK 1435.maddesinde belirtilen beyan yükümlülüğüne aykırı davrandığı gerekçesi ile davanın reddine dair verilen ilk derece mahkemesi kararının esas ve usul yönünden hukuka uygun olduğu anlaşıldığından davacı tarafın istinaf başvurusunun HMK 353.1.b.1 maddesi uyarınca esastan …
 
 ## İstanbul BAM 12. HD 2018/361 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/401270400)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, 08/09/2017 tarihli mali müşavir heyeti bilirkişi raporu, 18/09/2017 tarihli hukukçu bilirkişi raporu, ek bilirkişi raporlarındaki tespitler kapsamında, denetim kayyımının işlev ve fonksiyonunun şirketin ortakları ve tüzel kişiliğinin menfaatini korumaya yönelik olduğu, yönetim tarafından alınacak kararların ve yapılacak işlemlerin ana sözleşmeye ve mevzuata uygun olması halinde ayrıca denetim kayyımının onayına tabi tutulmasının bir zaafiyet yaratmayacağı; mevcut yönetimin şirket ana sözleşmesine ve mevzuata aykırı karar alması halinde de bu hususu önleyecek mahiyette olduğu değerlendirilerek tedbir kararına yönelik itirazın reddine karar verilmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2022/640 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770825900)
+
 Dava, TTK'nın 547. maddesi gereğince, tasfiye sonucu terkin edilmiş bulunan şirketin ek tasfiye işlemlerinin yerine getirilmesi için sicil kaydının ihyası talebine ilişkindir. İlk derece mahkemesince, davanın kabulüne karar verilmiş; bu karara karşı, davalı tasfiye memuru tarafından istinaf kanun yoluna başvurulmuştur. İstinaf incelemesi, HMK'nın 355.maddesi uyarınca, ileri sürülmüş olan istinaf başvuru nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. Davacı tarafından, ihyası talep edilen ... Ticaret Ltd.Şti aleyhine Kocaeli 1. İş Mahkemesinin 2021/106 Esas sayılı dosyasında hizmet tespiti davası açıldığı, yargılama aşamasında şirketin ticaret sicilinden terkin edildiğinin anlaşılması üzerine, şirketin ihyası için dava açmak üzere davacıya süre verildiği, iş bu davanın da bu kapsamda açıldığı anlaşılmıştır. İhyası talep edilen şirket, genel kurul kararı ile tasfiye haline girmiş, tasfiye işlemlerini yürütmek üzere ... tasfiye memuru olarak atanmıştır. Şirketin tasfiye işlemleri tamamlanarak 24.11.1998 tarihinde terkin edilmiştir. Şirketin tasfiye öncesi son muamele merkezinin Eminönü olması nedeniyle mahkemenin kesin yetkili olduğu anlaşılmıştır.
 TTK 547. maddesine göre " (1) Tasfiyenin kapanmasından sonra ek tasfiye işlemlerinin yapılmasının zorunlu olduğu anlaşılırsa, son tasfiye memurları, yönetim kurulu üyeleri, pay sahipleri veya alacaklılar, şirket merkezinin bulunduğu yerdeki asliye ticaret mahkemesinden, bu ek işlemler sonuçlandırılıncaya kadar, şirketin yeniden tescilini isteyebilirler. (2) Mahkeme istemin yerinde olduğuna kanaat getirirse, şirketin ek tasfiye için yeniden tesciline karar verir ve bu işlemleri yapmaları için son tasfiye memurlarını veya yeni bir veya birkaç kişiyi tasfiye memuru olarak atayarak tescil ve ilan ettirir". Bir şirket veya kooperatifin ihyası davasında davacı taraf, şirket ortaklarından herhangi biri, şirket veya kooperatifin en son yetkilileri, o şirkette veya kooperatifte daha önce çalışmış bulunan herhangi bir işçi, şirket veya kooperatiften alacağı bulunan herhangi bir gerçek veya tüzel kişi alacaklı, özetle hukuki menfaati bulunan herhangi bir kişi olabilir.
 
@@ -33,6 +35,8 @@ Bu durumda, HMK'nın 326. maddesindeki genel kural uyarınca, davalı tasfiye me
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İzmir BAM 20. HD 2022/491 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749726400)
 
 Davacı vekili dava dilekçesinde özetle; davacı müvekkilinin emekli olduktan 9 yıl sonra sahte sigorta gösterilmesi nedeniyle emeklilik hakkının iptal edilip emekli aylığının kesildiğini, müvekkilinin iptal edilen dönemde dava konusu şirketlerde çalışmış olması nedeniyle, İzmir 9. İş Mahkemesi'nin 2020/980 esas sayılı dosyasında, ... ile ... Şti ve ...
 
@@ -58,6 +62,8 @@ Davacı vekilinin İzmir 7. Asliye Ticaret Mahkemesi'nin 07/07/2021 tarihli, 202
 
 ## İstanbul BAM 13. HD 2022/352 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739074600)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 16/12/2021 tarih 2021/652 Esas 2021/916 Karar sayılı kararında; "... 6102 sayılı TTK'nun geçici 7. maddesi(Ek: 26/6/2012-6335/38 md.): "(15) Bu maddede düzenlenmeyen hususlarda ilgili kanun ve esas sözleşmelerde öngörülen usullere göre hareket edilir.
 
 …
@@ -77,6 +83,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6
 
 ## Kayseri BAM 6. HD 2022/317 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729653100)
+
 Davalı ... cevap dilekçesinde özetle; davacının şirketin ihyası talebinin yasal süresi içinde ileri sürülmediğini, beş yıllık zaman aşımı süresinin dolduğunu belirterek haksız açılan davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -93,6 +101,8 @@ Dava TTK'nun geçici 7. maddesi gereğince kaydı silinen şirketin yine TTK'nun
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 25/10/2021 tarih ve 2021/250 E - 2021/943 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacının istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2022/112 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720227600)
 
 DAVALI KOOPERATİF TASFİYE MEMURLARI ... VE ...
 
@@ -125,6 +135,8 @@ Davalı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## Adana BAM 9. HD 2021/1595 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/721337600)
+
 Davalı ... ... vekili cevap dilekçesi ile; dava konusu şirketin resmi kayıtlarının incelendiğinde Vergi Dairesi tarafından resen terk edilen Ticaret Sicil kayıtlarında infisah edilmiş olan fiili hayatta oartaklarından müteveffa ... ... yaşamındayken ticari hayattan çekilmiş olan şirketin şuan tekrar ihya edilmesinin hukuken mümkün olmadığını, davanın açılmasına sebep olan ölümlü kaza tarihi şirketin resen terk tarihinden sonra olduğunu, davacı yanın ölümlü kaza sonrası oluşan zararının tazmini için açtığı davadan da açıkça anlaşılacağı üzere şirketin ihyasının mümkün olmayacağını belirterek davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -145,6 +157,8 @@ Dava, limited şirketin ihyası istemine ilişkin olup, dava tarihi itibariyle y
 
 ## Trabzon BAM 4. HD 2021/1337 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715868700) ⚠ Bedesten künyesindeki karar tarihi (06.10.2021) metindeki hüküm tarihiyle (08.10.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Davalı tarafın usulüne uygun cevap dilekçesini sunmadığı, duruşmalara da katılmadığı görülmüştür.
 
 …
@@ -157,6 +171,8 @@ Somut olay incelendiğinde; mahkemesince,....... Şirketi 11/06/2015 tarihinde 6
 Madde metninden devam eden davlara yönelik kayıt silme işleminin yapılamayacağı anlaşılmakta ise de; yargıtay ve bir kısım istinaf dairelerince bu metinin geniş yorumlanması gerektiği belirtilerek mevcut icra takiplerinin bulunması halinde de şirket veya kooperatiflerin hak düşürücü süre geçse dahi ihyasına karar verilebileceği yönünde yaygın bir içtihat oluşturulmuştur. (örneğin Ankara BAM 21. HD. 17/06/2021 tarih 2021/221 Esas 2021/820 Karar, İstanbul BAM 43. HD. 07/074/2021 tarih 2021/963 Esas 2021/885 Karar vb.) Bu sebeple dairemizce de kaydın silinme tarihinden önce 01/07/2014 tarihinde var olan icra takibi de dikkate alındığında yaygın olan görüşe itibar edilerek davanın kabulü yerine reddine karar verilmesini yerinde olmadığı anlaşılmıştır. Bu kabul çerçevesinde diğer istinaf sebeplerinin incelenmesine gerek kalmadığı görülmüştür.
 
 ## İzmir BAM 11. HD 2021/1331 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697199800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece, ihyası istenen şirketin davalıları arasında bulunduğu İzmir 3. Asliye Ticaret Mahkemesi'nin 2004/325 E. sayılı dosyasının terkin tarihinde derdest olmasına rağmen davalı tarafça TTK'nun geçici 7/2 maddesi hükmüne aykırı olarak terkin edildiği gerekçesiyle davanın kabulü ile şirketin İzmir 3.
 
@@ -171,6 +187,8 @@ Somut olayda, davacı tarafından ihyası istenen şirket hakkında 2004 yılın
 Davalının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Erzurum BAM 3. HD 2021/1061 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/693605200)
 
 Davalı Erzurum Ticaret Sicil Müdürlüğü cevap dilekçesinde; davanın açılmasına Ticaret Sicil Müdürlüğü'nün sebebiyet vermediğini ve Ticaret Sicil Müdürlüğünün şeklen taraf olarak gösterildiğini, yargılama giderlerinin karşı tarafa yükletilmesini, şirketin ihyası hususunun mahkemenin takdirinde olduğunu beyan etmiştir.
 
@@ -195,6 +213,8 @@ Mahkemece öncelikle yukarıda belirtilen eksik hususlar tamamlanarak, daha önc
 Davacı vekilinin istinaf isteminin KABULÜ ile, Erzurum Asliye Ticaret Mahkemesi'nin 11/12/2020 tarih ve 2020/363 Esas, 2020/401 Karar sayılı kararının, HMK’nın 355, 353/(1)- a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2021/887 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670239500)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davanın kabulü ile; İstanbul Ticaret Sicil Müdürlüğü'nün ... sicil numarasında kayıtlı iken resen terkin edilmiş olan ''... Limited Şirketi'' ünvanlı şirketin ticaret sicil kaydının ihyası ile şirketin İstanbul Ticaret Siciline yeniden tesciline karar verilmiştir.
 

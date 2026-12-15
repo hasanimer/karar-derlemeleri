@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2022/55 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750142400)
+
 Davacı vekili dava dilekçesinde; avukat olan davalının müvekkilinin eski işçisi olan dava dışı ...'ın vekili sıfatıyla davacı aleyhine ... İş Mahkemesinin 2012/212 esas sayılı dosyasında alacak davası açtığını, dava devam ederken dava dışı işçinin tüm haklarını aldığını beyan ederek kendi iradesi ile davadan feragat ettiğini, müvekkili ile dava dışı işçi sulh olmadığı hâlde davalının Avukatlık Kanunu’nun 165. maddesi uyarınca müvekkili ile dava dışı işçi aleyhine ...
 
 …
@@ -38,6 +40,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2021/350 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685787600)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalı aleyhine Beykoz 1. Asliye Hukuk Mahkemesinde açılan tapu iptali ve tescil davasını davalının vekili olarak mesleki bilgi ve birikimi ile gerekli özeni göstererek takip ettiğini, 24.07.2008 tarihinde 2003/377 E., 2008/259 K. numarası ile davalı lehine sonuçlanan davada kararın 14.07.2010 tarihinde kesinleştiğini, karar kesinleştiği hâlde davalının bu davaya ilişkin vekâlet ücretini ödemediğini, müvekkilinin davalıya duyduğu güven nedeniyle yazılı vekâlet sözleşmesi imzalamadığını belirterek fazlaya dair hakları saklı kalmak kaydıyla akdi vekâlet ücreti alacağından şimdilik 50.000TL'nin 14.07.2011 tarihinden işleyecek faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -49,6 +53,8 @@ Davalı vekili cevap dilekçesinde; davacının ilgili Beykoz 1.
 Madde metninden de anlaşılacağı üzere avukatın iki çeşit ücret alacağı bulunmaktadır. Bunlar, avukat ile iş sahibi/müvekkili arasındaki sözleşme ilişkisinden doğan avukatlık ücreti ile yargılama sonunda haklı çıkan taraf yararına Tarife hükümlerine göre hükmedilen ve yargılama gideri niteliğinde olan avukatlık ücretidir.
 
 ## Yargıtay HGK 2020/666 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615816900)
 
 Davacı vekili 28.08.2013 tarihli dava dilekçesinde; davalı şirket hakkında müvekkilinin hak kazandığı avukatlık ücretinin ödenmesi için gönderilen ihtarname akabinde icra takibi yapıldığını, müvekkilinin davalı şirkete karşı diğer takip borçlusu olan ve aynı zamanda davalı şirketin yetkilisi olan dava dışı ... vekili olarak İstanbul Anadolu 1. İş Mahkemesinin 2012/73 E. sayılı dosyasında işçilik alacağı davası açtığını, yargılamanın devamı sırasında dava dışı ...'un müvekkilinden habersiz olarak davalı işveren ile anlaşarak davadan feragat ettiğini, 1136 sayılı Avukatlık Kanunu’nun 165. maddesi uyarınca sulh ile sonuçlanan işlerde her iki taraf avukatlık ücretinin ödenmesi hususunda müteselsilen sorumlu olduğundan, dava dışı ... ve davalı aleyhine Anadolu 18.
 
@@ -70,6 +76,8 @@ Hâl böyle olunca, yukarıda açıklanan ve 2797 sayılı Yargıtay Kanunu'nun 
 
 ## Yargıtay HGK 2018/1668 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470068600)
+
 Davalı ..., davacı avukatın da dahil olduğu 16.6.2009 tarihli protokol doğrultusunda borcu ödediğini, protokol ile icra takibinden tüm sonuçları itibariyle feragat edildiğini, vekalet ücretinin saklı tutulmadığını savunarak davanın reddini dilemiş, diğer davalı ... San.A.Ş., davaya cevap vermemiştir.
 
 Mahkemece, taraflar arasındaki protokolün 2.maddesinin davaya konu edilen takip dosyasını kapsadığı, protokolün son cümlesinin "tüm sonuçları itibari ile feragat edilecektir" ibaresini taşıdığı, protokolü imza edenler arasında Silvan A.Ş vekili olarak Av. ...'ün imzasının bulunduğu, yine protokolün 5.maddesinde Çerkezköy'deki davaya ilişkin olarak dahi masraf istenmeyeceğinin ayrıca açıklandığı, böylece tarafların iradesinin takip dosyası üzerinden icra müdürlüğünce tahakkuk ettirilecek ücreti vekaletin talep edilmeyeceğinin olduğu gerekçesiyle davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
@@ -90,6 +98,8 @@ iyi niyet kurallarına uymak zorundadır. Bir hakkın açıkça kötüye kullan�
 
 ## Yargıtay HGK 2018/482 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/406699400)
+
 Davalılar, davanın reddini dilemişlerdir.
 
 Mahkemece, davanın kısmen kabulüne ilişkin kararın tarafların temyizi üzerine yapılan inceleme sonucu Dairemizin 2011/19295-2012/10112 esas ve karar sayılı bozma ilamı ile “vekalet ücretinin sulh olunan miktarlar üzerinden hesaplanması gerektiği” gerekçesi ile sair hususlar incelenmeksizin kararın bozulmasına karar verilmiş, bozmaya uyularak yapılan yargılama sonucunda, davanın kısmen kabulü ile 75.000 TL asıl alacak, 184, 93 TL işlemiş faiz alacağı üzerinden takibin devamına, davacının işlemiş faize ilişkin faiz alacağı talebi ile icra inkar tazminatı talebinin reddine karar verilmiş, hüküm taraflarca temyiz edilmiştir.
@@ -104,6 +114,8 @@ Mahkemece bu kalem isteğin reddine karar verilmesi gerekirken yazılı şekilde
 SONUÇ: Davalı ... terekesi temsilciliği vekilinin temyiz itirazlarının reddi ile yukarıda açıklanan nedenlerle direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2017/564 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/332105000)
 
 Davalılar, davacının haklı olarak azledildiğini, sulh sözleşmesi bulunmadığı gibi, davanın ve icra dosyasının da takipsiz bırakılmadığını savunarak, davanın reddini dilemişlerdir.
 
@@ -127,6 +139,8 @@ Başka bir anlatımla, Kanun’un 165. maddesinde düzenlenen müteselsil soruml
 S O N U Ç: Yukarıda açıklanan nedenlerle taraf vekillerinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında ve yukarıda gösterilen ilave nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2007/262 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16044500)
 
 Davalı, davanın reddini dilemiştir.
 
@@ -162,6 +176,8 @@ Temyiz olunan, Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemel
 
 ## Yargıtay 3. HD 2025/6014 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205376900)
+
 Davalı ... ve diğer davalılar vekilleri ayrı ayrı sundukları ancak içerik itibariyle aynı nitelikteki dilekçeleriyle; müvekkillerinin müşterek mülkiyetinde yer alan taşınmaza ....
 
 …
@@ -180,6 +196,8 @@ Davacılar vekili; İstanbul 1.
 
 ## Yargıtay 3. HD 2025/5785 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189851700)
+
 Davacı vekili; davacının o dönem birlikte yaşadığı dava dışı ...'in emlakçı olması sebebiyle ekonomik krizden dolayı avantajlı hale geldiğini öğrendiği ... Mahallesi 1166 ada, 184 parsel, ............. Katta bulunan 2 numaralı daireyi 15.02.2008 tarihinde ailesinin parasını da kullanarak satın aldığını ve ilerleyen zamanlarda daireyi satmayı düşündüğünü, dava dışı ...'in şirketinde çalışan davalıya..............
 
 …
@@ -195,6 +213,8 @@ Türk Borçlar Kanunu'nun 508. maddesinden anlaşıldığına göre vekil, vekâ
 Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370/1 maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2025/832 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135019300)
 
 Davacı vekili asıl davada; davalının müvekkilinin eski avukatı olarak Groupama Sigorta A.Ş. aleyhine Asliye Ticaret Mahkemesinin 2011/64 esas sayılı dosyası ile tazminat davası açtığını ve bu davanın sonuçlanması üzerine ilamı 2012/12381 Esas sayılı icra dosyası ile takibe koyduğunu, dava dışı sigorta şirketi tarafından icra dosyasına 23.10.2012 tarihinde 36.075,21 TL yatırıldığını, davalı avukatın bu parayı çektiğini ve durumdan müvekkilini haberdar etmediğini, müvekkilinin bu durumu sonradan öğrendiğini, daha sonra eksik ödeme nedeniyle haciz tehdidi altında dava dışı sigorta şirketinden 4.887,00 TL daha para tahsil ettiğini, bu miktarı da müvekkiline ödemediğini, davalının yasal faiz talep etmesi gerekirken avans faizi istemi nedeniyle dava dışı sigorta şirketi tarafından müvekkili hakkında dava açıldığını ve müvekkilinin dava dışı sigorta şirketine 5.900,00 TL nakden ödeme yaptığını, bu durum nedeniyle davalı avukat hakkında savcılığa şikayette bulunulduğunu ve alacağın tahsili için de icra takibi başlattıklarını, davalının haksız itirazı üzerine takibin durduğunu ileri sürerek; itirazın iptali ile takibin devamına ve inkar tazminatına hükmedilmesini talep etmiştir.
 
@@ -212,6 +232,8 @@ Asıl davaya yönelik temyiz itirazlarının incelenmesinde; uyuşmazlığın da
 Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesi atfıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 428. maddesi gereğince davacı yararına BOZULMASINA …
 
 ## Yargıtay 1. HD 2024/6005 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104447100)
 
 Davacı; davalılardan ...'ın kendisinin annesi olduğunu, tarafların ortak murisi ...'ın 13.02.1996 tarihinde öldüğünü, davacının Almanya'da yaşadığını, babasının hastalığı için Türkiye'ye geldiğini, akabinde babasının öldüğünü, davalı ...'un Bursa Barosu avukatlarından olup, murisin vekilliğini yaptığını söylediğini, annesi ile ...'un veraset ilamı alınması, veraset intikal vergileri ile vergi dairelerinde ve belediyede takip edilecek iş ve işlemlerin olduğunu ve davacının miras paylarının tapudaki işlemleri için kendilerine vekaletname verilmesi gerektiğini söylediklerini, Almanya'da yaşayan mirasçılar olan tüm kardeşler ile birlikte ...'a vekaletname verdiklerini, avukat olan davalı ... ile annesi ...'nin hileli davranışta bulunacaklarını hiç düşünmediğini, 14.02.1996 tarihinde noterden davalı vekile miras paylarını satmak için yetki vermediğini, satış yetkisi verme düşünce ve iradesi olmadığı gibi miras paylarını satma ihtiyacı da olmadığını, ancak dava konusu olan ve muristen intikal eden 1440 ada 3 parsel (eski Fethiye Mah., 6589 ada 4 parsel sayılı 11/15 arsa paylı) sayılı taşınmazda bulunan 1, 2, 3, 4, 7, 8, 9, 10, 12, 13 ve 14 nolu bağımsız bölümlerin tamamının 19.04.1996
 tarihinde toplam 412.500,00 TL sembolik satış bedeli gösterilmek suretiyle davalı ...'a devredildiğini, davalıların el ve işbirliği içerisinde hareket etmek ve hileli şekilde aldıkları vekaleti kötüye kullanmak suretiyle kendisini zarara uğrattıklarını ileri sürerek dava konusu taşınmazların tapu kayıtlarının iptali ile payı oranında adına tesciline, olmadığı takdirde taşınmazların rayiç değerlerinin tespitine ve miras payı oranında, fazlaya ilişkin hakları saklı kalmak koşuluyla şimdilik 60.000,00 TL tazminatın satış tarihinden itibaren işleyen ticari faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
@@ -232,6 +254,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının HMK'nın 370. maddesinin birin
 
 ## Yargıtay 11. HD 2024/4181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056293700)
+
 Davacı vekili dava dilekçesinde; müvekkilinin Beyoğlu 16. Noterliğinin 10.02.2010 tarihli vekaletnamesi ile ...'a, maliki olduğu Marmara .... İlçesi ....
 
 …
@@ -248,6 +272,8 @@ Turizm.. Ltd. Şti. emrine düzenlenen 37.000,00 TL bedelli, keşidecisi DKB Tur
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/2533 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096463900)
 
 Davacı vekili; müvekkilinin İstanbul 21.Asliye Ticaret Mahkemesinin 2013/281 Esas, İstanbul 12. Asliye Ticaret Mahkemesinin 2012/256 Esas sayısına kayıtlı davalarda ... Tic.
 

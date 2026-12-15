@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2017/2745 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/329777100)
+
 Davacı vekili, müvekkiline ait, davalıya sigortalı konutun yoğun yağmur sebebi ile hasarlandığını açıklayıp konutta oluşan zararın tazminine karar verilmesini talep etmiştir.
 
 …
@@ -37,6 +39,8 @@ Somut olayda kendisini vekil ile temsil ettirmemiş olan davalı ... ... A.Ş. y
 SONUÇ: Yukarıda (...) nolu bentte açıklanan nedenlerle, davacı vekilinin sair temyiz itirazının reddine, (...) nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hüküm fıkrasının .... bendinin tümden hükümden çıkarılmasına ve hükmün bu şekli ile DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 13. HD 2016/13596 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/224991200)
 
 Davacılar, davalıların 2010/12 esasta görülen davada avukatlığını yaptığını, davalıların kendisine bilgi vermeden davadan feragat ettiğini ve davanın sona erdiğini, ihtara rağmen vekalet ücretinin ödenmediğini ileri sürerek, 126.625 TL sözleşmeden kaynaklanan vekalet ücreti ile 57.037 TL karşı yan vekalet ücreti toplamı 183.662 TL'nin yasal faizi ile ödetilmesini istemişlerdir.
 
@@ -54,6 +58,8 @@ SONUÇ: Yukarıda açıklanan 1. bent gereğince davalıların tüm temyiz itira
 
 ## Yargıtay 8. HD 2016/8738 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/212746200)
+
 Mahkemece; Avukatlık Kanunu'nun 164. maddesi gereğince vekalet ücretinin takas ve mahsup edilemeyeceği, İYUK'nun 28.maddesine dayalı şikayetin ise süresinde olmadığı gerekçesi ile talebin reddine karar verilmiş, hüküm borçlu vekilince temyiz edilmiştir. Dairemizce kararın onanması üzerine borçlu vekili karar düzeltme talebinde bulunmuştur.
 
 …
@@ -66,6 +72,8 @@ SONUÇ: Borçlu vekilinin karar düzeltme isteminin kısmen kabulü ile Dairemiz
 
 ## Yargıtay 20. HD 2016/8212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/279620600)
+
 Dava, avukat olan davacının, avukatlık ücret sözleşmesinden kaynaklanan alacağının tahsili amacıyla başlatılan takibe yapılan itirazın iptali istemine ilişkindir.
 
 …
@@ -75,6 +83,8 @@ Bir hukukî işlemin sadece 6502 sayılı Kanunda düzenlenmiş olması tek baş
 …
 
 ## Yargıtay 13. HD 2015/37478 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/179733000)
 
 Davacı, davalı şirketin selefi olan ...ile arasında 30.12.2003 tarihli avukatlık ücret sözleşmesi imzalandığını, akabinde 05.01.2004 tarihli vekaletname verildiğini, davalı şirket vekili olarak dava dışı ..Belediyesi aleyhine... İcra Müdürlüğü’nün ...sayılı dosyası ile icra takibi başlattığını, takip sonunda davalının 2.984.844,56 TL alacağının kesinleştiğini, dava dışı..Belediyesi’nin tapuda kayıtlı taşınmazları üzerine haciz konulduğunu, bundan sonra borçlu belediyenin Belediye Kanunu’nun Geçici 5.
 
@@ -98,6 +108,8 @@ SONUÇ: 1. bent gereğince davalının diğer temyiz itirazlarının reddine, 2.
 
 ## Yargıtay 22. HD 2015/33899 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/130783300)
+
 Davacı, işveren banka nezdinde 29.05.2006-04.11.2011 tarihleri arasında kadrolu avukat olarak çalıştığını, icra ve dava dosyalarını takip ettiğini, tahsil ettiği vekalet ücretlerinin banka hesabına yatırıldığını, bu hesaptan 19.06.2007-26.09.2008 tarihleri arasında toplam 314,720 TL miktarında vekalet ücretinin genel müdürlük hesaplarına gönderildiğini, ancak ödenmesi gereken kısmın kendisine ödenmediğini belirterek şimdilik 78,680 TL vekalet ücreti alacağının davalıdan tahsiline karar verilmesini istemiştir.
 
 …
@@ -118,6 +130,8 @@ Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/31625 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/183344900)
+
 Davacı, 10 yılı aşkın süre ile davalının avukatılığını üstlendiğini, davalıya ait .... ve ... Asliye hukuk Mahkemeleri ile Ceza mahkemelerinde davaları takip ettiğini, görevini layıkıyla yerine getirdiğini ancak davalının parasını alamadığından bahisle kendisini Cumhuriyet başsavcılığına ve ...Barosuna şikayet etiğini, yapılan soruşturmalarda başsavcılığın takipsizlik ...Barosu'nun ise disiplin kovuşturması açılmasına yer olmadığına yönelik karar verdiğini, davalı ile aralarında vekalet ücret sözleşmesi bulunduğunu, bu sözleşme uyarınca davalara ilişkin yol masrafı, tebligat gideri, harç gibi tüm masrafları kendisinin karşıladığını ancak bugüne kadar ne vekalet ücretinin ne de diğer masraflarının ödenmediğini, bu nedenle 500 tl vekalet ücreti ve diğer masrafları için 1574 Tl olmak üzere toplamda 2074 Tl maddi tazminat ve Kars 1.
 
 …
@@ -134,6 +148,8 @@ SONUÇ: Yukarıda (1). bentte açıklanan nedenlerle davacının sair temyiz iti
 
 ## Yargıtay 13. HD 2015/30480 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/148723700)
+
 Davacı, davalının avukatı olarak dava ve icra dosyalarında davalıyı temsil ettiğini, görevini gereği gibi yerine getirmiş olmasına rağmen, vekalet ücretlerinin ödenmediğini, bunun üzerine 27.3.2013 tarihinde vekaletten haklı olarak istifa ettiğini, alacağının tahsili için başlatmış olduğu icra takibine ise itiraz edildiğini ileri sürerek, itirazın iptaline, %40 icra inkar tazminatının ödetilmesine karar verilmesini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -148,6 +164,8 @@ Yine, akdi vekalet ücretinin sadece davanın (harcı yatırılmış olan) değe
 SONUÇ : 1. bent gereğince davalının diğer temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle temyiz edilen hükmün, davalı yararına BOZULMASINA 1100 …
 
 ## Yargıtay 13. HD 2015/26510 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/175910200)
 
 Davacı,avukat olarak davalının vekaletini üstlenerek... Asliye Hukuk Mahkemesinin 2006/28 esas sayılı dosyasında davalıyı temsil ettiğini ve davanın sonuçlanmasından sonra ilamda hükmedilen vekalet ücretinin karşı taraftan tahsiline dönük olarak davalı adına icra takibi yaptığını,bu icra takibi sonrasında davalı tarafından haksız olarak azledildiğini ve vekalet ücretinin ödenmediğini ileri sürerek;15.550 TL akdi vekalet ücreti, 8.250 TL yasal vekalet ücreti ile 1.006 TL icra dosya vekalet ücreti olmak üzere toplam 24.756 TL'nin azil tarihinden itibaren yasal faizi ile davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -165,6 +183,8 @@ SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle davalının sair temyiz itiraz
 
 ## Yargıtay 13. HD 2015/20557 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/474195800)
+
 Davacılar, davalının vekili olarak ... 2. Asliye Hukuk Mahkemesinin 2002/953 esas sayılı dosyası üzerinden açılan kamulaştırmasız el atma nedeniyle tazminat davasını takip ettiklerini, davaya beş yıla yakın emek verdiklerini, ancak davalı tarafından davayı kaybettikleri gerekçesiyle haksız olarak azledilip, vekalet ücretlerinin de ödenmediğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, şimdilik 20.000 TL’nin azlin tebliğ edildiği tarihten itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmesini istemişlerdir.
 
 Davalı, davacılara 6.000 TL ödediğini, herhangi bir borcu bulunmadığını savunarak, davanın reddini dilemiştir.
@@ -179,6 +199,8 @@ SONUÇ : 1. bent gereğince davalının diğer temyiz itirazlarının reddine, t
 
 ## Yargıtay 13. HD 2015/19162 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/182801000)
+
 Davacı avukat olduğunu, davalının kendisini haksız azlettiğini ve vekalet ücretini ödemediğini ileri sürerek, fazlası saklı 527.731,73 TL'nin azil tarihinden yasal faiziyle tahsiline karar verilmesini istemiştir.
 
 Davalı, Eyüp/İstanbul mahkemeleri'nin yetkili olduğunu savunarak davanın reddini dilemiştir.
@@ -190,6 +212,8 @@ HMK.nun 6. maddesi gereğince bir davada genel yetkili mahkeme, davalının ikam
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz edilen hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/11980 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/180606600)
 
 Davacı, davalının vekili olarak görev yaparken, 26.4.2007 tarihinde haksız olarak vekaletten azledildiğini, vekalet ücreti olarak sadece 3.000,00 TL’nin ödendiğini, bakiye ücret alacağının tahsili için başlatmış olduğu icra takibine de itiraz edildiğini ileri sürerek, itirazın iptaline, %40 icra inkar tazminatının tahsiline karar verilmesini istemiştir.
 
@@ -209,6 +233,8 @@ SONUÇ: 1. bent gereğince davacının diğer temyiz itirazlarının reddine, 2.
 
 ## Yargıtay 1. HD 2015/8111 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/122434400)
+
 Mahkemece, davanın açılmamış sayılmasına karar verilmiş; ayrıca, davalı Tapu Müdürlüğü vekilinin duruşmaları takip etmemesi nedeniyle davalı lehine 300,00-TL dilekçe yazım ücretine hükmetmiş; hüküm, davalı tarafından vekalet ücretine hasren temyiz edilmiştir.
 
 Bilindiği üzere, 1136 sayılı Avukatlık Kanunu'nun 164. maddesinde; avukatlık ücretinin, avukatın hukuki yardımının karşılığı olan meblağı veya değeri ifade edeceği vurgulanmış; avukatlık asgari ücret tarifeleri ile de tayin edilecek meblağın çerçevesi belirlenmiştır.
@@ -218,6 +244,8 @@ Bilindiği üzere, 1136 sayılı Avukatlık Kanunu'nun 164. maddesinde; avukatl�
 Ne var ki, anılan husus yeniden yargılama yapılmasını zorunlu kılmadığından, mahkeme kararının hüküm kısmının 4. paragrafının tamamının “Davalı Tapu Müdürlüğü kendisini vekille temsil ettirdiğinden, Avukatlık Asgari Ücret Tarifesine göre hesap edilen 750,00-TL vekalet ücretinin davacıdan alınarak davalıya ödenmesine,” şeklinde düzeltilmesine, davalının temyiz itirazının kabulü ile 6100 sayılı HMK'nin geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 438/7. maddesi uyarınca hükmün bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 4. HD 2015/7392 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/160976800)
 
 Dava, itirazın iptali istemine ilişkindir.
 
@@ -233,6 +261,8 @@ SONUÇ: Temyiz olunan kararın, yukarıda (2) no'lu bentte gösterilen nedenle, 
 
 ## Yargıtay 23. HD 2015/1206 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/95189300)
+
 Davacı vekili, müvekkilinin müflis şirketin vekili olarak altı yılı aşkın bir süre görev yaptığını, avukatlık ücretinin ödenmesi için iflas idaresine başvurusunun reddedildiğini ileri sürerek, toplam 36.434,11 TL vekalet ücretinin tahsilini talep ve dava etmiştir.
 
 Davalı vekili, davacının, şirketin iflas halini bildiğini, iflas ile vekalet akdinin sona erdiğini, iflastan sonra vekalet için yeni sözleşme yapılması gerektiğini, davacının masaya alacak kaydı yaptırması gerektiğini savunarak, davanın reddini istemiştir.
@@ -247,6 +277,8 @@ SONUÇ: Yukarıda (2) numaralı bentlerde açıklanan nedenlerle, davacı vekili
 
 ## Yargıtay 10. HD 2015/152 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/165215200)
+
 Dava, Kurum işleminin iptali istemidir.
 
 Mahkemece, davanın kabulüne karar verilmiştir.
@@ -260,6 +292,8 @@ Mahkemece, davanın kabulüne karar verilmiştir.
 SONUÇ : Hüküm gerekçesindeki "01.04.1971 yılından itibaren" ibaresinin silinerek hükümden çıkarılmasına, hükümdeki "Davacı kendini vekille temsil ettirdiğinden avukatlık asgari ücret tarifesi uyarınca tayin ve taktir olunan 1.500,00-TL avukatlık ücretinin davalıdan alınarak davacıya verilmesine," ibaresinin silinerek hükümden çıkarılmasına ve hükmün bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 13. HD 2014/37723 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103504100)
 
 Davacı, davalının avukatı olduğunu, aralarında yazılı sözleşme yapılmadığını, iş mahkemesindeki davasını takip ettiğini, davalının karşı tarafla anlaşması sonucu üzerine davanın feragatle sonuçlandırıldığını ancak dava nedeniyle davalının vekalet ücretini ödemediğini bildirerek tahsili için yaptığı icra takibine vaki itirazın iptali ile icra inkar tazminatına hükmedilmesini talep etmiştir.
 

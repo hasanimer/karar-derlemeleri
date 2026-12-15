@@ -54,6 +54,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 h
 
 ## Yargıtay 9. HD 2026/1137 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207936600)
+
 Davacı vekili dava dilekçesinde; müvekkilinin dava dışı ... ve ... Bakanlığının alt işveren Şirketleri nezdinde aralıksız ve kesintisiz olarak çalıştığını, davalı Şirket yetkililerince, ihale döneminin sona ermesi sebebiyle tüm personelle ihtiyari arabuluculuk sürecinin gerçekleştirileceğini, söz konusu sürece katılmak istemeyenlerin yeni ihale döneminde işbaşı yapmasının mümkün olmayacağı söylenerek arabuluculuk sürecinin yürütüldüğünü, müvekkili ve iş arkadaşlarının sürece dâhil olmak zorunda kaldıklarını, ihtiyari arabuluculuğa ilişkin anlaşma belgesinin, müzakere yapılmaksızın, baskı ve iş tehdidi altında imzalandığını, daha sonradan arabulucunun davalı Şirketin avukatı olduğunu öğrendiklerini iddia ederek arabuluculuk tutanağının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -76,6 +78,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 h
 
 ## Yargıtay 9. HD 2026/1135 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207932700)
+
 Davacı vekili dava dilekçesinde; müvekkilinin dava dışı ... ve ... Bakanlığının alt işveren Şirketleri nezdinde aralıksız ve kesintisiz olarak çalıştığını, davalı Şirket yetkililerince, ihale döneminin sona ermesi sebebiyle tüm personelle ihtiyari arabuluculuk sürecinin gerçekleştirileceğini, söz konusu sürece katılmak istemeyenlerin yeni ihale döneminde işbaşı yapmasının mümkün olmayacağı söylenerek arabuluculuk sürecinin yürütüldüğünü, müvekkili ve iş arkadaşlarının sürece dâhil olmak zorunda kaldıklarını, ihtiyari arabuluculuğa ilişkin anlaşma belgesinin, müzakere yapılmaksızın, baskı ve iş tehdidi altında imzalandığını, daha sonradan arabulucunun davalı Şirketin avukatı olduğunu öğrendiklerini iddia ederek arabuluculuk tutanağının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -96,6 +100,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 h
 
 ## Yargıtay 9. HD 2025/10034 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192455300)
+
 Davalılar vekili cevap dilekçesinde; ihtiyari arabuluculuk görüşmelerinde başvuran tarafların müvekkili Şirketler olan ... Şirketi ile ...
 
 …
@@ -107,6 +113,8 @@ Davalılar vekili cevap dilekçesinde; ihtiyari arabuluculuk görüşmelerinde b
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2025/9736 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190260400)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 24.11.2015-22.08.2023 tarihleri arasında davalıya ait ...
 
@@ -129,6 +137,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 h
 
 ## Yargıtay 9. HD 2025/8709 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191255000)
+
 Davacı vekili dava dilekçesinde; müvekkilinin Hırvatistan'da bulunan davalıya ait işyerinde çalıştığını, iş sözleşmesinin haksız olarak feshedildiğini, fesih sonrasında davacıya imzalatılan arabuluculuk anlaşma belgesinin davacının gerçek iradesini yansıtmadığını, davalının tek amacının, davacının dava açma hakkını engellemek olduğunu ileri sürerek müvekkili ile davalı Şirket arasında imzalanan ihtiyari arabuluculuk anlaşma belgesinin iptaline karar verilmesini talep etmiştir.
 
 …
@@ -148,6 +158,8 @@ Davalı vekili cevap dilekçesinde; davacının iş sözleşmesini kendi isteği
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2025/7234 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178174200)
 
 Davacı vekili dava dilekçesinde; davalı Şirketin diğer davalı ...
 
@@ -169,6 +181,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 h
 
 ## Yargıtay 9. HD 2025/6727 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173385800)
+
 Davacı vekili dava dilekçesinde; davacının davalılardan ......, ... ve ... Şirketleri Adi Ortaklığı işyerinde diğer davalı alt işveren ... Yapı Madencilik ve İş Makinaları San. ve Tic.
 
 …
@@ -189,6 +203,8 @@ bağımsız bir yerde olmayıp da işyerinde görüşme yapılması, bu esnada i
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2025/6190 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172434000)
 
 Davacılar vekili dava dilekçesinde; müvekkilleri adi ortaklığın "..." isimli inşaat projesinin yüklenicisi olduğunu, projenin inşası için kurulan ve müvekkili yüklenici Adi Ortaklığa ait şantiyede, onlarca alt işveren ve bunlara bağlı binlerce işçi çalıştığını, proje inşaatının son aşamasına gelindiği için, gerek işveren feshi ve gerekse de istifa yolu ile yoğun işçi sirkülasyonunun yaşandığı bir döneme girildiğini, dolayısıyla işçiler ve alt işveren arasındaki uyuşmazlıkların da yoğun olduğu bir dönem yaşandığını, alt işveren davalı Şirketin iş sözleşmesi fesihleri nedeniyle bazı işçilerle aralarındaki uyuşmazlık olduğundan bahisle sorunların arabuluculuk yolu ile görüşülmesini talep ettiğini ve davalı işçinin de aralarında bulunduğu bir kısım işçilerle arabuluculuk görüşmelerinin yapıldığını, davalı alt işveren Şirketin, davalı işçiye eski bir çalışanı olması nedeniyle prim ödeme sözü olduğundan bahisle arabuluculuk tutanağına 87.205,06 TL prim ödeyeceğini belirterek bu alacağın tutanağa yazılmasını istediğini, prim ödemesinin alt işverence ödenecek bir yükümlülük olduğunu ve müvekkili Ortaklığın prim ödeme gibi bir borcunun, taahhüdü ya da vaki bir uygulamanın bulunmadığını,
 kaldı ki borcun ...

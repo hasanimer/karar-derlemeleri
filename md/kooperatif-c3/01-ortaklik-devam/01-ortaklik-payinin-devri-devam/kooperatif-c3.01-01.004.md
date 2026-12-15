@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2012/960 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/529783100)
+
 Davacılar, davacı ...'ın davalı kooperatifin 23 nolu villanın sahibi ve ortağı olduğunu, 29.05.2006 günlü devir sözleşmesi ile villayı diğer davacı ...'a devrettiğini ve keyfiyeti de yönetim kuruluna dilekçe ile bildirdiğini, yönetim kuruluna 10.07.2006 tarihinde bir yazı daha göndererek üyeliğe kabul talebini tekrarlandığını, bu ikinci yazıdan sonra yönetim kurulunun verdiği cevapta üyelik talebinin devralan değil devredenle olan ihtilaf nedeniyle 08.06.2006 günlü kararla reddedildiğinin bildirildiğini, yasa ve anasözleşmeye aykırı bu karara karşı genel kurula itirazda bulunulduğunu, ancak talebin kabul edilmediğini ileri sürerek, üyelik devrinin reddi kararının iptali ile ...'ın davalı kooperatife ortak olarak kaydedilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacılardan...'nın davalı kooperatifin tasfiye işlemleri tamamlanıncaya kadar vereceği avukatlık hizmeti karşılığında kooperatif ortağını kazanacağını, ancak davacının kooperatif avukatılığından ayrılarak kooperatife karşı yükümlülüklerini yerine getirmediğini, davacının kooperatif aleyhine hukuka aykırı icra takipleri başlattığını ve büyük rakamlara varan istemlerde bulunduğunu, uygulanan hacizler nedeniyle iş yapamaz duruma gelmeleri nedeniyle davacı aleyhine dava açıldığını, davacının dava aleyhine sonuçlanır düşüncesiyle hissesini kocasına aktararak kooperatife karşı yükümlülüklerinden kurtulmayı hedeflediğini savunarak, davanın reddini istemiştir.
@@ -38,6 +40,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle,davalı vekilinin t
 
 ## Yargıtay 14. HD 2011/15799 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761064400)
+
 Davacı, 06.08.1984 günlü kooperatif hisse devir senedi gereğince davalı adına kayıtlı 276 parsel sayılı taşınmazın 1/2 payının iptali ile adı tescilini istemiştir.
 
 …
@@ -50,6 +54,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA peşi
 
 ## Yargıtay 17. HD 2011/10667 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792673000)
+
 Dava, konut satış sözleşmesinden kaynaklanan teslim, olmadığı takdirde daire bedelinin tahsili istemine ilişkindir.
 
 Yargıtay 13. Hukuk Dairesinin 2006/3490 E- 7042 K. Sayılı bozma ilamında, taraflar arasında imzalanan sözleşme ve yapı kooperatifine ait belgeler incelenmek suretiyle yapılmış olan sözleşmenin hisse devri niteliğinde olup olmadığı; hisse devri niteliğinde olmadığının saptanması halinde Tüketici Mahkemesinin görevli olacağı belirtilmiştir.
@@ -57,6 +63,8 @@ Yargıtay 13. Hukuk Dairesinin 2006/3490 E- 7042 K. Sayılı bozma ilamında, ta
 Adana 1. Asliye Ticaret Mahkemesince, Yargıtay 13. HD.'nin 2006/3490 E- 7042 K. Sayılı bozma ilamına uyularak yapılan yargılama neticesinde, taraflar arasındaki sözleşmenin hisse devri niteliğinde olmadığı ve davacının kooperatif üyesi sayılamayacağı gerekçesiyle görevsizlik kararı verilmiştir.
 
 ## Yargıtay 1. HD 2011/10064 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/923644000)
 
 Davacılar, ortak miras bırakanları ...’ın mirasçılardan mal kaçırma amaçlı ve muvazaalı olarak kayden malik olduğu iki parça taşınmazını kardeşi olan davalıya tapuda satış göstermek suretiyle temlik ettiğini, gerçekte bedelsiz devir yapıldığını, murisin ölüm tazminatının da davalı tarafından alındığını ileri sürerek, tapu kaydının iptali ile muris adına tesciline, 20.000.-TL tazminatın tahsiline karar verilmesini istemiştir.
 
@@ -69,6 +77,8 @@ Tazminat isteği bakımından karar vermeye yer olmadığına, çekişmeli taş�
 Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davalının, temyiz itirazı yerinde değildir. Reddi ile usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 13. HD 2011/9580 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755984900)
 
 Davacı, 7904 ada 26 parselde bulunan davalıya ait kooperatif hissesini 03.10.2003 tarihli noterden düzenleme şeklinde hisse devir sözleşmesi ile 16.000-sterline satın aldığını, satış bedelini ödediğini, orman idaresinin arsa sahipleri aleyhine açtığı davayı kazanarak ... 1. Asliye Hukuk Mahkemesi’nin 2000/741 Esas, 2005/366 Karar sayılı ilamı ile taşınmazın tapusunun iptal edildiğini, taşınmazın orman vasfı ile Hazine adına tescil edilerek kararın kesinleştiğini, tapusunu alma imkânının kalmadığını, davalının aynı zamanda inşaatın fen’i mesulü ve mimari projesinin sahibi olduğunu, taşınmazın evveliyatını bildiği halde kendisinden gizlediğini ileri sürerek, hisse devir sözleşmesinin feshine, dairenin dava tarihindeki rayiç bedelinin tespiti ile davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -86,6 +96,8 @@ O halde davacı, taşınmazın kendisine satıldığı tarihte öncesinin orman 
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle tarafların sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün taraflar yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2011/8123 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030251400)
 
 Davacı vekili, müvekkilinin davalı şirketin ortağı olduğunu, 30.04.2007 tarihinde hissesini devrettiğini, bu durumun ticaret sicilde ilan edilmediğini ileri sürerek, hisse devrinin ticaret sicil gazetesine ilanını talep ve dava etmiştir.
 
@@ -108,6 +120,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz eden davacı vekilinin temyiz it
 
 ## Yargıtay 23. HD 2011/2692 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686781800)
+
 Davacı vekili, kooperatif üyesi olan davalının, kooperatif genel kurul kararı ile belirlenen aidat borçlarını ihtara rağmen ödememesi üzerine alacağın tahsili için icra takibi başlatıldığını, davalının haksız ve kötü niyetli itirazı nedeniyle takibin durduğunu ileri sürerek, itirazın iptaline ve %40 oranında icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, müvekkilinin bağımsız bölümünü... ...Mensucat San. ve Tic. A.Ş. ye devrettiğini, takibin sebebinin ve borcun neyin karşılığı olduğunun anlaşılamadığını, itirazı tekrar ettiklerini savunarak, davanın reddini istemiştir.
@@ -121,6 +135,8 @@ Ortak adına tescil edilen taşınmazın tapuda ortak tarafından üçüncü ki�
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2011/2686 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685131600)
 
 Davacı vekili, müvekkil kooperatifin 16.03.2008 tarihinde yapılan genel kurul toplantısında kooperatifin borçlarının tasfiyesi amacıyla ortaklardan Nisan 2008 tarihinden başlamak üzere altı ayda taksitler halinde 2.700,00 TL toplanmasına karar verildiğini, davalıların borçlarını ödemediğini ileri sürerek, 2.700,00 TL'nin %10 faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -142,6 +158,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekili ile davalı ... ...'ın
 
 ## Yargıtay 23. HD 2011/2283 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687332300)
+
 Davacı vekili, müvekkilinin davalı kooperatifin ortağı olan ...' nın 06.09.1978 tarihinde vefatı sonrasında mirasçısı ...' dan hissesini devralarak 2008 yılına kadar tüm edimlerini yerine getirdiğini, davalının davacının üye olmadığından bahisle kur'ada adına isabet eden daireyi tahsis etmediğini ileri sürerek, müvekkilinin davalı kooperatifin üyesi olduğunun tespitine ve kur'ada davacı adına isabet eden 31 nolu konutun tahsisine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının vefat edenin tüm mirasçılarından hisselerini devralmadığını savunarak, davanın reddini istemiştir.
@@ -160,6 +178,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin
 
 ## Yargıtay 23. HD 2011/2161 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560258100)
+
 Davacı vekili, kooperatifin borçlarının tasfiyesi için 16/03/2008 tarihinde yapılan genel kurulda belirlenen toplam 2.700 TL’nin davalılara tebliğ edilen ihtarlara rağmen ödenmediğini ileri sürerek, bu miktarın aylık %10 gecikme faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
 
 Davalılar, davaya cevap vermemiştir.
@@ -175,6 +195,8 @@ Dairemiz’in yerleşik uygulamasına göre, yapı kooperatiflerinde kooperatif 
 SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin, (2) nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı ve davalı ... yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2011/2101 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560062600)
 
 Davacı vekili, müvekkilinin davalı 112 nolu Minibüs Motorlu Taşıyıcılar Kooperatifinin üyesi olan dava dışı ...'nın hissesini 13.02.2006 tarihli noter senedi ile devir aldığını, dava dışı belediye ve davalı kooperatife yapılan başvuruyla devrinin ...'nın davalının 04.08.1999 tarihli kararı ile ortaklıktan ihraç edildiğini öğrendiklerini, oysa bu kararın devredene tebliğ edilmediğini ileri sürerek, müvekkilinin davalı kooperatifin üyesi olduğunun tespitine karar verilmesini talep ve dava etmiş, yargılama sırasında davalı kooperatifin tüm aktif ve pasifi ile 136 nolu Motorlu Taşıyıcılar Kooperatifi bünyesinde birleştiğini belirterek bu kooperatifin davaya dahil edilmesini istemiştir.
 
@@ -192,6 +214,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin
 
 ## Yargıtay 11. HD 2011/1416 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014159900)
+
 Mahkemece iddia, savunma, dosyadaki kanıtlara göre, davacının pay devrini noterden aldığı, Kooperatif Kanunu’nun 8/2 maddesine göre kooperatif yönetim kurulunun hisse devralan şahsın ortaklık niteliklerini taşıması durumunda üyelik talebini kabul etmek zorunda olduğu, her ne kadar davalı taraf savunmasında davacının hisse devraldığını ihtarname tarihi itibari ile öğrediklerini beyan etmiş ise de, hisseyi devreden ...'nun 26.09.2007 tarihinde kooperatife verdiği dilekçede hissesini devrettiği için kooperatiften ayrılma talebinde bulunduğunu bildirdiği, ...'nun bu tarih itibariyle esasen kooperatifte hissesinin de kalmadığı, hakkı olmayan bir hissede ...'nun tasarrufunun geçersiz bulunduğu, yönetim kurulunun üye olmayan bir şahsı kooperatiften çıkardığı ve kararın yoklukla malül olduğu, davacının kooperatife üyeliğinde kanuna aykırı bir durum bulunmadığı gerekçesiyle davanın kabulüne karar verilmiştir.
 
 …
@@ -199,6 +223,8 @@ Mahkemece iddia, savunma, dosyadaki kanıtlara göre, davacının pay devrini no
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 23. HD 2011/1355 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560361600)
 
 Davacı vekili, müvekkilinin 16.11.2005 tarihli sözleşme ile ...'den kooperatife ait ... Mahallesi, ... Sokak, D blok 2 numaralı daireyi satın alarak davalı kooperatife üye olduğunu, daha sonra bu üyeliğini dava dışı ...' e devrettiğini, devrin davalı kooperatifçe üyelik defterine işlenmediğini, müvekkilinin davalı kooperatif üyesi olarak tüm yükümlülüklerini yerine getirdiğini, usulünce yapılan ve üyeliği sona erdiren bir işlemin de bulunmadığını ileri sürerek, davacının davalı kooperatif üyesi olduğunun tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -216,6 +242,8 @@ SONUÇ: Yukarıda 1 no'lu bentte açıklanan nedenlerle, kararın BOZULMASINA �
 
 ## Yargıtay 11. HD 2010/12373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046366000)
+
 Davacı, ortaklıktan çıkarılmasına ilişkin kararın kesinleşmemesi nedeniyle 18.06.2006 tarihinde yapılan genel kurula çağrılması gerekirken davalı kooperatif yönetim kurulu tarafından genel kurula çağrılmadığını, bu suretle genel kurula katılma ve oy kullanma haklarının gasp edildiğini ileri sürerek, 18.06.2006 tarihinde yapılan genel kurul toplantısının iptalini talep ve dava etmiştir.
 
 Davalı vekili, dava yasal 1 aylık hak düşürücü süreden sonra açıldığından davanın öncelikle bu nedenle reddinin gerektiğini, ayrıca davacı ortaklıktan ihraç edildiğinden genel kurulda alınan kararların iptalini istemesinin mümkün olmadığını savunarak, davanın reddini istemiştir.
@@ -229,6 +257,8 @@ Ancak, davacının davalı kooperatifteki hissesini devretmek suretiyle ortaklı
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının REDDİNE; (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/12096 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043787500)
 
 Davacı vekili, davalının ortağı bulunan müvekkilinin ihracına karar verildiğini haricen öğrendiğini, kendisine tebligat yapılmadığını, kararın yerinde olmadığını ileri sürerek, 15.08.2001 tarih ve 15 numaralı kararın iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -249,6 +279,8 @@ SONUÇ;Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 11. HD 2010/10970 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034224600)
+
 Davacı vekili, müvekkilinin murisi Selahattin'in dava dışı SS 42 Nolu Adana İli Merkez İlçesi Havaalanı Birlik Taksi Mot. Taş. Kooperatifinin ortağı iken vefat ettiğini, geriye mirasçılarının kaldığını, elbirliği mülkiyetine rağmen bir kısım mirasçıların davalıya hisse devri yaptığını, elbirliği mülkiyeti olduğundan bu devirlerin TMK'nun 640. maddesine aykırı olduğunu ileri sürerek, devir sözleşmelerinin iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini istemiştir.
@@ -262,6 +294,8 @@ Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesind
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyez itirazlarının reddi ile kararın ONANMASINA …
 
 ## Yargıtay 19. HD 2010/9909 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813646900)
 
 Dava, barter şirketi olan davacının barter işlem protokolü ile aldığını iddia ettiği, dava dışı kooperatif adına tapuda tahsisli bulunan taşınmazda yer alan dairenin mülkiyetinin kendisine ait olacak şekilde teslimi aksi halde yaptığı ödemenin davalılardan tahsili istemine ilişkindir.
 

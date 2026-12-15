@@ -43,6 +43,8 @@ Ankara 14. Asliye Ticaret Mahkemesi'nin 02/07/2020 tarih ve ... Karar sayılı K
 
 ## İstanbul BAM 17. HD 2021/349 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640838900)
+
 Dava, kooperatif üyeliğinden kaynaklanan alacağın tahsili amacıyla başlatılan takibe itirazın iptali istemine ilişkindir.
 
 …
@@ -54,6 +56,8 @@ Devralanın giriş isteminde bulunması, yönetim kurulunun da gerekli incelemey
 Üyeliğe bağlı hak ve alacakların borçlusu kooperatif, alacaklısı ise üyeliği devir alan yeni ortaktır. Eğer devir eden ortak pay yönünden borçlu ise, borcun nakli hükümleri uygulanır (BK 173 vd), borç devir alana geçer. Bu sebeple mahkemece tesis edilen kararda usul ve yasaya aykırılık bulunmadığından istinaf başvurusunun reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 17. HD 2021/191 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632113900)
 
 İLK DERECE MAHKEMESİ KARARI:İlk derece mahkemesince; bilirkişi raporu ve tüm dosya kapsamına nazaran, şerefiye bedelinin tespitine ilişkin teknik raporun davacıya tebliğ edildiğinin ispatlanamadığı gerekçesi ile davanın KABULÜ İLE, 28.436,65 TL şerefiye bedelinin dava tarihinden itibaren değişen oranlarda avans faizi ile birlikte davalıdan tahsili ile davacıya ödenmesine karar verilmiştir.
 
@@ -76,6 +80,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Kocaeli 1. Asliye Tica
 
 ## İstanbul BAM 17. HD 2021/188 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631589400)
+
 Dava, kooperatif genel kurulunda alınan kararın iptali istemine ilişkindir.
 
 …
@@ -87,12 +93,16 @@ bu karara istinaden 04/02/2004 tarihinde davacıların yönetime başvurduğu, y
 
 ## İstanbul BAM 17. HD 2021/156 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/627398100)
+
 Davalı kooperatif anasözleşmesinin 33. maddesinde, görüşme ve karar nisabı üst başlığı ile 33/3. fıkrada, kooperatifinin dağılması, diğer bir kooperatifle birleşmesi veya anasözleşmede değişiklik yapılması ile ilgili kararların ortaklar cetvelinde imzası bulunanların 2/3 oy çoğunluğu ile verileceği belirtilmiştir. Tip anasözleşmenin 33. maddesi de aynıdır. Bu çoğunluğa uygulamada ağırlaştırılmış çoğunluk ( nisap ) yada nitelikli çoğunluk ( nisap ) denir. 1163 sayılı Kooperatifler Kanunun 98. maddesinde, bu kanunda aksine açıklama olmayan hususlarda Türk Ticaret Kanundaki Anonim Şirketlere ait hükümlerin uygulanacağı belirtilmiştir. 6102 sayılı TTK ‘nın 421. maddesinde, esas sözleşme değişiklilerinde toplantı ve karar nisapları düzenlenmiştir. 421/3. fıkrada, sözleşme değişikliği kararlarının, sermayenin en az %75’ini oluşturan payların sahiplerinin veya temsilcilerinin olumlu oyları ile alınacağı belirtilmiştir. 422. maddede tutanak başlığı ile kısaca, alınan kararları, her karar için kullanılan olumlu ve olumsuz oyların sayılarını içereceği, tutanağın, toplantı başkanlığı ve Bakanlık temsilcisi tarafından imzalanacağı aksi halde geçersiz olduğu ifade edilmiştir.
 Yasanın düzenlemesi emredici niteliktedir. Ağırlaştırılmış nisapta kabul ve red oylarının yazılması gerekirken bu şekilde oylamanın tutanaklara oy adedi yazılmamış olması bilirkişi raporunda da belirtildiği üzere maddenin iptalini gerektirmektedir. Bir anasözleşme ile değiştirilemeyecek olan emredici husus şirketin çoğunlukla yönetilmesine ilişkin ana kuraldır.
 
 Gündemin 7. maddesinde yer verilen ihraç işlemi yapılması ise yasa ve anasözleşme ile sınırlandırılmış bir yetki olup bu yetkinin genel kurul kararı ile genişletilmesi mümkün olmadığından, kanuna ve anasözleşmeye uygun düşmeyen gündemin 5-c ve 7. maddelerinin iptali kararında bir isabetsizlik olmadığı kanaatine varılmıştır.Açıklanan nedenlerle ve özellikle 1163 sayılı Kooperatifler Kanunu ve yukarıda belirtilen TTK ‘nın ilgili hükümleri gereğince, mahkeme tarafından bilirkişi raporu kapsamında genel kurulda alınan ve dava konusu yapılan gündem maddelerinin iptali talebinin kısmen kabulünde usul ve yasaya aykırılık bulunmadığı kanaatine varıldığından, davacı vekili ve davalı vekilinin istinaf başvurusunun reddine dair karar verilmesi gerekmekle aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 45. HD 2021/28 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/627450600)
 
 İLK DERECE MAHKEMESİ KARARI Bakırköy 2. Asliye Ticaret Mahkemesinin 2016/437 E.
 
@@ -103,6 +113,8 @@ Ancak kooperatifin dağılması, diğer bir kooperatifle birleşmesi veya ana s�
 Ödemenin miktar ve şekli genel kurulca kararlaştırılır.", 52. maddesinde "Genel kurulca en az bir yıl için ortaklar arasından veya dışarıdan en az iki veya daha fazla denetim kurulu üyesi ile bir o kadar da yedeği seçilir. Genel kurulca süre tespiti yapılamaması halinde bir yıl için seçilmiş sayılır...", 57. maddesinde "denetim kurulu üyelerine verilecek ücretin miktarı ile ödeme şekli genel kurul tarafından tespit olunur." düzenlemeleri yer almaktadır.
 
 ## İstanbul BAM 17. HD 2020/1924 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601827200)
 
 Dava, kooperatif üyesinin açmış olduğu tapu iptali ve tescili davasıdır.
 
@@ -115,6 +127,8 @@ Blok binanın fiili daire kapı numarası (...) ve bağımsız bölüm numarası
 Noterliği tarafından tasdik edilmiş üye kayıt defterinde davacı ...’ün 47’ci sayfada adres olarak Stutgart Almanya adresi olarak kaydının yapılmış olduğu, noter tasdikli yönetim kurulu karar defterinin 33. sayfasında 30.07.2003 tarihli kararında, üyelik müracaatları ve işlemleri daha önce başlatılan listede bulunan kişilerin 31.08.2003 tarihli genel kurula çağrılmalarının mümkün olmadığının anlaşılması nedeniyle 01.09.2003 tarihi itibariyle kooperatif üyeliğine kabullerine oybirliği ile karar verildiği, imzalı kararın 14.sırasında davacı isminin olduğunun tespit edildiği, 25.06.2010 tarihli 2009 yılı genel kurulunun hazirun cetvelinde davacının 25. sırada, 04.06.2011 tarihli genel kurulun 47. sırasında yer aldığı, genel kurulda müteahhit ...
 
 ## İstanbul BAM 17. HD 2020/1758 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/594882400)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, tüm dosya kapsamına nazaran; davacının ihracına ilişkin Yönetim Kurulu kararı öncesinde davacıya ana sözleşemenin 10. maddesinde yazılı ortaklık şartlarından eksik olanları gidermek üzere haberdar edilerek mehil verilmemesi, ortaklıktan çıkarmaya ilişkin Yönetim Kurulu kararı ile genel kurul kararının Ana sözleşmesinin 14/2. fıkrası gereğince davacı ortağa tebliğ edilmemiş olması nedeni ile Yönetim kurulunun 25/07/2009 tarihli ihraç kararının, Kooperatifler Kanunu'nun 16. maddesi ile ana sözleşmenin 14. maddesine aykırı ve usulsüz olduğu gerekçesi ile davanın kabulüne, davacının ihracına ilişkin olarak davalı kooperatifin yönetim kurulunun 25/07/2009 tarihli kararının iptaline karar verilmiştir.
 
@@ -130,6 +144,8 @@ Maddelerine riayet edilmek suretiyle yapılmadığı kabul edilmek suretiyle yen
 Ve 11. maddeleri hükümleri gereği, devrin kooperatife bildirilmesi ve yönetimin makul sürede yapacağı inceleme sonunda devir alanın ortaklık şartlarını taşıması durumunda devir alanı makul süre içerisinde üyeliğe kabulü kararı verdiği tarihte hüküm ifade eder. (Yargıtay T.C. Yargıtay 23. Hukuk Dairesi Esas No : 2015/2728 Karar No:2015/2508) Somut uyuşmazlıkta, davalının davacının ihracı ile ilgili işlemleri yasa ve ana sözleşmeye uygun yapmadığı, davacının ortaklık payını devretse de temlikin yanlar arasında hukuki sonuç doğurduğu, devir alanın kooperatife ana sözleşme ve yasaya uygun bir bildirim ve kabul kararı bulunmadığından kooperatif nezdinde sonuç doğurmadığı, davacının dava açmakta hukuki yararının bulunduğu, mahkemece tesis edilen kararda usul ve yasaya aykırılık bulunmadığı anlaşılmakla davalı vekilinin istinaf başvurusunun reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 17. HD 2020/1579 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585541500)
 
 42\. maddede, genel kurulun bütün ortakları temsil eden en yetkili organ olduğuna yer verilerek, genel kurulun devir ve terk edemeyeceği yetkileri sıralanmıştır. Genel kurulu toplantıya çağrı, ortakların isteği, bakanlıkların çağrısı, mahkemelerin izni, şekil, gündem, oy hakkı, temsil vb, yasanın, 43, 44, 45, 46, 47, 48, 49, 50 maddelerinde yer almakta olup, 51. maddede kararlar düzenlenerek, ilk fıkrada, kanun ve ana sözleşmede aykırı hüküm bulunmadıkça genel kurul kararlarında ve seçimlerde oyların yarıdan bir fazlasına itibar edileceği ifade edilmiştir. 87. maddede, Ticaret Bakanlığı ‘nın kooperatiflerle, kooperatif birlikleri, merkez birlikleri ve Türkiye Milli Kooperatifler Birliğinin genel kurul toplantılarında temsilci bulunduracağı, genel kurul toplantılarının bakanlık temsilcisinin huzuru ile açılıp devam edeceği, temsilcilerin toplantının kanunlara, ana sözleşmeye ve gündeme göre yürütülmesini denetleme ve temin ile görevli oldukları, temsilcinin, genel kurulda, kanun ana sözleşmeye aykırı olarak alınan kararlar hakkındaki görüşlerini tutanakla belirtmeye mecbur olduğu belirtilmiştir.
 Konut Yapı Kooperatifi Ana Sözleşmesinin 23. maddesinde, kooperatif genel kurulunun görev ve yetkileri düzenlenmiş, genel kurulun en yetkili organ olduğuna ilk fıkrada yer verilmiştir. Oy hakkı ve temsil 24, Maddede düzenlenmiş, bütün ortakların genel kurula katılma hakkına sahip olduğu belirtilmiştir. 25. maddede, genel kurulun toplantı şekil ve zamanı, 28. maddede çağrının şekli, 31. maddede gündem, 33. maddede, görüşme ve karar nisabı olarak, genel kurulun toplanabilmesi ve gündemdeki konuların görüşülebilmesi için kooperatife kayıtlı ortakların en az 1/4 ünün şahsen veya temsilen toplantıda hazır bulunması, genel kurulda kararların ortakların en az 1/4 ünün hazır olması şartıyla oylama sırasındaki mevcudun yarısından fazlasının oyu ile alınacağı,ancak, kooperatifin dağılması, birleşmesi ve ana sözleşmedeki değişiklik yapılması İle ilgili kararların ortaklar cetvelinde imzası bulunanların 2/3 çoğunluğu ile verileceği belirtilmiştir. 34. maddede toplantının açılması ve başkanlık divanı düzenlenmiştir.

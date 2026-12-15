@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2013/14634 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792779600)
+
 Davacı vekili, davalı şirkete kasko sigortalı aracın tek taraflı kazada hasara uğradığını, davalıya ihbar yapıldığını, eksperce ve mahkemece hasarın tespit edildiğini, davalının zarar bedelini tam olarak ödemekten kaçındığını ileri sürerek, 14.700,00 TL. araç hasar bedeli ile 14 günlük iş kaybı zararının faizi ile davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili, davacı tarafın sigorta genel şartlarına aykırı davranarak hasarın artmasına neden olduğunu, müvekkilince dava konusu kaza sonucu oluşan hasar miktarının belirlenerek onarımı yapan servise ödendiğini, başkaca sorumluluğun kalmadığını ve davanın reddi gerektiğini savunmuştur.
@@ -37,6 +39,8 @@ O halde, HUMK.nun 275 (HMK.md.266) ve devamı maddelerine göre çözümü özel
 SONUÇ; Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulüyle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/14566 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043117600)
 
 Davacı vekili, müvekkili tarafından sigortalanan işyerinde, davalının ofisinden sızan su nedeniyle hasar oluştuğunu, hasar bedelinin müvekkilince sigorta ettirene ödendiğini ileri sürerek, 8.013,53 TL'nin faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -55,6 +59,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 3. HD 2013/13795 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/259311200)
+
 Davacı dilekçesinde; davalılardan ...'nun eşi, ...'nun kayınpederi, ...'nun ise kayınvalidesi olduğunu, davalılar ile aynı evde birlikte yaşadıklarını ancak davalılar tarafından iki çocuğuyla birlikte evden darp edilerek kovulduğunu, bu nedenle davalıların evinde kalan menkul eşyaları ile ziynet eşyalarının aynen iadesini aynen iadesinin mümkün olmaması halinde bedeli olan 35.500 TL'nin dava tarihinden işleyecek yasal faizi ile davalılardan müştereken ve müteselsilen tahsiline karar verilmesini dava ve talep etmiştir.
 
 …
@@ -71,6 +77,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 19. HD 2013/12108 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/100735300)
+
 Mahkemece yapılan yargılama sonunda toplanan delillere ve benimsenen bilirkişi kök raporuna göre; davacı ve davalının ticari defterlerinin kapanış tasdiklerinin bulunmadığı, bu nedenle kendi lehlerine delil olamayacağı, ancak karşı taraf lehine delil olacağı, davacı defterine göre davalının ödemiş olduğu ödeme miktarının 335.159,00 TL olduğu, davacı defterine göre davalının davacıya herhangi bir borcunun bulunmadığı, ancak davalı defterlerinde davalının davacıya 1.813,22 TL borçlu olduğunun kayıtlı olduğu, davalı defterinin de kapanış tasdikinin bulunmaması göz önüne alınarak davalı defterindeki bu kaydın davacı lehine değerlendirildiği, bilirkişi O..
 
 …
@@ -80,6 +88,8 @@ Bilindiği üzere, HMK'nın 266. maddesinde çözümü hukuk dışında özel ve
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/10037 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/574224500)
 
 Davalı vekili, müvekkilinin borcu bulunmadığını bildirerek davanın reddini istemiştir.
 
@@ -92,6 +102,8 @@ HMK.nun 266.(HUMK.nun 275.-276.)maddeleri gereğince çözümü özel ve teknik 
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/8600 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/511553300)
 
 Davalı- karşı davacı vekili, müvekkiline ait tasarım tescil belgesine konu ürünlerin yeni ve ayırt edici özelliğinin bulunduğunu savunarak, asıl davanın reddini, karşı dava olarak, davacıların müvekkiline ait tasarım tescil belgesine konu ürünlerin aynısını üreterek piyasaya sunduklarını ileri sürerek, tasarım tescil belgesine tecavüzün tesbit ve men’i ile her bir davacı-karşı davalıdan ayrı ayrı ....000 TL maddi ve 40.000,00 TL manevi tazminatın tahsilini talep ve dava etmiştir.
 
@@ -107,6 +119,8 @@ SONUÇ: Yukarıda ... nolu bentte açıklanan nedenle, davalı-karşı davacı v
 
 ## Yargıtay 11. HD 2013/8233 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510575000)
+
 Bu nedenle, asıl davada davacı-karşı davalı tarafça meydana getirildiği ileri sürülen bilgisayar programı nedeniyle haksız tecavüzün men'inin istendiği, karşı davada da davalı-karşı davacıların ... sayfalık çalışma metnine dayalı eser ve mali hak sahipliği iddia ederek, kendilerinden izinsiz kullanıldığı gerekçesiyle telif haklarına tecavüzün ref ve men'i ile tazminat talep ettikleri, her iki davada da söz konusu fikri ürünler üzerinde iştirak halinde ya da müşterek eser sahipliğine dair bir talepte bulunulmadığı halde, mahkemece bilirkişi raporundaki tıbbi bilgi ve verilerin de yer aldığı belirtilen “veri tabanı vasfındaki bilgisayar programı” üzerinde taraflardan Fonksiyonel İnternet şirketi ile ...'ın iştirak halinde eser sahibi olduklarının tespitine şeklinde karar verilmesi doğru görülmemiş kararın asıl ve karşı dava bakımından temyiz eden tüm taraflar yararına bozulması gerekmiştir.
 
 ...- Öte yandan, mahkemece karşı dava bakımından dava konusu ... sayfalık tıbbi bilgi ve verilerin bulunduğu çalışma metninin başlı başına bir veri tabanı olmadığı, anılan metnin karşı davanın davacıları olan tıp doktorları tarafından oluşturulan özgün bir çalışma olmasına rağmen bu özgünlüğün de FSEK .... maddesi anlamında eser vasfına ulaşmadığı kabul edilmiştir. Bilirkişi heyeti raporunda da karşı davada dayanılan söz konusu ... sayfalık çalışma metninin bir veri tabanı niteliğinde olmadığı mütalaa edilmekle birlikte, anılan metnin FSEK .../....maddesine göre ilim ve edebiyat eseri vasfındaki bir bilimsel çalışma olup olmadığı hususunda bir görüş ve değerlendirmede bulunulmamıştır. Bu durumda, karşı davada dayanılan tıbbi bilgi ve verilerin yer aldığı ... sayfalık çalışma metninin FSEK .../B ve .../.... maddesine göre bilimsel eser sayılıp sayılmayacağı hususu; Dairemizin yerleşik kararlarında da açıklandığı üzere özel ve teknik bilgiyi gerektirdiği halde, bu hususta bilirkişi heyetinden görüş alınmaksızın anılan metnin FSEK .... maddesinde sayılan eser kapsamına girmediğine dair mahkemenin eksik incelemeye dayalı olan kabulü de doğru görülmemiştir.
@@ -118,6 +132,8 @@ O halde, uyuşmazlık konusu tıbbi bilgi ve verilerin yer aldığı ... sayfal�
 SONUÇ: Yukarıda (...) nolu bentte açıklanan nedenlerle tarafların sair temyiz itirazlarının REDDİNE, (...) nolu bentte açıklanan nedenlerle taraf vekillerinin temyiz itirazlarının kabulü ile asıl ve karşı davada verilen kararın tüm taraflar yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/8174 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510838800)
 
 Davalı vekili, davacı ile müvekkili arasında imzalanan hizmet alımları tip sözleşmesinin 33. maddesi uyarınca tüm haklarını müvekkiline devrettiğini ve bu sözleşme gereğince müvekkilinin proje üzerinde değişiklik yapma hakkının bulunduğunu, projede yapılan değişikliklerin eserin genel konseptini, mimarın ifade tarzını ve eserin bütünlüğünü bozucu mahiyette olmadığını, bu değişikliklerin uygulamadaki zorunluluklar nedeniyle gerçekleştirildiğini, müvekkilinin kötü niyetli olmadığını, kamu güvenliğinin zarar görmemesi için değişikliklerin yapıldığını, davacının talep ettiği tazminatın fahiş olduğunu, bu değişikliklerin projenin uygulanması için ihale edilen dava dışı .... şahıs tarafından gerçekleştirildiğini savunarak, davanın reddini istemiştir.
 
@@ -131,6 +147,8 @@ Mahkemece bu hususta alınan bilirkişi raporu yeterli bulunmadığına göre ye
 SONUÇ: Yukarıda (...) nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (...) nolu bentte yazılı nedenlerle davalı vekilinin temyiz itirazlarının kabulüyle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/8071 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510166600)
 
 Davacılar vekili, davalıya ait fermuar üretim makinesi başlıklı endüstriyel tasarım belgesi ile fermuar dişlerinin kesilmesi ve dizilmesi için makine ve fermuar dişleri ile ilişkilendirilmiş bir tel yapılması başlıklı faydalı model belgelerinin yenilik ve ayırt edicilik unsurlarının bulunmadığını ileri sürerek, hükümsüzlüklerine karar verilmesini talep ve dava etmiştir.
 
@@ -146,6 +164,8 @@ Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına
 SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle, davalı vekilinin tüm temyiz itirazlarının REDDİNE, (...) numaralı bentte açıklanan nedenlerle, davacılar vekilinin temyiz itirazlarının kabulü ile hükmün davacılar yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2013/7603 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/610562300)
 
 Davacı vekili, müvekkiline kasko sigortalı aracın bir başka araçla karıştığı trafik kazasında, sigortalı araçta bulunan ...'nın öldüğünü, ölenin varislerine ferdi kaza tazminatı nedeniyle 10.000 TL ödeme yapıldığını, kaza tutanağında yol yapım çalışmaları nedeniyle gerekli önlemleri almayan, uyarıcı işaretleme yapmayan davalınında kusurlu olduğunun belirlendiğini, davalının olayda %50 oranında kusurlu olduğunu belirterek 5.000 TL'nın ödeme tarihinden işleyecek avans faizi ile davalıdan tahsilini talep etmiştir.
 
@@ -165,6 +185,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı ... vekilinin temyiz itirazın�
 
 ## Yargıtay 23. HD 2013/7462 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/523151100)
+
 Davacı vekili, taraflar arasında imzalanan 05.02.2009 tarihli "Trafik Taşıma Sözleşmesi" uyarınca müvekkili ile davalı şirketlerin şebekelerinin irtibatlandırıldığını, müvekkilinin sözleşmeye uygun şekilde davalı şirket şebekesi üzerinden gelen çağrıları yurtdışına aktardığını, bu hizmet karşılığı olarak CDR kayıtlarına istinaden düzenlediği 279.909,30 TL tutarındaki faturayı usulüne uygun şekilde davalıya tebliğ etmiş olmasına rağmen davalının 14.10.2010 tarihli 279.909,30 TL tutarlı faturayı ödemeyerek müvekkiline iade ettiğini ileri sürerek, sözleşme uyarınca ifa edilen hizmetin karşılığı olarak şimdilik 10.000,00 TL'nin fatura tebliğ tarihi olan 20.10.2010 tarihinden itibaren işleyecek ticari faizi ile birlikte tahsilini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini savunmuştur.
@@ -182,6 +204,8 @@ SONUÇ: Yukarıda (1a) numaralı bentte açıklanan nedenlerle davalı vekilinin
 
 ## Yargıtay 3. HD 2013/7158 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/258784600)
+
 Mahkemece davanın kabulüne karar verilmiş, verilen bu kararın davalı tarafça temyizi üzerine Dairemizin ....03.2011 tarih 21633-4220 sayılı kararı ile ve "Dosyada bulunan tek bilirkişiden alınan rapor taşınmazın ve vakfın niteliğinin belirlenmesi açısından hüküm kurmaya elverişli bulunmamaktadır.
 
 …
@@ -195,6 +219,8 @@ Bu bağlamda, taşınmaza ait tapu kaydı ilk tesisinden itibaren tüm tedavül�
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 4. HD 2013/7033 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/263495800)
 
 Dava, haksız edinimden kaynaklanan tazminat istemine ilişkindir.
 
@@ -213,6 +239,8 @@ Usul Hukukunda; bir davada, taraflar arasındaki uyuşmazlığın çözümü hak
 SONUÇ: Temyiz olunan kararın, yukarıda (1) ve (2) sayılı bentlerde gösterilen nedenlerle BOZULMASINA …
 
 ## Yargıtay 22. HD 2013/6376 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/538204900)
 
 Davacı- karşı davalı, 26.07.2003-03.05.2010 tarihleri arasında davalı - karşı davacı şirkete ait iş yerinde çalıştığını, iş sözleşmesinin işveren tarafından haksız feshedildiğini, iş yerinde fazla çalışma yapmasına ve ulusal bayram genel tatil günlerinde çalışmasına rağmen bu çalışma karşılığı ücret alacaklarının ödenmediğini, hak kazandığı yıllık izinlerinin kullandırılmadığını ileri sürerek kıdem ve ihbar tazminatları ile, bir kısım işçilik alacaklarının tahsilini talep etmiştir.
 
@@ -233,6 +261,8 @@ Bu durumda; raporlar arasındaki çelişkinin giderilmesi için Adli Tıp Kurumu
 SONUÇ:Temyiz olunan kararın, yukarıda yazılı sebeplerden dolayı BOZULMASINA …
 
 ## Yargıtay 3. HD 2013/6106 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/259762800)
 
 Davacı vekili dilekçesi ile; davacının malik olduğu evde 08.08.2010 tarihinde meydana gelen yangın nedeni ile evin tamamen yıkılmış olup oturulamaz hale geldiğini, ... Sulh ... Mahkemesinin 2010/...
 

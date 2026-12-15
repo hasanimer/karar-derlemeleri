@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2013/8526 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/53347300)
+
 Alacaklı tarafından aval veren Y.....Z....C....cı 'nın da bulunduğu borçlular hakkında bonoya dayalı olarak kambiyo senetlerine mahsus haciz yolu ile icra takibi yapıldığı takibin kesinleşmesi ile birlikte müteveffa Y..... Z.... C.....'nın 08.08.2007 tarihinde vefat ettiği takibin yasal mirasçılara yöneltildiği ve mirası reddetmeyen borçlu ... tarafından icra mahkemesine yapılan başvuru ile, İİKnun 170/b maddesinin göndermesi ile aynı Kanunun 71/2. ve 33/a .maddelerine dayalı olarak takibin kesinleşmesinden sonraki dönemde zamanaşımının oluşması nedeniyle takibin iptalini ve hacizlerin İİK 106.maddesi gereğince düştüğünü belirterek kaldırılmasını talep etmiştir.
 
 6762 Sayılı TTK'nun 690.maddesi yollaması ile uygulanması gereken aynı yasanın 661/1.maddesi gereğince, bonoda keşideci ve onun gibi sorumlu olan kefile karşı yapılacak takiplerde zamanaşımı süresi üç yıldır. Diğer taraftan BKnun 133.maddesine göre daha özel nitelikte bulunan TTKnun 662.maddesinde zamanaşımının hangi sebeplerle kesileceği sınırlı bir şekilde açıklanmıştır.
@@ -31,6 +33,8 @@ Alacaklı tarafından aval veren Y.....Z....C....cı 'nın da bulunduğu borçlu
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2013/6716 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810679100)
 
 Mahkemece toplanan deliller ve dosya kapsamına göre; dava konusu senetlerin verilmesine dayanak oluşturan Antalya 4. İcra Müdürlüğünün 2002/574 esas no.lu dosyasında mündemiç olan alacağın muacceliyet tarihinden itibaren 10 yıllık zamanaşımı süresi içerisinde takibe girişilmediğinden davanın zamanaşımı nedeniyle reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
@@ -46,6 +50,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 12. HD 2012/4377 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/62056300)
+
 İİK.nun 38. maddesine göre, icra dairesindeki kefaletler, ilam mahiyetini haiz belgelerden olup, ilamların icrası hakkındaki hükümlere tabidir. İİK.nun 39. maddesine göre ise, ilama müstenit takip, son muamele üzerinden on sene geçmekle zamanaşımına uğrar.
 
 İcra kefaleti, kambiyo senedinden ayrı bir taahhüdü içerdiğinden Borçlar Kanunu’nun 125. maddesine göre 10 yıllık zamanaşımı süresine tabi olup, icra kefili olan borçlu Ç.. . A.Ş. yönünden yapılan son işlem tarihinden, yenileme tarihine kadar anılan zamanaşımı süresi gerçekleşmemiştir.
@@ -56,6 +62,8 @@ SONUÇ :Alacaklıların temyiz itirazlarının kısmen kabulü ile mahkeme karar
 
 ## Yargıtay 12. HD 2011/14852 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/62293100)
+
 İİK.nun 38. maddesinde icra dairesindeki kefaletlerin ilamların icrası hakkındaki hükümlere tabi olduğu belirtilmiştir. Kanunun bu özel hükmü karşısında icra dairesindeki kefalet, takibin dayandığı kambiyo senedinden ayrı bir taahhüdü içerdiğinden olayda dayanak kambiyo senedi ile ilgili zamanaşımı kuralları uygulanmaz. İİK. nun 39. maddesi hükmü göz önünde tutularak icra kefili hakkında 10 yıllık zamanaşımı süresinin dikkate alınması gerekir.
 
 Bu durumda, icra kefili yönünden yapılan son işlem tarihinden, şikayet tarihine kadar 10 yıllık zamanaşımı süresi gerçekleşmediğinden mahkemece borçlu (icra kefili) Hayriye 'nin zamanaşımı itirazının reddi yerine yazılı gerekçeyle kabulüyle icranın geri bırakılmasına karar verilmesi isabetsizdir.
@@ -63,6 +71,8 @@ Bu durumda, icra kefili yönünden yapılan son işlem tarihinden, şikayet tari
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2011/13248 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/63805700)
 
 Keşideci ve kefil borçlular takip konusu senedin takip tarihinden sonra zamanaşımına uğradığını belirtip, İİK'nun 78.maddeye göre usulünce yenileme harcı alınmadığı ve yenileme yapılmadan konan hacizlerin kaldırılması istemi ile şikayette bulunmuş, mahkemece takipten sonra TTK'nun 661/2-3 maddeleri gereğince 1 yıldan fazla süreyle dosyanın işlemsiz kaldığı, zamanaşımının gerçekleştiği nedeniyle icranın geri bırakılmasına karar verildiği anlaşılmaktadır.
 
@@ -73,6 +83,8 @@ TTK'nun 690.maddesi yollaması ile 661/1.maddesi gereğince, bonoda keşideci ve
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 17. HD 2011/10740 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792900100)
 
 Davacı vekili müvekkili şirkete trafik sigortalı, davalı adına trafikte kayıtlı aracın dava dışı ...'nin yönetiminde olduğu sırada meydana gelen trafik kazasında 3. kişiye ait aracın hasarlandığını, zarar gören 3. kişiye 3.349 TL hasar bedelinin ödendiğini, dava dışı sürücünün olay anında alkollü olduğunu ve kazanın mühhasıran alkolün etkisi altında meydana geldiğini, davalı aleyhine Beyoğlu 3. İcra Müdürlüğünün 2007/18670 sayılı dosyasında icra takibi yapıldığını, davalının ödeme yapmadığını belirterek 3.349 TL.nın ödeme tarihinden işleyecek avans faizi ile davalı sigortalıdan tahsilini talep etmiştir.
 
@@ -160,6 +172,8 @@ Merkezi'nin 13/09/2022 tarihli yazı cevabında ise davacı şirketin 2016 yıl�
 
 ## Adana BAM 3. HD 2026/677 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195634700)
+
 Davalı vekili cevap dilekçesinde özetle; Davacıya ait ...
 
 …
@@ -178,6 +192,8 @@ Bu açıklamaya göre, kazanın ... tarihinde meydana geldiği, 2918 sayılı ya
 
 ## İstanbul BAM 43. HD 2026/244 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194733800)
+
 Esas sayılı dosyası) "15.000.000 eski TL tutarlı 1 adet genel kredi sözleşmesi, Samsun 1.Noterliği vasıtasıyla gönderilen 16.10.2000 tarih ve ... yevmiye no.lu ihtamame ve ekleri, 28.12.2001 tarihli alacak temlik sözleşmesi" sebebine dayalı olarak 64.479,74 TL asıl alacak, 1.615.432,42 TL işlemiş temerrüt faizi olmak üzere toplam 1.679.912,16 TL alacağın tahsili , diğer davalı kefillerden ise 15.000 TL asıl alacak, 375.800 TL işlemiş temerrüt faizi olmak üzere 390.800 TL alacağın tahsili istemiyle 23.03.2016 tarihinde ilamsız takip başlatılmış, itiraz üzerine takip durmuştur.Davacı tarafça, 2004 sayılı İcra ve İflas Kanunu (İİK)'nun 67. maddesi uyarınca itirazın iptaline karar verilmesi istemiyle eldeki dava açılmıştır.Dosya kapsamına göre ...'ın 09.07.2001 tarihinde TMSF'ye devrine karar verildiği, dava konusu alacağın da 28.12.2001 tarihli alacağın temliki sözleşmesiyle fona temlik edildiği, sonrasında bankanın fona devrine ilişkin kararın Danıştay 10.
 Dairesinin 21.06.2004 tarih 2004/7935 esas 2004/5575 karar sayılı kararıyla iptal edildiği, alacağı temlik alan TMSF tarafından 6183 sayılı kanuna göre 2004 yılında takip başlatıldığı ancak bu kanuna göre düzenlenen ödeme emirlerinin borçlu ve kefillerin açtıkları davalar sonucunda verilen idari yargı kararlarıyla iptal edildiği, bu nedenle bu kez TMSF tarafından dava konusu icra takibinin başlatıldığı anlaşılmaktadır. Davacı, davalı kefiller yönünden fon alacaklarının zamanaşımının 20 yıl olduğunu, alacağın zamanaşımına uğramadığını ileri sürmüştür. 6098 sayılı Türk Borçlar Kanunu'nun (TBK) 598. maddesi, "Bir gerçek kişi tarafından verilmiş olan her türlü kefalet, buna ilişkin sözleşmenin kurulmasından başlayarak on yılın geçmesiyle kendiliğinden ortadan kalkar. Kefalet, on yıldan fazla bir süre için verilmiş olsa bile, uzatılmış veya yeni bir kefalet verilmiş olmadıkça kefil, ancak on yıllık süre doluncaya kadar takip edilebilir. Kefalet süresi, en erken kefaletin sona ermesinden bir yıl önce yapılmak kaydıyla, kefilin kefalet sözleşmesinin şekline uygun yazılı açıklamasıyla, azamî on yıllık yeni bir dönem için uzatılabilir." hükmünü içermektedir.
 
@@ -188,6 +204,8 @@ Somut olayda TBK'nın yürürlük tarihi olan 01.07.2012 tarihi itibariyle 10 y�
 A.Ş yönünden takip talebinde 15.000 TL asıl alacak, 375.800 TL işlemiş temerrüt faizi olmak üzere 390.800 TL talep edilmiş olmasına ve bu davalılar yönünden mahkemece takibin 15.000 TL asıl alacak ve 375.200 TL işlemiş faiz olmak üzere toplam 390.200 TL üzerinden devamına karar verilmiş olmasına rağmen davalılar ... ... A.Ş ve .... A.Ş yararına, reddedilen tutar olan 600,00 TL üzerinden aynı tutarda vekalet ücretine hükmedilmesi gerekirken mahkemece bu hususa dikkat edilmeksizin yazılı şekilde karar verilmesi isabetsiz olmuştur. HMK'nın 355. maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılan istinaf incelemesi sonunda; davacı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına, yeniden yargılama yapılmasına gerek bulunmadığından hükmün istinaf edilmeyerek kesinleşen yönleri tekrar edilmek suretiyle Dairemizce esas hakkında yeniden karar verilmek suretiyle aşağıdaki şekilde karar verilmiştir.
 
 ## İstanbul BAM 9. HD 2026/151 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191828100)
 
 Dava dilekçesine karşı zamanaşımı itirazı yapıldığını, dava tarihi itibariyle 8 yıllık uzamış ceza zamanaşımı süresi sona ermiş olduğundan davanın zamanaşımı yönünden reddine karar verilmesi gerektiğini, dosyadan alınan kusur bilirkişi raporunda asli /tali kusurun matematiksel dağılımı hatalı olup, bilirkişi tarafından asli kusur için %70 tali kusur için %30 oran verilmesi nedeniyle kararın kaldırılması gerektiğini, kaza kamu hizmeti görevi esnasında meydana gelmiş olması nedeniyle ticari faize hükmedilmesi hukuka aykırı olup kararın kaldırılması gerektiğini, davacının geçici iş göremezlik süresinde SGK'dan geçici iş göremezlik ödemesi alıp almadığı araştırılmadığını, alınan geçici iş göremezlik ödemeleri hesaplanan tazminattan düşülmediğini, bilirkişi raporunda TRH 2010 bakiye yaşam tablosu ile teknik faiz 1,8 oranının kullanılmamış olması kararın kaldırılmasını gerektirdiğini, davacının emniyet kemerinin takılı olmaması nedeniyle müterafik kusur indirimi yapılması gerektiğini belirterek istinaf yasa yoluna başvurmuştur.Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve
 istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.Dava; yaralamalı trafik kazasından kaynaklanan sürekli ve geçici iş göremezlik, tedavi gideri ve bakıcı giderine ilişkin maddi tazminat istemine ilişkindir.Davalı süresinde sunduğu cevap dilekçesi ile zamanaşımı definde bulunmuş olup öncelikle bu hususun değerlendirilmesi gerekmiştir.Mahkemece; " 2918 sayılı KTK.nun 109/1. maddesinde "Motorlu araç kazalarından doğan maddi zararların tazminine ilişkin talepler, zarar görenin zararı ve tazminat yükümlüsünü öğrendiği tarihten başlayarak 2 yıl ve her halde, kaza gününden başlayarak 10 yıl içinde zamanaşımına uğrar" hükmüne, yine aynı Kanun'un 109/2. maddesinde ise "dava, cezayı gerektiren bir fiilden doğar ve Ceza Kanunu bu fiil için daha uzun bir zamanaşımı süresi öngörmüş ise bu süre maddi tazminat talepleri için de geçerlidir" hükmüne yer verilmiştir.

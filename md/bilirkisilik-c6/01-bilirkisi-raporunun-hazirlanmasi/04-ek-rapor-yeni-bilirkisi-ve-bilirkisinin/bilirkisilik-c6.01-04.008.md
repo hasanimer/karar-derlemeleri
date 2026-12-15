@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2024/1104 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075047400)
+
 Davacı vekili, 12.03.2020 tarihinde davalı ... idaresindeki, davalı sigorta şirketinin zorunlu mali sorumluluk sigortacısı olduğu ... plaka sayılı aracın karşıdan karşıya geçen davacı yayaya çarparak yaralanmasına neden olduğunu, davacının maddi zararı oluştuğunu belirterek fazlaya ilişkin talep hakları saklı kalmak kaydıyla, kısmi dava olarak 10.000 TL maddi tazminatın ve her ay için 2.500 TL bakım, beslenme, bakıcı masrafının işleten ve sürücü davalı ... yönünden olay tarihinden, davalı sigorta şirketi yönünden ise sigorta limitini aşmamak üzere ve temerrüt tarihinden işletilecek avans faizi ile birlikte davalılardan müşterek ve müteselsilen tahsiline, davacının yaralanması nedeniyle yaşadığı ruhsal ve yaşamsal olumsuzluklar, acı ve elem nedeniyle 50.000 TL manevi tazminatın olay tarihinden itibaren işletilecek avans faizi ile birlikte davalı araç sürücüsünden tahsiline karar verilmesini talep etmiş, 03.02.2021 tarihli dilekçe ile maddi tazminat talebini 7.500TL sürekli, 2.500TL geçici iş göremezlik tazminatı ile 2.500 TL bakıcı gideri olarak açıklamış, 28.12.2021 tarihli dilekçe ile talebini 118.416,17 TL sürekli iş göremezlik, 12.623,82 TL geçici iş göremezlik tazminatı,
 5.886,00 TL bakıcı gideri olmak üzere toplam 136.925,99 TL’ye artırmıştır.
 
@@ -41,6 +43,8 @@ Davalılar vekillerinin istinaf başvurularının kabulü ile; ilk derece mahkem
 
 ## İstanbul BAM 13. HD 2024/1013 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042198100)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 15/04/2019 tarih 2017/474 Esas - 2019/346 Karar sayılı kararında; "Dava konusu ihtilaf; taraflar arasında imzalanan Genel Kredi Sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takibine yapılan itirazın iptaline ilişkindir. Dosyamıza getirtilen İstanbul ....
 
 …
@@ -59,6 +63,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalıların istinaf başvurusunun
 
 ## Sakarya BAM 7. HD 2024/972 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036581900)
+
 Davacı vekilinin dava dilekçesinde özetle; davacının Elbirlik Harita İnşaat Gıda Petrol Ürünleri Boya Sanayi Ve Ticaret Anonim Şirketinin ortağı olduğunu, ortaklar arasında 35 yıldır yakın arkadaşlık ve güven ilişkisi olduğunu ve bu sebeple şirketin kazancından doğan tüm malvarlığının şirket yanında ... adına kayıtlı olduğunu, şirketin gelirleri ile edinilen arsa üzerinde inşa edilen ancak ... adına kayıtlı olan ve ortakların ayrı ayrı kullanımında bulunan üç villa hususunda ...'nun 18.06.2022 tarihi itibariyle niza çıkardığını ve 27.07.2022 tarihinde de sadece davacıya karşı Sakarya 1.
 
 …
@@ -74,6 +80,8 @@ Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davacının taleb
 Bu hüküm uyarınca, bilirkişi raporuna yapılan itirazlar hakimin hukuk bilgisi dışındaki konulara ilişkin olduğunda ilk derece mahkemesince bilirkişilerden ek rapor alınması, raporun açıklattırılması veya başka bir bilirkişiden rapor alınması 6100 sayılı HMK'nın 27. Maddesinde düzenlenen hukuki dinlenilme hakkının bir gereğidir.
 
 ## Ankara BAM 26. HD 2024/952 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046772500)
 
 Davacı vekili, 26.06.2018 tarihinde davacının yolcu olarak bulunduğu davalı ... AŞ’ne zorunlu mali mesuliyet sigorta poliçesi sigortalı ... plakalı araçla davalı ... AŞ’ne zorunlu mali mesuliyet sigorta poliçesi ile sigortalı 23 K 5133 plakalı aracın karıştığı kazada davacının yaralandığını ve malul kaldığını, davalı sigorta şirketlerine 17.06.2019 tarihinde başvurmalarına rağmen ödeme yapılmadığını belirterek HMK’nın 107 maddesi gereğince fazlaya ilişkin hakları saklı tutularak 1.000-TL maddi tazminatın kaza tarihinden itibaren işleyecek avans faiziyle birlikte davalılardan tahsilini talep etmiş; 11.03.2022 tarihli dilekçesi ile davalı ...
 
@@ -98,6 +106,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ İLE; HMK’nın 353/1.a.6 madde
 
 ## Ankara BAM 31. HD 2024/940 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1090196500)
+
 Davacı vekili; müvekkil şirket ile davalı şirket arasında 02.05.2016 tarihinde ... ilçesinde bulunan ... Apartmanı dahilin de 2 adet asansörünün imalat ve montajı eserinin yapılması için sözleşme imzaladığını, sözleşme ile işin bitiş tarihi Temmuz 2017 olarak kararlaştırıldığını ve bu tarihte sözleşmede müvekkile yüklenen edimlerden %95lik kısmı tamamlandığını, eksik kalan kısımlar müvekkil tarafından tamamlatılmak istendiğini ancak davalının kusurlu davranışlarıyla eksik kısım tamamlanamadığını, müvekkil şirket yetkilileri tarafından kontrole gidildiğinde Asansörlerden bir takım malzemelerin müvekkilin bilgisi olmadan söküldüğü tespit edildiğini, müvekkil tarafından sözleşmede davalı tarafa yüklenen edimlerin yerine getirilmesi için Ankara 16.
 
 …
@@ -115,6 +125,8 @@ Dava, Eser Sözleşmesinden kaynaklanan alacağın tahsili istemine ilişkindir.
 O halde Mahkemece yapılacak işlem; alınması gereken nispi peşin harçta eksiklik bulunması halinde davacı tarafa tamamlattırılması, Ankara 9. Asliye Ticaret Mahkemesi'nin 2017/110 değişik iş dosyasının, içerisinde CD veya usb bellek içinde delil, fotoğraf bulunması ihtimaline binaen, aslının celbinden sonra; tespit raporu ve tarafların teknik nitelikteki itirazlarını karşılar bilirkişi heyetinden ek rapor alınması, asansörde imalattan kaynaklı tüm ayıp ve eksikler dikkate alınarak işin tamamlanma oranının belirlenmesi, ek rapor ile sonuca gidilememesi halinde gerekirse yeni bir bilirkişi heyeti oluşturulması; bu şekilde ulaşılacak sonuca göre ve HMK'nın 297. Maddesine uygun olarak karar verilmesinden ibaret olacaktır.
 
 ## Ankara BAM 27. HD 2024/729 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075086700)
 
 Davacı vekili özetle; taraflar arasında Kılavuzlu Sulaması 1. Kısım Projesinin inşaatına ilişkin sözleşme gereğince toplam 9.517.829,92 TL hakediş yapıldığını, davalı tarafça 8.913.880,27 TL ödeme yapıldığını ve 388.121,02 TL yakıt verildiğini, bakiye 215.000 TL alacağın taleplerine rağmen ödenmediğini, icra takibinin haksız itiraz sonucu durduğunu öne sürerek itirazın iptaline, takibin devamına ve icra inkar tazminatının tahsiline karar verilmesini talep etmiştir.
 
@@ -146,6 +158,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurusunun K
 
 ## İstanbul BAM 13. HD 2024/228 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997408200)
+
 23/04/2016 tarih ve ... numaralı KDV dahil 14.374,37 TL bedelli 33.274 metre dokuma lastik ürün ihtivalı faturanın davalı tarafa tebliğ edildiği, davalı tarafından faturanın Beyoğlu ....
 Noterliğinin 30/05/2016 tarih ve ... yevmiye numaralı ihtarnamesi ile iade edildiği, ancak faturanın tebliğinin veya iade edilmesinin taraflar bakımından ispat yükü noktasında hukuken bir anlamının bulunduğu, zira faturanın borç doğuran hukuki işlemle ilgili olmayıp akdin ifasına yönelik olarak mal satan veya hizmet sunan tacir tarafından tek taraflı olarak düzenlendiği, bu kapsamda bahse konu fatura iade edildiğinden davacının fatura bedelini talep edebilmesi için faturaya konu malları davalı tarafa teslim ettiğini usulüne uygun delillerle ispat etmesi gerektiği, ancak işbu faturaya konu malların davalı tarafa teslim edildiğine dair hiçbir belge ve delilin dosyaya sunulmadığı, öte yandan davalı vekili cevap dilekçesinde bu fatura için faturaya konu malların kendilerine teslim edilmediği yönünde savunmada bulunduğu, SMMM bilirkişinin ek raporunda faturaya konu mallar için sevk irsaliyesinin düzenlendiğini, ancak irsaliyenin altında diğer faturadan farklı olarak davalıya ait isim ve imza bulunmadığı, gerçekten de bir görseli bilirkişi ek raporunda paylaşılan sevk irsaliyesinde teslim alan kısmının boş olduğu, bu halde davacının bu fatura bedelini talep edebilmesi için malları davalı
 tarafa teslim ettiğini ispatlamak zorunda olduğu, davalının ticari defter ve belgelerini ibraz etmediği, davacının ticari defter ve belgeleri üzerinde yapılan incelemede her ne kadar bu fatura ticari defterlerde kayıtlı olsa da; davacının tek taraflı olarak bu faturayı kendi defterine kaydetmesinin HMK 222.madde hükmü uyarınca mal bedelinin talep edilebilmesi için yeterli olmadığı, son çare olarak yemin hususu nazara alınmış ise de, davacının dava dilekçesinde açıkça yemin deliline de dayanmadığı, bu bağlamda davacının işbu fatura yönünden faturaya konu malları davalı tarafa teslim ettiğini usulüne uygun şekilde ispatlayamadığından bu fatura bedelini talep edemeyeceği aşikardır.
@@ -159,6 +173,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6
 
 ## İstanbul BAM 13. HD 2024/227 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005637900)
+
 Dosya kapsamından; davanın değeri itibariyle basit yargılama usulüne tabi olduğu, dava dilekçesinin Mahkemece karar verilen esasa kaydından sonra 21.10.2019 tarihli tensip tutanağının hazırlandığı, dava dilekçesi, tensip tutanağı ve duruşma gününü bildirir tebligatın davalıya 09.11.2019 tarihinde usulüne uygun şekilde tebliğ edildiği, yapılan tebligatta "HMK'nın 127. maddesi uyarınca dava dilekçesinin tebliğinden itibaren 2 haftalık yasal süre içerisinde davaya cevap verilebileceği, aksi halde davacı tarafından dava dilekçesinde ileri sürülen iddiaların inkar edilmiş sayılacağı"na dair ihtarın yer aldığı, davalı tarafından süresi içerisinde davaya cevap verilmediği, davalının 19.12.2019 tarihli ön inceleme duruşmasına mazeretsiz olarak katılmadığı, Mahkemece ön inceleme duruşma zaptının davalıya usulüne uygun şekilde tebliğ edildiği, duruşma zaptında ön inceleme aşamasının tamamlandığı ve HMK'nın 147. maddesi uyarınca tahkikata geçildiğinin karar altına alındığı, davalının bildirilen 12.03.2020 tarihli tahkikat duruşmasına da mazeretsiz olarak katılmadığı, aşamalarda Mahkemece alınan bilirkişi kök ve ek raporlarının davalıya usulüne uygun şekilde tebliğ edildiği ve tebligatların
 üzerinde HMK'nın 281. maddesi uyarınca rapora karşı tebliğden itibaren 2 haftalık süre içerisinde itiraz edilebileceğine ilişkin ihtarın yer aldığı, davalıya bilirkişi ek raporu ile birlikte 12.04.2021 tarihli duruşma gün ve saatinin de usulüne uygun şekilde tebliğ edildiği, davalının mazeretsiz olarak bu duruşmaya da katılmadığı, Mahkemece anılan duruşmada tahkikatın tamamlandığı ve hükmün tefhim edildiği, basit yargılama usulünün HMK'nın 316 ila 322. maddeleri arasında düzenlendiği, 320. maddesi uyarınca Mahkemece, taraflar duruşmaya davet edilmeksizin dosya üzerinden de karar verilebileceği, 321. maddesi uyarınca tahkikatın tamamlanması ile Mahkemece taraflara esasa ilişkin ayrıca beyanda bulunmak üzere süre verilmeksizin karar verileceği, yapılan bu açıklama ve tespitlere göre İlk Derece Mahkemesi tarafından yargılama sürecince yapılan işlemlerin usul ve yasaya uygun olduğu, herhangi bir hak ihlalinin söz konusu olmadığı, davalının kendisine tanınan savunma hakkını kullanmadığı, davalı tarafından davaya cevap verilmediği ve herhangi bir delil bildirilmediğinden Mahkemece yalnızca davacı tarafın delillerinin toplandığı ve bilirkişi incelemesi yaptırıldığı, eksik inceleme ve
 araştırmanın söz konusu olmadığı anlaşılmıştır.
@@ -169,12 +185,16 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6
 
 ## İstanbul BAM 3. HD 2024/223 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988056500)
+
 2022/8164 E-2023/954 sayılı ilamları da aynı yöndedir.). HMK'nın 266.maddesi hükmüne göre, çözümü özel veya teknik bir bilgiyi gerektiren konularda bilirkişi oy ve görüşünün alınması zorunludur. Genel hayat tecrübesi ve kültürünün sonucu olarak herkes gibi hâkimin de bildiği konularda bilirkişi dinlenmesine karar verilemeyeceği gibi, hâkimlik mesleğinin gereği olarak hâkimin hukukî bilgisi ile çözümleyebileceği konularda da bilirkişi dinlenemez. Her hâlde seçilecek bilirkişinin mesleği itibarıyla konunun uzmanı olması gerekir. Bilirkişi raporu, kural olarak hâkimi bağlamaz. Hâkim, raporu serbestçe takdir eder. Hâkim, raporu yeterli görmezse, bilirkişiden ek rapor isteyebileceği gibi gerçeğin ortaya çıkması için önceki bilirkişi veya yeniden seçeceği bilirkişi vasıtasıyla yeniden inceleme de yaptırabilir. Bilirkişi raporları arasında çelişki varsa hâkim çelişkiyi gidermeden karar veremez.
 HMK’nın 281. maddesinde, tarafların, bilirkişi raporunda eksik gördükleri hususların, bilirkişiye tamamlattırılmasını; belirsizlik gösteren hususlar hakkında ise bilirkişinin açıklama yapmasının sağlanmasını veya yeni bilirkişi atanmasını mahkemeden talep edebilecekleri; mahkeme, bilirkişi raporundaki eksiklik yahut belirsizliğin tamamlanması veya açıklığa kavuşturulmasını sağlamak için, bilirkişiden ek rapor alabileceği; ayrıca gerçeğin ortaya çıkması için gerekli görürse, yeni görevlendireceği bilirkişi aracılığıyla, tekrar inceleme de yaptırabileceği açıklanmıştır.Tüm bunlara göre yapılan değerlendirmede mahkemece itiraza uğrayan bilirkişi raporu için ek rapor alınmasına karar verildiği halde, yeniden iki farklı bilirkişi eklenerek heyet oluşturulması usul ve yasaya uygun değildir.
 
 Bilirkişiden itiraz konularında ek rapor alınması, ek rapora da itiraz halinde itirazların mahkemece de kabulü halinde yeni heyet oluşturularak rapor alınması gerekirken yazılı şekilde ek raporda yeni heyet oluşturulması sonucu ilk bilirkişinin de görüşünde ısrar etmesi nedeniyle düzenlenen rapor HMK'nın 281 maddesinde belirtilen inceleme yöntemine de uygun değildir.Bunun yanı sıra, kaçak tutanaklarının aksi sabit oluncaya dek geçerli belgelerden olmaması nedeniyle davacı tarafça davalının sunduğu kira sözleşmesi öncesinde dava konusu yeri fiilen kullandığının iddiasının ispat yükü de davacıya aittir. Şu halde mahkemece davalının dava konusu yeri kullandığı süre yönünden davacının dayanmış olduğu deliller kapsamında bahse konu yerin hangi tarihten itibaren davalı tarafça kullanıldığının belirlenmesi ile yeniden usule uygun oluşturulacak bilirkişi heyetinden taraf itirazlarını karşılar rapor alınarak sonucuna göre karar verilmesi gerekirken yazılı şekilde karar verilmesi isabetli bulunmamıştır.
 
 ## İstanbul BAM 3. HD 2023/2705 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/950665600)
 
 Mahkemece yargılamada alınan ek bilirkişi raporunda ; "Araca uygun yakıt deposu takılmaması neticesinde, aracın çalışamamasından sefer yapamamasından dolayı mahrum kaldığı gelir tutarının da Türk Lirası olarak ederinin 18.563,42-TL olacağı hesap edilmiştir" şeklinde görüşe varıldığı, ayrıca davacının söz konusu araçla 24/03/2015 tarihinde Azerbaycan'dan Gürcistan'a geçerken gümrük görevlilerince durdurulduğunu ve yapılan kontrollerde araçta fazla yakıt bulunduğundan 2000 gel (yaklaşık 2.500,00 Türk Lirası) tutarında para cezası kesildiği, sözkonusu cezanın gerekçesinin araçtaki yakıt depolarının orijinal olmadığı,ödenen bu miktarın da davalının eser sözleşmesinin (hizmetin) ayıplı olmasından kaynaklandığı,dolayısı ile davalı tarafın davacının bu zararlarını sözleşmeye aykırılık sebebiyle gidermesi gerektiği,zarar miktarlarının dosyadaki belgeler ve bilirkişi ek raporu ile ispatlandığı anlaşılmakla ,davacının istinaf talebinin kabulü ile karar HMK 353/1-b-2 maddesi uyarınca kaldırılarak yeniden esas hakkında aşağıda yazılı olduğu şekilde karar verilmesi gerekmiştir.
 Davalı istinafı yönünden; davalı tarafın ayıplı hizmeti sebebiyle,kusurlu olarak davacının yukarıda belirtilen şekilde ve miktarlarda zararına yol açtığı sonucuna varılmakla, davalı tarafın yerinde görülmeyen istinaf talebinin ise HMK 353/1-b-1 maddesi uyarınca reddine karar verilmesi gerekmiştir.

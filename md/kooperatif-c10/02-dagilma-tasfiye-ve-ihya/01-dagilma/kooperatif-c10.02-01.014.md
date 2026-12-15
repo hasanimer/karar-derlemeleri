@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2022/295 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737506600)
+
 Dava, 11/11/2012 tarihli kooperatif olağanüstü genel kurulu kararı uyarınca yapılan borçlandırma işlemi nedeniyle davalı aleyhine başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -42,11 +44,15 @@ binde 68.31 oranında nisbi harç alınacağı", 1/e maddesinde "(değişik:5235
 
 ## İstanbul BAM 53. HD 2022/129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812131500)
+
 Asliye Ticaret Mahkemesinin 2022/229 D.iş sayılı dosyasında açılan talebin esastan reddine karar verilmesi ve akabinde aynı taleple ilgili mükerrer olarak açılan ihtiyati tedbir talebinin mahkemelerinin 2022/231 D.iş sayılı dosyasında usulden reddi kararı üzerine teminat mektuplarının nakde çevrildiği, bu dosyaya konu talebin de nakde dönen teminat mektuplarından kaynaklandığı, bu talebin haklılığı konusunda yargılamayı gerektirdiği ve yaklaşık olarak haklılığın ispatlanamadığı gerekçesiyle, ihtiyati haciz talebinin reddine, karar verilmiştir.İhtiyati haciz talep eden vekili istinafında, mahkeme tarafından verilen ret kararının hukuki gerekçeden yoksun olduğunu, mahkeme kararının, yasanın amacına aykırı olduğunu ve kabul edilebilir bir hukuk mantığına dayanmadığını, taraflar arasındaki sözleşme, karşı tarafça feshedilmemiş, sözleşme ayakta iken, teminat mektuplarının nakde tahvil edilmesi olayının sözleşmeye aykırı olduğunun izahtan vareste olup, müvekkili şirketin karşı taraftan ihtiyati haciz talebinde bulunabileceği bir alacağının olduğunun duraksamaya gerek kalmadan anlaşılmakta olduğunu, karşı taraf Kooperatif tarafından Mahkemeye sunulan cevap mahiyetli dilekçede "sözleşmenin
 feshedilmediği beyan, kabul ve ikrar" edilmiş olmasına karşın, Ticaret Mahkemesinin karşı tarafın bu ikrarı ile Sözleşmenin 21/4 maddesini incelemeksizin ret kararı verdiğini, Mahkemenin ret kararının bu anlamda dosya kapsamına, karşı tarafın ikrarına ve taraflar arasındaki sözleşme hükümlerine açıkça aykırı olduğunu, Mahkemece ret gerekçesinde, İstanbul 14 Asliye Ticaret Mahkemesinin 2022/229 D.İş dosyasından verilen ihtiyati tedbir talebinin reddi kararına yer vermiş ise de, söz konusu gerekçenin bu anlamda da geçici koruma müesseselerinin düzenlenme ve esaslarına aykırı olduğunu, tedbir talep edilen dosyadan verilen karardan sonra mektupların tazmin edilmesiyle tedbir talebinde ileri sürülen tazmin riskinin de gerçekleşmiş olduğunu, Mahkemeye sundukları deliller yeterince incelenmiş olsaydı, taraflar arasındaki sözleşme gereği verilen teminat mektuplarının, henüz tazmin şartlarının oluşmamasına rağmen, davalı kooperatif tarafından paraya çevrilmiş olduklarının tespit edilebilecek olduğunu, sözleşmeye göre teminat mektuplarının tazmini şartı (sözleşmenin feshi yapılmadan) gerçekleşmediği gibi, müvekkili şirketin karşı tarafa herhangi bir borcu bulunmadığını, bilakis inşaat işleri
 nedeniyle karşı taraftan hakkediş alacakları bulunmakta olduğunu, mahkemeye sundukları 15/04/2021 tarihli "7nolu" hakkediş raporunda, karşı tarafın sözleşme gereği müvekkili şirketten herhangi bir avans alacağının kalmadığı beyan ve ikrar edilerek, karşılıklı olarak imza altına alındığını belirtmiş ve talep dilekçesindeki diğer beyanlarını tekrar ederek, İstanbul 5.
 
 ## Adana BAM 4. HD 2022/107 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719858900)
 
 Dava ödenmeyen su bedelinin tahsiline yönelik yapılan icra takibine yönelik itirazın iptali istemine ilişkindir.
 
@@ -57,6 +63,8 @@ Kooperatif ile ortağı arasındaki davalar, 1163 Sayılı Kooperatifler Kanunu�
 Eldeki dava davalının kooperatif üyesi olmadığı, sona eren ve tartışılması gereken bir üyelik sıfatının bulunmadığı her iki tarafın da kabulüne olduğu gibi, davalının kadimlik hakkı iddiasında bulunduğu görülmektedir. Bu haliyle 1163 sayılı yasa kapsamında kalmayan uyuşmazlığın genel hükümlere göre Asliye Hukuk Mahkemesinde görülmesi gerekmektedir.
 
 ## Kayseri BAM 6. HD 2021/2108 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709750900)
 
 Asliye Ticaret Mahkemesinin 2015/1113 E. sayılı dosyası ile dava açıldığı, mahkemece 25.04.2016 tarihli kararla davacıların tamamının kooperatif üyeliğinden dava tarihinden önce istifa ettikleri, dava koşulu bulunan hukuki yararlarının bulunmadığı gerekçesiyle, HMK'nın 114/1-h ve 115/2. maddeleri gereğince davanın usulden reddine karar verildiği, kararın taraf vekillerince temyizi üzerine, Yargıtay 23. Hukuk Dairesinin 16.10.2019 tarih ve 2016/6318 E., 2019/4277 K. kararı ile, genel kurul kararının iptali davalarında üyenin yargılamanın sonuna kadar kooperatif üyeliğinin devam etmesinin dava şartı olduğu, mahkemenin bu konudaki tespitinin doğru olduğu ancak iptali istenen genel kurul kararı davacıları bizzat ilgilendirdiğinden ve istifadan sonra dahi genel kurulda tespit edilen bu bedel kendisinden isteneceğinden davacıların genel kurul kararının iptalini istemekte hukuki yararları bulunduğu gerekçesiyle hükmün bozulmasına karar verildiği, dosyanın bozma sonrası mahkemenin 2020/10 E. sayısına kayıtlı olduğu anlaşılmıştır.
 1163 sayılı Kooperatifler Kanununun 53. maddesindeki, genel kurul kararları aleyhine "pay sahipleri"nin dava açabilecekleri yolundaki hükmü dikkate alınarak, söz konusu maddenin uygulanması tedbiren durdurulmadığından bu dosyanın bekletici sorun yapılmasına gerek görülmemiştir.Genel kurulca, ödeme günü belirlenerek, (belirlenmemişse ayın sonu ödeme günü olup) aidat bedelinin süresinde ödenmesine, süresinde ödenmemesi halinde ise temerrüt faizi uygulanmasına ilişkin alınan kararın tüm ortakları bağlayacağı açıktır.Davacı kooperatifçe, bu ilkeye uygun olarak, davalı ortağın bağımsız bölümünün adına tescili öncesinde, o tarih itibariyle borçları belirlenmiş, bu borçların ödenmesi üzerine ibra edilmiş ve tapu kaydı adına tescil edilmiştir.
@@ -93,6 +101,8 @@ Maddeleri uyarınca kooperatif üye sayısı 7'den aşağı düştüğünden yas
 
 ## İstanbul BAM 45. HD 2021/909 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696771900)
+
 Dava; davalı kooperatifin 11/06/2017 tarihli olağan genel kurul toplantısında alınan (6) nolu kararın mutlak butlanla batıl olduğunun tespiti veya iptali istemine ilişkindir.
 
 …
@@ -119,6 +129,8 @@ Ankara 5. Asliye Ticaret Mahkemesi'nin 23/11/2017 gün ve ... Karar sayılı kar
 
 ## İstanbul BAM 45. HD 2021/323 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652940700)
+
 Bilirkişiler ... tarafından düzenlenen 09/02/2017 tarihli bilirkişi raporunda; davalının davacı kooperatifin ortak alanlarının kullanımından faydalanmak amacı ile davacı kooperatif üyeliğine müracaat ederek ve kooperatif üyeliğine kabul edilmeleri neticesinde davacı kooperatifin üyesi bulunduğu hususunu kendisi de kabul etmiş olması nedeniyle, davacı ile davalı arasında kooperatif ortaklığı yönünden bir uyuşmazlık bulunmadığı, davalının halen davacı kooperatifin 16/09/2014 tarihinde yapılan 2013 hesap yılı olağan genel kurul tutanağından da anlaşıldığı üzere davacı kooperatifin tasfiyesine dair, genel kurulca karar alınmadığı ve tasfiye işlemlerinin yapılmadığı, davacı kooperatif adına halen kayıtlı taşınmazların bulunması nedeniyle 1163 sayılı Kooperatifler Kanununun dağılma sebeplerinin düzenlendiği 81. maddesinde belirtilen şartların gerçekleştiğinden bahsedilemeyeceği, kooperatif ortağı bulunan davalının, davacı kooperatif nezdindeki bu üyeliğini usulüne uygun olarak devir ve temlik etmediği müddetçe, kooperatif üyeliği sebebiyle edindiği taşınmazın mülkiyetini 3. kişiye tapuda devir ve temlik etse bile kooperatif üyeliğinin devam edeceği ve kooperatifin tasfiye edilerek sona
 erdirilmesine kadar 1163 sayılı kooperatifler kanununu ve ana sözleşme çerçevesinde davacı kooperatifin yapmış ve yapacak olduğu genel kurul kararları ile belirlenen aidat ve diğer ödeme yükümlülüklerinden üye sıfatıyla bizzat sorumlu bulunduğundan bu yön itibari ile itirazlarının haklı ve yerinde olmadığı, 2008 yılında kabul edilen site yönetim planına göre ... Kooperatifi ünvanlı toplu yapı biriminin Site olarak adlandırılacağı, 33. maddesinde ilk bağımsız malikler toplantısına kadar bağımsız bölüm malikleri kurulu için öngörülmüş olan tüm hak ve ödevler ile yetkilerin ... genel kurulu tarafından, site yönetim kurulu için öngörülmüş tüm hak ve ödevler ile yetkilerin ...Kooperatifi yönetim kurulu tarafından kullanılacağı, ...
 
@@ -127,6 +139,8 @@ erdirilmesine kadar 1163 sayılı kooperatifler kanununu ve ana sözleşme çer�
 davacı kooperatifin tapu kütüğünde tescil edilen site yönetim planı çerçevesinde halen yetkili olduğu belirlendiğinden, davalının iş yerinin bulunduğu blokta ayrı bir yönetimin olduğu savunması yerinde değildir. 16/09/2014 tarihinde yapılan 2013 hesap yılı genel kurulunda alınan karar gereğince davalının 4.923,00 TL asıl alacak 189,61 TL işlemiş faiz borcunun bulunduğu yönündeki bilirkişi raporu hükme elverişli olduğundan, davanın kısmen kabulü ve kabul edilen miktar yönünden alacak likit olduğu için icra inkar tazminatına hükmedilmesi ile reddedilen miktar yönünden ise kötüniyet tazminat şartları oluşmadığından kötüniyet tazminatı talebinin reddine ilişkin ilk derece mahkemesi kararı yerindedir. Açıklanan nedenlerle, dosya kapsamına göre ilk derece mahkemesi kararının gerekçesinde dayanılan delillerle, delillerin tartışılması sonucu ulaşılan maddi olay ve hukuki değerlendirme usul ve yasaya uygun olup resen yapılan incelemede kamu düzenine aykırı herhangi bir husus da tespit edilemediğinden, davalı vekilinin istinaf itirazları yerinde olmayıp 6100 sayılı HMK'nun 353/1.b.1 maddesi uyarınca istinaf başvurusunun esastan reddine karar verilerek aşağıdaki şeklide hüküm kurulmuştur.
 
 ## İstanbul BAM 45. HD 2021/251 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/641002300)
 
 Gerektiğinde yukarıdaki fıkra hükmüne göre hareket edilerek imza yetkisine sahip kimseler değiştirilebilir." şeklinde düzenlenmiştir. Kooperatifin 07/06/2008 tarihli olağan genel kurul toplantısında, yönetim kuruluna ... asil üye, ... yedek üye olarak seçilmiş, 09/06/2008 tarih ve 143 no'lu yönetim kurulu kararı ile yönetim kurulu başkanı ...., yönetim kurulu başkan yardımcısı ... ve muhasip üye ... seçilmesi ve kooperatifin ... ile ...'ın müştereken atacağı imza ile temsil ve olunmasına oy birliği ile karar verilerek, Gebze .... Noterliğinin 16/07/2008 tarih ve ... yevmiye sayısı ile tasdik edilmiş, 21/07/2008 tarihinde tescil edilerek, 29/07/2008 tarih, 7115 sayılı Türkiye Ticaret Sicil Gazetesinin 140. sayfasında ilan edilmiştir.
 Yönetim kurulu başkan yardımcısı ... ve muhasip üye ... istifa etmesi üzerine yönetim kurulunun 27/07/2009 tarih ve 170 no'lu kararı ile istifa eden üyelerin yerine genel kurulda belirlenen sıralamaya göre yönetim kurulu başkan yardımcısı olarak ... ve muhasip üye olarak ... seçilmiş, yönetim kurulu başkanı ... ile muhasip üye ... imza yetkisi verilmesine, ikisinin müştereken atacağı imza ile temsil ve ilzam olunmasına oy birliği ile karar verilerek, Gebze .... Noterliğinin 13/08/2009 tarih ve ... yevmiye sayısı ile tasdik edilmiş, 13/08/2009 tarihinde tescil edilerek,19/08/2009 tarih, 7379 sayılı Türkiye Ticaret Sicil Gazetesinin 492. sayfasında ilan edilmiştir. Bononun düzenlendiği tarih olan 03/01/2010 tarihinde, davalı kooperatifin yönetim kurulu başkanı ... ile muhasip üye ... müştereken atacakları imza ile temsil ve ilzam olunduğu ancak takibe konu bono üzerinde iki adet imza bulunmasına rağmen, iki imzanın da aynı olduğu tespit edilmiştir.

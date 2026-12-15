@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 15. HD 2024/1205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1102293400)
+
 HD.nin 2021/3506 Esas - 2021/1626 Karar, 23. HD.nin 2014/8795 Esas - 2015/8191 Karar ve benzeri yüksek yargı kararları da nazara alındığında sözleşmenin geriye etkili feshi koşullarının oluşmadığı kanaatine varıldığı,İstanbul Bölge Adliye Mahkemesinin, mahkemenin önceki kararının kaldırılmasına ilişkin 2019/1913 Esas - 2021/1586 Karar sayılı karada kaldırma nedeni olarak belirtilen husus davacı tarafın dava dilekçesinde talebine konu ettiği "fazlaya dair haklarımız saklı kalmak kaydı ile fesih nedeni ile ugradığımız zararların tespit edilmesi ve tespit edilen alacağa en yüksek banka mevduat faizi işletilmesine" ilişkin talebi hakkında mahkemece karar verilmediği olarak açıklandığı, mahkemece davacı vekilinin dava dilekçesinde ileri sürdüğü bu talep ile ilgili olarak 25.10.2017 tarihli ön inceleme duruşmasında 2 nolu ara karar ile;
 "davacının dava dilekçesindeki istemlerinden olan ve uyuşmazlıkta da belirlenen sözleşmenin davacı tarafça haklı feshi halinde oluşmuş ise zararının tespiti ve tahsilini de talep ettiği hususunun sehven nazara alınmadığı anlaşılmakla, davacı vekiline talep edilen zarara ilişkin açıklama ve uğranıldığı iddia olunan zarar miktarını bildirilerek bu yöndeki talebini harçlandırması için davacı vekiline bugünden itibaren 2 hafta kesin süre verilmesine bu süre içerisinde işbu ara kararı yerine getirmediği, eksik harcını ikmal etmediği takdirde zarar yönünden talebine ilişkin davanın açılmamış sayılmasına karar verileceğinin ihtarına (ihtarat yapıldı)" şeklinde verilen karar ile davacı tarafa süre verildiği, davacı vekilinin 06.11.2017 tarihli dilekçe ile;
 "Zararların tespiti ve hesap edilmesi, yeni bir sözleşmenin yapılmamış olmasından dolayı tespitinin zor olacak olması ve tüm bu işlemler davanın uzamasına neden olacağından bu yöndeki talep ve dava hakkımızı atiye bıraktığı , bu yöndeki dava ve talep hakkımızı saklı tuttukları" şeklinde beyanda bulunduğu, davalı vekilinin de 07.02.2018 tarihli duruşmada davacı tarafın zararların tespiti ve hesap edilerek tazmini hususundaki talebinin atiye terk edilmesine muvafakat etmediğini bildirdiği, hukuk sistemimizde atiye terk kurumu bulunmadığı HMK 123.maddesinde davanın geri alınması kurumu düzenlendiği, davanın geri alınmasına davalı tarafın açıkça muvafakat etmesi gerektiği, davalı taraf somut uyuşmazlıkta muvafakat etmediği gibi davacı tarafta iş bu talebine ilişkin olarak gerekli harcı yatırmadığından fesih nedeniyle uğranılan zararın tazminine ilişkin davanın da açılmamış sayılmasına karar verildiği belirtilerek, Beşiktaş ...
@@ -31,6 +33,8 @@ HD.nin 2021/3506 Esas - 2021/1626 Karar, 23. HD.nin 2014/8795 Esas - 2015/8191 K
 dolmasından 31 ay önce açıldığı şeklinde belirtildiğini, mahkemenin bu değerlendirmesinin tamamen hatalı olduğunu, sözleşmede inşaat süresi olan 30 ayalık süreden ayrı bir ruhsat alım süresi kararlaştırıldığını ve müvekkiline tek taraflı fesih hakkı verildiğini, imar uygulaması işlemelerinin 28.11.2016 tarihinde kesinleşerek Üsküdar Belediyesi de yeni imar durumuna göre imar durum belgesi ve ekinde inşaat ruhsatı için gereken evrakları davalı yükleniciye 29.11.2016 tarihinde tebliğ ettiğini, müvekkilinin 65 gün sonra 03.02.2017 tarihinde sözleşmenin müvekkilince feshedildiğini, 85 gün sonra da 23.02.2017 tarihinde vekaletin müvekkilince iptal edildiğini, davalının 85 günlük inşaat ruhsatı alabileceği makul süresi olduğunu fakat davalının hiç bir işlem yapmadığını, mahkeme kararında ruhsat alımına engel bir halin olmaması durumunda yüklenicinin eseri teslim borcunun 26.09.2019 tarihinde dolduğu ve dava tarihi itibariyle davalı yüklenicinin temerrüdü oluşmadığı arsa sahibinin edim talebinde bulunabilmesi için Üsküdar Belediyesinin yazısında belirttiği şerh ve irtifakın kaldırılması gerektiği geriye etkili feshin şartlarının oluşmadığı gerekçesiyle davanın reddine karar verdiğini …
 
 ## İstanbul BAM 43. HD 2024/1095 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059517500)
 
 Dava, kambiyo senedi(bono)ne dayalı icra takibi nedeniyle borçlu olmadığının tespiti(menfi tespit) davasıdır.
 
@@ -45,6 +49,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacılar vekili ve
 
 ## İstanbul BAM 14. HD 2024/774 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047748200)
+
 Görüldüğü gibi yasa hükmünde yöneticinin azli için haklı sebep olabilecek durumlar sınırlı olarak sayılmamış ve her somut olayın özelliğine göre değerlendirilmesi gerektiği belirlenmiştir.Dava dışı ... Madencilik Sanayi ve Limited Şirketinin ortaklık yapısına göre, TTK'nın 630/1. maddesine göre, genel kurulun müdürü azline karar veremeyecek olması nedeniyle maddenin ikinci fıkrasına göre mahkeme koruması talep edilmesi yerindedir. Davacılar genel olarak, davalı müdürün, müdürü olduğu şirket ile rödovans sözleşmesi bulunan ...a Madencilik Şirketinin müdürü olduğunu, ayrıca dava dışı şirketin ortağı olan ... Madenciliğin vekili olduğunu, davalının rödovans sözleşmesinin feshi için zemin hazırladığını, maden sahasında çalışan işçilerin SGK kayıtlarının sonlandırıldığını, ardından kaçak işçi çalıştırılarak şirketin zarara uğramasına neden olunduğunu belirterek, azil talep etmişlerdir. Davalı ise yapılan işlemlerde kusurunun bulunmadığını ve rödovans sözleşmesinin sona ermesi ile maden sahasında faaliyette bulunmanını suç olması nedeniyle yasanın emredici düzenlemelerine uygun işlemler yapıldığını savunmuştur.
 İlk derece mahkemesince dinlenen tanık ...'nın, davalının, dava dışı şirketin yetkilisi olarak, müdürü olduğu ... şirketi ile sözleşme ilişkisi kurduğu ve bu ilişkiyi usulsüz şekilde yürüterek şirketi zarara uğrattığı belirttiği görülmüştür. Diğer tanıkların dinlenmesinden vazgeçilmiştir. Davacıları şikayeti üzerine davalı hakkında Silivri CBS'nin 07.08.2019 tarihli iddianamesi ile şirket ilişkin işlemlerde dolandırıcılık yapıldığı iddiasıyla TCK'nın 158/1-h, 2017 ve 53. maddelerine göre Silivri Ağır Ceza Mahkemesinde kamu davası açıldığı anlaşılmıştır. Mahkemece getirtilen İstanbul 10. İdare Mahkemesinin 2018/1888 Esas sayılı dosyasında, ... Madencilik ve şirketin müdürü olan davacı ... tarafından İstanbul Valiliği aleyhine açılan davanın, davalı müdürün şirketi temsil etmemesi nedeniyle reddedildiği anlaşılmıştır. Mahkemece sosyal güvenlik kurumundan şirketin dosyası getirtilmiş ve dava dilekçesinde belirtilen diğer iki şirkete ilişkin davalı müdürün bu şirketlerle olan hukuki ilişkileri belirlenmiştir.
 
@@ -53,6 +59,8 @@ Görüldüğü gibi yasa hükmünde yöneticinin azli için haklı sebep olabile
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarınca, her iki taraf vekillerinin istinaf başvurularının ayrı ayrı esastan reddine …
 
 ## İstanbul BAM 13. HD 2024/450 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011641200)
 
 Sulh Hukuk Mahkemesinin 2013/844 E. sayılı dosyasında; murisin işlerini takip etmesi amacıyla davalı ...’a verdiği vekalete istinaden o tarihte sağ olan kısıtlı adayı ...’a vekil olarak tayin edildiklerini, bu kez davalı ... ve diğer davalı şirketlerdeki murise ait hisselerin tereke hesabına aktarılması amacıyla açılan ve aslında murisin sağlığında vasi marifeti ile açılması lazım gelen işbu davada davalı şirketlerin ve ...’ın vekilliğini üstlenerek murisle ... arasındaki menfaat çatışmasını bile bile vekillik yaptıklarını, Avukatlık Kanunu 38. maddesinin davalı vekillerinin bu davada kesin olarak vekillik yapamayacağını hüküm altına aldığı halde davalı vekillerinin ısrarla usul ve yasaya açıkça aykırı olarak vekil olarak işlem tesisine gitmelerinin kabulünün mümkün olmadığını, yapılan vekilliğin Avukatlık Kanunu gereği geçersiz olduğundan bahisle vekillerin bu sıfatla yaptıkları tüm işlemlerin de hükümsüz sayılmak zorunda olduğunu, itirazlarının Yerel mahkemece haksız bir şekilde reddedildiğinden bahisle Dairemizce yapılacak inceleme sonucu ile ilgili vekillerin davalılar vekili sıfatlarının bulunmadığının tespiti ile muris aleyhine yaptıkları tüm talep ve cevaplarının dosyadan
 çıkartılmasına karar verilmesi gerektiğini;İhtiyati Tedbir Talepleri Bakımından; dava konusu şirketlerin değerlerinin müvekkillerinin miras payları oranında bu şirketler üzerindeki hak ve alacakları, işbu alacaklarının imzası teyit edilmiş yazılı inanç sözleşmesi ile ispat edilmiş olduğu ve davalı ...'ın şirketlerdeki hisse oranlarının yüksekliği sebebiyle müvekkillerinin yargılama sürecinde uğrayabileceği telafisi mümkün olmayan büyük maddi zararlar gözetildiğinde, dava konusu öncelikli taleplerinin davalı şirketler üzerinde murisin hak sahibi olduğu %97 oranındaki hisselerin terekeye iadesi olduğundan işbu hisseler üzerine teminatsız olarak ihtiyati tedbir konulmasının, Mahkemece aksi kanaatte olunması halinde murisin hak sahibi olduğu %97 oranındaki hisselere davacıların payı oranında ihtiyati tedbir konulması gerektiğini, dava dilekçesinde ve önceki taleplerinde de belirttikleri üzere mirasçı davacıların haklarının korunmasını teminen tedbiren ...’ın temsil ve ilzam yetkisinin kısıtlanarak şirketlerin kayyum maarifetiyle yönetilmesini ve davalı şirketlerin gerek yurt içinde gerekse yurt dışında bulunan tüm banka hesaplarına tedbir konulmasını talep ettiklerini, ayrıca hukuka
@@ -64,6 +72,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacıların ve tereke temsilcisin
 
 ## İstanbul BAM 13. HD 2023/1749 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/959268900)
+
 Türk Ticaret Kanunu'nun 360. maddesi uyarınca belirli gruplara yönetim kurulundan temsil edilme hakkı tanınmış ise yani belirli gruplara aday gösterme hakkı olabileceği gibi belirli sayıda üye seçilmesi şeklinde de hak tanınması halinde haklı bir sebep gösterilmedikçe genel kurul tarafından yönetim kurulu üyesinin azlinin yapılamayacağı yani haklı bir sebebin bulunması halinde azlin yapılacağı düzenlenmiştir. (Bakınız:
 Karaege, Özge, Anonim Şirketlerde Genel Kurulun Yönetim Kurulu Üyelerinin Görevden Alma ( Azil ) Yetkisi, Ankara Barosu Dergisi, 2014/1, s:82.) Dava konusu uyuşmazlıkta da yapılan 26/04/2023 tarihli olağanüstü genel kurulun gündeminde yönetim kurulu üyesinin azli hususunun bulunduğu ve genel kurul toplantı tutanağı kapsamında haklı sebepler kapsamında yönetim kurulu üyesinin görevden alındığına yönelik tartışmaların bulunduğu, bu kapsamda da haklı sebebin bulunup bulunmadığının esas yargılama neticesinde ortaya çıkacağı, bu neden ve yukarıda sayılan nedenler kapsamında ihtiyati tedbir için yaklaşık koşulun bulunmadığı anlaşıldığından davacı vekilinin ihtiyati tedbir kararı verilmesi talebinin reddine karar verilerek aşağıdaki şekilde hüküm tesis edilmiştir"gerekçesi ile, Davacı vekilinin ... Pazarlama A.Ş.’nin 26.04.2023 tarihli olağanüstü genel kurulunun 4 numaralı kararının yürütülmesinin tedbiren geri bırakılması talebinin REDDİNE, karar verilmiş ve karara karşı davacı vekili tarafından istinaf başvurusunda bulunulmuştur.
 
@@ -72,6 +82,8 @@ Karaege, Özge, Anonim Şirketlerde Genel Kurulun Yönetim Kurulu Üyelerinin G�
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2022/1586 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/826080200)
 
 Davacı iddiası, davalı gerçek kişilerin, davacıdan elde ettikleri ticari sır kapsamındaki, müşteri portföyü, fiyat politikası gibi bilgileri davalı şirkete aktardıkları, davalı şirketin bu bilgilerle müşterilere daha düşük fiyat vererek haksız rekabete aykırı şekilde müşterilerin kendisi ile çalışmasını sağladığı yönündedir. Davalı savunması ise müşteriler ile rekabet kuralları içerisinde ticari ilişki kurulduğu, davacı şirkete ait ticari sırların ele geçirilmesi yahut paylaşılmasının söz konusu olmadığı, davalının davacı şirket müşterileri haricinde başkaca firmalar ile çalıştığı, taşıma sektöründe müşterilerin aynı anda birden fazla taşıyıcı ile çalışmalarının olağan olduğu, ..., ... ve ... firmaları ile davalı gerçek kişiler haricinde, kendi çalışanları olan ... ve ... aracılığı ile ticari ilişki kurulduğu yönündedir. Taraflar iddia ve savunmalarının ispatı bakımından birçok tanık dinletmişlerdir.
 Şu halde mahkemece öncelikle taraf itirazları doğrultusunda, taraf defterleri üzerinde yeniden inceleme yaptırılarak denetime açık ek rapor alınması, ek raporda taşıma uzmanı bilirkişinin sektörün özellikleri ve çalışma biçimine göre değerlendirme yapmasının sağlanması, ardından bilirkişi raporu ile elde edilen sonuçların, dosyadaki diğer deliller ve tanık anlatımları ile birlikte değerlendirilmesi, davacının portföyünde bulunup, 2014 yılında davalı ile çalışmaya başlayan bu 31 firmanın haksız rekabet teşkil eden eylemler neticesinde davalı şirket ile çalışmaya başlayıp başlamadıklarının, varsayımdan uzak somut veriye dayalı şekilde tespit edilmesi gerekirken, yalnızca itiraza uğrayan bilirkişi raporlarına dayalı hüküm kurulması yerinde olmamış, davalı ... vekilinin bu yöndeki istinaf sebepleri yerinde bulunmuştur. Kabule göre de; ilk derece mahkemesi tarafından; davalı ... şirketinin eylemlerinin haksız rekabet teşkil ettiği sonucuna ulaşılmıştır.
@@ -82,6 +94,8 @@ Lojistik Hizm. A.Ş (Yeni ünvan: ... Hizm. İç ve Dış Tic. A.Ş) vekilinin i
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Taraf vekillerinin istinaf başvurularının KABULÜ ile; Bakırköy 2. Asliye Ticaret Mahkemesi'nin 10/10/2019 tarih ve 2014/1246 Esas- 2019/1054 Karar sayılı kararının HMK'nın 353/1-a6 maddeleri uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2022/308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749380500)
 
 Davalı vekili cevap dilekçesinde özetle; İzmir 17.
 
@@ -105,6 +119,8 @@ Taraf vekillerinin istinaf itirazlarının kısmen KABULÜ ile, İzmir 3. Asliye
 
 ## İstanbul BAM 13. HD 2021/1055 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669415900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkemesi 06/03/2019 tarih ve 2016/885 Esas - 2019/206 Karar sayılı kararında; "...Dava, haklı nedenlerle limited şirket müdürünün azli istemine ilişkindir. Uyuşmazlık, müdür olan davalı ...'in görevinden azlini gerektirir haklı nedenin var olup olmadığı noktasında toplanmaktadır.
 
 …
@@ -118,6 +134,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; A-Davacının istinaf başvurusunun 6
 
 ## İstanbul BAM 12. HD 2021/628 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/651705400)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; davalı yöneticinin özen yükümlülüğü, şirketle iş yapma yasağı, sır saklama yükümlülüğü gibi yükümlülüklerine aykırı davrandığı ve şirketi zarara uğrattığı, şirket kaynaklarının kendisi veya yakınlarının menfaatine kullandığı yönünde yaklaşık ispat oluşturabilecek yeterli kanıt bulunmadığı gerekçesiyle yönetim hakkının ve temsil yetkilerinin kaldırılması ve tedbiren şirkete kayyım atanması taleplerinin HMK 390/3 maddesi gereğince reddine; şirket merkez ve şubelerinde bulunan bilgisayarlar ve kayıtlar ile banka kayıtlarının yargılamada her zaman incelenebilecek deliller olması, delillerin bu aşamada incelenmemesi halinde yok olacağı veya incelenmesinin zorlaşacağına ilişkin somut deliller bulunmadığından hukuki yararın olmadığı gerekçesiyle HMK 400/2 maddesi gereğince delil tespitine ilişkin istemin reddine karar verilmiştir.
 
 …
@@ -128,6 +146,8 @@ HMK'nın 390/3 maddesi ise, ''Tedbir talep eden taraf, dilekçesinde dayandığ�
 HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati tedbir talep eden/davacı vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2020/193 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601651700)
 
 626 hükmüne göre; yöneticilerin görevlerini tüm özeni göstererek yerine getirmesi ve dürüstlük kuralı çerçevesinde şirket menfaatlerini gözetmesi gerekmektedir. Bu durumda, ilk derece mahkemesinin gerekçesinde de belirtildiği üzere, somut olayda, şirket müdürü olan davalının göreve başladığından buyana şirket genel kurul toplantılarının ifasını sağlamadığı, şirketin zarar ederek öz sermayesini tamamen kaybettiği, davalı tarafça haklı bir gerekçe ileri sürülemediği, davadan sonra yapılan genel kurulda alınan kararların sonucu değiştirmediği gibi anılan genel kurul kararların iptali için davanın açılmış olduğu gözetildiğinde, davalı şirket müdürünün kanuna ve özen ve bağlılık yükümlülüğüne aykırı hareket ettiği dolayısıyla azil için somut olayda haklı sebeplerin bulunduğu sonuç ve kanaatine varılmıştır. Dava dışı şirkette organ boşluğu olmadığı, azil kararıyla birlikte hükmün kesinleşmesi halinde müdürlük görevi sona erse dahi, şirketin müdürünü seçecek olan TTK 616-b maddesi gereğince ortaklar genel kurulu olduğundan ilk derece mahkemesince, kayyım talebinin reddinde isabetsizlik bulunmamaktadır.
 Somut olayda, davacı tarafça iddia edilen zarar kalemlerinin doğrudan zararlar olmayıp, dolaylı zararlar olduğu ihtilafsız olup, davacı böyle bir davayı açabilirse de hükmedilecek tazminatın kendisine değil ancak şirkete verilmesini talep edebileceğinden ve yargılama sırasında davacı tarafından sunulan dilekçeden tazminatın şirkete verilmesi yönünde açık bir istemi bulunmadığından bu yöndeki dava hukuken dinlenemez. Yukarıda yapılan değerlendirmeler ışığında, taraflar vekillerinin, istinaf sebepleri yerinde görülmediğinden HMK 353/1.b.1.maddesi uyarınca dosya üzerinde yapılan inceleme sonucunda, istinaf başvurularının esastan reddine dair aşağıdaki karar verilmiştir.

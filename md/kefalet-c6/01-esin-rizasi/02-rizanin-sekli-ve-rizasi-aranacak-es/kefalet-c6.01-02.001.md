@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 2. HD 2024/7865 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115398200)
+
 Davalı banka vekili cevap dilekçesinde; davanın reddine karar verilmesini istemiştir.
 
 …
@@ -34,6 +36,8 @@ maddesine aykırı olarak malik olmayan eşin açık rızası alınmaksızın ip
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2024/1137 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030741000)
 
 Davacı vekili dava dilekçesinde; müvekkili banka ile davalı şirket arasında akdedilen genel kredi sözleşmesini diğer davalıların müşterek borçlu ve müteselsil kefil sıfatıyla imzaladığını, borcun ödenmemesi üzerine davalılar aleyhine başlatılan icra takibine itiraz edildiğini ileri sürerek, itirazın iptali ile takibin devamına, % 20 icra inkar tazminatının davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -57,6 +61,8 @@ Kefalet sözleşmesinde “Eşin rızası”nı düzenleyen 6098 sayılı Kanun'
 
 ## Yargıtay 11. HD 2022/1251 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748904600)
+
 Davacı vekili, müvekkili banka ile dava dışı ... Akaryakıt Tic. ve San. A.Ş. arasında imzalanan 22.03.2012 tarihli 17.500.000,00 TL bedelli, 06.07.2012 tarihli 17.500.000,00 TL bedelli 2 adet genel kredi sözleşmesine davalıların müteselsil kefil sıfatıyla imza attıklarını, bu sözleşmelere istinaden adı geçen şirkete nakdi ve gayri nakdi krediler kullandırıldığını, gayri nakdi kredi kapsamında asıl borçlu şirket lehine muhtelif tarihlerde 7 adet, toplam 16.500.000,00 TL tutarında mer’i ve kesin teminat mektubu verildiğini, borçların ödememesi üzerine hesabın kat edildiğini, kat ihtarında hem nakdi kredilerin ödenmesinin istendiğini hem de gayri nakdi kredilerin deposunun talep edildiğini, davalıların borçlarını ödemeyerek temerrüde düştüğünü, borçlular hakkında İstanbul 9.
 
 …
@@ -69,6 +75,8 @@ Esasen Dairemiz uygulaması, istinaf mahkemesince, ilk derece mahkemesinin gerek
 
 ## Yargıtay 11. HD 2020/5532 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630103600)
+
 Davacı vekili, davalı banka ile dava dışı şahıs arasında imzalanan genel kredi sözleşmesinde müşterek müteselsil kefil olarak yer alan davacının kefaletinin geçerli olmadığını, sözleşmede eş muvakatnamesi başlıklı belgedeki yazı ve imzaların davacının eşine ait olmadığını ileri sürerek, bahsekonu kredi sözleşmesine istinaden davacı hakkında başlatılan icra takibinden dolayı borçlu olunmadığının tespitine ve kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, mevzuatta yapılan değişiklik sonrası davacının kefaletinde eşinin rızasının alınması zorunlu olmadığı halde eş muavafakatinin de alındığını belirterek davanın ve tazminat talebinin reddini istemiştir.
@@ -80,6 +88,8 @@ Davalı vekili, mevzuatta yapılan değişiklik sonrası davacının kefaletinde
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle muhakeme hukukuna ve maddi hukuka uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2016/1236 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/215676800)
 
 Mahkemece, talebin asıl borçlu yönünden kabulüne, kefil ... yönünden ise kefalet sözleşmesinde eş muvafakatının bulunmadığı gerekçesi ile reddine karar verilmiştir.
 
@@ -173,6 +183,8 @@ Davacı vekilinin İzmir 6. Asliye Ticaret Mahkemesi'nin 22/06/2023 tarihli 2020
 
 ## Diyarbakır BAM 6. HD 2026/673 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207225600)
+
 Davacı vekili; asıl borçlu .... ve kefillerinin müvekkili Bankanın .... Şubesi ile genel nakdi ve gayri nakdi kredi sözleşmesi ve .... card üyelik sözleşmesi imzaladıklarını, bu sözleşmelere istinaden taksitli ticari kredi, borçlu cari hesap ve ticari kredi kartı kredisi tahsis edildiğini, davalı ....'ın anılan sözleşmelerde müteselsil kefil olarak imzasının bulunduğu ve borçtan sorumlu olduğunu, borçlular tarafından kredi borcunun ödenmemesi üzerine kredi hesabının kat edildiğini, kredi borçlusu şirket ile yapılan görüşmeler ve gönderilen kat ihtarnamelerine rağmen borçların ödenmemesi üzerine .... İcra Müdürlüğünün ....
 
 …
@@ -197,6 +209,8 @@ Eş rızasına ilişkin bu düzenleme emredici nitelikte olup, eşlerin feragat 
 
 ## Adana BAM 9. HD 2026/532 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198556900)
+
 Dava, Genel Kredi ve Teminat Sözleşmesine istinaden başlatılan icra takibine yapılan itirazın iptali istemine ilişkindir.
 
 …
@@ -206,6 +220,8 @@ Noterliği tarafından gönderilen ihtarname ile 25/11/2020 tarihi itibariyle 15
 bedelinden kefilinde sorumlu olduğu, hesap kat tarihinden temerrüt tarihine kadar işleyen akdi faiz ile BSMV nin ana paraya ilave edilerek kapitalize edilmesi ve bu şekilde oluşan ana paraya takip tarihine kadar temerrüt faizi uygulanacağı, tüm bu nedenlerle, ilk derece mahkemesince bilirkişi raporu esas alınıp davanın kısmen kabulüne karar verilmiş olmasının usul ve yasaya uygun olduğu, ayrıca alacağın likit olup, davalı aleyhine icra inkar tazminatına hükmedilmesinde de bir isabetsizlik bulunmadığı, davalı vekilinin aksi yöndeki istinaf sebeplerinin ise yerinde olmadığı anlaşılmıştır.
 
 ## Ankara BAM 21. HD 2026/408 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205081100)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili banka ile dava dışı asıl borçlu ... Gıda San. ve Tic. A.Ş. arasında genel nakdi ve gayrinakdi kredi sözleşmeleri ile bankacılık hizmetleri sözleşmeleri imzalandığını, borçluların sözleşmeden kaynaklanan borçlarını ödememeleri üzerine asıl borçlu ve kefillere ihtarname keşide edildiğini, ihtarnameye rağmen borcun ödenmemesi üzerine davalılar aleyhine Ankara 17.
 
@@ -226,6 +242,8 @@ Somut olayda, yukarıda açıklandığı üzere davalı ...'ın dava konusu gene
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2025/2400 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182731800)
 
 Davacı vekili dava dilekçesinde özetle; kredi sözleşmesine istinaden kullandırılan krediler nedeniyle davacı bankanın alacaklı olduğu, bankanın Adana Mahfesığmaz Şubesi nezdinde dava dışı kredi borçlusu ... lehine davalı ...'nın müteselsil kefaleti ile kredi hesapları açıldığı ve işbu kredilerin kullandırıldığı, iş bu kredi borçlarının ödenmemesi üzerine kredi hesapları kat edilerek Beyoğlu 48. Noterliği'nin 26/06/2018 tarihli, ... yevmiye numaralı hesap kat ihtarnamesi keşide edildiği, kredi borçlusu ...'a usülüne uygün olarak tehliğ edildiği, ihtarnamenin tebliğine rağmen tanınan süre içerisinde borç ödenmediğinden, 02.08.2018 tarihinde Adana 2. İcra Müdürlüğü'nün 2012/...
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2011/11212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/60935900)
+
 25.05.2007 tarihinde Resmi Gazetede yayımlanarak yürürlüğe giren 5661 Sayılı Türkiye Cumhuriyeti Ziraat Bankası Anonim Şirketi ve Tarım Kredi Kooperatifleri Tarafından Kullandırılan Toplu Köy İkrazatı/Grup Kredilerinden Doğan Kefaletin Sona Erdirilmesi Hakkında Kanunun 1.maddesinin 1.fıkrasına göre bu kanun, “Türkiye Cumhuriyeti Ziraat Bankası Anonim Şirketinden 20/8/2002, Tarım Kredi Kooperatiflerinden 30/1/2004 tarihinden önce birden çok üreticinin/kooperatif ortağının birbirlerine karşı müşterek borçlu ve müteselsil kefil sıfatı ile sorumlu olarak toplu köy ikrazatı/grup kredisi şeklinde kullandıkları tarımsal krediler...” hakkında uygulanır. Aynı maddenin 6.fıkrasında ise; “Bu Kanun, toplu köy ikrazatı/grup kredisi şeklinde kullandırılan tarımsal krediler dışındaki kredileri kapsamaz” düzenlemesine yer verilmiştir.
 
 5661 Sayılı Kanun'un 3.maddesinde; "Bu Kanun kapsamındaki sözleşmeleri, kredi kullanmadıkları halde müşterek borçlu müteselsil kefil olarak imzalamış olanların kefalet sorumluluğunun bu Kanunun yürürlüğe girdiği tarihte son bulacağı" belirtilmiştir. Aynı Kanun'un 1.maddesinde de, toplu köy ikrazatı grup kredilerinde kooperatif ortaklarının birbirlerine karşı müşterek borçlu ve müteselsil kefil sıfatıyla sorumlu olarak kullandıkları tarımsal kredilerin tarifi yapılmıştır. Takibe dayanak yapılan belgelerde, davacı kefiller ve borçlunun birbirlerine karşı müşterek borçlu ve müteselsil kefil sıfatıyla ayrı ayrı sorumluluklarını belirten tarımsal kredi ikrazat sözleşmesi düzenlemedikleri, bu durumda 5661 Sayılı Yasa kapsamında tarif edilen şekilde düzenlenmiş bir kredi sözleşmesinin bulunmadığı anlaşıldığından, mahkemece şikayetin reddine karar verilmesi gerekirken aksi düşünce ile kabulü isabetsizdir.
@@ -29,6 +31,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2011/6293 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809678000)
 
 Davacı vekili, dava dışı ...’e kullandırılan krediye davalının kefalet ettiğini, kredinin ödenmemesi üzerine hesabın kat edilerek ihtarname keşide edildiğini, alacağın tahsili için başlatılan icra takibine itiraz edildiğini iddia ederek itirazın iptalini talep ve dava etmiştir.
 
@@ -47,6 +51,8 @@ Ne var ki, süresiz olarak düzenlenmiş olmasına rağmen borç ödenmiş ve ca
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2010/8786 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817027400)
 
 Davalı vekili, müvekkili bankaca sözleşme hükümlerinin uygulandığını bildirerek davanın reddi gerektiğini savunmuştur.
 
@@ -74,6 +80,8 @@ Somut olayda, davalı ...'un kefil olarak imzaladığı, 03.06.2014 ve 18.06.201
 
 ## İstanbul BAM 13. HD 2026/694 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208366500)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı arasında düzenlenen 21/02/2020 tarihli şirket hisse devri sözleşmesi kapsamında müvekkilinin hisselerini davalıya devrettiği, sözleşmenin 7.maddesi kapsamında müvekkilinin şahsi kefaletinin makul sürede kaldırılması yönünde davalının taahhütte bulunduğu, ancak dava tarihi itibariyle müvekkilinin kredi sözleşmesine ilişkin şahsi kefaletinin borcun ödenmemesi nedeniyle kaldırılmadığını, bu nedenlerle 7.maddede belirtilen 1.000.000-TL cezai şartın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -87,6 +95,8 @@ Mahkeme kabulünün aksine; taraflar arasındaki sözleşmenin 7 inci maddesinde
 
 ## İstanbul BAM 43. HD 2026/447 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202545900)
+
 İLK DERECE MAHKEMESİ KARARI:İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "İstinaf kararından da belirtildiği üzere kefilin sorumluluğunun hangi sözleşme kapsamında olduğunun tespit edilmesi gerektiği vurgulanmış, ancak davacı banka tarafından sözleşmeler dosyaya sunulmadığından davalı kefil yönünden borcun hangi kredi sözleşmesinden kaynaklandığı net olarak tespit edilemediğinden davalı ... yönünden kefilliğinin hangi kapsamda olduğu tespit edilemediğinden davalı ... yönünden davanın reddine, davalı şirket yönünden davanın kısmen kabulüne, ..." karar verilmiştir.
 
 …
@@ -96,6 +106,8 @@ Bu durumda bilirkişi tarafından hesaplanan miktar itibariyle davalı kefilin s
 gerek bulunmadığından Dairemizce ilk derece mahkemesi kararı düzeltilerek yeniden esas hakkında aşağıdaki şekilde karar verilmiştir.
 
 ## İzmir BAM 11. HD 2026/261 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194262200)
 
 Kefaletten dönme 6098 sayılı Türk Borçlar Kanunu'nun 599. Maddesinde "Gelecekte doğacak bir borca kefalette, borçlunun borcun doğumundan önceki mali durumu, kefalet sözleşmesinin yapılmasından sonra önemli ölçüde bozulmuşsa veya mali durumunun, kefalet sırasında kefilin iyiniyetle varsaydığından çok daha kötüolduğu ortaya çıkmışsa, kefil alacaklıya yazılı bir bildirimde bulunarak, borç doğmadığı sürece her zaman kefalet sözleşmesinden dönebilir." şeklinde düzenlenmiş olup, somut uyuşmazlıkta davalı kefilin asıl borçlu şirketteki hisselerini 04.10.2016 tarihli hisse devri sözleşmesiyle devrettiği, Bornova 5.Noterliği'nin 11.10.2016 tarih ve 25371 yevmiye sayılı ihtarnamesiyle davacı bankaya kefaletten dönme iradesinin bildirildiği görülmüştür. Dosya kapsamının incelenmesinde kefalet sözleşmesi 22.04.2015 ve 18.06.2015 tarihlerinde imzalandığı, takip ve dava konusu borçların kredili bankomat ve business kredi kartı borçlarına ilişkin olduğu, hesap kat tarihleri 14.01.2019 olmakla birlikte davacı bankaya borçlanmanın gerçekleştiği tarihe ilişkin bir kayıt ve delilin dosya kapsamında yer almadığı görülmüştür.
 
@@ -123,11 +135,15 @@ Maddesi gereğince kefaletten dönmenin koşullarının oluşup oluşmadığı a
 
 ## İstanbul BAM 43. HD 2025/1921 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191635900)
+
 Mahkemece alınan bilirkişi raporunda, davacı banka ile dava dışı ... Ltd. Şti. arasında 17.10.2012 tarihli 300.000,00 TL limitli Genel Nakdi ve Gayri Nakdi Kredi Sözleşmesi imzalanmış olup, diğer davalı ...'ün işbu sözleşmeyi müteselsil kefil sıfatıyla aynı limitle imzaladığı, bu genel kredi sözleşmeleri kapsamında, dava dışı ...'ün kullanımına verilen şirket kredi kartının 31.10.2018 hesap kesim ve 08.11.2018 son ödeme tarihli ekstresinin 10.023,77 TL anapara, 454,17 TL işlemiş faiz olmak üzere toplam 10.477,94 TL borcunun ödenmemesi üzerine, davacı banka tarafından, Kartal 9. Noterliğinin 09.11.2018 tarihli ... yevmiye numaralı ihtarname ile hesap kat edilerek davalılara borcun 7 gün içinde ödenmesi ihtar edildiği, ihtarnamenin davalıya tebliğ edilerek 20.11.2018 tarihinde temerrüde düştüğü, söz konusu borcun, davalı tarafından gönderilen 20.08.2018 tarihli Bakırköy 3.
 Noterliği ... yevmiye numaralı ihtarname tarihinden önce olduğunun ekstrelerden anlaşıldığını, takip talebiyle bağlı kalınarak davacının 10.383,82 TL asıl alacak, 94,30 TL işlemiş faiz, 4,73 TL BSMV olmak üzere 10.482,84 TL alacaklı olduğu tespit edilmiştir.Somut olayda, davalı tarafından davacıya gönderilen Bakırköy 3. Noterliği 20.08.2018 tarihli ... yevmiye numaralı ihbarnamesi ile, ... Ltd. Şti. 'deki payını ...'e devrederek ortaklıktan ayrıldığını, söz konusu şirket ile herhangi bir hukuki ve fiili bağı kalmadığını, şirket lehine verilmiş tüm kefaletlerden döndüğünü ve kefalet içeren tüm sözleşmeleri fesih ettiğini ihbar etmiş, söz konusu ihbarname davacıya 28.09.2018 tarihinde tebliğ edilmiştir. Dosyada bulunan şirket kredi kartı hesap özetlerinden, kredi kartının limitinin 10.000,00 TL olduğu, en son 04.09.2018 tarihinde 792,00 TL ödeme yapıldığı, borcun, davacı tarafından gönderilen ihtarnameden önce doğduğu artık davalının kefaleti nedeniyle takip konusu borçtan denetim ve hüküm kurmaya elverişli bilirkişi raporunda belirtilen tutarla sorumlu olduğunun kabulü gerekir.
 Buna göre Mahkemece, davanın kabulüne, dava konusu alacak likit (belirlenebilir) olduğundan davacı yararına icra inkar tazminatına hükmedilmesi yerine davanın reddine karar verilmesi doğru bulunmamıştır.HMK'nın 355. Maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılan istinaf incelemesi sonunda; Mahkemece davanın kabulüne karar verilmesi gerekirken reddine karar verilmesi isabetli görülmemiş ve bu nedenle davacı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına, yeniden yargılama yapılmasına gerek bulunmadığından, davacı tarafından dava dilekçesinde belirttiği harca esas değer ve takip talebindeki taleple bağlı kalınarak 10.383,82 TL asıl alacak, 4,72 TL BSMV, kalan 55,87 TL işlemiş faiz yönünden itirazın iptaline, Dairemizce esas hakkında yeniden karar verilmek suretiyle davanın kabulüne karar verilerek aşağıdaki şekilde hüküm tesis edilmiştir.
 
 ## İstanbul BAM 13. HD 2025/1842 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184214200)
 
 Grup Şirketleri’nin devamlılığının sağlanması amacı ile şirketlerde yönetim işlerini yürüteceğini, müvekkillerinin ise ... ... ile zaman geçirerek bakımı ile ilgileneceğini, keza müvekkillerinin, yapılan görev paylaşımı ve babalarına karşı duymuş oldukları sorumluluk, vefa ve minnet duygusu içerisinde ... ... ile zaman geçirerek bakımı ile ilgilendiklerini;Buna mukabil, görev paylaşımının yapılmasından itibaren ... Grup Şirketleri’nin tamamının kontrolünü fiilen ele geçiren diğer borçlunun, müvekkillerine; ... Grup Şirketleri’nin ticari faaliyetlerinde kullanılmak üzere sair finansal kuruluşlardan kredi kullanılması ve kredi kullanımı için de şirket hissedarları olarak tüm kardeşlerin imzalarının gerektiğini belirterek ... Grup Şirketleri’nin finansal kuruluşlar nezdindeki kredi işlemlerine müvekkillerinin iyi niyetlerini ve güven duygularını da suistimal ederek “şahsen kefil” olmayı kabul ettirdiğini, hem kardeşleri hem de babasının kendisine duyduğu güveni de fırsat bilerek, şirketlerin devamlılığının sağlanması amacı ile yönetim işlerini yürüttüğü zannedilen süreçte; kasıtlı ve kötü niyetli bir şekilde ...
 Grup Şirketleri’ni kendi menfaatleri doğrultusunda milyarca Türk Lirası zarara uğrattığını, nitekim şirketlerin mevcut kredilerini ödemediğini ve birer birer içlerini boşalttığını, şirketlerin gerek finansal kuruluşlara gerekse de kamu kurumlarına olan borçlarını ödemediği gibi şirketlere, Türkiye Cumhuriyeti tarihinde ilk defa olacak şekilde bilerek ve isteyerek “kurum temsilcisi” atanması gerekecek kadar kötü yönetim sergilediğini, basiretli ve sadakatli bir yönetici olmak yerine, başta kız kardeşleri olan müvekkilleri olmak üzere ... ailesini ve ... Grup Şirketleri’ni yine kendi menfaatleri doğrultusunda kasten zarara uğrattığını ve müvekkillerinin “gerçekte” yönetimde olmamalarını fırsat bilerek ...
@@ -144,6 +160,8 @@ Grup Şirketleri’nin de feragat edilmesini sağlama yükümlülüğü bulundu�
 
 ## İstanbul BAM 13. HD 2025/1485 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174732400)
+
 Davacı vekili delil ve belgelerini ibraz etmişler, davada; İstanbul 3. İcra Müdürlüğünün ... esas sayılı takip dosyasına, ticari kayıtlar, keşif, tanık, yemin, bilirkişi incelemesi vs.deliline dayanmışlardır.Davaya dayanak İstanbul 3. İcra Müdürlüğünün ...
 
 …
@@ -158,6 +176,8 @@ Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gere�
 
 ## İstanbul BAM 13. HD 2025/1052 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160962000)
+
 A.Ş.’ne Bakırköy ... Noterliği aracılığıyla 19 Haziran 2012 tarihinde keşide ettikleri ... yevmiye numaralı ihtarnameyle Müvekkili ...’ın ... nezdinde herhangi bir borç, kefalet, taahhüt veya başkaca riskinin olup olmadığı hususunun sorulduğunu, ... tarafından 14/12/2012 tarihinde verilen cevabi yazıda: “Sayın ...: Keyap Şubemiz kredi müşterisi ... San. Ve Dış Tic Ltd. Şti.’nin 29.11.2011 tarihli 27.10.2011 tarihli 2.000.000.-TL (ikimilyontürklirası) tutarlı Kredi Sözleşmesine, işbu yazının verildiği tarihe kadar devam etmiş olan kefaletten doğan sorumluluğunuz işbu yazını tarihi itibariyle sona erdirilmiştir.” denildiğini, bu yazıdan da açıkça gibi davalı ... 04/04/2012 tarihli Hisse Devri Sözleşmesinin 4. maddesinin 3. ve 4. Bendinde düzenlenip cezai şart1a bağlanmış olan yükümlülüğünü süresinde yerine getirmediğini, 15 Haziran 2012 tarihine kadar kaldırması gereken yükümlülüğü taahhüt ettiği sürede kaldırmadığını, taahhüt edildiği tarihten tam 5 ay sonra kaldırıldığını, dolayısıyla; 15 Haziran 2012 tarihi itibariyle 5.000.000,00 USD; 31 Aralık 2012 tarihi itibariyle de 2.000.000,00USD cezai şart tahakkuk ederek muaccel hale geldiğini, kaldı ki: İstanbul ... Noterliği;
 
 …
@@ -165,6 +185,8 @@ A.Ş.’ne Bakırköy ... Noterliği aracılığıyla 19 Haziran 2012 tarihinde 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurularının 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2025/944 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154063100)
 
 Dava; genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takibine vaki itirazın iptaline ilişkindir.
 

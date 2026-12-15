@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 7. D. 2020/1800 E., 2023/1725 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954632500)
+
 TIR Sözleşmesi'nin 8. maddesi, akit devletin yetki verdiği ulusal kefil kuruluşu, TIR işlemleri ile ilgili olarak yolsuzluğun tespit edildiği ülkedeki gümrük mevzuatına göre ödenmesi gereken vergi ve resimler ile gecikme faizinden ilgili şahıslarla birlikte müştereken ve müteselsilen sorumlu tutmakla beraber, her akit devletin, kefil kuruluştan talep edilecek azami tutarı belirleyeceğini hükme bağlamıştır. Bu kapsamda, TOBB, ülkemiz sınırları içerisinde TIR işlemine ilişkin bir usulsüzlüğün tespit edildiği durumlarda gümrük idaresinin taşıyıcı firmalardan tahsil edemediği tutarı, karne başına azami tutara kadar garantiye almaktadır. Sözleşmenin 8. maddesinin 1. fıkrasına göre, söz konusu azami tutar gümrük vergi ve resimleri ile gecikme faizini kapsamaktadır. Anılan hüküm kapsamındaki gecikme faizi, asıl sorumlunun 4458 sayılı Kanun kapsamında gümrük yükümlülüğünü yerine getirmemesinden doğan gecikme faizi olup, ulusal kefil kuruluşun kendi temerrüdünden doğan gecikme faizinden azami kefalet tutarı ile sınırlı kalmaksızın sorumlu olduğu izahtan varestedir.
 Zira, Sözleşme’nin 11. maddesinin 4. fıkrasının açıklama notunda, kefil kuruluşun, üç aylık süre içinde ödeme yükümlülüğünü yerine getirmemesi halinde, idarenin söz konusu miktarın ödenmesini ulusal mevzuata dayanarak talep edebileceği kabul edilmiştir. Bununla birlikte, TIR karnesi kapsamında gerçekleştirilen taşımaya ilişkin olarak bir yolsuzluğun saptanması, diğer bir deyişle, bir gümrük yükümlülüğünün doğması durumunda, asıl sorumludan ödenmesi gereken ithalat vergileri üzerinden Kanun'un 193. maddesinin 3. fıkrası uyarınca istenebilecek olan gecikme faizinden de kefil kuruluşun müşterek ve müteselsilen sorumlu olduğu açıktır.
 
@@ -31,6 +33,8 @@ Dosyanın incelenmesinden, davaya konu ödeme talebinde 27/08/2016 tarihi ile g�
 Temyiz istemleri, … sayılı TIR Karnesi ile Gürbulak Gümrük Müdürlüğünden Sarp Gümrük Müdürlüğüne sevk edilen karne muhteviyatı eşya varış gümrük idaresine intikal ettirilmeyerek TIR işleminin usulüne uygun olarak sonlandırılmadığından bahisle hesaplanan gümrük, ilave gümrük, katma değer vergileri ve ve dampinge karşı vergi ile gecikme faizinin kefil kuruluş sıfatıyla, azami tutar olan 60.000,00 Euro'ya isabet eden 204.036,00-TL'sinin ödenmesi talebinin dampinge karşı vergi, ilave gümrük vergisi ve gecikme faizine ilişkin iptali istemiyle açılan davada, dava konusu işlemi kısmen iptal eden kısmen de davayı reddeden mahkeme kararına yönelik istinaf başvurularını reddeden bölge idare mahkemesi kararının bozulmasına ilişkindir.
 
 ## Yargıtay 6. HD 2025/787 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142864800)
 
 İlk Derece Mahkemesince bozmaya uyularak verilen karar davalı ... vekilince duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 11.02.2025 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -54,6 +58,8 @@ Yukarıda açıklanan nedenlerle, davalı ... vekilinin temyiz itirazlarının k
 
 ## Yargıtay 19. HD 2019/3769 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514416400)
+
 Davacı vekili, taraflar arasında genel kredi sözleşmesi imzalandığını, davalıların borçlu ve müşterek borçlu müteselsil kefil olduklarını, kredi borcunun ödenmemesi üzerine hesabın kat edilerek ihtarname gönderildiğini, borcun ödenmemesi üzerine alacağın tahsili için başlatılan takibe davalıların haksız olarak itiraz ettiklerini ileri sürerek, itirazın iptalini ve icra inkar tazminatının davalılardan tahsilini talep ve dava etmiştir.
 
 Davalılar vekili, davanın reddini ve kötüniyet tazminatının davacıdan tahsilini istemiştir.
@@ -72,6 +78,8 @@ SONUÇ: Davalı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 02.07
 
 ## Yargıtay 19. HD 2017/3117 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/393323100)
+
 Davacı vekili, müvekkili ile asıl borçlu dava dışı. arasında kredi sözleşmesi ve araç rehin sözleşmesi imzalandığını, davalının bu sözleşmelerden 29/03/2005 tarihli 750.000,00 TL limitli genel kredi sözleşmesini müşterek borçlu müteselsil kefil sıfatıyla imzaladığını, kullandırılan kredi borçlarının gönderilen ihtarnameye rağmen ödenmemesi nedeniyle giriştiği icra takibinin davalının itirazı üzerine durduğunu ileri sürerek itirazın iptali ile takibin devamına ve %20 tazminata karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, müvekkili ile davacı banka arasında imzalanan taahhütnamenin 29/03/2005 tarihinden bu yana yenilenmeden kullanılmasının MK.'nın 2 maddesine aykırı olduğunu, taahhütnamenin 6098 sayılı TBK'nın 20-27. maddelerine ve 583. maddesine aykırı olduğunu, asıl borçlular ile davacı banka arasında 2007 yılında imzalanan yeni sözleşmeler bulunduğunu, müvekkilinin bilgi ve imzası bulunmayan yeni sözleşmeler yapıldığına göre artık müvekkilinin sorumluluğuna gidilemeyeceğini savunarak davanın reddini istemiştir.
@@ -83,6 +91,8 @@ Dava dosyasında birden fazla kredi sözleşmesi bulunmaktadır. Davalı bu söz
 SONUÇ: Yukarıda açıklanan nedenle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2016/4142 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/211409500)
 
 Dava, itirazların kaldırılması ve kiralananın tahliyesine ilişkindir.
 
@@ -97,12 +107,16 @@ SONUÇ: Yukarıda 1 nolu bentte yazılı nedenlerle kiracı davalı ... yönünd
 
 ## Yargıtay 12. HD 2015/22939 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/434273600)
+
 Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki icra kefili tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi ... tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü :Sair temyiz itirazları yerinde değil ise de, …
 
 Alacaklı tarafından borçlu ... aleyhine üç adet bonoya dayalı olarak kambiyo senetlerine mahsus haciz yoluyla takip başlatıldığı, örnek 10 ödeme emrinin tebliği ve takibin kesinleşmesinden sonra şikayetçi ...'ün 23.04.2011 tarihinde dosya borcuna icra kefili olduğu, şikayetçi adına örnek 4-5 icra emri çıkartıldığı, icra emrinde kefil olunan 1.497.685,84 TL tutarındaki alacağın takip tarihinden itibaren asıl alacağa işletilecek faizi ile birlikte ödenmesinin istenildiği anlaşılmaktadır. 6098 sayılı Türk Borçlar Kanunu'nun 117/1. maddesinde; “Muaccel bir borcun borçlusu, alacaklının ihtarıyla temerrüde düşer.” hükmü ile aynı maddenin 2. fıkrasında “Borcun ifa edileceği gün, birlikte belirlenmiş veya sözleşmede saklı tutulan bir hakka dayanarak taraflardan biri usulüne uygun bir bildirimde bulunmak suretiyle belirlemişse, bu günün geçmesiyle; haksız fiilde fiilin işlendiği, sebepsiz zenginleşmede ise zenginleşmenin gerçekleştiği tarihte borçlu temerrüde düşmüş olur.
 Ancak sebepsiz zenginleşenin iyiniyetli olduğu hâllerde temerrüt için bildirim şarttır” hükmü yer almaktadır.Somut olayda takip tarihi itibariyle temerrüd gerçekleşmediği halde çıkarılan icra emrinde şikayetçi icra kefilinin temerrüt faizinden takip tarihinden itibaren sorumlu tutulması doğru değildir. O halde mahkemece icra emrinin şikayetçiye tebliği ve ödeme taahhüdünde bulunduğu tarihlere göre temerrüt tarihinin tespiti ile tespit edilecek temerrüt tarihine göre icra emrinin düzeltilmesine karar verilmesi gerekirken yazılı şekilde şikayetin tümden reddi yönünde hüküm tesisi isabetsizdir.SONUÇ : İcra kefilinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428.
 
 ## Yargıtay 19. HD 2015/16301 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/192819200)
 
 Davalılar vekili, davacı tarafça talep edilen temerrüt faiz oranı ile bu orana göre tespit edilmiş işlemiş faiz ve gider vergisinin fahiş olduğunu savunarak davanın reddini istemiştir.
 
@@ -117,6 +131,8 @@ Mahkemece kefilin sorumluluğuna ilişkin bu ilkeler gözetilerek ve davalılar�
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2015/15889 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/191575700)
 
 Davacı vekili, genel kredi sözleşmelerinden kaynaklanan alacağın tahsili için girişilen icra takibine davalı kefillerin haksız olarak itiraz ettiklerini iddia ederek itirazın iptaline ve icra inkar tazminatına hükmolunmasını talep ve dava etmiştir.
 
@@ -134,6 +150,8 @@ NUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA �
 
 ## Yargıtay 19. HD 2015/15018 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/193559200)
+
 Davalı vekili, dosyaya sunulan yazılı beyanlarında dava tarihinden önce icra dosyasına 18.660TL ve 6.428 TL tutarlı ödemeler yapıldığı halde gözetilmediğini savunarak davanın reddini istemiştir.
 
 Mahkemece, toplanan deliller birlikte değerlendirilerek benimsenen bilirkişi raporu doğrultusunda davacı yanca alacak iddiasının kanıtlandığı gerekçesiyle davanın kısmen kabulüne, davalının itirazın kısmen iptaliyle 27.908,88 TL'si nakit ve 6.765,00 TL'si gayri nakit depo talebine konu tutar ile birlikte toplam 34.673,88 TL asıl alacağa takip tarihinden itibaren yıllık %94,5 oranında temerrüt faizi uygulanmak suretiyle takibin devamına, fazlaya dair istemlerin reddine, asıl alacağın %20'si oranındaki 5.005,71 TL icra inkar tazminatının davalıdan tahsiline karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
@@ -148,9 +166,13 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA �
 
 ## Yargıtay 12. HD 2015/8865 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/396439100)
+
 Borçlunun kefalet beyanını içerir haciz zaptının incelenmesinden "ben bu borcun tamamını 5.500.-TL'yi ödemeyi icra kefili olarak taahhüt ediyorum" şeklinde beyanda bulunduğu, haciz talimatında, talimat tarihi olan 02/03/2007 tarihi itibariyle borç miktarının 5.336.-TL olarak belirtildiği görülmüştür.Borçlunun kefalet beyanı içeriğinden borcun tamamına kefil olduğu sonucu çıkmaktadır. Buna göre icra kefili asıl alacak ve ferilerinden sorumludur.O halde, mahkemece, kefilin tüm dosya borcundan sorumlu olduğu kabul edilerek, dosyaya yapılan ödemeler de nazara alınarak bilirkişi aracılığıyla hükme elverişli ve denetime imkan verecek şekilde bakiye dosya borcunun hesaplanarak oluşacak sonuca göre karar verilmesi gerekirken; eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.SONUÇ: Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428.
 
 ## Yargıtay 19. HD 2014/8774 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106988800)
 
 Mahkemece, toplanan delillere ve bilirkişi raporuna göre, hesap kat ihtarnamesinin asıl borçluya edilememesi nedeniyle kefillerin asıl borçlunun temerrüt tarihinde temerrüde düştüklerinin kabul edilmesi gerektiği, buna göre yapılan hesaplamada davacının 20.661,67.TL asıl 7.322,40.TL işlemiş faiz, 366,10.TL faizin % 5 GV olmak üzere toplam 28.349,97.TL alacağı bulunduğu, depo talebine yönelik itirazın yerinde olmadığı gerekçesiyle davanın kısmen kabulüne karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
@@ -161,6 +183,8 @@ Borçlar Kanunu'nun 487/1 maddesi uyarınca "müteselsil kefalette alacaklı, as
 SONUÇ : Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/759 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/109587300)
 
 Davacılar vekili, davalı kooperatifin, asıl borçlu dava dışı N. T.. tarafından kullanılan kredide müteselsil kefil durumunda bulunan müvekkilleri hakkında ilamlı icra takibi başlattığını, asıl borçlunun kullandığı kredi miktarının 4.000,00 TL'nin üzerinde olmamasına rağmen icra takibinin 11.800,00 TL asıl alacak ve 29,09 TL işlemiş faiz üzerinden yapıldığını, asıl borçlu tarafından yapılan ödemelerin bu miktardan mahsup edilmediğini, asıl borçlu vefat ettiğinden alacağı hayat sigortasından tahsil etme imkânı varken müvekkillerinden tahsil edilmesi yoluna gidildiğini, sözleşmede faiz oranı yazılı bulunmadığından müvekkillerinin faizden sorumlu tutulamayacağını ileri sürerek, müvekkillerinin davalı kooperatife borçlu bulunmadığının tespiti ile %40 kötüniyet tazminatının tahsilini talep ve dava etmiştir.
 
@@ -184,6 +208,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlar�
 
 ## Yargıtay 19. HD 2013/15154 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/488685000)
+
 Davalı vekili cevap dilekçesi sunmamış, duruşmadaki beyanında bilirkişi raporunu kabul etmediklerini, ilk kullanılan kredi borcunun ödendiğini, ondan sonra kullanılan kredilerde müvekkilinin herhangi bir imzasının bulunmadığını, hesap özetinin de tebliğ edilmediğini, müvekkilinin borcunun bulunmadığını ileri sürerek davanın reddini istemiştir.
 
 Mahkemece yapılan yargılama sonunda toplanan delillere ve benimsenen bilirkişi raporuna göre; davanın kabulü ile takip dosyasındaki davalı itirazının iptaline, takibin devamına, takip konusu asıl alacağın % 40'ı icra inkar tazminatının davalıdan alınıp davacıya verilmesine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
@@ -195,6 +221,8 @@ Diğer taraftan, dava tarihi itibariyle yürürlükte bulunan 818 sy. BK'nın 49
 SONUÇ : Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 18. HD 2013/7828 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798802100)
 
 Davacı vekili dava dilekçesinde; davalılardan ...'ın Kara Harp Okulu öğrencisi iken okuldan ayrılması nedeniyle taahhüdünü ihlal ettiğini belirterek, davalıya öğrenimi süresince yapılan 48.453,26 TL masrafın sarf tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini istemiş; mahkemece alınan ek bilirkişi raporunda 6000 Sayılı Kanun uyarınca personel ve amortisman giderleri düşülmek suretiyle davalıların borcu belirlenmiş ve mahkemece bu rapor doğrultusunda davanın kısmen kabulüne dair verilen karar Dairemizin 13.12.2011 tarihli bozma ilamıyla yükümlünün hesap edilen borcun tamamından, kefillerin ise kefil oldukları döneme ilişkin borcun tahsiline kadar işleyecek faiziyle beraber kefalet limitleriyle sınırlı olarak yükümlü ile müştereken ve müteselsilen sorumlu tutulmaları gerektiği ve taraf vekilleri yararına hükmedilecek vekalet ücreti ile yargılama giderlerinin, dava tarihindeki haklılık miktarlarına göre tespit edilmesi gerektiği belirtilerek bozulmuş, mahkemece bozma ilamına uyularak alınan ek bilirkişi raporunda 12.07.2012 günlü Resmi Gazete'de yayımlanarak yürürlüğe giren 6353 sayılı Bazı Kanun Ve Kanun Hükmünde Kararnamelerde
 Değişiklik Yapılmasına Dair Kanun'un Geçici 1. maddesi ile yapılan düzenleme çerçevesinde davalıların borcu belirlenmiş ve mahkemece bu rapor doğrultusunda davanın kısmen kabulüne karar verilmiştir.
@@ -212,6 +240,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 6. HD 2012/14794 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056397000)
+
 Davacı, birleşen dava ile istenilen 2005 yılı Ağustos ayı kirası yönünden mahkemece karar verilmediği ileri sürmüşse de, birleşen davanın kısmen kabul edildiğinin anlaşılmasına ve davacının 13.07.2007 tarihli asıl dava dilekçesinde Ekim 2006 ayı dahil olmak üzere davalının kira bedelini tam ve düzenli ödediğini kabul etmiş olmasına, bu nedenle kısmen kabul ve kısmen ret kararının Ağustos 2005 kirasına yönelik talebi de kapsamasına göre, bu yöne ilişkin temyiz itirazları yerinde görülmemiştir.
 
 …
@@ -223,6 +253,8 @@ Kira sözleşmesinin 13. maddesinde kefilin sorumluluğunun 15 yıl süre ve 500
 SONUÇ: Yukarıda 1 (bir) no'lu bentte açıklanan nedenlerle, davalı ...'ün temyiz itirazlarının REDDİNE, 2 (iki) no'lu bentte yazılı nedenlerle davacının temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/4509 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807546400)
 
 Davalı vekili, davanın reddini savunmuştur.
 
@@ -237,6 +269,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün davacı banka yararına BOZULMA
 …
 
 ## Yargıtay 19. HD 2012/147 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804566600)
 
 Dava, finansal kiralama sözleşmesinden kaynaklanan alacağın tahsili için girişilen icra takibine yönelik itirazın iptali istemine ilişkindir.
 

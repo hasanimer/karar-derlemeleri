@@ -38,6 +38,8 @@ Dairemizce alınan 09/02/2021 tarihli bilirkişi raporunda, asıl borçlu ve kef
 
 ## İstanbul BAM 44. HD 2021/482 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/654371900)
+
 Yeminli Mali Müşavir sıfatını haiz olduğu tespit edildiğinden, mahkemece seçilen bilirkişilerin niteliğinde usule aykırılık bulunmadığı anlaşıldığından, yanlış seçimler nedeniyle bilirkişi masrafları arttığından usul ve yasaya aykırı olduğu, gereksiz bilirkişi masrafı yaptırıldığından bahisle kararın bozulması gerektiği, yönündeki istinaf sebebinin yerinde olmadığı anlaşılmakla REDDİ gerekmiştir.5- HMK 30.maddesi uyarınca mahkemelerce dava en az masrafla ve en kısa sürede davayı çözüme ulaştırılmak zorundadır. Mahkemece HMK 266 maddesi uyarınca çözümü hukuk dışında özel bilgiyi gerektiren hallerde, taraflardan birinin talebi üzerine yada kendiliğinden bilirkişi incelemesi yaptırabileceğinden, mahkemelerin görevi HMK 282.maddesi uyarınca bilirkişinin oy ve görüşünü diğer delillerle birlikte değerlendirerek maddi gerçeğe ulaşmaktır. Verilen rapor hüküm kurmaya yeterli olmadığında maddi gerçeğe ulaşmak için birden fazla heyetten rapor alınabilir.
 Bu nedenle birden fazla heyetten rapor alınmasında hukuka aykırılık bulunmadığından davalı vekilinin bu yöne ilişkin istinaf sebebinin de yerinde olmadığından REDDİ gerekmiştir.6- Alınan raporların çelişkili ve karar vermeye yeterli olmadığı anlaşılmıştır.
 
@@ -54,12 +56,16 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davacı vekili ile dav
 
 ## İstanbul BAM 44. HD 2021/465 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652849900)
+
 Bu kapsamda davaya konu Genel Kredi Sözleşmesi incelendiğinde, asıl borçlu şirket ünvanının sözleşmede bulunduğu, ancak her ne kadar kefalet limiti belirtilmemiş olsa da, yerleşik Yargıtay uygulamaları ile sabit olduğu üzere, kefilin sorumluluğunun kredi limiti kadar olduğu, faiz ve masraflar hariç olamak üzere müteselsil kefillerden talep edilen miktarın kredi tutarını aşmadığı, bu nedenle davalı vekilinin sözleşmenin geçerli olmadığına yönelik istinaf sebebinin yerinde olmadığı anlaşılmıştır.Davalıların dava dışı şirketin imzaladığı GKS nedeniyle müteselsil kefil sıfatıyla borçtan sorumlu olduğu, bu davalının ilk kredi sözleşmesini kefil sıfatıyla imzaladıktan sonra diğer kredilerin imzalanmasının, kredi sözleşmelerinin çerçeve niteliğindeki sözleşme olması nedeniyle sorumluluğu ortadan kaldırmadığı, kredi sözleşmelerinin bağlı kredi olduğunun ve çerçeve sözleşme niteliğinde olduğunun bilirkişi raporu ile belirlendiği, banka ve kredi borçlusu arasında imzalanan süresiz kredi sözleşmelerinden doğan ve borçlu cari hesabı şeklinde işleyen kredi ilişkisinde bir tarihte hesabın borç bakiyesi vermemesinin yani borcun sıfırlanmış olmasının sözleşme ilişkisini sona erdirmediği, borç
 sıfırlandıktan sonra borçluya tekrar kredi kullandırılmasının yeni bir borç ilişkisi niteliğinde olmadığından sözleşmeden doğan kefalet sorumluluğunun devam ettiği, yeni kredi sözleşmeleri imzalanmasının tek sebebinin dava dışı borçlunun kredi limitinin artırılması olduğu, davalıların genel kredi sözleşmesinden doğmuş ve doğacak tüm borçlardan kefalet limiti ile sorumlu oldukları, bilirkişiler tarafından düzenlenen raporlarda da davalıların imzalanan kredi sözleşmesinden de sorumlu olduğunun belirtildiği, sonuç olarak davalının tüm istinaf sebeplerinin yerinde olmadığı, mahkeme kararında bir isabetsizlik bulunmadığı kanaatine varılmıştır.Bu nedenle tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, hukuki ilişkinin nitelendirilmesine, dosyadaki tespitlere ve uyuşmazlığa uygulanması gereken hukuk kurallarına göre, 6100 Sayılı HMK'nın 355. maddesi gereğince istinaf sebepleriyle sınırlı olarak yapılan inceleme sonucunda ilk derece mahkemesi kararında esas yönünden yasaya aykırılık bulunmadığı anlaşılmakla, davalılar vekilinin istinaf talebinin, 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince esastan reddine karar verilmesi gerekmiştir.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun Kocaeli 1. Asliye Ticaret Mahkemesi'nin 02/05/2017 tarih ve 2015/1204 E., 2017/295 K. sayılı kararına karşı davalılar vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2021/423 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/635235300)
 
 …
 
@@ -90,6 +96,8 @@ Bununla birlikte, her ne kadar mahkemece davacı ... lehine takibe konu asıl al
 
 ## İstanbul BAM 44. HD 2021/395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/654388300)
+
 Ltd.Şti.'ni lehtar olarak göstermiş ve kendisi de şahsi ciro atarak ... seri nolu çeki 15.09.2013 tarih ve 165.000.-TL. bedelli olarak tanzim etmiş ve üçüncü şahıslarla anlaşarak İstanbul .... İcra Dairesi Müdürlüğünün ... Esas sayılı dosyası ile icra takibine koydurmuş ve müvekkilim şirketin gıyabında takibi kesinleştirdiğini, bunun üzerine İstanbul 8. Asliye Ticaret Mahkemesi Başkanlığı'nın 2016/1188 Esas sayılı dosyası ile menfi tespit davası açılmış ve yapılan incelemede yetkisi olmadan şirketteki hisselerini devrettiği tarihren sonra (28.06.2013 tarihinden sonra) çekin arkasına ciro attğına dair rapor tanzim edildiğini, Davalı şirket ile birlikte ... davacı müvekkilim şirketi dolandırmak kastı ile hareket ettiğini ve muhtemel devam de edeceğini, -Davacı...
 Ltd.Şti.'nin ortaklık ve sermayesi dikkate alındığı zaman TTK 223 maddesi gereğince davacı şirketin kefil veya aval verebilmesi için oybirliği ile karar alınması gerektiğini, davacı müvekkilim şirket tarafından kefil veya aval verilmesi işleminin noter veya yetkili memur tarafından tasdiki gibi bir durumda bulunmaması da senedin sonradan tanzim edildiğini ortaya koyduğunu, istinaf inceleme talebinin esasdan reddine karar verilmesini talep etmiştir.İnceleme, 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır.Dava; Menfi tespit davasıdır. Davacı yan eski ortağın, eski tarihli ve şirketi de aval veren olarak borçlandırıcı senet düzenlediği iddiası ile, şirketin borçlu bulunmadığının tespitini talep ve dava etmiştir.Yerleşik Yargıtay İnançlarında ve öğretide de kabul edildiği gibi, bonolara özgü seçimlik unsurlardan biri de, temel borç ilişkisinden kaynaklanan borcun dayandığı nedeninin gösterilmesine yönelik "bedel kaydı"dır. "Bedel kaydı" kambiyo senedinin ihtiyari kayıtlarındandır.
 Bu kayıt keşidecinin (borçlunun), senedin lehdarından (alacaklıdan) karşı edayı aldığını ispata yarar. Aslında Kambiyo senetleri hukuku yönünden bu kayıtların bir anlamı ve önemi yoktur. Çünkü, kambiyo senedinin düzenlenmesiyle, mücerret bir borç ilişkisi yaratılmaktadır.
@@ -102,6 +110,8 @@ Eğer yanlardan biri senet metninde yazılı kaydın doğru olmadığını söyl
 HÜKÜM : Gerekçesi yukarıda açıklandığı üzere; 1- Davalı ... Tic. Ltd. Şti. vekilinin istinaf başvurusunun KABULÜNE,2- İstanbul Anadolu 6. Asliye Ticaret Mahkemesi'nin 06/06/2018 tarih ve 2014/732 Esas, 2018/643 Karar sayılı kararının 6100 Sayılı HMK'nın 353/1.b/2. maddesi gereğince KALDIRILMASINA; Davanın esası hakkında Dairemizce YENİDEN HÜKÜM VERİLMESİNE …
 
 ## Ankara BAM 21. HD 2021/343 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642734400)
 
 Davalı vekili cevap dilekçesinde özetle; kefalet taahhütnamesinde verilen teminatın kefillerin kefaletini kapsadığını, davacı lehine tesis edilen ipotek bulunduğundan öncelikle ipoteğin paraya çevrilmesi yoluyla icra takibi yapılacağını, ipoteklerin kefaletinde teminatı olduğunu, asıl borçluya ait tüm def'ilerin müvekkili yönünden de geçerli bulunduğunu, davacı ile müvekkili arasındaki kefalet ilişkisinin müteselsil kefalet değil, adi kefalet niteliğinde olduğunu, asıl borçlu hakkında takip yapılmadan kefillere başvurulamayacağını, rücu halinde de ancak kefile kendi payı oranında rücu edilebileceğini, davacı ile dava dışı asıl borçlu ve diğer kefiller arasında yeni taahhütname imzalanarak borcun yenilendiğini, takip konusu alacak nedeniyle ödemeler yapıldığını, faiz miktarının kabul edilemeyeceğini bildirerek davanın reddine karar verilmesini istemiştir.
 
@@ -123,6 +133,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 44. HD 2021/52 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/625238200)
+
 6101 Sayılı Kanunun 5/2. maddesinde ''Türk Borçlar Kanunu ile hakdüşürücü süre veya özel bir zamanaşımı süresi ilk defa öngörülmüş olup da başlangıç tarihi itibariyle bu süre dolmuş ise, hak sahipleri Türk Borçlar Kanununun yürürlüğe girdiği tarihten başlayarak bir yıllık ek süreden yararlanırlar. Ancak bu ek süre, Türk Borçlar Kanununda öngörülen süreden daha uzun olamaz.'' şeklinde düzenleme yapılmıştır. Taraflar arasındaki sözleşmenin akdedildiği tarihte yürürlükte bulunan Mülga 818 Sayılı Borçlar Kanununda kefalet için herhangi bir süre öngörülmemiştir. Ancak 01.07.2012 tarihinde yürürlüğe giren Türk Borçlar Kanununda azami 10 yıllık sürenin getirilmiş olup bu düzenleme 6101 Sayılı Kanunun 5/2. maddesinde ifade edildiği şekilde ''ilk defa öngörülen'' süre niteliğindedir ve 10 yıllık sürenin sonunda kendiliğinden kalkacağı TBK 598/3. maddesinde açıkça ifade edilmiş olduğundan bu sürenin hakdüşürücü süre olarak kabul edilmesi hukuka uygun bir kabuldür. Davacı maddenin Anayasa'ya aykırı düzenleme içerdiği iddiasını öne sürmüştür.
 Ancak Anayasa Mahkemesi tarafından verilmiş bir iptal hükmü bulunmamaktadır.Türk Borçlar Kanunu' nun yürürlüğe girdiği 01.07.2012 tarihinden önce kefalet için öngörülen 10 yıllık sürenin dolduğu, 6101 Sayılı Kanunun 5/2. maddesinde Türk Borçlar Kanunu ile hakdüşürücü sürenin ilk defa öngörülmesi ve bu sürenin kanunun yürürlüğünden önce dolmuş olması halinde hak sahiplerine yürürlüğe girdiği tarihten itibaren başlayarak bir yıllık ek süreden yararlanabilme imkanının getirildiği, bu durumda TBK' nın 01.07.2012 tarihinde yürürlüğe girdiği ve bu tarihten itibaren hak sahiplerine bir yıllık sürenin tanındığı ve bu sürenin de 01.07.2013 tarihi itibariyle dolduğu anlaşılmaktadır.
 
@@ -131,6 +143,8 @@ Takibin 24/11/2014 tarihinde açıldığı, buna göre ek sürenin geçmesinden 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun İstanbul 5. Asliye Ticaret Mahkemesi'nin 29/05/2017 tarih ve 2015/1221 E., 2017/424 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2020/761 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/596150000)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, görülmekte olan davada yalnız ipotek veren aleyhine itirazın iptali davası açılmış olup, ayrıca davalı ipotek borçlusuna takipten önce ihtar çekilmemiş olması nedeniyle dava şartı bulunmadığından davanın usulden reddine karar verilmiştir.
 
@@ -144,6 +158,8 @@ Bu bağlamda ayrıca 'müteselsil borçlu'' ya da ''müteselsil kefil'' durumund
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun KABULÜNE; İstanbul 2. Asliye Ticaret Mahkemesi'nin 03/04/2018 Tarih 2016/1247 Esas - 2018/392 Karar sayılı hükmün HMK 'nun 353(1)a-4-6 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine" İstinaf yoluna başvuran davacı tarafından yatırılan 35 …
 
 ## İstanbul BAM 16. HD 2020/315 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570356600)
 
 …
 

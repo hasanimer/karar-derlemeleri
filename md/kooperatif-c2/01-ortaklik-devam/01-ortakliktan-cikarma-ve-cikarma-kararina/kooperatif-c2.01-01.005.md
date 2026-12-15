@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2020/1065 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588852400)
+
 Mahkemece kesin süre içerisinde gider avansının yatırılmaması sebebiyle asıl davanın usulden reddine dair verilen karar, asıl davada davacı vekilinin temyizi üzerine Dairemizce bozularak, mahkemece uyulan bozma ilamı ve tüm dosya kapsamına göre; davacı tarafça üyelikten çıkarılması sebebiyle davalının kendisinin ve üyeliği devraldığı ... tarafından yatırılan aidatların ödenmemesi sebebiyle davacı aleyhine icra takibine girişildiği, davalının 29.06.2007 tarihli noter ihtarnamesi ile ihraç edildiği, davalının üyeliğine ilişkin masraf hissesi düşürüldükten sonra davacı kooperatiften 20.929,15 TL aidat iade hakkı mevcut ise de, davalının bu alacağının 28.07.2009 tarihinde muaccel hale geldiği ve bu sebeple takip tarihi itibariyle davalının davacıdan muaccel bir alacağının bulunmadığı gerekçesiyle, asıl ve birleşen davanın kabulüne, takipten sonra davacı kooperatif tarafından icra dosyasına yatırılan 59.590 TL'nin davalıdan tahsiline, davalının kötüniyetli takip yapmış olduğu ispatlanamadığından kötüniyet tazminatının reddine karar verilmiştir.
 
 …
@@ -31,6 +33,8 @@ Gerek 1163 Sayılı Kooperatifler Kanunu'nun 17. maddesi, gerekse Kooperatif Ana
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl-birleşen davada davalı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle asıl-birleşen davada davalı vekilinin temyiz itirazlarının kabulü ile asıl ve birleşen dava yönünden hükmün asıl-birleşen davada davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2019/5063 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/554565300)
 
 Davacılar vekili, davalı kooperatif yönetim kurulunun 04.08.2014 tarihli kararı ile anasözleşmenin 14/5 maddesine dayalı olarak davacıların kooperatif ortaklığından çıkarıldıklarını, bahsi geçen kararın kötüniyetli ve hukuka aykırı olduğunu ileri sürerek, ortaklıktan çıkarma kararının iptalini talep ve dava etmiştir.
 
@@ -50,6 +54,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlar�
 
 ## Yargıtay 23. HD 2019/4803 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/561663000)
+
 Davalı vekili, davacının aidat borcunu ödememesi sebebiyle birinci ve ikinci ihtarnamenin gönderildiğini, bilahare davacının yönetim kurulu kararı ile üyelikten ihraç edildiğini, üç aylık hak düşürücü süre içinde itiraz edilmediğinden kararın kesinleştiğini savunarak, davanın reddini istemiştir.
 
 Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davacıya gönderilen ihraç kararının 30.11.2004 tarihinde tebliğ edildiği, davanın ise 10.08.2009 tarihinde açıldığı, Kooperatifler Kanunu'nun 16. maddesinde belirtilen üç aylık hak düşürücü sürenin fazlası ile geçtiği, her ne kadar davacı ihraç kararından haberdar olmadığını savunmuş ise de; 5 yıl ve daha uzun süredir hiçbir genel kurula katılmadığı ve aidat ödemeyip başka şekilde de kooperatifle ilişki kurmadığının anlaşıldığı, dava açmasının Medeni Kanun'un 2.maddesindeki iyiniyet ilkesi ile bağdaşmadığı, dolayısıyla ihraç kararı kesinleştiği, davalı vekilinin 21.02.2011 tarihli beyanı ile 472,24 TL üzerinden çıkma payı borcunu kabul ettiği gerekçesiyle, ihraç kararının iptali isteminin reddine, 472,24 TL çıkma payı alacağının dava tarihinden itibaren yasal faizi ile davalıdan tahsiline karar verilmiştir.
@@ -65,6 +71,8 @@ Dava, kooperatif ortaklığından ihraç kararının iptali mümkün olmaz ise �
 SONUÇ: Yukarıda açıklanan nedenle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2019/4353 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/547679400)
 
 Davacı vekili, müvekkilinin 28.09.2010 tarihinden itibaren üyesi olduğu davalı yapı ortaklığından 23.08.2013 tarihli yönetim kurulu kararıyla haksız yere ihraç edildiğini, kararın 28.08.2013 tarihinde noter aracılığıyla kendilerine tebliğ edildiğini, müvekkilinin davalı yapı ortaklığından satın aldığı 4 dairenin parasal yükümlülüğünü yerine getirdiği halde diğer davalı ...'un hiçbir hukuki dayanak olmadan müvekkilinin aldığı dairelerin tapusunu vermediği gibi 70.000,00 TL para talep ettiğini ileri sürerek müvekkili hakkında haksız yere alınmış üyelikten ihraç kararının iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -84,9 +92,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalılar vekilinin tüm temyiz itiraz
 
 ## Yargıtay 23. HD 2019/4312 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/535552300)
+
 Davacılar ayrı ayrı davalı kooperatif üyesi olup, aralarında ihtiyari dava arkadaşlığı bulunmaktadır. İhtiyari dava arkadaşlığı halinde ise hüküm, harç ve yargılama giderinin ayrı ayrı karara bağlanması gerekir. Davacılar vekilinin verilen hükümle ilgili davacılar adına temyiz talebinde bulunduğuna, bir temyiz harcı yatırıldığına göre temyiz harcının hangi davacı tarafından yatırıldığının belirlenmesi, temyiz harcını yatırmayan davacılara ilişkin temyiz harcının yatırılması için 1086 Sayılı HUMK\`nın 434/3. maddesi uyarınca muhtıra çıkarılması, sonucuna göre gerektiğinde dosyanın temyiz incelemesi yapılmak üzere Dairemize gönderilmesi ya da 1086 Sayılı HUMK’nın 432/4. maddesi uyarınca mahkemece bir karar verilmesi, …
 
 ## Yargıtay 14. HD 2019/4161 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/524459500)
 
 Dava, davacı köyün ormandan kesim hakkına dayalı elatmanın önlenmesi istemine ilişkindir.
 
@@ -112,6 +124,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme istem
 
 ## Yargıtay 23. HD 2019/1928 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/506300700)
+
 1163 Sayılı Kanunun 27. maddesine göre "İlk isteğe uymayan ve ikinci istemden sonra da bir ay içinde yükümlerini yerine getirmeyenlerin ortaklığı kendiliğinden düşer." hükmü mevcuttur. Her ne kadar davalı kooperatiin ana sözleşmesinde bu süre 30 gün olarak belirlenmiş ise de sözleşme kanuna aykırı olamayacağından yükümlülüğün 1 ay içinde yerine getirilmesi zorunludur. Tebligat yapılan ayın "31" gün çektiği nazara alındığından kanunun amir hükmüne aykırı davranıldığı sabittir. Bu ihtarnamelere dayanılarak ihraç kararı verilmesi doğru değildir. Bu nedenle davanın kabulüne karar verilmesi gerekirken reddi doğru görülmemiş olup Dairemizin 10.05.2017 tarihli, 2015/7050 Esas, 2017/1422 Karar sayılı onama kararının kaldırılarak kararın bozulmasına karar vermek gerekmiştir.
 
 …
@@ -119,6 +133,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme istem
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme talebinin kabulü ile Dairemizin 10.05.2017 tarihli, 2015/7050 Esas, 2017/1422 Karar sayılı onama kararının kaldırılarak yukarıdaki gerekçeler ile kararın BOZULMASINA …
 
 ## Yargıtay 23. HD 2019/1243 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499297800)
 
 Davacı vekili; müvekkilinin davalı kooperatifin ortağı olduğunu ve ... .... Noterliği .../04/2004 tarihli 06354 yevmiye nolu Kura Tespit Tutanağına göre kooperatife ait ... köyü 124 ada, 168 parsel de kain inşaatın blok giriş, C/... nolu zemin kat bağımsız bölümün pay sahibi olduğunu, müvekkilinin kooperatife borcu olduğundan bahisle yönetim kurulu kararı ile kooperatif üyeliğinden ihraç edildiğini bu kararın iptali için ... .... Asliye Ticaret Mahkemesi 2013/224 esas (....
 
@@ -140,6 +156,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı kooperatifin temyiz itirazları
 
 ## Yargıtay 23. HD 2019/1162 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/495723700)
+
 Davacılar vekili, müvekkilin davalı kooperatifin üyesi olduğunu, davalı kooperatifin 10/074/2015 tarihli olağanüstü genel kurul kararının .......tarihli ve 2363 yevmiye sayılı bildirimi ile 23/07/2015 tarihinde müvekkil tarafından tebellüğ edildiğini, karar uyarınca müvekkil davalı kooperatifin ortaklığından çıkarıldığını, söz konusu genel kurul kararında Kooperatif Kanunu'nun 16.maddesine aykırı olarak müvekkilin ortaklıktan çıkarılmasına ilişkin herhangi gerekçe bulunmadığını, müvekkiline tebliğ edilen yönetim kurulunun 24/06/2015 tarihli ve 139 nolu karar içeriğinin gerçek dışı olduğunu ileri sürerek davalı kooperatiften üyelikten ihraç kararının iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili; davacının kooperatif ortaklığından çıkarılmasının kooperatif ana sözleşmesinde gösterilen sebep ve prosedürlere ve Kooperatifler Kanunu'nun 16.maddesinde belirtilen yönteme uygun olarak yapıldığını, kooperatif ana sözleşmesi incelendiğinde görüleceği üzere kooperatif menfaatlere ve ortaklık sıfatı ile bağdaşmayan iş ve işlemlerde bulunan ortakların yönetim kurulunu teklifi ve genel kurul kararı ile ortaklıktan çıkarılmalarının mümkün olduğunu, davacı yönetim kurulu üyeliğinden istifasının ardından da kooperatif aleyhine asılsız söylemler ile kooperatif tüzel kişiliğini ve diğer yöneticilerin zan altında bırakıcı tavırlar içine girdiğini, hatta bu durumdan rahatsız olan kooperatif denetçileri ... ve ... de denetçilik görevlerinden istifa ettiklerini, savunarak davanın reddine karar verilmesini talep etmiştir.
@@ -159,6 +177,8 @@ Somut olayda da, davalı kooperatif tarafından davacıya, kooperatif aleyhine y
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2019/724 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/485736200)
 
 Davacı vekili, davacının 12.09.2011 tarihinde noter aracılığıyla kooperatif üyeliğinden istifa ettiğini, ayrıca 2004 yılından istifa ettiği tarihe kadar yönetim kurulu üyeliği yaptığını, müvekkilinin kooperatif hissesine ait tüm aidat ödemelerini eksiksiz olarak yerine getirdiğini, istifa etmesinden bu yana ödemiş olduğu aidatların ve görevi süresince huzur haklarının kooperatif tarafından müvekkiline ödenmediğini ileri sürerek şimdilik 45.000,00 TL'nin yasal faiziyle birlikte davalı kooperatiften tahsiline karar verilmesini talep ve dava etmiş, 29.12.2015 tarihli ıslah dilekçesiyle müddeabihin değerini 81.801,98 TL'ye çıkarmıştır.
 
@@ -180,6 +200,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin
 
 ## Yargıtay 23. HD 2019/708 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/485798500)
+
 Davacı vekili, müvekkilinin davalı kooperatif üyesi iken kooperatif ana sözleşmesinin 5. maddesinde yer alan şartı taşımadığı gerekçesi ile kooperatif üyeliğinden çıkarıldığını, çıkarma kararının usul ve yasaya aykırı olduğunu, ortakların ana sözleşmede açıkça gösterilmeyen sebeplerle ortaklıktan çıkarılamayacağını, davacıya karşı yapılan bir noter taahhütlü yada posta tebliği bulunmadığını, çıkarılma kararının usulen hatalı olduğunu ileri sürerek davacının davalı kooperatif üyeliğinden çıkarılma kararının iptalini talep ve dava etmiştir.
 
 Davalı davanın reddini talep etmiştir.
@@ -196,6 +218,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, (1) numaralı bentte açıklanan neden
 
 ## Yargıtay 23. HD 2019/421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/481340500)
+
 Davacı vekili, müvekkilinin davalı kooperatiften 22.12.2005 tarihli sözleşme ile bedelini ödeyerek bir daire aldığını, ancak kooperatifçe 12.05.2006 tarihli yazıyla müvekkiline daire alım sözleşmesinin iptal edildiğinin ve müvekkilinin ödemiş olduğu paraların aidat olarak kabul edileceğinin bildirildiğini, müvekkilin bu dairenin parasının tamamını ödeyerek anahtar teslimi olarak satın aldığını ileri sürerek dairenin teslimini mümkün olmadığı takdirde değerinin ödetilmesini, birleşen davada ise davacının kooperatiften anahtar teslimi daire satın aldığını, davalı kooperatif üyesi olmadığını, ancak yönetim kurulunun müvekkilini aidat ödemediği için ortaklıktan ihraç ettiğini ileri sürerek ihraç kararının iptalini talep ve dava etmiştir.
 
 Davalı vekili, davacının kooperatife daha önceki dönemde de üye olduğunu, kooperatifte yönetim kurulu başkanlığı ve üyeliği yaptığını, hatta kooperatif aleyhine (D) blok inşaatını yaptığını iddia eden ... Ltd.
@@ -211,6 +235,8 @@ Birleşen dava yönünden; Birleşen dava ihraç kararının iptaline ilişkindi
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl davada davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan asıl dava yönünden verilen hükmün ONANMASINA …
 
 ## Yargıtay 23. HD 2019/420 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/477987900)
 
 Davacı vekili, davacıların kooperatif üyesi olan miras bırakanı ...'in davalı kooperatifçe yaptırılan 12 no.lu daireyi resmen ve fiilen teslim aldıktan sonra vefat ettiğini, kooperatifin bina yapımında mimari proje dışına çıkmış olması nedeniyle tapunun alınamadığını, davalı kooperatifin 2004 yılında kötü niyetli olarak miras bırakanı üyelikten ihraç ettiğini, davalı kooperatifin ihraç kararının mahkeme kararıyla iptal edildiğini, davalı kooperatifçe ihraç kararının kesinleşmesi beklenmeden dairenin diğer davalılara tahsis edildiğini ileri sürerek davalılarının daireye müdahalenin men’ine, dava tarihinden geriye 5 yıllık dönem için ecrimisil bedelini dönem sonlarından işleyecek faizi ile davalılardan tahsilini talep ve dava etmiştir.
 
@@ -229,6 +255,8 @@ Dava, müdahalenin men’i ve ecrimisil istemine ilişkindir.
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı kooperatif vekilinin tüm, davacılar vekilinin sair temyiz itirazlarının reddine, (2) ve (3) numaralı bentte açıklanan nedenlerle hükmün davacılar yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2019/372 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490248700)
 
 Davacı, ... Köyü Tarımsal Kalkınma Kooperatifinin 11.07.2014 tarih 2014/3 sayılı kararıyla üyeliklerinin sonlandırıldığını, söz konusu 11.07.2014 tarih 2014/3 sayılı kararın alınmasına dayanak olan 30.06.2015 tarihli kooperatif genel kurul kararının ... Kaymakamlığı kararıyla iptal edildiğini ileri sürerek ...
 
@@ -250,6 +278,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 12. HD 2018/11414 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/463803100)
+
 Alacaklı tarafından borçlu kooperatif hakkında ... olduğu üyelik aidatlarının iadesi için genel haciz yoluyla başlatılan ilamsız takipte borçlu kooperatifin borca itirazı üzerine alacaklı tarafından itirazın kaldırılması talebiyle icra mahkemesine başvurulduğu, mahkemece; İİK'nun 68. maddesi kapsamında itirazın kaldırılması talebinde bulunulması için gerekli koşulun oluşmadığı değerlendirilmekle mahkemenin görevsizliği sebebi ile HMK 114/1-c, 115/2 maddesi uyarınca davanın usulden reddine karar verildiği, alacaklı tarafından istinaf yoluna başvurulması üzerine ... Bölge Adliye Mahkemesi 23. Hukuk Dairesi'nin 23/06/2017 tarih ve 2017/777 E. 2017/1205 K. sayılı kararı ile istinaf başvurusu kısmen kabul edilerek hükümdeki görevsizliğe ilişkin kısımlar çıkarılmak ve bir kısım eklemeler yapılmak suretiyle kararın düzeltilmesine karar verildiği anlaşılmaktadır.
 
 …
@@ -257,6 +287,8 @@ Alacaklı tarafından borçlu kooperatif hakkında ... olduğu üyelik aidatlar�
 SONUÇ : Bölge Adliye Mahkemesi kararının yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca re'sen BOZULMASINA …
 
 ## Yargıtay 23. HD 2018/5265 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462373300)
 
 Davalı vekili, davacının ihraç kararını 01.08.2011 tarihinde aldığını ve üç aylık sürede davasını açmadığını, aidatlarını ödemediğini, kanuna uygun olarak ihtarnamelerin gönderilidğini, kuraların çekildiği yılda binaların bitmediğini ve ferdi mülkiyete geçilmediğini savunarak davanın reddini, yargılama giderleri ile avukatlık ücretinin karşı tarafa yükletilmesini istemiştir.
 

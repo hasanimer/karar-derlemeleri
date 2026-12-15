@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2016/6906 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/236963200)
+
 Davacı ..., 07.05.2013 tarihli dava dilekçesinde sınırlarını bildirdiği, ... mahallesinde bulunan bir parça tespit dışı taşınmazı imar ve ihya ettiğini, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğunu belirterek adına tescili istemiyle dava açmıştır. ..., 22.12.2014 havale dilekçe ile çekişmeli taşınmazın TMK'nın 713/6. maddesi uyarınca ... adına tescilini istemiştir.
 
 Mahkemece, fen bilirkişi tarafından düzenlenen 29.01.2014 tarihli krokili raporda (A) ile işaretlenen 5.570,97 m2 yüzölçümündeki taşınmazın davacı adına tapuya tesciline karar verilmiş, hüküm davalılardan ... ve ... vekilleri tarafından temyiz edilmiştir.
@@ -39,6 +41,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davalılar ... vekili ve ... vekilinin
 
 ## Yargıtay 20. HD 2016/5468 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/235574700)
+
 Davacı gerçek kişi, dava dilekçesinde sınırlarını bildirdiği ... köyü köy içi mevkiinde bulunan yaklaşık olarak 1250,00 m² yüzölçümünde olan taşınmazın tapuda kayıtlı olmadığını, kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek Medenî Kanunun 713. maddesi hükmüne göre taşınmazın adına tescili istemiyle dava açmıştır. Mahkemece, davanın kısmen kabulüne ve bilirkişi heyetinin 15.12.2008 tarihli raporlarına ekli krokide (A) ile gösterilen 1332,24 m² bölümün ... köyü son parsel sayısı ile davacı gerçek kişi adına tapuya kayıt ve tesciline karar verilmiş, hüküm davalı ... ve ... Yönetimi tarafından esasa yönelik olarak, davacı gerçek kişi vekili tarafından ise katılma yoluyla vekalet ücretine yönelik olarak temyiz edilmesi üzerinde Dairece bozulmuştur.
 
 Yargıtay 20. Hukuk Dairesinin 28/06/2012 gün ve 2012/1595-9740 sayılı kararında özetle “Tescile konu taşınmaz, 1983 yılında yapılıp 1987 yılında ilân edilen kadastro çalışmasında tesbit dışı bırakılmıştır. Bu tür davaların başarıya ulaşabilmesi için imar ve ihya işleminin tamamlanmasından sonra en az 20 yıl süre ile koşullarına uygun olarak zilyet olunması gerekmektedir. Mahkemece, davacı lehine kazanma koşullarının oluştuğu gerekçesiyle yazılı şekilde kabul kararı verilmiş ise de, yapılan araştırma ve inceleme taşınmazın önceki ve şimdiki niteliğini belirlemekten uzak olduğu gibi hüküm vermeye de yeterli bulunmamaktadır. Bir arazinin kullanım süresi, niteliği ile üzerinde imar ve ihya işlemlerinin tamamlandığı tarihi en iyi belirleme yöntemi hava fotoğraflarıdır. Davacı, imar ve ihya olgusuna ve kazandırıcı zamanaşımı zilyetliğine dayandığına göre, imar ve ihya işleminin zilyetlikle kazanma koşullarının oluşup oluşmadığı eksiksiz olarak araştırılması gerekir.
@@ -50,6 +54,8 @@ Ayrıca, taşınmazın batı yönünde dere ile komşu olmasına rağmen jeolog 
 İncelenen dosya kapsamına, kararın dayandığı gerekçeye, uzman orman bilirkişi tarafından orman kadastrosuna, eski tarihli hava fotoğrafları ve memleket haritasına dayalı olarak yöntemine uygun biçimde yapılan inceleme ve araştırma sonucunda çekişmeli taşınmazın orman sayılmayan yerlerden olduğu anlaşıldığına ve adına tescil kararı verilen davacı yararına 3402 sayılı Kanunun 14. maddesinde yazılı kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu belirlenerek yazılı biçimde hüküm kurulmasında bir isabetsizlik bulunmadığına göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 20. HD 2016/3533 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/224121100)
 
 Davacılar, ... mahallesi, ... mevkiinde bulunan ve 11.10.1951 tarih 15 ve 17 sıra numaralı murisleri adına tapuda kayıtlı taşınmazların orman olmadığı halde 1990 yılında yapılan orman kadastrosu ile orman sınırları içine alındığını ileri sürerek, dava konusu taşınmazlar ile ilgili yapılan orman kadastrosunun iptali ve adlarına tapuya tescili istemiyle ayrı ayrı dava açmışlardır.
 
@@ -64,6 +70,8 @@ Mahkemece davalar birleştirildikten sonra davanın kabulüne ve 03.09.2004 tari
 İkinci bentde açıklanan nedenlerle; asıl ve birleşen dosya davacılarının krokide (A) ve (C) harfleriyle gösterilen bölümlere yönelik temyiz itirazlarının reddi ile hükmün ONANMASINA …
 
 ## Yargıtay 20. HD 2016/3081 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/194190500)
 
 Davacı gerçek kişilerin mahkemeye sunduğu 02/04/2008 havale tarihli dava dilekçesinde özetle; ... ilçesi, ... beldesi hudutları içinde bulunan 51,242,40 m²'lik taşınmazlarının kadastro çalışmaları sırasında 354 ada 18 sayılı parsel olarak adına tespit edildiğini belirterek, 354 ada 18 sayılı parsele yönelik kadastro tespitlerinin iptali ile adlarına tespit ve tescile karar verilmesini talep etmişlerdir.
 
@@ -80,6 +88,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 20. HD 2016/141 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/153192400)
+
 Mahkemece; TMK'nın 713. maddesinde aranan koşulların davacı yararına oluştuğu gerekçesiyle fen bilirkişi tarafından düzenlenen 09.06.2014 tarihli rapor ve krokide (A), (B) ve (C) harfleri ile işaretlenen sırasıyla 2.680,69 m2 - 2.309,29 m2 - 7.568,47 m2 yüzölçümündeki taşınmazların davacı Y.. A.. adına tapuya tesciline karar verilmiş, hüküm davalılardan Hazine tarafından temyiz edilmiştir.
 
 …
@@ -92,6 +102,8 @@ Dosyada orman tahdit haritası ve çalışma tutanakları bulunmadığından orm
 SONUÇ: Yukarıda açıklanan nedenlerle; davalı Hazine vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA 12/01/2016 günü oy birliği ile karar verildi.
 
 ## Yargıtay 20. HD 2015/12069 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/152432700)
 
 Davacı 04/12/1987 tarihli dava dilekçesinde özetle; Urla ilçesi, Yağcılar köyü, Ömeralı Boğazı mevkiinde kain sınırlarını dilekçesinde bildirdiği 20 yıldan fazla zilyedi bulunduğu yaklaşık 20 dönümlük arazisinin orman tahdidi içinde alındığını ileri sürerek kadastro tespitinin iptali ile taşınmazın adına tesciline karar verilmesini talep etmiştir.
 
@@ -106,10 +118,14 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacının temyiz itirazlarının kab
 
 ## Yargıtay 8. HD 2015/10495 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/152475100)
+
 Mahkeme tarafından yapılan nitelendirmeden de anlaşıldığı üzere taraflar arasındaki uyuşmazlık, 6831 sayılı Kanunun 2/B maddesi ile orman sınırları dışına çıkartılan, sonrasında 3083 sayılı kanun kapsamında 101 ada 281 parsel numarası ile davalıya tahsis edilmiş ise de mahkeme ilamı ile orman sınırları dışında kaldığı gerekçesi ile tapu kaydı iptal edilerek bir kısmı ifrazen 101 ada 338 parsel numarasında davalı mülkiyetinde bırakılan ve 3083 sayılı Kanuna göre ilanları da yaptırılan taşınmazın orman kadastro çalışmaları öncesi imar ihya edildiği ve orman sınırları dışına çıkartılması sebebiyle tahsis edilemeyeceği açıklanarak açılan tapu iptali ve tescil isteğine ilişkin bulunduğuna göre, Yargıtay Kanunu 14. maddesi uyarınca Yargıtay Birinci Başkanlık Kurulu'nun 19.01.2015 tarih 2015/8 sayılı Kararı ile hazırlanıp, 22.01.2015 tarihli ve 29244 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren hukuk dairelerine ilişkin iş bölümü uyarınca, hükme yöneltilen temyiz itirazlarının incelenmesi Yargıtay (16.) Hukuk Dairesi'nin görevine girmektedir.
 11 Nisan 2015 tarihi itibariyle Resmi Gazete'de yayımlanarak yürürlüğe giren 6644 Sayılı Kanun'un 2. maddesi ile değişik 2797 Sayılı Kanun'un 60. maddesinin 1. ve 3. fıkraları uyarınca dosyanın görevli daireyi belirlemek üzere HUKUK İŞBÖLÜMÜ İNCELEME KURULU'NA GÖNDERİLMESİNE, 08.05.2015 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 20. HD 2015/7591 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/130734500)
 
 Davacı ..., 25.04.2008 tarihli dilekçeyle, tapuda davalılar adına kayıtlı ... köyü 176 sayılı parselin tapu kaydının 3573 sayılı Kanun hükümlerin göre oluştuğu ve beyanlar hanesinde “3573 sayılı Kanun kapsamında olup, veriliş amacı dışında kullanılamaz, miras dahil bölünemez, veriliş tarihindeki yüzölçümü küçültülemez, aksi takdirde Hazinece geri alınır” şerhi yazıldığını, ... Bakanlığınca ortak yaptıkları çalışma sonunda parsel üzerine ev ve ahır yapıldığı ve bu şekilde 3573 sayılı Kanuna göre veriliş amacına aykırı olarak kullanıldığının tesbit edildiğini ileri sürerek, ... köyü 176 sayılı parselin tapu kaydının iptali ve ... adına tapuya tescili istemiyle dava açmıştır.
 
@@ -130,6 +146,8 @@ sağlanmalı, aynı ya da yakın orman sınır hatlarında, dava konusu edilen p
 
 ## Yargıtay 20. HD 2015/4854 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/201335000)
+
 Davacı ..., parsellerin kendisine ait olduğu, yararına kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu iddiasıyla, tesbitinin iptali ve adına tapuya tescilini istemiş, mahkemenin 14.07.2008 tarih ve 2007/259 - 527 sayılı davanın kısmen kabulüne, çekişmeli 300 ada 31 ve 63 sayılı parsellerin tesbitinin iptaline ve davacı ... adına tapuya tesciline, 300 ada 66 sayılı parselin ise tesbit gibi tapuya tesciline ilişkin kararı, davalı ve gerçek kişi tarafından temyiz edilmiş; Yargıtay 20.
 
 …
@@ -142,6 +160,8 @@ yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanununun 26. maddesi gere�
 Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usûl ve kanuna uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 20. HD 2015/2706 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/192549800)
 
 Mahkemece davacı ve karşı davalı ... ...
 
@@ -157,6 +177,8 @@ işaretli 93 m², 497 ada 2 sayılı parselin (A) harfiyle işaretli 273 m², 49
 
 ## Yargıtay 20. HD 2015/2699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/193902100)
+
 Davacı Hazine 19.10.2010 havale tarihli dilekçeyle; davalı ... adına tapuda kayıtlı olan... Köyü, 103 ada 453 sayılı parselin kazandırıcı zamanaşımı zilyetliği yoluyla edinilecek yerlerden olmadığını, davalı yararına zilyetlikle edinme koşullarının oluşmadığını ancak, genel kadastroda davalı gerçek kişi adına tespitinin itirazsız kesinleştiğini iddia ederek, davalı adına oluşan tapu kaydının iptali ve davalı adına tescili istemiyle dava açmıştır.
 
 Mahkemece davanın kabulüne, çekişmeli parselin tapu kaydının iptaline ve orman niteliğiyle Hazine adına tapuya tesciline karar verilmiş, hüküm davacı ...ve davalı gerçek kişi tarafından temyiz edilmekle, Yargıtay... Hukuk Dairesinin 09/10/2012 gün ve 2012/7729 E. - 11367 K. sayılı kararı ile bozulmuştur.
@@ -171,6 +193,8 @@ Ancak, bir yerin orman sayılan yerlerden olup olmadığı ile o yerin zilyetlik
 Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usûl ve kanuna uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 20. HD 2015/497 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/193607000)
 
 Davacı, dava dilekçesinde sınırlarını bildirdiği ... Köyünde bulunan taşınmazın, tapuda kayıtlı olmadığını, imar ve ihya yoluyla taşınmaz edinme koşullarının yararına oluştuğunu iddia ederek, Medenî Kanunun 713. maddesi hükmüne göre adına tescili istemiyle dava açmıştır.
 

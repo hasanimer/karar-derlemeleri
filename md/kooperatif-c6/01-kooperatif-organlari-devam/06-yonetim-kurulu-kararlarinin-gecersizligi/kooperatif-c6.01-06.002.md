@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2010/6816 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021733700)
+
 Davacı vekili, müvekkilinin davalı kooperatifin ortağı olduğunu,17.06.2001 tarihinde yapılan 2000 yılı olağan genel kurul toplantısına çağrıldığını, hazurun cetvelinde adına yer verildiğini, ancak daha sonraki genel kurullara çağrılmadığını, ortaklıktan istifa etmedikleri halde 18.05.2002 tarihli genel kurulda gıyaplarında müvekkili dahil 48 ortağın istifalarının kabul edildiği yönünde karar alındığını, müvekkiline usulünce yapılmış ihtar bulunmadığını, yasal olmayan şekilde ortaklıktan çıkarılmasından müvekkilinin 29.04.2006 tarihli genel kurula kadar haberi olmadığını ileri sürerek, müvekkilinin ortaklığının tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, genel kurul kararı ile ortak sayısının 30 ile sınırlandırıldığını, davacının dayandığı yönetim kurulu kararının toplantı ve karar nisabına uyulmadan iki kişi ile alındığını, davacının parasal edimini de yerine getirmediğini bu nedenle ortaklık sıfatı kazanmadığını, yönetim kurulu kararında adları geçen kişilerin dava dışı Evre Konut Yapı Kooperatifi’nin ortağı olduklarını, ödemelerini o kooperatife yaptıklarını savunarak, davanın reddini istemiştir.
@@ -37,6 +39,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin tüm temyiz itirazlar
 
 ## Yargıtay 16. HD 2009/3679 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867091800)
+
 Davacı vekili, müvekkili kooperatifin önceki yönetimi tarafından usul ve yasaya aykırı olarak alınan yönetim kurulu kararları ile davalıların kooperatife üye yapıldığını ileri sürerek, davalıların üyeliklerine ilişkin yönetim kurulu kararların iptalini, davalıların üye olmadıklarının tespitini, taşınmazlara el atmanın önlenmesini, kooperatife teslimini ve haksız kullanım nedeniyle belirlenen ecri misil miktarının temerrüt faiziyle davalılardan tahsilini talep ve dava etmiştir. Davalı ... vekili, müvekkilinin usulüne uygun olarak kooperatif üyesi olduğunu, üyeliğinin devam ettiğini ve kooperatif ile aralarındaki işlemlerin yasal olduğunu savunmuştur. Davalı ... , kendisine başka ödeme yapılmayacağının bildirildiğini, diğer masraflar için ödemeler yaptığını savunmuştur.
 
 …
@@ -48,6 +52,8 @@ Bu açıklamalar ışığında somut olaya döndüğümüzde; karar iptali ve ü
 Ayrıca bu karar ile, davalının artık kooperatif üyesi olmadığı, dolayısıyla dava konusu olmadığı halde genel kurul kararının doğru bir karar olduğu kabul edilmiştir. Oysa davalı hakkında 1163 sayılı Kooperatifler Kanunu ile ana sözleşme hükümlerinde belirtilen nedenlere göre yasada belirtilen prosedüre uygun alınmış ve kesinleşmiş bir ihraç kararı bulunmadıkça, kooperatif üyeliğine dayalı tahsis edilen taşınmaz hakkında el atmanın önlenmesine karar verilmesi mümkün değildir. Ayrıca, kooperatif genel kurulunun aldığı 04.07.2004 tarihli kararı da doğrudan kooperatif üyeliğini sona erdirecek nitelikte bir karar değildir. Davalı kooperatif üyeliğine kabul edilmiştir. Davalıya tahsis edilen taşınmazın projeye aykırı olması kooperatifin iç sorunudur. Davalının üyeliği, yalnızca ona tahsis edilen taşınmazın varlığına bağlı değildir. Üyelik ilişkisi tahsis edilecek taşınmazdan soyut bir sözleşme ilişkisidir.
 
 ## Yargıtay 11. HD 2007/10413 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16143800)
 
 Davacı, davalı kooperatif tarafından ihale ile satılan H Blok 3 numaralı ticari depoyu satın alıp, kooperatife ortak olduğunu, ancak kooperatifin 20.05.2005 tarihli ihtarı ile ortaklığının sona erdiği ve depo ile ilgili devir işleminin iptal edildiğinin bildirildiğini, kararın yasalara aykırı olduğunu ileri sürerek, kooperatif yönetim kurulunun 16.05.2005 gün ve 46 sayılı kararının iptaline karar verilmesini talep etmiştir.
 
@@ -75,6 +81,8 @@ Sonuç: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Sakarya BAM 7. HD 2025/1040 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153721800)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin, davalı kooperatifin üyesi ve ortağı olduğunu, davalı kooperatifin 09.09.2022 tarihli Yönetim Kurulu Kararıyla müvekkilinin, Kooperatif İç Tüzüğündeki 18. Maddeyi ihlal ettiği iddiasıyla müvekkiline ait ... plakalı araca 45 gün boyunca iş vermeme cezası uygulandığını, söz konusu yönetim kurulu kararının hukuka aykırılık teşkil ettiğini, Gebze Darıca Motorlu Taşıyıcılar Kooperatif İç Tüzüğünün 18. Maddesi şöyledir; "KOOPERATİF ÜYELERİ, Yönetim Kuruluna ve Kooperatif çalışanlarına karşı aşağılayıcı ve hakarette kesinlikle bulunamazlar.
 
 …
@@ -100,6 +108,8 @@ Uyuşmazlığa konu kooperatif iç tüzüğünün 18.maddesi; "Kooperatif üyele
 
 ## Sakarya BAM 7. HD 2025/774 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140280000)
+
 Davalı cevap dilekçesinde özetle; alınan kararın ve yapılan işlemin sözleşmeye uygun olduğunu, eşitlik ilkesine aykırı olmadığını, davacı ...'nin o tarihte fiilen bir aracı bulunmadığından ve diğer davacılarında fiilen çalışmadığından davacılara mazot desteği yapılmamasının eşitliğe aykırılık oluşturmadığını, nispi eşitliğin nazara alındığını, satılan araçların kooperatifin aktifinin %75'ini oluşturmadığından genel kurul kararının gerekli olmadığını, davanın hak düşürücü süre içerisinde açılmadığını belirterek davanın reddini talep etmiştir.
 
 …
@@ -123,6 +133,8 @@ Davalı kooperatif yönetim kurulu tarafından satılan araçlara ilişkin bedel
 
 ## İstanbul BAM 45. HD 2025/235 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120260500)
+
 İstinaf kanun yolu başvurusuna konu edilen karar hakkında inceleme; 6100 sayılı Kanunun 341 nci maddesi uyarınca istinaf kanun yolu açık olan davadaki yasal şartları taşıyan istinaf incelemesi, 6100 sayılı Kanunun 355 nci maddesi uyarınca resen gözetilen kamu düzenine aykırılık halleri dışında, taraflarca yargılama aşamasında ileri sürülen iddia ve savunma kapsamında kalan ve istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılmıştır. Dava, yargılamanın iadesi istemine ilişkindir. 6100 sayılı Kanunun İnceleyecek mahkeme ve teminat başlıklı 378 inci maddesinin birinci fıkrası:" Yargılamanın iadesi talebini içeren dilekçe, kararı veren mahkemece incelenir." şeklindedir. Yargılamanın iadesi bir dava olarak dilekçe ile iptali istenen hükmü veren mahkemeden istenir. Dava dilekçesinde aranan koşulların bu dilekçede de bulunması ve mahkemede yeni bir dava gibi esas numarası verilmesi gerekir. Hükmü veren (vermiş olan) mahkemenin idari veya kanuni bir tasarrufla kaldırılmış veya işin esası ile ilgili karar vermek görevinin değiştirilmesi durumunda bunun yerine geçen mahkemeye başvurmak gerekir (Medeni Usul Hukuku El Kitabı, Prof. Dr. Baki Kuru, Av. Burak Aydın, C.II, S.1551).
 Yargılamanın iadesi talebi, yargılamanın iadesi istenilen davanın devamı niteliğinde olmayıp yeni bir davadır. Dava şartlarının da öncelikle incelenmesi gerektir. 6100 sayılı Kanunun 114 üncü maddesinde dava şartları tek tek sayılmış olup, dava şartları davanın esası hakkında inceleme yapılabilmesi ve karar verilebilmesi için varlığı veya yokluğu mutlaka gerekli olan şartlardır. Mahkeme, dava şartlarının mevcut olup olmadığını re'sen belirleyecektir. 6100 sayılı Kanunun 1 inci maddesinde:"Mahkemelerin görevi, ancak kanunla düzenlenir. Göreve ilişkin kurallar, kamu düzenindendir." hükmü yer almaktadır. Aynı Kanunun 114 üncü maddesinin birinci fıkrasının (c) bendi uyarınca "Mahkemenin görevli olması" dava şartlarından olup, 138 inci maddesi dikkate alınarak dava şartlarının öncelikle karara bağlanması gerekmektedir. 6100 sayılı Kanunun 115 inci maddesinde ise: "Mahkeme, dava şartlarının mevcut olup olmadığını, davanın her aşamasında kendiliğinden araştırır. Taraflar da dava şartı noksanlığını her zaman ileri sürebilirler. Mahkeme, dava şartı noksanlığını tespit ederse davanın usulden reddine karar verir..." düzenlemesi yer almaktadır.
 Somut olayda yargılamanın iadesi istemine konu kooperatif üyeliğinden ihraca ilişkin yönetim kurulu kararının iptali istemine ilişkin davada İstanbul 5. Asliye Ticaret Mahkemesinin 16.02.2017 tarih 2016/524 E., 2017/79 K. davacının davasının kabulüne, davalı kooperatifin 28.03.2016 tarih, 800 sayılı davacının kooperatif üyeliğinden çıkarılmasına dair yönetim kurulu kararının iptaline dair kararı verildiği, davalı tarafça kararın istinaf edilmesi üzerine İstanbul Bölge Adliye Mahkemesi 17. Hukuk Dairesinin 19.10.2017 tarih 2017/1043 E., 2017/1627 K. sayılı kararı ile davalı vekilinin istinaf taleplerinin kabulüne, İstanbul 5. Asliye Ticaret Mahkemesinin 16/02/2017 Tarih ve 2016/524 E. 2017/79 K. sayılı kararının kaldırılmasına, davanın reddine karar verildiği, davacı tarafça kararın temyiz edilmesi üzerine Yargıtay 23. Hukuk Dairesinin 02.11.2020 tarih ve 2017/3043 E., 2020/3352 K. Sayılı ilamı ile hükmün onanmasına dair kesin olarak karar verildiği anlaşılmıştır. Yukarıda değinilen kanun hükmü ışığında yargılamanın iadesi talebini içeren dilekçenin, yargılamanın yenilenmesi talebine dayanak davada yeniden esas hakkında kararı veren İstanbul Bölge Adliye Mahkemesi 17.
@@ -131,6 +143,8 @@ Hukuk Dairesince incelenip karar bağlanması gerekmekte iken İlk Derece Mahkem
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin istinaf başvurusunun sair istinaf sebepler incelenmeksizin KABULÜ ile İstanbul 5. Asliye Ticaret Mahkemenin 2021/3 E. 2021/374 K. sayılı 29/04/2021 tarihli kararının 6100 sayılı HMK'nun 353/1.a.3 bendi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2024/625 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041159300)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''... taraflara usulüne uygun tahsis yapılmadığı ,ferdileştirme işleminin de yapılmadığı, bu hali ile üstün hak sahibinin kim olduğu noktasında değerlendirme yapılması gerektiği, Dava konusu yerin davacının kullanımda olduğu aynı zamanda da davalı adına Mahkeme ilamı ile tescilin yapıldığı anlaşılmaktadır, Mahkememizce her ne kadar davacı adına yönetim kurulu kararı ile tahsis yapılıp anılan daire davacının kullanımına verilmiş ise de bu tahsisin Ana sözleşmeye uygun yapılmadığı ,kaldı ki davalının 1997 tarihinde kooperatife üye olduğu ve tahsise ilişkin herhangi bir kararın da dosya arasında yer almadığı, davacının 2001 yılında kooperatife üye olduğu , her ikisinin de kooperatife güven duyarak hareket etttikleri ,eşitlik ilkesi uyarınca da öncelikli tahsis hakkının bu hal ile davalı tarafta olması gerektiği aksi muhalifinden somut olay açısından hakkaniyet ilkesine aykırı olacağı ,dava konusu yerin salt davacının fiili kullanımda olmasının ve de gelir/giderlere yönelik bir kısım ödemeler yapmasının kooperatif ile iç ilişkisi kapsamında ayrıca değerlendirilmesi gereken ve de davacıya üstün hak sağlamayan durum olarak nitelendirildiği, bu hali
 ile davacının ...
@@ -171,6 +185,8 @@ Yönetim kurulu kararı ortak yönünden haksız eylem niteliğinde ise, yöneti
 2-6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince ALANYA ASLİYE TİCARET MAHKEMESİ'nin 04/05/2023 tarih ve ... Esas ... Karar sayılı kararının KALDIRILMASINA …
 
 ## Gaziantep BAM 11. HD 2023/1380 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975272800)
 
 Dava hukuki niteliği itibariyle, yapı kooperatifi genel kurul kararlarının iptali istemine ilişkindir.
 

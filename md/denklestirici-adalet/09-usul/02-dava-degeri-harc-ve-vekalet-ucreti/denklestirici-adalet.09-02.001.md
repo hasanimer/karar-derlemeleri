@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2024/4279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144071000)
+
 Davalı vekili, davaların reddini istemiştir.
 
 …
@@ -35,6 +37,8 @@ Davacılar; davalının "protokol" başlıklı adi yazılı, henüz inşa edilme
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/2361 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982015700)
 
 Davacı; 15.05.1991 tarihli sözleşmeyle davalıya ait olan 1172 ada 20 parseldeki 115 m² yüz ölçümlü taşınmazı 3.500.000,00 bedel ödeyerek satın aldığını, davalının tapunun hisseli olması nedeniyle tapular açıldığında hakkından feragat edeceğini aksi halde tüm masrafları ödeyeceğini taahhüt etttiğini, taşınmaz üzerine ev yaptığını, ... bulunduğu yerin tapuda bir başka kişi adına kaydedilmesi nedeniyle arsanın devrinin gerçekleşmediğini ileri sürerek; taşınmazın dava tarihi itibari ile tespit edilecek rayiç bedelinin yasal faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
@@ -52,6 +56,8 @@ Dairenin 23.01.2020 tarihli ve 2019/979 E., 2020/606 K. sayılı ilamıyla; dava
 Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 439 uncu maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 7. HD 2022/5720 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825058500)
 
 Dava, taşınmaz satış vaadi sözleşmesine dayalı tapu iptali ve tescil, ikinci kademede tazminat istemine ilişkindir.
 
@@ -71,6 +77,8 @@ Tahkikatın tamamlanıp sözlü yargılama yapıldığı sırada ıslah suretiyl
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenle davalı vekilinin temyiz itirazının reddine, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile HMK 373/1. maddesi gereğince temyiz olunan Bölge Adliye Mahkemesi kararının kaldırılmasına …
 
 ## Yargıtay 3. HD 2018/11537 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/463405100)
 
 Davacı ;davalı adına kayıtlı 338 ada 190 parsel sayılı taşınmazın 2.Normal Katındaki 2 No'lu meskenin arsa payını 1999 yılı sonunda 2.500,00 TL'ye satın aldığını; davalı ile aralarındaki anlaşmaya göre, dava konusu taşınmazın kat irtifakı projesinde 2.Normal Kat 2 No, olarak gözüken bağımsız bölümün inşaa edilip adına tapuda tescil yapılacağının kararlaştırıldığını; 2002 yılında tüm malzeme, işçilik bedelleri dahil toplamda ortalama 25.000,00 TL para harcayarak inşaatı tamamladığını buna rağmen, davalının taşınmazın tapusunu vermediğini ileri sürerek; dava konusu bağımsız bölümün tapusunun iptali ile adına tesciline; mümkün olmadığı takdirde, fazlaya ilişkin hakları saklı kalmak kaydıyla, belirsiz alacak olarak yapılacak keşifte belirlenecek dairenin rayiç bedelinin, dava tarihinden itibaren yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -94,6 +102,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenle davalının tüm, davacın�
 
 ## İstanbul BAM 43. HD 2025/80 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122742900)
+
 …
 
 :Dava; davacı ile davalı arasında yapılan kira, bayilik ve diğer sözleşmeler gereği davalıya kira ve bayilik ilişkisinin 15 yıl süreceği inancı ile kira bedeli, yatırım destek bedeli, işletme yardım bedeli ve sair ödemeler için yaptığı 1.297.601,61 TL ödemenin taraflar arasındaki sözleşmelerin ... Kurumu kararı gereği 18/09/2010 tarihinde sona ermesi nedeniyle bu tarihten sonraya ilişkin kısmının sebepsiz zenginleşme hükümlerince iadesi istemine ilişkindir.Davacı vekilince talep ettiği iadelerin ayrıntısı cevaba cevap dilekçesinde; davalıya ödenen 705.362,00 TL kira bedeli + 513.950 TL işletme yatırım destek bedeli (borç olarak) ve duran varlık inşaat yatırımı olarak 78.289.61 TL ödendiği, toplam 1.297.601,61 TL ödemenin bulunduğu, değişik tarihlerde yapılan bu ödemelere 18/09/2010 tarihine kadar yargıtay kararları ve denkleştirici adalet ilkesi uyarınca faiz işletildiği, toplam talebinin 1.341.074,09 olduğu açıklanmıştır. İlk derece mahkemesince 2011/204 E. 2017/1046 K.
@@ -104,6 +114,8 @@ Sayılı ilamı ile "Davanın kısmen kabul kısmen reddi ile, davacının kira 
 HÜKÜM:Yukarıda açıklanan nedenlerle:1-Davacı ve davalı vekilinin istinaf başvurularının HMK'nın 353(1)b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2024/776 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1032328100)
 
 Davalı ...
 
@@ -119,6 +131,8 @@ Somut olayda, davacı tarafından, adına kayıtlı olan ve davalı banka lehine
 gerekirken, mahkemece bu husus göz ardı edilerek davanın dava şartı yokluğundan reddine karar verilmesi doğru olmamıştır.
 
 ## İstanbul BAM 7. HD 2019/1277 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514827600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece "...Netice olarak davacı ile imzalanan intifa sözleşmesi sonrasında kurulan akaryakıt istasyonun dava dışı ...Petrol tarafından işletildiği, davacının arsasına yapılan akaryakıt istasyonunda kullanılan demirbaş ve sabit yatırımların sözleşme feshedildikten sonra sökülerek arsanın üzerine ....İş Merkezi yapıldığından davacının demirbaşlara ve sabit yatırımlara ödediği bedelin iadesine karar verilmiştir.İntifa süresi 20.12.2004- 10.12.2014 tarihleri arasında 10 yıllık dönem için belirlenmiş ve intifa bedeli 01.11.1999 tarihinde peşin olarak ödenmiştir.
 

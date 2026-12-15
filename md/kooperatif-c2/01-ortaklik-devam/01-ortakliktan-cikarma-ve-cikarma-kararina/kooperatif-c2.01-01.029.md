@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2024/1532 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088383500)
+
 8/1’deki şekil şartına uyulmamasının ortaklığa engel teşkil etmeyeceğinin kabul edilmesi gerektiğini beyan ederek, öncelikle davaya konu üyeliğin yerine başkaca üye kaydedilmemesi ve tahsis bedeli ödenmiş olan konutların 3.şahıslara tahsis edilmemesi ve keza satılmaması zımnında dava sonuna kadar ihtiyati tedbir konulmasına, netice itibariyle şayet müvekkili hakkında alınmış bir ihraç kararı var ise karar usul ve yasaya uygun olmadığı ve usulüne uygun olarak tebliğ edilmediği için ihraç kararının iptaline ve kooperatif üyesi olduğunun tespitine karar verilmesini talep ve dava etmiştir. Mahkemece; "...Bilindiği üzere ihtiyati tedbir kararı verilebilmesinin en önemli şartı bir ihtiyati tedbir sebebinin mevcut olmasıdır. Kanunda bu husus genel olarak düzenlenmiş, hâkime oldukça geniş bir takdir alanı bırakılmıştır. 6100 Sayılı Hukuk Muhakemeleri Kanununun 389/1. maddesinde "Mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hale geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından" söz etmektedir.
 Bu hüküm dikkate alındığında, mevcut durumun değişmesi halinde, hakkın elde edilmesinin önemli ölçüde zorlaşması, hakkın elde edilmesinin tamamen imkânsız hale gelmesi, gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğması tehlikesi varsa, ihtiyati tedbir sebebi var kabul edilecektir. Hâkim kararında somut sebep gösteremiyor, bunu en azından açıklayacak veya asgari ölçüde ikna edecek delil değerlendirmesi yapamıyor, yaklaşık ispat ölçüsünü yakalayamıyorsa tedbire karar vermemelidir. Ancak bu da hiçbir zaman tam bir ispat seviyesinde ispat şartına dönüşmemelidir. Kural olarak bir davada tarafların ileri sürdüğü iddia ve savunmaların ispatı için tahkikat yapılması ve delillerin toplanması gerekir. Hakim tüm delilleri inceleyip değerlendikten ve tam bir karara ulaştıktan sonra nihai kararını verir. Bu husus asıl davanın kabulü için geçerli olup, bu nedenle tam ispat aranır. İhtiyati tedbirlerde ise tam değil yaklaşık ispat yeterli olacağı 6100 Sayılı HMK'nın 390/3. maddesinde düzenlenmiştir.
 
@@ -30,6 +32,8 @@ Bu hüküm dikkate alındığında, mevcut durumun değişmesi halinde, hakkın 
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2024/1474 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060329100)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davacıların murisi ... hakkında davalı kooperatif genel kurulu tarafından 24/01/2015 tarihli toplantıda 12.gündem maddesi ile ihraç kararının kabulüne karar verildiği, usulüne uygun toplanmış genel kurul tarafından tesis edildiği için bu kararın "yok" hükmünde sayılamayacağı, ne var ki içeriği itibariyle ölü kişi hakkında alınması, mirasçılarına hiçbir bilgi verilmemesi, dayanağı ihtarnamelerin ve yönetim kurulu kararının varlığının ispat edilememesi nedeniyle- alınan genel kurul kararı emredici hukuk kurallarına (Koop.
 
@@ -44,6 +48,8 @@ Kooperatifi genel kurulu tarafından 24/01/2015 tarihli toplantıda 12.gündem m
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2024/1380 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083568900)
 
 Davalı kooperatif anasözleşmenin 14. maddesinin parasal yükümlülükler ile ilgili ihraç prosedürüne ilişkin 2. fıkrasında ise, ihraç kararı verilmeden önce parasal yükümlülüklerini 30 gün geciktiren ortakların noter aracılığıyla yapılacak ihtarı takip eden 10 gün içinde bu yükümlülükleri yerine getirmemeleri halinde ikinci kez ihtar edileceği, ikinci ihtarı takip eden bir ay içerisinde yükümlülükleri yerine getirmeyenlerin ihraç edileceği düzenlenmiştir. Belirtilen yasal düzenlemeler ve açıklamalar doğrultusunda somut olay değerlendirildiğinde; davacıların murisi ...'nin parasal yükümlülükleri yerine getirilmediğinden bahisle murisin kooperatif ortaklığından çıkarılmasına ilişkin kooperatif yönetim kurulunun 24/08/2006 tarih, 167 sayılı ihraç kararı, Kartal ...
 Noterliği'nin 28/08/2006 tarihli, .. yevmiye nolu ihtarna.mesi ekinde davacılar murisine 04/09/2006 tarihinde tebliğ edildiği, üç aylık hak düşürücü süre geçtikten sonra işbu davanın açıldığı görülmüştür.Kaldı ki bilirkişi marifetiyle kooperatif kayıtları incelenmiş olup davacıların murisi en son 2005 yılı faaliyetlerine ilişkin yapılan genel kurul hazirun cetvelinde isminin mevcut olduğu, takip eden yıllarda ise ortaklıktan çıkarılmasına bağlı olarak hazirun cetvellerinde adının yer almadığı ve 2018 yılında vefat ettiği anlaşılmıştır. TMK 2. Maddesinde, herkes haklarını kullanırken ve borçlarını yerine getirirken dürüstlük kuralına uymak zorunda olduğu, bu hakkın açıkça kötüye kullanılması hukuk düzeni tarafından korunmayacağı düzenlenmiştir. Emsal yargıtay kararlarında " düzenli aidat toplayan bir kooperatif ile uzun süre hiçbir ilişki kurulmaması, ödeme yükümlülüklerinin akıbetinin takip edilmemesi, genel kurullara çağrılmaması, ortaklık ilişkisini ortaya koyacak şekilde hiçbir işlem yapılmaması, üyeliğin sona erdiğinin zımmen kabul edildiği, diğer anlatımla üyelik haklarından zımmen vazgeçildiği, eylemli olarak ortaklıktan çıkma iradesini yansıttığı " ifade edilmiştir.
@@ -72,6 +78,8 @@ Buna göre mahkemece davanın kısmen kabulü ile 54.855,58 TL alacağın 21.02.
 
 ## Sakarya BAM 7. HD 2024/1338 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073470600)
+
 Davacı vekili dava dilekçesinde özetle; davacının, davalı kooperatife üye olduğunu ve aidat ödemek suretiyle davalı kooperatiften bir daire sahibi olmak istediğini, ödemelerini düzenli olarak gerçekleştirdiğini, davalı kooperatif tarafından davacıya 26/01/2005 tarihinde Körfez 3.
 
 …
@@ -94,6 +102,8 @@ Kaldırma kararında “c-Bundan sonra yukarıda (a) maddesinde bulunan değerde
 
 ## Sakarya BAM 7. HD 2024/1328 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074655800)
+
 Davalı vekili cevap dilekçesinde özetle; davalı kooperatif tarafından kanun maddesi ve ana sözleşmesinde öngörülen çıkarma hükümlerine göre aidat borçlarını uzun bir süredir ödemeyen davacı ...'ye önce Gölcük 3. Noterliği'nin 04/07/2022 tarih ve 5719 yev sayılı ihtarnamesi ile aidat borçlarını 10 gün içerisinde ödemesi için ihtarname gönderildiğini, bu ihtarnamenin 07/07/2022 tarihinde tebliğ edildiğini, birinci ihtarnameye rağmen parasal yükümlülüklerini yerine getirmeyen davcıya bu sefer de Gölcük 3.
 
 …
@@ -111,6 +121,8 @@ Noterliği'nin 05719 yevmiye nolu 04.07.2022 tarihli ihtarnamede yukarıda da iz
 
 ## İstanbul BAM 45. HD 2024/1279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1077458300)
+
 Dava, kooperatif üyeliğinin tespiti ile kooperatife sahte olarak üye kaydedilen kişilerin üyeliklerinin iptali istemine ilişkindir.
 
 …
@@ -126,6 +138,8 @@ Bunların ve yedeklerinin kooperatif ortağı olmaları şarttır..." düzenleme
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davacılar vekilinin istinaf başvurusunun HMK'nın 352/1.c bendi uyarınca USULDEN REDDİNE,2-Davalı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2024/1217 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073798900)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, yargılama sırasında alınan bilirkişi raporları kararda özetlenerek, devamında "...Davalı tarafından gönderilen 11/11/2020 tarihli cevabi yazı ile davacının istifası kabul edildiğinden kooperatif üyeliğinin sona ermiş olduğu bildirilmiş ise de; davacı vekilince istifa dilekçesinin sahte olduğu savunulmuş, 21/10/2020 tarihli celsede davalı vekilince de istifa dilekçesinin aslı bulunamadığı beyan edildiğinden, davalı vekilinin davacının üyeliğinin sona ermiş olduğuna ilişkin savunması yerinde görülmemiştir. 1163 sayılı kanunun 23.
 
@@ -164,6 +178,8 @@ Esas sayılı dosyası ile açılan hukuken kooperatif olmadığının tespiti, 
 Esas sayılı dosyasının davacıları ile aynı protokolü imzalayan davalının da tercihli üye olduğunun, davacı kooperatifin aidat ödenmesine ilişkin 30/06/2012, 12/06/2013, 23/06/2014 ve 02/05/2019 tarihli genel kurul kararlarının tercihli üyeleri bağlamayacağının kabulü gerekir. Mahkemece davanın ve takibin dayanağı olarak gösterilen 12/06/2013 tarihli genel kurul kararının davacıyı bağlamayacağı, anılan genel kurul kararına dayanılarak davacıdan aidat talep edilemeyeceği gözetilerek davanın reddine karar verilmesi usul ve yasaya uygun olduğundan ilk derece mahkemesi kararına karşı davacının istinaf başvuru talebinin HMK'nın 353/1.b.1 maddesi gereğince esastan reddine ilişkin aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 45. HD 2024/685 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029923700)
 
 Yönetim Kurulu, genel kurulca kararlaştırılan sayının üzerinde ortak kaydedemez. (Ek dördüncü fıkra:21/10/2021-7339/1 md.) Kamu kaynaklarından desteklenen kredilere kefil olan kooperatifler ile kamu kaynaklı tarımsal desteklemelere aracılık yapan kooperatiflerde, yönetim kurulu anasözleşmede belirtilen şartları taşıyanları ortaklığa kabulden kaçınamaz." "Ortaklıktan Çıkmayı Kabulden Kaçınma" başlıklı 13.maddesinde; "Yönetim kurulu, anasözleşmeye uygun olarak yapılacak isteğe rağmen, bir ortağın kooperatiften istifasını kabulden kaçınacak olursa, ortak çıkma dileğini noter aracılığı ile kooperatife bildirir. Bildiri tarihinden itibaren çıkma gerçekleşir.""Ortağın Ölümü Ve Ortaklığın Devri" başlıklı 14.maddesinin 3.fıkrasında; "Ortaklık devredilebilir. Yönetim kurulu, ortaklığı devralan kişinin ortaklık niteliklerini taşıması halinde, bu kişiyi ortaklığa kabul eder." "Ortaklıktan Çıkarılma Esasları Ve İtiraz" başlıklı 16.maddesinde; "Kooperatif ortaklığından çıkarılmayı gerektiren sebepler anasözleşmede açıkça gösterilir. Ortaklar anasözleşmede açıkça gösterilmeyen sebeplerle ortaklıktan çıkarılamazlar.
 Ortaklıktan çıkarılmaya yönetim kurulunun teklifi ile genel kurulca karar verilir. Anasözleşme,çıkarılanın genel kurula başvurma hakkı saklı kalmak üzere, bu hususta yönetim kurulunu da yetkili kılabilir. Çıkarılma kararı gerekçeli olarak tutanağa geçirileceği gibi, ortaklar defterine de yazılır. Kararın onaylı örneği,çıkarılan ortağa tebliğ edilmek üzere, on gün içinde notere tevdi edilir. Bu ortak tebliğ tarihinden itibaren üç ay içinde itiraz davası açabilir. Tebliğ edilen karar, yönetim kurulunca verilmiş ise ortak, üç aylık süre içinde genel kurula da itiraz edebilir. Bu itiraz, ilk toplanacak genel kurula sunulmak üzere, yönetim kuruluna noter aracılığı ile tebliğ ettirilecek bir yazı ile yapılır. Genel kurula itiraz edildiği takdirde, yönetim kurulunun çıkarma kararı aleyhine itiraz davası açılamaz. İtiraz üzerine genel kurulca verilecek karara karşı itiraz davası hakkı saklıdır. Üç aylık süre içinde,genel kurula veya mahkemeye başvurmak suretiyle itiraz edilmeyen çıkarılma kararları kesinleşir.

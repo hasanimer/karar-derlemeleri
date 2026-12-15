@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Sakarya BAM 7. HD 2025/1949 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179050400)
+
 İlk derece mahkemesince 30/06/2025 tarihli ara karar ile; " ... Davacı vekilinin ihtiyati tedbir talebinin reddine ...
 
 …
@@ -62,6 +64,8 @@ Davacılar istinaf dilekçesi ile; davaya konu genel kurulda alınan tüm kararl
 
 ## İstanbul BAM 17. HD 2025/1362 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177222900)
+
 Davalı vekili cevap dilekçesinde özetle; davacının iptalini talep ettiği konuların davalı kooperatifin önceki genel kurullarında da kabul edilen ve davacının da onayladığı kararlar olduğunu, 6 nolu gündem maddesinin 1 ret oyuna karşılık 22 kabul oyu ile kabul edildiğini, toplantıda davalının söz alarak "kat mülkiyetinin kurulmasına karşı olduğunu tapuyu almak istemediğini" beyan ettiğini, davacının koymuş olduğu muhalefet şerh gerekçesinin kanuna ve ana sözleşmeye aykırı olduğunu, 7 nolu kararın oybirliği ile alındığını, davacının 7 nolu kararın alınmasında muhalefet şerhi koymadığı gibi olumsuz oy dahi kullanmadığını, kooperatif yönetim kurulunun (7) nolu karar ile kendisine verilen yetkiye istinaden ... ...Bilgisayar Tic.
 
 …
@@ -96,6 +100,8 @@ Kooperatif yönetim kurulu tarafından düzenlenen Antalya 10. Noterliği'nin 18
 
 ## İstanbul BAM 17. HD 2025/832 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155820300)
+
 Kooperatiflerin organ seçimlerinde her ortak, en fazla bir ortağı temsilen oy kullanabilir.Anasözleşmelerin bu fıkraya aykırı hükümleri uygulanmaz" hükmünde yer alan kooperatif organ seçiminde her ortak en fazla bir ortağı temsilen oy kullanabilir kuralı nedeniyle 1163 sayılı Kooperatifler Kanunu'nun 49. maddesinde öngörülen üye sayısı 1000'in üstünde olan kooperatiflerde anasözleşme ile her ortağın en çok 9 olmak üzere birden fazla başka ortağı temsil edebileceği hükmü, kooperatif organ seçimlerinde uygulanamayacaktır. Bu nedenle anılan kural toplantı yeter sayısını etkileyen bir kuraldır. Organ seçimine ilişkin karar yeter sayısı toplantı nisabını da etkilemekte, organ seçimine ilişkin madde yönünde ayrı bir toplantı nisabı oluşmakta, elinde birden fazla vekaleti olan bir üye en fazla iki üye olarak kabul edilmektedir. Bu belirlemelere göre, toplantı yeter sayısının mevcut olması halinde karar nisabı toplantıya asaleten ve vekaleten katılanların yarısından bir fazlasıdır.
 Organ seçimi dışında asaleten katılan ortakların birden fazla iki, üç, dört, beş, altı, yedi, sekiz ve son olarak dokuz ortağı temsilen kooperatif genel kurulunda bulunabileceğine göre toplantı yeter sayısı belirlenirken asaleten ve vekaleten kullanılan toplam oy sayıları dikkate alınacaktır." (Y. 6. HD. 26.12.2024 T. 2024/1752 E.
 
@@ -110,6 +116,8 @@ HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-Taraf vekillerinin istina
 
 ## İzmir BAM 11. HD 2025/504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131421900)
+
 Bu durumda, dosya içerisindeki bilgi ve belgelere, tarafların iddia ve savunmaları ile dayandıkları delilere göre, Dairemizin 21/09/2020 tarih 2017/2145 E-2020/758 K sayılı kaldırma kararı doğrultusunda dosyaya kazandırılan ve hükme esas alınan bilirkişi raporlarındaki tespit ve değerlendirmelerin dosya kapsamına uygun olmasına, özellikle mahkemece iki ayrı bilirkişiden alınan rapor ve ek rapor içeriklerine göre, davacı kooperatifin iptali istenen genel kurul toplantısında üyelerden alınmasına karar verilen 400,00 TL aylık aidatın genel yönetim gideri mahiyetinde olup, talep edilen miktarın içinde herhangi bir bina inşaat ya da alt yapı giderine rastlanmamış olmasına, davalı kooperatifin iptali istenen genel kurul toplantısında, üyelerden alınmasına karar verilen aylık 400,00 TL aidatın sabit ödemeli ortakların da katlanması gereken genel yönetim gideri mahiyetinde olduğunun tespit edilmiş olmasına, bu itibarla 1163 sayılı Kooperatifler Kanunun 53/1.
 Maddesi uyanıca iptali istenen kararların ana sözleşme hükümlerine ve iyi niyet esaslarına aykırı olduğu iddiasının davacı tarafça kanıtlanamadığı yönündeki yerel mahkeme gerekçesinde isabetsizlik bulunmamasına, mahkemece uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin doğru nitelendirilmesine, hükmün dairemizce de benimsenmiş bulunan yasal ve hukuksal gerekçeleriyle dayanağı maddî delillere ve özellikle bu delillerin takdirinde bir isabetsizlik görülmemesine göre, ilk derece mahkemesince verilen kararda bir hukuka aykırılık bulunmamakla, istinaf itirazlarının yerinde olmadığı değerlendirilerek, yerinde görülmeyen istinaf itirazlarının HMK'nun 353/1-b.1 maddesi gereğince reddine karar verilmiştir.
 
@@ -118,6 +126,8 @@ Maddesi uyanıca iptali istenen kararların ana sözleşme hükümlerine ve iyi 
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2025/169 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122643800)
 
 Oysa ki daire bedeli ile aidat alacağı bakımından; temerrüt tarihinin ve işlemiş faiz oranlarının ayrı ayrı kısmi ödemelerin 818 Sayılı BK'nın 84. ve 6098 sayılı TBK'nın 100. maddesi uyarınca öncelikle anapara alacağın faizine mahsup edilmesi suretiyle takip tarihi itibari ile bakiye borç miktarı hesaplanması gerekmektedir.Davalı kooperatifin aidat alacakları ilgili dönemlerde alınan genel kurul kararlarına dayanmakta, daire bedeli alacağı ise 01/11/2009 tarihli üyelik yoluyla daire satışından kaynaklanmaktadır. Yargıtay emsal kararlarında ifade edildiği üzere; aidat yada işletme giderini ilişkin genel kurul kararları iptal edilmediği sürece tüm ortakları bağlayıcı nitelikte olup önceki yıllarda geciken ödemeler yönünden genel kurulca alınmış gecikme faizi kararının, takip eden genel kurullarda değiştirilmediği veya açıkça kaldırılmadığı müddetçe bu tarihten sonra genel kurulca ödenmesi karar altına alınan tüm aidatlara uygulanması gerekmektedir. Ancak Yargıtay 23.
 Hukuk Dairesi'nin 14/05/2015 tarihi 2015/1723 Esas 2015/3740 Karar sayılı ilamında; aidat ve işlemiş faizleri tasfiye giderlerine ilişkin, kooperatif genel kurulunca, ödeme günü belirlenerek, (belirlenmemişse ayın sonu ödeme günü olup) aidatın süresinde ödenmesine, süresinde ödenmemesi halinde ise temerrüt faizi uygulanmasına ilişkin alınan kararın kesinleşmesi halinde, bu kararın tüm ortakları bağlayacağı, bu durumda, genel kurulun belirlediği tarih, 818 sayılı BK'nın 101/2. (6098 sayılı TBK'nın 117.) maddesi hükmü karşısında, kesin vade olup, üyenin bir ihtarla ayrıca temerrüde düşürülmesine gerek kalmadan, borcun ifasının istenebileceği belirtilmiştir. Buna göre, daire bedeli yönünden karar defterinde herhangi bir vade belirlenmediğinden TBK'nın 117. maddesi hükmüne uygun temerrüt ihtarı gönderilmesi halinde temerrüt faiz talep edilebilecektir. Öte yandan Kooperatif genel kurullarında kararlaştırılan faiz oranının TBK’nın 120. maddesinde düzenlenen temerrüt faizi olup, kooperatif ile üyesi arasında ticari ilişki bulunmadığından yasal oranda temerrüt faizi uygulanması gerekmektedir.
@@ -134,6 +144,8 @@ Dilekçelerin karşılıklı verilmesinden sonra iddia veya savunma genişletile
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere,1- Davacı vekilinin istinaf başvurusunun HMK 353/1.b-1 bendi uyarınca esastan REDDİNE,2- Davalı vekilinin istinaf başvurusunun hükmedilen kötüniyet tazminatı yönünden KISMEN KABULÜ İLE, HMK'nın 353/1-b.2 bendi uyarınca İstanbul Anadolu 8. Asliye Ticaret Mahkemesinin 2021/754 Esas - 2023/976 Karar ve 27/12/2023 tarihli kararının KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE …
 
 ## İstanbul BAM 13. HD 2025/115 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115940300)
 
 Çözümü bir mahkeme kararına bağlı bulunan veya sicil müdürü tarafından kesin olarak tescilinde duraksanan hususlar, ilgililerin istemi üzerine geçici olarak tescil olunur. Ancak, ilgililer üç ay içinde mahkemeye başvurduklarını veya aralarında anlaştıklarını ispat etmezlerse geçici tescil resen silinir. Mahkemeye başvurulduğu takdirde kesinleşmiş olan hükmün sonucuna göre işlem yapılır, hükmünü haizdir. Ticaret Sicil Memurluğu 26/05/2024 tarihinde yapılan Kooperatif Olağan Genel Kurul Toplantısı kararının tescil istemini reddetmiştir. Red gerekçelerinden anlaşılacağı üzere memurluğun bir tereddüt ettiği, duraksadığı bir husus yoktur. Red gerekçelerine göre sorun "Çözümü Mahkeme Kararına Bağlı Olan" bir husustur. Bu aşamada davacı tarafın geçici tescil talep ederek, red kararına karşı mahkemeye gitmesi gerekmekte iken, geçici tescil talebinde bulunmadan doğrudan doğruya 05.07.2024 tarihinde İstanbul 20.Asliye Ticaret Mahkemesi'nin 2024/386 E.dosyasında "Ticaret Sicil Memurunun Kararına İtiraz" davası açılarak 26/05/2024 tarihli genel kurul kararının tescilini istemiştir. Talep, 08.08.2024 tarih ve 2024/531 K. Sayılı kararı ile kabul edilmiştir.
 Karar istinaf aşamasında olup kesinleşmemiştir. Bu kez davacılar Ticaret Sicil Memurluğu'dan geçici tescil talebinde bulunmuşlar, bu talepleri de 29.08.2024 tarihinde reddedildikten sonra 10/09/2024 tarihinde mahkememizde dava açarak geçici tescil talebinde bulunmuşlardır. Davacılar vekili, davalı kurumun geçici tescile karar vermesi gerektiğini, takdir hakkı olmadığını, TTK.nun 32/4 maddesinde yer alan "GEÇİCİ OLARAK TESCİL OLUNUR" ibaresinin emredici olduğunu belirtmekte ise de Yargıtay kararları gözetildiğinde davalı kurumun takdir hakkı olduğu kabul edilmiş, davacılar vekilinin görüşüne iştirak edilmemiştir (Emsal; Yargıtay 23.HD.nin 24.11.2011 tarih ve 2011/2881 E. 2011/2074 K.ile aynı dairenin 25.12.2012 tarih ve 2012/5854 E. 2012/7674 K.). Açıklanan nedenlerle;

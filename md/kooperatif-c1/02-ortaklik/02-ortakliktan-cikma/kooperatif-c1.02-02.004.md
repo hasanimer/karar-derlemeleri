@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2021/1431 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713808200)
+
 Mahkemece, bilirkişi raporu ve genel kurul kararı gereğince davanın kabulüne karar verilmiştir.
 
 …
@@ -34,6 +36,8 @@ Ne varki davalı tarafça, mutlak butlanla yok hükmünde olduğu iddia edilen v
 Konut Yapı Kooperatifleri Tip Anasözleşmesinin ... maddesine göre ise, ortakların, taahhüt ve tediye ettikleri ortaklık payı bedelleri dışında, kooperatif amaçlarının gerçekleşmesini sağlamak üzere genel kurulca kararlaştırılacak miktarlardaki, arsa, altyapı, İnşaat ve benzeri gider taksitlerini ödemek zorunda olduğu belirtilmiştir. İş bu davada ise takip konusu kooperatif üye aidat alacağı olup, diğer ödemeler değildir. Diğer taraftan, davacının üyelik, daire tahsisi, ödemeleri, üyelikten istifa tarihlerinde görevli bulunan kooperatifin bir kısım yöneticileri hakkında kamu davasının açılmış olması, davacının yapmış olduğu ödemelerin yok sayılması sonucunu veya o kişilerin almış olduğu kararların kendiliğinden geçersiz olduğu sonucunu yaratmayacaktır. Bu bedenlerle, davalı vekilinin aksine iddiaları iş bu uyuşmazlıkta yerinde kabul edilmemiştir.
 
 ## İstanbul BAM 17. HD 2021/530 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649702600)
 
 Dava; kooperatif aidat bedelinin tahsili amacıyla başlatılan icra takibine karşı itirazın iptali davasıdır.
 

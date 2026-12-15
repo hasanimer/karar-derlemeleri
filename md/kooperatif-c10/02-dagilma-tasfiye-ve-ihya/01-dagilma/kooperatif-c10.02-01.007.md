@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2013/38 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/246343100)
+
 Davacı vekili, müvekkilinin davalı kooperatifin üyesi olduğunu, 20.06.2010 ve 03.10.2010 tarihli genel kurul toplantılarında kanuna, anasözleşmeye ve iyiniyet kurallarına aykırı kararların alındığını ileri sürerek, sosyal tesislerin kiraya verilmesi, işletme kooperatifi kurulması, sosyal tesislerin intifa hakkının 49 yıllığına kurulacak işletme kooperatifine verilmesi, yükleniciden bağımsız bölüm alan 74 kişinin bu kooperatife ortak olması, adiat alınması ve yüklenici ile bazı üyelerin borçlarının silinmesine ilişkin kararların iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini savunmuştur.
@@ -39,6 +41,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin 
 
 ## Yargıtay 3. HD 2012/22590 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487851000)
+
 Kural olarak ihale ile mülkiyeti kazanan alıcı taşınmazın nef’i ve hasarını da üstlenmiş olur (BK.md.183). Bu durumda alıcı malik sıfatı ile taşınmazı işgal eden şahsın tahliyesini (İİK.135/2 kapsamında) isteyebileceği gibi, fuzuli şagil aleyhine ecrimisil istemiyle dava da açabilir. Ancak, açılacak bu davada ecrimisil, borçluya gönderilecek ihtarın tebliğinden 15 gün sonrası için istenebilecektir. Yine, ihalenin feshi davası açılmış ise bu konudaki dava sonuçlanıp ihale kesinleşinceye kadar satılan taşınmaz icra dairesi tarafından muhafaza ve idare edilir İİK.md.134/1).Somut olayda, 25795 ada 1 parsel 18 no’lu daire tapu kaydında davalı ... Konut Yapı Kooperatifine ait iken kooperatifin borcu nedeniyle cebri icra yolu ile 18.12.2007 tarihinde davacılara satılmış olup ihalenin feshi istemli dava sonucunda davanın reddine ilişkin hüküm 10.03.2009 tarihinde kesinleşmiştir. Ayrıca 15.04.2009 tarihinde taşınmazın tahliyesi için icra müdürlüğünce davacıların talebi üzerine davalılara ihtarname gönderilmiştir.Davalılardan ... ve ...’a kooperatif üyesi olmaları nedeniyle satışa konu 18 nolu dairenin tahsis ve telsim edildiği anlaşılmaktadır.
 
 TMK’nun 705 ve İİK’nun 134. maddeleri birlikte değerlendirildiğinde davalı malik Kooperatifin taşınmazın ihale tarihinde mülkiyet hakkı sona ermektedir. Yine, bu durumda üçüncü kişilerin elinde olan taşınmazı ihalede satın alan davacılara teslim borcundan da söz edilemez. Mahkemece, bu davalının ecrimisil ile sorumlu tutulması doğru görülmemiştir.Diğer davalılar yönünden ise, taşınmazı işgal eden üçüncü kişi durumundadırlar. Taşınmazın cebri satışa konu olduğunu ancak icra müdürlüğünün İİK’nun 135/2. maddesi hükmüne göre gönderdiği ihtarname ile öğrenmiş olmakla ihtarnamenin tebliğ tarihinden yasal 15 günlük sürenin geçmesi üzerine haksız şagil durumuna gelecekleri ve ecrimisil ödemekle yükümlü olacakları tartışmasızdır.
@@ -47,6 +51,8 @@ O halde mahkemece, davalı kooperatif yönünden davanın reddine ve diğer dava
 
 ## Yargıtay 3. HD 2012/14001 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/542347500)
+
 442 Sayılı Köy Kanunu’nun 9. maddesi uyarınca; İşbu kanun ile köye verilen işleri görmek (Köy muhtarının) ve (İhtiyar meclisinin) vazifesidir.Köy Kanunu’nun 13 ve 14. maddelerinde köyün yapacağı işler belirtilmiş, her iki yasa maddesinde tarla, bağ ve bahçe işleri köyün asıl uğraşları olarak düzenlenmiş, anılan 14. maddenin 11. bendinde de köy tarla ve bahçelerini sulamak için ortaklaşa ark yapmak köylünün işleri arasında sayılmış, köy ihtiyar kurulunun da anılan amaç için karar alma yetkisi kabul edilmiştir. Kaldı ki tesislerin davalı kooperatiften geri alınmasına dair Köy İhtiyar Heyeti Kararının yasaya aykırılığı ileri sürülerek iptali istemi ile dava da açılmamıştır.Bilirkişi raporunda bahsi geçen 3202 sayılı Köye Yönelik Hizmetler Hakkında Kanun 16. maddesi 13/01/2005 - 5286 S.K./5.maddesi ile yürürlükten kaldırılmış olup, davaya konu tesislerin Köy İhtiyar Heyetinin 01/01/2002 tarihli kararı ile davalı kooperatife devri yapılırken mülkiyetin Köye ait olduğu vurgulanarak, sadece işletmesi verilen tesislerin tamamının Kooperatifin feshi halinde Muhtarlıkça geri alınacağı belirtilmiştir.
 
 …
@@ -54,6 +60,8 @@ O halde mahkemece, davalı kooperatif yönünden davanın reddine ve diğer dava
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 8. HD 2012/7635 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634501500)
 
 Davacı vekili, tarafların evlilik tarihinden önce davalının üye olduğu kooperatif hissesine ilişkin ödemelerin evlilik birliği içinde yapıldığını, vekil edeninin katkıda bulunduğunu açıklayarak, belirlenecek katkı payı alacağının davalıdan tahsili ile vekil edenine ödenmesine karar verilmesini istemiştir. Dava dilekçesi 500 TL üzerinden harçlandırılmış, 17.03.2006 tarihli ıslah dilekçesiyle 6465 TL.nin faiziyle tahsilinin talep edildiği bildirilmiştir.
 
@@ -71,6 +79,8 @@ Tarafların itirazı üzerine alınan 20.06.2005 tarihli ek raporda ise, davacı
 Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulüyle usul ve yasa hükümlerine uygun bulunmayan hükmün 6100 sayılı HMK.nun Geçici 3. maddesi yollamasıyla HUMK.nun 428.maddesi gereğince BOZULMASINA taraflarca HUMK.nun 388/4. (HMK m.297/ç) ve HUMK.nun 440/I maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine ve istek halinde 80 …
 
 ## Yargıtay 23. HD 2012/7357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/109280300)
 
 Davacı vekili, davalının müvekkili kooperatifin üyesi iken üyelikten istifa ettiğini, Kooperatifler Kanunu ve kooperatif anasözleşmesi uyarınca ayrılan üyenin yedek akçeler üzerinde hak sahibi olmadığını, davalının üyelik sıfatına bağlı olarak kendisine verilen taşınmazı üyeliği sona erdiği için davacıya iade etmek zorunda olduğunu, zira davalının taşınmazı alma hakkının ortadan kalktığını, davalının sadece ödediği aidatlardan, genel gider payının mahsup edildikten sonra kalan miktarı talep edebileceğini ileri sürerek, davalı adına kayıtlı taşınmazın tapu kaydının iptali ve müvekkili adına tesciline karar verilmesini, bunun mümkün olmaması halinde fazlaya ilişkin hakları saklı kalmak üzere 10.000,00 TL'nin faizi ile tahsilini talep ve dava etmiştir.
 
@@ -90,6 +100,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 19. HD 2012/7308 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804786800)
+
 Davacı banka vekili, 26/11/1998 düzenleme tarihli 433 sözleşme numaralı tarımsal krediler sözleşmesine dayanılarak .... Köyleri Tarımsal Kalkınma Kooperatifine tarımsal kredi kullandırıldığını, davalıların sözleşmeyi müşterek borçlu ve müteselsil kefil olarak imzaladıklarını, keşide edilen kat ihtarnamesine rağmen borcun ödenmemesi üzerine başlatılan ilamsız icra takibine itiraz ettiklerini ileri sürerek, davalı-borçluların itirazlarının iptaline ve %40 icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
 
 Davalı ... 21/02/2006 tarihli duruşmadaki beyanında; kredinin çekildiği tarihte yönetici olarak görev yaptığını, kredinin tüm ortaklar adına çekildiğini ve kooperatif binasının yapıldığını beyan etmiştir.
@@ -104,6 +116,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle HUMK'nun 438/son maddesi uyarınca hü
 
 ## Yargıtay 23. HD 2012/6713 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/247483300)
+
 Davacı vekili, müvekkilinin davalı kooperatife iki daire için üye olduğunu, 4 nolu daireye ilişkin üyelik sebebiyle 15.000,00 TL'yi banka aracığıyla, 5.000,00 TL'yi elden kooperatif yöneticilerine ödediğini, 5 nolu daireye ilişkin üyelik hakkını 50.000,00 TL karşılığında, noterde düzenlenen sözleşme ile kooperatiften devir aldığını ancak dairelerin teslim edilmediğini, bu nedenle 07.01.2009 tarihinde noter aracılığıyla kooperatiften ayrıldığını kooperatife bildirdiğini, 2009 yılına ait bilançonun, 17.01.2010 tarihinde yapılan genel kurulda kabul edildiğini, ayrılan üyelerin haklarının bilanço tarihinden itibaren bir ay içinde geri verilmesi gerektiği halde, davacıya ödeme yapılmaması nedeniyle davalı aleyhine 65.000,00.TL'nin tahsili için takip başlatıldığını, davalının takibe haksız ve köniyetli olarak itiraz ettiğini ileri sürerek, itirazın iptali ile %40 icra inkar tazminatının tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini istemiştir.
@@ -117,6 +131,8 @@ Bu itibarla mahkemece, kooperatif ve muhasebe işlerinden anlar uzman bilirkişi
 SONUÇ: Yukarıda (1) no'lu bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının reddine, (2) no'lu bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/6244 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/551917300)
 
 Davacı vekili, müvekkilinin 18.02.2008 tarihinde noterden keşide edilen istifasının, davalı kooperatife ulaşmasına ve 2008 yılı bilançosunun onaylandığı 05.04.2009 tarihli genel kurul üzerinden yasal bir aylık sürenin geçmesine rağmen çıkma payının ödenmediğini ileri sürerek, şimdilik 10.000,00 TL çıkma payı alacağının muaccel olduğu 06.05.2009 tarihinden itibaren işleyecek yasal faiziyle davalıdan tahsilini talep ve dava etmiştir.
 
@@ -135,6 +151,8 @@ Somut olayda, mahkemece, davacının istifa ettiği 2008 yılına ilişkin bilan
 SONUÇ:Yukarıda açıklanan nedenlerle, davacı vekilinin karar düzeltme itirazlarının kabulü ile Dairemizin 13.02.2012 tarih ve 2011/2724-2012/949 E-K. sayılı onama ilamının ortadan kaldırılarak yerel mahkeme kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/5430 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/551391600)
 
 Davacılar vekili, müvekkillerinin davalı kooperatife 1999 yılında üye olduğunu, kooperatifin 2009 yılında faaliyete başladığını, kooperatiften ihraç edildikleri gerekçesiyle çalışmalarının engellendiğini ileri sürerek, müvekkillerinin davalı kooperatif üyesi olduğunun tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -155,6 +173,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı temsilcisin
 
 ## Yargıtay 23. HD 2012/4250 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/541508800)
+
 Davacılar vekili, kuruluş aşamasındaki çağrı ve prosedüre uyulmadan kurulan kooperatifin yasal olarak kurulmadığının ve işletme kooperatifi olarak kurulan kooperatifin işletecek tesisinin bulunmadığının ... 2.Asliye Ceza Mahkemesi'nin 2005/114 Esas sayılı dosyasında saptandığını, yasal olarak kurulmayan ve işletilecek tesisi bulunmayan kooperatifin devamının da yasal olmadığını, ancak kooperatif yönetim kurulunun kooperatifi feshederek site yönetimine geçmediğini, yasal olmayan şekilde aidat toplamaya devam ettiğini, aidat ödemeyenlere yaptırım uygulandığını ileri sürerek, SS. ... İşletme Kooperatifinin feshine karar verilmesini talep ve dava etmiştir.
 
 Davalı yönetim kurul üyeleri ..., ..., ... vekili, kooperatif ortaklığından istifa eden davacıların aktif dava ehliyetinin bulunmadığını, anasözleşmenin ortaklara fesih davası açma yetkisi vermediğini, kooperatifin işletilecek malı olduğu gibi anasözleşmenin 6’ncı maddesinde tesis işletmekten başka amaçların da belirlendiğini, anasözleşme ve yasada belirlenen dağılma nedenlerinin gerçekleşmediğini savunarak, davanın reddini istemiştir.
@@ -170,6 +190,8 @@ Dava, davalı kooperatifin feshi istemine ilişkindir.
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacılar vekilinin karar düzeltme itirazlarının kabulü ile Dairemizin 11.10.2011 tarih, 2011/289 E., 969 K. sayılı bozma ilamının kaldırılarak kararın değiştirilen gerekçe ile davacılar yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/1927 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/533856400)
 
 Davacı vekili, müvekkilinin üyesi olduğu kooperatifin üye sayısının dörde düştüğünü, Kooperatifler Kanunu ve anasözleşme gereği kooperatifin dağılmış sayıldığını, davalı ... Odasına yaptıkları terkin talebinin sonuçsuz kaldığını ileri sürerek, Kooperatifler Kanunu'nun 81. ve anasözleşmenin 85 ve devam eden maddelerince kooperatifin dağıldığının ve ticaret sicilinden terkin edilmesi gerektiğinin hüküm altına alınmasını talep ve dava etmiştir.
 

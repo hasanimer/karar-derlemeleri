@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 35. HD 2023/1162 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939978100)
+
 Davacı vekili dava dilekçesinde; 04/06/2017 günü dava dışı sürücü ... yönetimindeki, davalı şirkete ZMMS ile sigortalı ve davalı ... adına kayıtlı otomobilin, yaya üstgeçidi altından yolun karşısına geçen davacının oğlu olan yaya ...'e çarpması sonucu, dava konusu ölümlü ve maddi hasarlı trafik kazası meydana geldiğini, müvekkilinin meydana gelen ölüm nedeniyle maddi ve manevi zarara uğradığını zararlarından davalıların sorumlu olduğunu ileri sürerek; davanın kabulü ile 5.000,00-TL destekten yoksun kalma tazminatının olay tarihi olan 04/06/2017 tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline, 30.000,00-TL manevi tazminatın olay tarihi olan 04/06/2017 tarihinden itibaren işleyecek yasal faiziyle birlikte davalı sigorta şirketi ayrık olmak üzere diğer davalılardan tahsiline karar verilmesini istemiştir.
 
 Davalı ... Sigorta Anonim Şirketi vekili cevap dilekçesinde; meydana gelen kaza nedeniyle sorumluluklarının, sigorta limiti, kusur ve zarar ile sınırlı olduğunu, davacının davasını kanıtlaması gerektiğini savunarak davanın reddini istemiştir.
@@ -68,6 +70,8 @@ Denizli Asliye Ticaret Mahkemesinin ... Esas - ... Karar sayılı, 09/07/2020 ta
 
 ## İstanbul BAM 15. HD 2022/2146 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/852419000)
+
 Bey (...), Sipariş Numarasının; ..., müşteri temsilcisinin; ...(...), adresin:
 Etiler Şubesi olarak kaydedildiği, formda; imalatların sıralandığı, karşılarına fiyatlarının yazıldığı ve toplam tutarın 69.120,00 TL olarak belirlendiği, sipariş formunda KDV'ye ilişkin bir kaydın yer almadığı anlaşılmaktadır.Mahkemece Dairemizin kaldırma kararı doğrultusunda davaya konu alacağın dayandığı işin niteliğinin ve değerinin, varsa ayıplı ve eksik işin ve değerinin belirlenmesinin tespiti için dosyanın bilirkişi kuruluna tevdi edildiği, 06/04/2022 tarihinde yerinde yaptırılan inceleme akabinde inşaat mühendisi ..., mimar ... ve hukukçu Prof.Dr. ... tarafından hazırlanan 31/08/2022 tarihli bilirkişi kurul raporunda; davacı/yüklenici ile davalı/işsahibi arasında, Etiler'deki işyerine ilişkin olarak kurulmuş olan akdi ilişki kapsamında davacı yüklenici tarafından 45.495,20 TL bedelli iş yapıldığı, bu bedelin KDV'sinin 8.189,13 TL olarak hesaplandığı, buna göre, davacının yapmış olduğu işin KDV dahil bedelinin (45.495,20 + 4.549,52) 53.684,33 TL olarak hesaplandığı, davalının çekle 10.000,00 TL tutarında ödeme yaptığı, davalının yapmış olduğu bu ödeme tutarı düşüldüğünde, davacının bakiye (53.684,33 -10.000,00 ) 43.684,33 TL alacağının kaldığı, davacının takipte, bakiye
 alacağını 40.000,00 TL olarak talep ettiğinden bu talebi ile bağlı olduğu, davalının işin ayıp ve eksik yapıldığını iddia etmesi yönünden, davacı yüklenicinin sözleşme konusu işin eksik ve ayıplı yaptığını ispat etme yükümlülüğünün davalı/iş sahibine ait olduğu, davalı/iş sahibinin bu hususu ispata yönelik somut delil (delil tespiti raporu, işlerin ayıplı yapıldığına ilişkin davalı beyanını içeren ayıp ihbarnamesi, işlerin eksik yapıldığını ilişkin davalı beyanının içeren noter ihtarnamesi, işlerdeki ayıp ve eksiklikleri gösteren imzalı tutanak vb.) sunamadığı, sunmuş olduğu faturaların ise, bu hususu ispata yeterli görülmediği, bu faturalardan hareketle davacının eksik ve ayıplı iş yaptığı yönünde bir kanaate ulaşılamadığı, bu nedenle davalının bu iddiasının ispata muhtaç olduğu, davacının davalıdan, takip tarihi itibariyle, talebi gibi 40.000,00 TL tutarında iş bedeli alacağı bulunduğu, takip tarihinden önce davacının, davalıya keşide ettiği bir temerrüt ihtarnamesiyle davalıyı bu alacak bakımından temerrüde düşürmemiş olduğundan, işlemiş temerrüt faizi alacağının bulunmadığı, davacı alacağının, takip tarihinden itibaren işletilecek, talep gibi avans faizi ile birlikte tahsili
@@ -83,6 +87,8 @@ Maddesi uyarınca aynı bilirkişiden yapılan işlerin yapıldığı yıl itiba
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istinaf başvurusunun KABULÜNE,2-İstanbul Anadolu 8. Asliye Ticaret Mahkemesi'nin 27/09/2022 tarih, 2019/534 Esas, 2022/653 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 3. HD 2022/1796 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/780963800)
 
 Davacı vekili dava dilekçesinde özetle ; Müvekkil tarafından borçlu aleyhine 17/12/2018 ve 30/10/2019 tarihlerinde kaçak elektrik kullanımı tespit edilerek tutanak düzenlendiğini, düzenlenen kaçak elektrik kullanımına dair yapılan kontrollerde abonesiz sayaç kullanıldığı tespit edildiğini, faturalandırma yapıldığını, borçlu adın kesilen faturaya istinaden ödeme yapılmadığını, İstanbul Anadolu 23. İcra Müdürlüğünün...
 
@@ -106,6 +112,8 @@ O halde Mahkemece görev hususu açıklığa kavuşturulduktan sonra davalı yü
 
 ## Ankara BAM 26. HD 2021/439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643630400)
+
 Davacılar vekili dava dilekçesinde özetle; 27/11/2015 günü .............. sevk ve idaresindeki aracın park halinde yol kenarına bırakılan bir araca çarptığını, bu kazanın maddi hasara sebep olduğunu, olay yerine gelen çekicinin maddi hasarlı aracı çekiciye yüklediği esnada davalı sürücü k.......................aza mahallinde yaya olarak bulunan müteveffa.............., müteveffa .................., yaralı ............. ve.........'e çarparak olay yerinden kaçtığını, davacıların müteveffa ....’un eşi ve çocukları olduğunu, davalının kullandığı aracın diğer davalı .... .
 
 …
@@ -122,6 +130,8 @@ Anılan hüküm kapsamında somut olaya bakıldığında yerel mahkemece kusur r
 
 ## İstanbul BAM 12. HD 2021/134 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630425600)
+
 Dolayısıyla taraflar arasında imzalanan zeyilnamenin açık hükümleri ve istasyonun halen dava dışı dağıtıcı bayisi eliyle işletilmekte olması karşısında, davacının bakiye süreye isabet eden sabit yatırım bedeli ile inkişaf bedelini talep hakkının bulunduğu kabul edilmelidir. İlk derece mahkemesince bilirkişi incelemesi yaptırılmış ise de, rapor hüküm kurmaya elverişli değildir. Davacının davalıya ödemiş olduğu sabit yatırım bedeli ile inkişaf bedeli tutarları tespit edilmediği gibi, inkişaf bedelinin istasyonun gelişimi ve işletilmesine katkı sağladığı kabul edilmesine rağmen, inkişaf bedeline ilişkin herhangi bir hesaplama da yapılmadığı görülmüştür. Bilindiği üzere çözümü özel bilgi veya teknik bilgi gerektiren hususlarda bilirkişi incelemesi yaptırılması zorunlu olup, inkişaf bedeli talebi konusunda hiçbir değerlendirme içermeyen rapor esas alınarak, dayanağı ve gerekçesi de gösterilmeksizin bu hususta davanın kısmen kabulüne karar verilmesi doğru değildir.
 Bilindiği üzere 6100 sayılı HMK'nın 297 ve 298. maddeleri uyarınca mahkeme kararları, asgari olarak iki tarafın iddia ve savunmalarının özetlerini, incelenen maddi ve hukuki olayın özünü, mahkemeyi sonuca götüren gerekçelerin neler olduğu hususlarını ihtiva etmelidir. Anayasanın 141. maddesinin 3. fıkrası hükmü de mahkeme kararlarının gerekçeli olması gerektiğini düzenlemektedir. Dolayısıyla gerekçe, bir hükmün olmazsa olmaz unsurudur. Taraflar, ancak kararlara konulması gereken gerekçeler sayesinde hükmün hangi maddi ve hukuki nedene dayandırıldığını anlayabilirler. Ayrıca, karar aleyhine yasa yollarına başvurulduğunda da denetim sırasında gerekçe sayesinde kararın usul ve yasaya uygun olup olmadığı denetlenebilir. HMK'nın 297/1-c maddesi gereğince hükümde; taraflar arasındaki çekişmeli vakıalar, bu vakıalar hakkında toplanan delillerin neler olduğu, toplanan delillerin ne suretle tartışılıp değerlendirildiği, bunun sonucunda hangi vakıaların sabit görüldüğü, bunlardan çıkarılan sonuç ve hukuki sebeplerin neler olduğunun gösterilmesi zorunludur.
 Bu itibarla, denetime elverişli nitelikte olmayan bir kararla ilgili olarak istinaf denetim ve yargılaması yapılarak bir hüküm verilemeyecektir.
@@ -132,9 +142,13 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 15. HD 2020/1529 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620937700)
+
 6100 sayılı HMK'nın "Delil İkamesi için avans" başlıklı 324.maddesinde taraflardan her birinin ikamesini talep ettiği delil için mahkemece belirlenen avansı verilen kesin sürede yatırmak zorunda olduğu, tarafın avans yükümlülüğünü yerine getirmemesi halinde talep olunan delilin ikamesinden vazgeçmiş sayılacağı hususu düzenlenmiştir. Somut olayda, davalı tarafça edimin eksik ve ayıplı ifa edildiği ileri sürüldüğüne göre, ticari defter ve belgeler üzerinde bilirkişi incelemesi yapılması yeterli olmayıp, dosyadaki delillere göre taraflar arasındaki uyuşmazlık, imalatın yapıldığı yerde keşif ve bilirkişi incelemesi yapılmasını zorunlu kılmaktadır. Mahkemece belirlenen kesin süreye rağmen keşif ve bilirkişi incelemesine ilişkin delil avansı yatırılmadığından, belirtilen yasal düzenlemeye göre mahkemece keşif ve bilirkişi incelemesi delilinden vazgeçilmiş sayılmasına ilişkin gerekçeyle davanın reddine dair verilen karar, usul, yasa ve dosya kapsamına uygun bulunduğundan davacı tarafın istinaf talebinin reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 9. HD 2018/431 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/401018900)
 
 Davacı vekili, Sigorta Tahkim Komisyonu'na ibraz ettiği dilekçe ile; 21/12/2015 tarihinde Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk sigorta poliçesi bulunmayan tescilsiz motosikleti kullanan destek-baba ...'ün meydana gelen tek taraflı trafik kazasında vefat ettiği belirterek, 40.050,00 TL destekten yoksun kalma tazminatının, davalı Güvence Hesabından tahsiline karar verilmesini talep etmiş, dava dışı ... A.Ş. tarafından tazminat bedelinin %20'si için temlikname sunulmuştur.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 8. D. 2022/4702 E., 2022/4863 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864002900)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:… , K:… sayılı kararında; dava dosyasında mevcut bilgi ve belgeler ile UYAP kayıtlarının incelenmesinden, müdahil … FETÖ/PDY silahlı terör örgütüne üye olma suçundan … Ağır Ceza Mahkemesinin E:… sayılı dosyasından görülen ceza davasının derdest olduğunun görüldüğü, 1136 sayılı Kanunun 5/1-a maddesinde yazılı cezalardan birini gerektiren suçlardan kovuşturma altında bulunması halinde kovuşturma sonuna kadar bekletilmesine karar verileceği yolundaki hükümle idareye takdir hakkı verilmiş ise de; idareye tanınan takdir yetkisi kullanımının kamu yararı ve hizmet gerekleriyle sınırlı olduğu, idarenin takdir yetkisinin bu açıdan yargı denetimine tabi bulunduğu, buna göre, müdahil … 'a isnat edilen fiilin niteliği ile baro levhasına yazılması akabinde yürütülecek hizmetin önemi ve özelliği de dikkate alındığında, ceza kovuşturmasının sonucunun beklenmesi gerektiği kuşkusuz olduğundan adı geçenin bu aşamada staj listesine yazılmasına ilişkin dava konusu ısrar kararında hukuka uygunluk bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
 
 …
@@ -36,6 +38,8 @@ Ankara Barosu Başkanlığının İddiaları: İlgili hakkında verilmiş herhan
 
 ## Danıştay 8. D. 2022/568 E., 2022/716 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758306400)
+
 İlk Derece Mahkemesi kararının özeti: …. İdare Mahkemesince verilen … tarih ve E:…, K:
 
 … sayılı kararda; davalı idarenin, Avukatlık staj listesine yazılma taleplerinin kovuşturma sonuna kadar ertelenmesi konusunda takdir yetkisi bulunsa da … hakkında ….
@@ -46,6 +50,8 @@ Türkiye Barolar Birliğinin İddiaları: Avukatlık Kanununun 5/3. maddesine g�
 
 ## Danıştay 8. D. 2021/7350 E., 2021/6350 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735942100)
+
 İlk Derece Mahkemesi kararının özeti: …. İdare Mahkemesince verilen …. tarih ve E:…., K:... sayılı kararda; …..'e isnat edilen fiilin niteliği ile staj listesine yazılması ve akabinde baro levhasına yazılması durumunda yürütülecek kamu hizmetinin önem ve özelliği de dikkate alındığında, ceza kovuşturması sonucunun beklenmesi gerektiği sonucuna varıldığından, ilgilinin bu aşamada staj listesine yazılmasına ilişkin dava konusu işlemde hukuka uygunluk bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
 
 …
@@ -54,6 +60,8 @@ Türkiye Barolar Birliği'nin İddiaları: Avukatlık Kanununun 5/3. maddesinde,
 
 ## Danıştay 8. D. 2020/7063 E., 2021/6045 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743712700)
+
 Türkiye Barolar Birliği Yönetim Kurulu'nun 23-24/10/2010 tarihli kararıyla kabul edilen, dava konusu Avukatlık Kimlik Kartı ve Barokart Üretim ve Uygulama Yönergesinin 1. maddesinde, "Bu yönerge, Türkiye Barolar Birliği tarafından düzenlenecek olan Avukat Kimlik Belgesi ve BaroKart sistemine dahil akıllı kartların üretim, tahsis ve kullanım esaslarını belirlemek amacı ile hazırlanmıştır." hükmüne, 2. maddesinde, "Bu yönerge, Avukat Kimlik Belgesi, Stajyer Avukat Kimlik belgeleri ile meslek mensuplarının çalışanları, Baro personeli, Barolar tarafından uygun görülen kişilere ve meslek mensuplarının bakmakla yükümlü oldukları kişilere verilecek BaroKart sistemine dahil akıllı kartlar ve kimliklerin üretim, tahsis ve kullanım esaslarını düzenler." hükmüne, 3. maddesinde ise, "1136 Sayılı Avukatlık Kanunu 9. maddesi ile Avukatlık Kanunu Yönetmeliğinin 13. maddesine dayanılarak hazırlanmıştır." hükmüne yer verilmiştir.
 
 …
@@ -61,6 +69,8 @@ Türkiye Barolar Birliği Yönetim Kurulu'nun 23-24/10/2010 tarihli kararıyla k
 Dava konusu Yönergenin 17. maddesinin birinci cümlesi ile 18., 20., 21., 22., 24., 27. ve 33. maddelerinin oybirliği ile İPTALİNE …
 
 ## Danıştay 8. D. 2017/4990 E., 2021/1263 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668371400)
 
 Kanun, avukatlıkla birleşen işleri sınırlı bir şekilde sayarak kanunda yer alan işler dışındaki tüm işlerin avukatlıkla birleşmeyen iş olduğunu kabul etmiş, baroya kayıtlı olarak avukatlık mesleğini icra eden avukatların avukatlık mesleği dışında bir işte çalışmasını yasaklamıştır. Yine avukatlık stajı yapacak adaylarda aranacak şartların belirtildiği Kanunun 16. maddesinde, avukatlıkla birleşmeyen bir işte çalışmama şartının staj aşamasında da geçerli olduğu kural altına alınmıştır.
 
@@ -73,6 +83,8 @@ Olayda, 1 yıl ücretsiz izin alarak 15/10/2014 tarihinde avukatlık stajına ba
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... gün ve E: ..., K: ... sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2017/5980 E., 2021/989 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669580200)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -96,6 +108,8 @@ sayılı ısrar kararının onanmasına karar verildiği, dava konusu işlemde h
 
 ## Danıştay 10. D. 2016/390 E., 2016/1209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/213369700)
+
 Her ne kadar Mahkemece de, 2527 sayılı Kanun'un, 1136 sayılı Avukatlık Kanunu'na göre özel kanun niteliğinde olduğu, Türk soylu olan ve bu haliyle 1136 sayılı Kanun'daki "Türk vatandaşı olma" koşulundan istisna edilen davacının avukatlık stajı yapmasına, "vatandaşlık koşulu" bakımından hukuki engel bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiş; dava konusu işlemde de, talebin 4817 sayılı Kanun'un 14. maddesinin (a) bendinde yer alan, iş piyasasındaki durum, çalışma hayatındaki gelişmeler, istihdama ilişkin sektörel ve ekonomik konjonktür değişikliklerinin çalışma izni verilmesine elverişli olmaması halinde çalışma izni başvurusunun reddedileceği kuralı gerekçe gösterilerek reddedildiğinin 12/12/2014 tarih ve 22274 sayılı işlemle bildirildiği ifade edilmiş ise de, 12/12/2014 tarih ve 22274 sayılı işlem incelendiğinde ise, davacıya ait çalışma izni başvurusunun İçişleri Bakanlığı Göç İdaresi Genel Müdürlüğünün 24/11/2014 tarih ve 2736 sayılı görüş yazısı gerekçe gösterilerek reddedildiği anlaşılmaktadır.
 
 Bu durumda, İdare Mahkemesince, İçişleri Bakanlığının da hasım mevkiine alınmasından ve dosyanın tekemmülünün sağlanmasından sonra, İçişleri Bakanlığı görüşünün neden ve gerekçeleri sorularak ve davalı idarece bu gerekçeler doğrultusunda nasıl bir değerlendirme yapıldığı araştırıldıktan sonra, uyuşmazlığın esası hakkında, bir başka ifade ile; avukatlık stajı yapmak isteyen davacıya 2527 sayılı Kanun uyarınca çalışma izni verilip verilemeyeceği konusunda bir karar verilmesi gerekirken; davacı çalışma izni başvurusunun reddine ilişkin gerekçe üzerinde herhangi bir inceleme yapılmaksızın dava konusu işlemin iptali yolunda verilen kararda hukuki isabet bulunmamaktadır.
@@ -105,6 +119,8 @@ Bu durumda, İdare Mahkemesince, İçişleri Bakanlığının da hasım mevkiine
 Açıklanan nedenlerle, davalı idare temyiz isteminin kabulüyle, … 7. İdare Mahkemesinin … sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2008/11035 E., 2011/1750 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18462200)
 
 1136 sayılı avukatlık Yasasının 2.maddesinde; "Yargı organları, emniyet makamları, diğer kamu kurum ve kuruluşları ile kamu iktisadi teşebbüsleri, özel ve kamuya ait bankalar, noterler, sigorta şirketleri ve vakıflar avukatlara görevlerinin yerine getirilmesinde yardımcı olmak zorundadır. Kanunlarındaki özel hükümler saklı kalmak kaydıyla, bu kurumlar avukatın gerek duyduğu bilgi ve belgeleri incelemesine sunmakla yükümlüdür. Bu belgelerden örnek alınması vekaletname ibrazına bağlıdır. Derdest davalarda müzekkereler duruşma günü beklenmeksizin mahkemeden alınabilir." hükmüne yer verilmiştir.
 
@@ -117,6 +133,8 @@ Ayrıca Avukatlık Yasasının "İşlerin stajyer veya sekreterle takibi, dava d
 Açıklanan nedenlerle, davanın reddine …
 
 ## Danıştay 10. D. 2009/13017 E., 2010/2113 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18465900)
 
 Davacı tarafından, hukuka aykırı olduğu ileri sürülerek anılan kararın temyizen incelenip bozulması istenilmektedir.
 
@@ -132,6 +150,8 @@ Açıklanan nedenlerle, 2577 sayılı Yasanın 49. maddesine uygun bulunan davac
 
 ## Danıştay 8. D. 2006/5607 E., 2008/1831 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18355900)
+
 Danıştay Savcısı …
 
 …
@@ -144,6 +164,8 @@ Açıklanan nedenlerle davanın reddine …
 
 ## Danıştay 8. D. 2002/638 E., 2003/3334 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18159900)
+
 Davanın Özeti : 19.12.2001 gün ve 24615 sayılı Resmi Gazetede yayımlanan ... Barolar Birliği Avukatlık Staj Yönetmeliğinin 14. maddesinin sonunda yer alan "avukatlık ortaklıklarında, bu yönetmelikteki koşulları taşıyan ortak avukat bulunması halinde staj yapılabilir." cümlesinin, 18. maddesinin son fıkrasındaki, "Stajyer, askerlik görevini yaptığı sırada izinli olarak kıtasından ayrılması halinde sivil kıyafetle stajına kaldığı yerden devam edebilir." ibaresinin, 22. maddesinin 3. fıkrasında yer alan; yeterli ve gerekli staj eğitimi yaptırma olanağı bulunmayan barolarda staj yapan stajyerler için bu eğitimin ... Barolar Birliğinin ...'da oluşturacağı staj eğitim birimlerinde verileceğine ilişkin kuralın, 29. maddenin sonundaki "avukatlığı, bu mesleğin saygınlığına ve bu yönetmeliğin amaç maddesinde yer alan ilkelere uygun yapacağına yönelik kanaat uyandırmış" ibaresinin iptali istemdir.
 
 Savunmaların Özeti : Dava konusu yönetmeliğin iptali istenen maddelerinin 1136 sayılı Avukatlık Yasasına aykırı olmadığı bu Yasanın 23. maddesi gereğince hazırlanan ve Adalet Bakanlığının … gün ve … sayılı işlemi ile onaylanarak 19.12.2001 gün ve 24615 sayılı Resmi Gazetede yayımlanarak yürürlüğe girdiği, Avukatlık Yasasındaki temel ilke ve kurallara uygun olduğu, davanın reddi gerektiği savunulmaktadır.
@@ -153,6 +175,8 @@ Savunmaların Özeti : Dava konusu yönetmeliğin iptali istenen maddelerinin 11
 Açıklanan nedenlerle, dava konusu Yönetmeliğin 18. maddesinin son fıkrasında yer alan düzenlemenin iptaline …
 
 ## Danıştay 8. D. 1999/2767 E., 2000/3657 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17748300)
 
 İstemin Özeti : Avukatlık stajını bitiren davacının baro levhasına kayıt ve kabulü yolundaki başvurusunun reddine ilişkin Adalet Bakanlığı Hukuk İşleri Genel Müdürlüğünün …
 
@@ -174,6 +198,8 @@ Açıklanan nedenlerle, ... İdare Mahkemesi kararının bozulmasına …
 
 ## Danıştay 12. D. 1995/11088 E., 1998/2881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17450400)
+
 Davalı … Büyükşehir Belediye Başkanlığının Savunmasının Özeti: Maliye Bakanlığının 140 nolu Genel Tebliğinde 657 sayılı Yasanın 102.maddesinde geçen "hizmet" deyiminden hangi statüde olursa olsun sadece kamu kurumlarında geçmiş hizmet süreleri toplamının anlaşılması gerektiğinin belirtilmesi, Başbakanlık Devlet Personel Başkanlığının 7.8.1992 günlü yazısında da bu yönde görüş bildirilmesi karşısında kamu kurumlarında geçen hizmet süresi 10 yılı doldurmayan davacıya 30 gün yıllık izin verilemeyeceği öne sürülerek davanın reddi gerektiği savunulmaktadır.
 
 …
@@ -185,6 +211,8 @@ Bu durumda, 20.4.1982-28.4.1983 tarihleri arasında avukatlık stajı 28.4.1983-
 Açıklanan nedenlerle, … Büyükşehir Belediye Başkanlığının 7.11.1995 günlü işleminin ve bu işlemin dayanağını teşkil eden 140 Nolu Devlet Memurları Kanunu Genel Tebliğinin A-2 maddesinin iptaline …
 
 ## Yargıtay HGK 2019/415 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512385600)
 
 Davalılar vekili, dava konu haberin son zamanlarda özellikle Ergenekon örgütüyle ilgili gelişmelerden sonra baronun taraflı yada politik tavırlı eylemleri üzerine, kamuoyunda gelişen ve görülen tepkiler doğrultusunda yazılı ve görsel medyaya yansıyan haber ve söylemlere, yetkililerin kamuoyuna yaptığı açıklamalara, en önemlisinin de devlet kuruluşu olan Anadolu Ajansı'nın basına ve kamuoyuna geçtiği haberlere dayalı bir yazı olduğunu, ülkenin bütün yazılı ve görsel medyalarından yapılan yayınlarla, kamuoyuna yansıyıp aleniyet kazanan olaylar yanında, delilleri olan Hürriyet Gazatesi ile de topluma yansıyan resimlerde görüldüğü üzere Taksim Meydanında "Darbeci Baro Taksime Hoş Geldin" ibareli bir pankartın açıldığı ve gerçeğin yetkililerin kamuoyuna yaptıkları açıklamalar ile de kabul gördüğünün aşikar olduğunu belirterek davanın reddini savunmuştur.
 
@@ -208,6 +236,8 @@ Bu kurala uymayanlar hakkında disiplin soruşturması yapılmaktadır. Bu neden
 
 ## Yargıtay HGK 2003/267 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16450400)
+
 Mahkemece davacı vekilinin dava dilekçesine eklediği vekaletname fotokopisine baro pulu yapıştırmamış olduğu bu eksikliğin yasada öngörülen ve verilen on günlük süre içerisinde de giderilmediği gerekçeleri ile davacıya ait vekaletnamenin işleme konulmamasına ve bunun sonucu olarak davanın açılmamış sayılmasına karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
 …
@@ -228,6 +258,8 @@ SONUÇ : Davacı vekilinin temyiz itirazlarının kabulü ile, direnme kararın�
 
 ## Yargıtay 10. HD 2025/2453 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155684100)
+
 Davacı vekili dava dilekçesinde, davacının 01.09.1989 tarihinden itibaren davalı ...'in ... Mah. .... Sk.No: 19 Maltepe-İstanbul adresinde çalışmaya başladığını, bu işyerinin sigorta sicil numarasının 22601 4098.... olduğunu, davalı işveren tarafından 01.09.1989 işe başlama tarihli işe giriş bildirgesinin 09.10.1989 tarihinde Kuruma verildiğini, Kurum tarafından müvekkilinin ilk işe giriş tarihi 01.09.1989 olarak belirtilerek 1901.... sigorta sicil numarasının verildiğini, müvekkilinin 1989 yılında sigortaya giriş işlemi yapılmış olmasına rağmen Kurum kayıtlarında bu girişin görünmediğini belirterek; müvekkilinin sigortalılık başlangıç tarihinin 01.09.1989 tarihi olarak tespitine karar verilmesini talep etmiştir.
 
 …
@@ -244,6 +276,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 10. HD 2017/5190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392197500)
+
 Dava, yaşlılık aylığına hak kazanıldığının ve ödenmeyen aylıkların yasal faiziyle ödenmesi gerektiğinin tespiti istemine ilişkindir.
 
 …
@@ -256,9 +290,13 @@ S O N U Ç : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA
 
 ## Yargıtay 19. HD 2012/14236 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808784200)
+
 Avukatlık Kanununun 46/1. maddesinde “Avukat işlerini kendi sorumluluğu altındaki stajyeri veya yanında çalışan sekreteri eliyle de takip ettirebilir..” denilmekte olup somut olayda mahkemenin gerekçeli kararının yetki belgesi ibraz eden Stajyer Avukat ...'a 28.02.2012'de usulüne uygun şekilde tebliğ olunduğu dosya kapsamından anlaşılmaktadır. Bu tebliğ üzerine davalı vekilinin temyiz dilekçesi HUMK 437. maddesinde öngörülen 8 günlük yasal süre geçirildikten sonra 04.04.2012 tarihinde temyiz defterine kaydedildiği gibi temyiz harcı da aynı tarih de yatırılmıştır. Süresinden sonra yapılan temyiz istemleri hakkında mahkemece bir karar verebileceği gibi, 01.06.1990 gün ve 3/4 sayılı İçtihadı Birleştirme Kararı uyarınca, Yargıtay tarafından da karar verilebileceğinden, süresinden sonra yapılan temyiz isteminin reddi gerekmiştir.
 
 ## Yargıtay 16. HD 2012/4920 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791591600)
 
 Tebliğnamede; İzmir 1. İcra Ceza Mahkemesince, icra dosyası kapsamında yetki belgesi bulunan stajyer avukata yapılan taahhüdün geçerli olmayacağından bahisle itirazın kabulüne karar verilmiş ise de; 1136 sayılı Avukatlık Kanununun, "Stajyerler, avukat yanında staja başladıktan sonra, avukatın yazılı muvafakati ile ve onun gözetimi ve sorumluluğu altında, sulh hukuk mahkemeleri, sulh ceza mahkemeleri ile İcra tetkik mercilerinde avukatın takip ettiği dava ve İşlerle ilgili duruşmalara girebilir ve icra müdürlüklerindeki işleri yürütebilirler" şeklindeki 26/1. maddesi karşısında, stajyer avukatın taahhüdü kabul edebileceği cihetle, itirazın reddi yerine yazılı gerekçe ile kabulüne karar verilmesi isabetsiz olduğundan, anılan hükmün 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca bozulması gereğine işaret edilmiştir. GEREĞİ DÜŞÜNÜLDÜ:
 
@@ -271,9 +309,13 @@ Açıklanan nedenlerle Yargıtay Cumhuriyet Başsavcılığınca düzenlenen teb
 
 ## Yargıtay 11. HD 2011/10423 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031405700)
+
 1136 sayılı Avukatlık Kanunun 26.maddesi uyarınca 08.06.2009 tarihinde stajyer avukat olan Av....'ın Asliye Ticaret Mahkemesinde davacı şirketi temsilci yetkisi olmadığı gibi, staj bitirme belgesi verildikten sonra Av..... adına düzenlenmiş yeni bir yetki belgesi veya vekaletname örneği de dosyada bulunmadığından; tarafların temyiz ve temyizden feragat taleplerini incelenmesi için söz konusu eksiklik giderildikten sonra yeniden Dairemize gönderilmesi için dosyanın mahalli mahkemesine geri çevrilmesi gerekmiştir.
 
 ## Yargıtay 16. HD 2011/6507 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807166600)
 
 Avukatlık Kanununun 26.maddesindeki “Stajerler, avukat yanında staja başladıktan sonra, avukatın yazılı muvafakati ile ve onun gözetimi ve sorumluluğu altında, sulh hukuk mahkemeleri, sulh ceza mahkemeleri ile icra tetkik merciilerinde avukatın takip ettiği dava ve işlerle ilgili duruşmalara girebilir ve icra müdürlüklerindeki işleri yürütebilirler. Bu yetki, staj bitim belgesinin verilmesi veya staj listesinden silinme ile sona erer.” hükmü ve 2004 sayılı İİK’nun geçici 6.maddesindeki "Bu kanunda yer alan "icra tetkik mercii", "tetkik mercii" ve "mercii" ibareleri "icra mahkemesi"; "icra mercii hâkimi" ve "mercii hâkimi" ibareleri "icra hâkimi" olarak değiştirilmiştir. Çeşitli mevzuatta icra tetkik mercii ve hâkimine yapılmış bulunan atıflar icra mahkemesi ve hâkimine yapılmış sayılır." hükmü ile aynı Kanun’un 346.maddesindeki” Bu Bapta yer alan suçlarla ilgili davalara, icra mahkemesinde bakılır.” şeklindeki düzenlemeler gözönüne alındığında, stajyer Avukat ...’nun hazır bulunduğu 30.09.2010 tarihli celsede duruşmaya devamla davanın esası hakkında olumlu veya olumsuz bir karar verilmesi gerekirken yazılı şekilde karar verilmesi,
 

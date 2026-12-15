@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 8. D. 2019/8700 E., 2024/6863 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137223800)
+
 Türkiye Barolar Birliği Meslek Kurallarının 3. Maddesinde, "Avukat, mesleki çalışmasını kamunun inancını ve mesleğe güvenini sağlayacak biçimde ve işine tam bir sadakatle yürütür."; 4. Maddesinde, "Avukat, mesleğin itibarını zedeleyecek her türlü tutum ve davranıştan kaçınmak zorundadır. Avukat, özel yaşantısında da buna özenmekle yükümlüdür."; 5. Maddesinde, "Avukat, yazarken de, konuşurken de düşüncelerini olgun ve objektif bir biçimde açıklamalıdır. Mesleki çalışmasında avukat, hukukla ve yasalarla ilgisiz açıklamalardan kaçınmalıdır." kuralları getirilmiştir.
 
 …
@@ -34,6 +36,8 @@ Türkiye Barolar Birliği Meslek Kurallarının 3. Maddesinde, "Avukat, mesleki 
 (X)- Dava, TBB Meslek Kurallarının 3. 4. ve 5. maddelerini ihlal ettiği gerekçesiyle ...Barosu tarafından verilen uyarma cezasının onanmasına dair Türkiye Barolar Birliği Disiplin Kurulunun ... tarih …
 
 ## Danıştay 8. D. 2023/1754 E., 2024/5437 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114442500)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; baro levhasına kayıt talebinde bulunan ... hakkında ''basit cinsel saldırı, geceleyin birden fazla kişi ile konut dokunulmazlığını ihlal etmek" suçlarından ...
 
@@ -49,6 +53,8 @@ Buna göre; dava konusu işlemin tesis edildiği tarihte ve hali hazırda ilgili
 
 ## Danıştay 8. D. 2022/6163 E., 2024/5182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114706500)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; staj listesine yazılma talebinde bulunan ...'in Isparta ... Mesleki ve Teknik Anadolu Lisesi'nde matematik öğretmeni olarak görev yaptığı sırada 01.09.2016 tarih ve 29818 sayılı Resmi Gazete'de yayımlanan 672 sayılı Kanun Hükmünde Kararname kapsamında görevden çıkarıldığı, örgüt içerisinde hiyerarşik yapıya dahil olmamakla birlikte örgüte bilerek ve isteyerek yardım etme suçundan hakkında açılan ceza davasında ... Ağır Ceza Mahkemesi'nin ... tarih ve E:..., K:... sayılı kararı ile 2 yıl 6 ay hapis cezası ile cezalandırılmasına karar verildiği, bu karara karşı yapılan istinaf başvurusunun ... Bölge Adliye Mahkemesi ...
 Ceza Dairesi'nin ... tarih ve E:..., K:... sayılı kararıyla reddine karar verildiği ve bu kararın temyiz aşamasında olduğunun görüldüğü, bu durumda, Antalya Barosu staj listesine yazılma talebinde bulunan ... hakkında ceza mahkemesince mahkumiyetine karar verildiği ve bu kararın temyiz aşamasında bulunduğu, dolayısıyla 1136 sayılı Avukatlık Kanunu'nun 5/1-a maddesi kapsamında bulunan suç nedeniyle adı geçen hakkındaki kovuşturma süreci halen devam ettiğinden, staj listesine yazılma talebi hakkında kovuşturma sonuna kadar beklenilmesi ve bu aşamada talebinin reddine karar verilmesi gerekirken, aksi yönde tesis edilen dava konusu işlemde hukuka uygunluk bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
 
@@ -58,6 +64,8 @@ Ceza Dairesi'nin ... tarih ve E:..., K:... sayılı kararıyla reddine karar ver
 
 ## Danıştay 10. D. 2020/3608 E., 2024/4407 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126097200)
+
 DAVACININ İDDİALARI : Davacı tarafından, hakkında açılan ceza davasında ... Ağır Ceza Mahkemesinin E:... sayılı dosyasında yurtdışına çıkış yasağı şeklindeki adli kontrol tedbirinin kaldırılmasına 05/03/2019 tarihinde karar verildiği, dava konusu bireysel işlem ve düzenleyici işlemin Anayasa'da düzenlenen seyahat hakkının sınırlandırılması sebeplerine aykırı olduğu, hakkında mahkeme kararı olmaksızın idari kararla yurt dışına çıkış yasağı şerhi konulmasının ve bu şerhin kaldırılmamasının Anayasa'yı ihlal ettiği gibi ölçülülük ilkesine de aykırı olduğu, serbest avukatlık mesleğini fiilen icra ettiği, serbest meslek mensubu olarak çalışma hürriyetinin, kazanç elde etme hakkının, Avrupa Konseyi ve Türkiye Barolar Birliğinin ortaklaşa yürüttüğü insan hakları eğitimcileri programına kabulü nedeniyle de mesleki gelişim ve eğitim hakkının ihlal edildiği, dava konusu işlemlerin hukuka aykırı olduğu ileri sürülmektedir.
 
 …
@@ -65,6 +73,8 @@ DAVACININ İDDİALARI : Davacı tarafından, hakkında açılan ceza davasında 
 İçişleri Bakanlığı Nüfus ve Vatandaşlık İşleri Genel Müdürlüğünün 12/04/2018 tarih ve 46009 sayılı, "Emniyet Genel Müdürlüğü İdari Karar Güncelleme" konulu Genelgesi yönünden DAVANIN REDDİNE …
 
 ## Danıştay 8. D. 2022/2599 E., 2024/4218 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174417300)
 
 İlk Derece Mahkemesi kararının özeti:... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; 1136 sayılı Avukatlık Kanunu'nda kovuşturma kavramının bu kanuna münhasır bir anlam içerecek şekilde kullanıldığı, bu doğrultuda ceza kovuşturmasının ceza mahkemelerinde dava açılması öncesindeki soruşturma sürecini de kapsadığı, ceza muhakemesi anlamında başlatılan bir süreç anlamında kullanıldığı, olayda... hakkında FETÖ/PDY silahlı terör örgütüne üye olma suçundan ...
 
@@ -78,6 +88,8 @@ Türkiye Barolar Birliğinin İddiaları: 1136 sayılı Kanunun 5/1-a engelinden
 
 ## Danıştay 3. D. 2023/4130 E., 2024/2847 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087696800)
+
 Davacı tarafından, alımlarının gerçek olduğu, eksik incelemeye dayalı olarak yapılan tarhiyatın hukuka uygun düşmediği ileri sürülerek kararın aleyhe olan hüküm fıkrasının bozulması istenilmektedir.
 
 …
@@ -87,6 +99,8 @@ Davacı tarafından, alımlarının gerçek olduğu, eksik incelemeye dayalı ol
 Karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi'nin 2. maddesinde, bu tarifede yazılı avukatlık ücretinin, kesin hüküm elde edilinceye kadar olan dava, iş ve işlemler karşılığı olduğu düzenlemesi yer almaktadır.
 
 ## Danıştay 8. D. 2022/103 E., 2024/2321 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072672500)
 
 İlk Derece Mahkemesi kararının özeti: ...İdare Mahkemesince verilen ...tarih ve E:..., K:… sayılı kararda; adı geçenin PKK Terör Örgütüne üye olmak suçundan yargılandığı davada ….
 
@@ -102,6 +116,8 @@ Karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi'nin 2. madd
 
 ## Danıştay 8. D. 2022/3392 E., 2024/2217 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072315500)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -114,6 +130,8 @@ Karar tarihinde yürürlükte olan Avukatlık Asgari Ücret Tarifesi'nin 2. madd
 2\. ...Bölge İdare Mahkemesi ... İdari Dava Dairesinin ...gün ve E:..., K:...sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2022/4022 E., 2024/1558 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1069406100)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:... , K:... sayılı kararıyla; "FETÖ/PDY silahlı terör örgütüne üye olmak" suçundan ...
 
@@ -134,6 +152,8 @@ Davacı avukatın 1136 sayılı Kanun'un 136/1. maddesi uyarınca meslekten çı
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/370 E., 2024/276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058407100)
+
 2577 sayılı İdari Yargılama Usulü Kanunu'nun 46. ve 48., 7201 sayılı Tebligat Kanunu'nun 11., 1136 sayılı Avukatlık Kanunu'nun 42/1. ve 2577 sayılı Kanunun 31. maddesiyle gönderme yapılan 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 81. ve 82. maddelerine yer verilerek, …
 
 …
@@ -141,6 +161,8 @@ Davacı avukatın 1136 sayılı Kanun'un 136/1. maddesi uyarınca meslekten çı
 Temyiz isteminin süre aşımı nedeniyle reddine ilişkin Danıştay Beşinci Dairesinin temyize konu 28/09/2020 tarih ve E:2016/18890 sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2021/6207 E., 2023/7720 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040742700)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; baro levhasına yazılma isteminde bulunan müdahil ... hakkında FETÖ/PDY Silahlı Terör Örgütüne üye olmak suçundan … Cumhuriyet Başsavcılığının … sayılı dosyası üzerinden yürütülen ceza soruşturması neticesinde ...
 
@@ -153,6 +175,8 @@ Temyiz isteminin süre aşımı nedeniyle reddine ilişkin Danıştay Beşinci D
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … gün ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2022/1777 E., 2023/6890 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044555500)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen …
 
@@ -174,6 +198,8 @@ Bölge İdare Mahkemesi ... İdari Dava Dairesinin … gün ve E:…, K:… say�
 
 ## Danıştay 8. D. 2021/7355 E., 2023/5937 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031630700)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; 1136 sayılı Avukatlık Kanunu'nun 5. maddesiyle, anılan maddenin birinci fıkrasının (a) bendinde yazılı cezalardan birini gerektiren bir suçtan kovuşturma altında bulunulması halinde avukatlığa alınma isteği hakkındaki kararın bu kovuşturmanın sonuna kadar bekletilmesi konusunda davalı idareye takdir hakkı tanınmış ise de, baro levhasına yazılma talebinde bulunan ... hakkında (FETÖ/PDY) silahlı terör örgütüne üye olma suçundan ...
 
 …
@@ -192,11 +218,15 @@ sayılı dosyasında yeniden yapılan yargılamada, müdahil hakkında hükmün 
 
 ## Danıştay 7. D. 2021/397 E., 2023/1759 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/950505600)
+
 DAVACILARIN İDDİALARI :1136 sayılı Avukatlık Kanunu uyarınca kamu hizmeti niteliğindeki avukatlık mesleklerini yürütebilmek için 5809 sayılı Elektronik Haberleşme Kanunu ile düzenlenen haberleşme hizmetlerinden faydalanan, farklı işletmelerden hizmet alan abone oldukları, 6802 sayılı Kanun'un 39. maddesinin değişik 7. fıkrası ile 1. fıkradaki oranları ayrı ayrı veya birlikte sıfıra kadar indirmeye, iki katına kadar artırmaya Cumhurbaşkanına yetki verildiği, Kanun'la verilen bu yetki uyarınca özel iletişim vergisi oranlarının %7,5 den %10 'a çıkarılmasının kamu yararına aykırı bulunduğu, Anayasa'nın 73. maddesinde, verginin, yurttaşların mali gücüne göre alınması ve verginin genelliği ilkeleri ile vergilendirmede eşitlik ve adaletin sağlanmasının hedeflendiği, Anayasa Mahkemesi kararlarında belirtildiği üzere, vergilendirmede gelir, sermaye ve harcamaların ölçüt olarak alınacağı, ayrıca, ekonomik değer ile mali gücün de göz önünde bulundurularak vergilendirme yapılması gerektiği, mali güce göre vergilendirmenin ise, yükümlülerin ekonomik ve kişisel durumlarına göre vergi alınması, diğer bir anlatımla mali gücü fazla olanın çok, mali gücü yetersiz olanın da az vergi ödemesi olarak
 anlaşılması gerektiği, özel iletişim vergi oranlarının artırılması konusunda Cumhurbaşkanına Kanun ile yetki verilmiş ise de, hangi sebep ve kamu yararı amacı için bu yetkinin kullanıldığının açıkça ortaya konulmasının zorunlu bulunduğu, dava konusu Karar incelendiğinde, herhangi bir sebep ve gerekçe belirtilmeksizin artırım yapıldığı, bu durumdaki idari işlemlerin ise hukuka uygunluk denetiminin yapılamayacağı gibi her idari işlemin geçerli bir nedene dayanması gerektiği genel kuralına da aykırı hareket edildiği, pandemi döneminde eğitim- öğretim de dahil olmak üzere kamu hizmetlerinin büyük bir kısmının online olarak gerçekleştirildiği, Birleşmiş Milletler İnsan Hakları Konseyinin 2016 tarihli bir kararında, internet erişimi ve dijital uçurumun giderilmesi konusunda devlete yükümlülük getirmiş olmasına karşın, temel kamu hizmetlerine erişim için internet altyapısının zorunlu hale gelmesi nedeniyle bu hizmetlerin gelir elde etmenin bir yolu olarak görülmemesi, aksine öğrencilerin eğitim hakkından yararlanabilmesi, eğitimde fırsat eşitliği sağlanabilmesi, ihtiyaç sahiplerine, mali gücü yetersiz yurttaşlara daha uygun koşullarla bu hakkın sağlanması, çalışanların işlerini
 sürdürebilmesi ve kesintisiz bir şekilde işyerine erişim sağlayabilmesi, e-devlet kapısından sunulan hizmetlere erişim sağlanması ve ekonomik açıdan sıkıntı yaşayan yurttaşların en azından bu şekilde bir sosyal haktan faydalanmaları temelinde özel iletişim vergisi oranının artırılmak yerine azaltılması gerektiği, temel bir insan hakkı konumuna gelen internete erişim hakkının tesisi için vergi artırımı yapılmasının yukarıda belirtilen ilkelerle uyumlu olmadığı ileri sürülerek dava konusu Kararın iptali istenilmektedir.
 
 ## Danıştay 8. D. 2021/4922 E., 2023/974 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919928400)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararıyla; … hakkında DHKP-C Terör Örgütü üyeliği suçundan açılan kamu davası sonucunda ...
 
@@ -209,6 +239,8 @@ Bu çerçevede; davacı hakkında 1136 sayılı Kanun'un 5/1-a maddesi kapsamın
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … gün ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 4. D. 2019/5419 E., 2023/103 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/913180100)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -239,6 +271,8 @@ Temyize konu … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve 
 
 ## Danıştay 8. D. 2020/5989 E., 2022/6652 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938491800)
+
 Çoklu baro düzenlemesi olarak bilinen Avukatlık Kanunu değişikliği nedeniyle Avukatlık Kanunu Yönetmeliğinde değişiklik getiren dava konusu Yönetmeliğin, kamu kurumu niteliğinde meslek kuruluşu olan baroların kamusallık niteliğine zarar vereceği, Anayasa’nın 123. maddesi gereği İdarenin kuruluş ve görevleriyle bir bütün olduğu, baroların da temsilcileri aracılığıyla onlarca kamusal üst kollektif kurumun bileşeni olduğu (örneğin çevre kurulları, kent konseyleri, vergi uzlaşma komisyonları, tüketici heyetleri vb.
 İdari kurullar), anayasal ulusal egemenliğin de ancak devlet ve diğer kamu gücü otoritelerinin birbirlerini denetleyen ve dengeleyen birliğiyle mümkün olabileceği, baroların Anayasa’nın 135. maddesi bağlamında, kamu gücü kullanan müşterek toplumsal ihtiyacın uzmanlaşmış bir korparatif parçasını sunan kamu kurumu olduğu, avukatlığın yargının üç temel sac ayağından biri olup bağımsız olduğu, görevini yerine getirebilmesinin ancak bağımsızlığı ile mümkün olabileceği, baroların en önemli görevinin de bu bağımsızlığın korunması olduğu, bu görevin parçası olarak bir yandan özerk olma niteliğine sahip olan baroların, diğer yandan kamu tüzel kişiliğine sahip olduğu, faaliyet gösterilen alanlarda kanunla belirtilen sınırlarla tekel konumda olduğu, bu tekel konumun da kamusal gücün kullanımı ve kamu yararına faaliyet yürütmenin bir gereği olduğu belirtilmiştir.
 
@@ -251,6 +285,8 @@ ve dönüşümlü temsili esas alınarak yapılır.”, 07.11.2013 tarihli ve 65
 1.02.09.2020 tarih ve 31232 sayılı Resmi Gazete’de yayımlanarak yürürlüğe giren Türkiye Barolar Birliği Avukatlık Kanunu Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmelik ile 19.06.2002 tarih ve 24790 sayılı Resmi Gazete’de yayımlanan Türkiye Barolar Birliği Avukatlık Kanunu Yönetmeliği’nin 28, 29, 30, 31, 32. maddelerinin iptali istemi yönünden DAVANIN REDDİNE …
 
 ## Danıştay 8. D. 2020/6550 E., 2022/6643 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985913800)
 
 DAVALI İDARELERİN SAVUNMASI :
 

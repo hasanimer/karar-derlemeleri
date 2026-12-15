@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2024/1934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076152100)
+
 Davalı vekilinin cevap dilekçesinden özetle; davacı tarafça açılan haksız ve hukuka aykırı davayı kabul etmediklerini ve reddini talep ettiklerihi, davacının kooperatifin kuruluşundan itibaren davalıdan talepte bulunduğunu üye olduğu taıhıin esas alınmadığını, 10.06.2022 tarihli 7410 sayılı yasa ile Kooperatifler Kanunu'na geçici 11. madde eklendiğini ve söz konusu maddede; inşaatların etaplar halinde yapılarak teslim edilmesi, terkin edilmemiş olması, yapımı tamamlanan etapta bağımsız bölüm malikine koopergtifçe tahakkuk ettirilen bedelin ödenmiş olması, kooperatif tarafından üyeye konutun tapusunun verilmiş olması şartlarının birlikte sağlanması halinde, konutun tapu devrinin yapılmasından sonraki dönemler için yönetim giderleri hariç herhangi bir bedel istenemeyeceginin hüküm altına alındığını, söz konusu maddeye göre davacının yasa gereği alacak talep etmesinin mümkün olmadığını; ayrıca davacı talebinin zaman aşımına uğradığını belirterek davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -37,11 +39,15 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 14/06/2024 tari
 
 ## İstanbul BAM 17. HD 2024/1533 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103743700)
+
 1988 yılına ait genel kurul kararının temin edildiği, bu durumda genel kurul kararlarına göre ödenmesi gereken aidat miktarının 283.150.000 TL olduğu, davacının ödemelerinin bir önceki rapor gibi 81.575.000 TL olması gerektiği kanaati oluştuğu, ödenmeyen aidatlar için 1993-1994 yılları haricinde diğer yıllarda belirlenen bir faiz oranı olmadığı, bu nedenle ödenmesi gereken rakamın tespitinde faiz hesaplamasının yanlış olacağı kanaati oluştuğu, düzenli ödeme yapan bir üyenin ödediği miktarın toplamının 284.200.000 TL olduğu bildirilmiştir.Farklı heyet tarafından sunulan 03.02.2010 tarihli bilirkişi raporunda; dosyada kooperatifin kurulduğu 1987 yılından üye ödentilerinin yapıldığı en son yıl olan 1997 yılına kadar tüm genel kurul tutanaklarının bulunmadığı, ancak düzenli ödeme yapan ortağın (...) bu yıllar arasında toplam 287.920,000 TL ödediği, davacının yaptığı ödemeler toplamının kredi tutarı (50.000.000 TL) dahil 145.210.000 TL olduğu, her iki ödemenin dava tarihi itibariyle değerlendirilmesi durumunda davacı ödemelerinin 15.059,00 YTL olduğu, normal bir üyenin ise 28.400,00 YTL olduğu, 21/06/1998 tarihli 1997 olağan genel kurul kararında, dava konusu daire için davacının
 357.246.000 TL ek ödeme yapması şartıyla üyeliğin devamı yönünde karar alınmakla geçmiş ödemelerin yerine yeni bir ödeme belirlendiği, buna göre ise dava konusu dairenin davacı adına tesciline karar verilmesi düşüncesi oluşursa söz konusu bedelin dava tarihi itibariyle değerinin güncellenmesi ile davacı tarafından ödenmesi gerektiği, 357.246.000 (eski) TL'nin ise dava tarihi itibariyle değerinin 2.572,17 YTL olduğu, normal bir daire ile davacının ödemeleri arasında dava tarihi itibariyle 13.341,00 YTL fark bulunduğu, davacının dairesine emsal bir daireye yapılan ödemelere yönelik bir bilginin dosyada bulunmadığı bildirilmiştir.Farklı heyet tarafından sunulan 04.11.2010 tarihli bilirkişi raporunda; davacı ve normal üyenin yaptığı ödemelerin dava tarihi itibariyle değerlendirilmesi durumunda davacı ödemelerinin 16.115,83 YTL (yeni) olduğu, normal bir üyenin ise 29.872,65 YTL olduğu, 21.06.2006 tarihinde yapılan 1997 tarihli genel kurul kararına göre davacının yapması gereken 357.246.000 TL'lik ödemenin dava tarihi itibariyle değerinin 2.165,15 YTL olduğu, normal bir daire ile davacının ödemeleri arasında dava tarihi itibariyle 13.756,81 YTL fark olduğu, davacının dava tarihi
 itibariyle toplam borcunun 15.921,96 YTL (13.756,81+2.165,15) olduğu, davacının güncel tarih olan 2010 Eylül itibariyle toplam borcunun ise 28.118,60 TL (24.294,89 TL+3.823,71TL) olduğu bildirilmiştir.Mahkemenin 24/02/2011 tarihli celsesinde 28.118,60 TL aidat bedelinin depo edilmesi için verilen kesin süre üzerine davacı tarafından 04/03/2011 tarihinde 28.118,60 TL Mahkeme veznesine depo edilmiştir.
 
 ## İstanbul BAM 53. HD 2024/1197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1090661400)
 
 Noterliğinin 23.01.1998 tarih ... yevmiye sayılı Düzenleme Şeklinde Gayrimenkul Satış Vaadi ve Kat Karşılığı İnşaat Sözleşmesi'nin yapıldığı; davalı ... Limited Şirketi ile davalı ... Konut Yapı Kooperatifi arasında da dava dosyasında mevcut bulunan ve Kadıköy ... Noterliğinin 23.02.1998 tarih ... yevmiye sayılı "Düzenleme Şeklinde Ek Mukavelenin" yapıldığı, bu sözleşme ile davalı ...'nun, arsa sahipleri ile yaptığı sözleşmede kendisine düşecek %55 payın %50'sini, sözleşmenin Tapuya Şerh Verme ve Müteahhidin Devir Yetkisi isimli 14.maddesine istinaden mütcahhitlik hak ve hissesini 15.000.000.000-TL mukabilinde Müteahhit Sınırlı Sorumlu ... Yapı Kooperatifine devir ve temlik ettiği, ayrıca ikinci sözleşmenin birinci sözleşmenin ayrılmaz bir parçası olduğunun kabul edildiği;
 Ümraniye Belediye Başkanlığı İmar ve Şehircilik Müdürlüğü'nün 05.08.2011 tarihli yazısına göre; davaya konu yerle ilgili olarak yapılan incelemede, söz konusu parselde yer alan A, B, C, D ve E bloklarına ilişkin mimari projenin 05.06.1998 tarihinde onaylandığı, ayrıca E Bloğa ait 14.09.2009 tarih 2000/5487 sayılı mimari tadilat projesinin mevcut olduğu ve söz konusu bloklara ait 27.03.2009 tarih ve 2008/20194 sayılı yapı kullanma izin belgelerinin düzenlendiği, asıl dosya davacısının 05/06/2001-05/06/2003 tarihleri arasındaki kira alacağı davasında, Anadolu 21. Asliye Hukuk Mahkemesi'nin 25.06.2019 tarih 2018/69E-2019/150K sayılı kararında “05.12.2001 ile 05.05.2003 tarihleri arasındaki süre için gecikme tazminatına karar verildiği, bu kararın Yargıtay 15.
@@ -52,6 +58,8 @@ Hukuk Dairesi'nin 08.07.2020 tarih 2019/3058-2187K karar sayılı ilamı ile ona
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı-birleşen davalılar vekilinin istinaf başvurusunun KABULÜNE, 2-İSTANBUL ANADOLU 5. ASLİYE TİCARET MAHKEMESİ'nin 26/12/2023 tarih, 2019/334 Esas, 2023/1081 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2024/1163 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075237000)
 
 Dava, kooperatif aidat alacağının tahsili için başlatılan ilamsız icra takibine yapılan itirazın iptali istemine ilişkindir.
 
@@ -68,6 +76,8 @@ Davacı kooperatifin 2003,2004,2005,2006,2007 ve 2015 yıllarında yapılan gene
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı asillerin istinaf başvurusunun KABULÜ ile Bakırköy 2. Asliye Ticaret Mahkemesinin 2016/135 E. 2021/311 K. Sayılı 23/03/2021 tarihli kararının 6100 sayılı HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 31. HD 2024/1152 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101673500)
 
 Davacı vekili istinaf başvuru dilekçesinde; davacının 26/04/2010 tarihli sözleşmeye istinaden düzenlenen 22/05/2014 tarihli 26 numaralı hak edişten 51.785,85 TL, 01/03/2013 tarihli sözleşmeye istinaden düzenlenen 22/05/2014 tarihli 3 numaralı hak edişten 1.331.294,24 TL olmak üzere iş bitim tarihi itibariyle 1.383.080,09 TL alacaklı olduğunu, taraflar arasında imzalanan sözleşmenin 13.2. maddesine göre de bilirkişi raporunda belirtildiği üzere 477.313,36 TL gecikme cezası talep edebileceğinin açık olduğunu, dosya kapsamında bilirkişi raporunun aksine bir bilgi ve belge bulunmadığını, taleplerinin reddedilmesine dair bir gerekçe de bulunmadığını, yine sözleşmenin davalı tarafça feshedildiğini, sözleşmenin feshi nedeniyle cezai şarta hak kazanamayacaklarına dair yerel mahkeme kararının da hatalı olduğunu, eksik inceleme ve araştırma neticesinde verilen kararın isabetli olmadığını ileri sürerek, yerel mahkemenin kararının istinaf incelemesi yapılarak kaldırılmasını ve davanın tümden kabulüne karar verilmesini istemiştir.
 
@@ -99,6 +109,8 @@ Birleşen davada davacı üye ... peşin üyelik iddiasına dayalı olarak devra
 
 ## İstanbul BAM 17. HD 2024/959 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066746400)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; davalının davacı kooperatif üyesi olduğu, kooperatif genel kurulunca alınan kararlar doğrultusunda aidat borcunun oluştuğu, bilirkişi raporunda belirlendiği üzere bir kısım ödemeler düştükten sonra bakiye 6.686,00 TL asıl alacak, 875,86 TL faiz olmak üzere toplam 7.561,86 TL alacağın olduğu gerekçesi ile davanın kısmen kabulüne, alacak likit olmadığından icra inkar tazminatına hükmedilmesine yer olmadığına, şartları oluşmadığından davalı lehine kötü niyet tazminatına hükmedilmesine yer olmadığına karar verilmiştir.
 
 …
@@ -116,6 +128,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere, 1-Davacı vekilinin istin
 
 ## Kayseri BAM 6. HD 2024/889 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1025544000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkeme kararında; "... Yargılama sonunda tüm dosya kapsamına göre; Kooperatifler Kanunu'nun geçici 11.
 
 …
@@ -129,6 +143,8 @@ H.D 2024/583 Esas 2024/705 Karar, 2024/584 Esas 2024/710 Karar, 2024/142 Esas 20
 28.12.2011- 31.05.2022 tarihleri arasında davalının ödemesi gereken aidat tutarının 165.800 TL olduğu davalının ödediği tutaralar bu meblağdan düşüldüğünde belirtilen dönem için kooperatifin 83.567 TL aidat alacağının olduğunun belirtildiği görülmüştür.28.12.2023 tarihli rapor Dairemizin benzer dava dosyalarında verdiği kararlara uygun hazırlandığı görülmüştür.Tüm bu açıklamalar ışığında mahkemece davanın kabulüne karar verilmesi gerekirken yanılgılı gerekçe ile reddine karar verilmesi usul ve yasaya aykırı görülmüştür. Bu doğrulutda davacının istinaf talebinin kabulü ile "Davanın KABULÜ ile, 9.000,00 TL aidat alacağının dava tarihi olan 06/06/2022 tarihinden itibaren, 74.567 -TL aidat alacağının ıslah tarihi olan 08/06/2023 tarihinden itibaren işleyecek yıllık %18 / aylık %1,5 faiz ile birlikte davalıdan alınarak davacıya verilmesine," şeklinde yeniden hüküm kurmak gerekmiştir.
 
 ## İzmir BAM 20. HD 2024/856 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031805400)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili kooperatifin, üyesi olan davalıdan kooperatif aidat alacağının tahsili istemi ile İzmir 11. İcra müdürlüğünün 2017/2119 esas sayılı dosyası ile takip yaptıklarını, davalının haksız olarak takibe itiraz ettiğini ileri sürerek, faize ilişkin takip ve dava haklarını saklı tutarak haksız ve dayanaksız itirazın iptalini, takibin devamını, borçlunun %20'den aşağı olmamak üzere icra inkar tazminatı ödemesini, yargılama giderleri ve vekalet ücretinin davalıya yükletilmesini talep ve dava etmiştir.
 
@@ -154,6 +170,8 @@ Davalı vekilinin İzmir 3. Asliye Ticaret Mahkemesi'nin 2022/527 Esas - 2023/80
 
 ## İstanbul BAM 45. HD 2024/743 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040596700)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''... 6102 sayılı TTK.
 
 …
@@ -174,6 +192,8 @@ Dava; kooperatif aidat borcu nedeniyle başlatılan ilamsız icra takibine vaki 
 Bu sebeple söz konusu kararın kesinleşip kesinleşmediğinin, takibe dayanak genel kurul kararlarının geçerliliğini koruyup korumadığının araştırılması, daha sonra kooperatifler konusunda uzman bir bilirkişiden takipte talep edilen aidat borcu ile ilgili kooperatif defterleri üzerinde dosyadaki bilgi ve belgelerle birlikte inceleme yaptırılarak açıklayıcı ve denetime elverişli bilirkişi raporu alındıktan sonra bir karar verilmesi gerekirken eksik inceleme ile yazılı şekilde karar verilmesi yerinde olmadığından davalının istinaf başvuru talebinin kabulü ile HMK'nın 353/1.a.6 maddesi gereğince ilk derece mahkemesi kararının kaldırılmasına, dosyanın mahkemesine gönderilmesine ilişkin aşağıdaki şekilde hüküm kurulmuştur.
 
 ## Sakarya BAM 7. HD 2024/567 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016556300)
 
 Davacı vekili dava dilekçesinde özetle; eşi ...'ın son birkaç yılda psikolojik sorunlar yaşadığını, sonrasında ise tamamen vurdumduymaz olarak bir çok hatalı işe girdiğini, başkasının borcunu üstlendiğini, taşınmazlarını devrettiğini, akıbetini sormadığını, bir çok borca girdiğini, bir çok senet düzenlediğini, kendisinden ne istenirse hayır demeden yaptığını, hakkında yapılan asılsız takiplere itiraz etmediğini, kontrolden tamamen çıktığını, bu nedenle kendisi hakkında kısıtlama talebinde bulunduğunu, Gebze 2.Sulh Hukuk Mahkemesi'nin 2019/198 Esas sayılı dosyasından kısıtlama kararı verilmesini talep ettiklerini, geçici vesayet kararı aldığını, arabuluculuk başvurusunu yaptığını, eşinin 2010 yılında davalı kooperatifin Darıca ilçesinde yapmaya başladığı binaları bitirememesi nedeni ile sıkıntı yaşayan kooperatif başkanı ...'ye yardım ettiğini, inşaatı bitirmesi için ortağı olduğu Çalışkanlar İnş.
 

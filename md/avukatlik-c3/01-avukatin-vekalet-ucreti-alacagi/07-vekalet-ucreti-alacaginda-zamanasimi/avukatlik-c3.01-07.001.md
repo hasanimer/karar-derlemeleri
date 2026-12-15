@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 8. D. 2023/2021 E., 2023/2038 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993575300)
+
 İdari Yargılama Usulünde geçerli olan resen araştırma ve yazılılık ilkesi gereği dava dilekçelerinin, 2577 sayılı Kanunda belirtilen şekil kurallarına uygun bir biçimde ve yargılamanın gerektirdiği bilgileri içerecek nitelikte düzenlenmesi gerekmektedir. Bunu sağlamak için, dava dilekçelerinde; dava konusu edilen işlemlerin ve dava sebeplerinin, bir başka ifadeyle; idari işlemin içerdiği iddia edilen hukuka aykırılığın dayandığı hukuk kurallarının açık ve net bir biçimde somut olarak belirtilmesi şarttır. Ayrıca birden fazla işlemin davaya konu edilmesi ya da bir işlemin birden fazla madde, fıkra veya bendinin iptalinin istenilmesi halinde söz konusu işlemler ve bu işlemlerin hangi madde veya fıkralarının iptalinin istendiğinin tek tek sayılmak suretiyle belirtilmesi de yukarıda alıntısı yapılan düzenlemeler ve idari yargılama usulü ilkelerinin bir gereğidir.
 
 Dosyanın incelenmesinden; dava konusu düzenlemenin avukatların vekalet ücreti alacaklarından da vazgeçilmesi sonucunu doğurduğundan Avukatlık Kanunu'na, Anayasa ile güvence altına alınan angarya yasağı ve mülkiyet hakkına aykırılık taşıdığı; öte yandan, getirilen düzenlemeler ile zamanaşımına uğramış alacakların da Kanun kapsamında olduğu, bu durumun da dar gelirli vatandaşları korumaktan ziyade şirketlerin defterlerinde kaydı görünen alacakları vergi kaydından düşme imkanı sağladığı, yine Tebliğ ile, MTS ile yürütülen icra dosyaları bakımından alacaklı avukatın alacak hakkından feragat etme şartı açıkça düzenlenmişken icra dairelerinde takip edilen icra dosyaları bakımından avukatın iradesine bırakılmaksızın doğrudan alacaklının talebi üzerine işlem yapılabilmesinin sağlandığı ve Tebliğ'in bazı hükümlerinde feragat kavramı kullanılmaktayken bazı hükümlerinde vazgeçme kavramının kullanılmasının belirlilik ilkesine aykırılık teşkil ettiği ileri sürülerek dava konusu Tebliğ'in tamamının iptaline karar verilmesi istemiyle bakılan davanın açıldığı anlaşılmaktadır.
@@ -31,6 +33,8 @@ Yeniden açılacak dava için ayrıca harç alınmayacağının ve aynı yanlı�
 
 ## Danıştay 8. D. 2023/1818 E., 2023/1539 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919298600)
+
 Dosyanın incelenmesinden; dava konusu düzenlemenin avukatların vekalet ücreti alacaklarından da vazgeçilmesi sonucunu doğurduğundan Avukatlık Kanunu'na, Anayasa ile güvence altına alınan angarya yasağı ve mülkiyet hakkına aykırılık taşıdığı; öte yandan, getirilen düzenlemeler ile zamanaşımına uğramış alacakların da Kanun kapsamında olduğu, bu durumun da dar gelirli vatandaşları korumaktan ziyade şirketlerin defterlerinde kaydı görünen alacakları vergi kaydından düşme imkanı sağladığı, yine Tebliğ ile, MTS ile yürütülen icra dosyaları bakımından alacaklı avukatın alacak hakkından feragat etme şartı açıkça düzenlenmişken icra dairelerinde takip edilen icra dosyaları bakımından avukatın iradesine bırakılmaksızın doğrudan alacaklının talebi üzerine işlem yapılabilmesinin sağlandığı ve Tebliğ'in bazı hükümlerinde feragat kavramı kullanılmaktayken bazı hükümlerinde vazgeçme kavramının kullanılmasının belirlilik ilkesine aykırılık teşkil ettiği ileri sürülerek dava konusu Tebliğ'in tamamının iptaline karar verilmesi istemiyle bakılan davanın açıldığı anlaşılmaktadır.
 
 …
@@ -38,6 +42,8 @@ Dosyanın incelenmesinden; dava konusu düzenlemenin avukatların vekalet ücret
 (X-) Davacı Türkiye Barolar Birliği tarafından, 7420 sayılı Gelir Vergisi Kanunu ile Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişiklik Yapılmasına Dair Kanun'un Geçici 2. maddesinin Anayasa'ya aykırı olduğu iddiasıyla bu maddeye dayanılarak hazırlanan dava konusu Tebliğ'in tamamının iptalinin istenilmesinde 2577 sayılı Kanun'un 3. maddesine aykırı bir yön bulunmadığı görüşüyle, davalı idarenin savunması alındıktan sonra, yürütmenin durdurulmasına ilişkin isteğin …
 
 ## Yargıtay HGK 2022/3 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747772300)
 
 Davacı vekili; avukat olan müvekkilinin davalının vekili olarak bir kısım dava ve işleri takip ettiğini, görevini gereği gibi ifa etmesine rağmen 25.10.2010 tarihinde haksız şekilde azledildiğini, haksız azil nedeniyle 1136 sayılı Avukatlık Kanunu’nun 163 ve 164. maddeleri çerçevesinde hak edilen (takip edilen işlerin değeri üzerinden %20 oranıyla hesaplanan) vekâlet ücretinin ödenmesi için davalıya gönderilen ihtardan sonuç alamadıklarını, kendilerini oyalayan davalı hakkında zamanaşımının dolmasına birkaç ay kala muaccel 7.949.333,34TL ücret alacağı ve fer’îlerinden (fazlaya ilişkin hakları saklı tutarak) 4.000.000TL'lik kısım için Gaziantep 13.
 
@@ -50,6 +56,8 @@ Mahkemece bozmaya uyularak yapılan yargılama sonunda 09.02.2017 tarihli, 2016/
 Direnme yoluyla Hukuk Genel Kurulu önüne gelen uyuşmazlık; haksız azledilen davacı avukatın Avukatlık Kanunu’nun 164/4. maddesi çerçevesinde vekâlet ücreti alacağının tahsilini istediği eldeki davada, mahkemece davanın belirsiz alacak davası olarak nitelendirilip bu bağlamda dava değerini arttıran talep dilekçesindeki alacak miktarı yönünden zamanaşımının işlemeyeceği değerlendirilerek davanın kabulüne karar verilmesinin yerinde olup olmadığı noktasında toplanmaktadır.
 
 ## Yargıtay HGK 2020/955 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638595700)
 
 Davacı vekili 15.06.2011 tarihli dava dilekçesinde; avukat olan müvekkilinin, davalıların vekili sıfatıyla Kadıköy 2. Asliye Hukuk Mahkemesinin 2001/1144 E., Kadıköy 2.
 
@@ -66,6 +74,8 @@ Tüm bunlar göz önüne alındığında eldeki uyuşmazlığa konu dava ve işl
 Davacı vekilinin temyiz itirazlarının reddi ile hükmün ONANMASINA …
 
 ## Yargıtay HGK 2017/1578 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/386426100)
 
 Davacı ... Gazetecilik A.Ş. İzmir Şubesi aleyhine İzmir 5. Sulh Hukuk Mahkemesinde açtığı davanın zamanaşımından reddedildiğini, aleyhine hükmedilen vekâlet ücreti alacağı için merkezi İstanbul’da bulunan "... Gazetecilik AŞ" vekili tarafından İzmir 18. İcra Dairesinin 2013/7432 nolu dosyası ile ilamlı icra takibi başlatıldığını, takibe konu ilamın tarafı "... Gazetecilik Anonim Şirketi İzmir Şubesi" olmasına rağmen icra takibinin İstanbul Ticaret Siciline kayıtlı tüzel kişilik olan "... Gazetecilik AŞ” tarafından yapıldığını, bu sebeple takibin iptali talebiyle İzmir 1. İcra Hukuk Mahkemesine başvurduğunu, mahkemece 10.03.2014 gün, 2014/165 Esas-2014/214 Karar sayılı kararı ile talebin reddedildiğini, ayrıca ilama dayalı takiplerde alacaklı vekilinin ancak ilamın tarafı adına tanzim edilen vekâletname ile işlem yapması gerektiğini, takibin İstanbul'daki şirket adına alınan vekâlet ile başlatıldığını, ilamlı takiplerde icra emrinin ilamda yer alan vekile tebliğ edilmesi gerekirken icra emrinin avukatına tebliğ edilmediğini, bu konuya ilişkin şikâyetinin de İzmir 1.
 İcra Hukuk Mahkemesinin 12.05.2014 gün, 2014/333 Esas-2014/404 Karar sayılı kararıyla reddine karar verildiğini, İcra Dairesince maaşının 1/4'ü ile tazminatlarının tamamının haczine ilişkin iş yerine müzekkere gönderildiği hâlde bunu zamanında İcra Dairesine göndermeyen işveren hakkında İİK'nın 356. maddesi uyarınca işlem yapılmadığını, bu konuya ilişkin de şikâyet yoluna başvurduğunu, İzmir 1. İcra Hukuk Mahkemesinin 02.06.2014 gün, 2014/413 Esas-2014/492 Karar sayılı kararı ile başka bir şirkete maaş haczi müzekkeresinin iptali talebinin reddedildiğini, sadece İİK'nın 357. maddesi uyarınca maaşın 1/4'ünü İcra Dairesine göndermeyen işveren şirket hakkında suç duyurusunda bulunması talebinin kabul edildiğini, İzmir 1. İcra Hukuk Mahkemesi hâkiminin verdiği kararlarla zarara uğradığını ileri sürerek adli yardım talebinin kabulü ile HMK'nın 46. maddesi uyarınca 5.000,00-TL manevi tazminatın davalıdan tahsiline karar verilmesi isteminde bulunmuştur.
@@ -94,6 +104,8 @@ Bu durumda mahkemece ayrı bir Tüketici Mahkemesi var ise görevsizlik kararı 
 
 ## Yargıtay 3. HD 2025/2509 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147789600)
+
 Davacı vekili; müvekkili ile davalıların, kamulaştırmasız el atmadan ... tazminat davasını açıp takip etmesi için sözlü olarak anlaşmaya vardıklarını, 31.05.2012 tarihinde müvekkili adına vekaletname düzenlendiğini, dava dosyasının 08.05.2014 tarihinde karara çıktığını ve temyiz edilmemesi üzerine 25.09.2014 tarihinde kesinleşen ilamın 14.11.2014 tarihinde icra takibine konu edildiğini, ödeme yapılacağı 10.12.2014 tarihinde davalılar tarafından ilam vekalet ücreti dışında ahzu kabz yetkisini kaldırdıklarına dair ihtar gönderildiğini, ahzu kabz yetkisinin kaldırılmasının azil niteliğinde olduğunu, aksi durumunda ise ... sarsıcı haklı istifa nedeni olduğunu, ödeme yapılması nedeniyle vekalet ücreti alacağının muaccel hale geldiğini, 1136 sayılı Avukatlık Kanunu'nun (1136 sayılı Kanun) 174. maddesi uyarınca vekalet ücretinin tamamına ve icra takibindeki karşı taraf vekalet ücretine hak kazanıldığını, 07.01.2015 tarihli ihtarname ile nispi vekalet ücretinin ödenmesinin ihtar edildiğini ancak ödenmediğini ileri sürerek; şimdilik 500,00 TL'nin müddeabihin değerinin %10-20 arasındaki bir miktar oranında belirlenerek ödemenin yapıldığı günden itibaren işleyecek yasal faizi ile birlikte
 müştereken ve müteselsilen davalılardan tahsiline karar verilmesini talep etmiş; 09.10.2017 tarihli dilekçesi ile karşı taraf icra vekalet ücretinden ... avukatlık ücreti talebinden vazgeçtiğini bildirmiş; 16.03.2023 tarihli bedel artırım dilekçesi ile müvekkilinin 488.890,37 TL alacağı olduğunu belirttikten sonra alacağın belirsiz alacak davasına konu olduğu da dikkate alınarak ihtarnamenin gönderildiği 07.01.2015 tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -106,6 +118,8 @@ Davacı vekil tarafından açılarak takip edilen dava dosyasının kesinleşmes
 İlk Derece Mahkemesi kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 373. maddesi uyarınca davalılar yararına BOZULMASINA …
 
 ## Yargıtay 2. HD 2024/3322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066986400)
 
 Davacı vekili 13.09.2021 tarihli dilekçesinde; 3404 ada 1 parsel sayılı taşınmaz yönünden talep miktarını artırarak toplam 235.000,00 TL alacağın dava tarihinden itibaren işleyecek yasal faizi ile bilikte davalılardan tahsilini talep etmiştir.
 
@@ -123,6 +137,8 @@ yönünden de talebin reddine karar verilmiştir.
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2024/3021 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091671000)
 
 Davacı vekili; halen müvekkili idarede sözleşmeli avukat olarak çalışan davalının 01.05.2007 tarihli dilekçe ile 25 adet dosyaya ait hak ettiği vekalet ücretinin tarafına ödenmesini talep etmesi üzerine müvekkili idarece 24.05.2007 tarihinde 15.991,22 TL'nin hesabına yatırıldığını, ancak Şanlıurfa 1.
 
@@ -145,6 +161,8 @@ Karşı dava yönünden temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Us
 
 ## Yargıtay 3. HD 2024/2708 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1097289400)
+
 Davacı; 1998 yılında Dünya Bankası Projelerinde avukat olarak çalıştığı sırada Başbakanlık Proje Uygulama Birimi ile imzalamış olduğu sözleşme kapsamında avukatlığa başladığını, daha sonra bu kurumun davalı TOKİ'ye devredildiğini, TOKİ tarafından düzenlenen vekaletname ile Ankara 16. Asliye Ticaret Mahkemesinin 2012/346 E., Ankara 8. Asliye Ticaret Mahkemesinin 2012/551 E. ve Ankara 8.
 
 …
@@ -156,6 +174,8 @@ Yukarıda belirtilen kanun hükümleri doğrultusunda, temyizen incelenen Mahkem
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2023/8526 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007896600)
 
 Davalı ...Ş. vekili cevap dilekçesinde; poliçe gereğince müvekkili şirketin manevi zararlardan sorumlu olmadığını, davacı tarafın dava açılmadan önce müvekkili şirkete müracaat ederek delil örneklerini vermediğinden müvekkili şirketin temerrüde düşmediği gibi hasarda dahi haberdar olmadığını, davanın kabulü halinde mahkeme masrafı ve vekalet ücreti ve harçtan limiti ile orantılı olarak sorumlu olacağını belirterek, gerek faiz gerek masraf ve vekalet ücreti yönünden gerekse esas yönünden davanın reddini savunmuştur.
 
@@ -169,6 +189,8 @@ göre, ilk derece mahkemesi kararında davanın esasıyla ilgili tarafların gö
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/2168 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963519700)
 
 1\.
 
@@ -191,6 +213,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Hukuk Muhakemele
 
 ## Yargıtay 3. HD 2023/1006 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935750800)
+
 Davacı; davalı şirketin davalı konumunda bulunduğu Gaziantep 1.
 
 …
@@ -209,6 +233,8 @@ Davacının Bölge Adliye Mahkemesince yapılan değerlendirmeye yönelik temyiz
 
 ## Yargıtay 3. HD 2022/6969 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824644200)
+
 Davalılar, davacının taleplerinin zamanaşımına uğradığını, davacının ... 4.
 
 …
@@ -224,6 +250,8 @@ Vekalet akdinden kaynaklanan davalar 6098 sayılı Türk Borçlar Kanunu'nun 147
 SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle davacının sair temyiz itirazının REDDİNE, 2.bentte açıklanan nedenlerle HMK'nın 371. maddesi uyarınca temyiz olunan bölge adliye mahkemesi kararının davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/13228 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717635900)
 
 Davalılar, talebin zamanaşımına uğradığını, itirazın iptali davası ile birlikte belirsiz alacak davasının birlikte açılamayacağını, davacı avukatın haklı nedenlerle azledilmesi nedeniyle vekalet ücretine hak kazanmadığını, davacı avukat ile anlaşma doğrultusunda 25.000,00-TL 'den yasal kesintiler düştükten sonra 21.186,00-TL ödeme yapıldığını, vekalet ücretinin davacıya ödendiğini savunarak davanın reddi ile alacağın %20'sinden az olmamak üzere kötüniyet tazminatının davalılardan tahsiline karar verilmesini dilemiş ve ıslah dilekçesine karşı zamanaşımı def'inde bulunmuştur.
 

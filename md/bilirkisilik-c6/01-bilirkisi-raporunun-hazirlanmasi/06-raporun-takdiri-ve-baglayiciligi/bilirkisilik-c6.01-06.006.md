@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2011/17291 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964693800)
+
 Davacı vekili, davada ve birleşen davada; ... İlçesi ... köyünde bulunan 57 ve 58 nolu taşınmazların müvekkilleri adına kayıtlı olduğunu, söz konusu taşınmazların ... Sulama göleti nedeniyle sular altında kaldığını, müvekkillerinin gelir kaybına uğradığını bu nedenle fazlaya ilişkin hakları saklı kalmak kaydıyla el atma tarihinden itibaren ecrimisil bedeli olarak 8.000 TL'nin yasal faiziyle birlikte davacılara miras payları oranında ödenmesine karar verilmesini talep ve dava etmiş, 17.6.2010 tarihli dilekçesi ile her bir davacı için istediği miktarı açıklamıştır.
 
 …
@@ -36,6 +38,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 4. HD 2011/4784 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/663203300)
+
 Borçlar Yasası'nın 53. maddesi gereğince, ceza mahkemesince alınan bilirkişi raporu ile ceza mahkemesinin beraat kararı, hukuk yargıcı yönünden bağlayıcı değilse de ceza mahkemesince belirlenen maddi olgular hukuk yargıcı yönünden de bağlayıcı olup ceza mahkemesi kararının kesinleşmesi durumunda, cezalandırılan davalı hakkındaki hukuk davası reddedilemez.
 
 …
@@ -43,6 +47,8 @@ Borçlar Yasası'nın 53. maddesi gereğince, ceza mahkemesince alınan bilirki�
 SONUÇ: Temyiz olunan kararın yukarıda (1 ve 2) sayılı bentlerde gösterilen nedenlerle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 27/04/2011 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 11. HD 2011/824 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009756700)
 
 Davalı TPE vekili, kurum tarafından yapılan işlemlerin usul ve yasaya aykırı olmadığını, davacının başvurusu ile redde mesnet alınan markanın emtialarının aynı olması ve jean ibaresi sebebiyle bir kısım eşya için yanıltıcılık taşıması sebebiyle başvurunun reddi kararı verilmesinin zorunluluk arz ettiğini ifade ederek davanın reddine karar verilmesi gerektiğini savunmuştur.
 
@@ -58,10 +64,14 @@ Her ne kadar mahkeme bilirkişi raporuyla bağlı değil ise de, çözümü öze
 
 ## Yargıtay 20. HD 2009/19976 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/900169700)
+
 İncelenen dosya kapsamına kararın dayandığı gerekçeye ve en eski tarihli memleket haritası, amenajman ve ... fotoğraflarının uygulanmasına dayalı araştırma, inceme ve yapılan keşif sonucu düzenlenen uzman bilirkişi kurlu raporunda, her ne kadar taşınmazın eski tarihli memleket haritasında orman olarak nitelendirilmediği, amenajmanda ise ÇBKBt sembollü orman alanı olarak nitelendirildiği, eğimin % 40-50 olduğu, sonuç olarak taşınmazın orman sayılmayan yerlerden olduğu bildirilmişse de, rapora ekli eski tarihli memleket haritasında çekişmeli parselin yeşil ile renklendirilip orman ağacı sembolü ile orman olarak nitelendirilen alanlarda işaretlenmesi, eğimi ve çevresi gözetildiğinde orman sayılan yerlerden olduğunun çıplak gözle bile görüldüğü, Hakimin taktiri delil olan keşif ve bilirkişi raporları ile bağlı olmayıp, bilirkişilerin teknik bulgularını hukuki bilgisi ile denetleyerek serbestçe taktir edeceği gözetilerek, davanın kabulüne karar verilmesinde isabetsizlik bulunmadığına göre, davalı gerçek kişilerin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA, aşağıda yazılı onama harcının temyiz edenlere yükletilmesine, 30.12.2009 günü
 oybirliği ile karar verildi.
 
 ## Yargıtay 14. HD 2007/10547 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851677600)
 
 04.02.1959 tarih 13/5 sayılı Yargıtay İçtihadı Birleştirme Kararında vurgulandığı üzere Yargıtay’ca bir kararın bozulması ve mahkemenin bozma kararına uyması halinde taraflardan biri yararına usulü kazanılmış hak meydana gelir. Bu hakkı ne mahkeme, ne de temyiz mahkemesi halele uğratamaz. O yüzden Dairemiz bozma kararına uyan mahkemenin bozma kararında zikredilen hususları eksiksiz yerine getirmesi gerekir. Esasen bilirkişilerden ek rapor alınmışsa da bilirkişiler önceki raporlarını tekrarla yetinmişler uyulan bozma ilamında söylenen hususlar üzerinde durmamışlardır. Aynı şekilde Dairemiz bozma kararında Borçlar Kanununun 42. madde hükmünün uygulanıp uygulanmayacağı tartışması mahkemeye bırakılmışsa da mahkemece de bu husus değerlendirilmemiştir.
 
@@ -76,6 +86,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2007/9776 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892930100)
+
 Davalı vekili, davaya konu teminat mektubunun sahte olduğunu, gerçek teminat mektubunun lehtar ... tarafından müvekkili bankaya iade edildiğini, müvekkili aleyhine dava açılamayacağını bildirerek davanın reddini istemiştir.
 
 …
@@ -88,6 +100,8 @@ HUMK.’ nun 275. maddesine göre çözümü özel veya teknik bir bilgiyi gerek
 
 ## Yargıtay 15. HD 2007/25 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857719300)
+
 HUMK.nun 275. maddesine göre hakim, çözümü özel ve teknik bilgiyi gerektiren hallerde bilirkişinin oy ve görüşünün alınmasına karar verir, 284. maddesine göre de, hakikatin tezahürü için lüzum görülür ise, mahkeme evvelki veya yeniden intihap edeceği bilirkişi vasıtasıyla yeniden inceleme yaptırabilir.
 
 Her ne kadar hakim bilirkişi raporu ile bağlı değilse de, rapora aykırı karar verilmesi durumunda, rapordan ayrılma nedenleri somut nedenleri ile birlikte kararda açıklanması gerekir. Bilirkişi raporunda gizli ayıp olarak değerlendirilen bazı imalâtlar mahkemece rapordan ayrılınarak açık ayıp olarak kabul edilip buna göre hüküm kurulmuştur. İmal edilen eserdeki ayıbın niteliğini belirlemek teknik bir konu olduğundan mahkemece bilirkişi raporuna uygun karar verilmesi gerekirken, raporda gizli ayıp olarak açıklanan bir kısım imalâtlardaki ayıpların, açık ayıp olarak kabul edilerek hüküm kurulmuş olması doğru olmamış, kararın bozulması gerekmiştir.
@@ -97,6 +111,8 @@ Her ne kadar hakim bilirkişi raporu ile bağlı değilse de, rapora aykırı ka
 SONUÇ:Yukarıda açıklanan nedenlerden dolayı 1. bent uyarınca davacıların sair temyiz itirazlarının reddine, 2. bent uyarınca kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 20. HD 2006/8098 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/900806300)
 
 Hakim bilirkişi görüşü ile bağlı değildir. Ancak bilirkişinin bilimsel ve teknik bulgularını hukuki bilgisi ile değerlendirerek karar vermek zorundadır. Bilimsel ve teknik bir çalışmayla 1954 çekimi ve 1957 yılında baskısı yapılan memleket haritasında ve 1953 ... fotoğraflarında çekişmeli taşınmazın orman olarak nitelendirildiği saptandığına göre, resmi belge niteliğindeki haritalara değer verilerek çekişmeli taşınmazın (A) ile gösterilen bölümünün 1954 yılından önce orman örtüsü ile kaplı olduğu, daha sonraki tarihlerde ormandan açıldığı kabul edilerek, Yönetimin bu bölüme ilişkin davasının kabulüne ve orman niteliğiyle Hazine adına tesciline karar verilmesi gerekirken, hiçbir yasal dayanağı bulunmayan gerekçeyle davanın reddine karar verilmesi usul ve yasaya aykırıdır.
 
@@ -192,6 +208,8 @@ sunulan ve gerçek olmadıkları basit bir inceleme ile anlaşılır durumda bul
 Asıl ve birleşen davalarda davacının asıl ve birleşen davalara yönelik istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2026/715 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203307300)
 
 Davacı tarafın uhdesinde tuttuğu teminat mektubu bedelinden geriye kalan müvekkil şirkete ait 128.059,00 TL’yi kar mahrumiyetinin nakdi teminatı olarak kayıtlarına aldığını ikrar ettiğini, bu durumun 25/03/2022 tarihli ek bilirkişi raporu ile de sabit olduğunu, Somut olayda teminat mektubunun paraya çevrilmesi neticesinde 128.059,00 TL'nin kar kaybı alacağı olarak davacının uhdesinde tutuldu ğunun ihtilafsız olduğunu, hal böyle iken davacının kabulünde olan bu durumun mahkemece değerlendirilmemiş olmasının açıkça hukuka aykırı olduğunu, Yerel mahkemece mahsubun infaz aşamasında değerlendirilmesi yönünde hüküm kurulmasının hatalı ve hukuka aykırı olduğunu, yargılama süresince müvekkile ait teminat mektubunun, davanın açılmasından önce davacı tarafından nakde çevrildiği, belli bir miktarının kar kaybı teminatı adı altında davacının uhdesinde tutulduğunun gerek davacı gerekse tarafların ca defalarca dile getirildiğini, bu husus taraflar arasında ihtilafsız olduğu halde mahkemece hüküm kurulurken dikkate alınmamış olmasının hatalı olduğunu, kural olarak takasın hakim tarafından dikkate alınabilmesi için dava açma zorunluluğu bulunmadığını, davada def’i olarak ileri sürülmesinin yeterli
 olduğunu, devam eden yargılama sırasında ve süresinde takas mahsup def'i ileri sürüldüğü halde mahkemece bu hususun infaz aşamasında değerlendirilmesi yönünde hüküm kurulması hatalı olduğunu, taleple rinin mevcut yargılamada değerlendirilmesi gerektiğini, bu yapılmadığı için mahkemece hukuka ve usul ekonomisine aykırı şekilde infaz aşamasında aynı konuya ilişkin dava açmaya zorlandıklarını, hal böyleyken mahkemece yasal mevzuat ve yerleşik Yargıtay uygulaması dikkate alınmaksızın takas mahsup def'ilerinin değerlendirilmemiş olmasının hatalı olduğunu, kararın bu sebeple de bozulması gerektiğini, …

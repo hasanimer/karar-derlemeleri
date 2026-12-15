@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2025/592 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140304500)
+
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili için kefil hakkında başlatılan icra takibine itirazın iptali istemine ilişkindir.
 
 …
@@ -38,6 +40,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Katılma yoluyla istinaf eden davalı 
 
 ## İstanbul BAM 43. HD 2025/505 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141066500)
+
 Şu kadar ki zarar ve ziyan davası, ceza kanunları mucibince müddeti daha uzun müruru zamana tabi cezayı müstelzim bir fiilden neşet etmiş olursa şahsi davaya da o müruru zaman tatbik olunur.” şeklinde düzenleme içermektedir. Görüldüğü üzere, 818 sayılı Borçlar Kanununun 60/2. maddesi gereğince, eylemin aynı zamanda Ceza Kanununda suç sayılması halinde daha uzun ise olayda ceza zamanaşımı süresinin uygulanacağı, dolayısı ile bu durumda Borçlar Kanunundaki daha kısa zamanaşımı sürelerinin uygulanamayacağı hususu açıkça anlaşılmaktadır. Söz konusu hüküm, ceza zamanaşımının uygulanabilmesi için sadece eylemin aynı zamanda bir suç oluşturmasını yeterli görmekte; fail hakkında mahkumiyet kararıyla sonuçlanmış bir ceza davasının varlığı, hatta böyle bir ceza davasının açılması ya da zarar görenin o davada tazminat yönünden bir talepte bulunmuş olması koşulu aranmamaktadır. Sonuçta; haksız eylemin suç oluşturması durumunda o suç için öngörülen ceza zamanaşımı süresi hukuk yargılamasında da uygulanacaktır. Nitekim Yargıtay Hukuk Genel Kurulunun 10.04.2013 gün 2012/4-1161 E. - 2013/498 K. ve 28/01/2015 gün ve 2013/4-1468 E. - 2015/785 K. sayılı kararında da aynı ilkeler benimsenmiştir.
 Zamanaşımının kesilmesi nedenleri 818 sayılı Borçlar Kanunu'nun 133.maddesinde yer almakta olup (TBK 154.md), anılan maddede zamanaşımının, borçlunun borcu ikrar etmesi, özellikle faiz ödemesi veya kısmen ifada bulunması ya da rehin vermesi veya kefil göstermesi ile alacaklının dava veya def’i yoluyla mahkemeye başvurması halinde veya hakeme başvurması, icra takibinde bulunması ya da iflas masasına başvurması halinde kesileceği, BK'nun "borçlulara karşı kat'ın neticeleri" başlıklı 135.maddesinde (TBK 156.md) zamanaşımının kesilmesiyle yeni bir sürenin işlemeye başlayacağı, borcun mahkeme kararına bağlanması halinde yeni sürenin her zaman on yıl olduğu; 136.maddesinde (TBK 157/1.md) bir dava veya def’i yoluyla kesilmiş olan zamanaşımının, dava süresince tarafların yargılamaya ilişkin her işleminden veya hâkimin her kararından sonra yeniden işlemeye başlayacağı düzenlenmiştir.
 
@@ -46,6 +50,8 @@ Zamanaşımının kesilmesi nedenleri 818 sayılı Borçlar Kanunu'nun 133.madde
 KARAR:Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Davacılar vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2025/405 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129102400)
 
 Somut uyuşmazlıkta, davacı ...'nün şahsına ait 658.808,10 TL banka borcu olduğu, bunun dışında ortağı ve tek yetkilisi olduğu ... şirketinin 4.812.212,26 TL ve ... şirketinin 19.137,12 TL borcuna kefaletinin bulunduğu, bu borçlara ilişkin ödeme teklifinin 2026 yılı Şubat ayı itibariyle aylık taksitler halinde olmak üzere toplam 47 ay vadeli ve eşit taksitlerde, %100 anapara (tenzilatsız) üzerinden ve ayrıca anapara tutarına 47 aylık süre için ilave toplam %24 vade farkı şeklinde olduğu anlaşılmıştır.
 Ne var ki, davacı gerçek kişi yönünden konkordato ön projesi sunulmuş olsa da, ödeme planları ve ödeme tekliflerinin davacı ... ve ... şirketlerinin projesi ile aynı olduğu, buna göre davacı gerçek kişinin bu şirketlerden bağımsız bir projesi bulunmadığı gibi projesinin başarısının da, yine bu şirketlerin projesinin başarısına bağlı kılınarak tamamen bu şirketlerin ön projesi üzerine temellendirildiği, ayrıca sunulan projenin kendine özgü hiçbir konkordato tedbiri ve hedefi içermediği dikkate alındığında bağımsız ve kendine özgü tedbir içermeyen konkordato projesi başarıya ulaşamayacağından Mahkemece, iflasa tabi olmayan davacı gerçek kişi yönünden kesin mühlet ve konkordatonun tasdiki taleplerinin reddine karar verilmesi isabetli olmuştur.Öte yandan, davacı vekili, müvekkili ... yönünden davanın tefrik edilmesinin usul ve yasaya aykırı olduğunu, zira borcun ortak olması sebebiyle ... şirketi yanında onun yönünden de süre uzatım verilmesinin kanuni zorunluluk olduğunu ileri sürmüştür.
@@ -57,6 +63,8 @@ Rayiç değerler ve yapılan araştırma ve inceleme sonucu elde edilen gerçek�
 
 ## Ankara BAM 21. HD 2025/266 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130456000)
+
 Dava; genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -65,6 +73,8 @@ Yargılama aşamasında alınan bankacı bilirkişi kök raporunda, davacı bank
 Noterliği'nin 03/10/2017 tarih 41208 yevmiye numaralı ihtarnamenin 04/10/2017 tarihinde sözleşmede mevcut olan adresine ulaşmış olduğu muhtarlık da kaydı olmadığından iade edildiği, sözleşme ve İcra ve İflas Kanununun 68/b maddesi gereğince, ihtarda ödeme için belirlenen 1 günlük sürenin 05/10/2017 tarihinde dolduğu dikkate alındığında davalının temerrüt tarihi 06/10/2017 olarak belirlendiği, davalı kefil ...'ye gönderilen hesap kat ihtarnamesinin davalıların adreslerine 04/10/2017 tarihinde tebliğ edilemeden iade edildiği, davalı kefillerin temerrüt tarihinin 19/10/2017 icra takip tarihi olarak esas alınması gerektiği tespit edilmiştir.
 
 ## İzmir BAM 20. HD 2025/140 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127402300)
 
 Davacı vekili dava dilekçesinde özetle; davalı banka ile dava dışı ... Ltd. Şti şirketi arasında 21.03.2011 tarih, 16.09.2011 tarih, 04.11.2015 tarih ve 21.12.2017 tarihli genel kredi sözleşmeleri imzalandığını, müvekkilinin, yalnızca son sayfalarını müteselsil kefil sıfatıyla imzaladığını, öncelikli olarak kefaletlerin yasal olarak geçerli olup olmadığının re'sen araştırılmasını, şartları taşımıyor ise geçersiz olduğunun kabulünü talep ettiklerini, kefalet geçerli ise, genel kredi sözleşmelerinin kefalete ilişkin bölümleri ile teminat mektubuna ilişkin bölümlerinde gayri nakdi kredilerin depo edilmesinin kefilden istenebileceğinin düzenlenmediğini, düzenlenmiş ise bu düzenlenmenin genel işlem koşulu olduğunu, bu sebeple depo talebinin haksız olduğunu, dolayısıyla müvekkilinin depo borcu ile bu borca ilişkin fer'i taleplerden sorumluluğunun bulunmadığının ve dolayısıyla İzmir 2.
 
@@ -85,6 +95,8 @@ Davalı taraf ise, genel işlem koşullarının somut davada uygulanmasının m�
 
 ## İstanbul BAM 13. HD 2025/34 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1115404700)
+
 Dava, genel kredi sözleşmesi kapsamında kullandırılan ve ödenmeyen kredi borcunun tahsili için başlatılan ilamsız icra takibine vaki itirazın iptali ve icra inkar tazminatı taleplerine ilişkindir.
 
 …
@@ -99,6 +111,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurusunun 6
 
 ## İstanbul BAM 45. HD 2025/16 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105818200)
+
 Şubesi nezdindeki ... numaralı EURO hesabına, “Borç Olarak Gönderilen. Verilen Borcun 32/34 Tebliğ 13. Maddesi Uyarınca” açıklamasıyla 14.03.2022 tarihinde 100.000,00 EURO yatırıldığı anlaşıldığı, davacı banka tarafından söz konusu tutarın 18.03.2022 tarihinde davalı şirketin davacı banka ...
 Şubesinde mevcut ... numaralı EURO hesabına aktarıldığı, aynı tarihte de TL‘ye çevrilerek elde edilen 1.622.919,50 TL‘nin hesapta mevcut 1,27 TL ile birlikte, 1.521.483,27 TL ‘sinin takip tahsilatı, 101.437,50 TL'sinin ise KGF Tahsilatı, adı altında davalı firmanın takip borçlarına mahsup edildiği, davalı şirketin, mahkemenin 22/04/2021 tarih ve 2021/242 E., 2021/533 K. sayılı (kesinleşen) kararına göre ilk taksit ödemesinin yapılacağı tarihte, bankanın zaten taksit tutarını aşar bir şekilde tahsilat yaptığı gerekçesiyle davacı bankaya herhangi bir taksit ödemesi gerçekleştirmediği anlaşıldığı,Davalı ... şirketinin konkordato projesine olumlu oy veren davacı banka, kefil ...’a konkordatodan bağımsız bir şekilde müracaat edebilmek için İİK m.303, f.2’de öngörülen prosedürü yerine getirdiği, bu nedenle davacı banka, davalı ... şirketinin tasdik edilen konkordato projesinden bağımsız bir şekilde kefil ...’a müracaat etme hakkına sabit olduğu, yukarıda açıklandığı üzere, davacı banka, kefil...’ın kendi hesabına yatırdığı 100 bin EURO’yu davalı ... şirketinin hesaplarına virmanlamış ve sonrasında EURO bakiyeyi TL’ye çevirerek davalı ... şirketinin kredi borçlarından mahsup ettiği,
 davacı bankanın kredi tahsilatına konu ettiği 100 bin EURO kefil ...’ın hesaplarından alındığından ve davacı banka İİK m.303, f.2’de öngörülen prosedürü işletmesine bağlı olarak kefil ...’a tasdik edilen konkordato projesinden bağımsız bir şekilde müracaat hakkına sahip olduğundan, davalı şirketin, davacı bankanın kefil...’dan yaptığı tahsilatı gerekçe göstererek konkordato 1. taksit ödemesini gerçekleştirmemesi dayanaksız olduğu, dolayısıyla, davacı banka yönünden İİK m.308/e uyarınca konkordatonun kısmen feshi koşulları oluştuğu" yönünde tespit ve değerlendirmede bulunmuşlardır.Davalı şirket vekili her ne kadar davacı bankanın, kefil ...'ın hesabına gelen bir bedeli, davalı şirketin borcuna mahsup ettiğini ileri sürmüş ise de davacının bankanın, kefil ... hesabına yatırılan 100.000,00 Euro'nun, davalı firmanın borcuna istinaden mapsup edildiğine ilişkin açıkça bir ikrarı bulunmamaktadır.
@@ -109,6 +123,8 @@ Taksit alacağı ödenmediğinden davacı banka yönünden konkordatonun kısmen
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 17. HD 2024/2166 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111381700)
 
 Dava, konkordato mühleti talebi ile konkordato projesinin tasdiki istemine ilişkindir.
 
@@ -122,6 +138,8 @@ Karşıyaka Asliye Ticaret Mahkemesinin 01/08/2024 tarih, 2024/470 Esas ve 2024/
 
 ## İstanbul BAM 13. HD 2024/2053 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105309900)
+
 Taraflar arasında imzalanan Genel Kredi Sözleşmesinin VI.Müşterinin Temerrüdü başlıklı maddesinde; ''Belirli bir vadede ödenmesi kararlaştırılan borçlarda müşteri kredi borcunu (taksitlerden herhangi birini) vadesinde, tahakkuk edecek faiz, komisyon ve diğer masrafları ve bilimum verg, resim ve harçları ile birlikte ödememesi halinde, herhangi bir ihtara gerek olmaksızın kendiliğinden mütemerrit olur ve borç muaccel hale gelir.'' Hükmü düzenlenmiştir. Her iki tarafın tacir olduğu ve Türk Ticaret Kanunu hükümleri gereğince, tarafların yapmış oldukları iş ve işlemlerinde basiretli bir iş adamı sayıldığı dikkate alındığında, sözleşme kapsamında kullandırılan kredilerin belirli bir ödeme planı dahilinde ve vade-taksitleri belirli olacak şekilde ödenmesi kararlaştırıldığı dikkate alındığında, borçlunun temerrüde düşmüş sayılması için hesap kat ihtarnamesinin tebliğinin gerekmediği ortadadır.Nitekim 6098 sayılı Türk Borçlar Kanunu'nun ''Kefilin Takibi'' başlıklı 590/b. fırkasında; ''Borçlunun iflası sebebiyle asıl borç daha önce muaccel olsa bile, belirlenen vadeden önce kefile karşı takibat yapılamaz.
 Bütün kefalet türlerinde kefil, ayni güvence karşılığında hâkimden, mevcut rehinler paraya çevrilinceye ve borçlu aleyhine yapılan takip sonucunda kesin aciz belgesi alınıncaya veya konkordato kararına kadar kendisine karşı yöneltilen takibin durdurulmasına karar verilmesini isteyebilir. Asıl borcun muaccel olması, alacaklı veya borçlunun önceden süre içeren bildirimde bulunmasına bağlıysa, kefalet borcu için bu süre, bildirimin kefile yapıldığı tarihte işlemeye başlar.'’ Düzenlemesi dikkate alındığında kefilin asıl borçtan sorumlu olmasının şartı açıkça belirtilmiştir. Buna göre asıl borcun muaccel olması, alacaklının asıl borçluya önceden bildirimde bulunmasına bağlı ise kefilin de temerrüdü için kefile de bildirimde bulunulması gerektiği belirtilmiştir. Müvekkil banka ile dava dışı/kredi borçlusu ... firması arasında imzalanan Genel Kredi Sözleşmesi'nin temerrüde ilişkin yukarıda belirtilen hükmünde, asıl borçlunun temerrütü herhangi bir ihtara bağlı olmaksızın tamamen belirli tarihte ödenmesi kararlaştırılan taksidi ödememesi dolayısıyla gerçekleşmiştir.
 
@@ -134,6 +152,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; Davacının istinaf başvurusunun KIS
 …
 
 ## İstanbul BAM 43. HD 2024/1816 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104431000)
 
 Esas sayılı takip dosyasında ticari kredi kartı için 8 .931,61 TL Asıl Alacak, 420,13 TL İşlemiş Temerrüt Faizi, 21,00 TL BSMV; ticari kredili mevduat hesabı için 10.839,77 TL Asıl Alacak, 563,37 TL İşlemiş Temerrüt Faizi, 28,17 TL BSMV, 1.207,32 TL masraf toplamı 22.011,37 TL alacağın tahsili istemiyle 27.12.2016 tarihinde ilamsız icra takibi başlatılmış, davalı kefiller tarafından borca itiraz edilmesi üzerine takip durmuştur. Bu takibe karşı yapılan itiraz üzerine kredi borçlusu ... Turizm İşletmeleri A.Ş.'nin 15.07.2016 tarihinde birleşme nedeniyle sicil kaydının terkin olması ve şirketin ... Lokantacılık ve Turz. İşlet. A.Ş.'ne tasfiyesiz infisah yoluyla bütün aktif ve pasifleriyle birlikte külli halefiyet yoluyla devredilmesi (birleşmesi) nedeniyle hem kefil olan davalılar ..., ... hem de asıl borçlu yerine geçen ... Lokantacılık ve Turz. İşlet. A.Ş.'ne aleyhine birleşen davaya konu olan itirazın iptali davası açılmıştır. Türk Medeni Kanunun (TMK) "teslime bağlı rehin" başlıklı 939.maddesine göre Kanunda öngörülen ayrık durumlar dışında taşınırlar, ancak zilyetliğin alacaklıya devri suretiyle rehnedilebilir.
 Rehneden de tasarrufta bulunma yetkisi olmasa bile rehin konusu taşınıra iyiniyetle zilyet olan kimse, zilyetlik hükümlerine göre edinimi korunduğu ölçüde rehin hakkı kazanır. TMK'nın "ayrık durumlar" başlıklı 940/2.maddesine göre ise gerçek veya tüzel kişilerin alacaklarının güvence altına alınması için, kanun gereğince bir sicile tescili zorunlu olan taşınır mallar üzerinde, zilyetlik devredilmeden de taşınır malın kayıtlı bulunduğu sicile yazılmak suretiyle rehin kurulabilir. Somut olayda rehin veren ... İşletmeleri A.Ş. ile davacı banka arasında imzalanan marka rehni sözleşmesi, markanın ticari işletmeden ayrı olarak rehnedilmesi haline ilişkin olduğundan, sözleşme tarihi itibariyle yürürlükte olan 556 Markaların Korunması Hakkında Kanun Hükmünde Kararname'nin 15/2.maddesine göre TMK'nın rehin hakkına ilişkin hükümleri uygulanacaktır. TMK'nun 954/1. maddesinde hak ve alacakların rehnedilebileceği, ikinci fıkra da ise aksine düzenleme bulunmadıkça teslime bağlı rehin hükümlerinin uygulama alanı bulacağı düzenleme altına alınmıştır.

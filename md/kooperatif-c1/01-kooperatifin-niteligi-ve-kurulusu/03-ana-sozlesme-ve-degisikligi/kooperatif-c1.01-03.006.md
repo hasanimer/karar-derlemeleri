@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2010/5024 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020201800)
+
 Davacı vekili, davalı kooperatif yönetim kurulu tarafından müvekkiline yönelik hiçbir ihtar ve bildirim yapılmadan hakkında kooperatif anasözleşmesinin ortaklık şartlarını belirten 10 ncu maddesinin 3 ve 5 nci fıkralarında düzenlenen ortaklık şartlarını taşımadığı gerekçesiyle ortaklıktan çıkarılmasına karar verilmiş olduğunu, sözkonusu çıkarma kararının hukuka aykırı bulunduğunu ileri sürerek, 06.07.2006 tarihli ortaklıktan çıkarma kararının iptali ile ortaklığın devamına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının ortaklık şartlarını taşımadığını, bu nedenle ihtar çekilmesine gerek olmadığını,davacının ortak olarak hiçbir yükümlülüğünü yerine getirmediğini, davanın yerinde bulunmadığını savunarak, reddini istemiştir.
@@ -40,6 +42,8 @@ SONUÇ: Yukarıda (1) ve (2) numaralı bentlerde açıklanan nedenlerle davacı 
 
 ## Yargıtay 11. HD 2010/4750 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018395800)
+
 Davacı vekili, davalı kooperatif ortağı bulunan müvekkilinin haksız şekilde ve kendisine hiçbir ihtarda bulunulmadan ortaklıktan çıkarıldığını ileri sürerek, davalı kooperatif yönetim kurulunun 08.06.2006 tarih ve 4 sayılı ihraç kararının iptalini talep ve dava etmiştir.
 
 Davalı vekili, davacının tahditli plaka sürecinde kendisine sağlanan olanaktan yararlanmadığı gibi aynı bölgede faaliyet gösteren başka bir kooperatife ortak olduğunu, parasal yükümlülükleri dahil hiçbir koşulu yerine getirmeyen ve müvekkili ile uzun süredir temas kurmayan davacının ortaklıktan çıkarılması için ihtar keşide edilmesine gerek bulunmadığını savunarak, davanın reddini istemiştir.
@@ -57,6 +61,8 @@ Oysa, mahkemenin kabulünün aksine kooperatif anasözleşmesinin ortaklık şar
 SONUÇ: Yukarıda (1) ve (2) nolu bentlerde açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/4679 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017303500)
 
 Davacı vekili, davalının müvekkili kooperatife olan sulama bedeli borcunu ödemediğini, bu hususta girişilen icra takibinin davalının kısmi itirazı sonucu durduğunu ileri sürerek, davalının itiraz ettiği 1.012.500.000 TL asıl alacak, 1.168.100.000 TL gecikme cezası olmak üzere toplam 2.180.600.000 TL için takibin devamına, takip öncesi ve sonrasında gecikme cezası oranının aylık % 4 olarak uygulanmasına ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -77,6 +83,8 @@ SONUÇ: Yukarıda (1) ve (2) numaralı bentlerde açıklanan nedenlerle davacı 
 
 ## Yargıtay 11. HD 2010/3764 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016846900)
+
 Davacılar vekili, müvekkillerinin davalı kooperatifin ortağı olduklarını, 2007 yılı olağan genel kurulunun 23.5.2007 tarihinde yeterli çoğunluk sağlanmadığından 07.06.2007 tarihinde yapıldığını, müvekkillerinin ortak olmadıkları, ortaklıklarının düşürüldüğü gerekçesiyle genel kurula alınmadıklarını ve oy kullanamadıklarını, ortaklıktan çıkarılmanın yönetim kurulunun teklifi ve genel kurulun kararı ile mümkün olduğunu, ihraç edildiklerine dair tebligat yapılmadığını, anasözleşmenin 86. maddesine göre yönetim ve denetim kurularının görev süresi 1 yıl olmasına rağmen 3 yıl için seçildiğini, 3337 ortaktan 2550 ortağın ortaklığına yasal olmayan yollarla son verilip 795 ortakla genel kurul yapıldığını, genel kurulda alınan tüm kararların yasa, tüzük ve anasözleşmeye aykırı olduğunu ileri sürerek, 06.07.2007 tarihli genel kurulun ve genel kurulda alınan tüm kararların iptalini talep ve dava etmiştir.
 
 Davalı vekili, genel kurulda alınan kararların yasa, anasözleşme ve iyiniyet kurallarına uygun olduğunu, davacıların ortaklık sıfatı bulunmadığı için iptal davası açma hakları bulunmadığını, ortak olduklarını gösteren bilgi ve belge bulunmadığını, çağrıda usulsüzlük veya haksız bir şekilde toplantıya alınmamanın genel kurulda alınan kararların iptalini gerektirmediğini, iptal için alınan kararların kanuna, anasözleşmeye ve iyiniyet esaslarına aykırı olması gerektiğini savunarak, davanın reddini istemiştir.
@@ -90,6 +98,8 @@ Ancak, dava genel kurulda alınan kararların iptaline ilişkin olup, 1163 sayı
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının REDDİNE, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/3122 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014892000)
 
 Davacı, davalı kooperatifin 23.02.1992 tarihli genel kurulunda kendisinin ortaklığa kabulü yönünde yönetim kuruluna yetki verildiğini, üyelik koşullarını yerine getirerek davalı kooperatif yönetim kuruluna başvuru yapmasına rağmen ortaklık talebine olumlu yada olumuz bir cevap verilmediğini ileri sürerek, ortaklığın hükmen tescili ile menfi ve müspet zarar olarak şimdilik 10.000,00 TL tazminatın tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -108,6 +118,8 @@ Bu itibarla mahkemece, uyuşmazlığın esasına girilmesi, kooperatife ait ana 
 SONUÇ: Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 12. HD 2006/12821 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71154500)
 
 Anılan sözleşmenin 11. maddesi aynen " Tesislerin inşaat ve montajı başladıktan sonra proje esasları dahilinde Teşkilatlanma ve Destekleme Genel Müdürlüğünün göstereceği şekilde uygulama yapmadığımız veya uygulamayı yarım bıraktığımız veya tesislerimizin tamamlanmasından sonra taahhüdümüzden vazgeçtiğimiz, ilgili kanun, ana sözleşme yönetmelik, hükümleri ile bu taahhütnamede yer alan vecibelerimize uymadığımız takdirde adresimize yapılacak 45 gün süreli uyarının neticesinde aynı durum devam ettiğinde kooperatifimiz tarafından verilen kredinin durdurulmasına, evvelce verilen kredinin uyarı tarihinden itibaren şahsımıza ait toplam borcun (Anapara-faiz) o gün cari olan "kanuni faiz ve temerrüt faizine ilişkin kanuni hükmüne göre belirlenecek faiz ile birlikte tahsil edilmesini ve defaten ödemeyi kabul ettiğimizi." düzenlenmesini içermektedir.
 
@@ -163,6 +175,8 @@ Davalının tedbire itirazının kabulü ile 30.05.2025 tarihli ara kararın KAL
 
 ## İstanbul BAM 17. HD 2026/528 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204310800)
+
 Davacılar vekili dava dilekçesinde özetle; Davalı tarafça müvekkillerine tebliğ edilen 13/07/2018 tarihli yazısı ile 06/07/2018 tarihinde kooperatif merkezinde yaşanan olaylar sebebiyle alınan Yönetim Kurulu kararı uyarınca "..." isimli geminin 10.07.2018 tarihinden itibaren 7 gün bağlı kalmasına, olaylara sebebiyet verdikleri iddiasıyla donatanlar olarak müvekkillerinin de 6 ay süre ile sefer esnasında gemide bulunmamak üzere uzaklaştırılmalarına ve hatta daha sonra 17/07/2018 tarihli yazı ile de ... bünyesinde faaliyet gösteren gemilerde sefere hazırlık ve sefer esnasında hazır bulunmamak üzere uzaklaştırılmalarına karar verildiğini, 06/07/2018 tarihinde gerçekleşen olayın müvekkili firma yetkilisi ... ile bir ... çalışanı arasında gerçekleşmiş olup müvekkili ...’nın olayla hiçbir ilgisinin bulunmadığını, yaşanan vakaya ilişkin İstanbul 46.
 
 …
@@ -186,6 +200,8 @@ Madde 3: Bu yönetmelik, 1138 sayılı Kooperatifler Kanunu ile ... Ana Sözleş
 13.07.2018 tarihli Yönetim Kurulu kararında;"10.07.2018 tarih v 2017/20 Karar nolu Yöntim Kurulu Kararı ile tedbiren seferden men edilen ...isimli geminin bağlı kaldığı süreler de sayılmak üzere toplam 7 gün süre ile seferden men edilmesine, olaylara karışan ... ve ...'nın 6 ay süre ile sefer esnasında gemide bulunmamak üzere uzaklaştırılmasına" karar verilmiştir.Somut olayda, yukarıda açıklanan Yönetmelik hükümlerine göre, davacı tarafa uygulanan disiplin cezalarının Disiplin Kurulu tarafından verilmesi gerekirken kooperatif ana sözleşmesi ve disiplin yönetmeliğine aykırı olarak Yönetim Kurulu kararı ile verilmesi nedeniyle usulüne uygun olmadığı anlaşılmakla Mahkemece verilen karar bir isabetsizlik görülmemiştir.Her ne kadar davalı vekili davacının disiplin dışı hareketlerinin bir çok kez vuku bulduğunu ve buna ilişkin delillerin sunulduğunu, yine bu yönde tanık dinletmek istemelerine rağmen tanıklarının dinlenmediğini ileri sürmüş ise de, davacıya uygulanan cezaların davalının yetkili olmayan organı tarafından alınmış olması nedeniyle bu savunmasının sonuca etkili olmadığı değerlendirilmiştir.
 
 ## İstanbul BAM 17. HD 2026/456 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202621400)
 
 Davalı kooperatif vekili cevap dilekçesinde özetle; müvekkili kooperatif tarafından yapılan taşınmazların imara aykırı yapılar olduğundan kısmen yıkıldığını ve tamamı hakkında da ilgili yerel yönetim tarafından yıkımına karar verildiğini, taşınmazların ruhsatsız ve imarsız olması nedeniyle imar kanununa aykırılık taşıdığını, yapılar ekonomik değer ifade etmediğinden davacı lehine tescile hükmedilemeyeceği gibi tazminata da hükmedilemeyeceğini, davacı ve davalı ...’ın hukuken korunan geçerli bir kooperatif üyeliğinin bulunmadığını, davalı tarafından kooperatife üyelik bedeli bakımından herhangi bir ödemede bulunulmadığını, Kooperatif Yasasında vaki eşitlik ilkesi kapsamında davacının diğer kooperatif üyeleri gibi kooperatif aidatı ödemesinin yasal zorunluluk olduğunu, davacı tarafın bu zorunlulukları ihlal ettiğini, bu güne kadar kooperatife herhangi bir ödemede bulunmadığını, kooperatif yöneticilerinin vaki hukuka aykırılıkları bakımından ağır cezada yargılandıklarını, bu suçlamalarla ilgili dönemlerde esasen hiçbir parasal yükümlülük yerine getirilmeden hukuken korunmayacak bir kısım üyeliklerin kurulmak istendiğini ve bu yolla kooperatife zarar verilerek kişisel yarar elde
 edilmek istendiğini, ancak bu kabil işlemlerin hiç birisinin yasal olmaması nedeniyle hukuken korunamayacağını belirterek davanın reddini savunmuştur.

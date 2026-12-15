@@ -46,6 +46,8 @@ Açıklanan nedenlerle ... ada, ... parsel bakımından yeniden keşif ve bilirk
 
 ## Danıştay 4. D. 2024/1416 E., 2024/3375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085738500)
+
 Davalı yanında müdahil tarafından, cevap verilmemiştir.
 
 …
@@ -62,6 +64,8 @@ Ancak, gerekçesi açıkça gösterilmek suretiyle, tek sayıda, birden fazla ki
 Temyize konu .... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Yargıtay 14. HD 2007/3878 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849523100)
 
 Davacı, davalılar miras bırakanı ...'un taraf olduğu 18.04.1992 günlü sözleşme konusu işi yerine getirdiğini, ancak davalılar miras bırakanının sözleşmede adına tescilini vaad ettiği 1000 metrekare yüzölçümündeki taşınmazı temlik etmediğini, 2709 ile 2714 ve 334 ve 2391 numaralı parsellerde 1000 metrekarelik kısmın tapusunun iptali ile adına tescilini istemiştir.
 

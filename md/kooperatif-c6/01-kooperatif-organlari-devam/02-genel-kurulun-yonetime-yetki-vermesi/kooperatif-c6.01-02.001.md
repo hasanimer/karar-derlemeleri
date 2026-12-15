@@ -29,6 +29,8 @@ Kooperatifler bakımından 1163 sayılı Kanun’un 42. maddesinde genel kurulun
 
 ## Danıştay 13. D. 2018/1334 E., 2019/3521 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586004900)
+
 DAVACININ İDDİALARI :
 Davacı tarafından, İhale Şartnamesi'nin 8. maddesinde belirtilen ihaleye ilişkin evrakların tam ve eksiksiz verildiği, genel kurul tarafından yönetim kuruluna taşınmazların alımına ilişkin yetki verildiğini gösterir tutanağın sunulmasının İhale Şartnamesi'nin 8. maddesinde belirtilen belgelerden olmadığı, sonradan tamamlanması mümkün olan eksiklik nedeniyle ihale dışı bırakılamayacağı, genel kurul kararları ilan edildiğinden genel kurul tarafından verilen azami fiyat yetkisinin yazılmadığı, genel kurul tutanağına teklif bedelinin yazılması durumunda ihaleye teklif verenlerin bu teklif tutarını önceden öğrenebileceği, kurucu yedi ortağın kendi aralarında anlaşarak kooperatif tarafından alınacak taşınmazların bedeli konusunda bir taahhüt imzalandığı, dava konusu ihaleye pey sürülmesi sonucunda ihalenin kooperatif üzerinde kalması durumunda genel kurul tarafından bu alıma icazet verileceği, Yargıtay Onbirinci ve Yirmiüçüncü Hukuk Dairelerince, 1163 sayılı Kooperatifler Kanunu'nun 42. maddesinde belirtilen genel kurulca devredilemeyecek yetkiler başlığındaki konularda genel kurulun önceden izin verebileceği gibi, sonradan verilen icazet ile de işlemin geçerli hâle getirilebileceğinin
 kabul edildiği, 1163 sayılı Kanun'un 45. maddesi ve Kooperatif Ana Sözleşmesi'nin 29. maddesi uyarınca kooperatif tarafından olağan veya olağanüstü bir genel kurulun yedi kişinin toplanmasıyla bir gün içerisinde gerçekleştirilebileceği, davalı idarece gönderilen 11/01/2018 tarihli faks üzerine kooperatif yetkililerince ihale gününden önce eksikliğin giderilebileceğinin söylendiği, davalı idarece kooperatifin değerlendirme dışı bırakılmasına karar verildiği, Kooperatif Ana Sözleşmesi'nin 6. maddesinin (1) nolu bendinde, "Arsa ve arazi satın alır" hükmünün bulunduğu, 19/10/2015 tarihli görev taksimi ve imza yetkisine ilişkin (2) nolu yönetim kurulu kararında, yönetim kurulunun çift imza ile yetkili olduğu, ... Noterliği'nin 26/10/2015 tarih ve ... yevmiye nolu imza sirküsünde de kooperatifin 3 yönetim kurulu üyesinden ikisinin imzasıyla kooperatifin temsil edileceğinin belirtildiği ileri sürülmektedir.
@@ -39,9 +41,13 @@ Dava konusu işlemlerin İPTALİNE …
 
 ## Danıştay Vergi Dava Daireleri Kurulu 1996/101 E., 1997/370 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17538200)
+
 1163 sayılı Kooperatifler Kanununun 42 nci maddesinde, genel kurulun bütün ortakları temsil eden en yetkili organ olduğu ve görevleri arasında yönetim kurulunu seçmenin yer aldığı, 45 inci maddesinde, en az yılda bir defa olağan toplantının yapılmasının zorunlu olduğu, 55 inci maddesinde de kooperatifin en az üç kişiden oluşacak yönetim kurulu tarafından yönetilmesi ve temsil edilmesi öngörülmüştür.
 
 ## Yargıtay HGK 2021/1131 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715928900)
 
 Mahkemece, 22.07.2002 tarihli bilirkişi raporunda belirtilen görüş doğrultusunda, dinlenen tanık anlatımlarına nazaran 25.06.1998 tarihli genel kurul toplantısının belirtilen gün ve saatte ilan edilen yerde yapılmadığı, üyelerden ...'ın toplantı yapılmadığı hâlde katılmış gibi gösterildiği, toplantı nisabının oluşmadığı gerekçeleriyle açılan davaların kabulüne karar verilmiş ise de, yargılama esnasında alınan 03.07.2000 tarihli bilirkişi raporunda ortak sayısı 33 olarak kabul edilerek 16.08.1998 tarihli genel kurulda alınan ihraç kararları dışında, anılan genel kurulların iptaline yol açacak bir usulsüzlüğe rastlanmamış, ancak yerinde olarak 25.06.1998 tarihli genel kurul hazurun listesinde ismine rastlanamayan ve fakat 28.06.1998 tarihli genel kurul hazurun cetvelinde adları yazılı kişilerin ortaklıklarının kanıtlanması durumunda durumun yeniden değerlendirilmesi gerektiği vurgulanmıştır.
 
@@ -57,6 +63,8 @@ Gerçek ve tüzel kişiler, ekonomik menfaatlerini ve ihtiyaçlarını sağlayı
 Asıl davanın davacıları ..., ... ve ... mirasçıları vekili, birleşen 1998/765 E., 1998/746 E., 1999/249 E., 1998/893 E., 1999/681 E., 2000/564 E., 1999/333 E. ve 2001/506 E. sayılı davaların davacıları ..., ..., ..., ..., ... (Çalık), ... ve ... vekili, birleşen 2013/12 E. sayılı davanın davacıları ... ve ... vekili Av. ..., birleşen Ankara 2. Asliye Ticaret Mahkemesinin 2003/500 E. sayılı davada davacı asıl ... ve vekilinin temyiz itirazlarının kabulü ile direnme kararının değişik gerekçe ve nedenlerden dolayı, 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA (III-B)
 
 ## Yargıtay HGK 2020/668 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615802800)
 
 Davacı kooperatif vekilinin temyiz itirazlarının reddi ile, taraflar arasında imzalanan 18.03.1993 tarihli arsa payı karşılığı inşaat sözleşmesinin 21.10.1997 tarihinde, 01.08.1996 ve 01.04.1997 tarihli sözleşmelerden doğan haklar saklı kalarak karşılıklı feshedildiği ve yanların birbirlerini ibra ettikleri, davacı kooperatif tarafından arsa sahibine gönderilen 23.06.1999 tarihli fesih yazısında da 01.08.1996 ve 01.04.1997 tarihli protokollerin feshedildiğinin bildirildiği, davacının fesih hakkını kullanarak hem sözleşmelerden hem de Bodrum Asliye Hukuk Mahkemesinin 1994/761 E. sayılı dosyasından kaynaklanan haklarından vazgeçmiş sayıldığı, seçimini sözleşmenin bozulması yönünde kullanan davacının ancak olumsuz zararlarını isteyebileceği, feshettiği sözleşmelere dayanarak ayın talebinde bulunamayacağı, bu nedenle davanın reddi gerekirken kısmen kabulünün doğru olmadığı gerekçesiyle kararın...İnşaat Turizm San.
 
@@ -75,6 +83,8 @@ Kooperatif genel kurulu bütün ortakları temsil eden en yetkili organ olup 116
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen ve yukarıda açıklanan ilave nedenlerle 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2018/246 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402665100)
 
 Davalı vekili, davanın reddini savunmuştur.
 
@@ -100,6 +110,8 @@ SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay HGK 2012/902 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77545200)
+
 Mahkemece iddia, savunma, dosyadaki kanıtlar ve bilirkişi raporlarına göre, davalının davacı kooperatif ortağı olduğu ve kooperatife genel kurul kararlarıyla belirlenen 3.380,54 TL aidat borcu ile 12.232,31 TL gecikme zammı borcu bulunduğu gerekçeleriyle davanın kısmen kabulü ile davalının icra takibine vaki itirazının 15.612,85 TL için iptali ile takibin asıl alacak tutarı olan 3.380,54 TL'ye takip tarihinden itibaren aylık % 10 gecikme faizi yürütülmek suretiyle devamına, 6245,14 TL % 40 icra inkar tazminatının davalıdan tahsiline fazlaya ilişkin istemin reddine karar verilmiştir.
 
 …
@@ -115,6 +127,8 @@ Dava, davalı ortak tarafından ödenmeyen bir kısım aidat alacağının tahsi
 SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının, yukarıda gösterilen nedenlerden dolayı 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. Maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2011/689 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17159600)
 
 Davalı kooperatif, davanın reddini savunmuştur.
 
@@ -135,6 +149,8 @@ Kural olarak genel kurul kararlarının sonuçları içe dönük olup, bu kararl
 Usulü Muhakemeleri Kanunu'nun 429.Maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2008/714 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16751500)
 
 Mahkemece daha önce 1990/37 Esas, 1997/13 Karar sayılı 21.05.1997 günlü kararla davacı hazinenin 155 parsel sayılı taşınmaza yönelik olarak açtığı davanın reddine, taşınmazın tespitteki hisseleri oranında davalı ... ve arkadaşları adına tesciline, 145 parsel sayılı taşınmaza yönelik davanın ise kısmen kabulü ile, 25.04.1997 günlü fen bilirkişi rapor ve krokisinde A ve B harfleri ile işaretli toplam 302,75 M2 taşınmaz bölümünün tescil harici bırakılmasına, geri kalan bölümün tespit gibi davalı ... ve arkadaşları adına tesciline karar verilmiş, hüküm davacı hazine ve müdahil kooperatif tarafından temyiz edilmiş, Yargıtay 17.
 
@@ -160,6 +176,8 @@ Temyiz olunan kararın BOZULMASINA …
 
 ## Yargıtay 6. HD 2026/245 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207526200)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalı kooperatifin üyesi olduğunu, 10.06.2018 tarihinde olağan genel kurul toplantısı yapıldığını, toplantıya katılan ortakların bir bölümünün genel kuruldan ayrılmasının toplantı nisabını olumsuz etkilediğini, toplantı nisabının her madde için oluşup oluşmadığının denetlenemediğini, genel kurulca asgari bir değer belirlemeden yönetim kurulunun gözetiminde taşınmazların satışına karar verilmesinin yasanın açık hükmüne aykırı olduğunu, hesap komisyonu kurulmasının kooperatif ana sözleşmesine aykırı olduğunu, genel kurulda alınan tüm kararların batıl olduğunu ileri sürerek, genel kurul toplantısının 5,6,7,8,9,10,11,12,13,14,15,16, 17... numaralı kararlarının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -178,6 +196,8 @@ Yukarıda (2) ve (3) numaralı bentlerde açıklanan nedenlerle temyiz olunan B�
 
 ## Yargıtay 6. HD 2025/4482 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200552100)
+
 Davacı vekili dava dilekçesinde; müvekkilinin, davalı ... Kooperatifi'nin kurucu üyelerinden olup, bir süre davalı kooperatife başkanlık yaptığını, kooperatif ortağı olarak da yükümlülüklerini yerine getirdiğini, son yıllarda kendisine davetiye veya herhangi bir bildirim gelmemesi üzerine kooperatife başvurduğunda kooperatif üyelik kaydının bulunmadığını öğrendiğini belirterek, müvekkilinin kooperatif üyesi olduğunun tespitine karar verilmesini talep etmiştir.
 
 …
@@ -195,6 +215,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/779 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140191800)
+
 Davalı iş sahibi kooperatif vekili cevap dilekçesinde özetle; davacının adına tescilini talep ettiği taşınmazda dava dışı ...’un müşterek malik olduğunu ve dolayısıyla davalının tek başına tasarruf yetkisi olmadığını, taşınmazlar hakkında ... tarafından Bodrum Sulh Hukuk Mahkemesinde 2004/286 Esas numarası ile devam etmekte olan bir izalei şuyu davası bulunduğunu, davacı tarafça dosyaya sunulmuş olan sözleşme metni ve genel kurul tutanaklarından da açıkça görüleceği üzere ortada yasaya uygun şekilde davalı kooperatif genel kurulu tarafından onaylanmış bir satış vaadi sözleşmesi bulunmadığını, genel kurul kararları incelendiğinde dayanak sözleşme üzerinde imzaları olan yönetim kuruluna yönelik hiçbir zaman dava konusu 912 ve 908 parsellerin bu sözleşmede belirtilen bedeller üzerinden ve bu sözleşmede belirtilen usul uyarınca devrine ilişkin yetki verilmediğini, Kooperatif Kanunu 42/6 ve Ana Sözleşme 23/9. maddeleri uyarınca bir taşınmazın satış yetkisinin mutlak surette genel kurulda olup, genel kurul kararı olmaksızın satış vaadi sözleşmesi yapılmasının hukuken imkansız olduğunu, ayrıca söz konusu sözleşme resmi şekilde yapılmadığından geçersiz olduğunu, ... davacı olarak
 gösterilmiş ise de, temlike ilişkin bildirimin kayıtlarında olmadığını, yapılan imalatlarda gizli ayıplar bulunduğunu belirterek, davanın reddine karar verilmesini talep etmiştir.
 
@@ -208,6 +230,8 @@ Taşınmaz satış vaadini içeren sözleşmelerin TMK'nın 706, 6098 sayılı T
 Mahkemece taraflar arasındaki sözleşmenin adi yazılı şekilde yapıldığı, taşınmaz devir taahhüdünü içerdiğinden geçersiz olduğu, uyuşmazlığın sebepsiz zenginleşme kurallarına göre çözümlenmesi ve tasfiye edilmesinin gerektiği, denkleştirici adalet kuralı gözetilerek sözleşme tarihinde satış bedeli olarak verilen paranın dava tarihi itibariyle değeri olarak hesaplanan 691.274,03TL üzerinden davanın kabulüne karar verilmiş, tarafların istinaf başvuruları BAM tarafından esastan reddine karar verilmiştir.
 
 ## Yargıtay 6. HD 2024/4035 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111910000)
 
 Davalı vekili cevap dilekçesinde özetle; davacıların 14.06.2015 tarihli 2014 yılı olağan genel kurul toplantısına asaleten katıldıkları, gündem maddelerinin tamamının görüşülmesinden sonra divan başkanı tarafından muhalefet şerhi veren olup olmadığının sesli olarak sorulduğu, her iki davacının sadece gündemin 11. maddesinde alınan kararlara karşı muhalefet şerhinde bulunduğu, bunu tutanağa yazdırıp imzaladıkları, iptal konusu yaptığı "Yönetici ve Denetçi Seçimine" dair gündemin 8. maddesinde alınan kararların ve yapılan oylamaların kanuna, ana sözleşme hükümlerine uygun olduğu savunarak, davanın reddini istemiştir.
 

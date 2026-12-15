@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2022/1319 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840068400)
+
 İptal edilebilir kararlar yönünden ise davanın 1 aylık hak düşürücü süre içerisinde açılması, red oyu kullanılması ve iptali talep edilen her bir madde bakımından muhalefet şerhinin sunulması gerekmektedir.1163 sayılı Kooperatif Kanunu'nun 53.maddesinde kooperatif genel kurul kararlarına karşı dava açabilecek kişiler; "1.Toplantıda hazır bulunup da kararlara aykırı kalarak keyfiyeti tutanağa geçirten veya oyunu kullanmasına haksız olarak müsaade edilmiyen yahut toplantıya çağrının usulü dairesinde yapılmadığını veyahut gündemin gereği gibi ilan veya tebliğ edilmediğini yahut da Genel Kurul toplantısına katılmaya yetkili olmıyan kimselerin karara katılmış bulunduklarını iddia eden pay sahipleri; 2. Yönetim Kurulu; 3. Kararların yerine getirilmesi Yönetim Kurulu üyeleri ile denetçilerin şahsi sorumluluklarını mucip olduğu takdirde bunların her biri" şeklinde sınırlı olarak sayılmıştır. Somut dosyada davacı ... Köyleri Sulama Kooperatifi Başkanı ... olarak gösterilmiştir.
 Davacı ...'in 11/06/2018 tarihinde yapılan kooperatif genel kurul tarihine kadar kooperatif başkanı olarak görev yaptığı, 11/06/2018 tarihli genel kurulda yönetim kurulu asil üyeleri olarak ..., ... ve ...'ın seçildikleri, dava tarihi itibariyle ...'in kooperatif başkanı olarak görevli olmadığı anlaşılmaktadır. Bu nedenle eldeki davanın kooperatif üyesi sıfatıyla açıldığı kabul edilmelidir. Genel kurul kararına karşı açılacak iptal davasında; davalı, kooperatif tüzel kişiliğidir. Kooperatif tüzel kişiliğini temsil yetkisi yönetim kuruluna ait olduğundan (KK m.55/11) kooperatif tüzel kişiliğini davada yönetim kurulu temsil eder. Yönetim kurulu bu görevini birlikte veya kedi içinde görevlendirdiği üye veya üyeler aracılığı ile asaleten yahut görevlendireceği avukat aracılığı ile vekaleten yerine getirir. Davanın yönetim veya denetim kurulu üyelerinin her biri tarafından açılması halinde de kooperatifi temsil yetkisi yönetim kuruluna aittir...
 
@@ -33,6 +35,8 @@ Bu nedenle, o hakka ilişkin bir davada davacı olma sıfatı (aktif husumet ehl
 HÜKÜM: Gerekçesi Yukarıda Açıklandığı Üzere1-Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1.b.2 maddesi uyarınca KABULÜNE,2-Bakırköy 1. Asliye Ticaret Mahkemesi'nin 2018/709 E. 2019/330 K. sayılı ve 14/03/2019 karar tarihli kararının KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE …
 
 ## İstanbul BAM 17. HD 2022/1257 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/822908900)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, iddia, savunma ve bilirkişi raporuna göre; davacıların ret oyu kullanıp tutanağın sonunda muhalefet şerhini tutanağa yazdırdıkları, tutanağın 5. maddesinde kapalı otoparkların yapımı konusunda önceden yapılan üçlü protokolün işlemesine mani olan ve İstanbul Anadolu 2.
 
@@ -49,6 +53,8 @@ Ortakların bireysel olarak kullanabileceği hakları, ortaklıktan çıkma hakk
 
 ## İzmir BAM 11. HD 2022/1057 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782469900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davalı-borçlunun 6.000,00-TL alacak miktarına yapmış olduğu itirazın yerinde olduğu gerekçesiyle davanın reddine, İİK 67 madde uyarınca itiraz edilen ve takip edilen miktar itibariyle davacının kötüniyetli olduğunun ispatlanamadığı gerekçesiyle de davalı vekilinin %20 tazminat isteminin reddine karar verilmiştir.
 
 …
@@ -62,6 +68,8 @@ Davalı vekilinin yasal süresinde ibraz ettiği cevap dilekçesinde davalı ort
 Davacı vekili ile katılma yoluyla davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2022/904 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/769418000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
 Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davalının dava konusu genel kurul karar tarihinden öncesinde ve halen davacı kooperatifin ortağı olduğu, genel kurul kararları ile bağlı bulunan davalının 14.01.2018 tarihli genel kurulda alınan 15.450,00 TL aidat borcunu ödemesi gerektiği, ayrıca bu borcun son ödeme tarihi 01.03.2018'den takip tarihi 15.05.2018'e kadar olan 75 günlük dönem için %9 yasal faiz oranı üzerinden tahakkuk eden 285,72 TL işlemiş yasal faizden de davalı tarafın sorumlu olduğu, icra takip tarihi itibari ile davacının davalıdan 15.450,00 TL aidat alacağı ve 285,72 TL işlemiş faiz olmak üzere toplam 15.735,72 TL alacağının bulunduğu, alacağın likit olduğu gerekçesiyle davanın kabulü ile davalının Karşıyaka 3.İcra Müdürlüğünün 2018/4866 E.sayılı dosyası ile yapılan 15.735,72 TL'lik takibe yönelik haksız itirazının iptaline, takibin bu miktar üzerinden ve asıl alacak tutarı 15.450,00 TL sına takip tarihinden itibaren artan ve eksilen oranlarda yasal faiz yürütülerek devamına, İİK’nun 67/2 maddesi gereğince % 20 icra-inkar tazminatı 3.147,14 TL'nin davalıdan alınarak davacıya verilmesine karar verilmiştir.
@@ -83,6 +91,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 17. HD 2022/852 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785396600)
+
 Davalı vekili cevap dilekçesinde özetle; davacının 24/06/2016 tarihinde ortaklıktan çıkarılmasına rağmen davayı ortaklıktan çıkarıldıktan sonra 31/07/2017 tarihinde açtığını, davanın 3 aylık süre içinde açılmadığını, davacı şirketin 18/06/2012 tarihinde Grup Ferdi Kaza Sigorta Poliçesi yaptırarak ortak olduğunu, yaklaşık 6 ay sonra 01/12/2012 tarihinde ise poliçesini iptal ettirerek ortaklıktan ayrıldığını, aradan 3 yıl geçtikten sonra müvekkil kooperatif ortağı aynı zamanda davacı şirket yetkilisi olan ...'ın 1.450 adet payını, ...'ın ise 1.400 adet payını davacı şirkete devrettiklerini bildirdiklerini, pay devrine ilişkin durumun Yönetim Kurulunun 18/09/2015 tarihli 14 sayılı kararı ile tespit edildiğini, bunun üzerine davacıya devredilen toplam 2.850 adet payın pay defterine işlendiğini ve 18/09/2015 tarihi itibariyle davacı şirketin yeniden müvekkili kooperatif ortağı olduğunu, müvekkili kooperatifin tür değiştirme sürecinde (kooperatiften anonim şirkete) Hazine Müsteşarlığınca kooperatif ortak sayısının azaltılması yönünde talimatlar verdiğini, Hazine Müsteşarlığı'nın bu talimatı üzerine 27/04/2016 tarihli yönetim kurulu kararının 8/A fıkrası uyarınca mevcut ortakların bu
 kapsamda davacı şirketin sermaye payının geçmiş yıl zararlarına mahsup edilerek sıfırlanmasına karar verildiğini, 29/04/2016 tarihinde davacı şirkete yazılı bildirimde bulunularak kooperatifin mali bünyesinin güçlendirilmesi için Hazine Müsteşarlığı'nın talimatı doğrultusunda davacı şirkette dahil yüksek paya sahip ortakların sermaye paylarının kooperatifin geçmiş yıl zararlarına mahsup edilmek üzere sıfıra indirildiği ve davacı şirketin mevcut sermayesinin sıfır (0) olduğunun belirtildiğini, ayrıca yeniden pay alması için davette bulunulduğunu, Hazine Müsteşarlığı'nın ilgili yazısı ile müvekkili kooperatifin kapalı kooperatiften açık kooperatife dönüştürüldüğünü, yani kooperatif üyeleri dışındaki 3'üncü kişilere de sigorta poliçesi yapılması imkanı getirildiğini, bu nedenle artık her sigorta poliçesi düzenlettirenin kooperatife ortak alınmaması gerektiğinin belirtildiğini, müvekkili kooperatifin açık kooperatife dönüştükten sonra 01/07/2016 tarihinden sonra yeni ortak kaydı yapılmadığını, Hazine Müsteşarlığının görüş ve talimatlarının müvekkili kooperatif açısından bağlayıcı olduğunu, sermaye payı ve aktif poliçesi bulunmayan diğer ortaklar gibi davacı şirketinde ortaklığının son
 bulduğunu, davacının 24/06/2016 tarihinden beri kooperatif ortağı olmadığını, 3 pay devralmak suretiyle 18/09/2015 tarihinde kooperatif ortağı olduğuna dair bir ihtilaf bulunmadığını, ancak davacının 24/06/2016 tarihinde ortaklığının sona erdiğini belirterek davanın reddini istemiştir.
@@ -103,6 +113,8 @@ kararına gerek olmaksızın Kanununu 38.maddesi ve ana sözleşme çerçevesind
 
 ## İstanbul BAM 17. HD 2022/586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759921300)
+
 Dava, kooperatif genel kurul kararı gereğince aidat alacağının tahsili amacıyla başlatılan icra takibine karşı itirazın iptali davasıdır.
 
 …
@@ -120,6 +132,8 @@ Somut davada, kooperatif üyeliği nedeniyle kazanılan bağımsız taşınmazla
 Uygulamada, kooperatif ve ortak arasındaki anlaşmazlıkların çoğunun ödemelere ilişkin olduğu görülmektedir. Ortaklardan tahsil edilecek miktar, zaman ve ödeme koşullarının belirlenmesi genel kurulun devir ve temlik edemeyeceği yetkileri arasında sayılmıştır.(. 1163 sayılı Kooperatifler Kanunun 42. maddesi, Anasözleşme 23/6 ).Genel kurul bütün ortakları temsil eden en yetkili organdır. Genel kurul kararlarının iptali 1163 sayılı Kooperatifler Kanunun 53. maddesinde düzenlenmiştir. Genel kurul kararı iptal edilmedikçe taraflar yönünden bağlayıcı olacaktır.
 
 ## Trabzon BAM 4. HD 2022/406 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761579900)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin davalı kooperatifin üyesi olduğunu, 20.09.2020 tarihinde davalı kooperatifinin 2019 yılı olağan genel kurul toplantısının yapıldığını, dava dışı ortak... tarafından müvekkiline genel kurulda adına oy kullanmak üzere vekaletname verilmesine karşın vekaletname uyarınca müvekkiline oy kullandırılmadığını, öte yandan toplantı sırasında gündem dışı konuların müzakere edilerek üyelere ek yükümlülükler yükleyecek şekilde karar alındığını, toplantı sırasında yönetim kurulunun seçildiğini, seçilen yöneticilerden .......'nın seçilme ehliyetinin bulunmadığını ileri sürerek kanuna, anasözleşmeye aykırı olarak alınan bu kararların iptaline karar verilmesini talep ve dava etmiştir.
 

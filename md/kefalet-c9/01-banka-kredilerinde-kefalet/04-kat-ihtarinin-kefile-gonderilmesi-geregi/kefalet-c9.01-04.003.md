@@ -114,6 +114,8 @@ Anılan hüküm asıl borçluya yönelik olup, davacıya kat ihtarının tebliğ
 
 ## Ankara BAM 21. HD 2026/601 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209712600)
+
 Davacı vekili dava dilekçesinde özetle; dava dışı ... Petrol Hizmetleri Sanayi ve Ticaret Limited Şirketi ile temlik veren dava dışı ... arasında 28.05.2004 tarihinde kredi sözleşmesi imzalandığını, davalılar ... ile ...'in sözleşmeye kefil sıfatı ile imza attığını, sözleşmeye istinaden dava dışı şirkete kredi kullandırıldığını, borçluların krediye ilişkin borçları ödemediğini, borçlulara ihtarname gönderildiğini, akabinde Ankara 20. İcra Müdürlüğü'nün 2016/3876 E.
 
 …
@@ -137,6 +139,8 @@ Ankara 8. Asliye Ticaret Mahkemesi'nin 30/05/2023 tarih 2022/353 Esas 2023/341 K
 
 ## İstanbul BAM 44. HD 2026/559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203118400)
+
 …
 
 -gerekçede davalarını ispat ettiklerini ve davalının yapmış olduğu itirazın doğru olmadığının ilk derece mahkemesi tarafından da anlaşıldığının açıkça belirtildiğini, tespit ve gerekçe uyarınca davanın kabulüne karar verilmesi gerektiğini, her ne kadar bilirkişi tarafından 15.12.2021 tarihli duruşmada istenilen belgelerden yalnızca 3 adetini sundukları iddia olunmuş olsa da, 3 adet belgeden daha fazlasını sunduklarını, yeterli inceleme yapılmadan, eksik incelemeye dayalı rapor oluşturulduğunu …
@@ -150,6 +154,8 @@ Noterliği 06/03/2013 tarih ... yevmiye numaralı hesap kat ihtarnamesinde gör�
 İstanbul 12. Asliye Ticaret Mahkemesi'nin 20/04/2022 tarih, 2018/622 E. 2022/418 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2026/491 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205514700)
 
 Davalılar vekili cevap dilekçesinde özetle; kredi sözleşmesinde müvekkili ... açısından kefaletin zorunlu unsurlarının oluşmadığını, sözleşmeden kaynaklı anılan müvekkilinin sorumluluğunun bulunmadığını, takip talebi ile müvekkiline yöneltilen alacak miktarının kefalet üst sınırından fazla olduğunu, fahiş faiz talep edildiğini bildirerek davanın reddini istemiştir.
 
@@ -177,6 +183,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## Ankara BAM 21. HD 2026/463 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206873700)
+
 Davacı dava dilekçesinde özetle; Bankanın Küçükesat Şubesi müşterilerinden ...’a, muhtelif Genel Kredi Sözleşmesi/Sözleşmeleri gereğince krediler kullandırıldığını, davalı borçlu ...'ın ise sözü edilen Genel Kredi Sözleşmelerini müşterek borçlu ve müteselsil kefil sıfatıyla imzaladığından, borcun tamamından bankaya karşı hukuken sorumlu olduğunu, sözleşmelerden doğan borcun ödenmemesi üzerine kefillere hesap kat ihtarnamesi keşide edilerek hesapların kat edildiğinin bildirildiğini ve kredi borçlarının ödenmemesi halinde yasal takibe geçileceğinin ihtar edildiğini, borcun ihtarname tebliğine karşın ödenmemesi üzerine, Ankara 1.
 
 …
@@ -200,6 +208,8 @@ Hal böyle olunca müteselsil kefil olan davalıya yönelik icra takip başvuru 
 Ankara 2. Asliye Ticaret Mahkemesi'nin 16/03/2022 tarih ve 2020/616 Esas 2022/173 Karar sayılı kararının HMK'nın 353/(1).b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2026/200 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197138000)
 
 Mahkemece; talep dışı asıl borçluya kat ihtarnamesi 10/12/2025 tarihinde tebliğ edildiği halde kat ihtarının borçlu - kefillere 03/12/2025-08/12/2025 tarihlerinde tebliğ edilerek asıl borçludan önce kefile tebliğ nedeniyle TBK m.586 koşullarının oluşmadığı gerekçesiyle; yasal koşulları oluşmayan "talebin reddine" dair karar verilmiş, karara karşı ihtiyati haciz talep eden tarafından istinaf kanun yoluna başvurulmuştur.
 

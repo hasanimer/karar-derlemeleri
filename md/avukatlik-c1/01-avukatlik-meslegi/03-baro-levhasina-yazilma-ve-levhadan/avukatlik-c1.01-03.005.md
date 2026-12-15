@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 8. D. 2022/1944 E., 2024/93 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051826400)
+
 İlk Derece Mahkemesi kararının özeti: …İdare Mahkemesinin …tarih ve E:…, K:…sayılı kararıyla; Ankara Baro levhasına yazılmak için başvuran müdahil hakkında; "FETÖ/PDY silahlı terör örgütüne üye olmak" suçundan … Ağır Ceza Mahkemesi'nin E:…esas sayılı dosyasında açılan davanın derdest olduğu görüldüğünden, adı geçene isnat edilen fiilin niteliği, baro levhasına yazılması durumunda yürütülecek kamu hizmetinin önemi ve özelliği dikkate alındığında, ceza soruşturma ve kovuşturma sonucunun beklenmesinin yerinde olacağı sonucuna varılmış olup, adı geçenin bu aşamada baro levhasına avukat olarak yazılmasına ilişkin işlemde hukuka uyarlık bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
 
 …
@@ -34,6 +36,8 @@ Müdahil tarafından; dava konusu ısrar kararının iptaline gerekçe olarak g�
 …Bölge İdare Mahkemesi …İdari Dava Dairesinin …tarih ve E:…, K:…sayılı kararının ONANMASINA …
 
 ## Danıştay 8. D. 2022/1515 E., 2023/8198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058889600)
 
 'in baro levhasına yazılma talebinin anılan kovuşturma sonucuna kadar bekletilmemesine yönelik kısmının iptaline, …
 
@@ -59,6 +63,8 @@ Davacı … Bakanlığı tarafından; Müdahilin mahkemeler stajını bitirdiği
 
 ## Danıştay 8. D. 2022/582 E., 2023/8192 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040974100)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesi'nin ... tarih ve E:..., K:... sayılı kararıyla; müdahil hakkında "FETÖ/PDY silahlı terör örgütüne üye olmak, Türkiye Cumhuriyeti Hükümetini ortadan kaldırmaya veya görevini yapmasını engellemeye teşebbüs etmek, Anayasal düzeni ortadan kaldırmaya teşebbüs etmek" suçlarından ...
 
 …
@@ -73,6 +79,8 @@ Dairesi'nin 29/12/2023 tarih ve E:2021/7374, K:2023/8151 sayılı kararı ile bo
 
 ## Danıştay 8. D. 2022/1953 E., 2023/7996 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040973900)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; Van Cumhuriyet Başsavcılığının ... sayılı soruşturma dosyası ile FETÖ/PDY Silahlı Terör Örgütüne Üye Olmak suçundan hakkında yürütülen soruşturmanın tamamlanarak hakkında ... esas numaralı, ... iddianame numaralı FETÖ/PDY Silahlı Terör Örgütüne Üye Olmak suçundan iddianame düzenlenerek kamu davasının açılmasının istenilmesi üzerine ...
 
 …
@@ -84,6 +92,8 @@ Dairesi'nin 29/12/2023 tarih ve E:2021/7374, K:2023/8151 sayılı kararı ile bo
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... gün ve E:..., K:.. sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2022/116 E., 2023/7328 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080667300)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; ...'nin PKK/KCK/YPG/YDG-H silahlı terör örgütüne üye olma, PKK/KCK/YPG/YDG-H terör örgütü propagandası yapmak, Kanun'a aykırı toplantı ve yürüyüşlere silahsız katılarak ihtara rağmen kendiliğinden dağılmama, kara ulaşım araçlarını kaçırma veya alıkoyma suçundan ...
 
@@ -98,6 +108,8 @@ Adalet Bakanlığının uygun bulmayıp bir daha görüşülmek üzere geri gön
 
 ## Danıştay 8. D. 2022/329 E., 2023/7293 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048786600)
+
 Bölge İdare Mahkemesi kararının özeti:
 
 Bölge İdare Mahkemesi ... İdari Dava Dairesince; müdahil hakkında FETÖ/PDY silahlı terör örgütüne üye olmak suçundan yürütülen ceza soruşturması sonucunda ... Ağır Ceza Mahkemesinin E:
@@ -109,6 +121,8 @@ esasına kayden açılan kamu davasının derdest olduğu, bu nedenle her ne kad
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … gün ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2021/7365 E., 2023/7200 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048786100)
 
 Adalet Bakanlığı …
 
@@ -133,6 +147,8 @@ sayılı kararı ile Baro Yönetim Kurulunca ilgilinin Avukatlık Kanununun 5/1-
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … gün ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2021/6999 E., 2023/6868 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046755000)
 
 Bölge İdare Mahkemesi …
 
@@ -163,6 +179,8 @@ aşamasında da uygulanabileceğine ilişkin bir hükmün yer almadığına yön
 
 ## Danıştay 8. D. 2021/7259 E., 2023/6865 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045878800)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince hak ihlalinin sonuçlarının ortadan kaldırılması amacıyla yapılan yeniden yargılamada verilen 12/03/2021 tarih ve E:2021/432, K:2021/479 sayılı kararda; dava dosyasındaki bilgi ve belgeler ile UYAP kayıtlarının birlikte incelenmesinden; davacının, FETÖ/PDY silahlı terör örgütüne üye olma suçundan Konya 2.
 
 …
@@ -183,12 +201,16 @@ Buradan hareketle 1136 sayılı Kanun'un 5. maddesinde "avukatlığa alınması 
 
 ## Danıştay 8. D. 2019/82 E., 2023/6539 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047902700)
+
 TBB Avukatlık Staj Yönetmeliği'nin 4/2-g bendinde yer alan "bir hastanenin uzman hekimliğince düzenlenmiş" ibaresi, 14.12.2018 tarih ve 30625 sayılı Resmi Gazete'de yayımlanan dava konusu Yönetmeliğin 1. maddesiyle "tabipliklerin birinden alınacak" şeklinde değiştirilmiştir.
 
 TBB Avukatlık Kanunu Yönetmeliği, 1136 sayılı Avukatlık Kanunu'nun uygulanması amacıyla çıkarılmış olup bu Yönetmeliğin "Kapsam" başlıklı 2. maddesinde Yönetmeliğin Avukatlık Kanunu'nun uygulanmasına ilişkin usul ve esasları kapsayacağı ifade edildikten sonra 2. fıkrasında, aynı Kanunun 23. maddesine dayanılarak çıkarılan Türkiye Barolar Birliği Avukatlık Staj Yönetmeliği'nde düzenlenen hususları kapsamayacağı belirtilerek istisna hükmü getirilmiştir. Bununla birlikte 1136 sayılı Avukatlık Kanunu'nun 5. maddesinin 1. fıkrasının (h) bendinde yer alan "Avukatlığı sürekli olarak gereği gibi yapmaya engel vücut veya akılca malul olmak." düzenlemesi, avukatlığa kabulde engel bir hal olarak belirtildiğinden söz konusu düzenlemenin doğrudan avukatlık stajı başvurularına münhasır olduğu söylenemez. Başka bir deyişle ilgili yasa maddesinin uygulanmasına ilişkin getirilen düzenlemeler esasen avukatlık mesleğine kabul aşamasını ilgilendirdiğinden doğrudan staj aşaması ile ilgili bir düzenleme mahiyetinde değildir.
 1136 sayılı Kanun'un 23. maddesi uyarınca çıkarılan TBB Avukatlık Staj Yönetmeliği ile TBB Avukatlık Kanunu Yönetmeliği'nde düzenlenen hususlardan ayrık düzenlemeler getirilebilmekte ise de; Kanunun 5/1-h bendindeki engel halin bulunmadığının belgelendirilmesine yönelik sağlık raporunun tanzimi hakkında ayrıksı düzenleme yapılması söz konusu değildir. Bu nedenle TBB Avukatlık Staj Yönetmeliğinde Değişiklik Yapılmasına Dair Yönetmeliğin gerekçesinde de uygulamada yaşanan tereddütlerin giderilmesi ve esasen Avukatlık Kanunu'nun uygulanmasına ilişkin temel düzenleyici norm mahiyetinde bulunan TBB Avukatlık Kanunu Yönetmeliği'nin 19.06.2002 tarihli Resmi Gazete'de yayımlandığı ilk metninde de yer alan Avukatlık Kanunu'nun 5/1-h bendinde yer verilen düzenlemeye ilişkin sağlık raporunun resmî tabipliklerin birinden alınabileceğine ilişkin düzenleme ile uyumlu hale getirilmesinin amaçlandığı belirtilmektedir. Böylelikle yasal düzenlemenin uygulanmasını sağlamak üzere aynı konuda biri staj aşaması diğeri ise avukatlık mesleğine kabul aşaması için uygulanan iki farklı Yönetmelikte istenen sağlık raporlarını hazırlayacak merciiye ilişkin uygulamada karışıklık yaratılmaması amaçlanmaktadır.
 
 ## Danıştay 8. D. 2021/6996 E., 2023/6338 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047066500)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; İstanbul Anadolu Cumhuriyet Başsavcılığı'nın ... tarih ve Soruşturma No:... sayılı dosyasında müdahil hakkında kamu adına kovuşturmaya yer olmadığına karar verildiği, ayrıca yapılan UYAP sorgulamasında ilgili hakkında başka bir soruşturmanın bulunmadığı, bu durumda müdahilin avukatlığa alınmasına engel bir durumunun olmadığı görüldüğünden; dava konusu ısrar kararında hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -201,6 +223,8 @@ TBB Avukatlık Kanunu Yönetmeliği, 1136 sayılı Avukatlık Kanunu'nun uygulan
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının belirtilen açıklama ile ONANMASINA …
 
 ## Danıştay 8. D. 2021/6194 E., 2023/6066 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064353000)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesi'nin … tarih ve E:…, K:…sayılı kararıyla; adı geçen hakkında, "FETÖ/PDY silahlı terör örgütüne üye olmak, anayasal düzeni ortadan kaldırmaya teşebbüs etmek, resmi belgede sahtecilik ve kamu kurum kuruluşlarının zararına dolandırıcılık" suçlarından ...
 
@@ -215,6 +239,8 @@ Müdahil tarafından; dava konusu ısrar kararının mevzuata ve usule uygun old
 … Bölge İdare Mahkemesi … İdari Dava Dairesinin …. tarih ve E:…, K:… sayılı kararının belirtilen açıklama ile ONANMASINA …
 
 ## Danıştay 8. D. 2021/6647 E., 2023/5479 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022529500)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -231,6 +257,8 @@ sayılı ek kararıyla kabul edilmesi nedeniyle, uyuşmazlığın esasını teş
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının belirtilen açıklama ile ONANMASINA …
 
 ## Danıştay 8. D. 2021/7368 E., 2023/5302 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022529700)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararıyla; müdahil hakkında FETÖ/PDY silahlı terör örgütüne üye olmak suçundan ...
 
@@ -258,6 +286,8 @@ sayılı kararıyla müdahilin beraatine karar verildiği, her ne kadar karar ke
 
 ## Danıştay 8. D. 2021/6195 E., 2023/5250 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029722000)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -269,6 +299,8 @@ Davalı ... Birliğinin Savunması: Avukatlık Kanununun 5/3. maddesinde ceza ko
 … Bölge İdare Mahkemesi …. İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının ONANMASINA …
 
 ## Danıştay 8. D. 2021/7391 E., 2023/5125 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028341300)
 
 Müdahil ...'in baro levhasına kayıt isteminin, hakkında 1136 sayılı Kanun'un 5/1-a maddesi kapsamında yürütülen ceza soruşturması bulunduğu ve HSK tarafından göreve iade edilmediği gerekçesi ile Ankara Barosu Yönetim Kurulu'nun …
 
@@ -290,6 +322,8 @@ sayılı kararı ile geri gönderme gerekçesinin usul ve yasaya uygun olmadığ
 
 ## Danıştay 8. D. 2021/5971 E., 2023/5036 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024896700)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -301,6 +335,8 @@ Türkiye Barolar Birliğinin Savunması: Dava konusu işlemin yasal mevzuata uyg
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … gün ve E:…, K:…, Temyiz No:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2021/6638 E., 2023/4934 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031019600)
 
 Bölge İdare Mahkemesi kararının özeti:
 
@@ -318,6 +354,8 @@ sayılı kararıyla meslekten çıkarılmasının Anayasa Mahkemesi'nin M.B. (Ba
 
 ## Danıştay 8. D. 2021/5970 E., 2023/4470 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016478200)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; ... hakkında 'silahlı terör örgütüne üye olma ve kamu kurum ve kuruluşlarının zararına dolandırıcılık' suçlaması ile ...
 
 …
@@ -329,6 +367,8 @@ KARŞI TARAFIN SAVUNMASI : Davalı idare tarafından, 1136 sayılı Avukatlık K
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının ONANMASINA …
 
 ## Danıştay 8. D. 2021/6193 E., 2023/4446 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1027883800)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen …
 

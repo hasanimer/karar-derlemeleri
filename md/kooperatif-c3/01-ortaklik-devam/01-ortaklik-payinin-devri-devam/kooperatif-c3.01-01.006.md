@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2026/193 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194520800)
+
 Davalı vekili cevap dilekçesinde özetle; Davacı tarafın taleplerin zamanaşımına uğradığını, davalı Kooratifin hiçbir dönem ve hiçbir şekilde zarara uğramadığını ve zarara uğratılmadığını, davacı taraftan KK 53.maddeleri kıyasla teminat alınmasına, davacı tarafça açılan davada görevsizlik kararı verilmesine, davalı müvekkilinin pasif dava ehliyeti bulunmadığından davanın husumet yokluğundan ve zamanaşımına uğramış olması nedeni ile reddini talep etmiştir.
 
 …
@@ -42,6 +44,8 @@ Dava; kooperatifin yönetim kurulu üyelerinin usulsüz işlemleri nedeniyle zim
 Davacı asilin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2026/137 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191221800)
 
 Davacılar vekili dava dilekçesi ile; müvekkillerinin miras bırakanı ...'nın sağlığında ...Konut Yapı Kooperatifine 1/24 pay oranı ile üye olduğunu, üyeliğinin karşılığında yapılacak olan ana yapıdan kendisine düşen pay'ın C-Blok 6 nolu dairenin tam hissesi ile dükkandan 1/24 pay olduğunu, üyelik işlemi sonrası müteveffanın, ana yapıdaki bodrum, dükkan ve arsadaki hakları ile üyeliğini koruyarak salt dairesini satış suretiyle devir ve temlik etmek istediğini fakat kooperatif yetkililerince o tarihlerde henüz bağımsız bölümlerin tapusu olmadığı ve üyelik hissesi de 1/24 olduğunu, bu nedenle hissesini de bölemediği için satış ve ortaklık devir işlemini zorunlu olarak 1/24 üyelik hissesinin tamamen devri şeklinde gerçekleştirmek zorunda kaldığını, bu konuda dilerse alıcı ile anlaşma yapabileceği ve tapular çıktıktan sonra o tarihte üye gözüken şahsın bodrum ve dükkandaki 1/24 hissesini kendisine devir ve temlik edebileceğini, tek yolun bu olduğu konusunda şifahi olarak bilgilendirildiğini, bu yönlendirme neticesinde müteveffanın, ...Konut Yapı Kooperatifi üyesi olarak C-Blok 6 nolu dairenin sahibiyken, sadece bu daire ve dairedeki kooperatif üyeliğini 06.06.2003 tarihinde dava dışı ...
 isimli bir şahsa "anlaşma protokolü" başlıklı belgeye istinaden devir ve temlik ettiğini, tarafların vardığı mutabakat çerçevesindeki işlem sırasında temlikin ve ödenen bedelin sadece daire ile sınırlı olduğunu ve kooperatife ait dükkan, bodrum kat ve arka taraftaki arsayla herhangi bir ilgisinin bulunmadığının net olarak belirtildiğini, yapılan işlem ve daire ile üyeliğin devir işleminin ilgili kooperatif yönetim kurulu tarafından 30.09.2003 tarihli karar ile onandığını, sonrasında ...'inde, 21.03.2005 tarihinde anılan daireyi, zorunluluktan ve dolayısı ile tapular çıktıktan sonra bodrum ve dükkanda adına çıkacak tapuyu müteveffaya devretmesi gerektiğini ifade ettiğini ve bu durum da kendisi tarafından kabul edildiğinden davalı ...'a satış ve üyeliğin devri suretiyle temlik ettiğini, işlemin sadece yine daireye ilişkin olduğunu, devreden ... ile devralan davalı ... tarafından kooperatif yönetim kuruluna birlikte yazılan dilekçeden ve bu dilekçe sonrasında davalı ... tarafından tek taraflı olarak yine yönetim kuruluna hitaben yazılan "devir işleminin sadece C Blok 4 nolu daire ile ilgili olduğu ve kooperatifin malı olan dükkan, bodrum ve arsada hiçbir hakkı olmadığına" dair
@@ -78,6 +82,8 @@ reddine karar verilmiştir.
 
 ## Adana BAM 9. HD 2025/2597 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182569700)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin 15/06/2000 tarihinde davalı kooperatifin üyesi olan ...'a ait hisseyi usulüne uygun olarak satın aldığını, satın alırken hissesine karşılık gelen 33 nolu gayrimenkulün kaba inşatının bitmiş halini görerek satın aldığını, koperatife üyeliği kayıt olunmayan müvekkilinin ....
 
 …
@@ -103,6 +109,8 @@ Somut olayda ilk derece mahkemesince davacının davalı kooperatif için üzeri
 
 ## İstanbul BAM 7. HD 2025/2424 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173888400)
+
 Davacı süresi içerisinde gerekli harçları yatırarak istinaf talebinde bulunmuştur. İstinaf dilekçesi karşı tarafa tebliğ edilmiştir. Davacı vekili istinaf dilekçesi ile, taraflar arasında kooperatif hisselerine yönelik sözleşme olduğunu, kooperatif hisselerinin emanet olarak verildiğini, davalının cevap dilekçesi ile bunu kabul ettiğini, mahkeme kararının hatalı olduğunu ve kaldırılmasının gerektiğini bildirmiştir.Davalı ... ...
 
 …
@@ -122,12 +130,16 @@ davanın esasına girerek davacının talebi hakkında HMK 297. Maddesi uyarınc
 
 ## İstanbul BAM 37. HD 2025/1968 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156574000)
+
 K A R A R:Silivri 2. Asliye Hukuk Mahkemesince, "... asıl ve birleşen dosya davacılarının kooperatif üyesi olmadığı ancak kooperatif üyesi olan davalı ...'den davacılar murisinin haricen kooperatif hissesini (... nolu... Kooperatif hissesinin devri denilmek suretiyle) yani üyenin kişisel hakkını devir ve temlik aldığı, bu nedenle hisse devrinin geçerliliği konusunda 1163 sayılı yasa hükümlerinin uygulanması gerektiği, somut uyuşmazlıkta görevli mahkemenin Asliye Ticaret Mahkemesi olduğu,bu dava ile davacılar ortak murisinin davalı üye ...'tan adi yazılı belge ile devraldığı hissenin davacıların miras hisseleri oranında adlarına tescil talepli olduğu, eski malik ...'un kooperatif üyesi bulunup bulunmadığı, hisse devrinin ilgili kooperatife bildirilip bildirilmediği gibi uyuşmazlığın 1163 sayılı Kooperatifler Kanununda yer alan hükümlerle açıklığa kavuşturulacağı ve dolayısıyla uyuşmazlığın kooperatifler hukukundan kaynaklanan ticari nitelikte sayılan işlerden olduğu..." gerekçesiyle görevsizlik kararı verilmiştir.Bakırköy 7.
 Asliye Ticaret Mahkemesi ise, "...asıl ve birleşen davanın miras sebebiyle istihkak davaları olduğu, aksine bir hüküm bulunmadıkça terekeye dahil bir malvarlığının terekeye iadesi/döndürülmesine ilişkin davalarda görevli mahkemenin Asliye Hukuk Mahkemeleri olduğu..." gerekçesiyle görevsizlik yönünde karar vermiştir. Kooperatifler Kanunu 99/1 maddede ise "Bu kanunda düzenlenen hususlardan doğan hukuk davaları, tarafların tacir olup olmadıklarına bakılmaksızın ticari dava sayılır." hükmünü amirdir. Dava, davacıların murisi ile davalı arasında yapılan 13.12.2013 tarihli kooperatif hisse devir sözleşmesine konu hissenin asıl ve birleşen davacı adına tescili istemine ilişkindir.Kooperatifler Kanunu’nun 99.maddesi gereğince anılan Kanun’da düzenlenen hususlardan doğan hukuk davaları, tarafların tacir olup olmadıklarına bakılmaksızın ticarî dava sayılır. Ancak, somut olayda, kooperatif üyesi ile kooperatif arasında veyahut kooperatife karşı açılmış dava bulunmamaktadır. Uyuşmazlık kooperatif kanunundan kaynaklanmamaktadır. Uyuşmazlığın genel hükümler çerçevesinde asliye hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 (Yargıtay 6 HD 2024/3721 E. 2025/1135 K sayılı kararı)
 
 ## Adana BAM 9. HD 2025/1311 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156673400)
 
 Davacı vekilinin dava dilekçesinde özetle; müvekkili kooperatifin ortağı olan davalının, kooperatif genel kurullarında ödenmesi karar altına alınan bir kısım aidat borcunu ödemediğini, ödenmeyen borç nedeniyle davalı aleyhine Mersin 6. İcra Müdürlüğü'nün ... Esas sayısı ile başlatılan takibe davalı tarafından yapılar itiraz üzerine takibin durduğunu, takibe konu borcun, Kooperatif genel kurullarında ödenilmesi karar altına alınan, ancak davalı tarafından ödenmemiş aidat borcu ve süresinde ödenmeyen borca isnaden hesap olunan gecikme faiz borcu olup, bu hususun Kooperatif genel kurul kararları, banka eksireleri, kooperatif defter ve belgeleri ile sabit olduğunu, davalının Kooperatifin feshine kadar kooperatif karşı mali yükümlülükleri yerine getirmek durumunda olduğunu, davalının Mersin 6.
 
@@ -144,6 +156,8 @@ Dava; Kooperatif Aidat Borcundan Kaynaklanan takibe yönelik itirazın iptali is
 Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate alındığında mahkemenin vakıa ve hukuki değerlendirmesinde usul ve esas yönünden yasaya aykırılık bulunmadığı; davalının hala kooperatif üyesi olup taşınmazını yaklaşık 15 yıl önce sattığı ancak ortaklıktan çıkmak istediğine dair kooperatife herhangi bir yazılı bildirimde bulunmadığı, taşınmazın satışının satıcının ortaklık payının da devri anlamına gelmeyeceği, ortaklık payının kendiliğinden satın alana geçmeyeceği, payın da ayrıca devredilmesi gerektiği, ortak daireyi satmakla birlikte kooperatifle ortaklık ilişkisi devam ettiğinden neticede aidat ödeme yükümlülüğünün de devam ettiğine dair mahkemece isabetli şekilde değerlendirilme yapıldığı anlaşılmakla, davalı vekilinin istinaf başvurusunun esastan reddine dair aşağıdaki şekilde karar vermek gerekmiştir.
 
 ## İstanbul BAM 44. HD 2025/1200 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179746700)
 
 Davacılar vekili dava dilekçesinde özetle; Dava dışı S.S. ...
 

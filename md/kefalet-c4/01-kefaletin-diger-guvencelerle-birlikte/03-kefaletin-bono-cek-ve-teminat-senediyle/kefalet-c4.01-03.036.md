@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2020/243 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/573896400)
+
 İLK DERECE MAHKEMESİ KARARI İlk derece mahkemesi 2019/167 Esas, 2019/288 Karar sayılı kararı ile; davacı gerçek kişinin kendine özgü konkordato tedbiri ve hedefi içermeyen, tamamen borçlu şirketin konkordato ön projesi üzerine temellendirilmiş konkordato ön projesinin uygulanabilir olmadığı ve sadece icra takibine maruz kalmamak için konkordato talep edilemeyeceği gerekçesiyle HMK'nın 114/2 ve ve 115/2.maddeleri uyarınca davanın usulden reddine karar verilmiştir.
 
 …
@@ -38,6 +40,8 @@ ara kararı ile 30/11/2018 tarihinden itibaren 3 ay süre ile geçici mühlet ka
 
 ## İstanbul BAM 12. HD 2020/218 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/574062600)
+
 …
 
 :Davacı banka davalı kefil hakkında ; 9 aralık 2009 tarihinde başlattığı icra takibinde ; 4.12.2009 tarihi itibariyle 72.831,90-TL anapara olmak üzere ve anaparaya %55 akdi ve % 93,5 oranında temerrüt faizi hesaplanmak suretiyle 244.744,13-TL alacağın 4.12.2009 tarihinden itibaren temerrüt faizi ve gider vergisi işletilerek tahsili ve 1.929-TL tutarında 14 adet teminat mektup bedelinin deposu talep edilmiştir. Yargılama sırasında (2013-2014)yıllarında teminat mektupları davacı bankaya teslim edilerek risk çıkışları yapılmış ,depo istemine ilişkin takip ve davanın konusu kalmamıştır. Davacı vekili hükmü ; dava açıldıktan sonra risk çıkışı yapılan teminat mektupları nedeniyle davalı yararına vekalet ücretine hükmedilmesi bakımından da istinaf etmiş olup ,teminat mektuplarının dava açıldıktan sonra iadesinin yapıldığı bilirkişi raporuyla sabittir.Bu nedenle ilk derece mahkemesinin takip tarihinden önce risk çıkışlarının yapıldığına dair gerekçe hatalıdır. Davacının müteselsil kefil davalıdan ; taahhütnamenin 7 ve kefalete ilişkin 15.maddesinde müteselsil kefillerden de depo talebinde bulunmaya yetkisi bulunmaktadır.
@@ -53,6 +57,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 16. HD 2020/153 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/573313000)
+
 Fikri ve Sınai Haklar Hukuk Mahkemesi'nin 2011/77 Esas sayılı dosyasında mahkemenin, davalı şirket tarafından İşletme Lisans Sözleşmelerinin feshedildiği, sözleşmenin 24.2 maddesinde öngörülen opsiyonun davacı tarafça kullanılmadığı konusunda uyuşmazlık bulunmadığı, bu opsiyon kullanılmadığına göre opsiyon süresinin bitiminde restoranların tahliyesinin gerektiği, taşınmazlar tahliye edilmediğinden, davacı tarafından üçüncü şahıstan kiralanarak teslim edilmeyen her gün için kira ödemekle yükümlü olduğundan ve sözleşmede cezai şart olarak günlük 1000 EURO öngörüldüğünden, dava tarihine kadar teslim edilmeyen süre yönünden 10.000 EURO'nun kabul edilebilir sınır içinde kaldığından davalı ... şirketi yönünden davanın kabulüne ancak davalı gerçek kişiler hakkında açılan davada sorumluluk miktarları belirli olmadığından kefalet sorumluluğuna gidilemeyeceğinden davanın reddine karar verildiği, davalıların temyizi üzerine Yargıtay 11.HD'nin 17.04.2014 tarihli 2012/18177 E. - 2014/7565 K.sayılı kararıyla;
 "... davalı gerçek kişilerin sözleşmeleri kefil sıfatıyla değil, garanti eden sıfatıyla imzaladıklarının kabulü gerektiği, davalılar hakkındaki davanın da kabulüne karar verilmesi gerektiği," gerekçesiyle ilk derece mahkemesi kararının bozulmasına karar verildiği, bozma üzerine yapılan yargılamada ;İstanbul 1.FSHHM 16.06.2015 tarihli 2015/55 E. - 2015/112 K.sayılı kararıyla; davalı ... şirketi yönünden önceki karar kesinleştiğinden yeniden hüküm kurulmasına yer olmadığına, 10.000 EURO cezai şarttan davalılar ..., ..., ...'ın da müştereken ve müteselsilen sorumlu tutulmalarına, bu davalılardan alınarak davacıya verilmesine karar verildiği, kararın kesinleşme şerhli örneğinin dosya içerisinde bulunmadığı, ancak UYAP ekranından yapılan aramada, Yargıtay 11. Hukuk Dairesi'nin 09/05/2016 tarihli kararıyla onandığı görülmüştür.
 
@@ -62,12 +68,16 @@ H Ü K Ü M: Yukarıda açıklanan nedenlerle: 1-Davalılar vekilinin istinaf is
 
 ## İstanbul BAM 14. HD 2019/1423 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/545948800)
+
 Davacı banka tarafından, asıl kredi borçlusu şirkete kullandırılan kredi alacağının, sözleşmeye kefil olan davalıdan tahsili için başlatılan ilamsız takibe, davalı kefil tarafından yöneltilen itirazın İİK'nın 67. maddesi uyarınca iptali ve inkar tazminatının tahsili istemiyle eldeki davanın açıldığı, ilk derece mahkemesince davanın kabulüne karar verildiği, kararın davalı vekilince istinaf edildiği anlaşılmaktadır.İstinaf incelemesi HMK'nın 355. maddesi uyarınca istinaf başvuru nedenleri ve kamu düzenine aykırılık yönüyle sınırlı olarak yapılmıştır. Müteselsil kefil olarak davalı yanca imzalanan 02.08.2013 tarihli sözleşme uyarınca asıl kredi borçlusu şirkete kullandırılan kredi borcundan doğan sorumluluk, şirket ortaklığından ayrılmakla sona ermeyeceğinden, bir başka ifade ile sorumluluk şirket ortağı olmakla bağlantılı olmadığından, davalının bu yöndeki istinaf nedeni yerinde değildir. Alacak likit olup itiraz da haksız olduğundan ilk derece mahkemesince icra inkar tazminatına karar verilmesi yerinde olup, davalı yanın bu yöndeki istinafı da yerinde değildir.
 Kefalet sözleşmesinin yazılı olduğu, sözleşmede kefil imzası ve kefalet limitinin bulunduğu, kefalete ilişkin yasal geçerlilik şartlarının bulunduğu görüldüğünden davalı yanın bu yöndeki istinafı da yerinde değildir. Davalının, 02.08.2013 tarihli imzalanan sözleşme ile asıl kredi borçlusu şirketin kullandığı kredilere müteselsil kefil olduğu, hükme dayanak alınan bilirkişi raporunda ayrıntıları gösterildiği üzere, taraflar arısında imzalanın sözleşme hükümleri ve bankacılık mevzuatı uyarınca kredi faiz düzenlemeleri kapsamında uygulanan akdi ve temerrüt faiz oranları yönünden yasaya aykırılık bulunmadığı da anlaşılmakla, davalı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1. maddesi uyarınca esastan reddine dair aşağıdaki şekilde karar verilmiştir.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 14. HD 2019/1421 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/545021200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk derece mahkemesince yapılan yargılama ve alınan bilirkişi raporu sonucunda, davacı tarafın davalı ... hakkında açmış olduğu davasının husumet nedeni ile reddine, tahsilde tekerrür olmamak üzere; davacı tarafın davalılar ..., ve ... hakkındaki davanın kısmen kabulü ile İstanbul ....İcra Dairesinin ... sayılı icra dosyasına yapmış oldukları itirazın 10.144,72 TL asıl alacak, 109.538,30 TL işlemiş faiz ve kabul edilen 10.144,72 TL asıl alacağa takip tarihinden sonra işleyecek faiz oranına ilişkin yapılan itirazın iptaline, fazlaya ilişkin talebin reddine, davacı tarafın icra inkar tazminatı talebinin kabulü ile 119,683,02.TL'nin %20'si oranında icra inkar tazminatının davalılar ... ve ...'dan müştereken ve müteselsilen alınarak davacı tarafa verilmesine karar verilmiştir.Bu karara karşı davalılar vekili tarafından istinaf başvurusunda bulunulmuştur.
 
@@ -83,6 +93,8 @@ Dosya kapsamına sunulan 11.02.1999 hesap kat ihtarının borçlulardan davalı 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;HMK'nın 353/1.b.2. maddesi uyarınca, davalılar vekilinin istinaf başvurusunun kısmen kabulü ile İlk Derece Mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 13. HD 2019/1382 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/536106200)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili banka Güngören şubesi ve davalı şirket arasında bağıtlanan genel kredi sözleşmeleri uyarınca adı geçen şirkete kredi açıldığını ve kullandırıldığını, diğer davalıların bu sözleşmelerde müşterek borçlu ve müteselsil kefil sıfatıyla sorumluluk üstlendiklerini, borcun ödenmemesi üzerine hesabın kat edilerek ihtarname keşide edildiğini, buna rağmen ödeme yapılmadığından davalı borçlular hakkında yasal takibe geçildiğini, davalıların haksız ve dayanakszı itirazları ile takibi durdurduklarını ileri sürerek, itirazlarının iptali ile takibin devamını ve %20 den aşağı olmamak üzere inkar tazminatı ile sorumlu tutulmalarını karar verilmesini istemiştir.
 
@@ -104,6 +116,8 @@ Birleşen davalı bankanın takip tarihi itibarıyla ve talebi ile bağlı kalı
 
 ## İstanbul BAM 15. HD 2019/1209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/536311600)
+
 Davacı vekili, müvekkilinin yüklenici şirket vekili olarak bir kısım diğer arsa sahiplerinin de vekili olan davalı ... ile Büyükçekmece .. Noterliği'nin 08/09/2010 tarih ... sayılı düzenleme şeklinde gayrimenkul satış vaadi ve kat karşılığı inşaat sözleşmesi düzenlediğini, sözleşme gereğince müvekkilinin üzerine düşen edimleri eksiksiz olarak yerine getirdiğini, sözleşme aşamasında davalı tarafın talebi ve güvence istemesi üzerine müvekkilinin davalıya 200.000,00 TL bedelli bono tanzim ederek verdiğini, yüklenici firma ortaklarından ...in de bonoyu kefil olarak imzaladığını, edimler yerine getirilince bononun bedelsiz kaldığını, davalı ...'in sözleşme dışında daha fazla taleplerde bulunduğunu, kat irtifakları tapusu çıkınca iade edileceği kararlaştırılan bononun davalı tarafından iade edilmediği gibi İstanbul....
 
 …
@@ -112,6 +126,8 @@ Davacı vekili, müvekkilinin yüklenici şirket vekili olarak bir kısım diğe
 Noterliği'nde ...Yevmiye sayılı sözleşmeye istinaden teminat olarak verilmiş olup, kat irtifakı tapuları çıkınca iade edilecektir." şeklindeki kısmının belgeye sonradan ilave edilip edilmediğinin tespiti için Adli Tıp Kurumu'ndan alınan 11/12/2014 tarihli raporda, söz konusu ilavenin farklı fiziki evsafta ikinci bir kalemle yazılmış olduğu, ancak zaman farkı bulunup bulunmadığının tespit edilemeyeceği sonucuna varıldığı, yapılan cezai soruşturmanın takipsizlikle sonuçlandığı anlaşılmış, davacı açıkça yemin deliline dayandığından ve yerel mahkeme tarafından yemin deliline başvurma hakkı hatırlatılmadığından, Dairemiz'ce istinaf incelemesinin duruşmalı olarak yapılmasına ve tahkikat açılmasına karar verilmiş, usulüne uygun tebligatla tahkikat için gerekli olan gider avansının duruşma gününe kadar yatırılması gerektiği ihtar edilmesine rağmen istinaf yoluna başvuran davalı tarafından 310,00 TL gider avansının süresinde yatırılmadığı anlaşılmış, bu nedenle HMK 358/son maddesi gereği dosyanın mevcut durumuna göre karar verilmesi gerektiği sonucuna varılmıştır.
 
 ## İstanbul BAM 12. HD 2019/922 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512774200)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece,nakit kredi alacağa ilişkin talebin feragat nedeniyle reddine, davalı şirketin g.nakit krediye yönelik itirazının 11.290- TL asıl alacak yönünden iptaline fazla istemin reddine icra inkar tazminatına hükmedilmemesine karar verilmiştir.
 
@@ -125,6 +141,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 13. HD 2019/892 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514046400)
+
 Örneğin müvekkilin oğlu, eşi, annesi veya ortağı olduğu şirketin, tellalın bulduğu üçüncü kişi ile esas sözleşmeyi akdettiği hallerde de tellal, tellallık ücretine hak kazanır Mevcut tellallık sözleşmesinin 4. maddesine göre de "Alıcının kendisi ve/veya yasal ilişki ve irtibatlı bulundukları, kurulmuş/kurulacak kooperatif şirket, konsorsiyum gibi gerçek/tüzel kişilerin dahi almaları veya bu doğrultuda anlaşmalar yapmaları halinde dahi yukarıda belirtilen komisyon ücretinin ALICI tarafından ödeneceği kabul ve taahhüt edilmiştir” şeklinde tespit yapıldığını, Yerel mahkeme tarafından alınan bilirkişinin raporunda dosya içerisinde yer almadığını ifade ettiği ancak dosyada mevcut olan ve bilirkişiler tarafından raporda değerlendirilmeyen belgeler; a-Üsküdar .... Noterliğinin 29.01.2010 tarih ve ... yevmiye numaralı “Düzenleme Şeklinde Taşınmaz Mal Satış Vaadi Ve Kat Karşılığı İnşaat Sözleşmesi’ne ek Ek Tadil Ve Devir Sözleşmesi” incelendiğinde davalı ... Kat Karşılığı İnşaat Sözleşmesini önce ortağı olduğu .... San. Tic. A.Ş. adına düzenlediği daha sonra bu sözleşme ile kardeşleri adına kurdukları .... Tic.
 A.Ş. ye devir etmiş davalı ... ayrıca kendisi de bu sözleşmeye ... müşterek ve müteselsil kefildir” yazdırdığını, iş bu sözleşmenin eki 19.07.2007 tarihli ... yev. sayılı sözleşmeye ek tadil sözleşmesi’ incelendiğinde sözleşmenin 1 nolu bendine devir eden taraf ...San. Tic. A.Ş. 5 nolu bendinde ise davalılar “ ... ve ....San.Ve Tic. Ltd. Şti.” kefil olduğu, kefil olan davalılar iş bu sözleşmede müteahhidin iş bu sözleşmeden kaynaklanan bütün hukuki mali yükümlülüklerine kefil olduklarını, kefalet bu sözleşme yürürlükte kaldığı sürece devam ettiğini, b-Üsküdar .... Noterliğinin 22.06.2009 tarih ve ... yevmiye numaralı “Düzenleme Şeklinde Taşınmaz Mal Satış Vaadi Ve Kat Karşılığı İnşaat Sözleşmesi’ne Ek Ek Devir Sözleşmesi, Muvaffakatname Ve İbranamesi” incelendiğinde devir eden ... San. Tic. A.Ş. şirket yetkilisinin davalı ... olduğu iş bu sözleşmenin ... pafta ... parsel ( tevhit sonrası yeni kayıt ile ... pafta ... parsele) ait olduğunun görüldüğünü, c-Üsküdar ....
 
@@ -133,6 +151,8 @@ A.Ş. ye devir etmiş davalı ... ayrıca kendisi de bu sözleşmeye ... müşte
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nun 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Trabzon BAM 4. HD 2019/102 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696226600)
 
 Davalılar vekili cevap dilekçesinde özetle; Davacı tarafın müvekkiller aleyhine borçlu olmadıkları alacak iddiası ile yapmış oldukları takiplerin taraflarınca yine süresinde itirazla durdurulduğunu, davacının alacak iddiasının bankanın müvekkili ile yapmış bulunduğu iddia edilen genel ve gayri nakdi kredi sözleşmesine dayandığını, davacı alacaklı bankanın müvekkillere kullandırmış olduğu kredilere ilişkin bir takım sözleşmelere imza attırılmış, bu imza atım aşamasının sonrasında müvekkillerinin kullanmış oldukları krediler ödenmiş ve kapatılmış olmasına rağmen daha sonra müvekkiline tekrar kredi kullandırıldığından bahisle hiçbir kredi çeşitlendirilmesi dikkate alınmayarak ödenmiş olan kredinin hiç ödenmemiş gibi ve kredi sözleşmesinde boş olan alanların tarih miktar ve taraf isimleri davacı banka tarafından sonradan doldurulduğunu, bu nedenlerle davalı müvekkillerin borçlu olmadığının tespiti ile davanın reddine davacı alacaklının kötü niyetli olması sebebiyle %20 oranında icra inkar tazminatına mahkum edilmesini talep etmiştir.
 

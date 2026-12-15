@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Trabzon BAM 4. HD 2022/35 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737352600)
+
 Davalı ..... A.Ş. vekili cevap dilekçesinde özetle; trafik sigorta poliçesi gereği daimi sakatlık ve ölüm teminatının 310.000 TL ile sınırlandırıldığını, davacı ......'a 96.390,11 TL destekten yoksun kalma tazminatı hesaplanarak ödeme yapıldığını, müvekkili şirketin poliçe limiti ile sınırlı sorumlu olduğunu ve herhangi bir sorumluluğu olmadığını belirterek davanın reddini talep etmiştir.
 
 …
@@ -45,6 +47,8 @@ HMK'nun 281. maddesi gereğince bilirkişi raporlarına karşı itiraz süresi i
 
 ## İstanbul BAM 13. HD 2021/1920 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717436100)
+
 376/3 uyarınca doğrudan sermaye artırımına gidilmesi mümkün olmadığı, ayrıca, İİK 345/a “İdare ve temsil ile görevlendirilmiş kimseler veya tasfiye memurları, 179 uncu maddeye göre şirketin mevcudunun borçlarını karşılamadığını bildirerek şirketin iflasını istemezlerse, alacaklılardan birinin şikâyeti üzerine, on günden üç aya kadar hapis cezası ile cezalandırılır” hükmünü getirdiğini, bu hüküm TTK m. 376/3 ile birlikte değerlendirildiğinde, borca batıklık durumunda uygulanacak kuralların emredici olduğunu ortaya koyduğunu, borca batık şirket mahkemeye durumu bildirmek sureti ile iflas veya konkordatoya karar verilmesini istemek yahut TTK m. 376/3 ile belirtildiği gibi borca batıklığı ortadan kaldıracak miktarda alacak için sırada sona gitme beyanı veya sözleşmesinin varlığı hâlinde, gerekli bilirkişi incelemesinin yapılması için, mahkemeye, icabında aynı zamanda iflas bildirimi olarak da kabul edilecek olan başvuruyu yapmak zorunda olduğunu, sermaye artışına gitmek uygun olmadığını, Bilirkişi raporuna itirazda belirttikleri ve sunulan mütalaada da belirtildiği gibi bilirkişi raporundan gerekçeli karara temel oluşturan “6102 sayılı Türk Ticaret Kanunu'nun 376.
 Maddesinin Uygulanmasına İlişkin Usul ve Esaslar Tebliği” somut olayda uygulanamayacağını, söz konusu tebliğ 15.09.2018 tarihinde yürürlüğe girmiş olup genel kurul kararı 31.10.2017 tarihinde alındığını, kaldı ki sunulan Prof. Dr. ... tarafından kaleme alınmış mütalaa ile de görülebileceği gibi söz konusu tebliğ normlar hiyerarşisi bakımından yasaya aykırı olduğunu, dolayısı ile HMK m. 35 uyarınca “Hakim Türk hukukunu re'sen uygular” düzenlemesi gereği hem zaman açısından hem yasa açısından uygulanmaması gereken bu tebliğin dayanak olması imkansız olduğunu, bunca sunulan itiraza rağmen bu durumun hem bilirkişi hem mahkeme tarafından gözden kaçması iddialarımızın hiç incelenmediğini apaçık ortaya koyduğunu, Mali açıdan gerekli değerlendirme yapılmadığı ve itirazların incelenmediğini, Dava konusu kötü niyetli sermaye artırımının yasaya, dürüstlük kuralına, iyi niyet ve ahlaka uygunluğu değerlendirilirken en temel niyet gösterici unsurlar şirketin mali hareketleri ile belirlenebilir.
 
@@ -58,6 +62,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun K
 
 ## İstanbul BAM 44. HD 2021/1552 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722999000)
+
 Konusunda uzman bilirkişiler tarafından verilen rapor ile; "Davalı adına teselli ... no.lu markanın dava konusu 12 inci sınıfta yer alan emtialarda tescilli olmadığı, davalı tarafın 12 inci sınıfta yer alan “ön balata” emtiaları için kullandığı ürün ambalajı ile davacı odına tescilli ... nodu “...” ibareli marka görseli arasında ayırt edilemeyecek derecede benzerlik olduğu, davalı tarafın ambalajında yer alan marka kullanımları ve ambalaj kombinasyonu incelendiğinde davacı tarafın ... no.lu “...” ibareli marka görseli ile karıştırmaya yol açan önlemlerin alındığı, Bu çerçevede davalı kullanımlarının davacının marka hakkına tecavüz ve haksız rekabet teşkil ettiği" mahkeme denetimine açık ve şüpheye yer bırakmayacak şekilde tespit edilmiştir. Yargıtay 11. Hukuk Dairesi'nin 2015/3564 esas ve 2015/10289 karar sayılı ilamında; "Ürün ambalajı kullanım suretiyle haksız rekabetin varlığının belirlenebilmesi özel ve teknik bilgiyi gerektiren bir değerlendirme niteliğindedir.
 Bu bakımdan, aralarında tasarım uzmanı bir bilirkişinin de bulunduğu yeni bir heyetten tarafların piyasaya sundukları ürünlere ilişkin ambalajlar arasında 6102 sayılı TTK 54 vd. maddeleri uyarınca iltibas tehlikesi ve haksız rekabet oluşturacak derecede benzerlik bulunup bulunmadığı hususunda Yargıtay denetiminde elverişli görüş istenilerek oluşacak sonuca göre bir karar verilmesi gerektiği" ne karar verilmiştir. HMK 281.maddesi uyarınca tarafların alınan bilirkişi raporuna itiraz etme hakları mevcut ise de; HMK 281/2.maddesi uyarınca, rapordaki eksiklik yahut belirsizliğin tamamlanması veya açıklığa kavuşturulması için re'sen yada tarafların itirazları doğrultusunda ek rapor alınmasına veya yeni bilirkişi heyetinden rapor alınmasına karar verebilir. HMK 30. maddesindeki usul ekonomisi ilkesine göre hakim, yargılamanın makul süre içerisinde yürütülmesini ve gereksiz gider yapılmamasını sağlamakla görevli olduğundan, mahkemece rapora yapılan itirazların; eksiklik yahut belirsizliğin tamamlanması veya açıklığa kavuşturulması ile sınırlı olarak yapılması ve usule uygun, meseleyi çözüme kavuşturacak nitelikte ise yeni bir bilirkişi raporu alınmadan karar verilmesi gerekir.
 
@@ -66,6 +72,8 @@ Bu bakımdan, aralarında tasarım uzmanı bir bilirkişinin de bulunduğu yeni 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun Bakırköy 1. Fikri ve Sınaî Haklar Hukuk Mahkemesi'nin 22/02/2018 tarih ve 2013/311 E. 2018/44 K. Sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2021/1506 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716983400)
 
 Dava, kooperatif genel kurulunda alınan kararların iptali istemine ilişkindir.
 
@@ -79,6 +87,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere, 1- Davacılar vekilinin i
 
 ## İstanbul BAM 44. HD 2021/1471 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/708774600)
+
 HMK 281.maddesi uyarınca, taraflar bilirkişi raporunun kendilerine tebliğinden itibaren 2 hafta içinde itiraz ederek eksik gördükleri hususların tamamlattırılmasını, belirsizlik olan konularda açıklama yaptırılmasını veya yeni bilirkişi atanmasını mahkemeden isteyebilirler, mahkeme gerekli görürse yeni görevlendireceği bilirkişi aracılığı ile inceleme yaptırabilir. HMK 282.maddesi uyarınca hakim bilirkişinin oy ve görüşünü diğer delillerle birlikte serbestçe değerlendirir. Usul ekonomisi ilkesini düzenleyen HMK 30.maddesi uyarınca hakim yargılamanın makul süre içinde ve düzenli bir biçimde yürütülmesini, gereksiz masraf yapılmamasını sağlamakla görevlidir. Davalı taraf süresi içinde verdiği 06/06/2017 tarihli itiraz dilekçesi ile; - Dava konusu marka ile ilgili olarak sayın bilirkişiler davacının tecilli marklarından çok, internette bulunan ve tecilli olmayan görsellere benzerlikten hareket etmişler, ilaveten koşulları da olmadığı halde kötü niyet saiki tespitinde bulunmuşlardır. Oysa davacı markası "..."ın ayırt edici özelliği, şapkasının ... şeklinde olmasıdır. Bu şapkayı kaldırdığınızda, geri kalan karakter artık ... değildir. Tescilli olan ... da değildir.
 Kalan karakter sıradan bir çizgi film karakteridir. Örneğin aşağıda 80 li yıllardaki ... karakteri de, yada başka bir japon çizgi film karekteri de dava konusu ... markasına benzemektedir.
 
@@ -88,12 +98,16 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun 
 
 ## İstanbul BAM 44. HD 2021/1463 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/708761000)
+
 HMK 281.maddesi uyarınca, taraflar bilirkişi raporunun kendilerine tebliğinden itibaren 2 hafta içinde itiraz ederek eksik gördükleri hususların tamamlattırılmasını, belirsizlik olan konularda açıklama yaptırılmasını veya yeni bilirkişi atanmasını mahkemeden isteyebilirler, mahkeme gerekli görürse yeni görevlendireceği bilirkişi aracılığı ile inceleme yaptırabilir.Bilirkişi raporu 22/06/2017 tarihli oturumda taraf vekillerine tebliğ edilmiş olup, taraf vekillerinin beyanda bulunmak için süre talep ettikleri, mahkemece 2 haftalık kesin süre verildiği, davalı vekili tarafından verilen süre içerisinde bilirkişi raporuna karşı beyanda bulunulmadığı, takip eden 03/10/2017 tarihli oturumda sözlü olarak taraflar arasın cari hesap ilişkisinin olmadığı, bilirkişinin cari hesap üzerinden yaptığı değerlendirmelere itiraz ettiklerini bildirdiği tespit edildiğinden, davalı tarafça süresinde ve usulüne uygun yapılmış itiraz bulunmadığı taktirde rapora itiraz etmeyen taraf yönünden rapor kesinleşeceğinden, davalı vekilinin duruşma sırasında bilirkişi raporuna itiraz edilmesine rağmen, ek bilirkişi raporu düzenlenmeksizin yapılan tahkikatın hukuka aykırı olduğuna ilişkin istinaf sebebinin reddi
 gerekmiştir. Dosya kapsamına göre davalı vekilinin 1-2-3-4-6-7- ve 10 numaralı istinaf sebeplerinin reddine, 5-8 ve 9 numaralı istinaf talebinin kabulü ile maddelerde belirtilen şekilde araştırma yapılarak sonucuna göre karar verilmek üzere kararın, 6100 Sayılı HMK'nın 353/1-a/6. maddesi gereğince kaldırılmasına karar verilmesi gerektiği sonuç ve kanaatine varılarak aşağıdaki hüküm kurulmuştur.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davalı vekilinin istinaf isteminin kısmen KABULÜ ile, 2- İstanbul 10. Asliye Ticaret Mahkemesi'nin 03/10/2017 tarih ve 2015/170 E. 2017/1144 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a/6. maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2021/1411 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714335800)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin .... adıyla faaliyet gösterdiğini, 2012 yılında A.Ş unvanı ile faaliyetine devam ettiğini, daha sonra .... A.Ş adını aldığını, ısıtma ve soğutma cihazları konusunda tanınmış olduğunu, .... firmasının araştırmasına göre yüksek bilinirlik sahibi olduğunu, davalı ...'ın dava dışı ....
 
@@ -115,6 +129,8 @@ Davalı vekilinin İzmir Fikrî Ve Sınaî Haklar Hukuk Mahkemesi'nin 30/11/2018
 
 ## İstanbul BAM 13. HD 2021/1329 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692943200)
+
 Mahkememizce verilen ara karar uyarınca Menemen Asliye Hukuk Mahkemesine talimat yazılarak taşınmaz üzerinde davacının dava dilekçesi ekinde liste halinde sunduğu emtiaların bulunup bulunmadığı, güncel değerlerinin ne olduğu, bakiye kalan sürede kullanılma imkanının bulunup bulunmadığı açısından keşfen inceleme yapılmasına karar verilmiş olup, ibraz edilen 02/06/2015 tarihli talimat raporunda; dava konusu taşınmaz üzerinde davacının dava dilekçesi ekinde liste halinde sunduğu emtilaların bulunduğu, bakiye kalan sürede aynı işletmede kullanılma imkanının bulunduğu, başka bir işletmede kullanılma imkanının bulunmadığı, emtiaların güncel değerlerinin toplam 77.100,00 TL olduğu bildirilmiştir.
 Mahkememizce verilen ara karar uyarınca tarafların ilk bilirkişi raporuna yapmış oldukları itirazların ve Menemen Asliye Hukuk Mahkemesinde yapılan keşif sonucu sunulan raporun değerlendirilmesi suretiyle davacının ticari defter ve kayıtları incelenerek yatırım destek bedeli ve sabit yatırım bedeli ( sabit yatırım bedeline amortismanlarda uygulanmak suretiyle) kullanılmayan bakiye süreye tekabül eden bedelin ne olduğunun semereleri ile birlikte tespiti ile davacının talep edebileceği alacak miktarının var olup olmadığı, var ise miktarı yönünde hukukçu ..., mali müşavir ..., makine mühendisi ..., inşaat mühendisi ... marifetiyle bilirkişi incelemesi yapılmasına karar verilmiş olup ibraz edilen;
 16/01/2017 tarihli raporda; davacı ile davalılar arasındaki ilişki temelinin 30/05/2008 tarihli protokole dayandığı, protokolün ise 15 yıllık kira ilişkisi üzerine kurulduğu, 5 yıllık muafiyet süresini aşan süre bakımından taraflar arasındaki ilişkinin geçersiz olduğu, somut olayda sonradan meydana gelen bir sebeple sona erme ve dolayısıyla sebepsiz zenginleşme söz konusu olduğundan talep edilecek alacaklara sözleşmenin sonlandırıldığı 19/09/2013 tarihinden itibaren faiz işletmesi gerektiği, bu durumda davacının talebi doğrultusunda davalı ...
@@ -128,6 +144,8 @@ taraflar arasındaki ilişkinin sonlandırılması bakımından herhangi bir etk
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2021/1245 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699982800)
 
 Dava, limited şirket müdürünün sorumluluğu esasına dayalı olarak şirketin uğradığı zararın tahsili davasıdır.
 
@@ -143,6 +161,8 @@ KARAR:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 17. HD 2021/1152 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/690592300)
+
 Bilgilenme hakkı, yargılamanın içeriğine dair tam bir bilgi sahibi olmanın yanında gerek karşı tarafın gerekse de yargı organlarının dosya içeriğine yapmış oldukları işlemleri öğrenmelerini kapsar. Bilgilenme/ bilgilendirme hakkının etkin biçimde kullanılabilmesi için gönderilecek tebligat ve davetiyelerde kanunda öngörülmüş şekil şartlarına sıkı sıkıya uyulması gerekmektedir. Ayrıca bu hak sadece davanın başındaki iddia ve savunmalar açısından değil yargılamanın her aşamasında dikkate alınmalıdır. Bu kapsamda devam eden bir yargılamada, tarafların açıklamaları için bilgilendirme yeterli olmayıp yargılamada yer alan diğer kişilerin (tanık, bilirkişi gibi) açıklamaları açısından da önemlidir. Bilgilenme hakkının usulüne uygun kullanımı ile tarafların haklarında öğrendikleri isnat ve iddialara karşı beyanda bulunabilme, davaya yönelik bilgi ve belge verebilme yani açıklama yapma hakkı da hukuki güvenceye bağlanmaktadır. Böylece davanın her iki tarafına eşit şekilde açıklama yapma hakkı tanınması ile adaletin görünür kılınması sağlanacaktır.
 Açıklamada bulunma hakkı, tarafların, yazılı veya sözlü şekilde iddia ve savunmalara karşı itirazda bulunabilme, davaya ilişkin beyanda bulunmalarını sağlar. 6100 sayılı HMK'nun 281.maddesinin 1. fıkrasında yer alan, “Taraflar bilirkişi raporunun kendilerine tebliği tarihinden itibaren iki hafta içinde, raporda eksik gördükleri hususların, bilirkişiye tamamlattırılmasını, belirsizlik gösteren hususlar hakkında ise, bilirkişinin açıklama yapmasının sağlanmasını veya yeni bilirkişi atanmasını mahkemeden talep edebilir.” şeklindeki düzenleme ile taraflara bilirkişi raporuna karşı itiraz hakkı tanınmıştır. Tarafların itiraz hakkını kullanabilmeleri ise, ancak bilirkişi raporunun kendilerine tebliği ile mümkün olmaktadır. (Yargıtay 3. Hukuk Dairesinin 2017/6046 E. 2019/2609 K. Sayılı ilamı) Somut olayda, davacı tarafa bilirkişi raporu tebliğ edilmeden ve rapora itiraz hakkı tanınmadan karar verildiği ve böylece HMK'nın 27.maddesinde yer alan bilgilenme ve açıklama hakkını ihtiva eden hukuki dinlenilme hakkına ve HMK'nın 281. maddesine aykırı yargılama yapıldığı anlaşılmaktadır.
 
@@ -151,6 +171,8 @@ Bu durumda mahkemece bilirkişi raporunun davacıya tebliği sağlanarak HMK'nı
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın istinaf başvurusunun esasa ilişkin sebepler incelenmeksizin KABULÜNE, 2-İstanbul Anadolu 3. Asliye Ticaret Mahkemesinin 2020/393 E. 2021/599 K., 14/04/2021 tarihli kararının HMK'nun 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 3. HD 2021/1137 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649059300)
 
 Tarifeler Yönetmeliğinin 47. maddesinde " Kaçaksu kullanımının sayaçlı tespit halinde sayaç üzerindeki metreküp işaretine göre tespit tarihindeki işyeri tarifesinin % 50 fazlası hesaplanarak kaçaksu tahakkuku yapılır” hükmüne göre faturanın hesaplandığını, Şube Müdürlüğünce yapılan araştırmada abonelik müracaatı bulunmayan davacının kaçaksu kullandığının da kesin olmakla İdare tarafından yapılan tahakkukların tamamının yönetmelik ve kanunlara uygun olup davacı adına tahakkuk ettirilen bedellerin tümünden sorumlu olduğunu, rapora itirazlarının değerlendirilmeden karar verildiğini ileri sürerek kararın kaldırılmasını istemiştir. Dava, ... sözleşme numarasıyla aboneliği bulunan davacının, bu abonelik haricinde abone olmaksızın sayaçtan geçirerek kaçak su kullandığı gerekçesiyle davalı idarece faturalandırılan bedeller kapsamında toplam 62.966,67-TL yönüyle borçlu olmadığının tespiti istemine ilişkindir. Dosya kapsamından; ... elemanlarınca 27/10/2016 tarihli ... nolu, 27/10/2016 tarihli ... nolu, 27/03/2017 tarihli ... nolu, 27/03/2017 tarihli ... nolu, 18/01/2018 tarihinde ... nolu kaçak su kullanım ile mühürleme tutanaklarında bahsi geçen adresteki işlerinde yapılan kontrolde, ...
 Ltd. Şti.'nin iski kolon sistemine iski bilgisi dışında kayıt dışı ... seri nolu ve ... seri nolu ... marka sayaç takarak mukavele yapmadan su kullanıldığının tespit edildiği, tutanak ekinde kayıtsız sayaç gösteren fotoğrafların eklendiği, bahsi geçen tutanaklara göre ... Tarifeler Yönetmeliğinin 45. Md. 1. Fırkasına göre ... Tekstil'in 2 normal kattaki bölümleri için kayıt dışı ... seri nolu ve ... seri nolu ... marka sayaç takarak iskinin rızası olmaksızın sözleşmesiz su kullandığı, davacı şirket tarafından bahsi geçen edreste ... seri nolu ve ... seri nolu ... marka sayaçlar ile kayıtsız sayaçlar ile toplam (153+151+298)=602 gün su kullanıldığı, tüketilen suyun kayıtsız sayaçlardan geçirildiği ve kayıt altında olduğu, ... Tarifeler Yönetmeliğinin 47. Md. 2. bendinde belirtilen birim fiyat işyeri tarifesinin %50 fazlası ile hesaplanan KDV dahil su bedeli 34.856,00-TL, 47 md. 10.

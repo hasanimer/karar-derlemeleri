@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2010/461 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76921300)
+
 Mahkemece benimsenen delil tespiti dosyasındaki bilirkişi raporu doğrultusunda davanın kısmen kabulüne karar verilmiş ise de, yapılan araştırma ve soruşturma, toplanan deliller hüküm vermeye yeterli değildir.
 
 …
@@ -33,6 +35,8 @@ Hal böyle olunca, yukarıda açıklanan hukuksal olgu dikkate alındığında, 
 S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında ve yukarıda gösterilen nedenlerden dolayı HUMK.nun 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2008/199 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76645200)
 
 Mahkemece yapılan yargılama sonunda davacının, sahibi olduğu işyeri nedeni ile davalı kurum elektrik abonesi olup, bu işyerinde yapılan kontrol sonucunda kaçak elektrik kullanıldığının tespit edildiği ve dava konusu tahakkukun yapıldığı gerekçesi ile davanın kısmen kabulüne karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
 
@@ -46,6 +50,8 @@ S O N U Ç : Davalı TEDAŞ vekilinin temyiz itirazlarının kabulü ile, direnm
 
 ## Yargıtay CGK 2008/7 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16659800)
+
 Yargıtay 5.Ceza Dairesinin bozmasında belirtilen Başbakanlık Teftiş Kurulu Başkanlığının müfettişlerince düzenlenen raporlar ile ilgili idare Teftiş Kurulu Başkanlığı müfettişlerince düzenlenen raporların tamamen suç duyurusunda bulunmaya yönelik olarak hazırlanmış yeminli ehil bilirkişi olmadıkları, sadece olayı soruşturan bilirkişiler oldukları, bu sebeple gerek Fatih 4. Asliye Hukuk Mahkemesince gerekse Cumhuriyet Savcılığınca kurumdan seçilen ve yeminli olarak dinlenen A.... T....tarafından hazırlanan bilirkişi raporlarına itibar edilmesi gerekli ve zorunlu olduğu, bu nedenle belirtildiği şekilde müfettiş raporları ile uzman bilirkişi raporları arasındaki çelişkinin giderilmesi yolundaki Yargıtay bozma ilamına uyulmasına gerek bulunmadığı..." gerekçesiyle önceki hükümde direnmiştir.
 
 …
@@ -53,6 +59,8 @@ Yargıtay 5.Ceza Dairesinin bozmasında belirtilen Başbakanlık Teftiş Kurulu 
 Yerel Mahkeme direnme hükmünün öncelikle saptanan bu iki usuli yanılgı nedeniyle BOZULMASINA …
 
 ## Yargıtay HGK 2007/707 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16086500)
 
 Davalı vekili davacının kaçak elektrik kullandığını ihtirazı kayıt öne sürmeden ödeme yaptığını beyan ederek davanın reddini savunmuştur.
 
@@ -65,6 +73,8 @@ Elektrik Tarifeleri Yönetmeliği hükümleri uyarınca ölçü hücresinde bulu
 SONUÇ:Davalı vekilinin temyiz itirazlarının kabulü ile,direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı H.U.M.K.nun 429. Maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2005/335 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76754500)
 
 Olayımızda:Dava konusu edilen taşınmaz üzerindeki binanın davacıya ait olduğu hususunda taraflar arasında bir uyuşmazlık bulunmamaktadır.Bu nedenle yukarıda açıklanan ilkeler doğrultusunda araştırma ve inceleme yapılırken tarafların itirazı üzerine mahallinde iki kez keşif yapılmıştır.Bu keşifler sonucunda düzenlenen bilirkişi raporları arasında değerlendirmeler ve tesbit edilen oranlar bakımından farklılıklar bulunduğu görülmektedir.Davalı tarafça ikinci bilirkişi raporuna da itiraz edildiği gözetilerek hükme esas alınan bilirkişi raporu ile ilk bilirkişi raporu arasındaki çelişkinin giderilmesi, hasıl olacak duruma göre karar verilmesi gerekirken, yazılı şekilde hüküm tesisi usul ve yasaya aykırıdır...)
 
@@ -218,6 +228,8 @@ Dairemizin 2022/615 Esas, 2023/373 Karar, 01.02.2023 tarihli son bozma ilamı il
 
 ## Yargıtay 4. HD 2026/1606 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201253400)
+
 Davacı vekili dava dilekçesinde; 02.08.2022 tarihinde davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı araç ile müvekkilinin sevk ve idaresindeki aracın karıştığı çift taraflı trafik kazası neticesinde davacının yaralandığını ve malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 100,00 TL sürekli maluliyet tazminatı, 50,00 TL geçici iş göremezlik tazminatı, 50,00 TL sağlık gideri olmak üzere toplam 200,00 TL'nin olay tarihinden itibaren ticari temerrüt faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -236,6 +248,8 @@ Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabul�
 
 ## Yargıtay 4. HD 2025/16368 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203025900)
+
 Davacı vekili dava dilekçesinde; 11.08.2019 tarihinde davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı aracın yaya olan müvekkiline çarpması sonucu müvekkilinin yaralandığını ve malul kaldığını, sigorta şirketine yapılan başvuruya rağmen zararın karşılanmadığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 6100 sayılı HMK m. 107 uyarınca şimdilik 7.750,00 TL sürekli iş göremezlik tazminatı, 100,00 TL geçici iş göremezlik tazminatı ve 250,00 TL tedavi gideri olmak üzere toplam 8.100,00 TL'nin temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -253,6 +267,8 @@ Bu durumda İtiraz Hakem Heyetince; davacıda oluşan arazlar dikkate alınarak 
 Açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 5. HD 2025/11731 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177956000)
 
 Davacı idare vekili dava dilekçesinde özetle; ... ili, ... ilçesi, ... Mahallesi 2023 ada 39 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davalı adına olan tapu kaydının iptali ile tapudan yol olarak terkinini talep etmiştir.
 

@@ -31,6 +31,8 @@ Karşı taraf ........'ın istinaf başvuru talebinin ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/1085 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180702300)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili banka ile dava dışı ...arasında yapılan kredi sözleşmelerine istinaden ticari kredi kullandırıldığını, davalının, davadışı diğer borçlularla birlikte kredi sözleşmelerini müteselsil kefil olarak imzaladıklarını, kredi borcunun vadesinde ödenmemesi üzerine kredi hesabının 20.08.2020 tarihi itibariyle kat edilerek asıl borçlu ve kefillere Noter aracılığı ile muacceliyet ihtarnamesi keşide edilmesine rağmen borcun ödenmediğini, ihtarname konusu alacağın tahsil edilememesi üzerine Ankara 18.İcra Dairesinin 2021/1771 E.
 
 …
@@ -55,6 +57,8 @@ Ankara 6. Asliye Ticaret Mahkemesi'nin 06/10/2022 tarih ve 2021/719 Esas 2022/65
 
 ## İstanbul BAM 13. HD 2025/1042 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161005700)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 04/11/2021 tarih ve 2020/353 Esas - 2021/748 Karar sayılı kararında;"Dava, müflis bankaca düzenlenen teminat mektuplarının hükümsüz kaldığı iddiası ile teminatını teşkil etmek üzere verilen ipoteklerin fekki talebine ilişkindir.Mahkememizce, davanın, zorunlu arabuluculuğa ilişkin dava şartı yokluğundan usulden reddine dair verilen 2019/474 Esas ve 2019/707 Karar sayılı kararının, İstanbul Bölge Adliye Mahkemesi 13.
 
 …
@@ -68,9 +72,13 @@ tarafından davacının 08/08/2018 tarihi itibariyle teminat mektubundan kaynakl
 
 ## İstanbul BAM 17. HD 2025/995 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159760800)
+
 Selçuk Öztek, Prof Dr.Ali Cem Budak, Doç. Dr. Müjgan Tunç Yücel, Doç.Dr. Serdar Kale, Doç. Dr. Bilgehan Yeşilova, Yeni Konkordato Hukuku, 3. Baskı, Ankara 2023, s. 389, 390).Somut olayda, davacı borçlu şirketler ile ... Bankası arasında genel kredi sözleşmelerinin akdedildiği, diğer davacıların ise müteselsil kefil sıfatıyla sözleşmeleri imzaladığı anlaşılmıştır. Mahkemece 19/08/2024 tarihi itibariyle geçici mühlet talebinin kabulüne karar verilmiş olup bu karar 22/08/2024 tarihinde ilan edilmiştir. Alacaklı ... Bankasının hesabı kat ettiği tarih ise 20/08/2024 olup İİK'nun 294/4 fıkrasında takasta geçici mühletin ilan tarihinin esas alınacağının belirtilmesine göre Mahkemece, bankanın şeklen geçici mühletin ilanı öncesinde hesabı kat ettiği ve takas hakkını kullandığı gerekçesi ile 28/11/2024 tarihli ara karardan ... Bankası bakımından kısmen rücuya yönelik tesis edilen kararda bir isabetsizlik görülmemiştir.
 
 ## İstanbul BAM 43. HD 2025/940 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161297700)
 
 …
 
@@ -82,6 +90,8 @@ Bu halde, ilk derece mahkemesince yeni bir bilirkişiden rapor alınarak dava ko
 KARAR:Yukarıda açıklanan nedenlerle: 1-Davalılar vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## Adana BAM 9. HD 2025/852 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142681500)
 
 Dava hukuki niteliği itibarıyla ihtiyati haciz talebine ilişkin olup, istinafa konu uyuşmazlık ise ihtiyati haciz kararına yapılan itirazın reddi kararının kaldırılması talebine ilişkindir.
 
@@ -109,6 +119,8 @@ Antalya 4. Asliye Ticaret Mahkemesi'nin 25/12/2024 tarih ve ... Esas - ... Karar
 
 ## Ankara BAM 21. HD 2025/807 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160702500)
+
 Davalı; açılan davayı kabul etmediğini, 2014 yılında 15.000-TL ödeyerek satın aldığı dükkanda satıcı adına kayıtlı ve ... Bankasına ait bir pos cihazının bulunduğunu, bu cihazı kendisinin üzerine almak için bankaya gittiklerini, bankada birtakım evrakları imzalaması gerektiğinin kendisine bildirilmesi ve banka yetkililerinin de kendisine imzalanacak belgeler hakkında güven telkin eden sözler söylemesi ile söz konusu belgenin imzalandığını beyanla davanın reddini istemiştir.
 
 …
@@ -123,6 +135,8 @@ Ceza Dairesinin 22/04/2019 tarih 2019/2831 Esas 2019/4076 Karar sayılı kanun y
 B)1-Davalının istinaf başvurusunun KABULÜNE, Ankara 4. Asliye Ticaret Mahkemesi'nin 23/11/2023 tarih 2023/491 Esas 2023/846 Karar sayılı kararının KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2025/795 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134492900)
 
 Davalı ... vekili Cevap dilekçesi özetle; Davacı tarafın müvekkilinden alacağı olduğu iddiasının banka kredi sözlemesi içerisinde yer alan banka personeli tarafından tanzim edilmiş, müvekkilinin bilgisi ve rızası olmadan düzenlemiş olan sözde kefalet sözleşmesi olduğunu, kefalet sözleşmesinin müvekkili tarafından düzenlemediğini, banka personelinini hileli işlemleri ile müvekkiline boş bir sayfa imzalattırıldığını ve bu sayfanın banka personeli tarafından doldurulduğunu, banka tarafından ileri sürülen kefalet bilgilerini içeren belgenin müvekkilinin huzurda olmadan banka görevlisi tarafından kendi el yazısı ile doldurulduğunu ve müvekkiline doldurulmadan önce imzalattırıldığını, müvekkili tarafından kendi el yazısı ile doldurulması zorunlu unsurların banka görevlileri tarafından doldurulduğu için kefalet bilgilerini içeren belgenin hukuken geçerliliğinin bulunmadığını, Kayseri 1.
 
@@ -139,6 +153,8 @@ Dosya kapsamında toplanan deliller, somut olayın özelliklerine uygun bilirki�
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 17/12/2024 tarih ve 2020/140 E. - 2024/1165 sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Erzurum BAM 3. HD 2025/775 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156084300)
 
 Davacı vekili, müvekkili bankanın ... Şube müşterilerinden dava dışı asıl borçlu ... Kollektif Şirketi ...Şirketi arasında Genel Kredi Sözleşmeleri imzalandığını, davalı borçluların ise Genel Kredi sözleşmeleri gereğince müşterek borçlu ve müteselsil kefil sıfatıyla bu kredilerden sorumlu olduklarını, asıl borçlu şirket tarafından kredi şartlarının ihlal edildiğini, bu nedenle kredi hesapları kat edildiğini ve asıl kredi borçlusu şirkete ve müteselsil kefillere Gebze ...
 
@@ -160,6 +176,8 @@ Davacı vekilinin istinaf isteminin KABULÜ ile, yerel mahkeme kararının, HMK�
 
 ## İstanbul BAM 13. HD 2025/733 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151464600)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 24/03/2022 tarih ve 2020/280 Esas - 2022/229 Karar sayılı kararında;
 "Mahkememizce hükme esas alınan bilirkişi heyeti ek raporu nazara alınmak suretiyle, dava dilekçesinde A B ve C olarak açıklanan üç kalem alacaktan ilk ıslah dilekçesiyle sadece A'nın ıslan edildiği, B ve C kalemleri yönünden ıslah edilmediği, bu nedenle B ve C kalemleri yönünden ıslahın mümkün olduğu, toplam alacağın bilirkişi raporunda 689.587,54 USD olarak belirlendiğini; bu miktarın bir davada bir kez ıslah mümkün olduğu için ilk ıslahta söz konusu olan 85.000 USD ve B ve C şıklarındaki taleplere nazaran gecikme faizi olan 14.957,35 USD yönünden 27/03/2017 tarihli ıslahın ilk ıslah niteliğinde olunduğu nazara alınmak suretiyle 99.957,35 USD'ye kök dosya üzerinden hükmedilmiş; geriye kalan 589.630,19 USD'ye ise birleşen dava yönünden hükmedilerek kök dosyada ilk 1.000,00 TL'ye dava tarihi olan 12/02/2014, bu miktar çıktın sonra 85.000 USD'lik kısmına 21/05/2016'dan itibaren kamu bankalarının dolara uyguladığı bir yıllık faiz oranı üzerinden faize hükmedilmiş, birleşen dosyada hüküm altına alınan tarihinden itibaren kamu bankalarının dolara uyguladığı faiz uygulanarak faize hükmedilerek tahsiline karar verilmiş; iş bu kararda mahkememizce TBK 258.
 
@@ -173,6 +191,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle;1-Asıl ve birleşen davalarda davacı 
 
 ## İstanbul BAM 13. HD 2025/715 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1149002800)
+
 Maddesi uyarınca kefil evli ise eş rızasının aranmaktadır ancak söz konusu maddede yapılan değişiklikle ticari işletmenin sahibi, ortağı ve yöneticisi tarafından işletme veya şirketle ilgili verilecek kefaletlerde ticari hayatın aksamaması için kefaletler için eş rızasının kaldırıldığı dikkate alındığında somut olayda davalı kefilin kredi sözleşmesinin yapıldığı tarihte asıl borçlu şirketin ortağı yöneticisi olması sebebiyle şirket lehine verilen kefaletnamede eş muvafakatnamesi alınma zorunluluğunun bulunmadığı dikkate alınarak davaya konu genel kredi sözleşmesinde kefil için aranan yasal şartların gerçekleştiği ve kefaletin geçerli olduğu kanaatine varılmıştır. Ayrıca davalının, asıl borçlu ... San. Ve Tic. Ltd. Şti'ndeki hissesinin tamamını Bakırköy ...
 Noterliği'nin 03/10/2017 tarih ... sayı ile tasdikli hisse devir ve temlik sözleşmesi ile şirket ortaklarından ...'a devrettiği, hisse devrinin 04/10/2017 tarihinde tescil edildiği anlaşılmakla davaya konu kredi sözleşmesinin tarihinin 2016 olduğu dikkate alındığında davalı kefilin henüz bu tarihte şirket hisse devrini yapmadığı, o tarihte şirketin ortağı olduğu anlaşıldığından kredi sözleşmesinden kaynaklı sorumlu olduğu tespit edilmiştir. Davacı banka tarafından keşide edilen kat ihtarnamesinin dava dışı asıl borçlu şirkete ve davalı kefil ... 'na 20/08/2019 tarihinde tebliğ edildiği, ihtarnamede bildirilen 24 saatlik ödeme süresi ilave edildiğinde asıl borçlu şirketin ve kefilin 22/08/2019 tarihinde temerrüte düştüğü sonucuna varılmıştır. Sözleşmenin ticari kredi sözleşmesi niteliğinde olması ve davalı gerçek kişilerin sözleşmede müteselsil kefil olması gözetildiğinde, davacının öncelikle asıl borçluyu takip etmesi ve takipte sonuç alınmaması halinde kefile başvurmasına gerek bulunmamaktadır. Davacı banka müteselsil kefile karşı asıl borçlu ile birlikte kat ihtarından sonuç alınmaması üzerine icra takibi yapabilecektir.
 
@@ -181,6 +201,8 @@ Noterliği'nin 03/10/2017 tarih ... sayı ile tasdikli hisse devir ve temlik sö
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2025/668 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141760400)
 
 Esas sayılı dosyasında 17.03.2020 tarihinde 638.720,36 TL kredi alacağı, 7.806,58 TL sabit oranlı işlemiş faiz (%40), 390,33 TL %5 BSMV ve 427,34 TL ihtar protesto ücreti olmak üzere toplam 647.344,61 TL alacağın tahsili amacı ile ilamsız icra takibi başlattığı, davalıların icra takibine karşı itiraz ettikleri, itirazlarında borca, faize, imzaya borcun dayanağına yönelik itirazda bulundukları, davacı tarafça İİK 67. Maddesi gereğince bir yıllık hak düşürücü süre içerisinde iş bu davanın açılmış olduğu anlaşılmıştır. Tarafların delillerini dosyaya ibraz ve ilgili delillerin celbi sonrasında davalının imzaya itirazı nedeniyle öncelikle imza incelenmesine ait olmak üzere bilirkişi raporları alınmıştır. 11.06.2021 tarihli Grafoloji ve Sahtecilik Uzmanı bilirkişi raporunda; kredi sözleşmesinde hem asıl borçlu hem de kefil sıfatıyla atılmış imzaların şirket yetkilisi ...'in eli ürünü olduğu belirtilmiştir.
 17.10.2021 tarihli bilirkişi raporunda; davacı banka ile davalı kredi lehtarı şirket arasında 3.000.000,00 TL limitli genel kredi sözleşmesinin imzalandığı, davalı gerçek kişinin kredi miktarı tutarında sözleşmeyi imzalamış olduğu, müteselsil kefil olduğu, davalı kredi lehtarına kredi sözleşmesinin 5.1.madde hükmü uyarınca Beyoğlu ...

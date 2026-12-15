@@ -88,7 +88,7 @@ Ana bölüm başlıkları için derlemelerin içindekiler bağlantılarını aç
 - [Cilt XVII](../md/kefalet-c17/00-icindekiler.md) — 4 karar
 
 ### Denkleştirici Adalet İlkesine İlişkin Emsal Kararlar — [md/denklestirici-adalet/](../md/denklestirici-adalet/00-icindekiler.md)
-656 s. · 759 karar · 77 dosya · 2,2 MB · sürüm: –
+656 s. · 759 karar · 77 dosya · 2,3 MB · sürüm: –
 
 ## Taşınmaz ve eşya hukuku
 
@@ -267,7 +267,7 @@ Ana bölüm başlıkları için derlemelerin içindekiler bağlantılarını aç
 4.882 s. · 6.536 karar · 476 dosya · 17,3 MB · sürüm: V3
 
 ### Arabuluculuk Süreci Sonunda Düzenlenen Anlaşma Belgesinin İptaline İlişkin Emsal Karar — [md/anlasma-belgesi-iptali/](../md/anlasma-belgesi-iptali/00-icindekiler.md)
-556 s. · 598 karar · 62 dosya · 1,9 MB · sürüm: –
+556 s. · 598 karar · 62 dosya · 2,0 MB · sürüm: –
 
 ## Avukatlık hukuku
 

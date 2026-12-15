@@ -21,12 +21,16 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2021/653 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664201500)
+
 Somut olayda davacı kendi imzasının sahteliğine dayandığından mutlak defi niteliğindeki iddiasının incelenmesi gerekmektedir. Çekin keşide tarihinde tahrifat yapıldığı, imzanın da sahte olduğu yönündeki itirazlar, çözümü özel ve teknik bilgiyi gerektirdiğinden 6100 Sayılı HMK'nın 266. maddesi uyarınca bilirkişi incelemesi ile sonuçlandırılmalıdır. Takip dayanağı çekin ciro zincirinin incelenmesinde; çekte ilk cironun lehtara ait olduğu, takip alacaklısı....’ un ciro silsilesi içerisinde yer aldığı, görülmektedir. Mahkemece, 6100 Sayılı HMK'nın 266. maddesi uyarınca yöntemince bilirkişi incelemesi yaptırılarak keşide tarihi üzerindeki paraf imzasının keşideci imzası ile aynı el ürünü olup olmadığı belirlenerek sonucuna göre bir karar verilmesi gerekirken eksik inceleme ve yazılı gerekçe ile hüküm tesisi isabetsiz olup, bu yönüyle davacının istinaf sebeplerinin yerinde olduğu sonuç ve kanaatine varılmıştır. Yukarıda belirtilen gerekçelerle sonuç olarak;
 6100 Sayılı HMK'nın 353/1-a.6.maddesi gereğine Mahkemece, uyuşmazlığın çözümünde etkili olabilecek ölçüde önemli delillerin toplanmamış ve değerlendirilmemiş olması sebebiyle yukarıda belirtilen eksiklikler giderildikten sonra sonucuna göre bir karar verilmek üzere davanın yeniden görülmesi için dosyanın kararı veren mahkemeye geri gönderilmesine karar vermek gerekmiş ve aşağıdaki hüküm kurulmuştur.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davacı vekilinin istinaf isteminin KABULÜ ile, 2- İstanbul 13. Asliye Ticaret Mahkemesi'nin 07/06/2017 gün ve 2015/989 Esas, 2017/439 Karar sayılı kararının 6100 Sayılı HMK'nın 353/1-a/6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2021/490 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/653375800)
 
 …
 
@@ -72,6 +76,8 @@ Davalı ... vekilinin istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1 mad
 
 ## İstanbul BAM 16. HD 2021/352 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633267400)
+
 Mahkemenin kararı, miktar yönünden kesinlik sınırının altında olduğundan, şekli anlamda kesin olup taraflar yönünden bağlayıcı ise de, dizi filmde davacının romanından esinlendiği ve işleme eser meydana getirildiğine ilişkin gerekçenin bağlayıcı olmadığı, somut uyuşmazlıkta, ilk derece mahkemesince de bu hususta bilirkişi incelemesi yaptırıldığı anlaşılmıştır. Ancak mahkemece alınan ilk raporda "dizi filmin davacıya ait eserle kısmen ayniyet ve sıkı benzerlik olan bölümler ve unsurlar bulunduğunun" beyan edildiği, itirazlar üzerine alınan ikinci raporda "her iki eserde de benzer temaların işlendiği fakat bu temaların farklı biçimlerde ele alındığı, davalı tarafın esere kendi hususiyetini katabildiği hak ihlalinin bulunmadığının" beyan edildiği, ikinci heyetten alınan ek raporda kök rapordaki görüşlerin korunduğu, dosya kapsamında birbiriyle çelişen iki ayrı heyet raporu bulunduğu, mahkemenin çelişkileri giderecek şekilde yeni bir heyetten rapor alarak karar vermesi gerekirken, mahkemece 1. Fikri ve Sınai Haklar Hukuk Mahkemesi 2012/111 sayılı dava dosyasındaki Ek Bilirkişi Raporu ile, mahkemece alınan ilk bilirkişi raporuna atıf yapılarak hüküm kurulduğu anlaşılmıştır.
 HMK'nın 266. maddesinde, çözümü hukuk dışında özel veya teknik bilgiyi gerektiren hâllerde, taraflardan birinin talebi üzerine yahut kendiliğinden, bilirkişinin oy ve görüşünün alınmasına karar verileceği düzenlenmiştir. Mahkeme tarafından, dizi filmin senaryosunun davacının romanından işleme suretiyle meydana getirilip getirilmediğinin tespitinin, teknik bilgiyi gerektirdiği kanaatiyle bilirkişi raporları alınmışsa da, raporlar arasındaki çelişkiler giderilmeden ve gerekçesi açıklanmadan önceki rapora dayanarak karar verilmesi yerinde görülmemiş, davalılar vekillerinin bu yöndeki istinaf taleplerinin kabulüne karar verilmiştir.
 
@@ -80,6 +86,8 @@ Mahkemenin kabulüne göre de; davalılar vekillerinin ilk alınan bilirkişi ra
 H Ü K Ü M: Yukarıda açıklanan nedenlerle: 1-Davalılar vekillerinin istinaf istemlerinin ayrı ayrı KISMEN KABULÜNE KISMEN REDDİNE, 2-6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince, İSTANBUL 2.FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ'nin 21/11/2017 tarihli 2015/29 E. - 2017/332 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2021/303 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/650236600)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, TBK 586. maddesi uyarınca, alacağın teslime bağlı olmayan taşınır rehni veya alacak rehni ile teminat altına alınması halinde rehin takibi yapılmadan evvel kefile başvurulamayacağı gibi benimsenen 19/02/2018 tarihli bilirkişi raporunda, dava tarihi itibarıyla davacının bankaya borcunun olmadığı zira rehin takip dosyasında yapılan tahsilatlarla borcun kapatıldığı gerekçesiyle davanın kabulüne karar verilmiştir.
 
@@ -97,6 +105,8 @@ Davalı vekilinin istinaf başvurusunun KABULÜNE; ilk derece mahkemesinin karar
 
 ## İstanbul BAM 9. HD 2020/4154 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/621151600)
+
 Dava, yaralamalı trafik kazası nedeniyle maddi ve manevi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -110,6 +120,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davalı SGK vekilinin ist
 
 ## İstanbul BAM 3. HD 2020/1842 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615659200)
+
 A.Ş. tarafından düzenlenen sayaç test raporuna göre de sayacın hafızasının bozuk, endeks bilgilerinin hatalı olduğunun tespit edildiğini, söz konusu sayacın doğru tüketim kaydetmemekle birlikte tamamen yanlış tüketim de kaydetmediğini, sayacın hafızasının arızalı olması sebebiyle eksik tüketim kaydettiğini, dava konusu faturanın; davacı şirketin koruması altında bulunan sayacın arızalı olması sonucu eksik tüketim kaydettiği tespitine dayalı olarak geçmişe yönelik düzenlenen enerji bedeline ilişkin fatura olması nedeniyle faturaya konu tüketim dönemleri itibariyle yürürlükteki yasal mevzuatı oluşturan Elektrik Piyasası Müşteri Hizmetleri Yönetmeliği hükümleri çerçevesinde hesaplandığını, tahakkuka esas sürenin; doğru bulgu ve belgenin bulunması halinde 12 ayı, bulunmaması halinde ise 90 günü aşamaz..." hükmüne uygun işlem yaparak belirlendiğini, dolayısıyla müvekkili şirketin, davacı abonenin söz konusu arızalı sayacının doğru tüketim kaydetmediğini tespit ederek, yeni sayaç takıldıktan sonraki tüketimlerini esas aldığını ve sayacın kullanıldığı tarihler arasına ek tahakkuk işlemi yaptığını, müvekkili şirket tarafından dava konusu faturanın tahakkuku sırasında elde edilen teknik
 veriler ve mevzuat hükmü ışığında 12 aylık süre için kıyas yapılarak eksik olarak kayıt edilen kwh’yi kıyas tüketimi yoluyla tespit ettiğini, mahkemece 90 günlük sürenin esas alınmasının hatalı olduğunu, dosyadaki bilirkişi raporlarının hüküm kurmaya elverişsiz ve kendi içerisinde çelişkili olduğunu, bilirkişilerce hazırlanan raporların olayın özel veya teknik bilgi gerektiren yönlerini hiçbir tereddüde yer vermeyecek şekilde aydınlatan bilimsel esaslara dayalı gerekçeleri içermesi gerektiğini, Yargıtay 3.
 
@@ -121,6 +133,8 @@ Somut uyuşmazlıkta, davacı tarafından istinaf edilen davanın red edilen kı
 
 ## İstanbul BAM 8. HD 2019/3650 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/534161300)
+
 Ek:3 cetvelin 3.maddesinde 01/06/2015 tarihinden sonra meydana gelecek trafik kazalarında TRH-2010 tablosunun dikkate alınacağı belirtilmiş, yine diğer maddelerde de, sürekli sakatlık tazminatının ne şekilde hesaplanacağı ifade edilmiştir. Ayrıca genel şartlar A:5/c maddesinde, sürekli sakatlık tazminatına ilişkin sakatlık oranının belirlenmesinde, Sakatlık Ölçütü Sınıflandırılması ve Özürlülere Verilecek Sağlık Kurulu Raporlarına İlişkin Mevzuat doğrultusunda hazırlanacak sağlık kurulu raporu dikkate alınacağı belirtilmiştir.Kaza tarihinin 01/06/2015 tarihinden sonra olması dikkate alındığında, açılan davada 01/06/2015 tarihinde yürürlüğe giren Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası Genel Şartları uyarınca değerlendirme yapılıp, sürekli maluliyet tazminatının buna göre belirlenmesi gerekmektedir. Dosya kapsamında davacının maluliyetine ilişkin olarak esas alınan Dokuzeylül Üniversitesi Tıp Fakültesi Adli Tıp Anabilim Dalı tarafından düzenlenen 20/07/2016 tarihli raporunun kaza tarihinde yürürlükte olmayan Maluliyet Tespiti İşlemleri Yönetmeliği hükümlerine göre hazırlanmış olduğu anlaşılmaktadır.
 Bu itibarla söz konusu raporun esas alınarak karar verilmesi isabetsiz olmuştur. Aynı zamanda TRH 2010 yaşam tablosu kullanılarak genel şartlarda belirtilen hesaplama yöntemine göre hesaplama yapılması gerekirken, PMF 1931 yaşam tablosunun kullanılarak progresif rant formulüne göre hesap yapılması da doğru olmamıştır. Sigorta Tahkim Komisyonunca tarafların iddia ve savunmaları gözetilerek olayla ilgili olarak Uşak Cumhuriyet Başsavcılığı tarafından yapılan soruşturmaya ilişkin olan ve dosya arasında bulunan tüm evraklar ile varsa diğer evraklarında getirtilmesinden sonra 6100 sayılı HMK'nun 266. ve takip eden madde hükümleri gözetilerek, çözümü özel veya teknik bilgiyi gerektiren kazanın meydana gelmesinde taraf kusurlarının ne olduğu konusunda uzman bilirkişi veya bilirkişi heyetinden kusur raporu alınması ve ondan sonra zararın kapsamının tespit edilmesi gerekirken; bunun yapılmamış olması doğru olmamıştır.
 
@@ -130,6 +144,8 @@ HÜKÜM: Gerekçe uyarınca;1-Davalı vekilinin istinaf talebinin KABULÜNE, ist
 
 ## İstanbul BAM 16. HD 2019/2191 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/533605700)
+
 …
 
 :Dava; asıl dava açısından sözleşmenin feshi nedeni ile mahrum kalınan kar alacağı, birleşen dava açısından da cari hesap alacağı mahiyetindedir.Yapılan dosya incelemesinde Mahkemenin bilirkişi değişikliği ve yeniden bilirkişi incelemesi ara kararını kurduğu 01/12/2016 tarihli celsede , bilirkişi olarak ... 'nu atadığı , bilahare ... görevinden affını talep ettiği ve bu talebin kabulü ile yerine ; ... nun atandıkları, bu şekilde heyetin ... olarak üçlü bir heyet olarak oluşturulduğu , ancak raporu ... düzenledikleri diğer bilirkişinin görev atamasına rağmen ( ki bu bilirkişi ilk heyette görev aldığından yeniden atanmasının hatalı olmasına ayrıca dikkat çekilerek) raporda yer almadığı imzasının bulunmadığı görülmektdir.HMK MADDE 266- (1) Mahkeme, çözümü hukuk dışında, özel veya teknik bilgiyi gerektiren hâllerde, taraflardan birinin talebi üzerine yahut kendiliğinden, bilirkişinin oy ve görüşünün alınmasına karar verir.HMK MADDE 276- (1) Bilirkişi, mahkemece kendisine tevdi olunan görevi bizzat yerine getirmekle yükümlü olup, görevinin icrasını kısmen yahut tamamen başka bir kimseye bırakamaz.Bu nedenle hükme esas alınan rapor bu hali ile usulüne uygun düzenlenmiş bir rapor
@@ -138,6 +154,8 @@ değildir.Resen nazara alınması gereken bir husus olduğundan tarafların diğ
 H Ü K Ü M : Yukarıda açıklanan yazılı gerekçe ile 1 - Tarafların istinaf başvurularının ayrı ayrı kabulü ile ilk derece mahkemesi kararının HMK 353/1-a- 6 madde gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2019/856 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/498066300)
 
 İLK DERECE MAHKEMESİ KARARI:İlk derece mahkemesince, davacı gerçek kişilerin şirketten ayrı bir borç tasfiyelerinin bulunmadığı, kefalet dışında şahsı kredi kartı borçları bulunduğu beyan edilmekle birlikte, şahsi borçlarına ilişkin de borç tasfiyesinin sunulmadığı, davacı gerçek kişiler tarafından sunulan konkordato projesinin incelenmesinde, konkordatonun başarıya ulaşmasının, yetkilisi bulunduğu şirketin konkordatoyu başarıya ulaştırması ihtimaline dayandırıldığı, borçlu davacı gerçek kişilerin konkordatoyu başarıya ulaştırma ihtimalleri değerlendirilirken borçlu şirketin konkordatoyu başarıya ulaştırma ihtimalini göz önünde bulundurmak gerektiği, bu hali ile davacıların kefaletten kaynaklı borçları nedeniyle sırf alacaklıların icra takibine maruz kalmamak için konkordato talep ettikleri yani icra takiplerinden korunmak amacıyla konkordato talep edilmesinin konkordatonun amacıyla bağdaşır nitelikte olmadığı gerekçesiyle davacıların davasının reddine karar verilmiştir.
 
@@ -152,6 +170,8 @@ H Ü K Ü M : Gerekçesi yukarıda izah edildiği üzere;1-Davacı tarafın isti
 
 ## İstanbul BAM 3. HD 2019/424 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/496876800)
+
 A.Ş isimli bir şirketin de adına yer verildiğini, raporda davalının 13.441.00 TL alacak kaydının neden yapıldığının dahi mali müşavir bilirkişi tarafından anlaşılamamasının hayatın olağan akışına aykırı olduğunu, müvekkili tarafından yapılan ödeme miktarı 19.400.00 TL iken davacının dosya içeriğinde olan Yalova Noterliğinin 21/08/2015 tarih ve ... yevmiye nolu ihtarnamesi ile iade edilen bir faturanın şirket kayıtlarında olmamasını ve devamında ne olduğunu bilirkişinin anlayamamasının hukuka aykırı olduğunu, müvekkilince yapılan ödeme düştükten sonra kalan miktarın 13.441,00 TL olduğunu ve davalının bu miktar alacaklı iken kabul edilmeyen faturadan dolayı borçlu sayılmasının hakkaniyete aykırı olduğunu, karardaki gerekçeleri kabul etmediklerini, davacı tarafından iş yapıldığı iddia edilen ve kendilerine gönderilip kendilerince iade edilen bir faturanın içeriğini ispatlama külfetinin davacıya ait olduğunu, dosyadaki iş emirleri numaraları ile fatura içeriklerinin çelişkili olduğunu, dosyanın bu hususta uzman bir heyete verilmesinin yasal zorunluluk olduğunu, bilirkişi raporunun dosyanın verilme talimatına uygun düzenlenmediğini, davacı tarafça dosyaya sunulan aynı fişler
 kullanılarak düzenlenen ve bedeli davalı tarafça ödenen 30/03/2015 tarih ve .... nolu faturaya eklenen fişler ile 19/08/2015 tarih ve .... numaralı fatura eklerinin aynı olduğunu, mükerrer fişler ile fatura yapıldığını, davacı firmanın aynı fişleri neredeyse her faturanın arkasına koyarak müvekkilini borçlu göstermeye çalıştığını, kararın kendi içinde de çeliştiğini, mahkemece takibin 21,079,40 TL asıl alacak üzerinden devamına karar verilmiş ise de icra takibinin zaten bu miktar üzerinden açıldığını ileri sürerek kararın kaldırılmasını istemiştir.Dava, TBK 470 ve devamı maddelerinde düzenlenen eser sözleşmesine dayalı araç tamir alacağı istemine ilişkindir.Eser sözleşmesinden kaynaklanan uyuşmazlıklarda işin yapılıp teslim edildiğini ve iş bedeline hak kazanıldığını kanıtlama yükü yükleniciye, iş bedelinin ödendiğini ispat külfeti ise iş sahibine düşer. Davacının genel kurallar içinde davalıya ait araçları tamir ettiğini kanıtlaması gerekir.
 
@@ -159,6 +179,8 @@ HMK 266. maddesi gereğince; mahkeme, çözümü hukuk dışında özel veya tek
 Oysa, tarafların iddia ve savunmaları, ancak araç üzerinde ve fatura içeriği hizmetlerin niteliği, fatura ile iş emirlerinin uygunluğu, yapılacak bir inceleme ile tespit edilebilecekken böyle bir inceleme yapılmadan davanın kabulüne karar verilmesi doğru görülmemiştir.Bu itibarla; davalının istinaf başvurusunun kabulü ile HMK 353/1-a-6 maddesi gereğince kararın kaldırılarak iş emirleri incelenerek ve fatura kapsamları ile karşılaştırılarak uyumlu olup olmadığı, fatura konusu hizmetin verilip verilmediği, mükerrer olarak fatura kapsamına dahil edilip edilmediği konusunda uzman teknik, otomotiv ve makine bilirkişileri marifetiyle davaya konu olan araçlarla ilgili inceleme de yapılarak elde edilecek sonuçların, tarafların ticari defterleri ile birlikte incelenmesiyle taraflar arasındaki sözleşme uyarınca gerekli tamir ve bakım hizmetinin verilip verilmediği, verildi ise hizmet bedelinin ne olduğu tespit edilerek, varılacak sonuca göre bir karar verilmesi için dosyanın ilk derece mahkemesine gönderilmesine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 8. HD 2018/1310 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/450227200)
 
 Davacı vekili dava dilekçesinde özetle; davalılardan ... Sigorta A.Ş.nezdinde trafik sigortalı bulunan ... plaka sayılı araç ile, davalı... Sigorta A.Ş.nezdinde trafik sigortalı bulunan, davalı ...'ın maliki diğer davalı ...'in de sürücüsü olduğu .. . plaka sayılı aracın çarpışması sonucunda 16/06/2013 tarihinde meydana gelen trafik kazasında ... plakalı araç içerisinde yolcu konumunda bulunan ve vekil edeninin eşi olan destek ...'in hayatını kaybettiğini belirterek (belirsiz alacak) fazlaya ilişen haklar saklı kalmak kaydıyla 1.000,00-TL'si destekten yoksun kalma tazminatı, 50.000,00-TL'si de manevi tazminat olmak üzere toplam 51.000,00-TL tazminatın davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiş, daha sonra verdiği bedel arttırım dilekçesi ile de maddi tazminata ilişkin istek miktarını 149.469,05-TL'ye çıkarttıklarını açıklamıştır.
 

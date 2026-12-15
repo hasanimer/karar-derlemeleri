@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2008/2572 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856796200)
+
 Yanlar arasında imzalanan ve münderecatına itiraz olunmayan mutabakat tutanağına göre davacı kooperatif, kurumlar vergisinin Maliyece resmen tahakkuk ettirilen değerinin %60’ını ve ayrıca Vergi Barışı Yasası gereğince 18 aylık sürede ödenecek bedelinin resmi tahakkuk belgelerine göre toplam değerini ödeyecektir. Mutabakat zaptındaki anlaşma uyarınca bilirkişi tarafından yapılan inceleme sonucunda kooperatifin davalıya 5.980,52 YTL borcu kaldığı ortaya çıkmıştır. Bu durumda mahkemece karşı davada 5.980,52 YTL’nin hüküm altına alınması gerekirken fazlaya hükmedilmesi doğru olmadığı gibi, daha öncesinde davalı temerrüde düşürülmediği halde faizin karşı dava tarihi yerine ödeme tarihinden başlatılması da doğru olmamış kararın belirtilen sebeplerle bozulması uygun bulunmuştur.
 
 SONUÇ:Yukarıda (1.) bentte yazılı nedenlerle sair temyiz itirazlarının reddine, (2.) bent gereğince hükmün temyiz eden davacı ve karşı davalı kooperatif yararına BOZULMASINA
@@ -29,6 +31,8 @@ SONUÇ:Yukarıda (1.) bentte yazılı nedenlerle sair temyiz itirazlarının red
 …
 
 ## Yargıtay 15. HD 2006/5854 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861112000)
 
 Dosyadaki yazılara ve mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına, delillerin takdirinde bir isabetsizlik bulunmamasına ve bozmanın şümulü dışında kalarak kesinleşen cihetlere ait temyiz itirazlarının incelenmesi artık mümkün olmamasına göre davacı-k.davalı kooperatifin tüm, davalı-k.davacı yüklenicinin aşağıdaki bendin kapsamı dışında kalan diğer temyiz itirazları yerinde görülmemiş, reddi gerekmiştir.
 
@@ -38,6 +42,8 @@ Bu durumda asıl davada; kooperatifin menfi tespit isteminin tamamen reddine, bo
 SONUÇ:Yukarıda 1. bentte yazılı nedenlerle davacı ve karşı davalı kooperatifin tüm, davalı ve karşı davacı yüklenicinin sair temyiz itirazlarının reddine, 2. bent uyarınca hükmün temyiz eden davalı ve karşı davacı yararına BOZULMASINA …
 
 ## Ankara BAM 27. HD 2026/396 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204364900)
 
 Sulh Hukuk Mahkemesinin 2019/354 E sayılı dosyası ile dava açtığını, açılan söz konusu davanın reddedildiğini, söz konusu davada verilen kararda müvekkilinin davalı kooperatifle yapmış olduğu sözleşmenin devam ettiğinin açıkça belirtildiğini, tüm bu sebeplerle taraflar arasında yapılmış olan sözleşmenin müvekkil firma tarafından aynen ifasına karar verilmesini talep etme ve sözleşme gereği müvekkiline verilecek olan taşınmazların tapularının iptal edilerek müvekkili adına tesciline karar verilmesini talep etmek gerektiğini önceki müteahhit (...Adi Ortaklığı) tarafından yapılan imalat ve işlerin tespiti için davalı kooperatif tarafından Ankara Batı 2.Sulh Hukuk Mahkemesinin 2016/10 D.iş dosyası üzerinden rapor alındığı, A ve B bloklar için söz konusu bu tespit dosyası raporunda tespit edilen işlerin haricinde kalan imalat ve işlerin tamamının müvekkili tarafından yapılıp tamamlandığını, müvekkilinin Ankara 61.
 Noterliğinin 11.10.2016 tarih ve ... yevmiye sayısı ile davalı kooperatife çekmiş olduğu ihtarname ile davalının sözleşme gereği üzerine düşen edimleri yerine getirmediği ve aynı zamanda A ve B bloklarda yapmış olduğu imalatların bedelinin ödenmesinin ihtar edildiğini, ancak bu ihtara rağmen davalının herhangi bir bedel ödemediğini, davalı tarafından Ankara Battı 3. Sulh Hukuk Mahkemesinin 2017/42 D.İş sayılı dosyası üzerinden yaptırılan tespitin kabulünün mümkün olmadığını, tespitin eksik ve tamamen davalının talepleri doğrultusunda yapıldığını, müvekkil tarafından tespite itiraz edildiğini, müvekkilin yapmış olduğu imalat ve işlerin bedellerinin Bayındırlık Fiyatları üzerinden değil, piyasa fiyatları üzerinden hesaplanması gerektiğini belirterek taraflar arasında yapılmış olan Ankara 3.
@@ -50,6 +56,8 @@ ticari temerrüt faizleri ile birlikte davalı kooperatiften tahsiline, fazlaya 
 Ankara Batı Asliye Ticaret Mahkemesi'nin 07/02/2024 gün ve 2022/469 E- 2024/102 K sayılı kararının HMK'nın 353/1-a.4 maddesi gereğince kaldırılmasına …
 
 ## İstanbul BAM 15. HD 2026/142 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195871100)
 
 Dava; Asıl dava ve birleşen dava, kat karşılığı inşaat sözleşmesinden kaynaklı ayıptan kaynaklı onarım aksi halde tazminat talebine ilişkin olup, davanın kısmen kabulüne dair karara karşı taraf vekillerince istinaf yoluna başvurulmuştur.
 
@@ -107,6 +115,8 @@ Diğer yandan, Kurumlar Vergisi Kanunu’nun 25/5. maddesi uyarınca, kurumlar v
 
 ## İstanbul BAM 15. HD 2025/533 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148627700)
+
 Rüyam Kent Kooperatifinin ticari defterlerinin ve banka hesaplarının incelenmesine ve davalı kooperatifin sözleşmede yazılı olan ücretleri davacı tarafa ödeyip ödemediğinin, ödediyse ne kadarını ödediğinin tespitinin istenildiği, Hazırlanan 09.10.2020 tarihli talimat bilirkişi raporunda davalı defterlerine göre 01.01.2019 tarihli yevmiye defteri açılış fişine göre davacıya 45.500,00 TL'nin ödendiğinin gözüktüğü, davalıya ait çek karnesinin dip koçanlarına göre de sözleşme için düzenlenen çek bedeli tutarının 53.500,00 TL olduğu, ancak ödeme planındaki 4.000,00 TL tutarlı iki çekin çek defteri dip koçanında ve banka hesabında gözükmediği, bu çek bedellerinin düşülmesi durumunda da yevmiye defterindeki 45.500,00 TL rakamına ulaşıldığı, sözleşme ödeme planında yer almayan tutar ve tarihlerde toplam 5.000,00 TL tutarlı 3 adet çek daha düzenlendiği ve ödendiği ancak bu 3 çekin sözleşme planında olmaması nedeniyle hesaba dahil edilmediğinin bildirildiği, Taraflar arasında yapılan sözleşmenin 5'inci maddesine göre her bir ev için KDV hariç 3.500,00 TL olarak anlaşma sağlandığı , Mimari projede toplam 22 adet ev bulunmakta olup hazırlanan 18.12.2018 tarihli bilirkişi raporuna göre 18
 tanesi tamamlandığı , tamamlanan 18 ev için davacının almaya hak kazandığı ücret miktarı 63.000,00 TL'dir.
 (Tamamlanan 18 ev x Sözleşmesel ücret 3.500,00 TL = 63.000,00) Davacının almaya hak kazandığı 63.000,00 TL ile davalı tarafından davacıya ödendiği 09.10.2020 tarihli talimat bilirkişi raporunda tespit edilen 45.500,00 TL karşılaştırıldığında davacıya fazla ödeme yapılmadığı, dolayısıyla davalı kooperatifin davacıdan aldığı bonoyu takibe koymasına gerekçe gösterdiği haklı nedenlerin bulunmadığı gerekçesiyle , davanın kabulüne karar verildiği ,davaya konu bononun icra takibine konulmasında davalı tarafın ağır kusurunun ya da kötüniyetinin bulunduğuna ilişkin delil bulunmadığından davacının kötüniyet tazminatı talebinin reddine karar verildiği belirtilerek, Davacı davaya konu bononun teminat senedi olduğunu, bononun düzenleme tarihinin, vade tarihinin ve nakden kaydının boş olarak davalı tarafa verildiğini, bono altına davalı kooperatifin ikinci başkanı tarafından teminat karşılığı olarak alındığına ilişkin yazı yazıldığını belirterek bononun üzerinin sözleşmeye aykırı şekilde doldurulduğunu ileri sürdüğü , bono aslı icra dairesinden getirtilerek mahkememiz kasasına alındığı ve incelendiği , bononun üzerinde düzenleme tarihinin, ödeme tarihinin ve nakden kaydının bulunduğunun
@@ -117,6 +127,8 @@ görüldüğü , davacı delil olarak bono altına davalı kooperatifin ikinci b
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davalı vekilinin istinaf başvurusunun KABULÜNE, 2-İstanbul 7. Asliye Ticaret Mahkemesi'nin 26/04/2021 tarih, 2017/640 Esas, 2021/378 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2025/244 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1122750200)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesi 03/10/2024 tarihli ara kararı ile; anılan genel kurulda alınan kararların uygulanması halinde davacı yönünden hakkın elde edilmesinin önemli ölçüde zorlaşacağı yada tamamen imkânsız hale geleceği veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağı konusunda kanaat oluşmadığı, davacının, hakkını tehdit eden yakın bir tehlike nedeniyle ivedi bir koruma ihtiyacı içinde bulunmadığı gerekçelerine istinaden ihtiyati tedbir talebinin reddine dair karar verilmiştir.
 
@@ -134,6 +146,8 @@ Aidat, uygunluk bedeli, devir ücreti ve inşaat katkı payı bedelleri ve diğe
 
 ## İstanbul BAM 45. HD 2024/1641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094904700)
+
 Küçük Sanayi Sitesi Yapı Kooperatifine başlıklı "Konu:Alacağın Temliği" olarak belirtilen belgede, "19.03.2018 tarihinde 2 nüsha olarak imzalanmış olan danışmanlık sözleşmesine mahsuben 5.000.000 TL + KDV olarak ücret mukabilinde yapılmış olan sözleşmeden dolayı kalan 4.400.000 TL + KDV olarak kalan alacağımı vipdizayn proje planlama gayrimenkul yatırım danışmanlığı ... adına ... tarafından alacağın ... proje danışmanlık ve yapı taahhüt A.Ş şirket hesabına ödenmesini makamlarınızdan talep ediyorum." ifadesinin yer aldığı, belgenin altının temlik veren sıfatı ile ... Yatırım Danışmanlığı ... adına ..., temlik alan sıfatı ile ...Taahhüt A.Ş. Yetkilisi ... tarafından imzalandığı, ayrıca kooperatif yönetim kurulu üyelerinin de uygundur şeklinde beyan ile imza attıkları anlaşılmıştır. 28.08.2015 tarihli danışmanlık sözleşmesi ile 19.03.2018 tarihli ek danışmanlık sözleşmesinin akdedilmiş olup davacı tarafça vekili marifetiyle davalı kooperatife verilen 07.03.2020 tarihli belge altındaki imzaya bir itirazda bulunulmamıştır.
 Davacı iddiası bu belgenin alacağın temliki niteliğinde olmayıp talimat şeklindeki belgenin bir kısım alacağın dava dışı şirkete ödenmesine muvafakat şeklinde olması ile davalı kooperatifçe bu belgeden sonrada ödemelerin hem davacıya hem de dava dışı şirkete yapılmadı da dikkate alınarak aktif husumet yokluğuna dair mahkeme kararının yerinde olmadığına dayanmaktadır. Davaya konu icra takibindeki 02.02.2022 tarihli ... numaralı 2.992.361,00 TL bedelli fatura genel danışmanlık açıklaması ile davacı tarafça davalıya hitaben düzenlenmiştir. Bu genel danışmanlık hizmetinin 07.03.2020 tarihli belgeden önceki hizmetlere ilişkin olduğu dava dilekçesi ve davacı vekili beyanlarından anlaşılmaktadır. 07.03.2020 tarihli belge yazılı şekilde düzenlenmiş olup 6098 sayılı Türk Borçlar Kanununun 184 ncü maddesinin ikinci fıkrasında şekil şartına uygun olarak düzenlenmiş ve içeriği itibariyle alacağın temlik edildiği bildirilmiştir.
 
@@ -142,6 +156,8 @@ Davacı iddiası bu belgenin alacağın temliki niteliğinde olmayıp talimat ş
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2024/1179 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076315500)
 
 Alacaklı borcun aynen ifasını talep edebileceği gibi bundan vazgeçerek ceza koşulunun ödenmesini de talep edebilir. 6098 sayılı TBK'nin 179/2 hükmüne göre; "Ceza, borcun belirlenen zaman veya yerde ifa edilmemesi durumu için kararlaştırılmışsa alacaklı, hakkından açıkça feragat etmiş veya ifayı çekincesiz olarak kabul etmiş olmadıkça, asıl borçla birlikte cezanın ifasını da isteyebilir." Bu hükme göre, borçlunun borca aykırı davranışı halinde, alacaklı hem aynen ifayı, hem de kararlaştırılan cezanın ödenmesini talep edebilecektir. 6098 sayılı TBK'nin 179/3 hükmüne göre; "Borçlunun, kararlaştırılan cezayı ifa ederek sözleşmeyi, dönme veya fesih suretiyle sona erdirmeye yetkili olduğunu ispat etme hakkı saklıdır." Burada borçlu, borcu ifa yerine bizzat ceza koşulu ödemek suretiyle borçtan kurtulma olanağına sahiptir. Yani ceza koşulu ifanın yerini aldığı için borçlu borca aykırı davranmamakta, borcu ifa yerine ceza koşulunu ödeyerek sözleşmeden dönebilmektedir. Cezai şart ile borçlunun kusuru ve alacaklının zararı arasındaki ilişki ise TBK'nin 180.maddesinde düzenlenmiştir. Bu hükme göre cezai şartın ödenmesi alacaklının zarar görüp görmediğine ve zararının miktarına bağlı değildir.
 Ayrıca borçlunun kusurlu olduğunun alacaklı tarafından ispat edilmesine de gerek bulunmamaktadır.Taraflar arasında imzalanan protokolün 3. . maddesinde yer alan cezai şart, TBK 179/1. maddesinde düzenlenen cezai şart olup, düzenlenen 10.10.2014 tarihli protokolde sözleşmenin erken fesih tarihinde 1 yıllık hak ediş bedelinin davalı kooperatif tarafından ödeneceği belirlenmiştir.1 yıllık hak ediş bedeli taraflar arasında düzenlenen sözleşmenin 4.3 maddesine göre hesaplanmış olup buna göre ; 40 güvenlik personeli sözleşmenin 5. Maddesindeki sözleşme bedeli ile bir ay için kişi başı 2.000 TL+KDV olarak hesaplandığında ;toplam 2.360 TL (KDV dahil) x40 personel x12 ay =1.132.800 TL olarak tespit edilmiştir.Dairemizce öncelikle yargılamayı yapan mahkeme tarafından re'sen borca batıklık incelemesinin yapılıp yapılamayacağı değerlendirilmiştir. '' İndirimin en önemli sebebi kararlaştırılan ceza miktarının aşırı derecede yüksek olmasıdır.
@@ -172,6 +188,8 @@ anlaşılmasına göre; davalı vekilinin istinaf itirazları yerinde görülmed
 Davalının ilk derece mahkemesi kararına ilişkin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 15. HD 2024/100 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991783200)
 
 Sözleşmede işin 10 iş günü içerisinde bitirileceği ve iş bedelinin KDV hariç 72.000,00 Euro olduğu kararlaştırılmış, ödemenin işin yapılmasından sonra 20.000,00 Euro peşin, geri kalanı 90 günü geçmeyen üç eşit taksit olmak üzere 18/11/2016 tarihinde 21.000,00 Euro, 18/12/2016 tarihinde 21.000,00 Euro ve 18/01/2017 tarihinde 20.600,00 Euro şeklinde yapılacağı düzenlenmiştir.Dosyada bulunan ve mahallinde yapılantespit akabinde inşaat mühendisi ..., muhasebeci ... ve hukukçu ... tarafından tanzim edilen 30/10/2019 tarihli bilirkişi kurul raporunda; radye temel altındaki boşlukların kimyasal ile tam olarak doldurulmadığının ortaya çıkmasının işin ayıplı değil, eksik yapıldığı şeklinde değerlendirildiği, davacı yüklenicinin, işin sahibi davalı asıl yükleniciye, sözleşme kapsamındaki işi sözleşmeye uygun olarak ayıpsız ve eksiksiz ve süresi içinde teslim ettiğini ve işin bedelini tümü ile hak ettiğini kanıtladığı görüşüne varılamadığı, davacı şirket tarafından düzenlenen 24/10/2016 tarihli KDV dahil 82.600,00 Euro bedelli faturanın davalı ticari defter kayıtlarına kayıtlandığı, davalı şirketin 20.000,00 Euro ödeme yaptığı, bir kısım alacaklarını davacıya temlik ettiği, yine kooperatif
 üyelerine ait olduğu düşünülen çek ve bonoları davacıya ciro ile elden teslim edilmesi sonrası davacı yanca bir kısmının tahsil edilip, bir kısmının ise icra takibine konu edildiği, bu şekilde yapılan ödemeler sonucu davacı şirketin işin bedelinden sonuç olarak 21.866,07 Euro alacağı kaldığı hususlarının taraflar arasında çekişme konusu olmadığı belirtilmiştir.Aynı bilirkişi kurulu tarafından keşif sonrası hazırlanan 24/08/2020 tarihli ek raporda; perde duvarların arka kısmına yapılan imalatlarda taraflarınca sayılabilen 101 adet delikte dolgunun yapılmış olduğu, bir başka deyişle bu imalatlarda bir boşluğun bulunmadığı, zeminde yapılan sayımlarda toplam 57 delikten 49 adedinde enjeksiyon borusunun taraflarınca görüldüğü, 8 adedinde ise bu boruların görülemediği, bir demir çubuğun deliklere sokulması suretiyle yapılan sayım ve ölçümlerde ise % 41 oranında bir sayı ile çubuğun 1 metrelik radye temel altında ilerlediği, bir başka deyişle bu deliklerde çubuğun 1 metrelik radye temel altına ilerlememesi gereken bir mesafede ilerlemekte olduğu, yanlar arasında 18/10/2016 tarihinde imzalanan “Protokol” başlıklı sözleşmede işin yapılacağı yerin “...

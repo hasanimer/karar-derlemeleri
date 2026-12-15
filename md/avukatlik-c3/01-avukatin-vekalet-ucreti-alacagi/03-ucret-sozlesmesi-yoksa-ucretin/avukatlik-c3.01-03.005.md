@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2012/15519 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749484600)
+
 Davacı, davalı şirketin dava dışı ... Yapı Kooperatifi ile arasındaki kat karşılığı inşaat sözleşmesinden kaynaklanan hakediş bedelinin ödetilmesine ilişkin açılan itirazın iptali davasında, 7.2.2001 tarihinde aldığı vekalet ile avukatlığını yaptığını, davanın kısmen kabulü üzerine, aleyhe olan hususlarda kararı temyiz ettiğini, bu aşamada davalı ile dava dışı kooperatifin Yargıtay'a gönderdikleri 27.2.2009 tarihli dava ve temyizden feragat dilekçesi üzerine mahkemece 29.6.2009 tarihinde asıl ve karşı davanın feragat nedeni ile reddine karar verildiğini ancak vekalet ücretinin ödenmediğini ileri sürerek, şimdilik 118.000 TL. vekalet ücretinin ticari faizi ile ödetilmesini istemiştir.
 
 Davalı, usulüne uygun tebliğe rağmen duruşmaya gelmemiş, savunmada da bulunmamıştır.
@@ -35,6 +37,8 @@ Anayasa Mahkemesi Avukatlık Kanununa 13.1.2004 tarihinde 5043 sayılı kanun il
 SONUÇ: Yukarıda açıklanan 1. bent gereğince davacının temyiz dilekçesinin reddine, 2. bent gereğince davalı tarafın diğer temyiz itirazlarının reddine, 3. bent gereğince temyiz edilen kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2012/312 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/745783100)
 
 Davacı; ... Noterliğinin 18/10/2001 tarihli 30417 yevmiye nolu vekaletnamesi ile Davalı Şirketin vekilliğini yürütmekteyken ...Noterliğinin 19/06/2002 ve 02/07/2002 tarihli Azilnameleri ile azledildiklerini, vekillik süresince görevlerini layığı ile yapıp birçok işi sonuçlandırdıklarını, hatta ilk azilnameden sonra kendilerine teşekkür yazısı gönderildiğini, toplam 63 adet ... ve davada Davalı Şirkete Avukatlık hizmeti verip, azil sonrası bunları tutanaklarla teslim ettiklerini yapılan anlaşma gereği sadece aylık maaşları ödenip, vekalet ücretlerinin ödenmediğini, azil işleminin haksız olduğunu, gerek takip edilip sonuçlandırılan, gerekse azil nedeni ile bırakmak zorunda kaldıkları işler için Avukatlık Kanununun 164,165,168.maddelerine göre 96.730,50 YTL. vekalet ücreti alacağı bulunduğunu ileri sürerek, bu miktarın yasal faizi ile birlikte tahsilini istemişlerdir.
 
@@ -51,6 +55,8 @@ Mahkemece; Davanın Reddine karar verilmiş hüküm davacılar tarafından temyi
 SONUÇ: Yukarıda açıklanan nedenlerle, temyiz olunan hükmün davacılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2011/4201 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/751501200)
 
 Davacı, 1993 yılından itibaren davalının vekilliğini üstlendiğini, çeşitli icra takipleri başlatıp davalar açtığını, ancak davalı tarafından haksız olarak azledildiğini, vekalet ücretlerinin de ödenmediğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere, şimdilik 10.000,00 TL vekalet ücreti ile 1.800,00 TL KDV’si olmak üzere toplam 11.800,00 TL’nin dava tarihinden itibaren yasal faizi ile birlikte ödetilmesine karar verilmesini istemiş, 18.3.2010 tarihli ıslah dilekçesi ile de, talep miktarını 25.281,88 TL’ye çıkarmıştır.
 
@@ -69,6 +75,8 @@ Buna göre hukuki yardımın, 1136 sayılı Avukatlık Kanununun, 2.5.2001 tarih
 SONUÇ: 1. bent gereğince davalının diğer temyiz itirazlarının reddine, temyiz edilen hükmün 2. ve 3. bentlerde açıklanan nedenlerle davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2010/4503 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770977900)
 
 Davacı, 10.3.1982 tarihli vekaletname ile, Küçükçekmece Kadastro Mahkemesinin 1990/35 E. sayılı davasına asli müdahil olarak katılan davalıyı vekil olarak temsil ettiğini, davalının talimatıyla davadan feragat ettiğini, anacak vekalet ücretinin ödenmediğini, davanın karşı tarafı olan Küçükçekmece Belediyesi ile davalı arasındaki Sulh sözleşmesi gereğince davalıya 520.000 YTL ödenmesinin kararlaştırıldığını, bu durumda 520.000 YTL'nin %25'i olan 130.000 YTL vekalet ücretinin ödenmesi gerektiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere 130.000 YTL vekalet ücretinin faiziyle birlikte tahsiline karar verilmesini istemiştir.
 
@@ -89,6 +97,8 @@ SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle davalının diğer karar düze
 
 ## Yargıtay 13. HD 2009/11466 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834331400)
+
 Davacı avukat olduğunu, davalının vekilliğini üstlendiğini, aralarındaki sözleşme gereğince 1997 yılından bu yana davalıya hizmet verdiğini, 1.5.2005 tarihinde bir yazı gönderip elindeki 164 adet icra dosyasını geri aldığını, 28.12.2005 tarihinde ikinci bir yazı daha gönderip sözleşmeyi fesh ettiğini bildirdiğini, ihtarnamesinin sonuçsuz kaldığını, 1005 adet icra takip dosyası yönünden karşı tarafa yükletilecek vekalet ücreti ile birlikte davacıdan alacağı bulunduğunu ileri sürmek ve fazlaya ilişkin haklarını saklı tutmak suretiyle tahsil ettiği 134.742 YTL nın mahsubundan sonra şimdilik 110.000YTL vekalet ücreti alacağının tahsiline karar verilmesini istemiştir.
 
 Davalı, davacının performansının düşük kalması nedeniyle aralarındaki sözleşmeyi fesh ettiklerini, sözleşme hükümlerine göre hiçbir ücret isteyemeyeceğini savunarak, davanın reddini savunmuştur.
@@ -108,6 +118,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenle davalının sair temyiz itirazla
 
 ## Yargıtay 13. HD 2009/3099 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16800400)
+
 Davacı, avukat olduğunu, davalı ile yapılan sözleşme gereğince davalının geçirmiş olduğu iş kazası nedeniyle olayın sorumlusu hakkında Ankara İş Mahkemesi'nin 2002/254 esas sayılı dosyası ile maddi ve manevi tazminat davası açtığını, davayı özenle takip ettiğini, ancak davalının hiçbir neden yokken haksız olarak vekillikten azlettiğini, haksız azil nedeniyle ücretin tamamına hak kazandığını, vekalet ücretinin tahsili için icra takibinde bulunduğunu, davalının takibe itiraz ettiğini ileri sürerek itirazın iptaline ve takibin devamına karar verilmesini istemiştir.
 
 Davalı, davacı avukatı haklı olarak azlettiğini, ayrıca sözleşmenin davacı tarafından sonradan doldurulması ve ücretin fahiş olması nedeniyle geçersiz olduğunu bildirip, davanın reddini savunmuştur.
@@ -125,6 +137,8 @@ Sonuç: Yukarıda açıklanan nedenlerle temyiz olunan kararın davalı yararın
 
 ## Yargıtay 13. HD 2009/868 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831811800)
+
 Davacılar, avukat olduklarını, ekim 2002 ve eylül 2002 tarihli sözleşmeler ile davalı kurumun vekilliğini yürütürlerken davalının 12.5.2003 tarihinde sözleşmeyi haksız olarak feshettiğini, feshin haksız azlin sonuçlarını doğurduğunu, aylık net ücretlerinin, davalının ödemesi gereken ücretler ile karşı yandan alınmas gereken ücretlerinin ve diğer ücretlerin ödenmesi gerektiğini ileri sürerek 103.851.785.887 TL'nin fazlaya dair hakları saklı kalarak tahsilini istemişler, 24.2.2004 tarihli ıslah dilekçesi ilede taleplerini 192.589.983.307 TL olarak ıslah etmişlerdir.
 
 Davalı, sözleşmenin 3.maddesine dayanarak feshe haklarının bulunduğunu, davacıların yüklendikleri görevi layıkıyla yerine getirmediklerini, sözleşme hükümlerinin uygulanması gerektiğini savunarak davanın reddini dilemiştir.
@@ -139,6 +153,8 @@ Sözleşmelerin sona erdiği tarih itibariyle, davacılarının tahsilatla sonu�
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle; davalının diğer temyiz itirazlarının reddine, temyiz olunan kararın (2)numaralı bent uyarınca temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2008/3189 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834845800)
 
 Davacı, davalının vekili olarak davalıya ait taşınmazların kamulaştırma bedelinin artırılmasına ilişin mahkeme kararlarının tahsilini sağlamak üzere icra takibi başlatıp sonuçlandırdığını, aralarında yazılı ücret sözleşmesi olmadığını, ücretinin ödenmediğini ileri sürerek başlattığı icra takibine yapılan itirazın iptali ile % 40 oranında icra inkar tazminatının davalıdan tahsiline karar verilmesi talep etmiştir.
 
@@ -192,6 +208,8 @@ Somut olayda, dava dışı ...'ın Sağlık Bakanlığı Türkiye Kamu Hastanele
 Davacı vekilinin istinaf başvurularının HMK'nın 353(1)b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 22. HD 2025/841 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159522200)
 
 Mahkemece; Dairemizin 2022/1776 Esas, 2023/826 Karar ve 05/06 /2023 tarihli kaldırma kararı doğrultusunda; taraflar arasındaki sözleşme süresinin sona erdiği ve aslı davada davacının simsarlık sözleşmesi kapsamında edimini yerine getirmediği gerekçesiyle davanın reddine, birleşen davada ise davacı ... ... Ltd.
 

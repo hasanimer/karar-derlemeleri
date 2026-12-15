@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2023/12972 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117346900)
+
 Davacı vekili dava dilekçesinde; davacı bankanın Zer Tekstil İnş. Turizm Ltd. Şti.'ne 08.02.2011 tarihinde kredi kullandırdığını, davalı ...'ın sözleşmeyi müşterek borçlu ve müteselsil kefil olarak imzaladığını, kredi şartlarına uyulmaması ve borcun zamanında ödenmemesi nedeniyle aleyhine İstanbul 31.
 
 …
@@ -44,6 +46,8 @@ Değerlendirme bölümünün (3) numaralı bendinde açıklanan sebeplerle res'e
 
 ## Yargıtay 11. HD 2023/6028 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964237000)
+
 Şti.'nin ayrıca 10.355,00 TL gayrinakdi çek kredisinden kaynaklı olmak üzere verilen toplam borcun 31.03.2011 tarihi itibariyle ana para borcunun 1.508.714,00 TL olarak belirlenerek yapılandırılıp 25.01.2012 tarihinden itibaren taksitler halinde ödenmesinin kararlaştırıldığı, protokolün belirtilen bu 1. maddesi ile belirlenen borç miktarının protokolün 2. maddesinde belirlendiği üzere taraflarca ikrar edilmiş olduğu, protokolün 6/a maddesinde ''bankanın alacaklarının tahsilini teminen müşterek borçlu ve müteselsil kefiller ile diğer tüm sorumlular hakkında başlattığı/başlatacağı icra takiplerini ve takipler çerçevesinde hazırlanacak kıymet takdir raporlarını itiraz etmeyerek kesinleştirmeyi ve takiplerin satış aşamasına getirilmesini sağlamayı.., bankanın herhangi bir hak kaybına uğramaması için taşınır ve taşınmazların satışını talep etmek de dahil olmak üzere gerekli her türlü usuli tedbirlerin alınmasında yetkili olduğu..,'' ibarelerinin mevcut olduğu, bu hükümler değerlendirildiğinde, bankanın borç miktarının tahsili konusunda geniş yetkilere sahip olduğu ve borçların ödenmesi konusunda menkul ve gayrimenkul teminatların satışının da bu borç miktarının ödenmesine aracılık
 edeceğinin kararlaştırılmış olduğu, 6/c maddesinde bankanın takipleri satış aşamasına getirme noktasında yetkili olduğu, bu nedenlerle bankanın araçların satışını isteme ve gayrimenkule ilişkin rehinin paraya çevrilmesi suretiyle takibi taşınmazın satış aşamasına getirmesi işlemlerinde kefiller olan asıl dava davalıları ve bunlardan olan birleşen davanın davacısı ... lehine kefalet borcundan kurtarıcı davacı bankaya atfı kabil bir eylem olarak görülemeyeceği, banka tarafından yapılan takip konusu alacak miktarının, tespit olunan alacak miktarından daha düşük miktarda olduğu, asıl dava davalıları ve birleşen davanın davacısı şirket ile ...'nın takip ve davaya konu edilen borç tutarından daha fazla borçlu olduğunun anlaşıldığı, açılmış olan menfi tespit davasının da haksız olduğu gerekçesiyle asıl davada davalılar ..., ... ve ... aleyhine açılan itirazın iptali davasının kabulü ile davalıların İstanbul Anadolu 2.
 
@@ -52,6 +56,8 @@ edeceğinin kararlaştırılmış olduğu, 6/c maddesinde bankanın takipleri sa
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/4883 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954625600)
 
 1\.
 
@@ -68,6 +74,8 @@ Finansal kiralama sözleşmesi gereği, davalı ..., davacının davalı şirket
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/2944 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933045200)
 
 Davacı vekili dava dilekçesinde; müvekkili banka ile davalı Er-Fe İzolasyon İnş. Taahhüt...Ştd. Şti. arasında 16.07.2012, 03.04.2017, 01.03.2018 ve 10.04.2017 tarihlerinde genel kredi ve teminat sözleşmesi akdedildiğini, diğer davalı şirketin kefil sıfatıyla işbu sözleşmeleri imzaladığını, kredi geri ödemelerinin zamanında yapılmaması üzerine ihtarname ile hesabın kat edilerek davalılar aleyhine takip başlatıldığını, davalıların itirazı nedeniyle takibin durduğunu, bu nedenlerle davalıların itirazının iptaline, takibin devamına, davalı aleyhine %20'den az olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -86,6 +94,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 3. HD 2023/2925 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984090600)
+
 Davacı vekili; davalının dava dışı ... Traktör Tarım .... Ltd.
 
 …
@@ -101,6 +111,8 @@ Dairemizin 10.03.2020 tarihli ve 2020/1673 E., 2020/2158 K. sayılı ilamıyla; 
 Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 428 inci maddesi uyarınca davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/2316 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/953840900)
 
 Davacı vekili dava dilekçesinde; müvekkili bankanın kredili müşterisine 4 adet genel kredisi taahhütnamesi gereğince ticari kredi kullandırdığını, davalı ...'in kredi sözleşmelerini müşterek ve müteselsil kefil sıfatıyla imzaladığını, kredi borcunun ödememesi üzerine icra takibine geçildiğini, itiraz üzerine takibin durduğunu ileri sürerek davalıların itirazlarının iptaline, takibin devamına ve %20'den aşağı olmamak üzere icra inkar tazminatına karar verilmesini talep etmiştir.
 
@@ -120,6 +132,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun’un 370 i
 
 ## Yargıtay 1. HD 2022/5904 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847754700) ⚠ Bedesten künyesindeki karar tarihi (19.09.2022) metindeki hüküm tarihiyle (12.09.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Davacı vekili dava dilekçesinde; davacının maliki olduğu 37207 ada 1 parsel sayılı taşınmazdaki 1 numaralı bağımsız bölümün, davalı ...’in yapacağı işin karşılığı olarak işin bitiminde fek olunmak üzere ipotekli olarak devri hususunda davalı ... ile anlaştıklarını, bu amaçla davacının davalı ...’a verdiği vekaletnamede açıkça “65.000 TL ipotek bedelli satmaya” şeklinde şart belirtildiğini, buna rağmen ...'un ipotek şerhini işletmeksizin taşınmazı belediyece belirlenen rayiç değeri ile davalı ...'e sattığını, davacıya bedel ödemediğini, satışın tarafı olacak ....’in tapu memurlarını aldatarak taşınmazın ipoteksiz olarak satılmasını ve kendi borçlarının olması nedeniyle arkadaşı ...’a devrini sağladığını, ...’ın da taşınmazı 49 gün sonra ...’in ortağının kardeşi olan davalı ... üzerine kaçırdığını, tapu memurlarının vekaletnamedeki şarta rağmen ipoteksiz satış yapmalarında hizmet kusurunun bulunduğunu, tüm davalıların sorumlu olduklarını ileri sürerek taşınmazın tapu kaydının iptali ile davacı adına tesciline, taşınmazın rayiç değerinin tüm davalılardan müteselsilen tahsilini talep etmiştir.
 
 …
@@ -136,6 +150,8 @@ Davalı ... cevap dilekçesinde; taşınmaz bedeli olarak 65.000,00 TL tutarınd
 Tüm dosya kapsamı, Bölge Adliye Mahkemesinin kararı ve kararda yer alan gerekçelerle, yeterince açık olmayan ve vekile de dilediği bedelde satma yetkisi veren vekaletnameye dayanılarak Tapu Müdürlüğü çalışanlarının ihmalinden dolayı Hazinenin sorumlu tutulması mümkün değildir. Ayrıca, davacı tarafından Hazine hakkındaki davanın reddine ilişkin karar temyize getirilmemiştir. Tapu sicilinin doğru tutulması görevi olan kurum yararına yapılan bir işlem bulunmadan …
 
 ## Yargıtay 11. HD 2022/5230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793686200)
 
 Davacı vekili, müvekkili bankanın ...Şubesi tarafından borçlu ... ve müşterek borçlu müteselsil kefil sıfatıyla ...'in imzalamış olduğu 25.11.2010 tarihli Genel Kredi Sözleşmesine istinaden ...'e nakit kredi kullandırıldığını, 366.138,15 TL nakit borcun ödenmesi için 22.12.2011 tarihinde noter aracılığı ile ihtarname keşide edilerek borçluların temerrüde düşürüldüğünü, buna rağmen borçların ödenmemesi üzerine ipoteğin paraya çevrilmesi yoluyla icra takibine geçildiğini, satılan taşınmaz bedelinin alacağı karşılamaması üzerine rehin açığı belgesi alınarak Ankara 13.
 
@@ -157,6 +173,8 @@ SONUÇ: Yukardaki (1) nolu bentte açıklanan nedenlerle davacı vekilinin sair 
 
 ## Yargıtay 1. HD 2022/1313 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761678600)
+
 Davacılar dava dilekçelerinde, mirasbırakan babaları...’un 223 ve 935 parsel sayılı taşınmazlarını muvazaalı olarak davalı kızı...’e temlik ettiğini, davalının taşınmazları alacak ekonomik gücü bulunmadığı gibi mirasbırakanın da taşınmaz satmaya ihtiyacı olmadığını, devrin amacının bağış olduğunu ileri sürerek, tapu kayıtlarının iptali ile veraset ilamındaki payları oranında tesciline karar verilmesini istemişlerdir.
 
 …
@@ -176,6 +194,8 @@ Davalı cevap dilekçesinde, uzun süredir çalıştığını ve taşınmazları
 Davalı vekilinin değinilen yön itibariyle yerinde bulunan temyiz itirazlarının kabulü ile 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 373/1. maddesi uyarınca Adana Bölge Adliye Mahkemesi 1. Hukuk Dairesi kararının ORTADAN KALDIRILMASINA …
 
 ## Yargıtay 3. HD 2021/12201 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726519500)
 
 Davacı; üniversiteye bağlı Güzel Sanatlar Fakültesi Sinema-TV Bölümü Sinema-TV Ana Sanat Dalında araştırma görevlisi olarak görev yapmakta olan davalı ...'nın, 2547 sayılı Yükseköğretim Kanunu'nun 33 üncü maddesi gereğince maaşlı-izinli olarak 18/02/2004 tarihinde yurt dışında doktora eğitimine başladığını, ancak doktora eğitiminin verilen sürede bitirilmemesi üzerine 31/10/2016 tarihli ve 119422 sayılı Rektörlük oluru ile davalı ...'nın kadro ile ilişiğinin kesilmesine, kalan mecburi hizmet yükümlülüğünün borç ifasına dönüştürülerek işlem yapılmasına karar verildiğini, davalı ... tarafından taahhüt eden sıfatıyla, diğer davalılar tarafından ise müşterek borçlu ve müteselsil kefiller sıfatıyla, yurtdışında gönderilen kamu personeline mahsus yüklenme senedi ve muteber imzalı müteselsil kefalet senedi imzalandığını ileri sürerek; 27.860,56TL, 101,66 USD ve 30.799,33 Euro'nun her bir ödeme için ödeme tarihinden itibaren işleyecek kanuni faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -199,6 +219,8 @@ Buna göre ilk derece mahkemesince; davalı kefiller hakkında açılan davanın
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacının temyiz dilekçesinin miktar itibariyle REDDİNE, ikinci bentte açıklanan nedenlerle davalı ...'nın temyiz itirazlarının REDDİNE, üçüncü bentte açıklanan nedenlerle 6100 sayılı HMK'nın 373 üncü maddesinin birinci fıkrası uyarınca temyiz olunan bölge adliye mahkemesi kararının kaldırılmasına …
 
 ## Yargıtay 4. HD 2021/6761 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725750300)
 
 Davalılar davanın reddini talep etmiştir.
 

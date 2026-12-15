@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2022/73 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722047400)
+
 Dava, acentelik sözleşmesinin haksız feshi iddiasından kaynaklanan portföy tazminatı ve müspet zarar tazmini istemine ilişkindir.
 
 …
@@ -35,6 +37,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun H
 
 ## İstanbul BAM 44. HD 2022/36 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723140900)
+
 Mahkemece yaptırılan bilirkişi incelemesi sonucu 31/05/2016 tarihinde kaydedilen kök raporda; davacı alacağının 55.213,03 TL, işlemiş faizin 16.734,65 TL olup toplam alacağın 71.797,67 TL ve %20 İnkar Tazminatının 14.389,53 TL olmak üzere toplam borcun 86,337,20 TL olduğu, 06/06/2017 tarihli ek raporda; dava konusu alacağın oluşumunu sağlıyan ekte fotokopileri bulunan 4 adet faturanın ana para toplamı 55,213,03 TL olduğu Temerrüd Faizinin 16,734,65 TL, %20 İnkar Tazminatının 14.389,53 TI olmak üzere 86,337,20 TL' den oluştuğu'nun bildirildiği, mahkemece "hüküm kurmaya elverişli mali bilirkişi raporu" gerekçesi ile bilirkişi raporu hükme dayanak yapılmasına rağmen rapora aykırı karar verildiği tespit edilmiştir.
 HMK 282. maddesi uyarınca mahkeme hakimi bilirkişinin oy ve görüşünü diğer deliller ile birlikte serbestçe değerlendirme hakkına sahip ise de; raporu hüküm kurmaya elverişli bulduğunu belirttikten sonra, rapordan ayrıldığı yönler mevcut ise gerekçede belirtmesi gerekip, mahkemece bu yönde gerekçede açıklama yapılmadığından, davacı vekilinin mahkemece kurulan hükmün, mevcut delillere ve bilirkişi raporlarına aykırı olduğuna ilişkin istinaf sebebinin kabulüne karar verilmiştir. 3-Davacı vekili tarafından sunulan 06/12/2017 tarihli dilekçe ile faiz talepleri yönünden hüküm kurulmadığından HMK 305. ve devamı maddeleri uyarınca hükmün tavzihi talep edilmiş olup, mahkemece 15/01/2018 tarihinde; Davacı vekilinin talebi yerinde görülmediğinden tavzih isteminin reddine karar verilmiştir.22/07/2020 tarihinde 7251 sayılı yasa ile eklenen HMK 305/A maddesinde; Taraflardan her biri kararın tebliğinden itibaren bir ay içinde, yargılamada ileri sürülmesine veya kendiliğinden hükme geçirilmesi gerekli olmasına rağmen hakkında tamamen veya kısmen karar verilmeyen hususlarda, ek karar verilmesini isteyebilir.
 Bu karara karşı kanun yoluna başvurulabilir hükmü mevcut olup, usul hükümleri hemen uygulanması gereken hükümlerden olduğundan, tavzih isteğinin reddine ilişkin karara karşı istinaf yolunun açık olduğu tespit edilmekle inceleme yapılmıştır.
@@ -44,6 +48,8 @@ Bu karara karşı kanun yoluna başvurulabilir hükmü mevcut olup, usul hüküm
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı ... davacı vekilinin istinaf isteminin kısmen KABULÜ ile, 2-İstanbul 1. Fikrî ve Sınaî Haklar Hukuk Mahkemesi'nin 05/12/2017 tarih ve 2015/41 E. 2017/256 K. Sayılı Kararının, 6100 Sayılı HMK'nın 353/1-a/6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2021/1850 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711130100)
 
 Dava, davacı ile davalı şirket arasında imzalanan ve diğer davalınında garantör olarak imzaladığı bayilik sözleşmesi uyarınca cari hesap borcuna karşılık verilen 2 ayrı çekin karşılıksız çıkması nedeniyle cari hesaptan kaynaklanan bu alacağın tahsili istemine ilişkindir.
 
@@ -64,6 +70,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalıların istinaf başvuruları
 
 ## İstanbul BAM 13. HD 2021/1849 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711683700)
+
 Firmasının Irak'daki ithalatçı firması ... üzerinden gerçekleştirildiği, fatura ve Gümrük beyannamelerinin bu firma adına düzenlendiği, Gebze Gümrük müdürlüğünün 7.4.2014 tarih ve 0255281 nolu beyannamesi ile toplam 597.865.00 USD tutarındaki mallarında yine ... tarafından bildirilen aynı adrese gönderildiği anlaşılmıştır. ... Şirket yetkilisi ... tarafından ... gönderilen 18 Ağustos 2014 tarihli mail de "hesap dökümünün" bildirildiği anlaşılmıştır. Asıl davada davacı-birleşen davada davalı vekili tarafından ileri sürülen istinaf sebepleri yargılama aşamasındaki beyan dilekçeleri ve bilirkişiler ... ve Prof. Dr. ... tarafından düzenlenen 12/05/2017 havale tarihli kök rapora yönelik verdiği beyan dilekçesinde de ileri sürüldüğü tesbit edilmiştir. Mahkemece kök bilirkişi raporundan sonra aynı heyetten 22/12/2017 havale tarihli ek rapor ve ek raporada itiraz edilmesi üzerine yeni oluşturulan üçlü bilirkişi heyetinden 24/10/2018 teslim tarihli yeni rapor alındığı ve alınan bilirkişi raporlarında davacı-birleşen davada davalı vekili tarafından istinaf sebebi olarak ileri sürülen iddiaların değerlendirildiği anlaşılmıştır.
 HMK 282 maddesindeki "Hakim bilirkişinin oy ve görüşünü diğer delillerle birlikte serbestçe değerlendirir," yasal düzenlemesi ile İlk Derece Mahkemesine sunulan deliller, mail yazışmaları, faturalar, gümrük belgeleri, iki ayrı bilirkişi heyetinden alınan rapor içeriğindeki tespitler gözetildiğinde; ... tarafından dosyaya ibraz edilen fatura konusu gönderilen malların ... şirketinin talimatı ile ... firmasına teslim edildiği anlaşılmakla, Mahkemece dosyada bulunan delillerin takdirinde hata yapılmadan asıl ve birleşen dosyada iddia ve savunma ile birlikte hukuka uygun şekilde değerlendirilmek suretiyle dairemizcede benimsenen yasal ve hukuksal gerekçelere ve maddi delillere dayandırılarak karar verildiği, mahkemece hükme dayanak yapılan bilirkişi raporunun dosyayı kapsayıcı nitelikte denetlenebilir ve hüküm vermeye elverişli olduğu anlaşılmakla, usul ve yasaya uygun olduğu tespit edilen karara karşı asıl davada davacı - birleşen davada davalı vekilinin asıl ve birleşen davaya yönelik aksi yöndeki istinaf sebepleri yerinde görülmemiştir.
 
@@ -72,6 +80,8 @@ HMK 282 maddesindeki "Hakim bilirkişinin oy ve görüşünü diğer delillerle 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Asıl davada davacı - birleşen davada davalının her iki dava yönünden (asıl ve birleşen davaya yönelik) istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2021/1848 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711799700)
 
 Dava, 21/06/2011-21/06/2012 tarihleri arasında geçerli olmak üzere düzenlenen CMR sorumluluk sigorta poliçesine dayalı davalılara prim borcunun bulunmadığının tesbiti talepli menfi tesbit ve sigorta poliçesinin iptali istemine ilişkindir.
 
@@ -86,6 +96,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvuruların�
 
 ## İstanbul BAM 13. HD 2021/1738 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/705090300)
+
 Dava, acentelik sözleşmesinden kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
 
 …
@@ -96,6 +108,8 @@ Sonuç olarak, dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararın�
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2021/1725 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046161700)
 
 Davalı vekili cevap dilekçesi ile, müvekkiline karşı açılan davanın hukuksuz ve dayanaktan yoksun olduğunu, davalının davacıdan herhangi bir mal ve hizmet almadığını, davacıya herhangi bir borcu bulunmadığını, davacı tarafından kendisine fatura da gönderilmediğini, müvekkilinin adını kullanarak gümrükten kaçak mal geçirmeye çalışıldığını, gümrük muhafaza tarafından kaçakçılığın tespit edilmesi mallara el konulması ile müvekkilinin konudan haberdar olduğunu, davacının müvekkil adına PSDMRP/04270 nolu konşimento ile taşıma işi üstlendiği iddia etmesine rağmen bu taşıma işi ile ilgili müvekkili ile hiçbir irtibata geçmediğini, davalı müvekkilinin taşıma işinden haberdar olmasını hayatın olağan akışına uygun olmadığını belirten davacının taşıma işini üstlendiği müvekkili ile bu süreçte hiç irtibat kurmamasının hayatın olağan akışın uygun olmadığını, hatta bu habersiz taşıma işlemini elbirliği ile yaptıkları kuşkusunu uyandırdığını, davacının üstlendiği taşıma işinin 30.03.2017 tarihli IM050561 sayılı Serbest Dolaşıma Giriş Beyannamesinin müvekkili tarafından düzenlenmediği, düzenlenmesi konusunda kimseye görev, talimat vermediğini, dava konusu işlerden haberdar olmadığını, bilgisi
 dışında ...
@@ -116,6 +130,8 @@ olarak düzenlendiğinin tesbit edildiği, bu tesbitlere göre davacı ile daval
 
 ## İstanbul BAM 13. HD 2021/1563 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700180000)
+
 Dava, yurt içi taşıma sözleşmesi uyarınca taşıma sırasında aracın kaza yapması sonucu hasarlanan emtia hasar bedelinin rücuen tahsili talebiyle akdi taşıyıcı tarafından fiili taşıyıcıya karşı açılan alacak davasıdır.
 
 Mahkemece, Davanın kabulüne, 82.594,13 TL artı KDV'nin 28/03/2015 tarihinden itibaren avans faizi ile davalılardan tahsili ile davacıya verilmesine, karar verilmiş ve karara karşı davalılar vekili tarafından istinaf başvurusunda bulunulmuştur. Somut olayda, dava dışı ...
@@ -134,6 +150,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; A-Davalı ... LTD. ŞTİ.'nin istinaf
 
 ## İstanbul BAM 44. HD 2021/1351 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/705690100)
+
 HMK 282. maddesine göre hakim bilirkişi oy ve görüşünü diğer delillerle birlikte serbestçe değerlendirir. Alacağın temliki BK 162 ve devamı maddelerinde, borcun üstlenilmesi 173 ve devamı maddelerinde düzenlenmiştir. Alacağın temliki; alacaklının, sözleşmenin tarafı olmayan 3. kişideki alacağının temlik alana devredilmesine ilişkin alacaklı ile temlik edilen arasında düzenlenen sözleşme türü olup, alacaklı ile üçüncü şahıs arasındaki alacak temlik edene geçerek ilk sözleşmedeki alacaklı değişir. Borcun naklinde ise alacaklı değişmeden üçüncü şahsın borcunu borcu devralan yeni borçlu ödemeyi üstlenir. Dosyada mevcut 31/11/2010 tarihli sözleşmenin incelenmesinden davacı tarafın ...'ndan olan alacağının davalı ... A.Ş.'ne devir edildiği belirtildiğinden, HMK 33 ve 282. maddesi kapsamında sözleşmenin alacağın temliki olduğu mahkemece doğru olarak saptandığından, davacı vekilinin bu yöne ilişkin istinaf sebebi de yerinde olmadığından reddi erekmiştir.
 3-Sözleşmenin Tüketici Kanununa aykırı, maktu sözleşme olup, içeriğinin mudilere okutulmadığı, temlik sözleşmesinin lafzına göre değil, imzalanma anındaki ruhuna ve dürüstlük kuralına göre yorumlanarak davalı her iki şirketin de borçtan sorumluluğuna karar verilmesi gerektiği, mahkeme kararının gerekçesinin hukuka aykırı olduğundan, ...'a yönelik haksız ve hukuka aykırı ret kararının bozulmasına karar verilmesi talep edilmiştir. Davacı tüketici olmadığından olayda Tüketici Yasası'nın uygulanması mümkün olmadığı gibi, sözleşmede açıkça ...'nin ibra edildiği belirtilmesi sebebiyle, sözleşmenin yorumu yolu ile ...'ın müteselsil sorumluluğunun devam ettiği anlamı çıkarılamayacağından, sözleşme sonunda davacının imzası mevcut olup, sözleşme içeriğinde ...'nin müteselsil sorumlu olduğu taahhüdününe dair hüküm bulunmadığından, bu yönde taahhüt olduğunu, içeriğinin mudilere okutulmadığını kanıtlamak HMK 190. maddesi uyarınca davacı tarafa ait olup kanıtlanmadığından, davacı vekilinin istinaf sebebinin reddine karar verilmesi gerekmiştir. Davacı vekilinin 17/11/2017 tarihli ek istinaf sebebi yönünden;
 
@@ -142,6 +160,8 @@ HMK 282. maddesine göre hakim bilirkişi oy ve görüşünü diğer delillerle 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf isteminin REDDİNE, 2- Davalı ... A.Ş. vekilinin istinaf isteminin kısmen KABULÜ ile, 3- İstanbul 2. Asliye Ticaret Mahkemesi'nin 05/05/2017 tarih ve 2016/730 E. 2017/543 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a/6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2021/1325 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/703006400)
 
 Delil tespitinin karşı tarafın yokluğunda yapılmış olması hâlinde, mahkeme, dilekçeyi ve delil tespiti tutanağı ile varsa bilirkişi raporunun bir suretini derhal karşı tarafa tebliğ etmek zorundadır. Aksi hâlde, karşı tarafa tebliğ edilmemiş olan delil tespiti tutanağı, davada delil olarak kullanılamaz. Karşı taraf, delil tespiti yolu ile alınmış olan bilirkişi raporuna itiraz ederse, delil tespitini yapmış olan mahkemenin, aynı bilirkişiden ek rapor istemesi gerekir. Aksi hâlde, itiraza uğramış olan bilirkişi raporu, davada delil olarak kullanılamaz. Somut olaya gelince; dava dışı ...'ın Ankara Gölbaşı'ndaki konutuna davalıdan alınan malzeme ile uygulama yapıldığı, ...'dan gelen şikayet neticesi yapılacak değişim işi nedeniyle toplam maliyetin ne kadar olacağının belirlenmesi amacıyla Gölbaşı Sulh Hukuk Mahkemesinin 2015/29 D.
 İş sayılı dosyası üzerinden tespit talebinde bulunulduğu, tespitin davalının yokluğunda yağıldığı, ancak tespit raporunu davalının da kabulünde olduğu üzere davalıya tebliğ edildiği, davalının sözkonusu rapora karşı herhangi bir itirazda bulunmadığı, ilk derece mahkemesince yargılama aşamasında alınan 06.09.2018 tarihli bilirkişi raporunda mali müşavir bilirkişinin yanında iki teknik bilirkişinin de bulunduğu, sözkonusu raporda, hatalı ürün sökülüp yerine yenisi uyguladığından hatalı ürünün görülemediği ifade edilmekle birlikte, eski kaplama görülerek değişik üzerinden yapılan değerlendirmelerin yerinde olduğu, davalı şirketin, değiştirilecek malzemeler yerine aynı görevi görecek farklı bir malzemeyi bedelsiz vermesinin ilk yapılan uygulamadaki malzemelerin hatalı olduğunu teyit ettiğini, hatalı malzemeden kaynaklı 415 m2 cephe kaplama malzemelerinin sökülerek yeniden başka bir cephe kaplama malzemesinin kaplanması için yapılması gerekecek imalatların bedelinin 40.750,00 TL olabileceği yönünde kanaat bildirilmiştir. HMK'nın 282. maddesi uyarınca, hâkim, bilirkişinin oy ve görüşünü diğer delillerle birlikte serbestçe değerlendirir.

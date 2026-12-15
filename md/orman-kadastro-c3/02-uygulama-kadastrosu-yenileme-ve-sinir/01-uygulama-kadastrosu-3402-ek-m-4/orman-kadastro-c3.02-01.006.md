@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2015/11396 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/132668800)
+
 Davacı, 3402 sayılı Kanunun Ek 4. maddesi kapsamında yapılan kadastro çalışmalarında 121 ada 1 parsel sayılı taşınmaz üzerinde bulunan yapıların tamamının orman sınırları içerisinde kaldığı iddiasıyla taşınmazın beyanlar hanesinin düzeltilmesi, taşınmaz üzerindeki yapıların orman sınırları içinde kaldığı hususunun beyanlar hanesinde belirtilmesi istemiyle dava açmıştır.
 
 Mahkemece, davanın reddine karar verilmiş, hüküm davacı ... vekili tarafından temyiz edilmiştir.
@@ -35,12 +37,16 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davacı ... vekilinin temyiz itirazlar
 
 ## Yargıtay 16. HD 2014/13028 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106210800)
+
 3402 sayılı Kadastro Kanunu'nun Ek-4. maddesi Hazine adına orman sınırları dışına çıkarılan yerlerin fiili kullanıcıları ve muhdesat sahipleri adına şerh verilmesi hususunu düzenlemektedir. Ek-4. maddenin 1. fıkrası gereği bu gibi yerlerde kullanım kadastrosu yapılacak ve tutanağın beyanlar hanesine fiili kullanım sahibi adına şerh verilecektir. Aynı maddenin 4. fıkrasında ise bu alanların daha önce tescil edilip edilmediğine bakılmaksızın "fiili kullanım durumlarına göre ifraz ve tevhit" yapılabileceği hükmünü amirdir. Uygulamada güncelleme adını alan bu çalışmalar Tapu ve Kadastro Genel Müdürlüğünce çıkarılan genelgeler çerçevesinde yapılmaktadır. Bu çerçevede güncelleme işlemleriyle fiili kullanım şerhi sahiplerinde değişiklik yapılması, başka bir ifade ile tapu kaydının beyanlar hanesindeki şerhin güncellenerek değiştirilebilmesi için Hazine adına orman sınırları dışına çıkarılan alanlarda daha önce uygulama kadastrosu yapılmış olması ve beyanlar hanesinde lehine kullanıcı veya muhdesat şerhi verilmiş bulunan kişiler varsa ancak bu kişilerden taşınmazın kullanımının devralındığının ve güncelleme sırasında taşınmazın fiilen kullanıldığının kanıtlanması zorunludur.
 Daha önce yapılan kullanım kadastrosu sırasında beyanlar hanesinde ya da edinme sebebi bölümünde fiili kullanıcı ya da muhdesat sahibine ilişkin şerh bulunmayan taşınmazların, güncelleme çalışmaları sırasında fiili kullanıcılarının bulunduğunun anlaşılması halinde güncelleme işlemiyle bu kişiler lehine fiili kullanım şerhi verilemez. Bu durumda; taşınmazı fiilen kullanan kişi lehine kullanım şerhi verilmesi ancak Ek-4. maddenin 1. fıkrası uyarınca …
 
 yapılacak kullanım kadastrosu ile mümkündür. Somut olayda; 1994 yılında yapılan kadastro sırasında taşınmaz, dava dışı M.. Ç.. kullanımında olduğu beyanlar hanesine şerh edilerek Hazine adına tespit ve tescil edilmiş ise de 21.05.2004'de kesinleşen Pozantı Kadastro Mahkemesi'nin 2002/97 Esas, 2002/136 Karar sayılı ilamıyla M.. Ç.. lehine verilen zilyetlik şerhinin hükmen iptaline karar verilmiş …
 
 ## Yargıtay 20. HD 2014/6398 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107423500)
 
 Davacı Orman Yönetimi, sulh hukuk mahkemesinde açmış olduğu davada çekişmeli taşınmazların gerek bitki örtüsü, gerekse toprak yapısı itibarıyla orman niteliğinde olduğunu; bu yerde 3402 sayılı Kanunun Ek 4. maddesi gereğince güncelleme ve teknik mevzuata göre fennî hataların düzeltilmesi yolunda çalışmalar yapıldığını, çalışma sırasında yerin 2/B alanında bırakıldığını ileri sürerek, işlemin iptaliyle orman niteliğinde Hazine adına tapuya tescilini istemiştir.
 
@@ -53,6 +59,8 @@ Bu nedenle, mahkemece, Çevre ve Orman Bakanlığı ve bağlı birimlerinde gör
 SONUÇ: Yukarıda açıklanan nedenlerle; davacı Orman Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2014/5618 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107392200)
 
 Davacı F.. D.. vekili, 12/07/2010 havale tarihli dava dilekçesinde özetle; Edremit, .... Köyü, ...
 
@@ -70,6 +78,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 20. HD 2014/5580 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107384500)
+
 Davacı Orman Yönetimi, 09/08/2012 tarihli dava dilekçesi ile; 3402 sayılı Kadastro Kanununun ek 4. maddesi gereğince yapılan çalışmalarda 3093 nolu parselin tarla vasfıyla Hazine adına tesbit edildiğini, bu çalışmalarda 20/06/1989 tarihinde kesinleşen 2/B çalışmalarıyla düzenlenen P.XX nolu 2/B madde uygulama tutanağının zemine yanlış aplike edildiğinin tesbit edildiğini, sözkonusu yanlış aplikasyon sonucu 3093 nolu parselin sınırları ve yüzölçümünün yanlış tesbit edildiğini ileri sürerek, taşınmaz her ne kadar tarla vasfıyla Hazine adına tesbit edilmiş ise de, taşınmazın orman sayılan yerlerden bulunduğundan yapılan tesbitin iptali ile orman vasfıyla Hazine adına tapuya tesciline karar verilmesini dava ve talep etmiştir.
 
 Mahkemece; davacının davasının kabulüne, E..., Y... Mevkii, 3093 parsel sayılı 769,49 m² miktarındaki taşınmazda yapılan tesbit işleminin iptali ile; dava konusu taşınmazın orman vasfıyla Hazine adına tapuya tesciline, beyanlar hanesindeki 3 ve 4 nolu şerhlerin silinmesine karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
@@ -84,6 +94,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davalı Hazinenin temyiz itirazların�
 
 ## Yargıtay 20. HD 2014/1745 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/377605500)
+
 3402 sayılı Kanuna 5831 sayılı Kanunun 8. maddesi ile eklenen Ek-4. madde gereğince yapılan kadastro çalışmalarında, İstanbul Beykoz İlçesi, Yenimahalle 1250 ada 417 sayılı parsel, 6831 sayılı Kanunun 2/B maddesi gereği orman niteliğini kaybedip, orman kadastro komisyonlarınca orman alanı dışına çıkarılan yerlerden olduğu gerekçesiyle, tutanağının beyanlar hanesine 2/B madde ve davacı ... lehine, kullanım şerhi verilerek “tarla ” niteliğiyle Hazine adına tesbit edilmiştir.
 
 …
@@ -92,6 +104,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davalı Hazinenin temyiz itirazların�
 
 ## Yargıtay 20. HD 2013/8759 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/536530000)
+
 Hazine adına orman sınırları dışına çıkarılan yerlerde 3402 sayılı Kanuna 5831 sayılı Kanunun 8. maddesi ile eklenen Ek-4 madde uyarınca yapılan kullanım kadastrosu sırasında, ... Köyü, 193 ada 15 parsel sayılı 860,36 m² yüzölçümündeki taşınmaz, 6831 sayılı Kanunun 2/B maddesi gereğince orman niteliğini kaybedip, orman kadastro komisyonlarınca orman alanı dışına çıkarılan yerlerden olduğu gerekçesiyle, tutanağın beyanlar hanesine "2/B madde ve davalı gerçek kişi lehine kullanım şerhi" verilerek, Hazine adına bahçe niteliğiyle tesbit edilmiştir.
 
 …
@@ -99,6 +113,8 @@ Hazine adına orman sınırları dışına çıkarılan yerlerde 3402 sayılı K
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı ... Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2012/10564 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617648800)
 
 …
 
@@ -109,6 +125,8 @@ dosyaya getirterek ve gerekli diğer tüm delilleri toplayarak, toplanan delille
 İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usul ve yasaya uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 20. HD 2012/9005 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817572200)
 
 Davacı ... Yönetimi, 14/07/2010 tarihli dava dilekçesinde; Adapazarı ilçesi, ... Yeniköytepe mahallesinde, 6831 sayılı Orman Yasasına göre orman kadastrosu ve 2/B madde uygulama çalışmalarının 18/12/1991 tarihinde ilan edildiğini ve 18/06/1992 tarihinde kesinleştiğini, ...
 
@@ -123,6 +141,8 @@ Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak 
 
 ## Yargıtay 20. HD 2012/8852 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814000100)
+
 3402 sayılı Yasaya 5831 sayılı Yasanın 8. maddesi ile eklenen ek 4. madde gereğince yapılan kadastro çalışmalarında, ... köyü 136 ada 1 nolu 1899,51 m2 yüzölçümlü parsel, Hazine adına orman sınırları dışına çıkarılarak, tutanağının beyanlar hanesine kullanıcı şerhi verilmemiştir. Davacı ..., kullandığı alanın kadastro sırasında adına kullanıcı şerhi verilen 136 ada 2 nolu taşınmaz ile birlikte, çekişmeli taşınmazı da kapsadığını iddia ederek, 136 ada 1 nolu taşınmazın adına tesciline karar verilmesini istemiştir. Mahkemece, çekişmeli taşınmazın 2/B madde uygulaması ile 28.03.200 tarihinde, orman sınırları dışına çıkarıldığı ve kesinleştiği, davacının çekişmeli taşınmazın adına tesciline karar verilmesini istediği, davacının 3402 sayılı Yasanın ek 4. maddesi gereğince, ancak; beyanlar hanesine yönelik olarak dava açabileceği gerekçesiyle davanın reddine ve 136 ada 1 nolu taşınmazın tespit gibi tesciline karar verilmiş, hüküm davacı ... tarafından temyiz edilmiştir.
 
 …
@@ -130,6 +150,8 @@ Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak 
 SONUÇ:Yukarıda açıklanan nedenlerle, davacı ...'ın temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2012/3718 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579954500)
 
 Belirtilen hükümlerin ve yukarıda açıklanan konuların birlikte değerlendirilmesinde şu sonuca ulaşılmaktadır: Orman kadastrosu ve 2/B madde uygulamasının kesinleştiği yerlerde ancak 3402 sayılı Yasanın ek 4. maddesine göre kadastro çalışması yapılabilir. Orman kadastrosuna yapılan itiraz davası sonuçlanmadan kesinleşmiş orman kadastrosundan söz edilemeyeceğinden bu tür yerlerde orman kadastrosu ve 2/B madde uygulaması kesinleşmiş gibi, taşınmazın Hazine adına orman sınırları dışına çıkarılan yerlerden olduğu peşinen kabul edilerek 3402 sayılı Yasanın ek 4. maddesine göre kadastro çalışmaları yapılamaz. Anılan yorum tarzı Yasanın ruhuna ve amacına uygun olur. Zira 3402 sayılı Yasanın ek 4. maddesine göre yapılan kadastroda mülkiyet tespiti yapılmamaktadır. Mülkiyet tespiti orman kadastro komisyonlarınca düzenlenen orman kadastro tutanakları ile belirlenmekte ve bu tutanaklara askı suretiyle ilan süresi içinde itiraz edilmediği takdirde ilan müddeti sonunda, itiraz edildiği takdirde ise yargı yolu ile belirlenip kesinleşmektedir.
 İşte 3402 sayılı Yasanın ek 4. maddesine göre yapılan kadastro, kesinleşen kadastro ile 2/B madde niteliği yani Hazine adına orman rejimi dışına çıkartılan yer olduğu kesinleşen yerleri kapsamaktadır. Hazine adına orman sınırları dışına çıkarıldığı kesinleşmeyen yerlerde 3402 sayılı Yasanın ek 4. maddesine göre kadastro çalışması yapmak 3402 sayılı Yasanın ek 4. maddesindeki düzenlemenin amacına, lafzına ve ruhuna uygun değildir.
@@ -140,6 +162,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı Hazinenin yerinde görülmeyen
 
 ## Yargıtay 20. HD 2011/16345 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/826250300)
+
 5831 sayılı Yasanın 8 ve 3402 Sayılı Yasanın Ek-4 maddesine göre yapılan kadastroda, ... köyü 3124 parsel sayılı 0096,30 m2 yüzölçümündeki taşınmaz, beyanlar hanesine “6831 Sayılı Yasanın 2/B Maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve ...'nun kullanımında olduğu yazılarak, tarla vasfı ile Hazine adına tesbit edilmiştir. Davacı, 16/06/2010 havale tarihli dilekçesiyle, çekişmeli parsele ait kadastro tespit tutanaklarının iptali ile 3124 parsel numaralı 500 m2 taşınmazın 2025 nolu poligon noktasının doğru tespiti ile kendi adına tescil edilmesini talep ederek dava açmıştır. Mahkemece hakkında tutanak düzenlenmeyen taşınmazlarla ilgili uyuşmazlıkların kadastro mahkemesinde çözümlenmesinin mümkün olmayacağından bahisle davanın görevsizlik nedeniyle reddine karar verilmiş , süresi içerisinde verilen dilekçe dikkate alınarak dosya ... Asliye Hukuk Mahkemesi'ne gönderilmiş, ... Asliye Hukuk Mahkemesi'nce yapılan yargılama sonucunda da görevsizlik kararı verilmiş, hüküm davacı vekili ve Orman Yönetimi vekili tarafından temyiz edilmiştir.
 
 …
@@ -147,6 +171,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı Hazinenin yerinde görülmeyen
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekili ve Orman Yönetimi vekilinin temyiz itirazlarının kabulüyle, usul ve yasaya aykırı hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2011/16340 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/826235700)
 
 5831 sayılı Yasanın 8 ve 3402 sayılı Yasanın Ek-4 maddesine göre yapılan kadastroda, ... köyü 3020 parsel sayılı 1735,87 m2 yüzölçümündeki taşınmaz, beyanlar hanesine “6831 sayılı Yasanın 2/B maddesi uyarınca Hazine adına orman sınırları dışına çıkarıldığı ve ... ...'in ölü olduğu parsel içerisindeki evin ... ...'e ait olduğu ve 88,08 m2'sinin ormana tecavüzlü yapıldığı" yazılarak, tarla vasfı ile Hazine adına tesbit edilmiştir. Davacı vekili, 29/06/2010 tarihli dilekçesiyle, çekişmeli parsele ait kadastro tespit tutanağının iptali ile ekli krokide kırmızı ... olarak görülen davacının kullanımında olan kısmında 2/B maddesi gereğince orman sınırları dışına çıkartılan yerde kaldığı belirlenerek bu kısmın da 3020 parsele eklenerek Hazine adına tespit ve tescili ile beyanlar hanesine kullanıcısının davacı olduğunun yazılması istemiyle kadastro mahkemesine dava açmıştır. Mahkemece hakkında tutanak düzenlenmeyen taşınmazlarla ilgili uyuşmazlıkların kadastro mahkemesinde çözümlenmesinin mümkün olmayacağından bahisle davanın görevsizlik nedeniyle reddine karar verilerek dava dosyası ... Asliye Hukuk Mahkemesi'ne gönderilmiş, ...
 Asliye Hukuk Mahkemesi'nce yapılan yargılama sonucunda da görevsizlik kararı verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -156,6 +182,8 @@ Asliye Hukuk Mahkemesi'nce yapılan yargılama sonucunda da görevsizlik kararı
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulüyle, usul ve yasaya aykırı hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2011/6735 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/818791900)
 
 6831 sayılı Yasanın 1744 sayılı Yasayla değişik 2. maddesi ile 2896 sayılı Yasanın 2/B ve 3302 sayılı Yasanın 2/B madde uygulamalarına konu edilen taşınmazların DEĞERLENDİRİLMESİNİN; 2924 sayılı Orman Köylülerinin Kalkınmalarının Desteklenmesi Hakkındaki Yasa hükümlerine göre yapılacağı yasanın Amaç başlıklı 1. maddesinde belirtilip, değerlendirme usul ve koşulları da yasanın 11. maddesinde açıklanmıştır. 5831 sayılı Yasa ile 3402 sayılı Yasaya eklenen Ek 4. madde hükmünde ise; “değerlendirmeden” hiç söz edilmeksizin sadece bu tür yerlerde taşınmazın “KULLANIM VE KULLANICILARININ TESBİTİNDEN” söz edilmiştir. Bu saptamalar karşısında, farklı amaçlar içeren 2924 sayılı Yasanın 11. maddesine göre yapılacak “değerlendirme” ile 3402 sayılı Yasanın Ek 4. maddesine göre yapılacak “Kullanım kadastrosu” işlemlerinin birbirinden farklı uygulamalar içerdiği dikkate alındığında, her işlemin tabi olduğu kendi yasa hükümleri çerçevesinde çözüme kavuşturulması gerektiği sonucuna ulaşılmaktadır.
 

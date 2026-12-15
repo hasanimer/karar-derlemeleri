@@ -52,6 +52,8 @@ Davacı tarafça, 28.6.2019 tarihli genel kurul toplantısının 7. maddesinde 2
 
 ## Sakarya BAM 7. HD 2023/2094 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972318700)
+
 Davacı vekili dava dilekçesinde özetle; davalı taraf aleyhinde Gebze 4.
 
 …
@@ -73,6 +75,8 @@ Ayından sonra yaptığı 3.150,00 TL ödemenin öncelikle faizden düşülerek 
 
 ## İstanbul BAM 45. HD 2023/1866 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/983157000)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece "Dava, İİK 67 vd md ne dayalı itirazın iptali ve icra inkar tazminatı talebine ilişkindir.Her ne kadar davalı, mahkememizin görevi yönünden itirazda bulunmuş ise de, kooperatif üyeliğinden kaynaklanan alacak talebine ilişkin uyuşmazlığın ticari dava niteliği taşıdığı, ticaret mahkemesinin görevli olduğu gözetilerek, görev itirazının reddine karar verilmiştir.Dava konusu uyuşmazlık; davalının davacı kooperatifin üyesi olup olmadığı, takip tarihi itibariyle davacının davalı taraftan ödenmeyen aidat borcu nedeniyle alacaklı olup olmadığı, alacağın varlığı ve miktarı ile icra-inkar tazminatı koşullarının oluşup oluşmadığı hususunda toplanmaktadır.... davalı Tekstilkent kooperatifinin 25/05/2013 tarihinde yapılan 2012 hesap yılı genel kurulunun 6 nolu gündem maddesine geçilmeden evvel seçiminde toplantı salonunda yeterli toplantı nisabının bulunmaması nedeniyle toplantıya son verildiği, bu nedenle diğer gündem maddelerinin görüşülememesi nedeniyle üyelerden tahsil edilecek aidat tutarlarının bu genel kurulca kararlaştırılmadığı, 2012 yılı genel kurulunda ortaklardan site işletme aidatının tahsil edilmesi yönünde alınan bir genel kurul kararı
 bulunmadığından üyelerden bu hesap döneminde site işletme aidat tahsilatı yapılamayacağı, davacı kooperatifin davaya konu icra takibinde 2013 Ekim- 2018 Ekim dönemi arasındaki aidatların tahsilini talep ettiği, ortaklardan site işletme aidatının tahsil edilmesi yönünde alınan bir genel kurul kararı bulunmadığından, bu yıllara ilişkin aidat alacaklarının davalıdan istenemeyeceği sonucuna varılmıştır.Kooperatif Uzmanı ... ile SMMM ... tarafından davacının ihtilaf konusu döneme ilişkin defter ve kayıtlar ile dosya üzerinde yapılan inceleme sonucu düzenlenen raporda; genel kurullarda aidat kararı alınmaması nedeniyle genel kurulca kararlaştırılmayan aidatların üyelerden tahsil edilemeyeceği, davacı kooperatifin 1.060.00.TL asıl alacak + 53,53TL gecikme faizi olmak üzere toplam 1.113.53 TL'nin tahsilini talep edebileceği hususu belirtilmiştir.
 
@@ -86,6 +90,8 @@ Mahkemece hesaplama dışında bırakılan dönemlerde de önceki genel kurullar
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin istinaf başvurusunun KABULÜ ile Bakırköy 33. Asliye Ticaret Mahkemesinin 2018/1196 E. 2020/673 K. Sayılı 19/10/2020 tarihli kararının 6100 sayılı HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2023/1694 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978337100)
 
 ETKİLİ TAHSİLİ İÇİN; Kooperatifler Kanunu ve Anasözleşme aidat ödemelerine ilişkin olan düzenlemelerden farklı işin ivediliğine uygun farklı yaptırımlar içermesi, yönetimin yapı kayıt belgesi aidat ödemelerinin süresinde toplanabilmesine imkan verecek, etkili ve çözüm odaklı yaptırımları kullanılabilmesi, kooperatifimizi ileride telafisi imkansız zararlara uğramaması için bir zorunluluktur.Öneriler yapı kayıt belgesi için yapılacak yukarıda açıklanan ödemelerin 15/11/2018 tarihine kadar kooperatife veya hesaba yapılması, üyelerden %20 fazla ile bono alınması bonoların bankaya kırdırılması, 15/11/2018 tarihine kadar ödeme yapmayanlar hakkında icra takibi yapılması, yapı kayıt bedelini ödemeyenlerin tapusunun kooperatif adına tapu alınması oylamaya sunuldu: oy çokluğu ile 99 üyenin kabul oyu ile (bir üyenin red) kabul edilmiştir. Verilen önerge kabul edilmiştir. Söz alan ..., maddeyi şerh koyduğunu belirtti. Beyanlarına ilişkin dilekçesini divana sundu.4-kooperatife ait 7 yedi konut ve bir işyeri için yeni üye kaydı yapılması, elde edilen gelirin tapu kaydı için harcanması oylamaya sunuldu.
 90 (doksan) evet 10 (on) red oyu ile yeni üye kaydı ve gelirin tapu alınmasına harcanmasına karar verildi. Söz alan ... Satışlara karşı olduğunu vermek istediğini belirtti.'' şeklindedir.
@@ -119,6 +125,8 @@ Dava yönetim kurulunun vermiş olduğu kooperatif üyeliğinden ihraca ilişkin
 
 ## Sakarya BAM 7. HD 2023/1437 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937302000)
+
 Davalı vekili cevap dilekçesinde özetle; davacının 08.03.2012 tarihli yönetim kurulu kararı uyarınca kooperatif eski üyelerinden ...’den üyelik hakkını devir ve teslim alarak kooperatife üye yapıldığını, davacının üye olduktan sonra hiç aidat ödemesi yapmadığını, davacının dava dilekçesinde peşin satış ile daire teslim aldığı başkaca borcunun bulunmadığını söylenmiş ise de; bu hususun kabulünün mümkün olmadığını, zira kooperatife üye olunurken yönetim tarafından bir miktar peşinat alınmakta olup, kooperatif devam ettiği sürece de her üye için aidat borcu tahakkuk ettirildiğini, üyelik sırasında alınan peşinatın aidat ile bir ilgisinin bulunmadığını, aidat borcunun kooperatifin üyeler adına yapmış olduğu iş ve işlemler için geçerli olup, genel kurullarda belirlenen aidat miktarlarını davacının ödemediğini, aidat borcu ödeme yükümlülüğünün kooperatifin tasfiye edilmesine kadar devam edeceğini, Kooperatifler Kanunu 31. maddesinde ana sözleşmenin ortakları ek ödemelerle yükümlendirebileceğinin belirtildiğini, Kooperatif Ana Sözleşmesi’nin 21. maddesinde; ortakların taahhüt ve tediye ettikleri ortaklık payları dışında, kooperatif amaçlarının gerçekleşmesini sağlamak üzere genel kurulca
 kararlaştırılacak miktardaki, arsa, altyapı, inşaat ve benzeri gider taksitlerini ödemek zorunda olduğunun düzenlendiğini, kanuni düzenlemeler uyarınca genel kurullarda belirlenen miktarda aidatların tüm üyeler için tahakkuk ettirilerek tahsil yoluna gidildiğini, ancak davacının hiç aidat ödemesi yapmadığının tespit edildiğini, bu nedenle aleyhinde Gebze 4.
 
@@ -140,6 +148,8 @@ Dava; davalı kooperatifin 07/05/2018 tarih, 2018/6 sayılı yönetim kurulunun 
 Kooperatifler Kanunu'nun 27.maddesinde parasal yükümlülüklerini yerine getirmeyen kooperatif üyelerinin ihracı prosedürü düzenlenmiştir. Buna göre kooperatif tarafından aidat borcunun ödenmesi için davacıya iki ihtarın gönderilmesi ve bu ihtarların usulüne uygun olarak tebliğ edilmesi, ilk ihtarnamenin ödemesi 30 gün geciktirilmiş borcu içermesi gerekir. Ayrıca borcun ödenmesi için 1. ihtarda 10 gün, 2. ihtarda 1 aylık sürenin verilmesi ile süresinde ödememe halinde sonuçları ve ödenmesi istenen borcun miktarının ve neye ilişkin olduğunun açık ve anlaşılır olarak belirtilmesi gerekir.
 
 ## İzmir BAM 20. HD 2023/1426 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/942975700)
 
 Davalı vekili asıl ve birleşen dosyada cevap dilekçesinde özetle;
 6.3.2006 Tarihinde yapılan Genel Kurul Kararı "Üye kayıt edilmeyen 13 zemin daire ve 1 dükkanın beherinin 80.000 YTL den aşağı olmamak üzere pazarlık usulüyle satılmasın, satış işlemini yapmaya ve satış şartlarını belirlemeye, satış bedeli alınmadan karşılığında iş yaptırılmasına veya malzeme alımına yönetim kurulunun yetkili olmasına oy birliği ile karar" verildi şeklinde olup genel kurul kararında bu bağımsız bölümler için üye kayıt edilen ortaklardan üyelik aidatı alınmayacağı veya diğer üyelerden farklı işleme tabi tutulacağının belirtilmediğini ve bu konunun genel kurulda tartışılmadığını, üye kayıt tarihine kadar olan üyelik aidatı ve benzer ödemeler için bu üyelerden 80.000,00 TYTL den az olmamak üzere peşin para alınması veya iş yaptırılması veya malzeme alınması konusunda karar verildiğini, bu nedenle üye kayıt edilen bu kişilerin üye kayıt edildikten sonra diğer ortaklarla eşit hak ve yükümlülüklere tabi olduğunun açık olduğunu, bu üyelerin üye kayıt edildikten sonra farklı uygulamaya tabi olacağına dair bir genel kurul kararı bulunmadığını, aksine her genel kurula eşit haklarla katılıp eşit hak ve yükümlülükleri bu güne kadar üstlendiklerini, yönetim kurulunun ortaklar
@@ -170,6 +180,8 @@ Davalı vekilinin Karşıyaka Asliye Ticaret Mahkemesi'nin 08/07/2020 tarihli 20
 
 ## Sakarya BAM 7. HD 2023/1359 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936678100)
+
 Davacı vekilinin dava dilekçesinde özetle; davacının, S.S.72 no.lu Kooperatifin eski ortağı olduğunu, yöneticiler hakkında yolsuzluktan dolayı Sanayi ve Ticaret Bakanlığı’na şikâyette bulunduğunu, iş bu şikayet üzerine, kooperatif yöneticilerinin, davacıya kin beslediklerini, önce uydurma (45) gün cezalarla onun çalışmasına geçici olarak engel olduklarını ve 2007 yılı Eylül ayından itibaren de şoförlerini tehdit ederek iş almasına engel olduklarını, davacının bu tarihten itibaren yeni almış olduğu 2005 model Mercedes marka aracını hiç çalıştıramadığını, davacının aracını 15.09.2011 tarihinde sattığını, davacının davalılar sebebi ile 47,5 ay çalışmadığını, çalışamamaktan dolayı maddi zararı olduğunu, bu zararının diğer çalışan araçların kaç para kazandığının tespiti yapılmak suretiyle bilirkişi marifeti ile tespit edilebileceğini, davalıların da kooperatifte araç çalıştıran kişiler olduğunu, 47,5 ay boyunca davalıların ne miktarda fatura kestiğinin vergi dairesinden sorularak davacının kazanç kaybının ortaya çıkarılması gerektiğini, davacının hissesini devir ederken aidat borcu olarak çıkarılan 34.551,32-TL’nin ödenerek hisse devri yapıldığını, bunun üzerine Kocaeli Asliye Ticaret
 Mahkemesi'nin 2009/481 Esas numarasında dava açıldığını ve bu dava sonucu verilen kararla 16.167.47-TL borcun ortadan kalktığını, bakiye kalan kısmın ise çalışan araçlardan alınan aidatlar ve faizler olduğunu, bunların da kooperatifçe iade edilmesini talep ettiklerini beyan ederek müvekkili tarafından 75.000.00-TL manevi tazminatın dava tarihinden itibaren faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, maddi tazminat yönünden davacının zararının belirlenerek (belirsiz alacak davası) dava tarihinden itibaren faizi birlikte davalılardan müştereken ve müteselsilen tahsiline çalışılmayan süre içerisinde ödemek zorunda kalınan 34.551,32-TL’nin davalı kooperatiften dava tarihinden itibaren faizi ile birlikte tahsiline, karar verilmesini talep ve dava etmiştir.
 
@@ -184,6 +196,8 @@ Mahkemece, davanın kısmen kabulüne karar verildiği, karara karşı davacı v
 Yukarıda açıklanan nedenlerle yeniden hüküm verilmesi gerekmiş, ayrıca kazanç kaybı tazminatı ile manevi tazminat istemleri yönünden red sebebi ayrı olan davalılar lehine ayrı ayrı vekalet ücretine hükmedilmiştir. Diğer yandan, reddedilen kazanç kaybı tazminatı ile aidat alacağı talebi nedeniyle davalı kooperatif lehine vekalet ücretine hükmedilirken, karar tarihinde yürürlükte bulunan A.A.Ü.T.'nin 13/3. maddesi uyarınca hesaplama yapılmıştır.
 
 ## İstanbul BAM 17. HD 2023/1313 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982828200)
 
 Dava, kooperatif üyesi olduğundan bahisle adına tahsis edildiği iddia edilen dava konusu taşınmazın tapusunun iptali ile davacı adına tescili, olmadığı taktirde bedelinin faizi ile tahsili istemine ilişkindir.
 

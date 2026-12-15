@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2014/13470 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103389300)
+
 Davacı, avukat olduğunu, davalılardan C.. Y.. V..
 
 …
@@ -42,6 +44,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün temyiz eden davalıl
 
 ## Yargıtay 4. HD 2014/11647 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94704200)
+
 Dava, haksız eylemden kaynaklanan manevi tazminat istemine ilişkindir.
 
 …
@@ -55,6 +59,8 @@ Davalı, davacının kişilik haklarına saldırıda bulunması nedeniyle manevi
 SONUÇ: Temyiz edilen kararın yukarıda gösterilen nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 11/09/2014 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 13. HD 2014/7226 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102913100)
 
 Davacılar, davalının avukatı sıfatı ile dava ve icra dosyalarını takip ettiklerini ancak alacağın tahsili aşamasına gelindiğinde haksız olarak azledildiklerini ileri sürerek vekalet ücreti ve yapılan harcamalar için fazlaya ilişkin hakları saklı kalmak üzere 3.000-TL’nin tahsiline karar verilmesini istemişlerdir.
 
@@ -73,6 +79,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, temyiz edilen hükmün temyiz eden daval
 
 ## Yargıtay 4. HD 2014/6541 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94755300)
+
 Dava, haksız şikayet nedeniyle manevi tazminat istemine ilişkindir.
 
 …
@@ -90,6 +98,8 @@ SONUÇ: Temyiz olunan kararın yukarıda gösterilen nedenlerle davalı yararın
 
 ## Yargıtay 4. HD 2014/2027 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94514500)
+
 Dava, kamu görevlisinin haksız fiili nedeniyle tazminat talebine ilişkindir.
 
 …
@@ -104,11 +114,15 @@ SONUÇ: Temyiz edilen kararın, yukarıda gösterilen nedenlerle BOZULMASINA; bo
 
 ## Yargıtay 12. HD 2013/19028 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52918800)
+
 O halde mahkemece Avukat G.K. Baro disiplin Kurulu tarafından işten yasaklanıp yasaklanmadığı, yasaklanmış ise hangi tarihte itibaren geçerli olmak üzere yasaklandığı araştırılarak oluşacak sonuca göre bir karar verilmesi gerekirken eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2012/17496 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/754009200)
 
 Davacı avukat olduğunu, 01.05.2001 tarihli vekaletname ile davalının vekili olarak dava dışı üçüncü kişilere karşı işçi alacaklarıyla ilgili ... ... Mahkemesi'nin 2001/32 ve 2002/113 sayılı dava dosyalarının sonuçlandırıp icra yoluyla takip ettiğini, davalının icra dosyasındaki ödemelerin tahsil edileceği sırada sözlü olarak kendisini azlettiğini, bu hususta icra dairesinde tutanak düzenlendiğini,azlin haksız olup yürütülen işler karşılığı vekalet ücretinin ödenmediğini, vekalet ücreti alacağı için ... Sulh Hukuk Mahkemesi'nde alacak davası açıldığını ancak davalının talebiyle bu davadan vazgeçtiğini belirterek fazlaya ilişkin haklar saklı kalmak kaydıyla 4.000,00 TL vekalet ücretinin ... ...
 
@@ -130,6 +144,8 @@ Mahkemece davanın kabulü ile 4.000,00 TL'nin 30/07/2007 tarihinden itibaren ya
 SONUÇ: Yukarıda (1) ve (2) nolu bentte açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 22. HD 2012/16710 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/83910700)
 
 Davacı vekili, davalı Z. T.'ün davacı şirketin büyük hissedarı ve yönetim kurulu başkanı olan E.
 
@@ -186,6 +202,8 @@ SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA …
 
 ## Yargıtay 4. HD 2012/3248 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/483485700)
+
 Davacı vekili asıl dava dilekçesinde özetle, davalı ...'in, müvekkili aleyhine ... Baro Başkanlığına,Cumhuriyet Savcılığına dolandırıcılık yaptığı iddiasıyla suç duyurusunda bulunduğunu, Asliye Ceza Mahkemesinde müvekkili aleyhine dava açıldığını, açılan davada müvekkilinin beraat ettiğini, psikolojisinin bozulduğunu, manevi yönden yıprandığını,belirterek 50.000 TL manevi tazminatın davalıdan alınarak müvekkiline verilmesini talep etmiştir.Davacı 24/01/2008 günlü oturumda manevi tazminat isteminin davalı ... tarafından tehdit edilmesi ve haksız yere şikayet edilmesi sebebine dayandığını bildirmiş ise de davalı vekili aynı günlü oturumda dava dilekçesinde tehdit eylemi nedeniyle istek bulunmadığını belirterek iddianın genişletilmesini kabul etmediğini beyan etmiştir.Bu durumda asıl davanın sadece haksız şikayet yönünden değerlendirilmesi gerekir.
 
 …
@@ -202,10 +220,14 @@ SONUÇ: Temyiz olunan kararın yukarıda ( 2 ve 3) sayılı bentlerde gösterile
 
 ## Yargıtay 16. HD 2010/2087 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792223400)
+
 İİK’nun 332.maddesi "Haciz yolu ile takip talebinden sonra veya bu talepten önceki iki yıl içinde borçlu, adet üzere tecviz edilemeyecek bir hiffetle hareket ederek veya haddinden ziyade masraflar yaparak yahut cüretli talih oyunlarına veya basiretsizce spekülasyonlara girişerek yahut işlerinde ağır ihmallerde bulunarak aczine kendi fiili ile sebebiyet verir yahut vaziyetinin fenalığını bildiği halde o gibi hareketlerle bu fenalığı ağırlaştırırsa, aleyhine aciz belgesi istihsal edildiği veya alacaklı alacağını istifa edemediğini ispat ettiği takdirde, onbeş günden altı aya kadar hapis cezasıyla cezalandırılır." şeklinde düzenlendiği dikkate alındğığında; sanık hakkında devam eden ve esas numaraları suça konu takip dosyası içerisinde bulunan diğer icra takip dosyaları ve Ağır Ceza Mahkemesi dosyası ile Baro Disiplin Kurulu dosyası getirtilip incelenerek, gerektiğinde sosyal yaşantısı ve geliri ile orantılı harcama yapıp yapmadığı konusunda usulüne uygun olarak zabıta araştırması yaptırıldıktan sonra sonucuna göre sanığın hukuki durumunun tayini gerekirken, eksik araştırma ile beraatine karar verilmesi isabetsiz olduğundan temyiz itirazları bu itibarla yerinde görülmekle hükmün istem
 gibi BOZULMASINA, 15.03.2010 gününde oybirliği ile karar verildi.
 
 ## Yargıtay 13. HD 2010/2061 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776877800)
 
 Davacı, ağbeyinin öldürülmesi olayının takibi ve ticari işlerinde hukuki konularda her türlü davalarının avukat olarak takibi için davalıya vekalet verdiğini , davaların harç ve masraflarının karşılığı olarak pek çok ödemelerde bulunduğunu, ancak davacının açması gereken davaları açmadığı gibi sahte harç makbuzları göndererek dava açmış gibi gösterdiğini, vekaleten satın alması gereken araziyi satın almayarak parasını zimmetine geçirdiğini vs. nedenlerle güvenini sarstığından davalı avukatı azlettiğini ileri sürerek, fazlaya ilişkin haklarını saklı tutarak şimdilik 300.000 TL.nin faizi ile birlikte ödetilmesini istemiştir.
 

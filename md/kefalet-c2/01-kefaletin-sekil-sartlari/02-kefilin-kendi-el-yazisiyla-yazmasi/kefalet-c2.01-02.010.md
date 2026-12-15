@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 20. HD 2023/640 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887794300)
+
 Davalılar vekili cevap dilekçesinde özetle; müvekkillerinin dava dışı ...’a kefil olduklarını, ...'ın İzmir 3.
 
 …
@@ -43,6 +45,8 @@ Davalı ... vekilinin istinaf itirazlarının KISMEN KABULÜNE; İzmir 5. Asliye
 
 ## Kayseri BAM 6. HD 2022/2234 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825946800)
+
 Davalı ..., yasal süresi içinde cevap dilekçesi vermemiş, yargılama sırasında Av. ... tarafından bu davalı adına vekaletname ibraz edilmiştir. Bilirkişi raporuna karşı beyan ve itirazlarına ilişkin olarak verilen18/03/2022 tarihli dilekçede özetle genel kredi sözleşmesinin 3.5.2.8 maddesinin genel işlem koşulu niteliği taşıdığını, hesap kat ihtarının müvekkiline usulüne uygun olarak tebliğ edilmediğini, müvekkilinin temerrüte düşürülmediğini, İİK'nun 68/B maddesinin asıl borçlu yönünden uygulanabilir olduğunu, müvekkili yönünden uygulanamayacağını beyanla davanın reddine ve %20'den az olmamak üzere kötüniyet tazminatının davacıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -59,6 +63,8 @@ HMK'nun 353/1-a.6 md. gereğince, KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin is
 
 ## İstanbul BAM 14. HD 2022/1434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830150700)
+
 Belirtilen bu düzenlemede kefilin sorumlu olduğu azami miktarın, kefalet tarihinin ve müteselsil kefil olunması durumunda bu sıfatla veya bu anlama gelen herhangi bir ifadenin kefilin el yazısıyla yazılmış olması kefalet sözleşmesinin geçerlilik koşuludur. Somut olayda kefalet sözleşmesindeki imzanın davalıya ait olduğu inkar edilmediği gibi sözleşmede yazılı olan kefalet limiti miktarı, "müteselsil" ibaresi ile kefalet tarihinin kefilin el yazısı ile yazıldığı ve bu şekli ile kefalet sözleşmesinin şekil şartlarının yerine getirildiği, bunun dışında sözleşmede yazılı olan diğer ibarelerin el yazısı ile tekrar yazılmasının gerekli olmadığı anlaşılmıştır. Borçlu şirkete ait sicil kaydının incelenmesinde, davalı kefilin şirketin ortağı ve müdürler kurulu başkanı olduğu, sicil kaydına göre şirketin ilk derece mahkemesi kararından sonra 20.12.2019 tarihinde terkin edildiği, ancak ilk derece mahkemesinin hükmü ve gerekçeli kararın tebliği tarihinde şirketin tüzel kişiliğinin bulunduğu, şirketin sicil adresine gönderilen tebligat üzerine, şirket tarafından istinaf başvurusu yapılmaması nedeniyle kararın şirket açısından kesinleştiği anlaşılmıştır.
 Diğer yandan TBK'nın 584. maddesinde kefalet için kural olarak eş rızası gerekir ise de maddenin ikinci fıkrası kapsamındaki değişiklikler için eşin rızası gerekmez. TBK'nın 584. maddesine 28.3.2013 tarih ve 6455 sayılı Kanun'un 77. maddesiyle eklenen fıkrada ise " Ticaret siciline kayıtlı ticari işletmenin sahibi veya ticaret şirketinin ortak ya da yöneticisi tarafından işletme veya şirketle ilgili olarak verilecek kefaletler, mesleki faaliyetleri ile ilgili olarak esnaf ve sanatkârlar siciline kayıtlı esnaf veya sanatkârlar tarafından verilecek kefaletler, 27/12/2006 tarihli ve 5570 sayılı Kamu Sermayeli Bankalar Tarafından Yürütülen Faiz Destekli Kredi Kullandırılmasına Dair Kanun kapsamında kullanılacak kredilerde verilecek kefaletler ile tarım kredi, tarım satış ve esnaf ve sanatkârlar kredi ve kefalet kooperatifleri ile kamu kurum ve kuruluşlarınca kooperatif ortaklarına kullandırılacak kredilerde verilecek kefaletler için eşin rızası aranmaz." hükmü getirtilmiştir.
 
@@ -67,6 +73,8 @@ Diğer yandan TBK'nın 584. maddesinde kefalet için kural olarak eş rızası g
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Gaziantep BAM 11. HD 2022/1374 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804905300)
 
 Davacı Vekili ; davalı ........San. Ve Taş. Tic.
 
@@ -85,6 +93,8 @@ Dairemizce tüm dosya kapsamı üzerinde yapılan incelemede; her ne kadar daval
 
 ## İstanbul BAM 12. HD 2022/1308 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809805000)
+
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsiline yönelik takibe vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -97,6 +107,8 @@ Bu sözleşmeler bakımından 6101 sayılı kanunun 1. maddesi uyarınca, sözle
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalılar vekilinin istinaf başvurusunun KABULÜNE; İstanbul 6. Asliye Ticaret Mahkemesi'nin 13/06/2019 Tarih 2016/1048 Esas 2019/567 Karar sayılı hükmün HMK.'nın 353(1)a-6 gereği KALDIRILMASINA; "Davanın yeniden görülmek üzere dosyanın kararı veren mahkemeye GÖNDERİLMESİNE …
 
 ## Ankara BAM 21. HD 2022/1186 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/827265000)
 
 Davalılar vekili cevap dilekçesinde özetle; Gölbaşı icra müdürlüğünün ve mahkemelerinin yetkili olduğunu, davacının uyguladığı faiz oranının fahiş olup, müvekkili ...'ın herhangi bir şahsi sorumluluğu bulunmadığını belirterek davanın reddine, %20 oranında kötüniyet tazminatına hükmedilmesini istemiştir.
 
@@ -124,6 +136,8 @@ Hal böyle olunca, davacı banka ile davalı şirket arasında imzalanan genel k
 Genel kredi sözleşmesinden kaynaklanan alacağın tahsili talebiyle başlatılan icra takibine itirazın iptaline ilişkin açılan davada yapılan yargılama sırasında bankacı bilirkişiden alınacak raporun dosya içerisinde yer alan belgeler üzerinde inceleme yapılmak suretiyle değil …
 
 ## Ankara BAM 21. HD 2022/1078 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/822013700)
 
 Davacı vekili dava dilekçesinde özetle; alacaklı bankanın ... Şubesi ile dava dışı ... Gıda Hay.
 
@@ -163,6 +177,8 @@ sözleşmenin davalı açısından bağlayıcılık taşımadığı, davacı vek
 Taraf vekillerinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## Adana BAM 5. HD 2022/247 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722065400)
 
 Davacı şirketin abonesi olan davalılardan ... ... İthalat İhracat Madencilik Ticaret ve San. A.Ş.'nin ... numaralı elektrik aboneliği ile elektrik tüketiminden kaynaklanan borcu bulunduğunu, diğer davalı ...'in de iş bu borcun 1.402.329,96.-TL'lik kısmına 17/04/2014 tarihinde imzaladığı taksitlendirme protokolü ile kefil olduğunu, borcun ödenmemesi üzerine davalılar aleyhine Adana 7.
 

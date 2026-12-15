@@ -66,6 +66,8 @@ reddine karar verilmiştir.
 
 ## Danıştay 8. D. 2023/6083 E., 2025/9524 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202829000)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:...sayılı kararda; baro levhasına yazılmak isteyen ... hakkında (FETÖ/PDY) silahlı terör örgütüne üye olma suçundan yapılan yargılama neticesinde, ...Ağır Ceza Mahkemesinin ... tarih ve E:..., K:... sayılı kararı ile beraatine hükmedildiği, anılan kararın ...
 
 …
@@ -95,6 +97,8 @@ Bölge İdare Mahkemesi kararının özeti: ... Bölge İdare Mahkemesi .... İd
 2\. ... Bölge İdare Mahkemesi .... İdari Dava Dairesinin...tarih ve E:... K:... sayılı kararının ONANMASINA …
 
 ## Danıştay 8. D. 2024/2929 E., 2025/8100 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195443500)
 
 İlk Derece Mahkemesi kararının özeti: ...İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; dava konusu işlemin, davacının staj listesine yazılma isteminin İstanbul 1 Nolu Barosu Yönetim Kurulu kararıyla reddi üzerine, davacı tarafından Türkiye Barolar Birliğine yapılan itirazın kabulüne ilişkin kararın yürütmesinin durdurulması üzerine tesis edildiği, ...İdare Mahkemesinin E:... esasına kayden açılan dava kapsamında verilen söz konusu yürütmenin durdurulması kararı sonrasında ...
 
@@ -143,6 +147,8 @@ Ankara Barosuna kayıtlı avukat iken 1136 sayılı Avukatlık Kanunu'nun 5/1-a 
 
 ## Danıştay 8. D. 2023/6305 E., 2025/4714 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170649100)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ...tarih ve E:..., K:... sayılı kararıyla; 1136 sayılı Kanun'un 5/1-a bendinde yazılı bir suçtan kesin olarak hüküm giyen avukatlar hakkında meslekten çıkarma cezası uygulanacağı, bu kapsamda hakkında meslekten çıkarma cezasını gerektirebilecek mahiyette bir suçtan dolayı kovuşturması yapılan avukatın disiplin kurulu kararıyla, meslekten çıkarılabileceği ve baro levhasından silinebileceği açık olduğundan, hakkında kesinleşmiş mahkumiyet kararı bulunan davacı ile ilgili olarak tesis edilen dava konusu işlemde hukuka ve mevzuata aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -158,6 +164,8 @@ Bu açıklamalar ışığında somut olay değerlendirildiğinde, 1136 sayılı 
 
 ## Danıştay 8. D. 2022/4637 E., 2025/3808 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169062700)
+
 Avukatlık Kanunu’nun 1, maddesinde, "Avukatlık, kamu hizmeti ve serbest bir meslektir. Avukat, yargının kurucu unsurlarından olan bağımsız savunmayı serbestçe temsil eder" 15. Maddesinde, "Avukatlık stajı bir yıldır. Stajın bu kısmında yer alan hükümler uyarınca ilk altı ayı mahkemelerde ve kalan altı ayı da en az beş yıl kıdemi olan (bu beş yıllık kıdem hesabına Kanunun 4 üncü maddesinde yazılı hizmette geçen süreler de dahildir.) ve staj yaptığı baroya kayıtlı bir avukat yanında yapılır. Stajın hangi mahkeme ve adalet dairelerinde, ne surette yapılacağı yönetmelikte gösterilir."; 23. Maddesinde, Staj kesintisiz olarak yapılır. Stajyerin haklı nedenlere dayanarak devam etmediği günler, engelin kalkmasından sonraki bir ay içinde başvurduğu takdirde, mahkeme stajı sırasında Adalet Komisyonu, avukat yanındaki staj sırasında ise baro yönetim kurulu kararı ile tamamlattırılır. Stajın yapıldığı yere göre adalet komisyonu başkanı ve baro başkanı, haklı bir engelin bulunması halinde yanında staj yaptığı avukatın da görüşünü alarak stajyere otuz günü aşmamak üzere izin verebilir."; 24. Maddesinde, "Staj, Adalet Komisyonunun, baronun ve yanında çalışılan avukatın gözetimi altında yapılır.
 Stajyer hakkında, yanında staj gördüğü hakimler, Cumhuriyet savcıları tarafından staj durumu, mesleki ilgisi ve ahlaki durumunu belirten bir belge verilir. Yanında staj görülen avukat tarafından, ilk üç ayın bitiminde ve staj süresinin sonunda da kesin olarak, staj durumunu ve adayın mesleki ilgisi ile ahlaki durumunu da kapsayan bir rapor verir."; 26. Maddesinde, "stajyerler, avukat yanında staja başladıktan sonra, avukatın yazılı muvafakati ile ve onun gözetimi ve sorumluluğu altında, sulh hukuk mahkemeleri, sulh ceza mahkemeleri ile icra tetkik mercilerinde avukatın takip ettiği dava ve işlerle ilgili duruşmalara girebilir ve icra müdürlüklerindeki işleri yürütebilirler."; 27. Maddesinde, "Staj süresince stajyerlere Türkiye Barolar birliğince kredi verilir. Ödenecek kredinin kaynağı; avukatların yetkili mercilere sunduğu vekaletnamelere avukatın yapıştıracağı pul bedelleri ile geri ödemeden gelen paralar ve bunların gelirleridir. ... Bu suretle elde edilecek kaynak avukat stajyerlerinin genel sağlık sigortası primlerinin ödenmesinde kullanılır. Kaynağın yetersizliği durumunda staj kredi fonundan aktarım yapılarak prim ödemesi yapılır.
 Bu primler Türkiye Barolar Birliği tarafından ödenir." hükümleri getirilmiştir.
@@ -169,6 +177,8 @@ Bu primler Türkiye Barolar Birliği tarafından ödenir." hükümleri getirilmi
 Kamu Kurum ve Kuruluşlarında Görev Yapanlar ile Sigortalı Olarak Çalışanların Avukatlık Stajı Hakkında Yönetmeliğin dava konusu 5. maddesinin 1. ve 3. fıkralarının İPTALİNE …
 
 ## Danıştay 12. D. 2025/2051 E., 2025/3675 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194885200)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; 6191 sayılı Kanun'un 3. maddesinin birinci fıkrasının (e) bendi ve 6. maddesinin dördüncü fıkrasının (ğ) bendinde, taksirli suçlar hariç olmak üzere bir suçtan bir ay veya daha fazla hapis cezası ile mahkûm olanların sözleşmelerinin feshedilmesinin kurala bağlandığı; ...
 
@@ -183,6 +193,8 @@ Kamu Kurum ve Kuruluşlarında Görev Yapanlar ile Sigortalı Olarak Çalışanl
 Yukarıda özetlenen gerekçeyle temyiz isteminin süre aşımı nedeniyle reddine ilişkin ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2022/5469 E., 2025/3173 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207156800)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; müdahil ... hakkında ...
 

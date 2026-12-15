@@ -42,6 +42,8 @@ tarihli ikinci ek hesap raporunun alındığı, söz konusu hesap raporunda dava
 
 ## Yargıtay CGK 2022/835 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865618700)
+
 Yerel Mahkemece yapılan yargılama sonucunda, atılı suçu işlediğinden bahisle sanığın 2499 sayılı Kanun'un 47/A-2 maddesi gereğince cezalandırılmasına karar verilmiş, hüküm fıkrasının devamında ise 'kararda başkaca artırım ve indirim yapılmasına yer olmadığına' şeklinde cümle yazılarak sanık hakkında TCK’nın 62. maddesinin uygulanıp uygulanmayacağı hususunda herhangi bir hüküm kurulmamıştır.
 
 …
@@ -57,6 +59,8 @@ teknik bir konu olduğu açık ise de Mahkemece, bilirkişi raporlarının hük�
 İstanbul 8. Asliye Ceza Mahkemesinin 26.03.2014 tarihli ve 232-112 sayılı hükmünün, usulüne uygun lehe kanun karşılaştırması yapılmaması ve TCK’nın 62. maddesinde düzenlenen takdiri indirim nedenlerinin uygulanmasına yer olmadığına karar verilirken, yasal ve yeterli gerekçe gösterilmemesi isabetsizliklerinden BOZULMASINA …
 
 ## Yargıtay HGK 2021/1228 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715941900)
 
 4\.
 
@@ -78,6 +82,8 @@ Davalı şirket vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay HGK 2020/145 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602242300)
+
 Davacı vekili dava dilekçesinde; tapu siciline güven ilkesi uyarınca 4596 parsel sayılı taşınmazı malikinden satın aldığını, taşınmazda ikamet eden kişilerin tahliyesi için Kütahya 1. Sulh Hukuk Mahkemesinde dava açmış ise de kullanımın harici satışa dayandığı ve taraflar arasında kira ilişkisi bulunmadığı gerekçesi ile davanın reddedildiğini, maliki olduğu taşınmazda davalıların işgalci durumunda olduklarını ileri sürerek taşınmaza müdahalenin önlenmesi ile tahliyelerine karar verilmesini talep ve dava etmiş; 26.03.2013 tarihli celsede davalı ... hakkında açtığı davadan bizzat feragat etmiştir.
 
 …
@@ -93,6 +99,8 @@ tamamlattırılmasını; belirsizlik gösteren hususlar hakkında ise bilirkişi
 
 ## Yargıtay CGK 2015/150 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/110998500)
+
 Ölümle sonuçlanan kazada, sanığın kusurlu olup olmadığı ve kusurlu ise derecesinin belirlenmesi hususunun "uzmanlık gerektiren özel ve teknik bir konu" olduğu açık ise de, bu konuda tanzim edilen bilirkişi raporlarının hâkimin delilleri serbestçe takdir yetkisini elinden almayacağı, başka bir ifadeyle yargılamayı gerçekleştiren hâkimin bilirkişilerin tespit ettikleri kusurun varlığı ya da yokluğu ve belirledikleri kusur oranları ile bağlı bulunmadığı, aksine bilirkişilerin yapacakları teknik belirlemeler çerçevesinde failin kusurlu olup olmadığı, varsa kusurunun ne olduğu ve bu kusurun cezanın belirlenmesinde ne derece etkin olacağının, her olayın özelliğine göre ve yasal gerekçelerle belirlemesi gerektiği açıktır. Olayın gerçekleşme biçimini belirleme görevi de hâkime ait olup, bilirkişi bu hususlarda ortaya koyacağı teknik veriler ile hâkime yardımcı olacak ve tarafların taksirli davranışlarının ve kusur durumlarının nelerden ibaret olduğunu gösterecektir.
 
 …
@@ -100,6 +108,8 @@ tamamlattırılmasını; belirsizlik gösteren hususlar hakkında ise bilirkişi
 Ankara 1. Asliye Ceza Mahkemesinin 11.07.2012 gün ve 903-1419 sayılı direnme kararının, sanığın trafik kazasında asli kusurlu bulunduğu ve alt sınırdan uzaklaşılarak ceza tayin edilmesi gerektiğinin gözetilmemesi isabetsizliklerinden BOZULMASINA …
 
 ## Yargıtay HGK 2012/395 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/53777500)
 
 Davalı, savunmada bulunmamıştır.
 
@@ -121,6 +131,8 @@ SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararını
 
 ## Yargıtay HGK 2010/493 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76941500)
+
 Davalılar, hava yastığının açılması için darbenin belli bir eğim ve şiddette olmasının gerektiğini, açılma eşiğine ulaşılması halinde hava yastığının açılacağını, aracın ayıplı olmadığını savunarak davanın reddini dilemişlerdir.
 
 Mahkemece, bilirkişi raporuna ve araçta üretim hatasının olmadığına dayanılarak davanın reddine karar verilmiş; hüküm davacı tarafça temyiz edilmiştir.
@@ -138,6 +150,8 @@ Dava; ayıplı malın iadesi ve bedelinin tahsili istemine ilişkindir.
 S O N U Ç : Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda ve Özel Daire bozma kararında gösterilen nedenlerden dolayı HUMK. un 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2007/696 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16086200)
 
 Bundan ayrı, daha önce açılan kısmi davada alınan bilirkişi raporu daha sonra açılan ikinci davada hakimi bağlamaz. Zira bilirkişi raporunun kesinlik kazanması ve kazanılmış hak teşkil etmesi verildiği ilk dava içindir. Bilirkişi raporu takdiri delillerden olup, kısmi davada alacağın dava edilen miktar kadar olduğunun ispat edilmesi yeterlidir. Açılan ikinci davaya konu edilen alacağın miktarının davacı tarafından kanıtlanması gerekir. Bu nedenle ilk davada alınan bilirkişi raporu bu davadaki alacak miktarının da ispatı için yeterli sayılamaz.
 

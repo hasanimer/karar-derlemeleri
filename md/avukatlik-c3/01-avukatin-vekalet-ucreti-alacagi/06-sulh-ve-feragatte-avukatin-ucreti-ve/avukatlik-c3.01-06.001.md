@@ -30,6 +30,8 @@ işleyecek yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine k
 
 ## Danıştay 4. D. 2025/2484 E., 2025/4735 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194883200)
+
 Uyuşmazlıkta; davalı idarenin yargılama sürecinde vekil aracılığıyla temsil edildiği, davacılardan ... tarafından verilen ve 15/08/2024 tarihinde kayda giren dilekçe ile davadan feragat edilmesi üzerine; İdare Mahkemesince, anılan davacı yönünden konusu kalmayan dava hakkında karar verilmesine yer olmadığına karar verildiği; diğer davacılar yönünden ise, işin esasına girilerek dava konusu işlemin iptaline karar verildiği görülmektedir. Temyize konu kararda, salt davadan feragat edildiği gerekçesiyle feragat eden davacı aleyhine vekalet ücretine hükmedilmesinin hakkaniyet ilkesiyle bağdaşmayacağı, zira işin esasının incelenmesi suretiyle dava konusu işlemin iptaline karar verildiği belirtilerek, feragate ilişkin kısım yönünden de vekalet ücretine hükmedilmesine olanak bulunmadığı gerekçesiyle, davalı idare lehine vekalet ücretine hükmedilmediği görülmektedir.
 
 Bu durumda; feragat beyanında bulunan tarafın, davada aleyhine hüküm verilmiş gibi yargılama giderlerini ödemeye mahkum edilmesi gerektiği, diğer davacılar yönünden işin esasına girilerek dava konusu işlemin iptaline karar verilmiş olmasının daha önce davadan feragat eden davacı aleyhine vekalet ücretine hükmedilmemesi sonucunu doğurmayacağı; davacılardan ... tarafından 15/08/2024 tarihli dilekçe ile davadan feragat edildiği ve dava dilekçesinin tebliği üzerine yasal süresi içerisinde (söz konusu feragat dilekçesinin verilmesinden önce) davalı idare vekili tarafından savunma dilekçesinin verildiği hususları göz önüne alındığında, davalı idare lehine Avukatlık Asgari Ücret Tarifesi uyarınca vekalet ücretine hükmedilmesi gerektiğinden, İdare Mahkemesi kararının temyiz edilen davalı idare lehine (davacılardan ... aleyhine olacak biçimde) vekalet ücretine hükmedilmemesine ilişkin kısmında hukuki isabet görülmemiştir.
@@ -78,6 +80,8 @@ Konusu kalmayan dava hakkında karar verilmesine yer olmadığı yolundaki... İ
 
 ## Danıştay 7. D. 2025/499 E., 2025/2779 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206539400)
+
 DANIŞTAY TETKİK HÂKİMİ ...'İN DÜŞÜNCESİ : Davacının geri verme ve kaldırma başvurusuna yönelik 4458 sayılı Gümrük Kanunu kapsamında yapılan itiraz başvurusuna cevap verilmemek suretiyle oluşan zımni ret işlemine karşı dava açılmasından sonra tesis edilen açık ret işleminin iptali istemiyle, iş bu davanın açıldığı anlaşılmış olup, derdest dava açılmasına, itirazın geç karara bağlanması suretiyle davalı idarenin sebebiyet verdiği göz önüne alındığında, yargılama giderlerinin davacı üzerinde bırakılması hukuka uygun düşmemiş olup, davacı vekili lehine vekalet ücretine hükmedilmesi ve yargılama giderlerinin de davalı idareye yüklenmesi gerektiğinden, temyiz istemine konu kararın düzeltilerek onanması gerektiği düşünülmektedir.
 
 …
@@ -100,6 +104,8 @@ Dosyanın incelenmesinden, Mahkemenin ara kararları üzerine idarece gönderile
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/2218 E., 2025/1921 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190575000)
+
 Davalı Adıyaman Üniversitesi tarafından, davacının CİMER başvurularına verilen bilgilendirme amaçlı cevapların idari davaya konu olabilecek kesin ve yürütülebilir nitelikte işlemler olmadığı, davanın süre aşımı nedeniyle reddi gerektiği, Üniversite ile ilişiği kesilen davacının aktif ehliyeti kalmadığı gibi davanın da konusuz kaldığı, 3795 sayılı Kanun'un uygulama esas ve usullerinin düzenlenmesi hususunun yönetmeliğe bırakıldığı, bu Kanun'a dayanılarak çıkarılan Yönetmelik'in ise bu konuda Yükseköğretim Kurulunu yetkili kıldığı, idarelerinin de Kanun, Yönetmelik ve Yükseköğretim Kurulu Başkanlığı uygulama ve kararları doğrultusunda işlem tesis ettiği, normlar hiyerarşisine, bilimsel özerkliğe ve hukuka uygun olarak ve öğrencilerin lehine tesis edilen düzenleme ve işlemlere karşı açılan davanın reddi gerektiği, davaya hukuki yardımı bulunmayan avukat lehine vekalet ücretine hükmedilmemesi gerektiği ileri sürülmektedir.
 
 …
@@ -112,9 +118,13 @@ Bu durumda; davacı lehine vekalet ücretine hükmedilmesi hususunun yeniden yar
 
 ## Danıştay 10. D. 2024/1907 E., 2025/11 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194504200)
+
 Bu durumda, davanın açıldığı tarihten sonra dava konusu işlemin geri alındığı, dolayısıyla davanın açılmasına davalı idarenin sebebiyet verdiği, ayrıca anlaşmazlığın, davanın konusuz kalması suretiyle davalı idarelerin birinci savunma dilekçesini verme süresinin bitiminden önce giderilmiş olduğu anlaşıldığından; yargılama giderlerinin davalı idareye yükletilmesi ve davalı idare aleyhine Avukatlık Asgari Ücret Tarifesi'nin 15. maddesi gereğince Tarifede belirlenen ücretin yarısı tutarında vekâlet ücretine hükmedilmesi gerekmektedir.
 
 ## Danıştay 4. D. 2023/5706 E., 2024/6836 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136589900)
 
 Bu durumda, İdare Dava Dairesince, 23/09/2021 tarihli karar ile kısmen iptal, kısmen ret kararı verilmesi üzerine, davayı vekille takip eden davalı tarafça da söz konusu karar tarihindeki vekalet ücretine hak kazanıldığı anlaşılmış olup, bu husus 2577 sayılı İdari Yargılama Usulü Kanunu uyarınca yeniden yargılama yapılmaksızın düzeltilebilecek hallerden olduğundan, kararın, davalı idare lehine vekalet ücretine hükmedilmemesine ilişkin kısmının "kararın verildiği tarihte yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca belirlenen 2.040,00 TL vekalet ücretinin (önceki karar nedeniyle ödenmiş olan vekalet ücreti varsa mahsup edilerek) davacı tarafından davalı idareye verilmesine" şeklinde düzeltilerek onanması gerektiği sonucuna varılmıştır.
 
@@ -124,9 +134,13 @@ Temyize konu ... Bölge İdare Mahkemesi ...İdare Dava Dairesinin... tarih ve E
 
 ## Danıştay 4. D. 2023/11553 E., 2024/6151 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114909700)
+
 Öte yandan; görülmekte olan davada, dosyanın tekemmül ettiği anlaşıldığndan, kararın verildiği tarih itibarı ile yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca davalı idare lehine vekalet ücretine hükmedilmesi gerektiği sonucuna varılmıştır.
 
 ## Danıştay 8. D. 2023/5706 E., 2024/2485 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1078859400)
 
 Türkiye Barolar Birliği Meslek Kuralları'nın 39. maddesinde yer alan kuralın 1136 sayılı Avukatlık Kanunu'nun 110. maddesinde sayılan Türkiye Barolar Birliğinin temel görevlerini yerine getirme amacına hizmet edecek nitelik taşımadığı gibi bağımsız savunmayı serbestçe temsil eden avukatlığın amacı ile de bağdaşmadığı, dava konusu kuralın, Avukatlık Kanununun 34., 76., 110., 134. 172. maddelerine ve Türk Medeni Kanununun 2. maddesine aykırı olduğu, kuralın amacının, eski avukatın takip ettiği dosyalarda ücret almadığı hallerde yeni avukatın işi alması durumunda, eski avukatın alacağına kavuşmasında mesleki dayanışmanın sağlanmaya çalışılması olduğu, bu halde ise yeni avukatın ancak müvekkiline eski avukata ücretin ödenmesi konusunda telkinde bulunabileceği, dolayısıyla yeni avukatın eski avukata yazılı bildirimde bulunmasının somut olarak hiçbir geçerliliğinin bulunmadığı, yeni avukatın eski avukattan işi alma konusunda muvafakat almasının ise mesleki bağımsızlık gereği düşünülemeyeceği, bu nedenle kuralın günümüz mesleki hayata katkı sağlamadığı, hukuki faydadan uzak olduğu ve hiçbir amaca hizmet etmediği belirtilmiştir.
 
@@ -138,6 +152,8 @@ sayılmadığından dava konusu işlemin hukuka aykırı olduğu ve iptali gerek
 KARŞI OY : (X)- Dava, İstanbul Barosu'na kayıtlı avukat olan davacının, ''uyarma cezası" ile cezalandırılmasına ilişkin İstanbul Barosu Disiplin Kurulu'nun ... tarih ve E:..., K:... sayılı kararı ile bu kararın onanmasına dair Türkiye Barolar Birliği Disiplin Kurulu'nun ... tarih ve E:...
 
 ## Danıştay 4. D. 2023/13487 E., 2024/2471 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066159100)
 
 İlk Derece Mahkemesi kararının özeti: Danıştay bozma kararı üzerine İdare Mahkemesince verilen kararda; uyuşmazlığa konu … sayılı parsel önünde bulunan 232,73 m²'lik taşınmazın davacı tarafından fuzulen işgal edilmesi nedeniyle 22/06/2010-18/06/2015 tarihleri arasındaki dönem için 104.905,56-TL tutarlı ecrimisil tahakkukuna ilişkin ihbarnamelerin iptali istemiyle açılan davada, Mahkemelerince verilen … tarih ve E:…, K:… sayılı kararla; bilirkişi raporu doğrultusunda 2010 yılı için 26,84 TL/m² birim bedeli üzerinden yapılan hesaplama neticesinde dava konusu işlemin kısmen iptaline, kısmen davanın reddine hükmedildiği, kararın iptale ilişkin kısmına karşı davalı idare tarafından yapılan istinaf başvurusunun da … Bölge İdare Mahkemesi ...
 
@@ -157,6 +173,8 @@ Temyize konu kararın vekalet ücretine ilişkin kısmının "Mahkememizin önce
 
 ## Danıştay 7. D. 2023/2367 E., 2024/2447 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1079480500)
+
 Dosyanın incelenmesinden, mahrum kalınan tutarın yasal faiziyle iadesi istemi yönünden davanın incelenmeksizin reddine karar verilmesine rağmen yargılama giderleri üzerinde bırakılarak davalı idare lehine vekalet ücretine hükmedilmediği anlaşıldığından, karar tarihi itibarıyla yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca davalı idare lehine duruşmasız işler için maktu vekalet ücreti olan 5.500,00 TL vekalet ücretine hükmedilmesi ve haklılık durumuna göre takdir edilen 79,25 TL yargılama giderinin davacı üzerinde bırakılması gerekmektedir.
 
 …
@@ -164,6 +182,8 @@ Dosyanın incelenmesinden, mahrum kalınan tutarın yasal faiziyle iadesi istemi
 … Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının, vekalet ücreti ve yargılama giderlerine ilişkin hüküm fıkrasına, ''karar tarihi itibarıyla yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca 5.500,00 TL avukatlık ücretinin davacıdan alınarak davalı idareye verilmesine ve haklılık durumuna göre takdir edilen 79,25 TL yargılama giderinin davacı üzerinde bırakılmasına" ibaresinin eklenmesi suretiyle DÜZELTİLEREK ONANMASINA …
 
 ## Danıştay 2. D. 2021/9104 E., 2024/2330 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085123500)
 
 İlk Derece Mahkemesi Kararının Özeti : .... İdare Mahkemesinin temyize konu kararıyla; davacının silahıyla dikkatsizlik, tedbirsizlik veya ihmal sonucu kendisini yaraladığının sabit olduğunun yapılan disiplin soruşturmasıyla ortaya konulması üzerine Emniyet Teşkilatı Disiplin Tüzüğü'nün Ek 6. maddesi uyarınca verilen 10 ay kısa süreli durdurma cezasında hukuka aykırılık görülmediği gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -185,6 +205,8 @@ DAVALI İDARENİN TEMYİZ İSTEMİNİN KABULÜ ile ... İdare Mahkemesince veril
 
 ## Danıştay 7. D. 2022/2939 E., 2024/1856 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076333500)
+
 Dosyanın incelenmesinden, dava konusu işlemin 22.664,74 TL'yi aşan kısmının iptal edilmesine ve anılan tutara kadarki kısmı yönünden ise, davanın reddine karar verilmesine rağmen davacı ve davalı idare hakkında vekalet ücretine hükmedilmediği anlaşıldığından, karar tarihi itibarıyla yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca taraflar lehine duruşmalı işler için maktu vekalet ücreti olan 3.675,00 TL vekalet ücretine hükmedilmesi gerekmektedir.
 
 …
@@ -192,6 +214,8 @@ Dosyanın incelenmesinden, dava konusu işlemin 22.664,74 TL'yi aşan kısmını
 2\. ... Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ... tarih ve E:..., K:... sayılı kararından, "ilk derece mahkemesince davacı vekili lehine vekalet ücretine hükmedildiğinden tekrar vekalet ücretine hükmedilmesine yer olmadığına" dair hüküm fıkrasının çıkartılarak yerine ''karar tarihi itibarıyla yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca ... TL avukatlık ücretinin davacı ve davalıdan alınarak karşı tarafa verilmesine" ibaresi ile "492 sayılı Harçlar Kanunu'na ekli (3) sayılı tarife uyarınca binde 4,55 oranında ve ... TL'den az olmamak üzere nispi karar harcının davacıdan tahsiline" ibaresinin eklenmesi suretiyle temyize konu kararın DÜZELTİLEREK ONANMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/7 E., 2024/1325 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140317300)
 
 Davacı hakkında fetö/pdy silahlı terör örgütü üyeliği iddiasıyla düzenlenen iddianamede yer verilen tespitler ve kamu davası açılmış olması yönünden, davacı hakkında FETÖ/PDY silahlı terör örgütü üyeliği iddiasıyla düzenlenen iddianamede yer verilen davacıdan ele geçirilen dijital materyaller üzerinde yapılan inceleme neticesinde kakaotalk uygulamasını kullandığına yönelik veriler bulunmuş olmasına dair tespitin ve davacı hakkında kamu davası açılmış olmasının, davacının anılan örgütle iltisak ve irtibatını ortaya koyan deliller olarak kabulüne olanak bulunmadığı, …
 
@@ -205,6 +229,8 @@ Davalı idare tarafından, savunma verilmemiştir.
 
 ## Danıştay 8. D. 2022/2092 E., 2024/1250 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066537100)
+
 Davacı tarafından, bu defa 2022 yılı Tarifesinin hazırlık çalışmalarına başlanıldığı süreçte hem Türkiye Barolar Birliğine hem de Adalet Bakanlığına 01.09.2021 tarihli başvuruları ile yukarıda belirtilen hususların Tarife çalışmaları kapsamında dikkate alınması ve 2022 yılı Tarifesinin belirtilen hususlara uygun olarak düzenlenmesi talebinde bulunulmuştur.
 
 …
@@ -217,6 +243,8 @@ Yukarıda yer verilen 1136 sayılı Kanunun 168. maddesinden de anlaşılacağı
 
 ## Danıştay 13. D. 2019/4357 E., 2024/756 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055126500)
+
 Bu durumda, anlaşmazlığın, davanın konusuz kalması nedeniyle dosyanın tekemmül tarihinden önce giderilmiş olduğu anlaşıldığından, davalı idare aleyhine Avukatlık Asgari Ücret Tarifesi'nin 6. maddesi gereğince tarifede belirlenen ücretin yarısı tutarında vekâlet ücretine hükmedilmesi gerekirken, vekâlet ücretinin tamamına hükmedilmiş olmasında usûl hükümlerine uygunluk bulunmamaktadır.
 
 Bu itibarla, Bölge İdare Mahkemesi kararının hüküm fıkrasına, "ilk derece Mahkemesi kararındaki 'yürürlükteki AAÜT uyarınca belirlenen 1.090,00-TL avukatlık ücretinin davalı idareden alınarak davacıya verilmesine' ibaresinin, 'yürürlükteki Avukatlık Asgari Ücret Tarifesi uyarınca takdir edilen 545,00-TL vekâlet ücretinin davalı idareden alınarak davacıya verilmesine' şeklinde düzeltilmesine" ibaresi eklenmesi gerekmektedir.
@@ -226,6 +254,8 @@ Bu itibarla, Bölge İdare Mahkemesi kararının hüküm fıkrasına, "ilk derec
 Konusu kalmayan dava hakkında karar verilmesine yer olmadığına ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun reddi yolundaki … Bölge İdare Mahkemesi ... İdari Dava Dairesi'nin … tarih ve E:…, K:… sayılı temyize konu kararının hüküm fıkrasının 2577 sayılı Kanun'un 49. maddesinin 1. fıkrasının (b) bendi uyarınca, "ilk derece mahkemesi kararındaki 'yürürlükteki AAÜT uyarınca belirlenen 1.090,00-TL avukatlık ücretinin davalı idareden alınarak davacıya verilmesine' ibaresinin, 'yürürlükteki Avukatlık Asgari Ücret Tarifesi uyarınca takdir edilen 545,00-TL vekâlet ücretinin davalı idareden alınarak davacıya verilmesine' şeklinde düzeltilmesine" ibaresi eklenmek suretiyle DÜZELTİLEREK ONANMASINA …
 
 ## Danıştay 9. D. 2023/2637 E., 2024/650 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1062115400)
 
 Dava konusu istem: Davacı şirket adına düzenlenen … tarih ve … sayılı ödeme emrinin iptali istemine ilişkindir.
 

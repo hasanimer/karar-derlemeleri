@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2026/351 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198468700)
+
 Davalı vekili cevap dilekçesinde özetle;
 20 Mart 2019 tarihinde gerçekleşen olağan genel kurulda toplam 11 madde ile belirlenen gündemin yasaya uygun olarak toplantı öncesinde taahhütlü posta yolu ile tüm üyelere gönderildiğini, yapılan Olağan Genel Kurula 588 adet üyeden 151 adet üyenin asaleten, 107 adet üyenin de vekaleten katıldığını, toplam genel kurula katılan üye sayısı 258 olmakla yasanın aradığı toplantı yeter sayısına ulaşılarak genel kurulun gerçekleştirildiğini, 1163 Sayılı Kooperatifler Kanunun 53. maddesine göre genel kurul kararının iptali istemi ile dava açılmasının ilk şartının toplantıda alınan karara muhalefetin tutanağa geçirilmesi olduğunu, gündemde yer alan 8. maddeye muhalif olduğunu Divan Başkanlığına hitaben yazılı dilekçesi ile bildiren davacı ...'ın toplantı sonunda genel kurulu izlemekle görevli hükümet komiserleri nezdinde yüksek sesle çağrılıp telefonla aranmasına rağmen toplantı mahallinde olmadığı tespit edildiğinden toplantı tutanağında muhalefet şerhinin bulunmadığını, bu durumda davacı ... yönünden davanın reddi gerektiğini, 20.03.2019 tarihli genel kurulda kabul edilen 8. maddenin tamamen aynı sözleşmenin, aynı konunun müzakere edilmesi olduğunu, aynı hususu bizzat kendilerinin
 yönetimde olduğu 2017 döneminde genel kurula sunduklarını, yapılan 2017 yılı genel kurul toplantı tutanağında görüleceği üzere aynı hususun bizzat yönetim kurulu olarak kendilerinin gündeme alarak toplantı da gündem maddesi olarak görüştüklerini, dava konusu yaptıkları hususun daha önce bizzat kendilerince teklif edilmesi nedeniyle davacıların bu durumu aslında kabul ettiklerini, ortaklar aleyhine sebepsiz zenginleşmeye yol açacak ortak iradesi dışında bir karar alınmadığını, taraflar arasındaki 14.12.2010 tarihli Düzenleme Şeklinde Arsa Payı Karşılığı Kat Yapım Sözleşmesi ile adi yazılı şekilde 14.12.2010 tarihinde tanzim olunan noterden tasdik edilen Düzenleme Şeklinde Arsa Payı Karşılığı Kat Yapım Sözleşmesine Ek Sözleşme ile müteahhit ... tarafından...
@@ -40,6 +42,8 @@ Dava konusu genel kurul kararına ilişkin 8 nolu gündem maddesinde belirtilen 
 Bu sebeple, dava konusu genel kurulda alınan gündemin 8. Maddesine ilişkin kararın iptal edilmesi gerekirken mahkemece yazılı şekilde karar tesisi yerinde değildir.
 
 ## İstanbul BAM 45. HD 2025/1413 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185706100)
 
 Davacı vekili ihtiyati tedbir talepli dilekçesi ile ; Davalı kooperatifin 07.05.2025 tarihli Genel Kurul toplantısında alınan 10, 11 ve 13 numaralı gündem maddelerindeki kararların öncelikle usul ve yasaya aykırı olması nedeniyle mutlak butlanla yok hükmünde sayılmasına ve butlanının tespiti veya iptali istemli dava açtıklarını, 07.05.2025 tarihli Genel Kurul Toplantısı'nda alınan tüm kararların yürütülmelerinin durdurulması şeklinde tedbir kararı verilmesini talep etmiştir.Mahkemenin 09/10/2025 tarihli ara kararı ile;
 "...07.05.2025 tarihli Genel Kurul Toplantısı'nda alınan tüm kararların yürütülmelerinin durdurulması için tedbir kararı verilmesini talep etmiş ise de; ihtiyati tedbir kararı verebilmek için hâkimin somut sebep göstermesi ve ihtiyati tedbir kararının haklılığını ortaya koyacak delil değerlendirmesi yapması ve yaklaşık ispat ölçüsüne yaklaşması gerekli olup haklılık konusunda yaklaşık ispat ölçüsü kriterine uyulmadığı, davanın niteliği gereği konunun yargılamayı gerektirdiği, dosyada henüz bilirkişi raporu alınmadığı, taraflarca açılan davalarla da bu dava bakımından bilirkişi kurulu tarafından etkisi irdelenmediği, davanın esasını çözer mahiyette tedbir kararı verilemeyeceği" gerekçesiyle ihtiyati tedbin talebinin reddine karar verilmiştir.Verilen karara karşı davacı vekilince istinaf edilmiş olup istinaf nedeni olarak;
@@ -61,6 +65,8 @@ Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi
 
 ## Ankara BAM 27. HD 2025/1329 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185325500)
+
 Davacı vekili: Taraflar arasında akdedilen dava dilekçesi ekinde sunulan Ankara 50.
 
 …
@@ -80,6 +86,8 @@ davasının ve davacı tarafça ispatlanamayan alacak davasının ayrı ayrı re
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 17. HD 2025/1208 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173645000)
 
 Davalı vekili cevap dilekçesinde; müvekkili kooperatifin 1991 tarihinde üzerinde bulunduğu gayrimenkulün o dönem ki sahipleri tarafından kurulduğunu, kooperatifin 4 blok olmak üzere 160 bağımsız bölümden oluştuğunu, uzun süre arsa sahipleri tarafından kooperatif yöneticiliği yapıldığını, akabinde arsa sahipleri tarafından kooperatifin kendilerine borçlandırılarak yönetimin kooperatif üyelerine terkedildiğini, eski arsa sahipleri lehine olan ipoteklerin terkini için bir kısım yargılamanın aleyhe sonuçlandığını, bir kısmının da halen devam ettiğini, müvekkili kooperatifin uzun süre sadece kağıt üzerinde yönetildiğini, olağan genel kurullarının dahi düzenli yapılmadığını ve tasfiye sürecine girdiğini, yeni yönetimin gayrimenkul üzerindeki ipotekler ile iskan alınması için yapılması gereken iş ve işlemlere ilişkin yaptığı çalışmada 2015 tarihi itibariyle üye başına ortalama 80.000,00 TL masraf çıkacağını öngördüğünü, sitenin kentsel dönüşüm çerçevesinde yenilenmesi halinde hem mülklerin değer kazanacağı, hem imar problemlerinin çözüleceği, hem de ipotek borçlarından kurtulma ihtimalinin olduğu düşüncesi ile üyelerin de onay vermesi üzerine bu çerçevede dava dışı ... firması ile anlaşma
 sağlandığını, bu safhaya kadar herhangi bir talebi olmayan davacının, inşaat şirketi tarafından projenin onaylatılmasını müteakip daha önceden site içinde kalan ve dükkan olarak bir değer ifade etmeyen bağımsız bölümüne karşılık yeni projede caddeye tam cepheli yeni iş yerlerinden birini talep ettiğini, bunun iyiniyetli olmadığını, ayrıca bu aşamaya kadar yapılan olağan ve olağanüstü toplantılarda davacının herhangi bir itirazı olmadığı gibi alınan kararların iptali yönelik bir başvurusunun da bulunmadığını, inşaat firması ile yapılan anlaşma uyarınca üyelerin daha büyük ve daha değerli bağımsız bölümlere sahip olacağını ve üyelerin ipoteklerden kaynaklı ödenmesi gereken yaklaşık 80.000,00 TL'den kurtarıldığını, yeni yönetimin oluşup kooperatif tasfiye halinden döndürüldükten sonra toplanan aidatlarda işyeri olması sebebiyle davacıdan daha yüksek bir aidat istenmediğini belirterek davanın reddine karar verilmesini savunmuştur.

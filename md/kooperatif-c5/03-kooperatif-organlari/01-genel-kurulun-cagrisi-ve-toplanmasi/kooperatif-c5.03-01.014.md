@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2024/857 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051038500)
+
 Dava, kooperatif genel kurul kararının iptali istemine ilişkindir.
 
 …
@@ -41,10 +43,14 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı ... vekilinin
 
 ## İstanbul BAM 17. HD 2024/451 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020614200)
+
 Bir kısım kararlarının iptalinin ortaklar tarafından istenebilmesi için, ortağın kararın alındığı genel kurulda bizzat veya temsilci aracılığıyla hazır bulunması, anılan kararlara muhalif kalması ve muhalefetini gerekçeli olarak tutanağa yazdırması zorunludur. Yasının hükmü emredici nitelikte olduğundan, olumsuz oy kullanmakla beraber, ayrıca muhalefet şerhinin tutanağa geçirilmesi de dava şartlarındadır. Genel kurul toplantısı için yapılan çağrıya uyarak genel kurula katılan ortağın iptal davası açabilmesi için genel kurulca alınan kararlara ret oyu vermesi ve ret oyu verdiğini genel kurul tutanağına yazdırması gerekir. Görüşmeler sırasında yapılan eleştiri muhalefet şerhi sayılmaz. Anılan yasa maddesinin aradığı muhalefet gündeme ve görüşmeye değil, oylama sonucuna ilişkin olarak yapılması gerekir. Genel kurul kararlarına peşinen muhalefet dava hakkı vermez (Mahmut Coşkun, Kooperatifler Hukuku, 2019 baskı, sh 767) Bir karara karşı olan ve dava açmayı düşünen ortak, muhalif olduğu kararın altına veya tutanağın sonuna gerekçeli olarak muhalefetini yazdırmak için talepte bulunmak suretiyle muhalefetin tutanağa geçirilmesini sağlamalıdır.
 Somut olayda, davacılar ve birleşen dosya davacısı, Divan Heyetinin seçimine ilişkin gündemin 2. maddesinde gündemin 4-5-6-7-8-9-10-11-12-13 maddelerine ilişkin dilekçe sunmuşlardır. Henüz iptali talep edilen maddeler görüşülmeden, verilebilecek muhtemel kararlara peşinen muhalefet ortağa dava açma hakkı vermez. Bu nedenle davanın ve birleşen davanın usulden reddine karar verilmesinde isabetsizlik görülmemiştir. 3-Bunun yanında birleşen dosya davacısı gündemin ve toplantı çağırısının kendisine usulüne uygun tebliğ edilmediğini belirterek genel kurul kararlarının iptalini talep etmişse de, davacının genel kurul toplantısına çağrıldığı, Yargıtay 11. HD'nin 14/04/2003 tarih ve 2002/11407;
 
 ## İstanbul BAM 45. HD 2024/381 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014814300)
 
 Dava kooperatif genel kurul kararının iptali istemine ilişkindir.
 
@@ -63,6 +69,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın isti
 
 ## İstanbul BAM 45. HD 2024/335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008958800)
+
 26/06/2011 tarihli genel kurulda alınan kararlar yönünden; ortaklar defterine kayıtlı ortak sayısının 2255, toplantı nisabının ise bu sayının 1/4'ü olan 564 olduğu, toplantıya 306 ortak asaleten, 597 ortak vekaleten olmak üzere toplam 903 ortağın katıldığı, toplantı nisabının sağlandığı, mahkemece butlan kararı verilen 8 nci maddenin yönetim ve denetim kurulu üyelerinin seçimlerine ilişkin olduğu, 1163 sayılı Kanunun 48 nci maddesinde her ortağın en fazla 1 ortağı temsilen oy kullanabileceği düzenlendiğinden yönetim ve denetim kurulu üyelerinin seçimlerinde toplantıya asaleten katılan ortak sayısı kadar vekaleten temsilin mümkün olduğu ve toplantıya asaleten katılan ortak sayısı 306 olduğundan 306 X 2 = 612 olarak hesap edildiği, bu sayı 1163 sayılı Kanunun 45/3 ncü maddesinde öngörülen toplantı nisabı olan 564 (kooperatifin toplam ortak sayısı olan 2255'in 1/4'ü) ortak sayısından fazla olduğu için toplantı nisabının sağlandığı, toplam kullanılabilecek oy sayısı 612 olarak hesap edildiğinden bu sayısının salt çoğunluğu olan 307 oyun nazara alınması gerektiği, yönetim ve denetim kurulu üyeleri 309 oyla seçildiklerinden 8 no.lu gündem maddesinin gerek toplantı gerekse karar yeter
 sayısı bakımından emredici kanun hükümlerine aykırılık teşkil etmediği,30/06/2013 tarihli genel kurulda alınan kararlar yönünden; ortaklar defterinde ortak sayısının 2202, toplantı nisabının ise bu sayının 1/4'ü olan 551 olduğu, toplantıya 164 ortak asaleten 593 ortak vekaleten olmak üzere toplam 757 ortak katıldığı, toplantı nisabının sağlandığı, mahkemece butlan kararı verilen 8 nci maddenin yönetim ve denetim kurulu üyelerinin seçimlerine ilişkin olduğu, 1163 sayılı Kanunun 48 nci maddesinde her ortağın en fazla 1 ortağı temsilen oy kullanabileceği düzenlendiğinden yönetim ve denetim kurulu üyelerinin seçimlerinde toplantıya asaleten katılan ortak sayısı kadar vekaleten temsilin mümkün olduğu ve toplantıya asaleten katılan ortak sayısı 164 olduğundan 164 X 2 = 328 olarak hesap edildiği, bu sayı 1163 sayılı Kanunun 45/3 ncü maddesinde öngörülen toplantı nisabı olan 551 (kooperatifin toplam ortak sayısı olan 2202'in 1/4'ü) ortak sayısının altında kaldığı, Yargıtay 23.
 
@@ -77,6 +85,8 @@ Dava …
 
 ## İstanbul BAM 45. HD 2024/333 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016771100)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " ...Davalı kooperatifin ana sözleşme hükümleri incelendiğinde ise Ana Sözleşmenin 33.maddesinde toplantı nisabının kayıtlı ortakların en az 1/4'ü olarak kabul edildiği, Sözleşmenin 87 maddesinde ise "Tasfiye kurulunun görevleri, tasfiyenin yürütülmesi" başlığı altında 9.bentte gayrımenkul satışının görüşüleceği toplantılar hariç olmak üzere tasfiye süresince yapılacak genel kurul toplantılarında toplantı nisabının aranmayacağının düzenlendiği anlaşılmıştır.
 
 …
@@ -90,6 +100,8 @@ Sayılı ilamında ifade edildiği gibi "Genel kurul kararlarında hükümsüzl�
 veya kanunî şeklin eksikliği sebebiyle hukukî işlem şeklen meydana gelememektedir. Dolayısıyla butlanda hukukî işlemin meydana gelmesi için gerekli olan içerik unsurları vardır; fakat hukuk düzeni bu içerik bakımından amaçlanan sonuçların meydana gelmesini kesinlikle reddetmektedir. Yoklukta ise hukukî işlem için gerekli olan içerik şekli bakımdan dâhi meydana gelmiş değildir (Tekinay, S. Sulhi/Akman, Servet/Burcuoğlu, Haluk/Altop, Atilla: Tekinay Borçlar Hukuku Genel Hükümler, İstanbul, 1993, s. 378).Anonim şirketlerde genel kurul kararlarının hükümsüzlük hâllerinden iptal edilebilirlik ise TTK’nın 445. maddesinde ayrıntılı olarak düzenlenmiştir. Anılan madde gereğince kanun veya esas sözleşme hükümlerine ve özellikle dürüstlük kuralına aykırı olan genel kurul kararları aleyhine, karar tarihinden itibaren üç ay içinde şirket merkezinin bulunduğu yerdeki asliye ticaret mahkemesinde iptal davası açılabilecektir. İptal davasına konu bir genel kurul kararı, şekil veya içeriği bakımından sakat olsa bile iptaline dair hüküm kesinleşinceye kadar geçerli bir karar olarak kabul edilir. Süresinde ve usulüne uygun olarak açılan bir iptal davasında verilen iptal kararı kesinleşirse …
 
 ## İstanbul BAM 17. HD 2024/212 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002367800)
 
 Dava, kooperatif genel kurulunda alınan kararın iptali istemine ilişkindir.
 
@@ -109,6 +121,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere, 1-Davacılar vekilinin is
 
 ## İstanbul BAM 45. HD 2024/207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004561200)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, hükme esas alınan bilirkişi raporu doğrultusunda davalının kooperatif üyeliği devam ettiğinden kooperatifler kanunu gereğince ortaklıktan ayrılması kesinleşinceye kadar ki borçlarını davacı üst birliğe ödemekle yükümlü olduğu gerekçesiyle davanın kabulü ile 87.406,87-TL'nin takipten itibaren asıl alacağa işleyecek aylık %1 gecikme faizi ve takip giderleri ile birlikte tahsiline imkan verecek tarzda davalının Bakırköy ...İcra Müdürlüğünün ... Esas sayılı takip dosyasına itirazın iptali ile takibin bu miktarlar yönünden devamına, alacak likit olduğundan İİK 67/2 uyarınca asıl alacağın %20'si oranında icra inkar tazminatı verilmesine karar verilmiştir.
 
 …
@@ -125,6 +139,8 @@ Davacı üst birliğin 31.01.2015 tarihli Olağan Genel Kurulunda alınan 11 nol
 Dosya kapsamına göre söz konusu kararların iptaline ilişkin somut delil sunulmadığı, genel kurulda alınan gecikime faizinin, TBK'nın 120. maddesine göre belirlenen temerrüt faiz oranını aşmadığı anlaşılmakla davacı üst birliğin, davalı kooperatif için belirlenen, 2015 ve 2016 yılı için aylık 300,00 TL + 3.136 x 1,5 = 5.004,00 TL aidat bedel olmak üzere 15 ay için tespit edilen 75.060,00 TL aidat bedeli ile hesaplanan 12.346,87 TL gecikme faizini talep etme hakkı bulunmaktadır.
 
 ## İstanbul BAM 17. HD 2024/142 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994851200)
 
 Buna göre, genel kurul toplantısına 253 ortak katıldığından söz konusu kararın alınması için en az 128 ortağın olumlu oyunun bulunması gerekirken 89 kabul oyu ile alının karar, karar nisabına ilişkin Kanun ve ana sözleşmede belirtilen emredici hükümlere aykırı olarak alınmıştır. Bu durumda alınan karar yok hükmünde olduğundan, buna yönelik açılan davada, genel kurulda karara karşı muhalefette bulunma şartı aranmayacağı gibi davanın, bir aylık hak düşürücü süre içinde açılması da zorunlu değildir. Öte yandan, dava konusu genel kurul kararının yok hükmünde olması sebebiyle, kararın yok hükmünde olduğunun tespitine karar verilmesi gerekirken Mahkemece, öngörülen nisapla alınmadığı belirlenmiş olmasına rağmen dava konusu genel kurul kararının iptaline karar verilmesi doğru görülmemiştir (aynı yönde Yargıtay 23. Hukuk Dairesinin 2016/726 Esas 2017/1453 Karar sayılı ilamı).
 Açıklanan sebeplerle, davalının istinaf başvurusunun kabulü ile, yeniden yargılama yapılmasına gerek olmadığından, HMK'nın 353/1.b.2 bendi gereğince ilk derece mahkemesi kararının kaldırılmasına, yeniden esas hakkında davalı kooperatifin 05/06/2016 tarihli genel kurulunun 13 no'lu gündem maddesinde alınan kararın yok hükmünde olduğunun tespitine dair aşağıdaki şekilde hüküm kurulmuştur.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2026/667 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205690900)
+
 A.Ş.”, borçlu “....ŞTİ...” adlarına düzenlenmiş, her biri “25/07/2019” düzenleme tarihli; 05/02/2020” tediye tarihli, “3450/Üçbindörtyüzelli Euro” meblağlı, 05/03/2020” tediye tarihli,“3450/Üçbindörtyüzelli Euro” meblağlı, 05/04/2020” tediye tarihli, “3537/Üçbinbeşyüzotuzyedi Euro” meblağlı, senet asıllarında “....ŞTİ...” içerikli kaşe izleri üzerinde atılı bulunan borçlu imzalarının davacı ...'nın eli ürünü olduğu sonucuna varılmış, İnceleme konusu senet asıllarında “...ŞTİ...” içerikli kaşe izlerinin açığında bulunan “4” harflerine benzer şekiller ile davacı ...'nın referans imzaları aralarında genel şekil, imza yolu ve karşılaştırmalı incelemelerde esas alınan diğer kriterler (eğim ve genel istikamet durumu hariç) bakımından aynı elden çıktıklarını gösterir nitelikte uyum unsurlarının saptanmadığı beyan edilmiştir. 6102 sayılı TTK'nın m. 39/1 uyarınca ticari işletmeleri ile ilgili işlemleri ticari unvanları ile yapmak ve imzalarını unvanın altına atmak zorundadır. Limited şirketin “imzası” temsilcilerinin imzasıdır.
 Temsil yetkisi, limited şirketin ticari unvanı altına, imzaya yetkili kişi/ kişilerin imzalarını atması yoluyla kullanılır.Aval, 6102 sayılı Türk Ticaret Kanunu’nun (TTK) 700. maddesine göre poliçede yazılı bulunan borcun kısmen veya tamamen teminat altına alınmasını sağlayan bir nevi kefalettir. Bu kefaleti veren şahsa, aval veren denir (Bozer A. / Göle C.: Kıymetli Evrak Hukuku, Ankara 2017, s. 161). Avalin ne şekilde verileceği TTK’nın 701/1 maddesinde açıklanmıştır. Buna göre aval şerhi, ancak poliçe veya alonj üzerine yazılmasıyla mümkün olur. ..."... içindir" veya bununla eş anlamlı başka bir ibareyle ifade edilir ve aval veren kişi tarafından imzalanır (TTK. m. 701/2). Kambiyo senedinden doğan sorumluluğun temini amacıyla, doğal olarak bu teminatın esas alacakla birlikte devredilmesini gerektirir; kambiyo senedini ciro yoluyla devralacak kimsenin de bunu görebilmesi lazımdır (Sengir, T.: Aval Hukuku, Ankara 1967, s.10). Kambiyo senedi dışında verilmiş bir teminatın, aval olarak nitelendirilmesi mümkün değildir. TTK’nın 700/2. maddesine göre aval, üçüncü bir kişi veya poliçede imzası bulunan başka bir kişi tarafından da verilebilir.
 
@@ -54,6 +56,8 @@ yönlere ilişkin istinaf itirazları yerinde görülmemiştir.
 
 ## Ankara BAM 21. HD 2026/609 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209615300)
+
 Davalı vekili cevap dilekçesinde özetle; kefilin sadece kendi temerrüdünün hukuki sonuçları ve kefalet limiti ile sorumlu olduğunu, asıl borçlu ... A.Ş'nin birden fazla GKS imzaladığını, ancak kefil olan davalıların hangi mektuba kefil olduklarının açıkça belirtilmemiş olduğunu, kefilin sadece imzaladığı GKS'ye istinaden geri ödemesi yapılmamış kredilerden sorumlu olduğunu, davacı bankanın risk altında olmadığını, teminat mektuplarının geçerlilik sürelerinin sona erdiğini belirterek davanın reddini talep etmiştir.
 
 …
@@ -76,6 +80,8 @@ Taraf vekillerinin istinaf başvurularının HMK'nın 353/(1)-b.1 maddesi gereğ
 
 ## İstanbul BAM 12. HD 2026/524 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205032400)
+
 TBK'nın 583/1 maddesine göre; "kefalet sözleşmesi, yazılı şekilde yapılmadıkça ve kefilin sorumlu olacağı azamî miktar ile kefalet tarihi belirtilmedikçe geçerli olmaz. Kefilin, sorumlu olduğu azamî miktarı, kefalet tarihini ve müteselsil kefil olması durumunda, bu sıfatla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girdiğini kefalet sözleşmesinde kendi el yazısıyla belirtmesi şarttır". Somut olayda kefalet sözleşmesinde kefilin sorumlu olacağı azamî miktar ile kefalet tarihinin gösterildiği, kefilin sorumlu olduğu azamî miktarın, kefalet tarihinin kendi el yazısıyla belirtildiği, davalı kefillerin asıl borçlu şirketin yönetici ve ortakları olduğu anlaşıldığından kefaletin geçerliliği için eş rızasına gerek bulunmadığı anlaşılmakla TBK'nın 583 ve 584 maddesinde kefaletin geçerliliği için öngörülen koşullar gerçekleşmiştir. Buna karşılık davalı kefillerin sözleşmede müteselsil kefil sıfatıyla yükümlülük altına girdiğine dair el yazıları bulunmamaktadır. Askine sözleşmeyi adi kefil sıfatıyla imzalanmışlardır.
 TTK'nın 7/1 maddesinde iki veya daha fazla kişinin, içlerinden yalnız biri veya hepsi için ticari niteliği haiz bir iş dolayısıyla, diğer bir kimseye karşı birlikte borç altına girmesi halinde, kanunda veya sözleşmede aksi öngörülmemişse müteselsilen sorumlu olacakları düzenlenmiştir. Dava konusu kredi sözleşmesinin incelenmesinde ise davalı kefillerin açıkça adi kefil oldukları yazılıdır. Bu durumda davalı kefillerin sorumluluğunun adi kefalet hükümlerine göre değerlendirilmesi gerekmektedir. 6098 sayılı Borçlar Kanunu'nun 585. maddesi adi kefalete ilişkin hükümleri düzenlemiş olup, bu madde hükmüne göre "adi kefalette alacaklı, borçluya başvurmadıkça, kefili takip edemez" denilmiştir. Doğrudan kefile başvurulacak haller olarak ise borçlu aleyhine yapılan takibin sonucunda kesin aciz belgesi alınması, borçlu aleyhine Türkiye'de takibatın imkansız hale gelmesi veya önemli ölçüde güçleşmesi, borçlunun iflasına karar verilmesi ve borçluya konkortado mehli verilmiş olmasıdır. Hükmün gerekçesinde anılan düzenlemenin emredici niteliğine vurgu yapılmıştır.
 Her ne kadar davacı tarafından asıl borçlu davalı şirketle birlikte davalı kefiller hakkında icra takibi başlatılmışsa da, icra dosyası kapsamından davalı asıl borçlunun Borçlar Kanunu'nun az yukarıda bahsedilen hükmünde belirtilen durumlardan biri içerisinde bulunduğuna dair dosyada bilgi veya belge bulunmamaktadır.Bu halde davalı kefillere takip tarihi itibariyle henüz doğrudan başvuru koşulları gerçekleşmediğinden TBK'nın emredici nitelikteki 585/1. düzenlemesine aykırı olarak karar verilmesi doğru olmamıştır.
@@ -86,6 +92,8 @@ Davalılar vekilinin istinaf başvurusunun kabulüne, İstanbul 9. Asliye Ticare
 
 ## İstanbul BAM 44. HD 2026/456 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202222100)
+
 ŞİRKETİ kaşe izi üzerinde ... adına atılı imza ile ...'nun mukayese imzaları arasında; tersim biçimi, işleklik derecesi, alışkanlıklar, istif, eğim, doğrultu, seyir, hız ve baskı derecesi bakımından uygunluk ve benzerlikler saptandığından söz konusu imzanın ...'nun eli ürünü olduğunu, İnceleme konusu çek ön yüzde keşideci bölümünde atılı imza ve en altta ... isim yazısının sağ tarafındaki imza ile ...'nun mukayese imzaları arasında; tersim biçimi, işleklik derecesi, alışkanlıklar, istif, eğim, doğrultu, seyir, hız ve baskı derecesi bakımından uygunluk ve benzerlikler saptandığından söz konusu imzaların ...'nun eli ürünü olduğunu,Tersim biçimi, işleklik derecesi, alışkanlıklar, istif, eğim, doğrultu, seyir, hız ve baskı derecesi bakımından yapılan incelemede; inceleme konusu çekte ön yüzde atılı olan diğer imzalar ile ..., ...'nun mevcut mukayese imzaları arasında ilgi ve irtibat tespit edilemediğini, İnceleme konusu Muvafakatnamede el yazısı ile yazılmış yazı mevcut olmadığını, İnceleme konusu çek ön yüz en altta "..." isim yazısı ile ...'nun mukayese yazıları arasında; tersim biçimi, işleklik derecesi, alışkanlıklar, istif, eğim, doğrultu, seyir, hız ve baskı derecesi bakımından
 uygunluk ve benzerlikler saptandığından söz konusu yazının ...'nun eli ürünü olduğunu, Çek ön yüzde geri kalan yazıların incelenmesi isteniyor ise ..., ...'nun huzurda inceleme konusu belge kendisine gösterilmeden belge içeriğinin aynı tip harflerle büyük küçük harflere dikkat edilerek dikte suretiyle ve normal yazma hızıyla birçok kez yazdırılması ile elde edilecek tutanakların teminini, ..., ...'nun başka amaçlarla yazmış olduğu samimi yazılarını içerir belgelirin teminin gerektiğini," bildirmiştir. Adli Tıp Kurumunun 07/03/2023 tarihli raporunda özetle; "İnceleme konusu belgede mevcut yazılar ile ...'ın mukayese yazıları arasında; tersim biçimi, işleklik derecesi, alışkanlıklar, istif, eğim, doğrultu, seyir, hız ve baskı derecesi bakımından farklılıklar saptandığından, söz konusu yazıların mevcut mukayese yazılarına kıyasla ...'ın eli ürünü olmadığını" bildirmiştir.Davalı ... A.Ş'nin iflasına ilişkin İstanbul Anadolu 1.
 
@@ -93,6 +101,8 @@ Asliye Ticaret Mahkemesinin 2019598 Esas sayılı dosyasında verilen iflas kara
 İle davacı arasında faktoring sözleşmesi imzalandığı, sözleşmeye göre şirkete teslim edilen çekin 10.04.2018 tarihinde karşılıksız çıktığı çek ödeme aracı olup, karşılıksız çıkan çek nedeniyle temerrüdün gerçekleştiği, ayrıca temerrüt ihtarına gerek kalmadığı, davacının sözleşme gereği, borçlu şirket ve kefiller hakkında icra takibi başlattığı, faktoring sözleşmesinin "VII-Çeşitli Hükümler" başlıklı bölümde yer alan 12.maddesinde; "Faktoring sözleşmesi hükümleri uyarınca ihbara , ihtara gerek olmayan hallerde kefillerin borcu müşteri ile birlikte muaccel hale gelir. Temerrüt için de aynı esaslar geçerli olup VII/7.madde hükmünde kararlaştırılan temerrüt faiz oranı temerrüde düşen kefiller hakkında da uygulanır." hükmüne göre kefillerin de sorumlu oldukları anlaşılmıştır. Faktoring sözleşmesinde temerrüt faiz oranına ilişkin olarak, bu konuda kefiller ... ve ...
 
 ## Ankara BAM 21. HD 2026/444 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205370000)
 
 Davalı vekili cevap dilekçesinde özetle; mahkemenin yetkili ve görevli mahkeme olmadığını, dava dışı ... Grup Besicilik Gıda ve Temizlik Maddeleri Pazarlama Sanayi ve Ticaret A.Ş.
 
@@ -136,6 +146,8 @@ Borçlar Kanunu Mad. 48 ; Kefaletin sıhhati, tahriri şekle riayet etmeğe ve k
 
 ## İstanbul BAM 14. HD 2026/96 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193099500)
+
 Davacı vekili, dava dilekçesinde özetle; müvekkili banka ile kredi ilişkisine giren dava dışı asıl borçlu müflis .... A.Ş. ile imzalanan, davalı ...'nın da müteselsil kefil sıfatı ile imzaladığı genel kredi sözleşmeleri uyarınca asıl borçlu firmaya krediler kullandırıldığı, kullandırılan kredilerden kaynaklanan banka alacağının zamanında ödenmemesi üzerine davalılara ihtarnameler gönderildiği, ihtarnamelerin davalılara tebliğ edilmesine rağmen, verilen süre içerisinde herhangi bir ödeme yapılmamış olduğu, ihtarnameye rağmen yükümlülüklerini yerine getirmeyen davalı/borçlu aleyhine İstanbul Anadolu .... İcra Dairesi'nin ...
 
 …
@@ -154,6 +166,8 @@ Davacı vekili tarafından her ne kadar muhtelif tarihli yazılar üzerinde ince
 HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 3. HD 2025/2853 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183353100)
 
 Davacı vekili dava dilekçesinde özetle; davalılar aleyhine merkezi takip sisteminin ... sayılı dosyasında faturaya dayalı alacağın tahsili yönünden icra takibi başlandığını, borçlu şirketin haksız yere itirazı üzerine takibin durduğunu, takibe konu faturaların, ... no.lu 42.496,45 Tl' lik fatura tüketime ilişkin olup davalılar tarafından 03.12.2021 tarihinde 15.000,00 TL sinin ödendiğini kalan 27.496,45 TL nin takibe konulduğunu, takibe konu ikinci faturanın ... no.lu 64.047,58 TL faturanın da tüketime ilişkin olduğunun bu faturaya ilişkin hiçbir ödeme yapılmadığından tamamının takibe konu edildiğini takibe konu 3.
 

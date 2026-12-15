@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2025/5033 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174341700)
+
 Davacı vekili dava dilekçesinde; müvekkilinin iş sözleşmesini 18.02.2022 tarihinde iş sağlığı ve güvenliği tedbirlerinin alınmaması sebebiyle haklı nedenle feshettiğini, daha sonra dava şartı arabuluculuğa başvurduğunu, işverence kendisine fon parası, kıdem tazminatı ve talep edilen tüm işçilik alacaklarına karşılık olmak üzere 23.297,78 TL teklif edildiğini, teklif edilen miktarın işçinin hakkı olan fon parasından dahi az olduğunu, bu nedenle davacının teklifi reddettiğini, ancak daha sonra annesinin organ nakli ameliyatında organ vermek için testler yaptırdığını, kendisini ve ailesini ilgilendiren bu süreçte acil paraya ihtiyacı olduğu için hakkı olan tazminat ve alacaklarından ciddi şekilde az olan bu teklifi kabul etmek zorunda kaldığını, müvekkilinin zor durumundan kaynaklı olarak teklifi kabul ettiğini, somut olayda aşırı yararlanma (gabin) söz konusu olduğunu, 6098 sayılı Türk Borçlar Kanunu'nun (6098 sayılı Kanun) 28. maddesinde belirtilen aşırı yararlanmanın üç şartının gerçekleştiğini, 1 yıllık hak düşürücü sürenin dolmadığını, davacının kıdem tazminatı ve diğer işçilik alacakları dikkate alındığında aşırı yararlanma olduğunu iddia ederek dava şartı arabuluculuk anlaşma
 belgesi ile dava şartı arabuluculuk (anlaşma) son tutanağının iptaline karar verilmesini talep etmiştir.
 
@@ -44,6 +46,8 @@ Bölge Adliye Mahkemesince, dava konusu anlaşma belgesinin dava şartı arabulu
 
 ## Yargıtay 9. HD 2025/2580 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167399200)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalı nezdinde, 09.09.2008 - 14.01.2022 tarihleri arasında belirsiz süreli iş sözleşmesiyle çalıştığını, davalının iş sözleşmesini feshetmesi sonucunda müvekkiline ihtiyati arabuluculuk teklifinde bulunduğunu, Şanlıurfa Arabuluculuk Bürosunun 2022/19642 No.lu arabuluculuk dosyası kapsamında 14 yıllık çalışmasına karşılık müvekkiline 25.000,00 TL tutarında bir rakamın teklif edildiğini, müvekkilinin ise ekonomik olarak zor durumda olduğu için bu anlaşma belgesini imzaladığını, edimler arasında aşırı dengesizlik bulunduğunu, ayrıca tüm bu sürecin davalı işverenin vekili tarafından yürütüldüğünü, müvekkilinin süreç hakkında yeteri kadar bilgilendirilmediğini iddia ederek işveren-işçi uyuşmazlığı konulu arabuluculuk tutanağının ve anlaşma belgesinin iptaline karar verilmesini talep etmiştir.
 
 …
@@ -59,6 +63,8 @@ Sözleşmenin taraflarından birinin, gabin hukuksal nedenine dayanarak sözleş
 İş hukukunun temel prensibi gereği işçinin işveren karşısında korunması amacıyla hareket etmekle birlikte hassas dengenin de bozulmasından kaçınılarak edimler arasındaki açık oransızlığın, somut olayımızda olduğu gibi "çok ve olağanüstü açık" olduğu anlaşma belgeleri yönünden, 6098 sayılı Kanun'un 28. maddesinde düzenlenen gabin müessesenin unsurlarının gerçekleştiği kabulü ile arabuluculuk anlaşma belgesinin iptaline karar veren mahkeme kararının onanması gerektiği kanaatinde olmamız sebebiyle bozma yönündeki Sayın Çoğunluğun görüşüne katılamıyoruz.
 
 ## Yargıtay 9. HD 2025/2031 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130371100)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalı Şirketin uzun yıllardır çalışanı olduğunu, kamuoyunda Emeklilikte Yaşa Takılanlar (EYT) düzenlemesi olarak bilinen 7438 sayılı Sosyal Sigortalar ve Genel Sağlık Sigortası Kanunu ile 375 Sayılı Kanun Hükmünde Kararnamede Değişiklik Yapılmasına Dair Kanun'dan (7438 sayılı Kanun) yararlanarak emekliliğe suretiyle haklarını alarak işi bırakmak istediğini insan kaynakları birimine ilettiğini, davalı firmanın, davacı gibi bir çok EYT kapsamında çalışanı mevcut olduğunu, normal bir işten ayrılma prosedürü gerçekleştirmek yerine ihtiyari arabuluculuk süreci ile iş sözleşmelerinin feshi yoluna gidildiğini ve davacı gibi bir çok kişinin de hak ettiği ödemeleri noksan gerçekleştirerek haksız kazanç elde ettiğini, ihtiyari arabuluculuk tutanağının imzalanmaması durumunda hakların ödenmeyeceği şeklinde baskı kurulduğunu ve bu baskı ile eksik kıdem tazminatı ödemesi yapıldığını, ihtiyari arabuluculuk sürecinin hukuka aykırı olarak yürütüldüğünü, iradilik ve tarafsızlık ilkesinin ihlal edildiğini, ibra şartlarına uyulmadığını, davacının konu hakkındaki bilgi eksikliğinden ve maddi zorluk içerisinde olmasından istifade edilerek sebepsiz
 zenginleşme yapıldığını ileri sürerek 2023/168204 dosya No.lu ihtiyari arabuluculuk tutanağının iptaline karar verilmesini talep etmiştir.
@@ -82,6 +88,8 @@ tarafsızlığı ve gönüllülük ilkelerine aykırı şekilde yürütüldüğ�
 Dairemiz uygulamasına göre anlaşma belgesinin geçersizliğinin tespiti alacak veya işe iade davasında ön sorun olarak incelenebilmektedir. Bu durumda tespit davası ile elde edilecek hukuki korumanın başka bir yol veya dava ile sağlanabildiği açıktır. Bu durumda davacının anlaşma belgesinin iptali istemiyle ayrı bir dava açmasında güncel hukuki yararının varlığından söz edilemez. Bu nedenle arabuluculuk anlaşma belgesinin iptaline ilişkin açılan davanın hukuki yarar yokluğu nedeniyle usulden reddedilmesi gerekir.
 
 ## Yargıtay 9. HD 2024/14868 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107681700)
 
 İlk Derece Mahkemesince, Bölge Adliye Mahkemesinin ortadan kaldırma kararı doğrultusunda yapılan yargılama sonucunda yukarıda tarih ve sayısı belirtilen kararı ile davanın reddine karar verilmiştir.
 
@@ -107,6 +115,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 10. HD 2024/8622 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101642600)
+
 Davacı vekili dava dilekçesinde özetle; davacının davalı iş yerinde akaryakıt satış görevlisi olarak çalışmaya başladığı, davalı iş yerinde başka bir çalışan tarafından işyerine gelen müşteriye yanlış yakıt ikmal edilmesinden kaynaklı (hakkında tefrik kararı verilen) davalılar ... ve ...'nın müvekkilinin çalıştığı işyerine geldiği, yaşanan tartışma neticesinde ...'nın silahla müvekkilini yaralandığını bu şekilde diz kapağı arka kısmına isabet eden saçmalar nedeniyle iş göremez durumda olduğunu beyanla geçici iş göremezlik devresi için 500 TL, sürekli iş göremezlik devresi için 10.000 TL ve manevi kaybını tazmin için 150.000 TL manevi tazminatın kaza tarihinden faiziyle davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
 Mahkemece dava dilekçesinde davalı olarak gösterilen davalılar ... ve ... hakkındaki davaların iş bu dava dosyasından tefrikine karar verildiği anlaşılmıştır.
@@ -126,6 +136,8 @@ Gabin (aşırı yararlanma) halinde, arabuluculuk tutanağına karşı bağlı o
 İlk Derece Mahkemesi kararının davacı vekilinin temyiz itirazlarının sair yönleri incelenmeksizin BOZULMASINA …
 
 ## Yargıtay 9. HD 2024/2091 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017788700)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; arabuluculuk anlaşma tutanağının iptaline karar verilmiştir.
 
@@ -147,6 +159,8 @@ sosyo-ekonomik anlamda denk durumda olmayan davacının mevcut vaziyeti de dikka
 Temyiz olunan İlk Derece Mahkemesi kararının 6100 ... Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 10. HD 2023/4645 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/951786700)
 
 Davacılar vekili dava dilekçesi ile; murisleri olan ...'ün davalı Radosan Ahşap Dekorasyon şirketinde kapı montaj ustası olarak çalıştığını, bu davalının diğer davalılardan oluşan iş ortaklığı (Ayaz inşaat) 'ndan aldıkları iş kapsamında bina inşaatı işinde çalışırken asansör boşluğuna düşerek vefat ettiğini, davacıların eş, çocuk ve anne olduğunu, davalı Radosan şirketi yetkilisi tarafından arabuluculuk anlaşmasının irade fesadı nedeniyle geçersiz olduğunu, tutanağa konu paranın geri alındığını, davalılardan ...'la yapılan anlaşma sonucu taşınmazın tapu kaydında devir ve tescilinin davalı ... adına gerçekleştirildiğini ancak sigorta şirketi tarafından ödenecek para ile ilgili yükümlülüklerini yerine getirmediğini, kazanın davalıların kusuru nedeniyle meydana geldiğini ileri sürerek davacılar İlknur ve ... için maddi, davacı ... için manevi tazminatın davalılardan müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 

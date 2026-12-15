@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2021/458 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642597700)
+
 Davacı vekili, müvekkilinin Tasfiye Halindeki ... Konut Yapı Kooperatifi tarafından inşa edilen villaların yüklenicisi ve aynı zamanda kooperatif üyesi olduğunu, kooperatifin müvekkili aleyhine açtığı aidat alacağına ilişkin itirazın iptali davası derdestken kooperatifin fesih ve tasfiye edildiğini, müvekkili tarafından 02.06.2016 tarihinde kooperatif aleyhine yüklenici sıfatıyla ...3. Asliye Hukuk Mahkemesinin 2016/269 E sayılı dosyası ile alacak davası açıldığını, müvekkilinin bu davanın yargılaması sırasında kooperatifin sicilden terkin edildiğini öğrendiğini ileri sürerek, kooperatifin ihyasına karar verilmesini talep ve dava etmiştir.Davalı ... davaya cevap vermemiştir.
 
 Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, kooperatifin terkin edildiği tarihte kooperatifin alacaklı olduğu ve halen Yargıtay aşamasında olan bir mahkeme ve icra dosyasının halen derdest bulunduğu, terkin işleminin hatalı ve eksik olduğu, gerçek anlamda bir tasfiyeden söz edilemeyeceği, şirketin ihyasında davacı tarafın hukuki yararının bulunduğu gerekçesiyle davanın kabulüne karar verilmiştir. İlk derece mahkemesi kararına karşı davalılar ..., ... ve ...’nin istinaf kanun yoluna başvurulması üzerine, ...Bölge Adliye Mahkemesi 11.Hukuk Dairesi tarafından, davalı ...
@@ -32,6 +34,8 @@ Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, kooperatifin terkin ed
 Kararın bu şekilde kesinleşmesi halinde ihya edilmiş kooperatif veya şirket aleyhine ihya için yeniden başka bir dava açılacak olması da usul ekonomisine aykırı olduğu gibi ihya edilmiş bir kooperatifin yeniden ihya edilemeyeceğinden açılacak davanın red ile sonuçlanması gerekecektir. Tüm bu hususlar nazara alındığında ihyanın açılan dava ile sınırlı olarak gerçekleştirilmesi tasfiyenin tamamlanması amacına hizmet etmeyeceğinden bu konudaki hüküm doğru olmamıştır. Ancak yapılan yanlışlığın düzeltilmesi yeniden yargılamayı gerektirmediğinden HMK 370/2 maddesi gereğince ... Bölge Adliye Mahkemesi 11. Hukuk Dairesi’nin istinaf başvurusunun esastan reddine ilişkin kararının kaldırılarak ilk derece mahkemesi hükmünün aşağıda yazılı olduğu şekilde düzeltilerek onanmasına karar vermek gerekmiştir.SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı tasfiye memurlarının temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle re’sen ... Bölge Adliye Mahkemesi 11. Hukuk Dairesinin istinaf başvurusunun esastan reddine ilişkin kararının kaldırılarak ilk derece mahkemesi hükmünün 1 numaralı bendinde yer alan " ... 3.
 
 ## Yargıtay 23. HD 2021/286 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631239600)
 
 Davacılar vekili, S.S. ... Arsa Edindirme ve Konut Yapı Kooperatifi'nin 06.01.2019 tarihinde yapılan genel kurul kararlarının tescili için gidilen Ticaret Sicil Müdürlüğünde kooperatifin resen terkin edildiğini öğrendiklerini ileri sürerek, kooperatifin faaliyetine devam edebilmesi için ihyasına karar verilmesini talep ve dava etmişlerdir.
 
@@ -49,6 +53,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz isteminin k
 
 ## Yargıtay 6. HD 2021/87 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700884500)
+
 Davacılar vekili, müvekkilinin ihyasını talep ettiği ....Konut Yapı Kooperatifinde işçi olarak çalışırken 13.06.2008 tarihinde inşaattan düşerek yaralandığını, tazminat istemiyle dava açtığını, dosyada hükmedilen tazminatın davalı kooperatiften tahsiline karar verildiği, ancak kooperatifin infisahı nedeniyle tahsilat yapılamadığını, kooperatifin ihyası için dava açılması gerektiğini ileri sürerek, .... Konut Yapı Kooperatifi'nin ihyasına karar verilmesini talep ve dava etmiştir.
 
 Davalı ... davaya cevap vermemiştir.
@@ -60,6 +66,8 @@ TTK 547/2 maddesi ek tasfiyeden bahsetmekte ancak ek tasfiyenin nelerden ibaret 
 SONUÇ: Yukarıda açıklanan nedenlerle Erzurum Bölge Adliye Mahkemesi 3.Hukuk Dairesinin 30.05.2019 günlü 2018/1257 E., 2019/1158 K. sayılı kararına ilişkin bir kısım davalılar vekilinin tüm temyiz sebeplerinin reddine, kararın re'sen yukarıda yazılı gerekçe ile hüküm kısmından ''Ağrı 1. Asliye Hukuk (İş) Mahkemesi'nin 2010/39 Esas sayılı dosyası ile sınırlı olmak kaydıyla'' cümlesinin çıkartılmasına, kararın düzeltilmiş bu şekliyle ONANMASINA …
 
 ## Yargıtay 11. HD 2020/3246 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/607956200)
 
 Davacı vekili, müvekkilinin Çağan Güvenlik Tem. İnş. Sosyal Hiz.
 
@@ -80,6 +88,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı kurum temsilcisinin temyiz istem
 
 ## Yargıtay 21. HD 2020/3066 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649031700)
+
 Davacı, davalılardan işverenlere ait işyerinde geçen çalışmalarının tespitine karar verilmesini istemiştir.
 
 …
@@ -93,6 +103,8 @@ bulunmadığının araştırılmadığı, bu durumda çalışmanın sürekli mi 
 
 ## Yargıtay 8. HD 2019/11428 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/565553000)
+
 Mahkemece; üçüncü kişiye ait maden işletme ruhsatı ve tanık beyanlarından borçlu şirketin haciz mahallini ve mahcuzları üçüncü kişiden sözleşme ile kiraladığı, bu nedenle menkullerin mülkiyetinin davacıya ait olduğu gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı alacaklı tarafından temyiz edilmiştir.
 
 …
@@ -104,6 +116,8 @@ Bir sermaye şirketi davadan önce tasfiyesini tamamlamış, ticaret sicilinden 
 SONUÇ: Yukarıda açıklanan nedenlerle davalı alacaklı vekilinin temyiz itirazlarının kabulüyle hükmün İİK'nin 366 ve 6100 sayılı HMK'nin Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'un 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 10. HD 2019/6652 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/547005400)
 
 Dava, rücuan tazminat istemine ilişkindir.
 
@@ -123,6 +137,8 @@ SONUÇ : Antalya Bölge Adliye Mahkemesi 9. Hukuk Dairesi kararının HMK’nın
 
 ## Yargıtay 23. HD 2019/4499 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/546503900)
+
 Davacı asiller, üyesi oldukları S.S.Denizkent Konut Yapı Kooperatifinin 5 yıl üst üste genel kurul yapılmadığı gerekçesi ile Keşan Ticaret Sicil Müdürlüğü tarafından resen sicilden terkin edildiğini, kooperatiflerinin son tescilli Genel Kurulunu 19.06.1994 günü yaptıklarını fakat daha sonraki dönemlerde kooperatif arsasının sit alanına alınması sebebiyle faaliyetini yavaşlatarak 25.06.2000 tarihine kadar tescil yapılmadan Genel Kurulların yapıldığını, kooperatifin vergi kayıtlarının devam ettiğini ileri sürerek dava konusu kooperatifin yeniden ihyasına karar verilmesini talep ve dava etmiştir.
 
 Davalılar, davaya cevap vermemiştir.
@@ -138,6 +154,8 @@ S.S. Denizkent Konut Yapı Kooperatifinin mal varlığı bulunduğuna göre tasf
 SONUÇ: Yukarıda açıklanan nedenlerle, davacıların temyiz itirazlarının kabulü ile hükmün, davacılar yararına BOZULMASINA …
 
 ## Yargıtay 21. HD 2019/3529 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514155100)
 
 Davalı kooperatif adına tasfiye memurları ... ve ... vekili cevap dilekçesinde; Hak düşürücü sürenin geçtiği, söz konusu Kooperatifte keşif yapıldığında görüleceği üzere, Kooperatifte sadece 12 tane ev bulunduğunu, yarım kalmış bir Kooperatif olduğunu, evlerin dahi tamamlanmadığını, bağımsız bölüm sahiplerinin kendi çabaları ile bir kısmının tamamlanıp bir kısmının da halen yarım vaziyette kaldığını, sadece üç tanesinde yaşandığını, dolayısıyla Kooperatifin fiilen bir bekçi ihtiyacının olmadığını, Kooperatif bulunduğu ...
 
@@ -162,9 +180,13 @@ G)SONUÇ : Temyiz olunan Bölge Adliye Mahkemesi kararının, yukarıda yazılı
 
 ## Yargıtay 15. HD 2019/836 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/484479900)
+
 10 kasım 2006 tarihli protokolün feshine ilişkin anlaşmanın muvazaalı olduğunu ve gerçek anlamda bir tasfiye olmadığını, fakat davalı firmanın aralarında varılan anlaşmaya aykırı hareket ettiği ileri sürülerek sonuçta davalı tarafça yapılan işler karşılığı fazlaya ilişkin haklar saklı tutularak şimdilik 10.000,00 TL'nin 10.11.2006 tarihinden itibaren ticari faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmesi tedbir talepli olarak talep ve dava etmiş ise de; taraf ve dava ehliyeti HMK 114/d uyarınca dava şartı olup, davacı şirket hakkında UYAP sisteminden yapılan sorgulamada TTK’nın geçici 7. maddesi uyarınca şirketin terkin edildiği anlaşılmaktadır. Davacı veya davalı sıfatıyla devam eden davaları bulunan şirket veya kooperatiflerde bu maddenin uygulanamayacağına dair geçici 7/2. maddesi hükmü uyarınca şirketin ihyası için gerekli işlemlerin ikmali yönünde davacı tarafa süre verilip müteakiben şirketin ihyası sağlanıp gerekçeli kararın tebliği ile temyiz ve cevap süreleri beklenildikten sonra dosyanın Dairemize gönderilmesi için dosyanın mahalline GERİ ÇEVRİLMESİNE, 27.02.2019 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 11. HD 2018/7663 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/477047800)
 
 Davacı vekili, dava dışı Örel Yapı Mim. İnş. Taah.
 
@@ -188,9 +210,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz isteminin kabu
 
 ## Yargıtay 23. HD 2018/3878 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/434084500)
+
 Dairemizin 21.09.2017 tarihli geri çevirme kararı doğrultusunda ...Ticaret Sicil Müdürlüğü'ne yazılan yazılara cevaben davacı kooperatifin 20.03.2015 tarihinde resen sicilden terkin edildiği anlaşılmıştır. Davacı kooperatifin gerekçeli karardan sonra 20.03.2015 tarihinde ticaret sicilinden silinerek tüzel kişiliğinin sona erdiği açıktır, bu tarihten sonra yargılamada herhangi bir usul işlemi yapılmaksızın davacı tarafa kooperatifin ihyası amacıyla süre verilmesi, ihya işlemi yapılıp davada taraf olmasının sağlanmasından sonra işin esasına girilmesi gerekmektedir. Davacı safında yer alan kooperatifin yargılama aşamasında temsil edilmeden davanın sonuçlandırılması mümkün değildir. Dosyanın sürüncemede kalmaması için mahkemece kooperatifin ihyası için bu kez davalılara süre verilmesi, yapılan tebligatta ‘HMK 434. maddesine kıyasen kooperatifin ihyasını sağlamadıkları takdirde temyiz taleplerinin reddedileceğine dair ihtar edilmeleri’ için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir …
 
 ## Yargıtay 10. HD 2018/1896 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/412554500)
 
 Dava, rücuan tazminat istemine ilişkindir.
 
@@ -205,6 +231,8 @@ Eldeki davada ise, davanın 27.11.2011 tarihinde açıldığı davalı ... Konak
 SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/950 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/413506600)
 
 Davacı, davalı kooperatif ile 08.07.2003 tarihinde yapılan sözleşme ile davalı kooperatifin muhasebe işlerinin yürütülmesi için iki yıl süreli anlaşma yaptıklarını, davalı ... Kooperatifinin 21.08.2003 tarihli mektup ile sözleşmenin 31.08.2003 tarihi itibari ile tek taraflı olarak feshettiğini sözleşmenin 1.6 maddesinde "Sözleşmenin müşteri tarafından feshi halinde meslek mensubunun ücretinin tamamı iş sahibine ödenir." hükmü yer aldığını, feshin haksız olduğunu tüm bu nedenlerle 5.750,00 TL’nin sözleşmenin feshedildiği tarihten itibaren işleyecek reeskont faizi ile birlikte davalı taraftan tahsiline karar verilmesini istemiştir.
 
@@ -222,11 +250,15 @@ SONUÇ : Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 21. HD 2018/493 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405784700)
+
 …
 
 ... Ticaret Sicil Müdürlüğünce davalı SS ...Yapı Kooperatifinin 'nin kaydının 09/04/2012 tarihinde ticaret sicilinden silindiği bildirildiğinden kooperatifin ihyasının sağlanması için davacıya uygun süre verilerek ihya edildikten sonra gerekçeli kararın adı geçen davalıya yöntemince tebliğ edilerek temyiz süresi geçtikten sonra ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. (HMK 366.) maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalli mahkemesine GERİ ÇEVRİLMESİNE, 23/01/2018 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 14. HD 2017/5627 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352156800)
 
 Dava, ortaklığın giderilmesi istemine ilişkindir.
 
@@ -246,9 +278,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle bir kısım davalılar vekillerinin tem
 
 ## Yargıtay 23. HD 2017/2717 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/393584800)
+
 1163 sayılı Kooperatifler Kanunu'nun 98. maddesi yollamasıyla 6102 sayılı TTK'nın 539/3. maddeleri uyarınca, tasfiye halindeki kooperatif tüzel kişiliğini davalarda tasfiye memurlarının temsil etmesi gerektiğinden, ihya kararında yeni tasfiye memuru atanmamışsa önceki tasfiye memurunun görevi devam edeceğinden tüzel kişiliğin sona ermesi nedeniyle son bulan vekalet ilişkisi nedeniyle, sunulacak yeni vekaletnamenin dosya arasına alınması; vekaletname sunulamaz ise, gerekçeli karar ile davacı vekilinin temyiz dilekçesinin tasfiye memurlarından ya da koşulları oluştuğunda memur veya müstahdemlerinden birine kooperatif adına tebliği ile işlemeye başlayan temyiz ve temyize cevap süresinin beklenmesi sonucu temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın yerel mahkemesine ikinci kez geri çevrilmesi gerekmiştir.
 
 ## Yargıtay 11. HD 2017/2666 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359266100)
 
 Davacı vekili, asıl ve birleşen davada; müvekkili ile ...'nun ortakları olduğunu, ancak şirketin kısa bir süre ticari faaliyette bulunduğunu ve ilerleyen zamanlarda müvekkilinin diğer ortak ile bir araya gelemediğini, müvekkili tarafından Mahkemesi’nin 2014/104 esas sayılı dosyasında ortaklıktan ayrılma talebi ile dava ikame edildiğini, ancak şirketin sicilden resen terkin edildiğinin anlaşıldığını, bu nedenle müvekkiline şirketin ihyası yönünde dava açmak üzere süre verildiğini ileri sürerek …
 
@@ -265,5 +301,7 @@ Dosya kapsamından, ihyası istenen şirketin, 5174 sayılı Kanunu gereğince m
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazının kabulü ile asıl davada verilen kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2016/5405 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/280667200)
 
 Bu durumda, asıl ve birleşen davalarda davalı tarafa, kooperatifin ihyası için dava açmak üzere yetki ve süre verilmesi, ihyası sağlandıktan sonra, tasfiye haline dönen kooperatifi 1163 sayılı Kanun'un 98. maddesi yollamasıyla 6102 sayılı TTK'nın 539/3. maddesi uyarınca davalarda temsil yetkisi tasfiye memurlarına ait olacağından, tasfiye memurlarınca Av. ...'e vekaletname verilmesi halinde, ilgili vekaletname eklenerek başkaca bir işlem yapılmaksızın dosyanın iadesi, aksi takdirde, gerekçeli kararın ve temyiz başvuru dilekçesinin ".....tüzel kişiliğine tebliğe çıkarılması, Tebligat Kanunu'nun 12 ve 13. maddeleri ile Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik'in 20 ve 21. madde hükümleri uyarınca anılan diğer tasfiye memurlarından ya da koşulları oluştuğunda memur veya müstahdemlerinden birine kooperatif adına tebliği ile işlemeye başlayan temyiz ve cevap süresinin beklenmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.

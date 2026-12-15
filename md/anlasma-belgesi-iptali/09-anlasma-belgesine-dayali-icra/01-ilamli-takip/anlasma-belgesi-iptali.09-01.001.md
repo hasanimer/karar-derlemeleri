@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2023/2210 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885661200)
+
 Özel kanunlarda belirtilen ilam niteliğinde belgelerden biri de 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/2. maddesi gereğince icra edilebilirlik şerhi içeren anlaşma belgesidir. Bir başka deyişle söz konusu belgenin ilam niteliğinde belge sayılmasının koşulu icra edilebilirlik şerhi verilmesidir. Pek tabidir ki; bu durum bahsi geçen şerhi içeren belgenin her koşulda ilamlı takibe konu edileceği anlamına gelmez. Bir başka ifadeyle, ilamlı takibe konu edilmesi halinde yapılacak şikayet üzerine takibin iptaline karar verilemeyeceği sonucuna varılamaz. Zira her mahkeme ilamı da ilamlı takibe konu edilememektedir. Örneğin; eda hükmü içermemesi halinde mahkeme ilamı da ilamlı icra takibine konu edilemez.
 
 …
@@ -28,6 +30,8 @@ Temyiz olunan ... Bölge Adliye Mahkemesi 5. Hukuk Dairesinin 17.5.2022 tarih ve
 
 ## Yargıtay 12. HD 2022/4236 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/769654500)
+
 İpoteğin paraya çevrilmesi yolu ile ilamlı takipte, asıl dosyada borçlu ..... ile birleşen dosyada ipotekli taşınmaz malikinin icra mahkemesine başvurusunda, ... 1. Asliye Ticaret Mahkemesinin 23.12.2019 tarih ve 2018/547 E. - 2019/1065 K. sayılı ilamı ile konkordato projesinin tasdikine karar verildiği, kararda “İİK’nun 308-h maddesi uyarınca rehinli alacaklılar yönünden davacı ile protokol ve benzeri isimlerle anlaşma belgesi imzalayan alacaklılar yönünden ilgili anlaşma belgesi hükümlerine göre, diğer alacaklılar yönünden ise İİK'nun 308-h maddesinin 4. bendi gereği konkordato projesi kapsamında kalan tüm borçların 03.01.2020 tarihinden başlamak üzere ilk 11 ay ödemesiz ve 31.12.2020 tarihinde ilk ödeme yapılmak suretiyle birer ay ve eşit taksitlerde toplam 49 ayda ödenmesine” karar verildiği, alacaklı bankanın alacağını ilk taksit tarihi olan 31.12.2020 tarihinden önce 07.12.2020 tarihinde ör 6 takip ile talep ettiği, İİK’nun 308-c maddesi uyarınca proje taraflar arasında bağlayıcı hale geldiğinden takibin ve icra emrinin iptalini talep etmiştir.
 
 …
@@ -35,6 +39,8 @@ Temyiz olunan ... Bölge Adliye Mahkemesi 5. Hukuk Dairesinin 17.5.2022 tarih ve
 SONUÇ : Alacaklının temyiz isteminin kabulü ile yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddesi uyarınca, ... Bölge Adliye Mahkemesi 5. Hukuk Dairesinin 21.09.2021 tarih ve 2021/1270 E. - 2021/1359 K. sayılı kararının (KALDIRILMASINA)
 
 ## İstanbul BAM 45. HD 2026/300 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197495000)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; "Davacı vekili tarafından icra takibine dayanak belge olarak sunulan tüketici hakem heyeti kararının İİK'nın 177 nci maddesinin birinci fıkrasının 4 ncü bendinde belirtilen ilamlardan olmadığı anlaşıldığından davanın dayanak belgeye ilişkin özel dava şartı noksanlığı nedeniyle İİK'nın 177/4 ncü maddesi yollamasıyla HMK'nın 114/2 ve 115/2.maddeleri uyarınca usulden reddine" karar verilmiştir.
 
@@ -48,6 +54,8 @@ Alacaklı ilam niteliğindeki belgelerden (İİK m.38) birine dayanarak, doğrud
 Davacı ile müdahale talep edenler vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 8. HD 2026/26 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188160000)
 
 Dosya kapsamında yer alan belgelerin incelenmesinde; dava konusu... sayılı Hukuk Uyuşmazlıklarında Dava Şartı Arabuluculuk Son Tutanağının incelenmesinde, davacı tarafından ihtiyari arabulucuya başvurulduğu, arabuluculuk konusunun "... maddi tazminat alacağı" olarak belirtildiği, arabuluculuk sürecinin 21.12.2021 tarihinde başladığının ve anlaşma tutanağının da 21.12.2021 tarihinde düzenlendiğinin belirtildiği, tutanakta "Taraflar müzakere sonucunda ... ... A.Ş.'nin Karayolu Zorunlu Maluliyet Poliçesine dayanarak açılmış bulunan ... numaralı hasar dosyasında yer alan maddi tazminat taleplerine ilişkin ihtilaf konusunda anlaşmaya varmışlardır. Taraflar anlaştıklarını beyan ettiler ve son tutanağa böyle geçsin dediler." cümlelerine yer verildiği, söz konusu tutanağa ilişkin olarak Lüleburgaz Sulh Hukuk Mahkemesi'nin 15.02.2022 tarihli ve 2022/210 Esas ve 2022/232 Karar sayılı ilamı ile, arabuluculuk son tutanağına icra edilebilirlik şerhi işlenmesine yönelik kararı üzerine, davalı tarafça davalı aleyhine İstanbul 29. İcra Dairesi'nin ...
 Esas sayılı dosyası ile ilamlı icra takibi başlatıldığı, dava konusu arabuluculuk tutanağına icra edilebilirlik şerhi işlenmesine ilişkin Lüleburgaz Sulh Hukuk Mahkemesi'nin 15.02.2022 tarihli ve 2022/210 Esas ve 2022/232 Karar sayılı kararının, İstanbul Bölge Adliye Mahkemesi 36. Hukuk Dairesi'nin 18.05.2022 tarihli 2022/1196 Esas ve 2022/1033 Karar sayılı ilamı ile kaldırılmasına karar verildiği anlaşılmıştır.Dosya kapsamında yer alan 26.12.2021 tarihli tıbbi mütalaa raporunun incelenmesinde, uzmanın, rapor düzenlemek üzere 26.11.2021 tarihinde atandığı görülmüş, ...Devlet Hastanesi tarafından düzenlenen 13.12.2021 tarihli sağlık kurulu raporundaki bulgulara göre % 0 oranın doğru kabul edilebileceği, yerinde görsel ve fiziki muayene ile oranda artış olma ihtimalinin bulunduğunun, ...Şehir Hastanesi tarafından düzenlenen 20.01.2022 tarihli sağlık kurulu raporunda da, davacının engel oranının %0 olarak bildirildiği, İstanbul...

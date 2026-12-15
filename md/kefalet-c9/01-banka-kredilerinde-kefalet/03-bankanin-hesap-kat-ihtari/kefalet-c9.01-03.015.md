@@ -43,6 +43,8 @@ Asıl borç ve faiz oranları ile taraflar arasındaki sözleşme ve yasaya uygu
 
 ## İstanbul BAM 44. HD 2025/1357 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182804600)
+
 Davalı vekili cevap dilekçesinde özetle; takibe konu senedin davacının iddia ettiği gibi teminat senedi niteliğinde olmadığını, senedin davalı faktoring şirketine 20/03/2018 tarihli faktoring sözleşmesi ile doğan borca karşılık olarak davacılar tarafından verildiğini, bir senedin teminat senedi olduğunun açıkça senet metninde belirtilmesi ya da teminat senedine konu sözleşmede teminat senedi olduğunun belirlenebilmesi gerektiğini, senet incelendiğinde ne senet metninde bir ibarenin ne de davacının delilleri arasında senede atıf yapılan bir sözleşmenin bulunmadığının görüldüğünü, bu nedenle takibe dayanak senedin teminat senedi olmayıp kambiyo vasfına haiz olduğunu, Yargıtayın yerleşik içtihatları ve görüşüne göre bir senedin teminat vasfını taşıyabilmesi için senet üzerine neden teminat verildiğinin ayrıntılı olarak belirtileceği ya da ayrı bir belge ile söz konusu senedin teminat senedi olduğunun belirlenmesi gerektiğini, aksi halde senedin teminat senedi vasfını taşımayacağı ve bono niteliğinde olup kambiyo senetlerine özgü haciz yoluyla takip konusu edilebileceğini, senedin teminat olarak verildiğini ve aynı şekilde boş olarak verilip sonradan doldurulduğu iddiasını ispat yükü
 davacılar üzerinde olup davacı yanca senedin teminat olarak verildiğine ve sonradan doldurulduğuna ilişkin kanıt olarak hiçbir yazılı belge sunulmadığını, taraflarınca İstanbul 9.İcra Müdürlüğünün ... esas sayılı dosyası ile davacılar aleyhine senetten kaynaklı olarak icra takibi başlatıldığını ve borçlular hakkında icrai işlemler yapıldığını, ancak açılan takip sonucu davalının alacağının tahsil edilemediğini, bunun üzerine vadesi gelen çek için İstanbul 9.İcra Müdürlüğünün ... esas sayılı dosyası ile çek keşidecisine ve cirantalara karşı İstanbul 9.İcra Müdürlüğünün ... esas sayılı dosyası ile tahsilde tekerrür olmamak kaydıyla icra takibi başlatılarak takiplerin birbirinden bağımsız olmadığının açıklandığını, davacı tarafın derdestlik itirazında bulunmasının kötü niyetle itiraz ettiğinin göstergesi olduğunu, tahsilde tekerrür olmamak kaydıyla birden fazla takip yapılabilmesinde de usul ve yasaya aykırı bir durum bulunmadığını, faktoring şirketlerinin de bankalar gibi Türkiye Bankalar Birliği altındaki risk merkezi tarafından üyeleriyle paylaşılan karşılıksız çek bilgileri, kredi limit, risk ya da temerrüte uğramış alacaklar ve bunun gibi finansal bilgilere ulaşma hakkına sahip
 olduklarını, dava dilekçesinde iddia edildiği gibi hukuk dışı yollardan elde edilmiş bilgiler bulunmadığını, risk merkezinden alınan bilgiler doğrultusunda keşideci .....A.Ş.nin 02/07/2018 tarihinde çek yazdırmaya başladığı ve çeklerin ödenmemiş olması gerekçesiyle davacıya ihtarname çekerek hesabının kat edildiğini, davacının davalı şirkete teslim etmiş olduğu 5 adet çekten sadece ... keşideli 159.000 TL bedelli çekte sorun olması sebebiyle hesap kat edilerek tüm riskin takibe konu edildiğini, diğer çek dökümlerinin ve keşidecilerinin ihtarnamede yazmasının da bu sebeple olduğunu, kaldı ki ... çekinin vadesinde yazıldığını ve sadece kısmi bir tahsilat yapıldığını, çekten dolayı açılan icra takibinin de derdest olduğunu, takibe konu senet ve çekin faktoring işlemlerinde uygulanacak usul ve esaslar hakkında yönetmelik hükmü uyarınca davalı şirketin kayıtlarına işlendiğini, mücerret kıymetli evrak asıl borç ilişkisinden de bağımsız olup kambiyo senetlerinde mücerretlik ilkesinin söz konusu olduğunu, bununla birlikte davacının kambiyon evrakları üzerindeki imzaya ilişkin hiçbir itirazı bulunmadığını, davalı şirketin iyi niyetli hamil olduğunu, bu nedenlerle davanın reddine, alacağın
@@ -60,6 +62,8 @@ toplam tutarı üzerinden takibin başlatıldığı belirtilmiştir. Faktoring �
 Noterliği'nin düzenlenen 06/07/2018 tarih ... yev.nolu ihtarnamesi ile hesabı kat ederek sözleşmeyi feshettiği, böylece alacağın muaccel olduğu, ek teminat mahiyetinde alınan senedin geçerli olduğu ve takibe konulma koşullarının oluştuğu anlaşılmıştır.Davacılar vekilinin 26/10/2020 tarihli dilekçesi ile talebini açıkladığı, takip çıkışı 299.228,10 TL üzerinden dava açtığını belirttiği, dava değeri üzerinden harç yatırdığı anlaşılmıştır.Dosya kapsamındaki delillerden, taraflar arasında düzenlenen 20.03.2018 tarihli Genel Factoring Sözleşmesi kapsamında davalı firmaya tevdii edilen 30.07.2018 vadeli 60.000,00 TL bedelli, 15.08.2018 vadeli 35.520,00-TL bedelli, 25.08.2018 vadeli 32.000,00-TL bedelli ve 25.09.2018 vadeli 11.104,69-TL bedelli olmak üzere toplam 138.624,69-TL çek bedelinin dava tarihinden önce tahsil edildiği anlaşılmakla, bu miktar üzerinden davanın kısmen kabulü ile, davacının takibe konu, 138.624,69 TL borç miktarınca borçlu olmadığının tespitine, fazlaya ilişkin talebin reddine, şartları oluşmadığından kötüniyet tazminatı talebinin reddine karar vermek gerektiği kanaatine varılmış, usuli kazanılmış haklar korunarak aşağıdaki şekilde hüküm kurulmuştur.
 
 ## Ankara BAM 21. HD 2025/1352 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182157100)
 
 Davacı vekili dava dilekçesinde özetle; Davacı bankanın ... Şubesi ile dava dışı asıl borçlu ... Madencilik İnş.
 
@@ -87,6 +91,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## Ankara BAM 21. HD 2025/1285 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184360900)
+
 Davalı vekili cevap dilekçesinde özetle; taraflar arasında akdedilen protokolün hiçbir ihtirazi kayıt öne sürülmeden imzalandığını, protokol kapsamında yapılan ödemelerin ihtirazi kayıt ileri sürülmeden ödendiğini, davacıların protokol imzalanıp, müvekkili tarafından icra dosyaları kapatıldıktan sonra fazla tahsilat yapıldığı gerekçesiyle bedel iadesi talebinin dürüstlük kuralına aykırılık teşkil ettiğini, müvekkilinin davacılara kolaylık sağlayarak faizsiz tutar üzerinden icra dosyaları kapsamındaki borcun protokole bağlandığını, davacılardan fazla tahsilat yapılmadığını, kredi sözleşmesinden kaynaklı borç ödemelerinin aksatılması üzerine hesap kat ihtarnamesinin düzenlendiğini, ihtarnamenin davacılara tebliğ edilmesine rağmen herhangi bir ödeme yapılmadığını, davacılar aleyhine icra takibi başlatıldığını, KGF ile müvekkili arasında akdedilen protokole istinaden KGF'nin yaptığı ödemenin müvekkili tarafından KGF adına tahsil edilmek üzere takip edildiğini belirterek davanın reddini istemiştir.
 
 …
@@ -111,6 +117,8 @@ Davacılar vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğin
 
 ## Adana BAM 9. HD 2025/1260 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150321200)
+
 Dava "Genel Kredi Sözleşmesine Dayanan İhtiyati Haciz Talebinin Kısmen Reddi Kararının Kaldırılması" talebine ilişkindir.
 
 …
@@ -120,6 +128,8 @@ Mahkemece; ihtiyati haciz talep eden alacaklıya toplam 29.672.522,86.TL (Hesap 
 İhtiyati haciz talep eden alacaklı; 75.579.123,25.TL asıl alacak, 24.581.028,88.TL işlemiş faiz, 1.229.051,44 TL faizin gider vergisi, 11.283,05.TL masraf olmak üzere toplam 101.400.486,63 TL alacağın mevcut olduğu ancak kat sonrası 31.297.477,14.TL ödeme olduğundan 70.103.009,49 TL üzerinden talep etmiştir. Alacaklı kat ihtarını ise başta belirttiği şekilde 75.579.123,25.TL üzerinden borçlulara göndermiştir. İhtarnamenin borçlu şirkete ve kefile tebliğ edilmiş olması ve ihtarnamede verilen sürenin dolmuş olması nedeniyle borçlular temerrüde düştüğü açıktır. Bu haliyle dosya kapsamındaki belgelerden; kat ihtarındaki 75.579.123,25.TL'den, kat sonrası ödenen 31.297.477,14.TL'nin mahsubu ile 44.281.646,11.TL üzerinden ihtiyati haciz kararı verilmesi gerektiğinden, alacaklı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesinin kararının kaldırılması gerektiği anlaşılmıştır.
 
 ## İstanbul BAM 45. HD 2025/1215 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183065700)
 
 Taksit ödemelerinde bir kısım gecikmeler yaşandığı anlaşılmış ise de kayyım raporunda ifade edildiği gibi İBB'den olan hakkedişlerin geç tahsil etmesinden kaynaklı gecikmeler olabildiği, davacıların kusurundan yada basiretsizliğinden kaynaklanmadığı, hakkedişler gelir gelmez ödemelerin yapıldığı, 09/09/2025 tarihi itibariyle 44. Taksit ödemesinin yapıldığı, davacıların konkordato proje kapsamında taksitlerini iyi niyetli olarak ödemeye devam ettiği, kaldı ki geç ödemeden kaynaklı her alacaklının İİK 308/e bendi uyarınca kendisi yönünden konkordatonun kısmen feshini isteyebileceği, kaldı ki alacaklı bankanın da konkordatonun kısmen feshini talep ettiği anlaşılmakla bu yöndeki istinaf nedeni yerinde görülmemiştir.Adi alacaklar yönünden konkodatonun tasdiki talebi ;Alacaklılar toplantısı ve projenin kabulü için gerekli çoğunluk 2004 sayılı İcra ve İflas Kanunu'nun 302. maddesinde, konkordatonun tasdiki şartları ise aynı kanunun 305. maddesinde düzenlenmiştir.2004 sayılı İİK'nun alacaklılar toplantısı ve projenin kabulü için gerekli çoğunluk başlıklı 302.
 Maddesi:"Komiser alacaklılar toplantısına başkanlık eder ve borçlunun durumu hakkında bir rapor verir.Borçlu gerekli açıklamaları yapmak üzere toplantıda hazır bulunmaya mecburdur.Konkordato projesi;a) Kaydedilmiş olan alacaklıların ve alacakların yarısını veyab) Kaydedilmiş olan alacaklıların dörtte birini ve alacakların üçte ikisini aşan bir çoğunluk tarafından imza edilmiş ise kabul edilmiş sayılır.Oylamada sadece konkordato projesinden etkilenen alacaklılar oy kullanabilir. 206 ncı maddenin birinci sırasında yazılı imtiyazlı alacakların alacaklıları ve borçlunun eşi ve çocuğu ile kendisinin ve evlilik bağı ortadan kalkmış olsa dahi eşinin anası, babası ve kardeşi alacak ve alacaklı çoğunluğunun hesabında dikkate alınmaz.Rehinle temin edilmiş olan alacaklar, 298 inci madde uyarınca takdir edilen kıymet sonucunda teminatsız kaldıkları kısım için hesaba katılırlar.Çekişmeli veya geciktirici koşula bağlı yahut belirli olmayan bir vadeye tabi alacakların hesaba katılıp katılmamasına ve ne oranda katılacağına mahkeme karar verir.
@@ -140,6 +150,8 @@ Somut olayda, alacağının tamamı kabul edilmeyerek konkordato nisabına dahil
 
 ## İstanbul BAM 43. HD 2025/1172 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176551300)
+
 İLK DERECE MAHKEMESİ KARARI: İlk derece Mahkemesi tarafından ihtiyati hacze itiraz hakkında yapılan inceleme ve değerlendirme sonunda 18.06.2025 tarihli istinaf incelemesine konu ek kararı ile "... İİK'nın 258. maddesinde ihtiyati hacze 50. maddeye göre yetkili mahkeme tarafından karar verileceği belirtilmiş, aynı yasanın 50. maddesiyle "Para veya teminat borcu için takip hususunda HUMKnun yetkiye dair hükümleri kıyas yolu ile tatbik olunur.
 
 …
@@ -156,6 +168,8 @@ Diğer hukuki himaye tedbirlerinde olduğu gibi ihtiyati hacizde de amaç davaya
 
 ## Ankara BAM 21. HD 2025/1138 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172319600)
+
 Mahkemece, dosyada davalıların borçlarının muacceliyetini gösterir ihtarname ve tebliğ evraklarının bulunmadığı, bu evrakların karardan sonra sunulduğu, alacağın yargılamayı gerektirdiği gerekçesiyle ihtiyati haciz talebinin reddine karar verilmiştir.
 
 …
@@ -167,6 +181,8 @@ Bu durumda mahkemece davalı ... yönünden, İİK'nun 258. maddesi kapsamında 
 
 ## İstanbul BAM 16. HD 2025/1130 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178225700)
+
 Yevmiye Numaralı ve 13.12.2018 tarihli ihtarnamesini keşide ederek hesabın kat edilerek İstanbul 2. İcra Müdürlüğünün... Esas sayılı dosyasına konu icra takibindeki senet bedeli kadar alacağının olduğunun bildirildiğini, sonrasında davalının müvekkillerinin kendilerine boş olarak doldurduğu 200.000 TL bedelli kambiyo niteliğine haiz olmayan evrakı aralarındaki sözleşmeye aykırı bir şekilde doldurarak 13.12.2018 tarihinde İstanbul 2. İcra Müdürlüğünün... Esas sayılı dosyasında Örnek No: 10 Kambiyo Senetlerine Özgü Haciz Yolu ile icra takibi yaptığını, bu noktada netleştirilmesi gereken 200.000 TL bedelli ve 19.12.2012 düzenlenme tarihli senedin müvekkili ile akdedilen 19.12.2012 tarihli ve 200.000 TL Genel Factoring Sözleşmesi ile bir bağı yok ise yani bu senet teminat senedi değilse; her şeyden önce davalının Anonim Şirket olduğu TTK ve Uluslararası Muhasebe Standardı ve Ticari Defterlerin Tutulması Usulü Ticari Defterlere ilişkin tebliğ gereği alacak-borç ve ilgili kayıtların günü gününe kaydedilmesi gerektiğini, müvekkilinin İstanbul 2. İcra Müdürlüğünün...
 Esas sayılı icra dosyasına konu 200.000 TL bedelli ancak 35.339 TL üzerinden başlatılan 19.12.2012 düzenleme tarihli ve 30.12.2016 vade tarihli senedin vade tarihinde davalıya borcu olması gerektiği, bu senedin mükerrer bir alacak-borç ilişkisi kapsamında davalı tarafa verilmiş olsa da, 30.12.2016 tarihinde müvekkili ... İnş. Tur. San. Taah. Tic. Ltd. Şti'nin davalıya borçlu olup olmadığı hususunun da tarafların ticari defterleri incelendiğinde kayıtlarda var olup olmadığı, var ise hangi tarih için kaydının yapıldığı ve miktarının ne olduğu hususları netleştirilebileceğini, neden genel faktoring sözleşmesi kapsamında müvekkili adına açılmış faktoring hesabının kapatılıp ihtar keşide edildiği gün icra takibi yapıldığını, senedin sözleşme ilişkisinin teminatı olarak alındığı da herhangi bir tereddüde yer vermeyecek şekilde görüleceğini, İstanbul 2.
 
@@ -175,6 +191,8 @@ Esas sayılı icra dosyasına konu 200.000 TL bedelli ancak 35.339 TL üzerinden
 Davacı ...'ün; a-İstanbul 2. İcra Müdürlüğünün... Esas sayılı icra takibine yönelik menfi tespit davasının icra takibin iptaline karar verilmesi sebebiyle konusuz kaldığından KARAR VERİLMESİNE YER OLMADIĞINA …
 
 ## Ankara BAM 21. HD 2025/1067 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177060700)
 
 Mahkemece; dava dışı asıl borçlu ... Makina Tic.
 
@@ -188,6 +206,8 @@ Yargılama aşamasında alınan bilirkişi raporunda, aynı tür kredilere uygul
 TL talep edildiği, dosya içerisinde bulunan belgelerden tespiti yapılamadığından bu miktarın alacağa dahil edilmediği, asıl alacağın 520.122,05 TL'sine yıllık %32,76 oranında, asıl alacağın 16.305,09 TL'sine TCMB tebliğine uygun dönemsel olarak değişen oranlarda azami gecikme faizinin uygulanacağı tespit edilmiştir.
 
 ## İstanbul BAM 13. HD 2025/1037 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157969200)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 11/04/2025 tarih ve 2025/246 Esas sayılı ara kararında;"...Dava, kredi sözleşmesinden kaynaklı alacağın tahsili amacıyla başlatılan icra takibine yapılan itirazın iptali istemine ilişkindir.Mevcut dosya delil durumu dikkate alındığında; uyuşmazlık konusu hususların yargılamaya muhtaç halde olduğu, alacağın itiraz uğradığı, toplanacak delillere göre yapılacak yargılama sonucunda değerlendirilebilecek olması nedeniyle ihtiyati haciz istem koşullarının bu aşamada oluşmadığı kanaatine varılmış, ihtiyati haciz talebinin reddine dair aşağıdaki şekilde ara karar oluşturulmuştur."gerekçesi ile, ''1-Davacı yanın ihtiyati haciz talebinin REDDİNE,'' karar verilmiş ve karara karşı davacı vekili tarafından istinaf başvurusunda bulunulmuştur.
 

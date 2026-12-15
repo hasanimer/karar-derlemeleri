@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Gaziantep BAM 11. HD 2024/281 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006819900)
+
 Davalı vekili cevap dilekçesinde özetle; müvekkili şirketin hesaplarında yapılan incelemede 3 yıllık bir süreçte çok miktarda malın karşılığının şirket hesaplarında olmadığı ve çalındığının fark edildiğini, firmalarına ait lisanslı, gümrüklü, depolarında bulunan malların şirketlerine ait hayvan çiftliklerine gönderiliyormuş gibi gösterilerek başka bir firmaya gönderildiği ve bu hususun şirket hesaplarında gösterilmediğini, .... ve .... depolarında bulunan yem hammaddesinin, sanki ..... ilinde bulunan ..... ve ... hayvan çiftliklerine gönderiliyormuş gibi yükleme yapıldığı ve irsaliye düzenlendiğini, ancak bu malların kendi çiftliklerine teslim edilmediği ve .... ... Ltd.
 
 …
@@ -30,6 +32,8 @@ Bürosunun 2021/140506 dosya numaralı 2021/2864 Başvuru numaralı dosyasının
 
 ## İstanbul BAM 16. HD 2024/239 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993198200)
+
 DELİLLER VE G E R E K Ç E:Dava; Bakırköy .... İcra Müdürlüğü'nün ... esas sayılı dosyasından dolayı davalıya 2.994,000 TL'si asıl alacak olmak üzere, toplam 3.414.103,32 TL borçlu olmadığının tespitine ilişkindir. Davacı tarafça dosyaya hiçbir delil sunulmamıştır. Mahkemece davanın arabuluculuk dava şartının yerine getirilmediği gerekçesiyle usulden reddine karar verilmiş, karara karşı davacı vekili istinaf yargı yoluna başvurmuştur.
 İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Davanın açıldığı tarihte yürürlükte olan 6102 sayılı Türk Ticaret Kanunun 5/A maddesinde “Bu kanunun 4. maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak, tazminat, itirazın iptali, menfi tespit ve istirdat davalarında, dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır.” düzenlemesinin yer aldığı, buna göre dava konusu menfi tespite ilişkin uyuşmazlığın arabuluculuğa tabi olduğu anlaşılmıştır.6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun 18/A maddesinde "davacı, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır. Bu zorunluluğa uyulmaması hâlinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir.
 İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir. Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir." hükmü bulunmaktadır. Dosya incelendiğinde; davacı vekilinin dava dilekçesine arabuluculuk tutanağını eklemediği, istinaf dilekçesi ile açıkça dava açılmadan önde arabuluculuğa başvurmadıklarını beyan ettiği, bu eksikliğin dava açıldıktan sonra giderilmesinin mümkün olmadığı, dava açılmadan önce bu konudaki dava şartı yerine getirilmeden davanın açıldığı anlaşıldığından, TTK'nun 5/A ve 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun 18/A maddeleri uyarınca davanın usulden reddine karar verilmesinde hukuka aykırılık bulunmadığı kanaatine varılmakla, davacı vekilinin istinaf talebinin reddine karar vermek gerekmiştir.
@@ -37,6 +41,8 @@ DELİLLER VE G E R E K Ç E:Dava; Bakırköy .... İcra Müdürlüğü'nün ... 
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile:1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacı vekilinin yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2024/115 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005934500)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Dava istirdat davası olup, 6102 sayılı Türk Ticaret Kanunu'nun 5/A maddesi gereği bu davalarda dava açılmadan önce arabuluculuğa başvurulmasının zorunlu olduğundan (Yargıtay 23.HD'sinin 2020/1943-4052 EK sayılı ilamı benzer mahiyettedir), arabuluculuğun dava tarihinde yerine getirilmesi dava şartı olup, sonradan tamamlanabilir ve giderilebilir şartlardan değildir.(Yargıtay 22.HD'sinin 2019/6709-16629 EK sayılı kararı benzer mahiyettedir.) Sonuç olaratk, arabuluculuk, tamamlanabilir nitelikte bir dava şartı olmayıp, davacı tarafın işbu davayı açtıktan sonra arabuluculuk yoluna başvurduğu anlaşılmakla, aynı doğrultudaki İstanbul BAM 44.
 
@@ -50,6 +56,8 @@ KARAR:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunu
 
 ## İzmir BAM 17. HD 2022/799 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765561300)
+
 Davacı, antrepo ücreti için düzenlenen faturaya dayalı başlatılan icra takibine itirazdan sonra, arabuluculuk anlaşmasını imzalandığını, borcunun bulunmadığı için açtığı davada; arabuluculuk tutanağında belirlenen alacağın tahsili için başlatılan icra takibinin tedbiren durdurulmasının talep etmiştir.
 
 …
@@ -61,6 +69,8 @@ Sonuç olarak, yapılan yargılamaya, toplanan delillere ve dosya içeriğine g�
 Manisa Asliye Ticaret Mahkemesi'nin 2021/373 Esas sayılı, 04/02/2022 tarihli ARA KARAR usul ve esas yönünden hukuka uygun bulunduğundan ihtiyati haciz talep eden davacı vekilinin istinaf kanu yolu başvurusunun HMK'nın 353/(1)-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2021/1513 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/677154900)
 
 Davalı vekili, müvekkilinin takibe konu bonoda iyiniyetli hamil olduğunu, davacının dava dışı kişiler tarafından mağdur edilmesinin müvekkilini ilgilendirmediğini bildirerek davanın reddini istemiştir.
 
@@ -77,6 +87,8 @@ Somut davada, ayrıca bir menfi tespit talebi bulunmayıp doğrudan bir miktar p
 
 ## İstanbul BAM 16. HD 2020/2341 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620283200)
+
 G E R E K Ç E :Dava üçüncü şahıs tarafından açılan menfi tespit ve istirdat davasıdır.TTK'nın 5/A maddesindeki düzenlemeye göre, "Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır.Arabulucu, yapılan başvuruyu görevlendirildiği tarihten itibaren altı hafta içinde sonuçlandırır. Bu süre zorunlu hâllerde arabulucu tarafından en fazla iki hafta uzatılabilir.6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A/2. maddesinde "Davacı, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır. Bu zorunluluğa uyulmaması hâlinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir. İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir.
 Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir." hükmü düzenlenmiştir. 6102 sayılı TTK' nın 4. maddesinde belirtilen uyuşmazlıklardan konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri olan davalarda, arabuluculuk dava şartı olarak belirlenmiştir. Somut olayda; üçüncü şahıs tarafından açılan menfi tespit ve istirdat davasında, istirdat talebi bir miktar paranın ödenmesi talebini içerdiğinden, arabuluculuk dava şartına tabi olmakla birlikte, menfi tespit davası konusu bir miktar paranın ödenmesi olan bir alacak ya da tazminat davası olmadığından arabuluculuğa tabi değildir. Bu durumda, Yargıtay 11.
 Hukuk Dairesi'nin "..aralarında bağlantı bulunan ve miktara tabi olan ve olmayan talepleri bir arada içeren, talep yığılmasının söz konusu olduğu davaların ticari arabuluculuğa tabi olmaksızın mahkemece çözüme kavuşturulması gerektiğine" ilişkin 10.02.2020 tarih ve 2019/3048 – 2020/1093, 17.02.2020 T. ve 2020/197-2020/1578, 10/06/2020 tarihli, 2019/4851 Esas- 2020/2732 Karar sayılı emsal kararları gereğince, arabuluculuğa tabi olmayan menfi tespit davası ile birlikte açılan istirdat davası da arabuluculuk dava şartına tabi olmayacağından, aksi yöndeki mahkeme gerekçesi yerinde değildir. Kaldı ki mahkemenin 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/A/2.
@@ -85,6 +97,8 @@ Maddesi gereğince, davacı vekiline son tutanağın ibrazı için ihtaratlı ke
 H Ü K Ü M : Yukarıda açıklanan nedenlerle:1-Davacılar vekilinin istinaf isteminin kabulü ile, 6100 sayılı HMK'nın 353/1-a-4 maddesi gereğince, İstanbul 5. Asliye Ticaret Mahkemesi'nin 20/01/2020 tarihli 2019/148 E. - 2020/33 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2020/1275 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585644900)
 
 …
 

@@ -57,6 +57,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 h
 
 ## Yargıtay 10. HD 2025/15858 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196671900)
+
 İlk Derece Mahkemesi kararının davalı vekilince 16.07.2024 tarihli istinaf dilekçesi ile istinaf edilmesi üzerine İlk Derece Mahkemesince 19.07.2024 tarihli ek karar ile davalı vekilince istinaf isteminin süresinden sonra ileri sürüldüğü gerekçesiyle HMK 346/1. maddesi gereğince reddine karar verilmiştir.
 
 …
@@ -80,6 +82,8 @@ Bölge Adliye Mahkemesi'nin 24.10.20 24... /8 37... /1245 Karar sayılı kararı
 
 ## Yargıtay 10. HD 2025/13268 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186342900)
+
 Davalı vekili cevap dilekçesi ile müteveffanın iş yerine geldikten 10 - 15 dakika gibi çok kısa bir süre sonra arkadaşlarına hafta sonundan beri kendisini kötü hissettiğini söylemesinden sonra kalp krizi geçirerek vefat ettiğini, mahkemenin esasa girmemesi gerektiği kanaatinde isek te olayın iş kazası dahi nitelendirilmeme ihtimali ya da nitelendirilse dahi davalının kusur izafe edilemeyeceğini, ayrıca ...; davalı iş yerinde takriben 1 yıldır çalıştığını, ölüm nedenin kalp krizi olduğu, bir iş kazası olarak dahi değerlendirilmeme ihtimalinin Yargıtay kararlarınca sabit olduğunu, mütevaffanın 1 yıllık çalışan olduğu ve ödenen meblağın 150.000 TL olduğu gözetildiğinde kati surette davalı lehine aşırı bir yararlanmadan bahsedilemeyeceği, davalı kendisine kusur yüklenemeyeceği ve ödeme yapmasının zaruri olmadığı hususunda bilgilendirildiği halde aile için elinden geleni yaptığını, davacıların irade sakatlığına uğradıkları iddialarının mesnetsiz olduğunu, arabulucunun izah ettiği hususları da dinlemiş olduklarını, imzaladıkları evrakları da okumuş olmalarının gerekirliği sabittir ve hayatın olağan akışına da uygun olduğunu, arabulucu arabuluculuk faaliyeti ile ilgili gerekli tüm
 açıklamaları yapmış, arabuluculuğun hukuki ve mali sonuçları hakkında tarafları sözlü olarak bilgilendirdiğini, arabuluculuk sürecine dair bilgilendirme formuna da tarafların tamamının imzasının olduğunu, uyuşmazlık konusu hakkında avukatlar ile görüştükleri ve bilgi sahibi oldukları hususlarında da beyanlarının alındığını, dava dilekçesinde de açıkça belirtildiği üzere bağımsız bir arabulucunun huzurunda, arabulucunun merkezinde toplantı yapıldığını, iptal edilmesi isteminde arabulucu da davalıda haksız bir zan altında bırakıldığını, arabulucu görevini yerinde, zamanında, layıkıyla, arabuluculuk müzakerelerinin gereği her tür işlemi usüne uygun şekilde tamamlayarak süreci devam ettirdiğini ve sonuçlandırdığını, savunarak davanın reddine karar verilmesini talep etmiştir.
 
@@ -97,6 +101,8 @@ temelini oluşturan müzakere aşamasının somut olayda gerçekleştiğinin kab
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370. maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 10. HD 2025/11206 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168705200)
 
 Davalı ... vekilinin cevap dilekçesinde; müvekkil asıl işveren ile yaptığı iş sözleşmesi gereğince taşeronluğunu üstlendiği inşaatta, davacı 15.03.2018 tarihinde iş kazası sonucu yaralandığını, davalı .............Gıda ve Marketçilik İmalat San. Tic.
 
@@ -133,6 +139,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 h
 
 ## Yargıtay 9. HD 2025/7427 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179280900)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 2009 yılından 2023 yılına kadar aralıksız olarak davalılar bünyesinde çalıştığını, emeklilik nedeniyle iş sözleşmesini feshettiğini, Belediyenin muhasebecisinin müvekkilini aradığını, alacaklarını almak için imza atması gerektiğini söylediğini, daha sonrasında kendisi ile birlikte Avukat ...'nin yanına gittiklerini, bütün evrakların hazırlanmış olduğunu, "imzayı at alacağını al" denildiğini, müvekkilinin o dönem paraya ihtiyacının olduğunu, kızının evlenecek olduğunu, banka borçlarının bulunduğunu, depremden dolayı evinin hasar gördüğünü, bu nedenlerle imzaladığını, müvekkilinin son beş yıllık dönemin karşılığını aldığını geri kalan kısım için ise dava açacağını düşündüğünü, arabulucuya işçi başvurmuş gibi gözükse de başvurunun işveren tarafından yapıldığını, müvekkilinin işçilik alacaklarını alabilmek için ihtiyari arabuluculuk sürecine zorla dâhil edildiğini ileri sürerek 23.05.2023 tarihli ve ... no.lu arabulucuk dosyasındaki anlaşma tutanağının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -148,6 +156,8 @@ Davalılar vekili cevap dilekçesinde; davacının paraya acil ihtiyacı olması
 6098 sayılı Kanun'un “Aşırı Yararlanma” başlığını taşıyan 28. maddesinin 1. fıkrasına göre “Bir sözleşmede karşılıklı edimler arasında açık bir oransızlık varsa, bu oransızlık, zarar görenin zor durumda kalmasından veya düşüncesizliğinden ya da deneyimsizliğinden yararlanılmak suretiyle gerçekleştirildiği takdirde, zarar gören, durumun özelliğine göre ya sözleşme ile bağlı olmadığını diğer tarafa bildirerek ediminin geri verilmesini ya da sözleşmeye bağlı kalarak edimler arasındaki oransızlığın giderilmesini isteyebilir”. Anılan hükümle amaçlanan, sözleşme özgürlüğünden ahlaka aykırı biçimde yararlanmak suretiyle zayıf durumdaki karşı tarafın sömürülmesini önlemektir (Necip Kocayusufpaşaoğlu, Genel Bölüm, Sözleşme, İstanbul, 7. Basım, 2017, s.484). Buna göre, sözleşmelerin aşırı yararlanma nedeniyle geçersiz kabul edilmesinin temelinde ahlaka aykırılık yatmaktadır. Aşırı yararlanma; “...Dar ve zor durumda kalmalarından ötürü sözleşme yapmaya sürüklenmiş olan kişileri korumak ve zayıfı güçlüye ezdirmemek için daha çok sosyal amaçlarla kabul edilmiş bir müessesedir. ...” (Yargıtay Hukuk Genel Kurulu, 24.01.1973 tarihli ve 1971/376 Esas, 1973/24 Karar sayılı kararı).
 
 ## Yargıtay 9. HD 2025/5702 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172924200)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 18.05.2013-28.07.2023 tarihleri arasında davalı işyerinde temizlik işlerinde ve yardımcı eleman olarak çalıştığını, iş sözleşmesini emeklilik nedeniyle sona erdirdiğini, davalı Şirket tarafından anlaşma yapılacağı söylenerek Şirket muhasebecisi eşliğinde arabulucu ofisine gönderildiğini, burada davacıya gerekli bilgi verilmeksizin emekli olacağı ve hak ettiği alacaklarının ödeneceği söylenerek ihtiyari arabuluculuk tutanağı imzalattırıldığını, davacının davalı işyerinde 10 yılı aşkın kıdemi olmasına karşın tutanakta kıdem tazminatı karşılığı 30.000,00 TL ödeneceğinin belirtildiğini, 1956 doğumlu olan davacının ileri yaşta olması ve okuma yazma bilmemesinden ötürü tutanağın içeriğini okuyup anlayamayacak ve işverene karşı güçsüz durumda bulunmasından istifade edilerek aşırı yararlanmanın söz konusu olduğunu, davacının gerçekte hak ettiği tazminat ve ücret alacakları tutarı ile tüm alacakların karşılığı olarak gösterilen bu tutar arasında aşırı değer farkı olduğunu, tutanakta imzası olmasının tutanağı geçerli hâle getirmeyeceğini, davacının somut davanın açılabilmesi için noterde tanıklar huzurunda parmak basarak vekâletname çıkarttığını,
 davacının 6098 sayılı Türk Borçlar Kanunu’nda yer alan hataya ilişkin hükümlerden yararlanması gerektiğini ileri sürerek 09.08.2023 tarihli ihtiyari arabuluculuk anlaşma tutanağının iptaline karar verilmesini talep etmiştir.

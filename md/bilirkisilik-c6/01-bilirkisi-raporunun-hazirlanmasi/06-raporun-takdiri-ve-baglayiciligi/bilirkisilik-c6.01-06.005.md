@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2015/5416 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/140097700)
+
 Davalı vekili cevap dilekçesinde; dağıtım hattının davacı tarafından inşa edildiğini ancak hattın “işletme, bakım ve onarım” giderlerine karşılık olarak kendilerine devredildiğini, enerji tesis sözleşmesinin ilgili maddeleri gereğince hattın mülkiyetinin davacıya ait olmayıp kendilerine ait olduğunu, davacıya uygulamış olan tarifenin hukuka uygun olduğunu, abonelere uygulanacak olan tarifelerin 20 Dağıtım Şirketi İçin Hazırlanan Tarife Uygulamalarına ilişkin Usul ve Esaslara göre belirlendiğini, davacı yana uygulanan tarifenin, Tarife Uygulamalarına İlişkin Usul ve Esaslara uygun olarak belirlendiğini, davacının elektrik enerjisi aldığı hattın davacıya ait olmayıp, müvekkili şirkete ait bir hat olduğunu belirterek davanın reddini talep etmiştir.
 
 Mahkemece; davacı OSB’nin elektrik ihtiyacının karşılanması amacıyla taraflar arasında 05/10/2001 tarihinde sözleşme akdedildiğini, fiderlerin mülkiyetinin TEAŞ'a ait olacağını, geçici kabulden sonra mülkiyeti ve işletmesinin işletme ve bakım onarım giderlerine karşılık tesis bedeli talep edilmeden doğrudan TEDAŞ'a devredilerek ulusal elektrik sistemine dahil edileceği hükmünü içerdiğini, 05/07/2006 tarihinde Enerji Tesis Sözleşmesine konu tesislerin tamamlanarak geçici kabulünün yapıldığı, taraflar arasında 02/08/2006 tarihinde Dağıtım Sistemine Bağlantı Anlaşması ile Perakende Satış Sözleşmesi akdedildiği, alınan 26/12/2011 tarihli bilirkişi raporunda; davacının, “iletim şalt sahalarının dağıtım şirketinin kullanımındaki OG haralarına özel hattı ile bağlı tek bir tüzel kişi durumundaki kullanıcılar” için uygulanan tarifenin uygulanmasını talep etmiş olması ve bu tarife ile uygulanan tarife arasındaki oluşan bedeli talep etmiş olmasına, ayrıca ölçümün fiderden yapılması hâlinde uygulanacak iletim şalt sahalarının dağıtım şirketinin kullanımındaki OG haralarına dağıtım şirketi hattı ile bağlı tek bir tüzel kişi durumundaki kullanıcılar tarifesinin uygulanan “Diğer Sistem
@@ -42,6 +44,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 3. HD 2014/9361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88278300)
+
 Davalılar, davanın reddini savunmuştur.
 
 …
@@ -54,6 +58,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 15. HD 2014/6636 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105895800)
+
 Dava, eser sözleşmesinden kaynaklanan iş bedelinden doğan alacağın tahsili amacıyla yürütülen icra takibine itirazın iptâli davasıdır.
 
 …
@@ -65,6 +71,8 @@ Dava, eser sözleşmesinden kaynaklanan iş bedelinden doğan alacağın tahsili
 SONUÇ: Yukarıda 1. bentte belirtilen sebeplerle davacının tüm, davalanın sair temyiz itirazlarının reddine, hükmün 2. bentte belirtilen sebeplerle davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2014/3249 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101780500)
 
 Davacı vekili, asıl ve birleşen davada, müvekkilinin "M12L" tabir edilen alev bölümü özel biçimlendirilmiş kullanılıp atılan çakmak için 4355 nolu tasarım tescili belgesi sahibi olduğunu, davalıların "UN/LITE" markası ile ithal ettikleri ve pazarladıkları çakmakların dizayn, renk, şekil ve ebat olarak müvekkilinin tescilli tasarımına konu çakmakların birebir taklidi olduğunu, davalıların eylemlerinin 554 sayılı KHK hükümlerine aykırı ve tasarım hakkına tecavüz niteliğinde olduğunu ileri sürerek, haksız rekabetin ve tasarım hakkına tecavüzün tespitine, men'ine taklit çakmakların toplatılıp imhasına, asıl ve birleşen davalarda ayrı ayrı olmak üzere 10.000 TL manevi tazminatın tahsiline, hükmün ilanına karar verilmesini talep ve dava etmiştir.
 
@@ -86,6 +94,8 @@ SONUÇ: Yukarıda (1) ve (2) numaralı bentlerde açıklanan nedenlerle davacı 
 
 ## Yargıtay 21. HD 2013/18324 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819524600)
+
 Davacı, davalı Kurum tarafından prim ve gecikme zammına ilişkin kararın iptaline karar verilmesini istemiştir.
 
 …
@@ -99,6 +109,8 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 12. CD 2013/15215 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/973893600)
+
 Hükme esas alınan bilirkişi raporunu düzenleyen trafik polisine yemininin yaptırıldığı görevlendirme tutanağı dosyada bulunmuyor ise de, istisnai haller haricinde mahkeme hakiminin ceza yargılamasına konu olan bir uyuşmazlıkta bilirkişi görüşü alma zorunluluğunun bulunmadığı gibi, çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hallerde bilirkişinin oy ve görüşüne başvurabileceği, böyle bir durumda dahi, mahkeme hakiminin bilirkişi raporu ile bağlı olmayıp, sanığın veya sanıkların kusur durumunu kendisinin belirleyeceği;
 Olay tarihinde saat 10.00 sıralarında, gündüz vakti, yerleşim yeri sınırlarında, bölünmüş tek yönlü yol üzerinde, sanığın, sevk ve idaresindeki yolcu minibüsü ile seyri sırasında, olay mahalline geldiğinde, arka tarafta bulunan ölenin, inmek için sanığa seslendiği, bu sırada sanığın aracını yolun kenarına yanaştırıp, tam olarak durmamasına karşın kapısını açması sebebiyle, ölenin araçtan inmeye çalışırken aşağı düşmesi şeklinde meydana gelen olayda, sanığın asli derecede kusurlu olduğu ve mahkeme tarafından sanık hakkında belirlenen ceza miktarında herhangi bir isabetsizlik bulunmadığı, ayrıca bilirkişi raporunun sahteliğine yönelikte dosyada bir iddianın olmadığı anlaşıldığından, tebliğnamedeki 1 numaralı bozma öneren düşünceye, 5237 sayılı TCK'nın 62. maddesinin uygulanıp uygulanmaması yönünden, 5237 sayılı TCK'da hakime geniş bir takdir yetkisi tanınmış taktiri indirim nedenleri ise örnekseme yoluyla sayılmış, ancak bu hallerin sınırlı olmadığı tamamının sayılmasının da mümkün olmayacağı nazara alınarak benzer durumların da bu kapsamda değerlendirilebileceğini ifade açısından bu husus "gibi" şeklinde ifade edilmiş, 765 sayılı TCK'nın 59. maddesinden farklı olarak, takdiri
 indirim nedeni olarak kabul edilen hususların kararda gösterilmesi gerektiği belirtilmiştir. Anılan hüküm uyarınca taktiri indirim nedeni uygulandığında, hangi nedenlerle bu müessesenin uygulandığı kararda gösterilecek, uygulanmadığı takdirde ise fiili taktirin bu yönde olduğu kabul edilecek ve bu husus ancak gösterilen gerekçenin yasal ve yeterli olmaması veya fiili taktirin uygulanan diğer müesseseler karşısında hukuka aykırılık oluşturduğu yada dosya kapsamı itibariyle açıkça kanuna aykırı olduğunun saptanması halinde bozma nedeni oluşturacaktır. Mahkemece, olayda takdiri indirim nedenlerinin bulunmadığı kabul edilerek sanık hakkında TCK'nın 62. maddesinin uygulanmamasına karar verilmiş olup, bu …
@@ -108,6 +120,8 @@ indirim nedeni olarak kabul edilen hususların kararda gösterilmesi gerektiği 
 Yapılan yargılamaya, toplanıp karar yerinde gösterilen delillere, mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine, incelenen dosya kapsamına göre sanık müdafinin, eksik inceleme ile karar verildiğine ve sanığın lehine olan hükümlerin uygulanmadığına ilişkin, yerinde görülmeyen temyiz itirazlarının reddiyle, hükmün, isteme uygun olarak ONANMASINA …
 
 ## Yargıtay 11. HD 2012/18416 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064760400)
 
 Davacı vekili, müvekkillerinden 3M Company'nin dünyanın en büyük teknoloji şirketlerinden biri olduğunu ve tüm dünyada faaliyet gösterdiğini, bu şirketin iştiraki olan diğer müvekkilinin ise 1988 yılında Türkiye'de kurulduğunu, müvekkili 3M Company adına tescilli “3M” markasının tüm dünyada tanınmış bir marka olup TPE tarafından da tanınmış marka olduğunun ilan edildiğini, bu nedenle anılan markanın aynısının ya da benzerinin başka hiçbir ürün ve hizmet için marka, ticaret unvanı, alan adı veya başka herhangi bir ticari tanıtım amacıyla kullanılmasının mümkün bulunmadığını, davalı şirketin söz konusu markayı aynen içeren “3MK+Şekil” markasını 05.08.2002 tarihinden itibaren tescil ettirdiğini ve kullandığını, ayrıca yine müvekkilinin markası ile iltibas yaratan “3mk.com.tr” alan adını kendi adına tescil ettirdiğini, diğer davalı olan ...'ın ise davalı şirketin ortağı olduğunu ve onun da “3mksecurity.com” alan adını aldığını ileri sürerek, markaya tecavüzün ve haksız rekabetin tespitine, önlenmesine, davalı şirket adına tescilli markanın hükümsüzlüğüne, davalılar adına kayıtlı alan adlarının iptaline, hükmün ilanına karar verilmesini talep ve dava etmiştir.
 
@@ -120,6 +134,8 @@ Davalılar vekili, müvekkillerinin tescilli marka ve alan adını kullandıklar
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2012/16860 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064406500)
 
 Davacılar vekili, müvekkilli LGE Inc'ın.
 
@@ -137,11 +153,15 @@ SONUÇ: Yukarıda (1), (2) ve (3) nolu bentlerde açıklanan nedenlerle davacıl
 
 ## Yargıtay 3. HD 2012/16588 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/528599900)
+
 Kural olarak tarafların herhangi bir süreye bağlı olmaksızın bilirkişi raporuna karşı itirazda bulunma hakları vardır. Yasakoyucu sadece noksan ve müphem olan hususlar hakkında bilgi almak üzere tarafların bir hafta zarfında istemde bulunmalarını kabul etmiş, bunun dışında bilirkişi görüşüne karşı çıkılmasını engellememiştir. Bundan başka hakim dahi gerçeğin ortaya çıkması için bilirkişi görüşüyle bağlı olmayıp yeniden inceleme yaptırmak yetkisine sahiptir.
 
 Somut olayda, taraflar 04.07.2011 tarihli bilirkişi kurulunun raporunu kabul etmediklerini bildirmişlerdir. Böyle bir rapor hükme esas olamayacağından yeniden teşkil edilecek bilirkişi kuruluyla inceleme yaptırılması, alınacak raporun mahkemece denetlenip cümle kanıtlar birlikte takdir edilerek sonuca gidilmesi gerekirken, yetersiz raporla hüküm tesisi usul ve yasaya aykırı olup; bu husus bozmayı gerektirmiştir. O halde yapılması gereken iş, yeniden oluşturulacak uzman bilirkişi heyetinden denetime elverişli tarafların itirazlarını cevaplandıran rapor almak olmalıdır. Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 14. HD 2012/6789 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/544802600)
 
 Dava, satış vaadi sözleşmesine dayalı tapu iptali ve tescil istemine ilişkindir.
 
@@ -158,6 +178,8 @@ Somut olayda olduğu gibi, sözleşmenin taraflarından birinin ehliyetten yoksu
 SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 8. HD 2012/5171 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/613755500)
 
 Davalı Hazine vekili, dava konusu taşınmazların Tapulama Kanununun ikinci maddesi gereğince tescil harici bırakıldığını, Devletin hüküm ve tasarrufu altında bulunan bu gibi yerlerin zilyetlik yoluyla kazanılamayacağını açıklayarak davanın reddini savunmuştur.
 
@@ -180,6 +202,8 @@ bir bilgiye yer verilmediği gibi, hava fotoğrafının hangi tarihte çekildiğ
 
 ## Yargıtay 3. HD 2012/4211 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615273300)
+
 Taraflar arasında düzenlenen 01.08.2001 başlangıç tarihli ve 10 yıl süreli kira sözleşmesinin yenilendiği ilk yıl olması nedeniyle dava konusu dönem hak ve nesafet dönemidir.Dava konusu taşınmaz (mecur) ..., ...'de zeminde 5 ayrı dükkanın birleşmesinden oluşan 216 m2 işyeridir.Hükme esas alınan bilirkişi raporunda mecurun yeniden kiraya verilmesi halinde getirebileceği aylık kira parasının (5 dükkan için) aylık 12.000 TL olarak belirtilmesine rağmen, mahkemece; somut nedenleri açıklanmadan “hak ve nesafet” ilkesine aykırı olacak şekilde aylık 8.045 TL düşük kira parasının tespitine karar verilmesi doğru görülmemiştir.
 
 HUMK.nun 286.maddesine göre hakim bilirkişi raporuyla bağlı değildir.
@@ -188,6 +212,8 @@ verilmelidir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksız
 
 ## Yargıtay 3. HD 2012/3031 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602719100)
+
 Mahkemece, davanın kısmen kabulü ile 73.209,20 TL ecrimisil bedelinin dava tarihinden hesap edilecek yasal faizi ile birlikte davalı taraftan tahsili ile davacıya verilmesine,yargılama sırasında davacı hissesi satılmış olmakla meni müdahale ve eski hale getirme talepleri yönünden davacının davada davacı sıfatı kalmadığından aktif husumet ehliyeti nedeniyle bu yöndeki taleplerin reddine karar verilmiş, karar taraf vekillerince temyiz edilmiştir.
 
 Mahkemenin kararına esas alınan birinci bilirkişi raporu yetersiz olup karar altına alınan 73.209,20 TL ecrimisil bedeli ile ikinci bilirkişi raporunda belirlenen 31.893,12 TL ecrimisil bedeli arasında büyük oranda fark bulunduğundan davacı ve davalı taraftan emsal kira bedeli sorulmak sureti ile her iki bilirkişi raporu arasındaki çelişkiyi giderir nitelikte ve denetime elverişli HUMK'nun 275, 276, 279, 282.maddelerine uygun üçüncü bilirkişi raporu alınmaması doğru görülmemiştir. Hakim bilirkişi raporları ile bağlı olmadığından gerektiğinde emsal araştırmak suretiyle bilirkişi raporları arasındaki çelişkinin giderilmesi gerekir.
@@ -195,6 +221,8 @@ Mahkemenin kararına esas alınan birinci bilirkişi raporu yetersiz olup karar 
 Kabule göre de; ıslah edilen miktara faiz talebi olmadığı halde tüm alacağı kapsayacak şekilde faize hükmedilmesi usul ve yasaya aykırıdır. Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 8. HD 2012/2466 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602463300)
 
 Davacılar vekili dava dilekçesinde; 146 ada 7 sayılı parselin kadastro çalışmaları sırasında ham toprak niteliği ile Hazine adına tespit ve tescil edildiğini, aynı ada 105 sayılı parselin ise, mera olarak sınırlandırıldığını, dava konusu taşınmazların vekil edeninin dedesinden babasına ve ondan da vekil edenine kaldığını açıklayarak 146 ada 7 sayılı parselin tapu kaydının, aynı ada 105 parselin ise, kullandıkları yer açısından mera sınırlandırılmasının iptali ile her iki taşınmazın vekil edeni adına tapuya kayıt ve tesciline karar verilmesini istemiştir.
 

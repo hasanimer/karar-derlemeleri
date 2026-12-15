@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2022/1290 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838229800)
+
 Davalılar vekili cevap dilekçesinde özetle; söz konusu genel kredi sözleşmelerinde imzası bulunan müvekkillerinin bu imzaların bir kısmını 6098 sayılı TBK'nun yürürlüğe girmesinden önce bir kısmının ise sonradan atılmış olduğunu, bu nedenle müteselsil kefalete ilişkin sıkı şekli unsurların gerçekleşmediğini, temerrüt faizi talebinin 6098 sayılı TBK'nun 88 ve 120 maddelerindeki hükümlerine aykırı olduğunu, her ne kadar taraflar arasındaki hukuki ilişkinin ticari iş niteliğinde olsa dahi ticari işlerde temerrüt faizinin serbestçe kararlaştırılacağına ilişkin hükmün sınırlandırılmış olduğunu, bu nedenle temerrüt faizinin fazla talep edilmiş olduğunu, gayri nakdi kredilerin nakde tahvil edilmeyen bu yöne ilişkin bir talepte bulunulur ise bu takdirde bila faiz depo kararı verileceğini, bankanın buna ilişkin talebinin yerinde olmadığını, müvekkili davalı asıl borçlu şirket hakkında açılan alacak davası ile davalı diğer müvekkilleri hakkında açılan itirazın iptali davasının aynı dava dosyası üzerinden görülemeyeceğini, davaların tefrik edilmesi gerektiğini, davanın reddine ve davacının %20 icra inkar tazminatına mahkum edilmesine karar verilmesini istemiştir.
 
 …
@@ -34,6 +36,8 @@ Davacı banka tarafından davalı asıl borçlu şirkete keşide edilen 22/11/20
 Ancak, HMK'nın 355. Maddesi gereği kamu düzenine aykırılık yönünden yapılan inceleme sonunda; alacak davasında infazda tereddüt yaratacak 1.526.450,00 TL alacağın davalıdan tahsiline dair eda niteliğinde hüküm kurulmamış olması ve davalı asıl borçlu şirket aleyhine hüküm altına alınan nispi karar harcı hatası gözetilerek davacı vekilinin istinaf başvurusunun HMK'nın 355. Maddesi gereğince bu hususlarda kabulüne ve ilk derece mahkeme kararının bu yönden kaldırılmasına sair istinaf sebeplerinin reddine karar verilmiştir. Bu kapsamada belirtilen hususlarda yeniden hüküm kurulmuştur.
 
 ## Ankara BAM 21. HD 2022/1266 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/835169500)
 
 Davacı vekili dava dilekçesinde özetle; davacı ile dava dışı ... Ltd Şti. arasında imzalanan genel nakdi ve gayri nakdi kredi sözleşmesini davalıların müşterek müteselsil kefil sıfatı ile imzaladıklarını, borcun ödenmemesi üzerine hesabın kat edilerek davalılara ihtarname gönderildiğini, buna rağmen borcun ödenmemesi nedeniyle davalılar aleyhinde Kapatılan Kayseri 7.İcra Müdürlüğü'nün 2018/500 Esas sayılı dosyası (Kayseri Genel İcra Müdürlüğü'nün 2019/77437 Esas sayılı dosyası) ile başlatılan icra takibinin davalıların itirazlarının haksız ve kötü niyetli itirazlar üzerine durduğunu iddia ederek davalıların borca vaki itirazının iptaline ve takibin kaldığı yerden devamına, asıl alacağın %20'sinden az olmamak üzere icra inkar tazminatının davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -58,6 +62,8 @@ Bu itibarla, hem asıl borçluya, hem de müteselsil kefile aynı anda ihtar gö
 
 ## İzmir BAM 17. HD 2022/1228 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/796123000)
+
 Davacı ... vekili Mahkememize verdiği 01/11/2021 tarihli dilekçesinde; müvekkilinin iş akdinin 25/03/2015 tarihinde sona erdirildiğini işçi alacaklarının tahsili amacıyla İzmir 3. İş Mahkemesinde dava açıldığını, Mahkemenin 27/05/2021 tarihli 2019/540 Esas 2021/302 Karar sayılı kararı ile müvekkilinin 59.384,56 TL işçilik alacağı olduğuna karar verildiği, ilamın İzmir 14. İcra Müd'nün 2017/16193 Esas sayılı dosyasında takibe konu edildiğini, günümüz tarihi itibariyle dosya borcunun 72.967,45 TL olduğunu belirtmiş, alacakların işçilik alacağı olduğu dikkate alınarak müdahale kararı verilmesini talep etmiştir.
 
 …
@@ -68,6 +74,8 @@ ATM'nin 2020/685 sayılı dosyasında alacak davası bulunduğu , söz konusu ç
 Müdahil ... tarafından talep edilen 1.800,000,00 TL alacak talebi yönünden alacak talebinin vekalet ücretine dayalı olduğu , alacak talebiyle ilgili Diyarbakır 5. AHM' nin 2021/603 E sayılı dosyasında devam eden alacak davası bulunduğu söz konusu alacak davasının dava dilekçesinde 15.000,00 TL'lik alacak talebinde bulunulduğu ancak Mahkememize verilen dilekçe de alacak miktarının 1.800.000,00 TL olduğunun belirtildiği ,söz konusu alacağında çekişmeli alacak kapsamında olduğu ancak alacağın varlığı ve tam miktarını belirlemenin yargılamayı gerektirdiği ve söz konusu alacak ile ilgili Diyarbakır 5. AHM dosyasında alacağın varlığı ve miktarının belirlenebileceği bu husus göz önüne alındığında söz konusu çekişmeli alacağında davacı ... AŞ. nin nisap hesabına katılmamasının gerektiği, …
 
 ## İstanbul BAM 13. HD 2022/1218 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/801771800)
 
 Dava, genel kredi sözleşmesine istinaden dava dışı asıl borçlu şirkete kullandırılan kredilerin geri ödemelerinin yapılmadığı ve temerrüdün gerçekleştiği iddiası ile alacağın tahsili amacı ile başlatılan ilamsız icra takibine vaki itirazın iptali, takibin devamı ve icra inkar tazminatı taleplerine ilişkindir.
 
@@ -85,6 +93,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalıların istinaf başvuruları
 
 ## İstanbul BAM 12. HD 2022/1188 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/799001600)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davalı borçlular aleyhinde başlatılan İstanbul Anadolu ...İcra Dairesinin ... esas sayılı icra takip dosyasında, 85.017,62-TL asıl alacak, 4.144,61-TL işlemiş akdi ve temerrüt faizi, 207,23-BSMV, 995,00-TL masraf olmak üzere 90.364,46-TL üzerinden davalı borçluların yapmış olduğu itirazın iptaline, fazla talebin reddine, %40,50 oranında temerrüt faizi ve %5 gider faizi uygulanmasına,alacak likit olduğundan davacı lehine %20'si oranında icra inkâr tazminatının davalılardan tahsiline ,reddedilen kısım için kötü niyet tazminatı talebinin reddine karar verilmiştir.
 
 …
@@ -98,6 +108,8 @@ Davalı asıl borçlunun adresine gönderilen ihtarın tebliğ edildiği ve borc
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalılar vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2022/1186 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/827265000)
 
 Davalılar vekili cevap dilekçesinde özetle; Gölbaşı icra müdürlüğünün ve mahkemelerinin yetkili olduğunu, davacının uyguladığı faiz oranının fahiş olup, müvekkili ...'ın herhangi bir şahsi sorumluluğu bulunmadığını belirterek davanın reddine, %20 oranında kötüniyet tazminatına hükmedilmesini istemiştir.
 
@@ -124,6 +136,8 @@ Genel kredi sözleşmesinden kaynaklanan alacağın tahsili talebiyle başlatıl
 
 ## Ankara BAM 21. HD 2022/1094 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/823368100)
+
 Davacı vekili dava dilekçesinde özetle; davalı borçluların, (dava dışı) asıl borçlu ... Taşımacılık Tekstil Temizlik İnşaat San. Tic.
 
 …
@@ -146,6 +160,8 @@ Bu durumda şekil, ehliyet ve eşin rızasına ilişkin koşullar yerine getiril
 
 ## İzmir BAM 11. HD 2022/1090 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783770900)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece, dosya üzerinden yapılan inceleme neticesinde, mahkemenin 2021/579 E.sayılı dosyasında karşı taraf ...
 
 …
@@ -157,6 +173,8 @@ Bu durumda şekil, ehliyet ve eşin rızasına ilişkin koşullar yerine getiril
 İhtiyati haciz isteyen alacaklı vekilinin istinaf başvurusunun KABULÜ ile Karşıyaka Asliye Ticaret Mahkemesinin 10.01.2022 tarih 2022/4 D.İş 2022/4 Karar sayılı kararının Hukuk Muhakemeleri Kanunu'nun 353/1-b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2022/1084 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/832832600)
 
 …
 
@@ -171,6 +189,8 @@ Otogaz Lpg Bayii Sözleşmesinin 12.4 maddesinde, bayinin sözleşme şartların
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davalı ... ile Davalı ... Ltd. Şti. vekilinin istinaf başvurularının HMK'nın 353(1)b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2022/1082 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783765100)
 
 Davalıların kefil olarak imzalarının yer aldığı 12.12.2013 - 02.05.2013 tarihli Genel Kredi Sözleşmeleri'nin X-2 maddesinde " Müşteri ve kefilleri ile banka arasında çıkacak her türlü anlaşmazlıkta Taraflar'ın defter ve kayıtları ve mikrofilm ve mikro fişlerden alınan kopyalar, elektronik ya da manyetik ortamlardan çıkarılan bilgileri içeren belgeler ile CD-ROM kamera kayıtları, telefon, ses kayıtları, bilgisayar ve benzeri kayıtlar ile ATM kayıtları müstenitli olsun ya da olmasın Hukuk Muhakemeleri Kanunu 193. maddesi uyarınca geçerli bağlayıcı ve kesin delil olacaktır. " düzenlemesi yer almaktadır.Davacı vekili dava dilekçesinde borcun kaynağının takibe esas alınan 22.07.2016 tarihli hesap kat ihtarnamesi olduğunu beyan etmiştir. İşbu davadan önce dava konusu alacakla ilgili İstanbul 2. Asliye Ticaret Mahkemesinin 2017/878 D.İş esas 2017/887 karar sayılı dosyasından ihtiyati haciz kararı alınarak İstanbul ... icra Müdürlüğü’nün ... esas sayılı dosyası ile 23/08/2017 tarihinde işbu davaya dayanak icra takibi başlatılmış, dava ise 21/09/2017 tarihinde açılmıştır. Asıl borçlu şirket ile davacı banka arasında imzalanan borç tasfiye sözleşmesi ise 18.01.2017 tarihlidir.
 Davalı tarafça davaya cevap dilekçesinde, banka ve borçlu şirket ticari kayıtlarına delil olarak dayanılmıştır. Davalılar vekilince 30/10/2018 tarihli bilirkişi raporuna karşı ibraz edilen itiraz dilekçesinde, bilirkişi raporlarının sadece banka kayıtları esas alınarak düzenlendiğini, bu kayıtların, borcu yapılandırılan ve bu süreç içinde ödeme yaptığı tespit edilen dava dışı kredi borçlusu şirketin ticari defter ve kayıtları ile banka kayıtları ile çelişkili olduğunu, bu hususun delil listelerinde belirtilen kredi borçlusu şirketin HMK 195. M. uyarınca defter ve kayıtlarının incelenmesi ile açıklığa kavuşabileceğini belirterek, borçlu şirketin ticari defter ve kayıtlarının celp edilerek bilirkişi raporu alınması talep edilmiş, davalılar vekili bu talebini yargılama sırasında ibraz ettiği bir kısım dilekçeleri ve duruşmalarda tekrar etmiştir.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2024/597 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008572100)
+
 Dava, kooperatif üyeliğinden ihraç kararının kesinleşmediğinin tespiti istemine ilişkin olup, ilk derece mahkemesince yukarıda açıklanan gerekçeyle davanın reddine karar verilmiştir.
 
 …
@@ -34,6 +36,8 @@ Tebligat Kanunu'nun 21. Maddesinde "Kendisine tebligat yapılacak kimse veya yuk
 Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2024/537 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005898700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
 Mahkemece iddia, savunma, alınan bilirkişi raporu ve tüm dosya kapsamına göre, davalı ...'nın, ortaklıktan doğan yükümlülüklerini yerine getirmediği gerekçesiyle 09.02.2018 tarihinde yapılan genel kurul toplantısında alınan kararla ortaklıktan çıkarıldığı, 05.03.2018 tarihinde ihtarname ile kendisine bildirildiği, tebliğ şerhi işletilmediğinden kararın kendisine tebliğ edildiği tarih tespit edilememiş ise de kararın kendisine tebliğ edildiğini davalının da kabul ettiği, davacı kooperatif tarafından tarım ürünlerini işleme tesisi kurmak amacıyla muhtelif tarihlerde değişik bankalardan kredi kullanıldığı, son olarak 2015 yılında ...ndan 1.400.000,00 TL kredi kullanılarak, hem öteki bankalara olan borçların kapatıldığı, hem de tesisin yapımının tamamlandığı, kredinin kooperatife maliyetinin 1.446.264,00 TL olduğu, kredi taksitlerinin faaliyet gelirleri ile ödendiği, kredi taksitlerini ödeyebilmek için ortaklığı devam edenlerden herhangi bir para talep edilmemesine karşılık, ortaklığı sona erenlerden kredi payı olarak 26.295,00 TL talep edildiği, ortaklıktan ayrılanların tesis üzerinde herhangi bir hakları kalmayacağından kredi taksitleri için ortaklığı devam edenlerden herhangi bir
@@ -53,6 +57,8 @@ haklarının kalmayacağı, ortaklığı devam edenlerden herhangi bir para tale
 
 ## İstanbul BAM 45. HD 2024/514 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026475500)
+
 Dava, kooperatif ortaklığından çıkarılmasına ilişkin genel kurul kararının iptali istemine ilişkindir.
 
 …
@@ -66,6 +72,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere,1-Davacılar vekilinin is
 
 ## İstanbul BAM 17. HD 2024/420 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015448500)
+
 Noterliğinin 29/05/2019 tarih .. yevmiye no ile düzenlenen ihraç kararını 10/06/2019 tarihinde tebliğ aldığı, davanın 29/08/2019 tarihinde, 1163 sayılı Kooperatifler Kanunun ve ana sözleşmede öngörülen 3 aylık hak düşürücü sürede açıldığı, davacıya 1163 sayılı kanun ve ana sözleşmede belirlenen usule uygun şekilde 1. ihtarda 10 gün, 2. ihtarda ise 1 aylık ödeme süresi verilerek 2 adet ihtarın keşide edilmediği, 1163 sayılı kanunun 27. ve ana sözleşmenin 16/2 maddesine aykırı olarak 2 adet ihtarnamenin gönderilmemesi nedeniyle alınan ihraç kararı usulsüz olduğundan davacı aleyhine alınan ihraç kararının iptal edilmesinin gerekeceği, genel kurulun, tasfiyenin tamamlanmasına yönelik 1 kereliğine mahsusen 750,00 TL'lik ödemenin ortaklardan tahsili ve yönetim kuruluna bu bağlamda icrai işlem başlatma yetkisinin verilmesine ilişkin alınan 11 ve 13 nolu kararlarının birlikte değerlendirilmesi sonucunda, bu tutarın ortaklardan tahsil edilmesine ilişkin icra takibinin yapılmasına yönelik yaptırım olarak anlaşılması gerekeceği, zira genel kurulca bu aidat ödemesini yapmayan üyeler aleyhine tapu iptal ve tescil davasının açılması yönünde bir karar alınmadığı da dikkate alındığında davalı
 kooperatif tarafından daha önce tapu tescili yapılan davacı aleyhine alınan ihraç kararının bu yönler gözetildiğinde dayanak tutulan genel kurul kararı ile örtüşmediği ve MK'nun 2. maddesinde tanımlanan iyi niyet ilkesi ile bağdaşmadığı bildirilmiştir."...Dava kooperatif üyeliğinden ihraç kararının iptali istemidir. 1163 Sayılı Kooperatifler Kanunu'nun 27 ve Yapı Kooperatifleri tip anasözleşmesinin 14. maddelerinde parasal yükümlülüklerini yerine getirmeyen kooperatif üyelerinin ihraç prosedürü düzenlenmiştir.
 
@@ -74,6 +82,8 @@ Hukuk Dairesinin 2011/3617 Esas, 2012/2430 Karar sayılı ilamı).Dosya kapsamı
 Bu durumda, davalı kooperatif ana sözleşmesi, kanuna aykırı olamayacağından kanun ve kanun ile paralel düzenlenen Yapı Kooperatifleri tip anasözleşmesinin dikkate alınarak değerlendirme yapılması gerekir. Buna göre somut olayda, Bakırköy ...
 
 ## Adana BAM 9. HD 2024/243 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004877900)
 
 Davalı vekilinin cevap dilekçesinde özetle; davaya konu 27/07/2017 tarihli genel kurul toplantısının usulüne uygun olarak davacılara davetiye ile bildirildiğini, gerekli ilanların yapıldığını, toplantının yapıldığı tarihte hazirun listesinin imza karşılığında düzenlendiğini, hükümet komiserinin huzurunda bütün işlemlerin yapıldığını, alınan genel kurul kararının davalılara tek tek iadeli taahhütlü bildirim ile tebligat karşılığında bildirildiğini, bütün işlemlerin usulüne uygun olarak yapıldığını, davacıların ihraç sebebinin ise, kooperatifin kar amacı gütmeyen, üyelerin ...Gölü'nde tuttukları balıkları kooperatife bedeli karşılığı teslim ettiklerini, kooperatifinde bu balıkları cüzi bir miktar kar payı ile sattığını, bu şekilde kooperatife ve köye gelir getirmeyi amaçlayan kuruluş olduğunu, toplam 101 üyesinin bulunduğunu, bütün üyelerin kooperatifin amacı ve ilkeleri doğrultusunda hareket ettiğini ancak davacıların kooperatifin amaç ve çıkarı için değil, kendi çıkarları için hareket ederek, avladıkları balıkları kooperatife değil 3.
 
@@ -91,6 +101,8 @@ Dosya kapsamı, mevcut delil durumu ve ileri sürülen istinaf sebepleri dikkate
 Maddesinde belirlenen 3 aylık iptal davası açma hakkının, ihraç kararlarına yönelik tanınmış bir süre olmakla birlikte, birleşen dava davacılarının ihracına karar verilen yönetim kurulu kararının birleşen dava davacılarına tebliğ edildiği, yönetim kurulu kararına karşı genel kurula itiraz edilmediği, birleşen dava davacıları tarafından iptali istenilen genel kurul toplantısına iştirak edildiği, toplantıda hazır bulunularak alınan kararlara muhalefet şerhi konulmadığı bu nedenle davanın 1 aylık hak düşürücü süreye tabi olup, süresinde açılmadığı anlaşıldığından, birleşen davanın dava şartı yokluğundan usulden reddine ilişkin mahkemece isabetli şekilde değerlendirilme yapıldığı anlaşılmakla, birleşen dava davacıları vekilinin istinaf başvurusunun esastan reddine dair aşağıdaki şekilde karar vermek gerekmiştir.
 
 ## İstanbul BAM 45. HD 2024/221 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999899300)
 
 İnşaat imalatı için dosyaya sunulan herhangi bir imar durum belgesi ve belediye yetkilileri tarafından onaylanan bir proje mevcut olmadığına göre hangi zaman diliminde ya da kooperatif ortaklarının hangi dönemlerinde imara ve projeye aykırı imalat yaptıklarını söylemenin mümkün olmadığı, ilgili inşaat imalatlarının hangi imar durum belgesi ya da belediye tarafından onaylı hangi projeye dayalı aykırılık olduğu hususlarının açığa çıkarılması gerektiği,Davacı vekili tarafından iddia edilen bahse konu taşınmazdaki teras duvarlarının buzlu cam seperatörleri ile yükseltilmesi konusunda Beykoz Cumhuriyet Başsavcılığı tarafından yazılan yazıda buzlu camların ilgilisi tarafından sökülerek eski haline getirildiği tespit edildiği, bu hususun dosyaya sunulu fotoğraflarla da sabit olduğu hususlarında görüş bildirilmiştir.
 2-Bilirkişi heyeti tarafından düzenlenen ek raporda; dosya konusu taşınmazda 13/12/2019 tarihinde yerinde inceleme yapıldığı, dava konusu taşınmaz terasına çıkılarak gerekli ölçümler yapıldığı ve terasın fotoğraflarının çekildiği, Davacı vekili tarafından kooperatif yönetiminden alındığı beyan edilen, bahse konu taşınmaza ait tip mimari projeye göre ölçülerin ve terasın şeklinin kontrol edildiği ayrıca terastan görünen çevredeki ve bitişikteki emsal dairelerin teraslarının da dava konusu terastan fotoğraflarının çekildiği, fakat emsal daireler ilgili kişilere ulaşılamadığından ya da izin alınamadığından bizzat görülemediği, Davaya konu dairenin bitişiğindeki (Emsal-1) daire ile dava konusu daire terası kıyaslandığında;
@@ -119,6 +131,8 @@ Başka bir deyişle; Yargıtay bozma ilamında belirtilen zamanaşımının baş
 
 ## Kayseri BAM 6. HD 2023/2396 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976337100)
+
 Davacı dava dilekçesinde özetle; davacı vekili müvekkilinin konut sahibi olmak amacıyla davalı kooperatifin 1525 numaralı ortağı olduğunu, müvekkilinin kooperatif ana sözleşmesinin 14. maddesinde yer alan parasal yükümlülüklerin ihlali sebebiyle 04/01/2021 tarihli 2021/18 karar sayılı yönetim kurulu kararıyla ortaklıktan çıkarıldığına karar verildiği ancak davalı kooperatifin 18/08/2015 tarihli "taahhütname" başlıklı belge ile müvekkiline isabet eden ... İlçesi, ... ada, ... parsel, ... blok, .... kat ... nolu bağımsız bölümün inşaat maliyeti, mesken masrafı ve benzeri kalemlerde borcu olmadığını bildirdiği, buna rağmen mezkur bağımsız bölümün tapusu vermediğini, buna ilişkin 1.
 
 …
@@ -140,6 +154,8 @@ Davacı vekilinin istinaf talebi işbu sebeple yerinde görülmüş, söz konusu
 
 ## Kayseri BAM 6. HD 2023/2192 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976459900)
+
 Kayseri Genel İcra Müdürlüğü'nün ... esas sayılı dosyasının incelenmesinde; alacaklının ... Kooperatifi, borçlunun ... olduğu, davalı hakkında 61.655,17 TL 30.09.2019 tarihli kesin hesap maliyeti 1.261,21 TL faiz, 24.150, TL kira alacağı 476,38 TL faiz olmak üzere toplam 87.497,76-TL alacak üzerinden ilamsız takip başlatıldığı, takip dayanağı olarak 30.06.2019 tarihli kesin hesap maliyet ve kira alacağı olarak gösterildiği borçlunun süresinde yaptığı itiraz ile takibin durduğu anlaşılmıştır. Konut Yapı Kooperatif Anasözleşmesinin 61. Maddesinde konutun kesin maliyet bedelinin nasıl belirleneceği düzenlenmiş olup bu düzenlemeye göre Geçici ortalama konut maliyetlerinin hesaplanması ve endeksleme sonucu belirlenen tutara kesinleşen şerefiye bedelinin ekleneceği veya indirileceği böylece her konutun tespit tarihindeki değerlerle kesin maliyet bedelinin oluşacağı her ortağın kendisine düşen konutu kesin maliyet bedeli üzerinden kabule mecbur olduğu düzenlenmiştir.Davacı kooperatifin 09.12.2018 tarihli genel kurulunun 4/a bendinde daha önce teknik komisyon tarafından çıkartılan 27.04.2014 tarihli genel kurulunun 12.
 Maddesinde genel kurulca kabul edilen konut kesin maliyet hesabında kooperatif ana sözleşmesi 61/1-B maddesi uyarınca endeksleme yapılmadan belirlendiği belirtilerek bundan ötürü çıkarılan konut kesin hesap maliyetinin iptal edilmesi ile kooperatif ana sözleşmesinin 61. Maddesine uygun şekilde endeksleme yapılarak konut kesin maliyetinin belirlenmesine karar verildiği görülmüştür. 09.12.2018 tarihli Olağanüstü Genel Kurul toplantısının 4. Gündem maddesine istinaden yeniden konut kesin maliyet hesabının çıkarılmasına karar verilmesi nedeniyle, kooperatif yönetim kurulunun 25.12.2018 tarih ve ... nolu kararı ile ana sözleşmenin 61. maddesine göre konut kesin maliyetinin komisyon halinde Mali Müşavir ..., İnşaat Mühendisi ...ve İnşaat Mühendisi ... tarafından çıkarılmasına karar verildiği, Hesap komisyonu tarafından 19.03.2019 tarihli “Konut Kesin Maliyet Raporu” hazırlanarak aynı gün Kayseri 1.
 
@@ -148,6 +164,8 @@ Komisyon raporuna göre; ... bloğun 14 daire ve 3 işyerinin arsa sahibine, 42 
 birlikte Kooperatifin en yetkili organı genel kuruldur. Genel kurullarda hakkaniyetin gerektirdiği ölçüde gerekli kararlar alındığı gibi daha önceden alınan kararlarda değiştirilebilir.
 
 ## İzmir BAM 11. HD 2023/1902 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975534600)
 
 Davalı ... vekili, davacıların dava açmakta hukuki yararının bulunmadığını, icra takiplerinin kesinleştiğini, esas yönden ise, müvekkilinin 14.05.2014 tarihinde yönetim kurulu başkanlığından ve asil üyelikten istifa ettiğini, kooperatifin alacaklılarına karşı yalnızca malvarlığı ile sorumlu olduğunu, müvekkilinin herhangi bir kusurunun ve ihmalinin bulunmadığını savunarak davanın reddine karar verilmesini talep etmiştir.
 
@@ -169,6 +187,8 @@ ile davalı kooperatif arasındaki ortaklık ilişkisinin 2012 yılında sona er
 Davalı ..., davalı ... vekili, davalılar .. ve ... vekilinin istinaf başvurularının Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2023/1877 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977021200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davalı kooperatif üyesi olan davacının kooperatif tarafından alınan karara ve yapılan ihtara rağmen payına düşen kredi tutarını ödemediği, 2015 yılına ilişkin mandalina ürününü de kooperatife teslim etmediği, ana sözleşmede düzenlenen ve uyması gereken üyelik görevlerine aykırı davrandığı, ihraç kararının ana sözleşmeye ve ilgili düzenlemelere uygun olarak alındığı, belirtilerek; davanın reddine karar verilmiştir.
 

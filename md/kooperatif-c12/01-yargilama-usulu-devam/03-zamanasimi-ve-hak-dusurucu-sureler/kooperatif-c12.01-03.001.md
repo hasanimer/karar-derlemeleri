@@ -26,6 +26,8 @@ Somut olayda, İlk Derece Mahkemesince istinaf kanun yolu açık olarak verilen 
 
 ## Danıştay 6. D. 2022/2977 E., 2023/7048 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021935500)
+
 Belediye Başkanlığı tarafından;
 Uyuşmazlık konusu taşınmazlar üzerindeki inşai faaliyetlerin mahkeme kararı doğrultusunda ... tarih ve ... sayılı işlemle durdurulduğu, davacının zararı öğrendiği tarihten itibaren bir yıl her halükarda beş yıl içinde idareye başvurması ve bu başvurunun reddi halinde yasal süresi içerisinde bakılan davayı açması gerektiği, davacının zararı 17.10.2014 tarihinde öğrendiği kabul edileceğinden tazminat talebine konu davayı en geç 05.11.2003 tarihinde açması gerektiği, davacı kooperatifin yapı ruhsatı verilmesi istemiyle yaptığı 20.02.2014 tarihli başvurunun 22.04.2014 tarihinde zımnen reddedildiği, bu durumda dahi altmış günlük dava açma süresinin geçtiği, davacının zarar ettiğini iddia ettiği tarihin idarenin 05.11.1998 tarihli işlemi ile gerçekleştiği, süregelen zararın bulunmadığı, Belediyece sadece mahkeme kararının gereğinin yerine getirildiği, söz konusu imar planının iptal edilmesinde belediyenin herhangi bir kusurunun bulunmadığı, davacının dava dilekçesinde sadece zararını ve yasal faizini talep ettiği, zararı kabul anlamına gelmemekle birlikte taleple bağlılık ilkesi gereği tespit edilen zarar bedeline yasal faiz işletilmesi yerine alacağın güncellenmesinin yasal dayanağının
 bulunmadığı, faturaya dayalı alacağın gayrimenkul gibi zaman içerisinde ekonomik olarak değer farklılığı gösteren bir alacak türü olmadığı, dava tarihine göre zararın güncellemesinin hatalı olduğu, davacının ancak temerrüt tarihinden itibaren faiz talebinde bulunabileceği, yıllar sonra dava açmasının külfetinin idareye yüklenemeyeceği, bilirkişi raporunda hesaplanan zararı kabul etmedikleri, faturalandırılmayan alacakların ve emlak vergisi ödemelerinin hesaplamada dikkate alınmasının hukuka aykırı olduğu, davacı kooperatifin eser sözleşmesinden kaynaklanan zararının tazminini talep ettiği, bu tür alacak davalarının beş yıllık zamanaşımı süresine tabi olduğu, bir an için zamanaşımının genel zamanaşımı süresi olan on yıllık süreye tabi olduğu düşünülse bile davaya konu fatura bedellerinin 1998 yılında ödendiği göz önüne alındığında her halükarda bu sürenin de geçtiği, zamanaşımı itirazları değerlendirilmeksizin verilen kararın usul ve yasaya aykırı olduğu ileri sürülmektedir.
@@ -35,6 +37,8 @@ bulunmadığı, faturaya dayalı alacağın gayrimenkul gibi zaman içerisinde e
 Davanın yukarıda özetlenen gerekçeyle, davacının 1.989.452,52 TL maddi tazminat isteminin 1.985.478,71 TL'lik kısmının kabulüne, 1.985.478,71 TL maddi tazminatın, 100.000,00 TL'lik kısmının davanın açıldığı 17.10.2014 tarihinden, kalan 1.885.478,71 TL'lik kısmının ise ıslah dilekçenin davalılara tebliğ edildiği 06.12.2021 tarihinden itibaren işleyecek yasal faiziyle birlikte müştereken ve müteselsilen davalı idareler tarafından davacıya ödenmesine, 3.973,81 TL ile bu kısma ilişkin faiz taleplerinin ise reddine ilişkin ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının temyiz edilen kabule ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 7. D. 2020/2263 E., 2022/4211 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869030400)
 
 İlk Derece Mahkemesi kararının özeti: … Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; olayda, vergiyi doğuran olay 2011 yılında gerçekleştiğinden zamanaşımı süresinin son gününün 31/12/2016 olduğu, bu nedenle, 11/03/2019 tarihinde ihtirazi kayıtla verilen beyanname üzerine tarh ve tahakkuk ettirilen vergilerin zamanaşımına uğradığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
 
@@ -47,6 +51,8 @@ Yukarıda yer verilen hükümler dikkate alındığında, olayda, ivazsız olara
 …. Bölge İdare Mahkemesi … Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Yargıtay HGK 2016/121 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/185559000)
 
 Davalı vekili, davanın süresinde açılmadığını, davacının ileri sürdüğü 40.000,00 TL'lik senet ile ilgili kayıt bulunmadığını, davacının iddialarının soyut olduğunu savunarak, davanın reddini istemiştir.
 
@@ -66,6 +72,8 @@ SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararını
 
 ## Yargıtay HGK 2015/1196 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113591900)
+
 Davalı vekili, parasal yükümlülüklerini yerine getirmeyen davacının, 23.01.2008 tarihli yönetim kurulu kararıyla üyelikten ihraç edildiğini ve ihraç kararının davacıya 08.02.2008 tarihinde tebliğ edildiğini, bu nedenle dava tarihi itibariyle üç aylık hak düşürücü sürenin sona erdiğini, öte yandan davalının altı yıldır genel kurullara katılmadığını ve aidatlarını ödemediğini savunarak, davanın reddini istemiştir.
 
 Mahkemece, iddia, savunma, toplanan kanıtlar ve tüm dosya kapsamına göre; davacı hakkında alınan yönetim kurulu ihraç kararının 08.02.2008 tarihinde usulsüz olarak davacının hissedarı bulunduğu şirkette çalışan kardeşine tebliğ edildiği, bu bakımdan yasada öngörülen üç aylık hak düşürücü sürenin sona ermediği, ihraç kararından önce borç miktarını açık bir biçimde gösterir iki ihtar çekilmesine ilişkin prosedürün yerine getirilmediği, davacıya borcunu ödemesi için yalnızca bir ihtar çekildiği gerekçesiyle, davanın kabulü ile ihraç kararının iptaline karar verilmiştir.
@@ -84,6 +92,8 @@ S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile, direnme karar
 
 ## Yargıtay 6. HD 2024/2859 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086176300)
+
 İlk Derece Mahkemesince; kooperatif üyeliğinden ihraç kararının iptali davasında, davalı kooperatif tarafından davacıya gönderilen ihtarnamelerin birbiriyle uyumsuz olduğu, bu haliyle ihraç kararının dayanağı ihtarnamelerin usulsüz olduğu gerekçesiyle, davanın kabulüne karar verilmiştir.
 
 …
@@ -93,6 +103,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 SONUÇ: Yukarıda açıklanan nedenlerle Konya Bölge Adliye Mahkemesi 6. Hukuk Dairesi kararına ilişkin davacı vekilinin tüm temyiz istemlerinin reddiyle usul ve kanuna uygun bulunan kararın davalı yararına ONANMASINA …
 
 ## Yargıtay 6. HD 2024/2435 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085681100)
 
 Davacı vekili dava dilekçesinde özetle; davalı ... ile müvekkili arasında 17/11/2005 tarihinde hisse devri sözleşmesi imzalandığını, kooperatif hissesinin müvekkil adına devri için kooperatife başvuran müvekkile kooperatif yetkilileri tarafından ... adına bir kooperatif hissesi bulunmadığının bildirildiğini, bunun üzerine davalı ... adına kooperatif üyeliğinin tespiti talepli dava açıldığını, davanın tüm masraflarını müvekkilinin karşıladığını, yargılama sonucu davalının kooperatif üyesi olduğunun tespit edildiğini, ancak kooperatif hissesini mahkeme kararıyla iktisap eden davalı ...'ın, hisse devri sözleşmesi gereğince hissesini devretmeye bir türlü yanaşmadığını, müvekkilini sürekli oyaladığını, müvekkilinin 06/04/2016 tarihinde davalıya ihtarname çekerek hisse devri sözleşmesi gereği davalıdan devir borcunu ifa etmesini talep ettiğini, devam eden süreçte haricen edinilen bilgiye göre davalının kendi adına tespitine karar verilen bağımsız bölüm tapusunu almak yerine kooperatif ile anlaşarak 82.500,00 TL karşılığında tapudan vazgeçtiğini, bu tutar üzerinden davalı aleyhine icra takibi başlatıldığını, davalının haksız itirazıyla takibin durduğunu, diğer taraftan taşınmazın rayiç
 değerinin daha yüksek olduğunu, takibe konu tutarın müvekkilinin zararını karşılamayacağını, bu nedenle itirazın iptali yanında alacak davası açtıklarını ileri sürerek itirazın iptaline ve fazlaya ilişkin hakları saklı kalmak kaydıyla 30.000,00-TL alacağın 08/08/2012 tarihinden itibaren işleyecek ticari faiziyle davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
@@ -115,6 +127,8 @@ Davacı vekilinin temyiz itirazlarının kabulüyle temyiz olunan Bölge Adliye 
 
 ## Yargıtay 10. HD 2024/2139 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045186300)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
 …
@@ -131,6 +145,8 @@ Davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile 
 
 ## Yargıtay 2. HD 2023/3222 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982322100)
+
 Davacı kadın vekili dava dilekçesinde; davalı ile müvekkilinin uzun süre Almanya'da yaşadıklarını, aile yapıları gereğince müvekkili ve çocuklarının kazançlarını ailenin reisi olan davalıya verdiklerini ve onun adına ekli listedeki taşınmazların edinildiğini belirterek malların tasfiyesini talep etmiş; davacı kadın vekili 16.05.2005 tarihli dilekçesinde 6 adet taşınmaz yönünden alacak miktarının toplam 90.000,00 TL olarak açıklamış; davacı kadın vekili 24.04.2014 tarihli dilekçesiyle talep miktarını toplam 180.000,00 TL'ye yükseltmiştir.
 
 …
@@ -144,6 +160,8 @@ definin ileri sürülüğü, dava ve ıslah tarihleri üzerinden 10 yıllık zam
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2023/2354 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932642000)
 
 Davacı vekili dava dilekçesinde; müvekkili banka ile BL-MY İnşaat Sanayi Turizm Otomotiv Tekstil Doğalgaz İthalat İhracat ve Ticaret A.Ş. arasında Doğanlı İnşaat Sanayi İthalat İhracat ve Ticaret Limited Şirketi'nin kefil olduğu 31.12.2007 tarihli genel kredi sözleşmesi imzalandığını, müteselsil kefil olan şirketin kefaletine ek olarak müvekkili banka lehine Ankara ili, Gölbaşı İlçesi, Bahçelievler Mahallesinde kain ve tapuya 320 ada 1 parselde kayıtlı 15-26 nolu bağımsız bölümler üzerinde ipotek tesis edildiğini, taraflar arasında akdedilen sözleşmeye istinaden asıl borçlu şirkete müvekkili bankaca teminat mektupları ve çek karneleri kullandırıldığını, müvekkili bankanın bahsi geçen sözleşmelerden çeklerden ve teminat mektuplarından dolayı bahsi geçen şirketlerden nakit ve gayri nakit alacakları bulunduğunu, alacaklarının ödenmemesi üzerine tahsil amacıyla Ankara Gayrimenkul Satış İcra Müdürlüğünün 2021/1886 E. sayılı dosyası üzerinden asıl borçlu şirkete ipoteğin paraya çevrilmesi yoluyla ilamlı icra takibine başlandığını, müteselsil kefil şirkete karşı Ankara 9.
 
@@ -160,6 +178,8 @@ Davalı ...
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/1445 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910136700)
 
 Davacı vekili dava dilekçesinde özetle; müvekkiline ait bağımsız bölümün davalı kooperatifin yanlış yapmış olduğu inşaat nedeni ile komşu parsele tecavüzlü olmasından dolayı komşu taşınmaz maliki tarafından müvekkili aleyhine men'i müdahale davası açıldığını ve açılan davanın müvekkili aleyhine sonuçlandığını, davalı kooperatifin 15.10.2010 tarihli protokol, diğer davalının da 02.08.2015 tarihli toplu yapı yönetimi kat malikleri kurulu tutanağının 6 ncı maddesiyle durumu kabul ettiklerini, ayıplı ifadan dolayı davalıların sorumlu olduğunu ileri sürerek taşınmaz bedeli ile yıkım bedeli olarak fazlaya ilişkin haklarını saklı tutularak 300.000,00 TLnin davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -178,6 +198,8 @@ Davacı vekilinin temyiz itirazlarının kabulü temyiz olunan Bölge Adliye Mah
 
 ## Yargıtay 11. HD 2023/906 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/920623000)
+
 Davalı cevap dilekçesinde; ... Dış Ticaret Anonim Şirketinin, 30.06.2015 tarihinde münfesih sayılarak tescilli adresine ihtarda bulunulduğunu, ihtarın sicil gazetesinde yayımlandığını, yasal süre içinde ihtara cevap verilmemesi nedeniyle şirketin sicil kaydının 04.11.2015 tarihinde resen silindiğini, davanın, 6102 sayılı Türk Ticaret Kanunu'nun (6102 sayılı Kanun) geçici 7 nci maddesi uyarınca beş yıllık yasal süre içinde açılmaması nedeniyle süre yönünden reddinin gerektiğini, müdürlüğün yasal hasım olması ve dava açılmasına sebebiyet vermemesi nedeniyle aleyhine yargılama gideri ve vekalet ücretine hükmedilmemesini talep etmiştir.
 
 …
@@ -194,6 +216,8 @@ Davanın, hak düşürücü süreden sonra açılmış olması nedeniyle, yasada
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/358 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/901462700)
 
 İlk Derece Mahkemesi kararı davacı vekili tarafından duruşma istemli temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 31.01.2023 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -216,6 +240,8 @@ Taraflar arasındaki ilişkinin kooperatif hukukundan kaynaklanması nedeniyle T
 
 ## Yargıtay 6. HD 2022/3621 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791582800)
+
 Mahkemece, asıl ve birleşen davanın kabulüne dair verilen karara karşı davalı vekilinin istinaf kanun yoluna başvurması üzerine, Ankara Bölge Adliye Mahkemesi 23. Hukuk Dairesince, yeniden esas hakkında karar verilerek, asıl ve birleşen davaların reddine karar verilmiştir.
 
 …
@@ -228,6 +254,8 @@ SONUÇ : Yukarıda 1. bentte açıklanan nedenlerle asıl ve birleşen davada da
 
 ## Yargıtay 6. HD 2021/1682 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720771600)
+
 Davacı vekili, davalı kooperatifin ortağı olan müvekkilinin usulsüz ihtarlar sonucu yönetim kurulu kararıyla ortaklıktan çıkarılmasına karar verildiğini, bu karardan sonra 20.01.2002 tarihinde yapılan genel kurulda da müvekkilinin ortaklıktan çıkarılmasına karar verildiğini ve çıkarma kararının usulsüz olduğunu ileri sürerek, çıkarma kararının iptaline, aksi halde ödediği 14.367,00 TL'nin faiziyle birlikte tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, mali yükümlülüklerini ihtarlara rağmen yerine getirmeyen davacının ortaklıktan çıkarılmasının yerinde olduğunu, mali yükümlülüklerini yerine getirmeyen davacının çıkarma kararına karşı dava açmasının iyiniyet ilkesiyle bağdaşmadığını, dava için öngörülen hak düşürücü sürenin dolduğunu savunarak, davanın reddini istemiştir.
@@ -239,6 +267,8 @@ Mahkemece ihraç kararının iptaline ilişkin talebin reddinde isabet bulunmakt
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2021/1256 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/702962400)
 
 Davacı vekili; müvekkilinin davalı kooperatifin üyesi olduğunu, kurada A blok 21 nolu bağımsız bölümün isabet ettiğini, kooperatife olan aidatlarını düzenli olarak ödediğini, kendisine isabet eden dairenin kooperatifin borçları nedeniyle satıldığını ileri sürerek kuradan isabet eden dairenin muadili bir dairenin verilmesine, aksi halde isabet eden dairenin dava değerindeki rayiç bedelinin ve yoksun kaldığı gelirin hesaplanarak davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -255,6 +285,8 @@ Kooperatif üyeleri ile kooperatif arasındaki üyelik sıfatının devamına ve
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 5. HD 2021/1244 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634769300)
 
 Davacı vekili, 3.000,00-Euro alacağın tahsiline yönelik takibe itirazın iptali ile inkar tazminatına karar verilmesini istemiştir.
 

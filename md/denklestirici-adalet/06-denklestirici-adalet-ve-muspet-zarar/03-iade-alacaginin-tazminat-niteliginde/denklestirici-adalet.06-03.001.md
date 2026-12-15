@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2015/2676 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/328486200)
+
 Davacı müteahhit asıl davada; davalı ile imzaladığı eser sözleşmesinde imalatın bayındırlık birim fiyatı + % 10 üzerinden hesaplanacağının kararlaştırıldığını, 74.000 TL çek verildiğini bunun takibe konulduğunu, ayrıca sözleşme dışı yaptığı ilave işlerin olduğunu belirterek şimdilik 100 bin TL nin tahsilini istemiştir.
 
 …

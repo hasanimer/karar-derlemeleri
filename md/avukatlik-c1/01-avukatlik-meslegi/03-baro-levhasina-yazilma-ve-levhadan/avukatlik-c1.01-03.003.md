@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 8. D. 2023/2089 E., 2025/2434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162342200)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -36,6 +38,8 @@ Bu halde yönetim kurulunun isteği üzerine disiplin kurulu, avukatın işten y
 2\. ... Bölge İdare Mahkemesi ...İdari Dava Dairesinin ...gün ve E:..., K:...sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2021/5010 E., 2025/1991 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169124400)
 
 Normlar hiyerarşisine göre kanunların uygulanırlığını sağlamaya, kanunda verilmiş olan bir hakkın kullanılmasının açıklanmasına yönelik olarak yönetmelik, genelge, tebliğ, talimat adıyla yapılan düzenlemelerde, kanun ile verilmiş olan hakkı genişletici veya daraltıcı, uygulamayı zorlaştırıcı mahiyette hükümlere yer verilemeyeceği hukukun genel ilkelerindendir. 5684 sayılı Kanun'un 30. maddesiyle davalı idareye verilen yetki, sigorta hakemlerinde aranacak deneyim ve bu deneyime esas teşkil eden bilginin tespitine ilişkin ölçütleri belirlemekle sınırlanmış ve sigorta hakemlerine yönelik yönetmelikle düzenlenecek hususlar sigorta hakemlerinin çalışma usûl ve esasları, kararların ne şekilde düzenleneceği, liste tutulmasına ilişkin esaslar gibi hususlar olarak belirlenmiştir. Ayrıca 5684 sayılı Kanun'un 30. maddesinin 19. fıkrasında, sigorta hakemliği yapamayacak kişiler sayılmış ve 1136 sayılı Kanunu'nun 12. maddesinde, hakemliğin avukatlıkla birleşebilen işlerden olduğu hususu düzenlenmiştir.
 
@@ -80,6 +84,8 @@ Anılan kişi hakkında 1136 sayılı Kanun'un 5/1-a maddesinde sayılan suçlar
 
 ## Danıştay 8. D. 2023/4592 E., 2024/7897 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194500600)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; baro levhasına kayıt talebinde bulunan müdahil hakkında, FETÖ/PDY silahlı terör örgütüne üye olmak suçundan ...
 
 …
@@ -94,6 +100,8 @@ belirtilerek, anılan kararın bozulması gerektiği ileri sürülmüştür.
 
 ## Danıştay 8. D. 2023/3711 E., 2024/7887 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147033100)
+
 Karar veren Danıştay Sekizinci Dairesince, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 46. maddesi uyarınca, ilgilinin baro levhasına kayıt edilmesinde ısrar edilmesi ilişkin Türkiye Barolar Birliği Yönetim Kurulu kararının iptali istemiyle açılan davanın, anılan maddenin (c) bendinde belirtilen "Belli bir meslekten, kamu görevinden veya öğrencilik statüsünden çıkarılma sonucunu doğuran işlemlere karşı açılan iptal davaları"ndan olduğu anlaşıldığından, temyiz isteminin kabulü ile ... Bölge İdare Mahkemesi .... İdari Dava Dairesinin ... tarih ve E:..., K:... Temyiz No:... sayılı kararı kaldırılarak; Tetkik Hâkiminin açıklamaları dinlendikten ve dosyadaki belgeler incelendikten sonra işin gereği görüşüldü:
 
 …
@@ -101,6 +109,8 @@ Karar veren Danıştay Sekizinci Dairesince, 2577 sayılı İdari Yargılama Usu
 2\. ... Bölge İdare Mahkemesi .... İdari Dava Dairesinin... tarih ve E:... K:... sayılı kararının düzeltilerek ONANMASINA …
 
 ## Danıştay 8. D. 2023/3151 E., 2024/7634 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142442300)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; ... hakkında başkasına ait banka veya kredi kartının izinsiz kullanılması suretiyle yarar sağlama suçundan ...
 
@@ -116,6 +126,8 @@ Somut olayda, dava konusu işlem tarihinde ... hakkında banka veya kredi kartla
 
 ## Danıştay 8. D. 2022/5475 E., 2024/7359 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142544300)
+
 1136 sayılı Avukatlık Kanunu'nun avukatlık mesleğine kabulde engellerin düzenlendiği 5. maddesinin üçüncü fıkrasında, aynı maddenin birinci fıkrasının (a) bendinde yazılı cezalardan birini gerektiren bir suçtan kovuşturma altında bulunması hâlinde, avukatlığa alınma isteği hakkındaki kararın bu kovuşturmanın sonuna kadar bekletilmesine karar verilebileceği şeklindeki düzenlemede yer alan "kovuşturma altında bulunması" ibaresi, 30/11/2021 tarih ve 31675 sayılı Resmî Gazete'de yayımlanan 7343 sayılı Kanunun 25. maddesiyle "dolayı hakkında kamu davası açılmış olması" şeklinde değiştirilmiştir.
 
 Kanun değişikliğine ilişkin gerekçe; "Önergeyle, 1136 sayılı Avukatlık Kanununun 5. maddesinde ibare değişikliği yapılmaktadır. Düzenlemeyle, avukatlığa kabule engel hallerin düzenlendiği Kanunun 5. maddesinin üçüncü fıkrasında yer alan "kovuşturma" ibaresinin uygulamada soruşturma aşamasını da kapsayacak şekilde geniş yorumlanması sebebiyle meydana gelen hak kayıplarının önlenmesi amacıyla, söz konusu ibarenin iddianamenin kabulü ile başlayan evreyi ifade edecek şekilde "kamu davası açılmış olması" ibaresi ile değiştirilerek tereddütlerin giderilmesi amaçlanmıştır." şeklindedir.
@@ -125,6 +137,8 @@ Kanun değişikliğine ilişkin gerekçe; "Önergeyle, 1136 sayılı Avukatlık 
 2\. ... Bölge İdare Mahkemesi ...İdari Dava Dairesi'nin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2022/5408 E., 2024/6641 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189406300)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen... tarih ve E:..., K:... sayılı kararında; UYAP üzerinden yapılan incelemede, Şanlıurfa Barosu levhasına avukat olarak yazılma istemiyle başvuruda bulunan ... hakkında "FETÖ/PDY silahlı terör örgütüne üye olma" suçundan ...
 
@@ -137,6 +151,8 @@ Türkiye Barolar Birliğinin İddiaları: Davalı idare tarafından, dava konusu
 (X)- Dava, ...'ın baro levhasına avukat olarak yazılmasına dair Şanlıurfa Barosu Yönetim Kurulu'nun ... tarih ve... sayılı kararının uygun bulunmasına ilişkin Türkiye Barolar Birliği Yönetim Kurulu'nun ... tarih ve ... sayılı kararının bir daha görüşülmek üzere Adalet Bakanlığınca geri gönderilmesi üzerine ilk kararda ısrar edilmesine yönelik Türkiye Barolar Birliği Yönetim Kurulu'nun... tarih ve ... sayılı kararının iptaline karar verilmesi istemiyle açılmıştır.
 
 ## Danıştay 8. D. 2023/3207 E., 2024/6639 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189427900)
 
 İlk Derece Mahkemesi kararının özeti: .... İdare Mahkemesince verilen... tarih ve E:..., K:... sayılı kararında; ...
 
@@ -155,9 +171,13 @@ Bu itibarla, avukatlık mesleğinin hukuki niteliğine ilişkin Avukatlık Kanun
 
 ## Danıştay 8. D. 2022/121 E., 2024/6240 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124328400)
+
 Davacı tarafından, baro levhasına kaydının yapılması ve ruhsatname verilmesine ilişkin talebinin reddine ilişkin Kilis Barosu Yönetim Kurulu kararına karşı yapılan itirazın süre yönünden reddine ilişkin Türkiye Barolar Birliği Yönetim Kurulu işlemi ve bu kararın onaylanmasına ilişkin Adalet Bakanlığı işleminin iptali istemiyle açılan davada, dava konusu işlemin tesisi ile ilgilinin baro levhasına yazılarak herhangi bir statü elde etmediği, davaya konu işlem ile bu statünün sonlandırılması sonucunu doğuracak herhangi bir durumun da mevzubahis olmadığı dikkate alındığında uyuşmazlığın 2577 sayılı Kanunun temyiz kanun yoluna başvurulabilecek davaların tahdidi olarak sayıldığı 46. maddesinin 1. fıkrasının (c) bendinde yer alan "belli bir meslekten, kamu görevinden veya öğrencilik statüsünden çıkarılma sonucunu doğuran işlemlere karşı açılan iptal davası" olarak nitelendirilemeyeceği anlaşılmaktadır.
 
 ## Danıştay 8. D. 2024/6456 E., 2024/6219 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124327100)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; ... hakkında "Silahlı Terör Örgütüne Üye Olma" suçundan yapılan yargılama neticesinde, ...
 
@@ -168,6 +188,8 @@ Davacı tarafından, baro levhasına kaydının yapılması ve ruhsatname verilm
 Uyuşmazlıkta, "1 yıl 10 ay süre ile işten çıkarma" cezasının iptali istemiyle açılan davanın, 2577 sayılı Kanunun temyiz kanun yoluna başvurulabilecek davaların tahdidi olarak sayıldığı 46. maddesinin 1. fıkrasının (c) bendinde yer alan "belli bir meslekten, kamu görevinden veya öğrencilik statüsünden çıkarılma sonucunu doğuran işlemlere karşı açılan iptal davası" olarak nitelendirilemeyeceği, öte yandan, avukatlık mesleği ticari faaliyet olarak değerlendirilemeyeceğinden 2577 sayılı Kanunun 46. maddesinin 1. fıkrasının (d) bendi kapsamında da bulunmadığı anlaşılmaktadır.
 
 ## Danıştay 8. D. 2022/5414 E., 2024/5570 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183418900)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen... tarih ve E:..., K:... sayılı kararda; dava dosyasındaki bilgi ve belgeler ile UYAP entegrasyon ekranı üzerinde yapılan sorgulamada ... hakkında ''FETÖ/PDY silahlı terör örgütüne üye olma" suçlamasıyla açılan...
 
@@ -180,6 +202,8 @@ Türkiye Barolar Birliğinin İddiası: Dosya kapsamındaki belgeler çerçevesi
 (X)- Dava, ...'ın Baro levhasına avukat olarak yazılmasına dair Kahramanmaraş Barosu Yönetim Kurulunun... tarih ve...sayılı kararının uygun bulunmasına ilişkin Türkiye Barolar Birliği Yönetim Kurulunca verilen ... tarih ve ... sayılı kararının tekrar görüşülmek üzere Adalet Bakanlığınca geri gönderilmesi üzerine verilen ... tarih ve ... sayılı Türkiye Barolar Birliği Yönetim Kurulu kararının iptaline karar verilmesi istemiyle açılmıştır.
 
 ## Danıştay 8. D. 2022/2686 E., 2024/5370 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112350700)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; ... hakkında terör örgütü propagandası yapma, toplantı ve gösteri yürüyüşlerinde kimliklerini gizlemek amacıyla yüzünü tamamen veya kısmen kapatmak suçlarından ...
 
@@ -201,6 +225,8 @@ Bununla birlikte müdahil hakkında verilen beraat kararı sonrasında, müdahil
 
 ## Danıştay 8. D. 2022/6163 E., 2024/5182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114706500)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; staj listesine yazılma talebinde bulunan ...'in Isparta ...
 
 …
@@ -221,6 +247,8 @@ Bu durumda, Kanunun 16. maddesinde yer alan "5 inci maddede yazılı engeli bulu
 
 ## Danıştay 8. D. 2022/6212 E., 2024/4855 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177333400)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; davacının ...
 
 …
@@ -233,6 +261,8 @@ Bu durumda, Kanunun 16. maddesinde yer alan "5 inci maddede yazılı engeli bulu
 
 ## Danıştay 8. D. 2024/3710 E., 2024/4651 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175131200)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; 1136 sayılı Avukatlık Kanunu'nun 16/2. maddesi gereği avukatlık stajına fiilen engel olmaması şartıyla staj döneminde kişinin sigorta kaydının bulunmasının staj yapılmasına engel bir hal olmadığı, davacının sigortalı olarak gözükmesinin avukatlık stajına fiilen engel olduğuna yönelik dosya içerisinde herhangi bir bilgi ve belgenin bulunmadığı, davacının staj işlemlerini yürüten Kahramanmaraş Barosu'nun da bu hususa ilişkin bir tespitte bulunmadığı anlaşıldığından dava konusu işlemlerde hukuka uygunluk bulunmadığı gerekçesiyle dava konusu işlemlerin iptaline karar verilmiştir.
 
 …
@@ -242,6 +272,8 @@ Olayda, davacının avukatlık stajı yapmakta iken staj dönemi ile çakışaca
 1136 sayılı Kanunun 9. maddesinin 1. fıkrası gereği, avukatlık ruhsatnamesi, avukatlık mesleğine kabul edilen adaya verilmekte olup dava konusu işlemlerle davacının adına ruhsatname düzenlenmesi talebi uygun görülmediğinden bu haliyle ilgilinin mesleki statü kazandığından söz edilemeyeceği açıktır.
 
 ## Danıştay 8. D. 2022/5473 E., 2024/4365 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112191600)
 
 İlk Derece Mahkemesi kararının özeti:...İdare Mahkemesi'nin... tarih ve E:..., K:...sayılı kararıyla; baro levhasına kayıt talebinde bulunan müdahile isnat edilen fiilin niteliği ile silahlı terör örgütüne üye olmak ve terör örgütü propagandası yapmak suçlarından yapılan ceza kovuşturmasının derdest olduğu, ilgilinin baro levhasına yazılması durumunda yürütülecek kamu hizmetinin önemi ve özelliği dikkate alındığında, baro levhasına yazılma talebinin ceza kovuşturması sonuçlanana kadar bekletilmesinin kamu yararı ve hizmet gereklerine daha uygun düşeceği sonucuna varıldığından, adı geçenin bu aşamada baro levhasına yazılmasına ilişkin dava konusu ısrar kararında hukuka uyarlık görülmediği gerekçesi ile dava konusu işlemin iptaline karar verilmiştir.
 
@@ -254,6 +286,8 @@ davanın reddine karar verilmiştir.
 2\. ... Bölge İdare Mahkemesi... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının düzeltilerek ONANMASINA …
 
 ## Danıştay 8. D. 2022/4744 E., 2024/4198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080739800)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; ... Barosu levhasına yeniden yazılmak için başvuran ... hakkında dosyadaki belge ve bilgiler ile UYAP kayıtları üzerinde yapılan sorgulamada, FETÖ/PDY silahlı terör örgütüne üye olma suçundan açılan ceza davasında, ... Ağır Ceza Mahkemesince ... tarihinde yapılan duruşma neticesinde ilgilinin 6 yıl 3 ay hapis cezası ile cezalandırılmasına karar verildiğinin anlaşıldığı, bu durumda, hakkında terör örgütü üyeliğinden yürütülen bir kovuşturma olan kimsenin baro levhasına avukat olarak yazılması talebiyle ilgili olarak, kovuşturmaya konu suçun niteliği de nazara alındığında, 1136 Sayılı Kanunun 5/3. maddesi ile davalı idareye tanınan takdir yetkisi kapsamında, kanun yolu incelemelerinin tamamlanana kadar bekletme kararı verilmesi gerekirken, aksi yönde ve baro levhasına avukat olarak yazılma sonucunu doğuracak nitelikte tesis olunan dava konusu ısrar kararında, davalı idareye tanınan takdir yetkisinin;
 AİHM, AYM ve Yargıtay'ın muhtelif tarihli çeşitli kararlarında da kamu görevi niteliğinde olarak kabul edilen avukatlık mesleğinin toplum ve devlet nezdindeki önemi ve bu mesleği yapan kimselerin yürüteceği işlerin mahiyeti göz önünde bulundurulmayarak ve kamu yararı ile hizmet gerekleri doğrultusunda kullanılmaksızın tesis edildiği kanaatine varıldığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.

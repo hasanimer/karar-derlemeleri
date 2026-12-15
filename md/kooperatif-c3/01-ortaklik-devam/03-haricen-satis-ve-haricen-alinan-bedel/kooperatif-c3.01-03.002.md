@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2016/2142 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/237318100)
+
 Davacı vekili, müvekkilinin davalı kooperatifden dükkan satın aldığını ve bedelini peşin olarak ödediğini, 01.12.2003 tarihli yönetim kurulu toplantısında bu hususun onaylandığını ve dükkanın 30.09.2004 tarihinde teslim edileceğinin karara bağlandığını, ancak bugüne kadar teslimin gerçekleşmediğini ileri sürerek, davalı kooperatifin dava konusu taşınmaza yönelik müdahelesinin men'i ile taşınmazın müvekkiline teslimini, 30.09.2004 tarihinden itibaren birikmiş kira alacakları için fazlaya ilişkin hakları saklı kalmak kaydıyla 7.000,00 TL'nin davalıdan tahsilini talep ve dava etmiş, ıslah yoluyla, binanın sözleşmeye ve yasaya uygun hale getirilmesini, bunun mümkün olmaması halinde, kaçak olan binanın yıktırılmasını ve davalıya ödediği 26.000,00 TL'nin ödeme tarihinden itibaren işleyecek ticari faizi ile birlikte tahsilini istemiştir.
 
 Davalı kooperatif vekili, yapının ruhsat işlemlerinin devam ettiğini, tamamlandığında davacıya teslim edileceğini savunarak, davanın reddini istemiştir.
@@ -37,6 +39,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2015/7546 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202752200)
+
 Mahkemece tüm dosya kapsamına göre, davacı koperatif ile davalılar ... ve ... arasındaki inanç sözleşmesi yönünden her hangi bir yazılı delil ibraz edilmediğinden inançlı işleme dayalı tapu iptali ve tescil davasının reddi gerektiği, davalı ... açısından ise, ifraz ile ...
 Mahallesi 4533 parsel haline gelen taşınmaz açısından davalının davayı aynen kabul etmesi nedeniyle ... adına olan 4533 parsel sayılı taşınmazın kaydının iptali ile davacı koperatif adına tesciline, davacı koperatifin muvazaa iddiasına dayalı davasında, davalı arsa malikleri ile davacı koperatif arasında her hangi bir hukuki ilişkinin bulunmadığı, davalı arsa maliki ... ile dava ihbar edilen ... arasında alacak borç ilişkisi olduğu, davalı ...'nun dava konusu yapılan taşınmazı doğrudan önceki maliklerinden tapuda satışı sureti ile devir aldığı sabit bulunduğundan işlemde her hangi bir muvazanın bulunmadığı, yine davalı ... ile davalı ... arasındaki arsa payı karşılığı inşaat sözleşmesi nedeni ile davalı şirketin mülkiyeti davalı .....'ya ait taşınmaz üzerinde inşaat yapması nedeni ile taraflar arasında her hangi bir muvaza bulunmadığından davacının muvazaya dayalı olarak açtığı davasının reddine karar verilmesi gerektiği, zira 25.05.1997 sözleşme tarihinde 3593 ve 3595 parseller dava dışı ... ve ... isimli şahıslar adına kayıtlı bulunmakta olup, kooperatifin bu taşınmazların ... tarafından haricen satın alındığını bilmekte olduğu, taşınmazların harici satışının geçersiz olduğu,
 kooperatifin sözleşme akdederken basiretli davranmak zorunda olduğu, taşınmazın tapuda gerçek malikinin dava dışı şahıs olduğunu bilerek kat karşılığı inşaat sözleşmesi yapmış bulunması nedeni ile bunun sonuçlarına katlanmak durumunda olup ancak başkasının taşınmazına yaptığı imalat bedellerini talep edebileceği, imalat bedeline yönelik bir talebinin bulunmaması nedeni ile ve muvazaa iddiasını kanıtlayacak delil sunamaması, başka şahısların muvazaa yaptığı iddiası ile tapu iptali ve tesçili isteminin kabul edilemeyeceğinden ve muvazaa olduğu iddia edilen hukuksal işlemlerde taraf dahi bulunmaması nedeni ile tanık dinletme istemi de kabul görmeyerek bu yöndeki davasının reddine karar verilmesi gerektiği, davacının TMK'nın 724. maddesi gereğince de tapu iptali ve tescil isteminde bulunmuş ise …
@@ -46,6 +50,8 @@ kooperatifin sözleşme akdederken basiretli davranmak zorunda olduğu, taşınm
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 23. HD 2015/4188 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/200587500)
 
 Davacı vekili, müvekkilinin 10.11.1997 tarihinde hisse devri suretiyle davalı kooperatife ortak olarak kabul edildiğini, kooperatifin 1998 yılında yapılan genel kurul toplantısında fazla yapılan on adet dairenin satışına karar verilmesi üzerine bahçe katı 1 no'lu daireyi, 534,23 TL fark bedel ödemek ve 26 no'lu hissesinden vazgeçmek suretiyle satın aldığını, 26 no'lu hissesini bedel almaksızın kooperatife devrettiğini, müvekkilinin kısmen hisse devri, kısmen de nakit ödeme yaparak daireyi satın aldığını, kooperatifin 20.12.1999 tarih ve 891 sayılı yazısı ile bahçe katının müvekkili tarafından bedel ödeyerek satın aldığının bildirildiğini, diğer kat maliklerine daireleri 01.06.2003 tarihinde teslim edilmesine rağmen tüm yükümlülüklerini yerine getiren müvekkiline teslimin gerçekleşmediğini, kömürlük niteliğinde olan dava konusu taşınmaz konuta dönüştürülmesi sonucunda bağımsız bölüm haline getirilmiş ise de belediyenin kömürlük bölümünün konuta dönüştürülmesinin mümkün olmadığını belirttiğini ileri sürerek, A Blok bahçe katı 1 no'lu taşınmazın tapu kaydının iptali ile müvekkili adına tescilini, tescilin mümkün olmaması durumunda; fazlaya ilişkin hakları saklı kalmak üzere
 tamamlanmış daire bedeli olarak 5.000,00 TL’nin ve kira kaybı bedeli olarak 1.000,00 TL'nin 01.06.2003 tarihinden itibaren yasal faizi ile birlikte davalıdan tahsilini talep ve dava etmiş, ıslah yoluyla daire bedeli talebini 37.000,00 TL'ye ve kira kaybı talebini 14.729,25 TL'ye artırmıştır.
@@ -67,6 +73,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin
 
 ## Yargıtay 23. HD 2015/1923 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202082400)
+
 Davacı vekili, müvekkilinin 21.03.1998 tarihinde hisse devri suretiyle davalı kooperatife ortak olarak kabul edildiğini, kooperatifin 1998 yılında yapılan genel kurul toplantısında fazla yapılan on adet dairenin satışına karar verilmesi üzerine davalı ile imzaladığı 30.10.1999 tarihli sözleşmeyle bahçe katı 2 no'lu daireyi, 151,25 TL fark bedel ödemek ve 72 no'lu hissesinden vazgeçmek suretiyle satın aldığını, 72 no'lu hissesini bedel almaksızın kooperatife devrettiğini, müvekkilinin kısmen hisse devri, kısmen de nakit ödeme yaparak daireyi satın aldığını, diğer kat maliklerine daireleri 01.06.2003 tarihinde teslim edilmesine rağmen tüm yükümlülüklerini yerine getiren müvekkiline teslimin gerçekleşmediğini, kömürlük niteliğinde olan dava konusu taşınmaz konuta dönüştürülmesi sonucunda bağımsız bölüm haline getirilmiş ise de belediyenin kömürlük bölümünün konuta dönüştürülmesinin mümkün olmadığını belirttiğini ileri sürerek, D Blok bahçe katı 2 no'lu taşınmazın tapu kaydının iptali ile müvekkili adına tescilini, tescilin mümkün olmaması durumunda; fazlaya ilişkin hakları saklı kalmak üzere tamamlanmış daire bedeli olarak 5.000,00 TL’nin ve kira kaybı bedeli olarak 1.000,00 TL'nin
 01.06.2003 tarihinden itibaren yasal faizi ile birlikte davalıdan tahsilini talep ve dava etmiş, ıslah yoluyla daire bedeli talebini 45.000,00 TL'ye ve kira kaybı talebini 8.920,89 TL'ye artırmıştır.
 
@@ -85,6 +93,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin
 
 ## Yargıtay 13. HD 2014/11118 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102916500)
+
 Davacı, davalı ile imzalanan 24.03.1999 tarihli sözleşmesi ve 08.06.2001 tarihli ek sözleşme ile dava dışı S.S H.. Konut Yapı Kooperatifi tarafından yapılacak olan davalıya ait E..blok ...katı satın aldığını, 25.03.1999 tarihinde tapu devrinin yapıldığını, sözleşmedeki edimlerini yerine getirmesine rağmen dairenin sözleşmede kararlaştırılan tarihte teslim edilmediğini, ... 2.
 
 …
@@ -100,6 +110,8 @@ SONUÇ: Yukarda birinci bentte açıklanan nedenlerle temyiz edilen hükmün tem
 
 ## Yargıtay 8. HD 2014/5770 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/304749000)
+
 Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, mevcut deliller mahkemece takdir edilerek karar verildiğine ve takdirde bir isabetsizlik bulunmadığına,... Kooperatif üyeleri olan bir kısım davalılardan harici satış senedi ile satın ve zilyetliğini devraldığı dava konusu 314 ada 47 parselde kayıtlı ... numaralı taşınmazı, davadan önce dava dışı .... şahsa harici senetle satıp zilyetliğini de devrettiği, kaldı ki davacının Kooperatif üyelerinden devraldığı hakkının kabul edilip anılan Kooperatife üye olarak kabul edildiğine ilişkin Kooperatif Genel Kurulu Kararının da bulunmadığına göre davacı vekilinin hükmün esasına ilişkin tüm temyiz itirazları yerinde görülmediğinden reddi ile usul ve kanuna uygun bulunan hükmün esasının ONANMASINA, …
 
 …
@@ -107,6 +119,8 @@ Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, me
 Davalı ... vekilinin temyiz itirazları açıklanan nedenlerle yerindedir. Kabulüyle hükmün avukatlık ücretine yönelik bölümü bakımından 6100 sayılı HMK'nun Geçici .... maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 1. HD 2014/5206 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/283493700)
 
 Davacı; kayden maliki olduğu 137 ada 13 parsel sayılı, işyeri vasfındaki taşınmazını davalıya satmak üzere anlaştıklarını, ancak davalının satış bedelini ödemediği gibi herhangi bir kira bedeli de ödemeden taşınmazı kullandığını ileri sürerek, ecrimisil isteğinde bulunmuştur.
 
@@ -120,6 +134,8 @@ Bu nedenle satış bedeli davacı tarafından davalıya geri verildiği 22.02.20
 Hükmüne uyulan bozma kararında, gösterildiği şekilde işlem yapılarak karar verilmiştir. Davacının temyiz itirazı yerinde değildir. Reddi ile usul ve yasaya ve bozma kararının gerekçelerine uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 14. HD 2014/1899 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105479600)
 
 Dava, davalı kooperatiften temlik alınan kişisel hakka dayalı tapu iptali ve tescil istemine ilişkindir.
 
@@ -136,6 +152,8 @@ Mahkemece, kooperatiften adi sözleşme ile satın alınan iki adet dükkanın t
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/688 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/109350300)
 
 Davacı vekili, davalının müvekkili kooperatifin ortağı olduğunu, kooperatife toplam 172.550,00 TL ödeme yapması gerekirken, takip tarihine kadar toplam 141.935,00 TL ödeme yaptığını, bakiye anapara ve gecikme faizini tüm ısrarlara rağmen ödememesi üzerine hakkında başlatılan takibe haksız olarak itiraz ettiğini ileri sürerek, itirazın iptali ile %40 icra inkâr tazminatının tahsilini talep ve dava etmiştir.
 
@@ -157,6 +175,8 @@ SONUÇ: Yukarıda (2a) numaralı bentte açıklanan nedenlerle, davacı vekilini
 
 ## Yargıtay 13. HD 2013/27615 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/511306800)
+
 Davacı, 21.8.2009 tarihli harici sözleşme ile davalı kooperatif adına kayıtlı aracı 85.000 TL bedelle kooperatif üyeliği ve hattı ile birlikte satın ve teslim aldığını, 44.000 TL karşılığı kendisine ait iki aracı davalıya verdiğini, kalan kısım için de satın aldığı kooperatife ait aracın 59.868 TL ... borcunu devraldığını, davalının satış bedeline karşılık aldığı araçları satamaması nedeniyle talep üzerine kendisinin satarak davalıya 21.000 TL satış bedeli teslim ettiğini, davalının sebepsiz yere satış akdinden döndüğünü ve kendisine sattığı aracı geri aldığını, kendisinin ise bedele mahsuben verdiği iki aracın satış bedeli olarak davalıya ödediği 21.000 TL için senet aldığını ancak senet bedelinin ödenmediğini bildirerek, 21.000 TL’nin sözleşmenin fesih tarihinden itibaren (13.9.2009) işleyecek % 20 reeskont faizi ile tahsiline karar verilmesini talep etmiştir.
 
 Davalı, satış sözleşmesinin resmi olarak yapılmadığını, davacıya kooperatif üyeliği satışının yapılmadığını, verilen aracın arızalı olarak geri alındığını, kendilerine araç teslimi yapılmadığını, satış bedelinin de ödenmediğini, 21.000 TL’lik senedin kooperatif tarafından düzenlenmediğini, düzenleyenlerin sorumlu olduğunu savunarak davanın reddini dilemiştir.
@@ -172,10 +192,14 @@ SONUÇ :Yukarıda açıklanan nedenle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2012/16097 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/536806000)
+
 Dosya arasında bulunan 01.07.2000 tarihli harici sözleşme ile ... Sanayi Sitesinde davacı ...'e ait 144 m2 dükkan ile 500 m2 arsanın geri kalan aidatını da davalı tarafından ödenmek koşulu ile 22.500 ABD dolar karşılığında davalıya satıldığı anlaşılmaktadır.Davalı tarafından, davacı aleyhine ... Asliye Hukuk Mahkemesinde 28.06.2004 tarihinde açılan dava ile kooperatif hissesinin davalı adına devir ve tesciline, olmadığında ödenen 22.500 Doların tahsilini talep etmiş, 11.Hukuk Dairesinin bozma ilamı sonucunda mahkemece, banka dekontları ile ödenen 18.681 Doların davalıya ödenmesine karar verilmiş, davacının bu bedeli davalıya 22.02.2010 tarihinde icra kanalı ile ödediği tespit edilmiştir.Dava konusu kooperatif hisse devir sözleşmesinin Asliye Hukuk Mahkemesi kararı gereğince geçersiz olduğu ve davalının ödediği bedelin iadesine karar verildiği belirlendiğine göre, davalının davacıya ödediği bedel iade edilinceye kadar taşınmaz mal üzerinde hapis hakkı bulunmaktadır.
 Bu nedenle satış bedeli davacı tarafından davalıya geri verildiği 22.02.2010 tarihine kadar davalının zilyetliği kötüniyete dayalı olduğu kabul edilemez ve bu tarihe kadar ecrimisil talep edilemez.Bu durumda, mahkemece; satış bedelinin davacı tarafından davalıya ödendiği 22.02.2010 tarihinden, talep edilen 28.02.2010 tarihine kadar ecrimisil bedeline hükmedilmesi gerekirken, yazılı şekilde karar verilmesi doğru görülmemiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 26.06.2012 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 8. HD 2012/12630 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988490700)
 
 Davacı vekilleri, dava dilekçelerinde mevkii ve sınırlarını açıkladıkları 3000 m2 yüzölçümlü tarlayı 23.06.1992 tarihinde “ Tarla Satış Senedi” ile 20.000.000 (yirmimilyon) TL karşılığında vekil edeni tarafından... eşi ...den satın ve zilyetliğini devraldığını, tarlanın vekil edenine teslim edildiğini, kadastro çalışmaları sırasında 101 ada 1742 ... parsel ile ... adına tespit ve tescil edildiğini açıklayarak anılan parselin tapu kaydının iptali ile vekil edeni adına tapuya kayıt ve tesciline karar verilmesini istemiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2026/258 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198115300)
+
 Dava, hisse devir vaadi sözleşmelerine dayalı aynen ifa, müspet zararın tazmini, manevi zararın tazmini, rekabete aykırılık nedeniyle maddi zararın tazmini, bu mümkün görülmediği takdirde ödenen bedellerin iadesi ve menfi zararın tazmini istemlerine ilişkindir.
 
 …
@@ -38,6 +40,8 @@ Davacılar vekilinin ve davalı ...'ın istinaf başvurusunun HMK'nın 353(1)b-1
 
 ## İstanbul BAM 13. HD 2026/220 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195955400)
+
 Kaldı ki müşteri fonlarının korunmasına ilişkin düzenlemeler, -haciz edilir ise istihkak prosedürü kapsamında- icra takibinin aşamalarında ileri sürülebilecek hususlar olup, ihtiyati haciz kararının kaldırılması talebinin değerlendirilmesinde dikkate alınacak bir husus değildir.İtiraz eden vekilinin, müvekkil şirketin kambiyo senedinden kaynaklanan doğrudan bir borcu bulunmadığı yönündeki iddiası yerinde görülmemiştir. Dosyada mevcut bono incelendiğinde, itiraz eden şirketin senet üzerinde borçlu/keşideci/kefil/ciranta sıfatlarından biri ile yer aldığı, dolayısıyla kambiyo senedinden kaynaklanan müteselsil sorumluluk kapsamında alacaklıya karşı sorumlu olduğu anlaşılmaktadır. TTK'nın 778. maddesi atfıyla 724. maddesi uyarınca, poliçeyi düzenleyen, kabul eden, ciro eden veya aval veren kişiler, hamile karşı müteselsilen sorumludurlar. Bu nedenle borçlunun kambiyo senedinden kaynaklanan sorumluluğu bulunmaktadır.İtiraz eden vekilinin, alacağın çekişmeli ve yargılamayı gerektirdiği yönündeki iddiası da yerinde değildir. İhtiyati haciz kararı verilebilmesi için alacağın kesin olarak ispatlanması gerekmeyip, "yaklaşık ispat" yeterlidir.
 Kambiyo senetleri, kıymetli evrak niteliğinde olup, kayıtsız şartsız borç ikrarını içermektedir. Alacaklı tarafından ibraz edilen bono, alacağın varlığını yaklaşık olarak ispata yeterli güçte bir belgedir. Yargılama gerektiren iddiaların varlığı, ihtiyati haciz kararının kaldırılması için tek başına yeterli bir gerekçe değildir. Zira ihtiyati haciz, geçici hukuki koruma tedbiri niteliğinde olup, asıl uyuşmazlığın çözümünden önce alacağın teminat altına alınmasını amaçlamaktadır.İtiraz eden vekilinin, müvekkil şirketin iş dünyasında saygın bir kuruluş olduğu ve mal kaçırmaya tenezzül etmeyeceği yönündeki beyanları, hukuki bir itiraz mahiyetinde olmayıp, ihtiyati haciz kararının kaldırılması için yasal bir dayanak teşkil etmemektedir. İhtiyati haciz kararının verilmesi, borçlunun güvenilirliği veya itibarına göre değil, İİK'da aranan objektif şartlara göre değerlendirilmektedir.
 
@@ -46,6 +50,8 @@ Kambiyo senetleri, kıymetli evrak niteliğinde olup, kayıtsız şartsız borç
 İhtiyati hacze itiraz edenin istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 31. HD 2026/182 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199464000)
 
 Davalı Vekili; Davalı vekili ise cevap dilekçesinde özetle ; senet üzerinde teminatın ibaresi bulunmadığını, bulunsa dahi tek başına teminat senedi sayılması için yeterli olmadığını, kambiyo vasfında olduğunu, davacı tarafın sözleşme konusu yangın tüplerini gereği gibi teslim etmeyerek ayıplı ifada bulunduğundan borçlu olduğunu belirterek davanın usul ve esastan reddi ile %207'den az olmamak üzere tazminata hükmedilmesini istemiştir.
 
@@ -63,6 +69,8 @@ Yine birleşen dosya yönünden birleşen dosya davacısı teminat bonosunu aval
 
 ## İstanbul BAM 43. HD 2026/144 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195741600)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Toplanan tüm deliller birlikte değerlendirildiğinde, Asıl davada davacının, dava dışı .... A.Ş. ile ...
 
 …
@@ -79,6 +87,8 @@ Asıl ve birleşen dosya davacısı vekili ve asıl ve birleşen dosya davalıs�
 
 ## İstanbul BAM 13. HD 2026/97 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194648500)
+
 HMK'nın 7/1. maddesine göre davalı birden fazla ise dava, bunlardan birinin yerleşim yeri mahkemesinde açılabilir. Ancak, dava sebebine göre kanunda, davalıların tamamı hakkında ortak yetkiyi taşıyan bir mahkeme belirtilmişse, davaya o yer mahkemesinde bakılır.Somut olayda; talep dayanağı bonoda keşideci lehdar ve ihtiyati hacze itiraz eden ...
 Şirketi'nin tacir oldukları, bono üzerinde yer alan yetki kaydının geçerli olduğu, öte yandan bu yetki kaydının münhasır yetki sözleşmesi mahiyetinde bulunduğu, taraflarca bonoda İzmir Mahkemeleri dışındaki mahkemelerin de yetkili olduğu kararlaştırılmadığından bonoya dayalı talepleri inceleme yetkisinin İzmir Mahkemeleri'ne ait olduğu, dolayısıyla bonoya dayalı ihtiyati haciz talebini değerlendirme yetkisinin de İİK'nun 50 maddesi atfı ile HMK'nun 17 maddesi uyarınca İzmir Ticaret Mahkemeleri'ne ait olduğu, münhasır yetki sözleşmesi kesin yetki mahiyetinde olmadığından yetkisiz mahkemece re'sen nazara alınamayacak ise de, münhasır yetki sözleşmesine dayalı yetki itirazının ileri sürülmesi halinde davanın sadece sözleşmeyle belirlenen mahkemelerde açılabileceğine ilişkin HMK'nun 17/1 fıkrası düzenlemesi uyarınca dikkate alınmasının zorunlu olduğu, yetki sözleşmesinin keşideci ve lehdar yanında avalistleri de bağladığı, dolayısıyla talep dayanağı bono bakımından hem keşideciye hem de avalistlere karşı ileri sürülecek ihtiyati haciz taleplerini inceleme yetkisinin İzmir Mahkemeleri'ne ait olduğu, avalistlerden bir kısmının adreslerinin İstanbul ili Beşiktaş ilçesinde olmasının sonucu
 değiştirmeyeceği, diğer ifade ile aleyhine ihtiyati haciz talep edilen diğer avalistlerin yerleşim yerleri itibariyle ve HMK'nun 7/1 fıkrasına dayalı olarak İstanbul Mahkemeleri'nin de yetkili olduğundan bahsedilemeyeceği, aksi yöndeki istinaf sebeplerinin yerinde olmadığı anlaşılmıştır.Sonuç itibariyle; aleyhine ihtiyati haciz talep edilen diğer avalistlerle arasında zorunlu dava arkadaşlığı da bulunmayan muteriz aval ... Şirketi'nin münhasır yetki sözleşmesine dayalı olarak süresinde ileri sürdüğü yetki itirazının mahkemece kabul edilmesinde usul ve yasaya aykırı bir yön bulunmadığı anlaşılmış, kamu düzenine aykırılık da saptanmadığından, ihtiyati haciz talep edenin istinaf başvurusunun 6100 Sayılı HMK'nun 353/1-b1 maddesi uyarınca esastan reddine karar vermek gerekmiştir.
@@ -88,6 +98,8 @@ değiştirmeyeceği, diğer ifade ile aleyhine ihtiyati haciz talep edilen diğe
 İhtiyati haciz talep edenin istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2025/2237 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181478300)
 
 Davalı vekili cevap dilekçesinden özetle; Müvekkili şirketin, keşidecisinin dava dışı halen aktif olan ...Ltd.
 
@@ -106,6 +118,8 @@ Davacı Kayseri Genel İcra Dairesinin ... esas sayılı dosyasında takibe konu
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 03/06/2025 tarih ve 2021/375 E - 2025/524 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacı tarafın istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2025/1994 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182109800)
 
 Davalı vekili cevap dilekçesinde özetle; davacının satın aldığı dairenin borcuna istinaden düzenlenen senetler nedeniyle davacı avalist değil gerçek borçlu olduğunu, ...'ya ait Kocaeli İli, ...a İlçesi, ... Ada ...
 
@@ -145,6 +159,8 @@ Davalı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## İstanbul BAM 44. HD 2025/1559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184211600)
+
 Davalı vekili cevap dilekçesinde ve özetle; Davacılardan ... ...'in eşi ... ...'in müvekkil şirket ... İnş.
 
 …
@@ -158,6 +174,8 @@ Usûl ve yasaya uygun İstanbul 6. Asliye Ticaret Mahkemesi'nin 01/03/2023 tarih
 
 ## İstanbul BAM 44. HD 2025/1553 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184206200)
+
 Esas sayılı dosyasının incelenmesinde; davacı tarafından davalı ve dava dışı şirket ve kişi aleyhine toplam 9 adet bonoya istinaden 260.356 Euro asıl alacak, 203.710,60 Euro takip öncesi faiz, 781,08 Euro komisyon olmak üzere toplam 464.847,73 Euro alacak için ilamsız icra takibi yapıldığı, davalı tarafından süresinde itiraz edilmesi neticesinde takibin durduğu ve bu davanın süresi içerisinde açıldığı anlaşılmıştır. İcra takibine konu bonoların incelenmesinde; bonoların düzenleyenin dava dışı ... OTO Gıda İnş.Tur.Nakl.Taah.Dış.Tic.A.Ş. olduğu, davalı şirketin diğer şirket ve kişinin müşterek borçlu ve müteselsil kefil olarak yer aldığı, tüm bonoların düzenleme tarihlerinin 02.04.2007 olduğu ve tümünün bedelinin 28.963 Euro olduğu, vade tarihlerinin;
 15.06.2007, 15.07,2007, 15.08.2007, 15.09.2007, 15.10.2007, 15.11.2007, 15.12.2007, 15.01.2008 ve 15.02.2008 olduğu anlaşılmıştır.Bu açıklamalar ışığında somut olayın değerlendirilmesinde; takip konusu bonoların vadelerinin 15.06.2007-15.02.2008 yılları arasında olduğu, vade tarihlerinden itibaren 10 yıllık zamanaşımının en son 15.02.2018 tarihinde dolduğu gerekçesi ile karar verilmiş ise de, davalının dava konusu senetlerde müşterek borçlu ve müteselsil kefil olarak yer aldığı, bu durumda kefil ve aval verenlerin sorumluluğuna bakılarak değerlendirme yapılması gerektiği, davalının kefil olduğu bonolar 3 yıllık zamanaşımı dolunca kambiyo vasfını kaybetmiş olacağından, avalistin ve kefillerin sorumluluğunun da sona erdiğinin kabul edilerek, davacının da kefil ve avaliste karşı temel ilişkiye dayalı talepte bulunulmasının mümkün olmadığı bu nedende davacının 05.05.2010 tarihinde 9.256,88-TL tahsilat sağlanmasına ilişkin kayıtlar ve temel alacağa yönelik sunduğu istinaf istemlerinin de incelenmesinin gerekmediği (Yargıtay 19. HD 2018/3711E.
 
@@ -166,6 +184,8 @@ Esas sayılı dosyasının incelenmesinde; davacı tarafından davalı ve dava d
 Davacı vekilinin istinaf isteminin KISMEN KABULÜ ile,2- İstanbul 9. Asliye Ticaret Mahkemesinin 19/06/2025 tarih, 2022/876 E., 2025/391 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2025/1490 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184197400)
 
 Davalı vekili tarafından süresinde istinaf yoluna başvurulmuş olup, istinaf dilekçesinde özetle; yerel mahkemenin kararının usul ve esas yönünden hatalı olduğunu, öncelikle ticari davalarda menfi tespit talepli olsa dahi arabulucuya başvurma zorunluluğu bulunduğundan ve davacının arabulucuya başvurmadan dava açtığından dolayı davanın usulden reddi gerektiğini, ayrıca davacının senedi düzenleyen keşideci ... ...'ya karşı dava açmamasının kötü niyetli olduğunu ve muvazaa ihtimali doğurduğunu, bu durumun dava şartı yokluğu sebebiyle davanın reddini gerektirdiğini, davacı şirketin sözde yetkilisi ... ... ...'nın babasının imzalarını taklit ederek şirket hisselerini artırdığı ve bu nedenle hakkında İstanbul 60.
 

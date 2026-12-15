@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 7. D. 2000/490 E., 2000/2687 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18245200)
+
 213 sayılı Vergi Usul Kanununun 371'inci maddesinde; beyana dayanan vergilerde vergi zıyaı cezasını gerektiren kanuna aykırı hareketlerini ilgili makamlara kendiliğinden dilekçe ile haber veren mükelleflere maddede yazılı kayıt ve şartlarla vergi zıyaı cezası kesilmeyeceği açıklanmıştır. Maddeye göre beyana dayanan vergilerden kasıt; mükellefinin bildirimi üzerine, bu bildirimde yer alan bilgilere dayanılarak tarh, tahakkuk ve tahsil edilen vergilerdir. Bu anlamda; Damga Vergisi Kanununun 22'nci maddesinin (a) bendinde, anonim, kooperatif, eshamlı komandit ve limited şirket mukavelenamelerinin veya bunların sermaye artışlarıyla, süre uzatmaları hakkındaki kararların tescil ve ilanı tarihinden itibaren 3 ay içinde vergi dairesine ödeneceği belirtilen damga vergisinin de, ödemenin öncelikle bu bildirimi gerektirmesi nedeniyle beyana dayalı bir vergi türü olarak kabulü gerekir.
 Nitekim, 17.10.1975 tarihli Resmi Gazete'de yayımlanan 8 seri nolu Damga Vergisi Kanunu Genel Tebliğinin 1'inci maddesinde, damga vergisinin bir gider ve istihlak vergisi niteliği taşıdığı ve umumi muamele vergileri grubuna dahil olduğu, bu vergiye ait beyanname veya bildirimlerin, mükellefler veya sorumluları tarafından, 488 sayılı Kanunda öngörülen süreler içerisinde vergi dairesine verilmemesi halinde, 213 sayılı Kanunun 352'nci maddesinde belirtilen cezaların uygulanacağı; 213 sayılı Vergi Usul Kanununun 371'inci maddesindeki şartların tahakkuku halinde, mükellef veya sorumluların pişmanlık ve ıslah taleplerinin yerine getirilmesinin uygun olacağı yolunda yapılan açıklamalar da bunu doğrulamaktadır.
 
@@ -31,6 +33,8 @@ Açıklanan nedenle, temyiz isteminin kabulüne; mahkeme kararının bozulmasın
 
 ## Danıştay 7. D. 1998/1842 E., 1999/1137 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17414800)
+
 488 sayılı Damga Vergisi Kanununun 22'nci maddesini (a) fıkrasında; makbuz karşılığı ödemelerde damga vergisinin, anonim, kooperatif, eshamlı komandit ve limited şirket mukavelenamelerinin veya bunların sermaye artışlarıyla süre uzatmaları hakkındaki kararlarının tescil ve ilanı tarihinden itibaren 3 ay içinde ödeneceği hükme bağlanmış olup; 213 sayılı Vergi Usul Kanununun 371'inci maddesinde ise, beyana dayanan vergilerde kaçakçılık, ağır kusur ve kusur mahiyetindeki kanuna aykırı hareketlerini ilgili makamlara kendiliğinden dilekçe ile haber veren mükelleflere maddede yazılı kayıt ve şartlarla kaçakçılık, ağır kusur ve kusur cezalarının kesilmeyeceği belirtilerek, mükellefin keyfiyeti haber verdiği tarihten önce muhbir tarafından herhangi resmi bir makama dilekçeyle veya şifahi beyanı tutanakla tevsik edilmek suretiyle haber verilen hususta ihbarda bulunulmamış olması şartlar arasında sayılmıştır.
 
 …
@@ -38,6 +42,8 @@ Açıklanan nedenle, temyiz isteminin kabulüne; mahkeme kararının bozulmasın
 Açıklanan nedenle, temyiz isteminin reddine; mahkeme kararının onanmasına …
 
 ## Danıştay 9. D. 1996/2719 E., 1997/2745 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17551900)
 
 Konut kooperatiflerinin amacı, üyelerini ucuz ve iyi olanaklarla, dayanışma içinde konut sahibi yapmaktır. Kooperatifler yaptığı konutları kooperatif tüzelkişiliği adına satmak veya onlar üzerinde herhangi bir şekilde tasarruf etmek hakkına sahip olmadığı gibi konutların gerçek sahipleri kooperatif üyeleridir. 492 sayılı Harçlar Kanunu uyarınca yapı kooperatiflerinin ortaklarına dağıtacağı gayrimenkullerin ortaklar adına tescilinde % 048 oranı yerine % 0012 oranında tapu harcına tabi tutulmaları, anılan konutların gerçek maliklerinin ve ödedikleri aidattan bu verginin ödenmesi suretiyle aslında emlak vergisi mükelleflerinin kooperatif üyeleri olduğunu açıkça ortaya koymaktadır.
 
@@ -47,6 +53,8 @@ Açıklanan nedenlerle temyiz isteminin kısmen kabulüyle emlak vergisine yöne
 
 ## Danıştay 9. D. 1996/3623 E., 1996/3833 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17857700)
+
 3986 sayılı Kanunun 8. Maddesine göre, kişilerin sahip oldukları yüzölçümü 150 m2 nin altındaki tek konut ek gayrimenkul vergisinden müstesna tutulduğundan aynı ölçülerdeki yine tek konutun bir kooperatif eliyle yapılmış olsa dahi yalnızca tapu tescil işlemi yapılmadığı gerekçesiyle ek gayrimenkul vergisine tabi tutulması vergide eşitlik, adalet ve hakkaniyet prensiplerine aykırı olup ayrıca anılan yasanın amaç ve ruhuna uymadığından temyiz isteminin kabulü ile kararın bozulmasının uygun olacağı düşünülmektedir.
 
 …
@@ -54,6 +62,8 @@ Açıklanan nedenlerle temyiz isteminin kısmen kabulüyle emlak vergisine yöne
 Açıklanan nedenlerle temyiz isteminin kabulüne, … Vergi Mahkemesinin … gün ve … sayılı kararının bozulmasına …
 
 ## Danıştay 9. D. 1996/1422 E., 1996/2322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17596200)
 
 'ın 27.7.1993 tarihinde ölümü üzerine varislerine intikal eden …
 
@@ -73,6 +83,8 @@ Temyiz edilen … Vergi Mahkemesinin … gün ve … sayılı kararında, 2577 s
 
 ## Yargıtay HGK 2026/29 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208045100)
+
 Davacı asıl; 05.10.2007 tarihinden itibaren tarım Bağ-Kur sigortalısı olduğunu, evlenmeden önce babasına ait taşınmazlarda pamuk üretimi yaptığını ve 3500 kilo pamuğu dava dışı ... Tarım San. Ltd.
 
 …
@@ -88,6 +100,8 @@ Diğer yandan 2926 sayılı Kanun'un 10. maddesinde kayıt ve tescil işlemlerin
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2025/241 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145675600)
 
 Davacı ... Belediyesi (Belediye) vekili; Antalya Merkez ...
 
@@ -113,6 +127,8 @@ Ayrıca; çekişmeli taşınmazın geldilerinden 1530 ada 2 sayılı imar parsel
 
 ## Yargıtay HGK 2025/99 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131868000)
+
 İlk Derece Mahkemesince verilen kararın davacı vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararının kaldırılarak yeniden esas hakkında hüküm kurulmak suretiyle davanın kabulüne karar verilmiştir.
 
 …
@@ -129,6 +145,8 @@ Bu ilkeler ışığında; somut olayda davacının kooperatif ana sözleşmesind
 Sonuç itibarıyla, böyle bir ortağın kooperatifin kuruluşundan itibaren 20 yıl gibi uzun bir süre geçtikten sonra üyeliğin tespiti istemiyle açtığı davanın TMK'nın 2. maddesinde öngörülen dürüstlük kuralına aykırı düştüğü ilke olarak kabul edilerek davacının istinaf başvurusunun esastan reddine karar verilmesi gerekirken yazılı gerekçe ile davanın kabulüne karar verilmesi hatalı olup, bozmayı gerektirmiştir,..." gerekçesiyle karar bozulmuştur.
 
 ## Yargıtay HGK 2025/10 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123682000)
 
 İlk Derece Mahkemesince verilen kararın davacı vekili ve katılma yoluyla davalı ... vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurularının ayrı ayrı esastan reddine karar verilmiştir.
 
@@ -156,6 +174,8 @@ B) bendinde (§1-20) belirtilen nedenlerle davacı vekilinin temyiz itirazların
 
 ## Yargıtay HGK 2018/1149 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/427688000)
+
 Davalı ... vekili, davacının kendi payı üzerinde inşaat yapılmamasının müvekkilinin kusurundan kaynaklanmadığını, müvekkilinin gerekli girişimleri yapmasına rağmen ilgili kurumlarca inşaata izin verilmediğini, davacının sözleşmenin ifası için İstanbul 7. Asliye Hukuk Mahkeme'sinde açtığı davanın derdest olduğunu savunarak, davanın reddini istemiştir.
 
 …
@@ -173,6 +193,8 @@ Davacı vekili müvekkilinin davalı kooperatifin ortağı iken ortaklık hakkı
 Hukuk Genel Kurulundaki görüşmeler sırasında, ortaklığa özgülenmiş taşınmazın ½ payı üzerinde davacının hak sahibi olduğuna dair tespit kararı verilmesinin Kooperatifler Kanunu’nun 19’uncu maddesindeki düzenlemeye aykırılık oluşturduğu ve taraflar arasındaki uyuşmazlığın pay miktarı belirlenmesi değil kooperatif ortaklığının iptali ile ortaklığa özgülenen taşınmazın davacı adına tesciline ilişkin olması nedeniyle talep konusu olmamasına rağmen çoğun içinde azı vardır kuralı gereği tespit hükmü kurulmasının mümkün olmadığı gibi olayda tespit davası açma koşulları bulunmadığı belirtilmek suretiyle yerel mahkeme kararının onanması gerektiği görüşü ileri sürülmüş ise de bu görüşler yukarıda açıklanan nedenlerle Kurul çoğunluğunca benimsenmemiştir.
 
 ## Yargıtay HGK 2018/567 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/403935700)
 
 Mahkemece davanın kabulü ile, davacının 1.1.1987-26.4.1989 ve 18.5.199030.6.2011 tarihleri arasında Tarım Bağ-Kur sigortalı olduğunun tespitine karar verilmiş ise de, bu sonuca eksik araştırma ve inceleme ile gidilmiştir.
 
@@ -194,6 +216,8 @@ S O N U Ç: Yukarıda yazılı nedenlerle davalı ... Başkanlığı vekilinin t
 
 ## Yargıtay HGK 2018/561 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/411355300)
+
 Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; kooperatif tarafından yapılan konutların ortaklar adına tapuya tesciline karar verilebilmesi için asıl davada davacının hissesine düşen tüm ödemeleri yapmış olması ve hiç bir ediminin kalmaması gerektiği, birleşen dava tarihi itibariyle asıl davada davacının aidat borcunun olmadığı, ancak 11.532,50 TL gecikme cezası borcunun bulunduğu, aidat borcu toplama ve gecikme cezası tahakkuk ettirmede kooperatifçe ortaklara eşit muamele yapıldığı, her ne kadar davacı tarafından devir sözleşmesine göre devir öncesi borçlardan sorumlu olmadığı iddia edilmiş ise de, bu iddianın devir sözleşmesinde taraf olmayan kooperatifi bağlamayacağı, devredenin borçlarının devralana geçeceği gerekçesiyle, asıl davanın reddine; birleşen davada davacı kooperatif tarafından icra takibinde 14.150,00 TL asıl alacak ve 9.485,00 TL işlemiş faiz talep edilmiş ise de, açılan davada sadece 10.175,00 TL asıl alacağa yapılan itirazın iptalinin istendiği, birleşen davada davacının 11.532,50 TL gecikme cezası dışında aidat alacağının bulunmadığı gerekçesiyle, birleşen davanın reddine karar verilmiştir.
 
 …
@@ -209,6 +233,8 @@ O hâlde, Kooperatifler Kanunu’nun 23’üncü maddesine göre kooperatifin, o
 S O N U Ç: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı Hukuk Muhakemeleri Kanunu'nun Geçici 3’üncü maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429’uncu maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2017/1187 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/348380500)
 
 Dava taraflar arasındaki sözleşmeden doğan alacak istemine ilişkindir.
 
@@ -233,6 +259,8 @@ SONUÇ: Yukarıda (1). bentte açıklanan nedenlerle davalı vekilinin sair kara
 
 ## Yargıtay HGK 2015/2336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/248994200)
+
 Davalı ... vekili, müvekkilinin dava konusu bağımsız bölümü tapu kaydına güvenerek dava dışı ...'den satın aldığını, ...'inde bu bağımsız bölümü cebri icra yoluyla satın aldığını, muvazaa olmasının söz konusu olmadığını, müvekkilinin iyiniyetli olduğunu savunarak, davanın reddini istemiştir.
 
 …
@@ -254,6 +282,8 @@ SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile, direnme kararını
 
 ## Yargıtay HGK 2008/714 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16751500)
+
 Mahkemece daha önce 1990/37 Esas, 1997/13 Karar sayılı 21.05.1997 günlü kararla davacı hazinenin 155 parsel sayılı taşınmaza yönelik olarak açtığı davanın reddine, taşınmazın tespitteki hisseleri oranında davalı ... ve arkadaşları adına tesciline, 145 parsel sayılı taşınmaza yönelik davanın ise kısmen kabulü ile, 25.04.1997 günlü fen bilirkişi rapor ve krokisinde A ve B harfleri ile işaretli toplam 302,75 M2 taşınmaz bölümünün tescil harici bırakılmasına, geri kalan bölümün tespit gibi davalı ... ve arkadaşları adına tesciline karar verilmiş, hüküm davacı hazine ve müdahil kooperatif tarafından temyiz edilmiş, Yargıtay 17.
 
 …
@@ -261,6 +291,8 @@ Mahkemece daha önce 1990/37 Esas, 1997/13 Karar sayılı 21.05.1997 günlü kar
 Hal böyle olunca mahkemece az yukarıda açıklanan maddi ve hukuki olgular dikkate alınarak müdahil davacı S.S. Altınoluk Tatil Köyü Turizm Geliştirme Kooperatifinin davasının kısmen kabulü ve tespitin iptaline, 145 parsel sayılı taşınmazın 25.04.1997 günlü bilirkişi raporu ve krokisinde A ve B harfleri ile işaretli toplam 302,75 M2 bölümünün tescil harici bırakılmasına, 155 parsel sayılı taşınmazın tamamının ve 145 parsel sayılı taşınmazın geri kalan bölümünün müdahil davacı kooperatif adına tapuya tesciline, muhtesatların tapu kütüğünün beyanlar hanesinde gösterilmesine karar verilmesi gerekirken delillerin taktirinde yanılgıya düşülerek yazılı şekilde hüküm kurulması isabetsiz, müdahil davacı SS.Altınoluk Tatilköyü Turizm Geliştirme Kooperatifinin temyiz itirazlarının kabulünün gerektiği...) gerekçesiyle bozularak dosya yerine geri çevrilmekle yeniden yapılan yargılama sonunda; mahkemece önceki kararda direnilmiştir.
 
 ## Yargıtay HGK 2008/253 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76690500)
 
 Davacı/borçlu kooperatif, özel şahıslardan elden borçlanmaya olanak sağlayan herhangi bir genel kurul veya yönetim kurulu kararı olmadığı ve kooperatif ana sözleşmesinde de hüküm bulunmadığı halde kooperatif eski yönetiminin davaya konu iki adet bonoyu tanzimle davalıya verdiklerini; kooperatif eski yöneticileri hakkında bu tür usulsüz işlemler nedeniyle ceza davası açıldığını; herhangi bir yetkiye dayanmaksızın düzenlenen bu kambiyo senetlerinden dolayı kooperatifin sorumlu olamayacağını; bu borcun kooperatif defterlerine de kaydedilmediğini; davalıdan herhangi bir mal veya hizmet de alınmadığını, ifadeyle, icra takibine konu iki adet bono nedeniyle borçlu olunmadığının tespitini, istemiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2024/1337 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073425700)
+
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili amacıyla başlatılan takibe davalı müteselsil kefillerin vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -58,6 +60,8 @@ Somut olayda; Bursa .... İcra Müdürlüğünün .... Esas sayılı takip dosya
 
 ## İstanbul BAM 43. HD 2024/660 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021907400)
+
 Tic AŞ'den toplam 25.193.663 USD tutarlı fatura kaydına karşılık nakit tahsilat tutarı 19.190.471 USD ve ... şirketi tarafından ödemesi yapılan 4.994.244 USD ve diğer düzeltme kaydı tutarı 1.946 USD'nin düşümü neticesinde karşı davacının 1.007.002 USD alacaklı olduğu, bu tutarın 780.167 USD'nin davalı ...Tic AŞ 'ya ödenecek pazarlama gideri olduğu belirtilmiş, dosya kapsamına alınan bilirkişi raporunda da karşı davacı tarafça sunulan 07.12.2016 tarihli bağımsız denetim kurulu raporundan hareketle 07/06/2010 karşı dava tarihi itibarıyla pazarlama ödeneğinin mahsubu sonrasında (1.007.002 - 780.167) talep edilebilir alacak 226.835 USD olarak hesaplanmıştır.
 Ancak karşı davacı tarafından bilirkişi raporuna itiraz edilmesi üzerine alınan ek bilirkişi raporunda, 07.12.2016 tarihli raporda belirtilen 780.167 USD tutarının pazarlama gideri (MDF) ödemesine ilişkin olduğunun her iki tarafın kabulünde olduğu, bu miktarın karşı davacı alacağından düşülmesi halinde asıl davada MDF alacağı talebinden de düşülmesi gerektiği aksi halde mükerrer ödeme söz konusu olacağı, bu hususun asıl dava taleplerinde irdelenmesi gerektiği, buna göre pazarlama ödeneği ayrık tutulduğunda karşı davacının alacağının 1.007.002 USD olacağı (TCMB döviz satış kuru üzerinden TL karşılığı; 1.591.063,16 TL) belirtilmiştir. Karşı davacı ıslah dilekçesinde dava dışı ...
 (... ünvanı ...) şirketinin 02/05/2013 tarihli mektubunda kendilerine 4.994.244,02 USD tutarında ödeme yapıldığının yazılı olduğunu belirterek sigorta indirimine ilişkin 262.854,98 USD ile pazarlama giderine ilişkin 780.167 USD olmak üzere toplam 1.043.021,98 USD talep etmiş ise de somut olayda karşı davacının, birleşen dosya davacısı olan sigorta şirketinden alacak sigortası kapsamında 5.257.099,00 USD'nin ödenmesini talep etmesi üzerine birleşen dosya davacısı olan sigorta şirketi, temlik sözleşmesi kapsamında karşı davacıya ödeme yapmış olup, temlik sözleşmesi karşılığında temlik edilen alacaktan daha az bir miktarda ödeme yapılması aradaki farkın temlik alınmadığı sonucunu doğurmaz .
@@ -74,6 +78,8 @@ KARAR:Yukarıda açıklanan nedenlerle: 1-Asıl davada davalı vekilinin istinaf
 
 ## İstanbul BAM 14. HD 2024/315 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010706800)
+
 Bu durumda, davacının kefil olarak kredi borçlusunun 351.960,00 TL borcunu ödediği ve bu ödeme nedeniyle kanun gereği alacaklının yerine geçtiği, bankanın ise sadece 5.750,00 TL alacağının bulunduğu sabittir. Eldeki davada davacı, ipoteğin fekkini talep etmemiş, ödeme tutarınca ipotek hakkının kendisine devrini bankadan talep etmiş, davalı banka bu talebin gereğini yerine getirmediğinden eldeki dava açılmıştır. Buna göre, davacının talebi TBK'nın 592. maddesinden kaynaklanmaktadır. TBK'nın 592. maddesi, "Alacaklı, kefalet sırasında var olan veya daha sonra asıl borçludan alacağın özel güvencesi olmak üzere elde ettiği rehin haklarını, güvenceyi ve rüçhan haklarını kefilin zararına olarak azaltırsa, zararın daha az olduğu alacaklı tarafından ispat edilmedikçe, kefilin sorumluluğu da buna uygun düşen bir miktarda azalır.
 Kefilin fazladan ödediği miktarın geri verilmesini isteme hakkı saklıdır.Çalışanlara kefalet hâlinde alacaklı, çalışanlar üzerinde yükümlü olduğu gözetimi ihmal eder veya kendisinden beklenebilen özeni göstermezse ve borç da bu sebeple doğmuş ya da bu özeni göstermesi hâlinde ulaşamayacağı ölçüde artmış olursa, bu borcu veya borcun artan kısmını kefilden isteyemez.Alacaklı, borcu ödeyen kefile haklarını kullanmasına yarayabilecek borç senetlerini teslim etmek ve gerekli bilgileri vermekle yükümlüdür. Alacaklı, kefalet sırasında var olan veya asıl borçlu tarafından alacak için sonradan sağlanan rehinleri ve diğer güvenceleri de kefile teslim etmek veya bunların devri için gerekli işlemleri yapmak zorundadır.Alacaklının, diğer alacakları sebebiyle sahip olduğu rehin ve hapis hakları, kefilin haklarından sıraca önce geldikleri ölçüde saklıdır. Alacaklı, haklı bir sebep olmaksızın yükümlülüklerini yerine getirmez, ağır kusuruyla mevcut belgeleri veya rehinleri ya da sorumlu olduğu diğer güvenceleri elinden çıkarırsa, kefil borcundan kurtulur. Bu durumda kefil, ödediğinin geri verilmesini ve varsa ek zararının giderilmesini isteyebilir. " hükmünü içermektedir. Yargıtay 19.
 
@@ -85,6 +91,8 @@ Açık yasal düzenlemelere rağmen, kefil davacının, ödeme nedeniyle alacağ
 H Ü K Ü M: Yukarıda açıklanan gerekçelerle;Davacı vekilinin istinaf başvurusunun kabulü ile HMK'nın 353/1.b.2 maddesi uyarınca ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 13. HD 2024/141 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989641700)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 24/11/2023 tarih ve 2023/1322 D.İş - 2023/1315 Karar sayılı kararı ile: "Mahkememizin 16/11/2023 tarih ve 2023/1322 D. İş Esas, 2023/1315 D.
 
@@ -103,6 +111,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-İhtiyati hacze itiraz edenlerin is
 
 ## Ankara BAM 21. HD 2023/1548 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972056600)
+
 Davacı vekili dava dilekçesinde özetle; temlik eden banka ile dava dışı asıl borçlu şirket ile imzalanan genel kredi sözleşmesinde davalıların müşterek ve müteselsil kefil olarak yer aldığı, davalı ...'ın kefalet limitinin 160.000 TL, diğer davalının 110.000 TL olduğunu, dava dışı asıl borçluya kullandırılan kredilerin hesap kat ihtarına rağmen ödenmemesi üzerine alacaklarının tahsili amacıyla davalıların da yer aldığı borçlular aleyhine Ankara 7. İcra Müdürlüğü'nün 2012/15163 (eski esas 2007/6301) sayılı dosyasında başlatılan icra takibine davalıların haksız olarak itiraz ettiklerini ileri sürerek itirazlarının iptali ile % 40'tan az olmamak üzere icra inkar tazminatının tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -118,6 +128,8 @@ Eş deyişle, eldeki itirazın iptali davasında dava konusu icra takip dosyası
 
 ## İstanbul BAM 17. HD 2023/1390 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/979921800)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; davacı ve davalı ... şirketinin incelenen 2018 yılı ticari defterlerinin TTK ve bu VUK hükümlerine göre usulüne uygun tutulduğu, davalı ... Şirketi'nin defterlerini incelemeye sunmadığı, davacı tarafından davalı ...
 
 …
@@ -131,6 +143,8 @@ A.Ş'nin 22/01/1993 tarihinde, diğer davalının 22/11/2002 tarihinde İstanbul
 A.Ş. hakkında açılan dava yönünden pasif husumet yokluğu nedeniyle reddine karar verilmesinde bir isabetsizlik bulunmamış, davacı tarafın istinaf başvurusu yerinde görülmemiştir.Açıklanan nedenlerle, adı geçen davalı yönünden davanın pasif husumet yokluğu nedeniyle reddine dair ilk derece Mahkemesi kararı yerinde olup, davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi uyarınca reddine yönelik aşağıdaki hüküm kurulmuştur.
 
 ## Adana BAM 9. HD 2023/1020 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967583600)
 
 Davalı vekili cevap dilekçesinde özetle; davacının müvekkil banka ile yapmış olduğu temlik sözleşmesi sebebiyle hiçbir zararı oluşmadığını, alacağın tahsilini ... etmemek kaydı ile davacıya temlik edileceğinin bildirildiği, temlik alan davacıya alacağın tahsilini ... edilmediğini, bu durumun temlik sözleşmesinde açıkça belirtildiğini, bankanın halen borçlulardan alacaklı olduğunu, davacının huzurdaki dosyayı tamamen kötü niyetli olarak açtığını belirterek, açılan davayı kabul etmediklerini ve davanın reddine karar verilmesini talep etmiştir.
 

@@ -30,6 +30,8 @@ Somut olayda davacının davalı kooperatifin üyesi olduğunu, kendisine verilm
 
 ## Ankara BAM 27. HD 2026/262 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199005500)
+
 Bloklarının davalı yüklenici şirketten talep etmekte haklı olduğu, ancak davalı yüklenicinin, imalatların devri sözleşmesi kapsamında asıl davacı kooperatiften alacaklı olduğunu ileri sürerek kooperatife devri kararlaştırılan dairelerden 10 adet bağımsız bölümü dava dışı 3. kişilere devretmesi nedeni ile aynı taşınmazların bedellerinin tahsili ile ayrıca arsa emsali kullanımı nedeni ile kooperatifin ileri sürdüğü alacak istemleri ve kooperatif adına yaptığı ödemeler yönünden takas-mahsup savunmasını ileri sürdüğü, yüklenici şirketin davacı kooperatiften % 1 KDV oranı hesaplamaya esas alınarak değinilen mahsup işlemleri yapıldığında 815.401,23 TL alacağının mevcut olduğu sonucuna varıldığı, sözleşme tarihindeki mevzuat hükümlerine göre sözleşme konusu binanın mülkiyet ve ruhsatının davacı kooperatif adına olmaması nedeni ile davalı yüklenici şirketin davacı kooperatif adına düzenlediği hak edişlere % 18 oranında KDV uygulamak durumunda olduğu kabul edilerek 3. bilirkişi heyeti ek raporunda hesaplanan alternatifli hesaplanan 815.401,23 TL hak ediş alacağının depo edildiği, asıl davada davacı kooperatifin, yüklenici şirket ile yapılan ek tadilat sözleşmesinin feshinden sonra yargılama
 sürecinde içerisinde asıl davada iptal istemine konu bağımsız bölümlerdeki imalat eksikliklerini gidererek yapı kullanma izin belgesini aldığı, birlikte ifa kuralı gereğince davalı yüklenici şirketin davacı kooperatiften olan bakiye 815.401,23 TL alacağı karar kesinleştiğinde yüklenici şirkete ödenmek kaydıyla asıl davada davacının talebine konu ve feragat beyanı haricinde kalan bağımsız bölümler yönünden davalı tapu kayıtlı maliki S.S. ... Yapı Kooperatifi aleyhine tapu iptali ve tescili isteminin kabulü gerektiği kanaatine varıldığı, birleşen Ankara 9. Asliye Ticaret Mahkemesi'nin 2015/330 Esas sayılı dava dosyası yönünden ise 05/10/1998 tarihli kat karşılığı inşaat sözleşmesinin, asıl davalı arsa sahibi S.S. ... Yapı Kooperatifi ile diğer davalı yüklenici ...
 
@@ -48,6 +50,8 @@ Yargıtayın yerleşik uygulamasına göre, yapı kooperatiflerinde, kooperatif 
 …
 
 ## Samsun BAM 2. HD 2025/1708 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183821000)
 
 Vadesi gelmemiş borç için yapılan ödemeler, Kişisel hakların kuvvetlendirilmesi için tapuya verilen şerhler. Bu tasarruflardan istifade eden kimse borçlunun hal ve vaziyetini bilmediğini ispat eylerse iptal davası dinlenmez." İİK m. 280;"Malvarlığı borçlarına yetmeyen bir borçlunun, alacaklılarına zarar verme kastıyla yaptığı tüm işlemler, borçlunun içinde bulunduğu mali durumun ve zarar verme kastının, işlemin diğer tarafınca bilindiği veya bilinmesini gerektiren açık emarelerin bulunduğu hallerde iptal edilebilir.
 Şu kadar ki, işlemin gerçekleştiği tarihten itibaren beş yıl içinde borçlu aleyhine haciz veya iflas yoluyla takipte bulunulmuş olmalıdır, üçüncü şahıs, borçlunun karı veya kocası, usul veya füruu ile üçüncü dereceye kadar (bu derece dahil) kan ve sıhri hısımları, evlat edineni veya evlatlığı ise borçlunun birinci fıkrada beyan olunan durumunu bildiği farz olunur, bunun hilafını üçüncü şahıs, ancak 279 uncu maddenin son fıkrasına göre isbat edebildiğini, ticari işletmenin veya işyerindeki mevcut ticari emtianın tamamını veya mühim bir kısmını devir veya satın alan yahut bir kısmını iktisapla beraber işyerini sonradan işgal eden şahsın, borçlunun alacaklılarını ızrar kasdını bildiği ve borçlunun da bu hallerde ızrar kasdiyle hareket ettiği kabul olunduğunu, bu karine, ancak iptal davasını açan alacaklıya devir, satış veya terk tarihinden en az üç ay evvel keyfiyetin yazılı olarak bildirildiğini veya ticari işletmenin bulunduğu yerde görülebilir levhaları asmakla beraber Ticaret Sicili Gazetesiyle; bu mümkün olmadığı takdirde bütün alacaklıların ıttılaını temin edecek şekilde münasip vasıtalarla ilan olunduğunu ispatla çürütülebilir." Müvekkilin mağduriyeti yalnızca işbu davaya konu
@@ -76,6 +80,8 @@ Dosya kapsamı içerisindeki bilgi ve belgeler, ilk derece mahkeme gerekçesinde
 
 ## İzmir BAM 11. HD 2025/842 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145061300)
+
 Somut olayda, davalının davacı kooperatifin ortağı olup, dava konusu bağımsız bölümün 05/10/2007 tarihinde ortaklık yolu ile davalıya tahsis edilmesinden sonra taşınmazın davalı tarafından 06/07/2010 tarihinde dava dışı 3. Kişiye satıldığı, ancak üyeliğin devredilmediği, mahkemece yapılan yargılama sonucunda taşınmazın devredilmesinin ortaklığın da devredildiği anlamına gelmediği, yönetim kurulunun satın alan kişiyi resen ortak kaydetme hak ve yetkisi bulunmadığı gerekçesiyle aldırılan bilirkişi raporu doğrultusunda davacının talebinin aidat bedeli aslı yönünden kabulüne karar verilmesinde isabetsizlik bulunmadığı, üyelik devam ettiği sürece üyelikten kaynaklı alacağın TBK'nun 147/5 maddesi gereğince zamanaşımına uğramasının söz konusu olmadığı, bu itibarla yerinde görülmeyen davalı vekilinin istinaf itirazlarının HMK'nun 353/1-b.1 maddesi gereğince reddine karar verilmesi gerekmiştir.
 
 …
@@ -83,6 +89,8 @@ Somut olayda, davalının davacı kooperatifin ortağı olup, dava konusu bağı
 Davacı vekilinin istinaf başvurusunun KABULÜ ile Karşıyaka Asliye Ticaret Mahkemesinin 16/09/2022 tarih 2022/364 Esas 2022/594 Karar sayılı kararının Hukuk Muhakemeleri Kanunu'nun 353/1-b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2025/597 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144318800)
 
 Dava, Kooperatif aidat alacağının tahsili amacıyla başlatılan icra takibine yapılan itirazın iptali istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kabulüne karar verilmiştir.
 
@@ -95,6 +103,8 @@ Dosya içerisindeki bilgi ve belgelere, tarafların iddia ve savunmaları ile da
 Davalı vekili istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2025/162 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114407600)
 
 Çekmeköy" olduğu, bu hususun 03.12.2009 tarihli ... sayılı Ticaret Sicil Gazetesinden tespit edildiği bilirkişi raporunda belirtilmiştir. Bilindiği üzere, Tebligat Kanunu'nun 21. maddesinde; ''Kendisine tebligat yapılacak kimse veya yukarıdaki maddeler mucibince tebligat yapılabilecek kimselerden hiçbiri gösterilen adreste bulunmaz veya tebellüğden imtina ederse, tebliğ memuru tebliğ olunacak evrakı, o yerin muhtar veya ihtiyar heyeti azasından birine veyahut zabıta amir veya memurlarına imza mukabilinde teslim eder ve tesellüm edenin adresini ihtiva eden ihbarnameyi gösterilen adresteki binanın kapısına yapıştırmakla beraber, adreste bulunmama halinde tebliğ olunacak şahsa keyfiyetin haber verilmesini de mümkün oldukça en yakın komşularından birine, varsa yönetici veya kapıcıya da bildirilir. İhbarnamenin kapıya yapıştırıldığı tarih tebliğ tarihi sayılır.'' hükmü yer almaktadır.Yukarıda değinilen düzenleme karşısında, ihbarnamenin davalı kooperatifin eski adresindeki binaya yapıştırıldığı, kooperatifin ticaret sicil gazetesinde kayıtlı adresine yapılmış usulüne uygun bir tebligat bulunmadığı, bu nedenle davalı kooperatifin aynı sitedeki önceki adresine T.K. 21.
 Maddesi hükmüne göre yapılan 28/05/2015 tarihli tebligatın, Kooperatifler Kanunu'nun 13. maddesi uyarınca istifaya ilişkin bildirimin davalı kooperatife ulaştığı şeklinde değerlendirilemeyeceği, ayrıca bu tebligatın kooperatif ilgililerince Muhtarlıktan tebliğ alınıp alınmadığına dair herhangi bir bilgi ve belge de bulunmadığı anlaşılmıştır.Genel Kurul, bütün ortaklan temsil eden, terk ve devir edilemeyecek yetkileri bulunan, kooperatifin en yetkili karar ve danışma organıdır. Bu yetkilerden biri de "Ortaklardan tahsil edilecek aidatların miktarı, ödeme tarihleri ve Ödeme şartları ile gecikme halinde uygulanacak gecikme cezasını "tespit etmektir.
@@ -133,6 +143,8 @@ Davacı asil, 12/12/2023 tarihli duruşmada özetle; "her ne kadar dava dilekçe
 
 ## İzmir BAM 6. HD 2024/2914 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098691900)
+
 Dava, tazminat istemine ilişkindir.
 
 …
@@ -140,6 +152,8 @@ Dava, tazminat istemine ilişkindir.
 Somut olayda; Dava, İzmir İli, ... İlçesi, ... Kooperatifine ait 30 numaralı bağımsız bölümün evveliyatı tarafların murisine ait kooperatif üyeliğinin davacıya ait 2/3'ünün davalıya temlikine ilişkin kooperatif hisse devri sözleşmesinin iptali ile terditen davaya konu kooperatif üyeliğinin iyi niyetli 3. kişilere devredilmiş olması halinde 2/3 hissesinin hükme en yakın tarihteki değerinin, işleyecek kanuni faiziyle birlikte davacıya tazminat olarak ödenmesi, bahse konu kooperatif hisse devri sözleşmesinin iptali, olmadığı taktirde tazminat istemine ilişkindir. Davada tarafların tacir olduğuna dair dosyada bilgi belge bulunmamaktadır. Davada kooperatif taraf değildir, tapu pay devir ve işlemleri taraflar arasında yapılmıştır. Davanın TTK'nın 4.maddesinde sayılan dava ve işlerden olmadığı, davaya bakmaya ticaret mahkemelerinin görevli olmadığı anlaşılmıştır Dava hisse devri nedeniyle açıldığından, HMK 2.maddesi gereğince görevli mahkeme asliye hukuk mahkemesidir.
 
 ## İstanbul BAM 13. HD 2024/1381 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072152200)
 
 12/04/2019 tarihinde Banka adına tescil edilmiş olan taşınmazların tescil tarihinden itibaren en geç 24 ay içerisinde, tescil bedellerine tescil tarihlerinden uygulanacak aylık %2.80 karın ilavesi suretiyle bulunacak maliyet bedellerinin ve ek olarak riske mahsuben ödenecek 194,000-TL'nin ödenmesi kaydıyla vefa hakkının kullanılabileceği düzenlendiğini, taşınmazların tescil tarihlerinden itibaren 24 (yirmi dört) aylık süre içerisinde; ne tescil bedelleri, ne tescil tarihinden itibaren uygulanacak aylık %2.80 karın ilavesi suretiyle tahakkuk edecek tutar, ne de riske mahsuben ödenecek tutarlar, protokolün 6 maddesinde belirtilen Müvekkili Bankanın Kartal Ticari Şubesi nezdindeki ... no.lu IBAN hesabına yatırılmadığını, dolayısıyla davacının iş bu protokolden doğan geri alım hakları geçerliliğini yitirerek protokol hükümsüz kaldığını, dava dilekçesinde, ... Kooperatifinin İstanbul Anadolu 15 Asliye Hukuk Mahkemesi 2019/293 E (2018/204 E eski) sayılı dosyasından protokole konu taşınmaza konulan tedbirler kaldırılmadığından protokolün fiiliyatta uygulanmasının mümkün olmadığını, tedbir nedeniyle 3.
 Kişilere satış yapılamadığı, gelir elde edilemediği ve borcun mücbir sebepten dolayı ödenemediği iddia edildiğini, müvekkili banka ile ... Gıda arasında yapılan satış vaadi sözleşmesi sonrasında şerhin kaldırılması talep edildiğini ve bir kısım taşınmazların satışı gerçekleştirildiğini, bu durum, davacının taşınmazların alımına ilişkin süresi içerisinde talebi bulunsaydı aynı şekilde şerhin kaldırılabileceğini gösterdiğini, dava dilekçesinde iddia edildiğinin aksine müvekkili bankaya vefa hakkının kullanımına ilişkin protokol süresi içerisinde herhangi bir başvuru yapılmadığını, arabulucuk görüşmeleri protokol süresi sonrasında olduğunu, davacı ile müvekkili banka arasındaki uyuşmazlık niteliği, tarafları itibarıyla tanık dinlenmesi mümkün olmadığını, müvekkili banka BDDK izniyle faaliyet göstermekte olduğunu;
@@ -176,6 +190,8 @@ Davacı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## Gaziantep BAM 11. HD 2023/1190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960694400)
+
 Mahkemece ...... tarihli ara karar ile; "...her ne kadar davalı vekilince tedbirin kaldırılması talep edilmişse de, ileri sürülen hususların ve sebeplerin tedbirin kaldırılmasını gerektirir vakıalar içermediği gibi verilen tedbir kararından sonra durum şart ve koşullarda değişiklik olduğuna dair dosyaya herhangi bir delil de sunulmamıştır.
 
 …
@@ -187,6 +203,8 @@ alındığını, davacının dava dilekçesinde müvekkili kooperatifin ........
 TL olarak belirlendiği, taşınmazın satışında belirlenen bu bedel üzerinden kiracılara öncelik verildiği, bahse konu taşınmazı satın almak istemesi durumunda ihtarnamenin tebliğinden itibaren 15 gün içerisinde müvekkili kooperatife müracaat etmesi gerektiği aksi takdirde kiracısı bulunduğu taşınmazın ihale yolu ile 3. kişilere satılacağının bildirildiğini, davacıya kiralamış olduğu dükkanın satışı için ön alım hakkı tanınmışsa da davacının müvekkili kooperatife bu hususta başvuru yapmadığı gibi herhangi bir ödeme de yapmadığını, davacının bu dosyaya sunmuş oldukları delilleri çürütecek kendi iddialarını haklı gösterecek delil dahi sunmadığını, ihtiyati tedbir kararı verilebilmesi için sadece ileride telafisi güç zararların uğrama ihtimalinin varlığı yeterli görülmediği, dava konusu hakkında yaklaşık ispatın da aranması gerektiğinin belirtildiğini, yerel mahkemenin ihtiyati tedbir talebini reddetmesinin gerektiğini belirterek ilk derece mahkemesince verilen ihtiyati tedbire itirazın reddi ara kararının kaldırılması istemiyle istinaf kanun yoluna başvurmuştur.
 
 ## İstanbul BAM 17. HD 2022/1645 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848690500)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece 23/02/2018 tarih, 2013/292 E. 2018/175 K.
 

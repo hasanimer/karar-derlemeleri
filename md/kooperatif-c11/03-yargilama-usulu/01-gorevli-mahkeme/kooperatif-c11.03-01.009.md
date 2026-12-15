@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2025/1934 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190306400)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ,Sunulan sözleşmeye göre, davalının üstlendiği işin ödemelerinin davacı tarafından orman idaresine ödendiği, buna karşılık davalının davacıya kerestelik tomruk verdiği, davacının yaptığı ödeme kadar tomruk teslim edilmediğinden bakiye alacak için takip yapıldığı anlaşılmıştır.
 
 …
@@ -38,6 +40,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESA
 
 ## İstanbul BAM 13. HD 2025/1900 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184217900)
+
 Tehdit, objektif olarak değerlendirildiğinde, bir zarar doğurabilecek nitelikte olmalıdır. c) Yalnızca koşulları usulün 237. maddesi hükmünde tanımlanan biçimde kesin hükmün sonuçlarını meydana getiren, cebri-icraya yetki vermeyen bir başka deyişle icra ve infaz kabiliyeti bulunmayan tesbit hükmünün bu tehlikeyi ortadan kaldıracak nitelikte olması zorunlu olduğu gibi, davacının, hukuken korunma ihtiyacı da halihazırda bulunmalıdır. Özellikle hukuki yarar koşulu tesbit davasının açıldığı günde mevcut olmalı ve hüküm verilene değin varlığını da sürdürmesi zorunludur. Açıklanan nedenle davacının, hukuki korunma ( himaye ) ihtiyacını, başka bir vasıta ile tamamen tatmin edebilmesinin mümkün olduğu hallerde, hukuki ilişkinin mücerret tespitinde, hukuki yararının bulunmadığı bu nedenle dava açamayacağı kuşkusuzdur. Bu hukuksal olguların ışığı altında duraksamasız belirtmek gerekirse hukuki yarar, dava şartıdır. Hukuki yarar olumlu dava şartı olup, taraflarca öne sürülmese dahi mahkemece "re'sen" kendiliğinden dikkate alınması zorunludur. 6102 sayılı Türk Ticaret Kanununun 643. maddesi atfıyla TTK 545. maddesi uyarınca;
 "Tasfiyenin sona ermesi üzerine şirkete ait ticaret unvanının sicilden silinmesi tasfiye memurları tarafından sicil müdürlüğünden istenir. İstem üzerine silinme tescil ve ilan edilir." düzenlemesi getirilmiştir.Tasfiyenin kapatılabilmesi için, tüm tasfiye işlemlerinin tamamlanmış olması, tüm borçların ödenmiş olması, şirket aleyhindeki tüm dava ve takiplerin sonuçlanmış olması gereklidir. Bu zorunluluğa uyulmadan tasfiyenin kapatılması halinde ihya talebi haklıdır. İhya kararı ile birlikte, ihyası istenen şirket tüzel kişilik kazanacaktır.Bir şirket veya kooperatifin ihyası davasında davacı taraf, şirket ortaklarından herhangi biri, şirket veya kooperatifin en son yetkilileri, o şirkette veya kooperatifte daha önce çalışmış bulunan herhangi bir işçi, şirket veya kooperatiften alacağı bulunan herhangi bir gerçek veya tüzel kişi alacaklı, özetle hukuki menfaati bulunan herhangi bir kişi olabilir.
 
@@ -49,6 +53,8 @@ TTK 547 maddesi gereği tasfiye sonrası sicilden terkin edilen şirketin ihyas�
 Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2025/1541 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183698800)
 
 Davalı vekili cevap dilekçesinde; davacının kooperatif ortağı olmadığı için aktif husumet ehliyetinin bulunmadığını, müvekkili ile dava dışı ... Yapı İnş.
 
@@ -69,6 +75,8 @@ Yapı İnş. Nak. Teks. Tur. Ltd. Şti. arasında akdedilen 04/02/2002 tarihli "
 TMK'nun 2. maddesinde yer alan dürüstlük kuralına aykırı düştüğünü kabul etmek gerekir (Aynı yönde Yargıtay 11. HD'nin 2006/2148 Esas 2007/5130 Karar sayılı ilamı, Yargıtay 6 HD'nin 2022/2667 Esas 2023/2965 Karar sayılı ilamı). Ayrıca davacının, kooperatifin kendisi ile ilgili uygulama ve tasarruflarını (davacının hazirun cetvellerinde gösterilmesi, davacıya borçlarının bildirilmesi) benimsediğine yönelik fiili bir davranışı bulunmadığı gibi bu uygulamalara karşı davacı adeta eylemsiz kalarak sesini çıkarmadığına göre artık bu durum bir önceki cümlede de belirtildiği üzere davacının kooperatif ortaklığını devam ettirme iradesinin bulunmadığını gösterir. Sonuç olarak davacının eylemli olarak ortaklıktan çıkma iradesini ortaya koyduğu sabit olup kooperatif üyesi olduğundan bahisle hak talebinde bulunması 4721 sayılı TMK'nun 2. maddesinde yer alan dürüstlük kuralına aykırı düşmesi sebebiyle Dairemizin bir önceki kararı uyarınca davanın bu gerekçeler ile reddine karar verilmesi isabetli ve yerindedir.Açıklanan nedenlerle, Dairemizin 30/11/2023 tarih ve 2022/1072 Esas 2023/1313 Karar sayılı kararında direnilmesine ve davanın reddine karar verilmesine dair aşağıdaki hüküm kurulmuştur …
 
 ## Adana BAM 9. HD 2025/1525 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159260500)
 
 Davalı asil cevap dilekçesi özetle; bu davaya konu iki adet dairesinin olduğu, kooperatife borçlarının da olduğu, kendisine çıkarılan ödeme planına göre borçlarını ödeyemediği, açılan tapu iptali davasının reddine karar verilmesi talep edilmiştir.
 
@@ -107,6 +115,8 @@ K. sayılı ilamı ile onanmasına karar verilmesi üzerine mahkeme kararının 
 
 ## Ankara BAM 21. HD 2025/1455 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188656800)
+
 Davacı vekili dava dilekçesinde özetle; ... Fizik Tedavi ve Rehabilitasyon Eğitim ve Araştırma Hastanesinde çeşitli görevlerde 14/12/2000-02/05/2016 tarihleri arasında çalışan dava dışı ... tarafından kıdem tazminatı, yıllık ücretli izin alacağı, vs talebiyle müvekkili kurum aleyhine Bolu İş Mahkemesinde dava açıldığını, verilen karara istinaden Bolu İcra Müdürlüğünün 2019/32301 E. nolu dosyasında başlatılan ilamlı icra takip dosyasına mahkemece hükmedilen miktar faizleri ile birlikte 34.003,72 TL ödendiğini, söz konusu borç diğer davalılar tarafından ödemediğinden,y yüklenici şirketlerden rücuen tazmin talebiyle Bolu 3. Asliye Hukuk Mahkemesinin 2022/34 Esas sayılı dosyası üzerinden 14/02/2022 tarihinde Tazminat (Rücuen Alacak) davası ikame edildiğini, Bolu 3.
 
 …
@@ -130,6 +140,8 @@ Ancak, Anayasa Mahkemesi somut norm denetimi sonucunda 22/06/2023 tarih, 2023/33
 
 ## Kayseri BAM 6. HD 2025/1410 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156309100)
+
 Davacı vekili dava dilekçesinde özetle: Davalı kooperatifin müvekkilinin de üyesi olduğu ...Yapı Kooperatifi'nin tüm üyelerinin elektrik ihtiyaçlarının karşılanması amacıyla kurulduğunu, müvekkilinin 1163 sayılı Kooperatifler Kanunu'na göre 29/06/2022 tarihinde noter aracılığıyla ihtar çekerek üyelik başvurusunda bulunduğunu, üyeliğin kabulünde payına düşen miktarı da ödemeye hazır olduğunu taahhüt ettiğini, Kooperatifler Kanunu'na göre müvekkilinin davalı kooperatif üyesi olma hakkı bulunduğunu, müvekkilinin başvurusunun 01/07/2022 tarihinde davalı kooperatife ulaştığını, Kooperatifler Kanunu'nun 8. Maddesi gereği davalının 1 ay içerisinde başvuruyu sonuçlandırıp müvekkiline bildirmesi gerektiğini ancak müvekkiline herhangi bir bildirim yapılmadığını ve bu sebeple başvurunun zımnen reddedilmiş sayılacağını ileri sürerek; davanın kabulü ile, müvekkilinin ...
 
 …
@@ -148,6 +160,8 @@ Maddesinde anılan, kabulden kaçınamayacak kooperatiflerden olmadığından, p
 KAYSERİ 1.ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 27/02/2024 tarih ve 2022/719 E - 2024/200 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2025/1312 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182408300)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin, davalılardan ... Ltd. Şti.
 

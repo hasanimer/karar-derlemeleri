@@ -65,6 +65,8 @@ Belirtmek gerekir ki, resmi bilirkişilik müessesesi, hukukumuza ilk defa bu Ya
 
 ## Danıştay 4. D. 2025/2471 E., 2025/3037 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162015300)
+
 Davacı tarafından, İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik Şartları Yönetmeliği’nin EK-III maddesi kapsamında basınçlı kap ve tesisatların periyodik muayenesinin yapılması alanında geçici kayıt numarası verilmesi talebinin zımnen reddedildiği, Yönetmelikte yetkili kişiler arasına uçak mühendislerinin dahil edilmediği, halbuki uçak mühendisliğinin makine mühendisliğinin bir dalı olması ve temel eğitimlerinin aynı olması sebebiyle kendisinin de aynı yetkinlikte olduğu, üretilen her uçak gövdesinin bir basınçlı kap olduğu, bahsi geçen alanlarda Almanya’da eğitim aldığı ve kendisine resmi bilirkişi olarak çalışma hakkı verildiği, 1995 yılından beri bu tür tesislerin imalatlarının denetimi ve basınç testlerinde bilirkişi olarak görev yaptığı ve Yönetmeliğin ilgili maddesinin Anayasa’nın eşitlik ilkesine aykırı olduğu ileri sürülerek iptali istenilmektedir.
 
 …
@@ -73,9 +75,13 @@ Davacı tarafından, İş Ekipmanlarının Kullanımında Sağlık ve Güvenlik 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/2200 E., 2025/2551 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193155500)
+
 2659 sayılı Adli Tıp Kurumu Kanunu'nun "Trafik İhtisas Dairesinin görevleri" başlıklı 22. maddesinde, "Mahkemeler ile hakimlikler ve savcılıklarca gönderilen trafik olayları ile ilgili konularda gerekli muayene ve incelemeler yapmak ve sonucunu bir raporla tespit etmek." hükmü, "İhtisas Kurullarının görevleri" başlıklı 16. maddesinde, "(Değişik: 19/2/2003-4810/15 md.) Genel görevleri: Bu Kanun kapsamına giren işlerde;
 
 ## Danıştay 12. D. 2018/6689 E., 2021/6210 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759605200)
 
 Dava konusu istem: Kahramanmaraş Sütçü İmam Üniversitesi ... Fakültesi ... Dalında öğretim üyesi olarak görev yapan ve 16/12/2013 tarihinden itibaren Adli Tıp Şube Müdürlüğünde ikinci görevli olarak haftada bir gün çalışmak üzere uzman kadrosunda görevlendirilen davacı tarafından, görevli olduğu günler haricinde mesai saatleri dışında, hafta sonu ve resmi tatil günlerinde katıldığı keşif, ölü muayene ve otopsi işlemleri için 3717 sayılı Adli Personel ile Devlet Davalarını Takip Edenlere Yol Gideri ve Tazminat Verilmesi ile 492 sayılı Harçlar Kanunu'nun Bir Maddesinin Yürürlükten Kaldırılması Hakkında Kanun uyarınca yol tazminatı verilmesi yerine 5271 sayılı Ceza Muhakemesi Kanun'u uyarınca bilirkişi ücreti ödenmesi talebiyle yapılan başvurunun reddine ilişkin ... tarih ve ... sayılı işlem ile dayanağını oluşturan ... tarih ve ... sayılı işlemin iptali istenilmiştir.
 
@@ -89,6 +95,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 
 ## Danıştay 12. D. 2018/6537 E., 2021/6207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759495100)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince; ...
 
 …
@@ -100,6 +108,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize 
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:...
 
 ## Danıştay 10. D. 2019/11260 E., 2021/1597 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686998600)
 
 TEMYİZ_EDENLERİN_İDDİALARI : Davacılar tarafından, olay tarihinde 5 yaşında olan, öksürük ve kusma şikayetiyle basit bir rahatsızlık nedeniyle olay günü müracaat etmek dışında hiçbir kusuru olmayan küçüğün …
 
@@ -134,6 +144,8 @@ Davanın kısmen kabulüne kısmen reddine ilişkin … İdare Mahkemesi kararı
 
 ## Danıştay 10. D. 2019/7913 E., 2021/1334 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686043800)
+
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 268 maddesinde; "kanunların görüş bildirmekle yükümlü kıldığı kişi ve kuruluşlara görevlendirildikleri konularda bilirkişi olarak öncelikle başvurulur. Ancak, kamu görevlilerine, bağlı bulundukları kurumlarla ilgili dava ve işlerde, bilirkişi olarak görev verilemez" hükmü yer almaktadır.
 
 …
@@ -145,6 +157,8 @@ Davanın kısmen kabulüne kısmen reddine ilişkin … İdare Mahkemesi kararı
 Davanın kabulüne ilişkin temyize konu ... İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/1516 E., 2021/393 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676298400)
 
 Dava dosyasının incelenmesinden; davacıların çocuğu olan …'in 05/06/2008 tarihinde ayağına demir cisim düşmesi sebebi ile Bozova İlçe Devlet Hastanesine müracaat ettiği, o anda görevli hekim olan Dr. … tarafından sağ ayak baş parmağında kırık teşhisi ile kısa bacak ateli uygulandığı ve günlük pansumana gelmesi önerisi ile eve gönderildiği, ertesi günü pansuman için gelen hastanın Dr. … tarafından görüldüğü, kangren ön tanısı ile Şanlıurfa Devlet Hastanesine sevk edildiği, hastanın aynı gün 06/06/2008 tarihinde saat 22:50’de Şanlıurfa Devlet Hastanesi acil servisine giriş yaptığı, acil serviste nöbetçi hekim tarafından plastik cerrahi konsültasyonu istenildiği, hastanın icapçı Plastik Cerrahi Uzmanı … tarafından değerlendirildiği, parmağın siyanotik olduğu tespit edildiği, ancak nekroz oturmadığı için cerrahi olarak o anda yapılacak işlem bulunmadığından ve takip edilmesi gerektiğinden ertesi günü polikliniğe gelmesinin önerildiği, daha sonra …'in …
 Tıp Merkezinde görevli ortopedi uzmanı tarafından ayak başparmağının ampute edilmesi sonucu davacılar vekili tarafından, anılan olayda davalı idarenin hizmet kusuru bulunduğu ileri sürülerek, oluştuğu belirtilen maddi ve manevi zararın tazmini istemiyle davalı idareye başvuruda bulunulduğu, bu başvurunun … tarih ve … sayılı davalı idare işlemi ile reddi üzerine de bakılmakta olan davanın açıldığının anlaşıldığı, …
@@ -189,6 +203,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin …. İdare Mahkemesi
 
 ## Danıştay 15. D. 2015/9988 E., 2017/4146 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/363442900)
+
 Davacı tarafından, adı geçen İdare Mahkemesi kararının hukuka aykırı olduğu ileri sürülerek, temyizen incelenerek bozulması istenilmektedir.
 
 …
@@ -226,9 +242,13 @@ Davalılar vekillerinin temyiz itirazlarının kabulü ile direnme kararının y
 
 ## Yargıtay CGK 2024/141 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039019800)
+
 Yargı mercileri hakimin bilgisi dışında uzmanlık gerektiren hususlarda bilirkişiye başvurduğunda, düzenlenen raporlar çelişkili veya yeterince kanaat verici nitelikte değilse yeniden rapor alabilirler. 2659 sayılı Adli Tıp Kurumu Kanunu'nun 2/1-a maddesi gereğince bu kurumun mahkemelere resmi bilirkişilik yapmak asli görevlerinden birisi olarak belirlenmiştir. Dolayısıyla başka bilirkişilerin düzenlediği raporlardaki çelişkiler ve kanaat verici nitelikte olmayan hususlarda bu uzman kuruluştan rapor alınması uyuşmazlığın isabetli şekilde çözümüne katkı sağlayacaktır.
 
 ## Yargıtay HGK 2023/531 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919410100)
 
 Öncelikle belirtmek gerekir ki, Özel Dairece 09.12.2019 tarihli bilirkişi raporunun kesin kanaat içerdiğinden bahisle hükme esas alınabileceği belirtilmiş ise de, yukarıda da açıklandığı üzere bahsi geçen raporda "...gerek tetkike konu borçlu imzalarının, gerekse ...'ın mukayese imzalarının kişilere atfedilebilecek karakteristik hususiyetleri fazlaca ihtiva etmeyen çizgisel yapıda imzalar oldukları, ayrıca ...'ın mukayese imzalarının kendi içerisinde tam olarak yerleşik bir yapı sergilemediği, bir kısım mukayese imzalarının kısmen titrek bir görünümde olduğu.." tespit edilmesine karşın raporun sonuç kısmında borçlu imzalarının ... elinden çıktığının kabul edilmesi çelişki oluşturduğundan bu raporun hükme esas alınamayacağı açıktır.
 
@@ -241,6 +261,8 @@ Eşitlik halinde daire başkanının bulunduğu taraf oy çokluğu sağlamış s
 İlk Derece Mahkemesi, inkâr edilen imzanın borçlu keşideciye ait olduğu belirlenemediğinden imza itirazının kabulüne, takibin İİK’nın 170/3 üncü maddesi gereğince borçlu ... yönünden durdurulmasına, yasal şartlar oluşmadığından davacının tazminat talebinin reddine karar vermiş olup, kararın alacaklı vekilince istinaf edilmesi üzerine Bölge Adliye Mahkemesince istemin reddine karar verildiği kararın alacaklı vekilince temyizi sonrasında temyiz incelemesi yapan Yargıtay 12. Hukuk Dairesinin bozma kararında, 09.12.2019 tarihli imzanın borçluya ait olduğu yönünde kesin kanaat bildiren raporun esas alınarak imzaya itirazın reddi kararı verilmesi gerektiği gerekçesi ile Bölge Adliye Mahkemesi kararının kaldırılarak İlk Derece Mahkemesince kararın bozulmasına karar verildiği ilk derece mahkemesinin direnme kararının alacaklı vekilince temyizi üzerine dosyanın Hukuk Genel Kuruluna geldiği anlaşılmaktadır.
 
 ## Yargıtay HGK 2022/411 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782218000)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalı ... Belediyesi bünyesinde çalışırken 28.01.2011 tarihinde sol el işaret parmağının çöp konteynerinin kolu ile kamyonun kaldırma-indirme kolu arasında sıkışması sonucunda iş kazası geçirerek malul kaldığını, Turhal Asliye Hukuk Mahkemesinin 2012/180 E. sayılı dosyası ile maddi ve manevi tazminat davası açtıklarını, maluliyetin tespiti için Kuruma başvurduklarını ancak herhangi bir tespit yapılmadığını, davacının kaza nedeniyle uzun süre tedavi gördüğünü ve stres bozukluğu da yaşadığını ileri sürerek davacının maluliyet oranının tespitine, kaza sonrası yaşadığı travma sonrası stres bozukluğunun da dikkate alınmasına karar verilmesini talep etmiştir.
 

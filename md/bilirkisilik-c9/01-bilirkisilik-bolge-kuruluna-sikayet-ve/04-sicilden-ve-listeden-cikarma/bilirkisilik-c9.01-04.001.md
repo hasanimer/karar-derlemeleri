@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2024/6708 E., 2025/4273 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190684100)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararı ile davalı idarece işleme dayanak olarak alınan davacı hakkındaki nitelikli dolandırıcılık ve özel belgede sahtecilik suçlarından...
 
 …
@@ -32,6 +34,8 @@ Başvurunun reddine gerekçe olarak Adana Bilirkişilik Bölge Kurulunca, davac�
 Dava konusu işlemin iptaline ilişkin ... İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi... İdari Dava Dairesinin ... tarih ve E:...
 
 ## Danıştay 10. D. 2021/6902 E., 2023/2958 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014337600)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; aralarında davacının da bulunduğu sanıklar hakkında 3713 sayılı Terörle Mücadele Kanunu’nun 7/2. maddesinde tanımlanan, terör örgütünün cebir şiddet veya tehdit içeren yöntemlerini meşru göstererek övecek ya da bu yöntemlere başvurmayı teşvik edecek şekilde propagandasını yapmak suçunu işlediklerinden dolayı 3713 sayılı Kanun'un 7/2. maddesi ve 2911 sayılı Kanun'un 32/1. maddesi uyarınca cezalandırılmaları talebiyle kamu davası açıldığı ve çç.
 

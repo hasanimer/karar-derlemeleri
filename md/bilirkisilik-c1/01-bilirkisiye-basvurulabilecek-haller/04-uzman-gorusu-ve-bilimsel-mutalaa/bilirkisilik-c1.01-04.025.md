@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2024/851 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038048300)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacı vekilinin aynı gerekçelerle ihtiyati haciz talep etmiş ve uzman görüşü sunmuş ise de; bu uzman görüşünün istinaf aşamasında da dosyada bulunduğu ve İstanbul BAM 12. Hukuk Dairesince yaklaşık ispat için yeterli görülmediği, buna göre İstanbul BAM 12.
 
 …
@@ -35,6 +37,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati haciz talep eden davacı vek
 
 ## İstanbul BAM 13. HD 2024/843 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038286300)
+
 Hukuki dinlenilme hakkının bir gereği olarak da bilirkişi incelemesi yapılmasının gerekli olup, bilirkişi raporu alınmadan verilecek olan kararların hak arama hürriyetini kısıtlayacağı yönünde birçok içtihat da bulunmakta olduğunu (Bkz. Yargıtay 22. Hukuk Dairesi, 11.11.2019 T. 2019/5678 E. 2019/20807 K. Yine bu konuda ayrıntılı çalışma için bkz. Ersin ERDOĞAN/S. Hilal Üçüncü, Bilirkişilik Kurumu ve Bilirkişi Raporunun Delil Değerine İlişkin Bazı Sorunlar, Hacettepe Üniversitesi Hukuk Fakültesi Dergisi, 2020, s.354-387), bu sebeple eksik inceleme içeren kararın kaldırılmasını talep etme zorunluluğu doğduğunu, Prof.
 Dr. ... tarafından hazırlanan uzman görüşüne karşı gerekçeli kararda hiçbir açıklama yapılmamış olmasının da eksik incelemenin önemli bir göstergesi olup, kararın bu nedenle de kaldırılması gerektiğini, Yukarıda A.1. başlığı altında açıkladıkları hususlar yanında mahkemenin dosyaya ibraz edilen Uzman Görüşü hakkında gerekçeli kararında hiçbir değerlendirme yapmadığını ve yine kısa sürede davanın reddine karar verdiğini, HMK 293 vd maddelerinde düzenlenen “Uzman Görüşü”nün aşağıda da ayrıntılı olarak açıklayacakları üzere haklılıklarını ortaya koymakta olduğunu, ‘Uzman Görüşü’ takdiri delil olmakla birlikte, en azından mahkemenin gerekçeli kararında mütalaada belirtilen hususlar hakkında bir değerlendirilme yapılmasını beklemenin, yukarıda bahsedilen yargı kararlarının gerekçeli olmasının doğal bir gereği olduğunu, Zira, doktrin görüşünün mahkemeyi bağlamayacağını ve takdiri delil teşkil eder ise de, bu serbestinin hakime, doktrini hiç nazara almama hakkını vermeyeceğini, Hakimin doktrini, bilimsel görüşleri ve sunulan mütalaaları incelemesi, benimsediği görüşü ortaya koyması ve gerekçelerini izah etmesi gerektiğini ( Yargıtay HGK. 20.11.2000, 24.10.2001 tarihli kararları, 4.
 HD’nin 30.11.2000 tarihli kararı ve bu kararlara atıf veren Prof.Dr.M. Kemal Oğuzman/Prof. Dr. Nami Barlas, Medeni Hukuk, 25. Bası, İstanbul 2019, s. 131, N. 413 vd.).
@@ -46,6 +50,8 @@ Türk Medeni Kanunu’nun 1. maddesinin 3. fıkrasındaki “Hakim, karar verirk
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2024/812 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041133300)
 
 Davacılar vekili, 17.09.2016 tarihinde davalıların işleteni, sürücüsü ve zorunlu mali sorumluluk sigortacısı olduğu ... plakalı aracın geri manevra sırasında yaya davacı ...’a çarparak yaralanmasına neden olduğunu, davalı araç sürüsü ...’in asli ve tam kusurlu olduğunu, davacı ...’in simit sarayında asgari ücretle çalıştığını, davalı sigorta şirketine 12.09.2017 tarihinde başvurmalarına rağmen ödeme yapılmadığını, davacı ...’e kızı davacı ...’nın baktığını belirterek fazlaya ilişkin hakları saklı kalmak üzere geçici işgöremezlik tazminatı, sürekli işgörmezlik tazminatı ve SGK’ca karşılanmayan tedavi gideri olmak üzere şimdilik 1.000 TL maddi tazminatın kaza tarihinden itibaren işleyecek reeskont avans faizi ile birlikte davalılardan müştereken ve müteselsilen, davacı ... için 15.000 TL, ... için 5.000 TL olmak üzere toplam 20.000 TL manevi tazminatın sigorta şirketi dışındaki davalılardan kaza tarihinden itibaren işleyecek reeskont avans faizi ile birlikte müştereken ve müteselsilen tahsilini istemiş, 09.04.2018 tarihli duruşmada 1.000 TL maddi tazminat talebinin 500 TL’sinin geçici işgöremezlik tazminatı, 200 TL’sinin sürekli işgöremezlik tazminatı, 300 TL’sinin SGK’ca
 karşılanmayan tedavi gideri olduğunu açıklamış, 17.04.2023 tarihli ıslah dilekçesi ile de 500 TL geçici işgöremezlik tazminatını 5.258,59 TL’ye, 300 TL tedavi giderini 6.764,30 TL’ye, 200 TL sürekli işgörmezlik tazminatı talebini 17.827,61 TL’ye yükseltmiştir …
@@ -66,6 +72,8 @@ Davalı ... vekili ile ... Sigorta AŞ vekilinin istinaf başvurusunun HMK'nın 
 
 ## İstanbul BAM 14. HD 2024/776 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029429600)
+
 Bu nedenle, kanıtlanamayan bir talebe ilişkin olarak hesaplama yapılması gerekmemektedir. Birleşen dosya davacısı tarafından uzman görüşü sunulmuş ise de HMK'nın 293. maddesi gereğince, uzman raporunun diğer delillerle birlikte değerlendirilmesi sonucu, mahkemece varılan ve yukarıda belirtilen sonucun değişmeyeceği anlaşılmıştır. Mahkemece yapılan inceleme bu yönüyle birleşen davanın aydınlanması için yeterli olup, yargılamanın seri ve en az yargılama ile yapılması ilkesi dikkate alınarak tanık delili de dahil olmak üzere başka bir araştırma ile genişletilmesine gerek bulunmamaktadır. Asıl davada davalı vekilince, asıl davaya yönelik istinaf başvurusunda tarafların düzenledikleri faturaların usulüne uygun şekilde dikkate alınmadığı ve ispat yükünün yer değiştirilerek karar verildiği ileri sürülmektedir. Yukarıda belirtildiği gibi, taşıma hizmetinin verildiğini ve emtianın hasarsız şekilde alıcısına teslim edildiğini kanıtlama yükümlülüğü, asıl davada davacı olan ... Aş'ye aittir. Mahkemece tarafların ticari defterleri üzerinde bilirkişi kurulları aracılığıyla inceleme yapılmış ve tarafların defterleri arasındaki mutabakatsızlığın nedeni belirlenmiştir.
 Defterdeki mutabakatsızlığın önemli bir nedeni, davacı tarafından verilen taşıma hizmetine ilişkin bir kısım hizmet faturalarının davalı tarafından kayıt edilmemesidir. Davacı bu hizmeti verdiğini kanıtladığından, bu faturaların davalı defterinde kayıtlı olup olmadığına bakılmaksızın davacı alacaklının taşıma alacağına hak kazanacağı açıktır. Diğer yandan taşıma sözleşmesini ayıplı şekilde ifa edilmesi nedeniyle düzenlenen bir takım faturaların da dikkate alınması sonucu bilirkişi raporu denetlenerek ve teminat miktarı eklenmek suretiyle denetime elverişli şekilde gerekçeli kararın sekizinci sayfasında hesaplama yapılarak asıl davanın kısmen kabulüne karar verilmesi yerindedir. Asıl davada tarafların ticari defterleri ile belirlenen taşıma hizmeti faturaların bedelinin tahsiline karar verilmesi ve bunun için yapılan inceleme yeterli görülmüştür.
 
@@ -76,6 +84,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1. madd
 …
 
 ## İstanbul BAM 43. HD 2024/680 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037424800)
 
 Oysa dosyada bu hususa ilişkin herhangi yazılı bir belge, sözleşme, delil ibraz edilmediği gibi yemin deliline de başvurulmamış olmakla davalı tarafın bu savunmaya itibar edilmemiştir. Davalı tarafın sözleşmenin yapıldığı 03/06/2016 tarihinde henüz hisse senetlerinin kendilerine ait olmadığını, davalıların rehin konusu hisselerin tamamına sahip oldukları tarihin 20/06/2016 oluğu, sahip olmadıkları hisseleri rehnetmelerinin mümkün olmadığına ilişkin savunmada bulunmuşlardır. Bahsi geçen hisse senetlerinin düzenleme tarihi 21/03/2016 olup bu tarih itibarıyla ... A.Ş namına düzenlenmiştir. Söz konusu senetlerin bu kişilerden davalılara devrine ilişkin sözleşme arkasındaki devir cirosunda herhangi bir tarih bulunmadığı gibi davalılar tarafından davacı şirkete yapılan rehin cirosunun yapıldığı tarihinde gösterilmediği belirlenmiştir. Davalılar devir tarihinin 20/06/2016 olduğuna ilişkin iddiasını hisse senetlerinin pay defterine kayıt tarihinde edindikleri tezine dayandırmaktadır. Anonim şirketlerdeki payın, anonim şirketin kuruluşunda esas sözleşmenin veya sermaye arttırımında arttırılan sermayenin ticaret siciline tescil edilmesiyle doğmaktadır.
 Pay defterine yazım kurucu değil açıklayıcı bir işlemdir. TTK'nin 499/4 maddesi uyarınca; nama yazılı hisse senetlerinin devredenin pay defterine kaydedilmesinin devrin şirkete karşı hüküm ifade etmesinde rol oynar. Her türlü sözleşmeden doğan mevcut veya müstakbel alacakların dahi rehne konu edilebildiği ve dolayısıyla davalı tarafın dava dışı ... A.Ş. Şirketinde sahip oldukları hisse devrinin pay defterinden önce malik olmadıkları bu sebeple sözleşmenin geçersiz olduğu savunması yerinde değildir. Rehin cirosuna ilişkin imzaların davalılara ait olduğu sabittir. Rehin cirosunda; rehin cirosu verildiğine yönelik yazının bizzat ciro eden tarafından yazılması geçerlilik şartı değildir. İmzanın ciro eden tarafından atılması yeterlidir. Bu durumda davalı tarafın bu yönlere ilişkin istinaf sebepleri de yerinde görülmemiştir. Dosyaya alınan bilirkişi raporu ile alacağa işletilecek faiz hesaplanmıştır.
@@ -89,6 +99,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle:1-Asıl ve birleşen dava davacısı il
 
 ## İstanbul BAM 44. HD 2024/680 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1013456900)
+
 …
 
 : Marka hükümsüzlüğü, markaya tecavüz ve haksız rekabetin tespiti, meni, refi ile ticaret unvanı ve alan adı terkini talepli davada, davacı tarafça ihtiyati tedbir talep edildiği, mahkemenin 04/07/2022 tarihli ara kararı ile tedbir talebinin reddine karar verildiği, karara karşı davacı vekilinin istinaf başvurusunda bulunduğu, istinaf başvurusunun Dairemizin 06/10/2022 tarihli 2022/2095 Esas-2022/1360 Karar sayılı kararıyla esastan reddine karar verildiği anlaşılmıştır.Davacı vekilince;
@@ -96,6 +108,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle:1-Asıl ve birleşen dava davacısı il
 Kararlarda bulunması gereken gerekçeler sayesinde taraflar, hükmün hangi maddi ve hukuki sebebe dayandırıldığını anlayabilecekleri gibi, karar aleyhine kanun yoluna başvurulduğunda da İstinaf ve Yargıtay incelemesi sırasında ancak bu gerekçe sayesinde kararın usul ve yasaya uygun olup olmadığı saptanabilecektir. ( aynı nitelikteki Yargıtay Hukuk Genel Kurulunun 20.12.2013 tarih 2013/21-1791 esas 2013/1676 karar sayılı ilamı, Yargıtay 23.Hukuk Dairesinin 2013/889 esas 2013/962 karar sayılı ilamı ve Yargıtay 11.Hukuk Dairesinin 2013/7414 esas 2013/11546 karar sayılı ilamı ) İstinaf başvurusuna konu ihtiyati tedbir talebi yönünden verilen kararın, gerekçeli karar şeklinde yazılmadığından istinaf incelemesinin mümkün bulunmadığı, bu nedenle gerekçeli karar yazılması ve ara kararın taraflara tebliği ile dava dosyasının istinaf incelemesi yapılmak üzere yeniden Dairemize gönderilmesi için yerel mahkemesine geri çevrilmesine karar vermek gerekmiştir.
 
 ## İstanbul BAM 16. HD 2024/552 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009400200)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince yapılan yargılama sonucundabenimsenen bilirkişi raporu ve tüm dosya kapsamına göre; davalı-karşı davacı tarafa ait ... numaralı tescilli tasarım ile davacı-karşı davalı tarafa ait mağazada tercih edilen renk ve malzeme kombinasyonu, ışıklandırma şekli arasında bilgilenmiş kullanıcı üzerinde yarattığı genel izlenimin benzer olduğu, ancak tasarımının yenilik özelliğinin bulunmaması ve tescilinden çok daha önce dünyada kullanılmış olması nedeniyle, davalının tasarımdan veya eser sahipliğinden kaynaklanan bir hakkının bulunmadığı, bu nedenle benzerliğin davalı-karşı davacının tasarım haklarına veya FSEK’ten kaynaklanan haklarına tecavüz teşkil etmeyeceği, davacı-karşı davalının kendi markası ve işletme adıyla işlettiği mağazalarında bu tasarımı kullanmasının haksız rekabete de yol açmayacağıgerekçesiyle, asıl davanın kabulüne, karşı davanın reddine karar verilmiştir.
 
@@ -107,6 +121,8 @@ Karar davalı-karşı davacı vekili tarafından istinaf edilmiştir.Dosya kapsa
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davalı-karşı davacı vekilinin istinaf talebinin HMK'nun 353/1-b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2024/520 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022144000)
 
 Bu sebeple bankalardan beklenen basiret ölçüsü ve özen yükümlüğü şüphesiz daha ağırdır. Özellikle bankaların internet bankacılığı hizmeti vermeye başladıkları andan itibaren özen yükümlülüğünün daha da arttığının kabul edilmesi gerekmektedir. Ancak bu durum, bankanın soyut olarak ileri sürülen ve kanıtlanamayan her türlü zarardan bankanın mutlaka sorumlu olacağı şeklinde anlaşılamaz.Dava dilekçesinin içeriği HMK'nın 119.maddesinde düzenlenmiştir. Buna göre, davacının iddiasının dayanağı olan bütün vakıaları ve iddia edilen bir vakıanın hangi delille ispat edileceği dava dilekçesinde belirtilmelidir. Eldeki dava dilekçesinde somut olarak, davalının bir eylemi anlatılmamış, genel olarak davacının talimatı olmaksızın hesabından para çekildiği, virman yapıldığı ve döviz tevdiyat hesaplarından yüksek oranda stopaj kesildiği ileri sürülmüştür. Cevap dilekçesindeki somutlaştırma talebi üzerine, sunulan cevaba cevap dilekçesinde de bir kaç işlem sıralanmış ve bu işlemlerin de genel olarak ekstreler arasındaki farklılıklar ve sistemsel hata nedeniyle oluşan çifte kayıtlar, fazladan açılan ek hesaplar ve bankacılık usullerine aykırı işlemlerden ibaret olduğu anlaşılmıştır.
 Nitekim ikinci cevap dilekçesinde, davalı vekili yapılan işlemleri ve nedenlerini açıklamıştır. Davacı vekili, müvekkilinin hesabından talimatsız para çekildiğini, virman yapıldığını aynı işlemler ve transferlerin aynı saatlerde yapılıp tek işlem izlenimi verildiğini, yabancı para birimi olan hesaplardan sanki Türk Lirası çekilmiş gibi sıfırlandığını, vergi adı altında aynı işlem numarasıyla bir çok kez para çekildiğini, yabancı para üzerinden alınması gereken % 18 oranındaki stopajın % 24 oranında alındığını ileri sürmektedir. Mahkemece banka kayıtları üzerinde yapılan bilirkişi incelemesinde, davalının tüm hesapları kontrol edilmiş, ancak usulsüz bir işlem belirlenememiştir. Davacının hesabından 2012 yılında çekildiği belirtilen üç adet 700 'er TL'lik dekont altındaki imzanın davacının eli ürünü olduğu ATK Fizik İhtisas Dairesinin 15.05.2020 tarihli raporuyla belirlenmiştir.
@@ -120,6 +136,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1. madd
 
 ## İstanbul BAM 13. HD 2024/494 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011959000)
+
 Tic Ltd Şti tarafından davacı şirket adına düzenlenmiş olduğu, dolayısıyla sevk irsaliyelerinin davalı şirketle herhangi bir bağlantısının bulunmadığı, ayrıca sevk irsaliyelerinin düzenlenme tarihi (09/08/2018) ile iade faturasının düzenlenme tarihinin (05/09/2018) birbiriyle uyumlu olmadığı anlaşılmakla; davalı tarafça malların eksik teslim edildiğinin yazılı ve kesin delillerle ispatlanamadığı anlaşılmakla davalı tarafça borcu bulunmadığı hususunda ispata yarar delil ibraz edemediği, bu haliyle davacı taraf takip konusu cari hesap alacağından dolayı davalıdan alacaklı olduğunu ispat ettiği anlaşılmakla, düzenlenen uzman bilirkişi raporlarının da mahkememizce dosya kapsamına uygun ve denetime elverişli bulunması nedeniyle davacı tarafın davalıdan takip konusu cari hesaptan kaynaklanan 144.681,34 TL alacağının bulunduğu sabit olmuştur.Davacı tarafın başlattığı İstanbul ... İcra Müdürlüğü'nün ...
 Esas Esas sayılı icra dosyasında borçlu davalı tarafından yapılan itirazın iptaline, takibin takip talebindeki şartlarla kaldığı yerden devamına, ayrıca alacağın likit olması nedeniyle takibe haksız itiraz eden borçlu davalı aleyhine asıl alacağın %20'si oranında icra inkar tazminatı yüklenmesine dair oluşan vicdani kanıya göre aşağıdaki şekilde karar verilmiştir."gerekçesi ile, "Davacı tarafça açılan DAVANIN KABULÜ ile;a) Davacı tarafın başlattığı İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı icra dosyasında borçlu davalı tarafından yapılan İTİRAZIN İPTALİNE, takibin takip talebindeki şartlarla kaldığı yerden devamına,b) Hükmolunan asıl alacağın (144.681,34 TL) %20'si oranında icra inkar tazminatının borçlu davalıdan alınarak davacı tarafa verilmesine," karar verilmiş ve karara karşı davalı vekili tarafından istinaf başvurusunda bulunulmuştur.
 
@@ -128,6 +146,8 @@ Esas Esas sayılı icra dosyasında borçlu davalı tarafından yapılan itiraz�
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 31. HD 2024/448 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028755100)
 
 Davacı vekili istinaf başvuru dilekçesinde özetle; faizin işin teslim tarihi yerine dava tarihinden başlatılmasının hatalı olduğunu, TBK 477.madde ve TTK 18.madde gereği yapılmış bir ayıp ihbarı bulunmadığını, davalı tarafın teslimden 8 ay sonra ve temerrüt ihtarından sonra ayıp ihbarında bulunduğunu, gizli ayıp niteliği bulunmadığını, davalı tarafın faturaya itiraz etmediğini, fatura içeriğinin kabul edilmiş sayılması gerektiğini, Yargıtay kararlarının da bu yönde olduğunu, kısmen ret kararının kaldırılarak davanın tam kabulüne karar verilmesini talep etmiştir.
 
@@ -156,6 +176,8 @@ Tarafların rapora itiraz etmeleri üzerine alınan 30/03/2021 tarihli ek rapord
 Mahkemece alınan heyet raporunda, davacı tarafça dava öncesinde alınan uzman görüşü raporundaki tespit ve hesaplamalarla kıyaslama yapılmak ve uzman görüşüne itibar edilmeyen kısımların nedenleri açıklanmak suretiyle tespit ve hesaplamalar yapılmış olup, gerek uzman görüşünün denetime açık olmaması gerekse davacının her iki raporda farklı tespit edilip hesaplanan kalemlere ilişkin somut bir istinaf sebebi ileri sürmemiş olması dikkate alındığında, mahkemece heyet raporunda belirlenen eksik iş bedelleri dikkate alınarak karar verilmesinde bir isabetsizlik görülmemiştir.
 
 ## İstanbul BAM 17. HD 2024/419 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018978300)
 
 Petrol Ürünlerinde belirtilen oranda artırılacağının belirlendiği, sözleşme 01/02/2015 tarihinde akdedildiğinden artış dönemlerinin Ağustos 2015, Şubat 2016, Ağustos 2016 dönemlerinin olacağı, bu dönemlerdeki endeks katsayıları 2003 yılını 100 kabul ederek hesaplandığından, 6 aylık dönemler arasında var ise sözleşme başlangıç dönemine göre artış oranının tespit edilmesi ve birim fiyatlara ona göre yansıtılması gerektiği, zira TUİK tablosundaki fiyat farkı endeks katsayıları, bir önceki döneme göre değil 2013 yılı 100 baz alınarak hesaplanmış olup, dava konusu sözleşme için de sözleşme tarihindeki katsayının baz alınmasının gerektiği, eğer 6 aylık dönemler arasındaki endeks katsayılarında sözleşme dönemine göre herhangi bir artış söz konusu değil ise, yeni bir artıştan bahsedilemeyeceği, en son değerlenmiş tutar üzerinden hizmet verilmeye devam edileceği, buna göre sözleşmenin 2.1.2 maddesine göre 58.766,74 TL taşıma bedeli fiyat farkı, sözleşmenin 2.3.2 maddesine göre de 3.033,60 TL hizmet bedeli fiyat farkı olmak üzere toplam 61.800,34 TL talep edebileceği, sözleşmenin "feragat" başlıklı 13. maddesi dikkate alındığında, sözleşmeden kaynaklanan bedellerin her hesap döneminde talep
 edilmemesi nedeniyle bu haklardan feragat edildiği veya sözleşmenin bedel artışına ilişkin hükmünün zımni olarak değiştirildiği yönündeki davalının iddiasının yerinde olmadığı, davalının, dava tarihinden önce temerrüde düşürüldüğüne ilişkin bir delile rastlanmadığından hesaplanan alacağa dava tarihinden itibaren faiz yürütülmesi gerektiği bildirilmiştir. Davacı vekili bilirkişi raporuna itiraz dilekçesi ekinde kendisi tarafından düzenlettirilen bir rapor sunmuştur.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2022/6079 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838254700)
+
 Davacılar vekili, müvekkili şirket ile davalı şirket arasında ...
 Paşa Köşkü'ne ilişkin 24.02.2012 tarihinde belgeleme, araştırma, projelendirme ve saha danışmanlığı hizmetleri sözleşmesi imzalandığını, sözleşme konusu Köşkün müvekkili şirket yetkilisi de olan davacı ... tarafindan hazırlanan röleve ve restitüsyon projelerinin TMMOB İstanbul Büyükkent Şubesi'ne denetim için sunulduğunu ve denetim sonucu 31.12.2013 tarihli mimari proje müellifi oda sicil kayıt belgesinin alındığını, buna ek olarak köşk için hazırlamış oldukları röleve çalışmasını 06.11.2012 tarihinde, müştemilat birimine ilişkin hazırlamış oldukları röleve çalışmasını ise 16.04.2013 tarihinde, İstanbul 6 no'lu Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulu'na ve TC Kültür Varlıkları ve Müzeler Genel Müdürlüğü'ne ileterek, kurul üyelerince değerlendirmeye alınmasını talep ettiklerini, projeye ilişkin ödemeler konusunda taraflar arasında oluşan anlaşmazlıklar nedeniyle davalı şirketçe 20.08.2013 tarihinde haksız olarak sözleşmenin feshedildiğini, bu sözleşmeden kaynaklı alacaklara ilişkin müvekkilleri tarafindan dava açıldığını ve davanın halen derdest olduğunu, davalı şirketin haksız feshi takiben, diğer davalı ... ile proje teknik hizmetler sözleşmesi imzalayıp projeye devam
 edildiğini, ancak bu vasıtayla müvekkili şirket ile davalı şirket arasında imzalanan sözleşmeye göre, hazırlanan röleve projesi, restitüsyon projesi ve yeni yapı kabul edilen müştemilata ilişkin röleve projesinin tüm fikri haklarının müvekkillerine ait olduğunu, müvekkilleri şirket ile davalı mimar ... tarafindan hazırlanan her iki restitüsyon projesinin hazırlanmasına esas olan röleve projelerinin, özellikle tavan planı ve görünüşlerde hasar ve ölçü gibi detaylarda benzerliği aşan ve tesadüfi olmayacak aynılıklar taşıdığını, ...'ın projesini hazırlarken, müvekkilleri ...'nun hazırladığı röleve projesinden dijital altlık olarak faydalandığının tespit edildiğini, davalı tarafın fiillerinin FSEK 68/1. maddesi uyarınca müvekkilinin eser sahipliğinden kaynaklanan mali haklarına tecavüz oluşturduğunu ileri sürerek, 10.000.- TL maddi, 20.000.- TL manevi tazminatın davalılardan müteselsilen tahsiline karar verilmesini istemiştir.
@@ -35,6 +37,8 @@ Davalılar vekili, davacı tarafın yalnızca birkaç başvuru mektubunun dış�
 SONUÇ: Yukarda açıklanan nedenlerle davacılar vekilinin temyiz isteminin kabulü ile İlk Derece Mahkemesince verilen karara yönelik istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesi kararının BOZULARAK KALDIRILMASINA …
 
 ## Yargıtay 9. HD 2022/3385 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/756360400)
 
 Davacı vekili, davacının 17.12.2009 - 26.10.2016 tarihleri arasında davalılara ait özel yatlarda gemici olarak çalıştığını, iş sözleşmesinin işveren tarafından haklı bir neden olmadan feshedildiğini, davacının fazla çalışma ücreti ile hafta tatili ve ulusal bayram genel tatil ücretlerinin ödenmediğini iddia ederek kıdem tazminatı, ihbar tazminatı, yıllık izin ücreti ile birlikte bir kısım işçilik alacaklarının hüküm altına alınmasını talep etmiştir.
 
@@ -58,9 +62,13 @@ Temyiz olunan, İlk Derece Mahkemesi kararına karşı istinaf başvurusunun esa
 
 ## Yargıtay 1. CD 2022/2830 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/755880100)
+
 Yargıtay Cumhuriyet Başsavcılığımız tarafından düzenlenen tebliğname ile Yüksek Daire ilamında esasen herhangi bir uyuşmazlık bulunmamakla birlikte, dosyada bulunan olay yeri kamera görüntüleri çözümlemesi ve dosyaya sonradan sunulan eşkal mukayesesi uzman mütalaa raporu karşısında, suçun failinin sanık ... olup olmadığı konusunda kuvvetli şüpheler oluştuğu, bu haliyle soruşturma ve kovuşturmanın eksik inceleme ve araştırma sonucu hükme ulaşıldığı değerlendirildiğinden sanık lehine CMK’nin 308. maddesi uyarınca itiraz edilmesi zorunluluğu doğmuştur.
 
 ## Yargıtay 4. HD 2022/1637 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/795757900)
 
 Davacı vekili; davacıya ait olup davalı nezdinde sigortalı olan fabrikanın çatısına yıldırım düşmesi sonucunda hasar oluştuğunu, davalı tarafından zararın teminat dışı olduğu gerekçesiyle ödeme yapılmadığını, davacının hasar onarımını kendi imkanlarıyla yaptırmak zorunda kaldığını ve KDV dahil 4.577.640,40 TL'lik harcama yaptığını belirterek, fazlaya ilişkin talep hakları saklı kalmak kaydıyla sigortalı binada meydana gelen 4.577.640,40 TL'lik hasar tutarının 22/11/2012 tarihinden itibaren T.C. Merkez Bankası'nın kısa vadeli avanslar için uyguladığı faiz oranına eş ticari temerrüt faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
@@ -79,6 +87,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı vekilinin yeri
 
 ## Yargıtay 11. CD 2022/1482 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736372500)
+
 Şüphelinin ....Değerlendirme Çözüm Ortaklığı ve Danışmanlık Hiz. Tic. Ltd. Şti. adlı firmanın 20/09/2016 tarihinde tescil edildiğinin 26/09/2016 tarihli ve 9162 sayılı ticaret sicil gazetesinde yer aldığı, şikayete konu olan ve müştekinin bilgisi dışında tanzim olunduğu iddia edilen 01/06/2016 tarihli sözleşmenin henüz şirket kurulmadan imzalandığı, sözleşme 01/06/2016 tarihli olmasına rağmen firmanın anılan sözleşmede yer alan kaşedeki adrese 07/08/2018 tarihinde genel kurul kararı ile taşındığının 16/08/2018 tarihli ve 9644 sayılı ticaret sicil gazetesinden görüldüğü, müşteki tarafından dosyaya sunulan 29/03/2021 tarihli uzman mütalaasında 01/06/2016 tarihli sözleşmedeki imzanın müştekiye ait olmadığının açıkça belirtildiği, bu kapsamda dosyada yer alan 10/03/2021 tarihli bilirkişi raporu ile 29/03/2021 tarihli uzman mütalaası arasında çelişki oluştuğu anlaşılmakla;
 Adli Tıp Kurumu Fizik İhtisas Dairesi Adli Belge İnceleme Şubesinden sözleşmedeki imzanın müştekiye ait olup olmadığı hususunda rapor alınması, sözleşmede şirket yönetim kurulu başkanı olarak gösterilen ..... ile genel müdür olarak gösterilen ..... adlı kişilerin tanık olarak dinlenerek sözleşmenin mahiyetinin ve geçerliliğinin araştırılması, şikayet dilekçesinde bahsi geçen, müşteki hakkında şüpheli ... tarafından yapılan suç duyurularına ilişkin soruşturma dosyalarının celbedilerek incelenmesi ile, neticeye göre şüphelinin hukuki durumunun tayin ve takdir edilmesi gerektiği, açıklanan nedenlerle, eksik soruşturmaya dayalı olarak verilen kovuşturmaya yer olmadığına dair karara karşı yapılan itiraz üzerine, soruşturmanın genişletilmesine karar verilmesi yerine, yazılı şekilde itirazın reddine karar verilmesinde isabet görülmediğinden” bahisle 5271 sayılı Ceza Muhakemesi Kanunu’nun 309. maddesi uyarınca, bozulması istenilmiş olmakla, …
 
@@ -87,6 +97,8 @@ Adli Tıp Kurumu Fizik İhtisas Dairesi Adli Belge İnceleme Şubesinden sözle�
 İncelenen dosya içeriğine göre; kanun yararına bozma istemine atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden, İstanbul Anadolu Cumhuriyet Başsavcılığının 11.03.2021 tarihli, 2020/169432 Soruşturma ve 2021/28456 Karar sayılı kovuşturmaya yer olmadığına dair kararına karşı yapılan itirazın reddine ilişkin merci İstanbul Anadolu 10. Sulh Ceza Hakimliğinin 09.04.2021 tarih ve 2021/2181 Değişik İş sayılı kararının, 5271 sayılı CMK'nin 309. maddesi uyarınca BOZULMASINA; müteakip işlemlerin mahallinde takdir ve ifasına …
 
 ## Yargıtay 7. CD 2021/16379 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715923900)
 
 5326 sayılı Kabahatler Kanunu'nun "Başvurunun incelenmesi" başlıklı 28. maddesinde “...
 
@@ -97,6 +109,8 @@ Adli Tıp Kurumu Fizik İhtisas Dairesi Adli Belge İnceleme Şubesinden sözle�
 Kabahatli hakkında, Suç Gelirlerinin Aklanmasının Önlenmesi ve Terörün Finansmanının Önlenmesine Dair Tedbirler Hakkında Yönetmeliğin 4/1-e maddesi hükmü uyarınca yükümlünün aracılık ettiği gerçek kişilerin kimlik tespitini yapmayarak 2016 yılında 152 defa ihlal ettiği gerekçesiyle, 5549 sayılı Kanun’un 3/1 ve 13. maddeleri uyarınca uygulanan 1.554.200,00 Türk lirası idari para cezasının, aynı Kanun’un 13/5. maddesinde yaptırım yılı için ön görülen üst sınıra çekilmek suretiyle 1.162.540,00 Türk lirası idari para uygulanmasına dair somut olayda yapılan başvurunun kısmen kabulüne ve 25 ihlal yönünden uygulanan idari yaptırımın kaldırılmasına karar verilmiş ise de;
 
 ## Yargıtay 11. HD 2021/874 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638765000)
 
 Davalı vekili, sermaye artırımının kanunlara uygun olarak yapıldığını, şirketin ilk kuruluşunda müdür olarak ...'un tek başına yetkili olduğunu, ...'un rahatsızlığı nedeni ile belli zamanlarda şirkette bulunamayacağını düşünerek davacıyı kendisi ile beraber yetkilendirilmesini sağladığını, davacının işçi iken kendisine bedelsiz hisse verildiğini, davacının yurt dışından yapılan tahsilatları şirkete ödemediğini, bu nedenle müdürlük yetkilerinin elinden alındığını savunarak davanın reddine karar verilmesini istemiştir.
 
@@ -116,6 +130,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz isteminin kab
 
 ## Yargıtay 11. HD 2021/700 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/655934500)
+
 İlk derece mahkemesince, iddia, savunma, uyulan bozma ilamı ve tüm dosya kapsamına göre, yeniden tasarım uzmanı, tekstil uzmanı bilirkişilerden rapor alındığı, 2013/06076 no'lu 5 adet çoklu tasarımdan 4'ünün yeni ve ayırt edici olduğu, 5 no'lu çoklu tasarımın ise, yeniliğini bozacak nitelikte karşılaştırılabilecek elbise tespit edilemediği, 5 no'lu çoklu tasarımın, yeni ve ayırt edici olmadığı yönünde davalı-karşı davacı tarafından sunulan fotoğrafın, teknik olarak belirtilen tarihte çekildiği kanıtlanamadığı, davalının, davacıya ait 2013/06076-5 çoklu tasarımı ihlal ettiği, gerek tespit rapor ile gerekse sonraki rapor ile kanıtlandığı gerekçesiyle asıl dava yönünden davanın kısmen kabulüne, davalı Cenker firmasının davacıya ait 2013/06076-5 no'lu tasarımı ihlal ettiğinin, tasarıma yönelik tecavüz ve haksız rekabetin tespitine, tecavüzün giderilmesine, 7.000.-TL manevi tazminatın, 3.000.-TL itibar tazminatının, 3.794,12 TL maddi tazminatın davalıdan alınarak davacıya ödenmesine, fazlaya ilişkin istemlerin reddine, tecavüz oluşturan ürün ve onun tanıtımına ilişkin gereçlerin toplanarak el konulmasına, imhasına, ihtiyati tedbirin karar kesinleştiğinde kendiliğinden kalkacağına;
 birleşen dava yönünden ise, 2013/06076 no'lu tasarımın hükümsüzlüğü davası sabit olmadığından reddine karar verilmiştir.
 
@@ -132,6 +148,8 @@ SONUÇ: Yukarıdaki (1) no'lu bentte açıklanan nedenlerle birleşen davada dav
 
 ## Yargıtay 8. CD 2020/10144 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/898860400)
+
 Dosya kapsamına göre, müştekinin müvekkili hakkında cinsel saldırı suçundan yapılan soruşturması sırasında, müvekkiline ait bir kısım dijital materyallere el konulduğu, söz konusu soruşturma sonunda kamu davası açılması üzerine, yapılan yargılama neticesinde müştekinin müvekkilinin beraatine dair ... 11. Ağır Ceza Mahkemesinin 17/12/2015 tarihli ve 2015/25 esas, 2015/327 sayılı kararının verilmesini müteakip, Avukat ...'in, anılan mahkemeye katılan vekili sıfatıyla başvurarak dosya kapsamındaki dijital materyallerin imajlarını aldıktan sonra, şüpheliye vererek 5271 sayılı Ceza Muhakemesi Kanunu'nun 67/6. maddesi uyarınca Uzman Mütalaası düzenlenmesi talebinde bulunduğu, şüpheli tarafından anılan dijital materyallerin çözümlenmesi sonucunda düzenlenen .../03/2017 tarihli raporda, müştekinin müvekkili ile arasındaki mail yazışmaları ve diğer mail yazışmalarına yer verildiği gibi, müstehcen içeriklere de rastlanıldığının belirtildiği somut olayda, söz konusu raporun şüpheli tarafından gerçeğe aykırı olarak düzenlendiğinin iddia edilmesi karşısında, ... 11.
 Ağır Ceza Mahkemesinin 17/12/2015 tarihli kararını kapsar dosya aslının getirtilerek, öncelikle sözü edilen dijital materyallerin incelenebilmesi için 5271 sayılı Kanun'un 134. maddesi uyarınca verilmiş usulüne uygun bir kararın var olup olmadığı belirlendikten sonra, anılan dosya kapsamında bulunan dijital materyallere ilişkin 29/09/2014 tarihli Adlî Bilişim Büro Amirliği İnceleme Raporu ile şüpheli tarafından düzenlenen raporun karşılaştırılması, şüphelinin incelediği materyaller hakkında mahkemesince evvelce bir inceleme yapılmamış ise, şüpheli tarafından düzenlenen raporun gerçeği yansıtıp yansıtmadığı hakkında bilirkişi raporu aldırılması ve nihayet şüphelinin raporunu, hakkında ...
 Cumhuriyet Başsavcılığının 2017/18579 soruşturma sayılı dosyasında aynı nedenlerle ayrıca soruşturma yürütüldüğü bildirilen Avukat ...'in talebi üzerine düzenlediği gözetilerek dosyalar arasında bağlantı bulunduğundan bahisle, soruşturma dosyalarının birleştirilerek görülmesi gerektiği gözetilmeden, eksik soruşturmaya dayalı olarak kovuşturmaya yer olmadığına dair karar verildiği cihetle, itirazın bu yönlerden kabulü yerine, yazılı şekilde reddine karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı CMK.nın 309. maddesi uyarınca anılan kararın bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğünün 09.08.2019 gün ve 2019/8182 sayılı kanun yararına bozma istemine atfen Yargıtay Cumhuriyet Başsavcılığının 20.08.2019 gün ve KYB/2019-83932 sayılı ihbarnamesi ile Dairemize tevdii kılınmakla incelendi.
@@ -142,15 +160,21 @@ Yasaya aykırı ve Adalet Bakanlığı'nın kanun yararına bozma istemine dayal
 
 ## Yargıtay 15. HD 2020/744 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577975900)
+
 İlk derece mahkemesince, yüklenici tarafından yapılan duvarda ayıplı ifa olduğunun bilirkişilerce tespit edilmesine rağmen duvarda meydana gelen çökmenin sebebinin bilirkişilerce tam olarak tespit edilemediğini, davacının davasını tam olarak ispat edememesi nedeniyle davanın reddine karar verilmiş, istinaf istemi de ...Bölge Adliye Mahkemesi 6. Hukuk Dairesi’nce esastan reddedilmiş ise de; hükme esas alınan bilirkişi raporu hüküm kurmak için yeterli değildir. Alınan 11.07.2017 tarihli kök rapor ile 17.01.2018 tarihli ek raporda, duvardaki çökmenin yapımdan mı kaynaklandığı, yoksa kazı yapan dava dışı firmaların fiili nedeniyle mi meydana geldiği noktasında kesin kanaat elde edilemediği belirtilmiştir. Davacının doğan zarardan sorumlu olması için, zararın yanında, zararla kusurlu fiili arasında uygun illiyet bağı bulunması gerekir. İlliyet bağı, 3. kişinin fiili ile kesilirse davacı zarardan sorumlu tutulamaz. Hükme esas alınan raporda, illiyet bağı noktasında, açık kanaat bildirilememiştir. Buna karşın dava açılmadan alınan ... 2.
 Sulh Hukuk Mahkemesi’nin 2016/10 D. iş sayılı dosyasına sunulan 17.06.2016 tarihli raporda, duvardaki yıkılmanın yapımdan kaynaklanmadığı, dava dışı firmaların inşaat faliyetinden kaynaklandığı açıkça belirtilmiştir. İş bu delil tespiti raporu ile, mahkemece alınan bilirkişi raporu arasında açık bir çelişki bulunmaktadır.
 Mahkemece bu çelişki giderilmediği gibi davacı tarafından sunulan bilimsel mütalaa ile delil tespiti dosyası değerlendirilmeden hüküm kurulmuştur.Mahkemece yapılması gereken iş; alanında uzman bilirkişi heyeti oluşturularak, davaya konu sanayi bölgesi çevre duvarındaki yıkılmanın yapım ve malzemedeki bir eksiklikten mi kaynaklandığı, yoksa dava dışı firmaların duvara bitişik alanda inşaat faliyetlerinden mi kaynaklandığının açıkça tespit edilmesi, bilirkişilerce delil tespiti raporu ve diğer görüşlerin değerlendirilerek çelişkinin giderilmesi, ayrıca duvardaki yıkılmanın yapım ve malzemeden kaynaklanmadığı tespit edilse dahi, sözleşme ve eki şartnameye göre yapımı kararlaştırılan barbakan delikleri veya başkaca bir eksikliğin bulunup bulunmadığı, bulunmakta ise ayıplı ifa kapsamında iş bedelinde tenzilat gerekip gerekmeyeceği ve miktarı hususlarında rapor alınarak sonucuna uygun şekilde karar vermekten ibarettir. Tüm bu hususlar dikkate alındığında, eksik inceleme ve değerlendirme ile karar verildiği anlaşılmış, verilen hükmün bozulması gerekmiştir.SONUÇ:
 
 ## Yargıtay 19. CD 2019/9339 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/532541700)
+
 Her iki bilimsel mütalaada da "...2004 sayılı İcra ve İflas Kanunu'nun 297. maddesine göre, konkordato komiseri atanmasıyla birlikte tüzel kişinin yetkili temsilcilerinin şirketi yönetim ve temsil yetkisinin kendiliğinden ortadan kalkmayacağı, bunla beraber mahkemenin hangi işlerin şirket yöneticileri tarafından hangi işlerin komiser tarafından yapılacağına dair karar verme yetkisinin bulunduğu, böyle bir özel yetki belirlemesi yapılmamış ise konkordato komiserinin görevinin sadece nezaret etmek olacağı..." yönünde ortak bir noktada buluşulduğu görülmektedir.
 
 ## Yargıtay 11. HD 2019/8175 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560591200)
 
 Davacı vekili, müvekkilinin davalı şirketin ortağı olduğunu ve 21.08.2013 tarihine kadar şirketin müdürü olarak da görev yaptığını, müvekkilinden hisse devralarak şirket ortağı olan ve halihazırda şirket müdürü olarak görev yapan diğer ortaklar ... ... ve... ...'ın müvekkilini dışladıklarını, şirkette birlik ve beraberlik ve güven ortamını yok ettiklerini, şirket müdürlerinden ... ...'ın şirketin faaliyetine giren konularda başka bir şirkete gizli ortak olarak danışmanlık ve yöneticilik yaptığını, diğer müdür... ...'ın tek başına şirket kasasından harcama yaparak, zorunlu ve gerekli olmadığı halde 100.000,00 TL değerinde lüks bir araç alarak şirketi gerek yokken mali külfet altına soktuğunu ve şirkete ait villanın rayiç bedelinden çok daha az bir bedelle bu ortak tarafından kiralanarak kullanıldığını ileri sürerek, davalı şirketin haklı sebeplerle fesih ve tasfiyesini, bu talep yerinde görülmezse müvekkilinin şirket ortaklığından ayrılmasına izin verilmesini ve ayrılma akçesinin müvekkiline ödenmesini istemiş, akabinde, mahkemeye hitaben verdiği dilekçeyle, şirketin haklı sebeple feshi yönündeki taleplerinden feragat ettiklerini bildirmiştir.
 

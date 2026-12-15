@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Erzurum BAM 3. HD 2023/692 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895220800)
+
 Davacı vekili dava dilekçesinde özetle;Müvekkili olan banka ile ........ arasında 12.06.2017 tarihinde imzalanan 200.000,00 TL tutarlı kredisi sözleşmesine ....... 175.000,00-TL kefalet limitiyle müteselsil kefil olduğunu, yine müvekkil banka ile ........ arasında imzalanan 14.03.2018 tarihli 300.000,00 TL tutarlı kredi sözleşmesine ayrı ayrı olmak üzere .......'ün 150.000,00 TL ve ......'ın 150.000,00 TL kefalet limitiyle müteselsil kefil olduklarını, noter ihtarnamesi ile borcun ödenmesi talep edilmesine rağmen borcun ödenmediğini, ....... açısından 339.503,13-TL, ...... açısından 156.247,50-TL tutar için 26.12.2022 tarihinde açılan Erzurum ....... İcra Müdürlüğü 2022/........... esas sayılı icra takip dosyasında uygulanmak üzere menkul, gayrimenkul ve 3.
 
 …
@@ -42,6 +44,8 @@ Talep eden T.C .......... Bankası A.Ş 'nin istinaf başvurusunun KABULÜ İLE,
 
 ## Gaziantep BAM 11. HD 2023/359 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887994800)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin temlik alacaklısı olduğu .... İcra Dairesinin ... esas sayılı dosyasından gönderilen ödeme emrine borçlular tarafından itiraz edilerek takibin durdurulduğunu, arabuluculuk yoluna başvurulduğunu, ancak anlaşmaya varılamadığını, borçluların borca itirazının haksız ve kötü niyetli olduklarını, borçluların temlik eden alacaklı bankadan kullandığı krediden dolayı borcun olmadığı iddiasında olduklarını, davalıların kat edilen borcu ödemeleri üzerine temlik eden banka tarafından davalılar aleyhine icra takibi başlatıldığını ileri sürerek itiraza uğrayan tüm alacak kalemleri yönünden yapılan itirazın iptaline, takibin devamına, davalıların İİK'nun 67/2. maddesi uyarınca kötü niyet tazminatı ödemelerine karar verilmesini talep ve dava etmiştir.
 
 Davalı ...... vekili cevap dilekçesinde özetle; davalı dilekçesi ve sonrasında yapılan tebligatların müvekkiline usulsüz bir şekilde tebliğ edildiğini, müvekkilinin dava konusu edilen icra takibine konu borçla bir ilgisinin bulunmadığını, kefil olarak imzası bulunmadığı gibi yasaya göre kefilin sorumlu olduğu tutarın kefil olunan tarihin müteselsilen kefil olunduğunun kefilin el yazısı ile doldurulması gerekirken sözleşmede bu kısımların müvekkili tarafından doldurulmadığını, müvekkilinin dolayısıyla kefil sıfatı ile herhangi bir yasal sorumluluğunun bulunmadığını, evli olan müvekkilinin eşinin kefalete rıza göstermesi veya muvafakat vermesinin gerektiğini, müvekkilinin eşinin kefalete rıza ve muvafakatını gösterir herhangi bir beyanının bulunmadığını, müvekkilinin borçlu şirketle hiçbir organik, ticari ve idari bir bağının bulunmadığını belirterek haksız ve hukuki dayanaktan yoksun olarak açılan davanın reddine, davacının haksız ve kötü niyetli olmasından dolayı dava konusu alacağın %20'si oranında kötüniyet tazminatı ödemesine karar verilmesini istemiştir.
@@ -57,6 +61,8 @@ Dava, kredi sözleşmesine dayalı kefaletten kaynaklanan alacak için yapılan 
 O halde; mahkemece, öncelikle kefaletin geçerli olabilmesi için; öncelikle eş rızası şartının değerlendirilmesi ve geçerlilik için gerekli olan davalıların el yazısı ile doldurması gereken hususlardaki inkar çerçevesinde bilirkişi raporu alınıp sonucuna göre karar verilmesi gerekirken eksik inceleme ve çelişkili gerekçe ile karar verilmesi hatalı olmuş olup, davalıların istinaf taleplerinin yerinde olduğu anlaşılmıştır.
 
 ## Ankara BAM 21. HD 2023/327 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877258700)
 
 Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, müvekkilinin kredi sözleşmesinin asıl borçlusu ...'in 25/02/2015 tarihinde imzalamış olduğu kredi sözleşmesine kefil sıfatıyla imza attığı ve sözleşme sebebiyle borçlunun kullandığı kredinin kapatılarak ödendiğini, müvekkilinin borçlunun alacaklı bankadan çekmiş olduğu başka kredi sözleşmelerine kefaletinin bulunmadığı gibi yokluğunda yapılan limit arttırım işlemlerine de herhangi bir kabulünün bulunmadığını, takibe konu kredi alacağının müvekkilinin imzasının bulunmadığı, asıl borçlunun alacaklı bankadan kullanmış olduğu kredi sözleşmelerine ilişkin olduğunu, kredi ilişkisinin yeni bir kredi olup müvekkilinin ilk kredi sözleşmesi ile verdikleri kefalet taahhüdünün kefil aleyhine genişletilemeyeceğini, kefalet şerhinin geçerli olmadığını, kredi sözleşmesinde müvekkilinin kefaletinin geçerli sayılabilmesi için eşinin rızasının gerektiğini, takibin haksız ve kötü niyetli yapıldığını, kötü niyet tazminatına hükmedilmesi gerektiğini bildirerek, davanın reddini istemiştir.
 
@@ -74,6 +80,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## Ankara BAM 21. HD 2023/252 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/872913100)
+
 İlk derece mahkemesince dosya üzerinde yapılan inceleme sonunda;
 İhtiyati haciz talep edilen kişi, genel kredi sözleşmesinde kefil olup, banka tarafından gönderilen kat ihtarı kefile tebliğ edilemeyip iade edildiği, TBK'nın 590/3. maddesi hükmü uyarınca kefilin takip edilebilmesi için alacaklı veya borçlunun önceden süre içeren bildirimde bulunmasına bağlı olması halinde kefalet borcu için bu sürenin bildirimin kefile yapıldığı tarihte işlemeye başlayacağı düzenlenmiş olup; genel kredi sözleşmesinin 24/a maddesinde asıl borcun muaccel olması sözleşmede süre içeren bir bildirimde bulunulması koşuluna bağlandığı değerlendirildiğinde kefil yönünden takip koşulunun oluşmadığı ve ayrıca İİK'nın 68/b-1 maddesinde hesap kat ihtarının krediyi kullanan kişi bildirilmesi, sözleşmede gösterilen adresi değişmesi halinde yeni adresin bu şirkete bildirilmemesi halinde hesap özetinin eski adrese ulaştığı tarihin tebliğ tarihi sayılacağı düzenlemesi asıl borçlu şirket yönünden geçerli olup kefil için bu yönde bir düzenleme bulunmamakla kefil adına çıkarılan tebligatın iade edilmesi halinde bu maddenin uygulanamayacağı kabul edilerek kefil yönünden ihtiyati haciz koşullarının oluşmadığı gerekçesiyle ihtiyati haciz isteminin oy çokluğuyla reddine karar
 verilmiştir.
@@ -90,6 +98,8 @@ Tüm gayri nakdi kredilerin tazmin edilmesi ve söz konusu tutarın Bankaca beli
 İstinafa başvuran ihtiyati haciz isteyen banka vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2022/1428 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842458200)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkili ile dava dışı ... arasında imzalanan sözleşmede davacının müteselsil kefil olarak yer aldığını, davacının eşinin kefalete muvafakat ettiğini belirterek davanın reddini istemiştir.
 
@@ -112,6 +122,8 @@ Hal böyle olunca, mahkemece davalı bankanın kefalet sözleşmesinde eş rıza
 
 ## Erzurum BAM 3. HD 2022/1364 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784078100)
+
 Davalı vekili cevap dilekçesinde özetle; davacı taraf ve eşinin icra takip borçlusu ...'ın ticari kredisine kefil olduklarını, kredi taksitlerinin ödenmediğinden davacı taraf da dahil olmak üzere borçlulara Erzurum ....... Noterliğinin 27/08/2014 tarih ve ... yevmiye numarası ile ihtarname gönderildiğini, ihtarnameye rağmen ödeme yapılmadığından Erzurum .......
 
 …
@@ -126,6 +138,8 @@ Davalı vekilinin 27/04/2022 havale tarihli istinaf başvuru dilekçesinde, dava
 
 ## İstanbul BAM 12. HD 2022/1292 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/818212800)
+
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince davanın itirazın iptali davası olmadığı taktirde alacak davası olarak terditli açıldığını,bunun hukuka aykırılık teşkil etmediğini, ve davaya alacak davası olarak devam edildiğini, asıl borçlu ... şirketi ile davaya kefil olan şirketlerin iflas ettiklerini dosyanın sürüncemede kalmaması için müflis davalılara ilişkin davanın tefrikine karar verildiğini, ... vekilinin 26.3.2015 tarihli dilekçesi ile davayı kabul ettiğini, davalı ...
 
 …
@@ -138,6 +152,8 @@ Ayrıca, ilk derece mahkemesince karar yerinde, davalı yanın genel kredi sözl
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalılar ..., ..., ..., ... vekilinin istinaf başvurusunun kabulüne İstanbul 18 Asliye Ticaret Mahkemesinin 2014/120 esas 2017/460 karar sayılı16.5.2017 tarihli kararının HMK 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2022/1260 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782011400)
 
 Davalılar vekili cevap dilekçesinde özetle; dava dilekçesi ve sunulan belgelerde yer alan ve aleyhlerine olan hususları kabul etmediklerini, davacı bankaya talepte belirtilen miktarda borçları olmadığını, banka kredilerine ilişkin takiplerde temerrüt faizinin uygulanabilmesi için kredi asıl borçlularına usulüne uygun şekilde tebliğ edilmesi gerektiğini, oysa kat ihtarnamesinin ne asıl borçluya ne de kefillere usulüne uygun tebliğ edilmediğini, şirket adına çıkartılan tebligatın daimi çalışan ...'a tebliğ edildiği şeklinde kayıtla tebliğin yapıldığı, genel kredi sözleşmesinde kefalet imzası bulunan ...'nın kefaletine ilişkin eş rızası bulunmadığını, davacı tarafça sunulan kredi sözleşmesi dikkate alındığında talep edilen faiz oranının hukuka aykırı olduğunu, haksız ve kötü niyetli olarak başlatılan işbu davanın tüm davalılar yönünden reddine karar verilmesini, mahkeme aksi kanaatte ise takipte talep edilen işlemiş faiz yönünden reddine karar verilmesini ve davacının %20'den az olmamak üzere kötü niyet tazminatına mahkum edilmesini, davanın ... yönünden usulüne uygun kefalet sözleşmesinin bulunmadığının tespiti ile davanın reddine karar verilmesini ve %20'den az olmamak üzere kötü
 niyet tazminatına mahkum edilmesini talep etmiştir.
@@ -160,6 +176,8 @@ Söz konusu bu düzenleme uyarınca, eş rızasının gerektiği hallerde kefale
 
 ## İstanbul BAM 43. HD 2022/1000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808018500)
+
 …
 
 : Dava, kefalet sözleşmesinin geçerli olmadığından bahisle borçlu olunmadığının tespiti(menfi tespit), davasıdır. İstinafa gelen uyuşmazlık temelde, davalının kefaletinin geçerli olup olmadığı ve kredi borcundan sorumlu olup olmadığı noktasındadır.Davalı banka ile dava dışı ... Ltd. Şti. arasında 05/12/2012 tarihinde imzalanan 250.000,00 TL limitli Genel Kredi Sözleşmesine davalı ... 12/02/2013 tarihinde 312.500,00 TL kefalet limiti ile müteselsil kefil olmuştur. Davacı banka tarafından Beyoğlu ... Noterliğinin 06/05/2014 tarih ve ... yevmiye nolu ihtarnamesi ile davacının da aralarında bulunduğu kredi sorumlularına hesap kat ihtarı gönderilmiştir. Davacı takip alacaklısı tarafından kredi borçlusu ve davalı kefil hakkında İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı dosyasında kredi alacağına dayalı olarak ilamsız icra takibi başlatılmıştır.Davacı taraf, 2004 sayılı İcra ve İflas Kanunu(İİK)'nun 72. maddesi uyarınca, kefalet sözleşmesinin ve eş muvafakatinin geçerli olmadığı iddiasıyla İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı dosyasından dolayı borçlu olmadığının tespiti istemiyle eldeki dava açılmıştır.6098 sayılı Türk Borçlar Kanunu(TBK)'nun 583/1.
@@ -175,6 +193,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davalı vekilinin is
 
 ## Ankara BAM 21. HD 2022/967 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784507300)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın Sincan Çarşı/Ankara Şubesi ile davalı ... San.ve Tic.A.Ş. arasında akdedilen 31/03/2017 tarihli kredi genel sözleşmesi uyarınca davalı firmaya kullandırıldığını, akdedilen kredi genel sözleşmesini diğer davalıların müşterek borçlu ve müteselsil kefil sıfatıyla imzaladığını, davalı borçlulara keşide edilen Beşiktaş 26. Noterliğinin 12/07/2018 tarihli ihtarnamesine rağmen borcun ödenmemesi üzerine kredi alacağının tahsili için başlatılan ilamsız icra takibine davalı borçlular tarafından haksız itiraz edildiğini ileri sürerek itirazın iptali ile takibin devamına, %20 icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 …
@@ -187,6 +207,8 @@ Maddesi gereği davalı asıl borçlu şirkete kredi alacağının tahsili için
 İstinafa başvuran davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2022/297 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734983700)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; 07/05/2014 tarihli genel kredi sözleşmesi kapsamında ... Ltd.
 
@@ -201,6 +223,8 @@ Kefalet sözleşmesi geçersiz olduğundan davanın reddi gerekirken davanın k�
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun kabulüne; Bakırköy 4.Asliye Ticaret Mahkemesi'nin 11/02/2019 Tarih 2018/88 Esas 2019/170 Karar sayılı kararın HMK.'nın 353(1)b-2 gereği KALDIRILMASINA; "Davanın REDDİNE" İlk Derece yargılamasına ilişkin olarak; "Alınması gereken 80 …
 
 ## İstanbul BAM 44. HD 2022/280 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/732095900)
 
 E. sayılı icra takibindeki borç miktarının yanlış olduğunu, müvekkillerinin takipte yazılı miktar kadar borcu olmadığını, alacak miktarının açık hesap alacağı olarak yazılmış olup likit olmadığını ve yargılamayı gerektirdiğini, takibe konu anaparanın ve faizin ne olduğu belli edilmeden salt hesap kat ihtarnamesine dayanılarak toplam tutar üzerinden bu şekliyle faize faiz işletildiğini, işletilen faiz oranı fahiş olduğunu beyan ederek, Mahkemece verilen kararın kaldırılmasına karar verilmesini talep etmiştir İnceleme, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun(HMK) 355. maddesi hükmü uyarınca istinaf dilekçelerinde belirtilen sebeplerle sınırlı olarak ve kamu düzenine aykırı hususların olup olmadığı gözetilerek yapılmıştır. Dava, faktoring sözleşmesi kapsamında davacı şirkete ön ödeme yoluyla kullandırılan finansmanın ödenmeyen kısmının tahsiline yönelik olarak başlatılan icra takibine vaki itirazın iptali davasıdır. Davalı şirket faktoring sözleşmesinin tarafı olup, diğer davalı sözleşmeyi müteselsil kefil sıfatıyla imzalamıştır.
 Davacı ile davalı şirket arasında 07.08.2012 tarihli faktoring sözleşmesinin imzalandığı, davalının bu sözleşmeye müteselsil kefil olduğu, faktoring şirketi tarafından sözleşme kapsamında sağlanan finansmanın ödenmemesi sebebiyle hesabın katedilerek Beyoğlu ...Noterliğinin 25.07.2014 tarihli ihtarnamesinin keşide edilerek davalılara gönderildiği, ihtarnamenin davalı şirketin sözleşmede belirtilen adresine 01.08.2014 tarihinde gönderildiği, bu nedenle tebliğ edilmiş sayılması gerektiği, diğer davalıya 01.08.2014 tarihinde tebliğin yapıldığı, verilen ödeme süresi ile birlikte davalı ...'in 02.08.2014 tarihinde temerrüde düştüğü, denetime elverişli bilirkişi raporu dikkate alındığında, davacı şirketin usulüne uygun tutulan ticari defter ve kayıtlarına göre, davalı şirkete sağlanan finansmanın 59.762,50 TL olduğu, davalılar tarafından yapılan kısmi ödeme ile borç bakiyesinin 57.362,50 TL olduğu, diğer yandan sözleşmeye göre, müşteri ya da herhangi bir borçlunun faktor olan davacıya vadesinde ödeme yapmaması halinde ...

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 16. HD 2022/1732 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816489700)
+
 DELİLLER: \* 15.06.2016 tarihli bilirkişi raporunda;
 "..." sıfatının davanın taraflarına ait ürünlerden (davacıya ait) " ..." ile bütünleşmiş olduğu, davalı tarafın "..." şeklinde yapmış olduğu reklamların, TTK'nun 54. maddesi vd. hükümleri çerçevesinde davacının ürünlerinin bilinirliğinden, emeğinden faydalanılmaya yönelik olduğu, bu yönü ile parazit rekabet teşkil eder nitelikte olduğu, ayrıca davacıya ait ürünler ile karıştırılmaya sebebiyet verebilecek şekilde kullanılmış olduğu, belirtilen sebeplerle davalı fiilinin TTK'nun 55/I,a-4 maddesi anlamında haksız rekabet teşkil edeceği, dava konusu markalı ürünlerin, davacı tarafça hangi zaman aralıkları itibarıyla satışının gerçekleştirildiği ve davalı tarafın haksız rekabet oluşturan eylemleri nedeniyle uğrandığı belirtilen zararın hesabına elverişli net satış, maliyet ve kârlılıklarına ilişkin verilere dava dosyasında rastlanmadığı gibi, bu faaliyet verilerinin seyrinde değişim bulunup bulunmadığı ile ilgili finansal yönden tespit ve analiz yapmaya elverişli verilere de rastlanmadığı, ancak somut olayda olduğu gibi zararının varlığı mevcut olup, miktarının belirlenemediği hallerde TBK md.50 ve 51 (BK'nun 42. ve 43) maddeleri gereğince zararın boyutu hakim tarafından belirlenerek,
 uygun bir tazminata hükmedilmesinin gerektiği, bu bağlamda, davacı lehine bir miktar maddi tazminata hükmedilmesi gerekeceği, haksız rekabetin tespit ve menine karar verilmesi halinde davacı yararına uygun bir manevi tazminata da hükmedilmesi gerektiği tespit ve görüşlerine yer verilmiştir. \*20.03.2017 tarihli bilirkişi ek raporunda; "Davalı tarafça dosyaya sunulan uzman görüşü ile bilirkişi raporu arasında ortaya çıkan farklılıkların tamamen dava konusu uyuşmazlığa ilişkin farklı hukuki nitelendirmelerden kaynaklanığı, nihai takdir mahkemeye ait olmak üzere uzman görüşüne dair bir değerlendirme yapmalarının mümkün olmadığı, düzenledikleri ilk bilirkişi raporunda davalının eyleminin TTK'nun 55/1/a-4 bendi çerçevesinde bir haksız rekabet eylemi teşkil ettiği kanaatini bildirdikleri, bundan da kastettiklerinin özellikle haksız rekabette emek ilkesi olduğu, uzman görüşünde ise bu ilkenin uygulanamayacağının savunulduğu, bu nedenle söz konusu hukuki nitelendirmeye ilişkin nihai takdirin mahkemeye ait olduğu, kök raporda ulaştıkları görüşü aynen sürdürdükleri" kanaati bildirilmiştir.
@@ -35,6 +37,8 @@ H Ü K Ü M: Yukarıda açıklanan gerekçe ile:1-6100 sayılı HMK.'nın 353/1-
 …
 
 ## Ankara BAM 21. HD 2022/1719 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848175100)
 
 Davalı vekili cevap dilekçesinde özetle; şirketin sermaye artırım kararı almasının zorunlu sebeplerden kaynaklandığını, şirketin sermayesinin 2.000.000,00 TL olup yaptığı projenin maliyetinin ise 70.000.000,00 TL civarında olduğunu, şirketin işi bitirmek için dış kaynaklardan borçlanma yoluna gittiğini, 2018 yılı şirketin kısa vadeli toplam borcunun 52.300.169,00 TL olduğunu, projenin henüz tamamlanamadığını, eksik kalan işlerin tamamlanması için gerekli nakit ihtiyacını karşılayamadığını, davacının iddia ettiği konut satışlarının çoğunun malzemeye veya taşeronlara yapılan satışlar olduğunu, satışların durması ile birlikte şirketin nakit akışının sıkıntıya girdiğini, şirket aleyhine bir çok dava ve icra takibi başlatıldığını, bunun yanı sıra vadesi gelmiş 1.379.207,00 TL SGK ve vergi borcu bulunduğunu, davacı muvafakat etmediğinden kredi de çekilemediğini, kısa vadeli borçların ödenmesi için son çare olarak sermaye artırımına gidildiğini, sermaye artışı neticesinde şirketin 55.162.556,00 TL olan borcunun (alacaklı ortak ...'in sermayeyi alacağına mahsup etmesi sonucu) 29.000.000,00 TL'ye gerileyeceğini, ayrıca toplam 8.250.000,00 TL şirkete nakit girişi olacağını, davacının genel
 kurulda ileri sürmediği itiraz sebeplerini işbu davada ileri süremeyeceğini, şirketin nakit parası veya hemen nakde çevrilecek mal varlığı bulunmadığını, gayrimenkullerin çoğunun tamamlanmamış olduğunu, davacının sunduğu gayrimenkul değerleme raporunun gerçeği yansıtmadığını, sermaye artırımı sırasında davacının sermaye taahhüdü altına girmediğini, bu nedenle hakkında ıskat hükümlerinin uygulanmayacağını, nakit sermaye artışında sermayenin en az 1/4'ünün şirket adına açılan banka hesabına yatırılması gerektiğini, davacının bu bedeli yatırmadığından genel kurul kararının tescil edilemediğini ve dava konusu kararın yürürlüğe girmediğini, davacının davayı açmakta hukuki yararı olmadığını, davaya konu genel kurul kararı yürürlüğe girmediği için 08/05/2019 tarihli ikinci bir Olağanüstü Genel Kurul toplantısı yapıldığını, yapılan toplantıda yeniden sermaye artışı kararı alındığını belirterek davanın reddini istemiştir.
@@ -51,6 +55,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## Sakarya BAM 7. HD 2022/1713 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810869100)
+
 İlk derece mahkemesince; "... Davacıların ihtiyati haciz talebinin reddine ..." şeklinde hüküm kurulmuştur.
 
 …
@@ -63,6 +69,8 @@ Bu yasal çerçeve içerisinde alacaklı tarafın ihtiyati haciz talebi değerle
 Etap Projesi kapsamında müvekkiline ait karın dava tarihindeki değerinin de bilirkişi incelemesi ile tespit edilerek ticari temerrüt faizi ile birlikte müvekkiline ödenmesi gerektiği iddiası ile ihtiyati haciz talepli eldeki davanın açıldığı, somut olayda taraflar arasında iş ortaklığı bulunduğu sabit olmakla birlikte, ihtiyati haciz talep eden davacının, davalıdan muaccel bir alacağının bulunup bulunmadığı ve miktarının yargılamayı gerektirdiği, mahkemece ihtiyati haciz kararına dayanak teşkil eden uzman mütalaasında sadece proje evrakı ve emsal satış sözleşmeleri incelenmek suretiyle düzenlenmiş olması karşısında, yargılamanın bu aşamasında ihtiyati haciz için aranan yaklaşık ispat şartı için yeterli olmadığı anlaşılmakla, İİK'nın 257. vd. maddesindeki şartların varlığı ve yaklaşık ispat kuralı gereğince ihtiyati haciz koşullarının oluşmadığı kanaatine dayalı redde ilişkin mahkemenin kararında bir isabetsizlik bulunmamaktadır.
 
 ## İstanbul BAM 44. HD 2022/1692 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834956100)
 
 Dava; Davacının Tecvitli Kur-an'ı Kerim'in telif haklarının sahibi ve yazılım yönteminin kendi eseri olduğu, bu hakkının davalılarca ihlal edildiği iddiasıyla maddi- manevi tazminat istemine ilişkindir.
 
@@ -79,6 +87,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun 
 
 ## İstanbul BAM 14. HD 2022/1647 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840682000)
+
 Aynı Kanun'un 281. maddesinde bilirkişi raporuna yönelik itiraz bulunması halinde mahkemece bilirkişilerden ek rapor alınabileceği gibi, gerekli görülmesi halinde yeni görevlendirilecek bilirkişi aracılığıyla da inceleme yapılabilir. Davacılar vekilinin bilirkişi kurulunun oluşumuna yönelik itirazları yerinde olmayıp, hâkimin Türk Hukukunu re'sen uygulayacağı kuralı dikkate alındığında, hukuki konularda bilirkişi görüşü alınamayacağına ilişkin HMK'nın 266 .maddesine aykırı şekilde hukuki konularda rapor alınmış ise de hukukun uygulanmasının mahkemenin yetkisinde olduğu ve mahkemece hukuki konulanın gerekçede tartışıldığı, varılan sonucunun hukuki gerekçelerinin açıklandığı anlaşılmıştır. Mahkemece, atanan bilirkişilerin uzmanlık alanlarının farklı olması nedeniyle HMK'nın 267. maddesinin ihlal edildiği söylenemez. Mahkemece alınan kök raporda şirketin tüm ortaklarının sermaye borçlarının ödenip ödenmediği denetlenmiş olup, davacıların sermaye borçlarını ödemedikleri anlaşılmakla, birleştirilen dosya yönünden de mali inceleme yapıldığı kabul edilmelidir.
 Bilirkişi kök raporunda atıfta bulunulan Dr. ... tarafından düzenlenen hukuki görüşün gerekçeli kararda değerlendirilmediği belirtilmiştir. HMK'nın 393. maddesi gereğince taraflar, dava konusu olayla ilgili olarak uzmanından bilimsel görüş alabilirler. İbraz edilen uzman görüşünün değerlendirilmesinde, sermaye artırımının kısmi bölünme yoluyla mal varlığından eksilen taşınmazların pay sahipleri tarafından finanse edilmesine değil, kısmi bölünmenin taraflarca tasarlandığı şekilde gerçekleştirilebilmesi için gerekli olan sermayenin azaltılması işlemine hazırlık yapılmasına yönelik olduğu; ana sözleşmede gösterilen esas sermaye tutarından bağımsız bir sermaye borcu düşünülemeyeceğinden, 30.03.2021 tarihli genel kurul kararı ile esas sermayenin 50.000 TL indirilmesi neticesinde davacıların sermaye artırım borçlarının ortadan kalktığı, davalı şirketin aktifindeki taşınmazları kısmi bölünme ile devir alan şirketlere ayni sermaye olarak koymasının, sermaye azaltılması suretiyle serbest kalan mal varlığının genel kurulca başka suretle kullanılmasına karar verilmesi anlamına gelmeyeceği belirtilmiştir.
 
@@ -88,6 +98,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.b.1. maddesi uyar�
 
 ## İstanbul BAM 16. HD 2022/1611 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/813597100)
+
 Parsel sayılı Boğaziçi Öngörünüm bölgesi içerisinde yer alan taşınmazda ruhsatsız yapı yapıldığından bahisle yapının yıkımına ilişkin İBB Encümen kararının iptali istemli davada İstanbul 4. İdare Mahkemesince işlemin iptaline karar verilmesi üzerine İBB tarafından yapılan temyiz istemi üzerine, temyiz isteminin kabulüne, 1936 yılında bir kat kargir ev inşaa edildiği anlaşılıyorsa da, parselde 2006 yılında yapı bulunmadığı, tamamının yeşil alan olduğu, 2960 sayılı Boğaziçi Kanununu 4.maddesi gereği alanın yeşil alan statüsünün korunması gerektiği gerekçesiyle mahkeme kararının bozulmasına karar verildiği anlaşılmıştır. Davalı vekilinin dilekçesi ekinde ve daha önce ibraz ettiği 16/07/2021 tarihli dilekçesi ekinde; Prof.Dr. ... tarafından hazırlanan uzman görüşü sunulmuştur. İstanbul ...İcra Müdürlüğünün ... E.sayılı İcra Dosyası örneğinin ve takibe konu senet örneğinin dosyamız içerisinde bulunmadığı anlaşılmakla Uyap üzerinden celp edilmiştir. İstanbul 10. İcra Hukuk Mahkemesi'nin 2017/739 Esas ve 2017/738 E sayılı dosyalarının UYAP üzerinden inceleme talebi gönderilerek incelenmiştir.
 
 …
@@ -95,6 +107,8 @@ Parsel sayılı Boğaziçi Öngörünüm bölgesi içerisinde yer alan taşınma
 H Ü K Ü M: Yukarıda açıklanan nedenlerle: 1-Davacılar vekili ve Davalı ... vekilinin istinaf istemlerinin ayrı ayrı kabulü ile, 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince, İSTANBUL 12. ASLİYE TİCARET MAHKEMESİ'nin 10/02/2020 tarihli 2017/839 E.- 2020/121 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2022/1571 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810125700)
 
 İLK DERECE MAHKEMESİ KARARI: İstanbul Anadolu 1. Fikrî ve Sınaî Haklar Hukuk Mahkemesi 12/03/2020 tarih, 2017/446 E.-2020/43 K.
 
@@ -132,6 +146,8 @@ Antalya 3. Asliye Ticaret Mahkemesi'nin .... Esas - ....Karar sayılı, 17/09/20
 
 ## İstanbul BAM 14. HD 2022/1432 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046943800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "... Davaya konu edilen ve dava dışı satıcı ...’a yapılan ödemeleri ispatlayan dekontların 03.01.2018, 21.12.2017 ve 25.01.2018 tarihli olduğu görülmektedir.
 
 …
@@ -144,6 +160,8 @@ Mahkemece yukarıda yer verildiği üzere talep edilen tazminat talebinin sözle
 HÜKÜM: Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 45. HD 2022/1416 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848822000)
 
 Asliye Ticaret Mahkemesi'nin 2015/1266 E. sayılı dava dosyası ile birleştirilmesine karar verildiği dosyaya sunulan bilgi ve belgelerden anlaşılmaktadır. Bakırköy 2. Asliye Ticaret Mahkemesi'nin 2016/125 E. sayılı dosyasında davaya konu uyuşmazlık ve ilgili yangın olayı nedeniyle ... A.Ş. tarafından ... A.Ş. ile ...'na yönelik rücuen tazminat istemiyle açılan davada Kimya Mühendisi, Tekstil Mühendisi ve Sigorta Uzmanı Bilirkişisi'nden oluşan heyet tarafından düzenlenen raporda 18.05.2015 tarihinde yangın geçirmiş olmasına rağmen yangına karşı gerekli tedbirlerin alınmaması nedeniyle yangının çıktığı yerin yasal sahibinin %50 oranında kusurlu olduğu, ... firmasından yangın güvenlik önlemleri aldırmadan imalat ve depolamaya devam ettiği, mamul yarı mamul, hammadde ve ekipmanlarını özenle koruma yükümlülüğünü yerine getirmediğinden %50 oranında kusurlu olduğu görüşünde bulunmuştur. Davalı vekilince sunulan ve İTÜ makina Fakültesi Prof. Dr. Mak. Y.
 Müh. ... tarafından düzenlenen uzman görüşü raporunda özetle: 2. yangın ile 1. yangının çıkma şartlarının birbirinden farklı olduğu, 2. yangının davalının kusuru ile çıktığına dair tespit veya delil bulunmadığı, kusur durumunun tespiti için öncelikle yangının çıkış nedeninin tespit edilmesi gerektiği, dava dışı sigortalının yangından hemen önce tam da yangının başladığı noktanın üst katında tadilat işlemi gerçekleştirdiği, depoda 1. yangın nedeniyle herhangi bir enerji ve ısı kaynağı olmadığı, sabotaj gerçekleştirildiğine dair bir delil de olmadığı gözetildiğinde yangının çıkış nedeninin tadilat işlemleri nedeni ile çıkan kıvılcımlar olması ihtimalinin güç kazandığı, tanık anlatımları ile bu durumun tespit edilmesi halinde tüm kusuru sigortalıya ait olduğu, meydana gelen yangın çıkmasında düğmesinde hangi önlemlerin alınmadığı yönünden inceleme yapıldığında ise esas ve büyük yangının ... depo bölgesinde daha önceki yangından kalan çok fazla miktardaki yanıcı sentetik, elyaf tül-perde ve ipliğin burada depolanmış olması nedeniyle ve çok miktarda yanıcı maddenin burada bulunması nedeniyle bu bölgede büyüdüğü ve geliştiği, 1. yangın sonrası 2. yangının meydana geldiği depoda ...

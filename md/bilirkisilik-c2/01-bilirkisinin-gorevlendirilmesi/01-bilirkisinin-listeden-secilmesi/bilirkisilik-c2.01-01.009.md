@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2011/5005 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/567240300)
+
 Davacı ... dava dilekçesinde; davalı ... adına tapuda kayıtlı bulunan 146 ada 46 sayılı parsel içerisinde kendisine ait 1800 m2 yerinin kaldığını, anılan parselle birlikte tespit ve tescil edildiğini, belirtilen taşınmazın dedesi ...'den babasına, babasından da kendisine kalan yer olduğunu, ailenin tek erkek evladı olması nedeniyle kendisi tarafından kullanıldığını, davalının tapu kaydının 1800 m2 miktarında iptaliyle iptal edilen kısmın adına tapuya kayıt ve tesciline karar verilmesini istemiş, 25.8.2008 tarihli keşifte aynı beyanını tekrarlamış ve 1982 yılına kadar keşifte gösterdiği bölümün bizzat kendisi tarafından ekilip biçildiğini, 1995 yılında babasının öldüğünü, taşınmazın bitişiğinden yol geçince kalan kısmın az olması nedeniyle ekmemeye başladığını, davalının da halasının torunu olduğunu, akraba olduklarını, bu nedenle bir süre davalının kullanmasına rıza gösterdiğini, ancak Taşınmazı vermediğini, arasında tunç (tump) tabir edilen sınır bulunduğunu, ancak davalı tarafından aradaki sınırın kaldırıldığını ve kendi tarlasıyla birlikte ekip biçtiğini, 1982 yılından sonra çalışmak için İstanbul’a ve ...’ya gittiğini, köyde kalmadığını, bu sebeple tarlalara bakamadığını
 bildirmiştir.
 
@@ -41,6 +43,8 @@ O halde mahkemece yapılacak iş; dava konusu taşınmazın davacının dedesi .
 Davalı ...'un temyiz itirazları bu bakımdan yerinde olduğundan kabulüyle yerel mahkeme hükmünün açıklanan nedenlerle HUMK.428.maddesi uyarınca BOZULMASINA ve 17 …
 
 ## Yargıtay 8. HD 2011/4035 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/535072800)
 
 Davacılar, dava dilekçesinde mevkii ve sınırlarını açıkladıkları taşınmazın babalarından kendilerine kaldığını, çayır niteliğinde bulunduğunu, her nasılsa kadastro çalışmaları sırasında tespit dışı bırakıldığını açıklayarak adlarına tapuya kayıt ve tesciline karar verilmesini istemişlerdir.
 
@@ -62,6 +66,8 @@ Bu bakımdan tarafların tanıklarını liste halinde sunmaları için kesin sü
 Davalı Hazine vekilinin temyiz itirazları bu bakımdan yerinde olduğundan kabulüyle yerel mahkeme hükmünün açıklanan nedenlerle HUMK.nun 428.maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2011/3347 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/530275100)
 
 Davacı ..., 22.03.2006 tarihli dilekçesiyle; 314 ada 17, 19 ve 86 sayılı parsellerin yerlerini üçüncü şahıslardan satın aldığını, Hazineyle bir ilgisinin bulunmadığını, aralıksız çekişmesiz malik sıfatıyla 65-70 yıldan beri zilyet olduğunu açıklayarak davalı ... adına bulunan tapu kayıtlarının iptali ile adına tapuya kayıt ve tesciline karar verilmesini istemiş, eldeki davayla birleştirilmesine karar verilen İncesu Asliye Hukuk Mahkemesinin 19.07.2007 tarih 2007/43 Esas, 2007/72 Karar ve aynı yer Asliye Hukuk Mahkemesinin 19.04.2007 tarih 2007/47 Esas ve 2007/73 Karar sayılı dava dosyalarına ait 27.12.2005 ve 22.03.2006 tarihli dava dilekçeleriyle de; sırasıyla 271 ada 85, 134 ve 315 ada 18, 314 ada 63 sayılı kadastro parsellerinin yerlerini aynı şekilde üçüncü şahıslardan satın aldığını, zilyetlik süresinin 100 yılı aştığını belirterek anılan parsellere ilişkin Hazinenin tapu kayıtlarının da iptali ile adına tapuya kayıt ve tesciline karar verilmesini istemiştir.
 
@@ -85,6 +91,8 @@ Davalı ... vekilinin temyiz itirazları bu bakımdan yerinde olduğundan kabul�
 
 ## Yargıtay 8. HD 2011/1785 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/553613500)
+
 Davacı ... dava dilekçesinde; Silahtar Köyü 129 ada 246, 102 ada 155, Tuğlaşar Köyü 102 ada 114 sayılı parsellerin esasen babasından kendisine intikal ettiğini, kadastro çalışmaları sırasında davalı Hazine adına tespit ve tescil edildiklerini açıklayarak her üç parça taşınmaza ait tapu kayıtlarının iptali ile adına tapuya kayıt ve tesciline karar verilmesini istemiştir.
 
 Davalı Hazine vekili, davanın reddine karar verilmesini savunmuştur.
@@ -106,6 +114,8 @@ Davalı Hazine vekilinin temyiz itirazları bu bakımdan yerinde olduğundan kab
 
 ## Yargıtay 8. HD 2011/1050 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/552968600)
+
 Davacı vekili, dava dilekçesinde mevki ve sınırlarını açıkladığı 80 dönümlük yerin kadastro çalışmaları sırasında tapulama harici bırakılan yerlerden olduğunu, taşlık niteliğinde tapulama harici bırakıldığını, vekil edeni tarafından imar ve ihya edilmek suretiyle 25-30 yıldan beri kullandığını açıklayarak dava konusu yerin vekil edeni adına tapuya kayıt ve tesciline karar verilmesini istemiştir.
 
 Davalı ... vekili, dava konusu yerin Devletin hüküm ve tasarrufu altında bulunan yerlerden olduğunu belirterek davanın reddine karar verilmesini savunmuştur.
@@ -123,6 +133,8 @@ içerisinde kaldığı konusunun açıklığa kavuşturulması, bu konuda aynı 
 Davalı ... vekilinin temyiz itirazları bu bakımdan yerinde olduğundan kabulü ile yerel mahkeme hükmünün açıklanan nedenlerle ve HUMK.nun 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2011/1047 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/552963600)
 
 Davacı ... vekili, dava dilekçesinde mevkii ve sınırlarını açıkladığı ve 1979 yılında yapılan kadastro çalışmalarında taşlık niteliğiyle tespit dışı bırakılan taşınmazın ... adına tapuya kayıt ve tesciline karar verilmesini istemiştir.
 
@@ -145,11 +157,15 @@ Davalı ... vekilinin temyiz itirazları bu bakımdan yerinde olduğundan kabul�
 
 ## Yargıtay 14. CD 2011/151 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729313200)
+
 Hükme esas alınan imza incelemesine ilişkin 04.06.2009 tarihli raporu düzenleyen bilirkişinin kimliği tesbit edilip yemini yaptırılmadan CMK.nın 64. maddesi uyarınca İl Adli Yargı Komisyonları tarafından düzenlenen uzman bilirkişi listesinde bulunup bulunmadığına ilişkin belge de denetime imkan verecek şekilde dosya içerisinde bulundurulmadan eksik inceleme ile yazılı şekilde hüküm kurulması, …
 
 Kanuna aykırı, katılan vekilinin temyiz itirazları bu bakımdan yerinde görülmüş olduğundan, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK.nun 321. maddesi uyarınca tebliğname gibi BOZULMASINA …
 
 ## Yargıtay 18. HD 2010/11684 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/802701000)
 
 Aynı gün incelenen ve Dairenin geri çevirme karırı üzerine Beyşehir Asliye Hukuk Mahkemesinin 2008/544 Esas-2009/617 Karar (Dairenin 2010/9647-11678) sayılı dosyasına getirtilen veri listesine göre şeker pancarının toptan satış fiyatı 0,110 TL iken, hükme esas bilirkişi listesinde 0.088 TL alınması suretiyle daha düşük bedelin belirlenmiş olması doğru görülmemiştir.
 
@@ -157,11 +173,15 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 3. CD 2010/9217 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/957523100)
+
 Keşif kararının verildiği 3.4.2006 ve 15.5.2006 tarihli celselerde bilirkişilerin Adalet Komisyonu tarafından alınan bilirkişi listesinden seçilmelerine karar verilmişse de keşif zaptında bu konuda bir açıklık bulunmamasına göre bilirkişilerin bu listeden seçilmişse yeminlerinin hatırlatılması, liste dışından seçilmişse yeminlerinin verdirilmemesi suretiyle CMK'nın 64 maddesine muhalefet edilmesi, …
 
 Bozmayı gerektirmiş, müdahil idarenin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı istem gibi BOZULMASINA …
 
 ## Yargıtay 16. HD 2010/7188 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17050000)
 
 Hükme dayanak yapılan 19.8.2009 havale tarihli bilirkişi raporunda adı geçen bilirkişinin kimlik tespitinin yapılmadığı gibi bilirkişi listesinde kaydının bulunup bulunmadığı da anlaşılamayan bilirkişiyle yemini verdirilmeden rapor alınması suretiyle CMK'nun 64. maddesine aykırı davranılması, …
 
@@ -171,9 +191,13 @@ Hükme dayanak yapılan 19.8.2009 havale tarihli bilirkişi raporunda adı geçe
 
 ## Yargıtay 16. HD 2010/6977 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17125400)
+
 Hükme dayanak yapılan 8.7.2009 havale tarihli bilirkişi raporunda adı geçen bilirkişilerin kimlik tespitlerinin yapılmadığı gibi bilirkişi listesine kayıtlarının yapılıp yapılmadığı da anlaşılamadığından CMK'nun 64.maddesine aykırı olarak yemin verdirilmeden rapor alınması isabetsiz olduğundan diğer hususlar incelenmeksizin hükmün istem gibi BOZULMASINA, 29.11.2010 gününde oybirliği ile karar verildi.
 
 ## Yargıtay 9. CD 2010/4821 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162381000)
 
 Adli Yargı Adalet Komisyonu Bilirkişi Listesinde yer aldığı anlaşılamayan ancak raporu hükme esas alınan bilirkişi...., mahkeme tarafından atanmadığı gibi kimliğinin tesbit edilmemesi ve yemininin yaptırılmaması suretiyle CMK'nın 64/6. maddesine muhalefet edilmesi, …
 
@@ -183,6 +207,8 @@ Kanuna aykırı, davacı vekili ve davalı vekilinin temyiz itirazları bu neden
 
 ## Yargıtay 1. CD 2010/4336 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/89241400)
+
 İl Adli Yargı Adalet Komisyonu bilirkişi listesinde ismi yer alan ve serbest muhasebeci mali müşavir olarak görev yapan ...'nin bilirkişi olarak tayin olunmasında ve adı geçen bilirkişi tarafından düzenlenen rapora itibar edilerek hüküm kurulmasında bir isabetsizlik görülmediğinden, tebliğnamedeki bu yöne ilişen bozma düşüncesine iştirak edilmemiştir.
 
 …
@@ -190,6 +216,8 @@ Kanuna aykırı, davacı vekili ve davalı vekilinin temyiz itirazları bu neden
 Yasaya aykırı olup, davacı vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün BOZULMASINA …
 
 ## Yargıtay 1. CD 2010/4000 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912168200)
 
 Hükme esas alınan 28.05.2009 tarihli raporu veren bilirkişi ... ...’in CMK.nun 64. Maddesi gereğince il adli yargı adalet komisyonu tarafından önceden belirlenmiş ve yemini verdirilmiş kişilerden olup olmadığı dosyadan anlaşılmadığından, denetime olanak sağlayacak şekilde 2009 yılı için oluşturulan bilirkişi listesinin dosya içine konulması, bilirkişinin CMK.nun 64. maddesi gereğince önceden belirlenen liste haricindeki kişilerden seçilmiş olması halinde ise yemininin verdirildiğine dair tutanağın dosyaya konulması gerektiğinin düşünülmemesi suretiyle CMK.nun 64/2. Maddesine aykırı davranılması, …
 
@@ -199,11 +227,15 @@ Yasaya aykırı olup, davalı hazine vekilinin temyiz itirazları bu itibarla ye
 
 ## Yargıtay 9. CD 2010/3206 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159593100)
+
 Yargılama aşamasında istinabe üzerine İstanbul 7. Asliye Ceza Mahkemesi tarafından bilirkişi tayin edilerek rapor aldırılıp, bu raporları hükme esas alınan ve bilirkişiler listesinde oldukları da anlaşılmayan üçlü bilirkişi heyetinin kimliklerinin tespit edilmesi esnasında, yeminlerinin yaptırılmamış olması sebebiyle, 5271 sayılı CMK'nın 64/6. maddesine muhalefet edilmesi, …
 
 Kanuna aykırı, sanık müdafiinin temyiz itirazları bu nedenle yerinde görülmüş olduğundan, diğer yönleri incelenmeksizin hükmün öncelikle bu sebepten dolayı BOZULMASINA …
 
 ## Yargıtay 8. HD 2010/2831 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/539611400)
 
 Davacı, 110 ada 133 sayılı parselin yaklaşık 4 dönüm olduğunu, babası ... tarafından satın alındığını, 1957 tarihinden bu yana tarlayı babasının ektiğini, ölümünden sonra kendisine ve kardeşlerine kaldığını, kadastro çalışmaları sırasında ... adına tespit edildiğini açıklayarak sözü edilen parselin tapu kaydının iptali ile babası ... adına tapuya tesciline karar verilmesini istemiştir.
 
@@ -225,6 +257,8 @@ Davalı ... temsilcisinin temyiz itirazları bu bakımdan yerinde olduğundan ka
 
 ## Yargıtay 15. HD 2009/620 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853689900)
+
 Eryaman III. Etap B5 bölgesi inşaat kesin kabul eksik ve kusurlu işler listesi” incelendiğinde, davalı yüklenici şirket taahhüdünde bulunan bloklardaki eksik ve kusurlu işler nedeniyle davalı yüklenicinin kesin hakedişinden kesinti yapıldığı görülmektedir. Davalı yüklenici, 22.05.2006 tarihli bilirkişi raporu ile bilirkişiler tarafından bloklarda belirlenen ayıplı işlerin, bedelleri kesin hakediş alacağından kesilen kesin kabul tutanağı eki listede yer alan ayıplı işler arasında yer aldığını, bu nedenle davada hüküm altına alınan miktarın mükerrer tahsilat niteliğinde olduğunu temyiz dilekçesinde ileri sürmüş, aynı hususu yargılama sırasında bilirkişi raporuna karşı verdiği itiraz dilekçesinde de belirtmiştir. Mahkemece alınan 18.12.2006 tarihli ek bilirkişi raporunda, davalı yüklenicinin bu savunması yönünden, kesin kabul tutanağı eki listenin yüklenicinin itiraz dilekçesi ekinde bulunmaması nedeniyle inceleme yapılamadığı belirtilmiştir. Kesin kabul sırasında yapılan kesinti ile ilgili liste dosyada bulunduğu halde, bilirkişilerce itiraz dilekçesine eklenmediğinden bahisle mükerrer tahsilatın sözkonusu olup olmadığının incelenmemesi doğru olmamıştır.
 
 Öte yandan, Borçlar Kanunu’nun 98. maddesi aracılığıyla 44. maddesi sözleşme ilişkilerinde de uygulanır. Buna göre, kural olarak davacı, kendi davranışı ile davalı yüklenicinin durumunu ağırlaştırmamak zorunluluğundadır. Bir başka anlatımla, alacaklının borçlunun zararının çoğalmasına neden olmaması gerekir. Somut olayda, bloklardaki kusurlu işler 13.10.1997 tarihinde yaptırılan tesbit sonucu düzenlenen 03.03.1998 tarihli bilirkişi raporu ile belirlenmiştir. Eldeki temyize konu dava ise, 30.12.2004 tarihinde açılmış olup, uzun süre dava açılmayarak davalı yüklenicinin zararının artmasına neden olunduğundan, BK’nın 44. ve 98. maddeleri hükümleri uyarınca makul süre nazara alınarak 1999 yılı mahalli rayiçleri ile ayıplı iş nedeniyle oluşan zararın belirlenmesi gerekir. Dava tarihi esas alınarak zararın belirlenmiş olması doğru olmamıştır.
@@ -234,6 +268,8 @@ Eryaman III. Etap B5 bölgesi inşaat kesin kabul eksik ve kusurlu işler listes
 SONUÇ:Yukarıda 1. bendde açıklanan nedenlerle davacının tüm, davalı Yardımcı İnşaat A.Ş.nin sair temyiz itirazlarının reddine, 2. bendde açıklanan nedenlerle kararın davalı Yardımcı İnşaat A.Ş. yararına, 3. bendde açıklanan nedenlerle davalı ... Müh.Müş.A.Ş. yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2008/4231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859456200)
 
 Mahkemece bilirkişiler kurulundan alınan 29.05.2006 tarihli raporun telif edici nitelikte olduğu kabul edilerek hükme varılmıştır. Oysa bu raporu düzenleyen kişiler mülk sahipleri bilirkişi listesinden seçilmediklerinden ve Bayındırlık ve İskan Bakanlığının yapı yaklaşık birim metrekare inşaat maliyetlerini dikkate alınarak hesaplama yaptıklarından hükme esas alınamaz. Sözleşmesine göre davacının öncelikle bağımsız bölüm alma, bu mümkün olmadığı takdirde bedel isteme hakkı bulunduğundan dava konusu taşınmazın dava tarihindeki mahalli rayiçlerden bilirkişilerce hesaplanacak rayiç değerinin dava tarihinden itibaren yasal faiz yürütülerek davalıdan tahsiline karar verilmelidir. Mahkemece bu hususlar üzerinde durulmadan yetersiz bilirkişi raporuna dayanılarak verilen karar bozulmalıdır.
 

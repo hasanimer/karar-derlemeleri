@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2017/7814 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/370592200)
+
 Davacı vekili dava dilekçesinde; davaya konu ... İli, ... İlçesi, ... köyü, 220 parsel sayılı taşınmazın müvekkili adına tapuda kayıtlı olduğunu, taşınmazı 23/10/1992 yılında dava dışı ... ... satın aldığını, taşınmazın tapu kaydında Özel Orman Şerhinin olduğunu ve bu şerhin halen devam ettiğini, taşınmazın 1951 yılında 3116 sayılı Kanuna göre maki tefrik komisyonunca tefrik edilerek özel mülk konumuna getirildiğini, Yargıtay içtihatlarında maki tefrik komisyonlarınca yapılan uygulamalar ile verilen tapuların geçerli olduğunu ileri sürerek tapu kaydındaki orman şerhin terkinine karar verilmesini talep etmiştir.
 
 Mahkemece; davanın kabulü ile ... ili, ... İlçesi, ...
@@ -34,6 +36,8 @@ Ancak davacı vekili 16/07/2013 günlü celsede davanın kabulü halinde herhang
 
 ## Yargıtay 20. HD 2017/7519 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/371498400)
+
 Davacı Hazine, ... Köyü 102 ada 5 sayılı parselin tapuda davalılar adına kayıtlı olduğunu, kesinleşmiş orman kadastrosu sınırları içinde iken, yine kesinleşmiş 6831 sayılı Kanunun 2/B madde uygulaması sonucu Hazine adına orman sınırları dışına çıkartıldığını belirterek, davalılar adlarına olan tapu kaydının iptali ile Hazine adına tescili istemiyle dava açmış, mahkemece, davanın kabulüne, dava konusu parselin tapu kaydının iptaline, kütüğün beyanlar hanesine “6831 sayılı Kanunun 2/B madde uygulaması ile orman rejimi dışına çıkartılmıştır” şerhi de verilerek hali hazır niteliği ile Hazine adına tapuya tesciline karar verilmiş; hüküm, davacı Hazine vekili tarafından, temyiz dilekçesinde "davaya eylemli orman iddiasına dayalı tapu iptali ve tescil olarak devam etme isteğini içeren ıslah talebinin kabul edilerek, kararın bozulması" istemiyle temyiz edilmiştir.
 
 Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 17/02/2014 gün 2013/10203-2014/1911 sayılı bozma kararı özetle; "Davacı Hazine, temyiz dilekçesinde; ıslah talebi kabul edilerek, davaya eylemli orman iddiasına dayalı tapu iptali ve tescil olarak devam edilmesini ve kararın bozulmasını istemiş ise de, Hukuk Muhakemeleri Kanununun 177. maddesine göre ıslah, tahkikatın sona ermesine kadar yapılabilir. Temyiz dilekçesi ile ıslah yapılamayacağı gibi, Yargıtayca hüküm bozulduktan sonra da, bu yoldan faydalanmaya imkânı bulunmamaktadır. Yargıtayın 04.02.1948 gün ve 10/3 sayılı içtihadı birleştirme kararında da “Hükmün Yagıtayca bozulması üzerine hüküm mahkemesinde yapılan yeni tahkikat sırasında ıslah yapılması mümkün değildir.” denilerek bozmadan sonra ıslaha izin verilmemektedir.
@@ -43,6 +47,8 @@ Hükmüne uyulan Yargıtay 20. Hukuk Dairesinin 17/02/2014 gün 2013/10203-2014/
 Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usûl ve kanuna uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 20. HD 2017/7344 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/369211500)
 
 Mahkemece davacının davasının kabulü ile; ... ili, ... ilçesi, ... köyünde kain davaya konu edilen 282 ada 12 ve 22 sayılı parsellerin davalı Hazine adına özel sicilde mera vasfı ile yapılan tespitinin iptali ile orman vasfı ile Hazine adına tapuya kayıt ve tesciline karar verilmiş, hüküm davalı Hazine ve ... Belediye Başkanlığı tarafından temyiz edilmiştir.
 
@@ -54,6 +60,8 @@ Ancak; hükmün 1 sayılı bendinde taşınmazın mera özel sicilinden kayıtla
 hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple; hüküm fıkrasının 1. bendinin çıkarılarak yerine "...Davacının davasının kabulü ile; ... ili, ... ilçesi, ... köyünde kain davaya konu edilen 282 ada 12 ve 22 sayılı parsellerin davalı Hazine adına olan tapu kayıtlarının, mera tespit, tahdit ve tahsis kararlarının iptali ile taşınmazların orman vasfı ile Hazine adına tapuya kayıt ve tesciline,..." ibaresinin yazılmasına,hükmün 3 ve 4. bentlerinin hükümden çıkarılarak yerine 3.nolu bent olarak; “3.-6099 sayılı Kanun ile 3402 sayılı Kanuna eklenen 36/A maddesi gereğince yargılama giderlerinin davacı üzerinde bırakılmasına, davacı vekili lehine vekalet ücreti takdirine yer olmadığına” yazılmak suretiyle düzeltilmesine ve hükmün 6100 sayılı HMK'nın geçici 3. maddesi atfıyla HUMK'nın 438/7. maddesine göre düzeltilmiş bu şekliyle ONANMASINA …
 
 ## Yargıtay 20. HD 2017/6990 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/366796200)
 
 Davacı ... Yönetimi, 20/02/2012 tarihli dilekçesi ile taşınmazın eylemli orman olduğunu, 2/B niteliği taşımadığını iddia ederek, çekişmeli taşınmazın tarla olarak yapılan tesbitinin iptali ile taşınmazın orman vasfı ile tescilini talep ve dava etmiştir.
 
@@ -69,6 +77,8 @@ bilirkişisinden ayrıntılı rapor alınmalı, dosya içerisinde mevcut bilirki
 
 ## Yargıtay 20. HD 2017/6885 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/366934300)
+
 Bu nedenle; mahkemece öncelikle, çekişmeli taşınmazın bulunduğu yörede halen ve bağlı birimlerinde görev yapmayan bu konuda uzman orman yüksek mühendisleri arasından seçilecek bir orman mühendisi, bir ziraat mühendisi ve bir harita mühendisinden veya olmadığı takdirde bir tapu fen memurundan oluşturulacak üç kişilik bilirkişi kurulu eliyle keşif yapılmalı, yerel bilirkişi ve tanık beyanlarına başvurularak, taşınmazın fiilen orman niteliğinde olup olmadığı araştırılmalı, eylemli orman niteliğinde olan ve olmayan kısımları var ise, bu kısımlar ayrı ayrı belirlenmeli ve fennî bilirkişiye eylemli orman niteliğinde olan kısımları gösterir şekilde infaza elverişli kroki çizdirilerek oluşacak sonuca göre karar verilmesi gerekli iken, keşif ve inceleme yapılmaksızın, yetersiz araştırma ile hüküm kurulması usûl ve kanuna aykırıdır'' denilmiştir.
 
 …
@@ -76,6 +86,8 @@ Bu nedenle; mahkemece öncelikle, çekişmeli taşınmazın bulunduğu yörede h
 İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 20. HD 2017/4840 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/360625600)
 
 Davacı ... Yönetimi vekili, 07.09.2010 hakim havale tarihli dilekçesi ile dava konusu taşınmazın eylemli orman olduğu iddiasıyla tespitin iptali ve orman niteliğiyle tesciline karar verilmesini talep etmiştir.
 
@@ -93,6 +105,8 @@ tahsisini isteyebileceği gibi dava yoluyla da talep edebileceği ve keşif sonu
 
 ## Yargıtay 20. HD 2017/4812 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/361476100)
+
 Davacı, taşınmazın kendi kullanımında olduğu iddiasıyla dava açmıştır.
 
 Mahkemece, davanın kabulü ile; 726 parsel sayılı taşınmazın kadastro tespit tutanağının iptali ile 11/07/2014 tarihli orman yüksek mühendisi raporu ile 27/06/2014 tarihli fen bilirkişi raporuna ve ekindeki krokiye bağlı kalınarak (A) harfi ile gösterilen 1554,24 m2 ve (B) harfi ile gösterilen 1303,54 m2'lik kısımların ifraz edilerek beyanlar hanesine kullanıcı adı olarak davacı ...'in ismi yazılmak sureti ile tarla niteliğiyle Hazine adına; bu kısımlar dışında kalan yerlerin orman niteliği ile Hazine adına tespit ve tesciline karar verilmiş, hüküm davalı Hazine tarafından temyiz edilmiştir.
@@ -105,6 +119,8 @@ Dairenin 09/12/2014 tarih ve 2014/7427 -10306 E-K sayılı kararıyla “...Mahk
 
 ## Yargıtay 16. HD 2017/3335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/332428700)
+
 Kullanım kadastrosu sırasında ... Mahallesi çalışma alanında bulunan 1561 ada 74, 75, 76, 77, 78 ve 79 parsel sayılı sırasıyla 1.557.86; 1.482.55; 1.172.26; 848.27; 950.63 ve 2.141,43 metrekare yüzölçümündeki taşınmazlar, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı ve 1561 ada 74 parsel sayılı taşınmazın davacı ...; aynı ada 75 parsel sayılı taşınmazın ...; aynı ada 76 parsel sayılı taşınmazın ...; aynı ada 77 parsel sayılı taşınmazın ...; aynı ada 78 parsel sayılı taşınmazın ... İçin; aynı ada 79 parsel sayılı taşınmazın ise ...’ın kullanımında olduğu ve çekişmeli taşınmazlardan 74, 75, 76, 78 ve 79 parsellerin bir bölümünün eylemli orman olduğu şerhi yazılarak Hazine adına tespit edilmiştir. Davacı ..., kendi kullanımında olan 1561 ada 74 parsel sayılı taşınmazın komşu 75 parsel sayılı taşınmaz ile müşterek sınırının yanlış belirlendiği iddiasına dayanarak askı ilan süresi içerisinde dava açmıştır. Askı ilan tarihinden sonra, 1561 ada 75 parsel sayılı taşınmaz kullanıcısı ...; kendi kullanımında bulunan 75 parsel ile komşu olan 76 parsel sayılı taşınmazın sınırlarının yanlış belirlendiği iddiası ile;
 76 parsel kullanıcısı ..., 1561 adadaki taşınmazlar arasında sınırlandırma hatası yapıldığı iddiasıyla; 78 parsel kullanıcısı ... ise 1561 adadaki taşınmazlarda yapılan sınırlandırma hatasının kendi kullanımında bulunan taşınmazı etkileyeceği iddiasıyla davaya katılmış sonrasında ise 79 parsel kullanıcısı ...’ı davaya dahil etmiştir. ... 1. Asliye Hukuk Mahkemesi’nde 76 parsel sayılı taşınmaz kullanıcısı olan ... ile 77 parsel kullanıcısı ... arasında kadastro tespiti kesinleştikten sonra açılan dava ve yine anılan dava dosyası ile birleşen 75 parsel kullanıcısı ... tarafından 76 parsel sayılı taşınmaz kullanıcısı ... ile tapu maliki Hazine aleyhine kadastro tespiti kesinleştikten sonra açılan elatmanın önlenmesi talepli davalar, çekişme konusu taşınmazların Kadastro Mahkemesinde davalı olup tutanaklarının kesinleşmediği gerekçesiyle görevsizlik kararı verilerek Kadastro Mahkemesine gönderilmiştir. Mahkemece tüm bu parseller yönünden yapılan yargılama sonunda davacı ile müdahillerin davalarının teknik bilirkişi ... 30.10.2013 tarihli krokili raporu ile 16.06.2014 tarihli krokili raporu doğrultusunda kabulüne, ... Mahallesi 1561 ada 74 parselin teknik bilirkişi …
 
@@ -113,6 +129,8 @@ Kullanım kadastrosu sırasında ... Mahallesi çalışma alanında bulunan 1561
 Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre yerinde olmayan temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 20. HD 2017/3166 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/326800000)
 
 Davacı ... Yönetimi, taşınmazın halen bir kısmının eylemli orman olduğunu ileri sürerek, tespit edilecek bu kısmın tefriki ile bu kısım yönünden beyanlar hanesindeki kullanıcı olarak görünen davalı isminin silinmesi ve tarla vasfının iptali ile orman vasfıyla Hazine adına tescilini talep etmiştir.
 
@@ -128,6 +146,8 @@ Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak 
 
 ## Yargıtay 20. HD 2017/3121 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/329332700)
+
 Mahkemece, ...’nın davasının feragat nedeniyle reddine, Orman Yönetiminin davasının kabulüne karar verilmiş, hüküm Hazine, Orman Yönetimi ve davalılar tarafından temyiz edilmiş, Yargıtay 20. Hukuk Dairesinin 13.01.2014 tarih 2013/4616- 2014/307 sayılı kararı ile bozulmuştur.
 
 Hükmüne uyulan bozma ilamında: ''...Mahkemece, dava konusu 295 ada 17 ve 18 sayılı parsellerin eylemli orman olduğu gerekçesiyle müdahil Orman Yönetiminin davasının kabulüne karar verilmiş ise de, davacı ...; 24.11.2011 tarihinde davadan feragat etmiş, Orman Yönetimi ise feragattan sonra 7.3.2012 tarihinde davaya müdahil olmuştur. HMK’nın 307. maddesine göre, “Feragat, davacının, talep sonucundan kısmen veya tamamen vazgeçmesidir.” 311. maddesine göre de; “Feragat ve kabul, kati bir hükmün hukukî neticelerini hasıl eder” denilmektedir. Bu düzenlemelere göre dava konusu taşınmazlar hakkındaki dava, davacının feragati ile sona ermiştir. Davaya müdahale ise, ancak, devam eden davalar için mümkündür. Feragattan sonra davaya müdahale mümkün değildir. Bu nedenle, mahkemenin feragat nedeniyle davanın reddine karar vermesi gerekirken, geçerli bir müdahalesi olmayan Orman Yönetiminin davasının kabulüne karar verilmesi isabetsizdir. Kabule göre de, kadastro hâkiminin doğru sicil oluşturma görevi bulunmasına rağmen, taşınmazlar hakkında sicil oluşturulmaması da doğru görülmemiştir...'' şeklinde gereğine değinilmiştir.
@@ -137,6 +157,8 @@ Hükmüne uyulan bozma ilamında: ''...Mahkemece, dava konusu 295 ada 17 ve 18 s
 Dosya kapsamına ve mahkemece uyulan bozma kararı gereğince işlem yapılarak hüküm kurulmuş olduğuna ve 17 sayılı parselin eylemli orman olduğu, Anayasanın 169. maddesi dikkate alındığında ormanlarda şerh olamayacağı belirtilerek hüküm kurulduğuna göre, yerinde görülmeyen temyiz itirazlarının reddiyle, usûl ve kanuna uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 20. HD 2017/3101 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/328337800)
 
 Davacı ... Yönetimi, kadastro mahkemesine verdiği 25/01/2011 tarihli dilekçesiyle, taşınmazın eylemli orman olduğu, orman olarak tespiti gerektiği iddiasıyla, kullanıcı tespitinin iptali istemiyle dava açmıştır. Mahkemece, davanın reddine ve taşınmazın tapu kütüğüne aynen aktarılmasına karar verilmiş, hüküm davacı ...
 
@@ -150,6 +172,8 @@ sayılı Kanunla değişik 6831 sayılı Kanunun 7. ve devamı maddeleri ile Orm
 
 ## Yargıtay 20. HD 2017/3092 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/328284500)
+
 Davacı Hazine, taşınmazın 2/B madde uygulaması ile orman sınırları dışına çıkarılan yerlerden olduğu; Orman Yönetimi ise orman sayılan yerlerden olduğu iddiasıyla dava açmış, mahkemece davaların kabulüne, taşınmazın (B) harfi işaretli 2925 m² bölümünün orman niteliğiyle; (C) harfi ile işaretli 7938 m² bölümünün 2/B niteliğiyle Hazine adına tapuya tesciline, davalıların elatmalarının önlenmesine karar verilmiş, davacılar Orman Yönetimi, Hazine ve davalılardan ... vekili tarafından hükmün temyiz edilmesi üzerine Yargıtay 20. Hukuk Dairesinin 22.05.2012 gün ve 2011/17197 E. - 7778 K. sayılı kararıyla bozulmuştur.
 
 …
@@ -162,6 +186,8 @@ Hazinenin temyiz itirazlarına gelince; davacı Hazinenin bozma kararından sonr
 
 ## Yargıtay 16. HD 2017/2662 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359073200)
+
 Yargıtay bozma ilamında özetle; "davacılar mülkiyet iddiasında bulunmadan, taşınmazın eylemli orman olmadığı ve kendi fiili kullanımlarında olduğu iddiasıyla dava açtıkları açıklanarak, mahkemece keşif yapılmadan ve taraf tanıkları taşınmaz başında dinlenmeden, kadastro tespitinin doğru olduğu ve taşınmazın tamamının eylemli ormana dönüştüğü kabul edilerek hüküm kurulmasının" isabetsiz bulunduğuna değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sonunda davacı ...’nun davasının reddine, davacılar ... ve ...’in davasının kabulüne, çekişmeli 744 parsel sayılı taşınmazın tespit gibi tapuya tesciline, tapu kaydının beyanlar hanesindeki şerhin iptali ile yerine; taşınmazın 6831 sayılı Yasa'nın .../B maddesi uyarınca orman sınırları dışına çıkarıldığı ve fen bilirkişi raporunda (A) harfi ile gösterilen ....906,36 metrekarelik bölümün davacı ...’nın, (B) harfi ile gösterilen ....746,36 metrekarelik bölümün davacı ...’in fiili kullanımında bulunduğu şerhinin yazılmasına karar verilmiş; hüküm, davacı ..., davalı Hazine vekili ile davalı Orman İdaresi vekili tarafından temyiz edilmiştir.
 
 …
@@ -169,6 +195,8 @@ Yargıtay bozma ilamında özetle; "davacılar mülkiyet iddiasında bulunmadan,
 terekeye dahil taşınmazların tespit tutanakları ve kesinleşmiş iseler kadastroca oluşan tapu kayıtları ile denetlenmeli, tespite aykırı sonuca ulaşılması halinde tespit bilirkişilerinin beyanlarına başvurulmalı, beyanlar arasındaki çelişkiler gerektiğinde yüzleştirme yapılmak suretiyle giderilmelidir. Keşfe katılacak fen bilirkişisinden keşfi takibe imkan verir rapor ve kroki alınmalı, getirtilecek hava ve uydu fotoğrafları ile memleket ve amenajman haritaları üzerinde çekişmeli taşınmazın sınırları işaretlenerek gösterilmeli, orman ve ziraat bilirkişi heyetinden, önceki ziraat ve orman bilirkişi raporlarını da irdeler şekilde, yıllara göre ve özellikle tespit tarihine en yakın tarihli (renkli) uydu fotoğrafı da değerlendirilerek, taşınmazın tespit tarihindeki niteliğini bildiren, gerekçesi ile birlikte eylemli orman sayılıp sayılamayacağını açıklayan şekilde denetime elverişli rapor alınmalı, sonrasında tüm deliller birlikte değerlendirilerek sonucuna göre hüküm kurulmalıdır. Mahkemece bu yönler göz ardı edilerek eksik incelemeyle yazılı olduğu şekilde karar verilmiş olması isabetsiz olup, temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulüyle hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2016/9537 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/284114600)
 
 Mahkemece, davanın kabulüne, bilirkişi raporunda (B) harfi işaretli 552,09 m2 bölümün tapu kaydının iptali ile eylemli orman niteliğiyle Hazine adına tesciline karar verilmiş, hüküm davacı ... Yönetimi ve müdahil Hazine tarafından temyiz edilmiştir.
 
@@ -179,6 +207,8 @@ O halde, mahkemece taşınmazın kısmen ya da tamamen eylemli orman olup olmad�
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı ... Yönetimi ve müdahil Hazinenin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2016/6192 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/231823800)
 
 Davacı ... Yönetimi, dava konusu taşınmazın eylemli orman olduğu ve 2/B parsel sınır noktalarının yanlış aplike edildiği iddiasıyla, tespitin ve tutanağın beyanlar hanesindeki şerhlerin iptali ile taşınmazın orman niteliğiyle ... adına tescili istemiyle dava açmıştır.
 
@@ -194,12 +224,16 @@ silinmesine karar verilmemiş olması doğru değil ise de, bu husus hükmün bo
 
 ## Yargıtay 16. HD 2016/6182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/227432800)
+
 Kullanım kadastrosu sırasında ... Mahallesi çalışma alanında bulunan 132 ada 2 parsel sayılı 380.63 metrekare yüzölçümündeki taşınmaz, kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı, tamamının eylemli orman olduğu ve ... ve müştereklerinin fiili kullanımında bulunduğu şerhi yazılarak ağaçlık vasfıyla Hazine adına tespit edilmiştir. Davacı ..., çekişmeli taşınmaz ve yanında bulunan taşınmazın kendi fiili kullanımında bulunduğu, davacı ... taşınmazın güneyinde bulunan taşınmazın kendi fiili kullanımında bulunduğu, davacı Orman İdaresi vekili çekişmeli taşınmazın eylemli orman olduğu, niteliğinin ağaçlık olması gerektiği ve kullanıcı adlarının tutanaktan silinmesi gerektiği iddiasına dayanarak ayrı ayrı dava açmıştır.
 Mahkemece davaların birleştirilmesi sureti ile yapılan yargılama sonunda davacılar ... ve .... tarafından açılan davalar yönünden mahkemenin görevsizliğine, davacı Orman İdaresinin davasının reddine, dosya kesinleştiğinde dosya aslının Tapu Sicil Müdürlüğüne devrine, dosyanın bir örneğinin istem halinde Asliye Hukuk Mahkemesine gönderilmesine karar verilmiş; hüküm, davacı ... vekili ve davacı Orman İdaresi vekili tarafından temyiz edilmiştir.
 
 Dosya içeriğine, kararın dayandığı delillerle yasaya uygun gerektirici nedenlere, delillerin takdirinde bir isabetsizlik bulunmamasına göre sair temyiz itirazları yerinde değildir. Ancak; kadastro hakimi doğru, gerçeğe uygun ve infaz sırasında tereddüt uyandırmayacak şekilde sicil oluşturmakla yükümlüdür. Sicil oluşturulurken taşınmazın tamamının veya bir bölümünün kim veya kimler adına hangi hisseler oranında tescil edileceğinin kararın hüküm fıkrasında açıkça belirtilmesi gerekir. Mahkemece taşınmaz hakkında sicil oluşturulmaması usul ve yasaya aykırı olup bozma nedeni ise de; bu hususun düzeltilmesi yeniden yargılama yapmayı gerektirmediğinden kararın hüküm fıkrasının 2 numaralı bendinin sonuna “taşınmazın tespit gibi tapuya tesciline” ibareleri yazılmak suretiyle düzeltilmesine ve hükmün DÜZELTİLMİŞ bu şekli ile ONANMASINA …
 
 ## Yargıtay 20. HD 2016/4273 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/179844200)
 
 Davacı ..., 16/07/2012 tarihinde, taşınmazın ... ... mirasçılarının kullanımında olduğu iddiasıyla dava açmış, ... ..., 21/05/2014 tarihli dilekçesiyle, taşınmazın eylemli orman olması nedeniyle tutanağın nitelik ve beyanlar hanesinin iptali gerektiği iddiasıyla davaya katılmıştır.
 
@@ -210,6 +244,8 @@ Davacı ..., 16/07/2012 tarihinde, taşınmazın ... ... mirasçılarının kull
 beyanlar hanesinin iptaline ilişkin olduğu …
 
 ## Yargıtay 20. HD 2015/12132 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/398064700)
 
 Davacı ... Yönetimi, dava konusu taşınmazın eylemli orman olduğu ve 2/B parsel sınır noktaları yanlış aplike edildiği için parselin orman sınırları dışında kaldığı iddiasıyla, tespitin iptali ile taşınmazın orman niteliğiyle Hazine adına tescili, beyanlar hanesindeki şerhlerin silinmesi ve müdahalenin men'i istemiyle dava açmıştır.
 
@@ -222,6 +258,8 @@ Mahkemece yapılan yargılama sonucu davanın kısmen kabul kısmen reddi ile, d
 Ancak, davacı ... Yönetimi, çekişmeli taşınmazın beyanlar hanesindeki şerhlerinin silinmesini de istediği ve ormanların korunmasına ilişkin Anayasanın 169 ve 6831 sayılı Kanunun 93. maddeleri karşısında ormanlar üzerinde herhangi bir şerh konulamayacağı halde, mahkemece orman olduğu belirlenen bölümün tapu kaydı üzerindeki şerhlerin silinmesine karar verilmemiş olması doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple; hüküm fıkrasının bir numaralı bendinin (a) ile ayrılan paragrafında yer alan “kayıt ve tesciline” ibaresinden sonra gelmek üzere “bu bölümün tapu kaydının beyanlar hanesindeki 2/B şerhlerinin silinmesine” ibaresinin yazılması suretiyle düzeltilmesine ve hükmün 6100 sayılı Kanunun geçici 3. maddesi atfıyla HUMK'nın 438/7. maddesine göre düzeltilmiş bu şekliyle ONANMASINA 03/12/2015 günü oy birliği ile karar verildi.
 
 ## Yargıtay 20. HD 2015/11647 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/135267300)
 
 Davacı Orman Yönetimi 29/07/2010 tarihli dilekçesiyle, taşınmazın eylemli orman niteliğinde olduğu ve bu konuda şerh verilmesi gerektiği iddiasıyla dava açmıştır.
 

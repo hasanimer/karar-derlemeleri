@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 20. HD 2023/382 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/874255000)
+
 Davalılar vekili cevap dilekçesinde özetle; dava dilekçesinde belirtilen taşınmazlara Kooperatifin kullandığı kredilerden dolayı 1.derece ipotek konulduğunu, Kooperatif üyelerinden ...'in müvekkili bankadan kullandığı krediler ve kefili olduğu şirketlerden dolayı borçları bulunduğundan bu kişinin gayrimenkulünde ferdileşme bulunmadığından ayrı ipotek tesis edilmediğini bildirerek davanın reddine, karşı taraf aleyhine % 20' den aşağı olmamak kaydıyla kötüniyet tazminatı hükmedilmesine karar verilmesini istemiştir.
 
 …
@@ -41,6 +43,8 @@ Bu durumda; öncelikle dava dışı ... Yapı Kooperatifinin davalı banka ile a
 Davalı vekilinin istinaf itirazlarının KISMEN KABULÜ ile, İzmir 2. Asliye Ticaret Mahkemesi'nin 22/09/2020 tarihli 2020/162 Esas ve 2020/508 Karar sayılı kararının HMK 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2023/368 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/878456400)
 
 Asliye Ticaret Mahkemesi'nin 2014/610 E. sayılı dava dosyası ait rapor ve gerekçeli karar evrak incelendiğinde, ... tarafından tapu iptali ve tescil/tazminat istemli davalı kooperatif ile ... aleyhine açılan davada mahkemece tazminat talebinin kabulüne dair karar verilmiş olup 30.05.2009 tarihli belgenin dava ile ilgisi bulunmadığı anlaşılmıştır. ...'nin 2013/516 E. sayıda dava dosyasında düzenlenen bilirkişi raporunda 18 ve 24 nolu daireler için verilen 30.05.2009 tarihli ödeme belgesi değerlendirilmiştir. İstinafa konu iş bu davada ise kooperatifin 4 -11 -30 -32 -35 -39 nolu ortakları ve daire sahipleri hakkında düzenlenen belge olduğu nazara alındığında, her iki dava dosyasında dayanak kılınan 30.05.2009 tarihli belgelerin farklı olduğu anlaşılmıştır. Bakırköy 2. Asliye Ticaret Mahkemesi'nin 2013/541 Esas sayılı dava dosyasında ise ... (...) tarafından dava kooperatif aleyhine 11 numaralı bağımsız bölümün tapu iptali ve tescil istemli açılan davada mahkemece davaya dayanak teşkil eden 30.05. 2009 tarihli belge incelenmiştir.
 Anılan davada dosyada yer alan bilgi ve belgelerden Adli Tıp ve Belge İnceleme Uzmanı tarafından 19.08.2014 tarihli bilirkişi raporunda, üst kısmında kooperatif kaşesi olan 30.05.2009 tarihli belge aslında atılı imzalar ile kooperatif yönetim kurulu ..., ... ve ...’ın dosyada mevcut mukayese imzaları arasında tersim biçimi, işleklik derecesi, istif, eğim, doğrultu, hız, baskı derecesi ve alışkanlıklar bakımından uygunluklar ve benzerlikler saptandığından, inceleme konusu belge aslındaki imzaların imza sahiplerinin eli ürünü olduğu ve 20.11.2014 tarihli Adli Tıp Kurumu Başkanlığı Fizik İhtisas Dairesi Adli Belge İnceleme şube raporunda, inceleme konusu, çizgisiz beyaz kağıda bilgisayar ve ekipmanı ile düzenlenmiş 30.05.2009 tarihli kooperatif kaşesi basılmış belge üzerindeki söz konusu imzanın ...‘ın eli ürünü olduğu yönünde tespiti yapıldığı anlaşılmıştır. Mahkemece davanın kabulüne dair verilen kararın İstanbul BAM 17. Hukuk Dairesi.'nin 2020/2174 E. 2020/2056 K. sayılı ilamı ile istinaf talebinin reddine dair karar verilmiş ve bu kararın temyiz edilmesi üzerine Yargıtay 6. Hukuk Dairesi'nin 02.03.2022 tarih ve 2021/1235 E.
@@ -79,6 +83,8 @@ Esas sayılı dosyasının davacıları ile aynı protokolü imzalayan davalın�
 
 ## İstanbul BAM 45. HD 2023/103 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858221300)
+
 Takibe konu alacağın dayanağı olan 30/06/2018 tarihinde yapılan 2017 Hesap Yılı Olağan Genel Kurulu toplantısında alınan 14 no.lu karar "Yeni arsa alımı için mevcut üyelerden toplanacak hisse başı arsa ödeme tutarının toplamda 130.000,00 TL olmasına, mevcut üyelerin ödendikleri arsa payı bedellerini 31/07/2018 tarihine kadar 130.000,00 TL'ye tamamlamalarına, 18 red oyuna karşılık 166 kabul oyu ile oy çokluğu ile karar verildi. Ödemelerini zamanında yapmayan üyelere kanun ve ana sözleşmenin öngördüğü ihraç işlemlerinin ivedilikle uygulanması için Yönetim Kuruluna yetki verilmesine 18 red oyuna karşılık 166 kabul oyu ile oy çokluğu ile karar verildi" şeklindedir. Davalı tarafça cevap dilekçesinde Bakırköy 4. Asliye Ticaret Mahkemesi'nin 2018/228 E. sayılı dosyası ile genel kurul kararının iptali davası açıldığı ileri sürülmüş ise de; iptali talep edilen genel kurul kararlarının 21/05/2017 tarihli olduğu, işbu dava konusu genel kurul kararının ise yukarıda ifade edildiği gibi 30/06/2018 tarihinde yapılan 2017 Hesap Yılı Olağan Genel Kurulu toplantısında alınan 14 no.lu karar olup iptali yönünde dava açılmadığı anlaşılmaktadır.
 Davalının 19/04/2004 tarihinde kooperatife ortak olduğu, icra takibinin 23/10/2018 tarihinde başlatıldığı, itirazın iptali istemli eldeki davanın 16/08/2019 tarihinde açıldığı, yargılamanın devamı sırasında kooperatif yönetim kurulunun 08/12/2020 tarih 17 no.lu kararıyla kooperatif üyeliğinden ihracına karar verildiği, ihraç kararının Bakırköy ... Noterliği'nin 18/12/2020 tarih ... yevmiyeli no.lu ihtarnamesiyle 25/12/2020 tarihinde tebliğ edildiği anlaşılmaktadır. İhraç kararına karşı davalı tarafça iptal davası açılmadığından kesinleştiği sabittir. Somut olayda uyuşmazlık, icra takibinin başlatıldığı ve davanın açıldığı tarihte, kooperatif ortağı olduğu hususunda ihtilaf bulunmayan davalı hakkında, dava tarihinden sonra verilen ihraç kararının yargılama aşamasında kesinleşmesi nedeniyle, işbu dava yönünden davacının hukuki yararının olup olmadığı noktasında toplanmaktadır. SMMM ... ve Kooperatif Uzmanı ... tarafından düzenlenen kök ve ek raporda özetle;
 
@@ -87,6 +93,8 @@ Davalının 19/04/2004 tarihinde kooperatife ortak olduğu, icra takibinin 23/10
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin istinaf başvurusunun KABULÜ ile Bakırköy 3. Asliye Ticaret Mahkemesi'nin 2019/609 E. 2022/847 K. sayılı ve 13/09/2022 karar tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 13. HD 2023/102 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867217300)
 
 Dava; menfi tespit istemine ilişkindir.
 
@@ -98,6 +106,8 @@ Ankara 14.Asliye Ticaret Mahkemesi ise, Ankara 28. Asliye Hukuk Mahkemesinin 201
 
 ## İstanbul BAM 37. HD 2022/3186 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/844473300)
+
 Büyükgrup KYK olduğu görülmüştür.Davacının henüz hukuki olarak üyeliğinin tespit ve tesciline karar verilmemiş Sarayköy KYK ne üyeliğinin tespiti talebi de olduğu gerekçesi ile taşınmazın aynına ilişkin açılmış tapu iptal ve tescil olmadığı taktirde taşınmaz bedelinin tespit ve tahsiline dair açmış olduğu davada verilen yetkisizlik kararı 6100 sayılı HMK'nın 12. Maddesine aykırıdır. Dilekçelerdeki anlatımlardan bazı kooperatif üyelerinin Kadıköy 1. Atm 2007/745 Esas sayılı dosyasında 350 üyenin sarayköy koopertifine üye olduklarının tespitine dair dava açtıklarından bahsedilmektedir. İlgili mahkemece en fazla davacının S.S . Sarayköy KYK'ne karşı üyelik tespitine dair talebi yönünden tefrik kararı verilip bu talep yönünden yetkisizlik kararı verilmesi gerekirken tapu iptal ve tescil ve davacının tüm talepleri yönünden yetkisizlik kararı verilmesinin usule aykırı olduğu kanaatine varılmış mahkememizin karşı yetkisizliğine ..." gerekçesiyle yetkisizlik yönünde hüküm kurmuştur.HMK 14. maddesi “Bir şubenin işlemlerinden doğan davalarda, o şubenin bulunduğu yer mahkemesi de yetkilidir.
 Özel hukuk tüzel kişilerinin, ortaklık veya üyelik ilişkileriyle sınırlı olmak kaydıyla, bir ortağına veya üyesine karşı veya bir ortağın yahut üyenin bu sıfatla diğerlerine karşı açacakları davalar için, ilgili tüzel kişinin merkezinin bulunduğu yer mahkemesi kesin yetkilidir” hükmünü içermektedir. İlgili madde uyarınca kooperatif ile ortağı arasındaki uyuşmazlıklara bakmaya yetkili mahkeme kooperatif merkezinin bulunduğu yer mahkemesidir. Bu yetki kesin ve kamu düzenine ilişkindir. Dava, kooperatif ortaklığına bağlı olarak tapu iptali ve tescil, olmadığı taktirde tazminat ve üyeliğin tespiti istemine ilişkindir. İstem, taşınmazın doğrudan aynına ilişkin olmayıp, davacı ile davalı kooperatif arasındaki ortaklık ilişkisine dayanmaktadır. 6100 sayılı HMK'nun 14. ( HUMK'nun17.) maddesine göre kooperatif ile ortakları arasındaki açılacak davalarda kooperatifin bulunduğu yer mahkemesi kesin yetkilidir. Kooperatif ile ortakları arasındaki bu yetki kuralı kamu düzenine ilişkin olup mahkemece re'sen göz önüne alınır. Davacı ile üyelik ilişkisi bulunan davalı ...
 
@@ -105,10 +115,14 @@ Kooperatifin merkezinin Şişli/ İstanbul olduğu gözetildiğinde uyuşmazlı�
 
 ## İstanbul BAM 37. HD 2022/2758 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825239800)
+
 K A R A R Dava, davalı birliğin eski yönetim kurulu başkanı olan davacının huzur hakkı ve alacaklarının tahsili hususunda başlatılan icra takibine vaki itirazın İİK'nun 67.maddesi gereğince iptali ile takibin devamına ve icra inkar tazminatı istemine ilişkindir. Çatalca 1. Asliye Hukuk Mahkemesince, ".. Somut olayda, davacının birliğin yönetim kurulu başkanı olduğu dönemden birikmiş huzur hakkı ile davalı nezdinde gerçekleşen nakit işlemleri olduğu, bunun ticari defterlere de yansıdığı anlaşıldığı ve davanın ticaret kanunu ile kooperatifler kanununa dayandığı anlaşıldığı, bu sebeplerden dolayı görevli mahkemenin Asliye Ticaret Mahkemesi olduğu..." gerekçesiyle görevsizlik kararı verilmiştir. Bakırköy 1.
 Asliye Ticaret Mahkemesince ise, "... davalı birliğin üreticiler arasındaki dayanışmayı ve gönüllülük esasına dayalı işbirliğini esas alan, kazanç amacı taşımayan ve kar amacı gütmeyen bir tüzel kişilik şeklinde örgütlendiği, nitelik itibariyle derneklere benzer yapıda olduğu, kamu tüzel kişisi niteliğinde de sayılmayacağı, davalı birliğin amacının ticari bir teşekkül kurmak olmadığı, bu nedenle davalı birliğin mesleki destek amacıyla kurulmuş olduğu, ticari nitelikte olmadığı anlaşılmakla; Birliğin ticari teşekkül olmaması karşısında, 6100 sayılı Hukuk Muhakemeleri Kanununun "Görevin Belirlenmesi ve Niteliği" başlıklı 1. maddesinde, mahkemelerin görevinin ancak kanunla düzenleneceği ve göreve ilişkin kuralların kamu düzeninden olduğu belirlendiğinden bu hususun mahkemelerce yargılamanın her aşamasında kendiliğinden dikkate alınması gerektiği, davanın TTK'nun 4.maddesinde düzenlenen ticari nitelikte bir dava olmayıp, davalı hakkında açılan iş bu davanın HMK kapsamında genel yetkili mahkeme olan Asliye Hukuk Mahkemelerince görülmesi gereken bir dava olduğu..." gerekçesiyle karşı görevsizlik kararı verilmiştir.
 
 ## Kayseri BAM 6. HD 2022/2603 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839356300)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk derece mahkemesi tarafından yapılan yargılama sonucunda;
 "......Toplanan tüm deliller, dosya kapsamına uygun olarak kooperatif kayıtları üzerinde yapılan inceleme sonucu düzenlenen, mahkememizce de karar vermeye uygun bulunan bilirkişi rapor içeriği dikkate alındığında, davacı kooperatif tarafından 09/12/2018 tarihinde yapılan genel kurul toplantı tutanağının 4.maddesiyle 27/04/2014 tarihli genel kurulun 12.maddesi ile görüşülüp karara bağlanan kesin maliyetlerin kooperatifin ana sözleşmesinin 61.maddesi hükmü doğrultusunda endekslemesinin yapılmadığının tespit edilmesi sebebiyle çıkartılan konut kesin hesap maliyetlerinin iptal edilerek yeniden kooperatifin değişik ana sözleşmesinin 61.maddesine uygun olarak endeksleme yapılarak konut kesin maliyetlerinin çıkartılmasına karar verildiği, davacı kooperatifin sonradan rapor haline getirdiği kesin maliyet hesabını davalıya gönderdiği ve bu kesin maliyetin kesinleştiği, şeklen 61. maddedeki usule uyularak bir kesin maliyet yapıldığı, bununla birlikte yapılan kesin maliyet içeriğinin usule uygun olduğu, bu hesapta davalının da dahil olduğu kampanyadan yararlanan üyeler için bir hesap yapıldığı, bu hesabın da hakkaniyete uygun olduğu, davalıya tahsis edilen konutun, konut kesin hesap maliyet
@@ -155,11 +169,15 @@ Davacının istinaf başvuru talebinin KABULÜ ile; Konya ... Asliye Ticaret Mah
 
 ## Gaziantep BAM 4. HD 2022/1638 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812929200) ⚠ Bedesten künyesindeki karar tarihi (12.10.2022) metindeki hüküm tarihiyle (13.10.2022) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Dava, kooperatif kredi borcundan dolayı borçlu olmadığının tespiti davasıdır.
 
 Şanlıurfa 1. Asliye Hukuk Mahkemesince, Dava, Ortaklar Mülkiyetinde Proje uygulayan Kooperatiflerin Ortaklarından Alınacak Taahhütname ve Borçlanma sözleşmesidir" başlıklı ortaklar sözleşmesinden kaynaklanan icra takiplerine karşı açılan menfi tespit istemidir. 6335 sayılı Kanunun 2. maddesi ile 6102 sayılı Türk Ticaret Kanununun 5. Maddesinde yapılan değişiklikle Asliye Ticaret Mahkemesi ile Asliye Hukuk Mahkemeleri arasındaki ilişki görev ilişkisi olarak değiştirilmiş olup somut olayda ticari dava niteliğini haiz davaya Asliye Ticaret Mahkemesi tarafından bakılması gerektiğinden mahkemenin görevsizliğine, davanın Şanlıurfa Asliye Ticaret Mahkemesine gönderilmesine karar verildiği, kararın kesinleştiği görülmüştür.
 
 ## İstanbul BAM 17. HD 2022/1321 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830334800)
 
 Esas sayılı yazısına istinaden, Müdürlüğümüz 28/06/2006 tarih, ... yevmiye numaralı Cebri Satış işlemi ile ...'a satışı suretiyle terkin edilmiş olup, Tedbir Şerhi Terkini ile ilgili Müdürlüğümüz 28/06/2006 tarih, ... yevmiye numaralı Tescil istem belgesi ve Çatalca ... İcra Müdürlüğü'nün ... Esas sayılı yazısı örneği fotokopisi yazımız ekinde sunulmuştur. Tedbir Terkini ile ilgili başka bir evrak bulunmamaktadır." denildiği görülmüştür. Çatalca 1. Asliye Hukuk Mahkemesi'nin 2005/477 Esas sayılı dosyasının gönderme kararı sonucu davanın Bakırköy 7. Asliye Ticaret Mahkemesinin 2021/307 Esas sayılı dosyasında görüldüğü, Bakırköy 7. Asliye Ticaret Mahkemesinin 2021/307 Esas sayılı dosyasının yetkisizlik kararı sonucu davanın İstanbul 3. Asliye Ticaret Mahkemesi'nin 2022/408 Esas sayılı dosyasında görülmeye devam edildiği görülmüştür. Gaziosmanpaşa 1. Asliye Hukuk Mahkemesi'nin 07/07/2015 tarih ve 2010/751 Esas - 2015/468 Karar sayılı kararı ile "dava konusu İstanbul ili Çatalca ilçesi ... Köyü ... ada ... parsel sayılı ve ... ada ... parsel sayılı taşınmazlarda davalı ...
 Konut Yapı Kooperatifi adına kayıtlı hisselere ilişkin tapu kayıtlarının iptali ile iptal edilen hisselerin davacı ... adına tapuya kayıt ve tesciline," karar verildiği, hükmün 09/05/2019 tarihinde kesinleştiği anlaşılmıştır. 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 389 ve devamı maddelerinde ihtiyati tedbir düzenlenmiştir.

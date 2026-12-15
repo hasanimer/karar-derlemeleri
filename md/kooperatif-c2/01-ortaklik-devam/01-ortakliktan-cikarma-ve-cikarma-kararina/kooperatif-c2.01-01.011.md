@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2014/6812 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118949500)
+
 Davacı vekili, davalı kooperatif üyesi olan müvekkiline 57.000,00 TL aidat borcu ve gecikme cezası ödemesi için ihtarname gönderildiğini, daha sonra 58.000,00 TL anapara, 43.650,00 TL faiz olmak üzere toplam 101.650,00 TL'nin ödenmesi için ikinci ihtarname gönderildiğini, borcun ödenmemesi üzerine de müvekkilinin üyelikten ihraç edildiğini, yapılan işlemin yasaya aykırı olduğunu ileri sürerek, 01.12.2007 tarih ve 38 nolu yönetim kurulu ihraç kararı ile, 29.06.2008 tarihli genel kurul kararının 7. maddesinin iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı kooperatifin sonradan çekilen vekili, müvekkili kooperatifin muhasebecisi olan davacının yanında çalışan elamanları ... ve ...'ın herhangi bir ödemeleri olmaksızın ortak olarak kaydedildiğini, yönetim kurulunun iki ihtarına rağmen ödeme yapmayan davacının ortaklıktan ihraç edildiğini, bu kararın davacıya 13.12.2007 tarihinde tebliğ edildiğini, davanın üç aylık yasal süresinde açılmadığını, ihraç kararına itirazın genel kurula bildirilmediğini savunarak, davanın reddini istemiştir.
@@ -46,6 +48,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin
 
 ## Yargıtay 23. HD 2014/6304 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/117995800)
+
 Davacının birleşen davaya konu istemleri kooperatif ortaklığına bağlı olup, davacının kooperatif ortaklığından çıkarılmasına ilişkin kararın iptali isteminin kabulüne karar verilmesi ve bu kararın kesinleşmesi halinde, davacının üyeliğe bağlı istemleri ile ilgili aktif dava sıfatının varlığı belirlenecek, bundan sonra anılan istemin esası mahkemece incelenebilecektir. Hukuki yarar dava koşulu olup, mahkeme dava şartlarını re'sen incelemekle görevlidir. Hukuki yararın sadece dava tarihi itibariyle değil, dava devam ettiği sürece ve hükmün kesinleşmesine kadar devamı da gereklidir. Gerçekten de, ortaklık hak ve sıfatına bağlı olarak dava açan kişinin, şayet yargılama sırasında bu ortaklık sıfatı sona erecek olursa, artık davayı takip ve sonuçlandırmakta hukuki yararı kalmaz. Mahkemece, davacının ihraç kararının iptali istemiyle açtığı asıl davanın, tefrik edilerek ayrı bir esasa kaydedilmesi, sonuçlanarak kesinleşmesinin beklenmesi, bundan sonra birleşen davaya konu istemlerin incelenmesi gerekirdi. Ancak somut olayda, ihraç kararının iptaline ilişkin asıl davada verilen karar, davalı kooperatifçe temyiz edilmemekle kesinleştiğinden, bu husus bozma nedeni yapılmamıştır.
 
 …
@@ -53,6 +57,8 @@ Davacının birleşen davaya konu istemleri kooperatif ortaklığına bağlı ol
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, birleşen davada davacı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, temyiz itirazlarının kabulü ile hükmün, birleşen davada davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/6298 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/117745400)
 
 Davacı vekili, davalı kooperatifin 12.09.2009 tarihli genel kurul toplantısına, anasözleşmeye göre kooperatife üye olma koşullarını taşımayan bir kısım kişilerin katıldığını ve oy kullandığını ileri sürerek, anılan genel kurulun iptalini talep ve dava etmiştir.
 
@@ -73,6 +79,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin
 
 ## Yargıtay 23. HD 2014/6248 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/117655000)
+
 Mahkemece, iddia, savunma ve benimsenen bilirkişi raporuna göre; birleşen davada davalı H.. A..'den 29.11.2010 tarihinde üyeliğini devralan davacının aynı tarihli kooperatif yönetim kurulu kararıyla devir işleminin kabul edildiği, davalı H..
 
 …
@@ -86,6 +94,8 @@ Ancak, pay devri için resmi şekle bile gerek bulunmamaktadır. Her ne kadar ya
 SONUÇ: Yukarıda açıklanan nedenle asıl davada davalı kooperatif vekilinin temyiz itirazlarının reddi ile asıl davada hükmün gerekçesi kısmen değiştirilmek suretiyle ONANMASINA …
 
 ## Yargıtay 23. HD 2014/6247 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/117931900)
 
 Mahkemece, iddia, savunma benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, asıl davada davalı-karşı davada davacı H..
 
@@ -105,6 +115,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl davada dava
 
 ## Yargıtay 23. HD 2014/5849 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119458100)
+
 Mahkemece, iddia, savunma ve kısmen benimsenen bilirkişi raporuna göre, birleşen ihraç kararının iptali davası yönünden, davalı kooperatifin 11.05.2007 tarihli genel kurul toplantısında " aidatların oturan ve mülk sahiplerinden ayda 500,00 TL, dairesi olmayıp oturmayanlardan ayda 100,00 TL olarak alınmasına " karar verildiği, davacıların da ayrı ayrı üye olmaları sebebiyle kendilerine birer tane daire tahsis edildiğinin tarafların kabulünde olup ihtilafsız olduğu, 01.06.2009 tarihli ve 09.09.2009 tarihli bilirkişi raporlarında açıklandığı üzere, davacıların dairede oturmaları sebebiyle aylık 500,00 TL aidat ödemeleri gerektiği ve bu şekilde yapılan hesaplamaya göre, kooperatif tarafından gönderilen ihtarnamelerde belirtilen parasal yükümlülüklerin gerçeği yansıttığı, yasaya ve kooperatif anasözleşmesine uygun olduğu, davacılarca söz konusu kararın eşitlik ilkesine aykırı olduğunu iddia edilse de, 11.05.2007 tarihli genel kurul kararının iptali için herhangi bir dava açmadıkları ve kararın kendileri yönünden bağlayıcı olduğu, bu nedenle ihraç kararının yerinde olduğunun anlaşıldığı, asıl dava yönünden, davalı kooperatifin ferdileştirme sürecini tamamlamadığı ve tüzel kişiliğinin
 devam ettiği, bu itibarla, arsa sahibi, eski kooperatif yöneticisi ve yüklenici olan (davalı kooperatif dışındaki ) davalılara, davada husumet düşmediği, davalı kooperatif yönünden, ihraç kararının yerinde olduğu, kooperatiften ihraç edilen davacıların üyelik hakkına dayalı olarak talepte bulunamayacağı, kaldı ki, üyelikleri devam etse dahi, kooperatifin ferdileştirme sürecini tamamlamadığı, faaliyetinin devam ettiği ve alınan genel kurul kararlarının ( tahsise ilişkin ve aidatlara ilişkin ) iptali için bir dava açılmadığı ve geçerliliklerini koruduğu, kooperatife aidat borçları bulunduğu ve bu nedenle davanın reddi gerektiği belirtilerek, asıl ve birleşen davanın reddine karar verilmiştir.
 
@@ -117,6 +129,8 @@ Anasözleşmenin 14/2. maddesinde parasal yükümlülüklerini 30 gün geciktire
 SONUÇ: Yukarıda (2-a) numaralı bentte açıklanan nedenlerle, asıl davada davacılar vekilinin diğer temyiz itirazlarının reddine, (1-a) numaralı bentte açıklanan nedenlerle, birleşen davada davacılar vekilinin, (2-b) numaralı bentte açıklanan nedenlerle, asıl davada davacılar vekilinin temyiz itirazlarının kabulü ile hükmün asıl ve birleşen davada davacılar yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/5840 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119730300)
 
 Davacı vekili, müvekkillerinin davalı kooperatif üyesi olduğunu, davalı kooperatif yönetim kurulunun 20.07.2012 tarihli kararıyla, ikametlerini köyden taşımalarını gerekçe göstererek, kooperatif üyeliğinden çıkarılmalarına karar verdiğini, kararın noterlikçe kendilerine tebliğ edildiğini, müvekkillerinin de noter vasıtasıyla cevabi ihtarname ile karar içeriğine itiraz ettiklerini, müvekkillerinin mernis kayıtlarına göre birinci ikametgahlarının Hatipli köyü olduğunu, yönetim kurulunun üyeyi kooperatiften ihraç kararı verme yetkisi olmadığını, kooperatiften çıkarma yetkisinin genel kurula ait olduğunu ve bu yetkinin devredilemez nitelikte olduğunu ileri sürerek, 20.07.2012 tarihli ihraç kararının iptali ile fazlaya ilişkin hakları saklı kalmak kaydıyla her bir davacı için 3.000,00 TL maddi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini, talep ve dava etmiştir.
 
@@ -136,10 +150,14 @@ SONUÇ:Yukarda (1) numaralı bentte açıklanan nedenlerle, kararın BOZULMASINA
 
 ## Yargıtay 23. HD 2014/5730 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119538500)
+
 Somut olayda, asıl ve birleşen davalar, kooperatif aidatlarının tahsili için başlatılan icra takiplerine vaki itirazların iptali istemlerine ilişkin olup, asıl ve birleşen davalarda taraf vekilleri temyiz dilekçelerinde asıl ve birleşen tüm davalara ilişkin olarak temyiz itirazlarını ileri sürerek hem asıl dava hem de birleşen davalarda verilen hükümleri temyiz ettikleri halde her iki vekil de tek bir temyiz başvuru harcı yatırmıştır. Ayrıca davacı vekili, tek bir maktu temyiz karar harcı yatırmıştır. Oysa, 03.04.2012 tarihinde yürürlüğe giren Hukuk Muhakemeleri Kanunu Yönetmeliği'nin 48. maddesi uyarınca süresinde temyiz kaydı yapılmış ise de, asıl ve birleşen davada ayrı ayrı temyiz başvuru ve davacı yönünden her bir dosya için ayrı ayrı maktu temyiz karar harcı yatırılması gerekmektedir. Taraf vekillerince tek harç yatırılmış, birleşen davalar yönünden anılan harcın yatırıldığına ilişkin herhangi bir belgeye rastlanmamıştır.
 Birleşen davalar yönünden anılan harç yatırılmışsa buna ilişkin belgelerin eklenmesi, harçları yatırılmayan davalar yönünden anılan harçların yatırması için taraf vekillerine HUMK'nın 434/3. maddesi uyarınca muhtıra çıkarılması, sonucuna göre gerektiğinde aynı hüküm uyarınca mahkemece bir karar verilmesi, harçları yatan dava yönünden dosyanın temyiz incelemesi yapılmak üzere Dairemize gönderilmesi, …
 
 ## Yargıtay 23. HD 2014/5402 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119123800)
 
 Davacı vekili, davalı kooperatif üyesi olan müvekkilinin, parasal yükümlülüklerini yerine getirmediği gerekçesiyle ihraç edildiğini, ihraç kararına itirazın genel kurulca reddedildiğini, ihtarnamelerle talep edilen tutarın gerçek borcu yansıtmadığını, huzur hakkı alacağının davalı tarafça takas edilmediğini ve kazanılmış hakka aykırı şekilde gecikme zammı talep edildiğini ileri sürerek, yönetim kurulunun 20.07.2011 tarih ve 71 sayılı ihraç kararına itirazın reddine ilişkin kooperatif genel kurul kararının iptalini talep ve dava etmiştir.
 
@@ -159,6 +177,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin 
 
 ## Yargıtay 23. HD 2014/4671 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115612900)
+
 Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre; asıl davada davacılardan A.. M.., Y..
 
 …
@@ -168,6 +188,8 @@ Birleşen davalarda davacı olan E.. K.. ve Y.. K..’nın ihracına ilişkin ko
 SONUÇ: Yukarda açıklanan nedenlerle, kararın 5. sahifesinin (HÜKÜM) bölümünün, asıl davaya ilişkin olan 2. maddesinde yer alan, “mahkememizce karar verilmesine yer olmadığına” bölümünün çıkartılarak, yerine “reddine” ibaresinin eklenmesine, kararın 4. sahifesinde bulunan “kooperatiften ihraç edilip, ihracın kesinleşmesi” şeklindeki gerekçenin, “birleşen davalar davacıları Y.. K.. ve E.. K..’nın aidat ödeme yükümlülüğünü tam olarak yerine getirmedikleri” şeklinde değiştirilerek, hükmün düzeltilmiş ve gerekçesi değiştirilmiş haliyle ONANMASINA …
 
 ## Yargıtay 23. HD 2014/4516 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115586800)
 
 Davacılar vekili, davalı kooperatif üyesi olan müvekkillerinin 23.02.2012 tarih ve 30 sayılı yönetim kurulu kararıyla ihraç edildiklerini, kooperatifin faaliyet konusunun pamuk dışında narenciye, yağlı tohumlar, yaş sebze meyve ve mısır ürünleri de olduğu halde, kasıtlı olarak pamuk dışında hiçbir ürün alımı yapmadığını, çıkarma kararının kanun ve anasözleşmeye aykırı olduğunu ileri sürerek, müvekkillerinin ihraçlarına ilişkin kararın iptalini talep ve dava etmiştir.
 

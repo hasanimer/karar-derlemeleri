@@ -22,12 +22,16 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2021/2919 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/705239200)
+
 Yukarıdaki düzenlemeye göre ,kaçak kullanım ve bunun tekerrürü durumları cezaların uygulanması için yeterli olup, tekerrür halinde % 300 ceza uygulanması gerekli iken, mevzuata aykırı olarak bu ceza hesaplaması yönünden hükme esas alınan bilirkişi hesaplaması ve kanaatinin hatalı olduğu,esasen davanın niteliğine göre elektrik mühendisi bilirkişinin uzmanlık alanına giren bin konu olmadığından ,bilirkişi heyetinin de bu sebeple davaya uygun oluşturulmadığı anlaşılmıştır. Bu sebeplerle ,dosyada alınan 19/09/2016 tarihli bilirkişi kurulu raporu ,bilirkişi makine mühendisinin uzmanlığı ve gerekse alınan raporun yeterli teknik ve mevzuat değerlendirmesi içerdiği ,bu sebeple hükme esas alınmaya elverişli olduğu Dairemizce değerlendirilmekle, bu bilirkişi kurulu raporuna itibar edilmiştir.
 Anılan bilirkişi kurulu raporunda , dava konusu 08.07.2014 tarihli ... numaralı ve 462.450,86 TL bedelli ve ... numaralı ve 816.542,23 bedelli 2 adet faturanın olması |gereken değerleri yönünden yapılan inceleme ve hesaplamaya göre; - 07.12.2012 tarihinde tanzim edilen kaçak doğalgaz kullanımı tutanağına göre kullanılan kaçak doğalgazın bedeli: kıyas dönemi dava konusu faturada sehven 12.07.2012-12|02.2013 tarihleri arası olarak 215 gün alınmış daha sonra davalı mahkemeye sunduğu dilekçesi ile bunun 12.07.2012-12,12.2012 tarihleri arası 153 günü esas alarak faturayı doğrl olarak tahakkuk etmesi gereken kıyas miktarı 137.385 m3 yerine 37.767 m3 ve TL olarak 317.414 TL olarak düzeltmiştir.Yapılan hesaplama sonucunda;
 
 Kaçak doğalgaz miktarına göre bedeli 99.817,96 TL ,KDV ve %200 kaçak doğalgaz ceza bedeli toplamı 317.414,00TL olduğu, - 25,06.2014 tarihinde tanzim edilen kaçak doğalgaz kullanımı tutanağına göre kullanılan kaçak doğalgazın bedeli:Kıyas dönemi 27.01.2014-02.07.2014 tarihleri arası 156 gün için toplam 195.345,03 TL,Kaçak doğalgaz ceza bedeli % 300 oranına göre 586.035,09 TL ilavesiyle toplam 816,542,23 TL olduğu , davalının bu miktarlarda davacıdan alacaklı olduğu hesap ve görüşü bildirilmiştir.Yukarıda da açıklandığı üzere ,denetime elverişli ve hüküm kurmaya yeterli bu rapora itibar edilerek , davacının istinaf talebinin reddine,davalı taarfın istinaf talebinin ise yerinde görüldüğünden kabulüne ve istinaf konusu karar HMK 353/1-b-2 maddesi uyarınca kaldırılarak, yeniden esas hakkında aşağıda yazılı olduğu şekilde karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 3. HD 2021/2641 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/690323300)
 
 İcra müdürlüğünün ... esas sayılı takip dosyasında takibe itirazının iptaline, takibin 35.468,28 TL alacak üzerinden devamına, alacağa takip tarihinden itibaren %9,75 oranı geçmemek üzere değişen oranlarda avans faizi uygulanmasına, alacak likit ve hesaplanabilir olduğundan alacak miktarı üzerinden %20 icra inkar tazminatının davalıdan alınarak davacıya ödenmesine karar verilmiştir. Karara karşı davalı tarafça istinaf kanun yoluna başvurulmuştur.
 Davalı vekili istinaf başvurusunda özet olarak; müvekkili şirketin davaya konu iş makinesinde meydana gelen arıza nedeniyle davacı şirkete gittiğini, davacı tarafça meydana gelen arızanın giderileceğini, ücretinin ise sigorta tarafından karşılanacağını bildirdiğini, bunun üzerine davacı şirketin makinenin motorunu söktüğünü ve gömlek oturma ve silindir kapak kısmını kendi kusurları ile kırıp dökerek olduğundan fazla hasar meydana getirdiğini, daha sonra ise yenilenmesine dahi gerek olmayan birçok parça değiştirildiğini, davacının sürekli ve ısrarlı şekilde meydana gelen hasarları sigorta şirketinden karşılanacağını beyan etmesi üzerine birçok değişmemesi gerekmeyen hatta sağlam parçalar dahi değiştirildiğini, hatalı, eksik işlemler yapılıp, hayatın olağan akışına aykırı şekilde fatura kesilip müvekkile yansıtılmasının hukuka aykırı olduğunu, bilirkişinin iade faturalarının davacı şirket kayıtlarına işlenmediğini, davacının cari hesap ekstresindeki bakiye 35.468,28 TL alacaklı olduğundan bahisle rapor tanzim ettiğini, davaya konu makine üzerinden inceleme yapıldığında ve değişen parçalar yönünden bilirkişi incelemesi yapıldığında haklılıklarının ortaya çıkacağını, sadece davacıya
@@ -64,6 +68,8 @@ Bu halde, mahkemece AYM iptal kararı doğrultusunda belirlenen esaslara göre d
 
 ## İstanbul BAM 45. HD 2021/1278 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713516900)
+
 Dava, deprem nedeniyle DASK poliçesine dayanan tazminat istemine ilişkindir.
 
 …
@@ -83,6 +89,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 
 ## İstanbul BAM 13. HD 2021/876 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/663018900)
+
 2017/6475 K. ve 22.11.2017 Tarihli ilamı, Kurt Püren, İstanbul Barosu Dergisi Cilt: 86 Sayı:
 3 Yıl:2012, Soyer, Rekabet Yasağı, s.71)Yine aynı şekilde Rekabet yasağına aykırılıkta dikkat edilen zarar müspet zarar olup, işverenin işçinin rekabet yasağına aykırı davranması sebebiyle oluşan fiili zararını veya kazanç kaybını ifade etmekte olduğu, ancak bazı hallerde, işverenin zararını ispat etmesinin kolay olmaması veya söz konusu ihlalden daha sonrasında kazanç kaybının oluşması söz konusu olabilmekte olduğu, bu sebeple, işveren Sözleşme’de bir cezai şart bedeli belirleyebilme imkanına sahip olduğu, böylece, işveren sadece rekabet yasağının ihlal edildiğini ispat ederek gelecekteki muhtemel zararlarını da tazmin edebileceğini, (Muhammed Sulu, ‘’ Rekabet Yasağı Sözleşmeleri’’, MÜHF Hukuk Araştırmaları Dergisi, C.22) Mahkemenin ise bu hususu yanlış değerlendirmekte olduğunu, zira işverenin cezai şart bedelini aşan bir zararı meydana gelmişse, bu aşkın zararın talep edilebilmesi için, işverenin cezai şart bedeli ile karşılanamayan bir zararının olduğunu ispat etmesi gerektiğini, somut olay bakımından da talep edilen bedel, cezai şart bedeli olup, müvekkili şirket tarafından bu zararın somut olarak ispat edilmesine gerek olmadığını, Yerel mahkeme tarafından uyuşmazlık konusunda
 uzman olmayan bilirkişilerce düzenlenen rapor hükme esas alındığını, Somut olaydaki uyuşmazlık konusu, "Rekabet Yasağına" aykırılık dolayısıyla talep edilen cezai şart tutarına ilişkin olduğunu, dolayısıyla bilirkişi kurulu oluşturulurken işbu hususun göz önünde bulundurularak, rekabet yasağı alanında uzman bir bilirkişinin kurula dahil edilmesi gerekmekte olduğunu, ancak Yerel Mahkeme'nin konunun uzmanı değil ve fakat finans uzmanı bir bilirkişi tarafından düzenlenen raporu hükme esas alması hatalı olup bozmayı gerektirdiğini, ayrıca SMMM yerine Yeminli bir mali müşavirin belirlenerek kurula eklenmesi gerekmekte olduğunu, zira Hukuk Muhakemeleri Kanunu'nun "Bilirkişiye başvurulmasını gerektiren hâller" başlıklı 226.
@@ -95,6 +103,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 
 
 ## İstanbul BAM 12. HD 2021/791 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664928400)
+
 Somut olayda davalı taşıcılar tarafından emtianın taşınmak üzere teslimi anında ambalaj yetersizliği, yükleme ve istif hatasına ilişkin olarak CMR'nin 8. maddesi kapsamında her hangi bir çekince konulmamıştır. Öte yandan emtianın taşınması sırasında Türk ve Bulgaristan gümrük idarelerince yapılan kontrollerde araçtan tahliye edilerek geri yüklendiği, hasarın da özensiz yükleme sonucu meydana geldiği ileri sürülmüştür. Ancak bu hususta herhangi bir delil bulunmamaktadır. Bu durumda hasarın gümrükteki yükleme sonucunda meydana geldiği davalı taşıyıcılar tarafından ispatlanamamış olup, CMR’nin 17/1. maddesi uyarınca emtianın taşıma sırasında hasara uğramasından davalı taşıyıcıların sorumlu tutulması doğrudur. Kök bilirkişi raporunda dava konusu uyuşmazlıkta teknik ve özel bilgiye sahip olmayan bir bilirkişi görevlendirilmişse de, rapora itirazlar doğrultusunda bilirkişi heyetten çıkarılarak ek rapor alınmıştır.
 Davacı sigortacı tarafından yapılan ödemenin poliçe teminatı kapsamında bulunup bulunmadığı özel ve teknik bir bilgi gerektirmemekle değerlendirmenin hakim tarafından yapılabilecek olmasına göre, heyette sigortacı bilirkişi görevlendirilmemiş olması sonuca etkili olmadığı gibi raporu geçersizliğine gerekçe olarak da ileri sürülemez. Öte yandan uzmanlık alanları farklı olan iki bilirkişi görevlendirilmesi de HMK'nın 267. maddesine aykırı değildir. Bu nedenle davalılar vekillerinin bu yöndeki istinaf gerekçeleri yerinde değildir.Ziya ve hasar halinde tazminatın hesaplanmasına ilişkin CMR'nin 23. maddesine göre; emtianın kısmen veya tamamen kaybı halinde tazminat, emtianın taşınmak üzere teslim edildiği yer ve tarihteki değerine göre hesaplanır. Ancak kısmi kayıp halinde, sorumluluk miktarının tespitinde kaybedilen kısmın ağırlığına göre taşıyıcının sorumlu olduğu miktar belirlenmelidir. Bu durumda tazminat, eksik brüt ağırlığın kg başına 8,33 SDR tutarını aşamaz.
 
@@ -106,6 +116,8 @@ Diğer yandan hasara uğrayan emtia bedeli, 2.500-euro sovtaj indirimi sonucunda
 HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı ve davalılar vekillerinin istinaf başvurularının KABULÜNE; İstanbul Anadolu 4. Asliye Ticaret Mahkemesi'nin 08/11/2018 Tarih 2016/1209 Esas 2018/1072 Karar sayılı kararın HMK.'nın 353(1)b-2 gereği KALDIRILMASINA; "Davanın KISMEN KABULÜNE …
 
 ## İstanbul BAM 13. HD 2021/292 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643449600)
 
 Hem bilirkişi raporuna referans yaparak hükme esas alan hem de bilirkişinin kanaati ile tam ters bir sonuca varılarak müvekkili şirket defterlerine itibar edilmemesi kabul edilemeyeceği, bilirkişinin uzmanlık alanına dair yapmış olduğu bir tespitin mahkeme tarafından kabul edilmemesi halinde teknik olarak ayrıntılı sebebinin ortaya konulması gerekmekte olduğu, Gerekçeli kararda yazılı hususlar bilirkişi tarafından da tespit edilmiş olmasına karşın alacağın tespite engel olmadığı değerlendirilerek defterlerin müvekkili şirket lehine delil teşkil ettiği yazıldığı, bu nedenle ilk derece mahkemesince yeterli teknik açıklama yapılmadan defterlerin müvekkili aleyhine delil teşkil edeceği kanaati tarafımızca kabul edilmemekte olduğu, bilirkişi raporu ile davalıdan 45.731,48 TL alacağın varlığı ortaya çıkmış olup, birleşen dava hakkında kurulan kısmi kabul kararının kaldırılmasını talep ettiklerini, İlk derece mahkemesi tarafından taraf iddia ve de savunmalarının gerekçeli kararında tartışılmadığı; özellikle de ayıp ihbarının süresinde yapılmamasına dair savunma ve de beyanların neden dikkate alınmadığı tartışılmaksızın hüküm tesis edildiği, oluşa aykırı olarak davacı yanın tespiti ile
 dava süresi arasından 5 ay gibi bir zaman bulunmasına rağmen;”,,,kumaş ayıplarının gizli ayıp niteliğinde olduğu, müşteri memnuniyetsizliği üzerine vakit kaybetmeden gerekli laboratuvarlarda tetkikler yapılarak iş bu davanın açıldığı
@@ -122,6 +134,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1- Asıl davada davalı- birleşen da
 
 ## İstanbul BAM 9. HD 2020/3764 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/608826400)
+
 Dava, ölümlü trafik kazasından kaynaklanan manevi tazminat istemine ilişkin olup, istinaf açısından uyuşmazlık konusu; HMK'nın 355.
 
 …
@@ -133,6 +147,8 @@ Türk Borçlar Kanunu'nun 53. maddesi gereğince, hukuk hakimi ceza hakiminin te
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2020/3533 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/592313500)
 
 Dava, ölümlü trafik kazasından kaynaklanan destekten yoksun kalma tazminatı istemine ilişkindir.
 
@@ -146,6 +162,8 @@ Dosya kapsamından davalı vekilinin SGK'dan davacıya rücuya tabi gelir bağla
 KARAR: Gerekçesi yukarıda açıklandığı üzere :1-Davalı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2020/2332 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620554200)
 
 G E R E K Ç E :Davacı tarafça müvekkilinin daha önce birçok camide yaptığı, “fevkalade müzeyyen” sınıfından “papatya ve rumi desenli matkaplı üç iplik” adlı eserinin davalılarca taklit edilerek haksız rekabet oluşturduklarını ileri sürmüş ve asıl davada tecavüzün meni ve ref'ini, birleşen davada ise maddi ve manevi tazminat talep etmiştir. Davalılar tarafından hem asıl davada hemde birleşen davada karşı davalar açarak, maddi ve manevi tazminat ile yoksun kalınan kar talebinde bulunmuşlardır. Mahkemece hem asıl ve birleşen davaların hem de karşı davaların reddine karar verilmiştir.Asıl ve birleşen davada davacı vekilinin istinaf başvurusunda bulunduğu, mahkemece alınan son raporda bilirkişilerin uzmanlık alanlarının dosya kapsamına uygun olmadığını, revzeni menkuş sanatı konusunda uzman bilirkişi atanması gerektiğini ileri sürdüğü görülmüş, gerçekten de 15.2.2016 tarihli raporu hazırlayan bilirkişilerin uzmanlık alanlarının somut uyuşmazlık yönünden yeterli olmadığı gibi, davacı çalışmalarının, eser niteliğinde bulunup bulunmadığı, hususiyet taşıyıp taşımadığı konusunda yeterli inceleme içermediği hükme esas alınamayacağı kanaatine varılmıştır.
 Mahkemenin gerekçeli kararında da, son alınan 15.02.2016 tarihli raporun değil, 21.2.2012 tarihli ilk rapor ve taraflar arasında yargılaması yapılan İstanbul 4. FSHHM'nin dosya içeriğinin hükme esas alındığı anlaşılmıştır. Dosya kapsamında alınan 21.2.2012 tarihli ilk rapor ve 21.04.2014 tarihli ikinci rapor ile bu rapora ek 27.10.2014 tarihli raporda bilirkişiler, davacının birbirine çok benzeyen hatta çoğunda aynı olan tasarımlarının eser niteliğinde olmayıp geleneksel, anonim çalışmalar olduğunu, ayrıca tasarımlarda kendine özgünlük diyebileceğimiz, yapanın uslubunu belli eden formlar veya kompozisyonlarını göremediklerini, ürünlerin "eser sahibinin özelliğini taşıması" ilkesinden ziyade geleneksel sanatlarımızın replikaları (bir tasarımın kendisi örnek alınarak veya belgelerine ulaşılarak tekrar yapılması) olarak algılandığını beyan etmişlerdir."Güzel Sanat Eserleri" başlıklı, FSEK 4/4. Maddesinde, estetik değere sahip olması koşuluyla, süsleme sanatı ürünlerinin, güzel sanat eseri olarak korunabileceği düzenlenmiştir.

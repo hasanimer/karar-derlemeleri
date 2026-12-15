@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2012/2319 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/526079400)
+
 Davacı vekili, boşanma dava dilekçesinde evlilik birliği içinde edinilen vekil edeninin çalışma karşılığı geliriyle katkıda bulunduğu Adana’daki meskenin davalı üzerine tescil edildiğini açıklayarak katkı payı alacağına hükmedilmesine; birleştirilen Adana 4.Aile Mahkemesinin 2008/92 Esas sayılı dava dilekçesinde evlilik birliği içinde edinilen 5776 ada 3 parselde 18 numaralı bağımsız bölüme (boşanma dava dilekçesinde de belirtilen aynı taşınmaza) ilişkin bedelin daha önce üye olunan Konya’daki kooperatif hissesinin satış parası, maaş gelirleri ve vekil edeninin altınlarıyla ödendiğini ifade ederek öncelikle davalı üzerindeki tapu kaydının ½ hissesinin iptali ile vekil edeni adına tesciline, olmadığı takdirde karşılığı bedelin faiziyle tahsiline karar verilmesini istemiş, birleşen dava 40.000 TL'den harçlandırılmıştır. Davacı vekili birleştirilen Eskişehir 2.
 
 …
@@ -41,6 +43,8 @@ Yukarıda açıklanan nedenlerle davacı ve davalı vekilinin temyiz itirazları
 
 ## Yargıtay 20. HD 2012/1880 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571799100)
+
 Davacı Hazine, 09.01.1998 havale tarihli dilekçesi ile, ... 1038 ada 50 sayılı parselin 3116 sayılı Yasa hükümlerine göre yapılıp kesinleşen devlet ormanı sınırları içindeyken yine 1988 yılında yapılıp kesinleşen 6831 sayılı Yasanın 2/B uygulamasıyla Hazine adına orman sınırları dışına çıkarıldığı, davalı adına olan tapu kaydının iptali ile Hazine adına tescili iddiasıyla dava açmıştır. Mahkemece, daha önce Hazine tarafından aynı parsel için açılan tapu iptal tescil davasının kabulüne ilişkin Üsküdar asliye 5.
 
 …
@@ -52,6 +56,8 @@ Yörede genel arazi kadastro işlemi 28/09/1957 tarihinde yapılmış, dava konu
 İncelenen dosya kapsamı kararın dayandığı gerekçe ve Hazine tarafından, çekişmeli ... 1038 ada 50 sayılı parselin kesinleşmiş 2/B uygulamasıyla Hazine adına orman sınırları dışına çıkarılan yerlerden olduğu savıyla açılan davanın kabulüne ilişkin 30.04.2009 gün ve 2008/155-121 sayılı kararının onanmasına ilişkin daire kararının tebliğe çıkartılması ve sonrasında kararın kesinleştirilmesi sağlanacağı yerde …
 
 ## Yargıtay 7. HD 2012/1810 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100103700)
 
 Dava, terditli olarak açılmış inanç sözleşmesine dayalı tapu iptali ve tescil, olmadığı taktirde tapuda kayıtlı bağımsız bölümün mülkiyetinin tespiti istemine ilişkindir.
 
@@ -66,6 +72,8 @@ Hal böyle olunca mahkemece ispat yükü üzerinde olan davacı tarafın iddias�
 
 ## Yargıtay 15. HD 2012/1191 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761245000)
+
 Arsa payı devri karşılığı inşaat yapım sözleşmelerinin noterde düzenleme şeklinde yapılması zorunludur. Bu husus sözleşmeler için geçerlilik şartıdır. Dosyadaki sözleşme adi yazılı olarak yapılmışsa da, kooperatife tapu devrinin yapılmış olması ve inşaatın bitmiş bulunması dikkate alındığında sözleşme tarafları bağlayıcı nitelik kazanmıştır. İnşaatın yapıldığı arsanın tevhidden sonra 20353 ada, 17 parsel numarasını aldığı anlaşılmaktadır. Sözleşmede kararlaştırılan süre dikkate alındığında, ilk ruhsat tarihi 05.04.2001 olduğuna göre, inşaatın bitim tarihi 05.10.2005 olarak hesaplanmaktadır. Davacı arsa sahibine bu tarih itibariyle daire teslimi yapılmamışsa da, davanın açılmasından önce dairesinin teslim edildiği, davacı tarafından dairenin 15.11.2007 tarihinde kiraya verildiği anlaşılmaktadır. Davacı vekilinin keşif sırasındaki beyanı da bu doğrultudadır. Ancak dava tarihine kadar …
 
 …
@@ -74,11 +82,15 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının sair temyiz itira
 
 ## Yargıtay 15. HD 2012/1143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761527400)
+
 Adı geçenlerin temyiz itirazlarına gelince; bu davalılar kooperatifçe açılan tapu iptâl ve tescil davasında davalı olarak yer almışlar ve kendilerini de avukat vasıtasıyla temsil ettirmişlerdir. Bu durumda ret sebebiyle davalılar yararına takdir edilen 9.400,00 TL vekâlet ücretinin asıl davanın tüm davalıları lehine hükmedilmesi gerekirken sadece ... ve ... yararına takdir edilmiş olması doğru olmamış, kararın bu sebeple bozulması gerekmiş ise de; düşülen bu hatanın giderilmesi yeniden yargılama yapılmasına ihtiyaç göstermediğinden HUMK’nın 438/VII. maddesi uyarınca kararın düzeltilerek onanması uygun bulunmuştur.
 
 SONUÇ:Yukarıda açıklanan sebeplerle davalılar ..., ... ve ...’ın temyiz itirazlarının kabulü ile; hüküm fıkrasının 1. fıkra üçüncü paragrafında yer alan “...'e verilmesine” ibaresinin karardan çıkartılarak, yerine “ile ..., ... ve ...’ya verilmesine” ibaresinin yazılmasına; hükmün değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 8. HD 2012/850 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/523793300)
 
 Davacı ... vekili, evlilik birliği içinde edinilen Eskişehir’de 10494 parsel sayılı tarla, Seferihisar’da 102 ada 32 parselde 6 numaralı bağımsız bölüm, Bornova’da 488 ada 20 parsel ile 3888 ada 2 parselde 29 numaralı dükkanın davalı adına tescil edildiğini, taşınmazların alımına vekil edeninin çalışarak katkıda bulunduğunu açıklayarak, bankada mevcut mevduat ve taşınmazların ½ değerleri karşılığı 150.000 TL'nin dava tarihinden itibaren faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -91,6 +103,8 @@ Uyuşmazlık konusu Seferihisar’da 102 ada 32 parselde bulunan 6 numaralı dub
 Yukarıda açıklanan nedenlerle davacı vekili ile davalı vekilinin temyiz itirazlarının kabulü ile usul ve yasa hükümlerine uygun bulunmayan hükmün 488 ada 20 parselin üzerinde bulunan binanın tadilatına, 3888 ada 2 ve 102 ada 32 parsele ilişkin bölümlerinin 6100 sayılı HMK.nun Geçici 3.maddesi yollamasıyla 1086 sayılı HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/452 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527981800)
 
 Davacı vekili, müvekkilinin davalı kooperatifin ortağı iken 15.04.2001 tarihli yönetim kurulu kararı ile ihraç edildiğini, talep edildiği halde çıkma payının hala ödenmediğini ileri sürerek, 4.633,50 TL alacağın temerrüt tarihinden itibaren faiziyle birlikte tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -107,6 +121,8 @@ Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına gör
 SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/446 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/527970400)
 
 Davacı vekili, dava dışı ...'a ait hisseyi devralan müvekkilinin kooperatif üyeliğinin mahkemece tespit edildiğini, davalı kooperatifin bireysel mülkiyete geçtiğini ileri sürerek, davalı kooperatif adına kayıtlı 6 numaralı bağımsız bölümün davacı adına tesciline karar verilmesini talep ve dava etmiştir.
 
@@ -126,6 +142,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle hükmün, BOZULMAS
 
 ## Yargıtay 10. HD 2012/344 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/609840400)
+
 Davacı, 2926 sayılı Yasa kapsamında ....sigortalılığının tespitine ve prim borçlarının taksitlendirilmesi gerektiğinin tespitine karar verilmesini istemiştir.
 
 Mahkemece, bozmaya uyularak, ilamında belirtildiği şekilde davanın kabulüne karar verilmiştir.
@@ -140,6 +158,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle, temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2011/15582 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/823523200)
+
 Davacı ... Kooperatifi 31.12.2009 tarihli dilekçesiyle ... ... köyü 9248 ada 1 sayılı parseli tapu kaydına güvenerek satın aldığı, tapu kaydında orman ile ilgisi olduğuna ilişkin bir şerh bulunmadığı halde, Hazine tarafından taşınmazın öncesinin orman sayılan yerlerden olduğu, tapu kaydının iptali ve Hazine adına tescili istemiyle açılan davanın kabulüne, parselin tapu kaydını iptaline ve bu nitelikle davacı adına tesciline ilişkin ... 5.
 
 …
@@ -151,6 +171,8 @@ Arsa niteliğinde ve 8889 m2 yüzölçümünde, tapuda davalı kooperatif adına
 SONUÇ: Yukarıda açıklanan nedenlerle; Hazinenin temyiz itirazlarını kabulü ile hükmün BOZULMASINA 22.12.2011 günü oybirliği ile karar verildi.
 
 ## Yargıtay 21. HD 2011/13277 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/833467700)
 
 Davacı, ilk prim kesintisinin yapıldığı aybaşından itibaren tarım ... sigortalısı olduğunun tesbitiyle,6111 sayılı Yasadan yararlanma hakkının saklı tutulmasına karar verilmesini istemiştir.
 
@@ -167,6 +189,8 @@ Mahkemece kısmen kabul kararı verilerek davacının 01.06.1996-31.12.2005 tari
 SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 1. HD 2011/12909 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919266900)
 
 Davacı, kayden kooperatife ait 973 ve 3733 parsel sayılı taşınmazların usulsüz işlemler sonucu atanan tasfiye memuru aracılığıyla eski tasfiye kurulu üyesi ... ...'in kurucusu olduğu ... ... A.Ş.'ne devri sağlanmak amacıyla ara malik davalı ...'ye danışıklı olarak temlik edildiğini, işlemlerin yok hükmünde olduğunu ileri sürerek tapu kayıtlarının iptali ile kooperatif adına tesciline karar verilmesini istemiştir.
 
@@ -192,6 +216,8 @@ Somut olayda; dava konusu taşınmazlardan 3733 nolu kadastral parselin 12.10.20
 
 ## Yargıtay 1. HD 2011/12312 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/477917700)
+
 Davacılar, miras bırakanları Mehmet ...'in 285 ve 296 parsel sayılı taşınmazlardaki paylarını kız çocuklarından mal kaçırmak amacıyla davalı oğulları ve torunları tarafından kurulan davalı kooperatife satış suretiyle muvazaalı temlik ettiğini ileri sürerek, satışın iptali, birleşen dava ile de miras payları oranında tescil isteğinde bulunmuşlardır.
 
 Davalılar, iddiaların yersiz olduğunu, taşınmazların bedeli karşılığı satın alındığını bildirip davanın reddini savunmuşlardır.
@@ -206,6 +232,8 @@ Anılan bu husus yeniden yargılamayı gerekli kılmadığından hüküm fıkras
 
 ## Yargıtay 21. HD 2011/10736 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/835635800)
+
 Davacı, 1.10.1986- 30.8.2000 tarihleri arasında tarım ... sigortalısı olduğunun tesbitine ve 1.7.2010 tarihinden itibaren yaşlılık aylığı almaya hak kazandığının tespitine karar verilmesini istemiştir.
 
 …
@@ -218,6 +246,8 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 14. HD 2011/10583 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761064300)
+
 Diğer taraftan, mahkemenin doğru olarak saptadığı üzere Yargıtay denetiminden geçerek kesinleşen tapu iptali ve tescil davası sonucu Türk Medeni Kanununun 705.maddesinin 2.fıkrasına göre, taşınmaz mülkiyetinin davalı ...’den çıkarak arsa sahibi kooperatif adına tescilsiz kazanıldığın da kabulü gerekir. Dolayısıyla eldeki davada ... bakımından Türk Medeni Kanununun 1023. ve 1024.maddelerine göre bir araştırma yapılması da gerekmez.
 
 …
@@ -226,10 +256,14 @@ SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 15. HD 2011/8110 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660836300)
+
 Taraflar arasında 31.12.1996 tarihli asıl, 02.04.1997 ve 24.02.1999 tarihli ek sözleşmeler ile kat karşılığı inşaat yapımı kararlaştırılmıştır. Sözleşmelere konu olan taşınmazlar tapuda davalı kooperatif adına kayıtlı olan ... ili ... ilçesi ...mahallesi mevkiinde kâin 720 Ada 41, 6570 Ada 1 ve 720 Ada 126 parsel nolu taşınmazlardır. Sözü edilen bu taşınmazlar ifraz ve tevhit sebebiyle kapatılmış 1923 Ada 1 parsel ve 6570 Ada 9 parsel olarak davalı kooperatif adına kat irtifakı tesis edilerek tescil edilmiştir. Mahkemece tapu iptâli ve tescil kararı verilirken sadece sözleşmeye konu olan taşınmazlardan sözedilmesi ve ifraz-tevhid sonucu oluşan taşınmazların hangileri olduğu belirtilmeksizin taşınmazda 49,65 dairelik arsa payının davalı kooperatif adına olan tapu kaydının iptâli ile davacı kooperatif adına tapuya kayıt ve tesciline karar verilmesi infazı kabil olmayan bir karar niteliğindedir. Hüküm fıkrasında infazı kabil olacak şekilde hüküm oluşturulması HMK'nın 297. maddesi hükmü gereğidir.
 Bu itibarla hüküm fıkrasında tevhidle oluşan taşınmazların ada ve parsel numaraları açıkca zikredilerek ve davacı kooperatif adına tesciline karar verilen 49,65 adet dairenin hangi parselde yer aldığı, tescil edilen bağımsız bölümlerin numaraları ve arsa payları da gösterilmek suretiyle, infazı kabil olacak şekilde hüküm kurulması gerekirken bu husus nazara alınmayarak yazılı şekilde karar verilmesi doğru olmamış, kararın bozulması gerekmiştir.SONUÇ:
 
 ## Yargıtay 15. HD 2011/7676 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665026700)
 
 Dosyada bulunan ... İli ... Mahallesi 1126 ada 2 parsel numaralı taşınmazın tapuda paylı olarak davacı arsa sahibi mirasçıları ile arsa sahibi tarafından pay satılan ... adına kayıtlı olduğu görülmektedir. Mahkemece bu dosyayla birleştirilmesine karar verilen ... 2. Asliye Hukuk Mahkemesi'nin 2009/8 E. sayılı dosyası yönünden 733/1046 payın arsa sahibi mirasçıları adına olan tapu kaydının iptâli ile yüklenici kooperatif adına tesciline karar verilmiştir. Taşınmaz üzerinde kat irtifakının oluşturulmadığı anlaşılmaktadır. Davalı birleşen davanın davacısı yüklenici kooperatif adına pay tescili kararı verilmeden önce, parsel üzerinde yaptırılan inşaatın tüm bağımsız bölümlerine ait arsa paylarının konunun uzmanı bilirkişiye hesaplattırılması, yükleniciye düşen bağımsız bölümlerle bağlantı kurulmak suretiyle pay toplamı üzerinden tescil kararı verilmesi gerekir. İleride oluşturulacak kat irtifakına esas olacak bağımsız bölümlerin arsa payları hesaplattırılmadan ve bağlantı kurulmadan yazılı şekilde tapu iptâli tescil kararı verilmesi de hatalı olmuştur.
 Ayrıca yüklenici kooperatifin dükkan ve dairelerin anahtar teslimi olarak teslimi yükümlenmiş olması iskân ruhsatı alınmasını da içerir. İskân ruhsatı alınmadığına göre, iskân ruhsatının alınması için arsa sahipleri tarafından yüklenici kooperatife vekâletname verilmediği takdirde, mahkemece kooperatife uygun süre ve yetki verilmesi iskân ruhsatı alındığı kooperatife düşen tüm bağımsız bölüm arsa payları toplamının tescil edilmesi, iskân ruhsatı alınmadığı takdirde iskân ruhsatı alınmasına yetecek bağımsız bölüm payının tescili isteminin red edilmesi gerekir.
@@ -237,6 +271,8 @@ Ayrıca yüklenici kooperatifin dükkan ve dairelerin anahtar teslimi olarak tes
 Mahkemece açıklanan kurallara uygun işlem yapılmamış ve sonucuna göre karar verilmemiş olması da bozma nedenidir. Kararın bu nedenlerle bozulması gerekmiştir.SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle arsa sahipleri ile yüklenici kooperatifin sair temyiz itirazlarının reddine, kararın 2. bent uyarınca taraflar, 3. bent uyarınca arsa sahipleri yararına BOZULMASINA …
 
 ## Yargıtay 21. HD 2011/7277 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830585300)
 
 Davacı, ilk kesinti tarihini takip eden aybaşından itibaren tarım ... sigortalısı olduğunun tesbitine karar verilmesini istemiştir.
 
@@ -254,6 +290,8 @@ Davacı tarafça yapılan 68.80 TL yargılama giderinin davanın kabul ve red g�
 
 ## Yargıtay 21. HD 2011/7272 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830552500)
+
 Davacı, Ilk kesinti tarihini takip eden aybaşından itibaren tarım ... sigortalısı olduğunun tespitine karar verilmesini istemiştir.
 
 …
@@ -268,6 +306,8 @@ Davacı tarafça yapılan 68.80-TL yargılama giderinin davalıdan alınarak dav
 
 ## Yargıtay 21. HD 2011/7266 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830547400)
+
 Davacı, resen tespit edilecek tarihler arasında Tarım ... sigortalısı olduğunun tespitine karar verilmesini istemiştir.
 
 …
@@ -279,6 +319,8 @@ Yapılan incelemede ilk tevkifat kesintisinin 21.4.1997 tarihinde yapıldığı,
 SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 16. HD 2011/7090 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785667000)
 
 Kadastro sırasında 105 ada 197 ve 198 parsel sayılı 8406.96 ve 9361.09 m2 yüzölçümündeki taşınmazlar, Asliye Hukuk Mahkemesinde dava konusu olduklarından söz edilerek malik haneleri açık bırakılmak suretiyle tespit edilmiştir. Davacı ... tarafından davalı ...Küçük Sanayi Sitesi Yapı Kooperatifi hakkında Asliye Hukuk Mahkemesinde açılan müdahalenin önlenmesi ve kal davası ile davalı tarafından karşı dava yoluyla açılan taşkın inşaat nedeniyle tescil davası, davaya konu olan parseller hakkında tutanak düzenlenmiş olması nedeniyle Kadastro Mahkemesine aktarılmıştır.
 Kadastro Mahkemesinde çekişmeli parsellerin tutanakları ile dava dosyası birleştirilerek yapılan yargılama sonunda davacı ...'ün davasının reddine, 105 ada 197 ve 198 parsel sayılı taşınmazların tespitlerinin iptaline, teknik bilirkişiler ... ve ...tarafından 12.8.2010 tarihinde düzenlenen rapor ve krokide (A) harfi ile gösterilen mavi düz hat ile çevrili, 3127.97 metrekare yüzölçümündeki taşınmaz ile kırmızı renkli düz çizgi ile gösterilen 6233.12 metrekare yüzölçümündeki taşınmazın birleştirilerek toplam 9361.09 metrekare yüzölçümü ile tarla vasfında 105 ada 198 parsel olarak...Küçük Sanayi Sitesi Yapı Kooparatifi adına tesciline, aynı raporda (B) harfi ile gösterilen 8406.96 metrekare yüzölçümündeki taşınmazın kagir iki katlı ev, kagir ev ve iki adet ahşap samanlık ve tarla niteliği ile 105 ada 197 parsel olarak davacı ... adına tesciline, kal davası ile, taşkın inşaata dayalı tescil davası yönünden mahkemenin görevsizliğine, dava dilekçelerinin görev yönünden reddine, karar kesinleştiğinde dosyanın talep halinde ... Asliye Hukuk Mahkemesine gönderilmesine karar verilmiş; hüküm, davacı-davalı ... tarafından temyiz edilmiştir.

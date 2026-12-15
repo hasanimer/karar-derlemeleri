@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2026/827 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203445500)
+
 Davacı vekilinin dava dilekçesinden özetle;
 Müvekkili şirket ile davalı banka arasında 17.11.2021 tarihli üye işyeri sözleşmesi bulunduğunu ve müvekkili şirketin davalı bankanın POS cihazını kullandığını, davalı tarafın müvekkili şirketin ... numaralı hesabından müvekkilinin bilgisi ve rızası olmaksızın 03.04.2024 tarihinde ''... vadesiz mevduat taahhüt komisyonu açıklaması ile 125.211,60 TL kestiğini, Müvekkilinin hesabından yapılan söz konusu kesintinin hukuka aykırı olduğundan, yapılan kesintinin davalı banka tarafından ticari avans faizi ile birlikte müvekkiline iadesinin sağlanmasını talep ettiklerini, müvekkili ve davalı banka arasındaki üye işyeri sözleşmesi maddeleri genel işlem koşulu niteliğinde olduğunu kesin hükümsüz olduğunu, vadesiz mevduat taahhüt komisyonu adı altında müvekkilinden kesinti yapılmasının mümkün olmadığını, zira müvekkili şirket ile davalı banka arasında imzalanan üye işyeri sözleşmesinde komisyon ücreti miktarı belirlenmediğini, Somut olayda da müvekkili ve davalı banka arasında komisyonsuz çalışma teamülü oluştuğunu, sözleşmenin imzalandığı tarihten bu yana, hiçbir zaman davalı banka tarafından böyle bir komisyon ücreti kesintisi yapılmadığını beyan ederek; davanın kabulü ile, müvekkili şirket
 hesabından 03.04.2024 tarihinde haksız şekilde yapılan 125.211,60 TL miktarındaki kesintinin, kesinti tarihinden itibaren işleyecek ticari avans faizi ile birlikte davalı taraftan alınarak müvekkili şirkete iadesini, yargılama gideri ve vekalet ücretinin karşı tarafa tahmiline karar verilmesini talep ve dava etmiştir.
@@ -57,6 +59,8 @@ davacıya karşı vefatın iş kazası olmadığı, işverenin kusurunun bulunma
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Adana BAM 17. HD 2026/790 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203060500)
 
 DAVALI VEKİLİ CEVAP DİLEKÇESİNDE ÖZETLE:
 
@@ -106,12 +110,16 @@ Mahkemece yapılan yargılama sırasında, bilirkişi heyetinden taraf ticari de
 
 ## İstanbul BAM 3. HD 2026/544 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196620200)
+
 Davanın KABULÜ ile; davalı tarafından, davacı aleyhine tanzim olunan ........ sayılı kaçak tespit tutanağı nedeniyle tahakkuk edilen 22/11/2021 son ödeme tarihli 108.995,35 TL tutarlı fatura ile 22/11/2021 son ödeme tarihli 174.123,49 TL tutarlı faturalar nedeniyle davacıdan tahsil edilen 295.667,80 TL’nin 20.000,00 TL’sine dava tarihi olan 28/07/2022 tarihinden itibaren; 275.667,80 TL’sine ıslah tarihi olan 22/01/2025 tarihinden itibaren işleyecek 3095 S.K.nun 2/2. maddesine göre ticari işlerde Merkez Bankası'nın kısa vadeli avanslar için uyguladığı avans faizi oranında temerrüt faizi ile birlikte davalıdan alınarak davacıya İADESİNE, karar verilmiştir.
 Karara karşı davalı tarafça istinaf kanun yoluna başvurulmuştur.Davalı vekili istinaf başvurusunda önceki iddialarını tekrarla birlikte özet olarak; kararın gerekçesiz olduğunu, davacı borcun tamamını ihtirazi kayıt koymaksızın ödemiş olup davanın reddi gerektiğini, hükme esas alınan bilirkişi ek raporuna itirazları değerlendirilmeksizin karar verildiğini, uzaktan okuma sistemi olan OSOS okuma tarihi dikkate alınarak 90 günlük olması gereken bu süre 9 gün olarak alındığını, ek tüketim tahakkuku yönünden herhangi bir hesaplama yapılmadığını, alacağın eksik hesaplandığını ileri sürerek kararın kaldırılmasını talep ve istinaf etmiştir. Dava; davalı tarafça tahakkuk ettirilen kaçak elektrik bedelleri nedeniyle menfi tespit ve istirdat taleplerine ilişkindir. Mahkemesince taraf delileri toplanarak bilirkişi incelemesi yaptırılmıştır.18.05.2023 tarihli Bilirkişi raporunda özetle; "...Kaçak kullanım süresi, 31.10.2021-09.11.2021 tarihleri arası 9 gün olarak hesaplanmıştır...Dosya kapsamına sunulan bilgiler incelendiğinde kaçak elektrik kullanım başlangıç tarihi kesin olarak tespit edilemediği için ek tüketim hesabı yapılmamıştır. ... Dosya kapsamındaki ........
 İnş. adına düzenlenmiş 09.11.2021 tarihli ...... seri numaralı Kaçak/Usulsüz Elektrik Tespit Tutanağında, İlgili mahalde yapılan kontrolde, sayaç R ve S fazlarına ait gerilimlerin ters bağlı olduğu ve bu sebepten dolayı sayacın (aktif) eksik kayıt yaptığı, akım trafoları sökülerek laboratuvara sevk edildiği açıklaması bulunduğu, Müdahale edilmiş sayaç üzerinden elektrik kullanımı durumunun kaçak elektrik enerjisi kullanımı olarak değerlendirildiği, 09.11.2021 Tarihli ...... seri numaralı kaçak elektrik tutanağı için tüketim bedelinin 10.721,00 TL olarak hesaplandığı tespit ve kanaatlerine ulaşılmıştır." şeklinde hesaplama yapılmıştır. 24.04.2024 tarihli raporda bilirkişi kurulu " Dosya kapsamındaki ... ........ adına düzenlenmiş 09.11.2021 tarihli ....... seri numaralı Kaçak/Usulsüz Elektrik Tespit Tutanağında, İlgili mahalde yapılan kontrolde, sayaç Rve S fazlarına ait gerilimlerin ters bağlı olduğu ve bu sebepten dolayı sayacın (aktif) eksik kayıt yaptığı, akım trafoları sökülerek laboratuvara sevk edildiği açıklaması bulunduğu, Ölçüm devresine müdahale edilmiş olup, sayaç üzerinden elektrik kullanımının doğru ölçülmesi engellenmiştir.
 Bu durum da kaçak elektrik enerjisi kullanımı olarak değerlendirilmiştir. 09.11.2021 Tarihli....... seri numaralı kaçak elektrik tutanağı için tüketim bedelinin 28.141,97 TL olarak hesaplanmıştır." şeklinde görüş bildirmiş, önceki rapordaki hesaplamayla farkın çalışma saati olarak 21 saat alınması gösterilmiştir. 30.05.2018 tarihli ''Elektrik Piyasası Tüketici Hizmetleri Yönetmeliği" nde;Kaçak ve Usulsüz Elektrik Enerjisi Tüketimi Kaçak elektrik enerjisi tüketimi halleri …
 
 ## Ankara BAM 27. HD 2026/500 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206837000)
 
 Davacı vekili özetle; taraflar arasında 13.08.2014 tarihli inşaat yapım sözleşmesi imzalandığını, müvekkilinin tarih ve numaraları yazılı 8 adet fatura düzenlediğini, fatura bedellerinin ödenmediğini, tahsili için başlatılan takibin davalının haksız itirazı sonucu durduğunu öne sürerek itirazın iptaline ile takibin devamına, inkar tazminatının tahsiline karar verilmesini talep etmiştir.
 
@@ -131,6 +139,8 @@ Davalı vekilinin istinaf başvurusunun HMK.'nın 353/1-b.1 maddesi gereğince e
 
 ## İstanbul BAM 45. HD 2026/450 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202082600)
+
 Bilirkişi raporuna yönelik sunulan itirazların değerlendirilmediği itirazı:Öncelikle belirtilmelidir ki, mahkemenin gerekçeli kararında dosyanın aktüerya bilirkişisi ve sigorta alanında nitelikli hesaplamalar uzmanı bilirkişi heyetine dosyanın tevdi edilerek 22.03.2021 tarihli raporun düzenlendiği belirtmiş ise de , gerek Uyap sisteminde ve gerekse dosyada fiziki olarak yapılan incelemede , dosyada 15.01.2021 tarihli bilirkişi teslim tutanağında bilirkişiler ... ve... isimlerinin yazılı olduğu, 10.02.2021 tarihli bilirkişi teslim tutanağında ise sadece...... isminin yazılı olduğu ve hükme esas alınan 22.03.2021 tarihli bilirkişi raporunun bilirkişilerden...... tarafından düzenlendiği anlaşılmaktadır. Bu nedenle, dosyada bilirkişi heyeti tarafından rapor düzenlendiği belirtilmiş ise de bu tespit hatalıdır.Davalı vekili tarafından 28.09.2021 tarihli celsede bilirkişi raporuna yönelik itirazlar ileri sürülmüş ise de, mahkeme tarafından oluşturulan kısa kararda yeniden rapor alınmasına gerek görülmediği belirtilerek yeniden rapor alınması yönündeki talebin reddine karar verilmiştir.
 Hükme esas alınan bilirkişi raporunda, yuvarlama ile 21.048,75 TL rakamına ulaşıldığı belirtilmiş ise de, yapılan hesaplamanın denetime elverişli olduğundan bahsedilemez. Öncelikle, dava dışı sigortalı ...-... Oraklığının yukarıda belirtilen Bakırköy 6.İş Mahkemesi ve dava dışı sigortalının ödeme yaptığı belirtilen icra takip dosyasının dosya arasına alınması gerekmektedir.Yukarıda yer alan eksiklikler ikmali ile vefat eden işçinin mirasçılarına ödenen tazminat miktarı ile dava dışı sigortalı ile davalının kusuruna denk gelen miktar şüpheye mahal bırakılmadan alanında uzman bilirkişi vasıtasıyla belirlenmelidir. Sadece dava dışı sigortalının yaptığı ödeme nazara alınarak bu oran üzerinden davalının %30 oranında sorumlu tutulması gerektiği yönündeki tespit ve hesaplama hatalıdır. İş bu nedenle, davalının bilirkişi raporuna yönelik itirazının reddine karar verilmesi de yerinde değildir. Mahkeme tarafından bilirkişi raporunda hesaplama hatası yapıldığı ve hatanın resen düzeltildiği belirtilmiştir.
 
@@ -139,6 +149,8 @@ Hükme esas alınan bilirkişi raporunda, yuvarlama ile 21.048,75 TL rakamına u
 Davalı vekilinin istinaf başvurusunun KABULÜ ile, İstanbul Anadolu 5 Asliye Ticaret Mahkemesi'nin 28/09/2021 tarihli ve 2017/1195 Esas - 2021/847 Karar sayılı kararının 6100 sayılı HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2026/252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191844400)
 
 Sigortası Genel Şartları A.3.2 maddesi kapsamında karşılığı olmamakla beraber, benzetilerek; bel kemiğinin belirgin bir eğilme nedeniyle hareketsizliği: %30 olduğu, kişideki kaybının benzetilerek oranlayarak (x1/2) %15 olduğu, her ne kadar 19/03/2018 tarihli bilirkişi heyeti raporunda, tam kaynamamış çene kırığı üzerinden ...Sigortası Genel Şartlarının 8/B maddesi kapsamında %12.5 oranında maluliyete karşılık geleceği belirtilmişse de, dosyada mevcut olay tarihli ve sonrasında düzenlenen tüm tıbbi evrakta kişinin çene kemiğinde kırık meydana geldiğine dair bir tıbbi kayıt bulunmadığı gibi, olay tarihli grafiler üzerinde Kurulumuzda yapılan incelemede de çene kemiğinde kırık tespit edilmediği, kişiye olay tarihinde ve akabinde yapılan muayene ve tetkiklerde saptanan, sol skapula, servikal-torakal-lomber vertebra, kot kırıkları ile dava konusu trafik kazası arasında tıbben illiyet bağı bulunduğu hususlarının tespit edildiği anlaşılmıştır.İlk Derece Mahkemesince verilen ilk kararda hükme esas alınan 17/10/2018 tarihli kök ve ek raporların davacı vekiline HMK 281. maddesi gereğince ihtarat içeren tebligat ile tebliğ edildiği halde davacı vekilinin süresi içerisinde rapora miktar ve
 hesaplama bakımından itiraz etmediği, bu rapordaki miktarlara göre bedel artırım dilekçesi sunduğu; bu durumda HMK'nın 281. maddesi çerçevesinde bilirkişi raporundaki hesaplama bakımından karşı taraf lehine usuli kazanılmış hak oluştuğu anlaşılmış olup, davalı vekilince güncel asgari ücret üzerinden tazminatın belirlendiği yönünden istinaf itirazı sunulmuş ise de, Mahkemenin kaldırma ilamından sonraki hükmünde, kaldırma kararından önceki ilk bilirkişi raporundaki hesaplamaya itibar edildiği ve davacının bu doğrultuda sunduğu 21/11/2019 tarihli ıslah dilekçesine göre karar verildiği görülmekle bu yöndeki istinaf itirazı yerinde görülmemiştir.
@@ -160,6 +172,8 @@ Mahkemece kaldırma kararından önceki depo emrinde, ... tarihli bilirkişi rap
 2-6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince ANTALYA 2. ASLİYE TİCARET MAHKEMESİ'nin 16/09/2025 tarih ve ... Esas ... Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2026/209 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193830500)
 
 Dava, yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 

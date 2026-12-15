@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2012/4964 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/550326600)
+
 Davacı vekili, müvekkilinin üyesi olduğu davalı kooperatiften 08.04.2009 tarihinde ayrılması sebebiyle o tarihe kadar yaptığı ödemelerin tahsili için girişilen takibin, haksız itiraz nedeniyle durduğunu ileri sürerek, itirazın iptaline, takibin devamına ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini istemiştir.
@@ -39,6 +41,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 17. HD 2012/4828 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788804700)
+
 Davacılar vekili, davalı tarafa ait araç sürücüsünün kusurlu hareketi ile meydana gelen kazada desteklerinin öldüğünü açıklayıp, fazlaya dair haklarını saklı tutarak davacı eş için 15.000 TL, çocuklar için 5.000'er TL maddi ve eş için 15.000 TL, çocuklar için 5.000'er TL manevi tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir. Davacılar vekili ıslah ile maddi tazminat talebi miktarı toplamını bilirkişi raporu doğrultusunda davacı eş Ayşe için 272,632,55 TL, Yusuf için 3.636,87 TL, Yunus için 48.960,89 TL, Kevser için 74.421,25 TL.den toplam 399.651,56 TL'ye yükseltmiştir.
 
 Davalılar vekilleri, davanın reddini savunmuştur.
@@ -52,6 +56,8 @@ HUMK’unun 275.(HMK266) maddesi gereği, Mahkeme, çözümü özel veya teknik 
 SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davalılar vekillerinin sair temyiz itirazlarının reddine , 2 numaralı bentte açıklanan nedenlerle davalı ... vekilinin, 3 ve 4 numaralı bentte açıklanan nedenle davalı ... ve Necla vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2012/4754 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048360900)
 
 Davacı vekili, müvekkilinin hortum bağlantı parçası başlıklı buluşunun TPE nezdinde TR 2001 03682 B tescil numarası ile kayıtlı olduğunu, buna karşılık davalının patente konu buluşu taklit ederek piyasaya sunduğunu, gönderilen ihtara rağmen davalının imalat ve satışının devam ettiğini, patente konu buluşun proje aşamasında davacı şirkette çalışan bazı personelin teknik bilgi, ticari sır ve Know-How ile birlikte şirketten ayrılarak davalı şirkete geçip çalışmaya başladığını, değişik iş dosyası üzerinden yapılan inceleme sonucunda patente tecavüzün tespit edildiğini, davalının ticari rekabeti kötüye kullandığını ve haksız kazanç elde ettiğini, bazı müşterilerin müvekkilinden mal alımını durdurduklarını, böylece davalının eyleminin aynı zamanda haksız rekabet de oluşturduğunu ileri sürerek, patent hakkına tecavüzlerinin durdurulmasını, tecavüz suretiyle üretilen, ithal edilen, satılan veya dağıtılan, ticari amaçla elde bulundurulan ürünlere, bunların üretiminde doğrudan kullanılan araçlara ve kalıplara el konularak imhasını, davalının haksız rekabetinin hükmen tespitine, bu haksız rekabetin önlenip yasaklanmasına ve neticesi olan maddi durumun ortadan kaldırılmasına ve hükmün ilanına
 karar verilmesini talep ve dava etmiştir.
@@ -70,6 +76,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı/karşı dav
 
 ## Yargıtay 15. HD 2012/4551 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766394200)
+
 Bu haliyle imalat açısından yanlar arasındaki uyuşmazlık eksik ve ayıplı imalatın bedelinden kaynaklanmaktadır. Mahkemece takdir olunan bedel ile bilirkişilerce saptanan bedeller arasında fahiş fark bulunmaktadır. Özel ve teknik bilgiyi gerektiren hususlarda hakim kendi bilgisiyle sonuca ulaşamaz. Dava açıldıktan sonra da inşaatta ayıplı imalatların ortaya çıktığı tespit edilmiştir. İşin tesliminden itibaren 1 yıl süre ile imalata garanti verilip ayıplı ve eksik imalatın giderilmesi taahhüt edildiğinden, mahkemece yeniden oluşturulacak bilirkişi heyetinden gerektiğinde mahallinde keşif yapılmak suretiyle eksik ve ayıplı imalat tutarı davadan sonra ortaya çıkan ayıplar da dahil saptanmalı, davacı alacağından düşülerek dava karara bağlanmalıdır.
 
 …
@@ -77,6 +85,8 @@ Bu haliyle imalat açısından yanlar arasındaki uyuşmazlık eksik ve ayıplı
 SONUÇ: Yukarıda açıklanan sebeplerle hükmün temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2012/4497 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788887400)
 
 Davacı vekili müvekkiline ait aracın davalıya kasko sigorta sözleşmesi ile sigortalandığını, sigorta şirketinin acentesinin poliçeyi teslim edeceği zaman ilk primin ödeneceğini beyan ettiğini, sigorta poliçesinin kendisine teslim edilmediğini, başka bir şirket ile sigorta sözleşmesi yapmak istediğinde, aracın davalı tarafından sigortalanmış olması nedeniyle bunun gerçekleşmediğini, bu sırada aracın tek taraflı trafik kazası sonucu hasarlandığını belirtip fazlaya dair hakları saklı kalmak üzere 10.000,00 TL hasar tutarının 01.08.2009 tarihinden itibaren işleyecek faiziyle birlikte davalıdan tahsiline karar verilmesini istemiş, 10.03.2011 havale tarihli ıslah dilekçesi ile talep sonucunu 17.000,00 TL’ye yükseltmiştir.
 
@@ -95,6 +105,8 @@ SONUÇ :Yukarıda (1) nolu bentte açıklanan nedenlerle taraf vekillerinin sair
 
 ## Yargıtay 19. HD 2012/3260 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804644700)
+
 Davacı vekili, taraflar arasında akdedilen kredi sözleşmesinden kaynaklanan alacaklarını tahsil için giriştikleri icra takibine davalıların haksız olarak itiraz ettiklerini iddia ederek itirazın iptaline ve icra inkar tazminatına hükmolunmasını talep ve dava etmiştir.
 
 Davalılar vekili cevabında, borç henüz muaccel olmadan icra takibine girişildiğini savunarak davanın reddini istemiştir.
@@ -106,6 +118,8 @@ HUMK'nun 275.maddesine göre, hakim çözümü özel veya teknik bir bilgiyi ger
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/3153 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537603400)
 
 Mahkemece, iddia, benimsenen bilirkişi raporları ve tüm dosya kapsamına göre, şirketin borca batık durumda olduğu ve sunulan iyileştirme projesinin ciddi ve inandırıcı bulunduğu, projenin uygulanması halinden şirketin borca batıklıktan kurtulabileceği gerekçesiyle iflasın ertelenmesine karar verilmiştir.
 
@@ -119,6 +133,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenle, müdahil ...’in te
 
 ## Yargıtay 23. HD 2012/2955 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537260700)
+
 Mahkemece, iddia ve benimsenen bilirkişi raporuna göre, şirket varlığının rayiç dikkate alınarak 1.162.142,-TL, borçlarının ise 1.190.260,-TL olduğu, karşılama oranının % 97’seviyesinde bulunduğu ve iflasın ertelenmesi ile şirketin borca batıklıktan kurtulabileceği gerekçesiyle iflasın ertelenmesine karar verilmiştir.
 
 …
@@ -130,6 +146,8 @@ Mahkemece, iddia ve benimsenen bilirkişi raporuna göre, şirket varlığının
 SONUÇ: Yukarıda (1) sayılı bentte açıklanan nedenle, istemci vekilinin talebinin reddine, (2) sayılı bentte açıklanan nedenle, hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/2367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/532982100)
 
 Mahkemece, iddia, benimsenen bilirkişi raporları ve tüm dosya kapsamına göre, istemcinin borca batık olduğu, iyi yönetim halinde iyileştirme projesinin hayata geçirilmesinin mümkün olduğu, yargılama aşamasında projenin bir kısım unsurlarının gerçekleştirildiği ve şirketin iyileşme ümidinin bulunduğu gerekçesiyle iflasın bir yıl süreyle ertelenmesine karar verilmiştir.
 
@@ -146,6 +164,8 @@ Dosyanın incelenmesinde aynı bilirkişi heyetinden bir kök, bir de ek raporun
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenle müdahil ... Tüketici Finansmanı AŞ. vekilinin temyiz isteminin süre yönünden reddine, diğer müdahillerin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2012/2223 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787773700)
 
 Davacı vekili, müvekkiline ait resmi aracın, davalı ... kullanımında iken, diğer davalıların maliki, sürücüsü ve trafik sigortacısı olduğu aracın çarpması sonucu hasarlandığını, araçtaki hasarın mahkeme aracılığı ile tespit edildiğini, kazanın meydana gelmesinde karşı araç sürücüsünün asli kusurlu, müvekkile ait araç sürücüsünün tali kusurlu olduğunu iddia ederek 28.600 TL tazminatın kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -166,6 +186,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 19. HD 2012/2082 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811401900)
+
 Davacı vekili müvekkili şirket ile davalı idare arasında DİSKİ Genel Müdürlüğü Tesislerinin Genel Güvenliğinin Sağlanması işinin ihale ile alınarak 30.01.2009 tarihinde 8 ay süreli sözleşme imzalandığını, müvekkilinin edimlerini ifa ettiği halde; davalı idarece, Sayıştay Başkanlığının 2009 yılı teftişi sonucuna göre, 25.08.2010 tarihinde 29.019.26 TL'nin 7 gün içinde ödenmesine ilişkin ihtar yazısı gönderdiğini ve hakkı olmadığı halde 20.09.2010 yılının aynı nitelikteki ihalesinin Ağustos ayı hakedişinden kesildiğini, işlemin hukuka aykırı olduğunu ileri sürerek yapılan kesintinin ticari faizi ile davalıdan tahsilini talep etmiştir.
 
 Davalı vekili yapılan kesintinin haklı ve yerinde olduğunu belirterek, davanın reddini istemiştir.
@@ -180,10 +202,14 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı yararına B
 
 ## Yargıtay 3. HD 2012/1407 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/623853100)
+
 Hükme esas alınan bilirkişi raporunda; "titreşimin motordan kaynaklandığı, giderilmesi için komple motor değişikliğinin yeterli olacağı, sorunun belirli bir kullanım sonrasında ortaya çıkmış imalat hatasına bağlı mekanik bir arızadan kaynaklandığı, kesin sebebin motor açılmadan belirlenemeyeceği, her halukarda kullanımdan kaynaklanmadığı, muhtemelen kep kırılması ya da çatlamasından kaynaklanan, mekanik kökenli ve komponent bazında imalat hatasına bağlı olduğu" belirtilmiştir. HUMK'nun 275.maddesine göre; bilirkişinin görevi özel ve teknik bir bilgiyi gerektiren konuda mahkemeye görüş bildirmek, hakimde olmayan, olması da beklenmeyen özel ve teknik bilgi eksikliğini gidermektir.Arızanın nedeninin tespiti bakımından bilirkişi tarafından verilen bilgi yeterli olmayıp, üretim hatası olup olmadığı hususunda muhtemel hesabı üzerine kuruludur. Mevcut raporda kesin sebebin motor açılmadan tespit edilemeyeceği belirtilmiştir. Bu durumda uyuşmazlığın çözümü için, ...
 Otomotiv Ana Bilim Dalı Öğretim Üyelerinden seçilecek bilirkişi heyeti marifetiyle motorda sökülmek suretiyle arızanın sebebinin muhtemel değil, kesin bir şekilde tayin ve tespit edilerek karar verilmesi, üretim hatasından kaynaklı olup olmadığının belirlenmesi, üretim hatasından kaynaklı motor arızasının da davalı şirketin verdiği ... garanti kapsamında değerlendirilip değerlendirilemeyeceği hususunda yeterli, teknik ve özel bilgiyi içeren rapor alınarak hüküm tesisi gerekirken eksik inceleme ve yetersiz rapora dayalı olarak karar verilmesi doğru olmayıp, bozmayı gerektirmiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.
 
 ## Yargıtay 22. HD 2012/557 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77801500)
 
 Davacı vekili müvekkilinin iş sözleşmesinin davalı işverence geçerli sebep olmadan feshedildiğini ileri sürerek feshin geçersizliğine karar verilmesini, çalıştırılmadığı süre için en çok dört aylık ücret ve diğer hakları ile işe başlatmama tazminatının belirlenmesini istemiştir.
 
@@ -204,6 +230,8 @@ SONUÇ: Açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2012/503 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615571200)
+
 Ecrimisile konu edilen taşınmazda taraflar paydaştır.Paydaşlar (kural olarak) intifadan men edilmedikçe birbirlerinden ecrimisil isteyemezler.İntifadan men, yemin dahil her türlü delille ispatlanabilir. Mahkemece, hangi tarih itibariyle intifadan men'in gerçekleştiği araştırılmadan, satın alma tarihinden itibaren ecrimisile hükmedilmesi doğru görülmemiştir.Bundan ayrı olarak; HUMK.nun 275 ve devamı maddeleri gereğince çözümü özel ve teknik bilgiyi gerektiren hallerde hakim bilirkişinin oy ve görüşünün alınmasına karar verir.Hükme dayanak yapılan bilirkişi raporunda dava konusu taşınmazın nitelikleri belirtilmiş ise de, ecrimisil miktarının tespitine yarayan somut ve özel nedenler gösterilmemiştir. Bilirkişiler, raporlarını hazırlarken raporun dayanağı olan somut ve özel nedenleri göstermek zorundadır.
 Ancak bu şekilde hazırlanan rapor Yargıtay denetimine elverişli olur ve hükme dayanak yapılabilir.Mahkemece, emsal kira sözleşmeleri istenmeli, gerekirse re'sen temin edilerek mahallinde yeniden keşif yapılarak, emsalle karşılaştırılarak, emsallerin dava konusu yer ile ayrı ayrı (konumu, çevresi, yüzölçümü, kira başlangıç tarihleri, kira süreleri, kullanım şekli) tüm nitelikleri karşılaştırılmalı, emsal kira bedellerinin niçin somut emsal olup olmadığı belirtilmelidir.
 
@@ -211,9 +239,13 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 3. HD 2011/20074 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/625101500)
+
 HUMK.nun 275.maddesi; "Mahkeme, çözümü özel veya teknik bilgiyi gerektiren hallerde bilirkişinin oy ve görüşünün alınmasına karar verir." hükmünü getirmiştir.Bilirkişi raporunu hazırlarken raporun dayanakları olan özel ve somut nedenleri belirtmek zorundadır. Ayrıca raporun denetime elverişli olması da gerekir.Somut olayda, davacı kurum müfettiş raporuna dayanılarak tanzim edilen bilirkişi raporu hüküm kurmaya yeterli değildir.Bilirkişi raporu hazırlarken, herbir hasta kaydı ve dosya ile birlikte ilgili evrakları inceleyerek, iadesi istenebilecek meblağın varlığını ve miktarını belirlemelidir.Bu nedenle mahkemece yukarıda açıklandığı şekilde yeniden rapor alınarak hüküm kurulması gerekirken eksik inceleme ve bilirkişi raporuna dayanılarak hüküm kurulması doğru görülmemiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.
 
 ## Yargıtay 11. HD 2011/16604 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039414200)
 
 Davacı vekili, müvekkili şirketin “organik bileşikler” başlıklı buluşunun incelemeli patent usulü çerçevesinde davalı tarafından incelemeye alınması sonucu hiçbir istemin buluş basamağı kriterine sahip olmadığı gerekçesiyle müvekkili şirketin patent başvurusunun reddine karar verildiğini, oysaki müvekkiline ait davaya konu buluşun 551 sayılı KHK’de yer alan kriterleri karşıladığını, sözkonusu başvurunun aralarında Amerika Birleşik Devletleri de olmak üzere muhtelif ülkelerde tescilli olduğunu, müvekkilinin patent başvurusunun kimi ülkelerde tescil edilmesine karşın davalı tarafından reddedilmesinin usul ve yasaya aykırı olduğunu ileri sürerek, davalı TPE YİDK’nun 05.04.2005 günlü, P-21 sayılı kararının iptaline, müvekkiline ait “organik bileşikler” buluş başlıklı patent başvurusunun patent verilebilirlik kriterlerine haiz olduğunun tespitine ve başvuruya ilişkin işlemlerin devamına karar verilmesini talep ve dava etmiştir.
 
@@ -226,6 +258,8 @@ Dava konusu uyuşmazlığın hâkimin hukuki bilgisi ile çözümü mümkün olm
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan sebeplerle davacı vekilinin sair karar düzeltme taleplerinin reddine, (2) numaralı bentte açıklanan sebeplerle davacı vekilini karar düzeltme talebinin kabulü ile Dairemizin 02.06.2011 gün 2009/7292 E-2011/6734 sayılı onama kararının kaldırılarak yerel mahkeme kararının bu bentte açıklanan sebeplerle BOZULMASINA …
 
 ## Yargıtay 11. HD 2011/15636 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1035326800) ⚠ Bedesten künyesindeki karar tarihi (22.11.2011) metindeki hüküm tarihiyle (12.11.2011) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacılar vekili, '' Semiha B. Unplugged '' isimli belgeselin eser sahibinin ... olduğunu, onun ölümünden sonra bu eserin tüm haklarının tek kızı olan davacı ...'ya intikal ettiğini, Zeliha tarafından da diğer davacı Vakfa devredildiğini, bu belgeselin kendi adlarına tescili için Kültür ve Turizm Bakanlığı'na müracaat ettiklerinde eserin davalı adına tescil edildiğini öğrendiklerini, davalının eser sahibi olmadığı gibi anılan eseri Aralık 2006 ve Şubat 2007 tarihlerinde İsrail'de gösterime sunarak haksız kazanç elde ettiğini ileri sürerek, eser sahibinin müvekkilleri olduğunun tespitini, davalının müvekkillerinin haklarına tecavüzünün önlenmesini, hüküm özetinin ilanını talep ve dava etmiştir.
 
@@ -240,6 +274,8 @@ Bu durum karşısında mahkemece, HUMK.nun 275 ve devamı maddeleri uyarınca, �
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle taraf vekillerinin temyiz itirazlarının kabulü ile kararın taraflar yararına BOZULMASINA …
 
 ## Yargıtay 15. CD 2011/14608 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761106600)
 
 Hükümlü müdafiinin çekteki yazı ve imzaların müvekkiline ait olmadığını belirtmesi karşısında, CMK 63.madde gereğince çözümü özel veya teknik bilgiyi gerektiren konularda bilirkişi incelemesi yapılması zorunluluğu dikkate alınarak, sorgusu yapılmamış hükümlüye ait imza ve yazı örnekleri aldrılıp, başka amaçla atılmış samimi imzalarını içeren belge asılları (resmi daireler ve bankalardaki imzasını içeren belgeler ) getirtildikten sonra suça konu çek aslı ve hesap açılırken muhatap bankaya hükümlüye atfen sunulan belgelerdeki yazı, rakam ve imzaların hükümlünün eli ürünü olup olmadığı hususunda uzman bilirkişiden rapor alınarak sonucuna göre hukuki durumunun tayin ve takdiri gerekirken, eksik inceleme ile hüküm tesisi, …
 

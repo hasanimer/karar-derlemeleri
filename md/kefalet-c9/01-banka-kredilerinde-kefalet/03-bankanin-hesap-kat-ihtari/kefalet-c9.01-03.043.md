@@ -43,6 +43,8 @@ Davacı vekilinin istinaf başvuru sebeplerinin HMK'nın 353/1-b-1. maddesi gere
 
 ## İstanbul BAM 12. HD 2021/1105 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/672172000)
+
 İLK DERECE MAHKEMESİ KARARI : Mahkemece, asıl borçluya kat ihtarı tebliğ edilmeden evvel kefile tebligat yapıldığı, bu nedenle davalının usulüne uygun temerrüte düşürülmediği, takipte istenen temerrüt faizinin haksız olduğu, davacının takip tarihine kadar akdi faize hak kazandığı, bu miktarın da asıl alacağa eklendiği, davalının sadece ödenmeyen asıl alacak ve ihtiyati hacizle ilgili masraf kalemi yönünden takipten sorumlu olacağı, bu durumda davacı bankanın temerrüt faizine hak kazanamayacağı, kredi sözleşmesinden kaynaklanan alacakların likit olduğundan bu miktar üzerinden inkar tazminatına hükmedildiği gerekçesiyle davanın kısmen kabulüne, takibin 1.341.651,01-TL asıl alacak, 606-TL ihtiyati haciz vekalet ücreti toplamı 1.342.257,01 TL üzerinden ve sadece asıl alacağa takip tarihinden itibaren ve takip talebinde istenen faiz cins ve oranında faiz uygulanmak suretiyle devamına, asıl alacağın % 20'si oranında icra inkar tazminatının davalıdan alınarak davacıya ödenmesine karar verilmiştir.
 
 …
@@ -56,6 +58,8 @@ Her ne kadar mahkemece alınan bilirkişi raporu ile Dairemizce alınan bilirki�
 HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun KABULÜNE; İstanbul Anadolu 7.Asliye Ticaret Mahkemesi'nin 24/12/2020 Tarih 2019/102 Esas 2020/725 Karar sayılı kararın HMK 353(1)b-2 gereği KALDIRILMASINA;"Davanın KISMEN KABULÜNE; Davalının İstanbul Anadolu ...İcra Müdürlüğünün ... esas sayılı takibine yönelik itirazının KISMEN İPTALİNE; takibin 1.341.651 …
 
 ## İstanbul BAM 13. HD 2021/1056 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668377600)
 
 Noterliğinden çekilen 20/10/2017 tarih ve ... yevmiye nolu ihtarname ile hesabın kat edilerek toplam:384.117,12 TL. Lik borcun tebliğden itibaren 3 gün içerisinde ödenmesi aksi halde yasal yollara başvurulacağı ihtar edilmiş olup TBK'nın 586/1.maddesi uyarınca, müteselsil kefil olan borçluya alacaklının müracaat edebilmesi için gerekli olan "ihtarın sonuçsuz kalması" koşulunun gerçekleştiğinin kabulü gerekir. Hesabın kat edilmesiyle birlikte banka alacağı muaccel hale gelmiş, ihtarın hükümsüz kalmasıyla da müteselsil kefile müracaat koşulu da gerçekleşmiştir. Mahkemece verilen kararda tahsilde tekerrür olmamak üzere karar verildiğide gözetildiğinde, dava dışı asıl borçlunun açmış olduğu menfi tesbit davasının bekletici mesele yapılması sonuca etkili olmayacağından davalının bu yöndeki istinaf sebebi yerinde görülmemiştir. Davalının dava dışı asıl borçlu ... Ltd. Şti. Firmasının resmi belge ve defterleri tetkik edilmeden rapor alındığına yönelik istinaf sebepleri incelendiğinde, Davalı cevap ve cevaba cevap dilekçesindeki deliller bölümünde, dava dışı ... Ltd. Şti.nin ticari defterlerinin incelenmesine yönelik delili bulunmayıp istinaf aşamasında ileri sürmüş olup HMK.
 357/1-son cümlede belirtildiği üzere ilk derece mahkemesinde ileri sürülmeyen iddia ve savunmalar dinlenemez ve yeni delillere dayanılamaz hükmü uyarınca davalının dava dışı şirketin ticari defter ve belgelerinin incelenmediğine yönelik istinaf sebebi HMK. 357/1-son cümle gereği dairemizce değerlendirilmemiştir. Davalının bilirkişi raporuna yönelik itirazları doğrultusunda ek rapor alınmadan karar verildiğine yönelik istinaf sebepleri incelendiğinde, Davalı mahkemece alınan bilirkişi raporuna yönelik itirazlarını içerir verdiği beyan dilekçesinde, itirazları doğrultusunda ek rapor alınmasını talep etmiş olup mahkemece 03/04/2019 tarihli duruşmanın ara kararı ile, davalı tarafından rapora yönelik yapılan itirazların, bilirkişi raporunda değerlendirildiği, bir kısmı yönünden de resen mahkememizce karar verilebileceği anlaşıldığından yeniden rapor aldırılması taleplerinin reddine karar verildiği görülmüştür. Mahkemece bankacı bilirkişiden alınan raporda;''....Sözkonusu GKS. İstinaden dava dışı ...
@@ -90,6 +94,8 @@ TTK'nın 7. Maddesi hükmü gereği somut olayda davalı-kefillere kat ihtarı t
 
 ## İstanbul BAM 13. HD 2021/971 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665226200)
+
 Nın 8/1 Maddesinde;'' (1) Ticari işlerde faiz oranı serbestçe belirlenir,'' hükmü düzenlenmiş olup buna göre 6098 sayılı TBK'nın 88. ve 120. Maddelerinde düzenlenen akdi ve temerrüt faizi ile ilgili sınırlamaların ticari işlerde uygulanamayacağından sözleşmede kararlaştırılan faiz oranı geçerli olup davacınında sözleşmeden kaynaklanan alacakla ilgili olarak sözleşmede kararlaştırılan akdi ve temerrüt faiz oranının uygulanmasını istemesinde usul ve yasaya aykırılık olmayıp davalı vekilinin faiz oranına yönelik istinaf sebebi yerinde görülmemiştir.Davalı vekilinin kat ihtarına ve hesaplanan işlemiş faiz miktarına yönelik istinaf sebepleri incelendiğinde,Davalı asıl borçlu şirketin GKS. Adresi ... Mah. , ... Sok., No:... Kağıthane /İstanbul olduğu halde borcun ödenmemesi üzerine davacı banka tarafından davalı asıl borçluya Bakırköy ... Noterliğinden çekilen 29/05/2012 tarih ve ... yevmiye no.lu kat ihtarnamesindeki borçlu şirketin adresinin ... Mah. , ...
 Sok., No:8/A Kağıthane /İstanbul olarak yazılı olduğu, kat ihtarının daimi çalışan işçisi ... adına tebliğ edildiği görülmüştür.Somut olayda, takip konusu alacağın, bankaca kullandırılan kredinin teminatı olmak üzere verilen üst sınır ipoteklerinden kaynaklandığı, asıl borçluya kredi sözleşmesine ilişkin hesap kat ihtarnamesi tebligatı yapılması istenen adresin, kredi sözleşmesinde yer alan adresten farklı olduğu görülmektedir. Bu durumda gönderilen bu kat ihtarı ile davalı asıl borçlunun temerrüde düşürülmediği tesbit edilmiştir. Kat ihtarının geçersiz olduğu Yargıtay 8. Hukuk Dairesinin 2013/14680 Esas ve 2014/2249 Karar sayılı kararıyla da tesbit edilmiştir.Mahkemenin hükme esas aldığı bilirkişi raporunda Yargıtay 8. Hukuk Dairesinin 2013/14680 Esas ve 2014/2249 Karar sayılı kararıylada geçersiz olduğu tesbit edilen Bakırköy ... Noterliğinden çekilen 29/05/2012 tarih ve ... yevmiye no.lu kat ihtarnamesinin borçlu şirkete tebliğ tarihine göre temerrüt tarihinin başlatılması ve buna göre takip tarine kadar işlemiş faiz hesabının yapılması hatalı olmuştur.Davacı dava dilekçesinde belirttiği üzere, davalı asıl borçluya Bakırköy ...
 
@@ -99,6 +105,8 @@ Asıl alacak, ( 31/10/2014-08/11/2016 faiz dönemi 739 gün X 205.803,03 anapara
 HÜKÜM : Yukarıda açıklanan nedenlerle; Davalı ... LTD. ŞTİ.'nin istinaf başvurusunun KISMEN KABULÜ ile; İstanbul 18. Asliye Ticaret Mahkemesi'nin 10/04/2018 tarih ve 2017/328 Esas 2018/398 Karar sayılı kararının HMK 353/1-b2 maddesi uyarınca KALDIRILMASINA …
 
 ## Trabzon BAM 4. HD 2021/829 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715153800)
 
 Davalı tarafın cevap dilekçesi sunmadığı, duruşmalara da katılmadığı görülmüştür.
 
@@ -131,6 +139,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 43. HD 2021/640 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666026300)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu ilk derece Mahkemesince dava hakkında, "Davacıların murisi ...'in banka ile akdettiği kefalet sözleşmesi niteliğini arz eden bir belgeye rastlanmadığından ... ile banka arasında geçerli bir kefalet ilişkisi bulunmadığı, aralarındaki hukuki ilişkinin dava dışı şirkete kullandırılan kredinin ödenmemesi nedeniyle kurulan ipotek ilişkisi olduğu kabul edilmiştir. Davacıların murisi, dava dışı şirketin doğmuş doğacak borçlarının teminatı olarak maliki olduğu yukarıda belirtilen taşınmazları, davalı banka lehine ipotek vermiştir.
 
 …
@@ -141,6 +151,8 @@ Dava ipotek sözleşmesinden kaynaklanan para borcuna ilişkin olduğuna göre, 
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; Davalı vekilinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2021/635 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652428300)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 06/12/2018 tarih ve 2015/575 Esas - 2018/1234 Karar sayılı kararı ile; " ...Davacı ile davalı ... arasında sulh protokolü akdedilmiş ve borcun taksitler halinde ödeneceği kararlaştırılmıştır. Davacı vekilince 22.11.2018 tarihli dilekçe ile davalı ... yönünden borcun tamamen ödenmiş olması nedeniyle alacaklarının sona erdiği ve davanın konusunun kalmadığı, bu davalıdan vekalet ücreti ve yargılama gideri olmadığının beyan edildiği anlaşılmıştır.
 

@@ -25,6 +25,8 @@ Asliye Hukuk Mahkemesince bilirkişi incelemesi yaptırılmıştır. Bilirkişi 
 
 ## Yargıtay HGK 2014/47 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84039700)
+
 Davalılar vekili, davacıların yapması gereken ödemeleri yapmaması sebebiyle vekil edenlerinin zarara uğradığını, ödeme miktarının 7.442.660 TL olmadığını, davacı İbrahim tarafından verilen el yazısı ile düzenlenen belgede ödeme miktarının 4.500.000 dolar olarak belirtildiğini ve 31.12.2009 tarihi itibarıyla vadeye bağlandığını, tapu iptali ve tescil davasının şekle aykırılık sebebiyle, iadesi istenen para borcunun ise bizzat İbrahim tarafından düzenlenen belge ile vadesi 31.12.2009 olarak belirlendiği ve vadeden önce istenemeyeceğinden davanın reddine karar verilmesini savunmuştur.
 
 …
@@ -36,6 +38,8 @@ Geçerli bir sebebe dayanmaksızın bir kişinin mal varlığından diğerinin m
 SONUÇ: Yukarıda açıklanan nedenlerle Yerel Mahkemenin direnmesi yerinde olduğundan hükmün ONANMASINA; ancak davacılar vekilinin avukatlık ücretine ilişkin temyiz itirazlarının incelenmesi için dosyanın 8. HUKUK DAİRESİ’NE GÖNDERİLMESİNE …
 
 ## Yargıtay 1. HD 2024/4027 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050935300)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -61,6 +65,8 @@ Davalı vekilinin temyiz itirazının kabulü ile İlk Derece Mahkemesi kararın
 
 ## Yargıtay 3. HD 2024/906 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017044400)
+
 Davacı vekili; davacının, murisleri ...den miras kalan taşınmazı davalılardan 09.05.1978 tarihli köy satış senedi ile 40.000,00 TL bedel ödeyerek satın aldığını, davacının taşınmazı bugüne kadar kullandığını, kadastro tespiti sırasında ilgili taşınmazın 130 ada 3 parsel olarak davalılar murisi adına tespit gördüğünü, davalıların taşınmazı tapuda davacıya devretmediklerini ileri sürerek; fazlaya ilişkin hakları saklı kalmak üzere, davacının ödediği 40.000,00 TL'nin denkleştirici adalet ilkesi gereğince güncel değerininin dava tarihinden itibaren işleyecek faizi ile davalılardan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -81,6 +87,8 @@ Temyiz olunan Mahkeme kararının 6100 sayılı Kanun'un geçici 3 üncü maddes
 
 ## Yargıtay 3. HD 2023/742 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980556400)
+
 Davacılar; murisleri ...'nin 28.10.1959 tarihinde davalılardan ...'in murisi İbrahim ile harici satış sözleşmesi yaptığını, karşılığında 45.000 TL ödediğini, m...k sıfatıyla kullandıkları taşınmaz içerisinde ev ve müştemilat yaptıklarını, davalılardan ... tarafından taşınmazın davalı ...'a devredildiğini, bu hususun Dalaman Asliye Hukuk Mahkemesinin 2005/360 E. sayılı dosyasında ispatlandığını, davalıların sebepsiz zenginleştiğini ileri sürerek; murisleri tarafından davalıların murisine 1959 yılında ödenen 45.000 TL'nin günümüz değerinin hesaplanarak ödeme tarihinden itibaren yasal faizi ile tahsiline karar verilmesini talep etmişler, 31.12.2012 tarihli ıslah dilekçeleri ile dava değerini 69.178.51 TL'ye yükseltmişlerdir.
 
 …
@@ -94,6 +102,8 @@ Hukuken geçersiz sözleşmeler, sebepsiz zenginleşme kuralları uyarınca tasf
 Temyiz olunan Mahkeme kararının 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 439 uncu maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2022/3660 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791109900)
 
 Davacılar;
 1987 ve 1988 tarihli satış mukaveleleri ile davalıların kök murisi ...'tan satış bedelini ödeyerek zilyetliğini teslim aldıkları taşınmaz üzerine ev yaptıklarını, 28/11/2013 tarihinde belediyeye vergi yatırılacağı, alan kişilerin birleşerek ödemeleri gerektiği söylenerek tüm davacılardan 143 TL tahsil edildiğini, ancak davalıların tapu devrini vermeyip söz konusu taşınmazı dava dışı üçüncü kişiye sattığını ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla, şimdilik 100'er TL'nin davalılardan müştereken ve müteselsilen dava tarihinden itibaren işleyecek yasal faizi ile tahsiliyle davacılara verilmesine, davacı ... hakkında satış tarihinden itibaren bileşik kredi faizi işletilecek ise bu davacı açısından davanın terditli değerlendirilerek dava değerinin şimdilik ve fazlaya ilişkin tüm hakları saklı kalmak kaydıyla o zamanki değerle 100 TL olarak değerlendirilmesine ve faizin satış tarihinden itibaren yürütülmesine, tüm davalılar açısından ödeme tarihinden itibaren faiz işletilmesine karar verilecek ise davanın terditli değerlendirilerek dava değerinin şimdilik ve fazlaya ilişkin tüm hakları saklı kalmak kaydıyla o zamanki değerle 100 TL olarak değerlendirilmesine ve faizin
@@ -115,6 +125,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle taraf vekillerinin sair 
 
 ## Yargıtay 1. HD 2021/6406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701020900)
+
 Dava, inançlı işlem hukuksal nedenine dayalı tapu iptali ve tescil isteğine ilişkindir.
 
 Davacı, ekonomik sıkıntıları nedeniyle 14.02.2006 tarihinde eşiyle birlikte davalıdan bir miktar borç aldıklarını, borcun 15.05.2006 tarihinde 40.500,00 TL olarak ödenmesi halinde kendilerine iade edilmesi kaydıyla borcun teminatı olarak maliki olduğu ... parsel sayılı taşınmazı davalıya devrettiğini, tapu senedinin arkasına bu hususu sözleşme olarak da yazdıklarını, muhtelif tarihlerde 40.500,00 TL’yi davalıya ödediğini, ancak tapunun iade edilmediğini ileri sürerek dava konusu ... parsel sayılı taşınmazın tapu kaydının iptali ile adına tescilini istemiştir.
@@ -133,6 +145,8 @@ Davacının temyiz itirazının değinilen yönden kabulü ile 6100 sayılı Huk
 
 ## Yargıtay 3. HD 2021/5146 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/690032600)
+
 Davacı; ortak muris adına kayıtlı olan ve davalıya düşecek taşınmazlardaki hisselerin tamamını 18/09/1969 tarihli adi yazılı gayrimenkul satış sözleşmesi senedi ile şahitler huzurunda 1.500 TL bedelle davalıdan satın aldığını, taşınmazın zilyetliğinin de kendisine devredildiğini, ancak taşınmazın tapuda devrinin gerçekleştirilmediğini, davalının kendisi aleyhine sebepsiz zenginleştiğini ileri sürerek; fazlaya ilişkin hakları saklı kalmak üzere, dava konusu taşınmazlar kamulaştırılma safhasında olduğu için kamulaştırma bedelinin ya da dava tarihindeki değeri olarak 9.000 TL'nin en yüksek banka reeskont faizi ile davalıdan tahsilini talep etmiştir.
 
 Davalı; davaya süresinde cevap vermemiş, beyan dilekçesinde; davacının hilesine maruz kaldığını, sözleşmenin geçersiz olduğunu belirterek, davanın reddini istemiştir.
@@ -148,6 +162,8 @@ Hükmüne uyulan bozma ilamında belirtilen denkleştirici adalet ilkesi uyarın
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK'nın 428. maddesi gereğince davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2018/6910 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/429041700)
 
 Davacı, davalı ile dava dışı arsa sahipleri arasında noterde düzenlenen arsa payı karşılığı inşaat sözleşmesi uyarınca yüklenici olan davalıya düşen bağımsız bölümlerden birini ... 1.
 
@@ -165,6 +181,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle yazılı şekilde hüküm tesisi isabet
 
 ## Yargıtay 3. HD 2018/4734 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421976200)
+
 Davacı vekili; davalının 18.08.1972 tarihli tapusuz taşınmaz satış senedi ile 25 dönüm tarlayı alıcılar ..., ... ve ...'a 75.000 TL karşılığında sattığını, taşınmazın zilyetliğini devrettiğini ve bedelini tamamen aldığını ancak ...Kadastro Mahkemesinin 1976/50 Esas ve 2006/32 Karar sayılı davası ile taşınmazın üçüncü kişiler adına tescil edildiğini, kararın 07.07.2009 itibariyle kesinleştiğini, taşınmazın davacıların elinden çıkması ile zararın doğduğunu belirterek taşınmazın davacının elinden çıkma tarihi olan 07.07.2009 tarihindeki rayiç bedelinin davacıya ödenmesine ve fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 7.100,00 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep ve dava etmiş, 15.02.2012 havale tarihli dilekçesiyle 07.07.2009 tarihi itibariyle taşınmazın değerinin hesaplanarak davalıdan tahsili, bu mümkün olmazsa 75.000 TL’nin 07.07.2009 tarihi itibariyle ulaştığı değerin denkleştirici adalet ilkesi gereğince hesaplanarak davalıdan tahsilini istemiştir.Davalı; zamanaşımı ve husumet itirazında bulunarak taşınmazı 1970’de satın aldığını, 2009’a kadar da zilyedi olduğunu, senedin geçersiz olduğunu ileri sürerek, davanın
 reddine karar verilmesini dilemiştir.Mahkemece; harici satış sözleşmesinde ödenen bedelin güncel değerine ilişkin olarak hazırlanan 04.12.2015 tarihli rapor ve dava değeri doğrultusunda davanın kabulüne, 7.100,00 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan alınarak davacılara verilmesine karar verilmiş, hüküm taraflarca temyiz edilmiştir.
 
@@ -180,6 +198,8 @@ Ancak; hükme esas alınan 04.12.2015 tarihli bilirkişi raporunda davacının �
 SONUÇ: Yukarıda birinci bentte açıklanan nedenle davacının tüm, davalının sair temyiz itirazlarının REDDİNE, ikinci bentte açıklanan nedenlerle hükmün HUMK'nun 428. maddesi gereğince davalı yarına BOZULMASINA …
 
 ## Yargıtay 3. HD 2017/6578 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/363420200)
 
 Davacı vekili; .... Kadastro Mahkemesinde açılan 1990/124 esas sayılı dava sırasında, müvekkili ... ve dava dışı .... ile davalıların murisi olan..... arasında varılan anlaşma gereğince,.....'in .... 1.
 
@@ -204,6 +224,8 @@ Yargıtay'ın yerleşmiş uygulamasına göre; hukuken geçersiz sözleşme nede
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince davacı yararına BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 3. HD 2015/9220 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/144679900)
 
 Davacı vekili dava dilekçesinde; Ankara ili, ... ilçesi, ... Mah.
 

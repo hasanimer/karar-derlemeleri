@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2020/707 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/582698300)
+
 Dava, anonim şirket genel kurul toplantılarında alınan kararların iptali istemine ilişkindir.
 
 …
@@ -33,6 +35,8 @@ Davalı vekili, 21.05.2014 tarihli genel kurulun 5. maddesi ile kar dağıtımı
 HÜKÜM: Yukarıda açıklandığı üzere; A-Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nun 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Trabzon BAM 4. HD 2020/387 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697972200)
 
 Davacılar vekili dava dilekçesinde özetle; müvekkillerinden ...... İnş. Tur.
 
@@ -72,6 +76,8 @@ ticari olması nazara alınarak avans faizi başlatılarak hüküm altına almak
 
 ## İstanbul BAM 8. HD 2020/254 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/573987000)
+
 İstinaf edenin sıfatına, istinafın kapsam ve nedenine, dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayanılan delillerin tartışılıp değerlendirilmesinde bir usulsüzlük bulunmamasına, hükme esas alınan 13/06/2016 tarihli bilirkişi heyeti raporunun kusur durumuna ilişkin belirlemesinin olaya, oluşa ve Yargıtay uygulamalarına uygun denetlenebilir gerekçeler içermesine, bu raporun hükme esas alınmasında bir isabetsizlik bulunmamasına, 13/02/2019 tarihli bilirkişi heyeti ek raporunun davalı ... şirketine 03/03/2019 tarihinde usûlüne uygun olarak tebliğ edilmesine rağmen davalı ... şirketince bilirkişi ek raporuna karşı itirazda bulunulmaması nedeniyle HMK.281.maddesi gereğince raporun davalı ... yönünden kesinleşmiş olmasına, HMK.357/1.maddesi gereğince yargılama sırasında ileri sürülmeyen iddia ve savunmaların istinaf aşamasında ileri sürülememesi nedeniyle davalı ... vekilinin garameten ödeme yapılması gerektiği, anne-baba paylarının hatalı belirlendiği, müteveffanın kazanç durumunun hatalı belirlendiği yönündeki istinaf taleplerinin dinlenebilir nitelikte bulunmamasına, kazanın meydana geldiği tarih dikkate alınarak PMF 1931 Yaşam Tablosu ve Progresif Rant
 Yöntemine göre hesaplama yapılmasının doğru olmasına, dava konusu olayda, kazanın meydana geldiği tarih, kusur durumu, davacıların, murislerinin ölümü nedeniyle yaşamış olduğu acı ve üzüntünün büyüklüğü, davacıların ve müteveffanın yaşı, tarafların, dosyaya yansıyan ekonomik ve sosyal durumları, olay tarihindeki paranın alım gücü, manevi tazminatın bir sebepsiz zenginleşme aracı olmaması hususları gözönünde bulundurularak 6098 sayılı TBK 56/1 ve TMK 4. maddesi gereğince takdir hakkı kullanılmak suretiyle belirlenen manevi tazminat miktarının yerinde olmasına, davacılar vekilince dava dilekçesi ve 07/12/2016 tarihli duruşmadaki beyan ile davalı ... şirketinden manevi tazminat talebinde de bulunulması nedeniyle davalı ... şirketine yönelik açılan manevi tazminat davasının reddine karar verilmesi üzerine davalı ... lehine vekâlet ücretine hükmedilmesinde usûl ve yasaya aykırılık bulunmamasına göre davacılar vekili ile davalı ... vekilinin istinaf taleplerinin HMK.353/1-b/1 maddesi gereğince esastan reddine karar verilmesi gerekmiştir.
 
@@ -97,6 +103,8 @@ Tazminat hesaplamasına ve karara dayanak olarak alınan Necmettin Erbakan Üniv
 Uyuşmazlık Hakem Heyeti tarafından esas alınan maluliyet raporunda adli tıp uzmanlarından oluşan 3 kişilik bilirkişi heyeti tarafından davacının mevcut tüm tıbbi evrak ve raporlar incelenerek kaza tarihindeki Maluliyet Tespiti İşlemleri Yönetmeliği hükümlerine göre davacının maluliyet oranı ve ömür boyu bakıcı giderine muhtaç olduğu tespit edildiğinden davalı vekilinin karara esas alınan maluliyet raporuna itirazları, ATK'dan rapor alınması ve Hakem Heyetinin başvuruyu süreden reddetmesi gerektiğine değinen istinaf nedenleri yerinde bulunmamıştır.
 
 ## İstanbul BAM 17. HD 2018/1125 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/410233800)
 
 Bilirkişi raporunun, mahkemenin 11/10/2017 tarihli celsesinde taraflara elden tebliğ edildiği ve beyanda bulunmaları için 1 hafta süre verildiği anlaşılmaktadır. Oysa Bilirkişi raporuna itiraz başlıklı 6100 sayılı HMK.nun 281.maddesi tarafların bilirkişi raporunun kendilerine tebliği tarihinden itibaren iki hafta içinde raporda eksik gördükleri hususların, bilirkişiye tamamlattırılmasını, belirsizlik gösteren hususlar hakkında ise bilirkişinin açıklama yapmasının sağlanmasını veya yeni bilirkişi atanmasını mahkemeden talep edebileceklerini hüküm altına almıştır. Bu hüküm emredici olup, HMK.nun 90/1.maddesinde belirtilen, kanunda belirtilen istisnai durumlar dışında, hâkimin kanundaki süreleri artıramayacağı veya eksiltemeyeceği kuralına muhalefet edilmesi de doğru olmamıştır. Bu nedenle davacı vekilinin istinaf taleplerinin kabulüne, ilk derece mahkemesinin kararının kaldırılarak yukarıda açıklanan hususlar doğrultusunda gereği için dosyanın mahkemesine iadesine karar vermek gerekmektedir …
 

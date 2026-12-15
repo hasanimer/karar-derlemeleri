@@ -34,6 +34,8 @@ Başvurucu, yakalama ve tutuklama tedbirlerinin hukuki aykırı olması nedenler
 
 ## Danıştay İdare Dava Daireleri Kurulu 2024/2404 E., 2025/900 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171454000)
+
 Dava konusu Genel Yazı'da, 5271 sayılı Kanun'un, soruşturma ve kovuşturma aşamalarında uzlaştırma kurumunun düzenlendiği 253. ve 254. maddelerinde, 24/11/2016 tarih ve 6763 sayılı Kanun ile yapılan değişiklikler üzerine, 1136 sayılı Kanun'un avukatların görevlerinden doğan veya görev sırasında işledikleri suçlardan dolayı Adalet Bakanlığınca soruşturma ve kovuşturma izni verilmesi gerektiğini öngören 58. ve 59. maddelerinin nasıl uygulanacağı hususunda uygulamada doğan tereddütlerin giderilmesi gereğinin doğduğu belirtildikten sonra;
 
 Suç ihbarı veya şikâyet üzerine ya da resen başlanılan ve uzlaştırma kapsamında kalan suçlara ilişkin olarak;
@@ -46,6 +48,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Onuncu Dai
 
 ## Danıştay 5. D. 2022/15940 E., 2024/10545 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143671200)
+
 İl Jandarma İstihbarat Tim Komutanlığı Amirliğinde uzman çavuş olarak görev yapan O.B.'nin sahte iletişim müdahale talebi ile mahkemeden önleme amaçlı dinleme kararı aldıklarının iddia olunduğu olayda, 5271 sayılı CMK’nın 161/5.maddesinde “ en üst dereceli kolluk amirleri hakkında ise hâkimlerin görevlerinden dolayı tâbi oldukları yargılama usulü uygulanır.” hükmü ve 4483 sayılı Yasanın 2. maddesindeki “ Bu Kanun, Devletin ve diğer kamu tüzel kişilerinin genel idare esaslarına göre yürüttükleri kamu hizmetlerinin gerektirdiği asli ve sürekli görevleri ifa eden memurlar ve diğer kamu görevlilerinin görevleri sebebiyle işledikleri suçlar hakkında uygulanır “ amir hükümleri gereğince soruşturma izni alınması gerektiği gözetilmeden, genel hükümlere göre açılan davaya devam olunarak yazılı şekilde karar verilmesi, sanıklar arasında menfaat çatışması olduğu gözetilerek 1136 sayılı Avukatlık Kanununun 38/1-b ve 5271 sayılı CMK'nın 152. maddeleri uyarınca ayrı müdafiler atanması gerekirken aynı müdafi görevlendirilmesi suretiyle savunma haklarının kısıtlanması," gerekçeleri ile sair yönleri incelenmeyen hükmün bozulmasına karar verildiği anlaşılmıştır. Bu kapsamda ...
 Ağır Ceza Mahkemesinin... esas sayılı dosyasında görülen davada, katılan sıfatı ile taraf olan ancak FETÖ/PDY silahlı terör örgütüne üye olmak suçundan farklı bir dosya kapsamında tutuklanan M.B. ile birlikte, Hâkimler ve Savcılar Yüksek Kurulu Genel Kurulunun ... tarih ... sayılı kararı ile FETÖ/PDY örgütü ile iltisak ve irtibatlı oldukları için meslekten çıkartılmasına karar verilen ilgililerin, birlikte hareket ederek ...
 
@@ -57,6 +61,8 @@ Hakimler ve Savcılar Kurulu ... Dairesinin... tarih ve E:... K:... sayılı kar
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/1265 E., 2024/2734 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127476100)
+
 Dava konusu Yönetmelik'in 1136 sayılı Avukatlık Kanunu, 5271 sayılı Ceza Muhakemesi Kanunu ile 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'a dayanılarak hazırlandığı, uyuşmazlığın Avukatlık Kanunu'nun uygulanmasından kaynaklanan kısmının Sekizinci Dairece; Ceza Muhakemesi Kanunu ve Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un uygulanmasından kaynaklanan kısmının ise Onuncu Dairece çözümlenmesi gerektiği anlaşılmıştır.
 
 Her ne kadar, davaya konu edilen düzenlemeler, 7249 sayılı Kanun'un 15. maddesi ile 1136 sayılı Kanun'un 77. maddesinde yapılan değişiklik ile beş binden fazla avukat bulunan illerde asgari iki bin avukatla bir baro kurulabilmesi yönünde getirilen yasal değişikliğin bir gereği olarak düzenlenmişse de, gerek davacının, düzenlemelerin, 5271 sayılı Ceza Muhakemesi Kanunu'nun 156. maddesine aykırı olduğu iddiası, gerekse, 5271 sayılı Ceza Muhakemesi Kanunu ile 5320 sayılı Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun uyarınca dava konusu Yönetmelik'in Türkiye Barolar Birliğinin görüşünün alınması suretiyle Adalet Bakanlığı tarafından yayımlanacağı kuralı bulunmasına rağmen, husumet itirazında bulunan Türkiye Barolar Birliğinin, dava konusu Yönetmelik'in Birliklerinin görüşü alınmaksızın tesis edildiğinin ileri sürülmesi karşısında, uyuşmazlığın Avukatlık Kanunu'nun uygulanmasından kaynaklanan kısmının Sekizinci Dairece; Ceza Muhakemesi Kanunu ve Ceza Muhakemesi Kanununun Yürürlük ve Uygulama Şekli Hakkında Kanun'un uygulanmasından kaynaklanan kısmının ise Onuncu Dairece çözümlenmesi gerekmektedir.
@@ -67,6 +73,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Sekizinci 
 
 ## Danıştay 10. D. 2021/2127 E., 2024/956 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082591600)
+
 Anılan Yasa hükümleri birlikte değerlendirildiğinde; avukatların görev sırasında işledikleri suçlardan dolayı yapılacak olan soruşturma, Adalet Bakanlığının vereceği izin üzerine, suçun işlendiği yer Cumhuriyet savcısı tarafından yapılacak olup, ceza muhakemesi kanununa göre soruşturma konusu suçun uzlaşmaya tâbi olması ve kamu davası açılması için yeterli şüphenin bulunması hâlinde, dosyanın uzlaştırma bürosuna gönderilecek olmasına karşın, bu aşamada yapılacak incelemeye istinaden varılacak sonuç, Avukatlık Kanunu'nun 59. maddesi ile belirlendiği üzere 58. maddeye göre yapılan soruşturmaya ait dosyanın Adalet Bakanlığı Ceza İşleri Genel Müdürlüğüne tevdi olunacak olması nedeniyle süreci kesmeyecek, Avukatlık Kanunu ile ilgili Genel Müdürlük tarafından yapılacak inceleme sonunda kovuşturma yapılması gerekli görüldüğü takdirde dosya, suçun işlendiği yer ağır ceza mahkemesine en yakın bulunan ağır ceza mahkemesi Cumhuriyet Savcılığına gönderilecek, Cumhuriyet Savcısının beş gün içinde, iddianamesini düzenleyerek dosyayı son soruşturmanın açılmasına veya açılmasına yer olmadığına karar verilmek üzere ağır ceza mahkemesine vermesi hükmü gereği, uzlaşmanın sonuç doğurması ancak
 Bakanlığın yapacağı incelemenin akabinde mümkün olacaktır.
 
@@ -74,6 +82,8 @@ Suç ihbarı veya şikâyet üzerine ya da resen başlanılan ve uzlaştırma ka
 Cumhuriyet Savcısı tarafından beş gün içinde, iddianame düzenlenecek ve ağır ceza mahkemesince son soruşturmanın açılmasına veya açılmasına yer olmadığına karar verilecek olmakla, savcılığın iddianame hazırlama süresinin de yasal olarak beş günle sınırlanmış olması nedeniyle uzlaştırma hususunun bu sürede incelenip sonuçlandırılması mümkün olamayacağından, son soruşturmanın açılmasına veya açılmamasına dair bir karar verilmesinde hukuki isabetsizlik bulunmamıştır.
 
 ## Danıştay 8. D. 2023/6234 E., 2023/5930 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063963300)
 
 Bölge İdare Mahkemesi kararının özeti:
 
@@ -93,6 +103,8 @@ Uyuşmazlıkta, … Üniversitesi'nde öğretim üyesi olarak görev yapan davac
 
 ## Danıştay 8. D. 2021/5624 E., 2023/5600 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034921700)
+
 Adalet Bakanlığının …
 
 …
@@ -105,6 +117,8 @@ sayılı yazısında, ilgili hakkında 1136 sayılı Kanunun 5/1-a addesinde bel
 
 ## Danıştay 8. D. 2023/2446 E., 2023/2731 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999228500)
+
 Davacı avukatın vekalet ilişkisi kapsamında bakmakta olduğu bir davada, istinaf aşamasında karar verildikten sonra temyiz başvurusunda bulunurken temyiz yoluna başvurma harcı eksik yatırıldığından 7 gün içinde tamamlanması gerektiğine ilişkin yazının tebliğ edildiği, eksik harcı belirtilen sürede tamamlamadığından temyiz başvurusunun reddine dair kararın verildiği ve söz konusu karara karşı yaptığı temyiz başvurusunun da reddedilerek bahse konu kararın kesinleşmesine sebebiyet verdiği iddiası ile davacı avukat hakkında şikayette bulunulması üzerine Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü tarafından, ... tarih ve ... sayılı işlemle, durumun soruşturmayı gerektirir nitelikte görüldüğü gerekçesi ile davacı avukat hakkında soruşturma izni verilmesine ilişkin işlem tesis edilmiştir.
 
 …
@@ -114,6 +128,8 @@ Davacı avukatın vekalet ilişkisi kapsamında bakmakta olduğu bir davada, ist
 Avukatların soruşturma ve kovuşturma izin süreçleri ile ilgili olarak 4483 sayılı Kanun kapsamı dışında özel düzenlemelere yer verildiğinden 4483 sayılı Kanundaki usul uygulanmayacaktır. Bu durumda, avukatlar hakkında Adalet Bakanlığı tarafından Avukatlık Kanunu çerçevesinde yapılan inceleme sonucunda tesis edilen idari işlemlerin iptali istemiyle ancak idare mahkemelerinde dava açılabilecektir.
 
 ## Danıştay 8. D. 2018/5752 E., 2021/2699 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685558100)
 
 Dosyanın incelenmesinden; bahse konu 13 No'lu Genelge yanında hakkında tesis edilen bireysel işlemlerin de iptali istemiyle 2014 yılında açılan bu davada, Danıştay Sekizinci Dairesince verilen "Avukat olan davacı tarafından, hakkında soruşturma izni verilmesine ilişkin …
 
@@ -153,6 +169,8 @@ Cumhuriyet Başsavcılığının iddianamesine yönelik kısmının farklı gere
 
 ## Danıştay 1. D. 2004/531 E., 2005/39 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17870600)
+
 'a isnat edilen eylemin, hakkında hazırlık soruşturması yapılmasını gerektirecek nitelikte bulunmadığı, Av …
 
 . hakkında ise, 1136 sayılı Avukatlık Kanununun 58 inci maddesinde, avukatların avukatlık görevlerinden doğan veya görev sırasında işledikleri suçlardan dolayı haklarında Adalet Bakanlığının vereceği izin üzerine, soruşturmanın, suçun işlendiği yer Cumhuriyet Savcısı tarafından yapılacağı hükme bağlandığı anlaşıldığından, ilgililerce yapılan itirazların kabulüyle İçişleri Bakanının 3.8.2004 günlü, …
@@ -171,10 +189,14 @@ yönünden oyçokluğuyla, Av …
 
 ## Danıştay 2. D. 2004/72 E., 2004/119 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18009600)
+
 1136 sayılı Avukatlık Kanunu'nun 58 inci maddesinde, "Avukatların avukatlık veya Türkiye Barolar Birliği ya da baroların organlarındaki görevlerinden doğan veya görev sırasında işledikleri suçlardan dolayı haklarında Adalet Bakanlığının vereceği izin üzerine, suçun işlendiği yer Cumhuriyet Savcısı tarafından soruşturma yapılacağı", 59 uncu maddesinde, 58 inci maddeye göre yapılan soruşturmaya ait dosyanın Adalet Bakanlığı Ceza İşleri Genel Müdürlüğüne tevdi olunacağı, inceleme sonunda kovuşturma yapılması gerekli görüldüğü takdirde dosyanın, suçun işlendiği yer ağır ceza mahkemesine en yakın bulunan ağır ceza mahkemesi Cumhuriyet Savcılığına gönderileceği, Cumhuriyet Savcısının beş gün içinde, iddianamesini düzenleyerek dosyayı son soruşturmanın açılmasına veya açılmamasına yer olmadığına kararı verilebilmesi için ağır ceza mahkemesine vereceği, iddianamenin bir örneğinin, CMUK'nun hükümleri uyarınca hakkında kovuşturma yapılan avukata tebliğ olunacağı, bu tebliğ üzerene avukatın, kanunda yazılı süre içinde bazı delillerin toplanmasını isteyebileceği veya kabule değer bir istemde bulunursa bu durumun nazara alınacağı, gerekirse soruşturmanın başkan tarafından
 derinleştirilebileceği, haklarında son soruşturmanın açılmasına karar verilen avukatların duruşmalarının, suçun işlendiği yer ağır ceza mahkemesinde yapılacağı durumun avukatın kayıtlı olduğu baroya bildirileceği", 60 ıncı maddesinde, "59 uncu maddede yazılı mahkemelerin tutuklama veya salıverilmeye yahut son soruşturmanın açılmasına yer olmadığına dair kararlarına karşı Cumhuriyet Savcısı veya sanık tarafından genel hükümler uyarınca itiraz olunabileceği, bu itirazın suçun işlendiği yer ağır ceza mahkemesi hariç olmak üzere, itiraz edilen kararı veren mahkemeye en yakın ağır ceza mahkemesinde inceleneceği", 61 inci maddesinde ise, "Ağır cezaya gerektiren suçüstü halinde hazırlık soruşturmasının bazzat Cumhuriyet Savcısı tarafından genel hükümlere göre yapılacağı" hükme bağlanmıştır.
 
 ## Danıştay 2. D. 2002/316 E., 2002/2734 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18221300)
 
 Diğer taraftan sanık kendisinin Üniversitede avukat olarak çalıştığını dolayısıyla ceza soruşturmasının 1136 sayılı Avukatlık Kanunu'nun 58 ve 59 uncu maddesine göre yapılması gerektiğini iddia etmekte ise de, 1136 sayılı Kanun'un 58, 59, 60 ve 61 inci maddeleri hükümleri, özel çalışan avukatlara ilişkin olup, kamuda görevli avukatları kapsamamaktadır.
 
@@ -183,6 +205,8 @@ Diğer taraftan sanık kendisinin Üniversitede avukat olarak çalıştığını
 Açıklanan nedenlerle sanığın itirazının kabulü ile hakkında soruşturma izni verilmesine ilişkin … gün ve … sayılı ... Valisi kararının kaldırılmasına …
 
 ## Danıştay 2. D. 2001/246 E., 2001/773 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17667300)
 
 …
 
@@ -278,6 +302,8 @@ sayılı kararın kaldırılmasına, 2 nci maddeden haklarında soruşturma izni
 
 ## Danıştay 8. D. 1997/1763 E., 1999/3899 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17383500)
+
 Barosuna kayıtlı bir avukat hakkında soruşturma izni verilmemesine ilişkin işlemin iptali istemiyle açılan davada, avukat olan davacıların ... Barosu avukatlarından ...'in şahıslarına karşı iftira suçu işlediğinden bahisle hakkında kamu davacı açılması için ... Cumhuriyet Başsavcılığına başvurdukları, ... Cumhuriyet Başsavcılığı tarafından düzenlenen fezleke ile adı geçen hakkında iftira suçundan soruşturma yapılabilmesi için Avukatlık Kanununun 58/1. maddesi uyarınca izin verilmesinin istendiği ve Adalet Bakanlığınca soruşturma izni verilmemesi üzerine bu davanın açıldığının anlaşıldığı, soruşturma izni verilmesi ya da verilmemesi yolunda tesis edilen işlemlerin konunun adli yargı yerine götürülmesiyle ilgili bir adli işlem olduğu, bu tür işlemleri idari davaya konu olacak kesin ve yürütülmesi zorunlu işlem olarak kabul etme olanağının bulunmadığı gerekçesiyle davayı reddeden ... İdare Mahkemesinin …
 
 …
@@ -291,6 +317,8 @@ Bu nedenle olayda avukat olan kişi hakkında soruşturma izni verilmemesine ili
 …
 
 ## Danıştay 8. D. 1993/1701 E., 1994/225 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17828600)
 
 İstemin Özeti : Avukat olan davacının vekil sıfatıyla açtığı bir davada; dava dilekçesinin içeriğinde kendisine hakaret edildiği savıyla ilgilisinin şikayeti üzerine davacı hakkında kovuşturma yapılması yolunda 1136 sayılı Yasanın 58/1.maddesi uyarınca verilen 30.7.1990 günlü Adalet Bakanlığı izninin iptali istemiyle açılan davayı, dava konusu kovuşturma izninin ceza soruşturmasını ilgilendirdiği, İdari işlem niteliğinde olmadığından İdari davaya konu edilemiyeceği gerekçesiyle 2577 sayılı Yasanın 15.maddesinin 1/b fıkrasına dayanılarak reddeden ...İdare Mahkemesinin …
 

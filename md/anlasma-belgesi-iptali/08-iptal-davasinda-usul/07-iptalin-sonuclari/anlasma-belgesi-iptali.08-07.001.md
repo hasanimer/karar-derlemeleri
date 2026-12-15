@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 12. D. 2024/1911 E., 2024/2667 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049234500)
+
 Dosyanın incelenmesinden;
 
 …
@@ -33,6 +35,8 @@ Valiliği İl Güvenlik Komisyonunca özel güvenlik kimlik kartı ve çalışma
 sayılı işleminin iptali istemiyle dava açıldığı anlaşılmaktadır.
 
 ## Yargıtay 9. HD 2025/9609 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206667800)
 
 Davalı vekili cevap dilekçesinde; işe iade amacıyla ikame edilen Gebze 6.
 
@@ -49,6 +53,8 @@ Dairemizce yapılan değerlendirmede, anlaşma belgesinin veya anlaşmaya dair s
 Anlaşma belgesinin iptaline ilişkin bu dava ile sözleşmenin geçersizliğinin tespitine karar verildiğinde davacının doğrudan alacağına kavuşması ya da işe iadesinin gerçekleşmesi mümkün olmayacaktır. Başka bir anlatımla …
 
 ## Yargıtay 9. HD 2025/5683 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172918900)
 
 Davacı vekili asıl dava dilekçesinde; müvekkilinin 15.02.2016-20.12.2016 ve 25.01.2019-31.08.2019 tarihleri arasında alt işveren ... Şirketinin olduğu ... Şirketine ait hastane inşaatında ve 27.09.2019-30.08.2020 tarihleri arasında yine ...
 
@@ -71,6 +77,8 @@ Arabuluculuk anlaşma belgesinin iptali davası ile alacak veya işe iade davas�
 \- 6325 sayılı Kanun'un 18/5 hükmüne göre açık hüküm nedeniyle, arabuluculuk anlaşma tutanağına bağlanan konularda sahtelik, irade fesadı veya arabuluculuk sürecinde usulsüzlük iddiasında bulunarak dava açmak isteyen kimse öncelikle müstakil bir arabuluculuk anlaşma tutanağının iptali davası açmalı, eğer tutanağın iptaline karar verilir ve bu karar kesinleşirse ancak bu kesinleşmeden sonra arabuluculuk anlaşma tutanağına konu hususlarda dava açılabilmelidir.
 
 ## Yargıtay 9. HD 2025/16 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120256000)
 
 Davacı vekili asıl dava dilekçesinde; müvekkilinin 12.02.2011 tarihinde alt işverenler nezdinde elektrik arıza işinde çalışmaya başladığını, sözleşmenin müvekkili tarafından haklı nedenlerle feshedildiğini ileri sürerek kıdem tazminatı ile fazla çalışma, ulusal bayram genel tatil, yıllık izin, asgari geçim indirimi alacaklarının davalı ...'tan tahsilini, birleşen dava dilekçesinde ise; birleşen davanın davalıları ile davacı arasında düzenlenmiş olan 15.02.2019 tarihli ihtiyari arabuluculuk tutanağının iptalini talep etmiştir.
 

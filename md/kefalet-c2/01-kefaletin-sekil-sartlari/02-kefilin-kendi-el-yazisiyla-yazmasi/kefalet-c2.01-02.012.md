@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2019/683 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/503995700)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesi 25/01/2018 tarihli, 2016/515 Esas - 2018/57 Karar sayılı kararında, "...Toplanan tüm deliller ve alınan bilirkişi raporuna göre, kefalet belgesindeki yazı ve rakamların davalının eli ürünü olmadığı bu durumun Borçlar Kanunun 583 maddesine aykırılık teşkil ettiği yine kefalet belgesindeki tarihin sözleşme tarihinden önce olduğu, sözleşmeye yapılmadan kefalet sözleşmesinin düzenlendiği hususları dikkate alındığında davalının kefaletinin geçerli olmadığı, sonucuna varılarak itirazın iptali davasının reddine karar verilmiştir.
 
 …
@@ -33,6 +35,8 @@ Ancak 15.03.2017 tarihli dilekçede belirttiğim rakam ve ibareler benim tarafı
 HÜKÜM : Gerekçesi yukarıda açıklandığı üzere; HMK'nın 353/1.b.1. maddesi uyarınca, her iki taraf vekillerinin istinaf başvurularının ayrı ayrı esastan reddine; İlk Derece Mahkemesinin gerekçesinde hukukun uygulanmasında kısmen hata yapıldığı ve bunun düzeltilmesi gerektiği anlaşılmakla …
 
 ## İstanbul BAM 18. HD 2019/476 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/488299700)
 
 Davalı istinaf dilekçesinde özetle; ilk derece mahkemesindeki savunmasını tekrarla, kredili borçlu şirketin ticari kredilerine kefil olarak imza attığını, çek bedellerine kefil olarak imza atmadığını, sözleşmeyi okumadan ve bilgilendirilmeden imzalamadığından sorumluluğu olmadığından kararın usul ve yasaya aykırı olduğunu, kararın kaldırılarak davanın reddine karar verilmesini talep etmiştir.
 
@@ -47,6 +51,8 @@ Celp edilen, dosyada örneği mevcut sözleşme ve icra dosyaları örneğinden,
 HMK m.353/1-b-1 gereğince istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 12. HD 2018/1080 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/435781900)
 
 İLK DERECE MAHKEMESİ KARARI:
 Mahkemece, taraflar arasında bağıtlanan bila tarihli ve 1 yıl süreli "Acentelik Sözleşmesi" gereğince davalının davalı şirketin acentesi olarak faaliyet gösterdiği, sözleşmenin 21.maddesi gereğince davalı ...'in bu sözleşmeyi müteselsil kefil sıfatıyla imzaladığı ancak sözleşmede kefalet limiti bulunmadığından TBK 583.maddesi gereğince kefaletinin geçerli olmadığı ve bu nedenle borçtan sorumlu tutulamayacağı, davacının davalı yana ait cari hesap özeti ve iptal edilen poliçelerden dolayı davalı acenteden takip tarihi itibariyle 45.258,76- TL tutarında alacaklı olduğu, sözleşme kapsamında verilen 3.000-TL tutarlı teminat mektubunun dava açıldıktan sonra nakde çevrildiği ve davalı şirketin borcunun 42.995,34 -TL'ne düştüğü belirlenmiş ise de, bu tahsilatla borç tamamen sona ermediğine bu durumun nihai infaz aşamasında icra müdürlüğüncce dikkate alınması gerektiği, takip tarihi itibariyle davacının davalı acenteden 45.258,76 -TL tutarında alacaklı olduğu belirlendiğinden takip dosyasındaki itirazının bu miktar üzerinden iptaline, davacı alacağı likit olup, davalı itirazında haksız bulunduğundan İ.İ.K.nun 67/2. maddesi hükmü gereğince takdiren tespit edilen miktarın % 20'si oranında

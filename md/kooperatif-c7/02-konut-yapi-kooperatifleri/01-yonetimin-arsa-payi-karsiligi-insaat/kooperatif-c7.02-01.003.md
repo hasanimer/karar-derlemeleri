@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2024/517 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105398300)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
 …
@@ -43,6 +45,8 @@ Değerlendirme bölümünün (1) numaralı bendinde açıklanan sebeplerle daval
 
 ## Yargıtay 6. HD 2023/4303 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990815900)
+
 Davacı vekili dava dilekçesinde; dava dışı arsa sahipleri ile yine dava dışı yüklenici arasında Büyükçekmece 2. Noterliğinin 20.03.2006 tarih ve 8812 yevmiye numaralı kat karşılığı inşaat sözleşmesi imzalandığını, daha sonra müvekkilinin sözleşmeden kaynaklanan hak ve alacaklarla birlikte taşınmazı arsa sahiplerinden devralarak sözleşmenin tarafı haline geldiğini, Büyükçekmece 2. Asliye Hukuk Mahkemesi’nin 2007/362 Esas, 2012/446 Karar sayılı ilamı ile kat karşılığı inşaat sözleşmesinin geriye etkili feshine karar verildiğini ve kararın kesinleştiğini, yükleniciye avans niteliğinde verilen ve davalıya satılan 1007 ada 10 parsel 2.
 
 …
@@ -54,6 +58,8 @@ Davalı, süresinde cevap dilekçesi sunmamış, 6100 sayılı HMK 128. maddesi 
 2.4. Dosya kapsamının incelenmesinde, kat karşılığı inşaat sözleşmesini devralan arsa sahibi sıfatındaki davacı kooperatif ile dava dışı yüklenici arasındaki kat karşılığı inşaat sözleşmesinin geriye etkili feshine karar verilmiş olması ve davalının usulüne uygun cevap dilekçesi sunmamış olduğu, davalı vekilinin 21/11/2019 havale tarihli istinaf dilekçesinde de sadece iyiniyet savunmasında bulunduğu, daha sonra 15/08/2020 tarihli sunduğu ek istinaf dilekçesinde ise yeni savunmalar ve deliller sunduğu, 15/08/2020 tarihli ek dilekçesinin Bölge Adliye Mahkemesince süresi dışında sunulduğundan dikkate alınmadığı, bu hali ile sadece iyiniyet savunması bakımından davalının TMK 1023. maddesi kapsamında kazanımının korunamayacağının anlaşılması karşısında verilen kararda hukuka aykırı bir yan bulunmadığı anlaşılmıştır.
 
 ## Yargıtay 6. HD 2023/4302 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990814600)
 
 Davacı vekili dava dilekçesinde; dava dışı arsa sahipleri ile yine dava dışı yüklenici ... Turizm Eğitim ve Yatırım Tic. San.Ltd Şti. arasında Büyükçekmece 2.
 
@@ -71,6 +77,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 6. HD 2023/3474 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985073600)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı kooperatif arasında arsa payı karşılığı inşaat sözleşmesi imzaladığını, ancak davalı kooperatifin sözleşmenin imzalanmasından yaklaşık bir yıl sonra sözleşmenin hükümsüz olduğunu bildirdiğini, bu bildirim ile sözleşmenin ifasının imkansız hale geldiğini ileri sürerek, sözleşme gereği şimdiye kadar yaptığı harcamalar ile mahrum kalınan kâr nedeniyle 1.250.000,00 TL'nin davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -86,6 +94,8 @@ Taraflar arasında adi yazılı şekilde düzenlenen 08.06.2012 tarihli ön söz
 Mahkeme kararının gerekçesinin değiştirilerek ve DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 6. HD 2023/2086 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937061100)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -106,6 +116,8 @@ Birbiri ile çelişkili iki bozma kararı olması nedeni ile incelemenin Hukuk G
 Davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2023/1606 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910696000)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -131,6 +143,8 @@ Mahkemece; davalı kooperatifin arsa payı karşılığı inşaat sözleşmesini
 
 ## Yargıtay 6. HD 2022/4408 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837227300)
+
 Davacı yüklenici kooperatif vekili dava dilekçesinde özetle, müvekkil ile aralarında davalının da bulunduğu taşınmaz hissedarları ile Ankara 5. Noterliğinin 19.08.2010 tarih ve 9710 yevmiye numaralı arsa payı karşılığı inşaat sözleşmesi imzalandığını, müvekkilin sözleşmeden kaynaklanan yükümlülüklerini yerine getirerek iskan ruhsatı aldığını, buna karşın davalının sözleşme gereğince müvekkiline isabet eden 2 numaralı bağımsız bölümü devre yanaşmadığını belirterek söz konusu bağımsız bölümün davalı adına olan tapu kaydının iptali ile müvekkil adına tesciline karar verilmesini talep etmiştir.
 
 Davalı cevap ve birleşen dava dilekçesinde özetle; sözleşme gereğince davacı tarafa verilmesi gereken 2 numaralı bağımsız bölümün 23.11.2010 tarihli protokol ile 180.000,00 TL bedel karşılığı müvekkiline satıldığını, kat irtifakı tesisi işlemleri sırasında bağımsız bölümün tapu kaydının kooperatif tarafından müvekkil adına çıkartıldığını belirterek asıl davanın reddine karar verilmesini talep etmiş; birleşen davasında ise ödediği 180.000,00 TL satış bedelinin tahsilini talep etmiştir.
@@ -150,6 +164,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle asıl dava davalısı– birleşen dav
 
 ## Yargıtay 6. HD 2022/2598 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776419000)
+
 Davacı arsa sahibi, davalı kooperatif ile arasında imzalanan 11/03/1994 tarihli kat karşılığı inşaat sözleşmesinin cezai şart başlıklı 18/d maddesinde "Bu sözleşme gereğince Kooperatife ait edimlerden yerine getirilmeyenler olur da arsa sahipleri bundan zarar görür ise, gördüğü zararların iki katını aylık %20 gecikme cezası ile birlikte geri alır" düzenlemesi mevcuttur. Davacı tarafça bu düzenleme gereği davacı tarafın sorumluluğunda olmasına karşın kendilerince ödenen trafonun TEDAŞ'a devri ve bağımsız bölümlerin ferdi aboneliğe geçmesi için dosyaların hazırlanması ile ilgili 47.100,00 TL’nin 2 katı olan 94.100.00 TL'nin tahsili için başlatılan takibe itirazın iptali talep edilmiştir.
 
 …
@@ -157,6 +173,8 @@ Davacı arsa sahibi, davalı kooperatif ile arasında imzalanan 11/03/1994 tarih
 SONUÇ: Yukarıda açıklanan nedenlerle İzmir Bölge Adliye Mahkemesi 22.Hukuk Dairesinin 28/01/2021 tarih ve 2021/679 Esas 2021/672 Karar sayılı kararın kaldırılarak ilk derece mahkemesi kararının davacılar yararına BOZULMASINA …
 
 ## Yargıtay 1. HD 2022/2127 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782077700)
 
 Davacı ... vekili, mülkiyeti Hazineye ait olan Ankara ili, Yenimahalle ilçesi, Macun Mahallesindeki 7622 ada 11 parsel sayılı taşınmazın Hazine tarafından 4706 sayılı Kanun'un 4916 sayılı Kanun'la değişik 4. maddesine istinaden davalı Kooperatife satıldığını ve taşınmaz kaydına "satış amacı dışında kullanılamaz" şerhi konulduğunu, ancak davalının 4706 sayılı Kanun'a aykırı davranarak kat karşılığı inşaat ve satış vaadi sözleşmesi ile taşınmazın %47,50'sini yüklenici firmaya temlik edeceğini taahhüt ve kabul ettiğini ileri sürerek, tapu kaydının iptali ile Hazine adına tesciline karar verilmesini istemiştir.
 
@@ -176,6 +194,8 @@ Yukarıda açıklanan nedenlerle; davalı vekilinin yerinde görülen temyiz iti
 
 ## Yargıtay 23. HD 2021/257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631449000)
+
 Davacı vekili, müvekkilinin davalı kooperatif üyesi olduğunu, kooperatif ile arsa sahibi diğer davalılar arasında imzalanan arsa payı karşılığı inşaat sözleşmesiyle, taşınmaz üzerinde inşa edilen bağımsız bölümlerin, arsa sahiplerine ve ferdileşme yoluyla kooperatif üyelerine teslim edildiği halde borcu olduğu gerekçesiyle müvekkilinin tapusunun verilmemesi üzerine açtığı menfi tespit davasının, müvekkili lehinde sonuçlandığını ileri sürerek, müvekkiline isabet eden zemin kat 2 no'lu bağımsız bölümün müvekkili adına tapuya tescilini talep ve dava etmiştir.
 
 Davalı ... vekili, arsa sahibi olarak davacıya bir taahhütleri olmadığını, aralarında hukuki bir ilişki bulunmadığını savunarak, davanın reddini istemiştir.
@@ -189,6 +209,8 @@ Mahkeme kararı Dairemizin 17.11.2014 günlü, 2014/4112E., 2014/7308K. Sayılı
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 23. HD 2020/4304 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/624667400)
 
 Davacı vekili, davalı kooperatife üye olan müvekkilinin toplam 30.372,00 TL ödeme yaptığını, üye olurken kendisine verilmesi taahhüt edilen 2 no.lu dairenin teslim edilmediğini, inşaatların tamamlanma ihtimali bulunmadığını, üyelerden toplanan paraların nereye harcandığının belirsiz olduğunu, bu nedenle ödenen paralardan, kooperatif yöneticisi olan diğer davalıların da sorumlu olduklarını ileri sürerek, 30.372,00 TL’nin davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
 
@@ -210,6 +232,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalılar ... ve ... vekili ile daval
 
 ## Yargıtay 23. HD 2020/3425 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615594500)
+
 Davacı vekili, müvekkilini, davalı Kooperatife üye olduğunu tüm yükümlülüklerini yerine getirmesine rağmen kooperatifçe adına tahsis edilen taşınmazın tapusunun kendisine verilmediğini, taşınmazın halen arsa sahiplerinin üzerine kayıtlı olduğunu, taşınmazda halâ eksik imalatın olduğunu ileri sürerek; dairenin eksiksiz ve tam teslimi ile tapu kaydının iptali ile müvekkili adına tapuya tesciline; taşınmazın aynen tesliminin mümkün olmaması halinde tazminat (şimdilik 50.000,00 TL olmak kaydıyla) miktarının tespiti ve faizi ile birlikte tahsilini, dairenin teslim edilmemesi nedeniyle şimdilik 10.000 TL kira bedelinin dava tarihinden itibaren işleyecek faizi birlikte tahsiline, yargılama giderleri ile vekalet ücretinin karşı tarafa tahmiline karar verilmesini talep ve dava etmiştir.
 
 Davalı Kooperatif vekili, arsa sahipleri ile müteahhit ...Yapı inşaat Sanayi Tic. Ltd Şti arasında yapılan arsa payı karşılığı inşaat sözleşmesi gereğince genel iskan alınmadan 2 dairenin satışının verilmeyeceği bu nedenle davalıların talebinin karşılanamadığını, üç yıl önce diğer üyelerle birlikte dairenin anahtarlarının davacıya teslim edildiğini, bu nedenle ecrimisil talebinde bulunamayacağını savunarak davanın reddini istemiştir.
@@ -227,6 +251,8 @@ Somut olayda davalı arsa sahiplerinin sözleşmeden doğan haklarını, teminat
 SONUÇ: Yukarıda açıklanan nedenlerle, davalılar ... ve ... vekilinin temyiz itirazlarının kabulü ile hükmün, temyiz eden davalılar yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2019/5145 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/558489300)
 
 Dosya kapsamında bulunan 29.08.2007 tarihli “Özel Takas Sözleşmesi” başlıklı sözleşme, fer'i müdahil ... ile ....mirasçıları ... ve ... arasında imzalanmış olup davalı kooperatif takas sözleşmesinin tarafı değildir. Bu sözleşmeden sonra davacı kooperatif ile arsa sahipleri arasında 05.03.1998 tarihinde düzenlenip imzalanan Düzenleme Şeklinde Gayrimenkul Satış Vaadi ve Kat Karşılığı İnşaat Sözleşmesi adi şekilde yapılmış olmakla birlikte bu sözleşme gereğince edimlerin yerine getirilmesi ve bir kısım bağımsız bölümlerde pay devrinin yapılmış olması sebebi ile geçersizliğinin ileri sürülmesi hakkın kötüye kullanılması niteliğinde olup imzalayan tarafları bağlayıcı olduğu anlaşılan sözleşmede, A blok 6 nolu bağımsız bölümün arsa sahiplerinden ..., ... ve ...’e verilmesi kararlaştırılmıştır. Yine aynı sözleşmenin 1. maddesinin son paragrafında; A blokta 11 ve 12 nolu dükkanlar oluştuğu, her dükkanda da kooperatif ve arsa sahiplerinin 1/2 hakka sahip olduklarının düzenlendiği ve her daireye 1/20 oranında dükkanlardan pay verileceği kabul edilmiştir.
 A blok 12 nolu bağımsız bölümün intikâlleri ile birlikte tapu kayıtlarının incelenmesinde; davalı ...’nın davalılar ... ve ...’e ait 88/2640 payı satın alarak tapuda ... adına 1/30’ar pay kaydının yapıldığı, ...’in bu bağımsız bölümde 88/2640 payının bulunduğu, söz konusu parselin 1/2’sine isabet eden 1320/2640 payın . ...’a ait olup bu şahsın da dava dışı ilk yüklenici .... İnş. ... Ltd. Şti.’nin yetkilisi olduğu, söz konusu parselde davalı ...’nın satın aldığı hisselerin davacı kooperatife 05.03.1998 tarihli sözleşme ile verilecek 1/2 pay olmadığı ve bu payın dava dışı... adına kayıtlı olduğu anlaşılmaktadır.

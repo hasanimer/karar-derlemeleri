@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2008/209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76651400)
+
 2926 sayılı Kanunun 2 nci maddesine göre, diğer sosyal güvenlik kuruluşları kapsamı dışında kalan ve herhangi bir işverene hizmet akdi ile bağlı olmaksızın tarımsal faaliyetlerde bulunanlar, diğer koşulların da varlığı durumunda tarım Bağ-Kur sigortalısı sayıldıkları gibi, 6 ncı madde gereğince, bu kişilerin sigortalılıkları, diğer sosyal güvenlik kuruluşları kapsamına tabi bir işte çalışmaya başladıkları tarihten bir gün önce sona ermektedir. Bununla birlikte, 5 inci maddede açıklanan sigortalı olmak hak ve yükümlülüğünden vazgeçilemeyeceği ve kaçınılamayacağı hükmü, 9 uncu maddede yer alan Kurum’un resen tescil yükümü ile birlikte gözetildiğinde, tarım Bağ-Kur sigortalısı olup Sosyal Sigortalar Kurumu kapsamına tabi bir işte çalışmaya başlaması nedeniyle sigortalılığı sona erdirilen bir kişinin, anılan çalışmanın bitiminde tarım Bağ-Kur sigortalılığının yeniden başlatılması gerekir ise de, bunun için tarımsal faaliyette bulunulduğunun kanıtlanması zorunludur. Kanunun 3/b maddesine göre tarımsal faaliyet, kendi mülkünde, ortaklık veya kiralamak suretiyle başkalarının mülkünde, kamuya ait yerlerde yapılabilir.
 10 uncu maddede sayılan, makam, kurum, kuruluş, kooperatif, birlik, şirket ve banka kayıtları ise tescile ve sigortalılığının başlangıcına esas kabul edilmektedir. Ayrıca belirtmek gerekirse, 2 nci maddeye göre sigortalı sayılmanın bir koşulu da, 3/b maddesinde belirtilen tarımsal faaliyetin kesintisiz sürdürülmesidir. Öte yandan, 36 ncı maddede de, Kurumun prim alacaklarının Bakanlar Kurulu kararı ile ürün bedellerinden tevkif suretiyle tahsil edilmesi olanağını öngörülmüştür.
 
@@ -104,6 +106,8 @@ Eldeki davada davacı, tazminat ile iptal ve tescil istekleri yönünden, takas 
 
 ## Yargıtay 5. HD 2025/14996 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194589800)
+
 Mahkemece bozma ilamına uyularak yeniden yapılan yargılama sonucunda davanın kabulüne karar verilmiştir.
 
 …
@@ -121,6 +125,8 @@ Davalı Hazine vekilinin temyiz itirazlarının kısmen kabulü ile Mahkeme kara
 
 ## Yargıtay 6. HD 2025/3167 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184237500)
+
 Mahkemece bozmaya uyularak verilen karar, asıl davada asli müdahil ... vekili, asıl ve birleşen 2010/172 Esas sayılı davalarda davacı Müflis ... Konut Yapı Kooperatifi iflas idaresi vekili, birleşen 2009/117 Esas sayılı davada davacı ...
 
 …
@@ -132,6 +138,8 @@ Bilirkişi raporu ile de belirlendiği üzere, davacı şirket, yüklenici şirk
 (2) numaralı bentte açıklanan sebeplerle; asıl davada davalı .... Konut Yapı Kooperatifi vekilinin diğer temyiz itirazlarının, (3) numaralı bentte açıklanan sebeplerle; asıl davada asli müdahil ... vekilinin temyiz itirazlarının ve (4) numaralı bentte açıklanan sebeplerle; birleşen 2019/117 Esas sayılı davada davacı ... Sis. İnş. Malz... Ltd. Şti. vekilinin temyiz itirazlarının kabulü ile mahkeme kararının adı geçenler yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/2805 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176625100)
 
 Davacılar vekili dava dilekçesinde; müvekkillerinin davalı kooperatif üyesi olduklarını, ancak kooperatifin 27.08.2020 tarihinde yapmış olduğu genel kurula davacı ...'nun davet edilmediğini, diğer davacılar ... ve ...'e ise yapılan davetin kanun ve Anasözleşmeden yer alan usullere uyulmadan yapıldığını, davacı ...'nun kooperatifin genel kurul toplantısından tesadüfen haberdar olduğunu, usule uygun çağrı yapılması için bildirimde bulunduğunu, ancak bildirime cevap verilmediğini, 07.09.2020 tarih ihtarname ile genel kurul çağrısının yapılmamasının usulsüz olduğunu, toplantıda gündeme madde eklemek istediğini belirttiğini, ancak ihtarnameye bir cevap verilmediğini, davacılar ... ve ...'na gönderilen davetiyede 02.07.2020, 09.07.2020 ve 16.07.2020 tarihlerinde davacıların mazeret bildirmeden toplantıya gelmediklerinden olağan genel kurul toplantı kararının alınamadığı, bu sebeple genel kurula çağrının denetim kurulu tarafından yapıldığı iddialarının asılsız olduğunu, davacıların kooperatifinde katılmış olduğu son toplantının 28.06.2019 tarihli olduğunu, davalı kooperatif tarafından kötüniyetli olarak 2019 yılında yapılan genel kurul toplantısını yok sayılarak alınan kararları tescil
 ettirmeyerek kanuni sorumluluğun yerine getirilmediğini, sorumluluktan kurtulmak amaçlı karar defterinin bilinçli olarak kaybedildiğini, davacılar ... ile ... hakkında ilgili defterlerin kaybedildiği iddiaları ile suç duyurusunda bulunulsa da müvekkilleri lehine kovuşturmaya yer olmadığına karar verildiğini, dava konusu 27.08.2020 tarihli genel kurul toplantısının, yetkili organ olan 2019 yılı yönetim kurulu atlanmak suretiyle denetim kurulu adı altında yetkisiz kişiler tarafından çağrılarak yapıldığını, usulsüz olarak ..., ..., ... isimli kişilerin toplantıya katılarak oy kullandığı, Kooperatifler Kanununun 53. maddesine göre toplantıya yetkisiz olarak katılıp oy kullanmanın alınan kararların bozulması sonucunu doğuracağını açıkça belirttiğini, 27.08.2020 tarihli genel kurul toplantısında yönetim kurulu asil üyeliklerine ..., ..., ...'in seçildiğini, ancak ... ve ...'in kooperatif üye ve ortağı olmadığından seçilme şartlarını taşımadıklarını, aidatlar arttırılarak davacıların mağdur edildiğini belirterek dava konusu genel kurulda yönetim kurulu üyesi olarak seçilen ..., ... ve ...'in bu sıfatlarını kullanarak işlem yapmalarının tedbiren engellenmesine, 27.08.2020 tarihinde yapılan
@@ -154,6 +162,8 @@ tüm üyelerce müzakere edildiği belirterek, davanın reddini istemiştir.
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 1. HD 2024/7082 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1121129900)
 
 Mahkemece bozma kararına uyularak yapılan yargılama sonucunda davanın davacı ... yönünden kabulüne, asli müdahil yönünden reddine karar verilmiş; kararın bir kısım davalılar vekili ile asli müdahil vekili tarafından temyiz edilmesi üzerine; Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
 
@@ -180,6 +190,8 @@ Asli müdahil Hazine vekilinin ve bir kısım davalılar vekilinin temyiz itiraz
 
 ## Yargıtay 1. HD 2024/5793 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098872300)
+
 Mahkemece bozma kararına uyularak yapılan yargılama sonucunda asıl davada tapu iptal ve tescil talebi ile birleştirilen dava yönünden verilen karar kesinleştiğinden yeniden karar verilmesine yer olmadığına; davacının satış bedelinin davalı Antbirlik Genel Müdürlüğüne ödenmesine yönelik talebinin kabulüne karar verilmiş, karar davalılar vekilleri tarafından süresinde temyiz edilmiş olmakla; Tetkik Hâkimi tarafından hazırlanan rapor dinlendikten sonra dosyadaki belgeler incelenip gereği düşünüldü:
 
 …
@@ -199,6 +211,8 @@ Hemen belirtmek gerekir ki, Mahkemenin 16.01.2019 tarihli kararının davalı ..
 Davalı Antbirlik vekilinin temyiz itirazlarının değinilen yönden kabulü ile hükmün 6100 sayılı HMK'nın geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'un 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/2840 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091950500)
 
 Davacı vekili, davalı ...İnş. San. Ve Tic.
 
@@ -220,6 +234,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı ... vekil
 
 ## Yargıtay 6. HD 2024/2551 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085790400)
+
 İlk derece mahkemesince, davacı ile davalı arasında davaya konu borç dışında bir alacak ilişkisi bulunmadığının anlaşıldığı, taraflar arasında düzenlenen protokol uyarınca borcun vadesi gelmeden davalının dava dışı bankadan alacak davası yoluyla protokole konu borcu tahsil ettiği, bu halde inanç sözleşmesinden kaynaklı kooperatif pay satış işleminin iptaline karar verilmesi gerektiği gerekçesiyle davanın kabulüne ile davaya konu kooperatif ortaklık pay devrine ilişkin sözleşmenin iptali ile davacı adına tesciline karar verilmiştir.
 
 …
@@ -229,6 +245,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 SONUÇ: Yukarıda açıklanan nedenlerle Ankara Bölge Adliye Mahkemesi 23. Hukuk Dairesi kararına ilişkin taraflar vekillerinin tüm temyiz istemlerinin reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 2. HD 2024/2450 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040228400)
 
 Davacı-davalı kadın vekili 2006/337 Esas sayılı dava (asıl dava) dosyasında açılan dava dilekçesinde; müvekkilinin bir dönem memur olarak çalıştığını, daha sonra 1971 yılında serbest avukatlığa başladığını, fasılasız olarak serbest avukatlık yapmakta olduğunu, davalı-davacının ise...
 
@@ -247,6 +265,8 @@ Davacı-davalı kadın ile temlik alanlar vekilinin dava değeri ve ıslah dilek
 
 ## Yargıtay 7. HD 2024/2409 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041010000)
+
 Davacı vekili dava dilekçesinde; ... ilçesi, 639 ada 2 parselin ... Belediyesi tarafından ... Konut Yapı Kooperatifleri Birliğine tahsis edildiğini, bu birliğinde arsayı ...
 
 …
@@ -262,6 +282,8 @@ Yukarıda yapılan açıklamalar ışığında; davacı kendi edimini yerine get
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/1247 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124357300)
 
 Davacılar vekili dava dilekçesinde; müvekkili şirketin, yüklenici sıfatıyla üstlendiği bir işin yapımında kullanmak üzere davalı şirketten iş makineleri satın aldığını, bu hususta taraflar arasında sözleşme akdedildiğini, sözleşmeyle, makinelerin finansal kiralama sözleşmesiyle alınacağı, satıcı olan davalının finansal kira bedellerinin ödenmesi hususunda alıcıya peşinat desteği sağlayacağı, alıcının ise peşinat desteğini muhtelif tarihli bonolarla ödeyeceğinin kararlaştırıldığını, müvekkili şirketin sözleşmeden kaynaklanan borcunu davalıya ödemesine rağmen davalının sözleşmeyle aldığı bonoları takibe koyduğunu, müvekkili şirketin bu takipler nedeniyle zor durumda kaldığını ve davalıyla uzlaşmaya çalıştığını, davalının uzlaşmak için ödeme talep etmesi üzerine müvekkili şirketin ortaklarından olan ...'ın eşi olan davacı ...'ın bir kooperatifte bulunan hissesini sembolik bir bedelle davalıya devretmek zorunda kaldığını ancak davalının bu aşamadan sonra dahi taahhütlerini yerine getirmediğini, müvekkilinin davalının eylemleri sebebiyle zarara uğradığını ileri sürerek müvekkillerinin davalıya borçlu olmadığının tespitine, 50.000,00 TL tazminatın davalıdan tahsiline ve davalı şirkete
 devredilen kooperatif hissesinin iptali ile müvekkili ... adına tesciline karar verilmesini talep etmiştir.
@@ -279,6 +301,8 @@ Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş
 Davacılar vekilinin temyiz itirazlarının kabulü ile mahkeme kararının, hüküm fıkrasının birinci ve ikinci paragraflarında yer alan "Beykoz" ibaresinin hüküm fıkrasından tamamıyla çıkartılıp yerlerine "Anadolu" ibaresinin yazılması suretiyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 7. HD 2024/487 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006649800)
 
 Davacı vekili dava dilekçesinde; davacı tarafça 2002 Mali Yılı Genel ve Katma Bütçe Kanunlaşıncaya Kadar Devlet Harcamalarının Yapılmasına ve Devlet Gelirlerinin Tahsiline Yetki Verilmesine Dair Kanun'un 7 inci maddesi ve 260 sayılı Milli Emlak Genel Tebliği uyarınca Maliye Hazinesi adına kayıtlı iken 12.09.2003 tarihli satış akdi ile S.S. Balkanlar ...
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 2. D. 2021/10202 E., 2025/2847 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185744000)
+
 1136 sayılı Avukatlık Kanunu'nun "Avukatlık Ücreti" başlıklı 164. maddesinde; avukatlık ücretinin, avukatın hukuki yardımının karşılığı olan meblağı veya değeri ifade ettiği, 168. maddesinin son fıkrasında; avukatlık ücretinin takdirinde, hukuki yardımın tamamlandığı veya dava sonunda hüküm verildiği tarihte yürürlükte olan tarifenin esas alınacağı belirtilmiştir.
 
 Dosyanın incelenmesinden; davacının 22 kez meslekten çıkarma cezasıyla cezalandırılmasına ilişkin ... günlü,... sayılı Emniyet Genel Müdürlüğü Yüksek Disiplin Kurulu kararının iptali istemiyle açtığı davada;.... İdare Mahkemesinin ... günlü, E..., K:... sayılı kararıyla her bir disiplin cezasına karşı ayrı ayrı dava açılması gerektiği gerekçesiyle dilekçe ret kararı verilmesi üzerine davacı tarafından duruşma talepli olarak 22 ayrı dava açıldığı, ... İdare Mahkemesince duruşmaya taraf vekillerinin katılımı sağlanarak dava konusu işlemin iptaline, davacı lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca duruşmalı işler için belirlenen 2.075,00-TL tam ücret ödenmesine hükmedildiği, istinaf yoluna başvurulması üzerine ise ... Bölge İdare Mahkemesi .... İdari Dava Dairesince istinaf başvurusunun kabulü ile davanın reddine karar verilerek davalı idareler lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca duruşmalı işler için belirlenen 2.075,00-TL tam ücret ödenmesine hükmedildiği görülmektedir.
@@ -33,6 +35,8 @@ Mevzuatta yer almayan ancak uygulamada ortaya çıkan seri davalar, ihtiyari dav
 Polis memuru olarak görev yapan davacı hakkında, Trafik Tescil Şube Müdürlüğünde görev yaptığı dönemde 104 aracın trafik tescil bilgilerinde usulsüz olarak değişiklikler yaptığı iddiasıyla disiplin soruşturması başlatılmış; dava konusu ... günlü,... sayılı Emniyet Genel Müdürlüğü Yüksek Disiplin Kurulu kararı ile 82 araçla ilgili yapılan işlemler yönünden ceza verme yetkisinin zamanaşımına uğradığı gerekçesiyle dosyanın ilgili bölümlerinin işlemden kaldırılmasına …
 
 ## Danıştay 2. D. 2021/10200 E., 2025/2846 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185683900)
 
 1136 sayılı Avukatlık Kanunu'nun "Avukatlık Ücreti" başlıklı 164. maddesinde; avukatlık ücretinin, avukatın hukuki yardımının karşılığı olan meblağı veya değeri ifade ettiği, 168. maddesinin son fıkrasında; avukatlık ücretinin takdirinde, hukuki yardımın tamamlandığı veya dava sonunda hüküm verildiği tarihte yürürlükte olan tarifenin esas alınacağı belirtilmiştir.
 
@@ -46,6 +50,8 @@ Polis memuru olarak görev yapan davacı hakkında, Trafik Tescil Şube Müdürl
 
 ## Danıştay 2. D. 2021/10182 E., 2025/2845 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185648700)
+
 1136 sayılı Avukatlık Kanunu'nun "Avukatlık Ücreti" başlıklı 164. maddesinde; avukatlık ücretinin, avukatın hukuki yardımının karşılığı olan meblağı veya değeri ifade ettiği, 168. maddesinin son fıkrasında; avukatlık ücretinin takdirinde, hukuki yardımın tamamlandığı veya dava sonunda hüküm verildiği tarihte yürürlükte olan tarifenin esas alınacağı belirtilmiştir.
 
 Dosyanın incelenmesinden; davacının 22 kez meslekten çıkarma cezasıyla cezalandırılmasına ilişkin ... günlü, ... sayılı Emniyet Genel Müdürlüğü Yüksek Disiplin Kurulu kararının iptali istemiyle açtığı davada; ... İdare Mahkemesinin... günlü, E:..., K:... sayılı kararıyla her bir disiplin cezasına karşı ayrı ayrı dava açılması gerektiği gerekçesiyle dilekçe ret kararı verilmesi üzerine davacı tarafından duruşma talepli olarak 22 ayrı dava açıldığı, ... İdare Mahkemesince duruşmaya taraf vekillerinin katılımı sağlanarak dava konusu işlemin iptaline, davacı lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca duruşmalı işler için belirlenen 2.075,00-TL tam ücret ödenmesine hükmedildiği, istinaf yoluna başvurulması üzerine ise ... Bölge İdare Mahkemesi ... İdari Dava Dairesince istinaf başvurusunun kabulü ile davanın reddine karar verilerek davalı idareler lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca duruşmalı işler için belirlenen 2.075,00-TL tam ücret ödenmesine hükmedildiği görülmektedir.
@@ -57,6 +63,8 @@ Mevzuatta yer almayan ancak uygulamada ortaya çıkan seri davalar, ihtiyari dav
 Polis memuru olarak görev yapan davacı hakkında, Trafik Tescil Şube Müdürlüğünde görev yaptığı dönemde 104 aracın trafik tescil bilgilerinde usulsüz olarak değişiklikler yaptığı iddiasıyla disiplin soruşturması başlatılmış; dava konusu ... günlü,... sayılı Emniyet Genel Müdürlüğü Yüksek Disiplin Kurulu kararı ile 82 araçla ilgili yapılan işlemler yönünden ceza verme yetkisinin zamanaşımına uğradığı gerekçesiyle dosyanın ilgili bölümlerinin işlemden kaldırılmasına …
 
 ## Danıştay 2. D. 2021/10199 E., 2025/2844 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185683600)
 
 1136 sayılı Avukatlık Kanunu'nun "Avukatlık Ücreti" başlıklı 164. maddesinde; avukatlık ücretinin, avukatın hukuki yardımının karşılığı olan meblağı veya değeri ifade ettiği, 168. maddesinin son fıkrasında; avukatlık ücretinin takdirinde, hukuki yardımın tamamlandığı veya dava sonunda hüküm verildiği tarihte yürürlükte olan tarifenin esas alınacağı belirtilmiştir.
 
@@ -70,6 +78,8 @@ Polis memuru olarak görev yapan davacı hakkında, Trafik Tescil Şube Müdürl
 
 ## Danıştay 2. D. 2021/10198 E., 2025/2843 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185656900)
+
 1136 sayılı Avukatlık Kanunu'nun "Avukatlık Ücreti" başlıklı 164. maddesinde; avukatlık ücretinin, avukatın hukuki yardımının karşılığı olan meblağı veya değeri ifade ettiği, 168. maddesinin son fıkrasında; avukatlık ücretinin takdirinde, hukuki yardımın tamamlandığı veya dava sonunda hüküm verildiği tarihte yürürlükte olan tarifenin esas alınacağı belirtilmiştir.
 
 Dosyanın incelenmesinden; davacının 22 kez meslekten çıkarma cezasıyla cezalandırılmasına ilişkin ... günlü, ...sayılı Emniyet Genel Müdürlüğü Yüksek Disiplin Kurulu kararının iptali istemiyle açtığı davada; ...İdare Mahkemesinin... günlü, E:..., K:...sayılı kararıyla her bir disiplin cezasına karşı ayrı ayrı dava açılması gerektiği gerekçesiyle dilekçe ret kararı verilmesi üzerine davacı tarafından duruşma talepli olarak 22 ayrı dava açıldığı, ...İdare Mahkemesince duruşmaya taraf vekillerinin katılımı sağlanarak dava konusu işlemin iptaline, davacı lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca duruşmalı işler için belirlenen 2.075,00-TL tam ücret ödenmesine hükmedildiği, istinaf yoluna başvurulması üzerine ise ... Bölge İdare Mahkemesi... İdari Dava Dairesince istinaf başvurusunun kabulü ile davanın reddine karar verilerek davalı idareler lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca duruşmalı işler için belirlenen 2.075,00-TL tam ücret ödenmesine hükmedildiği görülmektedir.
@@ -81,6 +91,8 @@ Mevzuatta yer almayan ancak uygulamada ortaya çıkan seri davalar, ihtiyari dav
 Polis memuru olarak görev yapan davacı hakkında, Trafik Tescil Şube Müdürlüğünde görev yaptığı dönemde 104 aracın trafik tescil bilgilerinde usulsüz olarak değişiklikler yaptığı iddiasıyla disiplin soruşturması başlatılmış; dava konusu ... günlü, ... sayılı Emniyet Genel Müdürlüğü Yüksek Disiplin Kurulu kararı ile 82 araçla ilgili yapılan işlemler yönünden ceza verme yetkisinin zamanaşımına uğradığı gerekçesiyle dosyanın ilgili bölümlerinin işlemden kaldırılmasına …
 
 ## Danıştay 2. D. 2021/10206 E., 2025/2841 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185744400)
 
 1136 sayılı Avukatlık Kanunu'nun "Avukatlık Ücreti" başlıklı 164. maddesinde; avukatlık ücretinin, avukatın hukuki yardımının karşılığı olan meblağı veya değeri ifade ettiği, 168. maddesinin son fıkrasında; avukatlık ücretinin takdirinde, hukuki yardımın tamamlandığı veya dava sonunda hüküm verildiği tarihte yürürlükte olan tarifenin esas alınacağı belirtilmiştir.
 
@@ -94,6 +106,8 @@ Polis memuru olarak görev yapan davacı hakkında, Trafik Tescil Şube Müdürl
 
 ## Danıştay 2. D. 2021/10183 E., 2025/2840 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183663600)
+
 1136 sayılı Avukatlık Kanunu'nun "Avukatlık Ücreti" başlıklı 164. maddesinde; avukatlık ücretinin, avukatın hukuki yardımının karşılığı olan meblağı veya değeri ifade ettiği, 168. maddesinin son fıkrasında; avukatlık ücretinin takdirinde, hukuki yardımın tamamlandığı veya dava sonunda hüküm verildiği tarihte yürürlükte olan tarifenin esas alınacağı belirtilmiştir.
 
 Dosyanın incelenmesinden; davacının 22 kez meslekten çıkarma cezasıyla cezalandırılmasına ilişkin ... günlü,...sayılı Emniyet Genel Müdürlüğü Yüksek Disiplin Kurulu kararının iptali istemiyle açtığı davada; ... İdare Mahkemesinin... günlü, E:..., K:... sayılı kararıyla her bir disiplin cezasına karşı ayrı ayrı dava açılması gerektiği gerekçesiyle dilekçe ret kararı verilmesi üzerine davacı tarafından duruşma talepli olarak 22 ayrı dava açıldığı, ... İdare Mahkemesince duruşmaya taraf vekillerinin katılımı sağlanarak dava konusu işlemin iptaline, davacı lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca duruşmalı işler için belirlenen 2.075,00-TL tam ücret ödenmesine hükmedildiği, istinaf yoluna başvurulması üzerine ise ... Bölge İdare Mahkemesi ... İdari Dava Dairesince istinaf başvurusunun kabulü ile davanın reddine karar verilerek davalı idareler lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca duruşmalı işler için belirlenen 2.075,00-TL tam ücret ödenmesine hükmedildiği görülmektedir.
@@ -105,6 +119,8 @@ Mevzuatta yer almayan ancak uygulamada ortaya çıkan seri davalar, ihtiyari dav
 Polis memuru olarak görev yapan davacı hakkında, Trafik Tescil Şube Müdürlüğünde görev yaptığı dönemde 104 aracın trafik tescil bilgilerinde usulsüz olarak değişiklikler yaptığı iddiasıyla disiplin soruşturması başlatılmış; dava konusu ...günlü, ... sayılı Emniyet Genel Müdürlüğü Yüksek Disiplin Kurulu kararı ile 82 araçla ilgili yapılan işlemler yönünden ceza verme yetkisinin zamanaşımına uğradığı gerekçesiyle dosyanın ilgili bölümlerinin işlemden kaldırılmasına …
 
 ## Danıştay 2. D. 2021/10201 E., 2025/2839 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183655800)
 
 1136 sayılı Avukatlık Kanunu'nun "Avukatlık Ücreti" başlıklı 164. maddesinde; avukatlık ücretinin, avukatın hukuki yardımının karşılığı olan meblağı veya değeri ifade ettiği, 168. maddesinin son fıkrasında; avukatlık ücretinin takdirinde, hukuki yardımın tamamlandığı veya dava sonunda hüküm verildiği tarihte yürürlükte olan tarifenin esas alınacağı belirtilmiştir.
 
@@ -118,6 +134,8 @@ Polis memuru olarak görev yapan davacı hakkında, Trafik Tescil Şube Müdürl
 
 ## Danıştay 2. D. 2021/10197 E., 2025/2838 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183655400)
+
 1136 sayılı Avukatlık Kanunu'nun "Avukatlık Ücreti" başlıklı 164. maddesinde; avukatlık ücretinin, avukatın hukuki yardımının karşılığı olan meblağı veya değeri ifade ettiği, 168. maddesinin son fıkrasında; avukatlık ücretinin takdirinde, hukuki yardımın tamamlandığı veya dava sonunda hüküm verildiği tarihte yürürlükte olan tarifenin esas alınacağı belirtilmiştir.
 
 Dosyanın incelenmesinden; davacının 22 kez meslekten çıkarma cezasıyla cezalandırılmasına ilişkin ... günlü, ...sayılı Emniyet Genel Müdürlüğü Yüksek Disiplin Kurulu kararının iptali istemiyle açtığı davada; ... İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararıyla her bir disiplin cezasına karşı ayrı ayrı dava açılması gerektiği gerekçesiyle dilekçe ret kararı verilmesi üzerine davacı tarafından duruşma talepli olarak 22 ayrı dava açıldığı, ... İdare Mahkemesince duruşmaya taraf vekillerinin katılımı sağlanarak dava konusu işlemin iptaline, davacı lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca duruşmalı işler için belirlenen 2.075,00-TL tam ücret ödenmesine hükmedildiği, istinaf yoluna başvurulması üzerine ise ... Bölge İdare Mahkemesi ...İdari Dava Dairesince istinaf başvurusunun kabulü ile davanın reddine karar verilerek davalı idareler lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca duruşmalı işler için belirlenen 2.075,00-TL tam ücret ödenmesine hükmedildiği görülmektedir.
@@ -130,6 +148,8 @@ Polis memuru olarak görev yapan davacı hakkında, Trafik Tescil Şube Müdürl
 
 ## Danıştay 2. D. 2021/10184 E., 2025/2837 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183671800)
+
 1136 sayılı Avukatlık Kanunu'nun "Avukatlık Ücreti" başlıklı 164. maddesinde; avukatlık ücretinin, avukatın hukuki yardımının karşılığı olan meblağı veya değeri ifade ettiği, 168. maddesinin son fıkrasında; avukatlık ücretinin takdirinde, hukuki yardımın tamamlandığı veya dava sonunda hüküm verildiği tarihte yürürlükte olan tarifenin esas alınacağı belirtilmiştir.
 
 Dosyanın incelenmesinden; davacının 22 kez meslekten çıkarma cezasıyla cezalandırılmasına ilişkin ...günlü, ... sayılı Emniyet Genel Müdürlüğü Yüksek Disiplin Kurulu kararının iptali istemiyle açtığı davada;... İdare Mahkemesinin ... günlü, E:..., K:... sayılı kararıyla her bir disiplin cezasına karşı ayrı ayrı dava açılması gerektiği gerekçesiyle dilekçe ret kararı verilmesi üzerine davacı tarafından duruşma talepli olarak 22 ayrı dava açıldığı, ... İdare Mahkemesince duruşmaya taraf vekillerinin katılımı sağlanarak dava konusu işlemin iptaline, davacı lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca duruşmalı işler için belirlenen 2.075,00-TL tam ücret ödenmesine hükmedildiği, istinaf yoluna başvurulması üzerine ise ... Bölge İdare Mahkemesi ... İdari Dava Dairesince istinaf başvurusunun kabulü ile davanın reddine karar verilerek davalı idareler lehine karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca duruşmalı işler için belirlenen 2.075,00-TL tam ücret ödenmesine hükmedildiği görülmektedir.
@@ -141,6 +161,8 @@ Mevzuatta yer almayan ancak uygulamada ortaya çıkan seri davalar, ihtiyari dav
 Polis memuru olarak görev yapan davacı hakkında, Trafik Tescil Şube Müdürlüğünde görev yaptığı dönemde 104 aracın trafik tescil bilgilerinde usulsüz olarak değişiklikler yaptığı iddiasıyla disiplin soruşturması başlatılmış; dava konusu 14/09/2017 günlü, 2017/305 sayılı Emniyet Genel Müdürlüğü Yüksek Disiplin Kurulu kararı ile 82 araçla ilgili yapılan işlemler yönünden ceza verme yetkisinin zamanaşımına uğradığı gerekçesiyle dosyanın ilgili bölümlerinin işlemden kaldırılmasına …
 
 ## Danıştay 8. D. 2023/2089 E., 2025/2434 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162342200)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -160,6 +182,8 @@ Adalet Bakanlığınca görevi kötüye kullanma suçunun kanunda öngörülen c
 2\. ... Bölge İdare Mahkemesi ...İdari Dava Dairesinin ...gün ve E:..., K:...sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2021/6315 E., 2025/1677 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161127200)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -183,16 +207,22 @@ dayanılarak davacı hakkında tesis edilen ve İdare Mahkemeleri nezdinde dava 
 
 ## Danıştay 8. D. 2025/674 E., 2025/711 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199753100)
+
 2577 sayılı Kanun'un 46. maddesinin birinci fıkrasının (c) bendi gereği belli bir mesleği yapmaktan çıkarılma sonucunu doğuran işlemlere karşı açılan iptal davalarının temyiz yolu ile Danıştay nezdinde incelenme olanağının bulunduğu, 1136 sayılı Avukatlık Kanunu'nun 153. maddesinde ise, hakkında meslekten çıkarma cezasını gerektirebilecek mahiyette bir işten dolayı kovuşturma yapılmakta olan avukatın disiplin kurulu kararı ile tedbir mahiyetinde işten yasaklanabileceğinin düzenlendiği, söz konusu düzenleme gereği tesis edilen işlemlerin ise kovuşturmanın devam ettiği süre zarfında avukatlığa ait mesleki yetkilerin kullanılmasının tedbiren yasaklanması amacını taşıdığı, dolayısıyla avukatlık mesleğinden çıkarılma sonucunu doğuran işlem kapsamında yer almadığı sonucuna ulaşılmıştır.
 
 Bu durumda, müdahil hakkında tedbiren işten yasaklanma kararının kaldırılmasına dair Baro kararının uygun görülmesine ilişkin Türkiye Barolar Birliği kararının iptali istemiyle açılan davada; Bölge İdare Mahkemesince verilen kararın kesin mahiyette olduğu ve 2577 sayılı Kanun'un 46/1-c bendi kapsamında bulunmadığı anlaşıldığından temyiz isteminin incelenmesine yasal olanak bulunmamaktadır.
 
 ## Danıştay 8. D. 2025/720 E., 2025/467 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198851300)
+
 Uyuşmazlıkta, avukat olan davacının 3 ay süreyle işten çıkarma cezası ile cezalandırılmasına ilişkin Ankara Barosu Disiplin Kurulu kararının iptaline karar verilmesi istemiyle açılan davanın, 2577 sayılı İdari Yargılama Usulü Kanunu'nun temyiz kanun yoluna başvurulabilecek davaların tahdidi olarak sayıldığı 46. maddesinin 1. fıkrasının (d) bendinde yer alan "belli bir meslekten, kamu görevinden veya öğrencilik statüsünden çıkarılma sonucunu doğuran işlemlere karşı açılan iptal davası" olarak nitelendirilemeyeceği; öte yandan, avukatlık mesleği ticari faaliyet olarak da değerlendirilemeyeceğinden, bakılan davanın, 2577 sayılı Kanunun 46. maddesinin 1. fıkrasının (e) bendi kapsamında da bulunmadığı anlaşılmaktadır.
 
 Bu durumda, temyiz istemine esas teşkil eden kararın, Bölge İdare Mahkemesinin 2577 sayılı İdari Yargılama Usulü Kanunu'nun 46. maddesine göre temyiz yolu açık olmayan "kesin" kararlarından olduğu anlaşıldığından, temyiz isteminin incelenmesine yasal olanak bulunmamaktadır.
 
 ## Danıştay 8. D. 2025/519 E., 2025/44 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199171400)
 
 Uyuşmazlık, avukat olan davacının 3 ay süreyle işten çıkarma cezası ile cezalandırılmasına ilişkin işlemden kaynaklanmakta olup, söz konusu işlemin davacının meslekten çıkarılması sonucunu doğuran bir yönü bulunmadığından ve temyize konu kararın Bölge İdare Mahkemesinin 2577 sayılı Kanun'un 46. maddesine göre temyiz yolu açık olmayan "kesin" kararlarından olduğu anlaşıldığından, temyiz isteminin incelenmesine yasal olanak bulunmamaktadır.

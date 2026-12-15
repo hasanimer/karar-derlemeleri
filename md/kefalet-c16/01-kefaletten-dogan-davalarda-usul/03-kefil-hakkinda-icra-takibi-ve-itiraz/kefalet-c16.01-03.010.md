@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2022/753 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785651700)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Taraflar arasındaki sözleşmenin 37. maddesinde düzenlenen münhasır delil sözleşmesi hükümleri uyarınca Davacı temlik eden bankanın kayıtları esas alınarak uyuşmazlık çözümüne gidilmiştir, kaldı ki davalılar herhangi bir delil sunmadıkları gibi davaya cevap da vermemişlerdir.
 
 …
@@ -34,6 +36,8 @@ Eldeki davada, dava konusu nakdi kredi alacağı likit (belirlenebilir) olup, ma
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davalı ... vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2022/747 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785811700)
 
 …
 
@@ -48,6 +52,8 @@ KARAR: Yukarıda açıklanan nedenlerle:1-Davalı vekilinin istinaf başvurusunu
 
 ## Sakarya BAM 7. HD 2022/708 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747688200)
+
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; kefilin asıl borçluya veya mirasçılarına ait olan ve asıl borçlunun ödeme güçsüzlüğünden doğmayan bütün def'ilerini alacaklıya karşı ileri sürme hakkına sahip olduğunu ve bunları ileri sürmek zorunda olduğunu, yanılma veya sözleşme yapma ehliyetsizliği ya da zaman aşımına uğramış bir borç sebebi ile borçlunun yükümlü olmadığı bir borca bilerek kefalet halinin bu hüküm dışında olduğunu, müteselsil kefil olan davalı ...'ın asıl borçlunun sahip olduğu, ödeme güçsüzlüğü hariç tüm def'i haklarına sahip olduğunu, bu nedenle İİK 45. maddesi uyarınca taşınmaz ipoteği ile teminat altına alınmış olan kefalet sözleşmesine dayanarak kefil veya asıl borçluya genel haciz yolu ile takip yapabilmek için öncelikle taşınmaz ipoteğine başvurulması gerektiğini, her ne kadar TBK'nın 586/1'e göre müteselsil kefile taşınmaz ipoteği olsa bile ifada gecikme ve ihtarın sonuçsuz kalması halinde başvurulabileceği belirtmiş olsa da İİK'nın alacak takibi konusunda özel-genel kanun hiyerarşisinde özel kanun sıfatına sahip olması sebebi ile uygulanacak kanun maddesinin İİK'nın 45. maddesi olduğunu, buna göre taşınmaz rehninin paraya çevrilmeden kefillere
 başvurulmasının mümkün olmadığını, davacı tarafın fahiş temerrüt faizlerini tartışmaya ve ortaklaşa bir zeminde anlaşmaya imkan vermeyecek şekilde müşterilere ve kefillere sunmasının yanlış olduğunu, kredi sözleşmesi bilgi ve bilgi formunun aynı gün taraflara verildiğini ve imzalatıldığını, içeriği hakkında okuyup anlamaları için süre verilmediğini, takip talebinde istenilen %32,5 temerrüt faizinin tam da bu şekilde kefile ve asıl borçluya dayatılmış bir oran olduğunu, faiz oranına ve borcun varlığını reddetmekle birlikte aksi kanaatte olunması halinde itiraz etmekte olduklarını, tüm bu nedenlerle; haksız ve yersiz davanın reddine, davacının asıl alacağın %20'sinden az olmamak üzere kötü niyet tazminatına hükmedilmesine, karar verilmesini talep etmiştir.
 
@@ -61,6 +67,8 @@ Eldeki davada davacı banka,dava dışı kişiyle bağıtlanan genel kredi sözl
 
 ## İstanbul BAM 16. HD 2022/362 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733051000)
+
 İLK DERECE MAHKEMESİ KARARI: İstanbul 4. Asliye Ticaret Mahkemesi'nin 10.09.2017 tarih ve 2018/873 Esas - 2019/731 Karar sayılı kararıyla; "... tüm dosya kapsamındaki deliller ile yargılama sırasında grafolog bilirkişiden alınan rapor sonucunda; davacının İstanbul ...İcra Müdürlüğü'nün ...
 
 …
@@ -73,6 +81,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf talebinin
 
 ## İstanbul BAM 16. HD 2021/1966 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/702227500)
+
 İLK DERECE MAHKEMESİ KARARI: İstanbul 14. Asliye Ticaret Mahkemesi'nin 22.11.2018 tarih ve 2017/552 Esas - 2018/1117 Karar sayılı kararıyla; "...takibin davacılara yöneltilmesi nedeninin kefalet şartındaki 'Sözleşmeden doğan tüm borçlarını kapsamak üzere' ibaresinin olmadığı, '..faktoring sözleşmesi kapsamında imza attığımız tarihten önce doğmuş borçları da dahil olmak üzere' ibaresinin olduğu; bu ibare gereğince davacıların dava dışı ...
 
 …
@@ -84,6 +94,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf talebinin
 
 ## Sakarya BAM 7. HD 2021/1879 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/705650400)
+
 İlk derece mahkemesince; "... İhtiyati hacze itiraz eden Gençer Alüminyum Profil San.ve Tic.A.Ş.'ın itirazının kabulü ile; mahkememizin 02/10/2019 tarihli 2019/470-473 D.İş sayılı dosyasından verilen ihtiyati haczin iş bu itiraz eden yönünden kaldırılmasına, İhtiyati hacze itiraz eden diğer itiraz edenlerin itirazlarının reddine ..." şeklinde hüküm kurulmuştur.
 
 …
@@ -91,6 +103,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı vekilinin istinaf talebinin
 Söz konusu bu düzenleme uyarınca; müteselsil kefil hakkında alacağın teslime bağlı menkul rehni (TMK'nın 939. mad.) veya alacak rehni (TMK'nın 954. vd. mad.) ile güvence altına alınması hâli hariç olmak üzere, asıl borçluya ve taşınmaz rehnini paraya çevirmeden başvurabilmek için borçlunun, ifada gecikmesi ve ihtarın sonuçsuz kalması veya açıkça ödeme güçsüzlüğü içinde olması gerekmektedir. Alacağın teslime bağlı menkul rehni veya alacak rehni ile güvence altına alınması hâlinde rehnin paraya çevrilmesinden önce müteselsil kefil hakkında takip yapılamayacaktır.
 
 ## İstanbul BAM 14. HD 2021/1635 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717690500)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk derece mahkemesince yapılan yargılama sonucunda; Adli Tıp Kurumu Fizik İhtisas Dairesinin 11/10/2015 tarihli raporunda, "...Kredi Sözleşmesinin ilk sayfasındaki rakamların teşhise götürecek önemli karakteristik materyal içermeyen, sınırlı sayıda rakamlar olması nedeni ile aidiyetinin ve bu meyanda ... ve ...'ın eli ürünü olup olmadığının tespit edilemediği, genel kredi sözleşmesinin 64 ve 65. Sayfasındaki yazıların davacıların eli ürünü olmadığı..." belirtilmiş olup, bu nedenle 18/08/2004 tarihli Genel Kredi Sözleşmesindeki kefalet şerhinin geçersiz olduğu, dolayısıyla davacıların dava dışı asıl borçlu ...
 
@@ -106,6 +120,8 @@ Uyulan Yargıtay bozma ilamı gereğince, davacıların icra takibinden önce te
 Bilirkişinin düzenlediği bu raporda, davacıların icra takibiyle temerrüte düştüğü, takip tarihine kadar temerrüt faizi değil, akdi kredi faizinin uygulanması gerektiği esas alınarak yapılan hesaplama sonucunda, icra takip tarihi itibariyle davacıların davalıya ana para borcunun 38.677,49 TL, akdi kredi faizi borcunun 3.079,47 TL olduğu; buna göre, takip talebindeki talep miktarları dikkate alındığında, davacıların menfi tespit talebinin 80.161,30 TL asıl alacak talebi, 11.010,20 TL işlemiş faiz talebi ve 704,48 TL BSMV talebi olmak üzere toplam 91.876,07 TL yönünden haklı olduğu, fazlaya ilişkin menfi tespit talebinin reddi gerektiği sonucuna ulaşılmaktadır. Takipte istenen ihtarname gideri yargılama giderleri kapsamında değerlendirilmekle beraber ihtarname gideri ispat edilememiştir.
 
 ## İstanbul BAM 44. HD 2021/1601 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/712129200)
 
 Yerel mahkemenin davaya konu icra takibi ile davacıdan talep edilen borcun finansal kiralama sözleşmesinden kaynaklanmadığına dair tespiti tamamen hatalı ve hukuka aykırı olduğu, T.C. İstanbul ... İcra Müdürlüğü'nün ... E. Sayılı dosyasından talep edilen bedelin, davaya cevap dilekçesinde açıkça ortaya konulduğu üzere, taraflar arasında akdedilen ve davacının müteselsil kefil olarak imzaladığı finansal kiralama sözleşmesine konu aracın Motorlu Taşıt Vergi borcu ve yine sözleşmeye ilişkin noterlik masrafından oluştuğu, sözleşmeye aykırı olarak oluşturulmuş bir borcun söz onusu olmadığı, 2- Nitekim dosyada mübrez bilirkişi raporunda, dava dışı kiracı şirketin MTV borcu ve noterlik masrafı nedeniyle müvekkili şirkete takip tarihi itibariyle 1.328,31-TL borcunun bulunduğu ve finansal kiralama sözleşmesinin Kefalet Başlıklı 16.
 Maddesi uyarınca kiracının ödemekle yükümlü olduğu her türlü masraf için müşterek borçlu müteselsil kefilin sorumlu olacağının bilirkişi tarafından da tespit edildiği, 3- Kiracının devrini almaktan imtina ettiği finansal kiralama sözleşmesine konu araç için müvekkil tarafından ödenen MTV ve bu borcun kiracı ve kefillerine bildirilmesi adına yapılan noterlik masrafının, finansal kiralama sözleşmesinin 10.

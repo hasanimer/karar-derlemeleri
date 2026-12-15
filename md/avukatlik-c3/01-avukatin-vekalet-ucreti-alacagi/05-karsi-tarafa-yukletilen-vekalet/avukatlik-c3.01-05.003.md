@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2011/16280 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/63103700)
+
 Somut olayda Ankara 1. İcra Müdürlüğünün 2010/8257 esas sayılı icra takip dosyasından, borçlunun dosya alacağının haczi için İstanbul 12.İcra Müdürlüğü’ne İİK. nun 78. maddesine göre haciz yazısı gönderildiği ve anılan icra müdürlüğünce bu yazının gereğinin yerine getirildiği anlaşılmıştır. Borçlunun ise icra mahkemesine başvurusunda, anılan haciz işleminin Avukatlık Kanunu’nun 164/son maddesine aykırı olduğu iddiasıyla, haczin kaldırılmasını istediği görülmüştür. Ankara 1. İcra Müdürlüğünce yazılan yazı, İİK. nun 78.maddesi uyarınca yazılmış haciz müzekkeresi olduğuna göre, İstanbul 12. İcra Müdürlüğü bu işlemi Ankara 1. İcra Müdürlüğü adına yerine getirmektedir. Bir diğer ifade ile talimat icra dairesi durumunda değildir. Bu durumda şikayet konusu yapılan Ankara 1. İcra Müdürlüğünün haciz işlemi olup, İİK. nun 4.maddesi uyarınca şikayeti incelemekle görevli yer de Ankara İcra Mahkemesidir. Ankara 1. İcra Müdürlüğünce İstanbul 12. İcra Müdürlüğüne yazılan yazı talimat olmayıp, İİK. nun 78.maddesine göre yazılmış haciz müzekkeresi olduğundan, olayda İİK. nun 79.maddesinin uygulama yeri yoktur.
 
 …
@@ -29,11 +31,15 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2010/15153 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/64182600)
+
 1136 sayılı Avukatlık Kanununun 164/son maddesine göre, dava sonunda kararla tarifeye dayanılarak karsı tarafa yüklenecek vekalet ücreti vekile aittir. Bu ücret is sahibinin borcu nedeniyle haczedilemez hükmü bulunmaktadır. Bu nedenle şikayete konu Ağrı İcra Müdürlüğü’nün 2009/1937 sayılı takip dosyasında talep edilen ilam vekalet ücretine ilişkin olduğundan bu kısım yönünden şikayetin kabulü gerekirken yazılı şekilde reddi isabetsizdir.
 
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2010/6763 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772094800)
 
 Davacı, davalının avukatları olduğunu, ... 8.İcra Müdürlüğünün 2006/7487 sayılı dosyasında vekalet ücretinden doğan alacağın tahsili için icra takibi yaptığını, ancak davalının muaccel bir alacağı olmadığını icra takibinde alacağın yasal dayanaklarının gösterilmediğini belirterek davalıya borçlu olmadığının tesbitini istemiştir.
 
@@ -57,6 +63,8 @@ SONUÇ:Yukarıda 1.bentte açıklanan nedenle davalı ve birleşen davada davac�
 
 ## Yargıtay 13. HD 2010/610 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/769682800)
+
 Davacı avukat olduğunu, davalının vekili olarak davalının taraf olduğu davaları ve icra takiplerini takip ettiğini, ancak davalının kendisini 30.7.2008 tarihinde haksız olarak azlettiğini, davalının ödemesi gereken vekalet ücreti ile karşı yan aleyhine hükmedilecek vekalet ücretinin tahsili için davalı aleyhine icra takibi yaptığını ancak itiraz edildiğini ileri sürerek itirazın iptali ile icra inkar tazminatının tahsilini istemiştir.
 
 Davalı davaya cevap vermemiştir.
@@ -74,6 +82,8 @@ SONUÇ: Yukarıda 1 ve 2 numaralı bentlerde açıklanan nedenlerle, temyiz olun
 
 ## Yargıtay 13. HD 2009/7541 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831828200)
+
 Davacı, davalı şirketin vekili sıfatıyla Karşıyaka ... Park Alışveriş Merkezi olarak bilinen taşınmazın ihale ile satın alınması, içindeki kiracılar hakkında açılan tahliye davalarının takibi, kiracılarla 150’ye yakın yeni kira sözleşmesinin imzalanması gibi hukuki yardımlarda bulunduğunu, dava dışı ... Bankasının alacaklı, ...
 
 …
@@ -89,11 +99,15 @@ SONUÇ: 1. bent gereğince, birleştirilen davanın davacısı ...’ın tüm, d
 
 ## Yargıtay 12. HD 2008/20648 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/71571000)
+
 Alacaklı tarafından 2000.YTL. vekalet ücretinin de takas edilmesine ilişkin isteminin icra müdürlüğünce kabul edilmesi 1136 Sayılı Avukatlık Kanununun 164/son maddesine aykırı bulunduğundan borçlu vekilinin bu hususa yönelik şikayetinin kabulüne karar verilmesi gerekirken yazılı şekilde reddi yönünde hüküm kurulması isabetsizdir.
 
 SONUÇ :Borçlu vekilinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2008/10321 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888487600)
 
 Mahkemece, incelenen alacak davası dosyası ve icra dosyalarının içeriğine göre ihtiyati haczin kaldırılması talebinin reddine karar verilmiştir.
 
@@ -108,6 +122,8 @@ Ayrıca 2008 yılı Avukatlık Asgari Ücret Tarifesinin 2.kısım , 1.bölümü
 SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenle ihtiyati hacze itiraz eden vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenle hüküm fıkrasının 4.paragrafındaki “Davalı vekili için hesap ve takdir olunan 500.00 YTL maktu ücreti vekaletin davacı yandan tahsili ile davalı yana ödenmesine” ifadesinin,”Avukatlık Asgari Ücret Tarifesi uyarınca hesaplanan 190.00.YTL vekalet ücretinin davacıdan alınarak davalı vekiline ödenmesine” şeklinde değiştirilerek kararın düzeltilmiş bu şekliyle ONANMASINA …
 
 ## Yargıtay 19. HD 2008/9619 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888437100)
 
 Davacılar vekili, müvekkil şirketlerin dava dışı ... Brown & ... Service A.Ş ile ... operasyonunda görev yapacak ... askerlerinin barınma yerlerinin inşası için anlaştıklarını, bu inşaat için gerekli 50.000 ton alt temel malzemesinin davalıdan temini konusunda mutabakata varmaları üzerine 100.000 YTL parayı davalı şirkete havale ettikleri, ancak tezkerenin geçmemesi üzerine ... askerlerinin ...’den çekildiği ve bu nedenle ... & ...
 
@@ -127,6 +143,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenle davacılar vekilinin s
 
 ## Yargıtay 13. HD 2008/2734 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838178200)
+
 Davacı, davalı şirketle yaptığı 26.7.1999 tarihli sözleşme ile avukatlık ve hukuki müşavirlik görevini üstlendiğini, aylık 400,00 YTL ücreti vekalet ile dava ve takiplerdeki karşı taraftan tahsil edilecek ücreti vekaletin kendisine ödenmesi kararlaştırıldığını, sekiz adet icra dosyasında aciz vesikası alınarak, belgelerin davalıya teslim edilmesine rağmen aciz vesikasına bağlanan takip miktarları üzerinden hesaplanan 7.995.18 YTL'nin 337.33 YTL faizi ile beraber tahsili için yaptığı icra takibine yapılan itirazın iptali ile %40 icra inkar tazminatın hükmedilmesine karar verilmesini talep etmiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -143,11 +161,15 @@ SONUC:Yukarıda 1. bentte açıklanan nedenle davacının tüm temyiz itirazlar�
 
 ## Yargıtay 12. HD 2008/2013 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72265700)
+
 Avukatlık Kanunu'nun 164/son maddesine göre vekil lehine hükmedilen vekalet ücreti asilin borcu için haczedilemez. Somut olayda Ankara 15.İcra Müdürlüğü'nün 2005/1485 sayılı takip dosyası borçlusu olan Ankara Büyükşehir Belediyesi Başkanlığı'nın alacaklısı olduğu Ankara 19.İcra Müdürlüğü'nün 2006/2651 E, sayılı dosya alacağına haciz konmuştur. Haciz konulan takip dayanağı mahkeme ilamı olup, ilamda hükmedilen vekalet ücreti alacağı da takibe konmuştur. Ücreti vekalet alacağına konulan haczin iptali yerine şikayetin reddi yönünde hüküm tesisi isabetsizdir.
 
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2007/8969 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72169000)
 
 10.05.2001 tarih ve 4667 Sayılı Yasa ile değişik Avukatlık Kanununun 164/son maddesi gereğince dava sonunda, kararla tarifeye dayanılarak karşı tarafa yüklenilecek vekalet ücreti avukata aittir. Ancak, dayanak ilamda takip konusu edilen avukatlık ücretinin vekilinin kendisine ait olduğu yazılı olmadığına göre, avukatı kendi adına bu ilamla takip yapması mümkün değildir. Zira, yukarıda yazılı 164/son madde hükmü vekil ile müvekkil arasında çıkacak ücret uyuşmazlıklarını düzenlemek amacıyla öngörülmüştür. (HGK.nun 07.04.2004 tarih ve 2004/12-213 E. – 2004/215 K.)
 
@@ -156,6 +178,8 @@ SONUÇ : Borçlu vekilinin temyiz itirazlarının kısmen kabulü ile mahkeme ka
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2007/8126 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/838838900)
 
 Davacı, 14.6.2001 tarihinde imzalanan sözleşme ile davalının, Emlak Bankası aleyhine açılacak dava ve takipler ile uyuşmazlığın giderilmesi için kendisine vekaletname verdiğini, vekalet ücretinin toplam 250.000 dolar olarak kararlaştırıldığını, bunun 75.000 dolarının sözleşme tarihinde peşin olarak ve ayrıca 12 ay boyunca her ay 3.000 dolar olarak bakiye 139.000 doların ise ihtilafın hukuken ve kesin olarak bitirilmesi halinde ödenmesinin kararlaştırıldığını, davalının verdiği talimatlar çerçevesinde çeşitli davalar açtığını, davalı aleyhine işleyen sürecin yargı kararları ile durmasını sağladığını, davalının peşin 75.000 dolar ile aylık 3.000 dolarlık ödemeleri yaptığı halde davalının geçerli bir neden olmadan davalardan el çekmesini istediğini, bakiye ücretini ödemediğini, Avukatlık Yasasının 164/son maddesi gereği ücrete hak kazandığını ileri sürerek 139.000 dolar vekalet ücreti alacağının faizi ile davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -171,11 +195,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen kararın davacı yararın
 
 ## Yargıtay 12. HD 2006/14992 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/75347900)
+
 Avukatlık Kanununun 164/5.maddesinde, "dava sonunda, kararla tarifeye dayanılarak karşı tarafa yüklenecek vekalet ücreti avukata aittir. Bu ücret, iş sahibinin borcu nedeni ile takas ve mahsup edilemez, haczedilemez" hükmü yer almaktadır. Bu hüküm karşısında Bartın İcra Müdürlüğünün 2000/2967, 2966 ve 2356 esas sayılı takip dosyalarında alacaklı H.K.'ün vekili adına tahakkuk eden vekalet ücretlerinin takası mümkün olmadığından her üç dosyadaki avukatlık ücretleri için takibin devamına karar verilmesi gerekirken takiplerin tümden iptali isabetsizdir.
 
 SONUÇ :Alacaklı H.K.vekilinin temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2006/14693 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842075800)
 
 Davacı,davalı ile düzenledikleri 12.10.2001 tarihli avukatlık ücret sözleşmesi gereğince davalının vekili olarak 150 adet icra takip dosyasını takip ettiğini, davalının sebep göstermeden ve haksız olarak 27.6.2002 tarihinde kendisini azlettiğini, ücretinin ödenmediğini, sözleşme gereği icra dosyalarından tahsil edilen paralardan yaptığı icra masraflarını mahsup ettiğini, fazlası saklı bakiye 7.576.00 YTL alacağının tahsiline karar verilmesini istemiştir.
 
@@ -193,11 +221,15 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenle davacının sair temyiz it
 
 ## Yargıtay 12. HD 2006/11488 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/74858300)
+
 Avukatlık Kanununun 164.maddesinde 02.05.2001 tarih 4667 Sayılı Kanunun 77.maddesiyle yapılan değişiklik ile dava sonundaki kararla, tarifeye dayanarak karşı tarafa yüklenecek vekalet ücreti avukata ait olduğundan, asilin müvekkiline ait vekalet ücretinden feragati hüküm ifade etmez. Şikayetin reddi yerine kabulüne karar verilmesi yerinde olmayıp bozmayı gerektirmiştir.
 
 SONUÇ :Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2006/10448 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843892300)
 
 Davacı maliki olduğu taşınmazın dava dışı kurum tarafından kamulaştırılması üzerine tezyid-i bedel davası açması için davalı avukatı vekil tayin ettiğini ve bu hususta sözleşme düzenlendiğini, sözleşmenin geçersiz olduğunu, davalı avukatın tezyid-i bedel davası sonunda ilamı icraya koyarak 3.2.2000 tarihinde toplam 82.393.840.000 TL tahsil ettiği halde kendisine 49.131.796.000 TL ödediğini, davalının ödemesi gereken 32.000.000.000 TL ana para ve bu miktarın işlemiş faizinin 78.000.000.000 TL olduğunu ileri sürerek 110.000.000.000 TL'nın faiziyle birlikte tahsilini istemiştir.
 
@@ -215,6 +247,8 @@ SONUÇ: Yukarada (1) numaralı bentte açıklanan nedenlerle; davalının diğer
 
 ## Yargıtay 13. HD 2006/6117 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/841664100)
+
 Davacı, avukat olduğunu, aralarında yazılı ücret sözleşmesi bulunmamasına rağmen davalılara ait bir çok ..., icra takibi, davalarını takip ettiğini, ekonomik kriz nedeniyle ücretini ödemediklerini, 20.5.2002 gününde ücret alacağı yönünden 6.665.000.000 TL hesap çıkardığını, davalıların 8.6.2002 gününde gönderdikleri faks yazısıyla ücretin yüksek olduğunu bildirdiklerini, 10.6.2002 gününde de kendisini haksız olarak azlettiklerini ileri sürerek toplam 6.665.000.000 TL alacağın tahsiline karar verilmesini istemişlerdir.
 
 Davalılar, davacının kendilerine hakaret etmesi sonucu haklı nedenlerle azlettiklerini, bir kısım ödemelerinin bulunduğunu savunarak davanın reddini dilemişlerdir.
@@ -229,6 +263,8 @@ Dosya içerisindeki 10.7.2002 tarihli dava dilekçesinin incelenmesinden davacı
 SONUÇ: Yukarıda birinci bentte belirtilen nedenlerle davalıların diğer temyiz itirazlarının reddine, ikinci bentte belirtilen nedenle temyiz olunan kararın davalılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2005/7978 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16446000)
 
 Davacı dilekçesinde, "sözleşmeli avukat" olarak davalı Bolu İl Özel İdaresinde görev yaptığını, davalı idarenin 2002 yılı içerisinde ödenen vekalet ücretinin, 657 sayılı Devlet Memurları Kanununun 311 sayılı KHK-1 maddesi ile değişik 146. maddesi ile öngörülen miktarı aşamayacağını ileri sürerek iadesini istediğini belirterek borcunun bulunmadığının tespitini istemiştir.
 

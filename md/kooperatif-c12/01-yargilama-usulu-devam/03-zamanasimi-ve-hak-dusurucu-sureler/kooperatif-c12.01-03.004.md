@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2014/5024 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118550900)
+
 Davacı vekili, üyelik aidatlarını ödememesi nedeniyle davalı aleyhine başlatılan takibin davalının itirazı sonucu durduğunu, itirazın haklı nedenlere dayanmadığını ileri sürerek, itirazın iptali ile inkâr tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, 15.02.2012 tarihi itibariyle normal üyelerin ödediği aidat toplamı 38.000,00 TL olduğu halde müvekkilinin ödediği aidat toplamının 53.655,00 TL olduğunu, ayrıca müvekkilinin eski yönetim kurulu üyesi olması nedeniyle kooperatiften 3.504,00 TL huzur hakkı alacağının bulunduğunu, ancak kayıtlara işlenmediğini savunarak, davanın reddini istemiştir.
@@ -37,6 +39,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazının 
 
 ## Yargıtay 23. HD 2014/4087 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/114816000)
+
 Mahkemece, iddia ve dosya kapsamına göre; davacının ilk ihracına ilişkin kararın 13.05.1998 tarihli olduğu, davanın açıldığı tarih itibariyle 2 ve 5 yıllık zamanaşımının dolduğu gerekçesiyle, davalılardan kooperatif aleyhine açılan davanın açılmamış sayılmasına, diğer davalılar aleyhine açılan davanın ise reddine karar verilmiştir.
 
 …
@@ -46,6 +50,8 @@ Mahkemece, iddia ve dosya kapsamına göre; davacının ilk ihracına ilişkin k
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile sonucu itibariyle doğru olan kararın gerekçesi açıklanan şekilde değiştirilmek suretiyle ONANMASINA …
 
 ## Yargıtay 10. HD 2013/7414 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/448075800)
 
 Mahkemece, ilamında belirtildiği şekilde asıl davanın kabulüne, birleşen davanın ise hak düşürücü süre nedeniyle reddine karar verilmiştir.
 
@@ -58,6 +64,8 @@ Davanın yasal dayanağı 506 sayılı Kanunun 79’uncu maddesinin onuncu fıkr
 S O N U Ç :Temyiz edilen hükmün, yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/6520 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510843300)
 
 Davacı vekili, müvekkilinin üyesi olduğu davalı kooperatiften usul ve yasaya aykırı şekilde ........2002 tarihli yönetim kurulu kararı ile ihraç edildiğini ileri sürerek, ihraç kararının iptali ile üyeliğin tespitine, bu talebin kabul edilmemesi halinde, fazlaya dair haklar saklı kalmak kaydıyla müvekkilince davalı kooperatife ödenen ....700,00 TL aidat bedelinin temerrüt faiziyle birlikte denkleştirici adalet ilkesi uygulanarak, davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -79,6 +87,8 @@ SONUÇ :Yukarıda (...) numaralı bentte açıklanan nedenlerle, davalı vekilin
 
 ## Yargıtay 23. HD 2013/3653 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/488946600)
+
 Davacı vekili, müvekkilinin davalı kooperatifin üyesi olduğunu, davalı kooperatif yönetim kurulunun ........2010 tarihli 369 sayılı kararı ile genel kurul toplantısına kadar kooperatif bünyesindeki TIR'lara sıra yazılmamasına ve çalıştırılmamasına ilişkin karar alındığını, söz konusu yönetim kurulu kararının kanuna aykırı olduğunu ileri sürerek , 369 sayılı yönetim kurulu kararının iptalini talep ve dava etmiştir.
 
 Davalı, davaya cevap vermemiştir.
@@ -97,6 +107,8 @@ SONUÇ :Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 23. HD 2013/3233 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/486965800)
+
 Davacı vekili, ... Asliye Hukuk Mahkemesi'nin 2006/... Esas 2010/216 Karar sayılı dava dosyasında alınan bilirkişi raporunda müvekkilinin davalıdan ....117,...
 
 …
@@ -113,6 +125,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz isteminin kab
 
 ## Yargıtay 23. HD 2013/2178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/486677700)
+
 Davacı vekili, müvekkili kooperatifin ortağı olan davalı aleyhine kooperatif ortaklığından kaynaklanan 31.779,35 TL alacağın tahsili amacıyla başlatılan ... takibine davalının itirazının haksız olduğunu ileri sürerek, itirazının iptali ile takibin devamına ve %40 oranında ... inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini savunmuştur.
@@ -128,6 +142,8 @@ Vekaletsiz ... görme halinde, 818 sayılı BK, özel bir zamanaşımı süresi 
 SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle, davacı vekilinin ve davalının diğer temyiz itirazlarının reddine, (...) numaralı bentte açıklanan nedenlerle, davacı vekilinin, (3a) numaralı bentte açıklanan nedenlerle davalının, temyiz itirazlarının kabulü ile hükmün, taraflar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2013/1962 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/254877900)
 
 Davacı vekili; müvekkilinin 1980’ li yıllarda mülkiyeti çekişmeli bulunan 226 parsel sayılı taşınmaz üzerine gecekondu inşa ettiğini, bir süre sonra ... Belediyesince bölgedeki her bir gecekondu sahibine m² si 8.000 TL den 400 m² arsa tahsis edileceğinin ilan edildiğini, bu nedenle müvekkili tarafından ... Belediyesine ait banka hesabına 15.11.1993 tarihinde 3.200.000 TL (yeni 3,2 TL) para yatırıldığını, ancak Büyükşehir statüsüne kavuşan davalı belediyenin çevre mahallelerdeki gecekonduların bulunduğu taşınmazları kamulaştırarak ödenen bedeller nedeniyle hak sahiplerine dağıtmasına rağmen, müvekkiline ait gecekondunun bulunduğu bölgede böyle bir faaliyet içerisine girmediği gibi almış olduğu paraları sonradan bu yerde sorumluluk sahibi olan ....
 
@@ -151,6 +167,8 @@ Bu itibarla, yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı
 
 ## Yargıtay 23. HD 2013/1751 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479519400)
+
 Davacı vekili, müvekkilinin kooperatif üyesi iken ihraç edildiğini, bu durumu Eylül 2009 tarihinde davalı kooperatif ile taşınmazın teslim işleminin yapılması için görüşmeler sırasında öğrendiğini, müvekkilinin, 31.03.2006 tarihli cevabi ihtarname ile davalı kooperatife hiç bir borcunun bulunmadığını bildirdiğini, ihraç kararının Kooperatifler Kanunu ve anasözleşmeye aykırı olduğunu, ihtarnamelerin Tebligat Kanunu'na aykırı şekilde tebliğ edildiğini ileri sürerek, ihraç kararının iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini istemiştir.
@@ -164,6 +182,8 @@ Bu durumda, mahkemece, davacının itirazı Kooperatifler Kanunu ve anasözleşm
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının reddi ile hüküm fıkrasında birinci bendin üçüncü satırındaki "Davacının 03.01.2006 tarih ve 82 no'lu davalı kooperatif yönetim kurulunun ihraç kararına karşı kooperatif genel kuruluna itiraz ettiği, itiraz sonucu hakkında karar verilmediği ve davanın Kooperatifler Kanunu'nun .... maddesindeki yasal şartlara ve ... aylık hakdüşürücü süreye uygun olarak açılmadığı anlaşıldığından" ibaresinin çıkarılmasına, hükmün bu şekilde düzeltilerek ve gerekçesi değiştirilerek ONANMASINA …
 
 ## Yargıtay 23. HD 2013/1458 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/476944500)
 
 Davacılar vekili, müvekkillerinin davalı kooperatifin üyesi olduklarını, ....01.2012 tarihinde olağanüstü genel kurulun toplandığını, yapılan oylamaya ... kişi katılıp ... kişinin sözlü olarak katılmama şartı koyarak ... kişinin oy kullandığını, üye....’ın vermiş olduğu ....00 TL’lik teklife ... oy çıktığını, bu oylamanın Kooperatifler Kanunu’nun 51. maddesine aykırı olduğunu ileri sürerek, ....01.2012 tarihli genel kurul kararının iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -185,6 +205,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlar�
 
 ## Yargıtay 3. HD 2012/18904 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/533610800)
+
 Mahkemece, davacının (davalının eşinin Aile Mahkemesinden aile konutu şerhi konulması nedeniyle taşınmaz devrinin gerçekleştirilemeyeceğini) öğrenme tarihinden itibaren B.K.’nun 66. maddesi hükmüne göre bir yıl olan zamanaşımı süresinin dolduğu gerekçesi ile davanın reddine karar verilmiş, hüküm, süresinde davacı tarafından temyiz edilmiştir.
 
 …
@@ -194,6 +216,8 @@ Mahkemece, davacının (davalının eşinin Aile Mahkemesinden aile konutu şerh
 Noterde düzenlenen kooperatif hisse devir sözleşmesi geçerli bir sözleşme olup, taraflar açısından bağlayıcı bir niteliğe sahiptir. Davacı da, bu sözleşme gereği ödediği bedelin iadesini talep etmektedir.O halde mahkemece, geçerli hisse devir sözleşmesi bulunduğu, daha sonra gelişen olaylar nedeniyle hisse devir olanağının kalmadığı, istemin akde aykırılık nedeniyle alacak olduğu, bu haliyle de; B.K.’nun 125.maddesine göre on yıllık zamanaşımına tabi bulunduğu gözetilerek karar verilmesi gerekirken, yazılı gerekçeyle zamanaşımının bir yıl olduğunun kabulü ile davanın reddi cihetine gidilmesi doğru görülmemiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 17.09.2012 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 23. HD 2012/7704 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555811700)
 
 Davacı vekili, müvekkili tarafından borçlu ... hakkında sulama işletme hizmeti borcundan dolayı icra takibi başlatıldığını, ancak borçlunun vefat etmiş olması nedeniyle takibin mirasçıları olan davalılara yöneltildiğini, davalıların itirazı üzerine takibin durduğunu, davalıların kooperatifin işletme hizmetinin bedelini, gecikme zammına dair kararını bildikleri, davalıların murisi ...'ın 1997 yılında köy tarlasına çeltik ektiğini, çeltik ekimini kooperatif işletme sahasında kooperatiften aldığı sulama işletmesi hizmeti ile gerçekleştirdiğini bu nedenle davalıların takibe itirazlarının haksız ve kötüniyetli olduğunu ileri sürerek, itirazın iptali ile % 40 icra inkar tazminatına mahkum edilmesini talep ve dava etmiştir.
 
@@ -219,6 +243,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalıların temyiz itirazlarının k
 
 ## Yargıtay 23. HD 2012/5238 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/551161400)
+
 Davacı vekili, müvekkilinin üyesi olduğu davalı kooperatifle birleşen dava dışı konut yapı kooperatifinden tahsis edilen taşınmazda iskan ruhsatının alınmasıyla birlikte oturmaya başladığını, davanın açılmasından birkaç ay öncesinde konutta bir takım imalat hatasından kaynaklanan gizli ayıpların ortaya çıktığını, söz konusu gizli ayıpların mahkemece tespit edilerek yapının yıkılarak yeniden inşa edilmesi gerektiğinin anlaşıldığını ileri sürerek, ıslah talepleriyle birlikte toplam 50.714,42 TL’nin davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının talebinin zamanaşımına uğradığını ve husumetin işletme kooperatifi olan müvekkiline yöneltilemeyeceğini savunarak, davanın reddine karar verilmesini istemiştir.
@@ -234,6 +260,8 @@ Bu durumda mahkemece, davacı tarafın konutun teslim tarihi konusunda yargılam
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA …
 
 ## Yargıtay 8. HD 2012/5179 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617313500)
 
 Davacı ... vekili, evlilik birliği içinde satın alınarak davalı eş adına kaydedilen S.S. Alaçatı Halk Sosyal Konut Yapı Kooperatifi üyeliği için 17.171 TL katkı payı alacağı, 2.171,50 TL katılma alacağı, yine ... plakalı araç için ise 2.000 TL katılma alacağının yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 

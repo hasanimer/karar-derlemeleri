@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2023/3159 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984585500)
+
 Davacı vekili; davacının yolcu olarak bulunduğu davalıya zorunlu trafik sigortalı aracın yaptığı 28.04.2017 tarihli tek taraflı kazası sonucu davacının yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000,00 TL sürekli iş göremezlik tazminatı, 100,00 TL geçici iş göremezlik tazminatı, 100,00 TL geçici bakıcı giderinin temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, talebini 293.226,80 TL sürekli iş göremezlik tazminatı, 2.808,12 TL geçici bakıcı gideri olmak üzere toplam 301.134,92 TL olarak artırmıştır.
 
 …
@@ -38,6 +40,8 @@ Değerlendirme bölümünün (2) ve (3) numaralı bentlerinde açıklanan nedenl
 
 ## Yargıtay 11. HD 2023/2916 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940276700)
+
 Davacı vekili dava dilekçesinde; davalı adına 2014/88953 numaralı "martın auer" ibareli marka için başvurulduğunu, davacı tarafından kendi adına tescilli markaları gerekçe gösterilerek itiraz edildiğini, diğer davalı tarafından başvurunun reddedildiğini, markaların birebir aynı olduğunu belirterek YİDK kararının iptalini talep etmiştir.
 
 …
@@ -53,6 +57,8 @@ Hukuk Muhakemeleri Kanunu Yönetmeliği'nin 45 inci maddesinin dördüncü fıkr
 Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 12. HD 2023/790 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/873968700)
 
 Davacı vekili dava dilekçesinde; müvekkiline ait taşınmaza haciz konulduğunu, müvekkilinin tarafına gönderilen 103 davet kağıdı ile haczi öğrendiğini, hacze konu evden başka herhangi bir evi mevcut olmayıp, ailesi ile beraber halen aynı evde ikamet ettiğini beyanla meskeniyet şikayetinin kabul edilerek haczin kaldırılmasını talep etmiştir.
 
@@ -77,6 +83,8 @@ Delil avansına yönelik ara kararında mahkemece, hangi delil için ne miktarda
 
 ## Yargıtay 12. HD 2023/705 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/893368000)
+
 03.03.2022 tarihli bilirkişi raporunda çekin ön yüzünde keşideci adına atılı bulunan imzanın borçlu şirket yetkilisi ...'in eli ürünü olduğunun tespit edildiği, çekin süresi içerisinde ibraz edildiği, sonraki ibrazın banka sorumluluk bedelinin tahsili için gerçekleştirildiği, çekte lehtar unvanı her ne kadar "... Elektrik A.Ş" şeklinde yazılmış ise de ciro kısmında unvanının açıkça yazılı olduğu, çekte herhangi kayıt ve şartın bulunmadığı, çekin zorunlu unsurlarının tam olduğu ve alacaklının takip hakkının bulunduğu, faiz oranına ve faize itiraz edilmiş ise de 28.06.2021 tarihli ön inceleme tahkikat zaptının 9 nolu ara kararı uyarınca kesin süre içerisinde bilirkişi ücreti yatırılmadığından dosyanın bilirkişiye tevdii edilemediği, işletilecek faize ilişkin faiz oranının usul ve yasaya uygun olduğu, borcun ödendiğinin yazılı delil ile ispatlanamadığı gerekçesi ile imzaya, borca, faize itirazın ve şikayetin reddine, yargılama aşamasında takip durdurulmadığından borçlu aleyhine icra inkar tazminatına hükmolunmasına yer olmadığına karar verilmiştir.
 
 …
@@ -84,6 +92,8 @@ Delil avansına yönelik ara kararında mahkemece, hangi delil için ne miktarda
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 4. HD 2022/15820 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/923145400)
 
 Davacı vekili; müvekkilinin yolcu olarak bulunduğu sigortasız motosikletin yapmış olduğu kaza neticesinde malul kaldığını, belirsiz alacak davası olarak ikame ettikleri davada fazlaya ilişkin hakları saklı kalmak kaydı ile 4.500,00 TL sürekli iş göremezlik tazminatı, 300,00 TL geçici iş göremezlik tazminatı, 150,00 TL bakıcı gideri, SGK tarafından karşılanmayan tedavi gideri, yol, yemek giderleri için 50,00 TL olmak üzere toplam 5.000,00 TL tazminatın temerrüt tarihinden işleyecek ticari faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
@@ -99,6 +109,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin temyi
 
 ## Yargıtay 8. HD 2022/6715 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/835690800)
+
 Davacı ..., çekişmeli 308 ada 79 parsel yönünden taşınmazda tespit maliklerinden İhsan ve Hızır’ın taşınmazda hakkı bulunmadığı iddiasına dayanarak; 309 ada 3 parsel yönünden 3402 sayılı Kanun’un 14 ve 46. maddelerinde yazılı koşulların kendisi lehine oluştuğu iddiasına dayanarak; 308 ada 26 parsel yönünden ise, ırsen intikal ve taksim iddiasına dayanarak dava açmıştır.
 
 Mahkemece; çekişmeli 170 ada 48 ve 309 ada 2 parsel tutanakları ile bunlara ilişkin aktarılan dava dosyaları ve askı ilan süresi içerisinde 308 ada 26,79 ve 309 ada 3 parsellere açılan tespite itiraz davaları birleştirilerek yapılan yargılama sonucunda davanın reddine; çekişmeli 308 ada 26 ve 79 parsel sayılı taşınmazların hükümde gösterilen ... mirasçıları adına eşit hisselerle 170 ada 48 ve 309 ada 2 ve 3 parsellerin ise Hazine adına tesciline karar verilmiş; hüküm davacı ... vekili ile davalı Hazine vekili tarafından temyiz edilmiştir.
@@ -112,6 +124,8 @@ Mahkemece; çekişmeli 170 ada 48 ve 309 ada 2 parsel tutanakları ile bunlara i
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle 170 ada 48 ve 309 ada 2 parsel sayılı taşınmazlar, (2) nolu bentte açıklanan nedenlerle 308 ada 26-79 ve 309 ada 3 parsel sayılı taşınmazlar yönünden davacı ... ile davalı Hazine vekillerinin temyiz itirazları yerinde görüldüğünden kabulüyle, 6100 sayılı HMK’nin Geçici 3. maddesi yollamasıyla HUMK’un 428. maddesi uyarınca hükmün BOZULMASINA; taraflarca HUMK'un 440/I maddesi gereğince Yargıtay ilamının tebliğinden itibaren 15 gün içinde karar düzeltme isteğinde bulunulabileceğine …
 
 ## Yargıtay 10. HD 2022/2768 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/822296200)
 
 Dava, eksik hesaplanarak ödendiği iddiası ile yaşlılık aylığı miktarının yeniden tespiti istemine ilişkindir.
 
@@ -127,6 +141,8 @@ SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/11404 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709635500)
+
 Davacı, davalının paket tur satın aldığını, sağlık sebebiyle katılamadığı paket tur bedelinin iadesi için hakem heyetine başvurduğunu, hakem heyetince şirketin 3. kişilere ödediği ve iadesi mümkün olmayan bedelleri de içerir şekilde paket tur bedelinin tamamının tüketiciye iadesine karar verildiğini, söz konusu kararın usul ve yasaya aykırı olduğunu belirterek ... İlçe Tüketici Hakem Heyeti Başkanlığı'nın 13/12/2018 tarih ... sayılı kararının iptalini, tedbiren durdurulmasını talep etmiştir.
 
 Davalı, davacı şirketin internet sitesinden paket tur satın aldığını, eşinin rahatsızlığı nedeniyle seyahatin açığa alınmasını, başka seyahatte kullanılmasını veya ücretin iadesini talep ettiğini, davacı tarafın taleplerinin hiç birini kabul etmediğini, bu nedenle hakem heyetine başvurduğunu savunarak davanın reddini dilemiştir.
@@ -140,6 +156,8 @@ Hal böyle olunca, mahkemece; söz konusu bilirkişi ücretinin delil avansı ni
 SONUÇ: Yukarıda birinci ve ikinci bentte açıklanan nedenlerle Adalet Bakanlığının HMK'nın 363 üncü maddesinin birinci fıkrasına dayalı kanun yararına temyiz taleplerinin kabulü ile kararın sonuca etkili olmamak üzere KANUN YARARINA BOZULMASINA …
 
 ## Yargıtay 4. HD 2021/10994 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/740058100)
 
 Davacılar vekili, 29/08/2015 tarihinde müvekkillerinin murisinin sevk ve idaresindeki araç ile davalı tarafından ... ile sigortalanan aracın kaza yapması neticesinde ... ’ın vefat ettiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla ... için 5.000,00 TL, ... için 3.000,00 TL, ... ve ... için ayrı ayrı 1.500,00 TL destekten yoksun kalma tazminatı talep etmiştir.
 
@@ -157,10 +175,14 @@ SONUÇ: Yukarıda açıklanan sebeple davacılar vekilinin temyiz itirazlarını
 
 ## Yargıtay 5. HD 2020/7938 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/604202700)
+
 Yapılan incelemede 16.01.2020 tarihli ara kararı ile 384,940-TL keşif harcı, 200,00-TL vasıta gideri, 300,00-TL gayrimenkul değerlendirme uzmanı, 300,00-TL inşaat mühendisi, 300,00-TL makina mühendisi bilirkişi ücreti, 150,00-TL fen bilirkişi ücreti, taraf vekillerine keşif günü tebliği için 38,00-TL davetiye gideri, 100,00-TL dosya gidiş dönüş posta masrafı olmak üzere toplam 1.772,90-TL talimat keşif masrafının yatırılması için davacı idare vekiline iki haftalık kesin süre verildiği, keşif ve yargılama giderinin yatırılmaması halinde mevcut duruma göre değerlendirme yapılabileceği ve davanın reddedilebileceğinin ihtar edildiği, davacı idare vekilince verilen kesin süre içerisinde belirtilen masrafların yatırılmadığı anlaşılmıştır.Bu durumda delil avansının yatırılmaması üzerine keşif delilinden vazgeçilmiş sayılması ve dosya kapsamına göre mevcut delillere göre de karar verilmesinin mümkün olmaması nedeniyle davanın reddine karar verilmesi gerekirken, keşif ve bilirkişi ücretinin de gider avansı olarak kabulü ile verilen kesin süre içerisinde yatırılmadığından bahisle HMK'nun 120/2. maddesi uyarınca yazılı gerekçe ile davanın usulden reddine karar verilmesi sonucu itibariyle
 doğrudur. Ancak;Dava reddedildiğinden; ilk karar ile taşınmazın davacı idare adına tesciline karar verildiğinden taşınmazın davacı idare adına olan tapu kaydının iptali ve davalı adına tescili ile davalıya ödenen bedelin davacıya iadesine karar verilmesi gerektiğinin düşünülmemesi, Doğru görülmemiştir.Davacı idare vekilinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenle HMK'nun 371.
 
 ## Yargıtay 17. HD 2020/5754 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647775400)
 
 Davalılar vekilleri, ayrı ayrı davanın reddini savunmuştur.
 
@@ -176,6 +198,8 @@ Davacıların desteğinin kaza anında 64 yaşında olması, 12 yıl için pasif
 verilen hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2020/1705 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620376300)
 
 Davacı, davalı kurumca, ikamet etmekte olduğu evinde kullanmakta olduğu 13630 nolu aboneliğe ait kaçak elektrik kullanmak suçundan tutanak tanzim edildiğini, ancak kaçak elektrik kullanımının söz konusu olmadığını, buna rağmen hakkında 4.921,98 TL ceza tutanağı tahakkuk edildiğini ve yasal faizi ile birlikte bahse konu olan borcun 7.465,23 TL olduğunu belirterek kaçak ek tahakkuk faturasının iptaline ve borçlu bulunmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -193,6 +217,8 @@ SONUÇ; Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 15. HD 2020/1434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588727700)
+
 Dava şartlarından olan gider avansı, davanın açılması sırasında alınmasının şart olmadığı gibi mahkemece sonradan bu eksiklik kesin süre vererek ikmâl ettirebilebilecektir. Buradan hareketle, davanın her aşamasında aranan gider avansının HMK 114/g, 115/2 ve 120 maddeleri gereği gözetilmesi şarttır. Davanın açıldığı tarihte eksik veya hiç gider alınmamış olsa bile gider avansı dava şartı olmakla hüküm verilinceye kadar ikmal ettirilebilir. Gider avansının yatırılmaması veya ikmal edilmemesi halinde dava usulden reddedilir. Somut olayda; Dairemizin bozma ilamında yeniden bilirkişi incelemesi yapılması gerektiği belirtilmiş, bunun üzerine mahkemece bozma ilamına uyularak, bilirkişi ücretinin yatırılması için davacıya 2 haftalık kesin süre verilmiş, davacı taraf, bir sonraki celse içinde mazeret sunarak, gider avansı yatırılması için yeniden kesin süre verilmesini ve duruşma gününün UYAP üzerinden öğrenilmesine karar verilmesini talep etmiştir.
 Davacıya 2. defa 2 haftalık kesin süre verilmiş ve kesin süre içerisinde gereği yerine getirilmediği takdirde anılan delile dayanmaktan vazgeçmiş sayılacağı hususunun ihtarına, davacı vekili uyaptan mazeret göndermiş olmakla bu husustaki ihtaratın uyaptan yapılmış sayılmasına karar verilmiştir. Mahkemece aynı zamanda usulüne uygun olarak yargılama gider avansının yatırılması hsusunda ihtaratlı tebligat gönderilmiş, 19.11.2018 tarihinde vekil tarafından bizzat tebliğ alınmıştır. Davacı tarafından 1.200,00 TL gider avansı, tebliğ tarihinden itibaren 8. gün 27.11.2018 tarihinde mahkeme veznesine yatırmıştır.
 Mahkemece, ara kararla verilen kesin sürenin, uyaptan öğrenildiği kabul edilerek bu tarih itibariyle, bilirkişi ücretinin süresinde yatırılmadığı gerekçesiyle davanın reddine karar verilmiş ise de, davacı vekilinin 02.12.2018 tarihli mazeret dilekçesinin, duruşmaya mazeret bildirimine ilişkin olduğu, dilekçe içeriğindeki talebinin de açıkça ''mazeretin kabulü halinde, duruşma gününün tebliğine gerek duyulmaksızın, uyap sistemi üzerinden öğrenilmesine ilişkin olduğu'', bu talebin, bunun dışında kalan diğer ara kararların da bu şekilde uyap üzerinden tebliğ sonucunu doğurmayacağı, usulen böyle bir tebliğ metodunun bulunmadığı, ara kararın usulüne uygun olarak mahkemece davacı vekiline tebliğ edildiği ve verilen kesin süre içerisinde bilirkişi ücretinin de yatırıldığı dikkate alınarak bilirkişi incelemesine ilişkin ara kararın yerine getirirlerek hasıl olacak neticeye göre karar verilmesi gerekirken , bu şekilde karar verilmesi doğru olmamış, verilen kararın bozulması uygun bulunmuştur.
@@ -200,6 +226,8 @@ Mahkemece, ara kararla verilen kesin sürenin, uyaptan öğrenildiği kabul edil
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2020/104 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586298200)
 
 Davacı, 1989 yılında Bulgaristan’dan zorunlu göçe tabi tutularak Türkiye’ye geldiğini, Devlet Bakanlığınca hazırlanan göçmen evleri projesi kapsamında borçlandırılarak konut satın aldığını, bu bağlamda 5.000.000 TL (eski para) peşinat ödediğini, bu ödemenin konut maliyetinden düşülmesi gerekirken düşülmediğini ileri sürerek, bu ödemenin güncelleştirilerek fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 2.000,00 TL’nin yasal faizi ile davalıdan tahsilini istemiştir.
 
@@ -218,6 +246,8 @@ Hal böyle olunca, Mahkemece, bu yönler gözardı edilerek HMK.nun 94.maddesine
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının sair temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2019/6047 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/542594300)
 
 Davacı vekili, müvekkiline ait 2008/10939 sayılı "sut" ibareli tescilli markası bulunduğunu, davalı tarafından 2013/94410 sayılı "süt" ibareli markanın tescili için başvuru yapıldığını, başvuruya karşı yaptıkları itirazın YİDK tarafından nihai olarak reddedildiğini, "süt" ibaresinin nevi belirttiğini ve tanımlayıcı işaretler içinde yer aldığını, bu nedenle 556 sayılı KHK'nın 7-1-c maddesi uyarınca tescilinin mümkün olmadığını, "süt" ibaresinin süt ve süt ürünlerinde tescilinin hukuka aykırı olacağını, davalı markasının müvekkilinin itirazına mesnet markası ile aynı ve ayırt edilmeyecek derecede benzer bulunduğunu ileri sürerek, TPMK YİDK'in 26.08.2014 tarih ve 2014/M-12898 sayılı kararının iptali ile tescili halinde davalı markasının hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
 
@@ -239,6 +269,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, ayrı ayrı taraf vekillerinin temyiz is
 
 ## Yargıtay 17. HD 2019/5637 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/544243000)
+
 Davacı vekili dava dilekçesinde, davalı ...'in müvekkiline çarparak yaraladığını belirterek, 5.000,00 TL maddi, 5.000,00 TL manevi tazminatın davalılardan tahsilini talep etmiştir.
 
 Davalılar davanın reddini savunmuştur.
@@ -254,6 +286,8 @@ TL bilirkişi ücretinin davacı tarafça yatırılması için 2 haftalık kesin
 SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA ve peşin alınan harcın istek halinde temyiz eden davacıya geri verilmesine …
 
 ## Yargıtay 23. HD 2019/4994 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/561875700)
 
 Davacı vekili, davalının davacı kooperatifin üyesi ve ...sitesinde C Blok 7 no.lu dairenin maliki olduğunu, davalının 2005 - 2006 - 2007 yıllarına ait 1.572,80 TL ortak gider ile 2.572,87 TL site aidat bedelini ödemediğini, ödenmeyen kısım için davalı aleyhine icra takibi başlatıldığını, davalının borca itiraz ettiğini ileri sürerek itirazın iptaline, %40 inkâr tazminatı ve genel kurulca alınan karara göre aylık %10 oranında faize karar verilmesini talep ve dava etmiştir.
 

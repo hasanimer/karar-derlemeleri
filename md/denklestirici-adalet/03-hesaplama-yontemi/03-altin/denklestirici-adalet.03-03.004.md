@@ -21,10 +21,14 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2025/2977 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183405300)
+
 Şti'nin maliki olduğu Sakarya ili Adliye Mahalllesi maliye sok. ... parselde kayıtlı bulunan gayrimenkul üzerinde davacı lehine 985.010,00 TL bedelle 22/05/2006 tarihli 22/05/2021 tarihine kadar süreli intifa hakkı tesis edildiği, ve davacı tarafından intifa bedelinin dava dışı şirkete ödendiği, taşınmazlar üzerine bir takım yatırımlar yaptığı,davacının rekabet kurulu tarafından 12/03/2009 tarihinde yayınlanan genel bir bildirim ile, intifa hakkının 5 yıla aşan kısmının geçersiz hale geldiğinden bahisle, 5 yılı aşan kısmının geçersiz olduğunu belirterek ödenen peşin ivaz bedelinin geçersiz kılınan süresine tekabül eden kısmının denkleştirici adalet ilkesine göre hesaplanacak güncelleştirilmiş miktarını, kalıcı yatırımların bedelini taşınmazı 20/10/2011 tarihinde dava dışı ... ... Ve ... Ürünleri Turizm İşletmeciliği Pazarlama San. Ve Tic. Ltd. Şti'nden satın alan davalıdan talep ettiği,davacı ile dava dışı ... ... Ve ... Ürünleri Turizm İşletmeciliği Pazarlama San. Ve Tic. Ltd.
 Şti arasında 07/07/2010 tarihinde yapılan protokol ile taraflar arasında düzenlenmiş olan 19/06/2006 tarihli bayilik anlaşmasının 07/07/2010 tarihi itibariyle feshedildiği ve protokolün 2.d bendi gereği intifa hakkı için ödenen intifa ivazının, anılan karar gereğince geçersiz kılınan süresine tekabül eden miktarının, yerleşmiş mahkeme kararı ile mevzuatta öngörülen ilkelere göre hesaplanacak güncelleştirilmiş miktarının,münhasıran,anılan gayrimenkul üzerinde kurulu akaryakıt satış istasyonunun, BP tescilli marka ve logosu altındaki ticari faaliyetinin ve satışının geliştirilmesinde kullanılmak üzere, BP tarafından ''prim'', ''yatırım destek'', ve/veya her ne nam altında olursa olsun ödenen ticari teşvik bedellerinin de;
 
 ## İstanbul BAM 45. HD 2024/208 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008150300)
 
 Dava, kooperatif üyeliğinden kaynaklı üyeliğe isabet eden dairenin tapu iptal tescili, olmadığı takdirde muadil dairenin tescili, o da olmazsa dairenin rayiç bedeline yönelik alacak ve kira kaybından doğan tazminat istemine ilişkindir.
 
@@ -40,6 +44,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı ... vekilinin istinaf başv
 
 ## İstanbul BAM 14. HD 2023/503 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876314400)
+
 16.000 TL / 5840 - 2.739 TL/gün ve kullanılmayan süre 3945 gün olduğundan, kullanılmayan süreye ilişkin bedelin, KDV dahil, 2.739 x 3945 — 10.805.35 TL olduğu, hesaplandığı, söz konusu süre için denkleştirici adalet sistemine (TEFE, Amerikan doları, Cumhuriyet altını,Banka mevduat faizi parametrelerine göre) hesaplama yapılmak istenilmiş ise de 22.03.2022 tarihten geri dönük 2014 yılına kadar olan veriler bilinemediğinden, bu hesaplamanın yapılamadığı, sebepsiz zenginleşmeden doğan borçtan kim ya da kimlerin sorumlu olduğu konusuna gelince; bayilik sözleşmesinin (davalı) bayi ... şirketi tarafından imzalandığı, “Garanti ve Taahhüt Edenler” başlığı altında (diğer davalı) ... ve (dava dışı)...'in imzasının olduğu, 10.06.2009 tarihli temlik edeni ... Gıda Sanayi Ticaret Limited Şirketi ile Temellük edeni ... Tic. A.Ş nin olduğu “Temlik Sözleşmesi” bulunduğu, Temlik sözleşmesinde gayri maddi hak bedeli nedeniyle doğmuş yükümlülüklerin de temellük edene devredildiği, bu kapsamda davalı -bayi (... şirketi) “Garanti ve Taahhüt Edenler” olan ... (davalı) ve ...
 (dava dışı), temellük eden-davalı ... şirketinden hangisi ya da hangilerinin sebepsiz zenginleşmeden doğan borçtan nasıl sorumlu olacakları, yine faturada yer alan “hibe” ibaresinin sebepsiz zenginleşmeden doğan alacağa olan etkisi konusunun borçlar hukuku alanında uzman olan bir bilirkişi tarafından çözümlenmesi gerektiği, bu kapsamda, sebepsiz zenginleşmeden doğan alacağın “denkleştirici adalet ilkesine” göre; enflasyon, tüketici eşya fiyat endeksi, altın ve döviz kurlarındaki artış, maaş artışları gibi ekonomik etkenlerin ortalamaları esas alınarak hesaplanması gerekip gerekmediği konusunun da borçlar hukukunda uzman olan bir bilirkişi tarafından çözümlenmesi gerektiği, davalılar vekilinin; bayilik sözleşmesinin altında imzaları yer alan ... ve ...'in imzalarının gerçek olmadığı, yine Temlik Sözleşmesinde ... şirketinin imzasının olmadığı konusundaki iddiası ile ilgili olarak imza uzmanı bir bilirkişi tarafından inceleme yapılması gerektiği belirtilmiştir.
 
@@ -51,6 +57,8 @@ Davacı vekili, 05.06.2015 tarihli bilirkişi raporuna karşı beyan dilekçesin
 KARAR: Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.a.6. maddesi uyarınca, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## İstanbul BAM 13. HD 2019/1395 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/535176600)
 
 Parselde kayıtlı olan otel,benzin istasyonu ve arsa üzerine 29/06/2006 tarihinde ... A.Ş. Lehine 70.000,00 TL. Bedelle 35 yıl müddetle intifa hakkı kurulduğu, intifa hakkının ...A.Ş. Adına verildiği görülmekte isede şirket ünvanının .... Olarak değiştirildiği sicil kaydından anlaşılmıştır.Davacı taraf Beyoğlu ... Noterliği'nin 05/08/2011 tarih ve ... yevmiye nolu ihtarnamesi ile işleticilik ilişkisinin sona erdiği 01/04/2011 tarihi itibariyle sözleşmenin hukuken ve fiilen ifası imkansız kalan süresi için ödenen yatırım bedelinin iadesi hakkı doğduğunu, fazlaya ilişkin hakları saklı kalmak kaydıyla bedellerin kullanılmayacak döneme ilişkin kısmı olan 85.992,00 TL.+ KDV. Ödemenin yapıldığı tarihten 01/04/2011 tarihine kadar güncellenmiş olup bu miktarın 169.131,00 TL.+ KDV.
 Olduğunu,bu tutarın muaccel olduğu 01/04/2011 tarihinden ödeme tarihine kadar işleyecek temerrüt faizi ile birlikte ödenmesi ihtar edilmiş olup,ihtarname davalının adresine götürüldüğü,adres kapalı olduğu için mahalle muhtarlığına tebliğ edildiği görülmüştür.Yargıtay 19 Hukuk Dairesi'nin 2015/5936 Esas,2016/1131 Karar sayılı içtihadı ve yerleşik içtihatlarına göre, Denkleştirici adalet ilkesi, haklı bir sebep olmaksızın başkasının mal varlığından istifade ederek kendi mal varlığını artıran kişinin elde ettiği bu kazanımı geri verme ve eski hale getirme yükümlülüğü bulunduğunu ifade eder.

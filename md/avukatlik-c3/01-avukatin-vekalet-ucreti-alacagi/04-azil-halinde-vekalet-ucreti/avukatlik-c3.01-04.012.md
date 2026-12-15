@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2018/820 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/412252700)
+
 Davacı, davalı kurum ile imzalanan avukatlık sözleşmesi ve düzenlenen vekaletname gereğince kısmi zamanlı avukat olarak dava dosyalarını takip ettiğini, yine icra işlerinin takibi için ayrı bir avukatlık sözleşmesi imzalayarak icra işlerini takip ettiğini, imzalanan sözleşmeler ve yasa gereğince görevini tam olarak yapmakta ve dosyaları gerektiği gibi takip etmekte iken 19.04.2007 tarihinde haksız olarak azledildiğini, talep edilmesine rağmen hak ettiği vekalet ücretlerinin ödenmediğini, davalı kurumun icra dosyalarını dağıtırken eşit davranmadığını, dosya vermeyerek sözleşmeyi fiilen askıya aldığını ve işlevsiz hale getirdiğini, takip için icra dosyası verilmesinin istenilmesine rağmen dosya tevzi edilmemesi nedeniyle 04.04.2008 tarihinde tüm görevlerinden haklı olarak istifa ettiğini ve hakettiği vekalet ücretlerinin ödenmediğini ileri sürerek vekalet ücreti alacağının tahsiline karar verilmesini istemiştir.
 
 Davalı, imzalanan avukatlık sözleşmeleri gereğince hak edilen ücretin davacıya ödendiğini, başkaca alacağının olmadığını, davacının avukat olarak görev yapmasına rağmen davalı kuruma karşı hırsızlık suçu işleyen sanığın vekilliğini üstlenerek yasaya ve sözleşmeye aykırı davrandığını, azlin haklı olduğunu, avukatlara icra dosyalarının eşit olarak dağıtılması zorunluğunun olmadığını, davacının dava ve icra işlerinin takibi için imzalanan her iki sözleşmeden doğan hiçbir alacağının bulunmadığını savunarak davanın reddini dilemiştir.
@@ -36,6 +38,8 @@ Davacı, azil tarihi itibariyle sonuçlanıp kesinleşmeyen dava ve takiplerden 
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/151 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/411446700)
 
 Davacı, davalının maliki olduğu taşınmaz, imar planında kısmen park, yeşil alan ve yol alanında bırakıldığı için plan iptali davası açmak istediğini, bunun üzerine idare mahkemesine imar planı iptali davası açmak üzere anlaştığını ve tarafına vekalet verdiğini, davanın açıldığını,.... ilgili dairesinde inceleme aşamasında iken davalının haksız azlinin gerçekleştiğini, ... Belediye Başkanlığına gerekli başvuruların yapıldığını, kamulaştırma yapılmasının düşünülmediğine dair cevap verildiğini, daha sonra belediyeden uzlaşmazlık tutanağının düzenlenmesi için davet beklendiğini ve başvuru tarihinden itibaren belediyenin 6 aylık süreye ihtiyacının bulunduğunu, bu süreç tamamlandıktan sonra ...
 
@@ -54,12 +58,16 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenle hükmün BOZULMASINA …
 
 ## Yargıtay 12. HD 2017/13399 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/391710700)
+
 …
 
 ...’nün 2009/244 Esas sayılı takip dosyası incelendiğinde davacı alacaklı şirket adına davalı avukat tarafından vekil sıfatıyla 12.03.2009 tarihinde takibe başlandığı, alacaklının ... Uluslararası Nakliyat Ltd. Şti. borçlunun ise ... olduğu, vekil aracılığıyla yapılan çeşitli takip işlemleri sonrasında haczedilen taşınmaz hakkında 13.03.2012 de satış kararı verildiği, 14.05.2012 de ihale yapıldığı, 19.03.2012 günü alacaklı şirket yetkilisi tarafından gönderilen azilname ile vekilin azledildiği, 10.05.2012 tarihinde vekilin müracaatı üzerine icra müdürlüğünce azil haksız olduğundan dosya alacağı üzerine hesaplanan vekalet ücretinin vekile ödenmesine karar verildiği, anlaşılmıştır.Alacaklı vekil vasıtası ile icra takibinde bulunmuş olup, vekil, asil adına icra ücreti vekaletini icra dosyasında borçludan isteyebilir.Vekillikten azil halinde taraflar arasındaki vekalet işlemleri sona erer. Vekillikten azilden sonra vekilin icra dosyasından herhangi bir talepte bulunması bu talebe ilişkin icra müdürlüğünün bir karar vermesi usulsüzdür.
 Vekil vekillikten azil halinde azilin haklı olup olmamasına göre Avukatlık Kanunu'nun 174. maddesi uyarınca vekalet ücretine hak kazanır.Ancak vekilin vekalet ücreti alacağını alabilmesi için Avukatlık Kanunu'nun 164/son ve 174. maddeleri uyarınca mahkemede dava açarak ayrı bir ilam alması yada doğrudan ilamsız icra takibine başvurması gereklidir.Somut olayda alacaklının vekilini azlettiği ve bu azilin vekile tebliğ edildiği anlaşıldığına göre vekilin icra ücreti vekaletini alabilmesi için yukarıda belirtilen hukuki yollara başvurması gerekirken, kendi adına icra dosyasına talepte bulunarak icra ücreti vekaleti talep etmesi usul ve yasaya aykırı olup şikayetin kabulü ile icra müdürlüğünün icra ücreti vekaletin ödenmesine ilişkin kararın iptaline karar verilmesi gerekirken, yazılı gerekçe ile reddi yönünde hüküm tesisi isabetsizdir.SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428.
 
 ## Yargıtay 13. HD 2017/11154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/377560700)
 
 Davacı, davalılardan ...'ün, diğer davalı ...A.Ş.'ye karşı yönelttiği iş davalarında vekilliğini üstlendiğini, davaların lehlerine sonuçlandığını ancak icra takipleri devam ederken davalı tarafların aralarında anlaştıklarını ve protokol düzenlediklerini, kendisinin ise haksız olarak azledildiğini ve vekalet ücretinin de ödenmediğini ileri sürerek, ıslahen 36.832,61 TL vekalet ücreti alacağının davalılardan müteselsilen tahsili ile 10.000,00 TL manevi tazminatın davalılardan ...'den tahsiline karar verilmesini istemiştir.
 
@@ -79,6 +87,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenle davalılardan ...’ün tüm tem
 
 ## Yargıtay 8. HD 2017/10943 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/372136100)
+
 Dairemizce takip dayanağı ilamın, Büyükçekmece 1. İcra Müdürlüğü'nün 2009/20 Esas sayılı dosyasında borçlunun itirazı üzerine alındığı, alacaklının İstanbul 21. İcra Müdürlüğü'nün 2013/30241 Esas sayılı dosyası ile yaptığı ilamlı takipte, bu ilamda yazılı olan tazminat, avukatlık ücreti ve yargılama giderini talep ettiği, usul ekonomisi ilkesi gereğince ilama bağlanan bu alacaklar için, ilk takip dosyasında icra emri düzenlenerek takibe devam olanağı bulunduğu, takibin iptaline karar verilmesi gerektiği gerekçesiyle mahkeme kararı bozulmuştur. Bu kez, alacaklı vekilince karar düzeltme yoluna başvurulmuştur.
 
 …
@@ -88,6 +98,8 @@ SONUÇ: Alacaklı vekilinin karar düzeltme isteminin kısmen kabulü ile Dairem
 …
 
 ## Yargıtay 13. HD 2017/10728 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/388931600)
 
 Davacılar, avukat olup, davalı ...'in diğer davalı ...'e karşı açtığı boşanma ve katılma alacağı davalarında davalıyı vekil olarak temsil ettiklerini, davalı ile aralarında iki ayrı vekalet ücret sözleşmesi imzalandığını ve her iki sözleşmeyede tarafların anlaşması durumunda kendilerine ödenecek vekalet ücretinin yazıldığını, buna göre davalının boşanma davası devam ederken karşı taraf ile anlaşması halinde 20.000,00 TL, katılma alacağı davası devam ederken anlaşılması durumunda ise 40.000,00 TL vekalet ücretini ödemeyi kabul ettiğini, her iki davanında davalının diğer davalı olan eşi ile barışması sonucu feragatle sonuçlandığını, sözleşme gereği ödenmesi gereken toplam 60.000,00 TL vekalet ücretinin kendisine ödenmediğini, tahsili için davalılar aleyhine başlattığı icra takibine itirazın iptaline karar verilmesini istemiştir.
 
@@ -102,6 +114,8 @@ Tasfiye davasında, mal rejiminin sona ermemiş ve sona erdirecek davanın da he
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalıların sair temyiz itirazlarının reddine, 2. ve 3. bentte yazılı nedenlerle hükmün davalılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/9621 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/373814900)
 
 Davacı-karşı davalı, alacaklı olduğu ... ... ve ...a ... Sanayi ... Ticaret A.Ş'ne karşı icra takibi yapılması ve 9.000,00-ABD doları tutarındaki alacağın tahsili için davalı avukat ile vekalet sözleşmesi imzaladığını, davalı tarafından borçlu ... ... ve ... ...
 
@@ -118,6 +132,8 @@ Asıl dava, davalı avukatın vekalet görevini gereği gibi yerine getirmemesi 
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/9176 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/377549800)
 
 Davacı, dava dışı ... Genel Müdürlüğü'nden aldığı vekaletle 2001 yılından itibaren dava ve icra dosyalarını takip ettiğini, 12.6.2007 tarihinde davalıya devir edilince, davalıyla 24.12.2007 tarihinde vekalet sözleşmesi imzalandığını, bu kapsamda özellikle ... Üniversitesi aleyhine 2001/8082 esas vs. icra takiplerini yapıp itirazın iptali davalarını sonuçlandırdığını, kısmi tahsilatların sağlandığı sırada davalının borçlu ile sulh protokolu yaptığını ve durumu öğrenip davalıya bildirdiğinde de sözleşmenin feshedildiğinin ihtar edildiğini ancak vekalet ücretinin ödenmediğini, tahsili için yapılan takibe de haksız itiraz edildiğini ileri sürerek, itirazın iptali ile % 20 inkar tazminatına karar verilmesini istemiştir.
 
@@ -137,6 +153,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle, temyiz edilen kararın 
 
 ## Yargıtay 1. HD 2017/6570 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/381584000)
+
 Dava, çaplı taşınmaza elatmanın önlenmesi isteğine ilişkindir.
 
 Davacı, kayden maliki olduğu dava konusu 1087 ve kayden paydaşı olduğu 1591 parsel sayılı taşınmazların haklı ve geçerli bir neden olmaksızın davalı tarafça kullanıldğını, sözlü ihtarlarına rağmen de davalının taşınmazı terk etmediğini ileri sürerek davalının haksız müdahalesinin önlenmesine ve ecrimisil hakkının saklı tutulmasına karar verilmesini istemiştir.
@@ -155,6 +173,8 @@ Tarafların temyiz itirazları açıklanan nedenlerden ötürü yerindedir. Kabu
 
 ## Yargıtay 13. HD 2017/3678 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/354912000)
+
 Davacı, davalı kooperatif ile arasında 01/08/2009 başlangıç tarihli "hukuki danışmanlık sözleşmesi"nin imzalandığını, bu sözleşmede kooperatifin tüm dava ve icra takiplerininde takip edileceğiin ve ayrı ücrete tabi olduğunun kararlaştırıldığını, bu şekilde 70 adet dava dosyası ve 7 adet icra takibinde davalı kooperatifi vekil sıfatıyla temsil ettiğini, mali yönden çıkmaza girmiş olan kooperatifin, kendisinin çalışmaları ve üstlendiği işleri kooperatif lehine sonuçlandırmasıyla düzlüğe çıktığını, buna rağmen, ... 31.
 
 …
@@ -172,6 +192,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün davalı yararı
 
 ## Yargıtay 21. HD 2017/1047 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/330096600)
+
 Davacı, Kurumca düzenlenen ödeme emrinin iptaline karar verilmesini istemiştir.
 
 …
@@ -187,6 +209,8 @@ Kabule göre de; 1136 sayılı Avukatlık Kanununun 168. maddesine 16/06/2009 ta
 SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/22981 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/280364300)
 
 Davacı, avukat olduğunu, davalılardan ...'in vekili olarak diğer davalı ... aleyhine ödenmeyen işçilik alacaklarının tahsili talebi ile 28.11.2011 tarihinde ... 13. İş Mahkemesinin 2011/930 esas sayılı dosyası ile dava dava açtığını, davayı en iyi şekilde takip ettiğini, Mahkemece bilirkişi incelemesine ilişkin ara karar verilmişken davalı ...'in 04/03/2013 tarihli azilname ile kendisine haksız ve kötüniyetli olarak azlettiğini ve emeğinin karşılığı olarak kendisine hiçbir ücret ödenmediğini, davalılar arasında imzalanan 13/03/2013 tarihli protokole göre davalı ...'in iş mahkemesindeki davadan feragat ettiğini, vekalet ücretinin tahsili amacıyla her iki davalı hakkında başlattığı takibin davalıların haksız itirazı ile durduğunu ileri sürerek itirazın iptaline ve inkar tazminatına karar verilmesi istemiştir.
 
@@ -206,6 +230,8 @@ SONUÇ: Yukarıda (1) nolu bentte belirtilen nedenle davacı ve davalı ...'ın 
 
 ## Yargıtay 13. HD 2016/21072 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/282047000)
+
 Davacı, aralarında 21/02/2012 tarihinde düzenlenen “iş ve ücret sözleşmesi “ başlıklı sözleşme gereğince davalı yana ait taşınmazların kamulaştırma işlemlerini takip ettiğini ancak davalının sözleşme gereği ödemesi gereken ücreti ödemediğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile 50.000 TL'nin davalıdan tahsiline karar verilmesini istemiştir.
 
 …
@@ -215,6 +241,8 @@ Bir hukuki işlemin sadece 6502 Sayılı yasada düzenlenmiş olması tek başı
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün BOZULMASINA …
 
 ## Yargıtay 7. HD 2016/20540 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/327120700)
 
 Davacı işçi, iş sözleşmesinin geçerli neden olmaksızın feshedildiğini belirterek feshin geçersizliğine ve işe iadesine karar verilmesini, işe başlatılmama halinde ödenmesi gereken tazminat ile boşta geçen süre ücret ve diğer haklarının belirlenmesini talep etmiştir.
 
@@ -231,6 +259,8 @@ Hal böyle olunca davalılar yararına avukatlık ücretine hükmedilmemesi gere
 SONUÇ:Temyiz olunan kararın hüküm fıkrasının 7 nolu bendinin hüküm fıkrasından çıkarılmasına, hükmün bu düzeltilmiş şekliyle ONANMASINA …
 
 ## Yargıtay 13. HD 2016/18554 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/276279600)
 
 Davacı, davalının vekili sıfatı ile pek çok dava ve icra dosyalarını takip ettiğini, hukuki yardımlarda bulunduğunu, ancak vekalet ücretlerinin ödenmediğini, bazı dosyalarda davalının kendisinin onayını almadan bir başka avukatı vekil tayin ettiğini, dava dışı avukatın bu dosyalara vekalet sunması, bir kısmından feragat etmesi nedeni ile ücret alacaklarından mahrum kaldığını ileri sürerek, takip ettiği dosyalardan dolayı fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik ödenmeyen vekalet ücreti alacağı olan 10.000 TL'nin faizi ile tahsiline karar verilmesini istemiş, ıslah ile davasını 66403,13 TL ye yükseltmiştir.
 

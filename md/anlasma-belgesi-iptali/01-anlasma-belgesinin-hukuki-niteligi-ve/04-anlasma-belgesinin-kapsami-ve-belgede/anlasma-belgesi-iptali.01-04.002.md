@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2024/10427 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114544500)
+
 Davacı vekili dava dilekçesinde; 05.08.2020 tarihinde sürücü ...'in sevk ve idaresindeki aracın seyir halindeyken direksiyon hakimiyetini kaybederek yol kenarında bulunan tarlaya takla atarak düşmesi sonucu meydana gelen kazada sürücünün eşi olan davacının yaralandığını ve malul kaldığını, kazada ...'in tamamen kusurlu olduğunu, arabuluculuk yolu ile müvekkiline 400.000,00 TL ödeme yapıldığını, Dokuz Eylül Üniversitesi Adli Tıp Anabilim Dalı Başkanlığından alınan 16.09.2021 tarihli rapor ile müvekkilinin ömür boyu başkasının yardımına muhtaç olduğunun belirtildiğini, bu rapor için 1.200,00 TL masraf yapıldığını, sigorta şirketine yapılan başvuruya rağmen yasal süresi içerisinde ödeme yapılmadığını beyanla HMK 107 madde gereğince fazlaya ilişkin haklarını saklı tutmak kaydıyla 40.000,00 TL bakıcı giderinin (sağlık gideri teminatı kapsamında) ve 1.200,00 TL masrafın temerrüt tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş, 11.05.2022 tarihli talep arttırım dilekçesiyle talebini 410.000 TL'ye yükseltmiştir.
 
 …
@@ -40,6 +42,8 @@ Davacı vekili ve davalı vekilinin tüm temyiz itirazlarının reddi ile temyiz
 
 ## Yargıtay 4. HD 2024/6385 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108128900)
+
 Davacı vekili dava dilekçesinde; 27.07.2014 tarihinde davacı ...’in desteği (annesi) ...’in yolcu olarak bulunduğu otomobil ile kaza tarihinde zorunlu trafik sigortası bulunmayan traktörün karıştığı çift taraflı trafik kazasında davacının desteğinin vefat ettiğini belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak olarak şimdilik 5.000,00 TL destekten yoksun kalma tazminatının temerrüt tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş, bozma ilamından sonra sunduğu 08.02.2023 tarihli ıslah dilekçesi ile talebini 82.567,73 TL'ye yükseltmiştir.
 
 …
@@ -55,6 +59,8 @@ Davalı vekili cevap dilekçesinde; kaza tarihinde zorunlu trafik sigortası olm
 Değerlendirme bölümünün (2) ve (3) numaralı bentlerinde açıklanan sebeplerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 9. HD 2022/12594 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840841000)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 19.07.2006-29.05.2019 tarihleri arasında davalı ... Grup Anonim Şirketinin grup şirketleri olan aralarında diğer davalıların da bulunduğu şirketler nezdinde saha ve makineden sorumlu formen olarak çalıştığını, davacının davalının yapımını üstlendiği ... santral projesi, ... ... yapım şantiyesi, ... ... şantiyesi, ... ... yapımı, ... ... ... yapımı gibi projelerde çalıştığını, davalı işverenin 29.05.2019 tarihinde haksız ve bildirimsiz olarak davacının ... sözleşmesini sonlandırdığını ... sürerek kıdem ve ihbar tazminatları ile yıllık izin ücreti, asgari geçim indirimi alacağı, fazla çalışma, hafta tatili ile ulusal ... ve genel tatil ücreti alacaklarının davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -77,6 +83,8 @@ Son olarak belirtmek gerekir ki 21.01.2019 tarihli anlaşma belgesine değer ver
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 16. HD 2019/1267 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/501099000)
 
 Mahkemece, her ne kadar tarafların murisleri, dava konusu alanın yol olarak müştereken kullanılacağı hususunda anlaşmışlar olsalar da, kadastro tespit çalışmaları sırasında taraflara ait taşınmazlar arasından sınır belirtilmek suretiyle, evveliyatında bir bütün olan taşınmazın 5 ve 13 parsel olmak üzere iki taşınmaz haline dönüştüğü, her iki taşınmazın da tespit edilen bu sınıra göre ayrı ayrı giriş kapılarının bulunduğu, davacıların fen bilirkişisi raporunda sarı renkle boyalı (B) harfiyle gösterilen mevcut kapıya bitişik ve komşu 4 parsel sayılı taşınmaza kadar uzanan ayrı bir giriş kapılarının bulunduğu, bu yeri kendi taşınmazlarına ulaşmak için kullanma imkanları varken davacıların davalılarla birlikte mevcut bahçe giriş kapısını kullanmalarının ve kadastro tespitindeki sınıra itiraz etmeksizin önceki anlaşmaya dayalı olarak davalılara ait taşınmazın bir kısmının yol olarak terkinini talep etmelerinin kötü niyetli olduğu ve zeminde kadimden beri mevcut bir yol bulunmadığı gerekçesiyle yazılı şekilde hüküm kurulmuş ise de, yapılan araştırma ve uygulama hüküm vermeye yeterli bulunmamaktadır.
 
@@ -141,6 +149,8 @@ anlaşılmaktadır. Bu durumda davacı ancak, anlaşmadan sonra gelişen durum n
 
 ## Ankara BAM 21. HD 2025/340 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140005300)
+
 Davalı; açılan davayı kabul etmediğini, yetki, görev, zamanaşımı, hak düşürücü süre, taraf ehliyeti, hukuki yarar yokluğu, iş bölümü, derdestlik ve husumet yönünden itirazlarını sunduklarını, açılan davanın öncelikle usulden reddi gerektiğini, aksi halde ise, emsal Milas 1.
 
 …
@@ -163,6 +173,8 @@ Dava dışı taşeron işçileri olan bu işçilerin, alt işveren sıfatıyla i
 
 ## Tekirdağ BAM 4. HD 2025/324 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167838300)
+
 Davacı ... ile davalı ... arasında 07/12/2022 tarihinde trafik kazası sonucu vefat eden ...'un destekten yoksun kalma tazminatı, cenaze ve defin giderleri talepleri yönünden teminat limiti kapsamında yapılacak ödeme nedeniyle ...'nin, sigortalısının başkaca sorumluluğunun kalmadığını, ...sigortalısı ve sigortalı araç sürücüsüne karşı herhangi bir itiraz, def'i ve her ne nam altında olursa olsun herhangi bir talep dava ileri sürmeyeceğine dair "Hukuki Uyuşmazlıklarda Arabuluculuk Anlaşma Belgesi " düzenledikleri ve taraflarca ve arabulucu tarafından belgenin imzalandığı, bu anlaşma destekten yoksun kalma, cenaze ve defin gideri olarak 133.707,00 TL net bedelin davacı ... ödeneceğinin kararlaştırıldığı, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun 18/5.
 
 …
@@ -178,6 +190,8 @@ Davalılar, davanın reddini dilemişler; Mahkemece; "Davacı ...'un davalı asi
 Davacı ...'nin sigorta şirketine müracaatı üzerine davalı ....'nin arabuluculuk başvurusu üzerine Arabuluculuk Daire Başkanlığının .... arabulucuk numaralı ve 07/12/2022 tarihli Hukuk Uyuşmazlıklarında Arabulucuk Anlaşma Belgesinin imzalandığı, tutanak içeriğine göre tarafların müzakereler sonucunda, ".... Nezdinde ... poliçesi ile sigortalı aracı 02/10/2021 tarihinde karıştığı trafik kazası nedeniyle vefat eden ...'un desteğinden yoksun kalan eşi ...'un destekten yoksun kalma, cenaze e defin giderleri talebi doğrultusunda açılan hasar dosyası kapsamında, ....'yi sigortalı araç sürücüsünü ve işletenini kapsayacak şekilde maddi tazminat karşılığı olarak 133.707 TL tazminat ödenmesi" konusunda anlaştıklarını beyan ettikleri, tarafların ortak iradesi ile kabul edilen anlaşma tutanağı maddelerinde, teminat limiti kapsamında yapılacak işbu ödeme nedeniyle, ...'u destekten yoksun kalma tazminatı, …
 
 ## Ankara BAM 35. HD 2024/74 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990895100)
 
 Davacı vekili 28/01/2022 tarihinde sunulan ıslah dilekçesi ile sürekli iş göremezlik yönünden taleplerini 99.900,00-TL'ye, bakıcı gideri tazminatı yönünden 4.566,38-TL'ye yükselttiklerini, geçici iş göremezlik talebi yönünden artırıma gidilmediğini, 100,00- TL talep ettiklerini beyan etmiştir.
 

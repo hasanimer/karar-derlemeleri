@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2021/1344 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/706113700)
+
 …
 
 : Dava; kooperatif genel kurulunda belirlenen üye aidat bedellerinin tahsili amacıyla başlatılan icra takibine karşı itirazın iptali davasıdır. Taraflar arasında; davalının davacı kooperatifin üyesi olduğu, iki üyeliği bulunduğu, daha sonradan üyelikten ayrıldığı, kooperatif genel kurul kararları ile aidat alacaklarına dair kararlar verildiği yönünde herhangi bir uyuşmazlık yoktur. Uyuşmazlık; mahkemenin hükme esas almış olduğu bilirkişi raporu ile kararın usul ve yasaya uygun bulunup bulunmadığına ilişkindir. Dosya kapsamından, davacının Gölcük İcra Müdürlüğünün ...
@@ -37,6 +39,8 @@ tahsil edilecek miktar, zaman ve ödeme koşullarının belirlenmesi genel kurul
 
 ## İzmir BAM 11. HD 2021/1283 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695023300)
+
 Davalı ... vasisi, vasisi bulunduğu kısıtlının kooperatif üyeliğinden doğan borçları ödemediği için kooperatif üzerinde hakkı bulunmadığını, kooperatif ve tapu hissesinin davacıya devrinin ve intikalinin yapılmasına muvaffakat ettiğini, kooperatif üyeliği ve tapudaki paydan feragat ettiklerini, bu maksatla davayı kabul ettiğini beyan etmiştir.
 
 …
@@ -50,6 +54,8 @@ Davalı kooperatif vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun
 
 ## İstanbul BAM 17. HD 2021/1273 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699956100)
+
 Dava, kooperatif üyelik aidat borçlarının tahsili için başlatılan icra takibine yapılan itirazın iptali davasıdır.
 
 …
@@ -60,6 +66,8 @@ Maddesi gereğince yasal faiz oranının yüzde yüz fazlasını aşamayacağın
 İcra Müdürlüğünün ... esas sayılı takip dosyasında 4.625,00 TL asıl, 1.454,91 TL faiz, 1.008,00 TL mahkeme masraf ücreti, Büyükçekmece ... İcra Müdürlüğünün ... esas sayılı takip dosyasında 413,00 TL asıl, 32,48 TL faiz, 1.008,00 TL mahkeme masraf ücreti, Büyükçekmece ... İcra Müdürlüğünün ... esas sayılı takip dosyasında 2.412,50 TL asıl, 360,01 TL faiz , 1.008,00 TL mahkeme masraf ücreti alacağının bulunduğu belirtilmiştir. Somut davada; ... ve ... Blok malikleri tarafından oluşturulan ... Blok ... ada yönetimi ve ... Blok ... ada yönetimi planlarının Büyükçekmece 1. Asliye Hukuk Mahkemesinin 2014/104-2015/156 Karar sayılı ve Büyükçekmece 2. Asliye Hukuk Mahkemesinin 2019/134-2020/275 Karar sayılı kararları ile iptaline karar verildiği, kararların yargıtay denetiminden geçerek kesinleştiği, davalının kooperatif üyesi olması sebebi ile genel kurul kararlarının kendisini bağladığı, TBK'nun 120. Maddesi gözetilerek yapılan hesabın dosya kapsamına uygun olduğu, alacağın likit bulunduğu, mahkemece tesis edilen kararda usul ve yasaya aykırılık bulunmadığı anlaşılmakla istinaf başvurusunun reddine dair karar vermek gerektiği sonuç ve kanaatine varılmış aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 45. HD 2021/1203 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/707334400)
 
 Dava, kooperatif yönetiminde görev alan davalıların kooperatife verdikleri zararların tazminine ilişkindir.
 
@@ -77,6 +85,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ve 
 
 ## İzmir BAM 11. HD 2021/1176 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/688955400)
+
 Davacı kooperatifin 20.06.2016 tarihinde yapılan genel kurulunda kooperatife borçları olan üyelerin bu borçlarını 30.06.2016 tarihine kadar kapatmalarına, borcu kapatmaktan imtina eden ortaklardan ödenmeyen borçlarına aylık % 5 gecikme faizi alınmasına karar verildiği, kooperatifçe alınan şerefiye raporunun davalıya tebliğ edildiği, davalının şerefiye raporuna itiraz etmediği gibi şerefiye raporuna göre ödemesi gereken fark bedelini şerefiye raporuna uygun olarak hiç bir ihtirazi kayıt ileri sürmeden 108.201,00 TL olarak 31.10.2016 tarihinde ödediği, itiraz ve iptal edilmeyen 20.06.2016 tarihli genel kurul kararına göre davalının borcunu 30.06.2016 tarihine kadar ödemesi gerekirken 31.10.2016 tarihinde geç ödediği, bu nedenle davacının davalıdan TBK 120. Maddesine uygun şekilde yıllık % 18 oranında gecikme faizi talep etmekte haklı bulunduğu, mahkemenin karar tarihinden sonra alınan genel kurul kararının etkisinin bulunmadığı sonucuna varılmakla, mahkemece davanın kısmen kabulüne karar verilmesinde bir isabetsizlik görülmemiştir.
 
 …
@@ -84,6 +94,8 @@ Davacı kooperatifin 20.06.2016 tarihinde yapılan genel kurulunda kooperatife b
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2021/1014 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/683076700)
 
 …
 
@@ -95,6 +107,8 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 yapıldığı, davalı tarafça sunulan 21.04.2015 tarih ve 001115 sıra numaralı tahsilat makbuzu ile ödenen 150,00 TL'nin 2014 yılı emlak vergisi açıklaması ile yatırıldığı, ancak davacı tarafın zaten bu tutarı talep etmediği, dolayısıyla ilgili ödemenin icra takibine konu ödemeler içinde yer almadığı ve hesaplamaya bu nedenle dâhil edilmediği, davacı vekilinin 05.10.2017 tarihli beyan dilekçelerinde 2013 sonrası için talep ettiği tutarlar içerisinde 2015 yılı emlak vergisi tutarı olan 320,00 TL'nin de yer aldığı ancak bu tutara nasıl ulaşıldığının dosya kapsamından anlaşılamadığı, nitekim ilgili tutara ilişkin dosya kapsamında herhangi bir bilgi/ belge bulunmadığı, 320,00 TL tutarındaki 2015 yılı emlak vergisine ilişkin olarak, davacı tarafça, mahkemeye bir bilgi/ belge sunulması halinde davacı tarafın davalı taraftan takip tarihi itibariyle 3.420,00 TL alacağı bulunduğu, 320,00 TL tutarındaki 2015 yılı emlak vergisine ilişkin olarak, davacı tarafça, mahkemeye bir bilgi/ belge sunulamaması halinde davacı tarafın davalı taraftan takip tarihi itibariyle 3.100,00 TL alacağı bulunduğu belirtilmiştir. Mahkemece, bilirkişi raporuna göre davanın reddine karar verilmiştir. Davacı vekili …
 
 ## İstanbul BAM 17. HD 2021/961 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680984600)
 
 Dava, kooperatif genel kurul kararı gereğince aidat alacağının tahsili amacıyla başlatılan icra takibine karşı itirazın iptali davasıdır.
 
@@ -111,6 +125,8 @@ Bu açıklamalardan sonra somut dava değerlendirildiğinde, davacının takibe 
 
 ## İstanbul BAM 45. HD 2021/957 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696634100)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''... davalının davacı kooperatif üyesi olduğu, üyelik aidatı nedeniyle davacı tarafından davalı aleyhine Kocaeli ... İcra Müdürlüğünün ... esas sayılı dosyasındaki takibin itiraz sonucu durdurulduğu, genel kurul kararlarında belirlenen aidatlara göre 01/01/2011 ile 31/12/2015 tarihleri arasında davalının ödemesi gereken 60 aylık aidat bedeli olduğu, davacının 700,00 TL aidat ödediği, dava konusu Kocaeli ....
 
 …
@@ -124,6 +140,8 @@ bulunan bulunabileceği 6.000 TL aidat alacağı ve bu alacak için hesaplanan 2
 H Ü K Ü M : Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın istinaf başvurusunun KABULÜNE,2-Kocaeli 1. Asliye Ticaret Mahkemesi'nin, 2016/346 Esas, 2018/7 Karar ve 15/01/2018 tarihli kararının HMK'nun 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2021/749 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664388700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, bilirkişi raporu içeriğindeki hesaplamaların denetime açık ve dosya kapsamına uygun bulunduğu, davacının, bu tespitlere göre parasal yükümlülüklerini yerine getirmediği, davalı kooperatif tarafından usulüne uygun olarak iki ihtarname ile davacıya parasal yükümlülüklerinin yerine getirmesinin ihtar edildiği, ihtarname içeriğindeki borcun gerçek borcu yansıttığı, ihtarnamelerin tebliğine rağmen davacının borcunu ödemediği, davacı tarafından ihtarnameden sonra yapılan kısmi ödemenin ihtarnamelerin geçerliğine ve çıkarma kararına bir etkisinin olmayacağı, davacının gerek 1163 s.
 
@@ -146,6 +164,8 @@ Bu nedenle mahkemece, davalı kooperatif yönetim kurulunca borcu olan diğer or
 İzmir 2.Asliye Ticaret Mahkemesince verilen 24.01.2017 gün ve 2015/254 E. 2017/77 K. sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2021/688 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660803200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davalı tarafından yapılan ödeminin TBK'nın 100. maddesi uyarınca faiz ve diğer masraflardan mahsubu gerektiği, davalının 1.525,00 TL aidat borcu ve 1.637,98 TL işlemiş faiz borcu bulunduğu, 29.12.2014 tarihinde yapılan ödemenin işlemiş faize mahsubu sonrası davalının 1.525,00 TL ana para ve 260,00 TL işlemiş faiz borcu bulunduğu gerekçesiyle davanın kısmen kabulü ile davalının Selçuk İcra Dairesinin 2014/1752 E sayılı takip dosyasına yapmış olduğu itirazın kısmen iptali ile 1.785,00 TL üzerinden takibin devamına, fazlaya ilişkin istemin reddine, takip tarihinden itibaren asıl alacak olan 1.525,00 TL üzerinden yasal faiz yürütülmesine, kabul edilen miktar üzerinden icra inkar tazminatı tahsiline karar verilmiştir.
 

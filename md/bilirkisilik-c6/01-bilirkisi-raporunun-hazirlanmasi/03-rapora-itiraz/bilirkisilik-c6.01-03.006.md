@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2020/3185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636349500)
+
 Davacı yüklenici iş ortaklığı, asıl davasında 14.11.2003 tarihli sözleşmenin davalı iş sahibi tarafından 30.06.2006 tarihli yönetim kurulu kararı ile tek taraflı ve haksız şekilde feshedildiği, noter vasıtasıyla 12.07.2006 tarihinde kendisine bildirilen feshin hukuka aykırı olduğunu iddia ederek sözleşmenin haksız feshedildiğinin tespitine, haksız fesih sebebiyle cezai feshin ortadan kaldırılmasına, sözleşme uyarınca iş sahibine verilen teminat mektuplarının iadesine, taraflar arasındaki muarazanın men'i ile 100.000 USD tazminatın davalıdan tahsilini istemiş; birleşen 2005/324 Esas sayılı davasında ise 818 sayılı Borçlar Kanunu’nun 365/II. maddesine göre hakimin sözleşmeye müdahalesi ile sözleşme bedelinin arttırılmasını veya mümkün olmadığı takdirde sözleşmenin feshini, taraflar arasındaki muarazanın önlenmesini talep etmiş; mahkemece asıl davanın reddine, birleşen 2005/324 Esas sayılı davada bedel arttırılarak sözleşmenin uyarlanması talebinin reddine, sözleşmenin feshine yönelik dava konusuz kaldığından bu hususta esas hakkında karar verilmesine yer olmadığına karar verilmiş; verilen kararın davacı yüklenici iş ortaklığı vekilince yasal süresi içinde temyizi üzerine Dairemiz’in
 25.01.2012 günlü, 2011/6839 Esas, 2012/270 Karar sayılı ilamı ile ‘‘...Sözleşme konusu işin ifası sırasında her iki tarafın da eksik ve kusurlarının bulunduğu, sözleşmenin feshinde tarafların ortak kusurlu hareket ettikleri, davacı yüklenicinin dava dilekçesinde teminat mektuplarının özelliklerini ve miktarlarını göstermediği, iadesi talep edilen teminat mektuplarının bedeline göre harcının da yatırılmadığı, davacı yana süre verilip, gerekli açıklama yaptırılarak ona göre dava harcı da yatırıldıktan sonra teminat mektuplarının iadesi konusunda gerekli değerlendirmenin yapılması, iş sahibinin Erzurum 3.
 
@@ -41,11 +43,15 @@ SONUÇ: Yukarıda 1. bentte yazılı nedenlerle yüklenici iş ortaklığının 
 
 ## Yargıtay 15. HD 2020/3023 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/622294500)
+
 Bu durumda mahkemece 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 281/3. maddesi uyarınca maddi gerçeğin ortaya çıkması için HMK’nun 266. maddesi hükmüne göre yeniden oluşturulacak uyuşmazlık konusunda uzman ve içinde meslek bilirkişisinin de olacağı bilirkişi kurulundan Dairemizin 20.04.2015 gün 2014/3645 Esas, 2015/2041 Karar sayılı bozma ilamında belirtilen hususlarda gerekçeli, denetime elverişli ve raporlar arasındaki farklılığı ortadan kaldıracak şekilde rapor alınıp değerlendirilmek suretiyle davanın sonuçlandırılması gerekirken, raporlar arasındaki açık farklılığa rağmen eksik inceleme ile bozmadan sonra alınan bilirkişi raporuna itibar edilme gerekçesi gösterilmeksizin yazılı şekilde hüküm tesisi doğru olmamış, kararın bozulması uygun bulunmuştur.
 
 SONUÇ: Yukarıda açıklanan nedenlerle davacı-karşı davalının temyiz itirazlarının kabulü ile hükmün temyiz eden davacı-karşı davalı yararına BOZULMASINA …
 
 ## Yargıtay 1. HD 2020/2639 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647168500)
 
 Dava, ketmi verese hukuksal nedenine dayalı tapu iptali ve tescil ile taşınmaz bedelinin tahsili isteğine ilişkindir.
 
@@ -65,6 +71,8 @@ Davalıların açıklanan nedenlerle yerinde bulunan temyiz itirazlarının kabu
 
 ## Yargıtay 11. HD 2020/2328 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/587693500)
+
 Davacı vekili, davacı şirketin “TAEGUTEC” markasının sahibi olan yurt dışı menşeili dava dışı şirketin Türkiye'deki tek satıcısı ve distribütörü olduğunu, davalının davacının tek satıcısı olduğu ürünleri taklit etmek suretiyle piyasaya daha ucuz fiyatlarla sunduğunu, bu şekilde davalının kalitesiz mal vermek suretiyle davacı şirkete zarar verdiğini, ürünlerin Rami ve Eyüp ilçelerinde iş yerlerinde satıldığını, İstanbul 6.Asliye Ticaret Mahkemesinin 2015/498 D.İş sayılı dosyasında yapılan tespitte davacı şirkete ait ismi taşıyan ürünlerin taklit ürünler olduğunun tespit edildiğini ileri sürerek haksız rekabetin tespiti, meni, haksız rekabet sonucu olan maddi durumun ortadan kaldırılmasına, kararın ilanına ve TTK 56./e gereği şimdilik 5.000,00 TL, davacının uğramış olduğu zararının tazmini amacıyla şimdilik 5.000 TL tazminatın dava tarihinden itibaren işleyecek temerrüt faizi ile birlikte davalıdan tahsiline karar verilmesi istemiştir.
 
 …
@@ -81,6 +89,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin
 
 ## Yargıtay 15. HD 2020/806 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577913300)
+
 Dava, arsa payı karşılığı inşaat sözleşmesinin feshi nedeniyle yüklenici tarafından açılmış; temliken tescil, olmadığı takdirde imalât bedelinin tahsili istemine ilişkin olup, mahkemece sözleşmenin geçersizliği nedeniyle tescil isteminin reddine, imalât bedeli yönünden davanın kısmen kabulüne dair verilen karar, 23.
 
 …
@@ -92,10 +102,14 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı vekilinin diğer kara
 
 ## Yargıtay 15. HD 2020/564 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/574609200)
+
 Bozmadan sonra, bozmadan önce son raporu veren bilirkişi kurulunun iki ve üçüncü ek raporları arasındaki miktar farklı olup hükme esas alınamayacağı kabul edilerek yeniden oluşturulacak kuruldan bozma doğrultusunda rapor alınmasına karar verilerek oluşturulan kuruldan 11.04.2018 havale tarihli rapor alındığına göre mahkemece bu raporun da yeterli görülmemesi halinde yeniden oluşturulacak kuruldan bozma doğrultusunda rapor alarak davanın sonuçlandırılması gerektiği halde, bu şekilde işlem yapılmaksızın geri dönerek daha önce hükme esas kabul etmediği bozmadan sonra aldığı ilk ek rapora itibar edilerek davanın sonuçlandırılması ve ilk kararda verilen hüküm sadece davacı tarafça temyiz edilmiş olmasına rağmen, ilk kararda kabul edilen miktarın davalı aleyhine kesinleştiği gözden kaçırılarak daha az miktara hükmedilmesi doğru olmamıştır. Bu durumda mahkemece yapılması gereken iş 6100 sayılı HMK 281/II. maddesi uyarınca yeniden seçilecek konusunda uzman makine mühendisi bilirkişiden iş bedelinin dava tarihinde yürürlükte bulunan 818 sayılı BK 366. maddesi hükmünce işin yapıldığı tarihteki mahalli piyasa rayiçleri ile hesaplatılması, ...
 1000 kişilik öğrenci yurdu projesinin ... yurt projesinin revize edilerek kullanıldığı dikkate alınarak belirlenecek iş bedelinden buna göre indirim yapılması, ... 750 kişilik öğrenci yurdu projesinde ise lisans programını idareye teslim edilen projede yer aldığı ancak işin tamamının davacı tarafından gerçekleştirilmediği gözetilerek makine mühendisi projesinde davacı tarafın yaptığı kısma ilişkin iş bedeli ve bu suretle davacının hakettiği toplam iş bedeli konusunda gerekçeli ve denetime elverişli rapor alınıp değerlendirilmek suretiyle ilk kararın davalı tarafça temyiz edilmediği dikkate alınıp usulü kazanılmış hak ilkesi de gözetilerek sonucuna uygun bir karar vermek olmalıdır. Bu hususlar üzerinde durulmadan eksik inceleme ile davanın kısmen kabulü isabetsiz olmuş ve kararın bozulması uygun görülmüştür.
 
 ## Yargıtay 22. HD 2020/397 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577971000)
 
 Davacı vekili, müvekkilinin iş sözleşmesine haklı sebeple son verdiğini beyanla kıdem tazminatı ile bir kısım işçilik alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -114,6 +128,8 @@ Temyiz olunan kararın, yukarıda yazılı sebeplerle BOZULMASINA, peşin alına
 
 ## Yargıtay 13. HD 2019/10984 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/558776500)
+
 Davacı, Özel ... ... Hastanesi'nin tüzel kişiliği olduğunu, davalı ile imzalanan sözleşme doğrultusunda Kurum sigortalılarına ... hizmeti verdiklerini, davalı tarafından hastalara yapılan işlemin anlaşılamadığı, Kurumca karşılanmayan işlemlerden olduğu, endikasyon olmadığı, uygulama gerekçesinin bulunmadığı, yeterli ameliyat rapor veya epikrizi olmadığı gerekçeleri ile 2013 yılı Haziran dönemi için 98.954,23 TL, 2013 Temmuz dönemi için 31.225,61 TL ve 2013 Ağustos dönemi için 30.833,33 TL olmak üzere Kurum nezdinde tahakkuk etmiş alacaklarından toplam 161.013,17 TL kesinti yapıldığını, ancak kesintinin hukuka aykırı olduğunu ileri sürerek, 161.013,17 TL kesintinin hukuka aykırı olarak tesis edildiğinin ve borcunun olmadığının tespitine karar verilmesini istemiştir.
 
 Davalı, Kurum işleminin hukuka uygun olduğunu savunarak, davanın reddini dilemiştir.
@@ -127,6 +143,8 @@ Mahkemece, hak edişinden mahsup edilecek 156.784,92 TL kesintinin hukuka aykır
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/9901 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/551867100)
 
 Davacı ... hizmet sunucusu, davalı ile aralarında ... hizmeti satın alma sözleşmesi olduğunu, davalının 2014 Ekim ayına ilişkin faturalarla ilgili olarak örnekleme yöntemiyle yaptığı inceleme sonucu hakedişinden %11,1864 oranında kesinti yapılmasına karar verdiğini, ancak davalının kesinti için somut ve gerçekçi bir neden bildirmediğini ileri sürerek 152.621,22 TL kesinti yapılmasına yönelik davalı kurum kararının iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -142,6 +160,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/7588 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514806400)
+
 Mahkemece, bozmaya uyularak davanın kabulüne karar verilmiş; hüküm, taraflarca temyiz edilmiştir.
 
 …
@@ -151,6 +171,8 @@ Hal böyle olunca, davacının takipten sonra görev aldığı dosya sayısı il
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacının temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2019/4750 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/549463000)
 
 Dava, eser sözleşmesinden kaynaklanan bakiye iş bedelinin tahsili istemine ilişkin olup, mahkemece davanın kısmen kabulüne dair kararın Dairemizce usule aykırılık nedeniyle bozulması üzerine bozmaya uyularak yapılan yargılama sonucunda davanın kısmen kabulüne dair verilen karar, taraf vekillerince temyiz edilmiştir.
 
@@ -166,6 +188,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle tarafların temyiz itirazlarının kabu
 
 ## Yargıtay 19. HD 2019/4454 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/554464200)
+
 Davacı vekili, davacı ile davalı arasında imzalanan kredi kartı üyelik sözleşmesi nedeniyle davalıya kredi kullandırıldığını, davalının kredi kartı borcunu ödememesi üzerine hesap kat ihtarnamesi keşide edildiğini, akabinde başlatılan icra takibine davalının itiraz ettiğini ileri sürerek, itirazın iptali ile takibin devamına ve %20 oranında tazminata karar verilmesini talep ve dava etmiştir.
 
 Davalı davaya cevap vermemiştir.
@@ -177,6 +201,8 @@ Davanın kredi kartı sözleşmesinden kaynaklanmış olması nedeniyle özel ya
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2019/4079 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/513230100)
 
 Davacı vekili; davalı ... adına tescilli davalı şirkete inhisari lisans verilen 2006/07551 nolu faydalı modelin yenilik unsuru taşımadığını, sanayiye uygulanabilir olmadığını ileri sürerek davalı adına tescilli faydalı model belgesinin hükümsüzlüğüne karar verilmesini talep ve dava etmiştir.
 
@@ -193,9 +219,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı ... vekilinin temyiz itirazlar�
 
 ## Yargıtay 15. HD 2019/4040 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/545038800)
+
 Mahkeme kararlarının HMK 297. maddesi uyarınca, hukuken ve teknik olarak infaza elverişli olması gerekir. Mahkemece bozmaya uyulup, teknik bilirkişi krokisi esas alınarak, tapu iptâl ve tescil kararı verilmiş ise de bu hali ile kararın infazı mümkün olamayacağından, HMK 281/2 maddesi uyarınca bilirkişiden ek rapor alınarak; ifrazın yapılıp yapılamayacağı da araştırılıp, ifraz mümkün değilse; davacının tevhidden önceki toplam arsa payı dikkate alınarak, 8 nolu parseldeki arsa payı hesaplanıp bu kısma karşılık gelen arsa payı oranına göre, davalı ... payı da gözetilerek, paylı olarak tapu iptâli tescil kararı verilmesi, ifraz kabil ise tevhidden önce malik oldukları taşınmaz miktarları korunarak düzenletilecek ifraz krokisi çerçevesinde sonucuna uygun bir karar verilmelidir. Mahkemece açıklanan hususlar değerlendirilmeden yazılı şekilde karar verilmesi doğru olmamış, kararın bu nedenle bozulması gerekmiştir.SONUÇ:
 
 ## Yargıtay 15. HD 2019/3512 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/545921800)
 
 Dava, eser sözleşmesinden kaynaklanmış olup, bakiye iş bedeli, haksız ceza kesintisi, revize edilen proje nedeniyle yapılan ek imalât bedeli ve havai hattın yer altına alınıp asfaltla kaplanması sebebiyle fazla imalât bedeli alacaklarının tahsili istemine ilişkindir.
 
@@ -209,6 +239,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle tarafların diğer temyiz iti
 
 ## Yargıtay 15. HD 2019/3399 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/533083300)
+
 Dava, eser sözleşmesinden kaynaklanan iş bedeli alacağından ödenmeyen kısmının tahsili istemine ilişkindir.
 
 …
@@ -219,6 +251,8 @@ gerekirken eksik inceleme ve yanlış değerlendirme ile yazılı şekilde hük�
 SONUÇ: Yukarıda 1. bentte açıklanan nedenler ile davalı iş ortaklığının diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile hükmün davalı iş ortaklığı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2019/3182 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519275900)
 
 Davacı vekili 28.08.2014 tarihinde taraflar arasında fuarda kullanılacak standların bakımı, aydınlatılması, montajı, taşınması, elden geçirilmesi gibi hizmetlerin icrası için sözleşme yapıldığını, edimlerin ifasına rağmen ilk aşamayla ilgili ödenmemiş, 135.000,00 TL ile akdin feshi nedeniyle gerçekleştirilemeyen 2,3,4. aşamalardan dolayı mahrum kalınan kar payı karşılığı şimdilik 10.000,00 TL, teslim edilmeyen alet ve edevat karşılığı 10.200,00 TL olmak üzere toplam 155.200,00 TL'nin davalıdan tahsilini istemiştir.
 
@@ -233,6 +267,8 @@ Yukarıda yapılan açıklama ve sözü edilen ilke ve kurallarla birlikte somut
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2019/840 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/481137800)
 
 Davacı yüklenici, davalı iş sahibidir. Taraflar arasında adi yazılı 56.000,00 TL bedel kaşılığında su basmanı 120 m2, zemin üstü 150 m2 yüzölçümlü çatısız, kaba sıvalı, elektrik ve sıhhi tesisatlı bir inşaat yapım sözleşmesi imzalandığı çekişme konusu değildir. Davacı vekili iş bedelinin 18.000,00 TL'sinin peşin ödendiğini sözleşmeye göre 13.01.2014 tarihinde ödenmesi gereken 17.000,00 TL ve 15.09.2014 tarihinde ödenmesi gereken 21.000,00 TL'lik taksitlerin davalı tarafça ödenmediğini, inşaat sahasında kalan iskele kalıp ve bir kısım ihzaratın alıkonduğunu belirterek; Saruhanlı Sulh Hukuk Mahkemesi'nin 2014/4 D. iş dosyasında saptanan, yaptığı işin bedeli 33.531,00 TL'den peşin alınan 18.000,00 TL'nin mahsubuyla bakiye 15.531,00 TL ile ile el konan malzeme bedeli 25.000,00 TL toplamı 40.531,00 TL'nin davalıdan tahsilini istemiştir.
 

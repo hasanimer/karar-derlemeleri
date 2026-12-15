@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2024/834 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019502800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davacı banka ile dava dışı borçlu ... arasında genel kredi sözleşmesi ile krediler kullandırıldığı, davalı ...'ın 200.000,00-TL tutarlı kefalet sözleşmesi imzaladığı, kredi borcunun ödenmemesi üzerine hesap kat edilerek davalı ve dava dışı borçlu ...' karşı alacağın tahsili amacıyla 360.830,54-TL asıl alacak, 6.341,89-TL faiz, 317,09-TL BSMV olmak üzere toplam 367.489,52-TL bedel ile takip başlatıldığı, davalının kefalet limitinin 200.000,00 TL ile sınırlı olduğu belirtilerek; davacının davasının kısmen kabulüne fazlaya ilişkin talebin reddine, icra inkar tazminatı talebinin yasal koşulları oluşmadığından reddine, karar verilmiştir.
 
 …
@@ -56,6 +58,8 @@ Bu sebeple ilk derece mahkemesince alınan bilirkişi raporunda dava konusu kred
 
 ## İstanbul BAM 13. HD 2024/732 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1026911000)
+
 Kredi genel sözleşmeler çerçeve sözleşmeler olup, belirlenen kredi limiti dahilinde her türlü kredi genel sözleşmesi kapsamında kullandırılabileceğini, kredi açma sözleşmesinin; krediyi verenin, krediyi alana belirli bir sınıra kadar, belirli veya belirsiz bir zaman süreci içinde, belli şartlarla krediyi çeşitli kredi türleri halinde veya bir tek kredi şeklinde kullandırmayı, diğer tarafın da aldığı krediyi faiz, komisyon ve diğer giderler ile birlikte geri ödemeyi taahhüt ettiği bir çerçeve sözleşme şeklinde tanımlanabileceğini, Kredi Genel Sözleşmeleri de bu anlamda çerçeve anlaşma niteliğinde olup, taraflarca belirlenen bir kredi limiti dahilinde pek çok kredinin kullandırıldığı sözleşmeler olduğunu, dava konusu sözleşmeden görüleceği üzere, kredi genel sözleşmelerinde yer alan ilk hükümler, taraflar, sözleşme limiti, sigorta, teminatlar, kredi kullandırma koşulları, faiz, komisyon, masraf kesintileri, yetkili mahkeme gibi tüm kredi türlerine uygulanacak genel hükümler olup, ilerleyen maddelerde yer alan hükümlerin işbu sözleşme kapsamında kullandırılabilecek özel kredi türlerine örneğin; senet karşılığı avans kredisi, hisse senedi, menkul kıymet karşılığı avans kredisi, ihracat
 kredisi, prefinansman kredisi, ihracat vesaiki karşılığı kredi, taksitli ticari kredi, BCH kredisi, taşıt kredisi, rotatif kredi, nakdi veya gayri nakdi ithalat kredisi gibi her biri ayrı özellik taşıyan kredilere ait özel hükümler olduğunu; Kefiller kural olarak imzalamış oldukları kredi sözleşmeleri kapsamında kullandırılan tüm kredilerden o sözleşmede belirlenen kefalet limiti kapsamında ve kendi temerrütlerinin sonuçlarıyla sınırlı olmak üzere sorumlu olduklarından, dava konusu olayda da davalı borçlunun, müştereken ve müteselsilen imzasının bulunduğu Kredi Genel Sözleşmeleri kapsamında dava dışı ...'in müvekkili bankadan kullanmış olduğu tüm kredilere ait borçlardan kefalet limiti dahilinde sorumlu olduğunu, bunun aksinin düşünülemeyeceğini beyanla İstanbul Anadolu 4. Asliye Ticaret Mahkemesi'nin 13.10.2021 tarihli, 2020/366 E.-2021/690 K. sayılı kararının kaldırılmasına, davanın tüm sonuçlarıyla birlikte tamamen kabulüne karar verilmesini talep etmiştir.
 
@@ -64,6 +68,8 @@ kredisi, prefinansman kredisi, ihracat vesaiki karşılığı kredi, taksitli ti
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı bankanın istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2024/724 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040645600)
 
 Davacı vekili dava dilekçesinde özetle; davacı bankanın müşterilerinden olan dava dışı ... Müh. … A.Ş’ye, davalılar ... ve ...’in müşterek borçlu müteselsil kefil olarak imzaladıkları genel kredi sözleşmesine dayalı olarak kredi kullandırıldığını, şirketin kredi borcunu ödememesi üzerine hesap kat ihtarının asıl borçlu ve kefillere keşide edildiğini, sonrasında borcun ödenmemesi nedeniyle Ankara 12.İcra Müdürlüğü'nün 2016/15224 Esas sayılı dosyası ile nakdi-gayrinakdi alacağa ilişkin ilamsız icra takibi yapıldığını, ancak davalıların haksız itirazı sonucunda takibin durduğunu iddia ederek davalıların haksız itirazlarının iptali ile takibin devamına, İİK’nun 67/2.maddesine göre %20’den az olmamak üzere tazminatın davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -84,6 +90,8 @@ Ankara 12.İcra Müdürlüğü'nün 2016/15224 Esas sayılı dosyasının incele
 Asıl ve birleşen davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2024/536 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011934300)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı ... arasında imzalanan genel kredi ve kredi kartı sözleşmesi gereği açılan kredi hesabı uyarınca borçluya ticari hesap açıldığını, kredi kullandırıldığını ve kredi kartı teslim edildiğini, borçlunun her ay bildirilen meblağı sözleşme hükümlerine aykırı davranarak ödememesi sonucu kredi hesapları ve kartları kapatıldığını, diğer davalının da kredi sözleşmelerini müteselsil kefil sıfatıyla imzalamak suretiyle borcun sorumluluğunu üstelendiğini, 28/11/2019 tarihi itibariyle 130.693,93.TL'ye ulaşan alacağının ödenmesi için borçlulara ihtarname ve hesap özeti gönderildiğini, tanınan süre zarfından ödeme yapılmadığını, borcun ödenmemesi üzerine borçlu hakkında ... ....
 
@@ -112,6 +120,8 @@ Kabule göre de, mahkemece dayanak kredi sözleşmesinin kefillerin sorumluluğu
 
 ## Sakarya BAM 7. HD 2024/508 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014647300)
+
 Davalı vekili cevap dilekçesinde özetle;
 Davacının, müvekkili kooperatifin asıl borçlu ... ile yaptığı genel kredi sözleşmesinde kefil olarak yer aklığını, asıl borçlu ...'in tüm asalet barçlarına karşılık da davacı tarafın dava diekçesinde bahsettiği ... ada ... parsel sayılı taşınmazı ipotek verdiğini, aradan 5 yıl geçmesinin ardından kefalet sözleşmesinin geçersiz olduğundan bahisle Kandıra İcra Hukuk Mahkemesi'nin 2020/24 Esas sayılı dosyasıyla takibin iptali için dava açtığını, davacının o davada da işbu davaya konu ettiği gerekçeleri sıraladığını, yerel mahkemenin farklı bir gerekçe ile davayı kabul ettiğini ancak kararır henüz kesinleşmediğini, davacının huzurdaki davayı ikame ettiğini ve yine aynı gerekçelerle aynı taleplerini yenilemek suretiyle Kandıra İcra Hukuk Mahkemesi'nin 2020/77 Esas sayılı dosyası ile Kandıra İcra Müdürlüğü'nün 2020/565 esas sayılı dosyasına yönelik memur muamelesini şikayet ettiğini, bu davanın Kandıra lcra Hukuk Mahkemesi tarafından reddedildiğini, davacı tarafın huzurdaki davada ileri sürdüğü hususların hukuki olmadığını, davanın da reddi gerektiğini, davacı taraf dava dilekçesinde müteselsil kefalete teminat olarak verilen ipotek senedinin BK 583.
 
@@ -132,6 +142,8 @@ teminat altına alındığı anlaşılmıştır.
 Kefalet ve ipotek farklı farklı hukuki kurumlar olup, birbirinden bağımsızdır, geçerli olmaları için gerekli şekil şartları ve sağladıkları teminatın niteliği farklılık arzetmektedir. Kefaletin geçerli olması için TBK'nun 583 ve 584 maddesi geçerlilik şartı iken ipoteğin kurulmasında böyle bir şart öngörülmemiştir. Kefalet sözleşmesinde kefil borçtan kişisel olarak sorumlu iken başkasının borcu için taşınmazını ipotek veren kişinin sorumluğu ayni bir sorumluluktur ve taşınmazla sınırlıdır. Taşınmaz ipoteğinde müteselsil kefalete ilişkin TBK.nun 583 maddesi uygulanmaz.
 
 ## Sakarya BAM 7. HD 2024/468 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007425200)
 
 Davalı vekili cevap dilekçesinde özetle; Kocaeli 8. İcra Müdürlüğünün 2018/85591 E.
 
@@ -154,6 +166,8 @@ Anılan bu düzenlemeden de açıkça anlaşılacağı üzere; alacaklı tarafı
 Dosyaya gelen genel kredi sözleşmesi, kredi kartı üyelik sözleşmesi ve ticari taşıt kredisi ve rehin sözleşmesi incelendiğinde; davalının anılan sözleşmelere müteselsil kefil olarak imza attığı, kefalet tarihlerinin açıkça yazıldığı, davalının kefil olduğu limitlerin açık bir şekilde yazıldığı, müteselsil kefil ibaresinin el yazılı olduğu, bu şekilde 6098 sayılı yasanın 583.maddesindeki kefalet şartlarının oluştuğu, davalının asıl borçlu Feronto Bilişim ve İletişim Teknolojileri San. Tic. Ltd. Şti’nin sözleşmelerin tanzim tarihlerinde tek yetkilisi ve ortağı olduğu, dolayısıyla 6098 sayılı yasanın 584.maddesi gereği eş rızasının da gerekmediği; davacı banka tarafından uygulanan faiz oranlarının sözleşmeye ve TCMB’ye bildirilen faiz oranlarına uygun olduğu dosyaya sunulan ve taraf ile yargı denetimine elverişli 14.06.2022 tarihli bilirkişi raporundan anlaşıldığından mahkemece davanın kısmen kabulüne karar verilmesi isabetlidir.
 
 ## İstanbul BAM 12. HD 2024/459 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021983100)
 
 …
 
@@ -188,6 +202,8 @@ Sözleşme uyarınca davacı bankanın beş adet teminat mektubundan 325.000,00 
 
 ## İstanbul BAM 43. HD 2024/398 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021970000)
+
 …
 
 : Dava, genel kredi sözleşmesi kapsamında kullandırılan krediden kaynaklanan alacağın tahsili istemiyle başlatılan icra takibine vaki itirazın iptali davasıdır.İstinafa gelen uyuşmazlık temelde, reddedilen kısmın KGF ödemesinden kaynaklanıp kaynaklanmadığı, icra inkar ve kötüniyet tazminatı koşullarının oluşup oluşmadığı noktasındadır.Davacı banka ile davalı ... Limited Şirketi arasında genel kredi sözleşmesi imzalanmış ve diğer davalılar bu sözleşmeye müteselsil kefil olmuşlardır. Davacı takip alacaklısı tarafından, davalı takip borçluları hakkında, İstanbul Anadolu .... İcra Müdürlüğü'nün ... Esas sayılı takip dosyasında, "sözleşme, ihtarname" sebebine dayalı olarak toplam 615.174,40 TL alacağın tahsili istemiyle 26/12/2018 tarihli takip talebi ile ilamsız icra takibi başlatılmış, itiraz üzerine takip durmuştur.Davacı tarafça, 2004 sayılı İcra ve İflas Kanunu(İİK)'nun 67. maddesi uyarınca itirazın iptaline karar verilmesi istemiyle eldeki dava açılmıştır.Davacı tarafça, ... tarafından yapılan ödemeler yönünden de takip işlemlerinin banka tarafından yürütülmesi gerektiğini ve KGF tarafından ödenen 60.984,89 TL'nin tahsilat niteliği taşımayacağı ileri sürülmüştür.
@@ -197,6 +213,8 @@ Gerek borç ve gerekse borçlu bakımından, bu koşullar mevcut olduğunda orta
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;1-Davacı vekili ile davalılar vekilinin katılma yoluyla istinaf başvurularının HMK'nın 353(1)b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2024/320 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007844100)
 
 Davacı vekili dava dilekçesinde özetle; müvekkil banka dava dışı ... Yay. Eğt.
 

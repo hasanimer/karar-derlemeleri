@@ -21,12 +21,16 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2017/10683 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/388631500)
+
 Dava, itirazın iptali istemine ilişkindir.
 
 ...5. Tüketici Mahkemesince dava dışı ... İç ve Dış Ticaret A.Ş. ile banka arasında genel kredi sözleşmeleri imzalandığı, tüketici mahkemelerinin 6502 sayılı Kanunda belirtilen tüketici kredisinden kaynaklanan ve bankacılık işlemi niteliğinde olmayan uyuşmazlıklarda görevli oldukları, uyuşmazlığın tüketici kredisi veya kredi kartlarından kaynaklanmayıp genel kredi sözleşmesinden kaynakladığı, 6502 sayılı Kanunun TKHK'nın 3/k maddesinde tüketicinin "Ticari veya mesleki olmayan amaçlarla hareket eden gerçek ya da tüzel kişi" olarak tanımlandığı, ticari veya mesleki nedenlerle faaliyet yürüten dava dışı ... İç ve Dış Ticaret A.Ş'nin kredi kullandığı, 6502 sayılı Kanun anlamında tüketici sayılmadığı, taraflar arasındaki kredi sözleşmelerinin de tüketici kredisi değil genel kredi sözleşmesi olduğu, davalıların sözleşmeyi kefil olarak imzaladıkları, takibin dayanağı olan sözleşme genel kredi sözleşmesi olduğundan, kefil olan davalıların da sözleşme hükümlerine tâbi oldukları, uyuşmazlığın genel hükümlere göre asliye ticaret mahkemesinde görülüp sonuçlandırılması gerektiği gerekçesiyle görevsizlik kararı verilmiştir. ... 9.
 Asliye Ticaret Mahkemesi ise dava tarihi olan 25/01/2016 tarihi itibariyle yürürlükte bulunan 6502 sayılı Tüketicinin Korunması Hakkında Kanunun 3/(1)-k maddesi gereğince bankacılık sözleşmelerinden kaynaklanan işlemlerin de tüketici işlemi olduğu ve bu sözleşmelerle ilgili uyuşmazlıkların çözüm yerinin Tüketici Mahkemesi olduğu gerekçesiyle karşı görevsizlik kararı vermiştir.Somut olayda, davacı vekili, dava dışı borçlu ... İç ve Dış Ticaret A.Ş. ile müvekkili arasında akdedilen genel kredi sözleşmesinin davalı taraflarca müteselsil kefil olarak imzalandığını, sözleşme gereğince açılan kredili mevduat hesap borcunun ödenmediğinden davalılar hakkında icra takibi başlattıklarını belirterek, davalı borçlunun takibe yaptığı itirazın iptaline karar verilmesini talep etmiştir. Dava 6502 sayılı Tüketicinin Korunması Hakkında Kanunun yürürlüğe girdiği 28/05/2014 tarihinden sonra, 25/01/2016 tarihinde açılmışsa da sözleşmenin dava dışı tacir olan ... İç ve Dış Ticaret A.Ş. ile imzalandığı, taraflar arasında tüketici ilişkisi bulunmadığı anlaşıldığından, genel kredi sözleşmesinden kaynaklanan uyuşmazlığın, ... 9. Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 19. HD 2015/14521 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/139316000)
 
 Davacı vekili, müvekkili banka ile dava dışı S.. K.. arasında 12/03/2010 tarihinde Genel Nakdi ve Gayrinakdi Kredi Sözleşmesi imzalandığını, bu sözleşmeye davalıların kefil olduğunu, kredi borcunun ödenmemesi üzerine davalılara asıl borçlu ile birlikte ihtarname gönderilerek hesabın kat edildiğini, ihtara rağmen borcun ödenmemesi üzerine dava dışı asıl borçlu hakkında ipoteğin paraya çevrilmesi yolu ile ilamsız takip başlatıldığını, davalılar ve dava dışı diğer kefiller aleyhinde ise tahsilde tekerrür olmamak kaydı ile ilamsız takip başlatıldığını, davalıların haksız itirazı üzerine takibin durduğunu iddia ederek, İzmir 28.İcra Müdürlüğü'nün 2013/10663 esas numaralı dosyasına yönelik itirazın iptalini, %20'den az olmamak kaydıyla icra inkar tazminatının davalılardan tahsilini talep ve dava etmiştir.
 
@@ -38,11 +42,15 @@ SONUÇ:Yukarıda açıklanan nedenlerle yerel mahkeme kararına yönelik tarafla
 
 ## Yargıtay 4. HD 2015/12208 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/124306900)
+
 Bir hukuki işlemin 6502 sayılı Kanun kapsamında kaldığının kabul edilmesi için, yasanın amacı içerisinde yukarıda tanımları verilen taraflar arasında mal ve hizmet satışına ilişkin bir hukuki işlemin olması gerekir. Somut olayda, icra takibine konu olan alacağın dayanağının davalının imzaladığı 10/01/2013 tarihli su aboneliği sözleşme kefaletnamesinden kaynaklandığı anlaşılmaktadır. Bu durumda davalı kefil olup tüketici sayılamayacağından, 6502 sayılı Yasa'nın tüketiciler için benimsediği hükümlerin somut olayda uygulanamayacağı gözetilerek, işin esasına girilerek sonucuna göre karar verilmesi gerekirken davaya Tüketici Mahkemesi tarafından bakılması gerektiğinden bahisle görevsizlik kararı verilmesi doğru olmayıp bozmayı gerektirmiştir.
 
 SONUÇ: Temyiz olunan kararın açıklanan nedenle BOZULMASINA ve peşin alınan harcın istek halinde geri verilmesine 02/11/2015 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 17. HD 2014/3573 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/364540600)
 
 Dava, itirazın iptali istemine ilişkindir.
 
@@ -53,6 +61,8 @@ Dava, itirazın iptali istemine ilişkindir.
 Somut olayda uyuşmazlık, davacının davalı eski eşinin bankadan çektiği krediye kefil olması nedeniyle ödediği borcun davalıdan rücuen tahsili için davacı tarafından başlatılan ilamsız icra takibine vaki itirazın iptali niteliğinde olup, uyuşmazlığın her ticari işletmesi ile ilgili olmadığı anlaşıldığından, ticari dava niteliğinde bulunmayan davanın genel hükümler çerçevesinde Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 19. HD 2012/8995 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808650500)
 
 Davacı Banka vekili; müvekkil banka ile dava dışı ... Ltd.Şti arasında akdedilen taşıt kredisi ve rehin sözleşmesine davalının müşterek borçlu müteselsil kefil sıfatı ile imza attığını, sözleşmeye dayalı kredi borcunun ödenmemesi üzerine, borçlular aleyhine ihtarname ile hesap kat edilerek icra takibi yapıldığını, davalının haksız itirazı nedeni ile takibin durduğunu ileri sürerek, itirazın iptali, takibin devamı ve davalı aleyhine %40 tazminata karar verilmesini talep ve dava etmiştir.
 
@@ -67,6 +77,8 @@ Dava konusu kefalete esas olan sözleşme davacı banka ile dava dışı ... Ltd
 SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2011/3690 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793059200)
 
 Davacı 3.kişi vekili, Kadıköy 1.İcra Müdürlüğünün 2009/20649 Esas sayılı dosyasından 28.09.2009 tarihinde haczedilen iki adet gözlük standı, dört adet gözlük rafı, bir adet koltuk ile 24.12.2009 tarihinde haczedilen dört adet bilgisayar, fotokopi, faks ve bulaşık makinasının müvekkiline ait olduğunu belirterek istihkak iddiasının kabulüyle haczin kaldırılmasına %15 tazminatın tahsili dava ve talep etmiştir.
 
@@ -86,6 +98,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacı 3.kişi vekilinin temyiz itirazl
 
 ## Yargıtay 19. HD 2010/8439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817126100)
+
 Menfi tespit davası banka kredi sözleşmesini kefil sıfatıyla imzalayan kişi tarafından açılmıştır. Kefaletin niteliklerinden biri de fer'iliktir. Bu yönler gözetildiğinde 1.3.2006 tarihinde yürürlüğe giren 5654 Sayılı Banka Kartları ve Kredi Kartları Yasasının 44/1. maddesi uyarınca kefil tarafından açılmış bulunan menfi tespit davasında görevli mahkeme Tüketici Mahkemesidir. Bu itibarla mahkemece menfi tespit davasının bu davadan tefrik edilerek görevsizlik kararı verilmesi gerekirken, bu yönün gözetilmemiş olması isabetsizdir.
 
 Birleştirilen itirazın iptali davası yönünden taraflar arasında düzenlenen sözleşme hükümleri çerçevesinde banka kayıtları üzerinde uzman bir bilirkişiye inceleme yaptırılarak kefilin sorumluluğunun kefalet limiti ve kendi temerrüdünün hukuki sonuçlarıyla sınırlı olduğu gözetilerek ayrıntılı ve Yargıtay denetimine elverişli rapor alınıp tüm delillerle birlikte değerlendirilerek uygun sonuç dairesinde bir karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm kurulması doğru görülmemiştir” denilmiştir.
@@ -95,6 +109,8 @@ Birleştirilen itirazın iptali davası yönünden taraflar arasında düzenlene
 SONUÇ : Yukarıda açıklanan nedenlerle hükmün davalı-birleştirilen davacı ... A.Ş. yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2010/72 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773977500)
 
 Davacı, davalının dava dışı bankadan kullandığı tüketici kredisine kefil olduğunu, davalının kredi borcunu ödemediğini, icra tehdidi altında kendisinin ödemek zorunda kaldığını ileri sürerek ödediği 20.000,00 YTL'nin tahsiline karar verilmesini istemiştir.
 
@@ -109,6 +125,8 @@ Mahkemece, davanın kısmen kabulüne karar verilmiş; hüküm, davalı tarafın
 SONUÇ: Temyiz olunan kararın (1) nolu bentte gösterilen nedenle BOZULMASINA …
 
 ## Yargıtay 13. HD 2009/11523 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834410400)
 
 Davacı Banka, dava dışı asıl borçlu ... ile banka arasında “genel nakti ve gayri nakti kredi sözleşmesi” imzalandığını, davalının da müşterek borçlu müteselsil kefil olarak sözleşmeyi imzaladığını, borcun ödenmemesi üzerine kefil hakkında başlatılan takibe davalı tarafından itiraz edildiğini ileri sürerek, itirazın iptaline, %40 inkar tazminatının ödetilmesine karar verilmesini istemiştir.
 
@@ -127,6 +145,8 @@ SONUÇ:Yukarıda açıklanan 1.bent gereğince temyiz olunan kararın BOZULMASIN
 
 ## Yargıtay 17. HD 2009/3714 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869730100)
+
 Dava, genel nakdi ve gayrinakdi kredi sözleşmesine dayalı borcun ödenmemesi nedeniyle başlatılan icra takibine yapılan itirazın iptali istemine ilişkindir.
 
 …
@@ -136,6 +156,8 @@ Asliye Hukuk (Tüketici Mahkemesi Sıfatıyla) Mahkemesi ise, asıl borçlunun y
 Somut olayda, kredi başvurusunda bulunan asıl borçlunun yorgancılık işiyle uğraştığı ve işyeri sahibi olduğu yazılmış olup, davalının müşterek borçlu – müteselsil kefil olduğu genel nakti ve gayrinakti kredi sözleşmesinde bu sözleşmenin bir tüketici kredisi sözleşmesi olduğuna dair hiçbir hüküm bulunmadığı gibi, şartları incelendiğinde bir tüketici kredisi olmadığı, ticari kredi niteliğinde olduğu anlaşılmaktadır. Bu nedenle davacı ile davalı arasında 4077 …
 
 ## Yargıtay 19. HD 2009/1223 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883068700)
 
 Davacı vekili, dava dışı...’ın 67.-YTL. limitli Kredi Kartı Sözleşmesi’ni müvekkilinin kefil olarak imzaladığını, icra takibinde haksız olarak 2.384.69.-YTL. asıl alacak talep edildiğini ileri sürmüş ve müvekkilinin davalıya icra dosyasında belirtildiği şekilde borcunun bulunmadığının tespiti ile % 40 tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -148,6 +170,8 @@ Mahkemece yapılan yargılama ve toplanan deliller neticesinde davacının kefil
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2008/13435 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849452100)
 
 Davacı, dava dışı ... ...’ın davalı banka ile kredili bankomat sözleşmesi yaptıklarını, kendisinin de bu sözleşmede kefil olarak göründüğünü, sözleşmedeki imzanın kendisine ait olmadığını buna rağmen hakkında icra takibine geçildiğini ileri sürerek sözleşmenin iptaline, borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -165,6 +189,8 @@ Hendekte’de ayrıca Tüketici Mahkemesi bulunmadığına göre davaya ara kara
 SONUÇ: Yukarıda açıklanan 1.bent gereğince davacı tarafça temyiz olunan kararın bozulmasına …
 
 ## Yargıtay 19. HD 2008/11708 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890004800)
 
 Dava, kredi borçlusu ve kefiller hakkında yapılan haciz yolu ile icra takibine yönelik itirazın iptali ve tazminat istemine ilişkindir.
 
@@ -206,9 +232,13 @@ Dosyanın gönderildiği İzmir 3. Asliye Ticaret Mahkemesince dava konusu Mende
 
 ## İzmir BAM 12. HD 2026/234 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191043700)
+
 Dosyanın gönderildiği İzmir 3. Asliye Ticaret Mahkemesince yapılan yargılama sonunda takibe konu alacağın davacının müteselsil kefil sıfatıyla imzaladığı, dava dışı ...A.Ş.'nin davalılar ile akdettiği Genel Kredi Sözleşmesi ve ekleri uyarınca kullandırdığı kredilerden kaynaklandığı, HSK'nun 25/11/2021 tarih ve 1232 sayılı kararı ile 6102 sayılı TTK'nun 4. Maddesinin f bendinden ve Bankacılık Kanunundan kaynaklandığından İzmir 6. Asliye Ticaret Mahkemesinin ihtisas mahkemesi olarak belirlendiği gerekçesiyle dosyanın İzmir 6. Asliye Ticaret Mahkemesine gönderilmesine karar verildiği, bu kararın taraflara tebliğ edilmediği, kesinleşme şerhinin bulunmadığı görülmüştür.
 
 ## İstanbul BAM 43. HD 2026/198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191637300)
 
 Talep, genel kredi sözleşmesine dayalı olarak verilen ihtiyati haczin itirazen kaldırılması istemidir.Mahkemenin ihtiyati haczin kabulüne ilişkin karara karşı yapılan itiraz üzerine itirazın reddine karar verilmiş, bu karara karşı itiraz eden vekili istinaf yasa yoluna başvurmuştur.İstinafa gelen uyuşmazlık temelde, ihtiyati hacze yapılan yetki itirazının yerinde olup olmadığı, ihtiyati haciz şartlarının oluşup oluşmadığı, mükerrer takip yapılıp yapılmadığı, teminata hükmedilmemesinin hatalı olup olmadığı noktalarındadır. Borçlu tarafından kendisi dinlenmeden verilen ihtiyati hacze karşı İİK'nın 265/1. maddesine uyarınca, ihtiyati haczin dayandığı sebeplere, mahkemenin yetkisine ve teminata karşı; huzurunda yapılan hacizlerde haczin tatbiki, aksi halde haciz tutanağının kendisine tebliği tarihinden itibaren yedi gün içinde mahkemeye müracaatla itiraz edilebilir. İİK'nın 265/3. Maddesinde ise, Mahkemenin, gösterilen sebeplere hasren tetkikat yaparak itirazı kabul veya reddedeceği, düzenlenmiştir. Buna göre mahkemece ihtiyati hacze vaki itiraz, ancak kanunda gösterilen ve itiraz eden tarafından ileri sürülen itiraz sebepleriyle sınırlı olarak incelenebilir.
 İİK'nın 258. maddesinde ihtiyati hacze 50. maddeye göre yetkili mahkeme tarafından karar verileceği belirtilmiş, aynı yasanın 50. maddesiyle "Para veya teminat borcu için takip hususunda Hukuk Usulü Muhakemeleri Kanununun yetkiye dair hükümleri kıyas yolu ile tatbik olunur. Şu kadar ki, takibe esas olan akdin yapıldığı icra dairesi de takibe salahiyetlidir."şeklindeki düzenleme uyarınca ihtiyati hacizde yetkili mahkemenin belirlenmesi hususunda HMK'nın yetkiye ilişkin hükümlerine atıfta bulunulmuştur. 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 6. ve 7. maddelerinde; genel yetkili mahkemenin, davalı gerçek veya tüzel kişinin davanın açıldığı tarihteki yerleşim yeri mahkemesi olduğu, davalının birden fazla olması halinde davanın, bunlardan birinin yerleşim yeri mahkemesinde açılabileceği, 14. maddesinde ise şubenin işlemlerinden doğan davalarda şubenin bulunduğu yer mahkemesinin de yetkili olduğu düzenlenmiş olup, ihtiyati haciz isteyenin alacağı, para alacağı olmakla 6098 sayılı TBK'nın 89/1.
@@ -224,6 +254,8 @@ Maddesi ile, Şirket ve ... ile Şirket tarafından kurulacak şirketler ve alt 
 İhtiyati hacze itiraz eden vekilinin istinaf başvurusunun kısmen KABULÜ İLE; İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 22.10.2025 tarih ve 2025/1110 D.İş - 2025/1104 Karar sayılı ek kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 6. HD 2025/2414 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170700200)
 
 Dava, rücuen tahsil için başlatılan icra takibine yapılan itirazın iptali istemine ilişkindir.
 

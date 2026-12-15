@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2016/2615 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/169747900)
+
 Davacı vekili, vekil edeninin dava konusu ... parsel sayılı taşınmazı ... tarihli senet ile davalı ...'den satın aldığını açıklayarak, taşınmazın tapu kaydının iptali ile vekil edeni adına tesciline, mümkün olmadığı takdirde sözleşme tarihinde ödenen 20.000TL ve sözleşmede kararlaştırılan 5000TL'nin faiziyle davalıdan tahsiline karar verilmesini istemiştir. 6100 sayılı HMK'nun 125. maddesi uyarınca yeni malik ... davaya dahil edilmiş, dahili davalıya karşı da tapu iptali ve tescil istemi devam ettirilmiştir.
 
 Davalı ..., tapulu taşınmazın haricen satımının geçersiz olduğu ve zamanaşımı süresinin dolduğunu, dahili davalı ... muvazaalı satış olmadığını açıklayarak davanın reddine karar verilmesini savunmuşlardır.
@@ -33,6 +35,8 @@ Buna göre, tarafların bildirdiği tüm deliller toplanarak söz konusu bedelle
 SONUÇ: Yukarıda 2. bentte açıklanan nedenlerle davacı vekilinin temyiz itirazları yerinde görüldüğünden kabulü ile usul ve kanuna aykırı bulunan hükmün davalı ... yönünden bedel istemine ilişkin bölümünün 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2015/12159 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/153339500)
 
 Davacı, tapuda davalı adına kayıtlı 224 ada 1 parsel sayılı taşınmaz üzerinde bulunan binadaki dükkanı adi yazılı senetle (harici satışla) 80.000 TL bedelle satın aldığını açıklayarak, öncelikle dükkana isabet eden arsa payının tapu kaydının iptaliyle adına tesciline, bu mümkün olmadığı takdirde ödediği 80.000 TL'nin davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -50,6 +54,8 @@ SONUÇ: Davacı vekilinin temyiz itirazları yukarıda açıklanan nedenle yerin
 
 ## Yargıtay 3. HD 2015/11297 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/143803100)
+
 Davacı vekili dilekçesinde; müvekkilinin davalıdan Elazığ S... Mahallesi ... parselde kayıtlı taşınmazın ....kat... nolu dairesinin 15.07.2006 tarihli harici satış sözleşmesi ile 40.000,00 TL'ye satın aldığını ve bedelin ödendiğini, yine taraflardan birinin edimini yerine getirmediği takdirde 20.000,00 TL cezai şart ödeyeceğinin kararlaştırıldığı halde davalının bu yerin tapusunu vermediğini, bunun üzerine davalı aleyhine asıl alacak, cezai şart ve faiz toplamı üzerinden icra takibi başlatıldığını, davalının icra takibine haksız itiraz ettiğini ileri sürerek, itirazın iptaline ve inkar tazminatı ödenmesine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili dilekçesinde; davaya konu edilen dairenin satışı konusunda anlaşan müvekkilinin söz konusu senedi imzalayarak 40.000,00 TL aldığını ve daireyi davacıya teslim ettiğini, yapılan anlaşmaya göre imar görmemiş bu parselin imara açılmasından sonra kat irtifak veya mülkiyet kurularak tapu devrinin yapılmasının kararlaştırıldığını, belediyece yapılan şuyulandırma sonrası taşınmazın % 40 kısmının Maliye Hazinesine geçtiğini, bundan dolayı paydaşın rızası olmadan kat irtifakı kurulamadığını, müvekkili tarafından hukuki imkânsızlık nedeniyle tapunun verilemediğini, davacının da bunu bildiğini, 6 yıldır bu dairede oturduğunu, icra takibi yapmasının müvekkilinden daha fazla para almak amaçlı olduğunu, söz konusu harici satış sözleşmesinin geçersiz olduğunu, bu nedenle 40.000 TL bedel dışında cezai şart ve faiz talep edilemeyeceğini, söz konusu bedel yönünden temerrüt gerçekleşmediği için faiz de istenemeyeceğini, iade hakkını talepte gecikerek zararını arttıran davacıya ayrı bir miktar paranın ödenmesini kabul etmediklerini belirterek davanın reddini istemiştir.
@@ -61,6 +67,8 @@ Bozma ilamı sonrasında mahkemece alınan bilirkişi raporunda, dava konusu har
 O halde; mahkemece, bozma ilamı doğrultusunda taleple bağlılık ilkesi gözetilerek, icra takibine vaki itirazın 40.000 TL asıl alacak ve 20.580 TL işlemiş faiz olmak üzere 60.580 TL yönünden iptali ile bu miktar üzerinden takibin devamına karar verilmesi gerekirken, yazılı şekilde hüküm tesis edilmesi doğru görülmemiştir. Ne var ki, bu hususun düzeltilmesi yeniden yargılama yapılmasını gerektirmediğinden, davalı vekilinin bu yöne ilişen temyiz itirazlarının kabulü ile, hüküm fıkrasının üçüncü bendinde yer alan ''...73.795 TL'' ibaresinin çıkartılarak yerine ''...60.580 TL'' ibaresinin yazılması suretiyle hükmün düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 3. HD 2015/10069 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/141166500)
 
 Davacı vekili dava dilekçesi ile, davacının davalıdan köy senedi ile 03.12.2003 tarihinde taşınmaz satın aldığını, 5.000.000.000 TL (5.000 TL) ödediğini, dava konusu taşınmazın Kadastro Mahkemesi kararı ile dava dışı B...Köy Tüzel Kişiliği adıra tescil edildiğini , sözleşmenin geçersiz hale geldiğini belirterek, ödenen 5.000.000.000 TL (5.000 TL)'nin sözleşme tarihi 03.12.2003 tarihinden itibaren yasal faizi ile tahsilini talep etmiştir.
 
@@ -76,6 +84,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 8. HD 2015/4904 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/161389300)
+
 Davacı-karşı davalı ... vekili, davalı ... babası ...'in ölümü sonrası taksimen kalan 1575 ada 13 parselde 30 m2 miktarındaki (kırtasiye dükkanı) bağımsız bölümü 10.02.1993 tarihli satış senedi ve 10.02.1993 tarihli taahhütname başlıklı sözleşme ile davacının satın ve devraldığını, bedelin ödendiğini, tüm girişimlere rağmen tapunun devredilmediğini, hatta taşınmazın tümü ile satışa çıkartıldığını açıklayarak murisi ...'den davalı ...'e intikal eden miras hak ve hisselerine göre davalı adına oluşacak tapu kaydının iptali ile davacı adına tapuya tesciline, hukuki nedenlerle bu talebin kabul görmemesi halinde 10.02.1993 tarihinde ödenen 300.000.000 TL'nin (eski) sebepsiz zenginleşme ve denkleştirici adalet ilkesi gereğince ulaştığı değerin tespiti ile fazlaya ilişkin hakları saklı kalmak üzere şimdilik 20.000,00 TL'nin temerrüt tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsiline karar verilmesini istemiş, 26.11.2012 tarihli ıslah dilekçesi ile isteğini 96.707,00 TL'ye yükseltmiş, karşı davanın da reddini savunmuştur.
 
 …
@@ -88,6 +98,8 @@ davalı-karşı davacı ...vekilinin tüm, davacı-karşı davalı ...
 Davacı-karşı davalı ... vekilinin temyiz itirazları bu sebeplerle yerinde olduğundan kabulü ile hükmün asıl davadaki 9.250.00 TL avukatlık ücretine ilişkin bölümü, karşı davada ise faize ilişkin bölümü yönünden 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2014/20812 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98860600)
 
 Davacılar vekili, 135 ada 1 (yeni .. ada .. ve ... ada 1) parsel sayılı taşınmazın 2.493 m²'lik kısmının 10.10.1997 tarihli harici satış sözleşmesiyle davacıların mirasbırakanı H.. K.. G.. tarafından davalıdan satın alındığını, davalının tarafların anlaştığı tarihte taşınmazın mülkiyetinin tapuda devrini gerçekleştirmediğini ileri sürerek dava dilekçesine ekli parselasyon planı krokisi üzerinde 14, 15, 16 ve 17 numara ile gösterilen ... ada 1 (yeni ...ada 1 ve ... ada 1) parselin 2.493 m²'lik kısmının tapu kaydının iptali ile vekil edenleri adına tesciline, bu mümkün olmadığı takdirde satış bedeli karşılığı olan 92.032,53 Euro'nun 10.10.1997 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -102,6 +114,8 @@ Davacı taraf, 10.10.1997 tarihli satış senedine dayanmaktadır. Satış tarih
 Davalı vekilinin temyiz itirazları açıklanan bu nedenlerle yerindedir. Kabulü ile Yerel Mahkeme hükmünün 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 3. HD 2014/16778 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88534700)
 
 Davacı vekili dilekçesinde; müvekkili ile davalı H.. T.. arasında 21/05/2008 tarihinde gayrimenkul satış sözleşmesi yapıldığını, 1237 ada 52 parselde kayıtlı taşınmazın davalı hissesine tekabül eden kısmının 26.000,00 TL karşılığında alındığı ve bedelin müvekkili tarafından (satıcı) davalıya şahitler huzurunda peşin ödendiğini, davalı ile imzalanan gayrimenkul satış sözleşmesi hükümlerinin yerine getirilmediğini ileri sürerek, tarafından ödenen 26.000,00 TL'nin, sözleşme tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmesini dava ve talep etmiştir.
 
@@ -123,6 +137,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 13. HD 2013/25118 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510014000)
+
 Davacılar vekili, davacı ...'in davalıdan 31.5.2003 tarihli harici sözleşme ile 150.000 ABD doları ve mülkiyeti diğer davacıya ait Kemerburgazdaki bir daire karşılığında villa satın aldığını, üzerine düşen yükümlülükleri yerine getirdiği halde davalının sattığı taşınmazı tapuda devretmekten kaçındığını, bu nedenle satış bedeline mahsuben davacıya veridiği paranın denkleştirilmiş hali olan 290.000,00 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile tahsiline ve satış bedeline karşılık verdiği henüz ödenmemiş senetlerin iptaline mülkiyeti davacılardan ...'e ait olan daireye yapılan müdahalenin önlenmesine ve bu daire için ecrimisile karar verilmesini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -137,6 +153,8 @@ Halbuki davacının bu rapora itirazı üzerine mahkemece başka bilirkişiye ye
 SONUÇ: Yukarıda (1) nolu bentte yazılı nedenlerle davacının sair temyiz itirazlarının reddine, davacının (2) nolu bentte yazılı nedenler ile temyiz itirazlarının kabulü ile, hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 8. HD 2013/9975 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/439557900)
 
 Davacı ... vekili, davalılardan ... ile davacı arasında yapılan 13.09.2006 tarihli satış sözleşmesi gereğince ...
 
@@ -155,6 +173,8 @@ Açıklanan nedenle davalı ... vekilinin temyiz itirazları yerinde görüldü�
 
 ## Yargıtay 3. HD 2013/4039 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/259942000)
+
 Davacı vekili dava dilekçesinde, taraflar arasında 1996 tarihinde satış sözleşmesi imzalandığını, davacının davalılar adına kayıtlı daireyi üzerindeki kısıtlılıklar kaldırıldıktan sonra tapuda adına tescil edilmek kaydı ile satın aldığını 400,00 TL'yi nakden ödediğini, dairenin davacıya teslim edildiğini, ancak, ... Valiliği tarafından davalıların hak sahipliğini iddia edildiğini, ardından...Toplu Konut İdaresinin davalıların tapusunun iptal edildiğini, dairenin...kanalı ile satışa sunulduğu, davacının satış iadesine katılarak oturduğu daireyi 27.794,40 TL ödeyerek tekrar satın almak zorunda kaldığını belirtmek suretiyle 15.000,00 TL tazminatın davalılardan müştereken ve müteselsilen tahsilini vekaleten talep etmiş, ıslah dilekçesiyle talebini 35.000,00 TL'ye çıkarmıştır.
 
 Davalılar vekili, cevap dilekçesinde alacağın zamanaşımına uğradığını, sözleşme tarihi itibariyle davalı müvekkillerinden... ve...'nin reşit olmadıklarını, bu sebeple davanın onlara yöneltilmesinin yanlış olduğunu, satış sözleşmesinden dava tarihine kadar aradan 13 yıl geçtiğini bu süre zarfında davacının taşınmazı adına tescil için hiçbir başvuruda bulunmadığını belirterek davanın reddini savunmuştur.
@@ -169,6 +189,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 13. HD 2012/15061 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/749021200)
+
 Davalılar; davanın reddini dilemişlerdir.
 
 Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz edilmiştir.
@@ -178,6 +200,8 @@ Mahkemece, davanın reddine karar verilmiş; hüküm, davacı tarafından temyiz
 Davacı ile davalılardan ... arasında tanzim edilen bila tarihli harici sözleşme içeriğine göre, “813 Ada 4 parseldeki imarlı 1500 m2 lik arsanın köy tespit tutanağı ile ...’a verilmesi tescil edilen yerin tamamının ...’e 9.000 TL bedel ile satıldığı bedelinin ödendiği” belirtilmiş olup, belgenin altının ise davalı ... tarafından imzalandığı anlaşılmaktadır. Her ne kadar mahkemece, anılan sözleşmedeki bedelin düşüklüğü gerekçe gösterilerek sözleşmenin kullanma hakkının devrine ilişkin bulunduğu kabulü ile davanın reddine karar verildiği anlaşılmış ise de; sözleşme içeriği nazara alındığında davacı iledavalı ... arasında satış sözleşmesi bulunduğu anlaşılmakta olup, ne var ki, Mahkemenin kabulünde de olduğu gibi tapulu taşınmazın satışına ilişkin sözleşme resmi biçimde yapılmadığından hukuken geçersizdir (MK.705, BK.213, Tapu K.26 ve Noterlik K.60 maddeleri). Dairemizin yerleşik uygulamaları nazara alındığında, davacının geçersiz sözleşme nedeniyle ödediği bedeli akidi davalı ...’dan sebepsiz zenginleşme ve denkleştirici adalet kurallarına göre isteyebilme hakkı bulunduğunun kabulü gerekir.
 
 ## Yargıtay 8. HD 2012/1755 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601970900)
 
 Mahkemece bozma doğrultusunda dosyada dinlenen tanık beyanları değerlendirilerek yazılı şekilde taşınmazın dava tarihindeki rayiç değerinin yasal faizi ile davalıdan tahsiline karar verilmiştir. Bozma ilamına uyulduktan sonra taraf yararına usuli kazanılmış hak doğar.
 
@@ -190,6 +214,8 @@ Rayiç bedel ifa bedeli olup ortada geçerli bir sözleşme bulunması durumunda
 Açıklanan nedenlerle davalı vekilinin temyiz itirazları yerinde görüldüğünden kabulü ile usul ve kanuna aykırı bulunan hükmün 6100 sayılı HMK.nun Geçici 3.maddesi yollaması ile HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 8. HD 2012/775 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/523741200)
 
 Mahkemece, taraflar arasındaki sözleşmenin noterlikte yöntemine uygun olarak düzenlenen bir satış vaadi sözleşmesi olmadığından davalı ...’e yönelik davanın reddine, harici satış sözleşmesinde yazılı olduğu üzere, davacının davalı ...’e ödemiş olduğu 20.000 TL'nin dava tarihinden itibaren yasal faiziyle birlikte alınarak davacıya ödenmesine karar verilmiştir.
 
@@ -205,6 +231,8 @@ Netice olarak; yukarıda açıklanan gerekçelerle usul ve yasaya uygun olan hü
 
 ## Yargıtay 8. HD 2011/3646 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/534466500)
+
 Davacılar vekili, 803 parselin, 2500 m²'lik kısmının kayıt maliki davalı tarafından 1991 yılında vekil edenlerinin miras bırakanı ...’a sözlü anlaşma gereğince satılıp devredildiğini ileri sürerek; satışa konu taşınmaz bölümüne ait tapu kaydının iptali ile vekil edenleri adına tapuya tesciline karar verilmesini istemiş, eğer bu istekleri kabul edilmez ise davalıya ödenen paranın keşifte belirlenecek değer doğrultusunda, vekil edenlerine iadesine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili; davanın reddine karar verilmesini savunmuştur.
@@ -217,6 +245,8 @@ Ne var ki, davacı taraf tapu iptal ve tescil istekleri kabul edilmez ise, daval
 Davalı vekilinin tüm temyiz itirazları yukarıda açıklanan nedenlerle yerinde olduğundan kabulü ile usul ve yasaya aykırı bulunan yerel mahkeme hükmünün HUMK.nun 428. maddesi uyarınca BOZULMASINA ve 617 …
 
 ## Yargıtay 1. HD 2011/1635 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78863400)
 
 Davacı, kayden maliki bulunduğu 172 ada 20 parsel sayılı taşınmazın davalı tarafından haksız olarak işgal edildiğini ileri sürerek, elatmanın önlenmesi ve ecrimisil isteklerinde bulunmuştur.
 

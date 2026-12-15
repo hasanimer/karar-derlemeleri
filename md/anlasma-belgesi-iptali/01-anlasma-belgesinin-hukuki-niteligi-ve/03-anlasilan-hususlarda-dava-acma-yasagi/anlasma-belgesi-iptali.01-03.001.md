@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2025/329 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163306600)
+
 Davacı vekili; müvekkilinin alt işveren davalı ... Yemek ve San. Tic.
 
 …
@@ -53,6 +55,8 @@ Açıklanan sebeplerle; (1) nolu bentte açıklanan nedenlerle davalılar vekili
 
 ## Yargıtay 9. HD 2025/16 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120256000)
+
 Davacı vekili asıl dava dilekçesinde; müvekkilinin 12.02.2011 tarihinde alt işverenler nezdinde elektrik arıza işinde çalışmaya başladığını, sözleşmenin müvekkili tarafından haklı nedenlerle feshedildiğini ileri sürerek kıdem tazminatı ile fazla çalışma, ulusal bayram genel tatil, yıllık izin, asgari geçim indirimi alacaklarının davalı ...'tan tahsilini, birleşen dava dilekçesinde ise; birleşen davanın davalıları ile davacı arasında düzenlenmiş olan 15.02.2019 tarihli ihtiyari arabuluculuk tutanağının iptalini talep etmiştir.
 
 …
@@ -73,6 +77,8 @@ Hiç kuşkusuz anlaşma tutanağındaki imzanın sahteliğinin veya taraflardan 
 
 ## Yargıtay 9. HD 2024/15978 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108045000)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalı Şirketin Rusya ve Kazakistan'da bulunan muhtelif şantiyelerinde 03.05.2010-29.08.2019 tarihleri arasında alçı boya ustası olarak aylık net 2.200,00 USD ücret ile çalıştığını, ücretin bir kısmının elden avans olarak kalanının banka aracılığıyla ödendiğini, iş sözleşmesinin davalı tarafından haksız ve bildirimsiz olarak feshedildiğini, işçilik alacaklarının ödenmediğini ileri sürerek kıdem tazminatı, ihbar tazminatı, fazla çalışma, hafta tatili, ulusal bayram ve genel tatil ücreti alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -90,6 +96,8 @@ Dairemizce yapılan değerlendirmede, anlaşma belgesinin veya anlaşmaya dair s
 6325 sayılı Kanun'un 18 inci maddesinin beşinci fıkrasındaki açık hüküm nedeniyle, arabuluculuk anlaşma tutanağına bağlanan konularda sahtecilik, irade fesadı veya arabuluculuk sürecinde usulsüzlük iddiasında bulunarak dava açmak isteyen kimse; öncelikle müstakil bir arabuluculuk anlaşma tutanağının iptali davası açmalı, eğer tutanağın iptaline karar verilir ve bu karar kesinleşirse ancak bu kesinleşmeden sonra arabuluculuk anlaşma tutanağına konu hususlarda dava açılabilmelidir.
 
 ## Yargıtay 9. HD 2023/4821 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/924584700)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 02.08.2005-19.08.2015 tarihleri arasında davalının ...'daki işyerinde, 29.08.2015-09.01.2017 tarihleri arasında ise Arabistan'daki işyerinde net 7.500 SAR ücretle üç öğün yemek ve barınmanın işverence karşılanmak suretiyle çalıştığını, çalışmasının haftanın 7 günü 07.00-21.00 arası devam ettiğini, dinî bayramların ilk günü hariç tüm ... bayram ve genel tatil günlerinde çalıştığını, ... sözleşmesi işveren tarafından haksız nedene dayalı olarak feshedilmesine rağmen kıdem ve ihbar tazminatları ile bir kısım işçilik alacaklarının ödenmediğini ileri sürerek kıdem ve ihbar tazminatı, fazla çalışma, hafta tatili ile ... bayram ve genel tatil ücreti alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -112,6 +120,8 @@ Somut olayda Mahkemece, davalının cevap dilekçesi ekinde sunulan ihtiyari ara
 
 ## Yargıtay 6. HD 2023/3234 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/982851000)
+
 Davacı vekili dava dilekçesinde özetle; davacı TEİAŞ ile davalı ...- Eltem Mühendislik arasında H.234 işaretli sözleşme kapsamında 380 kV'lak Van-Siirt, H.246 K. işaretli sözleşme kapsamındaki 380 kV'luk Sütlüce-Gelibolu-Unimar(Kuzey), H.270 işaretli sözleşme kapsamındaki 380 kV'luk Hilvan-Viranşehir, H.282 işaretli sözleşme kapsamındaki 380 kV'luk Osmanca-Ada hatlarına ait sözleşmeler imzalandığını, ancak sözleşmelerin davalı şirketin kusuru nedeniyle 4734 ve 4735 sayılı Kanunlar kapsamında ve sözleşmeleri uyarınca feshedildiğini, müvekkilinin teşekkülün eksik bırakılan işleri için davalı nam ve hesabına yeniden ihaleye çıkması sebebiyle uğradığı zararın 71.981.234,65 TL tutarında olduğunu, bu sebeplerle davanın kabulü ile davacı TEİAŞ'ın, davalının kusuru nedeniyle uğradığı 71.981.234,65 TL'nin davalıdan tahsiline, yargılama giderleri ile vekalet ücretinin davalıdan tahsili ile davacıya ödenmesine karar verilmesini talep etmiştir.
 
 …
@@ -123,6 +133,8 @@ Davacı vekili dava dilekçesinde özetle; davacı TEİAŞ ile davalı ...- Elte
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Bursa BAM 13. HD 2023/1714 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943431400)
 
 Davalı Quick Sigorta A.Ş vekili cevap dilekçesinde; taraflardan ...'ın Sigorta A.Ş.'den(adı geçen sigorta şirketi,sigortalısı ve araç sürücüsü dahil) kanuna ve sözleşmeye dayanan hiçbir isim ve nam altında alacağının kalmadığı, (MANEVİ TAZMİNAT HARİÇ OLMAK ÜZERE)17.06.2019 tarihinde meydana gelen trafik kazasına ilişkin 02.02.2019-02.02.2020 vadeli ... ayılı Karayolları Zorunlu Mali Mesuliyet Sigorta Poliçesinden anlaşılan tutarın ödenmesi ile iş bu kaza ile ilgili sürekli kısmi iş göremezlik, sürekli tam iş göremezlik, geçici iş göremezlik, sürekli bakıcı gideri, geçici bakıcı gideri, tedavi gideri, ilaç gideri, yol gideri(maddi tazminat)alacağı talebinde bulunmayacağı hususunda tarafların anlaştıklarını, yapılan bu ödeme ile müvekkil şirketin sorumluluğunun sona erdiğini, yapılan ödeme ile davanın reddine karar verilmesini talep etmiştir.
 
@@ -159,6 +171,8 @@ Dava, hataen ödeme iddiasına dayalı sebepsiz zeginleşmeden ötürü alacak i
 07/06/2012 tarih ve 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu ile bazı hukuki uyuşmazlıklar yönünden, bir yandan tarafların iradeleriyle kendi çözümlerini üretebilmeleri ve daha hızlı sonuç elde edilebilmeleri, öte yandan da mahkemelerin iş yükünün azaltılması amacıyla yine mahkemeler aracı kılınarak bazı tür hukuk uyuşmazlıklarında alternatif uyuşmazlık çözüm yöntemi olarak “Arabuluculuk” müessesesi benimsenmiş, aynı Kanunu’nun 18. maddesinin 5. fıkrasında da “Arabuluculuk faaliyeti sonunda anlaşmaya varılması hâlinde, üzerinde anlaşılan hususlar hakkında taraflarca dava açılamaz.” hükmü getirilmiştir …
 
 ## Sakarya BAM 5. HD 2022/758 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762687600)
 
 Davalı vekili cevap dilekçesinde özetle;
 TTK 25/3 uyarınca ticari satışa konu olan ayıplı ürünlerden doğan zararların tazmini için teslim tarihinden itibaren 6 ay içinde dava açılması gerektiğini, dava zamanında açılmadığını, usulüne uygun ve süresinde zaman aşımı itirazlarını sunduklarını, davacı tarafın sözleşmeye konu makinenin iş sağlığı ve güvenliğine uygun yapılmamasının, seri üretim yapılabilmesi için makinenin tamamlayıcı parçalarının bulunmamasının, makine yönetim kutusunda eksikliklerin olması sebebiyle vekil edilen firmaya 17/06/2020 tarihinde ihtar gönderdiğini iddia etttiğini, açıkça belli değilse alıcı malı teslim aldıktan sonra sekiz gün içinde incelemek veya incelettirmekle ve bu inceleme sonucunda malın ayıplı olduğu ortaya çıkarsa, haklarını korumak için durumu bu süre içinde satıcıya ihbarla yükümlü olduğunu, davacı tarafça vekil edilen firmaya ihtarın, malın tesliminden 8 gün sonra yapıldığını, davacı tarafın iddia ettiği gibi eksiklikliklerin mevcut olması halinde bu eksikliklerin teslim sırasında açıkça anlaşılacak nitelikte olduğundan kanun maddesinden de açıkça anlaşılacağı üzere 2 gün içinde durumu vekil edilen firmaya ihbar etmesi gerektiğini, bu hak düşürücü sürelere tabi muayene külfetini

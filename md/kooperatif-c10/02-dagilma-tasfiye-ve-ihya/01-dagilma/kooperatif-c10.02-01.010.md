@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2025/1362 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1177222900)
+
 Davalı vekili cevap dilekçesinde özetle; davacının iptalini talep ettiği konuların davalı kooperatifin önceki genel kurullarında da kabul edilen ve davacının da onayladığı kararlar olduğunu, 6 nolu gündem maddesinin 1 ret oyuna karşılık 22 kabul oyu ile kabul edildiğini, toplantıda davalının söz alarak "kat mülkiyetinin kurulmasına karşı olduğunu tapuyu almak istemediğini" beyan ettiğini, davacının koymuş olduğu muhalefet şerh gerekçesinin kanuna ve ana sözleşmeye aykırı olduğunu, 7 nolu kararın oybirliği ile alındığını, davacının 7 nolu kararın alınmasında muhalefet şerhi koymadığı gibi olumsuz oy dahi kullanmadığını, kooperatif yönetim kurulunun (7) nolu karar ile kendisine verilen yetkiye istinaden ... ...Bilgisayar Tic.
 
 …
@@ -45,6 +47,8 @@ Davacı vekilinin istinaf başvurusunun yukarıda belirtilen nedenler ile KABUL�
 
 ## İstanbul BAM 45. HD 2025/1342 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183951000)
+
 Davalı vekili tarafından sunulan cevap dilekçesinde özetle; davacının kooperatife borcu bulunduğunu, borcunu ödemesi için kendisine 2 haklı ihtar çekildiğini, 2 haklı ihtara rağmen borcunu ödememesi nedeniyle yönetim kurulu kararı ile ihraç edildiğini, davanın 3 aylık hak düşürücü süre içinde açılmadığını, bu nedenlerle yasal dayanağı bulunmayan davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -65,6 +69,8 @@ Davalı vekilinin istinaf başvurusunun KABULÜ ile Bakırköy 5. Asliye Ticaret
 
 ## İstanbul BAM 17. HD 2025/1322 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182435600)
+
 Davalı tarafından cevap dilekçesi sunulmamıştır.
 
 …
@@ -77,6 +83,8 @@ Kooperatifler Kanunu'nun 86/2 maddesi uyarınca Ticaret Bakanlığının koopera
 "Somut davanın, 1163 sayılı Kooperatifler Kanununun 81/6 maddesi uyarınca kooperatifin kendiliğinden dağıldığının tespiti ve sona ermiş sayılmasına kararı verilmesi istemine ilişkin olduğu, Kooperatifler Kanununun 81/6.maddesine göre, kooperatifin üç yıl üst üste genel kurulunun yapamaması sebebiyle kendiliğinden dağılmış sayılacağı yönündeki düzenleme ile Kooperatifler Kanunu'nun 86/2 maddesi uyarınca Ticaret Bakanlığının kooperatifleri teftiş ve denetim yetkisi ve 86/3 maddesi uyarınca Kooperatiflerin dağılmasını gerektiren sebepleri mahkemeye bildirme görevi dikkate alındığında davanın Bakanlık tarafından açılması gerektiği anlaşılmakla, özel dava şartı yokluğu gerekçesiyle davanın usulden reddine karar verilmesinde bir isabetsizlik görülmemiştir.Açıklanan sebeplerle, ilk derecemahkemesince tesis edilen kararda usul ve yasaya aykırılık bulunmadığı anlaşılmakla davacı vekilinin istinaf başvurusunun reddine dair aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 17. HD 2025/832 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155820300)
 
 HD. 2014/8212 E. 2015/8073 K. sayılı ilamı)."Kooperatif genel kurul kararlarını sakatlayan hukuka aykırılıklar bakımından kararlar; yoklukla malul, mutlak butlanla malul ve iptal edilebilir kararlar olarak üçe ayrılmaktadır. Emredici kurallara aykırı kararlar bakımından kararın şekil ve kurucu unsurları bakımından emredici kurallara aykırılık halinde (örneğin, toplantı ve karar yeter sayılarının bulunmaması) yokluk yaptırımı ile karşı karşıya kalacağı, maddi-öze ilişkin kanunun emredici kurallarına aykırılık halinde ise (örneğin, kararın ahlaka ve adaba aykırı olması, konusunun imkansız olması, kesin hükme ve kanunun emredici madde hukuk kurallarına aykırı olması) alınan kararların mutlak butlanla malul olacağı, kişisel hakları ilgilendiren kanunun emredici olmayan hükümleri ile ana sözleşme ve iyiniyet kurallarına aykırı kararların ise iptal edilebilir kararlar olduğu öğreti ve yargı kararlarında kabul edilmektedir."(Y. 6. HD. 2022/4092 E. 2023/4002 K. sayılı ilamı). Ana sözleşmenin "Görüşme ve Karar Nisabı" başlıklı 33. maddesi;
 "Genel kurulun toplanabilmesi ve gündemdeki konuların görüşebilmesi için, kooperatife kayıtlı ortakların en az 1/4'nün şahsen veya temsilen toplantıda hazır bulunması şarttır. İlk ve müteakip toplantılarda aynı nisap aranır. Genel kurulda kararlar, ortakların en az 1/4'nün hazır olması şartıyla oylama sırasındaki mevcudun yarıdan fazlasının oyu ile alınır. Ancak, kooperatifin dağılması, diğer bir kooperatifle birleşmesi veya ana sözleşmede değişiklik yapılması ile ilgili kararlar ortaklar cetvelinde imzası bulunanların 2/3 çoğunluğu ile verilir. Kamu kuruluşlarından alınan kredi miktarının arttırılmasından yararlanmak üzere alınacak kararlarda, ikinci fıkra hükmü uygulanır." şeklindedir.1163 Sayılı Kooperatifler Kanunu'nun 45/2. ve 3. fıkralarında; "Genel kurul, ana sözleşmede gösterilen şekil ve surette toplantıya çağrılır. Toplantı nisabı anasözleşmede gösterilir. Ancak yapı kooperatiflerinin genel kurul toplantılarında ortakların en az 1/4'ünün şahsen veya temsilen hazır bulunmaları şarttır." düzenlemesi;
@@ -92,6 +100,8 @@ Organ seçimi dışında asaleten katılan ortakların birden fazla iki, üç, d
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1-Taraf vekillerinin istinaf başvurularının yukarıda belirtilen nedenlerle KISMEN KABULÜ ile, Bakırköy 5. Asliye Ticaret Mahkemesinin 2018/416 Esas, 2021/329 Karar sayılı ve 22/04/2021 tarihli kararının HMK 353/1b-2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2025/664 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160416600)
 
 Bilirkişi heyeti tarafından düzenlenen ek raporda özetle: Davacıların davalı kooperatifin 27.04.2019 tarihli genel kurulunun iptalini talep ettikleri 8 ve 11. maddelerine usulüne uygun olarak muhalefet etmedikleri, 27.04.2019 tarihli genel kurula çağrının usulüne uygun olarak yapıldığı; davacıların hangi vekaletlerin geçersiz olduğunu belirtmediği ve vekaletlerin geçersizliğine ilişkin iddiasını somutlaştırmadığı, vekaletnamelerin geçersizliği ve sair nedenlerle genel kurul toplantısına katılmaya hakkı olmayanların oy verdikleri sonucuna varıldığında dahi, davacıların genel kurulda alınan kararların kanuna, esas sözleşmeye veya dürüstlük kuralına aykırı olduğunu ispatlaması gerektiği, Gündemin 8. maddesinde yönetim ve denetim kurulları üyelerinin blok listeyle seçilmesinin esas sözleşmenin 42. maddesine aykırı olduğu, ancak davacıların bu maddeye usulüne uygun bir şekilde muhalefette bulunmadıkları ve muhalefette bulunmalarını gerektirmeyen bir halin varlığını da ortaya koyamadıkları, sonuçta, takdirin mahkemede olduğu, Gündemin 11. maddesi kapsamında alınan kararın kanuna, esas sözleşmeye ya da dürüstlük kuralına aykırılık teşkil etmediği tespitinde bulunulmuştur.
 Mahkemece yapılan yargılama sonucunda, gündemin 8 nolu kararın iptaline diğer taleplerin reddine karar verilmiş olup davacılardan ... vekili ve davalı vekili tarafından istinaf yasa yoluna başvurulmuştur. Sunulan istinaf sebeplerinin incelenmesi:Gündemin 8 no lu maddesi yönünden inceleme:1163 sayılı yasanın 45/3.maddesinde; "Toplantı nisabı anasözleşmede gösterilir. Ancak yapı kooperatiflerinin genel kurul toplantılarında ortakların en az 1/4'ünün şahsen veya temsilen hazır bulunmaları şarttır.", 48.maddesinde; "Genel Kurulda her ortak yalnız bir oya sahiptir. (Ek fıkra: 3/6/2010-5983/1 md.) Esnaf ve sanatkârlar kredi ve kefalet kooperatifleri hariç olmak üzere, ortak sayısı 500'den fazla olan kooperatiflerin ve üst kuruluşlarının genel kurul toplantılarındaki yönetim ve denetim kurulu belirleme seçimleri, gizli oy açık tasnif esasına göre yapılır. Kooperatiflerin organ seçimlerinde her ortak, en fazla bir ortağı temsilen oy kullanabilir. Anasözleşmelerin bu fıkraya aykırı hükümleri uygulanmaz.", 49.
@@ -118,6 +128,8 @@ Dava, kooperatif üyesinin ölümü nedeniyle ortaklıktan çıkartılmasına il
 
 ## İstanbul BAM 45. HD 2025/573 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151239500)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, " ... bilirkişi raporuna göre, yüklenici olan müflis şirketin yaptığı toplam işin bedelinin 110.494.280,00 olduğu, değişik iş dosyasında tespit edilen eksik ve ayıplı işler nedeniyle oluşan nesafet bedelinin 5.549.371,28 olduğu,yapılan toplam iş bedelinden bu miktar düşüldüğünde yüklenici olan müflis şirketin yaptığı işin bedelinin 104.944.908,72 olduğu, davacının iş bedeli olarak ödediği miktarın 103.741.459,28 olduğu gözönüne alındığında fazla ödenen iş bedelinin bulunmadığı " gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -131,6 +143,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davacının istinaf ba�
 
 ## İstanbul BAM 17. HD 2025/162 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114407600)
+
 Davacının muavin defter kayıtlarına göre, davalıdan 20.08.2006 tarihinde 107.500,00 TL tahsil edilmiş; ortak olma başvurusunun ise 06.09.2006 tarihinde, kooperatif antetli form dilekçenin, aynı tarihli kooperatif antetli form "Taahhütname"nin imzalanarak yapıldığı anlaşılmıştır.Davalının 18.08.2006 tarihinde tapusunu aldığı daireyi 27.12.2012 tarihinde dava dışı 3. bir kişiye sattığı anlaşılmıştır.Bir yapı kooperatifi ortağının ortaklığı istifa , ihraç, devir, ölüm ve kooperatifin ticaret sicil kaydının silinmesi hallerinden biriyle sona ermektedir.Bu nedenle sahip olduğu kooperatif dairesinin mülkiyetini tapu tescili yoluyla üçüncü bir kişiye devreden ortak, tescille birlikte ortaklığını da devir etmek durumundadır. Bunun için devir edenle devralan arasında, mülkiyetin devriyle birlikte ortaklığın da devir edildiğine dair bir ortaklık devir senedi yapılmasına ve tarafları keyfiyeti yazılı olarak kooperatife bildirmesine ihtiyaç vardır. Zira devir edenin kooperatifte daire dışında haklarının olması yada devir alanın mülkiyetin devriyle birlikte ortaklığı devir almak istemesi mümkündür. (Kooperatifler Kanunu Madde 8,14) Emsal Yargıtay 11.
 Hukuk Dairesinin 17/02/2003 tarihli 2002/9163 Esas, 2003/1171 Karar sayılı ilamında özetle; Yapı Kooperatiflerinde, kooperatif tarafından yaptırılan ve müstakil tapu ile ortağı adına tescil edilen taşınmazın ortak tarafından üçüncü kişilere satışı halinde ortaklık payınında satın alana geçmeyeceği, payın ayrıca devredilmesi gerektiği, ortaklık payının devredilmedikçe kooperatif karşısında taşınmazı satan ortağın, ortaklık sıfatı ve sorumluluğunun devam edeceği ifade edilmiştir.Somut davada, kooperatif üyeliği nedeniyle kazanılan bağımsız taşınmazı üçüncü kişiye devreden davalı tarafça, yasa ve anasözleşme hükümleri çerçevesinde üyeliğin devrine dair herhangi bir belge dosyaya ibraz edilememiştir.Kooperatif ortaklığından çıkmak isteyen ortağın yazılı olarak yönetim kuruluna başvurması, yönetim kurulunun bir ay içinde istifayı kabul etmemesi halinde ortağın çıkma isteğini noter aracılığı ile bildirmesi gerekmektedir.
 
@@ -143,6 +157,8 @@ Bir kooperatif ortağı, istifasının noter ihtarı ile kooperatife ulaştığ�
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere,1-Davacı vekilinin istinaf başvurusunun KABULÜNE, İstanbul Anadolu 4. Asliye Ticaret Mahkemesinin 2019/36 Esas, 2021/102 Karar sayılı ve 11/02/2021 tarihli kararının HMK 353/1b-2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 3. HD 2024/3274 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1092979000)
 
 5235 sayılı Adli Yargı İlk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun 5. maddesinin 2. fıkrasının 3 nolu bendiyle şirketler ve kooperatifler hukukundan kaynaklanan (...) fesih, infisah ve tasfiyeye yönelik tüm yargılama safhalarının bir başkan ve iki üye ile toplanacak heyetçe yürütülüp sonuçlandırılacağını hüküm altına aldığını ,sözkonsu hükme ve taleplerine rağmen yargılamanın tek hakimli olarak yapılıp sonuçlandırılmış olmasının hukuk ve usule açıkça aykırı olduğu, Yargılamada bilirkişi incelemesi yaptırılmıştır.
 Bilirkişiler tarafından hazırlanan Kök Raporda taraflar arasında TBK’nın 620. maddesi (BK’nın 520. maddesi ) uyarınca adi ortaklık ilişkisinin “iç ortaklık” şeklinde kurulduğu, ortaklığa ilişkin tüm resmi kayıt ve belgelerin davalı şirket adına düzenlendiği, davacının dış ilişkide gizli ortak olarak yer aldığı tespit edilmiş olmasına rağmen Yerel mahkemece bunun aksine bir kabulle sonuca gidilmiş olmasının yerinde olmadığı,Mahkemenin hatalı bir şekilde belirttiğinin aksine adi ortaklığın yazılı şekil şartına tabi olmadığı, yazılı sözleşmenin ispat kolaylığını sağlamaya yönelik bir uygulama olduğu ve yazılı sözleşmenin olmaması durumunda adi ortaklık ilişkisinin her türlü yasal delille ispatlanmasının mümkün olduğu, Yargılamada çok sayıda tanık dinlendiği, tanıkların büyük bir kısmının taraflar arasındaki ortaklık ilişkisinin varlığı konusunda beyanda bulunmuş olduklarını, aralarında ihale makamı olan İller Bankası görevlileri, İhale yüklenicisi ... A.Ş.

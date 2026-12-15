@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2021/211 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634260600)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, krediye davalı ...' ın müteselsil kefil olduğu, kefalet tarihi itibari ile davalı kefilin kredi borçlusu şirketin ortağı olduğu, bu hali ile kefaletin usulüne uygun ve geçerli olduğu, banka alacağının tespiti için bilirkişi incelemesi yapılmasına karar verilmesi üzerine somut olaya uygun denetime elverişli olması nedeni ile hükme esas alınan bankacı bilirkişi raporuna göre ... nolu kredi, ... nolu kredi ve ... nolu krediler nedeniyle asıl alacak miktarının 96.505,32-TL işlemiş faizinin 285,65-TL, BSMV'sinin 14,28-TL, masrafın 670,47-TL olduğu ve asıl alacağın %17,76 oranında temerrüd faizi ve bu faize %5 oranında bsmv uygulanması gerektiği, tespit edilen temerrüt faizi oranının sözleşmeye uygun olduğu, davalı kefil ...'ın dava dışı şirketin kullandığı kredinin ödenmemesinden dolayı sorumlu olduğu, davalının kefili olduğu krediler ile ilgili olarak kredinin taşıt rehni ile güvence altına alınmış olması nedeniyle İst.
 
 …
@@ -33,6 +35,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Davalının istinaf başvurusunun KAB
 
 ## İstanbul BAM 16. HD 2021/210 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633573200)
+
 …
 
 : Dava, İİK'nun 67.maddesi uyarınca açılan itirazın iptali davasıdır. Mahkemece yargılama sonunda davanın kısmen kabul, kısmen reddine karar verilmiş, kararı davalılardan ... istinaf etmiştir.Dava dosyasının incelenmesinde, davacı banka ile davalı ... Ltd. Şti arasında 31/08/2012 tarihli genel kredi sözleşmesi ile tarihsiz ... kart üyelik sözleşmesinin imzalandığı, davalı ... ile ...'ın ise her iki sözleşmeyi müşterek borçlu ve müteselsil kefil sıfatıyla imzaladıkları, her iki kefilin de kefalet limitlerinin her biri için ayrı ayrı olmak üzere 322.000,00 TL olduğu görülmüştür. Davaya esas alınan icra takip dosyasının incelenmesinde ise, davacı bankanın 5 kalem kredi alacağından dolayı icra takibi başlattığı, davalılardan kefil ... yönünden ilk sıradaki taksitli ticari krediden kaynaklanan alacak kalemi dışındaki kalemlerden sorumlu olduğunun takip talebinde belirtildiği, ayrıca asıl borçlu ... Ltd. Şti'nin bankaya iade edilmemiş çek yapraklarından dolayı 54.880,00 TL'den sorumlu olduğunun belirtildiği görülmüştür.
@@ -42,6 +46,8 @@ Bu durumda mahkemece davalı ... ile davacı banka arasında düzenlenen 10/10/2
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı ...'ın istinaf talebinin KABULÜNE, 2-İstanbul Anadolu 1.Asliye Ticaret Mahkemesi'nin 28/11/2017 gün, 2014/1599 Esas, 2017/1304 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 16. HD 2021/104 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/625930200)
 
 DELİLLER: İstanbul ... İcra Müdürlüğü'nün ... Esas sayılı takip dosyası ile, dava dışı borçlu ... San. Tic. Ltd. Şti, ile davalı borçlular aleyhinde, 120.455,02 TL asıl alacak, 24.597,79 TL işlemiş faiz, 1.229,88 TL BSMV, 764,01 TL masraf olmak üzere toplam 147.046,70 -TL alacağın ödetilmesi istemiyle ve ilamsız takip yoluyla icra takibinde bulunulduğu, davalı borçlular tarafından yasal süresi içinde borca, faiz oranına, faize ve ferilerine itiraz edildiği, icra takibinin durduğu görülmüştür.Mahkemece icra takibine vaki itirazın davacı tarafa tebliğ edilmediği ve dava tarihine nazaran, itirazın iptali davasının İİK.nun 67. maddesi hükmünde öngörülen ve hak düşürücü nitelikteki bir yıllık süresi içinde açıldığına karar verilmiştir.İlk derece mahkemesince alınan 27/09/2016 tarihli bilirkişi raporunda; davacı bankanın dava dışı ...
 Ltd Şti'ne, davalıların müşterek borçlu ve müteselsil kefaletleri ile, 25.000.000.000 ETL tutarlı 26/08/2003 tarihli kredi sözleşmesi imzalandığı, kredi sözleşmesinin en son 28/09/2004 tarihinde 165.000.000.000 ETL limitin 335.000.000.000 ETL arttırılarak toplam 500.000.000.000 ETL'ye yükseltildiği, dava dışı firmaya senet karşılığı avans kredisi ve iki adet araç kredisi kullandırıldığı, senet karşılığı avans kredisinden 15/05/2007 tarihi itibarıyla 80.327,82 TL kayıtlı risk borcunun, 28/09/2004 tarihli 909 nolu araç kredisinden 28/07/2006 tarihi itibarıyla 15.114,15 TL anapara borcunun, 13/10/2004 tarihli 943 nolu araç kredisinden 13/06/2006 tarihi itibarıyla 4.718,31 TL anapara borcunun bulunduğu, kat ihtarı tebliğ edilmediğinden icra takibi ile davalı kefillerin temerrüde düştüğü, takip tarihi itibarıyla davalıların 100.160,28 TL anapara, 14.577,26 TL işlemiş faiz, 728,87 TL BSMV borcu olmak üzere, toplam 115.466,41 TL tutarında alacağının bulunduğu, kefalet limiti kapsamında kalan borçtan takiple temerrüde düşen davalıların sorumlu oldukları ve yıllık % 52.50 oranında temürrüt faizi istenebileceği belirtilmiştir.
@@ -53,6 +59,8 @@ H Ü K Ü M : Yukarıda açıklanan gerekçe ile:1-6100 sayılı HMK.'nın 353/1
 …
 
 ## İstanbul BAM 12. HD 2021/57 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/625713600)
 
 …
 
@@ -66,6 +74,8 @@ HÜKÜM :Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusun
 
 ## İstanbul BAM 44. HD 2021/52 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/625238200)
+
 6101 Sayılı Kanunun 5/2. maddesinde ''Türk Borçlar Kanunu ile hakdüşürücü süre veya özel bir zamanaşımı süresi ilk defa öngörülmüş olup da başlangıç tarihi itibariyle bu süre dolmuş ise, hak sahipleri Türk Borçlar Kanununun yürürlüğe girdiği tarihten başlayarak bir yıllık ek süreden yararlanırlar. Ancak bu ek süre, Türk Borçlar Kanununda öngörülen süreden daha uzun olamaz.'' şeklinde düzenleme yapılmıştır. Taraflar arasındaki sözleşmenin akdedildiği tarihte yürürlükte bulunan Mülga 818 Sayılı Borçlar Kanununda kefalet için herhangi bir süre öngörülmemiştir. Ancak 01.07.2012 tarihinde yürürlüğe giren Türk Borçlar Kanununda azami 10 yıllık sürenin getirilmiş olup bu düzenleme 6101 Sayılı Kanunun 5/2. maddesinde ifade edildiği şekilde ''ilk defa öngörülen'' süre niteliğindedir ve 10 yıllık sürenin sonunda kendiliğinden kalkacağı TBK 598/3. maddesinde açıkça ifade edilmiş olduğundan bu sürenin hakdüşürücü süre olarak kabul edilmesi hukuka uygun bir kabuldür. Davacı maddenin Anayasa'ya aykırı düzenleme içerdiği iddiasını öne sürmüştür.
 Ancak Anayasa Mahkemesi tarafından verilmiş bir iptal hükmü bulunmamaktadır.Türk Borçlar Kanunu' nun yürürlüğe girdiği 01.07.2012 tarihinden önce kefalet için öngörülen 10 yıllık sürenin dolduğu, 6101 Sayılı Kanunun 5/2. maddesinde Türk Borçlar Kanunu ile hakdüşürücü sürenin ilk defa öngörülmesi ve bu sürenin kanunun yürürlüğünden önce dolmuş olması halinde hak sahiplerine yürürlüğe girdiği tarihten itibaren başlayarak bir yıllık ek süreden yararlanabilme imkanının getirildiği, bu durumda TBK' nın 01.07.2012 tarihinde yürürlüğe girdiği ve bu tarihten itibaren hak sahiplerine bir yıllık sürenin tanındığı ve bu sürenin de 01.07.2013 tarihi itibariyle dolduğu anlaşılmaktadır.
 
@@ -74,6 +84,8 @@ Takibin 24/11/2014 tarihinde açıldığı, buna göre ek sürenin geçmesinden 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Usûl ve yasaya uygun İstanbul 5. Asliye Ticaret Mahkemesi'nin 29/05/2017 tarih ve 2015/1221 E., 2017/424 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2020/1952 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/611157000)
 
 …
 
@@ -86,6 +98,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı vekilinin istinaf talebinin
 
 ## İstanbul BAM 16. HD 2020/1881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/609645500)
+
 DELİLLER; İstanbul .... İcra Müdürlüğünün... esas sayılı dosyası ile, davacı alacaklı tarafından davalı borçlu ve dava dışı borçlular ... San. Ve Tic. A.Ş , ... ile ... aleyhinde, faktoring sözleşmesi, ihtarname, fatura, cari hesap ilişkisi dayanak gösterilerek 39.500,00-TL asıl alacak, 7.900,00- TL aylık %5 işlemiş faiz, 5.000-TL %5 üzerinden çek tazminatı, 147,00-TL BSMV, 291,18 TL İhtarname noter masrafı ve 4.595,00-TL avukatlık ücreti olmak üzere toplam 54.433,18-TL alacağın tahsili amacıyla genel haciz yolu ile ilamsız takip yapılmıştır.Dosyaya mahkemece celp edilen İstanbul ... İcra Müdürlüğünün ... esas sayılı takip dosyasında davacı tarafça, 15/08/2012 keşide tarihli 50.000-TL bedelli çek dayanak gösterilerek çek borçlusu ... ile cirantalar ... San. Ve Tic. A.Ş ve ... aleyhine 49.000,00TL (bankanın sorumlu olduğu 1.000,00TL düşülerek) kambiyo takibi başlatılmıştır.Davalı 02/11/2010 tarihli Faktoring sözleşmesinde müteselsil kefildir. Sözleşmenin 14.
 Maddesinde "..Faktor'un mevzuat gereği tespit ettiği kredi faiz oranlarından, temerrüt tarihinde yürürlükte olan en yüksek kredi faiz oranına, bu oranın %50'sinin (yüzde ellisinin) ilavesi suretiyle bulunacak oran üzerinden temerrüt faizi ve onun gider vergisi ilavesiyle birlikte ödemeyi kabul eder" hükmü düzenlenmiştir.Mahkemece iki kişilik bilirkişi heyetinden alınan 23/11/2015 tarihli raporda; İstanbul .... İcra Müdürlüğünün ... esas sayılı takip dosyasına konu 50.000 TL bedelli çek bedeline mahsuben alacaklı tarafından tahsil edilen 9.500 TL'nın mahsup edilerek 39.500 TL'nın takipte talep edildiği, faktoring sözleşmesinin Ek 3. Maddesinde davacı kayıt ve defterlerinin HMK 287. Madde gereğince münhasır ve yegane delil olacağının kabul edildiği, davacı defterlerine göre 31/12/2012 takip tarihi itibarıyla borç toplamı 62.300 TL, alacak toplamı 22.800 TL olmakla dava dışı şirketten 39.500 TL, dava tarihi itibarıyla 27.000 TL alacaklı bulunduğu, davacının davanın müstenidatı 50.000 TL bedelli çek ile ilgili İstanbul ....
 İcra Müdürlüğünün ... esas sayılı takip dosyasında faktoring borçlusu dava dışı şirketten TCMB Kısa Vadeli Reeskont Faizi üzerinden işlemiş faiz talep ettiğinden bu faiz oranı ile bağlı olduğu, 27/07/2012 temerrüt tarihi ile 31/12/2012 takip tarihi arasında işlemiş avans faizinin 1.893,88 TL olduğu, davacının 21/02/2014 dava tarihinden sonra 17/03/2014-20/12/2014 tarihleri arasında 12.000 TL, 20/01/2015-03/08/2015 tarihleri arasında 13.000 TL olmak üzere toplam 25.000 TL tahsilat yaptığı beyan edilmiştir.Taraf vekillerinin itirazı üzerine alınan 25/03/2016 tarihli ek raporda; davacı vekilinin 16/01/2015 tarihli ödemelere ilişkin dilekçesi dikkate alınarak, davacının 03/09/2012-24/01/2014 tarihleri arasında haricen 30.500 TL, 14/02/2014-23/11/2015 tarihleri arasında 38.000TL haricen tahsilat yaptığını, takip tarihi itibarıyla akdi faize göre hesaplama yapıldığında işlemiş faizin 10.194,25 TL , avans faizine göre işlemiş faizin 2.770,68 TL olduğunu, dava tarihine kadar tahsilat toplamının 21.500 TL olduğunu, avans faizine göre hesap yapıldığında toplam 45.021,34 TL'dan ödemeler düşüldüğünde 23.521,34 TL , akdi faize göre hesap yapıldığında toplam 66.576,44 TL'dan ödemeler düştüğünde
@@ -96,6 +110,8 @@ Maddesinde "..Faktor'un mevzuat gereği tespit ettiği kredi faiz oranlarından,
 H Ü K Ü M : Yukarıda açıklanan nedenlerle:1-Davacı vekilinin istinaf isteminin kabulü ile, 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince, İstanbul 8. Asliye Ticaret Mahkemesi'nin 11/04/2017 tarihli 2014/1047 Esas-2017/272 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2020/1553 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620513200)
 
 GNGKS'lerin süresiz ve genel nitelikte bulundukları; her kredi kullanıldığında, hangi GNGKS'nin kullanılacağının, banka'nın da onayıyla bizzat kredi kullanan tarafından belirlenmesi gerektiği; bu durumda, yeni sözleşme imzalanmasının mevcut sözleşmeleri geçersiz hale getirmediği; bu durumda, davalı ...'nun, noter kanalı ile muhatap ...'ya ve bilgi için davacı bankanın Kızıltoprak Şubesi'ne ihtarname göndererek kefaletten vazgeçtiği; alınmış ve alınacak olan kredilerden sorumlu olmayacağını ve ayrıca gayrimenkule konan ipoteğin de iptal edileceğini ihtar edildiği; ancak, davacı banka adresinin "Antalya" olarak belirtilmesi nedeniyle ihtarname tebliğ edilmeden iade olunduğu; fakat, davacı bankanın ipoteği fek ettiği; bu durumda, davacı bankanın başka bir kanal ile de olsa talebi aldığı ve ipoteği fek ettiğinin anlaşıldığı; davacı bankanın, hiçbir sebep olmadan ipoteği fek etmesinin mümkün olamayacağının aşikar bulunduğu; ipotek fekkinin davalı kefilin hangi talimatına istinaden yapıldığının belge örneği talep edilmiş ise de davacı bankanın cevap verilmediği; davacı/alacaklı bankanın, olağan uygulamanın aksine talimatsız olarak kendi insiyatifi ile ipoteği fek etmesinin
 düşünülemeyeceğinden davalı ... borçtan sorumlu olmadığı; Davalı ..., dava dışı şirketin yeni kredi kullandığını ve davacı banka ile yeni bir borç ilişkisi doğuran yeni bir kredi sözleşmesi imzalandığını savunmuş ise de; davalı ... kefilikten vazgeçtiğini bankaya bildirmediği; bu hususta ileride uyuşmazlık çıkması halinde karşılaşabilecek ispat sorunlarını aşmak için bir belgeler dizisi (belgeler zinciri) oluşturmadığı \[Konuralp, Haluk: Medeni Usul Hukukunda İspat Kurallarının Zorlanan Sınırları/İspat Hukukunun Güncel Sorunları, Ankara, 1999, s:98]; bu noktada, ortaya çıkan belirsizliğin sonuçlarına da davalının katlanması gerektiği; davacı/ alacaklı bankanın dava dışı ...
@@ -109,6 +125,8 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 
 
 ## İstanbul BAM 16. HD 2020/1550 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/598501700)
+
 Şti.'ne 288.177.600.000,00 ETL (bilirkişi heyeti tarafından ödeme tarihi itibarıyla 200.000 ABD Doları karşılığı olduğu tespit edilmiştir) ödeme yapıldığının anlaşıldığı, ayrıca her iki davalı şirket tarafından imzalanan 02/07/2002 tarihli protokolün "Yatırım" başlıklı 8. Maddesi ve "Yatırımın İadesi Şartları" başlıklı 9. Maddesinde ... Ltd. Şti. 'ne 200.000 ABD Doları inkişaf bedelinin ödendiğinin kabul edildiği göz önüne alınarak ödemenin ispat edilemediğine yönelik davalı şirket vekillerinin istinaf başvurusunun reddine karar verilmiştir. 02/07/2002 tarihli Protokolün "Yatırımın İadesi Şartları" başlıklı 9. Maddesinde protokol ve bayilik sözleşmesinin herhangi bir nedenle sona ermesi halinde ödenen inkişaf bedelinin ihtar ve ihbara gerek kalmaksızın muaccel olacağı , 9. Yılda sona ermesi halinde 96.000 ABD doları karşılığının Merkez Bankası döviz satış kuru muadili TL olarak ... Sanayi Şirketi tarafından müşterek borçlu müteselsil kefil sıfatıyla ödeneceğinin kararlaştırıldığı, ilk protokolde ... şirketi açısından aynı hükme yer verildiği , 02/07/2002 tarihli Protokolün "Devir" başlıklı 10. Maddesinde ilk bayi adayının ilk protokolden doğan tüm borç ve vecibelerinin ...
 Sanayi Şirketi tarafından müşterek borçlu müteselsil kefil sıfatıyla aynen üstlenildiği beyan edilmek suretiyle sorumlu olduğu görülmekle, her iki davalı şirketin 02/07/2002 tarihli bayilik sözleşmesinin 2011 yılında sona ermesi nedeniyle, bakiye 96.000 ABD doları inkişaf bedelinden sorumlu tutulmaları yerinde görülmüş, bu yöndeki davalı şirketlerin istinaf başvurularının reddine karar verilmiştir. Davacı ile davalı ... Ltd. Şti arasında 04/05/2010 tarihli borç ödeme sözleşmesinin 2. Maddesi hükmü ile; ...ün 03/05/2010 tarihi itibariyle ...'a olan borçlarının 406.523 TL (dörtyüzaltıbin beşyüz yirmü üç Türk Lirası ) ' lık kısmının aylık %2,00 faiz uygulanarak 30/09/2010 tarihinde nakden ve defaten ödenmek üzere ertelenmesi ve 3. Maddesinde ise; akit taraflar 30 Eylül 2010 tarihi itibariyle ..., protokol faizi de dahil olmak üzere iş bu protokole konu olan borcunun KDV dahil toplam 453.520 TL olduğu kabul edilmiştir.
 
@@ -121,6 +139,8 @@ Ayrıca davalılar vekillerinin istinaf dilekçelerinde bilirkişi kök ve ek ra
 HÜKÜM: Ayrıntısı ve gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin katılma yoluyla istinaf başvurusunun KISMEN KABULÜNE KISMEN REDDİNE, 2-Davalılar vekillerinin istinaf başvurularının ayrı ayrı KISMEN KABULÜNE KISMEN REDDİNE, 3-İstanbul 3. Asliye Ticaret Mahkemesi'nin 27/10/2016 tarihli 2014/329 Esas- 2016/717 Karar sayılı kararının 6100 Sayılı HMK 353/1-b-2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2020/1484 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586022100)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, tüm dosya kapsamına göre; Tüzel kişi davacıların konkordatoyu bu şekliyle başarıya ulaştırmalarının mümkün bulunmadığı, diğer gerçek kişi davacıların ise borçlarının kefaletten kaynaklandığı, konkordato istemlerini ancak tüzel kişi davacıların borçlarını ödemeyle kendilerinin de borçlarının eda edilmiş sayılacağının belirtildiği, komiser raporunda vurgulandığı üzere, davacıların komiser heyetinin bilgisi dışında kötü niyetli olarak bazı girişimde bulundukları belirtildiğinden davacı tüzel kişilerin de borca batık olmamaları nedeniyle davanın reddine karar verilmesi gerektiği kanaatiyle davanın reddine karar verilmiştir.
 

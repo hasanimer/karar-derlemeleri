@@ -25,6 +25,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2024/3710 E., 2024/4338 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187030000)
+
 DAVANIN_KONUSU : Kayseri Bilirkişilik Bölge Kuruluna bağlı bilirkişi olarak görev yapan davacı hakkında ... Ağır Ceza Mahkemesi’nde “Görevi Kötüye Kullanma, Resmi Belgede Sahtecilik, Zimmet ve Kooperatif Yöneticilerinin Kamu Kurumları Zararına Dolandırıcılık” suçlarından dava açıldığından bahisle başlatılan disiplin soruşturması neticesinde 6754 sayılı Bilirkişilik Kanunu'nun 13. maddesinin 1. fıkrasının (c) bendi ile Bilirkişilik Yönetmeliği'nin 48. maddesinin 1. fıkrasının (c) bendi uyarınca bilirkişilik sicil ve listesinden çıkarılmasına ve UYAP ekranında aktif olan rolünün pasifleştirilmesine ilişkin ... tarih ve ... sayılı Kayseri Bilirkişilik Bölge Kurulu kararı ile bu karara karşı yapılan itirazın reddine dair ... tarih ve ... sayılı kararın iptali istenilmiştir.
 
 …
@@ -33,11 +35,15 @@ Dava konusu işlemin iptaline ilişkin ... İdare Mahkemesi kararına yönelik o
 
 ## Danıştay 13. D. 2024/2626 E., 2024/4326 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182552500)
+
 İlk Derece Mahkemesi kararının özeti: ...
 İdare Mahkemesince verilen kararda; dava konusu Seydişehir Kaymakamlığı Milli Emlak Şefliğinin ... tarih ve ... sayılı ihale işleminden sonra ... ada ... parselin ifraz edilerek ... ada ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... parsellere dönüştüğü, davacı kooperatif başkanı A.B. tarafından 13/03/2023 tarihinde Devlet Su İşleri Genel Müdürlüğüne (DSİ) yapılan başvuru ile dere yatağında bulunan hazine arazilerinin satışı sonucunda dere yatağının doldurulması nedeniyle taşkınlar oluştuğu, başvuran A.B.'nin arazisini su basması nedeniyle mağduriyetinin giderilmesinin istenildiği, bunun üzerine DSİ tarafından gereği için davalı idareye; bilgi için davacı kooperatif başkanı A.B.'ye resmi yazı yazıldığı, A.B. tarafından 24/04/2023 tarihli dilekçe ile davalı idareden ... ada ..., ..., ... ve ... ada ...,..., ... sayılı parsellerde tarım alanlarını sulamak için ana hat su borusu geçtiği, olası arıza durumunda bakım yapılabilmesi için malik tarafından engellenmesi göz önünde bulundurularak iş makinası çalışacak şekilde boş bırakılması ve güzergah sınırlarının tespiti yapıldıktan sonra satılan alandan çıkarılmasının talep edildiği, talebin Seydişehir Milli Emlak Şefliğinin
 ... tarih ve ... sayılı işlemiyle reddedildiği, dava açma süresini durdurmayan 24/04/2023 tarihli başvurunun reddine ilişkin işlemin 17/05/2023 tarihinde A.B. tarafından tebellüğ edildiği, bakılan davanın ise 28/07/2023 tarihinde açıldığı, dava konusu ihale işlemine karşı 2577 sayılı İdari Yargılama Usulü Kanunu'nun 20/A maddesi uyarınca 30 gün içerisinde doğrudan dava açılması gerekirken aynı Kanun'un 11. maddesi hükmünün uygulanma olanağı bulunmaması nedeniyle dava açma süresini durdurmayan 24/04/2023 tarihli başvurunun reddine ilişkin işlemin 17/05/2023 tarihinde tebellüğü üzerine 28/07/2023 tarihinde açılan işbu davanın süre aşımı nedeniyle esasının incelenmesine olanak bulunmadığı sonucuna varılmıştır.
 
 ## Danıştay 13. D. 2023/1643 E., 2023/3491 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041645000)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesi'nce verilen kararda; davaya konu ihaleye katılmak için davacının 21/07/2022 tarihinde, müdahil ...
 Kooperatifi'nin ise 19/07/2022 tarihinde başvuruda bulunduğu, daha sonra idarece ihalenin 27/07/2022 tarihinde yapılması kararlaştırılarak buna ilişkin ihaleye davet yazısının 22/07/2022 tarihinde davacı ile ihaleye katılmak isteyen müdahil kooperatife tebliğ edilmek üzere evrak kayıt birimine teslim edildiği, müdahil kooperatifin üniversitenin ... yerleşkesindeki adresini beyan etmesi nedeniyle evrak kayıt birimince tebliğ evrakının (ihaleye davet yazısının) anılan kooperatife 22/07/2022 tarihinde elden tebliğ edildiği, davacının ise Haliliye ilçesindeki bir adresi beyan etmesi ve ... kampüsünün şehir merkezinden 22 km uzakta olması nedeniyle evrak kayıt birimince 22/07/2022 tarihinde tebliğe çıkarılması hâlinde ihale gününden önce davacıya tebliğ edileceği anlaşılan tebliğ evrakının (ihaleye davet yazısının) ihalenin yapılmasından bir gün önce 26/07/2022 tarihinde PTT yoluyla tebliğe gönderilerek 29/07/2022 tarihinde (ihalenin yapılmasından sonra) davacıya tebliğ edildiği, bunun üzerine davacının söz konusu ihaleye katılamadığı, ihaleye katılmakta fiili imkânsızlığın bulunduğu, 2886 sayılı Kanun'un 50. maddesinde belirtildiği üzere belirli bir şekil şartına bağlı olmayan pazarlık
@@ -48,6 +54,8 @@ usulü ile yapılacak ihalelerde teklif almak ve bedel üzerinde anlaşma yapmak
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptali yolundaki ... İdare Mahkemesi'nin ... tarih ve E:... , K:... sayılı temyize konu kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından anılan Mahkeme kararının ONANMASINA …
 
 ## Danıştay 3. D. 2020/2071 E., 2023/853 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956192600)
 
 Bölge İdare Mahkemesi kararının özeti: Davacının, 2012 yılında devre konu ettiği S.S.
 
@@ -65,6 +73,8 @@ Temyize konu Vergi Dava Dairesi kararının ONANMASINA …
 
 ## Danıştay 3. D. 2019/7010 E., 2022/1369 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/757410300)
+
 Dava konusu istem: Davacının murisinin sahibi olduğu kooperatif hissesini devretmek suretiyle elde ettiği değer artış kazancını kayıt ve beyan dışı bıraktığı yönünde tespitler içeren vergi inceleme raporuna dayanılarak adına mirasçı sıfatıyla 2012 yılı için re'sen salınan gelir vergisinin kaldırılması istemine ilişkindir.
 
 …
@@ -77,6 +87,8 @@ dört yıllık sürenin esas alınacağını öngören geçici 71. madde eklenmi
 Temyize konu Vergi Dava Dairesi kararının BOZULMASINA …
 
 ## Danıştay 13. D. 2011/4195 E., 2017/4079 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559128700)
 
 Dava; S. S. ... Nolu Özel Halk Otobüsleri Kooperatifi üyesi olarak …
 
@@ -97,6 +109,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptali yolundaki temyize k
 
 ## Danıştay 10. D. 2007/7999 E., 2010/7648 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18464300)
+
 İl Emniyet Müdürlüğü Özel Güvenlik Komisyonunca davacı kooperatife iki adet silah kadrosunun iptaline ilişkin 5.9.2005 tarih ve …
 
 …
@@ -114,10 +128,14 @@ Temyizen incelenen karar, usul ve hukuka uygun olup, dilekçede ileri sürülen 
 
 ## Danıştay 3. D. 2000/2887 E., 2003/3636 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18156200)
+
 Kurumlar Vergisi Kanununun 7'nci maddesinin 16'nci bendinde kooperatiflere tanınan kurumlar vergisi bağışıklığının koşullarından biri de ortaklar dışındaki kimselerle işlem yapılmaması koşuludur. Kamulaştırma nedeniyle taşınmazın elden çıkarılması olan mülkiyetin kamulaştıran idareye devri, taşınmazı kamulaştırılan kooperatifin belirtilen idare ile işlem yapması olduğuna göre böyle durumlarda bağışıklık koşulunun sürdüğünü düşünmeye olanak yoktur.
 Tapu siciline işlenerek ve tapu sicil müdürü huzurunda devreden ve devralan kurumların temsilcilerinin yaptığı bu işlemin temelinde devralan idarenin İmar Kanunu ve Kamulaştırma Kanununa dayanarak kurduğu kamulaştırma kararının bulunması, bu devirden doğmuşsa kazancın vergilendirilmesine herhangi bir etkisinin olmadığı yasa yapıcı tarafından Gelir Vergisi Kanununda açıkca düzenlendiğinden, davacı kooperatif 8 dönüm arazisinin kamulaştırılması nedeniyle açtığı bedel artırımı davası sonucunda tahsil edilip banka hesabında izlediği ve ortaklara dağıtacağı kamulaştırma bedeli, temerrüt faizi ve mevduat faizinden oluşan tutarla maliyet bedeli arasındaki farktan doğan kazancın, bu işlemin kooperatifin iradesi dışındaki nedenlerle yapıldığı ve 5422 sayılı Yasanın 7'nci maddesinin 16'ncı bendinden dolayı vergilendirilemeyeceği gerekçesiyle verilen vergi mahkemesi kararının bozulması gerektiği görüşüyle karara katılmıyoruz.
 
 ## Danıştay 7. D. 2002/164 E., 2003/556 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18097800)
 
 Davacı şirket hernekadar Yönetim Kurulu Başkanı ...'nun ... Giyim Sanayi ve Dış Ticaret Anonim Şirketinin yönetim kurulu üyeliğinden 1997 yılının Nisan ayında ayrıldığını, dava konusu tebliğin ilgili olduğu dönemlerdeki iade ve mahsup taleplerine uygulanması gerektiğini ileri sürmekte ise de, işleme esas alınan sahte veya muhteviyatı itibariyle yanıltıcı fatura düzenlendiği konusundaki ... gün ve ... sayılı vergi tekniği raporunun adıgeçen yönetim kurulu üyesinin ... Giyim Sanayi ve Dış Ticaret A.Ş.nde görevli olmadığı dönemleri kapsadığını ileri sürmediğinden bu iddia kabul edilir nitelikte bulunmamakla birlikte, sözüedilen raporda esas alınan vergilendirme dönemlerinin ...'nun ...
 
@@ -134,6 +152,8 @@ Ayrıca; Türk Vergi Sisteminde, ihracat işlemlerinde katma değer vergisinin v
 Açıklanan nedenle, davanın reddine …
 
 ## Danıştay 9. D. 1996/4961 E., 1998/282 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17500300)
 
 İstemin Özeti : Yükümlü kooperatif adına, vergi inceleme raporuna dayanılarak 1990/Temmuz dönemi için re'sen salınan kaçakçılık cezalı katma değer vergisinin terkini istemiyle açılan davayı;
 5422 sayılı Kurumlar Vergisi Kanununun 7/16. maddesinde, esas mukavelelerinde sermaye üzerinden kazanç dağıtılmaması, idare meclisi başkan ve üyelerine kazanç üzerinden hisse verilmemesi, ihtiyat akçelerinin ortaklara dağıtılmaması ve münhasıran ortaklarla iş görülmesine dair hükümler bulunması şartı ile kooperetiflerin kurumlar vergisinden muaf olduklarının hükme bağlandığı, dosyanın incelenmesinden, yükümlü kooperatifin ...- lira bedelle iktisap ettiği taşınmazı ifraz ettirerek kooperatif yönetim kurulunun kararı ile kooperatife üye olarak aldığı 83 ortağa ...- lira bedelle sattığı, aradaki ...- liralık kazanç için beyanda bulunmadığı nedeniyle kaçakçılık cezalı katma değer vergisi tarhiyatı yapıldığının anlaşıldığı, muafiyet ve istisnanın, genel rejim gereğince vergi konusuna girmesi gereken bir mükellef grubu veya kazanç unsurunun, belli nedenlere bağlı olarak özel hükümlerle vergi kapsamı dışına çıkarılmasını ifade ettiği, kooperatiflerin, ortaklarının ekonomik gereksinmelerini karşılıklı yardım ve dayanışmayla sağlamak amacı ile kurulan kuruluşlar olduğu, kuruluşu, yapısı ve amacı yönlerinden sermaye şirketlerinden ayrıldığı, kooperatiflerde amacın, kar elde edip ortaklarına
@@ -153,11 +173,15 @@ Temyiz edilen … Vergi Mahkemesinin … tarih ve … sayılı kararında, 2577 
 
 ## Danıştay 3. D. 1986/698 E., 1986/2319 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18118600)
+
 Mükellef kooperatifin ortaklarına konut yapmak amacıyla satın aldığı arsanın elden çıkarılması hali, kooperatif amacının gerçekleşmesi bakımından zorunlu bir işlem niteliğinde olduğundan, bu satışın münhasıran üçüncü şahıslara yapılmış bulunması bu işlemin ortak dışı işlem olarak nitelendirilmesi için yeterli değildir.
 
 Açıklanan sebeple, 5422 sayılı Kurumlar Vergisi Kanununun 7.maddesinin 14.bendinde sözü edilen "münhasıran ortaklarla iş görülme" şartını ihlal etmeyen kooperatif adına 1983 yılındaki arsa satışı sebebiyle elde ettiği ticari kazanç tutarı üzerinden ihtirazı kayıtla verdiği beyannameye istinaden kurumlar vergisi salınmasında isabet görülmediği cihetle temyiz isteminin kabulü ile aksine verilen Vergi Mahkemesi kararının bozulmasına karar verildi.
 
 ## Yargıtay HGK 2025/99 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131868000)
 
 İlk Derece Mahkemesince verilen kararın davacı vekili tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince istinaf başvurusunun kabulü ile İlk Derece Mahkemesi kararının kaldırılarak yeniden esas hakkında hüküm kurulmak suretiyle davanın kabulüne karar verilmiştir.
 
@@ -176,6 +200,8 @@ Kooperatif ortakları bakımından geçerli olan ve öğretide açık kapı ilke
 Kooperatiflerde ortaklık sıfatını kazanan herkesin, açık kapı ilkesi gereğince kooperatiften çıkma hakkı olduğu gibi ana sözleşmede açıkça belirtilmiş olan nedenlerle ortağın çıkarılmasına (ihracına) karar verilmesi de mümkündür. Bir ortağın ortaklık sıfatı, çıkma hakkının kullanılması suretiyle ortağın kendi isteği üzerine ayrılması (1163 sayılı Kanun m. 10), ortağın ölümü (m. 14/I), ortaklık payının başkasına devredilmesi (m. 14/III), ortaklık sıfatının bir görev veya hizmetin yerine getirilmesine bağlı olması hâlinde bu görev veya hizmetin sona ermesi (m. 15), ortağın kooperatif ana sözleşmesinde gösterilen sebeplerle ortaklıktan çıkarılması (m. 16) ve ortağın parasal yükümlülüklerini yerine getirmemesi sebebiyle ihracı (m. 27) hâllerinde sona ermektedir.
 
 ## Yargıtay HGK 2025/72 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131829600)
 
 1\.
 
@@ -196,6 +222,8 @@ Somut olayda, dava konusu edilen taşınmazın daha önce kooperatif hissesi olu
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Kanun’un 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2024/156 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012703900)
 
 4\.
 

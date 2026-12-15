@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/980 E., 2025/2083 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189019000)
+
 Davalı idare tarafından verilen cevapta; %15 ve 1/3 oranlarının belirlenmesi sürecinde kararda sorulduğu şekilde bir çalışma yapılmadığı, ancak sağlık hizmet sunumunda kamu/özel oranının korunması amacıyla kısıtlı insan gücü kaynağı nedeniyle yapılması zorunlu planlama işlemleri ve özel sağlık tesislerinin aksine ülkenin en uç noktalarına dahi kamu kaynakları ile sağlık hizmeti verilmesinin zorunlu olması hususları bir arada düşünüldüğünde ülke genelinde etkin, verimli, dengeli, ulaşılabilir sağlık hizmet sunumunun sağlanması için bu şekilde bir kısıtlama getirilmesinin gerekli olduğu, ameliyathane sayısı, ameliyathane kullanım kapasitesi, kadro dışı geçici çalışan ve kurumsal sözleşme ile çalışmakta olan hekimlerin de göz önünde bulundurulup bulundurulmadığı ile ilgili olarak kararda sorulduğu şekilde bir çalışma yapılmadığının belirtildiği, özel hastane ile yıllık sözleşme imzalamak isteyip de imzalayamayan hekimlerin bulunup bulunmadığına ilişkin olarak da herhangi bir cevap verilmediği, …
 
 …
@@ -40,6 +42,8 @@ Davacı tarafından, dava konusu düzenlemelerin hukuka ve üst hukuk normların
 Açıklanan nedenlerle, davacının temyiz isteminin kısmen kabulü ile, temyize konu Daire kararının, dava konusu Yönetmeliğin 3. maddesi ile değiştirilen Özel Hastaneler Yönetmeliği'nin ek 5. maddesinin birinci fıkrasının (ı) bendinin beşinci cümlesinde yer alan "... ve hastanın bilgileri tedavi olacağı özel hastaneye, Muayene Bilgi Yönetim Sistemi (MBYS) üzerinden Bakanlıkça belirlenen form ile gönderilir." ibaresi yönünden davanın reddine ilişkin kısmının bozulması gerektiği oyuyla …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/978 E., 2025/2082 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189021100)
 
 Davalı idare tarafından verilen cevapta; %15 ve 1/3 oranlarının belirlenmesi sürecinde kararda sorulduğu şekilde bir çalışma yapılmadığı, ancak sağlık hizmet sunumunda kamu/özel oranının korunması amacıyla kısıtlı insan gücü kaynağı nedeniyle yapılması zorunlu planlama işlemleri ve özel sağlık tesislerinin aksine ülkenin en uç noktalarına dahi kamu kaynakları ile sağlık hizmeti verilmesinin zorunlu olması hususları bir arada düşünüldüğünde ülke genelinde etkin, verimli, dengeli, ulaşılabilir sağlık hizmet sunumunun sağlanması için bu şekilde bir kısıtlama getirilmesinin gerekli olduğu, ameliyathane sayısı, ameliyathane kullanım kapasitesi, kadro dışı geçici çalışan ve kurumsal sözleşme ile çalışmakta olan hekimlerin de göz önünde bulundurulup bulundurulmadığı ile ilgili olarak kararda sorulduğu şekilde bir çalışma yapılmadığının belirtildiği, özel hastane ile yıllık sözleşme imzalamak isteyip de imzalayamayan hekimlerin bulunup bulunmadığına ilişkin olarak da herhangi bir cevap verilmediği, …
 
@@ -60,6 +64,8 @@ Açıklanan nedenlerle, davacının temyiz isteminin kısmen kabulü ile, temyiz
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/974 E., 2025/2080 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189005800)
+
 Davalı idare tarafından verilen cevapta; %15 ve 1/3 oranlarının belirlenmesi sürecinde kararda sorulduğu şekilde bir çalışma yapılmadığı, ancak sağlık hizmet sunumunda kamu/özel oranının korunması amacıyla kısıtlı insan gücü kaynağı nedeniyle yapılması zorunlu planlama işlemleri ve özel sağlık tesislerinin aksine ülkenin en uç noktalarına dahi kamu kaynakları ile sağlık hizmeti verilmesinin zorunlu olması hususları bir arada düşünüldüğünde ülke genelinde etkin, verimli, dengeli, ulaşılabilir sağlık hizmet sunumunun sağlanması için bu şekilde bir kısıtlama getirilmesinin gerekli olduğu, ameliyathane sayısı, ameliyathane kullanım kapasitesi, kadro dışı geçici çalışan ve kurumsal sözleşme ile çalışmakta olan hekimlerin de göz önünde bulundurulup bulundurulmadığı ile ilgili olarak kararda sorulduğu şekilde bir çalışma yapılmadığının belirtildiği, özel hastane ile yıllık sözleşme imzalamak isteyip de imzalayamayan hekimlerin bulunup bulunmadığına ilişkin olarak da herhangi bir cevap verilmediği, …
 
 …
@@ -79,6 +85,8 @@ Açıklanan nedenlerle, davacının temyiz isteminin kısmen kabulü ile, temyiz
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/973 E., 2025/2079 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194840100)
+
 Davalı idare tarafından verilen cevapta; %15 ve 1/3 oranlarının belirlenmesi sürecinde kararda sorulduğu şekilde bir çalışma yapılmadığı, ancak sağlık hizmet sunumunda kamu/özel oranının korunması amacıyla kısıtlı insan gücü kaynağı nedeniyle yapılması zorunlu planlama işlemleri ve özel sağlık tesislerinin aksine ülkenin en uç noktalarına dahi kamu kaynakları ile sağlık hizmeti verilmesinin zorunlu olması hususları bir arada düşünüldüğünde ülke genelinde etkin, verimli, dengeli, ulaşılabilir sağlık hizmet sunumunun sağlanması için bu şekilde bir kısıtlama getirilmesinin gerekli olduğu, ameliyathane sayısı, ameliyathane kullanım kapasitesi, kadro dışı geçici çalışan ve kurumsal sözleşme ile çalışmakta olan hekimlerin de göz önünde bulundurulup bulundurulmadığı ile ilgili olarak kararda sorulduğu şekilde bir çalışma yapılmadığının belirtildiği, özel hastane ile yıllık sözleşme imzalamak isteyip de imzalayamayan hekimlerin bulunup bulunmadığına ilişkin olarak da herhangi bir cevap verilmediği, …
 
 …
@@ -93,6 +101,8 @@ Davalı idare tarafından verilen cevapta; %15 ve 1/3 oranlarının belirlenmesi
 Açıklanan nedenlerle, davacının temyiz isteminin kısmen kabulü ile, temyize konu Daire kararının, dava konusu Yönetmeliğin 3. maddesi ile değiştirilen Özel Hastaneler Yönetmeliği'nin ek 5. maddesinin birinci fıkrasının (ı) bendinin beşinci cümlesinde yer alan "... ve hastanın bilgileri tedavi olacağı özel hastaneye, Muayene Bilgi Yönetim Sistemi (MBYS) üzerinden Bakanlıkça belirlenen form ile gönderilir." ibaresi yönünden davanın reddine ilişkin kısmının bozulması gerektiği oyuyla …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/969 E., 2025/2078 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194839800)
 
 Davalı idare tarafından verilen cevapta; %15 ve 1/3 oranlarının belirlenmesi sürecinde kararda sorulduğu şekilde bir çalışma yapılmadığı, ancak sağlık hizmet sunumunda kamu/özel oranının korunması amacıyla kısıtlı insan gücü kaynağı nedeniyle yapılması zorunlu planlama işlemleri ve özel sağlık tesislerinin aksine ülkenin en uç noktalarına dahi kamu kaynakları ile sağlık hizmeti verilmesinin zorunlu olması hususları bir arada düşünüldüğünde ülke genelinde etkin, verimli, dengeli, ulaşılabilir sağlık hizmet sunumunun sağlanması için bu şekilde bir kısıtlama getirilmesinin gerekli olduğu, ameliyathane sayısı, ameliyathane kullanım kapasitesi, kadro dışı geçici çalışan ve kurumsal sözleşme ile çalışmakta olan hekimlerin de göz önünde bulundurulup bulundurulmadığı ile ilgili olarak kararda sorulduğu şekilde bir çalışma yapılmadığının belirtildiği, özel hastane ile yıllık sözleşme imzalamak isteyip de imzalayamayan hekimlerin bulunup bulunmadığına ilişkin olarak da herhangi bir cevap verilmediği, …
 
@@ -109,6 +119,8 @@ Açıklanan nedenlerle, davacının temyiz isteminin kısmen kabulü ile, temyiz
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/964 E., 2025/2076 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194839200)
+
 Davalı idare tarafından verilen cevapta; %15 ve 1/3 oranlarının belirlenmesi sürecinde kararda sorulduğu şekilde bir çalışma yapılmadığı, ancak sağlık hizmet sunumunda kamu/özel oranının korunması amacıyla kısıtlı insan gücü kaynağı nedeniyle yapılması zorunlu planlama işlemleri ve özel sağlık tesislerinin aksine ülkenin en uç noktalarına dahi kamu kaynakları ile sağlık hizmeti verilmesinin zorunlu olması hususları bir arada düşünüldüğünde ülke genelinde etkin, verimli, dengeli, ulaşılabilir sağlık hizmet sunumunun sağlanması için bu şekilde bir kısıtlama getirilmesinin gerekli olduğu, ameliyathane sayısı, ameliyathane kullanım kapasitesi, kadro dışı geçici çalışan ve kurumsal sözleşme ile çalışmakta olan hekimlerin de göz önünde bulundurulup bulundurulmadığı ile ilgili olarak kararda sorulduğu şekilde bir çalışma yapılmadığının belirtildiği, özel hastane ile yıllık sözleşme imzalamak isteyip de imzalayamayan hekimlerin bulunup bulunmadığına ilişkin olarak da herhangi bir cevap verilmediği, …
 
 …
@@ -124,6 +136,8 @@ Açıklanan nedenlerle, davacının temyiz isteminin kısmen kabulü ile, temyiz
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/962 E., 2025/2074 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194838600)
+
 Davalı idare tarafından verilen cevapta; %15 ve 1/3 oranlarının belirlenmesi sürecinde kararda sorulduğu şekilde bir çalışma yapılmadığı, ancak sağlık hizmet sunumunda kamu/özel oranının korunması amacıyla kısıtlı insan gücü kaynağı nedeniyle yapılması zorunlu planlama işlemleri ve özel sağlık tesislerinin aksine ülkenin en uç noktalarına dahi kamu kaynakları ile sağlık hizmeti verilmesinin zorunlu olması hususları bir arada düşünüldüğünde ülke genelinde etkin, verimli, dengeli, ulaşılabilir sağlık hizmet sunumunun sağlanması için bu şekilde bir kısıtlama getirilmesinin gerekli olduğu, ameliyathane sayısı, ameliyathane kullanım kapasitesi, kadro dışı geçici çalışan ve kurumsal sözleşme ile çalışmakta olan hekimlerin de göz önünde bulundurulup bulundurulmadığı ile ilgili olarak kararda sorulduğu şekilde bir çalışma yapılmadığının belirtildiği, özel hastane ile yıllık sözleşme imzalamak isteyip de imzalayamayan hekimlerin bulunup bulunmadığına ilişkin olarak da herhangi bir cevap verilmediği, …
 
 …
@@ -138,6 +152,8 @@ Davalı idare tarafından verilen cevapta; %15 ve 1/3 oranlarının belirlenmesi
 Açıklanan nedenlerle, davacının temyiz isteminin kısmen kabulü ile, temyize konu Daire kararının, dava konusu Yönetmeliğin 3. maddesi ile değiştirilen Özel Hastaneler Yönetmeliği'nin ek 5. maddesinin birinci fıkrasının (ı) bendinin beşinci cümlesinde yer alan "... ve hastanın bilgileri tedavi olacağı özel hastaneye, Muayene Bilgi Yönetim Sistemi (MBYS) üzerinden Bakanlıkça belirlenen form ile gönderilir." ibaresi yönünden davanın reddine ilişkin kısmının bozulması gerektiği oyuyla …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/960 E., 2025/2073 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194510300)
 
 Davalı idare tarafından verilen cevapta; %15 ve 1/3 oranlarının belirlenmesi sürecinde kararda sorulduğu şekilde bir çalışma yapılmadığı, ancak sağlık hizmet sunumunda kamu/özel oranının korunması amacıyla kısıtlı insan gücü kaynağı nedeniyle yapılması zorunlu planlama işlemleri ve özel sağlık tesislerinin aksine ülkenin en uç noktalarına dahi kamu kaynakları ile sağlık hizmeti verilmesinin zorunlu olması hususları bir arada düşünüldüğünde ülke genelinde etkin, verimli, dengeli, ulaşılabilir sağlık hizmet sunumunun sağlanması için bu şekilde bir kısıtlama getirilmesinin gerekli olduğu, ameliyathane sayısı, ameliyathane kullanım kapasitesi, kadro dışı geçici çalışan ve kurumsal sözleşme ile çalışmakta olan hekimlerin de göz önünde bulundurulup bulundurulmadığı ile ilgili olarak kararda sorulduğu şekilde bir çalışma yapılmadığının belirtildiği, özel hastane ile yıllık sözleşme imzalamak isteyip de imzalayamayan hekimlerin bulunup bulunmadığına ilişkin olarak da herhangi bir cevap verilmediği, …
 

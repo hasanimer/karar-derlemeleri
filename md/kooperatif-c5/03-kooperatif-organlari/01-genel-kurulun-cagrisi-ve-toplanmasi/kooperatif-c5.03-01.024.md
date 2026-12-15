@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2020/1082 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579795600)
+
 Dava, kooperatif genel kurul kararının iptali istemine ilişkindir.
 
 …
@@ -35,6 +37,8 @@ Fakat söz konusu yasanın, sadece eşitlik ilkesinden mutlak veya nisbi eşitli
 Uygulamada, kooperatif ile ortak arasındaki anlaşmazlıklarının çoğunluğunun ödemelere ilişkin olduğu görülmektedir. Parasal yükümlülük, kooperatife karşı her türlü akçeli yükümlülüğü ifade etmektedir. Kooperatif amacının gerçekleşebilmesi için üyelerinin yükümlülüklerini yerine getirmesi beklenen bir sonuçtur. Ancak, bu yükümlülüğünün yerine getirtilmesi için alınan kararların, kanuna, ana sözleşme hükümlerine ve iyi niyet esaslarına aykırı olmaması gerekir. Aksi halde, 1163 sayılı Kooperatifler Kanunun 53. maddesi kapsamında genel kurul kararının iptali sonucu doğabilecektir. Somut olayda, davalı kooperatifin almış olduğu genel kurul kararları, genel kurul kararlarının iptaline dair verilen kararlar ve özellikle gecikme zammını ödeyen üyelerin varlığı karşısında, iptali istenen genel kurul gündem maddesinin, yasanın 23. maddesindeki düzenlemeye uygun düşmediği kanaatine varılmıştır.
 
 ## İstanbul BAM 17. HD 2020/792 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/577384000)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesi iddia, savunma, bilirkişi raporu doğrultusunda; davacı kooperatifin 30/04/2011 tarihinde genel kurul kararı ile tasfiyeye girdiği, her ne kadar daha sonra tasfiyeden dönme kararı alınmış ise de TTK'nun 548. maddesi gereğince bu kararın mevcut oyların %60' ının oluru ile alınması gerekiği, 29/06/2014 tarihli tasfiyeden dönme kararının yok hükmünde olduğu, K.K'nun 81. maddesi gereğince davalı borçlunun yalnızca tasfiye masraflarından sorumlu tutulabileceği, takip dosyasındaki alacak kalemlerinin 2012-2013-2014-2015 yıllarına ait aidat alacakları olduğu, davacı kooperatifin kötüniyetine dair delil bulunmadığından bahisle davanın reddine karar verilmiştir.
 
@@ -54,6 +58,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı tarafın istina
 
 ## İstanbul BAM 17. HD 2020/408 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/572933800)
+
 1163 sayılı Kooperatifler Kanununun 53. maddesinde, toplantıda hazır bulunupta kararlara aykırı kalarak keyfiyeti tutanağa geçiren veya oyunu kullanmasına haksız olarak müsaade edilmeyen yahut toplantı çağrısının usulü dairesinde yapılmadığını veyahut gündemin gereği gibi ilan veyahut tebliğ edilmediğini yahutta genel kurul toplantısına katılmaya yetkili olmayan kimselerin karara katılmış olduğunu iddia eden pay sahiplerinin, yönetim kurulunun ve yönetim kurulu üyeleri ile denetim kurulu üyelerinin şahsi sorumluluklarına mucip olduğu takdirde her birinin kanuna, ana sözleşme hükümlerine ve iyiniyet esaslarına aykırı olduğu iddiası ile genel kurul kararları aleyhine toplantıyı kovalayan günden itibaren bir ay içinde mahkemeye başvurabileceği, kararların bozulması ve şartları üst başlığı ile düzenlenmiştir. Yasadaki sürenin hak düşürücü süre olduğu aynı madde metninde ifade edilmiştir. Bu nedenle iptal davalarının bir aylık hak düşürücü süre içerisinde açılıp açılmadığının resen incelenmesi gerekir. Ancak dava dilekçesinde, genel kurulda alınan kararın mutlak butlanla geçersiz ve yok hükmünde olduğu iddia edilmiştir.
 Kooperatif organlarının, hukuki işlem yapma gücüne sahip olmalarına veya işlemle ilgili yasal faaliyetlerine karşın, hukuka aykırı işlem yapmaları da söz konusu olabilmektedir. Kooperatif işleminin hukuka aykırılığı, işlemin ana unsurlarından olabileceği gibi, ikincil unsurlarından da olabilir. Hukuka aykırılık işleme uygulanacak normun niteliğine göre de farklılık gösterebilir. Emredici normdaki aykırılık, sonuçları itibariyle, diğer aykırılıktan ağır olacaktır. Kesin hükümsüzlükte, işlemin ana unsurlarında ve emredici norma aykırılıkta mutlak butlan söz konusudur. Mutlak butlanda ( kesin hükümsüzlük), işlemin, başta Kooperatif Kanunu, Ticaret Kanunu ile ilgili kanunların emredici hükümlerine aykırı olmasıdır. Bu nedenle kooperatifin işlemi, hukuki varlık kazanmamıştır. Mutlak butlanla geçersiz kooperatif işlemi hukuki sonuç doğurmayacaktır. Bu kararlara karşı iptal davalarının bir aylık hak düşürücü süre içerisinde açılmaları zorunlu değildir. Bu nedenle davacıların buna dair taleplerinin incelenmesi uygun görülmüştür. Diğer yandan;
 
@@ -63,6 +69,8 @@ Yine mutlak butlan ile geçersiz olduğu iddiası ise, somut olaydaki alınan ka
 Dosya içerisine ibraz edilmiş olan emsal Yargıtay 23.Hukuk Dairesinin 2014/932 Esas, 2014/4150 Karar ve 29/05/2014 tarihli ilamında; davacı kooperatifin 21/05/2011 tarihli olağan genel kurul toplantısında kooperatif ortak kullanım alanlarının düzenlenmesi ve bu doğrultuda cezalandırmanın öngörüldüğü kararlar alındığı, bu kararlar gereğince yönetim kuruluna yetki ve görev verildiği, genel kurul tarafından yönetim kuruluna devredilen yetki ile site içerisindeki boş alanlara yapılan müdahalelere ilişkin işgal tazminatı niteliğinde olması sebebiyle ana sözleşmede olmasa dahi verilen yetki ile temsil görevi bulunan yönetim kurulu tarafından aykırı kullanımlara cezai işlem uygulanabileceği gerekçesi ile verilen mahkeme kararının onandığı, aynı dairenin 2014/9179 Esas, 2015/4758 Karar ve 19/06/2015 tarihli kararlarınında aynı içerikte olduğu görülmüştür.
 
 ## İstanbul BAM 17. HD 2018/2145 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/456564000)
 
 Davalı vekili cevabında; davayı kabul etmediklerini, davanın zamanaşımına uğradığını, dava konusu dairenin 20/05/2010 tarihinde ... isimli kişiden 107.500,00 TL karşılığı satın alındığını ve bu kişinin oğlu ... ile yapılan 01/05/2010 tarihli harici satış sözleşmesinde ödemenin nasıl yapılacağı, satış tarihine kadar olan tüm borçların satıcıya ait olduğunun kararlaştırıldığını, müvekkilinin bağımsız bölümü davacı kooperatiften satın almadığını, kooperatife üye de olmadığını, bu konuda alınmış bir kararın da bulunmadığını, dava dilekçesine ekli, kooperatifin 22/06/2013 tarihinde yapılan genel kurulunda hazirun cetvelinde bulunan imzanın davalıya ait olmadığını, bu nedenle husumet itirazlarının bulunduğunu, davalının iyi niyetli olarak satın alım tarihinden sonra çevre düzenlemesi, temizlik, kapıcı, elektrik, su gibi giderler için kooperatife katılım payı ödediğini ancak kooperatif tarafından sonradan 35.000,00 TL alacak talebinde bulunulduğunu, bunun neye istinaden talep edildiğini bilmediğini belirterek davanın reddini talep etmiştir.
 
@@ -83,6 +91,8 @@ Alınan bilirkişi raporuna göre, davacı kooperatifin üye kayıt defterinde d
 Bursa 2. Asliye Ticaret Mahkemesinin 03/07/2017 Tarih ve 2016/1238 E. 2017/850 K.sayılı kararınnın KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2018/1899 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/453023900)
 
 Davacı vekili 27.04.2015 tarihli dava dilekçesinde, davacı kooperatifin, 77 nolu ortağı olan davalının, genel kurul kararları doğrultusunda ödenmesi gereken parasal ödemeleri yapmaması nedeniyle, İstanbul ....İcra Müdürlüğünün ... Esas sayılı dosyasında icra takibi başlatıldığını, takibe kötü niyetli ve haksız itiraz ettiğini, davacı kooperatifin ana sözleşmeden doğan edimlerini yerine getirerek konutu davalıya teslim edip tapusunu adına tescil ettirdiğini, buna rağmen davalının kooperatif ortaklığından kaynaklanan genel kurul kararları ile saptanmış parasal ödemeleri yerine getirmediğini iddia ederek, icra takibine karşı yapılan İtirazın iptali ile takibin devamına, %20’den az olmamak üzere icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -106,6 +116,8 @@ Mahkemece, bilirkişi raporlarına göre davanın reddine karar verilmiştir.
 
 ## İstanbul BAM 17. HD 2018/1583 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/441781900)
+
 Davacı vekili, 05.02.2007 tarihli dava dilekçesinde, müvekkilinin davalı kooperatife üye olduğunu, ... nolu dairelerin sahibi bulunduğunu, inşaatların sona erip bağımsız bölümlerin sahiplerine teslim edildiğini, davalı kooperatifin kat irtifakı kurup , üyelerin bir kısmına tapuda tescil işlemleri yapılarak bağımsız bölüm tapularının kendisine verildiğini, müvekkilinin davalı kooperatife olan tüm borçlarını eksiksiz ödemesine rağmen sahibi olduğu dairelerin tapuda adına tescil edilmediğini ,ihtarnameler ve şifahi görüşmelerin sonuç vermediğini iddia ederek, kooperatifte müvekkilinin sahibi olduğu ... nolu dairelerin tapuda müvekkili adına tesciline ve bağımsız bölüm tapularının verilmesine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -125,6 +137,8 @@ Dava, kooperatif üyesinin kooperatife karşı açmış olduğu tapu iptal ve te
 23.09.2009 tarihinde keşfen bilirkişi incelemesi yaptırılmış, 11.11.2009 tarihli ikinci ek bilirkişi raporunda, ...nolu dairenin ... no’lu bağımsız bölüm olduğu, bu dairede halen davacının kardeşinin oturduğu, ...no’lu dairenin 4....no’lu bağımsız bölüm olduğu, davacının çalışanının oturduğu , davalı kooperatifin 2002 yılından sonra genel kurul yapmaması sebebi ile organsız kaldığı konusundaki görüşlerinin K.K 57 ve T.T.K 435. maddelerine dayandığını , yönetim kurulu yetkilerinin sadece zorunlu işlerle sınırlı olduğu ,kısıtlı bir yetki olduğu ,genel kurulu toplantıya çağırarak yasal organların oluşturulmasını sağlamakla görevli olduğu, sonuç olarak davacının dava konusu tescil taleplerinin haklı bulunacağı belirtilmiştir.
 
 ## İstanbul BAM 17. HD 2018/354 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395160200)
 
 Davacı vekili 09.07.2013 tarihli dava dilekçesinde, müvekkilinin davalı kooperatifin 15 numaralı üyesi olduğunu, bu üyelik karşılığında kooperatifin yapılacak inşaatlarında, 2. Blokta 1.
 

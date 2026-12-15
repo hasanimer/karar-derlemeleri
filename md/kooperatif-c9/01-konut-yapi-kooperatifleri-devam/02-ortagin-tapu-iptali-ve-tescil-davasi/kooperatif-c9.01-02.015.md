@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2025/725 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160396600)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece ''...Davalı ... Kooperatifi Birliği hakkında dava açılmış ise de dava konusu bağımsız bölüm diğer davalı kooperatife devredildiğinden bu davalı yönünden davanın husumetten reddine karar vermek gerekmiştir Davalı ...
 
 …
@@ -41,6 +43,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davalı ... vekilinin i
 
 ## İstanbul BAM 45. HD 2025/458 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136977600)
+
 Böyle bir temsilci atamadıkları takdirde, şirketçe söz konusu payın maliklerinden birine yapılacak tebligat tümü hakkında geçerli olur." hükümleri yer almaktadır. Her ortağın en az bir pay alması zorunlu olmakla birlikte, bir paya birden fazla şahsın sahip olması da mümkündür. Bu halde sermaye payı kooperatife karşı bölünemeyeceğinden hissedarlar kooperatife karşı haklarını aralarında seçecekleri ortak bir temsilci aracılığıyla kullanabileceklerdir. Müştereken bir temsilci tayin etmedikleri takdirde kooperatifçe bunlardan birine yapılacak tebliğ hepsi hakkında geçerli olacaktır (KK m.98, TTK m.447/1) (Kooperatifler Hukuku, ..., sayfa 378).Yargıtay 6. Hukuk Dairesi'nin 24/01/2023 tarihli 2021/5488 E. 2023/216 K sayılı kararında; "...1163 sayılı Kooperatifler Kanunu'nun 18. ve 19. maddesi hükümlerine göre her ortağın en az bir ortaklık payı olması gerekir ve bu ortaklık hakkı bölünemez. Birden fazla kişinin aynı pay için hisseli ortak olması mümkün değildir. Kooperatif yönetim kurulu kararıyla bir ortaklığa birden fazla kişinin hisseli olarak kaydedilmesi ve hisseli ortak olarak tespit ve tescil edilmesi kooperatif bakımından hüküm ifade etmez.
 Hisseli ortaklık ancak taraflar arasında hüküm ve sonuç doğurur. Bu nedenle Mahkemece; 157 numaralı ortak A.A. dışındaki davacıların bir ortaklık üzerinde hisse oranlarına göre üyeliğinin tespitine karar verilmesi, usul ve yasaya aykırı görülmüştür." Yargıtay Hukuk Genel Kurulu'nun 30/05/2018 tarihli 2017/23-2539 E. 2018/1149 K. sayılı kararında; "...Dava; davalının kooperatif ortaklığının iptali ile davacının kooperatif ortağı olarak kaydedilmesi ve kooperatif ortaklığına tahsis edilen taşınmazın tapu kaydının iptali ile davacı adına tescili istemine ilişkindir. ...Direnme yoluyla Hukuk Genel Kurulu önüne gelen uyuşmazlık: kooperatif ortaklığının iptali ve buna bağlı olarak tapu iptali ve tescil istemli davada; çoğun içinde az da vardır kuralı gereği tespit kararı verilmesinin taleple bağlılık kuralına aykırılık oluşturup oluşturmayacağı; burada varılacak sonuca göre tespit kararı verilip verilemeyeceği noktalarında toplanmaktadır.
 
@@ -50,6 +54,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere,1-Davacı vekilinin istin
 
 ## İstanbul BAM 44. HD 2025/394 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137525200)
+
 Aynı şekilde SMK m.26/I-a) hükmü de SMK m.9/I'de belirtilen hallerin bir iptal sebebi olduğunu ortaya koymaktadır.SMK madde 9'da marka kullanılmama sebebiyle iptali edilebilmesi için haklı bir sebep olmaksızın tescil edildiği mal ve hizmetler bakımından tescil tarihinden itibaren 5 yıl boyunca Türkiye'de ciddi biçimde kullanılmamış veya kullanımına beş yıl ara verilmiş olması gerektiği düzenlenmiştir.Ciddi biçimde kullanımdan bahsedebilmek için en öncelikli kriter markanın kullanım yoğunluğu ve markadan elde edilen ekonomik yarardır. Markanın sadece birkaç defa ambalajlara basılması veya az sayıda bastırılan broşürlerde kullanılması gibi kullanım süresi ve etkisi sınırlı, hatta göstermelik denebilecek kullanımlar SMK md.9 anlamında ciddi kullanım teşkil etmez. Markanın ciddi kullanımı belirlenirken markanın kullanım şekli, kapsamı, süresi gibi objektif kriterlerden hareket edilmelidir. Marka sahibi markasını aynı mal veya hizmeti üreten teşebbüslerin oluşturduğu piyasada farklı bir yer edinmek veya yeni bir mal veya hizmet piyasası oluşturmak biçimde kullanmışsa ciddi bir kullanımdan söz edilebilir. SMK 26/4 maddesi gereğince;
 "İptal talebinde bulunulacağı düşünülerek kullanım gerçekleşmişse, talebin Kuruma sunulmasından önceki üç ay içinde gerçekleşen kullanım dikkate alınmaz" hükmü düzenlenmiştir.Davalı tarafından sunulan 31/07/2018 tarihli lisans sözleşmesinde, lisans verenin ...Sigorta Anonim Şirketi, lisans alanın TKK Türkiye Kredi Kooperatifleri Merkez Birliği olduğu, lisansa konu markanın ise davalı adına tescilli ... nolu “...” markası olduğu, lisans sözleşme bedelinin 100.00 TL olduğu, lisansın inhisari lisans olmadığı , lisans verenin bu markayı kendisinin de kullanabileceği yönünde 7. Madde de açık düzenleme bulunduğu görülmüştür. Sonradan düzenlenen bila tarihli taahhütnamede ise, marka sahibinin, 31/07/2018 tarihli sözleşmede öngörülen inhisarı nitelikte olmayan lisans hakları sözleşme süresi boyunca Türkiye Tarım Kredi Kooperatifleri Merkez Birliği haricinde herhangi bir üçüncü gerçek veya tüzel kişiye kullandırmayacağı, devir lisans veya kullandırma sözleşmesine konu edilmeyeceğinin belirtildiği görülmüştür.Davalı tarafından davacı davacı ...
 
@@ -58,6 +64,8 @@ Aynı şekilde SMK m.26/I-a) hükmü de SMK m.9/I'de belirtilen hallerin bir ipt
 HÜKÜM:Gerekçesi yukarıda açıklandığı üzere;1- Davalı vekilinin istinaf isteminin sair istinaf sebepleri incelenmeksizin KABULÜ ile;2- İstanbul 1. Fikrî Ve Sınaî Haklar Hukuk Mahkemesi'nin 01/06/2022 tarih, 2020/160 E. 2022/97 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a-6. maddesi gereğince KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2025/352 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117447900)
 
 Kooperatifler aidat toplayarak inşaatlarını yapar ve amaçlarını gerçekleştirir. Ayrıca kooperatiflerde eşitlik ilkesi geçerlidir. Kooperatiften bağımsız bölüm alınması aidat ödenmesine engel değildir. Davacı kooperatif inşaatlarının devam ediyor olması nazara alındığında kooperatifin aidat toplaması olağandır. Daha önceki genel kurulda alınan kesin maliyet ile ilgili kararın iptal edilmiş olması da aidat toplamaya engel teşkil etmez.( Yargıtay 23 HD 2016/7545 Esas 2019/5329 Karar) Kooperatif üyesinin bağımsız bölüm talep hakkı zamanaşımına uğramaz. Bununla birlikte Kooperatif tarafından bunun karşılığında talep edilecek olan inşaat gideri olarak talep edilen aidata da zamanaşımı işlemesi mümkün değildir.( Yargıtay 23. Hukuk Dairesi 2017/391 Esas 2020/1615 Karar)
 
@@ -71,6 +79,8 @@ HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin i
 
 ## Ankara BAM 24. HD 2025/258 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123774000)
+
 Dava, davalı kooperatif tarafından davacıya yapılan taşınmaz devrinin gerçekleşmemesi nedeniyle taşınmaz bedeli ve yapılan masrafların tahsili istemine ilişkindir.
 
 …
@@ -78,6 +88,8 @@ Dava, davalı kooperatif tarafından davacıya yapılan taşınmaz devrinin ger�
 Somut olayda; davalı kooperatif yönetim kurulunun 07/01/2018 tarihli kararıyla dava konusu dairenin davacıya satılmasına karar verildiği, davacı tarafından satış bedeline yönelik ödeme dekontları ibraz edildiği, taşınmazın devredilmemesi nedeniyle ilk olarak tapu iptali tescil talep edildiği, daha sonra talepten vazgeçilerek sebepsiz zenginleşme hükümleri kapsamında denkleştirici adalet ilkesine göre bedelin tahsilinin istenildiği görülmektedir.
 
 ## İstanbul BAM 17. HD 2025/188 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118548000)
 
 C blok (11), (12) numaralı dairelerin her birinin değerinin 218.000,00 TL olduğu belirtilmiştir.Mahkemenin 10/03/2016 tarihli celse ara kararı ile eksik harcın tamamlanmasına karar verilmesi üzerine davacı kooperatif vekilinin 20/05/2016 tarihli makbuz ile 45.016,29 TL tamamlama harcı yatırdığı anlaşılmıştır.Ayrıca Mahkemece uyuşmazlık ile ilgili hesap ve harita mühendisi bilirkişiden ayrı ayrı rapor alınmıştır.Somut uyuşmazlıkta, davalı yüklenici ... ile İstanbul ili, Sancaktepe ilçesi,... Mevkii, ... ada, ... parselde (eski ... parsel) bulunan arsanın maliki ... arasında Kadıköy ... Noterliğinin 03/07/1997 tarihli düzenleme şeklinde gayrimenkul satış vaadi ve kat karşılığı inşaat sözleşmesi düzenlenmiştir. Arsa maliki ...'nin Kartal ... Noterliğinde düzenlenen 26/02/1998 tarihli muvafakatine isitnaden davalı yüklenici ... bu sözleşme uyarınca tarafına bırakılan 59/100 payın, 52/100 payını Kartal ... Noterliğinde düzenlenen 22/04/1998 tarihli; bakiye 7/100 payını ise Kadıköy ... Noterliğinde düzenlenen 17/05/2001 tarihli devir ve temlik sözleşmesiyle davacı kooperatife devretmiştir. Gayrimenkulün 100 hisse itibariyle 41/100 hissesi ise arsa sahibi ... uhdesinde bırakılmıştır.
 Bu şekilde davacı kooperatif 03/07/1997 tarihli sözleşmenin yüklenicisi konumuna gelmiş olup yüklenici sıfatıyla inşaatların yapımına başlamıştır. 17/02/2000 tarihinde, ... maliki olduğu arsanın (100 hisse itibar edilerek) 75/100 hissesini üzerinde bırakarak 25/100 hissesini davalı ...'ye 5.000.000.000 TL bedelle sattığı, ...'un ise 19/100 hisseyi üzerinde bırakıp 6/100 hisseyi ...'e 1.000.000.000 TL bedelle sattığı, 05/07/2000 tarihinde, ...'in, adına kayıtlı 6/100 hisseyi (102/1700 hisse itibar edilerek) 40/1700 hissesini üzerinde bırakıp geri kalan 62/1700 hissesini ...'ye sattığı, sonuç olarak taşınmazın 1275/1700 hissesinin ...; 385/1700 hissesinin ...;
@@ -105,6 +117,8 @@ Kural olarak, arsa malikleri ile kooperatif arasında yapılan sözleşmede (Ant
 
 ## Kayseri BAM 6. HD 2024/2007 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076229600)
+
 Davalı vekilinin cevap dilekçesinden özetle; Davacı tarafça açılan haksız ve hukuka aykırı davayı kabul etmediklerini ve reddini talep ettiklerihi, davacının kooperatifin kuruluşundan itibaren davalıdan talepte bulunduğunu üye olduğu taıhıin esas alınmadığını, 10.06.2022 tarihli 7410 sayılı yasa ile Kooperatifler Kanunu'na geçici 11. madde eklendiğini ve söz konusu maddede; inşaatların etaplar halinde yapılarak teslim edilmesi, terkin edilmemiş olması, yapımı tamamlanan etapta bağımsız bölüm malikine koopergtifçe tahakkuk ettirilen bedelin ödenmiş olması, kooperatif tarafından üyeye konutun tapusunun verilmiş olması şartlarının birlikte sağlanması halinde, konutun tapu devrinin yapılmasından sonraki dönemler için yönetim giderleri hariç herhangi bir bedel istenemeyeceginin hüküm altına alındığını, söz konusu maddeye göre davacının yasa gereği alacak talep etmesinin mümkün olmadığını; ayrıca davacı talebinin zaman aşımına uğradığını belirterek davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -125,6 +139,8 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 14/06/2024 tari
 
 ## Ankara BAM 21. HD 2024/1650 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116877600)
+
 Davacı vekilince 17/02/2022 tarihli duruşmada, mevcut davada patent aldıkları ismin korunmasını değil, davalı ile olan isim benzerliğine yönelik haklarının korunmasını talep ettiklerini belirtmiştir.
 
 …
@@ -142,6 +158,8 @@ olduğu, "..." ibaresi dışındaki ünvanda yasaya aykırılık bulunmadığı,
 
 ## İstanbul BAM 45. HD 2024/1551 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096270800)
+
 Bu nedenle ve 8 nolu kararın alınması ile ilgili tutanaktaki anlatım, tutanağa geçen eski yöneticilere ilişkin listenin 2. kez seçilemeyeceğine dair bakanlık temsilcilerinin seçime ilişkin zapta geçen beyanları nazara alındığında" tedbir talebinin kabulü ile ...ni 26/05/2024 tarihli olağan genel kurul toplantısında alınan 8 nolu kararın uygulamasının durdurulmasına, konunun niteliği gereği teminat alınmasına gerek bulunmadığına karar verilmiştir.Verilen karara davalı tarafça itiraz edilmesi üzerine mahkemece duruşma açılarak 06/09/2024 tarihli karar ile "...Genel kurul kararlarında toplantıya katılanların sayısı belirlendikten sonra kararın oylanmasına kadar toplantıyı terk edenlerin sayısının açıkça yazılması gerektiği, kararın oylanmasında da olumlu oy kullananların, olumsuz oy kullananların, çekimserlerin mutlaka yazılıp muhalefet şerhlerinin de karar altında yazılması gerektiği, bu düzenlemenin emredici düzenleme olduğu, iptali istenen genel kurul tutanağında bu emredici hükme itibaren edilmediği, bu hususta bakanlık temsilcilerinin uyarı ve görüşlerinin de mevcut bulunduğu kanaatiyle mahkememizce tedbir kararı verilmiş ise de, tedbir kararından sonra kooperatifin yeni seçilen
 yönetim kuruluyla ticaret sicili arasında da bir anlaşmazlığın çıktığı, ticaret sicil müdürlüğü tarafından da mahkememizin tedbir kararına benzer tespitlerle, genel kurul kararının tescilini gerçekleştirmedikleri; bunun üzerine İstanbul 20.Asliye Ticaret Mahkemesinin 2024/386 Esas sayılı dosyasında İstanbul Ticaret Sicil Müdürlüğü aleyhine tescile zorlayıcı dava açıldığı; mahkemece toplantı ve karar nisapları da incelenmek suretiyle davanın kabul edilip tescile karar verildiği; her ne kadar bu karar henüz kesinleşmemiş ise de artık mahkememizin ihtiyati tedbir kararına konu olan hususun esasa ilişkin bir davada incelenip karara bağlandığı, o karar kesinleşirse bir mahkeme kararıyla ticaret siciline tescilin yapılacağı, ancak mahkememizce ihtiyati tedbir kararı kaldırılmazsa bu kez o mahkemece verilen esasa ilişkin kararın mahkememizce verilen tedbir kararıyla engellenmesi gibi bir durum ortaya çıkacağı; esasa ilişkin hükmün bir başka mahkemenin aynı husustaki tedbir kararıyla engellenmesi mümkün olamayacağından; ve zaten İstanbul 20.Asliye Ticaret Mahkemesi kararın yargı yoluyla kaldırılması halinde ticaret sicil memurluğunca genel kurul kararı tescil edilmeyeceği "gerekçesiyle
 mahkemenin 26/05/2024 tarihli kooperatif genel kurulunun 8 nolu kararının yürütülmesinin durdurulmasına dair verilen 12/07/2024 tarihli ihtiyati tedbir kararının kaldırılmasına karar verilmiştir.Verilen karara karşı davacı vekilince dava dilekçesindeki nedenler tekrarlanarak istinaf yasa yoluna başvurulmuştur.Uyuşmazlık; davalı kooperatifin 26/05/2024 tarihli kooperatif genel kurulda alınan 8 nolu kararın uygulanmasın önlenmesi amacıyla ihtiyati tedbir verilmesine ilişkindir.TTK'nun 449.
@@ -151,6 +169,8 @@ mahkemenin 26/05/2024 tarihli kooperatif genel kurulunun 8 nolu kararının yür
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2024/1320 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082128000)
 
 DAİRE KARARI: Dairemizin 06/04/2022 tarih 2020/736 E. 2022/423 K. Sayılı ilamı ile; "Mahkeme kararında ifade edildiği, davacının davalı kooperatife üyelik başvurusu bulunmadığı gibi, kooperatifte herhangi bir kaydı da bulunmadığı, davacıya taşınmaz satışı ve tahsisi yapılmadığı, dosyaya sunulan noterlikçe resen düzenlenen taşınmaz satış vaadi sözleşmesinde satış vaadininde bulunanın davalı ... olduğu, söz konusu taşınmazın kooperatif ile bir ilgisi bulunmadığı, davacı tarafından davalı kooperatife ödeme yapıldığına ilişkin olarak sunulan makbuz ve dekontların davalı kooperatif kayıtlarında yer almadığı, tahsilat makbuzlarında hiç bir kayıt bulunmadığı, davacı tarafça yatırılmış aidat olmadığı, kooperatif genel kurul hazirun cetvellerinde davacının ismi geçmediği, incelenen kooperatif kayıtları ile yapılan bilirkişi incelemesinden anlaşılmıştır. Bu nedenle davacının, açık yada örtülü davalı kooperatifin üyesi olduğunu ispat edemediği gerekçesiyle kooperatif üyeliğinden kaynaklı tapu iptal tescil olmadığı takdirde taşınmazın rayiç bedelinin tazmini talebinin reddine karar verilmesinde bir isabetsizlik yoktur.
 Ancak, davacı vekili, müvekkilinin, dönemin kooperatif yetkilisi ...'ya bir takım ödemeler yaptığını, şirket kaşesi altında davalı tarafça senet ve makbuzlar düzenlendiğini, imza incelemesi yapılmasını talep etmiştir. Dosyaya sunulan tahsilat makbuzları ile kooperatife ait 1993-1994 yıllarına ait tahsilat makbuzları bilirkişi heyetince tek tek incelenmiş olup bu tarihlerde davacı adına hiçbir ödeme makbuzuna rastlanmadığı, davacının dosyaya sunduğu ödeme makbuzları ile kooperatif makbuzları karşılaştırıldığında;

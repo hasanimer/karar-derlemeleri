@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 20. HD 2024/637 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019977600)
+
 Davacı vekili istinaf başvuru dilekçesinde özetle; yerel mahkeme kararının usul ve yasaya aykırı olduğunu, alacaklı ... Kooperatifi tarafından ... aleyhinde, Kooperatife ait ... ... ada, ... Parsel sayılı taşınmazda inşa edilmiş binalardan (4) nolu bağımsız bölüm bina ve kooperatif giderleri ile diğer maliyet hesaplarından (4) nolu bina payına isabet Kooperatif Alacaklarının tahsili konusunda Bodrum 1.
 
 …
@@ -38,6 +40,8 @@ Davacı vekilinin Muğla Asliye Ticaret Mahkemesi'nin 2023/657 Esas - 2023/521 K
 
 ## İstanbul BAM 43. HD 2024/184 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011005400)
+
 01.01.2017 tarihinde yürürlüğe giren Ticari İşlemlerde Taşınır Rehni Kanunu’nun 2.maddesinde rehin hakkının, taşınır varlığın türünden, rehin verenin veya rehin alacaklısının durumundan, rehinle güvence altına alınan borcun niteliğinden veya tarafların onu rehin hakkı olarak adlandırmasından bağımsız olarak bir borcun ödenmesini veya ifa edilmesini güvence altına almak amacıyla rehinli alacağın devrinde devredenin 11/1/2011 tarihli ve 6098 sayılı Türk Borçlar Kanununun 189. maddesinde belirtilen hakları da dâhil olmak üzere, taşınır varlık üzerinde zilyetliğin devrine gerek olmaksızın sicile tescil ile tesis edilen sınırlı ayni hakkı ifade edeceği belirtilmiştir.İstisnai bir teminat türü olarak teslim şartı aranmadan kurulan ticari işletme rehni, bir taşınır rehni türü olup, asıl alacağa bağlı fer'i nitelikte bir haktır.
 Bu nedenle rehin hakkının alacağı temlik alana devri mümkündür.Mülga olan 1447 sayılı Ticari İşletme Rehni Kanununun 2/1 maddesi "Ticari işletme rehni sözleşmesi, tüzel kişiliği haiz ve sermaye şirketi olarak kurulmuş kredi müesseseleri, kredili satış yapan gerçek ve tüzel kişiliği haiz müesseseler ve kooperatifler ile ticari işletmenin maliki bulunan gerçek ve tüzel kişiler arasında yapılır." hükmü, rehnin kuruluş aşamasına ilişkin bir sınırlama olup, rehin hakkının tesisinden sonra rehnin alacaklı tarafında gerçekleşecek değişiklik halinde uygulanacak bir düzenleme değildir. (Bu yönde Yargıtay 11.HDnin 2014/6489 -2014/ 16049 Esas ve Karar sayılı kararı) 01.01.2017 tarihinde yürürlüğe giren Ticari İşlemlerde Taşınır Rehni Kanunu’nda ise rehin hakkının devri halinde devralana yönelik sınırlayıcı bir düzenleme bulunmamaktadır. Dava dışı ... Anonim Şirketi, ...Anonim Şirketi ve ... Anonim Şirketi ile dava dışı ... arasında kurulan ticari işletme rehinlerine ilişkin noter evrakları dosya içerisinde bulunmamaktadır.
 Mahkemece öncelikle ticari işletme rehinlerine ilişkin belgeler dosyaya kazandırılarak, rehin hakkının devredildiği tarih itibariyle yürürlükte olan mevzuat hükümlerine göre değerlendirme yapılması gerekir. Diğer yandan davacı vekili 27.09.2023-03.10.2023-04.10.2023 tarihli dilekçelerinde ... Tic. A.Ş ...Tic. A.Ş. ve ... Tic.
@@ -48,6 +52,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusu
 
 ## İstanbul BAM 14. HD 2023/1667 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/957538700)
+
 Hukuk Dairesinin 2017/2061 Esas, 2018/299 Karar ve 07.02.2018 tarihli ilamı ile davacı ile davalı arasında doğrudan alacak borç ilişkisi bulunmadığı, davacının alacaklı olduğu dava dışı şirketler ile davalı şirket arasındaki organik bağın ispat edilip alacağın davalı şirketler aleyhine ilama bağlandıktan sonra iflas talebinde bulunulabileceği gerekçesiyle davanın reddine dair verilen kararın onandığı, davalı şirket ve dava dışı şirketler tarafından 01.12.2017 tarihinde çok sayıda gerçek kişi ve şirketler hakkında tacir veya şirket yöneticileriyle kooperatif yöneticiliğinin dolandırıcılığı, resmi belgede sahtecilik, hileli iflas vb suçlamalar ile şikayette bulunulduğu, şikayet sonucunda İstanbul Anadolu Cumhuriyet Başsavcılığının 2014/140512 soruşturma dosyasında 01.12.2017 tarihinde kovuşturmaya yer olmadığına karar verildiği, karar sonucunda müşteki şüpheli ... tarafından, müşteki şüpheli ... hakkında soruşturma yapılmışsa da Anayasanın 36.maddesinde belirtilen hak arama hürriyeti ve gerek Anayasa'da gerekse de TCK ve CMK'da karşılığı bulan şikayet hakkına göre unsurları oluşmadığından şüpheli ... hakkında suçtan dolayı kovuşturmaya yer olmadığına karar verildiği, davalı şirket
 temsilcisi ... tarafından davacı şirket temsilcilerinin şüpheli olarak yer aldığı, hileli iflas iddiası ile 31.08.2015 tarihinde şikayette bulunduğu, şikayetinde şüphelilere ait ... AŞ aleyhine İstanbul Anadolu 1. Asliye Ticaret Mahkemesinin 2015/911 Esas sayılı dosyasında iflas davası açtıklarını, dava devam ederken şüphelilerin şirketlerine ait 82 adet tırın 3. kişilere satmak suretiyle mal kaçırdıkları, hileli iflas suçunu işlediklerini beyan ettiği, iflas davasının reddine karar verildiği, iflas kararı bulunmadığı gerekçesiyle kamu adına kovuşturmaya yer olmadığına karar verildiği, davalı şirketin İstanbul ... İcra Müdürlüğünün ... Esas sayılı dosyasında, kambiyo senetlerine özgü davacı şirket hakkında başlatmış olduğu takibe davacı şirketin itirazı üzerine İstanbul 17.
 
@@ -56,6 +62,8 @@ temsilcisi ... tarafından davacı şirket temsilcilerinin şüpheli olarak yer 
 KARAR: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 45. HD 2023/1579 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/959943000)
 
 Somut dosyada 66 adet işyerinin satışının genel kurulda alınan karara istinaden belirlenen bedeller dahilinde yapıldığı açıklanarak, bu istem yönünden red kararı verilmiş ise de emsal kararda açıklandığı gibi yönetim kurulunun gerek kooperatifin amaçlarının gerçekleşmesi gerekse ortakların çıkarlarının korunması için işleri titizlikle ve en iyi şekilde yürütmekle görevli olduğu, bu nedenle söz konusu taşınmazların rayiç bedellerini belirleyerek o miktarlar üzerinden satışın gerçekleştirilmesi gerektiği, genel kurul kararında belirtilen asgari satış bedeli üzerinden satış yapılmasının yönetim kurulunun bu yükümlülüğünü ortadan kaldırmadığı anlaşılmaktadır. Dosya kapsamında yer alan bilirkişi raporlarında taşınmazların satış tarihi itibariyle değerleri denetime elverişli olacak şekilde tespit edilmemiştir.
 Bu durumda mahkemece yeni bir bilirkişi heyeti oluşturularak, taşınmazın gerçek m²'leri ile satış tarihindeki rayiç değerinin tespit edilmesi, dosya kapsamında alınan diğer raporlarda, davacı tarafça sunulan gayrimenkul değerleme raporlarında yer verilen tespitler değerlendirilerek ayrıca taraf vekillerinin dosya kapsamında alınan bilirkişi raporlarına karşı sunmuş oldukları itirazları tek tek incelenerek denetime elverişli rapor alınması ve sonucuna göre bir karar verilmesi gerekmektedir.Diğer bir husus ise davacı vekilinin ıslah dilekçesi ile dava konusu talebini sosyal tesislerdeki işyeri satışları nedeniyle 10.157.025,72 TL ve matrah artırımı nedeniyle 77.430,13 TL olmak üzere toplam 10.234.455,85 TL olarak belirlemiş ve sınırlandırmış olmasıdır.6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 33. maddesinde yer alan "Hâkim, Türk hukukunu resen uygular." ilkesi uyarınca maddi olayları açıklamak taraflara, ileri sürülen olayları hukuken nitelemek ve uygulanacak kanun hükümlerini tespit etmek ve uygulamak hakime ait bir görevdir.
@@ -69,6 +77,8 @@ Nitekim dava açıldığında davacının talebi maddi hukukta karşılığa sah
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Asıl dava yönünden;a-Davacı vekilinin, davalılar ..., ... ve ... vekilinin, davalı ... vekilinin, davalı ... vekilinin istinaf başvurusunun KABULÜ ile Bakırköy 1. Asliye Ticaret Mahkemesinin 2014/652 E. 2019/798 K. Sayılı ve 11/07/2019 karar tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca asıl dava yönünden KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2023/1071 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915543900)
 
 Bu durumda, dava konusu çeklerdeki imzaların davacı tarafça inkar edilmemiş olmasına, keşideci konumunda olan davacının dava konusu çekler nedeniyle davalıya herhangi bir borcunun bulunmadığını senetle ispatlayamamış olmasına, davalı hakkında suç işlemek amacıyla örgüt kurma, resmi belgede sahtecilik, birden fazla kişi ile birlikte tehdit, dolandırıcılık, bedelsiz senedi kullanma, güveni kötüye kullanma, tacir veya şirket yöneticileri ile kooperatif yöneticilerinin dolandırıcılığı, başkasının bir malın teslimi veya malın alınmasına karşı koymamaya mecbur kılmak suretiyle yağma suçuna teşebbüs suçlarından kovuşturmaya yer olmadığı kararı verilmiş olmasına göre, ilk derece mahkemesince davanın reddine karar verilmesinde usul ve yasaya aykırılık bulunmamaktadır. Davacı vekilinin istinaf sebepleri yerinde değildir.
 
@@ -93,6 +103,8 @@ Davaya Antalya 3. Asliye Ticaret Mahkemesi’nce bakılması gerektiği halde da
 
 ## İstanbul BAM 45. HD 2023/259 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881606900)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " ...Davalıların yöneticisi olarak bulundukları döneme ilişkin ...'un kooperatife borç verme ve çeklerle geri tahsil etme şeklindeki usulsüz muhasebe işlemleri yaptığı, davalıların 26/06/2012-16/09/2014 tarihleri arasında dava dışı kooperatifin yönetim kurulu üyeliklerini yaptıkları sabit olup yönetim kurulu üyeleri olarak 03/09/2014 tarih 16 sayılı yönetim kurulu kararında 2 nolu karar ile kooperatif vadeli borçlarının günü gelmesi, nakit sıkışıklığı ödeme güçlüğü sebebiyle davalı yönetim kurulu başkanından borç para alınması, alınacak borcun kooperatifin çekleriyle geri ödenmesine oy birliğiyle karar verildiği görülmüş, yine incelenen defter ve kayıtlara yönetim kurulu başkanı ...'un kooperatife borç nakit para ve bankaya yaptığı havalelerle alacaklandığı, kooperatifi müşteri çekleriyle borçlandırarak kooperatif muhasebe kayıtlarından da anlaşılacağı üzere dava dışı ... şirketine verilmiş olan çeklerin davalı ... tarafından bankaya para yatırılarak ...'a yatırılına çeklerin davalı tarafından tahsil edildiği, yine kooperatifçe düzenlenen senetlerden dolayı kooperatif yönetim kurulu başkanının alacaklı olduğu, davalı yönetim kurulu başkanının
 banka hesabına yüksek miktarlarda para havale edildiği, kooperatifin yönetim kurulu başkanı aracılığıyla borçlandırıldığı, incelenen kayıtlarda birçok senedin iade edilmesi karşılığında ... hesabına alacak kaydedilmemiş olup kooperatif hesaplarında şüpheli ticari alacaklar Bakırköy ..İcra Müdürlüğünün ... nolu icra dosyası ile takip edilen dava dışı ... şirketinin alacağının kaydedilerek kooperatifin alacaklı olduğu ...'nin borcunun 1.205.918,00TL usulsüzce borcun azaltıldığı, kayıtların tamamen fiktif ve muhasebe esaslarına aykırı işlemler olduğu dikkate alındığında tüm davalıların 01/01/2014 ile 16/09/2014 tarihleri arasında görev faaliyetlerinden dolayı genel kurulca ibra edilmedikleri anlaşılmış olup ayrıca genel kurulun bilgisine sunulmayan yanıltıcı işlemlerle ilgili 2012-2013 yılı hesap yılında haklarında ibra kararının bulunması davaya konu işlemleri kapsamadığı dikkate alınarak davalıların sorumlu tutulmasında sakınca görülememiştir.
 
@@ -113,6 +125,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacılar vekilinin 
 
 ## Ankara BAM 27. HD 2023/195 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868612100)
+
 Davacı vekili özetle; taraflar arasında davalı kooperatife ait taşınmazda inşaat yapılmasına ilişkin kat karşılığı inşaat sözleşmesi akdedildiğini, iskan ruhsatı aşamasında müvekkilinin davalıdan iskan harçlarını ödemesini istediğini, taraflarca imzalanan protokolde müvekkiline düşen dairenin satışından kalan paranın inşaat işlerinde kullanılacağı vadedilmesine rağmen davalının ödeme yapmadığını, işleri geciktirdiğini, müvekkiline ait dairelerin satıldığı bilgisinin alındığını, fazlaya ilişkin hakları saklı kalmak üzere davalı kooperatiften 3.614.795,71 TL'nin, davalı ... yönünden ise 261.968,99 TL'nin tahsiline karar verilmesini dava etmiştir.
 
 Davalı Kooperatif vekili özetle; davacının 57 ve 109 numaralı bağımsız bölümlerin adına tescili için Ankara 13. Asliye Hukuk Mahkemesinin 2021/273 esas sayılı davasını açtığını, davanın derdest olduğunu, bu bağımsız bölümler yönünden derdestlik itirazında bulunduklarını, eserin 01.04.2016 tarihinde teslimi gerektiğini, davacı yüklenicinin temerrüde düştüğünü, 2020/169 D.İş sayılı dosyada alınan bilirkişi raporunda eserin teslime hazır olmadığının belirlendiğini, inşaatın sözleşmeye ve tasdikli projesine aykırı olduğunu, davacının dayandığı belgenin adi yazılı olduğunu ve resmi yazılı biçimde yapılmadığından geçersiz olduğunu savunarak davanın reddine karar verilmesini talep etmiştir.
@@ -123,6 +137,8 @@ Yargıtay İçtihadı Birleştirme Genel Kurulu 12.11.2021 tarih, 2020/2 E, 2021
 
 ## İstanbul BAM 17. HD 2023/171 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869867000)
+
 Sözleşmenin Ek (A) 1. maddesinde, ajansın, reklamverene uygulayacağı fee bedellerini, reklam danışmanlık ve grafik yaratım hizmetleri için 20.000 TL + KDV/ay, PR faaliyetleri ve danışmanlık için 10.000 TL + KDV/ay ve sosyal medya yönetimi için 5.000 TL + KDV/ay olarak ve tüm prodüksiyon vb. ajans tarafından 3. partilere yaptırılan işlerin maliyetleri üzerinden AHP (ajans hizmet payı) %10 olarak belirlendiği, diğer maddelerde ise, basın, televizyon, film yapımı, radyo, sinema, outdoor, basılı işler, özel karakterlerin yaratımı, jingle, spot yapımı, araştırma hizmetleri, sair masraflar ve diğer işler ile ilgili fiyatlandırma ve faturalandırma işlemlerinin ayrıntılı olarak düzenlendiği, 3. şahıslardan alınan çalışmaların bedellerinin ayrıca onaya sunulup onay alındıktan sonra %10 AHP eklenerek fatura edileceği, ajansın, reklamverenin yazılı onayı olmaksızın hiçbir çalışmayı medyaya çıkartmayacağı hususları düzenlenmiştir.Davacı tarafından davalılar hakkında dolandırıcılık, özel evrakta sahtecilik ve Vergi Usul Kanununa muhalefet suçlarından soruşturma yapılması için İstanbul Cumhuriyet Başsavcılığına suç duyurusunda bulunulduğu, 2015/64662 soruşturma sayılı dosya üzerinden yürütülen
 soruşturmada 2017/3610 Karar numarası ve 04/05/2017 tarihli ayırma kararı ile, her üç şüpheli yönünden Vergi Usul Kanununa muhalefet suçu açısından evrakın soruşturma defterinin 2017/67218 numarasına kaydedilmesine karar verilerek diğer suçlardan tefrik edildiği, 2015/64662 soruşturma sayılı dosya üzerinden dolandırıcılık ve özel evrakta sahtecilik suçlarından yürütülen soruşturmada 2017/20275 Esas numarası ve 04/07/2017 tarihli iddianame ile, şüphelilerin zincirleme olarak resmi belgede sahtecilik ve tacir veya şirket yöneticileri ile kooperatif yöneticilerinin dolandırıcılığı suçlarını işlediklerinden bahisle cezalandırılmaları için İstanbul Ağır Ceza Mahkemesine iddianame düzenlendiği, İstanbul 11.
 
@@ -131,6 +147,8 @@ soruşturmada 2017/3610 Karar numarası ve 04/05/2017 tarihli ayırma kararı il
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı birleşen davalı vekilinin vekilinin asıl ve birleşen davaya yönelik istinaf başvurusunun HMK'nın 353/1b-1 bendi gereğince esastan REDDİNE, 2-Davalı birleşen davacı ... vekilinin birleşen dava yönünden yapmış olduğu istinaf başvurusunun yukarıda belirtilen nedenlerle KISMEN KABULÜ ile, İstanbul 3. Asliye Ticaret Mahkemesinin 2015/486 Esas, 2019/91 Karar ve 07/02/2019 tarihli kararının birleşen dava yönünden HMK 353/1b-2 maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2023/137 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/874261200)
 
 Mahkemece, ''...Davanın REDDİNE...'' şeklinde karar verilmiştir.
 
@@ -143,6 +161,8 @@ Somut olayda; davacı yana ait 1995-2019 yılları arasına ait bütün belge ve
 Davacı vekilinin Karşıyaka Asliye Ticaret Mahkemesi'nin 11/11/2022 tarihli 2021/307 Esas ve 2022/783 Karar sayılı kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 14. HD 2023/47 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851688400) ⚠ Bedesten künyesindeki karar tarihi (16.01.2023) metindeki hüküm tarihiyle (12.01.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacı vekili ıslah dilekçesinde ise; "... bloktaki 9 daireye karşılık gelen ... ada .. parseldeki arsa payının tapu kaydının iptali ile davacı adına tesciline ve haksız fesih nedeniyle mahrum kaldığı kârın tespit ve tahsiline karar verilmesini istemiştir.
 
@@ -163,6 +183,8 @@ Karşıyaka 1.AHM'nin 2017/173 Esas sayılı dava akıbeti de dikkate alınarak;
 Karşıyaka Asliye Ticaret Mahkemesi'nin 21/10/2020 tarih ve 2014/564 Esas, 2020/304 Karar sayılı kararının 6100 Sayılı HMK'nın 353/(1)-a/4-6. Maddeleri gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 3. HD 2022/3093 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/833305700)
 
 Bu arada sözleşmenin 9,3 maddesine göre; 'Şayet işbu sözleşme hitam tarihinden önce üst paragrafta ve/veya işbu sözleşmede belirtilen şartlar dışında bir sebep gösterilerek veya sebepsiz yere alıcı tarafından tek taraflı olarak feshedilirse veya tedarikçi değişikliği yapılır ise alıcı satıcıya son iki aylık elektrik fatura bedelleri toplamını ceza bedeli olarak kendisine yapılan bildirimin ulaşmasından itibaren 7 işgünü içerisinde nakden veya defaten ödeyeceğini beyan, ikrar ve kabul eder' hükmünün bulunduğu açıktır. Konuya ilişkin Yargıtay 3.Hukuk Dairesi Başkanlığının 2020/11565 E.ve 2022/3295 K.sayılı ilamında; "Sözleşme tarihinde yürürlükte bulunan 6762 sayılı Türk Ticaret Kanunu’nun (TTK) 24. maddesi (6102 sayılı TTK’nın 22. mad.) aynen; “Tacir sıfatını haiz bir borçlu, Borçlar Kanununun 104 üncü maddesinin 2 nci fıkrasıyle 161 inci maddesinin 3 üncü fıkrasında ve 409 uncu maddesinde yazılı hallerde, fahiş olduğu iddiasıyla bir ücret veya cezanın indirilmesini mahkemeden istiyemez.” hükmünü içermektedir.Buna göre Türk Ticaret Hukukunda cezai şart, miktarı yönünden sadece TBK’nın 20. maddesindeki “ahlâka aykırılık” kavramı ile sınırlanmış bulunmaktadır.
 TTK’nın 24. maddesi uyarınca tacirin, borçlu olduğu cezai şartın tenkisini istemesi mümkün değildir. Ancak, taraflarca sözleşme ile kararlaştırılan cezai şart miktarı, borçlu durumda olan tacirin, iktisaden mahvına neden olacak ve onun eskisi gibi ticarî faaliyetini devam ettirmesine imkân tanımayacak derecede ağır ve yüksek ise, ahlâk Somut olayda; davacı yapı kooperatifi Türk Ticaret Kanunu kapsamından tacirdir. (12.11.2021 tarih, 2020/2 Esas, 2021/3 Karar sayılı Yargıtay İçtihadı Birleştirme Kararı) bu sebeple yukarıda değinildiği üzere dava konusu sözleşmenin 2. maddesinde kararlaştırılan cezai şartın tenkisi, ancak cezai şartın tacir olan davacının ekonomik olarak mahvına sebep olacak derecede ağır ve yüksek olması halinde mümkündür. Nitekim, kararlaştırılan cezai şartın bu nitelikte olduğunun tespit edilmesi halinde cezai şart, aynı zamanda genel ahlak ve adaba aykırı olduğu da kabul edilecektir.

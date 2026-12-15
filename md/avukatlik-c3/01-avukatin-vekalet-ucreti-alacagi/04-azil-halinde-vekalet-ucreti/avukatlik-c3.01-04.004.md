@@ -22,9 +22,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 15. D. 2015/9738 E., 2016/5641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/288807600)
+
 Bu itibarla, davanın reddedilen kısmı nedeniyle idare lehine vekalet ücretine hükmedilmesi gerekmekte olup uyuşmazlığın esasına ilişkin kısmının temyiz edilmeksizin kesinleştiği anılan kararın sadece vekalet ücretine hükmedilmemesi yönünden bozulması nedeniyle avukatlık ücretinin ilk kararın verildiği 28/12/2011 tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi uyarınca belirlenmesi gerekmektedir.
 
 ## Danıştay 3. D. 2009/3140 E., 2011/14 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18446200)
 
 Yukarıda yer verilen düzenlemelerin bir bütün olarak değerlendirilmesi sonucu temettü vergilendirilmesinin bir unsuru olarak nitelendirilen ve bu nitelendirmeyle ilgili bir değişikliğe uğramayan yatırım indirimine tabi kazancın, kurum tarafından kar dağıtımına karar verilmiş olması durumunda çifte vergilendirmeyi önleme anlaşmasının 10'uncu maddesi kapsamında indirimli oranda tevkifata tabi tutulması gerektiği anlaşılan olayda; tarhiyatın kaldırılmasına ilişkin hüküm fıkrasının dayandığı hukuksal nedenler ve gerekçe Dairemizce de uygun görülmüş olup davalı idare tarafından temyiz dilekçesinde ileri sürülen iddialar ile davacı tarafından davalı idare vekili lehine takdir edilen vekalet ücretine ilişkin hüküm fıkrasına karşı ileri sürülen iddialar, kararın değinilen hususlara ilişkin hüküm fıkralarının bozulmasını gerektirecek nitelikte görülmemiştir.
 
@@ -35,6 +39,8 @@ Yukarıda yer verilen düzenlemelerin bir bütün olarak değerlendirilmesi sonu
 Açıklanan nedenlerle vergi dairesi temyiz isteminin kısmen reddi ile ... Vergi Mahkemesinin … gün ve E:…, K:… sayılı kararının, tarhiyatın kaldırılmasına ilişkin hüküm fıkrasının onanmasına …
 
 ## Danıştay 3. D. 2008/1027 E., 2008/4081 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18332500)
 
 İstemin Özeti : Davacı adına sevk irsaliyesi düzenlenmemesi nedeniyle 2004 yılı için kesilen özel usulsüzlük cezasını kaldırarak davacı lehine Avukatlık Asgari Ücret Tarifesine göre belirlenen 13.00 YTL nispi avukatlık ücretine hükmeden …
 
@@ -65,6 +71,8 @@ sayılı kararının; vergi mahkemesince hüküm kurulan tarihte yürürlükte b
 Açıklanan nedenlerle, Danıştay Başsavcısının temyiz isteminin kabulü ile … Bölge İdare Mahkemesinin … gün ve E:…, K…. sayılı kararının nispi avukatlık ücretine hükmedilmesine ilişkin hüküm fıkrasının 2577 sayılı İdari Yargılama Usulü Kanununun 51'inci maddesi uyarınca kanun yararına ve hükmün hukuki sonuçlarına etkili olmamak üzere bozulmasına …
 
 ## Danıştay 3. D. 2005/304 E., 2005/2379 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17283500)
 
 Düşüncesi : Davacının çalıştığı kurum olan …
 
@@ -125,6 +133,8 @@ Davalı vekilinin temyiz itirazlarının kabulüyle direnme kararının birinci 
 
 ## Yargıtay HGK 2025/752 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200900000)
+
 Davacılar; serbest avukat olarak çalıştıklarını, bazı taşınmazlarının imar planında kamu hizmeti alanı olarak ayrılmış ve uzun zamandır kamulaştırmasının yapılmamış olmasıyla ilgili hukuki ihtilâfın çözümlenmesi için davalı şirketin kendilerini vekil kıldıklarını, dava süreciyle ilgili hukuki yardımın yanı sıra şehir planlamacısıyla da görüşmeler sağlandığını, bu kapsamda avukatlık ücret sözleşmesi imzalanarak İzmir 9.
 
 …
@@ -142,6 +152,8 @@ Davalı vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASIN
 
 ## Yargıtay HGK 2025/706 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205519400)
+
 Şirketi'nin kâr payının davalı şirketten de talep edilemeyeceği, protokolün 4. maddesinin son cümlesinde temsilcilik ücretinin bir yıl süre ile devam edeceği, taraflarca yapılacak durum değerlendirmesi ve sağlanacak mutabakat neticesinde bu sürenin uzatılabileceği düzenlenmiş olup dosyada mevcut ve en sonuncusu 24.04.2007 tarihli olan, geniş yetkiler içeren vekâletnameler verildiği, davalı şirket yetkilisinin resmî makamlara sunduğu beyan ve dilekçelerde 2003-2007 yılları arasında davacının davalı şirket temsilcisi olduğuna ilişkin açıklamalarda bulunduğu, davalı şirket tarafından davacıya hitaplı 04.06.2007 tarihli azil name ile davacının davalı şirketi Cezayir'de temsil etme ve işlerini takip etme konusunda 08.09.2006 tarihli ve diğer tüm vekâletnamelerden azledildiğinin bildirildiği hususları birlikte değerlendirildiğinde, davacının davalı şirketi temsil yetkisinin protokolün 4. maddesi gereğince taraflar arasında sağlanan zımni mutabakat neticesinde uzatıldığı ve azledildiği tarihe kadar temsilcilik görevinin devam ettiği, davalı vekilince cevap dilekçesinde süresinde zamanaşımı def'inin ileri sürüldüğü, davacının protokolün 4. maddesi kapsamındaki talebinin ticari temsilcilik
 nedeniyle ücret alacağına ilişkin olduğu, uyuşmazlık ve dava tarihinde yürürlükte bulunan 818 sayılı Borçlar Kanunu'nun (818 sayılı BK) 126/4. maddesine göre şirket ile ticari mümessilleri arasındaki davalardan kaynaklanan alacak istemlerinin beş yıl içinde zamanaşımına uğrayacağının düzenlendiği, bu durumda davacının davanın açıldığı tarihten geriye doğru beş yıllık süre içerisinde tahakkuk eden ve protokolün 4. maddesinde öngörülen ücreti talep edebilmesi mümkün olup bu süre dışında kalan alacak miktarının ise zamanaşımına uğradığı, davacının dava tarihi olan 26.08.2011'den geriye doğru beş yıllık sürenin başlangıcı 26.08.2006 tarihinden azil tarihi 04.06.2007'ye kadar ki 9 ay (6.0 00... =54.000) 9 günlük (6.000/ 30... =1800) süre için 55.800,00 USD temsilcilik ücreti talep etme hakkının bulunduğu, ancak protokolün 1. maddesinin son cümlesinde, ...
 
@@ -153,6 +165,8 @@ olmadığı gerekçesiyle davacı vekilinin istinaf başvurusunun bir kısım ge
 Bölge adliye mahkemesince bu talep yönünden davanın reddine karar verilmesi sonucu itibarıyla yerinde ise de dayanılan gerekçeler kısmen yerinde olmamıştır. Bu talep yönünden değişik gerekçeyle direnme uygun bulunarak kararın onanması gerekir.
 
 ## Yargıtay HGK 2023/879 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960948400)
 
 Davacı vekili; davalının avukat olan müvekkilini 23.02.2004 tarihli vekâletname ile vekil tayin ettiğini, bu vekâlet çerçevesinde davalı adına Bingöl Asliye Hukuk Mahkemesinin 2007/814 Esas sayılı dosyasıyla kat karşılığı inşaat sözleşmesinden kaynaklı tapu iptal ve tescil davası açıldığını, yargılama sırasında davalının 05.02.2015 tarihinde müvekkilini azlettiğini, azlin geçerli ve hukuki hiçbir nedeninin bulunmadığını, müvekkilinin sekiz yıl süren yargılamada davayı belli bir aşamaya getirdiğini, buna rağmen haksız şekilde azledildiğini ve hak edilen vekâlet ücretinin ödenmediğini ileri sürerek 82.745,00 TL vekâlet ücretinin davalıdan faiziyle birlikte tahsiline karar verilmesini talep etmiştir.
 
@@ -176,6 +190,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2023/486 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919425800)
+
 Davacı vekili, avukat olan müvekkilinin, davalının alacaklı olduğu icra dosyasında vekilliğini üstlendiğini, icra takibinin kesinleşmesiyle birlikte borçlu adına kayıtlı taşınmazların haczi ve satışı yoluna gidilmesine rağmen alıcı çıkmaması üzerine taşınmazların satışının gerçekleşmediğini ve satışların düştüğünü, müvekkilinin vekil olarak tüm yükümlülükleri yerine getirmesine rağmen davalının vekâlet ücretini ödemediği gibi vekâlet görevinin yerine getirilmediği iddiasıyla müvekkili hakkında şikâyette bulunduğunu, şikâyet dosyası ve içeriği dikkate alındığında vekâlet görevinden azledildiğini, davalı hakkında vekâlet ücreti alacağı için başlatılan icra takibine haksız itiraz edildiğini ileri sürerek davalının itirazının iptaline, % 40'dan az olmamak üzere icra inkâr tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -197,6 +213,8 @@ avukatlık ücreti, kesin hüküm elde edilinceye kadar olan dava, iş ve işlem
 Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı, 6217 sayılı Kanun’un 30 uncu maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429 uncu maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/1571 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734278600)
 
 Davacı adına üyesi olduğu Türk Harb-İş Sendikası (Sendika) vekili dava dilekçesinde, müvekkilinin davalı ... Bakanlığına bağlı işyerinde çalışmakta olup sendika üyesi olarak işletme toplu iş sözleşmesinden yararlandığını, Sağlık Kuralları Bakımından Günde Ancak Yedi Buçuk Saat Veya Daha Az Çalışılması Gereken İşler Hakkında Yönetmelik (Yönetmelik) kapsamında bir işte çalıştırıldığını, Yönetmeliğe göre günde en fazla 7,5 saat çalıştırılması gerekirken 8,5 saat çalıştırıldığını, günde 1 saat yapılan fazla çalışmasının karşılığının ödenmediğini ileri sürerek fazla çalışma ücretinin davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -220,6 +238,8 @@ Yukarıda (A) ve (B) bölümünde açıklanan nedenlerle davalı vekilinin temyi
 
 ## Yargıtay HGK 2021/95 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646425600)
+
 Davacı vekili; müvekkilinin davalı tarafın avukatı olarak bir kısım dava ve hukuki işlerini takip ettiğini, Kemer Asliye Hukuk Mahkemesinin 2005/700 E., 2006/696 K. sayılı tapu iptali ve tescil davasını davalı adına açıp sonuçlandırdığını, dava devam ederken taraflar arasında 05.02.2007 tarihinde ücret sözleşmesi yapıldığını, buna göre müvekkiline başlangıçta 5.000,00TL ödendiğini, davanın birkaç kez Yargıtay aşamasından geçerek davalı lehine sonuçlandığını ancak müvekkiline ödenmesi gereken ve vekâlet sözleşmesinde taahhüt edilen orana karşılık gelen 342,900,00TL'nin ödenmediğini ileri sürerek bu bedelin yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -235,6 +255,8 @@ Vekâlet ücreti, savunma hakkının en önemli parçası olan hukuki danışman
 Davacı vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2019/1052 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/570945800)
 
 Davalı, davanın öncelikle zamanaşımı, kabul edilmediği takdirde ise esastan reddini dilemiştir.
 
@@ -253,6 +275,8 @@ Bir başka açıdan bakıldığında; davacının ileri sürdüğü alacak iddia
 S O N U Ç: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2018/1811 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470106200)
 
 Davalı, dava sırasında davacı vekile ulaşamadığını, dava hakkında yeterli bilgi alamadığını, dava bitmeden vekalet ücreti talep ettiğini, bu hali ile güven kaybı oluştuğundan dolayı davacıyı haklı olarak azlettiğini savunarak davanın reddini dilemiştir.
 

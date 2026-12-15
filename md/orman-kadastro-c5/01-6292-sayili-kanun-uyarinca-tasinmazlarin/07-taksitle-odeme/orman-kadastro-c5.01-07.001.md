@@ -20,10 +20,14 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 4. D. 2025/550 E., 2025/2378 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161867600)
+
 18/7/2001 tarih ve 24466 sayılı Resmi Gazete'de yayımlanan, 4706 sayılı Hazineye Ait Taşınmaz Malların Değerlendirilmesi ve Katma Değer Vergisi Kanununda Değişiklik Yapılması Hakkında Kanun'un "Doğrudan satış" başlıklı Doğrudan satış" başlıklı 4. maddesinin 12. fıkrasında, "26/4/2012 tarihi itibarıyla belediye ve mücavir alan sınırları içinde yer alan ve imar planı bulunmayan veya imar planında tarımsal amaca ayrılan Hazineye ait tarım arazilerini 30/3/2014 tarihi itibarıyla en az üç yıldan beri tarımsal amaçla kiralayan ve kira sözleşmesi halen devam eden kiracıları veya bu arazileri aynı süreyle tarımsal amaçla kullanan ve kullanımlarının halen devam ettiği belirlenen kullanıcıları ya da paydaşlarından; 31/12/2019 tarihine kadar bu arazileri doğrudan satın almak için başvuruda bulunan ve tespit ve tebliğ edilen bedeli itiraz ve dava konusu etmeksizin kabul edenler bu fıkraya göre hak sahibi sayılır.
 (...) Bu fıkra kapsamında yapılacak satışlarda; satış bedeli, ödeme şekli, taksit süresi ve sayısı, uygulanacak faiz oranı ve diğer hususlarda 19/4/2012 tarihli ve 6292 sayılı Orman Köylülerinin Kalkınmalarının Desteklenmesi ve Hazine Adına Orman Sınırları Dışına Çıkarılan Yerlerin Değerlendirilmesi ile Hazineye Ait Tarım Arazilerinin Satışı Hakkında Kanunun Hazineye ait tarım arazilerinin satışına ilişkin hükümleri kıyasen uygulanır. (…)" hükmüne yer verilmiştir.
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/1121 E., 2024/355 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061996100)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -37,6 +41,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare M
 
 ## Yargıtay 8. HD 2023/5043 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/951065400)
+
 Davacı vekili dava dilekçesinde; taşınmazın tapu kaydının iptali ile davacı müvekkili adına tesciline, ıslah dilekçesinde ise özetle; dava konusu 134 ada 32 parsel sayılı taşınmazdaki davacı zilyetliğinin tespiti ile tapuya tescili; olmadığı takdirde davalı adına yolsuz tescille oluşan tapu kaydının iptali ile davacı adına tesciline karar verilmesini istemiştir.
 
 …
@@ -48,6 +54,8 @@ Uyuşmazlık; dava tarihinden önce, 6292 sayılı Kanun hükümlerine göre kul
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2023/1125 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/903845400)
 
 İlk Derece Mahkemesi kararının asıl ve birleşen davacı vekili ile asıl ve birleşen davalı Hazine vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, asıl ve birleşen davacı vekilinin istinaf başvurusunun reddine, asıl ve birleşen davalı Hazine vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının kaldırılmasına ve esas hakkında yeniden hüküm kurulmak suretiyle asıl ve birleşen davanın reddine karar verilmiştir.
 
@@ -61,6 +69,8 @@ Dava konusu 120 ada 2 parsel sayılı taşınmaz hakkındaki Bölge Adliye Mahke
 
 ## Yargıtay 5. HD 2021/6759 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687710500)
+
 Mahkemece, davanın kabulü ile İstanbul İli, Çatalca İlçesi, ... Mahallesi, 130 ada 1 parsel sayılı taşınmazın davalılar ... ve ...
 
 …
@@ -73,6 +83,8 @@ Davalı kişiler ve Hazine vekilinin temyiz itirazları yerinde olduğundan hük
 
 ## Yargıtay 5. HD 2021/6756 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/691121300)
+
 Mahkemece, bozma kararına uyularak davanın reddine karar verilmiş, hüküm davacılar vekili tarafından temyiz edilmiştir.
 
 …
@@ -82,6 +94,8 @@ Mahallesi, 102 ada 1 parsel sayılı, 1.799,63 m² yüzölçümlü taşınmazın
 Davacılar vekilinin temyiz itirazları bozma ile kesinleşen yönlere ilişkin olduğundan usul ve yasaya uygun hükmün ONANMASINA …
 
 ## Yargıtay 16. HD 2020/1303 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585398900)
 
 Yargıtay bozma ilamında özetle;
 "dava konusu taşınmazın kadastro tutanağının beyanlar hanesine, 6831 sayılı Yasa'nın 2/B maddesi uyarınca orman sınırları dışına çıkarıldığı, taşınmazın eşit hisseler ile Ali evlatları ..., ..., ... ve ...’ın kullanımında bulunduğu şerhi yazılarak Hazine adına tespit ve tescil edildiği, bilahare dava tarihinden önce taşınmazın 1/4 hissesinin şerh sahibi ...’nın muvafakatı ile ...’ya 6292 sayılı Yasa uyarınca satılarak adına tescil edildiği, yine dosya arasına alınan dava konusu taşınmaza ait güncel tapu kaydı incelendiğinde, taşınmazın 1/4 hissesinin de 01.08.2017 tarihinde şerh sahibi ... adına 6292 sayılı Yasa uyarınca satılarak tescil edildiği, diğer şerh sahipleri ... ile ...’ın ise dava tarihinden önce 6292 sayılı Kanun uyarınca Gazipaşa Mal Müdürlüğü ile taksitli taşınmaz satış sözleşmesi yaptıkları, taksitleri ödemeye devam ettikleri ve adı geçenlere ait hisselerin Hazine üzerinde ipka edildiğinin anlaşıldığı, satışla Hazinenin mülkiyetinden çıkmış olan taşınmazın tapu kaydının beyanlar hanesine şerh verilebilme olanağı kalmadığı gibi, taşınmazın bir üçüncü kişiye satılmış olması nedeniyle davacının şerhe yönelik talebinin zilyetlik tespiti istemi olarak görülme imkanının da

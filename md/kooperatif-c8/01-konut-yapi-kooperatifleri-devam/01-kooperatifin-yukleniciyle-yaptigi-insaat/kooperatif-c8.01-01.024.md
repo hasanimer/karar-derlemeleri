@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2021/1019 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/683054700)
+
 Dava, kooperatif üyesinin açmış olduğu tapu iptali ve tescili olmadığı takdirde taşınmaz bedelinin tahsili istemine ilişkindir.
 
 …
@@ -33,6 +35,8 @@ Ltd.Şti arasında yapıldığı, sözleşmede ...’nin müşterek ve mütesels
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere, 1- Davacı vekilinin istinaf başvurusunun esasa dair hususlar incelenmeksizin KABULÜNE, 2- İstanbul Anadolu 3. Asliye Ticaret Mahkemesinin 2016/1080 Esas, 2020/1134 Karar ve 29.12.2020 tarihli kararının KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2021/999 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696786000)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''... davacılar tarafından davalı ... dışındaki davalılar aleyhine açmış olduğu davanın, iş bu davalılar ile davacılar arasında herhangi bir akdi ilişki bulunmadığı, söz konusu davalılar tarafından davacılara yönelik herhangi bir taahhüdün söz konusu olmadığı, bu nedenlerle bu davalılar yönünden açılan davanın pasif husumet nedeniyle reddine; davacılar tarafından ortağı bulundukları ... ile ortaklık ilişkilerinin halen devam ettiği, ortağı oldukları kooperatifin hak kazandığı herhangi bir taşınmaz bulunmadığı, davacılar dışındaki diğer ortaklara tahsis ve tescil edilen herhangi bir bağımsız bölüm olmadığı, bu bağlamda davacıların üyesi bulundukları ...'dan adlarına bağımsız bölüm tahsis veya tescili; olmadığı taktirde taşınmazların bedelini talep edemeyecekleri, bu kapsamda kooperatif üyeleri arasında eşit işlem kuralına aykırı bir durumun da söz konusu olmadığı dikkate alınarak davalı ... aleyhine açılan davanın da sübuta ermediğinden reddine'' dair karar verilmiştir.
 
@@ -52,6 +56,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacının istinaf b
 
 ## İstanbul BAM 45. HD 2021/875 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685560800)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; "Davanın 30/03/2016 tarihli duruşma 1. Nolu ara kararı ile "Davacının davalılar arasındaki daire paylaşıma ilişkin protokollerin ve davalıların bu konudaki yönetim kurulu kararının iptaline ilişkin davasının TTK'nun 448.
 
 …
@@ -68,10 +74,14 @@ H Ü K Ü M : Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin is
 
 ## İstanbul BAM 15. HD 2021/612 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647464600)
+
 Asıl ve birleşen dava kat karşılığı inşaat sözleşmesine dayalı olarak, davalı-birleşen davalı yüklenici ...Ltd. Şti.'nin sözleşme kapsamındaki yükümlülüklerini yerine getirememesi sebebine dayalı olarak, sözleşmenin davacı arsa sahibi tarafından haklı nedenle geriye etkili olarak feshi ve yükleniciden bağımsız bölüm satın alan, yükleniciye devredilen bağımsız bölümlere haciz koyan diğer davalı ve birleşen davalıların tapularının iptali, konulan haciz ve tüm takyidatların kaldırılması ile birlikte davacı-birleşen davacı arsa sahibi kooperatif adına kayıt ve tescili talebine ilişkindir. Asıl ve birleşen davalarda, davalı-karşı davacı ... ve birleşen davalı-karşı davacı ... tarafından açılan karşı davalar ise, davacı-birleşen davacı arsa sahibi kooperatifin davalı yüklenici ile birlikte hareket ederek kendilerini zarara uğrattığı iddiasıyla tazminat talebine ilişkindir. Davacı-birleşen davacı kooperatif ile davalı-birleşen davalı ...Ltd. Şti. arasında 22/01/2008 tarihli Düzenleme Şeklinde Satış Vaadi ve Kat Karşılığı İnşaat Sözleşmesi imzalanmıştır. Bu sözleşmeye göre, yüklenici şirket mülkiyeti davacı kooperatife ait Başakşehir ...
 Mahallesi ... ada ... -... sayılı parseller ile ... ada ... ve ... ada ... parsel sayılı taşınmazlar üzerine meri planlara uygun yapı yapmayı üstlenmiş, inşaat süresi 30 ay olarak öngörülmüştür. Ancak yüklenici tarafından bu inşaat süresi içinde ve verilen ek sürelerde ... ada ... -... sayılı parseller ile ... ada ... parselde hiç inşaata başlamadığından noter aracılığı ile gönderilen ihtarnameyle bu taşınmazlar yönünden sözleşme feshedilmiş, ... ada ... parselde devam eden ... ve ... blokları yönünden sözleşmeye kısmen devam edilmiştir. Bu konuda taraflar arasında 06/10/2011 ve 20/09/2011 tarihli protokoller imzalanmış, ayrıca davalı yüklenicinin davacıcı kooperatifi feshedilen sözleşme gereğince ibra ettiğine ilişkin 19/09/2013 tarihli ibraname de düzenlenmiştir.
 
 ## İstanbul BAM 45. HD 2021/520 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/657860200)
 
 Dava, kooperatif genel kurul kararının iptali istemine ilişkindir.
 
@@ -90,6 +100,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın isti
 …
 
 ## İzmir BAM 22. HD 2021/278 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638554700)
 
 Davalı vekili istinafa cevap dilekçesinde özetle; davanın Asliye Hukuk Mahkemesi'nde açılmış olan davanın devamı niteliğinde olması nedeniyle davanın açılış tarihinin 04.04.2019 olduğunu, 6102 sayılı yasanın 5/A. maddesi gereğince "Bu Kanunun 4 üncü maddesinde ve diğer kanunlarda belirtilen ticari davalardan, konusu bir miktar paranın ödenmesi olan alacak ve tazminat talepleri hakkında dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır." düzenlemesi getirildiğini, asliye ticaret mahkemesinde görülmesi gereken ve tazminat talebi içerikli bu dava da zorunlu arabuluculuk yoluna başvurulmadan ikame edilmiş olduğunun sabit olduğunu, arabulucuya başvurmadan dava açılması halinde bu eksikliğin tamamlattırılması yönünde herhangi bir işlem yapılmasının mümkün olmadığı gibi davanın usulden reddine karar verilmesi gerektiğini, kanunda bu kurala diğer mahkemelerden görevsizlikle gelen dosyalar yönünden bir istisna getirilmediğini, arabuluculuğun tamamlanabilir bir dava şartı olmadığını, davacı yanın dosya görevli mahkemeye ulaştıktan ve dosya yeni esas alıp duruşma günü verildikten sonra arabuluculuk yoluna başvurarak kendilerini arabuluculuğa davet ettiğini, davanın açıldığı
 tarih itibarıyla ticari bir dava olduğunu, dava açıldıktan sonra arabuluculuğa başvuru ve düzenlenen tutanakların bu davada kullanılmasını kabul etmediklerini, İzmir Bölge Adliye Mahkemesi 3.
@@ -115,11 +127,15 @@ Bu konunun tartışmalı olması, Yargıtay ilgili dairelerinin, Yargıtay Hukuk
 
 ## İstanbul BAM 17. HD 2021/107 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629979000)
+
 Noterliğinin ... yevmiye nolu 22/02/2016 tarihli ihtarname ile cevap verildiği, verilen cevabı ihtarnamede vergi usul yasası gereğince bahse konu taşınmazların turizm / ticari alan olarak değerlendirildiği, konut değil turistik apart otel vasfında olduğu, bu sebeple %18 KDV ödenmesinin zorunlu bulunduğu, kapsamlı vergi incelemesi ve denetimi neticesinde 16/05/2015 tarihli raporun düzenlendiği, buna istinaden Vergi Dairesi Başkanlığı tarafından KDV'nın eksik gösterildiğinden bahisle ek tahakkukun yapıldığı, davacının ise 175.654,86 TL ek KDV ödemesi gerektiğinin kendilerine bildirildiği belirtilerek üç gün içerisinde söz konusu bedelin ödenmesinin talep edildiği, davacının ise ihtarnameye verilen cevap ve karşılık ihtarname sonrasında iş bu davayı açmış olduğu anlaşılmıştır.Taraflar arasında; davacının davalı kooperatifin üyesi olduğu, kendisine tahsis edilen taşınmazın ferdileşme ile adına tescil edildiği, davalı kooperatif tarafından %18 KDV oranı nispetinde fatura düzenlendiği, KDV bedelinin davacı tarafça ödenmiş olduğu, söz konusu bağımsız bölümlerin ve ana taşınmazın apart otel niteliğinde olduğu hususlarında herhangi bir uyuşmazlık yoktur.Uyuşmazlık; fiilen konut olarak
 kullanıldığı iddia edilen bağımsız bölüm ile ilgili olarak davalı kooperatif tarafından düzenlenen faturada %18 oranında KDV oranının uygulanmış olmasının ve bu oranda KDV'nin tahsil edilmiş olmasının yerinde olup olmadığı, mahkeme kararının usul ve yasaya uygun olup olmadığı ile eksik inceleme sonucunda karar verilip verilmediğidir.13/11/2017 tarihli bilirkişi heyet raporunda; davalı kooperatifin maliki bulunduğu 79 parselde kain 6.932,83 metrekare yüz ölçümlü arsanın 11/03/1998 tarihine kadar Boğaziçi alanı Geri Görünüm Belgesi sit alanı içerisinde kaldığından her türlü yapılaşmaya, imara kapalı olduğu, 11/03/1998 tarihli Resmi Gazetede yayınlanarak yürürlüğe giren İstanbul Sarıyer / İstinye'nin Turizm Merkezi kapsamına alındığı, 1/1000 ölçekle koruma amaçlı uygulama imar planında turizm tesis alanı lejanında turizm amaçlı yapılaşmaya açıldığı, davalı kooperatifin dava dışı yüklenici ...Tic A.Ş. ile yaptığı düzenleme şeklinde satış vaadi ve kat karşılığı inşaat sözleşmesi gereği yüklenici tarafından apart otel - müstakil apart birimler şeklinde inşa edilecek turizm tesisinin %38'inin davalı kooperatife ait olacağının kararlaştırıldığı, yüklenici tarafından alınan yapı ruhsatına
 istinaden turizm tesisi inşaatının 18/03/2014 tarihinde tamamlanarak belediyeden yapı kullanma izin belgesinin alındığı, yapılan ferdileşme işlemi sonucunda davacıya tapu senedinin beş bloklu apart otel ve arsası vasıfla ana yapının çatı arasında piyesi olan apart birim vasıflı bağımsız bölümün mülkiyetinin davalı kooperatif tarafından davacıya devredildiği, apart otel olarak tanımlanan konaklama tipinin ya apartman ya da villa şeklinde yapılaştığı, davacının 157.572,00 TL tutarındaki KDV borcuna karşılık davacının kooperatife 157.437,00 TL ödemiş olduğundan davalının davacıdan 135,00 TL bakiye KDV alacağı bulunduğu, davacı tarafın davalı kooperatifçe kendisine tahsis ve teslim edilen bağımsız bölümün KDV Kanunu yönünden ticari yapı niteliğinde olmayıp konut niteliğinde ve 150 metrekareden düşük olması sebebiyle davalı kooperatife ödemesi gereken KDV tutarının davalının %18 üzerinden fazladan tahsil ettiği iddiasına ilişkin istirdatına yönelik talebinin 3065 sayılı KDV Kanunun 1.maddesi ve T.C.
 
 ## İstanbul BAM 15. HD 2020/687 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585639400)
 
 6 K. sayılı içtihatları ile de benimsenmiştir.Mahkemece, davalı yüklenicinin işi bitirmek istediği zaman davacı kooperatif tarafından siteye alınmadığı, kalan işin başka bir yükleniciye yaptırıldığı yönündeki iddiası araştırılarak işin yeni yükleniciye verildiği ve davalının siteye alınmadığı tarih saptanarak eser sözleşmelerinde uygulanması gereken 5 yıllık zaman aşımı süresinin hesaplanması gerekirken 5 yıllık zaman aşımı süresinin sözleşmede işin bitim tarihi olarak kararlaştırılan 30.06.2007 tarihinden başlatılarak 25.02.2016 takip tarihi itibariyle zaman aşımı süresinin dolduğu gerekçesiyle davanın reddine karar verilmesi hatalı olmuştur.
 
@@ -129,6 +145,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davacı vekilinin istina
 
 ## İstanbul BAM 17. HD 2020/314 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/572815000)
+
 Dava, dava dışı kooperatifin, eski yönetim kurulu üyeleri, kooperatife vermiş olduğu zararın tahsili ile birleşen dava ise kooperatif eski yönetim kurulu üyelerinin davalı çalışana vermiş olduğu avans nedeniyle avans bedelinin tahsili amacıyla başlatılan icra takibine karşı itirazın iptali davasıdır.
 
 …
@@ -137,6 +155,8 @@ Sulh Ceza Mahkemesinin 2008/703 Esas sayılı dosyasına sunulan bilirkişi rapo
 kooperatif yönetim kurulu üyelerinin sorumluluğundan bahsedilebilmesi için vergi borçlarının doğduğu ve muaccel olduğu tarihlerde yönetimin kasasında bu borçları ödemeye yetecek miktarda varlığın bulunması gerektiği, bahse konu incelemede kooperatif kasasında ve banka hesaplarında vergi borçlarının muaccel olduğu tarihlerde borçları ödemeye yeterli miktarda nakdin bulunup bulunmadığı hususunda yapılmış bir incelemenin mevcut olmadığının görüldüğü, kooperatife 103.392,65 TL gecikme cezası ödettikleri ifade edildiği, dikkate alındığında kooperatifin vergi borçlarının doğduğu/muaccel olduğu tarihte borcu ödemeye yetecek miktarda nakdin bulunduğu araştırılmadan yönetim kurulu üyelerinin sorumluluğuna gidilmesinin uygun olmayacağı, bunun tetkiki için 2001 yılına ait yevmiye envanter defteri kebir ve banka kayıtlarının dosyaya alınması gerektiği, ...'ya verilen iş avansları nedeniyle oluştuğu belirtilen zarar yönünden ise;
 
 ## İstanbul BAM 17. HD 2019/223 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/473567800)
 
 Davalı ... vekili, davacı kooperatifin, müteahhit ... tarafından kurulduğunu, tüm üyelerin bu kişi tarafından ikna edilerek üye yapıldığını, 2008 yılına kadar hiçbir genel kurulda söz almayan, hiçbir faaliyetten şikayetçi olmayan , tüm genel kurullarda, yönetim ve denetim kurulunu ibra eden üyelerin, müteahhit ortadan kaybolduktan sonra ortaya çıkarak kooperatif yönetimini değiştirmeleri ve olan biten hiçbir şeyden haberleri yokmuş havasında zararlarını, kendilerinden hiçbir farkı olmayan müvekkilinden talep etmelerinin dürüstlük kuralı ile bağdaşmadığının ortada olduğunu, müvekkilinin mağdur olan diğer üyeler gibi aidatlarını ödediğini, müteahhite avans biçiminde yapılan ödemelerin baştan itibaren tüm üyeler tarafından benimsendiğini, genel kurulda alınan ibra kararının kooperatifi bağlayıcı nitelikte olduğunu savunarak davanın reddine karar verilmesini istemiştir.Davalılar ...,...) vekilleri, müvekkili ...n 30.06.2007 tarihli genel kurulda denetçi seçildiğini, 10 ay bu görevde kaldığını, 1 aylık süre içinde dava açılmadığını, KK 98. maddesi anlamında kusursuz olduğunu, müvekkili ..
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2015/24100 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/174409800)
+
 634 sayılı Kat Mülkiyeti Kanunu'nun 37. maddesinde; "Kat malikleri kurulunca kabul edilmiş işletme projesi yoksa, yönetici gecikmeksizin bir işletme projesi yapar. Bu projede özellikle: a) Ana gayrimenkulün bir yıllık yönetiminde tahmini olarak gelir ve gider tutarları; b) Tüm giderlerden her kat malikine, bu Kanunun 20. maddesindeki esaslara göre düşecek tahmini miktar; c) Tahmini giderlerle diğer muhtemel giderleri karşılamak üzere her kat malikinin 20. maddedeki esaslara göre vermesi gereken avans tutarı; gösterilir. Bu proje, kat maliklerine veya bağımsız bölümden fiilen yararlananlara, imzaları karşılığında veya taahhütlü mektupla bildirilir. Bildirimden başlayarak yedi gün içinde projeye itiraz edilirse, durum kat malikleri kurulunda incelenir ve proje hakkında karar verilir, gerekirse yeni bir proje hazırlanır. Kesinleşen işletme projeleri veya kat malikleri kurulunun işletme giderleri ile ilgili kararları, İcra ve İflas Kanunu'nun 68. maddesinin 1. fıkrasında belirtilen belgelerden sayılır" hükmü yer almaktadır.
 Anılan madde hükmüne göre, kat malikleri kurulu kararları ve kesinleşmiş işletme projeleri, İİK'nun 68/1. maddesinde yazılı belgelerden olup, geçersizliği genel mahkemelerde açılacak bir dava ile kanıtlanmadığı sürece ilamsız takibe konu edilebilir.
 
@@ -35,10 +37,14 @@ SONUÇ : Borçlunun karar düzeltme isteminin kabulü ile Dairemizin 15.06.2015 
 
 ## Yargıtay 18. HD 2015/17785 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/136219400)
+
 Dava konusu anataşınmazda kat irtifakı kurulmuş olup, Kat Mülkiyeti Yasasının 17/son maddesine göre yapı tamamlanmış ve 2/3'ü fiilen kullanılıyor olması halinde Kat Mülkiyeti Yasası hükümleri uygulanır. Dava konusu sitede 30.10.2010, 08.05.2011 ve 20.05.2012 tarihli kat malikleri kurulu kararlarıyla site yöneticiliği seçimlerinin yapıldığı anlaşılmaktadır. Kat malikleri kurulu kararları iptal edilinceye kadar geçerlidir.
 Buna göre davacı kooperatifin site yönetiminin kurulması veya kaldırılması yetkisinin olmadığı bu bağlamda site yöneticilerinin uhdelerinde bulunan defter, belge vs. teslimini, defter, belge ve hesapların denetlenmesi için Kat Mülkiyeti Yasasının 33.maddesi gereğince hakimin müdahalesini isteyemeyeceği gözetilerek bu gerekçeyle davanın reddine karar verilmesi gerekirken, site yönetiminin kurulması kararının alındığı 16.05.2010 tarihli kooperatif genel kurul toplantısının geçersiz olduğu ve site yönetiminin hiç oluşmadığı, Kat Mülkiyeti Yasasının 33.maddesine göre hakimin müdahalesi talebinin yapılabilmesi için taşınmazda kat mülkiyetinin kurulmuş olması gerektiği gerekçesiyle davanın reddi doğru değil ise de, sonucu itibariyle doğru olan ret kararının yukarıdaki gerekçeyle gerekçesi değiştirilerek ONANMASINA, 07.12.2015 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 12. HD 2015/13397 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/173783200)
 
 634 Sayılı Kat Mülkiyeti Kanunu'nun 37. maddesinde; "Kat malikleri kurulunca kabul edilmiş işletme projesi yoksa, yönetici gecikmeksizin bir işletme projesi yapar. Bu projede özellikle: a) Ana gayrimenkulün bir yıllık yönetiminde tahmini olarak gelir ve gider tutarları; b) Tüm giderlerden her kat malikine, bu Kanunun 20. maddesindeki esaslara göre düşecek tahmini miktar; c) Tahmini giderlerle diğer muhtemel giderleri karşılamak üzere her kat malikinin 20. maddedeki esaslara göre vermesi gereken avans tutarı; gösterilir. Bu proje, kat maliklerine veya bağımsız bölümden fiilen yararlananlara, imzaları karşılığında veya taahhütlü mektupla bildirilir. Bildirimden başlayarak yedi gün içinde projeye itiraz edilirse, durum kat malikleri kurulunda incelenir ve proje hakkında karar verilir, gerekirse yeni bir proje hazırlanır. Kesinleşen işletme projeleri veya kat malikleri kurulunun işletme giderleri ile ilgili kararları, İcra ve İflas Kanunu'nun 68. maddesinin 1. fıkrasında belirtilen belgelerden sayılır" hükmü yer almaktadır.
 Anılan madde hükmüne göre, kat malikleri kurulu kararları ve kesinleşmiş işletme projeleri, İİK'nun 68/1. maddesinde yazılı belgelerden olup, geçersizliği genel mahkemelerde açılacak bir dava ile kanıtlanmadığı sürece ilamsız takibe konu edilebilir.
@@ -53,6 +59,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 12. HD 2015/13395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/173772300)
+
 634 Sayılı Kat Mülkiyeti Kanunu'nun 37. maddesinde; "Kat malikleri kurulunca kabul edilmiş işletme projesi yoksa, yönetici gecikmeksizin bir işletme projesi yapar. Bu projede özellikle: a) Ana gayrimenkulün bir yıllık yönetiminde tahmini olarak gelir ve gider tutarları; b) Tüm giderlerden her kat malikine, bu Kanunun 20. maddesindeki esaslara göre düşecek tahmini miktar; c) Tahmini giderlerle diğer muhtemel giderleri karşılamak üzere her kat malikinin 20. maddedeki esaslara göre vermesi gereken avans tutarı; gösterilir. Bu proje, kat maliklerine veya bağımsız bölümden fiilen yararlananlara, imzaları karşılığında veya taahhütlü mektupla bildirilir. Bildirimden başlayarak yedi gün içinde projeye itiraz edilirse, durum kat malikleri kurulunda incelenir ve proje hakkında karar verilir, gerekirse yeni bir proje hazırlanır. Kesinleşen işletme projeleri veya kat malikleri kurulunun işletme giderleri ile ilgili kararları, İcra ve İflas Kanunu'nun 68. maddesinin 1. fıkrasında belirtilen belgelerden sayılır" hükmü yer almaktadır.
 Anılan madde hükmüne göre, kat malikleri kurulu kararları ve kesinleşmiş işletme projeleri, İİK'nun 68/1. maddesinde yazılı belgelerden olup, geçersizliği genel mahkemelerde açılacak bir dava ile kanıtlanmadığı sürece ilamsız takibe konu edilebilir.
 
@@ -65,6 +73,8 @@ Takip konusu olan alacaklı ...nin alacağının varlığı, İİK'nun 68/1. mad
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 21. HD 2015/12332 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/195719200)
 
 Davacı, davalılardan işverene ait işyerinde 20/09/2002-15/12/2012 tarihleri arasında geçen çalışmalarının tespitine karar verilmesini istemiştir.
 
@@ -81,6 +91,8 @@ Somut olayda, davacının dava dışı... faal olduğu dönemde, kooperatif nezd
 SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/6930 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119974000)
 
 Davacı vekili, müvekkilinin kooperatif üyesi sıfatıyla, davalı kooperatifin inşa ettiği M... Sanayi Sitesinde dört adet işyerine sahip olmak niyeti ile davalı kooperatife üye olduğunu, müvekkilinin M6 Blok 44, 46, 48 ve 50 numaralı dört adet dükkanı birleştirerek kullanmak istediğini davalı kooperatife önceden bildirdiğini, bu dört adet dükkanın ara duvarları, banyo, tuvalet ve merdivenleri kaldırılmak suretiyle tek parça halinde inşa edildiğini, davacının teslim aldığı dört birimden oluşan dükkanı halen kullanmakta olduğunu, davacının 30.04.2011 tarihli genel kurul öncesi kendisine teslim edilen dükkanlardaki eksik inşaat işlerinin kooperatife maliyetinin dört adet standart dükkana göre 51.450,00 TL olduğunu gördüğünü, davacının her bir dükkanı için standart maliyet üzerinden ödeme yaptığını, davalı kooperatife Gaziosmanpaşa 4.
 
@@ -102,6 +114,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazla
 
 ## Yargıtay 23. HD 2015/6217 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/117968100)
+
 Davacı, görevsiz Gemlik Sulh Hukuk Mahkemesi'ne sunduğu dava dilekçesinde, davalı kooperatifin üyesi olduğunu, kooperatife aidat ödediğini, site yönetimine geçildiği belirtilerek site yönetimince kendisinden aidat talep edildiğini, ödenmemesi halinde icra yolu ile tahsil edileceğinin bildirildiğini, kooperatifin kat irtifakı ve kat mülkiyeti tapusunun mevcut olmadığını, sahte site yönetimi oluşturduklarını, 2010 ve 2011 döneminde aidatlarını yatırdığını, 20 senedir bitmeyen yapı kooperatifine aidat toplandığını, bu durumun haksız kazanç ve sahtekarlık olduğunu ileri sürerek, kooperatifin hesabına tedbir konulmasını, yatırdığı aidatların yasal faiziyle tarafına iadesini ve kooperatife kayyım atanmasını talep ve dava etmiştir.
 
 Davalı M..
@@ -119,6 +133,8 @@ istemler bakımından ticari dava olmadığı, davalı site yönetimi ve site y�
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacının temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/2087 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/201931800)
 
 Davacı vekili, müvekkilinin davalı kooperatifin 06.04.2014 tarihli genel kurulunda kooperatifin faaliyet raporuna, bilanço ve gelir hesaplarına ilişkin oylamalarda ve 7. maddede klas farklarından gelen gelirin kooperatifin ortak giderlerinde kullanılacağına ilişkin oylamada red oyu kullandığını, ancak bu kararların oy çokluğu ile genel kurulda kabul edildiğini, klas farkının konum olarak daha değerli daire isabet eden ortakların konum olarak daha değersiz daire isabet eden ortaklara ödemesi gereken denkleştirme bedeli olduğunu, bu paranın kooperatifin ortak giderlerinde kullanılmasının yasal olarak mümkün olmadığını, yasaya aykırı olarak alınan genel kurul kararının iptalini talep ettiklerini, önceki genel kurulda klas farklarının toplantı tutanağının 12. maddesinde tapularla birlikte ödenmesine karar verilmekle birlikte tespit edilen klas farklarının zamanında hak sahibi olan davacıya ödenmediğini, klas farklarının güncellenerek bugünkü değer üzerinden yeniden tespit edilip davacıya ödenmesinin gerektiğini ileri sürerek, 06.04.2014 tarihli genel kurul kararının iptali ile fazlaya ilişkin talep ve dava hakları saklı tutulmak kaydı ile yeniden değerlendirme yapılarak tespit edilecek
 10.000,00 TL klas farkının yasal faizi ile birlikte tahsilini talep ve dava etmiş; 12.11.2014 tarihli ıslah dilekçesi ile dava değerini 15.000,00 TL olarak artırmıştır.
@@ -139,6 +155,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin
 
 ## Yargıtay 21. HD 2014/25282 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/108038300)
+
 Davacı, davalılardan işverenlere ait işyerinde 10/04/2006-04/06/2010 tarihleri arasında çalıştığının tespitine karar verilmesini istemiştir.
 
 …
@@ -156,17 +174,23 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 18. HD 2014/14893 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107132900)
+
 Birden fazla parselde kurulu bulunan site kat malikleri kurulu kararı uyarınca açılan davada genel hükümlere göre karar verileceği gözetilerek davanın konusunu oluşturan ortak gider alacaklarının kooperatifin ferdileşmeye geçtiği tarih olan 31/07/2007 tarihinden itibaren davalının sorumlu bulunduğu gözetilerek, davacı tarafa talep edilen aidatların hangi yıllara ait olduğu açıklattırıldıktan sonra, bilirkişi kurulları arasındaki çelişki yeni bir bilirkişi raporu almak suretiyle giderilip sonucuna göre karar vermek gerekirken izah edilen gerekçelerle ilk bilirkişi raporuna göre karar verilmesi doğru görülmemiştir.
 
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 18. HD 2014/14616 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107109100)
+
 Dava üzerinde kat mülkiyeti kurulu bulunan 28909/5 parseldeki yönetim ile toplu yapı yöneticisi sıfatını taşımayan, dava konusu parseldeki belli bir kısım işlerin yapımı için kat malikleri kurulunca yönetime verilen yetkiye dayanılarak davacı işletme kooperatifi ile yapılan sözleşme hükümlerinin yerine getirilmemesinden kaynaklanan alacak istemine ilişkin olup, davacı site yöneticisi olmadığı gibi, dava konusu parselde de kat maliki olmadığı anlaşılmıştır. Davanın bu niteliği itibariyle, kat mülkiyeti yasası hükümlerinden kaynaklanmadığı, sözleşmeye dayalı olup genel hükümler çerçevesinde çözümlenmesi ve genel hükümlerin uygulanması gerektiğinden görev de buna göre tespit edilmelidir. Hukuki uyuşmazlıklarda asliye hukuk mahkemelerinin görevi asıl, sulh hukuk mahkemesinin görevi ise istisna olup, özel bir kanun hükmü ile açıkça sulh hukuk mahkemesinde bakılacağı bildirilmeyen bütün dava ve işler, asliye hukuk mahkemesinde görüleceğinden, mahkemece tarafların tüm delilleri toplanıp sonucuna göre karar verilmesi gerekirken, davanın sulh hukuk mahkemesinin görevine girdiği gerekçesi ile görevsizlik kararı verilmiş olması doğru görülmemiştir.
 
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/7753 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119309800)
 
 Davacı vekili, müvekkilinin davalı kooperatifin ortağı ve 3. Blok B2 5 ve 7 no'lu Bağımsız bölümlerin maliki olduğunu, 11.03.2008 tarihli genel kurulun 10. maddesi ile alınan karar doğrultusunda davalı kooperatif yönetim kurulunun izni ile 7 no'lu işyerinin Y. K.
 
@@ -182,6 +206,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin tüm temyiz itirazla
 
 ## Yargıtay 18. HD 2014/1613 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106454200)
+
 Davacı vekili dava dilekçesinde, davalı tarafından ödenmeyen ortak gider borcunun tahsili için yürütülen icra takibine yapılan itirazın iptali ile takibin devamı ve % 40 icra inkar tazminatı istemiş, mahkemece davalının kooperatif üyesi dava dışı G. B...'dan taşınmazı 22.09.2006 tarihinde satın aldığı, bilirkişi raporuna göre, defter kayıtlarında davalı adına herhangi bir borç kaydının bulunmadığı, ayrı defterlerde taşınmazın önceki maliki dava dışı G. B..'ın kooperatif üyesi olarak göründüğü, onun da borç kaydının bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 634 Sayılı Kat Mülkiyeti Yasasının 17. maddesinin son fıkrası gereğince kat irtifakı kurulmuş gayrimenkullerde yapı fiilen tamamlanmış ve bağımsız bölümlerin üçte ikisi fiilen kullanılmaya başlanmışsa kat mülkiyeti hükümleri uygulanır. Dosya içindeki bilgi ve belgelerin ve özellikle bilirkişi raporunun incelenmesinden, dava konusu taşınmazda 2000 yılında kat irtifakının kurulduğu, bağımsız bölümlerin halen inşaat halinde olup kullanıma hazır olmadığı anlaşılmaktadır. Bilirkişi raporuna göre defterlerde davalı adına borç kaydının bulunmadığı bildirilmiş ise de, tapu kaydına göre davalının bağımsız bölümünü 2006 yılında satın almış olduğu, icra dosyasına göre de icra takibine konu borcun 15.02.2007 ila 15.12.2007 dönemine ait olduğu anlaşılmakla bu alacak konusu dönemde davalının bağımsız bölümün maliki olduğu anlaşılmaktadır. Her ne kadar davacı kooperatif olarak görünüyorsa da dosya kapsamı itibarı ile site yönetimini sürdürdüğünden, davalı, kooperatife üye olmasa dahi kat maliki olarak aidat borcunu ödemekten sorumludur.
@@ -190,6 +216,8 @@ Bu nedenle icra takibine esas dönemde bağımsız bölüm maliklerinin ödemesi
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/5733 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/506556600)
 
 Davacı vekili, davalının müvekkili işletme kooperatifinin üyesi olduğunu, 2002 yılında dükkanını tapuda devrettiği halde hissesini devretmediğini, ayrıca kooperatif üyeliğinden çıkma konusunda hiçbir girişiminin olmadığını, kooperatif genel kurul kararları ile belirlenen aidat ve gecikme cezası borçlarını bu güne kadar ödemediğini, davalının ....570,00 TL bakiye aidat ve ara ödeme alacağı ile ....114,70 TL gecikme alacağının tahsili için başlatılan ... takibine haksız olarak itiraz ettiğini ileri sürerek, itirazın iptali ile %40 ... inkar tazminatının tahsilini talep ve dava etmiştir.
 
@@ -203,6 +231,8 @@ kooperatifin genel kurullarında belirlenen faiz oranlarının uygulanması sure
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 23. HD 2013/5200 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/87151700)
 
 Davalı vekili, müvekkilinin kooperatiften edindiği daireyi bütün hak ve borçları ile devrettiğini, bundan sonraki aidat ödemelerinden devralan kişinin sorumlu olduğunu, müvekkilinin kooperatif üyeliğinden çıkma isteğini Karşıyaka 5. Noterliği'nin 10.05.2011 tarih ve 14285 sayılı ihtarnamesi ile bildirdiğini, savunarak, davanın reddini ve %40 kötüniyet tazminatının tahsilini istemiştir.
 
@@ -221,6 +251,8 @@ Bu durumda mahkemece, davalının istifa ihtarnamesinin davalı kooperatife ula�
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/2091 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/483773300)
 
 Davacı, davalı kooperatifin hem ortağı hem de hukuk müşaviri olduğunu, site yönetimine geçileceğinden 31.....2009 tarihinde müşavirlik görevinin sona erdirileceğinin kendisine bildirildiğini, yönetim kurulu kararıyla bu sözleşmenin sona erdirilmesinin hukuken mümkün olmadığını ileri sürerek, yönetim kurulunun ....01.2009 tarihli kararının iptaline karar verilmesini talep ve dava etmiştir.
 

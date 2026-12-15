@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2015/6213 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118883900)
+
 Davacı vekili, davalı kooperatifin 30.12.2013 tarihinde yapılan olağan genel kurul toplantısına çağrının usulüne uygun yapılmadığını, müvekkilinin toplantıya usulüne uygun olarak çağrılmadığını, bu hususun anasözleşme hükümlerine ve iyiniyet esaslarına aykırılık teşkil ettiğini, tasfiye kurulu başkanı Ş... ve üye D.... ortaklardan genel kurul kararı olmadan aidat topladıklarını, bu aidatları hesaplara intikal ettirmediklerini, kooperatifin elektrik ve su aboneliğinin kapanmadığını, Babaeski Vergi Dairesi'ne Harita ve Kadastro mühendisinden kesilen stopaj ve diğer kesintilerin ödenmediğini ileri sürerek, 30.12.2013 tarihli genel kurul toplantısında alınan tüm kararların iptaline, aksi düşünülür ise 5, 6, 7 ve 8 nolu kararların iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı kooperatif temsilcisi, genel kurul toplantısının davacının bilgisi dahilinde yapıldığını, davacının dilekçe sunduğunu, kooperatifin amacına ulaştığını, yapı kullanım belgesi alıp tapuların çıkarıldığını, Ticaret Sicil Gazetesi'nde ilanının yapıldığını savunarak, davanın reddini istemiştir.
@@ -44,6 +46,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin 
 
 ## Yargıtay 8. HD 2015/6029 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/152333400)
+
 Davalı-karşı davacı vekili aracılığıyla cevaben kendi adına kayıtlı dava konusu taşınmazın satın alınmasında davacının katkısının bulunmadığını, aksine ödemelerin babası tarafından yapıldığını açıklayarak davanın reddini savunmuştur. Karşı dava olarak davalının adına kayıtlı aracın satın alınmasında kendisi ve ailesinin katkısı bulunduğunu açıklayarak TMK'nun ilgili hükümleri gereği mal rejimi tasfiye edilerek fazla hakları saklı kalmak kaydı ile 5.000,00 TL katılma alacağının davacı-karşı davalıdan tahsiline karar verilmesini talep ve dava etmiş, 03.05.2013 tarihli ıslah dilekçesi ile talep miktarını 7.750,00 TL ve yasal faiz olarak arttırmıştır.
 
 …
@@ -53,6 +57,8 @@ Toplanan delil ve tüm dosya kapsamına göre; öncelikle dava konusu edilen SS 
 Açıklanan nedenlerle davacı-karşı davalı vekilinin ve davalı-karşı davacı vekilinin temyiz itirazları bu bakımdan yerinde görüldüğünden kabulü ile usul ve yasaya aykırı olan Yerel Mahkeme kararının 6100 sayılı HMK.'un Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi gereğince BOZULMASINA ve taraflarca HUMK'nun 388/4. (HMK m.297/ç) ve HUMK'nun 440/I maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 15 gün içinde karar düzeltme isteğinde bulunulabileceğine ve 129 …
 
 ## Yargıtay 23. HD 2015/5695 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118660400)
 
 Davacı vekili, Bursa ili Orhangazi ilçesi S.S. Üreğil Köyü Tarımsal Kalkınma Kooperatifi'nin genel kurul toplantısını 2006 yılından bu yana yapmadığını, kanuni organlarını teşekkül ettiremeyen kooperatifin amacına ulaşma imkânının kalmadığını ileri sürerek, 1163 sayılı Kooperatifler Kanunu'nun ilgili maddeleri uyarınca kooperatifin feshi ile tasfiye memuru atanmasını talep ve dava etmiştir.
 
@@ -74,6 +80,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazla
 
 ## Yargıtay 15. HD 2015/5260 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/131462100)
+
 Yargılamanın başlangıcında davanın açıldığı Ankara 8. Asliye Ticaret Mahkemesi dava dilekçesini davalının “............/Ankara” adresine tebliğe çıkarılmış ve tebligatın bila gelmesi üzerine davalı kooperatifin sicil adresi Ankara Ticaret Sicil Müdürlüğü'nden sorulmuş, alınan cevabî yazıda davalı kooperatifin tasfiye halinde olduğu kooperatifin sicil adresinin "....................../Ankara" olduğu ve tasfiye memurlarının adresinin "................. Ankara" olduğunun bildirildiği ve bunun üzerine davalı kooperatifin tasfiye memurlarının adresi olan ".............Ankara" adresine dava dilekçesi tebliğe çıkarılmış ve tebligatın bila ikmâl gelmesi üzerine de davalı kooperatifin sicil adresi olan “..........Ankara” adresine Tebligat Kanunu'nun 35. maddesine göre tebligat yapılarak işin esasına girilmiş,bundan sonra tüm tebligatlar bu adrese TK'nın 35. maddesine göre yapılarak karar dahi bu adrese tebliğ edilerek temyiz incelemesine gönderilmiştir.
 
 …
@@ -82,9 +90,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın davalı yararına BOZULMASINA 
 
 ## Yargıtay 21. HD 2015/4014 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397087900)
+
 Gıyabi hükmün davalılardan ... Yapı Kooperatifi'ne tebliğ edilmediği anlaşılmakla ... Ticaret ve Sanayi Odası'nın yazısında davalı ... Yapı Kooperatifi'nin tasfiye halinde olduğu belirtildiğinden tasfiye memuruna hükmün yöntemince tebliğ edilerek temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanunu' nun 432. maddesindeki prosedür işletildikten sonra gönderilmek üzere dosyanın mahalline GERİ ÇEVRİLMESİNE, 03/03/2015 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 23. HD 2015/3740 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/201141700)
 
 Davacı vekili, kooperatif aidatı ile işlemiş faizlerinin tahsiline yönelik yapılan icra takibine haksız olarak itiraz edilmesi sonucu takibin durduğunu ileri sürerek, davalının itirazının iptali ile %40 oranında icra inkar tazminatının tahsilini talep ve dava etmiştir.
 
@@ -101,6 +113,8 @@ Kooperatif ile ortağı arasında parasal yükümlülükler ile ilgili uyuşmazl
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/2696 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/203149600)
 
 Davacı vekili, müvekkilinin davalı kooperatife 16 yıldır üye olduğunu, tüm ödemeleri yapmış olmasına rağmen konutunun eksik olarak kendisine teslim edildiğini, arkasından da 29.06.2002 tarihli karar ile üyelikten ihraç edildiğini, müvekkilinin açtığı dava sonucunda ihraç kararının ... Asliye Ticaret Mahkemesinin 2003/227 Esas sayılı dosyası ile iptal edildiğini, fakat kooperatifin 2. kez 16.07.2005 tarihli karar ile müvekkilini tekrar ihraç ettiğini, ayrıca müvekkiline karşı ... Asliye Hukuk Mahkemesinde 2012/204 Esas sayılı dava ile tapu iptali ve tescil davası açtığını, bu kararın Dairemizin 2011/3408 Esas sayılı kararı ile, ihraç kararındaki tebliğler nedeniyle müvekkili lehine bozulduğunu ve yerel mahkemelerce iş bu davayı açmak üzere kendilerine süre verildiğini ileri sürerek, 16.07.2005 tarihli ortaklıktan ihraca ilişkin kararın iptalini talep ve dava etmiştir.
 
@@ -121,6 +135,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin
 
 ## Yargıtay 23. HD 2015/2622 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/203152200)
+
 Davacı vekili, kooperatif anasözleşmesinin 5. maddesi uyarınca kooperatif faaliyetlerinin 15 yıl ile sınırlandırıldığını, bu süre içerisinde kooperatif faaliyetlerinin tamamlanamadığını, bu sürenin uzatılması konusunda ...'na başvurulduğunu, ancak ilgili Bakanlığın kooperatifin faal olduğuna dair mahkeme kararı talep ettiğini ileri sürerek, kooperatifin faal olduğunun tespitine karar verilmesi talep ve dava etmiştir.
 
 Mahkemece, iddia ve dosya kapsamına göre; idari işlemlere esas teşkil edecek şekilde tespit kararı verilemeyeceği gerekçesiyle, davanın reddine karar verilmiştir.
@@ -138,6 +154,8 @@ Bu durumda kooperatifin Bayındırlık ve İskan Bakanlığı'nın 2010/24 no'lu
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/2378 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202223100)
 
 Davacılar vekili, davalı kooperatifin üyesi olan davalılardan ...'ın 1987 yılında kooperatif üyeliğinden çıkarılması üzerine yerine müvekkillerinin murisi...'ın üyeliğe alındığını, davalı ...'ın, ihraç kararının iptali istemiyle kooperatif aleyhine açtığı davanın kabul edilmesinin ardından, müvekkilerinin murisi aleyhine de tapu iptal ve tescil davası açtığını ve bu dava neticesinde müvekkillerinin murisine tahsis edilen dairenin davalı ... adına tesciline karar verildiğini, oysaki bu daireye ilişkin tüm parasal yükümlülüklerinin müvekkillerinin murisi tarafından yerine getirildiğini, davalı ...'ın müvekkilleri aleyhine sebepsiz zenginleştiğini ve davalı kooperatifin haksız yere aldığı ihraç kararı ile bu zararın doğumuna neden olduğunu ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 6.000,00 TL'nin davalılardan tahsilini talep ve dava etmiş, ıslah yoluyla talebini 41.000,00 TL'ye yükseltmiştir.
 
@@ -158,6 +176,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı kooperati
 
 ## Yargıtay 23. HD 2015/2318 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/201495200)
+
 Davacı, ortağı olduğu davalı kooperatifin 22.01.2012 tarihinli genel kurul toplantısında alınan kararların 09.02.2012 tarihli ticaret sicil gazetesinde yayınlanarak geçerlilik kazandığını, toplantı nisabı aranmaksızın genel kurulun yapıldığını, alınan bazı kararlarla yönetim kurulu ve denetçilerin ibra edildiğini, bilançonun onaylandığını, kooperatif üyelerine ek aidat yükümlülüğü getirildiğini, bu kararların tasfiye amacının dışında olduğunu ve 25 üye ile toplanılan genel kurulda alınan kararların mutlak butlan ile batıl olduğunu ileri sürerek, 22.01.2012 tarihli genel kurul toplantısında alınan 6,7 ve 8 numaralı kararların mutlak butlanla batıl olduğunun tesbitine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davanın bir aylık hak düşürücü süre içinde açılmadığını, ayrıca davalı kooperatif tasfiye halinde olduğundan toplantı nisabı aranmaksızın toplanılıp kararların oy çokluğu ile alındığını savunarak, davanın reddini istemiştir.
@@ -173,6 +193,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 8. HD 2015/1778 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/155078500)
+
 Davalı vekili, davacının ev hanımı olduğunu, hiçbir gelirinin olmadığını, dairenin davalı tarafından satın alındığını, Asliye Hukuk Mahkemesi'nin 2003/324 Esas, 2004/605 Karar sayılı ilamı ile aynı konu hakkında kesin bir hüküm bulunduğunu, yazlık evin ise davalının emekli ikramiyesi ile satın alındığını açıklayarak davanın reddini savunmuştur.
 
 …
@@ -184,6 +206,8 @@ Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına, me
 Açıklandığı üzere, her iki davanın konusu birbirinden farklı olup hukuki sebep yönünden benzerlik bulunmamaktadır. Bu durumda, Asliye Hukuk Mahkemesi'nin 2003/324 Esas, 2004/605 Karar sayılı dava dosyası eldeki dava yönünden davacı aleyhine kesin hüküm teşkil etmez ise de; toplanan deliller itibarıyla davacının ev hanımı olduğu, çalışmadığı, dava konusu taşınmazın satın alınmasına katkısı bulunmadığı hususlarının eldeki dosya bakımından “güçlü delil” teşkil edeceğine, davacıyı bağlayacağına, eldeki dosyada dinlenen tanıkların da davacının iddialarını ispatlamaya yeterli olmadığına, davalının iddialarını doğrular nitelikte olduğuna göre mahkemece, yazılı gerekçe ile davanın reddine karar verilmesi gerekirken …
 
 ## Yargıtay 23. HD 2015/574 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202515400)
 
 Davacı vekili, komisyon marifetiyle yapılan inceleme sonunda davalı kooperatifin genel kurul toplantılarını 1995 yılından bu yana yapmadığından kanuni organlarını teşekkül ettiremediğinin saptandığını, tanzim edilen inceleme raporu ile davalı kooperatifin kurulduğu tarihten itibaren herhangi bir faaliyette bulunmadığı gibi bu tarihten sonra da herhangi bir çalışma yapamayacağının tespit edildiğini ileri sürerek, davalı kooperatifin kendiliğinden münfesih sayıldığının tespiti ile kooperatife tasfiye heyeti atanmasına karar verilmesini talep ve dava etmiştir.
 
@@ -201,6 +225,8 @@ SONUÇ: Yukarıda (1) no'lu bentte açıklanan nedenlerle, davacı vekilinin tem
 
 ## Yargıtay 23. HD 2015/454 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/200050500)
+
 Davacı, davalı kooperatifin inşaa ettiği konutları üyelerine teslim ettiğini, ancak taşınmazlara ait tapuları üyelerinin adına devredip ferdileşmeye geçmediğini ileri sürerek, kooperatifin ihyasını talep ve dava etmiştir.
 
 …
@@ -214,6 +240,8 @@ Dava, ticaret sicilinden terkin edilen kooperatifin ihyası istemine ilişkindir
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı Hazine vekilinin itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 8. HD 2014/22102 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98779200)
 
 Davacılar vekili, tarafların 1983 yılında evlendiklerini, evlilik birliği içerisinde 1991 ve 1996 yıllarında edinilen iki adet kooperatif üyeliğinin gerek edinilmesi gerekse aidatların ödenmesine müvekkilinin katkıda bulunduğunu, vekil edenin bu taşınmazlar üzerinde 1/2'şer oranında hak sahibi olduğunu açıklayarak fazlaya ilişkin hakları saklı kalmak üzere şimdilik 10.000 TL katkı alacağının yasal faiziyle birlikte davalıdan alınmasına karar verilmesini talep etmişir. Davacı vekili, 18.09.2013 tarihli ıslah dilekçesinde özetle; dosyada mevcut bilirkişiler raporuyla belirlenen 266.280 TL alacağın dava tarihinden geçerli olmak koşuluyla yasal faiziyle birlikte davalı taraftan tahsilini istemiştir.
 
@@ -232,6 +260,8 @@ bulunmamaktadır.
 Davacı vekili ile davalı vekilinin temyiz itirazları açıklanan nedenlerle yerindedir. Kabulüyle, yerel mahkeme kararının 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 5. HD 2014/15827 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/96183900)
 
 Mahkemece, davacının dava ehliyeti bulunmadığından bahisle davanın reddine karar verilmiş; hüküm, davacı kooperatif vekilince temyiz edilmiştir.
 

@@ -35,6 +35,8 @@ Teminat mektubunun bir garanti sözleşmesi niteliğinde olduğu kabul edilmekte
 
 ## Danıştay 13. D. 2024/1757 E., 2024/4825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120011500)
+
 Bu durumda, davacı şirket tarafından sunulan kefalet senedinin (sigorta poliçesinin) sahte olduğu yönünde ihtilaf bulunmamakla birlikte, ... Aracılık ve Danışmanlık Hizmetleri Limited Şirketi tarafından acente olarak faaliyet göstermesini mümkün kılan uygunluk belgesi henüz iptal edilmemiş iken ...
 Anonim Şirketi'nin acentesi olduğundan bahisle söz konusu kefalet senedinin (sigorta poliçesinin) tanzim edildiği, ayrıca davalı idareye hitaben düzenlenen 'Kefalet Senedi Teyidi Hakkında' konulu yazıda bahsi geçen kefalet senedinin (sigorta poliçesinin) yetkili kişilerce imzalandığının ve şirketleri tarafından verildiğinin teyit edildiğinin belirtildiği, mezkur kefalet senedinin (sigorta poliçesinin) tanzim edilmesinin ertesi günü davacı tarafından prim tutarı olarak 1.296.000,00-TL'nin EFT yoluyla transfer edildiği, idarece anılan kefalet senedinin (sigorta poliçesinin) sahte olduğunun şifahi olarak bildirilmesi üzerine davacı tarafından bahse konu kefalet senedinin (sigorta poliçesinin) sahte şekilde düzenlenmesi nedeniyle dolandırıldığı iddiasıyla Ankara Cumhuriyet Başsavcılığına suç duyurusunda bulunulduğu, davalı idare tarafından da şikayette bulunulması üzerine Ankara Cumhuriyet Başsavcılığınca mezkur kefalet senedinin (sigorta poliçesinin) sahteliğiyle ilgili olarak davacı şirketin yetkili temsilcisi A.K. isimli şahıs hakkında yürütülen adli soruşturmanın kovuşturmaya yer olmadığı kararıyla sonuçlandığı, bahse konu kararın gerekçesinde özetle, adı geçen yetkili temsilcinin
 belgenin sahte olarak düzenlendiğini bilmeden kuruma ibraz ettiği, sahtecilik kastının bulunmadığı ve kurumca belgenin kontrolü yapıldıktan sonra sözleşmenin imzalandığı şeklinde tespitlere yer verildiği, ayrıca anılan Cumhuriyet Başsavcılığınca uyuşmazlık konusu olayla ilgili olarak dava dışı şahıslar hakkında düzenlenen iddianamede davacı şirketin yetkili temsilcisi A.K. isimli şahsın müşteki olarak yer aldığı, davacının söz konusu kefalet senedini (sigorta poliçesini) sahte şekilde düzenlediğinden ya da sahteliğini bilerek kullandığından bahsedilmesinin mümkün olmadığı;
@@ -46,6 +48,8 @@ Cumhuriyet Başsavcılığınca uyuşmazlık konusu olayla ilgili olarak davacı
 
 ## Danıştay 9. D. 2021/4255 E., 2023/1282 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/917238800)
+
 11/08/1989 tarih ve 20249 sayılı Resmi Gazetede yayımlanan Türk Parası Kıymetini Koruma Hakkında 32 Sayılı Karar'ın 18. maddesinin 4. fıkrasında; bankaların, yurt dışına ödenen teminat mektubu, garanti ve kefalet bedelleri hakkında transfer tarihinden itibaren, bunların dışındaki Türkiye'de yerleşik kişilerin ise, dışarıda yerleşik kişilere hitaben verdikleri garanti ve kefaletlerle ilgili olarak düzenleme tarihinden itibaren 30 gün içinde Müsteşarlığa bilgi verecekleri ifade edilmiştir.
 
 …
@@ -53,6 +57,8 @@ Cumhuriyet Başsavcılığınca uyuşmazlık konusu olayla ilgili olarak davacı
 2…. Bölge İdare Mahkemesi ... Vergi Dava Dairesinin … tarih ve E:…, K:… sayılı kararının, yukarıda yazılı gerekçeyle ONANMASINA …
 
 ## Danıştay 13. D. 2016/4439 E., 2021/5420 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/748002300)
 
 …
 
@@ -79,6 +85,8 @@ Asıl borçlu …A.Ş. hakkında …tarih ve …sayılı ödemeye çağrı mektu
 2\. 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesi uyarınca …İdare Mahkemesi'nin …tarih ve E:…, K:…sayılı kararının BOZULMASINA …
 
 ## Danıştay 13. D. 2018/3036 E., 2018/3052 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586088300)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesi'nce verilen kararda;
 
@@ -155,6 +163,8 @@ Böyle olunca muvakkat ithalatçıya rücu hakkının tanınması Medeni Kanunun
 
 ## Yargıtay HGK 2022/1386 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847947900)
+
 Davacı vekili; müvekkili ile davalı ...
 
 …
@@ -173,6 +183,8 @@ Davacı vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASIN
 
 ## Yargıtay HGK 2022/354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773477600)
+
 Davacı vekili dava dilekçesinde; BDDK kararı ile ...T.A.Ş.’nin tüm aktif ve pasifleri ile ... Bankası A.Ş. bünyesinde birleştirildiğini, davalı borçluların ...T.A.Ş. ...
 
 …
@@ -188,6 +200,8 @@ Genel kredi sözleşmesinin 41. maddesinde gayri nakdi kredi açılması ve kull
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2020/669 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/615719700)
 
 5\.
 
@@ -208,6 +222,8 @@ Ayrıca 15.06.2011 tarihli Okul Servis Hizmet Sözleşmesi’nin 11. maddesinde 
 Asıl davada ve birleşen İstanbul 30. Asliye Ticaret Mahkemesinin 2013/29 E. sayılı dosyasında davacı-birleşen İstanbul 12. Asliye Ticaret Mahkemesinin 2012/56 E. sayılı dosyasında davalı ... Turizm Taşımacılık A.Ş. vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında belirtilen ve yukarıda açıklanan ilave gerekçe ve nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2020/290 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/602087800)
 
 4\.
 

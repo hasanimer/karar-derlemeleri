@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2018/2924 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/432715800)
+
 Davacı yüklenici şirket ile davalı kooperatif arasında ... 8. Noterliği'nde imzalanan 08.02.1996 tarih, 3394 yevmiye nolu inşaat yapım sözleşmesi ile davacı yüklenici davalı kooperatife ait inşaatın sözleşmede öngörülen şartlarda yapımını üstlenmiştir. Sözleşmenin 2. maddesinde; hakedişlerin Bayındırlık ve İskan Bakanlığı'nın birim fiyatları ile düzenleneceği, 3. maddesinde; inşaat yıllara sari olduğu için her yılın birim fiyatının o yılın o yıl içindeki imalâtlara uygulanacağı, 5. maddesinde; birim fiyatları bulunmayan imalâtlar için analiz yapılarak fiyat tespiti yapılacağı, 9. maddesinde; hakedişi yapılan imalâtlara ödeme tarihinden sonra fiyat farkı ödenmeyeceği, eğer bedeli ödenmeyen imalâtlar var ise bu imalâtların ödemesinin ertesi yıla kalması halinde ödendiği yılın fiyatlarının uygulanacağı, 11. maddesinde; belirlenen şekilde yapılan hakedişe hakediş tutarının %15'i kadar fark ilave edilerek ödeme yapılacağı kararlaştırılmıştır.
 Bu sözleşmenin hükümlerine göre davacı yüklenicinin gerçekleştirdiği imalâtların her yıl için ayrı ayrı ve yapıldıkları yıl Bayındırlık ve İskan Bakanlığı'nın birim fiyatlarına hakediş tutarının %15'i kadar fark ilave edilerek hesaplanması, aynı yıl içerisinde ödenmeyen imalâtlar için ödendiği tarihe kadar sözleşmenin 9. maddesi gereğince ödeme yılı fiyat farkının uygulanması, buna göre hesaplanacak toplam imalât bedelinden kanıtlanan ödemeler düştükten sonra varsa yüklenici alacağının hüküm altına alınması ve koşulları varsa davacı yüklenicinin TMK'nın 893. ve devamı maddelerinde düzenlenen kanuni ipotek talebinin değerlendirilerek hüküm altına alınması gerekmektedir.
 
@@ -33,6 +35,8 @@ Dava tarihinde yürürlükte bulunan 818 sayılı Borçlar Kanunu'nun 53. ve 01.
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı yüklenici vekilinin diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile hükmün davacı yüklenici yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2018/2889 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/431384900)
 
 Davacılar vekili 07.09.2016 tarihli temyize cevap dilekçesi ile ıslahla ileri sürülen talepleri yönünden hükmün düzeltilerek onanmasını talep etmiş ise de; dilekçesi temyiz defterine kayıtlı olmadığı gibi temyiz harcının da yatırılmadığı ve bu arada temyiz süresi de geçmiş olduğundan, katılma yoluyla temyiz talebinin süre yönünden reddine karar vermek gerekmiştir.
 
@@ -48,6 +52,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacıların temyiz istemini
 
 ## Yargıtay 23. HD 2018/2008 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421711800)
+
 Davacı alacaklı kooperatif vekili, davalı arsa sahibi ... ile yüklenici borçlu ... İnşaat Emlak Tur ve Tic. Ltd.
 
 …
@@ -58,6 +64,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle asıl davada davac
 
 ## Yargıtay 15. HD 2018/1730 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421620000)
+
 Davacı asıl davada davalı ... aleyhine açtığı davasında davalı hakkında orman kanununa muhalefetten 10.10.2011 tarihli orman suç zaptının tanzim olunduğunu, davalı tarafından suç zaptına konu haksız eylem nedeniyle kurumun zarara uğratıldığını belirterek toplam 26.001,91 TL tazminatın davalıdan tahsiline karar verilmesini istemiş, birleşen dosyada ...
 
 …
@@ -65,6 +73,8 @@ Davacı asıl davada davalı ... aleyhine açtığı davasında davalı hakkınd
 Bozmaya uyulduğuna göre bozmada belirtilen hususlar yararına olan taraf için usuli kazanılmış hak oluşturacağından bozma uyarınca inceleme yapılması zorunludur. Buna rağmen mahkemece hükmüne uyulan bozma ilâmına göre davalı kooperatifin eser sözleşmesi kapsamında sorumluluğunun kapsamının, konusunda uzman bilirkişiden alınacak rapor ile hesaplattırılıp sonucuna göre karar verilmesi gerekirken herhangi bir bilirkişi incelemesi yaptırılmaksızın davacı tarafından sunulan belgelere göre karar verilmesi doğru olmamış, bozulması gerekmiştir.
 
 ## Yargıtay 14. HD 2017/9319 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/385343600)
 
 Dava, yüklenicinin temlikine dayalı tapu iptal ve tescil isteğine ilişkindir.
 
@@ -75,6 +85,8 @@ Davadaki istemin dayanağı davacı ile dava dışı arsa sahibi ... Konut Yapı
 O halde mahkemece yapılması gereken iş, davacıya 31.03.1995 tarihli 13769 yevmiye nolu satış vaadi ve kat karşılığı inşaat sözleşmesinin arsa sahibi olarak tarafı olan ... Konut Yapı Kooperatifi hakkında dava açmak üzere mehil vermek, açılırsa o davayı eldeki dava dosyasıyla birleştirmek, arsa sahiplerinin savunma ve delillerini toplamak, yüklenicinin inşaat sözleşmesi ve ek protokol gereğince temlik şartlarını ve edim borcunu yerine getirip getirmediğini saptamak, bundan sonra tarafların iddia ve savunmaları incelenip değerlendirilerek, davacının istem sonuçları hakkında bir karar vermekten ibarettir.Eksik taraf teşkili ile davanın sonuçlandırılması doğru görülmemiş bu sebeple kararın bozulması gerekmiştir. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenle davalılar vekillerinin temyiz itirazlarının reddine, (2) numaralı bent uyarınca temyiz itirazının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 14. HD 2017/8434 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392154800)
 
 Dava, tahsis hakkına dayalı haksız elatmanın önlenmesi ve ecrimisil istemlerine ilişkindir.
 
@@ -92,6 +104,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Dairemizin 29.03.2016 tarih, 2016/876 E
 
 ## Yargıtay 20. HD 2017/7139 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/369568000)
+
 Dava, tapu iptal ve tescil istemine ilişkindir.
 
 …
@@ -99,6 +113,8 @@ Dava, tapu iptal ve tescil istemine ilişkindir.
 Bir hususa da temas etmek gerekir ki davacı şirket bu davayı, eser sözleşmesinin tarafı olan müteahhit namına hareket ederek açmaktadır. Açacağı davada en fazla alacağını tahsile yetecek miktarda hak ve alacağın borçlu adına tescilini isteyebilir. Yani mülkiyet hakkının doğrudan sahibi değildir. Davacı alacaklının bu davayı açmak için önce icra dosyalarında talep açarak yetki belgesi alması, yani hak sahibini temsil etmeye hakkı olduğunu belgelemesi gerekir. Bu durumda asıl davacı kooperatif-müteahhit olacağına göre davanın nitelendirmesi …
 
 ## Yargıtay 15. HD 2017/4235 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392338600)
 
 Davacı feshedilen kooperatife ait taşınmazlarda yapılmakta olan ve karkası bitmiş 8 blok binanın içi ve çevre düzenlemesi olarak bir kısım inşaat işlerini yaptığını, bu işi kooperatif yönetim kurulu üyesi olan ve aynı zamanda inşaatın müteahhitliğini yapan davalının verdiğini belirterek 69.400,00 TL alacağın yasal faiziyle tahsiline karar verilmesini istemiş, 16.02.2015 tarihli ıslah dilekçesiyle talebini 32.468,00 TL artırarak 101.868,00 TL'ye çıkartmış, davalı; kooperatifin yetkilisi sıfatıyla davacı ile iş ilişkisine girdiklerini, inşaatta müteahhitlik yapmasının söz konusu olmadığını belirterek davanın reddini savunmuş, mahkemece davanın kısmen kabulüne karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
 
@@ -110,9 +126,13 @@ SONUÇ: Yukarıda yazılı nedenlerle davalı vekilinin temyiz itirazlarının k
 
 ## Yargıtay 15. HD 2017/4015 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392340000)
+
 1163 sayılı Kooperatifler Kanunu'nun 99. maddesi uyarınca Kooperatifler Kanunu'ndan kaynaklanan hukuk davalarının tarafların sıfatlarına bakılmaksızın ticari dava olduğu kabul edilmişse de taraflar arasındaki uyuşmazlık, eser sözleşmesinden kaynaklandığından; genel olarak kooperatif ve ortakları arasındaki uyuşmazlıkların ifade edildiği Kooperatifler Kanunu'nun anılan hükmünün somut olayda uygulama yeri bulunmayıp, eldeki davanın Kooperatifler Kanunu gereği ticari dava olduğu sonucuna ulaşılması mümkün olmadığı gibi eser sözleşmesinden kaynaklanan uyuşmazlıkların asliye ticaret mahkemelerinde görüleceğine ilişkin bir düzenleme de mevcut değildir.
 
 ## Yargıtay 15. HD 2017/3748 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/376264900)
 
 Davalı kooperatif, duruşmalara katılmamış, davalı ... cevap dilekçesi ve savunmalarında bağımsız bölümü kooperatiften satın almadığı kendisi ve satın aldığı kişinin sözleşme ve kooperatifle ilgisinin bulunmadığını, iyiniyetli olduğunu ileri sürerek hakkındaki davanın esas ve husumet yönünden reddini istemiştir.
 
@@ -128,6 +148,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hük
 
 ## Yargıtay 23. HD 2017/3638 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/387302400)
+
 Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre, sözleşmenin ifa edilememesinde yüklenici kooperatifin kusurlu bulunduğu gerekçesiyle, asıl davanın kısmen kabulü ile sözleşmenin geriye etkili olarak feshine, 477.671,00 TL tutarındaki imalat bedelinin davalı arsa sahiplerinden tahsiline, yoksun kalınan kar payına ilişkin istemin reddine, birleşen 2014/109 E. sayılı davanın reddine, birleşen 2009/347 E. sayılı davanın kısmen kabulü ile 22.451,62 TL’nin davalı kooperatiften tahsiline karar verilmiştir.
 
 …
@@ -139,6 +161,8 @@ Sözleşmeye göre işin 24.04.1998 tarihi itibariyle teslimi gerekmekte olup, y
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, birleşen 2014/109 E. sayılı dava davacı kooperatif vekilinin tüm, asıl ve birleşen 2009/347 E. sayılı davalarda taraf vekillerinin diğer temyiz itirazlarının reddine, (2-a) numaralı bentte açıklanan nedenlerle asıl davada davalılar vekilinin, (2-b) numaralı bentte açıklanan nedenlerle asıl davada davacı vekilinin ve (2-c) numaralı bentte açıklanan nedenlerle taraf vekillerinin diğer temyiz itirazlarının kabulü ile hükmün, taraflar yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2017/2619 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392888200)
 
 Mahkemece, iddia, savunma, toplanan tüm delillerin birlikte değerlendirilmesi sonucunda, davalı arsa malikleri ile müteahhit... arasında gayrimenkul satış vaadi sözleşmesi ve kat karşılığı inşaat sözleşmesinin düzenlendiği, bu sözleşmeye istinaden... ili ...ilçesi ...mahallesi 1753 ada 54 parsel no'lu taşınmazın...e devredildiği, müteahhit... ile S.S. ...
 
@@ -152,6 +176,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, bir kısım davalılar vekilinin temyi
 
 ## Yargıtay 15. HD 2017/2333 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359825300)
+
 6100 sayılı HMK hükümlerine göre; aynı yargı çevresinde yer alan aynı düzey ve sıfattaki hukuk mahkemelerinde açılmış davalar, aralarında bağlantı bulunması durumunda, davanın her aşamasında, talep üzerine veya kendiliğinden ilk davanın açıldığı mahkemede birleştirilebilir. Birleştirme kararı, ikinci davanın açıldığı mahkemece verilir ve bu karar, diğer mahkemeyi bağlar (HMK 166/1). Birinci davanın açıldığı mahkeme, talebin kabulü ile davaların birleştirilmesine ilişkin kararın kesinleşmesinden itibaren, bununla bağlıdır (HMK 166/2). Birleştirme kararı, derhâl ilk davanın açıldığı mahkemeye bildirilir (HMK 166/3). Davaların aynı veya birbirine benzer sebeplerden doğması ya da biri hakkında verilecek hükmün diğerini etkileyecek nitelikte bulunması durumunda, bağlantı var sayılır (HMK 166/4). Somut olayda; davalı iş sahibi kooperatif tarafından yüklenici şirket aleyhine .... 8. Asliye Ticaret Mahkemesi'nin 2013/448 Esas sayılı dosyasında .... 1.
 İcra Müdürlüğü'nün 2013/54 sayılı takip dosyasında yapılan kambiyo senetlerine mahsus haciz yoluyla icra takibinin dayanağı olan bonodan dolayı borçlu bulunulmadığının tespiti istemiyle dava açılmış, birleştirme talebi üzerine mahkemenin 18.02.2015 tarih 2013/448 Esas 2015/97 Karar sayılı ilâmıyla .... 8. Asliye Ticaret Mahkemesi'nde açılan dava …
 
@@ -160,6 +186,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, bir kısım davalılar vekilinin temyi
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulüyle hükmün davacı-birleşen dosya davalısı yüklenici lehine BOZULMASINA …
 
 ## Yargıtay 23. HD 2017/2257 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/367728100)
 
 Davacı vekili; müvekkili ile davalılardan ... A.Ş. arasında yapılan ve diğer davalı kooperatif tarafından uygunluğu kabul edilen kooperatif ortaklığı satış sözleşmesi gereğince dava konusu taşınmazın satın alındığını, davalı şirkete daire ve üyelik bedelinin ödendiğini, müvekkilinin haklı kooperatif üyeliği isteminin yerine getirilmediğini, taşınmazın da 3. kişilere satışına karar verildiğini ileri sürerek, müvekkilinin davalı kooperatife üye kaydedilmesi gerektiğinin tespiti ile üye olarak tesciline karar verilmesini veya kooperatife üye kaydedilmesi mümkün olmadığı takdirde fazlaya dair hakları saklı kalmak kaydı ile dava konusu olan dairenin dava tarihi itibari ile rayiç değerinden şimdilik 6.000,00 TL'nin ihtarın tebliğinden itibaren işleyecek ticari faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
 
@@ -179,6 +207,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin 
 
 ## Yargıtay 23. HD 2017/1921 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/351724000)
+
 Mahkemece, Yargıtay 15. Hukuk Dairesi’nin 22.11.2007 tarih ve 239 E.
 
 …
@@ -192,6 +222,8 @@ Sözleşmenin 6. maddesinde; yapı ile ilgili vergi, resim, harç ve diğer tüm
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl ve birleşen 2004/604 E., 2007/434 E, 2001/187 E. sayılı davalarda taraf vekillerinin ve birleşen 2012/7 E. sayılı dava ile karşı davada davacı yüklenici kooperatif vekilinin tüm, birleşen 2012/7 E. sayılı davada davalı arsa sahibi vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, birleşen 2012/7 E. sayılı davada davalı arsa sahibi vekilinin diğer temyiz itirazlarının kabulü ile hükmün, birleşen 2012/7 E. sayılı davada davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2017/1723 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/351299700)
 
 Davacı vekili, müvekkili ile davalı kooperatifin, 1994 yılında yapılan arsa payı karşılığı inşaat sözleşmeleriyle, davalı arsa sahiplerine karşı yüklenici olarak birlikte iş yapmayı üstlendiklerini, işe başladıktan yaklaşık 6 ay sonra, davalı kooperatifin adi yazılı bir sözleşme ile işi tümüylü müvekkiline devrettiğini, aynı içerikteki sözleşmenin daha sonra noterde de düzenlendiğini, yapılan bu sözleşmeler uyarınca, müvekkilinin işi 15.07.2002 tarihine kadar sürdürdüğünü, davalı kooperatifin bu tarihte aralarındaki sözleşmeleri haksız olarak feshettiğini, fesih tarihine kadar müvekkilince yapılan imalatın bedelinin 1.579.929,97 TL olduğunu, bu bedelin henüz kendisine ödenmediğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 500.000,00 TL’nin davalılardan müştereken ve müteselsilen tahsilini talep ve dava etmiştir.
 
@@ -207,6 +239,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı ... vekil
 
 ## Yargıtay 23. HD 2017/904 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352549700)
+
 Davacılar vekili, davalı yüklenici ile müvekkilleri arasında arsa payı karşılığı inşaat sözleşmesi imzalandığını, uzun süre geçmesine rağmen inşaatın tamamlanmadığını, ifasına yönelik beklenti ve güvenlerinin kalmadığını ileri sürerek, sözleşmenin feshi ile davacı ...'ın davalıya devrettiği tapu kayıtlarının iptali ile davacı ... adına tescilini talep ve dava etmiştir.
 
 Mahkemece, tüm dosya kapsamından, sözleşme konusu arsanın imar uygulaması sonucu birçok parselle ifraz olduğu, imar planının idare mahkemesince iptal edildiği, tekrar imar planı yapıldığı, belediyenin yazısında bildirilen imar durumuna ve fiili durumuna göre sözleşmenin ifasının imkansız olduğu, yapılan binanın ruhsatsız ve kaçak olduğu gerekçesiyle, davanın kabulüne karar verilmiştir.
@@ -219,6 +253,8 @@ Bu durumda, mahkemece geçersiz olan sözleşmenin geçersizliğinin tespitine k
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı ... vekili ve davalı kooperatifin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, temyiz itirazının kabulü ile kararın hüküm bölümünün üçüncü paragrafında yer alan “FESHİNE” kelimesinin hüküm fıkrasından çıkarılarak yerine “geçersizliğinin tespitine" ibaresinin eklenmesine; hükmün bu şekilde DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 15. HD 2016/4957 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/271136400)
 
 Dava, eser sözleşmesinden kaynaklanan alacak talebine ilişkin olup mahkemece davanın Dairemizin bozma ilamına uyularak kısmen kabulüne dair verilen karar, davalı tarafından temyiz edilmiştir.
 
@@ -235,6 +271,8 @@ Dairemizin bozma ilamında öncelikle yüklenici şirket yöneticileri ile koope
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle kararın temyiz eden davalı yararına bozulmasına …
 
 ## Yargıtay 15. HD 2016/4536 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/272102200)
 
 Taraflar arasında düzenlenen 24.02.2007 tarihli sözleşmede davalı kooperatife ait bina inşaatlarının 2007 yılı Bayındırlık Birim Fiyatlarına %8 ilave edilmek suretiyle yapımı kararlaştırılmıştır. Sözleşmenin 7. maddesinde, müteahhitle kooperatifin birlikte inşaat imalât programı hazırlayacakları, buna göre ödeme yapılacağı kararlaştırılmıştır. Davalı kooperatif 18.03.2009 tarihli ihtarnamesinde yükleniciye gönderilen 09.04.2008’den başlayan yazılarıyla, hakedişlerin düzenlenerek gönderilmesi istenildiği halde gereğin yerine getirilmediği bir milyon üç yüz türk lirası gibi anormal derecede yüksek miktarda alacak istenildiği, herhangi bir hakediş yapılmamasına karşın hakediş olarak 538.600,00 TL ödeme yapıldığı, ... 8. Sulh Hukuk Mahkemesi’nin 2009/303 D.iş sayılı dosyası ile hakediş hesaplanmasının istenildiği, 01.03.2009 tarihinde yapılan genel kurul toplantısında sözleşmenin tek taraflı olarak feshine karar verildiği bildirilmiştir. Bunun üzerine yüklenici 07.05.2009 tarihinde açtığı bu davasında, iş bedelinden kalan 400.000,00 TL alacağının ödenmesini, birleşen davalarında da haksız fesih sebebiyle cezai şart ile zararlarının tahsilini istemiştir.
 Yargılama aşamasında taraflar bir araya gelerek 13.08.2009 tarihli protokolle, mahkemece kooperatifin talebi üzerine yapılan tespitte, gerçekleşen imalâtın bedelinin 804.659,00 TL saptandığı, nakit ve senet karşılığı toplam ödemenin 658.600,00 TL olduğu, kalan 146.059,00 TL borcun tevdii edilen 15.09.2009, 15.11.2009, 15.12.2009 vadeli senetlerle ödenmesi ve inşaat alanının boşatılması kararlaştırılmıştır. Mahkemece yaptırılan bilirkişi incelemesinde, yüklenicinin defter kayıtlarına göre bakiye alacağı belirlenmiş ve fesihte kooperatif haksız kabul edilerek cezai şart hesaplanmış, TBK’nın 184 maddesi uyarınca tenkis hükümleri uygulanarak bakiye cezai şartın davalıdan tahsiline karar verilmiştir.

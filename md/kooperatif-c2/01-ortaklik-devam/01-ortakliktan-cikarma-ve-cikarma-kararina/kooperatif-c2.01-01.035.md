@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2022/1161 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819766200)
+
 Davacı vekili Bakırköy Tüketici Mahkemesi'ne sunduğu dava dilekçesinde özetle; davalılar ... Kooperatifi ve ... Ltd.
 
 …
@@ -35,6 +37,8 @@ hesaplandığında Kooperatifler Kanunu'nun 17. Maddesine göre ödenen paranın
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın istinaf başvurusunun KABULÜNE,2-Bakırköy 1. Asliye Ticaret Mahkemesi'nin 2014/317 Esas, 2018/326 Karar ve 07/05/2018 tarihli kararının KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2022/1159 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817202900)
 
 Dava, Kooperatif Genel Kurul Kararının iptali istemine ilişkindir.
 
@@ -52,6 +56,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 
 ## İstanbul BAM 45. HD 2022/1134 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/826061400)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, "...Davalı kooperatif tarafından davacıya gönderilen ihtarnamelerde gösterilen borcun hangi aylara ait ve kaçar liralık borçların toplamı olduğu yazılmadığı, gönderilen her iki ihtarname de borcun tereddüte yer vermeyecek şekilde hangi aylara ilişkin olduğu varsa asıl borç ve faiz miktarlarının açıkça belirtilmesi gerekli olup, her iki ihtarnamede geçerli ihtarname olmadığı, bu nedenle ihtarnamelere dayalı olarak verilmiş bulunan 06.10.2017 tarihli genel kurul ihraç kararının geçerli olmadığı, davacı yönünden iptal koşullarının oluştuğu..." gerekçesiyle davanın kabulü ile davacının davalı kooperatifin ortaklığından çıkartılmasına ilişkin 10.06.2017 tarihli ihraç kararının iptaline karar verilmiştir.
 
 …
@@ -67,10 +73,14 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere, 1-Davalı tarafın isti
 
 ## İzmir BAM 11. HD 2022/1128 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786545200)
+
 Hukuk Muhakemeleri Kanunu'nun 344/1. maddesi uyarınca istinaf dilekçesi verilirken, istinaf kanun yoluna başvuru harcı, peşin istinaf karar harcı ve tebliğ giderleri de dâhil olmak üzere tüm giderler ödenir. Bunların hiç ödenmediği veya eksik ödenmiş olduğu sonradan anlaşılırsa, kararı veren mahkeme tarafından verilecek bir haftalık kesin süre içinde tamamlanması, aksi hâlde başvurudan vazgeçmiş sayılacağı hususu başvurana yazılı olarak bildirilir. Verilen kesin süre içinde harç ve giderler tamamlanmadığı takdirde, mahkeme başvurunun yapılmamış sayılmasına karar verir. Bu karara karşı istinaf yoluna başvurulması hâlinde, 346 ncı maddenin ikinci fıkrası hükmü kıyas yoluyla uygulanır.
 Eldeki davada, ilk derece mahkemesince davanın kısmen kabulü ile 140.963,78 TL taşınmaz bedeli ile 20.201,82 TL ecrimisil bedeli olmak üzere toplam 161.165,60 TL'nin davalıdan alınarak davacıya verilmesine karar verilmiş olup davalı kooperatifin istinaf yoluna başvuru dilekçesiyle maktu istinaf karar harcı yatırdığı ancak nispi peşin istinaf karar harcını yatırmadığı anlaşılmakla, davalı tarafa nispi istinaf karar harcı eksikliğini tamamlaması hususunda mahkemesince kesin süre ihtarlı muhtıra çıkarılmak üzere ve her halukarda davacının istinafının değerlendirilmesi için tekrar gönderilmek üzere dosyanın mahalline geri çevrilmesine karar verilmesi ve aşağıdaki şekilde …
 
 ## İzmir BAM 20. HD 2022/1066 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789311300)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin davalı Tasfiye Halinde ...Kooperatifi’nin üyesi bulunduğunun tespitini ve bu tespitin kooperatif kayıtlarına düzeltilerek işlenmesine ayrıca mahkeme giderleri ile vekalet ücretinin davalıya yükletilmesine karar verilmesini arz ve talep etmiştir.
 
@@ -89,6 +99,8 @@ getirilmeyeceğini davacıya ihtarname ile bildirmiş olduğundan ve dava açıl
 
 ## İstanbul BAM 45. HD 2022/1013 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/818004000)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, "... Somut olayda iptali istenen genel kurul kararları davalı kooperatifin 18/06/2017 tarihinde yapılmış olan genel kurulunda alınmış bulunan kararlardır.
 
 …
@@ -100,6 +112,8 @@ Maddesinde, tahmini bütçenin görüşülmesine geçildiği, yönetim kurulu ta
 Maddesine konu, yönetim kurulu tarafından hazırlanıp üyelerin oyunu sunulan tahmini bütçe raporu getirtilmiş, 2017 yılı tahmini bütçesinin giderlerinin; sitenin bakım ve giderleri, sonuçlanan dava tazminatı, iskan harç ve masrafları, yapı denetim ücretinden oluşan tahmini 930.000,00 TL olarak oluşturulduğu, giderlerin aidat ve gecikme faizinden karşılanması hedeflendiği görülmüştür. İncelenen, tahmini bütçe gelir, gider hesabında yasaya, ana sözleşmeye ve iyi niyet kurallarına aykırılık tespit edilmediğinden davacıların bu yöndeki istinaf nedenleri yerinde görülmemiştir.
 
 ## İstanbul BAM 45. HD 2022/996 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812568000)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; "...Somut olayda; davacı vekili 26.02.2022 tarihinde, usul ve yasaya aykırı biçimde gerçekleşen S.S. Sefaköy Sanayi Site İşletme Kooperatifi Genel Kurul Toplantısında alınan ve müvekkil tarafından şerh konulan 12.
 
@@ -118,6 +132,8 @@ Genel Kurulun 15.gündem maddesinin; ''Kooperatif adına alınacak olan ... ada 
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2022/904 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/769418000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
 Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davalının dava konusu genel kurul karar tarihinden öncesinde ve halen davacı kooperatifin ortağı olduğu, genel kurul kararları ile bağlı bulunan davalının 14.01.2018 tarihli genel kurulda alınan 15.450,00 TL aidat borcunu ödemesi gerektiği, ayrıca bu borcun son ödeme tarihi 01.03.2018'den takip tarihi 15.05.2018'e kadar olan 75 günlük dönem için %9 yasal faiz oranı üzerinden tahakkuk eden 285,72 TL işlemiş yasal faizden de davalı tarafın sorumlu olduğu, icra takip tarihi itibari ile davacının davalıdan 15.450,00 TL aidat alacağı ve 285,72 TL işlemiş faiz olmak üzere toplam 15.735,72 TL alacağının bulunduğu, alacağın likit olduğu gerekçesiyle davanın kabulü ile davalının Karşıyaka 3.İcra Müdürlüğünün 2018/4866 E.sayılı dosyası ile yapılan 15.735,72 TL'lik takibe yönelik haksız itirazının iptaline, takibin bu miktar üzerinden ve asıl alacak tutarı 15.450,00 TL sına takip tarihinden itibaren artan ve eksilen oranlarda yasal faiz yürütülerek devamına, İİK’nun 67/2 maddesi gereğince % 20 icra-inkar tazminatı 3.147,14 TL'nin davalıdan alınarak davacıya verilmesine karar verilmiştir.
@@ -138,6 +154,8 @@ kararının davalı ortağı da bağlayacağı, halen kooperatif ortağı olan d
 Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2022/852 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785396600)
 
 Davalı vekili cevap dilekçesinde özetle; davacının 24/06/2016 tarihinde ortaklıktan çıkarılmasına rağmen davayı ortaklıktan çıkarıldıktan sonra 31/07/2017 tarihinde açtığını, davanın 3 aylık süre içinde açılmadığını, davacı şirketin 18/06/2012 tarihinde Grup Ferdi Kaza Sigorta Poliçesi yaptırarak ortak olduğunu, yaklaşık 6 ay sonra 01/12/2012 tarihinde ise poliçesini iptal ettirerek ortaklıktan ayrıldığını, aradan 3 yıl geçtikten sonra müvekkil kooperatif ortağı aynı zamanda davacı şirket yetkilisi olan ...'ın 1.450 adet payını, ...'ın ise 1.400 adet payını davacı şirkete devrettiklerini bildirdiklerini, pay devrine ilişkin durumun Yönetim Kurulunun 18/09/2015 tarihli 14 sayılı kararı ile tespit edildiğini, bunun üzerine davacıya devredilen toplam 2.850 adet payın pay defterine işlendiğini ve 18/09/2015 tarihi itibariyle davacı şirketin yeniden müvekkili kooperatif ortağı olduğunu, müvekkili kooperatifin tür değiştirme sürecinde (kooperatiften anonim şirkete) Hazine Müsteşarlığınca kooperatif ortak sayısının azaltılması yönünde talimatlar verdiğini, Hazine Müsteşarlığı'nın bu talimatı üzerine 27/04/2016 tarihli yönetim kurulu kararının 8/A fıkrası uyarınca mevcut ortakların bu
 kapsamda davacı şirketin sermaye payının geçmiş yıl zararlarına mahsup edilerek sıfırlanmasına karar verildiğini, 29/04/2016 tarihinde davacı şirkete yazılı bildirimde bulunularak kooperatifin mali bünyesinin güçlendirilmesi için Hazine Müsteşarlığı'nın talimatı doğrultusunda davacı şirkette dahil yüksek paya sahip ortakların sermaye paylarının kooperatifin geçmiş yıl zararlarına mahsup edilmek üzere sıfıra indirildiği ve davacı şirketin mevcut sermayesinin sıfır (0) olduğunun belirtildiğini, ayrıca yeniden pay alması için davette bulunulduğunu, Hazine Müsteşarlığı'nın ilgili yazısı ile müvekkili kooperatifin kapalı kooperatiften açık kooperatife dönüştürüldüğünü, yani kooperatif üyeleri dışındaki 3'üncü kişilere de sigorta poliçesi yapılması imkanı getirildiğini, bu nedenle artık her sigorta poliçesi düzenlettirenin kooperatife ortak alınmaması gerektiğinin belirtildiğini, müvekkili kooperatifin açık kooperatife dönüştükten sonra 01/07/2016 tarihinden sonra yeni ortak kaydı yapılmadığını, Hazine Müsteşarlığının görüş ve talimatlarının müvekkili kooperatif açısından bağlayıcı olduğunu, sermaye payı ve aktif poliçesi bulunmayan diğer ortaklar gibi davacı şirketinde ortaklığının son

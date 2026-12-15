@@ -49,6 +49,8 @@ Dosya kapsamında Alınan bilirkişi raporlarında ; genel kurulun 9 numaralı k
 
 ## İstanbul BAM 45. HD 2023/1483 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966830600)
+
 Yukarıda anılan 13. maddenin yazılış biçimi ortağın istifasının kooperatifçe kabulünü gerekli kıldığı izlenimi yaratmakla beraber noter aracılığı ile yapılan bildirime özel önem verilmek suretiyle, noter aracılığı ile yapılan bildirimin kabulünün gerekli bulunmadığı vurgulanmıştır. Bu durumda ortağın yenilik doğurucu nitelikteki istifa iradesini ilk olarak noter vasıtasıyla kooperatife tebliğ etmesi ortaklıktan çıkmanın gerçekleşmesi için yeterlidir.Bir kooperatif ortağı, istifasının noter ihtarı ile kooperatife ulaştığı ya da ihracın kesinleştiği tarihe kadar aidat borçlarından 1163 sayılı Kooperatifler Kanunu'nun 16/son maddesi uyarınca sorumlu olup, üyelerin ödemeleri arasındaki eşitliğin istifanın ulaştığı ya da ihracın kesinleştiği tarih itibariyle bu şekilde sağlanması gerekir. Kural olarak ortak, üyesi olduğu davacı kooperatifin belirlediği inşaat finansmanı ve genel giderlere ilişkin aidat borçlarının, sonradan istifa etmiş ya da ihraç edilmiş olsa dahi istifanın ulaştığı ya da ihracın kesinleştiği tarihe kadar doğan kısmından sorumludur.
 Takibin salt istifanın ulaşmasından ya da ihracın kesinleşmesinden önce ya da sonra başlatılması olgusu, istifanın ulaşmasından ya da ihracın kesinleşmesinden önce doğan bu sorumluluğu kaldırmaz. Nitekim, anılan Kanun'un 27/son cümlesinde, ortaklığın düşmesinin ortağın anasözleşme veya diğer suretlerle doğmuş borçlarının yok olmasını gerektirmeyeceği düzenlemesine yer verilmiştir...... Her üye, üye olurken, üyeliğinin istifanın ulaştığı ya da ihracın kesinleştiği tarihe kadar devam edeceğini bilmekte olup, aidat ödemelerini ihracın kesinleşmesine ya da noterden gönderdiği istifanın tebliğine kadar yapması ve kooperatifin hesabına aktarması tüm ortakların yararına olup, eşitlik ilkesinin de bir gereğidir." şeklindedir.Bu durumda ortağın yenilik doğurucu nitelikteki istifa iradesi olarak noter vasıtasıyla kooperatife tebliğ etmesi ortaklıktan çıkmanın gerçekleşmesi için yeterlidir. Dosya kapsamından, davacının noter aracılığıyla bildirdiği istifası, davalı kooperatife 30/04/2018 tarihinde tebliğ edilmekle istifa bu tarihte gerçekleşmiştir.
 
@@ -62,6 +64,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 
 ## İstanbul BAM 53. HD 2023/1244 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978000400)
+
 Dava, yargılamanın iadesi talebine ilişkindir.
 
 …
@@ -74,6 +78,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacının istinaf ba�
 
 ## İstanbul BAM 45. HD 2023/1230 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938178600)
+
 A.Ş ile davalı kooperatif arasında düzenlenen tasfiye protokolünde, 27/02/1998 tarihli sözleşmenin imzalanmasından sonra geçen zaman içinde inşaat ruhsatlarının geç alınması ve yapım süresinin uzaması nedenleriyle sabit fiyatlı sözleşme ile bağlı ... için iş zararının sürekli hale geldiği, zarar ve inşaatın bitirilme zamanındaki belirsizlikle sözleşmenin uygulanmasında afaki imkansızlık noktasına gelindiği, zira inşaat ruhsatlarının dayanağı olan imar planlarının İstanbul Bölge İdare Mahkemesinin 03/04/2000 tarihli ve Danıştayca onaylanan kararı ile iptal edildiği, imar planının ne zaman onaylanacağının belirsiz olduğu, bu süreçte enflasyonun tahammül edilmez bir boyuta gelmesi 2001 Şubat ekonomik krizi ile mal ve hizmet bedellerini dolar/TL paritesini bir günde ikiye katlamış olması nedeniyle sözleşmenin sürdürülebilir ve uygulanabilir olma imkanı ortadan kalktığı belirtilerek, a)... bu güne kadar ikmal ettiği inşaatın mevcut seviyesini bütün işin %34' ü sayarak kooperatife teslim ve tesellüm ettiği,b) İnşaatın bu seviyesinin bedelinin, ihale bedeli ile oranlanarak KDV dahil 1.132.434.600.000 TL olduğu, c)Bu tutarı Kooperatif ... ödemiş olup, ...
 Kooperatiften başkaca alacağı olmadığı,d)Kooperatif ve ... aynı sözleşmenin metrekare birim bedelinde bir iyileştirme yapma hususunda anlaşırlarsa inşaatın aynı sözleşme hükümlerinde ... tarafından inşa ve ikmal edileceği açıklanmış ve bu protokol ile tarafların birbirini ibra etmesi sonucu 27/02/1998 tarihli inşaat sözleşmesi tasfiye edilmiştir.07/10/2002 tarihli ek sözleşme;Kooperatif ile ... arasında akdedilen 27/02/1998 tarihli sözleşme ile 27/09/2002 geçici kabul ve iş teslimi protokolünün eki olarak düzenlendiği, Kalan inşaatın %66'lık kısmı ile ilave sosyal tesis ve otopark inşaatının bedelinin 27/02/1998 tarihli sözleşmenin 10.maddesindeki birim fiyatı %152 artırılarak 76.303.080 TL /metrakare bedelle ve sabit fiyatla yapılacağı hususunda tarafların mutabık kaldıkları ve Kooperatifin imar planını yaptırıp inşaat ruhsatlarını almasını takiben 12 ayda tamamlanarak teslim edileceği hususunun ... tarafından taahhüt edildiği anlaşılmıştır.
 
@@ -82,6 +88,8 @@ Kooperatiften başkaca alacağı olmadığı,d)Kooperatif ve ... aynı sözleşm
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2023/949 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911553400)
 
 Davalılar vekili cevap dilekçesinde özetle; açılmış bulunan işbu itirazın iptali davasında müvekkili kooperatif ...'nin davalı gösterilmesinin mümkün olmadığını, ödeme emrinde müvekkili kooperatifin yönetim kurulu üyeleri olan diğer davalı müvekkilleri ..., ..., ...'in gerçek kişi olarak, TC. kimlik numaraları uyap sistemine girilerek şahsen borçlu gösterildiğini, sadece isimlerinin başına kooperatifteki ünvanlarının yazıldığını, icra takibinde tüzel kişilik olarak borçlu gösterilmemiş olan müvekkili ...nin huzurda açılmış olan itirazın iptali davasında davalı olarak gösterilmesinin hukuken mümkün olmadığını, kooperatife işbu davada husumet yöneltilemeyeceğini, mahkemenin usule ilişkin olarak davanın reddine karar vermesi gerektiğini, davalı müvekkilleri ..., ..., ... aleyhine açılan itirazın iptali davasının da hukuka aykırı olduğunu, zira müvekkillerinin davacıya hiçbir borcu olmadığını, müvekkillerinin şahsı ile davacı arasında hiçbir ilişki bulunmadığını, davacıya şahsi hiçbir borçlarının bulunmayıp, kooperatif yönetim kurulu üyesi olduklarını, müvekkilleri aleyhine de husumet yönetilemeyeceğini, davacının icra takibindeki kötü niyetinin aşikar olduğunu beyanla, davanın reddine
 ve davacı aleyhine % 20 kötü niyet tazminatına karar verilmesini talep etmiştir.
@@ -105,6 +113,8 @@ Davalı taraf vekilinin istinaf itirazlarının KISMEN KABULÜNE; İzmir 2. Asli
 
 ## İstanbul BAM 57. HD 2023/928 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977925800)
+
 Davalı vekili cevap dilekçesinde özetle; davanın görevsiz mahkemede açıldığını, davanın süresinde açılmayarak zamanaşımına uğradığını, Davacı tarafın açmış olduğu davanın haksız, yersiz ve kötüniyetli olarak açılmış bir dava olduğunu, davanın reddine karar verilmesi gerektiğini, taraflar arasında daha önce görülen ve bu davaya dayanak edilen Tekirdağ 1. Asliye Hukuk Mahkemesi'nin 2017/65 Esas, 2019/33 Karar sayılı kararı davacının iddia ettiği gibi kabul ile değil, kısmen kabul kısmen red ile sonuçlandığını, Tekirdağ 1.
 
 …
@@ -123,6 +133,8 @@ Davacının istinaf başvurusunun usulen kabulüne, HMK m. 353/1-a-3 uyarınca T
 
 ## İstanbul BAM 45. HD 2023/877 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912278100)
+
 Mahkemenin 10/01/2023 tarihli tensip ara kararı ile "...davacının kooperatif üyeliğini hak kazanıp kazanmadığı, yargılama sonucu belirlenebileceği, bu aşamada ibraz edilen belgelerin niteliği ve dosya kapsamına göre, yaklaşık ispat koşulu gerçekleşmediği gibi, davacı açısından telafisi güç veya imkansız zararlara yol açma ihtimali bulunmadığı, aynı zamanda tedbir talep edilen taşınmazlar uyuşmazlığın konusunu oluşturmadığından HMK'nın 389 vd. maddelerinde ön görülen koşullar oluşmadığından ihtiyati tedbir konulması talebinin HMK 389/1 gereği uyuşmazlık konusu olmadığından reddine " karar verilmiştir.Verilen ara karara karşı davacılar vekili tarafından dava dilekçesindeki nedenler tekrarlanarak istinaf yasa yoluna başvurulmuştur.Dava, kooperatif üyeliğin tespiti istemine ilişkin olup, uyuşmazlık; kooperatifin tasfiyesinin tedbiren durdurulması ve banka hesapları ile taşınır ve taşınmaz tüm mal varlıkları üzerine ihtiyati tedbir konulması istemine ilişkindir.
 6100 Sayılı HMK'unu 390. maddesi uyarınca "tedbir talep eden taraf dilekçesinde dayandığı ihtiyati tedbir sebebini ve türünü açıkça belirtmek ve davanın esası yönünden kendisinin haklılığını yaklaşık olarak ispat etmek zorundadır. 6100 Sayılı HMK'nun 389. maddesi "Mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde, uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir." şeklinde düzenlenmiştir. Bu hüküm dikkate alındığında, mevcut durumun değişmesi hâlinde, hakkın elde edilmesinin önemli ölçüde zorlaşması, hakkın elde edilmesinin tamamen imkânsız hâle gelmesi, gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğması tehlikesi varsa, ihtiyati tedbir sebebi var kabul edilecektir. Hâkim kararında somut sebep gösteremiyor, bunu en azından açıklayacak veya asgari ölçüde ikna edecek delil değerlendirmesi yapamıyor, yaklaşık ispat ölçüsünü yakalayamıyorsa tedbire karar vermemelidir.
 
@@ -134,6 +146,8 @@ Sonuç olarak, mahkemece verilen ara karar usul ve yasaya uygun bulunduğundan i
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacıların istinaf başvurusunun 6100 sayılı HMK'nin 353/1-b1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 23. HD 2023/657 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890708800)
 
 Davacı vekilinin davalı ... tarafından müvekkili aleyhine Kayseri 1. İcra Dairesinin 2015/17310 sayılı dosyası üzerinden 14.132,31 TL asıl alacak için ilamsız takip başlatıldığını, müvekkilinin süresi içerisinde takibe itiraz edemediğini, müvekkilinin davalı kooperatife bütün borçlarını ödeyerek 04.02.2013 günü evinin tapusunu aldığını ileri sürerek müvekkilinin borçlu olmadığının tespiti ile davalının kötü niyet tazminatı ile mahkum edilmesini talep ve dava etmiştir.
 
@@ -156,6 +170,8 @@ HMK m. 353/1-b.1 gereğince Kayseri 2. Asliye Ticaret Mahkemesi'nin 2018/440 E.,
 
 ## İstanbul BAM 45. HD 2023/559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883616700)
+
 Dava, kooperatif üyeliğinden kaynaklı tapu iptal ve tescil davasıdır.
 
 …
@@ -168,6 +184,8 @@ Kent kooperatifi yapıyordu, inşaatı ise ...
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın istinaf başvurusunun KABULÜNE, 2-Bakırköy 3. Asliye Ticaret Mahkemesi'nin, 2014/1145 Esas, 2019/575 Karar sayılı ve 15/05/2019tarihli kararının HMK'nin 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2023/486 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877184600)
 
 Şu halde davacının, derdest davada taraf teşkilinin saplanabilmesi ve yargılamanın yürütülmesini temin bakımından ihya talep etmekte hukuki yararı mevcuttur. Türk Ticaret Kanunu'nun geçici 7. maddesinde belirtilen şartların gerçekleşmesi halinde ticaret sicil müdürlüğü tarafından şirket veya kooperatifin sicil kaydı re'sen terkin edilmekle birlikte, bu işlemden önce TTK'nın geçici 7/4-a maddesi uyarınca, kapsam dahilindeki şirket ve kooperatiflerin ticaret sicilindeki kayıtlı son adreslerine, sicil kayıtlarına göre şirket veya kooperatifi temsil ve ilzama yetkilendirilmiş kişilere ve ilan edilmek üzere aynı gün Türkiye Ticaret Sicili Gazetesi Müdürlüğü'ne ihtar gönderilmesi gerekmektedir.Somut uyuşmazlıkta şirketin, 6102 sayılı TTK'nın geçici 7. maddesi kapsamında kaldığından bahisle davalı sicil müdürlüğünce 31.07.2013 tarihinde sicilden terkin edildiği, Ticaret Sicil Gazetesi'nde ilan yapıldığı, ancakancak şirkete ve yetkilisine tebligat yapıldığına dair herhangi bir delil sunulmadığı, celbedilen sicil dosyasın içerisinde de tebliğe ilişkin belge bulunmadığı anlaşılmıştır.
 Yapılan terkin işlemi, TTK'nun Geçici 7/4 fıkrasındaki usule uygun olmadığından, Geçici 7/15 fıkrasında düzenlenen ve terkinden itibaren işlemeye başlayacağı öngörülen beş yıllık hak düşürücü sürenin somut dava yönünden uygulanması mümkün değildir. Mahkemece bu husus gözden kaçırılarak davanın hak düşürücü sürenin dolması nedeniyle reddi yerinde olmamış, davacı vekilinin bu yöndeki istinaf başvurusu yerinde bulunmuştur. TTK'nın geçici 7/1. maddesinde; "Bu Kanunun yürürlüğe girdiği tarihten itibaren iki yıl içinde aşağıdaki halleri tespit edilen ya da bildirilen anonim ve limited şirketler ile kooperatiflerin tasfiyeleri ve ticaret sicilinden kayıtlarının silinmesi, ilgili kanunlardaki tasfiye usulüne uyulmaksızın bu madde uyarınca yapılır." denilmek suretiyle madde kapsamına giren şirketlerle ilgili yapılacak tasfiye işlemlerinde başka bir yasal düzenlemenin kıyasen uygulanamayacağı kabul edilmiştir.

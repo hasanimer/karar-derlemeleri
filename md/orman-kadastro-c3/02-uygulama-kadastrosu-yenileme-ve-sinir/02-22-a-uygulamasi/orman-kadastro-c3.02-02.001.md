@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 8. D. 2021/5006 E., 2023/8126 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040974400)
+
 3213 sayılı Maden Kanununun "İşletme faaliyeti" başlıklı 29.maddesinde; "İşletme faaliyeti, projesine ve bu Kanunun ilgili hükümlerine göre yürütülür. İşletme projesine aykırı faaliyette bulunulduğunun tespit edilmesi hâlinde, projeye uygun faaliyette bulunulması için ruhsat sahibine altı aya kadar süre verilir. Bu süre sonunda projeye uygun faaliyette bulunulmaması hâlinde 50.000 TL idari para cezası verilerek üretim faaliyeti durdurulur. Ancak, projeye aykırı faaliyetlerin işletme açısından tehlikeli olduğunun tespit edilmesi hâlinde tehlikeli durum giderilinceye kadar üretim faaliyetleri doğrudan durdurulur" hükmü, "Madencilik faaliyetlerinde izinler" başlıklı 7.maddesinin 4.fıkrasında; "Devlet ormanları içinde yapılacak maden arama ve işletme faaliyetleri ile bu faaliyetler için zorunlu ve ruhsat süresine bağlı olarak yapılan geçici tesislere 31/8/1956 tarihli ve 6831 sayılı Orman Kanunu hükümlerine göre izin verilir." hükmü, 24.maddesinde;
 "(Değişik ikinci fıkra:14/2/2019-7164/17 md.) Ruhsatların süre uzatım taleplerinde; ruhsat süresinin bitiş tarihinden en geç altı ay öncesine kadar, 6183 sayılı Kanunun 22/A maddesi kapsamında vadesi geçmiş borcunun bulunmaması şartıyla Genel Müdürlüğün bütçesine gelir kaydedilmek üzere işletme ruhsat taban bedeli yatırılarak, yetkilendirilmiş tüzel kişilerce maden mühendisinin sorumluluğunda hazırlanmış işletme projesi ve aktif edilmiş tebligata esas kayıtlı elektronik posta adresinin (KEP) veya kurumsal elektronik tebligat sistemi (e-Tebligat) adresinin ruhsat sahibi tarafından Genel Müdürlüğe verilmesi zorunludur. Aksi hâlde talep reddedilir ve ilgili saha ihalelik saha konumuna getirilerek ihale yolu ile ruhsatlandırılır. Genel Müdürlükçe proje üzerinde veya mahallinde yapılan/yapılmış inceleme sonucunda tespit edilen, projedeki teknik eksiklikler ve süre uzatımı talebinde bulunulan ruhsata ilişkin vadesi geçmiş ruhsat harcı, ruhsat bedeli, çevre ile uyum teminatı ve Devlet hakkı gibi mali eksiklikler Genel Müdürlük tarafından ruhsat sahibine iki ay içerisinde bildirilir, eksiklikler yapılan bildirimden itibaren üç ay içinde tamamlanır.
 Eksikliklerini verilen sürede tamamlamayanlara 31.054 TL idari para cezası uygulanır. Ruhsat süresinin sonuna kadar eksikliklerin tamamlanmaması durumunda ruhsat süresi uzatılmaz ve bu alanlar başka bir işleme gerek kalmaksızın ihalelik saha konumuna getirilerek ihale yolu ile ruhsatlandırılır. Talebin kabul edilmemesi hâlinde yatırılan işletme ruhsatı taban bedeli iade edilmez. Süre uzatım talebinin uygun görülmesi hâlinde ise en geç ruhsat süre sonundan itibaren bir ay içinde işletme ruhsatının süresi, işletme ruhsatının süresinin bitim tarihinden itibaren uzatılır. Ruhsat süresi dolan ruhsat sahalarında maden işletme faaliyetleri yapılamaz." hükmü yer almaktadır.
@@ -31,11 +33,15 @@ Eksikliklerini verilen sürede tamamlamayanlara 31.054 TL idari para cezası uyg
 
 ## Danıştay 10. D. 2019/8147 E., 2023/6904 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044327400)
+
 Esasa ilişkin olarak davalı idarelerce, dava konusu Yönetmelik değişikliği ile temel olarak 3402 sayılı Kanun'un Ek 1. maddesi kapsamında yapılan sayısallaştırma çalışmalarının aynı Kanun'un Geçici 8. maddesi kapsamında tespit harici alanların kadastrosu ile Kanun'un 4. maddesinin onüçüncü fıkrası uyarınca yapılması gereken orman haritalarındaki düzeltme çalışmalarının kendi mevzuatları uyarınca ancak Kanunun 22. maddesinin ikinci fıkrasının (a) bendi kapsamında yapılacak çalışmalar ile birlikte (aynı çalışma kapsamında) yapılması amacıyla düzenleme yapıldığı, farklı kadastral çalışmalar için ayrı ayrı zamanlarda aynı mahalle ve köye girilerek çalışma yapılmasının önüne geçilerek, kamu kaynaklarının daha etkin ve verimli kullanılması ile vatandaş memnuniyetinin artırılmasının hedeflendiği, Yönetmeliğin 12. maddesinin birinci fıkrasında değişiklik yapılmak suretiyle kadastro güncelleme alanı kapsamında kalan tapu sicilinde tescilli orman ve mera haritalarının hariç tutulmasının, düzeltme usulü yönüyle genel kuraldan farklılık arz eden hususların bulunmasından kaynaklandığı, aynı nedenle Yönetmeliğin 12. maddesinin dördüncü, beşinci ve altıncı fıkralarında orman ve mera haritalarına
 ilişkin özel olarak düzenleme yapıldığı, Yönetmeliğin 12. maddesinin dördüncü fıkrasında "Çalışma alanında orman tahdidi veya kadastrosu yapılarak kesinleşmiş ve tapuya tescil edilmiş ya da edilmemiş olan orman haritalarında düzeltmeyi gerektiren tutanak, pafta ve zemin uyumsuzluğunun tespit edilmesi halinde, 3402 sayılı Kanunun 4. maddesinin on üçüncü ve on dördüncü fıkralarına göre işlem yapılır." düzenlemesiyle orman haritalarının düzeltilmesine yönelik olarak yapılacak çalışmaların 3402 sayılı Kanun'un 22/a veya sayısallaştırma çalışmalarıyla birlikte aynı çalışma kapsamında yapılması, çalışmaların doğruluğunu ve kalitesini olumsuz yönde etkilemeyen, aksine orman parselleri ile bu parsellere komşu kadastro parsellerinin birlikte değerlendirmeye alınması nedeniyle, hem orman parselleri yönüyle hem de kadastro parselleri yönüyle sonuçların doğruluğunu ve kalitesini arttıran bir uygulama olduğu, ayrıca orman haritalarının düzeltilmesine yönelik 3402 sayılı Kanun'un 4. maddesinin onüçüncü fıkrası uyarınca orman haritalarının düzeltilmesinin kendi mevzuatı uyarınca da tek başına gerçekleştirilebileceği, davacının Uslu Köyünde mera vasıflı taşınmazlar ile kişilerin mülkiyetindeki
 taşınmazların hatalı olarak Hazine adına orman vasfıyla sınırlandırılmış olması ve zemindeki sınırların kadastro çalışmalarında gerçeği uygun gösterilmediği iddiası ile hatalı uygulamaların kadastro güncelleme çalışmalarında düzeltilmesi beklentisi içinde Yönetmeliğin 12. maddesinin birinci fıkrasındaki orman ve meranın hariç tutulduğu iddiasıyla bakılan dava açılmışsa da Kadastro Kanununun 22. maddesinin birinci fıkrasının kadastrosu yapılan yerlerin ikinci defa kadastroya tabi tutulamayacağı hükmünü içerdiği savunulmaktadır.
 
 ## Danıştay 2. D. 2018/4345 E., 2022/6640 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/907469300)
 
 Tapu ve Kadastro Genel Müdürlüğü'nün "Kadastro Müdürlükleri Yönetim Standartları" konulu, 06/06/2018 günlü ve 2018/5 sayılı Genelgesinin "Personel" başlıklı bölümünün dava konusu 3. maddesinde "Her unvandaki personel için aynı ilçede çalışma süresi en fazla 5 yıldır. Her yılın 1 Ağustos tarihi itibarıyla o ilçedeki 5 yıllık çalışma süresi dolanlar Kadastro Müdürünce başka bir ilçede görevlendirilecektir. Ancak personel temininde güçlük çekilen ilçelerde yetki ve sorumluluk Kadastro Müdüründe olmak üzere bu süre iki katına çıkarılabilir. Bu beş yıllık sürelerin hesaplanmasında, 6083 sayılı Teşkilat Kanununun yürürlüğe girdiği 25/11/2010 tarihi başlangıç tarihi olarak esas alınır ve tesis kadastrosu, orman kadastrosu, 2/B sayısallaştırma, 22/a çalışmaları ile ayrıca geçici görevlendirmelerde geçen süreler dahil edilmez. Kadastro Müdürlüğü merkezinde mali ve idari işler gibi destek hizmetlerinde görevli personele bu hükümler uygulanmayacaktır.
 
@@ -44,6 +50,8 @@ Tapu ve Kadastro Genel Müdürlüğü'nün "Kadastro Müdürlükleri Yönetim St
 Tapu ve Kadastro Genel Müdürlüğü, Kadastro Dairesi Başkanlığınca hazırlanan 06/06/2018 günlü, 2018/5 sayılı Genelge'nin "Personel" kısmının 3. maddesi ile davacının, bu Genelge dayanak alınarak … Biriminde görevlendirilmesine ilişkin … günlü, … sayılı işlemin İPTALİNE;
 
 ## Yargıtay HGK 2025/34 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1145618700)
 
 Davacı vekili dava dilekçesinde; Kars ili, ... ... (...) Köyünde bulunan dava konusu taşınmazın bir kısmının nizasız, fasılasız ve malik sıfatıyla müvekkili tarafından 60 yıl süreyle kullanıldığını, ancak uygulama kadastrosu sırasında hatalı işlem ve ölçüm sonucunda müvekkili tarafından kullanılan ve üzerinde bir kısım muhtesat bulunan kısmın (eski 3114 parsel) yeni 184 ada 6 parsel sayılı taşınmaz içerisine dâhil edilerek davalıların miras bırakanı adına tescil edildiğini, yapılan işlemin usul ve yasaya aykırı olduğunu ileri sürerek tespitin ve 184 ada 6 parsel sayılı taşınmazda müvekkiline ait kısmın tapusunun iptali ile müvekkili adına tesciline karar verilmesini talep etmiştir.
 
@@ -61,6 +69,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2023/922 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954197800)
+
 Davacı ...
 
 …
@@ -76,6 +86,8 @@ Davalı vekili cevap dilekçesinde; dosyaya celp edilen tapu kaydından anlaşı
 Davalı vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2021/1591 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729472600)
 
 Davacı ... İdaresi vekili Kadastro Mahkemesine sunduğu asıl ve birleşen dava dilekçelerinde; 3402 sayılı Kadastro Kanunu'nun 22/a maddesi uyarınca yapılan kadastro çalışmaları sırasında dava konusu 27631 ada 4 parsel (asıl dava), 27630 ada 1, 27631 ada 1 ve 2 parsel (birleşen dava) olarak tespitleri yapılan taşınmazların, bölgede 6831 sayılı Orman Kanunu'na göre yapılan orman kadastrosu ve 2/B uygulamalarında orman sınırları içerisinde kaldığını, orman kadastro çalışmalarının 19.09.2005 tarihinde kesinleştiğini, kesinleşen orman kadastrosu karşısında orman olduğu sabit olan taşınmazların davalılar adına yapılan tespitlerin hukuka aykırı olduğunu ileri sürerek dava konusu taşınmazların davalılar adına yapılan tespitinin iptali ile taşınmazların orman vasfı ile Hazine adına kayıt ve tesciline karar verilmesini istemiştir.
 
@@ -100,6 +112,8 @@ Davacı ... İdaresi vekilinin temyiz itirazlarının kabulü ile direnme karar�
 
 ## Yargıtay HGK 2012/1128 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77670200)
+
 O halde, mahkemece, çekişmeli parselin yenilemeden önceki tutanak ve haritaları ile yenilemeden sonraki çapı haritası ve tutanağı getirtilerek, harita ve jeodizi uzmanı bilirkişi vasıtasıyla keşif ve inceleme yapılarak, yapılan çalışmanın 3402 sayılı Yasanın 22/a madde ve kadastro haritalarının yeniden düzenlenmesi ve tapu sicilinde düzeltmelerin yapılmasında uyulacak usul ve esaslara ilişkin 26.11.2006 gün ve 26361 sayılı Resmi Gazete de yayınlanan yönetmeliğe göre yapılacak çalışmalara ilişkin yönetmelik hükümlerine uygun çalışma yapılıp yapılmadığı saptanmalı, bu konuda bilirkişiden bilimsel verileri içeren rapor alınmalı, şayet yapılan çalışmaların yasa ve yönetmelik hükümlerine aykırı olduğu belirlenirse, bu aykırılıkları giderecek hüküm kurulmalı, çalışmanın yasa ve yönetmelik hükümlerine uygun yapıldığı saptandığı taktirdeyse, Orman Yönetiminin dava dilekçesinde aynı zamanda taşınmazın bir bölümünün kesinlemiş orman kadastrosu sınırları içindeki devlet ormanı olduğunu iddia ettiği ve bu davada kadastro mahkemesinin görevli olmadığı davada görevsizliğe karar verilmelidir.
 
 …
@@ -107,6 +121,8 @@ O halde, mahkemece, çekişmeli parselin yenilemeden önceki tutanak ve haritala
 S O N U Ç: Davacı İdare vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen ve yukarda eklenen nedenlerden dolayı 6100 Sayılı Hukuk Muhakemeleri Kanununun geçici 3. maddesinin atfı dikkate alınarak HUMK. nun 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 8. HD 2026/143 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201324700)
 
 Davalılar cevap dilekçesinde; davanın reddini savunmuştur.
 
@@ -121,9 +137,13 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 5. HD 2025/13984 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182972500)
+
 Dosya kapsamında yapılan incelemeye göre, çekişmeli taşınmazın bulunduğu yer ... Köyüne bağlı iken 3116 sayılı Kanuna göre 1941 yılında yapılıp kesinleşen orman tahdidi bulunduğu, ... Köyünün kurulmasından sonra, aynı yerde 32 numaralı Orman Kadastro Komisyonunca yapılıp 08.05.1992 tarihinde ilân edilen evvelce sınırlaması yapılmamış yerlerde orman kadastrosu, sınırlaması yapılan yerlerde ise aplikasyon ve 6831 sayılı Kanun'un 3302 sayılı Kanun ile değişik 2/B uygulaması yapıldığı, 3402 sayılı Kanun'un 22/a maddesine göre ise 2011 yılında yenileme çalışmalarının yapıldığı ve arazi kadastrosunun ise kesinleşmediği anlaşıldığından uyuşmazlığın Antalya Kadastro Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 8. HD 2025/6350 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190186100)
 
 Davacı vekili dava dilekçesinde özetle; Çankırı ili Eldivan ilçesi ... köyünde 3402 sayılı Kadastro Kanunu'nun (3402 sayılı Kanun) 22/a maddesi gereğince yapılan yenileme kadastrosu çalışmaları sonucunda 2 50... (eski parsel numarası 879) parsel sayılı taşınmazın orman alanı olduğu halde orman alanı bulunmayan yerlerden sayılarak davalılar adına tespit ve tescil edildiğini belirterek, yapılan tespitin iptali ile dava konusu parselin orman vasfı ile tapuya kayıt ve tesciline karar verilmesini talep etmiştir.
 
@@ -142,6 +162,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 8. HD 2025/6337 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180304600)
+
 Davacı ... İdaresi vekili dava dilekçesinde; Çankırı ili Eldivan ilçesi ... köyünde 22/a çalışmalarının 22.03.2011-20.04.2011 tarihleri arasında askıya çıkarıldığını, idarenin belirlediği orman sınırları ile 22/a çalışmalarında farklılık olduğunu, dava konusu 1 78... ve 2 31... parsel sayılı taşınmazların orman vasfında olmasına rağmen davalılar adına tescili hususunda askıya çıkarıldığını ileri sürerek, taşınmazların orman vasfında olduğunun tesbiti ile bu şekilde tapuya tescillerine karar verilmesini talep etmiştir, …
 
 …
@@ -154,6 +176,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 8. HD 2025/6213 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190733800)
+
 Davacı Hazine vekili dava dilekçesinde; 3402 sayılı Kanun'un 22/a ve geçici 8. maddesi uyarınca yapılan kadastro güncelleme çalışmalarında, askıya çıkarılan taşınmazlarla ilgili olarak yapılan incelemelerde davalı adına tespit edilen 1 23... parsel sayılı taşınmaza ilişkin herhangi bir tapu veya vergi kaydının olmadığını, ormanla sınırı bulunduğundan zilyetlikle kazanılamayacağını, taşınmazın Hazine adına idari yoldan tescil edilmesi gerektiğinin belirlendiğini ileri sürerek, tespitin iptali ile dava konusu taşınmazın Hazine adına tesciline karar verilmesini talep etmiştir.
 
 …
@@ -165,6 +189,8 @@ Bölge Adliye Mahkemesince; dava konusu çekişmeli taşınmazın, 1975 yılınd
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370. maddesinin 1. fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2025/3676 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1169684400)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -180,6 +206,8 @@ nedenlere dayandığının anlaşılması halinde ise 123 ada 373 parsel sayıl�
 
 ## Yargıtay 8. HD 2025/3258 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171410000)
+
 İlk Derece Mahkemesince, bozma ilamına uyularak yeniden yapılan yargılama sonunda; davanın reddine karar verilmiştir.
 
 …
@@ -192,6 +220,8 @@ ihyanın tamamlandığı 1991 yılından dava tarihi olan 2006 yılına kadar 15
 Temyiz olunan İlk Derece Mahkemesi kararının, 6100 sayılı Kanunun Geçici 3 üncü maddesi yollaması ile 1086 sayılı Kanunun 428 inci maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2025/2788 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170783900)
 
 İlk Derece Mahkemesi kararının davalı ... tarafından istinaf edilmesi üzerine, Bölge Adliye Mahkemesince başvurunun esastan reddine karar verilmiştir.
 
@@ -211,6 +241,8 @@ SONUÇ : Temyiz olunan Bölge Adliye Mahkemesi kararının, yukarıda yazılı s
 
 ## Yargıtay 8. HD 2025/2322 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141100800)
+
 Davacı vekili dava dilekçesinde özetle; Antalya ili ... ilçesi ...Mahallesi 1499 parsel sayılı taşınmazın müvekkiline ait olduğunu, taşınmazı kapsar çalışma alanında 6292 sayılı Kanun gereğince orman kadastro çalışması yapıldığını, yapılan çalışma sonucunda müvekkiline ait taşınmazın yaklaşık 2.000 m²'lik kısmının orman sınırları içerisine alındığını, taşınmazın bulunduğu alanda 350-351-352 nolu OS noktalarının bulunduğu alanda düzeltme işleminin yapıldığını, yapılan işlemin mevzuata aykırı olduğunu, bu nedenlerle ...Mahallesi 1499 parsel sayılı taşınmazın bulunduğu alanda 350-351 ve 352 OS noktalarında Kadastro Müdürlüğünce haksız yapılan düzeltme işleminin iptaline, 2.000 m²'lik kısmın müvekkili adına tesciline, yargılama giderlerinin ve vekalet ücretinin karşı taraf üzerinde bırakılmasını arz ve talep etmiştir.
 
 …
@@ -222,6 +254,8 @@ Bölge Adliye Mahkemesi kararı davacı vekili tarafından; 1499 parselin dava k
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 uncu maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2025/2050 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151616300)
 
 Davacı ... İdaresi temsilcisi dava dilekçesinde; Konya ili Taşkent ilçesi ...
 
@@ -235,6 +269,8 @@ Bozkır Kadastro Mahkemesinin 06.02.2015 tarihli ve 2013/113 Esas, 2015/8 Karar 
 
 ## Yargıtay 8. HD 2025/2048 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151603800)
+
 Davacı ... İdaresi vekili 10.09.2014 havale tarihli dava dilekçesinde; Kastamonu ili ... ilçesi ... köyünde 3402 sayılı kanunun 22-a maddesi uyarınca yapılan kadastro çalışmasında dava konusu 161 ada 1 parselin ... lehine orman sınırı dışında bırakıldığını ancak taşınmazın ölçümü ve niteliğinde hata yapıldığını, 161 ada 1 parsel sayılı taşınmazın 1993 tarihli memleket haritasında orman sayılan yeşil renkli alan içerisinde kaldığını, taşınmazın komşu devlet ormanı ile bir bütünlük arz ettiğini ve orman sayılan yerlerden olduğunu, dosya ekindeki inceleme raporundan da anlaşılacağı üzere dava konusu alanın ormanlık alan içerisinde kaldığını yapılan tespitin iptali ile dava konusu 161 ada 1 parsel sayılı taşınmazın orman vasfı ile hazine adına tespit ve tesciline karar verilmesini istemiştir.
 
 …
@@ -247,6 +283,8 @@ niteliğinde belirlendiği, dosyaya getirilen hava fotoğraflarının stereoskop
 Temyiz olunan İlk Derece Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 8. HD 2025/1583 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141519500)
 
 Dava konusu taşınmazın bulunduğu yörede; 1982 yılında yapılan arazi kadastrosu, 2015 yılında 3402 sayılı Kadastro Kanunu (3402 sayılı Kanun) göre yapılan orman kadastrosu, 2015 yılında 3402 sayılı Kanun’un 22/A maddesi gereğince yapılan uygulama kadastrosu ile 17.12.2020 tarihinde ilan edilen 2/B çalışması bulunmakta olup, arazi kadastrosunda dava konusu 388 parsel 6200 metrekare ve tarla vasfıyla Köy Tüzel Kişiliği adına tespit edilmiş, tespite Orman İdaresi tarafından dava konusu yerin orman olduğu gerekçesiyle itiraz edilmiş, Ladik Tapulama Mahkemesinin 06.01.1987 tarih ve 1982/431 Esas, 1986/5 Karar sayılı kararıyla; dava konusu yerin orman olduğu gerekçesiyle 388 parsele ilişkin tespitin iptali ile tapulama harici bırakılmasına karar verilmiş ve temyiz edilmeden 17.03.1987 tarihinde kesinleşmiştir. 3402 sayılı Kanun’a göre yapılan orman kadastro çalışmasında dava konusu yer 136 ada 1 parsel sayılı orman parseli olarak tespit edilmiştir.
 

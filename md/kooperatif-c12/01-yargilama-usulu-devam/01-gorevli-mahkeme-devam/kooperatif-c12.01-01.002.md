@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2023/1693 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966944700)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''... Davalı kooperatifin ödeme emrinin 1.ihtarı, 2.ihtarı nın usulüne uygun yapılmadığı her ne kadar davalının kooperatif ana sözleşmesinde ödemeye ilişkin bir ihtarın ihraç için yeterli olacağı kararlaştırıldığı gerekçesi ile 1.İhtarın yeterli olacağını iddia etmiş ise de; kooperatif ana sözleşmesinin anılan kanun maddesine aykırı düzenlenemeyeceği anlaşıldığından davanın kabulüne," dair karar verilmiştir.
 
 …
@@ -43,6 +45,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalının istinaf b
 
 ## İstanbul BAM 45. HD 2023/1553 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964510900)
+
 Bilirkişi Raporları: Davalılar hakkında öncelikle Bakırköy 7. Asliye Ticaret Mahkemesi'nin 2015/480 E. sayıda dosyası ile tazminat davası açılmış ve iş bu dosyada bilirkişi raporu düzenlenmiştir. Anılan bu dosyada yapılan yargılama sonucunda davanın açılmamış sayılmasına dair karar verilmesi sonucunda istinafa konu iş bu davanın açıldığı tespit edilmiştir. 1-BBilirkişi Raporları: Davalılar hakkında öncelikle Bakırköy 7. Asliye Ticaret Mahkemesi'nin 2015/480 E. sayıda dosyası ile tazminat davası açılmış ve iş bu dosyada bilirkişi raporu düzenlenmiştir. Anılan bu dosyada yapılan yargılama sonucunda davanın açılmamış sayılmasına dair karar verilmesi sonucunda istinafa konu iş bu davanın açıldığı tespit edilmiştir. 1-Bakırköy 7. Asliye Ticaret Mahkemesi'nin 2015/480 E. sayılı dava dosyasında Bilirkişi ... ve ... tarafından dosyaya sunulan 31/08/2016 tarihli bilirkişi raporunda özetle:
 Eski TTK da, denetçilere eski yönetim kurulu üyeleri hakkında sorumluluk davasının açılması yönünde yetki verilmiş iken, TTK da yapılan yeni yasal düzenleme ve 6102 satılı TTK'ye göre dava açma yetkisinin yönetim kuruluna ait olduğu, davacı kooperatifin 14.07.2013 tarihinde kasasında bulunmayan (Kasa, çek, banka hesapları) ve davalılar tarafından yeni yönetim kuruluna devri yapılmayan 342.938,69 TL ve 14.07.2013 tarihinde muhasebe defter kayıtlarında ve ibraz edilen faturalar çerçevesinde 193.658,69 TL ticari mal stoğu zararının tespit edildiği işbu zararın aynı dönemde görevli ve sorumlu bulunan davalılardan tahsil edilmesi gerekeceği görüş ve tespitinde bulunulmuştur. Bakırköy Cumhuriyet Başsavcılığı Muhabere Bürosu tarafından mahkemeye gönderilen 17.02.2017 tarihli yazıda Çatalca Hazırlık Bürosunun 17.02.2017 günü ve ... sayılı yazıları ve ekleri gönderilmiştir. Yapılan incelemede Çatalca Cumhuriyet Başsavcılığı'nın 2013/2824 soruşturma numaralı dosyasında davalılardan ... hakkında görevi kötüye kullanma ve zimmet suçu nedeniyle yapılan soruşturmada 15.07.2015 tarihinde kovuşturmaya yer olmadığına dair karar verildiği tespit edilmiştir.
 2-Bilirkişi ... ve ... tarafından sunulan 17/04/2018 ve 19/10/2018 tarihli bilirkişi ek raporlarında özetle;
@@ -58,6 +62,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalıların istinaf
 
 ## Sakarya BAM 7. HD 2023/1359 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936678100)
+
 Davacı vekilinin dava dilekçesinde özetle; davacının, S.S.72 no.lu Kooperatifin eski ortağı olduğunu, yöneticiler hakkında yolsuzluktan dolayı Sanayi ve Ticaret Bakanlığı’na şikâyette bulunduğunu, iş bu şikayet üzerine, kooperatif yöneticilerinin, davacıya kin beslediklerini, önce uydurma (45) gün cezalarla onun çalışmasına geçici olarak engel olduklarını ve 2007 yılı Eylül ayından itibaren de şoförlerini tehdit ederek iş almasına engel olduklarını, davacının bu tarihten itibaren yeni almış olduğu 2005 model Mercedes marka aracını hiç çalıştıramadığını, davacının aracını 15.09.2011 tarihinde sattığını, davacının davalılar sebebi ile 47,5 ay çalışmadığını, çalışamamaktan dolayı maddi zararı olduğunu, bu zararının diğer çalışan araçların kaç para kazandığının tespiti yapılmak suretiyle bilirkişi marifeti ile tespit edilebileceğini, davalıların da kooperatifte araç çalıştıran kişiler olduğunu, 47,5 ay boyunca davalıların ne miktarda fatura kestiğinin vergi dairesinden sorularak davacının kazanç kaybının ortaya çıkarılması gerektiğini, davacının hissesini devir ederken aidat borcu olarak çıkarılan 34.551,32-TL’nin ödenerek hisse devri yapıldığını, bunun üzerine Kocaeli Asliye Ticaret
 Mahkemesi'nin 2009/481 Esas numarasında dava açıldığını ve bu dava sonucu verilen kararla 16.167.47-TL borcun ortadan kalktığını, bakiye kalan kısmın ise çalışan araçlardan alınan aidatlar ve faizler olduğunu, bunların da kooperatifçe iade edilmesini talep ettiklerini beyan ederek müvekkili tarafından 75.000.00-TL manevi tazminatın dava tarihinden itibaren faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline, maddi tazminat yönünden davacının zararının belirlenerek (belirsiz alacak davası) dava tarihinden itibaren faizi birlikte davalılardan müştereken ve müteselsilen tahsiline çalışılmayan süre içerisinde ödemek zorunda kalınan 34.551,32-TL’nin davalı kooperatiften dava tarihinden itibaren faizi ile birlikte tahsiline, karar verilmesini talep ve dava etmiştir.
 
@@ -72,6 +78,8 @@ Mahkemece, davanın kısmen kabulüne karar verildiği, karara karşı davacı v
 Davacının kazanç kaybı tazminatı istediği dönem için yükümlülüklere de katlanması gerektiğinden aidat ödeme borcunun olduğu, bu dönem için 34.551,32 TL adiat ödendiği anlaşılmaktadır. Ancak Kocaeli 1. Asliye Ticaret Mahkemesi'nin 23/09/2010 tarih, 2009/481 E. 2010/382 K. Sayılı dosyasında; üyelikten ayrılan üyelere 50.000,00 TL ödenmesi, bunun için üyelerden aylık 960,00 TL kesinti alınmasına ilişkin 12/09/2009 tarihli genel kurulun 4. maddesinin iptaline karar verildiği, kararın Yargıtay 23. HD.'nin 02/02/2012 tarih, 2011/3140 E., 2012/684 K. Sayılı kararı ile onandığı, kooperatife ödenen 34.551,32 TL'nin 16.176,47 TL'sinin iptal edilen bu madde uyarınca alındığı ancak, Yargıtay 6. Hukuk Dairesi'nin 06/07/2023 tarih ve 2022/2379 Esas 2023/2628 Karar sayılı ilamında da belirtildiği üzere, bu bedelin davacı tarafından değil davacının üyeliğini devralan dava dışı ... tarafından ödenmesi nedeni ile davacının bu bedeli talep edemeyeceği anlaşılmakla bu istem yönünden davanın reddine karar vermek gerekmiştir.
 
 ## İstanbul BAM 45. HD 2023/1299 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/947018700)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''... davacı tarafından davalı aleyhine açılan İstanbul Anadolu 3. ATM'nin 2006/219 esas sayılı dosyasında görülmekte olan davada davacının dava dışı S.S İstanbul Kimya Sanayicileri Toplu İş Yeri Yapı Kooperatifi aleyhine dava açtığı, dava devam ederken kooperatifin tasfiye olduğu, mahkemece davacıya kooperatifin ihyası için süre verdiği, davacı tarafından İstanbul 2.
 
@@ -89,6 +97,8 @@ binde 68.31 oranında nisbi harç alınacağı",1/e maddesinde "(değişik:5235/
 
 ## İstanbul BAM 37. HD 2023/1297 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892699200)
+
 Madde gereği "Hakimin yargılamanın makul sürede yürütülmesi yükümlülüğü" nazara alınarak (Mahkememize gönderilen dosyalarının yargılaması sırasında tahkikatın tamamlanmış olduğu dosyaları yönünden ise "hakimin tarafsızlığı" ilkesine aykırı hareket etmeme ve dosyalar açısından kayırma yapılma şeklinde algı oluşmaması hususu da birlikte değerlendirilerek) görev dava şartı yokluğu nedeniyle davanın usulden reddine, devir kararı veren Mahkeme tarafından görevsizlik ve devir kararı verilmesi nedeniyle olumsuz görev uyuşmazlığı oluştuğu kanaatine varılarak kararın kanun yoluna başvurulmaksızın kesinleşmesi halinde uyuşmazlığın giderilmesi için dosyanın ilgili Bölge Adliye Mahkemesi'ne gönderilmesine, buna göre tanzim edilen ara karar "2" nolu bentteki "Verildiği anda kesin olan kararlarda kararın tebliği tarihinden itibaren iki hafta içinde taraflarca müracaat edildiğinde dosyanın görevli Tekirdağ Nöbetçi Asliye Hukuk Mahkemesine (Asliye Ticaret Mahkemesi Sıfatıyla) GÖNDERİLMESİNE," ibarelerinin kaldırılarak yerine "Görevli mahkemenin Tekirdağ Asliye Hukuk Mahkemesi (Asliye Ticaret Mahkemesi Sıfatıyla) olduğunun tespitine ..." gerekçesiyle görevsizlik yönünde hüküm kurmuştur.
 Dava, kooperatif üyesinin alacağını tahsili amacıyla kooperatif yöneticileri aleyhine başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.1163 sayılı Kooperatifler Kanunu’nun 59/3. maddesinde; "Yönetime veya temsile yetkili şahısların kooperatife ait görevlerini yürütmeleri esnasında meydana getirdikleri haksız fiillerden doğan zararlardan kooperatif sorumludur" hükmüne yer verilmiş, 62/1. maddesinde ise yönetim kurulu üyelerinin görevleri belirtilmiş, yönetim kurulunun, kooperatif amaçlarının gerçekleşmesi ve ortakların çıkarlarının korunması ile ilgili olarak yasalara, anasözleşme hükümlerine ve genel kurul kararlarına göre işleri titizlikle yürütecekleri ve kooperatifin başarısı ve gelişmesi yolunda gereken çabayı göstermekle görevli oldukları açıklanmıştır. 62/3. maddesinde ise; "Yönetim Kurulu üyeleri ve kooperatif memurları, kendi kusurlarından ileri gelen zararlardan sorumludurlar" hükmüne yer verilmiştir.
 
@@ -96,6 +106,8 @@ Aynı Kanun'un 98. maddesi yollaması ile TTK'nın 336. maddesi uyarınca, genel
 Hukuk Dairesi ESAS NO: 2013/6611 -KARAR NO: 2013/7768) Açıklanması gereken diğer bir husus ise; davanın açıldığı tarihte Tekirdağ İli'nde ayrı bir Ticaret Mahkemesi bulunmaması nedeniyle Asliye Hukuk Mahkemesinde (ticaret mahkemesi sıfatı ile) açılan davanın, yargılama sırasında Tekirdağ İli'nde ayrı bir Asliye Ticaret Mahkemesi kurulması nedeniyle bu mahkemeye devredilmesi gerekip gerekmediği noktasında toplanmaktadır. Konu ile ilgili Yargıtay 3.HD'nin 2022/1991 E., 2022/3857 K. Sayılı kararı "Dava konusu edilen hukuki uyuşmazlığın meydana geldiği tarihte yürürlükte olan yasalara göre kurulmuş bulunan mahkemelerin uyuşmazlığı çözmesi ana kural olmakla birlikte bazen yasal düzenlemelerle böyle bir uyuşmazlığın çözümü yeni kurulan mahkemelere de verilebilmektedir (Yargıtay Hukuk Genel Kurulu'nun 18/05/2011 tarihli ve 2011/11-233 E. 2011/330 K., 04/04/2019 tarihli ve 2017/11-10 E. 2019/401 K. sayılı kararları ile Yargıtay 5. Hukuk Dairesi'nin 21/02/2022 tarihli ve 2022/1073 E.
 
 ## İzmir BAM 20. HD 2023/1280 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939031100)
 
 Davalı kooperatif temsilcisi olarak ..., ..., ... sundukları 08/03/2017 tarihli cevap dilekçesi ile; davalılar vekili ile benzer yönde savunmada bulunmuşlardır.
 
@@ -121,6 +133,8 @@ Davacı vekili ve davalılardan ..., ..., ...,...,..., ... vekilinin İzmir 3. A
 
 ## Gaziantep BAM 11. HD 2023/1218 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970297500)
+
 Mahkemece, taraflar arasında ...... tarihli, ....... TL bedelli kredi sözleşmesi imzalandığını, söz konusu sözleşmenin eki ve ayrılmaz parçası olduğu belirtilen .......
 
 …
@@ -128,6 +142,8 @@ Mahkemece, taraflar arasında ...... tarihli, ....... TL bedelli kredi sözleşm
 Genel tarımsal kredi sözleşmesinin ticari nitelikte bulunmasının yanı sıra 1163 Sayılı Kooperatifler Kanununun 99. Maddesi uyarınca davanın ticari dava olması nedeniyle, taraflar arasındaki uyuşmazlığın Asliye Ticaret Mahkemesi'nin görev alanında kaldığı, Gaziantep ilinde müstakil Asliye Ticaret Mahkemeleri'nin bulunduğu anlaşıldığından, davaya konu uyuşmazlıkta Asliye Ticaret Mahkemesi görevlidir.
 
 ## Kayseri BAM 6. HD 2023/1196 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/909962000)
 
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin Kayseri İlinde konut yapı kooperatifi olarak faaliyet göstermekte olduğunu, davacının kooperatifin üyesi olduğunu, dava konusu Genel Kurul Kararı 15/05/2022 tarihinde alındığını, davaya dayanak yapılan yasa değişikliğinin ise 15/06/2022 tarihinde yürürlüğe girdiğini, genel kurul kararında üyelerden ödeme alınmasına karar verilmiş ise de kooperatif üyelerinden herhangi bir ödeme alınmadığını ve bu konuda icra takibi başlatılmadığını, Kooperatif Kanunu Geçici 11.maddenin yalnızca Kayseri İline özgü düzenlenmiş kanun hükmünün hukuka aykırı oluğunu, mahkemece somut norm denetimi itiraz yolunun uygulanmasının gerektiğini, dava konusu kanun maddesinin yalnızca Kayseri İlinde bulunan kooperatifleri kapsayacak şekilde çıktığından Anayasanın 10.
 
@@ -142,6 +158,8 @@ Asliye Ticaret Mahkemesi’nin 2022/1290 Esas, 2023/332 Karar ve 18/04/2023 tari
 
 ## Gaziantep BAM 11. HD 2023/1190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960694400)
+
 Mahkemece ...... tarihli ara karar ile; "...her ne kadar davalı vekilince tedbirin kaldırılması talep edilmişse de, ileri sürülen hususların ve sebeplerin tedbirin kaldırılmasını gerektirir vakıalar içermediği gibi verilen tedbir kararından sonra durum şart ve koşullarda değişiklik olduğuna dair dosyaya herhangi bir delil de sunulmamıştır.
 
 …
@@ -149,6 +167,8 @@ Mahkemece ...... tarihli ara karar ile; "...her ne kadar davalı vekilince tedbi
 Tüm dosya kapsamından; dava, davalı kooperatif adına kayıtlı taşınmazın tapu kaydının iptali ile davacı adına tescili talebine ilişkin olup, taşınmazın kayıt malikinin yargılama süresinde değişmemesi amacına yönelik olarak taşınmazın devrinin önlenmesi yönünde ihtiyati tedbir kararı verildiği, tedbir kararından sonra dosyanın görevsizlik kararı ile Gaziantep 3. Asliye Ticaret Mahkemesine gönderildiği, görevli mahkeme tarafından dosya üzerinden ihtiyati tedbir kararına itirazın değerlendirilerek itirazın reddine karar verildiği görülmüştür. İhtiyati tedbir kararının itirazına dair düzenlenen HMK’nın 394. maddesi gereğince;
 
 ## Ankara BAM 27. HD 2023/1135 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964063600)
 
 Davacı vekili; müvekkili ile davalı kooperatifin,... adresindeki çevre duvarının yapılması için anlaştığını, davalı ile daha önceden tanışıklıkları olması, yapılacak duvarın çok az bir mesafeyi kapsaması sebebiyle sözleşmenin yazılı olarak yapılmadığını, davalı kooperatif yetkilisi ...'nin taş duvarın yapım aşamasını yakından takip ettiğini ve duvarın yapımı sırasında işçileri yönlendirdiğini, temel hafriyatlar alınırken kepçenin başında bizzat ...'nin durduğunu, duvarın temel derinlik ve genişliklerini kendisinin kodladığını, bağlanan demir, atılan beton, çekilen elektrik kablolarının tamamının yapımında hazır bulunduğunu, iş bitiminde ise kendisine fatura edilen alacağa konu işin yapılması ile ilgili yönetim kurulu ile anlaşmazlığa düştüğünü, bu sebeple ödeme yapamayacaklarını sözlü olarak bildirdiğini, ancak daha sonra göndermiş oldukları 12/09/2019 tarihli ihtarnamede söz konusu fatura ile ilgili yetkilisi olduğu davalı kooperatifin bir ilgisinin bulunmadığını, böyle bir borçlarının olmadığını ve bu firmayı tanımadıklarını iddia ettiklerini, dava konusu olaya ilişkin olarak 19/09/2019 tarihinde zorunlu arabuluculuk yoluna başvurduğunu, ancak arabuluculuk görüşmesi neticesinde
 uzlaşılamadığını belirterek; fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik, yapılan işin bedeli olan 40.271,04 TL'nin 29/08/2019 tarihinden itibaren ticari faizi ile davalıdan tahsilini talep etmiştir.

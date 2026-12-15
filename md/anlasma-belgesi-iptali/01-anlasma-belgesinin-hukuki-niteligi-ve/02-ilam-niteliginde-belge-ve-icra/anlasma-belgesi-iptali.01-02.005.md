@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 26. HD 2025/1186 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176591200)
+
 Davacı vekili, 25.11.2017 tarihinde, davalı sigorta şirketine zorunlu mali mesuliyet sigorta poliçesi ile sigortalı dava dışı ...'nın sevk ve idaresindeki ... plakalı aracın davacı ...'in sevk ve idaresindeki bisiklete çarparak ağır yaralanmasına neden olduğunu, günlük ihtiyaçlarını tek başına yerine getiremediğini ve sürekli bakım ihtiyacının doğduğunu, davalıya karşı arabuluculuğa başvurulduğunu, taraflar arasında anlaşmaya varılamadığını, davacının uğramış olduğu sürekli işgöremezlik zararının tazmini amacıyla Ankara 6.
 
 …
@@ -57,6 +59,8 @@ yönünde görüş bildirilmekle, davacının tesisin kesin kabul işlemlerinin 
 Davacı vekilinin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## Tekirdağ BAM 4. HD 2025/324 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167838300)
 
 Davacı ... ile davalı ... arasında 07/12/2022 tarihinde trafik kazası sonucu vefat eden ...'un destekten yoksun kalma tazminatı, cenaze ve defin giderleri talepleri yönünden teminat limiti kapsamında yapılacak ödeme nedeniyle ...'nin, sigortalısının başkaca sorumluluğunun kalmadığını, ...sigortalısı ve sigortalı araç sürücüsüne karşı herhangi bir itiraz, def'i ve her ne nam altında olursa olsun herhangi bir talep dava ileri sürmeyeceğine dair "Hukuki Uyuşmazlıklarda Arabuluculuk Anlaşma Belgesi " düzenledikleri ve taraflarca ve arabulucu tarafından belgenin imzalandığı, bu anlaşma destekten yoksun kalma, cenaze ve defin gideri olarak 133.707,00 TL net bedelin davacı ... ödeneceğinin kararlaştırıldığı, 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun 18/5.
 
@@ -99,6 +103,8 @@ Mahkemece, araç değer kaybına ilişkin dava ayrı tutularak hasara ilişkin d
 
 ## İstanbul BAM 9. HD 2024/2311 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103236900)
+
 Mahkemenin gerekçe göstermiş olduğu 6235 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun “Tarafların Anlaşması” başlıklı 18/5. maddesine göre;
 (Ek 12/10/2017-7036/24 Md.) Arabuluculuk faaliyeti sonunda anlaşmaya varılması halinde, üzerinde anlaşılan hususlar hakkında taraflarca dava açılamaz hükmü sebebiyle davanın reddine karar verildiğini, daha önce yapılan ihtiyari arabuluculuk son tutanağında kusur dağılımına ve maluliyet durumuna ilişkin bir bilgiye yer verilmediğini, ihtiyari arabuluculuk sonrası müvekkille ilgili kusur durumu dağılımında bir değişiklik olmuş mu olmamış mı bu durumun araştırılmadığını ayrıca müvekkilinin maluliyet oranında bir artış var mı bu hususun da göz ardı edilerek doğrudan karara bağlandığını, sigorta şirketinden maluliyet oranı ve kusur durumu sorularak söz konusu anlaşmaya ilişkin yeni gelişen bir durum var mı araştırılması gerekirken doğrudan reddine karar verildiğini, eğer artan maluliyet söz konusu ise ihtiyari arabuluculuğun hükümsüz kaldığını, her ne kadar bu durum Sigorta Tahkim Komisyonunun sınırlarını aşsa da hukuk mahkemeleri tarafından inceleme yapılmasına engel teşkil edecek nitelikte bir karar olmadığını, kesin hüküm sayılmaması gerektiğini, dosyanın arabuluculuk aşamasında anlaşılma gerekçesiyle davanın arabuluculuk aşamasında anlaşılması nedeniyle reddine karar verilmesinin
 hukuka ve hakkaniyete aykırı olduğunu, ilk derece mahkemesince verilen bu kararın müvekkilini hak kaybına uğrattığını, Mahkemece işin esasına girilerek yargılamaya devam edilmesi gerektiğini belirterek istinaf yasa yoluna başvurmuştur. Dava,yaralamalı trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere İlk Derece Mahkemesince verilen kararın usul, yasa ve dosya içeriğine uygun olup olmadığıdır.
@@ -114,6 +120,8 @@ bulunmamaktadır.
 KARAR:Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2024/2025 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099619600)
 
 Davalı ... Sigorta vekili, kazaya neden olan aracın davalı nezdinde zorunlu mali mesuliyet sigorta poliçesi ile sigortalandığını, davacı yanın iddia ettiği kaza ve zararı ispat etmesi gerektiğini, arabulucuk anlaşma metninde davacı ile anlaşma sağlandığın ve tutanak altında alındığını, arabuluculuk anlaşmasının ilam niteliğinde belge olduğunu, arabuluculuk faaliyeti sonunda anlaşılan konularda dava açılması durumunda, dava şartı yokluğundan davanın usûlden reddinin gerektiğini, belirterek; davanın reddine karar verilmesini talep etmiştir.
 
@@ -177,6 +185,8 @@ Somut olayda; tarafların uyuşmazlık konusu ile ilgili arabuluculuk aşamasın
 
 ## İstanbul BAM 53. HD 2024/1138 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082129600)
+
 Dava, sözleşmenin haksız feshedildiğinden bahisle, ödenmeyen iş bedeli alacağı ile mahrum kalınan kar bedeli ve cezai şart alacağının tahsili istemine ilişkin olup, davacı yüklenici, davalı iş sahibidir.
 
 …
@@ -208,6 +218,8 @@ Doktrinde ve yüksek mahkeme kararlarında, dava açma yasağı, dava şartları
 
 ## Ankara BAM 21. HD 2024/876 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1047513900)
+
 Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, zamanaşımı, hak düşürücü süre, husumet gibi ilk itirazları olduğunu, davacı tarafından açılan 6 İdare M. (2013/1174 E, 2014/1098 K, 02.10.2014 T.
 
 …
@@ -233,6 +245,8 @@ Ankara 7. Asliye Ticaret Mahkemesi'nin 10/01/2024 tarih ve 2023/843 Esas 2024/9 
 
 ## İstanbul BAM 9. HD 2024/769 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033425900)
+
 HUAK 18/5. maddesi uyarınca anlaşma belgesi kapsamında kalan maddi tazmiat talepleri için anılan yasa hükmünün olumsuz dava şartı olduğu gözetilerek, davanın 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanununun 18/4.5.maddesinin yollaması ile HMK'nın 114/2. ve 115.maddeleri uyarınca dava şartı yokluğundan usulden reddine karar verilmiş olmasında isabetsizlik görülmemiştir.
 
 …
@@ -240,6 +254,8 @@ HUAK 18/5. maddesi uyarınca anlaşma belgesi kapsamında kalan maddi tazmiat ta
 KARAR: Gerekçesi yukarıda açıklandığı üzere: 1-Davacı vekilinin yukarıda esas ve karar numarası yazılı İlk Derece Mahkemesi kararına karşı yapmış olduğu istinaf başvurusunun HMK'nın 353/1-b/1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 40. HD 2024/399 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014570500)
 
 Arabuluculuk Kanununun 18. maddenin 4. fıkrasında, taraflar ve avukatları ile arabulucunun birlikte imzaladıkları anlaşma belgesinin, icra edilebilirlik şerhi aranmaksızın ilam niteliğinde belge sayılacağı; aynı maddenin 5. fıkrasında arabuluculuk faaliyeti sonunda anlaşmaya varılması hâlinde, üzerinde anlaşılan hususlar hakkında taraflarca dava açılamayacağı hususları düzenlenmiştir. Somut olayda, davacılar ile davalı sigorta şirketinin ihtiyari arabuluculuk yoluyla sürekli kısmi iş göremezlik, sürekli tam iş göremezlik, geçici iş göremezlik, sürekli bakıcı gideri, geçici bakıcı gideri, tedavi giderleri, ilaç giderleri, yol gideri zararlarına ilişkin olarak 14/04/2020 tarihinde anlaştıkları ve anlaşma tutanaklarında davacıların davalı sigorta şirketini, sigortalısını ve sigortalı araç sürücüsünü ibra ettikleri böylece taraflar arasındaki uyuşmazlığın ihtiyari arabuluculuk yoluna başvurularak çözümlendiği anlaşılmakla arabuluculuğa konu olan bir husus yeniden dava konusu yapılamayacağından ilk derece mahkemesince davanın reddine karar verilmesinde isabetsizlik bulunmamaktadır.
 

@@ -60,6 +60,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 h
 
 ## Yargıtay 4. HD 2025/9369 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175881200)
+
 Davalı vekili cevap dilekçesinde; davacının müvekkili şirket nezdinde iş akdi ile çalışan bir işçi olmadığını, davacının davalı aleyhine tazminat davası ikame etmeden önce ... Valiliği aleyhine Kocaeli 1.
 
 …
@@ -80,6 +82,8 @@ Korkutan bir üçüncü kişi olup da diğer taraf korkutmayı bilmiyorsa veya b
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 9. HD 2025/9295 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192548700)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalıya ait işyerinde laboratuvar teknisyeni olarak 13.01.2015 tarihinde işe başladığını ve bu çalışmalarının 23.11.2018 tarihine kadar devam ettiğini, davacının, davalı işverenin Etiyopya'daki şantiyesinde çalıştığını, müvekkilinin bordroya göre ücretinin 3.500,00 USD olduğunu, taraflar arasında yapılan usule ve yasaya aykırı 23.11.2018 tarihli arabuluculuk anlaşmasının iptaline ve müvekkilinin ödenmeyen alacaklarından kıdem tazminatı, ihbar tazminatı, fazla çalışma ücreti, ulusal bayram ve genel tatil ücreti, yıllık ücretli izin alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -102,6 +106,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 h
 
 ## Yargıtay 9. HD 2025/8153 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179944900)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 01.06.2010 tarihinde davalı işyerinde depo görevlisi olarak çalışmaya başladığını ve 13.09.2020 tarihine kadar davalı işyerinde çalışmaya devam ettiğini, davacının işverenin baskı ve zorlaması ile okumadan evrak imzaladığını, ayrıca boş senede imza attığını davalı ile iş ilişkisi devam ederken baskı altında işten çıkarılma korkusu altında arabuluculuk işlemi yaptığını, imzası alınmış evrakların sonradan arabuluculuk evrakı olduğunu öğrendiğini, anlaşma tutanağında belirlenen 500,00 TL bedelinin kendisine ödenmediğini, iş yerinde 3.050,00 TL net ücret alan işçinin 10 yılın karşılığı olarak 500,00 TL gibi fahiş derecede düşük bir bedelle anlaşmasının beklenmesinin hayatın olağan akışına aykırı olduğunu, hizmet dökümünde görüldüğü gibi ihtiyari arabuluculuk tutanağının 20.07.2020 tarihinde düzenlenmesi akabinde 23.07.2020 tarihinde yeniden aynı işyerinde sigorta girişinin yapılmasının arabuluculuk evrakının düzenlenme amacını gösterdiğini, işçinin rızası dışında sigorta giriş çıkışının yapıldığını bu nedenlerle ihtiyari arabuluculuk sözleşmesinin iptali gerektiğini ileri sürerek 21.07.2020 tarihli ihtiyari arabuluculuk tutanağının iptaline
 karar verilmesini talep etmiştir.
 
@@ -120,6 +126,8 @@ Davalılar vekili cevap dilekçesinde; davacının iş sözleşmesinin davacı t
 tazminatı adı altında bir ödemenin arabulucu önünde yapılan anlaşma ile kararlaştırılmış olması ödemenin avans niteliğini ortadan kaldırmadığı, aynı şekilde iş sözleşmesi sona ermediği hâlde yıllık ücretli izin hakkının arabulucu anlaşma tutanağı ile paraya tahvil edilmesinin de kabul edilemeyeceği, bu nedenle davaya konu 02.07.2020 tarihli ihtiyari arabuluculuk tutanağının iptaline karar verilmesi gerekirken, davacının iradesinin fesada uğratıldığının ispat edilemediği gerekçesiyle davanın reddine karar verilmiş olmasının hatalı olduğu gerekçeleriyle davalı vekilinin istinaf başvurusunun kabulü ile İlk Derece Mahkemesi hükmü kaldırılarak yeniden esas hakkında hüküm kurulmak suretiyle davanın kabulüne karar verilmiştir.
 
 ## Yargıtay 9. HD 2025/7521 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178503600)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 07.05.2013 tarihinden itibaren davalı bünyesinde aşçı yardımcısı olarak istihdam edildiğini, baskı ve korkutma ile savunma ve istifa adı altında sayısız belgeler imzalatıldığını, arabulucunun işyerine getirilerek müvekkiline hiçbir hakkı hatırlatılmadan, herhangi bir bilgilendirme yapılmadan işverenin ofisinde zorla ihtiyari arabuluculuk tutanağı imzalatıldığını, tüm işçilik alacaklarından feragat ettiğine ve işverene borçlu olduğuna dair gerçeği yansıtmayan bir tutanak tutulduğunu ve imzalatıldığını, baskı altında tutularak Avukat ...'nin işyeri binasına çağrıldığını ve arabulucu tarafından müvekkiline matbu bir kısım evrakların imzalatıldığını, ihtiyari arabuluculuk tutanağının müvekkilinin iradesi sakatlanarak düzenlendiğini, arabulucu belirleme, ilk oturum, son oturum ve anlaşma tutanaklarının aynı anda düzenlenmesinin, taraflara herhangi bir davetin yapılmamış olmasının, bilinçli olarak işveren adresinin seçilmiş olmasının söz konusu arabuluculuk faaliyetinin gerçeği yansıtmadığını açıkça ortaya koyduğunu belirterek 26.04.2024 tarihli ihtiyari arabuluculuk anlaşma tutanağının iptaline karar verilmesini talep etmiştir.
 
@@ -142,6 +150,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 h
 
 ## Yargıtay 4. HD 2025/5792 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164920900)
+
 Davacı vekili dava dilekçesinde; 23.05.2021 tarihinde davacının sevk ve idaresindeki motorlu bisiklet ile davalı ... şirketi tarafından Zorunlu Mali Sorumluluk Sigortası yapılan aracın karıştığı trafik kazasında davacının yaralandığını ve malul kaldığını, arabuluculuk yoluyla tarafların sulh olduğunu, ancak soruşturma evresinde alınan kusur raporunda davacı sürücünün kazanın oluşumunda hiç kusuru bulunmadığının tespit edildiğini, davacının kusursuz olması sebebiyle eksik ödenen tazminatın tahsili amacıyla Sigorta Tahkim Komisyonuna başvuru yapıldığını, hakem heyetince bakiye zararın belirlendiğini ancak taleple bağlı kalınarak hüküm kurulduğunu, iş bu ek davada bakiye alacakların tahsilinin istendiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydı ile 325.964,98 TL sürekli iş göremezlik tazminatı, 16.985,42 TL geçici iş göremezlik tazminatı, 7.029,60 TL geçici bakıcı giderinin kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
 …
@@ -161,6 +171,8 @@ Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz i
 
 ## Yargıtay 9. HD 2025/5339 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175411200)
+
 Davalı vekili cevap dilekçesinde; açılan davada davacının hukuki yararı bulunmadığını, arabuluculuk sürecinin zaten anlaşmama ile sonuçlandığını ve işçilik alacakları için Elazığ 1.İş Mahkemesinin 2023/141 Esas sayılı dosyasında dava açıldığını, arabuluculuk süreci anlaşmama ile sonuçlandığından davacının iradesinin fesada uğratıldığından söz edilemeyeceğini, arabuluculuk son tutanağında davacının aleyhine sonuç ihtiva eden herhangi bir husus bulunmadığını, aynı hususların işçilik alacaklarının görüldüğü davada da ileri sürüldüğünü, süreç zaten anlaşmama ile sonuçlandığından Mahkemece söz konusu savunmaya itibar edilmediğini, kaldı ki davacının aynı gerekçe ile işçilik alacaklarına ilişkin kararı istinaf ettiğini, davacının kötüniyetli olduğunu, davacı hakkında açılmış vesayet davası olduğunu bu sebeple davacının oğlu ve avukatının davacının toplantıya katılmayacağını beyan ettiğini, arabulucunun da bu beyanlara göre tutanak düzenlediğini, arabulucu tarafından tutulan tutanakta mevzuata aykırı bir yön bulunmadığını, davacının oğlu ve avukatı, sürecin yürümeyeceğini belirttiği için bunun üzerine arabuluculuk sürecine son verildiğini, davacı tarafın verdiği bilgiler üzerine sürecin
 ilerlemeyeceği anlaşıldığından sürecin sonlandırıldığını yani davacı tarafın verdiği bilgiler üzerine arabuluculuk faaliyetinden çekildiklerini arabulucuya bildirdiklerini savunarak davanın reddini istemiştir.
 
@@ -172,6 +184,8 @@ ilerlemeyeceği anlaşıldığından sürecin sonlandırıldığını yani davac
 Diğer yandan, davalı işçi tarafından işçilik alacaklarının tahsiline karar verilmesi talebiyle ikame edilen davada; dava şartı arabuluculuğun gerçekleşip gerçekleşmediği, davalı işverenin tamamen veya kısmen haklı çıkması hâlinde dahi arabuluculuk ücreti ve diğer yargılama giderlerinden sorumlu tutulup tutulamayacağı hususu o davada değerlendirilecektir. Davacı işveren işçilik alacaklarına ilişkin davada arabulucu tarafından usulüne uygun davet edilmediğini belirterek dava şartı arabuluculuğun gerçekleşmemesi nedeniyle davanın usulden reddedilmesi gerektiğini ya da yargılama sonucunda haklı çıkması hâlinde yargılama giderleri konusunda lehine karar verilmesini ileri sürebilir. Başka bir anlatımla, işbu tespit davası ile elde edilmek istenen hukuki koruma, işçi tarafından açılan dava içerisinde savunma olarak ileri sürülmek suretiyle sağlanabilir. Hâl böyle olunca davacı işveren tarafından açılan bu tespit davasının açılmasında güncel hukuki yararının varlığından söz edilemez.
 
 ## Yargıtay 9. HD 2025/4874 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175671000)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 28.07.2006-08.03.2023 tarihleri arasında aralıksız olarak davalılardan ...
 

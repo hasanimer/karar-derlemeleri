@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2023/504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/877567000)
+
 Yine bu genel kurul toplantı tutanağının incelenmesinde tutanağın 8.maddesinin oylanması sırasında ... ve ... vermiş oldukları teklifi “Daha önce verilen kararlar ile genel kurul ve yönetim kurulu kararı alındığından yeniden kesin maliyet çıkarılmaması sebebiyle yeniden karar alınmasına muhalif oy verdim ve muhalefet şerhi koyuyorum bu konuda dava açacağım” muhalefet şerhi konulmasını talep ettiği belirlenmiştir. Her ne kadar davacılar vekili dava dilekçesinde yönetim kurulunun 2019 yılı genel kurul tutanağında yönetim kuruluna kesin maliyet çıkarılmasına dair yetki verilmediğini belirterek yapılan kesin maliyetin kabulünün haksız ve hukuka aykırı olduğunu belirtmiş ise de 2019 yılında yapılan 2018 yılına ait genel kurul toplantısında evvelce yapılan kesin hesapların ana sözleşmenin 61.maddesine uygun hazırlanmadığı belirtilerek yönetim kuruluna 2018 yılı genel kurulunda yetki verildiği belirlenmiştir.
 Bu durumda yönetim kurulunun 29.04.2018 tarihinde yapılan gencl kurul tutanağının 10. maddesinde yönetim kuruluna kesin hesabın yeniden yapılması için yetki verilmiş olduğundan evvelce yapılan 2015 yılına ait kesin maliyet hesabının iptali ile 2020 yılında çıkarılan kesin maliyet hesabı ile ilgili kararın oy çokluğu ile alınmış olduğu nazara alınarak 8 nolu kararın iptalini gerektirecek bir durum olmadığı kanaatine varılmıştır.
 
@@ -34,6 +36,8 @@ vermiş oldukları teklif ile daha önce verilen kararlar ile genel kurul ve yö
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 10/05/2022 tarih ve 2021/513 E - 2022/375 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2023/353 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/874735500)
 
 Davacı vekili dava dilekçesinde özetle; davalının davacı ... Yapı Kooperatifinin üyesi olduğunu, üyelikten ihraç edildiğini ancak davacı tarafından açılan davada İzmir 3. ATM 2017/623E-2018/372 sayılı kararı ile kooperatif üyeliğinden ihraç kararının iptaline karar verildiğini, davacının, bilirkişi tarafından 26.11.2017 tarihi itibarıyla 105.862,90 TL olarak belirlenen aidat borcunun dava tarihi itibarıyla gecikme faizi ile birlikte 119.804,61 TL olduğunu, mahkeme kararının kesinleşmesinden sonra ödenmeyen aidat borcunun tahsili için davalı hakkında İzmir 9.
 
@@ -64,6 +68,8 @@ edilmesi maddesine yönelik olduğu, bu kararda nitelikli karar çoğunluğu ara
 
 ## İstanbul BAM 45. HD 2023/257 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/869453400)
+
 İLK DERECE MAHKEMESİ KARARI İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 10/05/2018 tarihli 2015/521 E.
 
 …
@@ -85,6 +91,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere,1-Davacı vekilinin istin
 
 ## İstanbul BAM 45. HD 2023/165 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862352200)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''Dava kooperatif aidat borcundan kaynaklanan itirazın iptali davasıdır. Tarafların iddia ve savunmaları, sunulan ve sağlanan bilgi ve belgeler, icra dosyası, bilirkişi raporu ve tüm dosya kapsamından anlaşılacağı üzere; Davacının davalı aleyhine Büyükçekmece ...
 
 …
@@ -100,6 +108,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalı vekilinin isti
 
 ## İstanbul BAM 45. HD 2023/103 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858221300)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; "...davalının davacı kooperatifin takip ve dava tarihi itibariyle üyesi olduğu; huzurda görülen dava devam ederken davalının kooperatif üyeliğinden ihraç edilerek ihraç kararının kesinleştiği konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Davacı kooperatifin 30.06.2018 tarihinde yapılan 2017 hesap yılı genel kurulunun 14 nolu kararı ile kararlaştırılan aidat alacağı huzurda görülen davaya ve takibe dayanak yapılmıştır. Kooperatiflerde "açık kapı" ilkesi geçerli olup bu ilkeye göre şartları uyanların girişine engel olunamayacağı gibi çıkışına da engel olunamayacaktır. Aidat bedelinin ödenmediği gerekçesi ile üyelikten ihraç edilen ya da aidat bedelini ödeme güçlüğüne düşmesi nedeniyle üyelikten istifa eden kooperatif üyesinden üyeliğin sonlandığı tarihe kadar doğmuş aidat alacaklarının ödenmesini istemek açık kapı ilkesi ile örtüşmeyecektir. Dosyada mübrez bilirkişi kök ve ek raporunda da belirtildiği üzere davalının üyelikten ihraç edilmesi nedeni ile artık 1163 sayılı kanunun 17. maddesine göre hesaplaşma sürecinin başladığı kabul edilmelidir.
 Hesaplaşma sürecinin başlaması ile davacı kooperatif ve onun mal varlığı üzerinde alacaklı ve borçlu sıfatları birleşmiştir. TBK'nın 135. maddesi uyarınca, alacaklı ve borçlu sıfatlarının birleşmesi halinde asıl borç sona erdiği gibi aynı kanunun 131. maddesi uyarınca asıl borca bağlı fer'i nitelikteki faiz, gecikme zammı ve sair gibi borçlar da sona erer. TBK'nın 135. maddesinde düzenlenen alacaklı ve borçlu sıfatlarının birleşmesi için alacağın ve borcun her ikisinin de muaccel olması gerekli değildir. Somut olay bakımından hesaplaşma sürecine girildiğinden alacaklı ile borçlu sıfatlarının birleşmiş olması ve borcun kanundan kaynaklanan sebeplerle sona ermiş olması nedenleri ile ortada artık tahsili gereken değil tasfiyesi gereken bir borç bulunduğundan dolayı davacının artık itirazın iptali davasında hukuki yararının bulunmadığı açıktır. HMK'nın 114/1-4. maddesinde hukuki yarar dava şartı olarak düzenlenmiş olup hukuki yararın davanın açıldığı tarih itibariyle mevcut olması yeterli olmayıp dava sonuçlanıncaya ve karar kesinleşinceye kadar hukuki yararın devamı gerekir.
 
@@ -108,6 +118,8 @@ Hesaplaşma sürecinin başlaması ile davacı kooperatif ve onun mal varlığı
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin istinaf başvurusunun KABULÜ ile Bakırköy 3. Asliye Ticaret Mahkemesi'nin 2019/609 E. 2022/847 K. sayılı ve 13/09/2022 karar tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2023/97 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858814900)
 
 Yönetim kurulu bu hükme uygun olarak yapılacak isteğe rağmen yazılı başvurunun kooperatif kayıtlarına girişinden itibaren 1 ay içinde kabulden kaçınırsa ortak çıkma dileğini noter aracılığı ile yönetim kuruluna bildirir. Bildiri tarihinden itibaren çıkma gerçekleşir.", 15. maddesinde ''Devir dışında bir nedenle ortaklığı sona erenlerin sermaye ve diğer alacakları, o yılın bilançosuna göre hesaplanarak bilanço tarihinden itibaren 1 ay içerisinde geri verilir. Ancak ortaklığı sona erenlerin yerine yeni ortak alınması halinde eski ortağın 21.madde uyarınca ödediği gider taksitleri derhal geri verilir. Ayrılan ortaklar kooperatifin yedek akçeleri üzerinde bir hak iddia edemezler. Ortaklığı sona erenlerin alacak ve hakları bunları isteyebilecekleri günden itibaren 5 yıl geçmekle zamanaşımına uğrar'' hükümleri yer almaktadır. 1163 sayılı Kooperatifler Kanunu'nun 10. maddesinde; Her ortağın kooperatiften çıkma hakkı bulunduğu, 12. maddesinde; Çıkmanın ancak bir hesap senesi sonu için ve en az 6 ay önceden haber verilerek yapılacağı, kooperatif anasözleşmesinde daha kısa bir süre belirtilip hesap senesi içinde çıkışa müsaade edilebileceği, 13. maddesinde;
 Yönetim kurulunun, anasözleşmeye uygun olarak yapılacak isteğe rağmen, bir ortağın kooperatiften istifasını kabulden kaçınması halinde, ortak çıkma dileğini noter aracılığı ile kooperatife bildirdiğinde, bildirim tarihinden itibaren çıkmanın gerçekleşeceği düzenlenmiştir. 1163 sayılı Kooperatifler Kanunu'nun 17. maddesinde ise "Kooperatiften çıkan veya çıkarılan ortakların kendilerinin yahut mirasçılarının kooperatif varlığı üzerinde hakları olup olmadığı ve bu hakların nelerden ibaret bulunduğu anasözleşmede gösterilir. Bu haklar, yedek akçeler hariç olmak üzere, ortağın ayrıldığı yıl bilançosuna göre hesaplanır. Kooperatifin mevcudiyetini tehlikeye düşürecek nitelikteki iade ve ödemeler, anasözleşmede daha kısa bir süre tespit edilmiş olsa bile genel kurulca üç yılı aşmamak üzere geciktirilebilir. Bu durumda kooperatifin muhik bir tazminat isteme hakkı saklıdır. Çıkan veya çıkarılan ortaklar ile mirasçılarının alacak ve hakları bunları istiyebilecekleri günden başlıyarak beş yıl geçmekle zamanaşımına uğrar.
@@ -120,6 +132,8 @@ Somut olayda çıkmanın 05/03/2012 tarihinde gerçekleştiği, davanın da 20/1
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin istinaf başvurusunun KABULÜ ile İstanbul Anadolu 8. Asliye Ticaret Mahkemesi'nin 2015/1149 E. 2019/113 K. sayılı ve 29/01/2019 karar tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2023/60 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/849335800)
 
 Dava, kooperatif üyeliğinden ihraca ilişkin genel kurul kararının iptali istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kabulüne karar verilmiştir.
 
@@ -135,12 +149,16 @@ Davalı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İstanbul BAM 46. HD 2022/2459 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/827098200)
+
 Kâr elde edilip bunun ortakları arasında paylaşılıp paylaşılmadığı, diğer bir deyişle ne şekilde tasarruf edildiği kooperatifin amacının ekonomik olduğu gerçeğini değiştirmemektedir. Kooperatif şirketinin TTK'nın 124. maddesinde şahıs ve sermaye şirketleri arasında gösterilmemiş olması da kanunun açık lafzı karşısında kooperatifin ticaret şirketinin sayılmasına engel değildir. Öğretide de, Kooperatifler Kanunu'nun 1. maddesinde 2004 yılında yapılan değişiklik ile kooperatifin tacir olup olmadığı hususundaki tartışmanın noktalandığı ve kooperatifin şirket niteliğinde bulunduğunun vurgulandığı, 6102 sayılı TTK'nın 124/1. maddesi ile de ticaret şirketi niteliğinde olduğunun bir kez daha teyit edildiği, kooperatifin tacir sayılmayacağı yönündeki yorumun kanuna aykırı bir yorum faaliyeti olduğu, 07.11.1945 gün ve 1944/8 E., 1945/14 K. sayılı Yargıtay İçtihadı Birleştirme Genel Kurulu kararında da tespit edildiği üzere kooperatifin "... ticari işletme işletip işletmediğinden bağımsız olarak (hukuki) şekli (kalıbı) dolayısıyla tacir..." olduğu ifade edilmektedir.
 Hâl böyle olunca, eldeki davaya bakma görevi 6102 sayılı TTK'nın 4/1. maddesi uyarınca ticaret mahkemesine ait olup, davanın Ankara 13. Asliye Ticaret Mahkemesi'nde görülüp sonuçlandırılması gerekmektedir." şeklinde ifade edildiği görülmüştür. Bu durumda, davacının kooperatif üyeliğinden ihraç kararının da iptal edildiği ve halen kooperatif üyesi olduğu, Kooperatifler Kanunu 99. maddesi gereğince davada Ticaret Mahkemesi'nin görevli olduğu anlaşılmaktadır.Şu halde, ilk derece mahkemesince verilen görevsizlik kararı kaldırılmalıdır.Bu itibarla; tarafların istinaf talebinin kabulüne, HMK 353-a-3 maddesi gereğince ilk derece mahkemesi kararının kaldırılmasına, dosyanın yargılamaya devam edilerek esasa yönelik hüküm kurulması için mahkemesine gönderilmesine karar verilerek aşağıdaki hüküm tesis edilmiştir.
 
 H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere; 1.Tarafların istinaf başvurusunun KABULÜNE, HMK m. 353/1-a-3 uyarınca İSTANBUL ANADOLU 1. ASLİYE TİCARET MAHKEMESİ'nin 23/02/2022 tarihli ve 2020/114E. 2022/131K. sayılı kararının KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2022/2168 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837470600)
 
 Davacılar vekili kooperatif üyeliğinden ihraç kararının henüz kesinleşmemiş olması itibariyle devam eden üyelik hak ve sorumlulukları kapsamında; davacıların kooperatif üyeliğinin aktif hale getirilmesi ve davalı kooperatifçe tek taraflı olarak iptal edilmiş olan D1 Yetki belgelerinin tekrar çıkartılması hususunda ihtiyati tedbir kararı verilmesini istemiştir.
 

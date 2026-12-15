@@ -41,6 +41,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2018/9041 E., 2021/12014 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/750530200)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:…, K:
 
 … sayılı kararda; dosyanın incelenmesinden, davacı belediye tarafından usulüne uygun olarak … ve 6306 sayılı Kanun uyarınca hazırlanan "….Bölgesi, … Mahallesi, … Ada, …
@@ -97,6 +99,8 @@ Yukarıda özetlenen gerekçeyle dava konusu işlemin iptaline ilişkin Mahkeme 
 
 ## Yargıtay HGK 2020/852 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638487100)
+
 Şikâyet konusu memurluk işleminde belirtilen İstanbul Anadolu 20. Asliye Ticaret Mahkemesinin ihtiyati tedbir kararları tarihinde yürürlükte bulunan İİK’nın 179/a maddesinin 1. fıkrası “Mahkeme, iflâsın ertelenmesi isteminde bulunulması üzerine, envanter düzenlenmesi ve yönetim kurulunun yerine geçmesi ya da yönetim kurulu kararlarını onaylanması için derhal bir kayyım atar; ayrıca şirketin ve kooperatifin malvarlığının korunması için gerekli diğer önlemleri alır” şeklinde, aynı Kanunun 179/b. maddesinin 1. fıkrası “Erteleme kararı üzerine borçlu aleyhine 6183 sayılı Kanuna göre yapılan takipler de dahil olmak üzere hiçbir takip yapılamaz ve evvelce başlamış takipler durur; bir takip muamelesi ile kesilebilen zamanaşımı ve hak düşüren müddetler işlemez.” şeklinde düzenlenmiş olup, aynı maddenin 2. fıkrası ise “Erteleme sırasında taşınır, taşınmaz veya ticari işletme rehniyle temin edilmiş alacaklar nedeniyle rehnin paraya çevrilmesi yoluyla takip başlatılabilir veya başlamış olan takiplere devam edilebilir; ancak bu takip nedeniyle muhafaza tedbirleri alınamaz ve rehinli malın satışı gerçekleştirilemez.
 Bu durumda erteleme süresince işleyecek olup mevcut rehinle karşılanamayacak faizler teminatlandırılmak zorundadır.” hükmünü içermektedir.
 
@@ -105,6 +109,8 @@ Bu durumda erteleme süresince işleyecek olup mevcut rehinle karşılanamayacak
 Alacaklı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/1124 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083488400)
 
 İlk derece mahkemesince, kooperatife kayyım atanması davasında, yönetim kurulunun TTK'nın 316. maddesi uyarınca ancak genel kurul kararı ile azledilebileceği, yönetim kurulunun böyle bir istemi reddi halinde davacı ortakların keyfiyeti önce genel kurula bildirip, buradan alacağı ret kararına karşı dava açabileceği, doğrudan mahkemeden kooperatife kayyım atanması talebinde bulunamayacağı gibi organ boşluğu da bulunmadığından bu nedenle de kayyım tayini istenemeyeceği gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -117,6 +123,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 Sakarya Bölge Adliye Mahkemesi 7. Hukuk Dairesi kararına ilişkin davacılar vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 5. HD 2023/10625 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1000293300)
 
 Davacı idare vekili dava dilekçesinde özetle; Ankara ili, ... ilçesi, Büğdüz Mahallesi Dapkız mevkii 283,00m² alanlı 1058 ada 1 parsel (eski 1058) sayılı taşınmazın kamulaştırma bedelinin tespiti ile kamulaştırılan taşınmazın idare adına tescilini talep etmiştir.
 
@@ -134,6 +142,8 @@ Taraf vekillerinin temyiz itirazları yerinde olduğundan Ankara Bölge Adliye M
 
 ## Yargıtay 15. HD 2021/467 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640191500)
+
 Davacı vekili, müvekkili şirket hakkında iflasının 1 yıl süre ile ertelenmesine karar verildiğini, 1 yıllık sürenin sonunda davacı vekilinin talebi üzerine 20.04.2016 tarihli 2015/177E., 2015/591K Ek kararla davacı şirket hakkında iflasın ertelenmesi süresinin uzatılmasına karar verilmiş olup iflas erteleme başvurusu yapıldığı tarihten bu yana şirket borçlarının azaltıldığını, iyileştirme projesine uygun hareket edildiğini ileri sürerek, müvekkili şirket hakkındaki iflasın ertelenmesinin uzatılması kararın kesinleşmesi tarihinden itibaren 2. kez 1 yıl süre ile iflasın ertelenmesinin uzatılmasına karar verilmesini talep ve dava etmiştir.Mahkemece, iddia, savunma ve tüm dosya kapsamına göre, ülke genelinde ilan edilen OHAL ve OHAL içerisinde çıkarılan 669 sayılı ve 673 sayılı Kanun Hükmünde Kararnameler kapsamında, 669 sayılı KHK'nın 4.mkaddesi ve 673 sayılı KHK'nın 10.maddesi birlikte değerlendirildiğinde, iflas erteleme süresinin 21.04.2017 tarihinden itibaren 1 yıl süreyle 2.kez uzatılması talebinin reddin karar verilmiştir.Kararı, davacı vekili temyiz etmiştir.
 
 …
@@ -142,6 +152,8 @@ Bu halde iflas erteleme ve uzatma talepleri bir bütün olarak tek taleptir. Uza
 Mahkemece yapılması gereken yukarıda yazılı ilkeler ışığında 673 Sayılı KHK.nın 10. maddesinin 2/c fıkrasında yazılı şekilde gerekli araştırma yapılarak, davacı şirketin bu şirketlerden olmaması halinde iyileştirme projesi bilirkişi ve kayyım raporları göz önünde bulundurularak hali hazır durumda iflastan kurtulması mümkün ise iflas kararı verilmeyerek şirketin olağanüstü hal süresince ve en nihayet İİK.nın 179/b-7 maddesinde belirlenen süreler de nazara alınarak izlenmesi, borçlunun borca batıklıktan kurtulması halinde iflas erteleme talebinin reddine; bu süre içerisinde durumunun kötüye gitmesi veya sürenin dolmasına rağmen borca batıklık halinin devam etmesi halinde ise yürürlükten kalkmış olmasına rağmen derdest davalarda uygulanmasına devam edilen İİK 179/b-7 maddesi uyarınca iflasına kararı verilmesi gerekirken, yanılgılı gerekçe ile davacının iflas erteleme kararının uzatılmasına yönelik talebinin reddine karar verilmesi doğru olmamıştır.SONUÇ:
 
 ## Yargıtay 23. HD 2020/3783 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/634392200)
 
 Davacı vekili, önce davacı şirket hakkında Gebze Asliye Ticaret Mahkemesinin 30/06/2016 Tarih ve 2015/526 E. 2016/558 K.sayılı kararı ile iflasının 1 yıl süre ile ertelenmesine karar verildiği, şirketin durumunda sunmuş oldukları iyileştirme projesine paralel bir şekilde iyileşmeler gerçekleştiğini ancak müvekkili şirketin borca batıkılktan kurtulamadığını, borca batıklığın devam ediyor olması, şirketin halen faaliyette olması gözetilemesi gerektiğini ileri sürerek öncelikle tensip zaptı ile mevcut ihtiyati tedbirlerin aynen devamına hususunda ara karar oluşturulması ve doyada mübrez bulunan kayyım raporları dikkate alınarak verilen 30/06/2016 tarihinden geçerli olmak üzere 1 yıl süre ile ertelemenin uzatılması doğrultusunda karar verilmesini talep ve dava etmiştir.
 
@@ -155,6 +167,8 @@ SONUÇ: Yukarıda açıkanan nedenlerle davacı vekilinin temyiz itirazlarının
 
 ## Yargıtay 23. HD 2019/4575 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/552191800)
+
 İflas erteleme talebi 20.07.2016 tarihinden sonra ise borca batıklıkla ilgli herhangi bir araştırma yapılmaksızın talep mahkemelerce 669 Sayılı KHK.nın 4. maddesi ile 673 Sayılı KHK.nın 10/(a) ve (b) fıkraları uyarınca red edilecek, tedbirler verilmeyecektir. Sehven verilmiş ise kaldırılacaktır. İflas erteleme talebinin olağanüstü halin ilanından önce yapılmış olması ve tedbir verilmiş olması halinde ise şirket hakkında 673 Sayılı KHK.nın 10. maddesinin 2/c fıkrasında belirtildiği şekilde inceleme yapılarak talepte bulunan şirket veya kooperatifin bu şirket veya kooperatiflerden olması halinde tedbir kararı derhal kaldırılacaktır. Yapılan inceleme sonunda erteleme talep eden şirketin veya kooperatifin bu şirketlerden olmaması halinde de erteleme kararı verilmeyecek, tedbir kararlarının kaldırılması hususu normal seyre göre değerlendirilecektir.
 
 İflas erteleme talebinin 20.07.2016 tarihinden önce yapılmış olması halinde; talepte bulunan şirketin veya kooperatifin borca batık olması ve iyileştirme projesinin ciddi ve inandırıcı görülmesi, kayyım tarafından üç aylık dönemlerde ibraz edilen raporlara göre şirketin durumunun iyiye giderek iflas halinden kurtulmasının mümkün bulunması izleniyor ise, bu durumda iflas erteleme kararı da verilemeyeceği için dosyanın olağanüstü halin kalkmasına veya İİK.nın 179/b-4'te belirlenen sürenin dolmasına kadar elde bekletilmesi, bu süreler sonunda mevcut duruma göre karar verilmesi ancak iyileştirme projesinin ciddi ve inandırıcı görülmemesi, bekleme süresinde alınan kayyım raporlarına göre şirketin iflas halinden kurtulmasının mümkün bulunmaması ve nihayet İİK.nın 179/b-4 maddesinde belirlenen sürenin dolması halinde ise şirketin veya kooperatifin İİK.nın 179/b-5 maddesi uyarınca iflasına karar verilmesi gerekmektedir.
@@ -165,6 +179,8 @@ Mahkemece yapılması gereken yukarıda yazılı ilkeler ışığında 673 Sayı
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazının kabulü ile mahkeme kararının kaldırılarak hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2019/803 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/492976800)
 
 Davacı vekili, davalı şirketin mermer üretiminde önemli bir yere sahip sayılı şirketlerden olduğunu, şirketin borca batık halde olduğunu, ekonomik kriz nedeni ile borca batık hale düşen şirkete İİK 179. madde gereği erteleme kararı verildiği takdirde iyileşip borca batıklıktan kurtulabileceğini ileri sürerek şirketin ifalsının 1 yıl süre ile ertelenmesine karar verilmesini talep ve dava etmiştir.
 
@@ -182,6 +198,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2018/5071 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/461969300)
+
 Davacı vekili, müvekkili şirketin aktiflerinin pasiflerini karşılayamadığını, borca batık hale geldiğini, sunulan iyileştirme projesi kapsamında borca batıklıktan çıkabileceklerini ileri sürerek iflasın 1 yıl süreyle ertelenmesini talep ve dava etmiştir.
 
 Mahkemece iddia, savunma, bilirkişi raporu ve dosya kapsamına göre; sunulan iyileştirme projesinin ciddi, inandırıcı ve uygulanabilir olduğu, iflasın ertelenmesi halinde davacı şirketin ortaklarına ait taşınmazların gerçek değeri üzerinden satılıp tüm borçlarını ödeme imkanının bulunduğu anlaşılmakla davanın kabulü ile davacı şirketin iflasının 1 yıl süre ile ertelenmesine karar verilmiştir.
@@ -197,6 +215,8 @@ Borca batık olan şirket ve kooperatiflerin iflas erteleme talebinde bulunması
 SONUÇ: Yukarıda (1) ve (2) no'lu bentlerde açıklanan nedenlerle, müdahale talebinde bulunan vekillerinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2018/3241 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/426580700)
 
 Davacı vekili, müvekkili şirketin 08.12.1997 tarihinde kurulduğunu, laminat kapak, laminat tezgah ve laminat taç üretimi yaptığını, 2014 başından itibaren ülke genelinde oluşan ekonomik daralma sonucu vadelerin uzaması nedeniyle fonlama açısından yeni yükler oluştuğunu, firmanın ekonomik darboğaza girdiğini, müvekkili şirketin borca batık olmasına karşın somut ve gerçekçi iyileştirme tedbirlerinin öngörülen şekilde uygulanması halinde şirketin borca batıklıktan kurtulacağını ileri sürerek, müvekkili şirketin 1 yıl süre ile iflasının ertelenmesine karar verilmesini talep ve dava etmiştir.
 
@@ -214,6 +234,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2016/8641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/280722400)
+
 …
 
 ... 2. Sulh Hukuk Mahkemesi tarafından ise anonim şirketlere kayyım tayini davaları, sulh hukuk mahkemesinde değil müstakil ticaret mahkemesi olan yerlerde, bu mahkemelerde olmayan yerlerde ise asliye hukuk mahkemelerinde ticaret mahkemesi sıfatı ile ve kooperatifinde hasım gösterilmesi sureti ile görülüp sonuçlandırılması gerektiği,1163 sayılı Kooperatifler Kanununun 98. maddesi ve 6102 sayılı Türk Ticaret Kanununun 4. ve 5. maddeleri uyarınca kooperatiflere kayyım tayini istemi davalarının mutlak ticari davalar sayıldığı ve sulh hukuk mahkemesinin görevli olmadığı davaya bakma görevinin asliye hukuk mahkemesine ait bulunduğu" gerekçesiyle görevsizlik kararı verilmiş, temyiz edilmeksizin kesinleşmiştir.
@@ -221,6 +243,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, hükmün BOZULMASINA …
 1163 sayılı Kanunun 99. maddesine göre, “Bu kanunda düzenlenen hususlardan doğan hukuk davaları, tarafların tacir olup olmadıklarına bakılmaksızın ticari dava sayılır.”
 
 ## Yargıtay 23. HD 2016/22 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/236819200)
 
 Mahkemece, iddia ve tüm dosya kapsamına göre, ilgilisinin talebi veya re'sen temsil kayyımı atanabileceği, kayyım olarak atanmak için bir kimsenin kayyımlığa engel halinin bulunmaması gerektiği ve kayyımın kayyımlık yapmak isteyip istemediği yönünde kabulünün bulunmasına dair bir zorunluluk da olmadığı gerekçesiyle, davanın kabulü ile davalı ... Başkanlığı'nı temsil etmek üzere, ... ...
 
@@ -237,6 +261,8 @@ Somut olayda, 1163 sayılı Kooperatifler Kanunu'nun 98. maddesi yollamasıyla d
 SONUÇ: Yukarıda açıklanan nedenlerle, davacının temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/6872 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118935000)
 
 Davacı, Ödemiş Sulh Hukuk Mahkemesi'nde 2014/384 Esas sayılı ortaklığın giderilmesi davası açtığını, bu davada davalının Ucuzevler Konut Yapı Kooperatifi olduğunu, ancak bu kooperatifin hiçbir ortağını bulamadığını ileri sürerek, açtığı ortaklığın giderilmesi davasında davalının temsili için 3561 sayılı Mal Memurlarının Kayyım Tayin Edilmesi Hakkındaki Kanun hükümleri çerçevesinde ilgili kooperatife kayyım atanmasına karar verilmesini talep ve dava etmiştir.
 

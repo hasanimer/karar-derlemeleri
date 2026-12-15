@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 15. HD 2011/2214 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765661100)
+
 Dava, kat karşılığı inşaat sözleşmesinden kaynaklanan ifaya ekli cezai şart, kira kaybı, eksik ve kusurlu işler bedelinin tahsili istemine ilişkindir.
 
 …
@@ -34,6 +36,8 @@ Davacı ... tarafından talep edilen gecikme tazminatının 31.01.2001 ihtar tar
 SONUÇ : Yukarıda 1. bentte yazılı nedenlerle davalı kooperatif ile davacılardan ..., ..., ..., ... ve ...'in tüm, ...'ın sair karar düzeltme isteklerinin reddine, 2. bent uyarınca kabulüyle Dairemizin 03.06.2010 tarih 2009/1549 Esas-2010/3192 Karar sayılı bozma ilâmının davacı ...'ın ihtar öncesindeki kira kaybı alacağına uygulanacak faizin başlangıcıyla ilgili kısmının kaldırılarak yerel mahkeme kararının bu kalem alacakla ilgili kısmının yukarıda 2. bentte yazılı nedenlerle davacı ... yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2011/1895 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559322200)
 
 Davacı vekili, kooperatife birikmiş aidat borçları olan davalıdan alacağın tahsili için icra takibi yaptıklarını, davalının haksız itirazı üzerine takibin durduğunu, ileri sürerek, davalının itirazının iptali ile icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -48,6 +52,8 @@ Bu durumda mahkemece, icra takibine konu dönemlere ilişkin kooperatif genel ku
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2011/1243 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/562541700)
 
 Davacı vekili, davalının, 2002, 2003, 2004 ve 2005 yılı Mayıs sonuna kadar aidat borcu, elektrik, su ve bahçe borcu, ek arsa vergisi borcu olmak üzere, 3.590,18 TL asıl, 5.289,25 TL faiz olmak üzere toplam 8.879,43 TL müvekkiline borçlu olduğunu, başlatılan takibatın, haksız olarak takibe, borca ve faize itiraz nedeniyle durduğunu ileri sürerek, takibin iptaliyle takibin devamına, davalının icra inkar tazminatı ödemesine karar verilmesini talep ve dâva etmiştir.
 
@@ -69,6 +75,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, dâvalı vekilinin temyiz itirazların
 
 ## Yargıtay 8. HD 2011/1091 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/511655100)
+
 Davacı ... vekili, tarafların 1990 yılında evlenip, ........2007 tarihli ilamla boşandıklarını, evlilik birliği içinde 1999 yılında Has İrem Kent Yapı Kooperatifine üye olunmayla başlayan süreç sonunda edilen meskenin ½ payının vekil edenine ait olduğunu ileri sürerek, davalı eş adına tapu kaydı oluşmuş ise, tapu kaydının iptali ile taşınmazın ½ payının vekil edeni adına tapuya tescilini, tapu kaydı oluşmamış ise, davalı adına olan kooperatif hissesinin ½ sinin vekil edeni adına kaydedilmesini, bu istekleri kabul edilmez ise de; fazlaya ilişkin hakları saklı kalmak kaydıyla katkı payına karşılık 25000 TL'nin davalıdan alınarak vekil edenine verilmesini, ayrıca vekil edeninin Nişantaşında bir giyim mağazasında satış elemanı olarak çalıştığını, davalının ise, ...
 
 …
@@ -81,6 +89,8 @@ karşılığında elde ettikleri gelirler toplamı ile davacı kocanın TMK.nun 
 Davalı vekilinin temyiz itirazlarının açıklanan nedenle kabulü ile hükmün dava konusu meskene ilişkin bölümünün HUMK.nun 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 23. HD 2011/731 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560753300)
 
 Davalı vekili her iki davanın da haksız açıldığını savunarak reddine karar verilmesini istemiştir.
 
@@ -96,6 +106,8 @@ SONUÇ:Yukarıda (1) Nolu bentte açıklanan nedenlerle birleşen dava yönünde
 
 ## Yargıtay 23. HD 2011/673 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685132200)
+
 Davacı vekili, davacı kooperatifin ortağı olan davalının aidat borçlarını ödememesi nedeniyle 8.000,00 TL asıl alacak, 1.120,00 TL işlemiş faiz toplamı 9.120,00 TL üzerinden icra takibi başlatıldığını, takibin 1.400,00 TL'lık kısmı kabul edilerek bakiyesine itiraz edildiğini ileri sürerek, davalının kısmi itirazının iptali ile icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, aidat alacağının 1.000,00 TL'lık kısmının muaccel olmadığını, bakiye 5.600,00 TL alacağın davanın açılmasından sonra ödendiğini savunarak, davanın reddini istemiştir.
@@ -109,6 +121,8 @@ Davaya konu takip, ödenmeyen aidat alacağı ve temerrüt faizinin tahsiline y�
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, diğer temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2011/390 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564428300)
 
 Davacı vekili, davalı kooperatifin üyesi olan müvekkili hakkındaki 09.02.2009 tarih ve 211 sayılı ihraç kararının kanuna ve ana sözleşmeye aykırı olduğunu, borcun doğru hesaplanmadığını, ihtarlarda borç dökümünün gösterilmediğini, yapılan ödemelerin dikkate alınmadığını ileri sürerek ihraç kararının iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -125,6 +139,8 @@ Bu durumda; mahkemece davalı kooperatiften ihracın dayanağı olan ihtarlara k
 SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2011/232 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564103000)
 
 Davacı vekili, müvekkil kooperatif üyesi olan davalı aleyhine Kadıköy 7. İcra Müdürlüğü'nün 2005/15210 esas sayılı dosyası ile 40.667,00 TL aidat borcunun tahsili için ilamsız takip başlatıldığını, davalının itirazı ile takibin durduğunu, davalının genel kurul kararlarına rağmen ödeme yapmadığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla, itirazın iptaline, en az % 40 icra inkar tazminatının tahsiline karar verilmesini talep etmiştir.
 
@@ -144,6 +160,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin 
 
 ## Yargıtay 11. HD 2010/11390 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1043614200)
+
 Davacı vekili, müvekkilinin davalı kooperatif tarafından yaptırılan 2739 ada 1 parsel sayılı taşınmaz üzerindeki ... apartmanı, zemin kat, 9 nolu bağımsız bölümün sahibi olduğunu, davalı kooperatifin müvekkilinin ihracına ilişkin genel kurul kararının Kahramanmaraş 1.Asliye Hukuk Mahkemesi’nin 1998/600 E., 2004/421K. sayılı ilamı ile iptal edildiğini, bu kararın Yargıtay incelemesinden geçerek kesinleştiğini, ancak dava konusu yeri davalılar ... ve...'ın kullanmaya devam ettiklerini, bu kullanımın haksız olduğunu, ihraç kararının kesinleştiği 21.03.2006 tarihinden itibaren davalıların müvekkiline ecrimisil ödemeleri gerektiğini, dava konusu taşınmazın aidiyetinin müvekkiline ait olduğunun kesinleştiğini ileri sürerek, dava konusu yerin müvekkili adına tapuya tesciline, kooperatifin ferdileşmesi veya başka bir teknik sebeple bu mümkün olmadığı takdirde dava konusu taşınmazın müvekkiline ait bulunduğunun tespitine karar verilmesini, davalılar ... ve eşi ...’nun taşınmazdan tahliyelerine, ilamın kesinleşme tarihi olan 21.03.2006 tarihinden itibaren aylık 250,00 YTL ecrimisil bedelinin her ay için o aydan itibaren işleyecek yasal faizi ile birlikte tahsiline karar verilmesini talep ve
 dava etmiştir.
 
@@ -159,6 +177,8 @@ Bu itibarla mahkemece, dava dışı ...’nin taraf olmadığı, davacı ...’u
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile kararın davalılar ... ve ... yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/11167 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034933100)
 
 Davacı vekili, müvekkillerinin davalı kooperatifin üyesi iken parasal yükümlülüklerini yerine getirmediği gerekçesiyle yönetim kurulu kararı ile ihraç edildiğini, oysa gerek ihraç kararının ve gerekse borç ihtarlarının müvekkiline tebliğ edilmediğini ileri sürerek, ihraç kararının iptalini talep ve dava etmiştir.
 
@@ -182,6 +202,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının
 
 ## Yargıtay 11. HD 2010/11032 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034837400)
+
 Davacı vekili, müvekkilinin 10.03.1995 tarihinde davalı kooperatife ortak olduğunu, daire bedelini peşin olarak ödediğini, müvekkilinin 25.12.2000 tarihinde haksız olarak ihraç edilmesi üzerine açılan iptal davasının 06.07.2006 tarihinde müvekkili lehlerine kesinleştiğini, ancak bu süre zarfında 2003 yılında kura çekilerek dairelerin dağıtılmasının haksız olduğunu ileri sürerek, bu şekilde mağdur edilen müvekkiline öncelikle kooperatiften bir bağımsız bölümün tahsisine, bu mümkün olmadığı takdirde bedeli olarak şimdilik 10.000,00 TL’nın dairelerin teslim tarihinden itibaren ticari faiziyle birlikte davalıdan tahsiline, kira kaybı için 2.500,00 TL’nın teslim tarihinden itibaren reeskont faiziyle tahsiline, kura çekiminin iptaline ve kooperatifin borçlusu bulunduğu 700,00 TL'lık bono bedelinin tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının akçeli yükümlülüklerinin tamamını yerine getirmediğini savunarak, davanın reddini istemiştir.
@@ -196,6 +218,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin 
 
 ## Yargıtay 11. HD 2010/10090 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031858500)
+
 Davacı vekili, müvekkili kooperatif ortağı olduğu sırada davalı tarafından aidat karşılığı olarak keşide edilen 23.02.2001 vade tarihli 410,00 YTL bedelli, 25.03.2001 vade tarihli 410,00 YTL bedelli iki adet senet alacağının (faiziyle birlikte toplam 1.932,00 YTL) tahsili için 19.07.2006 tarihinde başlatılan ilamsız takibe haksız itiraz ettiğini ileri sürerek, itirazın iptalini ve icra inkar tazminatına hükmolunmasını talep ve dava etmiştir.
 
 …
@@ -208,6 +232,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazının k
 
 ## Yargıtay 15. HD 2010/7136 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778353000)
+
 Kat karşılığı inşaat sözleşmesinin 4. maddesinde inşaatın anahtar teslimi suretiyle bitirileceği kabul edilmiştir. “Anahtar teslimi” ibaresi iskân ruhsatının alınmasını da içerir. Sözleşmenin 12. maddesinde “kooperatife kalan dairelerin tapu devir işlemleri, arsa sahiplerine ait bağımsız bölümler tamamlanıp tesliminden sonra yapılacaktır.” düzenlemesine yer verilmiştir. Dosyada bulunan 24.12.2002 tarihli noter teslim zaptından arsa sahiplerinin kendilerine ait 296 ada 4 parsel üzerindeki F blokta bulunan 14 adet bağımsız bölümün anahtarını teslim aldıkları anlaşılmaktadır. Dosya içerisinde bulunan Samsun 2. Asliye Hukuk Mahkemesi’nin 2004/946 E.-2005/72 K. sayılı dava dosyasıyla, Samsun 3. Asliye Hukuk Mahkemesi’nin 2003/224 E.-2004/921 K. sayılı dava dosyalarının incelenmesinden, davalı dahil tüm arsa sahiplerinin gecikme tazminatı ve ayıplı işlerin giderilme bedeli isteklerinin karar altına alındığı, bu dosyaların kararlarının kesinleştiği belirlenmiştir.
 
 Davalıyla diğer arsa sahiplerinin ve yüklenici kooperatifin imzaladığı 18.08.1995 tarihli sözleşmede iskân ruhsatı alma yükümlülüğünün davacı kooperatifte olduğu tartışmasızdır. Davacı kooperatifin iskân ruhsatını almadığı anlaşılmaktadır. Bu durumda davacı kooperatif diğer arsa sahipleriyle anlaşmış olsa dahi, davalı arsa sahibi iskân ruhsatı alınana kadar yeterli sayıda bağımsız bölümün satış yetkisini davacı kooperatife vermemekte haklıdır. Ancak, davalı arsa sahibinin adına kayıtlı ve davacı kooperatife ait olduğu uyuşmazlık konusu olmayan bağımsız bölümlerin tamamının satış yetkisini vermemesi, noter teslim tutanağıyla kendilerine ait bağımsız bölümleri teslim almış olmaları da dikkate alındığında, iyiniyet kurallarıyla bağdaşmaz. Mahkemece bu şekilde değerlendirme yapılıp, hüküm oluşturulması gerekirken, davacı kooperatifin davasının tamamen reddine karar verilmesi doğru olmamıştır.
@@ -218,6 +244,8 @@ SONUÇ:Yukarıda açıklanan nedenle kararın temyiz eden davacı kooperatif yar
 
 ## Yargıtay 15. HD 2010/7003 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/778204300)
+
 Kabule göre de, verilen süre sonu olan 31.12.2003 tarihiyle 12.05.2004 dava tarihi arasındaki süre için gecikme tazminatının karar altına alınması gerekirken, bu süre aşılarak hüküm kurulması ve dava açılmasından önce davalı kooperatif “miktar belirtir ve ödeme ister” ihtarname veya yazıyla temerrüde düşürülmediği halde faizin dava tarihi yerine 31.12.2003 tarihinden başlatılması da bozma nedenidir.
 
 …
@@ -225,6 +253,8 @@ Kabule göre de, verilen süre sonu olan 31.12.2003 tarihiyle 12.05.2004 dava ta
 SONUÇ:Yukarıda açıklanan nedenlerle kararın davalı kooperatif yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/6490 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023900300)
 
 Mahkemece, ispat yükünün davacı tarafta bulunduğu, davalıdan alacaklı olduğuna dair herhangi bir delilin dosyada bulunmadığı, davacının davasını ispatlayamadığı kanaati ile davanın reddine karar verilmiştir.
 
@@ -235,6 +265,8 @@ Bu durumda davacı kooperatifin genel kurul tutanakları, defter ve kayıtları 
 SONUÇ : Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/6362 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022776700)
 
 Davacı vekili, müvekkilinin davalı kooperatif ortağı iken, usul ve yasaya aykırı bir şekilde ihracına karar verildiğini ileri sürerek, ihraç kararının iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -253,6 +285,8 @@ O halde mahkemece, bilirkişinin hesaba dahil etmediği aylara yönelik aidat bo
 SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/5096 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020801700)
 
 Davacı vekili, müvekkili kooperatifte davalının da taşınmazının bulunduğunu, yapılan hizmet karşılılığının ödenmemesi üzerine başlatılan takibin itiraz üzerine durduğunu ileri sürerek, itirazın iptalini ve inkar tazminatının tahsilini talep ve dava etmiştir.
 

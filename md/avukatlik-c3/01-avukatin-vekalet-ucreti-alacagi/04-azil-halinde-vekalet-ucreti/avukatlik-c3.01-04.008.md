@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2023/3045 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017718400)
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -41,6 +43,8 @@ Yargıtay (Kapatılan) 13. Hukuk Dairesinin 16.12.2019 tarihli ve 2016/21306 E. 
 Davacının yerinde görülmeyen temyiz itirazlarının reddi ile usul ve kanuna uygun olan Mahkeme kararının ONANMASINA …
 
 ## Yargıtay 2. HD 2023/2714 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/930954600)
 
 Davacılar vekili dava dilekçesinde; İstanbul 25. Sulh Hukuk Mahkemesinin 2009/496 Esas sayılı dava dosyasında 166 ada 2 parsel sayılı taşınmazın maliki Agavni Gülyan:Manuk kızı adına 3561 sayılı Mal Memurlarının Kayyım Tayin Edilmesine Dair Kanun (3561 sayılı Kanun) uyarınca kayyım atandığını, müvekkillerinin tapu malikinin mirasçısı olduklarını ileri sürerek kayyım kararının kaldırılmasını talep etmiştir.
 
@@ -62,6 +66,8 @@ Temyiz olunan Mahkeme kararının vekâlet ücreti yönünden BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/2482 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/961881500)
+
 Davacı-karşı davalı; davalılar ile açılacak boşanma ve boşanmadan kaynaklı tazminat nafaka ve mal paylaşımından kaynaklı davalar ve bu davalar neticesinde alınan kararların takibe konulması amacıyla vekalet ilişkisi kurulduğunu, bu kapsamda çeşitli tarihlerde davalılara yaklaşık 27.000,00 mark ve 460,00 euro masraf ve vekalet ücreti ödemesi yaptığını, davalılar tarafından icra dosyalarından çekilen toplam 87.060,10 TL'nin kendisine ödenmediğini, bu nedenle davalılar aleyhine ... 7.
 
 …
@@ -69,6 +75,8 @@ Davacı-karşı davalı; davalılar ile açılacak boşanma ve boşanmadan kayna
 Karar düzeltme yoluyla incelenen kararda, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, dava şartlarına, yargılama ve ispat kuralları ile kararda belirtilen gerekçelere ve özellikle uyulmasına karar verilen bozma ilamı ve davalı-karşı davacı avukatın azlinin haklı olması, Dairemizin yerleşmiş içtihatlarına göre haklı azil halinde ancak azil tarihinde tamamlanmış işler karşılığında avukatın ücrete hak kazanacağı, dosyadaki bilirkişi raporunda da bu ilkeye uygun hesaplama yapılması, davacı-karşı davalının cevap dilekçesinde karşı davaya ilişkin zamanaşımı itirazının bulunmaması, sonradan ileri sürelen zamanaşımı itirazına ve yine delil olarak bildirilmeyen ancak yargılama sırasında dosyaya ibraz edilen Berlin 03.11.1998 tarihli belgenin savunmanın genişletilmesi kapsamında olması ve davalı-karşı davacının muvafakat etmemesi nedeniyle davacı-karşı davalının karar düzeltme talebinin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 3. HD 2023/2029 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963541100)
 
 Davalı vekili; davacının davalıya verdiği vekaletnamede tevkil yetkisini de verdiğini, Avukatlık Kanunu'nun 171 ... maddesinin ikinci fıkrasına göre başka bir avukata yetki vererek davayı takip ettirebileceklerini, sözleşmede tevkil yetkisini kullanmamak gibi aksine açık bir hükmün bulunmadığını, dosyanın Yargıtay'da bir başka dosyayı beklediğini, hakim değişikliği nedeniyle geçici hakim tarafından bakıldığını, sonuçta yargılamanın uzamasına neden olunmadığı, Kahramanmaraş 2. Asliye Hukuk Mahkemesi dosyasının yasal süre içinde davalı tarafından temyiz edildiğini ve 09.06.2015 tarihinde Yargıtay 8.
 
@@ -84,6 +92,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının davalı yararına BOZULMASINA 
 
 ## Yargıtay 3. HD 2023/1980 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/968092900)
+
 Davacı; maliki olduğu taşınmazlar yönünden İSKİ Genel Müdürlüğü'nün aldığı kamulaştırma kararı kapsamında Gaziosmanpaşa 2.
 
 …
@@ -97,6 +107,8 @@ Bu durumda kamulaştırma davaları ile ilgili olarak vekalet ücretinin belirle
 Aksine görüşün kabulü, başka bir ifadeyle “yazılı ücret sözleşmesi yapılmaması durumunda, Avukatlık Kanunu'nun 164/4. maddesi gereğince, vekalet ücretinin dava değerinin %10’u ile %20’si arasındaki bir oran üzerinden belirlenebileceğini” kabul etmek, bu davalar yönünden ücretin nispi (yüzde) olarak belirlenmesini yasaklayan ve cezai müeyyide öngören Kamulaştırma Kanunu'nun 31(e) ve 33 üncü maddelerine aykırılık teşkil edeceği gibi, genel olarak benimsenen sözleşme serbestisinin, kamu yararı düşüncesiyle sınırlandırıldığı istisnai hallerden biri olarak düzenlenen söz konusu bu yasa hükümlerinin ihdas amacına da aykırı olacaktır. Açıklanan tüm bu nedenlerle, kamulaştırma bedelinin tespit ve tesciline ilişkin davada, avukata ödenmesi gereken vekalet ücretinin, Avukatlık Asgari Ücret Tarifesinde öngörülen maktu ücret olduğu kabul edilerek sonucuna göre karar verilmesi gerekirken, yukarıda yazılı gerekçe ile hüküm kurulmuş olması usul ve yasaya aykırı olup, bozmayı gerektirmiştir.
 
 ## Yargıtay 2. HD 2023/1897 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/923941500)
 
 Davacı kadın dava dilekçesinde; davalı eşinin durmak bilmeyen şikayetleri nedeniyle sürekli adliyelerde, savcılıklarda, kolluklarda ömrünü geçirdiğini, sağlığının bozulduğunu, kendine saygısını ve güvenini kaybettiğini, davalı eşinin kendisine "B. E. gibi ameliyatlısın, deliksizsin, bu yüzden hiç beraber olamadık, kurusun, kısırsın, erkeklerle menfaat karşılığı olan birisin, akrep Nalan'a benziyorsun, kart kokana kirli köpek, kokana eşeği, Psikiyatrist M.
 
@@ -124,6 +136,8 @@ Yukarıda (1) numaralı paragrafta belirtildiği üzere davacı vekilinin tüm, 
 
 ## Yargıtay 3. HD 2023/1021 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/935592800)
+
 Davacı vekili; işçilik alacaklarının tahsili ile ilgili dava ve işleri takip etmek üzere davalılara vekaletname verdiğini, açılan davanın lehine sonuçlandığını, ancak bu süreçte borçlunun iflas ettiğini, davalıların vekalet görevinin gereklerini gereği gibi ifa etmemeleri nedeniyle öncelikli olan iş alacağının iflas masasınca 4. sıraya kaydedildiğini, azlettiği davalıların bu karara karşı süresinde itirazda bulunmamaları nedeniyle uğradığı hak kaybından doğan zarardan müştereken sorumlu olduklarını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 7.267 TL'nin 1.4.2009 tarihinden, 9.045 TL'nin ise 01.10.2011 tarihinden itibaren işleyecek faizi ile birlikte tahsiline karar verilmesini istemiştir.
 
 …
@@ -139,6 +153,8 @@ Dairece 10.12.2020 tarihli ve 2020/4892 E., 2020/7646 K. sayılı ilamıyla tüm
 Davalı ... vekilinin yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun İlk Derece Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 4. HD 2023/316 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940366700)
 
 Davacı vekili dava dilekçesinde; plakası tespit edilemeyen araç sürücüsü ile davacı motorsiklet sürücüsü arasında meydana gelen çift taraflı kaza neticesinde davacının yaralandığını ve malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 5.000,00 TL sürekli iş göremezlik tazminatının başvuru tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan tahsilini talep etmiş; ıslah dilekçesi ile talebini 119.460,00 TL'ye yükseltmiştir.
 
@@ -156,6 +172,8 @@ Davalı vekili cevap dilekçesinde; müvekkili tarafından davacıya 26.06.2020 
 Değerlendirme bölümünün (2) ve (3) numaralı bentlerinde açıklanan sebeplerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan ... kararının BOZULMASINA …
 
 ## Yargıtay 9. HD 2022/10992 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830592700)
 
 Davacı vekili dava dilekçesinde; davalıya ait işyerinde 01.10.2013 - 31.07.2017 tarihleri arasında hukuk sözleşmeli avukatlar servisinde yönetici unvanıyla çalıştığını, ... sözlemesinin davalının hukuka aykırı uygulamaları nedeniyle davacı tarafça haklı sebeple sona erdirildiğini, davalı Bankanın 2012 yılında vekâlet ücretini dağıtım şeklini tek taraflı olarak değiştirdiğini, toplanan vekâlet ücretinden %30'luk kesinti ile bu kısmın haksız şekilde ve 1136 sayılı Avukatlık Kanunu (1136 sayılı Kanun) hükümlerine aykırı olarak bankaya gelir kaydedilmeye başlandığını, hukuka aykırı olarak yapılan kesintiden davacının payına isabet edecek vekâlet ücretinin müvekkiline ödenmesi gerektiğini, işyerinde hedeflere bağlı olarak düzenli şekilde 2016 yılına kadar temettü ikramiyesi ödenmiş olmasına rağmen hedefini tutturan davacıya 2017 yılında haksız şekilde temettü ikramiyesi ödenmediğini, davalı Banka tarafından alınan 22.10.2015 tarihli karar uyarınca 6 dönem avukatlara dağıtılmasına karar verilen teşvik priminin yalnızca 3 dönem dağıtıldığını, bakiyesinin ödenmediğini, davalıya ait işyerinde haftalık 40 saat çalışma olduğunu, davacının büroların denetimi, sözleşmeli büroların tesisi ve
 sair işlemler için fazla çalışma yaptığını, söz konusu fazla süreli çalışma ile fazla çalışma ücreti alacaklarının ödenmediğini, 2017 yılında asgari %10 zam yapılması gerekirken bu zammın da yapılmadığını ileri sürerek vekâlet ücreti alacağı, temettü ikramiyesi alacağı, teşvik primi alacağı, fazla çalışılan süre ve fazla çalışma ücreti, zam farkı alacaklarının hüküm altına alınmasını talep etmiştir.
@@ -176,6 +194,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2022/9655 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864616700)
+
 Davacılar; imzaladıkları 14/02/2012 tarihli vekalet sözleşmesi ile haklarında yürütülen soruşturma dosyasında davalıların vekilliğini üstlendiklerini, avukatlık ücretinin 200.000 USD peşin, 400.000 USD ise soruşturma dosyasında tedbiren el konulan paranın üzerindeki tedbir kararının kaldırıldığı tarihte ödenmek üzere net 600.000 USD olarak kararlaştırıldığını, görevlerini devam ettirdiklerini, tedbirin 15/02/2013 tarihinde kaldırılmasıyla bakiye ücretin de muaccel hale geldiğini, ancak davalıların farklı tarihlerde ve farklı tutarlarda yaptıkları dört parçalı ödeme ile toplamda 150.000 TL karşılığı 82.492,48 USD ödediklerini, takip tarihi itibariyle sözleşmeye dayalı vekalet alacaklarının 754.990,22 USD olduğunu, sehven 750.222,55 USD talep edildiğini, davalıların haksız şekilde yetkiye ve borca itiraz ettiklerini iddia ederek; takibe vaki itirazın iptali ile lehlerine icra inkar tazminatına hükmedilmesini talep etmişlerdir.
 
 Davalılar; vekalet sözleşmesi imzalandığında davacıların şahitler huzurunda tedbiren el konan paranın üzerindeki tedbiri üç ay içinde kaldırmayı vaad ederek sözleşmenin imzalanmasını sağladıklarını, soruşturma süreci ve el koyma sebebiyle sağlıklı karar verebilme yeteneğine sahip olmadıklarını, psikolojik baskı altında olduklarını, sözleşmenin imzalanmasında yanılma ve hataya düştüklerini, sözleşme koşulunun gerçekleşmediğini, el konulan paraların üzerine vergi dairelerince haciz konduğunu, savcılık dosyası hacizlere dayanak olduğundan hacizler ile savcılık dosyasının bağımsız düşünülemeyeceğini, para ile ilgili münakaşalar çıktıktan sonra davacıların dosya ile ilgilenmediklerini, işlem yapmadıklarını, takip tarihinde borçları bulunmadığını savunarak, davanın reddini istemişlerdir.
@@ -194,6 +214,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün HUMK'nın 428. 
 
 ## Yargıtay 3. HD 2022/9203 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/866341200)
+
 Davacı;
 1136 sayılı Avukatlık Kanunu'nda 02/05/2001 tarihinde yapılan değişiklik uyarınca, mahkeme ve icra dairelerince teşebbüs ve bağlı ortaklık lehine hükmedilip borçlusundan tahsil olunan vekalet ücretlerinin davayı takip eden ve sonuçlandıran avukatlara limitsiz olarak dağıtıldığını, ancak daha sonra yapılan idari soruşturma sonucunda, 657 sayılı Kanun'da kurum avukatlarına verilecek vekalet ücretine ilişkin olarak farklı bir düzenleme yapılmadığı sürece, 1136 sayılı Avukatlık Kanununda 4667 sayılı Kanun ile yapılan değişikliğin kamu personeli statüsünde bulunan kurum avukatlarına uygulanamayacağı, vekalet ücretinin limit dahilinde avukatlara dağıtılması gerektiği yönünde karar alındığını, bu sebeple 2003, 2004, 2005 ve 2006 yıllarında limit fazlası olarak davalılara ödenen avukatlık ücretlerinin iadesini talep etme hakkı doğduğunu ileri sürerek; fazlaya ilişkin hakları saklı kalmak üzere, davalılardan ...’den 55.135,71 TL, ...’ndan 71.123,97 TL, ...’den 50.408,56 TL, ...’dan 59.162,57 TL, ...’den 5.451,34 TL, ...’den 48.029,18 TL, ...’dan 106.117,20 TL, ...’ndan 60.734,68 TL, ...’dan 57.439,31 TL, ...’dan 53.804,86 TL, ...’dan 18.288,30 TL, ...’dan 24.625,46 TL, ...’dan 18.288,30 TL,
 ...’dan 24.698,84 TL, ...’tan 5.778,80 TL, ...’den 25.058,28 TL, ...’dan 9.207,35 TL, ...’den 14.207,35 TL, ...’dan 9.207,35 TL, ...’den 42.906,75 TL, ...’den 3.837,20 TL, ...’dan 14.207,35 TL, ...’dan 146.866,17 TL olmak üzere toplam 924.584,84 TL’nın fiili ödeme tarihlerinden itibaren işleyecek yasal faiziyle birlikte tahsilini talep etmiş; 18/05/2010 tarihli ıslah dilekçesi ile talebini davalılardan ... yönünden 37.247,34 TL'ye, ... yönünden 35.798,92 TL'ye davalılardan ... yönünden 36.797,96 TL'ye, davalılardan ... yönünden 15.968,98 TL'ye, davalılardan ... yönünden 36.682,70 TL'ye, ... yönünden 16.755,88 TL'ye , ... yönünden 77.819,13 TL'ye, ... yönünden 24.714,20 TL'ye, ... yönünden 54.607,21 TL'ye, ... yönünden 77.819,13 TL'ye artırmıştır.
@@ -209,6 +231,8 @@ Somut olayda; davacı idare bünyesinde görev yapan davalı avukatlara 1136 say
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ... vekilinin temyiz dilekçesinin REDDİNE, (2) numaralı bentte açıklanan nedenlerle davacı vekilinin tüm, davalılardan ..., ..., ..., ... mirasçıları ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ..., ... vekillerinin sair temyiz itirazlarının REDDİNE, (3), (4), (5) ve (6) numaralı bentlerde açıklanan nedenlerle hükmün HUMK'nın 428. maddesi gereğince davalılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2022/8618 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840214400)
 
 Davalı, davacılar ile arasında 01/01/2010 tarihli avukatlık ve hukuki danışmanlık hizmeti başlıklı sözleşmenin düzenlendiğini, sürenin 1 yıl olarak belirlendiğini, ancak aralarında oluşan güven ilişkisine istinaden 1 yılın bitimine müteakip çalışmaya devam ettiklerini ve sözleşmenin belirsiz süreli hale dönüştüğünü, davacıların 18/11/2013 tarihli cevabi ihtarnamesi ile uzlaşma ve uyuşmazlığın çözülmesi teklifini kabul etmediğini ve vekalet ilişkisinin haksız olarak sonlandırıldığını savunarak, davanın reddini dilemiştir.
 

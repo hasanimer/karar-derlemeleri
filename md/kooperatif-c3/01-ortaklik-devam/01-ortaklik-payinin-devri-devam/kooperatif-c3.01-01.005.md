@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2010/9356 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028100500)
+
 Davacı vekili, müvekkilinin davalı kooperatifin üyesi iken parasal yükümlülüklerini yerine getirmediği gerekçesiyle yönetim kurulu kararı ile ihraç edildiğini, oysa gerek müvekkilinin ve gerekse müvekkilinin hisse devraldığı dava dışı kişinin kooperatife borcunun bulunmadığını ileri sürerek, ihraç kararının iptalini ve ihtarlarda istenen 11.640 YTL borçlu bulunmadığının tesbitini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini istemiştir.
@@ -35,6 +37,8 @@ Bu itibarla, 25.11.1999 tarihli sözleşmeye göre davacının hisse devraldığ
 SONUÇ: Yukarda 1 nolu bentte açıklanan nedenle, davacı vekilinin diğer temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenle temyiz itirazının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/4894 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018836400)
 
 Davacı vekili, müvekkilinin davalının ortağı bulunduğu kooperatifteki ortaklık hakkını devraldığını, davalı tarafından kooperatifin yapmış olduğu inşaat hakkında sorun olduğuna ilişkin bir uyarıda bulunulmadığını, ancak arsa sahibi tarafından açılan tapu iptali davasında kooperatif inşaatlarının yapılmış olduğu arsanın tapu kaydının iptaline karar verildiğini, bu nedenle müvekkilinin zarara uğradığını ileri sürerek, ortaklığın devir sözleşmesinin geriye dönük olarak feshini ve ödenen 20.000 YTL’nın temerrüt faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
 
@@ -54,6 +58,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 11. HD 2010/2990 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009803600)
+
 Davacı vekili, müvekkilinin davalı kooperatifin ortağı olan ...’ün ortaklık hissesini 14.04.2006 tarihli hisse devir sözleşmesi ile satın aldığını, davalı kooperatife başvuruda bulunarak üyelik işlemlerinin yapılmasını istediğini, ancak davalının önceki hisse sahibi hakkında dava bulunması nedeniyle hisseye düşen paranın ve tapunun verilmemesi konusunda karar alındığından bahisle dava sonuna kadar müvekkilinin üyeliği hakkında işlem yapılmayacağını bildirmiş olduğunu, müvekkilinin iyiniyetli üçüncü şahıs olduğunu ve yasal prosedüre uygun olarak hisseyi devir aldığını, önceki üye hakkında alınan karara dayalı olarak müvekkilinin yasal haklarından mahrum edilmesinin usul ve yasaya aykırı bulunduğunu ileri sürerek, müvekkilinin üyeliğinin tespit ve tesciline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, ortaklık devrini kabul etmeyen yönetim kurulu kararına karşı iptal davası açılmasının mümkün bulunmadığını, ancak genel kurul nezdinde itiraz edilebileceğini, davacının iyiniyetli olmadığını, hissesini devreden ... ile davacının danışıklı hareket ettiklerini, ortaklık hakkını devreden ... ile müvekkili arasındaki davanın sürdüğünü, kooperatifin aynı zamanda yüklenicisi olan anılan şahıs hakkındaki dava nedeniyle tapu verilmemesine ve satıştan elde edilen paraların dava sonuna kadar bloke edilmesine dair genel kurul kararları mevcut iken davacının isteminin karşılanmasının mümkün olmadığını savunarak, davanın reddini istemiştir.
@@ -67,6 +73,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin 
 
 ## Yargıtay 12. HD 2010/864 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/63835800)
+
 1163 Sayılı Kooperatifler Kanununun 19/son maddesi hükmüne göre kooperatif ortağının alacaklıları ancak ortağın faiz ve gelir-gider farklarından hissesine düşen miktarı ve kooperatifin dağılmasında ona ödenebilecek payı haczettirebilirler. Kooperatif herhangi bir şekilde dağılmadıkça, ortağın kooperatif payının haczi mümkün değildir. Kamu düzeni ile ilgili bu hususa aykırı işlem süresiz şikayete tabi olup, sonuç doğurmaz. (12.HD. 12.3.2002 tarih ve 2002/3491-5058 sayılı kararı)
 
 Somut olayda borçlu H. D..'in..., Koop. Silifke Minübüsçüler Motorlu Taşıyıcılar Kooperatifi'nin ortağı olduğu, kooperatif genel kurulunca adı geçene ikinci bir ortaklık Hakkı verildiği ve icra müdürlüğünce bu ikinci ortaklık hakkına haciz konulduğu görülmektedir. Bu duruma göre haczedilen şey, borçluya ait olan ikinci ortaklık hakkı olup, yukarıda açıklanan yasa hükmü uyarınca haczi ve satışı mümkün değildir. 1163 Sayılı Kooperatifler Kanununun 19/son maddesinin emredici bu hükmü kamu düzeni ile ilgili olduğundan, bu hususta yapılacak şikayet de süreye tabi değildir. Dairemizin bozma ilamı maddi hataya dayalı olduğundan, bozmaya uyulması usulü kazanılmış hak teşkil etmez. O halde, şikayetin kabulü yerine reddi isabetsiz olup, hükmün bu nedenlerle bozulması gerekirken onandığı anlaşılmakla borçlu vekilinin karar düzeltme isteminin kabulü gerekmiştir.
@@ -74,6 +82,8 @@ Somut olayda borçlu H. D..'in..., Koop. Silifke Minübüsçüler Motorlu Taşı
 SONUÇ : Borçlu vekilinin karar düzeltme isteminin kabulü ile Dairemizin 8.6.2009 tarih ve 2009/4480 E. - 2009/12237 K. sayılı onama ilamının kaldırılmasına …
 
 ## Yargıtay 8. HD 2010/270 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515676000)
 
 Davacı vekili, mülkiyeti davalı kooperatife ait bulunan 10/2400 arsa paylı 8009 ada 1 parsel D Blok 49 nolu bağımsız bölümün vekil edeni tarafından 12.11.2005 günlü yönetim kurulu kararı uyarınca satın ve devralındığını, satış bedelinin ödendiğini ileri sürerek satışa konu bağımsız bölümüne ait tapu kaydının iptali ile vekil edeni adına tapuya tesciline karar verilmesini istemiştir.
 
@@ -87,6 +97,8 @@ Yukarıda belirtilen nedenlerle davacı vekilinin yerinde görülmeyen temyiz it
 
 ## Yargıtay 12. HD 2009/9264 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/69066000)
+
 Yukarıda belirtildiği gibi takip konusu karar, yalnızca kadının parasının iadesi ve eşyalara ilişkin olarak bozulmuş olup, diğer yönler; yani boşanma, tazminat, kooperatif hissesinin devri gibi hususlar bozma kapsamı dışında kaldığından kesinleşmiştir. Bu durumda alacaklının kesinleşen alacak kalemlerine ilişkin olarak takibini sürdürmesinde yasaya uymayan bir yön bulunmadığından, anılan alacak kalemleri hakkında İİK.nun 40. maddesi hükmü uygulanamaz.
 
 …
@@ -95,9 +107,13 @@ SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararın
 
 ## Yargıtay 16. HD 2009/5400 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861975200)
+
 Davaya konu uyuşmazlık, kooperatif hisse devri sözleşmesinden kaynaklanmakta olup, kooperatif davada taraf olmadığı gibi, uyuşmazlığın kooperatif hukuku ile bir ilgisi bulunmamaktadır. Uyuşmazlığa konu kararın temyizen incelenmesi görevi 2797 sayılı Yargıtay Kanunu’nun 14. maddesi uyarınca Yargıtay 13. Hukuk Dairesine aittir. Bu nedenle dosyanın Yargıtay Yüksek 13. Hukuk Dairesi Başkanlığı’na GÖNDERİLMESİNE, 15.09.2009 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 14. HD 2008/15467 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855764900)
 
 Davacı, dava dışı ... Konut Yapı Kooperatifi ortağı olduğunu, ilerde çekilecek kura sonucu kendisine isabet edecek daireyi deposu üzerinde kalmak koşuluyla 06.11.2001 tarihinde davalıya devrettiğini, dava dışı kooperatifin sözleşme hükmüne bakmadan hem bağımsız bölümü hem de 5 numaralı depoyu davalı adına tescil ettiğini, 5 numaralı depo tapu kaydının iptali ile adına tescilini istemiştir.
 
@@ -116,6 +132,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2008/8847 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839565400)
+
 Davacı, 18.3.2006 tarihli Protokol ile davalıya ait olan dava dışı S.S İncek ... Yapı Kooperatifi 375 ada 2 parselde bulunan arsayı 270.000 YTL bedel karşılığında satın aldığını, satış bedelinin taksitler halinde ödeneceğinin kararlaştırıldığını, satış bedeli olarak davalıya toplam 170.000 YTL ödeme yaptığını,son iki taksidi ödemediğini ,sözleşme resmi düzenlenmediğinden geçersiz olduğunu ileri sürerek ödediği satış bedelinin tahsili için başlattığı icra takibine davalının vaki itirazının iptali ile %40 icra inkar tazminatının davalıdan tahsilini talep ve dava etmiştir.
 
 Davalı, 18.3.2006 tarihli protokol ile dava dışı kooperatifteki arsa payını devretmek için anlaştığını, ferdi mülkiyete geçilmediği için devir konusunun kooperatif ortaklığı olduğunu, davacıdan protokol gereği satış bedeli olarak 170.000 YTL aldığını, son iki taksidi ödemediğini, davacının haklı bir nedeni olmadan alım satımdan vazgeçmesinin sözleşmenin geçersizliğini ileri sürmesinin TMK 2. maddesine aykırı olduğunu savunarak davanın reddini dilemiştir.
@@ -130,9 +148,13 @@ SONUÇ : Yukarıda 1.bentte açılanan nedenlerle taraflarca temyiz edilen karar
 
 ## Yargıtay 14. HD 2008/7759 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847760800)
+
 Taraf kooperatifler, ayrışmadan önce tek bir kooperatif çatısı altında yer almış olup, ayrışmadan sonra evvelki üyelerin hangi kooperatif çatısı altında yeralacakları ve buna isabet edecek ortaklık paylarının hangi kooperatif bünyesinde kalacağı dava konusu edildiğinden, 2797 sayılı Yargıtay K.nun 14.maddesi gereğince temyiz incelemesi 16.Hukuk Dairesine ait bulunmaktadır.
 
 ## Yargıtay 15. HD 2007/7739 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859260800)
 
 Davacı arsa sahibi asıl davada 01.01.2004 tarihi ile dava tarihi arasındaki süre için, ıslah yolu ile açtığı dava da ise, 01.02.2006 tarihine kadar oluşan gecikme alacaklarının tahsilini istemiş, mahkemece 5.600,00 YTL’nin davalıdan tahsiline dair verilen karar taraf vekillerince temyiz edilmiştir.
 
@@ -145,6 +167,8 @@ Yanlar arasındaki sözleşmede imzalanmasından sonra arsaların tevhit işlemi
 SONUÇ:Yukarıda 1.bentte yazılı nedenlerle davacı ve davalı tarafın sair temyiz itirazlarının reddine, 2.bent uyarınca kabulüyle kararın davalı yararına ve 3.bent gereğince ise davacı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2007/7665 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860622300)
 
 Davada Kadıköy Asliye 3.Ticaret Mahkemesi’nin 1998/1428 Esas sayılı davasında hükmolunan gecikme tazminatının tahsili amacıyla imzalanan 29.09.2000 tarihli protokolün iptâli ve inşaatın teslim edilmemesi sebebiyle oluşan 60.000 USD ve işlemiş faizin davalı kooperatiften tahsili istenmiştir. Protokole konu edilen davada 30.11.1999 tarihine kadar oluşan 55.796 USD’nin kooperatiften tahsiline karar verilmiştir. Taraflar imzaladıkları protokolle buna karşılık 12 milyar TL ödemeyi ve 2 dairenin davacılara verilmesini kabul etmişlerdir. Oniki Milyar liralık ödeme yapılmış ise de 2 adet daireye ait devir ve üyelik işleminin kooperatif genel kurulunca kabul edilmediği ve böylece davalı kooperatifin protokol hükümlerini yerine getirmediği ortaya çıkmıştır. Bundan sonra ilk ilâmda hükmedilen bedelin icra kanalı ile davalıdan tahsil edildiği anlaşılmaktadır.
 Bu durumda davalı kooperatifin protokol hükümlerini yerine getiremediği kabul edilerek mahkemece protokolün iptâli ile 30.11.1999 tarihinden, eldeki davanın açıldığı tarihe kadar asıl sözleşme hükümleri doğrultusunda bilirkişilerce hesaplanan 40.900 USD alacak baz alınarak bu miktardan davalı kooperatifçe protokol gereğince davacıya ödenen 12 milyar TL.nin ödendiği tarihteki kurdan USD’ye çevrilerek bulunacak miktarın 40.900 USD’den düşülmesiyle bulunacak miktarın ve dava tarihine kadar temerrüt oluşmadığından dava tarihinden başlayacak faiziyle birlikte hüküm altına alınması gerekir. Bu hususlar üzerinde durulmadan henüz inşaat tamamlanmadığı, iskân ruhsatı alınmadığı halde inşaatın %95 oranında tamamlandığı gecikmenin %5’lik kısım için istenebileceği görüşüyle davanın kısmen kabulü doğru olmamış, kararın bozulması uygun bulunmuştur.
@@ -179,6 +203,8 @@ Davacılar vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 madd
 
 ## Tekirdağ BAM 4. HD 2026/374 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203046300)
+
 Davacı vekili sunduğu ihtiyati tedbir talepli dava dilekçesinde özetle; davacı ... ile davalı ...'ın kardeşi olup, diğer davacı ...'ın,..............'in oğlu olduğunu, 2003 yılından 2015 yılına kadar toptan hurda metal alım satımı faaliyetlerini birlikte yürüttüklerini, bu sürede kazançların ve giderlerin ortak keseden karşılandığını, kooperatifin kuruluş sözleşmesine göre hissenin yalnızca aktif olarak hurdacılık yapan kişilere verildiğinden o tarihte vergi kaydı bulunan......... adına şeklen tescil yapılsa da bedelin ortak kazançtan ödendiğini, taraflar arasındaki ortaklığın 2016'da sona erdiğini, menkul ve gayrimenkullerin paylaşıldığını, bu paylaşım kapsamında kooperatif hisseleri bölünmez nitelikte olduğundan fiilen üçe ayrılan bu hisselerin o aşamada resmi olarak paylaşılamayıp davalı üzerinde emanet kaldığını, noterden talep edilse de devir sözleşmesi düzenleme yetkisi olmadığından aralarında çözmelerinin söylendiğini, 2025 yılı Ocak ayında davalı ...'ın anlaşmaya aykırı biçimde davacıların fiilen kullandığı iki bölümü üçüncü kişilere kiralayıp işyerlerini boşaltmalarını istediğini, davacı ...'ın hurdacılık belgesini Aralık 2024 tarihinde aldığını ancak davalının hisse
 devrini yapmadığını, bu nedenle davalı adına görünen hisselere ilişkin alanların üçüncü kişilere kiralanmasının veya devrinin önlenmesi için ihtiyati tedbir şerhi konulması, olmadığı takdirde "davalıdır" şerhi konularak kooperatif nezdinde davalının tek taraflı işlem yapmasının tedbiren durdurulmasını, dava sonucunda da inançlı işlem kapsamında .........................'nde davalı adına kayıtlı hissenin iptali ile davacılar ve davalı adına ortak tescili, bu mümkün olmazsa kooperatif ortaklığının davacılar adına 1/3'er hisse ile tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -193,6 +219,8 @@ Davalı ... vekili 27/11/2025 tarihli cevap ve ihtiyati tedbire itiraz dilekçes
 Yönetim Kurulu; ortaklar ile ortak olmak için müracat edenlerin anasözleşmede gösterilen ortaklık şartlarını taşıyıp taşımadıklarını araştırmak zorundadır." hükmünü, "Ortaklık payları, şahsi alacaklılar" başlıklı 19.maddesinde; "Kooperatife giren her şahıstan en az bir ortaklık payı alınması gerekir. Anasözleşme, en yüksek had tespit ederek bir ortak tarafından bu had dahilinde birden fazla pay alınmasına cevaz verebilir." hükmünü içermektedir.
 
 ## Ankara BAM 21. HD 2026/373 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203599900)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin Tasfiye Halinde ... Ticaret ve Sanayi A.Ş'nin davalılar ile birlikte hissedarı olduğunu, yönetimsiz kalmış şirket hakkında mahkeme kanalıyla tasfiye kararı verildiğini, ancak tasfiye edilebilecek her hangi bir mal varlığı da bulunmadığı için birikmiş vergi borcuları, cezaları, gecikme zamlarının ödenmediğini, müvekkilinin kendi imkanları ile nakit teminat göstererek icra satışını durduğunu, diğer taraftan tüm tarafların hissedarı bulunduğu ...
 
@@ -217,6 +245,8 @@ Tüzel kişi mükelleflerin kamu alacaklarından kaynaklanan yükümlülüklerin
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.3 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2026/373 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200443500)
 
 Muhataba haber verilmek üzere isim ve imzadan imtina eden üst komşusu beyfendiye bilgi verildi." şeklinde kayıt bulunmakta olup mahalle muhtarına imza karşılığı teslim edildiği görülmüştür.Gerçek şahıslara yapılacak tebligatta muhatabın geçici olarak adreste bulunmaması durumunda Tebligat Kanunu'nun 21/1. maddesine göre tebligat yapılabilmesi için tebliğ memurunun, Tebligat Yönetmeliğinin 30. ve 31. maddelerinde belirtilen araştırmaları yapması gerekir.Zira, muhatabın adreste bulunmaması halinde, bunun nedeninin araştırılması ve tevziat saatinden sonra adrese dönüp dönmeyeceğinin tespit edilmesi, gerçek kişiler yönünden zorunludur. Tebligat Yönetmeliği'nin 35. maddesi gereğince muhatabın adreste bulunmama sebebi açıkça belirtmediği, tespitine yönelik ilgili kimseler nezdinde araştırma yapmadığı anlaşılmakla dava dilekçesinin usulüne uygun olarak tebliğ edildiğinden bahsedilemez.
 Bu durumda davalı vekilinin sunduğu cevap dilekçesinin süresinde olduğu anlaşılmakla aksi yöndeki davacı istinaf sebebine itibar edilmemiştir.İlk Derece Mahkemesince mali müşavir bilirkişiden aldırılan 09.06.2020 tarihli kök raporda:"...Kooperatifler kanunu ve davacı kooperatif ana sözleşmesine göre davalı ...'ın taşınmazını devretmesine rağmen ortaklık payını da devir sözleşmesi ile 3. kişilere devretmediğinden davacı ... Kooperatifi'ne ortaklığının devam ettiği, taşınmazı devralan 3.kişilerin kooperatif ortaklığını talep edici yazılı bir başvurusunun yönetim kurulu'na yapıldığının tespit edilemediği ve yönetim kurulu karar defterinde devir, üyeliğe kabul veya red yönünde herhangi bir kayıt bulunmadığı, Davacı ... Kooperatifine Ortaklığı devam eden davalı ...'ın aidat borcunun 45.203,54 TL işletilmiş faiz toplamı 32.118,99 TL ile birlikte toplamda 77.322,53 TL olduğu..." şeklinde kanaat bildirilmiş, aynı bilirkişiden aldırılan 14.08.2020 tarihli ek raporda:"... Kooperatifler Kanunu (10,11,12,13.mad.) ve Kooperatif Ana Sözleşmesine göre Davalı ...'ın, T.C. Beykoz .... Noterliğinin 02.06.2014/...

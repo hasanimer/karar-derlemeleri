@@ -29,6 +29,8 @@ Açıklanan gerekçelerle başvurunun kabul edilebilir bulunarak başvurucunun A
 
 ## Yargıtay 9. HD 2026/440 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202235300)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 11.08.2017-19.08.2022 tarihleri arasında davalı Şirkete ait farklı projelerde çalıştığını, işten çıkartıldığı gün müvekkiline arabuluculuk tutanakları imzalatıldığını, tutanakları okumasına izin verilmeden iradesi dışında imzaların alındığını, işveren karşısında işçinin her zaman zayıf konumda olduğunu, ödenen miktardan çok daha fazla alacağı bulunduğunu, arabuluculuk tutanaklarının ve anlaşma belgesinin iptali ile kıdem tazminatı, asgari geçim indirim alacağı, yıllık ücretli izin, ücret, fazla çalışma, hafta tatili ile ulusal bayram ve genel tatil ücreti alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -45,6 +47,8 @@ Davalı vekili cevap dilekçesinde; alacakların zamanaşımına uğradığını
 
 ## Yargıtay 9. HD 2025/8742 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191359400)
+
 Dairemiz uygulamasına göre ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, alacak davasında ön sorun olarak incelenebileceğinden kararın miktar itibarıyla kesin olup olmadığının tespiti bakımından, hüküm altına alınan ya da reddedilen ve temyize konu edilen alacak miktarının dikkate alınması gerekmektedir.
 
 …
@@ -53,9 +57,13 @@ Tüm bu değerlendirmeler karşısında 6325 sayılı Kanun'un 18/5 açık hükm
 
 ## Yargıtay 9. HD 2025/6140 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172839600)
+
 Somut uyuşmazlıkta, 23.03.2023 tarihinde iş sözleşmesi feshedilen davacı işçi bakiye kıdem tazminatı için Kayseri İcra Müdürlüğünün 2023/69593 Esas sayılı icra dosyasıyla ilâmsız icra takibi başlatmış, davalının itirazı ile takip durmuştur. Davacı vekili itirazın iptaline yönelik açtığı bu davada 29.03.2023 tarihli ve 2023/172245 No.lu ihtiyari arabulculuk tutanağının geçersizliğinin tespiti ile iptaline de karar verilmesini talep etmiş olup Mahkemece davacının taleplerinin ayrı ayrı reddine karar verilmiştir. 29.03.2023 tarihli ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, itirazın iptali davasında ön sorun olarak incelenebilecektir.
 
 ## Yargıtay 4. HD 2025/5792 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1164920900)
 
 Davacı vekili dava dilekçesinde; 23.05.2021 tarihinde davacının sevk ve idaresindeki motorlu bisiklet ile davalı ... şirketi tarafından Zorunlu Mali Sorumluluk Sigortası yapılan aracın karıştığı trafik kazasında davacının yaralandığını ve malul kaldığını, arabuluculuk yoluyla tarafların sulh olduğunu, ancak soruşturma evresinde alınan kusur raporunda davacı sürücünün kazanın oluşumunda hiç kusuru bulunmadığının tespit edildiğini, davacının kusursuz olması sebebiyle eksik ödenen tazminatın tahsili amacıyla Sigorta Tahkim Komisyonuna başvuru yapıldığını, hakem heyetince bakiye zararın belirlendiğini ancak taleple bağlı kalınarak hüküm kurulduğunu, iş bu ek davada bakiye alacakların tahsilinin istendiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydı ile 325.964,98 TL sürekli iş göremezlik tazminatı, 16.985,42 TL geçici iş göremezlik tazminatı, 7.029,60 TL geçici bakıcı giderinin kaza tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiştir.
 
@@ -74,6 +82,8 @@ Anlaşma belgesine icra edilebilirlik şerhi verilmesi için mahkemeye yapılaca
 Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 9. HD 2025/4852 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175650200)
 
 Davacı vekili asıl dava dilekçesinde; müvekkilinin 1987-2021 tarihleri arasında aralıklı şekilde davalı işveren nezdinde tır şoförü olarak çalıştığını, ücretlerinin ödenmemesi, primlerin düşük ücretten yatırılması ve psikolojik taciz (mobbing) uygulanması nedeniyle davacının iş sözleşmesini 05.01.2021 tarihinde haklı nedenle feshettiğini, işten ayrılışı sırasında baskıyla ve bir kısım alacaklarının ödeneceği taahhüt edilerek içerikleri okutulmadan bir kısım evraklar imzalatıldığını, işten ayrılmasının ardından dava açmadan önce arabulucuya başvurulduğunda, davalı tarafından aralarında, daha önce ihtiyari arabuluculuk anlaşma tutanağı düzenlendiğinin belirtildiğini, ihtiyari arabuluculuk tutanağı düzenlenip düzenlenmediğinin taraflarınca bilinemediğini, zira davacının bilerek ve isteyerek böyle bir faaliyet içerisinde bulunmadığını, imzalanmışsa eğer, tutanağın imzalanması sırasında davacının irade fesadına uğratıldığını, davacının hizmet süresi itibarıyla 200.000,00 TL'nin üzerinde alacağı bulunduğunu, cüzi bir alacağı olmadığını ileri sürerek kıdem tazminatı, prim alacağı, yıllık ücretli izin, fazla çalışma, hafta tatili, ulusal bayram ve genel tatil ücreti alacaklarının davalıdan
 tahsilini, birleşen dava dilekçesinde ise; davalı ile davacı arasında düzenlenmiş olan 05.01.2021 tarihli ihtiyari arabuluculuk tutanağının iptalini talep etmiştir.
@@ -96,6 +106,8 @@ Anlaşma belgesinin geçersizliğinin tespiti alacak davasında ön sorun olarak
 
 ## Yargıtay 5. HD 2025/1771 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133761900)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin maliki olduğu İstanbul ili, ..., ...Mahallesi 825 ada 23 parsel sayılı taşınmazın 40,20 m²lik kısmının kamulaştırıldığını, kamulaştırılan alandaki binanın Kültür Varlığı özelliği taşıyan tescilli ve koruma grubunun II A-2 olarak belirlenen yapılardan olduğundan, yapının yenilenmesi aşamasında kamulaştırma işlemlerinin müvekkilini zora soktuğunu ve ruhsatın onaylanmamasından dolayı davalının uzlaşma teklifini kabul etmek zorunda kaldığından kamulaştırma bedeli olarak 475.000,00 TL ödendiğini, yapılan uzlaşma zaptını müvekkilinin muzayaka halinde imzalaması sebebi ile uzlaşma geçersiz olduğu gibi 77 yaşında olan müvekkilinin kamulaştırma işlemi için vekâleti alınmadan önce doktordan rapor alınması gerektiği hâlde, alınmadığını, kısmi kamulaştırma sebebi ile taşınmazın geri kalan kısmında değer kaybının bedele katılmadığını, fazlaya ilişkin hakları saklı kalmak kaydı ile 10.000,00 TL'nin dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalı belediyeden tahsilini talep etmiştir.
 
 …
@@ -113,6 +125,8 @@ Davacı idare vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi i
 
 ## Yargıtay 9. HD 2025/73 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120482600)
+
 Somut uyuşmazlıkta davacı işçi ihtiyari arabuluculuk tutanağının geçersizliğini de ileri sürerek feshin geçersizliğini ve işe iadesini talep etmiş; İlk Derece Mahkemesince geçerli bir anlaşma belgesi olmadığı gerekçesiyle davanın kabulüne karar verilmiş; davalı vekilinin istinaf başvurusu Bölge Adliye Mahkemesince esastan reddedilmiştir.
 
 …
@@ -120,6 +134,8 @@ Somut uyuşmazlıkta davacı işçi ihtiyari arabuluculuk tutanağının geçers
 Somut olay özelinde ise, arabuluculuk anlaşma tutanağının iptali ve işe iade istemleriyle açılan davada, arabuluculuk anlaşma tutanağının iptaline ilişkin talebi işe iade davasında değerlendirilmesi gereken ön sorun kabul edip bu kabule bağlı olarakta kararı mahiyet itibarıyla temyiz edilemeyecek kararlardan kabul eden sayın çoğunluk görüşüne yukarıda ayrıntılarına yer verdiğim gerekçelerle katılamıyorum.
 
 ## Yargıtay 9. HD 2025/16 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120256000)
 
 Davacı vekili asıl dava dilekçesinde; müvekkilinin 12.02.2011 tarihinde alt işverenler nezdinde elektrik arıza işinde çalışmaya başladığını, sözleşmenin müvekkili tarafından haklı nedenlerle feshedildiğini ileri sürerek kıdem tazminatı ile fazla çalışma, ulusal bayram genel tatil, yıllık izin, asgari geçim indirimi alacaklarının davalı ...'tan tahsilini, birleşen dava dilekçesinde ise; birleşen davanın davalıları ile davacı arasında düzenlenmiş olan 15.02.2019 tarihli ihtiyari arabuluculuk tutanağının iptalini talep etmiştir.
 
@@ -141,6 +157,8 @@ Hiç kuşkusuz anlaşma tutanağının iptalinin istendiği tarihtir. Peki bu ta
 
 ## Yargıtay 4. HD 2024/12591 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139367300)
+
 Davacı vekili dava dilekçesinde; davalıya Karayolları Motorlu Araçlar Zorunlu Mali Sorumluluk Sigortası (ZMSS) Poliçesi ile sigortalı aracın 19.08.2014 tarihinde karıştığı trafik kazası sonucu müvekkilinin yaralandığını ve malul kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 200.000 TL malullüğe ilişkin maddi tazminatın dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiş, 22.12.2020 tarihli ıslah dilekçesiyle talebini 268.000,00 TL'ye yükseltmiştir.
 
 …
@@ -158,6 +176,8 @@ Yukarıda (1) numaralı bentte açıklanan nedenlerle temyiz olunan İtiraz Hake
 
 ## Yargıtay 4. HD 2024/6370 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108407000)
+
 Davacı vekili dava dilekçesinde; 23.05.2018 tarihinde davacının sevk ve idaresindeki araç ile davalı tarafından ZMSS poliçesi ile sigortalı aracın karıştığı çift taraflı trafik kazasında davacının yaralanarak maluliyetinin oluştuğunu, bu nedenle fazlaya ilişkin hakları saklı kalmak kaydı ile sürekli, geçici iş göremezlik tazminatı ile geçici bakıcı gideri olarak toplam 5.000,00 TL'nin davalıdan tahsiline karar verilmesini talep etmiş, talebini 164.772,60 TL'ye yükseltmiştir.
 
 …
@@ -173,6 +193,8 @@ Kabule göre de, davacının maluliyeti tespit edilmesi halinde arabuluculuk anl
 Değerlendirme bölümünün (2, 3 ve 4) numaralı bentlerinde açıklanan sebeplerle davalı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 9. HD 2024/5621 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031640800)
 
 Davacı vekili dava dilekçesinde; müvekkilinin, davalıya ait işyerinde 24.11.2014-03.03.2021 tarihleri arasında çalıştığını, davacının iş sözleşmesinin kod (29) (İşveren tarafından işçinin ahlak ve iyiniyet kurallarına aykırı davranışı nedeni ile fesih) ile sonlandırıldığını, ancak davacının bu yönde herhangi bir hareketi bulunmadığını, arabuluculuk aşamasında davalı tarafla aralarında anlaşma sağlandığını, kıdem ve ihbar tazminatı olarak 29.000,00 TL ödemeyi kabul ettiklerini, işten ayrılış kodunun hatalı bildiriminin bundan sonraki iş hayatını ve kariyerini etkileyeceğini ileri sürerek işten ayrılış kodunun kod (22) olarak değiştirilmesine karar verilmesini talep etmiştir.
 
@@ -190,6 +212,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 9. HD 2024/650 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017725000)
+
 Taraflar arasında İlk Derece Mahkemesinde görülen ve istinaf incelemesinden geçen ihtiyari arabuluculuk anlaşma tutanağının iptali ve alacak davasında verilen karar hakkında yapılan temyiz incelemesi sonucunda, Dairece ... Bölge Adliye Mahkemesi 30. Hukuk Dairesi kararının kaldırılmasına ve İlk Derece Mahkemesi kararının bozulmasına karar verilmiştir.
 
 …
@@ -198,6 +222,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 9. HD 2023/16277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967038000)
+
 Taraflar arasında İlk Derece Mahkemesinde görülen ve istinaf incelemesinden geçen arabuluculuk anlaşma belgesinin iptali davasında verilen karar hakkında yapılan temyiz incelemesi sonucunda, Dairece ... Bölge Adliye Mahkemesi 3. Hukuk Dairesi kararının kaldırılmasına ve İlk Derece Mahkemesi kararının bozulmasına karar verilmiştir.
 
 …
@@ -205,6 +231,8 @@ Taraflar arasında İlk Derece Mahkemesinde görülen ve istinaf incelemesinden 
 Davalı ... AŞ vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 4. HD 2023/12753 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119069000)
 
 Davalı vekili cevap dilekçesinde; yargılamadan önce 35.800,00 TL ödeme yapıldığını, taraflar arasında arabuluculuk anlaşması imzalandığını, davacının tüm zararının karşılandığını, bu sebeple davanın reddi gerektiğini savunmuştur.
 
@@ -218,6 +246,8 @@ olmakla arabuluculuk faaliyeti sonunda imzalanan anlaşma belgesinin taraflar i�
 Davacı vekilinin tüm temyiz itirazlarının reddi ile temyiz olunan İtiraz Hakem Heyeti kararının ONANMASINA …
 
 ## Yargıtay 6. HD 2023/2778 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/971773100)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili şirket ile davalı idare arasında akdedilen anahtar teslim Sivas Yıldız Dağı Günübirlik Tesisleri 1-2 ikmal inşaatının yapım işinin 5.289.826,82 TL yaklaşık maliyet bedeli ile ihale edildiğini, 4.800.000,00 TL bedelle ve %9,26 ihale tenzilatı ile yapılmak üzere müvekkili şirketin yapım işini üstlendiğini, işin yapımı devam ederken sözleşmede yer almayan ve ihale dokümanlarında bulunmayan çeşitli imalatların yapılmasının zorunlu olduğunun tespit edildiğini ve iş artışları olarak müvekkili şirket tarafından yapılmasının anlaşma tutanağı ile kararlaştırıldığını, ikinci yapılan iş artışı ile birlikte artan imalatlar toplamının 1.395.855,56 TL olarak belirlendiğini, davalı tarafın %17,59 oranında ihale tenzilatı adı altında bir uygulama yaparak müvekkiline 1.159.417,52 TL ödemede bulunduğunu, müvekkilinden yapılan haksız kesinti toplamının 236.468,04 TL olduğunu, kesintinin yasal olmadığını belirterek; davalı idare tarafından toplamda 1.395.885,56 TL’lik iş artışı üzerinden yapılan ihale tenzilatı adı altındaki 236.468,04 TL haksız kesintinin tamamının müvekkiline ödenmesini, davalı idareye yapılan müracaattan itibaren alacağa ticari faiz
 uygulanmasını talep etmiştir.
@@ -236,5 +266,7 @@ Keşif artışı kapsamında ihale tenzilatını da içeren yeni imalatlara ili�
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2023/1047 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911941300)
 
 2797 sayılı Yargıtay Kanunu’nun (2797 sayılı Kanun) 40 ıncı ve Yargıtay İç Yönetmeliği’nin 18 inci maddeleri uyarınca yapılan ön incelemede; dava konusu uyuşmazlığın niteliği ve temyizin kapsamının, taraflar arasında haksız rekabet, tescilli marka tecavüzü, marka tecavüzünün önlenmesi ile maddi manevi tazminat konulu arabuluculuk anlaşma tutanağına icra edilebilirlik şerhi verilmesi istemine ilişkin olduğu anlaşılmıştır.

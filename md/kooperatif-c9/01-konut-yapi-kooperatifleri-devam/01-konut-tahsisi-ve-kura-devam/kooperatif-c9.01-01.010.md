@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2020/2080 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/613786300)
+
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesince; iddia, savunma ve bilirkişi raporu doğrultusunda; davacının, davalı kooperatifin 122 nolu üyesi olduğu, hatta davalının 30.06.2007 ile 30.06.2009 tarihleri arasında kooperatif başkanlığı yaptığı, davacının kooperatif üyesi olmadığına dair bir savunmanın bulunmadığı gibi davacının üye olarak birtakım ödemelerinin de bulunduğu gözetilerek davacının taraf ehliyetinin bulunduğu, ancak dosyada tapu iptalinin şartlarının oluşmadığı, zira aidat borçlarının tamamını davacının ödemediği, tüm yükümlülüklerini yerine getirmediği gerekçesi ile ispatlayamayan davanın reddine karar verilmiştir.
 
 …
@@ -38,6 +40,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın isti
 
 ## İstanbul BAM 17. HD 2020/2056 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/608691900)
+
 Dava, kooperatif üyesinin açmış olduğu tapu iptali ve tescili olmadığı takdirde uğranılan zararın tahsili istemine ilişkindir.
 
 …
@@ -51,6 +55,8 @@ ve tescil edildiği, davalı adına yapılan tescilin yolsuz tescil olup iptali 
 
 ## İstanbul BAM 17. HD 2020/1421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/583755500)
+
 Kooperatif Ana Sözleşmesinin 14/1.4 bendi ise tapuda kendi adlarına tescilinden önce konutlarında yaptıkları tahribat veya tadilatı yazılı ihtara rağmen düzeltmeyen kooperatif ortakları yönetim kurulu kararıyla ortaklıktan çıkarılabileceği hükmü düzenlenmiştir.Dosya kapsamından, davalı kooperatifin düzenlediği 22/12/2014 tarihli ihtarnamede, davacı adına tahsisli C 18 D:1 no.lu dairede balkon duvarının yıkılarak bir kapı oluşturması ve bu şekilde bahçeye iniş için merdiven inşa edilmesi suretiyle imara ve projeye aykırı imalat yapıldığı, bu imalatın ihtarın tebliğinden itibaren 1 aylık süre içinde kaldırılarak düzeltilmesi, aksi halde Kooperatifler Kanunu'nun 16 ve Ana Sözleşme 14/4 maddesi uyarınca kooperatif ortaklığından çıkarılacağı ihtar edilmiş, söz konusu ihtarname davacıya 26/12/2014 tarihinde tebliğ edilmiştir.Kooperatifin 08/05/2016 tarihli genel kurulunda 13. gündem maddesiyle, davacının kooperatif üyeliğinden ihracı ve hakkında tazminat davası açılması hususu görüşülmüş, kooperatif aleyhine kooperatifin amacını gerçekleştirmesini engelleyici iş, işlem, şikayet ve itirazları yapan, kat otoparkı ve işçi koğuşları için yıkım ve para cezası verilmesine sebep olan, bloklarda
 yapılan asansörlerin yıkımı için şikayetçi olan, bu alanlarda yürütülen imar çalışmalarıyla yasal statüye kavuşabilecek iken çalışmaların neticelendirilmesine olanak vermeksizin kooperatif aleyhine yıkım kararı alınmasına neden olan, kooperatif içinde rinc seferi yapan minibüsü gerçeğe aykırı şikayetlerle bağlatan ceza verilmesine sebep olan, pek çok konuda kooperatif çıkarlarına aykırı hareket eden ve ortaklığı çekilmez hale getiren ve ayrıca ruhsat ve projeye aykırı imalatlar yapan, ihtara rağmen aykırılıkları gidermeyen davacının üyelikten ihracı 157 red oyuna karşılık 208 kabul oyu ile kabul edilmiştir.
 
@@ -59,6 +65,8 @@ Onaylı projesi olmayan ve imar mevzuatına aykırı bulunan konutta, davalı ko
 Bu nedenle vekilin yargılama ile ilgili olarak, yazılı ya da sözlü (duruşmada), hukuki yardımda bulunduğunun gerçekleşmesi halinde vekalet ücreti takdir edilmelidir.
 
 ## İstanbul BAM 17. HD 2019/2321 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555866500)
 
 …
 
@@ -70,6 +78,8 @@ Somut olayda, davacının talebi tahsis edilmeyen konut nedeniyle tazminat istem
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın istinaf başvurusunun kararın gerekçesi yönünden KABÜLÜNE,2-Bakırköy 2. Asliye Ticaret Mahkemesinin 2019/299 Esas, 17/05/2019 tarihli kararının ...nın 353/1.b.2 bendi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2019/1995 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/540065400)
 
 Ek raporda, kooperatifin aidat hesabı yapmak için ağır ceza dosyasının incelenmesini talep etmesinin kooperatifler hukukuna uygun olmayan bir talep olduğu , davacı kooperatifin tüm genel kurul tutanaklarının ve ödenmesi gereken aidat miktarlarını liste halinde sunması halinde hesap yapmanın mümkün olacağı , bu aşamada itirazların yerinde olmadığı belirtilmiştir.23.11.2015 tarihli 2. Ek bilirkişi raporunda, kök raporda, 2008-2009-2010-2011-2012 yıllarında yapılan genel kurul tutanaklarının incelendiği, bu kez 04.06.2007 tarihli genel kurul tutanağının incelendiğini, genel kurulda alınan ödeme kararının 4.910,00 TL olduğu , kök raporda bulunan 10.300 TL ye eklenmesi halinde alacak miktarının 15.210,00 TL olacağı belirtilmiştir.05.04.2016 tarihli 3.
 Ek raporda, kooperatif ile ortak arasındaki ilişkinin sürekli ve devam eden bir ilişki olduğundan aidat borcu bakımından zamanaşımının işlemeyeceği , diğer taraftan ortakların genel kurulca karar altına alınan aidat ödemelerini yapmakla mükellef olduklarını , ortağın kura çekimine katılmış olmasının ve kendisine bir tahsis yapılmasının önceki borçlarının tümüyle ödenmiş olması anlamına gelmeyeceği , kooperatiflerde dairelerin kesin maliyet hesaplarının anasözleşmenin 61’ci maddesindeki prosedürün ve merasimin tamamlanması ile belirlenmiş olduğu , bunun dışında genel kurullarda afaki kesin maliyet hesaplamalarının mümkün ve geçerli olmadığını, somut olayda kesin maliyet hesabının çıkartılıp ortaklara tebliğ edilmediği , dolayısı ile kesin maliyetten söz etmenin mümkün olmadığı, kira alacağının doğmayacağının önceki raporlarda açıklandığı belirtilmiştir.22.03.2017 tarihli 4.
@@ -83,11 +93,15 @@ Bilirkişiler , rapor ve ek raporlarında , her bir genel kurul kararlarında be
 
 ## İstanbul BAM 17. HD 2019/668 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/491748900)
+
 Kooperatifi arasında, 02.08.1996 tarihinde “ İnşaat Yapım Sözleşmesi “ imzalandığı, sözleşmenin konusunun, kooperatife tahsis edilmiş olan ... Pafta No... parsel no ....’deki 33660 metrekare arsa üzerine projelere uygun olarak konut, alt yapı ve dış tesislerin yüklenici tarafından yapım işi olduğu, sözleşmenin, 12.12.1997 tarihinde, “Tasfiye Tutanağı” başlıklı adi yazılı sözleşme ile 31.12.1997 günü itibarıyla karşılıklı olarak rızaen feshedildiği, davalı şirketin davalı kooperatife karşı inşaatlarla ilgili alacak davası açtığı, dava tarihinin 31.12.2007 olduğu, davanın zamanaşımı nedeniyle reddine karar verildiği, kararın Yargıtay 15.
 Hukuk Dairesinin 2008/6218 Esas, 2009/903 Karar ve 19.02.2009 tarihli ilamı ile onandığı, davalılar arasında birden fazla İnşaat sözleşmesinin olduğu, daha sonra başka alacak davalarının da açıldığı ve zamanaşımından red kararı verildiği, davalı kooperatifin davacı ve ortaklara yazı gönderdiği, yazıda, 2002 yılı olağan genel kurul toplantısının 18.01.2003 tarihinde yapıldığı, genel kurul toplantısında, kooperatifin öncelikli sorunlarından birinin üyelerin tespiti olduğu, kooperatife geçmişte üye olmuş ortaklardan ellerinde bulunan ana sözleşme, banka dekontları, makbuzların istendiği, bu belgeleri getirmeyenlerin ivedilikle getirmesi gerektiği, kooperatife geçmeden önce şirket ile bir sözleşme imzalamış ve gönderilen belgeleri imzalayarak kooperatife geçtikleri, kooperatife geçmemiş ancak şirket ile sözleşme imzalayıp, daire satın almış ve ödemelerini tamamlamış kooperatifte daireleri olan belli başlı şahısların olduğu, genel kurulda belirtildiği gibi bu şahısların talep ettikleri takdirde kooperatife ortak olarak kaydedilme haklarının bulunduğu, amaçlarının bir an önce sorunların çözülerek konutların yapımının gerçekleşmesi olduğunun belirtildiği, davacının kooperatife, Beyoğlu
 ...
 
 ## İstanbul BAM 17. HD 2019/14 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/462639500)
 
 Davalı S.S. Ekşioğlu Obaköy Konut Yapı Kooperatifi vekili cevap dilekçesinde özetle; öncelikle Asliye Hukuk Mahkemesinin görevsiz olduğunu, görevli mahkemenin ticaret mahkemeleri olduğunu, kooperatif üyelerinin en önemli sorumluluğunun aidat ödemelerine katılmak olduğunu, davacının bu şartı yerine getirmediğini belirterek davanın reddine karar verilmesini talep etmiştir.
 
@@ -105,6 +119,8 @@ Dava, kooperatif üyeliğine dayanan Tapu İptal ve Tescil, olmadığı takdirde
 
 ## İstanbul BAM 17. HD 2018/1655 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/447532800)
+
 Dava kooperatif genel kurul kararlarının iptali davasıdır.
 
 Davacı vekilince davalı kooperatifin 11/06/2017 tarihinde yapılan 2016 yılı olağan genel kurul Toplantısının 6, 8, ve 9 nolu kararlarının iptalini ve tedbiren yürütülmesinin durdurulmasını talep ettiği, mahkemece 13/04/2018 tarihli ara kararla davacıların tedbire yönelik talebin kabulü ile davalı kooperatifin 11/06/2017 tarihinde yapılan olağan genel kurul toplantısında alınan 8 ve 9 nolu kararların yürütmesinin geri bırakılmasına karar verildiği, davacı vekilince bu karara süresinde itiraz edildiği ve mahkemece davacının tedbir kararına yönelik itirazının reddine dair 17/05/2018 tarihinde karar verildiği, tedbire itirazın reddine yönelik bu mahkeme kararının da davacı tarafça 02/07/2018 havale tarihli ve süresinde sunulan istinaf dilekçesi ile istinaf edildiği görülmektedir.
@@ -120,6 +136,8 @@ Maddesi ise " Gündemin 8. Maddesinde, arsa paylarının belirlenme yönteminin 
 Bakırköy 3.Asliye Ticaret Mahkemesince verilen 2017/630 Esas, 17/05/2018 tarihli ara kararı ile davalı kooperatifin 11/06/2017 tarihinde yapılan olağan genel kurul toplantısında alınan 8 ve 9 nolu kararların yürütülmesinin geri bırakılmasına dair tedbirin 362/1.f maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2018/1583 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/441781900)
 
 Davacı vekili, 05.02.2007 tarihli dava dilekçesinde, müvekkilinin davalı kooperatife üye olduğunu, ... nolu dairelerin sahibi bulunduğunu, inşaatların sona erip bağımsız bölümlerin sahiplerine teslim edildiğini, davalı kooperatifin kat irtifakı kurup , üyelerin bir kısmına tapuda tescil işlemleri yapılarak bağımsız bölüm tapularının kendisine verildiğini, müvekkilinin davalı kooperatife olan tüm borçlarını eksiksiz ödemesine rağmen sahibi olduğu dairelerin tapuda adına tescil edilmediğini ,ihtarnameler ve şifahi görüşmelerin sonuç vermediğini iddia ederek, kooperatifte müvekkilinin sahibi olduğu ... nolu dairelerin tapuda müvekkili adına tesciline ve bağımsız bölüm tapularının verilmesine karar verilmesini talep ve dava etmiştir.
 

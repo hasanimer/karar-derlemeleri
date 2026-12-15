@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2021/1396 E., 2021/13864 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/735545600)
+
 Aktarılan düzenlemelerden, 2942 sayılı Kanunda belirlendiği şekilde, belediyelerin özel hukuk tüzel kişisi adına kamulaştırma kararı vermesine olanak tanıyan özel bir yasal düzenleme bulunmadığından belediye tarafından adına kamulaştırma yapma yetkisi kullanamaz. Diğer taraftan adına kamulaştırma yapılan küçük sanayi sitesi yapı kooperatifi kuruluş ve hizmetleri yönünden Sanayi ve Teknoloji Bakanlığının denetimine tabi olup belediyenin bu yönden denetimi kapsamında bulunmamaktadır.
 
 …
@@ -29,6 +31,8 @@ Aktarılan düzenlemelerden, 2942 sayılı Kanunda belirlendiği şekilde, beled
 Dava konusu işlemin dava konusu parsele ilişkin kısmının İPTALİNE …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2021/1184 E., 2021/3497 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/769906300)
 
 640 sayılı Gümrük ve Ticaret Bakanlığının Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararname'nin "Gümrük ve Ticaret Denetmenliği" başlıklı 37/A maddesinin 4. fıkrası ile tanınan yetkiye dayanılarak hazırlanan dava konusu Yönetmelik ile denetmenlerin sorumluluk alanına, Tüketicinin Korunması ve Piyasa Gözetimi Genel Müdürlüğünün yanında, İç Ticaret Genel Müdürlüğü, Esnaf ve Sanatkarlar Genel Müdürlüğü ve Kooperatifçilik Genel Müdürlüğünün görev alanlarının da dahil edildiği, böylece, Ticaret İl Müdürlüklerinin inceleme ve denetim görevlerini yerine getirebilmesinin ve ifa ile yükümlü olduğu tüm hizmetlerde daha etkin olmalarının amaçlandığı, denetmen ve denetmen yardımcılarının yalnızca ürün güvenliği piyasa gözetim ve denetimi görevini yürütmelerinin, Bakanlığın taşra teşkilatı tarafından yürütülecek diğer görev ve hizmetlerin aksamasına neden olacağı;
 
@@ -38,6 +42,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay İkinci Da
 
 ## Danıştay 8. D. 2020/6865 E., 2021/857 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/667988600)
+
 60\. madde hükmü uyarınca çıkarılacak yönetmeliğe yapılmış sayılır."; Geçici 2. maddesi ise; "Bu maddenin yürürlüğe girdiği tarihten(15.03.2018) itibaren bir ay içinde Posta ve Telgraf Teşkilatı Anonim Şirketi, elektronik tebligat adreslerini oluşturmak amacıyla ihtiyaç duyduğu tüm bilgi ve belgeleri; 1. İlgili kamu kurum veya kuruluşundan, 2. Mahallî idareler bakımından Çevre ve Şehircilik Bakanlığından, 3. İlgili kamu iktisadi teşebbüsünden, 4. İlgili kamuya ait ortaklıktan, 5. Şirketler ve kooperatifler bakımından Gümrük ve Ticaret Bakanlığından, 6. İlgili kamu kurumu niteliğindeki meslek kuruluşu veya üst kuruluşundan, 7. Türkiye Noterler Birliğinden, 8. Türkiye Barolar Birliğinden, ister. İlgili kurum, kuruluş veya birlik, talep edilen bilgileri bir ay içinde Posta ve Telgraf Teşkilatı Anonim Şirketine bildirmek zorundadır. Posta ve Telgraf Teşkilatı Anonim Şirketi, elektronik tebligat adreslerini, bu bilgileri esas almak suretiyle üç ay içinde oluşturur.
 Posta ve Telgraf Teşkilatı Anonim Şirketi oluşturulan elektronik tebligat adreslerini, adres sahiplerine teslim edilmek üzere, ilgili kurum, kuruluş veya birliğe gönderir ve teslim işlemi gerçekleştikten sonra bu adresleri, 1 inci madde uyarınca tebligat çıkarmaya yetkili makam ve mercilerin kullanımına sunar." hükmünü içermektedir.
 
@@ -46,6 +52,8 @@ Posta ve Telgraf Teşkilatı Anonim Şirketi oluşturulan elektronik tebligat ad
 Açıklanan nedenlerle, temyiz isteminin reddiyle … İdare Mahkemesince verilen ve hüküm fıkrası itibariyle hukuka uygun bulunan kararın yukarıda belirtilen açıklama ile onanmasına temyiz giderlerinin istemde bulunan üzerinde bırakılmasına …
 
 ## Danıştay 2. D. 2017/1323 E., 2020/3401 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/637549700)
 
 Gümrük ve Ticaret Bakanlığının kuruluş, görev, yetki ve sorumluluklarını düzenlemek amacıyla çıkarılan Gümrük ve Ticaret Bakanlığının Teşkilat ve Görevleri Hakkında 640 sayılı Kanun Hükmünde Kararnamenin "Gümrük ve Ticaret Denetmenliği" başlıklı 37/A maddesinin 4. bendinde yer alan Gümrük ve Ticaret Denetmeni ile Gümrük ve Ticaret Denetmen Yardımcılarının mesleğe alınmaları, yarışma sınavları, yetiştirilmeleri, yeterlik sınavları, görev, yetki ve sorumlulukları ile çalışma usul ve esasları yönetmelikle düzenleneceği yolundaki hüküm uyarınca çıkarılan Gümrük ve Ticaret Denetmenliği Yönetmeliği 14/07/2012 günlü, 28353 sayılı Resmi Gazete'de yayımlanarak yürürlüğe girmiş, söz konusu Yönetmelik 23/08/2016 günlü, 29810 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren dava konusu Gümrük ve Ticaret Denetmenliği Yönetmeliği ile kaldırılmıştır.
 
@@ -57,15 +65,21 @@ Gümrük ve Ticaret Denetmen ve Denetmen Yardımcılarının sınav, atanma, gö
 
 ## Danıştay 13. D. 2015/5829 E., 2018/2111 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/416473400)
+
 Başbakanlık Teftiş Kurulu Yönetmeliği'nin 10. maddesinin (a) bendinde, Başbakanlık Teşkilatı Hakkında Kanun ve Teftiş Kurulu Yönetmeliği hükümleri dairesinde; bütün kamu kurum ve kuruluşlarında, kamu iktisadi teşebbüslerinde ve bunların iştirak ve ortaklıklarında, kamu kurumu niteliğindeki meslek kuruluşlarında, vakıflarda, derneklerde, kooperatiflerde, her seviyedeki işçi ve işveren teşekküllerinde, teftiş, denetim veya bu maksatla kurulmuş olan birimlerin görev, yetki ve sorumluluklarını haiz olarak her türlü inceleme, araştırma, soruşturma ve teftiş yapmak, lüzumu hâlinde imtiyazlı şirketlerle özel kuruluşları da mali yönden teftiş etmek ve denetlemek, Başbakanlık bağlı ve ilgili kuruluşlarında her türlü inceleme, araştırma, soruşturma ve teftiş; merkez teşkilatında ise inceleme, araştırma ve soruşturma yapmak Başbakanlık Teftiş Kurulu'nun görevleri arasında sayılmıştır.
 
 ## Danıştay 3. D. 2005/529 E., 2005/2279 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17283200)
 
 Üyelerini konut sahibi yapmak amacıyla kurulan davacı kooperatifin arsa sahipleri ile yaptığı sözleşme uyarınca, inşa edilecek bağımsız bölümlerden arsa sahiplerine pay vermek suretiyle arsa temin etmesi münhasıran ortaklarla iş görülmesi şartının ihlali sayılarak adına mükellefiyet tesis edilmiştir. Yukarıda değinilen hükümler karşısında, adına henüz bir vergi salınmayan kooperatifin mükellefiyetinin silinmesi istemine yönelik başvurusunun idari davaya konu edilebilecek bir işlem tesisine yönelik olduğu ve bu başvuruya (60) gün içinde cevap verilmemesi suretiyle kurulan Maliye Bakanlığı işleminin hukuka uygunluğu yönünden yapılacak inceleme sonucuna göre karar verilmesi gerektiği anlaşılan olayda bu başvurunun; vergi muameleleri nedeniyle haksız yere vergi istenmesi veya alınmasıyla ilgili hataların düzeltilmesine yönelik hükümler çerçevesinde değerlendirilmesi suretiyle verilen kararda hukuka uygunluk görülmemiştir.
 
 Açıklanan nedenlerle temyiz isteminin kabulü ile … Vergi Mahkemesinin … gün ve E:…, K:… sayılı kararının bozulmasına …
 
 ## Danıştay 7. D. 1998/1305 E., 1999/529 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17411200)
 
 Danıştay Savcısı ...'ın üşüncesi: Uyuşmazlık; yükümlü bankaca, …
 
@@ -80,6 +94,8 @@ Pamuk, Yer Fıstığı ve Yağlı Tohumlar Tarım Satış Kooperatifleri Birliğ
 Dayandığı hukuki ve kanuni nedenlerle, gerekçesi yukarıda açıklanmış bulunan mahkeme kararı, aynı gerekçe ve nedenlerle Dairemizce de uygun görülmüş olup, temyiz dilekçesinde ileri sürülen iddialar sözü geçen kararın bozulmasını sağlayacak durumda bulunmadığından, temyiz isteminin reddine; kararın onanmasına …
 
 ## Danıştay 3. D. 1996/6195 E., 1997/2457 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17539600)
 
 1994 takvim yılında birden çok kişiye yaptığı gayrimenkul satışından elde ettiği gelirini beyan etmediği neden gösterilerek davacı adına re'sen salınan gelir vergisi ile kesilen kaçakçılık cezasına karşı açılan davayı; ... adlı şahısların oluşturduğu organizasyon tarafından ... Tic.İnş.Turizm San.
 A.Ş'ne ait ... m2 büyüklüğündeki tarlanın ... tarihli fatura ile KDV dahil ... liraya satın alınarak herbirine 1/4er hisse düşecek şekilde tapuda tescilinin yine bu şahıslar adına yapıldığı, daha sonra arazinin bu şahıslar tarafından parselasyona tabi tutulmak suretiyle 126 parsele ayrılarak bunlardan 71 adedinin parselasyonun yapıldığı yıl içinde satışının gerçekleştirilerek tapuların verildiği, geriye kalan parsellerin de halen bu şahıslar adına hisseleri nispetinde kayıtlı bulunduğu, Tapu Sicil Müdürlüklerince gayrimenkul satışlarına ilişkin bilgilerin aylık dönemler halinde Maliye Bakanlığına bildirilmesi üzerine davacının ellinin üzerinde gayrimenkul satışı yaptığı belirlenerek vergi kanunları yönünden gerekli incelemenin yapılmasının ilgili Bakanlıkça vergi dairesinden istenilmesi üzerine vergi denetmeni tarafından yapılan inceleme ile davacının sürekli olarak gayrimenkul satışı yapmak suretiyle ticari faaliyette bulunduğu ve bu ticari faaliyetinden elde ettiği geliri beyan etmediğinden bahisle adına gerçek usulde gelir vergisi mükellefiyeti tesis edilerek gayrimenkullerin emlak vergisi değeri üzerinden satıldıkları kabul edilmek ve maliyeti ile parselasyon giderleri düşülmek
@@ -101,6 +117,8 @@ Yargıtay 12. Ceza Dairesinin 14.02.2019 tarihli ve 6887-2017 sayılı, 11.04.20
 
 ## Yargıtay HGK 2023/156 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887046000)
+
 Davacı vekili dava dilekçesinde; davalı kooperatifin en son 11.07.2008 tarihinde genel kurul toplantısı yaptığını, 1163 sayılı Kooperatifler Kanunu’nun 81 inci maddesinin 6 ncı bendi gereğince üç yıl üst üste olağan genel kurul toplantısının yapılmaması hâlinde kooperatifin dağılacağının düzenlendiğini, ancak kooperatif dağılmış olsa da bu durumun kooperatifin tasfiye edilip sicilden silindiği anlamına gelmediğini, kooperatifin münfesih olduğunun tespiti ve ücreti kooperatifin malvarlığından karşılanacak tasfiye heyeti atanması için bu davanın açılması gerektiğini ileri sürerek davalı kooperatifin münfesih olduğunun (dağıldığının) tespitine ve kooperatife tasfiye heyeti atanmasına karar verilmesini talep etmiştir.
 
 …
@@ -118,6 +136,8 @@ Aynı maddenin 7 nci bendinde ise, kooperatifin amacına ulaşma imkânının bu
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Kanun’un 371 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2015/2597 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/328480500)
 
 Davalı vekili, davacının müvekkili kooperatifin üyesi olmadığını, 212 nolu ortaklığın davacının murisi ...'a ait olduğunu, ancak üye kayıt defterinde murisin isminin üzerinin çizilerek davacının isminin yazıldığını davacının istifasından sonra fark ettiklerini, davacıya yapılan her hangi bir devir olmadığı gibi, temsilci atandığına ilişkin belgenin de bulunmadığını savunarak, davanın reddini istemiştir.
 
@@ -143,6 +163,8 @@ Bu itibarla, yerel mahkemece yapılması gereken, öncelikle murisin mirasçıla
 S O N U Ç: Davacı vekilinin temyiz itirazlarının kabulü ile, direnme kararının yukarıda gösterilen değişik nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2010/406 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76895900)
 
 Davalı Banka vekili, primlerin tahakkuk merciinin Tarım İl Müdürlüğü ve Tarım Bakanlığı olduğunu, müvekkili bankanın aracı kurum olması nedeniyle müvekkiline yapılan başvurunun sonuç doğurmayacağını, kaldı ki destekleme priminin ödeme zamanının da müvekkili ile ilgisinin bulunmadığını, bu nedenle 7 yıl sonraki ödemeyi takip edecek sistemin bulunmadığını savunarak, davanın reddini talep etmiştir.
 
@@ -199,6 +221,8 @@ Davacı vekili, davacının eşi ...'ın Gerede Orman İşletme Müdürlüğünd
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/2439 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085682700)
 
 Davacı vekili dava dilekçesinde özetle; davalı kooperatifin 2017-2018-2019 yılları genel kurul toplantılarını yapmadığını, 1163 sayılı Kooperatifler Kanununun 81 nci maddesinin 6 ncı bendi gereğince üç yıl üst üste olağan genel kurul toplantısının yapılmaması hâlinde kooperatifin dağılacağının düzenlendiğini, ancak kooperatif dağılmış olsa da bu durumun kooperatifin tasfiye edilip sicilden silindiği anlamına gelmediğini ileri sürerek, davalı kooperatifin münfesih olduğunun tespitine ve tasfiye heyeti atanmasına karar verilmesini talep etmiştir.
 

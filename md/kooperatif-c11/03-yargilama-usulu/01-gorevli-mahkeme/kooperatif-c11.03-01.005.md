@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2015/2320 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/201526400)
+
 Davacı vekili, müvekkilinin, davalı kooperatifin ağaç kesim işinde çalıştığını ve kestiği odunları kooperatife teslim ettiğini, buna rağmen hak etmiş olduğu bedelin kendisine ödenmediğini ileri sürerek, şimdilik 7.500,00 TL'nin ihtarnamenin davalıya tebliğ edildiği tarihten itibaren işleyecek reeskont faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı, davaya cevap vermemiştir.
@@ -38,6 +40,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin
 
 ## Yargıtay 23. HD 2015/2226 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/201013000)
+
 Davacı vekili, davalının, kooperatif üyes... mirasçılarından bir bağımsız bölüm aldığını, davalının başvurmaması nedeniyle üyelik devrinin yapılmamasına rağmen toplam 7.046,00 TL aidat borcu olduğunu ileri sürerek, 7.046,00 TL'nin gecikme zammı ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı, arsayı satın aldığını, kooperatif üyesi olmadığını, taşınmaz satışının ortaklık payının devri anlamına gelmediğini, aidat borcundan da sorumlu tutulamayacağını savunarak, davanın reddini istemiştir.
@@ -53,6 +57,8 @@ Buna göre, kooperatif ortağı olunup olunmadığının belirlenmesine bağlı 
 SONUÇ:Yukarıda (1) no'lu bentte açıklanan nedenlerle, kararın BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/1654 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202430800)
 
 Davacı vekili, müvekkili kooperatifin 21.05.2011 tarihli olağan genel kurul toplantısında, ortak kullanım alanlarına ve yasaklanmış yerlere araç park edenlere genel kurulun verdiği yetki gereği yönetim kurulu tarafından ceza kesileceğinin karar altına alındığını, davalının da 29.03.2012 tarihinde yazılı olarak uyarılmasına rağmen araçlarını ortak kullanım alanı olan otoparktan kaldırmadığını, bu nedenle 23.05.2012 tarihinde düzenlenen ceza makbuzlarında belirtilen tutar üzerinden düzenledikleri icra takibine davalı tarafından itiraz edildiğini ileri sürerek, itirazın iptali ile %40 icra inkâr tazminatının tahsilini talep ve dava etmiştir.
 
@@ -72,6 +78,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, hükmün re'sen B
 
 ## Yargıtay 23. HD 2015/932 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202999900)
+
 Davacı vekili, davalı kooperatifin müvekkiline ait 765 parsel sayılı taşınmazına derin ark açarak taşınmazın 900 m²'lik kısmını kullanılamaz hale getirdiğini ileri sürerek, davalının taşınmaza müdahalesinin men'ini ve yapılan arkın kapatılarak eski hale getirilmesini talep ve dava etmiştir.
 
 Davalı kooperatif yetkilisi, davacının kooperatif üyesi olduğunu, ancak dava konusu arkın ... tarafından yaptırıldığını, kooperatifin sadece arkın temizliğini yaptığını, kaldı ki anasözleşmenin 109/c maddesi uyarınca ark temizliğinin tarla sahibi tarafından yapılması gerektiğini savunarak, davanın reddini istemiştir.
@@ -88,6 +96,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin
 
 ## Yargıtay 17. HD 2015/677 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/184059700)
+
 Dava, rücuen alacak istemine ilişkindir.
 
 …
@@ -96,6 +106,8 @@ Somut olayda, dosya kapsamına göre davalı kooperatifin, ... ve çevresinde i�
 O halde; davalının tacir olmamasına, uyuşmazlığın her iki tarafın ticari işletmesi ile ilgili olmamasına ve uyuşmazlığın 1163 sayılı Kooperatifler Yasasından kaynaklanmadığının anlaşılmasına göre ticari dava niteliğinde bulunmayan davanın genel hükümlere göre Asliye Hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 19. HD 2015/152 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/188887000)
 
 Mahkemece yapılan yargılama sonucunda, uyuşmazlığın taraflar arasında yapılan bayilik sözleşmesinin iptali talebinden ibaret olup, bir uyuşmazlığın ticari dava sayılması için TTK 4/1. maddeye göre her iki tarafın da tacir olması ve ticari işletmeleri ilgili hususlardan doğması gerektiği, TTK 4/2. maddesine göre ise tarafların tacir olup olmadıklarına bakılmaksızın “a-f” bentlerinde sayılan hususlardan doğan uyuşmazlıkların ticari dava sayıldığı, kooperatiflerin tacir sayılıp sayılmayacağı hususunun değerlendirilmesi gerekmekte olup, 6102 Sayılı TTK'nun 16 ve 124.maddesi gereğince kooperatifler ticaret şirketi olup, tacir olarak kabul edilmesi gerekir ise de, Yargıtay uygulamasının aksi yönde olduğu (Yargıtay 15.Hukuk Dairesi 2014/483 E., 2014/844 K.sayılı ve 11.02.2014 tarihli kararı), davalıların tacir olmadığının dava dilekçesi içeriği ve tüm dosya kapsamı ile sabit olduğu, uyuşmazlığın TTK 4/2.md.de “a-f” bentlerindeki hususlara ilişkin de olmadığı, uyuşmazlığın ticari iş niteliğinde olmasının o uyuşmazlığın ticari dava olarak görülmesini gerektirmediği gerekçeleriyle, davanın usulden reddine, kararın kesinleşmesinden sonra talep halinde dosyanın görevli nöbetçi Asliye Hukuk
 Mahkemesine gönderilmesine karar verilmiş, hüküm davacı vekili ve davalı ... vekili tarafından temyiz edilmiştir.
@@ -106,11 +118,15 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 17. HD 2014/18784 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/372641700)
+
 Asliye Ticaret Mahkemesi ise, taraflar arasındaki uyuşmazlığın 3. kişiye ait olan kooperatif üyeliğinin iptali ile davacı şirket adına tespit ve tescili isteminden kaynaklandığı, kooperatif ortağı ile ortaklık ilişkisinden doğan davaların 1163 sayılı Kanunu'nun 99. maddesinde ticari dava olduğu kabul edilmiş ise de, anılan yasa maddesinde münhasıran Asliye Ticaret Mahkemesinin görevli olduğunun öngörülmediği gerekçesiyle görevsizlik yönünde hüküm kurulmuştur.
 
 1163 Sayılı Kooperatif Yasasının 99. maddesinde, bu yasadan doğan uyuşmazlıkların ticari dava olduğu olduğu hususu düzenlenmiştir.
 
 ## Yargıtay 17. HD 2014/17720 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/376860800)
 
 Dava, tapu iptali ve tescil istemine ilişkindir.
 
@@ -119,6 +135,8 @@ Dava, tapu iptali ve tescil istemine ilişkindir.
 Somut olayda davacı, davalılar tarafından yapılan dairenin kendisine teslim edilmesine rağmen tapu kaydının devredilmediğini belirterek dairenin tapu kaydının iptali ile kendi adına tescilini talep etmiş olup, davacının kooperatif ortaklığına dayanmış olması nedeniyle uyuşmazlık Kooperatifler Hukukuna göre çözümlenecektir. Kooperatifler Kanunu'nun 99. maddesine göre de bu davalar ticari dava niteliğindedir. Buna göre uyuşmazlığın Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 23. HD 2014/7299 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/389631900)
 
 Davacı vekili, ... Asliye Hukuk Mahkemesi'ne verdiği 30.01.2012 tarihli dava dilekçesinde, müvekkili kooperatif üyesi ve daire sahibi olan davalının ödenmeyen aidat ve sermaye arttırım borcunun tahsil amacıyla ... 6.
 
@@ -141,6 +159,8 @@ Somut olayda, icra takibi, ... İcra Müdürlüğü'nde yapılmış ve tebliğ e
 
 ## Yargıtay 23. HD 2014/6569 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118207900)
+
 Davacı vekili, müvekkilinin O.. B.. S.S....
 
 …
@@ -159,6 +179,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin
 
 ## Yargıtay 23. HD 2014/6247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/117931900)
+
 Mahkemece, iddia, savunma benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, asıl davada davalı-karşı davada davacı H..
 
 …
@@ -173,9 +195,13 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl davada dava
 
 ## Yargıtay 17. HD 2014/5133 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/364291800)
+
 Somut olay, davacının, davalı ... kooperatifinden olan alacağının tahsilini sağlamak için, diğer davalı ...yapı kooperatifine mal kaçırmak amacıyla devredildiği iddia edilen bağımsız bölümün tapu kaydının iptali ile yeniden davalı ... adına tapuya tescili istemine ilişkindir. Bu halde; uyuşmazlığın Kooparetifler Hukukundan kaynaklanmadığı anlaşılmaktadır. Tarafların tacir olmamasına ve uyuşmazlığın her iki tarafın ticari işletmesi ile ilgili olmamasına göre, ticari dava niteliğinde bulunmayan davanın genel hükümlere göre Asliye Hukuk mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 17. HD 2014/4633 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/370033500)
 
 Dava, itirazın iptali istemine ilişkindir.
 
@@ -186,6 +212,8 @@ Dava, itirazın iptali istemine ilişkindir.
 Somut olayda davalı, davacının iddialarına karşı salt ödeme ve benzeri nedenlere dayanarak borçlu olmadığını değil, 2005 yılında yapılan genel kurulda alınmış karar ile kendisine tahsis edilen daireye ilişkin tüm ödemelerini peşin olarak yaptığını, bu nedenle üyeliğinin sonlandırılarak üyelikle bir ilgisinin kalmadığını, sonrasında yapılan genel kurulların hazirun listesinde isminin yer almadığını savunduğundan, çekişmeli olan üyelik nedeniyle davalının hukuki durumun belirlenmesine de yönelik olan bu dava, salt malvarlığı hukukuna ilişkin bir dava kapsamında görülemeyeceğinden, görev hususunun parasal değerlere göre belirlenmesi de mümkün bulunmamaktadır. Buna göre, uyuşmazlığın Ankara 4. Asliye Ticaret Mahkemesince çözümlenmesi gerekmektedir.
 
 ## Yargıtay 23. HD 2014/3749 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113975300)
 
 Davacı vekili, kooperatif genel kurul kararı gereği, ticaret merkezinde ortak kullanım alanlarına ve yasaklanmış yerlere araç park eden davalıya para cezası uygulandığını, ayrıca davalının işyeri önüne konulan araçlar için 2011 yılı Ağustos, Eylül, Kasım ve Aralık ayı araç teşhir bedelini ödemediğini, para cezası ile teşhir ücretinin tahsili için başlatılan icra takiplerine haksız olarak itiraz edildiğini ileri sürerek, itirazın iptali ile %20 oranında icra inkâr tazminatının tahsilini talep ve dava etmiştir.
 
@@ -205,15 +233,21 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 17. HD 2013/11887 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784530000)
+
 Dava, taraflar arasında düzenlenen protokol uyarınca ödenmeyen alacak bedelinin davalıdan tahsili istemine ilişkindir.
 
 Asliye Ticaret Mahkemesince, taraflar arasındaki uyuşmazlığın 1163 sayılı Kooperatifler Kanunu'nundan kaynaklanmadığı, davacı tarafından ödenen kamulaştırma bedeli ve diğer masrafların tahsiline ilişkin olduğu ve ticari dava niteliğinde olmadığı gerekçesiyle görevsizlik kararı verilmiştir.
 
 ## Yargıtay 17. HD 2013/10344 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/552574500)
+
 İstanbul 18. Asliye Ticaret Mahkemesince HMK'nun 14/2 maddesi gereğince ortaklık ve üyelik işleri ile sınırlı olmak kaydıyla, bir ortağın kooperatife karşı açtığı davalarda kooperatifin bulunduğu yer mahkemesinin kesin yetkili olduğu,eldeki davanın, davacının kooperatif üyelik hakkından dolayı kooperatife karşı açtığı istirdat davası olup ticaret sicil kaydından davalı kooperatifin adresinin Bakırköy Asliye Ticaret Mahkemesinin yetki sınırları içinde kaldığı gerekçesiyle yetkisizlik kararı verilmiştir.
 
 ## Yargıtay 23. HD 2013/3357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/489302500)
 
 Davacı vekili, müvekkilinin ortağı olduğu davalı kooperatifin ....02.2010 tarihli genel kurulu toplantısına çağırılmadığını, toplantıdan haricen haberdar olarak toplantıya katılmak istemesine rağmen toplantıya alınmadığını, toplantıda alınan kararların önceki mahkeme kararlarına ve afaki iyiniyet kurallarına aykırı olduğunu ileri sürerek, genel kurul toplantısının batıl olduğunun tespitini ve toplantının altıncı maddesinde alınan kararların iptalini talep ve dava etmiştir.
 
@@ -224,6 +258,8 @@ Bu durumda mahkemece, ... .... Asliye Ticaret Mahkemesi'nin ......2011 tarih ve 
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2013/1295 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/250346400)
 
 Davacı kooperatif, davalıların kurum bünyesinde çalıştıkları esnada sahte evrak düzenleyerek kooperatif ortakları adına kredi çektiklerini yine kooperatif ortakları tarafından kendilerine verilen taksitleri yatırmayarak mal edindiklerini ve yine kooperatif kasasından aldıkları paraları da zimmetine geçirdikleri için Ağır Ceza Mahkemesinde yargılanarak hüküm giydiklerini belirterek davalı ... dan 2.078 TL ana para ve 7.243 TL işlemiş faiz olmak üzere toplam 9.501. TL nin %24.75 faizi ile birlikte tahsiline, yine kurum kasasından aldığı 377 TL ana para ve 1.350 TL işlemiş faizi ile toplam 1.727 TL nin davalı Cengizden işleyecek faizi ile birlikte tahsiline karar verilmesini istemiştir.
 
@@ -241,6 +277,8 @@ SONUÇ: Yukarıda 1.bentte açıklanan nedenler ile hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/630 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/472707800)
+
 Davacı kooperatif vekili, davalının ....01.1996 tarihli genel kurul toplantısına kadar müvekkilinin yönetim kurulu başkanı olduğunu, bu genel kurulda kooperatifin davalıya olan döviz borçlarının tartışıldığını ve yönetim kurulunun ibra edilmediğini, haklarında sorumluluk davası açılmasının kararlaştırıldığını, genel kurul toplantısından bir gün önce eski yönetimin toplanarak birinci kısım inşaatlar hesabından ....645 DM, ikinci kısım inşaat hesabından 88.985 DM, ....760 USD, ....500 Avusturya Şilini, üçüncü kısım inşaat hesabından ....005 DM davalının alacaklı olduğuna ilişkin karar aldığını, bu karar gereğince de davalının da imzasını taşıyan ... adet bono düzenlendiğini, ayrıca 03.01.1995 tarihli yönetim kurulu toplantısında alınan karar ile de, ........1994 keşide ve 08.01.1995 vadeli bononun düzenlendiğini, bu bononun davalı tarafından takibe konulup 124.499.516,00 TL’nın tahsil edildiğini ve bakiye borç için takibin devam ettiğini, davalının kendi lehine kooperatif adına bono düzenlemesinin Kooperatifler Kanunu’nun 59. maddesine aykırı olduğunu, kooperatifin davalıya borcu olmadığını, yönetim kurulunun borçlanma için genel kuruldan yetki almadığını ileri sürerek, takipteki
 bono için ödenen 124.449.516 TL’nın istirdadı ile bakiyesi için ve davalı elindeki henüz takip konusu yapılmayan bonolardan dolayı borçlu olmadığının tespitini istemiştir.
 
@@ -256,10 +294,14 @@ SONUÇ: Yukarıda (...) no'lu bentte açıklanan nedenlerle, taraf vekillerinin 
 
 ## Yargıtay 15. HD 2013/66 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/240134200)
+
 Dava, maddi ve manevi tazminatın davalılardan tahsili istemlerine ilişkindir. Davacıların miras bırakanı ...... ile davalılardan iş sahibi kooperatif arasında, 818 Sayılı Borçlar Kanunu’nun 355. maddesinde tanımı yapılan “eser sözleşmesi” yapılmamıştır.
 
 Belirtilen eser sözleşmesi, dava dışı yüklenici ......... ile davalılardan kooperatif arasında kurulmuştur. Kazaya maruz kalarak ölen .........., yüklenici .........'nın çalıştırdığı kimsedir. İş sahibinin kaza nedeni ile sorumluluğu Borçlar Kanunu’nun 41 ve izleyen maddeleri hükümleri gereğince “kusura” dayalı olabileceği gibi; Türk Medeni Kanunu’nun 730. maddesi hükmü uyarınca, “taşınmaz malikinin kusursuz” sorumluluğundan da kaynaklanmış olabilir. Bu sebeplerle, yanlar arasında 818 Sayılı Yasa’nın 355. maddesi hükmünde tanımı yapılan “eser” sözleşmesi bulunmadığından ve dolayısı ile uyuşmazlık da bu sözleşmeden kaynaklanmadığından yerel mahkemece verilen kararın temyiz incelemesi görevi Dairemize ait olmayıp; ... .... Hukuk Dairesi’ne aittir. ... .... Hukuk Dairesi’nce de görevsizlik kararı verildiğinden; gereğinin takdiri için dava dosyasının Hukuk Daireleri Başkanlar Kurulu’na gönderilmesine karar verilmesi gerekmiştir.
 
 ## Yargıtay 17. HD 2012/13364 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793083700)
 
 Yargı yeri belirlenebilmesi için, her iki kararın da temyiz edilmeksizin kesinleşmiş olması gerektiğinden öncelikle, .... Sulh Hukuk Mahkemesince dosyanın ... Asliye Ticaret Mahkemesine gönderilmesi, Asliye Ticaret Mahkemesinin ise 23.08.2011 gün, 2011/386 esas ve 2011/3 karar sayılı görevsizlik kararını davalı kooperatife usulüne uygun olarak tebliğ ederek, temyiz edilmesi halinde dosyayı Yargıtay ilgili hukuk dairesine, temyiz edilmeden …

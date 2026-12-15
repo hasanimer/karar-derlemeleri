@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2015/36563 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/186278500)
+
 Davacı, avukat olan davalının vekili olarak ... Asliye Hukuk Mahkemesinin ...sayılı dosyasında kendisini temsil ettiğini, davanın lehe sonuçlanması üzerine toplam 93.217,83 TL üzerinden icra takibi başlattığını, davalının bu takip dosyasından 2010 yılının 11. ayından itibaren 2011 yılı Mayıs ayına kadar değişik tarihlerde toplam 52.923,00 TL tahsil etmesine karşın kendisine tahsilat yapmadığı yönünde bilgi verdiğini, 2011 yılı Mayıs ayında bu durumu öğrendiğini ve davalıyı azlettiğini, davalının uhdesinde bulunan paradan davalının haketmiş olduğu vekalet ücreti miktarını düşerek davalı hakkında 32.460,00 TL üzerinden başlattıkları icra takibinin davalının itirazı ile durduğunu ileri sürerek itirazın iptaline ve inkar tazminatına hükmedilmesini istemiştir.
 
 Davalı, tahsil etmiş olduğu para hakkında davalıyı bilgilendirmek istediğini ancak kendisine ulaşamadığından bilgilendiremediğini, azlin haksız olduğunu, vekalet ücreti ve masraf olmak üzere davacıdan 40.403,40 TL alacağı olduğunu, tahsil ettiği miktarın bakiyesini de davacıya gönderdiğini savunarak davanın reddini dilemiştir.
@@ -38,6 +40,8 @@ Nitekim, Avukatlık Kanununun 34. maddesinde, “Avukatlar, yüklendikleri göre
 SONUÇ: Birinci ve ikinci bentte açıklanan nedenlerle, temyiz edilen kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/34734 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/176456100)
 
 Davacı,davalının vekaletini üstlenerek boşanma ve nafaka davası açtıığını,davalının maddi durumunun iyi olmaması nedeniyle kendisinin masrafları karşılayacağı,vekalet ücreti olarak 1.500 TL nakit para ile mahkemece hükmedilecek maddi ve manevi tazminat miktarının %15'nin vekalet ücreti olarak ödeneceği,yargılama aşamasında nafaka bağlanması halinde nakit ödeme ile masrafın bu nafaka ödemesinden karşılanacağının kararlaştırıldığını,bu kapsamda mahkemece hükmedilen tedbir nafakasını icra takibi yaparak karşı taraftan tahsil ettiğini, bu durumu davalıya aktardığında davalının bu parayı talep ettiğini,aralarındaki anlaşmayı hatırlatmasına rağmen kendisini şikayet etmekle tehdit ettiğini,sonrasında yapılan haksız azil ile vekalet ücretinin ödenmediğini,bu ücretin tahsili amacıyla davalı aleyhine icra takibi yaptığını,itiraz üzerine takibin durduğunu ileri sürerek; icra takibine vaki itirazın iptali ile icra inkar tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -57,6 +61,8 @@ Nitekim, Avukatlık Kanununun 34. maddesinde, “Avukatlar, yüklendikleri göre
 SONUÇ: Yukarıda (1) ve (2) nolu bentlerde açıklanan nedenlerle temyiz edilen hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/34661 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/188041800)
 
 Davacı, davalının ...İcra Müdürlüğünün 2006/9085 esas sayılı dosyasında vekilliğini üstlendiğini, belirtilen icra dosyasında borçlu ... Belediyesi tarafından davalı vekilin banka hesabına 310.338.01 TL ödeme yapıldığını, buna karşın davalı vekilin sadece 170.000 TL teslim ettiğini, geri kalan miktarı haksız olarak uhtesinde tuttuğunu, bunun üzerine davalının ahzukabz yetkisinden azledildiğini, davalının haksız bir şekilde uhdesinde tutmuş olduğu 140.338.01 TL miktarın tahsili hususunda davalı borçlu taraf aleyhine .... İcra Müdürlüğünün 2012/2557 esas sayılı dosyası üzerinden genel haciz yolu ile icra takibi yaptıklarını ancak takibe itiraz edildiğini ileri sürerek itirazın iptaline, takibin devamına ve % 40 icra inkar tazminatın tahsiline karar verilmesini istemiştir.
 
@@ -79,6 +85,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün davacı yararın
 
 ## Yargıtay 13. HD 2015/23709 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/175640900)
+
 Davacı şirket, davalı avukatın takip etmiş olduğu dosyalarda vekaleten tahsil ettiği miktarları bildirmeyerek uhdesinde tuttuğunu, durumun öğrenilmesinden sonra alacaklarının tahsili için davalı hakkında takip başlattıklarını, ancak takibe haksız olarak itiraz edildiğini ileri sürerek, itirazın iptaline, %40 icra inkar tazminatının ödetilmesine karar verilmesini istemiş, iş bu dava ile birleşen .... Asliye Hukuk Mahkemesine ait 2011/283 ve 2011/284 esas sayılı davalarda da, davalı hakkında aynı nedenlerle başlatmış olduğu iki ayrı icra dosyasına yapılan itirazların iptalini talep etmiştir.
 
 Davalı, davanın reddini dilemiş, aynı mahkemenin 2011/218 esas sayılı dosyası ile açmış olduğu ve iş bu dava ile birleşen davasında ise, davacı-karşı davalı şirketten vekalet ücreti alacağı olduğunu belirterek, fazlaya ilişkin hakları saklı kalmak üzere, şimdilik 20.000 TL ücret alacağının yasal faizi ile birlikte tahsiline karar verilmesini istemiştir.
@@ -100,6 +108,8 @@ SONUÇ : 1. bentte açıklanan nedenlerle, temyiz edilen hükmün davacı-karş�
 
 ## Yargıtay 13. HD 2015/17244 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/178645900)
+
 Davacı avukat, davalının vekili sıfatı ile dava ve icra dosyalarını takip ettiğini, kendisine herhangi bir vekalet ücreti ve masraf ödenmediği gibi 17.07.2012 tarihli ihtarla haksız olarak vekaletten azledildiğini, İzmir 12. Aile Mahkemesi’nin 2011/922 Esas sayılı dosyası nedeniyle hak ettiği vekalet ücretinin tahsili için başlatmış olduğu icra takibine de haksız itiraz edildiğini ileri sürerek, itirazın iptaline ve % 20 inkar tazminatının ödetilmesine karar verilmesini istemiştir.
 
 Davalı, davacının haklı olarak azledildiğini, tedbir nafakasının tahsili için başlatılan icra dosyasında davacının yaptığı tahsilatlardan çok az kısmını kendisine ödediğini, bakiyesini yedinde tuttuğunu savunarak davanın reddini dilemiştir.
@@ -118,6 +128,8 @@ Nitekim, Avukatlık Kanununun 34. maddesinde, “Avukatlar, yüklendikleri göre
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle temyiz edilen hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/14289 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/173213200)
 
 Davacı şirket, davalı avukatın, şirketin vekili olarak takip ettiği icra dosyasında 185.000,00 TL tahsil etmiş olduğu halde, söz konusu tahsilatı şirkete bildirmeyip uhdesinde tuttuğunu, durumu öğrenince 24/06/2011 tarihinde davalıyı vekaletten azlettiklerini, tahsil ettiği miktarın iadesi için ihtar gönderdiklerini, ödeme yapılmaması üzerine alacağın tamamı üzerinden icra takibi başlattıklarını, davalının takipten sonra şirkete göndermiş olduğu mektupta, 185.014,00 TL tahsilatı kabul ettiğini, ancak bu paranın 133.509,00 TL’lik kısmını avukatlık ücreti olarak alıkoyduğunu, kalan 51.505,00 TL'yi ihtardan sonra takipten önce şirketin banka hesabına gönderdiğini belirttiğini, bunun üzerine şirket kayıtlarında yapılan incelemede, davalı tarafından başka bir isimle şirket hesabına belirtilen rakam kadar havale yapıldığının anlaşıldığını, davalının, takibe itiraz dilekçesinde öne sürdüğü “51.506,00 TL ödeme yapıldığına” dair beyanı dışındaki tüm savunmalarının gerçek dışı olduğunu, haklı azil nedeniyle hiçbir ücrete hak kazanamayacağını ileri sürerek, ihtar sonrasında ödenmiş olan 51.506,00 TL’nin mahsubu ile bakiye kalan 133.494,00 TL’lik alacak yönünden takibin devamına, %40 icra
 inkar tazminatının tahsiline karar verilmesini istemiştir.
@@ -141,6 +153,8 @@ SONUÇ: 1. Bent gereğince davalının diğer karara düzeltme itirazlarının r
 
 ## Yargıtay 13. HD 2014/32681 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103203600)
+
 Davacı şirket, taraflar arasında yapılan sözlü anlaşma gereğince davalı avukatın şirketin vekili sıfatıyla icra takiplerini ve dava dosyalarını 3 yıl süreyle vekil olarak takip ettiğini, 2010 yılı sonu itibariyle davalıdan takip edilen dosyalarla ilgili tahsilat bilgilerinin istendiğini, bir kısım icra dosyalarında tahsil edilen faiz ve fer'ilerin şirkete teslim edilmediğinin, bir kısım icra dosyalarında ise yapılan tahsilatların şirkete hiç ödenmediğinin tespit edildiğini, davalı avukatın haklı nedenlerle vekillikten azledildiğini, Baro'ya ve Cumhuriyet Başsavcılığı’na şikayette bulunulduğunu ve davacının uhdesinde bulunan tahsilatların iadesi için gönderilen ihtarın sonuçsuz kaldığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydı ile yapılan tahsilatlardan şimdilik 20.000-TL'nin davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı, her ay şifahi, her yıl sonunda ise yazılı olarak şirkete rapor verdiğini, taraflar arasındaki sözlü anlaşma gereğince davacı şirketin tüm dosyalarındaki masraf ve vekalet ücretlerinin icra takip dosyalarından yapılan tahsilatlardan karşılandığını, davacı şirketin yeni yönetiminin bu durumu kabullenmemesi nedeniyle iş bu davanın açıldığını, 3 yıllık vekilliği döneminde davacı şirkete yapılan hukuki danışmanlık hizmetinden de herhangi bir ücret alınmadığını, dava konusu icra dosyaları dışında davacı şirketin başkaca dava ve icra dosyalarını da takip ettiğini, cevap dilekçesinde liste halinde verilen bu dosyaların Vekalet ücretlerinin ve masraflarının ödenmediğini, hapis hakkını kullandığını savunarak davanın reddini dilemiştir.
@@ -159,6 +173,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle temyiz edilen hükmün tarafl
 
 ## Yargıtay 13. HD 2014/26945 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103120100)
+
 Davacı, avukat olduğunu 10.12.2004 tarihinden düzenlenen vekaletname ile çeşitli icra, değişik iş, hukuk ve ceza davalarında davalıyı vekil olarak temsil ettiğini ancak davalı yanca 14.10.2008 tarihinde haksız olarak azledildiğini, takip ettiği dava ve işlerde hak ettiği vekalet ücretini ve karşı yan vekalet ücretini alamadığını ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydı ile 8000,00 TL' nin azil tarihinden işleyecek yasal faizi ile tahsilini istemiş, ıslah dilekçesi ile de dava değerini 11.306,00 TL 'ye yükseltmiştir.
 
 Davalı, davacının işini gereği gibi yerine getirmediğini, dosyalarda tahsil ettiği miktarları tarafına vermediğini ve bu konuda kendisini bilgilendirmediğini savunarak, davanın reddini dilemiştir.
@@ -175,6 +191,8 @@ Hapis hakkı ile ilgili bu açıklamalardan sonra dava konusu olaya bakılacak o
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün, temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/20959 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103260500)
 
 Davacı, 2005 yılında bir icra takibi nedeniyle vekilliğini üstlenen davalı avukatın vekalet ilişkisini kötüye kullanması nedeniyle 24.06.2011 tarihinde azledildiğini,aynı tarihte Büyükçekmece 4 Noterliği'nin 34026 yevmiye numaralı ihtarnamesi ile şirketin bilgi ve onayı olmadan tahsil edip uhdesinde tuttuğu 185.000,00 TL'nin iadesi için davalıya ihtarname keşide edildiğini, ihtarnamenin davalıya tebliğ edilmesine rağmen ödeme yapılmaması üzerine alacağın tamamı üzerinden icra takibi başlatıldığını, davalının takipten sonra şirket yetkililerinin eline geçen bir mektup gönderdiğini,mektupta 185.014,00 TL tahsilatı kabul ettiğini ancak, bu paranın 133.509,00 TL'sine avukatlık ücreti olarak el koyduğunu,kalan 51.505,00 TL'yi ihtardan sonra takipten önce şirketin banka hesabına gönderdiğini belirttiğini,bunun üzerine şirket kayıtlarında yapılan incelemede davalının başka bir isimle şirket hesabına belirtilen rakam kadar havale yapıldığının anlaşıldığını,davalının takibe itiraz dilekçesinde öne sürdüğü 51.506,00 TL ödeme yapıldığına dair beyanı dışındaki tüm iddia ve savunmalarının gerçek dışı ve hukuka aykırı olduğunu,haklı azlin söz konusu olması halinde vekilin hiç bir şeklide
 avukatlık ücretine hak kazanamayacağını,davalının 2010 yılının Aralık ayından itibaren 7 ay boyunca vekaleten tahsilat yapıp hiçbir şekilde şirkete bildirmeyerek toplam 185.014,72 TL'yi uhdesinde tuttuğunu,takibe itirazının haksız olduğunu ileri sürerek,itirazının iptali ile % 40 icra inkar tazminatına karar verilmesini istemiştir.

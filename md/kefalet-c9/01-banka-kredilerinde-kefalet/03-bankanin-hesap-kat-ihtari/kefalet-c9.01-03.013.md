@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 43. HD 2025/1922 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190318200)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ,taraflar arasında kredi ilişkisinin mevcut olduğu, alacağın davalılara bildirildiği ancak davalılar tarafından davacı bankaya ödemede bulunulmadığı, mahkememizce aldırılan bilirkişi raporunun mevzuata uygun olduğu, denetime açık ve hükme esas almaya uygun olduğu anlaşılmakla, bilirkişi hesaplamaları doğrultusunda, borç sebebi olan sözleşmeninde dosyaya sunulmuş olması karşısında davalının itirazında kısmen haksız olduğu kanaatine varıldığından, takibin devamı ile itirazın iptaline karar verilmiş gayrinakdi çek taahhüt bedeli yönündeki talebin ise dava tarihinden sonra çek hamillerine tazminat ödemesi yapıldığından dava tarihi itibariyle bedeli depo edilebilecek çek bedeli olmadığından bu talep yönünden karar verilmesine yer olmadığına karar vermek gerekmiştir.
 
 …
@@ -36,6 +38,8 @@ Noterliğinin 11.02.2019 tarihli ... yevmiye numaralı ihtarnamesi gönderilerek
 Davalı ... vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/1856 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184214600)
 
 Noterliğinden 24/01/2019 tarih ve ... yevmiye numaralı hesap kat ihtarnamesi keşide edildiği, ihtarnamenin davalı asıl borçlu şirketin sözleşmede bildirdiği adresine gönderildiği ve ...'nin Tebligat Adresi Başlıklı 6.3.maddesi uyarınca ihtarnamenin 26/01/2019 tarihinde tebliğ edildiği, ihtarname ile verilen 1 günlük sürenin bitimine göre 27/01/2019 tarihi itibariyle temerrüt oluştuğu, ticari kredi yönünden takiple istenen %90 temerrüt faizi oranının yasal sınırlar içerisinde kaldığı, davacının davalılardan takip tarihi itibariyle ... kredi yönünden talep edebileceği alacağının 1.600,00-TL asıl alacak, 204,00-TL temerrüt faizi, 10,20-TL BSMV olmak üzere toplam 1.814,20-TL olduğunun hesaplandığı, takiple talep edilen işlemiş faiz ve BSMV tutarının bilirkişi raporu ile belirlenen tutardan daha az olduğu belirlendiğinden bilirkişi raporu ile hesaplanan 1.600,00-TL asıl alacak ile taleple bağlılık ilkesi gereği takiple istenen 201,21-TL temerrüt faizi, 10,06-TL BSMV olmak üzere toplam 1.811,27-TL alacak yönünden itirazın iptaline, takip tarihinden itibaren asıl alacağa talep gibi %90 oranında temerrüt faizi işletilmek suretiyle takibin devamına karar vermek gerekmiştir.
 
@@ -56,6 +60,8 @@ Dava, kredi çerçeve sözleşmesinden kaynaklanan alacağın tahsili için baş
 
 ## İstanbul BAM 13. HD 2025/1851 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183694300)
+
 Davacı vekili istinaf dilekçesinde özetle; davalının yükümlülüklerini yerine getirmemesi üzerine Beyoğlu 47. Noterliği'nin 01.11.2018 tarih ve ... yevmiye no.lu ihtarnamesi ile kat edilmiş olduğunu, hesap kat tarihi itibariyle bildirilen nakit ve gayrinakit alacağın ödenmesinin ihtar edildiğini, Bakırköy 33. Noterliği'nin 14.06.2019 tarih ve ... yevmiye sayılı ihtarnamenin konu kısmında ise açıkça "BEYOĞLU 47.
 
 …
@@ -71,6 +77,8 @@ başvurusunun HMK'nın 353/1-b1 maddesi gereğince esastan reddine karar verilme
 Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2025/1848 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183987600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, bilirkişi raporu ve tüm dosya kapsamına göre, tarafların uyuşmazlık noktalarının davacı bankanın konkordato kesin müddet kararı sonrası çekişmeli alacak kaynaklı olarak İzmir 1.
 
@@ -88,6 +96,8 @@ Dava, genel kredi sözleşmesi kapsamında 2004 sayılı İİK madde 308/b kapsa
 
 ## İstanbul BAM 14. HD 2025/1826 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184648900)
+
 A.Ş'nin yurt içi ve yurt dışı şubeleri tarafından gerek lehime, gerekse üçüncü hakiki ve hükmü şahıslar lehine, açılmış ve açılacak her türlü krediler ile verilmiş ve verilecek teminat mektupları ile her ne sebepten olursa olsun asaleten ve /veya kefaleten doğmuş ve doğacak her türlü borçların teminatını teşkil etmek üzere ... A.Ş lehine, dilediği bedel derece ve şartlarla ipotek etmesine, serbest derecede istifade hakkı tanımaya, mevcut ipoteklerinin limitinin dilediği bedel ve şartlarla artırılmasına, ipotekle ilgili olarak gerek banka nezdinde gerekse Tapu Sicil Müdürlüğü nezdinde imzalanması gerekli tüm evrakı adıma imzalamaya 16.11.2017 Perşembe günü mesai bitimine kadar münferiden yetkili olmak üzere baba adı Abduş doğum tarihi ... olan ... TC kimlik numaralı... tarafımdan vekil tayin edildi" şeklinde vekalet verdiği görülmüştür. Görüldüğü gibi verilen vekalette gerek davacının, gerekse üçüncü kişilerin davalı bankadan kullandıkları veya kullanacakları asaleten veya kefaleten her türlü kredinin teminatı olmak üzere davacıya ait taşınmazların ipotek ettirilebileceği belirtilmiştir.
 Bu itibarla, vekilin davalı bankayla dava dışı ... arasında düzenlenen genel kredi sözleşmelerinden kaynaklı kredilerin teminatını oluşturmak üzere 17.11.2016 tarihli ipoteğin tesis etmesi vekalet sözleşmesi kapsamındadır. Kredinin daha önce kullanılmış olmasının sonuca bir etkisi bulunmamaktadır. Vekalette açıkça asaleten veya kefaleten bankaya olan borçlar için ipotek tesis edilebileceği belirtildiğinden, ipotek akit sözleşmesinin 1. maddesindeki ...'nun asaleten veya kefaleten borçları yönünden ipotek verilmesinde yasaya aykırı bir yön bulunmamaktadır. Kaldı ki takip konusu borç lehine ipotek verilen ...'nun bankaya olan genel kredi sözleşmesi borçlarından kaynaklanmış olup, bu borçlar kefaleten borçlar değildir. İpotek akit tablosunun 5. maddesinde düzenlenen faiz oranı ve şartlarının aşırı yararlanma oluşturduğuna ilişkin hiç bir kanıt sunulmamıştır. Dava dilekçesinde soyut olarak faiz oranı ve hesaplama şeklinin aşırı yararlanma olduğuna ilişkin iddianın kanıtlanmaması nedeniyle itibar edilmemiştir.
 
@@ -99,6 +109,8 @@ Ancak düzenlenen vekalette açıkça vekile vekalet verenin veya herhangi bir �
 HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İzmir BAM 11. HD 2025/1818 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184978500)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece, dosya üzerinden yapılan inceleme neticesinde, İİK'nun 257. maddesine göre, ihtiyati haciz istenebilmesi için alacağın vadesinin gelmesi ve rehinle temin edilmemiş olması yeterli olup, ihtiyati hacze konu alacağın kesin olarak ispatının gerekmediği, yaklaşık ispatın yeterli olduğu. taraf delilleri toplanmadan, tarafların ticari defter ve banka hesap ekstreleri üzerinde bilirkişi incelemesi yapılmadan, bu aşamada alacağın varlığı ve muaccel olduğuna dair ihtiyati haciz kararı verilmesini gerektirir yaklaşık ispat şartının yerine getirilmediği gerekçesiyle, koşulları oluşmayan ihtiyati haciz talebinin reddine karar verilmiştir.
 
@@ -123,6 +135,8 @@ Asıl borçlu . .. yönünden, hesap kat ihtarnamesi asıl borçlu . .. genel kr
 
 ## İstanbul BAM 13. HD 2025/1786 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183694500)
+
 12.12.2003 günlü 5020 sayılı Kanun'un 27. maddesiyle 4389 sayılı Bankalar Kanunu'na eklenen ve 26.12.2003 tarihinde yürürlüğe giren ek 3. maddeyle, Fon alacaklarına ilişkin dava ve takiplerde zamanaşımı süresi yirmi yıl olarak öngörüldüğünü; bu yönü ile de alacağın TMSF alacağı olduğunu, 27/06/2013 tarihli icra takip dosyasını başlatan ilk şirketin ...Yönetim A.Ş. olduğunu; ...Bankası T.A.Ş. , Tasarruf Mevduatı Sigorta Fonu (TMSF) 'ye 2002'de geçince, TMSF, mezkur bankanın tüm alacaklarını 02.02.2006'da ...Yönetim A.Ş.'ye temlik ettiğini ... ... ise ekte sunduğumuz Ticaret Sicil Gazetesi birleşme evrakında görüldüğü üzere 06.03.2017'de ...Yönetimi A.Ş. ile birleştiğini; ...Yönetim A.Ş. Bu birleşme ile tasfiyesiz infisah ettiğinden bu tarih itibariyle yönetim bünyesindeki tüm alacakların takibi ... ...
 Yönetim A.Ş.'ye geçtiğini, Temlik eden ...Bankası T.A.Ş. tarafından "Genel Kredi Sözleşmeleri"ne istinaden, davalı/borçlu şirket ve gerçek kişi müşterek borçlu ve müteselsil kefaleti ve icra takibindeki diğer borçluların müşterek borçlu ve müteselsil kefaleti ile teminat mektupları kredisi uyarınca davalı/borçlu fazlaya ilişkin haklar saklı kalmak kaydıyla takipte kesinleşen asıl alacak tutarı ile sorumlu olduğunu; temlik eden banka tarafından borçluya gönderilen Beyoğlu 14.Noterliğinin ... yevmiye numaralı 14.08.1998 gönderim, 20.08.1998 tebliğ tarihli ihtarnamesi ile genel kredi sözleşmeleri gereğince borçlunun kat edilen hesapları uyarınca nakdi kredi borcu ve gayri nakdi kredi borcunun tebliğden itibaren 1 gün içinde ödenmesi ihtar edilmiş olmasına rağmen davalı borçlu tarafından işbu borç tutarı ödenmeyerek temerrüte düşüldüğünü, Temlik eden ...
 
@@ -134,6 +148,8 @@ Maddesinde de aynen kabul edilen 20 yıllık zamanaşımı süresine tabi olduğ
 Davacının istinaf başvurusunun KABULÜ ile; İstanbul 7. Asliye Ticaret Mahkemesi'nin 25/03/2025 tarih ve 2023/467 Esas ve 2025/289 Karar sayılı kararının HMK'nın 353/1-a4 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2025/1682 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181863100)
 
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlatılan takibe itirazın iptali istemine ilişkindir.
 
@@ -150,6 +166,8 @@ Bu tutara 123,90-TL ihtiyati haciz masrafı ve 606-TL ihtiyati haciz vekalet üc
 Davacı vekilinin istinaf başvurusunun kabulüne; Bakırköy 6. Asliye Ticaret Mahkemesi'nin 06/06/2022 Tarih 2020/539 Esas 2022/506 Karar sayılı kararın HMK 353(1)b-2 gereği KALDIRILMASINA; "Davanın kısmen kabulüne …
 
 ## İstanbul BAM 43. HD 2025/1675 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184922800)
 
 Noterliği'nin 18.04.2019 tarih ve ... yevmiye sayılı ihtarnamesiyle 15.04.2019 tarihinde hesabı kat ettiğini belirterek ödeme için 1 günlük süre vermiş, dava dışı asıl borçlu şirkete ve davalı kefillere 20.04.2019 tarihinde ihtarname tebliğ edilmiş, ödeme yapılmaması nedeniyle 22.04.2019 tarihinde davalılar yönünden temerrüt oluşmuştur. Bu nedenle davalıların temerrüt tarihine ilişkin aksi yöndeki istinaf istemi yerinde görülmemiştir. Davacı takip alacaklısı tarafından, davalılar ve dava dışı asıl borçlu hakkında İstanbul 28. İcra Müdürlüğü’nün... Esas sayılı takip dosyasında iskonto kredisi yönünden 398.300 TL asıl alacak, 24.552,74 TL işlemiş faiz;
 5.924,41 TL asıl alacak, 365,20 TL işlemiş faiz ; ticari kredili mevduat hesabı yönünden 18.913,22 TL asıl alacak, 411,95 TL işlemiş faiz; kredi kartı yönünden 17.132,34 TL asıl alacak, 373,16 TL işlemiş faiz, 1.266,89 BSMV olmak üzere toplam 467.239,91 TL alacağın tahsilde tekerrür etmemek kaydıyla tahsili ve borçlu tarafından alacaklıya iade edilmemiş bulunan 18 adet çek yaprağına ilişkin 36.540 TL gayrinakdi alacağın depo edilmesi istemiyle 13.05.2019 tarihinde ilamsız icra takibi başlatılmış, itiraz üzerine takip durmuştur.Davacı tarafça, 2004 sayılı İcra ve İflas Kanunu(İİK)'nun 67. maddesi uyarınca itirazın iptaline karar verilmesi istemiyle eldeki dava açılmıştır. Somut olayda ortağı oldukları şirket için ticari kredi sözleşmesini imzalayan davalılar, şirket adına bu krediyi kullanmış olup, genel kredi sözleşmesindeki hüküm ve koşulların tüm bankacılık işlemlerinde yaygın olarak kullanıldığı gözetildiğinde davalıların sözleşme şartlarını basiretli bir iş adamı gibi davranarak incelemiş olması gerekir.

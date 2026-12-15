@@ -42,6 +42,8 @@ Yukarıda açıklanan nedenlerle, davalı .... vekilinin istinaf talebinin HMK.n
 
 ## İstanbul BAM 44. HD 2021/1322 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/698432500)
+
 Dava, davalı bankanın kullandırmış olduğu kredi işlemi sırasında yapılan bir kısım kesintilerin mevzuata uygun olmadığı gerekçesi ile istirdatına ilişkindir.
 
 …
@@ -54,6 +56,8 @@ Bu sebeplerle, taraflar arasında düzenlenen ve dava konusu sözleşmenin ticar
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davalı vekilinin istinaf isteminin KABULÜ ile; 2- Kocaeli 1. Asliye Ticaret Mahkemesi'nin 23/10/2017 tarih, 2016/805 E. 2017/702 K. Sayılı Kararının 6100 Sayılı HMK'nın 353/1-a/6. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2021/1316 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699329500)
 
 Bilirkişilerce, davacının tercih ettiği lisans sözleşmesiyle marka kullanımının devredilmesi halinde brüt satış hasılatı üzerinden alınan tutar yöntemine göre hesaplama yapılmış, İTO'dan alınan görüş de belirlenen brüt hasılat üzerinden %15 dolaylarında lisans bedeli ödenmesinin yalnızca isim hakkını değil tesisin otel olarak işletilmesi biçiminde yapılan sözleşmelerde geçerli bir oran olduğunu, bu nedenle davacının sunduğu belgelerden ... markasını daha önce %3 oranı üzerinden kullandırdığı göze alındığında davalının otel işletmesini de kapsayan lisans sözleşmesine göre değil sadece isim hakkını kullanmasından dolayı belirlenecek orana göre hesaplama yapılması gerektiği, buna göre de davacının 556 Sayılı KHK'nın 66/c maddesine göre davalıdan talep edebileceği maddi tazminat miktarı- nın 5.048,56 TL olabileceği, hesaplanan bu tazminata 18/03/2014 haksız fiil tarihinden 18/09/2015 dava tarihine kadar 920,48 TL temerrüt faizi talep edebileceği tespiti yapıldığı, davacı vekilinin bu tespite itiraz ettiği görülmektedir.
 Her ne kadar davalı vekilince, bilirkişi raporlarında ticaret odası yazısında %15'lik oran belirlenmesine rağmen %3 oran üzerinden hesaplama yapılmasının çelişkili olduğu ve raporda gerekçesiz olduğu belirtilmişse de, bilirkişi raporunda %15 oranın, sektörde isim hakkıyla birlikte işletme hakkınında verilmesi halinde bu oranın geçerli olduğu, sadece isim hakkına yönelik lisans sözleşmelerinde genel oranın %3 civarında olabileceği, zira davacınında bu oranda sözleşme yaptığının açıklandığı, bu anlamda buna yönelik oransal tazminat hesabında bir çelişkinin bulunmadığı ve açıklamanın dosya kapsamına uygun olduğu görülmüştür. Fakat muhasip bilirkişi raporunda davalı tarafın sunmuş olduğu örnek lisans sözleşmesine konu otellerin turistik yıldız durumları, yıllık ciroları, bulundukları il dışında başka yerlerde faaliyeti olan otellerin bulunup bulunmadığını ve konumlarının değerlendirilmediği ancak bu oteller ile davalıya ait otellerin bu yönden karşılaştırılması sonucunda davacı tarafça sunulan lisans sözleşmelerinin bu karşılaştırmaya göre yorumlanarak bir sonuca ulaşmanın somut olaya daha uygun olduğu anlaşılmaktadır.
@@ -89,6 +93,8 @@ Ankara 2. Asliye Ticaret Mahkemesi'nin 16.10.2018 tarihli, ..... Karar sayılı 
 
 ## İstanbul BAM 49. HD 2021/1151 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665831900)
+
 DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:Türkiye Cumhuriyeti Anayasası 142. maddesi,Hukuk Muhakemeleri Kanunu'nun 1,2,4, 33. maddeleri,İİK 67.maddesi, Yargılama konusu olayda:Davacı kiraya veren tarafından, davalı kiracı aleyhine ödenmeyen diğer hizmet (su) bedeli, elektrik tüketim bedeli, katı atık(çöp) bertaraf bedeline ilişkin düzenlenen 21.596,56 TL fatura bedelinin tahsiline ilişkin başlatılan icra takibine davalının itirazının iptalini talep ettiği,Davalının cevap dilekçesinde, kiralamış oldukları fabrikayı 31.08.2018 tarihi itibariyle tahliye edip tüm borçlarını ödediklerini, faturaya konu borcu kabul etmediklerini savunduğu,Davacı tarafça davalı aleyhine, 31.08.2018 tarihli, "diğer hizmet (su) bedeli, elektrik tüketim bedeli, katı atık(çöp) bertaraf bedeli" adı altında düzenlenen faturaya istinaden 21.596,56-TL asıl alacak ve 853,96-TL işlemiş faiz olmak üzere toplam 22.450,52-TL'nin tahsili için Küçükçekmece ...
 İcra Müdürlüğünün ... esas sayılı dosyasın üzerinden icra takibi başlatıldığı, ödeme emrini davalı borçluya 26.11.2018 tarihinde tebliğ edildiği, davalı borçlunun 03.12.2018 tarihinde borca itiraz ettiği, davanın 03.05.2019 tarihinde yasal süresi içerisinde açıldığı,Mahkemece,taraf delilleri toplandıktan sonra dosyasının bilirkişiye tevdi edildiği, bilirkişinin rapor ve ek raporunu dosyaya sunduğu,Mahkemece, davanın kabulüne, itirazın iptaline karar verildiği,HMK 4/a maddesi gereğince "kiralanan taşınmazların İcra İflas Kanununa göre ilamsız icra yoluyla tahliyesine ilişkin hükümler ayrı konulmak üzere kira ilişkisinden doğan alacak davaları da dahil olmak üzere tüm uyuşmazlıkları konu olan davalar ile bu davalara karşı açılan davalar Sulh Hukuk Mahkemesinde" görüleceğinin düzenlendiği,Somut olayda, davacı kiraya verenin, davalı kiracı aleyhine ödenmeyen diğer hizmet (su) bedeli, elektrik tüketim bedeli, katı atık(çöp) bertaraf bedeline ilişkin düzenlenen 21.596,56 TL fatura bedelinin tahsiline ilişkin başlatılan icra takibine davalının itirazının iptalini talep ettiği, dosyaya taraflar arasında düzenlenen kira sözleşmesi sunulmamışsa da, taraf beyanlarından taraflar arasında
 01.11.2016 tarihinde işyeri kira sözleşmesi imzalandığının ve sözleşmenin feshedildiğinin sabit olduğu, davacı kiraya veren tarafından kira sözleşmesine istinaden davalı kiracı aleyhine fatura düzenlendiği ve bu fatura bedeline istinaden icra takibi başlatıldığı, bu şekilde uyuşmazlık konusunun, kira sözleşmesinden kaynaklanan itirazın iptali talebine ilişkin olduğu, Sulh Hukuk Mahkemesinin görevli olduğu, Mahkemece görevsizlik kararı verilmesi gerekirken davanın esası hakkında karar verilmesinin hatalı olduğu anlaşılmıştır.Dairemiz ilk derece mahkemesi kararını hem maddi olay, hem de hukuka uygunluk bakımından incelemeye tabi tutarak tespit edilen yargılama hatalarını bizzat düzeltmek amacıyla yapılan inceleme sonunda; duruşma yapılmasına gerek olmadığı, davaya bakma görevi kararı veren mahkemeye ait olmadığı halde yargılamaya devam edilerek esasa ilişkin karar verilmiş olması sebebiyle, mahkeme kararının yerinde olmadığı, istinaf sebebi yerinde olduğundan HMK 353/1-a/3-6 maddesi gereğince istinaf başvurusunun kabulüne karar vermek gerekmiştir.
@@ -96,6 +102,8 @@ DELİLLERİN DEĞERLENDİRİLMESİ VE GEREKÇE:Türkiye Cumhuriyeti Anayasası 1
 H Ü K Ü M :Yukarıda açıklanan nedenlerle,Davalının istinaf başvurusunun KABULÜNE,İlk derece mahkemesi kararının KALDIRILMASINA …
 
 ## İzmir BAM 14. HD 2021/977 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676730900)
 
 Dava, eser sözleşmesinden kaynaklanan sözleşmenin idare tarafından haksız feshedildiğinin tespiti, menfi zararın tahsili, teminat mektubunun iadesi davasıdır.
 
@@ -128,11 +136,15 @@ Bununla birlikte bilirkişi raporunda belirtilen davalının defterlerinde kayı
 
 ## İstanbul BAM 45. HD 2021/742 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/670633200)
+
 Davaya konu somut olayda, davacının hak ve alacakları belirlenmesinde ücret miktarının yukarıda belirtilen bilgiler nazara alınmak suretiyle araştırma yapılarak hesaplanması gerekmekle; davacının meslekte geçirdiği süre, işyerinde çalıştığı tarihler, meslek unvanı ve fiilen yaptığı iş bildirilerek emsal ücret araştırması yapılmalı ve elde edilecek veriler uyarınca bilirkişiden ek rapor alınarak karar verilmesi gerektiği anlaşılmakla, davacı vekilinin istinaf başvurusunun HMK'nın 353/1.a.6 bendi gereğince kabulü ile mahkeme kararının kaldırılmasına, dairemiz kararına uygun şekilde yargılama yapılmak ve yeniden bir karar verilmek üzere mahal mahkemesine iadesine karar verilerek aşağıdaki şekilde hüküm kurulmuştur.
 
 H Ü K Ü M : Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın istinaf başvurusunun KABULÜNE,2-Gebze Asliye Ticaret Mahkemesi'nin, 2015/375 Esas, 2018/371 Karar ve 27/04/2018 tarihli kararının HMK'nun 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2021/582 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649620200)
 
 Bu nedenlerle; mahkeme kararları tarafların iddia ve savunmalarının özetini, tarafların anlaştıkları ve anlaşamadıkları hususları, çekişmeli vakıalar hakkında toplanan delilleri, delillerin tartışılması ve değerlendirilmesini, sabit görülen vakıalarla bunlardan çıkarılan sonuç ve hukuki sebepleri mutlaka kapsamalıdır. Ayrıca gerekçede tarafların taleplerinin her biri hakkında değerlendirme yapılmalı, taleplerinin her biri hakkında ayrı ayrı bunların neden kabul edildiği veya edilmediği belirtilmelidir. Gerekçe sayesinde kararların doğru olup olmadığı denetlenebilir. 28/07/2020 tarih 31199 sayılı Resmi Gazete'de yayınlanan 7251 Sayılı Kanun ile değişik HMK.nın 3531-a-6 mad. uyarınca; Mahkemece, uyuşmazlığın çözümünde etkili olabilecek ölçüde önemli delillerin toplanmamış veya değerlendirilmemiş olması ya da talebin önemli bir kısmı hakkında karar verilmemesi halini de bu madde kapsamında değerlendirmek gerekecektir.
 Sonuç itibariyle, yukarıda sözü edilen hususlarda inceleme yapılarak bilirkişilerden ek rapor alınıp sonucuna göre hüküm kurulması gerekirken, eksik inceleme ile karar verildiği anlaşılmakla, davalı vekilinin istinaf başvurusunun kabulü ile ilk derece mahkemesi kararının HMK 353/1-a6 maddesi uyarınca kaldırılmasına yukarıda belirtildiği şekilde işlem yapılarak oluşacak sonuca göre karar verilmek üzere dosyanın mahkemesine gönderilmesine, Davacının istinaf başvurusunun verilen kararın sonucuna göre bu aşamada incelenmesine yer olmadığına dair karar verilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.
@@ -141,6 +153,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun K
 
 ## İstanbul BAM 15. HD 2021/529 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/646723100)
+
 Maddesi uyarınca ... ile birlikte davalı şirketi münferiden temsile yetkili ...ya yemin eda ettirilmesi, ... tarafından yemin edilmesi halinde gerekirse bilirkişi kurulundan ek rapor aldırılması, yemin edilmemesi halinde ise HMK'nın 229. maddesi gereğince işlem yapılarak, sonucuna uygun karar verilmesi gerekirken, davalı vekilinin yetkili ...'ya yemin ettirilmesi talebinin reddi ile davalı şirket yetkilisi ...'nın yemini eda etmekten kaçınmış ve yemin konusu vakıaları ikrar etmiş sayılmasına karar verilmesi isabetsiz olmuştur.
 
 …
@@ -148,6 +162,8 @@ Maddesi uyarınca ... ile birlikte davalı şirketi münferiden temsile yetkili 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Taraf vekillerinin istinaf başvurularının esasa ilişkin sebepler incelenmeksizin usul yönünden KABULÜNE,2-İstanbul Anadolu 5. Asliye Ticaret Mahkemesi'nin 10/10/2017 tarih, 2014/470 Esas, 2017/950 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 15. HD 2021/354 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642389800)
 
 Tespit akabinde hazırlanan bilirkişi raporunda, davacı tarafça tırlarla saha dışına çıkartılan hurdanın kamera kayıtları ile tespit edilen miktarı yer almaktadır. Raporlara göre, henüz yıkımı bitmemiş binalardan çıkan hurdanın da, davacı tarafça 371 adet kamyon ile dışarı taşındığı kayıt altına alındığı belirtilerek, davacı taşeron şirketin sahadan fazladan dışarı çıkarttığı hurda malzeme bedeli 6.937.550 TL olarak hesaplanmıştır. Tespit raporları ile mahkemece hükme esas alınan bilirkişi kurulu raporundaki yıkım miktarı ile moloz miktarı birbiri ile uyum göstermektedir.
 Mahkemece tespit ve bilirkişi kurul raporu hükme esas alınarak, yapılan hesaplamalar sonucu, davacı tarafça, davalı yana toplam 10.054.478,17 TL tutarlı hurda malzeme bedeline karşılık 1.200.000,00 TL ödeme yapıldığı, davacının, toplam 12.057,684 m3 işin hem yıkımını hem de taşınmasını, 3.749,795 m3 işin sadece yıkımını yaptığı, bu durumda davacının yaklaşık 13.932,58 m3 iş gerçekleştirebildiği, bu işin parasal tutarının 1.841.639,394 TL ve oranının ise %24,61 olduğu, davacının ödemesi gereken miktarın 893.005,63TL olarak hesaplanması karşısında davacının davalıya 306.994,37 TL fazla ödeme yapıtığının göründüğü ancak dosyada mevcut 3 şirket imzalı tespit raporuna göre, davacının sahadan sağladığı hurda malzeme bedelinin 6.937.550 TL olması nedeniyle davacı taşeron şirketin fazladan sahadan dışarı çıkarttığı hurda malzeme bedeli olan 6.937.550 TL'den, hem yıkımını hem de taşımasını yaptığı işin parasal tutarı olan 1.841.639,394 TL ile fazladan ödenen 306.994,37 TL 'nin mahsup edilmesi sonucu davacının davalıdan alacağının bulunmadığı sonucuna varılarak davanın reddine karar verilmiş ise de, sadece kamera görüntüsüne dayanılarak, iş sahasından giriş-çıkış yapan davalı taşeron
@@ -158,6 +174,8 @@ Açıklanan nedenlerle, mahkemece sadece kamyonların kamera görüntüleri ile 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istinaf başvurusunun KABULÜNE, 2-İstanbul 9. Asliye Ticaret Mahkemesi'nin 26/04/2018 tarih, 2015/852 Esas, 2018/314 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 40. HD 2020/3754 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/595937800)
 
 Mahkemece hükme dayanak yapılan 02/03/2016 tarihli bilirkişi kurulu ek raporunun yapılan incelemesinde, raporun, HMK'nın 279.maddesinde aranılan koşullara uygun olarak düzenlendiği, önceki raporları ile tarafların itirazlarının tartışıldığı ve değerlendirildiği, raporun, dosya kapsamına, olayın oluşuna uygun ve denetime elverişli olduğu anlaşıldığından, davalı vekilinin kusura yönelik istinaf iddia ve itirazı yerinde görülmemiştir.Davalı ... A.Ş.'nin faizin türüne ve başlangıç tarihine ilişkin istinaf iddia ve itirazı gelince: Davacı nezdinde kasko poliçesi ile sigortalı bulunan ... plakalı aracın ruhsat belgesinin yapılan incelemesinde, aracın hususi ve gerçek kişi adına kayıtlı olduğu ve ticari bir araç olmadığı anlaşılmıştır. Yine, davacı tarafça, davalı ....(Eski Ünvan ... A.Ş.)'ye dava öncesinde tazminatın ödenmesi için herhangi bir başvuruda bulunulduğu ispatlanamamıştır. Bu durumda davalı ... yönünden dava tarihinden itibaren yasal faize hükmedilmesi gerekirken, ödeme tarihinden itibaren avans faize hükmedilmesi doğru olmadığından, davalı vekilinin bu yöndeki istinaf iddia ve itirazı yerinde görülmüştür.Bu bağlamda, davalı ...(Eski Ünvan ....
 A.Ş.) vekilinin istinaf başvurusunun kabulüne, HMK'nın 353/1-b/2.maddesi gereğince, İlk Derece Mahkemesi karanının düzeltilerek esas hakkında yeniden hüküm oluşturulmasına karar verilmiştir.

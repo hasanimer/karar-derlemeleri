@@ -64,6 +64,8 @@ Anılan hüküm asıl borçluya yönelik olup, davacıya kat ihtarının tebliğ
 
 ## Ankara BAM 21. HD 2026/443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204344000)
+
 Davalılar vekili cevap dilekçesinde özetle; davacı yan tarafından dava konusu takibe dayanak gösterilen kredi sözleşmesinin dava dosyasına sunulmadığını, davalılardan ... ...'ın sözleşmeyi şirket yetkilisi mi yoksa kefil olarak mı imzaladığının ya da imzasının bulunup bulunmadığının incelenmediğini, davacının dava konusu ettiği alacağın likit olmadığını, davacı yanın vadesi gelmemiş borçlar için çok fahiş faiz oranları üzerinden icra takibi başlattığını, taraflar arasında imzalanan sözleşmede yer alan temerrüt maddesindeki hükümlerin mutlak butlanla batıl olduğunu ve yok hükmünde olduğunu bildirerek, davanın reddine, davalılar lehine %20'den az olmamak üzere kötüniyet tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
 …
@@ -90,6 +92,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## Sakarya BAM 7. HD 2026/439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198015400)
+
 İlk derece mahkemesince talebin ... yönünden reddine, diğer borçlu yönünden ise kabulüne karar verilmiştir.
 
 …
@@ -111,6 +115,8 @@ HMK'nın 359/3 maddesi uyarınca; dosya kapsamındaki yazı, belge ve bilgilere,
 Karşı taraf ... vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun HMK'nın 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2026/352 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199079800)
 
 Davacı vekili dava dilekçesinde özetle; davalı borçlu .... Ltd. Şti ile müvekkili banka arasında akdedilen Genel Kredi Sözleşmesini, davalı borçlular ..., ... ve ...'nın müşterek borçlu müteselsil kefil sıfatı ile imzaladıklarını, müvekkili banka tarafından kullandırılan kredinin geri ödenmemesi üzerine, Üsküdar 6.
 
@@ -139,6 +145,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun e
 
 ## Ankara BAM 21. HD 2026/310 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203396200)
+
 Davalı vekili cevap dilekçesinde özetle; müvekkili ile ... İnş.
 
 …
@@ -162,6 +170,8 @@ Davalı banka, dava konusu Ankara 2. İcra Müdürlüğünün 2015/15759 sayıl�
 Ankara 5. Asliye Ticaret Mahkemesi'nin 03/11/2022 tarih ve 2019/726 Esas 2022/658 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2026/281 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199029200)
 
 Mahkemece, borçlular ... ve ... ... AŞ vekilinin ihtiyati hacze itirazı üzerine, ihtiyati haciz kararının dayanak yapıldığı icra takibine ihtiyati hacze itiraz edenler vekilince 09/09/2025 tarihinde itiraz edildiği, itiraz üzerine takibin durduğu, itiraz dilekçesinin alacaklıya 17/09/2025 tarihinde tebliğ edildiği, İİK'nın 264/2 maddesi gereğince takibin durduğunu tebligatla öğrenen alacaklı vekilinin tebliğ tarihinden itibaren yedi günlük dava açma süresi içinde dava açmadığı, bu şekilde İİK'nın 264/2 maddesi gereğince ihtiyati haciz kararının hükümsüz kaldığı belirtilerek itirazın kabulü ile ihtiyati haczin kaldırılmasına karar verilmiştir.
 
@@ -188,6 +198,8 @@ sebeple muaccel olmayan bir borç sebebiyle de müvekkilinin temerrüde düşür
 Dosyadaki belgelere, mevcut delil durumuna, kararın dayandığı delillerle belirtilen gerekçelere, davacı banka tarafından hesap kat ihtarının tebliğ edilerek davalıların usulünce temerrüde düşürülmesine, talep edilen borç miktarının müteselsil kefillerin kefalet limitlerinin altında olduğuna, mükerrer tahsilat/takip söz konusu olmayıp alacak likit olduğundan toplam borç miktarı üzerinden icra inkar tazminatına hükmedilmesinde yanlışlık bulunmamasına göre, ilk derece mahkemesi karar ve gerekçesinin usul ve yasaya uygun olduğu, kanunun olaya uygulanmasında hata edilmediği, ihtilafın doğru tanımlandığı anlaşmakla; davalılar vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi uyarınca esastan reddine karar vermek gerekmiş, aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 43. HD 2026/198 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191637300)
 
 Maddesi gereği ifa yeri, alacaklının ödeme zamanındaki yerleşim yeri olup, 6100 sayılı HMK 10. Maddesi gereği de sözleşmeden doğan davalarda sözleşmenin ifa yeri mahkemesi de yetkilidir . Somut olayda ihtiyati haciz talep eden banka tarafından Sakarya Ticari şubesi ile ... arasında imzalanan 26.10.2023 tarihli genel kredi sözleşmesine istinaden kredi kullandırıldığı, ...'un 26.10.2023 tarihli genel kredi sözleşmesini müteselsil kefil sıfatıyla imzaladığı, davacı bankanın merkezinin Ümraniye olmasına göre genel kredi sözleşmesine dayalı ihtiyati haciz talebinde yetkili mahkemenin İstanbul Anadolu Adliyesi Asliye Ticaret Mahkemeleri olduğu anlaşılmakla ilk derece mahkemesince yetki itirazının reddine karar verilmesinde bir isabetsizlik görülmemiştir.Türk Borçlar Kanunu(TBK)'nun 586/1. Maddesinde; Kefilin, müteselsil kefil sıfatıyla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girmeyi kabul etmişse alacaklı, borçluyu takip etmeden veya taşınmaz rehnini paraya çevirmeden kefili takip edebileceği, ancak, bunun için borçlunun, ifada gecikmesi ve ihtarın sonuçsuz kalması veya açıkça ödeme güçsüzlüğü içinde olmasının gerektiği düzenlenmiştir.
 İİK.'nın 45. maddesine göre, rehinle temin edilmiş bir alacağın borçlusu iflâsa tabi şahıslardan olsa bile alacaklı yalnız rehnin paraya çevrilmesi yolu ile takip yapabilir. Ancak rehinin tutarı borcu ödemeye yetmezse alacaklı kalan alacağını iflâs veya haciz yolu ile takip edebilir. Anılan hüküm, asıl borçlu ile ilgili olarak düzenlenmiş olup, alacağı rehinle temin edilen bir kimsenin “rehni veren” hakkında doğrudan doğruya genel haciz yolu ile takibe geçmesini önlemekte ve rehinle temin edilmiş bir alacağın borçlusu iflasa tâbi şahıslardan olsa bile, alacaklının yalnız rehnin paraya çevrilmesi yoluyla takip yapabileceğini düzenlemektedir. Buna göre, İİK'nun 45. maddesi asıl borçlu için getirilmiş bir kural olup, müteselsil kefiller hakkında uygulanmaz. Rehin, müteselsil kefilin, kendi kefaletinin teminatı olarak verilmişse, müteselsil kefil asıl borçlu konumuna geleceğinden İİK. 45. maddesi artık müteselsil kefil hakkında da uygulama alanı bulacaktır.

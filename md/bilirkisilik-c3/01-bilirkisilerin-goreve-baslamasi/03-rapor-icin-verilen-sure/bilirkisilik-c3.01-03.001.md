@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2021/2144 E., 2024/3398 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114541500)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -35,6 +37,8 @@ Davanın reddine ilişkin Adıyaman İdare Mahkemesi kararına yönelik olarak y
 
 ## Danıştay 6. D. 2020/5031 E., 2024/1635 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116135500)
+
 İdare Mahkemesince yerinde yaptırılacak keşif ve bilirkişi incelemesinin icrası amacıyla bilirkişi ücreti ile birlikte keşif harcının verilen süre içerisinde yatırılması gerektiğinin davacıya bildirildiği, ancak davacı tarafından 18/10/2018 havale tarihli dilekçede keşif harcı ile bilirkişi ücretinin yatırılamayacağının belirtilmesi üzerinde İdare Mahkemesince keşif ve bilirkişi incelemesi yapılmadan karar verildiği görülmektedir.
 
 …
@@ -42,6 +46,8 @@ Davanın reddine ilişkin Adıyaman İdare Mahkemesi kararına yönelik olarak y
 ... Bölge İdare Mahkemesi ... İdari Dava Dairesince verilen ... tarih ve E:..., K:... sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 8. D. 2020/7032 E., 2023/5438 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031877500)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararı ile; davacı tarafından "…" isimli eserinde intihal yaparak etik ihlalinde bulunduğu yönünde … Gazetesi'nin 05/01/2017 tarihli haberi üzerine, Pamukkale Üniversitesi'nin … tarih ve … sayılı işlemi ile davacı hakkında inceleme ve soruşturma başlatıldığı, söz konusu eserde etik ihlali yapılıp yapılmadığı hususunda Karadeniz Teknik Üniversitesi Beden Eğitim ve Spor Yükseokulu öğretim üyesi Dr. H.
 
@@ -55,6 +61,8 @@ Bu itibarla, idari yargıda hakim olan ve 2577 sayılı Kanun'un 20. maddesinde 
 
 ## Danıştay 2. D. 2021/12320 E., 2023/1855 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970800400)
+
 İlk Derece Mahkemesi Kararının Özeti : Danıştay Onuncu Dairesinin karar düzeltme aşamasında verdiği 19/02/2018 günlü, E:2016/12385, K:2018/665 sayılı bozma kararına uyularak verilen ...
 İdare Mahkemesinin temyize konu kararıyla; davacının dava konusu taşınmazın üzerine müteahhit olarak dört katlı bina yaptığı, binayı oluşturan daire ve işyerlerinin yüzde altmışının davacıya ait olduğunun gerek kat karşılığı inşaat sözleşmesinden gerekse de davalı idarenin mahallinde yaptığı tespitlerden ve dosyadaki diğer belge ve bilgilerden anlaşıldığı, bu çerçevede davacının fuzulen işgalci olduğu ve hissesi oranında ecrimisil bedelinden sorumlu olacağı, davacı hernekadar 20/04/2009 tarihli ecrimisil ihbarnamesine itiraz dilekçesinde katlarda bulunan kendisine ait daireleri sattığını bu nedenle de kendisine ait olmayan dairelerin kullanılmasından dolayı ecrimisil ödemekle yükümlü tutulamayacağını ifade etmişse de; davacının dava konusu taşınmaz üzerine bina yaparak işgali gerçekleştirmesi ve daireleri daha sonra satılmış ise de işgal nedeniyle ekonomik menfaat elde etmesinden dolayı hissesi oranında ecrimisil borcundan dolayı sorumlu olacağı; öte yandan, davalı idare tarafından 28/04/2014 tarihli dilekçe ekinde sunulan belgelerden ecrimisil bedelinin 6009 sayılı Kanun çerçevesinde tespit tarihinden geriye doğru beş yıllık dönem için tekrar hesaplanarak 13/04/2011 tarihli kıymet
 takdir kararının düzenlendiği ve tahsil edilmesi gereken ecrimisil bedelinin 25/12/2003-24/12/2008 dönem için 16.972,05 TL olarak Kocasinan Vergi Dairesi Müdürlüğüne bildirildiği;
@@ -67,6 +75,8 @@ konusuz kaldığı; diğer taraftan, davacının dava konusu taşınmazın üzer
 
 ## Danıştay 2. D. 2021/817 E., 2022/6414 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933537700)
+
 İlk Derece Mahkemesi Kararının Özeti : Danıştay (Kapatılan) Onyedinci Dairesinin 23/02/2015 günlü, E:2015/747, K:2015/125 sayılı bozma kararına uyularak verilen ...
 İdare Mahkemesinin temyize konu kararıyla; yeniden keşif ve bilirkişi incelemesi kararı alınmış ise de davacının keşif ve bilirkişi incelemesi masraflarını yatırması için verilen sürede keşif ve bilirkişi masraflarının yatırılmadığından yeniden keşif ve bilirkişi incelemesi yapılmasına imkan bulunmadığından bir önceki bilirkişi raporundaki tespitler esas alınarak ve Danıştayın bozma gerekçeleri de gözönünde bulundurularak uyuşmazlığın çözülmeye çalışıldığı, söz konusu bilirkişi raporunda "taşınmazın, Gaziosmanpaşa ilçesinde, ilçe merkezine ve ana arterlere yakın bir konumda bulunduğu, ticari sirkülasyonunun orta seviyede olduğu, çevrede yapılan araştırmalarda 2009 yılı normal daire kiralarının 450-700-TL civarında olduğu, belirtilen hususlarla birlikte taşınmazın konumu, yüzölçümü, bulunduğu yer, arsa olarak kiralanabilme durumu ve getirebileceği kira değeri, emsal ecrimisil değerleri ile ecrimisil tespitine artı eksi yönde diğer veriler birlikte değerlendirilerek, işgalli arsa nitelikli 136,00 m² alanlı taşınmazın 2009 yılı arsa ecrimisil bedelinin 1.800,00 (aylık 150,00-TL, 1 m²'sinin ecrimisil bedeli 13,24-TL/m²) olarak belirlendiği, bu değerler baz olarak alınmak ve TÜİK-ÜFE
 artış oranlarından yararlanmak suretiyle, işgalli taşınmaz için ecrimisil talep edilen 01/01/2004-03/03/2009 tarihleri arasında 7.284,46-TL ecrimisil getirisi olabilceği kanaatine varıldığı''nın belirtildiği, ancak rapor hazırlayan bilirkişilerin taşınmaz ile aynı/benzer nitelikteki diğer taşınmazların emsal kira bedellerini dikkate almadıkları anlaşıldığından ve nitekim Danıştayın bozma kararında da bu hususa vurgu yapıldığından mahkemece yeniden bilirkişi incelemesi yapılmak ve emsal kira bedelleri de dikkate alınmak suretiyle yeniden bir hesaplama yoluna gidilmesinin daha isabetli olacağı düşünüldüğünden, mezkur bilirkişi raporuna itibar edilmediği, ne varki davacı, bilirkişi ücreti yatırmadığından yeniden keşif ve bilirkişi incelemesi yapılmasına da imkan bulunmadığından emsal kira bedellerine göre ecrimisil hesaplanmasının işin mahiyetine daha uygun olacağı kanaatine varılmış olup taşınmazın bulunduğu civardaki ortalama 450-700-TL civarındaki emsal kira bedelleri ile mukayese edildiğinde davalı idarece takdir edilen ecrimisilde mevzuata aykırılık bulunmadığı gerekçesiyle , davanın reddine hükmedilmiştir.
@@ -76,6 +86,8 @@ artış oranlarından yararlanmak suretiyle, işgalli taşınmaz için ecrimisil
 2\. ... İdare Mahkemesince verilen … günlü, E:…, K:… sayılı kararın ONANMASINA …
 
 ## Danıştay 10. D. 2016/1068 E., 2021/840 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/673748200)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; … İş Mahkemesi tarafından 30/12/2011 tarihinde bilirkişi olarak görevlendirilen davacı hakkında tarafına teslim edilen dosyaların bilirkişi raporlarını süresinde vermediğinden bahisle açılan ceza davası sonucunda … Asliye Ceza Mahkemesi'nin … tarih ve E:…, K:… sayılı kararıyla davacının ihmal suretiyle görevi kötüye kullanmak eylemini işlediğine karar verildiği dikkate alındığında; davacının "6 ay süreyle bilirkişilik görevini yapmaktan yasaklanmasına" ilişkin dava konusu işlemde hukuka aykırılık bulunmadığı gerekçesiyle dava reddedilmiştir.
 
@@ -103,6 +115,8 @@ Davanın reddine ilişkin temyize konu … İdare Mahkemesinin … tarih ve E:�
 
 ## Danıştay 11. D. 1997/5035 E., 1998/3169 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17475100)
+
 Vergi Mahkemesince, 23.6.1997 tarihli ara kararıyla tüm defter ve belgelerin davacıdan istenmesine rağmen inceleme elemanına ibraz edilmeyen satış hasılat faturalarının mahkemeye de ibraz edilmediği, ayrıca 26.9.1997 tarihli ara kararıyla davacının defter ve belgeleri üzerinden bilirkişi incelemesi yaptırılmasına karar verildiği, davacıya verilen süre içinde bilirkişi avansının Mahkeme veznesine yatırılmadığı, bu itibarla iddiasını ispat edici belgeleri Mahkemeye de ibraz etmeyen ayrıca bilirkişi ücretini yatırmayan davacının ileri sürdüğü iddiaların kabulüne imkan olmadığı cihetle 213 sayılı kanunun 30/4. maddesine istinaden yapılan tarhiyatta yasal isabetsizlik bulunmadığına karar verilmişse de;
 
 Dosyanın incelenmesinden, Mahkemece 23.6.1997 ve 26.9.1997 tarihli ara kararlarıyla davacıdan bilirkişi ücreti ile defter ve belgelerinin istendiği, defter ve belgelerin ibraz edildiği, bilirkişi ücretinin ise süresinde yatırılmadığı anlaşılmıştır. Bu durumda Hukuk Usulü Muhakemeleri Kanununun 415. maddesi uyarınca bilirkişi ücretinin ilerde haksız çıkardan alınmak üzere Devlet Hazinesinden (davalı idareden) karşılanması suretiyle Vergi Mahkemesince bilirkişi incelemesi yaptırılması ve inceleme sonucuna göre bir karar verilmesi gerekirken, salt davacının bilirkişi ücretini yatırmadığı gerekçesiyle davanın reddinde isabet görülmemiştir.
@@ -112,6 +126,8 @@ Dosyanın incelenmesinden, Mahkemece 23.6.1997 ve 26.9.1997 tarihli ara kararlar
 Açıklanan nedenlerle; temyiz isteminin kabulü ile ... Vergi Mahkemesinin … gün ve E:..., K:... sayılı kararının bozulmasına 6.10.1998 gününde oybirliği ile karar verildi.
 
 ## Yargıtay HGK 2022/889 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790216500)
 
 4\.
 
@@ -128,6 +144,8 @@ Hemen belirtilmelidir ki, dava konusu temliklerin muris muvazaası ile illetli o
 Davacılar vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerle 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/1605 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729474000)
 
 4\.
 
@@ -178,6 +196,8 @@ Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabul�
 
 ## Yargıtay 10. HD 2025/7439 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156870100)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine dair karar verilmiştir.
 
 …
@@ -191,6 +211,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının, temyiz nedenlerine göre ONANMA
 …
 
 ## Yargıtay 3. HD 2025/57 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1121146300)
 
 Davacı vekili; davacının, davalıların murisi Faik ile ticari ilişkilerde bulunduğunu, İstanbul Silivri 1077 Ada 5 Parselde kayıtlı bulunan alışveriş projesinin kaba inşaatı ve zemin kazı sisteminin yapımından doğan iş ile ilgili olarak davalıların murisine faturaları teslim ettiğini, murisin 2009 senesinde vefat ettiğini, söz konusu borcun ödenmemesi üzerine başlattıkları icra takibine ise davalılar tarafından itiraz edildiğini, davalılardan İsmail tarafından faturaların ödendiği iddiasında bulunulduğu halde, ödeme belgesi sunulmadığını ileri sürerek; takip dosyasında 827.536,95 TL anapara ve takip öncesi işlemiş 770.000,00 TL faiz olmak üzere toplam 1.597.536,95 TL yönünden borçluların itirazının iptaline, davalılar aleyhine icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -212,6 +234,8 @@ Taraflar, dinlenmesini istedikleri tanık ve bilirkişinin veya yapılmasını i
 
 ## Yargıtay 4. HD 2024/6386 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108411000)
+
 Davacılar vekili dava dilekçesinde; 20.04.2020 tarihinde davacıların yaya konumunda bulunan desteğine davalı nezdinde ZMSS poliçesi olan aracın çarpması sonucu oluşan trafik kazasında davacıların desteğinin vefat ettiğini, kazaya başka araçların da karıştığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla belirsiz alacak olarak davacılardan her biri için şimdilik 5.000,00 TL olmak üzere tolam 10.000,00 TL destekten yoksun kalma tazminatının davalıya başvuru tarihinden itibaren işleyecek faiziyle birlikte müşterek ve müteselsil sorumluluk ilkeleri uyarınca davalıdan tahsiline karar verilmesini talep etmiş, talep artırım dilekçesi ile taleplerini davacı ... için 60.241,00 TL’ye, ... için 47.505,00 TL’ye yükseltmiştir.
 
 …
@@ -228,6 +252,8 @@ Değerlendirme bölümünün (1) numaralı bendinde açıklanan sebeplerle davac
 
 ## Yargıtay 4. HD 2022/13598 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888265600)
+
 Dosya kapsamından; bozma öncesi, 22/11/2017 tarihli maluliyet raporunda, davacının kaza nedeniyle oluşan maluliyetinin % 25 olarak belirlendiği ve tazminat hesaplamasının da bu oran üzerinden yapıldığı, Dairemizin 01/12/2021 tarih ve 2021/6772 Esas ve 2021/9565 Karar sayılı ilamı ile olay tarihi itibariyle yürürlükte bulunan 30/03/2013 tarihli Özürlülük Ölçütü, Sınıflandırması ve Özürlülere Verilecek Sağlık Kurulu Raporları Hakkında Yönetmelik ölçülerine göre maluliyet raporu alınması gerektiğinden bahisle kararın bozulduğu, bozma sonrası olay tarihindeki yönetmeliğe göre davacının maluliyet oranının %10 olarak belirlendiği; İtiraz Hakem Heyeti tarafından, davalı tarafa bu yeni oran üzerinden alınacak hesap bilirkişi ücretinin yatırılması için süre verildiği ve verilen süre içerisinde ücretin yatırılmadığı gerekçesi ile davalının bilirkişi delilinden vazgeçmiş sayılmasına karar verildiği anlaşılmıştır.
 
 Somut olayda; bilirkişi ücretinin ileride haksız çıkan taraftan karşılanmak üzere davacı tarafından yatırılması gerektiği, bu ücretin yatırılması konusunda davalıya süre verilmesinin doğru olmadığı, ayrıca daha önce %25 maluliyet oranına göre hesap raporu alınmış olduğu, %10 maluliyet oranına göre bu rapordaki hesaplamanın oranlanmasının mümkün olduğu anlaşılmakla, davalının bilirkişi delilinden vazgeçmiş sayılmasına dair yazılı şekilde karar verilmesi doğru görülmemiş ve bozmayı gerektirmiştir.
@@ -235,6 +261,8 @@ Somut olayda; bilirkişi ücretinin ileride haksız çıkan taraftan karşılanm
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 22. HD 2019/19483 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564335200)
 
 Davacı vekili, davacının davalıya ait mağazalarda müdür olarak görev yaptığını belirterek çalışma süresinde ödenmediğini iddia ettiği fazla mesai, ulusal bayram genel tatil ve hafta tatili ücret alacaklarının davalıdan tahsilini talep etmiştir.
 
@@ -252,6 +280,8 @@ SONUÇ: Temyiz olunan kararın, yukarıda yazılı sebeplerden dolayı BOZULMASI
 
 ## Yargıtay 5. CD 2019/2552 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/489681500)
+
 Dosya kapsamına göre; 6100 sayılı Hukuk Muhakemeleri Kanununun 274/1. maddesinde, "Bilirkişi raporunun hazırlanması için verilecek süre üç ayı geçemez. Bilirkişinin talebi üzerine, kendisini görevlendiren mahkeme gerekçesini göstererek, süreyi üç ayı geçmemek üzere uzatabilir" şeklinde düzenleme bulunduğu, somut olayda, şüphelinin, müştekinin taraf olduğu ....1. Asliye Ticaret Mahkemesinin 2015/768 esas sayılı dosyasında bilirkişi olarak görevlendirildiği ve raporunu 1 ay içinde sunmak üzere 29/02/2016 tarihinde anılan mahkeme dosyasını teslim almasını müteakip herhangi bir mazeret sunmaksızın ve süre uzatımı talebinde bulunmaksızın mahkemesince kendisine tanınan yasal süreyi aşmak suretiyle yaklaşık 9 ay sonra 17/11/2016 tarihinde raporunu sunduğu, geçen süre zarfında ....1.
 Asliye Ticaret Mahkemesince yapılan yargılama sürüncemede kalmakla müşteki yönünden mağduriyetin oluştuğu anlaşılmakla, görevi kötüye kullanma suçundan kamu davasının açılmasına yeterli delil ve şüphenin bulunduğu gözetilmeksizin, itirazın kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmediğinden bahisle 5271 sayılı Ceza Muhakemesi Kanununun 309. maddesi uyarınca bozulması lüzumu Yüksek Adalet Bakanlığı Ceza İşleri Genel Müdürlüğü ifadeli 17/12/2018 gün ve 94660652-105-35-13657-2018-Kyb sayılı Kanun yararına bozmaya atfen Yargıtay C.Başsavcılığından tebliğname ile Daireye ihbar ve dava evrakı ile birlikte tevdi kılınmakla gereği düşünüldü:
 
@@ -260,6 +290,8 @@ Asliye Ticaret Mahkemesince yapılan yargılama sürüncemede kalmakla müşteki
 Kanun yararına bozma istemine dayanan ihbarname münderecatı yerinde görüldüğünden talebin kabulü ile ....2. Sulh Ceza Hakimliğince verilen 29/03/2018 tarihli ve 2018/1987 Değişik iş sayılı Kararın CMK'nın 309. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/12145 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479847200)
 
 Davacı banka vekili, ... Tüketici Hakem Heyeti'nin 03.01.2014 tarih 176 sayılı kararı ile kullanılan ... nedeniyle davalı tüketiciden tahsil edilen 525,00 TL'nin iadesine hükmettiğini, kararın hatalı olduğunu, zira, davalı tüketiciden sadece 315,00 TL masraf adı altında tahsilat yapıldığını ileri sürerek; anılan hakem heyeti kararının 210,00 TL'lik kısmı yönünden iptaline karar verilmesini istemiştir.
 
@@ -274,6 +306,8 @@ Somut olayda, mahkemece 20.09.2016 tarihli tensip tutanağı ile toplam 405,00 T
 SONUÇ: Yukarıda belirtilen nedenlerle Yargıtay Cumhuriyet Başsavcılığı'nın kanun yararına temyiz talebinin kabulü ile ... 12.Tüketici Mahkemesi'nin 12.06.2017 tarih 2014/2123 Esas, 2017/364 Karar sayılı kararının sonuca etkili olmamak üzere KANUN YARARINA BOZULMASINA …
 
 ## Yargıtay 22. HD 2018/10735 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/426582500)
 
 Davacı vekili, müvekkilinin 01.05.1999-31.05.2011 tarihleri arası dava dışı devreden işveren ... ve davalı devralan şirket nezdinde şantiye şefi ve iş makinası operatörü olarak çalıştığını, iş sözleşmesinin davalı işverence haklı neden olmaksızın feshedildiğini belirterek kıdem tazminatı, ihbar tazminatı, hafta tatili çalışması alacağı, fazla mesai alacağı, yıllık izin alacağı ve genel tatil alacaklarının davalıdan tahsilini talep etmiştir
 

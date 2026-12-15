@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2008/10689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/887258900)
+
 Mahkemece, davacının kefil aleyhine 2 ayrı icra takibi yürüttüğü, asıl borçluların borçları ile ilgili olarak ipotek bulunduğu belirtilerek İİK’ nun 257.maddesi koşullarının oluşmadığı gerekçesiyle ihtiyati haciz isteminin reddine karar verilmiştir.
 
 …
@@ -32,9 +34,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2007/1371 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892337600)
+
 Yargıtay ilamında belirtilen gerektirici sebeplere ve özellikle Finansal Kiralama Sözleşmesi’nin dört yıllık olup sürenin 2000 yılında bitmesine, sözleşmenin sona ermesinden üç yıl sonra ve borçlu ve kefillerin verdiği teminatlarında iade edildikten sonra sigorta prim borcu nedeniyle davalı kefiller aleyhine takibe geçilmesinin M.K.nun 2. maddesine aykırılık teşkil etmesine göre, Hukuk Usulü Muhakemeleri Kanununun 440.maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin REDDİNE, 1.90.-YTL harç ve takdiren 160.00.-YTL. para cezasının karar düzeltme isteyenden alınarak Hazineye gelir kaydedilmesine, 16.02.2007 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 13. HD 2006/15102 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/844923500)
 
 Davacı, davalılardan ... ...’a taksitli ... kredisi sözleşmesi uyarınca kredi kullandırdığını, diğer davalıların kefil olduğunu, alacağın ödenmemesi üzerine yaptığı icra takibine itiraz edildiğini ileri sürerek, itirazın iptaline %40 tazminata karar verilmesini istemiştir.
 

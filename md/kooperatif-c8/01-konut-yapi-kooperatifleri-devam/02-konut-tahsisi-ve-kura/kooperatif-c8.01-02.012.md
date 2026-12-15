@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2010/3098 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015147000)
+
 Davacı vekili, müvekkilinin davalı kooperatifin ortağı olduğunu, ortaklık vecibelerinin tamamını yerine getirdiğini, hatta çalışabilmesi için 04.06.1997 tarihinde minibüs aldığını, davalının hatta çalışılması için gerekli şartları sağlayamadığından taksitle alınan aracı 10.12.1997 tarihinde satmak zorunda kaldığını, ortaklar arasında ayrım yapan davalının müvekkilini zarara uğrattığını, hem aracı satması hem de gelir elde etmesini önlediğini ileri sürerek ve ıslah isteminde bulunarak, 153.193.00 TL maddi tazminatın avans faiziyle tahsiline ve hatta çalışmasının sağlanmasına karar verilmesini talep ve dava etmiştir.
 
 Davalı temsilcisi, davacının ortak olarak alındığını, başvuruya rağmen belediye tarafından ruhsat verilmediğini, adına tahsis edilen hattın çalıştırılamadığını, kendisine ruhsat çıkarılıncaya kadar iş verildiğini, aracını sattığını, ortaklık sıfatını kaybettiğini, daha sonra faaliyetini sona erdirdiğini savunarak, davanın reddini istemiştir.
@@ -41,6 +43,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının
 
 ## Yargıtay 20. HD 2009/6235 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892854000)
+
 Davacı ... Yönetimi 21.02.2004 tarihli dilekçesiyle, davaya konu ... Köyü 947 sayılı parselin ayrıldığı, ...
 
 …
@@ -51,6 +55,8 @@ Kaynak imzalı 22.01.1988 tarih ve 2896 sayılı yazısı ile diğer 6 parça ta
 Hukuk Dairesinin 06.12.2005 günlü ve 2005/10368-14767 sayılı kararıyla onandığı, Karar düzeltme isteminin de ; Aynı Dairenin 23.06.2006 gün ve 2006/6846-9164 sayılı kararı ile red edildikten sonra kesinleştiği, şu hale göre çekişmeli parselin (D) ile gösterilen bölümünün ... Devlet Ormanı olarak sınırlandırılmasına ilişkin işlemin, sözü edilen Asliye 1. Hukuk Mahkemesinin, tarafları için kesin hüküm oluşturan kararı ile birlikte kesinleştiği belirlenip gözetilerek Orman Yönetiminin (D) ile gösterilen 17552 m2 yüzölçümündeki bu bölüme ilişkin davasının kabulüne (A) ile gösterilen 878 m2 ve ( C ) ile gösterilen 2650 m2 bölümüne ilişkin davasını ise reddine karar verilmesinde isabetsizlik bulunmadığından, davacı ... Yönetimi, davalılar ... ve ... ... ile ...
 
 ## Yargıtay 15. HD 2009/4384 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855966500)
 
 Dava, eser sözleşmesinden kaynaklanmış olup, iş bedeli alacağının tahsili istemine ilişkindir.
 
@@ -66,6 +72,8 @@ SONUÇ: Yukarıda (1.) bendde yazılı nedenlerle davalının diğer temyiz itir
 
 ## Yargıtay 16. HD 2009/3679 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867091800)
+
 Davacı vekili, müvekkili kooperatifin önceki yönetimi tarafından usul ve yasaya aykırı olarak alınan yönetim kurulu kararları ile davalıların kooperatife üye yapıldığını ileri sürerek, davalıların üyeliklerine ilişkin yönetim kurulu kararların iptalini, davalıların üye olmadıklarının tespitini, taşınmazlara el atmanın önlenmesini, kooperatife teslimini ve haksız kullanım nedeniyle belirlenen ecri misil miktarının temerrüt faiziyle davalılardan tahsilini talep ve dava etmiştir. Davalı ... vekili, müvekkilinin usulüne uygun olarak kooperatif üyesi olduğunu, üyeliğinin devam ettiğini ve kooperatif ile aralarındaki işlemlerin yasal olduğunu savunmuştur. Davalı ... , kendisine başka ödeme yapılmayacağının bildirildiğini, diğer masraflar için ödemeler yaptığını savunmuştur.
 
 …
@@ -78,6 +86,8 @@ Ayrıca bu karar ile, davalının artık kooperatif üyesi olmadığı, dolayıs
 
 ## Yargıtay 16. HD 2009/3414 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861718800)
+
 Davacı vekili, asıl ve birleşen davada, dairenin davalı kooperatifin üyeliğinden ihraç edildikten sonra mahkeme kararı ile geri dönmesine rağmen dairesinin davalı...’e tahsis edildiğini ve kendisine daire tahsis edilmediğini ileri sürerek, davalı...’ün tahliyesi ile dairesinin müvekkiline tahsisini ve toplam 7.000-YTL ecrimisilin tahsilini; bu mümkün olmadığı takdirde dairenin rayiç bedelinin tahsilini talep ve dava etmiştir. Davalı kooperatif vekili, davanın reddini istemiş, diğer davalı vekili davanın yerinde olmadığını ve dairenin müvekkiline tahsisli olduğunu ve önceki işlemlerin kendilerini bağlamayacağını savunmuştur.
 
 …
@@ -89,9 +99,13 @@ Asıl ve birleşen dava, kooperatif üyeliğine dayalı dairenin tahsisi ve buna
 
 ## Yargıtay 14. HD 2009/3178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/845281900)
+
 Arsa sahipleri ile kooperatif arasında düzenlenen 08.08.1995 günlü "gayrimenkul satış vaadi ile inşaat sözleşmesi" hükümleri gereği devrettikleri arsa paylarının 1/026'ya isabet eden miktarınca bağımsız bölüm kazanacakları da sözleşmede vurgulanan diğer bir husustur. Sözleşmenin 10/c maddesinde ise arsa sahiplerine verilecek bölümlerin kura da isabet edecekleri şart kılınmıştır. Bu cümleden olarak davaya konu edilen bağımsız bölümlerin tarafların müşterek murisi olan arsa sahiplerinden ...'e isabet ettiği 22.03.2004 gün ve 31 numaralı Saygınkent Konut Yapı Kooperatifi onaylı belge ile de bildirilmiştir.
 
 ## Yargıtay 14. HD 2008/15886 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856254700)
 
 Davacı S.S Gölbaşı Çiftlikevleri Konut Yapı Kooperatifi, davalı S.S.Haraççı Konut Yapı Kooperatifi Birliğine üye olan kooperatiflere dağıtımı yapılmak üzere arsa ofisi aracılığı ile diğer davalı ... adına kayıtlı olan dava konusu taşınmazların adına tahsisinin yapıldığını, edimlerini yerine getirdiğini belirterek tapu kayıtlarının iptali ile adına tescili isteğinde bulunmuştur.
 
@@ -111,11 +125,15 @@ SONUÇ:Davalıların temyiz itirazlarının yukarıda 1. bentte yazılı nedenle
 
 ## Yargıtay 12. HD 2008/11968 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/70876800)
+
 Haciz tarihinde taşınmaz, kooperatif adına kayıtlıdır. Alacaklının asıl borçlu kooperatif hakkında takip yaptığı ve o tarihte kooperatif adına kayıtlı olan taşınmaz üzerine haciz uygulattığı anlaşılmaktadır. Şikayete konu bağımsız bölümün kooperatif yönetim kurulunun kararıyla şikayetçi adına tahsis edilmesi anlaşmazlığın çözümünde haciz tarihi esas alınacağından sonucu etkilemez. Bu durumda şikayetin reddine karar vermek gerekirken kabulü ile haczin kaldırılması isabetsizdir …
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2008/10883 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/837462100)
 
 Davacı, 1980 yılında Mülga ... Belediyesi tarafından ihaleye çıkarılan taşınmazı 80.000 TL bedelle satın alıp, bedelini ödediğini, ancak taşınmazın davalı ... Belediyesince dava dışı kooperatife tahsis edilmesi nedeniyle adına tescil ettiremediğini, akabinde kendisine başka bir taşınmazın tahsis edilmesi için Büyükşehir Belediyesi tarafından davalı ...
 
@@ -132,6 +150,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle; davacının temyiz
 
 ## Yargıtay 14. HD 2008/4187 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848436100)
+
 Davalı iyi niyetli malik olduğunu, davanın reddini savunmuştur.
 
 …
@@ -144,6 +164,8 @@ Az yukarıda sözü edildiği üzere, 12 numaralı bağımsız bölüm dava dı�
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 14. HD 2007/2542 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/852113300)
 
 Mahkemece çekişme konusu A-8 Blok 2 numaralı bağımsız bölüme davalının elatmasının önlenmesine ecrimisil isteminin reddine karar verilmiştir.
 
@@ -161,6 +183,8 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle hükmün davalı yararına BOZ
 
 ## Yargıtay 15. HD 2007/2098 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858735800)
+
 Herne kadar, sözleşmenin 6.maddesi uyarınca, kura dışı bırakılan dairelerin arsa sahiplerince kendi aralarında yapacakları tercih sonucunun davalı kooperatife bildirmesi gerekir ise de, yüklenicinin, eğer inşaatı bitirmişse, bu bildirimin yapılmasını beklemeksizin inşaatı teslim etmek istediğini davacılara bildirmesi, cevap alamaması halinde de BK’nın 90.maddesi uyarınca davacı arsa sahiplerini alacaklı temerrüdüne düşürmesi gerekirdi. Somut olayda arsa sahipleri temerrüde düşürülmediğine göre, davalı kooperatif gecikme tazminatından sorumludur.
 
 …
@@ -168,6 +192,8 @@ Herne kadar, sözleşmenin 6.maddesi uyarınca, kura dışı bırakılan dairele
 SONUÇ:Yukarıda 1.bentte açıklanan nedenle davacıların sair temyiz itirazlarının reddine, 2.bentte açıklanan nedenlerle de kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 14. HD 2006/14544 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/853863400)
 
 Davalı ... diğer davalı ile davacılardan ... ... Konut Yapı Kooperatif arasındaki ilişkinin kendisini bağlamayacağını, tapudaki satışın gerçeği yansıttığını, davanın reddini savunmuş,
 
@@ -184,6 +210,8 @@ Yine Dairemiz bozma ilamında belirtildiği üzere, 1163 sayılı Kooperatifler 
 Yapılan yargılamaya, toplanan delillere, tüm dosya içeriğine ve delillerin takdirinde yanılgıdan söz edilemeyeceğine göre davalılar ... mirasçılarının bütün temyiz itirazlarının reddi ile usul ve yasaya uygun yerel mahkeme kararının ONANMASINA …
 
 ## Yargıtay 14. HD 2006/4679 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856015300)
 
 Bu sözleşme uyarınca davalı arsa sahibi ...’ye altı bağımsız bölüm bırakılması kararlaştırılmıştır. Davalı arsa sahibi ... kooperatifçe kura çekilmesi sonucu kendisine isabet eden yapının B blok 2 numaralı bağımsız bölümünü 24.9.2001 gününde gayrimenkul satış vaadi sözleşmesi ile davacı ...’na satmayı vaad etmiştir. Her ne kadar davalı kooperatif tarafından kura çekim sonuçları tapuya yansıtılarak satış vaadinde bulunan B blok 2 numaralı bağımsız bölüm davalı ... adına tescil ettirilmemişse de, davaya müdahil olarak katılan.... ipotek alacağı nedeniyle borçla ...’nin edineceği bağımsız bölümler kaydına haciz koydurmuştur. Bu hacizler kayıtlara işlenmiş ancak 24.9.2001 günlü satış vaadi sözleşmesi tapu kaydına şerh edilerek kuvvetlendirilmemiştir. Gerçekten mahkemece doğru olarak tesbit edildiği üzere davalı ... adına satışı vaad edilen taşınmaz tapuda tescil olunmadan bu bağımız bölümün davacı adına tesciline olanak yoktur. Ne var ki; somut uyuşmazlık da, özellikle müdahil....’ın talebi üzerine satışı vaad olunan taşınmaz mülkiyetinin aidiyeti konusunda belirsizlik vardır.
 Çoğun için azın da bulunacağı kuralı ve usul ekonomisi gereği bu ilkeden hareketle mahkemece çekişme konusu 428 ada 60 parsel sayılı taşınmaz üzerinde yapılan binadaki B blok 2 numaralı bağımsız bölümün üzerindeki şerhlerle birlikte 24.9.2001 günlü taşınmaz mal satış vaadi sözleşmesi ile arsa sahibi davalı ... tarafından davacı .....’na satış vaadinde bulunulduğunun tespitine karar verilmesi yerine davanın yazılı bazı gerekçelerle bütünüyle reddedilmiş olması doğru olmamış kararın bu nedenle bozulması gerekmiştir.

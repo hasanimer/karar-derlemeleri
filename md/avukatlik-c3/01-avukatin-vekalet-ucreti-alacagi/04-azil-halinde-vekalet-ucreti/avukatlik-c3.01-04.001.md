@@ -104,6 +104,8 @@ elli kuruşluk sorgulama ücretinin miktarı itibarıyla sembolik nitelikte bir 
 
 ## Danıştay 10. D. 2022/3873 E., 2025/4889 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190814600)
+
 Bütün bu açıklamalar ışığında uyuşmazlık incelendiğinde; her ne kadar temyize konu Bölge İdare Mahkemesi kararıyla hukuka uygun bulunan İdare Mahkemesi kararında, davacıların yargılama giderini ödemekten muaf tutulmasına ve davalı idare lehine avukatlık ücreti hükmedilmesine yer olmadığına karar verilmiş ise de; yukarıda detaylıca açıklandığı üzere, yasal vekâlet ücreti, bir yargılama gideri olmakla birlikte adli yardımla muafiyet tanınan yargılama giderleri arasına, dolayısıyla HMK’nın 339/2. maddesi kapsamına girmediğinden; Bölge İdare Mahkemesince, davanın reddine karar verilen kısmı yönünden davalı idare lehine avukatlık ücretine hükmedilmesine karar verilmesi gerektiği sonucuna varılmıştır.
 
 …
@@ -118,6 +120,8 @@ Kurumuna verilerek dava konusu düzenlemenin tesis edildiği, gelinen noktada 15
 
 ## Danıştay 6. D. 2025/3541 E., 2025/4780 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201872100)
+
 1136 sayılı Avukatlık Kanunu'nun 164. maddesinde, avukatlık ücretinin, avukatın hukuki yardımının karşılığı olan meblağı veya değeri ifade ettiği düzenlenmiştir. Buna göre, uyuşmazlıkta kendisini vekille temsil ettiren taraf lehine avukatlık ücretine hükmedilebilmesi için, vekil tarafından dosyaya hukuki yardımda bulunulması gerekmektedir.
 
 …
@@ -125,6 +129,8 @@ Kurumuna verilerek dava konusu düzenlemenin tesis edildiği, gelinen noktada 15
 Uyuşmazlıkta Dairemizin 02/07/2024 günlü, E:2024/3402, K:2024/4510 sayılı kararı ile 2577 sayılı Kanunun 15. maddesinin 5. fıkrası uyarınca davanın reddine karar verildiği …
 
 ## Danıştay 4. D. 2025/3777 E., 2025/4587 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173216600)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; 25/02/2025 havale tarihli dilekçe ile davadan feragat edildiğinden, feragat nedeniyle konusu kalmayan dava hakkında karar verilmesine olanak bulunmadığı sonucuna varılmıştır.
 
@@ -139,6 +145,8 @@ Uyuşmazlıkta Dairemizin 02/07/2024 günlü, E:2024/3402, K:2024/4510 sayılı 
 Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının yukarıda belirtildiği şekilde DÜZELTİLEREK ONANMASINA …
 
 ## Danıştay 10. D. 2022/3202 E., 2025/4548 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194841300)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararla; davacılardan anne ...'ın maddi tazminat isteminin kabulüne, diğer davacıların maddi tazminat istemlerinin reddine, manevi tazminat istemlerinin kabulüne karar verilmiştir.
 

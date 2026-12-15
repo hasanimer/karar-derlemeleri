@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 16. HD 2008/6537 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/864714700)
+
 Davacılar vekili, müvekkillerinin üyesi olduğu davalı kooperatifin 08.04.2007 tarihli genel kurulda 5 ve 6. maddelerdeki önceki yöneticiler hakkında alınan kararların, 1163 sayılı Kooperatifler Kanunu'nun 46. maddesine aykırı olarak, gündemde bulunmadığı halde görüşüldüğünü ileri sürerek, bu kararların iptalini talep ve dava etmiştir. Davalı vekili, davacıların 3. ve 4. maddelere ilişkin muhalefet şerhlerinin bulunmadığını, bu maddelerin iptalinin istenemeyeceğini ve alınan kararların yasaya uygun olduğunu savunmuştur.
 
 …

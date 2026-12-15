@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 16. HD 2021/1936 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687008000)
+
 Mahkemece, hükme esas alınan 17.04.2015 tarihli rapor ve ekindeki krokide (A) harfi ile gösterilen 550,49 metrekare yüzölçümlü taşınmaz üzerinde, davacı yararına zilyetlikle mülk edinme koşullarının oluştuğu gerekçesiyle yazılı olduğu şekilde davanın kabulüne karar verilmiş ise de, yapılan araştırma, inceleme ve uygulama hüküm vermeye yeterli bulunmamaktadır.
 
 …
@@ -31,6 +33,8 @@ imar-ihyaya konu edilip edilmediği ve edilmiş ise imar-ihyasının hangi tarih
 keşfi takibe ve denetlemeye imkan verir krokili rapor düzenlettirilmeli; tanık ve yerel bilirkişi ifadeleri bilimsel esaslara ve maddi bulgulara dayanılarak hazırlanan söz konusu bilirkişi raporlarıyla denetlenmeli; tescil davalarında yaptırılması zorunlu yerel ilanlar ve gazete ilanları yöntemine uygun bir biçimde yapılmalı ve yasal 3 aylık itiraz süresinin dolması beklenilmeli ve bundan sonra iddia ve savunma çerçevesinde toplanan tüm deliller birlikte değerlendirilerek sonucuna göre bir karar verilmelidir.
 
 ## Yargıtay 16. HD 2021/1889 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686994500)
 
 Mahkemece, dava konusu taşınmazın Orman Mühendisi bilirkişi raporunda (A) harfi ile gösterilen bölümünde, davacı lehine zilyetlikle edinim koşullarının oluştuğu gerekçesiyle yazılı şekilde hüküm kurulmuş ise de, yapılan araştırma ve inceleme hüküm kurmak için yeterli bulunmamaktadır.
 
@@ -42,6 +46,8 @@ değerlendirmeyi ve taşınmaz bölümünün değişik yönlerden çekilmiş fot
 
 ## Yargıtay 16. HD 2021/1787 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661785700)
+
 Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda davacının tapu iptali ve tescil davasının reddine, eylemli orman şerhinin kaldırılmasına yönelik davasının kabulüne; İstanbul İli ...,... ada 3 parsel sayılı taşınmazın beyanlar hanesinde bulunan "Kanlıca Orman İşletme Müdürlüğünün 25.05.2010 tarihli 4801 sayılı yazısına istinaden 1.193.94 metrekaresi eylemli orman vasfındadır" şerhinin iptaline karar verilmiş; hüküm, davalı Orman İdaresi vekili tarafından temyiz edilmesi üzerine, Yargıtay 20.
 
 …
@@ -49,6 +55,8 @@ Mahkemece, bozma ilamına uyularak yapılan yargılama sonunda davacının tapu 
 Bu nedenle; yörede yapılan tahsis işlemine ilişkin tüm belge ve haritalar Orman İdaresi ile Hazineden istenilip getirtildikten sonra dosyada bulunan ortofoto ve kullanım kadastrosu paftası ile tespit gününe en yakın uydu görüntüsü önceki keşifte görev almayan bir orman ve bir harita mühendisi elemanı yardımıyla yeniden yapılacak inceleme ve keşifte, çekişmeli taşınmaz ile birlikte çevre araziye de uygulanmak suretiyle çekişmeli taşınmazın Hazine tarafından eylemli orman olması nedeniyle Orman İdaresine tahsis edilip edilmediği kesin olarak tespit edilmeli, taşınmazın orman olarak kullanılmak üzere Orman İdaresine tahsis edildiğinin anlaşılması halinde, eylemli orman şerhinin terkinine karar verilemeyeceği de gözetilerek oluşacak sonuca göre bir karar verilmelidir. Mahkemece, bu husus gözetilmeksizin, eksik inceleme ile yazılı şekilde hüküm kurulması isabetsiz olup, hükmün bu nedenle bozulması gerektiği halde sehven onanmış olduğu anlaşılmakla, davalılar vekilinin karar düzeltme isteminin kabulü ile Yargıtay 20.
 
 ## Yargıtay 16. HD 2021/1593 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/661310600)
 
 Hal böyle olunca; Mahkemece, dava tarihinden 15-20 yıl öncesine ait hava fotoğraflarıyla bu fotoğraflardan üretilen memleket haritası ve varsa ortofoto haritalarının Orman İdaresinden ve Harita Genel Müdürlüğünden getirtilerek, yaşlı, tarafsız, yöreyi iyi bilen, davada yararı bulunmayan yerel bilirkişiler ve taraf tanıkları ile önceki bilirkişiler dışında halen Tarım ve Orman Bakanlığı ve bağlı birimlerinde görev yapmayan bu konuda uzman orman mühendisleri arasından seçilecek bir orman mühendisi bilirkişi, bir ziraat mühendisi bilirkişi, bir fen elemanı ve bir jeodezi ve fotogrametri mühendisi aracılığıyla yeniden keşif yapılmalıdır.
 
@@ -58,6 +66,8 @@ Mahkemece bu hususlar gözetilmeksizin yazılı şekilde karar verilmesi isabets
 
 ## Yargıtay 16. HD 2021/1201 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/667464700)
+
 Mahallesi çalışma alanında orman kadastrosu çalışması yapılıp yapılmadığı sorularak, yapılmış ise orman tahdidine ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilân tutanakları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı orman tahdit harita örnekleri, taşınmaza ait en eski ve taşınmazın tespit tarihinden 15-20-25 yıl öncesine ait memleket haritaları, hava fotoğrafları, uydu fotoğrafları ile varsa amenajman planı ilgili yerlerden getirtilip dosya ikmal edildikten sonra mahallinde, yaşlı, tarafsız, yöreyi iyi bilen, davada yararı bulunmayan şahıslar arasından seçilecek yerel bilirkişiler ve taraf tanıkları ile jeodezi ve fotogrametri mühendisi, 3 kişilik ziraat mühendisi bilirkişi kurulu, 3 kişilik orman mühendisi bilirkişi kurulu ve teknik bilirkişinin katılımıyla yeniden keşif yapılmalı ve yapılacak bu keşif sırasında dinlenilecek yerel bilirkişi ve tanıklardan, taşınmazın öncesinin ne olduğu, orman olup olmadığı, ilk olarak ne zaman ve nasıl kullanılmaya başlandığı, kime ait olduğu, kimden nasıl intikal ettiği etraflıca sorulup maddi olaylara dayalı olarak açıklattırılmalı; komşu taşınmazların varsa dayanak kayıtlarının
 dava konusu taşınmazın yönünü ne okuduğu belirlenmeli; bilirkişi ve tanık sözleri komşu parsel tutanak ve dayanakları ile denetlenmeli;
 Mahkeme hakiminin, taşınmazın fiziksel özellikleri ve sınırındaki orman ile arasında ayırıcı unsur bulunup bulunmadığı hususlarındaki gözlemi keşif tutanağına aynen yansıtılmalı; teknik bilirkişiden, keşfi takibe ve denetlemeye elverişli rapor ve kroki alınmalı; jeodezi ve fotogrametri mühendisi bilirkişi ile orman bilirkişi kurulundan, hava ve uydu fotoğraflarının stereoskop aletiyle incelenmesi neticesinde, taşınmazın sınırlarını ve niteliğini, taşınmazın orman veya orman sayılan yerlerden ya da orman içi boşluk veya orman parselinin devamı niteliğinde olup olmadığını açıklayan, sınırındaki orman parselinden ne şekilde ayrıldığını, arada ayırıcı nitelikte bir unsur bulunup bulunmadığını, orman yasaları karşısındaki durumunu bildirir, ayrıntılı rapor alınmalı; ziraatçi bilirkişi kurulundan, taşınmazın toprak yapısını ve niteliğini, zirai durumunu, üzerinde sürdürülen zilyetliğin şeklini ve süresini bildirir, komşu parsellerle karşılaştırmalı değerlendirmeyi ve taşınmazın değişik yönlerden çekilmiş fotoğraflarını da içerir, somut verilere ve bilimsel esaslara dayanan ayrıntılı ve gerekçeli rapor alınmalı ve bundan sonra, öncesi orman olan yerlerin zilyetlikle iktisap edilemeyeceği
@@ -66,6 +76,8 @@ de göz önünde bulundurularak, iddia ve savunmalar çerçevesinde toplanan tü
 Mahkemece bu hususlar gözetilmeksizin, eksik araştırma ve incelemeyle yazılı şekilde hüküm kurulması isabetsiz olduğu gibi, kabule göre de dava konusu 1107 parsel sayılı taşınmazın, hükme esas alınan teknik bilirkişi raporunda (A) ve (C) harfleri ile gösterilen bölümlerine ilişkin 12.06.2015 tarihli önceki hüküm temyiz edilmeksizin kesinleşmiş olduğuna göre Mahkemece önceki günlü hükme atıf yapılmak suretiyle, bu bölümler yönünden sicil oluşturacak şekilde hüküm kurulmamış olması da isabetsiz olup, davalı vekilinin temyiz itirazları açıklanan nedenlerle yerinde bulunduğundan kabulüyle hükmün BOZULMASINA …
 
 ## Yargıtay 16. HD 2021/997 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665222000)
 
 Mahkemece davacıların dayandığı tapu kayıtları taşınmazlara uymamakla beraber, lehlerine kazandırıcı zamanaşımı zilyetliği ile edinme koşullarının gerçekleştiği gerekçesiyle davanın kabulüne karar verilmiştir.
 
@@ -82,6 +94,8 @@ araştırılmalı; varsa, zilyetlik tanıkları taşınmazlar başında dinlenme
 
 ## Yargıtay 16. HD 2021/991 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/672595900)
+
 Mahkemece bozma kararına uyularak yapılan yargılama sonucunda davacı davaya konu taşınmazların (3/B), (4/B), (5/B), (6/B) ve (7/B) rumuzu ile gösterilen kısımlarının tespit gibi tespit maliki adına tesciline karar verilmiş; hüküm, davacı Hazine ve müdahil Orman İdaresi tarafından temyiz edilmiştir.
 
 …
@@ -95,6 +109,8 @@ Mahkemece, bu hususlar gözetilmeksizin, eksik inceleme ve araştırma sonucu h�
 
 ## Yargıtay 16. HD 2021/531 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/655268700)
+
 Yargıtay bozma ilamında özetle;
 "Mahkemece, 6360 sayılı Yasa uyarınca ... ile ...' na husumet yaygınlaştırılıp dava dilekçesi ve duruşma günü yöntemine uygun şekilde tebliğ edilerek taraf teşkili sağlandıktan sonra, dava tarihinden 15-20-25 yıl öncesine ait hava fotoğraflarının en az üç adedinin tarihleri açıkça yazılmak suretiyle Harita Genel Müdürlüğünden getirtilmesi; ardından taşınmaz başında davada yararı bulunmayan komşu köylerden seçilecek yerel bilirkişiler ve taraf tanıkları ile jeodezi ve fotogrametri mühendisi, 3 orman mühendisi ve 3 ziraat mühendisinden oluşturulacak bilirkişi kurulunun katılımıyla yeniden keşif yapılması, keşif sırasında dinlenilecek yerel bilirkişiler ve taraf tanıklarından taşınmazın öncesinin ne olduğu, taşınmaz üzerinde zilyetliğin bulunup bulunmadığı, varsa hangi tarihte ve ne zaman başladığı, zilyetliğin hangi tasarruflarla sürdürüldüğü, kimden kime ve nasıl intikal ettiği, evveliyatının kamu malı niteliğindeki mera olup olmadığı hususlarının etraflıca sorulup maddi olaylara dayalı olarak açıklattırılması; jeodezi ve fotogrametri mühendisi bilirkişiye; hava ve uydu fotoğrafları üzerinde stereoskopik inceleme yaptırılmak suretiyle, kadastro paftası üzerinde çekişmeli taşınmaz
 bölümlerinin konumunun ve ayrıca bu yerin önceki ve şimdiki niteliğinin ne olduğunun, arazinin ekonomik amacına uygun olarak tarım arazisi niteliğiyle zilyetliğine ne zaman başlanıldığının ve zilyetliğin ne şekilde sürdürüldüğünün belirlenmeye çalışılması; orman bilirkişi kurulundan bölgede orman tahdidinin ne zaman yapılıp kesinleştiği, taşınmazın tahdit dışında bırakılıp bırakılmadığı, halen orman niteliğinde bulunup bulunmadığı hususlarında önceki rapordaki çelişkileri de giderecek şekilde rapor istenilmesi; ziraat mühendisleri bilirkişi kurulundan taşınmaz bölümlerinin toprak yapısı ile komşu parsellerin toprak yapısının mukayese edilmesi suretiyle ve taşınmazın toprak yapısını ve niteliğini belirtir ayrıntılı ve gerekçeli rapor alınması; bozmadan önceki zirai bilirkişi raporunda (A) harfiyle gösterilen taşınmaz bölümünün imar-ihyasının tamamlandığının, bozmadan sonra alınan zirai bilirkişi raporunda ise (A) harfiyle gösterilen taşınmaz bölümünün bir kısmının imar-ihyasının tamamlandığının belirtilmesi karşısında, raporlar arasındaki çelişkinin tereddüte mahal kalmayacak şekilde giderilmesi rapora, taşınmazın değişik yönlerden çekilmiş, komşu taşınmazlar ile arasındaki
@@ -106,6 +122,8 @@ Dosya içeriğine, mahkemece hükmüne uyulan bozma kararında açıklandığı 
 
 ## Yargıtay 16. HD 2021/338 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660118800)
+
 Mahkemece bozma kararına uyularak yapılan yargılama sonucunda ... yönünden husumet nedeniyle davanın reddine, Orman İdaresi ve Hazine yönünden davanın kabulüne, davaya konu taşınmazın "çalılık" olarak yapılan tespitin iptaline, taşınmazın Hazine adına 2/B niteliği ile kayıt ve tesciline, niteliğinin "bahçe" olduğunun tespitine, kullanıcı olarak beyanlar hanesine davacı ...'nun kullanıcı olarak şerh verilmesine karar verilmiş, hüküm davalılar Orman İdaresi ve Hazine tarafından temyiz edilmiştir.
 
 …
@@ -113,6 +131,8 @@ Mahkemece bozma kararına uyularak yapılan yargılama sonucunda ... yönünden 
 Bu amaçla, Mahkemece, 2010 tarihli uydu fotoğrafları ve varsa ortofoto haritaları getirtilip; bir fen ve bir orman bilirkişi ile keşif yapılarak getirtilen fotoğraf ve haritalar çekişmeli taşınmaza uygulanarak kadastro tarihindeki niteliği belirlenmeli, taşınmazın o tarihte üzerinde neler bulunduğu (bitki örtüsü, ağaçların cinsi, sayısı, yaşları vb.) ayrıntılı olarak belirlenmeli, taşınmaz üzerindeki, varsa orman ağaçlarının sayısı, yaşı, cinsi, taşınmaz üzerinde toplu veya dağınık olarak bulunup bulunmadıkları, orman ağaçları taşınmaz üzerinde toplu halde bulunuyor ise o bölüm fen bilirkişi raporunda ayrıca gösterir ve çekişmeli taşınmazın tesbit tarihi itibariyle çalılık ve eylemli orman niteliğindeki yerlerden olup olmadığını açıklar ayrıntılı rapor alınıp, sonucuna göre karar verilmelidir. Açıklanan hususlar gözetilmeksizin, eksik inceleme ve yetersiz bilirkişi raporuna dayanılarak yazılı biçimde hüküm kurulması isabetsiz olup temyiz itirazları açıklanan nedenlerle yerinde bulunduğundan kabulü ile hükmün BOZULMASINA, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 27.01.2021 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 16. HD 2021/226 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647812100)
 
 Mahkemece, çekişmeli taşınmaz üzerinde davacı taraf lehine zilyetlikle mülk edinme koşullarının oluştuğu kabul edilmek suretiyle yazılı şekilde hüküm kurulmuştur.
 
@@ -128,6 +148,8 @@ Mahkemece belirtilen hususular göz ardı edilerek yazılı şekilde karar veril
 
 ## Yargıtay 16. HD 2020/6344 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629566300)
+
 Hal böyle olunca; mahkemece, yöreye ait ve tesis kadastrosundan 15 yıl öncesine kadar olan tüm hava fotoğrafları ve ortofoto haritaları getirtildikten sonra, önceki keşiflerde görev almış bilirkişiler dışında Tarım ve Orman Bakanlığı bünyesinde çalışmayan uzman orman yüksek mühendislerinden oluşturulacak üç orman yüksek mühendisi, üç ziraat mühendisi, iki harita mühendisi ve bir jeodezi ve fotogrametri mühendisinden oluşturulacak bilirkişi kurulu ve yöreyi bilen, yansız, önceki keşifte orman sınır noktalarını gösteren mahalli bilirkişiler ile birlikte yeniden yapılacak keşifte, dayanak tapu kaydı sabit sınırdan başlanarak 3402 sayılı Kanun'un 20/C maddesi uyarınca uygulanarak kapsamı ve miktar fazlası belirlenmeli, taşınmazın tamamı yönünden kesinleşen orman kadastro haritası ve tutanaklar uygulanmalı, 2 Eylül 1986 tarihli Resmi Gazetede yayınlanan 6831 sayılı Orman Yasası'na göre orman kadastrosu ve aynı Yasanın 2/B maddesinin uygulanması Hakkındaki Yönetmeliğin 54. maddesi uyarınca hazırlanan Orman Kadastrosu Teknik İzahnamesinin 49. maddesinde yazılı “orman sınır noktası ve hatların uygulanmasında tutanaklardan, orman kadastro haritasından, hava fotoğraflarından, varsa ölçü
 karnelerinden, nirengi, poligon, röper noktalarından yararlanılır.
 
@@ -136,6 +158,8 @@ karnelerinden, nirengi, poligon, röper noktalarından yararlanılır.
 ile harita ve jeodezi mühendislerince hava fotoğrafları ve ortofoto haritaları, stereoskop aleti ya da gelişmiş tarama programları yardımıyla incelettirilerek, taşınmazın miktar fazlasının bu belgelerde ne olarak göründüğü, türü, üzerinde varsa ağaçların cinsi, adedi, yaşları, kapalılık oranlarını açıklayacakları, davaya konu taşınmazlarla birlikte çevre taşınmazlarında, kadastro paftası ölçeği ile ortofoto haritaları ve hava fotoğrafları ölçekleri denkleştirilerek çakıştırılıp, kadastro paftası ortofoto haritaları ve hava fotoğraflarına aplike edilerek denetlemeye elverişli şekilde hava fotoğrafı görüntüleri ve haritalar tarihleri de belirtilecek şekilde ekli krokili müşterek imzalı raporları alınmalı, taşınmazın kesinleşen orman sınırları içinde kalıp kalmadığı, miktar fazlası yönünden zilyetlikle iktisap koşullarının oluşup oluşmadığı kesin bir şekilde belirlendikten sonra oluşacak sonuca göre bir karar verilmesi gerekir. Yukarıda açıklandığı eksik, yetersiz ve çelişkili inceleme sonucunda hüküm kurulmuş olması bozmayı gerektirmiş olup yanılgılı değerlendirme sonucu hükmün onanmasına karar verildiği anlaşılmıştır. Bu nedenlerle Hazinenin karar düzeltme talebinin kabulüyle …
 
 ## Yargıtay 16. HD 2020/6343 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/639606600)
 
 Mahkemece bozma ilamına uyularak yapılan yargılama sonucunda ...,... parsel sayılı taşınmaz içerisinde kalan ve yapılan kadastro çalışmaları sonucunda tespit dışı bırakılan fen bilirkişisinin raporuna ekli krokide (A) harfi ile gösterilen 1377.92 metrekarelik kısım ile aynı yer 262 ada 1 parsel sayılı taşınmaz içerisinde kalan ve yapılan kadastro çalışmaları sonucunda tespit dışı bırakılan, aynı fen bilirkişisi raporu ve ekli krokisinde (B) harfi ile gösterilen 1079.25 metrekarelik kısmın tapu kaydının iptali ile ... mirasçıları ... ve arkadaşları adına kararda belirtilen hisselerde tesciline karar verilmiş, hüküm Hazine tarafından temyiz edilmiştir.
 

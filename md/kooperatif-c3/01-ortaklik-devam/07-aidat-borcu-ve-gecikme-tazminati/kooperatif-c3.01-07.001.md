@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 9. D. 2022/3691 E., 2023/5097 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036832800)
+
 Dava konusu istem: Tasfiye Halinde … Konut Yapı Kooperatifi'nin vergi borçlarının tahsili amacıyla kanuni temsilci sıfatıyla davacı adına düzenlenen … tarih ve … sayılı ödeme emirlerinin iptali istemine ilişkindir.
 
 …
@@ -65,6 +67,8 @@ sayılı ödeme emrinin 2017/Şubat dönemine ait kısmının iptaline karar ver
 
 ## Danıştay 10. D. 2007/1630 E., 2011/1376 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45429900)
+
 Davacı tarafından, hukuka aykırı olduğu ileri sürülen Mahkeme kararının temyizen incelenerek bozulması istenilmektedir.
 
 …
@@ -97,6 +101,8 @@ Açıklanan nedenlerle, davacının temyiz isteminin kabulü ile ... İdare Mahk
 
 ## Danıştay 4. D. 1999/1566 E., 2000/32 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17741100)
+
 İstemin Özeti : Davacı kooperatif adına 1.1.1997 - 12.6.1997 kıst dönemine ilişkin kurumlar vergisi beyannamesinin yasal süresinden sonra verilmesi nedeniyle tahakkuk ettirilen gecikme faizi ile muhtasar beyannamesini 213 sayılı Vergi Usul Kanunu'nun 371 inci maddesi uyarınca verilmesi üzerine tahakkuk ettirilen pişmanlık zammının kaldırılması istemiyle dava açılmıştır. ...Vergi Mahkemesi …
 
 …
@@ -111,6 +117,8 @@ Açıklanan nedenlerle, ... Vergi Mahkemesi'nin … günlü ve E:…, K:… say�
 
 ## Danıştay 7. D. 1997/5302 E., 1998/4350 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17463400)
+
 İstemin Özeti : Kalkınmada öncelikli yöreler içerisinde yer alan ...'da organize sanayi bölgesi kurulması için oluşturulan, organize sanayi bölgesi müteşebbis heyeti tarafından ihale edilip, davacı kurumca yapımı üstlenilen organize sanayi bölgesinin altyapı inşaatı işine ilişkin olarak düzenlenen sözleşmenin, 2982 sayılı Kanunla tanınan istisna kapsamına girmediğinden bahisle salınan damga vergisi ve noter harcının kesinleşmesi üzerine, söz konusu vergi ve harç üzerinden, 213 sayılı Vergi Usul Kanununun 112'nci maddesinin 3'üncü fıkrasının (a) bendi uyarınca hesaplanan gecikme faizinin tahsili amacıyla düzenlenen ödeme emrini;
 2982 sayılı Kanunun 5'inci maddesinde, sermaye şirketlerinin, kooperatiflerin ve bunların birlikleri ile vakıfların kalkınmada öncelikli yörelerde yapacakları, Devletçe teşviki öngörülen yatırımlar dolayısıyla bina iktisaplarının, arsa ve arazi üzerine inşaa veya binaya ilave suretiyle binalar meydana getirmelerinin ve bunların devirleri ile ilgili işlemlerin ve işlemler dolayısıyla düzenlenen kağıtların vergi, resim ve harçlardan müstesna olduğu açıklanıp, kanunun uygulanması ile ilgili 3 seri nolu tebliğin 5'inci maddesinde de paralel hükümlerin yer aldığı; anılan tebliğin 7'nci maddesinde ise istisna hükümlerinin, bu yapılar için zorunlu olarak yapılacak alt yapı tesis inşaatlarını da kapsayacağının, 8'inci maddesinde ise, Devletin, katma bütçeli idarelerin, belediyelerin, il özel idarelerinin veya sair gerçek ve tüzel kişilerin kalkınmada öncelikli yörelerde ihale yoluyla yaptıracakları yatırımlar hakkında söz konusu istisna hükümlerinin uygulanamayacağının belirtildiği; olayda da, özel idare, sanayi odası, ticaret odası, ticaret ve sanayi odası, belediye ve sanayicilerin kendi aralarında kurdukları dernek ve kooperatiflerin biraraya gelmesiyle oluşan ve ihaleyi gerçekleştiren
 organize sanayi bölgesi müteşebbis heyeti, devlete, katma bütçeli idarelere, belediyelere, il özel idarelerine ait bir tüzel kişilik olarak kabul edilemeyeceğinden, bu heyet tarafından açılan ihale sonucu, davacı tarafından yapımı üstlenilen inşaata ilişkin olarak düzenlenen sözleşmenin istisna kapsamında kaldığı, bu itibarla, istisna kapsamında kalan sözleşmeye ilişkin damga vergisi ve noter harcı üzerinden gecikme faizi istenilemeyeceği gerekçesiyle iptal eden ...Vergi Mahkemesinin ... günlü ve E:...; K:... sayılı kararının; organize sanayi bölgesi yatırımının müteşebbis heyet tarafından yapıldığı, bu heyetin bir kamu kuruluşu olduğu, dolayısıyla bu kuruluş tarafından ihale yoluyla yaptırılan işin, 2982 sayılı Kanunla tanınan istisnadan yararlanamayacağı, üzerinden gecikme faizi hesaplanan damga vergisi ve noter harcının davacı şirketçe ödendiği ileri sürülerek bozulması istenilmektedir.
@@ -120,6 +128,8 @@ organize sanayi bölgesi müteşebbis heyeti, devlete, katma bütçeli idarelere
 Dayandığı hukuki ve kanuni nedenlerle, gerekçesi yukarıda açıklanmış bulunan mahkeme kararı, aynı gerekçe ve nedenlerle uygun görülmüş olup, temyiz dilekçesinde ileri sürülen iddialar sözü geçen kararın bozulmasını sağlayacak durumda bulunmadığından, temyiz isteminin reddine; kararın onanmasına …
 
 ## Danıştay 9. D. 1997/5411 E., 1998/3244 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17625200)
 
 İstemin Özeti : Yükümlünün ortak olarak malik olduğu arazinin 1996 yılında kooperatife satıldığından bahisle satış değeri üzerinden ikmalen tarholunan 1992 ila 1996 yılları arsa vergisi ile 1994 yılı ek vergi ve tüm yıllar için hesaplanan gecikme faizine karşı açılan davayı;
 11.3.1983 tarih ve 17984 sayılı Resmi Gazetede yayımlanan 83/6122 sayılı Bakanlar Kurulu kararının 3/d maddesinde, arazilerin, beyanda bulunulması gereken yılı izleyen yılbaşından itibaren 5 yıl içinde herhangi bir şekilde ahara, devir devir temlik edilmeleri halinde arsa sayılarak geçmiş yıl vergilerinin 1319 sayılı Kanunun 20/2. maddesi nazara alınarak arsaya ait nisbet üzerinden tahsil edileceğinin hükme bağlandığı, olayda 1994 genel beyan döneminde arazi olarak beyan olunan ve arazi oranında vergisi ödenen hisseli taşınmazın 1996 yılında davacı tarafından kooperatife satıldığı ihtilafsız olduğundan anılan karar hükmü uyarınca 1996 yılından geriye doğru 5 yıllık süre için arsa vergisi oranı olan % 06 oranı üzerinden vergi ödenmesinin gerektiği bu durumda 1992 ila 1996 yılları için beyan edilen arazi vergisinin matrahı üzerinden arsa vergisi oranı uygulanmak suretiyle bulunacak meblağın üstünde kalan tarhiyatın terkini icabettiğinden satış bedelinin esas alınması dolayısıyla matrahın yükseltilmesi suretiyle tarhiyat yapılmasında isabet bulunmadığı öte yandan tadil edilen tarhiyata 213 sayılı Vergi Usul Kanununun 112. maddesi gereğince gecikme faizi uygulanacağı gerekçesiyle
@@ -138,6 +148,8 @@ sayılı kararının; vergi matrahının alım-satım değeri esas alınarak ger
 Temyiz edilen … Vergi Mahkemesinin … tarih ve … sayılı kararında, 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinin 1. fıkrasında sayılan bozma nedenlerinden hiçbirisinin bulunmadığı anlaşıldığından temyiz isteminin reddine, anılan Mahkeme kararının onanmasına ...- lira ilam harcının temyiz isteminde bulunandan alınmasına 17.9.1998 tarihinde oybirliği ile karar verildi.
 
 ## Danıştay 3. D. 1996/4819 E., 1998/586 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17482300)
 
 İstemin Özeti :
 Davacı kooperatifçe ihtirazi kayıtla verilen ekonomik denge vergisi beyannamesi üzerine tahakkuk ettirilen ekonomik denge, damga vergileri ve gecikme faizi ile bu vergilere bağlı olarak kesilen kusur cezalarına karşı açılan davayı; dosyanın incelenmesinden, davacı kooperatifin işlemlerinin incelenmesi sonucunda düzenlenen basit inceleme raporunda davacı kooperatifin ana sözleşmesinin 19 ve 20.maddeleri hükümlerinin 1990 yılından itibaren Kooperatifler Kanununun 38.maddesinin 3.fıkrasına uygun olarak, mevcut karının %1'nin eğitim fonuna, %1'nin sosyal yardım fonuna, %10'unun Pankobirlik fonuna, %50'sinin yedek akçe olarak ayrılmasından sonra kalan kısmının %50'sinin risturn, %50'sinin ise ortakların sermaye payları üzerinden faiz olarak dağıtılabileceği şeklinde değiştirildiği, genel kurul kararıyla da davacı kurumun, 1990 yılı karının %19'unun ortakların sermaye payları üzerinden faiz olarak dağıtılmasına karar verildiğinin tesbit edilmesi nedeniyle Kurumlar Vergisi Kanununun 7.maddesinin 16.bendinde öngörülen sermaye üzerinden kazanç dağıtılmaması şartının ihlal edildiğinden bahisle davacı kooperatifin beyana davet edilmesi sebebiyle ihtirazi kayıtla verilen ekonomik denge vergisi
@@ -158,6 +170,8 @@ Dayandığı hukuki ve kanuni nedenlerle gerekçesi yukarıda açıklanan Vergi 
 
 ## Danıştay 9. D. 1995/3979 E., 1996/3385 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17857800)
+
 İstemin Özeti : Konut inşa etmek amacıyla 2982 sayılı Kanundan yararlanılarak tapu harcı ödenmeksizin satın alınan taşınmazın bir kısmının başka bir kooperatife satılması nedeniyle anılan Kanunun ihlal edildiğinden bahisle iktisap sırasında alınmayan harcın kaçakçılık cezalı ve gecikme faizi ile birlikte tahsili üzerine iadesi istemiyle açılan davayı; 2982 sayılı Kanunun 3393 sayılı Kanunla değişik 3.maddesi ile 1163 sayılı Kanunun 70. ve 72. maddelerine göre, 2982 sayılı Kanunun amacının konut yapımını teşvik olduğu ve arsa temininin her türlü vergi, resim ve harçtan istisna tutulduğu, ayrıca 7 veya daha çok kooperatifin aralarında birlik kurabilecekleri, aynı birliğe bağlı olan kooperatiflerin konut yapmak amacı ile birinin diğerine arsa satmasının 2982 sayılı Kanunun 3.maddesini ihlal ettiği anlamına gelmeyeceği, bu nedenle tahsil edilen cezalı harcın yerinde olmadığı gerekçesiyle kabul ederek tapu harcı, kaçakçılık cezası ve gecikme faizinin red ve iadesine hükmeden …
 
 …
@@ -173,6 +187,8 @@ sayılı kararının; olayda 2982 sayılı Kanunun ihlal edilmesi nedeniyle tahs
 Açıklanan nedenlerle temyiz isteminin kısmen kabulüne … Vergi Mahkemesinin … gün ve … sayılı kararının kaçakçılık cezalı tapu harcı yönünden bozulmasına …
 
 ## Danıştay 9. D. 1996/527 E., 1996/2780 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17858300)
 
 Kooperatifinin 2. derecede kalkınmada öncelikli yörede yapacağı işyeri inşaatı nedeniyle düzenlenen inşaat sözleşmesinin 2982 sayılı Kanunun muafiyet ve istisna hükümlerinden yararlanamayacağından bahisle tahakkuk ettirilerek tahsil edilen damga vergisi, noter harcı ile bunlar üzerinden hesaplanan gecikme faizinin red ve iadesi istemiyle açılan davayı;
 2982 sayılı Kanunun 5. maddesinde, sermaye şirketlerinin, kooperatiflerin ve bunların birlikleri ile vakıfların kalkınmada öncelikli yörelerde yapacakları Devletçe teşviki öngörülen yatırımlar dolayısıyla, her ne suretle olursa olsun bina iktisapları, arsa ve arazi üzerine inşa veya binaya ilave suretiyle binalar, bağımsız birimler veya katlar meydana getirmeleri ve bunların devirleri ile ilgili işlemler ve bu işlemler dolayısıyla düzenlenen kağıtların 2. maddede yazılı vergi, resim ve harçlardan müstesna olduğunun hükme bağlandığı, 4 seri nolu Genel Tebliğde maddede adı geçen kuruluşların kalkınmada öncelikli yörelerdeki organize sanayi bölgeleri içinde olduğu gibi organize sanayi bölgeleri dışında yapacakları sanayi ve küçük sanat siteleri inşaatlarının da teşvik belgesi şartı aranmadan 2982 sayılı Kanun hükümlerinden yararlandırılması gerektiğinin belirtildiği, olayda, yükümlü Kooperatif tarafından yapımına devam olunan inşaatın yazıhane-magaza-büro şeklinde işyerleri inşaatı olduğu, konut niteliği taşımadığı, 2982 sayılı Yasada ise konut inşaat ve yatırımlarının vergi, resim ve harçlardan istisna tutulacağının belirtildiği, öte yandan kanun hükümlerinde ve tebliğlerde
@@ -194,6 +210,8 @@ Temyiz edilen … Vergi Mahkemesinin … gün ve … sayılı kararında, 2577 s
 
 ## Yargıtay HGK 2021/1276 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/707366400)
+
 Dava kooperatif genel kurul kararının iptali istemine ilişkindir.
 
 …
@@ -205,6 +223,8 @@ Somut olayda mahkemece bozmaya uyularak verilen kararın kanun yolundan geçerek
 Somut uyuşmazlıkta ise 7 numaralı gündem maddesi ile yapılması gereken imalatlar, kooperatif borçları, ödenmesi gereken kira kaybı, gecikme faizi, iskan ve tasfiye masrafları konuları görüşülmüş ve sonuçta aidat ödemekle yükümlü 46 ortağın (28.138) euro ödemesine karar verilmiştir.” cümlesinin “Bakiye kesin maliyet hesabının görüşülüp karara bağlanması, Ana sözleşmenin 63. ve 64. maddeleri gereğinin görüşülüp karara bağlanması 41 imzalı olarak divana verilen önerge başka önerge olmadığından bu gündem gereği 7.madde okunduğu gibi verilen yazılı önerge 41 oy çokluğu ile kabul edilmiştir. M. ... söz alarak divan başkanlığına konuşmak istediğini belirtti, divan tarafından kabul edilmeyerek söz hakkı verilmedi.” şeklinde tashihini talep etmiştir.
 
 ## Yargıtay HGK 2018/440 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402701900)
 
 Davalı vekili, müvekkilinin kooperatif üyeliğinden istifa ettiğini noter ihtarnamesi ile davacıya tebliğ ettirdiğini, zaten müvekkilinin aidat borçlarına karşılık birçok ödemelerde de bulunduğunu, borcunun kalmadığını savunarak, davanın reddi ile davacının %20 oranında haksız takip tazminatına karar verilmesini talep etmiştir.
 
@@ -231,6 +251,8 @@ Hal böyle olunca, noter kanalıyla gönderilen istifa ile ortaklıktan çıkma 
 
 ## Yargıtay HGK 2018/246 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402665100)
+
 Davalı vekili, davanın reddini savunmuştur.
 
 Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına göre, davacının, 10.09.2008 tarihinde ortaklığa kabul edildiği, bu tarihten sonra yapılan 27.04.2003 tarihli genel kurulda peşin ödemeli ortak alınmasına karar verildiği, oysa davacının anılan karardan önce ortak olduğu ve yönetim kurulunca davacının peşin ortaklığa alınmasına ilişkin 29.12.2003 tarihli kararının geçerli olmadığı, davacının peşin ortaklığı ile ilgili açıkça alınmış bir genel kurul kararı da bulunmadığı gerekçesiyle davanın kısmen kabulü ile davacının davalı kooperatife 1.000,00 TL borçlu olmadığının tespitine karar verilmiştir.
@@ -254,6 +276,8 @@ SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının
 
 ## Yargıtay HGK 2017/1719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/402881300)
+
 Davalı vekili, ....'in üç aylık hak düşürücü süre içerisinde dava açmadığını, davacının davada taraf ehliyeti bulunmadığını, ortaklığa kabul edildiğine ilişkin yönetim kurulu kararı da olmadığını savunarak, davanın reddini istemiştir.
 
 Mahkemece, iddia, savunma, dosya kapsamına göre; davacının dava dışı ....'in ortaklıktan çıkarılmasına ilişkin yönetim kurul karının iptaline ilişkin dava hakkı olmadığı, ayrıca ortaklığa kabul edildiğine ilişkin usulüne uygun olarak alınmış bir kararın da bulunmadığı gerekçesiyle, davanın reddine karar verilmiştir.
@@ -273,6 +297,8 @@ Bu durumda davacı, 25.01.2011 günlü yönetim kurulu kararı ile yerine ortak 
 Bu durumda, iptali istenen 08.10.2011 tarihli Yönetim Kurulu Kararı ile dava dışı ....'in kooperatiften ihracına karar verilmiş olduğundan bu kararın iptalini ancak dava dışı .... talep edebilir. .... hakkında verilen ihraç kararının iptalini istemekte davacının hiçbir hukuki yararı bulunmamaktadır. Davacı, ....'in ihracına ilişkin kararın iptalini sağlasa dahi Kooperatifler Kanunu'nun 14/2 maddesi gözönüne alındığında bu iptal kararı davacının ortak olduğunun tespiti için yeterli olmayacaktır. Davacı, kooperatif ortağı olduğu iddiasında ise açması gereken dava ortak olduğunu tespitine ilişkin bir dava olmalıdır. Ancak böyle bir davada ortaklık hakkını usulen devralıp almadığı incelenip araştırılacak ve olumlu sonuçlandığı takdirde kooperatife karşı ortaklık iddiasında bulunabilecektir. Hukuki yarar, dava şartıdır. Dava şartı gerek davanın açıldığı tarihte gerekse davanın devamı esnasında gerçekleşmemiştir. Bu nedenle davanın reddine ilişkin mahkeme kararı doğru olmakla onanması gerektiği görüşünde olduğumuzdan Sayın Çoğunluğun değişik bozma gerekçesine katılmıyoruz.
 
 ## Yargıtay HGK 2015/1190 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113582100)
 
 Davalı vekili, davacı tarafça başlatılan takip kapsamından borcun sebebi konusunda herhangi bir açıklama yer almadığı gibi borcun tarihi, hangi tarihten beri ne kadar faiz işlediği hususlarının açıkca gösterilmediğini, gecikme faizi oranının aşırı yüksek olduğunu, üyelerin bir çoğunun aidat ödememesine rağmen eşitlik ilkesi karşısında sadece müvekkiline karşı takip yapıldığını, kooperatifin kuruluşundan bu yana aidatlarını geciktiren hiçbir üyeden faiz talebinde bulunulmadığını savunarak, davanını reddi ile %40'dan aşağı olmamak üzere kötüniyet tazminatına karar verilmesini talep ve dava etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 1. HD 2022/6646 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/866024600)
+
 Davacı dava dilekçesinde, bir kısım davalıların Belediye Başkanlığında görev yaptıkları tarihlerde mülkiyeti belediyeye ait dava konusu 11 parça taşınmazın ihale yoluyla diğer davalılara devredildiğini, ihale işleminin 2886 sayılı Yasada belirtilen yöntem ve ilkelere aykırı yapıldığını, çekişmeli taşınmazların kıymet takdirlerinin rayiçlerinden düşük gösterildiğini, davalılar adına oluşan tescilin yolsuz olduğunu ileri sürerek, çekişmeli taşınmazların tapu kayıtlarının iptali ile davacı ... adına tesciline, olmazsa taşınmazların rayiç bedeli ile ihale bedeli arasındaki fark tutarı zararın davalılardan tahsiline karar verilmesini istemiştir.
 
 …
@@ -43,6 +45,8 @@ Davacı ve davalı ... hariç davalıların (IV/6.3) numaralı paragrafta açık
 
 ## Yargıtay 11. HD 2022/2286 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790133100)
+
 Davacı vekili; davacının Ankara Çankaya Vergi Dairesi ödeme emri ile Beysis Bilişim Eğitim Yayın ve İletişim Sistemleri Sanayi ve Ticaret Limited Şirketi'nin ortağı olduğunu öğrendiğini, yaptığı araştırmada Ticaret Sicildeki imzaların kendisine ait olmadığını gördüğünü, Ankara 5. Asliye Ticaret Mahkemesi'nin 2018/880 esas sayılı dosyasında ortak olmadığının tespiti davası açtığını, yapılan yargılama sırasında davalı şirketin sicilden terkin edildiğini öğrendiğini ileri sürerek, şirketin ihyasına karar verilmesini talep ve dava etmiştir.
 
 …
@@ -61,9 +65,13 @@ Açıklanan nedenlerle Bölge Adliye Mahkemesi kararının onanmasına hükmedil
 
 ## Yargıtay 11. HD 2022/752 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729300700)
+
 Emirdağ 2.Asliye Hukuk Mahkemesi tarafından verilen yukarıda sayısı ve tarihi belirtilen kararın HMK 363. maddesi uyarınca kanun yararına bozulmasının Adalet Bakanlığı tarafından istenilmesi üzerine, dava dosyasının Kooperatif ile ortakları arasındaki uyuşmazlıktan kaynaklanmasına göre, kararın temyiz incelemesi görevi Yargıtay Yüksek 6. Hukuk Dairesine ait olup, 6723 sayılı Danıştay Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 21/2 maddesi ile değişik 2797 sayılı Kanun'un 60/3 maddesi gereğince dosyanın anılan Yüksek Daireye gönderilmesi gerekmektedir.
 
 ## Yargıtay 3. HD 2021/11806 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714694000)
 
 Davacı, davalı tarafından yaptırılan ve kat mülkiyeti kanununa göre site yönetimi oluşturulmuş olan davaya konu konutun maliki olduğunu, bu konutun projeye aykırı olarak inşaa edildiğini, komşusu olan dava dışı ...'in oturduğu binadan geçen pis su giderinin projeye aykırı yapılmış olması nedeniyle dava dışı ...’in zarar gördüğü gerekçesiyle Söke Sulh Hukuk Mahkemesi’nin 2014/371 Esas sayılı dosyasıyla aleyhine dava açtığını, bu davanın aleyhine sonuçlandığını ve kesinleştiğini, bu dava nedeniyle ödemeler yaptığını ve yine avukatlık ücreti ve yargılama gideri ödemek durumunda kaldığını, ancak binanın projeye aykırı yapılmasında davalının kusuru olduğunu, bu sebeple ödemek zorunda kaldığı bedellerden davalının sorumlu olduğunu belirterek yapmış olduğu ödemeler, yargılama masrafları ve avukatlık ücretinin davalıdan tahsili için başlattığı takibe itirazın iptalini talep etmiştir.
 
@@ -76,6 +84,8 @@ Mahkemece; binanın inşasına davacının dahlinin bulunmadığı, davacının 
 Adalet Bakanlığı’nca kanun yararına bozma sebebi olarak bildirilen diğer bir sebep olan Yargıtay’ın temyiz incelemesiyle kesinleşen Söke Sulh Hukuk Mahkemesinin 2014/371 Esas sayılı dosyasında davalı ...'nun davanın Villa Kardelen Kooperatif Başkanlığına (Söke İcra Müdürlüğünün 2016/3257 Esas sayılı dosyasında borçlu) yöneltilmesi gerektiğine ilişkin husumet itirazının, dava konusu ana taşınmazda kat mülkiyetine geçilmiş olduğu ve kooperatifin husumet ehliyetinin bulunmadığı yönünde gerekçede hüküm kurularak kesinleştiği hususunun incelenmesi gerekmektedir.
 
 ## Yargıtay 15. HD 2021/2266 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/672281500)
 
 Davacı vekili, davalı kooperatifin 16.06.2013 tarihli olağanüstü genel kurulunun 4. maddesinde"40 adetten fazla olmamak kaydıyla depo yapılması ve her bir depo için şerefiyeye ilaveten 25.000,00 TL ödeme yapılması ve bu konularda ek sözleşme yapılabilmesi için yönetim kuruluna yetki verilmesine" oy çokluğu ile karar verildiğini, bu karara şerh koymuş olduğunu, alınan kararın kanunun emredici hükümlerine ve iyiniyet esaslarına aykırı olduğunu ileri sürerek, anılan kararın iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -95,6 +105,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacının temyiz itirazlarının kab
 
 ## Yargıtay 23. HD 2020/3916 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617699600)
+
 Davacı vekili; müvekkilinin davalı Kooperatifin üyesi ve denetçisi olduğunu, 1996 yılında kooperatifin tasfiyesine karar verilmiş ise de 06.04.2014 tarihli genel kurul toplantısında tasfiye kararının kaldırıldığını, tasfiye kararından dönülmesi için üye sayısının 3/5'nin yani en az 183 oyun gerektiğini, davalı Kooperatifin tasfiye işlemlerini yürütebilmesi için ticaret sicilindeki normal kooperatif olarak verilen yetki belgesine tasfiye halinin belirtilmesi gerektiğini ileri sürerek, 06.04.2014 tarihli genel kurul toplantısında alınan tasfiyeden dönülmesine ilişkin kararın batıl olması nedeniyle iptaline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -108,6 +120,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Ankara Bölge Adliye Mahkemesi 23. Huku
 
 ## Yargıtay 15. HD 2019/571 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/481217000)
+
 Dairemizce karar düzeltme aşamasında dosyaya dahil edilen ... Belediye Başkanlığı Kentsel Dönüşüm Müdürlüğü'nün 27.08.2018 tarih ve aynı makamın 14.09.2018 tarihli iki ayrı yazısından dava konusu ... İlçesi ... Mahallesi 2223 ada 2 parsel üzerinde yer alan binalardan re'sen numune alındığı 6306 sayılı Afet Riski Altındaki Alanların Dönüştürülmesi Hakkındaki Kanun kapsamında incelendiği ve riskli yapı olarak onaylandığı, sonrasında maliklere ve ayni hak sahiplerine gönderilen tebligat sonrasında hak sahiplerince itiraz edildiği, itirazın Çevre ve Şehircilik Bakanlığı İl Müdürlüğü'nde yer alan komisyon tarafından incelenerek binaların riskli olduğuna karar verildiği ve yıkım tebligatı ile binaların yıkımına geçilerek 18, 20 ve 22 numaralı binaların yıkıldığı anlaşılmıştır. Bu durumda yüklenici davalı-birleşen dosya davacısı kooperatifin yasal olarak herhangi bir iş bedeline hak kazanamadığı binanın usulüne uygun şekilde yapılmadığı ve binaların bu nedenle yıkıldığı anlaşıldığından yüklenici tarafından açılan tüm davaların reddi gerekir, ayrıca iş sahibi de birleşen ... 5.
 Asliye Hukuk Mahkemesi'nin 2011/187 Esas sayılı dosyası ile taraflar arasındaki kat karşılığı inşaat sözleşmesinin feshini talep etmiştir, sözleşmenin feshi halinde alacaklı ancak menfi zararının tazminini isteyebilecektir. Somut olayda davacı arsa sahibi asıl ve birleşen davalarda sözleşmenin feshi ile birlikte müspet zarar kapsamında olan kira tazminatı talep ettiklerinden bu kira tazminatlarına ilişkin açılan davalardaki talebin de reddi gerekir.
 
@@ -117,12 +131,16 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı-birleşen dosya davalısı ... 
 
 ## Yargıtay 18. HD 2016/9560 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/230769300)
+
 4631 sayılı Hayvan Islahı Hakkındaki Kanun, 5996 sayılı Veteriner Hizmetleri Bitki Sağlığı Gıda ve Yem Kanunu'nun 47/6. maddesi ile yürürlükten kaldırılmıştır. Bu Kanunun Geçici 2. maddesinde, bu maddenin yürürlüğe girdiği tarihte kurulu bulunan ıslah amaçlı hayvan yetiştirici birlikleri ile merkez birliklerinin faaliyetlerine devam edeceği hükme bağlanmıştır. 5996 sayılı Kanunun 10/f maddesinin üçüncü bendinde ıslah amaçlı yetiştirici birliklerinin kuruluş, organları çalışma usul ve esasları ile dağılma ve tasfiyesine ilişkin olarak bu kanunda hüküm bulunmayan hallerde de Kooperatifler Kanununun hükümlerinin uygulanacağı öngörülmüştür. O halde birlik yönetim kurulu üyelerinin Bakanlıkça görevden alınması ve yerine yeni görevlendirme yapılması işleminin feshi ile murazanın giderilmesi istemine ilişkin davaya bakacak görevli mahkemenin belirlenmesi sorunu 1163 sayılı Kooperatifler Kanununun hükümlerine göre çözümlenecektir. 1163 sayılı Kooperatifler Kanunu'nun 99.maddesine göre, bu kanunda düzenlenen hususlardan doğan hukuk davaları, tarafların tacir olup olmadıklarına bakılmaksızın ticari dava sayılır.
 Dava tarihinden önce 01.07.2012 tarihinde yürürlüğe giren 6102 sayılı Türk Ticaret Kanunu'nun 4 ve 5.maddelerine göre ticari davalara bakmakla asliye ticaret mahkemesi görevlidir. Hal böyle olunca mahkemece, işin esasının incelenerek taraf delillerinin toplanıp tüm delillerin birlikte değerlendirilerek oluşacak sonuç doğrultusunda bir karar verilmesi gerekirken yerinde olmayan gerekçe ile davanın görevsizlik nedeniyle reddine karar verilmesi doğru görülmemiştir.
 
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 15. HD 2016/1592 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/225456600)
 
 Asıl davada hüküm altına alınan 38.742,45 TL bedel, 30.03.2012, 19.12.2012 ve 02.05.2013 tarihli bilirkişi kurulu asıl ve ek raporlarına dayanmaktadır. Sözü edilen raporların içeriğinden anlaşılacağı üzere, 30.06.1998 tarihli 15 nolu hakkediş raporu 40.029,85 TL üzerinden, 30.07.1998 tarihli ve 16 nolu hakkediş raporu ise 36.574,34 TL üzerinden düzenlenmiştir. Her iki hakediş raporunun 1998 yılı birim fiyatlarıyla düzenlenerek kooperatif emanet komisyonu, kontrol mühendisi ve yüklenici tarafından imzalanmak suretiyle....’na gönderildiği, Bakanlıkça yapılan incelemede 1997 yılı ödeneğinin doldurulmadığı görülerek 15 nolu hakedişin 20.585,20 TL’ye, 16 nolu hakedişin ise 17.804,84 TL’ye düşürüldüğü anlaşılmaktadır. 1997 yılı sonu itibariyle sözleşme birim fiyatlarıyla yapılan işler toplamı 16.437,95 TL’ye ulaşması gerekirken her iki hakedişte bu miktara ulaşılamadığından bu miktara ulaşıncaya kadar 1997 yılı birim fiyatları, dolduktan sonra ise 1998 yılı birim fiyatları uygulanmak suretiyle hakedişlerde düzeltme yapılmıştır.
 Sözleşme ile kararlaştırılan ödenek dilimleri yüklenici tarafından doldurulamadığından ...arafından her iki hakediş üzerinde yapılan düzeltmeler, sözleşme hükümlerine uygun olduğu halde ödenek kullanmama cezası adı altında 16 nolu hakedişten 18.765,50 TL, 15 nolu hakedişten ise 19.444,65 TL yüklenicinin alacaklı olduğu kabul edilerek toplam 38.210,15 TL’nin de tahsiline karar verilmesi doğru olmamıştır. Bu durumda asıl dava yönünden, 30.03.2012 tarihli ek raporda yüklenicinin kesin hesap alacağı olarak belirlenen 532,30 TL yönünden davanın kısmen kabulüne, fazlaya ilişkin talebin reddine karar verilmesi gerekirken, hatalı değerlendirme sonucu davanın tümden kabulüne karar verilmesi doğru olmamıştır.
@@ -132,6 +150,8 @@ Sözleşme ile kararlaştırılan ödenek dilimleri yüklenici tarafından doldu
 SONUÇ: Yukarıda 1. bentte yazılı nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, 2. ve 3. bent uyarınca hükmün davalı birleşen dosya davacısı iş sahibi lehine BOZULMASINA …
 
 ## Yargıtay 23. HD 2016/1573 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232213800)
 
 Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; davalının ... tarihinde davacı kooperatif üyeliğinden istifa ettiği, istifasının davacı tarafa ...tarihinde tebliğ olduğu, bu tarih itibariyle davalının üyeliğinin sona erdiği, davalının kooperatif üyeliğinden istifası nedeniyle aidat ödeme yükümlülüğünün bulunmadığı, tasfiye giderlerinden sorumlu olduğu, ancak .... İcra Müdürlüğü'nün ..
 
@@ -143,6 +163,8 @@ göre karar verilmesi gerekirken, eksik incelemeye dayalı olarak karar verilmes
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, birleşen davada davacı vekilinin temyiz isteminin reddine, (2) numaralı bentte açıklanan nedenlerle, asıl davada davacı vekilinin temyiz itirazlarının kabulü ile hükmün, asıl davada davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/7981 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/162465800)
 
 Davalı vekili, davanın reddini istemiştir.
 
@@ -163,6 +185,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2015/7101 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/132719400)
+
 Davalı vekili, davaların reddini istemiştir.
 
 …
@@ -177,6 +201,8 @@ Sanayi ve Ticaret Bakanlığı'nın 27.02.2008 tarihli yazısının 5. maddesind
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl davada davacı H.. A.. vekilinin karar düzeltme isteminin reddine, (2-a) numaralı bentte açıklanan nedenlerle, asıl davada davacı M.. T.. vekili ile birleşen davada davacı K.. K..r vekilinin diğer karar düzeltme itirazlarının reddine, (2-b) numaralı bentte açıklanan nedenlerle, karar düzeltme itirazlarının kabulü ile Dairemizin 22.09.2014 tarih ve 5358 E., 5833 K. sayılı onama ilamı anılan kararlar yönünden kaldırılarak, yerel mahkeme kararının asıl davada davacı M.. T.. ve birleşen davada davacı K.. K.. yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/5858 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118404600)
 
 Davacı, 86 numaralı ortağı bulunduğu davalı kooperatifin genel kurul toplantısının çağrı ve ilanda belirtildiği şekilde 28.06.2014 tarihinde toplandığını, söz konusu genel kurul toplantısına iştirak hakkını haiz ortaklar listesinde toplam 288 ortağın yer aldığını, ortaklar cetvelini bizzat katılmak suretiyle 15 ortağın imzaladığını, yasal çoğunluk sağlanamadığı anlaşıldığından Bakanlık Temsilcilerince düzenlenen bir tutanak ile toplantının 13.07.2014 tarihine ertelendiğini, 28.06.2014 tarihli birinci toplantının erteme yolu ile devamı olan ikinci genel kurul toplantısının çağrı ve ilanda belirtilen şekilde 13.07.2014 tarihinde çoğunluk aranmaksızın toplandığını, bu toplantıda genel kurul toplantısına iştirak hakkına sahip ortak sayısının 342'ye yükseltildiğine tanık olduğunu, 288 kişiden ibaret olan ortaklar listesine ilave edilen ikinci listede ise 54 kişinin yer aldığını, bu bağlamda konuya ilişkin olarak gerek kooperatif yöneticileri ve gerekse bakanlık temsilcileri nezdinde 54 kişinin kooperatif ortağı olması durumunda ertelenen ilk ortaklar toplantısında neden yer almadıklarını ileri sürerek itirazda bulunduğunu, yaşanan hukuk dışı bu işlemlere karşın toplantı gündeminde yer
 alan açılış ve saygı duruşundan sonra divan heyetinin teşekkülü işlemine geçildiğini, divan başkanlığı için ortaklarca iki ayrı önerge sunulduğunu, kooperatif yöneticilerinin de imzası bulunan birinci önergede divan başkanlığına ...'ın, ikinci önergede ise (davacının) kendisinin aday gösterildiğini, ayrı ayrı yapılan oylamada birinci önergenin genel kurul toplantısına iştirak hakkını haiz olmayan 26 kişinin de vermiş olduğu oy desteği ile toplam 55 oy ile kazandığını, divan heyetinin teşekkülü için yapılan oy kullanma işleminde genel kurul toplantısına katılma hakkını haiz ortak sayısının 69 olduğunu, fakat genel kurul toplantısına katılma hakkını haiz olmayan 26 kişi de dahil olmak üzere toplam kullanılan oy sayısının 95 olduğunu, davaya konu olayda karar yeter sayısının 48 olduğunu, usulsüz oluşmuş divan teşekkülünün de toplantıda alınan diğer kararların da yok hükmünde doğmasını sağlayacağını ileri sürerek, genel kurul toplantısında alınan kararlar ile yapılan seçim işleminin iptalini talep ve dava etmiştir.
@@ -197,6 +223,8 @@ katılımın karar sonucunu etkilemesi halinde divan heyeti seçimine ilişkin k
 SONUÇ ; Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 21. HD 2014/23364 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107746100)
 
 Davacı, davalılardan işverene ait işyerinde 17/04/1998-17/05/2006 tarihleri arasında geçen çalışmalarının tespitine karar verilmesini istemiştir.
 

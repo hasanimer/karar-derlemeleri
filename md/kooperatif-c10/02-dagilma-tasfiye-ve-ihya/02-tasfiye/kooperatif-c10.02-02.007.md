@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2014/9813 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98669600)
+
 Davacı Kooperatif vekili, kooperatif ortağı olan ve dosya kapsamındaki 12/03/2012 tarihli, 2 sayılı idari soruşturma raporunda belirlendiği üzere zimmet, dolandırıcılık ve koopertif alacaklarını riske sokma eylemleri nedeniyle kooperatifi zarara sokan A. C.'nın 07.05.2012 tarihinde öldüğünü, en yakın mirasçılarının tamamı tarafından mirasın reddedildiğini açıklayarak kooperatif alacaklarının tahsili amacıyla A. C.'nın terekesinin tasfiyesini istemiştir.
 
 Mahkemece davanın TMK.nun 633. maddesinde öngörülen 3 aylık yasal süresi içinde açılmadığı gerekçesi ile davanın reddine karar verilmiştir. Hüküm süresi içinde davacı vekili tarafından temyiz edilmiştir.
@@ -33,6 +35,8 @@ Hal böyle olunca, iflas hükümlerine göre, tasfiyenin gerçekleştirilmesi ge
 Davacı vekilinin temyiz itirazları bu nedenlerle yerindedir. Kabulüyle hükmün 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/8325 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/390049000)
 
 Davacılar, davalı kooperatifçe diğer üyelere dairelerinin verildiğini, daha önceden kooperatifin kendilerini ihraç ettiğini, ancak mahkeme kararı ile ihraç kararının iptal edildiğini ileri sürerek, 5 ve 6 numaralı bağımsız bölümlerin kendi adlarına tesciline karar verilmesini talep ve dava etmiştir.
 
@@ -50,6 +54,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacılar vekili
 
 ## Yargıtay 23. HD 2014/7407 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/120327100)
+
 Davacı vekili, müvekkilinin davalı kooperatifin ortağı olduğunu, kendisine verilmesi gereken taşınmazın henüz tamamlanıp teslim edilmediğini, taşınmazın tam olarak bitirilmesi için gereken miktarın tespit ettirildiğini, kira kayıplarının da bulunduğunu ileri sürerek, taşınmazın kendilerine teslimine, eksik imalat bedeli olan 4.252.00 TL ile kira kaybı 3.850.00 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacı kooperatif üyesinin akçalı edimlerini yerine getirmediğinden, ortaklığının düşürüldüğünü, yargı kararı ile üyeliğe yeniden alındığını ancak kooperatif borçlarını halen ödemediğini, konutu teslim almaya da gelmediğini, bu nedenle ecrimisil talep edilemeyeceğini, konutların tüm üyelere aynı şekilde teslim edildiğini belirterek, davanın reddi gerektiğini savunmuştur.
@@ -65,6 +71,8 @@ Tasfiye haline girdiği anlaşılan davalı kooperatifin unvanına dava tarihind
 SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazının kabulü ile hüküm fıkrasının ikinci paragrafındaki “dava” ibaresinin hüküm fıkrasından çıkarılarak, yerine "18.11.2001 olan dava" ibaresinin yazılması suretiyle hükmün DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 23. HD 2014/6986 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/117982100)
 
 Davacı, davalı kooperatifin üyesi olduğunu, 21.11.2010 tarihinde yapılan olağanüstü genel kurul toplantısına ilişkin toplantı nisabı ile alınan kararların yasaya aykırı olduğunu, genel kurul gündeminde yer alan 7. maddenin anasözleşmeye aykırılık teşkil ettiğini ileri sürerek, genel kurul toplantısının iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -82,6 +90,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin
 
 ## Yargıtay 8. HD 2014/5889 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98518100)
+
 Davacı S.. T.. vekili, evlilik birliği içinde kooperatif üyeliği sonunda edinilen ve ölen eşi M.. adına tapuya tescil edilen Dikili’de 2086 ada parselde kayıtlı numaralı dubleks meskenin kooperatif üyeliğinden oturulur hale getirilmesine davacının ziynetlerini satarak ve çalışması sonunda elde ettiği gelirle katkıda bulunduğunu açıklayarak katkı payının tesbiti ile fazlaya ilişkin hakları saklı kalmak kaydıyla 6.000 TL'nin davalıdan tahsiline karar verilmesini istemiş, 17.06.2008 tarihinde harcını yatırdığı ıslah dilekçesi ile talebini 25.000 TL'ye yükseltmiştir.
 
 …
@@ -95,9 +105,13 @@ Davacı vekilinin temyiz itirazları bu bakımdan yerinde olduğundan kabulü il
 
 ## Yargıtay 23. HD 2014/4573 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115730400)
+
 Dairemiz'in 24.01.2014 tarihli geri çevirme kararı doğrultusunda Ticaret Sicil Memurluğu'ndan davacı kooperatifin en son tasfiye kurulu üyelerinin isimlerinin sorulduğu, Ticaret Sicil Memurluğu'nca, davalı kooperatifin 6102 sayılı Türk Ticaret Kanunu'nun geçici 7. maddesi uyarınca 07.03.2014 tarihinde re'sen sicilden silindiğinin cevaben bildirildiği anlaşılmıştır.
 
 ## Yargıtay 23. HD 2014/3888 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/114028200)
 
 Davacı vekili asıl ve birleşen davada, konfeksiyon ve tekstil alanında faaliyet gösteren davacının, dünyada ve ülkemizde yaşanan ekonomik krizin yanı sıra üçüncü kişi lehine verilen teminat senedinin icra takibine konu edilerek üretim tezgahlarına ve ürünlere haciz konulması nedeniyle borca batık duruma düştüğünü, iyileştirme projesinin uygulanması halinde borca batıklıktan kurtulabileceğini ileri sürerek, davacının iflasının bir yıl ertelenmesine karar verilmesini istemiş, birleşen davadan feragat ettiğini bildirmiştir.
 
@@ -117,6 +131,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl ve birleşen
 
 ## Yargıtay 15. HD 2014/3494 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105727900)
+
 İcra ve İflas Kanunu'nun 179. maddesinde sermaye şirketleri ve kooperatiflerin borçlarının aktifinden fazla olduğu idare ve temsil ile vazifelendirilmiş kimseler veya şirket ya da kooperatif tasfiye halinde ise tasfiye memurları veya bir alacaklı tarafından beyan ve mahkemece tespit edilirse önceden takibe gerek kalmadan bunların iflasına karar verileceği, ancak idare ve temsil ile görevlendirilmiş kimseler ya da alacaklılardan birinin, şirket veya kooperatifin mali durumunun iyileştirilmesinin mümkün olduğuna dair bir iyileştirme projesini mahkemeye sunarak iflasın ertelenmesini istemesi ve mahkemenin de projeyi ciddi bulması halinde iflasın ertelenmesine karar verileceği hükme bağlanmıştır. İ.İ.K'nın 179/a maddesinde mahkemece iflasın ertelenmesine karar verilen şirket ya da kooperatifin malvarlığının korunması için gerekli her türlü tedbiri alacağı düzenlenmiş, aynı kanunun 179/b maddesinde ise erteleme kararı üzerine rehnin paraya çevrilmesi yoluyla başlatılan takipler hariç, borçlu aleyhine 6183 sayılı Kanuna göre yapılan takipler de dahil olmak üzere hiç bir takip yapılamayacağı, evvelce başlatılmış takiplerin duracağı hükme bağlanmıştır.
 
 …
@@ -124,6 +140,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl ve birleşen
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/1949 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112776200)
 
 Davacı vekili, mahkemece karar bağlanan 2010/200 E, 389 K. sayılı dosyada vekil veya temsilci olmayan kimselerin huzuruyla davanın görülmüş ve karara bağlanmış olduğunu ileri sürerek, yargılanmanın yenilenmesini talep ve dava etmiştir.
 
@@ -142,9 +160,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2014/1552 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112378600)
+
 Sincan 4. İcra Müdürlüğü'nün 09.03.2012 ve 25.03.2013 tarihli yazılarında, müflis kooperatif hakkında iflas kararının kesinleştiği, 2. alacaklılar toplantısının 30.09.2011 tarihinde yapılmış olduğu, iflas masası oluşturulamadığından İİK'nın 222. maddesi uyarınca tasfiyenin res'en müdürlükçe yürütüldüğü, iflas masası oluşturulmak ve açılacak davalarda müflisi temsil etmesi için iflas idaresi seçilmek üzere 29.04.2013 tarihinde olağanüstü toplantı yapılmasına karar verildiği, aynı icra müdürlüğünün 07.05.2013 tarihli yazısında ise yeterli çoğunluk sağlanamadığından söz konusu toplantının 11.06.2013 tarihine ertelendiğinin belirtildiği görülmüştür.
 
 ## Yargıtay 23. HD 2014/1394 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/111152900)
 
 Davacı vekili, davalının sitenin ortak alanının bir bölümüne demir kapı ile kapatarak ve beton zemin oluşturarak kişisel park yeri haline getirmek suretiyle müdahale ettiğini ileri sürerek, müdahalenin men'ine ve eski hale getirilmesine karar verilmesi talep ve etmiştir.
 
@@ -162,6 +184,8 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle, hükmün BOZULMASINA �
 
 ## Yargıtay 23. HD 2014/1370 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/110964500)
+
 Davacı vekili, müvekkili kooperatifin üyesi olan davalının, asıl borç ve gecikme zammı ile birlikte bakiye 29.994,70 TL aidat borcunu ödememesi üzerine, aleyhinde başlatılan icra takibine itiraz ettiğini ileri sürerek, itirazın iptali ile %40 icra inkâr tazminatının davalıdan tahsilini talep ve dava etmiştir.
 
 Davalı vekili, müvekkilinin davalı kooperatife borcu olmadığını savunarak, davanın reddini istemiştir.
@@ -178,10 +202,14 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin
 
 ## Yargıtay 23. HD 2014/1253 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/110869600)
+
 Tasfiye haline giren kooperatifi 1163 sayılı Kooperatifler Kanunu'nun 98. ve dava tarihi itibariyle yürürlükte bulunan TTK'nın 450. maddeleri yollamasıyla 219/1. maddesi uyarınca davalarda tasfiye memurları temsil etmesi gerekir. Bu durumda mahkemece ilgili Ticaret Sicil Müdürlüğü'ne yazı yazılarak, gerekçeli kararın tebliğ ve davacılar A.. K.., H.. G.. ve İ.. G.. vekilinin temyiz tarihi itibariyle davacı kooperatifin tasfiye kurulu üyelerinin isim ve adresleri ile münferiden ya da müştereken temsile yetkili olup olmadıkları sorularak, davalı kooperatif adına Av. F.. İ..'e vekaletname veren M... Ö..ve Salih M. E..'un müşterek yetkili tasfiye kurulu üyesi olduğunun bildirilmesi ya da Salih M. E..un münferiden yetkili tasfiye kurulu üyesi olduğunun bildirilmesi halinde işlem yapılmadan dosyanın iadesi; başka kişilerin tasfiye kurulu üyesi olduğu ve münferiden temsile yetkili bulunduğunun bildirilmesi halinde aralarından biri tarafından, kooperatifi münferiden temsile yetkili bulunmadıklarının bildirilmesi halinde ise tamamı tarafından Av. F..
 İ..'e kooperatife temsilen verilmiş vekaletname var ise dosyaya sunulmasının temini; vekaletname sunulmaması halinde, gerekçeli karar, anılan davacılar vekilinin temyiz dilekçesi ve işbu geri çevirme kararının, ''tasfiye halinde koperatif tüzel kişiliğine'' tebliğ edilmesi, Tebligat Kanunu'nun 12 ve 13. maddeleri ile Tebligat Kanunu'nun Uygulanmasına Dair Yönetmelik'in 20 ve 21. madde hükümleri uyarınca tasfiye memurlarından ya da koşulları oluştuğu takdirde memur veya müstahdemlerinden birine kooperatif adına gerekçeli kararın tebliği ile işlemeye başlayan temyiz süresinin beklenmesi ve hükmü temyiz etmeleri halinde temyiz dilekçesinin eklenmesi ve temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın yerel mahkemesine geri çevrilmesi gerekmiştir.
 
 ## Yargıtay 8. HD 2014/778 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98540200)
 
 Davacı Şeref vekili, tarafların boşandıklarını, aralarında mal rejimine ilişkin bir anlaşma bulunmadığından yasal edinilmiş mallara katılma rejiminin geçerli olduğunu, davacı tarafından evlilikleri süresince herhangi bir kazancı olmayan ev hanımı davalının sigorta primleri ödenerek emekli olmasının sağlandığını ve yine birlikte oturmak amacıyla davalı adına üye oldukları kooperatife ait bütün aidat ve ödemelerin boşanma davası açılıncaya kadar davacı tarafından karşılanıp dava konusu Y.ilçesi E. mahallesi 15005 ada 4 parselde yer alan dubleks evin edinildiğini açıklayarak davalı adına olan taşınmazın tapu kaydının iptaliyle 1/2 oranında taraflar adına tapuya tesciline karar verilmesini, 14.11.2012 tarihinde harcını da yatırdığı dilekçesi ile davalarını ıslah ederek 21.07.2005 günü edinilen dava konusu taşınmazın yarısına isabet eden tutarın davalıdan alınarak davacıya ödenmesine, davacının fazlaya ilişkin hakları saklı tutularak şimdilik 150.000 TL'nin işlemiş ve işleyecek faizi ile davalıdan tahsilini istemiştir.
 
@@ -196,6 +224,8 @@ Dava konusu Y. E. mahallesi 15005 ada 4 parselde 1 numaralı dubleks meskenin do
 Davacı vekilinin temyiz itirazları bu bakımdan yerinde olduğundan kabulü ile hükmün açıklanan nedenlerle 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/23286 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/574347100) ⚠ Bedesten künyesindeki karar tarihi (19.12.2013) metindeki hüküm tarihiyle (12.12.2013) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Davacılar vekili, müvekkillerinden ...’un babası olan davalı ... ile yaptığı protokolle paydaşı bulundukları davacı şirket ve dava dışı İston Yapı End.
 

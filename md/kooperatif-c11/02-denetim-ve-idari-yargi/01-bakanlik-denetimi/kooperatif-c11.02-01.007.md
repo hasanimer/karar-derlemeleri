@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2025/802 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165379600)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; kooperatif yönetim kurulu kararının iptaline ilişkin asıl ve birleşen davalarda davalı kooperatif yönetim kurulunda kooperatifin tür değiştirme işlemlerinin tamamlanması için 06.10.2017 tarihi ile tür değişimi kararının alınacağı olağan üstü genel kurul toplantısı arasında pay sahiplerince yapılacak yeni pay alımı tekliflerinin reddine ilişkin yönetim kurulu kararında hukuka aykırılık bulunmadığını, davalı kooperatifin Kooperatifler Kanunu'nun 23. maddesine uygun şekilde tüm ortaklarına eşit hak ve imkanlarla ihtiyari pay artırım hakkı tanıdığı, ortaklarını bu haklarından gerek internet sitesinde yapılan duyuru ile gerekse de adreslerine gönderilen iadeli taahhütlü mektup ile bilgilendirdiği, davacıların 6 Ekim 2017 tarihinden sonra ve pay alım davetindeki şarta uymaksızın pay alım talebinde bulundukları, davalı kooperatifin tür değişikliği sürecinde sermayesini ve ortaklık yapısını nihai hale getirebilmek için yeni pay alımları için tarih sınırı koymasında davalı kooperatif ana sözleşmesi ve mevzuat anlamında bir aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -37,6 +39,8 @@ sınırlandırılmasının hukuka uygun olduğu, noter tespit tutanağı tarihi 
 H Ü K Ü M: Gerekçesi yukarıda açıklandığı üzere; 1-Yargıtay 6. Hukuk Dairesi'nin 21/01/2025 tarihli 2025/46 Esas, 2025/185 Karar sayılı bozma ilamına DİRENİLMESİNE, 2-Davacılar vekilinin asıl ve birleşen davalar yönünden istinaf başvurusunun HMK'nın 353/1.b.1 maddesi uyarınca AYRI AYRI ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2025/701 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157515000)
 
 Davalı vekili cevap dilekçesinde özetle; dava konusu bonolar incelendiğinde takip tarihi itibariyle zaman aşımına uğraması sebebiyle kambiyo senedi niteliğine haiz olmadığını, bu sebeple Türk Ticaret Kanunu'nun 4.maddesinde öngörülen ticari işlerden sayılamayacağını ve görevsizlik kararı verilerek dosyanın görevli Asliye Hukuk Mahkemesine sevkini talep ettiklerini, icra dosyasına yaptıkları itirazın haklı nedenlere dayandığını, senetler zaman aşımına uğradığından kambiyo vasfını kaybettiğini, soyut borç ikrarı bulunduğunu, davacı tarafın zamanaşımına uğramış taleplerinin dinlenmesinin mümkün olmadığını, davacı tarafça sadece zaman aşımına uğrayan bonoya dayanılarak takip başlatıldığını, dava dilekçesinde varlığı iddia edilen hukuki ilişkiden icra takibinde hiç bahsedilmediğini, bu sebeple aradaki borç alacak ilişkisinde sebepsiz zenginleşme ya da karz akdine uygulanan zaman aşımı süresine atıf yapılamayacağını, genel takip yoluyla yapılan bono alacağının da senet zaman aşımı süresine tabi olduğunun Yargıtay'ın istikrar kazanmış içtihatlarında açıkça ortaya konduğunu, zaman aşımının bir an için geçmediği varsayılsa dahi dava konusu senetlerin tek başına ispat kudreti bulunmadığını,
 zaman aşımına uğramış kambiyo senedinin hukuki uyuşmazlığın ispatı açısından yazılı delil başlangıcı mertebesinde olup davanın söz konusu senetlere dayalı olarak kabulünün mümkün olmadığını, davacı taraf kooperatif alacağına ilişkin olarak söz konusu senetlerin verilmiş olduğunu beyan etse de senet incelendiğinde ön yüzünde "malen" kaydının yer aldığını, davacı ... tarafından da müvekkiline herhangi bir malzeme ya da mal tesliminin söz konusu olmadığını, kooperatifin ayrı bir tüzel kişiliği bulunup müvekkili ...'un hangi sebeple kooperatif borcuna ilişkin ödeme yapmayı taahhüt ettiğinin de anlaşılamadığını, dava dilekçesinde de hukuki ilişkiyi ispat edecek zaman aşımına uğramış senet dışında başkaca bir delil ibraz edilemediğini, davacı yanın dilekçesinde ileri sürdüğü İzmir 2.
@@ -65,6 +69,8 @@ Davacı vekilinin istinaf itirazlarının yukarıda açıklanan nedenlerle ESAST
 
 ## İstanbul BAM 45. HD 2025/573 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151239500)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, " ... bilirkişi raporuna göre, yüklenici olan müflis şirketin yaptığı toplam işin bedelinin 110.494.280,00 olduğu, değişik iş dosyasında tespit edilen eksik ve ayıplı işler nedeniyle oluşan nesafet bedelinin 5.549.371,28 olduğu,yapılan toplam iş bedelinden bu miktar düşüldüğünde yüklenici olan müflis şirketin yaptığı işin bedelinin 104.944.908,72 olduğu, davacının iş bedeli olarak ödediği miktarın 103.741.459,28 olduğu gözönüne alındığında fazla ödenen iş bedelinin bulunmadığı " gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -77,6 +83,8 @@ Taraflar arasında imzalanan inşaat sözleşmesinin 2. maddesinde "...Müteahhi
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davacının istinaf başvurusunun KABULÜ ile, BAKIRKÖY 3. ASLİYE TİCARET MAHKEMESİ'nin 15/10/2020 tarihli ve 2015/842 Esas 2020/655 Karar sayılı kararının 6100 sayılı HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2025/329 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125195800)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; davacıların, davalı kooperatifin ortaklarından oldukları, kooperatifin 10 üyeli olduğu, davalı kooperatifin 20/09/2009 tarih ve 2009/33 sayılı kararı ile davacıların kooperatif üyeliğinden çıkarılmalarına karar verildiği, verilen bu karara karşı davacılar tarafından İstanbul 15. Asliye Ticaret Mahkemesi'nin 2009/945 E.
 
@@ -91,6 +99,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere,1-Davalı vekilinin istin
 
 ## İstanbul BAM 45. HD 2025/186 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1117995900)
+
 Bunların suç teşkil eden fiil ve hareketlerinden ve özellikle kooperatifin para ve malları bilanço, tutanak, rapor ve başka evrak, defter ve belgeleri üzerinde işledikleri suçlardan dolayı kamu görevlisi gibi cezalandırılır." 1163 sayılı Kanun'un Muhasebe Usulü Ve Defterler başlıklı 89.maddesinde; "(Değişik: 15/2/2018-7099/9 md.) Kooperatiflerin, kooperatif birliklerinin, kooperatif merkez birliklerinin ve Türkiye Milli Kooperatifler Birliğinin muhasebe usulleri ve mecbur olarak tutacakları defterler hakkında 13/1/2011 tarihli ve 6102 sayılı Türk Ticaret Kanunu hükümleri uygulanır. Bu maddenin uygulanmasına ilişkin usul ve esaslar Gümrük ve Ticaret Bakanlığınca çıkarılacak tebliğ ile belirlenir..." 1163 sayılı Kanun'un Cezai Sorumluluk başlıklı Ek 2 maddesinde; "(Ek: 6/10/1988 - 3476/26 md.; Değişik:
 23/1/2008-5728/340 md.) 8 inci maddenin üçüncü ve dördüncü fıkralarına, 16 ncı maddenin beşinci fıkrasına, 24 üncü maddenin birinci fıkrasına, 46 ncı maddenin ikinci fıkrasına, 56 ncı maddenin ikinci ve altıncı fıkralarına, 59 uncu maddenin dördüncü, altıncı, yedinci ve sekizinci fıkralarına, 62 nci maddenin ikinci fıkrası gereği sorumlulukları altında bulunan para, mal, defter, belge ve diğer kooperatif varlıklarını teslim etmeyen ve 90 ıncı maddenin beşinci fıkrasına aykırı hareket eden kooperatif ve üst kuruluşlarının yönetim kurulu üyeleri ve memurları ile 72 nci maddenin dördüncü fıkrasına aykırı hareket eden kooperatif üst kuruluşlarının yönetim kurulu üyeleri üç aydan iki yıla kadar hapis ve elli günden beşyüz güne kadar adlî para cezası ile cezalandırılırlar." hükümleri yer almaktadır. Davacılar vekili 14/06/2024 tarihli dilekçesi ile genel kurul karar defteri, yönetim kurulu karar defteri ve sair belgelerin tedbir yoluyla teslimini talep etmiş, mahkemenin 25/06/2024 tarihli ara kararıyla "tedbir talebinin kabulü ile dava konusu ...
 
@@ -102,6 +112,8 @@ Bu nedenle, 29/5/1997 gün, 4/6 sayılı İçtihadı Birleştirme Kararında yaz
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalılar vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1.b.1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2024/1743 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100778100)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, genel kurulda alınan 7 ve 8 no'lu kararlara ilişkin ret oyu verildiği ve geçerli bir muhalefet şerhinin bulunduğu hususu ispat edilemediğinden bu kararlara yönelik iptal isteminin reddine, 5 ve 6 no'lu kararların iptaline yönelik talepleri bakımından, davacıların kararlara ret oyu verip, maddelere ilişkin usulüne uygun muhalefet şerhleri bulunduğundan bu maddelerin iptalini talep edebilecekleri sonucuna ulaşılmakla birlikte alınan kararların kanun, ana sözleşme ve objektif iyiniyet kurallarına bir aykırılık bulunmadığı tespit edilmekle bu maddelere yönelik iptal talebinin reddine karar verilmiştir.
 
@@ -122,6 +134,8 @@ Dosya kapsamına göre; davacıların, yönetim ve denetim kurulu faaliyet rapor
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacılar vekilinin istinaf başvurusunun KISMEN KABULÜ ile Bakırköy 2. Asliye Ticaret Mahkemesi'nin 2024/379 Esas - 2024/562 Karar sayılı 29/05/2024 tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2024/1660 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1099446400)
 
 Dava, yargılamanın iadesi istemine ilişkindir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 2. D. 2020/2181 E., 2022/2065 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/797048000)
+
 DAVALI İDARELERİN SAVUNMALARI :
 
 …
@@ -35,6 +37,8 @@ Yargı kararları göz önüne alınarak hazırlanan ve 20/11/2021 günlü, 3166
 Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle ve mümkün olan süratle sonuçlandırılması, yargının görevidir.” şeklinde ifade edilen temel ilkeye işlerlik kazandırılması gerek Avukatlık Kanunu'ndaki vekalet ücretini avukatın emek ve mesaisine bağlayan ilke gerekse Avukatlık Asgari Ücret Tarifesi'nin yukarıda yer verilen hükmü birlikte değerlendirildiğinde, seri davalarda her bir dava için harcanan emek ve mesainin bağımsız açılan diğer davalar ile aynı olamayacağı, bu davalara ilişkin vekalet ücretinin, hakkaniyet ilke ve ölçüleri çerçevesinde, avukatın harcadığı emek ve mesaisi de göz önünde bulundurularak, adil ve kademeli bir şekilde düzenlenmesi ve böylece yargıya ve adalete erişimin önündeki engellerin kaldırılması amaçlanmıştır.
 
 ## Danıştay 2. D. 2020/2241 E., 2022/2064 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861093100)
 
 DAVALI İDARELERİN SAVUNMALARI :
 
@@ -50,6 +54,8 @@ Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle v
 
 ## Danıştay 2. D. 2020/2182 E., 2022/2063 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861033800)
+
 DAVALI İDARELERİN SAVUNMALARI :
 
 …
@@ -63,6 +69,8 @@ Yargı kararları göz önüne alınarak hazırlanan ve 20/11/2021 günlü, 3166
 Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle ve mümkün olan süratle sonuçlandırılması, yargının görevidir.” şeklinde ifade edilen temel ilkeye işlerlik kazandırılması gerek Avukatlık Kanunu'ndaki vekalet ücretini avukatın emek ve mesaisine bağlayan ilke gerekse Avukatlık Asgari Ücret Tarifesi'nin yukarıda yer verilen hükmü birlikte değerlendirildiğinde, seri davalarda her bir dava için harcanan emek ve mesainin bağımsız açılan diğer davalar ile aynı olamayacağı, bu davalara ilişkin vekalet ücretinin, hakkaniyet ilke ve ölçüleri çerçevesinde, avukatın harcadığı emek ve mesaisi de göz önünde bulundurularak, adil ve kademeli bir şekilde düzenlenmesi ve böylece yargıya ve adalete erişimin önündeki engellerin kaldırılması amaçlanmıştır.
 
 ## Danıştay 2. D. 2020/2240 E., 2022/2062 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858184800)
 
 DAVALI İDARELERİN SAVUNMALARI :
 
@@ -78,6 +86,8 @@ Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle v
 
 ## Danıştay 2. D. 2020/2225 E., 2022/2061 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861776000)
+
 DAVALI İDARELERİN SAVUNMALARI :
 
 …
@@ -91,6 +101,8 @@ Yargı kararları göz önüne alınarak hazırlanan ve 20/11/2021 günlü, 3166
 Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle ve mümkün olan süratle sonuçlandırılması, yargının görevidir.” şeklinde ifade edilen temel ilkeye işlerlik kazandırılması gerek Avukatlık Kanunu'ndaki vekalet ücretini avukatın emek ve mesaisine bağlayan ilke gerekse Avukatlık Asgari Ücret Tarifesi'nin yukarıda yer verilen hükmü birlikte değerlendirildiğinde, seri davalarda her bir dava için harcanan emek ve mesainin bağımsız açılan diğer davalar ile aynı olamayacağı, bu davalara ilişkin vekalet ücretinin, hakkaniyet ilke ve ölçüleri çerçevesinde, avukatın harcadığı emek ve mesaisi de göz önünde bulundurularak, adil ve kademeli bir şekilde düzenlenmesi ve böylece yargıya ve adalete erişimin önündeki engellerin kaldırılması amaçlanmıştır.
 
 ## Danıştay 2. D. 2020/2152 E., 2022/2060 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858194800)
 
 DAVALI İDARELERİN SAVUNMALARI :
 
@@ -106,6 +118,8 @@ Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle v
 
 ## Danıştay 2. D. 2020/2227 E., 2022/2059 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858277800)
+
 DAVALI İDARELERİN SAVUNMALARI :
 
 …
@@ -119,6 +133,8 @@ Yargı kararları göz önüne alınarak hazırlanan ve 20/11/2021 günlü, 3166
 Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle ve mümkün olan süratle sonuçlandırılması, yargının görevidir.” şeklinde ifade edilen temel ilkeye işlerlik kazandırılması gerek Avukatlık Kanunu'ndaki vekalet ücretini avukatın emek ve mesaisine bağlayan ilke gerekse Avukatlık Asgari Ücret Tarifesi'nin yukarıda yer verilen hükmü birlikte değerlendirildiğinde, seri davalarda her bir dava için harcanan emek ve mesainin bağımsız açılan diğer davalar ile aynı olamayacağı, bu davalara ilişkin vekalet ücretinin, hakkaniyet ilke ve ölçüleri çerçevesinde, avukatın harcadığı emek ve mesaisi de göz önünde bulundurularak, adil ve kademeli bir şekilde düzenlenmesi ve böylece yargıya ve adalete erişimin önündeki engellerin kaldırılması amaçlanmıştır.
 
 ## Danıştay 2. D. 2020/2242 E., 2022/2058 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861098500)
 
 DAVALI İDARELERİN SAVUNMALARI :
 
@@ -134,6 +150,8 @@ Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle v
 
 ## Danıştay 2. D. 2020/2226 E., 2022/2057 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859979400)
+
 DAVALI İDARELERİN SAVUNMALARI :
 
 …
@@ -148,6 +166,8 @@ Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle v
 
 ## Danıştay 2. D. 2020/2183 E., 2022/2056 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861045900)
+
 DAVALI İDARELERİN SAVUNMALARI :
 
 …
@@ -161,6 +181,8 @@ Yargı kararları göz önüne alınarak hazırlanan ve 20/11/2021 günlü, 3166
 Bu çerçevede; gerek Anayasa'nın 141. maddesinde “Davaların en az giderle ve mümkün olan süratle sonuçlandırılması, yargının görevidir.” şeklinde ifade edilen temel ilkeye işlerlik kazandırılması gerek Avukatlık Kanunu'ndaki vekalet ücretini avukatın emek ve mesaisine bağlayan ilke gerekse Avukatlık Asgari Ücret Tarifesi'nin yukarıda yer verilen hükmü birlikte değerlendirildiğinde, seri davalarda her bir dava için harcanan emek ve mesainin bağımsız açılan diğer davalar ile aynı olamayacağı, bu davalara ilişkin vekalet ücretinin, hakkaniyet ilke ve ölçüleri çerçevesinde, avukatın harcadığı emek ve mesaisi de göz önünde bulundurularak, adil ve kademeli bir şekilde düzenlenmesi ve böylece yargıya ve adalete erişimin önündeki engellerin kaldırılması amaçlanmıştır.
 
 ## Danıştay 2. D. 2020/1318 E., 2022/2055 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859973400)
 
 DAVALI İDARELERİN SAVUNMALARI :
 

@@ -57,6 +57,8 @@ Davacı ... İdaresi vekili ve davalı ... vekilinin temyiz itirazlarının redd
 
 ## Yargıtay HGK 2025/717 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206054200)
+
 Davacı vekili dava dilekçesinde, Araç ilçesi ... Köyünde bulunan ve kadastro tespitinde davalı ... adına 1 91... parsel numarası ile tespit ve tescil edilen taşınmazın gerçekte köy boşluğu olduğunu ileri sürerek tapu kaydının iptali ile köy boşluğu olarak bırakılmasına karar verilmesini talep etmiştir.
 
 …
@@ -71,6 +73,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2025/510 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174666100)
+
 Hal böyle olunca; doğru sonuca ulaşılabilmesi için mahkemece, çekişmeli taşınmazın imar planı sınırları içinde kalıp kalmadığı, imar planı sınırları içinde kalıyorsa imar planının hangi tarihte kesinleştiği tereddüte yer bırakmayacak şekilde belirlenmeli, çekişmeli taşınmazı kapsayan, tespit tarihinden 15-20-25 yıl öncesine ait üç farklı tarihte çekilmiş hava fotoğrafları Harita Genel Komutanlığı'ndan tarihleri açıkça yazılmak suretiyle istenilerek dosya arasına konulmalı, bundan sonra çekişmeli taşınmazı iyi bilen yerel bilirkişiler, taraf tanıkları, tespit bilirkişileri, 3 kişilik ziraatçı bilirkişi kurulu, fen bilirkişisi ve jeodezi ve fotogrametri mühendisi bilirkişisinin katılımıyla yeniden keşif yapılmalı ve yapılacak bu keşifte; taşınmazın geçmişte ne durumda bulunduğu, öncesinin imar-ihyaya muhtaç yerlerden olup olmadığı, imar-ihyaya muhtaç yerlerden ise buna en erken ne zaman başlanıldığı ve imar-ihyanın ne zaman tamamlandığı, taşınmaz üzerindeki zilyetliğin hangi tasarruflarla, kim tarafından ve ne şekilde sürdürüldüğü, üzerinde bulunan zeytin ağaçlarının yaşlarının ne olduğu, zeytin ağaçlarının deliceden aşılanıp aşılanmadığı, deliceden aşılanmış ise aşı yaşının kaç
 olduğu hususları etraflıca sorulup maddi olaylara dayalı olarak açıklattırılmalı, bilirkişi ve tanık beyanları arasında çelişki olduğu takdirde yüzleştirme yapılmak suretiyle çelişkinin giderilmesine çalışılmalı; ziraat mühendisleri bilirkişi kurulundan, taşınmazın eğimini, niteliğini, toprak yapısını, bitki örtüsünü, öncesinin imar-ihya gerektiren yerlerden olup olmadığını, imar-ihya gerektiren yerlerden ise imar-ihyanın hangi tarihte başlayıp tamamlandığını, ekonomik amaca uygun zilyetliğin hangi tarihten beri hangi tasarruflar ile sürdürüldüğünü, üzerinde bulunan zeytin ağaçlarının yaşını, zeytin ağaçlarının deliceden aşılanıp aşılanmadığını, deliceden aşılanmışsa aşı yaşlarını ve yoğunluğunu açıklayan, komşu taşınmazlarla mukayeseli değerlendirmeyi içeren, önceki bilirkişi raporlarını da irdeler şekilde bilimsel verilere dayalı rapor aldırılmalı, çekişmeli taşınmaz ve çevresinin yakın plan panoramik fotoğrafları çektirilip fotoğraflar üzerinde çekişmeli taşınmaz sınırları kabaca işaretlettirilmeli; jeodezi ve fotogrametri mühendisi bilirkişiye yukarıda belirtilen tarihlerde çekilmiş hava fotoğrafları üzerinde stereoskop aletiyle inceleme yaptırılarak, çekişme konusu (A) ve (D)
 harfleriyle gösterilen taşınmaz bölümlerinin önceki ve şimdiki niteliğini, sınırlarını ve taşınmaz üzerinde sürdürülen zilyetliğin başlangıcını, şeklini ve süresini açıklayan rapor düzenlettirilmeli, sunulan raporda çekişmeli taşınmazın memleket haritası ve uydu fotoğrafları üzerindeki konumu gösterilmeli; fen bilirkişisinden, keşfi takibe ve denetlemeye imkan verir kroki ve ayrıntılı rapor alınmalı; mahalli bilirkişi ve tanık beyanları, teknik raporlar ile denetlenmeli; yapılan araştırma ve inceleme neticesinde dava konusu taşınmazın öncesi itibariyle imar-ihyaya muhtaç yerlerden olduğunun anlaşılması halinde, iktisap edilebilmesi için emek ve masraf yapılarak tarıma elverişli hale getirildikten sonra, dava tarihine kadar 20 yıllık kazandırıcı zamanaşımı süresinin davacı lehine nizasız, fasılasız ve malik sıfatıyla geçmesi gerektiği dikkate alınmalı; çekişme konusu taşınmaz imar planına alınmış ise, imar planına alınma tarihleri itibariyle davacı yararına zilyetlikle iktisap şartlarının oluşup oluşmadığı kesin olarak saptanmalı; taşınmazın öncesinin imar-ihyaya muhtaç yerlerden olmadığının tespit edilmesi halinde ise 3402 sayılı Yasa'nın 14. maddesinde öngörülen zilyetlikle
@@ -81,6 +85,8 @@ kazanım şartlarının davacı lehine gerçekleşip gerçekleşmediği araştı
 Asıl ve birleşen davanın davacılar vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay HGK 2024/514 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087928100)
 
 Davacı vekili; 3402 sayılı Kadastro Kanunu'nun Ek 4 üncü maddesi kapsamında yapılan kadastro çalışması sonunda Antalya ili Aksu ilçesi Atatürk Mahallesi 14151 ada 33 parsel sayılı taşınmazın orman sayılmayan alanda kaldığının tespit edildiğini, beyanlar hanesine ise davalı ...'in kullanımında olduğunun şerh düşüldüğünü, taşınmazı 2004 yılından beri müvekkilinin kullanıldığını, taraflar arasında güven ilişkisi bulunması nedeniyle taşınmazdaki elektrik aboneliğinin başlatma konusunda davalının yardımcı olduğunu ve aboneliğin üzerinde kaldığını, hatalı tespitin de bundan kaynaklandığını ileri sürerek, dava konusu taşınmazın kadastro tespitinin iptaliyle müvekkilinin zilyetlik hak sahipliği bulunduğunun saptanmasına ve kadastro tespitinin buna göre düzeltilmesine karar verilmesini talep etmiştir.
 
@@ -98,6 +104,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2023/984 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963031400)
+
 Davacı vekili dava dilekçesinde; müvekkilinin ... ili Söke ilçesi Ağaçlı Mahallesi 157 ada 11 parsel sayılı taşınmazın maliki olduğunu, dava konusu 157 ada 12 parsel sayılı taşınmazın 03.03.2016 tarihinde davalı tarafından satın alındığını, bu taşınmazların birbirine bitişik olduğunu ve aynı çit içerisinde yer aldığını, müvekkilinin taşınmazında ceviz, dava konusu taşınmazda ise zeytin ağaçları bulunduğunu, davacının eşi ile satıcı arasında inançlı işleme dayalı tapu iptali ve tescil davası olduğunu, satıcının taşınmazı müvekkiline kiraladığını ve dava konusu taşınmazı yıllardır müvekkilinin kullandığını ileri sürerek 5403 sayılı Kanun'un 8/İ maddesinde düzenlenen önalım hakkı nedeniyle dava konusu 157 ada 12 parsel sayılı taşınmazın müvekkili adına tesciline karar verilmesini talep etmiştir.
 
 …
@@ -109,6 +117,8 @@ Bilirkişi raporlarına ekli fotoğraflar ve uydu görüntüsünde de taşınmaz
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Kanun’un 371 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2022/1636 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858597500)
 
 Mahkemece; çekişmeli taşınmazın emek ve masraf sarf edilerek tarım arazisi haline getirildiği ve taşınmaz üzerinde ... ve arkadaşları yararına kazandırıcı zamanaşımı zilyetliği ile edinme koşullarının gerçekleştiği kabul edilmek suretiyle karar verilmiş ise de; yapılan araştırma ve uygulama hüküm vermeye yeterli bulunmamaktadır.
 
@@ -122,6 +132,8 @@ Keşif sırasında dinlenilecek yerel bilirkişiler ve taraf tanıklarından çe
 Davalı-birleşen davada davacı Hazine vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen ve yukarıda açıklanan ilave gerekçe ve nedenlerle 6100 sayılı Hukuk Muhakemeleri Kanunu’nun Geçici 3. maddesi uyarınca uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2014/529 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84105500)
 
 Mahkemece, 07.06.2007 tarihli ilk kararda dava konusu taşınmazların davalı tarafça tam hudutlarının ve yerinin bilinemediği, bu yerlerin Devletin hüküm ve tasarrufu altındaki yerlerden olduğu ve özel mülkiyete konu olamayacağından dava konusu yerlerle ilgili davanın esastan reddine karar verilmiştir. İl karar Hazine vekili tarafından TMK.nun 713/6.maddesi uyarınca karar verilmesi için temyiz edilmiştir.
 

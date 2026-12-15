@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay Vergi Dava Daireleri Kurulu 1996/101 E., 1997/370 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17538200)
+
 Dosyadaki belgelerin incelenmesinden; 30.6.1992 tarihinde yapılan olağan genel kurul toplantısında yönetim kurulunun eski üyeleri yerine yeni üyeler seçildiği, bu üyelerin 6.7.1992 tarihinde yaptığı toplantıda kooperatifi temsileyetkili kişilerin kimler olduğu saptanarak bu hususun, 1163 sayılı Yasanın 61 inci maddesi uyarınca ticaret siciline bildirilmiş olduğu, ticaret sicil memurluğunun dosyada bulunan 7.7.1992 tarih ve 613 sayılı yazısıyla kanıtlıdır. Genel kurul toplantısının ve yönetim kurulu seçiminin yapıldığı 30.6.1992 gününde, bir önceki yönetim kurulu başkan ve üyelerinin temsil yetkisinin sona ermiş olduğunda kuşku bulunmadığından, tüzel kişilik adına bu tarihten sonra yapılacak tüm bildirimlerin kooperatifi temsile yetkililer tarafından yerine getirilmesi gerekmektedir. Öte yandan Vergi Usul Kanununun yöneticilerin sorumluluğuna ilişkin 10 uncu maddesinde de yöneticilerin, yönetimde bulundukları dönemler itibarıyla vergi ile ilgili ödevlerin yerine getirilmesinden sorumlu tutulmaları esası benimsenmiştir.
 
 Genel Kurulun yapıldığı toplantı tarihinden sonra tüzel kişiliğin yasal temsilcileri olan yeni yönetim kurulu tarafından istihkaklardan kesilen vergiler nedeniyle herhangi bir beyanname verilmemiştir. Yasal temsilcilik görevi 30.6.1992 tarihinde sona ermiş bulunan yönetim kurulu eski başkanı tarafından, görev süresinin sona ermesinden sonra verilen beyannamenin, kooperatif tüzel kişiliğini bağlayıcı nitelik taşımadığı açıktır. Bu nedenle usulüne uygun olarak tahakkuk ettiği halde vadesinde ödenmeyen bir kamu alacağının varlığından söz edilemeyeceğinden, ödeme emrinin iptali yolundaki ısrar kararında hukuka aykırılık bulunmamaktadır.
@@ -50,6 +52,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının davacı
 
 ## Yargıtay 6. HD 2023/3806 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985293100)
+
 Davalı vekili cevap dilekçesinde özetle davalı kooperatifin 1163 sayılı Kooperatifler Kanunun 81. maddesi 2. fıkrası ve ana sözleşmesinin 85. maddesi hükümleri uyarınca anasözleşmede gösterilen işlerini tamamladığını, ferdi mülkiyete geçerek konutları ortaklar adına tescil ettirdiğini, amacına ulaştığını, genel kurullarda alınan ve kesinleşmiş kararlar uyarınca da kooperatifin elinde kalan gayrimenkullerin satılması ve tasfiyenin tamamlanması gerektiğini, mevcut tasfiye kurulunun bu amaçla dava konusu edilen malların satışı için ilan verdiğini ve ihale duyurusu yaptığını, davacının talebi kooperatifin tasfiyesini engellemeye yol açacak nitelikte olup, hukuken korunamayacağını, kooperatife ait 3, 4, 14, 17 no.lu evler ile 201, 202, 203, 204, 205 no.lu dükkanların satışlarının Bakanlık temsilcilerinin katıldığı genel kurulda oy birliğiyle kabul edildiğini, tasfiye kurulunun bu işlemlerinden dolayı yine oybirliği ile ibra edildiğini, davalı kooperatifin 13.03.2011 tarihli genel kurulunda tasfiye kurulu asıl ve yedek üyelerinin seçildiğini, 04.03.2012 tarihli genel kurulda kooperatife ait gayrimenkullerin satışı ile ilgili olarak yönetim kurulunca hazırlanan gayrimenkul satış
 şartnamesinin kabul edildiğini ve mevcut yönetim-tasfiye kurulunun görevine devam etmesinin kararlaştırıldığını, 31.03.2013 tarihli genel kurulda tasfiye kurulunun ibra edildiğini ve satışı yapılamayan gayrimenkullerin satış bedellerinin düşürülmesine karar verildiğini, 06.04.2014 tarihli genel kurulda tasfiye kurulunun ibra edildiğini, söz konusu gayrimenkullerin satışına ilişkin olarak genel kurul kararları uyarınca dört kez ihale düzenlendiğini, kooperatife ait gayrimenkullerin satışından elden edilen gelirin, genel kurul kararları uyarınca davacı ...'un yetkisinde bulunan Tek-Ün Sitesi yönetimine ait banka hesaplarına yatırıldığını, site bilançolarında da yer aldığını, genel kurul kararları uyarınca elde edilen gelirden üyenin payına düşen miktarlar ile devlete ödenmesi gereken ve taksitlendirilen vergilerin taksitleri ödendiğini, altyapı işlerinin yapımında kullanıldığını, kalan miktarın isteyen üyenin banka hesabına yatırıldığını, aynı zamanda site kat maliki olan üyelerin bazılarının talebi doğrultusunda Tek-Ün Sitesindeki ödemelerine mahsup edildiğini, sonuç olarak kooperatife ait gayrimenkullerin satışının Kooperatifler Yasası ve genel kurul kararlarına uygun olarak aleni
 ve şeffaf bir şekilde yapıldığını, 06.04.2014 tarihinde yapılan genel kurul toplantısında kooperatifin yararına olabilecek bazı işlemlerin yapılabilmesi için tasfiyeden dönüş konusunun görüşüldüğünü Bakanlık Temsilcisinin tutanağa düştüğü kayıtta tasfiyeden dönüşle ilgili işlemlerin 81. maddeye uyarlılığının bulunmadığını belirttiğini, Çevre ve Şehircilik Bakanlığı Mesleki Hizmetler Genel Müdürlüğünün 14.10.2016 tarihli 28526468-045.99 sayılı davacı ... ’a gönderilen bilgi yazısında, davalı S.S.
@@ -65,6 +69,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 370 nci 
 
 ## Yargıtay 23. HD 2020/2308 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/590999700)
+
 Davacı vekili, davalı kooperatifin üyesi olan müvekkilinin kooperatifin 19.06.2010 tarihli Olağan Genel Kurulun yönetim ve denetim kurulu seçimi ile ilgili olan (8) no.lu kararının iptali talebi ile açtığı davanın kabulüne karar verildiğini, kararın Yargıtay denetiminden geçerek 06.10.2015 tarihinde kesinleşmesiyle davalı kooperatifin organsız kaldığını bu sürede davalı kooperatif yöneticilerinin kooperatif adına usulsüz olarak işlemler yaparak kooperatifi borçlandırmaya devam ederek üyeleri 11 ve 18 Haziran 2016 tarihinde gerçekleştirilecek olan seçimli olağan genel kurulu toplantısına davet ettiklerini, hukuken yok hükmünde olan yetkisiz yönetim ve denetim kurullarınca bu genel kurul toplantısının yapılmasının telafisi güç veya imkansız zararlara sebebiyet vereceğini ileri sürerek bu genel kurulların tedbiren durdurulmasına, organsız kalan davalı kooperatife kayyım atanarak kooperatifin idaresinin kayyıma devredilmesine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, 22.06.2013 tarihinde yapılan olağan genel kurulu'nun 7. maddesi ile 3 yıl için yeni yönetim ve denetim kurulu üyelerinin seçildiğini, bu genel kurul aleyhine açılmış herhangi bir davanın mevcut olmadığını, bu yönetimin görevinin başında olduğunu savunarak haksız davanın ve tedbir talebinin reddini istemiştir.
@@ -76,6 +82,8 @@ Mahkemece iddia, savunma ve tüm dosya kapsamına göre; davalı kooperatifin Y�
 SONUÇ: Yukarıda açıklanan nedenlerle İstanbul Bölge Adliye Mahkemesi 17. Hukuk Dairesi kararına ilişkin davacı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 23. HD 2015/8522 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/203891900)
 
 Davacı vekili, görevsiz ... Sulh Hukuk Mahkemesi'ne sunduğu dava dilekçesinde, davalı kooperatifin 07.05.1993 tarihinde kuruluşunu tamamladığını, 15 yıl süreli kooperatif anasözleşmesi bulunduğunu, konut kooperatifi olarak ...Köy sahilinde aldığı tarlanın arsaya dönüşümünden sonra 39 ortak ve bir bekçi evi olmak üzere 40 konut yapımına başlandığını ve bitirildiğini, kooperatifin 15 yıllık tüzel kişilik süresinin bittiğini, yönetim kurulunca süre uzatımı ile ilgili hiçbir uygulama girişiminde bulunulmadığını, kooperatifin ortaklar adına iskân tapularının tescili yapılmadığı için amacına da ulaşamadığını ileri sürerek, ... Yapı Kooperatifi'nin tasfiye işlemlerinin yapılması için ...Bakanlığı ...
 
@@ -95,6 +103,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2015/1656 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202092600)
+
 Davacılar, davalı kooperatif yönetim kurulunun 30.06.2013 tarihli olağan genel kurulda ibra edilmediğini, 10.11.2013 tarihli genel kurulda ise bilanço ile gelir gider tablosunun denetim kurulu incelemesine sunulmadan oylamaya açıldığını, hakkında kamu davası açılmış olan yönetim kurulu üyelerinin azli veya göreve devamı hakkında karar alınması için gündeme madde eklenmediğini, denetim kurulu raporu okunmadan yönetim kurulunun ibra edildiğini, olağanüstü genel kurul toplantısında üye olmayan ... ve ...'e oy kullandırıldığını, usulsüz kullandırılan oyların genel kurul kararlarını etkilediğini ileri sürerek, 10.11.2013 tarihli davalı kooperatif genel kurul kararlarının iptalini talep ve dava etmiştir.
 
 Davalı vekili, davacılardan ...'ın genel kurulda kooperatif üyesi ...'ye vekaleten oy kullanması nedeniyle dava açma ehliyetinin bulunmadığını, iptal davası açılması için tüm davacıların genel kurul tutanağında muhalefet şerhinin bulunması gerektiğini, ayrıca genel kurulda oy kullanan ... ve ...'ün kooperatif üyesi olduklarını savunarak, davanın reddini istemiştir.
@@ -106,6 +116,8 @@ Gündeme 1163 sayılı Kooperatifler Kanunu'nun 56/3, anasözleşmenin 43/son ve
 SONUÇ: Yukarıda (1) no'lu bentte açıklanan nedenlerle, davalı vekilinin diğer temyiz itirazlarının reddine, (2) no'lu bentte açıklanan nedenlerle, temyiz itirazlarının kabulü ile kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/1137 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202076600)
 
 Davacı vekili, davalı kooperatifin 12.06.2012 tarihinde yapılan genel kurulunda süresi biten yönetim ve denetim kurulu üyelerinin yerine seçim yapmadığını, bu nedenle kooperatifin organlarında boşluk olduğunu ileri sürerek, 6102 saylı TTK'nın 530. maddesi gereğince davalı kooperatife organlarını oluşturması için süre verilmesini talep ve dava etmiştir.
 
@@ -123,6 +135,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2013/6989 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/524134900)
+
 Davacı vekili, davalı kooperatifin feshi ve tasfiye kurulu atanması için açtıkları dava sırasında davalı kooperatifi temsil edecek organ olmaması sebebiyle kooperatife kayyım atanması için taraflarına süre verildiğini ileri sürerek, davalı kooperatife kayyım atanmasını talep ve dava etmiştir.
 
 Davalı kooperatif temsilcisi, davaya cevap vermemiştir.
@@ -130,6 +144,8 @@ Davalı kooperatif temsilcisi, davaya cevap vermemiştir.
 Mahkemece, iddia, savunma ve tüm dosya kapsamına göre; ... Asliye Hukuk Mahkemesi'nin 2011/293 Esas sırasında görülen davada davalı kooperatifi temsil etmek üzere TMK'nın 427. ve TTK'nın ilgili maddeleri gereğince kooperatif üyesi ...'in kayyım atanmasına dair verilen kararın davacı vekilinin temyiz istemi üzerine Dairemizin 2012/6936 Esas, 2013/987 Karar sayılı ve 21.02.2013 tarihli ilamıyla, yeni yönetim kurulu seçilene ve göreve başlayana kadar eski yönetimin görevine devam edeceğinin kabulü gerektiği, işbu davanın, fesih ve tasfiye kurulu atanması davasına bakan mahkemece davalı kooperatifin 11.07.2007 tarihinde yapılan son genel kurul toplantısında yönetim kurulu üyelerinin bir yıl için seçildiği, bu tarihten sonra genel kurulun yapılmadığı, davalı kooperatifi fesih davasında temsil edecek organ kalmadığı gözetilerek verilen yetkiye dayalı olarak açılmış olup, işbu davanın reddi yerine kabulü doğru olmamış ise de, temyiz edenin sıfatı karşısında bozmanın yapılmadığı, davalının işbu davanın açılmasına sebebiyet vermemiş olmasına göre, mahkemece davalı aleyhine vekalet ücretine hükmedilmemesinin sonucu itibariyle doğru olduğu belirtilerek, karar onanmıştır.
 
 ## Yargıtay 23. HD 2013/6988 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/524134500)
 
 Davacı vekili, davalı kooperatifin feshi ve tasfiye kurulu atanması için açtıkları dava sırasında davalı kooperatifi temsil edecek organ olmaması sebebiyle kooperatife kayyım atanması için taraflarına süre verildiğini ileri sürerek, davalı kooperatife kayyım atanmasını talep ve dava etmiştir.
 
@@ -139,6 +155,8 @@ Mahkemece, iddia, savunma ve tüm dosya kapsamına göre; ... Asliye Hukuk Mahke
 
 ## Yargıtay 23. HD 2013/5652 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/506953300)
+
 Davacı vekili, davalı kooperatifin feshi ve tasfiye kurulu atanması için açtıkları dava sırasında davalı kooperatifi temsil edecek organ olmaması sebebiyle kooperatife kayyım atanması için taraflarına süre verildiğini ileri sürerek, davalı kooperatife kayyım atanmasını talep ve dava etmiştir.
 
 Davalı kooperatif temsilcisi, davaya cevap vermemiştir.
@@ -146,6 +164,8 @@ Davalı kooperatif temsilcisi, davaya cevap vermemiştir.
 Mahkemece, iddia, savunma ve tüm dosya kapsamına göre; ... Asliye Hukuk Mahkemesi'nin 2011/293 Esas sırasında görülen davada davalı kooperatifi temsil etmek üzere TMK'nın 427. ve TTK'nın ilgili maddeleri gereğince kooperatif üyesi ...'in kayyım atanmasına dair verilen karar, davacı vekilinin temyiz istemi üzerine Dairemizin ....01.2013 tarih ve 2012/6944 Esas, 2013/305 Karar sayılı ilamıyla, "yeni yönetim kurulu seçilip göreve başlayıncaya kadar eski yönetimin görevine devam edeceği, görev süreleri sona eren yönetim kurulu üyelerinin sıfat ve görevlerinin sırf bu nedenle düşmeyeceği, 1163 sayılı Kooperatifler Kanunu ile 6762 sayılı Türk Ticaret Kanunu'nda bu hususta açık hüküm bulunmadığından 818 sayılı Borçlar Kanunu'nun 397/.... maddesi uyarınca da bu sonuca ulaşıldığından, davanın reddi yerine kabulünün doğru olmadığı, ancak bu hususun temyiz edenin sıfatı karşısında bozma nedeni yapılmadığı, davalının işbu davanın açılmasına sebebiyet vermemiş olmasına göre, mahkemece davalı aleyhine vekalet ücretine hükmedilmemesinin sonucu itibariyle doğru olduğu" belirtilerek, onanmıştır.
 
 ## Yargıtay 23. HD 2013/5620 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/507316300)
 
 Davacılar vekili, müvekkillerinin davalı kooperatifin ortakları olduğunu, davalı kooperatifin kurulduğu tarihten itibaren tüm genel kurulların iptal edilmesi nedeni ile organ boşluğu oluştuğunu ileri sürerek, 1163 sayılı Kooperatifler Kanunu'nun 98.maddesinin yollaması ile TTK'nın 435. maddesi gereğince organsız kalan kooperatife kayyım atanmasını talep ve dava etmiştir.
 
@@ -167,6 +187,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacılar ve müdahiller vekillerinin
 
 ## Yargıtay 23. HD 2013/3162 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487596300)
+
 Davacı vekili, davalının müvekkili kooperatifin üyesi olduğunu, ... takibinde talep edilen alacakların iskân alınması ve kat mülkiyeti kurulması için gerekli olan giderler olduğunu, bu işlemler sonuçlandırıldıktan sonra kooperatifin tasfiyesinin kapanışının yapılacağını, ... takibinde talep edilen bedeller için 06.03.2005 tarihli genel kurul toplantısında karar alındığını, davalının takibe haksız ve kötüniyetli olarak itiraz ettiğini ileri sürerek, itirazın iptali ile %40 ... inkar tazminatının tahsilini talep ve dava etmiştir.
 
 Davalı vekili, davanın haksız olduğunu savunarak, davanın reddi ile %40 kötüniyet tazminatına hükmedilmesini istemiştir.
@@ -183,6 +205,8 @@ Mahkemece, takip ve dava tarihinde davacı kooperatifin yönetim kurulu ve tasfi
 SONUÇ:Yukarıda (...) numaralı bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/987 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/474525200)
 
 Davacı vekili, davalı kooperatifin feshi ve tasfiye kurulu atanması amacıyla ... Asliye Hukuk Mahkemesine dava açıldığını, söz konusu davada davalı kooperatifi temsil edecek organ olmadığından mahkemece, kooperatifi temsil etmek üzere kayyım tayini için süre verildiğini ileri sürerek, davalı kooperatife kayyım atanmasını talep ve dava etmiştir.
 
@@ -201,6 +225,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazla
 
 ## Yargıtay 23. HD 2013/786 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/473578500)
+
 Davacı vekili, müvekkilinin davalı kooperatifin üyesi iken ........2009 tarihinde kooperatif üyeliğinden ihraç edildiğini, ancak yatırdığı aidatların ve huzur haklarının ödenmemesi üzerine başlattıkları ilamsız ... takibinin davalının haksız itirazı üzerine durduğunu ileri sürerek, davalının itirazının iptali ile %40'tan az olmamak üzere ... inkar tazminatına hükmedilmesini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini istemiştir.
@@ -214,6 +240,8 @@ Bu durumda mahkemece, ....08.2005 tarihli genel kurul tutanağı getirtilip, ...
 SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle davalı vekilinin tüm, davacı vekilinin diğer temyiz itirazlarının reddine, (...) numaralı bentte açıklanan nedenlerle, temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/672 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/472968400)
 
 Davacı vekili, davalı kooperatifin feshi ve tasfiye kurulu atanması için açtıkları dava sırasında davalı kooperatifi temsil edecek organ olmaması sebebiyle kooperatife kayyım atanması için taraflarına süre verildiğini ileri sürerek, davalı kooperatife kayyım atanmasını talep ve dava etmiştir.
 

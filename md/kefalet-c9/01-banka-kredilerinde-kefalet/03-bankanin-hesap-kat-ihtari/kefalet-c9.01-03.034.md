@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2023/719 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/906258000)
+
 Davalılar vekili cevap dilekçesinde özetle; geçerli bir kefalet akdi bulunmadığını, davacının tasdik edilmiş konkordatonun alacaklısı olduğunu, konkordatonun tasdiki kararının henüz kesinleşmediğini, anılan karar kesinleşmeksizin ödemeler başlanmasının talep edilmesinin usul ve yasaya aykırı olduğunu, icra takibinin tasdik edilmiş konkordato projesine aykırı olduğundan geçerli olmadığını, muaccel bir borç bulunmadığını, asıl borçlu için muaccel hale gelmeyen borcun kefil için de muaccel hale gelmeyeceğini, bir kısım çekler davacıya iade edildiği halde risk oluşmadan davacının haksız olarak icra takibi başlattığını, faiz oranlarının hukuka aykırı olarak hesaplandığını, vadesi gelmemiş alacakların icra takibine konulduğunu bildirerek davanın reddini istemiştir.
 
 …
@@ -42,6 +44,8 @@ Bu durumda mahkemece temerrüt faiz oranının davacı bankanın temerrüt tarih
 
 ## İstanbul BAM 17. HD 2023/688 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916745500)
+
 Öte yandan müdahilin yabancı para alacağı geçici mühlet tarihlerindeki geçerli TC Merkez Bankası efektif satış kuru üzerinden TL'ye çevrilmiş ise de, istinaf nedeni gözönüne alındığında konkordatoda eşitlik ilkesi kapsamında istinaf eden müdahilin yabancı para alacağı ile ilgili istinaf nedenlerinin yerinde olmadığı kanaatine varılmıştır. Kaldı ki, konkordato yargılaması sırasında, istinafa gelenin alacağının alacak listesine yazıldığı, istinafa gelenin, bu yazım şekli ve içeriğine İİK'nun 302/5 maddesi uyarınca ilk derece mahkemesinde bir itirazının bulunmadığı, dolayısıyla projede belirlenen ödeme planının kesinleştiği de anlaşılmıştır. Mahkemenin 14/12/2022 tarihli ara kararı ile, müdahil ... Bankası A.Ş.'nin alacağının konkordato nisabında 434.356,15 TL (98.870,00 TL'si gayrinakdi alacak) üzerinden dikkate alınmasına karar verilmiş olup adı geçen müdahil, gayrinakdi alacağın eksik hesaplandığı gibi gayrinakdi risk bedeline ödeme planında yer verilmediğini ileri sürmüştür. Borçlu hakkında kesin mühlet verilmesinden sonra komiser tarafından İİK'nun 288. maddesi uyarınca yapılacak ilanla alacaklılar alacaklarını bildirmeye davet olunur. (İİK.m.289).
 İİK'nun 300. maddesi gereği komiser, iddia olunan alacaklar hakkında borçluyu açıklamada bulunmaya davet eder. İİK'nun 302/6. maddesi gereği çekişmeli alacakların hesaba katılıp katılmamasına ve ne oranda katılacağına mahkemece karar verilir.Çekişmeli alacağın nisaba katılıp katılmamasına ve ne oranda katılacağına dair yapılan inceleme, alacağın esasına ilişkin ayrıntılı bir inceleme olmayıp yalnızca söz konusu alacaklılara oy hakkı tanınıp tanınmayacağına yöneliktir. Alacağın mevcudiyeti ve miktarı hakkındaki karar, söz konusu alacağı esastan inceleyecek mahkemeye ait olacaktır. Bildirilen alacağın bir kısmının borçlu tarafından itiraza uğrayarak kabul edilmemesi ve itiraza uğrayan kısmın nisaba dahil edilmemesi, alacaklının bu miktarda alacağı bulunmadığına dair maddi anlamda kesin hüküm oluşturmayacaktır. Bu açıdan alacağın eksik hesaplandığına yönelik istinaf sebepleri yerinde değildir.
 
@@ -51,6 +55,8 @@ Açıklanan sebeplerle, ilk derece mahkemesince tesis edilen kararda usul ve yas
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere, 1-Bakırköy 3. Asliye Ticaret Mahkemesinin 2021/445 Esas, 2023/73 Karar ve 26/01/2023 tarihli kararı usul ve esas yönünden hukuka uygun bulunduğundan, 6100 sayılı Hukuk Usulü Muhakemeleri Kanununun 353/1b-1 bendi gereğince müdahiller ... Tic. A.Ş. ve ... Bankası A.Ş. vekillerinin istinaf başvurularının ayrı ayrı ESASTAN REDDİNE; müdahil ... Tic. Ltd. Şti. vekilinin süresinde yapılmayan istinaf başvurusunun HMK'nın 352/1.c bendi gereğince USULDEN REDDİNE; müdahil ... A.O. vekilinin istinaf başvurusunun hukuki yarar yokluğu nedeniyle REDDİNE; müdahiller ... T.A.Ş. ve ... Bankası A.Ş.'nin …
 
 ## İstanbul BAM 43. HD 2023/576 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911595500)
 
 …
 
@@ -62,6 +68,8 @@ HMK'nın 355. maddesi uyarınca kamu düzenine aykırılık ve istinaf dilekçes
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; Davacı vekilinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)b-2 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2023/510 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/888339600)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili banka tarafından ... lehine, diğer borçlu davalıların müteselsil kefaleti ile krediler açıldığını ve kullandırıldığını, sözleşme hükümlerinin yerine getirilmemesi üzerine, kredi hesaplarının 01.02.2018 tarihi itibariyle kat edilerek davalı-borçlulara Beyoğlu 48. Noterliği'nin 02.02.2018 tarih, ... yevmiye nolu ihtarnamesinin gönderildiğini, verilen sürede borcun ödenmediğini, davalılar aleyhine Samsun 9.
 
@@ -85,6 +93,8 @@ Davacı banka tarafından davalılara Beyoğlu 48. Noterliği'nin 02.02.2018 tar
 
 ## Adana BAM 9. HD 2023/497 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/914911200)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili banka tarafından davalı ... Adana Kağıt San. Ve Tic.
 
 …
@@ -106,6 +116,8 @@ Her ne kadar davalı tarafça kredi borcunun muaccel olmadığı, 8 bankanın ay
 
 ## İstanbul BAM 12. HD 2023/382 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/875296400)
+
 …
 
 : Talep, genel kredi sözleşmesi, kat ihtarına dayalı verilen ihtiyati haciz kararına itiraza ilişkindir. İhtiyati hacze itiraz İİK'nın 265. maddesinde düzenlenmiş olup; Borçlu kendisi dinlenmeden verilen ihtiyatî haczin dayandığı sebeplere, mahkemenin yetkisine ve teminata karşı; huzuriyle yapılan hacizlerde haczin tatbiki, aksi hâlde haciz tutanağının kendisine tebliği tarihinden itibaren yedi gün içinde mahkemeye müracaatla itiraz edebilir. Mahkeme, gösterilen sebeplere hasren tetkikat yaparak itirazı kabul veya reddeder.HMK'nun 17. maddesinde; "Tacirler veya kamu tüzel kişileri, aralarında doğmuş veya doğabilecek bir uyuşmazlık hakkında, bir veya birden fazla mahkemeyi sözleşmeyle yetkili kılabilirler. Taraflarca aksi kararlaştırılmadıkça dava sadece sözleşmeyle belirlenen bu mahkemelerde açılır" hükmüne yer verilmiştir. İhtiyati hacze itiraz eden borçlunun müteselsil kefil sıfatıyla imzaladığı Genel Kredi Sözleşmesi'nin 23.
@@ -114,6 +126,8 @@ Maddesi ile İstanbul Mahkeme ve İcra Müdürlükleri'nin yetkili olduğu düze
 HÜKÜM: Yukarıda açıklanan nedenlerle: İhtiyati hacze itiraz eden ... vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2023/371 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/886502400)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Somut olayda, davacı ile devren birleşen ... Bank A.Ş.
 
@@ -136,6 +150,8 @@ KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle;Davalı vekilinin istin
 
 ## Ankara BAM 21. HD 2023/324 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882204800)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili banka ile dava dışı ... Şti arasında akdedilen 06/02/2017 tarihli genel kredi sözleşmesine istinaden kredi kullandırıldığını, davalı ...'in sözleşmenin müşterek ve müteselsil kefili olduğunu, kredi ödemelerinin aksaması üzerine kredi borçlularına ihtarname keşide edildiğini, ihtarnameye rağmen ödeme yapılmaması üzerine icra takibi başlatıldığını, takibin itiraz üzerine durduğunu belirterek davalının Ankara 28. İcra Müdürlüğü'nün 2019/4405 E sayılı takip dosyasına yaptığı itirazın iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -157,6 +173,8 @@ Buna göre, kefilin sorumlu olacağı azami miktar, kefalet tarihi, belirtilmedi
 Tüm bu nedenlerle,davacı banka ile dava dışı .... Şti. arasında 06/02/2017 tarihli genel kredi sözleşmesi akdedildiği, kredinin ödenmemesi üzerine hesabın kat edilerek ihtarname keşide edildiği, borcun ödenmemesi üzerine icra takibi başlatıldığı, takibe ve davaya konu banka alacağının dava dışı asıl borçlu şirkete 04/04/2017 tarihinde kullandırılan taksitli ticari krediden kaynaklandığı, sözleşmenin müşterek borçlu müteselsil kefil sıfatıyla imzası bulunan davalı ...'in kefalet tarihinin 20/12/2017 olduğu kefalet sözleşmesinde kefalet tarihinden sonraki borçlarla birlikte önceki kredileri kapsamayacağı şeklindeki ibare bulunması nedeniyle davalı kefilin 04/04/2017 tarihinde kullandırılan krediden sorumlu tutulmasının TBK'nun 583. maddesine uygun düşmeyeceğinden açılan davanın reddine dair ilk derece mahkemesi kararında isabetsizlik görülmediğinden davacı vekilinin istinaf nedenlerinin reddine karar verilmiştir.
 
 ## Sakarya BAM 7. HD 2023/287 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876487800)
 
 Davalı vekili cevap dilekçesinde özetle; davacının ileri sürmüş olduğu sebeplerin hukuki mesnetten yoksun olduğunu, davaya konu icra takibinin sebebi olan kredi sözleşmesi ve kefalet sözleşmesinin dava dilekçesi ekinde veya dosyada yer almadığından taraflarınca incelenemediğini, müvekkilinin kredi sözleşmesi ve kefalet sözleşmelerine ilişkin herhangi bir bilgisinin bulunmadığını, davacının dava dilekçesinde müvekkilleri için sorumlu oldukları miktarın ayrı gösterildiğini, bunun neden kaynaklandığını,, sebebinin ne olduğunun anlaşılmadığını, davacı ile dava dışı Özkar Konaklama Tesisleri A.Ş arasında imzalandığı iddia edilen kredi sözleşmesinin asıl muhatabının Özkar firması olduğu bütün sorumluluk ve yükümlülüklerin de şirkete ait olduğunu, müvekkili ...'ün dava dışı firmanın yetkilisi konumunda olduğunu, firma hakkında Kocaeli 1.
 

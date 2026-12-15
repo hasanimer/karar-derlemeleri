@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2022/1508 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765490400)
+
 Davacı vekili, müvekkilinin ... mahallesi 46749 ada 1 parselde hissedar olduğunu, yüklenici olan kooperatif ile 03/06/2005 tarihli düzenleme şeklinde gayrimenkul satış vaadi ve kat karşılığı inşaat sözleşmesi akdedildiğini, arsa sahiplerinin kooperatif üyelerinin yerlerini belirlemek için yapılacak kura çekimine katılarak kura sonucu her bir arsa sahibinin dairelerinin belirleneceğinin kararlaştırıldığını, davacıya kura sonucu 46748 ada 1 parsel 30 no. lu dairenin isabet ettiğini, yüklenicinin teslim süresi 03/06/2009 tarihinde tamamlanmakla birlikte 2015 yılında ve ince işleri tamamlamaksızın fiilen teslim ettiğinden 15.000,00 TL masraf yaptığını, anahtar teslim taahhüdüne rağmen müvekkilinden iskan ve şerefiye bedeli tahsil ettiğini ileri sürerek, kura sonucu müvekkiline isabet eden ve halen arsa sahibi ... mirasçıları davalılar adına kayıtlı bulunan 46748 ada 1 parselde bulunan 30 no. lu bağımsız bölümün tapu kaydının iptali ile, eksik iş bedeli ve diğer masrafların tahsiline karar verilmesini talep ve dava etmiş, davacı tarafın tapu iptali ve tescil talebi yönünden tefrik kararı verilerek temyize konu mahkeme esasına kaydedilmiştir.
 
 Davalı vekili, davalılar ile davacı arasında bir sözleşme ilişkisinin bulunmadığını, davalıların herhangi bir taahhütte bulunmadığını savunarak, davanın reddini istemiştir.
@@ -42,6 +44,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, Ankara Bölge Adliye Mahkemesi 31. Huk
 
 ## Yargıtay 6. HD 2022/729 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/741376900)
+
 Davalı vekili, davanın zamanaşımından reddi gerektiğini, 1989 yılında dar gelirlilerin konut sahibi olmalarına yönelik başlatılan kampanya kapsamında vefa hakkı şerhi ile davacılar adına kat irtifak tapularının verildiğini ancak 10 yıl içinde taşınmazlar üzerine konut yapılmadığından vefa hakkı gereğince belediye tarafından açılan davalar sonucunda tapuların iptal edilerek müvekkili adına tescil edildiğini, davacılar tarafından kendi mülkiyetlerinde olmayan arsalar üzerinde konut yapıldığını, davacılardan 14’ünün kooperatif üyesi olarak belediye meclisi kararı gereğince belirlenen parasal yükümlülüklerini yerine getirmediklerini, bir kısım davacıların da isminin kooperatifin belediyeye devri esnasında kayıtlarda kooperatif üyesi olarak bulunmadığını belirterek, davanın reddini savunmuştur.
 
 Mahkemece tüm dosya kapsamı ve alınan bilirkişi raporu gereğince, davacıların belirttiği vefa hakkına ilişkin iptal edilen gayrimenkullerin tapu kayıtlarını bildirdiğine ilişkin dosyada herhangi bir bilgi, belge kayıt bulunamadığı, tapu kayıtlarında 01.03.1989 tarih ve 1544 yevmiye no ile 10 yıl müddetle vefa haklarının konulduğunun anlaşıldığı buna göre tapu iptali ve tescil talep etme koşulları davacılar lehine gerçekleşmediği gerekçesiyle, davanın reddine karar verilmiştir.
@@ -58,6 +62,8 @@ Her ne kadar yerel mahkemece tapu iptali ve tescil koşulları bulunmadığında
 SONUÇ: Yukarıda açıklanan nedenlerle davacılar vekilinin temyiz itirazlarının kabulü ile hükmün temyiz eden davacılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/5581 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687176200)
 
 Davacı, Ankara İli, ... Yerleşkesi Sosyal Tesisleri Binasının davacı Kooperatif tarafından işletilmekte iken, ... Sağlık Kültür ve Spor Dairesi Başkanlığı tarafından gönderilen yazıya uygun olarak 17/06/2013 tarihinde boşaltılarak devir teslim işleminin yapıldığını, taraflar arasında imzalanan ve 01/12/2009 tarihinde yürürlüğe giren İşbirliği Sözleşmesi ve Protokol hükümleri çerçevesinde 10 yıllığına kooperatifin işletmesinde bulunacağı düşüncesi ile yüklü miktarda masraf yapıldığını, yatırımlar daha yeni kendisini amorti ederek kâra geçmeye başlamış iken, tesisin boşalttırılması sonucunda büyük zarara uğradığını belirterek mahrum olunan kârların tazminine karar verilmesini istemiştir.
 
@@ -76,6 +82,8 @@ SONUÇ: Yukarıda açıklanan nedenle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 10. HD 2021/5373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/698864200)
+
 Dava, rücuan tazminat istemine ilişkindir.
 
 Mahkemece, bozma ilamına uyulmakla hükümde belirtilen gerekçelerle davanın kabulüne karar verilmiştir.
@@ -90,6 +98,8 @@ Diğer taraftan davalı olarak gösterilen ...’ün tazminat davasında kusurlu
 SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 15. HD 2021/2068 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/663897000)
 
 Davacı vekili dava dilekçesinde özetle; davalı arsa sahibi kooperatif ile dava dışı ...Uluslararası İnş. A.Ş. arasında ... 1.
 
@@ -107,9 +117,13 @@ Hukuk Dairesinin 2019/1216 Esas, 2020/2189 Karar sayılı, 08.07.2020 tarihli bo
 
 ## Yargıtay 15. HD 2021/1063 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/653262400)
+
 Asıl ve birleşen 2010/81 Esas sayılı davalar yönünden davacı yüklenicinin temyiz itirazlarının incelenmesinde; Davacı asıl ve birleşen davasında sözleşmelere konu taşınmazların tapu kaydının iptali ile davacı kooperatif adına tescilini, bu mümkün olmadığı taktirde ödenen arsa bedellerinin rayiç bedeller üzerinden iadesine ve yapılan masrafların yasal faizi ile ödenmesine karar verilmesini talep etmiş olup, mahkemece bozma sonrasında asıl ve birleşen davada bedel iadesi yönünden talepleri kabul ederek asıl davada 4.743,13 TL, birleşen 2010/81 Esas sayılı dava yönünden ise 56.846,71 TL alacağın davalılardan tahsiline hükmedilmiş ancak faize hükmedilmemiştir. Bu nedenle kararın bozulması gerekir ise de, yapılan yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, kararın 6100 sayılı HMK’nın geçici 3. maddesi yollamasıyla 1086 sayılı HUMK’nın 438/VII. maddesi uyarınca düzeltilerek onanması uygun bulunmuştur.
 
 ## Yargıtay 15. HD 2021/650 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/651808500)
 
 Davalı arsa sahibi kooperatif vekili, yüklenici tarafından açılan asıl ve birleşen davanın reddini savunmuş, birleşen 2003/656 Esas sayılı davasında, yükleniciye yaptığı fazla ödemenin istirdadını talep etmiştir.Mahkemece yapılan yargılama sonunda alınan bilirkişi raporları ve dosyada bulunan tüm belge ve bilgiler değerlendirilerek, asıl davada davacı yüklenicinin 18.671,49 TL bakiye alacağının kaldığından bahisle bu bedele hükmedilmiş, birleşen 2004/174 Esas sayılı davada ise harici satış sözleşmesi ile tapu iptal ve tescil talebinde bulunulamayacağı gerekçesiyle davacı yüklenicinin tescil talebinin reddine, bedel talebinin ise kabulüne; iş sahibi kooperatif tarafından açılan 2003/656 Esas sayılı davada ise kısmen kabul kararı verilmiştir.Karar, taraf vekillerince temyiz edilmiştir.
 
@@ -121,6 +135,8 @@ Hükme esas alınan bilirkişi kurulu raporunda nefaset kesintisine 2000 yılı 
 Eksik inceleme ve yanlış değerlendirme sonucu verilen karar doğru olmamış, bozulması uygun bulunmuştur.SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle asıl ve birleşen 2004/174 Esas sayılı dosya davalısı, birleşen 2003/656 Esas sayılı dosya davacısı iş sahibinin tüm, asıl ve birleşen 2004/174 Esas sayılı dosya davacısı, birleşen 2003/656 Esas sayılı dosya davalısı yüklenicinin diğer temyiz itirazlarının reddine, kararın 2. bent uyarınca asıl ve birleşen 2004/174 Esas sayılı dosya davacısı, birleşen 2003/656 Esas sayılı dosya davalısı yüklenici yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2021/245 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/698494800)
 
 Davalı, THSS ... Konut Yapı Kooperatifleri Birliği vekili, ctaşınmazın birlik ortağı olan ...
 
@@ -137,6 +153,8 @@ Yapılan bu genel açıklamadan sonra somut olay değerlendirildiğinde; Davadak
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle İstanbul Bölge Adliye Mahkemesi 7. Hukuk Dairesinin 24.10.2019 tarih ve 2019/1061 esas, 2019/1734 karar sayılı kararın kaldırılarak ilk derece mahkemesi kararının davalılardan T.H.S.S. ... yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2021/207 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631434400)
 
 Davacı vekili, müvekkilinin davalı kooperatifin üyesi olduğunu, kooperatifin 17.06.2014 tarihinde yapılan genel kurulunda, mülkiyeti kooperatife ait olan taşınmazların 29.267 m²'lik kısmı ile ilgili olarak ... ve Gayrımenkul Memercilik Turizm İnş. Tic. Ltd.
 
@@ -158,6 +176,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı ve müdahil ... ve Tur. İnş.
 
 ## Yargıtay 15. HD 2021/87 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/635194400)
+
 Dava, arsa payı karşılığı inşaat sözleşmesinin feshi, tapu iptâli ve tescil, manevi tazminat, gecikme (kira) tazminatı, maddi tazminat ve munzam zarar tazmini istemlerine ilişkindir.
 
 …
@@ -171,6 +191,8 @@ Kabule göre de, davacıların gecikme (kira) tazminatı, maddi tazminat ve munz
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacılar vekilinin tüm, davalılar vekilinin diğer temyiz itirazlarının reddine, 2. bent uyarınca temyiz itirazının kabulüyle mahkeme kararının 11. ve 12. bentleri ayrı ayrı hüküm fıkrasından çıkartılarak, yerlerine "11-Davalı S.S. ... Konut Yapı Kooperatifi kendisini vekille temsil ettirdiğinden, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince, maddi tazminatın reddedilen kısmı yönünden 12.926,00 TL nispi vekâlet ücreti ile tümden reddedilen manevi tazminat talebi yönünden 2.725,00 TL maktu vekâlet ücretinin davacı ...'den alınarak davalı S.S. ... Konut Yapı Kooperatifi'ne verilmesine" ve "12-Davalı S.S. ... Konut Yapı Kooperatifi kendisini vekille temsil ettirdiğinden, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince, maddi tazminatın reddedilen kısmı yönünden 12.926,00 TL nispi vekâlet ücreti ile tümden reddedilen manevi tazminat talebi yönünden 2.725,00 TL maktu vekâlet ücretinin davacı ... mirasçılarından alınarak davalı ...'ne verilmesine," cümlelerinin yazılmasına, kararın değiştirilmiş bu haliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 15. HD 2020/3330 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/635395600)
 
 Mahkemece asıl davada, Çiğli ilçesi Büyükçiğli Mahallesi 22051 ada 1 parsel C blok zemin kat irtifak tapularının iptâli ile fiili duruma uygun olarak yeniden kat irtifakı tesisine yönelik talebi yönünden dosyanın tefriki ile ayrı bir esasa kaydedilmesine, değer düşüklüğü konusundaki tazminat talebinin kısmen kabulüne, kira kaybına ilişkin alacak talebinin kabulüne, banka kredi faiziyle ilgili zarara yönelik tazminat talebi ile manevi tazminat talebinin reddine, birleşen davada ise eksik işler bedeli ile kira kaybına ilişkin talebin kısmen kabulüne karar verilmiş, karar davalılar kooperatif ile ... ve ... vekili tarafından temyiz edilmiştir.
 
@@ -187,6 +209,8 @@ C blok zemin katında kooperatife ait yaklaşık 43 m2 dükkanın” 34.000,00 T
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle asıl ve birleşen davada davalı olan kooperatifin diğer temyiz itirazlarının reddine, 2. bent uyarınca kabulü ile hükmün davalı kooperatif yararına, 3. bent uyarınca davalılar ... ve ... yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2020/3295 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/635399100)
 
 Dava, temliken tescil talebine ilişkin olup, ilk derece mahkemesince yapılan yargılama sonunda davanın kabulüne dair verilen kararın davalılarca istinaf edilmesi sonucunda İstanbul Bölge Adliye Mahkemesi 7.
 
@@ -205,11 +229,15 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı yüklenici ... Sınai
 
 ## Yargıtay 15. HD 2020/3182 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/623895100)
+
 Yargıtay İçtihadı Birleştirme Kurulu’nun 09.05.1960 gün, 21/9 sayılı içtihadı birleştirme kararı uyarınca, bozmaya uyulmakla bozmada belirtilen hususlar yararına olan taraf için usuli kazanılmış hak oluşturacağından, bozma uyarınca inceleme yapılması ve karar verilmesi zorunlu hale gelir. Yerel mahkemece bozmaya uyulduktan sonra bilirkişi kurulu asıl ve ek raporu alınmış ise de; davalılar arasındaki tasfiye protokolüne tam olarak uyulup uyulmadığı saptanamamış, bilirkişi raporunda vasrayımdan hareket edilerek sonuca gidilmiştir. Bu nedenle alınan raporlar bozma ilamına uygun ve hüküm kurmaya elverişli değildir. Mahkemece davalılar arasındaki tasfiye protokolündeki yüklenici kooperatif edimlerinin yerine getirilip getirilmediği açıklığa kavuşturulmadan eksik inceleme ve değerlendirme ile karar verilmesi doğru olmadığı gibi, dava konusu bağımsız bölümün yargılama sırasında vefat eden davalı ... dışındaki arsa sahipleri adına da kayıtlı iken sadece ... mirasçıları adına kayıtlı olan tapu kaydının iptâline karar verilmiş iken tüm tapu malikleri adına tapu iptâl ve tescil hükmü kurulmaması da doğru olmamış, hükmün bozulması uygun bulunmuştur.
 
 SONUÇ: Yukarıda açıklanan nedenlerle davacı ve davalı ...’ın temyiz istemlerinin kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2019/11982 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/557848200)
 
 Davacı, davalının vekili olduğunu ve Finike Asliye Hukuk Mahkemesinin 2005/306 esas sayılı dosyasını takip ettiğini, davalı ile sözlü olarak 325.000,00 TL için anlaşıldığını, davalının vekalet ücretini ödemediğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000,00 TL'lik kısmının ihtarnamenin tebliğ tarihinden itibaren işleyecek yasal faizi ve dava masrafları ile birlikte davalıdan tahsiline karar verilmesini istemiştir, …
 

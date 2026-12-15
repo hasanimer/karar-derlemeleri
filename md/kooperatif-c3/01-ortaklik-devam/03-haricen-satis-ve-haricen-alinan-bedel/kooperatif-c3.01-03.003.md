@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2012/1457 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/530738500)
+
 Davacılar vekili, davalılardan ...'in, davalı kooperatifin üyesi iken 05.12.2001 tarihinde haklarını müvekkillerinden ...'e sattığını, İsmail'in de haklarını diğer davacı ...'ya devrettiğini ve dairenin ...'ya teslim edildiğini, tapulama aşamasında davalılardan TMSF'nin daireyi...'in borcu nedeniyle icra yoluyla satın aldığından kendi adına tescilini talep ettiğini, ancak icra yoluyla yapılan işlemlerin bütünüyle geçersiz olduğunu, zira taşınmazın tapuda kayıtlı olmasına karşın, icra işlemleri sırasında tapuya hiçbir kayıt ve şerh düşülmediğini, ....'in kooperatifteki hakkını 2001 yılında devretmiş olduğunun icra müdürlüğüne de bildirildiğini, menkul hükümlerinin uygulandığı kabul edildiğinde alacağın infaz edildiğinin kabulünün gerektiğini, gayrimenkule ilişkin hükümler uygulandığında da tapu kaydında hiçbir şerh bulunmadığından iyiniyetli müvekkillerinin haklarının korunması ve dairenin halen zilyet olan müvekkili Tanju adına kaydının gerektiğini ileri sürerek, A Blok 22 nolu dairenin mülkiyetinin müvekkili... olduğunun tespiti ile tapuya tesciline, TMSF'nin tescil isteğinin ise reddine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -44,6 +46,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacılar vekilin
 
 ## Yargıtay 13. HD 2011/14630 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762066600)
+
 Davacı,15.12.2004 tarihindeki taahhütnameye güvenerek 17127 ada, 19 parsel, zemin kat 1. no.lu meskeni davalı ...’dan 32.000,00 TL’na satın aldığını ve bedelini ödediğini, tapu masraflarından başka Hiçbir ödeme yapmamasının satış sözleşmesinde yazıldığını, ...’nın kooperatifteki payını 15.12.2004 tarihli kooperatif kararı ile devrettiğini,...'nın daireyi ...'den aldığını,...'in ...
 
 …
@@ -62,6 +66,8 @@ Kooperatif ve kooperatif üyeleri ile kooperatife ait dava konusu dairesinin de 
 SONUÇ : 1.bentte açıklanan nedenlerle davalı ...'nın tüm,davacının diğer temyiz itirazlarının reddine, 2.bentte açıklanan nedenlerle temyiz edilen kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2011/2511 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761166600)
 
 Davacılar vekili, müvekkillerinin ... komisyoncusu olduklarını, davalının Kuşadası ilçesi 308 ada 34 parsel sayılı taşınmazını dava dışı ...Konut Yapı Kooperatifleri birliğine kat karşılığı inşaat yapılması için pazarladıklarını, davalı ile kooperatif arasında 04.08.1994 tarihli kat karşılığı inşaat sözleşmesinin imzalandığını, davalının kendilerine komisyon ücretlerini nakit olarak vermediğini, bunun yerine kendisine kalan daire adetlerinin %2 sine tekabül eden 3 dairenin birisini davacılardan ...'ya, ikisini de diğer davacı ...'a komisyon bedeli olarak satmayı kabul ve vaat ettiğini, bu konuda komisyon sözleşmesi imzaladıklarını, bu sözleşme uyarınca davalının kat irtifakı kurulduktan sonra hiçbir bedel talep etmeksizin tapudan ferağını vermeyi kabul ettiğini, ancak ferağ işleminin davalı tarafça yapılmadığını, komisyon alacağının ayni olarak ödenmemiş olması sebebiyle 3 dairenin tamamlandığı andaki rayiç değerinden fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 10.000,00.-TL.nin davalıdan tahsilini talep etmiştir.
 
@@ -82,6 +88,8 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davacı tarafın tüm,davalı 
 
 ## Yargıtay 20. HD 2010/9943 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/823229500)
+
 İncelenen dosya kapsamına, kararın dayandığı gerekçeye ve dava konusu 105 ada 2 sayılı parsel, ... 1979 tarih 34 nolu sicilden gelen Haziran 2000 tarih 2 nolu tapu kaydına dayanılarak davalılar adına tespit edildiği, davacılar bu parselin ... bölümünde 347 m2'lik kısmı 19.03.1993 tarihli harici satış sözleşmesi ile davalılardan satın aldıklarını, 127,30 m2'lik bölüm üzerinde kendilerine ait 105 ada 2 sayılı parsel yararına geçit hakkı kurulduğundan 347 m2'den kalan bölümün ifrazen adlarına tescilini istemişlerse de sözü edilen 19.03.1993 tarihli satış senedinde alıcının ... Köyü Arsa Kooperatifi olduğu, 105 ada 2 sayılı parselin ise 2004 yılında kadastroca ... ve arkadaşları adına 1/20 pay oranıyla tespitinin yapılıp kesinleştiği, daha sonra bunlardan 5 kişinin payının 2005 ve 2006 yıllarında sattıkları, alan kişilerin çapa dayalı olarak almaları nedeniyle ve yine satın alan kooperatif ile davacıların ilgisinin bulunmadığı, esasen kalan 219,50 m2 bölümün 105 ada 2 sayılı parselin ... bölümünden ifrazının yasal olarak da mümkün olmadığı anlaşıldığından, davacıların temyiz itirazlarının reddi ile 105 ada 2 sayılı parsel hakkındaki hükmün bu gerekçelerle onanması gerekmiştir.
 
 …
@@ -89,6 +97,8 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davacı tarafın tüm,davalı 
 SONUÇ: Açıklanan nedenlerle; davacıların temyiz itirazlarının reddi ile mahkeme kararının yukarıda ... gerekçelerle ONANMASINA …
 
 ## Yargıtay 1. HD 2010/6713 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78761000)
 
 Davacı, 2815 parsel sayılı taşınmazı ve G.-K. S.S.G. D.D.
 
@@ -113,6 +123,8 @@ Davacı K., çekişme konusu 2815 parsel sayılı taşınmazı ve G.-Ko S.S. G.D
 Hal böyle olunca; tarafların temyiz itirazları bu nedenlerle yerindedir. Kabulü ile hükmün açıklanan nedenlerle HUMK.'nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 8. HD 2010/3921 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/542744400)
 
 Davacılar vekili dava dilekçesinde; ... ve ... mirasçılarının ..., ..., ..., ..., ... ile ... ve ... olduğunu, ... oğlu ..., ..., ... ve ...’ın öldüklerini, mirasçı olarak davacı ve davalıların kaldığını, ...’ın 1958 yılında çocuksuz öldüğünü, mirasçılarının kardeşleri ... ve ... olduğunu, ...’ın Tarım Kredi Kooperatifine 500 lira borçlandığını, sağlığında bu borcunun ödenmesi için kardeşi ... ... ile anlaştığını, ...’e ait ve Toprak Tevzi Komisyonunca kendisine verilen 32 sayılı parselden ... tarafından Tarım Kredi Kooperatifine ödenecek 500 liralık borcun ödenmesi karşılığında 5 dönüm yerin ...’e verildiğini, böylece yapılan anlaşma sonucu borcun ... ... tarafından kapatıldığını, 5 dönüm yer üzerinde ...’in zilyet ve tasarrufu bulunduğunu, ölümünden sonra davacı durumunda bulunan ...’in mirasçılarının kullanımına geçtiğini, anlaşmanın 1958 yılında yapıldığını, bu güne kadar 5 dönümlük yerin tapusunun davalılar tarafından verilmediğini, 1958 yılındaki sözleşmede bedel olarak 500 lira yazılı bulunduğunu, 5 dönümlük yerin karşılığı olduğunu açıklayarak, öncelikle tapu iptali ve tescil, olmadığı taktirde 1958 yılından bu yana paranın (500 TL nin) kazandığı tahmini değer gözönüne
 alınarak fazlaya ilişkin hakları saklı kalmak koşuluyla 50.000 YTL nin davalılardan yasal faiziyle birlikte tahsiline karar verilmesini istemiştir.
@@ -140,6 +152,8 @@ Davacılar vekili ile Ali ... mirasçıları ve ... ... mirasçıları vekilleri
 
 ## Yargıtay 13. HD 2009/11524 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834412100)
+
 Davacı, ... yapı kooperatifi 10 kat 20 nolu bağımsız bölümünü, ... 7.noterliğinin 28.10.2004 tarih ve 13502 yevmiye nolu satış senedi ve ayrıca 28.10.2004 tarihli adi yazılı kooperatif üyelik hakkı devir sözleşmesi ile davalıya devrettiğini, sözleşmeye göre davalının edimlerini yerine getirmediğinden taraflar arasında düzenlenen ... 7.noterliğinin 28.10.2004 ve 13502 yevmiye nolu sözleşmesinin iptaline, adi yazılı sözleşme gereğince 5.000,00 TL cezai şartın, 2.000,00 TL kira bedeli olmak üzere 7.000,00 TL alacağından davalının ödediği 5.000,00 TL nin mahsubu ile bakiye 2.000,00 TL nin yasal faizi ile birlikte davalıdan tahsiline, dava konusu yapılan taşınmazın boş olarak davacıya teslimine karar verilmesini talep etmiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -151,6 +165,8 @@ Davacı, dava dışı ... yapı kooperatifi hissesini davalıya devrettiğini, b
 SONUÇ: Yukarıda açıklanan nedenlerle davacı tarafından temyiz olunan kararın BOZULMASINA …
 
 ## Yargıtay 15. HD 2009/6902 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858371100)
 
 Dava, arsa payı karşılığı inşaat sözleşmesinin konusu olan taşınmazdan davalının müdahalesinin men’ine mümkün olmaması halinde fazlaya dair haklar saklı kalmak kaydıyla imalât bedeli, kazanç kaybı, malzeme bedeli alacakları ile davalı arsa sahibi adına belediyeye ödenen paranın istirdadı istemlerine ilişkindir.
 
@@ -166,6 +182,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hük
 
 ## Yargıtay 13. HD 2009/1473 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831716200)
+
 Davacı, davalıdan harici sözleşme ile konut satın aldığını öngörülen sürede teslim edilmediğini, geç teslim nedeniyle kira alacağının ödenmesi için yapmış olduğu icra takibine itiraz edildiğini ileri sürerek itirazın iptaline %40 icra inkar tazminatı ödetilmesine karar verilmesini istemiştir.
 
 Davalı cevap vermemiştir.
@@ -179,6 +197,8 @@ ile davacıya sattığı anlaşılmaktadır. Şayet davalı kooperatif kat karş
 SONUÇ:Davalı tarafından temyiz olunan kararın gösterilen nedenle BOZULMASINA …
 
 ## Yargıtay 13. HD 2008/1181 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834550800)
 
 Davacı karşı davalı şirket, 12.2.1999 tarihli harici sözleşme ile davalıdan 120.000 DM bedelle 2 adet dükkan satın aldığını ve satış bedeli karşılığında 7 adet bono verdiklerini, 30.10.1999 tarihine kadar olan bonoları ödediğini, ekonomik krize girdikleri için geri kalan 50.000 DM. borcu ödeyemediklerini, davalının kabulü ile davalının üye olduğu kooperatife üyelik borçlarına karşılık iki fatura karşılığı mal verildiğini 5.850 DM. olan bu mal bedellerinin davacı şirketin borcuna mahsup edildiğini böylece kalan 44.150 DM borçları için vade farkı eklenerek yeniden 7 adet bono tanzim edilip davalıya verildiğini, daha sonra bu bonoların icra takibine konulduğunu, takipten sonra alacaklıya muhtelif tarihlerde 6150 USD ödeme yapıldığını böylece dava tarihine kadar davalıya toplam 78.850 DM ve 6150 USD ödeme yapılmış olduğunu, ayrıca satın aldıkları dükkanlara faydalı masraflar yaptıklarını belirterek, fazlaya ait hakları saklı kalmak kaydıyla sözleşme gereği ... oldukları paralardan dolayı 21.250 YTl.nın yaptıkları faydalı masraflar dolayısıyla da 750 YTl.nin yasal faiziyle birlikte tahsiline karar verilmesini istemiş, bilahare verdiği ıslah dilekçesiyle de talebini toplam olarak 49.994
 YTl.ye yükseltilmiştir.
@@ -194,6 +214,8 @@ Her ne kadar davacı tarafından dosyada mevcut taraflar arasında düzenlenen 1
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerden dolayı davalı-karşı davacının tüm temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerden dolayı mahkeme kararının davalı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2007/8251 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860442500)
 
 Dava, arsa payı karşılığı inşaat yapım sözleşmesi uyarınca tapu iptâli ve tescil istemine ilişkindir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2011/243 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564140300)
+
 Davacı vekili, müvekkilinin davalı kooperatife 16.03.1994 yılında 250,00 TL ödeyerek B blok 9. kat kuzeydoğu-güney cephedeki daire için peşin ödemeli ortak olduğunu, peşin ödeme yapılmasına rağmen müvekkilinin aidat ödemediği gerekçesiyle gönderilen ihtarlar sonucu ortaklıktan ihraç edildiğini ileri sürerek, taşınmazın tapu kaydının iptali ile müvekkili adına tesciline veya şimdilik 2.419,00.TL' nin temerrüt faiziyle birlikte tahsiline karar verilmesini talep ve dava etmiş, 03.03.2009 tarihli ıslah dilekçesi ile dava değeri 75.000,00 TL'sına yükseltilmiştir.
 
 Davalı vekili, davacının ortaklık yükümlülüklerini ihtarlara rağmen yerine getirmediğinden ortaklıktan çıkarıldığını, davanın hak düşürücü süre geçtikten sonra açıldığını savunarak, davanın reddine karar verilmesini istemiştir.
@@ -43,6 +45,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekili ile davalı temsilcileri
 
 ## Yargıtay 23. HD 2011/221 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564073200)
+
 Davacı vekili, davacı müvekkilinin dava dışı ...'ya ait üyelik payını devraldığını, başvurusuna rağmen ortaklığa kabul edilmediğini, Doğanşehir Asliye Hukuk Mahkemesinin 31.05.2005 tarihinde kesinleşen 2002/181 Esas, 2004/5 Karar sayılı kararı ile davalı kooperatifin üyesi olduğunun tesbitine karar verildiğini 23.06.2005 tarih ve 24 nolu yönetim kurulu kararı ile bir kez daha üyelikten çıkartıldığını, taşıma sırasına konulmayarak maddi ve manevi zarara uğradığını iddia ederek üyelikten ihraç kararının iptaline, maddi ve manevi tazminata hükmedilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının bizzat verdiği dilekçede de ikrar ettiği üzere kooperatif üyesi olmadığını, çıkarma kararının usul ve yasaya uygun olduğunu belirterek davanın reddini savunmuştur.
@@ -58,6 +62,8 @@ Bu durumda; mahkemece davacının, ilk üyelik tespit tarihinden sonra verilen i
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle,davalının temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2011/171 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/566152500)
 
 Davacı vekili, müvekkiline ait şirket ile davalı kooperatif arasında istisna akdi düzenlendiğini, müvekkilinin yaptığı iş karşılığında, sözleşmede yer almamasına rağmen, 21.12.2006 tarih, 158 sayılı yönetim kurulu kararı gereği müvekkiline bir daire verilmesi gerektiğini, yapılan işler karşılığında davalıya 31.000 TL fatura kesildiğini, daireye biçilen 60.000 TL bedelin de kısım kısım ödendiğini, davalı kooperatifin 19.06.2007 tarihli ihtarname ile müvekkilinden 44.267,68 TL ödemesini istediğini, 31.000 TL'lik faturanın dikkate alınmadığını ve gecikme faizi uygulandığını, davalı tarafça 17.08.2007 tarihli birinci ihtarnamenin çekildiğini, ihtarların usulüne uygun olmadığını ileri sürerek, tedbir kararı verilmesini, 12.01.2008 tarih ve 169 sayılı ihraç kararının iptalini, aidat borcu olmadığının tespitini talep etmiştir.
 
@@ -75,6 +81,8 @@ SONUÇ; Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin 
 
 ## Yargıtay 23. HD 2011/29 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/565461100)
+
 Davalı vekili, davacının 10 nolu daire, eşinin de 7 nolu daire için üye olduğunu, açılan davanın eşi adına olan daire için olup davacının aktif husumet ehliyetini haiz bulunmadığını, davacının üyeliğinin şartlı olup genel kurulun onayına bağlı olduğunu, “bedelin tapu intikali sırasında ödenmesi" şartının genel kurulca onaylanmadığını, ihraçtan önce davacıya ihtar çekilmediğini ve ihraç kararının davacıya tebliğ edilmediğini, ancak ihraç kararının usulüne uygun olduğunu savunarak, davanın reddini istemiştir.
 
 Mahkemece, uyulmasına karar verilen bozma ilamı ve dosya kapsamına göre,davacının yönetim kurulu kararıyla peşin ortaklığa kabul edildiği, anasözleşmede belirlenen çıkarma koşullarının gerçekleşmesi halinde yönetim kurulunca ortağın ortaklıktan çıkarmasına karar verilebileceği, ancak anasözleşmede belirlenen ortaklıktan çıkarma koşullarının oluşmadığı halde genel kurulca davacının ortaklıktan çıkarılmasına karar verilmesinin doğru olmadığı gerekçesiyle davanın kabulüne, davacının ihracına ilişkin genel kurul kararının iptaline karar verilmiştir.
@@ -91,6 +99,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının
 
 ## Yargıtay 10. HD 2010/14708 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/541743200)
+
 15.05.2007 tarih ve 116 sayılı yoklama memuru raporu ile .....işyerinin gerçekte faal olmadığı, işin 25.06.2003 tarihinde bitirildiği ve bu tarih itibarıyla kooperatife ait işyerinin 506 sayılı Kanun kapsamından çıkarılması gerektiğinin tespiti üzerine; Kurum tarafından davacının bu tarihten sonra söz konusu işyerinden yapılan bildirimlerinin iptal edilmesine karşı açılan dava da Mahkemece, davanın kabulüne karar verildiği anlaşılmaktadır.
 
 …
@@ -98,6 +108,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının
 SONUÇ:Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/11267 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1042749700)
 
 Davacı vekili, müvekkilinin davalı kooperatife karşı tüm parasal yükümlülüklerini yerine getirmesine rağmen davalı kooperatifin 30.06.2007 tarihinde yapılan genel kurul toplantısında müvekkilinin ortaklıktan çıkarılmasına ve aracının çalıştırılmamasına ilişkin karar alındığını, alınan ihraç kararının hukuka aykırı olduğunu ileri sürerek, anılan genel kurulda müvekkili hakkında alınan kararın iptalini talep ve dava etmiştir.
 
@@ -114,6 +126,8 @@ kabulden kaçınamayacağı hususu da nazara alındığında somut olayda uygula
 SONUÇ:Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/11167 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034933100)
 
 Davacı vekili, müvekkillerinin davalı kooperatifin üyesi iken parasal yükümlülüklerini yerine getirmediği gerekçesiyle yönetim kurulu kararı ile ihraç edildiğini, oysa gerek ihraç kararının ve gerekse borç ihtarlarının müvekkiline tebliğ edilmediğini ileri sürerek, ihraç kararının iptalini talep ve dava etmiştir.
 
@@ -137,6 +151,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının
 
 ## Yargıtay 11. HD 2010/10484 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1030629800)
+
 Davalı vekili ise, kooperatif ortağı olan davacının yükümlülüklerini yerine getirmediğini, ödemelerin zamanında yapılmadığını, usulüne uygun olarak ihtar edilerek ihraç edildiğini savunarak davanın reddini istemiştir.
 
 Mahkemece, davalı kooperatifin zamanında ihtarlar keşide ederek davacıdan aidat aslı ve gecikme faizlerini ödenmesini usulünce istenmiş ise de, borcun ihtarnamede gösterilen 18.879,43 TL olmadığı, kooperatif kayıtlarına göre bilirkişinin incelemesi ile bu tutarın 17.838,76 TL olduğu ihraç kararına dayanak teşkil eden üye borcunun doğru olarak hesaplanması, her iki ihtarın aynı borç miktarını içermesi borcu aşan tutarın istemesi halinde ihtarların geçersiz olacağı, ihtarların geçersiz olduğu düşünüldüğünde üyenin ihracına ilişkin kararın iptaline karar verilmiştir.
@@ -153,6 +169,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 11. HD 2010/10308 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1034431700)
+
 Davacı vekili, müvekkilinin davalılardan kooperatifin ortağı olduğunu, ihraç edildiğine ilişkin aldığı duyum üzerine davalı kooperatif kayıtlarında tespit yaptırmak istediğini, bu isteğinin İzmir Sulh 10. Hukuk Mahkemesince reddedildiğini, başka ortakların yaptırabildiği tespit nedeniyle yasa ve anasözleşmeye aykırı bir şekilde ihraç edildiğini ve diğer davalının davacı yerine ortaklığa kabul edildiğini öğrendiğini, esas amacın ortak sayısının azaltmak olduğunu, zira, kooperatifin ferdi mülkiyete geçtiğini ve 368,00 TL için 21.03.2007 tarihinde ihraç kararı verilmesinin iyiniyete aykırı olduğunu ileri sürerek, ihraç kararının iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalılar vekili, davanın reddini istemiştir.
@@ -166,6 +184,8 @@ Dava kooperatiften ihraç kararının iptali olduğuna göre, yasal hasmın koop
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenle, davalılar vekilinin diğer temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile kararın davalı ... yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/9908 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031784400)
 
 Davalı kooperatif vekili, davaların reddini istemiştir.
 
@@ -181,6 +201,8 @@ SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davalı vekilinin bütün tem
 
 ## Yargıtay 14. HD 2010/8184 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/769198800)
+
 Davacı 1991 yılında üye olduğu SS ... Konut Yapı Kooperatifi üyeliğinden 01.10.1997 tarihli yönetim kurulu kararı ile ihraç edildiğini ve üyelik hakkının ...’e 1500 TL bedelle tahsis edilerek dairenin satıldığını, Karamürsel Asliye Hukuk Mahkemesinde açtığı dava sonucunda ihracına ilişkin kooperatif yönetim kurulu kararının iptal edildiğini, bu arada kooperatife üye olarak alınan ...’ün dava konusu meskeni eşi davalı ...’e devrettiğini belirterek tapu kaydının iptali ile adına tescilini talep etmiştir.
 
 Davalı cevabında davacının kendisine karşı değil kooperatife karşı talepte bulunması gerektiğini, davacının tescil isteyemeyeceğini, ancak tazminat talep edebileceğini, davanın reddini savunmuştur.
@@ -195,9 +217,13 @@ SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/7524 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023922800)
+
 Davaya konu uyuşmazlıkta davalı kooperatifin anasözleşmesindeki ortaklık şartlarına ilişkin düzenleme belirleyici olup, söz konusu anasözleşmede değişiklik yapıldığı belirtilmiş olmakla birlikte anasözleşmenin onaylı ve ihraç tarihi itibariyle geçerli örneği dosyada mevcut değildir. Bu durumda uyuşmazlığın çözümü için kooperatin anasözleşmesinin dosya celbi gerektiğinden, değinilen eksiklik giderilerek dosyaya anasözleşmenin intikali usulünce sağlandıktan sonra yeniden temyiz incelemesi için Dairemize gönderilmek üzere dosyanın mahalline iadesi gerekmiştir.
 
 ## Yargıtay 11. HD 2010/7239 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021491500)
 
 Davacı vekili, davalı kooperatif ortağı bulunan müvekkiline hiçbir ihtarda bulunulmadan anasözleşmenin ortaklık şartlarını düzenleyen 10/6. maddesindeki şartları taşımadığı gerekçesiyle ortaklıktan çıkarıldığını ileri sürerek, davalı kooperatif yönetim kurulunun 08.06.2006 tarih ve 6 sayılı ihraç kararının iptalini talep ve dava etmiştir.
 
@@ -218,6 +244,8 @@ Oysa mahkemenin kabulünün aksine, yasa ve anasözleşmede böyle bir hüküm b
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/7172 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022688800)
 
 Davacı vekili, müvekkilinin davalı kooperatif ortaklığının 02.06.1998 tarihinde son bulmasına karşın ödemelerinin geri verilmediğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 7.000,00 TL'nın 02.06.2001 tarihinden itibaren ticari faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
 

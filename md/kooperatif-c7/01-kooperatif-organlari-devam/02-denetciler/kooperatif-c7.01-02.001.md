@@ -27,6 +27,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2022/2226 E., 2025/2676 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170134100)
+
 Davacı tarafından, Kooperatiflerde yapılacak denetimin kamu hizmeti olması nedeniyle bu denetimleri yapacak olanlar da kamu görevlisi sayılacağı, bu kişilerin görev, yetki ve sorumluluklarının da kanunla düzenlenmesi gerektiği, yönetmelik ile yapılan düzenleme ile kooperatif dış denetçiliği adında bir kitleye yeni bir meslek doğduğu, 6102 sayılı Türk Ticaret Kanununun 400. maddesine göre, denetçi olabilmek için 3568 sayılı Kanuna göre ruhsat alınmasının zorunlu olduğu, 1163 sayılı kanunun 69. maddesi ile denetim yetkisi verilen birlik ve merkez birliğinin denetimle görevlendirilen personelinin niteliklerinin belirlenmesinin yönetmeliğe bırakıldığı, ayrıca meslek mensupları görevleri ile ilgili suçlardan dolayı hem idari hemde Ceza Kanunu uyarınca yaptırıma tabi tutulurken, denetim yetkisi verilen birlik ve merkez birliğinin denetimle görevlendirilen personelinin sadece Ceza Kanunu uyarınca yaptırıma tabi tutulmasının eşitlik ilkesine aykırı olduğu ileri sürülerek 1163 sayılı kanunun 69. maddesinin anayasanın 10. ve 128. maddelerine aykırı olduğu iddiasıyla iptali için anayasa mahkemesine başvurulması, buna bağlı olarak yönetmelikle İlgli Bakanlıkça denetim yetkisi verilen birlik ve
 merkez birliğinin denetimle görevlendirilen personeline dış denetim yetkisi verilmesinin hukuka aykırı olduğu ileri sürülerek yönetmeliğin dış denetim yetkisi verilmesine dair yukarıda belirtilen hükümlerinin iptaline karar verilmesi talep edilmiştir.
 
@@ -49,6 +51,8 @@ birlik/merkez birliğinde denetimle görevli personel olmak” ibaresinin, 18. m
 
 ## Danıştay 6. D. 2019/14575 E., 2021/10310 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704604300)
+
 Dosyanın incelenmesinden; Ankara ili, Etimesgut ilçesi, ... ada, ... parsel sayılı taşınmazdaki kooperatif inşaatının %50 seviyesinden %95 seviyesine kadar yapı denetimsiz olarak yapıldığından bahisle 3194 sayılı İmar Kanununun 42. maddesi uyarınca 186.835,78-TL idari para cezası verilmesine ilişkin Etimesgut Belediye Encümeninin ... tarih ve ... sayılı kararı düzenlendiği, bunun iptali istemiyle bakılan davanın açıldığı anlaşılmış olup, dava konusu taşınmaza ilişkin 3194 sayılı İmar Kanununun 42. maddesi uyarınca mal sahipleri adına verilen para cezasının iptali istemiyle ... İdare Mahkemesinin ... tarih, E: ..., K: ... sayılı işlemin iptaline ilişkin kararının ve bu kararın istinaf istemi üzerine ... Bölge İdare Mahkemesi ...
 İdari Dava Dairesince verilen ... tarih, E: ..., K: ... sayılı değişik gerekçe ile onama kararının ve bu kararın temyiz istemi üzerine Danıştay Altıncı Dairesinin 05/11/2020 tarih, E:2019/10968, K:2020/10495 sayılı onama kararının, söz konusu dosyada yaptırılan keşif ve bilirkişi incelemesi neticesinde düzenlenen raporların ve bu dosya kapsamının birlikte incelenmesinden; olayda dava konusu imar para cezasına dayanak ... tarih ve ... sayılı yapı tatil tutanağında belirtilen yapının %45'inin yapı denetim kuruluşu olmadan yapıldığı yönündeki tespitin hatalı olduğu, ikinci yapı denetim sözleşmesinin imzalandığı tarih itibarıyla yapının %50 seviyesinde olduğu anlaşıldığından, dava konusu işlemde hukuka uyarlık bulunmamakta olup, dava konusu işlemin iptali kararının istinaf isteminin reddine ilişkin temyize konu Bölge İdare Mahkemesi kararında sonucu itibarıyla hukuki isabetsizlik görülmemiştir.
 
@@ -58,6 +62,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 12. D. 2004/2238 E., 2007/881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18295500)
+
 1581 sayılı Tarım Kredi Kooperatifleri ve Birlikleri Kanunu'nun olay tarihinde yürürlükte bulunan 6/1. maddesinde; Merkez Birliği Teftiş Kurulu tarafından yapılacak denetim sonuçlarına göre,görevleri ile ilgili olarak suç işledikleri anlaşılan ve görevden alınmaları uygun görülen kooperatif,Bölge Birliği ve Merkez Birliği Yönetim Kurulu üyeleri ve denetçileri ile personelinin görevlerine Merkez Birliği Yönetim Kurulu'nca son verileceği ve bu hususlardaki usul ve esasların 5. maddede belirtilen yönetmelikte belirtileceği hükmüne yer verilmiştir.
 
 …
@@ -65,6 +71,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 İdare ve Vergi Mahkemeleri tarafından verilen kararların temyiz yolu ile incelenerek bozulabilmeleri 2577 sayılı İdari Yargılama Usulü Kanununun 49. maddesinde belirtilen nedenlerden birinin bulunması halinde mümkündür. ... İdare Mahkemesince verilen ... günlü, E:..., K:... sayılı karar ve dayandığı gerekçe hukuk ve usule uygun olup bozulmasını gerektirecek bir sebep de bulunmadığından temyiz isteminin reddi ile anılan kararın onanmasına …
 
 ## Yargıtay HGK 2024/237 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039016100)
 
 1\.
 
@@ -79,6 +87,8 @@ Kooperatifler Hukukundan kaynaklanan ve kooperatif ile üyesi arasındaki ilişk
 Anılan madde ile ortakların kendi aralarındaki ya da ortak ile kooperatif arasındaki davalarda başka bir anlatımla ortaklıkların iç ilişkilerinden doğan alacaklardan kaynaklanan uyuşmazlıklarda beş yıllık zamanaşımı süresinin uygulanacağı düzenlenmiştir.
 
 ## Yargıtay HGK 2024/3 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998076600)
 
 Davacı vekili; ihyası talep edilen ... İnş. Oto. Emlak Day.
 
@@ -98,6 +108,8 @@ Resen unvanı silinen şirket ve kooperatifler, Türkiye Ticaret Sicili Gazetesi
 Davalının temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Kanun’un 371 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2016/121 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/185559000)
 
 Davalı vekili, davanın süresinde açılmadığını, davacının ileri sürdüğü 40.000,00 TL'lik senet ile ilgili kayıt bulunmadığını, davacının iddialarının soyut olduğunu savunarak, davanın reddini istemiştir.
 
@@ -120,6 +132,8 @@ SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararını
 
 ## Yargıtay 6. HD 2025/791 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150462800)
+
 Davacı vekili dava dilekçesinde; davalıların müvekkili kooperatifin eski yönetim ve denetim kurulu üyeleri olduklarını, davalıların ibra edilmemesi nedeniyle genel kurulda hesap tetkik komisyonu kurulması ve komisyonun usulsüzlük tespit etmesi halinde denetim kuruluna sorumluluk davası açması hususunda yetki verilmesine yönelik karar verildiğini, hesap tetkik komisyonunun davalıların kooperatifi zarara uğratan eylem ve işlemlerini ayrıntılı olarak tespit ettiğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 160.000,00 TL alacağın müştereken ve müteselsilen davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -133,6 +147,8 @@ Dosya kapsamından kooperatif genel kurullarında alınan ibranın hangi konuda 
 
 ## Yargıtay 6. HD 2024/3730 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111892300)
+
 İlk Derece Mahkemesince; davacı kooperatifin 2022 yılı olağan genel kurul kararının tescili ve ilanı talebinin reddine ilişkin davalı ... sicil müdürlüğü kararının iptali istemli davada, olağan genel kurul kararının usul ve yasaya uygun olduğu gerekçesiyle davanın kabulü ile kararın ticaret siciline tesciline ve ilanına karar verilmiştir.
 
 …
@@ -142,6 +158,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 SONUÇ: Yukarıda açıklanan nedenlerle İstanbul Bölge Adliye Mahkemesi 45. Hukuk Dairesi kararına ilişkin davalı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2021/616 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/709896700)
 
 Davacı vekili, ortağı olduğu davalı kooperatifin 05.06.2010 tarihli genel kurulunda yönetim ve denetim kurullarının ibrası için sunulan 31.12.2010 tarihli bilanço ve gelir gider tablosunun hileli ve ortakları yanıltmak için düzenlendiği iddiasıyla açtığı davanın muhalefet şerhi bulunmaması nedeniyle reddedildiğini, aynı hataların 10.06.2012 tarihli genel kuruldaki bilançoda da bulunduğunu, yönetim kurulunca muhalefetinin engellendiğini ileri sürerek, anılan genel kuruldaki yönetim ve denetim kurulunun ibrasına ilişkin genel kurul kararının iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -156,6 +174,8 @@ Somut olaya gelindiğinde; davalı kooperatifin ortaklar listesinde kayıtlı 51
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacının temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2020/4493 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/621516600)
 
 Davacılar vekili, müvekkillerinin ortağı olduğu davalı kooperatifin genel kurulunun toplanması amacıyla kooperatif yönetim kuruluna hitaben düzenlenen ihbarnamenin tebliğ edildiğini, 1163 sayılı Kooperatifler Kanunun 44. maddesi gereğince 10 günlük sürenin dolmasının ardından Çevre ve Şehircilik İl Müdürlüğü'ne ihbarname gönderildiğini, bu ihbarnameye olumsuz cevap verildiği için mahkemeden izin alma mecburiyeti doğduğunu, hesap tetkik komisyonu kurulması, bilançoların incelenmesi, yönetim ve denetim kurullarının ibrasının geriye bırakılması, olağanüstü genel kurulun yapılacağı tarihten en az bir ay en fazla üç ay sonra genel kurulun tekrar olağanüstü toplanması için çağrı yapılması, kooperatif inşaatının geriye kalan işlerin yapımıyla ilgili görüşmelerin yapılması ve yönetim kurulu üyeleri ile denetçilerin azli ve yerlerine yenilerinin seçilmesi hususlarında gündem maddeleri olan genel kurul toplantısı yapılmak üzere genel kurul toplantısı yapılmasını istediklerini ileri sürerek, kooperatifin genel kurulunun toplantıya çağrılmasına, gündem maddelerinin gündem olarak kabulüne, genel kurul çağrısı için kayyım tayinine karar verilmesini talep ve dava etmiştir.
 
@@ -173,6 +193,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle İzmir Bölge Adliye Mahkemesi 11. Huku
 
 ## Yargıtay 4. HD 2020/3939 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617275900)
+
 Dava, haksız eylem nedeniyle maddi tazminat istemine ilişkindir.
 
 …
@@ -186,6 +208,8 @@ Fenni mesuller, mesuliyet üstlendikleri yapı ile alakalı olarak yapı müteah
 Bir başka deyişle, davacı yüklenicinin yapı sahibine karşı sorumluluğu kapsamında fenni mesul de varsa kusuru oranında yapı sahibine karşı sorumlu olabilir. Mahkemece yukarıda yapılan açıklamalar ve yasal düzenlemeler gözetilerek; davalı fenni mesûlün dava dışı yapı sahibi kooperatife ve İdareye karşı sorumlu olduğu, davacı yükleniciye karşı böyle bir sorumluluğu bulunmadığı, husumetin davalıya yönetilemeyeceği gerekçesiyle davanın reddedilmesi gerekirken; işin esası incelenerek davacının taahhüt ettiği projeden eksik imalat yaparak elde ettiği maddi kazancın güçlendirme için harcadığı tutara denk gelmesi nedeniyle davalıdan alacağı bulunmadığı gerekçesi doğru değil ise de; mahkeme kararı sonucu itibariyle doğrudur. Bu nedenle HUMK’nun 438/9. maddesi uyarınca gerekçe değiştirilerek karar onanmalıdır.
 
 ## Yargıtay 23. HD 2020/1752 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579792500)
 
 Davacı vekili, kooperatifin genel kurulunda site içi yol ve kaldırımların tamir ve yapımının reddi yönünde karar alındığı halde kooperatif bütçesinden yol tamirleri yapılarak kooperatifin zarara uğratıldığını, siteye ait gazinonun kiralandığını ve tüm tamir ve tadilatların kiracı tarafından yapılması kararlaştırılmasına rağmen yine kooperatif bütçesinin kullanıldığını, kira arttırımı yapılmayarak kooperatifin zarara uğratıldığını, kırtasiye masrafı adı altında 495,00 TL ödeme yapılarak zarar verildiğini, genel kurulda dile getirilen bu hususun tutanağa geçmediğini ileri sürerek şimdilik 2.000,00 TL'nin davalılardan tahsiline karar verilmesini talep etmişlerdir.
 
@@ -204,6 +228,8 @@ Davaya konu olayda, davacıların mal varlıklarında doğrudan bir azalmanın o
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenle kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2019/5046 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/554528200)
 
 Davacı vekili, müvekkili kooperatifin yöneticiliğini yapan davalıların, çalışma dönemlerini içeren belgelerin büyük bir bölümünün 1163 Sayılı Kooperatifler Kanunu'na göre gider olarak yazılmaması gereken ve doğrudan kooperatifle ilgili olmayan kalemlerden oluştuğunu ileri sürerek bu belgelerin incelenmesi suretiyle kooperatife davalılar tarafından ne kadar zarar verildiğinin, kooperatife ait ortak sahalara ve kapıcı dairelerine müdahale ederek yararlanan yöneticilerin verdikleri zarar ve ziyan ile davalıların aldığı huzur hakkı kararları ile davalılardan ...'in başkan olduğu dönemde paraları banka yerine, kasada ve vekili nezdinde muhafaza etmesi nedeniyle meydana gelen zararlar ve genel kurul kararlarına rağmen üye aidatlarında eksik hesaplanan faizlerden dolayı kooperatifin uğradığı zararların tespitini talep ve dava etmiş; 30.03.2006 havale tarihli ıslah dilekçesiyle, dava değerini 40.000,00 TL olarak göstererek, tesbit edilecek zarar miktarının fazlaya ilişkin hakları saklı kalmak üzere davalılardan müştereken ve müteselsilen tahsiline karar verilmesini istemiştir.
 

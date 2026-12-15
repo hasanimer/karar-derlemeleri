@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2024/4898 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073455100)
+
 Davacı ... İdaresi vekili dava dilekçesinde; Kastamonu ili Abana ilçesine bağlı Merkez Bağlık, Çayırcık, Hacıveli ve ... Mahallelerinde 1990-1995 yıllarında 3402 sayılı Kadastro Kanununa (3402 sayılı Kanun) göre yapılan kadastro çalışmaları sonucunda kesinleşmiş orman tahdit sınırları içerisinde kalan dere ve yolların devlet ormanı olarak Hazine adına tespitlerinin yapıldığını ancak kesinleşmiş orman sınırları içerisinde kalan bu yerlerin hiçbir alan belirtilmeden orman sınırları dışında bırakılmış gibi tescile konu edilmediğini, bu şekilde arazi kadastro ekiplerinin orman kadastro sınırlarına aynen uyması gerekirken, buna uymayarak orman sınırlarını daralttıkları gerekçesiyle orman parselleri içinde kalan dere ve yolların orman vasfı ile tescillerini istemiştir.
 
 Davalı Hazine cevap dilekçesinde; davanın reddini savunmuştur.
@@ -41,6 +43,8 @@ Davacı ... İdaresi vekilinin karar düzeltme talebinin kabulüyle, Dairemizin 
 
 ## Yargıtay 8. HD 2024/4828 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075059300)
+
 Davacı vekili, kazandırıcı zamanaşımı zilyetliğine dayanarak dava konusu 101 ada 347 parsel sayılı taşınmazda müvekkilinin evi ve müştemilat olarak kullandığı ekmeklik ve odunluğunun bulunduğunu, müvekkilinin evini 1978-1979 yıllarında yaptığını, evinin yapı kayıt belgesini aldığını, orman alanının 1974-1975 yılında belirlenip tel örgü ile çevrildiğini, vekil edeninin evinin bulunduğu alanın tel örgü ile çevrili ormanlık alanın dışında kaldığını, orman olmadığını belirtilerek, 72 nolu orman kadastro komisyonunca yapılan orman kadastrosu ve 2/B uygulamasına ilişkin kısıtlamaların kaldırılarak evin bulunduğu alanın orman sınırları dışına çıkarılması ve ilgili parselden ifraz edilerek vekil edeni adına tapuya tesciline karar verilmesini istemiştir.
 
 Davalı taraf davanın reddini savunmuştur.
@@ -54,6 +58,8 @@ Davalı taraf davanın reddini savunmuştur.
 S O N U Ç : Açıklanan sebeplerle, temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2024/4496 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059700300)
 
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddi ile, dava konusu, Burdur ili, ... İlçesi, ...
 
@@ -75,6 +81,8 @@ Yukarıda açıklanan nedenlerle, davacı ...'nin temyiz itirazlarının kabulü
 
 ## Yargıtay 8. HD 2024/2673 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046561700)
+
 Davacı vekili dava dilekçesi ile; Antalya ili, ...ilçesi, ...Mahallesi, eski 151 parsel yeni 106 ada 26 nolu parselin bir bölümünün kesinleşmiş orman tahdit sınırları içerisine alınarak 6831 sayılı Kanun uyarınca Devlet ormanı olarak sınırlandırmasının yapıldığını, ilanına müteakiben herhangi bir itiraza uğramadan kesinleştiğini, 2014 yılında ...mahallesinde Tapu Kadastro Genel Müdürlüğünün kadastro harita ve bilgilerinin güncellenmesi kapsamında yapılan çalışmalar sonucunda bu taşınmazın kesinleşmiş tahdit sınırları içinde kaldığının belirlendiğini ileri sürerek aynı zamanda eylemli orman olan bu taşınmazın davalılar adına olan tapu kaydının iptal edilmesini talep ve dava etmiş, davalı ... vekili cevap dilekçesi ile davanın reddine karar verilmesi gerektiğini savunmuştur.
 
 İlk Derece Mahkemesince yapılan yargılama sonunda; "Dava konusu taşınmazın kesinleşmiş orman kadastrosu sınırları içinde kaldığı, hava fotoğraflarına, memleket ve amanejman haritalarına göre ve fiili durum itibariyle de orman vasfında olduğu, dolayısıyla taşınmaz 6831 sayılı yasanın 1. maddesine göre orman sayılan yerlerden olduğundan davanın kabulü ile Antalya ili, ...ilçesi, ...Mahallesi, 106 ada, 26 parsel sayılı taşınmazın fen bilirkişileri ... ve ... tarafından tanzim edilen 12.03.2019 havale tarihli fen bilirkişi raporunda yeşil renk ve (A) harfi ile gösterilen 1.841,56 m2 yüz ölçümlü kısmının davalılar adına olan tapu kaydının iptali ile orman vasfıyla Hazine adına tesciline, tapu kaydının beyanlar hanesindeki şerhlerin silinmesine" karar verilmiş, karar davalı ... vekili tarafından istinaf edilmiştir.
@@ -86,6 +94,8 @@ Bölge Adliye Mahkemesince; "Dava konusu 106 ada 26 parsel sayılı taşınmazı
 SONUÇ: Yukarıda açıklanan nedenlerle; temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2024/2573 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046043100)
 
 İlk Derece Mahkemesi kararının, davacı ... Turizm ve Ticaret A.Ş. vekili tarafından istinaf edilmesi üzerine İzmir Bölge Adliye Mahkemesi 16.
 
@@ -103,9 +113,13 @@ Davacı ... şirket vekilinin temyiz itirazlarının reddi ile temyiz olunan Bö
 
 ## Yargıtay 8. HD 2024/2398 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065372700)
+
 Çekişmeli taşınmazın bulunduğu yörede yapıldığı anlaşılan; 1946 yılında 3116 sayılı Orman Kanunu (3116 sayılı Kanun) hükümlerine göre yapılıp kesinleşen orman kadastrosu ile 1977 yılında kesinleşen 6831 sayılı Orman Kanunu'nun (6831 sayılı Kanun) 1744 sayılı Kanunla değişik 2 nci madde uygulamasına ilişkin işe başlama, çalışma, iş bitirme tutanakları ile sonuçlarının ilanına ilişkin askı ilan tutanaklarının, taşınmazların bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösteren tahdit harita örneğinin, varsa aplikasyon ve 2/B madde uygulama harita örneklerinin orijinallerinden çekilmiş renkli fotokopilerinin dosyaya getirtilmesi, söz konusu eksikliklerin yerine getirilip getirilmediğinin bizzat mahkeme hakimi tarafından kontrol edilmesi ve bundan sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın İlk Derece Mahkemesine geri çevrilmesine karar vermek gerekmiştir.
 
 ## Yargıtay 8. HD 2024/820 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017638100)
 
 Davacı vekili 22.03.2011 tarihli dava dilekçesiyle ... Kadastro Mahkemesinde; ... ili ... Köyünde 22/2-a maddesi uyarınca kadastro çalışmalarının tamamlandığı ve 23.02.2011 tarihinde askı suretiyle ilan edildiği, yapılan çalışma sonucunda ...
 
@@ -123,6 +137,8 @@ SONUÇ: Yukarıda açıklanan sebeplerle; temyiz olunan Bölge Adliye Mahkemesi 
 
 ## Yargıtay 8. HD 2023/6214 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992375900)
+
 Davacı ... vekili dava dilekçesinde; müvekkilinin ... ili, ... Ada, 21 numaralı Parselde hissedar ve malik olduğunu, müvekkilinin bu taşınmazı 05.08.1997 tarihli ve 4020 yevmiye nolu tapu senedi ile satın aldığını, müvekkilinin bu taşınmazı satın aldıktan sonra, kendi hissesinde 1997 yılında Ümraniye Kadastro Müdürlüğünde sınırları belirledikten sonra bina inşaa ettiğini, 29.11.2016 tarihinde askıya çıkan orman kadastrosunda daha önceki orman sınırlarının değiştirildiğini ve yeni orman sınırının müvekkilinin tapulu 3 katlı ve 12 bağımsız bölümlü binayı kısmen geçerek yeni orman kadastrosu ile kadastral sınırlar çizildiğini, yapılan tespitin önceki orman sınırlarını değiştirmesinden dolayı hatalı ve haksız olduğunu, arz edilen ve re'sen tespit edilecek nedenlerle, ... ili, ...
 
 …
@@ -139,9 +155,13 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 ... Kanun'un 370 inci mad
 
 ## Yargıtay 8. HD 2023/5216 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980105900)
+
 Bu durumda,başkaca geri çevirmeye ve dosyanın sürüncemede kalmasına yol açılmaması bakımından geri çevirme kararlarının bizzat hakim tarafından denetlenmek sureti ile cekişmeli taşınmazın bulunduğu yörede yapıldığı anlaşılan orman tahdidine ilişkin işe başlama, çekişmeli taşınmazın bulunduğu bölüme ait çalışma (2/B çalışma tutanakları değil bizzat orman kadastrosuna ait çalışma tutanakları), işi bitirme ve sonuçlarının askı ilan tutanakları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı orman tahdit harita örneğinin ilgili yerlerden temin edilerek dosyasına konulması, bu kez de geri çevirme kararının gereklerinin yerine getirilmemesi durumunda ilgililer hakkında suç duyurusunda bulunulacağının bilinmesi, bundan sonra temyiz incelemesi yapılmak üzere gönderilmesi gerekir.
 
 ## Yargıtay 8. HD 2023/1249 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/929875900)
 
 İlk Derece Mahkemesi kararının davalılar vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, istinaf başvurusunun kabulü ile İlk Derece Mahkeme kararının kaldırılmasına ve esas hakkında yeniden hüküm kurulmak suretiyle davanın kısmen kabulüne karar verilmiştir.
 
@@ -163,6 +183,8 @@ Davalılar vekilinin temyiz itirazlarının kabulü ile temyiz olunan Bölge Adl
 
 ## Yargıtay 8. HD 2021/11154 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/725064600)
+
 Mahkemece yapılan yargılama sonunda, davanın kabulüne, ... İli ...
 
 …
@@ -177,6 +199,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı ... İdaresinin temyiz itirazla
 
 ## Yargıtay 20. HD 2020/12 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/567870800)
+
 Davacılar kadastro mahkemesine ibraz ettikleri 19/03/2014 havale tarihli dilekçe ile; ... ilçesi, ... köyü 25 parsel sayılı taşınmazın 1954 yılında 5543 sayılı İskan Kanunu hükümlerine göre muris ...'ye tahsis edilerek adına tapuya tescil edildiğini, Orman Yönetimi tarafından tapu iptal tescil davası açıldığı ve ... Tapulama Mahkemesinin kararı ile taşınmazın orman sayılmayan yerlerden olduğunun tespit edilerek davanın reddedildiğini ve kesinleştiğini, dava konusu taşınmazın bulunduğu alanda 1954 yılında kadastro çalışmasının yapıldığını ve tapuladığını, 3402 sayılı Kadastro Kanununun 22. maddesi gereğince ikinci kez kadastro çalışmasının yapılmasının mümkün olmadığını, taşınmazın ezelden beri tarımsal maksatla kullanıldığını, ...
 
 …
@@ -188,6 +212,8 @@ Kararın kesinleşmesi sonrasında dava asliye hukuk mahkemesine gönderilmiş, 
 edilmesi hâlinde, yargılama giderlerine o mahkeme hükmeder. Görevsizlik, yetkisizlik veya gönderme kararından sonra davaya bir başka mahkemede devam edilmemiş ise talep üzerine davanın açıldığı mahkeme dosya üzerinden bu durumu tespit ile davacıyı yargılama giderlerini ödemeye mahkûm eder.” hükmü gereğince ilgili maddeye aykırı olarak görevsizlik kararı ile birlikte yargılama gideri ve vekalet ücretine hükmedilmesi doğru değil ise de, bu husus hükmün bozulmasını ve yeniden yargılama yapılmasını gerektirmediğinden, hükmün düzeltilerek onanması uygun görülmüştür. Bu sebeple; hüküm fıkrasında yer alan "Harç peşinen alındığından, yeniden tahsiline yer olmadığına, davacı tarafından varsa fazla yatırılan harcın istek halinde ve karar kesinleştiğinde davacıya iadesine,"," Davacı tarafından yapılan yargılama giderlerinin uhdesinde bırakılmasına", "Davalı ... kendisini vekil ile temsil ettirdiğinden halen yürürlükteki AAÜT’sine göre hesap edilen 990 TL ücreti vekaletin davacılardan müştereken ve müteselsilen tahsili ile davalı ... Müdürlüğüne verilmesine," cümleleri kaldırılmak suretiyle düzeltilmesine ve hükmün 6100 sayılı HMK’nın 370/2 maddesine göre düzeltilmiş bu şekliyle ONANMASINA …
 
 ## Yargıtay 20. HD 2019/6079 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560760200)
 
 Mahkemece; davacının dava konusu yere zilyetliğinin 20 yıldan fazla sürmesi, zilyetliğinin nizasız, aralıksız oluşu, dava konusu yerin özel mülkiyete konu olabilecek yerlerden olduğu gerekçesiyle davanın kabulüne, ..... mahallesinde bulunan 27/01/2016 tarihli fen bilirkişi......rapor ve krokisinde (A) harfi ile gösterilen 749,70 m²'lik ve (B) harfi ile gösterilen 64,51 m²'lik kısımlara davacı adına en son parsel sayıları verilerek, tapuya tesciline, ..... köyü muhtarlığı ve ...... Belediyesine karşı açılan davanın husumet yokluğu nedeniyle reddine karar verilmiş, hüküm davalılardan Hazine tarafından temyiz edilmiştir.
 
@@ -203,6 +229,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davalılardan Hazinenin temyiz itirazl
 
 ## Yargıtay 20. HD 2019/5453 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/546782600)
+
 Mahkeme tarafından yapılan yargılama sonucunda; çekişmeli taşınmazın evveliyatının orman olduğu, 2007 yılında yapılan orman kadastro ve 2/B madde uygulama çalışmalarına göre parselin tamamının orman sınırı içerisinde kaldığı gerekçesi ile davanın reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
 
 …
@@ -211,6 +239,8 @@ Mahkeme tarafından yapılan yargılama sonucunda; çekişmeli taşınmazın evv
 
 ## Yargıtay 20. HD 2019/5183 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/551296100)
+
 Mahkeme tarafından yapılan yargılama sonucunda, yapılan orman kadastrosu ve 2/B madde çalışmalarında çekişmeli taşınmazın 2/B vasfıyla orman sınırları dışarısına çıkarılan alan içinde kaldığı ve 30 günlük askı süresi sonunda bu tespitin kesinleştiği gerekçesi ile davanın reddine karar verilmiş, hüküm davacı Orman Yönetimi tarafından temyiz edilmiştir.
 
 …
@@ -218,6 +248,8 @@ Mahkeme tarafından yapılan yargılama sonucunda, yapılan orman kadastrosu ve 
 SONUÇ: Yukarıda açıklanan nedenlerle; davacı Orman Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2019/4875 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537357500)
 
 Davacı ... 04.11.2010 tarihli dilekçesinde, kullandığı taşınmazın 330 m2 olduğunu ancak dava konusu taşınmazın 100 m2 olarak isimsiz olarak tespit edildiği iddiasıyla isimsiz ve eksik kısmın tamamlanarak adına tescilini talep etmiştir.
 
@@ -237,15 +269,21 @@ Somut olayda katılan davacı ... Yönetimi, çekişmeli 248 ada 25 parsel sayı
 
 ## Yargıtay 20. HD 2018/7908 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470136500)
+
 Çekişmeli taşınmazın bulunduğu İmrahor ve komşu ... köylerinde 3116 sayılı Kanun ve 6831 sayılı Kanuna göre yapıldığı anlaşılan tüm orman tahdidi ve aplikasyon ile 2/B uygulamasına ilişkin işe başlama, çalışma, işi bitirme ve sonuçlarının askı ilan tutanaklarının okunaklı ve eksiksiz olarak tüm sayfaları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı orman tahdit harita örneklerinin getirtildikten sonra; dava dosyasının hükme esas alınan raporları düzenleyen fen ve orman bilirkişilerine tevdi ile çekişmeli taşınmazın bulunduğu köyde kesinleşmiş orman kadastrosu, aplikasyon ve 2/B madde haritaları ile tapulama paftası ölçekleri denkleştirilip birbiri üzerine aplike edilerek değişik açı ve uzaklıklarda olan, en az 4 ya da 5 orman tahdit sınır (OTS) noktası görülecek biçimde dava konusu taşınmazın ve komşu taşınmazların orman kadastrosu ve aplikasyon hattına göre konumu, orman kadastro haritasındaki sınır noktaları ile varsa aplikasyon haritasındaki sınır noktaları kadastro paftası üzerinde ayrı renkli kalemlerle çizilmek suretiyle müşterek imzalı, açıklamalı krokili ek rapor alınması,
 
 …
 
 ## Yargıtay 20. HD 2018/7195 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/461393900)
+
 İncelenmesine gerek görülen ve çekişmeli taşınmazın bulunduğu yörede yapıldığı anlaşılan orman tahdidine ilişkin işe başlama, çalışma (dava konusu taşınmazla ilgili orman sınırları dahil olmak üzere), işi bitirme ve sonuçlarının askı ilan tutanakları ile taşınmazın bulunduğu yeri orman tahdit sınır noktalarıyla birlikte gösterir onaylı orman tahdit harita örneğinin dosyada yer alması, …
 
 ## Yargıtay 20. HD 2018/5813 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/446963000)
 
 Mahkemece davanın kısmen kabul kısmen reddi ile;.......parsel sayılı taşınmazın dosya içerisinde bulunan ........14.06.2013 havale tarihli krokili raporunda (B) harfi ile belirtilen 1.718,88 m2'lik kısmının davalılar adına olan tapu kaydının iptali ile bu kısmın orman vasfı ile Hazine adına tapuya kayıt ve tesciline fazlaya ilişkin istemin reddine karar verilmiş, hüküm davacı Orman Yönetimi ve bir kısım davalılar vekili tarafından temyiz edilmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2023/995 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/904259600)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkeme kararında; "...Somut davada, davalının davacı kooperatif genel kuruluna katıldığı ve kooperatifin üyesi olduğu, konut sahibi olmak isteyen kooperatif ortakları son bağımsız bölüm bitip teslim edilene kadar kooperatif ortağı olmaya devam edeceği, inşaat maliyetinin artması halinde bu bedelin kooperatif ortaklarından talep edilebileceğinin yerleşmiş Yargıtay içtihatlarıyla kabul edildiği, kooperatifin 05.05.2019 tarihli genel kurulunda üyelerin ödedikleri tutarın 125.000 TL'ye eşitlenmesi yönünde karar alındığı, alınan bilirkişi raporunda davalının yaptığı 80.700,00-TL ödemenin bu tutardan mahsup edildiğinde davalının 44.300,00 TL davacı kooperatife borcu olduğu hesap edildiğinden, davacının davasının kabulü ile, 44.300,00-TL alacağın muacceliyet tarihi olan 31/05/2019 tarihinden itibaren işleyecek yıllık %18 faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilerek aşağıdaki gibi hüküm kurulmuştur.
 
 …
@@ -59,6 +61,8 @@ Bu gerekçelerle aşağıdaki gibi karar vermek gerekmiştir..." belirtilerek ec
 
 ## Sakarya BAM 7. HD 2023/568 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879530300)
+
 İlk derece mahkemesince; "... Davalı kooperatif vekilinin mahkememizin 07/10/2022 tarihli ara kararı ile verilen ihtiyati tedbir kararına yapmış olduğu itirazın REDDİNE ..." şeklinde hüküm kurulmuştur.
 
 …
@@ -76,6 +80,8 @@ Bu durumda yürütmesinin durdurulması istenen kararların uygulanması halinde
 
 ## İstanbul BAM 45. HD 2023/415 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881867200)
+
 Asliye Ticaret Mahkemesi'nin 2012/154 E. sayılı dava dosyasında düzenlenen bilirkişi raporunda aynı zamanda davacının 11.01.2007 tarihli ve 01 yönetim kurulu kararı ile ihracına karar verildikten sonra 01.10.2007 tarihinde yapılan olağanüstü genel kurul toplantısında gündemin 13 nolu maddesi gereğince haklarında düşme kararı verilen ve yasal süreleri beklenen ve herhangi bir itirazları olmadığından hakkında ortaklıktan çıkma kararı verilen ortakların çıkarılmasına genel kurulunca oybirliğiyle karar verildiği, davacının 01.10.2007 tarihli olağanüstü genel kurulunun bu kararının kendisine tebliğinden itibaren 3 ay içinde ihracın iptali davasının açması gerekeceği ancak genel kurul kararının davacıya tebliğ edildiğine dair tebliğ belgesinin kooperatif tarafından dosya ibraz edilmemiş olması nedeniyle davacı hakkında alınan ihraç kararının kesinleştiğinden bu nedenle bahsedilemeyeceği, davacının davalı kooperatif nezdindeki ihracı kesinleşmediğinden bu üyeliği gereği kendisine tahsis edilen bağımsız bölümün (...blok ...
 Kat ... no lu) tapu iptali ancak akçeli yükümlülüklerin tümünü yerine getirmek koşulu ile talep edebileceği, huzurdaki davanın ise ihracın iptali davası olarak görülüp görülmeyeceğini takdirinin mahkemeye ait olduğu, davacının hakkında verilen ihraç kararını kabul edip etmediği yönündeki açık beyanının dosyaya sunulması gerektiği ihracının kesinleştiğinin kabulü halinde ise ödediği bedelin ihracın kesinleştiği tarihe göre tespit edilecek ayrıldığı yıl bilançosundaki genel gider payı düştükten sonra dava tarihinden itibaren yasal faiziyle birlikte kooperatiften talep edebileceği belirtilmiştir. Davalılar arasında düzenlenen (... Konut Yapı Kooperatifi ile .... ...Kooperatifi) düzenleme şeklinde arsa payı karşılığı inşaat yapımı ve gayrimenkul devir vaadi sözleşmesinde, yüklenici ... Konut Yapı Kooperatifi, arsa sahibi ... Konut yapı Kooperatifi olarak belirtilmiştir.Davacının davalılardan ...
 
@@ -88,6 +94,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın isti
 
 ## İstanbul BAM 17. HD 2023/95 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858701900)
+
 Ayrıca söz konusu ara kararın kendi içinde çelişkili olduğu da anlaşılmaktadır.6100 sayılı HMK'nun "Belgenin yerinde incelenmesi" başlıklı 218. maddesinin 1. fıkrası "Mahkemeye getirilmesi zor veya sakıncalı olan belgeler, hâkim veya görevlendireceği bilirkişi tarafından yerinde incelenir ya da bu belgelerin mahkemeye sunulmuş örnekleri asıllarıyla karşılaştırılır. İnceleme sonunda bir tutanak düzenlenir ve gerekli görülürse uygun teknik araçlarla belgenin aslı kaydedilir." hükmünü ihtiva etmektedir. Somut olayda, Mahkemece bir taraftan davalıya, ilgili kayıtları sunması veya bilirkişi incelemesine açık hale getirdiğini bildirmesi için 2 haftalık kesin süre verilirken diğer taraftan ise bilirkişilere yerinde inceleme yapma yetkisi verilerek kendi içinde çelişkili bir ara karar oluşturulmuştur. Bu ara karar gereğince de, tayin edilen inceleme gününde tarafların hazır olmadığı ve dosyanın mevcut haliyle bilirkişiye teslim edildiği, bilirkişi heyeti tarafından ise, kesin süreye rağmen davalının istenen belgeleri sunmadığından bahisle ek rapor tanzim edildiği anlaşılmıştır.
 Davalı tarafça, bilirkişilerin yerinde inceleme yapılması amacıyla kooperatife gitmelerinin zorunlu olduğu bildirilerek yerinde inceleme yapılması talep edilmiş ise de Mahkemece, kendi içinde çelişkili ve usulüne uygun olmayan ara karara dayalı olarak hatalı şekilde, davalı vekilinin kesin süre ihtarlı olarak oluşturulan ara kararların gereğini yerine getirmediği ve bu durumun davacı taraf için usulü kazanılmış hak oluşturduğundan bahisle yerinde inceleme yapılması talebini reddetmiştir. Oysa ara karar ile yerinde inceleme yetkisi de verilmişken, bilirkişilerce ek rapor, yerinde inceleme için kooperatife gidilmeden dosyanın mevcut haliyle düzenlenmiştir. Davalının, bilirkişileri yerinde incelemenin yapılacağı yere götürmesi gibi bir sorumluluğu bulunmadığı gibi ayrıca HMK'nun 218. maddesinde de bu yönde bir düzenlemeye yer verilmemiştir. Böyle bir sorumluluk yüklenecekse eğer, dava açarak kendi lehine hak iddia etmesi sebebiyle bunun davacı tarafta olduğunu kabul etmek gerekir.
 
@@ -98,6 +106,8 @@ maddesi uyarınca yerinde inceleme yetkisi de verilerek gerekçeli, ayrıntılı
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin istinaf başvurusunun esasa ilişkin sebepler incelenmeksizin KABULÜNE, 2-İstanbul Anadolu 4. Asliye Ticaret Mahkemesinin 2016/1270 Esas, 2019/366 Karar ve 29/03/2019tarihli kararının HMK 353/1a-6 maddesi gereğince KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2022/2344 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/857685200)
 
 Davalı vekili cevap dilekçesinde özetle, davalının ödemesi gerekip de ödenmeyen aidat borcu olmadığını, bu hususun kooperatifin genel kurul zabıtlarının getirtilmesi ile ortaya çıkacağını, davalının yaptığı ödemelere ilişkin dekontları ibraz ettiklerini, davalıdan talep edilen aidat miktarının kooperatifin diğer üyelerinden talep edilen aidattan daha fazla olduğunu, diğer kooperatif üyelerinin ödediği aidatlar ile davalının ödediği aidatların kooperatifin tüm banka kayıtları ile aidat tahsil makbuzları ile yasa gereği tutulması zorunlu defter ve kayıtları ile karşılaştırılmasını, kooperatifin kat mülkiyetine geçmesine rağmen aidat toplamaya devam etmesinin yasal dayanağı olmadığını, site yönetimine geçen kooperatifin üyelerinden aidat toplayamayacağını 2008 ve 2009 aidatlarının yasaya aykırı şekilde talep edildiğini beyanla yapılan icra takibinin haksız ve kötüniyetli olması nedeniyle davacının %40'tan az olmamak üzere tazminat ödemeye mahkum edilmesini talep ve beyan etmiştir.
 
@@ -116,6 +126,8 @@ Eldeki uyuşmazlıkta, ilk derece mahkemesince; " ....davalının, davacı koope
 Hukuk Dairesi'nin 05/03/2018 tarih 2017/3095 Esas ve 2018/522 Karar sayılı ilamı da bu yöndedir) anlaşılmakla son bilirkişi heyetinden aldırılan bilirkişi raporuna itibar edilerek 28.500,00-TL alacağın 22.500,00-TL'sine davalının icra takibiyle temerrüde düşürüldüğü 21/07/2010 tarihinden itibaren, 6.000,00-TL'sinin ıslah tarihi olan 04/12/2014 tarihinden itibaren yasal faiz işletilerek davalıdan tahsili ile davacıya verilmesine..." gerekçeleriyle yazılı olduğu şeklinde karar verilmesinde usul ve yasaya aykırı bir yön bulunmadığı, hukuki değerlendirme ve varılan sonucun yerleşik Yargıtay İçtihatlarına ve Daire'mizin uygulamalarına da uygun olduğu, yapılan tahkikatın yeterli ve ilk derece mahkemesi gerekçelerinin davalının istinaf nedenlerini karşılar nitelikte bulunduğu anlaşıldığından, davalının istinaf nedenleri yerinde görülmemiştir.
 
 ## Kayseri BAM 6. HD 2022/1770 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810267900)
 
 Davalı vekili cevap dilekçesinde özetle; davacı kooperatif tarafından talep edilen alacaktan müvekkilinin sorumluluğunun bulunmadığını, müvekkilinin üye olduğu tarihten itibaren kooperatife karşı tüm yükümlülüklerini yerine getirdiğini, anılan genel kurulun geçersiz olduğunu, kooperatif tip sözleşmesinin 61-63 maddelerinde ortaklara kesin maliyet yapıldıktan sonra inşaat maliyeti istenemeyeceğini, kooperatifin 18/11/2018 tarihli genel kurulun 6. maddesinde önceki kesin maliyeti iptal ettiğini ve yeni kesin maliyet yapmaya karar verdiğini, hal böyle olunca inşaat maliyeti adı altında istenen bedelin sonraki yapılacak kesin maliyet içerisinde olması gerektiği için ayrı şekilde talebinin mümkün olmadığını, davacı tarafın açtığı davasının reddine ve icra takibi başlatmasında kötü niyetli olması nedeniyle asıl alacağın %20'si oranındaki kötü niyet tazminatının davacıdan tahsiline karar verilmesini talep etmiştir.
 

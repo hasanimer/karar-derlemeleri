@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2021/928 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/675164000)
+
 Dava, dava konusu genel kurul kararlarının butlanla malul olduğunun tespiti ve olmadığı taktirde iptali istemine ilişkin olup ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın reddine karar verilmiştir.
 
 …
@@ -37,6 +39,8 @@ Davacılar vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b
 
 ## İzmir BAM 20. HD 2021/200 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/639709200)
+
 Davacı kurum temsilcisi dava dilekçesi ile; Çevre ve Şehircilik İl Müdürlüğü'nün 25/06/2020 tarihli yazısına göre davalı kooperatifin 2011-2012 faaliyet yılına ilişkin olarak 04/01/2013 tarihinde gerçekleştirdiği olağan genel kurul toplantısının 5.gündem maddesinde ''tasfiyeye giriş'', 6.gündem maddesinde ''yönetim kurulu ve denetim kurulu seçimi'' olduğunun belirtildiğini, ne var ki bu kararların ticaret siciline tescil ettirilmediğini, bu sebeple davalıların her birine ayrı ayrı 20/07/2020 ve 03/09/2020 tarihlerinde TTK'nun 33 ve Ticaret Sicil Yönetmeliği'nin 36.maddeleri çerçevesinde meşruhatlı davet yazısı gönderildiğini, ancak davalıların kooperatifin defter ve belgelerini teslim alamadıklarını talebin önceki yönetim kuruluna yapılması gerektiğini bildirdikleri ileri sürerek davalı kooperatifin 04/01/2013 tarihinde yapılan genel kurulunun 5.gündem maddesiyle alınmış olan tasfiyeye giriş kararı ile 6.gündem maddesi uyarınca yapılan seçimler sonucu yönetim kurulu ve denetim kurulu üyelikleri seçim sonucu kararlarının tescilinin emredilmesine karar verilmesini talep etmiştir.
 
 …
@@ -49,6 +53,8 @@ Karşıyaka Asliye Ticaret Mahkemesinin 16/12/2020 tarihli, 2020/454 esas ve 202
 
 ## İstanbul BAM 17. HD 2021/156 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/627398100)
+
 03.11.2016 tarihli bilirkişi heyeti ek raporunda, taraf vekillerinin itirazları cevaplandırılmış, gündemin 5’ci maddesinde (a) ve (b) bentlerinde alınan kararların oybirliğiyle alınmış olması nedeniyle burada ortak adedinin yazılmasına gerek olmadığı ancak (c) bendi ile alınan kararın oybirliği ile olmadığından ve alınan kararda ağırlaştırılmış nisap önemli olduğundan kararda kabul ve red oylarının yazılmış olmasının yasal gereklilik olduğu, bu şekilde oylamanın tutanaklara oy adedi yazılmadan geçirilmiş olmasının divan heyetinin hatası olduğu alınan kararın iptali gerektiği, 7’ci maddesi ile alınan pay değerinin tespiti konusunda kararın iptali konusunda kararın iptali konusunda bir görüş bildirilmediği, sadece pay bedelini ödemeyenlerin doğrudan ihraç işlemlerinin yapılması ile ilgili kararın iptali gerekeceğinin açıklandığı, zira KK 16. maddede ve anasözleşmenin 14’cü maddeleri ile sınırlı olarak her türlü parasal yükümlülüğünü yerine getirmeyen ortak hakkında ihraç işleminin yapılabileceği bu konuda rapordaki görüşlerin davalı tarafından yanlış algılandığı, davacının çalışma raporunun yönetmeliklere uygun hazırlanmadığını ve raporda kendisi hakkında yanıltıcı bilgi verildiğine
 dayandırdığı, raporda bu hususların bir iptal sebebi teşkil etmeyeceğinin açık bir şekilde belirtildiği, esasen Yargıtay uygulamalarında yönetim kurulunun sunduğu raporların yönetmelik şartlarına şeklen uygun bulunmasını bir iptal sebebi olarak görmediği, davacının itiraz dilekçesinde ayni sermaye ile ayni mal varlığını birbirine karıştırmış bulunduğunu, ayni sermaye olmayacağının anasözleşmenin 7’inci maddesinin son cümlesi gereği olduğu, kök raporda bir değişiklik olmayacağı belirtilmiştir.Mahkemece bilirkişi raporuna göre davanın kısmen kabulüne karar verilmiştir.1163 sayılı Kooperatifler Kanunun 53. maddesinde “ Kararların bozulması ve şartlar “ başlığı ile kooperatif genel kurul kararlarının iptali düzenlenmiştir.İkinci fıkra gereğince, toplantıda hazır bulunan ortakların alınan kararlara muhalif kalarak, keyfiyeti tutanağa geçirdikten sonra kararın iptali için dava açabileceklerine yer verilmiştir.
 
@@ -59,6 +65,8 @@ Davalı kooperatif anasözleşmesinin 33. maddesinde, görüşme ve karar nisab�
 Yasanın düzenlemesi emredici niteliktedir. Ağırlaştırılmış nisapta kabul ve red oylarının yazılması gerekirken bu şekilde oylamanın tutanaklara oy adedi yazılmamış olması bilirkişi raporunda da belirtildiği üzere maddenin iptalini gerektirmektedir. Bir anasözleşme ile değiştirilemeyecek olan emredici husus şirketin çoğunlukla yönetilmesine ilişkin ana kuraldır.
 
 ## İstanbul BAM 17. HD 2019/1608 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/529874000)
 
 …
 
@@ -71,6 +79,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1- Davacı vekilinin istin
 
 ## İstanbul BAM 17. HD 2018/1965 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/453845200)
+
 Dava, kooperatif eski yönetim kurulu başkan, başkan yardımcısı ve üyesinin sorumluluğundan kaynaklanan tazminat istemine ilişkindir.
 
 Dosyanın incelenmesinden, dava tarihinde yürürlülükte bulunan 6762 Sayılı TTK.nın 341.maddesi gereğince, dava açılırken dava dilekçesine ekli olarak bulunması gereken kooperatif denetçilerine ait herhangi bir vekaletnamenin dosya içerisinde bulunmadığı anlaşılmıştır. Söz konusu, TTK.nın 341.madde hükmü gereğince şirket yönetim kurulu aleyhine davanın sadece denetçiler tarafından açılabileceği hükme bağlanmış bulunmaktadır. Anılan yasal düzenlemeye göre, dava açma hakkı şirket adına ve denetçilere tanınmış olmakla birlikte davanın yürütülmesi ve mahkemece verilen kararın istinaf edilebilmesi hakkının da ilke olarak denetçilere ait olduğunun kabulü zorunludur.
@@ -79,6 +89,8 @@ Dava dilekçesine ekli belgelerin incelenmesinden, söz konusu vekaletnamenin ol
 Açıklanan nedenlerle ve özellikle, dava tarihinde yürüklülükte bulunan 6762 Sayılı TTK.nın 341.maddesi gereğince kooperatif denetçilerine ait vekaletnamenin dosya içerisinde bulunması ve sonuç olarak incelenmesi gereği duyulduğundan söz konusu vekaletnamenin dosyaya eklenerek dosyanın istinaf incelenmesi için mahalline geri çevrilmesine dair karar verilmesi gerekmekle aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 17. HD 2018/1121 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/410780100)
 
 Davacı vekili, 23.02.2016 tarihli dava dilekçesinde, davalı kooperatif başkanı, yöneticileri ve denetçilerinin kooperatif kayıtlarında yapmış oldukları usulsüz işlemlerin tespitini talep ettiklerini, 1163 sayılı Kooperatifler Kanunun 62.maddesi uyarınca, yönetim kurulu üyelerinin kendi kusurlarından doğan zarardan dolayı ortaklara ve kooperatife karşı sorumlu oldukları gibi TTK 336/5 maddesi gereğince kasıt ve ihmallerinden doğan zararlardan dahi sorumlu olacaklarını, davalı kooperatifin eski muhasebecisinin, kooperatif kayıtlarında usulsüzlük olduğuna dair suç duyurusunda bulunduğunu, öncelikle kooperatifin 2006 yılından itibaren tüm defter ve kayıtlarının mahkemeye teslim edilmesine karar verilmesini, defterler üzerinde denetime elverişli rapor alınarak, davalıların kooperatif kayıtlarında yaptıkları usulsüz işlemler ile kooperatif ve müvekkili üyeyi uğrattıkları zararın mahkemece, davalı kooperatif başkanı davalı ...’in 2006 tarihindeki şahsi banka kayıtları incelenerek, şahsi hesaptan gönderilen meblağlar ve tarihlerinin tespiti ile ,kooperatif sermayesinin ve kooperatif hisse oranlarının doğru değerde oluşturulup oluşturulmadığının tespit edilmesini, hatalı hisse oranı ve
 değer belirlemesi nedeniyle müvekkilinin bu güne kadar uğradığı zararın tespitini, arsanın satış vaadi sözleşmesi ile ödenen tutarların kooperatif kayıtlarında ki ödemelerle örtüşüp örtüşmediğinin tespitini, yöneticilerin sorumluluğunun tespitini, mahkeme kararı gereğince davalı ...’e verilmesine karar verilen ancak davalının aslında kooperatifin hakkı olduğunu kabul ettiği bu alacağı kooperatife temlik etmeyerek kooperatif ve ortaklarını zarara uğrattığının tespitini, kooperatif defter ve kayıtları üzerinde inceleme yapmadan usulüne aykırı olarak denetim raporu düzenlendiğinin tespit edilmesini , usulüne uygun yapılmayan denetim raporu nedeni ile verilen ibralarında geçerliliğinin olmadığının tespitini, tüm bunlarla beraber bilirkişi raporu alınarak bunlar nedeni ile kooperatif ve müvekkili ortağın uğradığı zararın tespitini talep ve dava etmiştir.

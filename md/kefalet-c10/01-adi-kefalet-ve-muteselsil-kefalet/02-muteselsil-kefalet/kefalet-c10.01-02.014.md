@@ -90,6 +90,8 @@ Hal böyle olmakla birlikte davacı taşınmazı üzerinde ipotek tesis edildikt
 
 ## İstanbul BAM 12. HD 2026/607 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201333500)
+
 Dava, taraflar arasında düzenlenen protokole dayalı yatırım bedeli alacağının tahsili istemine ilişkindir.
 
 Somut olayda; davacı ile davalı ... şirketi arasındaki bayilik ilişkisinin sona ermesini müteakip davacı ile diğer davalı ... arasında 13.04.2017 tarihli 5 yıl süreli bayilik sözleşmesi akdedildiği, yine taraflar arasında eski bayilik sözleşmesine dayalı ilişkinin tasfiyesi ve yeni bayilik tesisine ilişkin olarak 14.04.2017 tarihli protokol imzalandığı, protokolde davacı ve her iki davalı şirket ile birlikte müteselsil kefil olarak dava dışı gerçek kişilerin imzasının bulunduğu, bayilik sözleşmesinin davalı ... tarafından keşide edilen 11.09.2020 tarihli ihtarname ile sözleşme şartları ve ekonomik koşullardan dolayı zarar edildiği, kiraların ödenemediği, kira sözleşmesinin feshedildiği ve ticari faaliyetlerinin durduğu gerekçesiyle feshedildiği, bunun üzerine davacı tarafından davalı ...'e keşide edilen 29.09.2020 tarihli ihtarname ile protokole dayalı olarak 606.205,81-TL yatırım bedeli tutarının 3 gün içerisinde ödenmesinin ihtar edildiği, ihtara rağmen ödeme yapılmaması üzerine işbu davanın açıldığı anlaşılmaktadır.
@@ -104,6 +106,8 @@ Bu sebeple davacı tarafından ödenen ve ancak davalıların elinde kalmayan KD
 Davacı vekilinin istinaf başvurusunun kabulüne; İstanbul ... Asliye Ticaret Mahkemesi'nin ./12/2022 Tarih 2021/.. Esas - 2022/.... Karar sayılı kararın HMK 353(1)b-2 gereği KALDIRILMASINA; "Davanın kısmen kabulüne …
 
 ## Ankara BAM 21. HD 2026/601 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209712600)
 
 Davacı vekili dava dilekçesinde özetle; dava dışı ... Petrol Hizmetleri Sanayi ve Ticaret Limited Şirketi ile temlik veren dava dışı ... arasında 28.05.2004 tarihinde kredi sözleşmesi imzalandığını, davalılar ... ile ...'in sözleşmeye kefil sıfatı ile imza attığını, sözleşmeye istinaden dava dışı şirkete kredi kullandırıldığını, borçluların krediye ilişkin borçları ödemediğini, borçlulara ihtarname gönderildiğini, akabinde Ankara 20. İcra Müdürlüğü'nün 2016/3876 E.
 
@@ -127,6 +131,8 @@ Ancak bu ek süre, Türk Borçlar Kanununda öngörülen süreden daha uzun olam
 Ankara 8. Asliye Ticaret Mahkemesi'nin 30/05/2023 tarih 2022/353 Esas 2023/341 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2026/573 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205534100)
 
 Davacı vekili, istinaf başvuru dilekçesinde özetle; genel kredi sözleşmelerinin cari hesap şeklinde işleyen her türlü kullanılmış ve kullanılacak krediler için imzalanan genel nitekli sözleşmeler olduğunu, bu nedenle kefillerin tüm kredilerden sorumlu olduğunu, kredinin sonradan kullandırıldığı iddiasıyla kurtulmanın mümkün olmadığını, davalıların imzalamış bulunduğu Genel Kredi Sözleşmelerinde açıkca imzalamış bulunduğu kredi sözleşmesinin açılmış ve açılacak tüm ticari kredileri kapsadığı ve kefaletten ayrılma haklarından feragat ettiği hususunun yer aldığını, davalılar ... ve ... kullandırılan kredilerden müşterek borçlu müteselsil kefil sıfatıyla sorumlu olduğunu, bu yönde davalılarla bir ihtilaf da bulunmadığını, bilirkişi raporunun dava konusuna ilişkin net tesbitler içermediğini, kabul anlamına gelmemek kaydıyla;bir an için kredilerin 17.06.2013 ve 29.12.2014 tarihli genel kredi sözleşmelerine göre kullandırıldığı varsayımında dahi 310.000,00 TL tutarındaki genel kredi sözleşmelerinin mahkemeye sunulan ihtarnamede de görüleceği üzere bakiye alacaklarını karşılamadığını, bu nedenle ilgili kefillerin sorumluluğunun devam ettiğini, bu nedenlerle ilk derece mahkemesinin istinafa
 konu kararının usul ve yasaya aykırı olduğunu belirterek, kararın kaldırılmasına ve davanın kabulüne karar verilmesini istemiştir.
@@ -169,6 +175,8 @@ Yine her ne kadar davalı taraf icra takibinin usulüne uygun yapılmadığını
 
 ## Ankara BAM 21. HD 2026/495 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206889300)
+
 Dava; genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -195,10 +203,14 @@ Hizmetleri A.Ş'nin davacı banka nezdinde doğmuş ve doğacak borçları için
 
 ## İstanbul BAM 44. HD 2026/466 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201761800)
+
 Noterliğinin 27.10.2010 tarih ... yevmiye numarası ile tasdikli ... sözleşme numaralı Finansal Kiralama Sözleşmesinin akdedilmiş olduğu, Sözleşmenin diğer davalı ...tarafından Müşterek Borçlu ve Müteselsil Kefil sıfatıyla imzalanmış olduğu anlaşılmıştır.Somut olayda, alacaklı tarafından borçlular aleyhine 25/10/2010 tanzim tarihli, 25/07/2013, 25/08/2013, 25/09/2013 vade tarihli, 1.108, euro bedelli üç adet takip tarihi itibarı ile zamanaşımına uğramış senetlere istinaden 10/05/2022 tarihinde ilamsız icra takibi başlatıldığı, takibin dayanağının Finansal Kiralama Sözleşmesi olmadığı ve... bankasına ait ekstreden, davalı tarafından takip tarihinden önce takibe konu senetlerin, 25/07/2013 tarihinde 1.140,00 euro, 26/08/2013 tarihinde 1.140,00 euro, 27/09/2013 tarihinde 1.142, euro ödendiği, davalı tarafından ödeme iddiasının yazılı belge ile ispat edildiği anlaşılmakla mahkemece itirazın iptali davasının reddine karar verilmesi gerekir iken anılan gerekçe ile davanın kısmen kabulüne dair verilen karar yerinde değildir.Tüm bu nedenlerle Davalı ....
 Şti. ve Davalı ... istinaf başvurusunun 6100 sayılı HMK 353/1-b/2 maddesi gereğince kabulüne, mahkeme kararının kaldırılmasına, davanın reddine, davalılar lehine %20 kötü niyet tazminatının davacıdan tahsiline dair karar verilmesi gerektiği kanaat ve sonucuna varılarak aşağıdaki hüküm kurulmuştur.
 
 ## Ankara BAM 21. HD 2026/455 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1206893600)
 
 Davacı vekili dava dilekçesinde özetle; dava dışı ... Say. Oy.
 

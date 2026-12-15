@@ -36,6 +36,8 @@ Davanın reddine ilişkin .... İdare Mahkemesi kararına yönelik olarak davac�
 
 ## Danıştay 8. D. 2022/2967 E., 2025/6537 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183375000) ⚠ Bedesten künyesindeki karar tarihi (08.09.2025) metindeki hüküm tarihiyle (22.04.2025) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Davalı İstanbul Büyükşehir Belediyesinin Savunması: Savunma verilmemiştir.
 
 …
@@ -86,6 +88,8 @@ Davacının temyiz isteminin kısmen kabulü ile temyize konu Bölge İdare Mahk
 
 ## Danıştay 6. D. 2023/8664 E., 2024/3517 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087360600)
+
 Yukarıda belirtilen mevzuat hükümleri incelendiğinde; bilirkişilerce hazırlanan raporlar arasında çelişki var ise bu çelişkinin giderilmeden karar verilemeyeceği, Mahkemece raporlar arasındaki bu çelişkinin yeni bir bilirkişi raporu almak suretiyle giderilmesi gerektiği açıktır.
 
 …
@@ -93,6 +97,8 @@ Yukarıda belirtilen mevzuat hükümleri incelendiğinde; bilirkişilerce hazır
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi .... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2023/1564 E., 2023/3978 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990134700)
 
 Uyuşmazlık kapsamında yer alan iki bilirkişi raporunun tamamen birbirine zıt olduğu dikkate alındığında bu iki rapor arasındaki çelişkilerin giderilmesi gerektiği sonucuna varılmıştır.
 
@@ -103,6 +109,8 @@ Bu durumda söz konusu raporlar arasındaki çelişkinin giderilmesi için ek bi
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2022/5986 E., 2023/2995 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018442600)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesinin … tarih ve E:… , K:… sayılı kararıyla; A kitapçığında yer alan 43 (B kitapçığında bu soruya karşılık gelen 84) numaralı sorunun ve davacının sınav sonucunun iptaline, sınavda başarısız sayılma işlemi yönünden karar verilmesine yer olmadığına, diğer kısımlar yönünden ise davanın reddine karar verilmiştir.
 
@@ -115,6 +123,8 @@ Davacı tarafından; temyize konu kararın gerekçesiz olduğu, adil yargılanma
 Kısmen iptal, kısmen ret, kısmen karar verilmesine yer olmadığına ilişkin … İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurularının reddi yolundaki temyize konu … Bölge İdare Mahkemesi … İdari Dava Dairesinin … tarih ve E:… , K:… sayılı kararının ONANMASINA …
 
 ## Danıştay 10. D. 2022/729 E., 2023/638 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/953749700)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; davanın reddine karar verilmiştir.
 
@@ -130,6 +140,8 @@ Usulü Kanunu'nun 45. maddesi, 5. fıkrası uyarınca dava dosyasının Mahkemes
 
 ## Danıştay 6. D. 2018/4476 E., 2022/3601 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775323200)
+
 Ayrıca dava dosyasında bulunan ve Süleyman Demirel Üniversitesi Ziraat Fakültesi Toprak Bilimi ve Bitki Besleme Bölümü tarafından 08.05.2015 tarihinde 4 ziraat mühendisi tarafından düzenlenen raporda toprağın eğimi, verimi, özellikleri ile tarım arazisi sınıflandırmasına ilişkin tespitlerinin dosyada bulunan bilirkişi raporundaki tespitlerle uyumsuz olduğu, söz konusu raporlar arasındaki çelişkinin de yaptırılacak yeni bir bilirkişi incelemesi sonucu düzenlenecek rapor ile giderilmesi gerekmektedir.
 
 …
@@ -137,6 +149,8 @@ Ayrıca dava dosyasında bulunan ve Süleyman Demirel Üniversitesi Ziraat Fakü
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ...Bölge İdare Mahkemesi .... İdari Dava Dairesinin ...tarih ve E:..., K:...sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2021/1360 E., 2021/4223 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793185000)
 
 Davalı idare tarafından, usul yönünden, davanın süresi içerisinde açılmadığı, harçtan muaf olduğu halde aleyhine harca hükmedildiği, davacıların miktar artırıma konu tazminat tutarına miktar artırım tarihinden itibaren faiz işletilmesi talebinde bulunduğu, bu tazminata miktar artırım dilekçesinin davalı idareye tebliğ edildiği tarihten itibaren faiz işletilmesi gerekirken dava tarihinden itibaren faiz işletilerek taleple bağlılık ilkesine aykırı karar verildiği, adli yargıdaki dava dilekçesine konu tazminat tutarı için adli yargıda davanın açıldığı tarihten itibaren faiz işletilebileceği; esas yönünden ise, dava konusu olayda davalı idareye kusur atfedilip atfedilemeyeceği ve kusur oranı belirlenmeden karar verildiği, nitekim Adli Tıp Kurumu raporunda, zamanında tanı konularak uygun tedavi yapılması halinde de küçükte yürüme sekeli kalabileceğinin belirtildiği, hastalandığında 10 aylık bebek olan ...'nin hastaneye kabul edildiği ilk günden itibaren septik artrit ihtimali göz önünde bulundurularak uygun dozda geniş spektrumlu antibiyotik tedavisi başlandığı, MR çekilmesi konusunda ailenin ikna edilmesinden sonra tanının netleşebildiği, Adli Tıp Kurumu raporunda antibiyotik
 tedavisinin hastalığın seyrine etkisinin açıklanmadığı, hangi hekimin hangi oranda kusuru olduğunun belirtilmediği, davacı tarafın da teşhisin konulmasında kusurlu olduğunun dikkate alınmadığı, bu hususlarda ve raporlar arasındaki çelişkinin giderilmesi amacıyla Adli Tıp Üst Kurulundan rapor alınması gerektiği, eksik rapor doğrultusunda hüküm kurulduğu, dava konusu septik artritin tek taraflı olduğu, hesaplamaya esas alınan engel oranındaki bilateral kalça koksartroz tanısının başka hastalıklarından kaynaklandığı, hesap bilirkişisi raporunda fahiş ve somut olaya uymayan hesaplama yapıldığı, küçüğün 18 yaşında çalışmaya başlayacağı öngörülerek o tarihten itibaren hesap yapılması gerektiği, dava konusu sekelin küçüğün askerlik yapmasına engel olup olmadığının tespit edilmesi, bu hususta rapor alınmaması durumunda da askerlikte geçecek sürenin tazminat hesabından indirilmesi gerektiği, davacılar tarafından toplam 6.090,11 TL tedavi masrafı yapıldığı halde hesap hatası nedeniyle fazla hesaplandığı, pasif dönem hesabının yanlış yapıldığı, davanın her bir doktorun tıbbi kötü muameleye ilişkin zorunlu mali sigorta sözleşmesi imzalanan sigorta şirketine ihbar edilmesi gerektiği, davalı
@@ -147,6 +161,8 @@ idare ve personeline atfedilebilecek herhangi bir kusur bulunmadığı, ailenin 
 Davalı idare ve davalı yanında müdahillerin maddi tazminata yönelik temyiz istemlerinin kısmen kabulüne, kısmen reddine, temyize konu ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararının, davacıların maddi tazminat istemlerinin kısmen kabulüne ilişkin kısmının BOZULMASINA …
 
 ## Yargıtay HGK 2025/92 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137649700)
 
 Davacı ... (SGK/Kurum) vekili; davalı ... Ter.
 
@@ -163,6 +179,8 @@ Davalı ...
 Davacı Kurum vekilinin (1) ve (2) numaralı uyuşmazlıklar bakımından temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı HMK'nın 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2023/1080 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978427300)
 
 Davacı vekili; müvekkilinin babası ... hakkında Adli Tıp Kurumu Başkanlığı 4. İhtisas Kurulunun 03.03.1986 tarihli raporu ile zeka geriliğine bağlı davranma ve düşünme bozukluğu teşhisi konulduğunu, bunun üzerine ...
 
@@ -186,6 +204,8 @@ Yapılan bu açıklamalara göre, davacının, hakkındaki vesayet kararının k
 
 ## Yargıtay HGK 2022/950 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790219400)
+
 Davacı vekili dava dilekçesinde; müvekkili sigortalıya aort anevrizması teşhisi konulduğunu, müvekkilinin bu teşhis sonucu Bypass ameliyatı geçirdiğini, sigorta şirketinin risk gerçekleştiği hâlde, sigorta bedelini tehlikeli hastalıklar statüsünde olmadığı gerekçesi ile ödemediğini ileri sürerek 20.000TL’nin faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -207,6 +227,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2021/1337 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726568500)
+
 Davacı vekili dava dilekçesinde; taraflar arasında 15.06.2011 tarihinde imzalanan sözleşmeye göre müvekkiline ait konutun iç dizayn, mimarlık ve düzenleme işleri ile tadilat vs. işlerini üstlenen davalıya sözleşme bedeli olarak 60.000TL’nin tamamının ödendiğini, ancak eksik ve ayıplı işler bulunduğunu, müvekkilinin Kartal 2. Sulh Hukuk Mahkemesinin 2012/61 D. iş sayılı dosyasında yaptırdığı tespit sonucu alınan raporda eksik ve ayıplı işlerin toplam bedelinin 9.320TL+KDV olarak belirlendiğini, tespit raporunda saptanan eksik ve ayıplı işlerin davalı tarafından giderilmediğini, bunun üzerine ayıplı işlerin giderim bedelinin tahsili için davalı aleyhine başlatılan icra takibine haksız olarak itiraz edildiğini ileri sürerek itirazın iptali ile takibin devamına, davalının %20’den aşağı olmamak üzere icra inkâr tazminatına mahkum edilmesine karar verilmesini talep etmiştir.
 
 …
@@ -223,6 +245,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2021/1200 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713253700)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 01.04.2008 tarihinden iş sözleşmesinin işin sona ermesi sebebiyle feshedildiği 14.03.2011 tarihine kadar asgari ücret ile garson olarak çalıştığını, yıllık izinlerinin kullandırılmadığını, fazla çalışma ile ulusal bayram ve genel tatil ücretlerinin ödenmediğini, çalıştığı süre içerisinde servis hizmetinin sağlanmadığı gibi servis ücretinin de ödenmediğini ileri sürerek kıdem ve ihbar tazminatları, yıllık izin, fazla çalışma, ulusal bayram ve genel tatil ücreti ile servis ücreti alacaklarının davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -235,6 +259,8 @@ Aynı işyerinde çalışan ve aynı işi yapan işçiler tarafından farklı ma
 
 ## Yargıtay CGK 2020/138 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579405900)
+
 Suç tarihinde 12-15 yaş grubunda bulunan sanık hakkında soruşturma aşamasında adli tıp uzmanı tarafından düzenlenen 13.11.2012 tarihli raporda; sanığın yağma suçunun hukuki anlam ve sonuçlarını algılama ve bu fiille ilgili olarak davranışlarını yönlendirme yeteneğinin yeterince gelişmiş olduğunun tespit edildiği, sanık hakkında düzenlenen sosyal inceleme raporunda ise sanığın işlediği iddia edilen suçun kötü olduğunu bilecek durumda olduğunun, fakat zihinsel durumu, yaşam öyküsü ve içinde bulunduğu olumsuz koşullar ve yaşı nedeniyle hukuki anlam ve sonuçlarını yeterince kavrayabilecek düzeyde bulunmadığının belirtildiği, bunun üzerine çelişkinin giderilmesi amacıyla Yerel Mahkemece sanığın Ege Üniversitesi Tıp Fakültesi Çocuk ve Ergen Ruh Sağlığı ve Hastalıkları Anabilim Dalı Başkanlığına sevkine karar verildiği, anabilim dalı başkan ve üyeleri tarafından düzenlenen 17.04.2013 tarihli raporda da sanığın suç tarihinde işlediği fiilin hukuki anlam ve sonuçlarını değerlendirme yeteneğinin tam olarak gelişmemiş olduğunun kabulünün tıbben daha uygun olacağının belirtilerek net bir kanaat ileri sürülmemiş olduğu, sanığın adli sicil kaydı incelendiğinde de suç tarihinden önceki ve sonraki
 tarihlerde gerçekleştirdiği eylemlerden dolayı hakkında birçok mahkûmiyet hükmü kurulduğu anlaşılan dosyada; sanığın Adli Tıp Kurumuna sevkinin sağlanarak raporlar arasındaki çelişkinin giderilmesi ve bunun sonucuna göre sanığın hukuki durumunun Yerel Mahkemece taktir edilmesi gerektiği kabul edilmelidir.
 
@@ -246,6 +272,8 @@ Bu itibarla, Yerel Mahkemenin direnme kararına konu hükmünün, sanığın cez
 
 ## Yargıtay CGK 2019/468 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/529848100)
+
 Oluşa ve tüm dosya kapsamına göre; katılana gönderilen kredi kartını ele geçirdikten sonra bankanın müşteri hizmetlerini arayarak kredi kartının şifresini öğrendiği ve bu suretle kredi kartını kullandığı iddia olunan sanığın ses kaydının banka tarafından gönderilen görüşme kaydını içerir CD ile karşılaştırmasının yapılması amacıyla TÜBİTAK'a gönderilerek dosyada mevcut raporlar arasındaki çelişkinin giderilmesi gerektiği gözetilmeden eksik araştırmayla yazılı şekilde sanığın beraatine hükmolunması," isabetsizliğinden bozulmasına karar verilmiştir.
 
 …
@@ -253,6 +281,8 @@ Oluşa ve tüm dosya kapsamına göre; katılana gönderilen kredi kartını ele
 Kocaeli 6. Asliye Ceza Mahkemesinin 06.05.2014 tarihli ve 186-321 sayılı direnme kararına konu hükmünün, sanık hakkında eksik araştırma ile hüküm kurulması isabetsizliğinden BOZULMASINA …
 
 ## Yargıtay HGK 2019/385 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510889300)
 
 Dava, itibari hizmet süresinin tespiti istemine ilişkindir.
 

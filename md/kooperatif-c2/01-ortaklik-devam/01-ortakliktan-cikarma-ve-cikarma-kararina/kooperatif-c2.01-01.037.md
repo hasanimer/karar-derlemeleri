@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2021/1882 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695434500)
+
 Yukarıda yapılan tüm tespitlerden sonra, önceki genel kurul kararına istinaden kesin maliyet hesabı çıkarılmış olmasına rağmen genel kurulda karar alınarak önceden çıkarılan kesin maliyetin iptal edilemeyeceği, yeni kesin hesap maliyeti çıkarılıp çıkarılamayacağı, bu durumun keyfiliğe mahal verip vermeyeceği üzerinde durmak gerekmektedir. Kooperatifin en yetkili organı genel kuruldur. Genel kurulda hakkaniyetin gerektirdiği ölçüde gerekli kararlar alınabileceği gibi, daha önce alınan ve uygulanan kararların değişen koşullar ve eşitlik ilkesi gerektirdiğinde, değişen koşullarda eşitlik sağlanmak üzere değiştirilmesi mümkün ve geçerli olup, bu durumda kazanılmış hakların ihlalinden söz edilemez (Yargıtay 23 Hukuk Dairesi Başkanlığı’nın 2011/12 Esas 2012/995 Karar sayılı içtihadı).
 Kooperatif genel kurulunda konutların kesin maliyet hesaplarının yeniden yaptırılması konusunda yönetim kuruluna yetki verilmesi, bunun üzerine yönetim kurulunca yeniden kesin maliyet hesaplanması konusunda ana sözleşme hükümlerine göre işlemler yapılarak maliyet raporlarının ve kesin hesap cetvelinin düzenlenmesi, kooperatifin genel kurulunca önceden yapılan kesin maliyetin iptal edilerek yeniden kooperatifin ana sözleşmesi hükümlerine göre komisyon oluşturarak şerefiye hesaplarının düzenlenmesine ve bu konuda yönetim kurulana yetki verilmesine ilişkin her hangi bir yasaklayıcı hüküm ve yasaya aykırılığın bulunmamaktadır (Yargıtay 23 Hukuk Dairesi Başkanlığı’nın 2011/2634 Esas 2012/724 Karar sayılı içtihadı). Kooperatifin ana sözleşmesinin 61. maddesinde konut maliyetlerinin tespitinde uygulanacak metodun ne olduğunun açık bir şekilde düzenlenmiş olup, bu metoda uygun şekilde davacı kooperatifin ilk kesin maliyet olarak davalının ödemesi gereken bir bedeli belirlemiş ve bunu da davalıya tebliğ etmiş ise sonradan ve yeniden yönetim kurulu tarafından kesin maliyet çıkarılması mümkün değildir.
 Çıkarır ise de bu işlem yetkisiz kurulun çıkarmış olduğu bir işlemdir ve Medeni Kanunun 2. maddesi kapsamında iyi niyet ve dürüstlük kurallarına aykırılık teşkil eder.
@@ -58,6 +60,8 @@ Davalının İlk Derece Mahkemesinin kararına ilişkin istinaf başvurusunun ES
 
 ## İzmir BAM 11. HD 2021/1362 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699979700)
+
 Davalı ..., dava konusu daireyi, kirada oturan oğlu için Emlakçı vasıtasıyla satın aldığını, 103.000,00-TL ödediğini, ...’ı tanımadığını, ...’ı evi satın alırken emlakçı vasıtasıyla tanıdığını, danışıklı bir iş yapmadığını, kooperatif hakkında bilgisinin olmadığını, evin tapu kaydında bir sorun olmadığını, tapudaki Devlet kayıtlarına güvenerek daireyi satın aldığını savunarak davanın reddini istemiştir.
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
@@ -90,6 +94,8 @@ Maddesinin usulüne uygun olarak uygulanmadığını, davacı adına kooperatif 
 
 ## İzmir BAM 20. HD 2021/1278 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714320200)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin davalı kooperatiften 2014 yılı bilanço döneminde istifa ettiğini, 01.01.2014 tarihinde üyelikten ayrıldığını, 2014 yılı bilanço döneminin olağan genel kurul toplantısının 17.05.2015 tarihinde yapıldığını, genel kurulu izleyen 1 ayın dolmasına rağmen ödeme yapılmadığını, ortak olduğu dönemde kooperatife yatırdığı toplam 34.250,00-TL'nin faizi ile birlikte tahsili için 16.02.2016 tarihinde giriştiği İzmir 12. İcra Müdürlüğü’nün 2016/2547 E.s. icra takibinin yetki itirazı üzerine gönderildiği Karşıyaka 1. İcra Dairesinin 2016/7018 esas sayılı icra takibinin, davalının haksız itirazı üzerine durduğunu ileri sürerek, itirazın iptali ile takibin devamına, % 20 oranında icra inkar tazminatına karar verilmesini istemiştir.
 
 Davalı vekili cevap dilekçesinde özetle; davalı vekili 17.10.2016 tarihli cevap dilekçesi ile; davacının 2014 yılında kooperatiften istifa ettiğini, yaptığı ödemelerin tamamının ödenmesi talebinin haklı olmadığını, davacının kooperatife üye olduğu dönemde ödemelerini gecikerek yaptığından, tahakkuk etmiş faizlerin davacı ortağın ayrıldığı yılın bilançosuna göre hesap edilecek gider payının ve kooperatife ödemesi gereken muhik bir tazminatın düşülmesi gerektiğini, kaldı ki kooperatiften davacı ile birlikte çok fazla sayıda üyenin istifa ettiğini, davacı dışında 4 üyenin Karşıyaka 2. İcra Dairesinin 2015/9254 esas, Karşıyaka 1.
@@ -107,6 +113,8 @@ Dava; kooperatif çıkma payı alacağının tahsili için başlatılan icra tak
 İstifa eden veya ihraç edilen ortakların yükümlülükleri, 1163 sayılı Kooperatifler Kanunu’nun 16/son maddesine kıyasen, istifanın veya ihracın kesinleşmesine kadar devam edeceğinden, davacının bu tarihe kadar parasal yükümlülüklerini yerine getirmesi gerekir.
 
 ## Erzurum BAM 3. HD 2021/1143 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/693562500)
 
 Davacı vekili dava dilekçesinde özetle; Dava dışı ...'ın, davalı kooperatifin Erzurum ...Noterliği'nin 08/11/2007 Tarih, ....... numaralı evrakı ile onaylanan karar defterinin 14/08/2008 tarih ve ....... sayılı yönetim kurulu kararı ile ....... .........Konut Yapı Kooperatifi'nden ... ada, ... parseldeki .... ve ... bloklarının altında bulunan dükkanları iş karşılığında satın aldığını, ardından dava dışı ...'ın davalı kooperatifin yönetim kurulu kararı ile iş karşılığı satın aldığını, Erzurum ...Noterliği'nin 20/03/2014 tarih ve ....... ... numaralı evrakı ile de Kooperatif Hisse Devri Sözleşmesi düzenlenerek noter satışının gerçekleştiğini; Müvekkilinin davalı kooperatife Erzurum ...Noterliği'nin 27/01/2015 Tarih ve ....... ... numaralı ihtarnamesi ile söz konusu devir işleminin yönetim kurulu karar defterine işlenmesini talep ettiğini; Ancak davalı kooperatifin Erzurum .......Noterliği'nin 11 Şubat 2015 tarih, ......... yevmiye numaralı cevabi ihtarnamesinde, hukuki dayanaktan yoksun ve müvekkilini bağlamayan bir takım gerekçelerle, ''bu satışın karar defterine işlenmesinin mümkün olmadığını'' bildirdiğini;
 1163 Sayılı Kooperatif Kanunu'nun 14/2'nci maddesinde ''Ortaklık devredilebilir.
@@ -132,6 +140,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ ile, Erzurum Asliye Ticaret Mahk
 
 ## İstanbul BAM 45. HD 2021/1120 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/710854000)
+
 Dava, kooperatif üyeliğinin tespiti ile kura işlemi ve tahsislere ilişkin genel kurul kararının iptali istemine ilişkindir.
 
 …
@@ -143,6 +153,8 @@ Bu durumda, yasal mirasçıların ortaklığa devam etmek isteyip istemedikleri 
 Buna göre 15/12/2012 tarihli genel kurulda alınan 8 nolu kararın iptali için muhabere yoluyla 14/01/2013 tarihinde, bir aylık hak düşürücü süre içerisinde davanın açılmış olduğu, ölen ortağın 7 adet üyeliği bulunmasına rağmen genel kurulda daire tahsisi kurasına dahil edilmediği anlaşılmakla kura işlemi ve tahsislere ilişkin 8 nolu kararın iptaline karar verilmesinde hukuka aykırılık görülmemiştir.
 
 ## İstanbul BAM 17. HD 2021/1089 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/688272100)
 
 Dava, kooperatif ortağının ihracına dair genel kurul gündem maddesinin iptali istemine ilişkindir.
 

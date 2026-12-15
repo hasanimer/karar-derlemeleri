@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2014/1611 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97254400)
+
 Dava, kira bedelinin tahsili için icra takibine yapılan itirazın iptaline ilişkindir.
 
 …
@@ -39,6 +41,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 13. HD 2013/21572 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/561186600)
+
 Davacı avukat olduğunu, davalı ... vekili olarak...1.Asliye Hukuk Mahkemesinin 2004/74 esas sayılı dosyasını takip edip sonuçlandırdığını, diğer davalının ise davalı ...’nin oğlu olup, ücret sözleşmesinde kefil sıfatıyla sorumlu olduğunu, davanın 28.04.2009 tarihinde lehlerinde kesinleştiğini ancak 27.09.2010 tarihinde azledildiğini, ücret sözleşmesine göre şufa davasındaki dava konusu taşınmazların gerçek değeri toplamının %10 oranda vekalet ücreti verileceğinin kararlaştırıldığını, bu sözleşmeye istinaden taşınmazların davada 13.04.2007 tarihli bilirkişi raporuna göre belirtilen 2004 yılı 1.265.767,74.-TL değerlerine istinaden 120.000,00.-TL vekalet ücreti alacağını bulunduğunu, alacağın tahsili amacıyla yapılan icra takibine davalıların itiraz ettiğini belirterek itirazın iptali ile davalıların icra inkar tazminatına mahkum edilmelerine karar verilmesini istemiştir.
 
 Davalılar; sözleşmede net bir rakam kararlaştırılmadığını, alınan ücretin AAÜT aykırı olduğunu belirterek davanın reddini dilemişlerdir.
@@ -53,6 +57,8 @@ SONUÇ: Yukarıda 1.bentte açıklanan nedenler ile davalı ...’nun tüm daval
 
 ## Yargıtay 6. HD 2013/16181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499526700)
+
 Dava, aidat alacağının tahsili amacı ile başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -66,6 +72,8 @@ SONUÇ:Yukarıda 2. bentte açıklanan nedenlerle temyiz itirazlarının kabulü
 
 ## Yargıtay 19. HD 2013/6583 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810079600)
+
 Davacı vekili, davalı şirketin müvekkili şirketten almış olduğu muhtelif emtia karşılığı dava konusu üç adet çeki keşide ederek diğer davalıların cirosu ile müvekkili şirkete verdiğini, çeklerin karşılıksız kalması üzerine davalılar aleyhine icra takibine girişildiğini, takibin kesinleştiğini ancak borçluların haczi kabil mal varlığına ulaşılamadığından icra dosyasının takipsiz kaldığını, bilahare yenilendiğini, ancak davalılar vekilinin takip konusu çeklerin zamanaşımına uğradığından bahisle yaptığı şikayet üzerine İcra Hukuk Mahkemesi’nce icranın geri bırakılmasına karar verildiğini, kararın kesinleştiğini, davalıların çeklerdeki imzalara bir itirazları mevcut olmayıp, alacak miktarının davalıların kabulünde olup, temel ilişkide davalılardan faturalara dayalı olarak 69.000.00 TL.müvekkili şirketin alacağı bulunduğunu iddia ederek müvekkili şirketin davalılardan 69.000.00 TL.alacağının halen mevcut olduğunun, zamanaşımına uğramadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalılar davaya cevap vermemişlerdir.
@@ -76,6 +84,8 @@ miktarın açıkça yazılı olması koşullarına bağlayan hükmü uyarınca, 
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 6. HD 2013/3400 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/550217600)
 
 Dava, itirazın kaldırılması, temerrüt nedeniyle tahliye ve % 40 icra tazminatı istemine ilişkindir.
 
@@ -93,6 +103,8 @@ SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle kararın davalı kiracı h
 
 ## Yargıtay 6. HD 2013/2361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/655112900)
+
 İcra İflas Yasası’nın 68/son maddesi hükmü gereğince itirazın kaldırılması talebinin esasa ilişkin nedenlerle kabulü halinde borçlu, aynı nedenlerle reddi halinde ise alacaklı diğer tarafın istemi üzerine % 40’dan aşağı olmamak üzere tazminata mahkum edilir. Davalı ... kira sözleşmesini müteselsil kefil sıfatıyla imzalamış olup, sözleşmenin özel şartlar 9. Maddesinde kefilin kefilliğinin 1 yıl süre ile sınırlı olmayıp, taraflar arasındaki sözleşme yürürlükte kaldığı sürece devam edeceği kararlaştırılmıştır ise de; kefilin sorumlu olacağı süre ile azami miktar gösterilmediğinden müteselsil kefil olan davalının sorumluluğu sözleşmenin başlangıç tarihi olan 05.03.2005 tarihinden itibaren 1 yıl süre ile sınırlıdır. Davacı tarafından 03/10/2011 tarihinde başlatılan icra takibine davalı borçlunun itiraz etmesi üzerine açılan itirazın kaldırılması davasında davalı yönünden davanın reddine karar verildiğine göre davalı borçlu yararına talebi doğrultusunda reddedilen miktar üzerinden İcra İflas Kanunu’nun 68 / son maddesi hükmü gereğince icra tazminatına karar verilmesi gerekirken bu konuda olumlu veya olumsuz bir karar verilmemesi doğru değildir.
 
 …
@@ -100,6 +112,8 @@ SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle kararın davalı kiracı h
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve ...nın 366.maddesi uyarınca kararın BOZULMASINA …
 
 ## Yargıtay 11. HD 2012/19490 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064547800)
 
 Davacı vekili, müvekkili ile davalılardan ...
 
@@ -118,6 +132,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle temyiz eden davalı
 
 ## Yargıtay 19. HD 2012/17881 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/820798900)
+
 Davacı vekili, davalı ile imzalanan hazır beton sözleşmesine istinaden davalıya teslim edilen mallardan doğan cari hesap alacağının tahsili için başlatılan ilamsız icra takibine yapılan itirazın iptali ile takibin devamına, %40 icra inkar tazminatına karar verilmesini talep etmiştir.
 
 …
@@ -131,6 +147,8 @@ Dava ve takip konusu 27.12.2008 tarihli sözleşmeyi davalı ...kefil olarak imz
 SONUÇ : Yukarıda açıklanan nedenle hükmün temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/13532 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/809165800)
 
 Davacı vekili, yazılı beyanlarında protokol metninin başında sorumluluk üst miktarının belirtildiğini, asli borçlunun iflas etmiş olmasının müşterek ve müteselsilen kefil olan davalının sorumluluğunu etkilemeyeceğini, her fırsatta davacının, davalının yetkili olduğu şirketten protokol gereği kendi adına beton dökülmesini talep ettiğini, her seferinde mazeret sunularak taleplerin geri çevrildiği, davalının hem beton döküp borcunu ödediğini kabul ettiği hem de borcu olmadığını belirtip davanın reddini talep etmesinin çelişkili olduğunu belirtmiştir.
 
@@ -146,6 +164,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA peşin harcın iste
 
 ## Yargıtay 6. HD 2012/11293 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056923500) ⚠ Bedesten künyesindeki karar tarihi (11.09.2012) metindeki hüküm tarihiyle (10.09.2012) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Dava, davacının borçlu olmadığının tespiti ve istirdat istemine ilişkindir.
 
 …
@@ -158,11 +178,15 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 8. HD 2012/10641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/644526600)
+
 Şikayete konu icra emrinde “Not: Kefilin sorumluluğu ilamda belirtildiği şekilde yukarıda hesaplanmıştır” ibaresi yer almakta ise de, 16.430 TL asıl alacakta kefil ...'ın sorumluluğu 2.154,60 TL olarak gösterilmekle birlikte asıl alacağa 19.04.2004-04.06.2012 tarihleri arası işletilen faiz miktarı kapsamında kefilin sorumlu olduğu miktar gösterilmemiştir. Ayrıca, diğer davalı ile 107,13 TL yargılama giderinden sorumlu tutulan kefilin ilamdaki ibareye göre bunun yarısından sorumlu olması gerekirken tamamından sorumlu olacak şekilde icra emrinde yer alması ilama aykırılık oluşturmaktadır. Borçlu vekilinin tüm şikayetleri de değerlendirilecek şekilde gerektiğinde bilirkişi raporu alınarak ilama aykırı miktarların tespit edilmesi gerekirken eksik inceleme sonucu yazılı şekilde şikayetin reddi isabetsizdir.
 
 SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.nun 366 ve 6100 sayılı HMK.nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK.nun 428. maddeleri uyarınca BOZULMASINA ve taraflarca HUMK.nun 388/4. (HMK m. 297/ç) ve İİK.nun 366/3. maddeleri gereğince Yargıtay Daire ilamının tebliğinden itibaren ilama karşı 10 gün içinde karar düzeltme isteğinde bulunulabileceğine 16.11.2012 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 6. HD 2012/8863 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053896400)
 
 Dava, itirazın kaldırılması ve icra tazminatı istemine ilişkindir.
 
@@ -174,6 +198,8 @@ Mahkemece, bu husus göz ardı edilerek yazılı şekilde karar verilmesi hatal�
 SONUÇ: Yukarıda 2 nolu bentte açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 6. HD 2012/8193 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559568500)
 
 Davacı 11.9.2009 tarihli takip talebinde 2004 yılı Mart ayı ila 2008 yılı Şubat ayları arasındaki kira parasının tahsili isteminde bulunmuştur. Davalılar vekili cevap dilekçesinde zaman aşımı definde bulunmuştur. Kira alacakları için zaman aşımı süresi BK'nun 126/1 maddesi uyarınca 5 yıldır.
 
@@ -187,6 +213,8 @@ SONUÇ: Yukarıda 2 ve 3 nolu bentte açıklanan nedenlerle davalılar vekilinin
 
 ## Yargıtay 6. HD 2012/8003 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559084000)
+
 Ayrıca sözleşmeyi davalı ... müşterek borçlu ve müteselsil kefil sıfatıyla imzalamıştır. Kefilin sorumluluğu kira süresi ile sınırlı olup kefilin sorumluluğundan söz edilebilmesi için bir sürenin ve kefilin sorumlu olacağı azami miktarın belirlenmiş olması gerekir. Nitekim Yargıtay Hukuk Genel Kurulu'nun 22.03.2006 gün ve 2006 / 6-78-88 sayılı kararı da bu yöndedir. Sözleşmedeki artış şartı belli ve muayyen olmadığından davalı kefilin Eylül 2007 ayı kirasından ve kiracının erken tahliyesi nedeniyle yoksun kalınan kira parası da bilirkişi incelemesi ile belirleneceğinden tahliyeden sonraki kira parasından sorumlu tutulması mümkün değildir. Kaldı ki hasar tazminatı ve onarım süresi kirasına yönelik taraflar arasında görülen davada da davalı kefil hakkındaki davanın benzer gerekçelerle reddine karar verilmiştir. Bu itibarla mahkemece hüküm altına alınan miktardan davalı kefilin de sorumlu tutulması usul ve yasaya aykırıdır.
 
 …
@@ -194,6 +222,8 @@ Ayrıca sözleşmeyi davalı ... müşterek borçlu ve müteselsil kefil sıfat�
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2012/7386 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559385500)
 
 Dava kira alacağının tahsili için başlatılan icra takibinde yetkiye ve borca itirazın kaldırılması istemine ilişkindir.
 
@@ -206,6 +236,8 @@ Takipte dayanılan ve karara esas alınan 1 Temmuz 2009 başlangıç tarihli ve 
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 15. HD 2012/5664 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/526222200)
 
 Dava, arsa payı karşılığı inşaat yapım sözleşmesi uyarınca gecikme tazminatı alacağının tahsili istemine ilişkindir.
 
@@ -221,10 +253,14 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı yüklenicinin sair te
 
 ## Yargıtay 3. HD 2012/5525 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555283500)
+
 Davacı ile dava dışı kiracı arasındaki sözleşme 21/02/2005 başlangıç tarihli olup, üç yıl sürelidir. İcra takibi ise; 17/06/2009 tarihinde başlatılmış olup, 2005 yılı Ağustos- Aralık arası beş aylık kira bedelinin faiziyle birlikte tahsili istenilmiştir.Kira sözleşmesinin başlangıç ve bitiş tarihi belli olduğuna göre kefilin kefaletinin belirli süreli olduğunun kabulü gerekmektedir. Sözleşmede her ne kadar kefilin sözleşme uzadığı takdirde sorumluluğunun süreceği kararlaştırılmış ise de; HGK'nun 13/11/1996 tarih ve 1996/12-589 sayılı kararı uyarınca kefaletin süresiz olduğuna dair bu koşul geçersizdir. BK'nun 484.maddesi hükmüne göre kefaletin muteber olabilmesi, kefilin sorumlu olacağı belli bir miktarın gösterilmesi ile mümkündür. Kefalet süresinin ve kefilin sorumlu olacağı en yüksek tutarın gösterilmemesi halinde kefalet ancak kira sözleşmesinde kararlaştırılan kira süresi için geçerlidir.
 Dava konusu olayda da davalının kefaleti bu açıklamalar uyarınca sınırlı bir kefalet olup, BK'nun 493.maddesinde belirtildiği üzere, kefalet süresinin bitimini takip eden bir ay zarfında alacaklı icraya ya da mahkemeye müracaatla hakkını talep etmezse, yahut takibatına uzun süre ara verirse, kefil kefaletten beri olur. Davacının kira sözleşmesinin süresi 21/02/2008 tarihinde sona ermiş, takip eden bir ay içerisinde icra takibi başlatılmamış ya da dava açılmamıştır. Bu durumda BK'nun 493.maddesindeki sürenin “hak düşürücü” süre niteliğinde olduğu gözetilerek davanın reddi gerekirken, kısmen kabulü doğru olamayıp, bozmayı gerektirmiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.
 
 ## Yargıtay 19. HD 2012/5384 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804573200)
 
 Mahkemece, toplanan deliller ve benimsenen bilirkişi raporu doğrultusunda, davalı şahısların da müşterek ve müteselsil kefil olarak imzaladıkları "cepshop sözleşmesi" hükümlerine aykırı olarak davalı şirketin davacı şirkete ait belirli sayıdaki hat satışı yapan "shoplarına " verdiği primleri haksız olarak elde etmek için sahte hat aktivasyonları yaptığı, elde ettiği primleri davacı şirkete intikal ettirmediği, davacının satılan abone hatlarının kullanılmamasından zarara uğradığının belirlendiği, böylece davalıların savunmalarının çürütüldüğü, davacı yanın usulüne uygun tutulan ve delil niteliği taşıyan ticari defter kayıtlarında 46.103,60 TL alacak kaydı mevcut ise de, takipteki esas alacak miktarının dışına çıkılamayacağı, işlemiş faiz yönünden davacının gönderdiği ihtarnamede işlemiş faize yönelik bir belirleme olmadığı, bu ihtarın temerrüt ihtarı niteliğinde bulunmadığı gerekçesiyle davanın kısmen kabulüne, davalıların itirazının 41.908,91 TL üzerinden iptaline karar verilmiş, hüküm davalılar vekili tarafından temyiz edilmiştir.
 

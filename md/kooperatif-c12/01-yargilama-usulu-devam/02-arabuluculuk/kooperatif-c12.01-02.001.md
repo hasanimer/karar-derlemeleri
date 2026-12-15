@@ -37,6 +37,8 @@ Usul hukukumuzda her dava açıldığı tarihteki koşullara bağlı olup, buna 
 
 ## Yargıtay 11. HD 2022/6697 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842821400)
+
 Davacı vekili; 06/07/2001 tarih ve 24474 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren Tarımsal Amaçlı Kooperatiflere Kullandırılacak Kredilere İlişkin Yönetmelik kapsamında Tarım ve Köyişleri Bakanlığı bütçesine konan ödenekten ortakların mülkiyetinde uygulanmak üzere S.S.Batman-Beşiri-İnpınar T.T.K.
 
 …
@@ -102,6 +104,8 @@ Davalı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## Kayseri BAM 6. HD 2025/863 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136273700)
+
 Asliye Ticaret Mahkemesi o dönem çıkan kanun maddesi olan Kooperatifler Kanunu geçici madde 11'e itibar ederek davamızın reddine karar vermiş, taraflarınca söz konusu karar istinaf edilmiş, istinaf tarafından yerel mahkeme kararının kaldırılmasına karar verilmiş olduğunu (Ek-5: Kayseri Bam 6. Hukuk Dairesi 2022/2648-2612 Sayılı İlamı), devamında bahsi geçen dosyada bilirkişi raporu aldırılmış olup söz konusu bilirkişi raporlarında davacının kooperatifin kira alacağına hak kazandığı yönünde kanaat bildiren rapor tanzim edilmiş olduğunu, söz konusu istinaf kaldırma kararı ve bilirkişi raporları sonrasında yerel mahkeme tarafından da davanın kabulüne karar verilmiş olduğunu, yine taraflarının talebi üzerine Kayseri 2. Asliye Ticaret Mahkemesi tarafından yapılan somut norm denetimi başvurusu neticesinde Anayasa Mahkemesinin 2022/126E. 2023/29K.
 Sayılı 16.02.2023 tarihli kararının 11 nolu paragrafında "üyenin yükümlülüğünün kooperatif tasfiye oluncaya kadar yükümlülüklere katlanmak." olduğu hususunu hükme bağlamış olduğunu, bu şekilde haklı davanın anayasa mahkemesi kararıyla dahi ispatlanmış olduğunu, arabuluculuğa başvurulmasına rağmen anlaşma sağlanamadığını belirterek, 53.600-TL kira alacağının dava tarihinden itibaren işleyecek yıllık %18 / aylık %1,5 faiz ile birlikte davalıdan alınarak davacı kooperatife ödenmesine karar verilmesinin talep edildiği görülmüştür.
 
@@ -110,6 +114,8 @@ Sayılı 16.02.2023 tarihli kararının 11 nolu paragrafında "üyenin yüküml�
 KAYSERİ 2.ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 06/11/2024 tarih ve 2023/1173 E - 2024/974 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2024/1355 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083178800)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, görevsizlik kararı üzerine tevzi edildikten sonra 15/05/2024 tarihli duruşmaya kadar Arabuluculuk Son Tutanağı aslı veya arabulucu tarafından onaylanmış bir örneğin sunulmadığı gerekçesiyle davanın, dava şartı yokluğu nedeniyle usulden reddine karar verilmiştir.
 
@@ -128,6 +134,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere, 1-Davacılar vekilinin i
 
 ## Adana BAM 9. HD 2024/1230 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048515400)
+
 Davacı vekili dava dilekçesi ile; Müvekkilinin çiftçilik işiyle uğraştığını, 2018 yılından önce tarım arazisinde kullanılmak üzere zirai ilaç ve gübreyi davalı kooperatiften karşıladığını, davalı kooperatiften alınan mal ve emtia bedellerini vadesinde ödememesi üzerine ... İcra Dairesi'ne ait ... Esas sayılı dosyasından müvekkili hakkında icra takibi başlatıldığını, davalı kooperatif borcun 155.725,46.TL olduğu yönünde borç bildiriminde bulunması üzerine davalı kooperatif yetkilileri ile görüşen müvekkilinin 2018 yılından sonra kooperatiften herhangi bir mal almadığını ve mevcut borcunun 7166 sayılı yasa uyarınca icra dosyasından yapılandırdığını ve yapılandırma taksitlerini vadesinde ödediğini beyan ettiğini bu sebeple müvekkilinin borçlu bulunmadığının tespitini talep etmiştir.
 
 Davalı vekili cevap dilekçesi ile; Dava konusu borcun ticari nitelikli tarımsal krediden kaynaklı bir borç olduğunu, bu nedenle dava açılmadan önce arabuluculuk yapılmasının yasal bir zorunluluk ve dava şartı olduğunu, bu dava şartının yerine getirilmeden dava açıldığını, davanın dava yokluğu nedeniyle reddini, yargılama giderleri ve vekalet ücretinin davacı üzerine bırakılmasını talep etmiştir.
@@ -144,6 +152,8 @@ Somut olayda, davacının çiftçi, davalının kooperatif olduğu, uyuşmazlı�
 
 ## Kayseri BAM 6. HD 2024/889 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1025544000)
+
 2020/4423 K. sayılı 21/12/2020 tarihli kararında "Ayrıca kooperatif ile üyesi arasında kural olarak zaman aşımı işlemeyeceğinden davacıların ıslaha konu fazlaya ilişkin taleplerinin zamanaşımı nedeniyle reddedilmesi de doğru görülmemiştir” hükmüne yer verilerek üye ile kooperatif arasında zamanaşımı uygulanamayacağının belirtildiğini, zorunlu arabuluculuk hususunda; Kooperatifler Kanunu md 99 kapsamında işbu davanın ticari dava sayıldığı, T.T.K.
 5/A maddesinde ise ticari davaların, dava açılmadan önce zorunlu arabuluculuk kurumuna başvurulacağı hükme bağlandığını, bu doğrultuda 31/05/2022 tarihinde yapılan 2022/54837 arabuluculuk dosya numarası kapsamında davalı ile görüşüldüğünü ve anlaşmaya varılamadığını, buna ilişkin tutanağın sunulduğunu, davalıdır şerhi talebi ile ilgili; kendilerince açılan dava her ne kadar taşınmazın aynına ilişkin olmasa da nihayetinde davacı müvekkil konut yapı kooperatifi olduğundan, davalının kooperatiften ferdileşme yoluyla konut edindiğinden ve işbu dava konusunu davalı üyenin aidat borcu teşkil ettiğinden davalının kooperatiften temin ettiği taşınmazıtı tapu kaydına "davalıdır" şeklinde şerh düşülmesini talep ettiklerini, bununla birlikte davalı ile aynı nitelikteki bir çok kooperatif borçlusu, taşınmazları başkaca kişilere satıp devrelme yoluna gittiğini, bu şekilde davalının da mal kaçırma ihtimali bulunduğunu, davalıların böyle bir tavır sergilemesi halinde kendilerince açılacak tasarrufun iptali davalarında tapuları devralan üçüncü kişilerin mağduriyetinin oluşmaması açısından davalının kooperatiften temin ettiği taşınmaz olan ... İli, ... İlçesi, ... Mahallesi, ... Ada, ... Parsel, ...
 
@@ -157,6 +167,8 @@ Dairemizce yapılan inceleme sonucunda; Dosyadaki belgelere, kararın dayandığ
 Hukuk Dairesi'nin 2021/15338 Esas, 2022/937 Karar sayılı kararı) buna göre davacı tarafça ileri sürülen istinaf nedenlerinin yerinde olmadığı, mahkemece delillerin takdirinde ve yasa kurallarının olaya uygulanmasında bir isabetsizlik görülmediği, davanın reddine ilişkin kararda kamu düzenine aykırı herhangi bir husus bulunmadığı, kararın usul ve esas yönünden hukuka uygun olduğu anlaşıldığından davacıların istinaf başvurularının 6100 sayılı HMK'nın 353/1-b-1 maddesi uyarınca esastan reddi gerektiği sonuç ve kanaatiyle aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 45. HD 2024/605 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028388600)
 
 Dava, kooperatif üyeliğinden kaynaklı, teslim edilen taşınmazın, davalı kooperatifin haksız eylemi iddiası ile kullanılamaması nedeniyle uğranılan zararın tazmini istemine ilişkindir.
 
@@ -172,6 +184,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin ist
 
 ## Kayseri BAM 6. HD 2023/1235 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912124800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:Tekmil dosya mündericatı birlikte değerlendirildiğinde; "...Dosya kapsamı itibarı ile HMK 390/3 maddesi uyarınca ihtiyati tedbir talebinin talep eden tarafın tedbir türünü açıkca belirtmek ve davanın esası yönünden kendisinin haklılığını yaklaşık olarak ispat etmek zorunda olduğundan, ve davacı tarafın taşınmaz üzerindeki tedbirin talep edilen bağımsız bölüm bildirilmediğinden ihtiyati tedbir talebinin reddine karar verilmesi gerektiği, ayrıca davacı tarafın aleyhine ihtiyati haciz talep ettiği kişiden alacağının mevcut olduğunu ve miktarını gösterir, daha geniş bir anlatımla İİK'nun 257. maddesinde sayılan yasal koşulların bulunduğu ispat etmeye elverişli, mahkemeye yaklaşık ölçüde kanaat verici delil bulunmaması nedeniyle ihtiyati haciz talebin reddine karar vermek gerekmiştir.
 
 …
@@ -185,6 +199,8 @@ Maddesi gereğince aranan gerekli ve yaklaşık ispata elverişli, yeterli delil
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 25/05/2023 tarih ve 2023/505 E sayılı ARA KARARININ hukuka uygun olduğu anlaşılmakla istinaf eden davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2023/778 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/915445300)
 
 Dava, kooperatif üyeliğinin tescili ve tescil yapılmaması sebebiyle oluşan zararın tazmini istemine ilişkindir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2016/1688 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/206056000)
+
 Davacı vekili dava dilekçesinde; müvekkilinin çiftçilik yaptığını, kurban bayramı öncesi yılın iki ya da üç ayında birkaç adet büyükbaş hayvanı ağılında beslediğini, hayvanların su ihtiyacını karşılayabilmek için 2011 yılında su kuyusu açtığını, kuyu suyunu yalnızca hayvanları sulamak için kullandığını, kullanılan suyun atık suyu olmadığını, davalı tarafça, kuyu suyunun kullanımıyla ilgili olarak müvekkili hakkında 29.06.2012 tarihli tutanakla 23.989,35 TL borç tahakkuk ettirildiğini, tahakkuk ettirilen borcun yasal dayanağının bulunmadığını belirterek; müvekkilinin, davalıya atık su borcu bulunmadığının tespitine karar verilmesini talep etmiştir.
 
 Davalı vekili cevap dilekçesinde; davacının, şebeke suyu aboneliği bulunduğunu ancak atık su aboneliği olmadan kuyu suyunu kaçak olarak kullandığının tespit edildiğini, aleyhine 29.06.2012 tarihli, 2012/3173 numaralı kaçak atık su uzaklaştırma tutanağı tanzim edildiğini, atık su bedelinin mevzuata uygun olarak tahakkuk ettirildiğini savunarak, davanın reddine karar verilmesini dilemiştir.
@@ -38,6 +40,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 3. HD 2016/1628 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/205952700)
+
 Davacı vekili, dava dilekçesinde; abonelik sözleşmesinin müvekkilinin babası adına kayıtlı olan meskende, müvekkili tarafından tüketilen elektrik enerjisine karşılık davalı tarafından 3.203,10 TL tahakkuk yapıldığını ileri sürerek; müvekkilinin davalıya anılan miktar borçlu olmadığının tespite karar verilmesini talep etmiştir.
 
 Davalı vekili, cevap dilekçesinde; dava konusu edilen faturada belirlenen tüketimin davacı tarafından yapıldığını savunarak davanın reddine karar verilmesini istemiştir.
@@ -52,11 +56,15 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 7. CD 2016/74 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/216369500)
+
 Suça konu 235 adet parfüm üzerinde kaçakçılık konusunda uzman bilirkişiye inceleme yaptırılarak, parfümlerin kaçak eşya olup olmadıklarının tespit edilmesi ve sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, konusunda uzman olmayan market işletmeciliği yapan bilirkişi tarafından düzenlenen ve 25.03.2011 tarihli ilk raporla çelişen ek raporun hükme esas alınmak suretiyle eksik soruşturma sonucu yazılı şekilde karar verilmesi, …
 
 Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmü, 5320 sayılı Yasa'nın 8/1.maddesi gereğince yürürlükte bulunan 1412 sayılı CMUK.nun 321.maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 3. HD 2015/19484 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/145368800)
 
 Davalı vekili cevap dilekçesinde; davalının temerrüde düşürülmediğini, yazılı ortaklık sözleşmesi bulunmadığını, davanın senetle ispatı gerektiğini, davacı tarafından takip başlatılan 30.000 TL'nin davalı tarafından ödenmekte olduğunu, takiple 30.000 TL talep edildiği halde sonradan 44.300 TL talep edilmesinin iyiniyetli olmadığını savunarak, davanın reddini istemiştir.
 
@@ -72,6 +80,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 3. HD 2015/17303 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/143987500)
+
 Davacı vekili, dava dilekçesinde; müvekkilinin su abonesi olduğunu, kaçak su kullanıldığı belirtilerek davalı tarafından kaçak su bedeli tahakkuk edildiğini, kaçak su kullanılmadığını ileri sürerek, müvekkilinin davalıya borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, cevap dilekçesinde; davanın reddini istemiştir.
@@ -86,6 +96,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 16. HD 2015/12521 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/141263300)
+
 Dava kadastro öncesi sebebe dayalı tapu iptal ve tescil davasıdır. Dava konusu taşınmaz, ham toprak niteliği ile davalı H.. H.. adına tespit ve tescil edilmiştir. Davacı, irsen intikal, taksim ve kazandırıcı zamanaşımı zilyetliği hukuki nedenlerine dayanarak tapu iptal ve tescil isteğinde bulunmuştur. Davalı H.. H.. davanın reddini istemiştir. Mahkemece, çekişmeli taşınmaz üzerinde bilirkişi raporları esas alınarak kazandırıcı zamanaşımı zilyetliği ile edinme koşullarının davacı yararına gerçekleşmediği kabul edilmek suretiyle karar verilmiş ise de; yapılan araştırma ve uygulama karar vermeye yeterli bulunmamaktadır. Ziraat, fen ve jeoloji bilirkişilerince ortaklaşa düzenlenen rapor yetersiz olduğu gibi hava fotoğraflarının incelemesi de uzman olmayan bilirkişi kurulu eliyle yapılmıştır. Hal böyle olunca; en az üç ayrı zaman dilimine, kural olarak dava tarihinden geriye doğru 15-20-25 yıl öncesine ait stereoskopik hava fotoğrafları Harita Genel Komutanlığından tarihleri açıkça yazılmak suretiyle istenilerek dosya arasına konulmalıdır.
 Dosya bu şekilde keşfe hazır hale getirildikten sonra; mahallinde yaşlı, tarafsız, yöreyi iyi bilen, davada yararı bulunmayan şahıslar arasından seçilecek yerel bilirkişilerle; taraf tanıkları, 3 kişilik zirai bilirkişi kurulu, jeolog bilirkişi, fen bilirkişisi, jeodezi ve fotogrametri mühendisinden oluşacak bilirkişi heyeti aracılığıyla keşif yapılmalıdır.
 Keşif sırasında; yerel bilirkişi ve tanıklardan dava konusu taşınmazın kime ait olduğu, kimden nasıl intikal ettiği, kim tarafından, ne zamandan beri ne suretle kullanıldığına ilişkin maddi olaylara dayalı ayrıntılı bilgi alınmalı, tanık ve yerel bilirkişi ifadeleri bilimsel esaslara ve maddi bulgulara dayanılarak hazırlanan söz konusu bilirkişi raporlarıyla denetlenmeli, jeodezi ve fotogrametri mühendisi uzman bilirkişiye yukarıda belirtilen tarihlerde çekilmiş stereoskopik çift hava fotoğrafları üzerinde stereoskop aletiyle inceleme yaptırılmalı, temin edilebilen en eski tarihli uydu fotoğrafları ile taşınmazın niteliği değerlendirilmeli, çekişmeli taşınmazın önceki ve şimdiki niteliğinin, arazinin ekonomik amacına uygun olarak tarım arazisi niteliğiyle zilyetliğine ne zaman başlanıldığının belirlenmesine çalışılmalı, 3 kişilik ziraatçı bilirkişi kurulundan taşınmazın öncesi ve zirai faaliyete konu olup olmadığı toprak yapısı, eğimi, bitki örtüsü, tarımsal niteliği ve üzerindeki zilyetliğin hangi tasarruflar ile sürdürüldüğü hususları irdeler şekilde ilgili taşınmazın her yönden çekilmiş fotoğraflarını içerir ayrıntılı rapor alınmalı, fen …
@@ -93,6 +105,8 @@ Keşif sırasında; yerel bilirkişi ve tanıklardan dava konusu taşınmazın k
 bilirkişisine keşfi izlemeye elverişli ve denetime açık gerekçeli rapor hazırlatılmalı, jeolog bilirkişiden ise taşınmazın dere yatağı olup olmadığı, dere yatağından kazanılıp kazanılmadığı, derenin etkisi altında bulunup bulunmadığı hususlarında gerekçeli rapor alınmalı, bundan sonra tüm deliller birlikte değerlendirilerek sonucuna göre karar verilmelidir. Mahkemece, bu yönler göz ardı edilerek eksik inceleme ile yazılı şekilde hüküm kurulması isabetsiz olup, davalı H.. H.. vekilinin temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2015/10746 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/143207300)
 
 Davacı vekili dilekçesinde; davacı kurum görevlilerince yapılan kontrollerde davalı şirketin S... Mah. ... . İ...Cad. ...
 
@@ -111,6 +125,8 @@ Bu durumda mahkemece; yukarıda açıklanan maddi ve hukuki olgular gözetilerek
 SONUÇ;Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 17. HD 2015/10674 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/126830500)
 
 Davacı vekili, davalıların işleteni,sürücüsü ve trafik sigortacısı olduğu aracın neden olduğu trafik kazası sonucunda müvekkillerinden ...'in yaralandığını, davacı baba Hamit için 10.000,00 TL tedavi gideri, 5.000,00 TL bakıcı gideri ve 15.000,00 TL manevi tazminatın davacı ... için 25.000,00 TL, davacı ... için 15.000,00 TL manevi tazminatın davalı sigorta şirketi sadece maddi tazminattan sorumlu olmak üzere müteselsilen tahsilini talep etmiştir.
 
@@ -132,6 +148,8 @@ SONUÇ: Yukarıda 1, 2, 3 nolu bentlerde açıklanan nedenlerle davalı .... Sig
 
 ## Yargıtay 6. HD 2015/9807 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/395501500)
+
 Dava, kira sözleşmesinin haksız feshi nedeni ile mahrum kalınan kazanç kaybının davalıdan tahsili istemine ilişkindir.
 
 …
@@ -147,6 +165,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 17. HD 2015/8882 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/186111400)
+
 Davacı vekili, davalı şirkete kasko sigortalı müvekkiline ait aracın tek taraflı kazada ağır şekilde hasarlandığını, ihbara rağmen davalının zararı karşılamadığını, eksper raporuna göre aracın pert olduğunu, aracın hasarlı haliyle serviste bulunduğunu belirterek şimdilik 30.000 TL'nın kaza tarihinden işleyecek avans faiziyle davalıdan tahsilini talep etmiştir.
 
 Davalı vekili, araçta rehin hakkı olduğunu, davacının aktif dava ehliyetinin bulunmadığını, araştırma raporuna göre aracın kiralık kullanıldığını, bu halin teminat kapsamında bulunmadığını, temerrüde düşmediklerini, kaza tarihinden faiz istenemeyeceğini, davacının talebi üzerine tensiple birlikte keşif kararı verilip araç üzerinde inceleme yapıldığını ve hasar raporu düzenlendiğini, kendilerinin yokluğunda haber verilmeden yapılan keşif ve raporu kabul etmediğini, bilirkişinin uzman olmadığını belirterek davanın reddini savunmuştur.
@@ -161,6 +181,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı vekilinin sair te
 
 ## Yargıtay 3. HD 2015/8663 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/143237200)
+
 Davacı vekili, dava dilekçesinde; müvekkili şirket ile davalı şirket arasında abonelik sözleşmesi imzalandığını, davalı şirketin 21/01/2011 tarihli ... nolu, 9.013,43 TL tutarlı fatura bedelini ödemediğini, alacağın tahsili amacıyla davalı aleyhine icra takibine başlandığını, davalı şirketin haksız olarak takibe itiraz ettiğini ileri sürerek; itirazın iptali ile takibin devamına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, cevap dilekçesinde; davacı şirket ile sözleşme yapılarak 23 adet kurumsal telefon hattı alındığını, ancak kullanıcılar ile sağlıklı bir şekilde iletişim kurulamadığını, bu problemin iş yoğunluğu içerisinde ciddi sıkıntılara yol açtığını, aynı bölgede farklı GSM operatörlerini kullananların bir problem yaşamadıklarını, sorunun davacı şirketin teknik yetersizliğinden kaynaklandığını, bu nedenle sözleşmeyi haklı nedenle feshettiklerini savunarak, davanın reddine karar verilmesini istemiştir.
@@ -174,6 +196,8 @@ Hal böyle olunca, mahkemece dava dosyasının telefon aboneliğinden kaynaklana
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 3. HD 2015/6449 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/143521800)
 
 Davacı vekili, dava dilekçesinde; aboneliğin dava dışı kişi adına kayıtlı ve davalının müşterek malik olduğu işyerinde, kullanılılan su bedellerinin ödenmediğini; alacağın tahsili amacıyla davalı aleyhine başlatılan takibe davalının haksız olarak itiraz ettiğini ileri sürerek; itirazın iptali ile takibin devamına karar verilmesini talep ve dava etmiştir.
 
@@ -191,6 +215,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 3. HD 2015/5923 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/140749800)
+
 Davalı vekili, cevap dilekçesinde; davanın reddini istemiştir.
 
 Mahkemece, benimsenen bilirkişi raporuna göre, davanın reddine karar verilmiştir.
@@ -203,11 +229,15 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 17. CD 2015/2086 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/175725500)
+
 Öncelikle cep telefonunun suça sürüklene çocuk tarafından çalındığının tespiti için söz konusu telefonun imei numarası belirlenerek suç tarihi ve sonrası kullanıcılarının Türkiye İletişim Başkanlığı'ndan sorularak belirlenmesi, telefonu kullananların tespiti olanaklı bulunduğu takdirde bu kişilerin tanık olarak bilgilerine başvurularak; telefonun kimden, ne zaman aldıklarının tespit edilmesi, dosyada yer alan suça sürüklenen çocuğun olay günü ve saatinde suça konu telefonun bulunduğu tezgaha uzanıp birşeyler aldığını gösteren video kaydının ise kriminal polis labaratuvarına gönderilerek suça sürüklenen çocuğun tezgahın üzerinden cep telefonu alıp almadığının detaylı inceleme yaptırılarak belirlenmesi ile sonucuna göre suça sürüklenen çocuğun hukuki durumunun tespit edilmesi gerektiği gözetilmeden, uzmanlık alanı belirsiz bilirkişinin yetersiz raporuna dayanarak, eksik incelemeyle yetinilerek yerinde ve yeterli olmayan gerekçe ile yazılı şekilde hüküm kurulması, …
 
 Bozmayı gerektirmiş, o yer C. Savcısının temyiz nedeni bu bakımdan yerinde görülmüş olduğundan, hükmün açıklanan nedenle tebliğnameye uygun olarak BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/879 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397190800)
 
 Davacı vekili, 27.02.2004 tarih ve 32366 sayılı faturaya dayalı olarak 2003 Aralık ayına ilişkin 11.585,18 TL'nin tamamen ve 2004 Ocak ayına ilişkin 13.218,16 TL ile 2004 Şubat ayına ilişkin 30.222,57 TL ve KDV'leri yönünden sadece dağıtım bedeli istenebilecekken, iletim bedeli de katılarak istenmesi üzerine tamamının ihtirazı kayıtla davalıya ödendiğini ileri sürerek, müvekkilinden haksız tahsil edilen 2003 Aralık ayına ilişkin 13.670,52 TL, 2004 Ocak ayına ilişkin 11.371,22 TL ve 2004 Şubat ayına ilişkin 7.151,68 TL olmak üzere toplam 32.193,42 TL'nin, avans kredi faiziyle istirdatına karar verilmesini talep ve dava etmiş; 18.05.2005 havale tarihli dilekçesiyle de, müvekkilinden haksız tahsil edilen 2003 Aralık ayına ilişkin 13.670,51 TL, 2004 Ocak ayına ilişkin 5.487,98 TL ve 2004 Şubat ayına ilişkin 12.547,96 TL olmak üzere toplam 31.706,47 TL'nin, avans kredi faiziyle istirdatına karar verilmesinin talep ve dava edildiğini, ancak dava dilekçesinin sonuç kısmındaki talebin sehven bu miktarlardan farklı kaleme alındığını açıklamıştır.
 
@@ -230,6 +260,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 13. HD 2015/680 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/171999700)
+
 Davacı, davalıdan .... marka cep telefonu satın aldığını, telefonun aynı arıza sebebiyle üç kez teknik servise gönderildiğini fakat arızanın giderilemediğini, bu nedenle cep telefonunun ayıpsız misliyle değiştirilmesini veya ödediği 1.899,00 TL bedelin faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı davanın reddini dilemiştir.
@@ -242,6 +274,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün davalı yararına bozulmasına 
 
 ## Yargıtay 8. CD 2014/31245 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/99421400)
+
 Aracın bakımından kendisinin sorumlu olmadığını, bakımın kime ait olduğu şirketin teknik ekibi tarafından yapıldığına ilişkin savunma karşısında sanığın, şoförlüğünü yaptığı tanker ile akaryakıt istasyonuna LPG ikmali yaparken araçta bulunan elektrik panosunun şase yapması sonucu yangın çıktığı anlaşılmış olup, tankerin ve tankerin üstündeki elektrik panolarının bakım ve onarımından kimin sorumlu olduğu, elektrik panosunun bakımının yapılıp yapılmadığı, yapıldı ise en son ne zaman kimin tarafından yapıldığı araştırılıp, sonucuna göre yangın ve elektrik tesisatı uzmanlarından bilirkişi raporunun alınması gerektiği gözetilmeden, uzmanlık alanı belli olmayan polis memuru tarafından düzenlenen bilirkişi raporuna dayanılarak eksik araştırmayla yazılı şekilde hüküm kurulması, …
 
 …
@@ -249,6 +283,8 @@ Aracın bakımından kendisinin sorumlu olmadığını, bakımın kime ait oldu�
 Yasaya aykırı, sanığın temyiz itirazları bu itibarla yerinde görülmüş oldu- ğundan hükmün bu sebeplerden dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nun 321. maddesi gereğince (BOZULMASINA)
 
 ## Yargıtay 22. HD 2014/25139 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/117838600)
 
 Davacı vekili, müvekkilinin ellibeş yaşını dolduracağı 24.08.2006 tarihinde yararlanacağı IBM emeklilik planına göre müvekkiline ödenecek emekli aylığı hesabına esas alınacak aylık ücretinin müvekkilinin iş sözleşmesinin fesih tarihi olan 28.01.2008 tarihindeki aylığına her yıl Devlet İstatistik Enstitüsünün Ankara ve İstanbul Ticaret Odasının İstanbul için düzenledikleri/düzenleyecekleri üç tüketici endeksi temel alınarak hayat pahalılığı oranında artış uygulanarak saptanacak aylık ücreti alacağının tesbitine ve bu konuda doğan ihtilafın menine, en az iki yıllık toplam planlanmış gelir tutarı 939.180,00 TL'den şimdilik 5.000,00 TL'sinin, 33.010,00 TL sağlık yardımından şimdilik 7.500,00 TL'sinin, müvekkilinin işten ayrıldığı 28.01.2008 tarihi itibariyle müktesep hakkı olan toplam 5225 hisse senedi sebebiyle talebi hakkı olan 222.282,00 Amerikan Dolarından şimdilik 5.000,00 Amerikan Doları alacağın temerrüt tarihi olan 16.04.2010 tarihinden başlayacak faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 

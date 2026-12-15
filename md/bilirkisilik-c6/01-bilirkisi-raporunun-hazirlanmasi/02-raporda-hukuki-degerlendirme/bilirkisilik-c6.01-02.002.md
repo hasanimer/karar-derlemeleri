@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 27. HD 2026/434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204291700)
+
 Davacı vekili özetle; taraflar arasında çelik merdiven ve kedi yolları yapımına ilişkin 02.03.2020 tarihli sözleşmenin akdedildiğini, davalının edimlerini eksik ve kusurlu olarak ifa etmesi üzerine taraflarca 08.06.2020 tarihli ek protokol düzenlendiğini, protokol gereğince 48.180 TL tutarlı bono senedinin teminat olarak verildiğini, davalının edimini halen yerine getirmediğini, eseri teslim etmediğini, fatura düzenlemediğini, ancak ihtiyati haciz kararı alarak teminat senedini icra takibine koyduğunu, müvekkilinin icra baskısı altında 1.500 TL ödemek zorunda kaldığını öne sürerek 1.500 TL'nin istirdadına, müvekkilinin 48.180 TL bedelli bono yönünden icra takip dosyasında davalıya borçlu olmadığının tespitine ve kötü niyet tazminatına karar verilmesini talep etmiştir.
 
 Davalı vekili özetle; takibe konu senedin teminat senedi olmadığını, borca karşılık düzenlendiğini, protokolde senet içeriğinin belirtilmediğini, senette iki borçlu bulunduğunu, müvekkilinin sözleşme uyarınca işleri tam ve eksiksiz olarak teslim ettiğini, faturaların kesildiğini, davacıya verildiğini, davacının faturalara itiraz etmediğini savunarak davanın reddine ve en az %20 oranında tazminata karar verilmesini talep etmiştir.
@@ -38,6 +40,8 @@ Davacılar vekilinin istinaf başvurusunun HMK.'nın 353/1-b.1 maddesi gereğinc
 
 ## İstanbul BAM 16. HD 2026/361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196129800)
+
 G E R E K Ç E : Dava, davacının yapımcısı olduğu sinema filminin sinemalarda gösterimi için dava dışı şirketle yapılan sözleşme kapsamındaki dava dışı şirket tarafından tahsili gereken gösterim bedellerine ilişkin faturaların, dava dışı şirketin davalı ile yaptığı faktöring sözleşmesi ile davalı tarafça tahsil edilmesi nedeniyle davacının uğradığı zararın tazmini talebiyle açılmıştır.
 Mahkemece davanın reddine karar verilmiş, karara karşı her iki taraf vekili de istinaf yargı yoluna başvurmuştur.İstinaf incelemesi, HMK'nın 355. maddesi gereğince, ileri sürülen istinaf başvuru nedenleri ve kamu düzeni yönüyle sınırlı olarak yapılmıştır.Öncelikle davacı vekilinin istinaf talebiyle ilgili yapılan incelemede; her ne kadar davacı ile dava dışı ...şirketi arasında imzalanan sözleşmenin 16. maddesinde, ...'un işbu sözleşme kapsamındaki haklarını, alacaklarını, komisyon alacağını ve/veya vecaibini, Lisans Verenin önceden yazılı izni olmaksızın kısmen ve/veya tamamen üçüncü şahıslara devredemeyeceği, temlik etmeyeceği, ciro etmeyeceği kabul edilmişse de, dava dışı ...’un davalı şirkete faktöring sözleşmesi ile temlik ettiği alacakların, dava dışı ...’un sinema salonları ile yaptığı sözleşmelerden kaynaklanan faturalı alacaklar oldukları, Faktoring Sözleşmesi davacı ile dava dışı ...arasında yapılan sözleşmelerden önce yapılmışsa da, henüz doğmamış alacaklara ilişkin de faktöring sözleşmesi yapılabileceği, davalının faktöring sözleşmesi kapsamında tahsil ettiği alacakların faturaya dayalı gerçek alacaklar oldukları, Faktoring şirketlerine temlik aldıkları alacaklara
 ilgili istihbarat yapma yükümlülüğü yükleyen Yöentmeliğin 01/01/2015 tarihinde, yani dava konusu faktöring sözleşmesinin ve tahsilatların yapıldığı tarihten sonra yürürlüğe girdiği, davalının kötüniyetinin ve ihmalinin bulunmadığı, davalının faktöring sözleşmesi kapsamında dava dışı ...’a finansman sağladığı, bu nedenle sebepsiz zenginleştiğinden de söz edilemeyeceği, dava dışı ...şirketi, davacı ile yaptığı sözleşmelere aykırı davranmış olsa bile, davalının bundan sorumlu tutulamayacağı, davacının sözleşme kapsamında bir zararı ya da alacağı mevcutsa, bunu ancak dava dışı ...’dan talep edebileceği kanaatine varılmakla, 21/05/2022 tarihli bilirkişi raporunda aksine görüş bildirilmişse de, hukuki nitelendirme ve sözleşmelerin yorumu hakime ait olduğundan Mahkemece bilirkişi raporundaki hukuki görüşe itibar edilemeyerek davanın reddine karar verilmesinde hukuka aykırılık bulunmadığı anlaşılmıştır.Davalı vekilinin istinaf talebinin incelenmesinde; karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 13/4. maddesi uyarınca, maddi tazminat istemli davaların tamamının reddi halinde maktu vekalet ücretine hükmedileceği düzenlenmiştir.
@@ -48,6 +52,8 @@ Davacı, talebini haksız fiilden doğan tazminata ilişkin TBK’nun 49. ve 60.
 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davacı vekili ile davalı vekilinin yerinde görülmeyen istinaf istemlerinin ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2026/347 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197683600)
 
 Davalı vekili istinaf dilekçesinde özetle; hükme esas alınan bilirkişi raporunda bilirkişilerce eksik ve yetersiz inceleme yaptığını, İstanbul Bölge Adliye Mahkemesi 13. Hukuk Dairesi'nin 07/11/2024 Tarih 2022/852 Esas 2024/1747 Karar sayılı ilamında araştırılması istenen hususların bilirkişi tarafından dikkate alınmadığını, raporda "Heyetimizce yeniden yapılan inceleme sonucu “ Davacı yanın, alıcının kendisine yapılan varış, demuraj ve teslim alma bildirimlere rağmen eşyayı geç teslim aldığına dair bir beyana da rastlanamamıştır.
 
@@ -62,6 +68,8 @@ Davalının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gere
 
 ## İstanbul BAM 13. HD 2026/333 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197462000)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkili ile İsviçre'de yerleşik .... şirketi arasında iplik alım satımı hususunda 90 gün akreditif ödemeli CIF satış anlaşmasına varıldığını, davalı .... firmasının .........'den temin edeceğini bildirdiği anlaşmaya konu malları parsiyel halde teslim etmeyi taahhüt ettiğini, parsiyel teslimi konu ipliğin bir bölümünün taşınması için 1 ve 2 nolu davalılarla anlaşıldığını, davalıların anlaşmaya konu 304.819.20 USD tutarında 95.256 kg ipliği ........... limanından yükleyip ...
 
 …
@@ -74,6 +82,8 @@ sözleşmesinden kaynaklandığı açık olup, davacının maddi tazminat istemi
 Davalılar ... A.S ve ... ANONİM ŞİRKET'inin istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2026/293 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196145300)
 
 İlk Derece Mahkemesi kararı ile; "Davanın Reddine, karar verilmiştir.
 
@@ -100,6 +110,8 @@ Usûl ve yasaya uygun İstanbul Anadolu 4. Asliye Ticaret Mahkemesi'nin 13/09/20
 
 ## İstanbul BAM 14. HD 2025/1114 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1157502500)
+
 Davacı tarafından dosyaya sunulan uzman raporu niteliğindeki ...o tarafından hazırlanan uzman görüşünde, imzaların davalının eli ürünü olduğu ve transfer yöntemi ile aktarılmadığı belirlenmiştir.Dosyada bulunan Adli Tıp Kurumu Fizik İhtisas Dairesinin 22.12.2015 tarihli raporunda 04.12.2010 tarihli sözleşmedeki imzaların davalının eli ürünü olduğu belirlenmiştir.İlk derece mahkemesince, dava konusu sözleşmedeki imzanın itiraza uğraması ve belgedeki imzanın aktarma suretiyle getirildiğinin ileri sürülmesi nedeniyle belge asılları üzerinde yazı ve imza yaşı, belge altındaki imza ve taşıma imza hususunda yeniden bilirkişi incelemesi yaptırılmasına karar verilmiştir.Mahkemece Adli Tıp Kurumunun imza ve yazı yaş belirlemesi yapmaması nedeniyle grafolog bilirkişi görevlendirilmiştir. ... bilirkişisi ibraz ettiği 17.08.2020 havale tarihli raporda;"Belgeler üzerindeki yazı ve imzaların fiziksel ve optik incelemesinde imzaların yapısı kalem izlerinin çapları gibi ayrıntıları yanında bası izlerinin(fulaj) farklı yapıdaki görünümü şekil 2 deki karelerde gösterildiği gibi herbir imza ve ilgili yazının farklı kalemle (... açık mavi pilot, ... koyu mavi keçe uclu, ... koyu mavi küre uçlu, ve
 ...'ın koyu mavi pilot kalemlerle ve hepsinin el veya eller ürünleri olduklarına dair delil oluşturdukları, 2- Belgeler üzerindeki yazı ve imzaların fiziksel, optik ve stereo mikroskobik tarama ve incelemesinde ...ın imzasının birinci sayfada açık alana atılı ve normal bitimli iken ikinci ve nihai sayfadaki imzasının bitiminin doğal olmadığı, kenar bitim kesintili olduğu ve belge üzerine yapışık bir üst kalıp zemin veya tağşiş belgesi üzerinde kaldığı, üst kalıbı alttakine sabitlediği düşünülen yapışık yerinin yapışkanı ayrılırken alttaki okudum yazısının kırmızı okla işaretli mürekkepli alanı tamamen birlikte silerek taşıdığı ve bölgeyi mürekkepsiz bıraktığı bu delil ayrıntılarının şekil 3 teki resimlerde gösterilerek açıklanmış olup bu delillerden hareketle sorgulanan belge üzerindeki ... imzasının hile ve desise ile attırılmış olduğunun kabulü gerektiği, 3- İkinci sayfada benzer renkte gözüken imza ve okudum yazılarından ... ve ..., ... ve...ile...ve ... şeklinde kodlanarak alınan örneklerin ... yöntemiyle mürekkep bileşiminin tayini yapılmıştır. ...yönteminin mürekkep yapı analizlerinden alınan ve şekil-4 de gösterilen sonuçlardan yapı analiz verilerinin değerlendirilmesinden
 yapı ve yaş karşılaştırmasına esas olan ... dönüşüm oranlarının tablo-1 de görülen değerlere bakıldığında ...ve ... kodlu imza ve yazıların aynı bileşimdeki mürekkeplerle aynı zamanda atılı oldukları ... kodlu imza ve yazının aynı renkte olmasına rağmen diğerlerinden farklı bileşime sahip mürekkeple atılı ve yazılı olduğu diğer bileşimdeki yazılarla (...ve... ) kesin olarak kıyaslanamamakla birlikte zaman farkının mevcut olabildiğinin kabulü gerektiği...'' tespit ve rapor edilmiştir.
@@ -115,6 +127,8 @@ HÜKÜM:Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.b.1 maddesi uyarın
 
 ## İstanbul BAM 13. HD 2025/424 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130370000)
+
 Pay devir sözleşmesi incelendiğinde de açıkça görüleceği üzere; davacının sunmuş olduğu pay devir sözleşmesinin 6.2. maddesinde "şirketin 31.05.2002 tarihinden sonraki tüm sorumlulukların kendilerine ait bulunduğunu" şeklinde hüküm bulunmakta ise de bu hüküm kamu borçlarını kapsayıcı nitelikte olmayıp şirket yönetimi ile alakalıdır.Şu halde, pay devir sözleşmesine şirket borçları hakkında konulduğu açıkça anlaşılabilecek bir hükmü genişletici şekilde yorumlayarak her borç için uygulamak hakkaniyete aykırı olacaktır. Sayın Mahkemenizce malum olacağı üzere; sözleşmelerin genel yapısı gereğince öncelikle genel nitelikteki hükümler düzenlenip sonrasındaki hükümler ile ayrıntılar düzenleme altına alınmakta ve genelden özele doğru ilerleyen bir sistem uygulanmaktadır. Bahse konu sözleşmede de bu yöntem izlenmiş ve genel bir sorumluluk maddesinin ardından şirketin kamu borçlarıyla ilgili özel maddeler eklenmiştir. Sözleşmenin 6.4. maddesinde şirketin rutin vermesi gereken beyannamelerin süresi içinde verildiği ve bunlara ilişkin ödemelerin yapıldığının tespit edilmiş olduğu açıkça hükme bağlanmıştır.
 Doğrudan dava konusu borçla ilgili olan bu hüküm dahi müvekkilimizin mevcut rücu talebi açısından sorumlu tutulamayacağını açıkça ortaya koymaktadır. Sözleşmenin 6.5. maddesinde ise "Şirketin, DEVREDENLERİN sorumlu olduğu dönem ile ilgili vergi incelemesine tabi olması halinde, incelemenin derhal DEVREDENLERE bildirileceğini, bu konuda gerekli savunma imkanının sağlanacağını" belirtilmiştir. Açıklamalarımız doğrultusunda her ne kadar davacı beyanlarında ısrarla sadece bir madde üzerinden müvekkilimizin dosya konusu borçtan sorumlu olduğunu ileri sürüyor ise de sözleşmenin bir bütün olarak incelenmesi halinde yer alan düzenlemeler ve hükme bağlanan tespitler neticesinde müvekkilimizin rücu talebine konu borç açısından muhatap olarak kabul edilemeyeceği sabittir. 3) Önemle belirtmek istediğimiz husus dosyaya sunulu bilirkişi raporunda yer alan nitelendirme ve değerlendirmelerin görevlendirilme amacı dışında olduğudur. Şöyle ki; Sayın Mahkemenizce davacının alacak miktarının tespitinin değerlendirilmesi için dosya, hesap bilirkişisine tevdi edilmiştir.
 
@@ -126,6 +140,8 @@ Bilirkişi kesin olarak bu alana girmemelidir. Yargı orunları da bilirkişinin
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Asıl dosya davalıların istinaf başvurusunun 6100 Sayılı HMK' nın 353/1-b1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2025/311 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1138127000)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 16/06/2022 tarih ve 2021/602 Esas - 2022/416 Karar sayılı kararında; "Mahkememizce yapılan yargılama, taraf beyanları, toplanan deliller ve tüm dosya kapsamına göre;
 Dava; davacı tarafça davalı şirketin 26/07/2021 tarihli olağan genel kurul toplantısında alınan 3,4,6,7 numaralı gündem maddelerinde alınan kararların iptali istemine ilişkindir.Davacı tarafça davalı şirketin 26/07/2021 tarihli olağan genel kurul toplantısında alınan 3,4,6 ve 7 numaralı kararların iptaline karar verilmesi talep edilmiştir.Davalı tarafça 26/07/2021 tarihli genel kurul kararının iptalini gerektiren bir neden bulunmadığını, kararların usul ve yasaya uygun olduğunu bu nedenle davanın reddini talep etmiştir.Davacı tarafın davalı şirketin 26/07/2021 tarihli olağan genel kurul toplantısında alınan dava konusu 3,4,6,7 numaralı kararların TTK 449 maddesi uyarınca yürütmesinin geri bırakılmasına yönelik talebinin reddine karar verilmiştir.Davalı şirketin Ticaret sicil kayıtları, dava konusu genel kurul toplantı tutanakları dosyaya celp edilerek incelenmiştir.Davalı şirketin Ticaret Sicil kayıtlarının incelenmesinde; davalı şirketin İstanbul Ticaret Sicil Müdürlüğünün ... sicil numarasına kayıtlı ...
@@ -146,6 +162,8 @@ edilmiş olması nedeniyle karara muhalif kaldığı anlaşılmış, mali yönde
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davalının istinaf başvurusunun KABULÜ ile; İstanbul 20. Asliye Ticaret Mahkemesi'nin 16/06/2022 tarih ve 2021/602 Esas - 2022/416 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2025/213 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123068700)
 
 Ancak nihai takdir yetkisi Sayın Mahkemede olup taraflar arasından sözlü bir sözleşme görüşmesi yapılmış olduğunun, bu sözleşme görüşmeleri sırasında tarafların sözlü öneri ve kabulünün uyuştuğunun ve bir taşınır satışı sözleşmesi kurulduğunun kabul edilmesi halinde bir alacak hakkının doğduğu sonucuna ulaşılabilir..." denilmektedir.
 Oysaki, taraflar arasındaki 08.01.2019 tarihli sözlesmeyi kesinlikle kabul anlamına gelmemek kaydıyla, davacı yan gerek bu sözleşmede yer alan hükümler gereği, gerekse de taraflar arasındaki yazışmalar gereği müvekkilimize 365.000 EURO ödemeyi açıkça kabul ve taahhüt ettiğini, Müvekkil şirkete satılan malların davacı tarafça 365.000 EURO karşılığında alınacağına ilişkin taahhüdün varlığı göz ardı edilmek suretiyle bilirkişi ek raporunda, tarafların birbirine uygun irade beyanının var olduğu sonucuna varılamayacağına ilişkin değerlendirme yapılmasının kabulünün mümkün olmadığını, bilirkişi ek raporunda yer alan bu hatalı değerlendirmelere ilişkin olarak itirazlarını da sunmalarına karşın, ilk derece mahkemesince itirazlarının kabul edilmeyerek, hatalı bilirkişi ek raporu esas alınarak müvekkil aleyhine karar verildiğini, ayrıca, gerek dosya kapsamında yer alan yazılı beyanları, gerekse de duruşma zabıtlarına geçen sözlü beyanlarında taraflarınca usulüne uygun biçimde bildirmiş oldukları tanıkların dinlenmesi de ilk derece mahkemesinden defalarca talep edilmiş olmasına karşın, talepleri uygun bulunmayarak, tanıklarının dinlenmediğini,Kaldı ki, HMK m. 279/4;

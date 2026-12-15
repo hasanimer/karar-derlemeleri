@@ -53,6 +53,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1. 
 
 ## Yargıtay 8. HD 2026/207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205900800)
+
 Davacı ... İdaresi vekili dava dilekçesinde; Kütahya ili ... ilçesi ...
 
 …
@@ -69,6 +71,8 @@ C orman kadastro paftasına hatalı tersim edildiği yönünde kanaat bildirildi
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 8. HD 2025/6400 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180342900)
 
 İlk Derece Mahkemesi kararının, davacılar vekili ile davalı ... İdaresi vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, istinaf başvurularının esastan reddine karar verilmiştir.
 
@@ -88,6 +92,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370. ma
 
 ## Yargıtay 8. HD 2025/6068 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204613000)
+
 Davacı ... İdaresi vekili, dava dilekçelerinde; davalı adına kayıtlı bulunan ... ilçesi ... Mahallesi 68 07... parsel sayılı taşınmazın tamamının kesinleşmiş devlet orman sınırları içerisinde kaldığını belirterek, taşınmazın tapusunun iptali ile orman vasfıyla Hazine adına tesciline karar verilmesini talep etmiştir.
 
 İlk Derece Mahkemesince yapılan yargılama sonunda; dava konusu taşınmazın kesinleşmiş orman sınırları içinde kaldığı, taşınmazın bedeline ilişkin ayrı bir dava açılması gerektiği belirtilerek davanın kabulüne, dava konusu 68 07... parsel sayılı taşınmazın tapu kaydının iptali ile orman vasfıyla Hazine adına tesciline karar verilmiştir.
@@ -104,6 +110,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370. ma
 
 ## Yargıtay 8. HD 2025/5419 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203167100)
+
 Davacı ... İdaresi 10.11.2016 havale tarihli dava dilekçesi ile; ... ili ... ilçesi ... Mahallesi köyiçi mevkinde kain 474 parsel sayılı taşınmazın bir kısmının orman sayılan yerlerden olduğunu ve kesinleşen orman sınırı içinde kaldığını ileri sürerek, tapu kaydının iptali ile orman niteliğiyle Hazine adına tesciline karar verilmesini talep etmiştir.
 
 İlk Derece Mahkemesince davanın reddine karar verilmiş, hükmün davacı ... İdaresi vekilince istinaf edilmesi üzerine, Bölge Adliye Mahkemesince dava değerinin istinaf sınırının altında kaldığı gerekçesiyle istinaf isteminin kesin olarak reddine karar verilmiş; anılan kararın, davacı ...
@@ -119,6 +127,8 @@ madde çalışmasıyla kesinleşmiş orman kadastrosu sınırlarının değişti
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 8. HD 2025/4848 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170912400)
 
 İlk Derece Mahkemesince, bozma ilâmına uyularak yeniden yapılan yargılama sonunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -141,6 +151,8 @@ Davalı ... İdaresi vekili, davalı Hazine vekili ve davalı ... Belediye Başk
 
 ## Yargıtay 8. HD 2025/1659 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1138137400)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
 …
@@ -160,6 +172,8 @@ Davacı ... İdaresi vekilinin temyiz itirazlarının kabulü ile; Temyiz olunan
 
 ## Yargıtay 8. HD 2024/7856 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140119800)
+
 İlk Derece Mahkemesince yapılan yargılama sonucunda; davaya konu parselin evveli olan 6805 ada 4 parsel hakkında kesinleşmiş orman kadastrosu bulunduğu, parselin halen orman vasfında olmakla davalı adına yapılan tescilin dayanaksız olduğu gerekçesiyle davanın kabulüne, İstanbul ili, Kağıthane ilçesi, Hamidiye Mahallesi, 6805 ada, 76 parsel nolu taşınmazın tapusunun iptali ile orman vasfıyla Hazine adına tapuya tesciline karar verilmiştir.
 
 …
@@ -173,6 +187,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2024/5308 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1086453700)
+
 Yapılan yargılama sonunda İlk Derece Mahkemesince; dava konusu taşınmazın bulunduğu ... Köyünde orman kadastrosu yapıldığı ve kesinleştiği, dava konusu yerin orman sayılan yerden olup olmadığının kesinleşmiş orman sınır hattının aplikasyonunun yapılması ile belirlenmesi gerektiği, orman kadastro aplikasyonunun yapılması ile dava konusu taşınmazın tamamının 1943 yılından beri kesinleşmiş orman kadastrosu sınırları dışında, orman sayılmayan alan olduğu anlaşılmakla davanın reddine karar verilmiştir.
 
 …
@@ -180,6 +196,8 @@ Yapılan yargılama sonunda İlk Derece Mahkemesince; dava konusu taşınmazın 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2023/2487 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918410600)
 
 Davacı ... İdaresi vekili, ... ili, ... ilçesi, ...
 
@@ -197,6 +215,8 @@ Bu noktadan orman sınır hattının batı yönde sağ taraf 2097 ve 2092 sayıl
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 8. HD 2023/478 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/932149200)
 
 İlk Derece Mahkemesince bozma ilamına uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -221,6 +241,8 @@ sağlanmalı, aynı ya da yakın orman sınır hatlarında, dava konusu edilen p
 
 ## Yargıtay 20. HD 2019/1418 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/491428900)
+
 Davacı ... Yönetimi vekili, tapuda davalı adına kayıtlı bulunan ve kesinleşen orman sınırları içerisinde kalan dava konusu ... ili, ... ilçesi, ... mah. 578 ada 20 parsel sayılı taşınmaz ile ilgili olarak 2859 sayılı Tapulama ve Kadastro Paftalarının Yenilenmesi Kanunu doğrultusunda yapılan yenileme çalışmaları sonucunda, kesinleşmiş orman sınırlarına tecavüz edildiğinin tespit edildiği, dava konusu taşınmazın kesinleşmiş orman sınırları içerisinde kaldığını ileri sürerek, davalıların taşınmaza müdahalesinin meni ile orman vasfıyla Hazine adına tapuya tesciline karar verilmesini talep ve dava etmiştir.
 
 Yargılama sonunda mahkemece; dava konusu 578 ada 20 sayılı parselin 1964 yılında yapılan ilk orman tahditinde, Devlet ormanı olarak sınırlandırıldığı, 1744 ve 3302 sayılı kanunlara göre yapılan orman kadastrosu ve 2/B çalışmalarında, 2/B uygulaması ile orman sınırları dışına çıkarılmadığı, bir yerde orman kadastrosu kesinleşmiş ise dava konusu yerin orman sayılan yerlerden olup olmadığının, kesinleşmiş orman sınır hattının aplikasyonunun yapılması ile belirlenmesi gerektiği, dava konusu 578 ada 20 sayılı parselin tamamının (OS 7813-OS 7814-OS 7815) nolu orman sınır noktalarının gidiş yönüne göre solunda Devlet ormanı sınırları içinde ve orman sayılan alan içinde kaldığı, dava konusu yerin 1964 yılında ilk defa 6831 sayılı Orman Kanununa göre yapılan orman kadastrosu çalışmasında Devlet ormanı olarak sınırlandırıldığı, 1977 yılında 1744 sayılı Orman Kanununa göre yapılan 2/B uygulamasında orman sınırları dışına çıkarılmadığı, 29.06.1965 tarihinden beri kesinleşmiş orman sınırları içinde kalan, Devlet ormanı sayılan yer olduğu, tapusunun kesinleşmiş orman kadastrosu sınırları içinde kaldığı için geçersiz olduğu, 1965 yılından bu güne kadar Devlet ormanı olduğu, 578 ada 20 sayılı
@@ -231,6 +253,8 @@ parselin halen tarım olanı olarak kullanılmayan üzerinde Orman Yönetimi tar
 İkinci bentde gösterilen nedenlerle; elatmanın önlenmesine ilişkin hükmün bu yönden BOZULMASINA 04/03/2019 gününde oy birliği ile karar verildi.
 
 ## Yargıtay 20. HD 2018/8323 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470234200)
 
 Davacılar ... çocukları ..., ... ve ...; çekişmeli 72 parsel sayılı taşınmazın (C) ile işaretlenen bölümünün tespite esas alınan tapu kaydı kapsamında kaldığını orman olmadığını ileri sürerek adlarına tapuya tescili istemiyle dava açmışlardır.
 

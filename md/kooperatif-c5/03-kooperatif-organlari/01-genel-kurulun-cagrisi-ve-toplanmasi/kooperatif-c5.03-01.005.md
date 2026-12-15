@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2013/7136 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/523044900)
+
 Davacı vekili, müvekkilinin daha önce davalı kooperatif yönetim kurulu kararı ile üyelikten ihraç edildiğini, bu ihraç kararı aleyhinde açtıkları davanın hak düşürücü süre içerisinde açılmadığı gerekçesiyle reddedildiğini, ancak davalı kooperatifin müvekkili ile aynı durumda olan iki kişiyi sonradan üyeliğe kabul ettiğini, ortaklık koşullarını devam ettiren müvekkilinin, gönderdiği ihtara rağmen üyelik kaydının yapılmadığını ileri sürerek, müvekkilinin baştan beri kooperatif üyesi olduğunun tespitini, bunun mümkün olmaması halinde ihraç edilerek tekrar üye yapılan kişilerin üyelik tarihleri itibariyle müvekkilinin de üye olduğunun tespitini, bunun da mümkün görülmemesi halinde üyelik kaydı konusunda gönderilen 21.06.2004 tarihli ihtarname tarihi itibariyle üye olduğunun tespitini talep ve dava etmiştir.
 
 Davalı vekili, davanın zamanaşımına uğradığını, davacının üyelikten ihracına ilişkin kesinleşmiş mahkeme kararı bulunduğunu savunarak, davanın reddini istemiştir.
@@ -41,9 +43,13 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin
 
 ## Yargıtay 23. HD 2013/6856 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/522365800)
+
 Anılan genel kurul toplantısında gündemin 4. maddesi ile alınan dükkanlar için 8.350,00 TL ödenmesine ilişkin karara dayanılarak başlatılan icra takibi ile bu alacağa ilişkin dava dosyalarının numaraları davalı kooperatiften sorularak ilgili İcra Müdürlüğü ve mahkemelerden dosyaların okunaklı, onaylı örneklerinin istenmesi ve temin edilerek dava dosyasına eklenmesi, …
 
 ## Yargıtay 23. HD 2013/4854 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/496498600)
 
 Davacı vekili, ....06.2006 tarihli genel kurulda yönetim kurulunun ibrasının usulsüz yapılması nedeniyle genel kurulun iptali için ve ...vekkili ...'e devrinin kooperatif tarafından kabul edilmemesi nedeniyle açılan davaların derdest olduğunu, bu davalar sonuçlanmadan yapılan ....06.2007 tarihli genel kurulun ise mevcut yönetimin kooperatifi temsil etme yetkisinin bulunmadığından ve ...'in genel kurula çağrılmaması nedeniyle oy kullanamadığından alınan kararların yok hükmünde olduğunu ileri sürerek, ....06.2007 tarihli genel kurulunda alınan kararların yok hükmünde olduğunun tespitini talep ve dava etmiştir.
 
@@ -61,6 +67,8 @@ SONUÇ: Yukarıda (...) no'lu bentte açıklanan nedenlerle, davacılar vekilini
 
 ## Yargıtay 23. HD 2013/4814 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/503949500)
+
 Davacı vekili, müvekkili kooperatifin ....08.2011 tarihli olağanüstü genel kurulunda her üyenin ....500,00 TL ödeme yapmasının kararlaştırıldığını, bu ödemenin tahsili amacıyla aleyhinde başlatılan ... takibine karşı davalının haksız yere itiraz ettiğini ileri sürerek, itirazın iptali ile %40 oranından aşağı olmamak üzere ... inkar tazminatının tahsilini talep ve dava etmiştir.
 
 Davalı, mahkemenin yetkisiz olduğunu, kooperatif üyeliğini ve dairesini ....06.2009 tarihinde dava dışı ...'e devrettiğini ve o tarihe kadar olan tüm borçlarını ödediğini savunarak, davanın reddi ile %40 kötüniyet tazminatının tahsilini istemiştir.
@@ -76,6 +84,8 @@ Daire satımında üyelik, satım ile birlikte kendiliğinden alıcıya geçmez.
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 23. HD 2013/4092 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/493458800)
 
 Davacılar vekili, asıl dava dilekçesinde müvekkilleri hakkında davalı kooperatif yönetim kurulunca alınan ........2004 tarihli ihraç kararının, gönderilen ihtarnamelerde belirtilen borç miktarının çok yüksek yazılması ve sebebinin belirtilmemesi nedeniyle iptaline, birleşen dava dilekçesinde ise, müvekkilleri hakkında alınan ihraç kararları kesinleşmediği halde ....03.2005 tarihli genel kurul toplantısına davacıların çağrılmadığını, anılan genel kurulda müvekkillerinin kooperatif üyeliğinden ihracına, yeni üye alınmasına, kooperatifin bazı bölümlerinin ... karşılığı satılmasına dair kararlar alındığını ileri sürerek, anılan genel kurulun ve alınan kararların iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -95,6 +105,8 @@ SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle, davalı vekilin
 
 ## Yargıtay 23. HD 2013/3401 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/489560300)
+
 Davacı, davalı kooperatifin 1999 yılından beri ortağı olduğunu, 2011 yılında yapılan yıllık olağan genel kurul toplantısının hazirun listesinde isminin olmasına rağmen 31.03.2012 tarihinde yapılan yıllık olağan genel kurul toplantısına davet edilmediği gibi kooperatif yönetim kurulu hazirun listesine isminin yazılmadığını, bu durumu yazılı olarak sorduğunda ortaklık şartını kaybettiğinden dolayı ortaklıktan çıkarıldığına ilişkin imzasız şekilde yazı ile gönderildiğini ileri sürerek, 31.03.2012 tarihinde yapılan yıllık olağan genel genel kurulun iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının kooperatif ortaklık şartlarını yerine getirmemesi nedeni ile kooperatif ortaklığından çıkarıldığını, ortaklık sıfatının iptal davasının dinlenme koşulu olduğunu, kooperatif üyesi kabul edilmesi halinde ise genel kurul kararının iptalini gerektirecek bir hususun bulunmadığını savunarak, davanın reddini istemiştir.
@@ -113,6 +125,8 @@ SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle davacının diğ
 
 ## Yargıtay 23. HD 2013/3212 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487006100)
+
 Davacı vekili, müvekkilinin, davalı kooperatifte bulunan mesken niteliğindeki bağımsız bölümü davalı kooperatiften değil, dava dışı üçüncü kişiden satın aldığını ancak üyeliği devralmadığı halde, davalının davacıya aidat borçları tahakkuk ettirip ... takibinde bulunduğunu ileri sürerek, müvekkilinin davalı kooperatifin üyesi olmadığının tespitini talep ve dava etmiştir.
 
 Davalı vekili, hem davacının, hem de dava dışı kooperatif üyesi...'ün kooperatife başvurarak hisse devri yapılmasına ilişkin dilekçe vermeleri üzerine ....01.2008 tarihli yönetim kurulu kararı ile davacının kooperatif üyeliğine kabul edildiğini savunarak, davanın reddini istemiştir.
@@ -126,6 +140,8 @@ Bu durumda mahkemece, davalı kooperatifin bilançosu, gelir-gider cetvelleri, y
 SONUÇ: Yukarıda (...) no'lu bentte açıklanan nedenlerle, hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/3163 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487597700)
 
 Davacı vekili, müvekkilinin ortağı olduğu davalı kooperatiften 2005 ve 2009 yıllarında çıkarılmasına ilişkin kararların mahkemece iptal edildiğini, buna rağmen kooperatif yönetim kurulunca aynı borç nedeniyle 04.....2010 tarihli ihtarla aidat, şerefiye ve faiz borcu bulunduğu gerekçesiyle müvekkilinden 109.902,63 TL 'sı ödenmesinin istendiğini, müvekkilinin gerçekte 36.834,00 TL aidat borcu olduğunu, istenen aidat ve faizin fahiş olduğunu, müvekkilinin uzun yıllardır genel kurula çağrılmadığını, kendisine yer tahsis edilmeyen ortaktan şerefiye istenemeyeceği gerekçesiyle müvekkilinin, ihtarla istenen miktarın şimdilik ....000,00 TL 'sından borçlu olmadığının tespitine, genel kurulların şerefiyeye ilişkin kısmının müvekkili açısından batıl olması nedeniyle iptaline, ve 2000 ile 2010 yılları arasındaki genel kurullarda alınan faize ilişkin kararların geçersizliğinin tespiti ile müvekkilinin borcu varsa yasal faiz uygulanarak tespitine karar verilmesini talep ve dava etmiş, ....04.2012 tarihli ıslahla, ihtarla istenen ....927,...
 
@@ -143,6 +159,8 @@ Bu durumda, mahkemece, 01.05.2005 tarihinden sonraki dönemlere ilişkin aidat b
 SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle, taraf vekillerinin diğer temyiz itirazlarının reddine, (...) numaralı bentte açıklanan nedenlerle, taraf vekillerinin, (...) numaralı bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün (...) numaralı bentte açıklanan nedenle taraflar, (...) numaralı bentte açıklanan nedenlerle davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/1218 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/475746700)
 
 Davacılar vekili, müvekkillerinin ortağı oldukları davalı kooperatifin 09.05.2009 tarihli olağan genel kurul toplantısında kooperatif ortağı oldukları halde 36 kişinin ismine bilinçli bir şekilde hazirun listesine yer verilmeyerek, bu kişilere oy kullandırılmadığını, bununla birlikte kooperatif sulama sahası içerisinde taşınmazı olmadığı halde bir takım kişilerin üye yapılarak kendilerine oy kullandırıldığını, ölen ortaklardan bir kısmının payının bilinçli olarak kanuni mirasçılarına devir edilmezken, bir kısmının payının ise yine bilinçli bir şekilde devire tabi tutulduğunu, kanuna, anasözleşmeye ve iyiniyet esaslarına aykırı olarak bir takım kararların alındığını ileri sürerek, anılan genel kurulun ...,...,...,...,...,...,...,...,...,... ve .... maddelerinde alınan kararların iptaline karar talep ve dava etmiştir.
 
@@ -165,6 +183,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlar�
 
 ## Yargıtay 23. HD 2013/1051 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/474892100)
+
 Davacı vekili, müvekkilinin davalı kooperatifin üyesi iken ....07.2003 tarihinde istifa ettiğini, istifa dilekçesinin ....07.2003 tarihinde yönetim kurulu başkanının işçisine tebliğ edildiğini, ........2011 tarihinde ise ortaklığı devam ediyormuş gibi ....000,00 TL avans istendiğini, istifa tarihinden itibaren kooperatif hizmetlerinden yararlanmadığını, aidat ödemediğini, davacıdan aidat da istenmediğini, istifanın kooperatif tarafından da benimsendiğini ileri sürerek, davalı kooperatifin ortağı olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, kooperatif kayıtlarında davacının istifa ettiğine dair bir kaydın bulunmadığını, istifa dilekçesinin tebliğ edildiği söylenen kişinin kooperatifle bir ilgisinin olmadığını, davacının usulüne uygun bir istifa bildiriminin kooperatife ulaştırılmadığını, davacının kısa bir süre önce aidat ödemesi yaptığını ve ortaklar kayıt defterine göre üyeliğinin kesintisiz devam ettiğini savunarak, davanın reddini istemiştir.
@@ -184,6 +204,8 @@ Bu durumda, kooperatif uygulamaları konusunda uzman bir bilirkişi veya bilirki
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/161 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/246347200)
 
 Davacı vekili, müvekkilinin davacı kooperatifin yönetim kurulu üyesi ve başkanı olduğunu, bazı kişilerin bilgisi dışında mahkemeye başvurarak kooperatifin genel kurul yapabilmesi için izin aldığını haricen öğrendiğini, ortak olmayan kişilere tebligat yapılarak ortak olmayan kişiler tarafından genel kurul yapılmaya çalışıldığının ...
 

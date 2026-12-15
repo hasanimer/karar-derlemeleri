@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 23. HD 2026/887 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207982300)
+
 Davacı vekili özetle: Kooperatif ortağı müvekkilinin 02.02.2018 günü ortaklıktan istifa ettiğini, müvekkilinin ortaklıktan ayrıldığı yıl bilançosunun 10.02.2019 tarihli genel kurulda görüşüldüğünü, toplam ödemesinin 85.000 TL olduğunu, KK 17/1. madde ve anasözleşmenin 15. maddesine göre çıkma payı alacağının 11.03.2019 tarihinde muaccel hale geldiğini, kooperatifin ödeme yapmayı reddetmesi üzerine Ankara Batı İcra Müdürlüğü'nün 2019/26960 sayılı dosyası üzerinden takip başlatıldığını, takibe itiraz edilmesi üzerine iş bu davanın açıldığını ileri sürerek, davalı yanca yapılan itirazın iptali ile takibin kaldığı yerden devamına ve borçlu hakkında takip miktarının %20'sinden az olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
 Davalı vekili özetle:
@@ -41,6 +43,8 @@ Ankara Batı 1. Asliye Ticaret Mahkemesi'nin 2019/477 E., 2021/381 K. sayılı 0
 
 ## İstanbul BAM 45. HD 2026/488 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204720400)
+
 İLK DERECE MAHKEMESİ KARARI:İlk Derece Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile, davacı kooperatifin eski yöneticisi olan davalıların, davacı kooperatife zarar verici eylemlerinin bulunduğundan bahisle, bu zararın tazmini istemine yönelik müdür sorumluluk davasında, dava dilekçesinde sorumluluk isnadına gerekçe olarak, davacı kooperatifin eski üyesi ...’ya İstanbul Anadolu 12. Asliye Ticaret Mahkemesinin 2013/101 esas sayılı kararı gereğince 77.044,00 TL’nin temyiz aşaması tamamlanmadan, rızaen ödenmesi ile kooperatif zararının oluştuğu, İstanbul Anadolu 12.
 
 …
@@ -57,6 +61,8 @@ Davacı vekilinin istinaf başvurusunun 6100 sayılı Kanunun 353/1.b.1 alt bend
 
 ## İstanbul BAM 45. HD 2026/374 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198117600)
+
 Şu halde, ispat ölçüsünün düşürülmesi, tedbirin koşullarının, özellikle tedbire esas olan hakkın hüküm altına alınabilmesi için maddi hukuk kurallarında öngörülen koşul vakıaların bir kısmının incelenmeyeceği ya da üstün körü inceleneceği anlamına gelmemektedir. Zira ispat ölçüsü, incelemenin kapsamına değil, hakimdeki usuli kanaatin derecesine ilişkindir...Şüphesiz, talep eden bir ispat faaliyetinde bulunmuşsa bunu tam ispat seviyesinde aramamak gerekir; fakat tamamen ispatsız veya delile dayanmayan bir faaliyet de afaki tehlike olgusuna dayanılarak yeterli kabul edilemez (Pekcanıtez Usul, Prof. Dr.Hakan Pekcanıtez, Prof.Dr. Muhammet Özekes, Doç.Dr.Hülya Taş Korkmaz, Doç.Dr.Mine Akkan, Cilt.III, s.2476, 2477). Mutlak butlan (kesin hükümsüzlük) hali işlemin, başta Kooperatif Kanunu, Ticaret Kanunu ile ilgili kanunların emredici hükümlerine aykırı olmasıdır. Genel kurul kararlarının yokluğu, bunda hukuki yararı bulunan herkes tarafından ve bir süreye bağlı olmaksızın ileri sürülebilir.
 Bir genel kurul kararı şekil ve usul açısından geçerli olmakla birlikte, konusu bakımından TBK'nın 27. maddesi uyarınca emredici hukuk kurallarına yahut ahlak ve adaba aykırı veya imkansız ise sonucu yine yokluktur. İptal edilebilirlik ise kanuna, esas mukaveleye ve afaki objektif iyi niyet kurallarına aykırılıktır. İptal edilebilir kararlar yönünden ise davanın 1 aylık hak düşürücü süre içerisinde açılması, red oyu kullanılması ve iptali talep edilen her bir madde bakımından muhalefet şerhinin sunulması gerekmektedir. İlk Derece Mahkemesince tensip tutanağı (12) nolu ara karar gereğince yönetim kurulu üyelerinin yazılı beyanları alınarak tedbir isteminin reddine karar verilmiştir. Karara karşı davacı asıl tarafından istinaf yoluna başvurulmakla, ihtilaf ise iptali talep edilen maddelere ilişkin ihtiyati tedbir koşullarının oluşup oluşmadığının tespiti noktasında toplanmaktadır.
 
@@ -65,6 +71,8 @@ Bir genel kurul kararı şekil ve usul açısından geçerli olmakla birlikte, k
 Davacı asılın istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1.b.l maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2026/373 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200443500)
 
 Bu itibarla dava tarihinden geriye doğru 5 yıl gidilerek muaccel ve zaman aşımına uğramamış genel gider alacağının hüküm altına alınması gerekirken, yazılı şekilde karar verilmesi doğru görülmemiş, hükmün bu nedenle bozulması gerekmiştir."şeklindedir.Dosya kapsamında davacı kooperatifin 30.12.2017 tarihli 2015-2016 yılı olağan genel kurul toplantı ve 27.05.2018 tarihli 2017 yılı olağan genel kurul toplantı tutanakları bulunmakta olup, kooperatif ana sözleşmesi ile takip konusu edilen alacağa ilişkin diğer genel kurul toplantı tutanakları ise bulunmamaktadır.30.12.2017 tarihli 2015-2016 yılı olağan genel kurul tutanağı 10. maddesi:"... kooperatif üyelerinin 2018 şubat, mart, nisan ve mayıs aylarında 750 şer TL haziran ayında ise 550 tl olmak üzere toplam 3550 TL ödenmesine 80 kabul 7 red oyu alarak oy çokluğu ile kabul edilmiştir."27.05.2018 tarihli 2017 yılı olağan genel kurul toplantı tutanağı 13. maddesi:"2018 yılı tahmini bütçesinin görüşülüp karara bağlanması ve aidat ödeme takviminin belirlenmesi. (iskan, yapı denetim kooperatifin borç alacak durumu maddesinde ... söz alarak yapılacak harcamalarla ilgili açıklamalarda bulunmuştur.
 Yıllık 9.000 TL ödeme için yapılan planlamada,Temmuz -2018 1000 TL, Ağustos-Aralık-2018 aralığında 700 TL, Ocak-Mayıs 2019 aralığında 700 TL Haziran-2019 1000 TL ödenmesi hususu oylamaya sunulmuş 11 red oyuna karşı 90 kabul oyuyla kabul edilmiştir." şeklindedir.09.06.2020 tarihli bilirkişi kök raporunun 11. ve 12. sayfalarında tablo halinde davacı kooperatifin takip konusu ettiği alacağa ilişkin aidatlar kalem kalem bildirilmiş ve 28.02.2018 tarihinden sonraki alacak kalemlerinin yukarıda yer verilen genel kurul kararlarındaki miktarlarına uygun olduğu anlaşılmış ise de bu tarihten önceki 01.01.2013 tarihine kadar talep edilen aidat miktarları yönünden ilgili genel kurul toplantı tutanaklarının olmaması nedeniyle inceleme ve değerlendirme yapılamamıştır. Bilirkişi raporundaki tabloya göre takip konusu aidat alacakları 01.01.2013-28.02.2019 tarihleri arasındaki döneme ilişkindir. Davaya konu İstanbul Anadolu 23.
@@ -81,6 +89,8 @@ Ana sözleşmenin 61 ve 62. maddelerindeki değişiklikler Kooperatifler Kanunu'
 Davacı vekilinin istinaf başvurusunun KABULÜ ile İstanbul Anadolu 1. Asliye Ticaret Mahkemesinin 2024/435 E. 2025/1151 K. sayılı 18/12/2025 tarihli kararının 6100 sayılı HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2026/351 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198468700)
 
 Davalı vekili cevap dilekçesinde özetle;
 20 Mart 2019 tarihinde gerçekleşen olağan genel kurulda toplam 11 madde ile belirlenen gündemin yasaya uygun olarak toplantı öncesinde taahhütlü posta yolu ile tüm üyelere gönderildiğini, yapılan Olağan Genel Kurula 588 adet üyeden 151 adet üyenin asaleten, 107 adet üyenin de vekaleten katıldığını, toplam genel kurula katılan üye sayısı 258 olmakla yasanın aradığı toplantı yeter sayısına ulaşılarak genel kurulun gerçekleştirildiğini, 1163 Sayılı Kooperatifler Kanunun 53. maddesine göre genel kurul kararının iptali istemi ile dava açılmasının ilk şartının toplantıda alınan karara muhalefetin tutanağa geçirilmesi olduğunu, gündemde yer alan 8. maddeye muhalif olduğunu Divan Başkanlığına hitaben yazılı dilekçesi ile bildiren davacı ...'ın toplantı sonunda genel kurulu izlemekle görevli hükümet komiserleri nezdinde yüksek sesle çağrılıp telefonla aranmasına rağmen toplantı mahallinde olmadığı tespit edildiğinden toplantı tutanağında muhalefet şerhinin bulunmadığını, bu durumda davacı ... yönünden davanın reddi gerektiğini, 20.03.2019 tarihli genel kurulda kabul edilen 8. maddenin tamamen aynı sözleşmenin, aynı konunun müzakere edilmesi olduğunu, aynı hususu bizzat kendilerinin
@@ -101,6 +111,8 @@ Koop.ve ... arasında akdedilen Mutabakat Metni Protokolü'nde ise aynı maddele
 
 ## İstanbul BAM 45. HD 2026/137 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191221800)
+
 Davacılar vekili dava dilekçesi ile; müvekkillerinin miras bırakanı ...'nın sağlığında ...Konut Yapı Kooperatifine 1/24 pay oranı ile üye olduğunu, üyeliğinin karşılığında yapılacak olan ana yapıdan kendisine düşen pay'ın C-Blok 6 nolu dairenin tam hissesi ile dükkandan 1/24 pay olduğunu, üyelik işlemi sonrası müteveffanın, ana yapıdaki bodrum, dükkan ve arsadaki hakları ile üyeliğini koruyarak salt dairesini satış suretiyle devir ve temlik etmek istediğini fakat kooperatif yetkililerince o tarihlerde henüz bağımsız bölümlerin tapusu olmadığı ve üyelik hissesi de 1/24 olduğunu, bu nedenle hissesini de bölemediği için satış ve ortaklık devir işlemini zorunlu olarak 1/24 üyelik hissesinin tamamen devri şeklinde gerçekleştirmek zorunda kaldığını, bu konuda dilerse alıcı ile anlaşma yapabileceği ve tapular çıktıktan sonra o tarihte üye gözüken şahsın bodrum ve dükkandaki 1/24 hissesini kendisine devir ve temlik edebileceğini, tek yolun bu olduğu konusunda şifahi olarak bilgilendirildiğini, bu yönlendirme neticesinde müteveffanın, ...Konut Yapı Kooperatifi üyesi olarak C-Blok 6 nolu dairenin sahibiyken, sadece bu daire ve dairedeki kooperatif üyeliğini 06.06.2003 tarihinde dava dışı ...
 isimli bir şahsa "anlaşma protokolü" başlıklı belgeye istinaden devir ve temlik ettiğini, tarafların vardığı mutabakat çerçevesindeki işlem sırasında temlikin ve ödenen bedelin sadece daire ile sınırlı olduğunu ve kooperatife ait dükkan, bodrum kat ve arka taraftaki arsayla herhangi bir ilgisinin bulunmadığının net olarak belirtildiğini, yapılan işlem ve daire ile üyeliğin devir işleminin ilgili kooperatif yönetim kurulu tarafından 30.09.2003 tarihli karar ile onandığını, sonrasında ...'inde, 21.03.2005 tarihinde anılan daireyi, zorunluluktan ve dolayısı ile tapular çıktıktan sonra bodrum ve dükkanda adına çıkacak tapuyu müteveffaya devretmesi gerektiğini ifade ettiğini ve bu durum da kendisi tarafından kabul edildiğinden davalı ...'a satış ve üyeliğin devri suretiyle temlik ettiğini, işlemin sadece yine daireye ilişkin olduğunu, devreden ... ile devralan davalı ... tarafından kooperatif yönetim kuruluna birlikte yazılan dilekçeden ve bu dilekçe sonrasında davalı ... tarafından tek taraflı olarak yine yönetim kuruluna hitaben yazılan "devir işleminin sadece C Blok 4 nolu daire ile ilgili olduğu ve kooperatifin malı olan dükkan, bodrum ve arsada hiçbir hakkı olmadığına" dair
 ifadesini içeren beyan dilekçesi ile sabit olduğunu, yapılan işlem ve daire ile üyeliğin devir işlemi ilgili kooperatif yönetim kurulu tarafından 31.05.2005 tarihli karar ile onandığını, aradan geçen süreçte müteveffanın 2018 yılı içerisinde vefat ettiğini ve kooperatif de 2019 yılı başlarında 3194 sayılı yasanın geçici 16. maddesiyle getirtilen imkandan yararlanarak dava konusu dükkanın da bulunduğu ana yapının tamamı için önce Yapı Kayıt Belgesi ve ardından kat mülkiyeti tapusunun alındığını, davalının, tapu tarihine kadar C-Blok 4 nolu daire dışında hiçbir hak iddia etmediğini, ancak davalının kat mülkiyet tapuları çıktıktan sonra yazılı/sözlü verdiği sözlere/taahhütlere uymadığını, başkaca kişilerin bodrum kattaki dava konusu dükkanın 1/24 hissesini gerçek hak sahiplerine devir ve temlik ettiği halde 09.12.2019 tarihinde kendi üzerine aldığı dava konusu dükkandaki 1/24 hissesini halen dahi müvekkillerine hisseleri oranında devir ve temlik etmediğini beyanla, davanın kabulünü, İstanbul ili,.....
@@ -120,6 +132,8 @@ Daha önce karar verilemeyen hâllerde mahkeme, ilk duruşmada dava şartları v
 
 ## İstanbul BAM 45. HD 2025/1342 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183951000)
+
 Davalı vekili tarafından sunulan cevap dilekçesinde özetle; davacının kooperatife borcu bulunduğunu, borcunu ödemesi için kendisine 2 haklı ihtar çekildiğini, 2 haklı ihtara rağmen borcunu ödememesi nedeniyle yönetim kurulu kararı ile ihraç edildiğini, davanın 3 aylık hak düşürücü süre içinde açılmadığını, bu nedenlerle yasal dayanağı bulunmayan davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -136,6 +150,8 @@ Manevi tazminatın 12 aralık 1995 tarihinden itibaren işleyecek yasal faizi il
 Davalı vekilinin istinaf başvurusunun KABULÜ ile Bakırköy 5. Asliye Ticaret Mahkemesinin 2023/735 E. 2024/548 K. Sayılı 22/05/2024 tarihli kararının KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE …
 
 ## İzmir BAM 11. HD 2025/1106 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158526300)
 
 Davacı vekili 31.05.2023 tarihli ıslah dilekçesi ile davayı tam olarak ıslah ettiklerini belirterek, HMK'nın 180. maddesi kapsamında davalı ... Kooperatifi'nde bulunan 80 hattan hangisinin davacıya ait olduğunun tespitine, bu hattın davacıya ait olduğunun tespiti ile kooperatif ortaklığının tesciline, minibüs hattının davacı adına tahsis işlemi yapılamaması halinde minibüs hattının dava değerindeki değerinin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalılardan tahsiline karar verilmesini talep etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2021/312 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/650232800)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilin davalı kooperatifin üyesi ve 30 nolu dairenin sahibi olduğunu, davalı kooperatifin 2007 yılı içerisinde, 2007 yılı sonuna doğru inşaatları bitirdiğini ve dairelerin üyelerine teslim ettiklerini, müvekkilinin dairesini başka bir kooperatif üyesinden üyelik hakkını devralmak suretiyle satım ve teslim aldığını, halen dairede müvekkilinin abisiyle birlikte oturduğunu, 2013 yılında kooperatifin üyelerine tapuları teslim ve tescil ettirmeye başladığını, tescil için gönderilen listede müvekkilinin adının da bulunduğunu, müvekkilinin tüm yükümlülüklerini yerine getirdiğini, 30/05/2009 tarihli yönetim kurulu üyelerinin imzaladığı belgeleri ile tüm borcun ödendiğinin yer aldığını, daha sonra doğacak aidat borçları ile ilgili de 5.000-TL avans ödemesi yaptığını, ancak müvekkiline tapu verilmediğini, kooperatif tarafından aidat borcu bulunduğunun bildirildiğini, noter kanalıyla aidat borcu bulunmadığını ve avans ödemesi yapıldığının da bildirilmesine rağmen tapu devrinin yapılmadığını belirterek İstanbul İli Başakşehir İlçesi...Nolu Parselde bulunan oturum nolu bağımsız bölümün tapu kaydının müvekkil adına tescilinin olmadığı taktirde şimdilik
 100.000,00-TL tazminatın davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -59,6 +61,8 @@ kooperatif hazirun listesinde 75 ortak bulunduğunun tespit edildiğini rapor et
 
 ## İstanbul BAM 45. HD 2021/232 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643672900)
+
 Bilirkişi raporu: Düzenlenen keşif sonucunda İnşaat müh, Mali müşavir ve kooperatif bilirkişi tarafından düzenlenen heyet raporunda özetle; tasfiye halinde kooperatifin 2008-2015 tarihleri arasındaki üye kayıt defterlerinin incelenmesinde ..., ... ve ... isimleri tespit edilemediği, Genel Kurul Hazirun Cetvellerinin incelenmesinde de dava konusu daire ile ilgili ..., ... ve ... isimleri tespit edilemediği, davaya konu taşınmazın rayiç değerinin dava tarihi itibariyle 380.000,00 TL, 02.10.2002 (2.devir tarihi itibariyle ) 60.000,00 TL ve 28.02.2000 (1.devir tarihi itibariyle) 40.000,00 TL olduğu, dava dışı ...'ün kooperatif ortaklığına dair belge bulunmasa, bir an için üye olduğu kabul edilse dahi davaya konu bağımsız bölümün ona tahsis edildiğine dair herhangi bir belge bulunmadığı, aksine kooperatif kayıtlarından bu bölümün ...'a tahsis edildiğinin anlaşıldığı, iş bu nedenle bu ortağın davaya dahil edilmesi gerektiği, ayrıca eski ortak ...den devir yoluyla mı yoksa satış yoluyla mı alındığı husunun davacı tarafça açıklığa kavuşturulması gerektiği tespitinde bulunulmuştur. Mahkemece taşınmazın bilirkişi heyetince belirlenen değeri üzerinden davacı taraf Harçlar Kanunun 30 .
 Maddesinin yollamasıyla HMK 150 . Maddesi uyarınca süre verilmiş ve dava değeri 380.000 TL üzerinden hesaplanan harcın ikmal edilmesiyle yargılamaya devam olunmuştur. İTSM mahkemeye gönderdiği 02.11.2015 tarihli yazı ekinde 1290-4 sicil numaralı S.S.Özgürtepe.... Koop. İle ... sicil numaralı Pınarkule.... Birliğinin tasfiye halinde olduğu belirtilmekle öncelikle bu konu üzerinde durulmalıdır. Taraf ehliyeti, 6100 sayılı HMK'nun 50. maddesinde açıkça düzenlenmiş olup, bir davada taraf olabilme yeteneğini ifade eder. Taraf ehliyeti, medeni (maddi) hukuktaki TMK'nun 8. maddesinde düzenlenen medeni haklardan yararlanma (hâk) ehliyetinin usul hukukunda büründüğü şekil olarak anlaşılmalıdır. Davalının gerçek kişi ise sağ olması, tüzel kişi ise tüzel kişiliğinin bulunması taraf ehliyetiyle ilgili olup 6100 sayılı HMK'nun 114/1-d maddesi gereğince dava şartlarındandır. Dava şartlarının varlığının yargılamanın her aşamasında aranması gerekir.
 
@@ -70,6 +74,8 @@ Ancak pay devrinin alacağın temliki yolu ile yapılması, temlikin de BK'nun 1
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalı ve davacı tarafın istinaf başvurusunun KABULÜNE,2-Bakırköy 4. Asliye Ticaret Mahkemesi'nin, 2015/686 Esas, 2018/134 Karar ve 07/02/2018 tarihli kararının HMK'nun 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2021/191 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632113900)
 
 İLK DERECE MAHKEMESİ KARARI:İlk derece mahkemesince; bilirkişi raporu ve tüm dosya kapsamına nazaran, şerefiye bedelinin tespitine ilişkin teknik raporun davacıya tebliğ edildiğinin ispatlanamadığı gerekçesi ile davanın KABULÜ İLE, 28.436,65 TL şerefiye bedelinin dava tarihinden itibaren değişen oranlarda avans faizi ile birlikte davalıdan tahsili ile davacıya ödenmesine karar verilmiştir.
 
@@ -92,6 +98,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Kocaeli 1. Asliye Tica
 
 ## İstanbul BAM 45. HD 2021/151 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643863800)
+
 Dava, davalı kooperatifin 24/05/2015 tarihinde yapılan 2014 hesap yılı olağan genel kurul toplantısında alınan kararların iptali istemine ilişkindir.
 
 …
@@ -111,6 +119,8 @@ Ancak ilk derece mahkemesince, 24/05/2015 tarihli genel kurul toplantısında al
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1.b.2 bendi gereğince KISMEN KABULÜ ile Bakırköy 5. Asliye Ticaret Mahkemesinin 2015/624 E. 2017/1190 K. sayılı 20/12/2017 tarihli kararının KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE …
 
 ## İstanbul BAM 45. HD 2021/54 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631714500)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " davalının 22/05/2008 tarih ve 56 nolu Yönetim Kurulu Kararı ile kooperatif üyeliğine kabul edildiği, ... nolu dairenin tapusunun davalıya verildiği, kooperatif kayıtlarında davalının üyeliğini 3.şahsa devrettiğine dair herhangi bilgi veya belgenin bulunmadığı, ancak davalı tarafça dosyaya sunulan 02/05/2011 tarih ve 33 numaralı Yönetim Kurulu Kararında "üyelerimizden ...'un üyelik hakkının ...'e devrine oy birliği ile karar verilmiştir" ifadesinin bulunduğu, uyuşmazlığın verilmiş olan bu yönetim kurulu kararının kooperatif kayıtlarına işlenmemesinden kaynaklandığının anlaşıldığı, buna göre kooperatif kayıtlarının gereği gibi düzenlenmemiş olmasından davalının sorumlu tutulamayacağı kanaati ile 02/05/2011 tarihinde üyeliğini yönetim kurulu kararı ile 3.bir şahsa devrettiği anlaşılan ve o tarihe kadar kooperatife borcu bulunmayan davalıya karşı açılmış olan davanın reddine " karar verilmiştir.
 
@@ -132,6 +142,8 @@ Kooperatif kanununda üyeliğin tahsis edilen taşınmazdan ayrı olarak devredi
 MUHALEFET ŞERHİ Mahkemece, her ne kadar kooperatif kayıtlarının gereği gibi düzenlenmemiş olmasından davalının sorumlu tutulamayacağı kanaati ile 02/05/2011 tarihinde üyeliğini yönetim kurulu kararı ile 3.bir şahsa devrettiği anlaşılan ve o tarihe kadar kooperatife borcu bulunmayan davalıya karşı açılmış olan davanın reddine karar verilmiş ise de ortaklık payının devri ile birlikte ortağa intikal eden taşınmazın da üyeliğin devredildiği üçüncü şahsa devredilip devredilmediği araştırılma yapılmamış …
 
 ## İstanbul BAM 45. HD 2021/38 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631730600)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece '' davanın kısmen kabulü ile icra takip dosyasına davalı tarafından yapılan itirazın kısmen iptaline, takibin 13.143 -TL asıl alacak, 8.425,38-TL işlemiş faiz olmak üzere toplam 21.568,38-TL alacak üzerinden devamına, bu miktarın içerisindeki asıl alacak olan 13.143-TL'ye takip tarihinden itibaren aylık %1,5 oranından başlamak ve yasal faiz oranının %100'ünü aşmamak üzere temerrüt faizi uygulanmasına,hükmolunan asıl alacak miktarı( 13.143-TL) genel kurul kararları uyarınca belirlenmiş olduğundan likit kabul edilmekle asıl alacağın takdiren %20'si tutarı 2.628,60-TL davacı kooperatif yararına icra inkar tazminatına hükmedilmesine, davacının fazla isteminin reddine, davacının takipte kötü niyetli olduğu kanıtlamadığından davalı tarafın kötü niyet tazminat talebinin reddine " karar verilmiştir.
 

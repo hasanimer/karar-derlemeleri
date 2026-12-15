@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2011/14107 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033397000)
+
 Davacı vekili, müvekkilinin Hollanda’da çalıştığını, birikimlerini değerlendirmek için davalının Nazilli Şubesi’ne iki ayrı hesap açtırarak toplam 150.000 Euro yatırdığını, 12.09.2006 tarihinde müvekkilinin Karşıyaka Şubesine başvurarak anılan hesaplarından para çekmek istediğini, böyle bir paranın olmadığının söylendiğini, davalı Nazilli Şubesi’ne başvurduğunda paranın 140.000 Euro’luk kısmının 07.03.2006 tarihinde kendisinin çekmiş olduğu faks talimatı ile Hollanda SNS Bank’ın 922677352 numaralı hesabına aktarıldığının söylendiğini, faksın incelemesinde müvekkilinin boşandığı eski eşinden olma kızı Nuray tarafından gönderildiğini, annesinin banka hesap cüzdanlarını ve pasaport bilgilerini alarak kullanan ve sahte imza atan kızı tarafından çekildiğini anladığını, yapılan araştırmada kızının müvekkiline duyduğu öfkeyle yaptığını kabul ettiğinin ve parayı harcadığının ortaya çıktığını, müvekkilinin zarara uğradığını, davalının sözleşmeye aykırı davrandığını ileri sürerek, 140.000 Euronun tahsiline karar verilmesin talep ve dava etmiştir.
 
 Davalı vekili, davacının telefonla talimatı üzerine işlemlerin yapıldığını, müvekkiline kusur izafe edilemeyeceğini, havaleyi ödeyen bankanın ...adına ödeme yaptığının, adın uzun açılımının yazılmadığını, doğum tarihinin 1971 olduğunun tespit edildiğini, faks talimatında lehtar ... olarak gösterildiğini, hesaptaki imza ile talimattaki imzanın benzer olduğunu savunarak, davanın reddini istemiştir.
@@ -39,11 +41,15 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle taraf vekillerinin
 
 ## Yargıtay 14. HD 2011/10508 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760383400)
+
 Öte yandan, hakimin özel ve teknik bilgiyi gerektiren konularda HUMK’nun 275.maddesinden yararlanarak bilirkişi oy ve görüşüne başvurması gerekir ise de, mahkeme hükmü salt bilirkişi raporuna gönderme yapılmak suretiyle kurulamaz.Söz konusu karar, özellikle HUMK’nun 388.maddesinin 3.fıkrasındaki nitelikleri taşımayan sözde gerekçeli bir karar olduğu gibi, yasanın 389.maddesine uygun bir hüküm de kurulmamıştır. Bu sebeple kararın bozulması gerekmiştir.
 
 SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 11. HD 2011/10323 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031529100)
 
 Davacı vekili, davalının, müvekkiline dâhili su basması rizikolarına karşı sigortalı işyerinin bulunduğu binanın maliki olduğunu, tuvalette bulunan spiral borunun patlaması sonucu sızan suların aynı zamanda davalının kiracısı olan sigortalı işyerinde hasara neden olduğunu, hasar bedelinin müvekkili tarafından sigortalısına ödendiğini ileri sürerek, ıslah ile artırılmış olarak 3.900,00 TL’nin temerrüt faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
 
@@ -64,6 +70,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 17. HD 2011/9440 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793364200)
+
 Davacı vekili, müvekkiline ait aracın davalı şirkete kasko sigorta poliçesi ile sigortalı olduğunu, aracın tek taraflı kazada ağır hasar gördüğünü, hasar bedelinin sigorta şirketi tarafından ödenmediğini belirterek 40.050 TL. tazminatın ticari faizi ile davalıdan tahsilini talep etmiştir.
 
 Davalı vekili, davacıya ait araç sürücüsünün alkollü olması nedeniyle kazanın meydana geldiğini, hasarın kasko sigortası teminatı kapsamında olmadığını belirterek davanın reddini savunmuştur.
@@ -82,6 +90,8 @@ SONUÇ; Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 7. HD 2011/7974 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110381300)
+
 Mahkemece davanın reddine karar verilmiş ise de, kusur yönünden yapılan araştırma ve soruşturma hüküm vermeye yeterli olmadığı gibi varılan sonuç da davanın niteliğine, bilirkişi konusundaki yasal düzenlemeye uygun düşmemiştir.
 
 …
@@ -96,6 +106,8 @@ SONUÇ :Yukarıda (1) ve (2) numaralı bentlerde açıklanan nedenle kararın da
 
 ## Yargıtay 15. HD 2011/7775 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765502000)
+
 Özel ve teknik bilgiyi gerektirdiğinden uyuşmazlığın bilirkişi kurulundan rapor alınmak suretiyle çözüme kavuşturulacağı açıktır. İki inşaat mühendisi ve bir mali müşavirden oluşan bilirkişi kurulundan bir asıl ve iki kez ek rapor alınmışsa da alınan raporlar eksik ve yetersizdir. Bilirkişi raporlarında; sözleşme konusu iş ve hizmetlerden hangilerinin yapıldığı, hangilerinin yapılmadığı, yapılan iş ve hizmetlerin hangilerinin idarece onaylandığı, hangilerinin onaylanmadığı, onaylanmayan iş ve hizmetlerden işverenin yararlanıp yararlanmadığı tartışılmamış, yapılan işler ile verilen danışmanlık hizmeti BK'nın 360. maddesi çerçevesinde değerlendirilmemiştir.
 
 O halde mahkemece yapılacak iş; konunun uzmanlarından oluşturulacak yeni bir bilirkişi kurulundan alınacak raporla sözleşme konusu işlerden hangilerinin davalı ve birleşen dosyada davacı uzman ekip tarafından gerçekleştirildiğini, gerçekleştirilen işlerin hangilerinin idarece onaylandığını, hangilerinin onaylanmadığını, onaylanmamasında uzman ekibin kusurlu bulunup bulunmadığını, sözleşme konusu işlerden hangilerinin dava dışı ikinci yüklenicilere yaptırıldığını, davacı ve birleşen dosyada davalı işverenin ya da işveren adına dava dışı ikinci yüklenicilerin davalı ve birleşen dosyada davacı uzma ekip tarafından yapılan iş ve hizmetlerden yararlanıp yararlanmadığını belirlemek, yapılan iş ve hizmetlerin BK'nın 360. maddesi çerçevesinde değerlendirilerek kullanılan seçimlik hak doğrultusunda işin kesin hesabını çıkarmak, yani onaylanan iş ve hizmetlerin bedelini sözleşme fiyatlarıyla, onaylanmayan iş ve hizmetlerin ise yalnızca yararlanılan kısmının bedelini sözleşme fiyatlarıyla hesaplamak, varılan sonuca göre asıl ve birleşen davayı sonuçlandırmaktan ibarettir.
@@ -104,6 +116,8 @@ Mahkemece eksik incelemeyle ve yetersiz rapor dayanak alınarak yazılı şekild
 SONUÇ: Yukarıda açıklanan nedenlerle kararın davalı ve birleşen dosyada davacı ... Uluslararası Müh. Hiz. AŞ. yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2011/6928 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812620000)
 
 Mahkemece, şirketlerin borca batık olduğu, davacı şirket yetkilisi ...’ın 500.000 TL Bayhan Isı Sistemleri AŞ.’ye, 1.500 TL Bayhan Doğalgaz Malz.AŞ.’ye ödeme yaptığı, şahsi taşınmazını Bank Asya AŞ.’nin şirketten alacağının teminatı olarak ipotek ettiği, bu şekilde bilirkişi heyetinin 25/02/2010 tarihli raporunda belirtilen tereddütlerin giderildiği, 641.079 TL nakdi sermaye ödemesi yapıldığı, Barter Sözleşmesi ile 1.673,500 TL borç ödeme sözleşmesi yapıldığı belirtilerek her iki şirketin iflasının bir yıl süreyle ertelenmesine karar verilmiş, hüküm müdahiller HSBC Bank, Vakıfbak, Türkiye Kalkınma Bankası, Meksan Metal AŞ. ve Coşkunöz Radyatör Şti.vekili tarafından temyiz edilmiştir.
 
@@ -120,11 +134,15 @@ SONUÇ : Yukarıda (1) numaralı bentte açıklanan nedenle müdahiller vekiller
 
 ## Yargıtay 19. HD 2011/6927 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/812619000)
+
 Hâkimin bilirkişi yerine geçerek olayı çözmesi usule uygun düşmez ise de hâkimin hüküm kurmak için yeterli özel ve teknik bilgi ihtiyacı mevcut bilirkişi raporları ve dosya içeriği ile giderilmişse, somut olayın tüm özellikleri gözetilerek uygun sonuç dairesinde bir karar verilmesine engel bulunmamaktadır. Bu durumda dosya içeriğinden anlaşılan ve yukarıda özetlenen özel ve teknik bilgiler ile mantık kurallarına ve özellikle iflâs erteleme kurumunun mahiyetinden kaynaklanan ilkelere göre her iki şirketin iyileştirme projesinin ciddi ve inandırıcı olduğunun kabulü mümkün olmadığı halde, soyut varsayımlar ve yorumlara dayalı bilirkişi görüşüne itibar edilerek yazılı şekilde karar verilmesi usul ve yasaya aykırıdır.
 
 SONUÇ : Yukarıda (1) numaralı bentte açıklanan nedenle müdahiller vekillerinin sair temyiz itirazlarının REDDİNE oyçokluğuyla, (2) numaralı bentte açıklanan nedenle müdahiller vekillerinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA oybirliğiyle …
 
 ## Yargıtay 11. HD 2011/5610 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023419500)
 
 Davacı vekili, davalının, müvekkili ile yapılan sözleşmeye aykırı şekilde müvekkilinin alt yapı sistemlerini kullanmak suretiyle internet üzerinden telefon görüşmesi hizmeti verdiğini, bu hizmet nedeniyle davacının zarara uğradığını ileri sürerek, davalının mülkiyeti davacıya ait olan telekomünikasyon alt yapısına müdahalesinin men’ine, muarazanın giderilmesine ve 37.961,26 TL’nın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -142,6 +160,8 @@ SONUÇ : Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin
 
 ## Yargıtay 17. HD 2011/5519 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792688200)
+
 Davacı vekili,müvekkiline ait aracın davalı şirkete kasko sigorta poliçesi ile sigortalı olduğunu, aracın meydana gelen kazada ağır hasar gördüğünü,sigorta şirketinin araç değerini 16.830 TL. ödediğini ancak araç değerinin sigorta poliçesinde 26517 TL. gösterildiğini, eksik ödenen 10.543 TL. tazminatın tahsili için yapılan icra takibine davalının itiraz ettiğini belirterek itirazın iptaline, takibin devamına, %40 icra inkar tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili, davacıya ait aracın rayiç değerinin 20.000 TL. olduğunu, 3.620 TL. sovtaj bedelinin mahsup edilerek kalan miktarın sigortalıya ödendiğini belirterek davanın reddini savunmuştur.
@@ -158,6 +178,8 @@ SONUÇ; Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı vekilinin t�
 
 ## Yargıtay 7. HD 2011/4032 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108253100)
+
 Mahkemece davanın kısmen kabulüne karar verilmiş ise de, varılan sonuç davanın niteliğine, bilirkişi konusundaki yasal düzenlemeye uygun düşmemiştir.
 
 …
@@ -171,6 +193,8 @@ Hal böyle olunca, ilk raporla ikinci rapor arasındaki tarafların kusur oranı
 SONUÇ :Yukarıda (1) ve (2) numaralı bentlerde açıklanan nedenlerle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2011/2843 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/691011300)
 
 Davacı vekili, müvekkilinin, davalıların dava dışı Halk Bankası'ndan aldığı kredilere kefil olduğunu, kredi borcunun ödenmemesi sebebiyle kefil sıfatıyla icra takibi sırasında ödediği borcun tahsili amacıyla icra takibine başlandığını, takibin haksız olarak itiraz nedeniyle durduğunu ileri sürerek, itirazın iptaline ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -190,6 +214,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı ... vekil
 
 ## Yargıtay 15. HD 2011/2570 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765528800)
+
 …
 
 davacı vekilince 12.10.2009 havale tarihli dilekçe ile itirazlar ileri sürülmesine rağmen mahkemece çözümü özel veya teknik bir bilgiyi gerektiren çekişme hakkında davalı karşı davacı yanın itirazlarını karşılayacak şekilde ek rapor alınmadan ve neden ek rapor alınmasına gerek görülmediği de izah edilmeden sonuca gidilmiştir.
@@ -202,6 +228,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulüyle hükm
 
 ## Yargıtay 15. HD 2011/2417 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/765268500)
+
 Yanlar arasında yapılan taşeron sözleşmesi kapsamında, davacı taşeron ve davalı yüklenici şirket temsilcilerinin imzalarını taşıyan 30.05.2003 tarihli “avans”, 20.06.2003 tarihli “1 nolu” ve 22.09.2003 tarihli “2 nolu” hakediş raporları düzenlenmiş olup, bu raporlar dava dosyasına ibraz edilmiştir. Bu hakediş raporlarının da, idare ile yüklenici arasında düzenlenen ara ve kesin hakediş raporları ile birlikte değerlendirilmesi gerekir.
 
 HUMK'nın 275. maddesi uyarınca, mahkeme çözümü özel ve teknik bilgiyi gerektiren hallerde, bilirkişinin oy ve görüşünün alınmasına karar verir. Aynı Yasa'nın 283. maddesine göre de, hakim bilirkişi raporunda noksan veya müphem gördüğü hususların tamamlanması veya açıklanması, tarafların rapora itirazları var ise bu itirazların cevaplanması için bilirkişi veya bilirkişilerden ek rapor alınmasına karar verebilir. Bundan sonra rapor veya ek raporun hüküm kurmaya elverişli bulunmaması halinde ayrı bir bilirkişi veya bilirkişi heyetinden rapor alınması gerekir. Bilirkişi raporlarının da gerekli açıklamaları taşıması ve Yargıtay denetimine elverişli olması lazımdır.
@@ -213,6 +241,8 @@ O halde, gerçeğin daha iyi ortaya çıkması açısından, davalı yüklenici 
 SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davalı yüklenici şirket vekilinin tüm, davacı taşeron şirket vekilinin sair temyiz itirazlarının reddine, 2. ve 3. bentte açıklanan nedenlerle kararın temyiz eden davacı taşeron şirket yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2011/2397 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016505800)
 
 Davacı vekili, müvekkili tarafından nakliyat emtia abonman sigorta poliçesi ile sigortalanan Dalan Kimya Endüstri AŞ’ ye ait sabun emtiasının Türkiye’den Mısır’a deniz yoluyla taşınması sırasında, taşımayı yapan davalıların sorumluluğu altındaki Teklivka isimli geminin Mısır’da batması sonucu emtianın zayi olduğunu, riziko değeri 50.422,35 YTL'nin sigorta ettirene ödendiğini ileri sürerek, bu meblağın davalılardan rücuan tahsilini talep ve dava etmiştir.
 
@@ -232,6 +262,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin 
 
 ## Yargıtay 7. HD 2011/1986 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107503500)
+
 Mahkemece makine mühendisinden alınan bilirkişi raporunda, aracın üretiminden kaynaklanan ayıplı mal niteliğinde olduğu belirtilmiş, mahkemece ilk rapora itibar edilmemiş, ikinci rapor alınması için ara karar verilmiş, ancak bu ara karardan vazgeçilerek daha önce itibar edilmeyen ilk bilirkişi raporu esas alınıp hüküm oluşturulmuştur.
 
 Davaya konu olayda aracın ayıplı olup olmadığının tespitin özel ve teknik bilgiyi gerektiren bir konu olduğu kuşkusuzdur. Bilirkişi incelemesi yaptırılmasına karar verilmiş olması bu hususun mahkemenin de kabulünde olduğunu göstermektedir. Bilirkişi raporunu yetersiz bulan mahkeme hakiminin yeni bir bilirkişi kurulundan rapor almaksızın, daha önce itibar edilmeyen bilirkişi raporunu esas alarak karar vermesi yasal olarak mümkün değildir.
@@ -241,6 +273,8 @@ Davaya konu olayda aracın ayıplı olup olmadığının tespitin özel ve tekni
 SONUÇ :Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ... Türk Otomobil Fabrikası A.Ş.'nin sair temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenle kararın davalı ... Türk Otomobil Fabrikası A.Ş. yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2011/928 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/791711200)
 
 Davacı vekili, davalıların işleteni, sürücüsü ve Zorunlu Mali Sorumluluk Sigortacısı olduğu aracın müvekkiline çarparak yaralanmasına neden olduğunu, davacının uzun süre tedavi gördüğünü tedavi giderlerini kendisinin ödediğini, belirterek fazlaya ilişkin hakları saklı kalmak üzere 12.000 TL. maddi 3.000 TL. manevi tazminatın kaza tarihinden işleyecek faizi ile davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 

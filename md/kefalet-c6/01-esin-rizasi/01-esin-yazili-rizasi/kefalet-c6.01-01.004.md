@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2024/816 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046548800)
+
 Davalı vekili cevap dilekçesinde özetle; zaman aşımı süresinin dolduğunu, icra müdürlüğünün yetkisine itiraz edildiğini, görevli ve yetkili Mahkemenin Akyurt Asliye Hukuk Mahkemesi olduğunu, davacının müvekkilinin borcunun hangi sözleşmeden kaynaklandığını açıkça belirtmediğini, davacının kefalet sözleşmelerinin vekaleten tüm taleplerine rağmen bir örneğini vermediğini, banka alacağının ipotek ile teminat altına alınmış olduğunu, teminat altına alınan alacağın tahsili için ipoteğin paraya çevrilmesi gerektiğini, alınan kefaletin yasanın emredici hükümlerine aykırı olmakla yok hükmünde olduğunu, müvekkilince el yazısı ile hangi miktara kefil olduğunun yazılmadığını, eşinin rızasının bulunmadığını, davacının kötüniyetli olduğunu belirterek davanın reddine, asıl alacağın %20'sinden az olmamak üzere kötüniyet tazminatına hükmedilmesini istemiştir.
 
 …
@@ -48,6 +50,8 @@ Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İstanbul BAM 44. HD 2024/736 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020579300)
+
 Dava, faktoring sözleşmesinden kaynaklanan alacağın tahsilini sağlamak amacıyla yapılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -66,6 +70,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun �
 Kefalette eş rızası TBK'nın...... maddesi gereğince geçerlilik şekli olup, itiraz sebeplerindendir. Bu hususun mahkemece re'sen nazara alınarak araştırma yapılması, taraflardan bu yöndeki bilgi ve belgelerin sorularak uyuşmazlığın aydınlatılması gerekir. Nitekim dava dilekçesindeki delil listesinde alacağa ilişkin tüm banka kayıtlarına da dayanıldığı açık olup, eş rızası belgesi sözleşmenin eki ve banka kayıtlarının dayanak belgelerindendir. . .. eş rızası yönünde herhangi bir araştırma yapılmadığı gibi davacı yana eksik olan eş rızası belgesini sunması için herhangi bir süre de verilmiş değildir. Dolayısıyla da mahkemece araştırılmayan ve istinaf dilekçesi ekinde fotokopisi sunulan davalılardan . ...... yönelik eş rızası belgesi için bu davalıya meşruhatlı isticvap davetiyesi çıkartılarak anılan fotokopi belgeye karşı diyeceklerinin sorulması ve sonucuna göre değerlendirme yapılarak karar verilmesi gerektiğinden davacı banka vekilinin istinaf itirazının bu yönden kabulü ile HMK'nın 353/1-a.(6) maddesi gereğince kararın kaldırılarak gerekli tahkikat işlemlerinin yapılması için dosyanın iadesi gerekmiştir.
 
 ## Ankara BAM 21. HD 2024/305 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009146100)
 
 Davacı vekili dava dilekçesinde özetle; davacı bankanın ... Şubesi ile davalı asıl borçlu ... Ltd.
 
@@ -87,6 +93,8 @@ sonrasında da sorumluluklarının aynen devam ettiğine dair taahhütnameyi imz
 Noterliğinden 28/11/2019 tarihli 30013 yevmiye numaralı ihtarname keşide edildiği, ihtarnamede belirtilen miktarın 7 gün içerisinde ödenmesi isteğinde bulunulduğu, ihtarnamenin asıl borçlu şirkete 29/11/2019 tarihinde, davalı kefillere 29/11/2019 tarihinde tebliğ edildiği, ihtarnamede verilen 7 günün eklenmesi ile temerrüdün 07/12/2019 tarihinde oluştuğu, bilirkişi raporunun dosya kapsamı, sözleşme ve hesap ekstreleri ve sunulan tüm belgeler itibariyle denetime ve hüküm kurmaya elverişli olduğu, fiilen uygulanan akdi faiz oranının yıllık %30 olup, sözleşmenin 10. maddesinde en yüksek cari faiz oranının 2 katı olarak temerrüt faizinin uygulanacağı belirtilmiş ise de; takip tarihinde %48 oranı talep edilmiş olup, taleple bağlı kalınması gerektiği, yıllık %30 akdi faiz, yıllık %48 temerrüt faiz oranı esas alınarak yapılan hesaplamada borcun 491.394,53 TL asıl alacak, 25.596,55 TL işlemiş faiz, 1.279,82 TL BSMV olmak üzere toplam 518.270,90 TL olduğu anlaşılmakla ilk derece mahkemesince davalıların takip konusu borçtan sorumlu olduklarının kabulünde bir isabetsizlik görülmemiştir.
 
 ## Gaziantep BAM 11. HD 2024/157 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998431100)
 
 Dairemizce yapılan inceleme sonucunda; dosyadaki belgelere, kararın dayandığı delillere, duruşma sürecini yansıtan tutanaklara ve gerekçe içeriğine, sözleşmenin 8. maddesine göre fiilen % 60 uygulanan temerrüt faizi oranının ispatlanamayıp ortalama %42,75 oranına göre faizin belirlenmesine, reddi miras beyanlarına göre bir kısım davalılar yönünden davanın reddine karar verilmesine, ............... tarihine nazaran kefillerin tacir veya şirket ortağı olmalarına rağmen eş rızası aranacağına davalılardan ... vekilince 13/04/2021 tarihinde dosyaya vekalet ibraz etmesine ve buna göre karşı vekalet ücreti verilmesine göre; mahkemece taraflar arasındaki uyuşmazlığın somut olayın özelliklerine uygun olarak belirlendiği, yargılamanın HMK'da belirtilen usullere uygun olarak yürütüldüğü, taraflarca gösterilen hükme etki edecek delillerin usulüne uygun olarak toplandığı, delillerin takdirinde ve yasa kurallarının olaya uygulanmasında bir isabetsizlik görülmediği, kararda kamu düzenine aykırı herhangi bir husus bulunmadığı, kararın usul ve esas yönünden hukuka uygun olduğu anlaşıldığından davacı vekilinin istinaf başvurusunun esastan reddine karar vermek gerekmiştir.
 
@@ -113,6 +121,8 @@ Davacı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İzmir BAM 20. HD 2023/1883 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975335000)
+
 Davacı vekili dava dilekçesinde özetle; davalı şirket ile müvekkili banka arasında davaya konu genel kredi sözleşmeleri imzalandığını, davalı gerçek kişilerin sözleşmede müşterek borçlu ve müteselsil kefil sıfatıyla yer aldıklarını, davalı şirkete kullandırılan kredi borcunun ödenmemesi üzerine hesabın kat edilerek davalılara ihtarnamenin tebliğ edildiğini, ihtarnameye rağmen ödeme yapılmaması üzerine icra takibine geçildiğini, alacağın sözleşmeye dayanmakta olup sözleşmede temerrüt halinde uygulanacak faiz oranının ne şekilde hesaplanacağının belirlendiğini, talep edilen faiz ve oranının kredi sözleşmesi ile banka uygulamasına uygun olduğunu, kredi garanti fonu teminatlı olarak kullandırılan kredilere ilişkin tahsilatın tazmin edilen kefalet oranında kuruma aktarılacağını, tahsilat yükümlülüğünün müvekkili bankada olduğunu bildirmiş itirazın iptali ile takibin devamına, davalıların icra inkar tazminatı ile sorumlu tutulmalarına karar verilmesini talep etmiştir.
 
 …
@@ -136,6 +146,8 @@ Diğer taraftan dosya kapsamına göre davacının yapmış olduğu işlemler y�
 Davacı vekili ve davalılar vekilinin İzmir 7. Asliye Ticaret Mahkemesi'nin 17/02/2021 tarihli 2019/858 Esas ve 2021/156 Karar sayılı kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Trabzon BAM 4. HD 2023/1616 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153967500)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilince Trabzon İcra Müdürlüğünün 2020/13390 Esas sayılı dosyasında davalılar aleyhine ipoteğin paraya çevrilmesi yoluyla icra takibi başlatıldığını, söz konusu takibin davalıların haksız ve kötü niyetli itirazı uyarınca durduğunu ileri sürerek icra takibine vaki itirazın iptali ile takibin devamına, davalılar aleyhine icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -165,6 +177,8 @@ O halde, hukuki ehliyetsizlik itiraz mahiyetinde olup her zaman ileri sürülebi
 
 ## İzmir BAM 11. HD 2023/1506 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/965988600)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davanın kısmen kabulü ile, İzmir 9.
 
 …
@@ -182,6 +196,8 @@ Davacı banka ile dava dışı ... Şti. arasında 20/12/2013 tarihli 50.000.00-
 Davalıların istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2023/1413 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985057100)
 
 …
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Bursa BAM 13. HD 2023/1714 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/943431400)
+
 Davalı Quick Sigorta A.Ş vekili cevap dilekçesinde; taraflardan ...'ın Sigorta A.Ş.'den(adı geçen sigorta şirketi,sigortalısı ve araç sürücüsü dahil) kanuna ve sözleşmeye dayanan hiçbir isim ve nam altında alacağının kalmadığı, (MANEVİ TAZMİNAT HARİÇ OLMAK ÜZERE)17.06.2019 tarihinde meydana gelen trafik kazasına ilişkin 02.02.2019-02.02.2020 vadeli ... ayılı Karayolları Zorunlu Mali Mesuliyet Sigorta Poliçesinden anlaşılan tutarın ödenmesi ile iş bu kaza ile ilgili sürekli kısmi iş göremezlik, sürekli tam iş göremezlik, geçici iş göremezlik, sürekli bakıcı gideri, geçici bakıcı gideri, tedavi gideri, ilaç gideri, yol gideri(maddi tazminat)alacağı talebinde bulunmayacağı hususunda tarafların anlaştıklarını, yapılan bu ödeme ile müvekkil şirketin sorumluluğunun sona erdiğini, yapılan ödeme ile davanın reddine karar verilmesini talep etmiştir.
 
 Mahkemece; davacılar ile davalı Sigorta Şirketinin, 6325 sayılı HUAK çerçevesinde ihtiyari arabuluculuk sürecine başvurdukları, arabulucu tarafından arabuluculuğun temel ilkeleri, süreci son tutanak ve mali yönden sonuçları hakkında bilgilendirildikleri anlaşılan tazminat miktarlarının açıkça belirtildiği ve anlaşma tutanağının davacının vekili tarafından imzalandığı anlaşılmaktadır. Bilindiği üzere arabuluculuk anlaşma tutanakları sahteliği ispatlanıncaya kadar ilam niteliğinde belgelerdir.
@@ -49,6 +51,8 @@ Davacı vekilinin istinaf talebinin KABULÜ ile Balıkerisir Asliye Ticaret Mahk
 
 ## İstanbul BAM 13. HD 2023/998 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905964200)
+
 Kararda "davacının duruşmada dinlenmesi sonucunda mahkememizce söz konusu belge içeriğini anlayabilecek durumda olduğunun değerlendirildiği, dava dilekçesi ekinde sunulu vekaletname örneğinde de tercüman bulunmadığı, tercüman bulunmaksızın resmi işlemlerde imza attığı" ifadelerinin kullanıldığını, bu ifadelerle arabuluculuk tutanağının içeriğini göz önünde bulundurmadan davacının bu tutanağı anlayabilecek düzeyde olduğuna kanaat getirdiğini, bunun yanında davacı vekili olarak iddialarının davacının vekaletname tanzim tarihi ya da duruşma gününde değil, tutanağın düzenlendiği tarihte tutanağı anlayacak düzeyde Türkçe bilmediğine yönelik olduğunu, bu bakımdan müvekkilinin Türkçe bildiğini kabul anlamına gelmemekle birlikte vekaletname tanzim tarihi olan 19/01/2021 ve davacının duruşmada dinlendiği 22/02/2022 tarihleri ile tutanağın düzenlendiği tarih olan 26/11/2019 yılları arasındaki iki yıllık süreçte Türkiye'de yaşayan davacının dil becerilerini geliştirmesinin hayatın olağan akışının gereği olduğunu, yukarıda anlatılan sebeplerle yanlış değerlendirmeler sonucunda hukuka aykırı olarak verilen Yerel mahkeme kararının bozulması gerektiğini;
 Arabuluculuk sözleşmeleri hakkında Borçlar Kanunu hükümlerinin uygulandığını, nitelik olarak arabuluculuk tutanağının bir sözleşme olduğunun bilinmesi gerektiğini, arabuluculuk tutanağı düzenlenirken, hukukta belirlenen genel geçer sözleşme hükümlerinin göz önünde bulundurulması gerektiğini, Borçlar Kanunu md. 1-26-27, arabuluculuk tutanağının sınırlarını belirlemede temel teşkil etttiğini, Arabuluculuk tutanağının geçerli sayılması için: Arabuluculuk görüşmelerinin muhakkak taraflardan bağımsız bir yerde veya adliye içinde arabuluculuk görüşmelerine ayrılmış odalarda yapılması, arabulucunun açılış ve kapanış konuşmalarını yapması, taraflara bir avukat ya da 3. kişiden fikir alabileceğini bildirmesi, Arabuluculuk Tarifesine aykırı ücret kararlaştırılması ve kanuna aykırı tavır - tutum olmaması, arabuluculuk son tutanağının hazırlanması ve imzalanmasının mutlaka arabulucunun gözetiminde olması, arabuluculuk görüşmelerinin hangi şekilde yapıldığının tutanakta belirtilmesi gerektiğini;
 
@@ -65,6 +69,8 @@ anlaşıldığını, yetersiz ve anadili Türkçe olmayan birisi için tercüman
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2021/1275 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694099200)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre ; kazanın oluşumunda sigortalı araç sürücüsünün %100 oranında asli ve tam kusurlu olduğu, kaza sebebiyle davacı aracının onarımının ekonomik olmayacak şekilde hasarlandığı, işbu nedenle davacı aracında 20.000,00 TL hasar bedeli zarar oluştuğu, oluşan işbu zararın ise ZMSS Poliçesi limiti ve kapsamı dahilinde kaldığı gerekçesiyle, davanın kabulü ile 20.000,00 TL maddi tazminatın dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.
 

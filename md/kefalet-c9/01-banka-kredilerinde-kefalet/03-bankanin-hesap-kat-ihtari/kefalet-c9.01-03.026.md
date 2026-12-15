@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2024/536 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011934300)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili ile davalı ... arasında imzalanan genel kredi ve kredi kartı sözleşmesi gereği açılan kredi hesabı uyarınca borçluya ticari hesap açıldığını, kredi kullandırıldığını ve kredi kartı teslim edildiğini, borçlunun her ay bildirilen meblağı sözleşme hükümlerine aykırı davranarak ödememesi sonucu kredi hesapları ve kartları kapatıldığını, diğer davalının da kredi sözleşmelerini müteselsil kefil sıfatıyla imzalamak suretiyle borcun sorumluluğunu üstelendiğini, 28/11/2019 tarihi itibariyle 130.693,93.TL'ye ulaşan alacağının ödenmesi için borçlulara ihtarname ve hesap özeti gönderildiğini, tanınan süre zarfından ödeme yapılmadığını, borcun ödenmemesi üzerine borçlu hakkında ... ....
 
 …
@@ -49,6 +51,8 @@ Kabule göre de, mahkemece dayanak kredi sözleşmesinin kefillerin sorumluluğu
 
 ## İstanbul BAM 12. HD 2024/524 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017768200)
+
 …
 
 :Dava genel kredi sözleşmesinden kaynaklanan alacağın davalılardan tahsiline ilişkindir. 17.07.2018 tarihli kat ihtarı ile ihtar tarihi itibariyle 5.006.026,77-TL olarak kat edildiği (3.999.989,44-TL Anapara+1.005.971,24-TL Faiz ve BSMV) ve ihtarname tarihinden itibaren %42,08 faiz oranı (Genel Kredi Sözleşmesi 43.18 maddesinde belirlenen temerrüt faiz oranı ) ile işleyecek faiziyle birlikte ödenmesi ihtar edilmiştir. Bilirkişi raporunda belirtildiği üzere hesap kat tarihindeki asıl alacak tutarı aynen kat ihtarında talep edilen tutar üzerinden hesaplanmıştır. Bu nedenle asıl alacağın eksik hesaplandığına ilişkin istinaf nedeni yerinde değildir.Bilirkişi raporunda:
@@ -64,6 +68,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 12. HD 2024/484 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028063200)
+
 Bankanın talep ettiği oranda temerrüt faizi işletilebilmesi için Merkez Bankasına bildirilen değil, fiilen uygulanan akdi faiz oranlarının belgelenmesi gerekmektedir. Bankalar tarafından TCMB'ye uygulanacağı bildirilen en yüksek faiz oranları temerrüt faizi belirlenmesine esas alınmamaktadır (Yargıtay 11.HD'nin 2020/8317 Esas, 2022/3418 Karar sayılı ve 26.04.2022 tarihli ilamı ). Davacı banka tarafından davalıya kullandırılan ticari kredide faiz oranı % 18,80 olarak belirlenmiş olup % 50 fazlası 28,20 oranında tekabül etmektedir. Davacı banka tarafından daha yüksek bir oranda kredi kullandırıldığına dair bir belge sunulmamıştır. Bu durumda taksitli ticari krediden kaynaklanan alacak için % 28,20 oranında faiz uygulanması gerekmektedir. Bu nedenle davacı bankanın % 35 oranındaki faiz talebi yerinde değildir. Hükme esas alınan bilirkişi raporunda ise farklı türde olan KMH ve kredi kartı faiz oranları üzerinden temerrüt faizi taksitli krediden kaynaklanan alacak için de % 33,12 olarak belirlemiş ise de davalıların aleyhlerine olan bu durum nedeniyle istinaf başvurusu bulunmadığından bu husus dikkate alınmamıştır.
 Bilindiği üzere kredi kartı işlemlerinde uygulanacak azami faiz oranları hakkındaki tebliğ (2006/1) RG nin 2 Nisan 2006 tarih ve 26127 sayılı nüshasında yayınlanarak yürürlüğe girmiş ve kredi kartı işlemlerinde uygulanacak azami faiz oranları Merkez Bankası tarafından belirlenmeye başlamış, 25.5.2013 tarih ve 28657 sayılı RG de yayınlanan 2013/8 sayılı tebliğ ile KMH kredilerinde uygulanacak azami akdi ve gecikme faizi oranları kredi kartlarına uygulanan akdi ve gecikme faizi oranlarını geçemeyeceği düzenlenmiştir. Yine 3.8.2013 tarihli 28727 sayılı RG de yayınlanan 2013/10 sayılı tebliğ ile 2006/1 sayılı tebliğin 3.maddesinden sonra 3/A maddesi eklenerek "Kurumsal kredi kartı işlemlerinde uygulanacak azami faiz oranları hakkında tebliğin 3.madde hükümleri uygulanır." denilmiştir. Buna göre kurumsal kredi kartı dahil olmak üzere, KMH kredileri de 2006/1 sayılı tebliğ hükümlerine tabi tutulmuştur.
 
@@ -75,6 +81,8 @@ Diğer taraftan davacı bankanın 04/04/2018 kat tarihi itibariyle 139.372,98-TL
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun HMK'nin 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/481 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011763700)
 
 Bu husus kamu düzenine ilişkin olup, HMK'nun 355 maddesi uyarınca istinaf incelemesinde re'sen nazara alınmak durumundadır.Davacı tarafça, davaya konu icra takibi ile; ... nolu kredi kartından kaynaklı toplam: 25.205, 83 TL., 426-... nolu tek hesaptan kaynaklı toplam: 22.056, 75 TL. Olmak üzere toplam 47.262,58 TL.
 Alacağın tahsili talebiyle ilamsız icra takibi başlatıldığı, takip talebinde ek kart borçlusunun kendisine ait ek kart harcamalarından ve ferilerinden sorumlu olduğunun belirtildiği, davacı vekili dava dilekçesinde delil olarak kredi hesabı sözleşmesine dayandığı ve dava dilekçesinin ekinde kredi kartı sözleşmesi, davacı bankanın kendisi tarafından asıl borçlu şirkete çektiği kat ihtarını delil olarak eklediği halde kat ihtarının tebliğine ilişkin tebliğ parçası, kredi borçlarına ilişkin tüm hesap ekstrelerinin, takibe konu tek hesap alacağının dayanağı bankacılık sözleşmesi ve ek kredi kartına ilişkin delillerinin ibraz edilmediği, mahkemece, bu belgelerin istenmesi için ilgili banka şubesine müzekkere yazılmadığı, mahkemece alınan bilirkişi raporunda davacı banka ile davalı asıl borçlu şirket arasında 23/02/2017 tarihinde düzenlenen ... sözleşme numaralı ''Bankacılık Hizmetleri Sözleşmesi '' ve 29/032017 tarihli GKS.
@@ -89,6 +97,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı ... istinaf başvurusunun 6
 
 ## İstanbul BAM 16. HD 2024/479 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010814500)
+
 DELİLLER: İstanbul Anadolu ... İcra Müdürlüğünün ... Esas Sayılı icra dosyasının incelemesinde; davacı/alacaklı tarafından davalı/borçlular aleyhine 21.011,68- TL asıl alacak, 4.779,66- TL işlemiş faiz ve 102,88-TL BSMV olmak üzere toplam 25.894,22- TL borcun ödenmesi amacıyla 21/01/2020 tarihinde icra takibi başlatıldığı, takip konusu alacağın ... ve ... numaralı kredi kartlarından kaynaklandığının belirtildiği, ödeme emrinin borçlulara usulüne uygun şekilde tebliğ edildiği, borçluların ayrı ayrı ödeme emrine itiraz ettiği, süresinde yapılan itiraz sonucunda takibin durdurulmasına karar verildiği anlaşılmıştır. İlk derece mahkemesince Bankacı bilirkişi ... ve Borçlar Hukuku Konusunda Nitelikli Hesaplamalar Uzmanı bilirkişi ...'dan alınan 27/08/2021 tarihli bilirkişi raporunda; "Davacı banka ile davalı ... San. Ltd.
 Şti arasında 25.05.2016 tarihinde davalılardan ...'in kefalet imzasının bulunduğu 100.000.00 TL limitli, 05.07.2018 tarihinde davalılardan ...'ın kefalet imzasının bulunduğu 100.000.00 TL limitli olmak üzere iki adet Genel Kredi Sözleşmesinin imzalandığı, düzenlenen Genel Kredi Sözleşmesi kapsamında kredi kartı kullanımının olduğu, dava konusu ... numaralı Kredi Kartının 2017/Kasım ayında 35.900,00-TL'lik alışveriş harcamasının yapıldığı, bu tarihten sonra kredi riskinin devam ettiği ve hiçbir dönemde kapatılmadığı, davalı şirket ile yeni sözleşmenin imzalandığı 2018/Temmuz ayında Kredi kartı borcunun 36.654,00-TL olduğu ve bu tarihten sonra kredi harcamasının olmadığı, aylık faizlerin ilavesi ve tahsilatlarla hesabın kat edildiği, en son ekstrenin 09.08.2019 son ödeme tarihli olup borç tutarının 19.857,80-TL olduğu, davacı tarafından kredi kartı borcunun ödenmemesi nedeniyle davalılardan ... Hizmetleri Ltd.
 Şti ve ...'a ihtarname keşide edildiği ancak davalılardan ...'e keşide edilmiş bir ihtarnamenin bulunmadığı, diğer davalılara yapılan 20.09.2019 tarihli ihtarnamenin 24.09.2019 tarihinde tebliğ edildiği, dava dilekçesinde bankanın 2 adet kredi kartından dolayı alacaklı olduğu belirtilmesine rağmen dava konusu alacağın sadece ... numaralı kredi kartından kaynaklandığı ve kart hamilinin ... olduğu, kredi kartı alacağının 2017 yılından beridir devam ettiği hiçbir zaman kapatılmadığı ancak 2018 Temmuz ayından itibaren hiçbir harcamanın olmadığı, Birden fazla Genel kredi sözleşmesi alınması durumunda borç kapatılmadığı ve kefilin kefaleten caydığını Alacaklıya bildirmediği sürece ilk kefilin sorumluluğunun da devam etmesi gerektiği; bu konuda dava dosyasına mübrez bir belge olmadığı için davalı ...’in sorumluluğunun devam ettiği, Davalı ...'e hesap kat ihtarnamesi keşide edilmediğinin anlaşıldığı, bu nedenle ... için temerrüdün takip tarihinden itibaren başladığı kanaatine varılarak buna göre hesaplamanın yapıldığı, Yapılan Hesaplamalarda ( Davalıların sorumlulukları birlikte değerlendirilerek); Davalılar ... San.Ltd.Şti. ve S... açısından Asıl Alacak Tutarının 19.389,49 TL;
@@ -100,6 +110,8 @@ Ancak davalı ...’in kefil olarak imzaladığı genel kredi sözleşmesindeki 
 H Ü K Ü M: Yukarıda açıklanan gerekçe ile: 1-6100 sayılı HMK.'nın 353/1-b-1 maddesi gereğince davalı asil ...'in yerinde görülmeyen istinaf isteminin ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2024/461 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037927100)
 
 …
 
@@ -115,6 +127,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle: Taraf vekillerinin istinaf başvurusu
 
 ## İstanbul BAM 12. HD 2024/459 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021983100)
+
 …
 
 : Dava, genel kredi sözleşmesinden kaynaklı alacağın davalı müteselsil kefillerden tahsili talebine ilişkindir. Davacı banka ile dava dışı asıl borçlu arasında düzenlenen 30.3.2012 tarihli genel kredi sözleşmesine davalıların müteselsil kefil olduğu, sözleşmede davalı müteselsil kefiller ... ve ...'nün kefalet imzalarının yanında kefalet limitlerinin yazılı olmadığı anlaşılmaktadır. Davaya konu genel kredi sözleşmesi 818 sayılı BK döneminde imzalandığından BK hükümlerine tabi olduğu, genel kredi sözleşmesinin kapak sayfasında kredi limiti 1.100.000-TL olarak açıkça yazılı bulunmaktadır. BK döneminde geçerli olan yerleşik yargı uygulamasına göre genel kredi sözleşmesinde kefalet limiti ayrıca gösterilmemiş olsa bile, sözleşmedeki kredi limitinin aynı zamanda kefalet limitini de içerdiği kabul edilmiştir. Müteselsil kefillerin tamamı aynı tarihte mütemerrit olmuşlardır.
@@ -126,6 +140,8 @@ Buna göre asıl alacağa işlemiş akdi faiz ve BSMV ilavesi ile temerrüt faiz
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne; İstanbul Anadolu 4. Asliye Ticaret Mahkemesi'nin 09/10/2019 Tarih 2017/837 Esas 2019/955 Karar sayılı kararın HMK.'nın 353(1)b-2 gereği KALDIRILMASINA; "Davanın kabulü ile …
 
 ## İstanbul BAM 12. HD 2024/450 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1032057100)
 
 …
 

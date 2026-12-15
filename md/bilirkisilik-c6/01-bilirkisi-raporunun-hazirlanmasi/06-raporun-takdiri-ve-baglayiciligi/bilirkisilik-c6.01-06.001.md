@@ -53,6 +53,8 @@ Temyize konu ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararın
 
 ## Danıştay 4. D. 2024/1923 E., 2025/1173 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159673200)
+
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 282. maddesinde ise; hakimin bilirkişinin oy ve görüşünü diğer delillerle birlikte serbestçe değerlendireceği hükmü yer aldığından, yukarıda yer verilen bilirkişi raporu kısmen hükme esas alınabilecek nitelikte görülmüş, her ne kadar rapor içeriğindeki tespitler Mahkemece dikkate alınmış olsa da, nihai 'sonuç' kısmının tereddüte mahal verecek nitelikte olması ve içeriğindeki tespitlerle çelişkili bulunması nedeniyle rapor, tüm yönleriyle ve diğer tüm delillerle birlikte "serbestçe" değerlendirilerek aşağıdaki kısımda ayrıntısına yer verilen biçimde gerekçe oluşturulduğu, öte yandan dosyadaki tüm delillerin birlikte incelenmesi sonucu ortaya çıkan sonuç durumun, hüküm vermeye elverişli ve yeterli olduğuna kanaat getirilerek, mevcut bilirkişi raporundan başka yeni veya ek bir bilirkişi raporu alınmasına da gerek görülmemiştir.
 
 …
@@ -60,6 +62,8 @@ Temyize konu ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararın
 Bu itibarla, söz konusu proje hakkında verilen dava konusu "ÇED Olumlu" kararı hukuka uygun olduğundan, Mahkeme kararının bozularak davanın reddine karar verilmesi gerektiği oyu ile çoğunluk kararına katılmıyorum.
 
 ## Danıştay 5. D. 2024/5210 E., 2024/13994 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173589900)
 
 Davacı tarafından; Adli Yargı Testinde yer alan 11 numaralı Ceza Hukuku sorusunun Türk Ceza Kanunu’nun emredici hükümlerine, doktrinde kesin olarak kabul edilen görüşlere, ÖSYM’nin Soruların Hazırlanması, Soru Havuzunun Oluşturulması ve Soruların Güvenliğinin Sağlanmasına İlişkin Yönetmeliğine açık bir şekilde aykırı olduğu; Bilirkişi Raporu içerisinde birbiriyle açık bir şekilde çelişen hukuki dayanaktan yoksun değerlendirmeler yapıldığı, sınava giren hiçbir aday tarafından öngörülmesine imkan bulunmayan varsayımsal ifadeler kullandığı, Kanun'un emredici hükümleri ile Rapor içerisinde açık bir şekilde belirtilip Bilirkişi tarafından da kabul edilen doktrinsel görüşlerin Rapor'un sonuç kısmında yok sayıldığı; Sınavın Ortak Alan Bilgisi Testinde yer alan 34., Genel Yetenek ve Genel Kültür Testinde yer alan 13., 15., 18., ve 24. soruların ise Soruların Hazırlanması, Soru Havuzunun Oluşturulması ve Soruların Güvenliğinin Sağlanmasına İlişkin Yönetmelik hükümlerine aykırı olduğu iddia edilmektedir.
 
@@ -79,6 +83,8 @@ Her ne kadar, davacı tarafından iptali istenen Adli Yargı Testi 11. sorusu ha
 
 ## Danıştay 13. D. 2024/1880 E., 2024/3482 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114564300)
+
 Davacı şirketin bir diğer maddi tazminat talebinin ise ihale için alındığı belirtilen ekipmanların muhafazasına ilişkin olduğu, bu hususa ilişkin olarak, ekipmanların 2017 yılına kadar davacı şirketin yetkilisi olan ...'e ait depoda muhafaza edildiği, bu nedenle ...'in 2013-2017 yılları arasında kira gelirinden mahrum kaldığı, dava dışı ...'in deposunu başka şahıslara kiralayamaması nedeniyle oluştuğu ileri sürülen zararla dava konusu ihalenin idarece iptali arasında doğrudan bir illiyet bağının kurulamayacağı, davacı şirket tarafından ...'e ya da Afyonkarahisar Belediyesine bir bedel ödendiğine ilişkin belgelerin ise dosyaya sunulamadığı, davalı idarece karşılanması gereken bir muhafaza bedelinin söz konusu olmadığı;
 
 …
@@ -94,6 +100,8 @@ Temyize konu Bölge İdare Mahkemesi kararının maddi tazminat isteminin kabul�
 
 ## Danıştay 4. D. 2024/840 E., 2024/3357 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085568800)
+
 İlk Derece Mahkemesi kararının özeti: İdare Mahkemesince verilen kararda;
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 282. maddesinde yer alan, "Hakim, bilirkişinin oy ve görüşünü diğer delillerle birlikte serbestçe değerlendirir." düzenlemesi uyarınca; sunulan bilirkişi raporunun hükme esas alınabilecek yeterlikte olmaması veya taraflarca yapılan itirazları karşılamaması halinde bilirkişilerden ek rapor istenilebileceği veya yeniden bilirkişi incelemesi yaptırılabileceği gibi; teknik bilgiye sahip bilirkişilerce ortaya konulan tespit ve veriler doğrultusunda resen bir sonuca varılabileceğinin kabulü gerektiği, bu çerçevede, dosyada yer alan bilgi ve belgelerin, Ziraat Mühendisi, Maden Mühendisi, Jeoloji Mühendisi, Harita Mühendisi ve Çevre Mühendisinden oluşan bilirkişi heyetine, mahallinde yaptırılan keşif ve bilirkişi incelemesi neticesinde hazırlanan 03/11/2023 tarihli Bilirkişi Raporuyla birlikte değerlendirilmesinden; her ne kadar bilirkişilerce, ÇED raporunda öngörülen önlemler alınıp ilgili devlet kurumları tarafından kontrol edilmesi durumunda yapılması planlanan krom zenginleştirme tesisinin faaliyete geçmesinin zeytin ağaçlarına zarar vermeyeceği ve tesisin faaliyete geçmesinin uygun olacağı yönünde kanaat bildirilmiş ise de;
 Zeytinciliğin Islahı Yabanilerinin Aşılattırılmasına Dair Yönetmelik ve dayanağı 3573 sayılı Kanun'da, zeytinlik sahaları içinde ve bu sahalara en az 3 kilometre mesafede zeytinyağı fabrikası hariç zeytinliklerin vegatatif ve generatif gelişmesine mani olacak kimyevi atık bırakan, toz ve duman çıkaran tesis yapılamayacağı yönünde amir hükümlere yer verildiği ve söz konusu hükümden müstesna tutulabilecek işletmeler ile bu işletmelerin yerine getirmesi gereken yükümlülüklerin düzenlendiği, yapılması planlanan uyuşmazlık konusu krom zenginleştirme tesisinin, zeytinlik sahalarına 320 metre ila 1050 metre mesafede bulunduğu, zeytin ağaçlarının vegatatif ve generatif gelişimi için risk oluşturacak şekilde toz yayılımına sebebiyet verebilecek neviden olduğu ve meri mevzuatta mesafe koşulunun istisnası olarak tahdidi olarak sayılan kamu yararının baskın olduğu faaliyetlerden olmadığı, dolayısıyla toz yayılımını önleyecek tedbirlerin ÇED raporunda öngörülmüş olmasının tek başına söz konusu faaliyetin zeytinlik sahalarına 3 kilometrelik mesafe içerisinde gerçekleştirilebileceği sonucunu doğurmadığı, bilirkişilerin rapora derç ettikleri bu yöndeki kanaatlerin hukuken itibar edilebilir
@@ -106,6 +114,8 @@ Temyize konu ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararın
 
 ## Danıştay 8. D. 2020/2035 E., 2024/2024 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072114200)
+
 DAVALI İDARELERİN SAVUNMALARI:
 
 …
@@ -113,6 +123,8 @@ DAVALI İDARELERİN SAVUNMALARI:
 Bununla birlikte; söz konusu raporda yapılan tespitlerin ve elde edilen verilerin, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 282. maddesi uyarınca hakim tarafından serbestçe değerlendirilerek hüküm kurulmasında hukuki bir engel bulunmamaktadır. Başka bir ifadeyle hakim, bilirkişi raporundaki görüşle bağlı değildir.
 
 ## Danıştay 4. D. 2024/696 E., 2024/1421 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059621100)
 
 KARŞI TARAFIN SAVUNMALARI:
 1- Davalı idare tarafından, Mahkemenin ısrar ederek karar vermesinin hukuka aykırı olmadığı, diğer taraftan, ÇED Yönetmeliğinin 8. maddesi kapsamında hazırlanan ÇED başvuru dosyasının 27/12/2017 tarihinde Bakanlığa sunulması sonrasında, ÇED Yönetmeliği'nin ilgili maddelerindeki sürecin işletildiği, bu kapsamda, süreç tamamlanıncaya kadar projeye ilişkin görüş, soru ve önerilerin değerlendirilmesi amacıyla gereken tüm ilanların usulüne uygun olarak yapıldığı, İnceleme ve Değerlendirme Komisyonu oluşturularak kurum görüşlerinin alındığı, halkın katılımı toplantısının yapıldığı, sonuç olarak, komisyon tarafından belirlenen özel format uyarınca hazırlanan ÇED raporunda, projenin gerek inşaat, gerekse işletme dönemine ilişkin çevresel etkilerinin kapsamlı olarak incelendiği, olumsuz etkilerinin giderilmesi için gereken önlemlerin belirlendiği, bunun modelleme çalışmalarıyla desteklendiği, yapılan hesaplamaların ve değerlendirmelerin yeterli düzeyde veri, bilgi ve belgeye dayandırıldığı gözetilerek dava konusu işlemle ÇED Olumlu kararı verildiği, ülkemizde enerji üretim kaynaklarının çeşitlendirilmesi, fosil yakıta bağımlılığın azaltılması, arz güvenliğinin artırılması için NGS'lerin
@@ -128,6 +140,8 @@ Temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararın
 
 ## Danıştay 6. D. 2022/5972 E., 2022/9027 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/861315600)
+
 25/11/2014 tarih ve 29186 sayılı Resmi Gazete'de yayımlanarak yürürlüğe giren ve dava konusu işlem tarihinde yürürlükte bulunan Çevresel Etki Değerlendirmesi Yönetmeliğinin 4. maddesinde; ''Çevresel etki değerlendirmesi olumlu kararı: Çevresel Etki Değerlendirmesi Raporu hakkında Komisyon tarafından yapılan değerlendirmeler dikkate alınarak, projenin çevre üzerindeki muhtemel olumsuz etkilerinin, alınacak önlemler sonucu ilgili mevzuat ve bilimsel esaslara göre kabul edilebilir düzeylerde olduğunun belirlenmesi üzerine projenin gerçekleşmesinde çevre açısından sakınca görülmediğini belirten Bakanlık kararını, ... ifade eder." olarak tanımlanmış, 6. maddesinin 1. fıkrasında ise; bu Yönetmelik kapsamındaki bir projeyi gerçekleştirmeyi planlayan gerçek veya tüzel kişiler; Çevresel Etki Değerlendirmesine tabi projeleri için; ÇED Başvuru Dosyasını, ÇED Raporunu, Seçme Eleme Kriterleri uygulanacak projeler için ise Proje Tanıtım Dosyasını, Bakanlıkça yeterlik verilmiş kurum/kuruluşlara hazırlatmak, ilgili makama sunulmasını sağlamak ve proje kapsamında verdikleri taahhütlere uymakla yükümlüdürler, kuralına yer verilmiştir.
 
 2577 sayılı İdari Yargılama Usulü Kanunu'nun 31. maddesinin atıf yaptığı Hukuk Usulü Muhakemeleri Kanunu yerine çıkarılan ve 01/10/2011 tarihinde yürürlüğe giren 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 282. maddesinde, "Hâkim, bilirkişinin oy ve görüşünü diğer delillerle birlikte serbestçe değerlendirir." hükmüne, aynı Kanun'un 281. maddesinin 2. fıkrasında ise; "Mahkeme, bilirkişi raporundaki eksiklik yahut belirsizliğin tamamlanması veya açıklığa kavuşturulmasını sağlamak için, bilirkişiden, yeni sorular düzenlemek suretiyle ek rapor alabileceği gibi, tayin edeceği duruşmada, sözlü olarak açıklamalarda bulunmasını da kendiliğinden isteyebilir", hükmüne yer verilmiştir.
@@ -137,6 +151,8 @@ Temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararın
 İdare Mahkemesi tarafından; yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen bilirkişi raporunda, jeoloji mühendisliği açısından yapılan incelemede ÇED raporunda verilen jeolojik ve jeoteknik bilgilerin, …-Nikel Kobalt Madencilik ve Tic. A.Ş.'ye ait Manisa Gördes Nikel-Kobalt İşletmesi Tesis alanı için 2009 yılında yapılmış olan jeolojik-jeoteknik etüt çalışmasından elde edilen saha ve laboratuvar verilerini içerdiği, dava konusunu oluşturan asit üretim tesisinin üzerinde yer alacağı lokasyon ve yakın çevresinin jeolojik ve jeoteknik açıdan detaylıca incelenmesi gerektiği, bu haliyle ÇED raporunda, ilgili alanda kurulması planlanan asit üretim tesisinin jeolojik ve jeoteknik açılardan uygunluğun değerlendirilebilmesi açısından yeterli veri bulunmadığı, bu nedenle ÇED raporunda verilen bilgilerin jeolojik olarak yetersiz olduğunun belirtilmesi üzerine, dava konusu işlemin iptaline karar verilmiştir.
 
 ## Danıştay 13. D. 2021/3820 E., 2021/3622 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789322100)
 
 Dava konusu kararın alınmasından önce davalı idare nezdinde yapılan incelemelerde birbiriyle çelişen iki rapor bulunması ve konunun hâkimlik bilgisi dışında teknik bilgiden de yararlanmayı gerektirmesi nedeniyle aynı konudaki Dairelerinin E:2019/3383 sayılı dosyasında bilirkişi incelemesi yaptırılmasına karar verildiği, bilirkişi görüşünün takdiri delil niteliğinde olduğu ve dosyadaki diğer delillerle birlikte yapılacak değerlendirme sonunda karar verilmesi gerektiği, bu bağlamda bilirkişi raporundaki açıklamalar çerçevesinde, her ne kadar 6362 sayılı Sermaye Piyasası Kanunu ve Tebliğ’de "finansal güçlük" kavramı tanımlanmamış ise de, TTK'nın 376. maddesinde yer alan "sermayenin kaybı, borca batık olma durumu" veya İcra ve İflas Kanunu'nda öngörülen "borçlarını vadesi geldiği hâlde ödeyemeyen veya vadesinde ödeyememe tehlikesi altında bulunan herhangi bir borçlunun konkordatoya başvurabileceği" kadar ağır hâllerin dışındaki hâlleri de içerecek şekilde anlaşılması gerektiği, dava konusu kararın alınmasından önce Tebliğ'deki muafiyet şartlarının gerçekleşip gerçekleşmediğinin tespiti açısından davalı idare nezdinde yaptırılan inceleme kapsamında düzenlenen 29/06/2018 tarihli Uzman
 Raporu ve 09/08/2018 tarihli Uzman Yazısında, devir tarihi itibarıyla kamuya açıklanmış en son dönem olan 2018 yılı birinci çeyrek bilanço verilerinin dikkate alındığı, henüz bu tarihteki bilanço verilerine yansımamış olsa da satış sözleşmesi hükümleri uyarınca 77.872.096,28 dolarlık ödemenin izleyen dönemde ...'in bilançolarına yansıyacağının ve böylece finansal durumunun daha da düzeleceğinin davalı idarece bilinmesi ve dikkate alınması gerektiği, zira bu hususa 29/06/2018 tarihli Uzman Raporunda değinildiği, bilirkişi incelemesi sonucunda düzenlenen raporlarda da açıkça belirtildiği üzere, ...'in likidite oranlarında çok ciddi bir sıkıntı görülmediği, Asit-Test ve Nakit Oranlarının 2015-2019 dönemi itibari ile yeterli olup şirketin ciddi bir nakit sıkıntısında olduğunun görülmediği, şirketin borç oranının 0,60 olmasının da önemli bir sıkıntıya işaret etmediği, BIST şirketlerin birçoğunda da benzer değerler olduğundan bu sebeple şirketin ileri derecede nakit sıkıntısı içinde olduğunu öne sürmenin mümkün olamayacağı, kârlılık oranları kapsamında ise şirketin ürünler ve hizmetler ile ilgili ana masrafları düşüldükten sonra elinde kalan toplam satış kazancının yüzdesini gösteren
@@ -150,6 +166,8 @@ Bu durumda, ...'in finansal güçlük içinde bulunduğunun ve sermaye yapısın
 … Bölge İdare Mahkemesi ... İdarî Dava Dairesi'nin … tarih ve E:…, K:… sayılı kararının, tazminat istemi hakkında karar verilmesine yer olmadığına ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 9. D. 1997/3926 E., 1998/452 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17501600)
 
 2577 sayılı yasanın 31. maddesinin atıf yaptığı Hukuk Usulü Muhakemeleri Kanununun 275. maddesine göre, bilirkişi incelemesine, dava ile ilgili olup, çözümü hakim tarafından bilinemiyen özel ve teknik bilginin gerekli olduğu hallerde başvurulacağı belirtilmiştir. Öte yandan hakimin delilleri serbestçe takdir edeceği yolundaki genel ilkeye paralel olarak anılan yasanın 286. maddesinde de, bilirkişi raporunun hakimi bağlamıyacağı hükmü yer almıştır. Buna göre, hakimin, bilirkişi raporunda yazılı olan bilgi ve açıklamalardan bu raporun sonucunun doğru olmadığını takdir edebilecek ölçüde bilgi sahibi olduğu ve konuyu bu bilgilerle çözümleyebileceği kanısına varabiliyorsa, yeni bir bilirkişi incelemesi yoluna gitmeden de, bilirkişi raporundaki sonucun aksine bir karar verebileceği kabul edilmelidir. Başka bir deyimle, yargıç bilirkişi raporunda varılan sonucu yeterli ve uygun görmemekle beraber, raporda yazılı olan özel ve teknik açıklamaların, kendisinde bu dava için başlangıçta eksik olan özel ve teknik bilgiyi sağladığı, yani bu bilgilere raporu okuduktan sonra sahip olduğu kanaatine ulaşırsa, yeni bir bilirkişi incelemesi yaptırmadan raporun aksine de karar verebilir.
 

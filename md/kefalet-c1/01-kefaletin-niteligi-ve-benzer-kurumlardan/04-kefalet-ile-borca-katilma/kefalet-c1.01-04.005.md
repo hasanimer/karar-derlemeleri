@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2020/1167 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/612879500)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; davacının icra takiplerindeki 16.446-TL ve 278.079- TL'nin toplanması neticesi 294.525- TL asıl alacağının bulunduğu, buna göre davacının işlemiş faiz ile birlikte 429.763- TL alacağının bulunduğu gerekçesiyle davanın kısmen kabulüne karar verilmiş iken, hükümde ise "429.763-TL üzerinden 294.525-TL'nin talepname koşullarıyla tahsil edilebilmesi için davalının itirazının iptaline" şeklinde karar verilmiştir.
 
 …
@@ -34,6 +36,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunu
 
 ## İstanbul BAM 13. HD 2020/819 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/591086400)
+
 Maddesi kapsamında tecditte alacaklı ve borçlunun değişmesinin olanaklı olduğu, bu sözleşmenin her zaman akdin taraflarını teşkil eden kimseler arasında yapılmasının gerekmediği, alacaklı ya da borçlunun da değişmesinin mümkün olması kapsamında davalı alacaklının bu yöndeki savunmasına itibar edilmediği, yenilenen borcun ödenmesi halinde borcun sona ereceğinin kararlaştırıldığı, bilirkişi raporunda söz konusu sözleşmenin borca katılma sözleşmesi olup TBK'nın 603. maddesi göndermesiyle kefalete ilişkin TBK'nın 583. maddesindeki şartların mevcut olmaması nedeniyle sözleşmenin kesin hükümsüz olduğu belirtilmiş olsa da söz konusu sözleşme yalnızca ...'ün kişisel teminatı kapsamında borca katılmasına ilişkin olsaydı aynı nitelikteki ve miktardaki borcu ...'ün de teminat sağlaması şeklinde olacağı, oysaki sözleşmede eski borcun yerine tamamen yeni bir borç şekli ve miktarı belirlendiği, ayrıca bu yeni belirlenen borca ...'ün de kişisel teminat sağladığı, yeni belirlenen borcun davacı tarafın sunduğu belgeler incelendiğinde tamamının ödendiğinin anlaşıldığı, böylece borcun ödendiği, borcun yenilenmesi sözleşmesiyle yeni belirlenen borcu ...'ün ödemesi karşısında davalının eski borçtan
 kaynaklanan çeklerden dolayı icra takibi başlatmasının mümkün olmadığı, kaldı ki bahsi geçen sözleşme borç yenilenme sözleşmesi olarak nitelendirilmese dahi söz konusu sözleşmede 1 nolu listede belirtilen çekler yerine 2 nolu listede ödeme listesinde belirtilen ödemelerin yapılması halinde borcun sona ereceği, aradaki farkın davalı alacaklının iskontosu olduğunun belirtilmesi ve ... tarafından da 2 nolu listede belirtilen ödemelerin tamamının vadelerle uyumlu şekilde davalıya yapılması karşısında 1 nolu listede belirtilen çeklerin davalı tarafından takibe koyulmasının dürüstlük kurallarına aykırı olduğu ve hakkın açıkça kötüye kullanılması kapsamında olduğu, zira bu durumda bile borcun sona erdiğinin kabul edilmesi gerektiği dikkate alınarak İstanbul Anadolu 5.
 
@@ -46,10 +50,14 @@ HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvuruların
 
 ## İstanbul BAM 15. HD 2020/535 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/581791400)
+
 Asliye Ticaret Mahkemesi'nin 2019/726 D.İş sayılı dosyasından "ödeme yasağı ve takibe konu edilemeyeceğine" dair tedbir kararı alındığını ileri sürerek fazlaya ilişkin talep ve dava haklarının saklı kalması kaydı ile, taraflar arasındaki 08.04.2019 tarihli sözleşme gereğince söz konusu çeklerin bedelsiz kaldığının tespiti ile bu çekler nedeniyle müvekkillerinin davalıya borçlu olmadıklarının tespitine karar verilmesini talep ve dava etmiştir.Davalı vekili, müvekkili tersane ile davacı donatan ... arasında ... gemisinin bakım ve onarımına ilişkin sözleşme imzalandığını, donatan şirketin talep ettiği bütün işlerin eksiksiz ve gecikmesiz bir şekilde tamamlanarak geminin donatana teslim e edildiğini, akabinde müvekkili şirket ile donatan arasında, 08.04.2019 tarihli "Borca Katılma ve İbra Sözleşmesi" imzalandığını, davacıların ibranamenin 2.4 no.lu maddesi gereğince bakiye borçların ödenmesi amaçlı keşide edilen ... seri nolu çeklerin bedelsiz kaldığını, müvekkilinin gemi onarımını tam ve eksiksiz bir şekilde ifa ettiğini, davacıların iddia ettiği hususların donatanın kendi sorumlulukları ve uhdesinde gerçekleşmediğini savunarak, davanın reddine karar verilmesini istemiştir.
 Mahkemece, menfi tespit davasının zorunlu ara buluculuğa tabi davalardan olduğu, davacının arabuluculuğa başvurmadan doğrudan dava açtığı gerekçesiyle davanın dava şartı yokluğu nedeni ile usulden reddine karar verilmiştir.Davacılar vekili istinaf dilekçesinde, yasada menfi tespit davalarının açılmasından önce arabuluculuğa başvuru zorunluluğu olduğuna ilişkin açık bir kanun hükmü bulunmadığını, menfi tespit davasının eda davası değil tespit davası niteliğinde olduğunu belirterek usul ve yasaya aykırı yerel mahkeme kararının kaldırılmasına karar verilmesini istemiştir.Taraflar arasındaki sözleşme, niteliğince BK'nın 355 (TBK'nın 470) ve devamı maddelerinde düzenlenen bir eser sözleşmesidir.
 
 ## İstanbul BAM 18. HD 2019/141 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/467236900)
 
 Davalı vekili ilk derece mahkemesindeki savunmasında özetle; davalının sadece kendisinin imzaladığı 05/06/2008 tarihli sözleşme ile bağlı olduğunu, davacı şirket ile dava dışı müteahhit arasında akdedilen 01/08/2011 tarihli sözleşmenin davalıyı bağlamayacağını, sözleşmenin kamu düzenine aykırı olması nedeniyle geçersiz olduğundan bu sözleşmeyle davalıdan talepte bulunamayacağını, davalının imzaladığı sözleşme kapsamında yapı denetim hizmeti bedelini 05/06/2008 tarihinde akdedilen sözleşme kapsamındaki alacağın 15 nolu bağımsız bölümün davacıya devri yoluyla ödenmiş bulunduğundan herhangi bir borcu bulunmadığından haksız davanın reddine karar verilmesini savunmuştur.
 

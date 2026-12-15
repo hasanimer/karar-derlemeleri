@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2025/1219 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156305700)
+
 Davacı vekili tarafından sunulan dava dilekçesinde özetle;
 Davalının müvekkili kooperatifin tahsis etmiş olduğu dairede ikamet ettiğini ve kooperatifin ... numaralı üyesi olduğunu, aidat ödeme yükümlülüğü devam ettiğini, davalının 01.09.2023 tarihine kadar ödemesi gereken aidat tutarının toplam 454.000,00-TL olduğunu, davalının 136.450,00-TL ödeme yaptığını ve halen 317.550,00-TL aidat borcu bulunduğunu, kooperatifin inşaatlarının devam ettiğini ve son bir blokun imalatlarının kaldığını, kooperatifin 28/06/2014 tarihli genel kurulun 8. maddesinde aidat ödemesini geciktiren üyelerin %5 gecikme faizi alınmasının kararlaştırıldığını, 2009-2014 yılları arasında faiz kararı olmaması nedeni ile bu dönemlere ilişkin borçlara kanuni faiz uygulandığını, 28/06/2014 yılından sonraki aidat borçlarına ise TBK'nun 120. maddesine uygun olarak yıllık %18 oranında faiz işletildiğini, davalının kooperatife 317.550,00-TL anapara ve 52.517,25-TL faiz olmak üzere toplam 370.067,25-TL borcu bulunduğundan bahisle fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 370.067,25-TL'nin tahsiline, davalının anapara borcu üzerinden %5'i geçmemek üzere kanuni faizin iki katı üzerinden işleyecek faizi ile tahsiline, yargılama giderlerinin davalı tarafa tahmiline
 karar verilmesini dava ve talep etmiştir.
@@ -37,6 +39,8 @@ Sayılı ilamında ''... Kaldı ki böyle bir hak talebi herkesin haklarını ku
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 12/03/2025 tarih ve 2024/221 E - 2025/243 K sayılı kararın KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2025/1200 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179746700)
 
 Davacılar vekili dava dilekçesinde özetle; Dava dışı S.S. ...
 
@@ -60,6 +64,8 @@ maddesi gereğince istinaf sebepleriyle sınırlı olarak yapılan inceleme sonu
 Usûl ve yasaya uygun İstanbul Anadolu 10. Asliye Ticaret Mahkemesi'nin 16/01/2025 tarih ve 2024/467 E., 2025/38 K. sayılı kararına karşı davalılar vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2025/1196 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183054600)
 
 Davalı vekili cevap dilekçesinde özetle; öncelikle davanın hukuki yarar dava şartı noksanlığı sebebiyle usulden reddi gerektiğini, Kooperatifi'nin 2016 yılına ait 21/10/2017 tarihli olağan genel kurul toplantısının 10.maddesinde ayrıca önceki tarihli muhtelif genel kurullarda alınan kararlarda Kooperatifler Kanununun 17/2.
 
@@ -88,6 +94,8 @@ H Ü K Ü M : Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin is
 
 ## Sakarya BAM 7. HD 2025/1076 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1153935300)
+
 Davalı vekilinin sunmuş olduğu cevap dilekçesinde özetle; davacının Kocaeli 1. Asliye Ticaret mahkemesi 2019/345 E 2020/523 K Sayılı dosyasında davacının dava dilekçesindeki talebi ve mahkemenin kararına bakıldığında görüleceği üzere davacının üyelik hakkını 2 yıllığına kiraladığını ancak sürenin sonunda kendisine teslim edilmediğinden üyeliğinin 2 yıllık sürenin sonundan itibaren adına tescilini talep ettiğini, davacının Kocaeli 3.
 
 …
@@ -106,6 +114,8 @@ Dosyanın incelemesinde; davacının, 06/05/2010 tarihli inançlı işlem sözle
 62.534,37-TL birikmiş aidat borcunun 7 gün içerisinde ödenmesi ödenmemesi halinde davacı hakkında yasal işlem başlatılacağı hususunun davacıya ihtar edildiği iddiasıyla ihtarda belirtilen miktar nispetinde davalıya borçlu olmadığının tespitine karar verilmesi amacıyla davacı tarafından eldeki davanın açıldığı, davalı tarafça davanın reddinin talep edildiği, ilk derece mahkemesince açılan davanın kısmen kabulüne karar verildiği, verilen karara karşı davacı vekilince istinaf kanun yoluna başvurulduğu anlaşılmıştır.
 
 ## İzmir BAM 17. HD 2025/973 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147883200)
 
 Davalı ... Sigorta A.Ş vekili cevap dilekçesinde özetle; Öncelikle yetki itirazında bulunduklarını, davanın yetkisiz ve görevsiz mahkemede açıldığı, görevli ve yetkili mahkemelerin İstanbul Anadolu Mahkemeleri olduğu, ayrıca davayı kabul anlamına gelmemek kaydıyla müvekkili sigorta şirketin sigortalısının kusuru oranında poliçe limiti ile sorumlu olduğu, ayrıca davacının kusurunun bulunup bulunmadığının tespit edilmesinin gerektiği, yine davacının sakatlığının bulunup bulunmadığı açısından Adli Tıp'tan rapor alınmasının gerektiğinden bahisle açılan davanın reddine karar verilmesini talep etmiştir.
 
@@ -144,6 +154,8 @@ sayılı kararının HMK'nın 353/1-a.6 maddesi gereğince kaldırılmasına …
 
 ## İstanbul BAM 44. HD 2025/614 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135190400)
+
 HMK'nın 355. Maddesi gereği, kamu düzenine aykırılık teşkil eden hususlar hariç tutularak, istinaf neden ve gerekçeleri ile sınırlı olmak üzere yapılan incelemede; Dava İİK'nın 72/1. maddesi uyarınca icra takibinden sonra açılan menfi tespit istemine ilişkindir. İstanbul 24. Asliye Hukuk Mahkemesi'nin 11/12/2019 tarih, 2019/290 esas ve 2019/388 karar sayılı görevsizlik kararı uyarınca dava dosyası yukarıda belirtilen esasa kaydedilmiştir. Davacı vekili , uyuşmazlık konusu senedin sahte olduğunu, kooperatife verilen imzalı yazının sahte senede dönüştürüldüğünü, beyanla 2018/10139 Esas sayılı dosyası nedeniyle borcunun olmadığının tespitini talep etmiştir. Menfi tespit davasında borçlu borcun varlığını inkar ediyorsa, kural olarak, hukukî ilişkinin varlığını ispat yükü davalı/alacaklıdadır ve alacaklı hukukî ilişkinin ( borcun ) varlığını kanıtlamak durumundadır. Kambiyo senetleri temel hukukî ilişkiden bağımsız bir nitelik taşır ve soyut bir borç ikrarı içerir. Bu kapsamda bono; ödeme vaadi niteliğinde bir kambiyo senedidir.
 Tüm hukuki işlemlerde olduğu gibi kambiyo ilişkisinin hukuken geçerli olarak doğduğunu kabul etmek için tarafların karşılıklı iradeleri ile meydana gelmiş olması şarttır. Senedin düzenlenmesinde iradenin oluşumu ve beyanı aşamasında , iradenin özgür bir biçimde oluşmadığı veya gerçek iradeye uygun şekilde açıklanmadığı yolundaki “borçlanma iradesinin bulunmaması , senedin sahte olması” iddiası her hamile (iyiniyetli olsa dahi) karşı ileri sürülebilen mutlak def’i olarak kabul edilmektedir. Somut olayda; İstanbul ... İcra Müdürlüğü’nün ... E. sayılı dosyasında borçlunun davacı, alacaklının davalı olduğu, 30/12/2014 düzenleme, 30/03/2015 ödeme tarihli 75.000,00 TL bedelli alacaklısı ... borçlusu ... olan senet dayanak yapılarak takibe geçildiği görülmektedir. İstanbul 17.
 
@@ -152,6 +164,8 @@ Tüm hukuki işlemlerde olduğu gibi kambiyo ilişkisinin hukuken geçerli olara
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Usûl ve yasaya uygun İstanbul 6. Asliye Ticaret Mahkemesi'nin 09/06/2022 tarih ve 2021/227 E. 2022/473 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 27. HD 2025/529 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143978900)
 
 Davalı vekili cevap ve karşı dava dilekçesinde özetle; taraflar arasında imzalanan sözleşme kapsamında tek parselde A, B, C, D ve E blokdan ibaret inşaatta A ve B bloklar yükleniciye, C, D ve E blokların kooperatife özgülendiğini, sözleşme hükümlerine göre yapılacak olan toplam kapalı inşaatın %51 hissesinin kooperatifin, %49 hissesinin de yüklenicinin olacağı, yüklenicinin kooperatife ait bağımsız bölümlerin iskan alınmış bir vaziyette teslim edeceğini kararlaştırıldığını, davacı yüklenicinin iskan ruhsatını almadığını, davacı yüklenicinin işbu davanın konusu olan B blok 1,9 ve 13 no'lu bağımsız bölümleri haricen 3. kişilere sattığını, taşınmazı satın alan 3. kişilerce müvekkili kooperatife karşı açılan tapu iptal ve tescil davalarının reddedilerek müvekkili lehine sonuçlandığını ve kesinleştiğini, davacı yüklenicinin davaya konu edilen B blok 13 no'lu dairenin kooperatif adına alınan tapu kaydının bu defa da iptali ile kendi adına tesciline karar verilmesi istemli açılan davanın yüklenicinin sözleşmeden kaynaklı edimlerini yerine getirmemesi nedeniyle davanın reddine karar verildiğini ayrıca yüklenicinin E blokun geç teslimi dolayısıyla müvekkili tarafından açılan tazminat
 davasında gecikme tazminatına mahkum edildiğini, davacı yüklenicinin belediyeye olan kanal katılım payı borcu ve muhtelif vergi borçları nedeniyle kooperatifin bütün daire tapuları üzerine şerh konulduğunu, üyelerin daire satışlarının uzun süre engellendiğini, bahse konu borçları müvekkili yapılandırarak yüklenici namına ödediğini, kooperatif genel kurulunda alınan kararla B blok 42 no'lu daire satılarak yüklenicinin borcuna mahsup edildiğini, taraflar arasında 26.07.2006 tarihinde F blok için "Ek Paylaşım Protokolü" yapılarak anılan blokta bulunan daireler için ayrı bir paylaşım planı ve yüklenicinin müvekkili kooperatife 62.000,00 USD vermesi kararlaştırılmışsa da, protokol noterde resen düzenleme şeklinde yapılmadığından geçersiz olup müvekkilinin protokol ile bağlı olmadığını, davacı yüklenicinin işbu dava açılana kadar tüm bloklar için iskan ruhsatı alamamasının, F blok için ise proje tadilatı yaparak kat irtifakı kuramamasının nedeninin müvekkilinin vekaletname vermemesi ya da iptal etmesi değil, paylaşımda kendisine bırakılan A ve B bloklarda fazla inşaat yapması, müvekkile ait C,D ve E bloklarında imara aykırılıklar bulunması, F blokun ise 3194 sayılı İmar Kanunu'nun 32.
@@ -204,6 +218,8 @@ Davalının istinaf başvuru talebinin KABULÜ ile; Konya.... Asliye Ticaret Mah
 
 ## Adana BAM 14. HD 2025/162 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1116684300)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin davalı olarak gösterilen kooperatifte sulama suyu abonesi olduğu, ... ili ... ilçesi ... Mahallesi 210 ada 2 parsel sayılı 44.792,03 m2 büyüklüğündeki taşınmazın hissedarı olduğu, taşınmaz diğer hissedarlar arasında taksim yapılmış ve müvekkili 18.000 m2 lik kısmını fiilen kullanmakta olduğu bu kısma yeni kaysı fidanları diktiği, müvekkiline bu kayısı fidanlarının dikimi esnasında kooperatif yönetimince su yetersizliğinden yazılı veya şifahi olarak bahsetmediklerini, ...
 
 …
@@ -211,6 +227,8 @@ Davacı vekili dava dilekçesinde özetle; müvekkilinin davalı olarak gösteri
 Tüm dosya kapsamı birlikte incelenmekle; bilirkişi raporu ile tespit edildiği üzere davacı tarafın sulama talep ettiği taşınmaz alanına ilişkin kooperatif üyeliğinin bulunmadığı ve yapılması gerektiğinin tespit edildiği, davacıya ait olup sulama yapılması talep edilen taşınmazın da davalı kooperatifin sulama sahası ve katkı payı ödenen alan dışında bulunduğunun tespit edildiği, taraflar arasında bulunan ana uyuşmazlığın davalının su kaynağına müdahale ederek davacının taşınmazlarını sulamasını engellediği noktasına dayandığı anlaşılmakla görevli mahkemenin asliye hukuk mahkemesi olduğu kanaati ile ... Asliye Hukuk Mahkemesinin yargı yeri olarak belirlenmesine karar verilerek aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 45. HD 2025/107 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112993000)
 
 Taraflar arasında bu miktar üzerinden kısmi sulh protokolü imzalayarak mahkemeye sunmuş mahkemece bu kısım yönünden verilen davanın konusuz kaldığı anlaşıldığından karar verilmesine yer olmadığına dair karara karşı bu kısım yönünden istinaf kanun yoluna başvurulmamıştır. Takipte talep edilen bakiye miktar yönünden İlk Derece Mahkemesince bilirkişi raporundaki hesaplamalar itibariyle davacının alacağının bulunmadığından bahisle verilen ret kararının denetime açık hesaplamalar içeren bilirkişi heyeti raporu ve kooperatifin usulüne uygun tutulan defterlerindeki kayıtlarının kendi aleyhine de delil olması da nedenleriyle isabetli olduğu kanaatine varışmıştır. Davacı vekilince istinaf başvurusunda davalının sunduğu çeşitli tarihlerdeki para makbuzlarının geçerli olmadığına yönelik istinaf sebebine ise kooperatifin usulüne uygun tutulan defterlerindeki kayıtlar itibariyle yapılan hesaplamalar dikkate alınarak hazırlanan bilirkişi raporuna göre hüküm tesis edilmiş olması nedeniyle itibar edilmemiştir. Davacının arabuluculuk ücreti yönünden istinaf sebebine yönelik yapılan incelemede; İlk Derece Mahkemesince arabuluculuk ücreti tamamen davacı üzerine bırakılmıştır.
 Taraflar arasındaki 30.08.2020 tarihli kısmi sulh protokolünün h. maddesi:"İş bu kısmi sulh protokolü kapsamında İstanbul Anadolu 12. Asliye Ticaret Mahkemesi 2019/788 esas sayılı dosyasına konu asıl alacağın 12.500 TL'si bakımından ..., FAİZ, İCRA-İNKAR TAZMİNATI İLE VEKALET ÜCRETİ (aşağıdaki avukattlık ücreti dışında) DAVA HARÇ VE DİĞER DAVA GİDERLERİ'Nİise ÖDEMEYECEKTİR. (J bendi hariç)" j. maddesi:"İş bu kısmi sulh protokolü kapsamında dava ve icra dosyasına konu asıl alacağın 12.500 TL'si bakımından iş bu protokolün imzalanmasından itibaren bir (1) hafta içerisinde davacı kooperatif vekili Avukat ...'ın .... Hesabına 1.000 TL avukatlık ücreti ödeyecektir." şeklindedir. Taraflar kısmi sulh protokolünde tüm yargılama giderlerini davalının ödemeyeceğini açıkça kararlaştırmış olmaları ve davanın diğer kısmının reddedilmesi dikkate alındığında İlk Derece Mahkemesince tüm arabuluculuk ücretinin davacı taraf üzerinde bırakılmasında herhangi bir isabetsizlik bulunmadığı anlaşılmıştır.

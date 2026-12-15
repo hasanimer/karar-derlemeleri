@@ -32,6 +32,8 @@ Davacı vekilinin istinaf talebinin HMK.'nun 353/1/b-1.maddesi gereğince ESASTA
 
 ## İstanbul BAM 13. HD 2022/261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733044900)
+
 Ek rapordan sonra, davacı şirket yetkilisi/yönetim kurulu başkanı ... imzalı tarihsiz dilekçe ile denkleştirme tazminatı, cezai şart ve haksız rekabet tazminatı olarak toplam 2.000.000-USD'nin tahsiline ilişkin HMK 107 maddesi uyarınca bedel artırım dilekçesi verilmiş ve 15/11/2018 tarihinde bu miktar üzerinden ıslah harcı yatırılmış olup, yargılama sırasında her bir tazminat kalemi için ne kadar talepte bulunulduğuna ilişkin dilekçe verilmesi hususunda süre verilmiş, davacı vekili 18/02/2019 tarihli dilekçesi ile; denkleştirme tazminat olarak 278.475,66-USD, cezai şart olarak 540.768,38-USD, haksız rekabet tazminatı olarak 1.180,81-USD olmak üzere toplam 2.000.000-USD'nin tazminine karar verilmesi talep ettiklerini beyan etmişler, ancak başlangıçta dava açılırken talep edilen 21.000-USD ile birlikte toplam talebin dilekçe kapsamında sadece 841.374,85-USD olduğu hesaplanmış olmakla, davacı vekiline bu konuda açıklama yapması için yeniden verilen sürede, yazılı açıklama yapılmamış, birden fazla verilen dilekçe ile ara karardan rücu talepleri dile getirilmiş, ancak 19/09/2019 tarihli celsede davacılar vekiline yapılan açıklama üzerine 18/02/2019 tarihli dilekçede sehven maddi hata
 sonucu haksız rekabete ilişkin taleplerinin yanlış bildirildiğini, taleplerinin 1.180.000,81-USD olduğunu beyan etmişler ve davada tüm taleplerinin 2.000.000-USD olduğunu bildirmişlerdir. Bu miktar üzeriden harcında tamamlanıp yatırıldığı anlaşılmaktadır. Dosyaya HMK 293 maddesi kapsamında, davacı vekili tarafından Prof. Dr. ... imzalı, davalı vekili tarafından Dr. Öğretim Üyesi ... - Dr. Öğretim Üyesi ... imzalı hukuki mütaala/Uzman görüşleri sunulmuş, mahkememizce taraflar arasındaki sözleşmenin tek satıcılık sözleşmesi olduğuna dair Prof. Dr. ... mütalaası benimsenmiştir.
 
@@ -44,12 +46,16 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacıların istinaf başvurusunun
 
 ## İstanbul BAM 3. HD 2022/169 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729148700)
+
 Her ne kadar davalı tarafça, teklif mektubu dışındaki fatura kalemleri yönünden onay verilmediği ve bunlar yönünden tamir/değişim zorunluluğunun isbatı gerektiği istinaf sebebi olarak ileri sürülmüş ise de, alınan uzman bilirkişi raporunda yapılan tamir,bakım ve parça değişimlerinin bu kapsamda yapıldığı, bedellerinin kadri marufunda olduğu tesbit ve beyan edilmiş olup,davacı tarafça yapılan bu kalem işlerin bedelinin vekaletsiz iş görme hükümleri uyarınca davalıdan talep hakkının bulunduğu kabul edilmiştir.Bu sebeple davalının asıl alacağa itirazı haksız olduğundan, asıl alacağa itirazın iptaline karar verilmesinde hata bulunmamaktadır.Ancak işlemiş faiz 614,38 TL olarak hesaplanmış olup,takipte istenen faiz 739,31 TL'dir.Davalı tarafın istinaf talebinin bu sebeple kabulü ile , HMK 353/1-b-2 maddesine göre , takipte istenen faiz yönünden kararın düzeltilmesi gerekmiştir.
 Davacı istinafının incelenmesi sonucunda ; likit alacağa itiraz haksız olmakla,bu talebin kabulü gerekirken reddine karar verilmesi hukuka aykırı olmakla,istinaf talebinin kabulüne ve HMK 353/1-b-2 maddesi uyarınca karar bu yönden düzeltilerek ,esas hakkında yeniden aşağıda yazılı olduğu şekilde karar verilmesi gerekmiştir.
 
 K A R A R: Yukarıda açıklanan nedenlerle; Tarafların istinaf taleplerinin kabulü ile,istinaf konusu karar HMK 353/1-b-2 maddesine göre kaldırılarak,yeniden esas hakkında: 1-Açılan davanın kısmen kabulüne, 2-Büyükçekmece ...İcra dairesinin ... esas sayılı dosyasında, davalının asıl alacağa yönelik itirazının iptaline …
 
 ## İzmir BAM 20. HD 2022/114 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724486100)
 
 Davacı vekili dava dilekçesinde özetle; 31/03/2016 tarihinde, davacıya ait ve dava dışı ...'ın sevk ve idaresinde bulunan ... plakalı aracın dava dışı ...'ın maliki ve sürücüsü olduğu ... plakalı araçların maddi hasarlı trafik kazasına karıştığını, kazanın meydana gelmesinde ... plakalı araç sürücüsü ...'ın "sola dönüş kurallarına uymamak ve şerit ihlali" kusurları nedeniyle asli kusurlu olduğunu, ... plakalı aracın davalılardan ... Sigorta A.Ş.'de ... no'lu poliçe ile KZMM sigortası olduğunu, diğer davalı ....'de ise ... no'lu poliçe ile İMM sigortasının olduğunu, davacıya ait araçta meydana gelen hasardan poliçe limitleri dahilinde sorumlu olduklarını, kaza sonrası davacıya ait araçtaki hasarın davalı ...
 
@@ -91,6 +97,8 @@ Dosya içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesinde dayan�
 
 ## Kayseri BAM 6. HD 2022/84 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720168000)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: Tekmil dosya mündericatı birlikte değerlendirildiğinde; "...
 
 …
@@ -103,6 +111,8 @@ gereken birçok daire bulunmakta ve bu amaçla inşaat faaliyetleri devam ettiğ
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 12/10/2021 tarih ve 2019/738 E - 2021/861 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 16. HD 2021/2005 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/707978800)
 
 İLK DERECE MAHKEMESİ KARARI; İstanbul 14. Asliye Ticaret Mahkemesi’nin 2012/326 Esas-2016/712 Karar sayılı kararıyla; "Asıl davanın reddine,-Birleşen davanın kabulü ile, toplam 6.237.124-TL nin (3.118.562-TL sinin ..., 3.118.562-TL si ... ait olmak üzere) 22.11.2011 tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak birleşen dosya davacısına verilmesine, -Sözleşme kapsamında ( İstanbul 01/02/08 tanzim tarihli, 1.875.000 USD tutarlı ve ...
 
@@ -127,10 +137,14 @@ HÜKÜM; Yukarıda açıklanan gerekçelerle; 1-Asıl davada davacı vekilinin i
 
 ## İstanbul BAM 3. HD 2021/1860 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/669628000)
+
 Davalı taraf ise bu sözleşmenin bir hisse satım sözleşmesi olduğunu ve hasılat payı ödemesinin de bu satış bedeline mahsuben yapılacak bir ödemeden ibaret bulunduğunu ileri sürmüşlerdir.Mahkemece, taraflar arasında yapılan Sözleşmeler'in yorumunda tereddüt oluşması nedeniyle bilirkişi incelemesi yaptırılması yönünde ara karar oluşturulmuş ise de; her iki tarafça bu konuda ayrı ayrı uzman görüşü (hukuki mütalaa) sunulması, sunulan uzman görüşlerini hazırlayan uzmanların köklü üniversitelerin hukuk fakültelerinde görev yapmış, kendi alanlarında bilimsel eserler vermiş öğretim üyeleri olmaları, uzman görüşlerinde taraflar arasındaki uyuşmazlıkların etraflıca tartışılarak değerlendirilmiş olması ve uzman görüşlerinin HMK'nın 293.md gereğince bilirkişi incelemesi değerinde takdiri delil niteliğinde olduğu gerekçesiyle bilirkişi incelemesi yaptırılmasına gerek görülmeyerek bu konudaki ara karardan dönülmüş olduğu, uyuşmazlığın çözümünde takdiri delil niteliğindeki anılan uzman görüşlerinden yararlanılmış olduğu, tarafların karşılıklı iddia ve savunmaları ile sundukları delillerin ve her iki tarafça sunulan Uzman Görüşlerinin (Hukuki Mütalaalar), uyuşmazlığın çözümü için yeterli kanaati
 oluşturduğu ve toplanacak yeni delilin oluşan kanaate göre sonuca etkili olmayacağı gerekçesiyle , dosya kapsamı ile yetinildiği ve tarafların yeni delil toplanılması, keşif ve bilirkişi incelemesi yaptırılması yönündeki istemlerinin yerinde görülmediği açıklanmıştır.Davacı tarafın ,eksik inceleme ile karar verilip verilmediğine ilişkin istinaf sebeplerinin değerlendirilmesi yönünden , öncelikli olarak taraflar arasındaki sözleşmelerin niteliğinin ve hukuki ilişkinin tesbit ve değerlendirilmesinin yapılması gereklidir.Mahkemece ,karar gerekçesinde tesbit ve kriterleri açıklanak suretiyle ,taraflar arasındaki sözleşmenin Şirket Hisse Satım (Devir) Sözleşmesi olduğu kabul edilmiş ve buna göre talepler ve sonuçları yönünden değerlendirme yapılmıştır.Taraflar arasında imzalanan sözleşmelerin/protokollerin incelenmesinde ;
 
 ## İstanbul BAM 40. HD 2021/1588 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/703085800)
 
 Dava, davalı sigorta şirketi tarafından kasko sigortasıyla teminat altına alınan aracın hasara uğramasından kaynaklı riziko bedelinin tahsili istemine ilişkindir.
 
@@ -146,6 +160,8 @@ Bununla birlikte, HMK'nın 273. maddesinde, bilirkişinin görevinin kapsam ve s
 KARAR:Yukarıda açıklanan gerekçe ile; 1-Davacı vekilinin istinaf başvurusunun kabulüne, 2-6100 sayılı Hukuk Muhakemeleri Kanununun 353/1-a/6. maddesi uyarınca ilk derece mahkemesi kararının kaldırılmasına …
 
 ## İstanbul BAM 43. HD 2021/1394 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/710665300)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Davacı taraf, davalıların sır saklama yükümlülüğüne aykırı hareket ettiklerinden bahisle maddi zararının giderilmesi ile manevi tazminat talep etmiş ise de; davacı taraf kendi eylem ve işlemleriyle vergi ve cezalara muhatap olduğu, tüm vergi ve vergi cezalarının mevzuat ve uluslararası anlaşma hükümlerine uygun olduğu, davacının vergisel ödevlerini yerine getirmeksizin vergi kayıp ve kaçağına neden olması sonucunda vergi ve cezalara muhatap kalmasında davalıların herhangi bir kusurunun ve haksız fiilinin bulunmadığı, davacının talepleri yönünden davalılara bir sorumluluk yüklenemeyeceği anlaşıldığından davanın reddine, ..." karar verilmiştir.
 
@@ -163,6 +179,8 @@ Bu halde davacının vergi dairesine zaten beyanla yükümlü olduğu bir hususu
 KARAR: Yukarıda ayrıntısı ile açıklanan nedenlerle; 1-Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2021/1316 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/703532800)
 
 İlk derece mahkemesince hükme esas alınan bilirkişi raporu ve mahkeme gerekçesinde belirtildiği üzere, genel kurulda görüşülen ve kabul edilen faaliyet raporu sadece yönetim kurulu üyesi ... tarafından düzenlenmiş olup, şirketin üç kişilik yönetim kurulu tarafından müştereken temsil edildiği, diğer iki yönetim kurulu üyesinin düzenlenen faaliyet raporunda imzasının bulunmadığı, bu nedenle ortada usulüne uygun düzenlenmiş yönetim kurulu faaliyet raporunun bulunmaması nedeniyle buna ilişkin kararın iptalinde bir isabetsizlik bulunmamaktadır. Diğer taraftan davalı şirketin denetçi seçimine ilişkin kararın iptali istenen genel kurulun 8. maddesi ile atandığı, TTK'nın 399. maddesi gereğince bu tarihten önce seçilmiş bir denetçi bulunmaması nedeniyle, denetçi olduğu belirtilen ... tarafından denetçi olarak seçilmesinden önce düzenlenen denetim kurulu raporunun geçerli olmadığı, denetçinin rapordan sonra iptali istenen genel kurulda seçilmiş olmasının ve davalı şirketin TTK'nın 397. maddesi gereğince zorunlu denetime tabi bulunmamasının sonuca etkili olmadığı anlaşılmakla, davalı vekilinin genel kurulunun 3. maddesine yönelik istinaf başvuru nedenleri yerinde görülmemiştir.
 İptali istenen genel kurulun 4. maddesinde, 2015-2016 yıllarına ait bilanço ve gelir gider hesapları okunarak müzakere edilmiş ve hesapta davacının muhalefeti ve oy çokluğuyla kabul edilmiştir. Yukarıda belirtildiği gibi şirketin yönetim ve denetim kurulu faaliyet raporlarında usulüne uygun şekilde düzenlenmediği, bilirkişi raporlarında tespit edilen maddi olgulara göre şirket bilançosunun gerçeği yansıtmadığı belirlendiğinden, gelir- gider ve bilançonun kabulüne ilişkin genel kurul kararı ana sözleşme ve iyi niyet kurallarına uygun olmadığından, ilk derece mahkemesince bu kararın iptaline karar verilmiş olmasında bir isabetsizlik bulunmamaktadır. Genel kurulun 8/a maddesinde, denetçinin ibrasına ilişkin kararın ilk cümlesi ilk derece mahkemesince iptal edilmiştir.

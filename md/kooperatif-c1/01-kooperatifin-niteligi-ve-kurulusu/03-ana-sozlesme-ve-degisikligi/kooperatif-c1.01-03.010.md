@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2023/1608 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/960940000)
+
 Dava, davalı kooperatifin 21/01/2018 tarihli genel kurulunda alınan kararların mutlak butlanla batıl olduğunun tespitine karar verilmesi istemine ilişkindir.
 
 …
@@ -34,6 +36,8 @@ Genel kurulda kararlar, ortaklar cetvelinde imzası bulunanların yarıdan fazla
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin istinaf başvurusunun KABULÜ ile İstanbul Anadolu 10. Asliye Ticaret Mahkemesi'nin 2019/1056 E. 2020/361 K. sayılı 08/07/2020 tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2023/1579 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/959943000)
 
 Bu kapsamda, bir kısım yazarlarca anonim şirketlerde yönetim kurulu hakkında sorumluluk davası açılabilmesi için açık bir hüküm bulunmadığı, 6762 sayılı TTK’nın 341. maddesinin kanuna bilinçli olarak alınmadığı, kanunda açıkça yazılı olmayan bir hususun dava şartı olarak öngörülemeyeceği ve yeni TTK’nın 479/3-c bendindeki “ibra ve sorumluluk davası açılması” konusunda oyda imtiyaz hakkı tanınmayacağına ilişkin hükmün ise kanunda unutulduğu savunulmaktadır. (Poroy, Tekinalp, Çamoğlu, Ortaklıklar Hukuku, 1. cilt, 3. bası, İstanbul, No.601-603) Buna karşılık 6102 sayılı TTK’nun 408/2-d maddesinde yönetim kurulunun yıllık raporu, yıllık kar üzerinde tasarruf, kâr paylarının ve kazanç paylarının belirlenmesinin genel kurulun devredilemez yetkileri arasında sayılması ve genel kurulun yönetim kurulunu denetlemesinin devredilemez yetkileri arasında olması, ayrıca TTK’nun 479/3-c bendinde ibra ve sorumluluk davası açılması konusunda oyda imtiyaz hakkı tanınmayacağına ilişkin düzenlemeler gerekçe gösterilerek yönetim kurulu hakkında sorumluluk davası açılabilmesi için genel kurul kararına gerek olduğu savunulmaktadır.
 (Kendigelen Abuzer, Yeni Türk Ticaret Kanunu Değişiklikler, Yenilikler ve İlk Tespitler, Güncellenmiş 2. basıdan 3. (tıpkı) bası, s.308, Bahtiyar, Mehmet, Anonim Şirket Adına Yönetim Kurulu Üyelerine Karşı Açılacak Sorumluluk Davasında Genel Kurul Kararının Gerekli Olup Olmadığı Sorunu, Prof. Dr.Seza Reisoğlu Armağan, Ankara, Bankacılık Enstitü Yayınları, 2016, s.405-413, Bahtiyar Mehmet, Ortaklıklar Hukuku, Güncellenmiş 12. Bası, İstanbul, Beta 2017, s.399) Her ne kadar 1163 sayılı Kooperatifler Kanunu'nun 98. maddesinde Türk Ticaret Kanunundaki anonim şirketler hakkındaki hükümlere yollama yapılmış ise de, 6102 sayılı TTK yürürlüğe girdikten sonra Kooperatifler Kanununda bu konuda herhangi bir değişiklik yapılmamış, başka bir ifade ile anonim şirketlerde denetim kurulu bir organ olarak yasadan çıkarılmasına rağmen Kooperatifler Kanununda denetim kurulu bir organ olarak varlığını korumaya devam etmiştir.
@@ -52,6 +56,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Asıl dava yönünden;
 
 ## İstanbul BAM 17. HD 2023/1335 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974453200)
+
 Noterliğinin 25.03.1985 tarihli ... sayılı ve 06.09.1990 tarihli 46623 sayılı onayını taşıyan "kooperatif hisse devri" başlıklı belgeler doğrultusunda taşınmazın mülkiyetini (tahsisen) 2/4 hisse ..., 1/4 hisse davacı ... ve 1/4 hisse ... şeklinde naklettiğini, sözü edilen "kooperatif hisse devri" başlıklı iki belgenin, kooperatif kayıtlarına girmeden ferdileşmenin belirtilen şekilde yapılmasının mümkün olmadığını, dolayısıyla davacının, kooperatif ortaklığında 1/4 oranında pay sahibi olduğunun açık olduğunu, ferdi ilişkiye geçildikten sonra dava dışı ...'ın taşınmazdaki 1/4 hissesini 17.02.1998 tarihinde tapu devri yoluyla davacı ...'a ve davalılardan ...'e eşit şekilde (1/8 oranında) sattığını ve davacı ...'ın taşınımazdaki payı 3/8'e çıkarken davalı ...'in muristen intikal eden payının da 1/8 oranında arttığını, dava dosyasında, bu işlemle birlikte ortaklıktaki payın da devredildiğini, durumun kooperatife bildirildiğini ve adı geçenlerin ortaklık paylarının buna göre düzeltilmesinin istenildiğini gösterir belge bulunmadığını, dolayısıyla dava dışı ... taşınmazdaki hissesini tapudan devrederken kooperatif ortaklığındaki payını da devrettiği veya devretmediği şeklinde bir söylemde
 bulunmanın mümkün olmadığını, dosya kapsamında dava dışı ... hak iddiasında bulunduğunu gösterir belge ve bilginin olmaması da dikkate alınarak davacı ... ile davalılardan ...'in taşınmazdaki hisselerinde meydana gelen artışın kooperatif ortaklığındaki hisselerini artırıp artırmayacağının Mahkemenin takdirinde olduğunu, davacı ... ile taşınmazda hissesi olan kişilerin, sahip oldukları hisselerin tamamını 12.09.2014 tarihinde üçüncü bir kişiye tapu devri yoluyla devrettiğini, dava dosyasında, bu işlemle birlikte ortaklık paylarının da yeni malike devredildiğini, durumun kooperatife bildirildiğini ve ortaklık paylarının buna göre düzeltilmesinin istenildiğini gösterir belge yer almadığını, dolayısıyla bu satışın, kooperatif ortaklığını etkilemediğini kabul etmek gerektiğini, davacı ...'ın ortaklıktan çıktığını, çıkarıldığını, ortaklık hakkını devrettiğini gösterir iddia ve herhangi bir belge mevcut olmadığını, bu nedenle adı geçenin kooperatifin 1 orlaklığında (Bakırköy ...
 
@@ -63,6 +69,8 @@ AŞ'ye satmış olduğunun sabit olması ve ana sözleşme değişikliği ile i�
 Bu husus davacı, ... ve ... tarafından imzalanıp davalı kooperatife sunulan 16/07/1990 tarihli yazı içeriği ile de sabittir. Söz konusu yazı ile, tapu işlemlerinde, söz konusu hisseler dikkate alınarak tescilin yapılması talep edildiğinden kooperatif ortaklığı bakımından bir talep söz konusu değildir. Bu nedenle taşınmazın devri, ortaklığın da devri anlamına gelmeyeceği için davalıların murisi ..., vefat ettiği 09.01.1990 tarihine kadar kooperatif üyesi olduğuna şüphe yoktur. Davalıların murisi ... 09.01.1990 tarihinde vefat etmiş olup artık mirasçıları arasında söz konusu kooperatif üyeliği bakımından elbirliği mülkiyeti hükümleri geçerlidir. 4721 sayılı TMK'nun 702/2 maddesine göre ise, kanunda veya sözleşmede aksine bir hüküm bulunmadıkça, gerek yönetim, gerek tasarruf işlemleri için ortakların oybirliğiyle karar vermeleri gerekir. Buna göre Bakırköy ....
 
 ## İstanbul BAM 45. HD 2023/1107 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919424900)
 
 Dava, kooperatif üyeliğinden ihraç kararının iptali istemine ilişkindir.
 
@@ -77,6 +85,8 @@ Anasözleşmede ve 1163 sayılı Kooperatifler Kanunu'nda anılan ortaklık koş
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2023/949 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911553400)
 
 Davalılar vekili cevap dilekçesinde özetle; açılmış bulunan işbu itirazın iptali davasında müvekkili kooperatif ...'nin davalı gösterilmesinin mümkün olmadığını, ödeme emrinde müvekkili kooperatifin yönetim kurulu üyeleri olan diğer davalı müvekkilleri ..., ..., ...'in gerçek kişi olarak, TC. kimlik numaraları uyap sistemine girilerek şahsen borçlu gösterildiğini, sadece isimlerinin başına kooperatifteki ünvanlarının yazıldığını, icra takibinde tüzel kişilik olarak borçlu gösterilmemiş olan müvekkili ...nin huzurda açılmış olan itirazın iptali davasında davalı olarak gösterilmesinin hukuken mümkün olmadığını, kooperatife işbu davada husumet yöneltilemeyeceğini, mahkemenin usule ilişkin olarak davanın reddine karar vermesi gerektiğini, davalı müvekkilleri ..., ..., ... aleyhine açılan itirazın iptali davasının da hukuka aykırı olduğunu, zira müvekkillerinin davacıya hiçbir borcu olmadığını, müvekkillerinin şahsı ile davacı arasında hiçbir ilişki bulunmadığını, davacıya şahsi hiçbir borçlarının bulunmayıp, kooperatif yönetim kurulu üyesi olduklarını, müvekkilleri aleyhine de husumet yönetilemeyeceğini, davacının icra takibindeki kötü niyetinin aşikar olduğunu beyanla, davanın reddine
 ve davacı aleyhine % 20 kötü niyet tazminatına karar verilmesini talep etmiştir.
@@ -100,6 +110,8 @@ Davalı taraf vekilinin istinaf itirazlarının KISMEN KABULÜNE; İzmir 2. Asli
 
 ## İstanbul BAM 17. HD 2023/871 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937384500)
+
 1163 sayılı Kooperatifler Kanunu'nun 53. maddesi uyarınca, genel kurulda alınan kararların, yasaya, anasözleşmeye ve iyiniyet kurallarına aykırı olduğu iddiasıyla, toplantıda bulunan ortaklar ret oyu kullanıp, alınan kararlara muhalif kalarak, keyfiyeti tutanağa geçirdikten sonra kararın iptali için toplantıyı kovalayan günden başlamak üzere bir ay içinde dava açabilir. "...Bu madde (1163 sayılı Kanununun 53. maddesi) metninden de açıkça anlaşılacağı üzere, kooperatif genel kurul kararlarına karşı dava açabilecek pay sahipleri ve diğer kişilerin muhalefet ettikleri kararlara karşı muhalefet ettiklerini tutanağa geçirtmeleri yeterli olup, ayrıca birde muhalefet gerekçelerini yazdırmaları veya ayrı bir muhalefet şerhi içeren dilekçe vermeleri gibi bir zorunluluk aranmamaktadır. Kaldı ki, böyle bir şartın aranması hak arama özgürlüğünü zorlaştıracağında kuşku bulunmamaktadır..." (Yargıtay Hukuk Genel Kurulunun 2013/23-121 Esas 2013/1674 Karar sayılı ilamı).
 Buna göre muhalefet şerhinin mutlaka gerekçeli olması şart olmayıp, muhalefet iradesinin tutanaktan anlaşılması yeterlidir.Somut olayda, genel kurul toplantı tutanağına göre davacı ... vekili olarak ...'ın, incelemeye konu 6, 7 ve 10 numaralı maddelere muhalif kalarak şerh koyduğu yazılı ise de davacı ...'ın, kendi adına asaleten söz konusu maddelere muhalif kalarak şerh koyduğu yazılı değildir. Bu durumda sadece davacı ... , incelemeye konu genel kurul kararlarına yönelik itirazlarını vekili olan ... vasıtasıyla toplantı tutanağına yazdırarak, muhalefet iradesini ortaya koymuş olup aynı şeyleri diğer davacı ... bakımından söylemek mümkün değildir. İncelemeye konu genel kurul kararlarına karşı butlan yada yokluk iddiası ileri sürülmediğine ve aşağıda açıklanacağı üzere butlan yada yokluk haline ilişkin bir durumun da bulunmadığına göre davacı ... bakımından açılan davanın bu sebeple reddi gerekir iken Mahkemece bu hususta değerlendirme yapılarak karar tesis edilmemiş olması yerinde görülmemiştir.
 
@@ -112,6 +124,8 @@ Somut olayda, toplantıya başlanmadan önce genel kurul toplantı tutanağında
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istinaf başvurusunun yukarıda belirtilen nedenler ile KISMEN KABULÜ ile, İstanbul 8. Asliye Ticaret Mahkemesinin 2015/716 Esas, 2019/506 Karar ve 20/06/2019 tarihli kararının HMK 353/1b-2 maddesi gereğince KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2023/759 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885704000)
 
 Birinci fıkra kapsamındaki şartları birlikte sağlayan kişilere karşı yapı kooperatifinin veya bu alacağı devralan üçüncü kişilerin yapı kooperatifi nedeniyle açmış oldukları her türlü alacak veya tazminat davaları ile bu kapsamda yapılan ilamsız icra takipleriyle ilgili olarak; ilgilinin talebi halinde bu davalarda verilen ve henüz kesinleşmemiş mahkeme kararları ile kesinleşen dava ve takiplere dayanılarak başlatılan icra işlemleri, haciz, satış ve tahliye uygulamaları durdurulur. Bu alacaklar kapsamında kesinleşen ilamlara dayanılarak devam eden takipler ile kesinleşen icra takiplerine son verilmesi için birinci fıkra uyarınca bu maddenin yürürlüğe girdiği tarihten itibaren 6 ay içinde borcun bulunmadığına dair davanın açıldığına ilişkin belgenin ibraz edilmesi zorunludur; borcun bulunmadığına ilişkin kesinleşen ilamın icra dairesine ibraz edilmesi halinde takip sonlandırılır.” düzenlemesine yer verilmiştir.
 
@@ -129,6 +143,8 @@ Madde de belirtilen tüm koşulları birlikte sağlayıp sağlamadığının tes
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 02/02/2023 tarih ve 2022/766 E - 2023/56 K sayılı kararın KALDIRILMASINA …
 
 ## Ankara BAM 23. HD 2023/657 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/890708800)
 
 Davacı vekilinin davalı ... tarafından müvekkili aleyhine Kayseri 1. İcra Dairesinin 2015/17310 sayılı dosyası üzerinden 14.132,31 TL asıl alacak için ilamsız takip başlatıldığını, müvekkilinin süresi içerisinde takibe itiraz edemediğini, müvekkilinin davalı kooperatife bütün borçlarını ödeyerek 04.02.2013 günü evinin tapusunu aldığını ileri sürerek müvekkilinin borçlu olmadığının tespiti ile davalının kötü niyet tazminatı ile mahkum edilmesini talep ve dava etmiştir.
 

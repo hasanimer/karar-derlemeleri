@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2025/2353 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182523300)
+
 Davacı vekili dava dilekçesinde özetle;müvekkili ..., ... Tekstil İnşaat Tarım Gıda Turizm Mühendislik Hizmet Sanayi ve Tic. Ltd.
 
 …
@@ -40,6 +42,8 @@ davacıya devredilen taşınmaza ilişkin ipotekli kredi borcunun davacı taraf�
 
 ## Adana BAM 9. HD 2025/2106 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175322100)
+
 Dava, itirazın iptali istemine ilişkin olup, istinafa tabi uyuşmazlık ise ihtiyati haciz istemine ilişkindir.
 
 İlk derece mahkemesince verilen 14/07/2025 tarihli ara kararı ile; davacı vekilinin ihtiyati haciz talebinin reddine dair karar verilmiştir.
@@ -49,6 +53,8 @@ Dava, itirazın iptali istemine ilişkin olup, istinafa tabi uyuşmazlık ise ih
 Tüm dosya kapsamından, davacı tarafından, davalının, dava dışı bankadan kullandığı kredinin müteselsil kefili olduğu, kredi borcunun tarafınca ödendiği iddia edilerek, ödenen kredi borcunun kefalet ilişkisi kapsamında davalıdan rücuen tahsili için başlatılan icra takibine yapılan itirazın iptali istemi ile açılan davada, ihtiyati haciz kararı verilmesi talep edilmiş ise de, ihtiyati haciz kararı verilebilmesi için ihtiyati haciz talep eden alacaklının rehinle temin edilmemiş muaccel alacağının varlığını kesin olmasa da mahkemede kanaat oluşturacak ölçüde yaklaşık olarak ispat etmesi gerektiği, tüm dosya kapsamı ve ihtiyati haciz talep eden davacı tarafından dayanılan belgeler, açıklama içermeyen banka dekontları gözetildiğinde, muaccel bir alacağın varlığını ispat hususunda dosya kapsamında yeterli delil bulunmadığı, ihtiyati haciz talebine konu alacağın varlığı ve miktarının yargılamayı gerektirdiği, bu aşamada ihtiyati haciz için yaklaşık ispat şartının gerçekleşmediği anlaşıldığından, ilk derece mahkemesince, ihtiyati haciz talebinin reddine karar verilmiş olmasının usul ve yasaya uygun olduğu anlaşılmıştır.
 
 ## İstanbul BAM 13. HD 2025/2065 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186951700)
 
 Davalı vekili cevap dilekçesinde özetle; davacının dava dışı ... Plastik ve Kimya San.Tic.
 
@@ -65,6 +71,8 @@ Bu kapsamda davacı kefil olarak ödediği borçtan dolayı kural olarak alacakl
 Davalının istinaf başvurusunun 6100 sayılı HMK'nn 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2025/1670 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186010700)
 
 Davalı ... vekili tarafından sunulan cevap dilekçesinde özetle; davacının alacağı temlik aldığı ..., taşınmaz malını dava dışı ...İnş. Paz.ve Dış Tic.Ltd.Şti.'nin ...
 
@@ -101,6 +109,8 @@ Davalı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf başvurusunun
 
 ## İstanbul BAM 44. HD 2025/1627 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184212500)
+
 Davacı vekili dava dilekçesinde özetle; Davalı ...'in İstanbul Anadolu 25.
 
 …
@@ -135,6 +145,8 @@ Bu itibarla, sözleşmede taraf olan asıl borçlu müflis konumunda olup, geri 
 
 ## İstanbul BAM 13. HD 2025/1461 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1178149800)
+
 Davacı vekili dava dilekçesinde özetle; davacı ile davalılar arasında 20/09/2012 tarihinde ... ... Sanayi ve Ticaret A.Ş Sermaye Payları Alım -SAtım Sözleşmesi imzalandığını, imzalanan sözleşmeye göre davacı ... ...
 
 …
@@ -156,6 +168,8 @@ Davalıların istinaf başvurusunun KABULÜ İLE,İstanbul 7. Asliye Ticaret Mah
 
 ## Ankara BAM 21. HD 2025/1377 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187134800)
+
 Dava, kefalete dayalı yapıldığı ileri sürülen ödemenin diğer kefilden sorumluluğu nispetinde tahsiline ilişkin başlatılan takibe itirazın iptali istemine ilişkindir.
 
 …
@@ -167,6 +181,8 @@ Davacı; dava dışı ... Bankası A.Ş. ile ... arasında 18/11/2011 tarihli ge
 Hemen belirtmek gerekirse kefile rücu ile ilgili düzenlemelerin 818 sayılı Mülga Borçlar Kanun'unun 488. maddesiyle 6098 sayılı Türk Borçlar Kanun'unun 596. maddelerinde düzenlendiği, 488. maddede "...kefiller, gerek asıl borçlu ile beraber gerek kendi beyinlerinde müteselsil olmaklığı iltizam etmişler ise her biri borcun tamamından mes'ul olup ancak diğerlerinin hissesi için onlara rücu hakkını haizdirler..." 596. maddede ise "... Bir alacağın güvencesini oluşturan rehin paraya çevrildiği veya borç rehin veren malik tarafından ödendiği taktirde malik, kefile karşı rücu hakkını, ancak kefil ile kendisi arasında böyle bir anlaşma varsa ya da rehin sonradan bir üçüncü kişi tarafından verilmişse kullanılabilir..." şeklinde düzenlemelere yer verildiği anlaşılmaktadır.
 
 ## İstanbul BAM 43. HD 2025/1360 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182567000)
 
 Davalı tarafa usulüne uygun dava dilekçesi ve tensip zaptının tebliğ edildiği ancak davaya cevap vermediği görülmüştür.
 

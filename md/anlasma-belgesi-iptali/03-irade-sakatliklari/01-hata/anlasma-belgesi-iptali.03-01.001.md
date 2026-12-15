@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2024/10415 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1067275000)
+
 Davacı vekili dava dilekçesinde; iş sözleşmesinin işveren tarafından müvekkilinin iradesi sakatlanarak sonlandırıldığını, davacı ile davalı Şirket arasındaki imzalanan ihtiyari arabuluculuk anlaşma son tutanağında belirtilen tutarın müvekkilinin hak ettiği miktardan çok daha düşük olduğunu, arabuluculuk sürecinin usulüne uygun yürütülmediğini, arabuluculuk görevini üstlenen kişi tarafından arabuluculuk tutanağının aydınlatma yükümlülüğüne aykırı bir biçimde herkese toplu olarak imzalatıldığını, arabuluculuk sözleşmesi görüşmelerinin davalı Şirketin adresinde yapıldığını, yapılan bu işlemin arabulucunun kamu düzeninden aldığı bu yetkiyi kötüye kullandığının en açık göstergesi olduğunu, işçilerin toplu olarak çağrıldığını, görüşmenin telefonda gerçekleştirildiğini ancak tutanakların işyerinin şantiyesinde ıslak imza ile sanki yüz yüze görüşme yapılmış gibi imzalatıldığını, ödenen arabuluculuk ücretlerinin yasal tarifenin çok altında olduğunu, davacının kendisine arabuluculuk tutanağı verilmediğinden iradesinin sakatlandığını çok sonraları öğrendiğini ileri sürerek, ihtiyari arabuluculuk tutanağının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -38,6 +40,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 9. HD 2022/8350 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/798852600)
+
 Davacılar vekili dava dilekçesinde özetle; müvekkili Özak-Yenigün-Ziylan Adi Ortaklığının Büyükyalı isimli inşaat projesinin yüklenicisi olduğunu, proje inşaatının son aşamasına gelindiğini, davalı Granitsan Ltd. Şti.'nin müvekkil adi ortaklığın Büyükyalı Projesinde çalışan alt işveren olduğunu ve davalı işçi ... ile birlikte 2019/126317 dosya numaralı ve 06.11.2019 tarihli arabuluculuk anlaşma tutunağı ile 25.309,88 TL miktarlı prim ödenmesi yönünde bir tutanak imzalandığını ancak davalı alt işverenin hileli davranışları ve müvekkili adi ortaklığı temsilen görüşmelere katılan kişinin yanılması neticesinde gerçekte üstlenmek istenilen miktardan önemli ölçüde fazlasının müvekkili tarafından üstlenildiğini ileri sürerek arabuluculuk tutanağının iptalini, bu mümkün olmuyorsa yalnızca prim alacağı yönünden iptali talep etmiştir.
 
 …
@@ -54,6 +58,8 @@ da, bunu kelime anlamıyla hak arama özgürlüğünü engelleyen bir yasak şek
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## İstanbul BAM 40. HD 2026/141 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196364100)
 
 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (HMK) 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: Dava, ihtiyari arabuluculuk anlaşma tutanağının geçersizliğinin tespiti ve iptali istemine ilişkindir.Somut olayda iptali istenen arabuluculuk tutanağının konusunu oluşturan trafik kazasından kaynaklanan maddi tazminat davalarında arabulucuya başvurulması zorunlu değildir, ancak bu taleplerle ilgili ihtiyari arabulucuya başvurmaya engel bir durum yoktur.6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun (6325 sayılı Kanun) 18. maddesinin beşinci fıkrası "(5) (Ek:12/10/2017-7036/24 md.) Arabuluculuk faaliyeti sonunda anlaşmaya varılması hâlinde, üzerinde anlaşılan hususlar hakkında taraflarca dava açılamaz." şeklindedir. Bu düzenlemeyle kanun koyucu arabuluculuk anlaşma belgesindeki anlaşmanın iptal edilmesine ilişkin bir yasak getirmemiş olup hükmün amacı, arabuluculuk anlaşma belgesinin geçerli olması hâlinde aynı konularda dava açılamayacağının düzenlenmesidir.6325 sayılı Kanun'un 3. maddesinde arabulucuya başvurunun, sürecin devamının ve sonlanmasının iradiliğinden bahsedilmektedir.
 Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu Yönetmeliğinin 5/1. maddesine göre taraflar bu sürecin içine zorla dahil edilemezler. İradilik ilkesi ihlal edilen arabuluculuk görüşmeleri ve bu doğrultuda düzenlenen tutanaklar, taraflardan birinin gabine uğramasına sebebiyet vereceği veya zarar uğratacağından arabuluculuk kurumunun kötüniyetle kullanılmasının önüne geçmek açısından bu maddeler kanun koyucu tarafından düzenlenmiştir. Anılan Yönetmeliğin 11. maddesi uyarınca arabulucu görevini ifa ederken özenli ve tarafsız olmak zorundadır. Bir tarafın kandırıldığı, hataya düşürüldüğünü fark etmesi ve bu duruma müdahale etmesi onun görevi ve sorumluluklarından bir tanesidir. Arabuluculuk tutanağı nitelik olarak bir sözleşme olup arabuluculuk tutanağı düzenlenirken genel geçer sözleşme hükümleri olan TBK'nin 1, 26 ve 27. maddeleri de göz önünde bulundurulmalıdır. Açıklanan maddeler uyarınca arabuluculuk tutanağının iptali söz konusu olabilecektir.
@@ -88,6 +94,8 @@ Davacı vekilinin istinaf başvurusunun esastan kabulüne; HMK'nın 353/1-a-4,6 
 
 ## Adana BAM 3. HD 2022/1277 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/771059600)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davanın dava şartı yokluğundan usulden reddine karar verilmiştir.
 
 …
@@ -104,6 +112,8 @@ Arabuluculuk Kanunu’nun 18. maddesinde, arabuluculuk faaliyeti sonunda anlaşm
 İlk Derece mahkemesi kararı usul ve yasaya uygun olduğundan, davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 9. HD 2021/1771 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697537400)
 
 Arabuluculuk Son Tutanağı taraflar arasında bir anlaşma belgesi olup, hukuki işlem bakımından sözleşme hükümlerine tabi olduğunu, Türk Borçlar Kanunu; hata, hile, ikrah hallerinin varlığı hallerini sözleşmenin geçersizliğine neden olan nedenler olarak düzenlendiğini, mevcut arabuluculuk anlaşma belgesinin hukuki nitelemesi sözleşme hükümlerine tabi olduğundan ötürü arabuluculuk anlaşma belgesinin esaslı hata nedeniyle iptali gerektiğini, mevcut olayda başvurucu ticari sigorta sözleşmesinden kaynaklanan alacak ve talepleri için Silivri Arabuluculuk Bürosuna başvurduğunu, başvurucunun talebine ilişkin onarım bedeli olarak 55.000,00 TL’nin ödenmesi kararlaştırıldığını, ödeme günü olarak 9/12/2020 tarihi kararlaştırılarak anlaşma belgesi imzalandığını ancak şirket tarafından 9/12/2020 tarihinde yapılacak ödeme sırasında tekrardan yapılan incelemede kusur durumuna tekabül eden %50' si olan 27.500,00 TL’sinin arabuluculuk sürecinde teklif edilmesi gerektiğinin anlaşıldığını, ödenmesi gereken tutarın hesabında esaslı hataya düşülerek, arabuluculuk görüşmeleri sırasında kamu zararı ortaya çıkarabilecek fazladan tutarın hüküm altına alındığı görüldüğünü, müvekkil şirketin
 Cumhurbaşkanlığı'na bağlı Varlık Fonu'na bağlı olarak faaliyet gösteren bir kamu şirketi olduğunu, tüm bu sebeplerle sözleşmenin esaslı hata nedeniyle iptali gerektiği halde mahkemece davanın reddine karar verilmesinin hatalı olduğunu belirterek istinaf talep etmiştir. HMK'nın 355. maddesine göre kamu düzeni ve istinaf nedenleri ile sınırlı olmak üzere yapılan inceleme sonucunda: Dava, arabuluculuk tutanağının iptali istemine ilişkindir. Dosla kapsamından davalı ... A.Ş. tarafından Silivri Arabuluculuk Bürosuna başvuru yapılarak, 14/08/2020 tarihinde meydana gelen ve mülkiyeti başvurucuya ait ... plakalı aracın uğramış olduğu maddi zararın tazmini için başvuruda bulunulduğu, yapılan görüşmeler sonucu tarafların uzlaştığı ve onarım bedeli olarak 55.000,00 TL’nin ödenmesi kararlaştırıldığı ve 12/11/2020 tarihli Arabuluculuk Son Tutanağının taraflar arasında imzalandığı, Silivri Sulh Hukuk Mahkemesinin 10/12/2020 tarih, 2020/1304-1272 E.K. ilamı ile icra edilebilirlik şerhi verildiği anlaşılmaktadır.

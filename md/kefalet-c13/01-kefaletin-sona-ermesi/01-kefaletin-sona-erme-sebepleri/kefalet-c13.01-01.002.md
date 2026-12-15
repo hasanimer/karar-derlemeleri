@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2021/12201 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726519500)
+
 Davacı; üniversiteye bağlı Güzel Sanatlar Fakültesi Sinema-TV Bölümü Sinema-TV Ana Sanat Dalında araştırma görevlisi olarak görev yapmakta olan davalı ...'nın, 2547 sayılı Yükseköğretim Kanunu'nun 33 üncü maddesi gereğince maaşlı-izinli olarak 18/02/2004 tarihinde yurt dışında doktora eğitimine başladığını, ancak doktora eğitiminin verilen sürede bitirilmemesi üzerine 31/10/2016 tarihli ve 119422 sayılı Rektörlük oluru ile davalı ...'nın kadro ile ilişiğinin kesilmesine, kalan mecburi hizmet yükümlülüğünün borç ifasına dönüştürülerek işlem yapılmasına karar verildiğini, davalı ... tarafından taahhüt eden sıfatıyla, diğer davalılar tarafından ise müşterek borçlu ve müteselsil kefiller sıfatıyla, yurtdışında gönderilen kamu personeline mahsus yüklenme senedi ve muteber imzalı müteselsil kefalet senedi imzalandığını ileri sürerek; 27.860,56TL, 101,66 USD ve 30.799,33 Euro'nun her bir ödeme için ödeme tarihinden itibaren işleyecek kanuni faiziyle birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
 …
@@ -43,6 +45,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacının temyiz dilek
 
 ## Yargıtay 11. HD 2021/6373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/708229200)
+
 İlk derece mahkemesince yapılan yargılamaya göre, davalının 23/03/2012 tarihinde kefalet sözleşmesine imza attığı ve kefil olduğu tarihten sonra kullandırılan kredinin ödendiği, kefalet sözleşmesinden önce dava dışı şirkete kullandırılan 75.000,00 TL'lik kredi nedeniyle herhangi bir sorumluluğunun (TBK'nın 589. maddesi'de göz önünde bulundurulduğunda) olmadığı, kefalet sözleşmesinde de davalının dava öncesi kullandırılmış kredilerden sorumlu olacağına dair bir düzenleme bulunmadığı, ayrıca davacının kötü niyetli olarak icra takibini başlattığı gerekçesiyle davanın reddine, davacının icra inkar tazminatı talebinin yasal koşulları bulunmadığından reddine, dava konusu edilen 71.647,03 TL bedelin takdiren %20'si oranında kötü niyet tazminatının davacıdan alınarak davalıya verilmesine karar verilmiştir.
 
 …
@@ -50,6 +54,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacının temyiz dilek
 Kefalet tarihinde yürürlükte olan 818 sayılı BK’nın 483. maddesi uyarınca kefalet mevcut ve muteber bir borç için söz konusu olabileceği gibi doğması muhtemel borç bakımından da mümkündür. Kredi ve kefalet sözleşmesi gözetildiğinde, davalının sadece artırılan limit çerçevesinde kullandırılan krediden kaynaklanan borca kefil olduğu yolundaki savunmasına itibar edilemez. Öte yandan, hiçbir delille desteklenmediği için, bononun, davalının kefaletten kaynaklananan borcunun teminatı olarak ciro edildiği ve tahsil edilmesi ile davalının kefalet borcunun sona erdiği yolundaki davalı savunmasına da itibar edilmesi mümkün değildir.
 
 ## Yargıtay 11. HD 2021/5286 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694324600)
 
 Davalı ... vekili, takibin yetkisiz icra dairesinde yapıldığını ve mahkemenin de yetkisiz olduğunu, davanın zamanaşımına uğradığını, 20 yıllık zamanaşımı süresinin uygulanamayacağını, davacının iddiasının aksine kat ihtarlarının davalıya tebliğ edilmediğini, dolayısıyla temerrüdün oluşmadığını, bunun dışında 6098 Sayılı kanun ile kefalete ilişkin sorumluluğa süre yönünden sınırlama getirildiğini, kanunun 598/3. maddesinde öngörülen sürenin zamanaşımı süresi olmayıp kefil bakımından kefaletin hüküm ve sonuçlarını ortadan kaldıran kefalet ilişkisini kanun gereği sona erdiren bir süre olduğunu, TBK'nın Yürürlüğü ve Uygulama Şekli Hakkındaki Kanun'un 2. maddesi ve 3. maddesinde yer alan düzenleme dikkate alındığında 6098 sayılı Kanun'un 598/3. maddesiyle getirilen 10 yıllık kefalet sınırlamasının uygulanmasını zorunlu olduğunu belirterek davanın reddine karar verilmesini savunmuştur.
 
@@ -64,6 +70,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 …
 
 ## Yargıtay 19. HD 2016/13891 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/279242500)
 
 Davacı vekili, müvekkili banka ile dava dışı .....arasında imzalanan tarımsal krediler genel sözleşmesinde davalıların müşterek borçlu müteselsil kefil olarak sorumlu olduklarını, ödemelerde aksama meydana gelmesi nedeniyle kredi hesabının kat edilerek davalılara ihtarname gönderildiğini, sözleşme için ipotek tesis edilen gayrimenkulun paraya çevrilmesi sonrasında bakiye alacağın tahsili için başlatılan takibe itiraz edildiğini ileri sürerek, itirazın iptalini ve icra inkar tazminatının davalılardan tahsilini talep ve dava etmiştir.
 
@@ -83,6 +91,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün davalılar yararına BOZULMASIN
 
 ## Yargıtay 6. HD 2016/2185 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/210052100)
+
 Dava, kira alacağının tahsili amacıyla başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -94,6 +104,8 @@ Dava, kira alacağının tahsili amacıyla başlatılan icra takibine vaki itira
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/468 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/228221100)
 
 Davalı vekili, müvekkilinin dava dışı asıl borçlu şirket ortaklığından ayrılmasından sonra dava konusu alacağın doğduğu sözleşmelerin imzalandığını, bu sözleşmelerde müvekkilinin imzasının bulunmadığını, borçtan sorumlu olmadığını savunarak davanın reddini istemiştir.
 
@@ -109,6 +121,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2016/379 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/213134000)
+
 Mahkemece, yapılan yargılamada toplanan delillere ve benimsenen bilirkişi raporuna göre; davalıların yalnızca ..tarihli genel kredi sözleşmesini müşterek borçlu ve müteselsil kefil sıfatıyla imzaladıkları, ancak bu sözleşmeye istinaden kullandırılan kredinin kapatılmış olduğu, .. tarihli sözleşmede davalılardan .... hariç, diğer davalıların imzalarının bulunmadığı, bu nedenle davalılar.. lik kredi borcundan sorumlu olmadıkları, davalı....'ın.. tarihli sözleşmede imzası bulunmakta ise de söz konusu sözleşmeye istinaden kullandırılmış kredinin dosyaya sunulan .. dönemi hesap ekstrelerine göre bu dönem itibariyle kapatılmış olduğu, anılan davalının .. tarihli kredi sözleşmesinde imzası bulunmadığından tespit edilen .. lik kredi borcundan sorumlu olmadığı, sonuç olarak kefillerin imzalarını taşıyan sözleşmeler ile kullandırılan kredilerin geri ödendiğini ve yeni bir sözleşme ile yeniden kredi verildiğini ve bu sözleşmede kefillerin imzaları bulunmadığından kefillerin yeni kredi sözleşmesi ile kullandırılan krediden sorumlu tutulamayacakları gerekçesiyle davanın ve davacının takip yapmakta kötü niyetli olduğu ispatlanamadığından tazminatın reddine karar verilmiş, hüküm davacı banka
 vekilince temyiz edilmiştir.
 
@@ -122,6 +136,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 19. HD 2014/16206 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107494700)
+
 Mahkemece davanın ipotek aktinin sadece taşınmaz değeri ile sınırlı olup, davalının kefil kabul edilemeyeceği gerekçesi ile reddine dair verilen hükmün davacı vekilince temyizi üzerine Dairemizin 2012/7584 Esas 2012/12935 Karar sayılı 13/09/2012 tarihli ilamıyla davacı tarafından harç yatırılmadan açılan davanın yargılamasına devam edilmesinin doğru olmadığı gerekçesi ile bozulmasına karar verilmiştir.
 
 …
@@ -131,6 +147,8 @@ Bu yön gözetilmeden kefaletin sona erdiği gerekçesi ile davanın reddi doğr
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/16023 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107371400)
 
 Dava, Genel Tarımsal Kredi Sözleşmesine istinaden kullandırılan kredinin tahsili amacıyla başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
@@ -148,6 +166,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/11603 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107372600)
+
 Davacı vekili, davalı bankanın müvekkili aleyhine de giriştiği icra takibinden müvekkilinin asıl borçlusu .... Tekstil Gıda San. ve Tic. Ltd.
 
 …
@@ -162,6 +182,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 8. HD 2014/10055 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/324484400)
+
 Mahkemece, ilamlı takipte İİK'nun 33. maddesi gereğince imza inkarının incelenemeyeceği, sözleşme hükümleri gereğince, borç senetlerinden birinin ödenmemesi halinde takip eden senetlerin muaccel hale geleceği ve borçlunun temmerrüde düşeceğinin kararlaştırıldığı, yine kanuni takibe düşene kadar işleyecek faizin ana paraya eklenerek (kapitalize edilerek) faiz işletileceği kabul edildiğinden ve de sözleşmenin 9.maddesinin 5. bendinde borcun asıl borçlu yönünden muaccel hale gelmesi halinde hiç bir ihtara gerek kalmaksızın kefil ve müteselsil borçlular yönünden de muaccel hale geleceği hususları kabul edildiğinden, borçlunun davasının reddine karar verilmiş, hüküm, borçlu vekili tarafından temyiz edilmiştir.
 
 Dairemizce; 17.03.2004 tarih, 65 nolu Kredi Genel Sözleşmesi'nin 9/1 maddesinde takip dayanağı ilam niteliğindeki borç senetlerinin sözleşmenin eki ve ayrılmaz cüz’i olarak kabul edildiği ve şikayetçinin anılan sözleşmede kefil olarak yer aldığı, 15.05.2007 tarihinde kabul edilip yürürlüğe giren T.C. Ziraat Bankası A.Ş. ve Tarım Kredi Kooperatifleri tarafından kullandırılan Toplu Köy İkrazatı/Grup Kredilerinden Doğan Kefaletin Sona Erdirilmesi Hakkında Kanun'un 1/3. maddesi gereğince, kredi kullanmadığı halde borç senedini müşterek borçlu müteselsil kefil olarak imzalamış olanların kefalet sorumluluğu, bu Kanun'un yürürlüğe girdiği tarihte sona ereceğinden ve de İlgili Kanun 25.05.2007 tarihinde yayımlanarak yürürlüğe girdiğinden bahisle, şikayetçi kefilin sorumluluğunun sona …
@@ -171,6 +193,8 @@ Dairemizce; 17.03.2004 tarih, 65 nolu Kredi Genel Sözleşmesi'nin 9/1 maddesind
 SONUÇ: Alacaklı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 21.05.2013 tarih ve 2013/4441 Esas, 2013/7594 Karar sayılı bozma kararının kaldırılmasına …
 
 ## Yargıtay 6. HD 2014/8421 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/311949400)
 
 Dava kira alacağının tahsili istemiyle yapılan takibe vaki itirazın kaldırılması istemidir.
 
@@ -186,6 +210,8 @@ SONUÇ: Yukarıda (1) No’lu bentte yazılı nedenlerle davalılar ... ve ... h
 
 ## Yargıtay 8. HD 2014/7840 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/341824600)
+
 01.04.2007 tarihinde yürürlüğe giren 5661 sayılı Yasa'nın 1. maddesi hükmünde; ...Tarım Kredi Kooperatifleri'nden 30/01/2004 tarihinden önce birden çok üreticinin/kooperatif ortağının birbirlerine karşı müşterek borçlu ve müteselsil kefil sıfatı ile sorumlu olarak toplu köy ikrazatı/grup kredisi şeklinde kullandıkları tarımsal kredilerden, bu Kanun'un yürürlüğe girdiği tarih itibariyle tasfiye olunacak alacaklar/takip hesaplarında kayıtlı borcu bulunanların (borcu yeniden yapılandırılmış olanlar dahil) bu sözleşmelerden doğan kendi borçlarını, ... .....Anonim Şirketi ve Tarım Kredi Kooperatifleri mevzuatında yer alan ödeme esaslarına göre; faiz, masraf, yargılama gideri, vekâlet ücreti ve diğer her türlü fer'ileri ile birlikte 31/12/2007 tarihine kadar tamamen ödemeleri ya da bu tarihe kadar yeniden yapılandırmaları ve yeniden yapılandırılan borçların yapılandırma koşullarında tamamen ödenmesi şartıyla, aynı sözleşmedeki diğer tarımsal kredi borçlularına olan kefalet sorumluluğu ödeme tarihi itibariyle son bulur.
 Kendilerine ait tarımsal kredi borçlarını bu Kanunun yürürlüğe girdiği tarihten önce faiz, masraf, yargılama gideri, vekâlet ücreti ve diğer her türlü fer'ileri ile birlikte tamamen ödeyenlerin tarımsal kredilerden kaynaklanan ve aynı sözleşmedeki diğer borçlulara olan kefaletten sorumluluğu ise bu Kanunun yürürlüğe girdiği tarihte sona ereceği düzenlemesi mevcuttur.
 
@@ -197,6 +223,8 @@ SONUÇ: Borçlunun karar düzeltme isteminin kısmen kabulü ile Dairemizin 06.0
 
 ## Yargıtay 19. HD 2014/5638 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106857000)
+
 Mahkemece, toplanan deliller ve bilirkişi raporuna göre, takibe konu bonolardan ve 15.10. 2008 tarihli sözleşmeden kaynaklanan borçların ödenmesi gerekçesiyle asıl davanın ve asıl davada davalının tazminat talebinin reddine; Birleşen İstanbul 11.
 
 …
@@ -206,6 +234,8 @@ Açıklanan bono metnindeki ifade ve teslim tesellüm belgesi içeriği gözetil
 SONUÇ : Yukarıda açıklanan nedenlerle asıl dava yönünden hükmün davacılar yararına BOZULMASINA …
 
 ## Yargıtay 8. HD 2013/18720 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/438815500)
 
 25.05.2007 tarihinde Resmi Gazete'de yayımlanarak yürürlüğe giren 5661 sayılı Türkiye Cumhuriyeti ... Bankası Anonim Şirketi ve Tarım Kredi Kooperatifleri Tarafından Kullandırılan Toplu Köy İkrazatı/Grup Kredilerinden Doğan Kefaletin Sona Erdirilmesi Hakkında Kanun'un 1. maddesinin 1.fıkrasına göre; Bu kanun, Türkiye Cumhuriyeti ... Bankası Anonim Şirketinden 20.08.2002, Tarım Kredi Kooperatiflerinden 30.01.2004 tarihinden önce birden çok üreticinin/kooperatif ortağının birbirlerine karşı müşterek borçlu ve müteselsil kefil sıfatı ile sorumlu olarak toplu köy ikrazatı/grup kredisi şeklinde kullandıkları tarımsal krediler hakkında uygulanır". Aynı maddenin 3. fıkrasında ise; “Bu Kanun, kapsamındaki sözleşmeleri kredi kullanmadığı halde müşterek borçlu müteselsil kefil olarak imzalamış olanların kefalet sorumluluğu bu Kanun yürürlüğe girdiği tarihte sona erer” düzenlemesine yer verilmiştir. Hal böyle olunca; anılan Kanun'un 3. fıkrasında "bu Kanun kapsamındaki sözleşmeler " tabiri kullanıldığına ve Kanun'un 1. maddesinin 1.fıkrasında Kanun kapsamındaki sözleşmeler açıkça belirtildiğine göre, Kanun'un 3. fıkrasındaki düzenlemenin de Türkiye Cumhuriyeti ...
 Bankası Anonim Şirketi'nden 20.08.2002, Tarım Kredi Kooperatiflerinden 30.01.2004 tarihinden önce birden çok üreticinin/kooperatif ortağının birbirlerine karşı müşterek borçlu ve müteselsil kefil sıfatı ile sorumlu olarak toplu köy ikrazatı/grup kredisi şeklinde kullandıkları tarımsal krediler için geçerli olduğunun kabulü gerekir.
@@ -217,6 +247,8 @@ Somut olayda icra takibine dayanak 3178, 3179, 3931, 3948 ve 3979 sayılı kredi
 SONUÇ: Borçlunun temyiz itirazlarının kabulü ile Mahkeme kararının yazılı nedenlerle İİK'nun 366 ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddeleri gereğince BOZULMASINA …
 
 ## Yargıtay 6. HD 2013/12619 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537618600)
 
 Dava, kira alacağının tahsili ve kiralananın tahliyesi amacıyla kiracı ve kefil hakkında başlatılan icra takibine vaki itirazın kaldırılması ve kiralananın tahliyesi istemine ilişkindir.
 
@@ -231,6 +263,8 @@ Tarafların karşılıklı iddia ve savunmalarına dayandıkları belgelere temy
 SONUÇ:Yukarıda (1) No'lu bentte yazılı nedenlerle kararın tahliyeye ilişkin kısmının ONANMASINA …
 
 ## Yargıtay 19. HD 2012/14916 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/806250500)
 
 Davacı vekili, genel kredi taahhütnamesinden kaynaklanan alacaklarını tahsil için giriştikleri icra takibine davalının haksız olarak itiraz ettiğini iddia ederek itirazın iptaline ve icra inkar tazminatına hükmolunmasını talep ve dava etmiştir.
 
@@ -250,6 +284,8 @@ Bu nedenle davacı banka ile kredi borçlusu arasındaki kredi ilişkisinin hen�
 SONUÇ:Yukarıda açıklanan nedenlerle kararın davacı yararına BOZULMASINA peşin harcın istek halinde iadesine …
 
 ## Yargıtay 19. HD 2012/7308 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804786800)
 
 Davacı banka vekili, 26/11/1998 düzenleme tarihli 433 sözleşme numaralı tarımsal krediler sözleşmesine dayanılarak .... Köyleri Tarımsal Kalkınma Kooperatifine tarımsal kredi kullandırıldığını, davalıların sözleşmeyi müşterek borçlu ve müteselsil kefil olarak imzaladıklarını, keşide edilen kat ihtarnamesine rağmen borcun ödenmemesi üzerine başlatılan ilamsız icra takibine itiraz ettiklerini ileri sürerek, davalı-borçluların itirazlarının iptaline ve %40 icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
 

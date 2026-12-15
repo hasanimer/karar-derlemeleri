@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2026/138 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191875400)
+
 Davalı vekili cevap dilekçesi ile; müvekkili ile davalı arasında yapılan sözleşme ile müvekkili tarafından yapımının üstlenildiği ... sitesine ilişkin araziden geçen enerji hattının deplase edilmesi işinin davacı tarafından anahtar teslim olarak üstlenildiğini, işin 45 günlük mutad sürede bitirilmesi gerektiğini, ancak davacı ile yapılan sözleşmenin imzalanmasından sonra davacıya yapılan peşinat ödemelerinden sonra işin geciktirildiğini, 20/07/2016 tarihli tutanak ile davacının gerekli tedbirleri almadığından kazaya neden olduğunun tespit edildiğini, dava konusu parsele ilişkin ... ruhsatının davacının gecikmeleri nedeniyle 1 yıl gecikme ile 22/08/2016 tarihinde alındığını, davacı tarafından işin 1 yıl geciktirildiğini, işin halen davacı tarafından tamamlanmadığını, bir kısım alt ... ve açıkta kalan kabloların bir kısmının müvekkilince 10.000,00 TL harcama yapılarak kapatıldığını, halen açıkta kalan kabloların mevcut olduğunu, ... ruhsatı alabilmek için ...
 
 …
@@ -50,6 +52,8 @@ Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b.1 maddesi
 
 ## İstanbul BAM 9. HD 2025/2003 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183453200)
+
 Dava, trafik kazası nedeniyle maddi tazminat istemine ilişkin olup istinaf açısından uyuşmazlık konusu HMK'nın 355.
 
 …
@@ -65,6 +69,8 @@ Davaya konu rizikonun tarihi 04/01/2015 ile Kara Taşıtları Kasko Sigortası G
 A-Davalı vekilinin istinaf başvurusunun KISMEN KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2025/1838 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184649800)
 
 Davalı vekili, savunmasında özetle; davalı müvekkilinin dava dışı ... ... AŞ ile yaptığı anlaşma gereği davacının Slovakyada mukim dava dışı ... ... isimli firmadan satın aldığı 3 palet ve brüt 1254 kg ağırlığındaki tekstil ipliği yükünün Slovakyadan Türkiyeye taşınması işini üstlendiğini, 28.02.2023 tarihinde teslim alınan yüklerin, taşınma sırasında çıkan yangın sonucu zayi olduğunu, bu kapsamda öncelikle söz konusu yükün akdi taşıyanı ... ...
 
@@ -86,6 +92,8 @@ HMK'nın 353/1.a.6. maddesi uyarınca, ilk derece mahkemesinin istinafa konu kar
 
 ## İstanbul BAM 40. HD 2025/1616 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179115600)
+
 Davacı vekili dava dilekçesinde özetle; 23/08/2007 tarihinde ...'ın idaresindeki ... plakalı araç ile ...'ın (müteveffa) idaresindeki ... plakalı aracın çarpışması sonucunda ölümlü ve yaralanmalı trafik kazası meydana geldiğini, meydana gelen kaza sebebiyle ... plakalı araçta yolcu konumunda bulunan müvekkili ... ...'ın ağır şekilde yaralanmış ve felç kalmış olduğunu, kazada davalı sigorta şirketi tarafından düzenlenen ZMSS poliçesi ile sigortalı ... plakalı araç sürücüsünün %100 oranında asli ve tam kusurlu olduğunu, davaya konu başvuruya ilişkin olarak 15 yıllık zaman aşımı süresinin uygulanması gerektiğini, davacının belirtilen kazaya yönelik olarak cismani zararlarının tazmini amacıyla İstanbul Anadolu 1.
 
 …
@@ -99,6 +107,8 @@ Asliye Ticaret Mahkemesinin 2022/623 Esas sayılı dosyası ile davacının kaza
 Davacı vekilinin istinaf başvurusunun HMK'nin 353/1-b/1. maddesi gereğince esastan reddine …
 
 ## İstanbul BAM 43. HD 2025/1587 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185355300)
 
 İLK DERECE MAHKEMESİ KARARI : İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Toplanan deliller sonucu mahkememizce yapılan yargılama sonucunda; dava konusu uyuşmazlığın davacı tarafından davalıya akaryakıt alımı için 15.05.2012 tarihinde gönderilen tarihli 50.000,00.TL tutarındaki banka transferi sonucu davalı tarafın edimini yerine getirmemesi nedeniyle paranın kendisine iadesi talebinden ibaret olduğu anlaşılmıştır. Davacı taraf bu hususu defterlerine kaydetmemiştir.
 
@@ -119,6 +129,8 @@ Davacı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu 
 
 ## İstanbul BAM 45. HD 2025/1510 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188837300)
+
 Mahkemece, "...Kök raporda özetle, davacının üstlendiği işlere ilişkin faturaların düzenlediği ve defterlerine kaydettiği, davalının defterlerini ibraz etmediği, davacının 977.616,04 TL ve 329.989,77 euro alacaklı olduğu, takip öncesi davalıya ihtarname gönderilmediği için işlemiş faiz istenemeyeceği, hakediş ve metrajlar sunulması halinde teknik olarak değerlendirme yapılabileceği belirtilmiştir.Eksiklikler tamamlanarak ek rapor alınmasına karar verilmiş, 31/07/2024 tarihli ek raporda tarafların 2018 yılı BA/ BS formlarının birbiriyle uyumlu olduğu, davacının düzenlediği tüm faturaların davalının kayıtlarında da yer aldığı, kök rapordaki görüşlerin korunduğu ve davacının 977.616,04 TL ve 329.989,77 Euro alacaklı olduğu belirtilmiştir.Bilirkişi raporun davacı yazılı beyan sunmuştur.
 
 …
@@ -131,6 +143,8 @@ O halde; faturaya konu işlerin teslim tarihi belirlenmek suretiyle TBK’nın 1
 Davalının istinaf başvurusunun KABULÜ ile, İSTANBUL ANADOLU 3. ASLİYE TİCARET MAHKEMESİ'nin 12/02/2025 tarihli ve 2021/913 Esas 2025/150 Karar sayılı kararının 6100 sayılı HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2025/1414 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185709700)
 
 Davacı vekili dava dilekçesi ile; Müvekkili ...
 

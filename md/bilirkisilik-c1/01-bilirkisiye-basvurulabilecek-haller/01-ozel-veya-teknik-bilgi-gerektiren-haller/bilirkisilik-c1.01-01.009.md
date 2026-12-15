@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2023/33 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980328100)
+
 Davacı vekili dava dilekçesinde; davalı tarafından zorunlu mali sorumluluk sigortası ile sigortalı olan aracın 29.07.2020 tarihinde karşıdan karşıya geçmekte olan yaya ...'ye çarptığını ve ...'nin meydana gelen olay nedeniyle vefat ettiğini, müvekkilinin müteveffanın annesi olduğunu ve meydana gelen olay nedeniyle müteveffanın desteğinden yoksun kaldığını, yapılan ödemenin zararı karşılamadığını belirterek fazlaya ilişkin talep hakkı saklı kalmak üzere 5.000,00 TL destekten yoksun kalma tazminatının kaza tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsilini talep etmiştir. Davacı vekili ıslah dilekçesi ile dava değerini 59.699,42 TL'ye yükseltmiştir.
 
 …
@@ -38,6 +40,8 @@ Değerlendirme bölümünün (2) (3) ve (4) numaralı bentlerinde açıklanan se
 
 ## Yargıtay 4. HD 2022/13357 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/922986700)
+
 Hükmüne uyulan Yargıtay (Kapatılan) 17. Hukuk Dairesinin 29/05/2017 gün 2014/23208 E. 2017/6030 K. sayılı ilamında; “…Mahkemenin hükme esas aldığı bilirkişi raporu, hem gerekçesi hem de ulaşılan sonuç bakımından yetersiz, elverişsiz ve hatalı bir rapor olduğundan hükme esas alınacak vasıfta değildir. Eksik inceleme ile karar verilemez.
 
 Bu durumda mahkemece, davaya konu kazada davacının yaralandığının sabit olduğu, 3 ayrı çarpma noktası ifade edilmiş olsa dahi davacıya bir aracın çarptığının belli olduğu, 3 ayrı ihtimal de olsa kazaya karışan ya da kazayla ilgisi bulunanların kusurlarının belirlenmesi gerektiği, bu belirlemenin özel ve teknik bilgiyi gerektirdiği, dosya kapsamına kazandırılan bilirkişi raporunun elverişsiz ve hatalı bir rapor olduğu göz önünde bulundurularak; Karayolları Genel Müdürlüğü fen heyeti ya da Adli Tıp Kurumu Trafik İhtisas Dairesinden seçilecek, konusunda uzman bilirkişi heyetinden, tüm dosya kapsamı ile taraf iddia ve savunmaları da dikkate alınmak suretiyle, kazadaki kusur durumunun belirlenmesi konusunda ayrıntılı, gerekçeli, denetime elverişli bir rapor alınarak, oluşacak sonuca göre karar verilmesi gerekirken; eksik inceleme, yanılgılı değerlendirme ve hatalı gerekçeyle, yazılı olduğu biçimde hüküm tesisi doğru görülmemiştir.” denilerek hükmün bozulmasına karar verilmiştir.
@@ -47,6 +51,8 @@ Bu durumda mahkemece, davaya konu kazada davacının yaralandığının sabit ol
 Dosyadaki yazılara, kararın bozmaya uygun olmasına, delillerin değerlendirilmesinde bir isabetsizlik bulunmamasına göre davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve yasaya uygun olan hükmün ONANMASINA ve aşağıda dökümü yazılı 6 …
 
 ## Yargıtay 4. HD 2022/12490 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892559100)
 
 Davalı vekili, davanın reddini savunmuştur.
 
@@ -60,6 +66,8 @@ SONUÇ: Yukarıda (1/a) numaralı bentte açıklanan nedenlerle davalı vekilini
 
 ## Yargıtay 12. HD 2022/10976 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840792800)
+
 HMK.'nun 266. maddesinde; "Mahkeme, çözümü hukuk dışında, özel veya teknik bilgiyi gerektiren hâllerde, taraflardan birinin talebi üzerine yahut kendiliğinden, bilirkişinin oy ve görüşünün alınmasına karar verir.” düzenlemesine yer verilmiştir.
 
 Bu durumda, Bölge Adliye Mahkemesince, işlemiş faiz miktarının hesaplanması özel ve teknik bilgiyi gerektirdiğinden mahkemece, alacaklının takip talebinde istediği işlemiş faiz miktarında fazlalık olup olmadığının tespiti için yukarıda açıklanan HMK.nun 266/1. maddesi koşullarında, dosyanın konusunda uzman ehil bir bilirkişiye tevdii olunarak, Yargıtay denetimine elverişli nitelikte rapor alınmak suretiyle, oluşacak sonuca göre bir karar verilmesi gerekirken, yapılan hesabın ayrıntısı da gösterilmeksizin borçluların faize itirazı hakkında eksik inceleme ile yazılı şekilde sonuca gidilmesi isabetsizdir.
@@ -67,6 +75,8 @@ Bu durumda, Bölge Adliye Mahkemesince, işlemiş faiz miktarının hesaplanmas�
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile ... Bölge Adliye Mahkemesi 8. Hukuk Dairesi’nin 26.01.2022 tarih ve 2022/58 E. - 2022/166 K. sayılı kararının yukarıda yazılı nedenlerle, 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/2. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 11. HD 2022/8236 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859916900)
 
 Davacı ; 01/09/2020 tarihinde cep telefonu ile Facebook isimli sosyal paylaşım sitesinde dolaşırken telefon ekranına Google'den bir bildirim geldiğini, bildirim içeriğinde hesabına para yattığına dair bir yazı olduğunu, sonra telefonuna bir çok bildirim geldiğini, hesabını kontrol ettiğinde kendi bilgisi dışında hesabından... hesabına 2.100,00 TL havale yapıldığını öğrendiğini, Ömerli Cumhuriyet Başsavcılığı'na bu durum ile şikayette bulunduğunu, davalı bankanın kendi hesabında bulunan paranın güvenliğini sağlayamadığını bu nedenle hesabından çekilen paranın banka tarafından geri ödenmesi gerektiğini ileri sürerek davanın kabulünü talep etmiştir.
 
@@ -82,6 +92,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, Adalet Bakanlığı’nın 6100 sayıl
 
 ## Yargıtay 3. HD 2022/6676 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862326900)
+
 Davacı; 30/01/2002 başlangıç tarihli ve 5 yıl süreli kira sözleşmesi uyarınca kiracısı olan davalının, göndermiş olduğu ihtarname ile kiralananın çatısının çökmesi ve kullanılamaz hale gelmesi nedeniyle sözleşmeyi feshettiğini bildirdiğini, ancak sigorta şirketi tarafından açılan dava sonucunda çatıda meydana gelen çökmede davalı kiracının %70 oranında kusurlu olduğunun tespit edildiğini, bu durumda feshin de geçersiz olduğunu, tespit dosyası ile taşınmazın altı aylık süre içerisinde yeniden kiraya verilebileceğinin belirlendiğini, bu nedenle davalı kiracının kiralananın yeniden kiraya verilebileceği 6 aylık kira bedelinden %70 kusuru oranında sorumluluğunun bulunduğunu iddia ederek; fazlaya ilişkin hakları saklı kalmak kaydıyla, 146.804,42 TL tazminatın ticari faizi ile birlikte davalıdan tahsilini talep etmiş, yargılama sırasında sunduğu ıslah dilekçesi ile talebini 424.438,73 TL’ye yükseltmiştir.
 
 Davalı, davanın reddini istemiştir.
@@ -95,6 +107,8 @@ Hal böyle olunca mahkemece; alanında uzman bilirkişiden, kiralananın kira s�
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle temyiz edilen hükmün HUMK'nın 428. maddesi gereğince, davalı yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2022/5999 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785582400)
 
 Davacı vekili, 24/01/2020 tarihinde Elazığı-Silivrice'de meydana gelen deprem sonrası müvekkilinin taşınmazının kullanılamaz hale geldiğini, binanın yıkıldığını belirterek, 89.496,57 TL ile 1.000,00 TL ekspertiz rapor ücretinin riziko tarihinden itibaren avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir …
 
@@ -113,6 +127,8 @@ O halde; davaya konu taşınmazın yapı ruhsatı, Çevre ve Şehircilik İl Mü
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2022/5850 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/862757100)
 
 Davacı vekili; taraflar arasında imzalanan eser sözleşmesinin ifası sırasında baraj temelinin büyük ve kazılan yerin derinliğinin fazla olması nedeniyle tek bir sondaj sistemiyle su seviyesinin indirilmesi teknik açıdan imkânsız, gerçekleştirilmesi halinde ise oldukça masraflı olacağından baraj temelinin iki ucuna iki farklı noktadan iki farklı (h) değerine sahip 2 ayrı sondaj yapıldığı, bu şekilde pompaj işlemlerinin sözleşme eki “memba ve mansap su pompajı projeleri” doğrultusunda tamamlandığı, her iki pompaj işlemi için birim fiyat cetvelinde belirlenen formüller çerçevesinde ilgili B-14.D/2 ve B-14.D/3 pozlarından ayrı ayrı su boşaltma zammı hesaplanması gerekirken ortada tek bir pompaj işlemi varmış gibi her iki (h) değerinin ağırlıklı ortalaması esas alınarak hesaplama yapıldığı, uygulanan hesap yönteminin sözleşme ve birim fiyat cetvelinde öngörülen usullere aykırı olduğu, hatalı hesap sonucu 03.12.2010 tarihli 117 no.lu hakedişte 2011 yılı birim fiyatlarıyla KDV dahil 20.252.306,82 TL eksik ödeme yapıldığını, hakedişin ihtirazî kayıtla imzalandığını iddia ederek bu miktar pompaj bedelinin dava tarihinden ticari avans faiziyle tahsilini talep etmiştir.
 
@@ -135,6 +151,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 4. HD 2022/1307 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747331300)
+
 Davacı vekili, 15/05/2018 tarihinde davalıya "genişletilmiş beyaz kasko sigorta poliçesi ile sigortalı" aracı ile seyir halinde bulunduğu sırada park yerinden çıkan plakası tespit edilemeyen araca çarpmamak için orta refüje çıkması neticesi gerçekleşen kazada araçta meydana gelen hasarın tazmini için fazlaya ilişkin haklarını saklı tutarak şimdilik 5001 TL'nin tahsiline karar verilmesini talep etmiştir. Davacı vekili bedel artırım dilekçesi ile talebini 113.791,94 TL'ye yükseltmiştir.
 
 …
@@ -147,6 +165,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 3. CD 2021/11238 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722552000)
+
 3-5271 sayılı Ceza Muhakmesi Kanununun bilirkişi atanması başlıklı 63/1 ve devamı maddelerinde çözümü uzmanlığı ve özel veya teknik bilgiyi gerektiren hallerde bilirkişinin oy ve görüşünün alınmasına karar verilebileceği ancak hakimlik mesleğinin gerektirdiği genel ve hukuk bilgisi ile çözülmesi olanaklı konularda bilirkişi dinlemeyeceği hükmüne muhalafet edilerek dosyadaki delillerin ayrıştırılması için teknik ve özel bilgisi bulunmayan mahkeme zabıt katibinin bilirkişi olarak atanması, …
 
 …
@@ -154,6 +174,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 Kanuna aykırı olup, sanık müdafiinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan, hükmün CMK'nın 302/2. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 4. HD 2021/8548 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/705815700)
 
 Hükmüne uyulan Yargıtay 17. Hukuk Dairesinin 08.11.2016 gün 2014/15217 E. 2016/10254 K. sayılı ilamında;
 
@@ -168,6 +190,8 @@ Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş
 
 ## Yargıtay 4. HD 2021/8028 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/705811900)
+
 K sayılı ilamında; “.... 6100 Sayılı HMK 266 ve devamı maddeleri gereğince çözümü özel veya teknik bilgiyi gerektiren hallerde bilirkişinin oy ve görüşünün alınmasına karar verilir, hükmüne yer verilmiştir. Dava tarihinde yürürlükte bulunan 6098 Sayılı Borçlar Kanunu’nun müteselsil borçlulukta iç ilişkiyi düzenleyen 167. maddesinde ‘‘Aksi kararlaştırılmadıkça veya borçlular arasındaki hukuki ilişkinin niteliğinden anlaşılmadıkça, borçlulardan her biri, alacaklıya yapılan ifadan, birbirlerine karşı eşit paylarla sorumludurlar. Kendisine düşen paydan fazla ifada bulunan borçlunun, ödediği fazla miktarı diğer borçlulardan isteme hakkı vardır. Bu durumda borçlu, her bir borçluya ancak payı oranında rücu edebilir. Borçlulardan birinden alınamayan miktarı, diğer borçlular eşit olarak üstlenmekle yükümlüdürler.’’ hükmü yer almaktadır. Somut olayda sigortalı muris kendisine ait olan ve davalıya zorunlu trafik sigortalı araçta yolcu konumunda olup, kaza Ergani- Diyarbakır yolunda aracın gündüz başıboş köpeğe çarpması sonucu tek taraflı olarak 8.10.2010 tarihinde meydana gelmiştir.
 Dava sigortalı yolcu murisin eşi tarafından aracın zorunlu trafik sigortacısına karşı 16.7.2013 tarihinde 6098 Sayılı Borçlar Kanunu yürürlükte iken açılmıştır. Davalı vekili yargılamada müvekkiline zorunlu trafik sigortalı aracın dava dışı sürücüsünün kusursuz olduğunu savunmuştur. Mahkemece kusur bakımından rapor alınmamış, davanın kabulüne karar verilmiştir. Kazaya ilişkin olarak Diyarbakır Cumhuriyet Başsavcılığı’nın 2010/24962 nolu soruşturma dosyasında kaza tespit tutanağına göre araç sürücüsünün olayda bir kusuru olmadığından kovuşturma yapılmasına yer olmadığına karar verilmiştir. Eksik inceleme ile hüküm kurulamaz.
 Bu durumda mahkemece alanında uzman bir bilirkişi heyetinden alınacak rapor ile tüm dosya kapsamına göre sigortalı araç sürücüsünün olayda kusuru bulunup bulunmadığı hiçbir duraksamaya yer vermeyecek şekilde belirlenerek, yukarıdaki açıklamalar ışığında raporun sonucuna göre sigortalı aracın sürücüsünün kusursuz bulunması halinde illiyet bağı kesileceğinden davanın reddine karar verilmesi, sigortalı aracın sürücüsünün bir miktar dahi olsa kusurlu bulunması halinde ise, 6098 Sayılı TBK’nın 167. maddesi gereği rücu edilebilecek başka kimse de yok ise, bu durumda davalının hükmedilecek tazminatın tamamından sorumlu tutulması gerektiğinin gözetilmemesi doğru görülmemiştir. ...” gerekçesi ile hükmün bozulmasına karar verilmiştir.
@@ -177,6 +201,8 @@ Bu durumda mahkemece alanında uzman bir bilirkişi heyetinden alınacak rapor i
 Mahkemece uyulan bozma kararı gereğince yargılama yapılmış olmasına dosyadaki yazılara, kararın dayandığı delillerle gerektirici sebeplere delillerin takdirinde bir isabetsizlik bulunmamasına göre davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 3. HD 2021/7848 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/693525000)
 
 Davacı; uzun yıllar davalı şirkete muhasebe hizmeti verdiğini, bir müddet sonra davalı şirketin aldığı hizmetin bedelini ödememeye ve ertelemeye başladığını, hizmetin yerine getirildiğine dair serbest meslek makbuzlarının davalı şirketin defter ve kayıtlarına işli olduğunu, davalı şirketten 2013 yılı için 14.160 TL, 2014 yılı için 14.160 TL ve 2015 yılının 4. ayının sonuna kadar 4.720 TL alacaklı olduğunu, borcun ödenmesi için davalı şirketin yetkilileriyle yaptığı görüşmelerden sonuç alamadığını, faizi ile birlikte toplam 36.667,67 TL olan alacağının tahsili için başlattığı takibe davalı şirket tarafından haksız olarak itiraz edildiğini ileri sürerek; davalı şirketin takibe vaki haksız itirazının iptalini ve lehine icra inkar tazminatına hükmedilmesini talep etmiştir.
 
@@ -194,6 +220,8 @@ Tarafların beyanlarının ikrar niteliğinde olup olmadığını değerlendirme
 SONUÇ: Yukarıda açıklanan nedenlerle davacının temyiz itirazının kabulü ile hükmün HUMK'nın 428 inci maddesi gereğince davacı yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2021/6478 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/734467200)
 
 Davacı vekili; davacının sağlık sigorta poliçesi kapsamında davalı nezdinde sigortalı olduğunu, 02/122015'te gelişen ani rahatsızlığı üzerine acile kaldırıldığını, ilk müdahaleden sonra özel hastanede ameliyat olduğunu, davacının bu hastaneye 12/12/2015'te 60.000,00 TL. ödediğini, davalının acil müdahale gerektiren hastalık olmama ve sözleşmedeki bekleme süresi nedeniyle ödeme yapmayı reddettiğini belirterek, fazlaya ilişkin hakları saklı kalmak kaydıyla 60.000,00 TL'nin 02/12/2015 tarihinden işleyecek avans faiziyle birlikte davalıdan tahsilini talep etmiştir.
 
@@ -213,6 +241,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların
 
 ## Yargıtay 8. CD 2021/4088 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/655052500)
+
 5271 sayılı CMK.nın 63. maddesi uyarınca çözümü; uzmanlığı, özel veya teknik bilgiyi gerektiren hallerde bilirkişinin oy ve görüşüne başvurulması gereklidir. Aynı kanunun 64. maddesine göre bilirkişiler, Bölge Adliye Mahkemelerinin yargı çevreleri esas alınmak suretiyle Bilirkişilik Bölge Kurulu tarafından hazırlanan listede yer alan kişiler arasından seçilir. 5271 sayılı CMK'nın 66. maddesine göre de bilirkişi incelemesi yaptırılmasına ilişkin kararda, cevaplandırılması uzmanlığı, özel veya teknik bilgiyi gerektiren sorularla inceleme konusu ve görevin yerine getirileceği süre belirtilir.
 
 …
@@ -220,6 +250,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların
 Yasaya aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükümlerin bu sebepten dolayı 5320 sayılı Yasanın 8/1. maddesi uyarınca uygulanması gereken 1412 sayılı CMUK.nın 321. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 9. HD 2021/3442 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/683281400)
 
 Davacı vekili, müvekkilinin çalışma döneminde 11, 12, 13, 14, 1 ,2, 3,4 ve 5. dönem TİS’ lerinin ve 2005 ve 2007 Kamu Tis Çerçeve Anlaşma Protokollerinin eksik uygulandığını öne sürerek fark ücret, ikramiye ve ilave tediye alacaklarının davalıdan tahsilini talep etmiştir.
 

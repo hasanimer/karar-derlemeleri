@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2023/2703 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936030300)
+
 Noterliği'nin 06/03/2017 tarih ve ... yevmiye sayılı ihtarnamesi ile hat doğalgaz kesintisinin müvekkilinin iş akışını engellemeyecek şekilde teknikler kullanılarak yapılmasını, yeni bağlantı nedeniyle müvekkiline katılım payı ödenmesinin tekrar talep edildiğini beyanla ,davanın belirsiz alacak davası olarak kabulünü, hakkaniyete uygun olarak tespit edilecek bağlantı katılım payının, bu yöndeki talebi içerir ihtarnamenin davalıya tebliğ tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan alınarak davacıya ödenmesine karar verilmesini talep etmiştir.Davalı vekili cevap dilekçesinde ;söz konusu katılım payının nasıl tespit edileceği, ne zaman ve kim tarafından ödeneceğinin belirlenmediğini, muhtemelen bu nedenle EPDK tarafından söz konusu yönetmelik maddesinin değiştirilerek, hattın bedelini ödemiş olan müşteriye ödemenin gerektiğinde yeni müşteri tarafından yapılacağını açıklığa kavuşturulduğunu, ancak ne zaman ve nasıl yapılacağını yani uygulamaya ilişkin usul ve esasların kurul kararı ile belirleneceğini, iş bu davanın müvekkili şirketin davalı sıfatının bulunmaması nedeniyle husumetten reddine karar verilmesi gerektiğini, davacının iddiası aksine somut olayda
 herhangi bir sebepsiz zenginleşmenin de söz konusu olmadığını, davacı şirketin daha yüksek kapasitede inşa edilen bağlantı hattından yeni bir müşteriye bağlantı yapılmasına açıkça izin verdiğini, bu durumda hiçbir taraf açısından sebepsiz zenginleşme gibi bir durumun söz konusu olmadığını, davanın yersiz ve haksız şekilde açılmış olduğunu beyanla davanın reddine karar verilmesini istemiştir.Mahkemece yapılan yargılama sonunda ; davanın reddine karar verilmiştir.Mahkemece verilen kararı,davacı vekili istinaf etmiştir. Dairemizin 2021/1072 E., 2022/1073 K., 08/04/2022 tarihli ilamı ile "somut olaya gelince; mahkemece yargılama sırasında bilgisine başvurulan bilirkişi heyeti tarafından düzenlenen raporda; Doğal Gaz Piyasası Dağıtım ve Müşteri Hizmetleri Yönetmeliğinin 36.maddesi ve ilgili diğer maddeleri ile EPDK'nın konuya ilişkin güncel kararları somut olaya uygulanmadan değerlendirme yapılmıştır.
 
@@ -29,12 +31,16 @@ Bu sebeplerle, Mahkemece; yargılamada alınan son bilirkişi raporunu düzenley
 
 ## İstanbul BAM 3. HD 2023/2451 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936501500)
+
 Tarafından yapılan Ödemenin İncelenmesi ile ilgili rapor bölümünde;Davalı yanca dosya içerisinde çeşitli kereler belirtildiği üzere, ... isimli şirketten davacıya 09.08.2011 tarihinde ... Bankası - Konyaaltı Şubesi IBAN: TR... hesaptan ... Bankası Tuzla Şubesine ... adına (İBAN: ... hesaba ... Ödemesi açıklaması ile ödeme yapıldığı banka dekontu ile sabittir. 09.08.2011 tarihinde TCMB Döviz Alış Kuru 1 Euro:2,5139 TL dir.Buna göre yapılan ödemenin TL karşılığı (10.500,00 x 2,5139 ) 26.395,95 TL dir. İşbu tutar davacının kayıtlarında yer almamaktadır. Yine dosyada mevcut ve ... şirketi tarafından verildiği kaşe ve yazımuhteviyatından anlaşılan belgede; işbu tutarın davacıya ... Yatçılık Şirketine (davalıya) iletilmek üzere ödendiği hususu açıktır. Davacının işbu kendisine ödendiği dekont ile sabit tutarı davalıya ödemediği de yine kendi ve davalı kayıtları ile sabittir." şeklinde görüş bildirildiği görülmektedir.Ödeme tarihinin mutabakat tarihinden sonra olduğu anlaşılmaktadır. ... şirketinin yaptığı ödeme olup olmadığı yönünden bilgi ve belge bulunmamaktadır.
 
 Ancak ,mahkemece mutabakatta yazılı olan ve işlerin bitirilmesi halinde ödeneceği şeklinde mutabakata not düşülen toplam 48.762,00 TL alacakla ilgili işlerin bitirilip bitirilmediği üzerinde durulmadan ,taraflardan bu yönde beyan ve belge istenmeden,bu miktar hakedişin davacı alacağından düşülmesi suretiyle belirlenen asıl alacak miktarı üzerinden takibin devamına karar verilmesi hukuka aykırı olmuştur.Zira,mutabakat metninin bağlayıcı olduğu kabul edildiğine göre ,bu metne göre yapılacak hak ediş ödemelerinin alacak miktarına etki edeceği açıktır.Bu yönden eksik inceleme sözkonusu olmakla ,Dairemizce dosya içerisine kazandırılan yazı cevapları da dikkate alınarak ,,05.06.2011 tarihli , iki sayfadan oluşan, 08.04.2008 tarihinden 24.05.2011 tarihine kadar olan süreci gösteren Mutabakat Metni olarak isimlendirilen ve bağlayıcı olduğu yukarıda açıklanan belge içeriği ve metne sonradan işlenen beyanlar doğrultusunda tesbit edilen alacak kalemi içinde dava dışı ... hak edişi 32.986,00 TL ile ... hak edişi 15.766,00 TL olmak üzere 48.762,00 TL nin de bulunduğu, mutabakat metninde ilave olarak el yasızı ile , 48.762,00 TL nin bu işlerin tamamlanmasından sonra ödeneceğinin belirtilmesi
 sebebiyle ,bu ödemelerin yapılıp yapılmadığı ve buna göre alacak miktarının tesbiti yönünden evvelce rapor tanzim eden mali müşavir bilirkişiden Ek Rapor veya mümkün olmadığı takdirde uzman başka bir bilirkişiden rapor alınmak suretiyle sonuca gidilmesi gerekmekle,Davalı birleşen dosya davacısının istinaf başvurusunun kabulü ile, kararın, HMK 353/1-a-6 maddesi uyarınca kaldırılmasına karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 14. HD 2023/1799 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/967264000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Yukarıda yapılan açıklama ve sözü edilen kurallarla birlikte somut olay değerlendirildiğinde; Mahkememizce ticari defterlerini sunmaları için taraflara süre verilmiş olup davacı defterleri üzerinde yapılan inceleme sonucu alınan bilirkişi raporu ile talep edilen alacağın varlığı kanıtlanmıştır.
 
@@ -52,6 +58,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle;Davalı vekilinin istinaf başvurus
 
 ## İstanbul BAM 45. HD 2023/1751 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974853400)
+
 Bilirkişi heyetince düzenlenen 10.09.2020 tarihli 2. Ek raporda;
 HMK 74 maddesi uyarınca konkordatoyu kabul konusunda açıkça yetki içeren vekaletnamelerin bir araya getirilmesi gerektiği, projeye 44 kabul oyu veren alacaklının sadece 1 tanesini kabul oyunun uygun olduğu kalan 43 kişinin vekaletnamelerininde ise konkordatoyu kabulü konusunda özel yetkili bulunmadığı, bu haliyle projenin yeterli çoğunluk tarafından kabul edilmemiş olduğu, uygun vekaletname sunması halinde ise İİK'nin 302 maddesi uyarınca projenin yeterli çoğunluk tarafından kabul edilmiş olduğu kanaat ve sonucuna varıldığı belirtilmiştir.Bilirkişi heyetince düzenlenen 02.12.2021 tarihli 3. ek raporunda; somut olayda konkordatonun kabulü için İİK 302 maddesinde öngörülen nisabı sağlandığı, ancak Aralık 2018 tarihi itibariyle şirkete varlıkların toplam rayiç 49.535.000,00 TL olup bu varlıklar üzerine toplam 4.580.000 TL tutarda rehin bulunduğu, bu haliyle adi alacakların alacakların ödenmesinde kullanılabilecek kaynak toplamının 44.955.000,00 TL olduğu, projeye göre iflas tarihi itibariyle mevcut olan alacakların %25'inin konkordato tasdik kararın kesinleşmesinden sonra tek seferde ödenmesini teklif edildiği, ancak kaynaklara bakıldığında iflas tarihi itibariyle mevcut olan
 alacakların ödenmesinin rahatlıkla yettiği gibi iflas tarihinden sonraki dönem için de faiz ödenebileceği anlaşıldığı, bu haliyle sunulan teklifin kaynaklarla orantılı olmadığı, konkordatonun tasdiki şartlarından birinin de iflasa nazaran elverişli olması gerektiği, Aralık 2018'de alınan kıymet takdir raporuna göre şirketin varlıklarının rayiç değerinin 49.535.000,00 TL olduğu, aradan geçen 3 yıla rağmen varlık değerinin hiç artmadığı kabul edilse dahi iflas tasfiyesinin devamı halinde müflis şirketin varlıklarının paraya çevrilmesinde iflas masasını en az 24.767.300,00 TL intikal edeceği ve rehinli alacakları ödenecek miktar tenzil edildiğinde adi alacakların alacaklarının ödenmesine 20.187.500 TL kalacağı ancak konkordato teklifi ile 6.933.400,97 TL ödemesi nazara alındığında müflis şirket yönünden İİK'nin 305, f.1,bent (a) hükmünde öngörülen tasdik şartının gerçekleşmediği belirtilmiştir.
@@ -61,6 +69,8 @@ alacakların ödenmesinin rahatlıkla yettiği gibi iflas tarihinden sonraki dö
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı-alacaklı istinaf başvurusunun 6100 sayılı HMK'nin 353/1-b1. maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2023/1722 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985925500)
 
 Davalı vekili cevap dilekçesinde özetle; taraflar arasında akdedilen 14/12/2001 tarihli protokolün 5.maddesi gereğince tahkim itirazında bulunduklarını, dava konusu talepler yönünden zamanaşımı sürelerinin geçtiğini, Başkanlıkça devralınan hak ve yükümlülüklerin sadece mülkiyeti Başkanlığa devredilen taşınmazlarla sınırlı olduğunu, Başkanlığa devredilen taşınmazlarla ilgili hak ve yükümlülüklerden sadece devir protokol tarihi olan 14/12/2001 tarihinden sonraki iş ve işlemlerden kaynaklananların Başkanlığa ait olduğunu 14/12/2001 tarihinden önceki iş ve işlemlerle ilgili hak ve yükümlülüklerin ise tasfiye halindeki Bankaya ait olup bunlarla ilgili hukuki işlemlerinde Bankanın sorumluluğunda olduğunu savunarak davanın usul ve esastan reddini istemiştir.
 
@@ -80,6 +90,8 @@ Ne var ki 15.11.2016 tarihli bilirkişi raporunda dava konusu alacak kalemleri o
 
 ## Ankara BAM 27. HD 2023/1214 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/974579100)
+
 İlk Derece Mahkemesince:Tarafların delillerinin toplanıldığı, Ankara 4.
 
 …
@@ -92,6 +104,8 @@ Taraf vekillerinin istinaf başvurularının 6100 Sayılı HMK'.nın 353/1-b.1 m
 
 ## İstanbul BAM 40. HD 2023/1178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933701400)
+
 Gerekçeli karar elektronik tebligat yoluyla 24/1/2021 günü tebliğ olunmasına karşın, HMK'nin 345'inci maddesinde öngörülen iki haftalık istinaf kanun yolu başvuru süresi geçtikten sonra Ulusal Yargı Ağı Bilişim Sistemi vasıtasıyla 10/2/2021 günü sunduğu dilekçe ile istinaf kanun yoluna başvuran ... ve ... vekilinin istinaf dilekçesinin aynı Kanunun 352'nci maddesinin 1'inci fıkrasının, "c" bendi uyarınca reddine karar verilmesi gerekmiştir.Asıl davada davacılar ... ve ... vekilinin istinaf kanun yolu başvurusu üzerine yapılan incelemede:
 Makine Mühendisi bilirkişi tarafından düzenlenen 10/11/2017 tarihli raporda yönetimindeki ... plakalı otomobil ile meskun mahaldeki tek yönlü caddede, caddeyi ve caddedeki araç trafiğini gereği gibi kontrol etmeyen dalgın seyreden, ışıklı kavşağa yaklaştığında yavaşlamayan, ışıklı kavşakta kırmızı ışık yandığı halde durmayan ve kırmızı ışıkta kavşağa girip sola dönüş yaparak kazaya neden olduğu sabit olan ...'in %75 oranında birinci derecede, yönetimindeki ... plakalı otomobil ile meskun mahalde tek yönlü caddede, caddeyi ve caddedeki araç trafiğinin gereği gibi kontrol etmeden dalgın seyreden ışıklı kavşakta karşı yönde gelen ve kırmızı ışıkta hatalı sola dönüş yapan aracı önceden görerek etkili ve yeterli önlem alamayan sürücü ...'ın ise %25 oranında ikinci derecede kusurlu olduğu, davacıya ait ... plakalı otomobilin onarımı için 14 iş gününe gereksinim duyulacağı bildirilmiş, 1'inci ve 2'nci ek raporlarda aynı sonuca ulaşılmış;
 İstanbul Teknik Üniversitesi ve Yıldız Teknik Üniversitesi Öğretim Üyelerinden oluşturulan bilirkişiler kurulu tarafından düzenlenen raporda da davacı otomobil sürücüsü ... %90, davalı otomobil sürücüsü ...'in ise %10 oranında kusurlu olduğu, davacıya ait ... plakalı otomobilin hasar durumuna göre onarım süresinin 14 günü gerektirdiği, buna göre iki hafta ve iki güne denk gelen 14 günlük onarım süresine göre kazanç kaybı veya araç kiralama bedeli ödenmesi gerektiği bildirilmiş, Adli Tıp Kurumu (ATK) Trafik İhtisas Dairesi tarafından önceki raporlar irdelenerek düzenlenen 14/8/2020 tarihli raporunda da davalı sürücü ...'in %10, davacı sürücü ...'in ise %90 oranında kusurlu olduğu belirtilmiştir.
@@ -103,6 +117,8 @@ KARAR: Gerekçesi yukarıda açıklandığı üzere;1-İlk derece mahkemesinin y
 
 ## İstanbul BAM 40. HD 2023/969 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912973000)
+
 Dava, davacı sigorta şirketi tarafından kasko sigortasıyla teminat altına alınan aracın, üretim hatasından kaynaklı yanması sonucu ortaya çıktığı iddia olunan hasarın, TTK'nın 1472. maddesi uyarınca halefiyet hakkına dayalı olarak aracın üreticisi olan davalı şirketten rücuen tahsili istemine ilişkindir. Davalı vekili, her ne kadar üreticinin sorumluluğunun, Tüketicinin Korunması Hakkındaki Kanuna tabi hukuki ilişkilerde ve ayıp sebebiyle uğranılan zararlarla sınırlı olarak değerlendirilebileceği, tacirler arasında yapılan satış sözleşmesinin tarafı olmadıklarını, dolayısıyla, TBK'nın satışa ilişkin hükümlerinin, taraflar bakımından bir geçerliliğinin bulunmadığı, kaldı ki bu hükümlerde üreticinin ayıptan kaynaklı sorumluluğuna gidilebileceğine dair herhangi bir düzenleme bulunmadığı savunulmuş ise de; davalı şirketin aracın üreticisi olduğu, davalı şirketin sorumluluğunun vermiş olduğu garantiden doğacağı, bir başka ifadeyle, bu aracın üreticisi olarak garanti veren sıfatıyla maldaki üretimden kaynaklı bir ayıptan doğan zarardan sorumlu olduğu (Yargıtay 11. Hukuk Dairesi 2021/8803 E. - 2022/9520 K.; 19.
 Hukuk Dairesi 2016/3962 E. - 2016/13032 K.; aynı daire 2016/4075 E. - 2016/13270 K.), sigorta şirketi bakımından dava açma süresinin ödeme tarihinden itibaren başlayacağı, 28/05/2018 tarihinde yapılan ödemeden sonra, 17/08/2018 tarihinde açılan davanın, mahkemece isabetli bir şekilde tespit edildiği üzere, kıyasen uygulanabilecek nitelikte olan haksız fiillere ilişkin zamanaşımı süresi içerisinde açıldığı, aracın yanarak kullanılamaz hale gelmiş olması nedeniyle, ayıp ihbarının konusunu oluşturacak bir husus olmadığı, dolayısıyla, pasif husumet, ayıp ihbarının yapılmamış olması ile ticari satım ve zamanaşımına ilişkin istinaf itirazlarının yerinde olmadığı kabul edilmiştir.Garanti süresinin başlangıç tarihi, davaya konu sigortalı aracın satış bayisine faturalandırıldığı tarih değil, aracı sahiplenip kullanmak amacıyla satın alan nihai kullanıcı açısından gerçekleşen ilk trafiğe tescil tarihinin esas alınması gerekir. Bilirkişi raporundaki değerlendirme de bu yöndedir.
 
@@ -113,6 +129,8 @@ tamamen yanarak kullanılamaz hale gelen aracın hurda demir üzerinden sovtaj b
 KARAR: Yukarıda açıklanan gerekçe ile; 1-Hukuk Muhakemeleri Kanununun 353/1-b/1. maddesi uyarınca davalı ... AŞ vekilinin istinaf başvurusunun esastan reddine …
 
 ## İzmir BAM 20. HD 2023/927 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912606900)
 
 Davalı vekili cevap dilekçesinde özetle; işbu davanın müvekkili şirketin adresinin bulunduğu İstanbul Anadolu Mahkemesinde açılması gerektiğini ve mahkememizin yetkisiz olduğunu, müvekkili şirket tarafından davalıya sigorta poliçesine uygun olarak toplam 115.134,00 TL ödeme yapıldığını, müvekkilinin sorumluluğunun teminat limiti ile sınırlı olduğunu, kabul anlamına gelmemek kaydıyla davacı taraf iddia ettiği zarar miktarını ispatlarsa meydana gelen zarar sigorta bedelini aşacağından eksik sigorta uygulaması yaparak zarar miktarının tespit edilmesi gerektiğini, davacının talebinin fahiş olduğunu bildirerek, davanın reddine karar verilmesini talep etmiştir.
 
@@ -134,6 +152,8 @@ Taraf vekillerinin Karşıyaka Asliye Ticaret Mahkemesi'nin 26/12/2019 tarihli 2
 
 ## Ankara BAM 31. HD 2023/340 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882295800)
+
 Davacı vekili istinaf başvuru dilekçesinde özetle; eksik inceleme ve yetersiz bilirkişi raporuna dayalı karar verildiğini, rapora itirazlarının değerlendirilmediğini, davalı şirketin sözleşme gereği sistemin tüm şifre ve parolalarını kilitli yerlere ait anahtarları müvekkile teslim etmediğini, muayene ve kabul heyetinini ilk kısım işin testlerini yaparak 11/01/2019 tarihinde kabulünü yaptıklarını, 260.000 EURO ödeme yapıldığını, şikayet üzerine inceleme heyeti kurulduğunu, eksik ve kusurların tespit edildiğini, 08/11/2019 tarihli ihtarlarındaki hususların yerine getirilmediğini, bu nedenle sözleşmeyi feshettiklerini, davalının hileli ve teknik gereklere uygun olmayan imalat yaptığını, sözleşmenin 3.1 maddesinin bunu düzenlediğini, inceleme heyetinin çalışmasına davalı tarafından destek verilmediğini, şifrenin paylaşılmadığını belirterek yerel mahkeme kararının kaldırılmasını talep etmiştir.
 
 …
@@ -147,6 +167,8 @@ Somut olayda Mahkemece yüklenicinin genel ihbar yükümlülüğünün tartış�
 O halde Mahkemece yapılacak işlem; gerekirse yeniden keşif icra edilerek bilirkişi heyetinden tarafların itirazlarını ve Dairemizin kaldırma gerekçelerini karşılar ek rapor alınması; bu kapsamda bilirkişiler tarafından keşifte davacı tarafından gösterilmediği gerekçesiyle değerlendirme dışı tutulan hususların gerekirse davacı tarafa HMK'nın 31. Maddesi kapsamında açıklama da yaptırılarak dava dilekçesi kapsamında olumlu veya olumsuz olarak değerlendirilmesi, davacı tarafın parola, dolap anahtarı ve benzeri verilmediği yönündeki iddialarının bu hususların sözleşmeye dahil olup olmadığı, sistemin çalışmasına engel olup olmadığı gibi hususlarda tartışılması, bilirkişinin sözleşme konusu işle ilgili şartnamenin fen ve sanat kurallarına uygun olmadığı yönündeki tespitinin yüklenicinin genel ihbar yükümlülüğü kapsamında tartışılması, kabule göre ayıbın türü, niteliğinin belirlenmesi, eksik işler yönünden ise iş sahibinin ayıp ihbarında bulunma yükümlülüğünün bulunmadığının dikkate alınması ile ulaşılacak sonuca göre karar verilmesinden ibaret olacaktır.
 
 ## Ankara BAM 26. HD 2023/305 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897927100)
 
 Davacı vekili, 12.02.2017 tarihinde davalılardan ...
 

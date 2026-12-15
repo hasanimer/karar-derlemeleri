@@ -35,6 +35,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 9. HD 2026/837 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203323000)
+
 Davacı vekili dava dilekçesinde; müvekkilinin dava dışı ... ve ... Bakanlığının alt işveren Şirketleri nezdinde 07.09.2010-31.01.2024 tarihleri arasında aralıksız ve kesintisiz olarak makam şoförü olarak çalıştığını, davalı Şirket yetkililerince, ihale döneminin sona ermesi sebebiyle tüm personelle ihtiyari arabuluculuk sürecinin gerçekleştirileceği, söz konusu sürece katılmak istemeyenlerin yeni ihale döneminde işbaşı yapmasının mümkün olmayacağı söylenerek arabuluculuk sürecinin yürütüldüğünü, müvekkili ve iş arkadaşlarının sürece dâhil olmak zorunda kaldıklarını, ihtiyari arabuluculuğa ilişkin anlaşma belgesinin, müzakere yapılmaksızın, baskı ve iş tehdidi altında imzalandığını, daha sonradan arabulucunun davalı Şirketin avukatı olduğunu öğrendiklerini iddia ederek arabuluculuk tutanağının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -55,6 +57,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 h
 
 ## Yargıtay 10. HD 2025/11206 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168705200)
+
 Davalı ... vekilinin cevap dilekçesinde; müvekkil asıl işveren ile yaptığı iş sözleşmesi gereğince taşeronluğunu üstlendiği inşaatta, davacı 15.03.2018 tarihinde iş kazası sonucu yaralandığını, davalı .............Gıda ve Marketçilik İmalat San. Tic.
 
 …
@@ -68,6 +72,8 @@ Anlaşma tutanağı; yanılma (hata, TBK. mad. 30 vd , Ki, TBK. mad. 31/1.5 “Y
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 9. HD 2025/9487 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189333300)
 
 Davalı, davaya karşı cevap dilekçesi sunmamıştır.
 
@@ -86,6 +92,8 @@ imzalanmasına ilişkin hileli davranışlarda bulunduğuna ya da korkutma yoluy
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2025/7066 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174513800)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 19.02.2021-10.01.2024 tarihleri arasında davalı yanında çalıştığını, 10.01.2024 tarihinde insan kaynaklarına yönlendirildiğini, burada davalı tarafından iş sözleşmesinin sonlandırılarak işten çıkışının verildiğini ve birtakım evrakın imzalatıldığını, işe iade davası açtığından imzaladığı evrak arasında ihtiyari arabuluculuk belgesi olduğunu fark ettiğini, anlaşma belgesinin imzaladığını bilmediğini, ilgili tutanağın iş çıkışı işlemleri sırasında müvekkiline bilgi verilmeden arada aldatılarak, hata, hile ile imzalatılmış olabileceğini ileri sürerek 11.01.2024 tarih ve 2024/26679 No.lu ihtiyari arabuluculuk belgesinin iptalini talep etmiştir.
 
@@ -107,6 +115,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 h
 
 ## Yargıtay 9. HD 2025/6137 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172427600)
+
 Davalı vekili cevap dilekçesinde; davacının 25.08.2023 tarihli dilekçe ile artık çalışmak istemediğini belirterek istifasını sunduğunu, davacının istifa dilekçesi dikkate alındığında, davacının kıdem ve ihbar tazminatı talebinde bulunmasının hakkaniyete aykırı olduğunu, kaldı ki davacının da bu hususta Şirketten talepte bulunmadığını, ancak arabuluculuk görüşmesinde arabulucunun davacıdan tek tek hangi kalemlerden ne kadar talepte bulunduğunu sorgulaması üzerinde davacının yıllık ücretli izin ve Ağustos ayı ücreti dışında da ödeme talep ettiğini, ekstra ödemeler için yapılan uzun pazarlıklar sonrası müvekkili Şirketin sahibi M.D'nin talimatıyla ekstra bedelin anlaşmaya eklendiğini, 42.267,98 TL üzerinden tüm işçilik alacakları için anlaşma sağlandığını, davacı yanın gabin nedeniyle haksızlığa uğrayacak deneyimsizlikte bir personel olmadığını, arabuluculuk kapsamında anlaşılan bedelin 06.09.2023 tarihinde ödendiğini, davacının iş sözleşmesinin feshi sürecinde uzun yıllar müvekkili Şirket bünyesinde insan kaynakları departmanında çalışmış, iş hukuku hakkında bilgi sahibi olan Z.C'nin yakın zamanda Şirketten ayrılacağından kendi işçilik alacakları için arabulucuya başvuracağını ve ön
 görüşme yaptığını belirttiğini, davacıya da haklarını güvenceye almak için aynı süreci tavsiye ettiğini, bunun üzerine davacının ...'nin görüştüğü arabulucuya gitmek istediğini Şirket yetkililerine bildirdiğini, fesih akabinde Z.C. ile birlikte arabulucunun ofisine görüşme yapmaya gittiklerini, davacının iddiasının aksine iş sözleşmesi sonlanan işçilerin kendi aralarında karar alıp haklarını korumak için kendi hür iradeleri ile başvurduğu bir arabuluculuk sürecinin söz konusu olduğunu, görüşme yapılan adresle müvekkili Şirketin bir ilişiğinin mevcut olmadığını, arabuluculuk görüşmesi başlamadan evvel arabulucu tarafından arabulucunun tarafsızlığı ve bağımsızlığından şüphe duyulması hâlinde sürecin her zaman sonlandırılabileceğinin izah edildiğini savunarak davanın reddini istemiştir.
 
@@ -125,6 +135,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 h
 
 ## Yargıtay 9. HD 2025/5607 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172836700)
+
 Davalı vekili cevap dilekçesinde; dava dilekçesinde, davacı Şirket tarafından alınıp uygulanması istenen kararları uygulayan müvekkilinin, bu uygulamalar nedeniyle suçlandığını, Şirketin bilgisi dâhilinde olmayan hiçbir işlemin davalı tarafından yapılmadığını, davacının işbu davayı açarak müvekkiline ödemesi gereken işçilik alacaklarından haksız ve kötüniyetli olarak kurtulmaya çalıştığını savunarak davanın reddine karar verilmesini istemiştir.
 
 …
@@ -141,6 +153,8 @@ fiilinde bulunduğu, davacı işverenin iş sözleşmesi sırasında bu davranı
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2025/4925 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175780800)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalı işyerinde 01.04.2019 tarihinde işe başladığını, 05.03.2022 tarihine kadar genel müdür sıfatıyla çalıştığını, çalıştığı işyerine önemli ölçüde katkıda bulunduğunu, çalıştığı süre boyunca işverenin nedensizce mobbingine (psikolojik taciz) maruz kaldığını, manevi olarak yıprandığını, fiziksel sağlığını kötü etkilediğini, müvekkiline karşı yapılan en son çok hissedilir baskıdan sonra müvekkilinin neler olduğunu anlamadan çok az bir tazminat bedeli ile işten çıkarıldığını ve işten çıkışı için gerekli belgeler adı altında hileyle aldatılarak arabuluculuk tutanaklarının imzalatıldığını, yapılan hileli davranışlarla evrakların müvekkiline okutulmadığını, iradesinin sakatlandığını iddia ederek ihtiyari arabuluculuk anlaşma belgesinin iptaline karar verilmesini talep etmiştir.
 
@@ -161,6 +175,8 @@ Davalı vekili cevap dilekçesinde; davacının 03.04.2019-05.03.2022 tarihleri 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2025/4056 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168999900)
 
 Davacılar vekili dava dilekçesinde; müvekkili ...... Adi Ortaklığının, Büyükyalı isimli inşaat projesinin yüklenicisi olduğunu, proje inşaatının son aşamasına gelindiğini, davalı .. .. İnş.
 
@@ -183,6 +199,8 @@ yazıldığı, davacı asıl işverenler tarafından davalı alt işveren firman
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2025/2382 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1133271000)
 
 Davacı vekili asıl dava dilekçesinde; davacının, davalı işyerinde resepsiyon görevlisi olarak 02.01.2018 tarihinden iş sözleşmesinin haksız olarak feshedildiği 19.12.2022 tarihine kadar çalıştığını, müvekkilinin iş sözleşmesinin oldu bittiye getirilmek suretiyle ve planlı bir şekilde otele davet edilen bir arabulucu aracı kılınarak işverenin talepleri doğrultusunda düzenlenen arabuluculuk tutanağı ile feshedildiğini, iş sözleşmesini sonlandırma işleminin müvekkilinin gerçek iradesini yansıtmadığını ileri sürerek iş sözleşmesinin feshini içeren ihtiyari arabuluculuk anlaşma tutanağının iptaline karar verilmesini talep etmiştir.
 
@@ -207,6 +225,8 @@ Davalı vekili asıl davaya cevap dilekçesinde; davacının, arabuluculuk süre
 Davacı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usul ve kanuna uygun olan kararın ONANMASINA …
 
 ## Yargıtay 9. HD 2025/789 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123530100)
 
 Davacı vekili; müvekkilinin davalı firma bünyesinde 29.3.2018-20.01.2022 tarihleri arasında üretim elemanı olarak çalışmaya başlayıp geçirdiği iş kazası sonucu danışma ve güvenlik görevlisi olarak çalışmaya devam ettiğini, işverence kendisine iş sözleşmesinin gerekçesiz feshedildiği bildirilip eline arabuluculuk ofisinin telefon numarası verildiğini, aradığında büro çalışanı M.G İle görüştüğünü, yarına gelin belgeleri hazırlarım imzalarsınız dediğini, ertesi gün gittiğinde arabulucu E.S. ve Şirket avukatı O.Y. olmadığı hâlde ofis çalışanı M.G. tarafından getirilen ve önceden arabulucu ve Şirket avukatınca imza edilmiş belgeleri kendisinin de imzaladığını, herhangi bir arabuluculuk sürecinin gerçekleşmediğini, işten tazminatsız kovulacağı söylendiğinden mecburen miktar gerçek alacağından düşük de olsa arabuluculuk belgesini imzaladığını ileri sürerek işveren-işçi uyuşmazlığı konulu ihtiyari arabuluculuk tutanağının ve anlaşma belgesinin iptaline karar verilmesini talep etmiştir.
 

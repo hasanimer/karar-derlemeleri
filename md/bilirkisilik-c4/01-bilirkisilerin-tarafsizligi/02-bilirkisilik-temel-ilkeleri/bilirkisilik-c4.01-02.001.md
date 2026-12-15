@@ -98,6 +98,8 @@ Dava dosyasının incelenmesinden; .... İdare Mahkemesince davanın reddi yolun
 
 ## Danıştay 6. D. 2023/8664 E., 2024/3517 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087360600)
+
 2577 sayılı İdari Yargılama Usulü Kanunun "Hukuk Usulü Muhakemeleri Kanunu ile Vergi Usul Kanununun uygulanacağı hâller" başlıklı 31. maddesiyle atıfta bulunulan 6100 sayılı Hukuk Muhakemeleri Kanununun "Bilirkişi İncelemesi" başlıklı beşinci bölümünde yer alan "Bilirkişiye başvurulmasını gerektiren hâller" başlıklı 266. maddesinde, mahkemenin, çözümü hukuk dışında, özel veya teknik bilgiyi gerektiren hâllerde, taraflardan birinin talebi üzerine yahut kendiliğinden, bilirkişinin oy ve görüşünün alınmasına karar vereceği; ancak, genel bilgi veya tecrübeyle ya da hâkimlik mesleğinin gerektirdiği hukuki bilgiyle çözümlenmesi mümkün olan konularda bilirkişiye başvurulamayacağı; "Bilirkişinin görev alanının belirlenmesi" başlıklı 273. maddesinde, mahkemenin bilirkişinin görevlendirilmesine ilişkin kararında inceleme konusunun bütün sınırlarıyla açıkça belirlenmesine ve bilirkişinin cevaplaması gereken sorulara ilişkin hususlara yer vermek zorunda olduğu; "Bilirkişinin haber verme yükümlülüğü" başlıklı 275. maddesinde, bilgisine başvurulan bilirkişinin kendisine tevdi olunan görevin uzmanlık alanına girmediğini mahkemeye bildirme yükümlülüğünün bulunduğu;
 "Bilirkişinin yetkileri" başlıklı 278. maddesinde, bilirkişinin görevini mahkemenin sevk ve idaresi altında yürüteceği, bilirkişinin görev alanı veya sınırları hakkında tereddüde düşerse, bu tereddüdünün giderilmesini her zaman mahkemeden isteyebileceği; "Bilirkişi açıklamalarının tespiti ve rapor" başlıklı 279. maddesinde, bilirkişi raporunun gerekçeli olması gerektiği, bilirkişinin hukuki değerlendirmelerde bulunamayacağı belirtilmiştir.
 
@@ -109,6 +111,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yö
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/209 E., 2024/1181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048282700)
+
 6754 sayılı Kanun'un 10. maddesinde, bilirkişilik faaliyetinde bulunacak gerçek kişilerde aranacak şartlar arasında bilirkişilik temel ve alt uzmanlık alanlarına göre belirlenen yeterlilik koşullarını taşımak şartının da yer aldığı, davalı idare tarafından da anılan Kanun hükmünün tekrarı niteliğinde davaya konu Yönetmelik düzenlemesine yer verildiği, bu haliyle anılan düzenlemede üst hukuk normuna aykırılık bulunmadığı, …
 
 …
@@ -117,6 +121,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Onuncu Dai
 
 ## Danıştay 10. D. 2017/4198 E., 2022/3441 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940642500)
+
 Yukarıda yer verilen 6754 sayılı Kanun'un 10. maddesinde de, bilirkişilik faaliyetinde bulunacak gerçek kişilerde aranacak şartlar arasında davaya konu Yönetmelik maddesiyle aynı kurala yer verildiği, Yönetmelik maddesinin anılan Kanun hükmünün tekrarı niteliğinde olduğu, bu haliyle üst hukuk normuna aykırı bir yönünün bulunmadığı anlaşılmaktadır.
 
 …
@@ -124,6 +130,8 @@ Yukarıda yer verilen 6754 sayılı Kanun'un 10. maddesinde de, bilirkişilik fa
 TMMOB İnşaat Mühendisleri Odası Başkanlığı'nın ... tarih ve ... sayılı işleminin iptali istemi yönünden DAVANIN REDDİNE …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2019/1378 E., 2020/1722 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636181700)
 
 Dava konusu Yönetmelik hükmü ile herhangi bir disiplin cezası alan kişinin kamulaştırma bilirkişiliği yapamayacağı kuralının getirildiği, disiplin cezalarının kişiler hakkında önemli sonuçlar doğurduğu, dolayısıyla her disiplin cezasının aynı koşulda değerlendirilmemesi, disiplin cezasına konu olan fiilin de hesaba katılması gerektiği, …
 
@@ -134,6 +142,8 @@ Bilirkişinin görevini dürüstlük kuralları çerçevesinde bağımsız, tara
 Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptaline ilişkin Danıştay Sekizinci Dairesinin temyize konu 25/12/2018 tarih ve E:2015/4636 …
 
 ## Yargıtay HGK 2024/565 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103346500)
 
 Davacılar vekili, müvekkillerinin müşterek çocukları ...'ın 21.12.2004 tarihinde davalı hastanede doğduğunu, çocuğun doğumdan sonra çocuk doktoru olan davalı ... tarafından takip edildiğini, altı aylıkken oturamamasının davalı doktor tarafından normal kabul edildiğini, dokuz aylık olmasına rağmen şikâyetlerinin devam ettiğini, iki yaşına kadar takibe devam eden davalı doktor herhangi bir teşhis koyamadığından Kartal Devlet, Marmara Üniversitesi Eğitim ve Araştırma ile İstanbul Üniversitesi Tıp Fakültesi Hastanelerine yapılan başvurular neticesinde fenilketonüri (FKÜ) teşhisi konulduğunu, söz konusu hastalığın topuktan alınacak kanla çok kolay bir şekilde tespit edilebilen, beslenmenin düzenlenmesi ile tedavi edilebilen ve önlenebilen bir hastalık olmasına karşın anılan basit prosedürü uygulamayan davalıların doğan zarardan sorumlu olduklarını ileri sürerek fazlaya ilişkin hakları saklı tutulmak kaydıyla çocuk için 20.000,00 TL ve yine ek giderler karşılığı 4.000,00 TL maddi tazminat ile anne ve baba için ayrı ayrı 20.000,00 TL manevi tazminatın 21.12.2004 tarihinden itibaren işleyecek faiziyle birlikte davalılardan tahsiline karar verilmesini talep etmiş;
 14.09.2020 tarihli ıslah dilekçesiyle maddi tazminat talebini 818.815,00 TL'ye yükseltmiştir.
@@ -158,6 +168,8 @@ Davalılar vekillerinin temyiz itirazlarının kabulü ile direnme kararının y
 
 ## Yargıtay HGK 2023/849 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952678500)
+
 Davacı vekili; müvekkili ile dava dışı ... ... Yapı İnş. ve Doğ. San.
 
 …
@@ -176,6 +188,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2022/1804 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879496600)
+
 Mahkemece, hükme esas alınan 30.10.2017 tarihli bilirkişi raporuna dayalı olarak asıl davanın kabulüne ve birleşen davanın kısmen kabulüne ve karşı davanın reddine karar verilmiştir. 30.10.2017 tarihli bilirkişi raporu değerlendirildiğinde; karşı dava bakımından inceleme yapılmadığı ve başka davanın konusunu oluşturabileceği kabul edilmiştir.
 
 …
@@ -184,6 +198,8 @@ Ayrıca aynı hususla ilgili olarak 6754 sayılı Bilirkişilik Kanunu’nun 3/7
 2761). Bu aşamada ayrıca belirtilmelidir ki; bilirkişilerin inceleme konusunda uzman olmadıklarının tespiti nedeniyle var olan eksikliğin, belirsizliğin veya çelişkinin ek rapor ile giderilmesi mümkün değilse, mahkemece yeniden belirlenecek bir bilirkişi veya bilirkişi heyeti vasıtasıyla yapılacak inceleme sonucunda bir karar verilmesi gerekmektedir. Bir başka deyişle, çözümü için özel veya teknik bilgi gereken bir hususta hazırlanan bilirkişi raporunun, düzenleyen bilirkişilerin gerekli özel veya teknik bilgiden yoksun olmaları nedeniyle hükme esas alınacak niteliği haiz olmaması durumunda mahkemece, yeni bir bilirkişi incelemesi yapılmaksızın karar verilemez.
 
 ## Yargıtay HGK 2022/1496 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879579200)
 
 Davacılar vekili, müvekkillerinin murisi ile davalı arasında 01.06.2011 başlangıç tarihli kira sözleşmesi imzalandığını, murisin ölümü ile mirasçılardan ...’ın taşınmazın yeni maliki olduğunu, davalının kiracı olduğu dönemde radyatördeki sızıntı nedeniyle kiraya konu meskenin suyla dolduğunu ve alt katın da zarar gördüğünü, tespit raporuna göre alt kattaki iş yerinde 2.500TL hasar oluştuğunu, müvekkillerinden ...’ın hasarı 2.950TL bedel ile giderdiğini, yine kiralanan meskende de 2.250TL hasar tespit edildiğini, davalının Eylül ve Ekim aylarına ait kira borcunun bulunduğunu, müvekkili ... tarafından kiracı adına aidat, elektrik ve jeotermal fatura ödemesi yapıldığını ileri sürerek toplam 6.612,16TL alacağın dava tarihinden itibaren yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -207,6 +223,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2022/1268 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834202900)
+
 Bu noktada; Hukuk Muhakemeleri Kanunu’nun “Bilirkişiye başvurulmasını gerektiren hâller” başlıklı 266/1. maddesine değinmek gerekirse, bu madde; “Mahkeme, çözümü hukuk dışında, özel veya teknik bilgiyi gerektiren hâllerde, taraflardan birinin talebi üzerine yahut kendiliğinden, bilirkişinin oy ve görüşünün alınmasına karar verir. Ancak genel bilgi veya tecrübeyle ya da hâkimlik mesleğinin gerektirdiği hukukî bilgiyle çözümlenmesi mümkün olan konularda bilirkişiye başvurulamaz. Hukuk öğrenimi görmüş kişiler, hukuk alanı dışında ayrı bir uzmanlığa sahip olduğunu belgelendirmedikçe, bilirkişi olarak görevlendirilemez.” düzenlemesini içermektedir.
 
 27\. 24.11.2016 tarihli ve 29898 sayılı Resmî Gazete'de yayımlanarak yürürlüğe giren 6754 sayılı Bilirkişilik Kanunu'nun 3. maddesinin 3. fıkrasında yer alan “Genel bilgi ve tecrübeyle ya da hâkimlik mesleğinin gerektirdiği hukuki bilgiyle çözümlenmesi mümkün olan konularda bilirkişiye başvurulamaz.” şeklindeki hüküm ile HMK'nın 266/1. maddesine benzer bir düzenleme getirilmiştir.
@@ -218,6 +236,8 @@ Bilirkişi açıklamalarının tespiti ve raporun şekli ise HMK'nın 279. madde
 Davalı vekillerinin temyiz itirazlarının ayrı ayrı kabulüyle, direnme kararının yukarıdaki değişik gerekçe ve nedenlerden dolayı 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2022/950 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790219400)
 
 Davacı vekili dava dilekçesinde; müvekkili sigortalıya aort anevrizması teşhisi konulduğunu, müvekkilinin bu teşhis sonucu Bypass ameliyatı geçirdiğini, sigorta şirketinin risk gerçekleştiği hâlde, sigorta bedelini tehlikeli hastalıklar statüsünde olmadığı gerekçesi ile ödemediğini ileri sürerek 20.000TL’nin faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 

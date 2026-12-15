@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 14. HD 2020/2952 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579108000)
+
 Davalı arsa sahibi S.S. ... Konut Yapı Kooperatifi, taşınmazların halen tapuda arsa cinsi ile tapuda kayıtlı olduğu yüklenicinin edimini yerine getirmediğini beyanla görev ve esas yönünden davanın reddini savunmuştur.
 
 …
@@ -37,6 +39,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenle davacı ve birleştir
 
 ## Yargıtay 23. HD 2020/2855 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620849300)
+
 Davacı, davalı kooperatifin üyesi olan dava dışı ...'in üyelik haklarını hisse devir sözleşmesi ile devir aldığını, ancak davalı kooperatifin çeşitli bahaneler uydurarak kendisinin üyeliğini kabul etmediğini daha sonra kooperatifin yapılan kura çekiminde 7 bağımsız bölümün devir aldığı hisseye isabet ettiğini, ancak davalı kooperatifin üyeliğini kabul etmediği için bu dairede oturamadığını, ... 1.
 
 …
@@ -50,6 +54,8 @@ Dava kooperatife karşı açılan tazminat davasıdır. Davacı kendisine tahsis
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2020/2367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/590994100)
 
 Davacı kooperatif vekili, davalılar ..., ... ve ...’ın kooperatif yöneticisi oldukları dönemde, kooperatif inşaatlarının, yüklenici davalı ...’a yaptırıldığını, davalı ...’ın da teknik uygulama sorumlusu olduğunu, yapının 26 daire, 1 kapıcı dairesi ve 1 toplantı salonundan oluştuğunu, 23.10.2011 ve 09.11.2011 tarihlerinde meydana gelen depremler sonucunda, AFAD tarafından 14 daire için yıkım, kalan diğer bağımsız bölümler için ise orta hasar kararı verildiğini, bu nedenle oluşan toplam zararın en az 2.000.000,00 TL olduğunu, davalıların ortaya çıkan bu zarardan sorumlu olduklarını ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 100.000,00 TL’nin tahsilini talep ve dava etmiş, ıslah yoluyla talebini 2.150.000,00 TL’ye arttırmıştır.
 
@@ -67,6 +73,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalılar vekille
 
 ## Yargıtay 23. HD 2020/1330 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588262500)
+
 Davacı vekili, müvekkilinin davalı kooperatif üyesi olduğunu ve kooperatife olan ödemelerini eksiksiz yerine getirmesine rağmen bu zamana kadar kendisine herhangi bir daire teslim edilmediğini, davalı kooperatifin diğer üyelerine konut tahsisi yapıldığını, davacının kendisine daire teslim edilmemesinden dolayı zararının olduğunu ileri sürerek, öncelikli olarak davacıya daire teslimine, teslim edilecek bir dairenin olmaması halinde ise hesaplanacak zarardan şimdilik 10.000 TL.sinin davalıdan alınarak davacıya ödenmesini talep ve dava etmiştir. Davacı vekili, 10.04.2015 tarihli ıslah dilekçesiyle talebini 31.715,98 TL arttırmıştır.
 
 Davalı kooperatif temsilcisi, davanın reddini istemiştir.
@@ -81,6 +89,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı kooperatif temsilcisinin temyi
 
 ## Yargıtay 15. HD 2020/874 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/648094100)
+
 Davacı davasında önceki tapu maliki belediyenin taşınmazı tahsis ettiği dava dışı SS ... Konut Yapı Kooperatifinin (... Konut Yapı Kooperatifler Birliği) arsa sahibi sıfatıyla, yüklenici davalı ...
 
 …
@@ -90,6 +100,8 @@ Bu durumda mahkemece davaya bakmakla görevli olduğundan, arsa kendisine tahsis
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2019/11295 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/600070400)
 
 Davacı vekili; müvekkili sigorta şirketi tarafından 19/09/2011/2012 vadeli Yangın Sel/Su Baskını... sigorta poliçesi ile sigortalı...Ev Eşyası Ltd. Şti.'nin menfaat sahibi olduğu işyerindeki depoda bulunan muhtelif mobilya eşyasının 11-12/08/2012 tarihinde davalı ...'ye ait su borusunun arızalanması neticesinde depoya sirayet eden sular sebebiyle hasara maruz kaldığını, yapılan ekspertiz incelemesi sonucu müvekkilinin sigortalısına 6.814,50 TL hasar tazminatı ödediğini ileri sürerek 6.814,50 TL'nin ödeme tarihi olan 30/11/2012 tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -105,6 +117,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının
 
 ## Yargıtay 23. HD 2019/3154 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515011600)
+
 Dava, kooperatif üyesi davacının kur'a sonucu kendisine isabet eden taşınmazın tapu iptali ile kendi adına tescili istemine ilişkindir.
 
 …
@@ -116,6 +130,8 @@ Kooperatif kura çekimi sonucunda kooperatif ortağına sağlanan imkan kura son
 SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ... A.Ş. ve davalı ... vekilinin temyiz itirazlarının kabulü ile hükmün, davalı ... A.Ş.. ve davalı ... yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2019/1880 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/508265500)
 
 Davacı vekili, asıl davada davalı kooperatif üyeliğini devralan müvekkiline ait dairenin, bedeli tamamen ödenmiş olmasına rağmen süresinde teslim edilmediğini ileri sürerek fazlaya ilişkin hakları saklı kalmak kaydıyla 65.000,00 TL daire bedeli, 9.000 TL kira bedeli olmak üzere toplam 74.000,00 TL’nin tahsilini birleşen davada ise keşifte belirlenen ilave 10.000,00 TL daire bedelinin tahsilini talep ve dava etmiştir.
 
@@ -131,6 +147,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, asıl ve birleşen davalarda davalı k
 
 ## Yargıtay 23. HD 2019/1456 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/504555700)
+
 Davacı vekili, müvekkilinin davalı kooperatifin üyesi ve başkanı olduğunu, 09.06.2013 tarihli genel kurulun .... gündem maddesinde "dairelerin, dükkanların ve diğer boş yerlerin mevcut ortaklar ile takas yapılıp yapılamayacağı" hususunun oylamaya sunulduğunu ve söz konusu takasın yapılmamasına karar verildiğini, bu kararın ana sözleşmeye uygulamalara ve eşitlik ilkesine aykırı olduğunu ileri sürerek iptalini talep ve dava etmiştir.
 
 Davalı vekili, alınan kararın yasaya, sözleşmeye ve usule uygun olduğunu savunarak davanın reddini istemiştir.
@@ -144,6 +162,8 @@ Kooperatif üyelerinin üyelik hakları sonucu kendilerine tahsis edilen bağım
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme itirazlarının kabulüne, Dairemizin ....01.2016 tarihli ve 2015/3846 E. 2016/198 K. sayılı onama kararının kaldırılmasına …
 
 ## Yargıtay 23. HD 2019/725 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/483642700)
 
 Davacı vekili, 24.06.2010 tarihli giriş taahhütnamesi ile (B) blok, 1. kat, 2 no.lu dairenin 80.000,00 TL bedel ile kooperatif üyesi olarak müvekkiline verileceğinin kararlaştırıldığını ve yönetim kurulunun 28.06.2010 tarih ve 31 sayılı kararı ile kooperatif üyeliğine kabul edildiğini, daire peşinatı olarak 44.750,00 TL'nin davacı tarafından davalı kooperatif hesabına yatırıldığını, daha sonradan davacının (B) blok, 1. kat, 2 no.lu dairenin tapuda başkası adına kayıtlı olduğunu öğrendiğini ileri sürerek daire bedelinin tespiti ile belirlenen bedelin yapılan ödeme ve satış fiyatı oranlaması sonucu belirlenen paranın yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiş, 18.01.2016 tarihli dilekçesiyle tazminat talebini 112.417,00 TL ye artırarak davasını ıslah etmiştir.
 
@@ -162,6 +182,8 @@ Bir yapı kooperatifinin ortağına karşı asıl yükümlülüğü parasal yük
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA …
 
 ## Yargıtay 8. HD 2018/17977 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/471508900)
 
 Davacı vekili, vekil edeni kooperatif ile dava dışı......... arasında, 19.1.2007 tarihli ......Sözleşmesi imzalandığını, sözleşmeye istinaden, vekil edeni kooperatife ait 71102 ve 70115 parsel sayılı taşınmazlar üzerine 123 adet konut yapılacağının ve bu konutlardan 45 adedinin vekil edeni kooperatife ait olacağının kararlaştırıldığını, yüklenici kooperatifin sözleşme ile yüklendiği edimlerini yerine getirmediğini, A Bloğu tamamlayıp diğer bloklara hiç başlamadığını, A bloktaki daireler için, vekil edeni kooperatifin bilgisi ve rızası dışında, kendi üyelerine kura çektirdiğini, üyelerin bu kura işlemlerine istinaden daireleri işgal ettiklerini, davalının da 16 nolu daireyi işgal ettiğini açıklayarak, davalının 16 nolu bağımsız bölüme olan müdahalesinin önlenmesine ve vekil edeni lehine ecrimisile hükmedilmesine karar verilmesini istemiştir.
 
@@ -183,6 +205,8 @@ SONUÇ: Davacı vekilinin temyiz itirazları yukarıda (2) nolu bentte açıklan
 
 ## Yargıtay 23. HD 2018/5382 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/463069200)
+
 Davacı vekili müvekkilinin davalı kooperatifin üyesi olduğunu, kura ile müvekkiline tahsis edilen daireyi müvekkilinin bir takım masraflar yaparak restore ettiğini, 2003 yılından itibaren de dairede oturmaya başladığını, kooperatif hatasından kaynaklanan ve ruhsatsız yapılan binanın Belediye Encümen Kararı ile yıkımına karar verilmesi ile müvekkiline daire tahsis edilen blogun yıkıldığını, yıkım sonunda üyelerin bir kısmının evsiz kaldığını bir kısmının ise evlerde oturmaya devam ettiğini, davalı kooperatifin sebepsiz zenginleştiğini ileri sürerek davalı kooperatifçe diğer daire sahiplerine tahsis edilen emsal bir daireyi tahsis etmesi ve kullanıma sunması, olmadığı takdirde emsallerine ve rayiçlerine uygun bir dairenin değeri olan 200.000,00 TL'nin fazlaya ilişkin hakları saklı kalmak kaydı ile şimdilik 30.000,00 TL'sinin tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı davanın reddini istemiştir.
@@ -199,6 +223,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 17. HD 2018/5298 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/433980400)
+
 Davalı vekili; açılan davanın haksız ve hukuka aykırı olduğunu beyan ederek reddini savunmuştur.
 
 Mahkemece, iddia, savunma, toplanan delillere göre; konut yapı kooperatiflerinde kura çekimi ile Kooperatif adına kayıtlı taşınmazın mülkiyetinin kooperatif üyesine tescilsiz geçmeyeceği gerekçesi ile davanın reddine karar verilmiş; hüküm, davacı vekili ile katılma yoluyla davalı vekili tarafından temyiz edilmiştir.
@@ -213,6 +239,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davacı vekilinin temy
 
 ## Yargıtay 23. HD 2018/5057 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/461714800)
+
 Dava, kooperatif üyelik hakkına dayalı tapu iptal ve tescil istemine ilişkindir.
 
 Dava konusu 14846 ada, 1 parsel, (B) blok, 3 no'lu bağımsız bölüm ilk olarak 10.04.1993 tarihinde çekilen kura ile dava dışı ...'a tahsis edilmiş, adı geçen üye, kooperatife sunduğu 02.09.2003 tarihli dilekçeyle, hissesini 08.06.2003 tarihinde sattığını bildirmiş ve kendisi yerine ...'nın eşit şekilde üye yapılmasını istemiştir. Aynı dilekçenin bir örneği kooperatif tarafından da dosyaya sunulmuştur. Davalı ...'nın 2006 yılının ilk sekiz ayında ... ile birlikte tam hisse, bu tarihten sonra ise 2007 yılı 10. ayına kadar 1/2 hisse oranında aidat ödemesi yaptığı, 2006 yılından sonra yapılan genel kurullara yine ... ile birlikte çağrıldığı ve hazirun cetvellerinde ikisinin isminin yan yana yazıldığı, kooperatif üyelik defterlerinde davalı lehine bir takım kayıtlar düşüldüğü ve nihayet 01.07.2008 tarihinde yapılan ferdileşme ile taşınmazın tamamının davalı adına tescil edildiği görülmüştür.
@@ -226,6 +254,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl davada dava
 
 ## Yargıtay 23. HD 2018/3653 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/430688600)
+
 Davalılar vekilleri, ayrı ayrı davanın reddini savunmuştur.
 
 Mahkemece iddia, savunma, benimsenen bilirkişi raporları ve tüm dosya kapsamına göre, davacının üyeliğini devraldığı ...'e ....01.1999 tarihli kurada G blok .... Kat ... no'lu dairenin isabet ettiği, her ne kadar kura işlemi daha sonra iptal edilmiş ise de ....06.2001 tarihli genel kurulun .... maddesi ile kooperatif üyelerinin kura iptalinden önce bulundukları yerde kalmalarına karar verildiği, böylece kooperatif bünyesindeki konutların aidiyetleri konusunda bu genel kurul kararının uygulanması gerektiği sonucuna varılarak kooperatif yönetimince usulüne uygun bir şekilde üye kabul edilen davalı ...’a tahsis edilmiş bulunan bağımsız bölümle ilgili olarak, davacının daha üstün bir hakla sahip olduğunu kanıtlayamadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -236,6 +266,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazla
 
 ## Yargıtay 15. HD 2018/2641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/429605800)
+
 Dava, eser sözleşmesinden kaynaklanan alacak talebine ilişkin olup, mahkemece davanın Dairemizin bozma ilâmına uyularak davanın esası kalmadığından konusuz kaldığına dair verilen karar, davacı ile davalı vekillerince temyiz edilmiştir.
 
 …
@@ -245,6 +277,8 @@ Dairemizin hükmüne uyulan bozma ilâmında dava dışı belediyece davacıya v
 SONUÇ: Yukarıda açıklanan nedenlerle kararın temyiz eden davacı ile davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2018/2153 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/416366000)
 
 Davacı vekili; müvekkilinin davalı kooperatifin 200 nolu üyesi olduğunu, ... İlçesi, ... Mevkii, 148 ada, 15 parselde bulunan B1 Blk.
 
@@ -257,6 +291,8 @@ Dava tapu iptal ve tescil davasıdır.Mahkemece taşınmazın davacıya tahsis e
 imar para cezasına dayalı kaydına haciz şerhi verildiğini, imar para cezasının muhatabının ortakları olmayıp kooperatif olduğu, bağımsız bölümü üzerine konan haczin usulsüz olduğunu ileri sürerek 05.04.2012 tarihli haczin kaldırılmasını talep ve dava etmiştir.Davalı kooperatif vekili, davacı ortağın 08.05.2006 tarihli genel kurulda kararlaştırılan ödemeyi yapmadığını, tapu verilmesi için yapılan davetlere uymadığını, konutların geçici tesliminin 30.11.2003 yılında o zamanki yönetim tarafından yapılmış olduğunu belirterek davanın reddini istemiştir.Davalı ... vekili ise, davacı ortaktan alacaklı olduklarını belirtmeden, haczin kaldırılması talebini imar para cezasının kaldırılması imiş gibi bir değerlendirme ile istek yönünden idari yargı yerlerinin görevli olduğundan bahisle yargı yolu itirazında bulunarak davanın reddini istemiştir.Tapu kaydında 13.10.2008 tarihli kat irtifakı tesisi sonrası 8 numaralı bağımsız bölümün davalı kooperatif adına kayıtlı olduğu, 06.04.2012 tarihli davalı ... adına haciz kaydı bulunduğu görülmektedir.Mahkemece, davacı ortağın ödemelerini yapmış olduğu, yükümlülüklerini yerine getirmiş bulunduğu belirlendiğinden kooperatif adına olan kaydın iptaline …
 
 ## Yargıtay 23. HD 2018/398 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409957800)
 
 Davacı vekili, davalı kooperatif tarafından müvekkili aleyhine ihraç kararı verildiğini, bu kararın itiraz üzerine mahkemece iptal edildiğini, buna rağmen müvekkilinin üyelik haklarından yararlanamadığını, çekilen ihtara rağmen davalının haksız uygulamalarının devam ettiğini, diğer üyelerin meskenleri ve işyerlerini 2006 yılından bu yana kullandıklarını, müvekkiline tahsis yapılmadığını ileri sürerek, müvekkiline tahsis edilmesi gereken dairenin değerinin tespit edilerek şimdilik 15.000 tazminat ile geçmişe yönelik 5 yıl süreli kira alacağının ödenmesini talep ve dava etmiştir.
 
@@ -275,6 +311,8 @@ Bu nedenle gerekli araştırmalar yapılarak, ödemesi eksik olan üyelere konut
 SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2017/2475 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/392929300)
 
 Dava, davacının davalı kooperatife üyeliğinin tespiti, kendisine konut tahsisi, mümkün olmadığı takdirde konut yerine bedelinin tahsili istemine ilişkindir.
 

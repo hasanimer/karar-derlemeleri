@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2013/11003 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/53252800)
+
 Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olup, dava dosyası için Tetkik Hakimi tarafından düzenlenen rapor dinlendikten ve dosya içerisindeki tüm belgeler okunup incelendikten sonra işin gereği görüşülüp düşünüldü 4822 Sayılı Kanunun 15.maddesi ile değişik 4077 Sayılı Tüketicinin Korunması Hakkındaki Kanunun 10.maddesinde; "Tüketici kredisi, tüketicilerin bir mal veya hizmet edinmek amacı ile kredi verenden nakit olarak aldıkları kredidir" tanımlaması yapılmış, aynı maddenin ikinci fıkrasının son cümlesinde ise; "tüketici kredisinin teminatı olarak şahsi teminat verildiği hallerde, kredi veren asıl borçluya başvurmadan, kefilden borcun ifasını isteyemez" düzenlemesine yer verilmiştir.
 Maddede belirtilen kefilden kasıt adi kefil olup BK.nun 486/1. maddesine göre adi kefilin borç ile sorumlu olması, ancak kefalet sözleşmesinden sonra borçlunun iflas etmesi veya hakkındaki icra takibinin alacaklının hatası olmaksızın semeresiz kalması yahut borçlu aleyhinde Türkiye'de icra takibinin imkansız hale gelmesine bağlıdır.4077 Sayılı Kanunun 10.maddesinin ikinci fıkrasında yazılı olan "kredi veren asıl borçluya başvurmadan kefilden borcun ifasını isteyemez" hükmü, önce asıl borçlu aleyhinde icra takibi yapılması, bu takibin BK.nun 486/1. maddesi kapsamında semeresiz kalmasından sonra sözleşme kefili aleyhinde icra takibi yapılabilmesi olarak yorumlanmalıdır. Bu hüküm, 4077 Sayılı Kanunu değiştiren 4822 Sayılı Kanunun yürürlük tarihi olan 14.3.2003 tarihinden sonra yapılan tüketici kredisi sözleşmeleri için geçerlidir. 4077 Sayılı Kanunun 10.maddesi kapsamında olan tüketici kredisi sözleşmelerinin kefilleri yönünden İİK.nun 68/b maddesinin uygulanma kabiliyeti yoktur. Somut olayda alacaklı banka ile borçlu M...
 U.... arasındaki bireysel kredi sözleşmesini, şikayetçi borçlu Z...B....ın kefil sıfatı ile imzaladığı alacaklı vekilinin, her iki borçlu hakkında ilamsız takip başlatarak örnek 7 ödeme emrini 23.03.2012 tarihinde şikayetçi borçlu Z. B.'a tebliğ ettirdiği ve adı geçen borçlunun 29.03.2012 tarihinde borca itiraz ettiği anlaşılmıştır. Borçlu vekilinin, 4077 Sayılı Yasa'nın 10/3. maddesi uyarınca, asıl borçluya karşı takip yapılıp, bu takip sonuçsuz kaldığı takdirde, müvekkili aleyhine takip yapılabileceğine ilişkin iddiası, İİK. nun 16/2. maddesi kapsamında şikâyet niteliğinde olup, kamu düzeni ile ilgilidir ve süreye tabi değildir. O halde mahkemece, şikayetin kabulüne ve takibin iptaline karar verilmesi gerekirken yazılı şekilde hüküm tesisi isabetsizdir.
@@ -29,6 +31,8 @@ U.... arasındaki bireysel kredi sözleşmesini, şikayetçi borçlu Z...B....ı
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2013/6294 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/550185900)
 
 Davacı, davalı ...'ten 1 nolu parselde kayıtlı taşınmazı diğer davalı banka lehine konulmuş olan 70.000 TL tutarlı ipotek kaydı ile birlikte satın aldığını, ipotek borcunu ödediği halde davalı bankanın diğer davalının dava dışı şahsın kullandığı krediye kefilliği gerekçe gösterilerek haksız olarak ipoteği kaldırmadığını ileri sürerek, ipoteğin kaldırılmasına karar verilmesini istemiştir.
 
@@ -46,6 +50,8 @@ SONUÇ:Temyiz olunan kararın (1) nolu bentte gösterilen nedenle BOZULMASINA �
 
 ## Yargıtay 12. HD 2013/2745 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55275900)
+
 4077 Sayılı Tüketicinin Korunması Hakkındaki Kanunun 10/3 maddesi gereğince, tüketici kredisinin teminatı olarak şahsi teminat verildiği hallerde, kredi veren, asıl borçluya başvurmadan, kefilden borcun ifasını isteyemez. Yasanın bu hükmünün, asıl borçlu hakkındaki tüm takip yollarının tüketilmesi, bakiye borç kaldığı takdirde kefile gidilebileceği şeklinde yorumlanması gerekir.
 
 …
@@ -53,6 +59,8 @@ SONUÇ:Temyiz olunan kararın (1) nolu bentte gösterilen nedenle BOZULMASINA �
 SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 12. HD 2012/34712 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617553300)
 
 Mahkemece, icra dosyasında ve sözleşmede davacı-borçlunun müştereken ve müteselsilen borçlu olduğu gerekçesiyle talebin reddine karar verilmiştir.
 
@@ -64,9 +72,13 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 17. HD 2012/14065 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/795269500)
+
 Somut olayda, asıl borçlu ...ı'nın krediyi ticari araç alımında kullandığı anlaşılmaktadır. Bu bakımdan, ihtilafın asıl kaynağı olan kredi, nitelik itibariyle tüketici kredisi olmayıp, sözleşme kapsamında bunun bir tüketici kredisi olduğuna dair hüküm bulunmadığı gibi, sözleşme şartları incelendiğinde kredinin ticari kredi niteliğinde olduğu anlaşılmaktadır. Bu nedenle davalı ile banka arasında 4077 Sayılı Yasa'nın değişik 10/A maddesi kapsamında bir ilişki bulunmadığından, kefil sıfatıyla ödenen paranın tahsiline ilişkin uyuşmazlıkta bu yasanın uygulanması söz konusu değildir. Bu durumda, Tüketicinin Korunması Hakkındaki Kanun kapsamında bulunmayan uyuşmazlığın Asliye Ticaret Mahkemesinde görülerek çözümlenmesi gerekmektedir.
 
 ## Yargıtay 13. HD 2012/12652 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752115500)
 
 Davacı, dava dışı ...'ın davalı banka ile imzaladığı konut kredisi sözleşmesine kefil olduğunu, asıl borçlunun ipotek vermesine rağmen davalı banka tarafından ipoteğin paraya çevrilmesi yoluyla takip yapılmaksızın kendisi hakkında icra takibi başlatıldığını, bu durumun hukuka aykırı olduğunu ileri sürerek,icra takibinden dolayı borçlu olmadığının tespiti ile ödenen paranın istirdadına karar verilmesini istemiştir.
 
@@ -79,6 +91,8 @@ Mahkemeninde kabulünde olduğu üzere, davaya konu borç yargılama aşamasınd
 SONUÇ:Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile hüküm fıkrasında (2) (3) ve (4) bentler karardan çıkartılarak yerlerine sırasıyla "(2) 100 TL yargılama giderinin davalıdan alınarak davacıya verilmesine, (3) 964,70 TL harcın davalıdan alınarak hazineye gelir kaydına, (4) 600 TL vekalet ücretinin davalıdan alınarak davacıya verilmesine" söz ve rakamlarının yazılmasına kararın düzeltilmiş bu şekliyle ONANMASINA …
 
 ## Yargıtay 13. HD 2012/3124 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/628182100)
 
 Davacı davalının, dava dışı ...'in’in kullanmış olduğu genel nakdi ve gayri nakdi kredi sözleşmesine müteselsil kefil olmasından ötürü ödenmeyen borç için hakkında başlatılan ilamsız takibe haksız itiraz ettiğini bu nedenle yapılan haksız itirazın iptali ile takibin devamını ve %40 icra inkar tazminatı talep etmiştir.
 
@@ -94,6 +108,8 @@ SONUÇ: Birinci bentte açıklanan nedenlerle temyiz edilen kararın davacı yar
 
 ## Yargıtay 12. HD 2011/22062 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/63559100)
+
 4077 Sayılı Tüketicinin Korunması Hakkındaki Yasanın 10.maddesinin 3.fıkrası; "Tüketici kredisinin teminatı olarak şahsi teminat verildiği hallerde, kredi veren, asıl borçluya başvurmadan kefilden borcun ifasını isteyemez." düzenlemesini içermektedir. Bu nedenledir ki; alacaklı banka, asıl borçlu aleyhine icra takibi yapıp, takip semeresiz kalmadıkça kefillerden borcun ifasını isteyemez. Yasanın bu hükmü emredici nitelikte olup, mahkemece re'sen dikkate alınması zorunludur. Ancak bu hüküm tüketici kredileri için geçerli olup, somut olayda takibin dayanağı genel kredi sözleşmesi olduğundan müteselsil kefilolan ... hakkında takip yapılması, yukarıda açıklanan yasa hükmüne aykırılık oluşturmaz.
 
 …
@@ -101,6 +117,8 @@ SONUÇ: Birinci bentte açıklanan nedenlerle temyiz edilen kararın davacı yar
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2011/21035 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/761023500)
 
 Davacılar, dava dışı ...'in kullandığı tüketici kredisine kefil olduklarını, kredinin borçlu tarafından ödenmemesi üzerine davalı banka tarafından asıl borçluya başvurulmadan aleyhlerinde icra takibi yapıldığını beyan ederek, ... 1.İcra Müdürlüğünün 2010/4008 E.sayılı dosyası ile yapılan takibin iptaline, davacılardan ... için toplam 780,00 TL, ... için 1.420,00 TL lik kesintilerin, ödeme yapıldığı tarihten itibaren işleyecek yasal faizi ile kendilerine iadesine karar verilmesini istemişlerdir.
 
@@ -115,6 +133,8 @@ Davacılar, dava dışı ...'in tüketici kredisine müteselsil kefil ve mütese
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle hükmün davacılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2011/18438 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/474467300)
 
 Davacı, dava dışı asıl borçluya kullandırılan banka kredi borcuna kefillikten dolayı maruz kaldığı icra takibi nedeniyle uğradığı maddi ve manevi zararın tahsilini talep etmiştir.
 
@@ -132,6 +152,8 @@ SONUÇ: Yukarıda ( 1 ) nolu bentte açıklanan nedenlerle kararın davacı yara
 
 ## Yargıtay 13. HD 2011/14207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758715300)
+
 Davacı, dava dışı ... kullandığı tüketici kredisine davalının kefil olduğunu, borcun ödenmediği gibi icra takibinede haksız olarak itiraz edildiğini ileri sürerek itirazın iptali ile icra inkar tazminatının tahsilini istemiştir.
 
 Davalı davanın reddini dilemiştir.
@@ -146,6 +168,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle; temyiz olunan kara
 
 ## Yargıtay 12. HD 2011/9172 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/58273100)
+
 4822 Sayılı Yasanın 15. maddesi ile değişik 4077 Sayılı Yasanın 10. maddesinin 3. fıkrasında "... Tüketici kredisinin teminatı olarak şahsi teminat verildiği hallerde, kredi veren, asıl borçluya başvurmadan kefilden borcun ifasını isteyemez" hükmü yer almaktadır. Bu yasal düzenleme doğrultusunda, alacaklı banka, asıl borçlu aleyhine icra takibi yapıp, takip semeresiz kalmadıkça kefilden borcun ifasını isteyemez.
 
 …
@@ -154,6 +178,8 @@ SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararın�
 
 ## Yargıtay 12. HD 2011/6771 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/57704100)
+
 Yukarıda tarih ve numarası yazılı mahkeme kararının müddeti içinde temyizen tetkiki borçlu tarafından istenmesi üzerine bu işle ilgili dosya mahallinden daireye gönderilmiş olmakla okundu ve gereği görüşülüp düşünüldü : Alacaklı Yapı ve Kredi Bankası AŞ. vekili tarafından, konut finansman kredisi sözleşmesine dayalı olarak borçlu ..... hakkında genel haciz yoluyla icra takibi yapıldığı, adı geçene örnek 7 nolu ödeme emri tebliğ edildiği anlaşılmıştır. Takip dayanağı 18.02.2008 tarihli konut finansman kredisi sözleşmesinin incelenmesinde, asıl borçlunun ...... olup, muteriz borçlu .........’ın ise kefil olarak sözleşmeyi imzaladığı görülmüştür. Konut finansman kredisi sözleşmesi 4077 Sayılı Tüketicinin Korunması Hakkındaki Yasanın 10/a maddesinde düzenlenmiş olup, tüketici kredisi niteliğindedir ve anılan kredi sözleşmesi hakkında bu yasa hükümleri uygulanır. 4077 Sayılı Tüketicinin Korunması Hakkındaki Yasanın 10.maddesinin 3.fıkrası "Tüketici kredisinin teminatı olarak şahsi teminat verildiği hallerde, kredi veren, asıl borçluya başvurmadan kefilden borcun ifasını isteyemez" düzenlemesini içermektedir.
 Bu nedenledir ki; alacaklı banka, asıl borçlu aleyhine icra takibi yapıp, takip semeresiz kalmadıkça kefilden borcun ifasını isteyemez. Yasanın bu hükmü emredici nitelikte olup, mahkemece re'sen dikkate alınması zorunludur. O halde mahkemece itirazın kaldırılması isteminin reddi yerine, anılan hususun göz ardı edilerek kabulüne karar verilmesi isabetsizdir.
 
@@ -161,9 +187,13 @@ SONUÇ : Borçlunun temyiz itirazlarının kabulü ile mahkeme kararının yukar
 
 ## Yargıtay 17. HD 2011/3846 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792865400)
+
 Somut olayda, davacının müşterek borçlu – müteselsil kefil olduğu genel nakdi ve gayri nakdi kredi sözleşmeleri çerçevesindeki küçük işletme kredi sözleşmesinde bu sözleşmenin bir tüketici kredisi sözleşmesi olduğuna dair hiçbir hüküm bulunmadığı gibi, şartları incelendiğinde bir tüketici kredisi olmadığı, ticari kredi niteliğinde olduğu anlaşılmaktadır. Bu nedenle davacı ile davalı arasında 4077 sayılı yasanın değişik 10/A maddesi kapsamında bir ilişki bulunmamaktadır. Bu durumda, Tüketicinin Korunması Hakkındaki Kanun kapsamında bulunmayan uyuşmazlığın İstanbul 15. Asliye Ticaret Mahkemesinde görülerek çözümlenmesi gerekmektedir.
 
 ## Yargıtay 11. HD 2011/245 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008685800)
 
 Mahkemece, tüm dosya kapsamından, 4077 SK.'nun 10. maddesi gereğince, borçlu kefilin imzaladığı kredinin tüketici sözleşmesi niteliğinde olduğu,asıl borçluya başvurulup alacağın tahsil edilememesi halinde kefile karşı talepte bulunulabileceği gerekçesiyle, bankanın ihtiyati haciz talebinin reddine karar verilmiştir.
 
@@ -181,11 +211,15 @@ SONUÇ : Yukarıda açıklanan nedenlerle,ihtiyati haciz talep eden alacaklı ve
 
 ## Yargıtay 12. HD 2010/20832 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/65750600)
+
 4077 Sayılı Tüketicinin Korunması Hakkındaki Yasanın 10.maddesinin 3.fıkrası "Tüketici kredisinin teminatı olarak şahsi teminat verildiği hallerde, kredi veren, asıl borçluya başvurmadan kefilden borcun ifasını isteyemez" düzenlemesini içermektedir. Bu nedenledir ki; alacaklı banka, asıl borçlu aleyhine icra takibi yapıp, takip semeresiz kalmadıkça kefillerden borcun ifasını isteyemez. Yasanın emredici nitelikteki bu hükmünün mahkemece re’sen dikkate alınması zorunludur. Şikayetin, bu nedenle kabulü gerekirken, yazılı gerekçe ile kabulüne karar verilmesi isabetsiz olup, kararın bu nedenle bozulması gerekir ise de, sonuçta şikayet kabul edildiğinden sonucu itibariyle doğru olan mahkeme kararın onanması yoluna gidilmiştir.
 
 SONUÇ : Alacaklı vekilinin temyiz itirazlarının reddi ile sonucu doğru mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 13. HD 2010/13381 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17089500)
 
 Davacı, dava dışı Hatice ile davalı arasında yapılan bireysel kredi sözleşmesini, 20.000 TL kısmına kefil olmak iradesi ile imzaladığını, sözleşmenin tüm sayfalarını imzalamadığını ve sözleşmede okunduğuna ilişkin bir şerhin de bulunmadığını, sözleşmenin sonradan davalı tarafça doldurulduğunu, sözleşmede asıl alacak miktarı 40.000 TL olmasına rağmen kefalet miktarının 116.500 TL olduğunu, asıl borçludan daha fazla sorumluluk altına sokulduğunu, sözleşmede BSMV, KKDF kendisi tarafından ödeneceği yazılmış ise de, bundan bankanın sorumlu olduğunu belirterek davalıya borçlu olmadığının tespiti ile kefalet limitinin %40'dan aşağı olmamak üzere icra tazminatına mahkum edilmesini talep etmiştir.
 
@@ -203,6 +237,8 @@ Sonuç: Yukarıda (1), (2) ve (3) nolu bentlerde açıklanan nedenlerle hükmün
 
 ## Yargıtay 13. HD 2010/10556 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/777619600)
+
 Davacı banka, dava dışı ... ile imzalamış oldukları Tüketici kredi sözleşmesini, davalı M.. M..'nun da müşterek borçlu, müteselsil kefil sıfatıyla imzaladığını, borcun ödenmemesi üzerine asıl borçlu ve kefil hakkında başlatılan takibe davalı kefil tarafından itiraz edildiğini ileri sürerek, itirazın iptaline, %40 inkar tazminatının ödetilmesine karar verilmesini istemiştir.
 
 Davalı davanın reddini dilemiştir.
@@ -214,6 +250,8 @@ Mahkemece, davanın kabulüne, itirazın iptaline, %40 inkar tazminatının tahs
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün davalı lehine BOZULMASINA …
 
 ## Yargıtay 13. HD 2010/7067 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772769600)
 
 Davacı Banka, davalı ...’in müşterek borçlu müteselsil kefil olduğu 07.05.2003 tarihli sözleşme ile dava dışı .... ’ın tüketici kredisi kullandığını, bu kredi sözleşmesinde imzaları bulunan borçlu ve kefiller hakkında ... İcra Müdürlüğünde icra takibi başlatılmışsa da davalı hakkındaki takipten feragat edildiğini, asıl borçlu ve diğer kefil hakkında devam eden ... İcra Müdürlüğünün 2008/118 Esas sayılı dosyasının halen derdest olduğunu, davalı hakkında ise alacağın tahsili için aynı İcra Müdürlüğünün 2008/236 Esas sayılı dosyası üzerinden yeniden takip başlatıldığını, davalının haksız olarak takibe itiraz ettiğini ileri sürerek, itirazın iptaline, %40 inkar tazminatının ödetilmesine karar verilmesini istemiştir.
 
@@ -231,6 +269,8 @@ SONUÇ: Yukarda açıklanan nedenlerle temyiz edilen hükmün, temyiz eden davac
 
 ## Yargıtay 12. HD 2010/4033 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/65485600)
+
 4077 sayılı Kanunun 10. maddesinin ikinci fıkrasında belirtilen “Kredi veren, asıl borçluya başvurmadan kefilden borcun ifasını isteyemez.” hükmü, önce asıl borçlu aleyhinde takip yapılması, bu takibin B.K.nun 486/1 maddesi kapsamında semeresiz kalmasından sonra, sözleşme kefili aleyhinde icra takibinin yapılabilmesi olarak yorumlanmaktadır.
 
 Somut olayda alacaklı banka ile borçlu C. K.arasındaki 21.02.2007 tarihli tüketici kredisi sözleşmesini H.K.kefil sıfatı ile imzalamıştır. Alacaklının hesap kat ihtarnamesini, her iki borçluya 24.06.2008 tarihinde tebliğ ettirdiği, borçluların 30 gün içerisinde alacaklı bankaya itiraz etmedikleri, alacaklının da 11.09.2008 tarihinde borçlular aleyhinde ilamsız icra takibini başlattığı, borçlu ...'ın ödeme emrinin tebliğinden itibaren süresi içerisinde icra dairesine itiraz ettiği, alacaklının icra mahkemesinde itirazın kaldırılmasını talep ettiği görülmektedir. İİK.nun 68. maddesine göre itirazın tebliğinden itibaren alacaklının 6 ay içinde icra mahkemesine başvurması gerekir. Dosya içinde böyle bir tebligata rastlanmamış olup, 6 aylık hak düşürücü süre başlamayacağından itirazın kaldırılması isteminin süresinde yapıldığının kabulü gerekmektedir. Ancak kamu düzenine ilişkin 4077 sayılı Kanunun 10. maddesi uyarınca tüketici kredisi kefili hakkında takip yapılması mümkün değildir. Bu nedenle hesap kat ihtarına süresinde itiraz edilmediğinden dolayı hesap özeti borcunun İİK.nun 68/b maddesi gereğince kesinleştiğinden söz edilemez.
@@ -239,6 +279,8 @@ Mahkemece bu nedenlerle itirazın kaldırılması talebinin reddine karar verilm
 SONUÇ : Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2010/1700 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775000400)
 
 Davacı, Dava dışı ...ile davalı Fortis Bank A.Ş. Arasında yapılan 3.10.2005 tarihli tüketici kredisine kefil olduğunu, bu sözleşmenin teminatı olmak üzere ayrıca menkul rehni (araç) alındığını, asıl borçlunun borcunu ödememesi üzerine davalının çektiği ihtarname ile 10.324,25 YTL bakiye borç 7 gün içinde ödenmesini istediğini vaki mehil içinde borcu işlemiş faizi ile ödediğini, asıl borçludan alacağını rucuen tahsil edebilmek için, alacağın kendisine temlik edilerek rehnin devrini istediğini, davalının yasadan doğan yükümlülüğünü yerine getirmediğini belirterek, kefil olarak ödediği 10.877,00 YTL'nin ihtarname masrafları ile birlikte davalıdan tahsilini istemiştir.
 
@@ -257,6 +299,8 @@ BK 501.maddesi gereğince de kefil tarafından borç eda edilince alacaklı haiz
 SONUÇ: Yukarıda açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile hükmün davacı lehine BOZULMASINA …
 
 ## Yargıtay 13. HD 2009/10472 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/833752900)
 
 Davacı, dava dışı ... davalı bankadan ihtiyaç kredisi çektiğini, bu krediye kefil olmadığı, sözleşmede imzası bulunmadığı halde, kredinin ödenmemesi nedeniyle banka tarafından kendisine ihtar çekildiğini bu nedenle maddi ve manevi zarara uğradığını ileri sürerek 28.000 YTL manevi, 2.000 YTL maddi tazminatın tahsiline karar verilmesini istemiştir.
 

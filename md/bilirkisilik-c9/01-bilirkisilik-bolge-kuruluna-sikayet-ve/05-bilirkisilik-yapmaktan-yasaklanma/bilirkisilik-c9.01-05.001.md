@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 15. HD 2020/1456 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/619535000)
+
 Yine davalı yanca dosyaya, Ankara Üniversitesi SSF Borçlar Hukuku Öğretim Üyesi Prof. Dr...., İTÜ inşaat mühendisi Yrd. Doç. Dr. ... ve yeminli mali müşavir....'den oluşan bilirkişi kurulundan alınan 30.05.2017 tarihli uzman görüşü sunulmuştur. Sunulan uzman görüşlerinde, davacı taşeronun bakiye imalat bedeli alacağının sözleşmede yazılı şekilde pursantaj tablosu esas alınarak hesaplanması gerektiği belirtilmiş, hesaplamalar bu yöntem benimsenerek yapılmıştır.Yine davalı yanca dosyaya İstanbul Bilirkişilik Bölge Kurulu Başkanlığı'nın 16.03.2018 tarihli, 2017/228 Disiplin, 2018/217 Karar sayılı kararı sunularak, mahkemece hükme esas alınan bilirkişi ek raporunu tanzim eden kurulda inşaat mühendisi- bayındırlık uzmanı ünvanını kullanarak rapora imza atan bilirkişi ... ile bilirkişi ...
 Bilirkişilik Kanunu’nun 14/4. ve Yönetmeliğin 62/4. maddeleri gereğince bir (1) yıl süre ile bilirkişilik yapmaktan yasaklanmasına karar verildiği ve aynı bilirkişiler hakkında taraflarınca İstanbul Cumhuriyet Başsavcılığı'na şikayette bulunulduğu bildirilmiş, adı geçen bilirkişiler hakkındaki disiplin cezaları nedeniyle, kurul bilirkişi raporunun mahkemece hükme esas alınmasının usul ve yasaya aykırı olduğu belirtilerek mahkeme kararının bu yönden kaldırılması istenmiştir.
 

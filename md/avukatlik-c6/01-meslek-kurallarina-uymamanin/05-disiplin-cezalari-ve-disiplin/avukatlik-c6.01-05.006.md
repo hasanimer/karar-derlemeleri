@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 8. D. 2024/190 E., 2024/124 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051829500)
+
 İlk Derece Mahkemesi kararının özeti: ...İdare Mahkemesince verilen ...tarih ve E:..., K:...sayılı kararda; ...Ağır Ceza Mahkemesi'nin ...tarih ve E:..., K:...sayılı kararı ile davacının uyuşturucu veya uyarıcı madde ticareti yapma veya sağlama suçundan 10 yıl hapis ve 20.000,00 TL adli para cezası ile cezalandırılmasına karar verildiği, karara yapılan istinaf başvurusu üzerine, ...Bölge Adliye Mahkemesi ...
 
 …
@@ -31,6 +33,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 Bu durumda, davacı avukatın tedbiren işten yasaklanmasına ilişkin Adana Barosu Disiplin Kurulunca verilen karara karşı yaptığı itirazın reddine dair Türkiye Barolar Birliği Disiplin Kurulu kararının iptaline karar verilmesi istemiyle açılan davada, Bölge İdare Mahkemesince verilen kararın kesin mahiyette olduğu ve 2577 sayılı Kanun'un 46/1-c bendi kapsamında bulunmadığı anlaşıldığından temyiz isteminin incelenmesine yasal olanak bulunmamaktadır.
 
 ## Danıştay 8. D. 2022/1242 E., 2023/7986 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041539200)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:... , K:... sayılı kararda; davacının, şikayetçi ... hakkında ...
 
@@ -46,6 +50,8 @@ Disiplin cezasına konu 22.02.2018 tarihli eylem sebebiyle davacı hakkında ...
 
 ## Danıştay 8. D. 2022/1462 E., 2023/7983 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075811100)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mehkemesince verilen ... tarih ve E:..., K: ... sayılı kararda; FETÖ/PDY silahlı terör örgütüne üye olma suçundan ...Ağır Ceza Mahkemesi'nin E:... sayı yargılama sonucunda davacının Silahlı Terör Örgütüne Üye Olma eylemi sabit görülmüş olup ve bu eylemin de 1136 sayılı Kanunun 5/1-a maddesinde sayılan avukatlığa engel suç kapsamında olduğunun açık olduğu ancak ...
 
 …
@@ -55,6 +61,8 @@ Disiplin cezasına konu 22.02.2018 tarihli eylem sebebiyle davacı hakkında ...
 Bu durumda, ... hakkında "1 yıl 6 ay 22 gün süre ile tedbiren işten yasaklanma" kararının iptali istemiyle açılan davada; Bölge İdare Mahkemesince verilen kararın kesin mahiyette olduğu ve 2577 sayılı Kanun'un 46/1-c bendi kapsamında bulunmadığı anlaşıldığından temyiz isteminin incelenmesine yasal olanak bulunmamaktadır.
 
 ## Danıştay 8. D. 2022/5432 E., 2023/5932 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1063961500)
 
 İlk Derece Mahkemesi kararının özeti:
 
@@ -82,6 +90,8 @@ Barosu Disiplin Kurulu kararına yapılan itirazının süresinde görülerek es
 
 ## Danıştay 8. D. 2023/3698 E., 2023/3674 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010512700)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; işlemin 2577 sayılı Kanunun 28. maddesi uyarınca yargı kararı gereğince tesis edildiği, bu durumda davacı hakkında avukatlık mesleğinden süresiz tedbiren yasaklama kararı verilmesine ilişkin Türkiye Barolar Birliği Disiplin Kurulunun … tarih ve E:…, K:… sayılı kararında hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -92,11 +102,15 @@ Bu durumda, Avukat ... hakkında avukatlık mesleğinden süresiz tedbiren yasak
 
 ## Danıştay 8. D. 2023/3689 E., 2023/3671 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010512100)
+
 2577 sayılı Kanun'un 46. maddesinin birinci fıkrasının (c) bendi gereği belli bir mesleği yapmaktan çıkarılma sonucunu doğuran işlemlere karşı açılan iptal davalarının temyiz yolu ile Danıştay nezdinde incelenme olanağının bulunduğu, 1136 sayılı Avukatlık Kanunu'nun 153. maddesinde ise, hakkında meslekten çıkarma cezasını gerektirebilecek mahiyette bir işten dolayı kovuşturma yapılmakta olan avukatın disiplin kurulu kararı ile tedbir mahiyetinde işten yasaklanabileceğinin düzenlendiği, söz konusu düzenleme gereği tesis edilen işlemlerin ise kovuşturmanın devam ettiği süre zarfında avukatlığa ait mesleki yetkilerin kullanılmasının tedbiren yasaklanması amacını taşıdığı, dolayısıyla avukatlık mesleğinden çıkarılma sonucunu doğuran işlem kapsamında yer almadığı sonucuna ulaşılmıştır.
 
 Bu durumda, Avukat ... hakkında verilen tedbiren işten yasaklanmasına dair 25.03.2019 tarihli kararının devamına ilişkin İstanbul Barosu Disiplin Kurulu'nun 30.11.2020 tarihli kararının iptali istemiyle açılan davada; Bölge İdare Mahkemesince verilen kararın kesin mahiyette olduğu ve 2577 sayılı Kanun'un 46/1-c bendi kapsamında bulunmadığı anlaşıldığından temyiz isteminin incelenmesine yasal olanak bulunmamaktadır.
 
 ## Danıştay 8. D. 2023/3695 E., 2023/3670 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010512900)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; Avukat ...'nün 09/07/2015 tarihinden bu yana tedbiren işten yasaklı olduğu, 1136 sayılı Kanunun 153'ncü maddesinde “hakkında meslekten çıkarma cezasını gerektirebilecek mahiyette bir işten dolayı kovuşturma yapılmakta olan avukatın” tedbiren işten yasaklanabileceğine hükmedildiği, avukatın yargılandığı ceza dosyası Yargıtay ...
 
@@ -108,6 +122,8 @@ Bu durumda, Avukat ... hakkında tedbiren işten yasaklanma kararının kaldır�
 
 ## Danıştay 8. D. 2021/3832 E., 2023/3485 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008606400)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararıyla; dava konusu işlemin tesisinden sonra … Ağır Ceza Mahkemesi'nin E:… sayılı dosyasında verilen karar ile davacının FETÖ/PDY terör örgütüne üye olmak suçu sabit görülerek cezalandırılmasına karar verildiği, 1136 sayılı Avukatlık Kanunu'nun 5. maddesinin (a) bendinde yazılı bir suçtan kesin olarak hüküm giyme halinde meslekten çıkarma cezası uygulanacağı, hakkında meslekten çıkarma cezasını gerektirebilecek mahiyette bir işten dolayı kovuşturma yapılmakta olan avukatın disiplin kurulu kararıyla, tedbir mahiyetinde işten yasaklanabileceği, işten yasaklama kararının verilmesine esas olan hal ve şartların bulunmadığının veya sonradan kalktığının sabit olması halinde, ilgili disiplin kurulu tarafından kaldırılacağı, bu durumda; 1136 sayılı Kanunun 5/a bendinde belirtilen meslekten çıkarma cezasını gerektiren suçlardan kovuşturması devam eden davacının tedbiren işten yasaklanmasına ilişkin kararın kaldırılması talebinin reddi ile tedbiren işten yasaklanmasının devamına ilişkin dava konusu işlemde hukuka aykırılık bulunmadığı, öteyandan davacı tarafından, …
 İdare Mahkemesi'nin … tarih ve E:…, K:… sayılı kararının … Bölge İdare Mahkemesi … İdari Dava Dairesi'nin … tarih ve E:…, K:… sayılı kararıyla kaldırılarak davanın reddine karar verildiği, dava konusu Kurul kararının dayanağı kalmadığı ileri sürülmüş ise de; … İdare Mahkemesi ve … Bölge İdare Mahkemesi … İdari Dava Dairesi'nin bahse konu kararlarının usule ilişkin kararlar olduğu ve işin esasının ise davacının tedbiren işten yasaklanmasına karar verilmesinin teşkil ettiği, nitekim Barolar Birliği Disiplin Kurulunun … tarih ve E:…, K:… sayılı usulü bozma kararından sonra ...
 
@@ -118,6 +134,8 @@ Bu durumda, Avukat ... hakkında tedbiren işten yasaklanma kararının kaldır�
 Bu durumda, … hakkında "tedbiren işten yasaklanma" kararının iptali istemiyle açılan davada; Bölge İdare Mahkemesince verilen kararın kesin mahiyette olduğu ve 2577 sayılı Kanun'un 46/1-c bendi kapsamında bulunmadığı anlaşıldığından temyiz isteminin incelenmesine yasal olanak bulunmamaktadır.
 
 ## Danıştay 8. D. 2021/1752 E., 2023/2908 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007370500)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen …tarih ve E:…, K:
 
@@ -133,6 +151,8 @@ Bu durumda, Avukat …hakkında verilen tedbiren işten yasaklanmasına dair kar
 
 ## Danıştay 8. D. 2021/1925 E., 2023/2907 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007372400)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:…, K:
 
 …sayılı kararda; 1136 sayılı Kanun'un 5/a bendinde belirtilen meslekten çıkarma cezasını gerektiren suçlardan kovuşturması devam etmekte iken davacının tedbiren işten yasaklanmasına ilişkin Türkiye Barolar Birliği Disiplin Kurulu işlemi ile anılan birlik kararının onaylanmasına ilişkin Adalet Bakanlığı işlemin de hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
@@ -145,6 +165,8 @@ Bu durumda, … hakkında tedbiren işten yasaklanması kararına karşı yapıl
 
 ## Danıştay 8. D. 2021/1928 E., 2023/2906 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007369300)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; 5237 sayılı Türk Ceza Kanunu'nun Anayasal Düzene ve Bu Düzenin İşleyişine Karşı Suçlar başlıklı beşinci bölümünde yer alan silahlı terör örgütüne üye olma suçunun Avukatlık Kanununun 5/1-a maddesinde belirtilen bir suç olduğu, davacı hakkında, 3713 sayılı Kanun'un 3/1. maddesi ile TCK'nın 314/3 ve 220/7 maddeleri yollamasıyla eylemine uyan TCK'nın 314/2. maddesi gereğince mahkumiyet kararı verildiği, ...Ağır Ceza Mahkemesi'nin E:... ve ...Bölge Adliye Mahkemesi ...
 
 …
@@ -154,6 +176,8 @@ Bu durumda, … hakkında tedbiren işten yasaklanması kararına karşı yapıl
 Bu durumda, ...hakkında tedbiren işten yasaklanması kararına karşı yapılan itirazın reddine ilişkin Türkiye Barolar Birliği Disiplin Kurulu kararının iptali istemiyle açılan davada; Bölge İdare Mahkemesince verilen kararın kesin mahiyette olduğu ve 2577 sayılı Kanun'un 46/1-c bendi kapsamında bulunmadığı anlaşıldığından temyiz isteminin incelenmesine yasal olanak bulunmamaktadır.
 
 ## Danıştay 8. D. 2021/1717 E., 2023/2901 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004336400)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen …tarih ve E:…, K:
 
@@ -167,6 +191,8 @@ Bu durumda, … (…) hakkında tedbiren işten yasaklanması kararına karşı 
 
 ## Danıştay 8. D. 2021/1559 E., 2023/2793 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002010200)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen … tarih ve E…, K: … sayılı kararda; davacı hakkında silahlı terör örgütüne üye olma suçundan ...
 
 …
@@ -176,6 +202,8 @@ Bu durumda, … (…) hakkında tedbiren işten yasaklanması kararına karşı 
 Bu durumda, ... hakkında "tedbiren işten yasaklanma" kararının iptali istemiyle açılan davada; Bölge İdare Mahkemesince verilen kararın kesin mahiyette olduğu ve 2577 sayılı Kanun'un 46/1-c bendi kapsamında bulunmadığı anlaşıldığından temyiz isteminin incelenmesine yasal olanak bulunmamaktadır.
 
 ## Danıştay 8. D. 2021/1772 E., 2023/2788 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1002010800)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; davacıya isnat edilen fiilin niteliği, yürütülecek kamu hizmetinin önemi ve özelliğinin yanı sıra, "Silahlı Terör Örgütüne Üye Olma" suçundan ...
 
@@ -187,6 +215,8 @@ Bu durumda, ... hakkında "tedbiren işten yasaklanma" kararının iptali istemi
 
 ## Danıştay 8. D. 2023/2049 E., 2023/2118 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/953760900)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -196,6 +226,8 @@ Bu durumda, ... hakkında "tedbiren işten yasaklanma" kararının iptali istemi
 Bu durumda, ... hakkında tedbiren işten yasaklanması kararına karşı yapılan itirazın kabulüne, söz konusu kararın bozulmasına ve tedbiren işten yasaklama kararının kaldırılmasına ilişkin kararda ısrar edilmesine ilişkin Türkiye Barolar Birliği Disiplin Kurulu kararının iptali istemiyle Adalet Bakanlığı tarafından Türkiye Barolar Birliği'ne karşı açılan davada; Bölge İdare Mahkemesince verilen kararın kesin mahiyette olduğu ve 2577 sayılı Kanun'un 46/1-c bendi kapsamında bulunmadığı anlaşıldığından temyiz isteminin incelenmesine yasal olanak bulunmamaktadır.
 
 ## Danıştay 8. D. 2023/2045 E., 2023/2106 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/953760600)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; davacı hakkında silahlı terör örgütüne üye olmak suçundan yürütülen yargılama neticesinde ...
 
@@ -207,12 +239,16 @@ Bu durumda, temyiz istemine esas teşkil eden kararın Bölge İdare Mahkemesini
 
 ## Danıştay 8. D. 2023/746 E., 2023/1164 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/907479700)
+
 1136 sayılı Avukatlık Kanununun 141. maddesinde "Disiplin kovuşturması, yönetim kurulu tarafından verilen bir kararla açılır. Yönetim kurulu, ivedilikle ve her halde ihbar, şikayet veya istek tarihinden itibaren en çok bir yıl içinde disiplin kovuşturması hakkında bir karar vermeye mecburdur. Yönetim kurulu, ilgilinin ihbar ve şikayeti veya Cumhuriyet savcısının isteği üzerine yahut re'sen, disiplin kovuşturması açılmasına karar vermeye esas olacak soruşturmanın yapılması görevini kendi üyelerinden birine verebilir... Şikayet, ihbar veya istem konusu eylem veya davranış hakkında kovuşturma açılmasına yer olmadığına dair yönetim kurulu tarafından verilecek kararlar ilgililere ve Cumhuriyet savcısına tebliğ olunur.", 142. maddesinde "Baro yönetim kurulunun, disiplin kovuşturmasına yer olmadığına dair kararlarına karşı, tebliğ tarihinden itibaren 15 gün içinde şikayetçi veya Cumhuriyet savcısı tarafından Türkiye Barolar Birliği Yönetim Kuruluna itiraz olunabilir.
 Türkiye Barolar Birliği Yönetim Kurulu tarafından dosya üzerinde yapılacak inceleme sonunda şikayet, ihbar veya istem konusu incelemeye değer mahiyette görülürse, evvelki karar kaldırılarak, disiplin kovuşturmasının açılması için dosya evvelki kararı veren baroya gönderilir. Türkiye Barolar Birliği Yönetim Kurulunun bu kararları kesindir. Baro Yönetim Kurulunun disiplin kovuşturmasına yer olmadığına dair kararları süresi içinde itiraz edilmezse kesinleşir..." hükümleri yer almaktadır.
 
 Türkiye Barolar Birliğinin 8-9 Ocak 1971 tarihli IV. Genel Kurulu’nda kabul edilen ve 26 Ocak 1971 tarihli Türkiye Barolar Birliği Bülteninde yayımlanarak yürürlüğe giren Türkiye Barolar Birliği Meslek Kurallarının 38. maddesinde "Avukat, kendisine teklif edilen işi gerekçe göstermeden de reddedebilir. Takdirine esas olan nedenleri açıklamak zorunda bırakılamaz. Avukat, zamanının ve yeteneklerinin erişemediği bir işi kabul etmez. Avukat, davayı almaktan ve kovuşturmaktan çekinme hakkını müvekkiline zarar vermeyecek biçimde kullanmaya dikkat edecektir." düzenlemesine yer verilmiştir.
 
 ## Danıştay 8. D. 2023/1267 E., 2023/975 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992407700)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; davacının ceza yargılamasına ilişkin mahkeme kararında eylem tarihi olarak gösterilen 18.07.2016 tarihinde baroya kayıtlı avukat olmadığı, baro levhasına yazılı bulunmadığı ve avukatlık unvanını taşımadığından bu döneme ilişkin eylem ve davranışların disiplin kovuşturmasına konu olamayacağı, keza … Bölge İdare Mahkemesi ...
 
@@ -227,6 +263,8 @@ Uyuşmazlıkta, avukat olan davacının "1 yıl işten çıkarma cezası" ile ce
 Bu durumda, temyiz istemine esas teşkil eden kararın Bölge İdare Mahkemesinin 2577 sayılı İdari Yargılama Usulü Kanunun 46. maddesine göre temyiz yolu açık olmayan "kesin" kararlarından olduğu anlaşıldığından temyiz isteminin incelenmesine yasal olanak bulunmamaktadır.
 
 ## Danıştay 8. D. 2022/7413 E., 2022/7495 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/923780900)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; 1136 sayılı Avukatlık Kanunu'nun 5. maddesinin (a) bendinde, Türk Ceza Kanunu'nun 53. maddesinde belirtilen süreler geçmiş olsa bile; Devletin güvenliğine karşı suçlar, Anayasal düzene ve bu düzenin işleyişine karşı suçlar avukatlığa kabule engel haller arasında sayılmış olup, her ne kadar davacı hakkında hükmün açıklanması geri bırakılmışsa da, ...
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2019/307 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/486684500)
+
 Davacılar, babalarından miras kalan gayrimenkuller ile ilgili olarak izaleyi şuyu davası açması, intikal, kira bedellerinin tahsili ile ihtarname keşidesi gibi işlemler için davalıya 27.05.2009 tarihli vekaletname verildiğini, davalının bu vekaletnameye istinaden ... 4.
 
 …
@@ -40,6 +42,8 @@ Nitekim, Avukatlık Kanununun 34. maddesinde, “Avukatlar, yüklendikleri göre
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle temyiz olunan kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/12067 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/485915900)
 
 Davacı avukat, davalının 28.08.2008 tarihli vekaletname ile boşanma davası ve bu dava ile ilgili diğer dava ve takipleri takip etmesi hususunda yetki verdiğini, aralarında yazılı bir ücret sözleşmesinin bulunmadığını, bu kapsamda açtığı ve başlattığı icra takiplerini takip ettiğini, ... 6.
 
@@ -61,6 +65,8 @@ Nitekim, Avukatlık Kanununun 34. maddesinde, “Avukatlar, yüklendikleri göre
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz edilen hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/6396 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/427332500)
 
 Davacı asıl davada, davalılar ile açılacak boşanma ve boşanmadan kaynaklı tazminat nafaka ve mal paylaşımından kaynaklı davalar ve bu davalar neticesinde alınan kararların takibe konulması amacıyla vekalet ilişkisi kurulduğunu, bu kapsamda çeşitli tarihlerde davalılara yaklaşık 27.000 mark ve 460 euro masraf ve vekalet ücreti ödemesi yaptığını, davalılar tarafından başlatılan ... 4. İcra Müdürlüğü'nün 2003/14211 Esas (yeni esas 2006/16657) ve ...
 
@@ -86,6 +92,8 @@ SONUÇ: Yukarıda 1 nolu ve 2 nolu bentlerde açıklanan nedenlerle temyiz oluna
 
 ## Yargıtay 13. HD 2018/5361 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/423969500)
+
 Davacı avukatlar, davalı ...'ın ... 1.Asliye Hukuk Mahkemesi’nin 2007/258 ve ... 3.Asliye Hukuk Mahkemesi’nin 2007/300 esas numaralı dosyalarında vekilliğini yaptıklarını davalı ...'ın ...
 
 …
@@ -102,6 +110,8 @@ Bu açıklamalardan sonra somut olaya bakıldığında; taraflar arasındaki ön
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/3996 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/420328700)
 
 Davacı, avukat olduğunu, davalılar tarafından verilen vekaletnamelere istinaden bir kısım senetlerin tahsili amacıyla takip başlatıldığını, takip toplamının % 12’si üzerinden vekalet ücreti ödeneceğinin kararlaştırıldığını, takip dosyası masraflarının düzenli ve tam olarak kendisine ödenmemesi nedeniyle tüm haciz ve gerektiğinde muhafaza masraflarının kendisi tarafından karşılandığını, yapılan bu masraflar ile bir kısım vekalet ücretinin tahsilat yapılan dosyalardan mahsup edilerek tahsil edilebildiğini, davalı ...’in kendisinden habersiz bir şekilde dosya borçluları ile görüşerek borçlulara hesap çıkarttığını, bilgisi dışında tahsilat, taksitlendirme veya indirim yapılmasının öğrenilmesi üzerine aralarında anlaşmazlık çıktığını, davalı ...’e 23.12.2010 tarihinde iadeli taahhütlü mektup göndererek tüm borç ve alacak tablosu ile davalıların alacaklısı bulunduğu dosya numaraları ve davalıların ödemesi gereken tutarlara ilişkin hususların bildirilmek istendiğini, ancak davalının tebliğden imtina ettiğini, daha sonra 28.12.2010 tarihli ihtarname ile azledildiğini, yapılan azlin haksız olduğunu ileri sürerek itirazın iptali ile takibin devamına, davalılar aleyhine icra inkar tazminatına
 hükmedilmesine karar verilmesini istemiştir.
@@ -123,6 +133,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz olunan hükmün 
 
 ## Yargıtay 5. CD 2018/3984 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/424347200)
+
 1136 sayılı Avukatlık Kanununun 1. maddesindeki avukatlığın kamu hizmeti ve yargının kurucu unsurlarından olduğuna ilişkin belirleme, 2. maddesinde yazılı amacı, 76/1 ve 109/1-2. maddelerindeki baroların ve Türkiye Barolar Birliğinin kamu kurumu niteliğindeki meslek kuruluşları olduğuna ilişkin hükümler ile 5237 sayılı TCK'nın 6/1-c maddesindeki tanım ve gerekçesi birlikte değerlendirildiğinde; avukatların, 1136 sayılı Kanunun 35/1 ve 35/A maddelerinde yazılı ve münhasıran avukatlar tarafından yapılabilecek iş ve işlemler ile uzlaştırma işlemi ve barolar ile Türkiye Barolar Birliğinin organlarında ifa ettikleri görevleri yönünden kamu görevlisi oldukları, ancak aynı Kanunun 35/2. maddesi uyarınca takip edebilecekleri birinci fıkradakiler dışında kalan özel ve resmi dairelerdeki bütün işler yönünden kamu görevlisi sayılamayacakları gözetildiğinde, avukat olan sanığın, müvekkilinden ihaleden traktör almak amacıyla tahsil ettiği parayı ihaleye girmeyerek ve sahibine de iade etmeyerek mal edinmesi şeklinde gerçekleşen eyleminin hizmet nedeniyle güveni kötüye kullanma suçunu oluşturduğu gözetilmeden suç niteliğinde hataya düşülerek yazılı şekilde hüküm kurulması, …
 
 …
@@ -130,6 +142,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle temyiz olunan hükmün 
 Kanuna aykırı, sanığın temyiz itirazları bu itibarla yerinde görüldüğünden, 5320 sayılı Yasanın 8/1. maddesi de gözetilerek hükmün CMUK'nın 321 ve 326/son maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/11889 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/387842300)
 
 Davacı, davalının eski avukatı olduğunu, davalının ... . İcra Müdürlüğünün 2011/8806 esas sayılı dosyasından 273.900.TL tahsilat yaptığı, icra dosyasından tahsil ettiği paranın ödenmesi için çekilen ihtara rağmen davalı tarafça ödeme yapılmadığı ileri sürerek icra dosyasından tahsil edilen meblağın 40.000,00.TL 'sinin yasal faizi ile birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -150,6 +164,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının sair temyiz 
 
 ## Yargıtay 13. HD 2017/6255 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/352863300)
+
 Davacı, üçüncü şahıstan temlik aldığı alacağının tahsili için davalı avukata vekalet verdiğini, temlik sözleşmesinde davalı avukatın görevlendirileceğinin ve verilecek ücretin düzenlendiğini fakat davalının gerekli özen yükümlülüğüne uymadığını bu nedenle azlettiğini, tahsil ettiği 10696,95 TL yi uhdesinde tuttuğunu ve hesap vermediğini, takip ettiği dosyalar için fazladan 2500 TL masraf aldığını, sözleşme gereği iade etmesi gereken 10.000 TL teminat miktarını iade etmediğini, icra dosyalarında sıra cetveline itiraz etmediğini, borçlunun bir kısım taşınmazlarında haciz istemediğini, kıymet takdir raporuna itiraz etmediğini bu şekilde alacağını tahsil etmesini engellediğini ve kendisini 30.000 TL zarara uğrattığını ileri sürerek, bu alacaklarının tahsiline karar verilmesini istemiş fazlaya ilişkin haklarını saklı tutarak dava değerini 53196,95 TL olarak göstermiştir.
 
 Davalı, davacıya birden fazla hukuki yardımda bulunduğunu, işini özenle yerine getirdiğini, davacının herhangi bir zarara uğramadığını ve usulüne uygun hapis hakkını kullandığını savunarak davanın reddini dilemiştir.
@@ -168,6 +184,8 @@ Nitekim, Avukatlık Kanununun 34. maddesinde, “Avukatlar, yüklendikleri göre
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün davacılar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2017/3350 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/322888700)
 
 Davacı, davalı avukatın ....10. Sulh Hukuk Mahkemesinde görülen asıl ve birleşen davada vekilleri sıfatıyla kendilerini temsil ettiğini, davanın lehlerine sonuçlandığını, icra dosyasında alacaklarının tahsil edildiğini, tahsil edilen 6786,92 TL den 2000 TL kısmi ödeme yapılsa da bakiyenin ödenmediğini, davalının kendilerini bilgilendirmediğini bu nedenle azlettiklerini ileri sürerek ödenmeyen 4105 TL nin ve bu süreçte yaşadıkları elem için toplam 3000 tl manevi tazminatın davalıdan tahsiline karar verilmesini istemişlerdir.
 
@@ -188,6 +206,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen hükmün davacılar yarar
 
 ## Yargıtay 13. HD 2017/2534 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/318562700)
+
 Davacı, davalı avukatın vekili sıfatıyla toplam 51.247,00 TL'yi tahsil ettiğini, ancak kendisine bir ödeme yapılmadığını, bu nedenle de davalı avukatı 28.09.2009 tarihinde azlettiğini ileri sürerek, davalı avukat tarafından tahsil edilen ancak kendisine ödenmeyen 51.247,00 TL'nin tahsiline karar verilmesini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -206,6 +226,8 @@ Nitekim, Avukatlık Kanununun 34. maddesinde, “Avukatlar, yüklendikleri göre
 SONUÇ: Yukarıda açıklanan nedenlerle, temyiz edilen kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2016/11475 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/229995400)
 
 Davacı avukatlar, davalı şirketin vekili sıfatıyla bir kısım icra takibi ve dava dosyalarını takip ettiklerini, vekalet ücretlerinin ödenmediğini, ücretin ödenmesi amacıyla davalıya ihtarname keşide ettiklerini, bunun üzerine vekillikten azlediklerini ileri sürerek fazlaya ilişkin haklarını sakları tutarak 10.000,00TL'nin ihtarnamenin tebliğ tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsilini istemişler, ıslah dilekçesi ile taleplerini 119.666,58TL'ye çıkartmışlardır.
 

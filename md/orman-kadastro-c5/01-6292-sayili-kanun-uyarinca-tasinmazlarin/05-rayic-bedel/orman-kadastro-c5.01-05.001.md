@@ -28,6 +28,8 @@ Bu taşınmazların yerine istenilmesi hâlinde hak sahiplerine, hak sahibi oldu
 
 ## Danıştay 8. D. 2022/6574 E., 2023/1496 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976574000)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -88,6 +90,8 @@ d) Rayiç bedeller, 6292 sayılı Kanun kapsamında Milli Emlak Genel Müdürlü
 
 ## Yargıtay 8. HD 2025/4670 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170629400)
+
 İlk Derece Mahkemesi kararının, davacı ... vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, istinaf başvurusunun esastan reddine karar verilmiştir.
 
 …
@@ -103,6 +107,8 @@ Konuya ilişkin olarak yukarıda değinilen kanun hükümleri ve davacının eld
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 8. HD 2023/5067 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/951163200)
 
 İlk Derece Mahkemesi kararı, davacılar vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince istinaf başvurusunun esastan reddine karar verilmiştir.
 
@@ -125,6 +131,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2022/10523 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876700100)
+
 Mahkemece yapılan yargılama sonunda davanın reddine, çekişmeli 8814 ada 23 ve 8 parsel sayılı taşınmazların tespit gibi 7143 sayılı Yasa'nın geçici 1. maddesi gereğince tapuya kayıt ve tesciline karar verilmiş, hükmün davacı vekili tarafından istinaf edilmesi üzerine, ... Bölge Adliye Mahkemesi 37.
 
 …
@@ -136,6 +144,8 @@ Satışa konu edilecek taşınmazların rayiç bedellerinin belirlenmesinde; var
 SONUÇ: Yukarıda belirtilen nedenlerle, davacı vekilinin temyiz itirazları yerinde görüldüğünden kabulü ile ... Bölge Adliye Mahkemesi 37. Hukuk Dairesi'nin 10.01.2022 tarihli ve 2021/116 Esas 2022/47 Karar sayılı istinaf başvurusunun esastan reddine dair kararının KALDIRILMASINA …
 
 ## Yargıtay 20. HD 2019/4879 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537361800)
 
 Davacı, ... eski 93 parsel sayılı taşınmazın 3402 sayılı Kadastro Kanununun 5831 sayılı Kanunla değişik Ek 4. maddesi gereğince güncellenerek 01.07.2010 tarihinde 109 ada 2 parsel olarak ... adına tescil edildiğini daha sonra 6292 sayılı Kanuna göre davalı ... adına satışı yapılarak tapuda tescil edildiğini, 2014/5768 sayılı Bakanlar Kurulu Kararı ile kararda gösterilen belirli bölge alanları içerisinde kalan taşınmazların ...... projesi kapsamında.....tarafından acele kamulaştırılmasına karar verildiğini, 109 ada 2 parselin de kamulaştırılacak alanda kaldığının belirlendiğini, söz konusu taşınmazın satış işlemlerinin düzenlendiği 6292 sayılı Kanunun 6. maddesinin 12. fıkrası ve 11. maddesinin 4. fıkrası gereğince, kamulaştırılan alanda dava konusu taşınmazın satılamayacak ve devredilemeyecek taşınmazlardan olduğunun anlaşılması nedeni ile, davalıya gönderilen yazı ile tapu müdürlüğüne müracaat ederek 109 ada 2 parsel numaralı taşınmazı ... adına tescil işlemini yaptırmasının istendiğini, fakat tapuda devir işleminin yapılmadığını ileri sürerek, 109 ada 2 parsel sayılı taşınmazın davalı adına olan tapu kaydının iptali ile ... adına tesciline karar verilmesini istemiştir.
 
@@ -153,6 +163,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacı Hazinenin temyiz itirazlarının
 
 ## Yargıtay 20. HD 2018/4894 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/430234300)
+
 …
 
 ... ilçesi, .... mahallesi, 6018 parsel sayılı taşınmaz 3402 sayılı Kanunun Ek .... madde çalışmaları neticesinde 46.235,... m2 yüzölçümü 2010 yılında tarla vasfı ile ... adına tespit görmüş ve beyanlar hanesinde 6831 sayılı Kanunun ...B maddesi uyarınca ... adına ... sınırları dışına çıkarılmıştır ve 1995 yılından beri zeytinlik olarak ..., ... ve ... Kullanımındadır şerhleri verilmiştir. Dava konusu taşınmaz 2014 yılında davalı ...'ya 6292 sayılı Kanun gereğince satılmış olup şuan tapuda davalı adına kayıtlıdır ve beyanlar hanesinde ''tamamen ve münhasıran bir fiil tarımsal amaçlı kullanılması ve üzerinde tarımsal amaçlı yapılar ile sürekli ikamet edilen konut bulunması nedeniyle rayiç bedelin yüzde ellisi üzerinden satılan işbu taşınmaz sonradan farklı bir amaçla kullanılması halinde, taşınmazın satış tarihi itibariyle rayiç bedelinin yüzde yetmişi üzerinden hesaplanacak bedel esas alınarak aradaki fark kanuni faizi ile birlikte, 2886 sayılı Devlet ihale Kanununun 75. maddesi uyarınca ve ....07.1953 tarih ve 6183 sayılı Amme Alacaklarının ...
@@ -163,6 +175,8 @@ Hakkında Kanun hükümleri gereğince ecrimisil tarh, tahakkuk ve tahsiline ili
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 20. HD 2017/7422 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/369132700)
 
 Davacı ... vekili 20.01.2010 günlü dilekçesiyle, 6831 sayılı Kanunun 2/B maddesi uygulamasıyla Hazine adına orman sınırları dışına çıkarılan ve 2/B tutanaklarında murisi ... ...'ın kullanımında olduğu yazılı olan eski ... Beldesi 105 sayılı parselin 5000 m2 yüzölçümündeki bölümünün kendisinin kullanımında olduğunu, bu bölümün imar uygulamasında bir çok parsele gittiği, bir bölümünün ise imar yolunda kaldığı, buna rağmen 105 sayılı parsel ile bu parselin gittileri olan imar parsellerin tapu kayıtlarının beyanlar hanesine, 6831 sayılı Kanunun 2/B uygulamasıyla Hazine adına orman sınırları dışına çıkarılan yerlerden olduğu, bu bölümün davacının kullanımında olduğu ve davalı olduğunun yazılmasını istemiştir.
 
@@ -179,6 +193,8 @@ Ancak 6292 sayılı Kanun hükmü gereğince kesinleşmiş orman kadastrosu sın
 İncelenen dosya kapsamına, kararın dayandığı gerekçeye göre, yerinde görülmeyen temyiz itirazlarının reddi ile usûl ve kanuna uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 20. HD 2010/376 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819512500)
 
 Davacı Hazine 01.03.2006 tarihli dilekçesiyle, ... Köyü 191 sayılı kadasro parselinden ifarez edilen 1079 sayılı parselin yörede 1942 yılında yapılıp kesinleşen orman kadastro sınırları içindeyken 1744 Sayılı Yasa ile değişik 6831 Sayılı Yasanın 2. madde uygulamasıyla Hazine adına orman sınırları dışına çıkarıldığını, taşınmazın kesinleşen orman sınırları içinde olduğu göz önünde bulundurulmadan 1970 yılında yapılan genel kadastro sırasında Hazine adına tesbit edilip kadastro tesbiti itirazsız kesinleşerek tapuya kayıt edildiğini ve orman sınırları dışına çıkarılma amacına aykırı olarak satıldığını, hukuki dayanaktan yoksun ve yolsuz tescil niteliğindeki davalılar adına olan tapu kaydının iptali ile Hazine adına tescilini istemiştir. Mahkemece davanın kabulüne karar verilmiş, Hüküm davalı gerçek kişi tarafından temyiz edilmiştir.
 

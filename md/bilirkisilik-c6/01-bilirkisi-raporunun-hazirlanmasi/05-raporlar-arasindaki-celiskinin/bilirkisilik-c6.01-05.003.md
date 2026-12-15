@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. HD 2025/9745 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180290900)
+
 Davacı vekili dava dilekçesinde; 13.06.2021 tarihinde davalının Zorunlu Trafik Sigortacısı olduğu araç ile davacının sürücüsü olduğu araç arasında meydana gelen kazada müvekkilinin yaralandığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 240.000,00 TL sürekli iş göremezlik, 7.327,00 TL geçici işgöremezlik, 447,00 TL geçici bakıcı gideri ve 375,00 TL tedavi ücreti olmak üzere toplam 248.149,00 TL tazminatın davalıdan tahsilini talep etmiştir.
 
 …
@@ -39,6 +41,8 @@ Bu durumda İtiraz Hakem Heyetince, ceza dosyası da getirtilerek, Adli Tıp Kur
 Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile temyiz olunan İtiraz Hakem Heyeti kararının BOZULMASINA …
 
 ## Yargıtay 5. HD 2025/8212 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199387300)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kabulüne karar verilmiştir.
 
@@ -62,6 +66,8 @@ Taraf vekillerinin temyiz itirazlarının kabulü ile temyiz olunan mahkeme kara
 
 ## Yargıtay 12. CD 2025/7313 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184244500)
+
 5271 sayılı Ceza Muhakemesi Kanunu'nun 311/1-e maddesinde yer alan “Yeni olaylar veya yeni deliller ortaya konulup da bunlar yalnız başına veya önceden sunulan delillerle birlikte göz önüne alındıklarında sanığın beraatini veya daha hafif bir cezayı içeren kanun hükmünün uygulanması ile mahkûm edilmesini gerektirecek nitelikte olursa” şeklindeki düzenleme uyarınca, kesinleşen hükümden sonra ortaya çıkan ve yukarıda bahsedildiği gibi yargılamanın yenilenmesi talebinde belirtilen iddiaların diğer deliller ile birlikte değerlendirildiğinde, 5271 sayılı Kanunu’nun 311/1-e maddesi uyarınca yargılamanın yenilenmesi sebebi olabileceği nazara alınarak, yargılamanın yenilenmesi talebinin kabule şayan olduğuna karar verildikten sonra, sanığın mahkumiyetine esas alınan bilirkişi raporu ile Bor 1. Asliye Hukuk Mahkemesinin 2020/246 esas sayılı tazminat davasında alınan bilirkişi raporları arasındaki çelişkinin giderilmesi amacıyla yeni bir bilirkişi raporu aldırılması ve sonucuna göre karar verilmesi gerektiği gözetilmeden itirazın kabulü yerine yazılı şekilde reddine karar verilmesinde isabet görülmemiştir.
 
 …
@@ -69,6 +75,8 @@ Taraf vekillerinin temyiz itirazlarının kabulü ile temyiz olunan mahkeme kara
 İncelenen dosyada, sanık ... hakkında, taksirle öldürme suçundan Niğde 1. Ağır Ceza Mahkemesinin 29.03.2019 tarihli 2017/2 40... /146 Karar sayılı kararı ile TCK'nın 85/2, 62. Maddeleri uyarınca 6 yıl 8 ay hapis cezası ile cezalandırılmalarına karar karar verildiği, kararın sanık müdafii ve katılanlar vekilleri tarafından istinaf edilmesi üzerine Adana Bölge Adliye Mahkemesi 14. Ceza Dairesinin 15.03.2021 tarihli 2020/3 52... /500 Karar sayılı kararı ile istinaf başvurularının düzeltilerek esastan reddine karar verildiği …
 
 ## Yargıtay 4. HD 2025/7091 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168023700)
 
 Davacı vekili dava dilekçesinde; 21.09.2021 tarihinde davacı yayaya davalı ... tarafından Zorunlu Mali Sorumluluk Sigortası yapılan aracın çarpması ile oluşan trafik kazasında davacının yaralandığını ve malul kaldığını, sigorta şirketine yapılan başvuruya olumlu yanıt verilmediğini ileri sürerek açtığı belirsiz alacak davasında fazlaya ilişkin hakları saklı kalmak kaydı 50,00 TL sürekli iş göremezlik tazminatı ile 405,00 TL rapor ücretinin temerrüt tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsilini talep etmiş, sürekli iş göremezlik tazminatı talebini fazlaya ilişkin haklarını saklı tutarak 95.804,75 TL'ye artırmıştır.
 
@@ -86,6 +94,8 @@ Yukarıda (1) ve (2) numaralı bentlerde açıklanan nedenlerle davacı vekilini
 
 ## Yargıtay 5. HD 2025/7020 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175177300)
+
 Davacı vekili dava dilekçesinde özetle; dava konusu ... ili,... ilçesi, ... köyü, 249 parsel sayılı taşınmazın tamamının Orman İşletme Müdürlüğü tarafından açılan dava sonucu tapusunun iptali ile orman vasfı ile Hazine adına tescil edildiğini, uğranılan zararın davalı idareden tahsilini talep etmiştir.
 
 …
@@ -101,6 +111,8 @@ Dava konusu taşınmaz üzerindeki yapı ve muhtesata resmi birim fiyatları esa
 İlk Derece Mahkemesinin kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2025/6697 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200047500)
 
 Davacı vekili dava dilekçesinde; müvekkili ... aleyhine çeke dayalı olarak icra takibi başlatıldığını, takipteki çekin altındaki imzanın müvekkiline ait olmadığını, müvekkilinin davalıyla herhangi bir ticari ilişkisinin de bulunmadığını ileri sürerek çek sebebiyle borçlu olmadığının tespitini talep etmiştir.
 
@@ -128,6 +140,8 @@ V.SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle Mahkeme kararın
 
 ## Yargıtay 3. HD 2025/5778 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187701400)
+
 Hal böyle olunca, Bölge Adliye Mahkemesince; önceki bilirkişiler dışında yeniden alanında uzman bilirkişilerden oluşturulacak kurul, davaya konu edilen protokolün ve tüm dosya kapsamındaki bilgi ve belgelerin incelenerek, dosyadaki raporlar arasındaki çelişkileri giderecek ve tarafların da itirazlarını da karşılayacak şekilde hüküm kurmaya ve Yargıtay denetime elverişli bir rapor alınması ve hasıl olacak sonuca göre karar verilmesi gerekirken, dosyada alınan bilirkişi raporları arasındaki çelişki giderilmeden eksik inceleme ile yazılı şekilde karar verilmesi asıl dava yönünden bozmayı gerektirmiştir.
 
 …
@@ -135,6 +149,8 @@ Hal böyle olunca, Bölge Adliye Mahkemesince; önceki bilirkişiler dışında 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanunun 371. maddesi uyarınca asıl ve birleşen davada davacılar yararına BOZULMASINA …
 
 ## Yargıtay 8. HD 2025/3775 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1171685000)
 
 Davacı dava dilekçesinde özetle; ...köyü 5 parsel sayılı taşınmazın doğu kısmında gözüken yaklaşık 32.000.00 m²'lik tapuda kaydı bulunmayan kısmın 15.09.1972 tarihinde köy ihtiyar kurulunun huzurunda ve onayı ile 2.520,00 TL bedel ile Köy Tüzel Kişiliği'nden satın alan ...ın 24.02.2000 tarihinde aynı gayrimenkulü tarafına 2.250,00 TL bedelle sattığını ve zilyetliğini devrettiğini, 1972 yılından bu yana davaya konu yerin nizasız ve fasılasız malik sıfatıyla tasarruf edildiğini, taşınmaz içerisinde 300 adet zeytin, 50 adet elma ve armut, 40 adet incir ve 20 adet ceviz ağaçları bulunduğunu açıklayarak, 30 yılı aşkın zamandır nizasız ve fasılasız tasarruf ettiği tapu kaydı olmayan gayrimenkulun adına tapuya tescilini talep etmiştir.
 
@@ -157,6 +173,8 @@ Yukarıda açıklanan sebeplerle; davalı ... ve davalı Hazine vekilinin temyiz
 
 ## Yargıtay 6. HD 2025/3679 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1181840500)
+
 Davacı vekili dava dilekçesinde; dava dışı borçlu.....Akaryakıt Dağ. Paz.
 
 …
@@ -177,6 +195,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 5. HD 2025/3559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142666500)
+
 Davacı idare vekili dava dilekçesinde özetle; Şanlıurfa ili, ..., ... 959 ada 11 parsel sayılı taşınmazın kamulaştırma bedelinin tespiti ve kamulaştırılan taşınmazın davacı idare adına tescilini talep etmiştir.
 
 …
@@ -196,6 +216,8 @@ Asliye Hukuk Mahkemesinin 2018/165 Esas, 2019/189 Karar sayılı dosyasında 22.
 
 ## Yargıtay 8. HD 2025/822 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163625300)
+
 Davalı Hazine vekili cevabında; 4721 sayılı Kanun'un 713 üncü maddesinde belirtilen olağanüstü kazandırıcı zamanaşımı koşullarının gerçekleşmediği kanaatinde olduklarını, davacı tarafın 20 yıldan fazla bir süre ile çekişmesiz ve fasılasız bir şekilde dava konusu edilen taşınmazlar üzerinde zilyet olması koşullarının birlikte gerçekleşmesi gerektiğini savunarak davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -213,6 +235,8 @@ konuda uzman orman mühendisleri arasından seçilecek üç orman mühendisi bil
 Davalı Hazine vekili ve davalı ... vekilinin temyiz itirazlarının kabulü ile İlk Derece Mahkemesi kararının, 6100 sayılı Kanun'un geçici 3 üncü maddesi yollamasıyla uygulanacak olan 1086 sayılı Kanun'un 428 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 4. HD 2024/12475 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172236800)
 
 Davacı vekili dava dilekçesinde; 26.02.2020 tarihinde plakası ve sürücüsü tespit edilemeyen aracın yaya ...’a çarparak yaralanmasına ve malul kalmasına neden olduğunu, 04.02.2022 tarihinde 24.191,00 TL ödeme yapıldığını ancak bu ödemenin yetersiz olduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 10,00 TL sürekli iş göremezlik tazminatının davalıdan tahsilini talep etmiş, ıslah ile talebini 192.243,00 TL 'ye yükseltmiştir.
 
@@ -232,6 +256,8 @@ Yukarıda (2), (3) ve (4) numaralı bentlerde açıklanan nedenlerle davalı vek
 
 ## Yargıtay 5. HD 2024/7658 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074988700)
+
 Davacı idare vekili dava dilekçesinde özetle; Bursa ili, ..., ...Mahallesi 2076 parsel sayılı taşınmazın ... Organize Sanayi Bölgesi lehine kamulaştırıldığını, kayıt maliki ile anlaşma sağlanamadığını, bu sebeple kamulaştırma bedelinin tespiti ile taşınmazın ... Organize Sanayi Bölgesi adına tapuya tesciline karar verilmesini talep etmiştir.
 
 …
@@ -248,6 +274,8 @@ Dairemizce yapılan inceleme sonucunda; arazi niteliğindeki dava konusu taşın
 Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddiyle usul ve kanuna uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2024/7432 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112040400)
 
 Davacı vekili dava dilekçesinde; müvekkilinin “Oyun grubu ve kent ekipmanlarında kullanılmak üzere unsur/eleman bağlantısına olanak sağlayan bağlantı adaptörü” başlıklı faydalı modelini 18.11.2013 tarihinde, “Ağ ve ip tırmanmalı oyun grubu gerdirme tertibatında yenilik” başlıklı faydalı modelini 20.11.2015 tarihinde, “Çocuk Oyun Parkı Ekipmanı” ürün adı ile 34 adet oyun ekipmanı tasarımını tescil ettirdiğini, bu ekipmanların davalı tarafından birebir üretilerek Çiğli Belediyesi’ne satıldığını, Çiğli' de bulunan Havacılar Parkında kurulu olduğunu ileri sürerek, müvekkilinin fikri ve sınai haklarına vaki tecavüz fiilinin men ve önlenmesine, taklit ürünlerin toplatılmasına, üretimde kullanılan araç, gereç ve ekipmanların muhafaza altına alınmasına, şekillerinin değiştirilmesine, bu mümkün olmaz ise imhasına, ayrıca 5.000,00 TL maddi, 10.000,00 TL manevi tazminatın haksız fiil tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -274,6 +302,8 @@ Hal böyle olunca, hem bilirkişi raporları arasındaki çelişkilerinin gideri
 VI. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz isteminin kabulü ile Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 8. HD 2024/6834 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165427800)
 
 İlk Derece Mahkemesince bozma ilamına uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne, kısmen reddine karar verilmiştir.
 

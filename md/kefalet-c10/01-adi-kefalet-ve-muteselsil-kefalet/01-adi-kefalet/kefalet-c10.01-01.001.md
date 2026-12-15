@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2019/608 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520435400)
+
 Davalı vekili; davacının kefalet sözleşmesi başlığını taşıyan belgeyi zorlama ile BK 110. md hükümleri içinde değerlendirerek "başkasının fiilini taahhüt" nedeniyle alacak davası açtığını, belgenin hem kefalet sözleşmesi hem de BK 110. madde açısından hukuki olarak geçersiz olduğunu, her iki sözleşmenin de yasal unsurlarını taşımadığını, belgede gerek süre gerekse miktar sınırlamasının olmadığını, kefalet sözleşmesi açısından geçersiz olduğunu, çünkü kanunda öngörülen "belli bir miktar" şartını taşımadığını, davacının dayandığı BK 110. madde hükümlerinin dava konusu olayda uygulanamaz olduğunu, bununla ilgili Yargıtay Hukuk Genel Kurulu Kararı bulunduğunu, Kefalet Sözleşmesi başlıklı belgenin boyutları belli olmayan bir edim garantisi şeklinde olduğunu, bunun uygun ve müvekkilinin sorumluluğunu gerektirecek bir belge olmadığını savunarak davanın reddini istemiştir.
 
 Mahkemece; iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; uyuşmazlığın, taraflarca imzası inkar edilmeyen 15.08.2007 tarihli "KEFALET SÖZLEŞMESİ" başlıklı belge nedeniyle, dava dışı Kamaş Nak. İnş.
@@ -45,6 +47,8 @@ Yukarıda (II) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz 
 
 ## Yargıtay 3. HD 2025/2766 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1155912600)
+
 Davacı vekili; müvekkili banka tarafından davalı ...’ye 13.11.1998 tarihli Tüketici Kredisi Sözleşmesiyle 2.500,00 TL'lik kredi açıldığını, diğer davalılar ... ve ...'ın söz konusu krediyi müşterek borçlu ve müteselsil kefil sıfatı ile imzalayarak borcu teminat altına aldıklarını, davalıların kredi borcunu ödemeyerek temerrüde düştüklerini, noter kanalı ile ihtarname çekilerek kredi borcunun faiz ve ferileriyle birlikte ödenmesinin talep edildiğini, buna rağmen borcun ödenmediğini, bu nedenle dava tarihi itibariyle 2.514,83 TL ana para, 40.732,07 TL faiz ve 2.036,60 BSMV olmak üzere toplam 45.283,51 TL alacağın tahsili amacı ile iş bu davanın açıldığını ileri sürerek; davanın kabulü ile dava tarihi itibariyle toplam 45.283,51 TL tutarındaki alacaklarının fazlaya ve hesap hatasına ilişkin her türlü hakları saklı kalmak ve tahsilde tekerrür olmamak kaydı ile , ana paraya dava tarihinden itibaren uygulanacak % 153 faiz ve BSMV ile birlikte davalılardan müşterek ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -56,6 +60,8 @@ Davacı vekili; müvekkili banka tarafından davalı ...’ye 13.11.1998 tarihli
 Temyiz olunan Mahkeme kararının 6100 sayılı Hukuk Muhakemeleri Kanunu'nun Geçici 3. maddesi atfıyla 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 428. maddesi gereğince davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2024/2641 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048801500)
 
 Davacı vekili dava dilekçesinde, müvekkili ile dava dışı ... arasında imzalanan genel kredi sözleşmesine davalıların kefil olduğunu, borcun ödenmemesi üzerine hesap kat edilerek gönderilen ihtarnameye rağmen ödeme yapılmaması sebebiyle başlatılan ilamsız icra takibine davalıların itirazının haksız olduğunu ileri sürerek itirazın iptaline ve icra inkar tazminatına karar verilmesini talep etmiştir.
 
@@ -83,6 +89,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 13. HD 2020/1774 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579472400)
+
 Davacı, davalılar ile 2012-2013 yıllarına ilişkin ... yayın haklarının bir seneliğine umuma izletilmesi amacıyla sözleşme imzaladığını, davalıların sözleşme kapsamında ilk dört taksidi ödeyip geri kalan ödemeleri gerçekleştirmediklerini ileri sürerek; 5.860,00 TL ana para, 240,00TL HD yayın farkı, 1.465,00 TL cezai şart olmak üzere toplam 7.565,00TL'nin ödenmeyen ilk taksit olan 20.12.2013 tarihini izleyen ilk günden itibaren işleyecek olan aylık %10 vade farkının dava tarihi itibariyle davalılardan tahsilini istemiştir.
 
 Davalılar, davanın reddini dilemiştir.
@@ -97,6 +105,8 @@ Hal böyle iken, davalı kefil ... hakkındaki davanın reddi gerekirken, yazıl
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı ...'in sair temyiz itirazlarının reddine, 2. bentte açıklanan nedenle davalı ...'in, 3. bentte açıklanan nedenle davalı ...'in temyiz itirazlarının kabulü ile temyiz edilen kararın davalılar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2019/2200 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/493453200)
 
 Davacı, davalı tarafın adi kefil olduğu 01/04/2014 başlangıç tarihli kira sözleşmesine istinaden davalıyla dava dışı borçlu ... aleyhine 2011 yılı Ekim , Kasım ayları kira bedeli ile, sözleşmenin hususi şartlar bölümünün 19. maddesi gereği muaccel hale gelen 2011 Aralık, 2012 Ocak , Şubat, Mart kira bedelleri toplamı ile 2 aylık gecikme zammı olmak üzere toplam 7.440,00 TL bakiye kira alacağı için ...
 
@@ -118,6 +128,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün davalı yararı
 
 ## Yargıtay 15. HD 2019/992 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/491551400)
+
 Asıl ve birleşen ... Asliye Hukuk Mahkemesi’nin 2014/507 Esas sayılı dosyasında davalılardan ...’ın davalı yüklenici kooperatif yanında .... 2. Noterliği’nde imzalanan 06.02.207 gün, 666 yevmiye nolu Düzenleme Şeklinde Gayrımenkul Satış Vaadi ve Kat Karşılığı İnşaat sözleşmesini müşterek ve müteselsil borçlu olarak imzaladığı, bu sözleşmeden kaynaklanan arsa sahiplerinin alacaklarına karşı kooperatif ile birlikte borç altına girdiği ve taraflar arasında kefalet ilişkisi bulunmadığından asıl ve birleşen ... Asliye Hukuk Mahkemesi’nin 2014/507 Esas sayılı dosyasında davalı ...’ın davalı kooperatif ile birlikte sorumlu tutulması gerekirken hukuki nitelendirmenin adi kefalet ilişkisi olarak yapılması nedeni ile hakkında davanın reddine karar verilmesi doğru olmamıştır.
 
 Arsa sahipleri adına kayıtlı iken şuyulandırma sonucu 159 ada 5 parsel numarasını alan ve 2. kez şuyulandırma görerek oluşan parsellerden 225 ada 2 parsel numarasını alan arsa, davalı kooperatif tarafından dava dışı 3. kişiye satılmıştır. Arsa sahipleri bu taşınmazda inşaat yapılmış olsaydı kendilerine düşecek bağımsız bölümlerin bedellerini inşaat yapılmadığı ve arsa satıldığından talep edemezler ise de; çoğun içerisinde az da vardır ilkesi uyarınca bu parselin satış bedelinden arsa payına düşecek kısımları talep edebileceklerdir. Satılan taşınmaz ile ilgili arsa paylarına göre davacıların isteyebilecekleri miktarın tespit edilip hüküm altına alınması gerekirken inşaat yapılmayan taşınmazda varsayıma dayalı olarak hesaplama yaparak arsa sahiplerine düşecek bölümlerin değerine göre tazminat belirleyen bilirkişi raporuna göre karar verilmesi de usul ve yasaya aykırı olmuştur.
@@ -127,6 +139,8 @@ Arsa sahipleri adına kayıtlı iken şuyulandırma sonucu 159 ada 5 parsel numa
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle tarafların diğer temyiz itirazlarının reddine, 2. ve 3. bent uyarınca davacıların, 4. bent uyarınca tarafların temyiz itirazlarının kabulü ile hükmün taraflar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2018/11952 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/463800900)
 
 Davacı, davalı tarafından, ... 18. İcra Müdürlüğünün 2013/15501 esas sayılı takip dosyası ile hakkında icra takibi yapıldığını, davalıya borcu olmamasına rağmen haciz baskısı altında 3.400,00TL ödeme yapmak zorunda kaldığını, davalı şirket ile yapılan görüşmelerde esas borçlu ...'a kefil olunduğu gerekçesinin gösterildiğini ve borcun ödenmemesi nedeni ile esas borçlu ile kefil hakkında birlikte takip yapıldığını, geçerli bir kefalet sözleşmesinin söz konusu olmadığını belirterek davanın kabulü ile icra dosyasına yaptığı 3.400,00TL tarafına iadesini istemiştir.
 
@@ -142,6 +156,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının temyiz itira
 
 ## Yargıtay 19. HD 2018/552 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/409266000)
+
 Davalı vekili, davacının kredi kartını kullanan ...'ın imzalamış olduğu sözleşmede kefil olduğunu, sözleşmeye ek olarak davacının imzaladığı garanti taahhütnamesi ile limitle bağlı olmaksızın kefilliği kabul ettiğini, sözleşmenin, yapıldığı tarihte yürürlükte olan hükümlere uygun olduğunu, zamanaşımının 20 yıl olduğunu belirterek, davanın reddini talep etmiştir.
 
 Mahkemece yapılan yargılama, toplanan delillere ve benimsenen bilirkişi raporlarına göre; alacaklı tarafın öncelikle asıl borçluyu takip ederek yapılan işlemin semeresiz kalması halinde kefile yönelmesi gerektiği, dosyada mevcut takip dosyasına göre borçlu ile birlikte doğrudan davacı kefil hakkında da icra takibi başlatıldığı, ilgili yasal şartın yerine getirilmediğinin anlaşıldığı gerekçesiyle davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
@@ -153,6 +169,8 @@ Diğer yandan kabul şekliyle de uyuşmazlık kredi kartı üyelik sözleşmesin
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün gerekçesi düzeltilerek ONANMASINA …
 
 ## Yargıtay 13. HD 2017/1824 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/298249000)
 
 Davacılar, davalı şirketten taksitle alışveriş yaptıklarını, buna ilişkin davalı ile taksitli satış sözleşmesi yapılarak bu sözleşmeye istinaden 8 adet bono düzenlendiğini, süresinde ödeme yapılmaması üzerine davalı tarafından takip başlatıldığını, muacceliyet sözleşmesindeki gecikme faizi ve cezai şarta ilişkin hükümlerin haksız şart oluşturduğunu, sözleşmeye istinaden düzenlenen 8 adet bononun nama yazılı olmadığını ileri sürerek, ... İcra Müdürlüğü'nün 2010/19789 Esas sayılı dosyasından dolayı borçlu olmadıklarının tespitine, eğer taksitli satış sözleşmesi ve bonolar geçerli kabul edilecek ise de haksız şart niteliğindeki muacceliyet sözleşmesinin iptaline karar verilmesini ve kötü niyet tazminatına hükmedilmesini istemişlerdir.
 
@@ -168,6 +186,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalının tüm temyiz i
 
 ## Yargıtay 19. HD 2016/8338 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/243804100)
+
 Davacı vekili, müvekkili ile dava dışı ... arasında imzalanan genel kredi sözleşmesini davalının müşterek ve müteselsil borçlu sıfatı ile imzaladığını, kredi borcunun ödenmemesi nedeniyle girişilen icra takibinin davalının itirazı üzerine durduğunu ileri sürerek, itirazın iptali ile takibin devamına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, katıldığı duruşmada davanın reddini istemiştir.
@@ -179,6 +199,8 @@ Uyuşmazlık genel kredi sözleşmesinden kaynaklanmaktadır. Genel kredi sözle
 SONUÇ: Yukarıda açıklanan nedenle hükmün BOZULMASINA …
 
 ## Yargıtay 13. HD 2015/15910 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/176030100)
 
 Davacı, 1938 doğumlu murisinin 20.10.2011 tarihinde ölmeden önce davalı bankadan 3000 TL tüketici kredisi kullandığını, 980 TL kredi kartı masrafı dahil borcu tamamen ödeyerek kapattığını, davalının sigorta yapmayarak kendisini zarara uğrattığını, ödediği toplamı 3980 TL nin faiziyle davalıdan tahsilini istemiştir.
 
@@ -196,6 +218,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı diğer temyiz itirazl
 
 ## Yargıtay 13. HD 2015/8769 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/179297400)
+
 Davacı, davalı şirketin inşaa ettiği 39 nolu parseldeki binadan 25 nolu daireyi 27.1.2010 tarihinde satın aldığını, diğer davalının sözleşmeyi satıcı kefili olarak imzaladığını, sözleşmeye göre dairenin 27.7.2011 tarihinde teslimi gerekirken halen kaba inşaat halinde kaldığını ve tesliminin gerçekleşmediğini ileri sürerek, tesbit raporu ile belirlenen eksik işler bedeli 48.850 TL ile dava tarihine kadar yoksun kaldığı gecikme cezası bedeli 35.000 TL. Ve 50.000 TL. Manevi tazminatın davalılardan müteselsilen ticari faizi ile ödetilmesini istemiştir.
 
 Davalı şirket, dairenin eksiklikleri ile davacıya teslim edildiğini ve karşılığında satış bedelinden 80.000 TL.nin alınmadığını savunmuş, karşı dava ile ödenmeyen satış bedeli 80.000 TL.nin ticari faizi ile tahsilini istemiş, diğer davalı da kefalet koşullarının bulunmadığını, hasım olmadığını savunarak , davanın reddini dilemiştir.
@@ -209,6 +233,8 @@ Davacı ile davalı şirket arasında yapılan tarihsiz sözleşmede diğer dava
 SONUÇ: Yukarıda 1. Bentte açıklanan nedenlerle davalı şirketin diğer temyiz itirazlarının reddine, 2. Bent gereğince temyiz edilen kararın davalı şirket, 3. Bent gereğince davalı İsmail yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2015/8348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/390952800) ⚠ Bedesten künyesindeki karar tarihi (13.10.2015) metindeki hüküm tarihiyle (12.10.2015) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, kira alacağının tahsili için başlatılan takibe itirazın kaldırılması ve kiralananın tahliyesi istemlerine ilişkindir.
 
@@ -230,6 +256,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 19. HD 2015/3495 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/196149900)
+
 Davalılar müşterek olarak sundukları cevap dilekçesinde, davanın haksız ve yersiz olduğunu, banka şubesine borçlarının bulunmadığını, davacı ile ... arasında 20/09/1995 tarihli kredi kartı üyelik ve kredi sözleşmesinin imzalandığını, 2008/3965 esas sayılı icra dosyası ile bu borcun takibe konulduğunu, 2009 yılında borcu yapılandırmak amacı ile ...'ın davacı bankaya müracaat ettiğini, talebin kabul edilerek taahhütname imzalatıldığını, ancak banka müdürünün ... ile birlikte babası ... ve kardeşi ...'a da taahhütnameyi zorla imzalattığını, üzerlerinde baskı kurduğunu, davacı bankadan kullanmış oldukları diğer kredilerin icraya konulacağını düşünerek tehdit altında bu taahhütnameyi imzaladıklarını, davacı bankaya bakiye borç dışında borçlarının ve faiz miktarının bulunmadığını, taahhütnameyi serbest iradeleri ile imzalamadıklarından geçersiz olduğunu savunarak, davanın reddini istemişlerdir.
 
 …
@@ -241,6 +269,8 @@ Taahhütname" başlıklı protokole imza koyan ...'ın durumuna gelince; 5464 sa
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı ...'ın temyiz isteminin süresinde olmaması nedeniyle reddine, (2) nolu bendde belirtilen sebeplerle diğer davalılar vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2014/13173 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97557900)
 
 Dava, hor kullanma tazminatı istemine ilişkindir.
 
@@ -259,6 +289,8 @@ Somut olayda, dava konusu edilen alacak, kiralananın hor kullanılması sonucu 
 Yukarıda 2 nolu bentte yazılı nedenle davalı kefilin temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA ve istek halinde peşin alınan temyiz harcının temyiz edenlere iadesine …
 
 ## Yargıtay 6. HD 2014/10907 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97348700)
 
 Dava, kira alacağının tahsili istemiyle başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 

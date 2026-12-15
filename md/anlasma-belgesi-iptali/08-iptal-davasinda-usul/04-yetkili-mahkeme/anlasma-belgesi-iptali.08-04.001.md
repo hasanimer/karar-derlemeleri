@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 5. HD 2021/14987 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722533200)
+
 …
 
 ... 3. Sulh Hukuk Mahkemesince, dava dilekçesinin ekinde sunulan 10/03/2020 tarihli ... Anlaşma Belgesinde arabulucu ... ...'nun adresinin " ... mah. ... cd. No:49/1 .../ ... olduğu, yine ... görüşmelerinin...mah. ... cd. No:49/1 ... / ... 'da yapıldığı ve 6325 sayılı Hukuk Uyuşmazlıklarında ... Kanunun 18/2. Maddesi gereğince de ... faaliyetinin gerçekleştirildiği görevli ve yetkili mahkemenin ... Nöbetçi Sulh Hukuk Mahkemesi olduğu gerekçesiyle yetkisizlik kararı vermiştir.
@@ -27,6 +29,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 6325 sayılı Hukuk Uyuşmazlıklarında ... Kanunu'nun 18. Maddesinin 2. Fıkrası "Taraflar ... faaliyeti sonunda bir anlaşmaya varırlarsa, bu anlaşma belgesinin icra edilebilirliğine ilişkin şerh verilmesini talep edebilirler. Dava açılmadan önce arabuluculuğa başvurulmuşsa, anlaşmanın icra edilebilirliğine ilişkin şerh verilmesi, arabulucunun görev yaptığı yer Sulh Hukuk Mahkemesinden talep edilebilir. Davanın görülmesi sırasında arabuluculuğa başvurulması durumunda ise anlaşmanın icra edilebilirliğine ilişkin şerh verilmesi, davanın görüldüğü mahkemeden talep edilebilir" Yine Hukuk uyuşmazlıklarında ... Kanunu Yönetmeliği'nin 28/1. Maddesinde "... görüşmeleri, taraflarca aksi kararlaştırılmadıkça, arabulucuyu görevlendiren adliye ... bürosunun bağlı bulunduğu Adli Yargı İlk Derece Mahkemesi Adalet Komisyonu'nun yetki alanı içinde yürütülür." hükümlerini içermektedir.
 
 ## İstanbul BAM 18. HD 2026/287 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198641600)
 
 Davacı vekili dava dilekçesinde özetle; Müvekkili şirketin, ... Limited Şirketi'nden 27.01.2017 tarihli fatura ile ... marka bir araç satın aldığını, davalı ...'nin, ... ile birlikte aracın alımına komisyon karşılığı aracılık ettiğini, aracın ithalinde bir takım usulsüzlükler olduğu gerekçesi ile aracın trafik kaydına Bakırköy 1.
 
@@ -50,6 +54,8 @@ Bu değerlendirmeler ile dava konusu uyuşmazlığa ilişkin yasal düzenlemeler
 
 ## İstanbul BAM 14. HD 2025/1560 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174382600)
+
 Davacı vekili, dava dilekçesinde özetle; müvekkil banka ile dava dışı ... Turistik İşletmeler ve ... Şirketi arasında 06/09/2017 tarihli ve 3.750.000,00-TL limitli, 28/02/2018 tarihli ve 5.000.000,00-TL limitli, 21/06/2019 tarihli ve 10.000.000,00-TL limitli genel kredi sözleşmesi imzalandığını, asıl borçluya krediler kullandırıldığını, davalıların da bu genel kredi sözleşmelerini müşterek borçlu ve müteselsil kefil olarak imzaladıklarını, kredilerin geri ödemesinin yapılmaması üzerine 03/08/2019 tarihinde hesabın kat edildiğini, kat ihtarının tebliğ edilmesinden sonra da borçlarını ödememesi üzerine İstanbul 36.
 
 …
@@ -67,10 +73,14 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davalı ... vekilinin istinaf başvurusun
 
 ## İstanbul BAM 3. HD 2023/3933 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977921600)
+
 6100 sayılı HMK'nun 355 md gereğince, istinaf sebepleri ile sınırlı olarak yapılan incelemeye göre; Dava, kaçak elektrik tahakkukuna dayalı itirazın iptali ve icra inkar tazminatı talebine ilişkindir. 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'na "Dava Şartı Olarak Arabuluculuk" başlığı ile eklenen 18/A maddesinin ikinci fıkrasında; "Davacı, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır. Bu zorunluluğa uyulmaması hâlinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir. İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir. Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir." düzenlemesi getirilmiştir. Büyükçekmece ... İcra Müdürlüğünün ...
 Esas sayılı takip dosyasında, davacı tarafça davalı davalı hakkında 33.803,29-TL asıl alacak, 1.676,64-TL işlemiş faiz ve 301,80-TL temerrüt faiz olmak üzere 35.781,73-TL toplam alacağın tahsiline yönelik yapılan ilamsız takibin itiraz üzerine durdurulduğu anlaşılmıştır. Aynı takip için daha önceden Gaziosmanpaşa ... İcra Müdürlüğü'nün ... E sayılı dosyasında başlanan takibe borçlu davalının borca ve yetkiye itirazı sonrasında takip dosyasının yetkisizlik kararı ile Büyükçekmece ... İcra Müdürlüğüne gönderilerek ... E. Sayısı ile kaydedildiği görülmüştür. Davalı hakkında Gaziosmanpaşa ...İcra Müdürlüğü ... Esas sayılı dosyası ile yapılan ilamsız takibe davalının yetkiye ve borca itirazı sonrası yetkisizlik kararı kabul edilerek takibin Büyükçekmece Büyükçekmece ... İcra Müdürlüğünün ... Esas sayılı takip dosyası ile devam ettiği,ilk takip öncesi davacının arabuluculuğa başvurduğu ve 22.07.2022 tarihli arabuluculuk son tutanağının bulunduğu,yetkili icra dairesi olarak takip yapılan Büyükçekmece ... İcra Müdürlüğünün ...
 
 ## Kayseri BAM 6. HD 2022/936 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/751111600)
 
 Mahkemece yapılan yargılama sonucu; borçlunun 17/07/2020, 17/08/2020 ve 17/09/2020 tarihlerinde ödemesi gereken taksitlerin aylık 2.574,22-TL üzerinden eksik olarak ödendiği, bu aylara ilişkin eksik ödemelerin davalı tarafından sonradan 2021 yılının 10. ayında tamamlanarak davacı bankaya ödendiği belirtilerek davanın kabulüne karar verildiği görülmüştür. Davalının konkordato talebinin Kayseri 1. Asliye Ticaret Mahkemesinin 2018/627 Esas 2020/391 karar sayılı ilamı ile kabulüne karar verildiği görülmüştür. Kayseri 1. Asliye Ticaret Mahkemesinin 2018/627 Esas 2020/391 karar sayılı ilamı incelendiğinde; Konkordato projesi kapsamında kalan rehin açığı borçları dahil tüm adi borçların 17.07.2021 tarihinde ilk taksit olmak üzere birer ay ara ile 60 eşit taksitte ödenmesine, rehinli borçlar yönünden ise davacı şirket ile protokol ve benzeri isimlerle anlaşma belgesi imzalayan alacaklılar yönünden anlaşma belgesi hükümlerine göre, diğer rehinli borçlar yönünden ise İİK m.308/h hükmünün 4. bendi uyarınca konkordato projesi kapsamında kalan tüm rehinli borçların 17.08.2020 tarihinde ilk taksit olmak üzere birer ay ara ile 78 eşit taksitte ödenmesine karar verildiği görülmüştür.
 Bahse konu kararın istinaf edilmesi üzerine Ankara Bölge Adliye Mahkemesi 23.Hukuk Dairesine gönderildiği Ankara Bölge Adliye Mahkemesi 23.Hukuk Dairesince 2020/1553 Esas 2020/1397 Karar sayılı ilamı ile Kayseri Bölge Adliye Mahkemesi 6. Hukuk Dairesine yetkisizlik kararı verildiği, kararın temyizi üzerine Yargıtay 6. Hukuk Dairesinin 2021/2106 Esas 2022/171 Karar 20.01.2022 tarih sayılı ilamı ile kararın onanmasına karar verildiği görülmüştür.Davacı adi alacaklarının ödenmediğini beyan ederek eldeki davayı açmış olup Kayseri 1. Asliye Ticaret Mahkemesinin 2018/627 Esas 2020/391 karar sayılı ilamı incelendiğinde;
@@ -81,6 +91,8 @@ Konkordato projesi kapsamında kalan rehin açığı borçları dahil tüm adi b
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 07/02/2022 tarih ve 2021/707 E - 2022/110 K sayılı kararın KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2021/1170 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/710826800)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''Tarafların ve davacının halefi olduğu sigortalısının tacir sıfatları gözetildiğinde mahkememizin görevli olduğu anlaşılmış fakat taraflar arasındaki rücu ilişkisinde temel olan hukuki ihtilafın bir haksız fiilden kaynaklandığı ve kesin yetki kurallarının bulunmadığı anlaşılmıştır. Kesin olmayan yetki itirazı bir ilk itiraz hükmünde olup ancak cevap dilekçesi ile birlikte ileri sürülebilmeli ve usule uygun şekilde yetkili olduğu belirtilen mahkemenin seçenek tanınmaksızın belirtilmesi gerekmektedir.
 

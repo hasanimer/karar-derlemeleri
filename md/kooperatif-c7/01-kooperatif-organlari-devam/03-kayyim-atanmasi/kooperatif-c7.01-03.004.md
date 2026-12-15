@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2022/2577 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811696100)
+
 İstanbul Nakliye İşyerleri Sanayi Mamülleri Depolama Toplu İş yeri Yapı Kooperatifi olduğu, davanın konusunun eser sözleşmesinden kaynaklanan muarazanın Men-i, teminat mektubunun nakde çevrilmesinin önlenmesi olduğu, İş bu dosya ile birleşen Bakırköy 6. Asliye Ticaret Mahkemesi'nin 2016/25 E. Sayılı dosyasında aynı davacılar tarafından davalı aleyhine sözleşmenin feshi nedeniyle kar mahrumiyeti ve yapılan giderlerin tahsiline ilişkin dava açıldığı, Yine iş bu dosya ile birleşen İstanbul 18. Asliye Ticaret Mahkemesi'nin 2019/610 E. Sayılı dosyasında davacıların ... Limited Şirketi, ...San.Tic.Ltd.Şti, Tek ... San A.Ş. olduğu, davalısının dosyamız davacısı ... Limited şirketi olduğu ve davanın konusunun temsil kayyımı atanmasına ilişkin olduğu,birleştirme kararıyla İstanbul 25. Asliye Hukuk Mahkemesine gönderildiği, mahkemece yapılan yargılama neticesinde, temsilci tayin edilmesi için süre verilmesine rağmen adi ortaklardan ... Limited Şirketi'nin davaya muvafakatinin sağlanmadığı, bu şirkete temsilci tayin edilmesi için verilen süre üzerine açılan davada da temsilci atanması talebinin reddedildiği ve ... Limited Şirketi'nin dava açmayacağını HMK 24.
 Maddesine göre dava açmaya zorlanmayacağının da bildirildiği dikkate alınarak, taraf iştirak halinde mülkiyet kuralları gereği bütün ortaklar tarafından beraberce açılması gereken davanın bu usule göre açılmadığı dikkate alınarak asıl ve birleşen Bakırköy 6. Asliye Ticaret Mahkemesi'nin 2016/25 esas sayılı davasının reddine, birleştirilen İstanbul 18. Asliye Ticaret Mahkemesi'nin 2019/610 esas sayılı davası ile ilgili yetki ve görev mahkemelerine ait olmadığından bu konudaki talebin reddine karar verildiği görülmüştür. İlk derece mahkemesince, İstanbul Ticaret Sicil Müdürlüğü'ne müzekkere yazılarak davalı şirketlerin ticaret bilgileri istenilmiştir. Bilirkişi heyetinden rapor alınmış, davalı tarafça dosyaya uzman görüşü sunulmuş, bilirkişi heyetine nitelikli hesap uzmanı da eklenerek ek rapor alınmış, bilirkişi raporunda; SS. İstanbul Nakliye İş Yerlerleri ve Sanayi Mamulleri Depolama Toplu İşyeri Yapı Kooperatifi nin yapmış olduğu ihalenin ... Tic. Ltd. Şti. ile ... Mimarlık Ltd.
 
@@ -29,6 +31,8 @@ Maddesine göre dava açmaya zorlanmayacağının da bildirildiği dikkate alın
 Sözleşme ve protokollerin birlikte incelenmesinden, adi ortaklık ilişkisinin ihale ile üstlenilen yapım işi için kurulduğunun anlaşıldığı, davacı tarafından keşide edilen 25.05.2015 tarihli ihtarnamede, tarihsiz protokol ifadesinin yanında parantez içinde “14.01.2014 onay tarihli” ifadesinin yer aldığı, bila tarihli protokolün gerçekte taraflarca kaleme alınma tarihinin resmi adi ortaklık sözleşmesi akdedilmeden önce mi yoksa sonra mı yapıldığı konusunda nihai takdirin mahkemeye ait olduğunun belirtildiği, ancak taraflarınca protokolde yer alan ifadelerin incelenmesinden, bu protokolün resmi adi ortaklık sözleşmesinin akdedilmesinden önce kaleme alındığı ve fakat onayının ileriki bir tarih olarak kabul edildiği kanaatine ulaşıldığı, 13.01.2014 tarihli adi ortaklığın, davacının %50 iş ortağı olarak ihale sürecinde yer aldığı inşaat işini gerçekleştirmek üzere kurulduğu dikkate alındığında, bu adi ortaklığın 24.04.2013 tarihli İş Ortaklığı Beyannamesinin ve 23.05.2013 tarihli İhale Sözleşmesi ve Ek Protokol’ün devamı niteliğinde olduğu konusunda tereddüt bulunmadığı, tespitleri ile sonuç ve kanaat bildirmiş iseler de;
 
 ## İzmir BAM 1. HD 2022/2290 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/816115600)
 
 Davacı vekili dava dilekçesine özetle; 13/07/2021 tarihinde yapılan... Genel Kurulu'nda seçimin sonucunu etkileyecek mevzuata aykırı usulsüz birçok işlem ve eylem yapıldığınından bahisle açmış olduğu davada tedbir talebinin kabulü ile toplantının 12. ve 13.maddeleri uyarınca yönetim kuruluna taşınmaz alım ve satımı hususunda tam yetki verilmesine ilişkin yürütmenin durdurulmasına, birlik yönetim işlerinin yerine getirilmesi için ... birliğine kayyım heyeti atanmasına karar verilmesini talep etmiştir.
 
@@ -52,6 +56,8 @@ Başka bir ifade ile sunulan bilgi ve belgeler ile talebin haklılığı yönün
 
 ## Kayseri BAM 6. HD 2022/1741 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807068800)
+
 DAVALI VEKİLİ'NİN İLK DERECE MAHKEMESİNE SUNMUŞ OLDUĞU CEVAP DİLEKÇESİNDEN ÖZETLE: Müvekkili kooperetifin 2010 yılı öncesi kurulduğunu, 1720 ortağı varken tüm üyelerin dairelerini alarak üyelikten ayrıldığını, geriye sadece 9 orlağın kaldığını, üyelerin kendi rızası ile kooperatiften dairelerini alarak ortaklıktan çıktığını, kooperatifin hali hazırda 9 ortağının olduğunu, ...'in kooperatif başkanlığından ayrılalı 4 yıl olduğunu, 4 yıldır kooperatif başkanının ... olup, aralarında herhangi bir akrabalık ilişkisinin olmadığını, davacıların uzun yıllardır kooperatifin ortağı olduğunu, 21/03/2016 ve 16/12/2016 tarihlerinde davacılara daire tapularını almaları için iki kez ihtarname gönderildiğini, buna rağmen davacıların tapularını almadığını, orlaklıktan ayrılmadığını, davacıların iddiaları ilc ilgili Kayseri 8.
 
 …
@@ -71,6 +77,8 @@ Davacılar ... ve ... vekili ile davalı Tasfiye Halinde ... vekilinin yaptığ�
 
 ## Erzurum BAM 3. HD 2022/1442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/802153000)
+
 Dava; iflasın ertelenmesi istemine ilişkindir.
 
 …
@@ -83,6 +91,8 @@ Tüm bu bilgilere göre, davacı şirketler tarafından açılan dava ile iflas�
 İlk derece mahkemesinin hükmü usul ve esas yönünden hukuka uygun bulunduğundan davacı vekilinin istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2022/1193 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785958200)
 
 Davalı kooperatife usulüne uygun tebligat yapılmasına rağmen, davaya cevap dilekçesi sunmadığı görülmüştür.
 
@@ -105,6 +115,8 @@ Davacılar vekilinin Karşıyaka Asliye Ticaret Mahkemesi'nin 03/07/2019 tarihli
 
 ## İstanbul BAM 17. HD 2022/1178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817709800)
+
 Davacı vekili dava dilekçesi ile; İstanbul Anadolu 3.
 
 …
@@ -121,6 +133,8 @@ Açıklanan nedenler ile ilk derece mahkemesi kararında hukuka aykırılık gö
 
 ## Kayseri BAM 6. HD 2022/292 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729437800)
+
 Gündem maddesinde Denizbank'ın kredinin kat edilmesi ve inşaat maliyetlerinin artması ve inşaatlarını tamamlanması için kök maliyete ek maliyet çıkartılması, çıkan bu ek maliyetin de kök maliyete ilave edilerek 8. Günden maddesindeki şartlar dahilinde ödenmesi konusunda yönetim kuruluna yetki verildiğini, son olarak genel kurulun 11. Gündem maddesinde çıkan kesin hesap borçlarını tamamen ödeyen ortakların kooperatif ortaklığından çıkarılmasına karar verildiğini ve herhangi bir itiraza uğramadan ve dava açılmadan kesinleştiğini, alınan genel kurul kararından sonra teknik heyetin çalışmasını tamamladığını ve kooperatifin kesin hesap maliyet borcunu ödememiş her ortağa kök maliyete ilave olarak 16.301,89-TL ek maliyet çıkarıldığını, bu tutarın Koop. Kan. Mad.
 32 ve 54'de öngürülen ek ödeme niteliğinde olmadığını, ek maliyet hesap cetvelinin her bir üyeye tebliğ edildiğini, alınan genel kurul kararı ve hesap cetveline göre her üyenin kooperatife olan toplam borcunun 01/02/2019 - 31/01/2021 tarihleri arasında toplanan 24 taksitte ödenmesinin gerektiğini, ilk taksitin son ödeme tarihin ise 28/02/2019 olduğunu, 24/05/2019 tarihli 24 sayılı kayyım onaylı kooperatif yönetim kurulu kararı ile toplamda 4 taksit ödemeyi geciktiren kooperatif üyeleri aleyhine yasal işlem başlatılması için kooperatife yetki verildiğini, huzurdaki davanın kök ve ek maliyet borçlarının ilk 4 taksitini ödemekte temerrüde düşen ve takibe haksız itiraz eden ortağa açıldığını, davalı ile aynı durumda olan bir kısım kooperatif ortaklarına karşı kesin hesap şerefiye bedeli borçları için 2016 yılında takip başlatıldığını, yapılan itiraz üzerine açılan itirazın iptali davasının davacı lehine sonuçlandığını ve Ankara Bölge Adliye Mahkemesinde istinaf incelemesinin devam ettiğini, davalının toplam borcunun 68.921,96-TL olduğunu, bunun 01/02/2019 tarihinden başlamak üzere 31/01/2021 tarihine kadar her ay 2.871,75-TL olarak ödemesi gerektiğini, davalının ödemesi gereken 4
 taksiti geciktirdiğini ve bunun üzerine Kayseri 5.
@@ -130,6 +144,8 @@ taksiti geciktirdiğini ve bunun üzerine Kayseri 5.
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 02/07/2021 tarih ve 2019/498 E - 2021/541 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2021/1247 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/699627600)
 
 İLK DERECE MAHKEMESİ KARARI İlk derece mahkemesi; davacı şirketin rayiç özvarlığının 31.12.2015 tarihinde (-) 886.509,69 TL olduğu, iyileştirme projesinde şirketin 30.06.2020 tarihi itibariyle borca batıklıktan çıkarak rayiç özvarlığının (+) 42.418,21 TL'ye ulaşmasının hedeflendiği, ancak erteleme talep eden şirketin 30.09.2020 tarihinde halen (-) 22.279.155,76 TL borca batık olduğu, şirketin revize edilen iyileştirme projesindeki satış ve kârlılık hedeflerine ulaşamadığı gibi ulaşmasının da mümkün gözükmediği, davacı borçlu şirketin yapısal iyileşmesinin artık mümkün olmadığı, sunulan iyileştirme projesinin ciddi ve inandırıcı olmadığı gerekçesiyle iflas erteleme talebinin reddine ve şirketin iflasına karar verilmiştir.
 
@@ -143,6 +159,8 @@ Somut olayda, bilirkişi heyeti tarafından düzenlenen 28.10.2016 tarihli rapor
 hesabındaki 10.513.920,20 TL alacağın tahsil edilemeyeceği gerekçesiyle bu alacağa aktifler arasında yer verilmemesinin doğru olmadığını ileri sürmüştür. Yaklaşık 3 yıldır durağan seyreden alacağın tahsil kabiliyetinin çok düşük kalması nedeniyle "ihtiyatlılık" temel muhasebe kavramı uyarınca borca batıklık hesabında aktif toplamından düşülmesinde yanlışlık bulunmamaktadır. Diğer taraftan bilimsel verilen içeren, denetime açık ve gerekçeli son rapora göre, 30/09/2020 tarihi itibarıyla davacı şirketin rayiç özvarlığı (-) 22.279.155,76 TL olarak tespit edilmiştir. Revize projede 30/06/2020 tarihi itibariyle borca batıklıktan çıkılacağı belirtilmesine rağmen 30/09/2020 tarihi itibariyle halen 22.279.155,76 TL borca batık durumda olunması, sunulan revize iyileştirme projesinin ciddi ve inandırıcı olmadığını göstermektedir. Davacı tarafın pasifinin yaklaşık 17.000.000,00 TL fazla hesaplandığını ileri sürmesi ise soyut olup dosya kapsamına uygun düşmemektedir. Açıklanan nedenlerle ilk derece mahkeme kararında hukuka aykırılık bulunmadığından, davacı ve müdahil vekilinin istinaf başvurusunun HMK'nın 353/1.b.1 bendi gereğince ayrı ayrı esastan reddine dair aşağıdaki hüküm kurulmuştur.
 
 ## Erzurum BAM 1. HD 2021/1063 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/697063200)
 
 Mahkemece yapılan yargılama sonunda; "...Tüm dosya kapsamından; Davacı...tarafça Erzurum 2. Sulh Hukuk Mahkemesi'nin 2017/.....
 
@@ -159,6 +177,8 @@ Mahkemece Erzurum ili, ..... ilçesi, .... Mah. .... ada, .... parsel sayılı t
 Davalı...vekilinin istinaf başvurusunun 6100 sayılı HMK’nın 353/1-a.4 maddesi uyarınca KABULÜ ile, Erzurum Asliye Ticaret Mahkemesi'nin 2020/202 Esas - 2020/341 Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2021/573 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647446600)
 
 GEREĞİ DÜŞÜNÜLDÜ: Taraflar arasındaki uyuşmazlık; davalı kooperatife temsil kayyımı atanması talebinden kaynaklanmaktadır. Hâkimler ve Savcılar Kurulu Birinci Dairesi' nce 1 Eylül 2020 tarihi itibari ile uygulanmasına karar verilen Bölge Adliye Mahkemeleri iş bölümünün 17. ve 45. Hukuk Daireleri iş bölümü 1. bendine göre;1163 sayılı Kooperatifler Kanunu’ndan kaynaklanan davalar sonucu verilen hüküm ve kararların istinaf inceleme görevi dairemize ait olmayıp 17. ve 45. Hukuk Daireleri' ne ait olduğundan, dosyanın İstanbul Bölge Adliye Mahkemesi 17. ve 45. Hukuk Dairesi' ne gönderilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2020/1504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/585993500)
+
 16/2. fıkrada “ Arabuluculuk sürecinin başlamasından sona ermesine kadar geçirilen süre, zamanaşımı ve hak düşürücü sürelerin hesaplanmasında dikkate alınmaz “ dır. Arabuluculuk sürecinin başlamasıda 16/1. fıkrada düzenlenmiş ve arabuluculuk sürecinin, dava açılmadan önce arabulucuya başvuru halinde, tarafların ilk toplantıya davet edilmeleri ve taraflarla arabulucu arasında sürecin devam ettirilmesi konusunda anlaşmaya varılıp bu durumun bir tutanakla belgelendirildiği tarihten itibaren işlemeye başlayacağı ,devamında ise dava açılmasından sonraki süreç belirtilmiştir. 6325 sayılı yasanın beşinci bölümünde ise “ Dava Şartı Olarak Arabuluculuk “ başlığı ile 18/A maddesinde, “1” .fıkrada ifade edildiği üzere, ilgili kanunlarda arabuluculuğa başvurulmuş olması dava şartı olarak kabul edilmiş ise sürecinde hangi hükümlerin uygulanacağı 20 fıkra şeklinde ifade edilmiştir. 18/A -15. fıkrada, 16/2. fıkraya benzer şekilde “ Arabuluculuk bürosuna başvurulmasından son tutanağın düzenlendiği tarihe kadar geçen sürede zamanaşımı durur ve hak düşürücü süre işlemez “ düzenlemesine yer verilmiştir.
 Somut olayda, dava şartı olarak arabuluculuğa dair 18/A -15. fıkranın uygulanması isabetli olacaktır. 6098 sayılı TBK ‘nın 158. maddesinde ise, davanın reddinde ek süre düzenlenmiştir. Maddede, dava veya def’i, mahkemenin yetkili veya görevli olmaması ya da düzeltilebilecek bir yanlışlık yapılması yahut vaktinden önce açılmış olması nedeniyle reddedilmiş olup da o arada zamanaşımı veya hak düşürücü süre dolmuşsa alacaklının altmış günlük ek süre içinde haklarını kullanabileceği belirtilmiştir.Adalet Komisyonu değişiklik gerekçesinde, düzeltilmesi mümkün bir hata sebebiyle davanın usülden reddinde zamanaşımı için tanınan fırsatın hak düşürücü süre için dahi tanınmasının hem hakkın doğası ve hemde adil yargılama hakkının doğal gereği olması, ayrıca maddedeki ifade bütünlüğünün sağlanması amacıyla 158. maddenin kabul edildiği belirtilmiştir.
 
@@ -33,6 +35,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere, 1- Davacı vekilinin isti
 
 ## İstanbul BAM 12. HD 2020/1208 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/608212000)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacının, Arabuluculuk Kanunu 18/A madde uyarınca dava açmadan arabulucuya başvurmasının dava şartı olduğu,davacının davayı 25/12/2019 tarihinde saat:11:59 da açtığı, arabuluculuk başvurusununda 25/12/2019 saat:14:16 da yapıldığı, arabuluculuk son tutanağı tarihinin 16/01/2020 olduğu, dava tarihinden sonra tutulduğu, dava tarihi itibariyle arabuluculuk son tutanağı düzenlenmediği gerekçesiyle dava şartı yokluğu nedeniyle davanın usulden reddine karar verilmiştir.
 
 …
@@ -43,6 +47,8 @@ Arabulucuya başvuru şartı yerine getirilmediğinden dava şartı yokluğundan
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı ... vekilinin ve ... vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2020/235 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/614434200)
 
 İLK DERECE MAHKEMESİ KARARI " '...Davanın niteliği gereği, tarafların serbestçe tasarruf etme ilkesinin uygulanmadığı, belli bir alacağın ödetilmesi isteminden çok farklı netice doğuracak nitelikte olan iflas davasının arabuluculuğa tabi olmaması karşısında, davacının arabuluculuğa başvurması ile bu sürecin sonlanması arasında geçen sürede 7155 sayılı Kanunla değişik 6325 sayılı Kanunun 18/A-15. bendinde ifadesini bulan, "arabuluculuk başvurusuna başvurulmasından son tutanağın düzenlendiği tarihe kadar sürede hak düşürücü sürenin işlemeyeceği" şeklindeki düzenlemenin uygulanmasının mümkün bulunmadığı sonucuna varılmıştır.
 
@@ -56,5 +62,7 @@ Mahkemece, iş bu davanın, arabuluculuk dava şartına tabi olmamakla birlikte,
 H Ü K Ü M : Gerekçesi yukarıda izah edildiği üzere;1-Davacı tarafın istinaf başvurusunun esasa ilişkin sebepler incelenmeksizin KABULÜNE,İstanbul 1.Asliye Ticaret Mahkemesinin 2019/693 Esas 2019/1097 Karar sayılı 26.12.2019 tarihli kararının HMK'nun 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 15. HD 2019/1517 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/547311400)
 
 Somut olayda, davacı tarafça, davalının başlattığı icra takibi yönünden davalıya borçlu olunmadığının tespitine karar verilmesi istenmiştir. Taraflar arasındaki dava menfi tespit davası olup, her iki taraf da tacir olduğundan TTK'nın 5/A maddesi gereğince, dava açılmadan önce arabulucuya başvurulmuş olması dava şartıdır. 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/a-2 maddesi gereğince davacının, arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslını veya arabulucu tarafından onaylanmış bir örneğini dava dilekçesine eklemek zorundadır. Bu zorunluluğa uyulmaması hâlinde mahkemece davacıya, son tutanağın bir haftalık kesin süre içinde mahkemeye sunulması gerektiği, aksi takdirde davanın usulden reddedileceği ihtarını içeren davetiye gönderilir. İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir. Dosya kapsamına göre, mahkemece gönderilen muhtıraya rağmen davacının verilen kesin süre içinde arabuluculuk son tutanağını dosyaya sunmadığı anlaşıldığından yerel mahkemece davanın arabuluculuk dava şartı yokluğundan reddine karar verilmesi yerinde olmuştur.

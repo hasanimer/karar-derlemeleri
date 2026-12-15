@@ -34,6 +34,8 @@ Bununla birlikte davacı tarafından dava dışı yeni yüklenici ...'e 01.09.20
 
 ## Yargıtay 7. HD 2021/2431 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715365600)
+
 Davacı-birleştirilen dava davacısı ... vekili asıl davada, 21.03.2001 tarihinde ölen müvekkilinin eşi ve mirasbırakanı ...’nin İzmir 15. Noterliğinin 25.08.1983 tarih ve 21305 yevmiye sayılı vasiyetnamesi ile tüm malvarlığını ilk eşinden olma çocukları olan davalılara vasiyet ettiğini, mirasbırakanın davacıyı miras hakkından mahrum etme ve saklı pay kurallarını ihlal etme kastıyla hareket etmiş olduğundan öncelikle muvazaalı vasiyetnamenin iptalini mahkemece kabul edilmemesi halinde davacının saklı payı oranında tenkisini; birleştirilen davada ise taraflar arasında derdest olan vasiyetnamenin iptali terditli tenkis davasında tenkis hesabının yapılabilmesi için mirasbırakanın net terekesinin bilinmesi gerektiğinden bahisle mirasbırakanın sağlığında davalılara yaptığı karşılıksız kazandırmaların da terekeye ve tenkis hesabına eklenerek tenkis hesabının yapılmasını istemiştir.
 
 Davalılar-birleştirilen dava davalıları, mirasbırakanın davacıdan boşanmak istediğini ve davacıya miras bırakmak istememesi nedeniyle iradesine ve şekil şartlarına uygun vasiyetname tanzim ettiğini, vasiyetnamenin geçerli olduğunu, mirasbırakanın davalılara sağlığında herhangi bir karşılıksız kazandırmasının olmadığını, davalıların dava konusu taşınmazları kendi paraları ile satın aldıklarını, taşınmazların terekenin aktifine eklenemeyeceğini, mirasbırakanın Almanya’dan davalı ...’ye gönderdiği paraların bir kısmının mirasbırakanın Türkiye’deki taşınmazlarının onarımı için kullanıldığını bir kısmının ise mirasbırakana iade edildiğini belirterek davanın reddini savunmuşlardır.
@@ -53,6 +55,8 @@ Bası, Ankara, 2002, s. 227). Her bir davalıya farklı miktarlarda kazandırma 
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2008/6910 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/858095000)
 
 Dava, harici taşınmaz satış sözleşmesi ile satılıp davacı yanca üzerinde bağımsız bölüm inşa edilen taşınmazın tapuda pay devri yapılmamasından kaynaklanan alacak istemine ilişkin olup, mahkemece davanın kısmen kabulüne dair verilen karar davalı yanca temyiz edilmiştir.
 
@@ -78,6 +82,8 @@ Dava; asıl dosyada davalılar ...(arsa sahibi) ve ....(yüklenici) ile imzalana
 
 ## İstanbul BAM 45. HD 2024/208 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008150300)
+
 Dava, kooperatif üyeliğinden kaynaklı üyeliğe isabet eden dairenin tapu iptal tescili, olmadığı takdirde muadil dairenin tescili, o da olmazsa dairenin rayiç bedeline yönelik alacak ve kira kaybından doğan tazminat istemine ilişkindir.
 
 …
@@ -91,6 +97,8 @@ O halde, ödenen bedelin denkleştirici adalet ilkesi gereğince dava tarihi iti
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalı ... vekilinin istinaf başvurusunun KABULÜ İLE, İstanbul Anadolu 7. Asliye Ticaret Mahkemesinin 2014/1767 E. 2018/928 K. sayılı ve 13/09/2018 tarihli kararının 6100 sayılı HMK'nun 353/1.b.2 bendi uyarınca KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE …
 
 ## İstanbul BAM 36. HD 2023/2231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/941418400)
 
 Hukuken geçersiz sözleşmeler, Sebepsiz zenginleşme kuralları uyarınca tasfiye edilirken, denkleştirici adalet ilkesi hiçbir zaman gözardı edilmemelidir.Bu husus, hakkaniyetin ve adaletin bir gereğidir." bu nedenle; yerleşmiş Yargıtay İçtihatlarında ve 0l/04/1974 tarih 1/2 sayılı İnançları Birleştirme Kararında açıklandığı üzere görünürdeki sözleşme tarafların gerçek iradelerine uymadığından, gizli bağış sözleşmesi de Medeni Kanunun 706, Borçlar Kanunun 237 ve Tapu Kanunun 26. maddelerinde öngörülen şekil koşullarından yoksun bulunduğundan, saklı pay sahibi olsun veya olmasın miras hakkı çiğnenen tüm mirasçılar dava açarak resmi sözleşmenin muvazaa nedeni ile geçersizliğinin tespitini ve buna dayanılarak oluşturulan tapu kaydının iptalini isteyebilirler, bu tür uyuşmazlıkların sağlıklı, adil ve doğru bir çözüme ulaştırılabilmesi davalıya yapılan işlemin gerçek yönünün diğer bir söyleyişle asıl irade ve amacının duraksamaya yer bırakmayacak biçimde ortaya çıkarılmasına bağlı olduğu, bir iç sorun olan ve gizlenen gerçek irade ve amacın tespiti ve aydınlığa kavuşturulması genellikle zor olduğundan bu yöndeki delillerin eksiksiz toplanılması yanında birlikte ve doğru şekilde
 değerlendirilmesi de büyük önem taşıdığı, sözleşmenin konusu, niteliği ve ödenecek miktar gibi hususlarda dikkatsizliği veya bilgisizliği sonucu gerçek iradesine uymayan beyanda bulunmak suretiyle esaslı hataya düşen tarafın sözleşme ile bağlı sayılamayacağının kuşkusuz olduğunu, sözleşme yapılırken hataya düşen tarafın kusurlu bulunması sözleşmenin iptaline engel olmayacağını, TBK’nin 35. (BK’nin 26.) maddesinde öngörüldüğü gibi hatayı bilmeyen veya bilecek durumda bulunmayan ve kusursuz olan karşı tarafın menfi, gerektiğinde müspet zararının ödenmesi gerektiğini, müvekkil şirketin ticari defter ve kayıtlarıyla sabit olduğu şekilde; anılan tarihte ileri sürüldüğü gibi bir borcu hiçbir şekilde bulunmadığını, kaldı ki, müvekkilin hissedarı bulunduğu ...

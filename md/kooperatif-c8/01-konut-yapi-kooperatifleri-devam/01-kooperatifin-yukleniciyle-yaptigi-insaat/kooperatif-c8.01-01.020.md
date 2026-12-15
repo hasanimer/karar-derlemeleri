@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 14. HD 2023/1628 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/977780100)
+
 Davacı vekili tarafından verilen dava dilekçesi ile özetle; Yüklenici olan müvekkili ile iş sahibi davalı arasında, 22.02.2011 tarihinde inşaat yapım sözleşmesi imzalandığını, yapılan imalatlar nedeniyle bir çok hakediş yapıldığını, faturaların tanzim edildiğini ve dava konusu olan hakedişe kadar tüm hakedişlerin davalı tarafından ödendiğini, müvekkilinin alacağından dolayı 34 nolu hakediş raporu ve buna bağlı olarak düzenlediği 14.04.2017 tarihli faturayı Karşıyaka 7.
 
 …
@@ -46,6 +48,8 @@ Karşıyaka Asliye Ticaret Mahkemesi'nin 03.05.2023 tarih ve 2022/425 Esas, 2023
 
 ## İzmir BAM 11. HD 2023/1421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/944410900)
+
 Dava, davacı kooperatifin eski yöneticilerinin kişisel sorumluluğuna dayalı tazminat istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın reddine karar verilmiştir.
 
 …
@@ -54,6 +58,8 @@ Dava, davacı kooperatifin eski yöneticilerinin kişisel sorumluluğuna dayalı
 İlk derece mahkemesince alınan 07.11.2017 tarihli bilirkişi asıl raporunda davacı kooperatifin yasal defterlerinde kayıtlı 23.10.2012 tarihli KDV dahil 17.700,00 TL tutarlı ve 25.12.2012 tarihli KDV dahil 64.900,00 TL tutarlı toplam 82.600,00 TL'lik fatura bedelinin dava dışı yükleniciye ödenmesi gereken iş bedeli olduğu esas alınarak, yükleniciye 07.09.2012-29.12.2012 tarihleri arasında 52.500,00 TL ve 05.01.2013-09.03.2013 tarihleri arasında 37.860,00 TL olmak üzere toplam 90.360,00 TL ödeme yapıldığı, böylece davalı yöneticilerin görevde olduğu dönemde dava dışı yükleniciye 7.760,00 TL fazla ödeme yapıldığı tespit edilmiş ve davacı vekili ile davalı ...'nin itirazları 25.11.2019 tarihli ek raporla giderilmiş olduğundan olduğundan, ilk derece mahkemesince 7.760,00 TL'nin davalılardan tahsiline karar verilmesi gerekirken, öncelikle dava dışı yükleniciye başvurulmadığından bahisle davanın reddine karar verilmesi isabetli olmamıştır. Davacı vekilinin istinaf sebebi yerindedir.
 
 ## Erzurum BAM 1. HD 2023/1140 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/923143000)
 
 Davacı vekili dava dilekçesinde özetle, müvekkili ile davalı kooperatif arasında 15/10/2009 tarihinde davalı kooperatife ait ... adet dairenin pencere, balkon, banyo kapıları, ısı yalıtım amaçlı dış cephe mantolama, dairelerin zemin yalıtımları için zeminde köpüklü ısı yalıtımı, dairelerin alçı, sıva ve boya işleri ile tüm blokların merdiven boyası işleri ve bilimum işe sözleşme imzalandığını, müvekkilinin sözleşmeye konu işleri zamanında tamamlayarak teslim ettiğini, ancak iş bedelin bir kısmını tahsil edemediği için Erzurum ... İcra Müdürlüğünün 2015/....
 
@@ -75,6 +81,8 @@ Davacının istinaf başvurusunun KABULÜ ile HMK’nun 353/1-a.6 maddesi uyarı
 
 ## İstanbul BAM 45. HD 2023/1110 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916815000)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; "Hukuk Muhakemeleri Kanunu'nun 389/1. maddesi "Mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde, uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir." hükmünü içermektedir.
 
 …
@@ -93,6 +101,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacılar vekilinin 
 
 ## İstanbul BAM 45. HD 2023/992 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919278100)
+
 Bilirkişiler "ana sözleşme ile tadil sözleşmesi arasında blokların ve dairelerin nevi ve sayısı arasında ve kooperatife verilecek blok yerleri seçiminde bariz fark olduğu, kooperatife verilecek blok yeri seçiminde yükleniciye tanınan iradenin arsa sahibinin kendine arzu ettiği yerden dairelere sahip olma fırsatını kaldıracağı, bu değişikliğin ortakların menfeatine olmayacağı, İlk sözleşmeden farklı olarak talep edilen 28 adet dubleks daire ortaklar arasında sebepsiz ve haksız farklılık yarattığı, genel kurulda kararlaştırılmadığı ve davalı tarafından da net açıklanamayan A ve B grup hisseli ortaklara verilmesinin haklılığı olmadığı ve verilecek iki kapalı otopark sayısının bire düşürülmesinin ortaklar menfeatlerine olmadığı yukardaki tespiti yapılan durumlann ortaklar arasında eşitsizlik yaratacağı, bahse konu arsanın daha imar planı belli olmadan ve projesi onaylanmadan ve de daire m2 leri belirlenmeden yapılacak 56 adet 12 daireli blok sayısının % 25 inin 24 blokta 168 daireyi içereceğinin ve inşaat metre karelerinin dahi hesabının yapılamayacağı, sözleşmede belirlenen % 75 oranında 168 daireden neye dayanılarak davacı iddiaları parelelinde 28 adedinin dubleks olarak verilmesinin
 geçerli sözleşmede muavaza konusu olacağı ve 10 numaralı parselde yapılması düşünülen tasarruflar için de davacı iddialarının geçerli olup öncelikle bir imar planının oluşması ve bu imar planı ve projesi olmadan yapılan taahhütün yok hükmünde tutulacağı ve anlaşmazlık yaratacağından ortaklar menfaatini korumaya yönelik olmadığı, bazı üyelerin aidat ödemelerindeki geçikmelerden geçikme faizi alınmadığı v.s." dalayısıyla gündemin 7. maddesi içinde görüşülen gündemin 5. maddesinine ilişkin yönetim kurulu faaliyet raporunun yerinde olmadığı,iptali şartlarının bulunduğu, yine gelir gider ve blançolara ilişkin yine gündemin 7. maddesi içinde görüşülen gündemin 6. maddesine ilişkin olarak "defterlerin muhasebe standartlarına uygun düzenlenmediği iptal şartlarının oluştuğu " mütalaasında bulunmuşlardır. Mahkememizce neticesi bekletici mesele yapılan İstanbul 3.
 
@@ -104,6 +114,8 @@ Kooperatifinin 13/06/2010 tarihli genel kurulunun (gündemin 7.maddesi içinde g
 değerlendirmesine sunulması dışında, söz konusu mali ve teknik görüşlerin sonucu olan hukuki konularda, hukuki değerlendirme mahkemeye ait olmak üzere kök rapordaki sonuçtan farklı bir sonuca varılmadığı'' yönünde beyan ve mütalaada bulunmuşlardır. Mahkemenin gerekçesinde belirtildiği üzere bekletici mesele yapılan İstanbul 3 ATM'nin 2013-293 esas sayılı dosyasında 14.06.20009 tarihli Genel Kurul'da bir önceki yıla ilişkin yine faaliyet raporları, gelir-gider tablosu ve bilançolar ve ibraya yönelik maddenin aynı gerekçelerle iptali ile birlikte başkaca maddelerin iptali talep edildiği, mahkemece bozma ilamına uyularak yapılan yargılama sonucunda, davalı kooperatifin 14.06.2009 tarihli Genel Kurul Toplantısında alınan 7 nolu kararın dava dosyasına sunulan bilanço ve gelir tablolarının, Maliye Bakanlığının 26.12.1992 tarih ve 21447 sayılı Resmi Gazete'de yayınlanan 1 sıra numaralı muhasebe sistemi uygulama genel tebliği gereği mali tablolar ve gelir tablosu açıklık ilkesine uygun olarak düzenlenmediği, Kooperatif Genel Kurulu tarafından bu bilanço ve gelir tablosuna istinaden yönetim ve denetim kurulları ibra edildiği gerekçesiyle 7 nolu gündem maddesinin iptaline karar verildiği …
 
 ## İstanbul BAM 45. HD 2023/773 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/906675800)
 
 Dava, kooperatif eski yönetici ve denetçileri sorumluluğuna dayalı tazminat istemine ilişkindir.
 
@@ -120,6 +132,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalılar vekilinin 
 
 ## İstanbul BAM 15. HD 2023/770 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916451000)
+
 İnşaat San.Tic.Ltd.Şti. arasında gayrimenkul satış vaadi ve kat karşılığı inşat yapım sözleşmesinden kaynaklanan edimlerin ifası bakımından davacının temerrüde düşmesi, vermesi gereken tapuları vermemesi, daha önce verdiği fakat yönetim değişimden kaynaklanan her yıl ve yeni yönetim seçiminden sonra yenilenmesi gerektiği halde yenilenmeyen vekaletname ve ödenmeyen borçları nedeni ile temerrüde düşmesi ve borçlarını yerine getirmek yerine akdin feshi davası ikame etmesi ve bu davasının ise taraflar arasında devam ederken, vekaletnameyi yenileyeceği taahhüdü nedeni ile dava hakkında karar verilmeye yer olmadığına ilişkin İstanbul 4.Asliye Ticaret Mahkemesi’nin 2002/687 Esas Nolu dosyasında karar verilmiş ve temyiz sonrasında karar kesinleştiğini, kesinleşen karara rağmen davacı kooperatifin vekaletnameyi vermediğini, davacının temerrüdü nedeni ile durma aşamasına gelen inşaat meydana gelen 17 Ağustos 1999 depremi sonrasında değişen imar mevzuatı nedeni ile bekleme durumunda kaldığını, Bakırköy 7.Asliye Ticaret Mahkemesine 2011/535 esas nolu dosyası ile sözleşmenin uyarlanması talepli dava açıldığını ancak mahkeme tarafından daanın reddine karar verdiğini, bu karar beklenmeden mahkeme
 tarafından karar verildiğini, ancak Yargıtay 15. Hukuk Dairesinin 2018/697 Esas,2018/2914 Karar nolu 05.07.2018 tarihli kararı ile bozulduğunu, bozma kararı gereğince bütün kusurun kooperatif yönetiminde olduğunu, yaptıkları iş karşılığında daire alan ve satış suretiyle daire alan bütün kişileri mağdur ettiğini, müteahhit firma tarafından yıllar öncesinden ödenmeyen alacakların tahsili için takibe konulan ve kesinleşen icra dosyasında kooperatif adına kayıtlı taşınmaz üzerine haciz konulmak suretiyle ihaleye çıkartıldığını, alacağına karşılık 12 adet bağımsız bölüm müteahhit adına alınmış olduğunu, davacı kooperatifin akdin feshi talepli dava açtığını, taraflar arasında yapılan görüşmeler neticesinde ... ada ... parselde ... blok ... adet, ... blok 30 adet olmak üzere toplam 60 adet kat irtifaklı bağımsız bölümün kentsel dönüşüm çerçevesinde 30.07.2013 tarihinde ...
 
@@ -128,6 +142,8 @@ Asliye Ticaret Mahkemesinin 2017/98 esas sayısı ile ikame ettiği tapu iptali 
 dayalı 06.08.2001 tarihinde kendilerine geçe 2015 yılına kadar aile konutu olarak içinde oturdukları dairelerin tapuların iptaline karar verilmesinin haksızlık olduğunu, mahkeme kararının hukuka aykırı olduğunu, davacının imar rantı elde etme çabasına pirim vermiş olduğunu, mahkeme tarafından dosyaya sunulan bir kısım delillerin dikkate alınmadığını, dava konusu 2 numaralı parselde 11. Katın kolonları atılıp ve kalıbı yapıldığı sırada 1999 yılında 17 Ağustos depremi olduğunu, İstanbul 4.
 
 ## Ankara BAM 27. HD 2023/589 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/906852200)
 
 Davacı vekili; müvekkili ile davalılar arasında ... parsel sayılı taşınmaz (imardan önce ... ada) üzerine bina inşa edilmek üzere Yenimahalle 3. Noterliği’nin 17/08/1994 tarih ve 37974 yevmiye nolu, aynı noterliğin 23/08/1994 tarih ve 38984 yevmiye nolu kat karşılığı inşaat sözleşmeleri akdedildiğini ve sözleşmelerin tapuya şerh edildiğini, davalılardan ...… Ltd. Şti’nin müvekkili ile kat karşılığı inşaat sözleşmesi yapan arsa sahiplerinden daha sonra hisse satın alan şirket olup, satın alma nedeni ile sözleşmelere halef olduğunu, inşaatın bitme aşamasına gelmesine rağmen davalıların sözleşme gereğince vermeleri gereken tapu ferağlarını vermemeleri nedeniyle diğer arsa sahipleri aleyhine Ankara 7.
 
@@ -140,6 +156,8 @@ Mahkemece verilen 20/03/2007 tarih ve 2007/155 Esas- 2007/76 Karar sayılı kara
 Tarafların kabulünde olan yukarıda belirtilen 19/01/1996 tarihli Düzeltme Beyannamesinde; arsa sahiplerine 32 daire ve 22 dükkanın verilmesinin kararlaştırıldığı, 19/01/1997 tarihli Kur’a Zabtında ve yüklenici kooperatif tarafından gönderilen 30/12/2011 tarihli ihtarnamede, yine davacı yüklenici vekilinin mahkemeye sunduğu 20/07/2016 tarihli dilekçeden de yüklenici kooperatif tarafından dava konusu sözleşme kapsamında yapılan ve yukarıda belirtilen 102 adet konut niteliğinde bağımsız bölüm ile 28 adet dükkan niteliğindeki bağımsız bölümden 33 adet daire ve 23 adet dükkanın verilmesinin kabul edildiği de anlaşılmıştır.
 
 ## Adana BAM 9. HD 2023/520 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/916446500)
 
 Davacı Kooperatif Denetim Kurulu üyeleri 28/09/2007 havale tarihli ıslah dilekçesi ile; davanın açılmasından sonra mahkemece yaptıkları tespitler ile açtıkları başka hukuk davalarında ve soruşturma dosyası nedeniyle yapılan bilirkişi incelemesinde yaklaşık 2.205.683.483,042.TL (2.205.683,00.YTL) davalı kooperatif yöneticilerince, davalıların ortağı ve yöneticisi olduğu ... Pazarlama İnşaat Sanayi Ticaret A.Ş. şirketine iş avansı olarak verildiğini, inşaatta yaptırdıkları tespitlerde verilen iş avansları karşılığı inşaat yapılmadığını, avanslara karşılık hakediş, fatura vb. belgelerin de bulunmadığının anlaşılmış olduğunu, 04/11/2002 tarihli dilekçelerindeki taleplerini 400.000,00.YTL zararlarının doğduğu günden itibaren işleyecek yasal faizi ile birlikte davalılardan müşterek ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -159,6 +177,8 @@ Kooperatif yönetim kurulu üyeleri, Kooperatifler Kanunu'nun 62/1.maddesine gö
 
 ## Kayseri BAM 4. HD 2023/397 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881352600)
+
 HMK'nın 389. maddesindeki şartların mevcut olması ve talep halinde ise hakim, ihtiyati tedbire davanın her aşamasında karar verebilir.Davacı yüklenici kooperatif ile davalılardan ..., ..., ... murisi ... ve ... arasında ... Mah. ... Cad. No: ... ... / KAYSERİ adresinde bulunan ve tapuda ... İli, ... İlçesi, ... Mahallesi ... ada ... pafta ... parselde kayıtlı taşınmaz ile ilgili olarak Kayseri 1. Noterliğinin ... tarih ve ... yevmiye numaralı işlemi ile kat karşılığı inşaat sözleşmesi düzenlenmiştir. Davacı yüklenici, davalılar ise arsa sahibidir. Davacı yüklenici kooperatifin Kayseri 2. Asliye Ticaret Mahkemesi'nin 13/10/2020 tarih ve 2019/599 Esas 2020/548 Karar sayılı kararı ile iflasının açılmış olup iflas tasfiye işlemlerinin Kayseri Genel İcra Dairesinin ... İflas sayılı dosyasıyla devam etmektedir.Arsa sahipleri ... ve ... tarafından Kayseri 7. Noterliğinin ... tarih ve ... yevmiye numaralı ihtarnamesi ile yüklenici kooperatif ile aralarında düzenlenen kat karşılığı inşaat sözleşmesinin geriye etkili olarak feshedildiği bildirilmiştir.
 
 Yüklenici kooperatif tarafından ihtarnameye verilen cevapta taraflar arasında imzalanan kat karşılığı inşaat sözleşmesinin geriye etkili olarak feshinin taraflarınca da kabul edildiğini bu aşamada inşaat seviyesinin %70 olduğunu buna göre sözleşmeye geriye etkili feshinin bir sonucu olarak imalat bedelinin iflas masasına ödenmesi gerektiğini bildirdiklerini ancak yüklenici kooperatife ve iflas masasına herhangi bir ödeme yapılmadığını, davaya konu inşaatın ruhsat süresinin bitmiş olması ve yapı denetim şirketinin işi fesih etmiş olmasına rağmen yapıda kat malikleri tarafından çalışmalara devam edildiğini, müteahid firma tarafından 27/10/2022 tarihinde mühür bozma ve işyeri dokunulmazlığını ihlal suçlarından şikayette bulunulduğunu ileri sürerek belirlenecek imalat bedelinin temerrüt tarihinden itibaren işleyecek yasal faiz ile birlikte ödenmesi talep edilmiştir.Mahkemece davacının talebinin alacak talebi olduğu ileri sürülerek ihtiyati tedbir talebinin reddine karar verilmiştir.Bu bilgilere göre yüklenicinin edimlerini tam olarak ifa etmediği ve kat karşılığı inşaat sözleşmesinin geriye etkili olarak fesih edildiği konusunda tarafların anlaştığı hususunda uyuşmazlık
@@ -169,6 +189,8 @@ bulunmamaktadır. Davacı her ne kadar imalat bedelinin belirlenmesi noktasında
 Davacı vekilinin istinaf başvurusunun ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2023/352 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868807400)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, dava konusu olan gayrimenkulün piyasa rayiç değerinin 85.000,00 TL olduğu, davacı tarafın tapu devri için yapmış olduğu masrafların davacı tarafından ödenmesi gerektiğinden, davalıdan bu miktarı isteyemeyeceği, davacının manevi tazminat isteyebileceği gerekçesiyle davanın kısmen kabulü ile 85.000,00 TL'nin davalıdan dava tarihinden itibaren işleyecek yasal faizi ile birlikte tahsiline, manevi tazminat isteminin kısmen kabulü ile 2.000,00 TL manevi tazminatın dava tarihinden itibaren işleyecek yasal faiziyle tahsiline karar verilmiştir.
 

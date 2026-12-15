@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 9. HD 2025/5662 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172914300)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalıya ait ... Caddesi adresinde bulunan ... isimli işyerinde 20.08.2011- 02.03.2020 tarihleri arasında satış elemanı olarak çalıştığını, davalı işveren tarafından, 26.02.2020 tarihinde davacının ileride hak kazanacağı tazminat ve alacakların önüne geçmek amacıyla 2020/37211 sayılı dosya ile ihtiyari arabuluculuk sürecinin yürütüldüğünü, davalı işverenin, usule aykırı arabuluculuk süreci ve geçersiz bir anlaşma belgesi ile delil ve dava açma yasağı oluşturmak ve işçilik alacaklarını engellemek niyetiyle hareket ettiğini, ihtiyari arabuluculuk görüşmeleri sonucunda bir son tutanak ve anlaşma belgesi düzenlendiğini, ancak bu tutanak ve belgenin, usul ve hukuka tamamen aykırı bir arabuluculuk süreci sonucunda düzenlendiği için geçersiz olduğunu ve iptalinin gerektiğini, davacının hak etmiş olduğu işçilik alacaklarının tahsili için Ankara 51.
 
 …
@@ -46,6 +48,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 h
 
 ## Yargıtay 9. HD 2025/5395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176266100)
+
 Miktar veya değeri temyiz kesinlik sınırını geçmeyen davalara ilişkin nihai kararlar, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 362. maddesi uyarınca temyiz edilemez. Temyize konu edilen miktarın kesinlik sınırının altında kalması hâlinde anılan Kanun’un 366. maddesi atfıyla aynı Kanun’un 352/1-(b) hükmü uyarınca temyiz dilekçesinin reddine karar vermek gerekir.
 
 Somut uyuşmazlıkta davacı; 19.06.2019 tarihli ihtiyari arabuluculuk anlaşma belgesinin geçersizliğinin tespiti ile tazminat ve işçilik alacaklarının tahsiline karar verilmesini talep etmiş; İlk Derece Mahkemesi ve Bölge Adliye Mahkemesince 19.06.2019 tarihli ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, alacak davasında ön sorun olarak incelendikten sonra İlk Derece Mahkemesince davanın kısmen kabulüne karar verilmiş, Bölge Adliye Mahkemesince de tarafların istinaf başvurularının esastan reddine karar verilmiştir.
@@ -53,6 +57,8 @@ Somut uyuşmazlıkta davacı; 19.06.2019 tarihli ihtiyari arabuluculuk anlaşma 
 Bu durumda kararın miktar itibarıyla kesin olup olmadığının tespiti bakımından, hüküm altına alınan ya da reddedilen ve temyize konu edilen alacak miktarının dikkate alınması gerekmektedir.
 
 ## Yargıtay 9. HD 2025/5180 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174564000)
 
 Davacı vekili dava dilekçesinde; müvekkilinin .................... Dış Ticaret Ltd. Şti.nin alt yüklenicisi olan ....................Hizmetleri AŞ bünyesinde 01.06.2019 tarihinde işe başladığını, 15.10.2020 tarihinde iş sözleşmesinin haksız bir şekilde herhangi bir gerekçe gösterilmeden feshedildiğini iddia ederek kıdem ve ihbar tazminatları ile fazla çalışma, ulusal bayram ve genel tatil, hafta tatili ve asgari geçim indirimi alacaklarının davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -74,6 +80,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 h
 
 ## Yargıtay 9. HD 2025/5167 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174393700)
+
 Miktar veya değeri temyiz kesinlik sınırını geçmeyen davalara ilişkin nihai kararlar, 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 362. maddesi uyarınca temyiz edilemez. Temyize konu edilen miktarın kesinlik sınırının altında kalması hâlinde anılan Kanun’un 366. maddesi atfıyla aynı Kanun’un 352/1-(b) hükmü uyarınca temyiz dilekçesinin reddine karar vermek gerekir.
 
 Somut uyuşmazlıkta, 05.07.2019 tarihinde iş sözleşmesi feshedilen davacı, 05.07.2019 tarihli ihtiyari arabuluculuk anlaşma belgesinin geçersizliğinin tespiti ile tazminat ve işçilik alacaklarının tahsiline karar verilmesini talep etmiş; İlk Derece Mahkemesi ve Bölge Adliye Mahkemesince 05.07.2019 tarihli ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, alacak davasında ön sorun olarak incelendikten sonra İlk Derece Mahkemesince davanın kısmen kabulüne karar verilmiş, Bölge Adliye Mahkemesince de davacının istinaf başvurusunun esastan reddine karar verilmiştir.
@@ -81,6 +89,8 @@ Somut uyuşmazlıkta, 05.07.2019 tarihinde iş sözleşmesi feshedilen davacı, 
 Bu durumda kararın miktar itibarıyla kesin olup olmadığının tespiti bakımından, hüküm altına alınan ya da reddedilen ve temyize konu edilen alacak miktarının dikkate alınması gerekmektedir.
 
 ## Yargıtay 9. HD 2025/4921 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175779700)
 
 Davacı vekilince 03.01.2025 tarihli dilekçe ile Bölge Adliye Mahkemesi kararının arabuluculuk tutanağının iptaline ilişkin talebi doğrultusunda bir karar verilmesi gerektiği gerekçesiyle hükmün tamamlanması talebinde bulunulmuş ve Bölge Adliye Mahkemesince 12.02.2025 tarihli ek karar ile davacı vekilinin bu talebinin reddine karar verilmiştir.
 
@@ -91,6 +101,8 @@ Somut uyuşmazlıkta; iş sözleşmesi feshedilen davacı, 25.12.2019 tarihli ih
 Bu durumda kararın miktar itibarıyla kesin olup olmadığının tespiti bakımından, hüküm altına alınan ya da reddedilen ve temyize konu edilen alacak miktarının dikkate alınması gerekmektedir. Somut olayda davacının çalışma süresi, dava dilekçesinde talep edilen alacak kalemi ile dosyada mevcut bilirkişi raporunda yapılan hesaplama birlikte dikkate alındığında davacı aleyhine reddedilen ve temyize konu edilen toplam miktar ile davalı bakımından da hüküm altına alınan ve davalı tarafça temyize konu edilen toplam miktar Bölge Adliye Mahkemesinin karar tarihi itibarıyla kesinlik sınırı olan 378.000,00 TL’nin altında kalmaktadır.
 
 ## Yargıtay 9. HD 2025/4061 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1168585200)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 02.12.2017 tarihinden 14.04.2022 tarihine kadar davalının sahibi olduğu tavuk ticareti yapan işyerinde sigortalı olarak çalıştığını, çalıştığı dönem boyunca ücretinin düzenli ödenmediğini, 2022 Nisan ayında davacının davalıdan tüm alacaklarını talep etmesi üzerine işveren tarafından kendisine bir kısım belgeler imzalaması hâlinde ödemelerin yapılacağının söylenmesi üzerine belgeleri imzalamayı kabul ettiğini, müvekkilinin iradesinin davalı tarafça sakatlandığını, belgeler imzalandıktan sonra davacının alacaklarının eksik ödendiğini fark ettiğini, arabuluculuk sürecinin usulüne uygun olarak gerçekleşmediğini, son tutanak içeriğinin gerçeği yansıtmadığını ileri sürerek ihtiyari arabuluculuk anlaşma belgesinin iptaline karar verilmesini talep etmiştir.
 
@@ -112,6 +124,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 h
 
 ## Yargıtay 9. HD 2025/3239 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150237000)
+
 Davacı vekili dava dilekçesinde; müvekkilinin Hırvatistan'da bulunan davalıya ait işyerinde çalıştığını, iş sözleşmesinin haksız olarak feshedildiğini, fesih sonrasında davacıya imzalatılan arabuluculuk anlaşma belgesinin davacının gerçek iradesini yansıtmadığını, davalının tek amacının, davacının dava açma hakkını engellemek olduğunu ileri sürerek müvekkili ile davalı Şirket arasında imzalanan ihtiyari arabuluculuk anlaşma belgesinin iptaline karar verilmesini talep etmiştir.
 
 …
@@ -131,6 +145,8 @@ Davalı vekili cevap dilekçesinde; davacının iş sözleşmesini kendi isteği
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2025/2474 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1131116500)
 
 Davacı vekili dava dilekçesinde; müvekkilinin .... Site Güvenliğinde 12.01.2021-11.02.2023 tarihleri arasında çalıştığını, arabulucuya başvurusu olmadığı hâlde davalı tarafından birden fazla işçiye aynı şekilde ihtiyari arabuluculuk görüşmesi yaptırıldığını, yapılan görüşmelerin usulüne uygun yapılmadığını, müvekkilinin iradesinin sakatlandığını, ihtiyari arabuluculuk tutanağı imzalandıktan sonra müvekkilinin çalışmaya devam ettiğini belirterek 2022/349208 dosya numaralı arabuluculuk tutanağının iptaline karar verilmesini talep etmiştir.
 
@@ -152,6 +168,8 @@ Anlaşma belgesinin iptaline ilişkin bu dava ile sözleşmenin geçersizliğini
 
 ## Yargıtay 9. HD 2025/1995 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125869900)
+
 Davacı vekili dava dilekçesinde; davacının 07.08.2021-03.03.2022 tarihleri arasında Hırvatistan'da bulunan davalıya ait işyerinde çalıştığını, iş sözleşmesinin haksız olarak feshedildiğini, fesih sonrasında davacıya imzalatılan arabuluculuk anlaşma belgesinin davacının gerçek iradesini yansıtmadığını, davalının tek amacının, davacının dava açma hakkını engellemek olduğunu ileri sürerek müvekkili ile davalı Şirket arasında imzalanan ihtiyari arabuluculuk anlaşma tutanağının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -172,6 +190,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 h
 
 ## Yargıtay 9. HD 2025/1994 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125867600)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 08.06.2021-20.12.2021 tarihleri arasında Hırvatistan'da bulunan davalıya ait işyerinde çalıştığını, iş sözleşmesinin haksız olarak feshedildiğini, fesih sonrasında davacıya imzalatılan arabuluculuk anlaşma belgesinin davacının gerçek iradesini yansıtmadığını, davalının tek amacının, davacının dava açma hakkını engellemek olduğunu ileri sürerek müvekkili ile davalı Şirket arasında imzalanan ihtiyari arabuluculuk anlaşma tutanağının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -191,6 +211,8 @@ Davalı vekili cevap dilekçesinde; davacının iş sözleşmesini kendi isteği
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 hükmü uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2025/1993 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125866200)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 08.06.2021-22.03.2022 tarihleri arasında Hırvatistan'da bulunan davalıya ait işyerinde çalıştığını, iş sözleşmesinin haksız olarak feshedildiğini, fesih sonrasında davacıya imzalatılan arabuluculuk anlaşma belgesinin davacının gerçek iradesini yansıtmadığını, davalının tek amacının, davacının dava açma hakkını engellemek olduğunu ileri sürerek müvekkili ile davalı Şirket arasında imzalanan ihtiyari arabuluculuk anlaşma tutanağının iptaline karar verilmesini talep etmiştir.
 
@@ -213,6 +235,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370/1 h
 
 ## Yargıtay 9. HD 2025/1867 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1128362900)
+
 Miktar veya değeri kesinlik sınırını geçmeyen davalara ilişkin nihai kararlar, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 362. maddesi uyarınca temyiz edilemez. Temyize konu edilen miktarın kesinlik sınırının altında kalması hâlinde anılan Kanun’un 366. maddesi atfıyla aynı Kanun’un 352. maddesinin birinci fıkrasının (b) bendi uyarınca temyiz dilekçesinin reddine karar vermek gerekir.
 
 Somut uyuşmazlıkta, iş sözleşmesi feshedilen davacı, 30.07.2021 tarihli ihtiyari arabuluculuk anlaşma belgesinin geçersizliğinin tespiti ile işçilik alacaklarının tahsiline karar verilmesini talep etmiş; İlk Derece Mahkemesi ve Bölge Adliye Mahkemesince 30.07.2021 tarihli ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, alacak davasında ön sorun olarak incelendikten sonra Bölge Adliye Mahkemesince davanın kısmen kabulüne ilişkin İlk Derece Mahkemesi hükmü kaldırılarak yeniden hüküm kurulmak suretiyle davanın reddine karar verilmiştir.
@@ -225,6 +249,8 @@ Tüm bu değerlendirmeler karşısında 6325 sayılı Kanun'un 18/5 açık hükm
 
 ## Yargıtay 9. HD 2024/15004 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1103716100)
+
 Miktar veya değeri kesinlik sınırını geçmeyen davalara ilişkin nihai kararlar, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 362 nci maddesi uyarınca temyiz edilemez. Temyize konu edilen miktarın kesinlik sınırının altında kalması hâlinde anılan Kanun’un 366 ncı maddesi atfıyla aynı Kanun’un 352 nci maddesinin birinci fıkrasının (b) bendi uyarınca temyiz dilekçesinin reddine karar vermek gerekir.
 
 Somut uyuşmazlıkta, 20.05.2019 tarihinde iş sözleşmesi feshedilen davacı, 20.05.2019 tarihli ihtiyari arabuluculuk anlaşma belgesinin geçersizliğinin tespiti ile tazminat ve işçilik alacaklarının tahsiline karar verilmesini talep etmiş; İlk Derece Mahkemesi ve Bölge Adliye Mahkemesince 20.05.2019 tarihli ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, alacak davasında ön sorun olarak incelendikten sonra Bölge Adliye Mahkemesince davanın kısmen kabulüne ilişkin İlk Derece Mahkemesi hükmü kaldırılarak yeniden hüküm kurulmak suretiyle davanın reddine karar verilmiştir.
@@ -233,6 +259,8 @@ Bu durumda kararın miktar itibarıyla kesin olup olmadığının tespiti bakım
 
 ## Yargıtay 9. HD 2024/9303 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053758600)
+
 Miktar veya değeri kesinlik sınırını geçmeyen davalara ilişkin nihai kararlar, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 362 nci maddesi uyarınca temyiz edilemez. Temyize konu edilen miktarın kesinlik sınırının altında kalması hâlinde anılan Kanun’un 366 ncı maddesi atfıyla aynı Kanun’un 352 nci maddesinin birinci fıkrasının (b) bendi uyarınca temyiz dilekçesinin reddine karar vermek gerekir.
 
 Somut uyuşmazlıkta, 30.09.2019 tarihinde iş sözleşmesi feshedilen davacı, 02.10.2019 tarihli ihtiyari arabuluculuk anlaşma belgesinin geçersizliğinin tespiti ile fazla çalışma, hafta tatili ile ulusal bayram ve genel tatil ücreti alacaklarının tahsiline karar verilmesini talep etmiş; Mahkemece 02.10.2019 tarihli ihtiyari arabuluculuk anlaşma belgesinin geçerli olup olmadığı hususu, alacak davasında ön sorun olarak incelendikten sonra davanın reddine karar verilmiştir.
@@ -240,6 +268,8 @@ Somut uyuşmazlıkta, 30.09.2019 tarihinde iş sözleşmesi feshedilen davacı, 
 Bu durumda kararın miktar itibarıyla kesin olup olmadığının tespiti bakımından, hüküm altına alınan ya da reddedilen ve temyize konu edilen alacak miktarının dikkate alınması gerekmektedir. Somut olayda dava dilekçesinde talep edilen alacak kalemleri ile dosyada mevcut bilirkişi kök ve ek raporlarında yapılan seçenekli değerlendirmeler birlikte dikkate alındığında kararın, davacı aleyhine reddedilen ve temyize konu edilen miktar bakımından kesinlik sınırını aşacak mahiyette olmadığı anlaşılmıştır.
 
 ## Yargıtay 9. HD 2024/9266 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053752300)
 
 Miktar veya değeri kesinlik sınırını geçmeyen davalara ilişkin nihai kararlar, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) 362 nci maddesi uyarınca temyiz edilemez. Temyize konu edilen miktarın kesinlik sınırının altında kalması hâlinde anılan Kanun’un 366 ncı maddesi atfıyla aynı Kanun’un 352 nci maddesinin birinci fıkrasının (b) bendi uyarınca temyiz dilekçesinin reddine karar vermek gerekir.
 
@@ -252,6 +282,8 @@ Bu durumda kararın miktar itibarıyla kesin olup olmadığının tespiti bakım
 Tüm bu değerlendirmeler karşısında 6325 sayılı Kanun'un 18 inci maddesinin beşinci fıkrasındaki açık hüküm ve 7036 sayılı Kanun'un 3 üncü maddesi birlikte değerlendirildiğinde; arabuluculuk anlaşma tutanağına bağlanan konularda sahtecilik, irade fesadı veya arabuluculuk sürecinde usulsüzlük iddiasında bulunarak dava açmak isteyen kişilerin arabuluculuk tutanağının iptalini talep edebilecekleri, arabuluculuk anlaşma tutanağının iptali ile buna bağlı olarak işe iade veya alacak talepli iki davanın usul ekonomisi gözetilerek birlikte açılabileceği ancak her iki talebin ayrı ayrı dava niteliğinde görülmesi gerektiği, iptal istemli davanın diğer davanın ön sorunu olarak nitelendirilemeyeceği ve bu tür davalarda arabuluculuk tutanağının iptaline ilişkin istemin yasa yolu açık olarak değerlendirilip …
 
 ## Yargıtay 9. HD 2024/4339 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028768100)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 21.06.2016 tarihinde davalı bünyesinde depo sevkiyat sorumlusu olarak çalışmaya başladığını, davalı Şirkette 26.02.2021 tarihinde araçlara usulsüz yükleme yapıldığının tespit edildiğini, 01.03.2021 tarihinde müvekkilinin bilgisi alındığını, sonrasında söz konusu olay ile ilgisi bulunmamasına rağmen müvekkilinin usulsüz işlemlerden dolayı ceza alacağı ve bir daha iş bulamayacağı iddiaları ile korkutularak tüm haklarından vazgeçmeye zorlandığını, müvekkilinden istifa dilekçesi alındığını ve davalı işveren tarafından arabulucu ...'ye ait büroda ihtiyari arabuluculuk tutanağını imzalamak zorunda bırakıldığını, müvekkilinin herhangi bir başvurusu bulunmamasına rağmen ihtiyari arabuluculuk yoluna kendisi başvurmuş gibi gösterildiğini, müvekkilinin iradesini sakatlayan korku hâli ile ilgili sürece zorlanması nedenleriyle ihtiyari arabuluculuk tutanağının iptaline karar verilmesini talep etmiştir.
 

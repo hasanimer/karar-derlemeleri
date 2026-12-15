@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2023/2145 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/936844400) ⚠ Bedesten künyesindeki karar tarihi (31.05.2023) metindeki hüküm tarihiyle (01.06.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl davanın yönetim kurulu kararının iptali istemi yönünden açılmamış sayılmasına, tapu iptal ve tescil talebinin reddine, birleşen davanın bir kısım davalılar yönüden reddine, bir kısmı yönünden kabulüne karar verilmiştir.
 
 …
@@ -39,6 +41,8 @@ Davalılar ... ve ... , kooperatif yönetim kurulu üyesi olduklarını, tüm i�
 Temyiz olunan Mahkeme kararının asıl ve birleşen davalarda davacı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/2086 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937061100)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -60,6 +64,8 @@ Davacılar vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile 
 
 ## Yargıtay 7. HD 2023/1794 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910112000)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne ve kısmen reddine karar verilmiştir.
 
 …
@@ -80,6 +86,8 @@ Ne var ki; davacı, 16.02.2017 tarihli dilekçesinde dava konusu 5839 ada 78, 79
 Temyiz olunan Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 9. HD 2022/10738 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854485600)
 
 İlk Derece Mahkemesince, Bölge Adliye Mahkemesinin kaldırma kararı üzerine yapılan yargılama sonucunda, davanın kısmen kabulüne karar verilmiştir.
 
@@ -103,6 +111,8 @@ Davalı vekili cevap dilekçesinde; 6356 sayılı Kanun’un 42 nci maddesine g�
 
 ## Yargıtay 11. HD 2022/6885 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840069000)
+
 Davacı vekili, Tarımsal Amaçlı Kooperatiflere Kullandırılacak Kredilere İlişkin Yönetmelik kapsamında Tarım ve Köy İşleri Bakanlığı bütçesine konulan ödenekten karşılanan ''Ortakların Mülkiyetinde Uygulanmak Üzere S.S Batman-Beşiri-İnpınar Tarımsal Kalkınma Kooperatifi 300 Başlık Damızlık Sığır Yetiştiriciliği (50 Aile X 6 Baş/Aile) Projesi''nden yararlanan davalı ... ile müvekkili banka arasında 04/09/2006 tarihinde, ''Ortaklar Mülkiyetinde Proje Uygulayan Kooperatiflerin Ortaklardan Alınan Taahhütname ve Borçlanma Sözleşmesidir'' başlıklı ortaklar sözleşmesi imzalandığını, sözleşmede davalı ...'un asıl borçlu, diğer davalıların ise müşterek ve müteselsil kefil olduklarını, sözleşmenin 16. maddesine göre kullanılan kredinin belli vadelerde geri ödenmesi gerektiğini, ancak davalıların sözleşme uyarınca üstlendikleri edimleri yerine getirmediğini ileri sürerek, 72.875,10 TL’nin (33.182,06 TL asıl alacak; 39,693,04 TL işlemiş faiz) dava tarihinden itibaren asıl alacağa işleyecek yasal faiziyle birlikte davalılardan tahsiline karar verilmesini istemiştir.
 
 Davalılar vekili, davacı ile davalılar arasında imzalanan bir sözleşme ve taahhütname olmadığı gibi davacının sunduğu sözleşmede de imza bulunmadığını, davalıların davacıdan böyle bir kredi kullanmadığını, sözleşmedeki kefilliğin de yasada aranan şartlara uygun olmadığını, alacağın zamanaşımına uğradığını, faiz talebinin de fahiş olduğunu, Bakanlık tarafından Proje kapsamında teslim edilen hayvanlarda brucella hastalığı çıktığını, köyün karantinaya alındığını, Bakanlık tarafından hastalıklı hayvanların teslim edilmesi sebebiyle davalıların zarara uğradığını, ortaklar sözleşmesi imzalandığında öngörülemeyen bu durum nedeniyle davalılardan ifanın istenilmesinin dürüstlük kuralına aykırı olduğunu, sözleşme şartlarının davalılar aleyhine değiştiğini ve sözleşmenin geçersiz hale geldiğini savunarak, davanın reddini istemiştir.
@@ -123,6 +133,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 6. HD 2022/6090 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851202100)
+
 Mahkemece bozmaya uyularak, birleşen davalarda ihraç kararının iptaline ilişkin ve kur'a çekilişinin iptaline ilişkin talebin reddine dair verilen kararlar bozma dışında bırakıldığından yeniden karar verilmesine yer olmadığına, asıl davada davacının davalı kooperatife 33.740,00 TL borcunun bulunduğunun tespiti talebinde hukuki yararı bulunmadığı gerekçesiyle reddine, her ne kadar davacının kısmen borcu bulunmakta ise de eşitlik ilkesi gözetilerek tapu iptal tescil talebinin kabulüne karar verilmiştir.
 
 …
@@ -134,6 +146,8 @@ Somut olayda, birleşen 2011/626 E. sayılı davada; davacının 25.03.2011 tari
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2022/4344 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/819285300)
 
 Davacılar vekili asıl ve birleşen davalarda, davalı kooperatifin yönetim kurulu kararı ile müvekkillerinin üyeliğe kabul edilerek, davaya konu dükkanların tahsis edildiğini, bu kararın genel kurul tarafından da benimsendiğini, ancak dükkanların tapularının davalı kooperatif ve birleşen davada davalıları adına tescil edildiğini ileri sürerek, davaya konu dükkanların davalılar adına olan tapularının iptali ile 1 numaralı dükkanın asıl davada davacı ... adına, 2 numaralı dükkanın ise asıl ve birleşen davada davacı ... adına, 10 numaralı dükkanın birleşen davada davacı ...., adına, 11 numaralı dükkanın birleşen davada davacı ... adına tesciline karar verilmesini talep ve dava etmiştir.
 
@@ -152,6 +166,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle, asıl ve birleşen 2006/459 
 
 ## Yargıtay 1. HD 2022/2127 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782077700)
+
 Davacı ... vekili, mülkiyeti Hazineye ait olan Ankara ili, Yenimahalle ilçesi, Macun Mahallesindeki 7622 ada 11 parsel sayılı taşınmazın Hazine tarafından 4706 sayılı Kanun'un 4916 sayılı Kanun'la değişik 4. maddesine istinaden davalı Kooperatife satıldığını ve taşınmaz kaydına "satış amacı dışında kullanılamaz" şerhi konulduğunu, ancak davalının 4706 sayılı Kanun'a aykırı davranarak kat karşılığı inşaat ve satış vaadi sözleşmesi ile taşınmazın %47,50'sini yüklenici firmaya temlik edeceğini taahhüt ve kabul ettiğini ileri sürerek, tapu kaydının iptali ile Hazine adına tesciline karar verilmesini istemiştir.
 
 …
@@ -167,6 +183,8 @@ Davalı vekili, davacının taşınmazda herhangi bir hakkı olmadığını, mü
 Yukarıda açıklanan nedenlerle; davalı vekilinin yerinde görülen temyiz itirazının kabulü ile hükmün (6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesi yollamasıyla) 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 14. HD 2021/2624 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/682596200)
 
 Dava, istihkak nedeni ile aynen iade isteğine ilişkindir.
 
@@ -190,6 +208,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2021/1355 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701167200)
+
 Ancak davacı iddiasında, sabit bir bedel ödemek suretiyle ortak olduğunu belirtmektedir. 1163 sayılı Kooperatifler Kanunu'nun 23. maddesi hükmü uyarınca, ortaklar hak ve yükümlülüklerde eşit konumda olup yönetim kurulu bu ilkenin dışına çıkmak istediği takdirde, bu hususu genel kurul gündemine alarak, genel kurulun tartışmasına açıkça sunması gerekmekte veya genel kurulun yapılan uygulamayı açıkça ya da zımnen benimsemesi icap etmektedir. Bu nedenle, sabit ve peşin aidat ödemek suretiyle ortaklığa alınmadaki bu usule uyulmamışsa, böyle bir ortağın (devam eden inşaatların finansmanına katılımı için) aidat yükümlülüğü devam eder. Açıklanan usule uyulmuşsa, ortaklığa alınmadaki bu farklılık, ortaklığa alındıktan sonra üyelik aidatı istenmesini mümkün kılmaz ise de, kooperatifin amacına ulaşıncaya kadar yapılan genel yönetim ve alt yapı giderlerinden ortağın sorumluluğu devam eder. Genel kurulca açık yetki verilmedikçe ya da benimsemedikçe 1163 sayılı Yasa'nın 23. maddesine aykırı şekilde yönetim kurulunun diğer ortaklardan farklı statüde ortaklığa kabul kararı vermesine veya akçalı konularda bir ortağı farklı statüde konumlandırmasına geçerli hukuki sonuç bağlanamaz.
 
 O halde mahkemece, kooperatif genel kurul kararları ve diğer tüm kayıtları üzerinde kooperatifler konusunda uzman bilirkişi marifetiyle inceleme yapılarak davacının peşin ödemeli ortak mı, normal statülü ortak mı olduğunun belirlenmesi, yapılacak tespite göre kooperatife karşı üyeliğin türünün gerektirdiği parasal yükümlülüklerini tam olarak yerine getirip getirmediği, borçlu olması halinde ise 1163 sayılı Kooperatifler Kanunu'nun 23. maddesinde karşılığını bulan eşitlik ilkesi de gözönünde bulundurulmak suretiyle davacı ile aynı durumda olan başka üyelere borca rağmen dairelerin teslim edilip edilmediği ve davalı kooperatifin elinde davacıya tahsis edilebilecek nitelikte bir konut bulunup bulunmadığı hususlarının belirlenmesi gerekir.
@@ -200,6 +220,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle birleşen davada d
 
 ## Yargıtay 2. HD 2021/1183 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/658436400)
+
 Tasfiye konusu ... üyeliğinin davalı-karşı davacı erkek tarafından 30.10.2001 tarihinde dava dışı üçüncü şahıstan satın alarak devralındığı, 2003 yılında yapılan kura ile 7 nolu meskenin davalı-karşı davacının kooperatif hissesine isabet ettiği, kooperatife yapılan ödemelerin eşler arasında mal ayrılığı ve edinilmiş mallara katılma rejiminin geçerli olduğu dönem ile mal rejiminin sona erdiği boşanma dava tarihinden sonraki dönem devam ettiği sabittir. Kooperatif ödemelerinin bir kısmının mal ayrılığı bir kısmının da edinilmiş mallara katılma rejiminin geçerli olduğu dönemlerde yapılmasında; mal ayrılığı dönemindeki ödemelere her bir eşin yaptığı katkı oranı, daha sonra geçerli olacak edinilmiş mallara katılma rejimine kişisel mal olarak geçeceği kabul edilmektedir. Mahkemece, 7 nolu mesken yönünden yazılı şekilde ziynetlerle katkı ispat edilemediğinden değer artış payı alacağı bulunmadığı kabul edilmiş, bununla birlikte ilgili kooperatife edinilmiş mallara katılma rejiminin geçerli olduğu dönemde yapılan ödemelerin varlığından hareketle mesken yönünden davacı-davalı kadın lehine sadece katılma alacağına hükmedilmiştir.
 Ne var ki dosya kapsamındaki bilgi, belge, taraf ve tanık beyanları birlikte değerlendirildiğinde davacı-davalı kadının ziynetlerinin kooperatif hissesinin edinilmesinde kullanıldığının kabulü ve hesaplamada dikkate alınması gerekmektedir. Bununla birlikte, davalı-davacı erkek tarafından kooperatife yapılan ödemelere ilişkin ... cevabında, davalı-davacının üyeliği 30.10.2001 tarihinde 1000 TL bedel ile devraldığı, 2001’de 2550 TL, 2002’de 3700 TL, 2003’te 3000 TL, 2004’te 5250TL, 2005’te 4000 TL, 2006’da 9650 TL, 2007’de 3000TL, (2008 ve 2009 yok), 2010’da 4490TL,2011’de 1650TL, 2012’de 3245 TL,2013’te 2075 TL ve 2014’te 300 TL olmak üzere üyeliği devraldığı 2001 yılından 2014 yılına kadar kooperetife toplam 43.910,00 TL ödeme yapıldığı belirtilmiştir. Yapılan hesaplamada ise hatalı şekilde davalı-davacı erkek tarafından kooperatif hisse devir sözleşmesinde yer alan 1000 TL bedel hesaplamaya dahil edilmediği gibi, mal rejiminin sona erdiği 06.07.2007 tarihinden sonraki ödemelerin de davalı-davacı erkeğin kişisel malı olduğu dikkate alınmamıştır. Sadece 01.01.2002 ile 06.07.2007 tarihi arasında yapılan ödemelerin edinilmiş mal olarak kabulü gerekir.
 Meskenin tasfiye tarihi itibariyle belirlenen sürüm (rayiç) değeri yerine eski tarihli değeri üzerinden hesap yapılması da doğru değildir.
@@ -209,6 +231,8 @@ Meskenin tasfiye tarihi itibariyle belirlenen sürüm (rayiç) değeri yerine es
 SONUÇ: Temyiz edilen hükmün yukarıda (1/a) bentte açıklanan nedenlerle ONANMASINA …
 
 ## Yargıtay 23. HD 2021/207 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/631434400)
 
 Davacı vekili, müvekkilinin davalı kooperatifin üyesi olduğunu, kooperatifin 17.06.2014 tarihinde yapılan genel kurulunda, mülkiyeti kooperatife ait olan taşınmazların 29.267 m²'lik kısmı ile ilgili olarak ... ve Gayrımenkul Memercilik Turizm İnş. Tic. Ltd.
 
@@ -229,6 +253,8 @@ Diğer yandan Sözleşmenin 39/1.1. maddesinde davalı arsa sahibi kooperatifin 
 SONUÇ: Yukarıda açıklanan nedenlerle, davalı ve müdahil ... ve Tur. İnş. Gayrimenkul Yatırım Tic. A.Ş. vekilinin temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2020/3830 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/617458700)
 
 Davacı ... vekili, müvekkilinin davalı kooperatifin üyesi olduğunu, kooperatifçe üyelere tahsis edilmiş ... ili ....ilçesindeki kooperatif arsasının müvekkilinden habersiz, rızası dışında satıldığını ve paraları ile kooperatifin Bozyazı’da yazlıklar yaptığını öğrendiğini, kooperatiften talep etmesine rağmen müvekkiline yazlık verilmediğini ileri sürerek müvekkilinin hakkı olan bir adet dairenin hükmen tahsisine, müvekkilinin gerçek ve yasal ödeme yükümünün tespitine ve bunun ödeme biçiminin hükmen tayinine, konut tahsisi mümkün görünmezse tazminat istemlerinin kabulüne, fazlaya ilişkin hakkı saklı kalmak üzere davalının Pendik'deki arsayı satarak elde ettiği gelirin dava tarihindeki karşılığının tespiti ile bu miktarın ve buna ilaveten yazlıkların kura tarihi itibariyle hesaplanmak üzere müvekkilinin mahrum kaldığı rantın karşılığı olarak 10.000 TL tazminatın reeskont faiziyle birlikte tahsiline karar verilmesini talep ve dava etmiştir.
 

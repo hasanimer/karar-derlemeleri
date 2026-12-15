@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2010/16344 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775837400)
+
 Davacı, 1.12.2003 tarihli vekaletname ile davalının vekili sıfatıyla, ... 9.İdare Mahkemesinin 2006/2402 esas sayılı dosyası üzerinden, BBDK ve Sermaye Piyasası Kurulu aleyhine tam yargı davası açtığını, mahkemece 6.12.2007 tarihli kararla “konusu kalmayan davada karar verilmesine yer olmadığına” şeklinde hüküm kurulduğunu, 4.2.2008 tarihli ihtarla vekalet ücretinin ödenmesini talep etmişse de, sonuç alamadığını ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere, şimdilik 6.500,00 TL vekalet ücretinin temerrüt tarihi olan 26.2.2008 tarihinden itibaren yasal faizi ile birlikte tahsiline karar verilmesini istemiştir.
 
 Davalı, davacı ile imzalamış olduğu 31.12.2003 tarihli avukatlık ücret sözleşmesinde, davada başarılı olunması halinde %1 üzerinden nispi vekalet ücretinin ödenmesinin kararlaştırıldığını, ancak yargılama sonunda değil, çıkarılan yasa üzerine alacağının ödendiğini, bu durumda sözleşmeye göre 300.000.000 TL vekalet ücretinin talep edilebileceğini, bu miktarı da fazlası ile davacıya ... olduğundan davacının herhangi bir alacağı kalmadığını savunarak, davanın reddini dilemiştir.
@@ -37,6 +39,8 @@ Davalının, alacağına bir an önce kavuşması açısından, dava yoluna gör
 SONUÇ: 1. bent gereğince tarafların diğer temyiz itirazlarının reddine, 2. bentte açıklanan nedenlerle temyiz edilen hükmün, temyiz eden taraflar yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2010/14772 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773062000)
 
 Davacı Banka, davalı ile imzalanmış olan avukatlık sözleşmesi gereğince, davalı avukatın, bankanın vekili olarak, kendisine tevdii edilen takip ve dava dosyalarını takip ederken, kendisinden beklenen işi özenle görme, işi zamanında ve tam olarak yerine getirme, müvekkilin menfaatlerine uygun davranma, müvekkile bilgi ve rapor verme yükümlülüklerini ihlal ettiğini, dava dilekçesinde ayrıntıları belirtilen dava ve takiplerden dolayı Bankanın hak kaybına uğramasına ve zararına sebebiyet verdiğini, Yönetim Kurulunun, 30.11.2005 tarihlinde, “avukatlık sözleşmesinin feshine ve Bankanın zararları nedeniyle 100.000,00 YTL tazminat talep edilmesine” karar vermesi üzerine sözleşmenin, 14.12.2005 tarihli ihtarla feshedildiğini, 100.000,00 TL banka zararının ise talep edilmesine rağmen ödenmediğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 100.000,00 TL tazminatın davalıdan tahsiline karar verilmesini istemiştir.
 
@@ -57,6 +61,8 @@ SONUÇ: 1. Bent gereğince davacı-karşı davalı Bankanın diğer temyiz itira
 
 ## Yargıtay 13. HD 2010/14434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774393600)
+
 Davacı, davalı ile ölünceye kadar bakma akdi sonucu oluşan tapu kaydının muvazaa nedeniyle iptali ve miras payları oranında kendi adlarına tescili için dava açmak üzere 21.06.2007 tarihli avukatlık ücret sözleşmesi imzaladıklarını, sözleşmeye göre ödemesi gereken 4.000 TL’nin, 11.07.2007 tarihinde ödeneceğinin kararlaştırılmasına rağmen ödemenin yapılmaması nedeniyle sözleşme gereğince sözleşme bedeli olan 15.000 TL’nin muaccel hale geldiğini ve davalının kendisini haksız olarak azlettiğini belirterek fazlaya ilişkin haklarını saklı tutarak 6.000 TL’nin dava tarihinden itibaren yasal faizi ile davalıdan tahsilini talep etmiştir.
 
 Davalı, davacı ile vekil olarak her halde 4.000 TL üzerinden,davanın kazanılması halinde 26.000 TL olmak üzere 30.000 TL üzerinden anlaştıklarını, bu bedelin sözleşmeyi imzalayan iki ... sahibi tarafından yarı yarıya ödeneceğinin kararlaştırıldığını, okuma yazma bilmediği için sözleşmenin bu şekilde yazıldığını düşünerek parmak izi ile onayladığını, daha sonra yakınlarına okuttuğunda kendisine söylendiği gibi yazılmadığını fark ederek davacıyı vekillikten azlettiğini, sözleşmenin usulüne uygun muhtar, ihtiyar heyeti ve iki tanık huzurunda onaylanmadığını, geçerli olmadığını belirterek davanın reddini dilemiştir.
@@ -71,6 +77,8 @@ SONUÇ:Yukarıda birinci bentte açıklanan nedenlerle davacının sair temyiz i
 
 ## Yargıtay 13. HD 2010/13831 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17105500)
+
 Davacı, davalının vekili olduğunu, aralarında ücret sözleşmesi düzenlendiğini, davalının dava ve icra dosyalanın takip ettiğini, sözleşmesinin davalı tarafından feshedildiğini, sözleşmenin Avukatlık Yasası'na aykırı olduğunu, Avukatlık Yasası ve asgari ücret sözleşmesine göre aylık ücretlerinden şimdilik 10.000,00 YTL istemiş, 25.12.2009 tarihli ıslah dilekçesi ile 33.520,63 TL'nin tahsiline karar verilmesini İstemiştir.
 
 Davalı, görev itiraz ve zamanaşımı definde bulunarak, ihtirazi kayıt koymadan kabul ettiği sözleşme gereğince ücretin ödendiğini, bunun dışında talepte bulunamayacağını savunarak davanın reddine karar verilmesini istemiştir.
@@ -83,6 +91,8 @@ Taraflar arasında düzenlenen sözleşme hizmet-hukuk müşavirliği niteliğin
 Sonuç: Yukarıda açıklanan nedenlerle temyiz edilen kararın davalı yararına (BOZULMASINA)
 
 ## Yargıtay 13. HD 2010/12681 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773080100)
 
 Davacı, 3.12.2002 tarihinde verilen vekaletnameyle davalı şirkete 6 yıldan fazla hukuki danışmanlık hizmeti verdiği gibi, 20’den fazla davasını da takip ettiğini, takip ettiği işlerle ilgili tüm yargılama harç ve masraflarını da kendisinin karşıladığını, ne var ki yaptığı giderler ve vekalet ücretlerinin ödenmediğini, davalı şirket yetkilisi ile yapılan görüşmede, vekalet ücretleri ile harç ve masraflar nedeniyle toplam 152.337,00 TL alacaklı olduğunun belirlendiğini, bu nedenle davalı şirketin alacaklısı olduğu İzmir 13.
 
@@ -107,6 +117,8 @@ SONUÇ: Temyiz edilen hükmün, 1. ve 2. bentlerde açıklanan nedenlerle temyiz
 
 ## Yargıtay 13. HD 2010/9493 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/773874800)
+
 Davacı, dava dışı ... Büyükşehir Belediye Başkanlığı'nın kamulaştırma davasında, davalıyı vekil olarak temsil ettiğini ancak emsal listesi sunulduktan sonra ihtarname ile haklı bir gerekçe olmadan azledildiğini, taraflar arasında kararlaştırılan ücretin "... Komisyonunun belirlediği kamulaştırma bedeli ile Mahkemce belirlenecek kamulaştırma bedeli arasındaki farkın %8 nisbetin de " olacağı konusunda sözlü anlaşma yaptıklarını, bu bedelin tahsili amacı ile girişilen icra takibine itiraz edildiğini ileri sürerek, itirazın iptali ile %40 icra inkar tazminatının tahsiline karar verilmesini istemiştir.
 
 Davalı, vekilin işine özen göstermemesi, kendisine dava hakkında bilgi vermemesi, ağır ithamlarda bulunulması nedeniyle güven ilişkisinin zedelendiği ve avukatın haklı nedenlerle azledildiğini, bu nedenle davacının ücret talep edemeyeceğini, azil olmasaydı davanın sonuçlanması neticesinde dava dilekçesinde belirtildiği gibi ... Komisyonunun belirlediği bedel ile mahkemce belirlenecek bedel arasındaki farkın %8 olarak ödenecek ücretin kararlaştırılmış olduğunu savunarak, davanın reddini dilemiştir.
@@ -122,6 +134,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalının tüm davacı
 
 ## Yargıtay 9. HD 2010/8864 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/639903200)
+
 Davacı, diğer güvenlik görevlisi ile birlikte dönüşümlü olarak günde 12’şer saat çalıştığını belirterek fazla çalışma ücreti alacağının hüküm altına alınmasını istemiştir.
 
 Davalı, işyerinde günde 8 saat çalışıldığını, fazla çalışmanın söz konusu olmadığını savunmuştur. Mahkemece bilirkişi raporuna dayanılarak alacağın davalı taraftan tahsiline karar verilmiştir.
@@ -136,6 +150,8 @@ SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA …
 
 ## Yargıtay 3. HD 2010/7759 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/966614100)
+
 Mahkemece, davanın kabulüne karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
 
 …
@@ -147,6 +163,8 @@ O halde; mahkemece karar tarihindeki Avukatlık Asgari Ücret Tarifesi hükümle
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 13. HD 2010/6763 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772094800)
 
 Davacı, davalının avukatları olduğunu, ... 8.İcra Müdürlüğünün 2006/7487 sayılı dosyasında vekalet ücretinden doğan alacağın tahsili için icra takibi yaptığını, ancak davalının muaccel bir alacağı olmadığını icra takibinde alacağın yasal dayanaklarının gösterilmediğini belirterek davalıya borçlu olmadığının tesbitini istemiştir.
 
@@ -170,6 +188,8 @@ SONUÇ:Yukarıda 1.bentte açıklanan nedenle davalı ve birleşen davada davac�
 
 ## Yargıtay 13. HD 2010/4503 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/770977900)
+
 Davacı, 10.3.1982 tarihli vekaletname ile, Küçükçekmece Kadastro Mahkemesinin 1990/35 E. sayılı davasına asli müdahil olarak katılan davalıyı vekil olarak temsil ettiğini, davalının talimatıyla davadan feragat ettiğini, anacak vekalet ücretinin ödenmediğini, davanın karşı tarafı olan Küçükçekmece Belediyesi ile davalı arasındaki Sulh sözleşmesi gereğince davalıya 520.000 YTL ödenmesinin kararlaştırıldığını, bu durumda 520.000 YTL'nin %25'i olan 130.000 YTL vekalet ücretinin ödenmesi gerektiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere 130.000 YTL vekalet ücretinin faiziyle birlikte tahsiline karar verilmesini istemiştir.
 
 Davalı, davacı ile aralarında yazılı ücret sözleşmesi bulunmadığı, %25 oranında vekalet ücreti talep edilemeyeceğini, ancak Kadastro davasının açıldığı tarihte yürürlükte bulunan Avukatlık Asgari Ücret Tarifesine göre ücret talep edilebileceğini savunarak, davanın reddini dilemiştir.
@@ -188,6 +208,8 @@ Mahkemece yürürlükteki Avukatlık Kanunu hükümlerine göre karar verilmişs
 SONUÇ: Yukarıda 1.bentte açıklanan nedenlerle davalının diğer karar düzeltme itirazlarının reddine, 2.bentte açıklanan nedenlerle, davalının karar düzeltme talebinin kabulü ile Dairemize ait 9.6.2009 tarihli 2009/6505 E. 2009/7890 K. sayılı ilamın kaldırılmasına …
 
 ## Yargıtay 13. HD 2010/3772 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/772432000)
 
 Davacı, avukat olduğunu, davalı şirketin 29.06.2007 tarihli vekaletnamesi ile 31.12.2007 tarihine kadar vekilliğini üstlendiğini, davalının talep ve talimatı doğrultusunda ... Asliye Hukuk Mahkemesinin 2007/151 D.... sayılı 25.12.2007 tarihli ve 2007/155 D ... sayılı 05.11.2007 tarihli ihtiyat-i tedbir kararlarını aldığını, bu kararları takiben 05.11.2007 tarihinde ... 18 Asliye Hukuk Mahkemesinin 2007/453 Esas ve 13.11.2007 tarihinde de ...
 

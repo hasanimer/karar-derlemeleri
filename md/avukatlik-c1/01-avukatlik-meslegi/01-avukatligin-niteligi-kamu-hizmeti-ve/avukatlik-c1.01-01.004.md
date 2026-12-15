@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2019/587 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/520432400)
+
 O halde mahkemece; 1136 Sayılı Avukatlık Kanunu'nun 38/1. maddesi gereğince borçlu adına vekil olarak Av. Volkan Ö.'a gönderilen satış ilanı tebliğ işlemi, usulsüz olduğundan şikâyetin kabulü ile ihalenin feshine karar verilmesi gerekirken, yazılı gerekçe ile hüküm tesisi isabetsiz olup kararın bu nedenle bozulması gerekirken, Dairemizce onandığı anlaşılmakla karar düzeltme isteminin kısmen kabulüne karar vermek gerekmiştir …
 
 …
@@ -28,6 +30,8 @@ O halde mahkemece; 1136 Sayılı Avukatlık Kanunu'nun 38/1. maddesi gereğince 
 ihalenin feshi isteminin kabulüne karar verilip verilmeyeceği noktasında toplanmaktadır. Yerel mahkemenin, borçlunun vekilini azletme imkanı mevcutken, bu haktan yararlanılmaması ve bu hususların ihalenin feshi davasına gerekçe yapılması karşısında borçlunun takip aşamaları itibari ile iyi niyetli davranmadığı ve satış sonrası bu duruma gerekçe yaparak fesih talebinde bulunulmasına iyi niyetli hareket olarak değerlendirilip değerlendirilmeyecegi, kendisinden beklenen objektif özeni göstermeyen borçlunun bu tutumunun hukuk düzeni tarafından korunmaması gerektiği kanatine varıldığı, vekilin borçlu hakkında takip başlatmış olması, vekâlet ilişkisini sona erdirmeyeceğinden ve vekil ile takip edilen işlerde vekile tebligat yapılması zorunluğu karşısında satış ilanının müdürlükçe vekile tebliğ edilmesi zorunlu olduğu, borçlunun ihale tarihinde satış mahallinde bulunduğu gerekçesiyle verdiği direnme kararı Tebligat Kanununun 39. madde hükmü gereği “ Bu kanun hükümlerine göre kendilerine tebliğ yapılması caiz olan kimselerin o davada hasım olarak alakaları varsa, muhatap namına kendilerine tebliğ yapılamaz” gerekçesiyle direnme kararının değişik gerekçe ile bozulmasına karar verilmiştir.
 
 ## Yargıtay HGK 2007/313 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16041800)
 
 Davalı, başka avukata vekalet verdiğini ve bu avukatın Yargıtay'daki duruşmaya katıldığını en geç davacının Yargıtay ilamının kendisine tebliği ile öğrendiğini, 29.12.2005 tarihli duruşmaya kadar uzun süre ses çıkarmayarak zımmen muvafakat ettiğini, daha sonra istifa etmekle ücret istemeye hakkı olmadığını, Yargıtay'dan bozularak gelen davanın halen derdest olup, muaccel olmayan bir alacak için açılan bu davanın reddini savunmuştur.
 
@@ -44,6 +48,8 @@ Mahkemece, davacının 1.139.708 YTL ücret alacağı olduğu ve taleple bağlı
 S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı H.U.M.K.nun 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 10. HD 2025/4936 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167621500)
 
 Davacı vekili asıl ve birleşen davalar dava dilekçelerinde özetle; davacının davalılar işyerinde Mayıs 2012'den Ocak 2015'e kadar şehirlerarası seferleri yapmak suretiyle yolcu otobüsü şoförü olarak oldukça ağır şartlar altında çalıştığı, davacının Ocak 2015 yılında davalı işyerindeki işinden ayrılmış olmasına rağmen sigorta çıkışının 26.06.2012 tarihinde yapıldığı, davacının haksız ve hukuka aykırı olarak yalnızca 1,5 ay gibi kısa bir süre sigortalı olarak gösterildiği, iş akdinin de işveren tarafından haklı bir sebep olmaksızın sona erdirildiği, davacının kısa yol olarak Ankara, Mersin, Adana gibi illere, uzun yol olarak da İstanbul gibi daha uzak mesafedeki illere yolcu taşımak suretiyle çalıştığı, seferden dönen davacının aynı günün akşamına ya da ertesi gün yeniden yola çıktığının olduğu, kısa yola gittiğinde sefer başı 60 TL, uzun yola gittiğinden sefer başı 120 TL harcırah aldığı, davacının sigortasının kayıtlarda 05.05.2012 - 26.06.2012 tarihleri arasında asgari ücret üzerinden gösterilmiş olmasına rağmen ücretinin asgari ücretin çok üstünde olduğu, sigorta girişinin davalılardan ... ...
 
@@ -63,6 +69,8 @@ Somut olayda davaya fer’i müdahil sıfatıyla katılan ... Kurumunun avukatı
 
 ## Yargıtay 3. HD 2024/1813 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1087037000)
+
 Davalılar vekili asıl davaya cevaplarında; davacı ile müvekkilleri arasında 01.03.2006 tarihli taşınmaz satış sözleşmesinin düzenlendiğini, ancak davacının ödemelerini gerçekleştirememesi ve kısa sürede temerrüde düşmesi nedeniyle karşılıklı olarak sözleşmenin feshedildiğini ve ayrıca iade borcunun miktarı ve vadesinin düzenlenen tutanak ile belirlenerek yazılı hale getirildiğini, davacının Bursa 1.
 
 …
@@ -70,6 +78,8 @@ Davalılar vekili asıl davaya cevaplarında; davacı ile müvekkilleri arasınd
 Avukatlık Kanunu’nun “Çekişmeli Hakları Edinme Yasağı” başlıklı 47 nci maddesi gereğince avukatın el koyduğu işlere ait çekişmeli hakları edinmesi veya bunların edinilmesine aracılık etmesi yasak olup bu düzenlemenin kamu düzenine ilişkin olduğu, bu madde ile avukatın üstlendiği hukuki yardımı kendi işi haline getirip çıkar sağlamaması, iş sahibine karşı tarafsız ve bağımsız bir şekilde vekalet görevini yerine getirmesinin amaçlandığı, o halde mahkemece asıl davada temlik alan ...’ın talebinin reddi ile sonucuna uygun bir karar verilmesi gerekirken yazılı şekilde karar verilmesinin usul ve yasaya aykırı olup bozmayı gerektirdiği, …
 
 ## Yargıtay 21. HD 2020/18 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/565464900)
 
 Davalılar davanın reddini talep etmiştir.
 
@@ -86,6 +96,8 @@ Davalılar davanın reddini talep etmiştir.
 SONUÇ: Yukarıda açıklanan nedenlerle; Ankara Bölge Adliye Mahkemesi 11. Hukuk Dairesi' nin 05/12/2018 tarih, 2018/1227 Esas,2018/2346 Karar sayılı kararının 6 numaralı bendindeki "Davacı kendini vekille temsil ettirdiğinden karar tarihinde yürürlükte bulunan A.A.Ü.T. gereği hesaplanan 2.180,00 TL vekalet ücretinin davalılardan alınarak davacıya verilmesine" rakam ve sözcükleri ile 9 numaralı bendinde yer alan " Davacı tarafından yatırılan istinaf karar harcının karar kesinleştiğinde ve talep halinde davacıya iadesine " rakam ve sözcüklerinin silinerek hükümden çıkartılmasına ve hükmün bu düzeltilmiş şekli ile ONANMASINA …
 
 ## Yargıtay 13. HD 2019/11484 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/566155200)
 
 Davacı, taraflar arasında 25/02/2010 tarihli simsarlık sözleşmesi imzalandığını, sözleşmeye göre davalıların sözleşmeye konu dava dışı 3. kişiye ait taşınmazda bulunan kiracıların tahliyesini, ardından kiraya verenlerle kira akdi kurulmasını taahhüt ettiğini, buna istinaden davalılara 03/03/2010 tarihinde 22.000,00 TL 23/03/2010 tarihinde 15.000,00 TL 24/03/2010 tarihinde 6.700,00 TL olmak üzere toplam 43.700,00 TL verdiğini, ancak mesleği avukatlık olan davalıların kötü niyetle hareket ettiğini, Avukatlık Kanunun 11. maddesine göre avukatların simsarlık yapamayacağını, bununla birlikte BK m.407 maddesine göre de tellalın tarafsız olması gerektiğini, ama davalıların esasında taşınmazı kiraya verenlerin avukatlığını yaptığını, tarafsız olamayacaklarını, bu nedenlerle söz konusu sözleşmenin geçersiz olduğunu, taşınmazın da bu zamana kadar tahliye edilmediğini, davalılara 20/08/2010 tarihli ihtarname keşide ederek ödediği paraların iadesini talep ettiğini, davalıların kayıtsız kalması üzerine ...
 
@@ -112,6 +124,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 12. HD 2014/28612 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/87743300)
+
 Kural olarak dava hakkı, o hakkın sahibi olan kimseye aittir. HMK'nın 71. maddesinde, dava açmaya ehil olan kişinin davasını bizzat yahut atayacağı vekil aracılığıyla ikame ve takip edeceği açıklanmıştır. Anılan hüküm uyarınca hak sahibi davayı bizzat açabileceği gibi vekil aracılığıyla da açabilir. 1136 sayılı Avukatlık Kanununu 35/1. maddesine göre, yargı yetkisini haciz bulunan organlar huzurunda gerçek ve tüzel kişilere ait hakları dava etmek ve savunmak, adli işlemleri takip etmek, bu işleme ait bütün evrakı düzenlemek, yalnız baroda yazılı avukatlara aittir.
 
 İcra hukukunda ileri sürülen itiraz ve şikayetler adli bir işlem olup, borçlunun vekil aracılığıyla itiraz etmek istemesi halinde, Avukatlık Kanunu'nun 35. maddesine göre yalnız baroda yazılı avukatlar aracılığıyla bu hakkını kullanması gerekmektedir.
@@ -121,6 +135,8 @@ Kural olarak dava hakkı, o hakkın sahibi olan kimseye aittir. HMK'nın 71. mad
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 13. HD 2014/23087 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103003900)
 
 Davacı avukat, davalı G.. A..’nin (GTİ), Türkiye Odalar ve Borsalar Birliği (TOBB) Tahkim Divanında görülmüş olan, P.. Ofisi…A.Ş. tarafından GTİ aleyhine açılan 2010/1 numaralı tahkim davasında, GTİ tarafından S..…A.Ş. aleyhine açılan 2010/2 numaralı tahkim davasında ve Setur…A.Ş. tarafından GTİ aleyhine açılan 2010/2 numaralı tahkim davasına ilişkin karşı davada, sahibi olduğu Çekinmez Hukuk Bürosundan avukatlık hizmeti aldığını, hukuk bürosu olarak, davalı şirketi tahkim davalarında başarı ile temsil ederek, söz konusu davaların GTİ lehine sonuçlanmasını sağladıklarını, taraflar arasında yazılı ücret sözleşmesi bulunmadığından, Avukatlık Kanununun (AK) 164.
 
@@ -138,6 +154,8 @@ SONUÇ : 1. bentte açıklanan nedenlerle, temyiz edilen hükmün BOZULMASINA �
 
 ## Yargıtay 12. HD 2014/16815 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85525600)
+
 Borçlunun ve alacaklının menfaatleri bir birine zıt olduğu için aynı avukata birlikte vekalet veremezler. 1136 Sayılı Avukatlık Kanunu'nun 38/1-b maddesi gereğince avukatın ikinci vekalet talebini reddetmesi gerekir, bu husus kamu düzenine ilişkin olduğu için mahkeme tarafından da re'sen nazara alınmalıdır.
 
 O halde mahkemece; 1136 Sayılı Avukatlık Kanunu'nun 38/1. Maddesi gereğince alacaklıya verilen sonraki tarihli vekaletname geçersiz sayılarak kendisini başka bir avukatla temsil ettirmek ister ise vekaletname sunmak üzere mehil verilmesi ve yargılamanın sürdürülerek sonucuna göre karar verilmesi gerekirken, geçersiz vekaletnameye dayanarak yargılama yapılması ve sonuca gidilmesi isabetsizdir.
@@ -145,6 +163,8 @@ O halde mahkemece; 1136 Sayılı Avukatlık Kanunu'nun 38/1. Maddesi gereğince 
 SONUÇ : A.. Ö..'ün temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 21. HD 2013/5841 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825036700)
 
 Davacı, kurum işleminin iptaline, borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -163,6 +183,8 @@ Mahkemece, davaya bakmaya ... İdare Mahkemesinin görevli olduğu gerekçesiyle
 b) Hüküm fıkrasına bir bent olarak "Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi gereğince 1.200,00 TL avukatlık ücretinin davacıdan alınarak davalı Kuruma ödenmesine," rakam ve sözcüklerinin eklenmesine ve hükmün bu düzeltilmiş şekli ile ONANMASINA …
 
 ## Yargıtay 21. HD 2007/18919 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/80162600)
 
 Davacı, eşinden dolayı hastalık, analık ve topluluk sigortası kapsamında kendisine sağlık karnesi verilmesine karar verilmesini istemiştir.
 
@@ -183,6 +205,8 @@ Somut olayda, davacının Çorum Barosu ile, Çorum SSK İl Müdürlüğü taraf
 Sonuç : Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## İstanbul BAM 17. HD 2026/518 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204347300)
 
 Davacı dava dilekçesi ile; ecrimisil alacağının tahsili için açtığı davada davalı şirketlerin isimlerini değiştirdiğini, sonuç olarak 2.240.999,03 TL ecrimisil alacağı bulunduğunu, bu alacağa dayalı olarak İstanbul 7. İcra Dairesi'nin ... Esas sayılı dosyasında başlattığı takipte hacizler sonuçsuz kalmış olup, borçluların acze düştüğünü, davalı gerçek kişilerin, pasif hale gelen ve faaliyet yürütmediği anlaşılan davalı şirketler üzerinden alacaklılardan mal kaçırdığını, konkordato komiser heyeti raporuna göre 145 gerçek ve tüzel kişi mağdur edildiğinden bir kısım alacaklıların ihtiyari dava arkadaşı olarak davaya dahil edilmeleri gerektiğini; İstanbul 31.
 
@@ -208,6 +232,8 @@ Açıklanan nedenler ile ilk derece mahkemesi kararında hukuka aykırılık gö
 
 ## Kayseri BAM 6. HD 2024/587 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003962400)
+
 Dava, vekalet ilişkisinden kaynaklanan alacak istemine ilişkindir.
 
 …
@@ -221,6 +247,8 @@ Hal böyle olunca, Vekil-Müvekkil arasında vekalete dayalı sözleşmesel bir 
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 30/11/2023 tarih ve 2023/1062 E. - 2023/1083 sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalıların istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2022/1618 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848725600)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Tüm dosya kapsamı ve delilllerin değerlendirilmesi sonucunda; tenfizi istenen yabancı mahkeme kararının verildiği ülke kanuna göre kesinleştiği, Türk kamu düzenine aykırı olmadığı, ilamın Türk mahkemelerinin münhasır yetkisine girmeyen bir konuda olduğu anlaşıldığından davanın kabulüne, Singapur'da verilen 12/05/2017 tarihli 064/2015 SIAC Hakem kararının tanınmasına ve Tenfizine karar vermek gerekmiş ve aşağıdaki şekilde hüküm kurulmuştur." gerekçesiyle, davanın kabulüne, Singapur Uluslararası Hakem Merkezinin 12/05/2017 tarihli ve 064/2015 nolu kararının tanınmasına ve tenfizine, karar verilmiştir.
 

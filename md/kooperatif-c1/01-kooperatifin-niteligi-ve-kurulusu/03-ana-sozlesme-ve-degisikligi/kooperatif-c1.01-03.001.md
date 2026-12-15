@@ -31,9 +31,13 @@ Daha sonra yürürlüğe giren Tarım Kredi Kooperatifleri ve Birlikleri Kanunun
 
 ## Danıştay Vergi Dava Daireleri Kurulu 2022/1244 E., 2024/476 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1069750900)
+
 Uyuşmazlığın çözümü davacının inşa ettiği yapıların 2464 sayılı Belediye Gelirleri Kanunu'nun ek 2. maddesinin (e) fıkrasında yer alan "kooperatifler eliyle, anasözleşmelerine uygun olarak yapılan sanayi ve küçük sanat siteleri ile esnaf çarşıları" hükmü ile aynı Kanun'un 80. maddesinin son fıkrasında yer verilen "Organize Sanayi Bölgeleri ile Sanayi ve Küçük Sanat Sitelerinde yapılan Yapı ve Tesisler Bina İnşaat Harcı ve Yapı Kullanma İzni Harcından müstesnadır" hükmü kapsamında değerlendirilip değerlendirilemeyeceğine bağlıdır.
 
 ## Danıştay 4. D. 2023/10986 E., 2023/5128 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021656800)
 
 Tarımsal Amaçlı Kooperatiflere Kullandırılacak Kredilere İlişkin Yönetmeliğin Kredinin Durdurulması ve Geri Alınması başlıklı 14. maddesinde; "Genel Müdürlükçe veya İl Müdürlüğünce yapılan kontrollerde, mahalline aktarılan kredi ve öz kaynak blokesinin maksada uygun ve zamanında kullanılmadığı, proje uygulamalarının ve kooperatif işlemlerinin bu Yönetmelikte yer alan esaslara, ilgili kanunlar ve anasözleşme hükümlerine ve mevzuata aykırı olduğu görülürse, kooperatife durumunun en çok 45 gün içinde düzeltilmesi için yazılı uyarı yapılır. Uyarının gereğini yerine getirmeyen kooperatife tanınan sürenin sonunda, yapılmakta olan krediler durdurulur ve uyarı tarihinden itibaren kooperatif veya ortaklara ait toplam borç (anapara + faiz ) o gün cari olan "3095 sayılı Kanuni Faiz ve Temerrüt Faizine İlişkin Kanun" hükmüne göre belirlenecek faizle tahsil edilerek Bakanlık Merkez Saymanlığının T.C. Ziraat Bankası Merkez Şubesindeki hesabına aktarılır." hükmüne yer verilmiştir.
 
@@ -45,6 +49,8 @@ Temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve
 
 ## Danıştay Vergi Dava Daireleri Kurulu 2023/5 E., 2023/7 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015390300)
+
 Davacı, maliki olduğu binanın ... Özel Organize Sanayi Bölgesinde ve Sanayi Sitesi içinde bulunduğunu iddia ettiğinden uyuşmazlığın çözümü için davacı şirkete ait binanın iddia edilen yerlerin içinde bulunup bulunmadığının ayrı ayrı değerlendirilmesi gerekmektedir.
 
 …
@@ -53,12 +59,16 @@ Ancak 15/03/2019 tarih ve 30715 sayılı Resmî Gazete'de yayımlanan Yerleşim 
 
 ## Danıştay 10. D. 2020/6435 E., 2021/2650 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/675845900)
+
 Sınırlı Sorumlu Sakarya Oto Galericileri Toplu İşyeri Yapı Kooperatifi Ana Sözleşmesi'nin "Amaç ve Faaliyet Konuları" başlıklı 6. maddesinde; kooperatifin amacının ortaklarının işyeri ihtiyaçlarını karşılamak olduğu, bu amaçla kooperatifin arsa ve arazi satın alacağı ve birleştireceği, imar planına uygun biçimde böldürerek alt-yapı, plan, proje ve maliyet hesapları hazırlayacağı ve ortaklarına toplu işyeri yaptıracağı, yaptırılan işyerlerinin mülkiyetini ana sözleşmede yazılı esaslara göre ortaklarına aktaracağı, ortaklarının sosyal, kültürel ve ekonomik ihtiyaçlarını karşılamak üzere gerekli tesisleri kuracağı, bunları ortaklarına aktarabileceği, bu hususları sağlamak üzere, ilgili kurum ve kuruluşlarla ortak çalışmalarda bulunabileceği, gayrimenkul ve menkulleri iktisap edeceği, kiralayacağı, kiraya vereceği, satacağı ve benzer, tasarruflarda bulunacağı, ayni haklar tesis edeceği, kooperatifin kredi ihtiyacının karşılanması amacıyla ilgili finansman kuruluşlarına başvuruda bulunacağı, borçlanacağı, açılan kredinin zamanında ve amacına uygun kullanılmasını sağlayıcı tedbirler alacağı, Toplu İşyeri Yapı Kooperatifleri üst kuruluşlarına katılacağı, gerektiğinde ortaklar ve personel
 için yardım fonları oluşturacağı, konusu ile ilgili eğitim, yayın, araştırma ve benzeri faaliyetlerde bulunacağı belirtilmiştir.
 
 Yukarıda alıntısı yapılan yasal düzenlemeler ve açıklamalar ışığında, kooperatiflerin ortaklarının belirli ekonomik menfaatlerini ve özellikle meslek veya geçimlerine ait ihtiyaçlarını işgücü ve parasal katkılarıyla karşılıklı yardım, dayanışma ve kefalet suretiyle sağlayıp korumak maksadıyla ve ana sözleşmelerinde yer alan amaç doğrultusunda bu amaca aykırı olmamak kaydıyla faaliyette bulunabilecekleri açıktır.
 
 ## Danıştay 13. D. 2018/1334 E., 2019/3521 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586004900)
 
 Esasa ilişkin olarak, ihale komisyonunca davacı kooperatif tarafından teslim edilen belgeler içerisinde 1163 sayılı Kooperatifler Kanunu'nun 42. maddesi ve Kooperatif Ana Sözleşmesi uyarınca taşınmazların satın alınması için genel kurul tarafından yetki verilmediğinin tespit edildiği, ihale komisyonu tarafından genel kurul tutanağının davacı kooperatif tarafından sehven dosyaya konulmamış olabileceğinin düşünüldüğü, eksikliğin ivedi olarak giderilmesinin istenildiği, davacı kooperatif tarafından faks ile gönderilen genel kurul tutanağında dilek ve temenniler kısmında satın alma ibaresi bulunduğu, ancak yetki limitine dair bir ibarenin bulunmadığı, ihale komisyonunun kooperatif tarafından gönderilen genel kurul tutanağından tatmin olmaması üzerine söz konusu genel kurul ile ilgili olarak ticaret sicilinde kayıtlı tutanağın talep edildiği, ticaret sicili tarafından gönderilen söz konusu genel kurul karar tutanağı ile davacı kooperatif tarafından idareye sunulan karar tutanağının birbirini tutmadığı, davacı kooperatif tarafından sunulan tutanağın o anda düzenlenerek ihale komisyonuna intikal ettirildiği kanısına varıldığı, ihale komisyonunca davacı kooperatifin ihale dışı
 bırakılmasına ilişkin karar alındığı, sonradan tamamlanıp tamamlanmayacağı belli olmayan önemli bir evrakın yokluğunun görmezden gelinemeyeceği, dava konusu işlemde hukuka aykırılık bulunmadığı savunulmaktadır.
@@ -69,6 +79,8 @@ Dava konusu işlemlerin İPTALİNE …
 
 ## Danıştay 3. D. 2004/2182 E., 2005/320 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17873700)
+
 Bilindiği gibi bağışlama, bir kimsenin bir başka kimseye tek yanlı irade açıklamasıyla maliki olduğu bir şeyin mülkiyetini devretmesidir. Kooperatif ortaklarının hangi nedenle olursa olsun ortağı bulunduğu kooperatife bir miktar para bağışlaması, gerek bu işlemin ortakların tek yanlı irade açıklamasıyla yapılması ve gerekse böyle bir bağışlama yapmaya ortakların hukuken zorlanamaması nedeniyle, davacı kooperatife ortaklarca para bağışlanmasının ortaklık statüsüne dayanan bir işlem kabul edilemeyeceği açıktır. Bu nedenle ortaklarca kooperatife bağışlanan paralar, kooperatifin mevcudunu, dolayısıyla özsermayesini yükselten ve kurum kazancının bir parçasını oluşturan değerlerdir.
 
 Vergilendirme döneminde kurumlar vergisi beyannamesini veren ve bu vergiden muafiyet için Kurumlar Vergisi Kanununun 7'nci maddesinin 16'ncı bendindeki koşulları taşımadığı vergi mahkemesince de saptanan davacı kooperatifin, ortaklarından kalkış ücreti aldığı yazıhanelerinden elde ettiği kazancın yazıhane işletmeciliğinden doğan hasılatı olduğu ve yine ortaklarından, istisna hükümleri kapsamında değerlendirilemeyecek olup ortaklık statüsü dışında elde ettiği bağış gelirlerinin de bu hasılatın bir parçasını oluşturduğu göz ardı edilerek, ana sözleşmesinde değişik adlar altında gider karşılıklarını ortaklarından isteyebileceği kuralının yer almasına dayanılarak, bu gelirlerin aidatlardan farklı olmadığı ve vergilendirilemeyeceği yaklaşımıyla verilen karar hukuka uygun düşmediğinden, yapılan vergilendirmenin matrahına ilişkin iddialar incelendikten sonra yeniden karar verilmek üzere vergi mahkemesi kararının bozulması gerekmiştir.
@@ -77,6 +89,8 @@ Açıklanan nedenlerle temyiz isteminin kabulü ile ... Vergi Mahkemesinin … g
 
 ## Danıştay 4. D. 1988/2479 E., 1989/1682 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18034100)
+
 2362 sayılı Kanunla değiştirilen 5422 sayılı Kurumlar Vergisi Kanununu muaflıkları düzenleyen 7.maddesinin 16 numaralı bendinde, esas mukavelelerinde sermaye üzerinden kazanç dağıtılmaması, idare meclisi başkan ve üyelerine kazanç üzerinden hisse verilmemesi, ihtiyat akçelerinin ortaklara dağıtılmaması ve münhasıran ortaklar ile iş görülmesine dair hükümler bulunması şartı ile kooperatiflerin kurumlar vergisinden muaf olacakları, esas mukavelelerinde bu şartlar mevcut olmakla birlikte fiilen bu kayıt ve şartlara uymayan kooperatiflerin muafiyetten yararlanamıyacakları hükmü yer almıştır.
 
 Dosya içerisinde yer alan Kooperatifler ana sözleşmesi ile inceleme raporunun tetkikinden, Kurumlar Vergisi Kanununun sözünü ettiğimiz maddesi ile ana sözleşmede behamahal yazılı olması şartını aradığı hükümlerin yer almadığı, ayrıca ortak dışı muamelelerden elde edilen kazancın dağıtılmıyacağı yolunda bir hükme yer verilerek, kooperatifin ortak dışı muamelelerde bulunmasına imkan sağlanmak istendiği anlaşılmaktadır. Bu durum ise, Kanun koyucunun kooperatiflerin ortak dışı işlemlerde bulunmalarını engellemek maksadıyla sevkettiği, münhasıran ortaklarla iş görülmesi gerektiği hükmüne aykırıdır. Bunun dışında Ana sözleşmeden yer alan hükümler ve 1985 takvim yılına ilişkin işlemlerinden kooperatifin sermaye payı üzerinden, İdare meclisi üyelerine pay verildiği de anlaşılmaktadır. Tüm bu hususlar nazara alındığında Kurumlar Vergisi Kanununun değişik 7/16.maddesinde öngörülen koşullara uymadığı anlaşılan, kooperatifin, muafiyetten yararlandırılmıyarak vergilendirilmesinde yasalara aykırı bir husus yoktur.
@@ -84,6 +98,8 @@ Dosya içerisinde yer alan Kooperatifler ana sözleşmesi ile inceleme raporunun
 Açıklanan nedenlerle davanın reddine karar verildi.
 
 ## Yargıtay HGK 2020/724 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/638157300)
 
 4\.
 
@@ -100,6 +116,8 @@ Yine açık kapı ilkesi gereği ortak sıfatını kazanan herkesin kooperatifte
 Davacı vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASINA …
 
 ## Yargıtay HGK 2017/1555 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/386552200)
 
 Davalı vekili, davanın reddini istemiştir.
 
@@ -124,6 +142,8 @@ Bu nedenle, mahkemece dava şartı yokluğu nedeniyle davanın reddine dair veri
 
 ## Yargıtay HGK 2008/253 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76690500)
+
 Davacı/borçlu kooperatif, özel şahıslardan elden borçlanmaya olanak sağlayan herhangi bir genel kurul veya yönetim kurulu kararı olmadığı ve kooperatif ana sözleşmesinde de hüküm bulunmadığı halde kooperatif eski yönetiminin davaya konu iki adet bonoyu tanzimle davalıya verdiklerini; kooperatif eski yöneticileri hakkında bu tür usulsüz işlemler nedeniyle ceza davası açıldığını; herhangi bir yetkiye dayanmaksızın düzenlenen bu kambiyo senetlerinden dolayı kooperatifin sorumlu olamayacağını; bu borcun kooperatif defterlerine de kaydedilmediğini; davalıdan herhangi bir mal veya hizmet de alınmadığını, ifadeyle, icra takibine konu iki adet bono nedeniyle borçlu olunmadığının tespitini, istemiştir.
 
 Davalı/alacaklı vekili, kooperatifin inşaat yapımı sırasında nakit sıkıntısına düşmesi üzerine müvekkilinden borç para istenip, verilen para borcu karşılığında da davaya konu senetlerin düzenlendiğini, ifadeyle davanın reddini savunmuştur.
@@ -139,6 +159,8 @@ Bonolar kooperatifi temsile yetkili eski yöneticilere ait çift imzayı içerme
 SONUÇ: Davacı/borçlu vekilinin karar düzeltme isteminin kabulü ile Yargıtay Hukuk Genel Kurulu’ndan çıkan 12.12.2007 gün, 2007/19-918 Esas, 2007/ 960 Karar sayılı bozma ilamının kaldırılarak, Mersin Asliye 1.Ticaret Mahkemesinden verilen 09.03.2007 gün ve 2007/2-90 sayılı direnme kararının yukarıda açıklanan gerekçelerle ONANMASINA …
 
 ## Yargıtay HGK 2006/666 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77083200)
 
 Davalı vekili, karar ve işlemlerin tasfiye amacı kapsamında tasfiye kurulunun yetkisinde olduğunu savunmuştur.
 
@@ -159,6 +181,8 @@ Kooperatiflerde kanun ve ana sözleşme hükümleri ile münhasıran genel kurul
 S O N U Ç : Davalı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında ve yukarıda gösterilen nedenlerden dolayı HUMK.nun 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2006/609 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77038000)
 
 Davalı vekili, kooperatif merkezinin Silivri olması nedeniyle mahkemenin yetkisiz olduğunu, davanın 3 aylık hak düşürücü süre içerisinde açılmadığını, tebligatların usulüne uygun tebliğ olunduğunu, ihraç kararlarının hukuka uygun olduğunu savunarak, davanın reddini istemiştir.
 
@@ -218,6 +242,8 @@ O halde, mahkemece, zamanaşımı def’inin reddine karar verilerek, tarafları
 
 ## Yargıtay 6. HD 2025/178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123425200)
+
 İlk Derece Mahkemesince; kooperatif üyeliğinden ihraç kararının iptali davasında, Kooperatif Ana Sözleşmesi'nin 10/5. maddesinde ''Kooperatifin amacına uygun motorlu araç bulunmak'' şeklinde yer alan üyelik şartlarından birine ilişkin bu koşulun, aracın maliki olma koşulunu içermediği, araç kiralama yolu ile de bu koşulun gerçekleşebileceği, tüm bu hususlarla birlikte ortaklık şartlarının mevcut olmaması halinde yukarıda açıklanan ilke ve uygulamalar çerçevesinde buna ilişkin eksiklik veya yetersizlikler belirtilerek uygun süre içeren ihtar çekilip davacılara ortaklık şartlarını tamamlamaları yönünde imkan tanınması gerekirken yönetim kurulu kararı ile davacıların doğrudan ihraçlarına karar verilmiş olmasının TMK'nın 2. maddesindeki dürüstlük kuralına aykırılık teşkil ettiği gerekçesiyle, davanın kabulüne, davalı Kooperatif'in üyelikten ihraca ilişkin 30/11/2016 tarihli yönetim kurulu kararının davacılar yönünden iptaline karar verilmiştir.
 
 …
@@ -227,6 +253,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 SONUÇ: Yukarıda açıklanan nedenlerle Bursa Bölge Adliye Mahkemesi 5. Hukuk Dairesi kararına ilişkin davalı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2024/5231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123515600)
 
 Davacı vekili, müvekkilinin davalı kooperatifin ortağı olduğunu, kooperatifin 2018 hesap yılı Olağan Genel Kurulunun 04.05.2019 tarihinde yapıldığını, gündemin 8. maddesinin yönetim ve denetim kurulu üyelerinin seçimine ilişkin olduğunu, kooperatifin 3944 ortağı olup, 412 ortağın asaleten, 992 ortağın vekaleten olmak üzere toplam 1404 ortağın hazirun listesini imzaladığını, 8. maddenin görüşülmesi sırasında toplantı nisabının tespit edilmediğini, beyaz liste ile seçime giren yönetim ve denetim kurulu asil ve yedek üyelerinin 335 oy, yeşil liste ile seçime giren yönetim ve denetim kurulu asil ve yedek üyelerinin ise 281 oy aldığını, buna göre toplam 661 ortağın katılımı ile oylama yapıldığını, ancak ana sözleşmenin 33. maddesi uyarınca kooperatifin 3944 ortağın en az 1/4'ü olan 986 ortağın şahsen veya temsilen seçim sırasında hazır bulunması gerekirken, bu toplantı nisabına ulaşılamadığını, ayrıca 986 ortağın yarısından bir fazlası olan 494 kabul oyu ile karar alınması gerekirken karar nisabına da ulaşılamadığını, bu nedenle genel kurulun yönetim ve denetim kurulu üyelerinin seçimine dair kararının mutlak butlanla batıl olduğunu, ayrıca Bakırköy 6.
 

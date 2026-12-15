@@ -44,6 +44,8 @@ eski tapu (zabıt) kayıtları olan taşınmazlar olup olmadıklarının, dava k
 
 ## Yargıtay HGK 2025/510 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174666100)
+
 Davalı ...
 
 …
@@ -55,6 +57,8 @@ Kadastro Kanunu’nun Geçici 8. maddesinde ise öncesi tespit harici bırakıla
 Asıl ve birleşen davanın davacılar vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay HGK 2025/481 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163901900)
 
 Davacı vekili dava dilekçesinde; tapuda fındık bahçesi vasfıyla davalı adına kayıtlı bulunan Düzce ili Akçakoca ilçesi Sarıyayla Köyü 103 ada 42 parsel sayılı taşınmazın kesinleşmiş orman sınırları dışında kalmasına rağmen evveliyatı itibarıyla orman sayılan yerlerden olduğunu, eski tarihli memleket haritasında orman olarak gözüktüğünü, zilyetlik ile kazanılmasının mümkün olmadığını ileri sürerek dava konusu taşınmazın tapu kaydının iptali ile orman vasfıyla Hazine adına tesciline karar verilmesini istemiştir.
 
@@ -73,6 +77,8 @@ Davacı ... vekilinin temyiz itirazlarının kabulü ile direnme kararının Öz
 
 ## Yargıtay HGK 2025/470 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163866600)
+
 Davacı vekili dava dilekçesinde; tapuda fındık bahçesi vasfıyla davalı adına kayıtlı bulunan Düzce ili Akçakoca ilçesi Kurugöl Köyü 107 ada 8 parsel sayılı taşınmazın kesinleşmiş orman sınırları dışında kalmasına rağmen evveliyatı itibarıyla orman sayılan yerlerden olduğunu, eski tarihli memleket haritasında orman olarak gözüktüğünü, zilyetlik ile kazanılmasının mümkün olmadığını ileri sürerek dava konusu taşınmazın tapu kaydının iptali ile orman vasfıyla Hazine adına tesciline karar verilmesini istemiştir.
 
 …
@@ -88,6 +94,8 @@ Bölge Adliye Mahkemesi kararında, emsal olarak gösterilen Yargıtay (Kapatıl
 Davacı Hazine vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Kanun’un 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2024/285 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044975100)
 
 Davacılar vekili; Çaycuma ilçesi, Dereköseler Köyü, 146 ada 2 ve 4 parsel sayılı taşınmazlara ait kadastro tespitinin hatalı ve yolsuz tescil niteliği taşıdığını, 4 parsel sayılı taşınmazda murisleri ..., ... ve ... eşit olarak hak sahibiyken murislerinden kendilerine intikal ettiğini, muristen kalan bir kısım yerlerini öncesinde taksim ettiklerini ancak dava konusu 146 ada 4 parsel sayılı taşınmazın taksim dışı bırakıldığını, taşınmazdaki zilyetliklerinin nizasız ve fasılasız yüz yılı aşkın süredir devam ettiğini, 146 ada 2 parsel sayılı taşınmazın da taksimde ... ve ...'a eşit olarak bırakıldığını, ancak zeminde fiilen yol olarak kullanılan alanın davalının taşınmazı içinde tapuya kayıt ve tescil edildiğini ileri sürerek 4 parsel sayılı taşınmazın tapusunun iptali ile altı hisse kabul edilerek üç hissesinin davacı ... adına, bir hissesinin davacı ... adına, bir hissesinin ... adına, bir hissesinin de ... adına tapuya kayıt ve tesciline karar verilmesini;
 2 parsel sayılı taşınmazda ise arz üzerinde gösterilecek bölümün ayrılarak tapu kaydının iptali ile iptal edilen kısmın iki hisse kabul edilerek eşit olarak davacı ... ile davalı ... adlarına yol vasfı ile kayıt ve tesciline karar verilmesini talep etmiştir.
@@ -108,6 +116,8 @@ Davalı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2022/1889 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870371800)
+
 Davacı ... vekili ... Asliye Hukuk Mahkemesine sunduğu 25.07.2003 havale tarihli dava dilekçesinde; ... ilçesi ... köyü ... mevkiinde bulunan ve doğusu:..., batısı:yol, güneyi:...... kuzeyi:yol ile çevrili dava konusu yaklaşık 600 m2 yüzölçümündeki taşınmazı uzun bir zamandan beri atalarından tevarüsen (miras kalma) malik sıfatıyla aralıksız ve çekişmesiz şekilde zilyedinde bulunduran .........’dan 06.11.1996 tarihinde müvekkilinin satın aldığını, taşınmazın müvekkili adına tesciline hukukî ve fiili bir engelin bulunmadığını ileri sürerek taşınmazın müvekkili adına tesciline karar verilmesini istemiştir.
 
 …
@@ -124,6 +134,8 @@ Birleştirilen davada davacılar ... ve arkadaşları vekili ile davalı ... İd
 
 ## Yargıtay HGK 2022/1779 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870283500)
+
 Davacı ... İdaresi vekili ...
 
 …
@@ -135,6 +147,8 @@ Mahkemece, davacı gerçek kişilerin tapu kayıtlarının zilyetleri yararına 
 Kabule göre de; 3402 sayılı Kanuna göre yapılan kadastro çalışmalarında dolu pafta usulüne göre çalışma yapıldığı, orman niteliğiyle tescil harici bırakılan bölüme ilişkin tutanak düzenlenip düzenlenmediği veya kesinleşen orman tahdidi içinde kaldığından 3402 sayılı Kanunun 22/son maddesine göre işlem yapılıp yapılmadığı araştırılmadan ve 3402 sayılı Kanunun 22/son maddesi uyarınca işlem yapıldığı takdirde mahkemenin görevsiz olduğu gözetilmedin karar verilmesi usûl ve kanuna aykırıdır.’’ gerekçesiyle hükmün bozulmasına karar verilmiştir.
 
 ## Yargıtay HGK 2022/1670 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860574300)
 
 Davacı vekili dava dilekçesinde; ... ilçesi ... beldesi ... Mahallesi ... mevkii sınırları içerisinde bulunan 305 ada 1 parsel sayılı taşınmazın davalılar adına tapuya tescil edildiğini, dava konusu parsel üzerinde 4999 sayılı Kanun’un 4. maddesi ile eklenen 6831 sayılı Orman Kanunu’nun 9/son maddesi uyarınca düzeltme işlemi yapıldığını, yapılan işleme itiraz edilmesi üzerine ...
 
@@ -152,6 +166,8 @@ Davacı ... Müdürlüğüne İzafeten Orman İşletme Müdürlüğü vekilinin 
 
 ## Yargıtay HGK 2022/1632 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/870199100)
+
 Davacılar ... ve arkadaşları vekili ...
 
 …
@@ -163,6 +179,8 @@ Davacılar ... ve arkadaşları vekili ...
 2- 231 ada 29 parsel sayılı taşınmaz yönünden; birleştirilen davada davacılar ... ve arkadaşları vekili ile davalı Hazine vekilinin temyiz itirazlarının yukarıda (§28) açıklanan nedenle kabulü ile direnme kararının değişik gerekçe ve nedenlerden dolayı 6217 sayılı Kanun’un 30. maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen Geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2022/784 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/792557300)
 
 Davacı ... İdaresi Temsilcisi dava dilekçesinde; davaya konu taşınmazın bulunduğu bölgede 3402 sayılı Kadastro Kanunu'nun 5304 sayılı Kanun'la değişik 4. maddesi gereğince yapılan kadastro çalışmaları sırasında 101 ada 1 numaralı orman parselinin O.S.
 
@@ -184,6 +202,8 @@ Direnme kararının yukarıda gösterilen nedenlerden dolayı, HMK’nın geçic
 
 ## Yargıtay HGK 2021/1253 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715949000)
+
 Davalı ...
 
 …
@@ -195,6 +215,8 @@ Her ne kadar 1941 yılında yapılan orman tahdit çalışmalarında dava konusu
 Davalı ... İdaresi vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerle 6100 sayılı Hukuk Muhakemeleri Kanunu’nun geçici 3. maddesi uyarınca uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2021/432 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686438700)
 
 Davacı vekili dava dilekçesinde; ... ili, Merkez ilçe, ... Köyü'nde 6831 sayılı Orman Kanun'u uyarınca yapılan orman kadastro çalışmalarının 22.03.2014 tarihinde kesinleştiğini, bu çalışmalarda davalı adına kayıtlı 4376 parsel sayılı taşınmazın ekli haritada gösterilen 531,12 m2'lik kısmının orman olarak tespit edildiğini, dava konusu yerin rızaen ormana devri için davalıya tebligat gönderildiğini ancak sonuç alınamadığını, Anayasa'nın 169. maddesi gereğince ormanların özel mülkiyete konu olamayacağını ileri sürerek 4376 parsel sayılı taşınmazın ekli haritada gösterilen 531,12 m2'lik kısmının tapu kaydının iptaline orman vasfı ile Hazine adına tespit ve tesciline karar verilmesini istemiştir.
 
@@ -213,6 +235,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2020/89 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579533700)
+
 Orman Kanunu dışında 10.10.1987 tarihinde yürürlüğe giren 3402 sayılı Kadastro Kanunu’nunda da orman kadastrosu ile ilgili düzenleme getirilmiştir. 3402 sayılı Kanun’un 4/3. maddesi; " Çalışma alanında orman bulunması ve 6831 sayılı Orman Kanununa göre orman kadastrosuna başlanılmamış olması halinde, orman kadastrosu ve bu ormanların içinde ve bitişiğinde her çeşit taşınmaz malların ormanlarla müşterek sınırlarının tayini ve tespiti kadastro ekibi tarafından yapılır. Ancak, bu çalışmalarda kadastro ekibine, Orman Genel Müdürlüğü taşra teşkilâtınca görevlendirilecek en az bir orman yüksek mühendisi veya orman mühendisi ile tarım müdürlüklerince görevlendirilecek bir ziraat yüksek mühendisi veya ziraat mühendisinin bildirimden itibaren yedi gün içerisinde iştirak ettirilmesi zorunludur. Bu çalışmalara muhtar ve bilirkişilerin katılmaması halinde çalışmalar re’sen devam ettirilir.”, 5. fıkra ise "Çalışma alanındaki ormanların bu ekipçe sınırlandırılma ve tesbitleri yapılarak otuz günlük kısmî ilâna alınır. Bu alanlarda orman kadastrosu yapılmış sayılır" şeklindedir.
 
 …
@@ -220,6 +244,8 @@ Orman Kanunu dışında 10.10.1987 tarihinde yürürlüğe giren 3402 sayılı K
 Davalılar Orman İdaresi vekili ve Hazine temsilcisi temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu'nun geçici 3. maddesine göre uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun 429. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2015/1276 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/328490300)
 
 Mahkemece bozma ilamına uyulmasına rağmen gerekleri yerine getirilmemiştir. Mahkemenin Dairenin 13/02/2008 tarihli bozma ilamına konu olan kararında çekişmeli taşınmazın bilirkişi krokisinde (A), (B) ve (C) harfleri ile gösterilen toplam 2195m2lik bölümünün orman sayılan yerlerden olduğuna karar verilmiş ve bu bölümle ilgili olarak davalı gerçek kişinin temyizinin bulunmaması nedeniyle bu bölümlere yönelik karar kesinleşmiştir.
 
@@ -241,6 +267,8 @@ S O N U Ç : Davacı vekilinin temyiz itirazlarının kabulü ile, direnme karar
 
 ## Yargıtay HGK 2014/123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84050700)
+
 Mahkemece; bilirkişi raporuna ekli krokide (A) işaretli 8994,43 m2 yüzölçümlü kısmın kültür arazisi olduğu ve davacı yararına kazandırıcı zamanaşımı zilyetliği yoluyla taşınmaz edinme koşullarının oluştuğu gerekçesiyle davanın kabulüne karar verilmişse de, incelenen dosya kapsamına, yapılan keşif ve alınan bilirkişi raporuna göre mahkemenin değerlendirmesi yerinde değildir.
 
 …
@@ -249,6 +277,8 @@ Yukarıda belirtilen yasaların getirdiği bu yeni düzenlemeler ışığında s
 yerine geri çevrilmekle yeniden yapılan yargılama sonunda; mahkemece önceki kararda direnilmiştir.
 
 ## Yargıtay HGK 2014/88 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84017700)
 
 Mahkemece, taşınmaz orman sayılan yerlerden olduğundan ve 6831 sayılı Yasanın 11. maddesi gereğince zilyetliğe dayanılarak 10 yıllık süre içinde dava açılamayacağından davanın reddine karar verilmiş ise de, 3402 sayılı Kadastro Kanununda ve diğer kanunlarda 3402 sayılı Kanunun 4. maddesine göre yapılacak kadastro tespitlerinde zilyetliğe ve vergi kaydına dayalı olarak açılan davaların 30 günlük askı ilan süresi ile sınırlı olduğuna ve 10 yıllık hak düşürücü süre içinde dava açılmasının olanaklı olmadığına ilişkin açık bir hüküm bulunmamaktadır.
 
@@ -263,6 +293,8 @@ Tesbit işlemi hangi kanuna göre yapılıp kesinleşmişse iptalinde de aynı k
 Davacılar H.. T.. ve İ.. T..’ın temyiz itirazlarının kabulü ile,direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6217 sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429. Maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2013/1629 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77368000)
 
 Mahkemece, davanın kesin hüküm nedeniyle reddine karar verilmiş ise de, mahkemenin bu kabulü dosya içeriğine ve yasa hükümlerine uygun düşmemektedir. Şöyle ki; Akhisar Asliye Hukuk Mahkemesinin 30.03.2010 tarih ve 2008/128-142 sayılı dosyasında davacı Orman Yönetimi çekişmeli 2090 sayılı parselin orman sayılan yer olduğu iddiasıyla dava açmıştır.
 

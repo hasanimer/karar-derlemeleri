@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2021/1438 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711564500)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece, hükme esas alınan bilirkişi raporu doğrultusunda; davacının müflis masasına ... Kayıt numarası ile yaptırdığı devir edilen bankalardan 274.505,48.TL'lik alacak kaydı talebinin 246.965,03.TL'lik kısmının rüçhanlı ve 610.TL'lik kısmının da adi alacak olmak üzere 247.575,03.TL olarak masaya kaydının uygun olacağı yönünde ki tespitlerin mahkemece yerinde görüldüğü gerekçesi ile davacı tarafın davasının KISMEN KABULÜ ile; davacının 247.575,03 TL alacağının davalı müflisin iflas masasına kayıt ve kabulüne, fazlaya ilişkin talebin reddine karar verilmiştir.
 
 …
@@ -40,6 +42,8 @@ H Ü K Ü M: Yukarıda açıklanan gerekçelerle; 1-Davacının istinaf başvuru
 
 ## İstanbul BAM 43. HD 2021/1436 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704980100) ⚠ Bedesten künyesindeki karar tarihi (26.11.2021) metindeki hüküm tarihiyle (25.11.2021) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Dava, genel kredi sözleşmesinden kaynaklı teminat mektubu komisyon alacağın tahsili ve meri teminat mektup bedelinin deposu istemli başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -56,6 +60,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: A-Davalı vekilinin istinaf başvurusu
 
 ## Kayseri BAM 6. HD 2021/1347 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680174200)
+
 Davalı vekili tarafından sunulan cevap dilekçesinde özetle; davacı tarafın dava dilekçesinde ileri sürmüş oldukları hususlarının kabulünün mümkün olmadığı, davacı bankanın muaccel hale gelen borçlar için müvekkillerine Sivas ...Noterliği’nin 02/04/2019 tarih ve ... ile 04/04/2019 tarih ve ... yevmiye nolu ihtarnameleri gönderdiğini, bu ihtarnamelere cevaben ve itirazlarını içeren Sivas ... Noterliği’nin 10/04/2019 tarih ve ... yevmiye nolu, Sivas ...
 
 …
@@ -68,6 +74,8 @@ Söz konusu rakamlar üzerinden işleyecek temerrüt faizleri, faizlerin gider v
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 01/03/2021 tarih ve 2019/527 E - 2021/232 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2021/1329 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692943200)
 
 Ltd Şti'den KDV hariç 361.206,98 TL yatırım destek bedelini, bu bedelin fesih tarihinden dava tarihine kadar olan KDV hariç 4.828,63 TL tutarında faizini ve 77.100 TL sabit yatırım bedelini talep edebileceği, davalı ...'dan 16.697 USD tutarında kira bedelini talep edebileceği, davalı ...'nın ise kefaletin kanuni şartları oluşmadığından herhangi bir sorumluluğunun bulunmadığı bildirilmiştir.
 Mahkememizce davalının bilirkişi raporuna itirazının değerlendirilmesi ve kira sözleşmesinin başlangıç tarihinden itibaren kalan bakiye süreye göre yatırım destek bedelinin hesaplanması ve ayrıca davacının talep etmiş olduğu faizin davacının davalıya davadan önce çekmiş olduğu ihtarnamenin tebliğ edildiği ve verdiği süre belirlenerek temerrüt tarihi hesap edilerek belirlenmesi açısından bilirkişilerden ek rapor alınmasına karar verilmiş olup, ibraz edilen 22/02/2018 tarihli ek raporda; davacı tarafından yapılan ödemelerin dayanağı prokotol hükümlerine dayandığından, bu açıdan kök rapordaki kanaatlerinin değişmediği, 4054 sayılı kanunun 6098 sayılı kanuna göre özel hüküm niteliğinde olduğu, bu nedenle 56 ve devam hükümlerin uygulanması gerektiği, davalılar tarafından sunulan hukuki görüşün takdirinin mahkemenin yetkisinde bulunduğu, davalı tarafından sunulan 12/04/2017 tarihli tapu tetkik föyünden kira şerhinin devam ettiği, ancak intifa hakkının terkin edildiğinin anlaşıldığı, bu durumda davalılar tarafından sunulan Yargıtay kararlarının takdirinin mahkemede olduğu, bununla birlikte dava konusu yerde başka bir dağıtım şirketi adına faaliyette bulunulduğundan mevcut kira şerhinin
@@ -102,6 +110,8 @@ Davacı vekilinin istinaf başvuru sebeplerinin HMK'nın 353/1-b-1. maddesi gere
 
 ## İstanbul BAM 12. HD 2021/1250 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/678650300)
+
 Dava, genel kredi sözleşmelerinden kaynaklanan alacağın tahsiline yönelik takibe vaki itirazın iptali istemine ilişkindir.
 
 Mahkemece davanın nakit alacak yönünden kabulüne, gayrinakit alacak yönünden ise reddine karar verilmiş, davacı vekili tarafından gayrinakit alacak yönünden redde ilişkin hüküm istinaf konusu edilmiştir.
@@ -121,6 +131,8 @@ Gayrinakit alacak bakımından davalı borçluların itirazının iptaline …
 
 ## İstanbul BAM 17. HD 2021/1228 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/700953300)
+
 Dava, İİK 285 vd maddelerinde düzenlenen konkordato talebidir.
 
 …
@@ -129,6 +141,8 @@ Konkordato Komiser Heyeti Çekişmeli Alacaklılara İlişkin 30.06.2020 tarihli
 Ltd.Şti tarafından işleme verilen 425.000 TL ve ... Ltd.Şti tarafından işlem yaptırılan 250.000TL olmak üzere 2.885.000 TL alacak kaydı yaptırıldığı, borçlu şirketin kaydettirilen alacağın tamamını borçların bilançoda yer almaması sebebiyle reddettiği, yani borçlu İle adı geçen şirket arasında 2.885.000.000 TL bakımından ihtilaf bulunduğu, belgelerin incelenmesinden ... Şirketinin ... şirketine ait Çekleri elinde bulundurduğu bu sebeple alacaklı şirket başvurusunun 2.885.000 TL üzerinden konkordato kapsamında borç olarak kabul edilmesi gerektiği, alacaklı şirketin alacak miktarının rehinle teminatlandırılmadığının tespit edildiği, borçlu ...A.Ş açısından, 76 nolu alacaklı ... A.Ş tarafından konkordato komiserliğine ...
 
 ## Adana BAM 9. HD 2021/1156 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695926000)
 
 Davalı vekili cevap dilekçesi ile; davacı tarafın takip dayanağı yapılan senedin teminat senedi olduğuna ilişkin iddiasının soyut bir iddia olduğunu, somut hiçbir delile dayandırılmadığını, davacı tarafın iddiasını yazılı delil ile ileri sürmesi gerektiğini, takip dayanağı yapılan senedin, T.T.K 776/b maddesinde öngörülen kayıtsız şartsız bir bedeli ödeme vaadi taşıdığını ve bu nedenle davacının davasının reddi gerektiğini, takip dayanağı yapılan senet ile davacı tarafın ilşkilendirmeye çalıştığı Genel Kredi Sözleşmesine bakıldığında davalı tarafın genel kredi sözleşmesinde kefil, takip dayanağı yapılan senette ise avalist olduğunu bu nedenle dava tarafın iddialarını kabul etmediklerini davanın reddine karar verilmesini talep etmiştir.
 

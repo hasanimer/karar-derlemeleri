@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2014/5464 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106182600)
+
 Davacı vekili, müvekkilinin oto kiralama işi yaptığını, aracının davalı sigorta şirketine kaskolu olduğunu, müvekkilinin aracı davalı E.. Ö..'a kiraladığını ve teslim ettiğini, davalı İ.. B..'ın yönetiminde iken tek taraflı kazada pert olduğunu davalı sigortacının ihbara rağmen zararı ödemediğini, müvekkilinin aracını kiralayamaması sebebiyle kazanç kaybının da bulunduğunu belirterek 44.050 TL araç bedeli ile 13.700 TL kazanç kaybı toplamı 57.750 TL'nın dava tarihinden işleyecek yasal faizi ile davalılardan tahsilini talep etmiştir.
 
 Davalı A. Anonim Türk Sigorta A.Ş. vekili kazanın ihbar edilen şekilde gerçekleşmediğini, sürücü değişikliği yapıldığını tazminat miktarının fahiş olduğunu belirterek davanın reddini savunmuştur.
@@ -40,6 +42,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davacı vekili ile daval�
 
 ## Yargıtay 17. HD 2014/5190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106325000)
+
 Davacı vekili, müvekkili şirket tarafından K. E. P.
 
 …
@@ -56,6 +60,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 15. HD 2014/4656 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105824600)
+
 Dava, eser sözleşmesinden kaynaklanan iş bedelinden doğan alacağın tahsili amacıyla yürütülen icra takibine itirazın iptâli davasıdır.
 
 …
@@ -67,6 +73,8 @@ Uyuşmazlığa konu sözleşmenin 3. maddesinde, sözleşmeye konu eleğin özel
 SONUÇ: Yukarıda açıklanan nedenlerle kararın temyiz eden davalı yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2014/3774 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97373400)
 
 Dava, kira sözleşmesinin sona ermesi nedeniyle ödenen depozito alacağının tahsili istemiyle kiracı tarafından yapılan icra takibine vaki itirazın iptali istemidir.
 
@@ -80,6 +88,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabul
 
 ## Yargıtay 15. HD 2014/3411 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105731300)
+
 Mahkemece davanın kısmen kabulüne karar verilmiş, verilen karar taraf vekillerince temyiz edilmiştir.
 
 6100 sayılı HMK'nın 266. maddesi hükmünce çözümü hukuk dışında özel veya teknik bilgiyi gerektiren hallerde mahkeme, kendiliğinden veya taraflardan birinin talebi üzerine bilirkişinin oy ve görüşünün alınmasına karar verebilir. Mahkemece, birisi hukukçu diğerleri harita mühendisinden oluşan kuruldan rapor alınmış ise de, alınan raporda davadaki iddia ve savunmanın kabul ve ret nedenleri açıklanmadığı gibi hukuki dayanakları da gerekçelendirilmediğinden, alınan ek raporda itirazları cevaplandırır nitelikte olmadığından hükme dayanak alınmaz. Bu nedenle mahkemece yapılması gereken iş, uyuşmazlık konusunda uzman üç kişilik teknik heyetten anılan Yasa'nın 281/3. maddesi uyarınca taraf itirazlarını cevaplandırır, iddia ve savunmayı karşılar biçimde Yargıtay denetimine elverişli rapor almak ve sonucuna uygun hüküm kurmaktan ibarettir. Bu hususlar üzerinde durulmadan, yetersiz bilirkişi raporuyla verilen karar, usul ve yasaya aykırı olmuş, bozulması uygun bulunmuştur.
@@ -87,6 +97,8 @@ Mahkemece davanın kısmen kabulüne karar verilmiş, verilen karar taraf vekill
 SONUÇ:Yukarıda açıklanan nedenlerle tarafların temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 14. HD 2014/3019 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105449000)
 
 Dava, ölünceye kadar bakım sözleşmesine dayalı tapu iptali ve tescil isteğine ilişkindir.
 
@@ -104,6 +116,8 @@ SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/2677 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106846300)
+
 Davalı BAB Komünikasyon... A.Ş. vekili, müvekkili ile davacı arasında sözleşme ilişkisi bulunmadığını, tahkim ilk itirazı ile esas bakımından davanın reddi gerektiğini savunmuştur.
 
 …
@@ -120,6 +134,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle kararın taraflar yararına BOZULMASINA
 
 ## Yargıtay 23. HD 2014/1923 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112339700)
+
 Mahkemece iddia, müdahil beyanları, kayyım ve bilirkişi raporları, Yargıtay bozma ilamı ve tüm dosya kapsamına göre davacıların ödenmemiş sermaye taahhütlerinin ödendiği, yeni sermaye artışı yapıldığı; her iki şirketin de iflas erteleme başvurusunda bulundukları tarihe nazaran borca batıklıklarının azaldığı, tüm yılları kârla kapattıkları gerekçesiyle davacı şirketlerin iflasının bir yıl süreyle ertelenmesine karar verilmiştir.
 
 …
@@ -131,6 +147,8 @@ Hâkimin sahip olmadığı özel ve teknik bilgiler konusunda oy ve görüşüne
 SONUÇ: Yukarıda (1) sayılı bentte açıklanan nedenle müdahil A.. A...'nin temyiz isteminin süre yönünden reddine, (2), (3) ve (4) sayılı bentlerde açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 5. HD 2014/1158 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/96148900)
 
 Mahkemece, davanın kabulüne karar verilmiş; hüküm, taraf vekillerince temyiz edilmiştir.
 
@@ -148,11 +166,15 @@ Taraf vekillerinin temyiz itirazı doğrultusunda hükmün yukarıda açıklanan
 
 ## Yargıtay 12. HD 2013/37120 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55403300)
+
 HMK 266-279/son maddelerinde açıkça; Mahkemece hakimlik mesleğinin gerektirdiği hukuki bilgiyle çözümlenmesi mümkün olan konuda bilirkişiye başvurulan ve bilirkişiden hukuki mütalaa alınması HMK 266 ve 279/son maddesine açıkça aykırılık teşkil etmekte ise de HUMK 478/son maddesi uyarınca bu husus bozma nedeni yapılmamıştır.
 
 Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK.'nun 366. ve HUMK.'nun 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 11. HD 2013/23059 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571530400)
 
 Davacı vekili, davalıların müvekkili şirkette yönetim kurulu, denetim kurulu ve genel müdür vekili olarak görev yaptıklarını, anasözleşme ve genel kurul kararlarına aykırı şekilde yönetim ve denetim kurulu üyelerine sağlık sigortası yaptırıldığını, cep telefonu hibe edildiğini, bazı yönetim kurulu üyelerine vaktinden önce huzur hakkı ödendiğini, bir kısım yönetim kurulu üyelerine borç paralar verildiğini, şirket genel müdür ile bazı işçilere iş avansı ve iş sözleşmesi dışında ödemeler yapıldığını, haksız menfaatler temin edildiğini, şirket yetkililerinin yakınlarına menfaat sağlandığını, sınırsız ve denetimsiz harcama yetkisi verilmek suretiyle indirim konusu yapılan KDV'ler nedeniyle vergi cezası ödenmesine neden olunduğunu, şirketin satın alınmasındaki ilkelere aykırı hareket edildiğini, usulsüzlükler yapıldığını, bayilerle yapılan sözleşmelerde şirket menfaatine aykırı davranıldığını, hizmet alımlarında da usulsüzlükler yapılarak bayi ve distribütörlerin yükümlülüğündeki hizmet bedellerinin şirketçe ödenmesine neden olarak şirketin zarara uğratıldığını, yine bayii ve distribütörlere uygulanan %8 vade farkının uygulanması hükmüne aykırı davranılarak şirketin önemli ölçüde
 zararına neden olduklarını, alacakları yeterince teminatlandırmadıklarını, ehil olmayan kişilerin işe alındığını, yönetme ve denetleme fonksiyonlarını yerine getirmediklerini ileri sürerek, 457.005.85 TL'nin 31.12.2002 tarihinden itibaren en yüksek banka faiziyle ve yargılama sırasında tespit edilecek sorumlulukları oranında davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
@@ -175,6 +197,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalılar ... ...
 
 ## Yargıtay 11. HD 2013/20780 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045844800)
+
 Davacı vekili, müvekkilinin, davalının Bursa Şubesindeki yatırım hesabında bulunan hisse senetlerinin bilgi ve izin dışında satıldığını, bu talimatı kimin verdiğinin ve satıştan elde edilen paraların nerede olduğunun bilinmediğini ileri sürerek 18.980,00 TL'nin avans faizi ile birlikte davalıdan tahsilini talep ve dava etmiştir.
 
 Davalı vekili, müvekkilinin adresi ve yetki sözleşmesi uyarınca İstanbul mahkemelerinin yetkili olduğunu, 1 yıllık süresinde dava açılmadığından zamanaşımı süresinin dolduğunu, davacı hesabından yapılan işlemlerin vekaleten eşi tarafından gerçekleştirildiğini, eşinin olayı yaptığı iddia edilen ...'nun yakın arkadaşı olduğunu savunarak davanın reddini istemiştir.
@@ -189,6 +213,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin 
 
 ## Yargıtay 7. HD 2013/20301 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/308573800)
+
 Dava haksız fiilden kaynaklanan maddi tazminat alacağının tahsili istemine ilişkindir.
 
 …
@@ -200,6 +226,8 @@ Dava haksız fiilden kaynaklanan maddi tazminat alacağının tahsili istemine i
 Mahkemece böylesine bir araştırma ve soruşturma yapılmaksızın, eksik araştırma ve soruşturma ile yazılı şekilde hüküm kurulması isabetsiz, davalı tarafın temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/19313 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045644700)
 
 Davacı vekili, müvekkilinin davalı şirketin yapımcısı olduğu "Hayat Bilgisi" isimli dizide Şubat 2003-Haziran 2004 tarihine kadar yardımcı oyuncu olarak yer aldığını, müvekkili ile davalı arasında herhangi bir yazılı sözleşmenin bulunmadığını, ancak müvekkilinin edimlerini yerine getirdiğini, toplam 60 bölümde dizide yer aldığını, müvekkilinin Ağustos 2004 ayında yeni sezon çekimleri için sete davet edildiğini, ancak çekim tarihinden bir gün önce müvekkiline artık dizide kendisi ile çalışılmayacağının bildirildiğini, yazılı olmayan iş akdinin sözlü olarak ve hiçbir geçerli neden bildirilmeden haksız olarak sona erdirildiğini ileri sürerek, akdin haksız feshi nedeniyle 1.000 TL, dizinin eski bölümleri iki ayrı televizyon kanalında yayının devam etmesi nedeniyle piyasada müvekkilinin sözleşmesinin devam ettiği izlenimi oluşması nedeniyle iş teklifi gelmediğini, müvekkilinin bu nedenle uğradığı zarar nedeniyle 1.000 TL ve dizinin tekrarlarının sürekli yayınlanması nedeniyle 1.000 TL olmak üzere toplam 3.000 TL'nin davalıdan alınarak müvekkiline verilmesini talep etmiştir.
 
@@ -220,6 +248,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 6. HD 2013/16971 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521226400)
+
 Davacı asıl davasında davalı ...'in 01.07.2005 Başlangıç tarihli 3 yıl süreli kira sözleşmesi ile kiracısı olduğunu, diğer davalı ...'in ise kefil olduğunu kira sözleşmesinin 1. maddesinde kiracının 3 yıl içinde kiralananı boşaltırsa süre sonuna kadar kira parasından sorumlu olacağının kararlaştırıldığını, davalının 01.04.2009 tarihinde kiralananı sözleşmeye aykırı olarak tahliye ettiğini, 01.11.2008-01.04.2009 dönemi kira parasını ödemediğini, ayrıca sözleşmenin birinci maddesine göre de süre sonuna kadar kira parasından sorumlu olduğundan ödenmeyen ve sözleşme süresi sonuna kadar kira parasının tahsili için icra takibi yaptıklarını davalıların haksız olarak itiraz ettiğini belirterek itirazlarının iptaline ve inkar tazminatına karar verilmesini istemiştir.
 
 …
@@ -236,6 +266,8 @@ SONUÇ:Yukarıda 1, 2 ve 3 no'lu bentlerde açıklanan nedenlerle davacı ve dav
 …
 
 ## Yargıtay 6. HD 2013/16967 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521223400)
 
 Dava, hasılat kirasında olağan üstü nedenlerle kira parasının indirilmesi istemidir.
 
@@ -254,6 +286,8 @@ Davacı dava dilekçesinde, 31.02.2004 başlangıç tarihli 31.12.2013 tarihinde
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/15252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1028341900)
 
 Davacı vekili, müvekkil şirkete sigortalı bulunan iş yerinde raf çökmesi sonucu üretim amaçlı stoklanmış malların bir bölümünün hasarlandığını, hasar bedelinin 6.517,14 TL'sinin 21/04/2008 tarihinde ibraname karşılığında sigortalıya ödendiğini, davalı aleyhine icra takibi başlattıklarını, davalının borca itiraz ederek takibin durmasını sağladığını ileri sürerek, itirazın iptaline, takibin devamına, %40 dan az olmamak üzere inkar tazminatına karar verilmesini talep ve dava etmiştir.
 

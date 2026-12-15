@@ -29,6 +29,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2018/3449 E., 2021/1714 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692477900)
+
 HUAKY'nin 25. maddesinin 2. fıkrasında yer alan, ''Arabulucu adliye arabuluculuk bürosu tarafından görevlendirildikten sonra ilk önce başvuran taraftan başlamak üzere asiller ile ön görüşme yapar, başvurucudan ve diğer taraftan uyuşmazlığın esasını öğrenir.'' hükmünün Anayasa'nın 36. maddesine ve 1136 sayılı Avukatlık Kanunu'na aykırılık teşkil ettiğinden bahisle iptali istenilmişse de; arabuluculuk sürecinin bir yargılama faaliyeti değil, tarafların menfaatinin ön planda olduğu barışçıl bir uyuşmazlık çözüm, müzakere yöntemi olduğu, dava şartı olarak arabuluculukta tarafların dava açmadan önce arabulucuya başvurmasının zorunlu olduğu, ancak tarafların serbest iradeleriyle yürütülen arabuluculuk görüşmelerinde anlaşma zorunluluğunun bulunmadığı, arabuluculuk sürecinde anlaşılamaması halinde tarafların dava açarak mahkeme huzurunda haklarını aramalarının mümkün olduğu, bu nedenle hak arama hürriyetinin ihlal edildiğinden bahsetmenin mümkün olmadığı, HUAKY'nin 25. maddesinin 2. fıkrasında yer alan, ''Arabulucu adliye arabuluculuk bürosu tarafından görevlendirildikten sonra ilk önce başvuran taraftan başlamak üzere asiller ile ön görüşme yapar, başvurucudan ve diğer taraftan
 uyuşmazlığın esasını öğrenir.'' kuralının arabuluculuk sürecinin özüne uygun olduğu, zira uyuşmazlığın çözümü bağlamında gerçek çıkar ve gereksinimlerinin neler olduğunu en iyi tarafların bileceği, söz konusu düzenlemenin devamında yer alan ''Arabulucu asilleri, arabuluculuğun esasları, süreci ve sonuçları hakkında aydınlatıp, arabuluculuk yoluyla uyuşmazlığın çözümünün ekonomik, sosyal ve psikolojik faydalarının olduğunu hatırlatarak onları bilgilendirir.’’ kuralının da 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun ''Tarafların aydınlatılması'' kenar başlıklı 11. maddesinde yer alan hükmün yönetmelikteki karşılığı olduğu, ayrıca hak temelinden ziyade menfaat temelli olan arabuluculuk süreçlerinde, kendilerini avukat ile temsil ettiren tarafların, gerçek çıkar ve gereksinimlerinin ön plana çıkması konusunda avukatları tarafından yeteri kadar bilgilendirilmedikleri arabulucu tarafından tespit edildiğinde, arabulucunun mevzuatın kendisine yüklediği eşitlik, adillik ve bilgilendirme yükümlülüğü çerçevesinde hareket etmesi ve gerekli bilgilendirmeleri yapmasının arabuluculuk faaliyetinin gereği olduğu, HUAKY’de dava dilekçesinde iddia edildiği gibi, 'kişinin tayin ettiği
 vekilini aradan çıkararak, yalnızca asille görüşme zorunluluğu' benzeri bir hüküm bulunmadığı, tam aksine arabuluculuk mevzuatının, arabuluculuk sürecinde tarafların avukatları ile sürece katılımını destekleyici ve teşvik edici bir çok düzenleme barındırdığı, örneğin iptale konu yönetmelik maddesinin 2. fıkrasının son cümlesinde, arabulucunun asilleri ilk oturuma varsa vekilleri ile birlikte davet etmesi gerektiğinin açıkça düzenlendiği, yine 7036 sayılı Kanunla 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu’na 18. maddenin 4. fıkrası olarak ''Taraflar ve avukatları ile arabulucunun birlikte imzaladıkları anlaşma belgesi, icra edilebilirlik şerhi aranmaksızın ilam niteliğinde belge sayılır.'' hükmünün eklendiği, böylece taraflara, avukatları ile birlikte katıldıkları arabuluculuk süreçlerinde, arabuluculuk anlaşma belgelerini mahkemece icra edilebilirlik şerhi verdirmeden ilam niteliğinde belge haline getirme olanağının tanındığı, bu sayede arabuluculuk sürecine tarafların avukatla katılımının teşvik edildiği, bu halde ortaya konulan mevzuat hükümleri uyarınca, arabuluculuk mevzuatının, dava dilekçesinde iddia edildiği gibi ''avukatlığın amacının gerçekleşmesini
@@ -39,6 +41,8 @@ engelleyen, avukatın arabuluculuk sürecinden dışlanması anlamına gelen, ve
 2.02/06/2018 tarih ve 30439 sayılı Resmi Gazete'de yayımlanan Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu Yönetmeliği'nin 25. maddesinin 2. fıkrasında yer alan ''Arabulucu adliye arabuluculuk bürosu tarafından görevlendirildikten sonra ilk önce başvuran taraftan başlamak üzere asiller ile ön görüşme yapar, başvurucudan ve diğer taraftan uyuşmazlığın esasını öğrenir.'' hükmünün İPTALİNE …
 
 ## Yargıtay HGK 2025/329 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163306600)
 
 Davacı vekili; müvekkilinin alt işveren davalı ... Yemek ve San. Tic.
 
@@ -57,6 +61,8 @@ Tarafların hangi konularda ve hangi ölçüde anlaştıklarının anlaşma belg
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı 6100 sayılı Hukuk Muhakemeleri Kanunu’nun 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2022/172 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/757575500)
 
 5\.
 
@@ -175,6 +181,8 @@ Sözleşmenin 53. maddesi gereğince karar taraflar için bağlayıcıdır ve bu
 
 ## Yargıtay 9. HD 2026/708 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202993500)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalı ... Madencilik, ... Enerji ve ...
 
 …
@@ -191,9 +199,13 @@ Dairemiz uygulamasına göre anlaşma belgesinin geçersizliğinin tespiti alaca
 
 ## Yargıtay 9. HD 2026/150 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198656300)
+
 Dairemiz bozma gerekçesinde açıkça taraflar arasında aynı gün istifa ettiği ileri sürülen işçi ile işveren arasında bir uyuşmazlık bulunmadığı hâlde, usulüne uygun arabuluculuk müzakere süreci de yürütülmeksizin düzenlenen 17.02.2020 tarihli ihtiyari arabuluculuk tutanağının 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/5 hükmü kapsamında geçerli bir arabuluculuk anlaşma belgesi olarak kabulünün mümkün olmadığı, söz konusu belge yönünden, 6098 sayılı Türk Borçlar Kanunu'nun 420. maddesindeki koşullara veya ifaya ilişkin hükümlere göre değerlendirme yapılarak, oluşacak sonuca göre bir karar verilmesi gerektiği belirtilmiş olup Dairemiz kararının usul ve kanuna uygun olduğu anlaşıldığından dosyanın temyiz incelemesi için Yargıtay Hukuk Genel Kuruluna gönderilmesine karar verilmesi gerekmiştir.
 
 ## Yargıtay 9. HD 2025/10083 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192748700)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalı işyerinde 19.10.2016-24.07.2023 tarihleri arasında üretim şefi olarak çalıştığını, davacının Gaziantep 8.
 
@@ -213,6 +225,8 @@ Davalı vekilinin yerinde görülmeyen tüm temyiz itirazlarının reddi ile usu
 
 ## Yargıtay 9. HD 2025/9371 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197511000)
+
 Davacı vekili dava dilekçesinde; müvekkilinin davalı işyerinde 21.08.2008 tarihinde fiilen çalışmaya başladığını, iş sözleşmesinin işveren tarafından feshedildiğini, müvekkiline iş sözleşmesinin feshedildiği bilgisi verildiğini, müvekkili çok borçlu olduğunu ve işine devam etmek istediğini söylemesine rağmen işine kesin olarak son verildiğinin kendisine bildirildiğini, müvekkiline tazminatlarını alması için birtakım evrakı imzalaması gerektiği söylenerek Şirketin arabuluculuk işlemlerini yapan arabulucunun ofisine götürüldüğünü, işten atılmanın üzüntüsünü yaşayan ve bundan sonra evini ve ailesini nasıl geçindireceğini düşünen müvekkilinin nereye götürüldüğünü bile bilmeden kendisini bir arabuluculuk ofisinde bulduğunu, kendisine tazminat almak istiyorsa bu evrakı imzalaması gerektiğinin imzalamaz ise tazminat verilmeyeceği isterse yıllarca sürecek mahkeme sürecine gidebileceğinin söylendiğini, arabuluculuk tutanağının aşırı yararlanma (gabin) nedeniyle iptali gerektiğini, arabuluculuk sürecinin olması gerektiği şekilde yürütülmediğini belirterek taraflar arasında düzenlenmiş olan ihtiyari arabuluculuk anlaşma tutanağının iptaline karar verilmesini talep etmiştir.
 
 …
@@ -228,6 +242,8 @@ Dairemiz uygulamasına göre arabuluculuk süreci sonunda düzenlenen anlaşma b
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 12. HD 2025/7199 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190882100)
 
 Özel kanunlarda belirtilen ilam niteliğinde belgelerden biri de 6325 sayılı Hukuk Uyuşmazlıklarında Arabuluculuk Kanunu'nun 18/2. maddesi gereğince icra edilebilirlik şerhi içeren anlaşma belgesidir. Bir başka deyişle söz konusu belgenin ilam niteliğinde belge sayılmasının koşulu icra edilebilirlik şerhi verilmesidir. Pek tabidir ki; bu durum bahsi geçen şerhi içeren belgenin her koşulda ilamlı takibe konu edileceği anlamına gelmez. Bir başka ifadeyle, ilamlı takibe konu edilmesi halinde yapılacak şikayet üzerine takibin iptaline karar verilemeyeceği sonucuna varılamaz. Zira her mahkeme ilamı da ilamlı takibe konu edilememektedir. Örneğin; eda hükmü içermemesi halinde mahkeme ilamı da ilamlı icra takibine konu edilemez.
 

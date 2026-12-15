@@ -22,9 +22,13 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2012/11491 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/551937600)
+
 Ayıp ihbarının süresinde yapılmış olması durumunda B.K. 360.maddesine göre iş sahibinin, işi kabule icbar edilemeyecek derecede ayıplı olması halinde sözleşmeden dönme, ayıbın bu nitelikte bulunmaması halinde bedelin tenzili ile onarımın yapılmasını ya da masraflarını isteme şeklinde 3 seçimlik hakkı mevcuttur.Mahkemece, yargılama esnasında alınan bilirkişi raporu ile D. İş tespit dosyasında mevcut bilirkişi raporu arasında çelişki bulunmakta olup, raporlar arasındaki çelişkinin giderilmesi, belirlenen ayıpların açık ya da gizli ayıp olup olmadığı, olduğunun belirlenmesi halinde B.K.'nun 360. maddesi uyarınca niteliği konusunda rapor alınıp değerlendirilmek suretiyle davanın sonuçlandırılması gerekirken, yetersiz ve çelişki giderilmeden itibar edilen bilirkişi raporu esas alınarak hüküm kurulması doğru değildir. Ayrıca, dosyaya davalı vekili olarak cevap dilekçesi veren, daha sonra duruşmalara katılmayıp vekaletname sunmayan davalı vekili için vekalet ücretine hükmedilmesi de doğru görülmemiştir. Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.
 
 ## Yargıtay 20. HD 2012/11259 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/620868700)
 
 Davacı ... Yönetimi, mahkemeye sunduğu 10.09.2004 tarihli dava dilekçesinde, ... Köyü 6 pafta 370 parsel sayılı 4620 m² yüzölçümündeki taşınmazın, davalı adına tapuda kayıtlı olduğunu, oysa; taşınmazın yörede 1972 yılında yapılan ilk orman tahdit çalışmalarında orman sınırları içerisinde kaldığını ileri sürerek, tapu kaydının iptali ile Hazine adına tescili ve davalının elatmasının önlenmesi için tapu kaydı malikine husumet yönelterek dava açmıştır.
 
@@ -44,6 +48,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davacı ... Yönetimi vekili, davalı 
 
 ## Yargıtay 17. HD 2012/10297 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/788577200)
+
 Davacı vekili müvekkilinin idaresindeki araçla seyir halinde bulunduğu sırada davalıya trafik sigortalı aracın çarpması sonucu yaralanarak sakatlandığını belirtip davacının maluliyetinin tespiti ile fazlaya dair hakları saklı kalmak üzere 8.000,00 TL maluliyet kaynaklı tazminatın dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiş, 05.08.2011 tarihli ıslah dilekçesiyle talebini 8.419,00 TL’ye yükseltmiştir.
 
 Davalı ... vekili sorumluluklarının poliçe limitiyle sınırlı olduğunu belirterek davanın reddini savunmuştur.
@@ -62,11 +68,15 @@ SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair
 
 ## Yargıtay 12. CD 2012/10141 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/949408300)
+
 07.2009 tarihinde alınan ilk bilirkişi raporunda sanığın meydana gelen olayda asli ve tam kusurlu olduğunun belirlendiği, 10.01.2010 tarihli ikinci bilirkişi raporunda ise sanığa kusur atfedilmediği ve bu rapora katılan vekili tarafından itiraz edildiği görülmekle, yeniden bilirkişi incelemesi yaptırılarak, raporlar arasındaki çelişkinin giderilmesi sonucu sanığın hukuki durumunun tespit ve tayini gerekirken eksik inceleme ile sanığın beraatine karar verilmesi, …
 
 Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı isteme uygun olarak BOZULMASINA …
 
 ## Yargıtay 11. HD 2012/9247 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059627000)
 
 Davacı vekili, bir dönem davacı şirketin distribütörü olan davalının, davacıya ait 965, 1089, 5658 sayılı yemek takımı temalı tasarımlara konu ürünleri, taklit yoluyla üreterek davacının tasarım hakkına tecavüz ve haksız rekabette bulunduğunu ileri sürerek, tasarım hakkına tecavüz ve haksız rekabet oluşturan eylemlerin tespiti ve tecavüzün men'ini, davalının internet sitesinde yapılan tanıtıma son verilmesini talep ve dava etmiştir.
 
@@ -86,6 +96,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı-karşı davacı vekilinin temyi
 
 ## Yargıtay 1. HD 2012/8555 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/79280300)
+
 Mahkemece, davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -99,6 +111,8 @@ Davacı Hazine vekili, davalı C.vekili, davalı şirket vekili, davalı Y. veki
 …
 
 ## Yargıtay 14. HD 2012/8246 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/756395700)
 
 Davalılar, davanın reddini savunmuştur.
 
@@ -114,6 +128,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/7950 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811576200)
+
 Mahkemece Yargıtay bozma ilamına uyularak bozma sonrası aldırılan kök rapor ve ek rapor hükme esas alınarak davanın kısmen kabülune, 65.641.10 TL bedeli faturanın 41.812.29 TL tutarı için davacının borçlu olmadığının tespitine karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
 
 …
@@ -124,11 +140,15 @@ SONUÇ:Yukarıda (1) nolu bentte belirtilen nedenle davacı vekilinin tüm temyi
 
 ## Yargıtay 12. CD 2012/7836 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/948174400)
+
 Bilirkişi tarafından hazırlanan 31/01/2008 tarihli raporda suça konu müdahalelerin 2863 sayılı Kanunun 65/a ve 65/b maddesi kapsamında bulunduğunu belirtmesine rağmen daha sonra hazırladığı ek raporda fiziki ve inşai müdahale kapsamında bulunmadığını belirtmek suretiyle çelişkiye düştüğü dikkate alındığında arkeolog bilirkişinin de içinde bulunduğu bir heyetle yeniden keşif yapılıp iç raporlar arasındaki çelişkilerde giderilmek suretiyle sonucuna göre sanığın eyleminin hukuki vasfının tayin ve takdiri gerekirken eksik soruşturmaya dayalı yazılı şekilde karar verilmesi , …
 
 Kanuna aykırı olup, katılan vekilinin temyiz itirazları yerinde görüldüğünden hükmün bu sebepten dolayı BOZULMASINA …
 
 ## Yargıtay 11. HD 2012/7599 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058561300)
 
 Davacı vekili, taraflar arasında laboratuar hizmetleri alım sözleşmesi imzalandığını, bu sözleşme uyarınca davalı tarafından müvekkiline gönderilen hastalarının laboratuar tetkiklerinin yapıldığını ancak 7 adet fatura tutarı 27.269,66 TL’den sadece 7.160,00 TL’nin ödendiğini ileri sürerek, bakiye fatura tutarı 20.109,66 TL’nin davalıdan tahsilini talep ve dava etmiştir.
 
@@ -148,6 +168,8 @@ SONUÇ: Yukarda açıklanan nedenlerle davalı vekilinin temyiz itirazlarının 
 
 ## Yargıtay 19. HD 2012/7476 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805448800)
+
 Davalı, kendisinin abone numarasının 67520 olup sayaç numarasının ise 05960469 olduğunu dava konusu yerdeki işini 1991 yılında bıraktığını, ancak kendisi adına sahte imza ile trifaze sayaç taktırıldığını, dava konusu tahakkuklarla alakası olmadığını bildirerek davanın reddi gerektiğini savunmuştur.
 
 Mahkemece, toplanan delillere ve bilirkişi raporlarına göre, davaya konu yerdeki sayacın değişimi ile ilgili olarak davacıya yapılan 25.05.2001 tarihli başvuru dilekçesindeki imzanın basit tersimli olması nedeniyle davalının eli ürünü olup olmadığının tespit edilemediği, davalının aboneliğinin sona erdiğine dair bir belge bulunmadığı gerekçeleriyle davanın kısmen kabul, kısmen reddine, davalının itirazının kısmen iptaliyle takibin 5.175,26 TL asıl alacak üzerinden, asıl alacağa takipten itibaren avans faizi yürütülmek suretiyle devamına karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
@@ -157,6 +179,8 @@ Yargılama sırasında alınan 02.01.2007 tarihli kök ve 21.03.2007 tarihli ek 
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 4. HD 2012/7200 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999871100)
 
 Mahkemece zararın istinad duvarı yapılması ile giderileceği kabul edilerek duvar bedelinin tazminine karar verilmiş, hüküm, davalı tarafından temyiz edilmiş; Dairemizin 29.11.2011 tarih 2010/11588 E., 2011/12697 kararı ile onanmıştır. Davalı karar düzeltme istemiştir.
 
@@ -168,6 +192,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalının karar düzeltme talebinin k
 
 ## Yargıtay 7. HD 2012/6995 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104911800)
+
 Dava niteliği ve içeriği itibariyle tacir ya da (tacir sayılan) taraflar arasında haksız fiilden kaynaklanan maddi tazminat istemine ilişkindir.
 
 …
@@ -178,11 +204,15 @@ Sonuç; Yukarıda 1. bentte açıklanan nedenlerle davalının diğer temyiz iti
 
 ## Yargıtay 5. CD 2012/6875 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020288300)
+
 Sanıkların kooperatif gelir ve giderlerine ilişkin diğer usulsüz işlemlerle birlikte kooperatife ait kerestelerin satımı karşılığında .... Turizm ve İnşaaat Ltd. Şti.'nden kooperatif adına aldıkları paraları eksik göstermek suretiyle aradaki farkı zimmetlerine geçirdiklerinin de iddia edilmesi karşısında; kooperatiften kereste alımına ilişkin olarak bilirkişi incelemesine esas olacak şekilde adı geçen şirketin tüm defter ve belgelerinin temin edilmesinden sonra, şirket ve kooperatif kayıtlarının karşılaştırılması soruşturma ve kovuşturma sırasında alınan bilirkişi raporları arasında çelişki bulunduğu da gözetilerek üç kişilik emekli Uzman Sayıştay Denetçilerinden yeni bir bilirkişi heyeti oluşturulup dosyanın ekleri ile birlikte tevdii edilip yeni bir rapor alınması suretiyle çelişkilerin giderilmesi ve buna göre sanıkların hukuki durumlarının değerlendirilmesi gerekirken eksik soruşturma ile yazılı şekilde hüküm kurulması, …
 
 Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 7. HD 2012/6388 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104160800)
 
 Dava, haksız fiilden kaynaklanan tazminat istemine ilişkindir.
 
@@ -196,6 +226,8 @@ SONUÇ :Yukarıda açıklanan nedenle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/5742 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805307800)
+
 Davalı vekili, müvekkilinin 20/06/2005 tarihli ve 180.000,00 TL bedelli genel kredi taahhütnamesinin sadece 27. sayfasında kefil olarak imzasının bulunduğunu, diğer sayfalarda imzasının bulunmadığını, imzası olan sayfada ise hangi miktara kefil olduğunun belli olmadığını, kefaletin yasal şartlarının mevcut olmadığını bildirerek davanın reddini ve % 40 tazminata karar verilmesini istemiştir.
 
 Mahkemece, toplanan delillere ve bilirkişi raporuna göre davalının kefalet imzasını taşıyan 20/06/2005 tarihli sözleşme gereğince dava dışı şirkete 20.000,00 TL kredi kullandırıldığı, davalının da bu miktar krediden bilgi sahibi olduğu ve kefaletin bu miktarla sınırlı olduğu gerekçesiyle davanın kısmen kabulü ile Ankara 17.
@@ -207,6 +239,8 @@ Her ne kadar kefalet limiti olarak bu bölümde herhangi bir miktar yazılmamı�
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/5349 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/551539100)
 
 Davacı arsa sahibi vekili dilekçesinde, davalı yükleniciyle müvekkili arasında tarihsiz bir arsa payı karşılığı inşaat sözleşmesi imzalandığını, buna göre davacıya ait ... İli, ... İlçesi, 249 ada, 93 parselde kayıtlı taşınmaza inşaat yapılacağını ve binadan 2. normal kat ve çatı arasının 14.05.2009 tarihine kadar teslim edileceğini, ancak davalının bağımsız bölümleri halen dahi teslim etmediğini, yaptırılan tespitte eksik ve kusurlu işlerin bedelinin 16.450,00 TL olarak saptandığını ileri sürerek, şimdilik 10.000,00 TL eksik ve kusurlu işler bedeli ile davaya kadar oluşan gecikme tazminatının davalıdan tahsilini talep ve dava etmiştir.
 
@@ -226,6 +260,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün temyiz eden taraflar yararına 
 
 ## Yargıtay 17. HD 2012/5255 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789364400)
+
 Davacı vekili, davalı yönetimindeki araçla, dava dışı 3. kişiye ait araç arasında meydana gelen trafik kazasında karşı aracın sürücüsünün yaralandığını, kaza tutanağına göre sürücülerin tali kusurlu olduklarını, davalının ehliyetinin ve aracının trafik sigortasının bulunmadığını, karşı aracın sürücüsü ...'un tedavi gideri olarak Trakya Üniversitesi Döner Sermaye işletme Müdürlüğüne 10.274,12 TL ödeme yapıldığını (4/8 kusur oranına göre) davalı hakkında Saray İcra Müdürlüğünün 2010/480 sayılı dosyasında icra takibi yapıldığını, davalının itirazı ile takibin durduğunu belirterek itirazın iptali ile takibin devamına ve inkar tazminatına karar verilmesini talep etmiştir.
 
 Davalı kazada kusurunun bulunmadığını, karşı aracın sürücüsünün tamamen kusurlu olduğunu, kaza tutanağının aleyhinde olan kısmını ve inkar tazminatı talebini kabul etmediğini, borcu bulunmadığından takibe itiraz ettiğini belirterek davanın reddini savunmuştur.
@@ -239,6 +275,8 @@ Bu durumda mahkemece kaza tesbit tutanağı ile hükme esas alınan bilirkişi r
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazının reddine, 2 nolu bentte açıklanan nedenlerle davacı ... vekilinin temyiz itirazının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/4838 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/549722800)
 
 Davacı vekili asıl ve birleşen davada, müvekkili arsa sahibi ile davalı arasında akdedilen arsa payı karşılığı inşaat sözleşmesine göre müvekkiline on dört daire ve bir dükkanın teslim tarihi olan 31.12.2004 tarihinde teslim edilmediğini ileri sürerek, ıslah edilen miktarlar da dikkate alınarak kira kaybı alacağının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -254,6 +292,8 @@ SONUÇ: Yukarıda ( 1 ) numaralı bentte açıklanan nedenlerle davalı vekilini
 
 ## Yargıtay 19. HD 2012/4252 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807417400)
+
 Davalı vekili, oluşan arızanın kullanım hatasından kaynaklandığını belirterek davanın reddini istemiştir.
 
 Mahkemece, iddia, savunma ve benimsenen bilirkişi raporu doğrultusunda meydana gelen arızanın tasarım ve imalat hatasından kaynaklanmadığı, kullanım sırasında oluşan yağlanma sorunları nedeniyle zorlanarak kırıldığı gerekçesiyle davanın reddine karar verilmiş, hüküm davacı vekilince temyiz edilmiştir.
@@ -263,6 +303,8 @@ Hükme esas alınan üç kişilik bilirkişi heyeti raporuyla daha önceden alı
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2012/3611 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805418600)
 
 Davalı vekili; davanın reddini istemiştir.
 
@@ -274,11 +316,15 @@ SONUÇ:Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı yararına B
 
 ## Yargıtay 12. HD 2012/1627 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/58560000)
+
 Grafoloji uzmanı bilirkişi n düzenlediği 11.10.2010 havale tarihli raporda çekteki ciranta imzasının, eli ürünü olmasının kuvvetle muhtemel olduğunun bildirildiği, Kriminal u tarafından düzenlenen 28.12.2010 tarihli raporda ise imzanın n eli ürünü olmadığı kanaatine varıldığının açıklandığı görülmektedir. Bu durumda mahkemece raporlar arasındaki çelişkinin giderilmesi için, yeniden ve ehil bilirkişilerden oluşacak bir kuruldan mütalaa alınıp oluşacak sonuca göre bir karar verilmesi gerekirken eksik inceleme ile yazılı şekilde sonuca gidilmesi isabetsizdir.
 
 SONUÇ :Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 1. HD 2012/545 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78878600)
 
 Davacı, miras bırakan A.. Y..’nin yaşlı ve sağlıklı olarak düşünebilecek durumda olmadığı dönemde davalı T.’ın bu durumdan istifade ederek temin ettiği vekaletname ile 437 ada 29 parsel sayılı taşınmazı diğer davalı Y..’a satış suretiyle temlik ettiğini, işlemin sağlık kurulundan rapor alınmadan yapıldığını, satış bedelinin düşük olduğunu, davalıların el ve iş birliği içinde hareket ettiklerini ileri sürerek tapu kaydının iptali ile adına tescilini, olmadığı taktirde taşınmazın bedelinin davalılardan tahsiline karar verilmesini istemiştir.
 

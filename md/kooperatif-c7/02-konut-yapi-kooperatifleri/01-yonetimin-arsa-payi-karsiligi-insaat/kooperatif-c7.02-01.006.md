@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2015/6088 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119720200)
+
 Davacı vekili, müvekkilinin davalı kooperatifin üyesi olduğunu, kooperatifin 17.06.2014 tarihinde yapılan genel kurulunda, mülkiyeti kooperatife ait olan taşınmazların 29.267 m²'lik kısmı ile ilgili olarak A Gayrımenkul M. Turizm İnş. Tic.
 
 …
@@ -40,6 +42,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 3. HD 2015/3139 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/142237800)
+
 Davacı vekili dilekçesinde; bir kısım davalıların murisi F. Ç. ve eşi tarafından, Erzurum ilindeki tüm taşınmazların noterde düzenlenen 23.03.1970 tarihli vasiyetname ile davacı derneğe vasiyet edildiğini; Sulh Hukuk Mahkemesinin, 22.07.1981 tarihli kararı ile vasiyetnamenin tenfizine karar verildiğini; ve bu karara dayanak gösterilerek, vasiyetçi F. Ç. 'a ait olan 329A/1 parsel ve 329A/4 sayılı parsellerin davacı ..........
 
 …
@@ -56,6 +60,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı derneğin temyiz itirazları ye
 
 ## Yargıtay 23. HD 2015/1899 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/201320900)
+
 …
 
 ...Yapı Kooperatifleri Birliği tarafından da diğer davalı ...Kooperatifiyle 15.01.1997 tarihli sözleşmenin imzalandığı anlaşılmıştır. 15.01.1997 tarihli adi yazılı sözleşmeyi ... Birliği ve ...imzalamış olup, bu sözleşmede adı geçen iki kooperatifin, inşaatların tamamlanmasından ve süresi içerisinde tesliminden davacı arsa sahiplerine karşı sorumlu oldukları, süresi içerisinde teslim edilemez ise davacı arsa sahiplerinin kira isteme ve verilen tapuları iptal ettirme haklarının saklı olduğu hususları düzenlenmiştir. Adı geçen kooperatiflerin davacı arsa sahipleriyle davalı ... arasındaki arsa payı karşılığı inşaat sözleşmesinin tarafı olmadıkları, davalı yüklenici ...'in davacı arsa sahiplerine düşen daireleri süresi içerisinde teslim yükümlülüğünü onun yanında 15.01.1997 tarihli ek sözleşmeyle üstlendikleri kabul edilmelidir. Yüklenici ..., arsa payı karşılığı inşaat sözleşmesinden kaynaklanan haklarını temlik etmemiş olup, diğer davalı kooperatifler, yüklenici ...'in arsa sahiplerine karşı arsa payı karşılığı inşaat sözleşmesinden kaynaklanan sorumluluklarını 3. kişinin fiilini taahhüt kapsamında üstlenmişlerdir.
@@ -66,6 +72,8 @@ Davacı arsa sahipleri vekilince sunulan dava dilekçesinde ve 09.02.2006 tarihl
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl davada davacılar vekilinin sözleşmenin feshi istemi açısından davalılar ... ve ... Kooperatifi'ne yönelik temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, sözleşmenin feshi istemi açısından davalı ...'e yönelik temyiz itirazlarının kabulü ile hükmün, asıl davada davacılar yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/1477 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/199822000)
 
 Davacı vekili, müvekkillerinin bir kısmının davalı kooperatif ortağı, diğer kısmının ise davalı müteahhit şirketten bağımsız bölüm satın alan site kat malikleri olduğunu, arsa sahibinin kooperatif, yüklenicisinin ise diğer davalı şirket olduğu bu binalarda eksik ve ayıplı imalatlar bulunduğunu ileri sürerek, eksik ve ayıplı iş nedeniyle şimdilik 305.000,00 TL tazminatın davalılardan müşterek ve müteselsilen tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -81,9 +89,13 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin
 
 ## Yargıtay 14. HD 2015/1286 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/179896400)
+
 Bu durumda uyuşmazlığın çözümü için arsa sahibi ile yüklenici kooperatif arasında aktedilen arsa payı karşılığı inşaat sözleşmesi ve ipotek akit tablosu birlikte değerlendirilerek sonucuna göre bir karar verilmesi gerekeceğinden, 2797 sayılı Yargıtay Kanununun 14/son maddesi gereğince Yargıtay Büyük Genel Kurulunun Hukuk Dairelerinin işbölümünü düzenleyen 19.01.2015 tarihli ve 2015/8 sayılı Kararına göre ve davanın açıklanan niteliği itibariyle temyiz inceleme görevi Yargıtay (23.) Hukuk Dairesine ait bulunmaktadır.
 
 ## Yargıtay 23. HD 2015/1180 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202071300)
 
 Davacılar vekili, davalılar arasında imzalanan arsa payı karşılığı inşaat sözleşmesinin 24.02.2004 tarihli ek sözleşme ile 3. ve 4. maddelerinin değiştirildiğini, davacıların murisi ... ile arsa sahibi davalı ... arasında yapılan 08.10.2004 tarihli taşınmaz satış sözleşmesine konu taşınmazın fiilen 2005 Mayıs tarihinde teslim edildiğini ve halen kullanımlarında olduğunu ileri sürerek, davalı kooperatif tarafından yapılarak arsa sahibi ...'a verilen 3 nolu bağımsız bölümdeki dairenin mimari projesine göre olması gereken arsa payı miktarının tapu kaydının iptali ile müvekkilleri adına tesciline, söz konusu dairenin müvekkillerine ait olduğunun tespitine, davacıların davalı kooperatife borçlu olmadıklarının tespitine, davalı kooperatifin müdahalesinin önlenmesine, davalı kooperatife yapılan ödemelerin istirdadına dair talep ve haklarının saklı tutulmasına, tapu iptali ve tescili talepleri kabul görmediği taktirde dava konusu dairenin bedelinin işleyecek faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -100,6 +112,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı ... vekil
 
 ## Yargıtay 23. HD 2015/809 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/201569900)
+
 1163 sayılı Kanun'un 23. maddesinde; "Ortaklar bu kanunun kabul ettiği esaslar dahilinde hak ve vecibelerde eşittirler" ifadesine yer verilmiştir. Kooperatifler hukukunda mutlak değil, nispi eşitlik ilkesi geçerlidir. Eşitlik ilkesi gereği tüm ortaklara konut tesliminin aynı tarihte ve emsal üyelerin ödemeleri nazara alınarak aynı nitelikte yapılması gerekir. Ortağa teslim edilen konutta emsallerine göre eksiklik, kusur ya da ayıp varsa bundan doğan zararlar ortakça kooperatiften istenebilir. Eksik imalat bedelinin belirlenmesinde de eşitlik ilkesi nazara alınmalı, diğer kooperatif ortaklarının konutları emsal alınarak, yapım hataları ve eksiklikler somut olarak belirlenmeli, denetime ve izlemeye elverişli rapor alınmalıdır.
 Dairelerin teslim edildiği tarih ve teslim edilme anındaki niteliği eşitlik ilkesi uyarınca değerlendirilmeli, eşitlik ilkesine aykırı biçimde eksik ve kusurlu imalatın tespit edilmesi halinde bunun, kullanıma engel olup olmadığı, bu kapsamda kira kaybı isteminin yerinde olup olmadığı irdelenmeli, aynı statüdeki diğer üyelere teslim edilen bağımsız bölümlerin ne şekilde teslim edildiğinin, eşitlik ilkesinin ihlâl edilip edilmediğinin saptanması, eksik ve ayıplı imalatın tespiti halinde bunun kira kaybına yol açıp açmadığının belirlenmesi gerekmektedir. Teslim tarihi yönünden ise kooperatif kayıtları inceletilerek, bağımsız bölümlerin teslim tarihine ilişkin genel kurullarda bir tarih kararlaştırılıp kararlaştırılmadığı, bir tarih belirlenmemiş ise bağımsız bölümlerin diğer üyelere hangi tarihte teslim edildiğinin saptanması, dayandığı delilleri sunması için davalı kooperatife olanak tanınması icap etmektedir. Konutların tamamlanmamış olması halinde, davacının da beklemesi ve bu duruma katlanması gerekir. Diğer üyelerin konutları tamamlanıp teslim edilmiş ise davacının da dairesinin bitirilip teslimini istemek hakkıdır.
 Kooperatifin diğer üyelerinden davacı ile aynı konumda olup, kooperatife borcu olduğu halde dairesini teslim alıp yararlanmaya başlayan üyelerin varlığının tespiti halinde, eşitlik ilkesi uyarınca davacının da aynı süre zarfında kira bedeli talep hakkı doğacağının kabulü gerekir.
@@ -115,6 +129,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl ve birleşe
 
 ## Yargıtay 23. HD 2015/261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/199538200)
+
 Davacı vekili, müvekkilinin dava dışı ... Konut Yapı Kooperatifi üyesi olduğunu, kendisine B Blok 7. Kat 7 no'lu dairenin tahsis edildiğini, ancak dava dışı ...'ın kooperatifle yaptığı arsa payı karşılığı inşaat sözleşmesinin feshedilmesi üzerine bu daireye bu kişi yerleştiğinden dairesini kullanmaktan mahrum kaldığını, yönetim kurulu üyeleri olan davalıların kusurunun bulunduğunu ileri sürerek, dava tarihinden geriye dönük beş yıl için kira bedelinin tahsilini talep ve dava etmiştir.
 
 …
@@ -122,6 +138,8 @@ Davacı vekili, müvekkilinin dava dışı ... Konut Yapı Kooperatifi üyesi ol
 Dosyadaki yazılara, mahkeme kararında belirtilip Yargıtay ilamında benimsenen gerektirici sebeplere ve özellikle davacı tarafça, dava tarihi itibariyle yürürlükte bulunan 6762 sayılı TTK'nın 336/5. maddesine uygun, doğrudan zararla ilgili, dava dışı arsa sahibi ile anılan kooperatif arasındaki arsa payı karşılığı inşaat sözleşmesinin feshine, davalı yönetim kurulu üyelerinin kast ya da ihmal ile sebebiyet verdikleri hususunun iddia ve ispat edilmemiş olmasına, anılan arsa payı karşılığı inşaat sözleşmesinin feshine ilişkin .... Asliye Hukuk Mahkemesi'nin 2001/365 E., 2001/451 K. sayılı dosyada davalı kooperatifin cevap dilekçesinde inşaattaki gecikmenin belediyeden kaynaklanan ruhsat sorunlarına bağlanmış bulunmasına, davacı tarafça dava dışı kooperatif tüzel kişiliğinden kira kaybına ilişkin koşulları varsa talepte bulunulmasının mümkün olmasına göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
 
 ## Yargıtay 17. HD 2014/15816 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/373183600)
 
 Dava, alacak istemine ilişkindir.
 
@@ -131,6 +149,8 @@ Somut olayda uyuşmazlık, davacı alt yüklenici( taşeron şirket) ile davalı
 
 ## Yargıtay 17. HD 2014/15813 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/373197400)
+
 Dava, kat karşılığı inşaat sözleşmesinden kaynaklanan alacak istemine ilişkindir.
 
 …
@@ -138,6 +158,8 @@ Dava, kat karşılığı inşaat sözleşmesinden kaynaklanan alacak istemine il
 Somut olayda dosya kapsamına göre, davalı TOKİ’nin arsa sahibi, davalı kooperatifin ise arsa tahsis edilen tüzel kişi olduğu, taşınmaz ile ilgili olarak davacı müflis müteahhit şirket ile davalı kooperatif arasında kat karşılığı inşaat sözleşmesi düzenlendiği, süresinde yüklenilen işin yapılmaması nedeniyle davalı kooperatif tarafından sözleşmenin feshedildiği anlaşılmaktadır. Davacı müflis müteahhit şirket, sözleşmenin tek taraflı olarak feshedilmesi nedeniyle inşaatın imalat bedelinin davalılardan tahsilini talep etmektedir.Bu nedenlerle uyuşmazlık, eser sözleşmesinden kaynaklanmakta olup, davalılardan TOKİ tacir olmadığı gibi, uyuşmazlığın her iki tarafın ticari işletmesinden kaynaklanmadığı anlaşıldığından, ticari dava niteliğinde olmayan uyuşmazlığın genel hükümler çerçevesinde Asliye Hukuk Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 17. HD 2014/13788 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/384332100)
 
 Dava, itirazın iptali istemine ilişkindir.
 
@@ -147,6 +169,8 @@ Somut olayda, uyuşmazlık, kat karşılığı inşaat sözleşmesi uyarınca da
 
 ## Yargıtay 17. HD 2014/12301 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/374828200)
+
 Dava, menfi tespit istemine ilişkindir.
 
 …
@@ -154,6 +178,8 @@ Dava, menfi tespit istemine ilişkindir.
 Somut olayda davacı, davalı kooperatif ile aralarında düzenlenen arsa payı karşılığı inşaat sözleşmesi uyarınca dairenin teslimi için kendisinden bono alındığını, bononun geçersiz olduğunu ve davalıya herhangi bir borcu bulunmadığını belirterek senedin iptali ile borçlu olmadığının tespitini talep etmiştir. Taraflar arasındaki uyuşmazlığın kaynağının bono olması nedeniyle ticari dava niteliğinde olan uyuşmazlığın Ticaret Mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 23. HD 2014/8447 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/120147300)
 
 Davacılar vekili, davalı arsa sahibi S.S. E, Konut Yapı Kooperatifi ile yüklenici olan müvekkili D, Orm. Ürün.
 
@@ -177,6 +203,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı S.S. E. K
 
 ## Yargıtay 23. HD 2014/7178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118465100)
+
 Davalı kooperatif vekili, davanın reddini istemiştir.
 
 …
@@ -193,6 +221,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl ve birleşe
 
 ## Yargıtay 8. HD 2014/6373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98558400)
+
 Davalı taraf, davacıların iddialarının yersiz olduğunu, 14.08.2003 tarihli protokolün davacı N..’in açacağı anlaşmalı boşanma davası için düzenlendiğini, bu koşulun gerçekleşmediğini, marketin (bakkal dükkanının) temliki nedeniyle davacının bir zararının olmadığını açıklayarak davanın reddini savunmuştur.
 
 Mahkemece, davacılardan N..’in tutunduğu 14.08.2003 tarihli protokolün bu kişinin davalı aleyhine anlaşmalı boşanma davası açmak amacıyla düzenlenmiş olduğunu, ne var ki, davacının böyle bir dava açmadığını ve protokolün Hakim tarafından onaylanmadığını, boşanma davasının davalı Kemal tarafından şiddetli geçimsizlik sebebine dayalı olarak açıldığını, bu hukuki sebep nedeniyle davanın davacının iddia ettiği gibi bir yükümlülük altına girmediğini, ayrıca davacı tarafın ortak işletilen market nedeniyle maddi bir zararının doğduğunu kanıtlayamadığı gerekçeleri ile davanın reddine karar verilmiştir.
@@ -206,6 +236,8 @@ Toplanan deliller tüm dosya kapsamından; davacı tarafın tutunduğu haricen d
 Davacılar vekilinin temyiz itirazları açıklanan bu nedenle yerindedir. Kabulü ile hükmün 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428 maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/1035 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/109955100)
 
 Davalı vekili, müvekkilinin 10.11.1997 tarihli sözleşmenin 4. maddesinde yer alan arsa sahibinin muvafakatine istinaden bu yeri 15.12.1997 tarihinde davacıya devrettiğini, davacı ile müvekkili arasında imzalanan 10.10.1998 tarihli inşaat sözleşmesi ile de inşaat işinin yapımının müvekkili tarafından üstlenildiğini, sözleşmede inşaatın yapım şartları ile yapılacak hak edişlerin belirlendiğini, bu sözleşme ile müvekkilinin arsa payı karşılığı inşaat sözleşmesinden kaynaklanan bir borcu kalmadığını, daireleri teslim edecek kişinin yüklenici konumunda olan davacı olduğunu savunarak, davanın reddini istemiştir.
 
@@ -224,6 +256,8 @@ Eskişehir Asliye Ticaret Mahkemesi'nin 2004/591E, 2009/481 K. sayılı dosyası
 SONUÇ :Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin tüm, davalı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2014/998 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105781300)
 
 Gerçekten de, 09.11.2000 tarihli ek sözleşmenin herhangi bir hükmünde, asıl sözleşmede uygulanan birim fiyat esasından vazgeçildiği, arsa sahiplerine verilecek bağımsız bölümlerle ilgili olarak getirilen düzenleme haricinde işin götürü bedelle yapılacağı kararlaştırılmamıştır. Kaldı ki, ek sözleşmede arsa payı karşılığı inşaat yapım sözleşmesi gereği arsa sahipleri hissesine isabet eden bağımsız bölümlerle ilgili yukarıda izah edilen götürü bedel kabul edildikten sonra, yüklenici kooperatif hissesine düşen bağımsız bölümlerdeki eksik işler için ayrıca ek sözleşme düzenleneceği ifade edilmiştir. Buna göre, dava dışı arsa sahiplerine teslimi gereken 31 adet villa haricinde kalan diğer imalatlar bakımından yapılacak ödemelerde taraflar arasında imzalanan 08.06.1995 tarihli sözleşmenin 4 ve 9. maddeleri uyarınca birim fiyat esasının uygulanacağı kuşkusuzdur.
 

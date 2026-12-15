@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2021/539 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649695100)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; davacıya ... blok 1. katta yer alan 5 nolu dairenin tahsis edildiği, bu projede bodrum katta konut yer almadığı, proje değişikliği ile bodrum katta da konut yapıldığı, ancak değişiklik sonrası davacıya tahsis edilen daire 1. katta yer alan 8 nolu daire olması gerekirken, bir alt kat olan zemin katta 5 nolu dairenin davacıya verilmek istendiği, davacının proje değişikliği nedeniyle hak kaybına uğradığı, davacının seçtiği 1. kattaki dairelerin tümünün sahiplenilmiş olduğu, davacıya seçtiği dairenin eşdeğerde bir dairenin tahsisinin mümkün olmadığı, davacının kendisine verilmesini talep ettiği dairenin dava tarihindeki değerinin 115.000,00 TL olarak hesaplandığı, 12/08/2020 tarihli ek rapor raporda Yargıtay uygulamasına göre yapılan hesaplamada davacının kooperatif ortaklığı sebebiyle yaptığı ödemelerin karşılığında dava tarihi itibariyle 74.83434 TL alacağının bulunduğu gerekçesiyle bu miktarın dava tarihinden işleyecek yasal faizi ile birlikte davalı kooperatiften tahsiline, fazla talebin reddine karar verilmiştir.
 
 …
@@ -32,6 +34,8 @@ Somut uyuşmazlıkta, davacıya tahsisli dairenin 1. kat 5 nolu bağımsız böl
 Açıklanan nedenler ile ilk derece mahkeme kararında hukuka aykırılık görülmediğinden, davalı vekilinin istinaf talebinin HMK'nın 353/1.b.1 bendi gereğince esastan reddine karar verilmesine dair aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 45. HD 2021/518 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/662133900)
 
 Üyelik devir sözleşmesi yapıldığı tarih itibariyle sözleşmenin yanları arasında geçerli sonuç doğurmasına karşın, kooperatif bakımından ise 1163 Sayılı Kooperatifler Kanunu'nun 14/3. ve ana sözleşmenin 17/1. ve 2. maddeleri hükümleri gereği, devrin kooperatife bildirilmesi ve yönetimin makul sürede yapacağı inceleme sonunda devir alanın ortaklık şartlarını taşıması durumunda devir alanı makul süre içerisinde üyeliğe kabulü kararı verdiği tarihte hüküm ifade eder. 17/1. madde hükmünde yer alan yazılı başvuru koşulu, devrin geçerliliğine ilişkin olarak değil, devrin kooperatife iletilmesi ve kabulü için ispat bakımından sevk edilmiştir. Bu nedenle, kooperatif üyelik hakkının devredildiğinin davadan önce davalı kooperatife bildirilmemesi, devir alanın hakkına olumsuz bir etki yapmaz. Devir alanın açtığı üyeliğin tespiti davası ile davalı kooperatife üyelik başvuru yapılmış gibi olduğundan, üyelik koşullarını taşıdığının belirlenmesi halinde devir alanın üyeliğinin tespitine kararverilmesi gerekir.
 (Yargıtay 23.Hukuk Dairesinin 03.11.2014 gün ve 2014/2015 E 2014/6905K sayılı ilamı) Hükme esasalınan bilirkişi heyet raporunda da belirtildiği üzere, davacının AB blok 36 no lu daire yönünden 10.03.2006 tarihinde kooperatife üye olduğu ve bu ortaklık hak ve hissesini daha sonra devrettiği konusunda bir uyuşmazlık bulunmamaktadır. 15.03.2007 tarihinde dava dışı ... tan B1 blok 2 numaralı daire için dosyaya sunulan ve taraflar arasında düzenlenen devir sözleşmesi ile ortaklık hakkını devraldığı ancak bu devrin ise kayıtlara işlenmediği anlaşılmaktadır. İş bu nedenle 2 no lu daire yönünden dava dışı ... şirketinin devredecek bir üyelik hakkı bulunup bulunmadığı kayıtlarda sabit değildir. Ayrıca davacının bu ortaklığı devraldıktan sadece 1 gün sonra yani 16.03.2007 tarihinde bu dairenin aidatların peşinen 30.00 TL ödediği nazara alındığında davacının, 15.03.2007 tarihli devir sözleşmesi ile kooperatife ortak olduğu sonucuna ulaşıldığı belirtilmekle; davacının kooperatif üyesi olduğu yönündeki tespitinin dosyada yer alan bilgi ve belgelerle uyumlu olduğu anlaşılmaktadır.B1blok 2 no lu bağımsız bölümün tescili talebi yönünden;
@@ -48,6 +52,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı ve davalı is
 
 ## İstanbul BAM 45. HD 2021/395 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/654320600)
+
 Mah. ... ada ... parselde mukim 759,20 m2 parsellerinde bulunan arsalarda mevcut binaların bağımsız bölümlerinde üzerinde arsa payı ve bu arsa payına bağlı olarak kat mülkiyeti tesis edildiğini fakat hali hazırda kendi mülkiyetinde bulunan bu tapuları ortaklarına devretmediğini, şu an için bu bağımsız bölümlerin mülkiyeti, kooperatif tüzel kişiliği uhdesinde olduğunu fakat, kooperatif yönetimince ortaklara ilgili kat mülkiyeti tapularının dağıtımına başlanması halinde müvekkil için telafisi çok güç ve hatta imkansız sonuçlar doğacağını, bu nedenle mahkeme tarafından yapılacak yargılama neticesinde muarazanın giderilmesinin mümkün olması halinde ise müvekkilin arsa payı denkleştirilmeye tabi tutulacağından ve müvekkilin arsa payında değişiklik olacağından ötürü bu denkleştirmenin de sağlıklı olması açısından yargılama sonuçlanıncaya kadar davalı kooperatif uhdesinde bulunan taşınmazların ortaklara ya da başkaca 3. kişilere devrinin tedbiren engellenmesi ve imar barışından yararlanmak sureti ile kat mülkiyetine geçiş sürecinin yargılama nihayete erene kadar tedbiren olduğu yerde durdurulmasına karar verilmesi, muarazanın tespitinde ve bu muarazanın giderilmesine karar verilmesini
 talep etmiştir.Mahkemenin 15/02/2021 tarihli ara kararı ile davacının ihtiyati tedbir talebinin yargılamayı gerektirmesi nedeniyle ve HMK 389 maddesindeki şartlar oluşmadığından bu aşamada reddine karar verilmiştir.Davacı vekili tarafından dava dilekçesindeki nedenler tekrarlanarak istinaf yasa yoluna başvurulmuştur.Talep, davalı kooperatif bünyesinde bulunan kat mülkiyeti tesis edilen bağımsız bölümlerin, Kooperatif Kanunu 23. Maddesinden kaynaklanan eşitlik ilkesine aykırılık iddiasına dayalı kooperatif ortaklarına devrinin ihtiyati tedbir yolu ile durdurulması istemine ilişkindir.
 
@@ -55,6 +61,8 @@ HMK'nın 389. maddesinde, ihtiyati tedbirin şartları düzenlenmiş olup, 1. f�
 Buradaki ispatın ölçüsü, “yaklaşık ispat” kuralına göre belirlenir.Somut olayda; davalı kooperatifin imar barışından yararlamak sureti ile mevcut parseller üzerinde bulunan yapılarda, kat mülkiyeti tesis etmek amacı ile 10/03/2019 tarihinde genel kurul kararı alındığı, alınan genel kurul kararının, her bir blokun bulunduğu imar parselinde münferit olacak şekilde kat mülkiyeti tesis edeceği dolayısıyla Kooperatif Kanununun 23. Maddesindeki eşitlik ilkesine aykırı olduğu iddiası ile tüm bağımsız bölümlerin ortaklara devrinin önlenmesi amacıyla ihtiyati tedbir kararı verilmesi talep edilmiştir. Bu aşamada dosyaya herhangi bir delil sunulmamış, koopretif kayıtları incelememiştir. Bu nedenle davacının, iddialarının ispatlamasının yargılama sonucu belirlenebileceği, bu aşamada yaklaşık ispat koşulu gereçekleşmediği görülmekle, mahkemece verilen ihtiyati tedbir talebinin reddine dair verilen kararın yerinde olduğu anlaşılmıştır. Sonuç olarak, mahkemece verilen karar usul ve yasaya uygun bulunduğundan ihtiyati tedbir talep eden davacı şirket vekilinin istinaf başvurusunun HMK 353/1-b1 maddesi uyarınca esastan reddine karar vermek gerekmiş olup, aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 17. HD 2021/167 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632996700)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; davalı kooperatifin davacı ile aynı konumdaki diğer üyelere 2013 yılı Mayıs ayında A6 Bloktaki daireleri teslim ettiği, davacının 2014 yılı Şubat ayına kadar dairelerini teslim alamadığı, bu durumun nisbi eşitlik kuralına aykırılık teşkil ettiği ve 9 aylık geç teslim nedeniyle davacının 60.300,00 TL kira kaybı bulunduğu gerekçesiyle davanın kısmen kabulü ile 60.300,00 TL'nin 25/03/2013 tarihinden işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmiştir.
 
@@ -72,6 +80,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere,1-Dosya kapsamı ve delil
 
 ## İstanbul BAM 45. HD 2021/150 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/640884400)
+
 1163 sayılı Kooperatif Kanunun 23. maddesinde "Ortaklar bu kanunun kabul ettiği esaslar dahilinde hak ve vecibelerde eşittirler" hükmü yer aldığından, bu durumda davacı kooperatifin diğer üyelerden aidat tahsil edilip edilmediğine ilişkin aidat kayıtlarını sunması, davalı gibi aidat ödemelerini yapmayan üyeler yönünden nasıl tasarrufta bulunulduğunun belgelendirilmesi, üyelerden tahsil edilen ve inşaat finansmanına ilişkin olmayıp, kooperatifin genel giderleri yönünden tahsil edilen aidatlara ilişkin kayıtları ibraz etmesi gerekmesine rağmen dosyaya bu belgeler, kooperatif defter ve kayıtlar sunulmamış, davacı vekili 02/05/2016 tarihli dilekçesi ile mahkemeye ve bilirkişilere sunulacak herhangi bir ilave belge olmadığını, tüm belgelerin dosyaya ibraz edildiğini beyan etmiştir.İspat; davaya konu yapılan hakkın gerçekten var olup olmadığının anlaşılması, maddi hukukun o hakkın doğumunu veya sona ermesini kendisine bağladığı vakıaların doğru olup olmadığının tespit edilmesi sonucunda mümkün olur. Davaya konu hakkın ve buna karşı yapılan savunmanın dayandığı vakıaların var olup olmadıkları hakkında mahkemeye kanaat verilmesi işlemidir (KURU, B.:
 Hukuk Muhakemeleri Usulü, İstanbul 2001,6. b., 2.c., s. 1966 ). TMK'nın 6. maddesi gereğince "Kanunda aksine bir hüküm bulunmadıkça, taraflardan her biri, hakkını dayandırdığı olguların varlığını ispatla yükümlüdür", HMK'nın 190. maddesi gereğince "İspat yükü, kanunda özel bir düzenleme bulunmadıkça iddia edilen vakıaya bağlanan hukuki sonuçtan kendi lehine hak çıkaran tarafa aittir.". Somut olayda, yukarıda yapılan açıklamalar ışığında davacı davasını ispat edememiştir. İlk derece mahkemesince ispatlanamayan davanın reddine karar verilmesi gerekirken, davanın kısmen kabulü yönünde hüküm tesisi yerinde değildir. Davalı tarafça kötüniyet tazminatı talep edilmiş olmakla, İİK 67/2.maddesinde "...borçlunun itirazının haksızlığına karar verilirse borçlu; takibinde haksız ve kötü niyetli görülürse alacaklı; diğer tarafın talebi üzerine iki tarafın durumuna, davanın ve hükmolunan şeyin tahammülüne göre, red veya hükmolunan meblağın yüzde yirmisinden aşağı olmamak üzere, uygun bir tazminatla mahkum edilir." hükmü yer almaktadır.
 
@@ -80,6 +90,8 @@ Hukuk Muhakemeleri Usulü, İstanbul 2001,6. b., 2.c., s. 1966 ). TMK'nın 6. ma
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1.b.2 bendi gereğince KABULÜ ile Bakırköy 1. Asliye Ticaret Mahkemesinin 2014/386 E. 2017/817 K. sayılı 20/11/2017 tarihli kararının KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE …
 
 ## İstanbul BAM 17. HD 2020/1082 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579795600)
 
 Dava, kooperatif genel kurul kararının iptali istemine ilişkindir.
 
@@ -92,6 +104,8 @@ Fakat söz konusu yasanın, sadece eşitlik ilkesinden mutlak veya nisbi eşitli
 Uygulamada, kooperatif ile ortak arasındaki anlaşmazlıklarının çoğunluğunun ödemelere ilişkin olduğu görülmektedir. Parasal yükümlülük, kooperatife karşı her türlü akçeli yükümlülüğü ifade etmektedir. Kooperatif amacının gerçekleşebilmesi için üyelerinin yükümlülüklerini yerine getirmesi beklenen bir sonuçtur. Ancak, bu yükümlülüğünün yerine getirtilmesi için alınan kararların, kanuna, ana sözleşme hükümlerine ve iyi niyet esaslarına aykırı olmaması gerekir. Aksi halde, 1163 sayılı Kooperatifler Kanunun 53. maddesi kapsamında genel kurul kararının iptali sonucu doğabilecektir. Somut olayda, davalı kooperatifin almış olduğu genel kurul kararları, genel kurul kararlarının iptaline dair verilen kararlar ve özellikle gecikme zammını ödeyen üyelerin varlığı karşısında, iptali istenen genel kurul gündem maddesinin, yasanın 23. maddesindeki düzenlemeye uygun düşmediği kanaatine varılmıştır.
 
 ## İstanbul BAM 13. HD 2019/1448 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/540791100)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk derece Mahkemesi 14/05/2019 tarih 2018/965 Esas - 2019/501 Karar sayılı kararında;"...Davanın belirsiz alacak davası türünde açılabilmesi için, davanın açıldığı tarih itibariyle uyuşmazlığa konu alacağın miktar veya değerinin tam ve kesin olarak davacı tarafça belirlenememesi gerekir. Belirleyememe hali, davacının gerekli dikkat ve özeni göstermesine rağmen miktar veya değerin belirlenmesinin kendisinden gerçekten beklenilmemesi durumuna ya da objektif olarak imkansızlığa dayanmalıdır.
 
@@ -109,6 +123,8 @@ Olduğu, sözleşmenin 3.cü maddesine sözleşme süresinin 01/06/2018-31/05/20
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 sayılı HMK' nun 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2019/1084 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/509595700)
 
 İLK DERECE MAHKEMESİ KARARI:İlk derece mahkemesince, davacının, davalı kooperatifin kurucu üyesi olduğu, en son düzenlenen 30/12/2017 tarihli bilirkişi heyeti raporunda da belirtildiği üzere davacının diğer kurucu üyelerle aynı statü ve koşullara sahip olduğu, diğer kurucu üyelere tahsis edilen daire gibi davacıya da dairesinin teslim edilmesi gerektiği, ancak davalı kooperatifin davacı üyeye tahsis edebileceği dairesi bulunmadığından eşdeğer dairenin dava tarihi itibariyle, rayiç değeri olan 150.000,00 TL' nin yasal faizi ile birlikte davalıdan tahsiline ve davacıya verilmesine fazlaya ilişkin ıslah talebinin reddine karar verilmiştir.
 

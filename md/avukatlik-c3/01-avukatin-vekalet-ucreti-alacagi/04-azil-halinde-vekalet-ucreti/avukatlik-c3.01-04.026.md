@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2022/2874 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825603800)
+
 Nolu 15.04.2015 tarihli ilamında belirtildiği üzere; İlke olarak her dava, açıldığı tarihteki fiili ve hukuki sebeplere göre hükme bağlanır. Ne var ki, dava açıldıktan sonra meydana gelen bir olay nedeniyle dava konusunun ortadan kalkması; eş söyleyişle tarafların, davanın esası hakkında karar verilmesinde hukuki yararının kalmaması halinde işin esası hakkında infaz kabiliyeti olan bir hüküm kurulmamaktadır. Dava sırasında borcun ödenmesi, dava konusu menkul malın davacıya teslim edilmesi, kiralananın tahliye edilmesi, taşınmaza yönelik müdahaleye son verilmesi, dava konusu taşınmazın kamulaştırılması gibi hallerde mahkemece dava- nın konusuz kalması nedeni ile karar verilmesine yer olmadığına karar verilmelidir. 6100 sayılı Hukuk Muhakemeleri Kanunu (HMK)’nun “Esastan Sonuçlanmayan Davada Yargılama Gideri” başlıklı 331.maddesinin 1.fıkrasında; davanın konusuz kalması sebebiyle davanın esası hakkında bir karar verilmesine gerek bulunmayan hâllerde, hâkimin, davanın açıldığı tarihteki tarafların haklılık durumuna göre yargılama giderlerini takdir ve hükmedeceği düzenlen- miştir.
 Bu durumda mahkemenin yargılamaya devam ederek dava açıldığı zaman hangi tarafın haksız olduğunu tespit etmesi ve tutumuyla dava açılmasına sebep olan tarafı yargılama gideri ile mahkum etmesi gerekmektedir. Buraya kadar yapılan açıklamalardan sonra “vekalet ücreti” kavramı üzerinde durul- masında yarar vardır. Davada kendisini bir vekil (kural olarak, avukat) ile temsil ettirmiş olup da davayı kazanan taraf lehine, diğer yargılama giderleri ile birlikte bir de Avukatlık Kanunu (A.K.) uyarınca (m. 169) vekalet ücreti ödenmesine hükmedilir (HMK m. 323/1-ğ). Mahkeme tarafından, bu vekalet ücretinin hesabında, davayı kazanan tarafın avukatı ile arasındaki vekalet ücreti sözleşmesinde karar- laştırılan ücret değil; Avukatlık Asgari Ücret Tarifeleri esas alınır. Avukatlık ücretinin takdirinde, hukuki yardımın tamamlandığı veya dava sonunda hükmün verildiği tarihte yürürlükte olan tarife esas alınır(AK m. 168/3).
 
@@ -29,6 +31,8 @@ Davada haklı çıkan taraf lehine vekalet ücretine hüküm olunabilmesi için,
 Davanın tamamen kazanılması veya reddedilmesi durumunda, nispi vekalet ücreti müddeabihin değeri üzerinden hesaplanır. Davanın kısmen reddi halinde ise, kabul edilen miktar için davacı, reddedilen miktar için de davalı lehine vekalet ücreti takdir edilir. b.)Konusu parayla değerlendirilemeyen bir şey olan davalarda (örneğin, boşanma davası gibi şahıs varlığı haklarına ilişkin davalarda) vekalet ücreti, maktu tarifeye göre takdir edilir. Somut olaya gelince; Dava konusu uyuşmazlık kaçak elektrik tüketim bedeline ilişkin olup davacı tarafından davalı hakkında düzenlenen kaçak elektrik tespit tutanakları, tahakkuk vs belgeler dosyaya ibraz olunmuştur. Mahkemece aldırılan bilirkişi raporu ile de; davacının dava konusu kaçak kullanım nedeniyle takip tarihi itibariyle davalıdan talep edebileceği alacağın toplam 37.226,96 TL olduğu tespit edilmiş olup bu rakam takip talebinde yer alan rakam ile örtüşmektedir.
 
 ## İstanbul BAM 44. HD 2022/1693 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834941400)
 
 Davacının yazarı olduğu kitapların toplam 500 adet basım ve yayınının, tanıtımının davalı tarafından üstlenilmesine rağmen düşük kalitede basıldığı, yeterli tanıtım yapılmadığı, bu sebeple kitabın toplam 80 adet satıldığı, satışların düşük kalmasının davalının kendisine sözleşmede üstlenilen bilgi verme, satışları takip etme yükümlülüğünün yerine getirilmemesi sebebiyle olduğu sabit görülmekle bu durumun davacıya manevi yönden elem ve ızdırap vereceği muhakkak olmakla Mahkemece taktir edilen manevi tazminat isabetli görülmüş, aksine dair davalının istinaf sebebi yerinde bulunmamıştır.Yargılama giderlerinden sayılan ve 6100 Sayılı HMK'nın 323. maddesi, 1136 Sayılı Avukatlık Kanununun 169. maddesi ve Avukatlık Asgari Ücret Tarifesi'nin 1. inci maddelerinde düzenlenen, ancak müstakil bir varlığı olmayan ve ait olduğu davanın konusunu teşkil eden hak ve alacağa sıkı sıkıya bağlı bulunan avukatlık ücretinin, davada haksız çıkan tarafa yükletilmesi gerekir. Davacının dava ettiği manevi tazminat talep değeri 7.500-TL olup Mahkemece 3.000-TL'ye hükmedilmiştir. Neticesinde Mahkemece davacı ve davalı yararına ayrı ayrı 3.000,00 TL vekalet ücretine hükmedilmiştir.
 AAÜT uyarınca manevi tazminat talebi yönünden davadaki diğer taleplerden ayrı vekalet ücretine hükmedilmesi gerekir, kabul edilen miktarı aşar mahiyette davacı lehine vekalet ücretine hükmedilemez, ret edilen kısım açısından da davalı lehine hükmedilecek vekalet ücreti kabul açısından davacıya verilen vekalet ücretinin aşamaz. Davalının yargılama safhalarında kendini vekil ile temsil ettirdiği, 22.02.2018 tarihli celsede kendisinin davayı bizzat takip edeceğini bildirdiği tespit edilmekle, 6100 Sayılı HMK'nın 323/1-g,ğ, 326, 330, ve 332. maddeleri gereğince vekalet ücreti taraf lehine verildiğinden ve davalı kendini yargılama safhalarında vekil ile temsil ettirdiğinden davalı lehine vekalet ücreti taktirinde bir isabetsizlik bulunmamış, yine davacı lehine haklılığı oranında verilen vekalet ücreti de isabetli bulunmuştur.
@@ -39,6 +43,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1/a- Usûl ve yasaya uygun
 
 ## İstanbul BAM 12. HD 2022/1584 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834079200)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, taraflar arasındaki sözleşmede davalının sözleşmeye aykırı davranması halinde cezai şart ödeyeceği kararlaştırılmış ise de davalı asilin eğitimi, yaptığı işin niteliği ve önemi dikkate alındığında, çok nitelikli ve karar verici, yön tayin edici bir konumda olmadığı, yazılı olarak kararlaştırılan cezai şartın tek taraflı ve genel işlem şartı niteliğinde hazırlanıp karşı tarafla müzakere edilmeyip imzalanmak zorunda bırakıldığı, bu haliyle de Borçlar Kanunu hükümlerine göre geçersiz olduğu, aksi durumda cezai şart istenebilmesi için davacı şirketin maddi bir zararının olması gerektiği, dosyadaki bilirkişi raporunda ise davacı şirketin, karlılığında bir değişikliğin olmadığının tespit edildiği, manevi tazminatın zarar ve diğer koşullarının gerçekleşmediği gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -48,6 +54,8 @@ Ne var ki, dosya kapsamında davalının davacıdan sonra çalışmaya başladı
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun KABULÜNE, İstanbul 9. Asliye Ticaret Mahkemesi'nin 2015/867 Esas - 2019/1092 Karar sayılı 11/09/2019 tarihli kararının, HMK.'nun 353(1)b-2 gereği KALDIRILMASINA;"Davanın kısmen kabulüne …
 
 ## Ankara BAM 26. HD 2022/1493 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/781236700)
 
 Davacılar vekili, 16.06.2018 tarihinde davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ... plakalı araç sürücüsünün şerit ihlali yaparak karşı şeritten gelen dava dışı ... plakalı araçla çarpıştığını, kazada ... plakalı araçta yolcu olarak bulunan davacılardan ... ve ...’in kızı, ...’ın annesi ...'in vefat ettiğini, kaza tutanağına göre ... plaka sayılı araç sürücüsünün %100 kusurlu olduğunu, davayı açmadan önce 12.12.2018 tarihinde davalı şirkete başvuru yapmalarına rağmen ödeme yapılmadığını belirterek, HMK’nın 107. maddesi gereğince fazlaya ilişkin hakları saklı kalmak üzere davacılardan anne ... için 40.000,00 TL, baba ...
 
@@ -116,6 +124,8 @@ Somut olayda, davacının 22.03.2013 tarihli genel kurulda 2 yıl süre ile yön
 
 ## İstanbul BAM 45. HD 2021/890 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680429000)
+
 Dava, İİK'nun 154 vd maddelerinde düzenlenmiş olan, iflas yoluyla takip sonucu, borçlunun icra takibine itirazı nedeniyle açılan itirazın kaldırılması ve iflas davasıdır.
 
 …
@@ -129,6 +139,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalının istinaf b
 
 ## İzmir BAM 11. HD 2021/774 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665717000)
+
 Davalılar ..... ve ..... vekili, müvekkili .....'nin olayda kusur bulunmadığını, diğer sürücü davalı .....lı'nın kusurlu olduğunu, müvekkilinin hızlı olduğu iddialarının doğru olmadığını savunarak davanın reddini istemiştir.
 
 …
@@ -140,6 +152,8 @@ Davalılar ..... ve ..... vekili, müvekkili .....'nin olayda kusur bulunmadığ
 İİK 120/2. maddesi uyarınca .....'ın dosya davacılarından olan kesinleşmiş ilama konu alacağının tahsili yönünde başlattığı icra takip dosyasında davacılardan olan alacağı nedeniyle dava hakkının haczi ve davayı yürütme yetkisi verilmiştir. ..... dava dilekçelerini hazırlayan ve belli bir süre dava dosyasında vekillik görevini yapan avukat olup, yargılama sırasında davacılar tarafından azledilmesi üzerine vekalet ücreti alacağının tahsili istemli dava açmış ve dava kısmen kabul ile sonuçlanmıştır. İstinaf denetiminden geçerek karar kesinleşmiştir. Her ne kadar İİK 120/2. maddesi gereğince yetki verilmiş ise de, bu yetki alacağın temliki gibi davacılar yerine geçerek yetki ve hak sahibi lehine ve ayrıca aleyhine hüküm kurulması sonucunu doğurmayacaktır. Yapılan yargılama sonucunda davacılar lehine ve aleyhine karar verilecek, karar başlığında ve gerekçede ihtiyati haciz alacaklısının hak ve yetkileri belirtilmesi gereklidir. Hüküm bu yönden de hatalı olup, davalı ..... ile haciz alacaklısının bu yöndeki istinaf itirazları yerindedir.
 
 ## İstanbul BAM 43. HD 2021/640 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666026300)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu ilk derece Mahkemesince dava hakkında, "Davacıların murisi ...'in banka ile akdettiği kefalet sözleşmesi niteliğini arz eden bir belgeye rastlanmadığından ... ile banka arasında geçerli bir kefalet ilişkisi bulunmadığı, aralarındaki hukuki ilişkinin dava dışı şirkete kullandırılan kredinin ödenmemesi nedeniyle kurulan ipotek ilişkisi olduğu kabul edilmiştir. Davacıların murisi, dava dışı şirketin doğmuş doğacak borçlarının teminatı olarak maliki olduğu yukarıda belirtilen taşınmazları, davalı banka lehine ipotek vermiştir.
 
@@ -164,6 +178,8 @@ Yukarıda yapılan açıklama ve tespitler gereğince; taraflar arasında görü
 Maddesine eklenen geçici 4. maddesinin son cümlesinde maktu avukatlık ücretinin davalı ortaklık üzerinde bırakılacağını hüküm altına aldığı, bahsi geçen düzenlemenin HMK ve 1136 sayılı avukatlık yasasına göre daha özel bir düzenleme olduğundan bu hüküm gereğince avukatlık ücreti tayini gerektiği anlaşıldığından, ilk derece mahkemesince verilen kararda usul ve yasaya aykırı bir yön bulunmadığı, anlatılan yasal düzenlemeler gereğince, tarafların istinaf başvuru talebinin HMK'nın 353/1.b.1 maddesi gereğince esastan reddi gerektiği görüş ve kanaatiyle aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 19. HD 2020/769 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579351700)
 
 …
 

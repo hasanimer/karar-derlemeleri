@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2019/387 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/487219600)
+
 Hukuk Dairesi 11/01/2010 tarih, 2009/14360 Esas, 2010/103 Karar) İİK 257. maddesinde ihtiyati haczin şartlarının tahdidi bir şekilde belirlenmiş olup, aksi yöndeki gerekçelerle gayrinakit alacaklarına ilişkin ihtiyati haciz talebinin reddinin hatalı olduğunu, İleri sürerek istinaf başvurusunun kabulü ile, ilk derece mahkemesi kararının istinaf incelemesi sonucu müteselsil kefil ... yönünden istinaf incelemesi sonucu ihtiyati haciz talebinin reddine ilişkin kararının kaldırılarak, müteselsil kefil yönünden 2.089.785,87 –TL. (1.715.445,87 -TL nakit +374.340,00-TL gayrinakit) müvekkili banka alacağının tahsilini teminen, Genel Kredi Sözleşmesindeki hükümler doğrultusunda teminatsız olarak, borçlunun taşınır ve taşınmaz mallarının, üçüncü şahıslardaki hak ve alacaklarının ihtiyaten haczi ile yargılama giderleri ile vekalet ücretinin borçluya tahmiline karar verilmesini talep etmiştir.
 
 …
@@ -28,6 +30,8 @@ Hukuk Dairesi 11/01/2010 tarih, 2009/14360 Esas, 2010/103 Karar) İİK 257. madd
 HÜKÜM : Yukarıda açıklanan nedenlerle; İhtiyati haciz talep eden vekilinin istinaf başvurusunun KISMEN KABULÜ ile, Bakırköy 7. Asliye Ticaret Mahkemesi'nin 03/12/2018 tarih ve 2018/547 D.iş 2018/551 Karar sayılı kararının HMK 353/1-b2 maddesi uyarınca müteselsil kefil ... yönünden KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2019/383 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/488856300)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, bilirkişi raporu ve dosya kapsamı itibari ile davanın kısmen kabulü ile İstanbul ...
 
@@ -42,6 +46,8 @@ TBK nun 6455 sayılı kanunla değişik 584/3 maddesine göre ; şirket veya iş
 Davalı vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2019/294 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/485818800)
 
 HMK’nın 17. Maddesi uyarınca “Tacirler veya kamu tüzel kişileri aralarında doğmuş veya doğabilecek bir uyuşmazlık hakkında bir veya birden fazla mahkemeyi sözleşmeyle yetkili kılabilirler. Taraflarca aksi kararlaştırılmadıkça dava sadece sözleşme ile belirlenen bu mahkemelerde açılır”. Anılan yasal düzenleme karşısında yetki sözleşmesi tacirler veya kamu tüzel kişileri arasında yapıldığı takdirde geçerlidir. Somut olaya gelindiğinde, müşterek borçlu ve müteselsil kefil sıfatıyla sözleşmeyi imzalayan borçlu ...’nın tacir olduğuna dair dosyaya yansıyan bir delil bulunmamaktadır. Ancak müteselsil kefil sıfatıyla sözleşmeye imzalayan borçlu tacir olmasa bile tacirler arasında yetki sözleşmesi, TTK'nun 7. maddesinde öngörülen teselsül karinesi gereğince kefil yönünden de bağlayıcı olacağından, yetkiyle ilişkin istinaf başvurusu yerinde değildir (Yargıtay 19.HD'nin 11/12/2017 tarihli, 2016/14598 E., 2017/7866 K.sayılı emsal kararı). Dosya kapsamında ipoteklerin asıl borçluların borcu için verildiği, kefalet sözleşmesinden doğan borç için verilmediği anlaşılmakla ve alacaklının kefilli ayrıca takip etme hakkına sahip olduğu da anlaşılmakla bu konudaki istinaf nedenleri yerinde değildir.
 Genel işlem koşullarına dair itiraz sebepleri İİK'nın 265. maddesi kapsamında incelenemez.İtiraz eden borçlunun kefalet sözleşmesini, asıl borçlu şirketin ortağı olarak imzaladığı anlaşılmakla, 28.03.2013 tarihli 6455 sayılı Kanun'la değişik TBK'nın 584/3. maddesi uyarınca, eş rızasının bulunmadığına ilişkin istinaf nedeni yerinde görülmemiştir.Açıklanan bu gerekçelerle, HMK'nın 353/1.b.1.maddesi uyarınca dosya üzerinden yapılan inceleme sonucunda, istinaf başvurusunun reddine dair aşağıdaki karar verilmiştir.
@@ -59,6 +65,8 @@ Aval veren, lehine aval verilenin ileri sürebileceği ve senedin şekline iliş
 
 ## İstanbul BAM 12. HD 2018/803 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/417460700)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, kredi sözleşmesi döneminde müteselsil kefil ...'nın eş rızasının alınmadığını, diğer davalı yönünden kefalet sözleşmesinin geçerli olduğu ,davalı ....hakkındaki davanın reddine, davalı ... yönünden açılan davanın kabulü ile, İstanbul ... İcra Dairesinin ... sayılı dosyasında davalı ...'nın vaki itirazının iptaline , 25.704-TL asıl alacak olmak üzere toplam 25.998,36- TL üzerinden devamına, alacağın %20 si üzerinden hesaplanan 5.199,67 -TL icra inkar tazminatının davalı .... 'dan tahsiline , davalıların kötüniyet tazminatı talebinin reddine karar verilmiştir.
 
 …
@@ -73,6 +81,8 @@ Davacı vekili ile davalılar vekilinin vekilinin istinaf başvurusunun HMK 'nun
 
 ## İstanbul BAM 12. HD 2018/375 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/401271100)
+
 İlk derece mahkemesi, HMK 390/3 maddesindeki yaklaşık ispat koşulu gerçekleşmediğinden ve İİK'nın 72/3 maddesi uyarınca icra takibinden sonra takibin durdurulmasına karar verilemeyeceğinden davacının ihtiyati tedbir talebinin reddine karar vermiştir. Dosya içerisinde mevcut 29.01.2014 tarihli kefalet sözleşmesinin davacı tarafından imzalandığı anlaşılmaktadır. Bu sözleşmeye göre davacının müteselsil kefaletin doğmuş ve doğacak tüm borçları kapsadığı .... Ltd. Şti.'nin asaleten ve kefaleten kullanacağı tüm kredilere 100.000-TL kadar kefil olmayı kabul ettiği anlaşılmaktadır. Davacının. .... Ltd. Şti.'deki hissesini hissesini 01.12.2014 tarihinde ...'ye devrettiği sabittir.
 Somut olayda ihtiyati tedbir talep eden davacının kefaleti ..Otomotiv şirketinin doğmuş ve doğacak tüm borçlarını kapsadığı davacının şirket ortaklığından ayrılmasının kefalet sözleşmesinin geçerliliğine bir etkisinin olmadığı gibi İİK 72/3 maddesine göre icra takibinden sonra açılan menfi tespit davasında tedbir yolu ile icra takibinin durdurulması yönünde karar verilemeyeceğinden yasal engel nedeniyle İlk Derece Mahkemesinin ihtiyati tedbir talebinin reddine ilişkin kararında bir isabetsizlik bulunmadığından istinaf başvurusunun esastan reddine karar vermek gerekmiştir.
 
@@ -81,6 +91,8 @@ Somut olayda ihtiyati tedbir talep eden davacının kefaleti ..Otomotiv şirketi
 Davacı vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2018/168 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/573668700)
 
 İLK DERECE MAHKEMESİ KARARI : Mahkemece, davanın kısmen kabulü ile, peşin satış destek primi yönünden kdv dahil 11.582,26 -usd'nin 25/11/2010 tarihinden itibaren 3095 sayılı yasanın 4-a maddesi uyarınca işleyecek faizi ile birlikte ve ayrıca ariyet mal bedeli yönünden kdv dahil 16.687,12-TL'nin 15/12/2011 tarihinden itibaren işleyecek avans faizi ile birlikte davalılardan (davalılar ... ve ...'in bu miktarlar yönünden 10.000 usd ile sınırlı olarak sorumlu tutulmak kaydıyla) müteselsilen tahsili ile davacıya verilmesine, fazlaya ilişkin ve yerinde görülmeyen istemlerin reddine karar verilmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 1. HD 2024/5457 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095669200)
+
 Davalı cevap dilekçesinde; kapalı çarşıda altın bilezik imalatı yaptığını, kendisinin davacı ..., ... Kuyumculuk ve dava dışı ... ile açık hesap şeklinde çalışarak 3-4 yıl içerisinde toplamda 20 kg kadar alacaklı olacak şekilde altın bilezik verdiğini, alacağı için Erzurum 1.
 
 …
@@ -44,12 +46,16 @@ Bu durumda, alacaklı ... ile borçlu ...’nin karşılıklı iradeleri ile 23.
 
 ## Yargıtay 12. HD 2024/1291 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044853000)
+
 Kural olarak, kredi sözleşmesinin kefilleri hakkında ipoteğin paraya çevrilmesi yoluyla takip yapılamaz ise de; kefalet borcunun teminatını oluşturmak üzere kefilin bizzat kendi taşınmazını kredi borçlusu lehine ipotek verdiği durumlarda kefil hakkında da ipoteğin paraya çevrilmesi yoluyla takip yapılması mümkündür. Bundan başka, kefilin kefalet borcunun teminatı olarak üçüncü kişi tarafından ipotek tesis edildiği hallerde de, lehine ipotek verilen kefilin tıpkı krediyi kullanan asıl borçlu gibi ipoteğin paraya çevrilmesi yolu ile takipte borçlu gösterilmesi zorunludur. Bu zorunluluk, yukarıda açıklanan yasal düzenlemeden kaynaklanan ve zorunlu takip arkadaşlığının gereği olan bir mecburiyettir.
 
 Somut olayda, ipotekli taşınmazın maliki olan ..., kredi kullanan ... ... Ltd. Şti. ile banka arasındaki kredi sözleşmesine müteselsil kefil olmuş ve kefalet borcunun teminatı olarak banka lehine ipotek vermiştir. Bu durumda sadece ipotek veren üçüncü kişi konumunda olmayıp, aynı zamanda kefalet borçlusu olarak ipotek vermiştir. İİK'nın 150/ı maddesinin başlığı "Borçlu cari hesap veya kısa, orta, uzun vadeli kredi şeklinde işleyen nakdi kredileri ve gayrinakdi kredileri teminen alınan ipotekler" şeklinde olup, bu madde kapsamına kredi kullanan şirket lehine verilen ipotekler ile bu krediye kefil olanların kefaleti nedeniyle verdikleri ipoteklerin de gireceği şüphesizdir. Bu durumda kefil, kefalet borcu için değil kefalet borcunu teminen verdiği ipotek nedeniyle asıl borçlulardan biri olarak takibin borçlu tarafında yer almaktadır. Takip öncesinde kendisine gönderilen hesap kat ihtarına karşı süresi içinde itiraz hakkı da bulunmaktadır. İpoteğin bölünmezliği ilkesi gereğince, krediyi kullandıran alacaklının kredi borçlusu için ayrı, ayrıca kefaleti nedeniyle ipotek veren kişi için aynı ipoteğe dayanarak ayrı bir takip yapması mümkün değildir.
 Ayrıca kefil, asıl borç yanında kendi kefalet borcu için de ipotek vermiş ise İİK'nın 45. maddesindeki önce rehne başvurma kuralı da uygulama alanı bulur.
 
 ## Yargıtay 11. HD 2023/4283 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933328000)
 
 Davacı vekili dava dilekçesinde; müvekkili banka ile davalı ... Alüminyum San. ve Tic. A.Ş. arasında 12.09.2012 tarihli, 3.000.000,00 TL limitli ve 05.02.2014 tarihli ve 1.250.000,00 TL limitli olmak üzere iki adet Genel Kredi ve Teminat Sözleşmesi imzalandığını, diğer davalıların kredi sözleşmelerini müteselsil kefil sıfatıyla imzaladıklarını, asıl borçlunun kredi kullanımından kaynaklanan borcunu ödememesi üzerine hesabın kat edildiğini, ancak sonuç alınamadığını, bu nedenle icra takibi başlatıldığını, ancak davalıların borca itirazı ile takibin durduğunu, itirazın haksız olduğu ileri sürerek itirazın iptaline, takibin devamına ve %20 icra inkâr tazminatına karar verilmesi talep etmiştir.
 
@@ -73,6 +79,8 @@ Somut olayda hesap kat ihtarı müteselsil kefillerin sözleşmelerde yazılı a
 
 ## Yargıtay 11. HD 2022/559 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/760935700)
+
 Davacı vekili, davalıların dava dışı Meta Abana Elek. Mot.
 
 …
@@ -91,6 +99,8 @@ SONUÇ Yukarıda (1) ve (2) numaralı bentlerde açıklanan nedenlerle hükmün 
 
 ## Yargıtay 12. HD 2021/4291 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/653325500)
+
 Para ve teminat verilmesi hakkındaki ilamların icrası İİK'nın 32 ve devamı maddelerinde düzenlenmiştir. Anılan maddede (para borcuna veya teminat verilmesine dair ilam icra dairesine verilince icra müdürü borçluya bir icra emri tebliğ eder…), İİK'nın “ilam mahiyetini haiz belgeler” başlığını taşıyan 38. maddesinde ise (Mahkeme huzurunda yapılan sulhler, kabuller ve para borcu ikrarını havi re’sen tanzim edilen noter senetleri ve temyiz kefaletnameleri ile icra dairesindeki kefaletler ilamların icrası hakkındaki hükümlere tabidir…) şeklinde düzenlemelere yer verilmiştir. İlgili yasa maddeleri ile yasa koyucu hangi belgelere dayanılarak ilamlı takip yapılabileceğini, önemine binaen titizlikle düzenlemiş gerekli gördüğü yerlerde bunu özel kanunlarla belirleyip sınırlandırmıştır. Burada gözardı edilmemesi gereken husus ise, maddede yer verilen ilamların, icrası yorum gerektirmeyecek ve açıkça tahsil hükmü (eda hükmü) taşıyan ilamlar olduğu noktasıdır. Bu nedenle eda hükmü içermeyen “tespite” ilişkin ilamlar, ilamlı icra takibine konu edilemez.
 
 İİK'nun 38. maddesinde sayılan, temyiz kefaletnameleri ise Yargıtayda icranın geri bırakılmasını sağlamak amacıyla gösterilmesi gereken teminatlardır. Kefil, noterden onaylı bir taahhüt senedi veya icra müdürü önünde tutanağa geçirilen bir irade açıklaması ile hükmün Yargıtay tarafından onanması halinde taahhüt ettiği meblağı mahkeme kararı ile mahkum olmuş gibi ödeme zorunluluğu altına girer. Bir başka ifade ile hakkında icranın geri bırakılması kararı alınmak istenen ilam Yargıtay'ca onanırsa, kefalet şartlarının gereği yerine getirilmiş olacağından, alacaklının kefile başvurma hakkı doğar. (Bkz. Tanrıver Süha, İlamlı İcra Takibinin Dayanakları ve İcranın İadesi, ..., 1996, S.125.)
@@ -101,6 +111,8 @@ SONUÇ : Davalının temyiz itirazlarının kabulü ile, ... Bölge Adliye Mahke
 
 ## Yargıtay 12. HD 2020/10647 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/623679300)
+
 Örnek 6 takipte takip dayanağı ipotek resmi senedinin incelenmesinde; ... adına kayıtlı taşınmaz üzerine alacaklı lehine ...'ın her türlü kredi, ..., bankaya karşı doğmuş ve doğacak tüm borçlarını karşılamak üzere 862.500 TL bedelli ipotek tesis ettiği anlaşılmaktadır. Buna göre, ipotek asıl kredi borçlusunun borçlarının teminatı olarak tesis edilmiş olup, ihtarnamede geçen kredi sözleşmesinin müteselsil kefili olan örnek 10 takibin diğer borçlusu ...'ın kefaletten kaynaklanan borçlarının teminatını oluşturmadığı ve adı geçenin ipotek veren sıfatını da taşımadığı açıktır.
 
 …
@@ -108,6 +120,8 @@ SONUÇ : Davalının temyiz itirazlarının kabulü ile, ... Bölge Adliye Mahke
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nun 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nun 373/1. maddesi uyarınca, ... Bölge Adliye Mahkemesi 4. Hukuk Dairesi'nin 10/07/2019 tarih ve 2019/803 E. - 2019/2143 K. sayılı istinaf talebinin esastan reddine ilişkin kararının (KALDIRILMASINA)
 
 ## Yargıtay 11. HD 2020/4900 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/629916800)
 
 Davacı vekili, davacının dava dışı asıl borçlu Elmak İnş. Ltd. Şti. lehine davalıların müteselsil kefaleti ile kredi hesapları açıldığını, sözleşme hükümlerine uyulmaması üzerine ihtarname gönderildiğini, 04.07.2011 tarihinde 160.050,00 TL ve 10.05.2013 tarihinde 75.000,00 TL bedelli kredi borçlusu şirket lehine süresiz olarak verilen teminat mektupları bedelinin kredi sözleşmesi hükümleri uyarınca nakdi teminat olarak depo edilmek üzere tahsili için davalı aleyhine Ankara 32.
 
@@ -123,6 +137,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 12. HD 2020/30 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/573044100)
+
 Alacaklı tarafın sunduğu 17.09.2007 Tarih ve 11971 yevmiyeli ipotek resmi senedinin incelenmesinde; ... adına kayıtlı taşınmaz üzerine T. İş Bankası A.Ş. lehine gerek... ... Turizm ve Ticaret A.Ş. firmasının gerekse kendisinin her türlü sözleşmeden, kefaletinden ..., bankaya karşı doğmuş ve doğacak tüm borçlarını karşılamak üzere 1.500.000 USD bedelli ipotek tesis ettiği anlaşılmaktadır. Buna göre, ipotek asıl kredi borçlusu şirketin borçlarının teminatı olarak tesis edilmiş olup, ayrıca ipotek veren ...'ın kefalet borçlarını da teminat altına aldığı anlaşılıyor ise de kredi sözleşmesinin müteselsil kefili olan takibin diğer borçluları .... ve ....'nin kefaletten kaynaklanan borçlarının teminatını oluşturmadığı ve adı geçenlerin ipotek veren sıfatını da taşımadıkları açıktır.
 
 …
@@ -130,6 +146,8 @@ Alacaklı tarafın sunduğu 17.09.2007 Tarih ve 11971 yevmiyeli ipotek resmi sen
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nin 366. ve HUMK’nin 428. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 19. HD 2019/1722 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/502805800)
 
 İhtiyati haciz talep eden banka tarafından dava dışı ... Tarım Ürünleri Ltd. Şti lehine genel kredi teminat ve teminat sözleşmelerine istinaden kredi kullandırıldığı, diğer borçluların müteselsil kefil oldukları, sözleşme hükümlerinin yerine getirilmemesi üzerine hesabın kat edilerek ... 1. Noterliği’nin 10.03.2016 tarihli ve 03130 yevmiye nolu ihtarnamesi ile 31.12.2015 kat tarihi itibarı ile 1.947.434,47 nakit alacak ve 1.200,00 TL çek yaprağı bedeli gayrinakit alacağın ödenmesi gerektiği bildirildiği, kefillere ihtarname tebliğ edildiğinden ve verilen süre geçtiğinden borçluların temerrüde düştüğü ve borcun muaccel olduğu, kefil ...’a hesap kat ihtarı tebliğ edilmemişse de kefillere hesap kat ihtarı zorunluluğu olmadığı, ..., ..., ... ve ...’dan 1.865.983,65 TL ...’dan 111.251,04 TL’nin tahsilini teminen borçluların menkûl, gayri menkûlleri ile 3. kişilerdeki hak ve alacaklarının ihtiyaten haczine karar verilmesi talep edilmiştir.
 
@@ -140,6 +158,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 …
 
 ## Yargıtay 19. HD 2019/746 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/500039700)
 
 Davalılar ... Müh. ...
 
@@ -159,6 +179,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle asıl ve birleşen davalarda verilen h�
 
 ## Yargıtay 13. HD 2017/12565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/387733600)
+
 Davacı, davalıya 18.07.2007 tanzim ve 01.02.2011 vade tarihli 1.000 Euro tutarlı bonodan dolayı kefil olduğunu, anılan bonodan dolayı davalı asıl borçlu ve kefiller aleyhine ... 4. İcra Müdürlüğü'nün 2013/7809 esas sayılı dosyasında icra takibi yapıldığını, takibin kesinleştiğini öğrenmesi üzerine 15.08.2014 tarihinde kefil sıfatıyla yaptığı ödeme ile dosyayı infaz ettiğini, asıl borçlu davalı aleyhine ...
 
 …
@@ -176,6 +198,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 19. HD 2017/7507 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/379962000)
+
 Davacı vekili, müvekkili ile davalı ... ... San. ve Tic.
 
 …
@@ -192,6 +216,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalılar ..., ... ve ... yar
 
 ## Yargıtay 11. HD 2017/4383 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/362769700)
+
 Mahkemece tüm dosya kapsamına göre, kredi teminatı olarak ihtiyati haciz isteyen banka lehine birinci derecede 450.000,00 TL tutarında ipotek tesis edildiği anlaşıldığından ihtiyati haciz talebinin reddine karar verilmiştir.
 
 …
@@ -202,6 +228,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, ihtiyati haciz isteyen (alacaklı) vek
 
 ## Yargıtay 12. HD 2016/25191 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/274666300)
+
 İcra kefillerinin taahhüdü, kambiyo taahhüdü niteliğinde bulunmadığından, onlar bakımından uygulanacak zamanaşımı, kambiyo senetlerine mahsus haciz yoluyla yapılan takipteki dayanak belge için TTK'nun ilgili hükümleri gereğince uygulanması gereken zamanaşımı süresi değildir. İcra kefilinin borcunun icra kefaletinden kaynaklandığı, icra kefaletinin ise İİK'nun 38. maddesinde belirtilen ilam niteliğinde bulunduğu tartışmasız olup bu gibi hallerde İİK'nun 39. maddesinde belirtilen 10 yıllık zamanaşımının uygulanacağı tabiidir. Diğer taraftan asıl borçlu için zamanaşımının gerçekleşmesi nedeniyle, icra mahkemesince icranın geri bırakılmasına karar verilmesi icra kefilinin takipteki durumunu etkilemez. Bir başka deyişle, icra kefilinin sorumluluğu, asıl borçludan bağımsız olup, asıl borçlu yönünden borcun zamanaşımına uğramış olması kefile sirayet etmez.
 
 …
@@ -210,6 +238,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 12. HD 2016/15647 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/223881700)
+
 15.12.2011 Tarih ve... yevmiyeli ipotek resmi senedinin incelenmesinde; takibin diğer borçlusu dava dışı (kredi sözleşmesinin müteselsil kefili) ... adına kayıtlı taşınmaz üzerine... tarafından Bankalar Kanunu gereğince... lehine açılmış ve açılacak her türlü kredilerden dolayı doğmuş ve doğacak borçlar ile ayrıca adı geçen şahsın/şirketin keşideci, muhatap, ciranta, kefil ve garantör sıfatıyla imzalamış olduğu ve imzalayacağı kambiyo senetlerinden ve kredi sözleşme ve taahhütnamelerinden ve banka ile imzaladığı bilumum sözleşmelerden dolayı, Banka'nın merkez ve bütün şubelerinin doğmuş ve doğacak alacaklarının 4.700.000 TL (DörtMilyonYediYüzBin Türk Lirası)'na kadar olan miktarını teminen ipotek tesis ettiği anlaşılmaktadır. Buna göre, ipotek asıl kredi borçlusu .... lehine tesis edilmiş olup, adı geçen şirketin kefalet borçlarını teminat altına aldığı anlaşılıyor ise de kredi sözleşmesinin müteselsil kefili olan takibin diğer borçluları ..., ... ve ...'nun kefaletten kaynaklanan borçlarının teminatını oluşturmadığı ve adı geçenlerin ipotek veren sıfatlarını da taşımadıkları açıktır.
 
 …
@@ -217,6 +247,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda (1 ve 2) nolu bentlerde yazılı nedenlerle İİK'nun 366. ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2016/12837 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/278186200)
 
 Davacı vekili, müvekkili ile dava dışı ...'nin, ...'in davalı bankadan almış olduğu krediye kefil olduklarını, kredinin asıl borçlu tarafından ödendiğini, asıl borçlunun kullandığı diğer kredilere müvekkilinin kefil olmadığını, sonradan verilen kredi ve kredi kartı borçlarından dolayı müvekkilinin sorumlu tutulamayacağını ileri sürerek kredi sözleşmesinden ve teminat senedinden dolayı müvekkilinin borçlu olmadığının tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -229,6 +261,8 @@ Takibe konu bononun davacının kefil olduğu sözleşmeden dolayı teminat maks
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2016/4033 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/238199100)
 
 Davacı vekili, müvekkili şirketlerin konut ve kamu binaları, baraj, gölet inşaatları, park ve bahçeler, özel yapılar, spor merkezleri, stadyumlar, otel ve tatil köyleri inşaası ile dış ticaret faaliyetlerine odaklandığını, global ekonomik dalgalanmanın inşaat sektörünü de sarstığını, şirketlerin aktiflerinde görülen satış değerleri üzerinde yapılan hesaplamalar sonucunda ve karşılaştırmalı tablolara göre borca batık durumda olduklarını ancak, her iki şirketin de yaptıkları iş, ellerindeki projeler ve bitirdikleri işlere göre iyileşme ümidinin kuvvetle muhtemel olduğunu ileri sürerek, iflaslarının ertelenmesini talep etmiştir.
 
@@ -243,6 +277,8 @@ Bilirkişi ve kayyım raporlarında; davacı ... San. Tic. Ltd. Şti'nin borca b
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, müdahil.... Ltd. Şti. vekilinin temyiz isteminin süre yönünden reddine, (2) numaralı bentte açıklanan nedenlerle, davacı ... Şti. yönünden, bir kısım müdahiller vekillerinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün bu davacı yönünden ONANMASINA …
 
 ## Yargıtay 11. HD 2015/11727 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/184933500)
 
 Davacı vekili, davacı banka ile davalılardan .... arasında Genel Kredi Sözleşmesi imzalandığını, diğer davalıların müteselsil kefil olarak sözleşmeyi imzaladıklarını, sözleşme gereğince davalı borçluya 2 adet teminat mektubu verildiğini, ayrıca çek karnesi tahsis edildiğini, ileri sürerek davalı şirketin talebi ile ... lehine verilen ve halen mer'i olan 170.000,00 TL tutarlı teminat mektupları bedeli ile teslim edilen çek yapraklarından kaynaklanan 2.090,00 TL risk bedelinin davacı bankanın faiz getirmeyen bir hesabında depo edilmesine karar verilmesini talep ve dava etmiştir.
 
@@ -260,6 +296,8 @@ asıl borçlu ile birlikte sorumlu oldukları gözetilerek, kefil- davalılar y�
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2015/6292 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/136296300)
 
 Mahkemece, ihtiyati haciz isteyenin kredi borçlusu M.. B.. ve müşterek borçlu müteselsil kefiller E..
 

@@ -21,10 +21,14 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2024/178 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/997083500)
+
 Şirketine devredildiği, asıl davada davacı arsa sahibi tapu iptal ve tescil isteminde bulunmuş ise de bu davanın kayden malik olana karşı açılabileceği, davalı yüklenici şirketin bu istem yönünden pasif husumet ehliyeti bulunmadığı, arsa sahibi, tapu devrini yüklenici şirkete yapmamış ise de tapunun sözleşmede müşterek borçlu ve müteselsil kefil olarak yer alan dava dışı ...
 Şirketine devredilmiş olduğu, arsa sahibinin böylelikle tapu devri yükümlülüğünü yerine getirmiş olduğu, tarafların talepleri nazara alındığında sözleşmenin feshi konusunda iradelerinin birleştiği, sözleşmenin feshi nedeniyle verdiklerinin iadesini isteyebilecekleri, davacı arsa sahibinin bu kapsamda devri yapılan taşınmazın bedelini talep edebileceği, bilirkişi raporunda devrolunan arsa bedelinin 682.490,00 TL olarak tespit edildiği, sözleşme fesholunduğundan arsa sahibinin kira kaybı talebinin yerinde olmadığı, inşaatın başka şirket tarafından yapılarak tamamlandığı gözetildiğinde artık sözleşmenin ifa olanağı kalmadığı gerekçesiyle, birleşen davada verilen hükme yönelik istinaf talebinin esastan redddine, asıl davada verilen hükme yönelik istinaf talebinin kabulü ile İlk Derece Mahkemesi kararının kaldırılmasına, asıl davada tapu iptal ve tescil davasının pasif husumet yokluğu nedeniyle usulden reddine, taşınmazın rayiç değerine ilişkin talebin kabulü ile 682.490,00 TL’nin davalı yüklenici şirketten tahsili ile davacıya ödenmesine, gecikme tazminatı talebinin reddine, birleşen davanın kabulü ile arsa payı karşılığı inşaat sözleşmesinin feshine karar verilmiştir.
 
 ## Yargıtay 12. HD 2023/2010 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891389800)
 
 Şikayetçinin aktif husumet ehliyetinin belirlenmesi maksadıyla Dairemizin 09.02.2023 tarihli eksiklik talep yazısı ile şikayete konu takip dosyasının aslı istenmiş olup dosyanın incelenmesinde; şikayetçinin maliki olduğu taşınmazın tapunun 1 parselinde kayıtlı B Blok - 23 bağımsız bölüm numaralı taşınmaz olduğu, bu taşınmazın şikayet konusu yapılmadığı gibi şikayete konu taşınmazlarla arasında toplu ipotek bulunmadığı tespit edildiğinden ve Dairenin yerleşik içtihatları gereğince, şikayetçinin takibe konu kredi sözleşmesinde kefil olması, kendisine ihalenin feshini talep hakkı vermeyeceğinden, Bölge Adliye Mahkemesinin şikayetin aktif husumet ehliyeti yokluğundan reddine dair kararının yerinde olduğunun anlaşılmasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere temyiz olunan Bölge Adliye Mahkemesi kararında yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddi ile usul ve kanuna uygun Bölge Adliye Mahkemesi kararının Onanmasına karar vermek gerekmiştir.
 
@@ -33,6 +37,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 Temyiz olunan Bölge Adliye Mahkemesi kararının 5311 sayılı Kanunun ile değişik İİK'nın 364/2. maddesi göndermesiyle uygulanması gereken 6100 sayılı HMK'nın 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 11. HD 2022/2982 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/766235400)
 
 İlk derece mahkemesince yapılan yargılama ve bilirkişi raporuna göre, 6098 sayılı Türk Borçlar Kanunu'nun 598/3 maddesindeki düzenlemeyle kefalet sözleşmelerinde getirilen 10 yıllık azami süre, yürürlük Kanunu'nun 5/2 ve 6. maddelerinde göre 818 sayılı Borçlar Kanun'un zamanında düzenlenen sözleşmelere de uygulanacağı, dava konusu kefalet sözleşmesi 31/01/2005 tarihinde yapıldığına ve 6098 saylı Yasa'nın yürürlüğe girmesinden sonra kefalet süresinin uzatılması söz konusu olmadığına göre, 31/05/2015 tarihinde sözleşmenin geçerlilik süresi dolduğu, icra takibinin ise 27/04/2015 tarihinde yapılmış olduğu gerekçesiyle davacıların İstanbul 1.
 
@@ -49,6 +55,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 11. HD 2021/5342 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/691622800)
+
 Davacı vekili, davalıların taraflar arasında akdedilen sözleşmeye aykırı eylemleri nedeniyle müvekkilini zarara uğrattıklarını ileri sürerek şimdilik fesih tarihi ve ihtar tarihi olan 21.07.2010 tarihinden itibaren uygulanacak ticari faiziyle fesih tarihine kadar zararı olan 97.897,00 TL'nin, fesih tarihinden sözleşme bitim tarihine kadar olan 25.422.- TL kazanç kaybının ve konaklama bedelinden düşülen 85.000.- TL kaparo bedellerinin tahsilini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini istemiştir.
@@ -64,11 +72,15 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin 
 
 ## Yargıtay 11. HD 2020/5170 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/625879500)
+
 Mahkemece yapılan yargılama, toplanan deliller ve tüm dosya kapsamına göre dava dışı Türkiye Halk Bankası Aliağa Şubesi tarafından dava dışı Tekniker Teknolojik Montaj İmalat ve İnş. San. Tic. A.Ş'ye 12.06.2009 düzenleme tarihli 2.000.000,00 TL limitli ve 08.03.2011 düzenleme tarihli 1.500.000,00 TL limitli iki adet genel kredi sözleşmesi imzalatıldığı, 12.06.2009 tarihli 2.000.000,00 TL limitli sözleşmeyi ..., ..., ..., ... ve ...'ın imzaladıkları, 08.03.2011 düzenleme tarihli 1.500.000,00 TL limitli sözleşmeyi Mayko Madeni Yağ Pet. Ürün. Nak. Paz. San. ve Tic. Ltd. Şti, ..., ... ve ...'ın müşterek borçlu ve müşterek, müteselsil kefil sıfatıyla imzaladıkları, her iki sözleşme arasında bağlantı kurulmadığı, kefalete konu kredi sözleşmelerinde davalılar ile davacının aynı sözleşmeye kefil olarak imza atmadıkları, bu sebeple davacının imza attığı genel kredi sözleşmesine göre kefil olarak davalılara rücu edemeyeceği gerekçesiyle davanın husumet yokluğu nedeniyle usulden reddine karar verilmiş, karara karşı taraf vekilleri temyiz kanun yoluna başvurmuştur.
 
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle muhakeme hukukuna ve maddi hukuka uygun bulunan hükmün ONANMASINA ve dosyanın ilk derece mahkemesine …
 
 ## Yargıtay 19. HD 2019/323 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/495784700)
 
 Davacı vekili, davacı ile davalı kiracı ... Yapı Elemanları San. ve Tic. AŞ arasında Finansal Kiralama Sözleşmesi'nin akdedildiğini diğer davalıların sözleşmeye kefil olduklarını, davalı kiracının kira borçlarını ödemediğini ileri sürerek, sözleşmenin feshi nedeni ile toz kuru karışım ve paketleme makinesinin, kırma ve eleme tesisinin davacıya teslimine karar verilmesini talep ve dava etmiştir.
 
@@ -81,6 +93,8 @@ Mahkemece toplanan delillere ve benimsenen bilirkişi raporuna göre,davacı ...
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 19. HD 2018/1284 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/416513100)
 
 Davacı vekili, davacı şirketin ... Mahallesi 522 parselde kayıtlı taşınmazı eski maliki olan ... Ltd.
 
@@ -97,6 +111,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 8. HD 2017/1047 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/297619400)
+
 Dava; kesinleşen icra takibi nedeniyle kiralananın tahliyesi istemine ilişkindir.
 
 …
@@ -107,6 +123,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenle kiracı.....Özel Eğitim 
 
 ## Yargıtay 12. HD 2016/15109 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/223132000)
+
 Şikayetçiler ... ve ..., takibe dayanak kredide müşterek borçlu-müteselsil kefil sıfatını haiz olup, takibin tarafı olmadıkları gibi tapuda ilgili konumunda da bulunmadıklarından mahkemece, adı geçen şikayetçiler yönünden şikayetin aktif husumet yokluğundan reddi gerekirken, işin esasının incelenmesi doğru değil ise de, sonuçta istemin reddine karar verildiğinden, anılan şikayetçilerin temyiz itirazları yerinde görülmemiş ve bu husus bozma nedeni yapılmamıştır.
 
 …
@@ -115,6 +133,8 @@ SONUÇ : Şikayetçi borçlular ..., ... ve ...'ın temyiz itirazlarının kısm
 
 ## Yargıtay 12. HD 2014/22888 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88469200)
+
 Somut olayda Fethiye 2. İcra Müdürlüğü'nün 2011/294 Esas sayılı dosyasında alacaklı banka tarafından borçlular Ö. H. K. ve K. K. aleyhine tahsilde tekerrür olmamak kaydıyla ipoteğin paraya çevrilmesi yolu ile takip başlatıldığı, takibin kesinleşmesi üzerine yazılan talimat doğrultusunda Kaş İcra Müdürlüğü'nün 2011/191 Talimat sayılı dosyası ile şikayete konu taşınmazın ihalesinin yapıldığı, alacaklı bankanın aynı borca ilişkin kredi sözleşmesinden dolayı Fethiye 2. İcra Müdürlüğü'nün 2011/293 sayılı dosyasında borçlular Ö. H.K. ve M. Ö. B. aleyhine genel haciz yoluyla ilamsız icra takibi yaptığı, şikayetçi Ç. K.'nın Fethiye 2. İcra Müdürlüğü'nün 2011/293 sayılı dosyasında icra kefili olduğu, dolayısıyla satışın yapıldığı icra takip dosyasında borçlu olmadığından şikayetçinin aktif husumet ehliyetinin bulunmadığı anlaşılmaktadır. Bu nedenle istemin aktif husumet yokluğu nedeniyle reddine ilişkin mahkeme kararı doğrudur.
 
 …
@@ -122,6 +142,8 @@ Somut olayda Fethiye 2. İcra Müdürlüğü'nün 2011/294 Esas sayılı dosyas�
 SONUÇ: Alacaklının karar düzeltme talebinin kabulü ile Dairemizin 07/03/2013 tarih ve 2012/31779 Esas - 2013/7972 Karar sayılı bozma ilâmının kaldırılmasına …
 
 ## Yargıtay 6. HD 2014/12779 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97515100)
 
 Dava, kesinleşen icra takibi nedeni ile tahliye istemine ilişkindir.
 
@@ -135,9 +157,13 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 6. HD 2014/10211 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/306831000)
+
 Takipde dayanılan ve davada hükme esas alınan 31.10.2007 başlangıç tarihli ve 2 yıl süreli kira sözleşmesine göre, davalı şirketin kefil olduğundan bahisle ödenmeyen kira paralarının tahsili istenilmiştir. Ancak, dosya arasında mevcut 31.10.2007 başlangıç tarihli kira sözleşmesinde kefilin davalı şirket değil,... isimli kişinin olduğu anlaşılmaktadır.Taraf teşkili kamu düzenine ilişkin olup,Hakim her aşamada re'sen dikkate almalıdır. Mahkemece,davalı şirketin kefil olmadığı gerekçesiyle davanın husumet yokluğundan reddine karar verilmesi gerekirken, davalı kefilin kira süresinden sonraki dönem kira parasından sorumlu olmadığı gerekçesiyle davanın reddine karar verilmesi doğru değil ise de, bu yanlışlığın giderilmesi için kararın bozulup yeniden yargılama yapılmasında yarar görülmediğinden sonucu itibariyle doğru olan hükmün değiştirilmiş bu gerekçe ile düzeltilerek ONANMASINA ve aşağıda yazılı temyiz giderinin temyiz edenden alınmasına 23.09.2014 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 23. HD 2014/6815 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/118957700)
 
 Mahkemece, iddia, savunma ve tüm dosya kapsamına göre; arsa payı karşılığı inşaat sözleşmesinin tarafı olan yüklenicinin, sözleşme gereğince yapımını üstlendiği inşaattaki bağımsız bölümleri arsa sahibi veya sahiplerine teslim etmemesi, teslimde temerrüdünün gerçekleşmesi durumunda bağımsız bölüm ya da bölümler için istenen gecikme tazminatı kapsamındaki kira tazminatı olumlu zarar olduğundan, geriye etkili fesih halinde istenemeyeceği, taraflar arasındaki sözleşmenin davacı yüklenicinin edimini zamanında ve eksiksiz ifa etmemiş olması nedeniyle feshine karar verildiğinden yüklenicinin tazminat talebinde bulunamayacağı, her iki tarafın da taleplerinde haksız olduğu gerekçesiyle, asıl ve birleşen davaların reddine karar verilmiştir.
 
@@ -151,6 +177,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, birleşen 2004/103
 
 ## Yargıtay 23. HD 2014/1371 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/111142400)
+
 Davalı M. .Y.. vekili, müvekkili ve diğer arsa sahibi dava dışı Ş..
 
 …
@@ -161,6 +189,8 @@ Taraflar arasında akdedilen 10.05.2006 tarihli 16275 yevmiye numaralı arsa pay
 SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle asıl davada davacı-birleşen davada davalı yüklenici şirket vekilinin tüm, asıl davada davalı-birleşen davanın davada davacı arsa sahibi M. .Y.. vekilinin diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle asıl davada davalı-birleşen davada davacı arsa sahibi M. Y.. vekilinin temyiz itirazlarının kabulü ile hükmün adı geçen yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/16617 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/514940600)
 
 Davacı vekili, taraflar arasında imzalanan "Aracı İhracatçı Sözleşmesi" ve "Protokol ve Taahhütname" sözleşmeleri hükümleri icabına göre davalı tarafın yükümlülüğünde bulunan edimini yerine getirmemesi nedeniyle müvekkili şirketin vergi dairelerine ödemek zorunda kaldığı vergi cezaları ve kesintilerden şimdilik 10.000,00 TL'nin ödeme tarihinden itibaren işlemiş ve işleyecek ticari temerrüt faiziyle birlikte davalılardan tahsilini talep ve dava etmiştir. Davacı vekili, 12/09/2012 tarihli ıslah dilekçesi ile davasını 99.554,19 TL ıslah ederek toplam 109.554,19 TL alacağın davalılardan tahsilini istemiştir.
 
@@ -176,6 +206,8 @@ SONUÇ:Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin diğer
 
 ## Yargıtay 19. HD 2013/6381 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/807680400)
+
 Davacı vekili, davalı ... A.Ş.'ye faktoring işlemlerinde kullanılmak üzere müvekkili tarafından hatır çeki olarak keşide edilen icra takibine konu 26.04.2011 keşide tarihli ve 120.000 TL. bedelli çekin, haricen öğrenildiğine göre ... A.Ş tarafından faktoring işlemi yapılması için ...'a verildiğini, çek ...'da iken davalı ...
 
 …
@@ -189,6 +221,8 @@ Ltd Şti'ne yönelik menfi tespit çek iptali ve takip dosyası nedeni ile haric
 SONUÇ : Yukarıda (1) no'lu bentte açıklanan nedenlerle davalı ... Ltd. Şti. vekilinin tüm, davacılar vekilinin sair temyiz itirazlarının reddine, (2) no'lu bentte açıklanan nedenlerle hükmün davacılar yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/3982 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/455368100)
 
 Davacı vekili, davalılar tarafından davacı bankanın ... Şubesinden dava dışı ...
 
@@ -206,6 +240,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerden dolayı davacı vekili
 
 ## Yargıtay 19. HD 2011/12434 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810238200)
+
 Davalı vekili, davanın reddi gerektiğini savunmuştur.
 
 Mahkemece, taraflar arasında akdedilen sözleşme hükümleri ve takip dosyası içeriğine göre davacı yanca alacak iddiasının kanıtlandığı gerekçesiyle davanın kabulüne, davalının itirazının iptaliyle takibin devamına, asıl alacak tutarının %40'ı oranına isabet eden icra inkar tazminatının davalıdan tahsiline karar verilmiş, hüküm davalı yanca temyiz edilmiştir.
@@ -218,10 +254,14 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı yanın husumet 
 
 ## Yargıtay 15. HD 2011/7963 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/662311900)
+
 Gerek tapu kayıtlarından, gerekse yukarıda sözü edilen ve feshi istenen 06.10.1999 tarihli sözleşmede, davacılardan başka tapu maliki ve arsa sahibi sıfatı ile ...’nin de sözleşmeyi imzaladığı anlaşılmaktadır. TMK'nın 692. maddesi hükmünce, paylı malın özgülendiği amacın değiştirilmesi, korumanın veya olağan şekilde kullanmanın gerekli kıldığı ölçüyü aşan yapı işlerine girişilmesi veya paylı malın tamamı üzerinde tasarruf işlemlerinin yapılması oybirliğiyle aksi kararlaştırılmış olmadıkça, bütün paydaşların kabulüne bağlıdır. Davada sözleşmelerin feshi istendiğinden tüm maliklerin davada yer alması zorunludur. Bu husus gözetilmeden uyuşmazlığın esası incelenerek eksik taraf teşkili ile hükme varılması usul ve yasaya aykırı olmuştur. O halde mahkemece yapılması gereken iş; 06.10.1999 tarihli sözleşmenin tarafı ...’nin davaya muvafakatının alınması, muvafakat etmediği taktirde ayrı bir dava açılarak eldeki dava ile birleştirilmesi, böylece taraf teşkili sağlandıktan sonra uyuşmazlığın esasının incelenmesinden ibarettir.Davalılardan ...’ın temyiz itirazlarına geline;Dava konusu sözleşmelerde inşaat yapmayı ...
 İnşaat Taah. ve Ltd.Şti’nin yükümlendiği, ...’ın şirket temsilcisi olarak sözleşmeleri imzaladığı, ayrıca müşterek borçlu ve müteselsil kefil sıfatının da bulunmadığı bu nedenle davada taraf sıfatı olmadığı halde davanın sıfat yokluğundan reddi yerine, diğer davalılarla birlikte sorumlu tutulması da usul ve yasaya aykırıdır.Karar bu nedenlerle bozulmalıdır.SONUÇ:Yukarıda açıklanan nedenlerle davalıların temyiz itirazlarının kabulü ile hükmün davalılar yararına BOZULMASINA, bozma nedenine göre ... ve ...’ın diğer temyiz itirazlarının şimdilik incelenmesine yer olmadığına, ödedikleri temyiz peşin harcının istek halinde temyiz eden davalılar ..., ... ve ...’a geri verilmesine, 27.12.2011 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 13. HD 2011/6798 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/762309600)
 
 Davacı, davalılardan ... ile 15.12.2003 tarihli sözleşme ile ...üzerinde bulunan otoparkın işletilmesi hususunda adi ortaklık sözleşmesi imzaladıklarını, sözleşmeyi diğer davalı ... ün kefil olarak imzaladığını, sözleşme uyarınca 20.000 EURO yu davalıya ödediğini, sözleşme uyarınca her ay 1500 TL nin tarafına ödenmesi ile otopark ücretlerinde artış olduğu takdirde bu artışın % 50 oranında ödenen ortaklık ödemesine ilave edileceiğnin kararlaştırıldığını, 2003 yılından 2007 yılına kadar ödenmesi gereken otopark ücretlerinin eksik ödendiğini, eksik ödenen 29.940,60 TL alacağı ile sözleşmenin 3. maddesi gereğince sözleşmenin eksik yerine getirilmesi halinde ödediği 20.000 EURO ortaklık payının davalılar tarafından ödernmesi gerektiğini, tahsili için yaptığı icra takibine itiraz ettiğini ileri sürerek alacağının tahsili için başlattığı icra takibine davalıların haksız itirazlarının iptali ile icra inkar tazminatına karar verilmesini istemiştir.
 

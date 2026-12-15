@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2021/2309 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715914300)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:İlk Derece Mahkeme kararında "...Somut olayda, genel kurulda alınan kararlarda butlan sonucunu doğuracak bir hukuki sakatlık bulunmadığından davacıların ilk talebi olan 30/06/2017 tarihli genel kurul kararının iptali talebinin reddine karar vermek gerekmiş, ayrıca genel kurulun 7. maddesinde anılan konutunu teslim alanlardan 2017 Temmuz ayından itibaren 500,00-TL bira bedeli alınması kararı, kanuna ve ana sözleşmeye aykırı olmadığı gibi, konutunu teslim alanların teslim almayanlara göre avantajlı olması ve bu avantajın, eşitlik ilkesini bozması nedeniyle dengeleme amaçlı kira kararının dürüstlük ilkesine aykırı olmadığı anlaşılmakla davalı kooperatifin 30/06/2017 tarihli genel kurulda alınan kararlardan 7 nolu maddenin iptali talebinin de reddine karar vermek gerekmiş, asıl dava dosyası yönünden davacıların davasının reddine, birleşen mahkememizin 2017/1011 esas sayılı dava dosyası yönünden davacıların davasının kısmen kabulü ile,..." şeklinde karar verilmiştir.
 
 …
@@ -40,6 +42,8 @@ HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin i
 
 ## İstanbul BAM 15. HD 2021/2106 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/705314600)
+
 Asliye Ticaret Mahkemesi' nin 2010/167 Esas Sayılı dosyası yönünden; taraflar arasındaki sözleşmede müstakil bloklar ve diğer işler nedeni ile davalının sözleşmeye aykırılığından dolayı 01/07/2005-31/12/2005 dönemi arasında işleyen (müstakil bloklar için günlük 2.000,00 Euro, diğer işlere ilişkin günlük 1.000,00 Euro) toplam 540.000,00 Euro cezai şart alacağı ve bu alacağa günlük ticari faiz uygulanması talebinin kabulü ile; taraflar arasındaki sözleşme ile ayn olarak ödenmesi kararlaştırıldığından, bu alacak meblağı ve bu alacağa işleyen ticari faiz meblağı toplamını karşılaması nedeni ile, alacağın sözleşmede teminat olarak kararlaştırılan ... ada, ... parselin 6.803,83 /10.086,79 hissesinin davacı kooperatifte kalması suretiyle ödenmesine, C) Birleştirilen Bakırköy 6.
 Asliye Ticaret Mahkemesi' nin 2010/1229 Esas sayılı dosyası yönünden; taraflar arasındaki sözleşmede müstakil bloklar ve diğer işler nedeni ile davalının sözleşmeye aykırılığından dolayı 01/01/2006-30/06/2006 dönemi arasında işleyen (müstakil bloklar için günlük 2.000,00 Euro, diğer işlere ilişkin günlük 1.000,00 Euro) toplam 540.000,00 Euro cezai şart alacağı ve bu alacağa günlük ticari faiz uygulanması talebinin kabulü ile; taraflar arasındaki sözleşme ile ayn olarak ödenmesi kararlaştırıldığından, bu alacak meblağı ve bu alacağa işleyen ticari faiz meblağı toplamını karşılaması nedeni ile, alacağın sözleşmede teminat olarak kararlaştırılan ... ada ... parselin 6.803,83/10.086,79 hissesinin davacı kooperatifte kalması suretiyle ödenmesine, D) Birleştirilen Bakırköy 2.
 
@@ -52,6 +56,8 @@ Davanın 50.000,00 TL tazminat alacağı talebi yönünden reddine, Davanın tap
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Taraf vekillerinin istinaf başvurularının KABULÜNE, 2-Bakırköy 6. Asliye Ticaret Mahkemesi'nin 29/04/2021 tarih, 2011/560 Esas, 2021/455 Karar sayılı kararının KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2021/1862 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/691965900)
 
 Asliye Ticaret Mahkemesi’nin 2019/519 E - 2021/684 K sayılı ve 13.07.2021 tarihli kararı, usul ve yasaya aykırı olduğundan istinaf incelemesi neticesinde kaldırılması ve taleplerimiz doğrultusunda davanın reddine karar verilmesi için tarafımızca yapılan istinaf kanun yoluna başvurumuzun Yerel Mahkemenin 24.08.2021 tarihli ek karar ile reddedilmesi de yine usul ve yasaya aykırı olup Yerel Mahkemece verilen ek kararın kaldırılarak istinaf sebeplerimizin incelenmesi ve istinaf taleplerimiz doğrultusunda davanın tamamen reddine karar verilmesi gerektiğini, nitekim somut davaya konu alacak kalemi esasen 24 aylık kesin konut maliyeti ve ek maliyet alacağının ilk dört aylık taksitini konu aldığını, bu haliyle kesinlik sınırı kısmi dava ve talepte kısmi miktara göre değil iddia edilen alacağın tamamına göre belirleneceğinden somut dava miktar itibariyle 6100 sayılı HMK’nın 341. maddesinde öngörülen kesinlik sınırının üstünde olduğunu, yerel mahkemece verilen karar, istinafa kabil olduğunu, Yerel Mahkemece verilen 24.08.2021 tarihli ek kararın istinaf incelemesi neticesinde kaldırılmasını ve 24.08.2021 tarihli istinaf başvurumuzun incelenerek istinaf talepleri doğrultusunda davanın tamamen
 reddine karar verilmesini, davacı kooperatif tarafından kalan taksitler yönünden müvekkilimiz aleyhine Kayseri …
@@ -69,6 +75,8 @@ E. sayılı icra dosyaları ile ilamsız icra takibi başlatıldığını, dolay
 Davalı vekilinin Kayseri 1. Asliye Ticaret Mahkemesi'nin 25/08/2021 tarihli 2019/519 E - 2021/684 K sayılı EK KARARINA karşı yaptığı istinaf başvurusunun, ek kararın usul ve yasa yönünden hukuka uygun olması nedeniyle HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 37. HD 2021/1814 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/702246100)
 
 K A R A R Dava, gayrimenkul satış vaadi sözleşmesinden kaynaklanan tapu iptal ve tescil, olmadığı takdirde tazminat talebine ilişkindir. Bakırköy 6. Tüketici Mahkemesince, uyuşmazlığın kooperatif hisse devrinden kaynaklandığı, davanın ticaret mahkemesinde görülmesi gerektiği gerekçesiyle görevsizlik kararı verilmiştir. Bakırköy 2. Asliye Ticaret Mahkemesince, uyuşmazlığın 6502 sayılı yasa kapsamında tüketici işleminden kaynaklandığı gerekçesiyle görevsizlik kararı verilmiştir. 28.05.2014 tarihinde yürürlüğe giren 6502 sayılı Tüketicinin Korunması Hakkında Kanunun (TKHK) 2. maddesinde, Kanunun kapsamı “Bu Kanun, her türlü tüketici işlemi ile tüketiciye yönelik uygulamaları kapsar.” şeklinde açıklanmıştır. Kanunun “Tanımlar” başlıklı 3/1-(l) maddesinde de, tüketici işlemi, “Mal veya hizmet piyasalarında kamu tüzel kişileri de dâhil olmak üzere ticari veya mesleki amaçlarla hareket eden veya onun adına ya da hesabına hareket eden gerçek veya tüzel kişiler ile tüketiciler arasında kurulan, eser, taşıma, simsarlık, sigorta, vekâlet, bankacılık ve benzeri sözleşmeler de dâhil olmak üzere her türlü sözleşme ve hukuki işlemi ifade eder.” biçiminde tanımlanmıştır.
 6502 sayılı TKHK'nın 73. maddesi uyarınca, tüketici işlemleri ile tüketiciye yönelik uygulamalardan doğacak uyuşmazlıklara ilişkin davalarda, tüketici mahkemesi görevli kılınmıştır. Bunun yanında, Kanunun 83. maddesinde de, taraflardan birini tüketicinin oluşturduğu işlemler ile ilgili diğer kanunlarda düzenleme olmasının, bu işlemin tüketici işlemi sayılmasını ve bu Kanunun görev ve yetkiye ilişkin hükümlerinin uygulanmasını engellemeyeceği belirtilmiştir. Diğer taraftan, 6102 sayılı Türk Ticaret Kanununun 4/1. maddesinde her iki tarafın da ticari işletmesiyle ilgili hususlardan doğan hukuk davaları ve çekişmesiz yargı işlerinin ticari dava ve ticari nitelikte çekişmesiz yargı işi sayılacağı hüküm altına alınmıştır. Buna göre, bir uyuşmazlığın ticari nitelikte olabilmesi için, her iki tarafın da ticari işletmesini ilgilendirmesi yahut aynı maddenin alt bentlerinde düzenlenen istisnalardan birine dahil olması gerekmektedir.
@@ -102,10 +110,14 @@ Konya .... Asliye Hukuk Mahkemesince; davacının davalı kooperatifin üyesi ol
 
 ## İstanbul BAM 17. HD 2021/1431 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713808200)
+
 Noterinden 04.08.2008 tarih ... sayı İle tasdikli 04.08.2008 sayılı ferdileşme listesinde adı geçen üye adına tahsisinden tescil edildiği açıklamasına yer verildiği, söz konusu kararın Kocaeli Asliye Ticaret Mahkemesinin 2011/143 Esas, 2011/315 Karar ve 04.07.2011 tarihli kararı İle dava dışı ... tarafından 28.02.2011 tarihinde açılan dava sonucunda iptal edildiği, kararın kesinleştiği, kooperatif genel kurulu tarafından 2008 yılı olağanüstü genel kurul toplantısının yapıldığı 30.11.2008 tarihli toplantının “4”. maddesinde, 1. etap aidatı devam eden üyelerin 30.04.2009 tarihine kadar aidatlarını kapatanların kooperatifle ilişkisinin kesilmesi hususunun oybirliğiyle kabul edildiği, toplantının, ortaklar listesinde kayıtlı olan ...ortağından ... ortağın asaleten, ... ortağın vekaleten katılımı ile toplam ... ortağın katılımı İle gerçekleştirildiği, söz konusu kararın iptaline dair dosyada herhangi bir bilgi ve belgenin olmadığı, davacının 24.09.2009 tarihli dilekçe ile üyesi bulunduğu ...
 Kooperatifinin .. nolu üyeliğine İlişkin hakkına düşen daireyi eksiksiz aldığını, bütün ödemelerini yaptığını ve bundan dolayı üyelikten istifa ettiğini, gereğinin yapılmasını talep ettiği, yönetim ve denetim kurullarının bu tarihe kadar olan çalışmalarını ayrı ayrı ibra ettiğini beyan ettiği, kooperatif kaşesi ve imzalı şekilde düzenlenen 24.04.2009 tarihli belgede, ... ada, ... Blok ...nolu daireyi alan kooperatif ... numaralı ...’ın dairesine karşılık kooperatife hiçbir borcunun bulunmadığının belirtildiği, Kocaeli Cumhuriyet Başsavcılığı’nın 2013/18199 soruşturma nolu dosyada, aralarında, davacı ile ilgili alınan 2008 ve 2009 yılları kararlarını alan, kooperatif başkanı..., 2. başkanı ...
 
 ## İstanbul BAM 45. HD 2021/1406 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714268800)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " Davacı taraf her ne kadar davalı aleyhin kooperatif aidat ve kooperatif genel kurul kararlarıyla üyelerden toplanması gereken ara ödemelerin tahsili istemi ile başlatılan icra takibinde davalı tarafından yapılan itirazın iptalini talep etmişse de; düzenlenen bilirkişi raporunun dosya kapsamına uygun ve denetime elverişli olduğu; davalı ile ... arasında yapılan devir sözleşmesi ve davalının ortaklık kaydının yapılması için kooperatife verdiği dilekçe mevcut olmamakla birlikte, davalının ... tarafından kooperatife verilen devir bildirimi dilekçesini " tebellüğ ettim" notuyla imzaladığı, adına Ortaklık Senedi düzenlendiği, 08.06.2014, 30.05.2015 , 12.06.2016, 15.01.2017 tarihli genel kurul toplantılarının çağrı listesinde yer aldığı, 08.06.2014 ve 12.06.2016 tarihli genel kurul toplantılarına ait Ortaklar Cetvelinde imzasının bulunduğu, davalının ortaklığa kabulü için kararın bulunmadığı, İstanbul 7 Asliye Ticaret Mahkemesi ile Zonguldak 1 Asliye Hukuk Mahkemesinin davalının kooperatif ortağı olmadığına karar verildiği ve kararların kesinleştiği de anlaşıldığından davalının kooperatif ortağı olmadığı bu nedenle kooperatif aidat borcundan da
 sorumlu olmadığı anlaşıldığından davanın pasif husumet yokluğu nedeniyle reddine" karar verilmiştir.
@@ -129,6 +141,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 
 ## İstanbul BAM 45. HD 2021/1168 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/710849000)
+
 Dava, kooperatif üyeliğinden ihraca ilişkin yönetim kurulu kararının iptali istemine ilişkin ilişkindir.
 
 …
@@ -144,6 +158,8 @@ Asliye Ticaret Mahkemesinde açılan genel kurul kararının iptali davasında m
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2021/1154 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/708807000)
 
 Dava, kooperatif üyeliğinden ihraç kararının iptali istemine ilişkindir.
 

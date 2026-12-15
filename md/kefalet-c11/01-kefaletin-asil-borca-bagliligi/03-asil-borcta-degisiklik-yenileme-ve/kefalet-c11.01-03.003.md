@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 13. HD 2025/926 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160839700)
+
 Genel Kredi Sözleşmesinin, cari hesap şeklinde işleyen kredi sözleşmesi olduğunu, cari hesap şeklinde işleyen kredilerde Banka, sözleşmenin geçerlilik süresi içinde ve sözleşmede kararlaştırılmış limit içinde vereceği krediyi sürekli tekrarlamakta, böylece kredi alan, aldığı krediyi zamanında ödemek suretiyle(yeniden sözleşme imzalamaya gerek duymaksızın) tekrar kredi isteyebildiğini, daha açık bir anlatımla, geri ödeme yaptığı nispette tekrar kredi kullandığını, yani, kredinin sürekli döndüğünü, bu yüzden, bu tür kredilere dönen kredi de denildiğini, ancak, burada özellikle dikkat edilmesi gereken hususun, kefilin sadece kendi temerrüdünün hukuki sonuçları ve kefalet limiti ile sorumlu olduğunu, örneğin, kredi alan birden fazla Genel Kredi Sözleşmesi imzalamış ancak kefil sadece 1 ...'ye kefil olmuş ise, sadece kefil olduğu ...ile sorumlu tutulabileceğini, ancak, uygulamada bankaların, kefilin imzası olsun veya olmasın tüm ...'leri birleştirip tek bir alacak olarak kefelet limiti ile talepte bulunduğunu, bu taleplerine de ...'lerde matbu olarak yer alan "kredi alanın doğmuş ve doğacak tüm borçlarının teminatı olarak ...
 TL'ye kadar kefilim" maddelerine dayandırdıklarını, ne var ki, bu maddenin hukuken geçersiz olduğunu, nitekim, Yargıtay 13 HD. 1991/7229 E sayılı kararında, asıl borcun sözleşmede yeteri kadar tanımlanmış veya belli edilebilir olması gerektiğini, herhangi bir borç için verilmiş soyut bir kefaletin geçerli olmayacağını belirttiğini, federal Mahkeme(BGE 49 II 377) kararında ise "Asıl borçlunun, sebebi ne olursa olsun tüm borçlarına kefalet geçersizdir" denildiğini, Diğer taraftan; Yargıtay’ın 2013 tarihli bir kararında ise “…Genel kredi sözleşmesinin ilgili hükmünün davacıyı,imzası bulunmayan sözleşmeler nedeniyle sorumluluk altına sokacak şekilde yorumlanamayacağı” açık şekilde kabul edildiğini, nitekim, Yargıtay 19.Hukuk Dairesi’nin E:2012/15421, K:2013/1789 sayılı kararında “Davacı, davalı banka ile dava dışı... arasında düzenlenen genel kredi sözleşmesini kefil olarak imzalamıştır. Dava konusu borcun ise, davacının imzası bulunmayan kredi kartı ve tüketici kredi sözleşmelerinden kaynaklandığı dosya içeriğinden anlaşılmaktadır.
 
@@ -35,6 +37,8 @@ Hukuk Dairesi tarafından verilen başka bir kararda ise, "Asıl borçlunun borc
 HÜKÜM:Yukarıda açıklanan nedenlerle; 1-Davalının istinaf başvurusunun KABULÜ ile; İstanbul 15. Asliye Ticaret Mahkemesi'nin 03/09/2021 tarih ve 2020/447 Esas ve 2021/620 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2025/796 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158361000)
 
 Davalı vekili cevap dilekçesinde özetle; bilirkişi raporuna karşı verdiği 07/09/2020 tarihli dilekçesinde; aynı borca ilişkin ... 10.
 
@@ -61,6 +65,8 @@ Davalılar ... ve ... vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 madde
 
 ## İstanbul BAM 13. HD 2025/761 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152145100)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi 28/06/2022 tarihli, 2021/620 Esas - 2022/495 Karar sayılı kararında;"Dava, genel kredi sözleşmeleri kapsamındaki kefaletin TBK 601. Maddesi kapsamında sonlandırılması talebidir.Uyap üzerinden gönderilen İstanbul Anadolu 2.Asliye Ticaret Mahkemesinin 2018/485 esas sayılı dosyası incelendiğinde; dava dışı asıl borçlu ...
 
 …
@@ -80,6 +86,8 @@ devam etmekte olup TBK m.
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Tarafların istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2025/364 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1143793800)
 
 Davalı vekili cevap dilekçesinde özetle; davacının müvekkiline ihtar gönderdiği tarihte hesapta 6.850,00 Euro bulunduğunu, alacaklının müvekkilinden nakdi kredi alacağı olmadığı bir tarihte kötüniyetli olarak hesabı kat ettiğini, kat ihtarının tebliğinden sonra ihtarda belirtilen alacakların tamamının hesaptaki paradan tahsil edildiğini, müvekkilinin temerrüte düşmediğini, bankanın hesabı kat ettikten 4 gün sonra müvekkiline ait olan 600.000,00 TL'lik teminat mektubunun vadesini 1 yıl uzattığını, takibe gerekçe olarak belirtilen icra dosyalarının protokole bağlandığını, alacağın rehinle teminat altına alındığını, kefillerin sorumlu olduğu borçtan bu miktarın düşülmesi gerektiğini, günü gelmeyen teminat mektupları dışında alacaklıya borç bulunmadığını belirterek davanın reddini, kötüniyet tazminatına karar verilmesini istemiştir.
 
@@ -103,6 +111,8 @@ Dairemizce yapılan inceleme sonucunda; dosyadaki belgelere, kararın dayandığ
 
 ## Ankara BAM 21. HD 2025/188 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1126154900)
+
 Davalı; Davalılardan ... Mühendislik Maden Endüstriyel Tesisler İmalat ve Ticaret Limited Şirketi'ne dava dilekçesi tebliğ olunmasına rağmen davaya cevap vermemiştir.
 
 …
@@ -122,6 +132,8 @@ Davalı ... vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereği
 
 ## İstanbul BAM 13. HD 2024/2090 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1106549900)
+
 ŞTİ. lehine davalı ... ile dava dışı kefilin müteselsil kefaleti ve ilave asıl borçlu lehine ipotek teminatı alınmak suretiyle en son 29.08.2019 tarihinde ... numaralı hesabına 2.685.000,00-TL anapara tutarlı spot kredi kullandırıldığı, kredinin 31.10.2019 vade tarihinde anapara + birikmiş faiz + vergi tutarının ödenmemesi sebebiyle kredi hesabının davacı ...tarafından dava dışı asıl borçlu, dava dışı kefil ve davalı kefile Kartal ... Noterliğinden gönderilen 07/02/ 2020 tarih ve ... yevmiye nolu ihtarname ile 3.016.376,38 TL. kredi borcunun ihtarname tarihinden itibaren 1 gün içinde ödenmesi ihtarıyla hesabın kat edildiği, ihtarnamenin dava dışı asıl borçluya 11/02/2020 tarihinde, davalı kefile ise 12/02/2020 tarihinde tebliğ edildiği, verilen süre içerisinde borcun ödenmemesi sebebiyle davaya konu icra takibi başlatılmıştır. Hesabın kat edilmesi ile kredi sözleşmesinden kaynaklanan alacak muaccel hale gelmiştir.İşbu kredinin teminatı olarak Kocaeli İli-Kartepe İlçesi-... Mahallesi-... Pafta No-... Ada-1 Parsel No- arsa nitelikli taşınmaz üzerinde tesis edilen ipotek, dava dışı asıl borçlunun kredi borcunun teminatı olarak verilmiş olduğu, TBK.
 586/1 Maddesi uyarınca, davacı alacaklı, borçluyu takip etmeden veya taşınmaz rehnini paraya çevirmeden kefili takip edebilecektir.
 
@@ -133,6 +145,8 @@ olmadığı, mahkemece alınan ek bilirkişi raporu ise davalı vekili Av. ...'e
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davalının istinaf başvurusunun 6100 Sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2024/1878 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1104508600)
 
 Davacı vekili dava dilekçesinde özetle; Müvekkili banka ile kredi asıl borçlusu Ünertok Yapı ve Lojistik İnşaat Gıda Turizm San. Ve Dış Tic. Ltd.
 
@@ -178,6 +192,8 @@ Davacı tarafça her ne kadar kat ihtarnamesinin davalı borçlu kefillere usul�
 
 ## Ankara BAM 21. HD 2024/936 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074277200)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili banka ... Şubesi ile dava dışı ... Mob.
 
 …
@@ -194,6 +210,8 @@ Temerrüt faizi ve oranı konusunda kredi genel sözleşmesinde bir çok yerde a
 faiz alacağının ve ferilerinin eksik hesaplanmış olduğundan kararın hatalı olduğunu, …
 
 ## Sakarya BAM 7. HD 2024/768 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024651900)
 
 İlk derece mahkemesince; "...Davanın KABULÜNE, Davalı borçlunun Gebze İcra Müdürlüğü'nün 2021/28499 Esas sayılı takip dosyasına yaptığı itirazın iptaline ve takibin devamına, hüküm altına alınan asıl alacağa takip tarihinden itibaren yıllık %20,48 oranında temerrüt faizi işletilmesine, Davalı borçlu itirazında haksız olduğundan, takip konusu edilen ve hüküm altına alınan alacağın %20'si olan 50.000,00.-TL icra inkar tazminatına mahkum edilmesine, ..." şeklinde hüküm kurulmuştur.
 

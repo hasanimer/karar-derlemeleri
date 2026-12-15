@@ -48,6 +48,8 @@ bu kişiler ile davacının durumunun Kooperatifler Kanunu'nun 23. madde uyarın
 
 ## İstanbul BAM 17. HD 2025/1208 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1173645000)
+
 Davalı vekili cevap dilekçesinde; müvekkili kooperatifin 1991 tarihinde üzerinde bulunduğu gayrimenkulün o dönem ki sahipleri tarafından kurulduğunu, kooperatifin 4 blok olmak üzere 160 bağımsız bölümden oluştuğunu, uzun süre arsa sahipleri tarafından kooperatif yöneticiliği yapıldığını, akabinde arsa sahipleri tarafından kooperatifin kendilerine borçlandırılarak yönetimin kooperatif üyelerine terkedildiğini, eski arsa sahipleri lehine olan ipoteklerin terkini için bir kısım yargılamanın aleyhe sonuçlandığını, bir kısmının da halen devam ettiğini, müvekkili kooperatifin uzun süre sadece kağıt üzerinde yönetildiğini, olağan genel kurullarının dahi düzenli yapılmadığını ve tasfiye sürecine girdiğini, yeni yönetimin gayrimenkul üzerindeki ipotekler ile iskan alınması için yapılması gereken iş ve işlemlere ilişkin yaptığı çalışmada 2015 tarihi itibariyle üye başına ortalama 80.000,00 TL masraf çıkacağını öngördüğünü, sitenin kentsel dönüşüm çerçevesinde yenilenmesi halinde hem mülklerin değer kazanacağı, hem imar problemlerinin çözüleceği, hem de ipotek borçlarından kurtulma ihtimalinin olduğu düşüncesi ile üyelerin de onay vermesi üzerine bu çerçevede dava dışı ... firması ile anlaşma
 sağlandığını, bu safhaya kadar herhangi bir talebi olmayan davacının, inşaat şirketi tarafından projenin onaylatılmasını müteakip daha önceden site içinde kalan ve dükkan olarak bir değer ifade etmeyen bağımsız bölümüne karşılık yeni projede caddeye tam cepheli yeni iş yerlerinden birini talep ettiğini, bunun iyiniyetli olmadığını, ayrıca bu aşamaya kadar yapılan olağan ve olağanüstü toplantılarda davacının herhangi bir itirazı olmadığı gibi alınan kararların iptali yönelik bir başvurusunun da bulunmadığını, inşaat firması ile yapılan anlaşma uyarınca üyelerin daha büyük ve daha değerli bağımsız bölümlere sahip olacağını ve üyelerin ipoteklerden kaynaklı ödenmesi gereken yaklaşık 80.000,00 TL'den kurtarıldığını, yeni yönetimin oluşup kooperatif tasfiye halinden döndürüldükten sonra toplanan aidatlarda işyeri olması sebebiyle davacıdan daha yüksek bir aidat istenmediğini belirterek davanın reddine karar verilmesini savunmuştur.
 
@@ -75,6 +77,8 @@ sonra davalı kooperatifin 2017 yılı hesap yılına ilişkin yapılan 06/05/20
 
 ## Ankara BAM 27. HD 2025/1037 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174501000)
+
 Davalı vekili; dava dilekçesi ile ileri sürülen iddialar ve taleplerin haksız, dayanaksız ve hukuka aykırı olduğunu, bu sebeple huzurdaki davanın usul ve esastan reddinin gerektiğini, davacının dava dilekçesinde dayandığı 09/06/2014 tarihli sözleşmenin 26.maddesine göre sözleşme ve eklerinin uygulanmasında doğacak her türlü anlaşmazlıkların çözümünde Ankara Mahkemeleri ve İcra Dairelerinin yetkili olduğunun düzenlenmesi nedeniyle davanın yetkisiz mahkemede açılmış olduğunu bildirerek, yetkisizlik kararı verilmesi gerektiğini, davanın belirsiz alacak davası niteliğinde açılmış olup niteliği itibariyle davacı tarafın sözleşmeye bağlı olarak istediği cezai şart ve kooperatif üyelerine ödediğini iddia ettiği kira bedellerinin belirli olması gerektiğini, bu yönüyle davanın belirsiz alacak davası niteliğinde açılmasına muvafakatleri bulunmadığını, davacının sözleşmeden doğan ve munzam zarar olarak belirttiği talepleriyle ilgili zaman aşımı süresinin dolduğunu, dava dilekçesinin 6.bendinde işin bitmesi gereken 09.07.2014 tarihinden işin bitirildiği iddia ettiği tarihe kadar günlük 1.500 TL cezai şart ödenmesi istenildiğini, taraflar arasında akdedilen eser sözleşmesine bağlı taleplerin
 TBK 147/6 maddesi uyarınca 5 yıllık zaman aşımına tabi olduğunu, davacının iddia ettiği alacakların zaman aşımına uğramış olduğunu, bu nedenle davanın zaman aşımı nedeniyle reddinin gerektiğini, müvekkili şirket ile davacı arasında birbirinin devamı niteliğinde olan 18.07.2005, 15.10.2008, 10.04.2012 ve 09.06.2014 tarihli 4 adet kat karşılığı inşaat yapım sözleşmesi akdedildiğini, 09.06.2014 tarihli sözleşmeye göre işin bitim tarihi 07.09.2014 olarak belirlendiğini, yani sözleşme tarihinden itibaren yaklaşık 3 ay sonrası işin bitiş tarihi olarak kararlaştırıldığını, davacının da kabulünde olduğu üzere 09.06.2014 tarihli sözleşme eksik işlerin tamamlanmasına yönelik olup, davacı kooperatif tarafından müvekkili firmaya ödemeler zamanında yapılmadığı için 07.09.2014 tarihinde bitirilemeyen işler nedeniyle önce 08.03.2015 tarihine kadar süre uzatım verildiğini, sonrasında 08.05.2016 tarihli kooperatif genel kurul kararıyla 08.05.2016 tarihine kadar süre uzatım verilmesine oy birliği ile karar verildiğini, müvekkili tarafından bu tarihte işlerin tamamlanarak davacıya teslim edildiğini, davacıya iş teslimi neticesinde hazırlanan geçici kabul tutanaklarında da işin bitiş tarihinin
 08.05.2016 olarak belirtildiğini, bu hususun esasen davalı aleyhine açılmış olan alacak davasına sunulan 14.02.2019 tarihli cevaba cevap dilekçesinin 9. bendinde davacı tarafından da kabul edilmesine rağmen davacının dava dilekçesinde işin bitirildiği tarih olarak 07.11.2016 tarihini göstermesinin haklı hiçbir gerekçesi bulunmadığını, bu yöndeki beyanını kabul etmediklerini, müvekkili şirketin, davacı tarafın işlerini davacı tarafından verilen süre uzatım tarihleri içerisinde yapmış olduğundan somut olayda geç teslimden bahsedilemeyeceğinden cezai şartı talep edilemeyeceğini, Yargıtay 15.
@@ -94,6 +98,8 @@ Asliye Ticaret Mahkemesi'nin 2025/349 (Ankara Batı Asliye Ticaret Mahkemesi'nin
 
 ## Kayseri BAM 6. HD 2025/1022 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1142154800)
+
 Davalı vekili tarafından sunulan cevap dilekçesinde özetle; müvekkilinin ana sözleşmenin 64.
 
 …
@@ -109,6 +115,8 @@ Gündem maddesinde daire kesin maaliyetlerinin kooperatif tarafından oluşturul
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 27/02/2025 tarih ve 2023/1176 E - 2025/207 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 27. HD 2025/967 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172038900)
 
 Davacı vekili; taraflar arasında 08/02/2007 tarihli eser sözleşmesi düzenlendiğini, sözleşmeye göre ara hakedişlerin yapılıp davalı kooperatife teslim edildiğini ve ödeme talep edildiğini, BİGŞ'nin amir hükmüne göre inceleme ve itiraz süresi dolduktan sonra davalı tarafından keşide edilen Ankara 36. Noterliği'nin 09/03/2012 tarihli yazısı ile hakedişin iade edildiğini, yeniden düzenlenmesinin istenildiğini, cevabi yazı ile iade ve itirazın BİGŞ'de tanımlanan süre geçtikten sonra yapıldığı bildirilerek sözleşme şartı gereği aylık %5 gecikme faizi ile birlikte ödenmesinin istenildiğini, cüzi miktarda kısmi ödemeler dışında ödeme yapılmaması üzerine kısmi ödemelerin mahsubu sonucu bakiye alacak için Ankara 26.
 

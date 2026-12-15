@@ -59,9 +59,13 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle reddine ilişkin, ... İda
 
 ## Danıştay 10. D. 2021/1165 E., 2025/1988 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182794700)
+
 DAVALININ_SAVUNMASI: Usûl yönünden, davacının bu davayı açma hususunda menfaatinin bulunmadığı; esas yönünden, Sigortacılıkta Tahkime İlişkin Yönetmelik'in 16. maddesi uyarınca idarenin bilirkişi listesinin düzenlenmesi ve bilirkişilerin seçilmesi usûlünü düzenlemeye yetkili olduğu, bilirkişilerin sıra usûlü ile atanmasının, diğer usûllerin içinde en objektif usûl olduğu, dava konusu düzenlemelerin bilirkişilerin tarafsızlığının sağlanması amacıyla ve mevzuat çerçevesinde yapıldığı savunulmaktadır.
 
 ## Danıştay 10. D. 2020/3598 E., 2024/4073 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1119052000)
 
 Davalı Sigortacılık ve Özel Emeklilik Düzenleme ve Denetleme Kurumu Başkanlığı (Hazine ve Maliye Bakanlığı) tarafından, dava konusu düzenlemelerin bilirkişilerin tarafsızlığının sağlanması amacıyla yapıldığı, bilirkişilerin görevlendirme usûlünü belirleme hususunda Sigortacılık Kanunu'nun 30. maddesinin 21. fıkrasına uygun hareket edildiği, anılan fıkraya istinaden Sigortacılıkta Tahkime İlişkin Yönetmelik'in 16. maddesinin 12. fıkrasında Bakanlığın belirleyeceği esaslar doğrultusunda bilirkişi listesinden seçim yapılacağının düzenlendiği, sigorta şirketleri ile iş ilişkisi bulunan bilirkişilerin söz konusu şirketlere ait uyuşmazlıkların çözümünde görev almasının önüne geçildiği, 14/04/2020 tarihli yazı ile bu hususun etraflıca açıklandığı, bilirkişi seçimine ilişkin usûlün idarelerince belirleneceği, diğer yandan hakemlerin bilirkişi seçiminde adilane davranmaları gerektiği, bilirkişilerin ise görevlerini ifa ederken tarafsız davranma yükümlülükleri bulunduğu dikkate alındığında mevzuata uygun olan düzenlemelere karşı açılan davanın reddi gerektiği savunulmaktadır.
 
@@ -72,6 +76,8 @@ Buna göre, dava konusu işlemlerin tesis edildiği tarih itibarıyla Sigortacı
 Bu itibarla, belirtilen dava konusu işlemlerin hukuka aykırı olduğu ve iptali gerektiği; öte yandan, temel hukuk ilkeleri uyarınca bilirkişilerin tarafsızlığına şüphe düşürmemek adına sigorta şirketlerinin hasar dosyalarında eksper olarak görev almış sigorta eksperlerinin anılan şirketler yönünden bilirkişi olarak görevlendirilmelerine getirilen kısıtlamanın ise hukuka uygun olduğu, kısıtlamada Yönetmelik'in 22. maddesinin 3. fıkrasında sigorta hakemine verilen yetkiyi etkisiz hâle getirecek bir yön bulunmadığı ve bu bakımdan ise davanın reddi gerektiği düşünülmektedir.
 
 ## Danıştay 4. D. 2024/697 E., 2024/1422 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059624700)
 
 KARŞI TARAFIN SAVUNMALARI:
 1- Davalı idare tarafından, İdare Mahkemesinin davanın reddi yolundaki ısrar kararının bozulmasına karar verilmesi talep edilmekte ise de, bu iddiaların savunma dilekçesi ve sair beyanlar ile temyize konu kararın detaylı gerekçesinde açıklanan maddi ve hukuki sebepler karşısında bozulmasını gerektirecek bir yönün olmadığı, nitekim, ÇED Yönetmeliğinin 8. maddesi kapsamında hazırlanan ÇED başvuru dosyasının 27/12/2017 tarihinde Bakanlığa sunulması sonrasında, ÇED Yönetmeliğinin ilgili maddelerindeki sürecin işletildiği, bu kapsamda, süreç tamamlanıncaya kadar projeye ilişkin görüş, soru ve önerilerin değerlendirilmesi amacıyla gereken tüm ilanların usulüne uygun olarak yapıldığı, İnceleme ve Değerlendirme Komisyonu oluşturularak kurum görüşlerinin alındığı, halkın katılımı toplantısının yapıldığı, sonuç olarak, komisyon tarafından belirlenen özel format uyarınca hazırlanan ÇED raporunda, projenin gerek inşaat, gerekse işletme dönemine ilişkin çevresel etkilerinin kapsamlı olarak incelendiği, olumsuz etkilerinin giderilmesi için gereken önlemlerin belirlendiği, bunun modelleme çalışmalarıyla desteklendiği, yapılan hesaplamaların ve değerlendirmelerin yeterli düzeyde veri, bilgi ve
@@ -86,6 +92,8 @@ bu çerçevede gerekçeleri belirtilerek İdare Mahkemesince hükme esas alınma
 Temyize konu ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2020/5259 E., 2023/7714 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040743800)
 
 İlk Derece Mahkemesi kararının özeti: …
 İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararı ile; uyuşmazlığın çözülebilmesi için bilirkişi incelemesi yapılmasına karar verildiği, bilirkişi incelemesi sonucunda sunulan 25/12/2018 tarihli bilirkişi raporunda, ...'nin puanının 58,26, davacının puanının 60,24 olarak tespit edildiği, davalı idare tarafından yapılan itiraz üzerine Mahkemece ek rapor istenilmesi üzerine sunulan 08/03/2019 tarihli bilirkişi raporunda ise ...'nin puanının 63,26 davacının puanının ise 60,24 olarak tespit edildiğinin belirtildiği, ek bilirkişi raporunun taraflara tebliğ edildiği, davalı idare ve müdahil tarafından bilirkişi raporuna yapılan itirazların raporu kusurlandırıcı mahiyette görülmediği ve hükme esas alınabilecek nitelikte olduğu, bu durumda sınavın yapıldığı tarihte yürürlükte olan Öğretim Üyesi Dışındaki Öğretim Elemanı Kadrolarına Yapılacak Atamalarda Uygulanacak Merkezi Sınav İle Giriş Sınavlarına İlişkin Usul ve Esaslar Hakkında Yönetmeliğin 12. maddesi uyarınca, ALES puanının %35'i, lisans mezuniyet notunun %30'u ve sınav notunun %35'i alınarak yeniden yapılan hesaplamada ...'nin ALES puanının %35'i 28,274, Lisans Puanının %30'u 24,258 ve sınav puanının %35'i 22,141 olarak toplamda
@@ -103,6 +111,8 @@ Dolayısıyla, Mahkemece tüm bu hususlar dikkate alınarak objektiflik konusund
 
 ## Danıştay 13. D. 2023/583 E., 2023/3352 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029744300)
+
 İnsan hakları hukukunda da bilirkişi raporları önem taşımaktadır. Silahların eşitliği ilkesi uyarınca gerek Anayasa Mahkemesi gerekse İnsan Hakları Avrupa Mahkemesi, alınan bilirkişi raporlarına ilişkin bazı usulî güvenceler aramaktadır. Nitekim İnsan Hakları Avrupa Mahkemesi bir kararında, "(...) Mahkeme, Sözleşme’nin 6. maddesinin 1. fıkrası hükümlerinin, ulusal mahkemeleri, önlerine gelen ihtilâfları çözmek için incelenen ihtilâflı konuların doğası gereği, icabında ihtisaslaşmış kurumlarca hazırlanan bilirkişi mütalaalarına itibar etmekten alıkoymadığını tekrar eder (...). Bununla birlikte, bu madde hükümleri, tayin edilen uzman için tarafsızlık şartının gözetilmesini, çelişmeli yargılama ilkesine uyulmasını ve başvurucunun silâhların eşitliği ilkesine uygun olarak hasmıyla, yani devletle denk konumda olmasını gerektirir (...).
 
 Merkezin raporunu kaleme alan bilirkişilerin tarafsızlığıyla ilgili olarak Mahkeme, bilirkişilerin tarafsızlığına dair başvurucunun zihninde kuşku belirmiş olabileceğinin anlaşılır olduğuna, zira bu kişilerin söz konusu idarî davada ihtilâfa konu olan husus hakkında bilirkişi raporu hazırlamak üzere başvurucunun hasmı olan Bakanlık tarafından atanmış, Merkezde çalışan kişiler olduklarına işaret eder. Ancak, her ne kadar başvurucunun bilirkişilerin tarafsızlığına dair endişeleri belli bir öneme sahip olsa da Merkezde görevli uzmanların meslekî değerlendirmelerinde tarafsız olmadıklarına dair bir korkuyu objektif olarak haklı çıkartan hiçbir emare bulunmadığı için bu endişeler belirleyici addedilemez. Mahkemenin kanaatine göre, bir bilirkişinin, belirli bir konuda bilirkişi raporu hazırlamak üzere özel olarak görevlendirilmiş ve devlet bütçesinden finanse edilen, söz konusu Merkez gibi bir kamu tıp kurumunda istihdam ediliyor olması kendi başına, bu tür kurumlarda görevlendirilen uzmanların bilirkişi mütalaası hazırlarken objektif ve tarafsız davranamayacakları korkusunu haklı göstermez (...).
@@ -113,6 +123,8 @@ Bu itibarla, yaban hayvanlarının sayılarına, avlanacakları sahalara ve avla
 
 ## Danıştay 6. D. 2022/8958 E., 2023/2974 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987493400)
+
 Bu durumda, bilirkişilerin tarafsızlığı konusunda davanın taraflarında hiçbir kuşkuya yer bırakmayacak şekilde, aralarında özellikle jeoloji mühendisi, çevre mühendisi, inşaat mühendisi, ziraat mühendisi ile flora ve fauna uzmanı olmak üzere, gerekirse başka dallardan da uzmanlar seçilerek oluşturulacak yeni bir bilirkişi heyetiyle mahallinde yeniden keşif ve bilirkişi incelemesi yaptırılması suretiyle düzenlenecek rapor dikkate alınarak, işin esası hakkında yeniden karar verilmesi gerekmektedir.
 
 …
@@ -120,6 +132,8 @@ Bu durumda, bilirkişilerin tarafsızlığı konusunda davanın taraflarında hi
 Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile anılan kararının kaldırılarak yukarıda özetlenen gerekçeyle dava konusu işlemin iptali yolundaki temyize konu … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2023/1298 E., 2023/2926 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/986931100)
 
 Davalı yanında müdahil şirket tarafından; proje kapsamında alınması planlanan önlemlerin, ilgili mevzuat ve bilimsel esaslara uygun biçimde alanında uzman kişi ve kurumların görüşleri dikkate alınarak belirlendiği, dava konusu projede kamu yararı bulunduğu belirtilerek, davacının temyiz isteminin reddi gerektiği savunulmaktadır.
 
@@ -132,6 +146,8 @@ Bu durumda, bilirkişilerin tarafsızlığı konusunda davanın taraflarında hi
 Bu durumda; davacı derneğin, dava konusu işlemle meşru, güncel ve kişisel bir menfaati olmadığı, dolayısıyla dava açma ehliyetinin bulunmadığı anlaşıldığından, davanın reddine ilişkin İdare Mahkemesi kararının bozularak …
 
 ## Danıştay 8. D. 2021/7675 E., 2023/429 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/895661100)
 
 Mahkemece bozma kararına uyularak …tarih ve E:…; K:…sayılı kararıyla davanın esası yönünden inceleme yapılmak suretiyle davanın reddine karar verilmiştir.
 
@@ -149,9 +165,13 @@ Açıklanan nedenlerle; …İdare Mahkemesinin temyize konu kararının bozulmas
 
 ## Danıştay 6. D. 2022/7802 E., 2022/11698 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/882365900)
+
 Bu durumda, yukarıda yer verilen açıklamalar dikkate alınarak tereddüte mahal bırakmayacak şekilde hazırlanacak ve bilirkişilerin tarafsızlığı konusunda davanın taraflarında hiçbir kuşkuya yer bırakmayacak şekilde, üniversite öğretim üyeleri arasından seçilecek çevre mühendisi, inşaat mühendisi, maden mühendisi, ziraat mühendisi, jeoloji mühendisi, harita mühendisi ve orman mühendisi olmak üzere, gerekirse başka dallardan öğretim üyelerinden de seçilerek oluşturulacak yeni bir bilirkişi heyetiyle mahallinde yeniden keşif ve bilirkişi incelemesi yaptırılması ve projenin çevresel etkilerinin değerlendirilmesi suretiyle düzenlenecek rapor dikkate alınarak, işin esası hakkında yeniden karar verilmesi gerekmektedir.
 
 ## Danıştay 6. D. 2018/4476 E., 2022/3601 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775323200)
 
 Tarım ve Orman Bakanlığının merkez, taşra ve yurt dışı teşkilatından oluşması karşısında dava konusu işlemi tesis eden Isparta Valiliği Gıda, Tarım ve Hayvancılık İl Müdürlüğü ile bilirkişi seçilen ...'nın görev yaptığı Burdur Valiliği Gıda, Tarım ve Hayvancılık İl Müdürlüğünün aynı kurum olduğu açıktır.
 
@@ -164,6 +184,8 @@ Ayrıca dava dosyasında bulunan ve Süleyman Demirel Üniversitesi Ziraat Fakü
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ...Bölge İdare Mahkemesi .... İdari Dava Dairesinin ...tarih ve E:..., K:...sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2022/481 E., 2022/1219 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/775399000)
 
 Mahallesi ... parsele komşu alandaki GSK-1 kuyusunun bulunacağı yerin makilik ve fundalık alan olarak görüldüğü, açılması planlanan diğer 6 kuyunun bulunacağı arazilerin tamamının ise kuru mutlak tarım arazisi olduğunun belirtildiği, davalı yanında müdahilin sözü edilen alanın "Büyük Ova Koruma Alanı" (Manisa Ovası) sınırları dışında kaldığı, projenin bu yönüyle de tarımsal ve zirai bakımdan çevreye herhangi bir olumsuz etkisinin bulunmadığı iddiası ile ilgili olarak, 5403 sayılı Toprak Koruma Kanununun sadece büyük ovaları değil, tüm tarım topraklarını koruduğu, büyük ovalar dışında kalanı tarım topraklarının da bu Kanuna tabi olduğu, davalı yanında müdahilin bilirkişilerce jeotermal yatırımlara taraflı bakıldığı, bilirkişilerin dava konusu projeye ön yargılı hatta projenin yapılmasına da karşı oldukları, bu durumun bilirkişilerin objektifliği ve tarafsızlığı konusunda şüphe uyandırmakta olduğu iddiası ile ilgili olarak, davanın, Manisa Valiliği tarafından verilen 'ÇED Gerekli Değildir' kararına karşı açıldığı, jeotermal enerjinin tartışma konusu olmadığı, davalı yanında müdahilin bilirkişiler tarafından yapılması gereken işin, projenin yapılacağı bölgenin özellikleri, projenin
 içerdiği uygulamalar ve alınan önlemler dikkate alınarak bir görüş bildirilmesi olduğu halde, jeotermal yatırımların olası zararlarından bahsedilerek davalı yanında müdahille herhangi bir ilgisi olmayan başka yatırımlara atıfta bulunularak varsayımsal değerlendirme yapılmasının hukuka aykırı olduğu iddiası ile ilgili olarak, kök dosyada verilen jeotermal kazalar ve sonuçları ile ilgili bilgilerin varsayım değil gerçek olduğu, bu nedenle, her türlü riske karşı nasıl davranılması ve ne gibi önlemlerin alınmasını da içeren bir ÇED raporunun hazırlanması gerektiği, ÇED Gerekli Değildir kararının uygun bulunmadığı, jeolojik ve hidrojeolojik yönden yapılan incelemede, davalı yanında müdahil tarafından, jeolojik yönden eksik olduğu ileri sürülen derin sondajlara, hidrojeolojik kesitlere yönelik bilgilerin, jeolojik-hidrojeolojik etüt raporunun 29. sayfasında yer aldığı, aynı şekilde jeotermal akışkanın kimyasal özelliklerine yer verilmediği tespitine karşın, hidrojeolojik değerlendirme raporunun eki su analizi sonuçları kısmında proje kapsamında alınan numunelerin analizinin yapıldığı ve deney sonuçlarının PTD' de yer aldığı belirtilerek itiraz edildiği, dava konusu proje ile ilgili
@@ -179,6 +201,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptali yolundaki ... İdar
 
 ## Danıştay 10. D. 2017/1527 E., 2021/4715 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/742252400)
+
 Davacı şirket tarafından, bilirkişi seçiminin davalı idarenin keyfiyetine bırakıldığı, kanunda bilirkişilerin seçimi konusunda davalı idareye verilmiş bir yetkinin bulunmadığı; davalı idare tarafından düzenlenen "Sigorta Tahkim Komisyonu Nezdinde Bilirkişilik Yapacaklara İlişkin Usul ve Esaslar"da yer alan düzenlemelerin yasal dayanağının bulunmadığı, yapılan düzenlemelerin bilirkişilerin tarafsızlığını ortadan kaldırdığı, yapılan düzenlemelerin nitelikli bilirkişileri sistemin dışına çıkarmaya yönelik tesis edildiği ileri sürülmüştür.
 
 DAVALI ... NIN SAVUNMASI : Davalı idare tarafından davanın süresinde açılmadığı, davacı şirketin dava açmakta menfaatinin bulunmadığı, dava konusu düzenlemelerin dayanağının Sigortacılık Kanununun 30. maddesi olduğu, hakemler hakkındaki yasaklılık ve ret sebeplerinin bilirkişiler hakkında da geçerli olduğu, iptali istenen düzenlemelerin hukuka uygun olduğu savunulmuştur.
@@ -193,6 +217,8 @@ Dava konusu Sigorta Tahkim Komisyonu Nezdinde Bilirkişilik Yapacaklara İlişki
 
 ## Danıştay 8. D. 2019/8289 E., 2021/3928 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/694264200)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -204,6 +230,8 @@ Eşdeğerlikle ilgili hususa açıklık getirilebilmesi için, tarafsızlığın
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 3. D. 2005/2969 E., 2006/3233 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18286100)
 
 2577 sayılı İdari Yargılama Usulü Kanununun 31'inci maddesinde, kanunda hüküm bulunmayan hususlardan olan bilirkişi konusunda da Hukuk Usulü Muhakemeleri Kanunu hükümlerinin uygulanması öngörülmüştür. Hukuk Usulü Muhakemeleri Kanununun 277'nci maddesinde ise bilirkişinin, hakimler için belirli sebebe dayanılarak reddolunabileceği, ret talebinin hakim tarafından hadise şeklinde tetkiki öngörülerek, ret sebebinden dolayı yemin teklif olunamayacağı, ret talebinin bilirkişi seçimininögrenilmesinden itibaren üç gün içinde yapılması gerektiği hükme bağlanarak, bilirkişilerin hakimin reddi sebebine dayanılarak reddolunabileceği kabul edilmiştir. Aynı Kanunun 29'uncu maddesinin (1-5) işaretli bentlerinde hakimin reddini gerektirici diğer sebepler sayıldıktan sonra 6'ncı bentte, hakimin tarafsızlığından şüphe edilmesini gerektiren önemli sebeplerin bulunması hakimin reddi sebeplerinden biri olarak düzenlenmiştir. Genel bir ret sebebini içeren bu sebebin varlığı konusundaki yargı; iddianın ve olayın özelliğine göre talebi inceleyen hakimin takdirine bırakılmıştır.
 Bu düzenlemeler nedeniyle bilirkişinin tarafsızlığından kuşku duyulmasını gerektiren önemli sebeplerin varlığı halinde bilirkişinin de reddi yasadan doğmaktadır.

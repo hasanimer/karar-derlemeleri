@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2025/580 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1136702000)
+
 Ancak protokol içeriğinde davacılar tarafından bayiye 900.000-TL ödeme yapıldığı, bayinin protokolün icrasından vazgeçmesi halinde 10.000-USD cezai şart ödeyeceği yazılıdır. Kefalete ilişkin 11. maddede ise müteselsil kefillerin işbu sözleşmede yazılı ödemeler ve taahhütler miktarında sorumlu olacağı belirtilmiştir. Bu durumda davalıların kefaleti geçerli olup, dava konusu bedelden davalı kefiller de kefalet limiti dahilinde sorumludur.Davacı tarafça intifa bedelinin denkleştirici adalet ilkesine göre güncellenerek ödenmesi talep edilmiş ve mahkemece de KDV hariç 784.745,76-TL tutarındaki ödemenin güncellenmiş hali olarak 930.942-TL bedele hükmedilmiş ise de, anılan ödemeler intifa hakkının terkin edildiği tarihe kadar davacı şirketin sebebe dayalı olarak kullanımında olduğundan, bu süre için ayrıca bedelin güncellenmesi mümkün değildir. Her ne kadar terkinden itibaren güncellenmiş değer istenilebileceği düşünülse de, iyiniyetli olarak sebepsiz zenginleştiğinin kabul edilmesi gereken malik davalının elinde kalan paranın iadesi ile sorumlu tutulması gerekmektedir. Bu nedenle mahkemece güncellenmiş bedele hükmedilmesi hatalıdır.
 Mahkemece alınan bilirkişi raporunda, kalan süreye isabet eden bedelin hesabı yapılmamış olup, daha önce açılıp intifa hakkının terkin edilmemiş olması nedeniyle davanın reddine karar verilen İstanbul 2. ATMnin 2014/327 esas sayılı dosyasında alınan 30.06.2014 tarihli rapora atıfla 930.942,01-TL talep edilebileceği belirtilmiştir. Kesinleşen İstanbul 2. ATM'nin 2014/327 esas sayılı dosyasında alınan 30.06.2014 tarihli bilirkişi kurulu raporunda, işlemiş süreye isabet eden kısımlar alınarak işlemiş süre sonu 18.09.2010 sözleşmelerin sona erme tarihi esas alınarak hesaplama yapılmışsa da, intifanın terkin tarihi 29.06.2011 olup, bu tarihin esas alınması gerekmektedir. Buna göre kalan işlememiş süre 4.384 gün olarak hesaplanmıştır. Ödeme tarihleri ile intifa terkin tarihlerine göre;
 
@@ -32,6 +34,8 @@ Mahkemece alınan bilirkişi raporunda, kalan süreye isabet eden bedelin hesab�
 HÜKÜM:Yukarıda açıklanan nedenlerle:Davalılar vekilinin istinaf başvurusunun kabulüne, İstanbul 14. Asliye Ticaret Mahkemesi'nin 2020/559 Esas - 2021/1119 Karar sayılı 16/12/2021 tarihli kararının, HMK.'nun 353(1)b-2 gereği KALDIRILMASINA;"Davanın kısmen kabulüne …
 
 ## İstanbul BAM 14. HD 2025/485 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1135613800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Dosya kapsamındaki bilirkişi raporu ile, mahkemece uygulamaya esas imza ve yazı örnekleri ile genel kredi sözleşmesindeki imza ve yazılar karşılaştırıldıktan sonra sözleşmedeki kefil adına atılı imzaların davalıya ait olduğu, ancak kefalet limiti, kefalet türü hanesindeki müteselsil ve kefalet tarihi hanesindeki yazılarının davalının eli ürünü olmadığının tespit edildiği, bu hali ile kefaletin TBK'nın 583. maddesinde belirlenen şekil şartına uygun olmadığı, ortada geçerli bir kefaletin bulunmadığı, dolayısıyla davacı banka alacağından sorumlu olmadığı ( Antalya BAM 11. HD.
 
@@ -47,6 +51,8 @@ Sözleşme tarihinde yürürlükte bulunan TBK 583.maddedeki şekil şartlarına
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 14. HD 2025/268 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1125051300)
 
 Her ne kadar davalılardan ... tarafından sözleşme tarihinden sonra 22.10.2018 tarihinde pay devri gerçekleştirilmiş ise de söz konusu devir tarihi sözleşme tarihinden sonra olduğundan sözleşme tarihinde geçerli olan mevcut durum itibari ile eş muvafakatına gerek olmadığı anlaşılmıştır.Her iki tarafın özgür iradesi ile takip konusu alacağa dayanak sözleşme düzenlenmiştir. Sözleşmenin usul ve yasaya aykırı olduğu savunmasında bulunulmuş ise de dava tarihine kadar davalılar tarafından böyle bir iddia veya davacı tarafa gönderilen ihtarname mevcut değildir.TBK'nın 26. maddesinde, sözleşme özgürlüğü başlığı ile; tarafların bir sözleşme içeriğini kanunda öngörülen sınırlar içinde özgürce belirleyebileceği belirtilmiştir. Yasada, sözleşmenin hangi durumda hükümsüz olduğu veya sakatlandığı hususları da yer verilmiştir. TBK'nın 27/1. fıkrasında, kanunun emredici hükümlerine, ahlaka, kamu düzenine, kişilik haklarına aykırı veya konusu imkansız olan sözleşmelerin kesin olarak hükümsüz olduğu belirtilmiştir. Somut olayda, davalılar sözleşmenin geçersiz olduğunu iddia etmelerine rağmen geçersizliğine yönelik somut bir veri ortaya koyamamışlardır.
 İddiaları arasında ilgili işlemlerin zaten teminat kapsamında olduğu belirtilmiş ise de yukarıda ifade edildiği üzere teminat kapsamında iddia edilen herhangi bir sözleşme mevcut olmadığı gibi taraflar arasında serbest iradeleriyle oluşturulan sözleşmede de usul ve yasaya aykırılık görülmemiştir. Sözleşme serbestliği kapsamında düzenlenen sözleşmeye ilişkin davalıların istinaf nedenleri yerinde görülmemiştir.Davalılar diğer yandan, sözleşmede belirlenen ve kabul edilen %38 oranındaki faizin fahiş olduğunu, usul ve yasaya uygun olmadığını ileri sürmüşlerdir. Sözleşme tarihinde yürürlükte bulunan TBK'nın 7. maddesinin ilk fıkrasında, iki veya daha fazla kişinin içlerinden yalnız biri veya hepsi için ticari niteliği haiz bir iş dolayısıyla diğer bir kimseye karşı birlikte borç altına girerse kanunda veya sözleşmede aksi öngörülmemişse müteselsil sorumlu olacakları, 2. fıkrada ise ticari borçlara kefalet hâlinde hem asıl borçlu ile kefilin hem de kefiller arasındaki ilişkilerde 1. fıkra hükmünün geçerli olacağına yer verilmiştir.
@@ -80,6 +86,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun 
 
 ## İzmir BAM 20. HD 2024/1795 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098182400)
+
 Davacı vekili dava dilekçesinde özetle; ... Bankası A.Ş. ile ... San.
 
 …
@@ -100,6 +108,8 @@ Davalı vekilinin İzmir 6. Asliye Ticaret Mahkemesi'nin 2020/536 Esas - 2022/65
 
 ## İstanbul BAM 14. HD 2024/1564 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088455300)
+
 Mahallesi, Bağcılar/İstanbul olarak gösterildiği, ihtarnamede gösterilen adres ile davalı kefilin kefalet sözleşmesinde yer alan kaşesindeki adresin aynı adres olduğu, borcun ödenmemesi üzerine davacı banka tarafından davalı şirket ile birlikte dava dışı ... ile ... hakkında ayrıca dava dışı kredi borçlusu şirket hakkında İstanbul 8. Asliye Ticaret Mahkemesinin 2016/630 Değişik İş sayılı ihtiyati haciz kararına istinaden İstanbul ... İcra Müdürlüğünün ... Esas sayılı dosyasında, 15.08.2016 tarihinde 1.515.761,67 TL asıl alacak, 425.815,82 TL işlemiş faiz ve 21.390,75 TL faizin %5 gider vergisi olmak üzere toplam 1.964.968,28 TL alacak ile 81.510,00 TL tutarlı gayri nakdi kredi bedellerinin icra dosyasına veya bankanın faiz getirmeyen bir hesabına bloke edilmek üzere tahsil talebinde bulunduğu, davalı şirket tarafından icra takibine karşı 08.09.2016 tarihinde itiraz edildiği, davacı şirketin İİK'nın 67. maddesi gereğince bir yıllık hak düşürücü süre içerisinde iş bu itirazın iptali davasını açmış olduğu anlaşılmıştır. Mahkemece, taraf delilleri dosyaya celp ve ibraz edildikten sonra bilirkişi raporu alınmıştır.
 05.10.2018 tarihli bilirkişi raporunda; dava dosyasında bulunan taraflarca kabul edilerek imza altına alınmış bulunan Kredi Çerçeve Sözleşmesinin 4.2 maddesinde, müşterinin borçlar tamamen ödeninceye kadar yükümlülükleri ve temerrüt hükümlerinin düzenlendiği, T.C. Merkez Bankasına Bankaca bildirilen en yüksek cari faiz oranın temerrüt durumunda %100 fazlasını kabul ettiğinin tespit edildiği, nakit kredi anaparanın 1.516.096,85 TL olduğu, borcun kat ihtarının Beşiktaş ... Noterliği aracılığı ile müşterek borçlu ve müteselsil kefillere 12.01.2016 tarihinde tebliğ edildiği, icra takip tarihine (15.08.2016) kadar cari faiz oranının (%36) yüzde fazlası olan %72 faiz oranı ile yapıldığı belirtilmiştir. Davacı vekili bilirkişi raporuna karşı itiraz ederek, rapordaki tespitlerin hukuki dayanaktan yoksun olduğunu, bilirkişinin tespitlerinin tamamına itiraz ettiklerini belirterek, yeniden rapor alınmasını talep etmiştir. 16.05.2019 tarihli 2.bilirkişi raporunda; davacı/alacaklı banka ile dava dışı kredi borçlusu/lehtarı ...
 
@@ -110,6 +120,8 @@ Hiz.San. ve Tic.Ltd.Şti. arasında 5.000.000,00 TL limitli Genel Kredi Sözleş
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davacı vekilinin istinaf başvurusunun esastan reddine …
 
 ## Sakarya BAM 7. HD 2024/1537 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084623600)
 
 Davalı vekili cevap dilekçesinde özetle; Temlik eden Yapı ve Kredi Bankası A.Ş. tarafından Kocaeli 2.icra Müdürlüğü’nün 2016/6416 Esas sayılı dosyası ile davacı ... hakkında 284.461,91 TL takip çıkışı ile Poyrazhan Orman Ürünleri Geri Dönüşüm İnş.
 
@@ -135,6 +147,8 @@ Dava menfi tespit talebine ilişkindir.
 Dosyaya gelen 13.02.2023 tarihli Adli Tıp Kurumu raporunda yapılan tespitlere göre; inceleme konusu 26.08.2013 tarihli Genel Kredi Ve Teminat Sözleşmesinin 41. ve 47. sayfalarında bulunan "500.000,00 TL", "Müteselsil", "26/08/2013", "...", "..." yazıları ile ...'nun mukayese yazıları arasında; tersim biçimi, işleklik derecesi, alışkanlıklar, istif, eğim, doğrultu, seyir, hız ve baskı derecesi bakımından farklılıklar saptandığından, söz konusu yazıların mevcut mukayese yazılarına kıyasla ...’nun eli ürünü olmadığı bildirilmiştir. Anılan rapor göz önüne alındığında kefaletin geçerli olması için kefil olduğu azami miktarı, kefalet tarihini ve müteselsil kefil ibaresinin davacının el yazısıyla yazılmasının gerektiği, ancak sözleşmedeki yazılarında davacıya ait olmadığı, dolayısıyla 6098 sayılı yasanın 583.maddesindeki kefalet şartlarının gerçekleşmediği anlaşıldığından davacının anılan borçtan sorumlu olmadığı anlaşıldığından mahkemece davanın kabulüne karar verilmesi yerindedir.
 
 ## İstanbul BAM 12. HD 2024/1297 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064820800)
 
 …
 

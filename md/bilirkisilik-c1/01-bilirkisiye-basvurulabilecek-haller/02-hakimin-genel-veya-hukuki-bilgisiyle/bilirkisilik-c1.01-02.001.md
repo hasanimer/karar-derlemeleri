@@ -25,6 +25,8 @@ Bu durumda,uyuşmazlığın hakimin hukuki bilgisi ile çözümü mümkün olmay
 
 ## Danıştay 8. D. 2022/7783 E., 2025/4133 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1167661400)
+
 2577 sayılı İdari Yargılama Usulü Kanunu'nun 31. maddesinin göndermede bulunduğu 6100 sayılı Hukuk Muhakemeleri Kanununun 266. maddesi hükmüne göre hakimlik mesleğinin gerektirdiği genel ve hukuki bilgi ile çözümlenmesi mümkün olan konular haricinde çözümü özel veya teknik bir bilgiyi gerektiren hallerde bilirkişi incelemesi yaptırılacağı açıktır.
 
 Uyuşmazlıkta davacı tarafından ileri sürülen iddialar gözönünde bulundurduğu müdahil idarenin hammadde üretim izninin bulunduğu saha nedeniyle davacı tarafından gerçekleştirilen maden işletme faaliyetinin yapılamaz hale gelip gelmeyeceğine ve kaynak kaybına yol açıp açmayacağına dair hususların, konunun uzmanlarından oluşan bilirkişi heyeti tarafından mahallinde keşif ve inceleme yapılarak açıklığa kavuşturulması gerekmektedir.
@@ -34,6 +36,8 @@ Uyuşmazlıkta davacı tarafından ileri sürülen iddialar gözönünde bulundu
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... gün ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 13. D. 2020/2845 E., 2025/352 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162473900)
 
 İlk Derece Mahkemesi kararının özeti:...
 
@@ -51,6 +55,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare M
 
 ## Danıştay 13. D. 2024/810 E., 2024/3163 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1049362700)
+
 Bölge İdare Mahkemesi kararının özeti: ... Bölge İdare Mahkemesi ...
 İdari Dava Dairesi'nce, Dairemizin ... tarih ve E:..., K:... sayılı bozma kararına uyularak verilen kararda; uyuşmazlık konusu yayında her ne kadar şarkıda kullanılan sözlerin kamusal alanda açığa çıkarılması uygun olmayan, bireylerin cinsel isteklerini tahrik ve istismar edecek düzeyde cinsel içerikli söz ve tabirlere yer verildiği, kadının, klipte yer alan kadın şarkıcının bedeni, sözlerin içerdiği kadın ve erkek tasvirleri, etken/başat erkek-edilgen/ itaatkar kadın kurgusuna uygun birer cinsel obje olarak sunulduğu ve bu sebeplerle özellikle çocuk izleyici kitlesinin fiziksel, zihinsel ve/veya ahlaki gelişimini olumsuz etkileyebilecek bir nitelik taşıdığı kanaatine varılarak 6112 sayılı Kanun'un 8. maddesinin ikinci fıkrasının ihlâl edildiği gerekçesiyle davacı hakkında idarî para cezası uygulanmasına ilişkin dava konusu işlemin tesis edildiği görülmekle birlikte, söz konusu yayın içeriğinde, işlemin tesis edilmesine sebep olan ifade ve görüntülerin, 6112 sayılı Kanun'un 8. maddesinin ikinci fıkrasında yer alan yayın ilkesini ihlâl edip etmediğinin, yani çocukların ve gençlerin zihinsel, fiziksel veya ahlâkî gelişimine zarar verebilecek türde içerik taşıyıp taşımadığının
 belirlenmesi özel bilgiyi gerektirdiğinden, uyuşmazlığın genel bilgi veya tecrübeyle ya da hâkimlik mesleğinin gerektirdiği hukukî bilgi ile çözümlenmesinin mümkün olmadığı, programda yer alan görüntülerin, 6112 sayılı Kanun'un 8. maddesinin ikinci fıkrasında yer alan yayın ilkesini ihlâl edip etmediğinin tespiti amacıyla, çocuk ve ergen ruh sağlığı ve hastalıkları uzmanı hekimler ile çocuk ve ergen psikoloğundan oluşturulacak bilirkişi heyetince rapor düzenlendikten sonra hüküm kurulması gerektiği;
@@ -60,6 +66,8 @@ belirlenmesi özel bilgiyi gerektirdiğinden, uyuşmazlığın genel bilgi veya 
 Davanın reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun kabulü ile İdare Mahkemesi kararının kaldırılması ve yukarıda özetlenen gerekçeyle dava konusu işlemin iptali yolundaki ... Bölge İdare Mahkemesi ... İdari Dava Dairesi'nin ... tarih ve E:... , K:... sayılı temyize konu kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 6. D. 2019/21933 E., 2022/10274 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/885488600)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:…, K:
 
@@ -79,6 +87,8 @@ Dava konusu işlemin iptali yönünde verilen Mahkeme kararına yönelik olarak 
 
 ## Danıştay 4. D. 2016/10418 E., 2021/3161 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696274600)
+
 İlk Derece Mahkemesi kararının özeti: Vergi Mahkemesince verilen kararda; fiili sayımın 08/08/2008 tarihinde kısıt dönem içerisinde yapıldığı görülmüş olup bu sonuçların inceleme elemanınca 31/12/2008 tarihine yansıtılırken davacının bu dönem içerisinde çeltik vs alımlarının olduğunu beyan etmesi ve çeltikten imal edilen pirinçlerin "pirinç alımı" olarak dikkate alınmadığı yolundaki iddiaları üzerine de ekli belgelerden bu dönem içerisinde başkaca ürünlerin alındığı açık olduğundan davalı idarece sağlıklı bir randıman incelemesi yapılmayarak doğrudan fiili envanter sonuçlarından hareketle yapıldığı anlaşılan cezalı katma değer vergisi tarhiyatında hukuka uygunluk bulunmadığı sonucuna varılmıştır.
 
 …
@@ -89,6 +99,8 @@ Temyize konu mahkeme kararında, fiili sayımın 08/08/2008 tarihinde kısıt d�
 
 ## Danıştay 10. D. 2016/1891 E., 2021/2990 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/675840400)
+
 5271 Sayılı Ceza Muhakemesi Kanununun 63'üncü maddesinde,"1- Çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hâllerde bilirkişinin oy ve görüşünün alınmasına re'sen, Cumhuriyet savcısının, katılanın, vekilinin, şüphelinin veya sanığın, müdafiinin veya kanunî temsilcinin istemi üzerine karar verilebilir. Ancak hâkimlik mesleğinin gerektirdiği genel ve hukukî bilgi ile çözülmesi olanaklı konularda bilirkişi dinlenemez. (2) Bilirkişi atanması ve gerekçe gösterilerek sayısının birden çok olarak saptanması, hâkim veya mahkemeye aittir. Birden çok bilirkişi atanmasına ilişkin istemler reddedildiğinde de aynı biçimde karar verilir." hükmüne; 64'üncü maddesinde de, "(1) Bilirkişiler, il adlî yargı adalet komisyonları tarafından her yıl düzenlenen bir listede yer alan gerçek veya tüzel kişiler arasından seçilirler. Cumhuriyet savcıları ve hâkimler, yalnız bulundukları il bakımından yapılmış listelerden değil, diğer illerde oluşturulmuş listelerden de bilirkişi seçebilirler. Bu listelerin düzenlenmesine veya listelerde yer verilenlerin çıkarılmalarına ilişkin esas ve usuller, yönetmelikte gösterilir." hükmüne yer verilmiştir.
 
 5271 sayılı Yasanın belirtilen 64'üncü maddesi hükmüne dayanılarak, her yıl için il adli yargı ilk derece mahkemesi adalet komisyonları tarafından düzenlenecek olan bilirkişi listelerinin hazırlanmasında uzmanlık alanlarının belirlenmesini, başvurabilecek olanların niteliklerini, müracaat usulünü, değerlendirme esaslarını, listelerin oluşturulmasını ve gerekli durumlarda bu listelerde yer verilenlerin çıkarılma usul ve esaslarının, düzenlenmesi amacıyla dava konusu olan Ceza Muhakemesi Kanununa Göre İl Adli Yargı Adalet Komisyonlarınca Bilirkişi Listelerinin Düzenlenmesi Hakkında Yönetmelik yürürlüğe konulmuştur.
@@ -98,6 +110,8 @@ Temyize konu mahkeme kararında, fiili sayımın 08/08/2008 tarihinde kısıt d�
 … Adli Yargı İlk derece Mahkemesi Adalet Komisyonu'nun … tarih ve … sayılı kararının iptali istemi yönünden DAVANIN REDDİNE …
 
 ## Danıştay 7. D. 2016/7221 E., 2021/1127 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666322900)
 
 İlk Derece Mahkemesi Kararının Özeti: Olayda, ithal edilen eşyanın tabi olduğu gümrük tarife istatistik pozisyonunun tespiti için eşyalar üzerinde fiziken yapılmış bir incelemenin bulunmadığı, müfettişlik raporunda dava dışı bir şirkete ait beyannameden yola çıkılarak işlem tesisinin önerildiği ve ürün kataloğu ile internet sitesine atıf yapılmakla yetinildiği, İstanbul Üniversitesi Devlet Konservatuvarı Müdürlüğünün … tarih ve … sayılı raporunda, Melodikanın, … Üniversitesi ve diğer Devlet Konservatuvarlarında enstruman olarak tanınmadığı ve eğitim verilmediği, yapımda kullanılan malzemeler, işçilik kalitesi, boyutları ve tasarımı konusunda plastik olması nedeniyle müzik aleti olarak değerlendirilmesinin uygun olmadığı tespitine yer verildiği, davacı tarafından Mahkemelerine sunulan ürün numunesinin incelenmesinden, Melodika isimli eşyanın müzik aleti olarak değerlendirilmesine olanak bulunmadığı sonucuna ulaşıldığı gerekçesiyle, davaya konu işlemin iptaline karar verilmiştir.
 
@@ -113,6 +127,8 @@ Bu itibarla, Mahkemece, aynı kurum tarafından düzenlendiği anlaşılan yukar
 
 ## Danıştay 6. D. 2013/6220 E., 2018/10656 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150938800)
+
 Bilirkişi raporunda da; Yönetmeliğin dava konusu edilen geçici 4.maddesi, “Bu maddenin yürürlüğe girdiği tarihten önce imar durum belgesi almaya yönelik olanlar da dahil olmak üzere yapı ruhsatı almak için yapılan müracaatlar başvuru tarihinde yürürlükteki mevzuata göre sonuçlandırılır” hükmünden ibaret olup, bu maddede yer alan, hem imar durum belgesi almaya yönelik başvuruların, hem de yapı ruhsatı başvurularının, değiştirilen Yönetmelik bakımından müktesep hak oluşturup oluşturmadığı hususlarının hukuksal değerlendirme konusu olduğu, Hukuk Mahkemeleri Kanunu’nun 266. maddesinde …
 
 …
@@ -124,6 +140,8 @@ Bilirkişi raporunda da; Yönetmeliğin dava konusu edilen geçici 4.maddesi, �
 40 metreden daha fazla cephe uzunluğu yapılabilmesine ilişkin karar almaya o yer için uygulama imar planı ile tespit edilen yapı karakteri, mevcut doku ile uyumu ve cephe kütle etkisi de dikkate alınarak mimari estetik kurulları yetkilidir" ifadesinin; 26'ıncı maddesi ile değiştirilen Planlı Alanlar Tip İmar Yönetmeliğinin 29. maddesinin birinci fıkrasının 1. bendinde yer alan "yol genişliği-kat" tablosu ile "Ancak (10,00) m. ve daha geniş yollarda 3,00 m.’den fazla ön bahçe mesafesi bulunan parsellerde fazladan her 2 m.’lik ön bahçe mesafesi için kat adedine 1 kat ilave yapılabilir." cümlesinin; 31'inci maddesi ile değiştirilen Planlı Alanlar Tip İmar Yönetmeliğinin 35. maddesinin ikinci fıkrasının "Yangın güvenliğine ilişkin tedbirler alınmak şartıyla ve konutlar hariç olmak üzere binaların çatı araları; sergi salonu, toplantı salonu, yemekhane, spor salonu gibi fonksiyonlarda ortak alan olarak kullanılabilir." cümlesi ile "Özelliği olan binalarda, ihtiyaç halinde Bakanlık görüşü alınarak bu maddede belirtilmeyen farklı uygulamalar yapılabilir." cümlesinin, onuncu fıkrasının tamamının İPTALİNE; Yönetmeliğin 12'inci maddesi ile değiştirilen PATİY'nin 14'üncü maddesinin …
 
 ## Danıştay 10. D. 1995/6440 E., 1997/4796 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17531200)
 
 Davacılar, 16.1.1989 tarhinde açtıkları dava dilekçesinde toplam 94.874.158 TL. maddi zararın, hükme bağlanacağı tarihe kadar geçecek süredeki enflasyon nedeniyle uğradığı değer kaybı karşılanarak, karar tarihindeki gerçek tutarının tazminini istemişler; bu istemleri karşılanmaksızın davayı kabul eden mahkeme kararını da temyiz etmişlerdir.
 
@@ -137,6 +155,8 @@ Hukuk davalarındaki içtihatlarla geliştirilen usulde, taraflar fazlaya ilişk
 Temyizen incelenen ve yukarıda özetlenen gerekçelere dayalı olarak verilen … İdare Mahkemesinin … tarih E:…, K:… sayılı kararı, usul ve hukuka uygun olup, bozma nedeni bulunmadığı anlaşıldığından, temyiz isteminin reddine ve anılan kararın onanmasına …
 
 ## Yargıtay HGK 2023/849 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952678500)
 
 Davacı vekili; müvekkili ile dava dışı ... ... Yapı İnş. ve Doğ. San.
 
@@ -155,6 +175,8 @@ O hâlde bölge adliye mahkemesince davacı tarafın mali hak sahibi olduğu pro
 Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında belirtilen nedenler yanında yukarıda açıklanan genişletilmiş gerekçe ve nedenlerden dolayı 6100 sayılı Kanun'un 371 inci maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2022/230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/764873100)
 
 Davacı vekili dava dilekçesinde; müvekkiline ait ... numaralı abonelik için 22.08.2010 tarihli okumada ilk endeks 2100-son endeks 4167 olarak belirtilerek 3.120,41TL fatura kesildiğini, bu miktarın olağan kullanımlarının çok üstünde olduğunu, ... Sulh Hukuk Mahkemesinin 2011/91 D.
 
@@ -176,6 +198,8 @@ Davalı vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASIN
 
 ## Yargıtay HGK 2018/1308 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421389200)
+
 Dava, kurum zararından kaynaklanan maddi tazminat istemine ilişkindir.
 
 …
@@ -193,6 +217,8 @@ SONUÇ: Davacı ... Taahhüt A.Ş. vekilinin temyiz itirazlarının kabulü ile 
 …
 
 ## Yargıtay HGK 2018/1173 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/421420000)
 
 Davalı vekili, müvekkilinin davacının tasarımlarını üretmediğini ve satmadığını, müvekkiline ait davetiyelerin yeni ve kendine özgü, ayırt edici özellikleri bulunan davetiyeler olduğunu savunarak, davanın reddini istemiştir.
 
@@ -217,6 +243,8 @@ SONUÇ: Direnme kararının yukarıda gösterilen nedenlerden dolayı 6100 sayı
 
 ## Yargıtay HGK 2016/177 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/185731100)
+
 HMK'nun 266. maddesi uyarınca hâkimlik mesleğinin gerektirdiği genel hukuki bilgi ile çözümlenmesi mümkün olan konularda bilirkişiye başvurulamaz. Satış bedelinin İİK'nun 129. maddesinde belirtilen şartları taşıyıp taşımadığının tespiti İcra Hâkiminin genel ve hukuki bilgisi ile çözümlemesi gereken bir mevzudur. Bu konuda bilirkişi incelemesi yaptırılarak sonuca gidilmesi hâkimlik mesleği ile bağdaşmayacağı gibi yasaya aykırılık da teşkil etmektedir.
 
 O halde mahkemece bilirkişiye başvurulmaksızın ihale bedellerinin İİK'nun 129. maddesinde belirtilen şartları taşıyıp taşımadığı bizzat tespit edilerek sonucuna göre karar verilmesi gerekirken bu konudaki bilirkişi raporuna itibar edilerek hüküm tesisi isabetsizdir...)
@@ -226,6 +254,8 @@ O halde mahkemece bilirkişiye başvurulmaksızın ihale bedellerinin İİK'nun 
 Mahkemece, ihalelerin feshini gerektirecek bir neden bulunmadığı belirtilerek davanın reddine karar verilmiş …
 
 ## Yargıtay HGK 2015/2353 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/248990100)
 
 Dava, trafik kazasından kaynaklanan maddi ve manevi tazminat istemine ilişkindir.
 
@@ -247,6 +277,8 @@ SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile, direnme kararını
 
 ## Yargıtay HGK 2015/550 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/111298400)
+
 Dava, haksız eylem nedeniyle uğranılan maddi zararın ödetilmesi istemine ilişkindir.
 
 …
@@ -264,6 +296,8 @@ Hemen belirtilmelidir ki, 1086 sayılı (mülga) Hukuk Usulü Muhakemeleri Kanun
 SONUÇ:Davalı vekilinin temyiz itirazlarının kabulü ile; direnme kararının yukarıda ve Özel Daire bozma ilamında gösterilen nedenlerden dolayı 6217 Sayılı Kanunun 30.maddesi ile 6100 sayılı Hukuk Muhakemeleri Kanunu’na eklenen “Geçici Madde 3” atfıyla uygulanmakta olan 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu’nun 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2010/397 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17004000)
 
 Davalı vekili, dava konusu bilgisayarların müvekkilinin davacı banka ile çalışmaya başlaması için hediye olarak verildiğini, malların mülkiyetinin davalıya ait olduğunu, bu durumun bankacılıkta yaygın bir uygulama olduğunu, ödeme emrinde cihazlar için talep edilen miktarların fahiş olduğunu bildirerek davanın reddini savunmuştur.
 

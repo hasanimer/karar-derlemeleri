@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2024/1510 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075795500)
+
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlatılan takibe davalı asıl borçlu ve müteselsil kefil tarafından yapılan itirazın iptali istemine ilişkindir.
 
 …
@@ -63,6 +65,8 @@ Davacının eli ürünü yazı ve imzalar sabit olduğu gibi kefalet ve eş rız
 
 ## Sakarya BAM 7. HD 2024/981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037265700)
+
 Davacı vekilinin dava dilekçesinde özetle; dava dışı borçlu ... arasındaki kredi sözleşmesi sebebiyle kullandırılan ticari kredide davacının banka görevlisinin yanlış bilgilendirmesi ile kefil olarak imza attığını, ancak davacının eşinin kefalet sözleşmesine muvafakatinin bulunmadığını, geçerli bir kefalet bulunmamasına rağmen davacının kendisini kefil olarak sorumlu görerek kredi borçlusunun ödeme yapmaması sebebiyle bankaca gönderilen 22/02/2018 tarihli ihtarname üzerine bankaya toplam 386.405,00 TL ödeme yaptığını, kefaletin geçersiz olduğunu bilen bankanın bu ödeme karşılığında kredinin teminatlarından olan ipoteği 270.000-TL karşılığında 31/05/2018 tarihli alacağın temliki sözleşmesi ile temlik ettiğini, daha sonra bankanın 21/03/2022 tarihli ikinci bir ihtarname daha göndererek 482.346,78 TL asıl alacak olmak üzere ferileri ile birlikte toplam 1.098.747,91 TL ödeme talebinde bulunduğunu, bankanın davacı aleyhinde icra takibi başlatmadığını, TBK'nın 584. maddesine göre eşin rızası olmadan kefalet ilişkisinin kurulamayacağının düzenlendiğini, davacının istisna kapsamına da girmediğini, davacının bankaya yaptığı ödemenin 270.000,00 TL'lik kısmının alacağın temliki işlemine konu
 edilmesine rağmen 116.405,00 TL'lik kısmının iade edilmediğini, bankanın sebepsiz zenginleştiğini belirterek 116.405,00 TL'nin ödeme tarihinden itibaren işleyecek ticari faizi ile birlikte davalıdan tahsili ve ikinci ihtarname ile talep edilen 482.346,78 TL asıl alacak ve ferileri yönünden davalıya borçlu olmadıklarının tespitine, karar verilmesini talep ve dava etmiştir.
 
@@ -76,6 +80,8 @@ Eldeki davada, davacının kefaletinde eş rızasının olmadığı tarafların 
 Bu nedenle, taraflar arasındaki ticari ilişkinin işleyiş şeklinin nasıl olduğundan bağımsız olarak eş rızası içermeyen kefalet sözleşmesi baştan itibaren geçersiz olup davacının yaptığı ödemeleri sebepsiz zenginleşme hükümlerine göre davalıdan isteme hakkı bulunmaktadır.
 
 ## İstanbul BAM 13. HD 2024/786 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029275800)
 
 Dava, kredi sözleşmesinden kaynaklanan borcun kefil sıfatıyla davacı kooperatif tarafından dava dışı alacaklı bankaya ödenmesi üzerine asıl borçlu ile kefilden tahsili için başlatılan icra takibine davalı kefilin itirazı üzerine açılan itirazın iptali istemine ilişkindir.
 
@@ -107,6 +113,8 @@ Dairemizce yapılan inceleme sonucunda; dosyadaki belgelere, kararın dayandığ
 
 ## İstanbul BAM 14. HD 2024/382 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1010756100)
+
 Dava, İİK'nın 67. maddesi uyarınca, ticari nitelikteki genel kredi ve teminat sözleşmesinden kaynaklanan banka alacağının davalı müteselsil kefilden tahsili için başlatılmış olan ilamsız icra takibine vaki itirazın iptali ve icra inkâr tazminatı istemine ilişkindir. İlk derece mahkemesince yapılan yargılama sonucunda davanın kısmen kabulüne karar verilmiş; bu karara karşı, davalı vekilince, yasal süresi içinde istinaf başvurusunda bulunulmuştur.İstinaf incelemesi, HMK'nın 355. maddesi uyarınca, ileri sürülmüş olan istinaf nedenleriyle ve kamu düzeni yönüyle sınırlı olarak yapılmıştır. Dosya kapsamında bulunan İstanbul ... İcra Müdürlüğünün ... Esas sayılı icra dosyasının incelenmesinde; davacı takip alacaklısı tarafından davalı takip borçlusu ile asıl borçlu .... Tic. Ltd. Şti ve diğer müteselsil kefil ... aleyhine 35.130,63 TL asıl alacak, 1.897,07 TL muacceliyetten takip tarihine kadar yıllık %27 temerrüt faizi, 94,85 TL gider vergisi ve 281,72 TL masraf olmak üzere toplam 37.404,27 TL alacak yönünden 14.04.2017 tarihinde icra takibi başlatıldığı, takip dayanağı olarak kredi taahhütnamesi / sözleşmesi, ihtarname, hesap özetinin gösterildiği, ödeme emrinin davalı ...
 24.04.2017 tarihinde, dava ihbar olunan ...'ya 25.04.2017 tarihinde tebliğ edildiği, davalı tarafından 24.07.2017 tarihinde, süresinde verilen itiraz dilekçesi ile borcun tamamına ve ferilerine itiraz edildiği, itiraz üzerine takibin durduğu ve davanın bir yıllık yasal hak düşürücü sürede açıldığı anlaşılmıştır. TBK'nın 583/1.maddesine göre kefalet sözleşmesi, yazılı şekilde yapılmadıkça ve kefilin sorumlu olacağı azamî miktar ile kefalet tarihi belirtilmedikçe geçerli olmaz. Kefilin, sorumlu olduğu azamî miktarı, kefalet tarihini ve müteselsil kefil olması durumunda, bu sıfatla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girdiğini kefalet sözleşmesinde kendi el yazısıyla belirtmesi şarttır. Somut olayda davacı, genel kredi sözleşmesinden doğan borcun ödenmemesi üzerine asıl borçlu şirket ile müteselsil kefil olan davalı aleyhine başlattığı icra takibine itiraz edilmesi üzerine eldeki davayı açmış olup dosya kapsamına göre, davacı ile dava dışı asıl borçlu ... Tic. Ltd.
 
@@ -118,6 +126,8 @@ Bilirkişi raporları takdiri delil niteliğinde olup mahkemece sunulan deliller
 HÜKÜM: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İzmir BAM 20. HD 2024/318 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008102300)
 
 Davalı vekili cevap dilekçesinde özetle; takip dosyasına yapılan itirazda ödeme emri ve ekinde gönderilen ... çek kredisi, BCH kredisi, taksitli ticari kredi ve ticari KMH için toplam: 1.129.703.34-TL alacaktan şimdilik 150.000.-TL kat ihtarının tebliğinden itibaren temerrüt faizi, gider vergisi, Av. üc. icra harç ve giderleri ile masraf tahsilinin istendiğini, dosyaya sunulan 07.09.2017 tarihli Genel Kredi Sözleşmesinin onaylı örneğinin ödeme emri ekinde gönderilmediğini bu nedenle icra hukuk mahkemesinde dava konusu yapılamadığını, itiraz dilekçesinde bu hususun açıkça yer alması nedeniyle bu hususun sayın mahkemece değerlendirilmesini, müvekkilinin eş muvafakatinin kefaletin alındığı 28.02.2018 tarihinden 13 gün sonra 12.03.2018 tarihinde alındığını TBK 584.
 
@@ -143,6 +153,8 @@ Davacı vekilinin İzmir 4. Asliye Ticaret Mahkemesi'nin 25/03/2021 tarihli 2020
 
 ## Sakarya BAM 7. HD 2024/186 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988383000)
+
 Davalı vekili cevap dilekçesinde özetle; davalı bankanın Gebze Şubesi ile dava dışı borçlu ONDO Tekstil Gıda Turz Kuyumculuk Oto İnş San ve Tic Ltd.
 
 …
@@ -161,6 +173,8 @@ Dava menfi tespit talebine ilişkindir.
 Yukarıda detaylandırıldığı üzere; kefalet sözleşmesinin geçerli olarak kurulabilmesi için eşin rızası mutlaka gereklidir. Aksi halde kefalet sözleşmesi geçersiz olacaktır. Zira; rıza, eşin kefil olma ehliyetini sınırlar ve rızanın yokluğunun yaptırımı kesin hükümsüzlüktür. Bu geçersizlik hakim tarafından resen dikkate alınır. Bu nedenle davacının 18.03.2016 tarihli 800.000 TL limitli kefaleti geçerli ise de, 18.10.2016 tarihli kefaleti geçersizdir. Her ne kadar mahkemece davacının bu yönde itirazı olmadığından bahisle davacının kefalet limitinin 1.000.000 TL olduğu kabul edilerek sonuca gidilmiş ise de; davacının limit artırımındaki kısımda eşinin rızasının olmadığı, eş rızasının olmamasının hükümsüzlük sonucunu doğurduğu, bu husus taraflarca ileri sürülmese bile mahkemece resen nazara alınacağından (Gümüş, M.A. Borçlar Hukuku, Özel Hükümler, İstanbul 2014, s.348). (Yargıtay HGK. 24/05/2017 tarihli 2017/12-1135 Esas - 2017/1012 sayılı kararı) davacının kefil olarak sorumlu olduğu limitin 800.000 TL olarak kabul edilerek sonuca gidilmesi gerekirken hükümde yazıldığı şekilde 1.000.000 TL kabul edilmesi hatalıdır.
 
 ## İstanbul BAM 13. HD 2024/117 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/989624700)
 
 Tarafların karşılıklı iddia ve savunmaları, İstanbul Ticaret Sicil Müdürlüğünün müzekkere cevabı ve ekleri, ticaret sicili kayıtları, incelenen takip dosyası, alınan ve benimsenen bilirkişi raporları, toplanıp değerlendirilen delillere göre; bilirkişi raporlarının dosyamız kapsamı ile uyumlu ve denetime elverişli olması nedeniyle raporlara itibar edilmesi suretiyle, dava dışı şirket tarafından kullanılan ticari kredi ve tek hesaba ilişkin sözleşmelerde davalıların müteselsil kefil olarak yer aldıkları, davalıların şirket ortak veya yöneticisi olmamaları nedeniyle kefalet sözleşmesinde eş rızasının gerektiğini, bu yönüyle kefaletin geçersiz olduğunu ileri sürmüş iseler de, İstanbul Ticaret Sicil Müdürlüğünden gelen müzekkerenin ekinde yer alan ticaret sicil gazetesi kayıtlarından anlaşıldığı üzere, davalıların kefalet tarihinde şirketin yönetim kurulu üyesi olduklarının görüldüğü, bu nedenle 6098 sayılı TBK'nin 584.maddesinin 3.fıkrası uyarınca eş rızasının aranmayacağının anlaşıldığı, bu bağlamda davalıların işbu itirazlarının yerinde görülmemesi suretiyle davalıların müteselsil kefil olarak yer aldıkları ticari kredi ve tek hesaptan kaynaklanan borcun ödenmemesi nedeniyle işbu
 borcun tahsili için, alacaklı/banka davacı tarafça davalılar hakkında girişilen ilamsız icra takibinde, bilirkişi raporunda dayanak ve gerekçeleriyle açıklandığı üzere davacı bankanın, ayrıntıları bilirkişi raporunda ve mahkememiz kısa kararında belirtilen miktarlar yönünden alacaklı olduğu anlaşılmakla, davanın kabulü ile anılan miktarlar yönünden itirazın iptaline, alacak likit olduğundan iptaline karar verilen kısmın %20'si oranında hesaplanan icra inkar tazminatının davalılardan alınarak davacıya verilmesine dair aşağıdaki şekilde hüküm tesis edilmiştir."gerekçesi ile, DAVANIN KABULÜ İLE, "1-Davalı borçlunun İstanbul .... İcra Müdürlüğünün ... esas sayılı dosyasında;A-) ... nolu Ticari Krediden dolayı talep edilen;

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 7. D. 2021/1539 E., 2023/4525 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040113200)
+
 İlk Derece Mahkemesi kararının özeti: … Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; olayda, TIR karnesi içeriği eşyanın yurt içinde bırakıldığı ve başka eşyalar ile değiştirildiği hususlarının tespit edilmesi üzerine, TIR karnesinin usulüne uygun olarak sonlandırılmadığından bahisle, TIR Sözleşmesi hükümleri kapsamında gümrük vergi ve resimlerinin sorumlulardan tahsil edilmesi gerektiği kanaatine varıldığı, bu itibarla, davalı idarece, söz konusu TIR işleminin usulüne uygun olarak sonlandırılmadığına ilişkin bildirimin ve tahakkuk ettirilen vergilere ilişkin işlemin karne hamili … Lojistik Dış Ticaret Anonim Şirketine tebliğ edildiği, aynı zamanda söz konusu bildirimin davacı kefil kuruluşa da yapıldığının anlaşılması karşısında, asıl sorumlu şirketten tahsil edilemeyen gümrük vergileri ve gecikme faizinin tahsili amacıyla kefil kuruluş olan davacı adına tesis edilen dava konusu işlemde hukuka aykırılık görülmediği gerekçesiyle davanın reddine karar verilmiştir.
 
 …
@@ -34,6 +36,8 @@ itibaren bir yıl içinde ilgili kuruluşa ibra edilmeme keyfiyetini bildirmemi�
 
 ## Danıştay 7. D. 2020/1800 E., 2023/1725 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/954632500)
+
 TIR Karneleri Himayesinde Uluslararası Eşya Taşınmasına Dair Gümrük Sözleşmesi'nin (TIR Sözleşmesi) 8. maddesinin 1. fıkrasında, kefil kuruluşun, bir TIR işlemiyle kendisinden ödeme talebinde bulunulmasına neden olan usulsüzlük nedeniyle ilgili Akit Tarafın gümrük kanun ve düzenlemeleri uyarınca alınması gereken ithal ve ihraç vergi ve resimler ile bunlara ilişkin gecikme faizini, teminat altına alınan azami tutara kadar ödemeyi üstleneceği, kefil kuruluşun, asıl sorumlunun ödeyeceği tutarların ödenmesinden, bu kişilerle müştereken ve müteselsilen sorumlu olduğu, 11. maddesinin 1. fıkrasında, bir TIR işleminin ibra edilmemiş olması halinde, yetkili makamların TIR karnesi hamiline ve kefil kuruluşa ibranın gerçekleşmemiş olduğunu bildireceği, yetkili makamların, TIR karnesinin kendilerince kabul edildiği tarihten itibaren azami bir yıl içinde ya da TIR işlemini sonlandırma belgesinin tahrif edildiği ya da usulsüz bir şekilde veya hile yoluyla elde edildiği durumlarda iki yıl içinde kefil kuruluşu bilgilendireceği, 2. fıkrasında, 8. maddenin birinci ve ikinci fıkralarında anılan tutarların ödenmesi gerekli hale geldiğinde, yetkili makamların, mümkün olduğu ölçüde, kefil kuruluştan
 ödeme isteğinde bulunmadan önce, ödemenin, söz konusu ödemeyi yapmakla yükümlü kişi ya da kişiler tarafından yapılmasını talep edecekleri, 3. fıkrasında, TIR işleminin ibra edilmediğinin ya da TIR işlemi sonlandırma belgesinin usulsüz şekilde veya hile yoluyla elde edildiğinin kefil kuruluşa bildirildiği tarihten sonra en erken üç ay içinde ve bu tarihten sonra en geç iki yıl içinde kefil kuruluştan 8. maddenin birinci ve ikinci fıkralarında atıfta bulunulan tutarlara ilişkin ödeme talebinde bulunulacağı, ancak, yukarıda bahsedilen iki yıllık süre içinde, bu maddenin ikinci fıkrasında atıfta bulunulan kişi ya da kişilerin ödeme yükümlülüğüyle ilgili hukuki ya da idari takibatların konusu haline gelen TIR işlemlerinde, ödeme taleplerinin, yetkili makamların ya da mahkemelerin aldığı kararın yürürlüğe girdiği tarihten itibaren bir yıl içinde yapılacağı, 4. fıkrasında, kefil kuruluşun, talep edilen tutarları, kendisinden ödeme talebinde bulunulduğu tarihten itibaren üç ay içinde ödeyeceği, 4. fıkrasının açıklama notunda ise, bu maddede belirtilen usule uygun olarak kefil kuruluştan 8. maddenin, birinci ve ikinci fıkrasında belirtilen tutarların ödemesi talep edilirse; kefil kuruluşun,
 Sözleşme’de öngörülen üç aylık süre içinde bunu yerine getirmemesi halinde, bu gibi durumların ulusal kanunlar çerçevesinde kefil kuruluş tarafından imzalanan garanti sözleşmesine uyulmadığı anlamına geldiğinden, yetkili makamların söz konusu miktarın ödenmesini ulusal mevzuata dayanarak talep edebilecekleri kurala bağlanmıştır.
@@ -43,6 +47,8 @@ Sözleşme’de öngörülen üç aylık süre içinde bunu yerine getirmemesi h
 Temyiz istemleri, … sayılı TIR Karnesi ile Gürbulak Gümrük Müdürlüğünden Sarp Gümrük Müdürlüğüne sevk edilen karne muhteviyatı eşya varış gümrük idaresine intikal ettirilmeyerek TIR işleminin usulüne uygun olarak sonlandırılmadığından bahisle hesaplanan gümrük, ilave gümrük, katma değer vergileri ve ve dampinge karşı vergi ile gecikme faizinin kefil kuruluş sıfatıyla, azami tutar olan 60.000,00 Euro'ya isabet eden 204.036,00-TL'sinin ödenmesi talebinin dampinge karşı vergi, ilave gümrük vergisi ve gecikme faizine ilişkin iptali istemiyle açılan davada, dava konusu işlemi kısmen iptal eden kısmen de davayı reddeden mahkeme kararına yönelik istinaf başvurularını reddeden bölge idare mahkemesi kararının bozulmasına ilişkindir.
 
 ## Yargıtay HGK 2022/1386 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847947900)
 
 Davacı vekili; müvekkili ile davalı ...
 
@@ -64,6 +70,8 @@ Davacı vekilinin temyiz itirazlarının reddi ile direnme kararının ONANMASIN
 
 ## Yargıtay HGK 2015/1072 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112994600)
+
 Davacı banka vekili, Karşıyaka Asliye Ticaret Mahkemesi'nin 2008/349 Esas sayılı dosyasında müvekkili ile dava dışı B. Ltd. Şti. arasında yapılan genel kredi sözleşmesini davalı H..
 
 …
@@ -80,6 +88,8 @@ S O N U Ç : Asıl ve birleşen davacı banka vekilinin temyiz itirazlarının k
 
 ## Yargıtay 19. HD 2018/3038 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/424789800)
+
 Davacı vekili, davacı ile dava dışı asıl borçlu .....arasında imzalanan genel kredi sözleşmesinin davalı tarafından kefil sıfatıyla imzalandığını, sözleşme uyarınca kullandırılan kredi borcunun ödenmemesi nedeniyle giriştiği icra takibinin davalının itirazı üzerine durduğunu ileri sürerek, itirazın iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davalı şirketin kollektif olan nevinin limited şirket olarak değiştirildiğini ve 11/01/2008 tarihli ticaret sicil gazetesinde yayınlandığını, davalı bankanın 1998 tarihinden itibaren kredi kullandırdığını, yönetim yetkisi olmayan ortaklar tarafından imzalanan sözleşmenin geçersiz olduğunu, kollektif şirketi temsile yetkili olan ortakların ve yetki kapsamlarının ticaret sicil gazetesinde yayınlandığını, asıl borçlu şirketin ortakları ile davalı şirket ortaklarının aynı kişiler olmadığını, sadece..... asıl borçlu şirket ve davalı şirket ortağı olduğunu, ...... kefalet sözleşmelerini imzalayarak diğer firması asıl borçlu şirkete menfaat sağladığını, dava dışı asıl borçlu ile davalı kefil şirketin diğer ortaklarının farklı kişiler olduğunu, davalı bankanın kefil olmak isteyen şirket yetkilisini araştırmadığı gibi kefaletin davalı şirketin mevzusu olmayıp olağanüstü iş olması nedeniyle tüm ortaklarının ittifakı olması gerektiği yasa hükmünü gözardı ettiğini, ticaret sicilinin aleniyet ilkesi gereği yayınların bağlayıcı olduğunu, davalı bankanın basiretli davranmadığını, takibinde haksız ve kötü niyetli olduğunu savunarak davanın reddi ile kötüniyet tazminatına karar
@@ -92,6 +102,8 @@ Karaca Kollektif şirketinin yetkili temsilcileri tarafından imzalanan kefalet 
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 8. HD 2016/16181 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/279237700)
 
 Davacı 3. kişi vekili, müvekkili şirkete ait işyerinde haciz yapıldığını 08/08/2012 tarihinde haczedilen mallar ile 25/09/2012 tarihinde dosyaya ihtirazı kayıtla ödenen 10.000,00 TL ile ilgili olarak istihkak iddiasında bulunduklarını, müvekkili şirketin alacaklıya herhangi bir borcunun olmadığını, bu nedenlerle öncelikle takibin durdurulmasına, ihtirazı kayıtla yapılan 10.000,00 TL ödemenin müvekkiline iadesine ve tazminata karar verilmesini talep ve dava etmiştir.
 
@@ -109,6 +121,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı alacaklı 
 
 ## Yargıtay 19. HD 2015/8884 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/196856000)
+
 Mahkemece yapılan yargılama sonucunda, banka kayıtları üzerinde yapılan inceleme sonucu alınan bilirkişi raporuna göre, davacının takip tarihi itibariyle 437.653,05 TL asıl alacak, 8.083,70 TL faiz, 404,18 TL gider vergisi olmak üzere toplam 446,140,93 TL alacağının bulunduğu, ayrıca iade edileyen bir çek yaprağı nedeniyle 545-TL gayrinakdi kredi alacağı bulunduğu, davalı şirket tarafından kredi sözleşmesine istinaden kullanılan kredinin ödenmemesinden dolayı diğer davalıların da müşterek ve müteselsil kefil sıfatıyla sorumlu oldukları, ihtarnamenin tebliğ edilmesi ve kredi borcunun ödenmemesi nedeniyle asıl borçlu ve kefiller yönünden sorumluluğun doğduğu gerekçeleriyle, davasının kısmen kabulü ile;...İcra Müdürlüğü'nün 2011/14460 sayılı dosyasından davalılarca ödeme emrine yapılan itirazın 437.653,05 TL asıl alacak, 8.083,70 TL işlemiş faiz, 404,18 TL BSMV, 335,32 TL ihtarname masrafı olmak üzere 446.476,25 TL miktar üzerinden iptaline, takibin bu miktar üzerinden devamına, davacının gayrinakdi alacağına yönelik davasının da kabulü ile 545-TL alacak yönünden itirazın iptaline, davacının fazlaya ilişkin isteminin reddine, itirazın iptaline karar verilen asıl alacağın %40' ı olan
 175.061,22-TL icra inkar tazminatının davalılardan müştereken ve müteselsilen tahsili ile davacıya ödenmesine karar verilmiş, hüküm davalılar vekili tarafından temyiz edilmiştir.
 
@@ -121,6 +135,8 @@ Kefillere yönelik gayrinakdi alacakların depo talebinde bulunulması için sö
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün davalılar yararına BOZULMASINA …
 
 ## Yargıtay 6. HD 2015/834 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/147940700)
 
 Dava, itirazın iptali istemine ilişkindir.
 
@@ -140,6 +156,8 @@ SONUÇ:Yukarıda (1) nolu bentte yazılı nedenlerle davalının sair temyiz iti
 
 ## Yargıtay 6. HD 2014/13577 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97436900)
+
 Davacı alacaklı kira alacağının tahsili için tahliye talepli başlattığı icra takibine davalı borçlunun itirazı üzerine icra mahkemesine başvurarak itirazın kaldırılması ve kiralananın tahliyesini istemiştir.Mahkemece itirazın kaldırılmasına ve kiralananın tahliyesine karar verilmesi üzerine karar davalılar tarafından temyiz edilmiştir …
 
 …
@@ -153,6 +171,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 6. HD 2014/11990 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97408100)
+
 18.03.2014 tarihinde başlatılan icra takibine dayanak yapılan ve karara esas alınan 01.04.2006 başlangıç tarihli ve on yıl süreli kira sözleşmesi hususunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Sözleşmeyi davalı borçlu A.. B.. müteselsil kefil sıfatı ile imzalamıştır. Bu itibarla müşterek müteselsil kefilin sorumluluğu sözleşmenin düzenlendiği tarih olan 01.04.2006 tarihinden itibaren on yıl süreyle sınırlıdır.Davacının talep ettiği kira alacağı kefilin sözleşme ile üstlendiği kefalet süresi içinde kalmaktadır. Bu durumda kefil davalı da ödenmeyen kira paralarından sorumludur. Mahkemece davalı borçlu kefil hakkındaki davanın da kabul edilmesi gerekirken yazılı şekilde kefil yönünden davanın reddine karar verilmesi hatalıdır.
 
 …
@@ -161,6 +181,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 12. HD 2014/7915 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/86404600)
+
 Öte yandan, borçlunun takibin dayanağı olan ödünç sözleşmesindeki kefilliği adi kefalet olup, takip tarihi itibariyle yürürlükte olup olayda uygulanması gereken 818 sayılı BK'nun 486.maddesi gereğince adi kefilden alacağın talep edilebilmesi, asıl borçlunun iflas etmesi veya hakkında takibat icra olunup da alacaklının hatası olmaksızın takibin semeresiz kalması yahut borçlu aleyhinde Türkiye'de takibat icrasının imkansız hale gelmesi ile mümkündür. Bu şartlar oluşmadan doğrudan kefil hakkında takip yapılamaz. Yasanın bu hükmü emredici nitelikte olup mahkemece re'sen gözetilmesi gerekir. Alacaklı tarafından asıl borçlu hakkında takibin semeresiz kaldığına dair bir belge de sunulmamıştır.
 
 …
@@ -168,6 +190,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 SONUÇ : Borçlunun karar düzeltme isteminin kabulü ile Dairemizin 16.12.2013 tarih ve 2013/33916 E., 2013/40150 K. sayılı onama ilamının kaldırılmasına …
 
 ## Yargıtay 12. HD 2014/142 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84486800)
 
 4822 Sayılı Kanunun 15. maddesi ile değişik 4077 Sayılı Tüketicinin Korunması Hakkındaki Kanun'un 10. maddesinde; "tüketici kredisi, tüketicilerin bir mal veya hizmet edinmek amacı ile kredi verenden nakit olarak aldıkları kredidir" tanımlaması yapılmış, aynı maddenin ikinci fıkrasının son cümlesinde ise; "tüketici kredisinin teminatı olarak şahsi teminat verildiği hallerde, kredi veren asıl borçluya başvurmadan, kefilden borcun ifasını isteyemez." düzenlemesine yer verilmiştir. Maddede belirtilen kefilden kasıt adi kefil olup BK.nun 486/1. maddesine göre adi kefilin borç ile sorumlu olması ancak kefalet sözleşmesinden sonra borçlunun iflas etmesi veya hakkındaki icra takibinin alacaklının hatası olmaksızın semeresiz kalması yahut borçlu aleyhinde Türkiye'de icra takibinin imkansız hale gelmesine bağlıdır.
 
@@ -179,9 +203,13 @@ SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme karar�
 
 ## Yargıtay 6. HD 2013/16234 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/499566200)
+
 Düzeltilmesi istenen Yargıtay ilamıyla bunda atıf yapılan mahkeme kararında yazılı gerekçeler ve dosyada mevcut belgeler karşısında davalı kiracı şirketin karar düzeltme isteği yerinde görülmediği gibi karar düzeltme istemi 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 440.maddesinde yazılı hallerden hiç birine de uymadığından İİK.nın 366.ve HUMK.nın 442.maddeleri uyarınca REDDİNE, takdiren 210.00.-TL para cezasının karar düzeltme isteyen kiracı şirket ... Yat.Ambalaj Pazarlama Turizm İnşaat Tic. San. İhr.İth.Ltd.Şti.'den alınmasına, karar düzeltme harcı peşin alındığından başkaca harç alınmasına yer olmadığına, davalı kefil borçlunun maddi hatanın düzeltilmesi isteminin kabulü ile onama kararındaki davalı kefil borçluya ilişkin gerekçenin çıkartılmasına,03.12.2013 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 6. HD 2013/15589 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521866800)
 
 Dava, kiracı ve kefile karşı 63172,50 -TL kira alacağı ile 3158,63 TL işlemiş faizin tahsili için yapılan icra takibi nedeni ile kefil tarafından açılan davalıya borçlu olunmadığının tespiti istemine ilişkindir.
 
@@ -196,6 +224,8 @@ SONUÇ:Yukarıda 2 nolu bentte yazılı nedenlerle temyiz itirazlarının kabul�
 
 ## Yargıtay 6. HD 2013/12765 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537449400)
+
 Dava, icra takibine yapılan itirazın kaldırılması istemine ilişkindir.
 
 …
@@ -208,6 +238,8 @@ Mahkemece, TBK. 346. maddesi gereğince muacceliyet şartının geçersiz, sözl
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA …
 
 ## Yargıtay 6. HD 2012/8981 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053935600)
 
 Dava, ödenmeyen kira parasının tahsili için başlatılan icra takibine itirazın kaldırılması ve tahliye istemine ilişkindir.
 
@@ -223,10 +255,14 @@ SONUÇ : Yukarıda 2 nolu bentte yazılı nedenle davalı kefilin temyiz itirazl
 
 ## Yargıtay 6. HD 2012/5537 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560069600)
+
 Yargılama aşamasında sunulan 20.06.2008 başlangıç tarihli 1 yıl süreli kira sözleşmesi hususunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Söz konusu kira sözleşmesi davacı ... tarafından adi kefil sıfatı ile imzalanmıştır. Adi kefil için uyuşmazlığın Borçlar Kanununun kefalet hükümlerini düzenleyen 486.maddesine göre çözümlenmesi gerekir. Madde hükmüne göre adi kefilin borçtan sorumlu tutulabilmesi “kefalet akdinden sonra borçlunun iflas etmesi veya hakkında takibat icra olunup da alacaklının hatası olmaksızın semeresiz kalması yahut borçlu aleyhinde Türkiye'de takibat icrasının imkansız hale gelmesi” koşuluna bağlanmıştır Olayımızda bu koşullardan hiçbiri gerçekleşmediğine göre asıl borçluya gidilmeden adi kefil olan davacı hakkında takip yapılamaz. Mahkemece bu nedenle davanın kabulüne karar verilmesi gerekirken icra takibine konu borcun tamamı ödendiğinden bahisle kabul kararı verilmesi doğru değil ise de; sonuçta dava kabul edildiğinden bu durum bozma nedeni yapılmamış sonucu doğru kararın gerekçesi değiştirilerek onanması gerekmiştir.
 Diğer taraftan bu gerekçeye göre ödeme iddiası tartışma dışı kaldığından davalı alacaklının takibi kötüniyetli olarak yaptığı değerlendirilmesi yapılamayacağından davacı lehine icra tazminatı verilmesi de doğru değildir. Bu yanlışlığın giderilmesi de bozmayı gerektirmediğinden hüküm fıkrasının 1/b bendinde yazılı “Takip konusu asıl alacak olan 2.450-TL nin % 40'ı oranında tazminatın davalıdan alınarak davacıya ödenmesine” tümcesinin çıkartılarak 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3. madde hükmü gözetilerek HUMK.nun 438.maddesi uyarınca hükmün düzeltilmesine ve bu düzeltilmiş şekli ile ONANMASINA ve aşağıda yazılı temyiz giderinin temyiz edenden alınmasına 09.04.2012 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 6. HD 2011/8918 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1058300000)
 
 Dava, çeyiz ve ziynet eşyalarının aynen iadesi, olmadığı takdirde bedelinin tahsili istemine ilişkindir.
 
@@ -239,6 +275,8 @@ Davada dayanılan ve hükme esas alınan “altın ve çeyiz eşya senedi” ba�
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı ... hakkındaki hükmün ONANMASINA …
 
 ## Yargıtay 6. HD 2011/5151 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059927800)
 
 Davacı vekili, dava dilekçesinde, Mehir senedinde yazılı ziynet ve ev eşyalarının aynen iadelerini, olmazsa bedellerinin davalılardan müştereken ve müteselsilen tahsilini istemiştir.Mahkemece, davanın kabulüne,ziynet ve ev eşyalarının aynen iadelerine, mümkün olmazsa bedellerinin davalılardan müştereken ve müteselsilen tahsiline karar verilmiştir.
 

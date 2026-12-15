@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 6. HD 2024/1051 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1084614800)
+
 İlk derece mahkemesince, tapu iptal ve tescil davasında davacının üyelik edimlerini yerine getirdiği gerekçesiyle davanın kabulüne karar verilmiştir.
 
 …
@@ -31,9 +33,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle Adana Bölge Adliye Mahkemesi 9. Hukuk 
 
 ## Yargıtay 3. HD 2023/1519 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/911976900)
+
 2797 sayılı Yargıtay Kanunu’nun (2797 sayılı Kanun) 40 ıncı ve Yargıtay İç Yönetmeliği’nin 18 inci maddeleri uyarınca yapılan ön incelemede; iddianın ileri sürülüş biçimine göre dava; kooperatif üyeliği sonucu yapılan tapu tahsis işlemi nedeniyle uğranılan zararın, kooperatifin devamı niteliğinde olduğu iddia olunan site yönetiminden tahsili istemine ilişkin olup, davanın devamı sırasında davacı tarafça kooperatifin ihyasının istenmiş olduğu da göz önüne alındığında, uyuşmazlığın kooperatif üyeliğinden (işleminden) kaynaklandığı anlaşılmıştır.
 
 ## Yargıtay 10. HD 2022/11902 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/880602600)
 
 Dava, hizmet tespiti istemine ilişkindir.
 
@@ -57,6 +63,8 @@ SONUÇ : ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi kararının HMK’nın 37
 
 ## Yargıtay 10. HD 2022/5727 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/803500200)
+
 Dava, hizmet tespiti istemine ilişkindir.
 
 İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın reddine dair verilen karara karşı, davacı tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 10.
@@ -74,6 +82,8 @@ Site yönetiminin 27.05.2012 tarihli kararla kurulduğu, öncesinde sitenin koop
 SONUÇ : Yukarıda açıklanan nedenlerle, ... Bölge Adliye Mahkemesi 10. Hukuk Dairesi kararının HMK’nın 373/1 maddesi gereği kaldırılarak, ilk derece mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 1. HD 2022/4369 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804693000)
 
 Davacı Kooperatif vekili, Kooperatif'in eski yöneticileri olan ...ve ...'in yönetici oldukları dönemde Kooperatif adına kayıtlı 2162 ada 1, 1975 ada 4 ve 1930 ada 4 parsel sayılı taşınmazları kendilerinin yöneticisi olduğu davalı Vakfa bağış yolu ile usulsüz olarak devrettiklerini ileri sürerek dava konusu taşınmazların tapu kayıtlarının iptali ile davacı adına tesciline karar verilmesini istemiştir.
 
@@ -93,6 +103,8 @@ Açıklanan nedenlerle, davalı vekilinin yerinde bulunmayan temyiz itirazların
 
 ## Yargıtay 5. HD 2021/9143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687038700)
+
 Mahkemece yetkili icra dairesinde usulüne uygun icra takibi bulunmadığından ve geçersiz takibe dayalı olarak itirazın iptali davası açılamayacağından davanın reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
 Dosyadaki tapu kaydının incelenmesinden; kat mülkiyeti kurulu anataşınmazın ... ili, ...ilçesinde bulunduğu anlaşılmakla, mahkemece uyuşmazlık konusu bedelin kooperatif aidatı değil, site ortak gider bedeli olduğu sonucuna varılmış ve bu konuda özel yetki kuralı bulunmadığından genel yetki kuralı uyarınca davalı borçlunun yerleşim yeri icra dairelerinin yetkili olduğu kanaatiyle davanın icra dairesinin yetkisizliği nedeniyle reddine karar verilmiştir. Oysa ki; Kat Mülkiyeti Kanununun 33. maddesi uyarınca, bu Kanunun uygulanmasından kaynaklanan davalarda, üzerinde kat mülkiyeti veya kat irtifakı kurulu anataşınmazın bulunduğu yer mahkemesi yetkilidir. Bu maddeye göre, görülen dava taşınmazın aynına ilişkin bir dava olmasa da, üzerinde kat mülkiyeti veya kat irtifakı kurulu ana taşınmazın bulunduğu yer mahkemesi yetkili olacaktır. Açıklanan özel hüküm kamu düzeni ile ilgili bulunduğundan emredici niteliktedir. Anılan yetki, Yargıtay uygulamalarıyla da kesin yetki olarak kabul edilmektedir.
@@ -101,6 +113,8 @@ Bilindiği üzere, kesin yetki, kamu düzeni ile ilgili olduğu gibi 6100 sayıl
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 5. HD 2021/2845 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/665706100)
 
 Mahkemece, açılan davanın HMK 114/1-d maddesi uyarınca aktif husumet yokluğu sebebiyle usulden reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
 
@@ -114,6 +128,8 @@ Bu itibarla; yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı
 
 ## Yargıtay 15. HD 2021/1386 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/657986500)
+
 Davacı vekili; davalı ...’nun müvekkili kooperatifin üyesi olduğunu, kendisine D/1 blok 6 nolu dairenin verildiğini, üyeliğinin halen devam ettiğini, her yıl ocak ayı içerisinde site genel kurulunun toplandığını, davalı ...'nun site aidatlarını zamanında ödemediğini, site yönetimi tarafından verilen her türlü hizmetten yararlandıklarını, borçlunun dairenin aidatının gününde ödenmesi gerektiğini ileri sürerek, 6.800,00 TL aidat borcunun davalılardan tahsiline karar verilmesini talep ve dava etmiştir.Davalı vekili; aidatları eksiksiz ödediğini, kendisine tebliğ edilen bir faiz kararı olmadığını savunarak davanın reddini istemiştir.
 
 …
@@ -123,6 +139,8 @@ Davalı ...’nun, davacı kooperatifin üyesi olduğu, kooperatif genel kurulla
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 20. HD 2020/1846 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/599102200)
 
 Mahkemece davanın usulden reddine, mahkememizin görevsizliğine, mahkememizce verilen görevsizlik kararının kesinleştiği tarihten itibaren iki hafta içerisinde taraflardan birisinin mahkememize başvurarak dosyasının görevli mahkemeye gönderilmesini istemeleri halinde, dosyanın görevli ve yetkili Keşan Sulh Hukuk Mahkemesine gönderilmesine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
@@ -136,6 +154,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2020/810 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/575107900)
+
 Davacı vekili; davalının site işletme kooperatifin yönetimi altındaki 943 ada 1 parselde bulunan 17 nolu bağımsız bölümü maliki iken 27/02/2015 tarihinde taşınmazı sattığını, yönetim borcu olan 6.913,53 TL için genel yönetim gideri nitelikli asıl alacak üzerinden icra takibi başlatıldığını, borçlunun takibe haksız yere itiraz ettiğini ileri sürerek itirazın iptaline ve takibin 4.298 TL asıl alacak üzerinden devamına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili; davanın reddini istemiştir.
@@ -147,6 +167,8 @@ Mahkemece iddia, savunma ve tüm dosya kapsamına göre; 943 ada 1 parselde yön
 SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 10. HD 2019/7573 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/578393900) ⚠ Bedesten künyesindeki karar tarihi (17.10.2019) metindeki hüküm tarihiyle (10.10.2019) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Dava, hizmet tespiti ile ölüm aylığı bağlanması gerektiğinin tespiti istemine ilişkindir.
 
@@ -166,6 +188,8 @@ SONUÇ : Samsun Bölge Adliye Mahkemesi 7. Hukuk Dairesi kararının, HMK'nın 3
 
 ## Yargıtay 20. HD 2019/7258 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/561183600)
+
 Dava ortak gider alacağına yönelik başlatılan icra takibine yapılan itirazın iptali istemine ilişkindir.
 
 …
@@ -174,6 +198,8 @@ O halde, her ne kadar davalı kişilerin müeahhitten ev alan 3. kişiler olarak
 Dolayısı ile davacının icra dosyasına konu edilen talebinin, müteahhit ile davacı arasında akdedilen kat karşılığı inşaat sözleşmesinden kaynaklanan eksik iş bedelleri kapsamında olmayıp, tüm kat malikleri adına ilgili sitenin kat mülkiyetine geçirilebilmesi için yapılacak ortak gider alacağı olduğunun kabulü ile davalının malik olduğu bağımsız bölümünde bu giderlerden faydalandığı, kaldı ki vekaletsiz iş görme hükümleri uyarınca dahi davalının sorumlu bulunduğu gözetildiğinde mahkemece davanın kabulüne karar verilmesinde usul ve kanuna aykırılık bulunmamaktadır.
 
 ## Yargıtay 23. HD 2019/4848 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/567697800)
 
 Davacı vekili, Kuşadası 2. İcra Müdürlüğünün 2012/3542 esas sayılı takip dosyası ile davalı borçlu aleyhine icra takibine başlandığını, takip talebinde 2.429,56-TL ortak gider borçları, genel kurul kararı gereği aylık % 8 oranında 8.662,43-TL işlemiş faiz ve 30,00-TL ilaçlama giderinin talep edildiğini, davalı borçlunun kooperatif üyesi olmadığı, bu nedenle kooperatife borcu bulunmadığı gerekçesiyle takibe haksız olarak itiraz edildiğini ileri sürerek, itirazın iptaline ve icra inkâr tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -193,6 +219,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 20. HD 2019/2039 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/495031700)
+
 Mahkemece mevcut tapu kayıtlarına göre Kat Mülkiyeti Kanununa tabi bağımsız bölümlerin oluşmadığı, bu nedenle de fiilen arsa paylı olarak tarafların pay sahibi olduğu, mevcut talep bakımından usulüne uygun bir site yönetimi oluşmadığından sulh hukuk mahkemesince görevsizlik kararı verildiği; davacı tarafından her ne kadar site yönetimi ile yüklenici kooperatifin aynı adla kurulduğu beyan edilmişse de; kat mülkiyetinin oluşmamış olması nedeni ile site yönetiminin bulunmayışı ve yönetimce alındığı iddia edilen karar gereğince mevcut eksikliklerin zaten kat karşılığı inşaat sözleşmesine göre aynı ad ile kurulan kooperatifçe yapılması gerektiği ve sözleşmeye uygun edim ifa etmediği beyan edilmiş olup site …
 
 yönetiminin bulunmayışı nedeni ile ortak giderler bakımından açılacak davanın diğer paydaşlara karşı açılması gerektiği, eğer sözleşmenin usulünce ifa edilmediği iddiası varsa bu hususta sözleşmenin tarafı kooperatife davanın yöneltilmesi gerektiği, davacının son duruşmadaki beyanına göre de davayı site yönetimine yönelttiği anlaşılmakla davanın husumet nedeni ile reddine karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -200,6 +228,8 @@ yönetiminin bulunmayışı nedeni ile ortak giderler bakımından açılacak da
 Dosyadaki yazılara, kararın dayandığı kanıtlar ile yasal gerektirici nedenlere göre, yerinde görülmeyen temyiz itirazlarının reddi ile hükmün ONANMASINA …
 
 ## Yargıtay 20. HD 2019/213 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/479296200)
 
 Mahkemece; bozma öncesindeki 30/05/2012 tarihli gerekçeli kararda; vekaletnamede ismi geçen temsilciler ile imza sirkülerinde ismi geçen temsilcilerin farklı kişiler oldukları, imza sirkülerinde iki kişinin birlikte temsile yetkili olduğunun belirtildiği, son temsilcilerden usulünce alınacak vekaletname ibraz edilmesi hususunda iki hafta kesin süre verilmesine rağmen bir sonraki duruşmaya kadar usulüne uygun vekaletname ibraz edilmediği, davaya vekalet ehliyeti bulunmadığı, HMK 114/...-(f) maddesi uyarınca bu hususun dava şartı olduğu gerekçesiyle; davaya vekalet ehliyeti bulunmadığından davanın usulden reddine karar verilmiş, bu hükmün davalı vekilince temyiz edilmesi üzerine, hüküm Yargıtay 18.
 
@@ -216,6 +246,8 @@ Bu kapsamda; öncelikle aidat borcunun doğduğu dönemlere ilişkin alınan kat
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın eksik ve yetersiz inceleme ile hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 9. HD 2018/9380 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/427177300)
 
 Davacı vekili, davalının, “çalışacaksan bu şekilde çalış, yoksa başının çaresine bak artık bizde işin yok” gibi ağır sözlerle ithamda bulunarak davacıya olumsuz hareketlerde bulunduğunu ve iş sözleşmesini feshettiğini, bir kısım işçilik alacaklarının ödenmediğini ileri sürerek kıdem tazminatı, ihbar tazminatı, ücret, yıllık izin ücreti, fazla mesai ücreti, ulusal bayram genel tatil ücreti, fark ücret alacaklarını istemiştir.
 
@@ -239,6 +271,8 @@ Temyiz olunan kararın yukarda yazılı sebeplerden dolayı BOZULMASINA …
 
 ## Yargıtay 20. HD 2018/7184 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/469957700)
+
 Davacı vekili dava dilekçesinde özetle; davalının maliki olduğu bağımsız bölüme ait olup bugüne kadar ödenmemiş olan aidat, ortak gider gibi alacakların tahsili için ... İcra Müdürlüğünün 2013/21873 E. sayılı dosyası ile icra takibi başlatıldığını, davalının takibe itiraz ettiğini beyan ederek; itirazın iptaline, takibin devamına ve davalı aleyhine %20'den aşağı olmamak üzere icra inkar tazminatına hükmedilmesini talep etmiştir.
 
 Mahkemece; davanın kısmen kabulü ile, ... İcra Müdürlüğünün 2013/21873 sayılı takibindeki davalının itirazının 2.493,40.-TL asıl alacak, 197,50.-TL işlemiş faiz için iptaline, takibin bu miktarlar yönünden devamına, fazla talebin reddine, alacak likit olmayıp yargılamayı gerektirdiğinden davacı lehine inkar tazminat takdirine yer olmadığına, davacının davasının reddine karar verilmiş hüküm, davalı vekili tarafından temyiz edilmiştir.
@@ -254,6 +288,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yukarıda yaz
 
 ## Yargıtay 20. HD 2018/3553 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/426748400)
+
 Mahkemece “dava konusu taşınmaz üzerinde kat irtifakı kurulduğu ancak, davacının kat irtifakı maliki olmadığı, bu sebeple aktif husumet ehliyeti bulunmadığı" gerekçesiyle davanın reddine karar verilmiş, karar davacı tarafından temyizi üzerine Yargıtay 18. Hukuk Dairesinin 16/10/2014 tarih, 2014/122 Esas 2014/14239 Karar sayılı ilamı ile "tensip tutanağında; dilekçeler aşamasının tamamlanmasından sonra HMK'nın 320/1. maddesi uyarınca dosya üzerinden karar verildiği anlaşılmıştır.
 
 …
@@ -264,6 +300,8 @@ malikleri kurulu toplantıya çağrılmadan hakim müdahalesi yoluyla siteye yö
 Dosyadaki yazılara, kararın bozmaya uygun olmasına ve delillerin takdirinde bir isabetsizlik bulunmamasına göre, taşınmazın tek parsel üzerinde kurulduğu ve yaşama geçildiği anlaşılmakla 634 sayılı Kanun gereğince kat malikleri kurullarının toplanarak yönetim planlarını oluşturabilecekleri, yönetici ve denetici seçimi yapabilecekleri ve anataşınmaz yönetim planını değiştirebilecekleri hususları gözönünde bulundurularak verilen kararda bir isabetsizlik bulunmadığından yerinde görülmeyen bütün temyiz itirazlarının reddi ile usule ve kanuna uygun olan hükmün ONANMASINA …
 
 ## Yargıtay 20. HD 2018/2391 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/418820000)
 
 Davacı 09.04.2014 havale tarihli dilekçesind..... adresinde bulunan ..... tatil köyü sitesi içerisinde toplam 108 adet villa olduğunu, davalının ... ..... tatil köyü kat malikleri genel kurul toplantılarında alınan kararlar gereği 2012 yılına kadar site yöneticiliğini de sürdürmekte iken haksız ve hukuksuz eylemlerinden dolayı 2012 yılı ... ..... tatil köyü kat malikleri genel kurulu toplantısında alınan kararlar gereği site yöneticiliğine son verildiğini bu görev için kat malikleri yönetimi yetkilendirildiğini, ancak kooperatif yönetiminin 15 gün içerisinde boşaltması gerekirken site yönetim alınından elemanlarını çekmeyerek site yöneticiliğini gasp yolu ile ısrarla ve zorla sürdürdüğünü bu durumdan mağduriyetlerin oluştuğunu belirterek çoğunluğun katılabileceği bir kat malikleri genel kurul toplantısını yapmak üzere geçici bir site yöneticisi atanmasına karar verilmesini talep ve dava etmiştir .
 

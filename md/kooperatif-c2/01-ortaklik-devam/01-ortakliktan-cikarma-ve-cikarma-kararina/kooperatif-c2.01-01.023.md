@@ -109,6 +109,8 @@ Kooperatifler Kanunu'nun 16. maddesi uyarınca ortaklıktan çıkarma kararına 
 
 ## Adana BAM 9. HD 2026/736 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204832800)
+
 Davalı kooperatif vekili cevap dilekçesinde özetle: Açılan davada görevli mahkemenin Asliye Hukuk Mahkemesi olmadığını, Asliye Ticaret Mahkemesi olduğunu, müvekkili kooperatifin davanın muhatabı olmadığını, hasım olarak gösterilmesinin yerinde olmadığını, ...'in belirtilen tarihte kooperatif üyeliğinden istifa etmediğini, yönetim kurulunca hakkında alınan 14/02/2019 tarih ve 2019/... sayılı ihraç kararının kesinleştiği 21/06/2019 tarihine kadar ortaklığının kesintisiz devam ettiğini, dolayısıyla istifa nedeniyle dairenin boşta kalmış olması ve boşta kalan daireye davacının ortak kaydedilmiş olmasının söz konusu olmadığını, davaya konu daire ile ilgili ... ya da davacı tarafından yapılmış bir ödentinin de bulunmadığını, sözkonusu dairesinin müvekkili kooperatife verilmesi gerekirken arsa maliki davalı ... tarafından davalı ...'a satılıp devredildiğini, Mersin 1.
 
 …
@@ -140,11 +142,15 @@ Bu davaların ihraç kararının tebliğinden itibaren 3 aylık hak düşürüc�
 
 ## İstanbul BAM 37. HD 2026/728 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203499600)
+
 İstanbul Anadolu27. Asliye Hukuk Mahkemesince, "...davacı ..., kooperatif üyesi ...'nın halefidir. Davalı da aynı kooperatifin üyesidir. Davacı şirket sigortalısının kullanıcısı olduğu daireye su akması nedeniyle oluşan zararın yine kooperatif üyesi olan davalıdan tazminini istemektedir. Bu durumda dava, kooperatif üyeleri arasında olup, uyuşmazlık 1163 sayılı Kooperatifler Kanunundan kaynaklanmaktadır. 1163 sayılı Kooperatifler Kanununun 99. maddesinde ise bu kanundan doğan uyuşmazlıkların ticari dava olduğu hususları düzenlenmiş olduğundan, uyuşmazlığın Asliye Ticaret Mahkemesince çözümlenmesi gerekmektedir...." gerekçesiyle görevsizlik kararı verilmiştir.
 
 İstanbul Anadolu 12. Asliye Ticaret Mahkemesi ise, "...dava konusu taşınmazın tapu kaydının ... adına kayıtlı arsa vasfında olduğu, taşınmazlar için bağımsız bölüm vasıflı tapuların çıkarılmadığı ancak dosya kapsamındaki eksper raporlarından inşaatın tamamlandığı, bağımsız bölümlerin kullanılmaya başladığı ve bir bağımsız bölümden sızan suyun diğer bağımsız bölüme sızdığı, taşınmazların dosya kapsamına göre konut olarak kullanıldığı, ticari vasıflı işyeri olmadığı, davalının da gerçek kişi olduğu, davacının sigortalısının ise gerçek kişi ... olduğu, zararın davalıya ait daireden, sigortalıya ait daireye su sızmasından kaynaklı olduğu, dolayısı ile haksız fiile dayanmakta olduğu, davacı sigortanın sigortalısının ve davalının da gerçek kişi olduğu, uyuşmazlığın Kooperatifler Kanununa değil , haksız fiil hükümlerine dayandığı, bu haliyle taraflar arasındaki ilişkinin ticari iş sayılamayacağı, dolayısıyla Asliye Hukuk Mahkemelerinde görülüp sonuçlandırılması gerektiği..." gerekçesiyle görevsizlik yönünde karar vermiştir.
 
 ## İstanbul BAM 45. HD 2026/669 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208446500)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, "...Davacının, üyesi olduğu kooperatiften, üyelik aidatlarını ödemediğinden bahisle ana sözleşme hükümlerine göre ihraç edildiği anlaşılmıştır.Ancak yukarıda anlatımı bulunan kanun hükmü uyarınca ortaklıktan çıkarılma usulü gereğince, davacı hakkında, davacının üyeliğine yönelik olarak alınan bir genel kurul kararı veya ana sözleşme ile yetkilendirilen bir yönetim kurulu kararı bulunmadığı, davalı tarafından yalnızca, kooperatif üyelik aidatlarını ödemediği gerekçesiyle Bakırköy ...
 

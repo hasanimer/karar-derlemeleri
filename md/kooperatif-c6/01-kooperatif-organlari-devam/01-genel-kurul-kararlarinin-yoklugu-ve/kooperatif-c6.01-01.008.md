@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Kayseri BAM 6. HD 2022/670 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/741923100)
+
 Kooperatiften ilişkisi kesilen ortağın sorumluluğu, ayrıldığı tarihten itibaren iki yıl devam eder.’ şeklinde düzenlenmiş olup davalının 2010 yılında kat mülkiyeti tapusunu almış olup dolayısıyla kooperatif ile ilişiği 2010 yılında kesilen davalıya bu kadar yıl sonra yeniden borç çıkarılması hukuka aykırı olup davalı kooperatifin alacak talebine dayanak ettiği genel kurul ve alınan karar da yok hükmünde olduğunu, davalının kooperatife üye olduğu, üyelikten kaynaklanan borcu olduğunu kesinlikle kabul etmemekle birlikte davacının talebinin zamanaşımına uğradığını, dolayısıyla davalıya çıkarılan kesin maliyet bedelini ödemesi neticesinde tapusu verilmiş olduğundan 12.12.2012 tarihinde tapuyu aldığı dikkate alındığında davacının talebi genel zamanaşımı dikkate alınsa dahi zamanaşımına uğradığını, aksi durumda davacı kooperatifin dönem dönem kesin maliyet bedeli çıkararak tapusunu alarak ilişiği kesilen eski üyelere dahi göndermesi halinde alacak zamanaşımına uğramayacağından üyelerin ömür boyu kooperatif borcu ile karşı karşıya kalacağını, ayrıca davacı kooperatifin birden fazla ve kooperatif kanununa aykırı olacak şekilde kesin maliyet çıkararak alacağı zamanaşımına uğratmamasının
 kötüniyetli olduğunu gösterdiğini, davalının davacı kooperatife borcu bulunmadığını, bir üyeye kooperatif tarafından kesin maliyet belirtilip bu miktar ödendiğinde ferdileştirme ile daire üyeye geçirilmişse, bu kesin maliyetin yanlış hesaplanan bir maliyet olduğu konusunda genel kurulda bir karar alınmadan yeniden ve esas sözleşmede belirtilen usulde gerçek, doğru ve kesin bir maliyet hesaplanıp üyelere tebliğ ettirilip kesinleştirilmedikçe daha önce kooperatifçe belirlenmiş maliyetin kesin maliyet olduğunu, davalıya karşı daha önce Kayseri 2.
 
@@ -34,6 +36,8 @@ talebinin kabulü ile Kayseri 2. Asliye Ticaret Mahkemesi 2020/250 E. 2021/807 K
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 12/10/2021 tarih ve 2020/250 E. - 2021/807 Karar sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2022/590 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759261400)
 
 Dava, kooperatif genel kurul kararının iptali istemine ilişkindir.
 
@@ -52,6 +56,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davalı vekilinin istin
 
 ## Kayseri BAM 6. HD 2022/484 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/739453500)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk derece mahkemesi tarafından yapılan yargılama sonucunda; "...Yargılama sonunda tüm dosya kapsamına göre davacının üyesi olan davalıdan kooperatif üyeliğinden kaynaklı kesin maliyet bedeli alacağını talep edebileceği, benimsenen bilirkişi ek raporuna göre davacının talep edebileceği kesin maliyet bedelinin 210.356,00 TL olduğu, genel kurulda kararlaştırılan yıllık %18 (aylık %1,5) oranı üzerinden gecikme faizi uygulanacağı sonuç ve kanaatine varılmış ve davacının terditli taleplerinden ikinci talebi olan alacak davasının kabulü ile toplam 182.686,00 TL kesin maliyet alacağının, 5.000,00 TL'sine dava tarihi olan 22/11/2019 tarihinden ve 205.356,00 TL'sine ıslah tarihi olan 26/08/2021 tarihinden itibaren işleyecek yıllık % 18 (aylık % 1,5) oranında gecikme faizi ile beraber davalıdan alınarak davacıya ödenmesine karar verilmiş....1-Davacının, Kayseri ili, ... ilçesi, ... mahallesi, ... ada, ... parsel, ...
 
 …
@@ -67,6 +73,8 @@ Böyle bir durumda kooperatifçe davalının borcu bulunmadığına yönelik yap
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 22/12/2021 tarih ve 2019/833 E - 2021/1157 sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2022/299 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737149800)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''...
 
@@ -85,6 +93,8 @@ Asliye Ticaret Mahkemesinin 2016/424 Esas sayılı dava dosyasında yapılan yar
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı tarafın istinaf başvurusunun KABULÜNE, 2-Bakırköy 5. Asliye Ticaret Mahkemesi'nin, 2018/383 Esas, 2018/1075 Karar ve 01/10/2018 tarihli kararının HMK'nun 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2022/287 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/729373800)
 
 Hukuk Dairesi 2021/672 E. 2021/877 K. Sayılı dosyasında yapılan istinaf incelemesinde; yönetim kurulu tarafından verilen ilişik kesme belgesinin hüküm ifade edemeyeceğini, genel kurul kararının gerekli olduğuna hükmedildiğini, yine dava dışı başka bir kooperatifçe yine davaya benzer mahiyette üyeden inşaat maliyeti istemine ilişkin görülen davalarda istinaf mahkemelerince; üyenin ibra edilmesinin ancak o tarih itibariyle borcunun olmadığı anlamına geleceğini, ileride doğacak olan borçlardan üyelenin sorumlu olacağının hüküm altına alındığını, davalının istinaf dilekçesinde, davaya konu kesin maliyet hesabını kooperatifçe düzenlenen 2019 tarihli genel kurulda alındığını bu ölçüde bu genel kurulun yoklukla malul olduğunu beyan ettiyse de bu iddianın kabulünün mümkün olmadığını, müvekkili kooperatifin söz konusu kesin maliyet hesabını yalnızca genel kurul kararına istinaden değil Kooperatif anasözleşmesinin 61.
 Maddesine göre çıkarttığını, keza bu maddeye göre kooperatiften tapusunu alan üyelere kesin maliyet hesabı çıkartma yetkisinin yönetim kuruluna verildiğini, bu doğrultuda 2019 tarihli genel kurul iptal dahi edilse bu durumun davalarına herhangi bir etkisinin olmayacağını, bununla birlikte görülmekte olan dava ile aynı mahiyette başkaca davalılar tarafından söz konusu genel kurulun iptali için dava açılmış olup bu dava olan Kayseri 1. Asliye Ticaret Mahkemesinin 2021/54E. 2021/1135K sayılı kararı ile davanın reddine karar verildiğini, kaldı ki davalarına dayanak olan 2019 tarihli genel kurula ilişkin iptal davasının açılması için hak düşürücü sürenin geçtiğini, sonuç olarak 2019 tarihli genel kurul usul ve yasaya uygun olarak yapıldığını beyan ederek davalının istinaf taleplerinin reddine karar verilmesini talep etmiştir.H.M.K 355. Maddesi gereğince inceleme Kamu düzenine aykırılık halleri dışında istinaf dilekçesinde belirtilen sebeplerle sınırlı olarak yapılmıştır.
@@ -114,6 +124,8 @@ Dava, Kooperatif Genel Kurul Kararının iptali istemine ilişkindir.
 
 ## İzmir BAM 11. HD 2022/79 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/719766300)
+
 Davacılar ... ve ... mirasçıları vekili, müvekkillerinden ... ve ... için açılmış bir dava bulunduğunu, başvuru harcının 3 üye için yatırıldığını, bu üyelerin ..., ... ve ... olduğunu, ... ve ... tarafından açılan kooperatif üyeliğinin ihracı davasının, eldeki davanın açıldığı tarihte derdest olması nedeniyle adı davacı olarak yazıldığını, fakat başvuru ve maktu karar harcı yatırılmadığını, davanın esası hakkında karar verilmesi ve yargılama giderlerinden sorumlu tutulmalarının usul ve yasaya aykırı olduğunu, aksi düşünülse bile, davacılardan ... ve ...'ın SİT olan arsalarını, 2863 sayılı Kanunun zorlaması neticesinde davalı kooperatife devrederek Hazineden SİT olmayan arsa takasını yapmasını talep ettiklerini, davalı Kooperatifin ise ...'ı ortaklar defterine yazmadığını, ...'i ise kooperatif genel kurullarında alınmayan yüklü aidat borçları ile korkutarak istifaya zorladığını, Karşıyaka 6.
 
 …
@@ -123,6 +135,8 @@ Davacılar ... ve ... mirasçıları vekili, müvekkillerinden ... ve ... için 
 Kooperatifler Kanunun 45/4. maddesinde "toplantı nisabı anasözleşmede gösterilir. Ancak yapı kooperatiflerinin genel kurul toplantılarında ortakların en az 1/4'ünün şahsen veya temsilen hazır bulunmaları şarttır." hükmüne, anılan yasanın 51/1. maddesinde "Kanun veya sözleşmede aykırı hüküm olmadıkça Genel Kurul kararlarında ve seçimlerde oyların yarıdan bir fazlasına itibar olunur." düzenlemesine yer verilmiştir.
 
 ## Kayseri BAM 6. HD 2022/30 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715386000)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ: İlk Derece Mahkeme kararında "...
 
@@ -143,6 +157,8 @@ ATM'nin 2021/54 Esas sayılı dosyası ile davaya konu 21.04.2019 tarihli genel 
 KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 08/10/2021 tarih ve 2019/667 E - 2021/784 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davalı vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Kayseri BAM 6. HD 2021/2265 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713749600)
 
 ATM'nin 2021/54 Esas sayılı dosyası ile davaya konu 21.04.2019 tarihli genel kurul toplantısında alınan 10 no.lu kararın iptali ve yoklukla malül olduğunun tespiti talepli dava açılmış olup bu davada 2019 tarihli genel kurul toplantısına müvekkil ve müvekkil gibi kesin maliyeti ödemiş ilişiği kesilen bir çok üye 2019 tarihli hazirun listesinde ismi dahi olmadan, genel kurulda borç çıkarıldığını ve dava açılmış olup bu sebeple de 2019 tarihli genel kurulun zaten eşitlik ilkesine aykırı olduğu, alınan kararın yoklukla malül olduğu gerekçesi ile dava açıldığını, müvekkillere kesin maliyet sebebiyle açılan davalarda ise gerek bilirkişi raporlarında gerek yerel mahkeme kararlarında istifa yoluyla kooperatif ortaklığından ayrılarak iliişiği kesilmesinin mümkün olmadığı hatta bu kişilerin genel kurula davet edilmemesinin sehven yahut yönetim kurulunun hatası sonucu davet edilmemiş olabileceği, bu kişilerin sehven hazirunlarda yer almadığı yönünde tespitte bulunulduğunu ve müvekkillerin üye olduğundan bahisle aleyhine alacağa hükmedildiğini, davacı kooperatif 2019 yılı genel kuruluna 304 ortak olduğundan bahisle 304 kişi davet edilmesine rağmen yaklaşık 350 kişiye kesin maliyet yazısı
 tebliğ edildiğini, bu durumda kooperatifin ortak sayısının 304 kişi olmadığı dolayısıyla 80 kişi ile toplanamayacağı ve genel kurulun yoklukla malül olduğu açıktır. davacı kooperatifin eldeki davada talep ettiği kesin maliyet de ana sözleşmeye göre kesin maliyet olmayıp davacı tarafından talebi mümkün olmadığını, davacı taraf çıkarılan kesin maliyeti üyelere gazetede ilan etmek suretiyle tebliğ etmiş olup yargılama esnasında da defalarca belirtildiği üzere kooperatifin ana sözleşme 61.

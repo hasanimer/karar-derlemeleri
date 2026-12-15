@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 7. D. 2016/4253 E., 2020/3899 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633733400)
+
 TIR Karneleri Himayesinde Uluslararası Eşya Taşınmasına Dair Gümrük Sözleşmesi (TIR Sözleşmesi)'nin 8. maddesinin 1. fıkrasında, kefil kuruluşun, bir TIR işlemiyle kendisinden ödeme talebinde bulunulmasına neden olan usulsüzlük nedeniyle ilgili Akit Tarafın gümrük kanun ve düzenlemeleri uyarınca alınması gereken ithal ve ihraç vergi ve resimler ile bunlara ilişkin gecikme faizini, teminat altına alınan azami tutara kadar ödemeyi üstlendiği, kefil kuruluşun, anılan kişilerin ödeyeceği tutarların ödenmesinden, bu kişilerle müştereken ve müteselsilen sorumlu olduğu; 2. fıkrasında, bir Akit Tarafın gümrük kanun ve yönetmelikleri, yukarıda birinci paragrafta belirtilen ithal vergi ve resimlerinin ödenmesini öngörmüyorsa, kefil kuruluşun aynı şartlarla ithal veya ihraç vergi ve resimlerine ve gerekiyorsa bunlara ilişkin gecikme faizlerine eşit bir para tutarını ödeyeceği; 3. fıkrasında da, her Akit Tarafın, birinci ve ikinci paragraf hükümlerine göre kefil kuruluştan talep edilecek azami para tutarını tespit edeceği hükümlerine yer verilerek, 3. fıkranın açıklama notunda, Akit Taraflara, her TIR karnesi için kefil kuruluştan talep edebilecekleri azami miktarı 50.000 ABD Dolarına eşit bir
 miktar ile sınırlandırmalarının tavsiye edildiği, Sözleşme'nin 11. maddesinin 2. fıkrasında, 8. maddenin 1 ve 2. fıkralarında anılan tutarların ödenmesi gerekli hale geldiğinde, yetkili makamların, mümkün olduğu ölçüde, kefil kuruluştan ödeme isteğinde bulunmadan önce, ödemenin, söz konusu ödemeyi yapmakla yükümlü kişi ya da kişiler tarafından yapılmasını talep edeceği, 3. fıkrasında, TIR işleminin ibra edilmediğinin ya da TIR işlemi sonlandırma belgesinin usulsüz şekilde veya hile yoluyla elde edildiğinin kefil kuruluşa bildirildiği tarihten sonra en erken üç ay içinde ve bu tarihten sonra en geç iki yıl içinde kefil kuruluştan 8. maddenin 1 ve 2. fıkralarında atıfta bulunulan tutarlara ilişkin ödeme talebinde bulunulacağı, 4. fıkrasında da, kefil kuruluşun, talep edilen tutarları, kendisinden ödeme talebinde bulunulduğu tarihten itibaren üç ay içinde ödeyeceği kuralı yer almıştır.
 
@@ -29,6 +31,8 @@ miktar ile sınırlandırmalarının tavsiye edildiği, Sözleşme'nin 11. madde
 2\. ... Vergi Mahkemesinin … tarih ve E:…, K:… sayılı kararının iptale ilişkin hüküm fıkrasının BOZULMASINA …
 
 ## Yargıtay HGK 2022/894 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790213100)
 
 4\.
 
@@ -50,6 +54,8 @@ Davalı ...Ş. vekilinin temyiz itirazlarının kabulü ile direnme kararının 
 
 ## Yargıtay HGK 2021/1145 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713218600)
+
 Davacı vekili; davalı ...’ın kiracı, davalı ... ise müteselsil kefil olduğunu, davalıların takip talepnamesinde belirtilen kira paralarını ödemediğini, bu nedenle davalılar hakkında Ankara 1. İcra Müdürlüğünün 2011/1678 sayılı dosyası ile icra takibi yaptıklarını, davalıların takibe itiraz ettiğini ve takibin durduğunu belirterek itirazın kaldırılması, %40 icra tazminatı ve kiralananın tahliyesine karar verilmesini istemiştir.
 
 …
@@ -63,6 +69,8 @@ Borçlar Kanunu’nun 484. maddesine göre kefaletin geçerli olabilmesi için k
 Borçlar Kanunu’nun 493. maddesi “…Bir kimse mahdut bir zaman için kefil olupta bu zamanın inkızasını takip eden bir ay zarfında alacaklı bu bapta icraya veya mahkemeye müracaatla hakkını takip etmezse yahut takibatına uzun müddet fasıla verirse kefil kefaletten beri olur…” hükmünü içermektedir. Bu düzenlemeye göre sınırlı süreli kefalette kefalet süresinin bitimini takip eden 1 aylık süre içerisinde alacaklı, icraya veya mahkemeye müracaatla hakkını takip etmez ise veya takibatına uzun müddet ara verirse kefaletten beri olur.
 
 ## Yargıtay HGK 2010/305 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16978900)
 
 Davalı vekili cevabında, Yurtbank A.Ş.nin Birlik Ticaret A.Ş.ne davacının kefaletiyle kredi kullandırdığını, davacının dava konusu yaptığı 160.000.000.000.-TL. bedelli GKS'den de sorumlu olduğunu, bu konuda davacı lehine kesin hükümden söz edilemeyeceğini belirterek davanın reddini istemiştir.
 
@@ -86,6 +94,8 @@ Kefalet sözleşmesinde sonradan yapılan ve kefilin sorumluluğunu artıran de�
 İstanbul 13. İcra Hukuk Mahkemesinin 30.01.2024 tarih ve 2023/458 E.-2024/97 K. sayılı kararının (BOZULMASINA)
 
 ## Yargıtay 11. HD 2025/2960 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1165869200)
 
 Davacı vekili dava dilekçesinde; dava dışı şirket ile dava dışı banka arasında akdedilen genel kredi sözleşmesine müvekkilinin müteselsil kefil olduğunu, bankanın müvekkiline karşı ilamsız icra takibi yaptığını ve takibin kesinleştiğini, akabinde dava dışı alacaklının takibe konu alacağı davalıya temlik ettiğini, borcun ödendiğini, aksi kanaat halinde dahi bu kadar borcun bulunmadığını ileri sürerek müvekkilinin borçlu olmadığının tespitine karar verilmesini istemiştir.
 
@@ -114,6 +124,8 @@ V. SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle taraf vekilleri
 
 ## Yargıtay 11. HD 2024/8888 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110265300)
+
 Davacı vekili dava dilekçesinde; temlik eden bankanın ... Ticarî Şubesi ile dava dışı “... İnş.
 
 …
@@ -132,6 +144,8 @@ VI. SONUÇ: Yukarda açıklanan nedenlerle, temlik alan davacı vekilinin temyiz
 
 ## Yargıtay 6. HD 2024/5081 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112787700)
+
 İlk Derece Mahkemesince iddia, savunma ve tüm dosya kapsamına göre, birleşen davada, davacı ...'ın icra takibine kadar 105.000,00 Türk Lirası, takipten sonra geçen 13 aylık süre için ise, 195.000,00 Türk Lirası talep edebileceği, davalı Ödül İnşaat Taahhüt San ve Tic. Ltd.
 
 …
@@ -143,6 +157,8 @@ Bölge Adliye Mahkemesince, birleşen davada davalı ..., taraflar arasındaki s
 SONUÇ: Yukarıda (1) no.lu bentte açıklanan nedenlerle asıl davada davalı vekilinin temyiz isteminin miktar itibariyle REDDİNE, (2) no.lu bentte açıklanan nedenlerle birleşen davada davalı vekilinin temyiz istemlerinin kabulü ile, İstanbul Bölge Adliye Mahkemesi 15. Hukuk Dairesinin İlk Derece Mahkemesince verilen kararı KALDIRILARAK yeniden esas hakkında verdiği karar usul ve yasaya aykırı görüldüğünden BOZULMASINA …
 
 ## Yargıtay 11. HD 2023/6122 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981996400)
 
 Davacı vekili asıl davaya ilişkin dava dilekçesinde; taraflar arasında franchising ve alt kira sözleşmesi imzalandığını, aradan 3 ay geçmeden davalının franchising sözleşmesini tek taraflı ve haksız feshederek teminat mektuplarını paraya çevirdiğini, müvekkilinin sözleşme süresince elde edeceği kardan mahrum kaldığını ileri sürerek haksız fesih nedeniyle müvekkilinin uğradığı zarardan şimdilik 10.000,00 TL'nin, teminat mektubu bedelinden şimdilik 5.000,00 TL'nin, haksız fesih nedeniyle mahrum kaldığı kardan şimdilik 5.000,00 TL'nin en yüksek ticari faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -161,6 +177,8 @@ Mahkeme kararının BOZULMASINA …
 
 ## Yargıtay 11. HD 2022/3497 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790194200)
+
 İlk derece mahkemesince yapılan yargılama toplanan deliller ve tüm dosya kapsamına göre, davacı banka ile dava dışı Bursa Birlik Ambarı Nak. ve Tic.
 
 …
@@ -174,6 +192,8 @@ Bu açıklamalardan sonra somut olaya gelindiğinde, davalı kefilin kefalet lim
 SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz isteminin kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2021/13828 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733327100)
 
 Davacı; tapuda kayıtlı kat irtifakı niteliğindeki 15 numaralı bağımsız bölümü temel aşamasındayken davalı ...'dan 24/07/2009 tarihinde satın aldığını, diğer davalı ...'in ise davalı ...’nın taşınmaz için verdiği taahhütnameyi müşterek borçlu müteselsil kefil sıfatı ile imzaladığını, davalıların taahhütlerini yerine getirmediklerini, 30/08/2010 tarihinde teslimi gereken taşınmazı teslim etmediklerini, ileri sürerek; fazlaya dair talep ve dava hakları saklı kalmak üzere, taşınmazdaki sözleşmeye aykırılıklar ve eksiklikler nedeniyle ortaya çıkan gelir kaybının tespiti ile şimdilik 5.000 TL gelir kaybı bedeli ile 50.000 TL cezai şart bedelinin taahhütnamede yazılı aylık %2,5 oranındaki akdi temerrüt faizi ile birlikte davalılardan müştereken ve müteselsilen tahsilini talep etmiştir.
 
@@ -195,6 +215,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davalılardan ...'nın t
 
 ## Yargıtay 3. HD 2021/1534 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/653624500)
+
 Davacı vekili, davacı enstitüde marka uzmanı olarak çalışan davalı ...'ın kazanmış olduğu bursla İngiltere'nin Exeter Üniversitesinde gerçekleştirilecek eğitim programı için yurtdışında kaldığını, davalının 31.10.2002 yılında eğitimi tamamladığını, 29.08.2003 tarihli dilekçe ile mecburi hizmet süresinin kalan kısmını taksitle ödemeyi taahhüt ederek görevinden çekildiğini, davalının yurt dışında bulunduğu sürece yapılan 7.697,30 TL tutarındaki ödemenin, mecburi hizmetinin eksik kalan kısmı ile orantılı miktarının iki katı olan 10.143,66 TL alacağın, yüklenme senedi hükümlerine göre ihdas tarihi olan 08.06.2001 tarihinden itibaren her bir ödeme için ayrı ayrı işletilecek yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -210,6 +232,8 @@ Davalılar ... ve ...'ın temyiz itirazının incelenmesinde; 6098 Sayılı Tür
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davacı ve davalı ...'ın tüm temyiz itirazlarının reddine, 2 nolu bentte açıklanan nedenle kararın davalılar ... ve ...'ın yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2020/1170 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/587326600)
 
 Davacı vekili, müvekkili sigorta şirketi ile davalı şirket arasında akdedilen 07.03.2005 tarihli acentelik sözleşmesinde diğer davalıların müşterek borçlu ve müteselsil borçlu sıfatıyla yer aldıklarını, davalı şirketin yetkili acente sıfatıyla müvekkili sigorta şirketi adına prim tahsil etmeye ve poliçelere ilişkin primleri sözleşme koşulları ve sigortacılık kanunu hükümleri uyarınca belirlenen sürelerde müvekkili sigorta şirketine ödemek zorunda olduğunu, ancak davalı acentenin akdi ve kanuni yükümlülüklerine uymayarak müvekkiline ödemekle yükümlü olduğu borcunu ödemediğinden sözleşmenin feshedildiğini, ödenmeyen alacağın tahsili için davalılar aleyhine girişilen icra takibinin davalıların itirazı sonucu durduğunu ileri sürerek itirazın iptali ile takibin devamına ve icra inkar tazminatına karar verilmesini talep etmiştir.
 
@@ -230,6 +254,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, taraf vekillerinin temyiz isteminin redd
 …
 
 ## Yargıtay 19. HD 2020/704 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/586416000)
 
 Davalı vekili,istirdat davası açılabilmesi için gerekli yasal koşulların gerçekleşmediğini, icra baskısı altında yapılan bir ödeme bulunmadığı gibi davacının maddi hukuk yönünden borçlu olmadığı halde ödeme yaptığı yönünde bir iddiasının da bulunmadığını, davacının üçüncü kişinin borcunu üstlendiğini bu borcu kendi rızası ile üstlendiğini kabul ve beyan ettiğini, davacının yaptığı ödemenin kefalet sorumluluğu kapsamında değerlendirilemeyeceğini, davacı tarafından yapılan ödemenin üçüncü kişi tarafından yapılan bir bedelinin davacıya iadesine yer olmadığından davanın reddine, yargılama giderleri ile vekalet ücretinin davacı üzerinde bırakılmasına karar verilmesini talep etmiştir.
 

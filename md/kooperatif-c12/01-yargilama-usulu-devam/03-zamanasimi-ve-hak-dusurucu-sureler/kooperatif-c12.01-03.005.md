@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2012/4223 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/541576400)
+
 Davacı vekili, davalıların, müvekkili kooperatifin yönetim ve denetim kurulu üyesi olduklarını, görev yaptıkları dönemde suç teşkil eden eylemleri ile kooperatifi zarara uğrattıklarını, 25.03.2001 tarihli genel kurulda ibra edilmediklerini, Hesap Tetkik Komisyonu'nca davalıların kooperatifi zarara uğrattıklarının tespit edildiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere 10.000,00 TL tazminatın yasal faizi ile birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiş, 09.04.2010 tarihli ıslah dilekçesi ile 250.000,00 TL tazminatın dava tarihinden itibaren işleyecek yasal faiziyle birlikte tahsilini istemek suretiyle davayı ıslah etmiştir.
 
 Davalılar ..., ..., ..., ... vekili, davanın yükleniciye yöneltilmesi gerektiğini, davanın dayanağı olan Hesap Tetkik Komisyonu raporunun yetersiz olduğunu, müvekkillerinin kusurunun bulunmadığını, önceki genel kurullarda ibra edildiklerini, dairelerini teslim alan üyelerin eksik işleri yükleniciye tamamlattırdıklarını, tamamlanmayanların bedelini aldıklarını savunarak davanın reddini istemiştir.
@@ -45,6 +47,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalılar ..., ..., ..., ... vekilini
 
 ## Yargıtay 23. HD 2012/2870 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/534040800)
+
 Davacı vekili, müvekkilinin, 15.06.2005 tarihli kooperatif üyelik hakkı devir sözleşmesi ile davalı kooperatif A blok 16 numaralı daireyi davalı ...'ten satın aldığını, karşılığında 40.400,00 TL ödeme yaptığını, davacının, daireye yerleşmesinden kısa bir süre sonra dava dışı ... tarafından açılan dava sonrasında dairenin anılan kişiye ait olduğunun tespit edildiğini, verilen kararın kesinleştiğini ileri sürerek, dairenin, dava tarihindeki değerinin tespiti ile yasal faizi ile davalıdan tahsiline karar verilmesini talep ve dava etmiş, 09.12.2010 tarihli ıslah dilekçesi ile dairenin değeri olarak 100.000,00 TL'nin tahsilini istemiştir.
 
 Davalı ... vekili, husumetin henüz ferdileşme işlemini gerçekleştirmeyen kooperatife yöneltilmesi gerektiğini, üçüncü kişinin dava konusu daireye ilişkin açtığı davanın davacı tarafından kendilerine bildirilmediğini, bu nedenle davacının ağır kusurunun bulunduğunu savunarak, davanın reddini istemiştir.
@@ -60,6 +64,8 @@ Bu durumda, ifa imkansızlığının yukarıda belirtilen açıklamalar ışığ
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, davalı vekilinin diğer, davacının tüm temyiz itirazlarının kabulü ile hükmün, taraflar yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/1273 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/530461100)
 
 Davacılar vekili, davalıların müvekkilinin üyesi olduğu kooperatifin yönetim kurulu ve denetim kurulu üyeliği yapmış kişiler olduğunu, yönetim kurulu üyeliği görevinde bulunmuş olan davalıların görev sürelerinde gereksiz harcamalar yaptıklarını, elektrik ve su aboneliği paralarını toplamalarına rağmen bunları kayıtlara geçirmediklerini, defterlerin usulsüz tutulduğunu, SSK ve vergi borçlarını zamanında ödemediklerini, kooperatifi ve üyelerini zarara uğrattıklarını, müvekkillerinin dairelerini eksik bir şekilde teslim aldığını, denetim kurulu üyeliği yapmış olan bir kısım davalıların da görevlerini yapmayarak söz konusu eylemlerden doğan zararlara sebebiyet verdiklerini, bu zararların bakanlık kontrolörünün raporuyla tespit edildiğini ileri sürerek, her bir davacı için 4.000,00’er TL tazminatın davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -77,6 +83,8 @@ SONUÇ: Yukarıda ( 1 ) numaralı bentte açıklanan nedenlerle, davacılar veki
 
 ## Yargıtay 8. HD 2012/1180 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/523385000)
+
 Davacı vekili, tarafların 1994 yılında evlendiklerini, evlilik birliği içerisinde edinilen 22123 ada 1 parsel üzerindeki 7 nolu bağımsız bölümün edinilmesine kişisel gelir ve birikimleriyle 1/2 oranında katkıda bulunduğunu açıklayarak fazlaya ilişkin haklar saklı kalmak üzere 10.000 TL alacağın yasal faiziyle birlikte davalıdan alınmasına karar verilmesini istemiştir.
 
 Davalı vekili, boşanma kararının 31.12.2007 tarihinde kesinleştiğini, 1 yıllık zamanaşımı süresinin dolduğunu, taşınmazın kooperatif aracılığı ile edinildiğini, peşinat, aidat ve taksitlerin vekil edeni tarafından yatırıldığını açıklayarak davanın reddine karar verilmesini savunmuştur.
@@ -89,6 +97,8 @@ Bu durumda, 01.01.2002 tarihinde yürürlüğe giren 4721 sayılı TMK.nun 178. 
 Davacı vekilinin temyiz itirazlarının kabulü ile hatalı değerlendirmeye dayalı usul ve yasaya aykırı hükmün açıklanan nedenlerle 6100 sayılı HMK.nun Geçici 3.maddesi yollamasıyla HUMK.nun 428.maddesi uyarınca BOZULMASINA ve 17 …
 
 ## Yargıtay 15. HD 2012/800 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/491545300)
 
 Davacı 1995 ila 2001 yılları arasında davalı kooperatife sözleşme uyarınca ve bunun dışında davalı kooperatifin talimatıyla imalâtlar yaptığını, bedelini tahsil edemediğini ileri sürerek 1.000,00 TL'nin davalıdan tahsilini istemiş, 27.04.2010 tarihli ıslah dilekçesinde tüm talebini 21.044,07 TL'ye çıkartmıştır.
 
@@ -107,6 +117,8 @@ SONUÇ:Yukarıda 1. bentte belirtilen nedenlerle tarafların sair temyiz itirazl
 …
 
 ## Yargıtay 8. HD 2012/129 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/521490800)
 
 Davacı ... vekili, boşanma davası ile açtığı davasında, evlilik birliği içinde edinilerek davalı adına kayıtlanan üç parça taşınmaz üzerinde vekil edeninin mal rejiminin tasfiyesinden kaynaklanan hakkı bulunduğunu açıklayarak Davutlar Köyü 541 ada 1 parselde 3 nolu mesken bakımından davalıya ait tapu kaydının iptali ile vekil edeni adına tesciline, mümkün olmazsa kişisel mal kabul edilerek mal rejiminden kaynaklanan alacak hakkının davalıdan tahsiline, Avcılar 21630 parselin tamamı ile 4509 parselin 1100/14443 payı (21636 parsel) bakımından yasa gereği tasfiyeden doğacak alacak hakkının davalıdan tahsiline karar verilmesini, fazlaya ilişkin haklarının saklı tutulmasını ve alacaklar için dava tarihinden geçerli faize hükmedilmesini istemiş, dava değerini 100.000 TL olarak bildirmiştir.
 
@@ -127,6 +139,8 @@ Davacı vekilinin temyiz itirazları yukarıda açıklanan nedenlerle yerinde g�
 
 ## Yargıtay 20. HD 2011/15582 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/823523200)
+
 Davacı ... Kooperatifi 31.12.2009 tarihli dilekçesiyle ... ... köyü 9248 ada 1 sayılı parseli tapu kaydına güvenerek satın aldığı, tapu kaydında orman ile ilgisi olduğuna ilişkin bir şerh bulunmadığı halde, Hazine tarafından taşınmazın öncesinin orman sayılan yerlerden olduğu, tapu kaydının iptali ve Hazine adına tescili istemiyle açılan davanın kabulüne, parselin tapu kaydını iptaline ve bu nitelikle davacı adına tesciline ilişkin ... 5.
 
 …
@@ -138,6 +152,8 @@ Arsa niteliğinde ve 8889 m2 yüzölçümünde, tapuda davalı kooperatif adına
 SONUÇ: Yukarıda açıklanan nedenlerle; Hazinenin temyiz itirazlarını kabulü ile hükmün BOZULMASINA 22.12.2011 günü oybirliği ile karar verildi.
 
 ## Yargıtay 13. HD 2011/11214 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/757081600)
 
 Davacı, davalı ile 20.6.1994 tarihinde yaptığı sözleşme ile yapacağı inşaat için 20.000 metreküp kum ve çakıl alımı üzerine anlaştıklarını, aralarında yapılan yazılı protokole göre inşaata başladığında teslim edilmesinin kararlaştırıldığını, inşaatın yapılacağı toplu konut bölgesindeki imar sorunları, tapu, inşaat izni alımı için kendisi dışında yaşanan hukuki ve bürokratik engeller nedeniyle inşaata başlamasının geciktiğini, 14.8.2008 tarihli noterden gönderilen ihtar ile satın alınan malın teslimi için süre verildiği halde davalının cevabi yazısında ediminin zamanaşımına uğradığını, kendisinin de kum ve çakıl ocağı işletme işini bıraktığı gerekçesi ile yerine getirilmeyeceğini bildirdiğini ileri sürerek, 100.000 TL alacağının yasal faizi ile tahsiline karar verilmesini talep etmiştir.
 
@@ -151,6 +167,8 @@ Dosyaya ibraz edilen belgelerden davacının bölgedeki hukuki ve imar sorunlar�
 SONUÇ: Yukarıda açıklanan nedenle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2011/3639 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018215300)
 
 Davacı vekili, asıl ve birleşen davada, davalılardan Bilkoç İnş. Ltd. Şti’nin yüklenici, diğer davalıların kooperatifin eski yönetici ve çalışanı olduğunu, kooperatif inşaatları Erşah Ltd.
 
@@ -174,6 +192,8 @@ SONUÇ: Yukarıda (1) ve (2) nolu bentlerde açıklanan nedenlerle davalılar ..
 
 ## Yargıtay 8. HD 2011/1975 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/512513800)
+
 Davacı vekili, evlilik birliği içinde edinilen taşınmaza vekil edeninin çalışması karşılığı tasarrufuyla katkıda bulunduğunu açıklayarak, 137 ada 2 parselde bulunan bağımsız bölümün değerinin yarısı karşılığı olan 25.000 TL. alacağın dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı vekili, davanın 1 yıllık zamanaşımı süresinin geçirilmesinden sonra açıldığını, kaldı ki taraflar arasında düzenlenen 27.3.2007 tarihli protokolle de vekil edeninin boşanma ilamı gereğince hükmolunan tazminatları ödediğini ve davacıyla başka alacağı bulunmadığı hususunda ibralaşıldığını, niza konusu taşınmazın babası tarafından evlilik tarihinden önce kooperatif üyeliği yoluyla ve aidatları da ödenmek suretiyle vekil edeni adına alındığını, davacının katkısı bulunmadığını açıklayarak, davanın reddine karar verilmesini savunmuştur.
@@ -187,6 +207,8 @@ Mahkemece, niza konusu taşınmazın kooperatif üyeliği ile edinildiğinin bel
 Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile usul ve yasa hükümlerine uygun bulunmayan hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 11. HD 2011/462 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008789700)
 
 Davacı vekili, müvekkilinin davalı birliğin üyesi olduğunu, davalı birlikle yapılan 23.09.1996 tarihli Arsa Tahsis Ön Protokolü gereği 37.500,00 TL karşılığında 150 konutluk 30.000 m2 tarlanın tahsis edileceğinin kararlaştırıldığını, 24.07.2001 tarihinde 12.748 m2'lik arsanın tapusunun devredildiğini, tahsis yapılan arsanın bulunduğu bölgede yoğunluklu olarak 125 m2'lik daire yapıldığını, yapılan hesaplamada 148,89 daire sığdığını ileri sürerek, şimdilik 14.430,00 TL asıl, 24.470,00 TL işlemiş faiz olmak üzere 38.900,00 TL'nın temerrüt faiziyle tahsiline karar verilmesini talep ve dava etmiş, ıslah dilekçesi ile 15.853,00 TL asıl, 30.000,00 TL işlemiş faiz olmak üzere 45.853,00 TL'nın tahsilini istemiştir.
 

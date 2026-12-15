@@ -22,12 +22,16 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 40. HD 2025/685 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1148801800)
+
 Hukuk Dairesinin 2020/2598 E. ve 2021/34 K., 2019/3713 E. ve 2020/2420 K. sayılı kararları). Bu nedenle, Anayasa Mahkemesi iptal kararı gereğince genel şartlarda belirtilen 1,8 teknik faiz esas alınarak hesaplama yapılması olanaklı değildir.İlk Derece Mahkemesinin hükme esas aldığı aktüer bilirkişi raporunda desteğin kaza tarihindeki yaşına göre muhtemel yaşam süresinin, davacıların kaza tarihinde yaşlarına göre destek süreleri belirlenerek desteğin geliri üzerinden destek anne ve babaya da pay verilerek, evlenme ve çocuk sahibi olma ihtimali de değerlendirilerek; SGK ödemesinin olmadığı açıklanarak yerleşik yargıtay içtihatlarında benimsenen yöntem ve ilkelere göre tazminat hesaplaması yapılmış olmasında ve İlk Derece Mahkemesince de bu rapora göre karar verilmesinde usul ve yasaya aykırılık bulunmadığından davalı vekilinin istinaf itirazı yerinde görülmemiştir.
 6325 sayılı Arabuluculuk Kanunu madde 18/A-11 Taraflardan birinin geçerli bir mazeret göstermeksizin ilk toplantıya katılmaması sebebiyle arabuluculuk faaliyetinin sona ermesi durumunda toplantıya katılmayan taraf, son tutanakta belirtilir ve bu taraf davada kısmen veya tamamen haklı çıksa bile yargılama giderinin tamamından sorumlu tutulur.Ancak, davalı sigorta şirketinin ilk oturuma katıldığı bu nedenle, 6235 sayılı Hukuki Uyuşmazlıklarda Arabuluculuk Kanununun 18/A maddesinin 13. fıkrası uyarınca Adalet Bakanlığı bütçesinden ödenen ve yargılama giderinden sayılan Arabuluculuk ücreti olan 1.320,00 TL'nin kabul ve red oranına göre davalılardan müştereken ve müteselsilen tahsiline karar verilmesi gerekirken, davalı sürücü yönünden daha az arabuluculuk yargılama gideri hükmedilmesi doğru olmamıştır.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; A- Davalı ... Sigorta AŞ vekilinin istinaf başvurusunun kabulü ile Yukarıda esas ve karar numarası belirtilen ilk derece mahkemesi kararının, HMK'nin 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere kaldırılmasına …
 
 ## Ankara BAM 21. HD 2025/602 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158583500)
 
 Davacı istinaf dilekçesinde özetle; temerrüt faiz oranının hatalı belirlendiğini, % 62,40 olması gerekirken mahkemece % 28,80 olarak belirlenip esas alınmasının ve bu suretle alacağının eksik hesaplanmasının hatalı olduğunu, reddolan tutar yönünde ise zorunlu arabuluculuk görüşmesine katılmayan davalılar lehine vekalet ücreti ve yargılama gideri verilmemesi gerektiğini ileri sürmüştür.
 
@@ -46,6 +50,8 @@ Mahkemece, reddolan tutar üzerinden, hükümden sonra yürürlüğe giren Anaya
 Taraf vekillerinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2025/407 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1147189100)
 
 Davacı vekili dava dilekçesinde özetle; davalılardan ...'nın maliki olduğu , davalı ... Sigortanın sigortacısı olduğu ... plakalı aracın, karşıdan karşıya geçen müvekkiline çarpması nedeni ile müvekkilinin yaralandığını, cismani zarar nedeni ile HMK 107.gereğince fazlaya ilişkin hakları saklı kalmak kaydı ile müvekkilinin ... için 100,00 TL geçici iş göremezlik, 100,00 TL sürekli iş göremezlik, 100,00 TL tedavi gideri ( ulaşım gideri dahil), 100,00 TL bakıcı gideri olmak üzere 400,00 TL maddi zararın davalı sürücü ve işleten ... yönünden kaza tarihinden itibaren davalı ... yönünden temerrüt tarihinden itibaren işleyecek yasal faizi ile tahsiline, 40.000,00 TL manevi zararın davalı ...'dan kaza tarihinden itibaren yasal faizi ile birlikte tahsiline,900,00 TL arabuluculuk taraf vekalet ücretinin yargılama gideri olarak davalılardan tahsiline karar verilmesini talep etmiştir.
 
@@ -67,6 +73,8 @@ Anılan hüküm kapsamına göre, Avukatlık Asgari Ücret Tarifesi'nin 16 ncı 
 
 ## İstanbul BAM 14. HD 2024/1679 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1096146500)
+
 Yani tarafların tüm delillerini dilekçe ile birlikte verecekleri düzenlenmiştir. Ön inceleme ve tahkikatın usulü ise aynı Kanun'un 320. maddesinde belirlenmiştir.Somut olayda, dava dilekçesi yukarıda da belirtildiği üzere davalıya usulüne uygun şekilde tebliğ edilmesine rağmen davalı tarafından süresi içinde cevap dilekçesi ile birlikte delilleri, savunmaları dosyaya sunulmamıştır.HMK'nın 128.maddesi uyarınca davalı davaya cevap vermeyerek davayı inkar ettiği varsayılmıştır.HMK'nın 190. maddesinde, ispat yükünün, kanunda özel bir düzenleme bulunmadıkça iddia edilen vakıaya bağlanan hukuki sonuçtan kendi lehine hak çıkaran tarafa ait olduğu, TMK'nın 6. maddesinde ise taraflardan her birinin hakkını dayandırdığı olguların varlığını ispatla yükümlü olduğu belirtilmiştir. Fatura ise tek başına alacağın varlığına delil olmaz. Bu nedenle fatura konusu alacağını ispat külfeti davacıya aittir.
 Somut olayda, davacı şirkete ait ticari defter ve ekli belgeler ile davacı yanca vergi dairesine ibraz edilen BS formlarının mevcudiyeti, davalı vekilince sunulan beyan ve rapora itiraz dilekçesinde malların teslim edilmediği yönünde bir savunmanın ileri sürülmemiş olması, bilakis teslim edilen malların ayıplı olduğunun belirtilmesi karşısında malların teslim edildiğinin kabulü gerektiği, davacının alacağını ispatladığı anlaşıldığından mahkemece davanın kabulü yerinde olmuştur.Davalı tarafça, cevap süresinde cevap dilekçesi ile birlikte ayıba ilişkin delilleri sunulmadığından savunmanın genişletilmesi yasağı nedeniyle, ayrıca davacının açıkça savunmanın genişletilmesine muvafakati bulunmadığı da nazara alındığında ayıba ilişkin delillerin değerlendirilmesi ve bu yönde inceleme yapılması mümkün olmadığından aksi yöndeki istinaf sebepleri yerinde görülmemiştir.Dava konusu alacak fatura ve açık hesap alacağından kaynaklandığından likit olup icra inkar tazminatına hükmedilmesi de yerinde olmuştur.Yine taraflar tacir olup davacının takip tarihinden itibaren avans faizi ile tahsili talebinde bulunması ve mahkemece de bu yönde karar verilmesi yerinde olup aksi yöndeki istinaf sebepleri de
 yerinde görülmemiştir.
@@ -78,6 +86,8 @@ HÜKÜM:Yukarıda açıklanan gerekçelerle; Davalı vekilinin ileri sürdüğü
 
 ## İstanbul BAM 12. HD 2024/1673 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085440900)
+
 ATM nezdinde ki 2023/1189 Esas numaralı dosyada 06.06.2024 tarihinde tesis edilen karar ile; davalı müdürün, dava konusu 03.08.2023 tarihli ve 300.000-TL tutarındaki haksız havale işlemi dolayısıyla müdürlükten azline karar verildiğini ,huzurdaki davada tesis edilen 06.06.2024 tarihli karar ile; arabuluculuk dava şartı sağlanmadığından davanın usulden reddine karar verildiğini ,Yerleşik BAM ve Yargıtay içtihatları ise; aralarında bağlantı bulunması itibariyle birlikte açılan davaların yığılması halinde; davalardan birinin(Müdürlükten Azil) arabuluculuğa tabi olmaması halinde, diğer dava(Zararın Tazmini) bakımından da arabuluculuk dava şartının aranmayacağı yönünde olduğunu, Yargıtay 11. HD, E. 2022/1129, K. 2023/4285, T. 10.7.2023 tarihli ilamında "...
 Davanın konusunun birden fazla olması ve bunlardan bir kısmının bir miktar para alacağına, bir kısmının ise miktara tabi olmaması halinde, yani 6100 Sayılı Kanun'un 110. maddesi anlamında bir dava yığılması ve talepler arasında da aynı Kanun'un 166. maddesi anlamında bağlantı bulunması halinde, uyuşmazlığın ne şekilde çözümleneceğine ilişkin bir hüküm bulunmamakta ise de, ... aralarında bağlantı bulunan ve miktara tabi olan ve olmayan talepleri bir arada içeren, talep yığılmasının söz konusu olduğu davaların arabuluculuğa tabi olmaksızın mahkemece çözüme kavuşturulması gerekir.
 Somut olayda başlangıçta davacı taraf, bir nispi ticari dava olarak, davalılardan tazminat talepleri yanında, davalıların sorumluluklarının olduğunun tespitini, iki adet genel kurul kararının batıl olduğunun tespiti taleplerini bir arada ileri sürdüğünden, bu nitelikteki davaların bir bütün olarak arabuluculuğa tabi olmadığı nazara alınarak işin esasına girilerek mahkemece çözüme kavuşturulması gerektiği halde, İlk Derece Mahkemesince tefrik edildikten sonra tefrik edilen işbu davanın zorunlu arabuluculuğa tabi olduğu gerekçesiyle tefrik edilen davanın usulden reddine, Bölge Adliye Mahkemesince de aynı gerekçeyle davacılar vekilinin istinaf talebinin esasan reddine karar verilmesi doğru olmamış.." denildiğini belirterek kararın kaldırılmasını talep etmiştir.
@@ -87,6 +97,8 @@ Somut olayda başlangıçta davacı taraf, bir nispi ticari dava olarak, davalı
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne; Bakırköy 1. Asliye Ticaret Mahkemesi'nin 06/06/2024 Tarih 2023/822 Esas - 2024/597 Karar sayılı hükmün HMK.'nın 353(1)a-4 gereği KALDIRILMASINA; "Dava yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine" Yatırılan 427 …
 
 ## İstanbul BAM 13. HD 2024/1348 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068492900)
 
 İhtarın gereği yerine getirilmez ise dava dilekçesi karşı tarafa tebliğe çıkarılmaksızın davanın usulden reddine karar verilir.Arabulucuya başvurulmadan dava açıldığının anlaşılması hâlinde herhangi bir işlem yapılmaksızın davanın, dava şartı yokluğu sebebiyle usulden reddine karar verilir." Açıklanan hüküm karşısında davacının, arabuluculuğa tabi olan bu davayı açtığı tarih itibariyle arabuluculuğa başvurmadığı ve nitekim arabuluculuk faaliyeti sonunda anlaşmaya varılamadığına ilişkin son tutanağın aslının veya arabulucu tarafından onaylanmış bir örneğinin sunulmasını dava tarihi itibariyle imkansız hale getirdiği ortaya çıkmıştır. Bu nedenle arabuluculuk son tutanağının aslının veya onaylanmış örneğinin sunulması için davacı vekiline verilen ara karardan dönülmesini gerektirir herhangi bir yasal neden ise bulunmamaktadır. Yukarıda açıklanan kanun hükümlerinde de belirtilmiş olduğu üzere belirtilen eksiklik,dava şartı yokluğu nedeniyle davanın herhangi bir işlem yapılmaksızın usulden reddini gerektirmektedir.
 6100 sayılı HMK m.114/f.2 hükmü ve 6325 sayılı HUAK m.18/A.2 hükmü dikkate alındığında HMK m.115/f.1 hükmü gereği ise bu eksikliğin taraf teşkili olmasa dahi "her aşamada" ele alınması yasal olarak gerekli ve mümkündür. Davanın dava şartı yokluğundan ret olunması karşısında davacının dava dilekçesindeki ihtiyati tedbir ve ihtiyati haciz talebinin dahi takdiri gerekmektedir. Bu dosyadaki ihtiyati tedbir ve ihtiyati haciz talebi asıl dava dilekçesi ile talep edilmiş olup talep bu nedenle esas numarasına istinaden görülmektedir. Zaten tam da bu nedenle mevcut ihtiyati tedbir ve ihtiyati haciz talebi için ayrıca bir harç alınması veya vekalet ücreti takdiri de mümkün değildir. Dava dilekçesine bağlı olarak ileri sürülen ihtiyati tedbir ve ihtiyati haciz talebinin kabulü için öncelikle usulüne uygun olarak açılmış bir davanın usul hukuku açısından mevcudiyeti kaçınılmazdır. Dava şartı yokluğundan dolayı bir dava reddedilmiş ise usulen ortada bir dava olmadığı için bu davaya bağlı olarak açılmış tedbir talebinin dahi kabulü mümkün değildir.
@@ -123,6 +135,8 @@ işgöremezlik, bakıcı gideri ve .. sorumluluğunda olmayan (belgesiz) tedavi 
 
 ## Ankara BAM 4. HD 2024/930 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038143800)
+
 Dava, taraflar arasındaki avukatlık sözleşmesinden kaynaklanan alacak istemine ilişkindir.
 
 …
@@ -137,6 +151,8 @@ Davalının istinaf başvurusunun HMK’nın 353/1/b/1 maddesi gereğince ESASTA
 
 ## İstanbul BAM 17. HD 2024/294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007429700)
+
 Bu durumda hakem heyetinin seçilmesi tamamlandıktan sonra hakem kurulunun olayın özeliliğine göre tahkim yerini belirleyeceği anlaşıldığından, davacının tahkim yerinin belli olmadığına dair itirazı yerinde görülmemiştir.Bunun yanında tahkim şartında tahkim yargılamasının kurumsal tahkim merkezinde yapılması değil, tarafların kendi iradeleri ile seçtikleri hakemler vasıtası ile yapılması kararlaştırıldığından, davacının tahkim merkezinin belli olmadığı gerekçesiyle tahkim şartının geçersiz olduğuna yönelik itirazı yerinde değildir. Ayrıca HMK'nın 416. maddesi uyarınca taraflar, hakem veya hakemlerin seçim usulünü kararlaştırmakta serbesttir. (Benzer şekilde Milletlerarası Tahkim Kanununun 7. maddesi) Davayı konu tahkim şartında hakemlerin seçim usulü de belirlenmiş olup, davacının hakem heyetinin belli ya da belirlenebilir olmadığına dair itirazı da yerinde görülmemiştir. 2-Davacı vekili, tahkim şartında uyuşmazlığın esasına ve usulüne uygulanacak hukukun belli olmadığını, tahkim yolunda hangi dilin kullanılacağının da belirlenmediğini, bu nedenle tahkim şartının geçerli olmadığını ileri sürmüştür. HMK'nın 424. maddesi;
 "Taraflar, hakem veya hakem kurulunun uygulayacağı yargılama usulüne ilişkin kuralları, bu Kısmın emredici hükümleri saklı kalmak kaydıyla, serbestçe kararlaştırabilir ya da tahkim kurallarına yollama yaparak belirleyebilirler. Taraflar arasında böyle bir sözleşme yoksa hakem veya hakem kurulu, tahkim yargılamasını, bu Kısmın hükümlerini gözeterek uygun bulduğu bir şekilde yürütür" hükmünü düzenlemektedir. Milletlerarası Tahkim Kanunun 8. maddesinde de; "Taraflar, hakem veya hakem kurulunun uygulayacağı yargılama kurallarını, bu Kanunun emredici hükümleri saklı kalmak kaydıyla, serbestçe kararlaştırabilir ya da bir kanuna, milletlerarası veya kurumsal tahkim kurallarına yollama yaparak belirleyebilirler. Taraflar arasında böyle bir anlaşma yoksa hakem veya hakem kurulu, tahkim yargılamasını bu Kanun hükümlerine göre yürütür" hükmü yer almaktadır.
 
@@ -144,6 +160,8 @@ Aynı yasanın 12. maddesi ise; "Tarafların uyuşmazlığın esasına uygulanac
 3-Davacı vekili ayrıca, davalının aynı sözleşmeden kaynaklı alacağın tahsili için icra takibi yaptığını ve takibe itiraz üzerine zorunlu arabulucuya başvurduğunu, arabuluculuk tutanağında, itirazın iptali davası açılması için arabulucuya başvurulduğu beyan ettiğinden tarafların uyuşmazlığın tahkim yolu çözülmesine yönelik iradesinin ortadan kalktığını ileri sürmüştür. Davalının aynı sözleşmelerden kaynaklı alacağı için icra takibi başlatması, tahkim şartından vazgeçildiği olarak değerlendirilemez. Tahkim anlaşması alacaklının icra takibi başlatmasına engel değildir. Öte yandan zorunlu arabulucuk, uyuşmazlığın esasının çözülmesi için yapılan bir yargılama olmayıp, zorunlu arabulucuya başvurulması da tahkim iradesinde vazgeçilmesi ve tahkim şartından vazgeçildiği olarak değerlendirilemeyeceğinden, davacının tarafların tahkim iradesinden vazgeçtiğine yönelik itirazının da reddi gerekmiştir.
 
 ## Kayseri BAM 6. HD 2023/1235 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/912124800)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ:Tekmil dosya mündericatı birlikte değerlendirildiğinde; "...Dosya kapsamı itibarı ile HMK 390/3 maddesi uyarınca ihtiyati tedbir talebinin talep eden tarafın tedbir türünü açıkca belirtmek ve davanın esası yönünden kendisinin haklılığını yaklaşık olarak ispat etmek zorunda olduğundan, ve davacı tarafın taşınmaz üzerindeki tedbirin talep edilen bağımsız bölüm bildirilmediğinden ihtiyati tedbir talebinin reddine karar verilmesi gerektiği, ayrıca davacı tarafın aleyhine ihtiyati haciz talep ettiği kişiden alacağının mevcut olduğunu ve miktarını gösterir, daha geniş bir anlatımla İİK'nun 257. maddesinde sayılan yasal koşulların bulunduğu ispat etmeye elverişli, mahkemeye yaklaşık ölçüde kanaat verici delil bulunmaması nedeniyle ihtiyati haciz talebin reddine karar vermek gerekmiştir.
 
@@ -161,6 +179,8 @@ KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 25/05/2023 tari
 
 ## İzmir BAM 17. HD 2023/1063 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/910077600)
+
 Dava, bayilik sözleşmesinden kaynaklanan alacak istemine ilişkindir.
 
 …
@@ -170,6 +190,8 @@ Söz konusu düzenlemede hesaplanacak vekâlet ücretinin, akdi avukatlık ücre
 Bu durumda istinaf itirazının esastan incelenerek AAÜT'nin 16/c maddesinin vekil ile müvekkil arasındaki iç ilişkiyi düzenleyen bir hüküm olmasına göre davalı vekilinin istinaf itirazları yerinde görülmediğinden 6100 Sayılı HMK m. 353/1-b-1 maddesi uyarınca istinaf başvurusunun esastan reddine karar verilmesi gerektiği kanaatinde olduğumdan sayın çoğunluğun aksi yöndeki görüşüne katılmıyorum.
 
 ## İstanbul BAM 13. HD 2023/980 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905940600)
 
 HMAK'nin 184. maddesi hükmü gereğince, tahkikatın tümü hakkında açıklama yapabilmeleri için taraflara söz verilip tahkikatın bittiği tefhim edildikten sonra, tüm taraflara sözlü yargılama için duruşmanın başka bir güne bırakılmasını isteyip istemediklerinin sorulması, talep halinde başka bir gün tayin edilmesi; başka bir duruşma gününü istememeleri halinde sözlü yargılama aşamasına geçilerek aynı Kanunun 186. maddesi gereğince taraflara sözlü yargılama yoluyla beyanda bulunma hakkı verilmesi ve ondan sonra bir karar verilmesi gerekirken, değinilen yasal düzenlemelerin gözardı edilerek yazılı şekilde karar verilmesi doğru değildir" denildiğini, bu hukuki gerekliliğe rağmen; mahkemenin 16/06/2022 tarihli duruşmada taraflara sözlü yargılama için duruşmanın başka bir güne bırakılmasını isteyip istemediklerini sormadan sözlü yargılama aşamasına geçtiğini, anılan hukuki gerekliliğe uyulmaksızın kurulan hükmün kaldırılması gerektiğini, Vekaletnamenin “sakat” olduğunun belirlendiğini, buna göre arabuluculuk görüşmesi “yok” sayılarak dava şartı yokluğundan “davanın usulden reddine” karar verilmesi gerektiğini, Yazıcı Avukatlık Ortakuığı yerine avukat ortaklar adıma verilen "yasaya
 aykırı”vekaletname(ler) konusunun davaya cevap dilekçesinde ve sonrasında ısrarla dile getirildiğini, 20/07/2020 tarihli dilekçede görsellerle desteklenen açıklamalar üzerine; mahkemenin direniminden vazgeçtiğini ve davacı vekiline 23/11/2020 tarihli muhtıra tebliğ edilerek, HMK'nun 77 maddesi uyarınca vekaletname eksikliğinin giderilmemesi halinde davanın açılmamış sayılmasına karar verileceğinin ihtar edildiğini, bu ihtarın; Arabuluculuk sürecinde ve dava açılırken kullanılan, Yazıcı Avukatlık Ortaklığı yerine avukat ortaklar adına verilen vekaletnamelerin “geçersiz” olduğunu ispatladığını, ihtar üzerine 6100 s.

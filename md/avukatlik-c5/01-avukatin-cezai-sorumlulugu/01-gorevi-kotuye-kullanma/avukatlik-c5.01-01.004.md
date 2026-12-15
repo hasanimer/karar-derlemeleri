@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 4. CD 2011/8940 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/437318100)
+
 Görevi kötüye kullanmak suçundan şüpheli Avukat ... hakkında son soruşturmanın açılması talebini kapsayan Kütahya Cumhuriyet Başsavcılığınca düzenlenen 24/11/2009 tarihli ve 2009/9334 soruşturma, 2009/3526 esas, 2008/161 sayılı iddianame üzerine, 1136 sayılı Avukatlık Kanunu'nun 59. maddesi uyarınca son soruşturmanın açılmasına yer olmadığına dair Kütahya 1. Ağır Ceza Mahkemesinin 18/02/2010 tarihli ve 2009/262 esas, 2010/48 sayılı kararının Adalet Bakanlığınca 03.02.2011 gün ve 2010/1371 sayılı yazısı ile yasa yararına bozulmasının istenmesi üzerine Yargıtay Cumhuriyet Başsavcılığının 30.03.2011 gün ve 2011/91311 sayılı tebliğnamesiyle dava dosyası Daireye gönderilmekle incelendi:
 
 …
@@ -29,6 +31,8 @@ Yargıtay Cumhuriyet Başsavcılığının, düzenlediği tebliğnamedeki düş�
 
 ## Yargıtay 4. CD 2011/8936 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/437286200)
+
 İncelenen dosya içeriğine göre şüpheli avukatın, tehdit, hakaret ve yaralama suçlarından şüpheli müvekkili ...'un çağrısı üzerine gittiği karakolda anılan suçların mağdurlarının ifadesi alınırken odaya girip "ifadelerinizi düzgün verin, tutanakları değiştirmeyin, o tutanaktan bir tane de bana verin" diyerek müdahalede bulunduğu, görevli polis memurlarının uyarısına karşın müvekkili olan şüpheli ...'a "sakın hiçbir evraka imza atma, burada ifade verme, ifadeni savcılıkta vereceksin" biçiminde sözler söylediği ve olay tutanağını cebinden çıkardığı kalemle karalamaya kalkıştığında ise görevli polis memurları tarafından engellendiğinin ileri sürüldüğü görülmektedir.
 14.1.2009 tarih ve 11.20 saatli tutanak, tanıklar ... ve ...'ın anlatımlarının, 5271 sayılı CYY.nın 170/2 maddesi uyarınca son soruşturmanın açılması kararı verilebilmesi (iddianame düzenlenebilmesi) için suçun işlendiği hususunda yeterli şüphenin oluşması karşısında, şüpheli avukatın eyleminin, görevi kötüye kullanma suçunun öğelerini oluşturup oluşturmadığının, lehine ve aleyhine toplanacak tüm kanıtların mahkemece, birlikte tartışılıp değerlendirilmesinin gerekmesi nedeniyle son soruşturmanın açılmasına yer olmadığına ilişkin kararın, hukuka aykırı bulunduğu anlaşıldığından, …
 
@@ -36,12 +40,16 @@ Yargıtay Cumhuriyet Başsavcılığının, düzenlediği tebliğnamedeki düş�
 
 ## Yargıtay 4. CD 2011/5861 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988979300)
+
 Yakınan ...'ın 24.7.2008 tarihli dilekçesi ve (24-25).7.2008, 4.9.2008 tarihli savcılık ifadelerinde şüpheli avukatın, gayrı resmi olarak birlikte yaşadığı ... aleyhine yürüttüğü icra takibiyle ilgili olarak bürosunda yaptıkları görüşme sırasında "kendisi ya da bulacağı başka bir kadınla birlikte olma karşılığı her seferinde takip borcundan 50 TL düşeceğini, bu teklifini kabul etmediği takdirde borcu ikiye katlayacağını ve ...'tan süreceğini" söylediğini ileri sürerek şikayetçi olduğu, avukatın bürosunda gerçekleşen görüşme sırasında yanında olduğunu iddia ettiği tanık ...'in iddiayı kısmen doğruladığı, tanıklar ... ve ...'ın ise görgüye dayalı bilgileri olmamasına karşın şüpheli avukatın olay zamanında yanlarında bulunduğunu belirttikleri görülmektedir. ... 3.İcra Müdürlüğünün 2008/1378 esas sayılı dosyası, yakınan ve tanık ...'in anlatımlarının, 5271 sayılı C.Y.Y.'nın 170/2 maddesi uyarınca son soruşturmanın açılması kararı verilebilmesi (iddianame düzenlenebilmesi) için suçun işlendiği hususunda yeterli şüphe oluşturduğu açıktır.
 Şüpheli avukatın eylemlerinin, görevi kötüye kullanma, tehdit ve cinsel taciz suçlarının öğelerini oluşturup oluşturmadığının, lehine ve aleyhine toplanacak tüm kanıtların mahkemece, birlikte tartışılıp değerlendirilmesi sonucu belirlenmesi gerekmektedir. Yapılan açıklamalara göre, son soruşturmanın açılmasına yer olmadığına ilişkin kararın, hukuka aykırı olduğu anlaşılmaktadır.
 
 Yargıtay Cumhuriyet Başsavcılığının, düzenlediği tebliğnamedeki düşünce belirtilen nedenlerle yerinde görüldüğünden, görevi kötüye kullanma, tehdit ve cinsel taciz suçlarından şüpheli ... hakkında Tokat Ağır Ceza Mahkemesince verilip kesinleşen 19.3.2010 gün ve 2009/280-2010/76 sayılı kararın, 5271 sayılı C.Yargılama Yasasının 309. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 4. CD 2010/19333 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1001126100)
 
 1136 sayılı Avukatlık Yasasının 58/1 maddesinde “Avukatların avukatlık veya Türkiye Barolar Birliği ya da baroların organlarındaki görevlerinden doğan veya görev sırasında işledikleri suçlardan dolayı haklarında soruşturma, Adalet Bakanlığının vereceği izin üzerine, suçun işlendiği yer Cumhuriyet Savcısı tarafından yapılır. Avukat yazıhaneleri ve konutları ancak mahkeme kararı ile ve kararda belirtilen olayla ilgili olarak Cumhuriyet Savcısı denetiminde ve baro temsilcisinin katılımı ile aranabilir. Ağır Ceza Mahkemesinin görev alanına giren bir suçtan dolayı suçüstü hali dışında avukatın üzeri aranamaz.” anılan Yasanın 62.maddesinde ise “Bu Kanun ve diğer kanunlar gereğince avukat sıfatı ile veya Türkiye Barolar Birliğinin yahut baroların organlarında görevli olarak kendisine verilmiş bulunan görev ve yetkiyi kötüye kullanan avukat Türk Ceza Kanununun 257.nci maddesi hükümlerine göre cezalandırılır.” hükümleri yer almaktadır.
 
@@ -51,6 +59,8 @@ Yapılan açıklamalara göre, son soruşturmanın açılmasına yer olmadığı
 Yargıtay Cumhuriyet Başsavcılığının düzenlediği tebliğnamedeki düşünce belirtilen nedenlerle yerinde görüldüğünden, görevi kötüye kullanma suçundan şüpheli ... hakkında Karşıyaka 2.Ağır Ceza Mahkemesince verilip kesinleşen 8.2.2010 gün ve 2010/29-22 sayılı kararın, 5271 sayılı C.Y.Y.’nın 309.maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 11. CD 2010/3763 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098984000)
 
 Resmî belgede sahtecilik ve görevi kötüye kullanmak suçundan şüpheli Avukat ... hakkında Vezirköprü Cumhuriyet Başsavcılığınca düzenlenen 16/04/2009 tarihli ve 2009/648 soruşturma, 2009/266 esas, 2009/23 sayılı iddianamenin 5271 sayılı Ceza Muhakemesi Kanunu'nun 170. maddesine uygun bulunmadığından bahisle aynı kanun'un 174/1-b. maddesi gereğince iadesine dair, Vezirköprü Ağır Ceza Mahkemesinin 30/04/2009 tarihli ve 2009/23 sayılı kararına yönelik itirazın reddine ilişkin, Amasya Ağır Ceza Mahkemesinin 20/05/2009 tarihli ve 2009/316 değişik iş sayılı kararın tüm dosya kapsamına göre;
 
@@ -62,6 +72,8 @@ Resmî belgede sahtecilik ve görevi kötüye kullanmak suçundan şüpheli Avuk
 İncelenen dosya içeriğine göre, kanun yararına bozma istemine atfen düzenlenen ihbarnamedeki düşünce yerinde görüldüğünden, Vezirköprü Cumhuriyet Başsavcılığınca düzenlenen 16.04.2009 gün ve 2009/648 soruşturma, 2009/266 esas, 2009/23 sayılı iddianamenin iadesine dair Vezirköprü Ağır Ceza Mahkemesinin 30.04.2009 gün ve 2009/23 iddianame değerlendirme sayılı kararına yönelik itirazın reddine dair Amasya Ağır Ceza Mahkemesinin 20.05.2009 gün ve 2009/316 değişik iş sayılı kararının CMK’nın 309. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 13. HD 2008/5312 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/835991200)
 
 Davacı, davalı kurumun avukatı olduğunu, 6.5.2003 tarihli ihtarname ile sözleşmesinin feshedildiğini, vekalet ücretinin ise ödenmediğini öne sürerek, 66.724.958.430 Tl.nın tahsiline karar verilmesini talep etmiştir.
 

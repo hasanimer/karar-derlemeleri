@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2010/5641 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1020113500)
+
 Davacı, davalı tarafından kendisi aleyhine kefil olduğundan bahisle asıl borçlu ile birlikte icra takibine geçildiğini, takibe konu kredi sözleşmesini müşterek borçlu ve müteselsil kefil sıfatı ile veya herhangi bir nedenle imzalamamış olduğunu, bu nedenle hakkında icra takibi yapılmasının yasaya aykırı bulunduğunu ileri sürerek, icra takibi ve davaya konu genel kredi sözleşmesinden dolayı herhangi bir sorumluluğunun olmadığına ve borçlu bulunmadığına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacı tarafından verilen vekaletname ile ...’un kefil olma yetkisini de içerecek şekilde yetkili kılındığını, takibe konu genel kredi sözleşmesindeki ...’un isminin yazılı olduğu kısımdaki imzanın ...’a ait olup, bu imzanın ...’a vekaleten atılmış bulunduğunu, vekilin imzasının vekalet vereni bağlayacağını savunarak, davanın reddini istemiştir.
@@ -37,6 +39,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin d
 
 ## Yargıtay 15. HD 2009/5867 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855084700)
+
 Davacı arsa sahibi Kayseri İli, Kocasinan İlçesi, Sümer Mahallesi 4142 ada 2 parsel sayılı taşınmazdaki binada 130 m2’lik bir adet dairenin kat karşılığı inşaat sözleşmesi gereğince tapunun iptâl edilerek adına tescilini istemiştir.
 
 Taraf vekilleri yargılama sırasında aynı yerde kooperatif tarafından yapılan 4136 ada 2 nolu parseldeki B Blok 1. kat 3 nolu bağımsız bölümün davacıya verilmesi hususunda sulh olduklarını beyan ederek beyanlarını imzaları ile tasdik ettiklerinden ve vekâletnamelerinde sulh ve ibraya yetkileri bulunduğu anlaşıldığından mahkemece sulhun tasdikine karar verilmesi yerine, uyuşmazlığın sulh anlaşması ile sona ermesi nedeniyle karar verilmesine yer olmadığına dair hüküm kurulması doğru olmamış, karar bu yönden bozmayı gerektirmiş ise de, bu yanlışlığın giderilmesi yeniden yargılamayı gerektirmediğinden HUMK’nın 438/VII. maddesi gereğince düzeltilerek onanması uygun görülmüştür.
@@ -44,6 +48,8 @@ Taraf vekilleri yargılama sırasında aynı yerde kooperatif tarafından yapıl
 SONUÇ: Yukarıda açıklanan nedenlerle, yerel mahkeme kararının hüküm fıkrası birinci bendinde yer alan “... ve aralarındaki uyuşmazlığı sona erdirdiklerinden, uyuşmazlığın sulh anlaşması sonucu sona ermesi nedeniyle karar verilmesine yer olmadığına” ibarelerinin hüküm fıkrasından çıkarılmasına, yerine “... sulhun tasdikine” ibaresinin yazılmasına, hükmün değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 13. HD 2008/1752 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/833418500)
 
 Davacı, avukat olduğunu, iki ayrı ücret sözleşmesi ile davalı kooperatifin vekilliğini yürüttüğünü, davalının kendisini 16.9.2005 tarihli azilname ile haksiz olarak azlettiğini, takip ettiği davalar ile 2.1.2005 günlü hukuk danışmanlığı sözleşmesinden kaynaklanan yıllık hukuk müşavirliği ücretinin ödenmediğini belirterek 49.423,60 YTl.nın tahsilini istemiştir.
 
@@ -62,6 +68,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle; davalının diğe
 
 ## Yargıtay 12. HD 2007/5911 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72696100)
+
 B.K. 396. maddesinde "vekaletten azil ve ondan istifa her zaman caizdir. Şu kadarki münasip olmayan bir zamanda vekaletten azil veya ondan istifa eden kimse diğerinin zararına zamin olur."
 
 H.U.M.K. 68. maddesinde ise "müvekkili namına muamele yapmış olan vekil nefsini azlettiğini veya müvekkili tarafından azlolunduğunu dava zaptına kayıt ve tebliğ ettirilmek suretiyle diğer tarafa bildirmedikçe, istifa ve azlin o taraf hakkında hükmü yoktur" düzenlemeleri yer almaktadır. Bu düzenlemelerde yer alan kurallar gözetildiğinde vekaletnamenin geçerli olduğu bir dönemde yapılan itirazın İİK 66/1. maddesi gereğince takibi durduracağı tabiidir. Kooperatifi temsilde devamlılık esastır. Borçlu vekili S. G.'e vekalet verildiği tarihte vekalet verenler yetkili olduklarından, kooperatif tarafından azledilmedikçe vekalet veren yetkililerin değişmesi vekaleti geçersiz kılmaz. Bu nedenle itiraz eden vekilin vekaleti ve itirazı geçerlidir. Mahkemece şikayetin reddine karar verilmesi gerekirken aksine düşüncelerle kabulü yolunda hüküm tesisi isabetsizdir.
@@ -69,6 +77,8 @@ H.U.M.K. 68. maddesinde ise "müvekkili namına muamele yapmış olan vekil nefs
 SONUÇ :Borçlu vekilinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK.366. ve HUMK.nun 428. maddeleri uyarınca BOZULMASINA …
 
 ## Yargıtay 14. HD 2007/3960 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/850622400)
 
 1320 ada 11 ve 1307 ada 1 parsel sayılı taşınmazlar paylı mülkiyet rejimine tabi olmak üzere kayıtta ... Konut Yapı Kooperatifi davalı ... ve ... adınadır. Sitenin bulunduğu bu taşınmazlar üzerinde kat irtifakı ya da kat mülkiyeti kurulmamıştır. Bu haliyle uyuşmazlığın giderilmesinde 634 sayılı Kat Mülkiyeti Kanunu hükümlerinin uygulanma olanağı bulunmamaktadır. Diğer taraftan; dava kat malikleri genel kurulunun 07.05.2006 günlü kararına dayanılarak açılmışsa da anılan karardan yönetime bu tür bir dava açma yetkisi verilmediği de görülmektedir. Site adına dava açan ve yönetim kurulunu temsil ettiğini ileri süren kişilerin hukuki durumu vekalet ilişkisinden öteye gidemeyeceğinden, bu konuda vekaleten de olsa dava açma yetkisi olmayan davacılar tarafından açılan davanın aktif dava ehliyeti yokluğu nedeniyle reddi gerekir.
 
@@ -120,6 +130,8 @@ Hukuk Dairesi'nin 23.01.2023 Tarih 2021/5882 Esas 2023/441 Karar Sayılı ilamı
 
 ## İstanbul BAM 45. HD 2025/785 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160599200)
+
 Caddesi ... nolu konutta bulunan iş yerinin mahkeme kararı ile faaliyeti durdurulan ... Hotel işletmesinin devri sonrası ruhsat yenileme çalışmaları için kooperatiften muvafakatname talebi konusu görüşüldü ve oybirliği ile muvafakat verilmemesine karar verildi.14-Gündemin 14. Maddesine geçildi. Kıdem tazminat fonuna 400.000 TL durulmasının görüşülerek karara bağlanması , oy çokluğuyla reddedildi. Divan Heyetine ... (istihdam edilen personelin kıdem tazminatı fonunun ayrılması gerekli olup , kararda bu bakımdan itiraz şerhi koyuyoruz )şerh verdi (EK:37) 15-Gündemin 15. Maddesine geçildi.Kooperatif içerisindeki istinat duvarlarında hasarın teknik rapor ile belirlenen bölgelerin tadilatı için proje hazırlatma , güçlendirme ve tadilat işlemlerinin yapılması için pazarlık ve ihale yapma konusunda yönetim kuruluna yetki verilmesi, 10 birliğiyle kabul edildi.16-Gündemin 16. Maddesine geçildi....no lu Kooperatif ortağı... ve ...-...-...'nın ihraç kararına karşı itirazlarının görüşülüp karara bağlanması, maddesinde borçlarının tamamı ödendiği için üyelikten çıkarılmasına ilişkin yönetim kurulu itirazı oybirliğiyle kabul edildi.17-Gündemin 17.
 Maddesine geçildi.Dilekler ve kapanışta yeni yönetime seçilen ..., ..., ... teşekkür konuşması yaparak ,barış içerisinde sorunların çözülmesi konusunda hemen nedenini ilettiler .Genel kurulu divan heyeti genel kurul tutanağında ek olarak önerge ,itiraz şerhi belgelerin üzerinde verilen numaraların sıra takip edilmeksizin işbu tutanağa geçilebilmesi amacıyla numaralandırılmıştır.Saat22.18 İtibariyle Genel Kurul kapatıldı.
 
@@ -135,6 +147,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1.Davacılar ...,...ve ..
 
 ## İstanbul BAM 45. HD 2025/664 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160416600)
+
 Bu yetkilerin daha önce de verilmiş olduğu ve yönetim kurulunun değişmesi sebebiyle aynı yetkilerin tekrarlandığı belirtilmiştir. ... yıllar öncesi yapılmış bir yapıdır. Bununla ilgili bazı tadil veya ilgili bazı işlerin yapılması konusunda genel kurul 9 red oyuna kanlık 548 oyla karar vermiş ve icra organı olan yönetim kuruluna yetki vermiştir. Bu bakımdan verilen yetki Kanuna ve esas sözleşmeye uygundur.Kaldı ki, 11. madde görüşüldüğünde bu karara red oyu vermek ve mutıalefini zapta geçirtmek zorunluluğu vardır. Böyle bir red oyu ve muhalefet kaydı bulunmamaktadır. Bu sebeble davacıların iptal davası açmak haklan yoktur. Gündemin 13. maddesinde dilek ve temenniler bölümünde davacılardan ... ile ... gündemin 3, 4, 5 ve 7. maddelerine muhalif olduklarını, ... ise tüm maddelere muhalif olduğunu bildirmiştir. Dilek ve temenniler maddesinde muhalefet bildirmek geçerli değildir. Bu madde genellikle konulmakta ve gündemi belirlememektedir. Bu maddede sadece görüşler açıklanabilir, olumlu veya olumsuz fikirler ileri sürülebilir. Burada herhangi bir karar ve oylama yapılmaz. Dilek ve temenniler maddesinde yapılan bu muhalefet hukuken geçerli değildir''görüşünde bulunulmuştur.
 
 Bilirkişi heyeti tarafından düzenlenen ek raporda özetle: Davacıların davalı kooperatifin 27.04.2019 tarihli genel kurulunun iptalini talep ettikleri 8 ve 11. maddelerine usulüne uygun olarak muhalefet etmedikleri, 27.04.2019 tarihli genel kurula çağrının usulüne uygun olarak yapıldığı; davacıların hangi vekaletlerin geçersiz olduğunu belirtmediği ve vekaletlerin geçersizliğine ilişkin iddiasını somutlaştırmadığı, vekaletnamelerin geçersizliği ve sair nedenlerle genel kurul toplantısına katılmaya hakkı olmayanların oy verdikleri sonucuna varıldığında dahi, davacıların genel kurulda alınan kararların kanuna, esas sözleşmeye veya dürüstlük kuralına aykırı olduğunu ispatlaması gerektiği, Gündemin 8. maddesinde yönetim ve denetim kurulları üyelerinin blok listeyle seçilmesinin esas sözleşmenin 42. maddesine aykırı olduğu, ancak davacıların bu maddeye usulüne uygun bir şekilde muhalefette bulunmadıkları ve muhalefette bulunmalarını gerektirmeyen bir halin varlığını da ortaya koyamadıkları, sonuçta, takdirin mahkemede olduğu, Gündemin 11. maddesi kapsamında alınan kararın kanuna, esas sözleşmeye ya da dürüstlük kuralına aykırılık teşkil etmediği tespitinde bulunulmuştur.
@@ -149,6 +163,8 @@ Oylarda eşitlik halinde kuraya başvurulur.", denetim kurulu seçimine ilişkin
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davalı vekilinin davaya konu olan davalı kooperatif genel kurul kararının 8 no'lu kararı yönünden istinaf başvurusunun 6100 sayılı HMK'nin 353/1-b1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2025/104 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1110762100)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; davacının vermiş bulunduğu avukatlık hizmetinden dolayı kooperatife üye kaydedildiği, kendisinden kooperatif üyelerince ödenen aidatların alınmamasına, kooperatif tasfiye edilirken daire kazanan kooperatif üyelerinin ödediği aidatlar ile verdiği ve faturaladığı avukatlık hizmet ücretlerinin takas mahsubu sonunda hesaplama yapılacağı hususunun üye kayıt kararında yer aldığı, bir müddet üyeliğinin devam ettiği, kooperatifin 19/07/2009 tarihli genel kurulunun 9/b maddesinde davacının ihracıyla ilgili bir düzenlemenin bulunmadığı, diğer ortakların ödediği aidat kadar serbest meslek faturası (verdiği avukatlık hizmeti karşılığı) kesmesine karar verildiği, davacı kesmeyince 18/08/2009 ve 18/09/2009 tarihlerinde 2 adet ihtarla bu makbuzları kesmesi, kooperatife göndermesinin bildirildiği, söz konusu makbuzların vekalet ücretinden düşülmek üzere istendiği, 03/11/2009 tarihli 3.
 

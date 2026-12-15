@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 12. HD 2025/7637 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1190989500)
+
 Davalı .... Makinalaro Tic.Ltd.Şti. vekili cevap dilekçesi ile davanın reddini savunmuştur.
 
 …
@@ -34,6 +36,8 @@ Davacı vekilinin tüm temyiz itirazlarının reddi ile sonucu itibari ile doğr
 
 ## Yargıtay 9. HD 2022/11214 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825712300)
+
 Davalı ...Ş. vekili cevap dilekçesinde; husumet itirazında bulunduklarını davacı ile arabuluculuk görüşmeleri sonucu kıdem ve ihbar tazminatı ve ücret farkı hususlarında anlaştıklarını, anlaşma sonrası da davacının kendilerini ibra ettiğini, özelleştirme öncesi çalışmalardan müvekkili Şirketin sorumlu olmayacağını, muvazaa iddialarının yerinde olmadığını belirterek davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -46,6 +50,8 @@ Elektrik Üretim A.Ş.'ye iade edildiği ancak davacının süresinde başvurusu
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 9. HD 2021/14240 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704488500)
 
 Davacı vekili dosyaya sunduğu dilekçe ile dava dışı ... Belediyesi ile davalı arasında alt üst işveren ilişkisi olduğundan bahisle ... Belediye Başkanlığının davaya davalı sıfatı ile dahil edilmesi için dilekçe vermiştir.
 
@@ -60,6 +66,8 @@ Tarafların feshin geçersizliği, işe iade ve sonuçları üzerinde ‘anlaşm
 Asıl işverenin, uyuşmazlığın çözüm yollarından biri olan arabuluculuk sürecinden mahrum bırakılarak, doğrudan yargılama sürecine mahkum edilmesi hukuki dinlenilme hakkının da ihlali niteliğindedir.
 
 ## Yargıtay 1. HD 2020/6543 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/627449100)
 
 Dava, muris muvazaası hukuksal nedenine dayalı tapu iptali ve tescil isteğine ilişkindir.
 

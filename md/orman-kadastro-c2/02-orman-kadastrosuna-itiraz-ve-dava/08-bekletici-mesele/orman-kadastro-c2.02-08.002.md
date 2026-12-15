@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2024/4342 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064241300)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
 …
@@ -34,6 +36,8 @@ Asliye Hukuk Mahkemesinin 2015/194 Esas ve 2020/93 Karar Sayılı ilamında imar
 Davacı ... İdaresi vekilinin temyiz itirazlarının, yukarıda açıklanan nedenlerle kabulü ile temyiz olunan İlk Derece Mahkemesi kararının, 6100 sayılı Hukuk Muhakemeleri Kanunu'nun (6100 sayılı Kanun) Geçici 3 üncü maddesi yollaması ile 1086 sayılı Hukuk Usulü Muhakemeleri Kanunu'nun (1086 sayılı Kanun) 428 inci maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2024/2994 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064650200)
 
 Davacı ... dava dilekçesinde; Erdemli ilçesi ... Köyü 102 ada 220 parsel sayılı taşınmazın devletin hüküm ve tasarrufu altındaki taşlık, kayalık ve çalılık nitelikli yerlerden olduğunu, zilyetlikle iktisap koşullarının oluşmadığını ileri sürerek, tapu kaydının iptali ile taşınmazın adına tescilini talep etmiştir.
 
@@ -51,6 +55,8 @@ Davacı ... vekilinin temyiz itirazlarının kabulü ile temyiz olunan İlk Dere
 
 ## Yargıtay 8. HD 2024/1927 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059901800)
+
 Davacı ... İdaresi vekili dava dilekçesinde özetle; Yalova ili Altınova ilçesi ... Köyü çalışma alanında bulunan 30 parsel sayılı 4.602,00 metrekare yüzölçümündeki taşınmazın tarla vasfıyla davalı şirket adına tapuda kayıtlı olduğunu, taşınmazın 3116 sayılı Kanuna göre yapılan orman kadastrosuna göre orman sınırları içinde iken makiye tefrik edildiğini ve 4753 sayılı Kanun hükümleri uyarınca toprak tevzi komisyonu tarafından dağıtım yapıldığını, taşınmazın eylemli durumu itibariyle orman sayılan yerlerden olduğunu ancak 22.04.2013 tarihinde ilan edilen aplikasyon, orman kadastrosu ve 2/B uygulaması çalışmasına göre orman sınırları dışında bırakıldığını ileri sürerek, tapu kaydının iptali ile taşınmazın orman vasfıyla Hazine adına tesciline, davalının müdahalesinin men’ine, beyanlar hanesinde yer alan şerhlerin terkinine karar verilmesi istemiyle kadastro mahkemesinde dava açmıştır.
 
 Davalı vekili, davalının edinme tarihinde tapu kayıtlarında taşınmazın orman niteliğine haiz olduğuna dair herhangi bir şerh bulunmadığını, tapu kaydı bulunan yerlerde tapulara itibar edilmesi gerektiğini, taşınmazın devlet ormanı niteliğine haiz olmadığını belirterek davanın reddini savunmuştur.
@@ -65,6 +71,8 @@ Hukuk Dairesinin 03.07.2018 tarihli ve 2017/9683 Esas, 2018/5225 Karar sayılı 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2024/1166 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040798700)
 
 İlk Derece mahkemesinin kararının temyiz edilmesi neticesinde Yargıtay (Kapatılan) 20. Hukuk Dairesince bozma kararı verilmiştir.
 
@@ -81,6 +89,8 @@ Yapılacak araştırma ve inceleme sonucunda taşınmazın, 3116 sayılı Orman 
 Yukarıda (2) numaralı bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 5. HD 2023/13119 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988362100)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın davalı ... yönünden husumetten reddine, davalı Hazine kabulüne karar verilmiştir.
 
@@ -100,11 +110,15 @@ Davalı Hazine vekilinin temyiz itirazlarının kabulüne, temyiz olunan Urla As
 
 ## Yargıtay 8. HD 2023/5494 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1011100400)
+
 O halde Mahkemece orman sınırları içinde ve 2/B ile orman dışına çıkarılan bölümler tespit edilerek bu bölümler hakkında Kadastro Mahkemesine görevsizlik kararı verilmeli, ancak, davacıların bu bölümler yönünden tescil talepleri elde tutulmalı, ayrıca orman sınırları dışında kalan bölümler yönünden ise Kadastro Mahkemesindeki dava bekletici mesele yapılarak o dava sonuçlandıktan sonra duruma göre yöntemince zilyetlik araştırması yapılarak sonuca gidilmelidir.
 
 SONUÇ: Yukarıda açıklanan nedenlerle, tüm temyiz itirazları yerinde görüldüğünden kabulü ile hükmün 6100 ... HMK' nin Geçici 3. maddesi yollaması ile 1086 ... HUMK'un 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2023/5394 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963315100)
 
 Davacı ... vekili dava dilekçesinde özetle; dava konusu taşınmazın tamamının orman sınırları dışında olduğunu, haricen satın alındığını, yapılan kadastro çalışmasının hatalı olduğunu belirterek, 6292 ... yasa uyarınca yapılan kadastro çalışmasının iptali ile taşınmazın davacı taraf adına tescilini talep etmiştir.
 
@@ -124,6 +138,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 ... Kanun'un 370 inci mad
 
 ## Yargıtay 7. HD 2023/2608 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/938407700)
+
 Davacı vekili dava dilekçesinde özetle; taraflar arasında noterde düzenleme şeklinde yapılan 13.08.2020 tarihli satış vaadi sözleşmesi ile davalının, İstanbul ili, Pendik ilçesi, Ballıca Köyünde kain 249 parsel sayılı taşınmazda 2.503 m²’ye isabet eden payını 190.000,00 TL bedelle müvekkiline satmayı vadettiğini, satış bedelinin nakden ve peşinen ödendiğini, taşınmazda satışı vadedilen kısmın zilyetliğinin sözleşme tarihinde müvekkiline teslim edildiğini ancak, davalının tapuyu devretmeye yanaşmadığını ileri sürerek, dava konusu taşınmazda davalı adına kayıtlı payın iptali ile müvekkili adına tescilini talep ve dava etmiştir.
 
 …
@@ -131,6 +147,8 @@ Davacı vekili dava dilekçesinde özetle; taraflar arasında noterde düzenleme
 Tapu kaydında yer alan ihtiyati tedbir şerhi nedeniyle orman iddiasına dayalı olarak açılan tapu iptali ve tescil davasının, eldeki dava yönünden bekletici mesele yapılması zorunluluğu bulunmamaktadır.
 
 ## Yargıtay 8. HD 2023/2158 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980086100)
 
 İlk Derece Mahkemesi kararı davalılar ... ..., ... ve ... vekili tarafından duruşmalı olarak temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, Yargıtay (Kapatılan) 20. Hukuk Dairesince 13.10.2009 Salı gününde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 
@@ -152,6 +170,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 ... Kanun'un Geçici 3 ünc
 
 ## Yargıtay 8. HD 2023/2056 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980017100)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne, kısmen reddine karar verilmiştir.
 
 …
@@ -168,6 +188,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 8. HD 2022/9735 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/847733800)
+
 Davalı, davanın reddini savunmuştur.
 
 Yargılama devam ederken bölgede 3402 sayılı Kanun uyarınca tahdit ve tespit işlemlerinin yapıldığı ve 30.08.1994 ile 28.09.1994 tarihleri arasında tutanakların ilan edildiği ve eldeki davanın orman tahdidine itiraz davasına dönüştüğünün anlaşılması üzerine Mahkemece, orman tahdidine itiraz davası yönünden görevsizlik kararı verilerek dosya Kadastro Mahkemesine gönderilmiş ve sonucu eldeki dava için bekletici mesele yapılmış olup, Kadastro Mahkemesince orman tahdidine itiraz davası yönünde yapılan yargılama sonunda, davacı ... İdaresinin açtığı davanın kabulüne, birleşen dosya davacısı Hazine tarafından açılan davanın ise kısmen kabulüne, dava konusu ... Mahallesi 295 ada 8 parselde kayıtlı taşınmazın dosya kapsamında bulunan fen raporuna ekli krokide (A) harfi ile gösterilen 20.681,71 m2 lik alanın orman tahdit hattı içine alınmasına, aynı raporda (B) harfi ile gösterilen 15.795,80 m2lik alanın orman tahdit dışında bırakılmasına hükmedilmiş ve hüküm temyiz incelemesinden geçerek 08.06.2018 tarihinde kesinleşmiştir.
@@ -178,6 +200,8 @@ Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, ya
 
 ## Yargıtay 8. HD 2022/9190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/842922800)
+
 Davacı ... İdaresi tarafından, Dalaman Asliye Hukuk Mahkemesinde, Atakent (...) Mahallesi 124 ada 9 parselin 1941 yılında orman kadastro sınırları içinde bırakıldığını iddia edilerek, davalılar adına olan tapu kaydının iptali ve taşınmazın orman niteliği ile Hazine adına tescili, davalıların elatmasının önlenmesi ve taşınmaz üzerindeki bina ve muhdesatın kal'i istemiyle dava açılmıştır.
 
 …
@@ -187,6 +211,8 @@ Ortaca Kadastro Mahkemesinin kapatılmasıyla dosya ... Kadastro Mahkemesine dev
 Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına göre yerinde olmayan temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 7. HD 2022/2155 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/752061500)
 
 Mahkemece, "davacının, satın alma vaadinde bulunduğu dava konusu taşınmazın mülkiyetinin Beykoz Asliye Hukuk Mahkemesinin 1968/673 Esas sayılı dosyasında davalı olduğunu bilerek davalı tarafı tescile zorlamayacağını kabul ederek gayrimenkul satış vaadi sözleşmesini imzaladığı, Beykoz Asliye Hukuk Mahkemesinin 1968/673 Esas sayılı dosyasında görevsizlik kararı verilerek dosyanın Beykoz Kadastro Mahkemesine gönderildiği ve 2009/4 Esas numarası ile yargılamasının devam etmekte olduğu, dava tarihi itibariyle ve halen dava konusu taşınmazın aynına ilişkin mülkiyet ihtilafı oluşturan davanın ve bu davada konulan tedbirin devam ediyor olması ve davacının da bu engeli bilip kabul ederek sözleşmeleri imzalamış olması nedeniyle davalılardan tapu iptali ve tescil talebinde bulunmakta hukuki yararının olmadığı, davalıların istese de böyle bir devirde bulunma hak ve yetkilerinin olmadığı, kabul beyanları doğrultusunda bir hüküm kurulması yoluna gidilemeyeceği, davacının dayandığı sözleşmelerle Kadastro Mahkemesinde devam eden dosyaya müdahil olup talepte bulunması gerektiği, davacının davalılara karşı yükümlülüklerini tam olarak yerine getirip getirmediğinin ayrıca incelenmesine gerek olmadığı"
 gerekçesiyle davanın hukuki yarar yokluğundan reddine karar verilmiştir.
@@ -201,6 +227,8 @@ Açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hü
 
 ## Yargıtay 8. HD 2021/13128 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/720206500)
+
 Mahkemenin verdiği önceki karar Yargıtay tarafından bozulmuş olup uyulan Yargıtay bozma ilamında özetle; “birleşen davanın 10 yıllık yasal sürede açılan orman kadastrosuna itiraz davası olduğu, bu davada çekişmeli taşınmazın eski tarihli belgelerde orman sayılan yerlerden olup olmadığı incelenerek bir sonuca ulaşılması gerektiği ve birleştirilen dava dosyasının, Orman Yönetimince açılan tapu iptali ve tescil davası için bekletici mesele yapılması gerektiği gözetilmeksizin karar verildiği açıklanarak, usulünce tahdit uygulaması ve orman araştırması yapılarak sonucuna göre karar verilmesi” gereğine değinilmiştir.
 
 …
@@ -208,6 +236,8 @@ Mahkemenin verdiği önceki karar Yargıtay tarafından bozulmuş olup uyulan Ya
 Dosya muhtevasına, dava evrakı ile yargılama tutanakları münderecatına ve uyulan bozma ilâmında açıklandığı üzere işlem yapılıp sonucu dairesinde hüküm tesis edildiğine göre yerinde olmayan temyiz itirazlarının reddi ile usul, kanun ve bozma gereklerine uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 8. HD 2021/11802 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/713575300)
 
 Mahkemenin verdiği karar Yargıtay tarafından bozulmuş olup, uyulan bozma ilamında özetle; “Davacı ... İdaresinin kesinleşen tahdide dayalı olarak açtığı temyize konu tapu iptali ve tescil davasının yargılaması sırasında, davalı tapu maliklerinin bir kısmı tarafından 10 yıllık hak düşürücü süre içerisinde orman tahdidine itiraz davası açıldığı ve Konya Kadastro Mahkemesinin 2016/18 Esas sayılı dava dosyasına kaydedildiği anlaşıldığından, eldeki davada tahdide itiraz davasının bekletici mesele yapılarak bu dosyada verilen kararın kesinleşecek sonucuna göre bir hüküm kurulması” gereğine değinilmiştir. Mahkemece bozma ilamına uyularak yapılan yargılama sırasında, Konya Kadastro Mahkemesinin 2016/18 Esasına kayıtlı davada, davanın askı ilan süresi içerisinde açılmadığı gerekçesiyle mahkemenin görevsizliğine dair verilen karar üzerine dava dosyasının gönderildiği Konya 3.
 Asliye Hukuk Mahkemesince tahdide itiraz davasının eldeki davayla birleştirilmesine karar verilmiş ve yapılan yargılama sonunda asıl davanın reddine, birleşen davanın kabulüne ve çekişmeli ... ilçesi, ... mahallesi 2489 parsel sayılı taşınmaza ilişkin orman kadastro tespitinin iptaline, taşınmazın orman sınırları dışına çıkartılmasına, davalı karşı davacı adına yapılan tescilin korunmasına karar verilmiş; hüküm, davalı Hazine ve davacı ... İdaresi vekilleri tarafından temyiz edilmiştir.
@@ -217,6 +247,8 @@ Asliye Hukuk Mahkemesince tahdide itiraz davasının eldeki davayla birleştiril
 SONUÇ : Yukarıda açıklanan nedenlerle davacı ... İdaresi ve davalı Hazine vekillerinin temyiz itirazları kısmen yerinde görüldüğünden kabulü ile kararın hüküm fıkrasının "2" numaralı bendinde yer alan “ davalı-karşı davacı adına yapılan tescilin korunmasına” ibaresinin hüküm fıkrasından çıkartılmasına ve hükmün 6100 sayılı HMK'nin Geçici 3. maddesi yollamasıyla ile 1086 sayılı HUMK'un 438/7. fıkrası gereğince DÜZELTİLMİŞ BU ŞEKLİYLE ONANMASINA …
 
 ## Yargıtay 3. HD 2021/10566 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/703757800)
 
 Davacı; davalının zilyetliğinde bulunan 103 ada 12 parsel sayılı taşınmazı 13/02/1998 tarihli harici satış sözleşmesiyle 2.400.000.000 TL bedelle satın aldığını, satım bedelini ödediğini, zilyetliğini teslim aldığını, taşınmaz üzerine iki katlı ev inşa ettiğini, 03/02/2010 tarihinde yapılan kadastro çalışmaları sırasında 1070 m² lik yerin 801 m² lik kısmının adına, geri kalan kısmının ormanlık alan olarak tespit gördüğünü, hakkında orman işgal suçundan dava açıldığını, kendisinin de kadastro tespitine itiraz davası açtığını, davalının orman olan yeri satarak sebepsiz zenginleştiğini ileri sürerek; fazlaya ilişkin hakları saklı kalmak kaydıyla, sebepsiz zenginleşme nedeniyle 10.000 TL'nin, bina bedeli olarak da 10.000 TL olmak üzere toplam 20.000 TL’nin dava tarihinden işleyecek yasal faiziyle birlikte davalıdan tahsilini talep etmştir.
 
@@ -234,6 +266,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün HUMK'nın 428. maddesi gereği
 
 ## Yargıtay 7. HD 2021/3894 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/727628200)
+
 Davacılar vekili tarafından, davalı aleyhine 05/11/2014 gününde verilen dilekçe ile elatmanın önlenmesi ve kal talebi üzerine Yargıtay 8. Hukuk Dairesinin bozma ilamına uyularak yapılan duruşma sonunda; davanın kabulüne, orman idaresinin asli müdahil talebinin reddine dair verilen 17/01/2019 günlü hükmün Yargıtayca incelenmesi davalı vekili ile asli müdahale talebinde bulunan Orman İdaresi tarafından istenilmekle süresinde olduğu anlaşılan temyiz dilekçesinin kabulüne karar verildikten sonra dosya ve içerisindeki bütün kağıtlar incelenerek gereği düşünüldü:
 
 …
@@ -250,6 +284,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekili ile asli müdahale taleb
 
 ## Yargıtay 7. HD 2021/2096 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/704361700)
+
 Mahkemece, davanın kabulü ile dava konusu taşınmazlar üzerindeki ortaklığın satış suretiyle giderilmesine karar verilmiş, hükmün temyiz edilmediği gerekçesiyle 04.10.2016 tarihinde kesinleştiğine ilişkin kesinleştirme şerhi oluşturulmuştur.
 
 …
@@ -262,6 +298,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle dava konusu , 368 
 
 ## Yargıtay 16. HD 2021/330 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647966700)
+
 Mahkemece bozma kararına uyularak yapılan yargılama sonucunda davanın kabulüne, davaya konu ... Köyü 267 parsel sayılı taşınmazın tapu kaydının iptali ile orman vasıflı arazi olarak Hazine adına tapuya kayıt ve tesciline, davalıların taşınmaza vaki müdahalelerinin men'ine karar verilmiş; hüküm, davalı kişiler tarafından temyiz edilmiştir.
 
 …
@@ -269,6 +307,8 @@ Mahkemece bozma kararına uyularak yapılan yargılama sonucunda davanın kabul�
 Hal böyle olunca, mahkemece; tapu iptali ve tescil davası elde tutulup, orman kadastrosuna itiraz yönünden kadastro mahkemesi görevli olduğundan dava tefrik edilerek görevsizlik kararı verilip, orman kadastrosuna itiraz davası HMK'nın 165. maddesi uyarınca bekletici mesele yapılıp kesinleşmesinden sonra sonucuna göre tapu iptali ve tescil istemi yönünden esas hakkında karar verilmesi gerekirken aksi düşünce ile yazılı şekilde hüküm kurulması doğru değildir. Temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulü ile hükmün BOZULMASINA, bozma nedenine göre sair hususların incelenmesine şimdilik yer olmadığına, peşin yatırılan temyiz karar harcının talep halinde temyiz edenlere iadesine, yasal koşullar gerçekleştiğinde kararın tebliğinden itibaren 15 gün içinde karar düzeltme yolu açık olmak üzere, 27.01.2021 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 5. HD 2020/10982 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/623362100)
 
 Mahkemece verilen ilk kararda, davanın kabulüne karar verildiği bu kararın, taraf vekillerinin temyizi üzerine Dairemizin 2009/5114 sayılı ilamı ile; dava konusu taşınmaza ilişkin davacılar tarafından tezyidi bedel davası açılması sebebiyle kamulaştırma işleminin kesinleştiğinden bahisle davanın reddine karar verilmesi gerektiği hususunda bozulduğu, mahkemece bozmaya uyularak davanın reddine karar verildiği ve davanın reddine dair verilen kararın, Yargıtay denetiminden geçmek suretiyle kesinleştiği anlaşılmıştır.
 
@@ -283,6 +323,8 @@ Asliye Hukuk Mahkemesinin 2018/202 E 2019/326 K sayılı dosyası ile Maliye haz
 Taraf vekillerinin temyiz itirazları yerinde olduğundan hükmün açıklanan nedenlerle H.U.M.K.nun 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 8. HD 2020/6707 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642120900)
 
 Davacı vekili, vekil edeni ile davalı arasında önce imzalanan, daha sonra Belediye nezdindeki görevliler tarafından da işleme konulan 27.01.1997 tarihli satış sözleşmesine istinaden ... ... Mahallesi ...
 
@@ -299,6 +341,8 @@ Kadastro Mahkemesine gönderilmesine, 3402 sayılı Kadastro Kanunu'nun 26. madd
 SONUÇ: Yukarıda açıklanan sebeplerle davacı vekili ve davalı vekilinin karar düzeltme talebinin kabulü ile Dairenin 06.02.2020 tarihli ve 2018/5079 Esas, 2020/1024 Karar sayılı onama ilamının ORTADAN KALDIRILMASINA …
 
 ## Yargıtay 16. HD 2020/5889 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/627515200)
 
 Mahkemece, dava konusu taşınmazın, davacının fiili kullanımında olduğu kabul edilmek suretiyle yazılı olduğu şekilde hüküm kurulmuş ise de, varılan sonuç dosya kapsamına uygun bulunmamaktadır.
 

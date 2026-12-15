@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2022/8669 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863616300)
+
 Davacı vekili, İktisat Bankası A.Ş'nin tüm aktif ve pasifleriyle birlikte eski ünvanı Bayındırbank olan davalı bankaya devredildiğini, bu bankanın Elmadağ Şubesi tarafından Show TV SA'nın talebi üzerine 1993 ve 1994 yıllarında bir yıl süreli teminat mektuplarının düzenlenerek muhataplarına verildiğini, davalı bankanın 16/02/2010 tarihli ihtarnamesinde, müvekkilinin Show TV SA tarafından imzalanan kredi sözleşmelerinde kefil sıfatıyla yer aldığını, borçlunun edimlerini yerine getirmemesi nedeniyle hesapların kat edilerek teminat mektup bedellerinin depo edilmesinin ve komisyonların ödenmesinin talep edildiğini, bu ihtarnameye itiraz ettiklerini, teminat mektuplarının bir yıl süreli olup zamanaşımına uğradığını, dolayısıyla talebin haksız olduğunu, ayrıca bu mektuplardan 09/05/1994 tarihli ve 801.000,00 USD bedelli olan yönünden 450.000,00 USD ödeme yapıldığını ve mektup tutarının 351.000,00 USD'ye düştüğünü, daha sonra bu mektupla ilgili herhangi bir tazmin talebinin de gelmediğini, ayrıca mektubun verildiği WESTİNG HOUSE Broad Casting İnternational şirketinin kapandığını, teminat mektubunun 09/05/2005 tarihinde 10 yıllık genel zamanaşımına da uğradığını, diğer 27/09/1993 tarihli
 1.149.500,00 Euro'luk mektubun ise 27/09/2003 tarihinde 10 yıllık genel zamanaşımına uğradığını, davalı tarafından muhatabına yazılan yazıya cevap verilmediğini, komisyon tutarlarının mektupların zamanaşımına uğradıkları tarihe kadar hesaplanması gerektiğini ileri sürerek her iki teminat mektubunun bedellerinin zamanaşımına uğramış olması nedeniyle talep edilemeyeceğinden hükümsüz sayılarak iptal edilmelerine, teminat mektuplarının komisyon borcu, faizi ve BSMV'sinin zamanaşımı tarihlerine kadar hesaplanmasına karar verilmesini talep ve dava etmiştir.
 
@@ -44,10 +46,14 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin 
 
 ## Yargıtay 11. HD 2022/8271 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868485300)
+
 Noterliği’nin 02.06.2010 tarih, 17620 yevmiye numaralı ihtarnamesini keşide ederek, sözleşmenin 5.5 maddesi uyarınca Mobil ürünleri dışında rakip ürünleri doğrudan ve dolaylı yollarla satın almayı, satmayı, kullanmayı ve bulundurmayı derhal durdurması gerektiğinin, aksi halde sözleşmenin 9.1 maddesi uyarınca feshedileceğinin, ayrıca 2008 ve 2009 yıllarına ait açık tutar olan 30.672,80 USD’nin veya Türk Lirası karşılığının ihtarnamenin tebliğinden itibaren 15 gün içerisinde müvekkili şirkete ödenmesi gerektiğinin, müvekkili şirketin sözleşme kapsamındaki edimlerini yerine getirdiği halde davalı tarafından karşı ediminin yerine getirilmediğini, bu nedenle sözleşmenin müvekkili şirket tarafından haklı nedenle feshedildiğini, söz konusu feshi takiben davalı şirketin sözleşmeden doğan tüm borçlarının muaccel hale geldiğini, sözleşmenin 9.1 madde uyarınca haklı nedenle feshedilmiş olması sebebi ile Tadil Protokolü’nün 2. maddesi uyarınca 200.000 USD tutarındaki cezai şartın fiili ödeme gününde uygulanmakta olan T.C.
 Merkez Bankası efektif satış kuru üzerinden hesaplanacak Türk Lirası karşılığının faizi ile birlikte talep edilmesi zaruretinin hasıl olduğu, teminat mektubunun nakde çevrileceği hususlarının ihtar edildiğini, ihtarnamenin davalı şirkete 04.06.2010 tarihinde tebliğ edildiğini, davalı şirkete verilen 15 günlük süre içerisinde borçların ödenmemesi üzerine, ... 3. Noterliği’nin 23.06.2010 tarih, 19769 yevmiye numaralı ihtarnamesi ile sözleşmenin haklı nedenle feshedildiğini, feshe ilişkin ihtarnamenin ise 28.06.2010 tarihinde davalıya tebliğ edildiğini, davalının sözleşme kapsamındaki tüm borçlarına tekabül eden 82.750,05 USD’nin muaccel hale geldiğini, teminat mektubu nakde çevrilerek TL karşılığı 127.666,77 TL’nin 114.000 TL’sinin söz konusu teminat mektubundan tahsil edildiğini ileri sürerek fazlaya dair her türlü yasal hak ve talepleri saklı kalmak üzere, Pazarlama ve Destek Sözleşmesi’ne ek tadil Protokolü’nün 2. maddesi uyarınca 200.000 USD tutarında cezai şartın fiili ödeme gününde uygulanmakta olan T.C. Merkez Bankası efektif satış kuru üzerinden hesaplanacak Türk Lirası karşılığının faizi ile birlikte davalılardan tahsilini talep ve dava etmiştir.
 
 ## Yargıtay 11. HD 2022/2752 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/758871600)
 
 Davacı vekili, davalı şirket ile müvekkili banka arasında imzalanan 22/07/2016 tarihli ve 18/04/2017 tarihli genel kredi sözleşmelerine istinaden kredi kullandırıldığını, diğer davalıların sözleşmeleri müteselsil kefil sıfatı ile imzaladığını, genel kredi sözleşmesine istinaden Altındağ Belediyesi'ne hitaben düzenlenmiş 02/01/2017 tarihli 100746 numaralı 430.000.- TL bedelli teminat mektubundan kaynaklanan alacaklarının bulunduğunu, kredi borcunun ödenmemesi üzerine borçlular hakkında teminat mektubundan kaynaklanan depo talepli icra takibi başlattıklarını, başlatılan takibe borçlular tarafından itiraz edildiğini ileri sürerek itirazın iptali ile %20 icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiş, 18/07/2019 tarihli dilekçesi ile icra takibine konu teminat mektubunun vadesi dolduğundan, icra takibinin ve açılan bu davanın konusuz kaldığını, bu sebeple karar verilmesine yer olmadığına dair karar verilmesini istemiştir.
 
@@ -67,6 +73,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, davacı vekilinin temyiz isteminin reddi
 
 ## Yargıtay 11. HD 2022/1394 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/742027900)
+
 Davacılar vekili, müvekkillerinin lehine kefalet verdikleri dava dışı Bozoğlu İnşaat Taahhüt ve Ticaret Ltd. Şti.'nin ortaklığından ayrıldıktan sonra davalı bankaya bildirimde bulunarak hisse devir tarihinden sonra kefaletten doğan sorumluluklarının bulunmadığının bildirildiğini, bu bildirime bankaca cevap verilmediği gibi, yeni krediler kullandırıldığını iddia ederek müvekkillerinin borçlu olmadığının tespitini talep ve dava etmiştir.
 
 Davalı vekili, davacıların genel kredi sözleşmesini müşterek borçlu ve müteselsil kefil olarak imzaladıklarının, kredi sözleşmesinin süresiz olup, kefalet limiti dahilinde kullanılan kredilerden sorumlu olduklarını savunarak davanın reddini istemiştir.
@@ -78,6 +86,8 @@ Birleşen davada, davalıların kefil olduğu genel kredi sözleşmesi 06.01.200
 SONUÇ: Yukarıda (1) nolu bendde açıklanan nedenlerle birleşen davada davacı vekilinin sair karar düzeltme isteminin reddine, (2) nolu bendde açıklanan nedenlerle birleşen davada davacı vekilinin karar düzeltme isteminin kabulü ile Dairemizin 20.01.2020 tarihli 2020/4783 esas-2020/4274 Karar sayılı onama ilamının kaldırılarak mahkeme hükmünün birleşen davada davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2021/7312 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/723505000)
 
 Mahkemece yapılan yargılama, toplanan delillere ve benimsenen bilirkişi raporuna göre, davacı banka tarafından taraflar arasındaki sözleşme nedeniyle verilen teminat mektubunun nakde çevrildiği, davalıların sözleşmede kefil sıfatıyla yer aldıkları ve sözleşme çerçevesinde söz konusu borçtan dolayı sorumlu oldukları gerekçesiyle asıl ve birleşen davaların kısmen kabulüne karar verilmiş, karara karşı asıl ve birleşen davalarda davalılar vekillerince istinaf talebinde bulunulmuştur.
 
@@ -93,6 +103,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, asıl ve birleşen davada davalılar vek
 
 ## Yargıtay 11. HD 2021/6748 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/721244900)
+
 Davacı vekili; dava dışı Kınay Kollektif Şirketi ile müvekkili bankaya devrolunan İnterbank arasında imzalanan 3 adet genel kredi sözleşmesinde davalıların müşterek borçlu müteselsil kefil sıfatıyla imzalarının ve bundan dolayı sorumluluklarının bulunduğunu, davalıların haklarında girişilen İstanbul 11. İcra Müdürlüğü'nün 2014/9503 esas sayılı takibine itirazları üzerine işbu davanın açıldığını ileri sürerek, İstanbul 11.İcra Müdürlüğü'nün 2014/9503 esas sayılı takip dosyasında yapılan itirazın iptalini, takibin devamını, davalıların %40 kötüniyet tazminatı ödenmesini, dava masrafları ve ücreti vekaletin karşı tarafa yükletilmesini talep ve dava etmiştir.
 
 …
@@ -104,6 +116,8 @@ Ancak somut olayda davalılar, dava dışı Kınay Kollektif Şirketinin tasfiye
 SONUÇ: Yukarıda açıklanan nedenlerle, davalılar vekilinin temyiz isteminin kabulü ile kararın davalılar yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2021/5357 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/681171100)
 
 Davacı vekili, dava dışı ..... Tük.
 
@@ -124,6 +138,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalının temyiz isteminin reddi ile
 
 ## Yargıtay 11. HD 2020/5785 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632525600)
+
 Davacı vekili, davacı bankanın Kavaklıdere şubesiyle davalı KAR Mühendislik A.Ş. arasında akdedilen ve diğer davalıların müşterek borçlu ve müteselsil kefil sıfatıyla imzası bulunduğu Genel Kredi Sözleşmelerine istinaden Gayrinakdi/Teminat Mektubu kredisi tesis edilerek teminat mektubu verildiğini, davalıların sözleşmeden kaynaklanan yükümlülüklerinin yerine getirilmemesi üzerine 24.06.2013 tarihli ihtarname keşide olunarak teminat mektubu devre komisyonu faiz ve eklentilerinden kaynaklan 71.430,00 TL'nin ödenmesi, ayrıca teminat mektubu bedeli olan 294.500 USD’nin de depo edilmesinin ihtar edildiğini, ihtara konu teminat mektubunun 12.07.2013 tarihinde şubeye teslim edildiğini, ancak mektup teslim edilmiş olsa bile komisyondan kaynaklanan borcun devam ettiğini, 71.430,00 TL tutarındaki teminat mektubu komisyonu ile faiz ve eklentilerinin tahsili amacıyla Ankara 13.
 
 …
@@ -134,6 +150,8 @@ Hesaplanan miktar ise teminat mektuplarının verilme ve iade tarihleri gözetil
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 19. HD 2019/5509 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560454300)
 
 Davacı vekili, davacı banka ile dava dışı borçlular arasında genel kredi sözleşmesi imzalandığını, davalının müşterek borçlu ve müteselsil kefil olarak imzasının bulunduğunu, borcun ödenmemesi üzerine nakdi ve gayrınakdi banka alacağının tahsili için başlatılan takibe, davalının itiraz ettiğini ileri sürerek, itirazın iptali, takibin devamı ile icra inkar tazminatına hükmedilmesini talep ve dava etmiştir.
 
@@ -146,6 +164,8 @@ Bölge adliye mahkemesince, bilirkişi raporları, dosya içerisindeki bilgi ve 
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına ve temyiz edenin sıfatına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle muhakeme hukukuna ve maddi hukuka uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2019/5469 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/548795900)
 
 Davalı banka vekili, tazmini istenilen teminat mektuplarının dava dışı Argün Gıda ve Unlu Mamüller Ltd. Şti.'nin dava dışı Yeni Çağdaş İhtiyaç Maddeleri Ticaret Ltd.
 
@@ -160,6 +180,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz isteminin kab
 
 ## Yargıtay 19. HD 2018/6741 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/468726000)
+
 Davacı vekili, davacı banka ile dava dışı ... Reklamcılık Mümessillik Tic. ve Paz. Ltd.
 
 …
@@ -173,6 +195,8 @@ Bölge Adliye Mahkemesince yapılan yargılama neticesinde, davalının 03/10/20
 Dosyadaki yazılara, kararın maddi hukuka ve usul hukukuna uygun olmasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan ... Bölge Adliye Mahkemesi 21 . Hukuk Dairesi’nin 18.05.2017 gün, 2017/135 E.- 2017/1286 K. sayılı hükmünün ONANMASINA …
 
 ## Yargıtay 19. HD 2018/82 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/404136600)
 
 Davalılar vekili, teminat mektubunun ve çeklerin bankaya iade edildiğini,bankanın gerek teminat mektupları gerekse çek yaprakları bakımından doğmuş herhangi bir alacağının olmadığını savunarak, davanın reddini ve % 20 inkar tazminatına hükmedilmesini istemiştir.
 

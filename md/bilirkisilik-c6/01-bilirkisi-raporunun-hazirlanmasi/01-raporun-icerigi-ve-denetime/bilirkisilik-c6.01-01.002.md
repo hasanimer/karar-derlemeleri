@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2016/4039 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/191203100)
+
 Davacı vekili, davalı ....... kasko sigortalı olan müvekkilline ait aracının bir kazada hasarlanmasına rağmen davalının hasar kapsamında dain-i mürtehin ......ne 7.000,00 TL ödeme yaptığını, bakiye 22.500,00 TL nin de kendisine ödenmesi gerektiğini, sigorta şirketinin aracın kiralık olarak kullanılması nedeniyle ödemeden kaçındığını belirterek 22.500,00 TL'nin davalıdan tahsilini istemiştir.
 
 …
@@ -38,6 +40,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı vekilinin yerinde
 
 ## Yargıtay 15. HD 2016/2349 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/194857400)
+
 Dava, eser sözleşmesinden kaynaklanmış olup bakiye iş bedelinin tahsili istemine ilişkindir.
 
 …
@@ -48,6 +52,8 @@ Bu durumda, mahkemece yapılacak iş; HMK'nın 266. ve 281/3. maddeleri uyarınc
 SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabulü hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2015/6245 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/143599100)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davaya konu aracın 50.000 km bakımını davalı şirketin Adana ilinde bulunan servisine yaptırdığını, akabinde Adana'dan görev yaptığı Muş iline döndüğünü, bir kaç gün sonra Muş'tan İstanbul'a giderken diğer araç sürücülerinin uyarısıyla aracı durdurduğunda, araçta hiçbir ikaz lambası yanmamasına, hararet göstergesi yükselmemesine rağmen aracın kaputundan dumanların yükseldiğini ve antifrizin boşaldığını gördüğünü, aracı çekici yardımıyla İstanbul'a götürdüğünü, mahkeme kanalıyla tespit yaptırdığını, tespit bilirkişilerinin hazırladığı raporda, aracın motor bloğunun çatladığı, bunun motor soğutma sıvısının donması sonucu meydana geldiği, arızanın davalının ayıplı hizmetinden kaynaklandığının tespit edildiğini, tespit raporuna göre davalı şirketin müvekkilinin uğradığı zararı tazmin etmekle yükümlü olduğunu belirterek; fazlaya ilişkin haklarını saklı tutup, 10.000,00 TL'nin dava tarihinden itibaren işleyecek yasal faizi ile birlikte davalıdan tahsiline karar verilmesini talep etmiş, ıslah dilekçesiyle talebini 25.000,00TL artırarak 35.000,00 TL'ye yükseltmiştir.
 
@@ -73,6 +79,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 3. HD 2015/3101 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/142011700)
+
 Davalı vekili, davanın reddini istemiştir.
 
 Mahkemece; usulüne uygun olarak hazırlanan ve murisin ehliyetli olarak yaptığı vasiyetnamenin iptalini gerektirecek bir sebep bulunmadığı gerekçesiyle; davanın reddine karar verilmiş, hüküm davacı tarafından süresinde temyiz edilmiştir.
@@ -88,6 +96,8 @@ Hal böyle olunca mahkemece; davacıdan, murisin vasiyetname tarihindeki sağlı
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 22. HD 2014/35079 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/109235900)
 
 Davacı vekili, müvekkilinin davalı şirketin garson olarak çalıştığını, iş sözleşmesini ücretinin tam ve zamanında ödenmemesi nedeniyle haklı nedenle feshettiğini iddia ederek bir kısım işçilik alacaklarının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -108,6 +118,8 @@ Diğer taraftan özellikle fazla çalışma ücreti talebi yönünden dosyada ye
 Temyiz olunan kararın yukarıda yazılı sebeplerden BOZULMASINA …
 
 ## Yargıtay 9. HD 2014/16129 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/100390100)
 
 Davacı vekili, davacının çalışmalarına ilişkin olarak işverenlikçe çift bordro düzenlendiğini, kayıtlarda asgari ücret üzerinden tahakkuk yapıldığını, davacının, davalı yöneticiliğe 22/02/2006 tarihinde yazı yazarak gerçek ücretlerinin bordroya yansıtılmasını istediğini, aynı yazıda iş sözleşmesi adı altında bir belge imzalatılmak istendiğini, bu belgenin 12. maddesinde fazla çalışma, hafta tatili, genel tatil ve yıllık izin ücretlerini aldıklarına dair beyan olduğunu gördüğünü, buna itirazda bulunduğunu, dolayısıyla bu belgeyi imzalamayacağını belirttiğini,ödenmeyen haklarının 5 gün içinde ödenmesini istediğini, ayrıca aynı tarihte BÇM'ye şikayette bulunduğunu, bunun üzerine 24/2/2006da davacının işten çıkarıldığını ileri sürerek kıdem tazminatı, ihbar tazminatı, yıllık izin ücreti, fazla mesai ücreti, genel tatil ücreti ve kötüniyet alacaklarını istemiştir.
 
@@ -131,6 +143,8 @@ SONUÇ: Temyiz olunan kararın yukarda yazılı sebeplerden BOZULMASINA …
 
 ## Yargıtay 14. HD 2014/5910 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105474900)
+
 Davacılar vekili, 28.08.1995 ve 24.10.2005 tarihli ipotek akitlerini kefil olarak imzaladıklarını, davalı kooperatifin dava dışı borçlu Y.. G..’nun borcu sebebiyle icra takibine giriştiğini, yapılan takip sonucu borcun kendileri tarafından ödendiğini, bu yüzden 818 sayılı Borçlar Kanununun 499. maddesi (6098 sayılı BK m. 596) gereğince ipoteklerin kendilerine devir ve temlik edilmesi gerektiğini, her iki ipoteğin devir ve temlikini, mümkün olmadığı takdirde borcun kapanması için icra dosyasına yaptıkları ödemelerin davalıdan tahsiline karar verilmesini istemiştir.
 
 Davalı alacaklı kooperatif, ipoteğin devir ve temliki için tüm alacaklarının ödenmesi gerektiğini, bu ödemelerin yapılmadığını, rücu hakkının da ancak ödenen paylara göre kullanılabileceğini belirterek davanın reddini savunmuştur.
@@ -149,6 +163,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı kooperatif vekilinin temyiz iti
 
 ## Yargıtay 14. HD 2014/4370 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105450300)
+
 Davacılar asıl dava ve birleştirilen davada maliki oldukları taşınmazlara sınır olan dere yatağına davalıların duvar inşa etmek suretiyle müdahalede bulunduğunu belirterek elatmasının önlenmesini, duvarın kal'ini ve dere yatağının eski haline getirilmesini talep etmişlerdir.
 
 Mahkemece asıl davanın kabulüne, birleştirilen davanın reddine karar verilmiştir.
@@ -165,6 +181,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2014/3908 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105858200)
+
 Dava, eser sözleşmesi ilişkisi kapsamında iş sahibi idareye teslim edilen banka teminat mektuplarının iadesi istemine ilişkin olup, mahkemece davanın kısmen kabulüne dair verilen karar taraf vekillerince temyiz edilmiştir.
 
 …
@@ -178,6 +196,8 @@ Dava, eser sözleşmesi ilişkisi kapsamında iş sahibi idareye teslim edilen b
 SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle taraf vekillerinin sair temyiz itirazlarının reddine, 2. bent uyarınca kabulüyle hükmün taraflar yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2014/1988 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88014700)
 
 Davalı savunmasında zamanaşımı itirazında bulunmuş ve davanın reddine karar verilmesini talep etmiştir.
 
@@ -193,6 +213,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 3. HD 2014/1095 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88079000)
+
 Davalı vekili cevap dilekçesinde; davanın haksız açıldığını, zira faturanın tebliğinden itibaren 8 günlük sürede davacı tarafça itiraz edilmediğini, süresinden sonra faturaya itiraz edilmiş olduğundan; davanın reddine karar verilmesini istemiştir.
 
 Mahkemece; "...Tüm belgeler getirtilerek uzman bilirkişilerden rapor alınmış, alınan raporlardan 17/04/2012 tarihli İ.... tarafından tanzim edilen 2.bilirkişi raporunun, dosya kapsamına ve elektrik enerjisinin tahakkuk edildiği tarihteki birim fiyatların doğru alınarak hesap edildiği; hükme esas alınacak mahiyette olduğu; diğer iki bilirkişinin, gerek kullanılan elektrik enerjisi ve gerekse hesaplamaya esas alınan birim fiyatlarda hata yaptıkları, dosyadaki belgelerle uyuşmadığından bahisle" davanın kısmen kabulü ile; 19.031,00 TL'nin 04/08/2010 tarihinden itibaren yasal faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiş, hüküm taraf vekillerince süresinde temyiz edilmiştir.
@@ -205,6 +227,8 @@ Alınan ilk iki rapor arasında çelişki bulunduğu saptanmış olduğundan, ma
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 22. HD 2013/19783 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/781639700)
 
 Davacı vekili, sendikanın Bakanlığa yetki tespiti için başvurduğu günden itibaren üç gün içerisinde üyelik fişlerini işverene göndermesi gerekmesine rağmen göndermediğini, ... Caddesi’ndeki fabrika satış mağazası işyerinde bulunan dokuz adet işçinin yetki tespitinde dikkate alınmadığını, başvuru tarihinde sendika üyesi gözüken bazı işçilerin işyerinden çıkışının yapıldığını, her üye gözükenin kendi işçileri olmayabileceğini iddia ederek olumlu ve yetki tespitlerinin iptaline karar verilmesini talep etmiştir.
 
@@ -226,6 +250,8 @@ Temyiz olunan kararın yukarıda yazılı sebeplerden BOZULMASINA …
 
 ## Yargıtay 12. HD 2012/37995 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/59177200)
+
 Borçlunun şikayet konusunun hakimlik mesleğinin gerektirdiği bilgi birikimi ile çözümlenmesi gerekmekte olup, hukuk bilgisi dışında özel ve teknik bir bilgiyi gerektirmediğinden bu konuda bilirkişi görüşüne başvurulamaz (HMK 266). Bilirkişi raporunda ve sözlü açıklamaları sırasında, hukuki değerlendirmelerde bulunamaz (HMK 279/son md.). Bu itibarla, mahkemece bilirkişi tayin olunarak rapor alınması ve alınan rapor doğrultusunda hüküm tesisi doğru olmadığı gibi, bu hal hakimlik mesleği ile de bağdaşmayan eylemler kapsamındadır …
 
 …
@@ -233,6 +259,8 @@ Borçlunun şikayet konusunun hakimlik mesleğinin gerektirdiği bilgi birikimi 
 Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK. 366. ve HUMK. 438. maddeleri uyarınca (ONANMASINA)
 
 ## Yargıtay 22. HD 2012/14029 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/81972000)
 
 Dava, davacının ihbar tazminatı alacağı istemine ilişkindir.
 
@@ -243,6 +271,8 @@ Hükme esas alınan bilirkişi raporunda davacının ihbar tazminatından yapıl
 SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten BOZULMASINA …
 
 ## Yargıtay 3. HD 2011/17304 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/964689700)
 
 Davalı vekili; taraflar arasında kira sözleşmesi bulunmadığını bu nedenle kira bedeli istenemeyeceğini beyanla davanın reddini savunmuştur.
 
@@ -258,6 +288,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 8. HD 2011/5795 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/569979200)
+
 Davalı Hazine vekili, dava konusu taşınmazların Devletin hüküm ve tasarrufu altındaki yerlerden olduğunu açıklayarak davanın reddini savunmuştur. Davalı köy tüzel kişiliği temsilcisi tebligata rağmen oturumlara katılmamış ve yanıt vermemiştir.
 
 Mahkemece, dava konusu taşınmazların 20 yıl öncesinden imar ve ihyasının tamamlanarak tarım arazisi haline getirilen bu yerlerin davacıya babasının hibe etmesi nedeniyle eklemeli zilyetliğin davacı lehine gerçekleştiğinden bahisle davanın kabulüne, fenni bilirkişinin 16.6.2008 tarihli raporu ve ekli krokisinde A harfi ile gösterilen 51985,98 m2’lik yer ile B harfi ile belirlenen 27232.96 m2’lik taşınmazın ve C harfi ile işaretli 5942,68 m2’lik yerin ayrı ayrı parsel numarası verilerek davacı adına tapuya kayıt ve tesciline karar verilmiştir. Hüküm, süresi içerisinde Hazine vekili tarafından temyiz edilmiştir.
@@ -272,6 +304,8 @@ Davalılardan Hazine vekilinin temyiz itirazları bu nedenlerle yerindedir. Kabu
 
 ## Yargıtay 2. CD 2010/1600 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/933797000)
+
 Suç tarihinde kaçak elektrik tespit tutanağına konu... Sitesinde C-21 Blok yöneticisi olarak görev yapan ve atılı suçlamayı kabul etmeyen sanığın soruşturma aşamasındaki beyanında “site bahçesi içerisindeki aydınlatmanın apartmanlarına ait olduğunu, otopark aydınlatmasının ise belediyeye ait olduğunu” belirtmesi karşısında; sitede bahçe ve otopark gibi ortak kullanım alanlarının aydınlatması ile ilgili olarak savunmada belirtildiği şekilde site yönetimi veya belediye tarafından yapılmış bir düzenleme olup olmadığı, bu kısımlarda kullanılan elektrik aboneliğinin kime ait olduğu hususu kuşkuya yer vermeyecek şekilde araştırılarak, var ise ilgili blok ve apartman abonelik belgeleri de getirtilerek, tutanak düzenleyici tanıkların ve keşifte beyanı alınan apartman kapı görevlisi olan tanık ...’nın olay hakkında ayrıntılı beyanları saptandıktan sonra sonucuna göre sanığın hukuki durumunun takdir ve tayini gerekirken, eksik inceleme ile ve 5271 sayılı CMK 67/3.maddesine aykırı şekilde hukuki değerlendirme içeren bilirkişi raporuna dayanılarak beraat kararı verilmesi,
 
 …
@@ -279,6 +313,8 @@ Suç tarihinde kaçak elektrik tespit tutanağına konu... Sitesinde C-21 Blok y
 Bozmayı gerektirmiş katılan vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten dolayı istem gibi BOZULMASINA …
 
 ## Yargıtay 15. HD 2010/964 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/774893900)
 
 Mahkemece çözümü özel veya teknik bir bilgiyi gerektiren hallerde bilirkişinin oy ve görüşünün alınmasına karar verir (HUMK md.275). Bilirkişi raporunun gerekçeli, çelişkiden uzak ve Yargıtay denetimine olanak sağlayacak derecede de açık olması gerekir. Hakim bilirkişi raporunda noksan veya müphem gördüğü hususların tamamlanması veya açıklanması için kendiliğinden bilirkişiye sorular sorabilir (HUMK md.283/I). Hakikatın tezahürü için lüzum görürse tahkikat hakimi veya esas davayı rüyet edecek mahkeme evvelki veya yeniden intihap edeceği ehlivukuf vasıtasıyla tekrar tetkikat icra ettirebilir (HUMK md. 284).
 

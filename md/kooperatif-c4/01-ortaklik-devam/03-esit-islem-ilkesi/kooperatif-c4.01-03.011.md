@@ -46,6 +46,8 @@ Genel Kurul satış usulünü açıkça belirlememiş ise söz konusu boşluğun
 
 ## Kayseri BAM 6. HD 2026/646 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200838900)
+
 Davalı vekili cevap dilekçesinde; davacı yan beyanlarına aksine davacı ile beraber diğer ortakların bulunduğu inşaat kısmında kura çekilişi 2018 yılından itibaren geçersiz hale gelmiş olduğunu, davacı dahil diğer ortaklara da bağıtlanmış bir daire söz konusu olmadığını, şöyleki davacının içinde bulunduğu ... ...,... ve ... Ada ...Parsellerdeki kooperatifin faaliyet gösterdiği 2.
 
 …
@@ -90,6 +92,8 @@ Açıklanan nedenlerle; ilk derece mahkemesi kararı usul ve yasaya uygun olduğ
 
 ## Sakarya BAM 7. HD 2026/595 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203718800)
+
 İlk derece mahkemesince; "... Asıl davanın ve birleşen 2023/510 Esas sayılı davanın hukuki yarar yokluğundan usulden REDDİNE ..." şeklinde hüküm kurulmuştur.
 
 …
@@ -107,6 +111,8 @@ Somut olayda; davalı kooperatife ait A bloğun Kocaeli İli, İzmit İlçesi, H
 O hâlde Mahkemece yapılması gereken iş, Kooperatifler Kanunu’nun 23’üncü maddesine göre kooperatifin, ortakları arasında eşitlik ilkesine uygun davranmak zorunda olduğu gözetilerek, tarafların tüm delillerinin toplanması, keşif yapılarak, bir fen bilirkişi ve bir kooperatif işlerinden anlayan gayrimenkul uzmanı bilirkişiden rapor alıp, harca esas değerin belirlenip ikmal ettirilmesi, kooperatife ait parsellerin nasıl oluştuğu, ortakların eşit miktarda yükümlülüğe tabi tutulup, eşit miktarda taşınmaz elde edip etmedikleri, bu kapsamda davalıların ... ada ... parsele ... ada ... parselin eklenerek ... ada, ... parselin oluşturulmasının bu kapsamda yapılıp yapılmadığı değerlendirilerek, oluşacak sonuca göre bir karar vermekten ibarettir.
 
 ## Kayseri BAM 6. HD 2026/585 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198917200)
 
 Davalı Kooperatif vekili cevap dilekçesinden özetle;
 Davacının kooperatife olan borçlarını ödememesi nedeniyle 08/09/2014 tarihli yönetim kurulu kararıyla üyelikten çıkarıldığını, ihraç kararının 12/09/2014 tarihli ihtarname ile davacıya bildirildiğini, kooperatif ortaklığının gerektirdiği temel şartlardan biri olan ödemelerin zamanında yapılması yükümlülüğü davacı tarafından ihlal edildiğini, kooperatif yönetim kurulunun 64 sayılı ve 11/11/20122 tarihli kararı ile kooperatif ana sözleşmesinin değişen 14,61,62,63 maddelerine ve diğer maddeleri ile genel kurul kararları doğrultusunda kooperatifçe yapılıp üyelere teslim edilmiş ve yapımı devam eden bloklar il yapımı planlanan inşaatlara göre konutların ortalama ve kesin maliyet bedellerinin kooperatif genel durumu, yüklenici ile yapılan sulh sözleşmesi ve diğer ilgili hususlar dikkate alınarak hesaplanması için komisyon kurulmasına karar verildiğini ve buna bağlı olarak konut maliyet hesap komisyonu raporu doğrultusunda konut kesin maliyet borçları hesaplanmış buna ilişkin borç tutarı da davacı üyeye ihtarname ile bildirildiğini, 22/06/2013 tarihli olağan genel kurul toplantısında, konut kesin maliyet komisyonu raporuna göre bakiye konut maliyet borcunu ödeyen üyelerin ve ödeyecek
@@ -150,6 +156,8 @@ Kooperatifi (arsa sahibi) ve davalı ...Kooperatifleri Birliği aleyhine, paylar
 
 ## İstanbul BAM 17. HD 2026/450 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1204378600)
+
 Davalı kooperatif vekili cevap dilekçesinde; davacılar tarafından açılan mahkemenin 2016/55 Esas sırasında kayıtlı, 22/12/2015 tarihli olağan genel kurul toplantısında alınan 3, 4, 5 ve 6 nolu kararların iptaline yönelik davanın, sonucu eldeki davayı etkileyeceğinden bekletici mesele yapılması gerektiğini, davacıların iddiasının, dava dışı ...
 
 …
@@ -169,6 +177,8 @@ Yapılan açıklamalar uyarınca, davalı kooperatif tarafından davalı şahıs
 
 ## İstanbul BAM 45. HD 2026/218 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194520600)
+
 Davalı vekili cevap dilekçesi ile;
 Müvekkilinin 350 civarında üyesinin mevcut olduğunu, açık kapı ilkesi gereği kooperatife üye olma koşullarını taşıyan herkesin üye olabildiğini, özel bir işletme olmadığını tüm kat maliklerinin haklarını koruyan setinin bakım onarım gibi ihtiyaçlarını karşılayan sitede malik olan üyelerin kurduğu bir kooperatif olduğunu, İstanbul 18 Asliye Hukuk Mahkemesi'nin 2013/340 Esas 2015/14 Karar sayılı ilamı ile bu durumun açıkça bildirildiğini, davacı tarafından emsal olarak gösterilen mahkeme kararının hatalı olduğunu, davaya konu olayda ancak iptal edilebilirlik söz konusu olduğunu, sunun için yasal başvuru süresinin bir ay olduğunu, davaya konu genel kurul kararının üst organ olan genel kurul tarafından alındığını, davaya konu gayrimenkulün sitenin mescidi olarak kullanılmakta olup tüm kat maliklerinin ortak alanı olduğunu, alınan kararla bazı gayrimenkullerin devredildiği davalı kooperatifin her ne kadar şekil yönünden tek bir tüzel kişilik olarak görülse de davacı kooperatifin vergisel ve lehe diğer kolaylaştırıcı nedenlerle tüm üyelerinin menfaatine uygun amaçlı kurulduğunu belirterek haksız ve dayanaksız davanın reddine, yargılama giderleri ile vekalet ücretinin davacıya
 yükletilmesine karar verilmesini talep etmiştir.
@@ -183,6 +193,8 @@ Davalı kooperatifin Türkiye Ticaret Sicili Gazetesi'nin 28 Şubat 2008 tarih v
 Davacı vekilinin istinaf başvurusunun birleşen dosyalar yönünden 6100 sayılı HMK'nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Sakarya BAM 7. HD 2025/1949 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179050400)
 
 İlk derece mahkemesince 30/06/2025 tarihli ara karar ile; " ... Davacı vekilinin ihtiyati tedbir talebinin reddine ...
 

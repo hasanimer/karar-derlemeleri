@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2019/1310 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/486493300)
+
 Davacı ... vekili, evlilik birliği içinde davalı adına alınan taşınmaz ve ev eşyaları bulunduğunu açıklayarak, fazlaya dair hakları saklı kalmak kaydıyla değerlerinin tespiti ile yarısının tahsilini talep etmiş, dava değeri 30.000,00 TL olarak bildirilmiştir.
 
 Davalı .. vekili, davanın reddini savunmuştur.
@@ -38,6 +40,8 @@ SONUÇ: Yukarıda (2-a) ve (2-b) nolu bentte gösterilen nedenlerle davalı veki
 
 ## Yargıtay 2. HD 2019/931 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/484398600)
+
 Davalı-karşı davacı erkeğin maddi tazminat talebi evlilik devam ederken edinilen kooperatif hissesinin tasfiyesiyle, işbu kooperatif hissesinin 1/2 payına isabet ettiği iddia olunan 170.000 TL katılma alacağının tahsiline ilişkin olup, Türk Medeni Kanunu’nun 174/1. maddesinde düzenlenen boşanmanın eki niteliğindeki maddi tazminata ilişkin değildir. Bu talepler boşanmanın fer'i niteliğinde olmadığından ayrıca nispi harca tabidir. Dava açılırken yatırılmış olan başvuru harcı, dava dilekçesindeki bu talepleri de kapsar. Öyleyse davalı-karşı davalı erkeğe gösterdiği değer üzerinden nispi peşin harç noksanlığını tamamlaması için Harçlar Kanunu’nun 30. maddesinde gösterilen usul çerçevesinde süre tanınması, bu talep yönünden peşin karar ve ilam harcının tamamlanması halinde mal rejiminin tasfiyesiyle ilgili talep bakımından boşanma hükmünün kesinleşmesi gerektiği nazara alınarak tefrik kararı verilerek, hasıl olacak sonuca göre hüküm kurulması gerekirken, açıklanan doğrultuda işlem yapılmadan kesin hüküm oluşturacak şekilde “Ret” hükmü kurulması doğru bulunmamış ve bozmayı gerektirmiştir.
 
 SONUÇ: Temyiz olunan hükmün yukarıda 2. ve 3. bentlerde gösterilen BOZULMASINA
@@ -45,6 +49,8 @@ SONUÇ: Temyiz olunan hükmün yukarıda 2. ve 3. bentlerde gösterilen BOZULMAS
 …
 
 ## Yargıtay 23. HD 2019/799 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/495531300)
 
 Davacı, ....... de aralarında bulunduğu bir kısım davalılar aleyhine kooperatif ortaklık kaydının iptali, tescil, olmadığı takdirde bedelin iadesi davası açtığını, bu davanın yapılan yargılaması sırasında kooperatif vekili tarafından kooperatif tüzel kişiliğinin sonlandığının açıklanması sebebiyle mahkeme tarafından kendisine kooperatifin ihyası davası açmak için süre verildiğini ileri sürerek kooperatifin ihyasına karar verilmesini talep ve dava etmiştir.
 
@@ -55,6 +61,8 @@ Davalı ..., ticaret sicil memurluğunun bir kamu kuruluşu olduğunu, kooperati
 Yargıtay ilamında belirtilen gerektirici sebeplere ve özellikle kooperatif tasfiye memurunun istifa hakkı olması ve mahkemece her zaman tasfiye memurununun değişitirilebilmesinin mümkün olmasına göre, HUMK'nın 440. maddesinde sayılan hallerden hiçbirisine uymayan karar düzeltme isteminin reddi gerekmiştir.
 
 ## Yargıtay 8. HD 2018/14691 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/430495000)
 
 Dava itirazın kaldırılması ve tahliye istemine ilişkindir.
 
@@ -67,6 +75,8 @@ TTK'ya göre sermayesini asgari tutarlara çıkarmayan şirketlerin; ticaret sic
 SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen Geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366. maddesi uyarınca kararın BOZULMASINA …
 
 ## Yargıtay 8. HD 2018/12662 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/423885000)
 
 Davalı ... vekili, davanın reddini savunmuştur.
 
@@ -81,6 +91,8 @@ SONUÇ: Temyiz edilen hükmün yukarda gösterilen sebeplerle 6100 sayılı HMK'
 
 ## Yargıtay 12. HD 2018/11773 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/463485700)
+
 Somut olayda; borçluya çıkartılan ödeme emrinin tebliğ edilemeden bila tebliğ dönmesi üzerine, alacaklının talebi üzerine ticaret sicil müdürlüğünden borçlu kooperatifin adresinin sorulduğu, ticaret sicil müdürlüğünden gönderilen yazıda belirtilen adresin aynı adres olduğu ve ödeme emrinin kooperatifin ticaret sicil müdürlüğünde kayıtlı adresine bu kez TK'nun 35. maddesine göre tebliğ edildiği görülmektedir. 6102 sayılı TTK'nin 536. ve devamı maddeleri gereğince, tasfiye kurulu kooperatifin organıdır ve tebligatın, tasfiye halindeki kooperatifin merkezine yapılması gerekir. Tasfiye halinde kooperatifin ticaret sicilinde kayıtlı adresine, Tebligat Kanunu'nun 35. maddesine göre tebligat yapılmasında yasaya uymayan bir yön yoktur.
 
 …
@@ -88,6 +100,8 @@ Somut olayda; borçluya çıkartılan ödeme emrinin tebliğ edilemeden bila teb
 SONUÇ: Alacaklının temyiz itirazlarının kabulü ile, yukarıda yazılı nedenlerle 5311 sayılı Kanun ile değişik İİK'nin 364/2. maddesinin göndermesiyle uygulanması gereken 6100 sayılı HMK'nin 373/1. maddesi uyarınca, ... Bölge Adliye Mahkemesi 12. Hukuk Dairesinin 03/10/2017 tarihli ve 2017/1531 E. 2017/2163 K. sayılı istinaf başvurusunun esastan reddine ilişkin kararının KALDIRILMASINA ve ... 11. İcra Hukuk Mahkemesinin 02/02/2017 tarih ve 2016/274 E.-2017/112 K. sayılı kararının (BOZULMASINA)
 
 ## Yargıtay 8. HD 2018/9671 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/417307700)
 
 Davacı ... vekili, evlilik birliği içinde davalı adına edinilen 4 adet taşınmaz ve iki adet araç bulunduğunu izah ederek bu malvarlığının değerinin bilirkişi marifetiyle tespit edilmesini ve yarı bedellerinin faiziyle davalıdan tahsilini talep etmiş harca esas değer 15.000.00 TL olarak bildirilmiştir. Mahkeme tarafından verilen süre içinde sundukları 03.03.2011 tarihli dilekçe ile 54 parsel sayılı taşınmaz yönünden davalının 01.01.2002 tarihinden sonra elde ettiği kira gelirinin, diğer 3 adet taşınmaz ve kamyonetin edinilmiş mal olarak kabulü ile fazlaya ilişkin hakları saklı tutarak 15.000.00 TL'nin tahsili olarak talep açıklanmıştır. 28.01.2011 tarihli harcını yatırmak suretiyle sundukları dilekçede bilirkişi raporu doğrultusunda taşınmazların keşif tarihi itibariyle belirlenen toplam değerinin yarısı olan 118.52,73 TL olarak talep miktarını arttırmıştır.
 
@@ -107,6 +121,8 @@ SONUÇ: Temyiz olunan kararın yukarıda (2) nolu bentte gösterilen nedenlerle 
 
 ## Yargıtay 17. HD 2018/8405 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/490058700)
+
 Davacı vekili; davalı kooperatifin üyesi iken hakkında haksız olarak üyelikten ihraç kararı verildiğini, bu ihraç üzerine ... 9 Asliye Ticaret mahkemesi Hakimliğinin 2003/506 esas sayılı kararı ile üyeliğin tespiti için dava açıldığını ve davanın Yargıtay incelemesinden geçerek 09/03/2006 tarihinde üyeliğin tespitine karar verildiğini ve kararın kesinleştiğini, bunun üzerine ...
 
 …
@@ -125,9 +141,13 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle hükmün BOZULMASINA �
 
 ## Yargıtay 21. HD 2018/1781 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/414146700)
+
 Gerekçeli karar, davalı kooperatifin tasfiye memurlarının kimlik ve adres bilgileri tespit edilerek yöntemince tebliğ edilmesi, temyiz süresi geçtikten ve gerektiğinde Hukuk Usulü Muhakemeleri Kanununun 432. (HMK 366.) maddesindeki prosedür işletildikten sonra gönderilmek üzere, …
 
 ## Yargıtay 23. HD 2018/212 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405298500)
 
 Davacı vekili, müvekkilinin davalı kooperatif üyesi olduğunu, alacağın kaynağının kooperatif genel kurulu kararları uyarınca ödenmesi gereken aidatlar olduğunu, 28.08.2010 tarihli genel kurul kararı ile kooperatifin tasfiyesi kararı alındığını, bu kararın tescil ve ilan edildiğini, 25.06.2011 tarihli genel kurulda yeniden tasfiye kararı alındığını, bu kararın da tescil ve ilan edildiğini, 28.08.2010 tarihli genel kurulunda oluşturulan tasfiye bilançosu uyarınca 25.06.2011 tarihli genel kurula kadar doğmuş borçların ödendiği için talep edilemeyeceğini, istenilen borçlarda talep edilen faiz oranlarının fahiş olduğunu ve iptalinin gerektiğini ileri sürerek, davalının icra takibinin iptal edilmesine, takip talebinde yazılı borcun olmadığının tespit edilmesine, alacağın %50 oranında tazminata hükmedilmesine, icra takibinin yargılama sonuna kadar durdurulmasına, karar verilmesini talep ve dava etmiştir.
 
@@ -142,6 +162,8 @@ Tasfiyeye girmiş kooperatif, tasfiye edilinceye kadar, tasfiye amacına yöneli
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, diğer temyiz itirazlarının kabulü ile hükmün, davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2018/71 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/405144800)
 
 Davacı vekili, davacı kooperatifin tasfiye halinde olduğunu, dava dışı konut tahsis edilmeyen ortağın açtığı tazminat davası nedeniyle ödenmesi gereken borcun temini için ortaklara tasfiye memuru kararıyla ödeme yükümü getirildiğini, davalı ortağın payına düşen ödemeyi yapmadığını ileri sürerek, 3.216,59 TL'nin yasal faiziyle davalıdan tahsilini talep ve dava etmiştir.
 
@@ -159,6 +181,8 @@ SONUÇ: Yukarıda (1) no'lu bentte açıklanan nedenlerle davacı vekilinin diğ
 
 ## Yargıtay 8. HD 2017/9809 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/354961600)
+
 Davacı ... vekili, boşanma dava dilekçesi ile birlikte evlilik birliği içerisinde el işi yaparak, bahçe ve sera işlerinde çalışarak elde ettiği gelirle alınmasına katkıda bulunduğu davalı erkek adına kayıtlı malvarlığı yönünden mal rejiminin tasfiyesini talep etmiştir. Mahkeme tarafından dava konusu mallar ve değerlerini bildirmesi için verilen süre içerinde 16.12.2009 tarihli harcını yatırmak suretiyle sundukları dilekçe ile davalı adına kayıtlı 1 adet ev, 2 adet kooperatif hissesi, bir adet arsa ve bir adet araç yönünden fazlaya ilişkin hakları saklı kalmak kaydıyla 100.000,00 TL alacağın tahsilini talep etmiştir.
 
 Davalı ... vekili, davacının ev hanımı olduğu ve malvarlığının edinilmesinde hiçbir katkısının bulunmadığını ileri sürerek davanın reddini savunmuştur.
@@ -175,9 +199,13 @@ SONUÇ: Temyiz olunan kararın yukarıda (2-a) ve (2-b) nolu bentte gösterilen 
 
 ## Yargıtay 14. HD 2017/7394 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/369008900)
+
 Davalı ... Kooperatifinin tasfiye aşamasında olduğu, mahkemece dava dilekçesi tebligatlarının adı geçen davalının tasfiye memurlarına yapıldığı ancak gerekçeli karar tebligatlarının doğrudan davalı ... Kooperatifine yapıldığı, yapılan gerekçeli karar tebligatlarının iade gelmesi üzerine mahkemece Tebligat Kanunu'nun 35. maddesine göre tebliğ yapıldığı, gerekçeli kararın davalı ... Kooperatifine usulsüz olarak tebliğ edildiği anlaşıldığından, gerekçeli kararın 7201 sayılı Tebligat Kanunu ve Tebligat Kanunun Uygulanmasına Dair Yönetmelik hükümlerine göre usulüne uygun olarak davalının tasfiye memurları adına tebliği ile, yasal temyiz süresinin beklenilmesinden sonra temyiz incelemesi yapılmak üzere Dairemize gönderilmesi için dosyanın MAHALLİNE İADESİNE, 10.10.2017 tarihinde oybirliği ile karar verildi.
 
 ## Yargıtay 20. HD 2017/5933 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/353315800)
 
 Dava, kooperatifin tasfiye kurulu üyeleri tarafından eski tasfiye kurulu başkanı ve yöneticisi olan davalı aleyhine açılmış maddi ve manevi tazminat istemine ilişkindir.
 
@@ -186,6 +214,8 @@ Dava, kooperatifin tasfiye kurulu üyeleri tarafından eski tasfiye kurulu başk
 Somut olayda, tarafların kooperatif üyesi bulundukları, davacıların halen bu kooperatifin tasfiye kurulu başkan ve üyeleri bulunduğu, davalının da aynı kooperatifin eski yönetin kurulu başkanı ve tasfiye kurulu başkanı olduğu, tasfiye kurulu başkan ve üyeleri bulunan davacılar hakkında davalı tarafından aleyhlerine tazminat davası açıldığı, bu dava nedeniyle de davacıların kişilik haklarına saldırıda bulunduğunu belirterek kooperatifin tasfiye kurulu üyeleri tarafından eski tasfiye kurulu başkanı ve yöneticisi olan davalıdan maddi ve manevi tazminat tahsilini talep etmiş olup, davacının kooperatif ortaklığına dayanmış olması nedeniyle uyuşmazlık kooperatifler hukukuna göre çözümlenecektir. Kooperatifler Kanununun 99. maddesine göre de bu davalar ticari dava niteliğindedir. Buna göre uyuşmazlığın, asliye ticaret mahkemesinde görülüp sonuçlandırılması gerekmektedir.
 
 ## Yargıtay 23. HD 2017/2157 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/367865700)
 
 Davacılar, 24.07.2010 tarihli genel kurulun, anasözleşmenin 33. maddesine göre yeterli nisap sağlanmadan toplanıp karar alındığı gerekçesiyle tescil edilmediğini, kooperatifin tasfiye halinde olması nedeniyle nisabı aranmayacağını ileri sürerek, Ticaret Sicil Memurluğu’nun tescil talebinin reddine ilişkin kararın iptali ile tescil taleplerinin kabulüne karar verilmesini talep ve dava etmişlerdir.
 
@@ -208,9 +238,13 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı kooperatif temsilcilerinin kar
 
 ## Yargıtay 12. HD 2016/11834 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/226811000)
+
 Ödeme emrinin, tasfiye halinde olduğu anlaşılan borçlu kooperatifin tasfiye memuruna çıkartılması gerekirken, anılan kooperatifin tüzel kişiliğine gönderildiğinin anlaşılmasına, tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, temyiz olunan kararda yazılı gerekçelere göre tarafların yerinde bulunmayan temyiz itirazlarının reddiyle usul ve kanuna uygun mahkeme kararının İİK'nun 366. ve HUMK'nun 438.
 
 ## Yargıtay 8. HD 2016/10954 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/231342300)
 
 Davacı ... vekili, evlilik birliği içerisinde davalı adına 2 nolu bağımsız bölümün edinildiğini, tarafların ilk açılan boşanma davasının ayrılık kararı ile neticelenmesine müteakip ayrı yaşadıkları dönemde davalının taşınmazı üçüncü şahsa sattığı, davacı tarafça açılan tapu iptal ve tescil davasının taraflar arasında evlilik birliğinin devam etmesi nedeniyle reddedildiği, ayrılık süresinden sonra açılan ve kabulle neticelenen dava sonrası tarafların resmen boşandığını açıklayarak fazlaya ilişkin haklarını saklı tutmak suretiyle taşınmazın değerinin yarısının katkı payı olarak ve taşınmazla ilgili 5 yıllık ecrimisil bedeli olmak üzere toplamda 25.000,00 TL'nin faiziyle davalıdan tahsilini talep etmiştir.
 
@@ -231,6 +265,8 @@ Mahkemece, tasfiyeye konu kooperatif hissesinin 30.07.2006 tarihinde davalı tar
 SONUÇ: Temyiz olunan kararın yukarıda (2) nolu bentte gösterilen nedenlerle davacı vekilinin yazılı temyiz itirazları yerinde görüldüğünden kabulü ile hükmün 6100 sayılı HMK'nun Geçici 3. maddesi yollaması ile HUMK’nun 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 11. HD 2016/5612 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/216914000)
 
 Davacı, kendisinin de ortağı olduğu ... Orman Ürünleri San. ve Tic. Ltd.
 

@@ -28,6 +28,8 @@ Noterliğinin 16.08.2019 ve 25.09.2019 tarihlerinde birinci ve ikinci ihtarnamel
 
 ## İzmir BAM 11. HD 2023/809 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/897818100)
+
 Mahkemece kooperatif kayıt ve belgeleri üzerinde kooperatif mevzuatı konusunda uzman bilirkişiye dosyanın tevdi edilerek yapılan bilirkişi incelemesi sonucunda bilirkişi raporunun alındığı, davacı tarafın itirazları üzerine bilirkişiden yeniden ek rapor alındığı, işbu rapor ve ek rapor hükme esas alınmak suretiyle davanın yukarıda belirtildiği şekilde davalılar ..., ..., ..., ... ve ... yönünden kabulüne, davalı kooperatif ve diğer şahıslar yönünden ise reddine karar verilmiştir.
 
 …
@@ -41,6 +43,8 @@ tasfiye işlemlerini sağlıklı olarak yürütmediklerinden kaynaklandığında
 Davalılar vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2023/480 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/881150500)
 
 Davacılar vekili dava dilekçesinde özetle; davalı kooperatifin ortağı olarak, 14/02/2016 tarihinde yapılan genel kurul toplantısına katılıp, gündemin 4, 5, 6, 7, 8 ve 9. maddelerinde alınan kararlarda olumsuz oy kullandıklarını, davalı kooperatif tarafından, ... İlçesi ... Ada ...
 
@@ -65,6 +69,8 @@ Kooperatifi'nin tüzel kişiliği üzerine satın alınması, satın alınmada h
 Maddesinde kabul edilen esaslara göre aidatlarını ve arsa sahiplerine olan borçlarını sonradan gecikme ile ödeyen ortakların arsa sahipleri üzerinden kooperatif tüzel kişiliği üzerine alınan bağımsız bölümleri hak sahibi olan ortaklarının kooperatifin kuruluşundan bu yana tüm aidat borçlarını ve gecikme cezalarını arsa sahiplerine ödenecek olan tüm aidat borçlarını ve gecikme cezalarını, bu bağımsız bölüm için arsa sahipleri üzerinden kooperatif üzerine alınırken yapılan tüm tapu ipotek masrafları, ferdileşme masraflarını, yapılmış ise icra ve mahkeme masrafları ve tüm avukatlık ücretleri ile birlikte gündemin 5. Maddesinde kabul edilen arsa sahipleri ile varılan anlaşma protokolündeki sürelerde ödemeleri halinde dairelerin kendilerine ferdileşme suretiyle verilmesi konusunda yönetim kuruluna yetki verilmesinin 1'e karşılık 37 oyla kabul edildiği, Kooperatifler Yasasının 45 ve Ana Sözleşmenin 33. Maddesinde belirtilen karar nisabının sağlandığı, iptali istenilen 8.
 
 ## İstanbul BAM 45. HD 2023/187 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/879255600)
 
 Dava, kooperatif aidat borcunun tahsili amacıyla başlatılan takibe vaki itirazın iptali istemine ilişkindir.
 
@@ -92,6 +98,8 @@ Tüm bu açıklamalardan sonra; davalının davacının kooperatife 20.600,00 TL
 
 ## İstanbul BAM 17. HD 2022/1494 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839910800)
+
 AŞ ile yaptığı arsa payı karşılığı inşaat sözleşmesi, genel kurulda oylanarak 18 ret oyuna karşılık 100 kabul oyu ile kabul edilmiş olup bu durumda genel kurulun, yönetim kurulunun kararını ve yapmış olduğu sözleşmeyi benimsediğinin kabulü gerekir. Yine söz konusu sözleşme kapsamında paylaşımın hangi oran üzerinden yapılacağı, paylaşım şeklinin nasıl olacağı, kooperatife bırakılacak bağımsız bölümlerin sayısı ve niteliği, kooperatifin faaliyetleri için mevcut arsalara ihtiyacı olup olmadığı ve inşaatın yapımına ilişkin diğer hususlar bakımından da genel kurul tarafından karar verilmesi gerektiğinden sözleşmenin genel kurulda oylanarak kabul edilmesiyle sözleşme içeriğinde belirlenen bu hususların da genel kurul tarafından benimsendiği kabul edilmelidir.
 Yönetim kurulu tarafından, genel kurulca kararlaştırılması gereken sözleşme metninin yazılı olarak divan heyetine sunulduğu ve haziruna okunarak oylatılmasının istendiği ve divan başkanı tarafından sözleşmenin ana hatlarıyla genel kurulda okunduğu anlaşılmış olup ayrıca bu maddenin görüşülmesine geçmeden önce görüşülen 6 ve 8 nolu gündem maddelerinin ayrıntılı muhalefet şerhlerinde, arsa payı karşılığı inşaat sözleşmesindeki paylaşım oranı, kooperatife düşecek bağımsız bölümler, belirtilen yözölçümü ve süreç bakımından ileri sürülen hususların ortakların menfaatine olmayacağı belirtildiğine göre ortakların, sözleşmeden tamamiyle haberdar olmadığı söylenemez. Diğer taraftan 17/06/2014 tarihinde yapılan genel kurulda yönetim kuruluna verilen arsa payı karşılığı inşaat sözleşmesi yapma yetkisine ilişkin madde ile ilgili Bakırköy 2. Asliye Ticaret Mahkemesinin 2014/1005 Esas sayılı dosyasında yargılama süreci devam ederken bu şekilde karar alınamayacağı belirtilmiş ise de 17/06/2014 tarihli genel kurulda yönetim kuruluna ... Gayrımenkul Mermercilik Turizm İnş. Tic. Ltd.
 Şti. ile kat karşılığı inşaat sözleşmesi yapma yetkisi verilmesine rağmen yönetim kurulunun 18/08/2014 tarihli kararı ile, farklı bir yüklenici olan ... Turz. İnş. Gayr. Yatırım Tic.
@@ -100,6 +108,8 @@ AŞ ile sözleşme yapması sebebiyle artık ortada önceki genel kurul kararın
 1163 sayılı kanununun 42/7 maddesinde belirtildiği üzere, imalat ve inşaat işlerinin yaptırılma yöntemini belirleme, genel kurulun devir ve terk edemeyeceği yetkileri arasında sayıldığından somut olayda, genel kurulun kendi yetkisinde olan, madde kapsamında belirtilen iş ve işlemler konusunda yönetim kuruluna yetki vermesine engel bir durum bulunmadığı gibi bu yönde karar alınmayarak yönetim kuruluna yetki verilmemesi yapılan iş ve işlemlerin geçerliliğini etkileyeceğinden yönetim kuruluna yetki verilmesi yapılan işlemlerin sıhhati açısından aynı zamanda bir gerekliliktir. Zaten genel kurulun 9 nolu gündem maddesi ile yönetim kurulunun yüklenici firma ile ile yaptığı sözleşmeyi kabul eden genel kurulun bu madde içeriğinde belirtilen işler bakımından yönetim kuruluna yetki vermesi de doğal olarak karşılanması gereken bir durumdur. Genel kurulda yapılan oylama sonucunda gerekli nisaplar sağlanarak kabul edilen 10 nolu gündem maddesi ile alınan karara karşı istinaf başvurusu yerinde değildir.
 
 ## İstanbul BAM 45. HD 2022/822 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785251400)
 
 Dava, kooperatif aidat borçlarının tahsili amacıyla başlatılan icra takibine vaki itirazın iptali davasıdır.
 
@@ -114,6 +124,8 @@ O halde mahkemece, davacı kooperatifin 25/03/2013 tarihli Genel Kurulda ortakla
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davalıların istinaf başvurularının KABULÜ ile Bakırköy 4. Asliye Ticaret Mahkemesi'nin 2017/590 E. 2018/1183 K. Sayılı 13/12/2018 tarihli kararının 6100 sayılı HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2022/662 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785388200)
 
 Davacılar vekili dava dilekçesinde özetle; davalı kooperatifin 05.09.2012 tarihli genel kurul toplantısının usulsüz olarak yapıldığını, usulsüz olarak kayıt edilen 21 üyenin katılımıyla toplanıldığını, bu kişilerin, toplantıda karar sayısının sağlanmaya çalışılması amacı ile üye yapıldığını, toplantının başında bu 21 kişinin katılımına itiraz edildiğini, bilançonun gerçekleri yansıtmadığını, huzur haklarının 4 yıllık belirlenmesinin doğru olmadığını, üyelerden birinin alacağının bilançoda yer almadığını söylemesine rağmen bu hususta karar alındığını, 7. madde ile yeni üye alınmasının kararlaştırılmasının amaca aykırı olduğunu, çünkü herkesin tapularını aldığını, 8.maddede kooperatif arsalarının satılmasına karar verildiğini, bir taşınmazın da satıldığını, tasfiyeden dönülmesi kararının mevcut duruma uygun olmadığını ileri sürerek tüm kararların iptali ile kararların tedbiren durdurulmasını talep ve dava etmiştir.
 

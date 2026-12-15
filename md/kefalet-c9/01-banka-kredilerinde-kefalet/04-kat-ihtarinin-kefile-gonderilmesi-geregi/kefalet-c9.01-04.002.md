@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2014/16892 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101961800)
+
 Mahkemece, iddia ve dosya kapsamına göre, ihtarnamenin asıl borçlu ve müteselsil kefillere tebliğ edilmediği, B.K'nın 586/1.maddesinde düzenlenen “Kefil, müteselsil kefil sıfatıyla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girmeyi kabul etmişse alacaklı, borçluyu takip etmeden veya taşınmaz rehnini paraya çevirmeden kefili takip edebilir. Ancak, bunun için borçlunun ifada gecikmesi ve ihtarın sonuçsuz kalması veya açıkça ödeme güçsüzlüğü içinde olması gerekir.” hükmü nazara alındığında ihtarın sonuçsuz kalması koşulunun gerçekleşmediği, borçlunun açıkça ödeme güçsüzlüğü içerisinde olduğuna dair de delil ve belge eklenmediği gerekçesiyle; müteselsil kefiller İ..
 
 …
@@ -33,6 +35,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle ihtiyati haciz isteyen vekilinin temyi
 
 ## Yargıtay 11. HD 2014/1231 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102010700)
+
 Mahkemece, usulüne uygun ihtarname tebliği gerçekleşmediği, bu durumda kefil olan borçlulara başvuru koşulları oluşmadığı gerekçesiyle, talebin reddine karar verilmiştir.
 
 …
@@ -42,6 +46,8 @@ Somut olayda, borçluya ve müteselsil kefillere kat ihtarına ilişkin tebligat
 SONUÇ: Yukarıda açıklanan nedenlerle ihtiyati haciz isteyen (alacaklı) vekilinin temyiz itirazının kabulü ile kararın ihtiyati haciz isteyen (alacaklı) yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2014/272 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101880300)
 
 Mahkemece, dosya kapsamına göre; talepte bulunanın ihtiyati haciz kararında müteselsil borçlu ve kefil olduğunun sehven belirtilmediği anlaşılmış ise de, kararın başlık kısmında ihtiyati haciz kararı verilen borçlular arasında itiraz edenin de bulunduğu, alacaklı banka tarafından 06/03/2013 tarihinde sözleşmede tanınan hak uyarınca hesabın kat edilerek borçlu ve müteselsil borçlu ve kefillere ihtarname gönderildiği, borcun muaccel hale gelebilmesi için kredi hesabının kat edilmesinin yeterli olduğu, ihtarnamenin borçlu veya kefile tebliğinin zorunlu olmadığı, müteselsil kefil olarak sözleşmenin imzalanmadığına dair iddiaların ihtiyati hacize itirazda ileri sürülemeyeceği, bu yönlü esasa ilişkin itirazların alacaklı bankanın açacağı dava veya takipte ileri sürebileceği gerekçesiyle, ihtiyati haciz kararına itirazın reddine karar verilmiştir.
 
@@ -55,6 +61,8 @@ Yukarıda anlatılanların ışığında somut olaya dönüldüğünde, ihtiyati
 SONUÇ: Yukarıda (1) ve (2) numaralı bentte açıklanan nedenlerle, ihtiyati haciz kararına itiraz eden vekilinin itirazlarının kabulü ile kararın ihtiyati haciz kararına itiraz eden yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2013/21731 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695350400)
 
 Davacı vekili, müvekkili bankanın ... Tuz Pazarı Şubesi ile davalılardan ... Makine Met. San.
 
@@ -72,6 +80,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 11. HD 2013/20112 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/633894400)
+
 Mahkemece, talep ve tüm dosya kapsamı uyarınca müteselsil kefile müracaat için borçlunun ifada gecikmesi ve asıl borçluya gönderilen ihtarın sonuçsuz kalmış olması şartlarının birlikte gerçekleşmesi gerektiği, 6098 sayılı TBK'nın 586 maddesi gereğince ihtara rağmen ifada geciken borçlunun borcu ödemediğini veya açıkça ödeme güçsüzlüğü içinde olduğunu, alacaklının ispat etmesi gerektiği, TBK 586. Maddesi gereğince usulüne uygun olarak aleyhine ihtiyati haciz istenen müteselsil kefile başvurma koşullarının oluşmadığı gerekçesiyle ihtiyati haciz talebinin reddine karar verilmiştir.
 
 …
@@ -83,6 +93,8 @@ Alacaklı banka tarafından hesap kat edilerek borçlu ve kefillere ihtarname g�
 SONUÇ: Yukarıda açıklanan nedenlerle alacaklı vekilinin temyiz itirazının kabulüyle kararın alacaklı banka yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2013/8364 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/557829900)
 
 Davacı vekili, genel kredi sözleşmesinden kaynaklanan alacağın tahsili için girişilen icra takibine davalılar tarafından haksız olarak itiraz edildiğini ileri sürerek itirazın iptali ile takibin devamına, % 40 icra inkar tazminatının tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -96,6 +108,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 11. HD 2013/4906 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/453397300)
+
 Mahkemece, dosya kapsamına göre, ihtiyati haciz isteyen banka ile borçlu ...San. ve Tic. Ltd.
 
 …
@@ -106,6 +120,8 @@ Bu suretle, somut olayda, İcra İflas Kanunu'nun 257. maddesinde düzenlenen ih
 SONUÇ: Yukarıda açıklanan nedenlerle ihtiyati haciz isteyen vekilinin temyiz itirazlarının kabulüyle hükmün ihtiyati haciz isteyen yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2011/1200 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/808602400)
 
 Mahkemece yapılan yargılama sonunda, davacı ... bankasına devredilen Toprakbank A.Ş.ile dava dışı borçlu şirket arasında imzalanan kredi sözleşmesinde davalının kefil sıfatı ile imzasının bulunduğu, davacı tarafından kredi borcunun ödenmesi ve (3) adet teminat mektubunun bedellerinin depo edilmesi için davalıya ihtarname keşide edildiği ve davalının 7.9.2006 tarihinde temerrüde düştüğü, teminat mektupları bedelinin risk gerçekleştiği için depo edilmesi gerektiği nedeni ile davanın kısmen kabulü ile davacı yararına tazminata karar verilmiş, hüküm davalı tarafından temyiz edilmiştir.
 

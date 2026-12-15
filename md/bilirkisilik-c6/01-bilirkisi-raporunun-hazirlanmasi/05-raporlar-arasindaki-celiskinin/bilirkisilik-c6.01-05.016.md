@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 1. HD 2014/8978 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84384000)
+
 Dava, ecrimisil isteğine ilişkindir.
 
 Mahkemece, dava konusu 1545 ada, 1 parsel nolu taşınmaz ile ilgili davanın atiye bırakılmasın nedeniyle bu parsele ilişkin karar verilmesine yer olmadığına; 1545 ada, 2 nolu taşınmazda 29/01/2008 kamulaştırma tarihinden öncesi davalıya ait 1/2 hisseye isabet eden alan için talep ile bağlı kalınarak 150.000TL ecrimisil bedelini 10.000 TL'si için dava tarihiden, 140.000 TL'si için ıslah tarihinden itibaren işleyecek yasal faizi ile davalıdan tahsil edilerek davacıya verilmesine karar verilmiştir.
@@ -36,6 +38,8 @@ Davalı Belediye vekilinin temyiz itirazları yerindedir. Kabulü ile hükmün a
 
 ## Yargıtay 7. HD 2014/8926 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98220200)
+
 Dava haksız fiilden kaynaklanan maddi tazminat istemine ilişkindir.
 
 …
@@ -47,6 +51,8 @@ Hal böyle olunca; mahkemece az yukarıda açıklanan maddi ve hukuki olgular di
 O halde, dosya bu yönden de yeniden bilirkişi heyetine verilerek hesaplama yaptırılması, hesaplanacak bu bedelin önceki raporda hesaplanan davacı zararından indirilmesi, daha sonra toplanan ve toplanacak tüm deliller birlikte değerlendirilerek sonucuna göre bir hüküm verilmesi gerekirken, eksik araştırma ve soruşturma ile yazılı şekilde hüküm kurulması isabetsiz olduğu gibi, kabule göre de; davanın eski HMUK ve Ticaret Kanunu yürürlükte iken açıldığı ve tarafların tacir olduğu da gözetilerek işbölümü ilişkisi içerisinde davaya önceki haliyle Ticaret Mahkemesi Sıfatıyla devam edilmesi gerekirken bu yöndeki ara karardan dönülerek yargılamanın genel mahkeme sıfatıyla sonuçlandırılması dahi isabetsiz, davalıların temyiz itirazları bu nedenlerle yerinde görüldüğünden kabulü ile; hükmün (2) numaralı bentte açıklanan nedenlerle davalı taraf yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2014/7690 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101814700)
 
 Davacı vekili, davalı A.. U..'ın hem müvekkili şirketin ortağı ve müdürü, hem de davalı şirketin ortağı olduğunu, müvekkili adına tescilli "G." ibareli markanın anılan davalı tarafından diğer davalı şirkete lisans sözleşmesi ile 3 yıllığına devredildiğini, bu sözleşmeyi müvekkili şirketten habersiz olarak ve ortaklar kurulu kararı olmaksızın imzaladığını, oysa böyle bir işlem için TTK 443/2 md gereğince ortaklar kurulu kararının gerektiğini, lisans sözleşmesinde belirlenmiş olan 3.000 TL'nin göstermelik bir rakam olduğunu, bu bedelin dahi şirket hesabına yatırılmadığını, davalı A.. U..' ın müvekkili şirkete karşı olan özen ve sadakat yükümlülüğüne aykırı hareket ettiğini, dolayısıyla söz konusu lisans sözleşmesinin geçersiz bulunduğunu, davalıların bu eylemleri nedeniyle müvekkilinin zarara uğradığını ileri sürerek, davalı A..
 
@@ -67,6 +73,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalılar vekilin
 
 ## Yargıtay 1. HD 2014/6871 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84107800)
+
 Dava, çaplı taşınmaza el atmanın önlemesi, yıkım veya temliken tescil isteklerine ilişkindir.
 
 …
@@ -79,11 +87,15 @@ Dahili davalı ve bir kısım davalıların bu yönlere ilişkin temyiz itirazla
 
 ## Yargıtay 3. CD 2014/6800 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/93651700)
+
 Orman idaresinin 22.06.2011 tarihli yazısında suça konu yerde henüz orman kadastrosunun yapılmadığının belirtildiği, fen bilirkişisi tarafından hazırlanan raporda da orman kadastrosunun yapılmadığının bildirildiği, ancak orman bilirkişisi raporunda orman kadastrosunun yapıldığını belirtilmesine göre orman ve fen bilirkişilerinin raporları arasındaki çelişkinin giderilmesi ve sonucuna göre bir hüküm kurulması gerekirken eksik inceleme ile karar verilmesi, …
 
 Bozmayı gerektirmiş, sanığın temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebepten 5320 sayılı Yasanın 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 1. HD 2014/5978 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/84230900)
 
 Dava, çaplı taşınmaza elatmanın önlenmesi, yıkım ve tazminat isteklerine ilişkindir.
 
@@ -101,11 +113,15 @@ Davacının temyiz itirazları yerindedir. Kabulü ile hükmün açıklanan nede
 
 ## Yargıtay 3. CD 2014/5264 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/93475100)
+
 Mahallinde yapılan keşif sonucu düzenlenen orman yüksek mühendisi bilirkişinin raporunda, dava konusu yerin kesinleşmiş orman kadastro haritasına göre orman kadastro sınırları içinde kaldığının, arazi kadastrosunun da geçip yerin orman olarak bırakıldığının bildirilmesine karşılık kadastro bilirkişinin raporunda, dava konusu yerin 118 ada 43 parsel nolu taşınmaz içinde kalıp parselin mera, yaylak ve kışlak kütüğünün 66. sayfasının 7. sırasında mera olarak kayıtlı bulunduğunun bildirilmek suretiyle bilirkişi raporları arasında çelişki oluşturulmasına göre mahallinde zabıt mümziilerinin yer gösterimi suretiyle konusunda uzman harita mühendisi ve orman mühendislerinden oluşturulacak bir bilirkişi heyeti vasıtasıyla yeniden keşif yapılıp orman ve arazi kadastro tutanaklarının, mera kaydına ilişkin belgelerin mahallinde uygulanıp orman ve arazi kadastrolarının kesinleşme tarihleri de tespit edilip dava konusu yerin vasfının şüpheye yer vermeyecek şekilde belirlenmesinden, bilirkişi raporları arasındaki çelişkilerin giderilmesinden sonra sanığın hukuki durumunun tayini gerektiğinin gözetilmeden eksik inceleme ve araştırma ile yazılı şekilde karar verilmesi, …
 
 Bozmayı gerektirmiş katılan idare vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1.maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321.maddesi uyarınca istem gibi BOZULMASINA …
 
 ## Yargıtay 6. HD 2014/5263 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/97364400)
 
 Dava, kira bedelinin tespiti istemine ilişkindir.
 
@@ -123,6 +139,8 @@ SONUÇ:Yukarıda (2) No'lu bentte açıklanan nedenlerle davacılar vekilinin te
 
 ## Yargıtay 11. HD 2014/4555 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101754700)
+
 Davacı vekili, müvekkili şirkete bina yangın mali sorumluluk poliçesi ile dava dışı .. Oyuncak Hediyelik Gıda Teks. Turz.
 
 …
@@ -139,6 +157,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenle davacı vekilinin temyiz i
 
 ## Yargıtay 17. HD 2014/4190 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106484400)
+
 Davacı vekili, müvekkilinin sevk ve idaresindeki motosiklete, davalıların trafik sigortacısı, işleteni ve sürücüsü olduğu aracın 27.11.2008 tarihinde tam kusurlu olarak çarpması sonucunda müvekkilinin yaralandığını, davacının burun, göz üstü ve kaş bölgesinde sabit iz kaldığını ileri sürerek, şimdilik 550,00 TL maddi, 20.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek faizi ile birlikte davalılardan tahsiline karar verilmesini talep ve dava etmiş, ıslah dilekçesiyle maddi tazminat talebini 50.969,55 TL’ye yükseltmiştir.
 
 Davalılar Latif ve L.. Y.. vekili, müvekkili sürücü Latif’in kazada tamamen kusurlu olmadığını savunarak davanın reddini istemiştir.
@@ -153,6 +173,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle hükmün davalıla
 
 ## Yargıtay 12. CD 2014/4110 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/288775900)
+
 Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin kovuşturma sonuçlarına uygun olarak oluşan kanaat ve takdirine incelenen dosya kapsamına göre sanık ... müdafinin, sanığın kendisine tevdi edilen işi usulüne uygun yaptığına ancak kazanın kullanıcı hatası nedeniyle patladığına, bilirkişi raporları arasındaki çelişkilerin giderilmediğine, kusura, cezada indirim yapılması gerektiğine, ertelemeye ve hapis cezasının adli para cezasına çevrilmesinin kanuna aykırı olduğuna; katılanlar vekilinin bir nedene dayanmayan ve yerinde görülmeyen temyiz itirazlarının reddiyle; sanıklar ..., ..., ..., ..., ..., ... ve ... hakkındaki beraat hükümleri ile sanık ...
 
 …
@@ -160,6 +182,8 @@ Yapılan yargılamaya toplanıp karar yerinde gösterilen delillere mahkemenin k
 Kanuna aykırı olup, sanıklar ..., ... ve ... müdafileri ile sanık ... ve katılanlar vekillerinin temyiz itirazları bu itibarla yerinde görüldüğünden, sanıklar ... ..., ..., ..., ... ve ... hakkındaki hükümlerin bu sebeplerden dolayı 5320 sayılı Kanunun 8. maddesi uyarınca halen uygulanmakta olan 1412 sayılı CMUK'un 321. maddesi gereğince, sanık ... hakkındaki beraat hükmü yönünden isteme aykırı olarak; sanıklar ..., ..., ... ve ... hakkında mahkûmiyet hükümleri yönünden isteme uygun olarak BOZULMASINA …
 
 ## Yargıtay 4. HD 2014/2999 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94627700)
 
 Dava, kurum zararının ödetilmesi istemine ilişkindir.
 
@@ -180,6 +204,8 @@ SONUÇ : Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/1923 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/107139200)
+
 Davalı banka,davanın reddini istemiştir.
 
 Mahkemece benimsenen bilirkişi raporu doğrultusunda; davacının davalı bankaya borçlu olmadığının tespiti ile 5.400,32 TL. fazla ödemenin davalıdan istdirdadına karar verilmiş, hüküm davalı banka tarafından temyiz edilmiştir.
@@ -191,6 +217,8 @@ Bilirkişi raporları arasındaki çelişki giderilmeden itiraza uğramış hük
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün temyiz eden davalı banka yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2014/1381 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/87829200)
 
 Davalı, davanın reddini savunmuştur.
 
@@ -208,12 +236,16 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 3. CD 2014/1078 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/93134500)
+
 Mahallinde yapılan keşif sonucu düzenlenen fen bilirkişi raporunda, dava konusu yerin kesinleşmiş arazi ve orman kadastrolarına göre orman sınırları içinde kaldığının; orman mühendisi bilirkişinin raporunda ise orman sayılan alanda kaldığının bildirilmesinden sonra Orman Kadastro Komisyonu Koordinatörlüğünün inceleme raporuna göre orman sayılmayan yerlerden olduğunun belirtilerek çelişki yaratılmasına ;
 155 ve 156 nolu OSN.’larının orman kadastro tutanakları ile uyumlu olduklarının komisyonca tespit edildiğinin belirtilip ayrıca zemine uygulanmadıklarının anlaşılmasına göre suça konu yere ait arazi ve orman kadastro tutanakları ile eklerinin ilgili yerlerden celbedilip mahallinde zabıt mümziilerinin yer gösterimi suretiyle konusunda uzman 3 kişilik orman mühendisi ve harita tekniğinden anlayan harita mühendisi bilirkişi heyeti vasıtasıyla yeniden keşif yapılarak kadastro tutanakları ve eklerinin zemine tatbik edilerek dava konusu yerin orman sayılan yerlerden olup olmadığının tereddüte yer vermeyecek şekilde tespit edilip bilirkişi raporları arasındaki çelişkilerin de giderilmesinden sonra sanığın hukuki durumunun tayini gerektiğinin gözetilmeden eksik inceleme ile yazılı şekilde hüküm tesisi, …
 
 Bozmayı gerektirmiş katılan idare vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1. maddesi ile yürürlükte bulunan 1412 sayılı CMUK'un 321. maddesi uyarınca istem gibi BOZULMASINA …
 
 ## Yargıtay 3. CD 2013/44193 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/244572100)
 
 Mahallinde yapılan keşif sonucu düzenlenen fen bilirkişi raporunda, dava konusu yerin sanık adına kayıtlı 601 parsel nolu taşınmazın kuzeydoğusunda yer alıp kadastro paftasında taşlık ve çalılık olarak tescil harici bırakılan alanda kaldığını; orman mühendisi bilirkişinin raporunda da sahada 3402 sayılı Kanuna göre arazi kadastrosu ve orman kadastrosu yapılmayıp yerin 1956 tarihli memleket haritasında maki, çalılık olarak belirlenen alanda, amenejman haritasında da bozuk diğer yapraklılar rümuzlu alanda kaldığının bildirilmesine karşılık eğim durumu, toprakta orman bitki örtüsü artığı bulunmaması, tüm yönlerden maki çalılık ve daha fazla da yabani zeytin oluşturan komşuları bulunması nedeniyle 6831 sayılı Kanunun 1. maddesinin 2. fıkrası “J” bendine göre makiliklerin toprak muhafaza karakteri taşımaması durumunda orman sayılmayan yerlerden sayıldığını, bu nedenle dava konusu yerin orman sayılmayan yerlerden olduğunu belirterek çelişki oluşturulmasına ; maddede “ funda veya makilerle örtülü orman ve toprak muhafaza karakteri taşımayan yerlerin orman sayılmayacağının düzenlenip bir yerin bu madde uyarınca orman sayılmayan yerlerden olduğunun belirlenebilmesi için makilik ve orman
 sahalarının birleştiği yerlerde orman sınırlarının tespitine ilişkin Yönetmeliğin 6-9. maddelerinde öngörülen hususların araştırılması gerekmesine göre mahallinde konusunda uzman orman mühendisleri ve harita tekniğinden anlayan harita mühendisi bilirkişilerden oluşturulacak bir heyet vasıtasıyla ve zabıt mümziinin yer gösterimi suretiyle yeniden keşif yapılıp en eski tarihli memleket ve amenejman haritaları ile hava fotoğraflarının da mahalline tatbik edilip dava konusu yerin orman sayılan yerlerden olup olmadığı, toprak muhafaza karakteri taşıyıp taşımadığı, toprağın yapısı, civar bitki örtüsü ve diğer teknik özellikleri de irdelenip üzerindeki orman bitki örtüsü tahrip edilse bile temeldeki asıl niteliği itibariyle orman sayılan yerlerden olup olmadığı, geçmiş zaman içinde ormandan kazanılıp kazanılmadığı, orman bitki örtüsü tahrip edilmiş olsa bile salt toprağının dahi 6831 sayılı …
@@ -224,6 +256,8 @@ Bozmayı gerektirmiş katılan idare vekilinin temyiz itirazları bu itibarla ye
 
 ## Yargıtay 12. HD 2013/34585 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/55132400)
+
 İstanbul 6. İcra Hukuk Mahkemesi'nin 2008/1552 E. sayılı dosyasında yapılan yargılamada, mahkemece yaptırılan bilirkişi incelemesi sonucunda, adli tıp ve grafoloji uzmanınca düzenlenen 09.11.2009 tarihli bilirkişi raporunda, çekteki imzanın borçlunun eli mahsulü olduğunun bildirildiği, rapora itiraz üzerine alınan Adli Tıp Kurumu Fizik İhtisas Dairesi'nin 30.11.2010 tarihli mütalaasında ise, çekteki imzanın borçlunun eli ürünü olmadığının rapor edildiği, mahkemece Adli Tıp Kurumu Fizik İhtisas Dairesi'nin 30.11.2010 tarihli raporuna itibar edilerek itirazın kabulü ile borçlu yönünden icranın durdurulmasına karar verildiği, İstanbul 6. İcra Hukuk Mahkemesi'nin 04.02.2011 tarih 2008/1552 E., 2011/136 K. sayılı imzaya itirazın kabulüne dair kararının Dairemizin 20.02.2012 tarih 2011/18615 E., 2012/4686 K. sayılı kararı ile “Adli Tıp Kurumu Fizik İhtisas Dairesi'nin imza incelemesinde son mercii olarak kabulü mümkün bulunmayıp, raporun anılan kurumdan alınmış ve heyetçe düzenlenmiş olması yerleşik Yargıtay içtihatlarına göre ona üstünlük sağlamayacağından bu rapora itibar edilerek sonuca gidilemez...
 O halde mahkemece, borçlunun delil listesinde bildirdiği kurumlardan usulüne uygun olarak borçlunun imza örneklerinin bulunduğu belge asılları da getirtilerek, raporlar arasındaki çelişkinin giderilmesi için yeniden ve ehil bilirkişilerden oluşacak bir kuruldan mütalaa alınıp sonucuna göre karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde hüküm tesisi isabetsizdir” gerekçesiyle bozulduğu anlaşılmaktadır.
 
@@ -232,6 +266,8 @@ O halde mahkemece, borçlunun delil listesinde bildirdiği kurumlardan usulüne 
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 7. CD 2013/23407 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1067937000)
 
 Raporu hükme esas alınan bilirkişi ...'nin kimliğinin tespitine ve yemininin yaptırılmasına ilişkin tutanağın düzenlenmemesi suretiyle 5271 sayılı CMK.nun 64.maddesine aykırı davranılması, …
 
@@ -243,6 +279,8 @@ Yasaya aykırı olup, katılan vekilinin temyiz itirazları bu itibarla yerinde 
 
 ## Yargıtay 12. HD 2013/22224 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/53097200)
+
 Bu durumda takip dayanağı iki adet çek bakımından, raporlar arasında çelişki oluştuğundan; bu çelişki giderilmeden, Adli Tıp Kurumu raporuna itibar edilerek sonuca gidilmesi doğru değildir. Her iki rapor da adli makamlarca istem üzerine alındığından raporların birinin diğerine üstünlüğü kabul edilemez. Zira, Adli Tıp Kurumu Fizik İhtisas Dairesi’nin, imza incelemesinde son merci olarak kabulü hususunda yasal bir düzenleme bulunmamaktadır(Hukuk Genel Kurulu’nun 07.10.2009 tarih ve 2009/12-282 sayılı kararı).
 
 O halde, mahkemece raporlar arasındaki çelişkinin giderilmesi için yeniden ve ehil bilirkişilerden oluşacak bir kuruldan mütalaa alınıp sonucuna göre bir karar verilmesi gerekirken, eksik inceleme ile yazılı şekilde sonuca gidilmesi isabetsizdir.
@@ -251,6 +289,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme karar�
 
 ## Yargıtay 12. CD 2013/21163 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975645400)
+
 Trafik Kazası Tespit Tutanağında çarpma noktasının bölünmüş, 7.2 metre genişlikteki yolun, Ankara yönüne giden sol şeridi üzerinde, sola 1 metre mesafede işaretlenmesi, sanığın sevk ve idaresindeki hurdaya ayrılmış kamyonun arkası ile ...' ün sevk ve idaresindeki aracın ön kısmının hasarlı olduğunun ve ...'ün sanığa ait kamyona arkadan çarpması nedeniyle asli kusurlu olduğu belirtilmesi, bu tutanağının duruşmada dinlenilen tutanak mümzii... tarafından doğrulanması, sanığın savunmasında kendi kamyonuna ...'ün otomobili ile arkadan çarptığını belirtmesi, ... ile yakınları olduğu anlaşılan mağdurların, sanığın aracıyla sollama esnasında ......ün aracına, arka kısmı ile çarptığını beyan ettiklerinin anlaşılması, kazaya karışan araçların niteliği ve hasar durumları ve dosya içerisinde bulunan bilirkişi raporlarının araçların hasar durumları gözetilerek düzenlenmiş olduğu ve sanık müdafii tarafından temyiz aşamasında dosyaya sunulan Asliye Hukuk Mahkemesine sunulmak üzere düzenlenmiş 15.07.2013 tarihli bilirkişi raporunda sanığın kusurunun bulnmadığının bildirilmesi de nazara alındığında, sanığın kusuru yönünden maddi gerçeğin hiç bir kuşkuya yer vermeyecek biçimde ortaya çıkarılıp,
 olayın etraflıca aydınlatılması bakımından Karayolları yada Teknik Üniversitelerin ilgili bölümlerinde bulunan uzmanlardan oluşturulacak bilirkişi kurulundan rapor alınarak Trafik Kazası Tespit Tutanağı ve bilirkişi raporları arasındaki çelişkinin giderilmesinden sonra sanığın hukuki durumunun tayin ve takdiri gerekirken, eksik araştırma ile yazılı şekilde hüküm kurulması, …
 
@@ -258,12 +298,16 @@ Kanuna aykırı olup, sanığın temyiz itirazları yerinde görüldüğünden, 
 
 ## Yargıtay 3. CD 2013/20306 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/945084500)
+
 Mahallinde yapılan keşif sonucu düzenlenen fen bilirkişi raporunda, dava konusu yerin mülkiyeti Hazineye ait 487 ada 1 nolu parsel sınırları içinde kaldığının, bu parselin rapor ekindeki krokiye göre orman olduğunun, 5831 sayılı Kanuna göre 2010 yılında yapılan 2/B çalışmasında orman sınırlarında düzeltme yapıldığının, kesinleşen bu orman paftasına göre yerin 2/B parseli sınırları içinde kaldığının; orman mühendisi bilirkişinin raporunda da 5831 sayılı kanun uygulaması sırasında orman sınırlarında yapılan düzeltmeler sonrası kesinleşen orman tahdit haritasına göre dava konusu yerin orman sınırları içinde kalmayıp 1988 yılında yapılan 2/B uygulamalarında Hazine adına orman sınırları dışına çıkarılan parselde kaldığının belirtilerek çelişki yaratılmasına, sanık hakkında 2010 yılında yapılan 2/B çalışmasından önceki tarihte 24/07/2009 tarihinde suç tutanağı düzenlenmiş bulunmasına göre suç tarihi itibariyle dava konusu yerin orman sayılan yerlerden olup olmadığı hususunda yeminleri verdirilerek bilirkişilerden ek rapor alınması, gerekirse mahallinde orman mühendisleri ve harita mühendisinden oluşturulacak bir bilirkişi heyeti vasıtasıyla zabıt mümziilerinin yer gösterimi suretiyle
 yeniden keşif yapılması ile bilirkişi raporları arasındaki çelişkilerin giderilmesinden sonra sanığın hukuki durumunun tayini gerektiğinin gözetilmemesi, …
 
 Bozmayı gerektirmiş, katılan idare vekilinin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı 5320 sayılı Kanunun 8/1 maddesi ile yürürlükte bulunan 1412 sayılı CMUK’un 321.maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 12. HD 2013/19545 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52837200)
 
 Mahkemece yaptırılan inceleme sonucunda Jandarma Genel Komutanlığı Kriminal Laboratuvarından alınan 08.10.2012 tarihli raporda imzanın borçlunun eli ürünü olduğu bildirilmiştir. Takibe konu senetle ilgili İstanbul 7.
 

@@ -42,6 +42,8 @@ Davacı tarafından, 6292 sayılı Kanun'dan gelen hakkına ilişkin muhtelif ta
 
 ## Danıştay 8. D. 2024/416 E., 2025/9899 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203374600)
+
 İlk Derece Mahkemesi kararının özeti:... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; İstanbul ili, Üsküdar ilçesi, ...
 
 …
@@ -53,6 +55,8 @@ Davacı tarafından, 6292 sayılı Kanun'dan gelen hakkına ilişkin muhtelif ta
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin... tarih ve E:... K... sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2024/3108 E., 2025/7669 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192378200)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen... tarih ve E:..., K:... sayılı kararda; İstanbul ili, Sultanbeyli ilçesi, ...
 
@@ -67,6 +71,8 @@ Hukuk Dairesi'nin...tarih ve E:..., K:... sayılı kararı ile tapu kaydının d
 
 ## Danıştay 8. D. 2023/3424 E., 2025/6718 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182952800)
+
 Dosyasının incelenmesinden, kadastro çalışmaları sırasında dava konusu İzmir ili, Menderes ilçesi, ... mahallesinde bulunan ve tapunun ... ada, ... sayılı parseline kayıtlı taşınmazın kök parseli olan ... sayılı parselin, ... tarihli tapulama suretiyle davacının murisi ... adına tescil edildiği, taşınmazın 1949 yılında 3116 sayılı Kanun'a göre yapılan orman sınırlandırmasında ... Madendağı Ormanları adı altında ... parsel numarasıyla ve orman vasfıyla 53.783.500,00 m² yüzölçümle 27/03/1956 tarihinde Hazine adına tescil edilen taşınmazın sınırları içerisinde olduğu, dava konusu yerin hatalı ve yanlış değerlendirme sonucunda ... adına tespit edilmiş olduğundan bahisle ... parsel numarasıyla ... adına kayıtlı olan taşınmazın tapu kaydının iptali ile Hazine adına tesciline karar verilmesi yönünde Maliye Hazinesi tarafından dava açıldığı, ... Asliye Hukuk Mahkemesinin ... günlü ve E:..., K:... sayılı kararıyla;
 1949 yılında tahdidi yapılan ve kesinleşen Akkaya-Tekke-Madendağı Ormanı içerisinde bulunan ... numaralı taşınmaz içerisinde kaldığı, evveliyatının orman olduğu gerekçesiyle ... sayılı parselin tapu kaydının iptal edilerek Hazine adına tesciline karar verildiği ve taşınmazın 29/12/1995 tarihinde Hazine adına tescil edildiği, 01/07/2010 tarihinde, 3402 sayılı Kanun'un Ek 4. maddesi uyarınca 32.892,14 m² yüzölçümlü tarla vasfıyla kullanıcısının davacı olarak ve 6831 sayılı Kanun'un 2/B maddesi uyarınca Hazine adına orman dışına çıkarıldığı beyanıyla ... ada, ... parsel, ... ada, ... ve ... parsel, ... ada, ... parsel, ... ada, ... parsel numarasını aldığı, davacı tarafından ... ada, ... parsel sayılı taşınmazın 6292 sayılı Kanun uyarınca bedelsiz olarak devri istemiyle yapılan ... tarih ve ... sayılı başvurunun ... tarih ve ... sayılı işlemle reddi üzerine açılan davanın, ... İdare Mahkemesince verilen ... tarih ve E:.., K:... sayılı kararıyla reddine karar verilmesi ve diğer mirasçı ... adına kayıtlı parseller yönünden Anayasa Mahkemesi'nin hak ihlali kararı sonucu yeniden yargılama yapılarak ...
 İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla işlemin iptaline karar verilmesi üzerine yargılamanın yenilenmesi ve dava konusu işlemin iptali istemiyle bakılmakta olan davanın açıldığı anlaşılmaktadır.
@@ -76,6 +82,8 @@ Dosyasının incelenmesinden, kadastro çalışmaları sırasında dava konusu �
 Açıklanan nedenlerle; ... İdare Mahkemesinin temyize konu kararının bozulmasına …
 
 ## Danıştay 8. D. 2020/7308 E., 2024/5175 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114683600)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -89,6 +97,8 @@ Açıklanan nedenlerle; ... İdare Mahkemesinin temyize konu kararının bozulma
 
 ## Danıştay 10. D. 2023/1341 E., 2024/4951 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130344800)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; uyuşmazlık konusu işlemin, Hazineye ait tarım arazilerinin 6292 sayılı Kanun kapsamında satışına ilişkin illerden gelen yazılara ayrıntılı olarak cevap verilmesi amacıyla hazırlanan bir yazı olduğu, diğer bir ifadeyle bilgilendirme ve görüş yazısı niteliğinde bir işlem olduğu, bu haliyle dava konusu işlemin kesin ve yürütülebilir nitelikte bir işlem olmadığı anlaşıldığından, bu işlemin belirtilen kısmının iptaline yönelik olarak açılan davanın esasını inceleme olanağı bulunmadığı gerekçesiyle davanın esası incelenmeksizin reddine karar verilmiştir.
 
 …
@@ -100,6 +110,8 @@ Bu itibarla, Hazineye ait tarım arazilerinin 6292 sayılı Kanun kapsamında sa
 Davanın esası incelenmeksizin reddine ilişkin ... İdare Mahkemesi kararına yönelik olarak yapılan istinaf başvurusunun reddi yolundaki temyize konu ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 6. D. 2020/10063 E., 2024/4789 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1107254600)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -117,6 +129,8 @@ Mahkeme kararına yönelik olarak yapılan istinaf başvurusunun kabulü ile an�
 
 ## Danıştay 4. D. 2024/627 E., 2024/2708 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1069923700)
+
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:…, K:
 
 … sayılı kararda; 6292 sayılı Kanun'un 12. maddesinin 3. fıkrasında, satış tarihi itibarıyla arazi toplulaştırması yapılacak yerlerin bu madde kapsamında hak sahiplerine satılamayacağının belirtildiği, uyuşmazlık konusu ... sayılı parselin bulunduğu Sultanhanı Beldesi'nde arazi toplulaştırması yapıldığı ve projenin kesinleştiği, taşınmazın mülga 4070 ve bunu ilga eden 6292 sayılı Kanunlar kapsamında satışı söz konusu olamayacağından, davacının taşınmazın 3083 sayılı Kanun kapsamı dışına çıkarılarak tekrar Hazine adına olan tapu konumunun sağlanmasına yönelik talebinin zımnen reddi yolundaki dava konusu işlemde hukuka aykırılık bulunmadığı sonucuna varılmıştır.
@@ -130,6 +144,8 @@ Karar veren Danıştay Dördüncü Dairesince, davalı Devlet Su İşleri Genel 
 Temyize konu … Bölge İdare Mahkemesi ... İdare Dava Dairesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 4. D. 2023/10751 E., 2024/2199 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061528800)
 
 İlk Derece Mahkemesi kararının özeti: Danıştay bozma kararı üzerine verilen İdare Mahkemesinin temyize konu kararıyla; davacının mülkiyeti Hazine'ye ait olan dava konusu taşınmazın 75 dekarını 4070 sayılı Kanun yürürlükteyken müdahil ...'ten çok önce yaptığı 2005 tarihli başvuru ile satın almak istediği ve devamında 6292 sayılı Kanun'a intikal eden başvurusunun, 4070 sayılı Kanun ve devamında 6292 sayılı Kanun'a intikal eden mevzuat çerçevesinde reddedilmesini mümkün kılan herhangi bir bilgi belgenin de dosyaya sunulmadığı, davacının hak sahibi olduğu, bununla birlikte; mülkiyeti Hazine'ye ait olan dava konusu taşınmazın 3083 sayılı Kanun kapsamında müdahil ...'e tahsis edilmesine dair işlem …
 İdare Mahkemesinin … tarih ve E:…, K:… sayılı davanın reddi kararı üzerine tesis edilmiş ise de; bahse konu kararın bozulması üzerine verilen … tarih ve E: …, K:… sayılı karar ile işlemin iptaline karar verildiği ve Mahkeme kararı üzerine herhangi bir işlem tesis edilmediği; davalı idare tarafından 3083 sayılı Kanun kapsamında müdahil …'e daha önce yapılan tahsis işleminin kaldırılarak dava konusu … parsel sayılı taşınmazın 3083 sayılı Kanun kapsamından çıkarılarak rezerv alanı olarak ayrıldığı ve müdahil ...'e … parsel sayılı taşınmaz yerine ... parsel sayılı taşınmazın tahsisin planlandığı fakat hala sözleşme imzalamaya gelmediği, süresi içerisinde sözleşme imzalamaya gelmemesi halinde hak sahipliğinin iptal edileceğinin bildirilmesine dair işleme karşı müdahil … tarafından …
@@ -148,10 +164,14 @@ Temyize konu … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararın
 
 ## Danıştay 10. D. 2019/8147 E., 2023/6904 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044327400)
+
 Ayrıca, 26/04/2012 tarihli ve 28275 sayılı Resmi Gazete'de yayımlanan 6292 sayılı Orman Köylülerinin Kalkınmalarının Desteklenmesi ve Hazine Adına Orman Sınırları Dışına Çıkarılan Yerlerin Değerlendirilmesi ile Hazineye Ait Tarım Arazilerinin Satışı Hakkında Kanun'un, 28/04/2018 tarih ve 30405 sayılı Resmi Gazete'de yayımlanan 7139 sayılı Devlet Su İşleri Genel Müdürlüğünün Teşkilat ve Görevleri Hakkında Kanun ile Bazı Kanunlarda ve Gıda, Tarım ve Hayvancılık Bakanlığının Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararnamede Değişiklik Yapılmasına Dair Kanunun 54. maddesi ile yürürlükten kaldırılan 11. maddesinin 10. fıkrasında ise, "6831 sayılı Kanuna göre kesinleşmiş ve tapuya tescil edilmiş orman haritalarında düzeltmeyi gerektiren tutanak, pafta ve zemin uyumsuzluğunun tespiti hâlinde, orman işletme müdürlüğünce görevlendirilecek en az bir orman yüksek mühendisi ya da orman mühendisi ile kadastro müdürlüğünce görevlendirilecek kontrol mühendisi veya mühendisin iştirak ettirildiği, 3402 sayılı Kanunun 3 üncü maddesine göre oluşturulacak kadastro ekibince orman sınır nokta ve hatları orman kadastro tutanakları esas alınmak suretiyle zemine aplike edilir.
 Tespit edilen uyumsuzluk yukarıda oluşturulan kadastro ekibince teknik mevzuata uygun hale getirilir. Çalışma sonucunda bir zabıt düzenlenir ve bu zabıt ekip görevlileri ile orman ve kadastro mühendisleri tarafından birlikte imzalanır. Düzeltme işlemi 3402 sayılı Kanunun 11 inci maddesine göre yapılacak askı ilanı ile kesinleşir." hükmü yer almıştır.
 
 ## Danıştay 8. D. 2020/541 E., 2023/5421 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022529200)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -165,6 +185,8 @@ Tespit edilen uyumsuzluk yukarıda oluşturulan kadastro ekibince teknik mevzuat
 
 ## Danıştay 10. D. 2019/11638 E., 2023/4912 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037326300)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -177,6 +199,8 @@ Tespit edilen uyumsuzluk yukarıda oluşturulan kadastro ekibince teknik mevzuat
 
 ## Danıştay 8. D. 2021/56 E., 2023/3913 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016460300)
+
 Dosyada bulunan bilgi ve belgelerden taşınmazın 05.02.2001 tarihinde Hazine adına kayıtlı olup niteliğinin ise "orman" vasfında olduğu, … Kadastro Mahkemesi'nde Orman Genel Müdürlüğünce Maliye Hazinesine karşı açılan tespite itiraz davasında E:…
 K:… sayılı 19.09.2000 tarihli karar ile taşınmazın orman sınırı dışına çıkarılan yerlerden olduğu gerekçesiyle taşınmazın Hazine adına tapuya tesciline karar verildiği, bu karardan sonra anılan taşınmazın 24.05.2001 tarihinde hükmen "bahçe" niteliği ile Hazine adına tescil edildiği, Orman ve Su İşleri Bakanlığı müfettişlerince düzenlenen 10.11.2000 tarihli inceleme raporunda taşınmazın Orman Genel Müdürlüğü Ağaçlandırma ve Erozyon Kontrolü Genel Müdürlüğü'ne "orman" olarak tahsis edildiği, bu nedenle 6292 sayılı Kanuna istinaden satışa konu edilemeyecek Devlet ormanı parseli olduğunun belirtildiği, taşınmazın Milli Emlak Müdürlüğünden tahsisi alınmak suretiyle ağaçlandırılmış orman alanı olduğu ve orman tapusunun bulunduğu, yine İstanbul Valiliği Defterdarlık Tespit ve İmar Takip Koordinatörlüğü'nün 01.06.2009 tarihli Taşınmaz Tespit Tutanağında, taşınmazın mahallinde yapılan tespitte orman alanında kaldığının belirtildiği, Orman ve Su İşleri Bakanlığı'nca Milli Emlak Dairesi Başkanlığı'na hitaben yazılan 03.12.2013 tarihli yazıda, dava konusu parselin de aralarında yer aldığı 68 adet "orman" vasfındaki parselin satışa konu edilmemesinin istenildiği, Orman Genel Müdürlüğü
 tarafından Milli Emlak Dairesi Başkanlığı'na hitaben yazılan 02.05.2014 tarihli yazıda, Orman işletme şefliğince yapılan incelemede dava konusu parselin Hazine adına orman sınırı dışına çıkarılmışken Bakanlık müfettişlerinin düzenlediği rapor ile eylemli orman alanı olduğunun tespit edildiği, parsele ait tapu tahsis belgeleri sunularak, taşınmazın günümüz itibariyle 2/B alanı olmayıp Devlet ormanı olduğunun tespit edildiği, Çekmeköy Tapu Müdürlüğü'nün Defterdarlık Anadolu Yakası Milli Emlak Dairesi Başkanlığına hitaben yazılan … tarihli … sayılı yazıda dava konusu parselin orman niteliğinde tescil edildiği , Orman Kanunun 2/B maddesi uyarınca orman sınırı dışına çıkarılan taşınmaz niteliğinde olmadığının belirtildiği görülmüştür.
@@ -186,6 +210,8 @@ tarafından Milli Emlak Dairesi Başkanlığı'na hitaben yazılan 02.05.2014 ta
 Açıklanan nedenlerle; … İdare Mahkemesinin temyize konu kararının bozulmasına …
 
 ## Danıştay 6. D. 2021/348 E., 2023/3859 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991510600)
 
 İlk Derece Mahkemesi kararının özeti : ... İdare Mahkemesince verilen … tarih ve E:…, K:
 
@@ -201,9 +227,13 @@ Yukarıda özetlenen gerekçeyle davanın ehliyet yönünden reddine ilişkin Ma
 
 ## Danıştay 13. D. 2022/4466 E., 2023/3158 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023780200)
+
 Kira süresi sonunda yükümlülüklerini yerine getirdiği tespit edilen ve talepte bulunan kiracıların kira süresi uzatılabilir veya bu araziler sözleşme hükümleri çerçevesinde on yıllık kullanımı müteakip kiracılarına doğrudan satılabilir. Bu arazilerin satışında 26/04/2012 tarihi itibarıyla belediye ve mücavir alan sınırları içinde yer alan araziler için bu Kanun'un 4. maddesinin on ikinci fıkrası, bu tarih itibarıyla belediye ve mücavir alan sınırları dışında yer alan araziler için ise 6292 sayılı Kanun'un Hazine'ye ait tarım arazilerinin satışına ilişkin hükümleri kıyasen uygulanır.
 
 ## Danıştay 8. D. 2018/785 E., 2023/2575 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/998001300)
 
 Davalı iradenin Japon Merkez Bankası'nın desteğiyle yürüttüğü proje çerçevesinde gelir getirici ve refah arttırıcı faaliyetlerden yararlanacak köylülerin tespiti amacıyla seçim kriterleri ile Bölge Müdürlüklerinin talimatlandırıldığını, davacının dava dilekçesinde arıcılık eğitimi aldığını ve katılımcılara karşılıksız kredi verileceğini, davacının kazanılmış hakkının elinden alındığı iddialarının asılsız olduğunu, düzenlenen arıcılık eğitiminin yöre halkının bilinçlenmesi ve doğru üretim teknikleriyle en fazla faydayı elde etmelerinin hedeflendiğini, eğitime katılmanın arıcılık desteklenmesi kapsamında verilen hibeye hak kazanıldığı anlamına gelmediği savunulmuştur.
 
@@ -212,6 +242,8 @@ Davalı iradenin Japon Merkez Bankası'nın desteğiyle yürüttüğü proje çe
 6292 sayılı Orman Köylülerinin Kalkınmalarının Desteklenmesi ve Hazine Adına Orman Sınırları Dışına Çıkarılan Yerlerin Değerlendirilmesi İle Hazineye Ait Tarım Arazilerinin Satışı Hakkında Kanunun "Yeni orman alanlarının tesisi, Devlet ormanları içinde veya bitişiğinde bulunan köyler halkının desteklenmesi, gelirler, harcamalar ve muafiyetler " başlıklı 10. maddesinin 1. fıkrasında " Orman Genel Müdürlüğü, Devlet ormanları içinde ve bitişiğinde oturan köyler halkının geçim seviyesinin yükseltilmesi için gerekli tedbirleri alır. Bu maksatla sağlanacak işletme araç ve gereçleri ile gerekli diğer girdiler hibe veya kredi desteği yolu ile karşılanır..." düzenlemesi bulunmaktadır.
 
 ## Danıştay 13. D. 2019/2300 E., 2023/1443 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/956075300)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -225,6 +257,8 @@ Davanın yukarıda özetlenen gerekçeyle reddi yolundaki ... İdare Mahkemesi'n
 
 ## Danıştay 2. D. 2021/12930 E., 2023/1373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/970235800)
+
 İlk Derece Mahkemesi Kararının Özeti : ... İdare Mahkemesinin, Danıştay (Kapatılan) Onyedinci Dairesinin 09/06/2015 günlü, E:2015/2451, K:2015/2704 sayılı bozma kararına uyularak verilen temyize konu kararıyla; keşif ve bilirkişi incelemesi sonucu düzenlenen bilirkişi raporu doğrultusunda dava konusu ecrimisil ihbarnamesinin 11.830,10 TL'lik kısmı yönünden karar verilmesine yer olmadığına, 4.343,03-TL'ye ilişkin kısmı yönünden işlemin iptaline, 23.931,20-TL'ye yönelik kısmı yönünden ise davanın reddine karar verilmiştir.
 
 …
@@ -236,6 +270,8 @@ Bu itibarla, İdare Mahkemesince bilirkişilerden ek rapor alınmak suretiyle da
 2\. ... İdare Mahkemesince verilen … günlü, E:…, K:… sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanunu'nun temyize konu kararın verildiği tarih itibarıyla yürürlükte olan haliyle 49. maddesinin 1/b fıkrası uyarınca BOZULMASINA …
 
 ## Danıştay 2. D. 2021/13554 E., 2023/1109 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/993056500)
 
 İlk Derece Mahkemesi Kararının Özeti : Danıştay (Kapatılan) Onyedinci Dairesinin 09/06/2015 günlü, E:2015/1800, K:2015/2711 sayılı bozma kararına uyularak verilen ...
 
@@ -252,6 +288,8 @@ Davacılar tarafından; bozma kararında belirtilen dosyalarla müşterek keşif
 2\. ...İdare Mahkemesince verilen ...günlü, E:..., K:...sayılı kararın, 2577 sayılı İdari Yargılama Usulü Kanunu'nun temyize konu kararın verildiği tarih itibarıyla yürürlükte olan haliyle 49. maddesinin 1/b fıkrası uyarınca BOZULMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2022/1285 E., 2023/490 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999611800)
 
 6831 sayılı Orman Kanununun 2. maddesinin 1. fıkrasının B) bendi uyarınca orman sınırları dışına çıkartılan alanların 6292 sayılı Orman Köylülerinin Kalkınmalarının Desteklenmesi ve Hazine Adına Orman Sınırları Dışına Çıkarılan Yerlerin Değerlendirilmesi ile Hazineye Ait Tarım Arazilerinin Satışı Hakkında Kanunun yürürlüğe girdiği tarihten sonra imar planı ve buna uygun olarak parselasyon kapsamına alınmasının mümkün olduğu ve bu konuda kısıtlayıcı bir hükmün bulunmadığı, ancak 6831 sayılı Orman Kanununun 2. maddesinin 1. fıkrasının B) bendi uyarınca orman sınırları dışına çıkartılan alanlardan olan taşınmazın anılan Kanunun yürürlüğe girdiği tarihten önce orman köylülerine tahsis edilmek dışında bir amaca ayrılmasının mümkün olmadığı, nitekim Danıştay Altıncı Dairesinin 19/11/2012 tarih ve E:2009/13281, K:2012/6251 sayılı kararının da bu istikamette olduğu gerekçesi eklenmek suretiyle dava konusu işlemin iptali yolundaki ilk kararda ısrar edilmesine karar verilmiştir.
 

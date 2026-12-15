@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 11. HD 2025/1602 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185126800)
+
 Dava, kooperatifin eski ortağı olan davalılara davacı kooperatif tarafından tahsis edilen konut nedeniyle kullanım bedeli, genel gider bedeli ile diğer alacakların tahsili istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle haksız işgal tazminatının ve genel giderlere ilişkin talebin kısmen kabulüne, diğer tüm taleplerin ise reddine karar verilmiştir.
 
 …
@@ -37,6 +39,8 @@ yeterli görülmekle soyut nitelikteki iş bu istinaf istemi yönünden davacı 
 Davacı vekilinin ve davalılar vekilinin istinaf başvurularının Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2025/1163 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159413700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Somut uyuşmazlıkta; davacının ihyası istenilen şirket adına Büyükçekmece 2. Sulh Hukuk Mahkemesinin 2017/365 Esas sayılı dosyasındaki işlemlere münhasır olmak üzere huzurdaki davanın açıldığı, adı geçen şirketin 24/06/2014 tarihinde tasfiyeye girdiği ve tasfiye kararının 31/07/2014 tarihinde tescil edildiğinin 16/12/2014 tarihinde TTSG'de ilan edildiği, ancak Sicil Müdürlüğünce terkin işleminin yapıldığına dair kaydın bulunmadığı, ihya talebinin terkin işlemi yapılan şirketler yönünden uygulanabileceği..." gerekçesiyle, davanın reddine karar verilmiştir.
 
@@ -77,12 +81,16 @@ Bu hukuki açıklamalar ışığında, davacı asli talep olarak, Kooperatif His
 
 ## İstanbul BAM 15. HD 2025/919 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170753500)
+
 Anayasanın 141/3. maddesine göre mahkeme ihtiyati tedbir isteminin kabulü ile ihtiyati tedbir kararı vermesi veya istemin reddine karar vermesi hallerinde kararında hukuksal gerekçe göstermek zorundadır.Bu ilkeler ışığında somut olay incelendiğinde;Her ne kadar 22.02.2025 tarihli 2024/1916 Esas ve 2025/46 Karar sayılı ve 03.6.2025 tarihli 2025/636 Esas ve 2025/582 Karar sayılı kararlarımızda yükleniciye devredilen arsa paylarının avans mahiyetinde olduğundan ve ayrıca ihtiyati tedbir konusu yapılan bağımsız bölümler dava konusu oluşturduğundan bahisle karar verilmiş ise de, dava konusunun sözleşmeden dönme ya da sözleşmenin feshi ve tapu iptal taleplerini içermediği, sözleşmeye aykırılık nedeniyle açılan “tazminat” ve ayrıca “muvafakatten rücu kararının ortadan kaldırılmasına” yönelik dava olduğu, “rayiç değerin altında satışın engellenmesi” talepli dava açılmadığı, rayiç değerin altındaki satışın engellenmesinin sadece tedbir olarak dava dilekçesinde talep edildiği, bu nedenle konusu paraya ilişkin olan bu davada “daire satışının rayiç bedel altında olmaması” şeklinde bir tedbir kararı verilmesinin mümkün bulunmadığı, diğer yandan davalı vekilinin hakkında tedbir kararı verilen
 ... adet bağımsız bölümün 20’sinin dava tarihinden önce ferdileştirme işlemleri yapılan ve kooperatif ortakları adına tescil edilen bağımsız bölümler olduğuna ve dava dışı 3. kişilerin adlarına tescil edilen bu bağımsız bölümlere tedbir onamayacağına dair itirazı hakkında gerekçede olumlu ya da olumsuz bir değerlendirme yapılmadığı, şayet tapu kayıtlarında bu bağımsız bölümlerin dava tarihinden önce 3. kişiler adına tescili yapılmışsa davaya dahil olmayan bu kişilerin konutlarına hangi yasal nedenlerle tedbir konulduğunun karar yerinde tartışılmadığı anlaşılmakla istinaf talebinin kabulüne karar vermek gerektiği değerlendirilmiştir.Açıklanan nedenlerle, davalı vekilinin istinaf talebinin kabulü ile usul ve yasaya uygun bulunmayan yerel mahkeme kararının 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince kaldırılarak yukarıda açıklanan şekilde inceleme ve araştırma yapıldıktan sonra oluşacak uygun sonuç dairesinde bir karar verilmesi için dosyanın yerel mahkemesine gönderilmesine karar verilmesi gerekmiştir.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davalı vekilinin istinaf başvurusunun KABULÜNE, 2-İSTANBUL 1. ASLİYE TİCARET MAHKEMESİ'nin tarih, 2023/432 Esas, null/null Karar sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 7. HD 2025/870 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1134494900)
 
 İLK DERECE MAHKEMESİ KARARI: Bakırköy 3. Asliye Ticaret Mahkemesinin 2019/606 esas ve 2022/89 karar sayılı 31/01/2022 tarihli kararı ile; davacının davasının reddine karar verilmiştir.
 
@@ -99,6 +107,8 @@ Yapı Kooperatifi'nin kayıtlarının getirtilmediği, davaya konu parseldeki hi
 HÜKÜM:Gerekçesi yukarıda izah edildiği üzere: 1-Davacı vekili istinaf başvurusunun kabulü ile Bakırköy 3. Asliye Ticaret Mahkemesi'nin 31/01/2022 tarih, 2019/606 Esas-2022/89 Karar sayılı kararının 6100 Sayılı Hukuk Muhakemeleri Kanunu'nun 353/1-a/4.-6. Maddeleri gereğince KALDIRILMASINA …
 
 ## Kayseri BAM 6. HD 2025/847 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139459700)
 
 Davalı Kooperatif vekili cevap dilekçesinden özetle;
 Davacının kooperatife olan borçlarını ödememesi nedeniyle 08/09/2014 tarihli yönetim kurulu kararıyla üyelikten çıkarıldığını, ihraç kararının 12/09/2014 tarihli ihtarname ile davacıya bildirildiğini, kooperatif ortaklığının gerektirdiği temel şartlardan biri olan ödemelerin zamanında yapılması yükümlülüğü davacı tarafından ihlal edildiğini, kooperatif yönetim kurulunun 64 sayılı ve 11/11/20122 tarihli kararı ile kooperatif ana sözleşmesinin değişen 14,61,62,63 maddelerine ve diğer maddeleri ile genel kurul kararları doğrultusunda kooperatifçe yapılıp üyelere teslim edilmiş ve yapımı devam eden bloklar il yapımı planlanan inşaatlara göre konutların ortalama ve kesin maliyet bedellerinin kooperatif genel durumu, yüklenici ile yapılan sulh sözleşmesi ve diğer ilgili hususlar dikkate alınarak hesaplanması için komisyon kurulmasına karar verildiğini ve buna bağlı olarak konut maliyet hesap komisyonu raporu doğrultusunda konut kesin maliyet borçları hesaplanmış buna ilişkin borç tutarı da davacı üyeye ihtarname ile bildirildiğini, 22/06/2013 tarihli olağan genel kurul toplantısında, konut kesin maliyet komisyonu raporuna göre bakiye konut maliyet borcunu ödeyen üyelerin ve ödeyecek
@@ -119,6 +129,8 @@ KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 07/01/2025 tari
 
 ## İstanbul BAM 17. HD 2025/836 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152323000)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; yapılan işlemlerin öncesinde inşaat ve imar hususunun genel kurulda görüşüldüğü, imara aykırılıklarının giderilmesi ve imar mevzuatına uygun hale getirilmesinin kararlaştırıldığı, bu genel kurul kararlarının ferdileşmeye geçilmeden alındığı, kat mülkiyeti tesis edilmeden ve davacıya ait kat mülkiyeti tapudan verilmeden öncesinde bu işlemlerin yapıldığı, imara ilişkin düzenlemelerin davalının tasarrufu dışında İOSB ve Belediye tarafından imar işlemlerinde davalı kooperatifin herhangi bir kusurunun bulunmadığı, yapılan tüm işlemlerin imar mevzuatına uygun olarak yerine getirildiği, davacıya ait bağımsız bölüm tapusunun verilmesinden önceye ilişkin işlemler ile ilgili doğrudan bir zarar talebinde bulunmasının da mümkün olmadığı gerekçesi ile asıl ve birleşen davanın reddine karar verilmiştir.
 
 …
@@ -136,6 +148,8 @@ tarihli yazı cevabında imar uygulamasına sokulan parseller ve yeni oluşan pa
 
 ## İstanbul BAM 45. HD 2025/827 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159971700)
+
 Hukuk Dairesi'nin 14/06/2023 tarihli 2023/1590 E. 2023/2362 K. sayılı ilamında şu şekilde açıklanmıştır; "...Normal ödemesini yapıp konut sahibi olan üyelerle eşit miktarda ödemesi bulunduğu tespit edilen, diğer anlatımla eksik ödemesi bulunmadığı belirlenen, ancak kendisine konut tahsis ve teslimi yapılamayan ortağın, ödemesi eksik olmayan diğer üyelere verilen emsal bir konutun dava tarihi itibariyle rayiç değerini talep edebileceğinin, hiç ödemesi yok ise konut karşılığı tazminat talep hakkı olup, bu isteminin reddi gerektiğinin kabulü gerekir.
 Eksik ödemesi olan bir üyenin ise, konut karşılığı tazminat talep hakkı olup, alacağının hesaplanma şekli Dairemizin yerleşik uygulamalarında aşağıdaki gibi formüle edilmiştir:a-Önce ortaklara tahsis edilen konutun dava değeri itibariyle rayiç değeri hesaplanmalıdır.b-Davalı kooperatife normal ödentilerini gerçekleştiren bir ortağın ödemelerinin ödeme yaptıkları tarihler itibariyle toplam ödemeleri dava tarihine kadar (toptan eşya fiyat endeksi "..." artış ortalama rakamları esas alınarak) taşınarak güncel değeri bulunmalıdır.c-Bundan sonra yukarıda (a) maddesinde bulunan değerden (b) maddesinde bulunan değer çıkarılarak kooperatife normal ödeme yapan bir ortağın bu ödemelerine karşı ne miktarda yararlanma elde ettiği ortaya çıkarılmalıdır.d-Bunu takiben eksik ödeme yapan davacı ortağın ödentileri (b) maddesindeki ilkelere göre dava tarihine taşınarak eksik ödeme miktarı güncelleştirilmelidir. e-Bu hesaplamalardan sonra normal ödentilerini gerçekleştiren bir ortağın yukarıda (b) maddesinde bulunan ödemelerinin güncel değerinin karşılığı yine yukarıda (c) maddesinde bulunan bir yararlanmayı sağladığına göre davacının (d) maddesinde eksik ödemelerinin güncel değerinin ne miktarda
 yararlanması gerektiği orantı kurallarına göre belirlenmelidir.
@@ -151,6 +165,8 @@ davalı kooperatifin genel kurullarında bu yönde kira ödemesine yapılmasına
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davacı/karşı davalı ve davalı/karşı davacı vekillerinin istinaf başvurularının 6100 sayılı Kanunun 353/1.b.1 maddesi uyarınca ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2025/731 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152062200)
 
 Dairemizce yapılan inceleme ve yukarıdaki açıklamalar çerçevesinde; somut dava, kooperatif ortaklığı nedeniyle tapu iptali ve tescil istemine yönelik olduğundan, tedbir istemine konu taşınmazın dava konusu olduğu, davacı tarafça taşınmazın ortaklığın devri suretiyle edinildiğinin, kooperatif borçlarının ödendiğinin ve taşınmazın uzun yıllardır zilyetliğinde bulunduğunun iddia edildiği, mevcut deliller dikkate alındığında tapu iptal ve tescil istemine konu davada tedbir kararı verilmemesi halinde hakkın elde edilmesinin önemli ölçüde zorlaşması ya da tamamen imkansız hale gelmesi ihtimali olduğu, bu aşamada yaklaşık ispat koşulunun gerçekleştiği, telafisi imkansız zararların doğmasının önlenmesi için tedbir kararı verilmesi gerektiği kanaatine varıldığından, mahkemece tedbir isteminin yazılı gerekçeyle reddine karar verilmesi doğru görülmemiştir. HMK'nın 392/1.maddesinde; "İhtiyati tedbir talep eden, haksız çıktığı takdirde karşı tarafın ve üçüncü kişilerin bu yüzden uğrayacakları muhtemel zararlara karşılık teminat göstermek zorundadır.
 Talep, resmî belgeye, başkaca kesin bir delile dayanıyor yahut durum ve koşullar gerektiriyorsa, mahkeme gerekçesini açıkça belirtmek şartıyla teminat alınmamasına da karar verebilir..." hükmü ve dosya kapsamı uyarınca ihtiyati tedbir kararının teminat karşılığı uygulanması gerektiği kanaatine varılmıştır. Mahkemece yargılama aşamasında gayrimenkul değerleme uzmanından alınan 22/03/2023 tarihli bilirkişi raporunda taşınmazın dava tarihi itibariyle değeri 510.221,29 TL tespit edilmekle, tespit edilen bu bedelin %15'i oranında teminat alınması uygun bulunmuştur.Açıklanan nedenlerle; davacı vekilinin istinaf başvurusunu kabulü ile ilk derece mahkemesinin kararının kaldırılmasına, 6100 sayılı HMK'nın 353/1.b.2 bendi uyarınca ihtiyati tedbir talebinin kabulüne dair aşağıdaki şekilde karar verilmiştir.

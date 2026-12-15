@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 8. D. 2024/4198 E., 2025/3642 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163522800)
+
 Üniversitesi Moleküler Biyoloji ve Genetik Bölümü'nde öğretim görevlisi olan ...'in atandığı, davacı tarafından 21/02/2024 tarihli dilekçe ile; "bilirkişinin akademik unvanı ve yeterliliğinin uyuşmazlık hakkında rapor verecek uzmanlığa sahip olmadığı izlenimi oluşturduğu, Dr. unvanı verilmesi için gerekli doktora tezinin dahi olmadığı" gerekçesi ile bilirkişiye itiraz edildiği, Mahkeme tarafından 22/02/2024 tarihli ara karar ile; "uzman kadrosuna atanma söz konusu olduğundan bilirkişinin doktor unvanına sahip olmasına gerek olmadığı" gerekçesi ile itirazın reddedildiği, ... tarafından hazırlanan 22/03/2024 tarihli bilirkişi raporunda da özetle; ''ön şart olarak cihaz kullanımı konusunda deneyimli olmak koşulunun konulabileceği, ancak deneyimin ne olduğunun ayrıntılarıyla açıklanmadığı, deneyimli olmak ibaresinin içeriğinin belirsiz olduğu'' tespitlerine yer verildiği, anılan rapora davalı idare ve müdahil tarafından itiraz edildiği, davalı idarece;
 "Bitkilerde Gen Ekspresyon Analizi konusunda deneyimli olmak koşulunu, müdahilin yüksek lisans tezi ile sağladığı, davacının tezinin ise bu alanla ilgili olmadığı gibi anılan koşulu sağladığına dair herhangi bir bilgi belgenin de olmadığı, bilirkişinin 2 ayrı koşulu tek koşul gibi değerlendirerek cihazın kullanım basamaklarını anlattığı, halbuki iki tekniğin ayrı olup bilirkişinin bu konuda uzmanlığının olmadığının anlaşıldığı, eksik ve hatalı değerlendirme yaptığı, ayrıca cihazın kullanımı için pratik deneyimin de önemli olduğu, davacının sertifikası olsa da, müdahilin hem sertifikası hem de 3 yıl laboratuvar deneyimi olduğu, müdahilin kadroya atanmasının uygun olduğu"nun belirtildiği; müdahil tarafından ise, "doktorasını dahi tamamlamayan bir öğretim üyesinin doktor öğretim üyesi kadrosu hakkında değerlendirme yapmasının kabul edilebilir bir durum olmadığı, bilirkişinin değerlendirmelerinin hatalı olduğu, şartın kişiyi tarif eder nitelikte olmayıp şart hususunda deneyimli birçok kişi olduğu"nun belirtildiği görülmektedir.
 
@@ -30,6 +32,8 @@ Mahkemelerce bilirkişi incelemesi yaptırılan uyuşmazlıklarda bilirkişi rap
 Açıklanan nedenlerle; davalı ve davalı idare yanında müdahilin temyiz istemlerinin kabulü ile ... İdare Mahkemesinin temyize konu kararının bozulmasına …
 
 ## Danıştay 6. D. 2023/2594 E., 2024/6987 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152315700)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; dava konusu 1/5000 ölçekli nazım imar planın ...
 
@@ -44,6 +48,8 @@ Görülmekte olan davada ise Bölge İdare Mahkemesince ... İdare Mahkemesinin 
 2\. 1/5000 ölçekli nazım imar planı yönünden konusu kalmayan dava hakkında karar verilmesine yer olmadığı, 1/1000 ölçekli uygulama imar planı değişikliği yönünden dava konusu işlemin iptali yolundaki İdare Mahkemesi kararına karşı yapılan istinaf başvurusunun 1/5000 ölçekli nazım imar planı değişikliği yönünden kabulüne, Mahkeme kararının kaldırılmasına …
 
 ## Danıştay 6. D. 2018/2678 E., 2022/6443 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/789397400)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince; dosyadaki bilgi ve belgeler ile yerinde yaptırılan keşif ve bilirkişi incelemesi sonucu düzenlenen raporun birlikte değerlendirilmesinden, bölgede bulunan iki üst geçidin yanında dava konusu üst geçidin varlığının bir ihtiyacı karşılar nitelikte ve kamu yararına uygun olduğu ancak, güneydeki konutlara yakın geçmesi, merdivenlerinin iniş yönündeki uyumsuzluklar, Zirve sokağın trafik akımını olumsuz etkilemesi, iniş ve çıkışlarının engellilerin kullanımına uygun olmaması gibi olumsuz durumların ortadan kaldırılıp üst geçidin standartlara uygun hale getirildikten sonra kullanıma açılmasının kamu yararına daha uygun olacağı anlaşıldığından davacının üst geçidin kaldırılması yolundaki başvurusunun reddine ilişkin dava konusu işlemin imar ve trafik mevzuatı ile kamu yararına uygun olmadığı gerekçesiyle iptaline karar verilmiştir.
 
@@ -63,6 +69,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin … İda
 
 ## Danıştay 6. D. 2021/8125 E., 2021/11988 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717895600)
+
 Müdahil (davalı yanında) tarafından, dava konusu işleme karşı süresinde dava açılmadığı, maden mühendisi bilirkişinin keşif günü incelemeye dahil edildiği, bu bilirkişiye karşı itiraz hakkının kullanılamadığı, ziraat mühendisi bilirkişinin literatür bilgisine dayanarak raporunu hazırladığı, PTD'da "Açık İşletme Patlatma Tasarımı ve Patlatma Kaynaklı Çevresel Etkilerin Değerlendirilmesi Projesi"nin Çevre ve Şehircilik Bakanlığının "Patlatma Tasarımları ve Patlatma Kaynaklı Çevresel Etkiler Kılavuzu"nda yer verilen esaslara göre hazırlandığı, dava konusu işlemin nihai bir izin ve onay niteliğinde olmadığı, bu karar alındıktan sonra da PTD'daki taahhütlerin yerine getirilmesi ve ilgili yasa ve yönetmeliklere uymak zorunluluğunun bulunduğu ileri sürülmektedir.
 
 …
@@ -70,6 +78,8 @@ Müdahil (davalı yanında) tarafından, dava konusu işleme karşı süresinde 
 Kararın diğer davacılar yönünden dava konusu işlemin iptaline ilişkin kısmının ise ONANMASINA …
 
 ## İstanbul BAM 13. HD 2025/428 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1129772600)
 
 Ticaret A.Ş. olan çekin, davalı satıcı-üretici firma tarafından sözleşmede kararlaştırılan tip ve model ve sayıdaki panellerin üretilerek usulüne uygun olarak süresinde teslim edilmemesi nedeni ile çekin bedelsiz hale geldiği, bu davalı tarafça sözleşmenin başında 570.024,00 USD peşin, 08.03.2019 tarihinde ve o zaman ki tarih itibariyle 34.719,68 USD 'ye karşılık gelen 190.000,00 TL ödeme yapıldığı, buna göre davalı birleşen dosya davacısı tarafından, davacı birleşen dosya davalısına toplam 604.024,00 USD ödeme yapıldığı, asıl dosyadaki dava konusu 600.000,00 USD bedelli çekin de bu yapılan ödemelerin ve sözleşme edimlerinin yerine getirileceğinin teminatı olarak verildiği, bu durumda davacı satıcı tarafından sözleşme edimleri yerine getirilmediği sabit olduğundan kendisine yapılan ödemeler karşılığı verdiği teminat çekinden dolayı borçlu olmadığını kanıtlayamadığı, birleşen dosyada ise yukarıda açıklandığı üzere birleşen dosya davacısı-asıl dosya davalısı tarafından verilen 190.000,00 TL çekin de bedelsiz kaldığı ve yargılama sırasında ödemesi yapıldığından birleşen dosya davacısının istirdat talebinde haklı olduğu anlaşılmakla kanıtlanamayan asıl davanın reddine, birleşen dananın
 da kabulüne karar vermek gerekmiş aşağıdaki gibi hüküm kurulmuştur. "Anılan karar usule ve hukuka aykırı olduğunu ve ortadan kaldırılması gerektiğini, Mahkemesince bilirkişi heyetine ilişkin itirazılarının değerlendirmeye ve dikkate alınmadığını ve itirazımız konusunda ara karar kurulmadığını, diğer taraftan davalı-karşı davalının heyete itirazının değerlendirildiğini ve değişikliğe gidildiğini, somut uyuşmazlığın bilirkişilerin mesleki uzmanlık alanlarında olmadığını, mahkemesince kök bilirkişi heyetinin belirlenmesi kararına karşı itiraz edilmiştir. Anılan itiraz dilekçemizde açıkça dava konusu panellerin uzmanlık alanı Elektrik Elektronik Mühendisliği bölümü olduğunu beyan etmemize rağmen, davalı tarafın heyete itirazı ile tek Elektrik Elektronik Bölümü öğretim görevlisi görevden çekilmiş ve yerine bu bölümden herhangi bir bilirkişi atanmamıştır. Bilirkişi heyetine itirazlarımızda özellikle sektör bilirkişisinin de olması gerektiği önemle belirtilmiştir.
@@ -79,6 +89,8 @@ da kabulüne karar vermek gerekmiş aşağıdaki gibi hüküm kurulmuştur. "An�
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı/birleşen dosya davalısı ... vekilinin istinaf başvurusunun KABULÜ ile; İstanbul Anadolu 11. Asliye Ticaret Mahkemesi'nin 14/12/2022 Tarih ve 2019/681 Esas - 2022/863 Karar sayılı kararının HMK'nın 297, 353/1-a6 maddeleri uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2025/400 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130148100)
 
 Davacı'nın, pay sahibi olduğu davalı şirketi gözetecek ve şirkete en az zarar verecek şekilde değil de; davalı şirkete ve çoğunluk pay sahibi olan kardeşine ticari zarar vermek ve mahvına sebep olmak gayesinde olduğuna ilişkin dosyada bulunan somut delillerin mahkeme tarafından yok sayıldığını, davacının, 13 milyon doları aşkın alacak iddiası ile müvekkil şirkete tahsil talebinde bulunduğu ve 50' yi aşkın sayıda davada şirketin teknik iflasta olduğunu iddia ettiği bir süreçte; müvekkil şirketin sermaye artırımı kararı aldığını, 17.07.2019 tarihli ...' da alınan sermaye artırımı kararına karşı da davacının genel kurul kararının iptali talebi ile İstanbul 8.Asliye Ticaret Mahkemesi'nin 2019/538 Esas sayılı dosyasında kayıtlı davayı açtığını, bu davada şirketin kendisine borcu olduğunu iddia eden davacının, İstanbul 8.Asliye Ticaret Mahkemesi'nde kardeşi ...' in sermaye artırımına katılmasının hukuka aykırı olduğunu ve sermaye artırımının şirket' teki payının düşürülmesi için gerçekleştirildiğini iddia ettiğini, şirket' in genel kurulunda artırılan miktarın 218.017.673,66 TL olduğunu, arttırılan sermayenin 70.690.027,30 TL' sinin geçmiş yıl karından ve 38.318.809,54 TL'sinin birleşme
 karından arttırıldığını, nakit sermaye artışında kullanılanın ise 109.008.836,82-TL' olduğunu, yani davacının müvekkil şirkete yönelttiği haksız alacak iddiasından daha az bir bedel olduğunu, davacının, müvekkil şirketin içinde bulunduğu mali durumu daha da kötüleştirmek için alacak davası açıp sermaye artırımına karşı çıkarken, bu miktarın tamamı çoğunluk pay sahibi olan davacının erkek kardeşi tarafından karşılandığını, davacının kardeşi olan ...'ın, davacının borca batık olduğunu iddia ettiği şirkete kaynak aktardığını, diğer bir deyişle şirketten davacının alacağını alabilmelerini kolaylaştırdığını, kolaylaştırmakta olduğunu, haksız yere davalı şirkete yönelttiği dava ile teminat depo ettirilirken; ekonomik, mali, finansal veya hukuki koşullar yahut çok ağır külfetler nedeniyle zorunlu olması sebebiyle sermaye artırımına giden müvekkil şirketin sermaye artırımını engellemek isteyen davacının müvekkili şirketin mahvına sebebiyet vermek istediğini, Bilirkişi görevlendirmesi sırasında objektif ve tarafsız olamayabileceği düşüncesine yol açacak olgular çok açık bir şekilde bulunmasına rağmen bilirkişi olarak ...'un görevlendirilmesi ve görevine son verilmemesinin usul hukukuna
@@ -98,6 +110,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle;1-Taraf vekillerinin ilk derece mahkeme
 
 ## İstanbul BAM 13. HD 2025/341 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1118665900)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 25/12/2024 Tarih ve 2024/888 Esas sayılı ara kararında; ".......Somut davada, ihtiyati tedbir kararının verilmesi için tam bir ispat aranmadığı, dosya kapsamına göre; talep edenin tedbir talebi yönünden dosyaya sunulu bilgi, belge ve delillerden yaklaşık ispata kanaat getirilmiş olup, itiraza konu hususların yargılama safahatında değerlendirilmesi gerektiği ihtiyati tedbirin kaldırılmasını gerektirir bir hususun bulunmadığı anlaşılmakla ihtiyati tedbire itirazın reddine karar verilmiş ve aşağıda yazılı olduğu biçimde hüküm kurulmuştur. ..."gerekçesi ile, '' İHTİYATİ TEDBİRE İTİRAZIN REDDİNE '' karar verilmiş ve karara karşı davalılar vekili tarafından itiraz eden her bir davalı hakkında ayrı ayrı istinaf dilekçesi ile istinaf başvurusunda bulunulmuştur.
 
 …
@@ -110,6 +124,8 @@ Açıklanan sebeplerle işbu delil tespiti dosyasında delil tespitine, delil te
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-İhtiyati tedbire itiraz eden davalıların istinaf başvurusunun KABULÜ ile; Bakırköy 2. Asliye Ticaret Mahkemesi' nin 25/12/2024 tarih ve 2024/888 Esas sayılı "İhtiyati Tedbire İtirazın Reddine" ilişkin Ara Kararın KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2024/1568 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1073679200)
 
 20’de belirttikleri hususları tekrarlayarak dosyanın içerisinde yetkilendirilmiş gümrük müşavirinin de bulunan yeni bir bilirkişi heyetine gönderilmesi gerektiğini ifade ederek, dava dilekçeleri Ek-8’de sundukları tahkim yargılamasındaki bilirkişi raporlarını da göz önüne alarak detaylı ve esaslı bir itirazda bulunduklarını ancak yerel mahkemenin bu taleplerini 20.10.2021 tarihindeki duruşmada kısmen kabul ederek eski 2 kişilik bilirkişi heyetine, bir gümrük bilirkişisi ekleyerek dosyayı çoğunluğu aynı olan bilirkişi heyetine tekrar gönderdiğini, …
 
@@ -125,6 +141,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davacının istinaf başvurusunun KAB
 
 ## İstanbul BAM 16. HD 2021/1959 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/701146000)
+
 Dr. ..., ... ve ...'dan oluşan bilirkişi heyetinden alınan 02.05.2016 tarihli raporda;
 "..." kelimesinin davacı tarafından ... emtiasında tescilli markası olduğu, davalı tarafın ... emtiasında bu kelime üzerinde tescilli hak sahipliğinin bulunmadığı, dosyada mübrez Yargıtay kararlarında gerçek hak sahipliği ile ilgili çelişkili kararlar bulunduğu, ancak son kararlar incelendiğinde davalı şirketin kurucularının miras yoluyla hak sahibi olduklarına, ancak bu hakkı dürüst ve iltibas yaratmayacak şekilde kullanmaları gerektiğine, iltibas yaratır mahiyetteki kullanımın markaya tecavüz ve haksız rekabet oluşturduğuna karar verildiğinin görüldüğü, huzurdaki dava açısından da kanaatlerinin bu yönde olduğu, ayrıca dosyada mübrez belgeler incelendiğinde davalı taraf şirket ortaklarının da ... soyadına sahip oldukları, 556 sayılı KHK'nun 12.maddesi gereğince dürüst şekilde ticaret sırasında kullanabilecekleri, ancak davalı kullanımının davacı markası ile iltibası engelleyici ve dürüst kullanım şeklinde olmadığı, bu nedenle davalı kullanımının 556 sayılı KHK'nun 61.maddesi ve TTK'nun 54.maddesi gereğince markaya tecavüz ve haksız rekabet olduğu, ayrıca davacı şirketin kuruluş önceliği bulunduğu, her iki şirketin de aynı ek unsur olan ... kelimesini aynı iştigal alanında
 kullandığı, bu nedenle davacı şirketin talebi doğrultusunda davalı ticaret unvanının TTK 52.maddesi gereğince terkinin gerektiği, davacı tarafın maddi tazminat istemini hangi madde kapsamında hesaplanmasını belirtmemesi sebebiyle hesaplama yapılamadığı beyan edilmiştir. Mahkemece davalı tarafça hukukçu bilirkişiye itiraz edilmesi ve 6100 sayılı HMK'nın 266. maddesinde yapılan değişiklikle hukuk öğrenimi görmüş kişilerin, hukuk alanı dışında ayrı bir uzmanlığa sahip olduğunu belgelendirmedikçe, bilirkişi olarak görevlendirilmeyeceklerine dair düzenleme gereğince, heyetten hukukçu bilirkişi çıkartılarak sektör bilirkişisi ... ve muhasip bilirkişi ...'dan taraf vekillerinin itirazları ve davacı vekilinin tazminat hesaplanmasına ilişkin talebi dikkate alınarak rapor alındığı, bilirkişilerin;
@@ -136,6 +154,8 @@ kullandığı, bu nedenle davacı şirketin talebi doğrultusunda davalı ticare
 H Ü K Ü M: Yukarıda açıklanan nedenlerle: 1-Davalılar vekilinin istinaf isteminin, sair istinaf sebepleri incelenmeksizin kabulü ile, 6100 sayılı HMK'nın 353/1-a-6 maddesi gereğince, İSTANBUL ANADOLU 1. FİKRÎ VE SINAÎ HAKLAR HUKUK MAHKEMESİ'nin 25/05/2021 tarihli 2017/221 E. - 2021/102 K. sayılı kararının KALDIRILMASINA …
 
 ## İstanbul BAM 9. HD 2021/1051 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/666599900)
 
 Dava, ölümlü trafik kazasından kaynaklanan destekten yoksun kalma tazminatına istemine ilişkin olup, istinaf açısından uyuşmazlık konusu, HMK'nın 355.
 
@@ -158,6 +178,8 @@ Somut uyuşmazlıkta; dosya kapsamından müteveffa ile aracı kullanan dava dı
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davalı vekilinin istinaf başvurusunun KABULÜ ile Yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2021/482 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/654371900)
 
 Yeminli Mali Müşavir sıfatını haiz olduğu, heyette hukukçu bilirkişi bulunmadığı, sektör bilirkişilerinin sektör ile arasında var olduğu iddia edilen, somut dava dosyalarının bildirilmediği tespit edildiğinden, sektör bilirkişisi adı altında sektörle davalı ve sadece leasingde uzun yıllar önce çalışmış, ancak muhasebesinden anlamayan, yetersiz kişilerle dosyanın çözülmeye çalışıldığı ve son bilirkişi heyetinde yer alan hukukçu bilirkişiye itirazlarının kabul edilmediğine ilişkin istinaf sebebinin yerinde olmadığı anlaşıldığından REDDİ'ne karar verilmiştir. 4- Mahkemece davalı tarafın itirazları nedeniyle 27.03.2017 tarihli 2. bilirkişi raporunda heyete eklenen bilirkişi ... dosyaya tek imzalı olarak rapor sunduğu tespit edilmiştir. Mahkemece önceki raporlar karar vermeye yeterli görülmemiş ve 3 kez heyet oluşturulmuştur. HMK 266 maddesi uyarınca, mahkemece; çözümü hukuk dışında özel veya teknik bilgiyi gerektiren hallerde, taraflardan birinin talebi üzerine veya kendiliğinden bilirkişi incelemesi yaptırabilir, hakimlik mesleğinin gerektirdiği genel ve hukuki bilgiyle çözümlenmesi mümkün olan konularda bilirkişiye başvurulamaz.
 Finansal kiralama sözleşmeleri özel bilgi gerektirdiğinden bilirkişi incelemesi yaptırılması zorunludur. Mahkemece oluşturulan ilk heyetteki bilirkişiler, ... S.M. Mali Müşavir, Temel Var Yeminli Mali Müşavir, Mehmet Bahtiyar Kocaeli Üniversitesi Ticaret Hukuku Ana Bilim Dalı Başkanı, tek kişi olarak rapor sunan ... Bankacı- Operasyon Yöneticisi, Atüerya Hesaplamalar Uzmanı, Muhasebe ve Denetim & Finans Uzmanı olup, son bilirkişi heyetindeki ... Emekli Banka Müdürü, Mali Uzman- Muhasebeci, İktisatçı- Ekonomist, ...'in Finans Uzmanı, ...

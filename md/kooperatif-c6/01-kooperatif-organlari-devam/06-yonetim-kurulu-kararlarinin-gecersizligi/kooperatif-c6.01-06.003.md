@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2023/1261 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/946985000)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''... 03.03.2017 tarih ve 2017/8 sayılı yönetim kurulu kararı ile davacının Beyoğlu ...
 
 …
@@ -36,6 +38,8 @@ Ancak ,iddianamelerdeki borç miktarı gerçek borçtan borçtan az ise veya ön
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın istinaf başvurusunun KABULÜNE,2-İstanbul 13. Asliye Ticaret Mahkemesi'nin, 2018/1176 Esas, 2019/1017 Karar sayılı ve 26/12/2019 tarihli kararının HMK'nin 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## Sakarya BAM 7. HD 2022/1931 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824420700)
 
 İlk derece mahkemesince 19/07/2022 tarihli tensip zaptı 11. bendi ile; " ... davacılar vekilinin (davacı ...'ın ortaklık kaydının yapılması yönündeki ihtiyati tedbir talebinin REDDİNE ... " karar verilmiştir.
 
@@ -62,6 +66,8 @@ B) Davacı vekilinin asıl dava ve diğer birleşen davaya yönelik istinaf tale
 
 ## İstanbul BAM 45. HD 2022/1152 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824867200)
+
 Dava; kooperatif ortaklığının tespiti ile ortaklığa konu dairenin tescil ve teslimi, mümkün olmadığı takdirde ise güncel değerinin ödenmesi istemine ilişkindir.
 
 …
@@ -80,6 +86,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin isti
 
 ## İstanbul BAM 17. HD 2022/852 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785396600)
+
 Davalı vekili cevap dilekçesinde özetle; davacının 24/06/2016 tarihinde ortaklıktan çıkarılmasına rağmen davayı ortaklıktan çıkarıldıktan sonra 31/07/2017 tarihinde açtığını, davanın 3 aylık süre içinde açılmadığını, davacı şirketin 18/06/2012 tarihinde Grup Ferdi Kaza Sigorta Poliçesi yaptırarak ortak olduğunu, yaklaşık 6 ay sonra 01/12/2012 tarihinde ise poliçesini iptal ettirerek ortaklıktan ayrıldığını, aradan 3 yıl geçtikten sonra müvekkil kooperatif ortağı aynı zamanda davacı şirket yetkilisi olan ...'ın 1.450 adet payını, ...'ın ise 1.400 adet payını davacı şirkete devrettiklerini bildirdiklerini, pay devrine ilişkin durumun Yönetim Kurulunun 18/09/2015 tarihli 14 sayılı kararı ile tespit edildiğini, bunun üzerine davacıya devredilen toplam 2.850 adet payın pay defterine işlendiğini ve 18/09/2015 tarihi itibariyle davacı şirketin yeniden müvekkili kooperatif ortağı olduğunu, müvekkili kooperatifin tür değiştirme sürecinde (kooperatiften anonim şirkete) Hazine Müsteşarlığınca kooperatif ortak sayısının azaltılması yönünde talimatlar verdiğini, Hazine Müsteşarlığı'nın bu talimatı üzerine 27/04/2016 tarihli yönetim kurulu kararının 8/A fıkrası uyarınca mevcut ortakların bu
 kapsamda davacı şirketin sermaye payının geçmiş yıl zararlarına mahsup edilerek sıfırlanmasına karar verildiğini, 29/04/2016 tarihinde davacı şirkete yazılı bildirimde bulunularak kooperatifin mali bünyesinin güçlendirilmesi için Hazine Müsteşarlığı'nın talimatı doğrultusunda davacı şirkette dahil yüksek paya sahip ortakların sermaye paylarının kooperatifin geçmiş yıl zararlarına mahsup edilmek üzere sıfıra indirildiği ve davacı şirketin mevcut sermayesinin sıfır (0) olduğunun belirtildiğini, ayrıca yeniden pay alması için davette bulunulduğunu, Hazine Müsteşarlığı'nın ilgili yazısı ile müvekkili kooperatifin kapalı kooperatiften açık kooperatife dönüştürüldüğünü, yani kooperatif üyeleri dışındaki 3'üncü kişilere de sigorta poliçesi yapılması imkanı getirildiğini, bu nedenle artık her sigorta poliçesi düzenlettirenin kooperatife ortak alınmaması gerektiğinin belirtildiğini, müvekkili kooperatifin açık kooperatife dönüştükten sonra 01/07/2016 tarihinden sonra yeni ortak kaydı yapılmadığını, Hazine Müsteşarlığının görüş ve talimatlarının müvekkili kooperatif açısından bağlayıcı olduğunu, sermaye payı ve aktif poliçesi bulunmayan diğer ortaklar gibi davacı şirketinde ortaklığının son
 bulduğunu, davacının 24/06/2016 tarihinden beri kooperatif ortağı olmadığını, 3 pay devralmak suretiyle 18/09/2015 tarihinde kooperatif ortağı olduğuna dair bir ihtilaf bulunmadığını, ancak davacının 24/06/2016 tarihinde ortaklığının sona erdiğini belirterek davanın reddini istemiştir.
@@ -94,6 +102,8 @@ Dava, davacının davalı kooperatife üyeliğinin tespiti istemine ilişkindir.
 15/2) gösterilebileceği, Ana sözleşmede belirli hallerde ortağa çıkma hakkı tanınmasına yönelik düzenlemeler yapılabilirse de, belirli olayların meydana gelmesi halinde çıkmanın kendiliğinden gerçekleşeceğine yönelik bir düzenleme yapılmasının mümkün olmadığı, buna karşılık, AS (Haziran 2016) m. 11/2 ve m. 13/3 düzenlemeleri birlikte yorumlandığında, ortağın kooperatif ile poliçe akdetmesinin ortaklık şartı olarak öngörülmesinin mümkün ve geçerli olduğu, buna uymayan ortakların ise, şirketten çıkması değil ancak çıkarılmasının söz konusu olabileceği, davalının KK hükümlerine göre çıkarma prosedürünü uygulamadığı, çıkarmaya ilişkin tebligatın hiç yapılmadığı somut olayda, çıkarmanın ve 05.08.2016 tarihli ve 25 nolu yönetim kurulu kararının 3 nolu maddesinin geçersiz olduğu, 29.04.2016 tarihli yazıda ortağın ödemesi gereken net tutarı göstermediği;
 
 ## İstanbul BAM 17. HD 2022/662 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785388200)
 
 Davacılar vekili dava dilekçesinde özetle; davalı kooperatifin 05.09.2012 tarihli genel kurul toplantısının usulsüz olarak yapıldığını, usulsüz olarak kayıt edilen 21 üyenin katılımıyla toplanıldığını, bu kişilerin, toplantıda karar sayısının sağlanmaya çalışılması amacı ile üye yapıldığını, toplantının başında bu 21 kişinin katılımına itiraz edildiğini, bilançonun gerçekleri yansıtmadığını, huzur haklarının 4 yıllık belirlenmesinin doğru olmadığını, üyelerden birinin alacağının bilançoda yer almadığını söylemesine rağmen bu hususta karar alındığını, 7. madde ile yeni üye alınmasının kararlaştırılmasının amaca aykırı olduğunu, çünkü herkesin tapularını aldığını, 8.maddede kooperatif arsalarının satılmasına karar verildiğini, bir taşınmazın da satıldığını, tasfiyeden dönülmesi kararının mevcut duruma uygun olmadığını ileri sürerek tüm kararların iptali ile kararların tedbiren durdurulmasını talep ve dava etmiştir.
 
@@ -115,6 +125,8 @@ Berkin Konut Yapı Kooperatifinin 20.11.2011 tarihli 21 yeni üye alımı ile il
 Berkin Konut Yapı Kooperatifi ana sözleşmesi Md.12 "...Yönetim Kurulu Genel Kurulca Kararlaştırılan sayının üzerinde ortak kaydedemez” hükmü ve yukarıda yapılan tespitler doğrultusunda Tasfiye Halinde S.S. Berkin Konut Yapı Kooperatifi 20.11.2011 tarihli 21 yeni üye alımı ile ilgili dava konusu Yönetim Kurulu Kararının batıl olduğu ve yok hükmünde kabul edilmesi gerektiği belirtilmiştir.Bakırköy 3.Asliye Ticaret Mahkemesinin 2015/148 E. Sayılı dava dosyasında, bir kısım kooperatif ortakları husumeti kooperatif ve üyeliğe alınan 21 ortağa yönelterek "davalı ortakların ortaklıklarının yok hükmünde olduğunun tespiti ile davalıların ortaklıklarının baştan itibaren iptaline, 26 ortaklı kooperatifin 29 hisseli kooperatif olduğunun tespitine.." karar verilmesinin talep edildiği, Bakırköy 3.Asliye Ticaret Mahkemesinin 2015/313 E.
 
 ## İstanbul BAM 17. HD 2018/898 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/406671700)
 
 Davacı vekili, 06.06.2017 tarihli dava dilekçesinde, davacının Bulgaristan göçmeni olduğunu, 1995 yılında göçmenlere sağlanan arsa ve para yardımlarından faydalanılarak kurulan davalı kooperatife , 04.01.1995 tarihli yönetim kurulu kararı İle ortak olduğunu, ortaklık senedinin verildiğini, 24.09.2000 tarihinde yapılan kura çekiminde davacıya A-1 blok 5.
 

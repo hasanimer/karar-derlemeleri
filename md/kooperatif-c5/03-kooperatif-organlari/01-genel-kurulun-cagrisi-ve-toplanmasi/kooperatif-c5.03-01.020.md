@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2022/747 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784970200)
+
 İLK DERECE MAHKEMESİ KARARI İlk derece mahkemesi bilirkişi raporu ve tüm dosya kapsamına göre; kooperatifçe daha sonra yapılan 10/12/2016 tarihli genel kurulda aynı ihraç kararlarının yeniden alınmış olması nedeni ile önceki ihraç kararlarının hükümsüz olacağı, 02/10/2016 tarihli davaya konu genel kurulda 252 ortağın genel kurul çağrısının tebliğ edilmediği, 421 ortaklı bir kooperatifte 252 ortağa tebligat yapılmaması toplantı ve karar nisabını etkileyecek önemli bir miktarda sayı olup 78 ortakla yapılan toplantıda toplantı nisabı ve alınan kararlarda karar nisabı oluşmadığından davaya konu 02/10/2016 tarihli genel kurulda alınan kararların butlan hükmünde olduğu gerekçesi ile davanın KABULÜ ile davalı kooperatifin 02/10/2016 tarihli genel kurul toplantısında alınan tüm kararların ve davacılardan ... hakkında verilen ortaklıktan ihraç kararının mutlak butlan nedeni ile batıl olduğunun TESPİTİNE karar verilmiştir.
 
 …
@@ -35,6 +37,8 @@ Genel kurul kararları tebliğe ihtiyaç göstermeden genel kurula katılan, kat
 
 ## İstanbul BAM 45. HD 2022/681 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786456700)
+
 Hukuken yok olan bir işleme hiçbir hukuki sonuç bağlanabilmesi mümkün değildir. İptali kabil kararlar ise, daha çok ortakların menfaatlerini koruyan düzenlemelere aykırılık teşkil eden, emredici kurallar dışında, yorumlayıcı ve şekle ilişkin kuralların ihlal edildiği kararlardır. İptali gereken kararlar, baştan itibaren geçersiz olmadıklarından, iptal edilinceye kadar geçerli bir kararın hüküm ve sonuçlarını doğururlar. Bu nitelikteki kararların yokluğunun tespiti davası açabilmek için kararlara muhalif olmak gerekmediği gibi, açılacak dava da herhangi bir süreye tabi değildir..." şeklinde mutlak butlanla batıl ve iptale tabi kararlar açıklanmıştır. 1163 sayılı yasanın 45/3.maddesinde; "Toplantı nisabı anasözleşmede gösterilir. Ancak yapı kooperatiflerinin genel kurul toplantılarında ortakların en az 1/4'ünün şahsen veya temsilen hazır bulunmaları şarttır.", 48.maddesinde; "Genel Kurulda her ortak yalnız bir oya sahiptir. (Ek fıkra:
 3/6/2010-5983/1 md.) Esnaf ve sanatkârlar kredi ve kefalet kooperatifleri hariç olmak üzere, ortak sayısı 500'den fazla olan kooperatiflerin ve üst kuruluşlarının genel kurul toplantılarındaki yönetim ve denetim kurulu belirleme seçimleri, gizli oy açık tasnif esasına göre yapılır. Kooperatiflerin organ seçimlerinde her ortak, en fazla bir ortağı temsilen oy kullanabilir.Anasözleşmelerin bu fıkraya aykırı hükümleri uygulanmaz.", 51. maddesinde; "Kanun veya anasözleşmede aykırı hüküm bulunmadıkça Genel Kurul kararlarında ve seçimlerde oyların yarıdan bir fazlasına itibar olunur. Kooperatifin dağılması veya diğer bir kooperatifle birleşmesi ve anasözleşmenin değiştirilmesi kararlarında fiilen kullanılan oyların 2/3ü çoğunluğu gereklidir. Anasözleşme, bu kararların alınması için oy çoğunluğu hakkında daha ağır hükümler koyabilir." hükümleri yer almaktadır.
 
@@ -46,6 +50,8 @@ Yönetim kurulu ve denetim kurulu seçimlerinde ana sözleşmenin 24/2 maddesini
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin istinaf başvurusunun 6100 sayılı HMK'nın 353/1.b1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2022/663 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787370100)
 
 Dava, kooperatif üyeliğinden ayrıldığının tespiti ile ortaklıktan çıkma payının ödenmesi istemine ilişkindir.
 
@@ -64,6 +70,8 @@ kurulmuştur.
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin istinaf başvurusunun KABULÜ ile Bakırköy 6. Asliye Ticaret Mahkemesinin 2018/358 E. 2018/1129 K. Sayılı 03/12/2018 tarihli kararının 6100 sayılı HMK'nın 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2022/662 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785388200)
 
 Davacılar vekili dava dilekçesinde özetle; davalı kooperatifin 05.09.2012 tarihli genel kurul toplantısının usulsüz olarak yapıldığını, usulsüz olarak kayıt edilen 21 üyenin katılımıyla toplanıldığını, bu kişilerin, toplantıda karar sayısının sağlanmaya çalışılması amacı ile üye yapıldığını, toplantının başında bu 21 kişinin katılımına itiraz edildiğini, bilançonun gerçekleri yansıtmadığını, huzur haklarının 4 yıllık belirlenmesinin doğru olmadığını, üyelerden birinin alacağının bilançoda yer almadığını söylemesine rağmen bu hususta karar alındığını, 7. madde ile yeni üye alınmasının kararlaştırılmasının amaca aykırı olduğunu, çünkü herkesin tapularını aldığını, 8.maddede kooperatif arsalarının satılmasına karar verildiğini, bir taşınmazın da satıldığını, tasfiyeden dönülmesi kararının mevcut duruma uygun olmadığını ileri sürerek tüm kararların iptali ile kararların tedbiren durdurulmasını talep ve dava etmiştir.
 
@@ -109,6 +117,8 @@ Karar sayılı ilamıyla onandığı, Kooperatifler Kanunu'nun 81/4 maddesi ve K
 
 ## İstanbul BAM 17. HD 2022/586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/759921300)
+
 Asliye Ticaret Mahkemesinin 2009/222 Esas, 2012/178 Karar ve 09.07.2012 tarihli kararı ile davanın kabulüne ve her iki bağımsız bölümün tapusunun iptali ile davalı adına tesciline karar verildiği, kararın temyiz edilmesi neticesinde onandığı ve karar düzeltme isteminin reddi ile 25.03.2015 tarihinde kesinleştiği, davalının kooperatifte iki üyeliğine karşılık maliki olduğu, zemin 2 nolu bağımsız bölüm ve 3. kat 8 nolu bağımsız bölümlerinin maliki olduğu, davacı kooperatifin 2015-2016 hesap yıllarına ait 05.03.2017 tarihli olağan genel kurul toplantısının (7) nolu gündem maddesinde, 2017 yılının tahmini bütçesinin görüşmeye açıldığı, tasfiye kurulu üyesi ve Kooperatif avukatı tarafından, üst birliğin icra takibine intikal etmiş geçmiş yıllara ait üyelik aidat borçları ve teknik ısı limited şirketi asansör firmasının icraya intikal etmiş alacakları ve bu toplantı tutanağının ve yönetim kurulu faaliyet raporunun eki olan 14 adet dava ve İcra dosyalarının sonuçlandırılması için gerekli ödemelerin yapılması için tahmini bütçede yer alan aylık 450,00 TL aidatın ödenme mecburiyetinin açıklandığı, kooperatif kanunun hak ve vecibelerde eşitlik ilkesi gereği her ortaktan hissesi oranında
 tahsil edilmesi gerekirken kooperatif ortaklarının adres değişikliklerini kooperatife bildirmemesinden kaynaklanan ve tebligatı yapılamayan 34 bila iade olduğunun görüldüğü, yapılan müzakereler sonucunda genel kurulu takip eden ilk ay sonuna kadar her ortaktan hissesi oranında 1.000,00 TL daha sonraki aylarda (11 ay süre ile) 300,00 TL aidat alınmasına, yönetim kurulu üyelerine huzur hakkı verilmemesine, tasfiye memurlarına 500,00 TL maaş ödenmesine, tahmini bütçenin yönetim kurulunca hazırlandığı şekli ile kabul edilmesine, aidatlarını geciktiren ortaklara %2 gecikme cezası tahakkuk ettirilmesine karar alındığı, davacı tarafından davalı hakkında İstanbul ... İcra Müdürlüğünün ...
 
@@ -121,6 +131,8 @@ kooperatifin tasfiye edilerek sona erdirilmesine kadar kurullarda kararlaştır�
 sözleşmelerine konulan madde ile kooperatifin amacının, ortaklarının konut ihtiyaçlarının karşılanması olacağı hususu belirtilmiştir. Bu amaçlarının gerçekleşmesi doğrultusunda Kooperatif Anasözleşmesi’nin 21,23/6 ve 61. maddesi gereğince konutun ve işyerinin maliyet bedelini genel kurul kararları doğrultusunda ödeme yükümlülüğü bulunmaktadır. Parasal yükümlülük, kooperatife karşı her türlü akçeli yükümlülüğü ifade etmektedir. Uygulamada, kooperatif ve ortak arasındaki anlaşmazlıkların çoğunun ödemelere ilişkin olduğu görülmektedir. Ortaklardan tahsil edilecek miktar, zaman ve ödeme koşullarının belirlenmesi genel kurulun devir ve temlik edemeyeceği yetkileri arasında sayılmıştır.(. 1163 sayılı Kooperatifler Kanunun 42. maddesi, Anasözleşme 23/6 ).Genel kurul bütün ortakları temsil eden en yetkili organdır. Genel kurul kararlarının iptali 1163 sayılı Kooperatifler Kanunun 53. maddesinde düzenlenmiştir. Genel kurul kararı iptal edilmedikçe taraflar yönünden bağlayıcı olacaktır. Bu açıklamalardan sonra somut dava değerlendirildiğinde, davacının takibe konu ettiği alacak miktarı genel kurul tarafından belirlenmiş, genel kurul kararınının iptaline dair herhangi bir dava açılmamıştır …
 
 ## Gaziantep BAM 11. HD 2022/573 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743038200)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin....huzurevinde kaldığını, huzurevinin imkanlarıyla kıt kanaat geçindiğini, müvekkilinin .... Şoförler ve Otomobilciler Esnaf Odasına bağlı ticaret siciline .... sicil numarası ile kayıtlı davalı ... geçmişte 4 yılı aşkın bir süre kooperatifin ortak üyesi olarak taksicilik yaptığını, önceleri basit bir taksi durağı olan davalının belli bir süre sonra kooperatifleştiğini, müvekkilinin taksi durağının kooperatifleşmesiyle .... .... hisse satış senedi ile malen bedeli karşılığında ....'ından bir hisse satın alarak kooperatifin hissedarı olduğunu, müvekkilinin ticari faaliyetine son yıllarda ilgili kooperatif üyelerinin engel olmaya çalıştıklarını, müvekkilinin müşteki sıfatıyla yer aldığı ....
 

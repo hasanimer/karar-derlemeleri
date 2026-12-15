@@ -50,6 +50,8 @@ Açıklanan nedenlerle; ilk derece mahkemesi kararı usul ve yasaya uygun olduğ
 
 ## Adana BAM 9. HD 2026/547 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198208800)
+
 Davacı vekili, davacının davalı kooperatifin üyesi olduğunu, davalı kooperatifin davacıyı daha önce kooperatif üyeliğinden ihraç etmiş iken davacının bu haksız ihraç kararına karşı dava açarak .... Asliye Ticaret Mahkemesi'nin 2007/417 E- 2008/524 K sayılı ilamı ile ihraç kararının iptal edilerek davacının kooperatif üyeliğinin devam ettiğini, iş bu ilamın 24.12.2010 tarihinde kesinleştiğini, davalı kooperatifin davacının 3.500,00.TL borcu olduğu gerekçesi ile ihraç kararı almış ise de iş bu ilamda davacının borcunun olmadığının tespit edilerek kooperatif üyeliğinin geri verilmesine hükmedildiğini, davalı kooperatifin mahkeme kararına rağmen davacı adına tescil edilmesi gereken ... ili, ... İlçesi, ... pafta ..., ada ... ve 6 parseldeki ...
 
 …
@@ -85,6 +87,8 @@ Alacaklı...'nın istinaf başvurusunun KABULÜ ile, BAKIRKÖY 2. ASLİYE TİCAR
 
 ## İzmir BAM 11. HD 2026/535 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1201760200)
+
 1163 sayılı Kooperatifler Kanunun 81. maddesine göre yapı kooperatifleri, anasözleşmede gösterilen işlerin tamamlanması ve ferdi mülkiyete geçilip konutların ortaklar adına tescil edilmesiyle amacına ulaşmış sayılarak dağılır. Ancak tescil işleminden sonra usulüne uygun şekilde anasözleşme değişikliği yapılıp, kooperatifin amacının değiştirilmesi halinde dağılmaya ilişkin hükümler uygulanmaz. Davacı kooperatif işletme kooperatifi ise de ne zaman ferdileşmesinin son bulduğu belli değildir.
 
 Mahkemece bilirkişi incelemesine başvurulduğunda; raporun, olayın özelliklerine ve uyuşmazlığın çeşidine göre yapılması gerekli olan inceleme ve değerlendirmeleri içermesi, raporda hâkimin uyuşmazlığı çözmesi için gerekli olan tüm özel ve teknik bilgilere ve açıklamalara usulünce yer vermesi, tarafların iddia, savunma ve itirazlarını gerekçeleriyle ve olayın teknik özellikleriyle tartışması, bu tartışmanın da denetime elverişli olması gerekmektedir. Bilirkişi raporunun teknik özellikleri taşımaması, denetime elverişli olmaması, mevcut bilirkişi raporları ile çelişki oluşturması ya da verilen bilgilere göre somut olayın özellikleri ve var olan teknik verilere göre kendi içinde çelişki oluşturur tarzda olması hâlinde söz konusu rapor hükme esas alınamayacaktır. Hâkim bu durumda, davayı aydınlatma yükümlülüğünün de bir gereği olarak, eksiklik veya belirsizliğin ya da çelişkilerin giderilmesi ve gerçeğin ortaya çıkarılması için bilirkişiden ek rapor almalı ya da yeni bir bilirkişi incelemesi yaptırmalıdır.
@@ -98,6 +102,8 @@ Muğla Asliye Ticaret Mahkemesinin 06.07.2023 tarih 2021/135 E. - 2023/507 K say
 
 ## İstanbul BAM 45. HD 2026/370 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198122000)
+
 Gerçek şahıslara yapılacak tebligatta muhatabın geçici olarak adreste bulunmaması durumunda Tebligat Kanunu'nun 21/1. maddesine göre tebligat yapılabilmesi için tebliğ memurunun, Tebligat Yönetmeliğinin 30. ve 31. maddelerinde belirtilen araştırmaları yapması gerekir.Zira, muhatabın adreste bulunmaması halinde, bunun nedeninin araştırılması ve tevziat saatinden sonra adrese dönüp dönmeyeceğinin tespit edilmesi, gerçek kişiler yönünden zorunludur. Her ne kadar Tebligat Yönetmeliği'nin 35. maddesi gereğince muhatabın adreste geçici olarak bulunmama sebebi imzadan imtina eden komşusuna sorularak işe gitmesi olarak belirtilmiş ise de tevziat saatlerinden sonra adresine dönüp dönmeyeceğini, dönecekse ne zaman döneceği tevsik edilmeden, imzadan imtina eden komşunun en azından daire numarası tam olarak belirtilmeden yapılan tebligatın yukarıda belirtilen ilkeler uyarınca ihraç kararının usulüne uygun olarak tebliğ edildiğinden bahsedilemez.
 Bu durumda, dava açmak için yasanın tanıdığı hak düşürücü sürenin de işlemeyeceği aksi kanıtlanamayan davacının ihraç kararını öğrenme tarihi olarak bildirdiği tarihe göre davanın 3 aylık hak düşürücü süre içerisinde açıldığı gözetilerek, işin esasına girilerek davalı kooperatifin ana sözleşmesi ile ihtarnamelerde bildirilen borca esas olarak gösterilen genel kurul kararları ve İstanbul Anadolu 7. Asliye Ticaret Mahkemesi'nin 2019/482 E. 2020/330 K. sayılı dosyasının teminin ardından, ihraç sebebi olarak bildirilen borca ilişkin denetime elverişli hesaplamalar içeren rapor alınarak davacının iddiaları yönünden oluşacak uygun sonuç dairesinde bir karar verilmesi gerekirken, yazılı şekilde hüküm tesisi doğru olmamıştır. Açıklanan sebeplerle; mahkemece uyuşmazlığın çözümünde etkili olabilecek ölçüde önemli delillerin toplanmamış ve değerlendirilmemiş olduğu anlaşıldığından, davacı vekilinin istinaf başvurusunun kabulü ile 6100 sayılı Kanunun 353 üncü maddesinin birinci fıkrasının (a) bendinin (6) numaralı alt bendi uyarınca esası incelemeden kararın kaldırılmasına ve davanın yeniden görülmesi için dosyanın kararı veren mahkemeye gönderilmesine karar vermek gerekmiştir.
 
@@ -106,6 +112,8 @@ Bu durumda, dava açmak için yasanın tanıdığı hak düşürücü sürenin d
 Davacı vekilinin istinaf başvurusunun KABULÜ ile İstanbul Anadolu 4. Asliye Ticaret Mahkemesinin 2024/806 E. 2025/703 K. Sayılı 16/09/2025 tarihli kararının 6100 sayılı HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2026/363 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1199591300)
 
 İLK DERECE MAHKEMESİ KARARI:Mahkemece; "...Davacının, Kooperatifler Kanunu ve ana sözleşme hükümlerine göre 06.11.1995 tarih ve 12 sayılı yönetim kurulu kararı ile asıl davalı kooperatif ortaklığına kabul edildiği; bu ortaklığı gereği 1995 ve 1996 yıllarında düzenlenen tahsilat makbuzları gereği kooperatife aidat ödediği;
 25.10.1996 tarih 15 sayılı yönetim kurulu kararı ile villa sahibi ortaklara tahsis edilecek villa arsasının bulunmaması nedeniyle villa arsası yerleşim planları kesinleşinceye kadar kooperatif bünyesinden çıkarılmasına karar verildiği ve kooperatifin 1997 tarihinden sonraki tüm genel kurul genel kurul hazirun cetvellerinde davacının kooperatif ortağı bulunmadığı, davacı tarafından bu karara karşı herhangi bir dava açmadığı; davalı kooperatifin 1995 yılından itibaren devam eden yıllara ilişkin genel kurul kararlarında tüm üyelerinden aldat, alt yapı, üşt birlik aidatı, arsa bedeli vb gibi ödemelerin tahsiline karar verildiği; genel kurul kararlarıyla kararlaştırılan akçeli yükümlülükleri yerine getirme yükümlülüğü bulunan davacının davalı kooperatife uzun süre uğramadığı, alidat borcunun bulunup bulunmadığını takip etmediği, 1995 ve 1996 yıllarında ödediği toplam 500,00 TL aidatın kooperatif tarafından davacıya iade edildiği, ortaklıktan çıkarıldıktan sonraki yıllarda bir aidat ödemesinin mevcut olmadığı, bu haliyle üyeliğinin sona erdiğinin zımnen kendisinin de kabul etmiş olduğu, eylemli olarak ortaklıktan çıkma iradesini sergilediği ve üyeliğin iptaline yönelik dava açmadığı; bu
@@ -126,6 +134,8 @@ Davacı vekilinin asıl ve birleşen dava yönünden istinaf başvurusunun 6100 
 
 ## İstanbul BAM 17. HD 2026/181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193242800)
+
 Davalı vekili cevabında; arabuluculuğa başvurulmadan dava açıldığını, davacının kooperatife olan borçlarını ödememesi ve bu durumun süreklilik teşkil etmesi nedeniyle mağduriyet yaşayan müvekkili kooperatifin ihraç kararı almak zorunda kaldığını, sözlü ve yazılı olarak defalarca ihtar edilmesine rağmen borçlarını ödememeye devam eden davacının eylemli olarak üyelikten çıkma iradesini ortaya koyduğunu, davacının iddiasının aksine, davalının kooperatif üyeliğinden ihraç edilmesine ilişkin sürecin kanuna uygun şekilde gerçekleştirildiğini, davacıya çıkartılan bir ve ikinci ihtarnamelere rağmen borcun ödenmediğini savunarak davanın reddine karar verilmesini talep etmiştir.
 
 …
@@ -142,6 +152,8 @@ O halde üç aylık dava açma süresi başlamadan açılan davanın süresinde 
 Bakırköy ... Asliye Ticaret Mahkemesinin 2023/.. Esas, 2025/.. Karar ve 18/11/2025 tarihli kararının 6100 sayılı HMK'nun 353/1-a.6 maddesi gereğince KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2026/174 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192512200)
 
 Kooperatif üyeliğinden ihraç üyenin mülkiyet ve üyelik haklarını doğrudan etkileyen ağır sonuçlar doğuran bir işlemdir. Bu nedenle gerek doktrinde ve gerekse yerleşik Yargıtay içtihatlarında ''ihraç kararının haklı, geçerli ve ana sözleşmeye uygun olduğunun ispat yükünün kooperatife ait olduğu'' kabul edilmektedir. Bu kapsamda ihraç kararının yerindeliği yönünden davacıdan iddianın teknik ve mali yönden ispat edilmesi beklenemez. Aksine kooperatifin ihraç kararına dayanak teşkil eden fiil veya olguların ana sözleşmede öngörülen ihraç sebeplerine uygun olduğunu, davacıya savunma hakkı tanındığını ve kararın ölçülülük ve dürüstlük kuralına uygun şekilde alındığını, somut ve inandırıcı deliller ile ortaya koyması gerekir. Dolayısıyla bu yönlerden ispat yükünün kooperatif üzerinde olduğunda bir tereddüt yoktur. İDM ce bu husus gözardı edilerek ispat yükünün fiilen davacıya yüklenmesi suretiyle hüküm kurulması usul ve yasaya aykırıdır.
 

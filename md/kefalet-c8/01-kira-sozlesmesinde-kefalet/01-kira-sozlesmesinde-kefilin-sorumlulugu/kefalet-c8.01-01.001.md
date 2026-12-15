@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 9. D. 2021/3004 E., 2023/4896 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1036685900)
+
 Dava konusu istem: Davacı şirket adına, 01/01/2012 tarihinde imzalanan otel kiralama ve yönetim (management) sözleşmelerine ilişkin damga vergisi beyanında bulunulmadığı yolunda alınan takdir komisyonu kararına dayanılarak 2012/Ocak dönemi için re'sen tarh edilen damga vergisi ve kesilen bir kat vergi ziyaı cezasının kaldırılması istemine ilişkindir.
 
 …
@@ -34,6 +36,8 @@ Bu durumda, 8 Seri No'lu Damga Vergisi Kanunu Genel Tebliği'nin 4. Kefalet Şer
 ...Bölge İdare Mahkemesi ... Vergi Dava Dairesinin ...tarih ve E:..., K:...sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2019/6181 E., 2021/5319 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722639400)
 
 İlk Derece Mahkemesi kararının özeti: ...İdare Mahkemesinin ...tarih ve E:..., K:...sayılı kararıyla; davacı Ecz. ...'ın kalfası ...'ı kendisiyle daha önce bir tanışıklığının bulunmamasına rağmen eczanenin açılışı sırasında kontratta kefil olarak göstermesi, kalfasına hesabından para çekilmesi için geniş vekalet vermiş olması, eczane işyerinin mal sahibi vekili ...'in Tuzla İlçe Sağlığı Müdürlüğü'ne bu eczanenin sahibinin Ecz. ... değil, kalfa ...olduğu yönünde tutanak altına alınan açıklaması, gerek davacı Ecz. ...'ın devir etmek istediği Ecz. ...'dan aldığını söylediği 150.000,00-TL'yi ne yaptığını mantıklı bir şekilde açıklayamaması gerekse eczaneyi devir almak isteyen ...'ın kredi borçları olmasına rağmen bu miktar parayı Banka yerine elinde tutmasının hayatın olağan akışına uygun olmaması hususları birlikte dikkate alındığında davacı Ecz. ...'ın, kalfaları ... ve ...kardeşler ile ...Eczanesini muvazaalı olarak işlettiği kanaatine varıldığından, davacı eczacının davalı idarece 6643 sayılı Kanunun 30/c maddesi uyarınca 180 gün süreyle sanat icrasından men cezasıyla cezalandırılmasını uygun bulmasına dair kararında mevzuat hükümlerine aykırılık görülmediğinden davanın reddine
 karar verilmiştir.
@@ -50,6 +54,8 @@ paranın hesaba aktarılarak gerçek bir devir işlemi varmış gibi gösterilme
 
 ## Danıştay 5. D. 2016/53932 E., 2021/4956 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/978499700)
+
 …
 
 ...Ben üniversite iki, üç ve dördüncü sınıfta birlikte kaldığım şahısları hatırladığım kadarıyla söylemem gerekirse H.T., S., ..., G.Ç. isimli şahıslardı... Staj dönemine başladığım ilk zamanlarda üniversiteden tanıdığım ... isimli şahıs bana bir ev kiralayacağını ancak kendisi henüz mülakatı kazanamadığı için maaşının olmadığı bu sebeple benim maaşım olduğu için, kira kontratı imzalanırken kefil olacak kişinin maaşı olması gerektiğini belirtti. Benden de kiracı kefili olmamı gerektiğini istedi. ... la birlikte ev sahibi ya da emlakçıyla bir kafede buluşarak bir kira sözleşmesini imzalayarak ev kiraladık... Benim kiraladığım döneme ilişkin olarak ... isimli şahsı üniversiteden tanırım. Kendisi Hakim iken ihraç olmuştur. ... o dönem murakıplık ya da sermurakıplık yaptığını düşünüyorum. Her ne kadar ... o dönemde Stajer hakim olmasa da yapı içerisinde görev almış olabilir... Bu evin kiralanması işleri ile ... ilgilendi. ... o dönemde Adli yargı mülakatına girecekti dolayısıyla sabit geliri yoktu. Ben de o dönem stajyer hakim olduğum ve maaşım olduğu için benden kefil olmamı istedi. Bende kıramayarak kabul ettim. Bu evin ne amaçlı kullanıldığını net olarak bilmiyorum.
@@ -60,6 +66,8 @@ Bu evin kirasının da ne şekilde ve kimler tarafından ödendiğini de bilmiyo
 Davacının bu karar nedeniyle yoksun kaldığı parasal haklarının yasal faiziyle birlikte ödenmesi ve özlük haklarının iadesi istemi yönünden DAVANIN REDDİNE …
 
 ## Danıştay 5. D. 2017/4731 E., 2021/2601 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994529700)
 
 Davacı tarafından, dava konusu işlemin savunması alınmadan tesis edildiği ileri sürülmekte olup, savunma alınmadan meslekten çıkarma kararı verilmesi, usul güvencesi sağlayan adil yargılanma hakkının sağladığı güvencelere aykırılık oluşturabilecek ise de, adil yargılanma hakkı, yargılamanın bütünü anlamında bir incelemeyi gerekli kıldığından daha önceki bir safhada savunma alınma yoluna gidilmemesi şeklinde gerçekleşmiş bir eksikliğin yargılama süreci içinde giderilmesinin mümkün olması, diğer taraftan olağanüstü hâli gerekli kılan durum ile 667 sayılı KHK’nın amacı, 3. ve 4. maddelerinde yargı mensupları ile kamu görevlilerine ilişkin düzenlenen tedbirlerin kapsamı ve içeriği dikkate alındığında, 667 sayılı KHK'de öngörülen meslekten veya kamu görevinden çıkarmanın, adli suç veya disiplin suçu işlenmesi karşılığında uygulanan yaptırımlardan farklı olarak terör örgütleri ile milli güvenliğe karşı faaliyette bulunduğu kabul edilen diğer yapıların kamu kurum ve kuruluşlarındaki varlığını ortadan kaldırmayı amaçlayan, geçici olmayan ve nihai sonuç doğuran “olağanüstü tedbir” niteliğini taşıması ve davaya konu Hâkimler ve Savcılar Yüksek Kurulu Genel Kurulu kararının, disiplin hukukuna
 ilişkin hükümlerin uygulanmasını gerektiren meslekten çıkarma cezası niteliğinde bulunmaması karşısında bu iddiaya itibar edilmemiştir.
@@ -75,6 +83,8 @@ Kira sözleşmesini ... kod adlı ... ... ile ben imzaladım. Ben kefil miydim, 
 Davacının bu karar nedeniyle yoksun kaldığı parasal haklarının yasal faiziyle birlikte ödenmesine karar verilmesi istemi yönünden DAVANIN REDDİNE …
 
 ## Yargıtay HGK 2022/951 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/790223500)
 
 Davacı vekili dava dilekçesinde; davalı (borçlu) ...'un alacaklılarından mal kaçırmak amacıyla adına kayıtlı villa ile dava dışı taşınmazını 19.08.2008 tarihinde davalı ...'e çok düşük bedelle sattığını, ancak villanın hâlen borçlu ve ailesi tarafından kullanıldığını, satış işleminin muvazaalı olduğunu ileri sürerek satış işleminin 818 sayılı Borçlar Kanunu'nun (BK) 18. maddesi gereğince iptaline, 2004 sayılı İcra ve İflas Kanunu’nun (İİK) 283/1. maddesinin kıyasen uygulanarak 350.041,53TL alacak yönünden haciz ve satış yetkisi tanınmasına, takip konusu alacağın dava tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -95,6 +105,8 @@ Muvazaa nedeniyle BK 18. md'ye dayalı olarak açılan bu davada, şartları ger
 
 ## Yargıtay HGK 2013/196 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77199300)
+
 Davalılar vekili savunmasında, ihtarnamenin tebliğ edilmediğini ve ödemelerin dikkate alınmadığını beyan ederek davanın reddini istemiştir.
 
 Mahkemece, davacının ödenmeyen kira alacağını talep edebileceği gerekçesiyle davanın kısmen kabulüne karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
@@ -105,11 +117,15 @@ Açıklanan maddi olgu, bozma ve direnme kararlarının kapsamları itibariyle H
 
 ## Yargıtay 12. HD 2024/4663 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1065237200)
+
 Kiracı olmayan kişi ya da kişiler hakkında tahliye talep edilmesi mümkün değildir. Şikayetçilerin kira sözleşmesini müteselsil kefil sıfatıyla imzaladıkları, tahliye kararının kiracı şirket hakkında verildiği görülmekle şikayetçiler hakkında verilmiş bir tahliye kararı olmadığı gibi tahliye işlemi de bulunmadığı nazara alındığında şikayetçi borçluların şikayette bulunmakta hukuki yararlarının bulunmadığı gerekçesi ile şikayetin usulden reddi gerekirken işin esası incelenerek reddi isabetsiz olup Bölge Adliye Mahkemesince; HMK'nun 353/1-b-2. maddesi gereğince, ilk derece mahkemesi kararının bu yönden düzeltilerek yeniden esas hakkında bir karar verilmesi gerekirken,istinaf başvurusunun esastan reddine karar verilmesi doğru değil ise de sonuçta istem reddedildiğinden sonucu itibariyle doğru olan Bölge Adliye Mahkemesi kararının onanması gerekmiştir.
 
 SONUÇ: Şikayetçilerin yerinde görülmeyen tüm temyiz itirazlarının reddiyle, sonucu itibarı ile doğru olan Bölge Adliye Mahkemesi kararının 5311 Sayılı Kanun ile değişik İİK'nin 364/2. maddesi göndermesiyle uygulanması gereken 6100 Sayılı HMK'nin 370. maddeleri uyarınca ONANMASINA …
 
 ## Yargıtay 3. HD 2021/7612 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/691150500)
 
 Davacılar; davacılardan ....Yay.San.Tic.Ltd.Şti. ile davalı arasında 17/10/2007 başlangıç tarihli iki yıl süreli kira sözleşmesi bulunduğunu, diğer davacı ...'nin ise sözleşmede kefil olarak imzasının bulunduğunu, kiralananın ısıtılmasında sıkıntı yaşanması nedeniyle 31/07/2008 tarihli ihtarname ile akdin feshedilerek kiralananın tahliye edildiği hususunun davalıya bildirildiğini, buna rağmen davalı tarafından 17/09/2008- 17/09/2009 tarihleri arasında birikmiş 26.000 TL kira bedeli ödenmediğinden bahisle aleyhlerinde haksız olarak takip başlatıldığını belirterek takip nedeniyle borçlu olmadıklarının tespiti ile davalı aleyhine kötü niyet tazminatına hükmedilmesini istemişlerdir.
 
@@ -126,6 +142,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100
 
 ## Yargıtay 3. HD 2021/1449 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/653430700)
+
 Davalı ...; kira bedellerini ödediğini, ihtirazi kayıt olmaksızın kira bedellerinin kabul edildiğini, ödeme belgelerini sunacağını belirterek davanın reddini istemiştir.
 
 …
@@ -141,6 +159,8 @@ Mahkemece bozmaya uyularak yapılan yargılama sonucunda; sözleşmenin bitimind
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle davacının sair temyiz itirazlarının reddine, ikinci bentte açıklanan nedenlerle hüküm fıkrasının 2. bendinde yer alan "Davacının asıl alacak olan 282.604,00 TL'nin %20'si oranındaki 56.520,80 TL Kötü niyet tazminatının davacıdan alınarak davalı ...'a verilmesine," ifadesi çıkartılarak, yerine "davalı ...’ın kötüniyet tazminatı talebinin reddine" ifadesinin yazılması suretiyle hükmün davacı lehine düzeltilmesine; üçüncü bentte açıklanan nedenlerle davalı ...’ın temyiz itirazının kabulü ile hüküm fıkrasının 3. bendinde yer alan " 1.450,00 TL" ifadesi çıkartılarak, yerine "28.232,28 TL" ifadesinin yazılması suretiyle de hükmün davalı ... lehine düzeltilmesine ve düzeltilmiş bu şekliyle ONANMASINA …
 
 ## Yargıtay 3. HD 2019/2200 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/493453200)
 
 Davacı, davalı tarafın adi kefil olduğu 01/04/2014 başlangıç tarihli kira sözleşmesine istinaden davalıyla dava dışı borçlu ... aleyhine 2011 yılı Ekim , Kasım ayları kira bedeli ile, sözleşmenin hususi şartlar bölümünün 19. maddesi gereği muaccel hale gelen 2011 Aralık, 2012 Ocak , Şubat, Mart kira bedelleri toplamı ile 2 aylık gecikme zammı olmak üzere toplam 7.440,00 TL bakiye kira alacağı için ...
 
@@ -161,6 +181,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün davalı yararı
 …
 
 ## Yargıtay 3. HD 2018/11140 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/463169400)
 
 Davacı; maliki olduğu taşınmaz için akdedilen 15/09/2012 başlangıç tarihli kira sözleşmesinde davalı şirketin kiracı, diğer davalı gerçek kişinin ise müşterek borçlu müteselsil kefil sıfatına sahip olduğu; sözleşmenin 2 yıl süre ile yapıldığı; sözleşmenin 4 maddesine göre kira müddetinin sonunda 15/09/2014 günü mecuru boş olarak teslim etmeleri gerekirken, 11/12/2014 günü teslim aldıklarını, kiracının ve dolayısıyla kefilin kira müddeti sonunda mecuru geç teslim etmeleri durumunda doğacak bir aylık kira bedeli ve tahliyede gecikecek her gün için işleyecek 300 USD kira bedelinin tahsili amacıyla davalılar aleyhine icra takibi başlatıldığını davalıların haksız itirazları nedeniyle takibin durduğunu savunarak, itirazın iptali ile takibin devamına, davalıların alacağın %20'si oranında icra inkar tazminatının tahsiline karar verilmesini istemiştir.
 
@@ -186,6 +208,8 @@ SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle tarafların sair temyiz 
 
 ## Yargıtay 8. HD 2018/10919 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/418996800)
+
 Taraflar arasında düzenlenen kira sözleşmesinin hususi şartlar bölümünün muacceliyet koşuluna yer verildiği görülmekte ise de, yeni yasal düzenleme karşısında bu koşulun davalı kiracının sıfatı ve kiralananın niteliğine göre geçersiz hale geldiğinin kabulü gerekir. Bu durumda mahkemece değerlendirmenin takip tarihi itibariyle muaccel hale gelen kira alacağı üzerinden yapılması gerekir. Davalı borçlu takip tarihinden sonraki 2016 Mart, Nisan ve Mayıs aylarına ilişkin kira sözleşmesinin hususi şartlar uyarınca muaccel hale gelen kira bedellerinin yukarıda izah edildiği üzere istenemeyeceği dikkate alınarak karar verilmesi gerekirken yazılı gerekçe ile davanın bu aylara ait kira bedellerini de kapsayacak şekilde karar verilmesi doğru değildir.Öte yandan ; Davada dayanılan ve karara esas alınan 05.06.2011 başlangıç tarihli ve bir yıl süreli kira sözleşmesini davalı ... (Günver) müteselsil kefil sıfatıyla imzalamıştır. Kira sözleşmesinin özel şartlar bölümünün 18. maddesinde kefaletin kontratın ilk yapıldığındaki kira dönemi ve belirlenen süre için devam edeceği kararlaştırılmış olup bu şart tarafları bağlar.
 Davaya konu icra takibine konu edilen kira alacağı ilk kira süresinin bittiği dönemden sonraki yasa gereği uzayan 05.06.2015 – 05.06.2016 kira dönemine ilişkin bulunduğundan davalı borçlu kefil borçtan sorumlu tutulamaz. Açıklanan bu maddi ve hukuki olgular karşısında davalı kefil hakkındaki istemin reddine karar vermek gerekirken yazılı şekilde karar verilmesi isabetsiz olmuştur.
 
@@ -194,6 +218,8 @@ SONUÇ: Yukarıda (2) no.lu bentte açıklanan nedenle, davalı borçluların al
 …
 
 ## Yargıtay 8. HD 2018/10678 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/419136300)
 
 Davalı kefilin temyiz itirazlarına gelince ; Takibe dayanak yapılan ve karara esas alınan 15.12.2009 başlangıç tarihli ve bir yıl süreli kira sözleşmesi konusunda taraflar arasında bir uyuşmazlık bulunmamaktadır. Davalı ... kira sözleşmesini müteselsil kefil sıfatıyla imzalamıştır. Davacı 08.10.2015 tarihinde başlatmış olduğu icra takibinde 15.09.2010 ve 15/09/2015 tarihleri arasındaki kira parasını ve işlemiş faizi olarak toplam 34.923,88 TL'nin tahsilini istemiştir. Davaya konu kira sözleşmesi kiraya veren ... ile kiracı ... arasında 15.12.2009 tarihli bir yıl süreli olarak düzenlenmiş,davalı ... ise müteselsil kefil olarak sözleşmeyi imzalamıştır. Kira sözleşmesinin hususi şartlar bölümünün 16. maddesinde kefaletin kiracının kiralananda kaldığı müddetçe kefilin sorunluluğunun devam edeceği kararlaştırılmış ise de kefilin Sorumlu olacağı süre ve sorumlu tutulacağı azami miktar gösterilmemiştir. Borçlar Kanunu'nun 484. maddesi hükmü gereğince kefaletin geçerliliği kefilin sorumlu olacağı miktar ve kefalet süresinin belirlenmesi koşuluna bağlıdır.
 Bu nedenle ne kadar uzayacağı belirsiz bir kira süresine ilişkin olan ve kefili sınırsız bir sorumluluk altına sokan sözleşme hükmü geçerli değildir. Davaya konu icra takibine konu edilen kira alacağından ilk kira süresinin bittiği dönemden sonraki, yasa gereği uzayan 15.12.2010 ve 15/09/2015 kira alacağına ilişkin dönemlerden, Borçlar Kanunu 484. 12.4.1994 gün ve 14/13 sayılı İBK. ve 22.3.2006 gün 6-78/88 sayılı H.G.K. Uyarınca davalı borçlu kefil sorumlu tutulamaz. Açıklanan bu maddi ve hukuki olgular karşısında davalı kefilin 2010 yıl Eylül, Ekim, Kasım ayları kira parasından sorumlu olacağı uzayan dönem kirasından sorumlu tutulamayacağı değerlendirilerek sonucuna göre karar verilmesi gerekirken yazılı şekilde davalı kefil yönünden de davanın tümden kabulüne karar verilmesi doğru değildir.

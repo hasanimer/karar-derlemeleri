@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2026/262 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194193100)
+
 Davalı vekili cevap dilekçesinde özetle;
 Davacı şirketin taraf olduğu toplam 35 adet dava ve hukuki iş müvekkili tarafından yaklaşık 2 yıl boyunca takip edildiğini, müvekkilinin avukatlığını üstlendiği önemli davalı, davacı şirket lehine sonuçlandığını, bu davalardan yaklaşık 20 milyon doları bulan davaları kazandığını, bu kazanımlara rağmen davacı yanın avukatlık ücret borcunu ödemediğini, lehe sonuçlanan davalardan elde edilecek mahkeme vekalet ücretlerine de el koymak için müvekkilini azlettiğini, müvekkilinin emeğini karşılıksız bıraktığını, müvekkilinin haksız azledilince, davacı yan tarafından 15/09/2008 tarihli sözleşme ile keşide edilerek müvekkiline verilen 183.000-TL tutardaki vekalet ücretine ilişkin bono 30/09/2009 tarihinde Şişli 7.İcra Müdürlüğü'nün... esas sayılı dosyası üzerinden icra takibine konulduğunu, davacı yanın itirazı ile Şişli 3.İcra Hukuk Mahkemesi'nin 2009/1663 esas 2010/1290 karar sayılı 24/11/2010 tarihli kararı ile red edildiğini, böylece avukatlık ücreti icra kanalı ile davacı yandan tahsil edildiğini, davacı yan dava dilekçesinde haksız ve gerçek dışı iddialar ortaya attığını, avukatlık ücretinin istirdadını sağlamaya çalıştığını, davacı yan dava dilekçesinin 2.bendinde müvekkili dosyaları
 gereği gibi takip etmediğinden azlettiği iddialarının gerçek olmadığını, azilnamede bu yönde tek bir beyan dahi olmadığını, ücret alacağının icra takibine konulması üzerine bu iddiayı ortaya attığını, müvekkilinin kazandırdığı dava ve ücretleri göz önüne alındığında işini layığı ile yaptığı ortada olduğunu, davacı grubun (dava dışı) bir şirketinin avukatlığını hala müvekkilinin yürüttüğünü , özetle müvekkilinin 2 yıl süresince ücretinin ödenmesini beklediğini, buna rağmen davaları en iyi şekilde takip etmeye devam ettiğini, fakat en sonunda haksız bir şekilde azledilince davacı yanın kötü niyetli olduğu anlaşıldığı ve bono icra takibine konulduğu, müvekkilinin avukatlık hizmetine başladıktan 3 yıl sonra ancak icra yolu ile emeğinin karşılığını alabildiğini belirterek davanın reddini talep ve dava etmiştir.İlk derece mahkemesince yapılan yargılama sonunda; "...Somut olayda kesinleşen Giresun 1.
@@ -45,6 +47,8 @@ Maddesinde, istifa veya haksız azil halinde avukatın hak ve yükümlülükleri
 Usûl ve yasaya uygun İstanbul 16. Asliye Ticaret Mahkemesi'nin 06/02/2024 tarih ve 2014/732 E., 2024/66 K. sayılı kararına karşı davalı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 18. HD 2025/1762 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182922700)
 
 Davalı ...
 
@@ -72,6 +76,8 @@ sayılı 01.11.2012 tarihli ilamı ile “davalı yanın ıslah edilen miktarla 
 
 ## İstanbul BAM 9. HD 2025/636 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1138675500)
+
 Maddesince mahkemece ilgili Gaziantep Barosu'na müzekkere yazılarak sorulması gerekirken veya davacı asile duruşma gününü tebliğ etmesi gerekirken dosyanın işlemden kaldırılmasına karar verilmesi hukuka aykırı olduğunu, hakkında verilen yasaklılık kararı 06.01.2025 tarihinde kaldırıldığını, bu süre zarfında mahkemece davanın açılmamış sayılmasına karar verildiğini, mahkemece resen aynı vekalette ismi yer alan Av. ... 'in vekil kaydı yapılmış olmasına rağmen duruşma gününü bildirir tensip zaptı ...'e de tebliğ edilmediğini belirterek istinaf yasa yoluna başvurmuştur.HMK'nın 355. maddesi kapsamında istinaf itirazları ve kamu düzenine ilişkin hususlarla sınırlı olarak yapılan inceleme sonunda: 6100 sayılı Hukuk Muhakemeleri Kanunu’nun “Tarafların Duruşmaya Gelmemesi, Sonuçları ve Davanın Açılmamış Sayılması” başlığını taşıyan 150. maddesinin 2. fıkrasında “Usulüne uygun şekilde davet edilmiş olan taraflardan biri duruşmaya gelir, diğeri gelmezse, gelen tarafın talebi üzerine, yargılamaya gelmeyen tarafın yokluğunda devam edilir veya dosya işlemden kaldırılır.
 Geçerli bir özrü olmaksızın duruşmaya gelmeyen taraf, yokluğunda yapılan işlemlere itiraz edemez.” hükmüne yer verilmiştir.Avukatlık Kanunu'nun 42. maddesinde göre, bir avukatın ölümü veya meslekten yahut işten çıkarılması veya işten yasaklanması yahut geçici olarak iş yapamaz duruma gelmesi hallerinde, avukatın kayıtlı olduğu baro başkanının, ilgililerin yazılı istemi üzerine veya iş sahiplerinin yazılı muvafakatini almak şartıyla, işleri geçici olarak takip etmek ve yürütmek için kendi barosuna kayıtlı bir avukatı görevlendireceği ve dosyaları kendisine devir ve teslim edeceği ayrıca durumu mahkemelere ve gerekli göreceği yerlere bildireceği düzenlenmiştir.
 
@@ -86,6 +92,8 @@ Ancak Av. ... hakkında,Gaziantep Barosunun ... sayılı Disiplin Kurulu Kararı
 KARAR:Gerekçesi yukarıda açıklandığı üzere:1-Davacı vekilinin istinaf başvurusunun KABULÜ ile yukarıda esas ve karar numarası belirtilen İlk Derece Mahkemesi kararının HMK'nın 353/1-a/6. maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2025/557 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1150470000)
 
 Davacı; davalı tarafından, maliki bulunduğu ... plakalı araca ilişkin Ankara 23. İcra Müdürlüğü'nün 2019/4723 E. numaralı dosyası ile 06/04/2019 tarihinde, aleyhine Taşınır Rehninin Paraya Çevrilmesi Yolu ile icra takibi başlatıldığını, icra takibine ve rehin hakkına itiraz etmesi üzerine takibin durduğunu, davalının, Ankara 5. Asliye Ticaret Mahkemesi'nin 2019/385 Esas sayılı dosyasında itirazın iptali davası açtığını, yapılan yargılama sonucunda mahkeme tarafından, 09/12/2019 tarihli ilam ile,"... rehnin neyi güvence altına aldığı belli olmadığı gibi, anılan davalının rehinli aracında maliki olmadığı, bu itibarla geçersiz olan rehin sözleşmesine dayalı olarak taşınır rehninin paraya çevrilmesi yoluyla takip yapılamayacağı.." gerekçesiyle; " davanın reddine" dair karar verildiğini, davalı tarafın istinafı üzerine Ankara BAM 21. Hukuk Dairesi'nin 2020/327 E., 2022/231 K. sayılı kararı ile istinaf başvurusunun esastan reddine ilişkin kesin olarak karar verildiğini, bunun üzerine keşide edilen Ankara 66.
 Noterliği 04/04/2022 tarih, 07977 yevmiye numaralı ihtarname ile, kesinleşen karar doğrultusunda araçtaki şerhin kaldırılmasına yönelik davalıdan talepte bulunulduğu halde davalının, talebini, hukuki dayanaktan yoksun olduğu gerekçesiyle reddettiğini ve araç üzerindeki rehni kaldırmadığını, işbu davayı açmak mecburiyetinde bırakan davalının, 6100 sayılı Hukuk Muhakemeleri Kanunu 329. Madde anlamında "kötüniyet sahibi" olduğunu, şirket ile vekili arasında bu davaya ilişkin Avukatlık Ücret Sözleşmesi imzalanarak 5.100-TL avukatlık ücreti ödendiğini belirterek; araç üzerindeki rehnin kaldırılmasına, HMK'nın 329. maddesi ve AAÜT'nin 23. maddesi uyarınca, 5.100-TL avukatlık ücretinin davalı tarafından, davacı şirkete ödenmesine, davalının, HMK 329/2. Maddesi uyarınca disiplin cezasına mahkum edilmesine karar verilmesini talep ve dava etmiştir.

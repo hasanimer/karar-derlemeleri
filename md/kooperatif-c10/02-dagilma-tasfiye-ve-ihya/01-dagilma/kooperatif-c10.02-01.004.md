@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2017/5373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/359198300)
+
 Davacı-davalı ... i vekili, evlilik birliği içinde davalı erkek adına satın alınan dört adet araç yönünden edinilmiş malların tasfiyesi ile fazlaya ilişkin hakları saklı kalmak üzere 10.000,00 TL'nin faizi ile tahsilini talep etmiş, karşı davanın reddini savunmuştur.
 
 Davalı-davacı ... vekili, evlilik birliği içinde karşı davalı kadının adına kayıtlı ...'da bir adet taşınmaz ile resmi olarak adına kayıtlı olmasada aslında dava dışı ablası ile 1/2 hisse sahibi olduğu ...'da bir adet taşınmazı bulunduğunu, bu taşınmazlardan ayrıca kira geliri elde ettiğini, karşı davalı kadının işyerinden alacağı kıdem tazminatı, .....evin hasar görmesi nedeniyle site yönetiminden alacağı tazminat, asıl davaya konu edilen araçlarla ilgili kredi borçları ve evlilik birliği içinde satın alınan ev eşyaları bulunduğunu belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla 10.000,00 TL katılma alacağının faiziyle birlikte tahsilini talep etmiş, 03.12.2014 tarihli harcını yatırdıkları dilekçe ile bilirkişi raporunda ...'daki karşı davalı adına kayıtlı evin değeri 80.000,00 TL belirlendiğinden 40.000,00 TL katılma alacağı talep ettiklerini bildirmiştir.
@@ -34,12 +36,16 @@ SONUÇ: Temyiz olunan kararın yukarıda (2) nolu bentte gösterilen nedenlerle 
 
 ## Yargıtay 20. HD 2017/4993 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/350107700)
+
 …
 
 ... Sulh Hukuk Mahkemesi ise davacı-karşı davalı ile davalı-karşı davacı arasında yazılı veya sözlü kira sözleşmesinin bulunmadığı, kira sözleşmesinin davalı-karşı davacı ile ihbar olunan... Kooperatif Başkanlığı arasında olduğu, dava konusu taşınmazın daha önceden... Sitesi Yapı Kooperatif Başkanlığına ait olduğu ve davalı-karşı davacının da bu taşınmazda kiracı olduğu ancak kooperatif genel kurulunca dava konusu taşınmazın satışına karar verilerek davalı-karşı davacı ile aralarında yapılmış olan kira sözleşmesinin tek taraflı olarak feshedildiği, kira sözleşmesinin kooperatif başkanlığınca feshedilmesinden sonra dava konusu taşınmazın yeni malik davacı-karşı davalıya satılmış olduğu, yeni malik davacı-karşı davalının dava konusu taşınmazı kira sözleşmesi ile yükümlü olmadan satın almış olduğu, davalı-karşı davacı tarafından da yeni malik davacı-karşı davalıya ödenmekte olan herhangi bir kira bedelinin bulunmadığı, davalı-karşı davacının da davacı-karşı davalıyı kiraya veren olarak kabul etmediği, bu nedenle davalı-karşı davacı ile ihbar olunan...
 Yapı Kooperatif Başkanlığı arasında yapılmış olan kira sözleşmesinden yeni malik davacı-karşı davalının sorumlu olmayacağı, davacı-karşı davalı ile davalı-karşı davacı arasında herhangi bir kira sözleşmesi de bulunmadığından davacı-karşı davalının malik olduğu taşınmazına davalı-karşı davacının vaki müdahalesinin önlenmesine ilişkin davanın ve davalı-karşı davacı tarafından açılmış olan dava konusu parselin mülkiyetinin TMK'nın 725. maddesi uyarınca tesciline ilişkin karşı davanın da 6100 Sayılı HMK'nın 2/1. maddesinde sayılan mal varlığına ilişkin davalardan olduğu gerekçesiyle görevsizlik yönünde hüküm kurulmuştur.
 
 ## Yargıtay 3. HD 2017/2598 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/357276500)
 
 Davacı vekili, taraflar arasında davalıya ait kamyon garajında bulunan dükkanın, lokanta ve çay ocağı olarak kullanılmak üzere 05/04/2006 tarihli, yirmi yıl süreli kira sözleşmesi ile kiralandığını, kooperatifin 2009 yılı içerisinde bulunduğu yerden taşındığını, müvekkiline yeni adreste yer verilmediğini, 10/05/2010 tarihli ihtarnamede müvekkiline, yeni faaliyet yerinde, eski işyeri ile emsal olabilecek nitelikte, lokanta olarak işletebileceği bir işyerinin tahsis edilmesinin bildirildiğini ancak herhangi bir cevap alınamadığını belirterek kira sözleşmesi devam etmesine rağmen müvekkiline işyeri tahsis edilmemesi nedeniyle oluşan ve halen devam eden maddi zararlarının şimdilik 10.000 TL kısmının ihtarnamenin tebliğ tarihinden itibaren işleyen yasal faizi ile davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -56,6 +62,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 23. HD 2017/382 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/302078200)
+
 Mahkemece iddia, savunma, bilirkişi raporu ve dosya kapsamına göre, davalının üyeliğinin iflas tarihine kadar devam ettiği, iflas tarihine kadar olan döneme ait aidatları ödemekle yükümlü olduğu, davacının ancak kooperatifin iflas tarihi itibariyle kooperatiften alacaklı konuma geçeceği, bu durumda ödemiş olduğu aidat bedelinin iadesi veya mahsubunun mümkün olmadığı, davacının önce kooperatife olan borçlarını ödeyeceği, daha sonra alacağının tahsilini talep edebileceğinden asıl davada davanın reddine, birleşen davada taleple bağlılık kuralı gereği 24.750,00 TL alacağın davalıdan tahsili ile iflas masasına alacak kaydına karar verilmiştir.
 
 …
@@ -68,12 +76,16 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, hükmün BOZULMAS
 
 ## Yargıtay 18. HD 2016/8072 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/228573500)
+
 4631 sayılı Hayvan Islahı Hakkındaki kanun, 5996 sayılı .... Kanunu'nun 47/6. maddesi ile yürürlükten kaldırılmıştır. Bu Kanunun Geçici 2.maddesinde, bu maddenin yürürlüğe girdiği tarihte kurulu bulunan ıslah amaçlı hayvan yetiştirici birlikleri ile merkez birliklerinin faaliyetlerine devam edeceği hükme bağlanmıştır. 5996 sayılı Kanunun 10/f maddesinin üçüncü bendinde ıslah amaçlı yetiştirici birliklerinin kuruluş organları çalışma usul ve esasları ile dağılma ve tasfiyesine ilişkin olarak bu kanunda hüküm bulunmayan hallerde de Kooperatifler Kanunu hükümlerinin uygulanacağı öngörülmüştür. O halde yönetim kurulunca alınan çıkarma kararına karşı mahkemeye dava açılıp açılamayacağı sorunu 1163 sayılı Kooperatifler Kanunu'nun hükümlerine göre çözümlenecektir. 1163 sayılı Kooperatifler Kanunu'nun 99.maddesine göre, bu kanunda düzenlenen hususlardan doğan hukuk davaları, tarafların tacir olup olmadıklarına bakılmaksızın ticari dava sayılır. Dava tarihinden önce 01.07.2012 tarihinde yürürlüğe giren 6102 sayılı Türk Ticaret Kanunu'nun 4 ve 5.maddelerine göre ticari davalara bakmakla asliye ticaret mahkemesi görevlidir.
 O halde Asliye Ticaret Mahkemesinin görevli olduğu belirtilerek görevsizlik kararı verilmesi gerekirken işin esası hakkında karar verilmesi doğru görülmemiştir.
 
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile şimdilik diğer yönleri incelenmeksizin hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 23. HD 2016/2944 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/247047300)
 
 Davalı vekili, konut yapı kooperatifinden işletme kooperatifine geçişin son tapunun verildiği tarihten itibaren 6 ay içerisinde usulüne uygun olarak gerçekleştiğini, 12.06.2005 tarihli genel kurulda işletme kooperatifine geçiş hususunda alınan kararın bozulması ve kooperatifin tasfiyesi talebiyle açılan davanın reddedildiğini, çok katlı binalarda oturan üyelerin azınlıkta kaldığı ve haklarının ihlâl edildiği iddiasının gerçek dışı olduğunu savunarak, asıl ve birleşen davanın reddini istemiştir.
 
@@ -87,6 +99,8 @@ anlaşılmasına göre davanın reddine karar verilmesi gerekirken, yanılgılı
 SONUÇ: Yukarıda açıklanan nedenlerle, asıl ve birleşen davada davacılar vekilinin tüm temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 23. HD 2016/2070 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/237641100)
 
 Davacı vekili, 18.11.1994 tarihinde ticaret siciline tescil edilerek faaliyetine başlayan davalı kooperatifin üç yıl olağan genel kurul toplantısını yapamadığını, bu nedenle Kooperatifler Kanunu’nun 81/6. maddesi uyarınca feshi gerektiğini ileri sürerek, davalı kooperatifin feshi ile tasfiye memuru atanmasını talep ve dava etmiştir.
 
@@ -104,6 +118,8 @@ ise de, karar sonucu itibariyle doğru olduğundan, HUMK'nın 438/son maddesi uy
 SONUÇ: Yukarıda (1) no'lu bentte açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazlarının reddine, (2) no'lu bentte açıklanan nedenlerle hükmün gerekçesi kısmen değiştirilerek ve "HÜKÜM" fıkrasının 1.bendi çıkarılarak, yerine l.bent olarak," Davanın hukuki yarara ilişkin dava şartı noksanlığından HMK'nın 114/1-h ve 115/2 madde hükümleri uyarınca usulden reddine" ibarelerinin yazılması suretiyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 23. HD 2016/1599 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/232180200)
 
 Davacı vekili, müvekkilinin 1987 yılında kurulan ...üye olduğunu, söz konusu kooperatifin kabul ettiği anasözleşmede "Amaç ve Faaliyet" başlıklı 6. maddesinde kooperatifin amacının, kooperatif ortaklarının konut ihtiyacını karşılamak olduğunu, anasözleşmeye göre kooperatifin süresinin 30 yıl olduğunu ve süresinin dolmasına takriben 3 yıl kaldığını, bu süre zarfında tüm ortakların konut ihtiyacının karşılanmasının imkânsız olduğunu, genel kurul toplantılarında bir kısım kararlar alındığını, ancak kooperatifin faaliyetlerini gerçekleştiremediğini ve ortakların konut ihtiyacının karşılanamadığını, kooperatifin...dönem aidat borcunun bulunduğunu ve borç ödenmediği için kooperatifin askıya alındığını, kooperatif başkan ve yönetim kurulu üyelerinin yapılan yıllık olağan genel kurul toplantılarında özellikle müvekkilinin ve bir kısım ortakların adreslerinin yurt dışında olması sebebi ile toplantıları kendi aralarında gerçekleştirdiklerini, 2007 ve 2008 yıllarında hazirun cetvelinde toplantı yeter sayısının sağlanmasına rağmen müvekkili...isimli ortaklar adına sözde vekaletleri kullanarak, müvekkilinin tamamen bilgisi hilafına ve yetkisiz şekilde... kişilerin vekaleten imzalar attıklarını,
 bununla ilgili savcılığa şikayette bulunduklarını ve ceza davasının açıldığını, geçen zamana rağmen kooperatifin amacına ulaşmadığını ve şu anda da ulaşmasının imkânsız gözüktüğünü ileri sürerek, davalı...amacına ulaşma imkânının bulunmadığının tespiti ile tasfiyesini, kooperatife ait taşınmazlar satılarak ortaklara payları oranında paylaştırılmasını talep ve dava etmiştir.
@@ -123,6 +139,8 @@ Bu durumda mahkemece, davalı tarafça yargılama aşamasında 23.01.2015 tarihl
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, davacı vekilinin diğer, davalı vekilinin tüm temyiz itirazlarının kabulü ile hükmün, taraflar yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2016/1044 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/237555300)
 
 Davacı vekili, müvekkili şirketin ... Konut Yapı Kooperatifi'nden olan alacağının tahsili amacıyla ...4. İcra Müdürlüğü'nün 2013/2031 E. sayılı dosyası ile icra takibi yapıldığını, icra takibi devam ederken kooperatifin sicilden terkin edildiğini, tasfiye işlemlerinin yasaya uygun olmadığını, kooperatifin yeniden ihyası gerektiğini ileri sürerek,...
 
@@ -144,9 +162,13 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalılar ... ve
 
 ## Yargıtay 15. HD 2016/703 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/194888600)
+
 Yargıtay ilâmında belirtilen gerektirici nedenler karşısında ve özellikle mahkemece keşfen yaptırılan bilirkişi incelemesinde davacı yüklenicinin gerçekleştirmiş olduğu imalât tutarının, delil tespitinde saptanan miktarın altında bulunmasına ve mahkemece tespit raporunda belirlenen miktarın karara esas alınması doğru değilse de, temyiz edenin sıfatına göre, hükmün onanmasında bir isabetsizlik bulunmamasına, davalı iş sahibi kooperatifin teslim tarihinde sözleşmeyi feshetmeyerek uzun süre beklendikten ve yükleniciye yeni bir süre verilmeksizin gerekçesiz olarak sözleşmeyi feshetmesi usul ve yasaya aykırı bulunmakla, tarafların fesihte ortak kusurlu olduğunun anlaşılmasına göre asıl davada davacı birleşen davada davalı yüklenici Mirasçıları ... ve .. vekillerinin HUMK’nın 440.
 
 ## Yargıtay 8. HD 2015/21568 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/400283400)
 
 Davacı vekili, evlilik birliği içinde 1991 ve 1996 yıllarında üye olunan iki adet kooperatifin gerek edinilmesi gerekse aidatların ödenmesine davacının katkıda bulunduğunu, bu taşınmazlar üzerinde 1/2 oranda hak sahibi olduğunu açıklayarak fazlaya ilişkin hakları saklı kalmak üzere şimdilik 10.000 TL katkı payı alacağının yasal faiziyle birlikte davalıdan tahsilini istemiş, harcını da tamamladığı 18.09.2013 tarihli dilekçe ile talebini; dosyada mevcut bilirkişiler raporuyla belirlenen 266.280 TL alacağın dava tarihinden geçerli olmak koşuluyla yasal faiziyle birlikte davalı taraftan tahsili şeklinde ıslah etmiştir.
 
@@ -167,6 +189,8 @@ SONUÇ: Yukarıda (2) ve (3) numaralı bentlerde gösterilen sebepler ve gerekç
 
 ## Yargıtay 12. HD 2015/18268 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/181795700)
+
 Somut olayda, 17.02.2014 tarihli kooperatif hisse devri sözleşmesi ile borçlu tarafından, ...'ndeki 7 ve 52 numaralı üyelik pay ve hissselerinin tamamının şikayetçiye devredildiği, borçlu hakkında yapılan icra takibi nedeniyle söz konusu kooperatif hisselerine 17.6.2014 tarihinde haciz konulduğu anlaşılmıştır. Buna göre, şikayetçi tarafından, hacizden önceki bir tarihte, borçlunun kooperatif hissesi devralındığından, şikayetçinin, şikayette aktif husumet ehliyetinin bulunduğunun kabulü gerekir.
 
 Öte yandan 1163 sayılı Kooperatifler Kanunu'nun 19/son maddesi uyarınca; bir ortağın kişisel alacaklısı, ancak ortağın faiz ve gelir-gider farklarından payına düşen miktarı ve kooperatifin dağılmasında ona ödenebilecek payı haczettirebilir. ... 'nin 03.11.2014 tarihli cevabi yazısından anlaşıldığı üzere, kooperatifin tasfiye edilmediği ve faal durumda olduğu görüldüğünden, anılan madde hükmüne göre kooperatif hissesine haciz konulması mümkün değildir. Bu husus kamu düzenine ilişkindir.
@@ -176,6 +200,8 @@ Somut olayda, 17.02.2014 tarihli kooperatif hisse devri sözleşmesi ile borçlu
 SONUÇ : Şikayetçinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 23. HD 2015/8542 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/203882100)
 
 Davacı vekili, müvekkilinin 1997 yılında davalı kooperatife üye olduğunu, genel kurul kararları ile belirlenen aidat tutarlarını kooperatifin banka hesabına makbuz karşılığında ödediğini, ödenen toplam tutarın 41.486,00 TL olduğunu, çekilen kur'ada davacıya A-20 Blok, 8. kat 33 numaralı dairenin isabet ettiğini, ancak söz konusu binaya ilişkin henüz inşaatın temelinin dahi atılmadığını, davalı kooperatife yapmış olduğu sözlü başvurulardan da olumlu cevap alamadığını, Yargıtay'ın yerleşik içtihatlarına göre aradan geçen uzun zamanın artık davacının tahammül sınırlarını aştığını, bu suretle davalı kooperatifin sözleşme ile yüklendiği edim borcunu ifada temerrüde düştüğünü, yapılacak inşaatın temelinin dahi atılmamış olmasının davacı açısından haklı nedenle üyelik sözleşmesinin feshine sebebi oluşturduğunu ileri sürerek, haklı sebeple üyeliğin feshini ve ödenen 41.486,00 TL'nin ödeme tarihinden itibaren ticari faizi ile tahsilini talep ve dava etmiştir.
 

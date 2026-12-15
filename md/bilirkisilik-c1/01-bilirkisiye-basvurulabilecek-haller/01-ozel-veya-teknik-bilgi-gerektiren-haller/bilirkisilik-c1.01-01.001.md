@@ -61,6 +61,8 @@ Kuralla, kendi görev alanlarıyla ilgili olarak uzmanlığı olan kurumlara,el 
 
 ## Danıştay 8. D. 2024/1036 E., 2025/7004 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183036300)
+
 2577 sayılı Kanun'un 6754 sayılı Kanun'la değişik 31. maddesinde; bilirkişilerin, bilirkişilik bölge kurulları tarafından hazırlanan listelerden seçileceği ve bilirkişiler hakkında Bilirkişilik Kanunu ve 12/1/2011 tarihli ve 6100 sayılı Hukuk Muhakemeleri Kanunu'nun ilgili hükümlerinin uygulanacağı kuralına yer verilmiş; 6100 sayılı Hukuk Muhakemeleri Kanunu'nun ''Bilirkişiye başvurulmasını gerektiren hâller'' başlığını taşıyan 266. maddesinde ise; mahkemenin, çözümü hukuk dışında, özel veya teknik bilgiyi gerektiren hâllerde, taraflardan birinin talebi üzerine yahut kendiliğinden, bilirkişinin oy ve görüşünün alınmasına karar vereceği kurala bağlamıştır.
 
 …
@@ -89,6 +91,8 @@ Temyize konu ... İdare Mahkemesinin... tarih ve E:..., K:... sayılı kararın�
 
 ## Danıştay 10. D. 2022/3256 E., 2025/4006 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183031600)
+
 Davacılar tarafından, tedavi ve sevk sürecinin kusurlu yürütüldüğü iddiasına dayalı olarak maddi ve manevi tazminat ödenmesi istemiyle davalı idarelere yapılan başvurunun zımnen reddi üzerine bakılan dava açılmıştır.
 
 …
@@ -110,6 +114,8 @@ Sağlanması Amacıyla Bazı Kanun ve Kanun Hükmünde Kararnamelerde Değişikl
 
 ## Danıştay 8. D. 2024/4198 E., 2025/3642 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163522800)
+
 Mahkemelerce bilirkişi incelemesi yaptırılan uyuşmazlıklarda bilirkişi raporu esas alınarak karar verilmesi durumunda, raporun hukuki ve teknik açıdan ayrıca bir analizinin yapılması ve buna göre bir sonuca ulaşılması gerekmektedir. Dosyadan; bilirkişi raporunun araştırma görevlisi tarafından hazırlandığı, bilirkişi tarafından ilan konusu şart ve adaylar hakkında ayrıntılı teknik araştırma ve irdeleme yapılmadığı, iki adayın bilimsel niteliklerinin ortaya konulamadığı, bilirkişinin araştırma görevlisi olup halen dahi doktora yapmamış olduğu, ilan konusu kadronun ise 2547 sayılı Kanun'un 33. maddesinde belirtilen uzman kadrosu olduğu ve başvuruda bulunan adayların her ikisinin de ilan tarihi itibariyle doktoraya başlamış ve bilirkişi raporunun düzenlendiği tarihte de doktoralarını bitirmiş oldukları, bilirkişinin doktorası dahi olmadığından değerlendirme yapamayacağına dair tarafların itirazları olduğu, davalı idare ve müdahil tarafından bilirkişinin teknik konulardaki bilgisinin de hatalı ve eksik olduğu iddiası ile itiraz edildiği, buna rağmen itirazların karşılanmayarak İdare Mahkemesince bilirkişi raporunun hükme esas alınması suretiyle karar verildiği anlaşılmaktadır.
 
 Bu itibarla, seçilen bilirkişi tarafından hazırlanan raporun olayın özel veya teknik bilgi gerektiren yönlerini hiçbir tereddüde yer vermeyecek şekilde aydınlatan bilimsel esaslara dayalı gerekçeleri içermediği, bu nitelikte olmayan bilirkişi raporlarının hükme esas alınamayacağı için; dava konusu kadro için yapılan ilanda yer alan "Bitkilerde Gen Ekspresyon Analizi konusunda ve GC-MS cihazı kullanımı konusunda deneyimli olmak" koşulunun, mezuniyet alanı dışında adayı tanımlayan özel bir şart olup olmadığı, ihtiyaç ve hizmet gerekleri doğrultusunda getirilip getirilmediğinin öncelikle belirlenerek, davacı ile müdahilin kadro için ilan edilen şartları sağlayıp sağlamadıkları ile ilan edilen kadro kapsamında idareye sundukları akademik dosyalarında yer alan çalışmalar itibariyle anılan öğretim üyesi kadrosuna hangisinin atanmasının bilimsel ve akademik açıdan daha uygun olduğunun tespit edilmesi amacıyla yapılacak değerlendirmenin ilan edilen kadronun açıldığı alanda uzman ve daha önce davacı ve/veya müdahil ile ortak çalışma yapmamış, jürilerinde yer almamış Profesör Doktor unvanlı öğretim üyelerinin arasından seçilen ve üç kişiden oluşan bilirkişi heyeti tarafından yapılması
@@ -121,6 +127,8 @@ Açıklanan nedenlerle; davalı ve davalı idare yanında müdahilin temyiz iste
 
 ## Danıştay 8. D. 2023/2818 E., 2025/3283 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161217300)
+
 Yukarıda alıntısı yapılan 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 266. maddesi uyarınca çözümü özel teknik ve bilgi gerektiren hususlarda bilirkişinin görüşü alınmalıdır. Bilirkişiye başvurulmasındaki amacın, hukuka uygun karar verebilmek için gerekli verilere ulaşmak olduğu göz önünde tutulduğunda, bilirkişilerinde uyuşmazlık konusunda özel ve teknik bilgiye sahip olan kişiler arasından seçilmesi gerektiği kuşkusuz olup, bilirkişi veya bilirkişilerce düzenlenen raporda, sorulara verilen cevapların şüpheye yer vermeyecek şekilde açık, rapor içeriğinin ise hükme esas alınabilecek nitelikte olması gerekmektedir.
 
 …
@@ -128,6 +136,8 @@ Yukarıda alıntısı yapılan 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 266. 
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin...gün ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 4. D. 2023/11950 E., 2025/2498 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174877700)
 
 Çevresel Etki Değerlendirmesi, gerçekleştirilmesi planlanan projenin, çevreye olabilecek olumlu ya da olumsuz etkilerinin belirlenmesi, olumsuz yöndeki etkilerin önlenmesi ya da çevreye zarar vermeyecek ölçüde en aza indirilmesi için alınacak önlemlerin belirlenerek değerlendirilmesi amacıyla yapılmaktadır. Dolayısıyla, ÇED sürecinde verilen kararların iptali istemiyle açılacak davalarda yaptırılacak bilirkişi seçiminin de bu çerçevede değerlendirilmesi gerekmektedir. Bu açıklamalar ışığında; ÇED süreci sonunda verilecek kararların yargısal denetimi yapılırken, seçilecek bilirkişiler arasında bir çevre mühendisinin bulunması, diğer bilirkişilerin ise tarafların iddiaları, projenin niteliği ve proje alanı dikkate alınması suretiyle belirlenmesi gerekmektedir.
 
@@ -138,6 +148,8 @@ Bu durumda; uyuşmazlığın çözümü özel ve teknik bilgi gerektirdiğinden,
 Uyuşmazlıkta, her ne kadar İdare Mahkemesince; çevresel etki değerlendirmesi kararı aranmayacak faaliyetler içerisinde sondajlı maden arama faaliyeti sayılmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiş ise de …
 
 ## Danıştay 8. D. 2022/1605 E., 2025/2041 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200969400)
 
 Bölge İdare Mahkemesi kararının özeti: ... Bölge İdare Mahkemesi ...
 İdari Dava Dairesince; ilk derece Mahkemesince 04/02/2020 tarihli ara kararı ile kusur durumunun ve kusur oranının tespiti maksadıyla bilirkişi incelemesi yaptırılmasına karar verildiği bu kapsamda görevlendirilen bilirkişiye "davalı idarenin (...) hizmet kusurunun bulunması halinde kusur oranının ne olduğu" sorusunun yöneltildiği, bilirkişiye sorulan bu soru sonrasında düzenlenen 02/04/2020 tarihli bilirkişi raporunda bilirkişinin "davalı idarenin kusur oranın %30 oranında olduğu, ... isimli işyerinin sahibi T.S.B.'nin ise kusur oranının ise %70 olduğu" yönünde görüş verdiği, hukuki sorumluluğa ilişkin davalarda davacının, davalının üçüncü kişinin kusur oranının yüzde kaç olduğu hususunun, özel ve teknik bilgi gerektiren bir husus değil mahkemenin tazminat hukuku ve sorumluluk hukuku kuralları bağlamında değerlendirmesi gereken bir konu olduğu, Mahkemenin bilirkişiden, özel bilgi veya teknik bilgi gerektiren konularda görüş aldıktan sonra, bu görüşteki açıklamaları, dava dosyasındaki diğer deliller ve mevzuat hükümleri ile birlikte mukayeseli olarak inceledikten sonra, kusur oranının yüzde kaç oranında olduğuna kendisinin karar vermesi gerektiği, aksine bir yorumun, yargı
@@ -151,6 +163,8 @@ açtığı vücut bütünlüğünün kısmen veya tamamen yitirilmesine ya da ki
 
 ## Danıştay 13. D. 2025/594 E., 2025/1753 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176786700)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -163,6 +177,8 @@ Davacı şirketin sorumluluk alanında bulunan 18.286 adet genel aydınlatma abo
 
 ## Danıştay İdare Dava Daireleri Kurulu 2025/838 E., 2025/1695 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184047500)
+
 Bir uyuşmazlığın çözümlenebilmesi için hukuk dışında, özel veya teknik bir bilginin gerekmesi halinde konunun uzmanı olan bilirkişilerin görüşlerinin alınması ve bu vesile ile uyuşmazlığın en doğru şekilde çözüme kavuşturulması amaçlanmaktadır. Bilirkişilerin uyuşmazlık konusunda sahip oldukları özel ve teknik bilgiye dayanarak vermiş oldukları bilirkişi raporu aracılığıyla hukuka uygun karar verebilmek için gerekli verilere ulaşmak mümkün olmaktadır. Bununla birlikte, söz konusu raporda yapılan tespitlerin ve elde edilen verilerin 6100 sayılı Kanun'un 282. maddesi uyarınca hakim tarafından serbestçe değerlendirilerek hüküm kurulmasında hukuki bir engel bulunmamaktadır.
 
 Anılan raporda; Erzincan Belediyesinin idari sınırı ile Yaylabaşı Belediyesinin meskun alan sınırı arasındaki kuş uçuşu mesafenin 4.750 metre olduğu belirtildiğinden, 5393 sayılı Kanun'un 11. maddesinde aranan mesafe koşulunun sağlandığı anlaşılmaktadır.
@@ -172,6 +188,8 @@ Anılan raporda; Erzincan Belediyesinin idari sınırı ile Yaylabaşı Belediye
 Dava konusu müşterek kararnamenin Yaylabaşı Belde Belediyesine ilişkin kısmının yukarıda özetlenen gerekçeyle iptaline ilişkin Danıştay Sekizinci Dairesinin temyize konu 04/02/2025 tarih ve E:2017/4599 …
 
 ## Danıştay 8. D. 2024/2593 E., 2025/754 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1159769200)
 
 İlk Derece Mahkemesi kararının özeti: ...İdare Mahkemesince verilen ... tarih ve E:..., K:..., İstinaf No:... sayılı kararda; Mahkemece verilen davanın süre aşımı nedeniyle reddine ilişkin kararın davacıya 06/07/2017 tarihinde tebliğ edildiği, davacının otuz (30) günlük istinaf başvuru süresinin son gününün adli tatile denk gelmesi nedeniyle 08/09/2017 tarihine kadar davacının istinaf başvurusunda bulunması gerektiği gerekçesiyle bu süre geçirildikten çok sonra 21/12/2023 tarihinde istinaf yoluna başvuran davacının 2577 sayılı Kanunun 48/6. maddesi uyarınca istinaf başvurusunun süre aşımı nedeniyle reddine karar verilmiştir.
 
@@ -197,6 +215,8 @@ Dosyanın incelenmesinden; davacı tarafından ithal edilen "takım çeliği" ci
 
 ## Danıştay 13. D. 2023/2480 E., 2025/476 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209405900)
+
 Her ne kadar davacı tarafından, dava konusu idari para cezası öncesinde altı ay süreyle geçici işlem yasağı uygulanması nedeniyle idari para cezası uygulanamayacağı, özel ve teknik bilgiyi gerektirmesi nedeniyle mevzuatın ihlal edilip edilmediği ile menfaatin hukuka uygun bir şekilde hesaplanıp hesaplanmadığı hususunda bilirkişi incelemesi yapılması gerektiği ileri sürülmüşse de, piyasa dolandırılıcılığı suçu işlendiği yönünde makul şüphe bulunduğundan bahisle altı ay süreli geçici işlem yasağı uygulanmasının ardından yapılan inceleme sonucunda, davacı tarafından gerçekleştirilen fiilin piyasa bozucu eylem olduğunun tespiti üzerine dava konusu idari para cezasının uygulanmasında hukuka aykırılık bulunmadığından, öte yandan, davacının mevzuatın ihlal edilip edilmediği ile menfaatin hukuka uygun şekilde hesaplanıp hesaplanmadığı yönündeki iddiasının doğrudan hukuki bilgiyle çözümlenmesi gerektiğinden, bilirkişi görevlendirilmesi doğal hakim ilkesine ve yargılama hukukuna aykırı olacağından, davacının bu iddialarına itibar edilemeyeceği sonucuna varılmıştır.
 
 …
@@ -204,6 +224,8 @@ Her ne kadar davacı tarafından, dava konusu idari para cezası öncesinde alt�
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin İdare Mahkemesi kararına yönelik istinaf başvurusunun reddi yolundaki ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı temyize konu kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından, anılan kararın ONANMASINA …
 
 ## Danıştay 13. D. 2023/1326 E., 2025/473 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209442200)
 
 Öte yandan, davacı tarafından, dava konusu işlem öncesinde piyasa dolandırıcılığı suçu işlendiğine yönelik makul şüphe bulunduğundan bahisle altı ay süreli geçici işlem yasağı uygulandığı, dolayısıyla idari para cezası uygulanamayacağı, bir grupla birlikte hareket etmediği ve uyuşmazlıkta bilirkişi görevlendirilmesinin gerektiği ileri sürülmüşse de, altı ay süreyle geçici işlem yasağı uygulanmasının idari para cezası uygulanmasına engel olmadığı, davacının grup halinde hareket ettiğine dair delillerin bulunduğu, uyuşmazlığın özel ve teknik bilgiyi gerektirmediği, hakimin bilgisiyle çözülmesi gerektiği anlaşıldığından davacının bu iddialarına da itibar edilemeyeceği sonucuna varılmıştır.
 

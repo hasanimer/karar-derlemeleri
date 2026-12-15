@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 10. D. 2019/2935 E., 2020/3357 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/636338600)
+
 Öte yandan 5233 sayılı Kanun'un 4. maddesinde, '' Zarar tespit komisyonları illerde; bu Kanun kapsamında yapılacak başvurular üzerine on gün içinde kurulur. Komisyon, bir başkan ve altı üyeden oluşur. Valinin görevlendireceği vali yardımcısı komisyonun başkanı; maliye, bayındırlık ve iskân, tarım ve köyişleri, sağlık, sanayi ve ticaret konularında uzman ve o ilde görev yapan kamu görevlilerinden vali tarafından belirlenecek birer kişi ile baro yönetim kurulunca baroya kayıtlı olanlar arasından görevlendirilecek bir avukat komisyonun üyesidir. Komisyonun başkan ve üyeleri her yıl ocak ayının ilk haftasında yeniden belirlenir. Eski üyeler yeniden görevlendirilebilirler. İş yoğunluğuna göre aynı ilde birden fazla komisyon kurulabilir. (Ek cümleler:11/7/2020-7249/23 md.) Birden fazla baro kurulan illerde komisyona üye görevlendirilmesi, baroların eşit ve dönüşümlü temsili esas alınarak yapılır. Görevlendirmeye ilişkin usul ve esaslar Türkiye Barolar Birliği tarafından hazırlanan yönetmelikte gösterilir. (Ek fıkra:
 28/12/2005 - 5442/1 md.) Komisyonun başkan ve üyelerine ayda altıdan fazla olmamak üzere her toplantı için (500) gösterge rakamının memur aylık katsayısı ile çarpımı sonucu bulunacak tutar üzerinden toplantı ücreti ödenir. Bu ödemeler, damga vergisi hariç herhangi bir vergi ve kesintiye tâbi tutulmaz. Komisyon salt çoğunlukla toplanır ve kararlar üye tam sayısının salt çoğunluğuyla alınır.
 Komisyonun çalışma esas ve usulleri yönetmelikle belirlenir.'' hükmü ile aynı Kanun'un 5. maddesinde, '' Komisyonun görevleri şunlardır: a) Zarar görenin veya mirasçılarının başvurusu hâlinde bu Kanun kapsamına giren bir zararın bulunup bulunmadığını tespit etmek. b) Kamu kurum ve kuruluşları veya kamu kurumu niteliğindeki meslek kuruluşlarınca uygulanmış projelerin, zararın giderilmesine katkıları; zarar görenin değerlendirebileceği enkaz ve diğer yararlar; sigorta şirketlerince veya ilgili mevzuata göre kamu kurum ve kuruluşları ile sosyal güvenlik kuruluşlarınca ödenen tazminatlar, tedavi ve cenaze giderlerinin zarar miktarından mahsup edilmesi suretiyle belirlenen ve 9 uncu veya 10 uncu maddelere göre yapılan nakdî veya aynî ödeme miktarını içeren sulhname tasarılarını hazırlamak. c) Sulhname tasarısının kabul edilmemesi veya 12 nci maddenin ikinci fıkrasına göre kabul edilmemiş sayılması hâllerinde bir uyuşmazlık tutanağı düzenleyerek bir örneğini ilgiliye tebliğ etmek. d) Başvuranın, bu Kanun kapsamına giren bir zararının bulunmadığının tespit edilmesi hâlinde, buna ilişkin karar tutanağı düzenleyerek bir örneğini ilgiliye tebliğ etmek.'' hükmü düzenlenmiştir.
@@ -31,6 +33,8 @@ Komisyonun çalışma esas ve usulleri yönetmelikle belirlenir.'' hükmü ile a
 2 … İdare Mahkemesinin … tarih ve E: …, K: … sayılı kararının BOZULMASINA …
 
 ## Danıştay 10. D. 2015/1484 E., 2020/3292 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782774500)
 
 Türk soylu Azerbaycan vatandaşı olan davacının, Gazi Üniversitesi Hukuk Fakültesinden mezun olduğu, sonrasında …
 
@@ -56,17 +60,23 @@ Davanın kısmen kabulü, kısmen reddine ilişkin temyize konu ... İdare Mahke
 
 ## Danıştay 8. D. 2013/5009 E., 2014/2440 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94048500)
+
 Bu durumda, ceza hukukunun lehe hükümlerinin ilgililere uygulanması ilkesi çerçevesinde, davacının mahkumiyetine konu suç tarihi itibariyle anılan hükmün yürürlükte olmaması, aynı zamanda cezanın zamanaşımına uğraması nedeniyle cezaya bağlı olan ve hükümde belirtilen hak yoksunluklarının ortadan kalkması karşısında, davacının durumunun 1136 sayılı Avukatlık Kanunu'nun 5/1-a maddesi maddesi kapsamında değerlendirilemeyeceği sonucuna varıldığından, aksi yönde verilen Mahkeme kararında hukuki isabet bulunmamaktadır.
 
 Açıklanan nedenlerle; … İdare Mahkemesi'nin temyize konu kararının bozulmasına …
 
 ## Danıştay 8. D. 2010/9718 E., 2014/233 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/94048300)
+
 Bu durumda, 1136 sayılı Yasa'nın 5/1-c maddesinde yer alan "Avukatlık meslekine yaraşmayacak tutum ve davranışları çevresince bilinmiş olmak" hükmünün Anayasa Mahkemesi kararı ile iptal edilmesi karşısında, dava konusu işlem hakkında, söz konusu Anayasa mahkemesi kararı göz önüne alınarak yeniden değerlendirilmek suretiyle karar verilmesi gerektiğinden, Mahkeme kararında hukuka uyarlık görülmemiştir.
 
 Açıklanan nedenlerle; … 3. İdare Mahkemesi'nin temyize konu kararının bozulmasına …
 
 ## Danıştay 5. D. 2010/6281 E., 2013/1751 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45629700)
 
 Serbest avukatlık gelir elde etmek amacı ile yapılabilecek serbest meslek faaliyeti olduğuna göre, serbest avukatlıkta geçen ve 36/C-3 madde anlamında kazanılmış hak aylığının belirlenmesinde değerlendirilebilmesi için bahse konu sürelerin kazanılmış hak aylığı yönünden değerlendirilebilmesi için hizmetin yapıldığı tarihler arasında ilgilinin baroya kayıtlı olmakla birlikte, fiilen serbest avukatlık yaptığının tesbiti için vergi mükellefi olduğunu belgelendirmesi gerekmekte, başka bir ifadeyle fiili çalışmanın esas olması dolayısıyla bu durumun vergi mükellefiyeti ile kanıtlanması gerekmektedir. Aksine düşünce ise, Baroya kayıtlı olup aidat ödeyen, fakat fiilen avukatlık yapmayan kişinin kayıtlı olduğu sürelerinin memuriyette geçmiş gibi değerlendirilmesi sonucunu doğurur.
 
@@ -86,6 +96,8 @@ Açıklanan nedenlerle, Danıştay Başsavcılığı'nın kanun yararına temyiz
 
 ## Danıştay 10. D. 2007/6843 E., 2011/2365 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45429800)
+
 Davanın Özeti : 26.7.2007 tarih ve 26594 sayılı Resmi Gazete'de yayımlanan Ceza Muhakemesi Kanununa Göre Uzlaştırmanın Uygulanmasına İlişkin Yönetmeliğin 13. maddesinin 2. ve 4. fıkralarının, 14. maddesinin 2. fıkrasının, 15. maddesinin 1. fıkrasının "b" ve "c" bentlerinin ve 25. maddesinin 3. fıkrasının; 5271 sayılı Ceza Muhakemeleri Usul Kanunu'nun 253/9. maddesinde "tarafların üzerinde anlaştığı uzlaştırıcı"ya yer verilmediği halde Yönetmelikle tarafların üzerinde anlaştığı uzlaştırmacının görevlendirilmesine olanak tanındığı;
 Yasada hukuk öğrenimi görmüş kişilerin uzlaştırmacı olacağı düzenlendiğinden, sadece hukuk fakültesi mezunlarının uzlaştırmacı olması gerektiği, yönetmelikle hukuk formasyonu yeterli olmayan fakülte mezunlarının da uzlaştırmacı olarak kabul edilmesinin Yasaya aykırı olduğu; uzlaştırmanın Yasada sadece soruşturma aşaması için öngörülmesine rağmen yönetmelikle kovuşturma aşamasında da öngörüldüğü; hakimin davaya bakamayacağı veya reddini gerektiren hallerin uzlaştırmacı için de geçerli olduğu, Yasa uyarınca hakimin reddine hakim karar verirken, Yönetmelikle uzlaştırmacının reddine Cumhuriyet savcısının karar vermesi yolunda yapılan düzenlemenin Yasaya aykırı olduğu; uzlaştırmacının avukat olması halinde Avukatlık Kanunu uyarınca tarafsızlığını şüpheye düşürecek durumda görevden çekilmesi gerektiği; 5271 sayılı Ceza Muhakemeleri Usul Kanunu'nun 156. maddesi uyarınca müdafiin soruşturmanın yapıldığı yer barosunca görevlendirilmesi öngörüldüğünden, uzlaştırmacının da soruşturmanın yapıldığı yer barosunca görevlendirilmesi gerektiği ileri sürülerek iptali istenilmektedir.
 
@@ -98,10 +110,14 @@ Açıklanan nedenle, kararın 26.7.2007 tarih ve 26594 sayılı Resmi Gazetede y
 
 ## Danıştay Vergi Dava Daireleri Kurulu 2011/376 E., 2011/493 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/45476400)
+
 5345 sayılı Gelir İdaresi Başkanlığının Teşkilat ve Görevleri Hakkında Kanunun 1.8.2010 gününde yürürlüğe giren 6009 sayılı Kanunla değiştirilen 18'inci maddesinde, Başkanlık merkez ve taşra birimlerinin veya Başkanlığın görev alanıyla ilgili işlemlerden dolayı Bakanlığın taraf bulunduğu idari yargı mercilerindeki davaları, avukat sıfatını haiz hukuk müşavirleri ve avukatları vasıtasıyla ait olduğu makam ve mercilerde ikame, takip ve müdafaa ettirmenin hukuk müşavirliğinin görevi olduğu, bu görev ve yetkinin ilgisine göre daire amiri, avukat sıfatını haiz hukuk müşavirleri ve avukatlar tarafından kullanılacağı ve Danıştay'daki duruşmalarda temsil yetkisini kullanacakların isimlerinin, ayrıca Danıştay Başsavcılığına bildirileceği ve listede isimleri yer alan hukuk müşavirleri ve avukatların, Baroya kayıt ve vekâletname ibrazı gerekmeksizin temsil yetkilerini kullanacaklarının öngörülmesi nedeniyle Gelir İdaresi Başkanlığı tarafından gönderilen ve Danıştay Başsavcılığında 30.9.2010 tarihinde kayda giren 28.9.2010 günlü ve 86028 sayılı yazıda, Başkanlıklarının merkez teşkilatında çalışan hukuk müşavirlerinden avukatlık sıfatları da bulunan adları yazılı kişilerin Maliye Bakanlığı
 husumetiyle açılan idari davaları vekil sıfatıyla takip ve savunma görev ve yetkisini haiz olduklarının belirtildiği ve bu kişiler arasında yer alan, temyiz edilen kararın verilmesinden önce yapılan duruşmaya katılan Hukuk Müşaviri ...'nin, avukat sıfatını haiz olmasına ve davanın reddedilmesine karşın lehlerine vekalet ücretine hükmedilmemesinin yargılama hukukuna aykırı olduğu ileri sürülerek kararın bu konudaki hüküm fıkrasının bozulması istenmişse de, duruşmaya katılan hukuk müşavirinin devlet memuru statüsüyle idarenin bir ajanı ve temsilcisi olarak duruşmada bulunması nedeniyle temyiz eden idare lehine avukatlık ücreti tayin ve takdir edilmemesi yönünden de Daire kararında hukuka aykırılık görülmemiştir.
 
 ## Danıştay 8. D. 2009/10443 E., 2010/2327 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18436200)
 
 1136 sayılı Avukatlık Kanununun 9. maddesinde; avukatlık mesleğine kabul edilen adaya, ilgili baro tarafından bir ruhsatname verileceği; 3. maddesinin (f) bendinde; avukatlık mesleğine kabul edilebilmek için; bu Yasaya göre avukatlığa engel bir halin bulunmaması gerektiği; 5. maddenin (d) bendinde; avukatlık mesleği ile birleşmeyen bir işle uğraşanların mesleğe kabul isteminin reddedileceği; 11. maddesinde de; (kural olarak) aylık, ücret, gündelik veya kesenek gibi ödemeler karşılığında görülen hiçbir hizmet ve görev, sigorta prodüktörlüğü, tacirlik ve esnaflık veya mesleğin onuru ile bağdaşması mümkün olmayan her türlü işin avukatlıkla birleşemeyeceği hükmüne yer verilmiş olup; Avukatlıkla birleşebilen istisnai işleri düzenleyen 12. maddede de, avukatlıkla birleşebilecek işler tek tek sayılmıştır.
 
@@ -113,6 +129,8 @@ Açıklanan nedenlerle, ... İdare Mahkemesinin kararının bozulmasına …
 
 ## Danıştay 4. D. 2007/2465 E., 2009/1048 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18399700)
+
 Yukarıda yer alan yasal düzenlemelere göre, avukatlık mesleğinin, serbest meslek faaliyeti, bu meslekten elde edilen kazancın da serbest meslek kazancı olduğu, serbest meslek faaliyeti çerçevesinde yapılan teslim ve hizmetlerin ise katma değer vergisine tabi bulunduğu açıktır.
 
 1136 sayılı Kanunun 164 üncü maddesinin son fıkrasının, 4667 sayılı Kanunla değişmeden önceki hükmüne göre, tarifeye dayanarak karşı tarafa yüklenecek avukatlık ücretinin avukata ait olduğu, ancak avukatla iş sahibi arasında yazılı sözleşme yapılmak suretiyle bu ücretin sahibinin belirlenmesi, diğer bir ifadeyle, kural olarak avukata ait olan avukatlık ücretinin, yazılı sözleşmeyle iş sahibine de bırakılabileceği görülmektedir. Dava konusu Genel Tebliğin, 21.7.1985 tarihli Resmi Gazete'de yayımlandığı dikkate alındığında, Genel Tebliğin dava konusu bölümünün, 1136 sayılı Kanunun 4667 sayılı Kanunla yapılan değişiklikten önceki bu durumu açıklama amacıyla çıkarıldığı anlaşılmaktadır.
@@ -123,6 +141,8 @@ Buna bağlı olarak da, Genel Tebliğde, Mahkemelerce hükmolunacak avukatlık �
 Açıklanan nedenlerle,15 Seri No'lu Katma Değer Vergisi Genel Tebliği'nin "J-Avukatlık Ücretleri" başlıklı bölümünde yer alan "...Ancak bu paralardan sözleşmeleri gereği ücret karşılığı çalışanlar dışında kalan avukatlara intikal eden kısım serbest meslek kazancı kapsamında vergiye tabi olacaktır. Avukatlar aldıkları bu para için davayı kazanana serbest meslek makbuzu düzenleyecekler, makbuzla alınan tutar üzerinden katma değer vergisini hesaplayıp ayrıca göstereceklerdir." kısmının uygulama olanağı kalmadığından iptaline oyçokluğuyla …
 
 ## Danıştay 10. D. 2003/2919 E., 2006/6899 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17277100)
 
 İdare Mahkemesince; 1136 sayılı Avukatlık Kanununun EK 1. maddesinde, kamu kurum ve kuruluşları ile kamu iktisadi teşebbüslerinde asli ve sürekli olarak avukatlık görevinde çalışanların baro levhasına yazılmalarının isteğe bağlı olduğu kuralına yer verildiği, …
 
@@ -139,6 +159,8 @@ Genel Müdürlüğü Hukuk Müşavirliğinde 657 sayılı Yasaya tabi kadrolu av
 Açıklanan nedenlerle, davalı idare temyiz isteminin kabulüne, hukuka uygun bulunan dava konusu işlemin iptali yolunda verilen … İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2004/2087 E., 2005/1702 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17958000)
 
 İstemin Özeti : Davacının …
 
@@ -168,6 +190,8 @@ Açıklanan nedenlerle; ... İdare Mahkemesi kararının bozulmasına ve dosyan�
 
 ## Danıştay 8. D. 2003/1961 E., 2003/3967 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17993300)
+
 1136 sayılı Avukatlık Yasasının 3256 sayılı Yasayla değişik 5/b maddesinde, kesinleşmiş bir disiplin kararı sonucunda hakim, memur veya avukat olma niteliğini kaybetmiş olmanın, avukatlığa engel olduğu, 72/a maddesinde ise avukatlığa kabul için bu kanunun aradığı şartların sonradan kaybedilmiş olmasının, levhadan silinmesini gerektiren hallerden olduğu kurala bağlanmıştır.
 
 Aynı Yasanın 4667 sayılı Yasayla değişik 74. maddesinde ise "Cezai ve disipline ilişkin bir karar sonunda meslekten çıkarılanlarla 5. maddenin (a) bendinde yazılı suçlardan kesin olarak hüküm giyenlerin ruhsatnamesi baro yönetim kurulunca geri alınarak iptal ve adları bir daha yazılmamak üzere levhadan silinir.
@@ -177,6 +201,8 @@ Aynı Yasanın 4667 sayılı Yasayla değişik 74. maddesinde ise "Cezai ve disi
 Açıklanan nedenlerle ... İdare Mahkemesi kararının bozulmasına …
 
 ## Danıştay 8. D. 1999/1497 E., 2000/6011 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17895100)
 
 …
 
@@ -212,6 +238,8 @@ sayılı kararının; davalı idareler tarafından; askerlik mesleğiyle bağda�
 
 ## Danıştay 8. D. 1998/6818 E., 2000/4887 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17748400)
+
 1136 sayıl Avukatlık Yasasının Avukatlığa Kabulde Engeller Başlıklı 5.maddesinde, aşağıda yazılı durumlardan birinin varlığı halinde, avukatlık mesleğine kabul istemi reddolunur. a)Kesinleşmiş bir kararla yüz kızartıcı bir suçtan veya ağır hapsi gerektiren bir cürümden mutlak olarak yahut kasdi bir cürümden bir sene veya daha ziyade hapis cezası ile hüküm giymek, b)Kesinleşmiş bir disiplin kararı sonucunda hakim,memur veya avukat niteliğini kaybetmiş olmak, c)Avukatlaık mesleğine yaraşmayacak tutum ve davranışları çevresince bilinmiş olmak.
 
 …
@@ -226,6 +254,8 @@ Açıklanan nedenlerle, … İdare Mahkemesi kararının bozulmasına …
 
 ## Danıştay 8. D. 1999/2767 E., 2000/3657 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17748300)
+
 1136 sayılı Avukatlık Kanununun 5/d. maddesinde avukatlık mesleği ile birleşmeyen bir işle uğraşmak meslege kabulde engel sayılmış, 11. maddede, aylık, ücret, gündelik veya kesenek gibi ödemeler karşılığında görülen hiçbir hizmet ve görevin avukatlıkla birleşmeyeceği hükme bağlandıktan sonra 12. maddesinde avukatlıkla birleşebilen işler tahdidi olarak sayılmış 12. maddesinin b bendinde, yüksek, orta ve ilköğretimde profesör, doçent, yardımcı doçent ve öğretmenlik görevlerinin avukatlıkla birleşebilen işlerden olduğu belirtilmiştir.
 
 Avukatlık Kanunu Yönetmeliğinin 24. maddesine göre Avukatlık Kanununun 11. maddesindeki yasaklamanın avukat stajyerler hakkında da uygulanacağı hükmüne yer verilmiştir.
@@ -235,6 +265,8 @@ Avukatlık Kanunu Yönetmeliğinin 24. maddesine göre Avukatlık Kanununun 11. 
 Açıklanan nedenlerle, ... İdare Mahkemesi kararının bozulmasına …
 
 ## Danıştay 8. D. 1997/687 E., 1999/6100 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17349500)
 
 Barosuna kayıtlı …
 
@@ -264,6 +296,8 @@ Savunmanın Özeti : Anlaşılma tarihi olarak Avukat … 'un levhadan silinmesi
 
 ## Yargıtay HGK 2025/92 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1137649700)
+
 Davacı ... (SGK/Kurum) vekili; davalı ... Ter.
 
 …
@@ -281,6 +315,8 @@ damgasıyla ilişkilendirerek muhatabın elektronik tebligat adresine ulaştıra
 Davacı Kurum vekilinin (1) ve (2) numaralı uyuşmazlıklar bakımından temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı HMK'nın 371. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay HGK 2005/724 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/77048400)
 
 Dava, kamulaştırma bedelinin artırılması istemine ilişkindir.
 

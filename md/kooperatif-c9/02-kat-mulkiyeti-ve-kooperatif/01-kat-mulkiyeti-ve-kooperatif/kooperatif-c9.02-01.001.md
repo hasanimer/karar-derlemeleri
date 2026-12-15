@@ -34,6 +34,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin Mahkeme 
 
 ## Danıştay 4. D. 2023/11917 E., 2025/950 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1151864600)
+
 Dilovası Belediye Başkanlığı, İmar ve Şehircilik Müdürlüğünün ... tarihli ... sayılı işlemi (... Blok ... Kat ... nolu bağımsız bölüm için) ve ... tarihli ... sayılı işlemi ( ... Blok ... Kat ... nolu bağımsız bölüm için) ile; Kocaeli Tabiat Varlıklarını Koruma Bölge Komisyonunun ... tarihli ... sayılı Kararı ilgi gösterilerek; davacı tarafından 22/07/2009 tarihinde satın alındığı belirtilen, Kocaeli İli, Dilovası İlçesi, ... Köyü ... ada, ... parsel (dava dışı), ... ada, ... parselde bulunan ... Blok ... Kat ... nolu bağımsız bölüm ile ... Blok ... Kat ... nolu bağımsız bölümün (depo) üzerinde bulunduğu taşınmazların; İstanbul II Numaralı Kültür ve Tabiat Varlıklarını Koruma Bölge Kurulunun ... tarih ve ... sayılı kararı ile doğal sit alanı olarak tescil edildiği, buna rağmen o dönemde, söz konusu parsellerde S.S. ... Kooperatifi tarafından yapılan binalara, Tavşancıl Belediye Başkanlığı tarafından, muhtelif bloklar için 1996 yılında yapı ruhsatı; 2003 yılında yapı kullanma izin belgesi düzenlenerek kat mülkiyetlerinin oluşturulduğu, taşınmazların doğal sit alanı olarak tesciline ilişkin;
 İstanbul II Numaralı Kültür ve Tabiat Varlıklarını Koruma Kurulunun ... tarih ve ... ve ... tarihli, ... sayılı Kararlarının iptali istemiyle Tavşancıl Belediye Başkanlığı tarafından açılan davada, dava konusu işlemin iptali yolunda ... İdare Mahkemesi tarafından verilen ... tarihli, E:..., K:... sayılı Kararın, Danıştay Altıncı Dairesince bozulması nedeniyle sit kararının hukuken geçerliliğini koruduğunun anlaşıldığı belirtilerek, Kocaeli Tabiat Varlıklarını Koruma Bölge Komisyonunca Mahkeme Kararının uygulanmasının talep edildiği, konunun Belediye Encümeninin ... tarihli, ... sayılı oturumunda müzakere edilerek 2863 sayılı Kanunun, Koruma Komisyonları Kuruluş ve Çalışma Usul ve Esaslarına Dair Yönetmeliğin 15. maddesine istinaden, 3194 sayılı Kanunun 32. maddesi gereğince yıkımına karar verildiğinin davacıya bildirildiği, söz konusu işlemlerin iptali ile taşınmazların kaybedilmesi nedeniyle fazlaya ilişkin hakları saklı kalmak üzere uğranıldığı ileri sürülen 250.000 TL maddi ve 75.000 TL manevi zararın tazmini istemiyle bakılmakta olan dava açılmıştır.
 
@@ -42,6 +44,8 @@ Dilovası Belediye Başkanlığı, İmar ve Şehircilik Müdürlüğünün ... t
 Temyize konu ... Bölge İdare Mahkemesi ... İdare Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının temyiz edilen kısmının BOZULMASINA …
 
 ## Danıştay 9. D. 1997/2616 E., 1998/2251 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17625300)
 
 Dosyanın incelenmesinden, yükümlünün maliki bulunduğu taşınmazı 22.7.1983 tarihli ve 1/1000 ölçekli Boğaziçi öngörünüm uygulama imar planında kısmen iskan, kısmen yeşil alanda kaldığı, 2960 sayılı Boğaziçi Kanununun boğaziçi öngörünüm bölgesinde yapılaşmayı yasaklayan 3/g maddesinin 3194 sayılı İmar Kanununun 47. maddesinin 9. fıkrası ile değiştirilerek bu bölgede konut inşaatına izin verildiği, ancak bu hükmün 18.4.1987 tarih ve 19435 sayılı Resmi Gazetede yayımlanan Anayasa Mahkemesinin 11.12.1986 tarih ve E:1985/11, K:1986/29 sayılı kararı ile iptal edildiği, bu arada uyuşmazlık konusu taşınmaz üzerinde …
 
@@ -54,6 +58,8 @@ Kooperetifince imar mevzuatına aykırı olarak başlanılan konut inşaatların
 Bu durumda aksi yönde tesis edilen vergi mahkemesi kararında isabet görülmemiştir. Açıklanan nedenlerle temyiz isteminin kabulüne, … Vergi Mahkemesinin … tarih ve … sayılı kararının bozulmasına …
 
 ## Yargıtay HGK 2021/1301 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/724732600)
 
 Davacılar vekili dava dilekçesinde; müvekkillerinin maliki olduğu dava konusu 31270 ada 5 parsel sayılı arsa vasfındaki taşınmazda bina yapılması amacıyla dava dışı yüklenici ... Emlak Maden İnş.
 
@@ -79,6 +85,8 @@ Davacılar vekilinin temyiz itirazlarının kabulü ile direnme kararının hük
 
 ## Yargıtay HGK 2018/1772 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/470087400)
+
 Somut olayda; alacaklı S.S. Mashattan Site İşletme Kooperatifi tarafından borçlu aleyhine yönetim gideri alacağının tahsili amacıyla ilamsız takip başlatıldığı, takip dayanağı hesap ekstresinden alacağın, aidat alacağı, sıcak ve soğuk su alacağı ve sayaç okuma bedelinden oluştuğu anlaşılmakta ise de; alacağın, 634 Sayılı Kat Mülkiyeti Kanunu' nun 37. maddesinde belirtilen kesinleşmiş işletme projesi veya kat malikleri kurulunun işletme giderleri ile ilgili kararına dayanmadığı, alacaklı kooperatifin 2012 yılı olağan genel kurul toplantı tutanağına ve alacaklı kooperatifin 2013 yılı tahmini bütçesine dayandığı anlaşılmaktadır.
 
 Takip konusu olan alacaklı S.S. Mashattan Site İşletme Kooperatifinin alacağının varlığı, İİK'nun 68/1. maddesinde belirtilen belgelerle ispat edilemediği gibi, alacaklı kooperatifin 2012 yılı olağan genel kurul tutanağı ve 2013 yılı tahmini bütçesi, 634 Sayılı Kat Mülkiyeti Kanunu'nun 37. maddesinde belirtilen kesinleşmiş işletme projesi veya kat malikleri kurulunun işletme giderleri ile ilgili kararlarından da değildir.
@@ -88,6 +96,8 @@ Takip konusu olan alacaklı S.S. Mashattan Site İşletme Kooperatifinin alacağ
 SONUÇ: Davalı-borçlu vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel Daire bozma kararında açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay HGK 2015/2336 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/248994200)
 
 Davalı ... vekili, müvekkilinin dava konusu bağımsız bölümü tapu kaydına güvenerek dava dışı ...'den satın aldığını, ...'inde bu bağımsız bölümü cebri icra yoluyla satın aldığını, muvazaa olmasının söz konusu olmadığını, müvekkilinin iyiniyetli olduğunu savunarak, davanın reddini istemiştir.
 
@@ -106,6 +116,8 @@ SONUÇ: Davacı vekilinin temyiz itirazlarının kabulü ile, direnme kararını
 
 ## Yargıtay HGK 2008/531 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16814700)
+
 Davalı, borçlu bulunmadığını beyanla davanın husumet yokluğu nedeniyle reddini savunmuş, mahkemece davalı yönetimin sıfatı bulunmaması, davanın tüm kat maliklerine karşı açılması gerektiği gerekçesiyle davanın husumet yokluğundan reddi cihetine gidilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
 
 Dava, aynı site içinde yer almakla birlikte, birden çok parsel üzerinde kurulu bulunan binalar için davacı kooperatif tarafından yapılan ortak gider alacağının site yönetiminden tahsili istemine ilişkindir.
@@ -119,6 +131,8 @@ Site birden fazla parsel üzerinde kurulu olduğundan, davada kat mülkiyeti hü
 Sonuç: Davacı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında ve yukarıda gösterilen nedenlerden dolayı HUMK'nın 429. maddesi gereğince (BOZULMASINA)
 
 ## Yargıtay HGK 2000/1606 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/16116700)
 
 Davalı, davanın tarafların davada taraf ehliyetlerinin bulunmaması nedeniyle reddine karar verilmesini savunmuştur.
 
@@ -145,6 +159,8 @@ Bu durumda, mahkemece yapılan tüm bu açıklamalar gözetilerek, 24.03.2008 ta
 
 ## Yargıtay 1. HD 2025/1617 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141862300)
+
 Davacılar; ...'nın misraçıları olduklarını, davalıların vekili olarak hareket eden Avukat ...'nın Ankara Sulh Hukuk Mahkemesine eksik nüfus kaydı ibraz ederek 23.03.1987 gün, 1986/337 Esas ve 1987/102 Karar sayılı veraset belgesini düzenlettiğini, dava konusu 523 parsel sayılı taşınmazı davalılar adına intikal ettirdikten sonra taşınmazın davalı ...’ya satış suretiyle devredildiğini, davalı ... tarafından ketmedildiklerini ileri sürerek 523 parsel sayılı taşınmazın ... ( ...) ...'dan intikal etmesi gereken 1/7 payının iptali ile miras payları oranında adlarına tesciline karar verilmesini istemişlerdir.
 
 …
@@ -165,9 +181,13 @@ Davalılar ..., ..., ... vekilinin ve davalı ... mirasçıları vekilinin deği
 
 ## Yargıtay 5. HD 2024/7090 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1070276200)
+
 Dosya kapsamı ve yapılan kolluk araştırması sonucunda davacı işletme kooperatifinin 686 ada 23 parselde kurulu olduğu, davalının ise 721 ada 1 parselde malik olduğu, dolayısıyla dava konusu sitenin birden fazla ada ve parsel üzerinde kurulu olup, 634 sayılı Kanun'un 22 nci maddesi ile 66 ncı ve devamı maddelerinde düzenlenen toplu yapılara ilişkin özel hükümler uyarınca sitede henüz toplu yapı yönetimine geçilmediği dosya kapsamından anlaşılmaktadır. Bu nedenle uyuşmazlığa 634 sayılı Kanun hükümlerinin değil, genel hükümlerin uygulanması gerektiğinden Kanun'un 33 üncü maddesinde düzenlenen ana taşınmazın bulunduğu yer icra dairelerinde takip başlatılması ve dava açılması konusunda kesin yetki söz konusu değildir.
 
 ## Yargıtay 1. HD 2024/4124 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059599600)
 
 Mahkemece bozmaya uyularak yeniden yapılan yargılama sonucunda; tapu iptali ve tescil isteğinin reddine, tenkis isteğinin kabulüne karar verilmiştir.
 
@@ -195,6 +215,8 @@ mirasbırakana devredildiğini, kardeşlerin eşit pay sahibi olması gerektiği
 Davalılar vekilinin temyiz itirazlarının kabulü ile hükmün 6100 sayılı HMK'nın geçici 3 üncü maddesi yollamasıyla 1086 sayılı Yasa’nın 428 inci maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 6. HD 2023/4196 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019222000)
 
 İlk Derece Mahkemesi kararı asıl davada davalı-birleşen davada davacı S.S. Dorukent 91 Konut Yapı Kooperatifi vekilince duruşmalı, asıl davada davacı-birleşen davada davalı ... vekilince duruşmasız olarak temyiz edilmekle; kesinlik, süre, temyiz şartı ve diğer usul eksiklikleri yönünden yapılan ön inceleme sonucunda, 12.12.2023 tarihinde duruşma yapılmasına ve duruşma gününün taraflara davetiye ile bildirilmesine karar verilmiştir.
 

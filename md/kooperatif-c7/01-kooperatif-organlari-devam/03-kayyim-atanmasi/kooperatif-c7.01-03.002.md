@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2015/6217 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/117968100)
+
 Davacı, görevsiz Gemlik Sulh Hukuk Mahkemesi'ne sunduğu dava dilekçesinde, davalı kooperatifin üyesi olduğunu, kooperatife aidat ödediğini, site yönetimine geçildiği belirtilerek site yönetimince kendisinden aidat talep edildiğini, ödenmemesi halinde icra yolu ile tahsil edileceğinin bildirildiğini, kooperatifin kat irtifakı ve kat mülkiyeti tapusunun mevcut olmadığını, sahte site yönetimi oluşturduklarını, 2010 ve 2011 döneminde aidatlarını yatırdığını, 20 senedir bitmeyen yapı kooperatifine aidat toplandığını, bu durumun haksız kazanç ve sahtekarlık olduğunu ileri sürerek, kooperatifin hesabına tedbir konulmasını, yatırdığı aidatların yasal faiziyle tarafına iadesini ve kooperatife kayyım atanmasını talep ve dava etmiştir.
 
 Davalı M..
@@ -40,6 +42,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacının temyi
 
 ## Yargıtay 23. HD 2015/1691 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202310400)
+
 Davacı vekili, müvekkili kooperatifin 59 ortağı olup toplam 4 blok inşaat işinin bulunduğunu, bu bloklardan ikisinin inşaatının tamamlandığını ve üyelerine teslim edildiğini, iki bloğun ise inşaatının yarım kaldığını, inşaatı devam eden bloklardan birinin inşaat seviyesinin % 89, diğerinin ise % 19 seviyesinde olduğunu, bu blokların sözleşmesi feshedilen önceki yüklenici şirket... tarafından yapıldığını, sözleşmenin feshedilmesi sebebiyle bu blokların inşaatının tamamen durduğunu, müvekkili kooperatifin borca batık halde olduğunu, ancak sundukları iyileştirme projesi ile borca batıklıktan kurtulabileceğini ileri sürerek, iflasın bir yıl süreyle ertelenmesine karar verilmesini talep ve dava etmiştir.
 
 …
@@ -57,6 +61,8 @@ Dava, iflas erteleme istemine ilişkindir.
 SONUÇ: Yukarıda açıklanan nedenlerle, müdahil vekilinin karar düzeltme itirazının kabulü ile Dairemizin 19.06.2014 tarih ve 1538 E., 4716 K. sayılı onama ilamının kaldırılarak, yerel mahkeme kararının müdahil yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/289 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/200037800)
 
 Davacılar vekili müvekkillerinin davalı kooperatif üyesi, davalılarında 29.06.2003-24.06.2009 arası yönetim kurulu üyesi olduklarını davalıların yönetimde oldukları sürede kooperatifi zarara uğratmalarına rağmen kooperatifin 26.06.2010 tarihli genel kurulunda davalılar aleyhine sorumluluk davası açılmaması yönünde karar verildiğini, azınlık olarak dava açarak davalıların yönetimde kaldıkları sürede kooperatife verdikleri zararın tesbiti ile şimdilik 5.000,00 TL tazminatın davalılardan tahsili ile kooperatif'e ödenmesine karar verilmesini talep etmişlerdir.
 
@@ -78,6 +84,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlar�
 
 ## Yargıtay 23. HD 2014/8180 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119091000)
+
 Davacılar vekili, müvekkillerinin üyesi olduğu kooperatifin 1997 yılında taşımacılık yapmak amacıyla kurulduğunu ancak 2009, 2010 ve 2011 yıllarına ilişkin olağan genel kurul toplantısının yapılmadığını, 3 defa üst üste olağan genel kurul toplantısı yapılmayan kooperatifin feshinin gerektiğini ileri sürerek davalı kooperatifin feshine ve tasfiye işlemlerinin yapılması için tasfiye memuru atanmasına karar verilmesi talep ve dava etmiştir.
 
 Davalı dosyaya cevap dilekçesi vermemiştir.
@@ -91,6 +99,8 @@ Mahkemece, iddia, savunma ve dosya kapsamına göre; davalı kooperatifin olağa
 SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlarının kabulü ile kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/4002 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/491073600)
 
 Davacılar vekili, 04.....1998 tarihinden beri davalı kooperatifin yönetim ve denetim kurulu üyelerini oluşturan şahısların yasa, anasözleşme ve iyiniyet kurallarına aykırı hareket ederek kooperatifi zarara uğrattıklarını ileri sürerek, kooperatife kayyum atanmasını, kooperatife bedelsiz olarak yapılan üye kaydının iptalini, hileli ve muvazaalı olarak imzalanan düzenleme şeklinde kat karşılığı inşaat sözleşmesinin ve gayrimenkul satış vaadi sözleşmesinin iptaline ve ayrıca 07.06.2009 tarihli olağan genel kurul toplantısında alınan kararların iptaline karar verilmesini talep ve dava etmiştir.
 
@@ -107,6 +117,8 @@ SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle, davacı vekilin
 …
 
 ## Yargıtay 23. HD 2013/3602 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/489295100)
 
 Davacı kooperatif temsilcileri, davacı kooperatifin, davalılar ve dava dışı üç kişilik yönetim kurulu ile birlikte dokuz üyesi bulunduğunu, kooperatifin dokuz araçla yolcu taşımakta iken, İlçe Trafik Komisyonu'nun kararıyla çalışma izninin sekiz araca düşürülmesi üzerine, kooperatifçe hazırlanan liste aleyhine listeye giremeyen üyelerin açtığı davalar sonucu kooperatif başkanlığı ve üyeleri arasında kargaşa yaşandığını ileri sürerek, çalışmasına izin verilecek sekiz üyenin belirlenmesini ve hangi üyenin üyelikten çıkartılacağına karar verilerek muarazanın giderilmesini talep ve dava etmiş; ....06.2008 tarihli celsede, davadan vazgeçtiklerini beyan etmiştir.
 
@@ -132,6 +144,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı kooperatif temsilcisi...ü ile
 
 ## Yargıtay 23. HD 2013/578 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/472439900)
+
 Davacı vekili, davalı ...'nun kayyım, diğer davalı ...'ın kayyım adına imza yetkisi kullandığı döneme ilişkin olarak davacı kooperatif yönetim kurulunun görevlendirdiği hesap tetkik kurulu tarafından kooperatif muhasebe kayıtları üzerinde yapılan inceleme sonucunda ....073,92 TL tutarında açık bulunduğunu, davalıların bu miktarda kooperatif aleyhine sebepsiz zenginleştiğini, ihtarnameye rağmen davalıların herhangi bir ödeme yapmadığını ileri sürerek, ....073,92 TL'nin yasal faizi ile birlikte BK'nın 61. maddesi gereğince sebepsiz zenginleşme hükümlerine göre iadesini talep ve dava etmiştir.
 
 Davalı ... vekili, müvekkilinin davacı kooperatife mahkeme kararı ile tedbiren kayyım olarak atandığını, ....01.2007 tarihinde yapılan genel kuruldan sonra kasada olması gerektiği hesaplanan ....865,... TL'nin yeni yönetime imza karşlığı teslim edildiğini, ihtarnamede belirtilen rakamların gerçek durumu yansıtmadığını, eski yönetim kurulu üyelerine ödenen paraların, bazı harcamalara dair faturaların hesaplara intikal ettirilmediğini, kooperatifin hesabında açık olmadığını savunarak, davanın reddini istemiştir.
@@ -152,6 +166,8 @@ SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle, hükmün BOZULM
 
 ## Yargıtay 6. HD 2012/7330 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559487400)
+
 Dava, bir adet taşınmazda ortaklığın giderilmesi istemine ilişkindir.
 
 …
@@ -164,6 +180,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 23. HD 2012/6197 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/551978300)
+
 Davacı vekili, müvekkilinin hissedarı bulunduğu bir taşınmazdaki ortaklığın giderilmesi istemiyle açtıkları davada, taraf teşkilinin sağlanması bakımından ilgili mahkemece, yapılan tüm araştırmalara rağmen adresi ve yöneticileri tespit edilemeyen, taşınmazın diğer bir hissedarı.... İşçi Yapı Kooperatifi'ne kayyım atanması için taraflarına yetki verildiğini ileri sürerek, ... İşçi Yapı Kooperatifi'ne kayyım atanmasına karar verilmesini talep etmiştir.
 
 Mahkemece, dosya kapsamına göre, davanın kabulü ile 3561 Sayılı Mal Memurlarının Kayyım Tayin Edilmesine Dair Kanun'un 2 nci maddesi hükmü uyarınca ... Defterdarı'nın ...
@@ -175,6 +193,8 @@ Kabule göre de, Hazine'nin hak ve menfaati sözkonusu olmadığından bu davada
 SONUÇ: Yukarıda (1) no'lu bentte açıklanan nedenlerle, kayyım olarak atanan Ankara Defterdarlığı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2012/5168 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/551686000)
 
 Davacı vekili, müvekkilinin davalı kooperatifin üyesi olduğunu, davalı kooperatifin bankaya olan borcu nedeniyle davacının ve yedi arkadaşının ... Finansbank A.Ş. şubesinden kredi çektiğini, çekilen kredinin davalının Vakıflar Bankasındaki borç hesabına yatırıldığını, daha sonra kredi alanların birkısmına ödeme yapıldığı halde davacıya ödeme yapılmadığını, tahsil için başlatılan takibin de itiraz üzerine durduğunu ileri sürerek, itirazın iptaline ve %40 icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -194,6 +214,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin 
 
 ## Yargıtay 23. HD 2012/4889 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/108306700)
+
 Davacı vekili, müvekkilinin balık yetiştiriciliği ile iştigal ettiğini ve ekonomik darboğaza girdiğini, üretime devam edilmesi, tasarruf tedbirlerinin uygulanması, ortakların koyacakları nakit para ve borçların yapılandırılması suretiyle iflas halinden kurtulabileceğini ileri sürerek, iflasın ertelenmesinin bir yıl süre ile uzatılmasına karar verilmesini talep ve dava etmiştir.
 
 Mahkemece, erteleme süresi içinde özvarlığın lehe değiştiğini, mevcut stokların satışa hazır hale gelmesi ile tüm borçların ödenebileceği gerekçesiyle iflas erteleme kararının bir yıl süreyle uzatılmasına karar verilmiştir.
@@ -208,6 +230,8 @@ Erteleme kararının uzatılması taleplerinde ayrıca, süreç içinde meydana 
 SONUÇ: Yukarıda açıklanan nedenle müdahil vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 1. HD 2011/12909 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919266900)
 
 Davacı, kayden kooperatife ait 973 ve 3733 parsel sayılı taşınmazların usulsüz işlemler sonucu atanan tasfiye memuru aracılığıyla eski tasfiye kurulu üyesi ... ...'in kurucusu olduğu ... ... A.Ş.'ne devri sağlanmak amacıyla ara malik davalı ...'ye danışıklı olarak temlik edildiğini, işlemlerin yok hükmünde olduğunu ileri sürerek tapu kayıtlarının iptali ile kooperatif adına tesciline karar verilmesini istemiştir.
 
@@ -231,6 +255,8 @@ Bu durumda kooperatife ait çekişmeli taşınmazları satış yoluyla temlik ed
 Somut olayda; dava konusu taşınmazlardan 3733 nolu kadastral parselin 12.10.2001 tarihinde imar uygulamasına tabi tutularak 729 ada, 5 sayılı imar parselinde 119/438 paya dönüştüğü görülmektedir. Bu durumda imar parseli olan çekişmeli 729 ada, 5 sayılı parselde 119/438 pay üzerinden kabul kararı verilmesi gerekirken hukuki varlığı kalmayan çekişme konusu parselin geldisi olan 3733 sayılı kadastral parsel üzerinden infaza elverişli olmayacak şekilde hüküm kurulmuş olması doğru değil ise de anılan yanılgı yeniden yargılama yapılmasını gerektirmediğinden, hüküm fıkrasının 1. bendindeki “….3733 parsel" ibaresinin hüküm yerinden çıkartılarak yerine “ … 729 ada, 5 sayılı imar parselinde 119/438 payın” tümcesinin yazılmasına ve hükmün bu şekliyle 6100 sayılı HMK'nun geçici 3/2.maddesi yollamasıyla 1086 sayılı HUMK'nun 436/2 (6100 sayılı HMK'nun 370/2. md.) maddesi gereğince DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 23. HD 2011/1573 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/558540500)
 
 Mahkemece, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, şirketin ihraç edilen ortağı ...'ın, 3.000.000 TL civarında şirkete ödenmemiş sermaye borcu olmasına rağmen, mevcut hukuki durum ve yargılamaların neticelenmemiş olması ve icraya koyma yeteneğinin bulunmaması nedeniyle tahsil edilemediği, şirketin 5 aylık süreçte öz sermaye açığının 3.000.000 TL civarında düştüğü, ayrıca iflasın ertelenmesini isteyen ortakların alacaklarını ertelemeleri,ortak ...'ün temlik alacaklarına ilişkin 1.000.000 TL faiz alacağından feragat etmesi ve iflas ertelemenin alacaklıların alacaklarına kavuşmalarında daha faydalı olacağı gerekçeleri ile davanın kabulüne, iflasın bir yıl süre ile ertelenmesine karar verilmiştir.
 

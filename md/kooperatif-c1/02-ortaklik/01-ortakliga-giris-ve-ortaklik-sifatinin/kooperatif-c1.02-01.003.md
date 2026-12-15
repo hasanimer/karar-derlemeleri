@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2015/5070 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/203956900)
+
 Davacı, davalı kooperatif ortağı olduğunu, davalı kooperatif yönetim kurulunun 05.02.2006 tarih ve 2006/10 sayılı kararıyla, genel kurul kararı alınmaksızın, kanun ve anasözleşmeye aykırı olarak 142.500 m² alanlı tarlanın 3.922.105,00 TL'ye satın alındığını, 28.04.2012 tarihli genel kurulun bir kısım maddelerinin iptali için dava açtığını ileri sürerek, davanın ... 1. Asliye Ticaret Mahkemesi'nin 2012/274 E. sayılı dosyasıyla birleştirilmesini, dava dilekçesi ekinde sunduğu Ek:20'deki 19 maddelik gündemle genel kurulun olağanüstü toplantıya çağrılmasına izin verilmesini ve kooperatif arsasının genel kurul kararı ve yetki alınmaksızın 06.02.2006 tarihinde satın alındığının tespitini talep ve dava etmiştir.
 
 Davalı temsilcisi, davanın reddine karar verilmesini savunmuştur.
@@ -34,6 +36,8 @@ Ne var ki, davacı tarafça batıl olduğu ileri sürülen 06.02.2006 tarihli ge
 Öte yandan, davalı kooperatife 14.10.2011 tarihinde üye olan davacının, üye olduğu tarihten yaklaşık 5,5 yıl önceki genel kurul toplantısı ile ilgili butlan iddiasında bulunması da TMK'nın 2. maddesindeki iyiniyet kurallarına aykırıdır.
 
 ## Yargıtay 23. HD 2015/4184 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/200573200)
 
 Davacılar vekili, davalı kooperatifin kayıtlı ortakları olan müvekkillerinden ... ve ...'in davalı kooperatifin 07.07.2012 tarihinde yapılan olağan genel kuruluna katılarak muhalefet şerhlerini toplantı tutanağına yazdırdıklarını, yönetim kurulu tarafından ortaklık sayılarının hangi esasa göre belirlendiği bilinmemekle birlikte diğer müvekkilleri ile birlikte 350'den fazla ortağa toplantı için çağrı yapılmadığını, ayrıca 647 olarak belirlenen ortak sayısının gerçeği yansıtmadığını, kanuna ve alınan genel kurul kararına göre kat malikleri yönetimi bir heyete değil site işletme kooperatifine devretmiş olduğundan kooperatif genel kurulunun bu yetkiyi iptal edebilmesinin mümkün olmadığını, yetkisini aşan bir işlem olduğundan 7. ve 8 maddelerin yok hükmünde olduğunu, yönetim kurulu üyelerinin kendi ibralarında oy kullandığını, gündem maddeleri görüşülürken söz alanların tutanağa geçirilmediğini, anasözleşmeye göre genel kurulun ilk altı ay içinde yapılmadığını ileri sürerek, davalı kooperatifin 07.07.2012 tarihli genel kurul toplantısının yok hükmünde olduğunun tespitine, aksi takdirde genel kurulda alınan 3, 4, 5, 6, 7, 8 no'lu kararların kanuna, anasözleşmeye ve iyiniyet kurallarına
 aykırı olması sebebiyle iptaline karar verilmesini talep ve dava dava etmiştir.
@@ -54,6 +58,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacılar vekilinin temyiz itirazlar�
 
 ## Yargıtay 23. HD 2015/2531 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202914000)
+
 Davalı vekili, müvekkilinin daireyi 2011 yılında 95.000,00 TL peşin bedelle davacı kooperatiften satın aldığını, davacı kooperatifin alacağına dayanak olarak gösterdiği 29.05.2013 tarihli genel kurul kararında çevre yapılandırma veya inşaata katkı bedeli belirlenmesine ilişkin bir gündem maddesi olmadığını, ayrıca 04.03.2012 tarihli genel kurulda kot altı dairelerin aidatlara katılımlarının reddedildiğini, davacı tarafın dava dilekçesi ile hem itirazın iptalini hem de alacağın tahsilini talep etmiş olduğunu savunarak, davanın reddini istemiştir.
 
 Mahkemece iddia, savunma ve tüm dosya kapsamına göre; davalının, davacı kooperatifin ortağı statüsünde bulunduğunu, iptal davası da açmamış olması sebebiyle davacı kooperatifin 29.05.2013 tarihli olağanüstü genel kurul tutanağının 5. maddesinde alınan karar doğrultusunda ödeme yapmak zorunda olduğu, kooperatif genel kurullarında gecikme halinde alınması kararlaştırılan faizin, temerrüd faizi niteliğinde olup TBK'nın 120. maddesi uyarınca da olayda yasal faizin uygulanması gerektiği gerekçesiyle, davanın kabulüne karar verilmiştir.
@@ -68,6 +74,8 @@ Genel kurulda, hakkaniyetin gerektirdiği ölçüde gerekli kararlar alınabilec
 SONUÇ:Yukarıda (1) numaralı bende açıklanan nedenlerle, davalı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bende açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının kabulü ile kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2015/903 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/397182400)
 
 Davacı vekili, müvekkili ile davalılardan .... arasında 29.08.1995 tarihinde ...
 
@@ -87,6 +95,8 @@ Davalı kooperatif ile diğer davalı şirket arasında imzalanan 22.06.1995 tar
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı ... Sınai Ürünleri Üretim ve Paz. Tic. Ltd. Şti. vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, taraf vekillerinin temyiz itirazlarının kabulü ile hükmün, taraflar yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/5516 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/508192900)
 
 Davacı vekili, müvekkilinin, dava dışı ...'dan kooperatif ortaklığını noterde düzenlenen sözleşme ile devraldığını, devir sözleşmesinin bir suretinin kooperatife gönderilmesine rağmen hisse devrinin haksız olarak kabul edilmediğini ileri sürerek, davacının davalı kooperatifin ortağı olduğunun tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -108,6 +118,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2013/5235 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/505130600)
+
 Davacı vekili, dava dışı ...'dan davalı kooperatif üyeliğini devralan müvekkilinin üyelik şartı olan minibüsü de satın aldığını, ancak davalının müvekkiline minibüs hattı tahsis etmediğini ileri sürerek, müvekkilinin üyeliğinin tescilini, müvekkiline hattın tahsisini, minibüsünü çalıştıramayan müvekkilinin uğradığı ....000,00 TL maddi tazminat ile ....000,00 TL manevi tazminatın kooperatifle imzalanan ....09.2007 tarihli sözleşme tarihinden itibaren işleyecek yasal faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
 
 Davalı vekili, davalının üyelik devraldığı ...'ın, üyelik şartlarını yerine getirmediğinden üyelik kaydının yapılmadığını, dolayısıyla üyeliği bulunmayan şahıstan üyelik devralmanın geçersiz olacağını savunarak, davanın reddini istemiştir.
@@ -126,6 +138,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacının tüm temyiz itirazlarını
 
 ## Yargıtay 23. HD 2013/4040 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/491797900)
+
 Dairemizce yapılan temyiz incelemesi sonucunda, iptali istenen ....06.2010 tarihli genel kurulun divan başkanlığına...’ın seçildiği, bu kişinin hissesini dava dışı ...’a devrettiği, genel kurul divan başkanı ve üyelerinin ortaklardan olması gerektiği, olmaması halinde genel kurul kararlarının 1163 sayılı Kooperatifler Kanunu’nun 45/... ve davalı kooperatif anasözleşmesinin 34/son maddeleri uyarınca mutlak butlanla batıl olacağı, genel kurul divan başkanlığına seçilen...’ın davalı kooperatif üyesi olup olmadığının araştırılması gerektiğinden bahisle, diğer temyiz nedenleri incelenmeksizin bozulmuştur.
 
 Karar düzeltme aşamasında, Dairemizce yapılan incelemede ise,...’ın genel kurul divan başkanlığına değil, katip üyeliğe seçildiği, katip üye...’ın ......1997 tarihinde üç üyelik payı ile davalı kooperatif üyesi olduğu, ....01.2007 tarihinde dava dışı....’in üyelik payını da devraldığı, 31.07.2009 tarihinde B Blok, .... Kat, ... numaralı üyelik payından istifa ettiği, bu istifaya ilişkin yönetim kurulu kararının 31.07.2009 tarihinde dava dışı ....’ın iki üyelik için ortaklığa kabul kararı ile birlikte alındığı, katip üyeliğe seçilen...’ın hiçbir şekilde dava dışı .../son maddeleri uyarınca genel kurulun sevk ve idaresi, ortaklar ve üst kuruluş temsilcileri arasında seçilen başkan ve üyeler tarafından sağlanır. Başka bir anlatımla, genel kurul divan ve üyelerinin ortaklar arasından seçilmesi gerekmektedir. Ancak, bu düzenlemeler, kamu düzenine ilişkin emredici nitelikte hükümlerden değildir. Ortak olmayan kişilerden seçilmesi, divan oluşumu kararının iptalini gerektirir. Diğer kararların salt bu nedenle yokluğu ya da iptali sonucunu doğurmaz. Bozma ilamında bu hususun yokluğu gerektireceğine dair aksi yönde ilke konulması doğru olmamıştır.
@@ -136,6 +150,8 @@ Diğer kararların iptali için yasaya anasözleşmeye ve iyiniyet kurallarına 
 Yukarıda belirtilen ilkeler ve dosya kapsamı nazara alındığında, Dairemizce hükmün onanmasına karar verilmesi gerekirken …
 
 ## Yargıtay 23. HD 2013/2794 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/486563500)
 
 Davacılar vekili, müvekkillerinin ortağı oldukları kooperatifin 06.06.2011 tarihli genel kurul toplantısında alınan bazı kararlara müvekkillerinin ret oyu vererek muhalefetlerini toplantı tutanağına yazdırdıklarını, kooperatifin sekiz pay bulunmasına rağmen ... isimli kişiyi genel kurul kararı olmaksızın yönetim kurulunca ortaklığa alınarak ortak sayısının dokuza çıkarıldığı, tüm kararların usulsüz şekilde alınan ortağın oyuyla alındığını, toplantı davetinin usulsüz olduğunu, müvekkillerinin, bilanço, gelir gider tablosu ve denetim kurulu ve yönetim kurulu raporlarının gönderilmediği gerekçesiyle, toplantının ertelenmesi talebinde bulundukları halde TTK'nın 377. maddesine aykırı şekilde toplantıya devam edildiğini ileri sürerek, genel kurulda alınan ..., ..., ..., ..., ... ve ... no'lu maddelerin iptaline, ... no'lu maddesinin 1163 sayılı Kanun'un 52. maddesindeki karar nisabına aykırı olduğu gerekçesiyle hükümsüz olduğunun tespitine karar verilmesini talep ve dava etmiştir.
 
@@ -150,6 +166,8 @@ Bu durumda, mahkemece, gerekirse konusunda uzman bilirkişi veya bilirkişi kuru
 SONUÇ: Yukarıda (...) numaralı bentte açıklanan nedenlerle, davalı vekilinin diğer karar düzeltme itirazlarının reddine, (...) numaralı bentte açıklanan nedenlerle, karar düzeltme itirazlarının kabulü ile Dairemizin 08.....2012 tarih 2012/3482 Esas ve 2012/6546 Karar sayılı onama ilamının kaldırılarak kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/2401 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/486094900)
 
 Davacı vekili, müvekkilinin davalı kooperatifin ortağı olduğunu, mahkemece, müvekkilinin ortak olduğunun tespiti ile çalışma ruhsatının verilmesine karar verildiğini, ortak olan müvekkilinin 02.09.2008 tarihi ile ....05.2011 tarihleri arasında kooperatifçe çalışmasına izin verilmemesi nedeniyle zararının oluştuğunu ileri sürerek, 50.000,00. TL'nin dava tarihinden itibaren işleyecek yasal faiziyle birlikte tazminine karar verilmesini talep ve dava etmiştir.
 
@@ -167,6 +185,8 @@ SONUÇ: Yukarıda açıklanan nedenle, davacı vekilinin temyiz isteminin kabul�
 
 ## Yargıtay 23. HD 2013/2154 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/484204800)
+
 Davacı vekili, müvekkilinin davalı kooperatifin ortağı iken, istifasının ....06.2010 tarihli yönetim kurulu kararı ile kabul edildiğini, yatırdığı aidat toplamının 33.760,00 TL, noter masrafının ise 69,74 TL olduğunu ileri sürerek, 33.829,74 TL’nın davacının yerine ortak alınması halinde o tarihten, aksi halde temerrüt tarihinden itibaren yasal faiziyle tahsiline karar verilmesini talep ve dava etmiş, ıslah dilekçesi ile istemini ....400,00 TL daha artırmıştır.
 
 Davalı vekili, ....04.2011 tarihli genel kurulda ayrılan ortaklara yapılacak ödemelerin ... yıl ertelenmesi hususunda genel kurul kararı alındığını savunarak, davanın reddini istemiştir.
@@ -182,6 +202,8 @@ Bu durumda, mahkemece, davacı ve erteleme kararının verildiği ....04.2011 ta
 SONUÇ: Yukarıda ... ve ... numaralı bentlerde açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2013/1136 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/475381200)
 
 Davacılar vekili, müvekkillerinin kooperatif ortağı olduğunu, davacı ...'in önce 1997 yılında daha sonra da 2002 yılında düzenlenen 258 üye kimlik numarası ile diğer davacı ...'in de 2003 yılında 127 üyelik numarası ile üyeliğe alındıklarını, tutulan kayıt defterinde ise önce 258 sayılı üye numarasının müvekkili ...'e verildiğini, bu üyeliğin .... isimli üyeden devir aldığının yazı olduğunu,...'nın kayıt defterinde ise üyeliğin ...'e devredildiğinin kayıt altına alındığını, müvekkillerinin hangi üye numarası ile kooperatife üye oldukları konusunda belirsizlik olduğunu, müvekkili ...' in kooperatif hesabına yatırdığı aidatların yatırılmamış gibi gösterildiğini, ...' in üyeliğini .... ....
 

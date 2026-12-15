@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2014/35476 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103252900)
+
 Davacı, davalı bankadan konut kredisi kullandığını,kredinin kullanımı sırasında kendisinden 477,75 TL masraf alındığını, bu masrafın iadesi için tüketici sorunları hakem heyetine müracaat ettiğini, Karabağlar Kaymakamlığı Tüketici Sorunları Hakem Heyeti Başkanlığınca masrafın kendisine iadesine ilişkin talebinin reddine karar verildiğini ileri sürerek hakem heyeti kararının iptaline karar verilmesini istemiştir.
 
 Davalı, davaya cevap vermemiştir.
@@ -33,6 +35,8 @@ Bu itibarla tüketici hakem heyeti kararının davacı asile tebliği geçersiz 
 SONUÇ: Yukarıda açıklanan nedenlerle Yargıtay Cumhuriyet Başsavcılığının kanun yararına temyiz talebinin kabulü ile İzmir 1.Tüketici Mahkemesinin 301/10/ tarih ve 2013/ 1134 esas 2013/ 1119 karar sayılı kararının sonuca etkili olmamak üzere kanun yararına BOZULMASINA …
 
 ## İstanbul BAM 37. HD 2023/1196 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/883004500)
 
 İle aralarındaki ticari ilişki kapsamında vinç kiralama/satın alma işlemlerinden doğan alacağını tahsil için ilgili şirket hakkında icra takibi başlatması, suç duyurusunda bulunması, dava açması hususlarında davalıyı vekil tayin ettiği dava dilekçesi içeriği ile tanık beyanlarından anlaşılmıştır. Avukat olan davalının mesleki faaliyette bulunan kişi olması nedeniyle tüketici konumunda olmadığı kuşkusuzdur. Davacının ise davacı tanıklarının beyanı ve dosya kapsamından ticari faaliyet kapsamında vinç alım/kiralama işleriyle uğraşan, bu nedenle meydana gelen uyuşmazlıkların çözümü için dava açmak ve icra takibi yapmak üzere davalıya vekalet veren kişi olduğu, ticari faaliyetinden kaynaklanan bir hakkını dava etmek için vekaletname verdiği gözetildiğinde aralarındaki vekalet ilişkisi/sözleşmesi yönünden davacının 6502 sayılı Kanun anlamında tüketici kabul edilemeyeceği ve bu olgunun sonucu olarak eldeki davanın Asliye Ticaret Mahkemesinde görülüp sonuçlandırılması gerektiği ..." gerekçesiyle görevsizlik kararı verilmiştir. İstanbul 21.
 Asliye Ticaret Mahkemesi ise, "... davalının avukat olduğu, davacının şirketi ile ilgili icra takip işlemleri hususunda davalıyı vekil tayin ettiği anlaşılmakla; dava konusu olay vekil-müvekil ilişkisinden kaynaklı olduğundan ve tarafların tacir olmadığı, uyuşmazlık konusununda TTK'dan kaynaklanmayıp maddi ve manevi tazminat talebine ilişkin olduğu anlaşıldığından dava konusu uyuşmazlığın çözümünde görevli mahkeme olan Tüketici Mahkemesinin görevli olduğu değerlendirilip HMK’nın 114/1-e ve 115/2. maddeleri uyarınca davanın usulden reddine karar verilmiş ..." gerekçesiyle görevsizlik yönünde hüküm kurmuştur. 28.11.2013 tarihli Resmî Gazetede yayımlanan ve 28.05.2014 tarihinde yürürlüğe giren 6502 sayılı Tüketicinin Korunması Hakkında Kanunun (TKHK) 2. maddesinde Kanunun kapsamı "Bu Kanun, her türlü tüketici işlemi ile tüketiciye yönelik uygulamaları kapsar" şeklinde açıklanmıştır.
@@ -55,6 +59,8 @@ HMK'nun 353/1.a-3 maddesi uyarınca Denizli Asliye Ticaret Mahkemesi'nin ... Esa
 
 ## İstanbul BAM 40. HD 2020/733 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/580416100)
+
 Anayasa'nın 124. maddesine göre, "Başbakanlık, bakanlıklar ve kamu tüzel kişileri, kendi görev alanlarını ilgilendiren kanunların ve tüzüklerin uygulanmasını sağlamak üzere ve bunlara aykırı olmamak şartıyla, yönetmelikler çıkarabilirler." Bu yetki çerçevesinde çıkarılacak bir yönetmelik, dayandığı kanuna aykırı olmamalıdır. Sigortacılıkta Tahkime İlişkin Yönetmeliğin 16/13. maddesi ile getirilen "tarafların avukat ile temsil edildiği hallerde taraflar aleyhine hükmedilecek vekalet ücreti, her iki taraf için de avukatlık asgari ücret tarifesinde yer alan asliye mahkemelerinde görülen işler için hesaplanan vekalet ücreti için beşte biridir." şeklindeki düzenleme, açıkça Avukatlık Kanunu'nun 168. ve 169. maddelerine ve 5684 sayılı Kanun'un 30/17. maddesine aykırılık teşkil etmektedir. Kanuna aykırı olan bu yönetmeliğin uygulanması mümkün değildir. Bu durumda, kanuna aykırı bir yönetmeliğin iptal edilip edilmemesinin önemi de yoktur.
 Ayrıca, Hazine Müsteşarlığınca çıkarılan 19/01/2016 tarihli "Sigortacılıkta Tahkim'e İlişkin Yönetmelikte Değişiklik Yapılmasına Dair Yönetmeliğin" 6. maddesiyle, Sigortacılıkta Tahkim'e İlişkin Yönetmeliğin 16/13. maddesine eklenen "tarafların avukat ile temsil edildiği hallerde, taraflar aleyhine hükmedilecek vekalet ücreti her iki taraf için de Avukatlık Asgari Ücret Tarifesinde yer alan asliye mahkemelerinde görülen işler için hesaplanan vekalet ücretinin beşte biridir." şeklindeki düzenleme, Sigortacılıkta Tahkim sisteminin amacıyla ve 6327 sayılı Kanun ile getirilen "talebi kısmen ya da tamamen reddedilenler aleyhine hükmolunacak vekalet ücreti, Avukatlık Asagari Ücret Tarifesi'nde belirlenen vekalet ücretinin beşte biridir." şeklindeki maddenin gerekçesiyle bağdaşmamaktadır. Çünkü, 6327 sayılı Kanunla Sigortacılık Kanunu'nda yapılan değişikliklerin genel gerekçelerinden birisi "Sigortacılıkta tahkim sisteminin işlerliliğinin artırılabilmesi amacıyla yeni düzenlemelere gidildiği" şeklinde belirtilmiştir. 5684 sayılı Sigortacılık Kanunu'nun 30/17. maddesinin gerekçesi de "Sigorta Tahkim Komisyonuna genellikle düşük meblağlar için başvurulmaktadır.
 
@@ -66,6 +72,8 @@ Kanun koyucu burada, tıpkı 6502 sayılı Tüketicinin Korunması Hakkında Kan
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: A- Davacı vekilinin istinaf başvurusunun KABULÜ ile Yukarıda esas ve karar numarası belirtilen Sigorta Tahkim Komisyonu/İtiraz Hakem Heyeti kararının, HMK'nın 353/1-b/2. maddesi gereğince düzeltilerek yeniden esas hakkında karar verilmek üzere KALDIRILMASINA …
 
 ## İstanbul BAM 37. HD 2020/209 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/561451200)
 
 K A R A R Dava, haksız azilden kaynaklanan vekalet ücreti alacağına ilişkindir.İstanbul Anadolu 16. Asliye Hukuk Mahkemesince,"...Taraflar arasındaki hukuki ilişki, vekalet ilişkisine dayandığından ve yargılama yapma görevi Tüketici Mahkemesine ait olduğundan, HMK.nun 114 ve 115.maddesi gereğince, görev, dava şartı olup, taraflarca ileri sürülmese de yargılamanın her aşamasında Mahkemece kendiliğinden dikkate alınacağından, görev nedeni ile davanın usulden reddine karar vermek gerekmiştir." gerekçesiyle görevsizlik kararı verilmiştir.İstanbul Anadolu 4. Tüketici Mahkemesince, "...
 Somut uyuşmazlıkta davacı tarafın, davalı olan ... ile vekillik sözleşmesi yaptığı, bu vekillik sözleşmesi gereğince davalının ticari, mesleki faaliyetlerinden kaynaklanan davada avukatlık hizmeti verdiği, mahkememize delil olarak ibraz edilen ve vekillik sözleşmesi gereği bakıldığı beyan edilen davanın tamamının davalının işletmesi ile ilgili olan ticari dava olduğu anlaşılmış, uyuşmazlığın her iki tarafında da tüketici sıfatına haiz kimsenin bulunmadığı, bu nedenle uyuşmazlığın asliye ticaret mahkemesinde görülerek sonuçlandırılması gerektiği kanaatine varılmış ..."gerekçesiyle görevsizlik kararı verilmiştir.İstanbul Anadolu 10.

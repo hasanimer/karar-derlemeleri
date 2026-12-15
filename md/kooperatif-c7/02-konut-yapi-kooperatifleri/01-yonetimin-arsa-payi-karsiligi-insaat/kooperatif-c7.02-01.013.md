@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2022/1362 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/836026100)
+
 Mahkemenin gerekçesinde ifade ettiği, ihtiyati tedbir kararın, üçüncü kişilerce başlatılan takipte taşınmazın cebren icra yolu ile satışının durdurulmasını engel teşkil etmediği yönündedir. Bu itibarla dosyaya ibraz edilen davalılar arasında düzenlenen gayrimenkul satış vaadi ve kat karşılığı inşaat sözleşmesi ile 20/07/2006 tarihli sulh anlaşması örneği, tapu kaydı, davacıya ait kooperatif kayıtları, İstanbul ... İcra Müdürlüğü ... sayılı dosyasından kooperatife gönderilen satış ilanı ve dava dilekçesine eklenen deliller dikkate alındığında bu aşamada yaklaşık ispat koşulu gerçekleştiği kabulü ile tedbir kararı verilmemesi halinde telafisi imkansız zararların doğma ihtimali bulunduğu anlaşılmakla 6100 sayılı HMK'nun 389 ve devamı maddeleri uyarınca davalı arsa sahipleri arasında görülen izalei şuyu davası sonucunda dava konu bağımsız bölümün cebri icra sonucu satışının engellenmesi yönünde ihtiyati tedbir kararı verilmesi gerekirken bu yöndeki talebin reddine karar verilmesi hatalı olmuştur.
 Mahkemece, davacı tarafça taşınmaz değerinin bildirilmediğinden şimdilik teminat miktarı 250.000,00 TL belirlenmiş ise de teminat miktarının yüksek olduğu, taşınmazın değeri tespit edildikten sonra teminat miktarı mahkemece yeniden takdir edileceği gözetilerek bu aşamada HMK 392. Maddesi hükmü uyarınca teminat miktarı 100.000,00 TL olarak kararlaştırılmıştır.Yukarıda açıklanan gerekçelerle, davaya konu bağımsız bölümünün, izale-i şuyu davası sonucunda taşınmazın cebri icra yoluyla satışının tedbiren durdurulması isteminin reddine ilişkin karara itiraz eden davacı vekilinin istinaf başvurusunun HMK. 353/1.b.2 maddesi uyarınca kabulüne, ilk derece mahkemesinin kararının kaldırılmasına, kazanılmış haklar gözetilirek uyuşmazlık konusu olan hususlar ve dosyadaki mevcut belgelere göre teminat mukabilinde ihtiyati tedbir kararı verilmesine dair aşağıdaki şekilde hüküm kurulmuştur.
 
@@ -59,6 +61,8 @@ Dosya kapsamından; Davacı yapı kooperatifi, 12/11/2021 tarihli ve 2020/2 Esas
 
 ## İzmir BAM 6. HD 2021/1963 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/683082900)
+
 Dava, Kat Karşılığı İnşaat Sözleşmesi'nin iptali istemine ilişkindir.
 
 …
@@ -67,9 +71,13 @@ Somut olayda; Davacının gerçek kişi olduğu, diğer davalılar ile birlikte 
 
 ## Ankara BAM 13. HD 2021/1732 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716718700)
+
 Ankara 2.Asliye Ticaret Mahkemesince ise; davalı konut yapı kooperatifi olup tacir niteliği taşımadığı, davalı kooperatifin tacir olmaması nedeniyle uyuşmazlığın nispi ticari dava sayılamayacağı, öte yandan kat karşılığı inşaat sözleşmesinden kaynaklı uyuşmazlığın mutlak ticari dava niteliğinde de bulunmadığı gerekçesiyle karşı görevsizlik kararı vermiştir.
 
 ## Adana BAM 9. HD 2021/1627 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716862200)
 
 Davalı ... vekili cevap dilekçesinde özetle; Kooperatifler Kanunu'nun 99. Maddesi gereğince kooperatif kanununda çıkan uyuşmazlıkların tarafların tacir olup olmadığına bakılmaksızın ticari dava olacağının belirtildiğini, bu nedenle mahkemenin görevsiz olduğunu, görevsizlik kararı verilmesini, davacının esasa yönelik iddia ve taleplerinin kabul edilebilir olmadığını, müvekkilinin davacının müteahhit ile yapmış olduğu anlaşmaya taraf olmadığını, müvekkilinin davacıya karşı sorumlu olduğunun kabul edilemeyeceğini davanın reddine karar verilmesini talep etmiştir.
 
@@ -85,6 +93,8 @@ Yargılama sırasında mahkemece bilirkişi raporu alınmış olup dosya kapsam�
 Kat .. nolu dairede ise ... ... 'nin olduğu, taşınmazların dava tarihi olan 21/09/2012 tarihindeki değerlerinin ... Kat ... nolu daire için 155.000,00.TL, ... Kat ... nolu daire için 145.000,00.TL, ... Kat ... nolu daire için 145.000,00.TL olduğunun belirtildiği anlaşılmıştır.
 
 ## Adana BAM 9. HD 2021/1139 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/689330200)
 
 DAVALI ...IN SAVUNMALARININ ÖZETİ :
 
@@ -138,6 +148,8 @@ Ankara 5. Asliye Ticaret Mahkemesi'nin 23/11/2017 gün ve ... Karar sayılı kar
 
 ## İstanbul BAM 45. HD 2021/151 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643863800)
+
 Dava, davalı kooperatifin 24/05/2015 tarihinde yapılan 2014 hesap yılı olağan genel kurul toplantısında alınan kararların iptali istemine ilişkindir.
 
 …
@@ -170,6 +182,8 @@ Davacı tarafça iflas idaresine yapılan 10/10/2017 tarihli kayıt kabul başvu
 
 ## İstanbul BAM 17. HD 2019/1055 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/509575100)
+
 İLK DERECE MAHKEMESİ KARARI:Mahkemece, dosyaya sunulan belge ve kayıtlarla birlikte bilirkişi heyetinin düzenlemiş olduğu 23/01/2012 tarihli bilirkişi raporlarında, davacıların davalı ...Yapı Kooperatifi ortağı oldukları, davacıların diğer davalılar ile herhangi bir akdi ilişkilerinin bulunmadığı, davalı...yönünden tescil ve alacak taleplerinin davanın erken açılması nedeniyle henüz doğurmadığına ilişkin beyanın yeterli görülerek hükme esas alındığı, her ne kadar yargılama aşamasında İstanbul Anadolu 9.
 
 …
@@ -185,6 +199,8 @@ Diğer yandan, davalı ...Yapı Kooperatifi dışındaki davalı kooperatif ve g
 HÜKÜM: Yukarıda açıklanan nedenlerle: 1-Davacılar vekilinin aşağıdaki bendin kapsamı dışındaki diğer istinaf nedenlerinin REDDİNE,2-Davacılar vekilinin davalılar yararına hükmedilen vekalet ücretine ilişkin istinaf başvurusunun KABULÜNE,3-Bakırköy 5. Asliye Ticaret Mahkemesinin 2010/598 Esas, 2017/1231 Karar ve 27/12/2017 tarihli kararının KALDIRILMASINA …
 
 ## İstanbul BAM 15. HD 2019/231 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/475984900)
 
 Asıl dava taraflar arasındaki kat karşılığı inşaat sözleşmesi kapsamında alacak, tazminat, davalı lehine konulan inşaat teminat ipoteklerinin kaldırılması ve iadesi; davalı kooperatifçe açılan karşı dava ise sözleşmeye konu inşaattaki eksikler nedeniyle kooperatifçe yapılan harcamaların tahsili istemine ilişkin olup mahkemesince davalı kooperatifin tacir niteliğini taşımadığı ve davanın Türk Ticaret Kanunun 4.maddesinde tanımlanan ticari dava niteliğinde olmadığı gerekçesiyle verilen görevsizlik kararına karşı davacı karşı davalı ı... A.Ş vekilince istinaf talebinde bulunulmuştur.Davacı/karşı davalı ticari şirket olup tacir niteliğinde bulunduğu gibi davalı/karşı davacı SS Otomotiv Yedek Parça İth. ve Top. Konut/toplu İşyeri Kooperatifi olup ortaklarının tacir niteliğinde bulunduğu ve sözleşmeye konu işin ortaklarına işyeri ve ortak kullanım alanı inşaatını konu alması nedeniyle tarafların ticari işletmeleriyle ilgili olduğui 6102 Sayılı Türk Ticaret Kanunun 4.maddesi kapsamında ticari dava niteliğindedir. Yine aynı kanunun 5.maddesi gereğince de ticari davaların Asliye Ticaret Mahkemelerinde görülmesi gereklidir.
 Mahkemenin görevsizlik kararını gerekçe yapmış olduğu Yargıtay Yüksek 15.Hukuk Dairesinin içtihatı gerçek kişilerden oluşan dar gelirli ortakların konut sahibi olmasını amaçlayan konut yapı kooperatiflerine ilişkindir. Tüm bu açıklamalar kapsamında mahkemesince davanın esası incelenerek hüküm kurulması gerekirken yazılı gerekçeyle görevsizlik kararı verilmesi doğru olmamış HMK 353/1-a-3 maddesi gereğince mahkeme kararı kaldırılarak dosyanın mahal mahkemesine gönderilmesi gerekmiştir.

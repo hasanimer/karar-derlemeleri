@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2024/305 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009146100)
+
 Davacı vekili dava dilekçesinde özetle; davacı bankanın ... Şubesi ile davalı asıl borçlu ... Ltd.
 
 …
@@ -44,6 +46,8 @@ bedelinin mahsubu ile davacı bankanın davalı şirketten 252.367,00 TL asıl a
 
 ## İstanbul BAM 13. HD 2024/258 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/994917800)
+
 Dava, genel kredi sözleşmesinden ve kredi kartı sözleşmesinden kaynaklanan alacağın tahsili talebiyle başlatılan icra takibine itiraz üzerine açılan itirazın iptali istemine ilişkindir.
 
 …
@@ -57,6 +61,8 @@ Taksit sonrası kalan 1.069.335,61 TL.'ye hesap kat tarihine kadar konu krediye 
 HÜKÜM: Yukarıda açıklanan nedenlerle;1-Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/255 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004571900)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 25/05/2021 tarih 2020/326 Esas 2021/399 Karar sayılı kararında; "......Davalılar cevap dilekçelerinde her ne kadar dava dışı ...Tic Ltd. Şti hakkında İstanbul Anadolu 2.
 
@@ -78,6 +84,8 @@ konkordato talep etmesi, ödeme güçsüzlüğü içine düştüğünün açık�
 
 ## İstanbul BAM 43. HD 2024/227 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1012678400)
+
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Tarafların iddia ve savunmaları doğrultusunda yapılan yargılama, toplanan deliller, alınan bilirkişi raporu ile dosya kapsamındaki tüm belge ve bilgiler birlikte değerlendirildiğinde; davacı tarafın davalı tarafa kredi kullandırdığı, kredi borcunun ödenmediği, bunun üzerine davacı tarafça davalı tarafa 11.10.2018 tarih ve 30562 sayılı Resmi Gazete'de yayınlanan Kredi Garanti Kurumlarına Sağlanan Hazine Desteğine İlişkin Kararda Değişiklik Yapılmasına Dair Karar kapsamında yapılandırma teklifinde bulunulduğu, davalı tarafın da yapılandırmayı kabul ettiği ancak her nedense davacı tarafın teklifinden vazgeçip başka bir teklifte bulunduğu, yukarıda bahsedilen kararın ikinci maddesinde kredi veren tarafından tazmin talebinde bulunulmadan önce yapılandırma imkanı tanınmış olması gerekir hükmünü düzenlediği, davacı tarafın yapılandırma imkanı tanımadan tazmine yöneldiği anlaşıldığından davanın reddine, ..." karar verilmiştir.
 
 …
@@ -90,6 +98,8 @@ Davacı tarafça, Kredi Garanti Fonunun, davalı tarafın kabul ettiği ilk tekl
 KARAR:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## İzmir BAM 20. HD 2024/174 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1003072900)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili banka ile davalıların kredi borçlusu ve kefili olduğu genel kredi sözleşmesi kapsamında borcun ödenmemesi nedeni ile müvekkilinin davalılar aleyhine açtığı İzmir 2. İcra MD'nün 2019/14754 E sy takibe davalıların itiraz etmesi nedeni ile takibe itirazın iptali ile takibin davamına ve likit olan alacağın %20 sinden az olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesini talep etmiştir.
 
@@ -116,6 +126,8 @@ Davalılar vekilinin İzmir 2. Asliye Ticaret Mahkemesi'nin 08/07/2021 tarihli 2
 
 ## İstanbul BAM 12. HD 2024/173 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988195400)
+
 …
 
 : Dava, davalı banka tarafından fazlaya ilişkin alacak hakları saklı tutulmak kaydıyla başlatılan İstanbul Anadolu ... İcra Dairesinin ... esas sayılı dosyada 500.000-TL bedelli bonoya dayalı 149.658,95-TL asıl alacak ile faizleri toplamı 197.110,48-TL alacağın tahsili için başlatılan takipde ,alacaklı banka tarafından talep edilmeyen senedin bakiyesi 350.341,05-TL den borçlu olmadığının tespiti talebine ilişkindir. Davacı'nın davalı banka ile olan kredi ilişkisi 23.12.2016 tarihi itibari ile 155.997,97-TL alacak üzerinden hesabın kat edilip kredi borcu nedeniyle 3 ayrı icra takibi yapıldığı, davaya konu senedin takibe konulduğu kambiyoya dayalı takibin ödeme emrinde diğer 3 icra takibi belirtilerek tahsilde tekerrür olmamak şartı konulduğu, borçlu tarafından İstanbul Anadolu 10. İcra Hukuk Mahkemesi'nin 2017/196 esas sayılı dosyada faize yönelik itirazın mahkemece kabulü ile fazla istenilen 45.727,99-TL işlemiş faiz yönünden takibin durdurulmasına karar verildiği anlaşılmaktadır.
@@ -128,6 +140,8 @@ Davalı alacaklı banka tarafından davacının borçlusu olduğu 500.000-TL' be
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun KABULÜNE; İstanbul Anadolu 2. Asliye Ticaret Mahkemesi'nin 09/02/2021 Tarih 2017/355 Esas - 2021/174 Karar sayılı kararının HMK'nın 353(1)b-2 gereği KALDIRILMASINA; "Davanın hukuki yarar yokluğundan REDDİNE" İlk derece yargılamasına ilişkin olarak; "Alınması gereken 427 …
 
 ## İstanbul BAM 12. HD 2024/171 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985892000)
 
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlatılan takibe yönelik itirazın iptali istemine ilişkindir.
 
@@ -145,6 +159,8 @@ Bu nedenle davalı vekilinin bu yönde ileri sürdüğü istinaf nedeni de yerin
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davalılar vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/127 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/990434700)
 
 Fıkrasında belirtilen ''noterlikçe tasdik edilen borç ikrarını içerir belge'' niteliğini kazandığını, Müvekkili banka tarafından Merkez Bankası'na bildirilen faiz bildirim yazıları da incelendiğinde görüleceği üzere banka kayıtları ile uygulanan temerrüt faizinin örtüşeceğinin tespit edileceğini; bu nedenle yasal delil niteliğindeki banka kayıtlarında yer alan meblağ ve oranlar dikkate alınmaksızın tanzim edilmiş olan raporun hükme esas alınmış olmasının kabul edilemeyeceğini, bilirkişi tarafından yapılan incelemelerde dikkate alınmayan bir diğer hususun ise Merkez Bankasına gönderilen faiz bildirim yazıları olduğunu, bu durumun bilirkişi tarafından yapılan hesaplamalarda istenen faiz oranıyla bildirilen faiz oranı arasında farklılığın meydana gelmesine sebebiyet verdiğini, bilirkişi tarafından yapılan incelemede Merkez Bankası'na gönderilen faiz bildirim yazılarının dikkate alınmış olsaydı istenen faiz oranıyla bildirilen faiz oranı arasında bir fark bulunmadığı hususunun açıklık kazanacağını, BSMV ve akdi faiz oranının bilirkişi raporunda hatalı olarak hesaplandığını, müvekkili banka tarafından davalı-borçlulardan talep edilen %5 oranındaki faiz BSMV'si davaya konu kredi
 sözleşmelerin vergi ve faize ilişkin maddesi gereği talep edildiğini; tarafların sözleşmeyi imzalayarak bu meblağdan sorumlu olacaklarını kabul ve taahhüt ettiklerini; davalı-borçluların, kendilerine gönderilen hesap kat ihtarnamesine hiçbir itirazda bulunmadıklarını; bu nedenle İcra ve İflas Kanunu'nun 68/b-3.maddesi gereği söz konusu ihtara ek olarak gönderilen hesap özetinde talep edilen meblağların kesinleşmiş olduğunu, Müvekkili bankanın %5 oranındaki faiz BSMV'sini davalı-borçlulardan talep ettiğini; her ne kadar bilirkişi kök ve ek raporunda da BSMV oranını %5 olarak tespit etmiş olsa da BSMV oranının temerrüt faiz oranı üzerinden %5 olarak hesaplanması gerektiğini, temerrüt faiz oranının bilirkişi tarafından %31,40 olarak hatalı tespit edildiğinden müvekkili bankanın talep ettiği tutar ile bilirkişi raporundaki hesabın örtüşmediğini, bilirkişi tarafından yapılan incelemelerde davalı/borçlulara gönderilen ihtarnamenin de İİK 68/b maddesi gereğince aynı kanunun 68/1 maddesindeki ''noterlikçe tasdik edilen borç ikrarını içerir belge'' olduğu hususu dikkate alınmadan rapor tanzim edildiğini, Bilirkişinin yerinde inceleme yapmadığını; mahkeme tarafından yapılmış olan 27/02/2020

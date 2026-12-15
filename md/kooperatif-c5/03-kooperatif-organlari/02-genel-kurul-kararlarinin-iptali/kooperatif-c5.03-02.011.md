@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2021/1506 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/716983400)
+
 Dava, kooperatif genel kurulunda alınan kararların iptali istemine ilişkindir.
 
 …
@@ -37,6 +39,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere, 1- Davacılar vekilinin i
 
 ## İstanbul BAM 45. HD 2021/1168 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/710849000)
+
 Dava, kooperatif üyeliğinden ihraca ilişkin yönetim kurulu kararının iptali istemine ilişkin ilişkindir.
 
 …
@@ -52,6 +56,8 @@ Asliye Ticaret Mahkemesinde açılan genel kurul kararının iptali davasında m
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanununun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2021/928 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/675164000)
 
 Dava, dava konusu genel kurul kararlarının butlanla malul olduğunun tespiti ve olmadığı taktirde iptali istemine ilişkin olup ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın reddine karar verilmiştir.
 
@@ -70,6 +76,8 @@ Davacılar vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b
 
 ## İzmir BAM 20. HD 2021/731 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/679458200)
+
 Davacı ... kendi adına diğer davacı ... ve .... adına vekaleten vermiş olduğu dava dilekçesinde özetle; kendilerinin davalı kooperatifinin üyesi olduklarını, 26/06/2014 tarihinde yapılan 2013 yılı dönemine ait Olağan Genel Kurul gündeminin 9.maddesinin görüşmeler sırasında verilen önerge ile imalat ve inşaat maliyetlerindeki artışlardan dolayı ortaklardan 31.500,00-TL toplanmasına karar verildiği, bu kararın birinci oylamada yetersiz oy alması üzerine ikinci kez oylandığını, oysa gündem maddesinin bir kez oylanabileceğini ikinci kez oylanmasının hukuka aykırı olduğunu ayrıca ek ödeme niteliğindeki bu kararın ortakların 3/4 kabul oyu ile kabulü gerektiği, bu hususun gerçekleşmediğini ayrıca kooperatifin 2013 döneminde 325.254,44-TL zarar açıkladığı ve bu zararın ortaklara eşit olarak paylaştırılması gerekirken belirlenen 31.500,00-TL'nin çok yüksek olduğunu ayrıca bu ödemede 18 arsa ortağının muaf tutulamasını hukuka aykırı olduğunu, kooperatif ortaklarının hak ve borçlarda eşit olduğunu, bu ödemeden muaf olan 18 arsa ortağının Genel Kurulun 9.maddesinin oylanmasına kabul oyu verdiğini, ek imalat talebi olmayan hatta 27.998,00-TL kendilerine ödeme yapan davalı kooperatifin maliyet
 artışı iddiasının doğru olmadığını, Genel Kurulun 8.maddesinde ... ada ... parselde bulunan ortak alana havuz ve sosyal tesis yapılması ve bu ortaklardan 7.500,00'er TL alınmasının talep edildiğini ancak, görüşmeler sonucu talebin geri çekildiğini, üst birlik başkanı ....'ın bu havuzun kooperatife ait iki arsa karşılığı yapılması yönündeki teklifi üzerine havuzun yapılması yönünde karar alındığının, ancak havuz karşılığı verilecek iki adet arsanın ekspertiz değeri, m2 değeri gibi tüm özellikleri açıklayıcı genel kurula sunum yapılmadan arsaların değerlerinin çok altında bir fiyatla bir oldu bitti ile havuz ve sosyal tesis yapımı için yükleniciye verilmesinin kooperatifler yasasına aykırı olduğunu, kaldı ki bu yüzme havuzunun yüklenici tarafından yapılacağının 25/05/2013 tarihli genel kurul ile kabul edildiğini, alınan bu kararla önceki genel kurul kararına aykırı bir karar alındığını, bu nedenle 26/06/2014 tarihinde yapılan davalı kooperatifin Olağan Genel Kurul toplantısının 8 ve 9.maddelerinin kooperatifler yasasına kamu düzeninden sayılan emredici hükümlere ve sözleşmeye aykırı olması sebebiyle mutlak butlan ile batıl olduğunun tespiti ile iptallerine, davalı kooperatifin
 maliyetlerinin bilirkişi tarafından tespiti ile tespit sonrası fazla yapmış olduğu ödemeleri davalıdan tahsiline karar verilmesini talep ve dava etmişlerdir.
@@ -85,6 +93,8 @@ Davanın Kooperatif Genel Kurul Kararının İptali davası olduğu, davacılar�
 
 ## İstanbul BAM 45. HD 2021/572 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/660968600)
+
 Dava; Davacıların dava konusu olan kooperatif hisselerinin ve bu hisselere ortaklıklarının devam edip etmediği ve bu hisselere tekabül eden dairelerin tahsisi, tapuda tescili ve 11 Aralık 2004 tarihli, 73 sayılı ve 15 Aralık 2004 tarihli, 74 sayılı yönetim kararlarının iptali talebine ilişkindir.
 
 …
@@ -98,6 +108,8 @@ Maddesi gereğince eşitlik ilkesi de gözetilerek dava konusu yönetim kurulu k
 
 ## Ankara BAM 23. HD 2021/490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/642858900)
+
 Kural olarak bir ortağın genel kurulda alınan kararın iptalini talep edebilmesi için 1163 sayılı Kooperatifler Kanunu’nun 53/I-1 maddesi hükmü uyarınca karara karşı ret oyu kullanıp muhalefet şerhini tutanağa yazdırması gerekmektedir. Bu husus dava ön şartı olup resen dikkate alınması gerekmektedir.
 
 …
@@ -105,6 +117,8 @@ Kural olarak bir ortağın genel kurulda alınan kararın iptalini talep edebilm
 Ankara 6. Asliye Ticaret Mahkemesi'ninE., K. sayılı dava dosyasında verdiği 15.11.2017 tarihli kararına yönelik davacı vekilinin İSTİNAF BAŞVURUSUNUN ESASTAN REDDİNE.
 
 ## İstanbul BAM 45. HD 2021/326 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/652941400)
 
 Yani davacının 28/10/2016 tarihinden itibaren kooperatif üyesi olduğu, mahkeme kararı ile kesinleşmiştir. 1163 sayılı Kooperatif Kanunu'nun 53.maddesinde kooperatif genel kurul kararlarına karşı dava açabilecek kişiler;"1. Toplantıda hazır bulunu da kararlara aykırı kalarak keyfiyeti tutanağa geçirten veya oyunu kullanmasına haksız olarak müsaade edilmiyen yahut toplantıya çağrının usulü dairesinde yapılmadığını veyahut gündemin gereği gibi ilan veya tebliğ edilmediğini yahut da Genel Kurul toplantısına katılmaya yetkili olmıyan kimselerin karara katılmış bulunduklarını iddia eden pay sahipleri;2. Yönetim Kurulu;3. Kararların yerine getirilmesi Yönetim Kurulu üyeleri ile denetçilerin şahsi sorumluluklarını mucip olduğu takdirde bunların her biri" şeklinde sınırlı olarak sayılmıştır. Kocaeli 2.
 Asliye Ticaret Mahkemesinin 2016/173 E. sayılı dosyası ile açılan ortaklığın tespiti davası devam ederken, davalı kooperatifin 20/05/2017 tarihinde yapılan genel kurul toplantısında davacının ortaklık talebinin reddine karar verilmiş ve bu karar üzerine davacı tarafından davalı kooperatifin 20/05/2017 tarihli olağan genel kurul toplantısında alınan 11 no'lu kararın iptali istemiyle eldeki dava açılmış, mahkemece "Ana sözleşme ve kooperatifler kanunu kapsamında mahkememizce 2016/173 Esas sayılı dosya üzerinden verilen kararda da belirtildiği gibi yönetim kurulunun davacının şartları taşıması halinde üyeliğe kabul etmekten başka bir işlem yapamayacağı, üyelik kaydını yapma işleminin yasa ile kooperatif yönetim kuruluna tanındığı, üyelik başvurusunun reddine ilişkin genel kurulun yetkisinin bulunmadığı" gerekçesiyle, davalı kooperatifin 20/05/2017 tarihli genel kurulda alınan 11 numaralı kararın iptaline karar verilmiştir. Yargıtay 11. Hukuk Dairesinin 13/12/2010 tarih 2009/6778 E.
@@ -118,6 +132,8 @@ Kooperatifinin 28/10/2016 tarihinden itibaren üyesi olduğunun tespitine karar 
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalı vekilinin istinaf başvurusunun 6100 sayılı HMK'nun 353/1.b.2 bendi uyarınca KISMEN KABULÜ ile Kocaeli 2. Asliye Ticaret Mahkemesi'nin, 2017/646 E. 2018/107 K. sayılı ve 27/02/2018 tarihli kararının KALDIRILMASINA ve YENİDEN HÜKÜM TESİSİNE …
 
 ## İstanbul BAM 45. HD 2021/151 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/643863800)
 
 Dava, davalı kooperatifin 24/05/2015 tarihinde yapılan 2014 hesap yılı olağan genel kurul toplantısında alınan kararların iptali istemine ilişkindir.
 
@@ -136,9 +152,13 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin ist
 
 ## İstanbul BAM 13. HD 2020/1484 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/616357400)
+
 GEREĞİ DÜŞÜNÜLDÜ: Taraflar arasındaki uyuşmazlık; davalı kooperatifin genel kurul kararının iptali talebinden kaynaklanmaktadır. Hâkimler ve Savcılar Kurulu Birinci Dairesi' nce 1 Eylül 2020 tarihi itibari ile uygulanmasına karar verilen Bölge Adliye Mahkemeleri iş bölümü kararlarından İstanbul Bölge Adliye Mahkemesi için düzenlenen iş bölümünün 17. ve 45. Hukuk Daireleri iş bölümü 1. bendine göre; 1163 sayılı Kooperatifler Kanunu’ndan kaynaklanan davalar sonucu verilen hüküm ve kararların istinaf inceleme görevi dairemize ait olmayıp 17. ve 45. Hukuk Daireleri' ne ait olduğundan, dosyanın İstanbul Bölge Adliye Mahkemesi 17. ve 45. Hukuk Daireleri' ne gönderilmesi gerektiği kanaatine varılarak aşağıdaki hüküm kurulmuştur.
 
 ## İstanbul BAM 17. HD 2020/998 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/580020400)
 
 İLK DERECE MAHKEMESİ KARARI: İlk derece mahkemesi iddia, savunma, "...davacılar hakkındaki sorumluluk davası eldeki dava açıldıktan sonra açılmıştır, bu durumda davacıların genel kurul kararının esasa ilişkin nedenlerle iptaline ilişkin dava açmakta hukuki yararı bulunmamaktadır. Ayrıca mahkememizin kooperatif organı yerine geçerek bu organın yetkisinde olan bir konu da karar vermesi olanağı bulunmadığı davacıların hükmen ibrasına ilişkin istemlerininde reddine karar verilmesi gerektiği belirlenmiştir." Gerekçesi ile Genel kurul kararının iptaline ilişkin istemin hukuki yarar yokluğu nedeniyle Usulden Reddine, Hükmen ibraya ilişkin talebin ise esastan Reddine, karar verilmiştir …
 
@@ -155,12 +175,16 @@ bulunmadığının ve sonradan sorumluluk davası açıldığının açık oldu�
 
 ## İstanbul BAM 4. HD 2019/795 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/497833400)
+
 GEREĞİ GÖRÜŞÜLÜP DÜŞÜNÜLDÜ: Davalı ... Sanayi Bölgesi' nin 18/09/2018 tarihli Olağanüstü Genel Kurul toplantısında OSGB bünyesinde gayrimenkul yatırım ortaklığı kurulmasına karar verildiği, kooperatifler hariç olmak üzere 50.000.000,00-TL ve faizinin firmalardan avans olarak alınmasına, alınma şartlarının belirlenmesine ve gelir iadesi içinde yönetim kuruluna yetki tanındığı, dava dilekçesinde OSG'nin gayrimenkul yatırım ortaklığı kurmasının OSB kanununda yer almadığı, ek katılım paylarının ödenmesine dair alınan 18/09/2018 tarihli hukuka ve kanuna aykırı genel kurul kararının iptalinin talep edildiği, ayrıca tedbiren de bu kararın yürütülmesinin dava sonuna kadar geri bırakılmasına karar verilmesinin istendiği anlaşılmıştır. Mahkemenin 22/10/2018 tarihli ara kararında tedbir talebinin konusunun genel kurul kararlarının yürütülmesinin dava sonuna kadar durdurulması olduğu, genel kurul kararlarının iptalinin ancak yargılama sonucunda verilecek bir mahkeme kararıyla mümkün olduğu, bu tedbirin uygulanması halinde tedbir yoluyla dava sonucuna baştan ulaşılması amacına varıldığı, bu sebeple ihtiyati tedbir talebinin reddine karar verildiği anlaşılmıştır.
 6100 sayılı HMK.nın 389/1 maddesi uyarınca “Mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde, uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir.” Yukarıda yazılı madde hükmü uyarınca ihtiyati tedbir kararı verilebilmesi için tedbir konulması talep edilen mal ya da hakkın dava konusu olması gerekir. Ancak nihai hükümle ve yargılama sonucu hüküm altına alınabilecek amaca tedbir yoluyla ve ara kararla ulaşılamaz. Somut olaya gelince; davanın konusunun 18/09/2018 tarihli İstanbul Dudullu Organize Sanayi Bölgesinin olağanüstü genel kurul kararının iptali olduğu, tedbiren bu genel kurul kararının uygulanmaması yönünde yargılama yapılmadan ara karar verilemeyeceği, bu nedenle talebin reddine ilişkin ilk derece mahkemesinin 22/10/2018 tarihli ara kararının usul ve yasaya uygun olduğu anlaşılmakla davacı vekilinin istinaf başvurusunun HMK' nın 353/1-b.1 maddesi gereğince reddine karar verilerek aşağıdaki hüküm kurulmuştur.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-İstanbul Anadolu 3. Asliye Ticaret Mahkemesi' nin 2018/1215 Esas sayılı dosyasından verilen 22/10/2018 Tarihli ara kararı usul ve yasaya uygun olduğundan davacının istinaf başvurusunun HMK' nın 353/1-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 17. HD 2018/217 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/394983900)
 
 Davacı vekili dava dilekçesi ile; davalı kooperatifin 16/05/2016 tarihinde yapılan olağan genel kurul toplantısının ve alınan kararların toplantının ve oylamanın usulüne uygun yapılmaması, yönetim kurulu seçiminde sahte vekalet kullanılması nedeniyle hukuka ve usule aykırı olduğunu ileri sürerek iptaline karar verilmesini istemiştir.
 

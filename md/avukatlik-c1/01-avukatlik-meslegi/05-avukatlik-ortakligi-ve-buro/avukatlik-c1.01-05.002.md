@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2025/2320 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1141099400)
+
 1136 sayılı Avukatlık Kanunu'nun 56/5 maddesinde "Avukatlar veya avukatlık ortaklığı başkasını tevkil etme yetkisini haiz oldukları bütün vekâletnamelerini kapsayacak şekilde bir başka avukata veya avukatlık ortaklığına vekâletname yerine geçen yetki belgesi verebilir. Bu yetki belgesi vekâletname hükmündedir" hükmü düzenlenmiştir. 6100 sayılı Hukuk Muhakemeleri Kanunu’nun (6100 sayılı Kanunu) 361 inci maddesinin birinci fıkrası uyarınca Bölge Adliye Mahkemesince verilen kararlara karşı tebliğ tarihinden itibaren iki hafta içinde temyiz yoluna başvurulabilir. Temyiz dilekçesinin süresinden sonra verilmesi hâlinde anılan Kanun’un 366 ncı maddesi atfıyla aynı Kanun’un 352 inci maddesinin birinci fıkrasının (c) bendi uyarınca temyiz dilekçesinin reddine karar vermek gerekir.
 
 Tarafların karşılıklı iddia ve savunmalarına, dayandıkları belgelere, uyuşmazlığa uygulanması gereken hukuk kuralları ile hukuki ilişkinin nitelendirilmesine, Bölge Adliye Mahkemesi kararındaki gerekçeye, 6100 sayılı Kanun’un 369/1 inci maddesi de gözetilerek yapılan incelemede aynı Kanun’un 371 inci maddesinde yer alan sebeplerden biri bulunmadığına göre, temyizen incelenen karar usul ve kanuna uygun olup davacı vekilinin temyiz dilekçesinde ileri sürdüğü nedenler, temyiz dilekçesinin süre aşımı sebebiyle reddine ilişkin ek kararın bozulmasını gerektirecek nitelikte görülmemiştir.
@@ -31,11 +33,15 @@ Bölge Adliye Mahkemesinin temyiz dilekçesinin süre yönünden reddine ilişki
 
 ## Yargıtay 8. HD 2023/6876 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1001984500)
+
 1136 ... Avukatlık Kanunu’nun 56 ıncı maddesine 4667 ... Kanun'un 36 ncı maddesine 02.05.2001 tarihinde eklenen ek fıkra gereği; "Avukatlar veya avukatlık ortaklığı başkasını tevkil etme yetkisini haiz oldukları bütün vekâletnamelerini kapsayacak şekilde bir başka avukata veya avukatlık ortaklığına vekâletname yerine geçen yetki belgesi verebilir. Bu yetki belgesi vekâletname hükmündedir." aynı Kanunun 75 inci maddesi ise "Dava için birden fazla vekil görevlendirilmiş ise vekillerden her biri, vekâletten kaynaklanan yetkileri, diğerinden bağımsız olarak kullanabilir. Aksi yöndeki sınırlamalar, karşı taraf bakımından geçersizdir" hükümlerini içermektedir. Diğer taraftan, 7201 ... Tebligat Kanunu'nun 11 inci maddesi gereğince "Vekil vasıtasıyla takip edilen işlerde tebligat vekile yapılır. Vekil birden çok ise bunlardan birine tebligat yapılması yeterlidir. Eğer tebligat birden fazla vekile yapılmış ise, bunlardan ilkine yapılan tebliğ tarihi asıl tebliğ tarihi sayılır...
 
 Dosya içerisindeki bilgi ve belgelerden İlk Derece Mahkemesince verilen davanın kabulüne dair kararın dosyada davalı ... adına tevkil yetkisi de içeren vekaleti bulunan Av. ... tarafından yetki belgesine istinaden davalı adına 12.03.2021 tarihli ilk duruşma ile karar duruşması olan 29.09.2021 tarihli duruşmaya katılan Avukat ... elektronik tebligat yolu ile 29.11.2021 tarihinde tebliğ edildiği, süresi içerisinde davalı ... vekilinin istinaf isteminde bulunmadığı anlaşılmaktadır. Diğer davalı Hazine vekilinin istinaf istemi ise Bölge Adliye Mahkemesince esastan reddedilmiş, bu defa İlk Derece Mahkemesi kararını istinaf etmeyen davalı ... vekili Bölge Adliye Mahkemesinin davalı Hazine vekilinin istinaf isteminin esastan reddine dair kararını temyiz etmiştir.
 
 ## Yargıtay 3. HD 2023/2163 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/963541500)
 
 1\.
 
@@ -56,6 +62,8 @@ Dava konusu uyuşmazlık adi ortaklık kapsamında değerlendirileceğinden, tar
 Temyiz olunan Bölge Adliye Mahkemesi kararının, asıl ve birleşen 2016/383 E. sayılı dosyalar yönünden 6100 sayılı Kanun’un 370 ... maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2022/10571 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/832740600)
 
 Davacı vekili; davacının davalı Şirkette 27.07.2011 tarihinde çalışmaya başladığını, insan kaynakları ve idari işler müdürü olarak çalıştığını, ... sözleşmesinin 07.04.2014 tarihinde haksız olarak feshedildiğini, davacının en son ücretinin brüt 6.781,79 TL olduğunu, bununla beraber asgari geçim indirimi, 250,00 TL yol ve yemek yardımı ile diğer mali ve sosyal hakların verildiğini, fazla çalışma ücretleri, hafta tatili ücretleri ve diğer hak edişlerinin ödenmediğini, davalı işyerinde normal günlük çalışmanın 08.00-18.00 saatleri arasında olduğunu, davacının altı gün 08.00-18.00 saatleri arasında çalıştırıldığını, u ancak haftanın 3-4 günü çıkış saatinin ... durumuna göre 22.00, 23.00, 24.00, 01.00’e kadar uzadığını, fazla çalışmalar için hiçbir ödeme yapılmadığını, davacının ayda en az 2-3 hafta tatilinde işyerine gelerek çalıştığını, buna rağmen davacının hafta tatili çalışma ücretlerinin de ödenmediğini, davacının son ücretinin yol ücreti dışında Sosyal Güvenlik Kurumuna doğru bildirilmiş olduğunu, önceki dönem ücretlerinin ise sigorta bildirimlerinin eksik olduğunu iddia ederek fazlaya ilişkin talep ve dava hakkını saklı tutarak ve belirsiz alacak davası olarak açtığı somut
 davada 1.000,00 TL fazla çalışma ücreti ile 500,00 TL hafta tatil çalışması ücreti alacağının faizleri ile birlikte davalıdan tahsiline karar verilmesini talep etmiştir.
@@ -79,6 +87,8 @@ SONUÇ: Temyiz olunan kararın yukarıda yazılı sebepten dolayı BOZULMASINA �
 
 ## Yargıtay 7. HD 2021/2535 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/714483300)
+
 Davacı - birleştirilen davacı vekili, asıl davada taraflar arasında kayım hısımlığının bulunduğunu, müvekkilinin borçları nedeniyle Sakarya ili, Sapanca ilçesi, 2267 parsel sayılı taşınmazda kain 1 bağımsız bölüm numaralı dublex meskeni daha sonra geri verileceği inancıyla resmi senette satış göstermek suretiyle davalıya temlik ettiğini, davalı adına banka kredisi kullanıldığını, kredi taksitlerinin davacı tarafından ödendiğini; davacının, davalının kız kardeşi olan eşi aleyhine boşanma davası açması üzerine davalının dava konusu taşınmazı satmaya çalıştığını belirterek tapu iptali ve tescil, 2. kademede davacı tarafından ödenen banka kredisinin şimdilik 50.000,00TL'sinin davalıdan tahsiline karar verilmesini talep etmiş, birleştirilen davada ise asıl davanın açılış tarihi olan 05.02.2013 tarihinden 3 gün sonra dava konusu taşınmazın davalı tarafından birleştirilen davalıya temlikinin muvazaalı olduğu iddiası ile birleştirilen davalı adına olan tapu kaydının iptali ile davacı adına tesciline karar verilmesini istemiştir.
 
 Davalı vekili, iddiaların gerçek dışı olduğunu, inançlı işlemin dayanağı olan yazılı delil bulunmadığını, satış bedelinin davacıya ödendiğini, dava konusu taşınmazı 08.03.2013 tarihinde sattığını, davacının eldeki davayı açmaktaki amacının müvekkilinin kız kardeşini hızlı bir şekilde boşanmaya ikna etmek olduğunu belirterek davanın reddini savunmuştur.
@@ -92,6 +102,8 @@ Mahkemece, tapu iptali ve tescil talebinin reddine, tazminat talebinin kısmen k
 1136 sayılı Avukatlık Kanununun 56/5. fıkrasında, avukatların veya avukatlık ortaklığının başkasını tevkil etme yetkisini haiz oldukları bütün vekâletnamelerini kapsayacak şekilde bir başka avukata veya avukatlık ortaklığına vekâletname yerine geçen yetki belgesi verebileceği ve bu yetki belgesinin vekâletname hükmünde olduğu belirtilmiş, yine aynı yasanın "Avukatın vekaletten çekilmesi" başlıklı 41/1. fıkrasında, belli bir işi takipten veya savunmadan isteği ile çekilen avukatın o işe ait vekalet görevi, durumu müvekkiline tebliğinden itibaren onbeş gün süre ile devam edeceği düzenlenmiştir.
 
 ## Yargıtay 22. HD 2019/15171 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/519369700)
 
 Davacı, 18.11.2002 tarihinden 03.07.2006 tarihine kadar davalı bünyesinde kapıcı olarak çalıştığını ve iş sözleşmesinin haksız şekilde feshedildiğini ileri sürerek, kıdem ve ihbar tazminatları ile yıllık izin, ücret ve fazla çalışma alacaklarının hüküm altına alınmasını talep etmiştir.
 
@@ -113,6 +125,8 @@ SONUÇ:Temyiz olunan İlk Derece Mahkemesi kararının ve bu karara karşı isti
 
 ## Yargıtay 3. HD 2016/12507 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/269383900)
+
 Davacılar vekili dilekçesinde; müvekkilleri ile davalının kurmuş olduğu konsorsiyumun,... A.Ş.'nin özelleştirilmesine ilişkin danışmanlık hizmetleri ihalesini kazandığını, müvekkillerinin konsorsiyumun hukuk danışmanı olarak çalıştığını, ... AŞ'nin özelleştirilmesindeki hukuki sürecin başarıyla tamamlandığını, hizmet bedelinin konsorsiyumun lideri olan davalı şirket tarafından ...
 
 …
@@ -133,6 +147,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 13. HD 2016/2442 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/219405200)
+
 Davacı, davalı banka ile kendisinin ortağı olduğu Gamay Hukuk bürosu arasında avukatlık sözleşmesi imzalandığını, daha sonra ortaklığın sonlandığını ve davalı banka ile yeniden sözleşme imzalandığını, sonlanan ortaklığın hak ettiği tüm vekâlet ücreti alacağını devraldığını, vekâlet ücreti alacağının ödenmemesi nedeniyle istifa ettiğini, alacağının tahsili amacıyla başlatılan takibe ise haksız itiraz edildiğini ileri sürerek itirazın iptali ile icra inkar tazminatına hükmedilmesini istemiştir.
 
 Davalı, davanın reddini dilemiştir.
@@ -149,6 +165,8 @@ SONUÇ : 1. bentte açıklanan nedenlerle, temyiz edilen hükmün BOZULMASINA �
 
 ## Yargıtay 20. HD 2015/1871 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/197294100)
+
 Davacı vekili, 12/07/2010 tarihli dilekçesiyle davacının zilyedliğinde bulunan taşınmazın kısmen orman; kısmen de 2/B sahasında bırakıldığı iddiasıyla, sınırlandırmanın iptalini ve davacı adına tescil kararı verilmesini istemiştir.
 
 Mahkemece, davanın takipsiz bırakılması nedeniyle 07/11/2012 tarihinde işlemden kaldırılmasına; 3 aylık yasal süre içinde de yenilenmemesi nedeniyle HMK 150/5. maddesi uyarınca açılmamış sayılmasına karar verilmiş, hüküm davacı vekili tarafından temyiz edilmiştir.
@@ -164,6 +182,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 22. HD 2012/26672 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/830416600)
+
 Davacı vekili, davalı şirkette iş sözleşmesi ile avukat olarak çalıştığını, iş sözleşmesinin haklı bir sebep olmaksızın feshedildiğini belirterek, davalıdan kıdem-ihbar tazminatı ile ücret ve icra vekalet ücreti alacağı talebinde bulunmuştur.
 
 Davalı vekili, davacı ile aralarında iş sözleşmesine dayanan bir ilişki kurulmadığını, serbest avukatlık yapan davacının şirkete hukuk danışmanlığı yaptığını ve şirketin taraf olduğu davaları takip ettiğini, davacının bu gördüğü hizmet karşılığının serbest meslek makbuzuyla ödendiğini, ayrıca takip ettiği davalarda şirket yararına hükmolunan vekalet ücretlerini aldığını ileri sürerek davanın reddini savunmuştur.
@@ -178,6 +198,8 @@ SONUÇ: Temyiz olunan kararın yukarıda yazılı sebeplerden BOZULMASINA …
 
 ## Yargıtay 20. HD 2011/5955 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/817653800)
+
 Avukat ...’a verilen yetki belgesinde dayanak vekaletname olarak ... 2.Noterliğinin 18/11/2008 tarih ve 21557 yevmiye nolu vekaletname gösterilmiştir. Bu vekâletnamede Av. ...’in feragate yetkisi bulunmaktadır. Avukatlık Kanunun 4667 sayılı Kanunla değişik 56. maddesinin 5.fıkrasına göre; avukatlar veya avukatlık ortaklığı başkasını tevkil etme yetkisini haiz oldukları bütün vekâletnamelerini kapsayacak şekilde bir başka avukata veya avukatlık ortaklığına vekâletname yerine geçen yetki belgesi verebilir. Bu yetki belgesi vekâletname hükmündedir. Hukuk Usulü Muhakemeleri Kanununun 63. maddesi gereğince ise açıkça yetki verilmedikçe vekil davadan feragat edemez. Avukat ...’in yetki belgesine dayanak yapılan vekâletnamede feragat yetkisi mevcut ise de; Av. ...’a verilen yetki belgesinde “Ekli ... 2. Noterliğinin 18 Kasım 2008 tarih ve 21557 yevmiye nolu vekâletnamesinde yazılı yetkilerin “feragat dışında” tamamının kullanımı için düzenlenmiştir” yönünde verilen şerhten açıkça anlaşılacağı üzere Av. ...’in yetki belgesi verdiği Av. ...’ın davadan feragat yetkisi bulunmamaktadır.
 
 …
@@ -185,6 +207,8 @@ Avukat ...’a verilen yetki belgesinde dayanak vekaletname olarak ... 2.Noterli
 SONUÇ: Yukarıda açıklanan nedenlerle; davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## İstanbul BAM 13. HD 2023/980 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/905940600)
 
 6100 Sayılı HMK'nun 16/06/2022 tarihli hüküm celsesinde yürürlükte bulunan 184/2 ve 186/1 fıkraları uyarınca, mahkemece tahkikatı gerektiren bir husus kalmadığının anlaşılması halinde tahkikatın bitirildiğinin taraflara tefhim edileceği ve sözlü yargılamaya geçileceği, taraflardan birinin talepte bulunması halinde sözlü yargılama duruşmasının iki haftadan az olmamak üzere ertelenerek icra edileceği, ilk derece mahkemesince anılan celsede tarafların tahkikata yönelik talepleri karşılandıktan sonra, tahkikatın bittiğinin ve sözlü yargılama aşamasında geçildiğinin tefhim edildiği, asıl ve birleşen davalı vekilinin sözlü yargılamanın ertelenmesi için herhangi bir talepte bulunmadığı, mahkemece sözlü yargılamanın bitirilmesinde ve hükmün tefhim edilmesinde usule aykırılık mevcut olmadığı, mahkemenin sözlü yargılamanın başka bir güne bırakılmasını isteyip istemediğini hatırlatmasını gerektirir yasal bir düzenleme bulunmadığı anlaşılmakla yerinde görülmemiştir.
 Asıl ve birleşen davalarda davalı vekilinin, ara buluculuk aşamasında usule aykırı yetki belgesi sunulduğu, yargılama aşamasında giderilen vekalet eksikliğinin arabuluculuk aşamasındaki usuli eksikliği ortadan kaldırmayacağı, vekalet eksikliğinden ötürü geçersiz arabuluculuk süreci nedeniyle davaların dava şartı yokluğundan reddi gerektiği yönündeki istinaf sebebi; 6100 Sayılı HMK'nun 77/1 fıkrası uyarınca; vekâletnamesinin aslını veya onaylı örneğini vermeyen avukatın, dava açamayacağı ve yargılamayla ilgili hiçbir işlem yapamayacağı, gecikmesinde zarar doğabilecek hâllerde mahkemenin, vereceği kesin süre içinde vekâletnamesini getirmek koşuluyla avukatın dava açmasına veya usul işlemlerini yapmasına izin verebileceği, bu süre içinde vekâletname verilmez veya asıl taraf yapılan işlemleri kabul ettiğini dilekçeyle mahkemeye bildirmez ise davanın açılmamış veya gerçekleştirilen işlemler yapılmamış sayılacağı, somut olayda, asıl ve birleşen davalarda davacı şirket yetkililerinin çift imzası ile İstanbul Barosu avukatlarından Av. ...'ya Büyükçekmece ...
@@ -197,6 +221,8 @@ Isı' nın arz edeceği isinin Esenket' te bulunan abonelere ... Isı tarafında
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Asıl ve Birleşen dosyalarda davalının asıl ve birleşen davalarda verilen kararlara yönelik istinaf başvurularının 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2023/290 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/865921200)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 07/12/2022 tarih 2022/863 Esas sayılı ara kararında; " davacıların tedbir isteminin konusu yargılamayı gerektirdiğinden ve mevcut dosya durumu itibariyle yaklaşık ispat şartları oluşmadığından, reddine karar vermek gerekmekle aşağıdaki şekilde hüküm kurulmuştur..."gerekçesi ile, Davacıların tedbir isteminin REDDİNE, karar verilmiş ve karara karşı davacılar vekili tarafından istinaf başvurusunda bulunulmuştur.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 5. HD 2024/148 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016495700)
+
 Davalı Hazine vekili cevap dilekçesinde özetle; davanın kesin hüküm nedeni ile reddi gerektiğini, Beykoz l.
 
 …
@@ -39,6 +41,8 @@ Davacılar vekilinin temyiz itirazının kısmen kabulü ile İlk Derece Mahkeme
 
 ## Yargıtay 1. HD 2023/6624 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1006846800)
+
 Davacı vekili dava dilekçesinde; ... ilçesi, ...Mahallesinde bulunan 113 ada 4 parsel sayılı 2/B vasıflı taşınmazın davacının zilyetliğinde olmasına ve bu hususta tapu kaydının beyanlar hanesinde şerh bulunmasına rağmen, ... tarafından 113 ada 14 parsel sayılı 2/B parseli ile ilgili açılan dava sonucunda Mahkemece sehven 113 ada 4 parsel ile ilgili hüküm kurulduğunu, bu hükme istinaden dava konusu 113 ada 4 parselin zilyetlik şerhinin Ayşe lehine değiştirildiğini, bu şerh nedeniyle hak sahibi görünen...ye 6292 sayılı Kanun uyarınca taşınmazın satıldığını, bu satıştan sonra da dava konusu taşınmazın Ayşe tarafından ...’a satıldığını, yapılan tescilin yolsuz olduğunu iddia ederek tapu kaydının iptali ile taşınmazın davacı adına tescilini, olmadığı takdirde tazminata karar verilmesini talep etmiştir.
 
 …
@@ -55,6 +59,8 @@ Açıklanan nedenlerle; davacı vekilinin temyiz itirazlarının reddiyle hükm�
 
 ## Yargıtay 7. HD 2023/6043 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/987771600)
+
 Davalı vekili cevap dilekçesinde; 19.03.2015 tarihinde Hazine adına orman sınırları dışına çıkarılması nedeniyle 2B kapsamında ödenmesi gereken bedellere karşılık arazinin bir kısmının davalı adına tescili ile ardından kat karşılığı inşaat yapılacağı hususunda davalı ile ..., ...,... ve ... arasında sözleşme imzalandığını, davalının kendisine düşen yükümlülükleri yerine getirdiğini, 2B için gereken ödemenin yapıldığını, hissenin 10.05.2015 tarihinde davalı adına tescil edildiğini belirterek ortada gerçek bir satış olmadığından davanın reddine karar verilmesini savunmuştur.
 
 …
@@ -66,6 +72,8 @@ Davalı vekili cevap dilekçesinde; 19.03.2015 tarihinde Hazine adına orman sı
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2023/5070 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/951202200)
 
 İlk Derece Mahkemesi kararının, davacı vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, istinaf başvurusunun esastan reddine karar verilmiştir.
 
@@ -86,6 +94,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile, Y
 Davacı vekilinin temyiz itirazlarının yukarıda (V.C.3.2) nolu bentte yazılı nedenlerle kabulü ile istinaf başvurusunun esastan reddine ilişkin Bölge Adliye Mahkemesinin ORTADAN KALDIRILMASINA ve İlk Derece Mahkemesi kararının hüküm fıkrasının 3 numaralı bendinde yer alan "3. Davalılar kendisini vekil ile temsil ettirdiğinden yürürlükte bulunan AAÜT gereğince 13.450 …
 
 ## Yargıtay 8. HD 2023/5068 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952244500)
 
 İlk Derece Mahkemesi kararının davacılar vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, istinaf başvurusunun esastan reddine karar verilmiştir.
 
@@ -108,6 +118,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2023/4420 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940765600)
+
 Davacı vekili dava dilekçesinde; Ümraniye ilçesi Aşağı Dudullu Adalı Mahallesi 282 ada 5 nolu parsel sayılı taşınmazın murisi ... tarafından 1988 yılında satın alındığını, davacı ve murisi tarafından 4 katlı betonerme bina yapıldığını ancak dava konusu taşınmaz haksız olarak davalı adına kullanım şerhi verildiğini, bu nedenlerle dava konusu taşınmazın tapu kaydının iptali ile miras payı oranında tapuya tesciline karar verilmesini istemiştir.
 
 …
@@ -123,6 +135,8 @@ Davalı vekili cevap dilekçesinde; davaya konu Ümraniye ilçesi Aşağı Dudul
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2023/4407 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/951730300)
 
 İlk Derece Mahkemesi kararının, davacı vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, istinaf başvurusunun esastan reddine karar verilmiştir.
 
@@ -144,6 +158,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile, "
 
 ## Yargıtay 8. HD 2023/4311 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/941505200)
+
 Davacılar vekili 13.11.2020 tarihli dava dilekçesinde; taşınmazların davacılar ile davalıların ortak murisi olan ... ...'e ait iken ölümüyle mirasçılarına kaldığını, ancak kadastro sırasında davacıların kardeşi (davalıların da murisi olan) murisi ... tarafından kendi adına tescil ettirildiğini öne sürerek dava konusu taşınmazların tapusunun iptal edilerek ortak muris ... ... mirasçıları adına tescilini istemiştir.
 
 …
@@ -159,6 +175,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile, t
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2023/4131 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/940799800)
 
 İlk Derece Mahkemesince bozma ilamına uyularak yeniden yapılan yargılama sonunda asıl ve birleşen davaların kabulüne karar verilmiştir.
 
@@ -177,6 +195,8 @@ Temyiz olunan İlk Derece Mahkemesi hükmünün 6100 sayılı Kanun'un Geçici 3
 
 ## Yargıtay 8. HD 2023/3981 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/941112200)
+
 Davacılar vekili dava dilekçesinde özetle; dava konusu ..., ..., ... ada 9 parselin 6831 sayılı Orman Kanunu'nun (6831 sayılı Kanun) 2/B maddesine istinaden kadastro çalışmaları neticesinde Maliye Hazinesi adına tescil edildiğini, daha sonra davalının kardeşine ait komşu parselle birleştirilerek 12 parsel haline geldiğini, 9 parselin davacıların murisi ... tarafından 31.11.1989 tarihinde satış senedi ile satın aldığı tarihten beri davacıların murisi ve sonrasında davacılar tarafından kullanıldığını, vergilerinin ödendiğini ileri sürerek; 9 ve komşu 10 parselin tevhidi sonucu oluşan 110 ada 12 nolu parsel sayılı taşınmazın tevhit işleminden önceki 353 m2 lik dava konusu 9 nolu taşınmazın tapusunun iptalini ve davacılar adına tescilini istemiştir.
 
 …
@@ -192,6 +212,8 @@ Bölge Adliye Mahkemesinin yukarıda tarih ve sayısı belirtilen kararı ile; n
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2023/3980 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/937590800)
 
 Davacı Hazine temsilcisi dava dilekçesi ile; ... İli, Akseki İlçesi, ... Mahallesi ... ada 43 parsel numaralı taşınmazın satış işleminde hak sahipliğinin tespitinde 6292 sayılı Kanun'un 12 inci maddesinde belirtilen sürelere riayet edilmediğini ileri sürerek gerekli inceleme ve araştırma yapılmasını, davalı adına Hazine tarafından yapılan satış işlemi sonucunda tescil olunan 105 ada 43 parsel numaralı taşınmazın tapusunun iptaline ve yeniden Hazine adına tescil edilmesine karar verilmesini talep etmiştir.
 
@@ -209,9 +231,13 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 7. HD 2023/3734 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/926088300)
+
 Dosyanın, uyuşmazlık 6292 sayılı Kanundan kaynaklanan tazminat istemi olarak nitelenerek 02.06.2021 tarihli kararla Hukuk İşbölümü İnceleme Kurulu tarafından 5. Hukuk Dairesine göndermiştir. 5. Hukuk Dairesi taşınmazın 6292 sayılı Yasa kapsamında yapılan satışından kaynaklanan tazminat istemine ilişkin olduğu gerekçesiyle 07.04.2022 tarihinde dosyanın 8. Hukuk Dairesine gönderilmesine karar vermiştir. 8. Hukuk Dairesi davacının talebinin muhdesat şerhine konu binada bulunan miras hakkından kaynaklı tazminat istemine ilişkin olduğu gerekçesiyle 10.05.2023 tarihinde dosyayı inceleme görevinin Dairemize ait olduğuna karar verildiği anlaşılmıştır.
 
 ## Yargıtay 8. HD 2023/3581 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/919014000)
 
 Davalı Hazine vekili cevap dilekçesinde; davanın reddine karar verilmesini savunmuştur.
 
@@ -231,6 +257,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2023/3565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918927700)
+
 Davacı temsilcisi dava dilekçesinde; dava konusu taşınmazların 6292 sayılı Kanun'un 12 nci maddesi gereği hak sahibine satışı için Kanun'da belirlenen süre kadar davalının kullanımı olmadığı, rayiç bedelin usulsüz tespit edildiğini, bu durumun yapılan inceleme raporu ile tespit edildiği gerekçesi ile davalı adına satış sonucu oluşan tapu kayıtlarının iptali ile Hazine adına tapuya tescilini istemiştir.
 
 …
@@ -248,6 +276,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2023/3398 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918873200)
+
 Davacı ... ve arkadaşları vekili dava dilekçesinde; Antalya ili ... ilçesi ... Köyü 1397 parsel sayılı taşınmazın evveliyatında tapuda müvekkili olan davacılar adına kayıtlı olduğunu, 6292 sayılı Orman Köylülerinin Kalkınmalarının Desteklenmesi ve Hazine Adına Orman Sınırları Dışına Çıkarılan Yerlerin Değerlendirilmesi İle Hazineye Ait Tarım Arazilerinin Satışı Hakkında Kanun (6292 Sayılı Kanun) uyarınca davacıların taşınmazın iadesini talep etme haklarının bulunduğunu, bu hususta davacıların 22.05.2012 tarihinde idareye başvuruda bulunmalarına karşın henüz taşınmazın iade edilmediğini ileri sürerek, 6292 sayılı Kanun'un 7 nci maddesi uyarınca taşınmazın tapu kaydının iptali ile miras payları oranında davacılar adına tescilini istemiştir.
 
 …
@@ -263,6 +293,8 @@ Bölge Adliye Mahkemesinin 05.07.2019 tarih ve 2019/279 Esas, 2019/443 Karar say
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2023/3385 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/930650900)
 
 İlk Derece Mahkemesi kararının davacı vekili ile davalı Hazine vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, istinaf başvurularının esastan reddine karar verilmiştir.
 
@@ -284,6 +316,8 @@ reddine karar verilmesinde bir isabetsizlik bulunmadığı" gerekçesiyle davac�
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2023/3037 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918409400)
 
 Davacı Hazine vekili dava dilekçesinde; davalı adına kayıtlı ... ili, ... ilçesi, ... Mahallesi 216 ada 153 parsel sayılı taşınmazın, 6831 sayılı Orman Kanunu'nun (6831 sayılı Kanun) 2/B maddesi gereğince orman sınırları dışına çıkarılarak Hazine adına tapuya tescil edildiğini, sonrasında 6292 sayılı Kanun gereğince satışının yapıldığını, ancak taşınmazın Sırtlandağı (Halep Çamı) Tabiatı Koruma Alanında kaldığını, bu alanda yapılan 2/B uygulamasının hatalı olduğunu ileri sürerek, çekişmeli 216 ada 153 parsel sayılı taşınmazın tapu kaydının iptali ile Hazine adına tapuya kayıt ve tesciline karar verilmesini istemiştir.
 

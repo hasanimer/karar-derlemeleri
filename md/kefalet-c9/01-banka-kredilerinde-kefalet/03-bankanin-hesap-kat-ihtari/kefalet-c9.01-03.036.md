@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2022/1527 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/840645800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Raporda açıklandığı üzere, bilirkişi tarafından kendisine verilen yetki çerçevesinde davalının Genel Merkezinde inceleme yapılmış, alacak iddiasına ilişkin dayanak belgeler bilirkişi incelemesine sunulamamıştır.
 
 …
@@ -42,6 +44,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle;1-HMK'nın 353/1.b.1.maddesi uyarı
 
 ## Ankara BAM 21. HD 2022/1519 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/843787500)
+
 Mahkemece, ihtarnamede ve dosya kapsamındaki belgelerde, borçluların ve alacaklının adresinin Ankara ili Etimesgut ilçesi olup, yetkili mahkemenin Ankara Batı Nöbetçi Asliye Ticaret Mahkemeleri olduğu gerekçesiyle ihtiyati hacze itirazın kabulüne, yetkisizlik nedeniyle ihtiyati haczin kaldırılmasına dair ek karar verilmiştir.
 
 …
@@ -58,6 +62,8 @@ Lehine ihtiyati haciz kararı verilen vekilinin istinaf başvurusunun HMK'nın 3
 
 ## İstanbul BAM 13. HD 2022/1426 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814970000)
+
 Dava, çek teminat bedelinin depo edilmesi istemine ilişkindir.
 
 …
@@ -70,6 +76,8 @@ sözleşmesinde davacı bankanın, davalı asıl borçlu şirketten gayri nakdi 
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun KABULÜ ile; İstanbul 15. Asliye Ticaret Mahkemesi'nin 05/11/2019 tarih ve 2017/1135 Esas - 2019/989 Karar sayılı kararının HMK'nın 353/1-a-6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2022/1422 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/826726100)
 
 …
 
@@ -88,6 +96,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davacı vekilinin istinaf başvurusu
 
 ## Sakarya BAM 7. HD 2022/1406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/782804000)
+
 İlk derece mahkemesince 03/03/2022 tarihli ek karar ile; "... Borçlular vekilinin ihtiyati haciz kararına yönelik itirazlarının kısmen kabulüne, Mahkememizin 26/11/2021 tarihli ihtiyati haciz kararındaki borç miktarlarının ve buna bağlı olarak teminat miktarının düzeltilmesi gerekmekle; Mahkememizin 26/11/2021 tarihli 2021/67 d.iş 2021/65 karar sayılı ihtiyati haciz kararının borçlular Öner Modüler Mobilya San. ve Tic.
 
 …
@@ -104,6 +114,8 @@ iş bu protokolün 4. maddesinde yer alan ödeme planındaki taksitlerin vadesin
 taraflarca imzalana Yapılandırma Protokolü uyarınca borçluların aksayan ödemesi olup olmadığı, aksayan ödeme varsa; borç yapılandırması nedeniyle uygulamaya konulan kredilerinde fiilen aktif hale gelip gelmediği, 20/11/2020 protokol tarihinden öncesine ait kredilerin özlük şartlarının (faiz oranı, taksit tutarı ve ödemeleri ile sair unsurlarını) geçerli hale gelip gelmediği hususlarında,ihtiyati haciz talep edenin itirazları ile sınırlı olmak süre açıklamalı, gerekçe, taraf ve mahkeme denetimine elverişli rapor aldırılıp, hasıl olacak sonuca göre bir karar verilmesi gerekirken, eksik inceleme ve yetersiz gerekçe üzerinden karar verilmesi doğru görülmediğinden; tarafların istinaf başvurusunun kabulü ile, HMK'nın 353/1-a-6. maddesi gereğince, ilk derece mahkemesi kararının kaldırılmasına ve yukarıda belirtilen eksiklikler nazara alınarak yeniden yargılama yapılması için dosyanın mahkemesine gönderilmesine karar vermek gerekmiştir.
 
 ## Gaziantep BAM 11. HD 2022/1374 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/804905300)
 
 Davacı Vekili ; davalı ........San. Ve Taş. Tic.
 
@@ -123,6 +135,8 @@ Dairemizce tüm dosya kapsamı üzerinde yapılan incelemede; her ne kadar daval
 586 hükmü uyarınca asıl borçluya başvurulmadan müteselsil kefile doğrudan doğruya başvurulamayacağı, ancak dosya kapsamına göre asıl borçlu şirket ve müteselsil kefil davalıya yapılan ihtara rağmen borcun ödenmediği, borçluların ifada geciktiğine ve alacaklı tarafça tanınan sürede borçlular tarafından herhangi bir ödeme yapılmadığı iddia edildiğine göre TBK'nın 586/1. maddesinde öngörülen kefile müracaat edebilme koşulunun da gerçekleştiği anlaşılmıştır. Bu sebeple de davalıların kredi borcunu ödemeyerek temerrüde düştükleri anlaşılmakla davalı kefil ...... yönünden de davacı bankanın bu tutarlarda alacaklı olduğu, bu sebeplerle de davanın bu davalı bakımından da kabulüne karar verilmesi gerekirken bu davalı bakımından reddine, mahkemece çek sorumluluk bedelinden sorumlu tutulması gerekirken, çek sorumluluk bedeli bakımından davanın reddine karar verilmesi hatalı olduğu gibi yine bu davalı bakımından icra inkar tazminatı talebinin de reddine karar verilmesi uygun olmamıştır.
 
 ## Gaziantep BAM 11. HD 2022/1340 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/803949100)
 
 Davalılar vekili cevap dilekçesinde özetle; davaya konu takibe ilişkin mezkur borcun rehin ile güvence altına alındığını, rehinle temin edilmiş bir alacağın borçlusu hakkında yalnızca rehnin paraya çevrilmesi yolu ile takip başlatılması gerektiğini, davalı ...'ın yalnızca asıl borçlu şirketin borçlarını teminen değil kendi kefalet borçlarına teminat olarak da rehin verdiğini, davacı tarafından gönderilen hesap kat ihtarnamesinin müvekkillerine tebliğ edilmediğini, bu nedenle borcun muaccel hale gelmediğini belirterek davanın reddini savunmuştur.
 
@@ -170,6 +184,8 @@ Dava; genel kredi sözleşmesinden kaynaklanan alacağın tahsili için başlat�
 Davacı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2022/1312 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805543700)
 
 A.Ş.'ye 608,38 TL ödeme yapıldığını, davacının ödemesi gereken masraf ve üyelik ödemelerini yapmaması üzerine, iş bu sözleşme ve taahhütnameleri çerçevesinde fazlaya ilişkin her türlü talep ve dava haklarının saklı tutularak muhataba üye iş yeri sözleşmesine istinaden yapılan işlemlerden doğan komisyon bedeli, pos aidatı, üyelik aidatı, cihaz bedeli ve sair alacaktan kaynaklanan kredi hesaplarının kat edildiği, borçlarının muaccel kılındığı ve borcunu temerrüt faizi ve ferileriyle birlikte ödenmesi için Büyükçekmece ... Noterliğinin 30.11.2017 tarih ve ... yevmiye no'lu ihtarnamesinin keşide edildiğini, iş bu ihtarname nedeniyle de masraf yapıldığını, davacının ihtarnamede belirtilen 1,188,00 TL'yi ödediği halde, hesaplarının kat edilmesi nedeniyle, hesap kat tarihinden ödeme tarihine kadar geçen sürede işleyen faiz ile birlikte 608,38 TL Ekspertiz bedelini ve Noter ihtarname masraflarını ödemediğini, davacının bankaca tahakkuk eden iş bu borcu ödememesi üzerine hakkında İstanbul ... İcra Müdürlüğü'nün ...
 E. sayılı dosyası ile icra takibi başlatıldığını, davacının açmış olduğu iş bu dava ile, müvekkiline 2.150,00 TL borçlu olmadığının tespitine karar verilmesini talep ettiğini, öncelikle müvekkili banka tarafından belirtilen miktarda bir alacağı olduğuna ilişkin hiç bir ihtarname keşide edilmediğini, davacının müvekkili banka hesaplarında her hangi bir bedel bulunmadığını, davacının manevi tazminat talebinin de kabul edilemeyeceğini, zarar gördüğüne dair ispat yükünün davacıya ait olduğunu ancak dava dilekçesi ve ekli belgelerden zarara ilişkin bir belgeye rastlanmadığını, davacı ile müvekkili banka tarafından imzalan Kredi Sözleşmesi çerçevesinde ve davalı yanın kullandığı / kullanacağı krediler ile müvekkili bankanın teminatını karşılamak üzere davacı yandan 50,000,00 TL bedelli 1 adet senet alındığını, davacının halen borcu bulunmakta ve müvekkilinin riskleri tamamen kapanmamış olduğundan, senedin iadesine ilişkin talebinin reddine karar verilmesi gerektiğini beyanla davanın reddine, yargılama giderleri ile vekalet ücretinin davacı üzerinde bırakılmasına karar verilmesini talep etmiştir.

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 6. D. 2022/2814 E., 2022/9863 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/863014900)
+
 İdare Mahkemesince verilen dava konusu işlemin iptaline ilişkin karar her ne kadar doğrudan bilirkişi raporuna dayandırılmamış olsa da, Mahkemece kök ve ek raporlar birlikte dikkate alındığında toplamda çift sayıda (8 bilirkişi) bilirkişi görevlendirilmiş olup, bu durumun ise 6100 sayılı Hukuk Muhakemeleri Kanununun 267. maddesine aykırılık teşkil ettiği açıktır.
 
 Diğer yandan, Mahkemece yaptırılan keşif ve bilirkişi incelemesi neticesinde düzenlenen kök bilirkişi raporunda, maden mühendisi ve ziraat mühendisi bilirkişileri tarafından faaliyetin her aşamasında gerekli tedbirlerin alınması halinde köy halkının, tarım arazilerinin, tarım ve hayvancılığın olumsuz yönde etkilenmeyeceğinin belirtildiği, ancak alınacak tedbirlerin yeterliliğinin irdelenmediği, yine çevre mühendisi bilirkişisi tarafından madencilik faaliyetleri düzenlenirken maden alanlarının olumsuz etkilerinin en aza indirilebilmesi ve elde edilebilecek azami faydanın sağlanabilmesi, koruma-kullanma dengesinin gözetilebilmesi için Çevre Kanunu ve ilgili mevzuata uygun işletilmesi gerektiğinin belirtildiği ancak bu çerçevede değerlendirme yapılmadığı görülmektedir.
@@ -30,6 +32,8 @@ Diğer yandan, Mahkemece yaptırılan keşif ve bilirkişi incelemesi neticesind
 Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin temyize konu ... İdare Mahkemesinin ... tarih ve E:...
 
 ## Danıştay 8. D. 1995/4327 E., 1997/1463 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18163800)
 
 Üniversitesi Güzel Sanatlar Fakültesi İç Mimari ve Çevre Tasarını 2. sınıf öğrencisi olan davacının, 1994-1995 öğretim yılı güz döneminde aldığı İnterior Desing Studio dersinin projesine (D-) not verilerek başarısız sayılmasına ilişkin işlemin iptali istemiyle açılan davada; dosya içeriğinden, dava konusu dersin projelerinde, sadece yazılı çizimin değerlendirmeye alınmadığı, çizim yanında öğrenciye, proje ve çizimlere ilişkin olarak yöneltilen sorular ile, öğrencinin çizimleri kendisinin hazırlayıp hazırlamadığı, çizdiklerinin bilinci içinde olup olmadığı, yeni projeyi ele alışta yaratıcılık, özgünlük, tasarım düzeyi, mekan duyarlılığı. malzeme araştırması, seçimi, kullanımı ayrıntı ilkeleri gibi konulardaki sorulara verilen sözlü açıklamalar ile birlikte değerlendirme yapılarak başarı durumunun belirlendiğinin anlaşıldığı, bu durumda, sadece yazılı eser üzerinde değerlendirme yapılmaması ve sözlü açıklamaların da birlikte değerlendirilmesi karşısında, mahkemelerince bilirkişi incelemesi yaptırma olanağı bulunmadığı gerekçesiyle davayı reddeden …
 
@@ -61,12 +65,16 @@ Davalı vekilinin temyiz itirazlarının kabulüyle direnme kararının Özel Da
 
 ## Yargıtay HGK 2025/696 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200915000)
+
 İmza incelemesinde öncelikle senedin düzenleme tarihinden öncesine ilişkin borçluya ait olduğu muhakkak olan karşılaştırma yapmaya elverişli imzalarını taşıyan belgeler, keşide tarihine en yakın tarihli olanından başlayarak bilirkişi tarafından karşılaştırmaya esas alınmalıdır. Yapılacak bilirkişi incelemesinin, konunun uzmanınca ve yeterli teknik donanıma sahip bir laboratuvar ortamında, optik aletler ve o incelemenin gerektirdiği diğer cihazlar kullanılarak, grafolojik ve grafometrik yöntemlerle yapılması, bu alet ve yöntemlerle gerek incelemeye konu ve gerekse karşılaştırmaya esas belgelerdeki imza veya yazının tersim, seyir, baskı derecesi, eğim ve doğrultu gibi yönlerden taşıdığı özelliklerin tam ve kuşkuya yer vermeyecek şekilde belirlenip karşılaştırılması; sonuçta, imza veya yazının atfedilen kişiye ait olup olmadığının, dayanakları gösterilmiş, tarafların, mahkemenin ve Yargıtayın denetimine elverişli bir raporla ortaya konulması, gerektiğinde karşılaştırılan imza veya yazının hangi nedenle farklı veya aynı kişinin eli ürünü olduklarının fotoğraf ya da diğer uygun görüntü teknikleriyle de desteklenmesi şarttır.
 Nitekim bu ilkeler Yargıtay Hukuk Genel Kurulunun 08.10.2019 tarihli ve 2017/12-2692 Esas, 2019/1003 Karar; 26.04.2023 tarihli ve 2022/12-332 Esas, 2023/358 Karar ile 31.05.2023 tarihli ve 2022/12-1037 Esas, 2023/531 Karar sayılı kararlarında da benimsenmiştir.
 
 Diğer taraftan HMK'nın 282. maddesine göre hâkim, bilirkişinin oy ve görüşünü diğer delillerle birlikte serbestçe değerlendirir. Mahkeme bilirkişi raporunun tatmin edici bir nitelik taşımadığı kanaatine ulaşacak olursa, eksiklik yahut belirsizliğin tamamlanması veya açıklığa kavuşturulmasını sağlamak için taraflardan birinin herhangi bir talebi bulunmasa bile yeni sorular düzenlemek suretiyle aynı bilirkişiden ek rapor alınmasına yahut raporu tanzim eden bilirkişinin sözlü açıklamalarda bulunmak üzere bir gün tayin ederek duruşmaya davet edilmesine ya da gerçeğin ortaya çıkarılması için gerekli görürse yeni görevlendireceği bilirkişi aracılığıyla tekrar bir inceleme yaptırılmasına karar verebilir (HMK md. 282, Bilirkişilik Yönetmeliği md. 56).
 
 ## Yargıtay HGK 2023/849 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952678500)
 
 Davacı vekili; müvekkili ile dava dışı ... ... Yapı İnş. ve Doğ. San.
 
@@ -88,6 +96,8 @@ Davacı vekilinin temyiz itirazlarının kabulü ile direnme kararının Özel D
 
 ## Yargıtay HGK 2019/350 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/510764600)
+
 6100 sayılı Hukuk Muhakemeleri Kanununun (HMK) 266. maddesi hükmüne göre "Mahkeme, çözümü hukuk dışında, özel veya teknik bilgiyi gerektiren hâllerde, taraflardan birinin talebi üzerine yahut kendiliğinden, bilirkişinin oy ve görüşünün alınmasına karar verir (Değişik cümle: 3/11/2016-6754/49 md.). Ancak genel bilgi veya tecrübeyle ya da hâkimlik mesleğinin gerektirdiği hukukî bilgiyle çözümlenmesi mümkün olan konularda bilirkişiye başvurulamaz (Ek cümle: 3/11/2016-6754/49 md.). Hukuk öğrenimi görmüş kişiler, hukuk alanı dışında ayrı bir uzmanlığa sahip olduğunu belgelendirmedikçe, bilirkişi olarak görevlendirilemez"
 
 Aynı Kanunun 279. maddesinin 4. fıkrası ise "(Değişik: 3/11/2016-6754/54 md.) Bilirkişi, raporunda ve sözlü açıklamaları sırasında çözümü uzmanlığı, özel veya teknik bilgiyi gerektiren hususlar dışında açıklama yapamaz; hâkim tarafından yapılması gereken hukuki nitelendirme ve değerlendirmelerde bulunamaz" hükmü düzenlenmiştir.
@@ -99,6 +109,8 @@ Aynı Kanunun 279. maddesinin 4. fıkrası ise "(Değişik: 3/11/2016-6754/54 md
 SONUÇ: Borçlular vekilinin temyiz itirazlarının kabulü ile direnme kararının yukarıda açıklanan bu değişik gerekçe ve nedenlerden dolayı BOZULMASINA …
 
 ## Yargıtay HGK 2015/1096 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113141500)
 
 Dava; eser sözleşmesinden kaynaklanan alacak istemine ilişkindir.
 
@@ -141,6 +153,8 @@ Yukarıda (2) numaralı bentte açıklanan nedenlerle davacılar vekilinin ve da
 
 ## Yargıtay 10. HD 2025/15757 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1196298300)
+
 Davacılar vekili,asıl dava dilekçesinde; davacının... Sanayi bölgesinde bulunan iş yerinde fabrika binasının çevresinde çalışırken elektrik akımına kapılarak yaralandığını, davalılar arasında alt işveren ilişkisi bulunduğunu belirterek, fazlaya ilişkin hakları saklı kalmak üzere, 1.000,00 TL maddi ve 200.000,00 manevi tazminatın olay tarihinden itibaren işleyecek yasal faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -159,6 +173,8 @@ Bu nedenlerle yukarıda belirtilen şekilde usulü işlemlerin tamamlanması ve 
 Davacı vekili ile davalı ...Tur. San. Gıda ve Tic. Ltd. Şti. vekili tarafından davacı yararına hükmedilen maddi tazminat tazminat alacağı yönünden yerinde görülmeyen tüm temyiz itirazlarının reddiyle 6100 sayılı Kanun'un 370. maddesinin birinci fıkrası uyarınca Bölge Adliye Mahkemesi kararının ONANMASINA …
 
 ## Yargıtay 5. HD 2025/13572 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186880200)
 
 Davacı vekili dava dilekçesinde özetle; Baykan Asliye Hukuk Mahkemesinin 1997/9 Esas, 2001/3 Karar sayılı kararı ile Siirt ili, ... ilçesi, ... köyünde bulunan dava konusu taşınmazın tapusunun müvekkili davacı adına tescil edildiğini, (2009 yılında yapılan kadastro çalışması sonucu 1 01... parsel, 1 27... parsel, 1 28... parsel sayılı taşınmazların oluştuğunu), yapılan araştırma neticesinde 46.413,00 m²'lik tapulu alanın 26.000,00 m²'lik kısmının orman tahdit sınırları içerisinde bırakıldığını, 6831 Sayılı Orman Kanunu uyarınca orman tahdidi altında kalan yerlerin kullanma hakkı ise Orman ve Su İşleri Bakanlığına verilmiş olup müvekkili tarafından kullanılamadığını belirterek, belirlenecek zararının tazminini talep etmiştir.
 
@@ -181,6 +197,8 @@ Söz konusu bozma kararı isabetli değildir. Şöyle ki; davacının tapu kayd�
 
 ## Yargıtay 6. HD 2025/1797 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1152619900)
+
 Davacı vekili dava dilekçesinde; aralarındaki eser sözleşmesinin davalı yüklenici tarafından ayıplı olarak ifa edildiğini teslim alınma tarihinden itibaren arızaların meydana geldiğini bu arızaların davalı tarafından giderilmesine rağmen yeniden arızalandığını belirterek ayıp giderim bedelini talep etmiştir.
 
 …
@@ -199,6 +217,8 @@ Somut olayda; davacının talebi ile alınan tespit raporunda ayıplı tankın d
 
 ## Yargıtay 11. HD 2024/7455 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089687300)
+
 Mahkemece hükme esas alınan bilirkişi raporunda, davaya konu ihtilaf nedeniyle, davacı yanın 2013 ve 2014 yıllarına ilişkin ticari defterlerinin incelemeye sunulduğu, davalı tarafça dökümü yapılan çeklerin keşide ve gönderi tarihlerinin neredeyse tamamına yakınının 2011 ve 2012 yıllarına ait tarihleri taşıması sebebiyle belirtilen çeklerin kayıtlara alınıp alınmadığının tespit edilemediği, keza 2013 ve 2014 yıllarına ait keşide tarihleri taşıyan bir takım çek ve senetlerin kayıtlara alınıp alınmadığının ise davalı tarafça yapılan döküm ve davacı kayıtları arasındaki uygunsuzluklar sebebiyle tespit edilemediği belirtildikten sonra, davalının zikredilen savunmasının izaha muhtaç olduğu mütalaa edilmiş, mahkemece rapor bu haliyle hükme esas teşkil ettirilerek davanın kabulüne karar verilmiştir.
 
 6100 sayılı HMK’nın 31. maddesi, “Hâkim, uyuşmazlığın aydınlatılmasının zorunlu kıldığı durumlarda, maddi veya hukuki açıdan belirsiz yahut çelişkili gördüğü hususlar hakkında, taraflara açıklama yaptırabilir; soru sorabilir; delil gösterilmesini isteyebilir.” hükmünü, 222/1 maddesi, “Mahkeme, ticari davalarda tarafların ticari defterlerinin ibrazına kendiliğinden veya taraflardan birinin talebi üzerine karar verebilir.” hükmünü, 281/2. maddesi ise, “Mahkeme, bilirkişi raporundaki eksiklik yahut belirsizliğin tamamlanması veya açıklığa kavuşturulmasını sağlamak için, bilirkişiden, yeni sorular düzenlemek suretiyle ek rapor alabileceği gibi, tayin edeceği duruşmada, sözlü olarak açıklamalarda bulunmasını da kendiliğinden isteyebilir.” hükmünü haizdir.
@@ -209,6 +229,8 @@ Yapılan açıklamalar ve zikredilen Yasa hükümlerine göre, mahkemece, uyuşm
 V. SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz isteminin reddi ile İlk Derece Mahkemesince verilen kararın 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 4. HD 2024/5589 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108452500)
 
 Davacı dava dilekçesinde; ziraatçılıkla iştigal ettiğini, davalılar ile dedelerinden kalma tapusu ortak bir zeytin bağlarının bulunduğunu, bu tapusu ortak bağın elli yıl kadar önce bölünmüş vaziyette olduğunu, herkesin kendi yerini kullandığını, 14.11.2011 günü kendisine ait yerde çocuklarıyla beraber zeytin toplamakta iken davalılar ile birlikte yedi kişinin kendisine saldırdığını, bu saldırı sırasında davalıların ellerinde bulunan tahra diye tabir edilen alet ile beline vurduklarını, hastaneye yatırıldığını, yapılan tetkik sonucu belinin iki kemiğinde kırık olduğunun tespit edildiğini, bu suretle on gün kadar hastanede müşahade altında tutulduğunu ve iki kez ameliyat olduğunu, davalıların eylemi nedeniyle sakat kaldığını belirterek fazlaya ilişkin hakları saklı kalmak kaydıyla şimdilik 2.000,00 TL maddi tazminat (sürekli ve geçici iş göremezlik tazminatı kapsamında) ile 100.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 

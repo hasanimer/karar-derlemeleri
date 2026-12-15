@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 12. HD 2022/179 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731587100)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemenin 2014/954 Esas sayılı dosyasında, 24/10/2016 tarih ve 2016/599 K. sayılı ilamı ile asıl davanın kabulüne, birleşen davanın manevi tazminat talebinin kısmen, maddi Tazminat açısından ise tam kabulüne karar verilerek 311.500 TL maddi tazminatının dava tarihinden itibaren borç ödeninceye kadar 3095 sayılı kanunun değişen oranlarda avans faiziyle birlikte birlikte davalıdan tahsiline karar verilmiştir.
 
 …
@@ -36,6 +38,8 @@ Temlik eden banka sözkonusu kredi sözleşmesinden kaynaklanan alacaklarını d
 HÜKÜM:Yukarıda açıklanan nedenlerle: Asıl ve birleşen davada davacılar vekilinin istinaf başvurusunun HMK 'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2021/1690 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/722608400)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Mahkememizce itibar edilen raporda açıklandığı üzere TMSF'ye devrolunan ... Bankası T.A.Ş.
 
@@ -52,6 +56,8 @@ Bu rapor taraf vekillerine tebliğ edilmiş, davalılar vekili 09.01.2021 tarihl
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; Davacı vekilinin ileri sürdüğü istinaf nedenleri yerinde görülmediğinden, davacı vekilinin istinaf başvurusunun reddine; davalılar vekilinin istinaf başvurusunun kısmen kabulü ile ilk derece mahkemesinin istinafa konu kararının kaldırılarak davanın esası hakkında Dairemizce yeniden hüküm verilmesine, bu doğrultuda; 1-Davalı ... aleyhindeki davanın reddine …
 
 ## İstanbul BAM 13. HD 2021/1329 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692943200)
 
 Yine mahkeme kararında belirtildiği üzere, davaya konu taşınmazın akaryakıt istasyonu olarak faaliyet göstermesi için davacı sabit yatırım yapmış olup, davacı tarafça davalı şirkete teslim edilen sabit yatırımların dava tarihi itibarıyla akaryakıt istasyonu olarak kullanılan taşınmazda mevcut olduğu, davalı şirketin başka bir bayilik alarak akaryakıt istasyonunu halen işlettiği, davacı tarafça yapılan sabit yatırımlar nedeniyle taşınmazın değer kazandığı, davalı şirketin bu nedenle fayda sağladığı ve faydalanmayı sürdürdüğü yapılan keşif sonucu düzenlenen bilirkişi raporu ile sabit olduğundan davalı şirket vekilinin birleşen davada sabit yatırım bedellerinin rayiç değerinin davacıya ödenmesine ilişkin verilen karara karşı istinaf sebepleri yerinde değildir. Mahkeme gerekçesinde belirtildiği üzere, davacı yatırım destek bedelini taraflar arasında imzalanan akaryakıt bayilik sözleşmesi gereğince bayilik sözleşmesinin 5 yıl süreceğini bilerek yapmıştır.
 Bayilik sözleşmesi de 5 yıllık süre sonunda yenilenmeyerek sona erdiğinden ve taraflar arasında imzalanan protokol ve bayilik sözleşmesinde işletme yatırım destek bedelinin iadesine ilişkin bir düzenleme bulunmadığından davacının bu bedelin kullanılmayan süreye tekabül eden kısmını talep etmesine olanak bulunmamaktadır. Davacının asıl davada verilen karara karşı yaptığı istinaf başvurusu yerinde değildir. (Yargıtay 19. HD'nin 2017/5497 E., 2018/6693 K. Sayılı kararı da bu yöndedir) Taraflar (davacı ve davalı şirket) arasında imzalanan protokolü diğer davalılar müteselsil kefil olarak imzalamışlardır. Protokolün 8. Maddesinde her ne kadar ...'nın davalı şirketin taahhütlerini müşterek borçlu ve müteselsil kefil sıfatı ile taahhüt ve garanti ettiği belirtilmiş ise de protokol davalı ... tarafından müşterek borçlu müteselsil kefil sıfatı ile imzalanmıştır. Protokolü diğer davalı ... malik olarak imzalamıştır. ...'in kefil veya garantör olduğuna ilişkin bir ibare protokolde bulunmamaktadır. Davalı ... ise müteselsil kefil sıfatı ile imzalamıştır.
@@ -94,6 +100,8 @@ Diğer taraftan ihtiyati haciz isteyen banka tarafından sunulan genel kredi sö
 
 ## İstanbul BAM 12. HD 2021/554 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647166600)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece; davacı ile dava dışı ... arasında 11.11.2010 tarihli ikmal anlaşması imzalandığı, bu sözleşmeye göre davacının davalıya her türlü benzin, motorin, kalyak, fuel oil, akaryakıt ürünlerini mevzuata uygun şekilde satmayı, davalının da satılan ürün bedellerini ödemeyi kabul ettiği, davacının, dava dışı borçlu ... ile imzalanan ikmal anlaşması ve eki niteliğindeki protokolü ve taahütten kaynaklı borçlar için ...'dan 04.06.2012 tarihli, 25.000.000,00 USD azami meblağlı kefalet aldığı, alınan kefaletin şekil şartlarına uygun ve geçerli olduğu, davacının, dava dışı borçlu ...Akaryakıt'a aralarında aralarında sözleşme ve protokol gereği sattığı petrol ürünlerinden dolayı, aralarındaki cari hesap uyarınca 9.485.099,01 TL alacaklı olduğunu iddia ederek bu alacaktan dolayı asıl borçlu ve davalı kefil hakkında İstanbul ....
 
 …
@@ -106,6 +114,8 @@ Somut olayda da kefalet sözleşmesi yazılı olarak düzenlenmiş olup kefalet 
 HÜKÜM :Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun KABULÜNE, İstanbul 7. Asliye Ticaret Mahkemesi'nin 2016/737 Esas-2018/1053 Karar sayılı ve 18/10/2018 tarihli hükmünün, HMK.'nun 353(1)b-2 maddesi gereği KALDIRILMASINA; "Davanın KABULÜNE …
 
 ## İstanbul BAM 12. HD 2021/448 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647161800)
 
 Dava, genel kredi sözleşmelerinden kaynaklanan alacağın tahsili amacıyla başlatılan icra takibinde vâki itirazın iptali istemine ilişkindir.
 
@@ -153,6 +163,8 @@ Maddesi gereğince sözleşmede kefaletin geçerli olması için, yazılı olmas
 Davacı ... davalı vekilinin istinaf başvurularının ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2021/100 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632962000)
 
 Bununla birlikte 01.07.2012 tarihinde yürürlüğe giren 6102 sayılı TTK'nın 8/1.maddesinde, ticari işlerde faiz oranının serbestçe belirleneceği hükme bağlanmış, aynı maddenin 3. fıkrasında ise tüketicinin korunmasına ilişkin hükümler saklı tutulmuş, başkaca bir istisna getirilmemiştir. TTK'nın 9. maddesinde ticari işlerde kanuni anapara ile temerrüt faizi hakkında ilgili mevzuat hükümlerinin uygulanacağı hükme bağlanmış olup bu hali ile TBK'nın 88 ve 120. maddeleri hükümlerinin ticari işlerde uygulanmayacağının kabulü gerektiğinden, sözleşmede belirtilen oranda akdi ve temerrüt faizi talep edilebilecek olmakla; her bir borçlu yönünden ayrı ayrı temerrüt tarihine kadar akdi faiz, bu tarihten sonra genel kredi sözleşmesine göre kararlaştırılan temerrüt faizi uygulanmak üzere faiz borcunun kefiller yönünden farklılaştırılarak hesaplanmış olması esastır. Dosyanın incelenmesinde kat ihtarının tebliğ tarihi hem asıl borçlu hem de kefil açısından 06.10.2015 tarihi olmakla, kat ihtarında, tebliğden itibaren 24 saat verildiğinden 08.10.2015 tarihi her iki borçlu açısından da temerrüt tarihi olarak kabul edilmelidir.
 

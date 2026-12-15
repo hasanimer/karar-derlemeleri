@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2025/1209 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1172058200)
+
 Davalı vekili cevap dilekçesinde ve aşamalardaki beyanlarında özetle; davacının mevzuatta belirlenen tüm hakları aynı anda isteyemeyeceğini, ... dizisinin en çok izlenen yerli yapımlarından olduğunu, yazar ... ile yapımcı müvekkili arasında akdedilen 12.10.2018 tarihli ... adlı eserin işlenmesi ve hakların devri sözleşmesi ile dizi olarak uyarlanmasının yapıldığını, ... romanından uyarlansa da her bölüm için çok uzun çalışmalar yapıldığını, dizi projesinin 2017 yılı Ekim ayında ...’a ait ve henüz basılmamış olan ... romanının diz senaristi ile paylaşılması üzerine ... platformuna sunulduğunu, 2018 Kasım ayında dizinin ana hatlarının oluşturularak yazar ekibi kurulduğunu, romanın da 2018 Aralık ayında basılarak okurlara ulaştığını, yazar ekibinin başında yer alan ...’in açıklamasında belirttiği üzere ... adlı roman dışında bir yerden yararlanılmadığını, müvekkilinin etik ve yasalara saygılı hareket ettiğini, davalının harcı alem unsurların izinsiz kullanıldığı iddiasının yanılgıdan ibaret olduğunu, tematik benzerlikler dışında bir benzerlikler olmadığını, davacının kitabının arka kapak yazısından dahi farkın anlaşıldığını, karakterler, ana hikayeler, diyaloglar, ana akslar gibi
 unsurlarda hiçbir benzerlik tespit edilemediğini, sembollerin kullanılması astronomik ögelerin olması ve ... hikayesi gibi atıfların anonim olduğunu, dizi yazar ekibinde pek çok kişinin günlerce ve sayfalarca çalışmaları olduğunu, davacının iddiaların temelinde davacının ... konusunda ilk olma çabasının yattığını, müvekkili hakkında başka intihal iddialarında da bulunulduğunu, davacı romanında yazarın esinlendiği ögelerin farklı olduğunu, mitolojik ögelerin pek çok eserde kullanıldığını ancak önemli olanın yaratıcıların gramer, doku, renk ve anlatım biçimi olduğunu, davaya konu Dizi ve davacı romanı incelendiğinde basit tematik benzerlikler haricinde iltibasa konu edilebilecek herhangi bir ihlal bulunmamasına rağmen davacının eserinin izinsiz işlendiği gibi gerçek dışı bir sonuca ulaştığını, müvekkilinin davacının bu haksız çıkarımları ile hiçbir bağlantısı bulunmadığını ve davaya konu eserler arasında da iltibas oluşturabilecek nitelikte hiçbir benzerlik bulunmadığını, intihalin bir kimsenin başkasına ait eser sahipliği sıfatını sahiplenmek suretiyle, eser sahibinin hakkını ihlal etmesi olduğunu, burada intihal yapanın eseri kendisininmiş gibi göstererek sahiplendiğini,
 müvekkillinin yapım ve yayınını gerçekleştirdiği dizi, senaryo, kurgu, karakterler açısından ayrı ve özgün bir edebi eser, sinematografi açısından ayrı bir sinema eseri olduğunu, açıklanan nedenlerle haksız ve mesnetsiz davanın, dava ve tedbir talebinin reddini talep etmiştir.
@@ -45,6 +47,8 @@ Davacı vekilinin istinaf isteminin KABULÜ ile;2- İstanbul 2. Fikri ve Sınai 
 
 ## Ankara BAM 35. HD 2025/1187 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1170765800)
+
 Davacı vekili dava dilekçesinde; 07/02/2023 tarihinde davacının içinde yolcu olarak bulunduğu, sürücü ...’ın sevk ve idaresinde olan, davalı sigorta şirketi tarafından ZMMS sigortası ile sigortalı, ... plakalı araç ile sürücü ...'ın sevk ve idaresindeki ... plakalı aracın karıştığı trafik kazasında davacının yaralandığını, kazanın meydana gelmesinde ... plakalı araç sürücüsünün asli ve tam kusurlu oluğunu belirterek ve fazlaya ilişkin haklarını saklı tutarak şimdilik 100,00 TL sürekli iş göremezlik, 100,00 TL geçici iş göremezlik ve 100.00 TL geçici bakıcı gideri zararı olmak üzere toplamda 300,00 TL maddi tazminatın davalının temerrüde düştüğü tarihten itibaren işleyecek avans faizi ile birlikte, davalıdan tahsiline karar verilmesini istemiş, bedel artırım dilekçesi ile sürekli iş göremezlik zararına ilişkin talebini 1.200.000,00-TL, geçici iş göremezlik zararına ilişkin talebini 30.665,43-TL, geçici bakıcı ihtiyacına ilişkin talebini 10.008,00-TL olarak artırmıştır.
 
 Davalı vekili cevap dilekçesinde; davanın reddine karar verilmesi gerektiğini, mahkeme aksi kanaatte ise belirlenecek tazminattan müterafik kusur ve hatır taşıması indirimi yapılması gerektiğini belirtmiştir.
@@ -67,6 +71,8 @@ elverişli bulunmasına, davacının kaza neticesi arabadan fırlamamış olmas�
 Davalı vekilinin yerel mahkeme kararına yönelik istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 26. HD 2025/1177 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1176812300)
 
 Davacı vekili dava dilekçesinde; 20.01.2022 tarihinde davalı sigorta şirketine zorunlu mali sorumluluk sigortası ile sigortalı ...
 
@@ -117,6 +123,8 @@ Bu halde, mahkemece taraflar arasındaki açık hesap ilişkisine yönelik taraf
 
 ## İstanbul BAM 13. HD 2025/1148 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160882000)
+
 Hukuk Dairesi kaldırma kararına ve sayın mahkemenin bilirkişi görevlendirmesine ilişkin ara kararına uygun olarak hazırlanan bilirkişi heyeti ek raporu ile davaya konu cezai şartın müvekkili şirketin ekonomik mahvına sebep olacağının tespit edildiğini, bu kapsamda ilgili cezai şartın yerleşik yargıtay içtihatları doğrultusunda iptal edilmesi ve davanın reddine karar verilmesi gerektiğini beyan ettiği, davalı vekilinin ek rapora yönelik beyan dilekçesinde faize ilişkin ve bilirkişi ek raporundaki tespitlere ilişkin herhangi bir itirazda bulunmadığından, davalı vekilinin bilirkişi ek raporunda kaldırma kararında belirtilen uzman görüşünün değerlendirilmediği, yine faize yapılan itirazların değerlendirilmediğine yönelik istinaf sebepleri HMK. 357/1-son cümle gereği yerinde görülmemiştir.HMK'nın 146.maddesine göre hakim delillerden davanın yeterince aydınlandığı kanaatine varırsa tahkikatı bitirebilir. İlk derece mahkemesince gerekçesi yazılmak suretiyle hüküm kurulduğu da gözetildiğinde, davalı vekilinin eksik ve yetersiz inceleme sonucu karar verildiğine yönelik istinaf sebepleri yerinde görülmemiştir. Davacı şirket ile davalı şirket arasında 06/03/2000 tarihli 10 yıl süreli ...
 Sözleşmesi imzalandığı, davalının 18/12/2007 tarihinde keşide ettiği ihtarnameyle sözleşmeyi feshettiği, davacı tarafından davalı aleyhine sözleşmenin süresinden önce haksız feshi nedeniyle kar mahrumiyeti, cezai şart, ariyetli demirbaşların bedelinin tahsili talebiyle İstanbul 13. Asliye Ticaret Mahkemesinde alacak davası açıldığı, İstanbul 13. Asliye Ticaret Mahkemesince yapılan yargılama sonucunda 2008/234-2013/31 E.K. Sayılı ve 11/02/2013 tarihli kararı ile davalı tarafından 18.12.2007 tarihli ihtarname ile sözleşmenin bitim süresi tarihinden evvel yapılan feshin haklı bir nedene dayanmadığının tesbit edildiği, bu dosyadan verilen kararın Yargıtay 19. Hukuk Dairesinin 2013/10136 Esas- 2013/18152 Karar sayılı kararı ile onandığı anlaşılmıştır. Davacı tarafından İstanbul 13. Asliye Ticaret Mahkemesi'nin 2008/234 esas sayılı dosyası ile sözleşmenin 10.1. Maddesinde düzenlenen 175.000,00 USD cezai şart alacağından 5.000 USD.
 
@@ -129,6 +137,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davacı ve davalının istinaf başvu
 
 ## İstanbul BAM 12. HD 2025/1111 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160199300)
+
 …
 
 : Dava, davalı taraf üretimi olan aracın seyir halinde iken yanması nedeniyle üretici sorumluluğuna dayalı açılan tazminat davasıdır.Öncelikle üreticinin sorumluluğunun üzerinde durulmalıdır. Somut olayda taraflar arasında akdi ilişki yoktur.Bu nedenle ;istinaf incelemesi üreticinin sorumluluğu hükümleri çerçevesinde incelenecektir.Türk hukukunda ürün sorumluluğunun hukuki niteliği konusunda hâkim olan görüş, ürün sorumluluğunun bir olağan sebep sorumluluğu olduğu yönündedir. Nitekim ürün sorumluluğunun söz konusu olabilmesi için, öncelikle, ürünün güvenli olmaması gerekmektedir. Bu sebeple ürünün güvenli olmamasına neden olan kişiler, kendilerine düşen davranış yükümünü ihlal ettikleri gerekçesiyle sorumlu tutulmalıdır. Doktrinde bu davranış yükümlülüğünü ihlalin kusur oluşturmayacağı savunulmaktadır. Davalı aracın satıcısı olmayıp üreticisi olduğu; elde ki dava da davacı tarafça dönme hakkı olmadığından tazminata hüküm verildiği ve karar davacı tarafça istinaf edilmediği,üreticinin sorumluluğuna yönelik davada TBK'nın satım sözleşmesi hükümleri uygulanamayacağından davanın ıslah edilemeyeceği, sözleşmeden dönme hakkı olmadığına ilişkin istinaf nedeni yerinde değildir.
@@ -139,6 +149,8 @@ Davalı vekili ...'in düzenlediği raporun uzman görüşü olarak kabulünü t
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davalı vekilinin istinaf başvurusunun kabulüne, İstanbul 8.Asliye Ticaret Mahkemesi'nin 15/06/2023 Tarih 2020/113 Esas 2023/535 Karar sayılı kararın HMK 353(1)b-2 gereği KALDIRILMASINA; "Davanın kabulü ile; 700.000-TL tazminatın dava tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya ödenmesine" İlk Derece yargılamasına ilişkin olarak; "Alınması gereken 47.817-TL karar ve ilam harcından …
 
 ## İstanbul BAM 14. HD 2025/1110 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160534700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ İlk Derece Mahkemesince yapılan yargılama sonucunda; "...Davanın esasına ilişkin yapılan incelemede; Mahkememizce tüm deliller toplanmış, gerekli inceleme ve araştırmalar yapılmış, 22/03/2021 tarihli celsede davalı tarafın ticari defter ve kayıtlarının inceleme günü verilerek HMK madde 222'ye göre Mahkememize sunması istenilmiş, söz konusu ara karar davalı tarafa tebliğ edilmiş ve inceleme gününde davalı taraf ticari defter ve kayıtlarını hazır etmemiştir.
 
@@ -152,6 +164,8 @@ Bu durumda satıcı mal teslimini savunup kanıtlamadığından, aldığı satı
 HÜKÜM: Yukarıda açıklanan gerekçelerle; HMK'nın 353/1.b.2. maddesi uyarınca davacı vekilinin istinaf başvurusunun kısmen kabulü ile ilk derece mahkemesinin istinafa konu kararının düzeltilmek üzere kaldırılmasına …
 
 ## İstanbul BAM 12. HD 2025/1092 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156936500)
 
 Yukarıda da görüldüğü gibi kanun koyucu 191. maddeye göre açılacak denkleştirme akçesi davasında böyle bir sonucu amaçlamamıştır.Kararın gerekçesine yönelik istinaf nedeninin yerinde olmadığı kararın yeterli gerekçeyi içerdiği; uzman görüşünde belirtilen hususların doktrinde ve yargı uygulamasında tartışmalı genel olarak kabul görmeyen konular olduğu; vergi dairesi yazısı dikkate alındığında davacıya ödeme yapmış şirketin vergi kesintisi yapmak durumunda olduğu ve o miktarın esasen davacı üzerinde kalmasının gerektiği, dolayısıyla somut olay kapsamında ayrılma akçesinin tespiti yerinde bulunmuştur.Açıklanan nedenlerle, davanın reddine dair verilen kararda isabetsizlik bulunmadığından davacı vekilinin yerinde görülmeyen istinaf başvurusunun esastan reddine karar verilmiştir.
 

@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Erzurum BAM 3. HD 2021/1143 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/693562500)
+
 Davacı vekili dava dilekçesinde özetle; Dava dışı ...'ın, davalı kooperatifin Erzurum ...Noterliği'nin 08/11/2007 Tarih, ....... numaralı evrakı ile onaylanan karar defterinin 14/08/2008 tarih ve ....... sayılı yönetim kurulu kararı ile ....... .........Konut Yapı Kooperatifi'nden ... ada, ... parseldeki .... ve ... bloklarının altında bulunan dükkanları iş karşılığında satın aldığını, ardından dava dışı ...'ın davalı kooperatifin yönetim kurulu kararı ile iş karşılığı satın aldığını, Erzurum ...Noterliği'nin 20/03/2014 tarih ve ....... ... numaralı evrakı ile de Kooperatif Hisse Devri Sözleşmesi düzenlenerek noter satışının gerçekleştiğini; Müvekkilinin davalı kooperatife Erzurum ...Noterliği'nin 27/01/2015 Tarih ve ....... ... numaralı ihtarnamesi ile söz konusu devir işleminin yönetim kurulu karar defterine işlenmesini talep ettiğini; Ancak davalı kooperatifin Erzurum .......Noterliği'nin 11 Şubat 2015 tarih, ......... yevmiye numaralı cevabi ihtarnamesinde, hukuki dayanaktan yoksun ve müvekkilini bağlamayan bir takım gerekçelerle, ''bu satışın karar defterine işlenmesinin mümkün olmadığını'' bildirdiğini;
 1163 Sayılı Kooperatif Kanunu'nun 14/2'nci maddesinde ''Ortaklık devredilebilir.
 
@@ -67,6 +69,8 @@ Kurumu ile münasebet tesis icap ettiğinde bu hususta yapılması gereken büt�
 
 ## İstanbul BAM 17. HD 2021/530 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/649702600)
+
 …
 
 : Dava; kooperatif aidat bedelinin tahsili amacıyla başlatılan icra takibine karşı itirazın iptali davasıdır.
@@ -82,6 +86,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere: 1-İstanbul Anadolu 7. As
 
 ## İstanbul BAM 14. HD 2020/954 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/600522200)
+
 Anonim şirketler ve kooperatiflerde kanuni temsilciler yönetim kurulu başkan ve üyeleri iken limited şirketlerde şirketin müdürü, kolektif şirketlerde ise ortakların her birisidir. Limited şirketlerde kanuni temsilciler şirket müdürleri ise de getirilen bir düzenleme ile kanuni temsilciye ilaveten ortaklar da kamu borcundan sorumlu tutulmuştur. Buna göre limited şirketin malvarlığından tahsil edilemeyen kamu alacakları ortaklardan, ortaklık payı oranında istenebilecektir (6183 SK. m.35). Temsilcinin bu şekilde ödediği vergi için asıl mükellefe rücu etme hakkı bulunmaktadır (213 sayılı VUK. M.10). Dolayısıyla yukarıda belirtilen tüzel kişi temsilcileri, ödedikleri kamu alacağının “tamamını” öncelikle asıl mükelleften rücuen talep edebilirler.Bu aşamada kanuni temsilcinin, limited şirketlerde kamu borcunu ödeyen ortağın, ödediği kamu alacağını, asıl mükellef olan temsil edilenden değil de diğer sorumlulardan, limited şirketlerde diğer ortaklardan talep etmelerinin mümkün olup olmadığı konusu incelenmelidir. Kanuni temsilcilerin asıl mükellef dışındaki diğer sorumlulardan talepte bulunabilmesi için öncelikle bu kamu alacağının asıl yükümlüden tahsilinin mümkün olmaması gereklidir.
 Zira asıl yükümlüsünden tahsili mümkün olduğu halde bu alacağı kamu idaresine ödeyen kanuni temsilcilerin, asıl yükümlü dışındaki diğer sorumlulardan rücuen talepte bulunmaları mümkün değildir.Somut uyuşmazlıkta, ... İnşat ... Şirketi'ne ilişkin İstanbul Ticaret Sicil kaydı incelendiğinde, şirketin 6102 Sayılı TTK'nun gecici 7.maddesine göre sicil kaydının 18.02.2015 tarihinde resen terkin edildiği görülmektedir.
 
@@ -90,6 +96,8 @@ Zira asıl yükümlüsünden tahsili mümkün olduğu halde bu alacağı kamu id
 HÜKÜM : Gerekçesi yukarıda açıklandığı üzere;1-HMK'nın 353/1.b.1. maddesi uyarınca, istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 17. HD 2018/61 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/394692700)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin Kartal . Noterliğinin ... tarih ve ... yevmiye nolu kooperatif hisse devir sözleşmesi ile dava dışı .... adına kayıtlı bununan kooperatif hissesini devir aldığını, aynı zamanda ... adına tahsis edilen....nolu daireyi de teslim aldığını ve o tarihten beri fiilen kullandığını, müvekkili tarafından devralınan kooperif hissesinin neticesinde kooperatife ortak olarak kabulüe kaydının yapılmaskını Kartal .. Noterliğinin.. tarih ve ..yevmiye numaralı ihtarnamesi ile talep etmiş, müvekkilinin talebine karşılık kooperatifin yükümlülüğünü yerine getirmediğini müvekkilinin üyeliğini kayıt altına almadıklarını beyanla müvekkilinin ... ortağı olduğunun tespiti ile yargılama giderleri ve vekalet ücretinin yasal faizi ile davalı taraf üzerinde bırakılmasına karar verilmesini dava ve talep etmiştir.
 

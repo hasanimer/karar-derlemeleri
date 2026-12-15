@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Adana BAM 9. HD 2026/1113 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1208441900)
+
 Davacı vekili dava dilekçesinde özetle; müvekkilinin bir dönem yetkilisi olduğu ... Akaryakıt şirketinin ... kredi borcuna kefaleti nedeniyle aleyhine ... İcra Müdürlüğünün 2008/5475 esas sayılı dosyasında 357.193,18.TL asıl alacak tutarlı icra takibi açıldığını, Davalı ... ile ... lehine teminat mektubu/işyeri kredisi vs vermek için 17/05/2006 tarihli kredi sözleşmesi akdettiğini, ... şirketinin resen sicilden terkin edildiğini, davalı ...'ın diğer davalı ... şirketine alacağın devri sözleşmesi ile borçluları ...
 
 …
@@ -59,6 +61,8 @@ Davacı vekilinin istinaf başvurusunun kabulüne, İstanbul 15. Asliye Ticaret 
 
 ## İstanbul BAM 13. HD 2026/717 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203712000)
+
 Limited şirketine ait hesabın ilk açıldığı tarihten, hesabın kat edildiği tarihe kadarki süreç yönünden imzalan tüm GKS’nin celbinin gerektiğini, Genel Kredi Sözleşmelerinin celbi halinde, davacıların hangi sözleşmeye dayalı sorumlu tutuldukları, bu sözleşmede imzalarının olup olmadığı ve sorumlu tutulan sözleşme sonrasında dava dışı şirketle yapılmış ve davacıların kefaletini ortadan kaldıran başka bir GKS’nin var olup olmadığının ortaya çıkacağını, Genel Kredi Sözleşmelerinin cari hesap şeklinde kredi sözleşmeleri olduğunu, Kefilin sadece kendi temerrüdünün hukuki sonuçları ve kefalet limiti ile sorumlu olduğunu, kefilin sadece imzaladığı Genel Kredi Sözleşmesine istinaden geri ödemesi yapılmamış kredilerden sorumlu olduğunu, kefil olduğu Genel Kredi Sözleşmesi dışında başkaca herhangi bir borçtan sorumlu tutulamayacağını, kefil olduğu Genel Kredi Sözleşmesinde bu yönde bir madde bulunmasının bu sonuca etkili olmayacağını, Davacılar yönünden davalı bankaca tek yanlı düzenlenen GKS içeriğinde “gerçek kişi kefiller asıl borcun ilgili kanun hükmünde yazılı bulunan süre dahilinde son bulmamış olması halinde kefaletlerini yenileyeceklerini kabul ederler” yönündeki hükmün geçersiz
 olduğunu, TBK md. 166/son. hükmüıgı kefalet hukuku için de geçerli olduğunu, iki tarafın anlaşarak bu anlaşmaya taraf olmayan üçüncü kişinin hukuki durumunu ağırlaştıramayacağını, alacaklı ile asıl borçlunun yapacağı kefilin sorumluluğunun kapsamını genişletecek her türlü anlaşma için kefilin onayına ihtiyaç olduğunu, nitekim TBK md.
 
@@ -70,6 +74,8 @@ taşınan GKS’nden sonra dava dışı şirket ile davalı banka arasında yeni
 ...... Asliye Ticaret Mahkemesi'nin ..../06/2023 tarih ve 2019/. Esas - 2023/... Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2026/322 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203518600)
 
 Davacı vekili dava dilekçesinde özetle; davalı ile dava dışı ... arasında imzalanan kredi sözleşmesine ilişkin borcun kefil sıfatı ile davacı tarafından ödendiğini, taraflar arasında alacağın temlikine ilişkin sözleşme imzalandığını, sözleşme kapsamında genel kredi sözleşmesine konu ipoteğin de davacıya devredilmesinin kararlaştırıldığını, aşamalarda ipoteğin terkin ve tescil işleminin davalı tarafından yerine getirilmediğini iddia ederek ... parsel, 1. bodrum kat, 1 nolu bağımsız bölüme kayıtlı taşınmaz üzerindeki davalı adına konulan ipoteğin terkini ile davacı adına tesciline, mümkün olmaması halinde temlik sözleşmesi nedeniyle ödenen bedelin iadesine karar verilmesini talep ve dava etmiştir.
 
@@ -95,6 +101,8 @@ hitaplı 04/09/2020 tarihli yazı içeriğinde banka alacaklarının davacı şi
 
 ## İstanbul BAM 12. HD 2024/1914 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1101027200)
+
 …
 
 : İhtiyati hacize itiraz İİK'nin 265. Maddesinde düzenlenmiş olup; "Borçlu kendisi dinlenmeden verilen ihtiyatî haczin dayandığı sebeplere, mahkemenin yetkisine ve teminata karşı; huzuriyle yapılan hacizlerde haczin tatbiki, aksi hâlde haciz tutanağının kendisine tebliği tarihinden itibaren yedi gün içinde mahkemeye müracaatla itiraz edebilir. Mahkeme gösterilen sebeplere hasren tetkikat yaparak itirazı kabul veya reddeder. İtiraz eden, dilekçesine istinat ettiği bütün belgeleri bağlamaya mecburdur. Mahkeme, itiraz üzerine iki tarafı davet edip gelenleri dinledikten sonra, itirazı varit görürse kararını değiştirebilir veya kaldırabilir. Şu kadar ki, iki taraf da gelmezse evrak üzerinde inceleme yapılarak karar verilir. İtiraz üzerine verilen karara karşı istinaf yoluna başvurulabilir. Bölge adliye mahkemesi bu başvuruyu öncelikle inceler ve verdiği karar kesindir. İstinaf yoluna başvuru, ihtiyatî haciz kararının icrasını durdurmaz." hükmünü amirdir.
@@ -105,6 +113,8 @@ Açıklanan nedenlerle; ihtiyati hacze itirazların kabulüne karar verilmesi ge
 HÜKÜM: Yukarıda açıklanan nedenlerle: İhtiyati hacze itiraz eden ... vekilinin istinaf başvurusunun kabulüne, Bakırköy 6. Asliye Ticaret Mahkemesi'nin 2024/231 D.İş - 2024/248 Karar 17/10/2024 tarihli ek kararının, HMK.'nun 353(1)b-2 gereği KALDIRILMASINA; "İhtiyati hacze itiraz eden ... yönünden Bakırköy 6. Asliye Ticaret Mahkemesi'nin 2024/231 D.İş - 2024/248 Karar sayılı 28/05/2024 tarihli ihtiyati haciz kararının kaldırılmasına …
 
 ## Ankara BAM 21. HD 2024/1192 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1091630100)
 
 Davacı vekili dava dilekçesinde özetle; davacı bankanın ... Şubesi ile dava dışı ... İnş.
 
@@ -126,6 +136,8 @@ Davamıza konu Ankara 3. İcra Müdürlüğü'nün 2016/11959 E sayılı icra ta
 
 ## İstanbul BAM 12. HD 2024/900 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1051542800)
+
 …
 
 : Dava, TBK'nin 592 maddesi uyarınca borçludan teminata alınan kıymetli evrakların zamanında icra takibine konu edilmeyerek , gerekli özen gösterilmeyip davacının zarara uğratılması nedeniyle takipte kesinleşen kredi borcu için teminat olarak verilen 4 adet çek bedeli kadar borçlu olmadığının tespitine ilişkindir. Dava dışı ... ...AŞ'nin asıl borçlu davacının müteselsil kefil olduğu 11.4.2014 tarihli 1.500.000-TL bedelli GKS'nin düzenlendiği tarih itibari ile 11.4.2014 tarihli çek tevdi bordrosu ile davaya konu keşidecisi dava dışı ... San ve Tic Ltd. Şti, lehtarı ...olan 2.8.2014 tarihli 40.000-TL, 31.8. 2014 tarihli 29.000-TL, 31.9.2014 tarihli 29.000-TL ve 2.11.2014 tarihli 25.000-TL olmak üzere toplam 123.000-TL tutarlı 4 adet çekin davalı bankaya verildiği, kredi borcunun ödenmemesi üzerine 30.4.2015 tarihinde hesabın kat edilip yetki itirazı sonrası banka tarafından İstanbul Anadolu ... İcra Dairesinin ... sayılı dosyası ile davacı ve asıl borçlu hakkında takip yapıldığı, davacı kefilin kısmi itirazda bulunduğu görülmüş, bilahare itiraz edilmeyen kısımda kaldığı bildirilen 123.000-TL için eldeki dava açılmıştır.
@@ -142,6 +154,8 @@ Kefil teminatların elden çıkması nispetinde uğradığı zarar ve ziyanı al
 HÜKÜM:Yukarıda açıklanan nedenlerle:Davacı vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 14. HD 2024/593 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1021941500)
 
 Davalı vekili tarafından verilen cevap dilekçesi ile özetle; Dava konusu taşınmaz üzerindeki ipoteğin bayilik sözleşmesi sebebiyle doğmuş ve doğacak hak ve alacakların teminatını teşkil etmek üzere tesis edildiğini, sözleşmeden doğan borçların yerine getirilmediğini zira 6 farklı istasyon bayiliğinden kaynaklı borcun mevcut olduğunu, bu sebeple ipoteğin kaldırılması talebinin yerinde olmadığını beyan ederek öncelikle görev itirazında bulunmuş, görevli mahkemenin ticaret mahkemeleri olduğunu bildirerek, davanın reddini savunmuştur.
 

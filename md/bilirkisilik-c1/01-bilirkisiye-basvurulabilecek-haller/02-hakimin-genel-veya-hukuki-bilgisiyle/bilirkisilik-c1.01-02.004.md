@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2014/4206 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101596700)
+
 Davacılar vekili, müvekkillerinin 2009 yılında “Gaz Sancılı Bebek ve Tedavisi” isimli bir kitapçık hazırlayıp hasta sahiplerini bilgilendirmek amacıyla ücretsiz olarak Türkiye'de dağıtımını yaptıklarını, davalının Aydın Devlet Hastanesi’nin yayını olan “Nabız” adlı derginin Nisan 2010 sayısında, “Bebeklerde Gaz Sancısı ve Tedavisi” başlığı ile yayınladığı makalede müvekkillerine atıf yapmadan, kaynak göstermeden kitapçığı bire bir kopyalayarak davacıların mali ve manevi haklarını ihlal ettiğini, bu şekilde haksız olarak fayda, mesleki itibar ve gelir sağladığını, davalının BK.'nın 42. maddesi gereğince de müvekkillerine tazminat ödemesi gerektiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak kaydıyla 9.000 TL maddi ve 10.000 TL manevi tazminatın faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
 
 Davalı vekili, müvekkilinin yazdığı makalenin derleme bir yazı olup, yararlanılan kaynakların belli olduğunu, makalede verilen bilgilerin genel geçer nitelikte bulunduğunu, yazının yayınlandığı derginin halka ücretsiz dağıtıldığını, davacıların bir zararı bulunmadığı gibi, davalının da bu yazı nedeniyle gelir elde etmediğini savunmuştur.
@@ -38,6 +40,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin 
 
 ## Yargıtay 12. HD 2014/2365 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/85545000)
+
 Hâkim, HMK' nun 266. maddesi uyarınca, ancak çözümü hukuk dışında, özel veya teknik bilgiyi gerektiren hâllerde, bilirkişi incelemesi yaptırabilir. Hâkimlik mesleğinin gerektirdiği genel ve hukuki bilgiyle çözümlenmesi mümkün olan konularda ise bilirkişiye başvuramaz.
 
 Taşınmaz ihalesi İİK. nun 123 vd. maddelerinde düzenlenmiş olup, ihalenin feshi istemi İİK' nun 134.maddesine göre incelenerek mahkemece gereken karar verilir. Buna göre ihalenin feshi istemi, icra hakiminin hakimlik mesleğinin gerektirdiği genel ve hukuki bilgiyle çözümlenmesi mümkün olan bir husus olup, bu konuda bilirkişi görüşüne başvurulamayacağından, bilirkişi incelemesi yapılmak ve rapor esas alınmak suretiyle açıkça yasaya aykırılık teşkil etmektedir.
@@ -50,6 +54,8 @@ SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yu
 
 ## Yargıtay 8. HD 2014/1961 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98486300)
+
 Mahkemece bilirkişiye 2004/6895 ve 6897 Esas sayılı dosyalar dışındaki takip dosyaları incelettirilerek, İzmir 1. İcra Müdürlüğü'nün 2004/6895 sayılı dosyası yönünden İzmir 2.
 
 …
@@ -61,6 +67,8 @@ Borçlunun İcra Mahkemesi'ne başvurusu İİK'nun 78. maddesi gereğince düşe
 SONUÇ: Borçlu vekilinin temyiz itirazlarının kabulü ile Mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve 6100 sayılı HMK'nun Geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 428. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 11. HD 2014/1578 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102081100)
 
 Davacı vekili, davalı F. A.’ün Türkiye ve Almanya’da bir çok şirket kurduğunu, özellikle Almanya’da kurduğu şirketler vasıtasıyla talep edildiği an geri ödeneceği ve karşılığında yüksek faiz verileceği garantileriyle bu ülkede çalışan kişilerden para topladığını, müvekkilinden de aynı şekilde para tahsil edildiğini, talep edilmesine rağmen parasının iade edilmediğini, davalı gerçek kişinin SPK mevzuatına aykırı davranışları nedeniyle mahkum edildiğini, ayrıca yurt dışında kurduğu şirketler vasıtasıyla para toplaması ve bu parayı davalı şirkete aktarması nedeniyle hakkında dolandırıcılık suçundan ceza davası açıldığını, J. GmbH ile J.
 
@@ -86,6 +94,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazların�
 
 ## Yargıtay 17. HD 2014/1141 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106100900)
+
 Davacı vekili; zorunlu mali sorumluluk sigortası bulunmayan dava dışı sürücünün kusurlu hareketi ile kaza yapması neticesinde müvekkilinin yaralandığını açıklayıp fazlaya ilişkin haklarını saklı tutarak geçici iş göremezlik, sürekli iş göremezlik, tedavi giderleri ile bakıcı ücretleri için toplam 44.088,00 TL'nin kaza tarihinden itibaren ticari faizi ile birlikte tahsiline karar verilmesini talep etmiştir.
 
 Davalı vekili, daha önce ödeme yapıldığından müvekkilinin sorumluluğunun kalmadığını, ticari faiz istenemeyeceğini belirterek davanın reddini savunmuştur.
@@ -102,6 +112,8 @@ SONUÇ: Yukarıda 1,2 ve 3 nolu bentte açıklanan nedenlerle davalı vekilinin 
 
 ## Yargıtay 10. HD 2014/405 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/100650300)
+
 Dava, rucüan tazminat istemine ilişkindir.
 
 Mahkemece, gider avansının süresinde yatırılmaması nedeniyle HMK’nın 115. maddesi gereğince dava şartı yokluğundan davanın reddine karar verilmiştir.
@@ -116,6 +128,8 @@ SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 12. HD 2013/24968 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52239500)
+
 Öte yandan HMK'nun 266. maddesi uyarınca hakimlik mesleğinin gerektirdiği genel hukuki bilgi ile çözümlenmesi mümkün olan konularda bilirkişiye başvurulamaz. Borçlunun icra mahkemesine başvurusu İİK'nun 114/2. maddesine dayalı, satış ilanının tebliğ edilmemesine ilişkin şikayet olup, icra hakiminin genel ve hukuki bilgisi ile çözümlenmesi
 
 …
@@ -125,6 +139,8 @@ SONUÇ : Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 SONUÇ : Alacaklının temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 10. HD 2013/20923 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/465839700)
 
 Dava, rücuan tazminat istemine ilişkindir.
 
@@ -140,11 +156,15 @@ SONUÇ: Temyiz edilen hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 12. HD 2013/17874 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/52549900)
+
 Öte yandan, HMK.nun 266. maddesine göre, hâkimlik mesleğinin gerektirdiği genel ve hukuki bilgiyle çözümlenmesi mümkün olan konularda bilirkişiye başvurulamaz. Mahkemece, fesih sebeplerinin yerinde olup olmadığı konusunda bilirkişi raporu alınarak hükme esas alınması da doğru değildir.
 
 SONUÇ : Borçlunun temyiz itirazlarının kısmen kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK. 366 ve HUMK.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 8. HD 2013/17011 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/438879900)
 
 Davacı ... vekili, taraflar arasında boşanma davası olduğunu, davalının altı yıllık evlilik yaşantısı boyunca düzenli bir işte çalışmadığını, ailenin maddi ihtiyaçlarını karşılayacak düzeyde gelir elde etmediğini, düğünde takılan ziynet eşyalarının iade edileceğini vaad ederek altınları bozdurduğunu, düğün masrafları ile evde bulunan eşyaları almak için harcadığını, kendisinin halen işletmeci olarak çalıştığını, 2004 yılında davalı adına kayıtlı ..... 142 parselde 28 numaralı dairenin 110.000 TL'ye alındığını, 3.000 TL'sini bir yakın dostlarının bağışladığını, 60.000 TL'sinin davacının babasının ve iş çevresinin yardımı, bakiye 50.000 TL'nin ise .......
 
@@ -163,6 +183,8 @@ Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabul�
 
 ## Yargıtay 11. HD 2013/16319 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041281600)
+
 Davacı vekili, müvekkilinin dava dışı şahıs ile davalı banka arasında imzalanan kredi sözleşmesinin kefili olduğunu, kredi borcunun ödenmemesi nedeniyle müvekkiline karşı takip başlatıldığını, bunun sonucunda müvekkiline ait taşınmazın haczedilerek değerinin çok altında bir bedelle satıldığını, bu nedenle müvekkilinin zarara uğradığını ileri sürerek, 137.000,00 TL’nin dava tarihinden itibaren ticari faiziyle birlikte tahsilini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini savunmuştur.
@@ -178,6 +200,8 @@ HMK 282. maddesi uyarınca hâkim, bilirkişi raporu ve görüşü ile bağlı o
 SONUÇ: Yukarıda 1 numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile, kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 4. HD 2013/16021 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/264381500)
 
 Davacı vekili, davalıya ait ...'de yapılan ... programında davacının yayında olduğu sırada programa bağlanan davalının müvekkilini küçük düşürücü sözler söyleyerek hakaret ettiğini, müvekkilinin kişilik haklarına saldırıda bulunduğunu belirterek, manevi tazminat talep etmiştir.
 
@@ -195,6 +219,8 @@ SONUÇ: Temyiz edilen kararın yukarıda açıklanan nedenlerle BOZULMASINA bozm
 
 ## Yargıtay 11. HD 2013/15103 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/244385900)
+
 Davacılar vekili, şirket dışında diğer davacıların davalılardan ... Noterliği'nin 02/09/2008 tarih ve ...-... yevmiye nolu limited şirketi hisse devri sözleşmesiyle davacı şirketin hisselerinin tamamını devir aldıklarını, devir sözleşmesinde devir bedelinin nakden ve tamamen ödendiğinin, hissenin devir alan adına kayıt ve tesciline rızalarının bulunduğunu ve devir tarihine kadar olan mali, hukuki ve cezai sorumluluklarının devredene, o tarihten sonrakilerin devir alana ait olduğunun kararlaştırıldığını, davacı şirketin devir tarihinden önce davalılara ait olup o ana kadar ödenmemiş olan 123.518,00 TL borcu ödemek zorunda kaldığını, devir sözleşmesine dayanılarak davacıların bu miktarı davalılardan istediğini, ...
 
 …
@@ -204,6 +230,8 @@ Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesind
 SONUÇ: Yukarıda açıklanan nedenlerden dolayı, davacılar vekilinin bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 3. HD 2013/11284 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/267030700)
 
 Davacı, dava dilekçesinde; ... mahallesinde daire satınaldığını, kanal katılım payı talep edildiğini, su aboneliğinin acil ihtiyaç olduğunu belirterek bedel alınmaksızın tedbiren su aboneliğinin yapılmasını talep etmiştir.
 
@@ -220,6 +248,8 @@ HUMK. 275. ve HMK. 266.maddesi uyarınca; "hakimlik mesleğinin gerektirdiği ge
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 17. HD 2013/10643 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/784287000)
 
 Davacı vekili, müvekkiline ait araca davalıların işleteni ve sürücüsü olduğu aracın çarparak hasarladığını, tespit raporuna göre araçta 10.482,27 TL tutarında hasar olduğunu, onarımının ekonomik görülmediğini, piyasa rayicinin 13.000 ila 13.500 TL, sovtajının 5.000 İla 5.500 TL arasında bulunduğunu, hasarlı aracın müvekkili tarafından 4.000 TL karşılığında satıldığını, davalı sürücünün olayda asli kusurlu olduğunu belirterek bakiye 9.500 TL'nın kaza tarihinden işleyecek yasal faizi ile davalılardan tahsilini talep etmiştir.
 
@@ -241,6 +271,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı ... vekilinin sai
 
 ## Yargıtay 17. HD 2013/4406 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/601522300)
+
 Davacı vekili, davalı şirkete kasko sigortalı olan müvekkiline ait aracın 27.1.2007 tarihinde çalındığını, 30.1.2007 tarihinde olayın davalıya ihbar edildiğini, müvekkilinin araç kaydı üzerinde bulunan rehin ve hacizler nedeniyle aracın davalıya devrini bir süre sağlayamadığını, davalının müvekkiline hiç bir red veya ihtar yazısı göndermeden 7.4.2010 tarihinde zamanaşımı sebebiyle hasar dosyasını kapattığını, rehin ve hacizler kaldırıldıktan sonra davalıya 28.6.2010 tarihinde müracaat edilerek hasarın ödenmesinin istenildiğini, ancak bu talebin de reddedildiğini, aracın olay tarihindeki değerinin tahminen 20.000 TL olduğunu belirterek şimdilik 10.000 TL.nin 30.1.2007 ihbar tarihinden, olmadığı takdirde dava tarihinden işleyecek avans faizi ile davalıdan tahsilini talep etmiş; 30.5.2012 tarihli ıslah dilekçesi ile talebini 9.750 TL daha artırarak toplam 19.750 TL.nin temerrüt tarihinden işleyecek avans faizi ile tahsilini istemiştir.
 
 Davalı vekili, davanın ve ıslahla istenilen meblağın zamanaşımına uğradığını, araç üzerinde rehin olduğundan davacının aktif dava ehliyetinin bulunmadığını, hasar miktarının fahiş olduğunu, gerekli belgelerle birlikte usulüne uygun şekilde ihbarda bulunulmadığını, temerrüde düşmediklerini belirterek davanın reddini savunmuştur.
@@ -259,6 +291,8 @@ SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle davalı vekilinin sair tem
 
 ## Yargıtay 23. HD 2013/586 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/472452200)
+
 Davacı vekili, davalı kooperatifin üyesi olan müvekkilinin, davalı kooperatife olan borcundan dolayı verdiği ........2002 tarihli ....028,00 TL bedelli senedi davalıya ödediği halde davalının ödenen bu senedi tekrar ... takibine koyduğunu, müvekkilinin ... tehdidi altında davalı kooperatif ile sulh sözleşmesi imzalayarak takip masrafları olarak ....000,00 TL ödemek zorunda kaldığını, ayrıca mal varlığına uygulanan haciz sebebiyle psikolojik sıkıntı da yaşadığını ileri sürerek, ....000,00 TL maddi ve ....500,00 TL manevi tazminatın davalıdan tahsilini talep ve dava etmiştir.
 
 Davalı vekili, kooperatif uygulamasına göre bankaya ödeme yapan üyelerin ödemeye ilişkin banka dekontunu kooperatife getirerek senetlerini aldıklarını, davacının takipten hemen önce yaptığı ödemeye ilişkin banka dekontunu kooperatife getirip senedini almamasından dolayı müvekkilinin ödemeden haberdar olamadığını, takip yapılmasına kendi kusuru ile sebebiyet veren davalının müvekkili ile sulh sözleşmesi imzalamayı kendisinin istediğini, ödemeyi kabul eden müvekkilinin ....000,00 TL takip masraflarını davalıdan alarak dosyadan feragat ettiğini, takip yapılmasında müvekkiline kusur yüklenemeyeceğini savunarak, davanın reddini istemiştir.
@@ -274,6 +308,8 @@ Mahkemece, davanın reddine dair verilen kararın, davacı vekili tarafından te
 SONUÇ:Yukarıda (...) numaralı bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2012/13817 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/545511100)
 
 Uyarlama davalarına ilişkin ilkeler, uyarlama koşullarının var olup olmadığı araştırılmadan hüküm kurulmaz. Mahkemece yapılacak iş, resmi kurumlardan enflasyonun oran ve seyri araştırılmalı,bununla birlikte kiralananın kullanım sahası,nitelikleri bulunduğu mevki, konumu emsal kira paraları, sözleşmenin kurulduğu, davanın açıldığı tarih itibariyle vergi ve amortisman giderleri, artış oranı ve diğer makul ve normal objektif etkenler yerinde uzman bilirkişiler aracılığıyla incelenmeli, böylece belirlenecek uygun durum baz kabul edilmeli,daha sonra hal ve şartların değişmesi nedeniyle kiracıya ne miktarda mükellefiyet yüklenebileceği tartışılmalı, kira parası tarafların amacına uygun objektif iyiniyet, hakkaniyet ve nesafet kurallarının elverdiği ölçüde ve düzeyde, aşırı olmayan, tahammül edilebilir bir seviyeye getirilmeli, sonuçta tüm dayanakları belirtilmiş,gerekçeli karar verilerek sözleşmedeki intibak boşluğu doldurulmalıdır. Mahkemece bu konuda herhangi bir bilirkişi incelemesi yapılmaksızın hüküm kurulmuştur. Oysa çözümü özel bir teknik bilgiyi gerektiren hallerde, bilirkişinin oy ve görüşünün alınması zorunludur.
 Zira bu olayda, uyarlama koşullarının var olup olmadığının saptanması, hakimlik mesleğinin gerektirdiği genel ve hukuki bilgiyle çözümlenebilir nitelikte değildir.Borçlar hukukunda genel olarak sözleşmeye bağlılık ilkesi hakim ise de, olağanüstü nitelikte bulunan değişen hal ve şartların tarafların yüklendikleri edimler arasındaki dengeyi aşırı ölçüde ve açık şekilde bozmuş olması halinde hakimin sözleşmeye müdahale edebileceği ve böylece bozulmuş olan dengeyi düzeltebileceği kabul edilmiştir. Davaya konu sözleşmenin uzun süreli olduğunda uyuşmazlık yoktur.Bu durumda mahkemece, az yukarda belirtilen ilkeler gözetilmek suretiyle, uyarlama koşullarının var olup olmadığı araştırılmalı, ortaya çıkacak sonuca göre hüküm kurulmalıdır. Mahkemece yanılgılı ve eksik incelemeyle oluşan değerlendirme sonucu yazılı şekilde hüküm kurulmuş olması doğru görülmemiştir. (HGK.16.10.2003 gün ve 13-599 Esas-599 Karar) Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.

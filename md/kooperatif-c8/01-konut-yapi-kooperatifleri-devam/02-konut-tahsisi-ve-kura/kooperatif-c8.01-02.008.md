@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 14. HD 2014/14581 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105890600)
+
 Dava, bağımsız bölüme elatmanın önlenmesi isteğine ilişkindir.
 
 Davacı vekili, müvekkilinin S.S. İL-DEM Erciyes Toplu Konut Yapı Kooperatifi'nin üyesi olup .. Ada .. parsel ..
@@ -40,6 +42,8 @@ SONUÇ: Temyiz olunan kararın yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 3. HD 2014/12819 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/472384200)
+
 Mahkemece, dava konusu yerin 1989 tarihinde boş olarak ... Valiliği Gençlik ve Spor İl Müdürlüğü'ne teslim edildiği, 1989 yılından bugüne kadar dava dışı ... Valiliği Gençlik ve Spor İl Müdürlüğü'nün kullanımında olduğu, tesislerin yapılması, tesisin bakım ve işletiminin yine ... Valiliği Gençlik ve Spor il Müdürlüğü tarafından yapıldığı, davalının bir tasarrufunun olmadığı, davalının taşınmaza doğrudan bir müdahalesinin olmaması nedeniyle davalının kaçak elektrik kullanmadığı belirtilerek sübut bulmayan davanın reddine dair karar verilmiş,red kararının davacı vekili tarafından temyiz üzerine Dairemizin 30.01.2014 tarih ve 2013/16621 E,2014/1269 K sayılı ilamı ile “....davalı kooperatife ait bulunan taşınmazın dava dışı ...
 Valiliği Gençlik ve Spor İl Müdürlüğü tarafından kullanıldığına ilişkin tam bir tespit bulunmadığı halde yazılı gerekçe ile davanın reddine karar verilmesi doğru görülmemiş, bozmayı gerektirmiştir “gerekçesiyle bozulmuş ve davalı tarafından süresi içerisinde karar düzeltme talebinde bulunulmuştur.Dava,davacı kurum görevlileri tarafından düzenlenen 01.03.2011 tarihli kaçak tutanağına istinaden gerçekleştirilen kaçak tahakkukunun davalıdan tahsili amacıyla başlatılan icra takibine yapılan itirazın iptali istemine ilişkindir.Somut olayda, uyuşmazlık konusu olan husus; kaçak tahakkukundan davalı kooperatifin sorumlu olup olmadığı noktasında toplanmaktadır.Davacı kurum tarafından tutulan kaçak elektrik tespit tutanağında abonesiz olarak direk bağlantı yapmak suretiyle sayaçsız kaçak tüketim yapıldığı, kullanıcıların ise davalı kooperatif ile Sanayi Spor Başkanlığı olduğu belirtilmiştir.
 
@@ -49,6 +53,8 @@ Bu durumda mahkemece, davalı vekilinin cevap dilekçesinde belirttiği spor sah
 BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine, 01.10.2014 tarihinde oybirliğiyle karar verildi.
 
 ## Yargıtay 23. HD 2014/7715 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119271500)
 
 Davalı vekili, davacının müvekkili kooperatifin üyesi olmasına rağmen, hiç ödeme yapmadığını, hak sahipliği iddiasının temelinin Kadıköy Belediyesi’nin gecekondu önleme çalışması nedeni ile sağlayacağı tahsis olduğunu, davacı babasından kendisine intikal edeceği varsayılan bu hak nedeni ile dava dışı annesi A.
 
@@ -72,6 +78,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin karar düzeltme itir
 
 ## Yargıtay 23. HD 2014/6247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/117931900)
+
 Mahkemece, iddia, savunma benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, asıl davada davalı-karşı davada davacı H..
 
 …
@@ -90,6 +98,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl davada dava
 
 ## Yargıtay 23. HD 2014/5849 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/119458100)
+
 Mahkemece, iddia, savunma ve kısmen benimsenen bilirkişi raporuna göre, birleşen ihraç kararının iptali davası yönünden, davalı kooperatifin 11.05.2007 tarihli genel kurul toplantısında " aidatların oturan ve mülk sahiplerinden ayda 500,00 TL, dairesi olmayıp oturmayanlardan ayda 100,00 TL olarak alınmasına " karar verildiği, davacıların da ayrı ayrı üye olmaları sebebiyle kendilerine birer tane daire tahsis edildiğinin tarafların kabulünde olup ihtilafsız olduğu, 01.06.2009 tarihli ve 09.09.2009 tarihli bilirkişi raporlarında açıklandığı üzere, davacıların dairede oturmaları sebebiyle aylık 500,00 TL aidat ödemeleri gerektiği ve bu şekilde yapılan hesaplamaya göre, kooperatif tarafından gönderilen ihtarnamelerde belirtilen parasal yükümlülüklerin gerçeği yansıttığı, yasaya ve kooperatif anasözleşmesine uygun olduğu, davacılarca söz konusu kararın eşitlik ilkesine aykırı olduğunu iddia edilse de, 11.05.2007 tarihli genel kurul kararının iptali için herhangi bir dava açmadıkları ve kararın kendileri yönünden bağlayıcı olduğu, bu nedenle ihraç kararının yerinde olduğunun anlaşıldığı, asıl dava yönünden, davalı kooperatifin ferdileştirme sürecini tamamlamadığı ve tüzel kişiliğinin
 devam ettiği, bu itibarla, arsa sahibi, eski kooperatif yöneticisi ve yüklenici olan (davalı kooperatif dışındaki ) davalılara, davada husumet düşmediği, davalı kooperatif yönünden, ihraç kararının yerinde olduğu, kooperatiften ihraç edilen davacıların üyelik hakkına dayalı olarak talepte bulunamayacağı, kaldı ki, üyelikleri devam etse dahi, kooperatifin ferdileştirme sürecini tamamlamadığı, faaliyetinin devam ettiği ve alınan genel kurul kararlarının ( tahsise ilişkin ve aidatlara ilişkin ) iptali için bir dava açılmadığı ve geçerliliklerini koruduğu, kooperatife aidat borçları bulunduğu ve bu nedenle davanın reddi gerektiği belirtilerek, asıl ve birleşen davanın reddine karar verilmiştir.
 
@@ -101,6 +111,8 @@ olmadığının tespiti halinde konut yerine tazminat talep hakkı doğduğu kab
 SONUÇ: Yukarıda (2-a) numaralı bentte açıklanan nedenlerle, asıl davada davacılar vekilinin diğer temyiz itirazlarının reddine, (1-a) numaralı bentte açıklanan nedenlerle, birleşen davada davacılar vekilinin, (2-b) numaralı bentte açıklanan nedenlerle, asıl davada davacılar vekilinin temyiz itirazlarının kabulü ile hükmün asıl ve birleşen davada davacılar yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/3739 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113972600)
 
 Davacılar vekili, müvekkillerinden Y.. C..'in davalı SS. Yeni H...
 
@@ -120,6 +132,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalılar vekilinin temyiz itirazlar�
 
 ## Yargıtay 23. HD 2014/3626 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/113925600)
+
 Davacı vekili, müvekkilinin davalı E.. Ö..'in üyelik hakkını devraldığını ve 16.10.2000 tarihli yönetim kurulu kararıyla üyeliğe kabul edildiğini, kaba inşaat halinde teslim aldığı taşınmaza 40.000,00 TL harcama yaptığını ve dört yıldır taşınmazı kullandığını, ancak davalı kooperatif yönetiminin müvekkilinden arsa sahiplerinin dairelerinin içlerini yaptırmasını istediğini, müvekkili karşı çıkınca da üyeliğini kabul etmediklerini, ayrıca müvekkiline ait kooperatif hissesi üzerinde diğer davalı B.. K..'in de kötüniyetli olarak hak iddia ettiğini ileri sürerek, müvekkilinin kooperatif hissesini devraldığının tespiti ile muarazanın men'ine, taşınmazın tapu kaydının iptali ile müvekkili adına tesciline karar verilmesini talep ve dava etmiştir.
 
 Davalı kooperatif vekili, davacının üyeliğe kabul kararında imzası bulunan kişilerin karar tarihinde kooperatif yöneticisi olmadığını, davalı E.. Ö..'in kooperatife üye olduğunu, ancak bu üyeliğini 1998 yılında H.
@@ -133,6 +147,8 @@ Bu durumda mahkemece, davalı kooperatifin G Blok Zemin Kat 2 numaralı daireye 
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenle, davacı vekilinin tapu iptal ve tescil istemine yönelik temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenle, davacı vekilinin üyeliğin tespitine yönelik temyiz itirazlarının kabulü ile hükmün bu talep yönünden davacı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/3540 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/114852900)
 
 Davacı vekili, müvekkilinin, A blok 6. kat, 27 nolu bağımsız bölümü 03.10.2011 tarihinde dava dışı T..... E...A.. . Evleri Konut Yapı Kooperatifi'nin üyesi olan İ.
 
@@ -155,6 +171,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin tüm temyiz itirazla
 
 ## Yargıtay 23. HD 2014/2940 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112981900)
+
 Davacı vekili, müvekkilinin 2000 yılında peşin ödemeli ortak olarak davalı kooperatif üyeliğine kabul edildiğini, 09.11.2002 tarihinde yapılan kur'ayla A blok 15 numaralı daire tahsis edildiği halde, dairenin tapusu davacıya devrolunmadığı gibi kullanımına da engel olunduğunu ileri sürerek, A blok 15 numaralı dairenin mülkiyetinin davacıya ait olduğunun tespiti ile davalının tapuda ferağa icbarına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacının peşin ödemeli olarak ortaklığa alınmasına ilişkin genel kurul kararı olmadığını, kaldı ki davacının 25.02.2005 tarihli yönetim kurulu kararıyla da ortaklıktan ihraç edildiğini, dava tarihi itibariyle üyelik sıfatı bulunmadığını savunarak, davanın reddini istemiştir.
@@ -171,6 +189,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı mirasçıl
 
 ## Yargıtay 23. HD 2014/2850 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112787600)
+
 Davacı vekili, müvekkilinin davalı kooperatifin uzun süredir ortağı olduğunu, 28 no'lu bağımsız bölümü teslim aldığını, hakkında sorumluluk davası açıldığını, dava sonunda bir kısım bedelin tazminine karar verildiğini, davalı kooperatifin ortaklarına konutların tescilini yaptığını, ancak müvekkilinin konutunun bu tescilin dışında tutulduğunu, davalı kooperatif genel kurulunda davacının konutunun müvekkiline verilmemesine ilişkin karar verildiğini, bu durumun eşitlik ilkesine aykırı olduğunu, davacının kooperatife aidat veya başka ad altında herhangi bir borcu bulunmadığını, müvekkilinin halen kooperatif üyesi olduğunu ileri sürerek, Kooperatifler Yasası'nın 23. maddesi gereği kendisine kur'a ile isabet eden 28 no'lu bağımsız bölümün davacıya aidiyetinin tespiti ile adına tesciline karar verilmesini talep ve dava etmiştir.
 
 …
@@ -186,6 +206,8 @@ Mahkemece, iddia, savunma, benimsenen bilirkişi raporu ve dosya kapsamına gör
 SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, davalı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, temyiz itirazlarının kabulü ile kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 23. HD 2014/2847 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112814400)
 
 Davacı vekili, davalı kooperatifin ortağı olan H. Y..'den kooperatif yönetim kurulu üyelik devri kararı ile üyeliği devraldığını, bu üyelik devri ile aynı zamanda H. Y..'e isabet eden C blok 3. kat 5 no'lu dairenin de davalı kooperatif yönetim kurulu tarafından müvekkiline tahsisinin yapıldığını ve karar defterine işlendiğini, müvekkilinin ödemelerini eksiksiz yaptığını, ancak daha sonra müvekkiline tahsis edilen dairenin tapusunun davalı U..
 
@@ -210,6 +232,8 @@ Bu durumda mahkemece, kur'a tutanağı kapsamına göre dairenin öncelikle dava
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün, davacı yararına BOZULMASINA …
 
 ## Yargıtay 14. HD 2014/2761 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105430100)
 
 Davacı vekili, dava dışı S.S. Ümraniye Sera-Kent Konut Yapı Kooperatifinin 6502 parsel sayılı taşınmazda bulunan A-.. blok.. ve.. numaralı dairelere düşen ortaklık payının, evvelki maliki olan dava dışı H.. G.. tarafından Üsküdar 7.
 

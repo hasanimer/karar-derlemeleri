@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2024/965 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1076778400)
+
 Davacılar vekili dava dilekçesinde özetle; müvekkili şirketin davalı bankadan 17.04.2017 tarihinde kullandığı 2.000.000,00 TL meblağlı 36 ay vadeli ticari kredi karşılığında icra takibine dayanak 10.04.2017 tanzim 27.09.2018 vade tarihli 2.600.000,00 TL senedin müvekkilleri tarafından teminat amaçlı olarak verilmiş munzam senet olduğunu, 17.08.2018 tarihine kadar düzenli olarak ödenen kredi taksitlerinin ekonomik kriz sebebiyle yaşanan sıkıntı üzerine ödenmesinin gecikmesi sonucunda davalı banka tarafından kredi alacağının tahsili için işbu senede dayalı olarak 1.691.184,88 TL bedel üzerinden müvekkilleri keşideci ve kefiller aleyhine dava konusu kambiyo senetlerine özgü icra takibinin başlatıldığını, müvekkillerinin takip dayanağı senedin tanzim tarihi 10.04.2017 tarihinde alacaklı ile arasında hiçbir nakit alışverişinin bulunmadığını, müvekkilinin sadece 2.000,000,00 TL tutarında kredi kullandığını ve bu tutarın müvekkilinin hesaplarına 17.04.2017 tarihinde intikal ettiği gözetildiğinde senedin tanzim tarihi itibarı ile ortada bir borç olmadığının anlaşılacağını, kaldı ki müvekkilince işbu senede karşılık yapılmış hiçbir ödeme yokken ve tüm ödemeler genel kredi sözleşmesine
 istinaden yapılmışken senetteki borç tutarının 2.600.000,000 TL'den 1.691.184,88 TL'ye nasıl düşürüldüğünün de açıklanması gerektiğini, müvekkillerinin söz konusu senede yönelik herhangi bir ödemede bulunulduğunun iddia edilmesi halinde arada oluşan 908.815,12 TL tutarındaki ödeme dekontunun davalı bankadan istenmesi gerektiğini, kredinin teminatı olarak verilen senedin TTK'nın 688/2.
 
@@ -37,6 +39,8 @@ takip tarihi (02.10.2018) itibariyle ödenmiş son taksitin 17.09.2018 tarihli t
 
 ## İstanbul BAM 14. HD 2024/963 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041453000)
+
 Diğer hukuki himaye tedbirlerinde olduğu gibi ihtiyati hacizde de amaç, davaya ilişkin yargılamadan farklı olarak, maddi hukuka dayanan hak bakımından nihai bir karar verip uyuşmazlığı sona erdirmek değildir. İhtiyati hacizde amaç, ihtiyati tedbire benzer şekilde, Anayasa'nın 2. maddesinde yer alan " hukuk devleti " ilkesinin bir gereği olarak bireylere etkin hukuki himaye sağlamaktır. Dosyadaki delillere göre borçlulardan ...Ltd Şirketi ile talep eden bankanın Güneşli Şubesi arasında genel kredi sözleşmesinin düzenlendiği, diğer borçluların sözleşmenin kefili oldukları, banka tarafından Ankara .... Noterliğinde düzenlenen ihtarnamenin borçlulardan ... Ltd Şirketine, ...'a, ..Ltd Şirketine tebliğe çıkarılmış olduğu, borçlulardan ... adına çıkarılan herhangi bir tebligat parçasının mevcut olmadığı, talep eden banka vekili tarafından talep dilekçesinde; ... adına 17.11.2023 tarihinde tebliğin yapılmış olduğunun belirtilmesine rağmen dosya içerisinde buna dair bir belgenin olmadığı anlaşılmıştır.
 Talep eden vekili tarafından talep dilekçesinde belirtilen, genel kredi sözleşme örneği, ihtarname örneği gerek fiziken gerek sistem üzerinden yapılan incelemede dosyada olmadığı tespit edilmiştir. Talep dilekçesinde belirtilen ancak mevcut olmayan kat ihtarname örneği ile tebliğ örneklerinin mahkemenin kararı sonrasında istinaf dilekçesine ilave edilmiş olduğu anlaşılmıştır. Kredi sözleşmesinden kaynaklanan alacak hesabın kat edilmesiyle muaccel hale gelecektir. İİK 258/1 fıkrada alacaklının alacağı ve icabında haciz sebepleri hakkında mahkemeye kanaat getirecek delilleri göstermeye mecbur olduğu düzenlenmiştir. Yasal düzenleme emredici niteliktedir. İfade edildiği üzere talep eden vekilince talep dilekçesinde iddiasına ilişkin olarak hiçbir delil ibraz edilmemiştir. Bu durumda, talep konusu alacak isteminde talep eden banka vekilinin talep dilekçesiyle ile birlikte yaklaşık ispat şartını yerine getirmediği ve hüküm tarihi itibariyle mahkemenin bu kanaatinin yerinde olduğu, talep eden tarafça belgelerin ibrazı halinde yeniden talepte bulunulabileceğinden verilen kararın isabetli olduğu sonucuna ulaşılmıştır.
 
@@ -45,6 +49,8 @@ Talep eden vekili tarafından talep dilekçesinde belirtilen, genel kredi sözle
 KARAR: Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.b.1 ve İİK'nın 258/3. maddeleri uyarınca, ihtiyati haciz talep eden alacaklı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 14. HD 2024/959 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1050801500)
 
 Bankaca kullandırılan çeşitli nakdi kredilerin süresinde ödenmemesi üzerine, Kadıköy ...Noterliğinin 07.10.2016 tarih ve ... yevmiye numaralı ihtarı ile hesap kat edilerek 05.10.2016 tarihi itibariyle oluşan 2.720.008,20 TL borcun yirmi dört saat içerisinde ödenmesi ihtar edilmiş; davalı kefile kat ihtarı 11.10.2016 tarihinde tebliğ edilmiştir. Borçlu, kefalet limiti ile sorumlu olmak üzere kefil temerrütünün sonuçlarından da sorumludur. Kat ihtarının tebliğinden itibaren verilen süre de dikkate alındığında 13.10.2016 tarihinden itibaren temerrüt faizinden kefilin sorumlu olduğu anlaşılmaktadır. Taraflar arasında düzenlenen genel kredi sözleşmesinde banka kayıtlarının delil olduğu kabul edilmiş ayrıca temerrüt faizinin hangi oranda uygulanacağı belirlenmiştir.Banka kayıtları üzerinde inceleme yapılmak üzere düzenlenen 30.01.2020 tarihli bilirkişi raporunda; bankaca kullandırılan kredinin ödenmemesi üzerine, kefilin temerrüt tarihi olan 13.10.2016 tarihinde itibaren sözleşmenin 11.maddesine göre, bankaca uygulanan en yüksek kredi faiz oranının %50 ilavesi ile bulunacak % 36,36 faiz oranına göre, yapılan hesaplama ile nakdi kredilerin hesaplandığı anlaşılmıştır.
 Sözleşmenin 9.21.maddesi gereğince, verilen çeklerin karşılıksız kalması halinde bedelinin depo ettirileceği belirlenmiştir. Sözleşmenin kefillerin sorumluluğu başlıklı 10.9. maddesinin 1.fıkrasında kefillerin de sorumlu olduğu belirtilmiş ancak, kefilin herhangi bir istinafı bulunmaması nedeniyle bu husus değerlendirilmemiştir. İstinaf başvurusunda talepte bağlılık kuralının aşıldığı ileri sürülmüştür. Bu nedenle takip talebindeki miktarlar ile dava dilekçesindeki talep ve hükümdeki talebin değerlendirilmesi gerekmektedir. İstanbul ...İcra Müdürlüğünün ... Esas sayılı dosyasının incelenmesinde; davacı tarafından nakit alacak olarak spot kredi işletme kredisinden ve borçlu cari hesap kredisinden kaynaklanan 2.326.553,07 TL asıl alacak, 28.646,78 TL işlemiş faiz, 1.432,33 TL gider vergisi, 897,09 TL ihtarname masrafı olmak üzere 2.357.529,27 TL talep edilmiştir.
@@ -59,6 +65,8 @@ HÜKÜM: Yukarıda açıklanan gerekçelerle; HMK'nın 33,355 ve 353/1.b.2 madde
 
 ## Ankara BAM 21. HD 2024/951 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1070350400)
+
 Davalı vekili cevap dilekçesinde özetle; asıl borçlu temerrüde düşmediğinden kefillerin temerrüdünden bahsedilemeyeceğini, Ankara 26. İcra Müdürlüğünün 2018/15252 esas sayılı takibin davalılar yanında ayrıca ...
 
 …
@@ -67,6 +75,8 @@ Ltd.Şti ve ... yönünden hesap kat tarihi ile temerrüt tarihi arasında işle
 İcra Müdürlüğünün 2018/15252 esas sayılı takibe davalı itirazının 1.079.822,00 TL asıl alacak, 16.134,79 TL işlemiş temerrüt faizi, 806,74 TL BSMV, 1.301,28 TL ihtarname gideri, 23.003,48 TL kat öncesi işlemiş faiz, 1.150,17 TL kat öncesi işlemiş BSMV olmak üzere toplam 1.122.218,46 TL üzerinden iptali ile takip tarihinden itibaren asıl alacağa %37,60 oranında temerrüt faizi ve bu faizin %5 gider vergisi uygulanmak suretiyle ve yine diğer davalılar hakkında aşağıdaki alacak hükmü nedeniyle tahsilde tekerrür olmamak üzere takibin devamına, davacının fazlaya ilişkin nakit alacak yönünden itirazın iptali talebi ile gayrinakit alacağın depo edilmesi talebinin reddine, %20 icra inkar tazminatı olan 224.443,69 TL'nin davalı ... ... ... Yapı Malzemeleri İmalat Sanayi Bilişim Hizmetleri İthalat İhracat ve Ticaret Limited Şirketi'den alınarak davacıya ödenmesine, koşulları oluşmadığından davalı ... ... ...
 
 ## Sakarya BAM 7. HD 2024/914 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031957200)
 
 İlk derece mahkemesince yapılan yargılama ve tüm dosya kapsamı birlikte değerlendirildiğinde; " ... 1-Davanın KABULÜNE, toplam 4.424.312,24.-TL alacağın, daha önce masaya kayıt ve kabul edilen alacağa ek olarak, müflis Eksen Makina Sanayi ve Ticaret Anonim Şirketi'nin Gebze İcra Müdürlüğü'nün 2021/7 sayılı iflas masasına KAYIT VE KABULÜNE ...
 
@@ -77,6 +87,8 @@ Bu hükümlere göre tebliğ şerhi incelendiğinde, şerhin anılan hükümlere
 Bu durumda ilk derece mahkemesince yapılması gereken iş; Gebze 8. Noterliği'nden hesap kat ihtarlarının tebligat parçalarının istenmesi, tebligat parçalarındaki tebliğ şerhlerinin Tebligat Kanunu ile Tebligat Kanununun Uygulanmasına Dair Yönetmeliğin 21. maddesine uygun olup olmadığının belirlenerek davalı borçlunun takip öncesi temerrütünün oluşup oluşmadığının belirlenmesi, temerrüt oluşmadığı belirlenir ise davacı alacağının yeniden hesaplanması için bilirkişiden ek rapor alınması ve oluşacak sonuca göre bir karar verilmesi olmalıdır.
 
 ## Adana BAM 9. HD 2024/853 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037536100)
 
 Davacı vekili, müvekkili banka ile davalı ... Yapılar Proje İnş. İml.
 
@@ -100,6 +112,8 @@ Maddesinde yer alan düzenlemenin ise, faiz oranının kararlaştırılmış olm
 
 ## İstanbul BAM 12. HD 2024/851 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1038048300)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacı vekilinin aynı gerekçelerle ihtiyati haciz talep etmiş ve uzman görüşü sunmuş ise de; bu uzman görüşünün istinaf aşamasında da dosyada bulunduğu ve İstanbul BAM 12. Hukuk Dairesince yaklaşık ispat için yeterli görülmediği, buna göre İstanbul BAM 12.
 
 …
@@ -113,6 +127,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: İhtiyati haciz talep eden davacı vek
 
 ## İstanbul BAM 12. HD 2024/840 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1041328400)
+
 …
 
 : Dava,genel kredi sözleşmesinden doğan alacağın tahsili için yapılan icra takibine vaki itirazın iptaline ilişkindir. Davalı alacaklı banka tarafından icra takibinde ,ticari kredi ve kredi kartı alacağı ayrıştırılmadan 85.173,65 -TL asıl alacak olmak üzere 227,61 -TL ihtarname gideri , 606- TL ihtiyati haciz vekalet ücreti ,121-TL ihtiyati haciz masrafı, 10.080,83- TL takipten evvel işlemiş faiz, 504,04- TL BSMV olmak üzere toplam 96.713,13TLnin tahsili için 31.10.2019 tarihinde icra takibi başlatılmıştır. İcra dosyasında mevcut ihtiyati haciz kararında 606- TL vekalet ücreti ile 117,50- TL yargı giderine hükmedilmiştir. İhtiyati haciz kararı her iki davalının sorumlu olduğu borç miktarı 36.500,71 -TL için verildiğinden her iki borçlu bakımından hesaba katılması gerekmektedir. Davalı alacaklı banka ; 19.9.2019 tarih ... yevmiye nolu ihtarname ile her iki borçluya ihtarname keşide ederek 6090 -TL 3 adet çek tazmin bedeli 27.028,18 -TL rotatif krediden olmak üzere 36.500,71- TL alacak talebinde bulunmuş,hesap kat ihtarı asıl borçluya sözleşmedeki adresine gönderilmiş ise de ;20.9.2019 tarihinde yapılamadığından iade edilmiştir.
@@ -123,6 +139,8 @@ Davacı vekilinin yargı gideri bakımından istinafı konusuz kalmış ise de; 
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun kabulüne, İstanbul 14. Asliye Ticaret Mahkemesi'nin 2020/100 Esas - 2021/553 Karar sayılı 21/06/2021 tarihli kararının, HMK.'nın 353(1)a-6 gereği KALDIRILMASINA; "Dava yeniden görülmek üzere dosyanın kararı veren mahkemeye gönderilmesine …
 
 ## Erzurum BAM 3. HD 2024/835 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024603700)
 
 Davalılar vekili cevap dilekçesinde özetle; müvekkillerinin en başta akdedilen Genel Kredi Sözleşmesine sadece imzalarını attıklarını, iradeleri 30.000,00-TL - 35.000,00-TL tutarında çıkması düşünülen krediye kefil olmak olduğunu, ancak kredi çıkmadığını ve kefilliklerinin son bulduğunu, sonraki ayda ise 35.000,00-TL civarında bir kredi çıktığını, bu kredinin de ödenerek kapatıldığını, dolayısıyla müvekkilinin hiç bir şekilde davacı bankaya borcu olmadığını, davanın reddi ile takibin iptalini, alacağın % 20'sinden aşağı olmamak üzere kötüniyet tazminatı ödenmesine karar verilmesini talep etmiştir.
 
@@ -147,6 +165,8 @@ Dosya kapsamı itibariyle, davacı banka ile dava dışı asıl borçlu ... Hafr
 
 ## İzmir BAM 11. HD 2024/834 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1019502800)
+
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ : Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, davacı banka ile dava dışı borçlu ... arasında genel kredi sözleşmesi ile krediler kullandırıldığı, davalı ...'ın 200.000,00-TL tutarlı kefalet sözleşmesi imzaladığı, kredi borcunun ödenmemesi üzerine hesap kat edilerek davalı ve dava dışı borçlu ...' karşı alacağın tahsili amacıyla 360.830,54-TL asıl alacak, 6.341,89-TL faiz, 317,09-TL BSMV olmak üzere toplam 367.489,52-TL bedel ile takip başlatıldığı, davalının kefalet limitinin 200.000,00 TL ile sınırlı olduğu belirtilerek; davacının davasının kısmen kabulüne fazlaya ilişkin talebin reddine, icra inkar tazminatı talebinin yasal koşulları oluşmadığından reddine, karar verilmiştir.
 
 …
@@ -168,6 +188,8 @@ HD'nin 02.11.2022 tarih ve 2021/3428 E. - 2022/7729 K. )
 İzmir 6.Asliye Ticaret Mahkemesince verilen 28.02.2022 tarih 2020/15 Esas 2022/181 Karar sayılı kararının KALDIRILMASINA …
 
 ## İzmir BAM 11. HD 2024/824 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018295200)
 
 Dava, genel kredi sözleşmesinden kaynaklanan alacağın davalı kefilden tahsili amacıyla başlatılan icra takibine itirazın iptali ve icra inkar tazminatı istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın kısmen kabulüne karar verilmiştir.
 

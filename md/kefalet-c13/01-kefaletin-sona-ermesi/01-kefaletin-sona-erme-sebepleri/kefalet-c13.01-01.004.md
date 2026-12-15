@@ -46,6 +46,8 @@ Davacı tarafın istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince E
 
 ## Diyarbakır BAM 6. HD 2026/517 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1202689300)
+
 Davacı vekili; müvekkili Banka ile dava dışı asıl borçlu ... arasında imzalanan Temel Bankacılık Hizmet Sözleşmesi (TBHS) ve Genel Kredi Sözleşmesine (GKS) istinaden, müvekkili bankaca kredi açılarak kullandırıldığını, davalı ...'nun ise kredi sözleşmesine istinaden müşterek borçlu müteselsil kefil sıfatıyla kefalet sözleşmesi imzaladığını, borçlular tarafından kredi borcunun ödenmemesi sebebi ile 08/04/2022 tarihinde Diyarbakır İcra Müdürlüğü'nün ...E. sayılı dosyasında esas takibe geçildiğini, ilgili takip dosyasından gönderilen ödeme emrine konu alacağa, faize, faiz oranına ve diğer tüm fer'ilerine davalı tarafından haksız olarak itiraz edildiğini, işbu itiraz taraflarına 11/06/2023 tarihinde tebliğ edilmiş olup, Diyarbakır Arabuluculuk Bürosunun ... arabuluculuk dosya numarası üzerinden yapılan görüşmelerin 17/07/2023 tarihinde anlaşamama ile sonuçlandığını, davalı borçlunun takipteki borca, faize, faiz oranına ve diğer tüm fer'ilerine yönelik itirazlarını hukuki dayanaktan yoksun olduğunu, borçlu davalının kefalet limiti 50.000,00 TL olup icra takip dosyasında, takip talebinde ve ödeme emrinde ...'nun kefaletinin 50.000,00 TL olduğu ve ...'nun açılan takipten 50.000,00 TL ile
 sorumlu olduğunun açıkça belirtildiğini, Diyarbakır İcra Müdürlüğü'nün ...E. sayılı takip dosyasının dava dışı iki borçlusu daha olup birinin asıl borçlu ... diğerinin ise ... olduğunu, ...'ın borca itirazı olmayıp icra takibinin ... yönünden derdest olduğunu, diğer kefil dava dışı borçlu ...'ın ise Diyarbakır İcra Müdürlüğü'nün ...E. sayılı dosya ile tahsilde tekerrür olmamak kaydı ile 25/05/2022 tarihinde başlatmış oldukları Diyarbakır İcra Müdürlüğünün 2022/57531 E. sayılı icra takip dosyasına ödeme yaptığını, dolayısı ile ...'ın borçtan sorumluluğunun sona erdiğini, ancak işbu davaya konu davalı ...'nun kefaleti gereği müvekkili bankaya herhangi bir ödeme yapmadığını, davalının ödeme yapmadığı gibi açılmış olan takibe de itiraz etttiğini, Kefalet Sözleşmesinin 3.7. maddesi gereğince her kefilin borçtan ayrı ayrı sorumlu olduğunu, bu sebeple ...'nun takibe itirazı haksız olup 50.000,00 TL yönünden itirazın iptaline karar verilmesi gerektiğini beyan ederek; itirazın iptali ile, takip tarihi itibariyle 50.000,00 TL alacak üzerinden takibin devamına, davalının %20’den aşağı olmamak üzere icra inkâr tazminatına mahkûm edilmesine karar verilmesini talep etmiştir.
 
@@ -66,6 +68,8 @@ Kanun gereğince sona ermenin düzenlendiği 6098 sayılı TBK'nun 598. maddesin
 1-) Davacı vekilinin istinaf isteminin KABULÜNE, İlk Derece Mahkemesinin yukarıda anılan kararının davacı tarafın istinafına atfen ve Dairemizce kamu düzeni ilkesi gözetilerek re’sen 6100 sayılı HMK'nın 353(1)-a-4 ve 355. maddeleri uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2026/402 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1205829100)
 
 Davacı dava dilekçesinde özetle; Bankanın Topraklık/ANKARA Şubesi tarafından dava dışı asıl borçlu ... Medikal Ürünler San. Tic.
 
@@ -92,6 +96,8 @@ Tarafların istinaf başvurularının HMK'nın 353/(1)-b.1 maddesi gereğince ay
 
 ## İstanbul BAM 44. HD 2026/397 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1197808700)
+
 ATM 2013/324 E.) dosyasının incelenmesinde, davacı ... Şirketinin davalı ... aleyhine itirazın iptali davasını açtığı, davanın konusunun finansal kiralama kanunu çerçevesinde Beşiktaş ... Noterliğinde 03.02.2006 tarih ve ... yevmiye numaralı finansal kiralama sözleşmesi çerçevesinde ödenmeyen kira borçları nedeniyle alacağın tahsili amacıyla İstanbul 24. İcra Müdürlüğünün ... sayılı dosyası üzerinden başlatılan icra takibine itirazın iptali istemine ilişkin olduğu, 12.01.2017 tarihinde açılmamış sayılmasına karar verildiği, kararın 06.03.2017 tarihinde kesinleştiği, huzurdaki davanın temlik alan davacı tarafından 23/08/2021 tarihinde alacak istemli açılmakla derdestlik durumunun söz konusu olmadığı anlaşılmıştır. Dosyanın tetkikinde; dava dışı ... A.Ş. ile dava dışı ... arasında Beşiktaş ...
 Noterliğinin 28.12.2007 tarihli finansal kiralama sözleşmesinin akdedildiği, davalı ...'ın ise işbu sözleşmeyi müteselsil kefil sıfatı ile imzaladığı görülmüş olup 6098 sayılı Türk Borçlar Kanunu'nun (TBK) 598/3. maddesi gereğince, gerçek kişi tarafından verilmiş olan her türlü kefaletin, buna ilişkin sözleşmenin kurulmasından başlayarak on yılın geçmesiyle kendiliğinden ortadan kalkacağı düzenlenmiştir. On yıllık süre ise hak düşürücü süre niteliğindedir. Türk Borçlar Kanununun Yürürlüğü ve Uygulama Şekli Hakkında Kanun'un 1. maddesi gereğince, Türk Borçlar Kanununun yürürlüğe girdiği tarihten önceki fiil ve işlemlere, bunların hukuken bağlayıcı olup olmadıklarına ve sonuçlarına, bu fiil ve işlemler hangi kanun yürürlükte iken gerçekleşmişse, kural olarak o kanun hükümleri uygulanır. Ancak, Türk Borçlar Kanununun yürürlüğe girmesinden sonra bu fiil ve işlemlere ilişkin olarak gerçekleşecek temerrüt, sona erme ve tasfiye, Türk Borçlar Kanunu hükümlerine tâbidir. Dolayısıyla on yıllık kefalet süresinin yukarıda yer verilen sözleşme tarihine göre 28.12.2017 tarihinde dolduğu anlaşılmıştır.
 Nitekim HMK'nın 142. maddesi gereğince ön inceleme duruşması tamamlandıktan sonra hâkimin, tahkikata başlamadan önce hak düşürücü süreleri inceleyerek karara bağlaması gerekmekte olup hak düşürücü sürelerin mahkemece resen nazara alınması gerekmektedir.
@@ -106,6 +112,8 @@ Nitekim HMK'nın 142. maddesi gereğince ön inceleme duruşması tamamlandıkta
 
 ## İstanbul BAM 13. HD 2026/324 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1194368900)
+
 Davalı vekili cevap dilekçesinde özetle; Davacının işbu davayı yetkisiz mahkemede açtığını, müvekkilinin yerleşim yerinin Mudanya ilçesi olduğunu, bu davada yetkili mahkemenin Bursa Ticaret Mahkemeleri olduğunu, davalı müvekkili tarafından 21/03/2022 tarihinde borca itiraz edildiğini, itirazın iptali davası, itiraz tarihinden itibaren 1 yıl içerisinde açılabileceğini, bu nedenle davacının (itiraz tarihinden 1,5 yıl sonra) 09.10.2023 tarihinde açtığını, itirazın iptali davası süresinde olmadığını, bu nedenle davanın süre yönünden usulden reddine, davacı tarafın icra takibinin haksız, usul ve yasa hükümlerine aykırı olması ve açıkça kötü niyet taşıması nedeniyle davalı müvekkili lehine % 20'den aşağı olmamak üzere icra kötü niyet tazminatına hükmedilmesini, bu nedenlerle, davacı tarafın haksız, usul ve yasa hükümlerine aykırı davasının reddine karar verilmesini talep etmiştir.
 
 …
@@ -118,6 +126,8 @@ Aynı Kanunun 5/2 bendine göre Türk Borçlar Kanunu ile hak düşürücü sür
 
 ## İstanbul BAM 45. HD 2026/279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195252200)
+
 İyileşmeden söz edilebilmesi açısından bilançosal bir iyileşme yeterli olmayıp, yapısal (gerçek) bir iyileşmenin varlığı aranmalıdır. Bu sebeple konkordato talebi, sadece zaman kazanmaya yönelik bir talep olmayıp sürekli ve kalıcı bir iyileşme olasılığını konkordato projesi yardımıyla inanılır kılmalıdır. Bu nedenle ön proje sadece dilek ve temenniler içeren soyut bir belge olarak anlaşılmamalı, mahkeme tarafından kesin mühlet verilebilmesi için ön projenin nasıl başarılı olacağı açıklanmalıdır. (Selçuk Öztek / Ali Cem Budak, Müjgan Tunç Yücel, Serdar Kale, Bilgehan Yeşilova, Yeni konkordato Hukuku, 2. Baskı, Ankara 2019 s. 187) Tüzel kişi ve kefillerinin konkordato taleplerini aynı dilekçede birleştirilmesi mümkün olmakla birlikte, konkordatonun tasdiki için gerekli koşulların her bir borçlunun şahsında gerçekleşmesi gerekmektedir. (Yargıtay 19 HD'nin 2006/7121 E. 2006/10981 K. sayılı kararı). Yargıtay 6. Hukuk Dairesinin 12/03/2025 tarihli 2024/3717 E., 2025/1008 K. sayılı kararı;
 "...Somut olayda talep edenin, konkordato projesinin konkordato talep eden şirketin ön projesi ile birlikte değerlendirilmesi gerektiği, talebin vade konkordatosu olduğu, talepte bulunan şirketin borçlarının ödenmesi ile birlikte kendi kefaletlerinin ve ipoteklerinin de sona ereceği, bu sayede konkordato talep eden ortak olarak mal varlığının bütünlüğü korunarak faaliyetine devam etmesinin sağlanacağı belirtilmiştir. Dosyanın tetkikinden, talep eden gerçek kişinin projesinin mali dayanağının hissedarı olduğu şirketin borcunu ödemesine, şirketin konkordato projesinin başarılı olmasına bağlandığı, konkordato ilan eden şirketin projesi uygulanırsa gerçek kişi talep edenin de borcu ödeyebileceğinin tespit edildiği anlaşılmaktadır. Konkordato talep eden projesini sunarken konkordatoya tabi olan borçları için ayrı bir kaynak, mal varlığı ve özgün proje sunamamıştır. Bu durumda ilk derece ve bölge adliye mahkemesinin kararında isabetsizlik görülmemiştir..."şeklinde karar verilmiştir.Konkordato talep edenin dilekçeleri ve projeleri, geçici komiser heyeti raporları, dosya kapsamında yer alan tüm kayıt ve belgeler incelenmiş olup konkordato talep eden ...'un; konkordato talep eden ...
 
@@ -129,6 +139,8 @@ A.Ş.'nin %1 hissedarı aynı zamanda bu şirketin banka borçlarına kefil oldu
 Konkordato talep eden...vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2026/192 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192383900)
 
 Mahkemece; "...Somut olayda, Mahkememizce 2024/981 Esas sayılı konkordato dava dosyasında ... ... dışındaki davacılara 1 yıllık kesin mühlet kararı verildiği, bu şahıslar yönünden tefrik edilerek taleplerinin reddine karar verilmiştir. ... ...'a ait menkul satışı ile konkordato projesinin başarıya ulaşması için borçlu sermaye artılı taahhüdünü yerine getirmesinde destek olacağı altın hesabı üzerinde herhangi bir bloke olup olmadığının anlaşılamadığı şahsın kendisine ait altın satışı ile hali hazırda şirketlere kaynak aktarabileceği konkordato projelerine katkı sağlayabileceği, gerçek kişi ile asıl borçlunun birlikte konkordato talep etmesinin caiz görüldüğü hallere ait özellikleri taşımadığı için ... ... yönünden mühletin devamı kararı verilmesinin uygun olmayacağı..." gerekçesiyle konkordato talebinin reddine karar verilmiştir.
 
@@ -158,6 +170,8 @@ Açıklanan nedenlerle; ilk derece mahkemesi kararı usul ve yasaya uygun bulund
 
 ## İstanbul BAM 12. HD 2025/2071 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186720900)
+
 TBK'nın 598/3. Maddesi ''Bir gerçek kişi tarafından verilmiş olan her türlü kefalet, buna ilişkin sözleşmenin kurulmasından başlayarak 10 yılın geçmesiyle kendiliğinden ortadan kalkar.'' 598/4. Maddesinde ise ''Kefalet 10 yıldan fazla bir süre için verilmiş olsa bile uzatılmış veya yeni bir kefalet verilmiş olmadıkça kefil, ancak 10 yıllık süre doluncaya kadar takip edilebilir.'' şeklinde hükmünü haizdir.6101 sayılı kanunun 1. maddesinin son cümlesinde ''.......TBK'nın yürürlüğe girmesinden sonra bu fiili ve işlemlere ilişkin olarak gerçekleşecek temerrüt, sona erme ve tasfiye TBK hükümlerine tabidir.'' denilmiştir. Aynı yasanın 5/2. maddesinde ''TBK ile hak düşürücü süre veya özel bir zamanaşımı süresi ilk defa öngörülmüş olup da başlangıç tarihi itibariyle bu süre dolmuş ise, hak sahipleri TBK'nın yürürlüğe girdiği tarihten başlayarak bir yıllık ek süreden yararlanırlar. Ancak bu ek süre, TBK'da öngörülen süreden daha uzun olamaz.'' şeklinde, 6. maddesinde ise ''Bu kanunun 5. maddesi uygun düştüğü ölçüde TBK'da öngörülen diğer süreler hakkında da uygulanır.'' şeklinde düzenleme yapılmıştır. Eldeki davada;
 25/06/2013 tarihinde icra takibi başlatılmış olup TBK nın yürürlüğe girdiği 1.7.2012 tarihi itibariyle kefalet için öngörülen 10 yıllık sürenin dolmuş olduğu, ancak bir yıllık ek süre dolmadan (01.07.2013 tarihinden evvel) icra takibi başlatıldığı hak düşürücü sürenin dolmadığı; alacağın zamanaşımına uğrayıp uğramadığı, fon alacağı sayılıp sayılmayacağı yargılama sonunda belirleneceği genel kredi sözleşmeleri ve kat ihtarlarına dayalı alacak bakımından yaklaşık ispatın sağlandığı anlaşılmakla itirazın reddine ilişkin ara kararda isabetsizlik görülmemiş; ihtiyati haciz kararına itiraz eden davalılar vekilinin istinaf başvurusunun esastan reddine karar verilmiştir.
 
@@ -166,6 +180,8 @@ TBK'nın 598/3. Maddesi ''Bir gerçek kişi tarafından verilmiş olan her türl
 İhtiyati haciz kararına itiraz eden davalılar vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/1991 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1187941000)
 
 Davalı asile usulüne uygun olarak dava dilekçesi ve tensip tutanağının tebliğ edildiği, ancak süresinde herhangi bir cevap dilekçesi sunmadığı anlaşılmıştır.
 

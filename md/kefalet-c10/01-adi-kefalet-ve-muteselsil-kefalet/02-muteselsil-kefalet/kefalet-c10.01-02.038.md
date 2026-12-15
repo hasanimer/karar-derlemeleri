@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 17. HD 2022/386 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747475700)
+
 A.Ş ticari kredilere uygulanan yıllık faiz oranını artırırsa, kiralayanın ödeme planındaki kira bedellerini faize orantılı olarak artırabileceği, bu takdirde kiralayanın ...
 A.Ş ‘nin yeni ticari faiz oranının ne olduğunu ve buna göre düzenlenen yeni kira borçlarını ödeyeceğini kabul ve taahhüt ettiğinin belirtildiği, 16. maddede, kira bedellerini ödemede temerrüt düzenlendiği, düzenlemede, kiracının ödeme planında belirtilen vadelerden herhangi birine uymadığı takdirde mütemerrit olacağı, temerrüt nedeniyle kiralayanca fesh edilmesi halinde de ödeme planında belirtilen tüm kira bedellerini nakten ve defaten ödemeyi kabul ve taahhüt ettiğine yer verildiği, 17. maddede, kiracının mütemerrit olması halinde vade tarihinden ödeme tarihine kadar TL işlemlerde ... tarafından 3 aylık TL mevduata uygulanan faizin 2,5 katı oranında döviz işlemlerinde yıllık %30 oranında temerrüt faizi ödemeyi kabul ve taahhüt edeceği, temerrüt faizinin yukarıda hesaplanacak fiili ödeme tarihindeki T.C Merkez Bankası’nın döviz satış kuru üzerinden Türk Lirasına çevrilip oluşacak miktara binde ikibuçuk eklenerek ödeneceğinin belirtildiği, 19. maddede kiracının malı özenle kullanma ve korumasına yer verildiği, 3.9. bendin 21. maddesinde, kiracının iş bu sözleşmenin imzalanmasından sonra kiralananın her türlü hasar ve ziyanından sorumlu olduğunu, zararları tazmin etmeyi beyan ve
 kabul ettiğine, sözleşmenin sona ermesi ve feshi ile ilgili hükümlere 6. maddede yer verildiği, 6.2. maddede kiralayanın feshi kullanması durumlarına yer verildiği, a) bendinde, kiracının kiralama bedellerini ödeme planına göre ödemede temerrüde düşmesi, 23.maddesine uygun olarak verdiği sürede de borçlarını ödememesi, b) bendinde, kiracının ölümü, fiil ehliyetini kaybetmesi, tüzel kişiliğin son bulması, hakkında tasfiye kararının alınması, konkordatoya başvurması, iflası, kendi iflasını istemesi, hakkında icra takibi yapılması, başka bir şirketle birleşmesi veya malvarlığını devretmesine vb hususlara yer verildiği, 42. bentte, sözleşmenin ilgili maddelerinde belirtilen sebeplerle sona ermesi veya kiralayanın sözleşmeyi ilgili maddelerde belirtilen sebeplerle fesih etmesi hallerinde kiracının, kiralananı sözleşmenin sona ermesini veya fesih edilmesini takip eden 3 gün içerisinde kiralayana iade veya teslim etmek zorunda olduğu, kiralananın iadesi sırasındaki sökme, nakliye, nakliye sigortası, işçi, yükleme ve benzeri her türlü masraf ve sorumlulukların kiracıya ait olduğunun belirtildiği, 7.1. maddesinde, müteselsil kefillerin sorumluluğunun düzenlendiği, maddede, sözleşmeyi
@@ -32,6 +34,8 @@ müşterek borçlu ve müteselsil kefil sıfatı ile imzalamış olan gerçek ve
 324.473,54 TL tutarında kayıt kabule konu olacağı, ... firmasının, ... ve ... firmasının kefili olduğu, kefaletten kaynaklı asıl borçluların hesaplanan borcunun kefalet miktarı ile sınırlı olarak 1.093.626,39 TL tutarında kayıt kabule konu olacağı belirtilmiştir. Davacı vekili bilirkişi raporuna itiraz ederek, ara kararda, taraflara ait ticari defterler üzerinde bilirkişi incelemesi yaptırılmasına karar verilmesine rağmen müvekkili şirketin defterlerin incelenmediğini, raporda yer verilmediğini, müflis şirketlerin kefil olduğu ... A.Ş ‘nin defterleri incelenmediği için bu şirkete kefalet nedeniyle oluşan alacak kalemlerinin hesaplanmadığını, müflis şirketlerin eksik defterleri üzerinde inceleme yapıldığını, yapılan inceleme ile doğru sonuçlara varılamadığını iddia ederek, müvekkili şirket defterlerinin de incelenerek ek rapor düzenlenmesini talep etmiştir. Davalı iflas idare vekili, bilirkişi raporundaki hesaplamanın karışıklığı ve anlam kargaşası nedeniyle hükme esas alınacak nitelikte olmadığını iddia ederek, ek rapor alınmasını veya bu taleplerinin kabul edilmemesi halinde davanın reddine karar verilmesini istemiştir. 30.10.2017 havale tarihli ek bilirkişi heyet raporunda …
 
 ## Gaziantep BAM 11. HD 2022/383 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/743346400)
 
 Mahkemece, talebin teminatsız olarak kabulü ile; İİK'nun 257. ve devamı maddeleri gereğince, borçlunun/borçluların gerek elindeki gerekse üçüncü şahıslardaki taşınır ve taşınmaz malları ile hak ve alacaklarının, miktarı yazılı alacağa yetecek kadar kısımlarının ihtiyaten haczine karar verilmiştir.
 
@@ -69,6 +73,8 @@ Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince 
 
 ## İzmir BAM 17. HD 2022/318 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/733637500)
+
 Davacı vekili dava dilekçesinde özetle; müvekkili şirket ile davalılardan ... arasında imzalanan ...'in müşterek borçlu müteselsil kefil sıfatı ile imzaladığı 05/02/2009 başlangıç tarihli Taahhütlü Satışlar Sözleşmesi yapıldığını, bu sözleşmenin işletmecinin yükümlülükleri başlıklı genel hükümler 1.maddesinin g bendinde işletmecinin sözleşme süresince toplam 7.500 koli (90.000 adet) ED 300 ml. ayran miktarında ürünü ...'dan almayı taahhüt ettiğini, işletmecinin bu hedefini gerçekleştiremediği takdirde ...'ın taahhüdün gerçekleşmeyen ürün miktarının iki katı kadar daha ürün satıncaya kadar sözleşmenin süresini uzatabileceği gibi dilerse gerçekleşmeyen miktarın taahhüt edilen miktara oranının özel hükümlerin 1.maddesinde bahsi geçen meblağ ile çarpımı sonucu bulunacak tutarın iki katının nakden ve defaten işletmeciden talep edilebileceği hükmü yer aldığını, sözleşmenin 1.maddesinde ...'ın işletmeciye satış noktasında ... ürünlerinin etkin bir şekilde satışını sağlamak amacıyla yapacağı her türlü pazarlama faaliyetlerine katkıda bulunmak için 18.250,00.TL ödeme yaptığını, aynı maddenin devamında bu menfaatin gerçekleşmemesi, işletmecinin sözleşmedeki yükümlülüklerinden herhangi birini
 ihlal etmesi veya herhangi bir sebeple sözleşmenin belirlenme süresinden önce sona ermesi halinde işletmecinin ilk talebi üzerine derhal ve hiçbir kayıt şart ve itiraz ileri sürülmeksizin iade edileceği ve 36.500,00.TL cezai şartı ödeyeceği hükmünün yer aldığını, müvekkili şirketin tüm yükümlülüklerini yerine getirmiş olmasına rağmen davalının sözleşme süresi içinde ve devamında almayı taahhüt ettiği malın tamamını almadığını ve sözleşmeye aykırı davrandığını, en son ürün alımının 28/06/2016 tarihinde olup bu tarihten sonra herhangi bir ürün alımı olmadığını, davalıların sözleşmeden doğan yükümlülüklerini yerine getirmediğini, müvekkili şirketin sözleşmede ön görülen 36.500,00.TL cezai şartın tamamını talep hakkına sahip olmasına rağmen bu yola başvurmayarak borçlunun alması gereken ürün miktarından ne kadarını aldığına ilişkin bir oranlama yaparak ürün alımı yapılmadığı miktar oranında cezai şarttan indirim yaptığını, borçlular aleyhine ikame edilen söz konusu icra takibi takip çıkış miktarının da bu şekilde belirlendiğini, davalılar aleyhine İzmir 8 İcra Müdürlüğünün 2016/14224 Esas sayılı dosyasında yapılan icra takibinin 21.687,62.TL üzerinden yapıldığını, davalıların
 itirazlarının haksız ve yersiz olduğunu ileri sürerek davalıların itirazlarının iptaline, takibin devamına, % 20 den aşağı olmamak üzere icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
@@ -92,6 +98,8 @@ Somut uyuşmazlıkta, davalı şirketin taahhüt ettiği 90.000. Adet 300 ml ayr
 
 ## İzmir BAM 20. HD 2022/242 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737408100)
+
 Davalı vekili cevap dilekçesinde özetle; davayı kabul etmediklerini, müvekkili bankanın Saruhanlı Şubesi ile dava dışı ... arasında 14/03/2012 tarihlerinde Genel Kredi Sözleşmeleri imzalandığını ve davalılar ... ve ...'nün ise 14/03/2021 tarihli kefaletnameyle iş bu sözleşmeye müşterek borçlu müteselsil kefil olarak imza attıklarını, açılan davanın 1 yıllık hak düşürücü süre zarfında açılmadığını, zamanaşımı süresi geçtikten sonra açılan dava için zamanaşımı itirazında bulunduklarını, davanın reddine karar verilmesini talep ettiklerini, icra takibine konu bononun ifa amaçlı olarak verildiğini, dava dışı ... ile müvekkili banka arasında 14/03/2012 tarihinde ve devamında Genel Kredi Sözleşmeleri imzalandığını, kredi hesapları açıldığını ve kullandırıldığını, davacıların ise iş bu sözleşmelere 14/03/2012 tarihinde kefalet veren konumunda olduklarını, kredi borçlarının ödeme vasıtası olarak tahsilinde ve tahsil edildiği oranda, tahsilat bedeli kredi borcuna mahsup edilmek üzere ve ifa amaçlı olarak, takip konusu senedin müvekkili bankaya teslim edildiğini, dava dışı borçlunun imzalamış olduğu kredi sözleşmesinin koşullarına uymayarak kredi geri ödemelerini yapmaması üzerine kredi
 hesaplarının kat edildiğini, tahsilinde bedeli kredi borcuna mahsup edilmek üzere keşide ve teslim edilmiş olan senedin, vadesi geldiği halde ödenmediğinden tahsilde tekerrür olmamak kaydıyla İzmir 14.
 
@@ -114,6 +122,8 @@ Davacılar vekilinin İzmir 4. Asliye Ticaret Mahkemesi'nin 16/09/2021 tarihli 2
 
 ## İstanbul BAM 12. HD 2022/238 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731782700)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, ipotek sebebiyle İstanbul ...İcra Dairesinin ... esas sayılı dosyası ile ipoteğin paraya çevrilmesi yolu ile takip başlatıldığı, davacı bankanın icra takip tarihi itibariyle toplam 859.783,92- TL alacağının bulunduğunun hesaplandığı, davacı bankanın takipten önce ve sonra bir kısım tahsilatlar yaptığı, itirazın iptali davasının da 741.291,21 TL nakit ve 9.390-TL gayrinakit alacak için açıldığı, taleple bağlı kalınarak nakit alacak yönünden 741.291,21 TL için itirazın iptali gerektiği (müteselsil kefiller bakımından), gayrinakit alacağın icra takibinden sonra davalılar tarafından ödendiği, bu kapsamda nakit alacak bakımından itirazın iptaline, gayrinakit alacak yönünden ise davanın reddine,asıl borçlu bakımından ipotek limiti olan 620.000-TL düşülerek davacı nakit alacağın 121.291,21-TL olduğu, davalı şirket için davanın taleple bağlı kalınarak kabulüne, gayrinakti krediler ile ilgili karar verilmesine yer olmadığına karar verilmiştir.
 
 …
@@ -124,6 +134,8 @@ Eldeki davada, genel kredi sözleşmeleri gereğince davalı asıl borçlu depo 
 HÜKÜM:Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun KABULÜNE; İstanbul 10. Asliye Ticaret Mahkemesi'nin 22/05/2019 Tarih 2017/373 Esas 2019/429 Karar sayılı kararın HMK.'nın 353(1)b-2 gereği KALDIRILMASINA; '' Davanın KISMEN KABULÜNE …
 
 ## İzmir BAM 20. HD 2022/218 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/736344700)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili şirketin, Karşıyaka Asliye Ticaret Mahkemesinin 08/10/2008 tarih, 2008/310 Esas ve 2008/313 Karar sayılı kararı ile iflasına karar verildiğini, tasfiye işlemlerinin Karşıyaka 1. İcra ve İflas Müdürlüğünün 2008/2 iflas sayılı dosyasında yürütüldüğünü, müvekkili şirketin, iflas tarihinden önce davalılar ile sözleşmeler imzaladığını, Muflis şirketin ortağı olan ...'nin şirketteki hisselerini ... ve ...'na sattığını, bu satış nedeniyle 05/12/2006 tarihli protokolün imzalandığını, fakat davalıların sözleşme gereklerini yerine getirmediğini, edimlerin yerine getirilmemesinden dolayı, taahhütte bulundukları bedellerin temini için İzmir 28.
 
@@ -149,6 +161,8 @@ Davacı vekilinin İzmir 5. Asliye Ticaret Mahkemesinin 04/10/2018 tarihli 2014/
 
 ## Sakarya BAM 7. HD 2022/202 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737297000)
+
 Davalı ... vekilinin sunmuş olduğu cevap dilekçesinde özetle; davalının ikamet adresinin Ankara olduğunu, davalıya karşı Kocaeli İcra Daireleri ve Mahkemeleri nezdinde huzurdaki davanın yöneltilmesinin mümkün olmadığını, Yetkili Mahkemenin Ankara Mahkemeleri olduğunu, davalıya yöneltilen davanın sırf bu nedenle tefrik edilerek usulden reddi gerektiğini, dava dilekçesinde bahsi geçen davalının müşterek müteselsil kefil sıfatıyla imzaladığı iddia edilen Genel Kredi Sözleşmesi davalı tarafından hiçbir surette imza edilmediğini, davalının yıllardır yurtdışında bulunduğunu, buna karşılık müvekkilinin ortağı olan diğer davalı ...'nin asıl kredi borçlusu Düzle İnşaat Mühendislik Turz. Tic.
 
 …
@@ -160,6 +174,8 @@ Davalı ... vekilinin sunmuş olduğu cevap dilekçesinde özetle; davalının i
 Asıl borçluya takip yapılmadan kefile takip yapılamayacağına dair kural adi kefalet için geçerli olup davalının sıfatı müşterek borçlu ve müteselsil kefil olmakla bu kural eldeki uyuşmazlıkta uygulanamayacaktır. 6098 sayılı TBK'nın 586. maddesine göre; alacaklı asıl borçluyu takip etmeden ve taşınmaz rehini paraya çevirmeden müteselsil kefili takip edebilir.
 
 ## Sakarya BAM 7. HD 2022/188 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/737215200)
 
 Davacı vekili dava dilekçesinde özetle; davacıların Eran Mühendislik Proje End. İnş. Tes.
 

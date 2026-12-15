@@ -42,6 +42,8 @@ Dava, yaralamalı trafik kazasından kaynaklanan geçici ve sürekli iş göreme
 
 ## İstanbul BAM 3. HD 2025/2773 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175825800)
+
 Davacı vekili dava dilekçesinde özetle; Celaliye Mah. Beylerbeyi Cad. No: ...
 
 …
@@ -50,6 +52,8 @@ Mahkemece iskan ve kiralama tarihi belge olarak kabul edilmiştir.Elektrik kulla
 Bilirkişi tarafından yönetmelikte açıkca belirtildiği üzere tüketimin yapıldığı kabul edilen dönemde ki birim fiyat esas alınması gerekirken güncel birim fiyatlarını esas alınması hatalıdır.Hükme esas alınan bilirkişi raporunda kullanım tarihleri , hesaplamalar ve dikkate alınan enerji birim fiyatı yukarıda ayrıntılı açıkladığımız üzere hatalıdır. Keşif yapılarak yeniden rapor alınması gerekmektedir. Tüm bunların yanında kesilen ceza hakkın kötüye kullanılması niteliğinde olduğundan kanuna aykırıdır. Dava açıldıktan sonra soruşturma tehdidi altına ödenmek zorunda kalınan 177.892,89TL için davamız istirdat davasına dönmüş olup öncelikle bu bedelin tarafımıza iadesine karar verilmesi gerekmektedir.
 
 ## İstanbul BAM 13. HD 2025/2128 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1186810400)
 
 Davalı vekili cevap dilekçesinde özetle; Müvekkili ile arasında otobil müşteri sözleşmesi bulunduğunu, ... plakalı aracına 08.08.2018 günü yakıt aldıktan sonra bir süre gittiğini, daha sonra aracın arızalandığını, serviste araca motorin yerine benzin konulması sebebiyle arızanın yaşandığının söylendiğini, istasyondaki motorin deposuna dava dışı ... ...-... Turizm Yatırımları A.Ş. tarafından benzin boşaltılmış olduğunu öğrendiğini, bu nedenle tüm motor ve bağlı aksamların hasar gördüğünü, zararının ne ...
 
@@ -65,6 +69,8 @@ vekilinin rapora karşı itirazları karşılanmaksızın hüküm tesis edildiğ
 …
 
 ## İstanbul BAM 13. HD 2025/2017 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184292900)
 
 Davalı vekili cevap dilekçesinde özetle; Müvekkili ... İşletmeleri A.
 
@@ -82,6 +88,8 @@ Davacının istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gere
 
 ## İstanbul BAM 13. HD 2025/1694 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175153400)
+
 Davacı vekili dava dilekçesinde özetle; Davalının bakiye fatura borcunu ödememesi üzerine, alacağın tahsili için hakkında icra takibi yapılmış olduğunu, davalı borçlunun faturaya ve mal teslimine itiraz etmediğini ancak davacıya ödemiş olduğu 5.700 TL haricinde 7.500 TL daha ödeme yaptığını, ayrıca 4.264,00 TL kaşlığında kompresör makinesi vererek bakiye borcunu ödediğinden bahisle itirazda bulunduğunu, ancak davalı tarafın itiraz dilekçesinde belirtilen 7.500 TL davacının işyeri ile ilgisi olmayan özel hesapları için kullandığı banka hesabına gönderilen para olup, davalı şirket tarafından gönderilmemiş olduğunu, davacının şahsi hesabı olan ... Bankası: ... iban no.lu hesabına 7.000 TL ve davacının şahsi hesabı olan ...
 
 …
@@ -94,6 +102,8 @@ kaydı celp edilmiş , davalının havale iddiasına konu ödemeyi yapan ... 'ı
 Davalının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2025/1652 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184210100)
 
 İLK DERECE MAHKEMESİ KARARI:
 İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, " ... her ne kadar davacı davalının haksız rekabet hükümlerine aykırı hareket ettiğinden bahisle TTK 54 vd maddeleri uyarınca zararının giderilmesi istemiyle dava açmış ve düzenlenen bilirkişi raporunda eyleminin haksız rekabet olduğu yönünde kanaat bildirilmiş ise de, eds sisteminin elektronik denetim sisteminin kısaltması manasında bugün trafik ve asayiş alanında ülke genelinde kullanıldığı, davacı vekilinin son celsedeki beyanları da dikkate alındığında davacının bu alanda tekel mahiyetinde faaliyet yürütmediği, başka firmaların da aynı alanda faaliyet gösterdikleri, davalının sistemdeki açıkları tespite yönelik basında yer alan beyanlarında davacı şirketi doğrudan hedef alan ve davacı şirket tarafından üretildiği sabit olan ürünlere yönelik herhangi bir beyanatının bulunmadığı, eds tabirinden doğrudan davacı şirketin anlaşıldığının kabulünün mümkün olmadığı, dolayısıyla beyanatların doğrudan davacı şirkete yönelik olduğunun kabulünün mümkün olmadığı, bilirkişi raporunun hükme esas alınamayacağı, haksız rekabetin şartlarının oluşmadığı anlaşılmakla davacının sübut
@@ -109,6 +119,8 @@ Buna göre mahkemece davanın reddine karar verilmesinde isabetsizlik olmadığ�
 Davacı vekilinin istinaf başvurusunun HMK'nın 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2025/1405 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1182867200)
 
 Davacı vekili dava dilekçesinde özetle; müvekkilinin 2020/05694 başvuru numarası ile TPMK nezdinde, otomobil dikiz aynaları için kapak tasarımı hakkında tasarım tescil başvurusunda bulunduğunu, ancak müvekkilinin başvurusunun TPMK tarafından, söz konusu tasarımın daha önce dünyada kamuya sunulmuş olması iddiası ile reddedildiğini, ancak, aynı tasarım başvurusunun davalı tarafından yapılmış olup davalının tasarım başvurusunun kabulüne karar verildiğini, davalı tarafından tescil edilen tasarımın, davalıdan daha önce kamuya sunulduğunu, müvekkilinin başvurusunun davalının başvurusundan eski olduğunu, bu nedenle davalıya ait 2020/06769 tescil numaralı tasarımının hükümsüzlüğüne ve sicilden terkine, anılan kararın davalıdan alınarak en yüksek tirajlı üç gazeteden birinde ilanına karar verilmesini talep etmiştir.
 
@@ -147,6 +159,8 @@ Davalı vekilinin ilk derece mahkemesi kararına ilişkin istinaf başvurusunun 
 
 ## Kayseri BAM 6. HD 2025/1221 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1156479800)
+
 Davalı vekilinin cevap dilekçesinde özetle; Davacı tarafından müvekkili şirket aleyhine Kayseri Genel İcra Müdürlüğünün ...
 
 …
@@ -159,6 +173,8 @@ Ticari davalarda tacir olan tarafların ticari defter ve belgelerinin ibrazı zo
 HMK'nın 353/1-a.6 md. gereğince, KAYSERİ 2. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 17/04/2025 tarih ve 2024/705 E - 2025/366 K sayılı kararın KALDIRILMASINA …
 
 ## Sakarya BAM 3. HD 2025/1019 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144334200)
 
 Davalı Allianz Sigorta vekili cevap dilekçesinde; kusur durumunun, zarar talebine konu edilen aracın davaya konu kazadan …
 
@@ -178,6 +194,8 @@ HMK m. 266, 282), bu kapsamda mahkemece hükme esas alınan kusur oranının olu
 
 ## İstanbul BAM 13. HD 2025/825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160556700)
+
 Dava konusu emtia paketinin 17.07.2019 tarihinde taşıyıcı tarafından teslim alınarak ABD/ Newyork'a sevk edildiği, Newyork'ta 23.07.2019 tarihinde nakliyeci ...'ya teslim edildiği, ... kuryesi tarafından nakliyeci deposundan alınarak 13.09.2019 tarihinde Singapur'a taşımayı yapacak olan ... deposuna, depodan yine ... deposuna sevk edildiği , bu depoda emtianın kaybolduğu, ... nolu abonman poliçe 27.08.2019- 27.08.2020 tarihleri arasındaki sevkiyatları kapsamakta olup 17.07.2019 sevkiyat başlangıç tarihli poliçenin PAKİSTAN - ... / ... deposu sevkiyatını kapsamadığı, ancak ... deposundan yüklemesi yapılarak ... İLE SİNGAPUR'A yapılan 13.09.2019 başlangıç tarihli 2. aktarma sevkiyatının abonman poliçe vadesi içinde olduğu tespit edilmiştir.
 Davalı taraf, 17.07.2019 sevk tarihininden sonra poliçenin düzenlendiğini belirterek hasarın teminat kapsamında olmadığını ve bilirkişi kök raporunda bilirkişi heyetinin bildirdiği kanaat ve değerlendirmelerin hukuka uygun olduğunu ileri sürmüş ise de, bilirkişi ek raporunda ise;''Kök rapor hazırlandıktan sonra dosyaya sunulan belgelerden zararın davacının malvarlığında ortaya çıktığının ve sigortalı emtia üzerinde menfaatinin bulunduğunun anlaşıldığını, zarara sebep olan rizikonun sigorta güvencesi kapsamında kaldığını, 27.08.2019- 27.08.2020 tarihleri arasında geçerli poliçenin 17.07.2019 tarihinde Pakistan’dan başlayıp New York’ta biten ilk sevkiyatı güvence altına almadığını, ancak buradan yapılan 13.09.2019 tarihli sevkiyatı güvence altına aldığını, sair yönlerden kök raporda değişikliğe gidilmesine gerek olmadığı ,'' yönünde görüş ve kanaat bildirdikleri, ayrıca HMK 266.maddesinde, bilirkişiye başvurulmasını gerektiren haller başlığı altında, mahkemenin çözümü hukuk dışında özel veya teknik bilgiyi gerektiren hallerde taraflardan birinin talebi üzerine yahut kendiliğinden bilirkişinin oy ve görüşünün alınmasına karar vereceği, ancak genel bilgi veya tecrübe ile ya da hakimlik
 mesleğinin gerektirdiği hukuki bilgi ile çözümlenmesi mümkün olan konularda bilirkişiye başvurulamayacağı ifade edilmiştir.
@@ -187,6 +205,8 @@ mesleğinin gerektirdiği hukuki bilgi ile çözümlenmesi mümkün olan konular
 HÜKÜM:Yukarıda açıklanan nedenlerle;1-Davalının istinaf başvurusunun 6100 Sayılı HMK' nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 44. HD 2025/753 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1154332400)
 
 Dava, davalının, davacı tasarımlarından ve davacıya ait şekil markasından doğan haklarına tecavüzünün ve haksız rekabetinin tespiti men ve ref'i ile maddi tazminat istemlerine ilişkindir.
 

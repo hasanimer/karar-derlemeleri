@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 13. HD 2017/8371 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/391911900)
+
 Davacı asıl davada, davalı avukatın kendisine vekaleten, ...1. İş Mahkemesi'nin 2006/855 Esas sayılı dosyası ile verilen karar gereğince, ... 12.
 
 …
@@ -40,6 +42,8 @@ SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle tarafların sair temyiz i
 
 ## Yargıtay 13. HD 2016/23216 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/277687400)
+
 Davacı, taraflar arasında düzenlenen 28.09.2005 tarihli vekalet ücret sözleşmesine dayanarak, davalı adına ... Aile Mahkemesinde davalar açtığını, yargılama sırasında davalı tarafından haksız olarak azledildiğini, ...2. İcra Müdürlüğünün 2007/7023 esas sayılı dosyası ile sözleşmeye dayanarak ilamsız icra takibi başlattığını, ancak davalı tarafın itirazı üzerine takibin durduğunu, bu arada davalı tarafın kazandığı dava ilamını ...
 
 …
@@ -57,6 +61,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenle hükmün BOZULMASINA …
 
 ## Yargıtay 21. HD 2016/14753 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/280061200)
+
 Davacı, Kurum tarafından gönderilen ödeme emirinin zamanaşımı nedeniyle iptaline karar verilmesini istemiştir.
 
 …
@@ -70,6 +76,8 @@ Yerel Mahkemece; davada, ödeme emrine konu borçlar 5 yıllık zamanaşımına 
 Avukatlık sözleşmesinden doğan vekalet ücreti alacağı kural olarak beş yıllık zamanaşımı süresine tabidir. Ücret ödeme borcu muaccel hale gelmeden, ücret alacağının tabi olduğu zamanaşımı süreside işlemeye başlamaz. Bu nedenle avukatın ücret alacağında geçerli olan beş yıllık zamanaşımı süresi ücretin muaccel olmasından itibaren başlar. Bir işgörme sözleşmesi olan avukatlık sözleşmesinde ücret, aksine bir anlaşma olmadığı takdirde, işin sonuçlandırılması ile muaccel olur. Hukuki yardım konusu bir dava ise, davanın kesin hükme bağlanması, bir icra takibi ise takibin sonuçlanması ya da aciz vesikasına bağlanması, avukatlık ücret alacağını muaccel kılar. Bununla birlikte avukatın üzerine aldığı iş sonuçlanmadan sözleşme sona ererse, sona erme ile birlikte avukatlık ücreti de muaccel olur. Haksız azil, haklı istifa hallerinde ücret alacağıda muaccel hale gelir. Aynı esas avukatın üstlendiği hukuki yardımı sonuçlandırmadan ölmesi veya ehliyetini kaybetmesi halinde söz konusu olup, bu durumlarda da ücret muaccel olur" (Tülin Kurtoğlu - AkdinVekalet Ücreti ve Avukatın Hukuki Sorumluluğu - Ankara 2016 - Sayfa 222).
 
 ## Yargıtay 9. HD 2015/21610 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/165284100)
 
 Yerel mahkemece, davanın kısmen kabulüne karar verilmiştir.
 
@@ -86,6 +94,8 @@ Davalı kendisini vekil ile temsil ettirdiğinden karar tarihinde yürürlükte 
 
 ## Yargıtay 13. HD 2015/9657 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/187939300)
+
 Davacı, davalı ... şirketinin avukatı olarak diğer davalı TMSF'ye karşı dava açıp takip ettiğini, tarafların sulh olduklarını ve vekalet ücretinin ödenemediğinden dolayı açtığı kısmi dava ile alacağının 298.700 TL. olduğunun tesbit edildiğini, asıl ve birleşen davada toplam 110.000 TL.na karar verildiğini ileri sürerek, bakiye 188.700 TL.nin faizi ile müteselsilen davalılardan tahsiline karar verilmesini istemiştir.
 
 Davalılar, alacağın zamanaşımına uğradığını ileri sürerek, esastan da davanın haksız olduğunu savunarak davanın reddini dilemişlerdir.
@@ -99,6 +109,8 @@ Taraflar arasındaki ilişki B.K.nun 386 ve devamı maddelerinde düzenlenen vek
 SONUÇ: Yukarıda açıklanan nedenlerle temyiz edilen kararın davalılar yararına BOZULMASINA …
 
 ## Yargıtay 7. HD 2014/23152 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/98578700)
 
 Davacı vekili, davacının iş sözleşmesi ile yürüttüğü Baş Hukuk Müşavirliği görevinden 02/07/2003 tarihinde ayrıldığını, girdiği davalar nedeniyle kendisine ödenmesi gereken avukatlık ücretlerinin davalı tarafından 2003 yılı Temmuz ayı içerisinde irat kaydedildiğini iddia ederek avukatlık ücretinin 01/08/2003 tarihinden itibaren işleyecek yasal faizi ile birlikte tahsilini talep etmiştir.
 
@@ -114,6 +126,8 @@ SONUÇ: Temyiz olunan kararın, yukarıda yazılı nedenle BOZULMASINA …
 
 ## Yargıtay 15. HD 2014/4989 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/290849200)
+
 Dava, eser sözleşmesinden kaynaklanmış olup, kusurlu imalât sebebiyle alacak istemine ilişkindir.
 
 …
@@ -123,6 +137,8 @@ Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin ....
 SONUÇ: Yukarıda .... bentte açıklanan nedenlerle davacının tüm temyiz itirazlarının reddine, .... bent uyarınca davalı ........... ve Müş. A.Ş'nin temyiz itirazlarının kabulü ile, mahkeme kararının hüküm kısmı dördüncü fıkra ikinci satırındaki “....200,00 TL maktu”rakam ve kelimesinin karardan çıkartılarak yerine “....820,48 TL nispi” rakam ve kelimesinin yazılmasına, kararın değiştirilmiş bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 7. HD 2013/16697 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/275287400)
 
 Davacı, iş akdine haksız ve bildirimsiz olarak son verildiğini ileri sürerek, ihbar tazminatı ile fazla mesai, ulusal bayram genel tatil ve hafta tatili alacaklarının tahsilini istemiştir.
 
@@ -142,6 +158,8 @@ Davacının fazla çalışma ve genel tatil ücretlerine ilişkin taleplerinden 
 
 ## Yargıtay 15. HD 2010/2805 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/776201900)
+
 Dava, eser sözleşmesinden kaynaklanan ayıplı imalât nedeniyle tazminat istemine ilişkindir.
 
 …
@@ -152,6 +170,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı ve davalı ...-... Sa
 
 ## Yargıtay 13. HD 2009/9152 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834756800)
+
 Davacı, 1981 yılından itibaren davalı şirkete hukuki danışmanlık ve avukatlık hizmeti verdiğini, 1989 yılı ocak-temmuz ayları arasında 27.000.000 TL, 2001 yılında 10.000.000.000 TL, 1997 yılı dahil 2002 yılı sonuna kadar avans niteliğinde olmak üzere toplam 40.190.911.713 TL ve 1997 yılında da 50.000 Dolar ödeme yapıldığını, yazılı avukatlık ücret sözleşmesinin bulunmadığını, davalı şirketten 450.000 Dolar daha vekalet ücreti alacağı bulunduğu konusunda davalı ile karşılıklı mutabakata varılmasına rağmen, şirketin ekonomik durumunun iyi olmaması nedeniyle ödemenin ertelendiğini, Avukatlık Kanununun 164. maddesi gereğince ücret anlaşmazlığının çıktığı tarih olan 27.6.2003 tarihi itibariyle Dolar üzerinden açılan davaların değerinin 8.150.973.449.850 TL, Türk Lirası üzerinden açılan davaların değerinin ise 40.706.882.198.398 TL olduğunu, bu miktarların %5'i ile %15'i arasındaki oranlar üzerinden hesaplanacak olan vekalet ücretlerinin ödetilmesi gerektiğini ileri sürerek, fazlaya ilişkin hakları saklı kalmak üzere, şimdilik 75.000.000.000 TL ücret alacağının ödetilmesine karar verilmesini istemiş, 12.4.2005 tarihli ıslah dilekçesi ile de talebini 889.100.500.000 TL'ye çıkarmıştır.
 
 Davalı, vekalet ücreti alacakları için söz konusu olan beş yıllık zamanaşımı süresinin dolduğunu, taraflar arasında yazılı ücret sözleşmesi bulunmadığını, bu durumda Avukatlık Asgari Ücret Tarifesinin uygulanması gerektiğini savunarak, davanın gerek zamanaşımı gerekse esastan reddini dilemiştir.
@@ -161,6 +181,8 @@ Davalı, vekalet ücreti alacakları için söz konusu olan beş yıllık zamana
 SONUÇ; Yukarıda birinci bentte açıklanan nedenlerle tarafların sair karar düzeltme istemlerinin reddine, ikinci bentte açıklanan nedenlerle Dairemizin 24.3.2008 gün ve 2006/3464-3997 sayılı bozma ilamının kaldırılmasına …
 
 ## Yargıtay 15. HD 2009/1868 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/855863300)
 
 Dava, eser sözleşmesinden kaynaklanmış olup eksik ve kusurlu imalât sebebiyle alacak istemine ilişkindir.
 
@@ -180,6 +202,8 @@ KAYSERİ 1.ASLİYE İTCARET MAHKEMESİ'nin istinafa konu edilen 07/07/2026 tarih
 
 ## İstanbul BAM 13. HD 2025/1645 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1180264500)
+
 Davacı vekili dava dilekçesinde özetle; Müvekkillerine ait 2.813,114 Kg mermer ve traverten emtiasının Aliağa İzmir Limanı'ndan, Port ... Miami ABD Limanı'na ... isimli gemi ile taşınması için müvekkilleri ile dava dışı akdi taşıyanlar ... Lojistik Ltd Şti. ve ... ...
 
 …
@@ -198,6 +222,8 @@ Avukatlık Asgari Ücret Tarifesi Genel Hükümleri'nin "Tarifelerin üçüncü 
 Davacıların istinaf başvurusunun KABULÜ ile; İstanbul 17. Asliye Ticaret Mahkemesi'nin 14/05/2025 tarih ve 2023/523 Esas ve 2025/368 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 14. HD 2023/2132 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/988220400) ⚠ Bedesten künyesindeki karar tarihi (27.12.2023) metindeki hüküm tarihiyle (28.12.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
 
 Mahkemece alınan tüm bilirkişi rapor ve ek raporlarda davacının zarara uğratıldığı iddiasının ispat edilemediğine vurgu yapılmıştır. Zarar olmayan bir durumda davalıların tazminatla sorumluluğundan söz etmek mümkün değildir.Davalılar vekili ise davanın zamanaşımı nedeniyle reddi gerektiğini ve nispi vekalet ücreti verilmesi gerekirken maktu vekalet ücreti verilmesinin isabetli olmadığını iddia ederek, istinaf kanun yoluna başvurmuştur.
 Olay tarihinde yürürlükte olan 6762 sayılı TTK'nın 309/son maddesinde, tazminat isteme hakkının davacının zararı ve mesul olan kimseyi öğrendiği tarihten itibaren iki yıl ve her halde zararı doğuran fiilin vukuu tarihinden itibaren beş yıl içinde zamanaşımına uğrayacağı hüküm altına alınmış olup, somut olayda, usulsüz ödemeler yapıldığı iddiasına sebep olan dava dışı yüklenici firmaya yapılan ödemeler ve zarara neden olduğu iddia edilen kişiler 02.11.1999 tarihli Başbakanlık Teftiş Kurulu Raporu ile belirlenmiş olduğundan ve dava 16.08.2000 tarihinde kurum oluru ile açıldığından yasal düzenleme kapsamında tazminat talebinin zamanaşımına uğramadığı, mahkemenin buna yönelik kabulünün yerinde olduğu anlaşılmakla, davalılar vekilinin aksine istinaf nedenleri yerinde görülmemiştir. Mahkemece, reddedilen miktar üzerinden ret sebebi aynı olan ve kendisini vekille temsil eden davalılar yararına 3.400,00 TL maktu vekalet ücreti takdir edilmiştir.
@@ -224,6 +250,8 @@ Mahkemece, davalılar yararına maktu vekalet ücretine hükmedilmiştir. Davan�
 
 ## Ankara BAM 27. HD 2023/251 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/876515600)
+
 Davalılar vekilleri ayrı ayrı verdikleri cevap dilekçelerinde; iddiaların dayanağı olan gizli ayıbın hangi boruda veya borularda ve projenin hangi bölümünde olduğu, ayıbın ne şekilde meydana geldiği, gizli ayıp durumunun hangi tarihte ne şekilde tespit edildiği gibi hususlar başta olmak üzere iddia konusu olayla ilgili vakıalara dava dilekçesinde yer verilmediğini; zamanaşımı ve hak düşüm sürelerine eski Borçlar Kanunu'nun uygulanacağını, davanın hak düşürücü süreler ve zamanaşımı nedeniyle reddi gerektiğini; dava konusu boruların taşınmaz değil, taşınır niteliğinde olduğunu; taraflar arasındaki sözleşmenin, “satış” ve “satış+kısmi montaj” olduğunu; dava konusu olaya satış sözleşmesine ilişkin hükümlerin uygulanması gerektiğini, istisna akdi olması durumunda da eski BK m.363 ve 207/1 gereğince ayıp daha sonra ortaya çıksa dahi 1 yıllık zamanaşımına tabi olduğunu, dava konusu olayda geçici kabul onayının 30.03.2009 tarihinde yapıldığını, davanın 30.03.2010 tarihinde zamanaşımına uğradığını; hile iddiasının eski BK m.31 gereğince bir yıllık zamanaşımına tabi olduğunu, davacının hile ve ayıplı olduğu ileri sürülen boruların yenisi ile değiştirilmesine ilişkin 30.01.2015 tarihinde
 ihale yapıldığını, dolayısıyla bir yıllık hak düşürücü sürenin geçtiğini;davalılara yasal süreleri içerisinde gönderilen ihtarname bulunmadığını; imal edilen tüm boruların sözleşmelere, teknik şartnamelere ve standartlara uygun olarak imal edildiğini, tüm testlerin davacı ...'nin kontrolünde gerçekleştirildiğini; sevkiyata hazır hale getirilen CTP boruların, her sevkiyat öncesinde davacı ...'nin katılımıyla testlere tabi tutulduğunu ve bu testlerin olumlu sonuç vermesi üzerine sevkiyat konusu borularla ilgili olarak kabul tutanakları düzenlendiğini ve ... yetkilileri tarafından imzalanan bu kabul tutanakları ile “Yapılan işin sözleşme ve eklerine uygun olduğu ve kabule engel olabilecek eksik, kusur ve arızaların bulunmadığı” kayıt altına alınmıştır, denildiğini; 30.03.2009 tarihinde geçici kabul ve 13.10.2010 tarihinde kesin kabul işlemlerinin yapıldığını; Ankara 9.
 
@@ -238,6 +266,8 @@ Karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesi'nin 13. 
 Mahkemece, davalılar yararına maktu vekalet ücretine hükmedilmiştir. Davanın zamanaşımı nedeniyle reddine ilişkin karar esastan verilmiş bir ret kararı niteliğinde olduğundan, yargılamada kendisini vekil ile temsil ettirmiş davalılar yararına hüküm tarihindeki Avukatlık Asgari Ücret Tarifesi gereğince nispi vekalet ücreti verilmesi gerekirken, maktu vekalet ücretine hükmedilmesi doğru olmamış, davalılar vekillerinin vekalet ücretine ilişkin istinaf başvurusunun kabulü gerekmiştir.
 
 ## İstanbul BAM 3. HD 2021/2899 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695881700)
 
 İcra Müdürlüğü'nün ... Esas sayılı dosyasının tetki- kinde; davacı ... tarafından davalılar aleyhine 4.332,38 TL enerji bedeli + 3.996,60 TL gecikmiş gün faizi + 719,39 TL faizin KDV'sinden ibaret toplam 9.048,37 TL alacağın tahsili talebiyle ilamsız takibe girişildiği, davalıların süresi içindeki itirazları üzerine takibin durdurulmasına karar verildiği, itiraz dilekçesinin alacaklı vekiline tebliğ edilmediği, alacaklı tarafından yasal 1 yıllık hak düşürücü süre içinde takip tutarı üzerinden itirazın iptali talepli iş bu davanın açıldığı anlaşılmaktadır.Davalıların istinaf başvurusu;
 1-Zamanaşımı defi, 2-Davanın konusuz kalması nedeniyle icra inkar tazminatı ve vekalet ücretinin talep edilemeyeceği noktasında toplanmaktadır.Zamanaşımı def'i ile ilgili olarak;Bilindiği üzere özel hukukta teknik bir kavram olan zamanaşımı, bir hakkın kazanıl- masında veya kaybedilmesinde kanunun kabul etmiş olduğu sürenin tükenmesi anlamına gelmektedir.Zamanaşımı, hakkın ileri sürülmesini engelleyici nitelikte olup, alacak hakkı alacaklı tarafından, kanunun öngördüğü süre ve koşullar içinde talep edilmediğinde etkin bir hukuki himayeden, başka bir deyişle, dava yoluyla elde edilebilme olanağından yoksun bırakılmaktadır. Diğer bir anlatımla zaman aşımı, alacak hakkını sona erdirmeyip sadece onu "eksik bir borç" hâline dönüştürmekte ve dolayısıyla alacağın dava edilebilme niteliğini ortadan kaldırmaktadır.Zamanaşımına uğrayan alacağın tahsili hususunda Devlet kendi gücünü kullanmaktan vaz geçmekte, böylece söz konusu alacağın ödenip ödenmemesi keyfiyeti borçlunun iradesine bırakıl- maktadır.

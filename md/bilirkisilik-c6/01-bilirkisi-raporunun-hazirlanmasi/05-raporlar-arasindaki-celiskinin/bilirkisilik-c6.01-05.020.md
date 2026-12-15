@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2012/146 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/526692500)
+
 Davacı vekili, davalı kooperatifin, kur'a çekimi sonrasında oluşacak kat farkı ödemelerinin taksitli olarak ödenmesi amacıyla, kur'a çekilmeden önce davacı ve tüm üyelerden sadece isim ve imza bulunan 7' şer adet boş bono aldığını, davacıya kur'a sonucu fiyatı düşük dairenin çıkmasına rağmen boş olarak verilen senedin davalı tarafından 12.000,00 TL olarak doldurulmak suretiyle davacı aleyhine takip başlatıldığını, senedin anlaşmaya aykırı olarak doldurulması nedeniyle tahsile konulamayacağını karşılıklı borç ve alacakların hesaplanıp takas edilmesinden sonra kalan miktarın istenebileceğini ileri sürerek, davacının borçlu olmadığının tesbiti ile %40' tan az olmamak üzere kötüniyet tazminatın davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davanın reddini istemiştir.
@@ -35,6 +37,8 @@ Bu durumda; mahkemece, konusunda uzman bir bilirkişi kurulundan mevcut raporlar
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2011/17227 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040976200)
 
 Davacı vekili, nakliyat emtia sigorta poliçesi ile müvekkili tarafından sigortalanan dokuma tezgahının davalı tarafından taşınması esnasında hasarlandığını ve sigortalıya ödenen 19.148,00TL’nin rücuen tahsili için başlatılan icra takibine davalı itirazının haksız olduğunu ileri sürerek, itirazın iptaline ve % 40 inkâr tazminatına karar verilmesini talep ve dava etmiştir.
 
@@ -54,6 +58,8 @@ SONUÇ: Yukarda açıklanan nedenlerle taraf vekillerinin temyiz itirazlarının
 
 ## Yargıtay 6. HD 2011/13771 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059518700)
+
 Dava, 12 adet taşınmaz üzerindeki ortaklığın giderilmesi istemine ilişkindir.
 
 …
@@ -65,6 +71,8 @@ Olayımıza gelince; Mahkemece yerinde yapılan keşif sonucunda davaya konu 206
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2011/8222 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059275800)
 
 Dava, ödenmeyen kira bedeli ile hor kullanma tazminatının tahsiline ilişkindir.
 
@@ -78,6 +86,8 @@ SONUÇ: Hükmün yukarda açıklanan nedenle BOZULMASINA …
 
 ## Yargıtay 19. HD 2011/8180 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/811724200)
+
 Davacı, ... Camping adlı işletmesinde kurulu elektrik sayacının 23.08.2006 tarihinde davalı elemanlarınca yapılan kontrolde üç fazlı sayacın bir tanesinin okunmadığını tutanakta tespit edip, 20.06.2000 yılından itibaren kıyaslama yoluyla 4.190,80 TL borç tahakkuk ettirildiğini, borç miktarının fahiş olduğunu iddia ederek borçlu olmadıklarının tespitine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili cevabında, müvekkili kurumun tahakkukunun doğru olup, davanın haksız olduğunu savunarak davanın reddini istemiştir.
@@ -89,6 +99,8 @@ Dava konusu uyuşmazlığın çözümü açısından yargılama sırasında üç
 SONUÇ:Yukarıda açıklanan nedenlerle kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 3. HD 2011/6365 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/965598000)
 
 Davalı vekili cevap dilekçesi ile; dava konusu su kaynağının müvekkilinin tapulu arazisi içinden çıktığını, 1955 yılında kendi imkanları ile çıkarıp havuz ve ev yaparak (889 nolu parselinde) kullandığını, bu kez aynı suyu borularla 499 nolu parseline götürdüğünü, yeni bir kaynak olmadığını, öncekini onarıp temizleyerek kullandığını ve bu suyun götürülmesinin başkaca bir kaynağı etkilemesinin mümkün olmadığını beyanla davanın reddini savunmuştur.
 
@@ -102,6 +114,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 3. CD 2011/4779 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952639000)
+
 Mahallinde yapılan keşif sonucu düzenlenen bilirkişi raporunda, suça konu ağaçlardan orta kutru 8 cm. vee altında olan 23 adet ağacın kök sürgünü olduğunun, 5.3.2008 tarihli ek raporunda da dava konusu emvalin fidan olmayıp meşe ağacı kök sürgünü olduğunun ifade edilmesine, kalan 6 adet ağacın orta kuturlarının da 9,10, 12 cm olmasına göre bilirkişiye yemini verdirilerek kesilen ağaçların tamamının kök sürgünü mü olduğu, müstakil ağaç niteliğinde ağaç bulunup bulunmadığı hususunda ek rapor alınarak bilirkişi raporları arasındaki çelişkinin giderilmesi, gerekirse farklı bir bilirkişi vasıtasıyla yeniden keşif yapılarak kök sürgünü olup olmadıklarının, kesimle hayatiyetlerini kaybedip etmediklerinin tesbit edilip kök sürgünü olduklarının belirlenmesi halinde sanığın eyleminin 6831 sayılı kanunun 91/5.maddesi kapsamında değerlendirilmesi gerektiğinmin gözetilmemesi, …
 
 …
@@ -109,6 +123,8 @@ Mahallinde yapılan keşif sonucu düzenlenen bilirkişi raporunda, suça konu a
 Bozmayı gerektirmiş, müdahil idarenin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı BOZULMASINA 7.4.2011 gününde oybirliğiyle karar verildi.
 
 ## Yargıtay 1. HD 2011/4454 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78970200)
 
 Davacı, kayden paydaşı olduğu 119 ada 79 parsel sayılı taşınmazına komşu 46 sayılı parsel maliki davalı H. ile oğlu olan diğer davalı A.'nin taşınmazını sahiplenmeye çalışarak müdahale ettiklerini, daha önce davalı H.hakkında aynı yerle ilgili açılan elatmanın önlenmesi davası ile davalı H.in açmış olduğu temliken tescil davasının birlikte görülüp, yapılan yargılama sonucunda elatmanın önlenmesine ve temliken tescil davasının ise reddine dair verilen kararın kesinleştiğini, ancak komşu olmaları nedeniyle şimdiye kadar yıkım talep etmediğini ileri sürerek, elatmanın önlenmesi, yıkım ve uygun bir ecrimisil takdirini istemiştir.
 
@@ -130,6 +146,8 @@ Davacının temyiz itirazları yerindedir. Kabulü ile, hükmün açıklanan ned
 
 ## Yargıtay 1. HD 2011/3448 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78816000)
+
 Davacı, kayden ve irsen paydaşı olduğu tapulu taşınmazda 90-100 yıl önce paydaşlar arasında harici taksim yapıldığını, miras bırakan annesine isabet eden ve o tarihten beri kullanageldikleri bölüme, davalının yeşil ekinini sürüp, biçmek suretiyle müdahale ettiğini ileri sürerek, elatmanın önlenmesi isteğinde bulunmuştur.
 
 Davalı, çekişmeli taşınmazda kendisinin de paydaş olduğunu, paydaşlar arasında yapılan taksim sonucu dava dışı F.ya isabet eden bu taşınmazı 30 yıl önce satın alarak, o tarihten beri ekip biçtiğini, davacının annesine ise harici taksimde farklı mevkiideki taşınmazın verildiğini, dava konusu yerden davacının men'ine dair kaymakamlık makamınca 3091 Sayılı Yasa gereğince verilen karara karşı davacının açtığı idari davanın de reddedildiğini belirterek, davanın reddini savunmuş, birleşen davasında, davalıların yonca ekili taşınmazını sürüp, buğday ekmek suretiyle tarafına zarar verdiklerinden bahisle, tazminat istemiştir.
@@ -146,6 +164,8 @@ Davacının, temyiz itirazları yerindedir. Kabulü ile, hükmün açıklanan ne
 
 ## Yargıtay 6. HD 2011/1815 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056907900)
+
 Önalım hakkının kullanılması ile bu hakkı kullanan paydaş ile alıcı arasında kapsam ve şartları satıcı ile davalı arasında yapılan sözleşmenin aynı olan bir satım ilişkisi kurulmuş olur. Önalım hakkını kullanan paydaş bu payı satın almak isterken tapuda gösterilen satış bedeli ile davalı tarafından ödenen harç ve masraflar toplamından ibaret önalım bedelini depo etmesi gerekir. Ancak davacı, tapuda yapılan satış sözleşmesinin tarafı olmadığından tapuda yapılan temliki işlemin muvazaalı olduğu iddiasında bulunabilir ve bu iddiasını her türlü delille kanıtlayabilir. İşlemin gerçekte trampa olmayıp satış olduğunun belirlenmesi halinde şayet satış bedeli kanıtlanabilirse bu bedel, yoksa keşfen bilirkişi aracılığı ile tapudaki işlem tarihinde saptanan bedel önalım bedeli olur.
 
 Olayımıza gelince; önalım hakkına konu edilen payın ilişkin bulunduğu 31 No’lu parselin paydaşı ...., bu taşınmazdaki 26.500 TL değerindeki ve yine kendisine ait 699 No’lu parseldeki 30.000 TL değerindeki payını, davalıya ait 3427 No’lu parseldeki 50.500 TL değer biçilen payı ile 28.9.2006 tarihinde hiçbir bedel ve miktar farkı gözetmeksizin trampa etmiştir. Davacı ise tapuda yapılan temlikin muvazaalı olduğunu, her ne kadar trampa yapılmış gibi gösterilse de dava konu payların aslında davalıya satıldığı iddiasında bulunmuştur. Bu iddia üzerine mahkemece yerinde yapılan keşifler sonrasında düzenlenen bilirkişi raporlarında dava konusu payın değeri 35.547.31 TL, 76.991.87 TL ve 64.705.90 TL olarak farklı değerlerde tespit edilmiştir. Mahkemece temlikin muvazaalı olduğu kabul edilerek 19.9.2008 tarihli ilk bilirkişi raporu ile belirlenen 35.547.31 TL üzerinden önalım hakkının tanınmasına karar verilmiş ise de bilirkişi raporları arasında payın değeri konusunda büyük farklılıklar bulunmaktadır.
@@ -154,6 +174,8 @@ Bu durumda mahkemece bilirkişi raporları arasındaki çelişkilerin giderilmes
 SONUÇ: Davalı vekilinin temyiz itirazlarının kabulü ile hükmün yukarda ( 2 ) No’lu bentte yazılı nedenlerle BOZULMASINA …
 
 ## Yargıtay 8. HD 2011/982 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/552962200)
 
 Davacı, dava konusu 164 ada 14 parsel ile 120 ada 19 nolu parselin kendi babası ...’a ait iken kadastro çalışmaları sırasında yanlışlıkla eşi ...oğlu ...adına tespit ve tescil edildiğini, bu kişinin çocuksuz olarak 25.4.2005 tarihinde öldüğünü, kendisi ile birlikte eşinin kardeşleri olan davalıları mirasçı bıraktığını, dava konusu taşınmazların kendi babasından intikal etmesi nedeniyle vefat eden eşi ...adına tespit ve tescil edilmesinin doğru olmadığını açıklayarak bu kişi adına olan tapu kayıtlarının iptali ile kendi adına tescilini talep etmiştir.
 
@@ -167,6 +189,8 @@ Hal böyle olunca, davacı ve davalı tanıkları gerektiğinde yerel bilirkişi
 
 ## Yargıtay 19. HD 2011/944 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/810435800)
+
 Davalı vekili, ... 10.Asliye Ticaret Mahkemesi’nin 2004/187 Esas sayılı dosyasından verilen bir karar olduğunu ve bu davaya konu edilen kısım için kesin hüküm teşkil etmeyeceğini, yapılan fesihin haklı sebebe dayandığını, davacının her hangi bir kâr kaybının bulunmadığını bildirerek davanın reddini istemiştir.
 
 Mahkemece, benimsenen bilirkişi kurulu raporu doğrultusunda, davacının kâr kaybı alacağının 50.826.43.-TL.olduğu, alacağın 24.02.2004 tarihinden itibaren değişen oranda ticari faizi ile davalıdan tahsiline karar verilmiş, hüküm taraf vekillerince temyiz edilmiştir.
@@ -176,6 +200,8 @@ Kısmi dava olarak açılan ... 10.Asliye Ticaret Mahkemesi’nin 2004/187 Esas 
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 7. HD 2011/501 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105865200)
 
 Somut olaya gelince; davacı, davalılar tarafından yaptırılan kazı çalışması sırasında, davalı tarafından kepçe ile yer altı kablolarına hasar verildiğini öne sürmüştür. Mahkemece bilirkişi incelemesi yaptırılmış, uzman bilirkişi heyeti tarafından düzenlenen ilk raporda, işletme zararının oluşmadığı açıklanmış, başka bir heyetten alınan ikinci bilirkişi raporunda ise, işletme zararının 844,75 TL olabileceği belirtilmiştir. Davacı tarafça Çorlu Asliye 2.Hukuk Mahkemesinin 2008/47 D.İş sayılı dosyasında yaptırılan tespit sonucu düzenlenen bilirkişi raporunda ise, haberleşme kesintisi nedeniyle oluşan işletme zararının 1.013.702,30 TL olduğu belirtilmiştir.
 Mahkemece alınan her iki bilirkişi raporunda, kablo hasar bedelinin 3.731,30 TL, iş sahibi şirketin % 70, davalı yüklenici ...’ın %20, davalı ...’un ise %10 oranında kusurlu oldukları, davalı ...’ın kusurunun bulunmadığı açıklanmış, mahkemece de davacının işletme zararının oluştuğunu ispatlayamadığı gerekçesiyle, sadece kablo hasar bedeli yönünden raporlar benimsenerek, hasara neden olan kazı çalışmasını yapan davalı ... hakkındaki davanın reddine, diğer davalılar hakkındaki davanın kısmen kabulü ile kablo hasarı bedelinin kusur oranlarına göre davalılar arasında paylaştırılması sonucu, 2.611,91 TL’sinin davalı şirketten, 746,26 TL’sinin davalı ...’dan, 373,13 TL‘sinin davalı ...’tan tahsiline karar verilmiş, reddedilen kısmı üzerinden kendilerini vekille temsil ettiren davalılar yararına ayrı ayrı nispi vekalet ücretine hükmedilmiştir. İşletme zararı yönünden tespit sonucu düzenlenen bilirkişi raporu ile mahkemece alınan bilirkişi raporları arasında çelişki olduğu gibi, mahkemece alınan her iki rapor arasında da işletme zararı yönünden çelişki bulunmaktadır. Çelişkili raporlara dayanılarak karar verilemez.
@@ -188,11 +214,15 @@ SONUÇ :Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı ... ... Te
 
 ## Yargıtay 12. HD 2010/13587 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/62342500)
+
 4.4.2009 tarihli ilk bilirkişi raporunda, icra emrinde fazla istenen faiz tutarı 69.728,54 TL olarak belirtildiği halde, hükme esas alınan 23.6.2009 tarihli ikinci bilirkişi raporunda ise, fazla istenen faiz miktarının 271.262,42 TL olarak gösterildiği, ilk raporda bilirkişi tarafından yasal faiz oranlarının esas alındığı, ikinci raporda ise bütçe kanunu faiz oranlarının esas alınarak hesaplama yapıldığı ve her iki raporun sonuçları itibariyle birbirinden açık farklılık gösterdiği her iki rapora taraflarca da itiraz edilmiş olması dikkate alınarak raporlar arasındaki çelişkilerin giderilmesi yönünden bilirkişi incelemesi yaptırılarak sonucuna göre karar verilmesi gerekirken eksik incelemeyle ve yazılı şekilde hüküm tesisi isabetsizdir.
 
 SONUÇ : Taraf vekillerinin temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İ.İ.K. 366 ve H.U.M.K.’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 1. HD 2010/12443 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78758700)
 
 Davacılar, kayden paydaşı oldukları 40 ada, 11 parsel sayılı taşınmaza sınır komşusu 52 parsel maliki davalının taşkın yapılaştığını haricen yaptırdıkları ölçüm sonucu öğrendiklerini, 13.01.2010 tarihli ihtarname ile 62,6 m2 lik tecavüzün giderilmesi istenildiğini halde inşaata devam edildiğini ileri sürerek yıkım yoluyla elatmanın önlenmesine, yıkım mümkün değilse taşkın olan kısmın bedeli karşılığında iptal tesciline karar verilmesini istemişlerdir.
 
@@ -212,6 +242,8 @@ Davacının, bu yöne ilişkin temyiz itirazları yerindedir. Kabulü ile hükm�
 
 ## Yargıtay 1. HD 2010/11821 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/78823100)
+
 Davacılar, miras bırakanın ehliyetsiz olduğu dönemde saklı payı ihlal kastıyla düzenlediği vasiyetname ile 4 parça taşınmazını ve menkul mallarını mirasçılarına vasiyet ettiğini ileri sürüp ehliyetsizlik nedeniyle 07.02.1992 tarihli vasiyetnamenin iptaline, olmadığı taktirde tenkisine karar verilmesini istemişler, yargılama sırasında, davaya tenkis davası olarak devam ettiklerini bildirip, 78.397,00.-TL tenkis bedelinin tahsilini istemişlerdir.
 
 Davalılar, iddiaların doğru olmadığını, murisin bakımını kendilerinin yaptıklarını belirtip davanın reddini savunmuşlardır. Birleşen davalarında, miras bırakanın 4 parça taşınmazı kendilerine vasiyet ettiğini ileri sürüp, 07.02.1992 tarihli vasiyete konu taşınmazların adlarına tesciline karar verilmesini istemişlerdir.
@@ -227,6 +259,8 @@ Hal böyle olunca; yukarıda açıklanan ilke ve olgular uyarınca araştırma v
 Davalıların, bu yöne ilişkin temyiz itirazları yerindedir. Kabulü ile hükmün açıklanan nedenlerle HUMK.nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 17. HD 2010/10641 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/794267100)
 
 Davacı vekili, müvekkili şirkete kasko sigortalı araca, davalıların malik, sürücü ve trafik sigortacısı oldukları aracın tam kusurlu çarpması sonucu hasarlandığını belirterek, sigortalıya ödenen 13.935.00 TL’nın, ödeme tarihinden itibaren işleyecek reeskont faiziyle birlikte davalılardan müştereken ve müteselsilen tahsiline karar verilmesini talep etmiştir.
 
@@ -246,6 +280,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalılar ... ve ...�
 
 ## Yargıtay 19. HD 2010/8864 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/818757200)
+
 Davalı vekili davanın reddini savunmuştur.
 
 Mahkemece, benimsenen bilirkişi raporuna göre davacıların inşaatta kullandıkları kaçak su bedelinin 4.812.53 TL olduğu, bu miktarın dışında kalan miktar için borçlu olmadıkları gerekçesiyle davanın kısmen kabulüne karar verilmiştir, hüküm davalı vekilince temyiz edilmiştir.
@@ -257,6 +293,8 @@ Bu itibarla her üç rapor arasında miktar ve içerik bakımından çelişki bu
 SONUÇ : Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 15. HD 2010/6133 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/777537900)
 
 Davacı iş sahibi ... vekili Malatya 1. Sulh Hukuk Mahkemesi’nin 2008/319 Değişik iş tespit dosyasıyla inşaattaki eksik ve ayıpların giderilme bedellerinin tespitini istemiş, inşaat mühendisi ...’un verdiği rapora göre bu davayı açmış, fazla haklarını saklı tutmuştur. Tespit dosyasındaki bilirkişi raporunda çatının ayıplı yapıldığı, sökülüp yeniden yapılması gerektiği belirtilerek, bu iş için sökme ve yeniden yapım bedeli olarak 8.144,00 TL’nin hesaplandığı görülmüştür.
 
@@ -270,11 +308,15 @@ SONUÇ:Yukarıda 1. bentte açıklanan nedenlerle davalı yüklenicinin sair tem
 
 ## Yargıtay 3. CD 2010/4373 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/961194700)
+
 Mahallinde yapılan keşif sonucu düzenlenen orman mühendisi bilirkişinin raporunda dava konusu yerin orman sayılan yerlerden olduğunun; fen bilirkişinin raporunda ise ... parsel nolu taşınmaz içinde kaldığının, ormandan açma olmadığının bildirilmesine göre, mahallinde üçlü bilirkişi heyetince yeniden keşif yapılarak suça konu yer ile ağaç dikili alanın orman sayılan yerlerden olup olmadığının; orman idaresinden suça konu sahada orman kadastrosu yapılıp yapılmadığının da tesbit edilerek bilirkişi raporları arasındaki çelişkinin giderilmesinden sonra sanığın hukuki durumunun tayin ve tesbiti gerektiğinin gözetilmeden eksik inceleme ile yazılı şekilde hüküm tesisi, …
 
 Bozmayı gerektirmiş, müdahil idarenin temyiz itirazları bu itibarla yerinde görülmüş olduğundan hükmün bu sebeplerden dolayı istem gibi BOZULMASINA …
 
 ## Yargıtay 17. HD 2010/2522 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/793023700)
 
 Davacılar vekili, davalıların sürücüsü, maliki ve Zorunlu Mali Sorumluluk Sigortacısı oldukları aracın çarpması sonucunda müvekkillerinin destekleri olan küçük oğullarının öldüğünü, bu nedenle zarar gördüklerini ileri sürerek, ıslahla birlikte toplam 2.333,00 TL davacı ... için ve 3.542,00 TL davacı ... için maddi ve 15.000,00’er TL manevi tazminatın, davalı sigortanın poliçedeki limitle sınırlı sorumlu olmak üzere, temerrüt faizleriyle davalılardan tahsilini talep ve dava etmiştir.
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay HGK 2021/421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/686425300)
+
 Davacı kooperatif vekilinin temyiz itirazlarının reddi ile, taraflar arasında imzalanan 18.03.1993 tarihli arsa payı karşılığı inşaat sözleşmesinin 21.10.1997 tarihinde, 01.08.1996 ve 01.04.1997 tarihli sözleşmelerden doğan haklar saklı kalarak karşılıklı feshedildiği ve yanların birbirlerini ibra ettikleri, davacı kooperatif tarafından arsa sahibine gönderilen 23.06.1999 tarihli fesih yazısında da 01.08.1996 ve 01.04.1997 tarihli protokollerin feshedildiğinin bildirildiği, davacının fesih hakkını kullanarak hem sözleşmelerden hem de ...
 
 …
@@ -33,6 +35,8 @@ Davaya konu olan 21.10.1997 tarihli ibranamede, imzası bulunan kooperatif temsi
 Direnme kararının yukarıda açıklanan değişik gerekçe ve nedenlerle BOZULMASINA …
 
 ## Yargıtay HGK 2019/1421 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/579475600)
 
 Davalı, takas sözleşmesini inkar etmediğini, davacının üyesi bulunduğu yüklenici kooperatif ile arasında kendisinin arsa sahibi sıfatıyla hareket ettiği hukuki ihtilaf olduğunu, kooperatifin inşaatı plan, proje ve sözleşme esaslarına göre bitirmediğini, davacının mensubu olduğu kooperatifin edimini tam ve eksiksiz yerine getirmesi halinde davacının tapusunu vermeye hazır olduğunu, dava dışı kooperatif ile aralarında Fethiye 1. Asliye Hukuk Mahkemesinin 2004/686 Esas sayılı davasının devam ettiğini belirterek davanın reddini savunmuştur.
 
@@ -50,6 +54,8 @@ Dosya kapsamındaki belgelerden Fethiye 1. Asliye Hukuk Mahkemesinin 2004/686 E.
 Açılan davalarda kat karşılığı inşaat sözleşmesinin feshi yönünde bir talep bulunmayıp, asıl davada davacının talebinin eksik tadilat, kira kaybı ve geç teslim nedeni ile cezai şart bedelinin tahsili istemine, birleşen davada ise davacının talebinin sözleşme gereğince kooperatife düşen bağımsız bölümlerin tescili istemine ilişkin olduğundan bu davaların sonuçlanmasının beklenmesinin eldeki davaya bir katkı sağlamayacağı, zira anılan dava hakkında verilecek hükmün bu davanın kararını etkileyecek nitelikte bulunmadığı açıktır.
 
 ## Yargıtay HGK 2015/1331 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/115810100)
 
 Davalı kooperatif vekili, tapu maliki olmadıklarından kendilerine husumet yöneltilemeyeceğini savunarak, davanın reddini istemiştir.
 
@@ -71,6 +77,8 @@ Yukarıda (2) sayılı bentte açıklanan nedenle davalı H.. E.. vekilinin temy
 
 ## Yargıtay HGK 2005/589 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/76969500)
+
 Dava dışı şahıslar H. U. ile N. B. ve H.M.İ..' e ait taşınmazlarda yapılacak inşaatlar için yine dava dışı F. O.O..'nun tek imza ile temsile yetkili olduğu ... Ltd. Ştİ. arasında yapılan kat karşılığı inşaat sözleşmeleri gereğince kurulan kooperatif adına yapılacak dairelerin satışı ...Ltd. Şti. tarafindan yapılmaya başlanmıştır. Davacı ile T...Ltd. Şti. arasında 25.2.1998 tarihinde yapılan satış vaadi sözleşmesi ile davacının sahibi olduğu İzmir' deki dairesine karşılık yapılacak kooperatif inşaatından üç dairenin davacıya verilmesi kararlaştırılmıştır. Davacı dairesinin satışı için F.O. O..'nun isteği ile onun akrabası olan F. C. G...’e 25.2.1998 tarihinde vekâletname vermiş, vekil 6.3.1998 tarihli Resmi Satış Sözleşmesi ile davacının dairesini ... Yapı AŞ'ni temsilen F. O. O...na satmıştır. Davacının dairesinin satışı sonrası daire üzerine ... Ltd. Şti'nin Yapı Kredi Bankasına olan borcu nedeniyle ipotek uygulanmıştır. 1998 tarihinde yapılan kooperatif genel kurulundan her üyeden satın aldığı daireye göre onikişer adet değişen miktarlı bonolar alınmış, bonolar şirket sahibi F.O.
 O..'na, onun tarafından da bir kısmı bankalara olan borçların teminatı olarak rehin cirosu ile bankalara teslim edilmiştir. Ancak,inşaatlar kararlaştırılan zamanda başlamayınca 158 ve 159 nolu parsel malikleri 16.10.1997 tarihli Kat Karşılığı İnşaat Sözleşmesini 30.11.1998 tarihinde feshetmişlerdir. Bu arada kooperatif üyelerine bankalara teslim edilen senetlerden dolayı ödeme bildirimleri , gönderilmeye başlanılmıştır. Davalı, dava dışı F.O. O.. tarafından bankalara ve M. İ..' e teslim edilen senetlerin vekâletine sahip olduğu G. G..e temlik edilmesini sağlamıştır. Davalı, F. O. O..'nun temsilcisi olduğu T...Ltd. Şti, H.M. İ.ve G. G..'in vekilidir. Davalı, davacının dairesini T....AŞ'yi temsilen F.O.O..'ndan 17.8.1999 tarihinde ihtiyati haciz ve İİK. 150/c maddesi şerhi ile satın almış, daha sonra da davacıya satış vaadi sözleşmesi ile kooperatif inşaatı yapılacak olan 158 nolu parselin yarı hissesini 10.11.1999 tarihinde ...'dan almıştır. Davalı T....AŞ'yi temsilen F.O. O..'ndan aldığı davacının dairesini kısa süre sonra 24.1 1.1999 tarihinde Y. E. G..'a satmıştır. Dava dışı F.O. O..'nun kooperatifin parasını dolandırmak suçundan İzmir 2.
 Ağır Ceza Mahkemesinin 2000/39 esas sayılı dosyasında yargılanırken 23.5.2002 tarihinde gıyabi tutuklanmasına karar verilmiş olup, anılan şahıs tarafından ... Ltd. Şti'ni temsilen davacının dairesinin davalıya 17.8.1999 tarihindeki satışı gıyabi tutukluluk döneminde yapılmıştır. Dava konusu olayların, gelişimi ve davalının olaylara bizzat ve vekil sıfatı ile katkıları gözetildiğinde, davalının zararın oluşumuna neden olduğu ve zarar doğurucu tüm gelişmelerden haberdar olduğu anlaşılmaktadır. Davalının zarardan sorumlu olduğu gözetilmeksizin davanın reddedilmiş olması usul ve yasaya aykırı olup bozmayı gerektirmiştir...)
@@ -80,6 +88,8 @@ Ağır Ceza Mahkemesinin 2000/39 esas sayılı dosyasında yargılanırken 23.5.
 S O N U Ç : Davacı vekilinin temyiz itirazlarının kabulü ile, direnme kararının Özel Daire bozma kararında gösterilen nedenlerden dolayı H.U.M.K.nun 429.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/4433 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1200342800)
 
 Davacı vekili dava dilekçesinde; davalılar ..., ..., ... ve ...'ın murisi ile davacı (temlik alan) yüklenici kooperatif arasındaki arsa payı karşılığı inşaat sözleşmesi uyarınca, davacı kooperatife isabet eden F blok 23 nolu bağımsız bölüm ile aynı blok 16 nolu bağımsız bölümün 1/2 hissesinin, mahkeme kararı ile kooperatif adına tesciline karar verildiğini ve kararın kesinleştiğini, ancak bu karardan önce, davalı ...'ın borcundan dolayı taşınmazların tapu kaydına, davalı alacaklı ... lehine hacizler konulduğunu, mülkiyet hakkı karşısında söz konusu hacizlerin geçerliliğinin kalmadığını ileri sürerek, anılan bağımsız bölümlerin davacı kooperatife ait olduğunun tespiti ile tapu kaydındaki hacizlerin ve diğer tüm kısıtlamaların kaldırılmasına karar verilmesini talep ve dava etmiştir.
 
@@ -96,6 +106,8 @@ Bölge Adliye Mahkemesince, yukarıda açıklanan gerekçelerle davanın reddine
 Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2025/4233 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198752600)
 
 Davacı vekili dava dilekçesinde; müvekkili ile davalı yüklenici kooperatif arasında düzenlenen 30.05.2005 tarihli arsa payı karşılığı inşaat sözleşmesi ekindeki krokide müvekkiline isabet eden yola cepheli B blok 5 nolu dairenin, sözleşmeye aykırı olarak düzenlenen numaralandırma işlemleri sebebiyle, kura ile B blok 8 nolu daire olarak kooperatif üyesi diğer davalı ... adına tahsis ve tescil edildiğini, müvekkili adına tapuda tescil edilen B blok 5 nolu dairenin ise arsa payı karşılığı inşaat sözleşmesinde belirtilen yola cepheli daire olmadığını, dolayısıyla her iki dairenin tapuda değiştirilemesi gerektiğini ileri sürerek, B blok 8 nolu dairenin müvekkili adına, B blok 5 nolu dairenin ise davalı ... adına tesciline karar verilmesini talep ve dava etmiştir.
 
@@ -117,6 +129,8 @@ karar verilmesi doğru olmamıştır.
 
 ## Yargıtay 6. HD 2025/1964 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160032700)
+
 Davalı vekili cevap dilekçesinde; dava dilekçesi ve dilekçe ekinde sunulan delillerin aleyhe olan hususlarını kabul etmediklerini, davacı işbu davadan önce açmış olduğu ve davacısı ..., davalısı davalının üyesi olduğu .... Konut Yapı kooperatifi olan İzmir 5.
 
 …
@@ -128,6 +142,8 @@ Tarafların iddia, savunma ve dayandıkları belgelere, uyuşmazlığın hukuki 
 Davalı vekilinin temyiz itirazının kabulü ile İlk Derece Mahkemesi kararının, hüküm fıkrasının 3. bendinde yer alan "91.620,80 TL nispi harçtan davacı tarafından peşin olarak karşılanan 3.305,23 TL harç ile 19.599,98 TL tamamlama harcı olmak üzere 22.905,21 TL harcın mahsubu ile bakiye 68.715,58 TL harcın davalıdan tahsili ile Hazineye irat kaydına," ibaresinin çıkarılarak 3. bendine "49.524,75 TL nispi harçtan davacı tarafından peşin olarak karşılanan 3.305,23 TL harç ile 19.599,98 TL tamamlama harcı olmak üzere 22.905,21 TL harcın mahsubu ile bakiye 26.619,54 TL harcın davalıdan tahsili ile Hazineye irat kaydına," ibaresinin yazılması suretiyle, 5. bendinde yer alan "A.A.Ü.T.nin 3. kısmına göre hesaplanan 177.537,50 TL nispi vekalet ücretinin davalıdan alınarak davacıya verilmesine," ibaresinin çıkarılarak 5. bendine "A.A.Ü.T.nin 3. kısmına göre hesaplanan 107.500,00 TL nispi vekalet ücretinin davalıdan alınarak davacıya verilmesine," ibaresinin yazılması suretiyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 6. HD 2024/5077 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112753500)
 
 İlk Derece Mahkemesi kararına karşı davacılar ... ve ... vekilince istinaf yoluna başvurulması üzerine, Bölge Adliye Mahkemesince başvurunun kabulü ile İlk Derece Mahkemesi hükmü kaldırılarak yeniden esas hakkında hüküm kurulmak suretiyle davacı ... yönünden karar verilmesine yer olmadığına, davacı ... yönünden dava dosyasının işlemden kaldırılmasına, davacılar ... ve ... yönünden davanın kabulü ile davalı kooperatiften çıkarılmalarına ilişkin 02.04.2017 tarihli Olağan Genel Kurul Toplantısının 9 no'lu kararının iptaline karar verilmiştir.
 
@@ -143,6 +159,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, İstanbul Bölge Adliye Mahkemesi 45. 
 
 ## Yargıtay 6. HD 2024/4960 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1123543400)
+
 İlk Derece Mahkemesi kararına karşı davacı ve davalı kooperatif vekillerince istinaf yoluna başvurulması üzerine, Ankara Bölge Adliye Mahkemesi 27.
 
 …
@@ -152,6 +170,8 @@ Kamu düzenine aykırılık hallerinin re'sen gözetildiği, istinaf nedenleriyl
 SONUÇ: Yukarıda açıklanan nedenlerle Ankara Bölge Adliye Mahkemesi 27. Hukuk Dairesi kararına ilişkin davacı vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2024/4035 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111910000)
 
 Davalı vekili cevap dilekçesinde özetle; davacıların 14.06.2015 tarihli 2014 yılı olağan genel kurul toplantısına asaleten katıldıkları, gündem maddelerinin tamamının görüşülmesinden sonra divan başkanı tarafından muhalefet şerhi veren olup olmadığının sesli olarak sorulduğu, her iki davacının sadece gündemin 11. maddesinde alınan kararlara karşı muhalefet şerhinde bulunduğu, bunu tutanağa yazdırıp imzaladıkları, iptal konusu yaptığı "Yönetici ve Denetçi Seçimine" dair gündemin 8. maddesinde alınan kararların ve yapılan oylamaların kanuna, ana sözleşme hükümlerine uygun olduğu savunarak, davanın reddini istemiştir.
 
@@ -174,6 +194,8 @@ Yöneticilik görevi yapmak ve benzeri tüm hususlarda Yönetim Kuruluna 6 red o
 
 ## Yargıtay 6. HD 2024/2055 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1095349600)
+
 İlk Derece Mahkemesince; kooperatif ortaklığına dayalı tapu iptali ve tescil davasında, davacının yüklenici konumda olan davalı kooperatifin üyesi olduğu, davacının üyelikten kaynaklı yükümlülüklerini ifa ettiğini, niza konusu edilen dairenin arsa sahibi ile yüklenici arasındaki paylaşıma göre yüklenici kooperatife düşen daireler arasında olduğu, çekilen kur'a neticesinde de davacıya tahsis edildiği, davacının konutunun tapusunun arsa sahibi tarafından devredilmemesi nedeniyle davacıya tapu devri yapılamadığı, davacının yüklenici olan kooperatifin halefi olduğu, tapuda hak talep edebilmek için yüklenicinin edinimini tam ve eksiksiz olarak yerine getirmesi gerektiği, davalı kooperatifin (yüklenicinin) edimlerini eksiksiz yerine getirmediği, öte yandan yüklenicinin edinimini süresinde yerine getirmemesinden kaynaklı olarak açılan davada ceza-i şarta hükmedildiği, nizalı dairenin teminat niteliğinde olduğu, bu durumda davacı yararına tapu iptali ve tescil koşulları oluşmadığı gerekçesiyle, davanın reddine karar verilmiştir.
 
 …
@@ -183,6 +205,8 @@ Kamu düzenine aykırılık hallerinin resen gözetildiği, istinaf nedenleriyle
 SONUÇ: Yukarıda açıklanan nedenlerle Ankara Bölge Adliye Mahkemesi 23. Hukuk Dairesi kararına ilişkin davacılar vekilinin tüm temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 6. HD 2024/1790 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085840100)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili ...'nün, dava dışı ......Ltd. Şti.'nin ...
 
@@ -206,6 +230,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 6. HD 2024/1498 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1094591000)
+
 Mahkemece kooperatif üyeliğinden kaynaklanan tapu iptal ve tescil davasında verilen ilk kararda, davalı kooperatifin davalı ...'na ait taşınmaz üzerine inşaat yapmak üzere anlaştığı, taşınmaz üzerine yapılan birçok bağımsız bölümün halen davalı ... adına kayıtlı olduğu, davacının davalı kooperatifin inşaatında iş karşılığı üzerine bedel ödeyerek daire almak üzere anlaşma yaptığı, bu nedenle davacının kooperatif üyesi olarak kaydının bulunduğu, kooperatif ile davacı arasında söz konusu sözleşmenin feshedildiği ya da davacının edinimini yerine getirmediği yönünde herhangi bir uyuşmazlığın bulunmadığı, dava konusu edilen dairenin yapılan iş karşılığı davacıya verildiği gerekçesiyle davanın kabulüne karar verilmiştir.
 
 Mahkeme kararına karşı, davalılar ... ve ... vekillerince ayrı ayrı temyiz yoluna başvurulması üzerine; Dairemizin (kapatılan 23. Hukuk Dairesi) 12.12.2018 tarihli ve 2016/2628 E. ve 2018/5764 K. sayılı ilamıyla; davalı arsa sahibi ... tarafından diğer davalı ...'a yapılan satış işleminin davalı kooperatifin bilgisi dahilinde yapılıp yapılmadığı, davalı ...'ın davalı ... ve diğer davalı kooperatif arasındaki arsa payı karşılığı inşaat sözleşmesi ilişkisini bilip bilmediği, söz konusu bağımsız bölümün yükleniciye isabet ettiği konusunda bilgisi araştırılarak, Türk Medeni Kanunu'nun 1023. maddesi gereği iyi niyet olgusu tartışılıp oluşacak uygun sonuç dairesinde bir karar verilmesi gerektiği gerekçesiyle bozma kararı verilmiştir.
@@ -215,6 +241,8 @@ Mahkeme kararına karşı, davalılar ... ve ... vekillerince ayrı ayrı temyiz
 SONUÇ: Yukarıda açıklanan nedenlerle, davacı vekilinin temyiz sebeplerinin reddiyle usul ve kanuna uygun bulunan hükmün davalılar yararına ONANMASINA …
 
 ## Yargıtay 6. HD 2024/914 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059093900)
 
 Mahkemece, ilk bozmaya uyularak yeniden yapılan yargılama sonucunda; asıl davanın reddine, karşı davanın kısmen kabulüne karar verilmişse de yapılan temyiz ve karar düzeltme incelemesi neticesinde, Yargıtay (Kapatılan) 15. Hukuk Dairesi'nce Mahkeme kararının bozulmasına karar verilmiştir.
 

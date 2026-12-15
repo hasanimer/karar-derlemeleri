@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2020/5953 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/626779300)
+
 Davacı vekili, davacı banka ile dava dışı borçlu Koçoğlu İnşaat Sanayi Tarım ve Hayvancılık Ticaret A.Ş. arasında genel kredi sözleşmesi akdedildiğini, davalı Koçoğlu Turizm İşletmesi ve Ticaret A.Ş’nin ve dava dışı ...’nun sözleşmeye müşterek borçlu ve müteselsil kefil olduklarını, borcun ödenmemesi üzerine davalı aleyhine icra takibine geçildiğini, davalı şirketin tasfiyesiz infisahla Saray A.Ş. tarafından devralındığını, başlatılan takibe Saray Halı A.Ş. tarafından itiraz edilmesi üzerine takibin durduğunu ileri sürerek itirazın iptaline ve icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davalı şirket kefil olduğundan teminat mektubu bedellerinin, gayrinakdi kredilerin depo edilmesi yönünde açık ve net bir taahhüdü, üstlenimi ve beyanı olmadığından teminat mektubu bedelinin depo talebi ile ilgili sorumluluğunun olmadığını, çek yaprağı bedeli olarak toplam 7.000,00 TL'nin depo edilmesi talebinin de yerinde olmadığını, icra inkar tazminatını şartları oluşmadığından talep edilemeyeceğini savunarak davanın reddini istemiştir.
@@ -33,6 +35,8 @@ Davalı vekili, davalı şirket kefil olduğundan teminat mektubu bedellerinin, 
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, taraf vekillerinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle muhakeme hukukuna ve maddi hukuka uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2020/5383 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/630658800)
 
 Davacı vekili, davacı ile dava dışı Sağıroğlu İnş. Oto. Ltd.
 
@@ -50,6 +54,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle hükmün davacı yararına BOZULMASINA 
 
 ## Yargıtay 11. HD 2020/5309 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/632430000)
+
 Davalı vekili, davalının kredi sözleşmesindeki kefalet limiti ile sınırlı olmak üzere kredi borcundan sorumlu olduğunu, bu borcun da ödendiğini, davacının iddia ettiği alacağın davalının imzaladığı kredi sözleşmesinden sonra tesis edildiğini, banka tarafından davalıya gönderilen kat ihtarına karşı cevabi ihtarname gönderildiğini, bankanın bildirdiği borç miktarının kesinleşmediğini ileri sürerek davanın reddini istemiştir.
 
 Mahkemece yapılan yargılama ve benimsenen bilirkişi raporuna göre; davacı banka kredi lehtarına 06.05.2009 tarihinde 80.000,00 TL taksitli ticari kredi kullandırmış ise de, davalının 20.11.2008 tarihi itibariyle kefil olduğu, 32.000,00 TL'lik kredi limitinden mesul tutularak bu limiti aşan kısımdan sorumlu tutulmaması gerekirken 76.004,43 TL üzerinden takip başlatılmasının hatalı olduğu, icra takip tarihi itibariyle kredi limiti olan 32.000,00 TL'den sorumlu olabileceği gerekçesiyle davanın kısmen kabulüne, davacının tazminat talebinin reddine karar verilmiş, hüküm taraf vekillerinin temyizi üzerine Yargıtay 19. Hukuk Dairesi’nin 2015/1911 esas ve 2015/7451 karar sayılı ve 20.05.2015 tarihli ilamında yer alan “Dava, genel kredi sözleşmesini müşterek borçlu ve müteselsil kefil sıfatıyla imzalayan davalıya karşı başlatılan ilamsız icra takibine vaki itirazın İİK'nın 67. maddesi hükmü uyarınca iptali istemine ilişkindir.
@@ -61,6 +67,8 @@ O halde mahkemece, banka kayıtları üzerinde bankacılık işlemleri konusunda
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2020/4368 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/612420000)
 
 Davacı vekili, davalının, dava dışı şahıs ile davacı banka arasında imzalanan genel kredi sözleşmesinde müşterek borçlu müteselsil kefil olduğunu, kredi alacağının ödenmemesi üzerine hesabın kat edilerek borçlulara ihtarname gönderilmesine rağmen borcun ödenmediğini, alacağın tahsili için başlatılan takibe davalının haksız olarak itiraz ettiğini ileri sürerek, itirazın iptalini ve icra inkar tazminatının davalıdan tahsilini talep ve dava etmiştir.
 
@@ -75,6 +83,8 @@ Kredi sözleşmesinin kefili yönünden gayri nakdi kredi tutarlarının depo ed
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacı vekilinin tüm, davalı vekilinin diğer temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 19. HD 2020/879 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/588688700)
 
 Davacı vekili, davalı banka ile davacı ve dava dışı ... Halı Kilim Ltd.
 
@@ -91,6 +101,8 @@ SONUÇ: Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeple
 
 ## Yargıtay 12. HD 2019/17882 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/566413000)
+
 Alacaklı banka tarafından müteselsil kefil borçlular hakkında genel kredi sözleşmesine dayalı olarak genel haciz yolu ile ilamsız icra takibi başlatıldığı, borçluların, alacağın ipotekle temin edildiğini ve İİK'nun 45. maddesi gereğince öncelikle rehnin paraya çevrilmesi yoluyla takip yapılması gerektiğini ileri sürerek takibin iptali istemi ile icra mahkemesine başvurduğu, mahkemece takibin iptaline karar verildiği anlaşılmaktadır.
 
 İİK'nun 45. maddesi asıl borçlular ile ilgili olarak düzenlenmiş olup, alacağı rehinle temin edilen bir kimsenin “rehni veren” hakkında doğrudan doğruya genel haciz yolu ile takibe geçmesini önlemekte ve rehinle temin edilmiş bir alacağın borçlusu iflasa tâbi şahıslardan olsa bile, alacaklının yalnız rehnin paraya çevrilmesi yoluyla takip yapabileceğine ilişkin bulunmaktadır. Ancak müteselsil kefilin ipoteğin paraya çevrilmesi yolu ile takip yapılmadan takip edilebilmesi için TBK'nun 586. maddesinde yazılı şartlardan birinin bulunması gerekir. 6098 Sayılı Türk Borçlar Kanunu'nun müteselsil kefalet başlıklı 586. maddesinde (eski Borçlar Kanunu'nun 487. maddesi) ise, “Kefil, müteselsil kefil sıfatıyla veya bu anlama gelen herhangi bir ifadeyle yükümlülük altına girmeyi kabul etmişse alacaklı, borçluyu takip etmeden veya taşınmaz rehnini paraya çevirmeden kefili takip edebilir. Ancak, bunun için borçlunun, ifada gecikmesi ve ihtarın sonuçsuz kalması veya açıkça ödeme güçsüzlüğü içinde olması gerekir” hükmü yer almaktadır.
@@ -100,6 +112,8 @@ Alacaklı banka tarafından müteselsil kefil borçlular hakkında genel kredi s
 SONUÇ : Alacaklının karar düzeltme isteminin kabulü ile Dairemizin 06.02.2019 tarih, 2018/10575 E. - 2019/1492 K. sayılı onama ilamının kaldırılmasına …
 
 ## Yargıtay 19. HD 2019/5520 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560404400)
 
 Davacı vekili, davalılardan ... Motorlu Araçlar Otomotiv Tic. Ltd.
 
@@ -119,6 +133,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalılar vekilinin sa
 
 ## Yargıtay 19. HD 2019/5159 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559000200)
+
 Davalı banka vekili,husumetin bankaya yöneltilemeyeceğini,ipoteğin diğer davalı ...'na devredildiğini, davalı ...'nun şirketin tek ortağı olmadığı için müteselsil kefil sıfatıyla ayrıca imzasının alındığını ve bu sıfatla da borcu ödemiş olduğunu, 6098 sayılı TBK'nun 598.maddesindeki 10 yıllık sürenin geçmesiyle kefaletin son bulacağına dair iddiasının yersiz olduğunu, sözleşme tarihinde yürürlükte olan 818 sayılı B.K'nun 492-494 maddelerinde böyle bir sürenin ön görülmediğini savunarak davanın reddini istemiştir.
 
 …
@@ -136,6 +152,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle Ankara Bölge Adliye Mahkemesi 22. Huku
 
 ## Yargıtay 23. HD 2019/4950 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/561678800)
+
 Davacı vekili, dava dışı ...’un davalı kooperatiften çektiği kredi borcuna müvekkilinin iradesi dışında kefil olduğunu kefaletten dolayıda müvekkili taşınmazına ipotek tesis edildiğini, müvekkilinin alzheimer hastası olduğunu, yapılan işlemlerden sorumlu olmadığını, işlemler esnasında müvekkilinin Konya da hazır olarak bulunup ipotek tesis ettirmediğini, müvekkilinin damadı tarafından kandırılarak boş kağıda imzasının alınıp dava konusu işlemlerin yapıldığını bu hususta kooperatif yöneticilerinin uydurma evraklarla işlem yaptığından bahisle Dinar Ağır Ceza Mahkemesinin 2011/61 Esas sayılı dosyası ile yöneticiler aleyhine kamu davasının yürütüldüğünü, müvekkilinin fiil ehliyetinin olmadığını, kooperatif tarafından kredi borcuna kefillikten dolayı başlatılan takibin haksız ve hukuksuz olduğunu ileri sürerek Dinar İcra Müdürlüğünün 2010/2264 Esas sayılı takip dosyasının ve borca konu ipotek hakkının iptal edilmesi ile borçlu olmadığının tespitini talep ve dava etmiştir.
 
 Davalı vekili, davanın yetkisiz mahkemede açıldığını, esas bakımından da davanın reddini istemiştir.
@@ -152,6 +170,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, hükmün BOZULMASI
 
 ## Yargıtay 19. HD 2019/3929 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/515436000)
+
 Davacı vekili, davacı ile dava dışı Arya Zeytincilik Yemekçilik Gıda İç Tek. … Ltd. Şti. arasında düzenlenen kredi sözleşmelerinin kefili olan davalının teminat olarak 15.11.2011 tarihli ipotek sözleşmesiyle taşınmazlarının tapu kaydına ipotek tesis ettirdiğini, ipotek sözleşmesinin 5. maddesinde tesis edilen ipoteğe ilaveten ipotek tutarı kadar müteselsil kefil sıfatıyla da ayrıca sorumlu olmayı kabul ettiğini, dava dışı borçlu şirketin kredi borcunu ödememesi üzerine keşide edilen ihtarnamelerin de sonuçsuz kaldığını, alacağın tahsili için davalı aleyhine başlattıkları icra takibine vaki haksız itiraz üzerine takibin durduğunu iddia ederek itirazın iptali ile % 20 oranında icra inkar tazminatının davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, davacı ile dava dışı şirket arasında imzalanan ve takibe dayanak olan 13.12.2013 tarihli genel kredi sözleşmesi ve business kart sözleşmesinde davalının kefaletinin olmadığını, davalının iki taşınmazında dava dışı şirketin borcuna karşılık 15.11.2011 tarihinde 150.000,00 TL limitle davacı yararına ipotek tesis ettirdiğini, ipotek limiti 150.000,00 TL'nin de ödendiğini, davalının imzaladığı ipotek sözleşmesinin 15.11.2011 tarihli olup, takibe dayanak kredi sözleşmelerinin bu ipotek kapsamında kalmadığını, ipotek sözleşmesinin 5. maddesinin TBK’nın 21. maddesine aykırı olduğunu, kefalet tarihi itibariyle evli olan davalının TBK'nun 584. maddesince eşinin rızasının da alınmadığını, kefalet sözleşmesi imzalanırken davalının kefillik hususunda bilgilendirilmediğini savunarak davanın reddi ile %20 kötüniyet tazminatına hükmedilmesini istemiştir.
@@ -167,6 +187,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 19. HD 2019/1457 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/501859500)
+
 Mahkemece yapılan yargılama, toplanan deliller ve benimsenen bilirkişi raporuna göre, davacı banka ile dava dışı borçlu ... Petrol ...
 
 …
@@ -176,6 +198,8 @@ Dava kefalet sözleşmesinden kaynaklanan alacağa ilişkin itirazın iptali ist
 SONUÇ: Yukarıda açıklanan nedenlerle hükmün BOZULMASINA …
 
 ## Yargıtay 23. HD 2019/666 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/483711300)
 
 Davacı vekili, davacının ortağı olduğu ...Sorumlu Tarımsal Kalkınma Kooperatifine davalı idarenin bir kısım krediler verdiğini, kooperatif tarafından borcun ödenmemesi üzerine doğrudan kefil durumunda olan müvekkili aleyhine haksız başlatılan ... takibine süresinde itiraz edilmemesi üzerine kesinleştiğini, davalının önce kooperatife başvurmasının gerektiği, kooperatif ortaklarının sorumluğunun ise ortaklık paylarıyla sınırlı ve ikinci dereceden olduğunu, davalı idarenin aynı alacaktan dolayı birden fazla ... takibi başlattığını ileri sürerek müvekkilinin ... Müdürlüğünün 2009/254 Esas sayılı ... dosyasında borçlu olmadığının tespiti ile %40 kötü niyet tazminatını talep ve dava etmiştir.
 
@@ -193,6 +217,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalı vekilinin temyiz itirazlarını
 
 ## Yargıtay 13. HD 2018/4856 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/425309300)
+
 Davacı, davalının dava dışı Milli ... Bankası A.Ş.’den kullandığı krediye kefil olduğunu, davalı tarafından kredi borcunun ödenmemesi nedeniyle başlatılan icra takibi sonucu 7.509,67 TL ödeme yaparak borcun tamamına ödediğini, ödenen bedelin tahsili amacıyla davalı aleyhine ... 14.
 
 …
@@ -204,6 +230,8 @@ Bir hukuki işlemin sadece 6502 sayılı yasada düzenlenmiş olması tek başı
 SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle temyiz olunan hükmün BOZULMASINA …
 
 ## Yargıtay 11. HD 2018/4008 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/425765300)
 
 Davacı vekili, davalı ... Tarım Ürünleri Temizlik Şirketi hakkında ... İcra Müdürlüğünün 2010/2012 E. sayılı takip dosyası ile ipoteğin paraya çevrilmesi yolu ile takip başlattıklarını ve ipoteği çözdürüp 23.000,00 TL tahsil ettiklerini, ardından diğer borçlular/davalılar hakkında...
 

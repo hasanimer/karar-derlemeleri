@@ -39,6 +39,8 @@ Asıl ve birleşen davada davalı vekilinin istinaf başvurusunun HMK'nın 353(1
 
 ## Ankara BAM 21. HD 2026/601 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1209712600)
+
 Davacı vekili dava dilekçesinde özetle; dava dışı ... Petrol Hizmetleri Sanayi ve Ticaret Limited Şirketi ile temlik veren dava dışı ... arasında 28.05.2004 tarihinde kredi sözleşmesi imzalandığını, davalılar ... ile ...'in sözleşmeye kefil sıfatı ile imza attığını, sözleşmeye istinaden dava dışı şirkete kredi kullandırıldığını, borçluların krediye ilişkin borçları ödemediğini, borçlulara ihtarname gönderildiğini, akabinde Ankara 20. İcra Müdürlüğü'nün 2016/3876 E.
 
 …
@@ -62,6 +64,8 @@ Ankara 8. Asliye Ticaret Mahkemesi'nin 30/05/2023 tarih 2022/353 Esas 2023/341 K
 
 ## Ankara BAM 21. HD 2026/543 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1207959900)
+
 Davalı vekili cevap dilekçesinde özetle; müvekkilinin davacıya konkordato projesi dışında hiçbir kusur ve sorumluluğu bulunmadığını bildirerek davanın reddini istemiştir.
 
 …
@@ -81,6 +85,8 @@ Taraf vekillerinin istinaf itirazları incelendiğinde, açılan dava, çekişme
 Taraf vekilinin istinaf başvurularının HMK'nın 353/(1)-b.1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## Adana BAM 9. HD 2026/307 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1195993700)
 
 Davacı vekili dava dilekçesinde özetle; dava dışı temlik veren ... A.Ş. ile ...İnşaat Taahhüt İth. İhr.
 
@@ -102,6 +108,8 @@ Dosyadaki belgelere, kararın dayandığı delillerle, usul ve yasaya uygun gere
 
 ## İstanbul BAM 13. HD 2025/1786 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183694500)
+
 10 yıllık sürenin tamamlanması ile birlikte kefilin yükümlülüğü kendiliğinden (yasa gereği ortadan kalkar).. Kefalet süresinin dolduğu yargıç tarafından görevinden ötürü göz önünde tutulur.." (Prof.Dr. C.Yavuz Borçlar Hukuku s.1472 vd)"... 10 yılın geçmesi ile borç kendiliğinden ortadan kalkar, kefalet için getirilen yasal en yüksek (azami) süreye ilişkin düzenleme başka bir hiçbir hukuk sisteminde bulunmamaktadır. Amaç, kefili belli bir süre geçtikten sonra kefillik bağından kurtarmaktır..." (Nihat Yavuz, Kefalet Sözleşmesi s.3085 ) "... Kefilin sorumlu tutulabileceği 10 yılık süre kefalet sözleşmesinin meydana geldiği andan itibaren işlemeye başlar... 10 yıllık süre bir zamanaşımı süresi olmadığına göre kesilme ve durma da söz konusu olmaz..." (Doç. Dr. Burak Özen Kefalet Sözleşmesi s. 578 vd) "... Yeni Borçlar Kanununda sona ermeyle ilgili emredici nitelikte hükümler varsa bunlar -sözleşmede örneğin feragat ile ilgili hüküm olsa da olmasa da - 01/07/2012 tarihinden sonraki sona ermelerde uygulanacaktır... (kefalet sözleşmesinde ) 10 yıllık süre daha önce sona ermiş ise yürürlük yasasının 5. Maddesi göz önünde tutulacaktır...
 Gerçek kişilerin verdiği kefaleti sona erdiren 10 yılın hak düşürücü süre olarak kabul edilip edilmemesi 5. Maddenin uygulanması bakımından farklı sonuçlar verecektir...Hak düşürücü süre olarak kabul edilirse 01/07/2012 tarihinden önce 10 yılı dolduran kefaletlerde alacaklı 5. Maddenin tanıdığı 1 yıllık ek süreden yararlanacak ve 01/07/2013 tarihine kadar kefili dava edebilecektir...(Prof. Dr. ...-TBK'nin Yürürlüğü ve Uygulama Şekli Hakkındaki Kanunun Bankacılık İşlemleri Açısından Değerlendirilmesi- İstanbul, 15/06/2012-Türkiye Bankalar Birliği Yayını)"....6101 sayılı TBKYUŞHK'un 5/2. Maddesine göre TBK ile hak düşürücü süre veya özel bir zamanaşımı süresi ilk defa öngörülmüş olup da başlangıç tarihi itibariyle bu süre dolmuşsa, hak sahipleri TBK'nin yürürlüğe girdiği tarihten başlayarak bir yıllık ek süreden yararlanır. Aynı kanunun 6. maddesine göre bu kanunun 5.
 
@@ -114,6 +122,8 @@ Davacının istinaf başvurusunun KABULÜ ile; İstanbul 7. Asliye Ticaret Mahke
 
 ## İstanbul BAM 44. HD 2025/1509 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184206400)
+
 HMK'nın 355. Maddesi gereği, kamu düzenine aykırılık teşkil eden hususlar hariç tutularak, istinaf neden ve gerekçeleri ile sınırlı olmak üzere yapılan incelemede;Dava, finansal kiralama sözleşmesine dayalı alacağın tahsili amacıyla başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.İstanbul 25. İcra Müdürlüğünün ... Esas sayılı dosyası incelendiğinde, davacı alacaklı tarafından dava dışı asıl borçlu Dermales şirketi ile davalı kefillerden asıl alacak, işlemiş faiz ve yıllık adi kanuni faiz olmak üzere toplam 500,99 USD alacağın tahsili için 06.12.2021 tarihinde ilamsız takibe geçildiği , ödeme emrinin davalı borçlulara 14.12.2021 tarihinde tebliğ edildiği, davalı borçlular tarafından süresi içerisinde 21/12/2021 tarihli dilekçe ile ödeme emrine, icra dairesinin yetkisine itiraz edildiği ve takibin davalı borçlu yönünden durduğu , davanın süresinde açıldığı anlaşılmıştır. İcra takibinde asıl borçlu şirket yönünden İstanbul İcra Dairelerinin yetkili olduğu anlaşıldığından müteselsil kefiller yönünden de dava şartı olan yetkili icra dairesinde geçerli bir icra takibi bulunduğu görülmüştür. Davacı banka ile dava dışı ...
 Lazer Epilasyon Estetik Merkezi ve Dış Ticaret Ltd. Şti. arasında Beşiktaş 16. Noterliğinin 12.11.2010 tarihli, 155052 yevmiye numaralı ve 108577 sözleşme numaralı Finansal Kiralama Sözleşmesi Beşiktaş 16. Noterliğinin 28.12.2010 tarihli, ... yevmiye numaralı ve 108750 sözleşme numaralı Finansal Kiralama Sözleşmesi, Beşiktaş 16. Noterliğinin 04.03.2011 tarihli, ... yevmiye numaralı ve ... sözleşme numaralı Finansal Kiralama Sözleşmesi ile Beşiktaş 16. Noterliğinin 15.03.2011 tarihli, ... yevmiye numaralı ve ... sayılı Finansal Kiralama Tadil Sözleşmesi imzalandığı, bu sözleşmelerde davalıların kefil sıfatıyla yer aldıkları görülmüştür.
 Sözleşmelerin düzenlendiği tarihe göre, 818 sayılı BK.125 maddesi gereğince alacağın 10 yıllık zamanaşımına tabi olduğu, 6098 sayılı TBK 598/2 maddesine göre, gerçek kişi tarafından verilmiş olan her türlü kefaletin, buna ilişkin sözleşmenin kurulmasından başlayarak on yılın geçmesiyle kendiliğinden ortadan kalkacağının düzenlendiği, bu düzenlemenin hak düşürücü süre niteliğinde olduğu bu nedenle sürenin ihtarname tebliği ile kesilmesi durması gibi bir durumun bulunmadığı dolayısıyla 10 yıllık kefalet süresinin yukarıda yer verilen sözleşme tarihlerine göre 12.11.2020, 28.12.2020, 04.03.2021 15.03.2021 tarihlerinde dolduğu, 6101 sayılı TBK'nın uygulama şekli hakkındaki kanunun 5/2 maddesindeki 1 yıllık ek süre koşullarının da Kanun’un yürürlüğe girdiği 01/07/2012 tarihinde bu sürelerin dolmamış olması nedeniyle uygulanmasına imkân bulunmadığı, 06.12.2021 icra takip ve dava tarihi olan 26/06/2024 itibarıyla gerçek kişi kefiller yönünden hak düşürücü süre içinde talepte bulunulmadığı , davanın açılmadığı söz konusu sözleşmeler yönünden kefalet için hak düşürücü sürelerin dolduğu anlaşılmıştır.Sonuç olarak ilk derece mahkemesi kararında gösterilen yasal ve yeterli gerekçeye göre
@@ -124,6 +134,8 @@ kurulan hükümde bir isabetsizlik bulunmadığı, davacı vekilinin, istinaf ba
 Usûl ve yasaya uygun İstanbul 8. Asliye Ticaret Mahkemesi'nin 29/01/2025 tarih ve 2024/367 E., 2025/65 K. sayılı kararına karşı davacı vekili tarafından yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2025/1398 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1179967700)
 
 Davacı vekili 18.11.2019 tarihli dilekçesiyle; Kefaletin ortaklığa bağlı bir müessese olmadığını, bu nedenle davalı ...’ın asıl borçlu şirketin ortaklığından ayrılmış olması kefaletini sona erdiren bir işlem olmadığını, takip talebinde bütün davalıların tüm borçtan sorumlu olduklarını, ihtarnameye konu kredi alacaklarının farklı faiz oranlarına tabi olmasından kaynaklandığını, ticari kart ile ilgili itirazların sözleşmenin 9.18 maddesinde görüleceği üzere dayanıksız olduğunu, Davalı ...’ın 2.000.000,00 TL tutarlı sözleşmeye kefil olduğu hususu gözönüne alındığında kefaletini aşan bir talepte bulunulmadığını ve kefalet dışında herhangi bir alacak talep edilmediğini beyan etmiştir.
 
@@ -170,6 +182,8 @@ Taraflar arasında ... Noterliği'nin .. yevmiye nolu düzenleme şeklinde finan
 
 ## İstanbul BAM 13. HD 2025/1052 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1160962000)
+
 Dava; hisse devir sözleşmesinden doğan cezai şart alacağının tahsili amacıyla başlatılan icra takibine vaki itirazın iptali istemine ilişkin olup, mahkemece davanın kısmen kabulüne karar verilmiş, karara karşı taraf vekillerince istinaf kanun yoluna başvurulmuştur.
 
 …
@@ -186,6 +200,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Tarafların istinaf başvuruların�
 
 ## Ankara BAM 21. HD 2025/1050 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1175498200)
+
 Mahkemece; davalının genel kredi sözleşmesinde dava dışı asıl borçlu ...'ye yöntemine uygun bir şekilde müteselsil sıfatı ile kefil olduğu, davacı banka tarafından dava dışı şahsa kullandırılan kredilerin vadesinde ödenmediği, bunun üzerine asıl borçlu ve davalı kefile hesap kat ihtarının gönderildiği, ihtarın tebliğ edildiği, davalının takip tarihi itibari ile sorumlu olacağı miktarların tespiti amacıyla alınan denetime ve hüküm vermeye elverişli bilirkişi asıl ve ek raporundaki hesaplamaların esas alındığı, alacağın likit olduğu gerekçesiyle asıl davanın kısmen kabulüne, davalının Ankara 8.İcra Müdürlüğü'nün 2021/76 sayılı takip dosyasına yaptığı itirazın 85.202,51 TL asıl alacak, 14.258,86 TL işlemiş faiz ve 257,82 TL BSMV olmak üzere toplam 99.719,19 TL alacak bakımından iptali ile takibin kaldığı yerden aynı şartlarda devamına, 17.040,50 TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine, fazlaya ilişkin istemin reddine, birleşen davanın kısmen kabulüne, davalının Ankara 8.İcra Müdürlüğü'nün 2021/78 sayılı takip dosyasına yaptığı itirazın 76.493,40 TL asıl alacak, 17.895,71 TL işlemiş faiz ve 304,41 TL BSMV olmak üzere toplam 94.693,52 TL alacak bakımından
 iptali ile takibin kaldığı yerden aynı şartlarda devamına, 15.298,68 TL icra inkar tazminatının davalıdan alınarak davacıya verilmesine, fazlaya ilişkin istemin reddine karar verilmiştir.
 
@@ -200,6 +216,8 @@ Davacı yan genel kredi sözleşmesinden kaynaklanan kredi alacağı bulunduğun
 TBK'nun 586/1. maddesi uyarınca kefile başvurulabilmesi için TBK'nun 590/3. maddesindeki koşulun da gerçekleşmiş olması gerekir. TBK'nun 590/3. maddesi "Asıl borcun muaccel olması, alacaklı veya borçlunun önceden süre içeren bildirimde bulunmasına bağlıysa, kefalet borcu için bu süre, bildirimi kefile yapıldığı tarihte işlemeye başlar." hükmünü içermektedir.
 
 ## Ankara BAM 21. HD 2025/766 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1158602100)
 
 Davacı vekili dava dilekçesinde özetle; dava dışı borçlu ... Tic. A.Ş.’ye imzalanan Genel Kredi Sözleşmesi çerçevesinde davacı Bankaca kredi tesis edildiği, davalı borçlular ...
 

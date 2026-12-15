@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 13. D. 2021/4700 E., 2021/5198 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/783237300)
+
 Davacı tarafından, Mahkeme kararı gerekçesinin hatalı olduğu, ihale konusu iş gereğince ihaleye teklif veren tüm şirketlerin harita mühendislik bürosu/şirketi olması gerektiği, ihaleye orman mühendisi bürosu/şirketi katılmaması gerektiği, ihale konusu işin sadece harita ve kadastro mühendislerinin işi olduğu ileri sürülmektedir.
 
 …
@@ -33,6 +35,8 @@ KARŞI TARAFIN SAVUNMASI : Davacı tarafından, 6381 sayılı Kanun gereğince o
 Dava konusu işlemlerin yukarıda özetlenen gerekçeyle iptali yolundaki … İdare Mahkemesi'nin … tarih ve E:… , K:… sayılı temyize konu kararında, 2577 sayılı İdari Yargılama Usulü Kanunu'nun 49. maddesinde sayılan bozma nedenlerinden hiçbirisi bulunmadığından anılan Mahkeme kararının ONANMASINA …
 
 ## Danıştay 8. D. 2019/3289 E., 2021/3411 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676110200)
 
 İlk Derece Mahkemesi kararının özeti: ....
 
@@ -47,6 +51,8 @@ Asliye Hukuk Mahkemesi'nin … tarihli, E:…, K:… sayılı kararı ile orman 
 
 ## Danıştay 8. D. 2018/4161 E., 2021/3409 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/676099500)
+
 Uyuşmazlıkta, Antalya İli, Aksu İlçesi, ... Mahallesi, ... Mevkii ... ada ... parselde bulunan dava konusu taşınmazın geldisi olan … parsel sayılı taşınmazın 1942 yılında yapılan ve kesinleşen orman tahdit sınırlarında iken kadastro çalışmaları kapsamında iyi niyetle zilyedinde(tasarrufunda) bulundurduğundan müteveffa … ile toplam 26 kişi adına adına tespit gördüğü, 1976 yılında ise 2/B maddesi uygulaması yapılarak Hazine adına orman sınırları dışına çıkarıldığı, Maliye Hazinesince açılan tapu iptal davasında ...
 Asliye Hukuk Mahkemesi'nin … tarihli, E:…, K:… sayılı kararı ile dava konusu edilen … parselin "B" ile işaretli 26.900,00 m2 lik kesiminin 1953 yılında Maki Tefrik Komisyonunca makilik alan olarak tefrik edildiği, Devlet ormanlarının bir kesiminin makilik alan olarak tefrik edilmesinin o yerin Devlet ormanı olmadığını göstermeyeceği, Devlet orman sahası dışına çıkarılmadığı sürece makilik alan olarak tefrik edilen yerlerin Devlet ormanı sayılmaya devam edeceği, bu yerlerin zilyetlikle kazanılmasının mümkün olmayacağı, bu yerlerde hak düşürücü süreninin de geçerli olmayacağı, anılan parselin "C" ile işaretli 3.600,00 m2 lik kesiminin dayandığı tapunun kapsamında kalmadığı gerekçesiyle … parselin toplam 30.500,00 m2 lik kesminin tapu kaydının iptal edildiği anlaşılmaktadır.
 
@@ -56,11 +62,15 @@ Asliye Hukuk Mahkemesi'nin … tarihli, E:…, K:… sayılı kararı ile dava k
 
 ## Danıştay 6. D. 2019/802 E., 2021/3123 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/673298400)
+
 Diğer taraftan, imar mevzuatında 6831 sayılı Orman Kanununun 2/B maddesi uyarınca hazine adına orman sınırları dışına çıkarılan taşınmazların planlamaya tabi tutulmayacağına ilişkin bir düzenleme bulunmamakta olup 6831 sayılı Orman Kanununun 2/B maddesi uyarınca orman sınırı dışına çıkarılan taşınmazların yapılaşmaya açılması yönünde plan kararları alınması ve parselasyon işlemine tabi tutulması mümkündür.
 
 Açıklanan nedenlerle, dava konusu işlemin iptali yolunda ... İdare Mahkemesince verilen … tarihli, E:…, K:… sayılı kararın yukarıda belirtilen gerekçeyle ONANMASINA …
 
 ## Danıştay 8. D. 2019/4046 E., 2021/2953 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/687049300)
 
 …
 
@@ -71,6 +81,8 @@ Açıklanan nedenlerle, dava konusu işlemin iptali yolunda ... İdare Mahkemesi
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının ONANMASINA …
 
 ## Danıştay 10. D. 2021/555 E., 2021/2811 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/685510500)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; Danıştay Onuncu Dairesi'nin 12/02/2019 tarih ve E:2019/90, K:2019/1129 sayılı süre ret kararının bozulmasına ilişkin bozma kararına uyularak, dava konusu taşınmazın herhangi bir kültür bitkileri yetiştiriciliği için kullanılmadığı, orman vasfının kaybettirildiği, taşınmazın konumu, toprak özellikleri ve kullanım durumuna göre, zeytin ağaçları ile kaplı olduğu, bu vasfı itibariyle “Tabiatı Koruma Alanı” vasfında olmadığı hususlarının keşif ve bilirkişi incelemeleri neticesinde tespit edildiği gerekçeleriyle dava konusu işlemlerin anılan taşınmaza ilişkin kısımlarının iptaline karar verilmiştir.
 
@@ -86,6 +98,8 @@ Dava konusu işlemlerin iptaline ilişkin temyize konu ... İdare Mahkemesinin �
 
 ## Danıştay İdare Dava Daireleri Kurulu 2020/694 E., 2021/2107 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/726637300)
+
 Aynı Kanun'un ''2/A veya 2/B belirtmelerinin terkini ve iade edilecek taşınmazlar'' başlığını taşıyan 7. maddesinde; ilgililer tarafından idareye başvurulması ve idarece bu başvuru üzerine veya resen yapılan inceleme ve araştırma sonucunda doğruluğu tespit edilmesi hâlinde; tapu ve kadastro veya imar mevzuatına göre ilgilileri adına oluşturulan ve tapuda halen kişiler adına kayıtlı olan taşınmazlardan Hazine adına orman sınırı dışına çıkarıldığı gerekçesiyle tapu kütüklerine 2/A veya 2/B belirtmesi bulunan veya konulan taşınmazların tapu kayıtlarının bedel alınmaksızın geçerli kabul edileceği ve tapu kütüklerindeki 2/A veya 2/B belirtmelerinin terkin edilerek tescillerinin aynen devam edeceği, aynı gerekçeyle bu nitelikteki taşınmazlar hakkında dava açılmayacağı, açılan davalardan vazgeçileceği, açılan davalar sonucunda tapularının iptaliyle Hazine adına tesciline karar verilen, kesinleşen ve tapuda henüz infaz edilmeyen taşınmazlar hakkında da aynı şekilde işlem yapılacağı, ancak bu kararlardan infaz edilerek tapuda Hazine adına tescil edilen taşınmazların ise, ilgilileri tarafından bu Kanun'un yürürlüğe girdiği tarihten itibaren iki yıl içinde idareye başvurulması hâlinde,
 bedelsiz olarak önceki kayıt maliklerine veya kanuni mirasçılarına iade edileceği kuralının yer aldığı;
 
@@ -94,6 +108,8 @@ bedelsiz olarak önceki kayıt maliklerine veya kanuni mirasçılarına iade edi
 Davanın yukarıda açıklanan gerekçeyle reddine ilişkin Danıştay Sekizinci Dairesinin temyize konu 17/04/2018 tarih ve E:2014/1907, K:2018/2156 sayılı kararının ONANMASINA …
 
 ## Danıştay 8. D. 2019/526 E., 2021/1547 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668556400)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -107,6 +123,8 @@ Dosyanın incelenmesinden; davacı ...'nın ... Asliye Ceza Mahkemesinin ... tar
 
 ## Danıştay İdare Dava Daireleri Kurulu 2019/2669 E., 2021/490 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/688951000)
+
 Yönetmeliğin 14. maddesinin (h) bendi ile getirilen düzenlemede, 6831 sayılı Orman Kanunu'nun 1. maddesinin (D) bendinde ifade edilen orman sayılmayan yerlerin niteliğinin açıklandığı; (s) bendinde ise, orman içi açıklıkların orman olduğunda ihtilaf bulunmadığı, 6831 sayılı Kanun'da da orman sayılmayan yerler arasında olmadığı, ancak orman kadastro komisyonu tarafından mevcut bilgi ve belgelere göre orman sayılmayan yer kararı verilerek, 2/B şartlarını taşıması halinde orman sınırı dışına çıkarılabilecek vatandaşın kullandığı tarım arazilerinin orman içi açıklık kavramından farklı nitelikte olduğu anlaşıldığından düzenlemede hukuka aykırılık bulunmadığı;
 
 …
@@ -114,6 +132,8 @@ Yönetmeliğin 14. maddesinin (h) bendi ile getirilen düzenlemede, 6831 sayıl�
 Davanın kısmen reddi, kısmen dava konusu düzenlemenin iptali, kısmen karar verilmesine yer olmadığına ilişkin Danıştay Sekizinci Dairesinin 16/01/2019 tarih ve E:2013/2802, K:2019/129 sayılı kararının temyize konu davanın reddine ve Yönetmeliğin 14. maddesinin (ğ) bendi yönünden verilen karar verilmesine yer olmadığına ilişkin kısmının ONANMASINA …
 
 ## Danıştay İdare Dava Daireleri Kurulu 2019/3414 E., 2021/481 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/688947400)
 
 Davacılar tarafından, davalı idarenin dava konusu Yönetmeliği çıkarma yetkisi olmadığı, Mera Kanunu'nda orman içi yayla alanları da dahil olmak üzere detaylı düzenlemeler bulunduğu, bu düzenlemelerin yaylaların korunması amacına uygun olduğu, dava konusu Yönetmelik ile Mera Kanunu'ndaki yetkilerin amacını ve kapsamını aşacak şekilde davalı idareye geniş yetkiler verildiği, köylülerin faydalandığı yaylalarda bulunan evlere dava konusu Yönetmelik ile idarece hukuka aykırı şekilde el konulacağı ve kullanım için kira bedeli talep edileceği, bu evlerin yöre insanı olmayan, yaylacılık yapmayan kişilere de kiraya verilebilmesine imkan tanındığı, Köy Kanunu'na aykırı düzenleme yapıldığının ileri sürüldüğü;
 
@@ -124,6 +144,8 @@ Anayasa'nın 169. maddesinin Devlete, en önemli doğal kaynaklarımızdan biri 
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Sekizinci Dairesinin temyize konu 16/01/2019 tarih ve E:2013/8268, K:2019/130 sayılı kararının ONANMASINA …
 
 ## Danıştay 8. D. 2018/4441 E., 2020/6117 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/647646000)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı karar ile; davacının mülkiyeti Hazineye ait, Muğla İli, Fethiye İlçesi, … Köyünde bulunan, … ada, … parsel sayılı taşınmazdaki zilyetlik şerhinin iptaline yönelik davalı idarece açılan davada, … Kadastro Mahkemesi'nin … günlü ve E:…, K:… sayılı kararı ile 6292 sayılı Kanunun 9.maddesinin 2.bendi uyarınca davanın durdurulmasına karar verildiği, bu kararın temyiz incelemesi soncunda ...
 
@@ -137,11 +159,15 @@ Aynı Kanun'un "Davalar" başlıklı 9. maddesinin 2. fıkrasında; "Bu Kanuna g
 
 ## Danıştay 8. D. 2016/12108 E., 2020/5517 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/639650200)
+
 Bu durumda, yukarıda ayrıntısı yer alan ilkelerden hareketle, dava konusu taşınmazların tapu kaydının, Hazine adına orman sınırı dışına çıkarıldığı gerekçesiyle Hazine tarafından açılan davalar sonucunda iptal edilerek, taşınmazların 2/A veya 2/B niteliğinde Hazine adına tescil edilmediği, aksine taşınmazların öncesinin orman olduğu gerekçesiyle tapularının iptal edildiği ve orman vasfıyla Hazine adına tescil edildiği, bu nedenle taşınmazın (daha sonradan Hazine adına orman sınırları dışına çıkarılmış olsa dahi) 6292 sayılı Kanunun 7. maddesinde iade edilecek taşınmazlar arasında sayılmadığı anlaşıldığından, dava konusu işlemde hukuka aykırılık görülmemiştir.
 
 Açıklanan nedenlerle; .... İdare Mahkemesinin temyize konu kararının bozulmasına …
 
 ## Danıştay 8. D. 2019/1058 E., 2020/5022 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/637081200)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı karar ile; ortada kadastro mevzuatına göre oluşturulmuş ve iptal edilmiş bir tapu kaydının bulunmaması, ayrıca bedelsiz iade şartlarından yararlanılabilmesi için tapu kütüğünde 2/A veya 2/B belirtmelerinin de bulunmasının gerekmesi karşısında, yasada aranan koşulları taşımadığı anlaşılan başvurunun reddine ilişkin dava konusu işlemlerde hukuka aykırılık bulunmadığı gerekçesiyle davanın reddine karar verilmiştir.
 
@@ -155,6 +181,8 @@ KARŞI TARAFIN SAVUNMASI : Davacı vekili tarafından, dava konusu parselin kada
 
 ## Danıştay 8. D. 2019/4191 E., 2020/4433 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/627850000)
+
 6292 sayılı Kanunun 7. maddesinde, bedelsiz olarak iade edilecek taşınmazların nitelikleri açıkça ifade edilmiş olup, Kanunun lafzından "hazine adına orman sınırı dışına çıkarıldığı gerekçesiyle Hazine tarafından açılan davalar sonucunda tapuları iptal edilen ve 2/A veya 2/B niteliğinde Hazine adına tescil edilen taşınmazların" iade kapsamında olduğu, orman vasfında olduğu gerekçesiyle tapuları iptal edilen ve orman vasfıyla Hazine adına tescil edilen taşınmazların (daha sonradan Hazine adına orman sınırları dışına çıkarılmış olsa dahi) ise iade edilecek taşınmazlar arasında sayılmadığı anlaşılmaktadır.
 
 …
@@ -162,6 +190,8 @@ KARŞI TARAFIN SAVUNMASI : Davacı vekili tarafından, dava konusu parselin kada
 Açıklanan nedenlerle, davacının temyiz isteminin reddiyle … İdare Mahkemesince verilen ve hüküm fıkrası itibarıyla hukuka uygun bulunan kararın yukarıda belirtilen gerekçeyle onanmasına …
 
 ## Danıştay 10. D. 2001/4024 E., 2003/3910 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/18161900)
 
 Sözkonusu Yasa maddesinde düzenlenmiş olan 6831 sayılı Yasanın 2/B maddesi uyarınca hazine adına tescil edilmek üzere orman sınırları dışına çıkarılan yerlerden ecrimisil alınmaması durumunun; ancak 2924 sayılı Yasanın 11 ve 12.maddelerinde öngörülen satış işlemlerinin yapılması koşuluyla sınırlandırıldığı, yasa koyucunun buradaki asıl amacının orman sınırları dışına çıkarılan yerlerden hiçbir şekilde ecrimisil alınmaması değil, sadece satış işlemlerine başlanılmış olması halinde bu tarihten itibaren satış işlemleri tamamlanıncaya kadar geçen sürede ecrimisil alınmaması olduğu açıktır.
 
@@ -171,10 +201,14 @@ Temyizen incelenen karar, usul ve hukuka uygun olup, dilekçede ileri sürülen 
 
 ## Danıştay 2. D. 2001/413 E., 2001/1097 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17675300) ⚠ Bedesten künyesindeki karar tarihi (05.04.2001) metindeki hüküm tarihiyle (20.04.2001) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Haklarında soruşturma izni verilen …, … ile …'nın, 6831 sayılı Orman Kanununun 3302 sayılı Yasa ile değişik 2/b maddesinin uygulanması sonucu orman sınırları dışına çıkarılan ve … Asliye Hukuk Mahkemesinin … gün ve … sayılı kararı ile …
 Dairesinin … gün ve … sayılı ilamı gereğince hazine adına tesciline karar verilen ve … gün ve … yevmiye nolu işlem ile hazine adına tescil edilen Yavuztürk Mahallesi, … pafta, … ada, … nolu parselde mülkiyet ihtilafı bulunması nedeniyle bu parsel üzerinde meydana gelen kaçak yapılaşmadan ve bunların yıkılmamasından dolayı herhangi bir sorumluluklarının bulunmadığı dosyadaki bilgi ve belgelerden anlaşıldığından, itirazların kabulü ile İçişleri Bakanı tarafından soruşturma izni verilmesine ilişkin … gün ve … sayılı kararın adı geçenlere ilişkin kısmının kaldırılmasına, … ile …'ın üstlerine atılan suçun TCK'nun 230 uncu maddesine ilişkin olduğu ve bu durumları ile 4616 sayılı 23 Nisan 1999 Tarihine Kadar İşlenen Suçlardan Dolayı Şartla Salıverilmeye, Dava ve Cezaların Ertelenmesine Dair Kanununun 1 inci maddesinin 4 üncü bendinin 1 inci fıkrası kapsamında bulunduğu anlaşıldığından, anılan Kanunun 1 inci maddesinin 4 üncü bendi uyarınca soruşturmanın ertelenmsine, dosyanın aynı bendin ikinci fıkrası gözönünde bulundurularak saklanması için yerine çevrilmesine 20.4.2001 gününde oybirliği ile karar verildi.
 
 ## Danıştay 8. D. 1998/5794 E., 2000/6257 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/17895700)
 
 178 sayılı Maliye ve Gümrük Bakanlığı Teşkilat ve Görevleri Hakkında Kanun Hükmünde Kararnamenin 13/b maddesini değiştiren ve 16.9.1993 günlü Resmi Gazetenin mükerrer sayısında yayınlanarak yürürlüğe giren 20.8.1993 gün ve 516 sayılı Kanun Hükmünde Kararnamenin 6.maddesinin (b) bendinde; orman sınırları dışına çıkarılan taşınmaz mallar da dahil olmak üzere Devletin özel mülkiyetindeki taşınmaz malların satışı kiraya verilmesi trampası ve mülkiyetin gayri ayni hak tesisi,Devletin hüküm ve tasarrufu altındaki yerlerin gerekli görülen hallerde kiraya verilmesi,mülkiyetin gayri ayni hak tesisiormanlar ve Devletin hüküm ve tasarrufu altındaki diğer yerler ile Devletin özel mülkiyetindeki yerlerle bulunan su ürünleri üretim yerleri,kaynak suları ve taş,kum,çakıl ve toprak ocaklarının kiraya verilmesi işlemlerini yapmak Milli Emlak Genel Müdürlüğünün görevleri arasında sayılmıştır.
 

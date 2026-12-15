@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Danıştay 8. D. 2022/4711 E., 2024/3878 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1163877100)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -33,6 +35,8 @@ Müdahil tarafından; 20 yılı aşkın süredir avukatlık yapan müdahilin 100
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının ONANMASINA …
 
 ## Danıştay 8. D. 2022/4019 E., 2024/3876 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1080704100)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -49,6 +53,8 @@ Bu itibarla, avukatlık mesleğinin önemi de dikkate alındığında işlemin i
 
 ## Danıştay 8. D. 2022/4712 E., 2024/3792 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162802200)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; yürütülen mesleğin bir kamu hizmeti olmasının yanında önem ve özelliği de dikkate alındığında, 1136 sayılı Avukatlık Kanunu'nun "Avukatlığa Kabulde Engeller" başlıklı 5. maddesinin 1. fıkrasının (a) bendinde yer verilen katalog suçlardan olan Anayasal düzene ve bu düzenin işleyişine karşı suçlar kapsamında FETÖ/PDY silahlı terör örgütüne üye olma suçundan ...
 
 …
@@ -61,12 +67,16 @@ Türkiye Barolar Birliğinin İddiaları: Müdahilin yargılandığı ceza davas
 
 ## Danıştay 8. D. 2024/3087 E., 2024/3376 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1162160000)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin ... tarih ve E:..., K:... sayılı kararıyla; disipline konu edilen suçun işlendiği tarihin mahkeme kararında 17/07/2016 olarak gösterildiği, söz konusu tarihte davacının hakim olarak görev yaptığı, başka bir anlatımla henüz avukat olarak baro levhasına yazılmadığı, bu durumda, davacının disipline konu edilen suçunun avukatlık statüsüne girmeden önceki fiillerine dayanması karşısında davacının avukat olmasından önceki fiilleri nedeniyle cezalandırılmasının hukuka uygun olmadığı anlaşıldığından, dava konusu disiplin cezasında hukuka uyarlık bulunmadığı gerekçesiyle iptaline karar verilmiştir.
 
 Bölge İdare Mahkemesi kararının özeti: ... Bölge İdare Mahkemesi ... İdari Dava Dairesince; İdare Mahkemesince davacının disipline konu edilen suçunun avukatlık statüsüne girmeden önceki fiillerine dayanması karşısında davacının avukat olmasından önceki fiilleri nedeniyle cezalandırılmasının hukuka uygun olmadığı, dava konusu disiplin cezasında hukuka uyarlık bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiş ise de; 1136 sayılı Avukatlık Kanunu'nun 138. maddesi uyarınca Baro levhasına kabul ve yazılmadan önceki eylem ve davranışların, meslekten çıkarma cezasını gerektirdiğinde disiplin kovuşturmasına konu olabileceği, 5/1-a bendinde yazılı bir suçtan kesin olarak hüküm giyme halinde meslekten çıkarma cezası uygulanacağının açık olduğu, davacı hakkında FETÖ/PDY terör örgütü üyeliği suçundan 1 yıl 8 ay 18 gün hapis cezası ve hükmün açıklanmasının geri bırakılmasına karar verilmiş ise de;
 FETÖ/PDY üyesi olduğu ve örgüt içerisinde faaliyetlerde bulunduğu, örgüt ile bağını ve bildiklerini samimi bir şekilde anlattığı ve bildiği diğer kişilerin ismini samimi bir şekilde belirterek etkin pişmanlık hükümlerinden yararlandığı yapılan yargılamada hiç bir şüpheye yer verilmeyecek biçimde tespit edildiğinden, disiplin kovuşturmasına konu eylemin maddi delillerle sabit olduğu, anılan fiillerin Avukatlık Kanunu'nun 5/1-a maddesi uyarınca meslekten çıkarma cezasını gerektirdiği açık olduğundan baro levhasına yazılmadan önce işlenmiş olmasının 138. madde uyarınca disiplin kovuşturması yapılmasına engel olmayacağı ve disiplin hukuku anlamında sorumluluğunu ortadan kaldırmayacağı gibi disiplin kovuşturması neticesinde verilecek ceza bakımından da bağlayıcı olmadığı anlaşıldığından, eyleminin sübuta erdiği kanaatine varılmakla tesis edilen 1 yıl 8 ay 18 gün süreyle işten çıkarma cezasıyla cezalandırılmasına ilişkin dava konusu işlemde hukuka aykırılık, aksi yöndeki Mahkeme kararında yasal isabet görülmediği gerekçesiyle istinaf isteminin kabulü ile davanın reddine karar verilmiştir.
 
 ## Danıştay 8. D. 2022/4762 E., 2024/2787 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1075634500)
 
 İlk Derece Mahkemesi kararının özeti:...
 
@@ -82,6 +92,8 @@ uygunluk bulunmamaktadır. Bununla birlikte davalı idare tarafından hakkında 
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/1265 E., 2024/2734 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127476100)
+
 Davaya konu edilen düzenlemelerin, 7249 sayılı Avukatlık Kanunu ile Bazı Kanunlarda Değişiklik Yapılmasına Dair Kanun'un 15. maddesi ile 1136 sayılı Avukatlık Kanunu'nun 77. maddesinde yapılan değişiklik ile beş binden fazla avukat bulunan illerde asgari iki bin avukatla bir baro kurulabilmesi yönünde getirilen yasal değişikliğin bir gereği olarak düzenlendiği; Avukatlık Kanunu'nun 177. maddesi gereği birden fazla baronun bulunduğu illerde eşit temsil esasıyla oluşturulan adli yardım bürolarına adli yardım hizmeti yanında CMK görevlendirmelerinin de verildiği, büronun, hangi baroya kayıtlı olduğuna bakılmaksızın o ildeki tüm avukatlar arasından eşitlik gözeterek belirlediği müdafi veya vekilin kayıtlı olduğu baro tarafından görevlendirilmesini sağladığı, …
 
 …
@@ -89,6 +101,8 @@ Davaya konu edilen düzenlemelerin, 7249 sayılı Avukatlık Kanunu ile Bazı Ka
 Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Sekizinci Dairesinin temyize konu 08/11/2022 tarih ve E:2020/7194, K:2022/6333 sayılı kararının BOZULMASINA …
 
 ## Danıştay 8. D. 2022/3379 E., 2024/2367 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144769800)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ...tarih ve E:..., K:...ayılı kararda; ... hakkında "Silahlı Terör Örgütüne Üye Olma" suçundan yapılan yargılama sonucunda ...
 
@@ -101,6 +115,8 @@ Türkiye Barolar Birliğinin İddiaları: Avukatlık Kanununun 5/1-a maddesindek
 2\. ... Bölge İdare Mahkemesi.... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının ONANMASINA …
 
 ## Danıştay 8. D. 2022/103 E., 2024/2321 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1072672500)
 
 İlk Derece Mahkemesi kararının özeti: ...İdare Mahkemesince verilen ...tarih ve E:..., K:… sayılı kararda; adı geçenin PKK Terör Örgütüne üye olmak suçundan yargılandığı davada ….
 
@@ -115,6 +131,8 @@ gönderilmiştir.
 
 ## Danıştay 8. D. 2022/88 E., 2024/1825 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1069907500)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesinin … tarih ve E:…, K:… sayılı kararıyla; baro levhasına kayıt talebinde bulunan müdahil hakkında ''silahlı terör örgütüne üye olmak'' suçundan ...
 
 …
@@ -127,6 +145,8 @@ gönderilmiştir.
 
 ## Danıştay 8. D. 2024/1502 E., 2024/1652 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1127308800)
+
 İlk Derece Mahkemesi kararının özeti:...İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; davacının bir yıllık avukatlık stajını yaptığı dönemde 657 sayılı Kanun'a tabi memur olarak çalıştığı, bu hususun 1136 sayılı Kanun'un 72.maddesi kapsamındaki yasak işlerden olduğu ve stajın geçerliliği için anılan maddede yer alan yazılı şartlara tabi olunacağı, ancak, 10/05/2001 tarihinde yürürlüğe giren 4667 sayılı Kanun'la Avukatlık Kanunu'na getirilen geçici düzenlemeden yürürlük tarihi itibarıyla, 09/05/2000-09/05/2001 tarihleri arasında avukatlık stajını tamamlayan davacının da yararlanması gerektiği sonucuna varılmakla, ilgili hakkında 1136 sayılı Kanun'un 72.maddesine göre işlem yapılamayacağı anlaşıldığından Türkiye Barolar Birliği'nin... tarih ve E:..., K:... sayılı kararında hukuka uyarlık bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
 
 …
@@ -137,6 +157,8 @@ Levhadan ve avukatlık ortaklığı sicilinden silme kararı kesinleşinceye kad
 
 ## Danıştay 12. D. 2022/3009 E., 2024/1565 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098772100)
+
 DAVACININ İDDİALARI : 2012 yılında müezzin - kayyım olarak atanmasından yaklaşık 6 yıl önce yaşanan bir olay nedeniyle görevine son verildiği, bu olayın birkaç kişi dışında bilinmediği ve dolayısıyla olayın çevresinde bilinmesinin söz konusu olmadığı, dava konusu işlemin ölçüsüz ve orantısız olduğu, Diyanet İşleri Başkanlığı Atama ve Yer Değiştirme Yönetmeliği'nin 5. maddesinin birinci fıkrasının (b) bendinin, herkes için eşit ve objektif bir uygulama sağlayacak açıklık ve belirlilikte olmadığı, maddedeki "çevresinde" ibaresinin kapsamının belirli olmadığı, dolayısıyla, anlam ve sınırlarının belirsiz olması nedeniyle subjektif uygulamalara neden olduğundan, hukuk devleti ilkesine, öngörülebilirlik ve kestirebilirlik ilkelerini taşımaması nedeniyle de hukuka aykırı olduğu; 1136 sayılı Avukatlık Kanunu’nun 5. maddesinin birinci fıkrasının (c) bendinde yer alan “Avukatlık mesleğine yaraşmayacak tutum ve davranışların çevresince bilinmiş olmak” hükmünün, Anayasa Mahkemesinin 13/08/2013 tarih ve 28734 sayılı Resmi Gazete'de yayımlanan 28/02/2013 tarih ve E:2012/116, K:2013/32 sayılı kararı ile hukuki güvenlik ve belirlilik ilkelerine aykırı olduğu gerekçesi ile iptaline karar verildiği;
 633 sayılı Diyanet İşleri Başkanlığının Kuruluş ve Görevlerine Hakkında Kanun’un "Personelin nitelikleri" başlıklı 9. maddesinin ikinci fıkrasında yer alan “Başkanlık personelinin 657 sayılı Kanunda ve bu Kanunda yer almayan diğer nitelikleri ile atanmalarında dinî öğrenim şartı arananlara ilişkin ortak nitelikler yönetmelikle düzenlenir.” hükmünün Anayasa'nın 2., 7. ve 128. maddelerine aykırı olduğu, ortak nitelik şartının yönetmelikle değil, kanunla düzenlemesi gerektiği ileri sürülmüştür.
 
@@ -146,10 +168,14 @@ Diyanet İşleri Başkanlığının ... tarih ve E.. sayılı işleminin iptali 
 
 ## Danıştay 8. D. 2019/6737 E., 2024/1403 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1067998600)
+
 Avukatlık Kanunu'nun 27/A maddesi ve Sosyal Yardım ve Dayanışma Fonu Yönetmeliği'nin 17. maddesine dayanılarak çıkarılan 5 no'lu TBB Sosyal Yardım ve Dayanışma Fonu Sosyal Yardım ve Dayanışma Yönergesi'nin 10. maddesinde "Barolar tarafından ödenmesi gereken kesenek tutarlarının ödenmemesi halinde, ödenmeyen tutar, TBB tarafından mevzuata göre barolara yapılan ödemelerden mahsup edilir." düzenlemesine yer verildiği; mevzuatta düzenlenen bir kuralın yönerge değişikliği yapılmaksızın Genel Kurul iradesi ile değiştirilerek yürürlüğe konulmasının işlemi yetki unsuru açısından sakatlayarak yetki tecavüzüne sebebiyet verdiği; üyelerinden aidat alacağını tahsil etmeyen üye sayısı itibarıyla büyük Baroların, borçlarını ödemeyen üyelerin mevzuat gereği levhadan silinmesi yönünde karar alması gerekirken, Türkiye Barolar Birliği'ne ödenmesi gereken ölüm yardımı ve TBB keseneği borçlarının, kendilerine ödenmesi gereken vekalet pulu bedellerinden kaynakta kesinti yapılarak mahsup edilmek suretiyle tahsili uygulamasına son verilmesi amacıyla dava konusu 11. gündem maddesi oluşturularak Genel Kurulda kabulü yönünde karar alındığı, alınan karar ile Barolara kanunen verilmiş görevlerin yerine
 getirilmemesine olanak tanındığı, dava konusu 12. gündem maddesi ile mahsup işleminin devam eden dönemler açısından da yapılmamasına karar verilerek Bütçe kararnamelerinde gelir azaltıcı ve gider artırıcı önerge verilmemesi ilkesine aykırı hareket edildiği, dava konusu Genel Kurul kararının kamu yararı doğrultusunda alınmış bir karar olmadığı, bu nedenle, dava konusu işlemin hukuka aykırı olduğu ileri sürülmüştür.
 
 ## Danıştay 8. D. 2022/4017 E., 2024/1368 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1067303800)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -164,6 +190,8 @@ anlaşılmaktadır.
 
 ## Danıştay 8. D. 2022/2580 E., 2024/1253 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1070087800)
+
 İlk Derece Mahkemesi kararının özeti: .... İdare Mahkemesince verilen ...tarih ve E:..., K:2021/1567 sayılı kararda; ...'nın Çerkezköy Cumhuriyet Savcısı iken, 667 sayılı Kanun Hükmünde Kararname kapsamında meslekten çıkarılmasına karar verildiği, ancak itirazı üzerine meslekten çıkarma kararı kaldırılarak istifasının Hakimler ve Savcılar Yüksek Kurulu'nca kabul edildiği, adı geçen hakkında ....
 
 …
@@ -175,6 +203,8 @@ anlaşılmaktadır.
 … Bölge İdare Mahkemesi …. İdari Dava Dairesinin .. tarih ve E:., K:… sayılı kararının belirtilen açıklama ile ONANMASINA …
 
 ## Danıştay 8. D. 2022/2604 E., 2024/1090 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1114616800)
 
 İlk Derece Mahkemesi kararının özeti:... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; ... hakkındaki UYAP kayıtları incelendiğinde, adı geçenin FETÖ/PDY silahlı terör örgütüne üye olma suçundan ...
 
@@ -188,6 +218,8 @@ Türkiye Barolar Birliğinin İddiaları: Müdahil hakkında kesinleşmiş mahku
 
 ## Danıştay 8. D. 2022/2597 E., 2024/1088 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061350800)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen … tarih ve E:…, K:… sayılı kararda; UYAP kayıtlarının sorgulanmasından; ...
 
 …
@@ -199,6 +231,8 @@ Bu durumda; işlem tarihi itibarıyla müdahil hakkında terör örgütü propag
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının belirtilen açıklama ile ONANMASINA …
 
 ## Danıştay 8. D. 2022/3369 E., 2024/864 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1060369400)
 
 İlk Derece Mahkemesi kararının özeti: ...İdare Mahkemesince verilen ...tarih ve E:..., K:...sayılı kararda; İstanbul 1 Nolu Barosu staj listesine başvuran ... hakkında "Resmi Belgede Sahtecilik" suçundan ...Asliye Ceza Mahkemesi'nin ...esas sayılı dosyasında yürütülen ceza kovuşturmasının derdest olduğu, bu kovuşturmanın 1136 sayılı Avukatlık Kanunu'nun 5/1-a maddesi kapsamında bulunduğu, adli kovuşturma konusunun niteliği göz önüne alındığında, bu aşamada adı geçenin baro levhasına avukat olarak yazılma talebinin reddine karar verilmesi gerektiği, dolayısıyla dava konusu işlemde hukuka uygunluk bulunmadığı gerekçesiyle dava konusu işlemin iptaline karar verilmiştir.
 
@@ -213,6 +247,8 @@ Bu durumda; işlem tarihi itibarıyla müdahil hakkında terör örgütü propag
 
 ## Danıştay 8. D. 2022/566 E., 2024/563 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059261400)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -226,6 +262,8 @@ Buna göre, Anayasa Mahkemesi kararında yer verilen gerekçeler de dikkate alı
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:... , K:... sayılı kararının yukarıda belirtilen açıklama ile ONANMASINA …
 
 ## Danıştay 8. D. 2022/3396 E., 2024/507 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1056103700)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen …
 
@@ -256,6 +294,8 @@ Ağır Ceza Mahkemesi'nin E:… sayılı esasına kayden yürütülen yargılama
 
 ## Danıştay 8. D. 2021/6610 E., 2024/254 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052015300)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -267,6 +307,8 @@ Her ne kadar dava konusu işlem tarihinden sonra müdahil hakkında terör örg�
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının yukarıda yer verilen açıklama ile ONANMASINA …
 
 ## Danıştay 8. D. 2022/7725 E., 2024/137 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053457500)
 
 İlk Derece Mahkemesi kararının özeti: … İdare Mahkemesince verilen … tarih ve E:…, K:
 

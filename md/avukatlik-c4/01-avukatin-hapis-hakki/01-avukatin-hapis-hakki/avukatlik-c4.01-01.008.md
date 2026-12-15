@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 19. HD 2014/9251 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/378316600)
+
 Davacı vekili, müvekkilinin hesabında bulunan ancak banka tarafından ödenmeyen paranın tahsili için icra takibi yapıldığını, davalının takibe itiraz ettiğini iddia ederek itirazın iptaline ve %20 icra inkar tazminatına hükmolunmasını talep ve dava etmiştir.
 
 …
@@ -32,6 +34,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 23. HD 2014/8161 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/120086400)
+
 Mahkemece, şikayetçinin hapis hakkının TBK'nın 336. maddesi gereğince işlemiş bir yıllık ve işleyecek 6 aylık süreye ilişkin olduğu, kira kontratı başlangıcına gidilemeyeceği, icra takip tarihi olan 10.05.2010 tarihinin nazara alınması gerektiği Vergi Dairesi ve SGK'nın haczinin davacının takip tarihinden önce olduğu gerekçesiyle, şikayetin reddine dair verilen karar, şikayetçi vekilinin temyiz istemi üzerine Dairemizin 11.02.2014 tarih ve 2013/8301 E., 2014/922 K. sayılı ilamıyla onanmıştır.
 
 …
@@ -39,6 +43,8 @@ Mahkemece, şikayetçinin hapis hakkının TBK'nın 336. maddesi gereğince işl
 SONUÇ: Yukarıda açıklanan nedenlerle, şikayetçi vekilinin karar düzeltme itirazının kabulü ile Dairemizin 11.02.2014 tarih ve 2013/8301 E., 2014/922 K. sayılı onama kararı ortadan kaldırılarak yerel mahkeme kararının şikayetçi yararına BOZULMASINA …
 
 ## Yargıtay 13. HD 2014/7226 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102913100)
 
 Davacılar, davalının avukatı sıfatı ile dava ve icra dosyalarını takip ettiklerini ancak alacağın tahsili aşamasına gelindiğinde haksız olarak azledildiklerini ileri sürerek vekalet ücreti ve yapılan harcamalar için fazlaya ilişkin hakları saklı kalmak üzere 3.000-TL’nin tahsiline karar verilmesini istemişlerdir.
 
@@ -57,6 +63,8 @@ SONUÇ: Yukarda açıklanan nedenlerle, temyiz edilen hükmün temyiz eden daval
 
 ## Yargıtay 17. HD 2014/7085 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106408600)
+
 Davacı alacaklı vekili, Antalya 13.İcra Müdürlüğünün 2011/10819 sayılı takip dosyasından, davalı bankaya gönderilen haciz ihbarnamesine verilen cevapta borçlunun bankalarında bulunan hesapları üzerinde rehin ve hapis hakkı olduğunu belirttiğinden, İİK’nun 99. maddesi gereğince 3.kişinin istihkak iddiasının reddine ve davanın kabulüne karar verilmesini istemiştir.
 
 Davalı 3.kişi vekili, bankanın rehin alacağının 160,81 TL olduğunu, alacak miktarından az olduğundan bu miktarla ilgili rehin haklarını kullanmayacaklarını, davanın açılmasına sebebiyet vermediklerini, konusu kalyan davanın reddini talep etmiştir.
@@ -73,6 +81,8 @@ SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle davacı alacaklı ve daval
 
 ## Yargıtay 23. HD 2014/6247 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/117931900)
+
 Mahkemece, iddia, savunma benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, asıl davada davalı-karşı davada davacı H..
 
 …
@@ -87,11 +97,15 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, asıl davada dava
 
 ## Yargıtay 17. HD 2014/4787 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/364557600)
+
 Mahkemece, iddia, savunma, toplanan deliller, bilirkişi raporu ve bozma ilamı doğrultusunda davalı banka tarafından haciz tatbik edilen dava dışı şirkete ait hesapta bulunan 5.863,40 TL üzerinde taraflar arasında akdedilen genel kredi sözleşmesi ile menkul kıymetler rehin sözleşmesine istinaden davalı bankanın rehin ve hapis hakkı bulunması nedeniyle davacı kuruma iadesinin mümkün olmadığı gerekçesiyle davanın reddine karar verilmiş; hüküm, davacı vekili tarafından temyiz edilmiştir.
 
 Dosyadaki yazılara, mahkemece uyulan bozma kararı gereğince hüküm verilmiş olmasına göre, davacı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 13. HD 2014/4478 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/103040800)
 
 Davacı, davalı avukatlara 20.3.2001 tarihinde verdiği vekaletle dava dışı S.. kimya şirketi tarafından aleyhlerine açılan ve kısmen kabul edilen mahkeme kararını temyiz ettiklerini ancak tehiri icra talep etmediklerinden davacı şirkete ödeme yapmak zorunda kaldıklarını, kararın bozulması üzerine de dosya alacaklılarının iade ettiği 6.075 TL.nı davalıların uhdesinde tutarak ödemediklerini ileri sürerek 6.075 TL.nin reoskont faizi ile ödetilmesini istemiştir.
 
@@ -106,6 +120,8 @@ Davacı şirket, davalı avukatların aleyhine açılan itirazın iptali davası
 SONUÇ : Yukarıda 1. bentte açıklanan nedenle temyiz edilen kararın davalılar yararına bozulmasına …
 
 ## Yargıtay 13. HD 2014/796 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/102646400)
 
 Davacılar, davalıya verdikleri vekalet ile avukatları olarak 2007/404 esas sayılı dosya ile karara bağlanan 170.361 TL. alacağın tahsiline ilişkin olarak, ilamı 2009/161 takip sayılı dosya ile icraya koyduğunu, takip borçlusunun 120.000 TL. tutarındaki ödemelerini davalının tahsil ettiğini yine ilam gereği hükmedilen avukatlık ücreti ile yargılama giderlerini de ayrıca yaptığı icra takibi ile tahsil ettiğini, ilamla iadesine karar verilen 8.597 TL. Peşin harcın da davalı tarafça alındığını, davalı avukata 12.800 TL. avans ödemesi yaptıklarını, davalının hesap vermediği gibi, tahsil ettiği paraları kendilerine ödemediğini bu nedenle, 3.8.2011 tarihli ihtarla haklı olarak azlettiklerini ileri sürerek, tahsil ettiği paradan fazla hakları saklı kalarak şimdilik 25.000'er TL.den toplam 50.000 TL.nin dava tarihinden yasal faizi ile ödetilmesine karar verilmesini istemişlerdir.
 
@@ -128,6 +144,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle temyiz edilen hükmün BOZULM
 
 ## Yargıtay 23. HD 2014/421 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/110087400)
+
 Hazine dışındaki şikayetçiler vekillerinin temyiz itirazlarına gelince; İİK'nun 206 ncı maddesinin ilk fıkrasına göre rehinli alacaklar, sıra cetvelindeki sıralamanın önünde ödenir. Bu bakımdan banka ile mudisi arasında akdedilmiş kredi sözleşmelerinde mudinin bankadaki parasının, mudinin bankaya olan borçlarının teminatı olduğuna dair kayıtlar geçerli bir rehin hakkı niteliğindedir. Kaldı ki, MK'nun 950 nci maddesinde düzenlenen hapis hakkına ilişkin şartların da bu paralar bakımından oluştuğu tartışmasızdır. Öte yandan alacağın şarta bağlı olması istenebilir hale gelmesi, rüçhan hakkına sahip olması ise diğer alacaklara kıyasla öncelikle ve tam olarak ödenmesi hususları ile ilgili olup, bu iki kavram arasında mahkemece öngörüldüğü şekilde bir bağlantı bulunmamaktadır.
 
 …
@@ -135,6 +153,8 @@ Hazine dışındaki şikayetçiler vekillerinin temyiz itirazlarına gelince; İ
 SONUÇ: Yukarıda (1) sayılı bentte açıklanan nedenle şikayet olunan vekilinin temyiz itirazlarının reddine, Hazine'ye ilişkin hüküm kısmının ONANMASINA …
 
 ## Yargıtay 11. HD 2013/18570 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1039371600)
 
 Davacı-birleşen davada davalı vekili, tekstil ithalatıyla uğraşan müvekkilinin ithal ettiği kumaşları davalı-birleşen davada davacının antreposunda muhafaza ettiğini, yurt dışından ithal edilip davalı-birleşen davada davacının antreposunda muhafaza edilen 249 kap 21.000 kg kumaşın bu güne kadar müvekkiline teslim edilmediğini, davalı-birleşen davada davacının taraflarına ihtarname göndererek malların kendilerinde olduğunu beyan ettiğini, müvekkili tarafından da davalı-birleşen davada davacıya malların iadesi ya da bedelinin ödenmesi için ihtarname gönderildiğini ve malların tesliminin istenildiğini ancak, malların kendilerine teslim edilmediğini ve bedelinin de ödenmediğini ileri sürerek, malların aynen iadesini, aynen iade mümkün olmadığı takdirde bedeli olan 155.000,00 TL'nin ihtar tarihinden itibaren işleyecek reeskont faizi ile birlikte davalı-birleşen davada davacıdan tahsiline karar verilmesini talep ve dava etmiş, birleşen davada ise, malların ardiye ücretlerinin ödendiğini, müvekkilinin herhangi bir ardiye ücreti borcunun bulunmadığını ve malların teslimine yönelik girişimlerinden sonra usulsüz olarak fatura düzenlendiğini savunarak, davanın reddini istemiştir.
 
@@ -151,6 +171,8 @@ SONUÇ:Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı-birleşen 
 
 ## Yargıtay 19. HD 2013/17517 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/483738600)
+
 Davalı vekili, müvekkili firmanın dava konusu alışverişten önce 13/10/2011 tarihli 2891 seri nolu fatura ve 30/11/2011 tarihli 2968 seri nolu fatura ile davacı tarafa toplam tutarı 24.357,88 USD olan traverten gönderdiğini, davacının bu fatura bedellerini henüz ödemeden 3. siparişi yapmış olduğunu, müvekkilinin iyi niyetle dava konusu fatura muhteviyatındaki travertenleri davacıya gönderdiğini, taraflar arasındaki anlaşmaya göre 3. siparişin indirilmesinden sonra geçmişe dönük tüm fatura bedellerinin ödenecek olduğunu, ancak davacı tarafa mal teslimi yapılmış olmasına rağmen davacı tarafın müvekkili firmaya sadece kısmi ödeme yaptığını, davacı tarafın yaptığı ödemenin dikkatle incelendiğinde özellikle bir faturaya istinaden yatırılan bir bedel olmadığının görüldüğünü, bu durumda müvekkili firmanın gönderilen bedeli öncelikle geçmiş faturalardaki bedellere mahsup etme hakkı bulunduğunu, dava konusu olan 3. siparişin bedelinin davacıdan istendiğini, ancak davacı tarafın ödeme yaptığını, kalan ödemeyi de bilahare yapabileceğini söyleyerek bakiye bedeli yatırmadığını, konişmentonun daha sonra gönderildiğini, müvekkilinin hapis hakkını kullandığını savunarak davanın reddini istemiştir.
 
 Mahkemece, davalının muaccel olmayan alacak için hapis hakkı uygulamasının haklı olmadığı, her ne kadar davalı taraf, konişmento aslını araya hatırı sayılır kişilerin girmesi nedeniyle gönderdiğini savunmuşsa da, davacı tarafın iddia ettiği üzere depolama ücretlerinin ödendiğine dair herhangi bir delili ve belgeyi sunamadığı, bu nedenlerle davacının sözleşmeden cayma ve sözleşme uyarınca ödemiş olduğu bedeli geri isteme talebinin haklı bir nedene dayandığı gerekçesiyle, davanın kabulü ile, davacı taraf haklı olarak sözleşmeden dönmüş olması nedeniyle davalıya ödemiş olduğu mal bedeli olan 22.322,74 USD karşılığı 39.670,00 TL'nin ödeme tarihi olan 02.04.2012 tarihinden itibaren işleyecek avans faiziyle birlikte davalıdan alınıp davacıya ödenmesine karar verilmiş olup, mahkeme kararı süresi içinde davalı vekili tarafından temyiz edilmiştir.
@@ -158,6 +180,8 @@ Mahkemece, davalının muaccel olmayan alacak için hapis hakkı uygulamasının
 Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, delillerin takdirinde bir isabetsizlik bulunmamasına göre, davalı vekilinin yerinde görülmeyen bütün temyiz itirazlarının reddiyle usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 1. HD 2013/17431 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/255645200)
 
 Dava, paydaşlar arasında el atmanın önlenmesi ve yıkım; karşı dava, harici satın almaya dayalı iptal-tescil; birleştirilen dava ise, yolsuz tescil nedeniyle açılan iptali ve tescil isteklerine ilişkindir.
 
@@ -173,6 +197,8 @@ Davalının diğer temyiz itirazlarına gelince; mahkemece önceki kurulan hükm
 Davalının bu yöne ilişkin temyiz itirazları yerindedir. Kabulüyle hükmün açıklanan nedenlerden ötürü (6100 sayılı Yasanın geçici 3.maddesi yollaması ile) 1086 sayılı HUMK'nun 428.maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 13. HD 2013/17391 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/664707500)
 
 Davacı, davalının vekili olarak dava ve icra dosyalarını takip ettiğini, kendisine herhangi bir vekalet ücreti ve masraf ödenmediği gibi, 17.5.2010 tarihli ihtarla da haksız olarak vekaletten azledildiğini, alacaklarının tahsili için başlatmış olduğu icra takibine de itiraz edildiğini ileri sürerek, itirazın iptaline, %40 inkar tazminatının ödetilmesine karar verilmesini istemiştir.
 
@@ -195,6 +221,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle temyiz edilen hükmün BOZULM
 
 ## Yargıtay 1. HD 2013/17250 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/255724500)
+
 Davacı, kat mülkiyeti kurulu 2 parseldeki 17 nolu meskenini 24.11.2008 tarihinde davalıya harici satış sözleşmesi ile vadeli olarak satarak zilyetliğini devrettiğini, ancak davalının edimlerini yerine getirmemesi üzerine sözleşmeyi fesederek durumu noter kanalı ile bildirdiğini, buna rağmen çekişme konusu yeri işgal etmeye devam ettiğini ileri sürerek elatmanın önlenmesine, taşınmazın davalı tarafından eski hale getirilmesine, eski hale getirilmez ise eski hale getirme masraflarının tahsiline karar verilmesini istemiştir.
 
 Davalı, iyiniyetli zilyet olduğunu, ödediği bedeller ile yapmış olduğu zaruri ve faydalı masraflar yönünden hapis hakkı tanınması gerektiğini belirterek davanın reddini savunmuştur.
@@ -214,6 +242,8 @@ Dosya içeriğine, toplanan delillere, hükmün dayanağı yasal ve hukuksal ger
 Ne var ki; anılan bu husus yeniden yargılama yapılmasını gerektirmediğinden, hükmün 8. maddesindeki; “ Davacı vekili ile temsil olunduğundan karar tarihinde yürürlükte bulunan avukatlık asgari ücret tarifesine göre davacı vekili için 10.850,00-TL nispi ücreti vekaletin davalıladan alınarak davacıya verilmesine ” cümlesinin hüküm metninden çıkarılmasına, yerine; “ Yargılama sırasında davacı kendisini vekille temsil ettirdiğinden, karar tarihinde yürürlükte bulunan Avukatlık Asgari Ücret Tarifesinin 12. maddesi dikkate alınmak suretiyle hesaplanan 3.550,00.-TL nispi vekalet ücretinin davalıdan alınarak davacıya verilmesine ” cümlesinin yazılmasına, davacının bu yöne ilişkin temyiz itirazlarının kabulü ile 6100 sayılı HMK'nin geçici 3. maddesi yollamasıyla 1086 sayılı HUMK'nun 438/7. maddesi uyarınca hükmün bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 11. HD 2013/15109 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/731180100)
 
 Davacı vekili; müvekkili firmanın davalı firmaya yurtiçi ve yurtdışı nakliye ve taşıma işleri yaptığını, bu hizmetleri sebebiyle doğan alacaklarından 23/03/2010 tarihli 000115 nolu 2250 Euro, 11/02/2010 tarihli ... nolu 2300 Euro ve 12/02/2010 tarihli 00040 nolu 2300 Euro’luk faturaların bedelini tahsil edemediğini, davalının borcunu ödememesi üzerine Büyükçekmece 3.İcra müdürlüğünün 2010/4185 esas sayılı icra dosyasında takip yapıldığını, borçlunun süresinde itiraz ederek takibi durdurduğunu, davalının faturaya dayalı bu alacağı faturaları alması ve ticari defterlerine kaydetmesine rağmen kötü niyetle ödemeyip icra takibine kötü niyetli olarak itiraz ettiğini ileri sürerek itirazın iptali ile takibin devamına, borçlunun %40'dan az olmamak üzere icra inkar tazminatına hükmedilmesine karar verilmesni talep ve dava etmiştir.
 

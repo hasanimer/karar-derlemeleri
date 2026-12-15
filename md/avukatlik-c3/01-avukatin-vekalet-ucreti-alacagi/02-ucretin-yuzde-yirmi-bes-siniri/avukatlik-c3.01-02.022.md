@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 10. HD 2022/13835 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856608900)
+
 İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle asıl ve birleşen davanın kısmen kabulüne dair verilen karara karşı davacı vekili ile davalı Vakıf vekili tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 34.
 
 …
@@ -47,6 +49,8 @@ SONUÇ: İlk Derece Mahkemesi hükmünün, davacı lehine hükmedilen vekalet ü
 
 ## Yargıtay 10. HD 2022/13834 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856601100)
+
 İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle davanın kısmen kabulüne dair verilen karara karşı davacı vekili ile davalı ... vekili tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 34.
 
 …
@@ -71,6 +75,8 @@ Diğer taraftan, işbu dava ile birlikte Dairemize gelen toplam 81 adet dosya ha
 SONUÇ: İlk Derece Mahkemesi hükmünün, davacı lehine hükmedilen vekalet ücretine ilişkin (4) nolu bendindeki “3.400,00” ibaresinin silinerek yerine “1.360,00”ibaresinin yazılmasına ve kararın bu şekliyle DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 10. HD 2022/13833 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856566100)
 
 İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle asıl ve birleşen davanın kısmen kabulüne dair verilen karara karşı davacı vekili ile davalı ... vekili tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 34.
 
@@ -98,6 +104,8 @@ SONUÇ: İlk Derece Mahkemesi hükmünün, davacı lehine hükmedilen vekalet ü
 
 ## Yargıtay 10. HD 2022/13832 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/856565700)
+
 İlk Derece Mahkemesince, hükümde belirtilen gerekçelerle asıl ve birleşen davanın kısmen kabulüne dair verilen karara karşı davacı vekili ile davalı Vakıf vekili tarafından istinaf yoluna başvurulması üzerine, ... Bölge Adliye Mahkemesi 34.
 
 …
@@ -123,6 +131,8 @@ SONUÇ: İlk Derece Mahkemesi hükmünün, davacı lehine hükmedilen vekalet ü
 
 ## Yargıtay 9. HD 2022/12680 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/822839600)
+
 Davacı vekili dava dilekçesinde; müvekkilinin 24.03.2000 tarihinde davalı Bankada kadrolu avukat olarak işe başladığını, çalışma süresi içinde terfi ederek raportör avukat, müşavir avukat ve en son 1. müşavir avukat olarak görev yaptığını, iş sözleşmesinin davalı Banka tarafından haksız olarak feshedildiğini, davalı Bankanın iş sözleşmesinin eki mahiyetindeki banka iç mevzuatına aykırı olarak alacaklarından kesinti yaptığı ve bu kesintileri gelir kaydettiğinin öğrenildiğini, davalının yapılan kesintileri gizlediğini belirterek yapılan kesintilerin davalı Bankadan tahsilini talep etmiştir.
 
 …
@@ -139,6 +149,8 @@ Davalı bankanın faaliyet alanı ve tabii olduğu özel mevzuat itibari ile vek
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2022/10502 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/848226900)
 
 Davacı vekili dava dilekçesinde; müvekkilinin davalı Bankada 03.10.2005-08.03.2016 tarihleri arasında raportör avukat olarak çalıştığını, ... sözleşmesinin davalı Banka tarafından haksız olarak feshedildiğini, davacının alacaklarını tahsil etmek için davalı aleyhine icra takibi başlattığını, davalı Bankanın ... sözleşmesinin eki mahiyetindeki banka iç mevzuatına aykırı olarak ücret benzeri ödemelerden kesinti yaptığı ve gelir kaydettiğinin öğrenildiğini, davalının yapılan kesintileri gizlediğini belirterek icra takibine yapılan itirazın iptali ile %20'den aşağı olmamak kaydıyla icra inkar tazminatına hükmedilmesini talep etmiştir.
 
@@ -157,6 +169,8 @@ Yine; dava konusu olan ödemeler ücret niteliğinde olmakla faiz türü olarak 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Yargıtay 9. HD 2022/9947 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839780200)
 
 Davacı vekili dava dilekçesinde; müvekkilinin 11.08.2016-24.01.2019 tarihleri arasında davalı alt işveren Şirket nezdinde diğer davalı asıl işveren ... Gayrimenkul Yönetim Hiz.
 
@@ -177,6 +191,8 @@ Karar tarihinde yürürlükte olan 24.11.2020 tarih ve 31314 sayılı Avukatlık
 Adalet Bakanlığının 6100 sayılı Kanun’un 363 üncü maddesinin birinci fıkrasına dayalı kanun yararına temyiz isteminin kabulü ile kararın sonuca etkili olmamak üzere KANUN YARARINA BOZULMASINA …
 
 ## Yargıtay 3. HD 2022/8535 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854347300)
 
 Davacı, Konya barosuna kayıtlı avukat olarak mesleki faaliyetlerini yürüttüğünü, davalı ile mirasçılık sıfatından dolayı üzerinde mülkiyet hakkının bulunduğu gayrimenkuller için satış yolu ile ortaklığın giderilmesi davası açılması ve bu davaların takibi hususunda 25/11/2019 tarihli Avukatlık Sözleşmesi imzaladığını, sözleşmede vekalet ücretinin belirlendiğini, bu anlamda Konya 1. Sulh Hukuk Mahkemesinin 2019/195 Esas ve Konya 4.
 

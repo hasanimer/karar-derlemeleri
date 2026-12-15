@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2023/1481 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/949355200)
+
 Maddesi, 29.09.2012 tarihli 2011 hesap yılı olağan genel kurul 7 .maddesi ve 22.02.2014 tarrihinde yapılan 2013 hesap yılı genel kurulun 9 nolu kararı ile üyelerden tahsiline karar verilen alacak olduğu anılan bu genel kurul kararının iptal edildiğinin davalı yanca ileri sürülmediği ve alınan bu genel kurul kararının kesinleştiği dikkate alındığında, kooperatif üyesi olduğu sabit olan davalıdan, genel kurul kararı ile kararlaştırılan bu ödemelerin davacı kooperatif tarafından tahsilinin talep edilebileceği, davacı kooperatifin defter ve belgelerinin dava ve takip konusu dönemde açılış ve kapanış noter onaylarının yapılmış olduğu, usulüne uygun tutulduğu ve sahibi lehine delil vasfının takdir ve değerlemesinin mahkeme de bulunduğu, davalının, icra takibine konu ödemeleri belgelendirmemiş ve ödemenin yapıldığını ispat etmediğinden davalının, davacı kooperatife borcu olmadığı yönündeki yaptığı itirazının haklı ve yerinde olmayacağı, icra inkar tazminatı hususunda takdir ve değerlendirmenin mahkemede olduğu, davacı kooperatifin, yasal muhasebe defter kayıtlarında davalının cari borç tahakkuklarını genel kurul kararı ile uyumlu şekilde yaptığının tespit edildiği, davalı ile aynı tip
 gayrımenkule sahip olan örnek ortaklar ... ve ... cari hesabı incelenmiş, genel kurul kararlarına istinaden aynı aidatların cari hesaba kayıtlandığı, bu nedenle üyeler arasındaki eşitlik prensibine uyulduğu, davalının, davacı kooperatife 31.12.2016 tarihi ve takip tarihi itibarı ile: 6.816,50-TL aidat borcunun bulunduğu, yukarıda anılan genel kurullar ve ilgili maddeler gereğince ödemesi gereken asıl alacak tutarının: 6.816,50-TL üzerinden 2.957,37-TL faiz olmak üzere toplamda: 9.768,87-TL toplam alacağın tahsilini davalıdan talep etmekte haklı bulunduğunun bildirildiği görülmüştür.Görevli mahkeme yönündeki tespitler: Taraflar arasındaki uyuşmazlığın dayanağı, 1163 sayılı Kooperatifler Kanunu'ndan kaynaklanmaktadır. Anılan Kanun’un 99/1. maddesinde, bu yasada düzenlenen hususlardan doğan hukuk davalarının tarafların tacir olup olmadıklarına bakılmaksızın ticari dava sayılacağı belirtilmiştir.
 
@@ -48,6 +50,8 @@ Bu açıklamalardan sonra tüm dosya kapsamı birlikte değerlendirildiğinde, d
 
 ## İstanbul BAM 17. HD 2023/1354 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975147200)
+
 İLK DERECE MAHKEMESİ KARARI İlk derece mahkemesince, Asıl davada kooperatif ortağı olan ... adına (kooperatif ortağı olmadığı gibi 1. Derece akraba ve eş niteliği olmayan) vekili Av. ...'ın genel kurul toplantısına katılmasına ve oy kullanmasına izin verilmemesi yönündeki yapılan uygulamanın 1163 sayılı kooperatifler kanunun 49.
 
 …
@@ -59,6 +63,8 @@ Asıl dava bakımından; iptal edilebilir nitelikteki kararlar yönünden, muhal
 Yapılan incelemede gerek çağrı usulü ve gerekse vekalet ile temsil noktasında yapılan genel kurulların butlanının gerekmeyeceği, bahsedilen sonradan eklenen ortakların oy kullanmasında bir isabetsizlik bulunmadığı zira genel kurul kararı ise üye sayısının 102'ye kadar çıkarılabileceği konusunda karar alındığı ve bu karar ile ortaklığa alınan kişi sayısının da belirlenen azami sayıyı aşmadığı, ayrıca üyeliği tartışma konusu yapılan kişilerin toplantı veya alınan kararlara katılmadıklarının kabulü halinde dahi her iki genel kurul toplantısı yönünden toplantı ve karar nisaplarının bulunduğu dolayısıyla gerçek üyelerin toplantıya katılımının engellendiği, sahte üye oyları ile kararların alındığı, sahte vekaletnamelerle oy kullanıldığı, alınan kararlarda nisaba uyulmadığı yönündeki iddiaların da esasa etkili olmadığı, iptali talep edilen her iki kararın kanun, anasözleşme ve iyiniyet kurallarına aykırılık tespit edilemediğini, birleşen dosyada iptali talep edilen 34 üyenin 29.02.2016 tarih ve 3 nolu yönetim kurulu kararı ile 02.07.2018 tarihinde üyeliklerine son verilmiş olduğu görülmüştür".şeklinde mütalaalarını belirtmişlerdir.
 
 ## İzmir BAM 20. HD 2023/1289 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/939211400)
 
 Davalı vekili cevap dilekçesinde özetle; davacılardan ..., ..., ..., ..., ..., ..., ... ve bazı davacıların toplantıda temsil edilmelerine yada bizzat bulunmalarına rağmen muhalefet şerhi koymadıkları halde dava açtıklarını, davacıların hepsi hakkında üyelikten ihraç kararı verildiğini, ihraç kararına yönelik davaların devam ettiğini, 03/02/2017 tarihli genel kurul toplantısını yapan kooperatif yöneticilerinin yöneticilik görevinin halen devam ettiğini, davacılardan ..., ... ve ... 'ın eski yöneticiler olup bu davalılar hakkında kooperatifte yöneticilik ve denetçilik yaptıkları dönemlerde görevlerini ihmal ettikleri ve kooperatife zarar verdikleri hususlarının tespit edildiğini, davacıların kooperatifi işlevsiz bırakmaya çalıştıklarını, genel kurulun usul ve yasaya uygun olduğunu, davacıların kötü niyetli olduklarını belirtmiş, davanın reddine karar verilmesini talep ettiği görülmüştür.
 
@@ -82,6 +88,8 @@ Davacılar ... ve ... vekilinin istinaf itirazlarının yukarıda açıklanan ne
 
 ## İstanbul BAM 17. HD 2023/1072 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/952455800)
+
 Yapılan müzakereler sonucunda okunan tahmini bütçe gelirler 1.659.625,10 TL, giderler 1.659.625.10 TL olarak 26 kabul oyuna karşılık, 18 ret oyu ile bütçe oy çokluğu ile kabul edilmiştir.
 (Her üyenin ödemesi gereken tutar 1.659.625.10 TL/48=34.575.00 TL'dir.)" şeklinde olduğu, 1163 sayılı Kooperatifler Kanununun 31. maddesinde, ortakların ek ödemelerle yükümlendirilebileceği, ancak ek ödemelerin yalnız bilanço açıklarını kapatmada kullanılmasının şart olduğu belirtilmiş ise de, iptale konu madde ile kararlaştırılan ödemenin, bilanço açıklarını kapatmak için değil kooperatifin muhtelif harcamalarının karşılanması için alındığının anlaşıldığı, bu nedenle Kanunun 52. maddesinde öngörülen nitelikli çoğunluğun, bu kararın alınması bakımından uygulanmasının söz konusu olmadığı, iptale konu madde ile muhtemel gelir ve giderler gözetilerek kooperatifin gelecek yıllar bakımından tahmini olarak bir bütçesinin hazırlanarak bu doğrultuda hesaplanan ödemenin kooperatif ortağı olan 48 kişiden eşit bir şekilde alınmasına karar verildiği, hazırlanan tahmini bütçede belirlenen gelir ve giderlerin öngörülen rakamlara ulaşıp ulaşmayacağı ancak daha sonradan belli olacak bir husus olduğu, bu nedenle öngörülen rakamların altında ve üstünde durumların gerçekleşmesinin mümkün bulunduğu, bu nedenle tahmini bütçe ile üyelerden toplanmasına karar verilen ödemelerin gerçekten belirtilen
 amaçlarla kullanılıp kullanılmadığının da ancak sonraki genel kurullarda ortakların bilgisine sunulduğunda ortaya çıkacağı, bu nedenle dava konusu edilen genel kurul kararının iptalini gerektirir bir husus ile yokluk yada butlanını gerektirir bir halin de bulunmadığı anlaşılmakla Mahkemece, esas bakımından davanın reddine karar verilmesi yerinde olmuştur.
@@ -91,6 +99,8 @@ amaçlarla kullanılıp kullanılmadığının da ancak sonraki genel kurullarda
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davacılar vekilinin istinaf başvurusunun yukarıda belirtilen nedenler ile KABULÜ ile, İstanbul Anadolu 4. Asliye Ticaret Mahkemesinin 2023/92 Esas, 2023/430 Karar ve 17/05/2023 tarihli kararının HMK 353/1b-2 maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2023/695 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/892613200)
 
 Dava, kooperatif aidat alacağının tahsili için başlatılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
@@ -105,6 +115,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davalı vekilinin ist
 
 ## İzmir BAM 11. HD 2023/331 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/868156500)
+
 Dava, kooperatif genel kurul kararının iptali, Belediye ile Çevre ve Şehircilik İl Müdürlüğü nezdinde kooperatif yönetimince yapılmış ruhsat yenileme taleplerinin iptali ve yok hükmünde olduğunun tespiti istemine ilişkin olup, ilk derece mahkemesince yukarıda yazılı gerekçeyle davanın reddine karar verilmiştir.
 
 …
@@ -116,6 +128,8 @@ Her ne kadar istinafa müracaat eden taraflarca davanın 18.06.2017 tarihli gene
 Davacılar vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2023/175 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/874638900)
 
 Davacılar vekili dava dilekçesinde özetle; müvekkili ...
 
@@ -147,12 +161,16 @@ Bilirkişi tarafından verilen raporda davalı kooperatifin genel yönetim ve al
 
 ## İstanbul BAM 17. HD 2022/1494 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/839910800)
+
 Asliye Ticaret Mahkemesinin 2015/1005 esas sayılı ilamına yönelik Yargıtay tarafından bozma kararı verilerek ... ile yapılan sözleşmenin (bu genel kurulun 10 ve 11. maddeye yönelik asgari oran belirlenmesi hariç) mutlak butlan-hükümsüzlük olarak görülmediği ve bu kararla davalı kooperatif lehine usul-i müktesep hak olduğundan aynı konunun tekrar dava konusu edilemeyeceği, yine bozma kararında sözleşmenin geçerli olduğu kabulünün bir sonucu olarak bu sözleşme ile kazanılmış olan hakların, tekrar geri alınmasına ya da iptaline yönelik genel kurul kararı alınamayacağı, bu tür kararların mutlak butlan ile hükümsüz olacağı, bu nedenlerle 28.05.2015 tarihli genel kurulda, 2013 yılına ait genel kurul ile alınan içinde kabul edilen ve Yargıtay tarafından da geçerli olan sözleşmenin, sadece asgari oran yönünden yeniden değerlendirmesi olduğundan ancak bu oranların yerine getirilmediğinin şartları varsa dava konusu edilebileceği, sözleşmenin tümünün geçerliliğinin ise dava konusu edilemeyeceği, 28.05.2015 tarihli genel kurul kararlarına yönelik diğer iddia konusu edilen iptal-mutlak butlan-hükümsüzlük şartlarının ise dosya açısından geçerli bulunmadığı ve alınan kararların iyiniyet
 kurallarına aykırı görülmediği, 28.05.2015 tarihli genel kurulda alınan kararlardaki sözleşme, ekleri ve sözleşmedeki yerlerin bir bütün değerlendirilmesi ile; davalı kooperatif tarafından ihbar olunan ... şirketi ile yapılan sözleşmenin, 2013 tarihli genel kurulda alınan ancak 10. ve 11. maddesinin Yargıtay tarafından eksik görülmesi sebebiyle davalı kooperatifin 28.05.2015 tarihli genel kurulunca giderilerek kabul edilen sözleşmeye göre kooperatife verilecek %38'e karşılık (daha aşağı olamayacağı, fakat imar artışından aynı oranlarla hak sahibi bulunması) yükleniciye verilen %62 asgari oranlar dikkate alındığında arsa karşılığı inşaat sözleşmesinin en iyi şartlarla yapılmış olduğu, anılan şartların kooperatif üyelerinin menfaatine uygun olduğu ve ayrıca imar artışı hakkının mahfuz tutulması ile ilave m2 artışının da kooperatif lehine sağlanmış olması ile sözleşmede kooperatife kalacak olan net 62 m2 1 + 1'den daha yüksek yaklaşık 2 + 1 veya 3 + 1 gibi bir paya yükselecek olması, tüm proje, tadilat, imar, tevhit, ifraz vb. işlemlerin takip ve masraflarının da yükleniciye ait olması ve teminat alınması gibi sözleşmede lehe bulunan bir çok nedenlerle, aynı konuda emsal olabilecek
 başka bir sözleşmeye göre en iyi şartlarda sözleşme akdedildiğini kanaatine varıldığı, huzur hakkına yönelik olarak Yargıtayın bir kararında, mutlak eşitliğin veya nispi eşitliğin yasa tarafından buyurucu hüküm olarak öngörüldüğü hallerde de bu hususun aksi ana sözleşme ile düzenlenemeyeceği, bunun dışında, eşitlik ilkesine uygun eşitsizlikte yaratmamak kaydıyla, ana sözleşme ile istenilen hususlara da yer verilebileceği, özellikle nispi eşitliği sağlayan ölçü, kooperatifin amacını elde edilmesine yardım ediyorsa ana sözleşmede düzenlenmemiş olsa bile usulüne uygun olarak alınan genel kurul kararıyla da kabul edilebileceğine karar verdiği (E.1981/287,k.1981/910.YKD 1981,5.9 1155 vd), Yargıtayın, olayda yarım kalmış kooperatif inşaatının, üstün gayretleriyle tamamlayan yönetim kurulu üyeleri ile emanet komisyonu üyelerinin kurasız diledikleri daireyi almalarına dair genel kurul kararını eşitlik ilkesine aykırı görmediği, somut olayda ise, görevlendirilen yeni yönetim ve denetim kurulunun ise gerek Hadımköy'de yeni ambar yapım olayının takibi, gerek ... şirketi ile yapılan sözleşme ve bu sözleşmenin şartlarına uygun tamamlanarak sonlandırılması gibi yapım sürecinde, özellikle denetim
 görevini de üstleneceği, bu sözleşmenin inşaat denetimi, geçici ve kesin kabul gibi süreçlerinin denetiminin de basit bir görev olmadığı, ayrıca bunun için dışarıdan bir teknik ekip ile ücretli anlaşma yapılması gerektiği de bilinen bir gerçek olduğu karşısında, süreç süresince gerek denetim gerek yönetim kurulu üyelerine farklı kişilerinde seçilmesi halinde de bu süreç sonuna kadar alınan karardaki veya eşdeğer huzur ücret takdirinin, iyiniyet kurallarına aykırı olmayacağı ve hem fahiş olarak değerlendirilemeyeceği, hem de eşitlik ilkesine de aykırı düşmeyeceği belirtilmiştir.
 
 ## İstanbul BAM 45. HD 2022/1226 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/825092500)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece; "...Somut olayda, davacı her ne kadar bilirkişinin eksik inceleme yaparak inceleme yaptığını, usulsüz işlemler ve usulsüz tebligat ile süresinde itiraz edemediğinden yargılamanın yenilenmesini talep etmiş ise de; HMK 375.maddesinde sayılan yargılamanın iadesi nedenlerinin sınırlı sayı ilkesi ile sayılmış olması ve kıyas veya yorum yolu ile genişletilmesinin mümkün olmaması karşısında dinlenilmesine imkan bulunmaktadır. HMK 377. maddesinde yargılamanın iadesini talep süreleri belirlenmiş olup, belirtilen nedenlere göre talep süresi değişmektedir.
 
@@ -170,6 +188,8 @@ Davacı asil yargılamanın iadesi dilekçesinde; bilirkişi tarafından ödeme 
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı asilin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2022/1123 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/785929000)
 
 Davalı yanında müdahale talebinde bulunan ... Kooperatifi vekili, davacıların tescil talebinde bulunmaya ne de tescilini istedikleri genel kurul toplantısı yapmaya yetkilerinin bulunmadıklarını savunarak, davalı yanında müdahale talebinde bulunmuştur.
 

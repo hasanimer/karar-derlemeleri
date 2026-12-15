@@ -61,6 +61,8 @@ Davacı vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 
 
 ## İzmir BAM 14. HD 2023/47 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/851688400) ⚠ Bedesten künyesindeki karar tarihi (16.01.2023) metindeki hüküm tarihiyle (12.01.2023) uyuşmuyor; metin bu künyeye ait olmayabilir.
+
 Davacı vekili ıslah dilekçesinde ise; "... bloktaki 9 daireye karşılık gelen ... ada .. parseldeki arsa payının tapu kaydının iptali ile davacı adına tesciline ve haksız fesih nedeniyle mahrum kaldığı kârın tespit ve tahsiline karar verilmesini istemiştir.
 
 …
@@ -81,6 +83,8 @@ Karşıyaka Asliye Ticaret Mahkemesi'nin 21/10/2020 tarih ve 2014/564 Esas, 2020
 Somut olayda davacı, kooperatif üyeliğinden dolayı dava konusu taşınmazın davalı ... kooperatif adına olan tapu kaydının iptali ile adına tescilini talep etmiş olup, yargılama esnasında taşınmazın 3.kişilere devredilemesi durumunda Hukuk Muhakemeleri Kanunu'nun 389. maddesinde belirtilen mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağı ya da tamamen imkânsız hâle geleceği durumu ortaya çıkacaktır. Dava, taşınmazın aynına yönelik bir dava olup yargılama aşamasında taşınmazın 3. kişilere devredilmesi halinde telafisi mümkün olmayacak zararın ortaya çıkma ihtimali açıktır. Taşınmazın el değiştirmesini önlemeye yönelik olarak, üçüncü kişilere rızaen devrinin önlenmesine ilişkin ihtiyati tedbir kararı verilmesinde de yasal bir engel bulunmadığından davacının dava konusu taşınmazın 3.kişilere devrinin önlenmesine yönelik ihtiyati tedbir talebinin kabulü yerine reddine karar verilmesi yerinde olmadığından davacının istinaf talebinin kabulü ile; ilk derece mahkemesi kararının kaldırılmasına, HMK'nın 353/1.b.2.maddesi gereğince yeniden karar verilmesi gerektiği sonuç ve kanaatiyle aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İzmir BAM 11. HD 2022/1721 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/834678700)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
 Mahkemece iddia, savunma ve tüm dosya kapsamına göre, davalının C blok zemin kat 2 ve 3 no’lu daireleri kooperatiften 30.06.2013 tarihli genel kurul kararı doğrultusunda peşin bedelle satın aldığı, toplam 250.000,00-TL bedeli davacı kooperatife ödediği, 2 no’lu daire yönünden tapu kaydı uyarınca dava dışı ...’dan satın aldığı ve 125.000,00-TL konut bedelini ...’ya ödemesi gerektiği halde, kooperatif kayıtları uyarınca bedelin kooperatife ödendiği, tapu ve kooperatif kayıtları arasındaki çelişki nedeniyle davalının ortaklık talebi ve devir sözleşmesi bulunmadığından bu konut için olan üyeliği ile ilişkilendirilemeyeceği, 2 no’lu daire için hem üyelik yönünden genel kurul kararıyla belirlenmiş takip konusu tutarın, hem de gider katkı payının talep edilemeyeceği, 3 no’lu konut, yalnızca kooperatif ve ortağı arasında yapılması mümkün olan ferdileşme yoluyla davalı adına tescil edildiğinden, bu konut yönünden davalının sabit ödemeli ortak olduğunun kabulü gerekeceğinden, genel kurul kararıyla belirlenmiş takip konusu tutardan sorumluluğu bulunmayan davalıdan talep edilebilecek tutarın, inşaat maliyetleri dışında kooperatif genel giderlerine katılma payı olduğu, belirtilerek;
@@ -110,11 +114,15 @@ Karşıyaka Asliye Ticaret Mahkemesince verilen 05.11.2019 gün ve 2018/673 E. 2
 
 ## İstanbul BAM 17. HD 2022/1396 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/828309100)
+
 Sİ VE HUKUKİ NİTELENDİRME: Dava, kooperatif üyeliğinden kaynaklanan tapu iptal ve tescil talebine ilişkindir. Uyuşmazlık, dava konusu taşınmaz üzerine teminatsız olarak "davalıdır" şerhi konulması talebinin reddine ilişkin Mahkeme kararının yerinde olup olmadığı ile teminatsız olarak "davalıdır" şerhi konulmasının usul ve yasaya uygun olup olmadığı noktasında toplanmıştır. Geçici hukuki korumaların bir türü olan ihtiyati tedbirin şartları 6100 sayılı HMK'nun 389 uncu maddesinde düzenlenmiş olup, anılan düzenleme "Mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir." hükmünü haizdir.
 Anılan hükümde de açıkça belirtildiği üzere, ihtiyati tedbir kararı, bir hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde, uyuşmazlık konusu hakkında uygulanacak geçici bir hukuki korumadır.İhtiyati tedbir verilebilmesinin en önemli şartlarında biri, ihtiyati tedbir sebebinin mevcut olmasıdır. Kanunda bu husus genel olarak düzenlenmiş, hâkime oldukça geniş bir takdir alanı bırakılmıştır.(m. 389/1). Kanun, burada "mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hale geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından" söz etmektedir. Bu hüküm dikkate alındığında, mevcut durumun değişmesi hâlinde, hakkın elde edilmesinin önemli ölçüde zorlaşması, hakkın elde edilmesinin tamamen imkânsız hâle gelmesi, gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğması tehlikesi varsa, ihtiyati tedbir sebebi var kabul edilecektir.
 Hâkim kararında somut sebep gösteremiyor, bunu en azından açıklayacak veya asgari ölçüde ikna edecek delil değerlendirmesi yapamıyor, yaklaşık ispat ölçüsünü yakalayamıyorsa tedbire karar vermemelidir.
 
 ## İstanbul BAM 17. HD 2022/1394 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/831452500)
 
 Terditli dava, ferî talebin ayrı bir dava konusu yapılması hâline oranla çok daha kolay, basit ve ucuzdur. (Yargıtay Hukuk Genel Kurulu'nun 2017/8-1917 E. 2019/1332 K. Sayılı ilamı). Davacı tarafından açılan davada terditli taleplerde bulunulması ve davacının istinaf talebinde davanın türüne ilişkin ileri sürdüğü itirazlar nazara alındığında bu hususların da açıklığa kavuşturulması gerekir. "...İflas masasına yalnız borçluya ait mal ve haklar girer. Başkasının bir malı müflisin elinde ise, üçüncü kişi bu malı masadan geri isteyebilir ki, buna masadan çıkarma hakkı denir. İflas masası bu malı üçüncü kişiye vermezse bu takdirde üçüncü kişi masaya karşı istihkak davası açabilir. (İİK.228) iflasta istihkak davasına ilişkin 228. madde, sadece malın masanın elinde bulunması halini düzenlemiştir, malın üçüncü kişinin elinde bulunması halini düzenlememiştir. Hacizde istihkak davasının konusunu mülkiyet ve mülkiyet dışındaki ayni haklar oluşturabilmesine karşın, iflasta sadece mülkiyet hakkı istihkak iddiasına konu olabilir, mülkiyet dışındaki ayni haklara ilişkin istihkak iddiaları İİK'nın 235. maddesi uyarınca sıra cetveline itiraz davası olarak ileri sürülebilir. Somut olayda, müflis ...
 Konut Yapı Kooperatifi'nin iflası 23.12.2010 tarih saat 11:15 itibariyle açılmış olduğundan, müdahale tarihi olan başvuru harcının yatırıldığı 23.12.2010 tarih, saat 11:39 itibariyle müflis konumundaki anılan kooperatifle ilgili tapu iptali ve tescil isteminin masadan çıkarma davası, terditli tazminat isteminin ise kayıt kabul davası olduğunun kabulü gerekir..." (Yargıtay 23. Hukuk Dairesinin 2014/8964 Esas 2015/7029 Karar sayılı ilamı). "...Öğreti ve uygulamada genel kabul gören tanımıyla dava konusu, davacının belirli bir vakıaya dayanarak hukuki talepte bulunmasıdır. Yargılama esnasında davanın konusunun ortadan kalkması hâlinde artık esas talep hakkında yargılama yapılmasına gerek kalmayacağından mahkemece karar verilmesine yer olmadığına karar verilir (Kuru, B./Arslan, R./Yılmaz, E; Medeni Usul Hukuku, 14. Baskı, Ankara, 2002, s. 543).
@@ -125,6 +133,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin isti
 
 ## İstanbul BAM 45. HD 2022/1362 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/836026100)
+
 Mah. ... parsel ... blok ... numaralı bağımsız bölüm davalı arsa sahipleri tarafından izale-i şüyu çekişmesine dahil edilerek icra memurluğu aracılığıyla satılma riski içerisinde olduğundan satış, cebri satış, üçüncü sahışlara devir ve temlikinin önlenmesi açısından tapu kaydına öncelikle teminatsız ihtiyadi tedbir konulmasına, taleplerinin kabul edilmemesi halinde, dava konusu taşınmaza davalıdır şerhi konulmasına karar verilmesini talep etmiştir.Mahkemenin 09/06/2022 tarihli ara kararı ile "Eldeki tapu iptal tescil davasına konu dava incelendiğinde, izale-i şuyu davası sonucunda taşınmazın icra yoluyla satışının engellenmesi yönünde tedbir kararı verilemeyeceği görülmekle bu talebin reddine, taşınmazın rızaen 3.kişilere devrinin önlenmesine ilişkin tedbir talebinin kabulüne, davacı tarafça taşınmaz değerinin bildirilmediği görülmekle bu aşamada teminat miktarı olarak 250.000,00 TL belirlenmesine, davalıdır şerhinin mahiyet itibariyle ihtiyati tedbir olmadığı, Türk Medeni Kanunun 1010.maddesinde düzenlendiği görülmekle davalıdır şerhi talebinin kabulüne karar verilmiştir.Verilen ara karara karşı davacı vekili tarafından dava dilekçesindeki nedenler tekrarlanarak ve ayrıca takdir
 edilen teminat miktarın çok yüksek olduğu belirtilerek istinaf yasa yoluna başvurulmuştur.Dava, kooperatif üyeliğinden kaynaklı tapu iptal tescil istemine ilişkin olup uyuşmazlığın, davaya konu bağımsız bölümünün, izale-i şuyu davası sonucunda taşınmazın cebri icra yoluyla satışının tedbiren durdurulması istemine ilişkindir.Geçici hukuki korumaların bir türü olan ihtiyati tedbirin şartları 6100 sayılı HMK'nun 389 uncu maddesinde düzenlenmiş olup, anılan düzenleme "Mevcut durumda meydana gelebilecek bir değişme nedeniyle hakkın elde edilmesinin önemli ölçüde zorlaşacağından ya da tamamen imkânsız hâle geleceğinden veya gecikme sebebiyle bir sakıncanın yahut ciddi bir zararın doğacağından endişe edilmesi hâllerinde, uyuşmazlık konusu hakkında ihtiyati tedbir kararı verilebilir." hükmünü haizdir.
 
@@ -133,6 +143,8 @@ edilen teminat miktarın çok yüksek olduğu belirtilerek istinaf yasa yoluna b
 HÜKÜM:Gerekçesi Yukarıda Açıklandığı Üzere;1-Davacı vekilinin istinaf başvurusunun KABULÜ ile İstanbul Anadolu 10 Asliye Ticaret Mahkemesinin 2022/417 Esas sayılı dosyasında verilen 09/02/2022 tarihli davaya konu bağımsız bölümünün, izale-i şuyu davası sonucunda taşınmazın cebri icra yoluyla satışının tedbiren durdurulması talebinin reddine yönelik ara kararının HMK'nın 353/1-b-2. maddesi uyarınca KALDIRILMASINA ve YENİDEN KARAR VERİLMESİNE …
 
 ## İstanbul BAM 45. HD 2022/1152 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/824867200)
 
 Dava; kooperatif ortaklığının tespiti ile ortaklığa konu dairenin tescil ve teslimi, mümkün olmadığı takdirde ise güncel değerinin ödenmesi istemine ilişkindir.
 
@@ -146,6 +158,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin isti
 
 ## İstanbul BAM 15. HD 2022/970 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/769678000)
+
 Dava, eser sözleşmesi kapsamında ödenmeyen iş bedelinin tahsili için yapılan takibe kısmı itirazın iptaline ilişkindir.
 
 …
@@ -153,6 +167,8 @@ Dava, eser sözleşmesi kapsamında ödenmeyen iş bedelinin tahsili için yapı
 Bu iş sözleşme kapsamında olup bedele dahil olduğundan ve iş de davacı tarafça yerine getirilmediğinden bu işe ilişkin olarak davalı tarafça yapılan masrafın bedelden düşülmesinde usul ve yasaya aykırılık bulunmamaktadır. Davacının bu yöne ilişkin istinaf sebebi yerinde değildir. Davacının harç bedeline ilişkin istinaf sebebine gelince, davacının dosyaya sunduğu harçlara ilişkin makbuz fotokopilerinde bir kısmının 2010 yılına ait olduğu, bir kısmının ise davalı kooperatif adına olduğunun belgelenemediği, bir kısmının kayıt suret harcı olduğu, bir kısmının proje tescil ücreti olduğu, sözleşmede davalı iş sahibinin harçlardan sorumlu olduğunun belirtildiği, ek sözleşmenin 05/02/2013 tarihinde imzalandığı, ek sözleşmede önceki sözleşme gereğince tüm bedelin ödendiğinin belirtildiği, 2010 yılına ilişkin harç bedellerininde iş sahibi tarafından ödendiğinin kabulü gerektiği, iş sahibinin ödemesi gereken harçlara ilişkin somut makbuzun dosyaya sunulmadığı anlaşılmakla bu istinaf sebebi de yerinde değildir.
 
 ## İstanbul BAM 45. HD 2022/920 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/814283000)
 
 Dava, kooperatif üyeliğinden kaynaklı davalı adına olan tapu kaydının iptali ve davacı adına tescili istemine ilişkindir.
 
@@ -167,6 +183,8 @@ Esas sayılı dava dosyasında davalı kooperatifin borcundan dolayı taşınmaz
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacının istinaf başvurusunun 6100 sayılı HMK'nın 353/1-b1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2022/795 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/786131100)
 
 Davalı ... cevap dilekçesinde özetle; Küçükçekmece Mahkemelerinin yetkili olduğunu, dava konusu dubleks dairenin Kooperatif kayıtlarında görüldüğü üzere ...'a ait olup davacı ile bir ilgisi olmadığını, dairenin mal sahibi ....’ın bilgisi dahilinde 2005 yılından bu yana tarafından kullanılmakta olduğunu, Kooperatifin 01/08/2008 tarihli genel kurulunda dairelerin üyelere dağılımı yapılmış olup buna ilişkin karar örneğinin ilişikte sunulduğunu, davacı ...'a C 1 blok 1 no'lu daire isabet ettiğini, davacının dava konusu ettiği C 1 Blok 12 no'lu dubleks dairenin ise ...'a ait olduğunu ayrıca davacı tarafından ecrimisil talep edilebilmesi için gereken intifadan men koşulunun gerçekleşmediğini belirterek, öncelikle yetki yönünden, aksi halde haksız ve hukuki mesnetten yoksun açılan davanın esastan reddine karar verilmesini talep etmiştir.Davalı Kooperatif Yönetimi cevap dilekçesinde özetle;
 Kooperatifin adresi ve dava konusu taşınmazların Başakşehir’de olması itibarıyla davada Küçükçekmece Mahkemelerinin yetkili olduğunu, Kooperatifin 01/08/2008 tarihli genel kurulunda dairelerin üyelere dağılımı yapılmış olup, bu dağılım çerçevesinde davacı ...'a C 1 blok 1 no'lu dairenin isabet ettiğini, C 1 Blok (11-12) no'lu dairenin ... adına kayıtlı olduğunu ve halen (11) kapı numarası ile görülen ... adına olan dairenin oğlu ... tarafından kullanıldığını, C1 blok (12) no'lu dubleks dairenin ise üye dağılım listesinde (13-14) olarak görülmekte olup bu dubleks dairenin ... adına kayıtlı olduğunu, ..., Kooperatifimizin kayıtlı üyesi olup 2007 yılı Genel Kurul toplantımızın yapıldığı 24.06.2008 tarihinde, ...'ın katılmadığı toplantıda yer belirleme ve numaralandırma yetkisi Yönetim Kuruluna verilmesi yönünde karar alınmıştır.
@@ -185,6 +203,8 @@ B Blok 12 no.lu, C Blok 1 no.lu ve C Blok 14 no.lu taşınmazlara ilişkin tapu 
 Davacı vekilinin istinaf başvurusunun KABULÜ ile Bakırköy 5. Asliye Ticaret Mahkemesinin 2014/362 E. 2018/891 K. Sayılı 12/07/2018 tarihli kararının 6100 sayılı HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## Bursa BAM 5. HD 2022/734 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/805550800)
 
 Davalı ... cevap dilekçesinde, söz konusu daireyi kooperatif üyesi ...'dan daire bedelini nakden ödeyerek aldığını, dairesini kooperatife olan borçlarını da ödediğini, ayrıca Belediyeye olan vergileri ödemekte olduğunu, deprem sigortası ve atık su bedellerini kendisinin ödediğini, dairesini ...'dan aldıktan sonra daire işgalini devam ettiren ...'e gerekli uyarıları yaptığını, dairenin halen onun işgalinde olduğunu, davacının haksız yere dairesi hakkında tedbir alınmasını istediğini kendisinin üyesi olmadığı zaman içinde kendisinin de daireyi ...'dan parası ile satın aldığını, bu durumda davacının dairesinin üzerinde hakkının olmadığını, kendisinin kooperatif üyesi olduğunda haklarını kooperatiften isteyebileceğini, bu şekliyle hakkında yürüttüğü işlemle göreceği her türlü zararı kendisinden kanunen isteme hakkının olacağını, davacının kooperatife üye olarak girdiği yıldan itibaren kooperatifi karıştırdığını, kooperatif adına devamlı dava açarak yönetimi uğraştırdığını, davacının kendisini Zonguldak'ta çalıştığı süre içerisinde tanıdığını, davacının kötü niyetli olduğunu, sonuç olarak kişilik haklarına haksız suçlama yapıldığını, maddi ve manevi zarar görmesi için haksız fiil
 uygulamaya çalıştığını, bu tür eylemlerin önlenmesini, ihtiyati tedbirin kaldırılmasını, bedelsiz konmamasını, davadan doğacak her türlü masrafın ve avukat ücretlerinin davacı tarafında bırakılmasına, ve davanın reddine karar verilmesine, tazminat olayının kendi üzerine bırakılmasına karar verilmesini talep etmiştir.

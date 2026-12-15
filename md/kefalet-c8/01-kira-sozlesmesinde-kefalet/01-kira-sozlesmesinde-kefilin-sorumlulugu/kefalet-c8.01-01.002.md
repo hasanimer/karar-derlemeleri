@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2018/9916 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/417666900)
+
 Davacı alacaklı 07.12.2012 başlangıç tarihli ve bir yıl süreli yazılı kira sözleşmesine dayanarak 16.12.2015 tarihinde başlattığı icra takibi ile 15.000,00 TL kira ve 48,58 TL işlemiş faiz alacağının tahsilini talep etmiş, davalı borçlu süresinde verdiği itiraz dilekçesi ile borca itiraz etmiştir.
 
 …
@@ -34,6 +36,8 @@ SONUÇ: Yukarıda (2) nolu bentte açıklanan nedenle, davalı kefilin temyiz it
 
 ## Yargıtay 3. HD 2018/5684 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/425855300)
+
 Davacı; davalı ... ile aralarında 11/04/2013 tarihli araç kiralama sözleşmesi imzalandığını, diğer davalı ...'in ise sözleşmenin müteselsil kefili olduğunu, davalı ...'ın 28/04/2013 tarihinde sözleşmeye aykırı olarak araçta hasar meydana gelmesine neden olduğunu belirterek, ... 4. Sulh Hukuk Mahkemesi’nin 2013/68 D.İş sayılı kararıyla tespit edilen 3.887,97 TL bakiye hasar bedeli, 2.000,00 TL değer kaybı, 1.000,00 TL Mayıs ayı kira bedeli, 545,85 TL tespit masrafı ve 136,28 TL ihtarname masrafı olmak üzere toplam 7.570,00 TL alacağın davalılardan tahsiline karar verilmesini talep etmiştir.Davalılar; bahse konu aracın ayıplı olduğunu belirterek davanın reddini dilemişlerdir.
 
 Mahkemece; Davanın kısmen kabulü ile 5.995,24-TL alacağın davalıdan alınarak davacıya verilmesine, fazlaya ilişkin talebin reddine karar verilmiş, hüküm davacı tarafından temyiz edilmiştir.
@@ -44,6 +48,8 @@ Mahkeme kararlarında nelerin yazılacağı 6100 sayılı Hukuk Muhakemeleri Kan
 2-) Bozma nedenlerine göre davacının diğer temyiz itirazlarının bu aşamada incelenmesine gerek görülmemiştir.SONUÇ: Yukarıda birinci bentte açıklanan nedenlerle hükmün HUMK.nun 428. maddesi gereğince davacı yararına BOZULMASINA …
 
 ## Yargıtay 8. HD 2018/2182 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/408829800)
 
 Davacı alacaklı 15.11.2013 başlangıç tarihli yazılı kira akdine dayanarak 25.11.2015 tarihinde haciz ve tahliye talepli olarak başlattığı icra takibi ile aylık 475,00 TL’den 2014 yılı Eylül ayından 2015 yılı Kasım ayına kadarki kira alacağının işlemiş faiziyle birlikte toplam 7.515,82 TL’nin tahsilini talep etmiş, ödeme emri davalı borçlu kiracı ve kefile 04.12.2015 tarihinde tebliğ edilmiştir. Davalı borçlu kiracı itiraz dilekçesinde, alacaklıya herhangi bir borcunu bulunmadığını, yaklaşık 2 yıldan bu yana tüm kiralarını elden ... isimli şahsa ödemekte olduğunu, daireyi alacaklı adına kendisine kiraya verenin ... olduğunu, kira borcu olmadığını, bu konu ile ilgili ... 1.İcra Müdürlüğünün 2014/9001 esasında ve ...
 
@@ -61,6 +67,8 @@ SONUÇ; Yukarıda 1 nolu bentte açıklanan nedenlerle davalı kiracının alaca
 
 ## Yargıtay 3. HD 2017/7926 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/363787300)
+
 Davalı, davacının kefil değil kiracı olduğunu, kefalete itirazın süresi içinde yapılmadığını, haciz zabıtlarında kiracı olarak imza attığını, belirterek haksız davanın reddi ile %40 kötü niyet tazminatına mahkum edilmesini savunmuştur.
 
 Mahkemece, davanın kabulüne karar verilmiş, hüküm davacının ve davalı tarafından temyiz edilmiştir.
@@ -72,6 +80,8 @@ Davalı ile dava dışı kiracı ... arasında düzenlenen 01/10/2009 başlangı
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davacının temyiz itirazlarının kabulü ile 6100 sayılı ...ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve ...nın 366.maddesi uyarınca kararın BOZULMASINA …
 
 ## Yargıtay 8. HD 2017/7640 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/363143400)
 
 Dava; kesinleşen icra takibi nedeniyle kiralananın tahliyesi istemine ilişkindir.
 
@@ -85,6 +95,8 @@ SONUÇ: Yukarıda açıklanan nedenle, davalı ...'in temyiz itirazlarının kab
 
 ## Yargıtay 8. HD 2017/2203 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/318441000)
+
 Dava, kesinleşen icra takibi nedeniyle tahliye istemine ilişkindir.
 
 …
@@ -94,6 +106,8 @@ Dava, kesinleşen icra takibi nedeniyle tahliye istemine ilişkindir.
 SONUÇ: Yukarıda (1) nolu bentte yazılı nedenlerle davalı kiracı ...’ün temyiz itirazlarının reddine, (2) nolu bentte yazılı nedenlerle davalı kefil ...'ün temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 sayılı Kanunla eklenen Geçici 3. madde hükmü gözetilerek HUMK.nun 428 ve İİK.nun 366.maddesi uyarınca davalı kefil ... hakkında verilen kararın BOZULMASINA …
 
 ## Yargıtay 3. HD 2017/1794 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/318787700)
 
 Davacı vekili, Dava dışı ...Tic. Ltd Şti ile davacı şirket arasında 23/02/2005 başlangıç tarihli kira sözleşmesi imzalandığını, davalıların bu kira kontratına müşterek ve müteselsilen kefil olduklarını, kiracı şirketin 2010 yılı Eylül, Ekim, Kasım, Aralık ayları ile 2011 yılı Ocak ayına ait kira borçlarından dolayı davacı alacaklının ... 2.
 
@@ -127,6 +141,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davalının temyiz itirazlarının kabu
 
 ## Yargıtay 3. HD 2017/1314 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/318479200)
+
 Davacı-kiraya veren ..., davalı-kiracı Kanguru ...Şirketi ile 01.10.2012 başlangıç tarihli 5 yıl süreli aylık 1.750 TL bedelli 6 ve 12 no'lu bağımsız bölümlerin işyeri olarak kullanılması amacıyla kira sözleşmesi yapıldığını, diğer davalı ...'in aynı sözleşmenin kefili olduğunu belirterek 2013 yılının Ocak ve Şubat ayları kira bedelleri ödenmediğinden sözleşmenin 18. maddesine göre "iki ay üst üste kira bedeli ödenmediğinde kira müddetinin sonuna kadar olan kiralar muaccel olur" şartı uyarınca muaccel hale geldiğini belirterek 99.750 TL asıl ve 1.383 TL damga vergisi ile 6,57 TL işleyen faiz alacağı olmak üzere toplam 101.139,57 TL alacağın tahsili amacıyla davalılar aleyhine 14.06.2013 tarihinde Büyükçekmece 2. İcra Müdürlüğü'nün 2013/4686 Esas sayılı dosyasında başlattığı icra takibine davalılarca itiraz edildiğini belirterek itirazın iptali ve icra inkar tazminatına karar verilmesini istemiştir.
 
 …
@@ -134,6 +150,8 @@ Davacı-kiraya veren ..., davalı-kiracı Kanguru ...Şirketi ile 01.10.2012 ba�
 SONUÇ: Yukarıda 2 ve 3 nolu bentte açıklanan nedenlerle kararın kendisini vekille temsil ettiren davalılar lehine BOZULMASINA …
 
 ## Yargıtay 6. HD 2016/6920 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/326572900)
 
 Dava, itirazın kaldırılması istemine ilişkindir.
 
@@ -151,6 +169,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 19. HD 2016/5012 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/228980500)
+
 Davacı vekili, davalı ile müvekkilinin hissedarı olduğu dava dışı ... Ltd. Şti arasında akdedilen 31/01/2006 tarihli finansal kiralama sözleşmesinin ve kira ödemelerine karşılık düzenlenen bonoların müvekkili tarafından kefil sıfatıyla imzalandığını, ayrıca müvekkili adına kayıtlı bir taşınmazın davalı lehine ipotek edildiğini, müvekkilinin asıl borçlu şirketteki hisselerini 13/09/2006 tarihinde 3.şahsa devrettiğini ve ipoteğin fekki talebinde bulunduğunu, ancak talebinin kabul edilmediğini, davalı ... şirketi tarafından asıl borçlu ve müvekkili aleyhine ödenmemiş kira bedelleri ile ilgili olarak 2 adet bonoya dayalı 26.258,00 TL asıl alacak talebi ile...
 
 …
@@ -165,6 +185,8 @@ Dosyadaki yazılara kararın dayandığı delillerle gerektirici sebeplere, deli
 
 ## Yargıtay 6. HD 2016/2936 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/211974000)
+
 Dava, kira alacağının tahsili için başlatılan icra takibine vaki itirazın kaldırılması ve kiralananın tahliyesi istemlerine ilişkindir.
 
 …
@@ -176,6 +198,8 @@ Takipte dayanılan ve karara esas alınan 01.05.2011 başlangıç tarihli ve bir
 SONUÇ:Yukarıda (1) ve (2) nolu bentte açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428 ve İİK.nın 366.maddesi uyarınca kararın BOZULMASINA …
 
 ## Yargıtay 6. HD 2016/2890 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/211971600)
 
 Dava, kira bedelinin tahsili için başlatılan icra takibine davalılar tarafından süresinde yapılan itirazın kaldırılması ve temerrüt nedeniyle tahliye istemlerine ilişkindir.
 
@@ -195,6 +219,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle davacının temyiz itirazının kabulü 
 
 ## Yargıtay 6. HD 2016/2196 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/210059900)
+
 Takibe dayanak yapılan ve karara esas alınan 01.11.2013 başlangıç tarihli ve dört yıl süreli yazılı kira sözleşmesi konusunda taraflar arasında uyuşmazlık bulunmamaktadır. Kira sözleşmesini davalı ... kefil sıfatıyla imzalamıştır. Tahliye davalarında, sözleşmenin tarafı olan kiracının tahliyesi istenebilir. Bu nedenle davacının yalnızca kiracı hakkında tahliye davası açması ve kiracının tahliyesine karar verilmesi gerekirken, kefil ... hakkında açılan davanın reddi yerine yazılı şekilde kefilin tahliyesine karar verilmesi doğru değildir.
 
 …
@@ -202,6 +228,8 @@ Takibe dayanak yapılan ve karara esas alınan 01.11.2013 başlangıç tarihli v
 SONUÇ : Yukarıda (1) No’lu bentte yazılı nedenlerle davalı kiracı ... hakkındaki kararın ONANMASINA …
 
 ## Yargıtay 6. HD 2016/778 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/208212800)
 
 Davacı vekili dava dilekçesinde, davalılardan ...’ın davacıya ait evi 01.10.2009 tarihli kira sözleşmesi ile mobilyalı olarak kiraladığını, diğer davalı ...’ın ise aynı kira sözleşmesini kefil sıfatı ile imzaladığını, 18.03.2011 tarihinde davalılardan ...’ın gelerek evde yangın çıktığından bahisle kendisini çağırdığını, Polis ve itfaiyeye haber verdiğini, yangının çıkış nedeni olarak davalılardan ...'ın ihmali sonucu banyoda bulunan aspiratörün açık unutulması sonucu alev alması ile çıktığının belirtildiğini, mobilyalı ve hiç kullanılmamış halde kiraya verilen evde yangın nedeni ile nerede ise tüm eşyalar, mefruşat, mobilyalar, müştemilat ve evdeki demirbaşlar ile kilitli depoda bulunan davacıya ait özel eşyaların da kullanılamaz hale geldiğini, bu durumun tespiti maksadı ile... 2.
 
@@ -218,6 +246,8 @@ SONUÇ: Yukarıda 2 ve 3 nolu bentte yazılı nedenle davalıların temyiz itira
 
 ## Yargıtay 6. HD 2015/10092 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/149651900)
+
 Davacı alacaklı tarafından davalı borçlu kiracı müşterek ve müteselsil kefil hakkında kira alacağının tahsili amacıyla tahliye istekli olarak başlatılmış olan icra takibine davalı borçluların itirazı üzerine davacı alacaklı İcra Mahkemesine başvurarak itirazın kaldırılmasını istemiştir. Mahkemece istemin kabulüne karar verilmesi üzerine karar davalı borçlular tarafından temyiz edilmiştir.
 
 …
@@ -229,6 +259,8 @@ Takipte dayanılan ve karara esas alınan 10/3/2007 başlangıç tarihli ve bir 
 SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenle kararın H.H. Ç. yönünden ONANMASINA …
 
 ## Yargıtay 6. HD 2015/8807 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/124358600)
 
 Dava, kira alacağının tahsili için icra takibine yapılan itirazın iptali istemine ilişkindir.
 
@@ -244,6 +276,8 @@ SONUÇ:Yukarıda açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 
 
 ## Yargıtay 6. HD 2015/8731 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/148630500)
+
 Davacı vekili dava dilekçesinde davalı şirketin 01.03.2007 başlangıç tarihli ve iki yıl beş ay süreli sözleşme ile müvekkiline ait mecurda kiracı olduğunu, davalının mecuru hor kullanması nedeniyle 16.08.2012 tarihinde kiralananda tespit yapıldığını ve hor kullanma tazminatının 20.850 TL olarak belirlendiğini ve talep ettikleri 10.000 TL hor kullanma tazminatının tahsili için icra takibi yapıldığını, davalıların takibe itiraz ettiğini belirterek itirazın iptaline takibin devamına ve %40 inkar tazminatına karar verilmesini istemiştir. Davalılar vekili, davacının, dava dışı diğer kiralayan ... ile birlikte dava açması gerektiğini, tespit raporuna göre karar verilemeyeceğini, hor kullanmanın söz konusu olmadığını ve davalı N.. K..'in kefil olduğu için hor kullanma tazminatından sorumlu olmayacağını belirterek davanın reddini savunmuştur.
 
 …
@@ -257,6 +291,8 @@ Olayımıza gelince; davaya dayanak yapılan ve hükme esas alınan kira sözle�
 SONUÇ:Yukarıda açıklanan nedenlerle davalıların temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 6. HD 2015/8695 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/128189500)
 
 Dava, hor kullanma tazminatı, bir kısım kira alacağı ve erken tahliye nedeniyle makul süre tazminatı istemine ilişkindir.
 

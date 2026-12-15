@@ -20,6 +20,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 3. HD 2024/3816 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120175700)
+
 Davacı vekili; müvekkilinin davalı şirket ile arasında imzalanan 26.08.2014 tarihli sözleşmeyle dava konusu taşınmazı 330.000,00 TL bedel karşılığında satın aldığını, satış bedelinin davalıya ödendiğini, taşınmazın teslim tarihinin 30.08.2015 olarak kararlaştırıldığını, belirlenen tarihte tapu devrinin yapılmadığını ve taşınmazın da teslim edilmediğini ileri sürerek, taşınmazın davacı adına tescili ile teslimde gecikilen süreye ilişkin 31.200,00 TL kira tazminatının yasal faizi ile birlikte tahsiline, tapu iptal ve tescilin mümkün olmaması halinde 330.000,00 TL satış bedelinin ve 31.200,00 TL kira tazminatının yasal faizi ile birlikte tahsiline karar verilmesini talep etmiş, yargılama sırasında satış bedeline ilişkin talebini 542.253,22 TL olarak artırmıştır.
 
 …
@@ -42,6 +44,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 3. HD 2023/3134 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1005752500)
+
 Davacı vekili, müvekkili ile davalı yüklenici şirket arasında 05.06.2017 tarihinde noterde düzenleme şeklinde gayrimenkul satış vaadi sözleşmesi imzaladığını, bu sözleşme ile davaya konu ... ili, ... ilçesi, ... Mahallesi, 2945 ada, 49 parselde B2 Blok, 10.
 
 …
@@ -57,6 +61,8 @@ Nitekim, somut olayda davacı ile davalı yüklenici arasında 10.04.2017 tarihi
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesinin birinci fıkrası uyarınca ONANMASINA …
 
 ## Kayseri BAM 6. HD 2025/914 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1139311600)
 
 DAVALI VEKİLİNİN İLK DERECE MAHKEMESİNE SUNMUŞ OLDUĞU CEVAP DİLEKÇESİNDEN ÖZETLE:Sözleşme tarihi sonrası yaşanan Türk Lirasında yaklaşık %45 oranındaki değer kaybı ve tüm dünyada yaşanan temin ve çip krizi nedeniyle sözleşmenin ifa edilmesinin imkansız olduğunu, davacı tarafça iddia edilenin aksine sözleşme tarihinde davalı şirkete nakden aynı tarihli ödeme söz konusu olmadığından davalı şirketin %45 zarar ile araç satışını gerçekleştirmesinin hakkaniyete aykırı olduğunu, çip krizinin otomotiv sektörünü etkilediğini ve üretim bantlarını teker teker durdurmaya başladığını, Türk Lirasındaki beklenmeyen yüksek oranlı değer kaybı ve tüm dünyada etkisini gösteren küresel krizlere karşı olarak davalı şirketin basiretli bir tacir gibi hareket etmesinin beklenemeyeceğini, TBK ifa imkansızlığı durumunda ifayı gerçekleştiremeyen tarafa sözleşmenin feshi imkanı tanıdığını, davacının iddia ve beyanlarının aksine ödenen araç bedeli, fesih tarihinden hemen önce davalı şirket hesabına geçtiğini, davacı tarafın ifanın gerçekleşmemesi sebebiyle doğduğunu iddia ettiği zararın kabulünün mümkün olmadığını, gerçekleştiremeyen tarafa sözleşmenin feshi imkanı tanındığını, davacı tarafça iddia ve beyan
 edilenin aksine ödenen araç bedeli fesih tarihinden hemen önce davalı şirket hesabına geçtiğini, ifanın gerçekleşmemesi sebebiyle doğduğunu iddia ettiği zararın kabulünün mümkün olmadığını, bu nedenlerle davanın reddini, yargılama giderleri ile vekalet ücretinin davacıya yükletilmesini talep etmiştir.

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2014/5289 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/101791000)
+
 Davacılar vekili, müvekkillerinin Türk şiirinin en büyük şairlerinden ...'nın varisleri olduğunu, bu nedenle şairin eserleri üzerindeki mali ve manevi haklarının tamamının müvekkillerine intikal ettiğini, davalıların ...'nın eserlerini, müvekkillerinin izni olmadan haksız ve hukuka aykırı bir biçimde bastıklarını ve çoğalttıklarını, bu çerçevede davalıların "...'in İstanbul'u" adlı bir kitabı basmak ve yaymak suretiyle ...'in eserleri üzerindeki haklarını izinsiz olarak kullandıklarını, söz konusu eserde şairin birçok eserinin bütün halinde ya da parça parça kullanılarak basıldığını, davalılardan B..
 
 …
@@ -44,6 +46,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalılar ve kat�
 
 ## Yargıtay 15. HD 2014/3622 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105731600)
+
 Dava, eser sözleşmesinden kaynaklanan bakiye iş bedelinin tahsili amacıyla girişilen icra takibine vâki itirazın iptali, takibin devamı ve icra inkâr tazminatının davalıdan tahsili istemlerine ilişkin olup, mahkemece davanın kısmen kabulüne dair verilen karar taraf vekillerince temyiz edilmiştir.
 
 …
@@ -56,6 +60,8 @@ Hükme esas alınan 10.11.2011 tarihli kök ve 01.10.2012 tarihli ek bilirkişil
 SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davacı vekilinin sair temyiz itirazlarının reddine, 2. bent uyarınca davacının diğer ve 3. bent uyarınca davalının temyiz itirazlarının kabulüyle hükmün 2. bent uyarınca davacı ve 3. bent uyarınca davalı yararına BOZULMASINA …
 
 ## Yargıtay 15. HD 2014/1808 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/105765600)
 
 Dava, eser sözleşmesinden kaynaklanan sözleşme kapsamından fazla yapılan, ilave işler bedelinin tahsili istemine ilişkindir.
 
@@ -73,6 +79,8 @@ SONUÇ: Yukarıda 1. bentte açıklanan nedenlerle davalı iş sahibi vekilinin 
 
 ## Yargıtay 11. HD 2013/23504 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/567159400)
+
 Davacı vekili, müvekkili şirketin cam imalatı, cam süslemesi ile ve bunların ithalatı, ihracatı ile iştigal ettiğini, davacı şirketin camlar üzerinde kullanılmak üzere bazı figürleri endüstriyel tasarım olarak tescil ettirdiğini, davalının ise davacıya ait tescilli tasarımları taklit ve tecavüz ettiğini ve haksız rekabette bulunduğunu, davacıya ait ''Asma, Çizgi, Samanyolu, Nokta, Pave, Vitray, Volkan'' isimli tasarımların davalı tarafından web sitesinde yayınlandığını ve halka arz edildiğini ve bu hususun bilirkişi raporu ile de sabit olduğunu ileri sürerek, tescilli tasarımlara tecavüz teşkil eden fiillerin durdurulmasını, haksız rekabetin önlenmesini, 5.000,00 TL maddi 20.000,00 TL manevi tazminata karar verilmesini talep ve dava etmiştir.
 
 Davalı-karşı davacı vekili, davacıya ait 2002/00238 ve 2002/02139 tescil nolu çoklu tasarımların yeni olmadığını, bu tasarımların davacının başvuru tarihinden çok daha önce 2000 ve 2001 yılında hem başvuru sahibi tarafından hem de piyasadaki diğer firmalar tarafından kullanıldığını ve bilindiğini, mahkemece yapılan tespitte sadece "Asma" modeline rastlandığını, başka modellere rastlanmadığını savunmuş; karşı davada ise davacının kodlu tasarım modellerinin başvuru tarihi olan 08.02.2002 tarihinden çok daha önce 2000-2001 yılında hem davacı hem de piyasadaki birçok firma tarafından kullanıldığını ileri sürerek, ''Asma, Çizgi, Nokta, Punto, Volkan, Yağmur Damlası, Samanyolu, Vitray, Papatya, Çizgi'' kodlu tasarımların hükümsüzlüğüne karar verilmesini ve dava açılması sebebiyle yapılan masraflar için 1.000,00 TL maddi ve müvekkili hakkında davacının suç duyurusunda bulunması nedeniyle manevi olarak etkilendiğini ileri sürerek, 5.000,00 TL manevi tazminata karar verilmesini talep etmiştir.
@@ -89,6 +97,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, asıl davanın davacısı-karşı dava
 
 ## Yargıtay 12. HD 2013/16286 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/59267000)
+
 Ayrıca kabule göre de, HMK'nun 280. maddesi gereğince bilirkişi raporunun birer örneği duruşma gününden önce taraflara tebliğ edilir. HMK'nun 281. maddesi gereğince de taraflar, bilirkişi raporunun kendilerine tebliği tarihinden itibaren iki hafta içinde bilirkişi raporuna itiraz edebilirler. Mahkemece duruşma açılmaksızın bilirkişi incelemesi yaptırılmasına karar verilmiş ve bilirkişi raporu aldırılmışsa da, belirtilen HMK hükümleri gereğince bilirkişi raporunun taraflara tebliği ve bilirkişi raporuna itirazları var ise değerlendirilmesi gerekir.
 
 O halde, mahkemece duruşma açılarak tarafların iddia ve savunmalarını dinlemek bilirkişi raporuna karşı itirazları varsa değerlendirmek suretiyle karar verilmesi gerekirken, duruşma açılmaksızın dosya üzerinde inceleme ile hüküm tesisi isabetsizdir.
@@ -96,6 +106,8 @@ O halde, mahkemece duruşma açılarak tarafların iddia ve savunmalarını dinl
 SONUÇ : Alacaklının temyiz itirazlarının kabulü ile mahkeme kararının yukarıda yazılı nedenlerle İİK'nun 366 ve HUMK’nun 428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 19. HD 2013/15577 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/489748700)
 
 Dava ticari satıştan kaynaklanan alacağın tahsili amacıyla faturalara dayalı olarak yapılan icra takibine vaki itirazın iptali istemine ilişkindir.
 
@@ -111,6 +123,8 @@ SONUÇ: Yukarıda açıklanan nedenle taraf vekillerinin temyiz itirazlarının 
 
 ## Yargıtay 19. HD 2013/9996 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/573017700)
+
 Davalı vekili; davanın reddini savunmuştur.
 
 Mahkemece; benimsenen bilirkişi raporu doğrultusunda davaya konu çek üzerindeki keşideci imzasının davacı şirket yetkilisine ait olmadığının saptandığı gerekçesiyle davanın kabulüne davacının çek nedeniyle davalıya borçlu olmadığının tespitine ve koşulları oluşmadığından tazminat isteminin reddine karar verilmiş, hüküm davalı vekilince temyiz edilmiştir.
@@ -120,6 +134,8 @@ Mahkemece; benimsenen bilirkişi raporu doğrultusunda davaya konu çek üzerind
 SONUÇ:Yukarıda açıklanan nedenlerle hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2013/2689 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/536237000)
 
 Davacı vekili, müvekkiline ait, davalıya kasko sigortalı aracın tek taraflı trafik kazası sonucu ağır hasarlandığını bildirip davalı ile hasar bedeli konusunda anlaşamamaları nedeniyle kasko teminat tutarının tahsili için yaptıkları icra takibine vaki itirazın iptaliyle takibin devamına ve icra inkar tazminatına karar verilmesini istemiştir.
 
@@ -137,6 +153,8 @@ SONUÇ : Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin sair
 
 ## Yargıtay 3. HD 2012/25331 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/483842400)
+
 Mahkemece, 31.240,84 TL maddi tazminat ile 10.000 TL manevi tazminatın 31.01.2011'den itibaren yasal faizi ile davalıdan alınmasına karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.Davalı kurum, zararlandırıcı sonucun doğmasına neden olan asansör düşmesi nedeni ile Borçlar Kanunu'nun 58.maddesi gereğince zarar görene karşı sorumludur. Maddenin düzenlenme biçimi itibariyle tehlike esasına dayalı kusursuz sorumluluk hali söz konusudur.
 
 …
@@ -150,16 +168,22 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 3. HD 2012/25286 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/483384200)
+
 Aynı kanunun 284.maddesinde ise, hakikatin tezahürü için lüzum görürse tahkikat hakimi veya esas davayı rüyet edecek mahkeme evvelki veya yeniden intihap edeceği ehlivukuf vasıtasıyla tekrar tetkikat icra ettirebilir, düzenlenmesi getirilmiştir. (6100 sayılı HMK'nun 281-282.maddeleri) Buna göre hakim, 1.bilirkişi raporuyla durumun gereği gibi aydınlanmadığı kanısına varırsa, yeniden bilirkişi incelemesi yaptırabilecek 2.bilirkişi raporununda yeterli bulunmaması ve çelişkili-birbirine aykırı değerlendirme halinde, 3.bilirkişi incelemesi yaptırılması olanaklı olacaktır. (HGK.04.05.2011 gün ve 19-171/279 K)
 
 Yukarıdaki açıklamalara göre, mahkemece belirtilen esaslar çerçevesinde 3.kez bilirkişi tetkikatının yapılması gerekirken re'sen bir ortalama almak suretiyle kira bedelinin tesbiti için hüküm ittihaz olunduğundan; bu değerlendirme HUMK'nun 275 ve 6100 sayılı HMK'nun 281-282.madde hükümlerine aykırı olup; 3.kez bilirkişi incelemesi yapılmak suretiyle kira parasının tesbiti gerekirken, ortalama kira parasının tesisine dair hüküm kurulması doğru görülmemiştir.Mahkemece, raporlar arasındaki açık çelişki nedeniyle hükme dayanak yapılamamış resen 04.12.2008 dönemi kira parası aylık 7.500,00 TL olarak belirlenmiştir. Açıklanan yönler itibariyle kira parasının belirlenmesi yöntemi usul ve yasaya Y.İ.B.K’na ve yerleşik Yargıtay uygulamalarına aykırıdır.Mahkemece, her iki rapor arasındaki çelişki giderilmeden ve yukarıda belirtilen esaslara göre kira parası saptanmadan re'sen belirlenen miktara hükmedilmesi Yerleşik Yargıtay uygulamalarına aykırı olup bozma nedenidir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.
 
 ## Yargıtay 3. HD 2012/24129 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/493215400)
+
 Ecrimisil davaları haksız işgal nedeniyle ödenmesi gereken tam bir tazminat davası olup, davacının kazanç kaybını karşılamayı amaçlar. Bu nedenle özellikle tanık beyanları somut hesapta nazara alınması gereken delildir. Davada kiracı olarak davalıya kira ödeyen taraf tanıkları dinlenmiş, davalı vekilinin bilirkişi raporuna itirazı üzerine mahkemece 6.3.2012 tarihli duruşmada HMK.281/3 maddesi uyarınca tanık beyanlarına göre bilirkişiden hesaplama yapılması istenildiği halde, bu ara kararı yerine getirilmeden davanın bitirilmesi usul ve yasaya uygun görülmemiştir.Ayrıca, ecrimisil kötüniyetli şagilin ödemesi gereken bir tazminat olup, (TMK.md.995), herkes haklarını kullanırken ve borçlarını yerine getirirken dürüslük kurallarına uymak zorundadır. Bir hakkın açıkça kötüye kullanılmasını hukuk düzeni korumaz (TMK.md.2). O nedenle davacı eş ve çocuklarından mal kaçırmak için dava konusu taşınmazı arkadaşına devretmiş, davalı babası da ondan hukuken geçersiz bir şekilde devralmıştır.
 Ama dava konusu taşınmazın ikinci katında o tarihte davacının eşi henüz boşanmadığı) ve çocukları oturmuş olup, bilhassa tanık ... beyanına göre davalı babanın onlardan kira almadığı anlaşıldığına göre, bu bölüm için de davalının ecrimisil ile sorumlu tutulması iyiniyet kurallarına uygun bulunmamıştır.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün 6100 Sayılı HMK.un geçici 3.maddesinde düzenlenen "Bölge adliye mahkemelerinin, 26/09/2004 tarihli ve 5235 sayılı Adli Yargı ilk Derece Mahkemeleri ile Bölge Adliye Mahkemelerinin Kuruluş, Görev ve Yetkileri Hakkında Kanunun geçici 2.maddesi uyarınca Resmi Gazete'de ilan edilecek göreve başlama tarihine kadar, 1086 sayılı Kanunun temyize ilişkin yürürlükteki hükümlerinin uygulanmasına devam olunur." hükmü gereğince HUMK.nun 428.
 
 ## Yargıtay 11. HD 2012/21400 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1066938700)
 
 Davacı vekili, TCMB'nın 99/1 sayılı tebliğ ile resmi kurum mevduatlarına uyguladığı yıllık % 10 faiz oranı sınırlamasının, 2002/1 sayılı tebliğ ile yürürlükten kaldırıldığı halde, müvekkilin davalı Banka'nın Ankara Akay ve Kurumsal Bankacılık Şubeleri nezdinde bulunan hesaplarına, o tarihteki cari faiz oranlarını uygulamamak suretiyle zarara uğramasına neden olduğunu ileri sürerek, 15 Mart 2002 tarihinden 28 Ekim 2002 tarihine kadar eksik tahakkuk ettirilen (8.653.663,27) TL faiz alacağının avans faiziyle birlikte davalıdan tahsilini talep ve dava etmiştir.
 
@@ -175,11 +199,15 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle taraf vekillerinin
 
 ## Yargıtay 3. HD 2012/19799 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/525937800)
+
 Bozma kararından önce mahkemece, bilirkişi kurulundan alınan raporda “Davalının direksiyon imtihanlarının gruplara bölünmesi neticesinde 1,5 katsayı ve %13 oran üzerinden ücret alması gerekirken 2,5 katsayı ve %17–21–30 oranlar üzerinden ücret aldığı, bundan dolayı davalının 14.754,92 TL fazla ücret aldığı” açıklanmıştır.Bilirkişi raporunun alınmasından sonra dosyaya yeni delil ve belge sunulmadığına göre, HMK 281/2.maddesi gereğince; “Mahkeme, bilirkişi raporundaki eksiklikle yahut belirsizliğin tamamlanması veya açıklığa kavuşturulmasını sağlamak için bilirkişiden, yeni sorular düzenlemek suretiyle ek rapor alabileceği gibi, tayin edeceği duruşmada, sözlü açıklamalarda bulunmasını da kendiliğinden isteyebilir”.Ya da HMK 281/3.maddesi hükmüne göre “Mahkeme, gerçeğin ortaya çıkması için gerekli görürse, yeni görevlendireceği bilirkişi aracılığı ile, tekrar inceleme de yaptırabilir.
 
 Bu durumda, mahkemece; yukarıda açıklanan ilke ve esaslar doğrultusunda yeniden inceleme yapılarak, gerekirse taraflardan delilleri sorularak oluşacak sonuca göre karar verilmesi gerekirken bilirkişi raporunun kabul edilmemesinin gerekçesi ve nedenleri somut deliller ile açıklanmadan yazılı şekilde hüküm kurulması doğru görülmemiştir.Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428. maddesi gereğince BOZULMASINA …
 
 ## Yargıtay 11. HD 2012/17264 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1064569700)
 
 Davacı vekili, müvekkillerinin murisinin Kahta’dan Giresun’a gitmek üzere yolcu olarak içinde bulunduğu minibüsün kaza yapması sonucu vefat ettiğini, aracın zorunlu koltuk ferdi kaza sigorta poliçesinin bulunmadığını, alacağın tahsili için başlatılan takibe davalının haksız ve kötüniyetli olarak itiraz ettiğini ileri sürerek, davalının itirazının iptali ile icra inkar tazminatının davalıdan tahsilini talep ve dava etmiştir.
 
@@ -194,6 +222,8 @@ Dava dosyası içerisindeki bilgi ve belgelere, mahkeme kararının gerekçesind
 SONUÇ: Yukarda açıklanan nedenlerle, davalı vekilinin temyiz itirazlarının reddi ile usul ve kanuna uygun bulunan hükmün ONANMASINA …
 
 ## Yargıtay 11. HD 2012/8676 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1059501100)
 
 Davacı vekili, müvekkilinin işyerini ticari paket sigorta poliçesi ile davalıya sigorta ettirildiğini, meydana gelen fırtına sonucunda sigortalı binanın çatısının zarar gördüğünü, davalı ... şirketine durumun bildirildiğini ve davalının gerekli incelemeyi yapıp onay vermesini müteakip çatıda tamirat yaptırılarak 15.399,57 TL tutarındaki tamir faturasının davalıya gönderildiğini, davalının hasarın teminat dışında kaldığından bahisle ödeme yapmadığını ileri sürerek, 15.399,57 TL alacağın temerrüt tarihi olan 01.03.2009 tarihinden itibaren işleyecek ticari reeskont faizi ile birlikte davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -211,6 +241,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle, davalı vekilinin temyiz itirazların�
 
 ## Yargıtay 23. HD 2012/6778 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/555249800)
+
 Davacı vekili, müvekkili şirketin akdettiği sözleşmeler uyarınca üstlendiği inşaatları yapmaya devam ettiğini, ancak istihkaklar üzerinde hacizler bulunması nedeniyle fatura kesilemediğini ve tahsilat yapılamadığını, şirketin borca batık durumda olup, iflasın ertelenmesi halinde uygulanacak tedbirler çerçevesinde tahsilatların gerçekleştirilebileceğini, bu suretle şirketin borca batıklıktan ve dolayısıyla iflastan kurtarılabileceğini ileri sürerek iflasın 1 yıl süreyle ertelenmesine karar verilmesini talep ve dava etmiştir.
 
 Mahkemece, iddia, toplanan kanıtlar, benimsenen 23.03.2009 tarihli bilirkişi raporu ve tüm dosya kapsamına göre; davacı şirketin borca batık durumda olduğu, mali durumunu iyileştirebileceği gerekçesiyle, iflasın 30.09.2009 tarihinden itibaren bir yıl süre ertelenmesine karar verilmiş, karar bir kısım müdahiller vekili tarafından temyiz edilmiş, Yargıtay Yüksek 19.
@@ -225,6 +257,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, müdahiller ... F
 
 ## Yargıtay 23. HD 2012/3134 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/537689000)
+
 Davacı vekili, müvekkilinin davalı kooperatif ile dava dışı yüklenici arasında yapılan sözleşmeye göre yükleniciye isabet eden bir adet daireyi 50.000,00 TL ödeyerek satın aldığını, buna rağmen kooperatifçe ihtarnameler ile bir kısım ödemeler talep edildiğini, daha sonrada kooperatif üyeliğinden ihraç edildiğini ileri sürerek, ihraç kararının iptaline, kooperatif üyeliğinin tespitine ve müvekkiline tahsis edilen dairenin tapu kaydının iptali ile müvekkili adına tesciline karar verilmesini talep etmiştir.
 
 Davalı vekili, müvekkili ile dava dışı yüklenici arasında yapılan sözleşmenin geçersiz olduğunu, genel kurulca yönetim kuruluna daire satış yetkisi verilmediğini, yükleniciye tüm hakedişlerin ödendiğini, davacının akçeli yükümlülüklerini ihtarlara rağmen yerine getirmediğinden ihracına karar verildiğini savunarak, davanın reddini talep etmiştir.
@@ -238,6 +272,8 @@ Hükme esas alınan bilirkişi raporunda davacının peşin ödemeli ortak olmad
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle, davacı vekilinin diğer temyiz itirazlarının reddine, (2) numaralı bentte açıklanan nedenlerle, davacı vekilinin temyiz itirazlarının kabulü ile hükmün davacı yararına BOZULMASINA …
 
 ## Yargıtay 17. HD 2012/2052 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/787505800)
 
 Davacı vekili, müvekkili şirkete kasko sigortalı araçta meydana gelen 36.000 TL hasar bedelinin sigortalıya ödendiğini, davalının trafik sigortasından 12.500 TL tahsil edildiğini, davalının olayda tam kusurlu olduğunu belirterek bakiye 23.500 TL'nın ödeme tarihinden işleyecek yasal faizi ile davalıdan tahsilini talep etmiştir.
 

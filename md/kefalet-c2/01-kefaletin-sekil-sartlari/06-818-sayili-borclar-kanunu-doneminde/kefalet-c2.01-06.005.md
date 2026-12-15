@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Ankara BAM 21. HD 2025/309 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1144609000)
+
 Davalı vekili cevap dilekçesinde özetle; davalı hakkında başlatılan icra takibinin toplam miktarının 51.284,70 TL olduğunu, ikame edilen itirazın iptali davasında ise talep toplamının 186.624,00 TL olduğunu, davacı tarafın itirazın iptali davasında icra takibini aşacak şekilde talepte bulunmasının mümkün olmadığını, davaya konu olan alacaktan davalının sorumlu olmadığını, davalının asıl borçlu firmadaki ortaklıktan 09/08/2012 tarihinde ayrıldığını, ortak olduğu dönemde firmanın bankaya borcu olmadığını, davalının ortaklıktan ayrıldıktan sonra yeni yetkililer ile yeniden sözleşme düzenlendiğini, böylece tüm eski sözleşmelerin geçersiz hale geldiğini, 01/07/2012 tarihinde yürürlüğe giren 6098 Sayılı Borçlar Kanununun 584. maddesine göre kefaletin geçerliliği için gerekli eş muvafakatnamesinin davalının eşinden alınmadığını, davacı bankanın 01/07/2012 tarihinden sonra sağladığı kredi borcu için 2012 öncesine ait bir kefilin sorumluluğuna gidemeyeceğini, davalıya banka tarafından 19/07/2016 tarihinde ihtarname keşide edildiğini, davalının 27/07/2016 tarihinde keşide ettiği ihtarname ile ihtara konu borçtan sorumlu tutulmasının mümkün olmadığını bankaya bildirdiğini, davacı banka
 tarafından haksız icra takibi başlatıldığını, bu nedenle davanın reddi ile birlikte davacının %20 icra inkar tazminatına mahkum edilmesini talep etmiştir.
 
@@ -49,6 +51,8 @@ Somut olaya gelince; davalı kefilin dava dışı borçlu şirket ile davacı ba
 
 ## Ankara BAM 21. HD 2024/1328 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1112124300)
+
 Davalı vekili cevap dilekçesinde özetle; davacının talebinin haksız ve hukuka aykırı olduğunu, davacı banka ile dava dışı ... Ltd.
 
 …
@@ -64,6 +68,8 @@ yer alan 10 yıllık kefalet süresinin uygulanıp uygulanamayacağı, uygulanab
 6098 sayılı TBK'nun 598. maddesi; "Hangi sebeple olursa olsun, asıl borç sona erince, kefil de borcundan kurtulur. Borçlu ve kefil sıfatı aynı kişide birleşmiş olursa, alacaklı için kefaletten doğan özel yararlar saklı kalır. Bir gerçek kişi tarafından verilmiş olan her türlü kefalet, buna ilişkin sözleşmenin kurulmasından başlayarak on yılın geçmesiyle kendiliğinden ortadan kalkar. Kefalet, on yıldan fazla bir süre için verilmiş olsa bile, uzatılmış veya yeni bir kefalet verilmiş olmadıkça kefil, ancak on yıllık süre doluncaya kadar takip edilebilir. Kefalet süresi, en erken kefaletin sona ermesinden bir yıl önce yapılmak kaydıyla, kefilin kefalet sözleşmesinin şekline uygun yazılı açıklamasıyla, azamî on yıllık yeni bir dönem için uzatılabilir." düzenlemesini içermektedir.
 
 ## Erzurum BAM 3. HD 2024/1017 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1031287500)
 
 Davacı vekili dava dilekçesinde özetle; dava dışı borçlu ... ... Teks. Nakl.
 
@@ -84,6 +90,8 @@ kararının kaldırılmasına, yeniden hüküm kurularak aşağıdaki şekilde h
 
 ## İstanbul BAM 13. HD 2024/956 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045553200)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ:İlk Derece Mahkemesi'nin 24/06/2021 tarih ve 2021/30 Esas - 2021/490 Karar sayılı kararında;"Asıl ve birleşen dava; genel kredi sözleşmesinden kaynaklanan alacağın tatahsili için girişilen icra takibine karşı İİK.m.72 uyarınca açılmış menfi tespit davasıdır.İstanbul 4. ATM'nin 2014/1428 -2015/630 E-K.
 
 …
@@ -99,6 +107,8 @@ ve nihayet davacıların fazla ödeme yapmadıkları anlaşılmakla, asıl ve bi
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Asıl ve birleşen davada davacıların asıl ve birleşen davaya yönelik istinaf başvurularının KISMEN KABULÜ ile; İstanbul 13. Asliye Ticaret Mahkemesi'nin 24/06/2021 tarih ve 2021/30 Esas - 2021/490 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 43. HD 2024/643 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1044038700)
 
 Dava; genel kredi sözleşmesinden kaynaklanan kredi alacağının kefillerden tahsili için başlatılan icra takibine vaki itirazın iptali davasıdır.
 
@@ -117,6 +127,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalılar vekilinin istinaf başvur
 
 ## İstanbul BAM 12. HD 2024/266 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/999162700)
+
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, dava dışı borçlu ile davacı arasında 04.11.2008 Tarihli 10.000-TL, 21.10.2008 tarihli 40.000-TL ve 14.05.2009 tarihil 100.000-TL olmak üzere toplam 150.000-TL limitli GKS düzenlendiği, davalıların müteselsil kefil olarak sözleşmeyi imzaladıkları, 24.5.2013 tarihinde dava dışı borçlu ile yapılan Bankacılık Hizmetleri sözleşmesi düzenlenerek kredi kartı verildiği, borcun kredi kartı kullanımından kaynaklandığı, kefillerin nakti kredilerden kaynaklanan borcun tamamından sorumlu olduğu, bilirkişi raporunda ihtarname ile temerrüde düşüldüğü kabul edilerek temerrüt tarihine kadar %24,24 akdi, takibe kadar % 30.24 temerrüt faizi uygulaması sureti ile yapılan hesaplamaya dayanılarak davanın kısmen kabulüne, davalıların İstanbul ...
 
 …
@@ -131,6 +143,8 @@ HÜKÜM:Yukarıda açıklanan nedenlerle: 1- Davacı vekilinin istinaf başvurus
 
 ## İstanbul BAM 43. HD 2024/128 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1007763200)
+
 Dava kredi sözleşmesine dayanan itirazın iptali istemine ilişkindir.
 
 …
@@ -143,6 +157,8 @@ Kural olarak kefilin gayri nakdi alacak yönünden depo sorumluluğuna gidilebil
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalılar vekilinin istinaf başvurusunun KABULÜ İLE, istinaf incelemesine konu İlk Derece Mahkemesi kararının HMK'nın 353(1)a-6 maddesi uyarınca USULDEN KALDIRILMASINA …
 
 ## İstanbul BAM 13. HD 2024/65 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992185500)
 
 Dava, kredi sözleşmesinden kaynaklanan alacağın tahsiline yönelik icra takibine yapılan itirazın iptali istemine ilişkindir.
 

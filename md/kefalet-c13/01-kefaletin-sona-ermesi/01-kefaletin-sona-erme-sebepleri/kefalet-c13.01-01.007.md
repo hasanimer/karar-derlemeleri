@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 44. HD 2024/689 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1023333100)
+
 Mahkemece; "Davacı tarafça açılan davanın REDDİNE, " şeklinde karar verilmiştir.
 
 …
@@ -42,6 +44,8 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere;1-Davacı ... A.ş. vekili
 
 ## İstanbul BAM 13. HD 2024/489 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024009800)
+
 Anılan takipte davalı ...'e, temellük edilen kredi alacağının müteselsil kefili sıfatı ile başvurulmuş ve yapılan protokol ile kefaletten doğan borcun ödenmesi amacıyla davacıya ... tarafından keşide edilen tamamı 07/02/2001 tanzim tarihli 13 adet bono verilmiştir. Kefil ... kefaletten doğan borcunun ifası amacıyla anılan bonoları keşide ederek davacıya vermiştir. Burada ifa yerine edim(ifa ikamesi) değil, ifa amacıyla edim söz konusudur. İfa amacıyla edim, borçlanılan edim ifa edilmeden alacaklının ekonomik açıdan geçici olarak tatminini ifade eder. İfa amacıyla edimde, ifa edilen edim ilk borçlanılan edim olmayıp, ifa amacıyla yapılan başka bir edimdir. Alacaklı ifa amacıyla edimi kabul ederek, yerine getirilen edimi paraya çevrimek suretiyle elde ettiği veya tahsil etttiği parayı asıl borçlanılan edime mahsup etmektedir. Başka ifade ile ifa amacıyla yapılan edimde, ifa yerine edimde olduğu gibi asıl borç sona ermemektedir. Asıl borç; ancak ifa amacıyla yerine getirilen edimin paraya çevrilmesi ve alacaklının tatmin edilmesiyle sona ermektedir. İfa amacıyla edimin en tipik örneği para borcunun ifası için alacaklıya çek veya bono verilmesidir(bkz.
 Eren, Fikret, Borçlar Hukuku Genel Hükümler, 8. Bası, Beta Yayınevi, İstanbul 2003, s.879 vd). Somut olayda da; davalı kefaletten doğan borcunu ifa amacıyla davacıya anılan bonoları 07/02/2001 tarihli protokol ile vermiştir. Bu bonoların verilmesi ile kefaletten doğan asıl borcun sona erdiğinden bahsedilemez. Kefaletten doğan borcun sona ermesi; ancak bu bonoların tahsil edilmesi ve davalının genel kredi sözleşmesine dayalı kefaletten doğan borcunun ödenmesi ile sona erecektir. Başka ifade ile bonoların verilmesi, kredi alacağını temellük eden davacı ile davalı arasındaki kefalet ilişkisini sona erdirmeyecek, bonoların ödenmemesi nedeniyle ortaya çıkacak her türlü alacak ve tazminat, bu arada munzam zarar, talepleri kefalet sözleşmesine ilişkin hükümler çerçevesinde çözülecektir.
 
@@ -50,6 +54,8 @@ Eren, Fikret, Borçlar Hukuku Genel Hükümler, 8. Bası, Beta Yayınevi, İstan
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacı ve davalının istinaf başvurularının 6100 sayılı HMK'nın 353/1-b-1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 12. HD 2024/377 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1033498000)
 
 …
 
@@ -61,6 +67,8 @@ Ancak, takip tarihinden sonra yapılan 148.827,13-TL tahsilatın mahsubu TBK'nı
 HÜKÜM:Yukarıda açıklanan nedenlerle: 1-Davalı vekilinin istinaf başvurusunun HMK 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2024/319 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1004612400)
 
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi'nin 22/06/2021 tarih ve 2020/604 Esas - 2021/452 Karar sayılı kararında; "Dava; 2004 sayılı İcra ve İflas Kanunu'nun 67. maddesine göre açılmış itirazın iptali davasıdır.Mahkememizce dava dilekçesi, cevap dilekçesi, İstanbul Anadolu .... İcra Müdürlüğünün ...
 
@@ -77,6 +85,8 @@ Bilirkişi raporunun ayrıntılı tetkikinde, dava dışı ... tarafından imzal
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Davacının istinaf başvurusunun 6100 Sayılı HMK'nın 353/1-b1 maddesi gereğince ESASTAN REDDİNE …
 
 ## Ankara BAM 21. HD 2024/252 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009889300)
 
 Davacı vekili dava dilekçesinde özetle; davadışı .... Şti. arasında kredi sözleşmesine istinaden adı geçen firmaya kredi verildiği ve kullandırıldığını, borçlunun sözleşmeden kaynaklanan edimlerini yerine getirmemesi nedeniyle kredi sözleşmesinin feshedilerek hesabın kat edildiğini, ihtarnamede verilen sürede borcun ödenmemesi üzerine Ankara 12. icra müdürlüğünün, 2017/20351 E. Sayılı dosyasında başlatılan ilamsız icra takibinin davalının haksız itirazı üzerine durduğunu, asıl borçlu dava dışı ...
 
@@ -98,6 +108,8 @@ Taraf vekillerinin istinaf başvurularının ayrı ayrı HMK'nın 353/(1)-b.1 ma
 
 ## İstanbul BAM 13. HD 2024/65 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/992185500)
+
 Dava, kredi sözleşmesinden kaynaklanan alacağın tahsiline yönelik icra takibine yapılan itirazın iptali istemine ilişkindir.
 
 …
@@ -110,6 +122,8 @@ Mahkemece süre verilmesine rağmen ispat yükü kendisinde olan davacı banka t
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1- Davalının istinaf başvurusunun KISMEN KABULÜ ile; İstanbul 3. Asliye Ticaret Mahkemesi'nin 04/11/2020 tarih ve 2017/354 Esas - 2020/563 Karar sayılı kararının HMK'nın 353/1-b2 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 3. HD 2023/3217 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981093800)
 
 Davacı vekili 17/08/2020 tarihli dava dilekçesiyle; müvekkili banka ile davalılar arasında imzalanan kredi genel/kredi kartı sözleşmeleri ile davalılara krediler tesis edilmiş ve kullandırılmış olduğunu, ancak, davalıların sözleşme hükümlerine riayet etmediğini ve kullandıkları kredi/kredi kartından kaynaklı bankaya olan borçlarını ödemediklerini, bunun üzerine davalılar aleyhine Ankara 7.
 
@@ -125,6 +139,8 @@ Somut olayda, davalı kefil ...'ün kefaleti 30/11/2005 tarihli olup, 6098 sayı
 
 ## İzmir BAM 17. HD 2023/2153 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984584600)
+
 Dava, genel kredi sözleşmesine kefillikten doğan borçtan sorumlu olmadığından dolayı kambiyo senedine dayalı icra takibinden borçlu olmadığının tespiti istemine ilişkindir.
 
 …
@@ -137,6 +153,8 @@ kararın usul ve esas yönünden hukuka uygun olduğu anlaşıldığından, dava
 İzmir 2. Asliye Ticaret Mahkemesi'nin 24/10/2019 tarih ve 2017/350 Esas 2019/1197 Karar sayılı hükmü usul ve esas yönünden hukuka uygun bulunduğundan davacı vekilinin istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1)-b-1. maddesi uyarınca ESASTAN REDDİNE …
 
 ## Erzurum BAM 3. HD 2023/2081 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/975264900)
 
 Davalı vekili cevap dilekçesinde özetle; davada Yusufeli mahkemeleri ve icra dairelerinin yetkili olduğunu, borcun teminatı olarak 2 adet aracın rehin alındığını ve rehin yolu ile satış gerçekleşmeden kendisi hakkında takibe geçilmesinin hatalı olduğunu, kendisinin kefil olurken bu teminatlara güvenerek kefil olduğunu, ancak kendilerinin rızası alınmadan bu rehinlerin kaldırıldığını, yine rızası olmadan beton pompasının teminattan çıkartıldığını, pandemi kapsamında takip süresinin uzatılmış olmasına rağmen takibe girişilmesinin yasaya aykırı olduğunu belirterek davanın reddine karar verilmesini istemiştir.
 
@@ -156,6 +174,8 @@ Davalı vekilinin istinaf kanun yolu başvurusunun 6100 sayılı HMK'nın 353/(1
 
 ## İstanbul BAM 13. HD 2023/1970 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984625600)
+
 Dava, genel kredi ve kefalet sözleşmelerine dayalı alacağın tahsili amacıyla başlatılan ilamsız takibe vaki itirazın iptali istemine ilişkindir.
 
 …
@@ -172,6 +192,8 @@ Görüldüğü üzere, kefalet sözleşmesinin sona erme sebepleri arasında kef
 HÜKÜM : Yukarıda açıklanan nedenlerle; 1-Davalıların istinaf başvurusunun KABULÜ ile; İstanbul 14. Asliye Ticaret Mahkemesi'nin 08/04/2021 tarih ve 2019/277 Esas - 2021/322 Karar Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## Ankara BAM 21. HD 2023/1653 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972150800)
 
 Davacı vekili dava dilekçesinde özetle; müvekkili bankanın müşterilerinden ....Ltd.Ştiye 13.11.2015 tarihli 500.000 TL bedelli krediler kullandırıldığını, sözleşmelerden doğan borcun ödenmemesi üzerine müvekkili banka tarafından akit firma ve kefillere ihtarname keşide edilerek, ilgili hesapların kat edildiğinin bildirildiğini, borcun ihtarnameye rağmen ödenmemesi üzerine firma ve kefiller aleyhine Eskişehir 5.İcra Müdürlüğünün 2019/12856 E sayılı dosyası ile ilamsız icra takibine başlandığını, ancak davalı tarafından takibe ve takip talebinde belirtilen borçların tamamına itiraz edildiğini, davalı-borçlunun takibe konu borca yönelik itirazı haksız ve mesnetsiz olduğunu belirterek, davalı-borçlu vekili tarafından Eskişehir 5.İcra Müdürlüğünün 2019/12856 E sayılı dosyasına yönelik haksız ve mesnetsiz itirazın iptali ile takibin, takip talebindeki şekliyle devamına, davalı-borçlu aleyhine itiraz edilen alacağın %20sinden aşağı olmamak kaydı ile icra inkar tazminatına hükmedilmesine, yargılama giderleri ve vekalet ücretinin davalılara yükletilmesine karar verilmesini talep ve dava etmiştir.
 

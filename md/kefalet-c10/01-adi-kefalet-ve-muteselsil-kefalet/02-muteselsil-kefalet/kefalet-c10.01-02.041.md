@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2021/1441 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/715631800)
+
 Davacı vekili, davasında özetle; müvekkillerinden ...'un davalı bankanın Tarsus Şubesinden kullanmış olduğu ticari kredi hesabını taahhüt ettiği taksitlerin ödenmesinde temerrüte düşmesi nedeniyle tarafına ihtarname gönderildiğini, ardından diğer müvekkili ...'a da aynı noterlik vasıtasıyla ihtarname gönderildiğini, ....'un maliki bulunduğu ve aynı davalıdan temin ettiği kredi ile satın aldığı ... plakalı aracının icra takibindeki alacağına mahsuben davalı tarafından 39.000,00 TL bedelle satın alındığını ve borcun kısmen eda edildiğini, ancak alacaklı görünen davalının yüksek oranla ticari faiz ile birlikte hakkaniyete aykırı bir usul izlediğini, müvekkili ...'un söz konusu kredilerde kendisini borçlandıran herhangi bir imzasının olmadığı halde onun hakkında da aynı konuda icra takibi başlatılmış olduğunu belirterek, öncelikle İstanbul 14.
 
 …
@@ -39,6 +41,8 @@ HMK'nın 353/1.b.1. maddesi uyarınca, davacılar vekilinin istinaf başvurusunu
 
 ## Sakarya BAM 7. HD 2021/1385 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/711799000)
+
 İlk derece mahkemesince; "... Davacı...'nın konkordato projesinin tasdik talebinin kabulü ile,...
 
 …
@@ -48,6 +52,8 @@ Yapılan alacaklılar toplantısı ve iltihak süresi içerisinde adi alacaklıl
 Konkordatoya ilişkin yasal düzenleme uyarınca konkordato sürecinin hukuka uygun olarak yürütülebilmesi için alacakların mahiyetine göre, hangi alacağın adi alacak hangisinin rehinli alacak olduğunun, rehinli alacak olarak kabul eden alacağın rehini aşan kısmının miktarının belirlenmesi gerekmektedir. Hemen belirmek gerekir ki borçlunun üçüncü kişi ipoteği ile teminat altına alınan borcu adi alacak niteliğindedir. Bir başka anlatımla, somut olay yönünden borçlunun müteselsil kefaletinden kaynaklanan kredi borçlarının rehinli alacak olarak kabul edilebilmesi için borçlunun kefaletinin teminatı olarak şahsına ait taşınır veya taşınmazını rehin vermiş olması gerekmektedir. Asıl borçlunun borcuna yönelik kefilin ayrıca teminat göstermiş olması alacağı rehinli alacak haline getirmeyecektir.
 
 ## Kayseri BAM 6. HD 2021/1374 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/682641200)
 
 Davalı vekili tarafından sunulan cevap dilekçesinde özetle;müvekkillerinin ikamet yerlerinin ... ve ... olduğu için bu davayı görmeye yetkili mahkemelerin ... veya ... mahkemeleri olduğunu, bu nedenle yetki itirazında bulunduklarını, davacı banka tarafından 789.596,84 TL alacak için takip başlatıldığını müvekkillerinin bu tutarda borçlarının bulunmadığını, ayrıca aynı alacak için ipoteğin paraya çevrilmesi yolu ile takip başlatıldığını, bankaya 25 adet müşteri çeki verildiğini ve bir dizi ödemeler yapıldığını, bankanın bu çekleri hesaptan düşmediği, banka tarafından talep edilen faiz oranının çok yüksek olduğunu ve kabul edilemeyeceğini beyan ederek davanın reddini talep etmiştir.
 
@@ -65,6 +71,8 @@ Davacı taraf, dava dilekçesinde icra inkar tazminatı talebinde bulunmuştur. 
 KAYSERİ 1. ASLİYE TİCARET MAHKEMESİ'nin istinafa konu edilen 05/04/2021 tarih ve 2019/863 E - 2021/384 K sayılı nihai kararının usul ve esas yönünden hukuka uygun olduğu anlaşılmakla davacı ve davalılar vekilinin istinaf başvurusunun HMK'nın 353/1-b.1 maddesi gereğince ayrı ayrı ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2021/1329 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/692943200)
 
 Taraflar arasında protokol imzalandığı, protokol gereğince davalı ... adına kayıtlı taşınmazın davacı tarafça 15 yıl 6 aylığına kiralandığı kira bedelinin davacı tarafça peşin ödendiği, kira sözleşmesinin tapuya şerh edildiği, protokol gereğince davalı şirket ile davacı arasında 5 yıl süreli akaryakıt bayilik sözleşmesi imzalandığı, bayilik sözleşmesinin süre sonunda davalı şirketçe uzatılmayarak sona erdiği, protokol gereğince davacının dava dilekçesinde belirttiği işletme yatırım destek bedelini davalı şirkete ödediği, akaryakıt istasyonuna sabit yatırım yaptığı hususları çekişme konusu değildir. Davacı ile davalı arasında imzalanan 15 yıl 6 ay süreli kira sözleşmesinin, taşınmaz üzerine davacı şirket bayisi olarak akaryakıt istasyonu kurulup işletilmesi amacıyla yapıldığı sunulan kira sözleşmesi ve protokolden anlaşılmaktadır. Her ne kadar dava tarihi itibarıyla tapuya şerh edilen kira sözleşmesi feshedilmemiş olup, tapu kaydındaki şerh de kaldırılmamış ise de kira sözleşmesinin 11.
 Maddesine göre sözleşmenin uygulanması bayilik sözleşmesinin uzatılmaması nedeniyle imkansız hale geldiğinden ve kira bedeli kira süresinin 15 yıl 6 ay süreceği koşuluyla peşin ödendiğinden kullanılmayan süreye ilişkin kira bedelinin davacıya iade edilmesinde usul ve yasaya aykırılık bulunmamaktadır. Davalı ... vekili her ne kadar kira bedelinin bayilik sözleşmesine dayalı olarak sembolik bir miktar belirlenerek yapıldığını, kira bedelinin düşük olduğunu bu nedenle kullanılmayan süreye ilişkin bedelin iadesi gerekmediğini istinaf sebebi olarak ileri sürmüş ise de taraflar arasında imzalanan sözleşme ile kira bedelinin belirlenmiş olması, kira bedelinin peşin ödenmesi ve kira sözleşmesinin 11. Maddesi hükmü dikkate alındığında bu istinaf sebebi yerinde görülmemiştir. Davalı ... vekilinin birleşen ve kullanılmayan kira sözleşmesi süresine tekabül eden bedelin iadesine ilişkin dava yönünden yaptığı istinaf başvurusunun reddi gerekmiştir.
@@ -129,12 +137,16 @@ Dava, fatura alacağının tahsili için başlatılan icra takibine yapılan iti
 
 ## İstanbul BAM 12. HD 2021/1207 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/680158500)
+
 Red edilen nakit alacak miktarı 1.191,06-TL dir.Gayrinakit alacak 22.640-TL den 11.320-TL tutar nakde dönüştüğünden her iki davalı bakımından itirazın iptaline karar verilmiş,davacı tarafça ispatlanamayan 2030-TL lik gayrinakit alacak bakımından asıl borçlu için istemin reddine 9.290-TL lik kısım içinde depo edilmesine karar verilmiştir.Red edilen nakit alacak 1.191,06-TL gayrinakit alacaktan ise 2.030-TL olup toplam red edilen kısım 3.191-TL den ibarettir. HMK'nun 341/2, HMK'nun Ek 1. maddesine göre 1.1.2021 tarihinden itibaren miktar veya değeri 5.880-TL'yi geçmeyen malvarlığı davalarına ilişkin kararlar kesindir. Somut olayda asıl borçlu şirket bakımından red edilen miktar a ilişkin hüküm kesin bulunmaktadır. 5941 sayılı Çek Kanunu'nun 3. maddesi uyarınca; muhatap banka, süresinde ibraz edilen çekin karşılığı olmaması hâlinde yasal sorumluluk miktarına kadar ödeme yapmak; kısmen bulunması durumunda ise, kalan meblağı tamamlamakla yükümlüdür.Bu ödeme külfeti bankalara yükletildiğinden, bu yükümlülüğün borçlulardan talep edilebilmesi için sözleşmede borçlular tarafından üstlenildiğine ilişkin açık hüküm bulunması gereklidir.
 Davacı banka vekili "kefalet sözleşmesinden kapsamında ... ltd.şti,nin asaleten,kefaleten kullandığı ve kullanacağı tüm kredilere 500.000-TL limitle müteselsil kefil olduğunu " kabul ettiğini ileri sürmüş ise de genel kredi sözleşmesinde çek kanuni karşılık tutarlarının üstlenildiğine ilişkin açık hüküm bulunmadığından davalı müteselsil kefil hakkındaki gayrinakit alacağa ilişkin istemin reddine karar verilmesinde isabetsizlik görülmemiştir.açıklanan nedenlerle davacı vekilinin istinaf başvurusunun reddine karar verilmiştir.
 
 HÜKÜM: Yukarıda açıklanan nedenlerle: Davacı vekilinin istinaf başvurusunun , davalı ... Ltd Şti yönünden HMK.'nın 346/1 maddesi gereğince USULDEN REDDİNE; davalı ... yönünden HMK.'nın 353(1)-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2021/1197 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/696099700)
 
 Davalılardan ... ve ...'in, dava dışı kredi borçlusunun davacı bankaya doğmuş ve doğacak tüm borçları için adlarına kayıtlı olan taşınmazlar üzerinde 410.520,00 USD bedelle ipotek tesis ettirdikleri, davacı bankanın ... ve ...'e yönelik taşınmazlara ilişkin herhangi bir ipoteğin paraya çevrilmesi yoluyla takip başlatılmamış olduğu zira ''Alacak temlik protokolü'' isimli belgenin incelenmesinde de, söz konusu protokolde belirtilen ipotek haklarıyla temlik alıcısına geçtiğine ilişkin düzenleme yapıldığı, ancak İstanbul ... İcra Müdürlüğünün ... esas sayılı dosyasında borçlu olarak gözüken ... ve ...'e ait bazı taşınmazlara ilişkin bilgilerin yer aldığı, dolayısıyla temlik alacaklısına geçeceği kararlaştırılan ipotekli taşınmazların ... ve ...'le herhangi bir ilgisinin bulunmadığı anlaşılmaktadır. 27.04.2012 tarihli kredi sözleşmesini, ..., ..., ..., ... Şti. ve ...'nın sözleşmeyi müteselsil kefil sıfatıyla imzaladıkları görülmektedir. Davalılar ... ve ...'in dava dışı asıl borçlu ve davacı banka arasında yapılan 27.04.2012 tarihli genel kredi sözleşmesine müteselsil kefil oldukları , ipoteğin davalı kefillerin borçlarının teminatı olmadığı anlaşılmaktadır.
 İİK'nın 45. maddesinde önce rehne müracaat zorunluluğu düzenlenmiş olmakla birlikte, müteselsil kefalette alacaklı, önce rehne müracaat zorunda olmaksızın kefili takip edebilir. İpotek tutarını aşan kısım için, tahsilde tekerrür olmamak kaydıyla kefalet sözleşmesine dayalı ilamsız takip yapılmasında usul ve yasaya aykırılık bulunmamaktadır. ... ve ...'in az yukarıda bahsi geçen 27.04.2012 kredi sözleşmelerine ilişkin olarak toplam borcun 417.224,93 TL tutarındaki kısmı için ipotek vermiş oldukları tüm dosya kapsamından anlaşılmakla, bahsi geçen davalıların itirazı da sadece dövize endeksli krediler için değil aynı zamanda tek bir ihtarname ile kat edilen tüm borç miktarı içindir. Sözkonusu miktarın içinde hem dövize endeksli hem de ticari mevduat kredisi hesaplarına ilişkin kat edilen tutar mevcuttur. Zira bu husus 26 Mart 2015 tarihli Beşiktaş ...
@@ -144,6 +156,8 @@ Davalılardan ... ve ...'in, dava dışı kredi borçlusunun davacı bankaya do�
 KARAR:Yukarıda açıklanan gerekçelerle; 1-HMK'nın 353/1.a.6. maddesi uyarınca, işin esasına dair istinaf nedenleri incelenmeksizin, ilk derece mahkemesinin istinafa konu kararının kaldırılmasına …
 
 ## Adana BAM 9. HD 2021/1156 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/695926000)
 
 Davalı vekili cevap dilekçesi ile; davacı tarafın takip dayanağı yapılan senedin teminat senedi olduğuna ilişkin iddiasının soyut bir iddia olduğunu, somut hiçbir delile dayandırılmadığını, davacı tarafın iddiasını yazılı delil ile ileri sürmesi gerektiğini, takip dayanağı yapılan senedin, T.T.K 776/b maddesinde öngörülen kayıtsız şartsız bir bedeli ödeme vaadi taşıdığını ve bu nedenle davacının davasının reddi gerektiğini, takip dayanağı yapılan senet ile davacı tarafın ilşkilendirmeye çalıştığı Genel Kredi Sözleşmesine bakıldığında davalı tarafın genel kredi sözleşmesinde kefil, takip dayanağı yapılan senette ise avalist olduğunu bu nedenle dava tarafın iddialarını kabul etmediklerini davanın reddine karar verilmesini talep etmiştir.
 
@@ -191,6 +205,8 @@ kararı usul ve yasaya uygundur.
 Davalı vekilinin istinaf başvurusunun HMK'nın 353/(1)-b.1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 13. HD 2021/1056 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/668377600)
 
 Noterliğinden çekilen 20/10/2017 tarih ve ... yevmiye nolu ihtarname ile hesabın kat edilerek toplam:384.117,12 TL. Lik borcun tebliğden itibaren 3 gün içerisinde ödenmesi aksi halde yasal yollara başvurulacağı ihtar edilmiş olup TBK'nın 586/1.maddesi uyarınca, müteselsil kefil olan borçluya alacaklının müracaat edebilmesi için gerekli olan "ihtarın sonuçsuz kalması" koşulunun gerçekleştiğinin kabulü gerekir. Hesabın kat edilmesiyle birlikte banka alacağı muaccel hale gelmiş, ihtarın hükümsüz kalmasıyla da müteselsil kefile müracaat koşulu da gerçekleşmiştir. Mahkemece verilen kararda tahsilde tekerrür olmamak üzere karar verildiğide gözetildiğinde, dava dışı asıl borçlunun açmış olduğu menfi tesbit davasının bekletici mesele yapılması sonuca etkili olmayacağından davalının bu yöndeki istinaf sebebi yerinde görülmemiştir. Davalının dava dışı asıl borçlu ... Ltd. Şti. Firmasının resmi belge ve defterleri tetkik edilmeden rapor alındığına yönelik istinaf sebepleri incelendiğinde, Davalı cevap ve cevaba cevap dilekçesindeki deliller bölümünde, dava dışı ... Ltd. Şti.nin ticari defterlerinin incelenmesine yönelik delili bulunmayıp istinaf aşamasında ileri sürmüş olup HMK.
 357/1-son cümlede belirtildiği üzere ilk derece mahkemesinde ileri sürülmeyen iddia ve savunmalar dinlenemez ve yeni delillere dayanılamaz hükmü uyarınca davalının dava dışı şirketin ticari defter ve belgelerinin incelenmediğine yönelik istinaf sebebi HMK. 357/1-son cümle gereği dairemizce değerlendirilmemiştir. Davalının bilirkişi raporuna yönelik itirazları doğrultusunda ek rapor alınmadan karar verildiğine yönelik istinaf sebepleri incelendiğinde, Davalı mahkemece alınan bilirkişi raporuna yönelik itirazlarını içerir verdiği beyan dilekçesinde, itirazları doğrultusunda ek rapor alınmasını talep etmiş olup mahkemece 03/04/2019 tarihli duruşmanın ara kararı ile, davalı tarafından rapora yönelik yapılan itirazların, bilirkişi raporunda değerlendirildiği, bir kısmı yönünden de resen mahkememizce karar verilebileceği anlaşıldığından yeniden rapor aldırılması taleplerinin reddine karar verildiği görülmüştür. Mahkemece bankacı bilirkişiden alınan raporda;''....Sözkonusu GKS. İstinaden dava dışı ...

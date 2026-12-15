@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 14. HD 2025/50 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1113905100)
+
 Şirketine kredi tesis edildiği ve kullandırıldığı, diğer muhatapların ise sözleşmede müşterek borçlu ve müteselsil kefil sıfatını taşıdıkları, ...'in aynı zamanda gayrimenkulünü bankaya ipotek etmek suretiyle borcun sorumluluğunu yüklendiği, kredilerinin geri ödemelerinin yapılmasının bugüne kadar yapılan uyarılara rağmen mümkün olmadığı, mevcut borcun 11.01.2019 tarihi itibariyle 193.945,27 TL olduğu belirtilerek hesap özeti gösterilmek suretiyle bir gün içerisinde ödenmesinin talep edildiği, ödemenin gerçekleştirilmemesi sonucunda, davalı banka tarafından davacı şirket ve ipotek veren davacı ... hakkında İstanbul ... İcra Müdürlüğünün ...
 Esas sayılı dosyasında 194.766,44 TL asıl alacak ve ferileri olmak üzere toplam 204.173,03 TL alacağın tahsili amacıyla 27.02.2019 tarihinde ipoteğin paraya çevrilmesi yolu ile icra takibi başlattığı, takip neticesinde gayrimenkulün satıldığı, davacıların gayrimenkul satışı sonrasında bankaya başvurularında, taşınmazın 245.000,00 TL'ye satıldığı halen ödenmesi gereken 43.676,00 TL Kredi borcu bakiyesinin bulunduğu ve %39 oranında kredi temerrüt faizinin uygulandığını belirtmeleri üzerine davacılar tarafından iş bu tespite ilişkin davanın açılmış olduğu anlaşılmıştır. Mahkemece, bilirkişi incelemesi yaptırılmıştır. Davacılar vekili bilirkişi raporuna karşı itiraz ederek, faize itirazla birlikte , haciz sonrası tahsil olunan harcın mahsup edilmesi gerektiğini belirterek, ek rapor alınmasını veya yeniden rapor alınmasını talep etmiştir. Mahkemece, davacıların ek rapor talebinin reddine karar verilerek bilirkişi raporu doğrultusunda yukarıda yer verilen gerekçeye istinaden davanın reddine dair hüküm tesis edilmiştir. Ayrıntısı, hükme esas alınan bilirkişi raporunda da belirtildiği üzere, davalı banka ile davacılardan ... San. Ltd.
 Şti. arasında 13.11.2015 tarihinde 750.000,00 TL Kredi Genel sözleşmesi imzalandığı, sözleşmeye diğer davalılardan ... ve ...’in müşterek borçlu müteselsil kefil olarak imza attıkları, diğer davacı ...’in ise maliki olduğu taşınmazı ipotek ettirerek dahil olduğu, davacılardan ... ile davalı banka arasında düzenlenen ipotek anlaşmasında yer alan Tapu Müdürlüklerince düzenlenen resmi senette; “Borçlu ...
@@ -38,6 +40,8 @@ HÜKÜM: Yukarıda açıklanan nedenlerle; 1-HMK'nın 353/1.b.1. maddesi uyarın
 
 ## İstanbul BAM 44. HD 2024/2060 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1098757500)
+
 Gerekçe ve Sonuç: HMK'nın 355. Maddesi gereği, kamu düzenine aykırılık teşkil eden hususlar hariç tutularak, istinaf neden ve gerekçeleri ile sınırlı olmak üzere yapılan incelemede; Dava İİK'nın 72/1. maddesi uyarınca icra takibinden sonra açılan menfi tespit ve istirdat istemine ilişkindir. Davacı vekili , davalıya mal teslimi karşılığı oğlu ...'ın keşide ettiği ...bank Salihli Şubesi'ne ait 30.08.2015 tarih 30.000,00-TL bedelli 20075701 numaralı, 30.07.2015 tarihli 25.000,00-TL. bedelli, 20075702 numaralı ve 30.05.2015 tarihli 20075703 numaralı 25.000-TL bedelli çeklerin verildiğini, ayrıca teminat olarak boş senet imzalatıldığını, ancak mal teslim edilmediğini zorla imzalattıkları 10.02.2015 vadeli 115.000-TL bedelli bonoya dayalı olarak hakkında İstanbul ...İcra Müdürlüğü'nün ... esas sayılı dosyası ile icra takibi başlatıldığını, öldürmekle tehdit ederek zorla icra takibine dair 25.12.2015 tarihli taahhüt tutanağı imzalattırdıklarını, bedelsizlik iddialarına dayalı müvekkilinin borçlu olmadığının tespiti ile ödenen 109.903,19 TL'lik bedelin istirdadını talep etmiştir.
 Davalı vekili, 25.12.2015 tarihli taahhüt tutanağından anlaşıldığı üzere, davacı ile dava dışı borçlu ...'ın dosya borcunu kabul ettiklerini, davacının davasının çelişkili davranışta bulunma yasağına aykırı olduğunu, davacı icra takibine konu bonoda aval veren olduğundan sadece kambiyo senedindeki zorunlu şekil eksikliğini ileri sürebileceğini beyanla davanın reddini talep etmiştir. İstanbul ....İcra Müdürlüğünün ... esas sayılı dosyasında, takip alacaklısı/davalı tarafından davacı ve senet keşidecisi hakkında kambiyo senetlerine mahsus haciz yoluyla icra takibi başlatıldığı, takibe dayanak 08.01.2015 tanzim, 10.02.2015 vade tarihli 115.000-TL bedelli bonoda davacının aval veren, keşidecinin dava dışı ..., davalının lehtar olduğu , İcra müdürlüğünce düzenlenen 25/12/2015 tarihli taahhüt tutanağına göre, davacının icra dosyasına konu borcu kabul ettiğine ve ödeyeceğine dair beyanda bulunduğu, tutanağın ıslak imza ile imzalandığı, görülmektedir.
 
@@ -46,6 +50,8 @@ Davalı vekili, 25.12.2015 tarihli taahhüt tutanağından anlaşıldığı üze
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Usûl ve yasaya uygun İstanbul 11. Asliye Ticaret Mahkemesi'nin 21/03/2022 tarih ve 2021/817 E., 2022/277 K. sayılı kararına karşı taraflarca yapılan istinaf talebinin 6100 Sayılı HMK'nın 353/1-b/1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İstanbul BAM 43. HD 2024/1843 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1100513800)
 
 Maddesinde ise, Mahkemenin, gösterilen sebeplere hasren tetkikat yaparak itirazı kabul veya reddedeceği, düzenlenmiştir. Buna göre mahkemece ihtiyati hacze vaki itiraz, ancak kanunda gösterilen ve itiraz eden tarafından ileri sürülen itiraz sebepleriyle sınırlı olarak incelenebilir. Rehinle teminat altına alınmış bir alacağın aynı zamanda kambiyo senedine bağlanmış olması halinde, İİK'nın 167/1 maddesi uyarınca alacak rehinle temin edilmiş olsa bile kambiyo senetlerine mahsus yolla takip yapılmasına engel yoktur. Zira, İİK'nın 45. maddesinde poliçe ve emre muharrer senetlerle çekler hakkındaki 167 nci madde hükmü mahfuz tutulmuş olup alacağın rehinle temin edilmiş olması kambiyo senedine dayalı takip yapmaya ve ihtiyati hacze engel oluşturmamaktadır. Ancak, Yargıtay İçtihadı Birleştirme Büyük Genel Kurulunun 20/01/2023 Tarih ve 2021/2 E. - 2023/1 K. Sayılı kararında rehinle teminat altına alınmış ve ayrıca kambiyo senedine de bağlanmış alacağın tahsili amacıyla, borçlu aleyhine tahsilde tekerrür olmamak kaydı ile aynı anda ve sıra gözetilmeksizin hem rehnin paraya çevrilmesi yolu ile hem de kambiyo senetlerine mahsus haciz yolu ile takip yapılamayacağına hükmedilmiştir.
 Buna göre alacaklı söz konusu takip yollarından birini seçmelidir. Somut olayda, ihtiyati haciz isteminin dayanağı borçlu şirketin keşideci, ihtiyati hacze itiraz eden borçlunun aval veren olarak yer aldıkları bono olup, aynı anda olmamak kaydıyla kambiyo senetlerine mahsus yolla takip yapılmasına engel yoktur. Ayrıca, ihtiyati hacze itiraz edenin ileri sürdüğü ipotekle, kredi borçlusunun borçlarını teminat altına almış olup, aval verenin borcu ipotek kapsamında değildir. İhtiyati hacze itiraz eden, ihtiyati haczin dayanağı bonoda aval veren olup TTK'nın 702/2. maddesi uyarınca aval veren kişinin, teminat altına aldığı borcun şekle ait geçersizlik sebepleri dışında başka bir nedenle geçerli olmadığını ileri süremeyeceğinden, keşidecinin borcunu teminat altına alan ipoteğe dayanması mümkün değildir.
@@ -73,6 +79,8 @@ Ancak, mahkemece davanın yapılan bu doğru tespit doğrultusunda "davacının 
 
 ## İstanbul BAM 44. HD 2024/1686 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1082781300)
+
 İLK DERECE MAHKEMESİ KARARI: İlk Derece Mahkemesince; " İlamın kesinleşmesi üzerine münderecatına göre ve ayrıca hükme hacet kalmadan icra kısmen veya tamamen eski hale iade edilir. Borçluyu menfi tespit davası açmaya zorlayan takibin haksız ve kötü niyetli olduğu anlaşılırşa, talebi üzerine, borçlunun dava sebebi ile uğradığı zararın da alacaklıdan tahsiline karar verilir.
 
 …
@@ -86,12 +94,16 @@ HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1-Davacı vekilinin istin
 
 ## İstanbul BAM 44. HD 2024/1672 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1083105100)
+
 Takibe dayanak çek üzerinde sadece şirket adı altında bir imza mevcut olup, şirket adı dışında senetlerin ön yüzüne atılmış herhangi başka bir imza mevcut olmadığı, şirket temsilcisinin şahsen sorumlu olabilmesi için şirket kaşesi dışında ayrı bir imzasının bulunması gerekli olduğu, tek imza halinde yetkili temsilcinin sorumluluğundan bahsedilemeyeceği, davacı borçlu ...'in avalist olarak sorumluluğundan söz edilemeyeceğinin açık olduğu, buna rağmen davalı tarafça davacı asil yönünden de takip başlatıldığı, başlatılan takibin haksız olduğu, takibin ... yönünden de yapıldığı ve takip sırasında ödeme yapılması nedeniyle, yapılan ödemenin şirket adına değil, kendi adına yapıldığının kabulünün gerektiği, ayrıca ...'in takip de aynı zamanda borçlu olması nedeniyle, yapılan ödemenin dava dışı kişi tarafından borca mahsuben yapıldığının kabul edilmeyeceği, bu nedenle istirdat isteminin kabulüne karar verilmesi gerekirken reddine karar verilmesi yerinde olmadığı, davalının kötüniyetli olduğunun da kabulünün gerektiği ayrıca çek incelendiğinde davacının asil olarak takip edilmesini gerektirir ayrı bir imzasının bulunmaması nedeniyle haksız takip başlatıldığı ve haksız haciz uygulandığının
 da kabulünün gerektiği, maddi tazminat yönünden yapılan incelemede, davacının evinde haksız haczedilen eşyalar arasındaki 3 içkinin açık olup (220,00+120,00+180,00 TL) bu içkilerin kullanılamaz hale geldiği gözetilerek, içki bedeli 520,00 TL ve eşya kurulum bedeli olan 2.300,00 TL den ibaret toplam 2.820,00 TL maddi tazminat istemekte haklı olduğu ve haksız haciz nedeniyle 5.000,00 TL manevi tazminatın, haciz tarihi olan 14/10/2019 gününden itibaren işleyecek yasal faizi ile birlikte tahsili talebinin kabulü gerektiği anlaşılmakla, davacının istinaf talebinin açıklanan yönleriyle kısmen kabulü ile mahkeme kararının hatalı olduğu nedenle, kararın HMK'nun 353/1-b-2.maddesi gereğince kaldırılması ve yeniden esas hakkında karar verilerek aşağıda yazılı hüküm kurulmuştur.
 
 HÜKÜM: Gerekçesi yukarıda açıklandığı üzere; 1- Davacı vekilinin istinaf isteminin KISMEN KABULÜ ile, 2- İstanbul 10. Asliye Ticaret Mahkemesi'nin 16/11/2021 tarih, 2019/596 E., 2021/896 K. Sayılı kararının 6100 Sayılı HMK'nın 353/1-b-2. maddesi gereğince KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2024/1637 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1074870400)
 
 İlk Derece Mahkemesi Kararı: Mahkemece; "Davanın reddine, şartları oluşmadığından, davalı yanın tazminat isteminin reddine," karar verilmiştir.
 
@@ -118,6 +130,8 @@ Bu açıklamalardan sonra somut olaya gelindiğinde, yapılan ödemelerin avalis
 Bu durumda davalı bankadan davaya konu bononun alınmasına gerekçe yapılan bankacılık sözleşmeleri ile dava dışı asıl borçlunun yaptığı ödemelere ilişkin belgelerin getirtilmesi ve dosyanın bankacı ve icra hesaplamaları uzmanından oluşacak bir bilirkişi heyetine verilerek dava dışı asıl borçlunun takip konusu senede dayalı bakiye borcunun ne kadar olduğunun tespitinin yapılması ve sonucuna göre karar verilmesi gerekirken davanın yazılı sebeplerle reddi cihetine gidilmesi yerinde görülmemiş, HMK'nın 353/1-a.(6) maddesi gereğince kararın kaldırılarak mahalline iadesi gerekmiştir.
 
 ## İstanbul BAM 43. HD 2024/1475 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1088237000)
 
 İLK DERECE MAHKEMESİ KARARI: İstinaf incelemesine konu kararı veren ilk derece Mahkemesince eldeki dava hakkında yapılan yargılama sonunda, "Davacı ... yönünden ise, nizalı makinenin 29/08/2018 tarihinde davacıya satıldığı sabittir. Davacı alıcı, makinenin satışı esnasında ayıplı olduğunu ileri sürmektedir.
 
@@ -150,6 +164,8 @@ Sayılı dosyası yönünden davasının kabulüne karar verilmesi gerekirken, i
 
 ## İstanbul BAM 13. HD 2024/1114 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1054554500)
+
 Dava, genel kredi ve kefalet sözleşmesinden doğan nakdi ve gayrınakdi kredi alacaklarının davalı müteselsil kefillerden tahsili amacıyla başlatılan takibe vaki itirazın iptali istemine ilişkin olup, mahkemece nakdi alacak yönünden davanın kabulüne, gayrınakdi alacak yönünden reddine karar verilmiş, karara karşı taraf vekilleri istinaf kanun yoluna başvurmuştur.
 
 …
@@ -162,6 +178,8 @@ Müşteri ve kefil/kefiller, krediye üçer aylık dönem (Mart, Haziran, Eylül
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1- Davalıların istinaf başvurusunun KABULÜ ile; İstanbul 9. Asliye Ticaret Mahkemesi'nin 23/12/2021 tarih 2020/714 Esas - 2021/868 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 12. HD 2024/1113 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1048493300)
 
 …
 

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 3. HD 2025/3114 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1185030100)
+
 Davacı vekili dava dilekçesinde özetle; ... plaka no.lu ... X-3 marka aracın şirket adına kayıtlı olduğunu, aracı, şirket yetkilisi ...kullanmakta olup tatile çıkmadan önce aracın bakımı için davalı ile görüşüp 04.07.2022 tarihinde servise aracı bakım için bıraktığını ve yola çıkacağından aracın bakımının kusursuz olmasını talep ettiğini, davalı ...
 
 …
@@ -29,6 +31,8 @@ Davacı vekili dava dilekçesinde özetle; ... plaka no.lu ... X-3 marka aracın
 Buna göre, tespit raporuyla mahkemece alınan bilirkişi raporları arasında çelişki bulunmadığı, her iki raporda da davalı serviste yapılan işlem sırasında karterde çatlak oluşturulduğu ve ancak karterin değiştirilmesi gerekirken değiştirilmemesi nedeniyle basınçlı yağ sistemine sahip karter içindeki yağın yolculuk sırasında aniden boşalarak arızaya neden olduğu, heyet raporunda sunulan uzman görüşünün değerlendirilmiş olduğu anlaşılmakla mahkemece bilirkişi görüşlerine göre hizmetin ayıplı olduğunun tespitiyle yazılı şekilde karar verilmesinin usul ve yasaya uygun olduğu anlaşılmaktadır. Bu itibarla, ilk derece mahkemesince verilen kararda mahkemenin vakıa ve hukuki değerlendirmesi bakımından usul ve esas yönünden yasaya aykırı bir durum bulunmamasına göre, davalının istinaf başvurusunun HMK 353/1-b.1 maddesi uyarınca reddine karar verilmesi gerekmiştir.
 
 ## İstanbul BAM 3. HD 2025/2886 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183355000)
 
 Davacı vekili dava dilekçesinde özetle; Borçlu tarafından kaçak elektrik kullanımı yapıldığını, yapılan kaçak kullanımları hakkında kaçak elektrik tespit tutanağı düzenlendiğini, tutanağa istinaden düzenlenen faturaların ödenmemesi üzerine takip başlatıldığını, davalının takibe itiraz ettiğini beyanla itirazın iptali ile davalı aleyhine asıl alacağın %20'sinden az olmamak üzere icra inkâr tazminatına hükmedilmesini, dava konusu asıl alacak bakımından ihtiyati haciz kararı verilmesine karar verilmesini talep ve dava etmiştir. İlk Derece Mahkemesi tarafından; " dosya kapsamında yaklaşık ispatın mevcut olmadığı, tek taraflı düzenlenen tutanağın yaklaşık ispat için yeterli olmadığı, alacağın varlığı ve muacceliyetinin yargılamayı gerektirdiği anlaşıldığından İİK 257-258 vd maddeleri gereği ihtiyati haciz şartlarının oluşmadığı...
 
@@ -38,6 +42,8 @@ Bu nedenle takibe, borca, asıl alacağa, ödeme emrine, faize, faiz başlangı�
 İİK'nın 258/1. maddesi hükmüne göre ihtiyati haciz kararı verilebilmesi için mahkemenin ''alacağın varlığı hakkında kanaat edinmiş olması'' yeterli olduğu hususu yukarıda açıklanmış olup takiplere konu alacağın varlığı ve miktarının yargılama aşamasında sunulan deliller ve bilirkişi raporuyla belirleneceği de tartışmasızdır.Ancak, dosya kapsamına göre borçlu tarafın kullanımında bulunan sayaca müdahale edildiği kaçak elektrik kullanıldığına dair fotoğraf kayıtları vs hususlar gözetildiğinde eldeki davada yaklaşık ispatın sağlandığı, alacağın muaccel olup faturanın son ödeme tarihinde ödenmediği ve rehin ile temin edilmediği gözetildiğinde ihtiyati haciz koşullarının oluştuğu kanaatinde olmam nedeniyle sayın çoğunluğun gerekçe ve görüşüne katılmamaktayım.13/11/2025 …
 
 ## Adana BAM 3. HD 2025/2321 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1174742500)
 
 İLK DERECE MAHKEMESİ KARARI: Mahkemece, davacı tam kusurlu olduğundan davanın reddine karar verilmiştir.
 
@@ -55,6 +61,8 @@ Görüldüğü üzere sunulan uzman görüşü raporu ile mahkemece alınan kusu
 
 ## İstanbul BAM 12. HD 2025/2181 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1192499100)
+
 Noterliğinin 24.09.2020 tarihli pay devri sözleşmesi ile 45.000-TL bedelle davalı ...'e devredildiği, şirketin 24.09.2020 tarihli iki ayrı ortaklar kurulu kararıyla pay devrinin pay defterine kaydına karar verildiği, bu kararlardan birisinde davacıyı vekaleten davalı ...'ın temsil ettiği ve altında bu davalının imzasının bulunduğu, ikinci ortaklar kurulu kararında ise davacı adına asaleten atılmış imza bulunduğu anlaşılmaktadır.Davacı tarafça davalının vekalet görevini kötüye kullandığı ileri sürülmüşse de, bu hususta herhangi bir delil ibraz edilmemiştir. Pay devrinin şirket pay defterine kaydedilmesine ilişkin olarak ise davacı tarafça karar altında kendisine atfen atılmış imzanın sahte olduğu ileri sürülmüştür. Mahkemece bu hususta yaptırılan imza incelemesinde, kararda davacıya atfen atılmış olan imzanın davacının eli ürünü olmadığı tespit edilmiş olup, mahkemece bu rapor doğrultusunda söz konusu ortaklar kurulu kararının geçersizliğine hükmedilmiştir.
 Mahkemece yaptırılan imza incelemesinde, davacıya ait olup ortaklar kurulu kararı öncesine ait davacının imzasını taşıyan belgeler karşılaştırmaya esas alınmış olmakla, söz konusu rapora itibar edilerek karar verilmesinde bir isabetsizlik görülmemiştir. Bu bakımdan davacının şirket karar defterinde yer alan diğer imzalarının incelenmemiş olması sonuca etkili görülmediği gibi, fotokopi belgeler üzerinden düzenlenen uzman görüşüne itibar edilmesi de mümkün değildir.Vekalet görevinin kötüye kullanıldığı iddiası ispat edilememiş olmakla, davacının vekaleten temsil edildiği diğer ortaklar kurulu kararı ise geçerli durumdadır.Davacının maddi ve manevi tazminat talebi, vekalet görevinin kötüye kullanılması ve ortaklar kurulu kararındaki imza sahteliği nedeniyle zarara uğradığına ilişkin olup, davacının ne suretle maddi zarara uğradığı açıklanamadığı gibi, bu hususta herhangi bir delil de ibraz edilmemiştir.Vekalet görevinin kötüye kullanılması sabit olmadığı gibi, sahtelik iddiasının ispatı da tek başına zararın varlığını kabule yeterli değildir.Olay davacının kişilik haklarını ihlal edecek nitelikte olmadığından, manevi tazminat talep koşulları da oluşmamıştır.
 
@@ -63,6 +71,8 @@ Mahkemece yaptırılan imza incelemesinde, davacıya ait olup ortaklar kurulu ka
 HÜKÜM:Yukarıda açıklanan nedenlerle:Davalılar vekilinin istinaf başvurusunun HMK'nun 353(1)b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 14. HD 2025/2074 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1189785200)
 
 Davalı vekili, savunmasında özetle; davacının dava dışı ...
 
@@ -85,6 +95,8 @@ HMK'nın 353/1.b.1 maddesi uyarınca, davacı vekilinin istinaf başvurusunun es
 
 ## İstanbul BAM 43. HD 2025/1879 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184188200)
+
 Davalı vekili cevap dilekçesinde özetle; davacıların asıl hukuki ilişkiyi yani davacının tedavisinde yer alan hastane ve hekimi/fleri gözönünde bulundurmadan doğrudan müvekkil sigorta şirketine husumet yöneltmek suretiyle, somut olaya ilişkin etkin savunma yapılmasınının imkansız hale getirdiğini, tıbbi sürecin hiçbir aşamasında yer almayan müvekkili şirketten, tedaviyi ve müdahaleleri gerçekleştiren hekimin / hastanenin yerine geçerek savunma yapmasını beklemenin hayatın olağan akışına aykırı ve kötü niyetli bir yaklaşım olacağını, bu nedenle söz konusu dava ve uyuşmazlık tibbi uygulamaları gerçekleştiren Dr. ...'i ilgilendirdiğinden işbu davanın Dr. ...'e ihbar edilmesini talep ettiklerini, Tıbbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigortası Genel Şartlarına göre alacağın muaccel olma tarihinden itibaren 2 yıllık zamanaşımı süresi öngörüldüğünü, bahsi geçen olayda tıbbi kötü uygulama ile down sendromlu olarak doğuma sebep olunduğunun öğrenildiği tarih davacı küçük ... 'nın doğum tarihi olan 28/07/2014 tarihi olup 2 yıllık süre içerisinde talepte bulunulmadığından ve dava açılmadığından taleplerin zamanaşımına uğradığını, zamanaşımı nedeniyle davanın reddini talep
 ettiklerini, davanın açılmasından önce sigortalıya söz konusu olayın ihbar edilip edilmediği, herhangi bir ihtamame gönderilip gönderilmediğinin tespit edilmesi gerektiğini, sigortalıya ihbar tarihinde geçerli bulunan Tıbbi Kötü Uygulamaya Hişkin Zorunlu Mali Sorumluluk Sigortacısı sorumlu bulunduğunu, bu durumun teşpiti halinde müvekkili şirket aleyhine açılan davarın husumetten reddinin gerektiğini, dava dışı sigortalı ... 'in müvekkil sigorta şirketi nezdinde 0001-0310- 01029832 numaralı Tıibbi Kötü Uygulamaya İlişkin Zorunlu Mali Sorumluluk Sigorta Poliçesi ile 06.08.2016/2017 tarihleri arasında sigortalı olduğunu, poliçeden dolayı tıbbi kötü uygulamaya ilişkin durumlarda olay başına azami sorumluluk limiti 800.000 TL olup; sigortalırın poliçe ve genel şartlarda belirlenen koşullar ile kusur oranında ve zarar nispetinde olduğunu, poliçeye müstenit müşterek müteselsil sorumluluklarının poliçe limitiyle sınırlı ve masraf ve vekalet ücreti sorumluluğununda da bu miktara isabet eden oranlarda olacağını, poliçe limitinin maktuan ödenecek rakam olmadığını, öncelikle müvekkil şirkete sigortalı doktorun, davacının down sendromlu doğumunda kusuru bulunup bulunmadığının mahkemece tespit
 edilmesi gerektiğini, huzurdaki davanın tıbbi süreçte yer almayan ve dolayısıyla tedavi evraklarına doğrudan erişim imkanı bulunmayan müvekkil şirkete yöneltilmiş olması ve tibbi müdahale üzerinden 3 yıl kadar uzun bir süre geçtikten sonra davanın açılmış olması nedeniyle; davacıya ait hasta kayıtları dosyaya celp edildiğinde beyanda bulunma hakları saklı kalmak kaydıyla, dava konusu müdahale sürecine ilişkin edinebildikleri bilgiler kapsamında sınırlı izah yapılabileceğini, müvekkili şirketin sorumluluğu sigortalısının kusuru ile sınırlı olduğundan, kusur durumu ve tazminat miktarının mahkeme tarafından yapılacak keşif ve bilirkişi incelemesi neticesinde tespit edilmesi gerektiğini, somut olayda tıbbi uygulama hatası bulunmadığını, sigortalı hekim tarafından doğum öncesinde yapılan muayenelerde tıbbi uygulama hatası ya da özensizliğin bulunmadığını, meydana gelen sonucun ortaya çıkması ile sigortalı hekimin fiilleri arasında nedensellik bağı kurulamadığını, sigortacı yönünden sigorta bedelini ödeme yükümlülüğü belgelerin ibrazından itibaren (8) işgünü içinde, böyle bir başvuru olmadığı takdirde dava tarihinde muaccel hale geldiğinden bu tarihlerden öncesi için faiz sorumluluğunun
@@ -106,6 +118,8 @@ Davalı vekilinin istinaf başvurusunun KABULÜ İLE; istinaf incelemesine konu 
 
 ## İstanbul BAM 14. HD 2025/1879 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1184620400)
+
 Bu kapsamda, mahkemece alınan, Dairemizce de hüküm kurmaya ve denetime elverişli bulunan 24.11.2020 tarihli bilirkişi raporu ve 26.04.2021 tarihli ek raporda, taraflar arasındaki ticari ilişki kapsamında davalı tarafça davacıya satışı ve montajı yapılan redüktörlerin ayıplı olduğu, ayıpların teslim sonrası yapılacak incelemeyle anlaşılamayacağı, ancak kullanımla tespit edilebilecek nitelikte gizli ayıp olduğu, redüktörlerde çıkan arızaların düşük servis faktörlü redüktör seçilmesi ve ayrıca dizel motorla redüktör arasına esnek kaplin konulmaması sebebiyle meydana geldiği belirtilmiştir. Buna göre ayıbın kullanımla tespit edilebilecek gizli ayıp olduğu görülmektedir. Bu durumda basiretli bir tacir gibi hareket etmesi gereken davalının teklifi kendisinin verdiği de dikkate alındığında doğru redüktör seçip teklif etmemesi ve montaj sırasında esnek kaplin kullanmaması sebebiyle meydana gelen arızadan sorumludur.
 Dosya kapsamında yer alan 16.11.2015 ve sonraki tarihli emaillerde meydana gelen arızanın davalıya yasada aranan makul sürede bildirildiği, yukarıda belirtildiği üzere ihbara ilişkin yazılılık koşulunun ispat şartı olduğu ve söz konusu emaillerle bu şartın yerine getirildiği anlaşılmaktadır. Öte yandan, TTK'nın ticari satışlara ilişkin 23. maddesinin atfı ile uygulanan ve ayıptan doğan haklara dair zamanaşımının düzenlendiği TBK'nın 231. maddesi hükmü uyarınca ticari satışlarda da ayıplı mal satışından kaynaklanan uyuşmazlıklarda zamanaşımı süresi iki yıldır. Somut olayda, sözleşme tarihi ve teslim tutanaklarında belirtilen teslim tarihleri nazara alındığında davanın 2 yıllık zamanaşımı süresi içinde açıldığı anlaşılmıştır.Ayrıca davalı tarafça verilen 12 aylık garanti süresi ise zamanaşımı süresini kısaltmayacaktır.
 Mahkemece davacının İsrailde üstlendiği işin yapımı için taşıma amacıyla kullandığı gemilerdeki arızalar sebebiyle uğradığı zararların tespiti için 24.09.2021 tarihli ek rapor alınmış olup raporda, dava tarihi itibariyle davacının mahrum kalmış olduğu kira gelirleri ile gemi arıza masrafları ve gemi bekleme giderlerinden kaynaklı uğramış olduğu zararın toplam 420.181,92 EURO olduğu tespit edilmiştir.
@@ -118,6 +132,8 @@ Delilin ne olduğu ise HMK'nın 187. maddesinden hareketle, uyuşmazlığın ç�
 HMK'nın 353/1.b.1. maddesi uyarınca, davalı vekilinin istinaf başvurusunun esastan reddine …
 
 ## İstanbul BAM 44. HD 2025/1850 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1188095100)
 
 Davacı vekili dava dilekçesi ile; müvekkili ile davalı arasında 10/07/2017 tarihli Franchise Sözleşmesi akdedildiğini, müvekkilinin sözleşmeden kaynaklı her türlü yükümlülüğünü yerine getirdiğini, davalının ise birçok yükümlülüğünü müvekkili şirketin iyi niyetli uyarılarına rağmen birçok kez ihlal ettiğini, Beyoğlu 59. Noterliğinden keşide edilen 30/10/2020 tarih ve ... yevmiye numaralı ihtarname ile Franchise Sözleşmesini haklı nedenle feshettiklerini, sözleşmenin ilgili hükümleri gereğince ceza şart ödenmesi talebinde bulunulduğunu, davalının müvekkili şirket tarafından talep edilen cezai şartı ödemediğini, sözleşmenin feshinden sonra davalının aynı adreste bu sefer "..." markası altında ve müvekkilinin araç ve gereçlerini kullanarak dönerci dükkanı işletmeye başladığını, akabinde İstanbul 16.
 
@@ -141,6 +157,8 @@ Sonuç itibariyle sözleşmenin 24. maddesinin; mağazanın bulunduğu il sını
 Dosyadaki iki ayrı bilirkişi heyeti raporu sözleşmeye aykırılık, fesih ve cezai şart konusunda birbirini teyit eder nitelikte olup , gerekçeli ve denetime elverişli raporlara itibar edilmesinde bir isabetsizlik söz konusu değildir. Davacı vekili tarafından sunulan uzman görüşü, HMK m.293 kapsamında taraf delili olup, takdiri delil niteliğindedir. Yeterli görülen bilirkişi raporları ile çelişen uzman görüşüne itibar edilmemesinde ve uzmanın çağrılarak dinlenmemesinde usule ve hukuka aykırılık görülmemiştir.
 
 ## İstanbul BAM 12. HD 2025/1789 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183949600)
 
 Dava; davacının donatanı olduğu gemi tarafından taşınan akaryakıtın, davalıya ait tesise boşaltılması sırasında akaryakıt sızıntısı nedeniyle davacıya ait gemide meydana gelen kirlenmenin giderilmesi için yapılan masraflar ve mahrum kalınan kazanç kaybı nedeniyle oluşan zararın tazmini istemine ilişkindir.
 

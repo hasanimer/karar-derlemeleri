@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 20. HD 2016/4954 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/246108800)
+
 Davacı vekili, 30-40 yıldır zilyetliğinde olan yerin orman parseli içerisinde kaldığını iddia ederek, taşınmazın tapusunun iptali ile müvekkili adına tapuya kayıt ve tesciline karar verilmesi istemiyle dava açmıştır.
 
 …
@@ -42,6 +44,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davalılar ... Yönetimi vekillerinin 
 
 ## Yargıtay 20. HD 2016/4949 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/190265600)
+
 Davacı ... ..., 6831 sayılı Kanunun 2/B maddesinin uygulanması sonucunda ... adına orman sınırları dışına çıkarılan yerlerin kullanıcı ve muhtesat tespiti çalışmalarının 31.05.2012 tarihinde tamamlandığını, çalışmalar neticesinde orman sınırları dışına çıkarılan 273 ada 116 no'lu parselin kesinleşmiş orman tahdit sınırları içerisinde bulunduğunu, 2/B çalışması yapan kadastro komisyonunun hata yaparak beyanlar hanesine davalıların adlarının şerh düşüldüğünü ve 01.06.2012 tarihinde askıya çıkarıldığını, tamamıyla orman tahdit sınırları içerisinde bulunan ve fiili olarak da ağaçlarla ve orman bitki örtüsü ile kaplı eylemli orman vasfında bulunan dava konusu parselin özel mülkiyet ve zilyetlikle iktisaba konu olamayacağını belirterek, dava konusu parselin tespitinin iptali ile yeniden orman sınırları içerisine alınmasını talep etmiştir.
 
 Davalı ... ... ise, dava konusu taşınmazın 2/B çalışmasının orman mevzuatı ile tapu ve kadastro mevzuatına göre yapıldığını, kadastro tespitinin yasaya uygun ve doğru yapıldığını belirterek davanın reddini talep etmiştir.
@@ -57,6 +61,8 @@ Hükme esas alınan ziraat bilirkişisinin 11.09.2014 havale tarihli raporu ile 
 SONUÇ: Yukarıda açıklanan nedenlerle; davalılar ... ve ...'un temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2016/4224 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/332727400)
 
 Davacı vekili; davacı adına kayıtlı aracın ...'ın sevk ve idaresinde iken yol çalışma alanına yaklaştığında direksiyon hakimiyetini kaybetmesi sonucunda yaralanmalı ve maddi hasarlı trafik kazasının meydana geldiğini, ... 3.Sulh Hukuk Mahkemesi'nin 2014/107 D.İş sayılı dosyası ile yaptırılan hasar tespit sonucunda aracın tamiri ekonomik olmayacak şekilde ileri derecede hasarlandığı, aracın hasarlı şekilde satıldığını, hasar bedelinin 40.000,00.-TL olduğunun tespit edildiğini, durumun aracın kasko sigorta poliçesini tanzim eden davalı şirkete bildirildiğini ancak söz konusu hasar bedelinin davacıya ödenmediğini iddia ederek; fazlaya ilişkin haklarının saklı kalması kaydıyla 40.000,00.-TL tazminatın temerrüt tarihinden itibaren başlayacak reeskont faizi ile birlikte tahsili ile ayrıca tespit giderlerinin de davalıdan tahsiline karar verilmesini talep ve dava etmiştir.
 
@@ -74,6 +80,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin 
 
 ## Yargıtay 6. HD 2016/3905 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/210704600)
+
 Dava kira sözleşmesinden kaynaklanan tazminat istemine ilişkindir.
 
 …
@@ -88,6 +96,8 @@ Mahkemece davalının itirazları da değerlendirilerek bilirkişi raporları ar
 SONUÇ:Yukarıda 2 nolu bentte açıklanan nedenlerle temyiz itirazlarının kabulü ile 6100 sayılı HMK.ya 6217 Sayılı Kanunla eklenen geçici 3.madde hükmü gözetilerek HUMK.nın 428.maddesi uyarınca hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2016/3333 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/225738800)
 
 Davacı vekili, müvekkili ..........'a ait araç ile davalı sigorta şirketinin ........poliçesi ile sigortalı dava dışı ......'ya ait aracın çarpışması sonucu müvekkiline ait taksinin zarar gördüğünü belirterek şimdilik 100,00 TL hasar bedeli 100,00 TL kazanç kaybı ve 150,00 TL exper ücretini davalıdan tahsilini talep etmiştir. Davacı 25.11.2013 havale tarihli ıslah dilekçesiyle araç hasar bedelini 6.500,00 TL ye kazanç kaybını ise 1.000,00 TL ye çıkartmıştır.
 
@@ -105,6 +115,8 @@ SONUÇ: Davacı vekilinin temyiz itirazlarının kabulüyle hükmün BOZULMASINA
 
 ## Yargıtay 20. HD 2016/1955 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/162321500)
+
 Mahkemece birleştirilen dosyalar üzerinden yapılan yargılama sonucu davacı ve birleştirilen dosya davacılarının davalarının feragat nedeni ile reddine, aslî müdahil ... ... davasının esastan reddine dava konusu 151 ada1 parsel sayılı taşınmazın tespit gibi tesciline karar verilmiş, hüküm aslî müdahil ... ... tarafından esasa yönelik olarak temyiz edilmiştir …
 
 Dava, kadastro tesbitine itiraza ilişkindir.
@@ -116,6 +128,8 @@ Mahkemece usûlünce taraf teşkili oluşturulmadan ve dosya içerisindeki ilk b
 SONUÇ: Yukarda açıklanan nedenlerle; aslî müdahil ... ... temyiz itirazların kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2016/1300 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/189846700)
 
 Davacı Şivezat vekili dilekçesinde; Ş.. S..'a vasi olarak atandığını (vasiyetname düzenleyen Ş...'ın), Kadıköy 20. Noterliği'nde 03.04.2007 tarihinde vasiyetname tanzimi esnasında fiil ehliyeti bulunmadığını ileri sürerek, vasiyetnamenin iptalini talep etmiştir.
 
@@ -141,6 +155,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 20. HD 2016/729 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/161326400)
+
 Davacı .... vekili, dava konusu taşınmazda davalının zilyetliğinin oluşmadığını, taşınmazın çalılık ve fundalıktan açma olup, Devletin hüküm ve tasarrufu altında olan yerlerden olduğunu ileri sürerek tespitin iptali ile taşınmazın Hazine adına tapuya kayıt ve tescilini talep ve dava etmiştir.
 
 Mahkemece yapılan yargılama sonucu taşınmazın evveliyatının orman olması sebebi ile açılan davanın kabulü ile yapılan tespitin iptaline, .... ili .... ilçesi .... Köyü 102 ada 504 parsel nolu taşınmazın orman vasfıyla ... ... adına kayıt ve tesciline karar verilmiş, hüküm davalı vekili tarafından temyiz edilmiştir.
@@ -156,6 +172,8 @@ Dava, kadastro tesbitine itiraza ilişkindir.
 SONUÇ: Yukarıda açıklanan nedenlerle, davalının temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2016/561 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/230032000)
 
 Davacı vekili, dava dilekçesi ile; davacının, davalıların murisi olan ... ile yaptığı 23/10/1991 tarihli sözleşme ile 500 m2 taşınmazı (eski TL ile) 10.000.000 TL ödeyerek satın aldığını; devrin sağlanmadığını, imar çalışmaları sonucu yeni parseller oluştuğunu ileri sürerek; davaya konu taşınmazın tapu kaydının iptali ile davacı adına tesciline; bu mümkün olmaz ise, denkleştirici adalet ilkesi uygulanarak, ödenen 10.000.000 TL'nın günümüzde ulaştığı değerin davalılardan müteselsilen dava tarihinden itibaren işleyecek reeskont faizi ile birlikte tahsiline karar verilmesini talep ve dava etmiş, fazlaya ilişkin haklarını saklı tutmuştur. Davacı vekili ıslah dilekçesi ile, talep sonucunu 16.173.69 TL ye yükseltmiştir.
 
@@ -176,10 +194,14 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 16. HD 2016/424 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/215179700)
+
 Çekişmeli 1465 ada 15 parsel sayılı taşınmaza yönelik temyiz itirazına gelince, mahkemece tanık beyanlarına dayanarak davalı ile davacının taşınmazı birlikte satın alıp üzerindeki evi birlikte yaptıkları kabul edilmek suretiyle yazılı şekilde hüküm kurulmuş ise de; yapılan araştırma, inceleme ve uygulama hükme yeterli bulunmamaktadır. Gerek duruşmada gerekse keşifte dinlenen davacı tanığı .... dışındaki tüm tanıkların taşınmazın davalı ...'ın babasından davalıya kaldığı, üzerindeki evi ise davalı ile davacının evli iken birlikte yaptıkları yönünde beyanda bulundukları halde mahkemece tanık beyanları arasındaki çelişki giderilmeden taşınmaz ile üzerindeki iki katlı kargir evin davalı ile davacının fiili kullanımında olduğu belirtilerek karar verilmesi doğru değildir.
 Doğru sonuca ulaşılabilmesi için, taraf tanıkları ile mahalli bilirkişilerin hazır olduğu halde taşınmaz başında yeniden keşif yapılarak, taşınmazın öncesinde kime ait olduğu, davacı ile davalının birlikte satın alıp almadığı, taşınmaz üzerindeki iki katlı kargir evin kim tarafından yapıldığının maddi olaylara dayalı olarak açıklattırılmalı, tanık beyanları ile mahalli bilirkişilerin beyanları çeliştiği takdirde yüzleştirme yapılarak çelişki giderilmeye çalışılmalı ve kullanım durumu belirlenmeli bundan sonra tüm deliller birlikte değerlendirilerek sonucuna göre karar verilmelidir.
 
 ## Yargıtay 1. HD 2016/162 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/202902500)
 
 Dava, çaplı taşınmaza elatmanın önlenmesi ve ecrimisil isteklerine ilişkindir.
 
@@ -199,6 +221,8 @@ Taraf vekillerinin bu yönlere ilişkin temyiz itirazları yerindedir. Kabulüyl
 
 ## Yargıtay 3. HD 2015/20597 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/138203600)
+
 Davacı vekili dilekçesinde; müvekkilinin 1... nolu tarımsal sulama abonesi olduğunu, söz konusu tesisi 1.... yılına kadar tarımsal sulama tesisi olarak kullanmış olup, 1... yılından sonra Ş.... V.... T...
 
 …
@@ -216,6 +240,8 @@ Hal böyle olunca; hükme esas alınan bilirkişi raporu ile 03.07.2012 tarihli 
 SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 3. HD 2015/18483 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/145285300)
 
 Davacılar vekili 23.12.2004 tarihli dava dilekçesinde, M. Çarşı binasında çıkan yangında müvekkillerine ait çarşı içinde bulunan 131 ve 132 nolu iş yerinin zarar gördüğünü, şirketin ticari kayıtların yandığını, yangının hemen sonrasında Ankara 20. Asliye Hukuk Mahkemesi'nin 2003/311 D.
 
@@ -237,6 +263,8 @@ SONUÇ: Yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şek
 
 ## Yargıtay 11. HD 2015/12815 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/147790200)
+
 Davacı vekili, müvekkili şirketin Konya, Mersin ve Karaman’da taraflar arasındaki sözleşmenin feshedildiği Şubat 2008 tarihine kadar davalı şirketin franchise bayiliğini yaptığını, sözleşmenin, haklı bir nedene dayanmaksızın davalının sözleşmeyi yenilememesi sebebiyle sona erdiğini, mağazaların boşaltılarak davalıya devredildiğini, mağazaların davalı tarafından işletilmeye devam edildiğini, davalının anılan bölgelerde sahip olduğu müşteri çevresinin müvekkilinin özenli faaliyetlerinin bir sonucu olduğunu, franchise verene bırakılan müşteri çevresi dolayısıyla hakkaniyet gereği müvekkiline uygun bir tazminatın ödenmesinin gerektiğini, sözleşmenin sona erdirilmesinden kaynaklanan zarar ile davalının müşteri çevresinden yararlanması neticesinde elde edeceği menfaatlerin denkleştirilmesinin zorunlu bulunduğunu ileri sürerek, 10.000 TL'nin faiziyle birlikte davalıdan tahsilini talep ve dava etmiş, yargılama sırasında ıslahla talebini 560.193,00 TL’ye yükseltmiştir.
 
 Davalı vekili, davacı şirketle aralarında franchise ilişkisi bulunmadığını, davacı şirketin 1996 yılında kurulduğunu ve davacı yanın kuruluşta şirketteki hissesi %15 iken 2000 yılında hissesinin % 35'e ulaştığını, geri kalan % 65 hissenin müvekkiline ait olduğunu, sözü geçen tüm mağazaların büyük ortak müvekkili firma tarafından kiralandığını ve davacının alt kiracı olarak faaliyet gösterdiğini, piyasaya karşı davacıyı teminat mektupları ve kefaletleri ile desteklediği gibi, markaları altındaki ürünlerin reklam ve tanıtım faaliyetlerini gerek ülke çapında gerekse yerel olarak her şehirde yaptığını, davacının müvekkili şirket sayesinde kapasitesinin üzerinde bir gelir ve çevreye sahip olduğunu, ticari olarak asıl fayda görenin davacı yan olduğunu, ayrıca davacı yana taleplerinin üzerinde her üç mağazanın devir bedeli olarak ödenen 470.000 USD içinde müşteri tazminatının da bulunduğunu, haksız feshin söz konusu olmadığını, davalının feshi bildiğini ve kabul ettiğini savunarak davanın reddini istemiştir.
@@ -253,6 +281,8 @@ SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle davalı vekilinin temyi
 
 ## Yargıtay 20. HD 2015/12532 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/398306300)
+
 Davacı vekili, müvekkilinin, taşınmazın 35 yıldır zilyedi olduğu iddiasıyla taşınmazın tapusunun iptal edilerek, müvekkili adına tapuya tescili istemiyle dava açmıştır.
 
 Mahkemece, davanın kabulü ile dava konusu ... ili, ... ilçesi, ... köyü 101 ada 45 nolu parselin ... vasfı ile ... Hazinesi adına olan tapu kaydının iptali ile davacı adına tapuya kayıt ve tesciline karar verilmiş, hüküm davalılar ... ve ...
@@ -266,6 +296,8 @@ Mahkemece, davanın kabulü ile dava konusu ... ili, ... ilçesi, ... köyü 101
 SONUÇ: Yukarıda açıklanan nedenlerle; ... ve ... Yönetiminin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 17. HD 2015/11920 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/401728200)
 
 Davalı ... vekili; müvekkilin kusuru olmadığını, tespitin gıyaplarında yapıldığını, tespit raporundaki zarar ve değerin fahiş olduğunu, kazanç kaybı miktarının da fahiş olduğunu savunmuştur.
 
@@ -282,6 +314,8 @@ Tesbit bilirkişi raporunda, 20.447,00 TL hasar tesbit edilmiş, mahkemece alın
 SONUÇ: Yukarıda 1 nolu bentte açıklanan nedenlerle davalı ... vekilinin sair temyiz itirazlarının reddine, 2 ve 3 nolu bentlerde açıklanan nedenlerle davalı ... vekilinin, 4 nolu bentte açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2015/10826 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/143001600)
 
 Davacı vekili, dava dilekçisinde; davalı şirketin atıksu abonesi olduğunu, tarifede yapılan değişiklikle kuyu çıkışlarına sayaç takılmasının gerekli olduğunun 22.10.2003 tarihinde davalıya bildirimesine rağmen, davalının 3.11.2004 tarihinde sayaç takdırdığını, yönetmeliğin yürürlüğe girdiği dönem ile sayacın takıldığı dönem için son iki dönem deşarj ortalamaları esas alınarak atıksu bedelinin hesaplandığını ve davalıya gönderilen yazı ile ödenmesi istendiği halde ödenmediğinden icra takibi başlatıldığını, davalının takibe haksız olarak itiraz ettiğini ileri sürerek; itirazın iptali ile icra inkar tazminatına hükmedilmesini talep etmiştir.
 

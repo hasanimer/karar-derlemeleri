@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 11. HD 2011/448 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1008753500)
+
 Davacı kooperatif temsilcisi, davalılardan ...’nın kooperatifin 06.02.2000-19.01.2003 tarihleri arasında, davalı ...’nun 05.05.2001-20.11.2002 ve davalı ...’ın 19.4.2000-23.11.2004 tarihleri arasında yönetim kurulu üyesi olarak görev yaptığını, kooperatifin açtığı kısmi davanın Anamur Asliye Hukuk Mahkemesinin 1996/345-2001/136 sayılı kararı ile sonuçlanıp kesinleştiğini, ek davanın açılmasında davalıların avukatlara geç talimat vermeleri nedeniyle davanın zamanaşımı nedeniyle reddine karar verilip kesinleştiğini, davalılardan ... ve ... hakkında açılan ceza davasının derdest olduğunu, davalıların kooperatifi zarara uğrattığının kısmi dava ile tesbit edildiğini ileri sürerek, fazlaya dair talep ve dava hakları saklı kalması kaydıyla şimdilik, 78.000 YTL’nin zamanaşımı tarihinden itibaren faizi ile davalılardan tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalılar vekili, kooperatifin arsa sahibi aleyhine açtığı davada 1000 YTL’lik kısmın kesinleştiğini ancak, kooperatifin arsa sahibinden 78.000 YTL alacaklı olduğu hususunun kesinleşmediğini, ceza davasının bekletici mesele yapılması gerektiğini, asıl davanın açılması için zamanında avukata harç ve masrafların imzalı belge karşılığında teslim edildiğini, müvekkillerinin kooperatifi zarara uğratmadığını savunarak davanın reddini istemiştir.
@@ -37,6 +39,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle davacı vekilinin temyiz itirazlarını
 
 ## Yargıtay 23. HD 2011/443 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/564377200)
+
 Davacı, davalı kooperatif tarafından haksız yere kooperatif üyeliğinden ihraç edildiğini ileri sürerek ihraç kararının iptalini talep ve dava etmiştir.
 
 Davalı temsilcisi, ihraç kararından sonra davacının genel kurula itirazı olmadığını ve yasal üç aylık süre içinde dava açılmadığını savunarak davanın reddini istemiştir.
@@ -50,6 +54,8 @@ Bu durumda; mahkemece 03.11.2008 tarihinde açılan davanın üç aylık hak dü
 SONUÇ: Yukarıda açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/9985 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1032021500)
 
 Davacı vekili, davalı kooperatif üyesi bulunan dava dışı ... isimli kişinin noterde düzenlenen devir sözleşmesiyle davalı kooperatifteki ortaklık payını satarak müvekkiline devrettiğini, bu devrin kooperatife bildirilerek müvekkilinin ortaklığa kabulünün yapılmasının talep edildiğini, fakat yönetim kurulu başkanının mevzuata aykırı bir şekilde 2.000,00 TL bağış yapılması gerektiğinin söylenmesi üzerine noterden ihtar çekilerek ortaklık işlemlerini yapılmasının istendiğini, bunu üzerine bağış istemi 5.000,00 TL’ye çıkartılarak ortaklığa kabulden kaçınıldığını ileri sürerek, müvekkilinin davalı kooperatifin ortağı olduğunun tespiti ile fazlaya ilişkin hakları saklı kalmak üzere mahrum kalınan kazanç için 10.000,00 TL tazminatın dava tarihinden itibaren reeskont faizi ile birlikte davalıdan alınmasına karar verilmesini talep ve dava etmiştir.
 
@@ -67,6 +73,8 @@ Ayrıca, davacının tazminat isteminin dava tarihinden geriye dönük olarak be
 SONUÇ: Yukarda açıklanan nedenlerle davacı vekilinin temyiz itirazlarının kabulüyle kararın davacı yararına BOZULMASINA …
 
 ## Yargıtay 8. HD 2010/4744 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/546135100)
 
 Davacı ... vekili, evlilik birliği içinde edinilerek davalı adına kayıtlanan...Güzelkent Tezkonak Sitesi C Blok 3 nolu bağımsız bölüm ile ... plaka sayılı araç nedeniyle katkı payı alacağı isteğine ilişkin olarak vekil edeni tarafından davalı aleyhine açılan ve ...
 
@@ -87,6 +95,8 @@ Davalı vekilinin temyiz itirazları açıklanan nedenlerle yerinde olduğundan 
 
 ## Yargıtay 11. HD 2010/3424 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1014119100)
+
 Davacı vekili, davalıların müvekkilinin 1993-1994 ve 1995 yılı döneminde yöneticilik görevinde bulunduklarını, bu dönemde ortaklardan tahsil edilen aidatlardan yapılan harcamalar mahsup edildiğinde zimmetlerinde para kaldığının ortaya çıktığını, yapılan suç duyurusundan sonra haklarında açılan ceza davasının derdest olduğunu, bu davada verilen rapor ile durumun açıklığa kavuştuğunu ileri sürerek, 3.000.000.000 TL’nın %80 oranında reeskont faiziyle tahsiline karar verilmesini talep ve dava etmiştir.
 
 Davalılar vekili, derdestlik itirazında bulunarak TCK.nun 202 nci maddesi uyarınca zararın ceza davasında ödettirilmesi ihtimali bulunduğunu, ayrıca davacı tarafından aynı olaylarla ilgili iki ayrı dava açıldığını, diğer iddiaların tamamen yersiz olduğunu savunarak, davanın reddini istemiştir.
@@ -102,6 +112,8 @@ Ayrıca, hükme esas alınan bilirkişi raporu denetime elverişli olmadığı g
 SONUÇ: Yukarıda (1) ve (2) numaralı bentlerde açıklanan nedenlerle taraf vekillerinin temyiz itirazlarının kabulü ile kararın BOZULMASINA …
 
 ## Yargıtay 20. HD 2009/13872 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/891213100)
 
 Davacı HAZİNE, ... Mahallesi 306 ada 13 parselden (bu parselin ifrazen geldisi de 306 ada 1 parseldir) ifraz edilen ve davalı adına tapuda kayıtlı bulunan .... MAHALLESİ 4057 ada 1 sayılı parselin, kesinleşen orman kadastrosunda orman sınırı içinde iken nitelik kaybı nedeniyle 6831 Sayılı Yasanın 2/B maddesi gereğince Hazine adına orman sınırları dışına çıkartıldığını ileri sürerek, taşınmazın tapu kaydının iptali ile Hazine adına tescili istemiyle dava açmıştır.
 
@@ -119,15 +131,21 @@ SONUÇ: Yukarıda açıklanan nedenlerle; davacı HAZİNE vekilinin temyiz itira
 
 ## Yargıtay 16. HD 2009/4945 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/860632200)
+
 Gerçeğe aykırı beyanda bulunmak suçundan sanık S.S. ...Şube Depremzedeler Konut Yapı Kooperatifi hakkında açılan davanın tüzel kişilik hakkında dava açılamayacağından reddine, gerçeğe aykırı beyanda bulunmak suçundan sanıklar ... ve ... haklarında açılan davanın zamanaşımı nedeniyle ortadan kaldırılmasına, tüm sanıklar hakkında İİK’nun 89.maddesi gereğince talep edilen tazminatın kabulü ile, 160.135.00TL tazminatın 24.08.2004 tarihinden itibaren yasal faiziyle davalılardan müştereken ve müteselsilen tahsil edilerek davacıya verilmesine karar verilmiş, hüküm sanık ... 3.Şube Depremzedeler Konut Yapı Kooperatifi ve ... vekili tarafından temyiz edildiğinden, Yargıtay C.Başsavcılığı tarafından dosya, Daireye gönderilmiş olmakla, inceleme raporu ve dosyadaki belgeler okunarak, …
 
 ## Yargıtay 15. HD 2009/4054 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/854771100)
 
 Davanın zamanaşımından reddine karar verilmesi durumunda karar tarihindeki Avukatlık Asgari Ücret Tarifesine göre hesaplanacak nisbî vekâlet ücretinin karar altına alınması gerekir. Mahkemece bu durum gözden kaçırılarak birleşen dava yönünden kooperatif yararına daha az olan maktu vekâlet ücretinin karar altına alınması doğru olmamıştır. Kararın bu yönden bozulması gerekirse de; bu yanlışlığın giderilmesi yeniden yargılama yapılmasını gerektirmediğinden, HUMK’nın 438/VII. maddesi uyarınca kararın düzeltilerek onanması uygun bulunmuştur.
 
 SONUÇ: Yukarıda 1. bendde açıklanan nedenlerle yüklenici şirket ile ...’ın tüm temyiz itirazlarının reddine, 2. bent uyarınca kooperatifin temyiz itirazının kabulü ile kararın hüküm fıkrasının 2 numaralı bendinin dördüncü paragrafının ikinci satırında yer alan “400,00” rakamının karardan çıkarılmasına, yerine “7.680,00” rakamının yazılmasına, kararın değiştirilmiş bu şekli ile DÜZELTİLEREK ONANMASINA …
 
 ## Yargıtay 21. HD 2008/15064 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/82470400)
 
 Davacı, tarım Bağ-Kur sigortalılığının 01.03.2006 tarihinden itibaren başladığının tespiti ile Kurum işleminin iptali ile prim borcunun iptaline karar verilmesini istemiştir.
 
@@ -144,6 +162,8 @@ SONUÇ: Hükmün yukarıda açıklanan nedenlerle BOZULMASINA …
 
 ## Yargıtay 15. HD 2007/7085 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/859576800)
+
 Taraflar arasındaki 23.06.1998 tarihli kat karşılığı ek inşaat sözleşmesi 7344 ada 2 parsel numaralı taşınmaz üzerine yapılacak 10 daireye ilişkindir. Sözkonusu sözleşmenin dördüncü maddesinde belirtilen cezai şart BK’nın 158/II.maddesinde düzenlenen ifaya ekli ceza niteliğindedir. Sözleşmede belirtilen bloktaki 10 adet daire tamamlanıp, davacı arsa sahibi kooperatife teslim edilmemiştir. BK'nın 106.maddesindeki düzenleme dikkate alındığında, teslim sözkonusu olmadığından cezai şart yönünden zamanaşımı henüz başlamamıştır. Sözleşmede kararlaştırılan üç aylık cezayı davacı sözleşmedeki cezalı sürenin sonunda isteyebilir. Ancak bu hakkını o tarihte kullanmak zorunda değildir. Davacı ifayı isteme iradesini sürdürdüğüne ve teslim sözkonusu olmadığına göre zamanaşımının dolduğundan sözedilemez. Bu durumda mahkemece 23.06.1998 tarihli sözleşmede belirtilen cezai şart istemi yönünden davalı tarafın zamanaşımı def'inin reddi ile işin esası incelenip bir karar verilmesi gerekirken 30.09.1999 tarihi zamanaşımına başlangıç yapılarak bu sözleşme yönünden de zamanaşımı nedeniyle davanın reddine karar verilmesi doğru olmamış kararın bozulması gerekmiştir.
 
 SONUÇ:Yukarıda 1.bentte açıklanan nedenlerle davacının sair temyiz itirazlarının reddine, 2.bend uyarınca kararın temyiz eden davacı iş sahibi kooperatif yararına BOZULMASINA
@@ -152,6 +172,8 @@ SONUÇ:Yukarıda 1.bentte açıklanan nedenlerle davacının sair temyiz itirazl
 
 ## Yargıtay 12. HD 2007/795 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/72851000)
+
 Takip alacaklısı M.Ç.ın Ankara M.Ç.Gallvaniz San.Tic. ve Aş. ve M. T. hakkında kambiyo senetlerine mahsus haciz yolu ile yapılan takibin İİK'nun 71/ son maddesine göre geri bırakılmasını ancak takip borçluları talep edebilir. Takipte taraf olmayan 3. kişi kooperatifin hacze ilişkin şikayetinin yargılaması aşamasında mahkemece takip dayanağı çekin TTK. 726. m. gereğince zamanaşımına uğradığından bahisle re'sen icranın geri bırakılmasına karar verilmesi isabetsizdir.
 
 …
@@ -159,6 +181,8 @@ Takip alacaklısı M.Ç.ın Ankara M.Ç.Gallvaniz San.Tic. ve Aş. ve M. T. hakk
 SONUÇ :Taraf vekillerinin temyiz itirazlarının kabulü ile mahkeme kararının 1 nolu bentde yazılı nedenle, alacaklı 2 nolu bentde yazılı neenle borçlu lehine İİK.366. ve HUMK.428. maddeleri uyarınca (BOZULMASINA)
 
 ## Yargıtay 20. HD 2006/2610 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/900842400)
 
 Davacı Hazine, ... Köyünde 27504 ada 1 parsel sayılı taşınmazın, 1947 yılında yapılan orman tahdidinde orman sınırları içerisindeyken, 1988 yılında 3302 Sayılı Yasanın 2/B madde uygulaması ile Hazine adına orman sınırları dışına çıkartıldığından söz ederek, tapu kaydının iptali ve Hazine adına tescilini istemiştir. Mahkemece davanın kabulüne ve çekişmeli parselin davalı adına olan tapu kaydının iptali ile Hazine adına tesciline karar verilmiş, hüküm davalı Kooperatif ve İhbar edilen ...
 

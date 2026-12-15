@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 17. HD 2014/15738 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/373483900)
+
 Davacı vekili, davalı aracının sebebiyet verdiği kazada müvekkiline ait aracın ağır şekilde hasarlandığını ve müvekkilinin yaralandığını, aracın değeri 9.000 TL iken, sigorta şirketince 4.500 TL ödendiğini, müvekkilinin 4.500 TL civarında zararının olduğunu ceza mahkemesinde yapılan yargılama sonucu davalının olayda asli kusurlu olduğunun belirlendiğini, davalının olaydan sonra müvekkili hakkında alkollü araç kullandığından kaza yaptı, gözleri görmüyor şeklinde dedikodular çıkararak rencide ettiğini belirterek şimdilik 500 TL maddi 3.000 TL manevi tazminatın olay tarihinden işleyecek yasal faiziyle davalıdan tahsilini talep etmiş, 9.5.2014 havale tarihli ıslah dilekçesi ile maddi tazminat talebini 1.500 TL daha artırarak toplam 2.000 TL maddi tazminatın tazminini istemiştir.
 
 Davalı vekili, kusuru, tazminat talebini, ceza mahkemesinde tesbit edilen kusur durumunu kabul etmediğini, manevi tazminat şartlarının bulunmadığını belirterek davanın reddini savunmuştur.
@@ -36,6 +38,8 @@ yazılı olduğu gibi konusunda uzman olmayan bilirkişice düzenlenen hüküm k
 SONUÇ:Yukarıda 1 nolu bentte açıklanan nedenlerle davalı vekilinin manevi tazminata ilişkin temyiz isteminin mahkeme hükmünün kesin olması nedeniyle reddine, 2 nolu bentte açıklanan nedenlerle davalı vekilinin sair temyiz itirazlarının reddine, 3 nolu bentte açıklanan nedenlerle davalı ... vekilinin temyiz isteminin kabulü ile hükmün davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2014/15533 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/368764600)
 
 Davacı vekilleri, ...l Kiralama A.Ş’nin temettü hariç ortaklık hakları ile denetiminin ... tarafından devralındığını, 01.10.2004 tarihli genel kurul toplantısında, 01.01.2002 ile 01.07.2002 tarihleri arasında görev yapan yönetim kurulu üyeleri hakkında kişisel sorumluluk davası açılmasına karar verildiğini, yönetim kurulu üyelerince geri ödeme gücü olmadığı halde grup şirketlerden ... Finans A.Ş'nin kullandığı krediye kefil olunduğunu, yine grup şirketlerinden ... Filmcilik ve Yapımcılık A.Ş’nin ödeme gücü olmamasına rağmen 6.650.010 USD’lik analog sistem dekoderleri kiralayarak şirketin zarara uğratıldığını, bu son sözleşmede KDV’nin eksik tahakkuk ettirilmesi nedeniyle oluşan vergi cezası için maliye ile uzlaşmaya gidilmemesi sonucu şirket zararı oluştuğunu, ... adlı yatın, ödeme gücü olmayan grup şirketlerden ...
 
@@ -56,6 +60,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davacı vekilinin 
 
 ## Yargıtay 3. HD 2014/9049 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88218900)
+
 Davalı TREDAŞ vekili cevap dilekçesi ile, davalının itirazı üzerine Ekim 2009- Eylül 2010 tarihleri arasında iade edilmesi gereken 211.614,41 TL nin 04.02.2011 tarihinde ödendiğini, davacının 2007 yılından itibaren talebinin doğru olmadığını, bu nedenle davalının borcunun bulunmadığını, ayrıca talep olunan faiz miktarına ve bileşik faiz talebini kabul etmediklerini beyanla davanın reddine karar verilmesini talep etmiştir.
 
 Mahkemece, toplanan deliller ve tüm dosya kapsamından, davalı idarenin yaptığı hata nedeni ile değişim tarihinden itibaren hatalı ve fazla tüketim tahakkuk ettirilerek davacıdan tahsil olunduğu, davacının fazla tahakkuku farketmesi üzerine müracaatta bulunduğu ve davalının hatayı kabul ettiği, bu hali ile davacının sebepsiz zenginleşme hükümleri uyarınca fazla ödediği kısımları talep haklı bulunduğu gerekçesiyle davanın kısmen kabulü ile 330.418,73 TL'nin dava tarihinden itibaren işleyecek avans faizi ile birlikte davalıdan alınarak davacıya verilmesine karar verilmiştir.
@@ -67,6 +73,8 @@ O halde, mahkemece dava dosyasının önceki bilirkişiler dışında oluşturul
 Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 3. HD 2014/8004 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88778000)
 
 Davalı, tarifenin 10 bin dakika ile sınırlı olduğunu, davanın zamanaşımı nedeniyle reddinin gerektiğini savunmuştur.
 
@@ -80,6 +88,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 3. HD 2014/7074 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88253100)
+
 Davalı vekili, davanın reddini savunmuştur.
 
 Mahkemece, iddia, savunma ve benimsenen bilirkişi raporuna göre, davanın kabulüne karar verilmiştir.
@@ -92,11 +102,15 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 14. CD 2014/6401 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/308864400)
+
 Sanığın işyerinde bulunan ve bandrolsüz olduğu belirtilen suça konu dört CD'nin bandrol alınmasını gerekli kılan ve 5846 sayılı Kanun kapsamında koruma altına alınan eser niteliğinde içeriğe sahip bulunup bulunmadığı hususunda konusunda uzman bilirkişiden rapor alınmasından sonra sanığın hukuki durumunun tayin ve takdiri gerekirken, bu konuda hiçbir bilgi içermeyen ve bu konuda uzmanlığı bulunmayan bilirkişinin hazırladığı rapor esas alınarak mahkûmiyetine karar verilmesi, …
 
 Kanuna aykırı, sanık müdafiin temyiz itirazları bu itibarla yerinde görüldüğünden, hükmün 5320 sayılı Kanunun 8/1. maddesi gözetilerek 1412 sayılı CMUK.nın 321. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 3. HD 2014/5994 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88216100)
 
 Davacı dava dilekçesinde; davalı kurum elemanlarınca 23.08.2006 günü yapılan kontrol sırasında işletmesinde kurulu üç fazlı sayacın bir tanesinin okunamadığının tespit edildiğini, ardından aleyhine 20.06.2000 yılından itibaren kıyaslama yoluyla 4.190,80 TL borç tahakkuk ettirildiğini belirterek; bu bedelden borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -113,6 +127,8 @@ Dava; menfi tespit istemine ilişkindir.
 Hal böyle olunca; davacının sorumlu olacağı miktarının hesaplanması için somut olayı ve uygulamayı tam olarak yansıtan, denetime elverişli, bozma öncesi alınan raporlar arasındaki çelişkileri giderecek şekilde konusunda uzman bilirkişiden rapor alınıp hasıl olacak sonucuna göre hüküm tesis edilmesi gerekirken, bozma ilamına uyulmasına rağmen bozma ilamının gerekleri yerine getirilmeyerek uzman olmayan bilirkişiden alınan yetersiz rapor doğrultusunda yazılı şekilde karar verilmesi usul ve yasaya aykırı görülmüş, bu husus bozmayı gerektirmiştir.
 
 ## Yargıtay 17. HD 2014/5051 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106345000)
 
 Davacı vekili, dava dışı sürücüsü idaresindeki müvekkiline ait araç ile seyri sırasında davalının maliki olduğu büyük baş hayvanın karayoluna çıkması nedeniyle çarpması sonucu müvekkiline ait aracın hasarlandığını belirterek fazlaya dair haklarını saklı tutarak aracın hasara uğraması ve değer kaybı nedeniyle 3.000,00.-TL, ayrıca araç mahrumiyeti için 500,00.-TL olmak üzere toplam 3.500,00.-TL maddi tazminatın tahsilini talep etmiştir.
 
@@ -132,6 +148,8 @@ reddine, (2) numaralı bentte açıklanan nedenlerle davalı G. E.'in temyiz iti
 
 ## Yargıtay 17. HD 2014/4260 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106482700)
+
 Davacılar vekili, davacı Nezahat'ın eşi, davacı F. B.'ün babası olan destek H. B.'ın yolcu olarak bulunduğu motosiklete, davalıların işleteni ve sürücüsü olduğu otomobilin çarpması sonucu desteğin yaşamını yitirdiğini belirterek fazlaya ilişkin hakları saklı kalmak üzere davacılar için 2.500,00'er TL destekten yoksun kalma tazminatı ile davacı eş için 15.000,00 TL, davacı çocuk F.B. için 10.000,00 TL manevi tazminatın olay tarihinden itibaren işleyecek faizi ile birlikte davalılardan müteselsilen tahsiline karar verilmesini talep etmiştir.
 
 …
@@ -147,6 +165,8 @@ Hükme esas alınan 10.11.2011 tarihli rapor ve 19.09.2012 tarihli ek rapor, akt
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davalı E.. A... vekili ile davalı E.. A.. vekilinin sair temyiz itirazlarının reddine, (2) nolu bentte açıklanan nedenlerle davalı E.. A... vekili ile davalı Ergo Sigorta A.Ş. vekilinin temyiz itirazlarının kabulü ile hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2014/3423 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/87989900)
 
 Davacı vekili dava dilekçesinde; 31/07/2010 günü K.. Köyü, Vais T..
 
@@ -168,6 +188,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 3. HD 2014/2524 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/88348300)
+
 Davacı vekili, davalı hakkında kaçak elektrik borcundan dolayı Gaziosmanpaşa 2. İcra Müdürlüğü'nün 2007/2107 sayılı dosyası ile icra takibi yapıldığını, davalının itiraz ettiğini, itirazın haksız olduğunu ileri sürerek,itirazın iptaline, takibin devamına, % 40 icra inkar tazminatına hükmedilmesine karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, müvekkilinin kaçak elektrik kullanmadığını belirterek, davanın reddini savunmuştur.
@@ -186,6 +208,8 @@ Bu itibarla yukarıda açıklanan esaslar gözönünde tutulmaksızın yazılı 
 
 ## Yargıtay 23. HD 2014/1757 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/112564300)
+
 Mahkemece, iddia, savunma, toplanan deliller, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre, ön iskan raporunun alındığı 09.10.2006 tarihinde bağımsız bölümlerin teslim tarihi olarak kabul edildiği, asıl ve birleşen davada talep edilen hususların gizli ayıp olduğu, yüklenicinin de yaptığı faydalı imalat bedelini talep edebileceği gerekçesiyle, asıl davanın kısmen kabulü ile 6.514,48 TL’nin davalı yükleniciden tahsiline; asıl dava kapsamında yüklenicinin açmış olduğu karşı davanın kısmen kabulü ile 2.122,50 TL’nin karşı davada davalılardan tahsiline; birleşen davanın kısmen kabulü ile 4.340,98 TL’nin davalıdan tahsiline karar verilmiştir.
 
 …
@@ -200,11 +224,15 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle taraf vekillerinin
 
 ## Yargıtay 5. CD 2014/1326 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/95526100)
+
 Suç tarihinde S.S. İstanbul Anadolu Yakası Doğrama ve Mobilyacılar Sitesi İşletme Kooperatifi yönetim kurulu başkanı olan sanığın, kooperatife ait gayrimenkulü piyasa rayicinin altında bir bedelle kiraya verip kooperatifin zarara uğramasına sebebiyet vermek suretiyle görevi kötüye kullandığı iddiasıyla açılan kamu davasında; yemin zaptında uzmanlık alanı belirtilmeyen bilirkişi H. Y..'in İş Bankasına kiralanan gayrimenkule ait kira sözleşmesinde yer alan özel hükümler nedeniyle suça konu gayrimenkul ile kira bedeli yönünden kıyaslanamayacağını belirttiği 21/02/2011 tarihli rapor hükme esas alınarak beraet kararı verilmiş ise de, mahkemece söz konusu gayrimenkulün kira bedelinin suç tarihi itibariyle piyasa fiyatının altında olup olmadığı ve bu durumun kooperatifin zararına yol açıp açmadığının tespiti amacıyla mahallinde üç kişilik emlakçı bilirkişi heyeti refakatinde keşif icra edilerek sonucuna göre ve söz konusu gayrimenkulün kooperatif yönetim kurulu kararıyla kiraya verildiği de dikkate alınarak hukuki durumunun tayin ve takdiri gerektiği gözetilmeden eksik inceleme ve yetersiz gerekçeyle yazılı şekilde hüküm kurulması, …
 
 Kanuna aykırı, katılan vekilinin temyiz itirazları bu itibarla yerinde görüldüğünden hükmün 5320 sayılı Kanunun 8/1. maddesi de gözetilerek CMUK'nın 321. maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 19. HD 2014/706 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/362365500)
 
 Davacı yan, davalı banka nezdinde bulunan hesabından EFT yapılmasına ilişkin sözlü talebin reddedildiğini ve davalı bankanın davacının bankaya borcunun bulunduğuna dair ihtarname gönderdiğini, bunun üzerine davalıya gönderilen ihtarname ile hesaptan EFT yapılmasının talep edildiğini, bu talebe yanıt verilmemesi üzerine başlatılan icra takibine davalının itiraz ettiğini, davacının hesabında 600.000 TL. civarında bakiye parası bulunduğunu, aksi bir durumdan davalı bankanın sorumlu olduğunu belirterek itirazın iptaline karar verilmesini talep ve dava etmiş, davalı yan ise, davacıya borcun bulunmadığını, aksine bankanın davacıdan alacaklı olduğunu bildirerek davanın reddini istemiştir.
 
@@ -215,6 +243,8 @@ SONUÇ : Yukarıda açıklanan nedenlerle davacı vekilinin karar düzeltme iste
 
 ## Yargıtay 16. HD 2014/664 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/106007000)
+
 Mahkemece; davacı yararına zilyetlikle taşınmaz edinme koşullarının gerçekleştiği kabul edilerek hüküm verilmiş ise de yapılan inceleme ve araştırma karar vermek için yeterli bulunmamaktadır. Dava, TMK'nın 713/1, 3402 sayılı Kadastro Kanunu'nun 14 ve 17. maddelerine dayalı tescil isteğine ilişkindir. Dava konusu taşınmaz, 1958 yılında yapılan kadastro çalışmaları sırasında taşlık kayalık olarak tapulama harici bırakılan yerlerdendir. Davacı, imar-ihya ve kazandırıcı zamanaşımı zilyetliği hukuki nedenlerine dayanarak tescil isteğinde bulunmuştur. Böyle bir taşınmazın iktisap edilebilmesi için; 3402 sayılı Yasa'nın 14 ve 17. maddeleri uyarınca; emek ve masraf sarfı suretiyle imar-ihya işlemlerinin tamamlanarak tarıma elverişli hale getirilmesi ve bu işlemlerin tamamlanmasından sonra kazanmayı sağlayacak zilyetlik süresinin geçmesi zorunludur. Bir arazinin kullanım süresi ile niteliğini ve üzerindeki imar-ihya işlemlerinin tamamlandığı tarihi en iyi belirleme yöntemi hava fotoğraflarıdır.
 Sağlıklı bir yargıya ulaşmak için dava tarihinden geriye doğru yaklaşık 15-20 ve 25 yıl öncesine ait üç farklı stereoskopik hava fotoğrafının getirtilerek jeodezi ve fotogrametri uzmanı fen bilirkişilerince stereoskopla incelenmesi gerekir. Somut olayda, sadece 1972 ve 1984 yıllarına ait hava fotoğrafları getirtilmiş ve bu konuda uzman olmayan bilirkişinin incelemesi ile yetinilmiştir. Fotoğrafları inceleyen jeolog bilirkişi raporunda, 1984 tarihli hava fotoğraflarına ilişkin değerlendirmede, 1984 tarihinde imar-ihyanın başlamadığı ve tamamlanmadığı belirtilmiştir. İmar-ihyanın hangi tarihte tamamlandığının anlaşılması için dava tarihinden geriye doğru 15-20-25 yıl öncesine ait hava fotoğraflarının da inceleme konusu yapılması gerekir. O halde, doğru sonuca ulaşılabilmesi için öncelikle dava konusu taşınmaz ve çevresine ait sözü edilen hava fotoğrafları Harita Genel Komutanlığı'ndan tarihleri açıkça yazılmak suretiyle istenilerek getirtilmeli, …
 
@@ -223,6 +253,8 @@ Sağlıklı bir yargıya ulaşmak için dava tarihinden geriye doğru yaklaşık
 çekilmiş stereoskopik çift hava fotoğraflarının stereoskop aletiyle incelemesi yaptırılmalı; temin edilebilen en eski tarihli uydu fotoğrafları değerlendirilmeli, dava konusu taşınmazın paftası ile hava ve uydu fotoğraflarının ölçekleri harita çizim programları vasıtasıyla eşitlenerek çakıştırılmalı, çekişmeli taşınmazın önceki ve şimdiki niteliğinin, imar-ihyaya ne zaman başlanıldığının ve tamamlandığının, arazinin ekonomik amacına uygun olarak tarım arazisi niteliğiyle zilyetliğine ne zaman başlanıldığının belirlenmesine çalışılmalı, tanık ve yerel bilirkişi ifadeleri de bilimsel esaslara ve maddi bulgulara dayanılarak hazırlanan söz konusu bilirkişi raporlarıyla denetlenmeli, 3 kişilik ziraatçi bilirkişi kurulu vasıtasıyla taşınmazın öncesi ve zirai faaliyete konu olup olmadığı hangi tarihte imar-ihyaya başlandığı, tamamlandığı ve zilyetliğin hangi tasarruflar ile sürdürüldüğü hususları irdelenmeli, bundan sonra iddia ve savunma çerçevesinde toplanan tüm deliller birlikte değerlendirilerek karar verilmelidir. Eksik incelemeyle yazılı olduğu şekilde hüküm kurulması isabetsiz olup, temyiz itirazları açıklanan nedenlerle yerinde görüldüğünden kabulüyle hükmün BOZULMASINA …
 
 ## Yargıtay 3. HD 2013/17928 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/262814100)
 
 Davacı vekili dava dilekçesinde; tarımsal sulama abonesi olan davalının, fatura borçlarını ödemediğini, hakkında başlatılan icra takibine itiraz ettiğini, taraflar arasında akdedilen abone sözleşmesinin .... maddesi gereğince dava konusu uyuşmazlıkların giderilmesinde ... icra daireleri ve mahkemelerinin yetkili olduğunu belirterek; davalının yetki itirazın iptaline, borca itirazının kısmen iptaliyle 51.196,51 TL asıl alacak, 29.164,... TL faiz, ....453,28 TL kdv olmak üzere toplam 86.813,94 TL alacağın takip tarihinden itibaren işleyecek sözleşme faizi, faizin kdv'si ile icra inkar tazminatının davalıdan tahsiline karar verilmesini talep etmiştir.
 
@@ -243,6 +275,8 @@ Hal böyle olunca mahkemece; elektrik konusunda uzman bilirkişiden; uygulamayı
 Bu itibarla yukarıda açıklanan esaslar göz önünde tutulmaksızın yazılı şekilde hüküm tesisi isabetsiz, temyiz itirazları bu nedenlerle yerinde olduğundan kabulü ile hükmün HUMK.nun 428.maddesi gereğince BOZULMASINA ve peşin alınan temyiz harcının istek halinde temyiz edene iadesine …
 
 ## Yargıtay 3. HD 2013/17765 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/261796300)
 
 Davalı, davanın reddini savunmuştur.
 

@@ -35,6 +35,8 @@ Avalistin sorumluluğu lehine aval verilen kişinin sorumluluğundan bağımsız
 
 ## İzmir BAM 20. HD 2023/2067 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981663300)
+
 İlk derece mahkemesince 08/09/2023 tarihli ek karar ile; "...İtirazın REDDİNE... " şeklinde karar verilmiştir.
 
 …
@@ -46,6 +48,8 @@ Dosya kapsamına, kararın dayandığı delillerle, yasaya uygun gerektirici ned
 Karşı taraf/borçlular vekilinin Manisa Asliye Ticaret Mahkemesi'nin 08/09/2023 tarihli ve 2023/209 D. İş Esas - 2023/212 D.İş Karar sayılı kararına yönelik istinaf itirazlarının HMK’nın 353/1-b.1. maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 17. HD 2023/2033 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/984728600)
 
 Davacı vekili istinaf dilekçesinde özetle; davanın davacı aleyhine başlatılan Kemalpaşa İcra Müdürlüğü'nün 2016/3109 Esas sayılı takipten dolayı borçlu olmadığının tespiti amacıyla açılan menfi tespit davası olduğunu, davacının icra takibine konu senetten dolayı davalıya herhangi bir borcu olmadığını, senette asıl borçlu olarak görünen ...'a herhangi bir şekilde kefil olmadığını, davalı ...'ın o dönemde davacının aile dostu olup davacıdan kuracağı iş için vereceği senede kefil olmasını istediğini, ... tarafından senette oynama yapıldığını, kendisinin alacaklı, ...'ı senet borçlusu, davacıyı ise ...'ın kefili olarak gösterdiğini, davaya konu senet incelendiğinde üzerinde tahrifat yapıldığının açık olduğunu, senedin lehtar bölümünde karalama yapılarak davalının isminin yazıldığını, Yargıtay'ın yerleşik içtihatları gereğince üzerinde açık tahrifat bulunan senetlerde yapılan değişikliklerin yok hükmünde olduğunu, yapılan değişikliğin senedin taraflarınca paraf edilmesi gerektiğini, davaya konu olayda senedin lehtar kısmı karalanarak değişiklik yapıldığını, senette yapılan değişikliğin borçlu tarafından paraflanmadığı gibi, senedin lehtar kısmının tamamen karalanarak lehtar
 değiştirilmiş olduğu için senette yapılan değişikliğin yok hükmünde sayılarak senedin önceki haline getirilmesinin de mümkün olmadığını, senette yapılan karalama neticesinde önceki lehtara ilişkin bilgilerin tamamen kapatıldığını, bu nedenle bahse konu senedin geçersiz hale geldiğini, davacının ...'a kefil olması gibi bir durumun söz konusu olmadığını, ...'ı ... aracılığıyla tanıdığını, senette borçlu olarak görünen ...'ın kefillikten haberinin olmadığını beyan ettiğini, ayrıca tanık olarak dinlendiğini, davacının ...'a kefil olması gibi bir durumun söz konusu olmadığını, senedi ilk imzaladığı sırada davacının senette kefil olarak yer almadığını, diğer tanık ...'in ifadeleriyle davacının davalıya kefil olmak amacıyla senedi imzaladığı ancak daha sonra senet üzerinde tahrifat yapıldığına ilişkin iddiaların desteklediğini, mahkemenin eksik incelemeyle karar verdiğini, ortada hukuka uygun bir senet olmadığını, senette tanzim yeri bulunmadığını ve tanıklarının dinlenmediğini, bu nedenlerle İzmir 4.
@@ -72,6 +76,8 @@ Davacı vekilinin istinaf kanun yolu başvurusunun KABULÜ ile, İzmir 4. Asliye
 
 ## İstanbul BAM 13. HD 2023/2005 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972930700)
+
 İLK DERECE MAHKEMESİNİN KARARININ ÖZETİ: İlk Derece Mahkemesi 23.08.2023 tarih 2023/457 D.iş Esas 2023/428 D.iş Karar sayılı ek kararında;"...Yetki itirazı yönünden ise, kambiyo ilişkisinden kaynaklı alacaklarda alacaklı ikametgahı yer mahkemesi de yetkili olduğundan bu yöndeki itirazda yerinde görülmemiştir.Ödememe protestosu çekilmediği yönündeki itirazlar yönünden ise, senetlerdeki borçluların keşideci ve avalistler olduğu, borçluların müracaat borçluları olmadığı, bu sebeple senedin icra takibine konu edilebilmesi için ödememe protestosu çekilmesi yasal bir zorunluluk olmadığından bu itirazda yerine görülmemiştir.İtiraz eden tarafın senette tahrifat iddiası, bu aşamada İİK madde 265 kapsamında incelenemeyeceğinden, bu yöndeki itirazda yerinde görülmemiştir.İtiraz edenin ödeme itirazı yönünden ise, sunulan delillerde açıkça ihtiyati haciz konusu senetlerdeki borçlar için ödeme yapıldığı ispatlanamadığından, bu itirazda yerinde görülmemiştir...."gerekçesi ile, İhtiyati hacze itiraz edenler vekilinin itirazlarının ayrı ayrı reddine, karar verilmiş ve karara karşı ihtiyati hacze itiraz edenler vekili tarafından istinaf başvurusunda bulunulmuştur.
 
 …
@@ -84,6 +90,8 @@ Yetki itirazının mahkemenin yetkisine yönelik olduğu kabul edildiği taktird
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-İhtiyati hacze itiraz edenlerin istinaf başvurusunun 6100 sayılı HMK' nın 353/1-b-1 maddesi gereğince ESASTAN REDDİNE …
 
 ## İzmir BAM 20. HD 2023/1908 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976379200)
 
 Davacı vekili dava dilekçesinde özetle; davalı tarafından, İzmir 8. İcra Müdürlüğünün 2019/7314 E. sayılı icra takip dosyası ile müvekkili aleyhine kambiyo senetlerine mahsus yolla icra takibi başlatıldığını, icra takibine dayanak olan 13/07/2018 vade tarihli 20.000 TL bedelli senet üzerinde müvekkilinin kefil sıfatıyla borçlu olarak gösterildiğini, buna müteakiben davalı tarafça, müvekkilinin ...
 
@@ -105,6 +113,8 @@ Davalı vekilinin İzmir 3. Asliye Ticaret Mahkemesi'nin 2019/478 Esas - 2021/39
 
 ## İstanbul BAM 45. HD 2023/1860 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/985002300)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''... Masraflara ilişkin dekont sunulmamıştr.
 
 …
@@ -122,6 +132,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı vekilinin ist
 
 ## Ankara BAM 21. HD 2023/1733 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/972078600)
+
 Davalı vekili cevap dilekçesinde özetle; açılan davayı kabul etmediklerini, davacının müşterek ve müteselsil kefil olarak imzaladığı davaya konu kredi sözleşmesinin Genel Kredi Sözleşmesi olduğunu, bu tür sözleşmelerin süresiz kredi sözleşmeleri olduğunu, kefilin kefilliğinin kredi çekilip kapatılınca sona ermediğini, sözleşmenin ayakta kadığı sürece devam ettiğini, kullandırılan kredi tamamen ödendiğinde limitlerin tekrar kullanılabilir hale geldiğini, 289.977,47 TL'lik kredinin ödendiğini ancak asıl borçlu ...'ın bu kredi sözleşmesi uyarınca kullandığı kredi kartı, ürün ve hizmetlerden doğmuş olan borcunu ödemeyerek takibe düştüğünü, davacının da bu borcun müşterek ve müteselsil kefili olduğunu, ayrıca dava dilekçesinde limiti aşan miktar gibi gösterilen 95.000,00 TL'nin banka tarafından kullandırılan bir kredi olmadığını, bu nedenle davacının limitin aşıldığına dair iddiasının gerçeği yansıtmadığını, bu nedenlerle davanın reddini istemiştir.
 
 …
@@ -135,6 +147,8 @@ HD tarafından TTK'nun 702. maddesinin 2. fıkrası hükmü gözetilerek ilk der
 
 ## Ankara BAM 22. HD 2023/1699 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981458000)
+
 Dava; takibe ve davaya konu senedin teminat olarak açığa imzalandığı ve daha sonra anlaşmaya aykırı doldurulduğu bedelsiz olan senet nedeniyle borçsuzluğun tespiti istemine ilişkindir.
 
 …
@@ -144,6 +158,8 @@ Diğer taraftan, bir kişinin temyiz kudretine (ayırt etme gücüne) sahip olma
 Dava tarihinde vasi tayini talebi hakkında bir karar verilmiş aval verenin hukuki işlem ehliyetinin bulunmadığı ancak HMK’nın 54. maddesine göre davanın açılıp yürütülmesinin belli bir makamın iznine bağlı olduğu hâllerde, izin belgelerini mahkemeye sunmak zorunda iseler de, gecikmesinde sakınca bulunan hâllerde mahkeme, kanuni temsilcilerin eksikliği gidermeleri şartıyla dava açmalarına yahut davayla ilgili işlem yapmalarına izin verebilir. Usule ilişkin bu eksikliğin vasi tayininden sonra mahkemece kesin süre tanınmak suretiyle giderilmesi imkânı bulunmaktadır.
 
 ## İstanbul BAM 13. HD 2023/1492 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/941874000)
 
 LTD ŞTİ namına açıldığını ve açılacak bilcümle borçlu hesaplarından veya senetlerinin bankaca iskonto ve iştirasından veya teminata alınmasından yahut yurtiçi ve yurtdışı hertürlü resmi daire müessese ve icra dairelerine gerçek ve tüzel kişilere bankalara ve bankaca uygun görülecek diğer muhataplara hitaben borçlu lehine veya talimatıyla 3.kişiler lehine bankaca verilen teminat mektuplarından kontrgarantilerden veya borçlu tarafından amir ve müteselsil borçlu yahut kefil olarak imzalanan veya imzalanacak kontrgarantilerden ithalata ilişkin ticari senetler ile tüm senetlere bankaca konulan veya aval ve kabul şerhlerinden kendisinin yahut kredi borçlusu lehdarı tüm kefaletlerinden bankaya hitaben keşide ettikleri veya edecekleri çeklerden bankaya karşı imzaladıkları veya imzalayacakları adi ve müteselsil kefillerine ve diğer hertürlü sözleşmelerden bankaya teminata iştiraya veya ıskontoya herhangi bir kişi tarafından verilen veya verilecek olan ve kendisinin veya borçlunun da borçlusu veya cirantası bulundukları senetlerden yahut teminat cirosu ile verdikleri senetlerden iştira ile bankaya karşı senetteki borcu üstlendiklerinden bu senetlerin ödenmesinden bankanın …
 
@@ -160,6 +176,8 @@ dürüstlük kurallarına uymayan bu davasının hukuken himayesinin kabul edile
 HÜKÜM: Yukarıda açıklanan nedenlerle; 1-Asıl davada davalı birleşen davada davacı vekilinin, asıl ve birleşen davaya yönelik istinaf başvurusunun KABULÜ ile; İstanbul Anadolu 9. Asliye Ticaret Mahkemesi'nin 12/01/2021 tarih ve 2017/794 Esas - 2021/20 Karar sayılı kararının HMK'nın 353/1-a6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 44. HD 2023/1327 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/962922400)
 
 A.Ş adına çektiğimiz ipotek üzerindeki kredi, her ay ödediğimiz kredimizin bittiği zaman 15/11/2014 tarihli 330.000 TL tutarındaki senedimin iadesi yapılacaktır.'' şeklinde düzenlendiği ve davacılar ile dava dışı ... tarafından imzalandığı, ancak protokol metninde teminat ibaresi kullanılmadığı görülmüş ise de, protokolde adı geçen bononun, bir kredinin teminatı amacıyla verildiğinin protokol metninden anlaşıldığı, her ne kadar dava dışı ... bonoda yer almıyor ise de; dosyaya sunulan 13/06/2014 tarihli ... yevmiye numaralı vekâletname incelendiğinde, dava dışı ... şirket adına kambiyo taahhüdünde bulunmaya, teminat mektubu almaya, poliçeleri kabule yetkili kılındığı, ... bu vekâletnameden sonra düzenlenen 02/01/2015 tarihli protokolde ise şirket adına hareket ederek, yukarıda açıklandığı üzere teminat amacıyla düzenlendiği anlaşılan bonoya ilişkin sözleşmeyi imzaladığı, verilen yetkinin yapılan işlemi kapsadığı, adı geçenin protokol imzalayarak şirket adına hareket etmesinde bir usûlsüzlük bulunmadığı gibi bu işlemin davalı şirketi bağlayacağında da bir tereddüt bulunmadığı, diğer yandan aynı şahsın Ceza Mahkemesinde; ''... bana Hakanın 145 bin TL borcu vardı , kendisi eşime
 söyleme sana senet vereceğim, sen 300 bin TL kredi çek, 200'ünü bana ver, 100'ü senin olsun, geri kalanı parça parça öderim dedi, eşinden senet getirdi fakat 2 gün sonra bana ... başka bir senet verdiğini, söyledi, halbuki ben evleri için ekspertiz yapmıştım, ben evlerine ipotek koyarak kredi çekecektim...'' şeklinde beyanda bulunmuş olması dikkate alındığında, kredi çekmek üzere dava konusu senedin düzenlendiğini ancak kredi ilişkisi kurulmadığını ikrar ettiği, dosyaya gelen banka yazı cevabına ekli ekspertiz raporunun da kredi başvurusu ve kredinin sonuçsuz kaldığını doğruladığı, böylelikle dava konusu bononun teminat amacıyla düzenlendiği, dayanak sözleşmenin ise feshedildiği, hususunun davacı yanca ispatlanmış olmasına rağmen, açıklanan nedenlerle davacı ... yönünden kabulüne karar verilmesi gerektiği halde, hatalı değerlendirme ile davanın reddine karar verilmesi doğru görülmemiştir.Ancak, TTK'nun 702/2.maddesi hükmüne göre, aval veren kişinin teminat altına aldığı borç, şekle ait noksandan başka bir sebepten dolayı batıl olsa da aval verenin taahhüdünün geçerli olduğu, bu nedenle senet metninden anlaşılmayan teminat iddiasının şahsi defi olması nedeniyle avali sorumluluktan

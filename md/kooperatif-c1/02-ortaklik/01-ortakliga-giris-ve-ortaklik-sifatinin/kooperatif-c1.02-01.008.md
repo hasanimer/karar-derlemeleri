@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İzmir BAM 20. HD 2024/1642 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1108285000)
+
 Davalı vekili cevap dilekçesinde özetle; davacı ...'nun diğer davacılar gibi 27/08/2020 tarihinde yapılması kararlaştırılan 2019 yılı olağan genel kuruluna Ana Sözleşmenin 28. maddesine uygun şekilde taahhütlü mektup gönderilmek suretiyle davet edildiğini, çağrı mektubunun davacının Mernis sisteminde kayıtlı ... Mah. ...
 
 …
@@ -69,6 +71,8 @@ Dava, davacının, davalı kooperati üyesi olduğunun tespiti ve tescili istemi
 
 ## İstanbul BAM 17. HD 2024/1350 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1089413800)
+
 Farklı bir bilirkişi tarafından sunulan 24/12/2019 tarihli raporda, kooperatife ait defterler üzerinde devam eden başka davaların olması sebebi ile yeniden inceleme yapılamadığı ve incelemenin dosya üzerindeki mevcut belgelere göre yapıldığı, ayrıca inceleme yapılması için başkaca bir bilgi ve belgeye de ihtiyaç duyulmadığı, davalının ödemek zorunda olduğu aidat miktarları genel kurul kararlarına göre yeniden incelenerek talep tarihi itibariyle her aidatın aylık % 1,5 üzerinden (her ne kadar genel kurul toplantılarında gecikme faizi aylık %5 olarak belirlenmiş ise de sözleşme faizi yasal faizin (Yıllık %9) iki katını geçemiyeceğinden genel kurulda kararlaştırılan aidatlara dava tarihine kadar olmak üzere yıllık %18, aylık %1,5 olarak hesaplanması gerektiğinden) hesaplama yapıldığında sonuç olarak 1. daire için ana para 50.220 TL, faiz 27.044 TL olmak üzere toplam 77.264 TL, 2. daire için ana para 44.720 TL, faiz 22.163 TL olmak üzere toplam 66.883 TL, davacının her iki daire için toplam ana para ve faiz alacağının 144.143 TL olduğu, davalı vekilinin mevcut bilirkişi raporuna ve davanın esasına ilişkin itirazlarının incelenmesinde ise davacı kooperatif ve müteahhidi ile taşeronu
 olan davalı arasında düzenlenen Kartal ...
 
@@ -77,6 +81,8 @@ yapmayacağı açık bir şekilde belirtilmiş olması şartlarının birlikte g
 ortaklığı sürekli devam eden bir ilişki olduğundan kooperatif ile ortağı arasındaki aidat ilişkilerinde zamanaşımı sürelerinin işlemeyeceği, bu bakımdan itirazın yerinde olmadığı, davalının sabit fiyatlı olarak kendisine 2 daire verileceğini iddia ettiğine göre kendisinin kooperatife nakdi ödeme yapmadığı anlaşıldığından eşit işlem ilkesi gereği yapılan itirazların da yerinde olmadığı, kooperatifin 26.03.2009 tarihli genel kurulunda alınan kararda, yüklenici firmaya nakit ve peşin ödemeli 99.900 TL'den birer daire verilmesi kararlaştırılmış olduğunun anlaşıldığı, kararın yüklenici firma ile ilgili olup davalı açısından geçerli bulunmadığı, davalının sabit fiyatlı ortak olabilmesi için bu konuda alınmış genel kurul kararının mevcut olması gerektiği, iddia edildiği gibi müteahhit firma ...
 
 ## İstanbul BAM 45. HD 2024/1279 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1077458300)
 
 Dava, kooperatif üyeliğinin tespiti ile kooperatife sahte olarak üye kaydedilen kişilerin üyeliklerinin iptali istemine ilişkindir.
 
@@ -94,6 +100,8 @@ H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davacılar vekilinin is
 
 ## İzmir BAM 11. HD 2024/1251 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1052583700)
+
 Yerel Mahkemece taraflarca gösterilen delillerin toplanıldığı, İzmir 6. Asliye Ticaret Mahkemesi'nin 06.07.2020 tarihli 2019/1180 Esas 2020/347 Karar sayılı zayi belgesi verilmesi hakkındaki ilam örneği ile davalı kooperatife ilişkin defter ve belgelerin dosyaya kazandırılmasından sonra dosyanın kooperatif nitelikli hesap bilirkişisine tevdii edilerek 31.03.2020 havale tarihli rapor ile işbu rapora vaki itirazlar sebebiyle alınan ek raporlar doğrultusunda davanın usulden reddine dair karar verilmiş olduğu görülmüştür.
 
 …
@@ -107,6 +115,8 @@ Davacılar vekilinin istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b
 
 ## İstanbul BAM 45. HD 2024/989 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1055266100)
+
 Anılan sebeplerle, Yüksek Mahkeme tarafından istisnai olarak cevaz verilen, kooperatif yönetim kurulu kararlarına aleyhine açılacak bir iptal davasının koşullarının somut olayda oluşmadığı kanaatine varılmıştır.Her ne kadar somut olayda iptal davasının koşulları oluşmamışsa da, kooperatif yönetim kurulu kararlarının butlan (kesin hükümsüzlükle) veya yoklukla malul olması durumunda hakim tarafından bu husus resen nazara alınır.Yönetim kararlarının kesin hükümsüzlüğü noktasında, Koop. K. Md. 98 atfı sonucunda, anonim şirketler hukukunda yönetim kurulu kararlarının butlanını düzenleyen TTK md.391 uygulama alanı bulur. Bu maddeye göre özellikle a) Eşit işlem ilkesine aykırı olan, b) Anonim şirketin temel yapısına uymayan veya sermayenin korunması ilkesini gözetmeyen, c) Pay sahiplerinin, özellikle vazgeçilmez nitelikteki haklarını ihlal eden veya bunların kullanılmalarını kısıtlayan ya da güçleştiren, d) Diğer organların devredilemez yetkilerine giren ve bu yetkilerin devrine ilişkin kararlar batıldır. Hükmün lafzındaki "özellikle" ifadesi butlan sebeplerle maddede sayılanlarla sınırlı olmadığını göstermektedir.
 Bu takdirde bir hukuki işlemin kesin hükümsüzlük hallerini düzenleyen genel hüküm niteliğindeki Türk Borçlar Kanunu'nun ("TBK") 27.maddesinde belirtilen esaslara aykırı yönetim kurulu kararları da butlanla batıl olacaktır.Butlan davasında temel alınacak ölçüt, öğretide "temel yapı kriteri" olarak adlandırılmaktadır. Anonim şirketler hukukunda "temel yapı", anonim ortaklığın taşıyıcı kolanlarını kuran kurallar olarak tanımlanmaktadır (Burak ADIGÜZEL/Özge DEMİRDELEN, age, s.238). Bu ilkenin kooperatifler hukukuna kıyasen uygulanması noktasında, kooperatifin temel yapısını kuran ilkeler belirlenmelidir:"Kooperatifin amacı, konusu, kooperatifin ne suretle temsil edileceği ve denetleneceği tescil ve ilan olunacak hususlardandır. Kooperatifler, “ortaklarının belirli ekonomik menfaatlerini ve özellikle meslek veya geçimlerine ait ihtiyaçlarını işgücü ve parasal katkılarıyla karşılıklı yardım, dayanışma ve kefalet suretiyle sağlayıp korumak amacıyla” kurulurlar.
 
@@ -118,6 +128,8 @@ Yine yukarıdaki değerlendirmeye paralel bir şekilde, 391.maddede bir butlan s
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davacı vekilinin istinaf başvurusunun 6100 sayılı Hukuk Muhakemeleri Kanunu'nun 353/1.b.l bendi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2024/895 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1024715900)
 
 İLK DERECE MAHKEMESİ KARARININ ÖZETİ :
 Mahkemece iddia, savunma, benimsenen bilirkişi raporu ve tüm dosya kapsamına göre; davacının kooperatif yönetim kurulunun 10.12.2018 tarih ve 5 sayılı kararı ile ortaklığa kabul edildiği, 02/02/2019 tarih ve 2019/10 sayılı kararında davacı ortağın istifasının kabulüne karar verildiği, davacının kooperatif ortaklığından ayrılma iradesini yazılı olarak göstermediğinden davalı kooperatifin tek yanlı olarak ortaklıktan istifasının kabul etmesinin geçerli olamayacağı, davacının 10.12.2018 tarihinde ortaklığa kabulüne karar verilmesine rağmen bu tarihten önce yapılan 28/04/2018 tarihli olağan genel kurul toplantısına katıldığı, hazirun cetvelini imzaladığı, oy kullandığı, 08/06/2019 tarihli genel kurul hazirun cetvelinde ismine rastlanmadığı, 04/10/2017 tarihinden 10.04.2018 tarihine kadar aidat ödemesi yaptığı, yapılan aidat ödemeleri toplamının 70.000,00-TL olduğunu, davacının kooperatif kayıtlarında ve Çevre ve Şehircilik Bakanlığının kooperatif uygulamasında halen kooperatif ortağı olarak yer aldığı, davacının ayrılma iradesini yazılı olarak göstermediğinden davalı kooperatifin tek yanlı olarak ortaklıktan istifasının kabul edilmesinin geçerli olamayacağı, belirtilerek; davacının
@@ -141,6 +153,8 @@ hukuk kuralları ile hukuki ilişkinin doğru nitelendirilmesine, hükmün daire
 Davalının istinaf başvurusunun Hukuk Muhakemeleri Kanunu'nun 353/1-b-1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İstanbul BAM 45. HD 2024/732 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029905100)
 
 Dava, genel kurul kararının iptali istemine ilişkindir.
 

@@ -54,6 +54,8 @@ AİHM Tazminat Komisyonunun 6384 sayılı Kanun uyarınca tazminata hükmedebile
 
 ## Danıştay 8. D. 2024/416 E., 2025/9899 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1203374600)
+
 İlk Derece Mahkemesi kararının özeti:... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; İstanbul ili, Üsküdar ilçesi, ...
 
 …
@@ -67,6 +69,8 @@ Ayrıca, orman vasfıyla tapuda Hazine adına tescil edilen ve daha sonra Hazine
 
 ## Danıştay 8. D. 2022/2626 E., 2025/8205 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1193670000)
+
 6292 sayılı Kanun'un 7. maddesine göre iade edilecek taşınmazların, Hazine adına orman sınırı dışına çıkarıldığı gerekçesiyle açılan davalar sonucunda tapuları iptal edilen ve 2/A veya 2/B niteliğinde Hazine adına tescil edilen taşınmazlar olduğu, orman vasfıyla tapuda Hazine adına tescil edilen ve daha sonra Hazine adına orman sınırları dışına çıkarılan taşınmazların, 6292 sayılı Kanun'un 7. maddesi uyarınca iade edilecek taşınmazlar kapsamında bulunmadığı açıktır.
 
 …
@@ -74,6 +78,8 @@ Ayrıca, orman vasfıyla tapuda Hazine adına tescil edilen ve daha sonra Hazine
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... tarih ve E:..., K:... sayılı kararının yukarıda belirtilen gerekçeyle ONANMASINA …
 
 ## Danıştay 8. D. 2022/1469 E., 2025/7929 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1191905600)
 
 6292 sayılı Orman Köylülerinin Kalkınmalarının Desteklenmesi ve Hazine Adına Orman Sınırları Dışına Çıkarılan Yerlerin Değerlendirilmesi ile Hazineye Ait Tarım Arazilerinin Satışı Hakkında Kanun'un "Hak sahibi, başvuru ve doğrudan satış" başlıklı 6. maddesinde;
 "(1) 2/B alanlarında bulunan taşınmazlar hakkında bu Kanunun yürürlüğe girdiği tarihten önce düzenlenen güncelleme listelerine veya kadastro tutanaklarına ya da kesinleşmiş mahkeme kararlarına göre oluşturulan tapu kütüklerinin beyanlar hanesine göre; bu taşınmazların 31/12/2011 tarihinden önce kullanıcısı ve/veya üzerindeki muhdesatın sahibi olarak gösterilen kişilerden bu taşınmazları satın almak için süresi içerisinde idareye başvuran ve idarece tespit edilen satış bedelini itiraz ve dava konusu etmeksizin kabul edenler bu Kanuna göre hak sahibi sayılır." düzenlemesi, "(2) 2/B alanlarında bulunan taşınmazlar hakkında bu Kanunun yürürlüğe girdiği tarihten sonra düzenlenecek güncelleme listelerine veya kadastro tutanaklarına ya da kesinleşmiş mahkeme kararlarına göre oluşturulacak tapu kütüklerinin beyanlar hanesine göre; bu taşınmazların 31/12/2011 tarihinden önce kullanıcısı ve/veya üzerindeki muhdesatın sahibi olarak gösterilecek kişilerden bu taşınmazları satın almak için süresi içerisinde idareye başvuran ve idarece tespit edilen satış bedelini itiraz ve dava konusu etmeksizin kabul edenler de hak sahibi sayılır." düzenlemesi, "(3) Hak sahiplerinden birinci fıkra kapsamında
@@ -86,6 +92,8 @@ Bu taşınmazların yerine istenilmesi hâlinde hak sahiplerine, hak sahibi oldu
 
 ## Danıştay 8. D. 2025/3047 E., 2025/6979 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1183040500)
+
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen ... tarih ve E:..., K:... sayılı kararda; davalı idare tarafından ... ve ... parsel sayılı taşınmazların tapu kaydının "orman" olduğu gerekçesiyle hükmen iptal edildiği, 2/B olduğu gerekçesi ile iptal edilmediği, bu nedenle taşınmazların 6292 sayılı Kanunun 7'nci maddesi kapsamında iade edilecek taşınmazlardan olmadığı ileri sürülmekte ise de, tapu kaydının iptali ile taşınmazların Hazine adına tescili istemiyle açılan davada ...
 
 …
@@ -97,6 +105,8 @@ Orman vasfıyla tapuda Hazine adına tescil edilen ve taşınmaz orman niteliği
 2\. ... Bölge İdare Mahkemesi ... İdari Dava Dairesinin ... gün ve E:..., K:... sayılı kararının BOZULMASINA …
 
 ## Danıştay 4. D. 2025/551 E., 2025/2379 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1161868300)
 
 18/7/2001 tarih ve 24466 sayılı Resmi Gazete'de yayımlanmış olan 4706 sayılı Hazineye Ait Taşınmaz Malların Değerlendirilmesi Ve Katma Değer Vergisi Kanununda Değişiklik Yapılması Hakkında Kanun, Hazineye ait taşınmazların daha kısa sürede ekonomiye kazandırılması amacıyla hazırlanmış olup, "Doğrudan satış" başlıklı 4. maddesine, 28/11/2017 tarihinde 7061 sayılı Kanunun 58. maddesi ile eklenen 12. fıkrasında; 26/4/2012 tarihi itibarıyla belediye ve mücavir alan sınırları içinde yer alan ve imar planı bulunmayan veya imar planında tarımsal amaca ayrılan Hazineye ait tarım arazilerini 30/3/2014 tarihi itibarıyla en az üç yıldan beri tarımsal amaçla kiralayan ve kira sözleşmesi halen devam eden kiracıları veya bu arazileri aynı süreyle tarımsal amaçla kullanan ve kullanımlarının halen devam ettiği belirlenen kullanıcıları ya da paydaşlarından; 31/12/2019 tarihine kadar bu arazileri doğrudan satın almak için başvuruda bulunan ve tespit ve tebliğ edilen bedeli itiraz ve dava konusu etmeksizin kabul edenler bu fıkraya göre hak sahibi sayılır.
 Tarımsal amaçlı yapılar ile esaslı unsuru tarımsal faaliyet olması koşuluyla üzerinde sürekli ikamet amacıyla konut bulunan tarım arazileri de bu fıkra kapsamında değerlendirilir. Satılan tarım arazilerinin satış tarihinden itibaren otuz yıl içerisinde 1/5000 veya 1/1000 ölçekli imar planında tarım dışı amaca ayrılması hâlinde, güncel satış bedeli ile satış tarihinden itibaren TÜFE (bir önceki yılın aynı ayına göre değişim) oranında artırılarak güncellenen bedel arasındaki fark, bu fıkradaki hükümlere göre en son kayıt malikinden tahsil edilir. (Ek cümleler: 4/7/2019-7181/16 md.) Bu süre içerisinde tarım arazilerinin üç yıl aralıksız olarak tarımsal amaçla kullanılmaması hâlinde, satış işlemi iptal edilir, taşınmaz resen Hazine adına tescil edilir ve ödenen bedel faizsiz olarak kayıt malikine iade edilir. Bu hususlarda tapu kütüğüne gerekli belirtme yapılır.
@@ -112,6 +122,8 @@ Davanın yukarıda özetlenen gerekçeyle reddine ilişkin Danıştay Onuncu Dai
 
 ## Danıştay 4. D. 2024/1443 E., 2024/5008 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1105991300)
+
 İlk Derece Mahkemesi kararının özeti: Danıştay bozma kararı üzerine İdare Mahkemesince verilen kararda;
 6292 sayılı Kanunun 11. maddesinin 6. fıkrasına dayanılarak, 6292 sayılı Kanunun 2/B maddesi uyarınca satın alınan taşınmazlar için,, satın alma başvurusunda bulunulduğu tarih itibariyle son beş yıl için tahakkuk ettirilen ecrimisilin terkin edileceğinin sabit olduğu, dava konusu parsellerin, bu parsellerde hak sahibi olan ... ve ...'in muvafakatiyle akdi halefleri ... ve ... adına satışın yapıldığı, ... tarafından 21/05/2012, ... tarafından ise 17/05/2012 tarihli dilekçe dava konusu taşınmazın 6292 sayılı Kanun kapsamında satışı için idareye başvuru yapıldığı, davacıların satın alma tarihinden geriye doğru son beş yıllık dönemde işgal bulunması halinde bu kısım için ecrimisil ihbarnamesi düzenlenemeyeceği, ... ada, ... parsel sayılı taşınmazın davacı ... tarafından satın alındığı, ... ada ... parsel sayılı taşınmazın 6292 sayılı Kanun kapsamında satışı için ise ... tarafından 21/05/2012, ... tarafından 17/05/2012 tarihli dilekçe ile kuruma başvurulduğu, dava konusu işlemde ecrmisil istenen dönemin 05/12/2007-28/09/2009 tarihleri arasında olduğu, dolayısıyla yukarıda anılan düzenlemelere göre ecrimisilin terkin edilmesi gereken süre aralığında kaldığından tesis edilen işlemde
 hukuka uyarlık bulunmadığı sonucuna varılmıştır.
@@ -125,6 +137,8 @@ hukuka uyarlık bulunmadığı sonucuna varılmıştır.
 Mahkeme kararının, davacılardan ... ve...'e ilişkin kısmının BOZULMASINA …
 
 ## Danıştay 6. D. 2023/8751 E., 2024/3744 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1085926900)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -140,6 +154,8 @@ Davanın yukarıda özetlenen gerekçeyle ehliyet yönünden reddine ilişkin Ma
 
 ## Danıştay İdare Dava Daireleri Kurulu 2023/1121 E., 2024/355 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1061996100)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -152,6 +168,8 @@ Dava konusu işlemin yukarıda özetlenen gerekçeyle iptaline ilişkin İdare M
 
 ## Danıştay 8. D. 2020/7515 E., 2024/148 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053455700)
+
 DANIŞTAY TETKİK HÂKİMİ …'NUN DÜŞÜNCESİ : 6292 sayılı Kanun'un 6/12 maddesinde kamu hizmetlerine ayrılan veya bu amaçla kullanılan taşınmazların satılamayacağı düzenlenmiştir. Dava konusu taşınmazın bir kısmının yol, bir kısmının park ve bir kısmının da eğitim alanı olarak kullanıldığı görüldüğünden, kamu hizmetinde kullanılan söz konusu yerlerin satılmasına yönelik tesis edilen dava konusu işlemin 6292 sayılı Kanun'un 6/12 maddesine aykırılık teşkil ettiği gerekçesiyle iptaline karar verilmesi gerekirken aksi yönde verilen kararın bozulması gerektiği düşünülmektedir.
 
 …
@@ -159,6 +177,8 @@ DANIŞTAY TETKİK HÂKİMİ …'NUN DÜŞÜNCESİ : 6292 sayılı Kanun'un 6/12 
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının yukarıda yer alan açıklama ile ONANMASINA …
 
 ## Danıştay 8. D. 2020/1604 E., 2023/6292 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1068580500)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -171,6 +191,8 @@ Bu bakımdan, 6292 sayılı Kanun kapsamında satın alma isteminin reddine ili�
 … Bölge İdare Mahkemesi ... İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının ONANMASINA …
 
 ## Danıştay 8. D. 2020/541 E., 2023/5421 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1022529200)
 
 İlk Derece Mahkemesi kararının özeti: ...
 
@@ -185,6 +207,8 @@ Mahallesi … ada … parsel sayılı taşınmazın Mahkeme kararıyla orman vas
 
 ## Danıştay 8. D. 2021/56 E., 2023/3913 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016460300)
+
 Orman Genel Müdürlüğünce taşınmazın ilk orman tahdidinin 20.05.1943 tarihinde ilan edilerek kesinleştiği ve durumun tescil edildiği, Orman Kadastro Komisyonuna bağlı 1 nolu Ekip Başkanlığınca 1975 yılında eski tahdidin aplikasyonu ve 4785 sayılı Kanun gereğince devletleşen ormanların kadastrosu ile bu ormanlarda Orman Kanunu'nun 1744 sayılı Kanunla değişik 2. madde uygulama çalışmaları yapılarak 26.12.1980 tarihinde ilan edilen sonucu göre dava konusu parselin orman sınırları içinde kaldığı, 44 nolu Orman Kadastro Komisyonunca 1984 yılında Orman Kanununun 2896 sayılı Kanunla değişik 2/B uygulama çalışmaları yapıldığı, bu çalışma sonucunun 22.05.1985 tarihinde ilan edildiği bu çalışma neticesinde de dava konusu taşınmazın orman sınırları içinde kaldığı, 59 nolu Orman Kadastro Komisyonunca 1988 yılında Orman Kanunu'nun 3302 sayılı Kanunla değişik 2/B uygulama çalışmalarında dava konusu taşınmazın orman sınırları dışına çıkarıldığı, bu çalışmanın 10.04.1989 tarihinde ilan edildiği, dava konusu parsel 2/B uygulama alanında olduğu ancak Orman idaresince eylemli orman olduğu gerekçesiyle Orman İşletme Müdürlüğünün talebi ile "orman" olarak kullanılmak üzere idarelerine tahsis edildiği,
 tapu sicilinde de Maliye Hazinesi adına "orman" vasfı ile tescil edildiği, 2016 yılı askı ilanına çıkan 6292 sayılı Kanun çalışmasında dava konusu taşınmazın Çatalmeşe Devlet ormanı sınırları içinde kaldığı anlaşılmaktadır.
 
@@ -193,6 +217,8 @@ tapu sicilinde de Maliye Hazinesi adına "orman" vasfı ile tescil edildiği, 20
 Açıklanan nedenlerle; … İdare Mahkemesinin temyize konu kararının bozulmasına …
 
 ## Danıştay 6. D. 2021/303 E., 2023/3848 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/991509700)
 
 İlk Derece Mahkemesi kararının özeti : ... İdare Mahkemesince verilen … tarih ve E:…, K:
 
@@ -214,6 +240,8 @@ Yukarıda özetlenen gerekçeyle davanın ehliyet yönünden reddine ilişkin Ma
 
 ## Danıştay 8. D. 2022/6574 E., 2023/1496 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/976574000)
+
 İlk Derece Mahkemesi kararının özeti: ...
 
 …
@@ -226,6 +254,8 @@ Bu nedenle, 6292 sayılı Kanun'un 6/12. maddesi uyarınca hak sahiplerine satı
 
 ## Danıştay 8. D. 2022/33 E., 2022/6512 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/867421800)
+
 Dava dosyasının incelenmesinden, davacının; İstanbul ili, Silivri ilçesi, ... köyü, ... mevkiinde bulunan 23.000 dönüm alanlı arazinin eski maliki ...'nun varisi olduğu, bahsi geçen yerde bulunan dört ev ve üç samanlık cinsi, dört tarafı çiftlik tarlalarıyla çevrili 23.000 dönümlük çiftlik arazisinin İtalyan vatandaşı ... adına kayıtlı iken, ... tarih Cilt:... sayfa:... sıra:... tapu kaydıyla eşit hisselerle ... ve ...'na satıldığı, Çatalca Orman İşletme Müdürlüğü'nün ... tarih ve ... sayılı Kaymakamlık havaleli yazısında; söz konusu arazinin devlete ait ormanlardan olduğunun belirtilmesi üzerine, ... tarih ve cilt: tev ... sayfa: ..., sıra:... tapu kaydıyla tamamı Hazine adına tescil edildiği, söz konusu tescil işlemine karşı, tescil işleminden önceki maliklerden olan ... tarafından tapu iptali ve tashihan tescil davası açılmış olup, ... Asliye Hukuk Mahkemesi'nin ... tarihli E:.... sayılı kararıyla; 2275 hektar miktarında orman olarak maliye Hazinesi adına kayıtlı olan taşınmazın, 1130 hektar 6575 m² miktarındaki kısmının kültür arazisi olduğu, 1142 hektar 6575 m²'lik kısmının ise orman arazisi olduğu tespitinin yapıldığı, ...
 Asliye Hukuk Mahkemesi'nin bahsi geçen tespiti üzerine, taşınmazın kültür arazisi olarak belirlenen kısmı ... tarih cilt:... sayfa:..., sıra:... sayılı tapu kaydıyla ... adına tapuya geçirildiği, Silivri Asliye Hukuk Mahkemesinin yukarıda anılan kararının temyizi üzerine, Yargıtay Hukuk Genel Kurulunca ... esas ve ... sayılı kararıyla kültür arazisi olan alanın tamamının değil 1/2 hissesinin ...'na ait olduğu tespiti yapılmış olup, söz konusu tespit üzerine, taşınmazın kültür arazisi olan kısmının 1/2 payı ... tarih cilt:..., sayfa:... sıra:... sayılı tapu kaydıyla Hazine adına tescil edildiği, sonuç olarak, evveliyatında ... ve ... adına kayıtlı arazinin 11.489,830 m²'lik kısmı orman olduğu gerekçesiyle Hazine adına tescil edildiği, davacı tarafından, 10/12/2013 kayıt tarihli dilekçeyle İstanbul Defterdarlığı Milli Emlak Müdürlüğüne başvurularak; söz konusu arazinin orman olduğu sebebiyle tapuları iptal edilen (11.489,830 m²'lik) kısımları ile ilgili olarak, (i) halen orman ise 5658 sayılı Kanun gereği iade edilmesi ve/veya (ii.) orman rejimi dışına çıkartılan yerlerden ise 6292 sayılı Kanun'un 7/1-a maddesi kapsamında işlem yapılması, (iii.) şayet orman rejimi dışına
 çıkartılmakla birlikte, fiilen orman niteliğinde olan, ağaçlandırılması gereken, kamu hizmetlerine ayrılan veya bu amaçla kullanılan, özel kanunlar gereğince değerlendirilmesi gereken yerlerden ise 6292 sayılı Kanun'un 7/4. maddesi kapsamında rayiç bedelinin ödenmesi veya rayiç bedele muadil başka bir taşınmaz verilmesi"nin talep edildiği, anılan başvuru; Avrupa Yakası Milli Emlak Dairesi Başkanlığının ... tarih ve ... sayılı işlemiyle; Mahkemelerce iptal edilip, 2/B niteliğinde Hazine adına tescil edilen bir tapu bulunmadığından 6262 sayılı Kanun'un 7. maddesi kapsamında yapılacak bir işlem bulunmadığından bahisle reddedilmiş ve davacının, söz konusu yerin 5658 sayılı Kanun gereği iade edilmesi veya 6292 sayılı Kanun'un 7/4. maddesi kapsamında rayiç bedel ödenmesi veya rayiç bedele muadil başka bir taşınmaz verilmesi, yolundaki talepleri hakkında ise herhangi bir değerlendirmenin yapılmadığı, bunun üzerine bakılmakta olan davanın açıldığı anlaşılmaktadır.
@@ -235,6 +265,8 @@ Asliye Hukuk Mahkemesi'nin bahsi geçen tespiti üzerine, taşınmazın kültür
 Açıklanan nedenlerle, ... İdare Mahkemesinin ... tarihli E:..., K:... sayılı kararının temyize konu iptale dair kısmının bozulmasına …
 
 ## Danıştay 8. D. 2021/3299 E., 2022/1293 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/747906200)
 
 İlk Derece Mahkemesi kararının özeti: ... İdare Mahkemesince verilen … günlü ve E:…, K:
 
@@ -250,6 +282,8 @@ Yapı Kooperatifi adına yapılan tescilin yolsuz tescil niteliğinde olduğu ge
 … Bölge İdare Mahkemesi …. İdari Dava Dairesinin … tarih ve E:…, K:… sayılı kararının yukarıda yer alan açıklama ile ONANMASINA …
 
 ## Danıştay 6. D. 2020/1448 E., 2021/11290 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/717463100)
 
 Bakılan davada, davacının, dava konusu imar planlarında taşınmazının park alanı olarak ayrılan kısmının 6292 sayılı Kanun uyarınca hak sahiplerine doğrudan satılması söz konusu olduğundan anılan bu kısmın da konut alanı olarak ayrılması gerektiği nedeniyle itiraz ettiği, itirazının reddi üzerine aynı nedenlerle bu davayı açtığı görülmektedir.
 

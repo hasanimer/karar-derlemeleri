@@ -21,6 +21,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## İstanbul BAM 45. HD 2020/246 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/614373100)
+
 Dava, bankanın Fon'a devredilmesine bağlı olarak yöneticilerin karar ve işlemlerinden dolayı bankanın uğramış olduğu zararın tazmini, olmadığı takdirde 4389 sayılı yasanın 17/2 fıkrası gereğince şahsi iflası istemine ilişkindir.
 
 …
@@ -40,6 +42,8 @@ Kanuna aykırılıktan söz edilebilmesi için dava dışı firmalara kullandır
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın istinaf başvurusunun Kabulü İle İstanbul 1. Asliye Ticaret Mahkemesinin 2003/800 E. 2019/144 K. 21/02/2019 tarihli kararının HMK'nun 353/1.a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 17. HD 2020/230 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/571982100)
 
 Dava, İİK 285 vd maddelerinde düzenlenen konkordato talebidir.
 
@@ -69,6 +73,8 @@ Asıl borçlu davalı şirket yönünden; 2004 sayılı İİK'nın 45. maddesi u
 Diğer borçlu-müteselsil kefil ... yönünden; İİK.'nın 45.maddesi asıl borçlular ile ilgili olarak düzenlenmiş olup, alacağı rehinle temin edilen bir kimsenin, "rehni veren" hakkında doğrudan doğruya genel haciz yolu ile takibe geçilmesini önlemekte ve rehinle temin edilmiş bir alacağın borçlusu iflasa tabi şahıslardan olsa bile, alacaklının yalnız rehnin paraya çevrilmesi yoluyla takip yapabileceğine ilişkindir 24/10/2017 tarihli ipotek akit tablosu incelendiğinde rehnin borçlu kefilin kefalet borcu kapsamında, kefaletinin teminatı olarak verilmemesi nedeniyle, alacaklı bankanın kefil hakkında doğrudan takip yapmasında İİK'nın 45.maddesine aykırı bir yön bulunmadığı, dolayısıyla mahkeme kararının yerinde olmadığı anlaşılmakla, istinaf başvurusunun müteselsil kefil ... yönünden kabulü ile, mahkeme kararının kaldırılarak, dosyadaki bilgi ve belgeler nazara alınarak, ihtiyati haciz isteminin ... yönünden kabulüne karar vermek gerekmiş, aşağıdaki şekilde hüküm kurulmuştur.
 
 ## İstanbul BAM 13. HD 2018/1007 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/445744600)
 
 Davacı...vekili; müvekkili ile davalı...şirket arasında akdedilen Genel Nakdi ve Gayrinakdi Kredi Sözleşmesinin diğer davalılar tarafından müşterek borçlu müteselsil kefil sıfatıyla imzalandığını, borcun ödenmemesi üzerine hesap kat edilerek başlatılan icra takibinin davalıların haksız itirazları ile durduğunu, davalı...tarafça sözü edilen ödemenin farklı bir kredi borcuna ilişkin olduğunu ileri sürerek itirazların iptali ile takibin devamına, %20’ den az olmamak üzere icra inkar tazminatına karar verilmesini talep ve dava etmiştir.
 

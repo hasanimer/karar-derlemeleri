@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 23. HD 2011/2151 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/560227600)
+
 Davacı,davalı kooperatifin üyesi olduğunu, 26.06.2010 tarihli genel kurulun usulüne uygun çağrı yapılmadan toplandığını, hazirun cetvelindeki imzalar ile davet mektuplarının tebliğine ilişkin belgedeki imzaların altı tanesinin birbirini tutmadığını, şerefiye farklarının tespiti ve yapılan kur'a çekiminin anasözleşmeye ve mevzuata aykırı olduğunu, zira bir önceki genel kurulda kur'a çekiminin anasözleşmenin 61. maddesindeki hususların sağlanamadığı gerekçesiyle ertelendiğini, aynı eksiklikler devam ettiği halde bu genel kurulda kur'a çekimi yapıldığını, küçük dairelerin aidatları ile büyük dairelerin aidatları belirlenirken herhangi bir maliyet çalışması yapılmadığını, garajların kur'a çekimine uygun olarak paylaştırılmadığını ileri sürerek, davalı kooperatifin 26.06.2010 tarihli genel kurulunda alınan kararların iptaline karar verilmesini talep ve dava etmiştir.
 
 Davalı vekili, kooperatif ortaklarının genel kurula usulüne uygun olarak davet edildiklerini, binadaki dairelerin 17.05.2008 tarihli genel kurul toplantısında oybirliğiyle büyük daireler ve küçük daireler şeklinde gruplandırıldıklarını, iptali istenen genel kurulda kabul edilen şerefiye hesabının genel kuruldan önce ortaklara tebliğ edildiğini, davacının 15 gün içinde şerefiye hesabına itiraz hakkını kullanmadığını, aradan bir yıldan fazla bir zaman geçtikten sonra şerefiye hesabı raporuna itiraz etmesinin dürüstlük ve iyiniyet kuralları ile bağdaşmadığını savunarak, davanın reddini istemiştir.
@@ -38,6 +40,8 @@ SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin 
 
 ## Yargıtay 23. HD 2011/1897 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/559327200)
+
 Davacı vekili, davalı kooperatifin 30.07.2009 tarihli genel kurul toplantısında kooperatif üyelerinin %7.50 hisse alarak hisselerini %12.50 çıkarmalarına ve bu hisse alımından sonra üyelerin çıkarılan maliyet doğrultusunda ödeme yapılmasına karar verildiğini , kararın noter kanalıyla davacıya 08.09.2008 tarihinde tebliğ olunduğunu ileri sürerek kanuna, anasözleşmeye hakkaniyet ve dürürstlük kurallarına aykırı genel kurul kararının iptalini istemiştir. Davacı vekili 23.09.2010 tarihli ıslah dilekçesinde iptali istenen kararın emredici nitelikte olan Kooperatifler Kanunu'nun 19. maddesindeki payın bölünmezliği ilkesine aykırı olduğunu, bu nedenle mutlak butlanla batıl olacağından genel kurula katılmaya, muhalefet şerhi koymaya gerek olmadan iptal davası açılabileceğini belirterek davasını ıslah etmiştir.
 
 Davalı kooperatif temsilcileri, davacının genel kurul toplantısına mektupla davet edildiğini, ancak toplantıya katılmadığını, davacının üyelik vecibelerini yerine getirmediği gibi adres değişikliklerini de kooperatife bildirmediğini, bir ay içinde dava açılmadığını bilirterek davanın reddini savunmuşlardır.
@@ -51,6 +55,8 @@ Davaya konu, kooperatif genel kurul toplantısı 30.07.2009 tarihinde yapılmı�
 SONUÇ: Yukarıdaki açıklanan nedenlerle davacı vekilinin temyiz itirazlarının reddi ile sonucu itibariyle doğru olan kararın değişik gerekçe ile ONANMASINA …
 
 ## Yargıtay 23. HD 2011/926 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/561596300)
 
 Davacı vekili, müvekkilinin, davalı kooperatifin üyesi olduğunu, 05.04.2008 tarihli genel kurul toplantısının 11. maddesinde eksik işler için aidat alınması kararı alındığını, yaptığı ödemelerden ötürü müvekkilinin kooperatife borcunun bulunmadığını, genel kurul kararının yasaya, iyi niyet kurallarına ve anasözleşmeye aykırı olduğunu ileri sürerek, genel kurul kararının iptaline, müvekkilinin borçlu olmadığının tespitine karar verilmesini talep etmiştir.
 
@@ -72,6 +78,8 @@ SONUÇ: Yukarıda açıklanan nedenle taraf vekillerinin temyiz itirazlarının 
 
 ## Yargıtay 11. HD 2011/729 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1009643800)
+
 Davacılar vekili, müvekkillerinin ortağı bulunduğu davalı kooperatifin 25.07.2003 tarihli genel kurul toplantısında yönetim ve denetim kurulu üyelerinin ibrası için iki olumlu iki olumsuz oy kullanıldığını ve ibra edilmediklerini, ardından üç ortağın toplantıyı terk etmesi nedeniyle toplantının yapılamadığını ve 29.08.2003 tarihine bırakıldığını, bu tarihte kaldığı yerden devam eden toplantının 5 ve 6. maddelerinde fahiş aidat ve huzur hakkı meblağlarının belirlendiğini, 7. maddesinde ise anasözleşmenin 36. maddesine aykırı olarak ibra olunmayan ...ve ...'ın yönetim kurulu üyeliğine seçildiğini ileri sürerek, 29.08.2003 tarihli genel kurul toplantısında alınan bu kararların iptalini talep ve dava etmiştir.
 
 Davalı vekili, 29.08.2003 tarihli genel kurul toplantısında bilanço, tahmini bütçe ve faaliyet raporlarının kabul edildiğini, anasözleşmenin 36/1. maddesi uyarınca bunun ibra anlamına geldiğini, bu genel kurul toplantısının 25.07.2003 tarihli toplantının devamı niteliğinde olmayıp ayrı bir toplantı olduğunu, ibra edilmeme yönünde bir kararın da alınmadığını, iddiaların yersiz olduğunu savunarak, davanın reddini istemiştir.
@@ -85,6 +93,8 @@ Davalı vekili, 29.08.2003 tarihli genel kurul toplantısında bilanço, tahmini
 SONUÇ: Yukarıda (1) no’lu bentte açıklanan nedenlerle kararın BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/12365 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1046350700)
 
 Davacılar vekili, müvekkillerinin mahkeme kararı ile davalı kooperatife ortak olduklarının tespitine karar verildiğini, müvekkillerinin devralmış oldukları kooperatif ortaklığı için uğraştıkları sırada davalı kooperatifin hiçbir gerekçe göstermeden tasfiye kararı almış olduğunu, bu kararın kooperatifi ve ortakları zarara uğrattığını, tasfiye kararının ortakların menfaatlerine aykırı bulunduğunu, bu nedenle yasaya aykırı olduğunu ileri sürerek, davalı kooperatif tarafından alınan tasfiye kararının iptalini talep ve dava etmiştir.
 
@@ -100,6 +110,8 @@ Genel kurulda alınan kararların geçersizliğini gerektirecek bir durumun varl
 SONUÇ: Yukarıda (1) numaralı bentte açıklanan nedenlerle davalı vekilinin diğer temyiz itirazlarının reddine; (2) numaralı bentte açıklanan nedenlerle davalı vekilinin temyiz itirazlarının kabulü ile kararın davalı yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/4881 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1018759800)
 
 Davacı vekili, müvekkillerinin davalı şirketin kurucu intifa senetlerine ve ayrıca A grubu hamilinine, B grubu hamiline ve nama yazılı hisse senetlerine sahip ortaklarından olduğunu, 09.10.2001 tarihine kadar yapılan sermaye artışlarına müvekkillerinin iştirak ettiğini, davalının sermaye artışları dikkate alınarak çıkarılmış hisse senetlerini veya ilmühaberlerini teslim etmediğini, esas sözleşmenin 36.
 
@@ -118,6 +130,8 @@ Mahkemece, dosya kapsamına ve benimsenen bilirkişi raporuna göre, dava sıras
 SONUÇ: Yukarıda (1) nolu bentte açıklanan nedenlerle, davacılar vekilinin sair temyiz itirazlarının REDDİNE, (2) nolu bentte açıklanan nedenlerle, diğer temyiz itirazlarının kabulü ile kararın davacılar yararına BOZULMASINA …
 
 ## Yargıtay 11. HD 2010/4453 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017398600)
 
 Davacı, ortağı bulunduğu davalı kooperatifin inşaat işlerinin davı dışı S.S.Köksal Yapı Kooperatifi’ne verildiğini, bir süre sonra sözleşmenin feshedildiğini ve davalı ile anılan yüklenici arasındaki davaların halen devam ettiğini, davalı kooperatifçe ihaleye gidilmeden yine dava dışı Yıldırımcan Ltd.Şti. ile çok daha aleyhe şartlar içeren yeni bir sözleşme imzalandığını, dava konusu 18.08.2007 tarihli olağanüstü genel kurul toplantısının 4. gündem maddesi ile davalı kooperatifçe S.S.Köksal Yapı Kooperatifi aleyhine açılmış ve açılacak tüm davalardan kazanılmış ve kazanılacak bedellerin Yıldırımcan Ltd.Şti.’ne devrine karar verilerek hukuka ve yasaya aykırı davranıldığını ileri sürerek, alınan kararın iptalini talep ve dava etmiştir.
 
@@ -203,6 +217,8 @@ B- Kooperatifler Kanunu'nun 53/3. Fıkrasında; "Birden fazla bozma davası aç�
 …
 
 ## İstanbul BAM 17. HD 2026/351 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1198468700)
 
 Davalı vekili cevap dilekçesinde özetle;
 20 Mart 2019 tarihinde gerçekleşen olağan genel kurulda toplam 11 madde ile belirlenen gündemin yasaya uygun olarak toplantı öncesinde taahhütlü posta yolu ile tüm üyelere gönderildiğini, yapılan Olağan Genel Kurula 588 adet üyeden 151 adet üyenin asaleten, 107 adet üyenin de vekaleten katıldığını, toplam genel kurula katılan üye sayısı 258 olmakla yasanın aradığı toplantı yeter sayısına ulaşılarak genel kurulun gerçekleştirildiğini, 1163 Sayılı Kooperatifler Kanunun 53. maddesine göre genel kurul kararının iptali istemi ile dava açılmasının ilk şartının toplantıda alınan karara muhalefetin tutanağa geçirilmesi olduğunu, gündemde yer alan 8. maddeye muhalif olduğunu Divan Başkanlığına hitaben yazılı dilekçesi ile bildiren davacı ...'ın toplantı sonunda genel kurulu izlemekle görevli hükümet komiserleri nezdinde yüksek sesle çağrılıp telefonla aranmasına rağmen toplantı mahallinde olmadığı tespit edildiğinden toplantı tutanağında muhalefet şerhinin bulunmadığını, bu durumda davacı ... yönünden davanın reddi gerektiğini, 20.03.2019 tarihli genel kurulda kabul edilen 8. maddenin tamamen aynı sözleşmenin, aynı konunun müzakere edilmesi olduğunu, aynı hususu bizzat kendilerinin

@@ -22,6 +22,8 @@ uyari: "Derleyenin seçtiği alıntılardır; kararın tamamı değildir. Künye
 
 ## Yargıtay 8. HD 2025/172 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1120346100)
+
 Davacı, dava konusu taşınmazın muris ...’nın kullanımında iken ölümü ile mirasçılarına intikal ettiğini öne sürerek davalılar adına yapılan hatalı tespitin iptali ile taşınmazın ... mirasçıları adına tespit edilmesini talep etmiştir.
 
 …
@@ -34,6 +36,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2025/68 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1130172200)
+
 Bölge Adliye Mahkemesince, davanın tapusuz taşınmaz tescili davası olması nedeniyle, yasal hasım olan Hazine, Belediye, Büyükşehir Belediyesi ve Orman İdaresine yönelik görülmesinin gerekli ve yeterli olduğu, mahkemece taşınmazın eski malikleri olan ..., ..., ... ve ...'nın davaya dahil ettirilmesinin usulüne uygun olmadığı, bununla beraber söz konusu kişilerin davaya dahil edilmesinde davacının herhangi bir kusurunun bulunmadığı ve belirtilen dahili davalı şahıslar aleyhine hüküm kurulmadığı anlaşıldığından, kendilerine husumet düşmeyen dahili davalı şahıslara yönelik davanın görülmesinin sonuç itibarıyla esasa etkili görülmediği ve söz konusu usul hatasının Dairece dikkate alınmadığı belirtilmiş, taşınmazda zilyetlik süresinin önceki kullanıcılarıyla birlikte eklemeli olarak yasada belirtilen 20 yılı aştığı, taşınmazın zilyetlikle iktisap edilebilir yerlerden olduğu, bu itibarla davacı yararına 4721 sayılı Kanun'un 713/1 ve Kadastro Kanunu'nun 14 ve 17 inci maddelerinde belirtilen olağanüstü zamanaşımıyla mülkiyeti kazanım koşullarının oluştuğu gerekçesiyle, istinaf başvurularının ayrı ayrı esastan reddine karar verilmiştir.
 
 …
@@ -41,6 +45,8 @@ Bölge Adliye Mahkemesince, davanın tapusuz taşınmaz tescili davası olması 
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2024/7794 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1140088300)
 
 İlk Derece Mahkemesince bozma ilamına uyularak yeniden yapılan yargılama sonucunda; davanın reddine karar verilmiştir.
 
@@ -58,6 +64,8 @@ Hükmüne uyulan Dairenin 21.12.2021 tarihli ve 2021/9356 Esas - 2021/12694 Kara
 
 ## Yargıtay 8. HD 2024/7006 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1132644800)
+
 İlk Derece Mahkemesince bozmaya uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
 …
@@ -73,6 +81,8 @@ Somut olaya gelince; mahkemece taşınmazın bulunduğu köy tüzel kişiliğini
 S O N U Ç : Yukarıda açıklanan nedenlerle, davalı Hazine vekili ve davalı ... İdaresi vekilinin temyiz itirazları yerinde görüldüğünden kabulü ile hükmün 6100 sayılı HMK'nin Geçici 3 üncü maddesi yollaması ile 1086 sayılı HUMK'un 428 inci maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 8. HD 2024/6773 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1111320400)
 
 Davacı temsilcisi; Erzincan ili Tercan ilçesi Yaylım köyü sınırları içerisinde bulunan 104 ada 71 parsel sayılı taşınmazın kadastro çalışmaları sırasında davalı adına yazıldığını, yapılan tespitin hatalı olduğunu, bu taşınmazın 3402 sayılı kanunun 16. maddesinin "B" bendinde sayılan orta malı taşınmazlardan olduğunu, anılan fıkra gereğince bu taşınmaz malların özel kanunlarında yazılı hükümler saklı kalmak kaydıyla özel mülkiyete konu teşkil edemeyeceğini beyanla yapılan tespitin iptali ile taşınmazın Hazine adına tapuya kayıt ve tesciline karar verilmesini istemiştir.
 
@@ -93,6 +103,8 @@ SONUÇ: Yukarıda açıklanan nedenlerle İlk Derece Mahkemesi kararının ONANM
 
 ## Yargıtay 8. HD 2024/2864 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1045793700)
+
 Davacı vekili dava dilekçesinde; müvekkili ...'un ... ilçesi ... Yeni Mahallesinde bulunan 498 nolu parseli yirmi yıla aşkın süredir kullandığını, müvekkilinin yirmi yılı aşkın süredir zilyetliğinin bulunduğunu, ancak bölgede yapılan kadastro tespiti çalışmalarında müvekkilinin zilyetliğinde bulunan dava konusu taşınmazın her nasılsa tespit dışı bırakıldığını, müvekkilinin zilyetliğinde olan taşınmazlarda üçüncü şahısların ve Hazinenin hakkı olmadığını, bu nedenle 4721 sayılı Türk Medeni Kanunu'nun 713 üncü maddesi uyarınca müvekkilleri adına tapuya kayıt ve tescilini istemiştir.
 
 …
@@ -104,6 +116,8 @@ değişik Ek-1 maddesi gereğince tapulama dışı bırakılan dava konusu taş�
 Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2024/1347 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1029725500)
 
 İlk Derece Mahkemesi kararının, davalı ... İdaresi vekili tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, istinaf başvurusunun esastan reddine karar verilmiştir.
 
@@ -123,6 +137,8 @@ Davalı ... İdaresi vekilinin yerinde görülmeyen temyiz itirazlarının reddi
 
 ## Yargıtay 8. HD 2024/1101 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1040773900)
+
 Davacı dava dilekçesinde; dava konusu Sivas ili Hafik ilçesi ... Köyünde bulunan 146 ada 2 parsel sayılı taşınmazın kadastro tespiti sırasında hatalı olarak orman vasfı ile Hazine adına tespit edildiğini, dava konusu taşınmazın kadimden beri malik sıfatıyla ataları ve sonrasında kendisi tarafından zilyet sıfatıyla kullanıldığını ileri sürerek ırsen intikal, paylaşım ve kazandırıcı zamanaşımı zilyetliğine dayanarak çekişme konusu 146 ada 2 sayılı orman parselinin bir bölümünün tapu kaydının iptal edilip adına tapuya tescil edilmesini istemiştir.
 
 Davalı ... İdaresi vekili cevap dilekçesinde, dava konusu taşınmazın niteliği gereği özel mülkiyete konu olmasının ve zilliyetlikle kazanılmasının mümkün olmadığını belirterek davanın reddini savunmuştur.
@@ -137,6 +153,8 @@ davacı adına tapuya tesciline karar verilmiş, bu kez davalı ... İdaresi vek
 SONUÇ : Yukarıda açıklanan sebeplerle; temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inci maddesi uyarınca ONANMASINA …
 
 ## Yargıtay 8. HD 2024/473 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1053303000)
 
 İlk Derece Mahkemesince, bozma ilamına uyularak yapılan yargılama sonunda; davacı ... İdaresi ve davacı Hazinenin davalarının kabulüne, davacı ... ve asli müdahil ...'nin davalarının ise reddine karar verilmiştir.
 
@@ -160,6 +178,8 @@ Davacı ... İdaresi vekili, asli müdahil ... ve dahili davacı Tarım ve Orman
 
 ## Yargıtay 8. HD 2024/362 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017290000)
+
 Davacı ... İdaresi vekili, dava dilekçesi ekinde koordinatları belirtilen 830,25 m2 yüzölçümündeki taşınmazın kesinleşen orman sınırları içinde kaldığını, eylemli olarak da orman niteliğinde olduğunu ileri sürerek Hazine adına orman vasfı ile tapuya tescil edilmesini talep etmiş, 04.10.2018 tarihli ıslah dilekçesi ile fen bilirkişi tarafından düzenlenen 25.06.2018 havale tarihli krokili raporda (A) harfi ile gösterilen 1.247,98 m2 yüzölçümlü taşınmazın orman niteliği ile Hazine adına tapuya tesciline karar verilmesini istemiştir.
 
 İlk Derece Mahkemesince, taşınmaz üzerinde fiilen 30-50 yaşlarında karaçam ağaçlarının mevcut olduğu, 101 ada 375 parsel ... orman parseline bitişik olduğu, bu hali ile orman ile bütünlük arz ettiği gerekçesi ile, davanın kabulüne, 107 ada 1 parsel ... taşınmazın fen bilirkişi tarafından düzenlenen 25.06.2018 havale tarihli krokili raporda (A) ile işaretlenen 1.247,98 m2 yüzölçümlü kesiminin 107 adanın son parsel numarası verilerek orman niteliği ile Hazine adına tapuya tesciline karar verilmiş, karara karşı davacı Hazine temsilcisi tarafından esasa ve yargılama giderlerine ilişkin olarak istinaf yoluna başvurulmuştur.
@@ -173,9 +193,13 @@ SONUÇ: Yukarıda açıklanan sebeplerle; temyiz olunan Bölge Adliye Mahkemesi 
 
 ## Yargıtay 8. HD 2024/358 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017261300)
+
 Orman İdaresi vekilinin karar düzeltme talebinin incelenmesinde; Dosya kapsamına göre, Orman İdaresi aleyhine açılan bir dava bulunmadığı gibi, Orman İdaresinin de eldeki davaya usulüne uygun şekilde katılımının söz konusu olmadığı ve davanın niteliği itibariyle Orman İdaresinin de yasal hasım sıfatının da bulunmadığı anlaşılmaktadır. Bazı duruşmalarda ihbar olunan sıfatı ile Orman İdaresi vekilinin hazır bulunması Orman İdaresine taraf sıfatını kazandırmayacağından, eldeki davada taraf sıfatı bulunmayan Orman İdaresinin, karar düzeltme talebinde bulunma hakkı bulunmadığından karar düzeltme dilekçesinin reddine karar vermek gerekmiştir.
 
 ## Yargıtay 8. HD 2023/4408 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/953774600)
 
 Davacı Hazine vekili dava dilekçesinde; Adana ili ... ilçesi ... Köyü ... Mevkiinde bulunan dava dilekçesinde sınırlarını bildirdiği taşınmazın, tapuda kayıtlı olmadığını, davalı ... tarafından kullanıldığını, davalı ...’un bu yer hakkında açtığı tescil davasının Adana 2.
 
@@ -195,6 +219,8 @@ Ayrıca, dosya arasına alınan bilirkişi raporlarında, tescili istenen taşı
 İlk Derece Mahkemesi kararının BOZULMASINA …
 
 ## Yargıtay 8. HD 2023/3753 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/981900800)
 
 İlk Derece Mahkemesince bozma ilamına uyularak yeniden yapılan yargılama sonucunda; davanın kısmen kabulüne karar verilmiştir.
 
@@ -218,6 +244,8 @@ Temyiz olunan İlk Derece Mahkemesi kararının 6100 ... Kanun'un Geçici 3 ünc
 
 ## Yargıtay 8. HD 2023/3000 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/918640300)
+
 İlk Derece Mahkemesi kararının davalılar ..., Hazine ve Orman İdaresi vekilleri tarafından istinaf edilmesi üzerine Bölge Adliye Mahkemesince, davalılar ... ve Hazinenin istinaf başvurularının kabulü ile İlk Derece Mahkemesi kararının kaldırılmasına ve davanın hukuki yarar yokluğundan reddine karar verilmiştir.
 
 …
@@ -239,6 +267,8 @@ Temyiz olunan Bölge Adliye Mahkemesi kararının 6100 sayılı Kanun'un 370 inc
 
 ## Yargıtay 8. HD 2023/2606 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/980931800)
+
 Davacı ... İdaresi vekili askı ilan süresi içinde Kadastro Mahkemesinde açtığı davasında; ... ili ... ilçesi ...
 
 …
@@ -257,6 +287,8 @@ değerlendirilip, ulaşılacak sonuca göre bir hüküm kurulmalıdır.
 Temyiz olunan İlk Derece Mahkemesi kararının 6100 ... Kanun'un Geçici 3 üncü maddesi yollaması ile 1086 ... Kanun'un 428 inci maddesi uyarınca BOZULMASINA …
 
 ## Yargıtay 1. HD 2023/1812 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/907320300)
 
 Davacı; Şanlıurfa ili, Halfeti ilçesi, ... Mahallesinde bulunan 35.016,07 m2 yüz ölçümündeki tespit harici taşınmazın 30 yılı aşkın bir süredir nizasız ve fasılasız tasarruf ettiğini ileri sürerek adına tesciline karar verilmesini istemiştir.
 

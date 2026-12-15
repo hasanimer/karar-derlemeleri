@@ -46,6 +46,8 @@ Bu bilgiler ışığında dosyanın incelenmesinden; davalı kooperatifin tescil
 
 ## İstanbul BAM 45. HD 2025/294 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1124836100)
+
 Dava, kooperatif üyeliğinin tespiti istemine ilişkindir.
 
 …
@@ -83,6 +85,8 @@ Yine 1163 sayılı Kooperatifler Kanunu'nun 31. Maddesinde; "(1)Ana sözleşme, 
 
 ## İstanbul BAM 45. HD 2024/1279 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1077458300)
+
 Dava, kooperatif üyeliğinin tespiti ile kooperatife sahte olarak üye kaydedilen kişilerin üyeliklerinin iptali istemine ilişkindir.
 
 …
@@ -95,6 +99,8 @@ isabetsizlik bulunmamaktadır.Davacı tarafın istinaf sebepleri incelendiğinde
 H Ü K Ü M:Gerekçesi yukarıda izah edildiği üzere;1-Davacılar vekilinin istinaf başvurusunun HMK'nın 352/1.c bendi uyarınca USULDEN REDDİNE,2-Davalı vekilinin istinaf başvurusunun HMK'nın 353/1.b.1 maddesi uyarınca ESASTAN REDDİNE …
 
 ## İzmir BAM 11. HD 2024/1112 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1037890400)
 
 4\. 1163 sayılı Kooperatifler Kanunu’nun 56/son maddesinde, “Genel kurulca belirlenen aylık ücret, huzur hakkı, risturn ve yolluk dışında hiçbir ad altında başkaca ödeme yapılamaz” hükmüne yer verilmiş olup, bu hüküm başkaca ödeme yapma yasağı ile ilgilidir. Yoksa, huzur hakkı ya da aylık ücretin genel kurulca mutlaka karar altına alınması, karar alınmamışsa yöneticinin bu alacakları hak edemeyeceği anlamına gelen bir hüküm değildir. Önemli olan, yöneticinin ücret istemediğine yönelik bir iradesinin bulunup bulunmadığıdır. Böyle bir iradesi bulunmadıkça, Anayasa’ya göre angaryanın yasak olduğu ve huzur hakkının verilen bir emeğin karşılığı olduğu, yöneticinin alacağının doğduğunun ilke olarak kabulü ve genel kurullarda kararlaştırılmamış olsa bile, toplantı başına huzur hakkı olarak münasip bir ücretin kooperatifin başka yöneticileri ile ilgili uygulaması da gözetilerek, belirlenip ödenmesi gerekir.( Yargıtay 23 HD'nin 07.12.2015 tarih ve 2015/3147 E. - 2015/7952 K. 14.03.2016 tarih ve 2015/5301 E. - 2016/1575 K. )
 
@@ -113,6 +119,8 @@ Davacı ve davalı vekilinin İlk Derece Mahkemesi kararına ilişkin istinaf ba
 
 ## İstanbul BAM 45. HD 2024/564 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1017825700)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece; "...Kooperatif ana sözleşmesi 5. Maddesinde kooperatifin süresi 10 yıl olarak belirlenmiştir.
 
 …
@@ -130,6 +138,8 @@ H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere;1-Davalı vekilinin isti
 
 ## İstanbul BAM 45. HD 2024/466 K.
 
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1015067800)
+
 İLK DERECE MAHKEMESİ KARARI Mahkemece ''... davacı tarafın davacı kooperatife ... parsele ilişkin olarak yapı denetim hizmeti vermediği, hazırlanan 21.12.2020 tarihli Adli Tıp Kurumu raporuna göre davaya konu yapı denetim sözleşmesi altındaki imzaların davalı kooperatif yöneticilerine ait olmadığı anlaşıldığından 4708 sayılı yasanın 5'inci maddesi hükmüne göre hazırlanmış bir sözleşmede bulunmadığından davanın reddine" dair karar verilmiştir.
 
 …
@@ -146,6 +156,8 @@ KOOP.'' kaşe izi üzerine atılı imza ile ... ve ...'ın mevcut mukayese imzal
 H Ü K Ü M: Gerekçesi yukarıda izah edildiği üzere; 1-Davacı tarafın istinaf başvurusunun KABULÜNE, 2-İstanbul 7. Asliye Ticaret Mahkemesi'nin, 2016/598 Esas, 2021/31 Karar sayılı ve 18/01/2021 tarihli kararının HMK'nin 353/1a.6 maddesi uyarınca KALDIRILMASINA …
 
 ## İstanbul BAM 45. HD 2024/333 K.
+
+[UYAP – Kararın tam metni](https://mevzuat.adalet.gov.tr/ictihat/1016771100)
 
 İLK DERECE MAHKEMESİ KARARI Mahkemece, " ...Davalı kooperatifin ana sözleşme hükümleri incelendiğinde ise Ana Sözleşmenin 33.maddesinde toplantı nisabının kayıtlı ortakların en az 1/4'ü olarak kabul edildiği, Sözleşmenin 87 maddesinde ise "Tasfiye kurulunun görevleri, tasfiyenin yürütülmesi" başlığı altında 9.bentte gayrımenkul satışının görüşüleceği toplantılar hariç olmak üzere tasfiye süresince yapılacak genel kurul toplantılarında toplantı nisabının aranmayacağının düzenlendiği anlaşılmıştır.
 
